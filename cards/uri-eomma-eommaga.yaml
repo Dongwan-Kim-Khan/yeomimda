@@ -1,0 +1,127 @@
+id: uri-eomma-eommaga
+name:
+  ko: 우리 엄마엄마가~
+  en: null
+aliases:
+- 엄마엄마가
+- 누가 이렇게 이쁘게 낳았어
+kind: sound
+origin:
+  region: kr
+  source: Stray Kids 창빈 자체 콘텐츠 슼즈토커 56회 — NewJeans 'OMG' 후렴 개사
+  year: 2023
+  who: 창빈(Stray Kids)
+  line: OO(이름)아 너 누가 이렇게 이쁘게 낳았어? 우리 엄마엄마가~ 엄마엄마가~
+  look: 카메라를 보고 자문자답 후 후렴 음에 맞춰 부르는 영상
+  verified: checked
+  src: https://namu.wiki/w/%EC%9A%B0%EB%A6%AC%20%EC%97%84%EB%A7%88%EC%97%84%EB%A7%88%EA%B0%80
+fetch:
+  query:
+  - 창빈 우리 엄마엄마가 슼즈토커
+  - 누가 이렇게 이쁘게 낳았어 엄마엄마가
+  urls:
+  - url: https://www.youtube.com/watch?v=ExLztScx0gc
+    start: '9:49.8'
+    end: '9:57.3'
+    note: 'Stray Kids(공식) — 공식 채널 Stray Kids ''[Stray Kids : SKZ-TALKER] Ep.56''(1530초). 창빈이 대기실에서 셀카 카메라를 보고 자문자답하는
+      장면(화면 구석 TALKER 로고).'
+  local: null
+meaning: 누가 예쁘게 낳았냐 묻고 혼자 답하는 자뻑 개사
+explain: Stray Kids의 창빈이 자체 콘텐츠 '슼즈토커' 56회에서 카메라를 보며 누가 이렇게 예쁘게 낳았냐고 묻고, NewJeans 'OMG' 후렴 음에 '우리 엄마엄마가'를 붙여 답한
+  데서 나왔다. 자기 외모를 뻔뻔하게 자랑할 때 쓴다.
+meaning_en: A self-asked, self-answered brag about your looks sung to a chorus.
+emotion:
+- 자뻑
+- 귀여움
+use_when:
+- 증명사진이 인생샷으로 나와 가족 단톡방에 올릴 때
+- 알바 손님에게 인상 좋다는 말을 듣고 우쭐할 때
+- 거울 셀카를 보여 주며 친구에게 칭찬을 강요할 때
+- 친구가 차려입고 온 날 이름을 넣어 띄워 줄 때
+use_when_en:
+- When your ID photo comes out great and goes to the family chat
+- When a customer compliments your looks and you gloat
+- When you force a friend to praise your mirror selfie
+- When a friend shows up dressed up and you hype them by name
+avoid:
+- 원곡 음원·원본 영상을 공모전·광고 영상에 그대로 쓰기(저작권)
+- 남의 외모를 놀리는 용도(이름 자리에 본인·허락받은 사람만)
+- 가사를 자막으로 옮겨 적기(가사 저작권)
+avoid_en:
+- Using the original track or video in contest entries or ads
+- 'Teasing others'' looks (name slot: only you or someone who agreed)'
+- Copying the lyrics into captions (lyrics copyright)
+swap:
+  keep:
+  - '''OO아 누가 이렇게 이쁘게 낳았어? 우리 엄마엄마가~'' 틀'
+  change:
+  - 이름
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 쓴다면 직접 녹음한 말투로 이름만 바꾸고 셀카 컷의 박에 맞춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2023-03
+risk:
+  level: high
+  note: 원곡 음원과 원본 영상에 저작권이 있어요. 말투만 직접 녹음해 쓰는 게 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 창빈(Stray Kids)
+  - NewJeans
+  works:
+  - SKZ-TALKER(슼즈토커) 56회
+  - NewJeans 'OMG'
+  - 놀라운 토요일 도레미 마켓
+  - 아는 형님
+  situations:
+  - 자뻑
+  - 외모 칭찬
+  - 자문자답
+  - 무표정 드립
+  - 이름 넣기
+  - 웃참 안 함
+  see:
+  - 거울
+  - 카메라
+  topic:
+  - 노래
+  - 아이돌
+  - 예능
+  from:
+  - 뉴진스
+  - 놀라운 토요일
+  find:
+  - 자뻑 노래
+  - 엄마 노래 패러디
+  - 이름 넣어 부르기
+  - 카메라 보고 자문자답
+  - 예쁘다고 노래
+  - 후렴 개사
+  - 자기 자랑 노래
+  - 연예인 따라하기
+variants:
+- text: 누가 그렇게 잘생기게 낳아주셨어요? 네? 우리 엄마 엄마가
+  note: 쇼츠 제목 — '이쁘게'를 '잘생기게'로 바꿔 남자 출연자에게
+  src: https://www.youtube.com/watch?v=LdL_oSWpYck
+  best: true
+  text_en: Who gave birth to you so handsome? Huh? 우리 엄마 엄마가 (my mom, my mom did)
+  note_en: Shorts title; 'pretty' → 'handsome' for a male guest
+- text: 누가 이렇게 이쁘게 낳아줬어요? 우리 엄마 엄마가~
+  note: 노컷뉴스 기사 제목 'MZ 요즘 밈은?'과 CBS 톡톡동해안 2023-03-10 소개 제목
+  src: https://namu.wiki/w/%EC%9A%B0%EB%A6%AC%20%EC%97%84%EB%A7%88%EC%97%84%EB%A7%88%EA%B0%80
+  use: false
+- text: OO(이름)아 너 누가 이렇게 이쁘게 낳았어? 우리 엄마엄마가~
+  note: OO 자리에 대상 이름을 넣어 쓴다. 아이유·츄·펭수·NewJeans·에이핑크 등 많은 연예인이 같은 틀로 패러디
+  src: https://namu.wiki/w/%EC%9A%B0%EB%A6%AC%20%EC%97%84%EB%A7%88%EC%97%84%EB%A7%88%EA%B0%80
+  use: false

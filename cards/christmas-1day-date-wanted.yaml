@@ -1,0 +1,122 @@
+id: christmas-1day-date-wanted
+name:
+  ko: 크리스마스 1일 데이트 구합니다
+  en: Seeking a one-day Christmas date
+aliases:
+- 크리스마스 1일 남친 구합니다
+- 크리스마스 1일 여친 구합니다
+- 크리스마스 D-20 급합니다
+- 진지합니다 DM 주세요
+- 1일 남친 구함
+kind: format
+origin:
+  region: kr
+  source: 2026년 12월 초 릴스·스레드·X에서 한꺼번에 퍼진 공개 모집 영상과 글
+  year: 2026
+  who: SNS 이용자들
+  line: 크리스마스에 데이트 하실 1일 남자친구 구합니다. 진지합니다. DM 주세요
+  look: 본인이 카메라를 보고 한 줄로 공개 모집하는 릴스·스레드 글. '진지합니다', '진짜 얼마 안 남았어요'를 붙이고 구하는 대상만 바꿔 패러디한다(대방어 먹을 사람, 같이 출근할 사람 등).
+  verified: web
+  src: https://www.memenews.kr/memes/143
+  src2: https://www.sportschosun.com/entertainment/2026-12-02/202612020100015990000877
+fetch:
+  query:
+  - 크리스마스 1일 남친 구합니다 릴스
+  - 크리스마스 1일 데이트 구합니다 밈
+  urls: []
+  local: null
+meaning: 크리스마스 하루만 함께할 연인을 공개로 구하는 글
+explain: 성탄절을 앞두고 하루짜리 연인을 진지하게 모집한다는 영상과 글이 2026년 12월 릴스와 스레드에 쏟아졌다. 대방어 먹을 사람처럼 대상만 바꾼 패러디도 많다. 연말에 혼자이기 싫어 반쯤
+  장난, 반쯤 진심으로 같이할 사람을 찾을 때 쓴다.
+meaning_en: A half-serious public ad for a one-day Christmas date
+emotion:
+- 외로움
+- 웃김
+- 능청
+use_when:
+- 성탄절에 두 명 이상만 되는 세트를 꼭 먹고 싶을 때
+- 예매해 둔 연말 전시 표 한 장이 남았을 때
+- 기숙사에 혼자 남게 돼 케이크 나눠 먹을 사람을 찾을 때
+- 친구들이 전부 데이트 간다며 빠져 단톡방에 공고를 올릴 때
+use_when_en:
+- When you crave a two-person Christmas set menu
+- When you have a spare ticket to a year-end exhibition
+- When you're left alone in the dorm and need a cake partner
+- When all your friends bail for dates and you post an ad in the chat
+avoid:
+- 특정 실존 인물을 조롱하는 모집 영상
+- '''이제 너무 많아 재미없다''는 반응이 12월 둘째 주에 나왔으니 늦게 쓰면 식을 수 있음(밈뉴스)'
+avoid_en:
+- Recruitment videos that mock a specific real person
+- 'Using it late: by mid-December people already called it overdone'
+swap:
+  keep:
+  - '''~ 구합니다'' 모집 문장 틀'
+  - '''진지합니다/진짜 얼마 안 남았어요'' 한 마디'
+  change:
+  - 구하는 대상(대방어 먹을 사람·같이 출근할 사람·소주 마실 사람 등)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 카메라를 정면으로 보고 '진지합니다'부터 말한 뒤, 구하는 대상을 엉뚱한 것으로 바꿔 아래에 모집 공고처럼 조건을 띄운다.
+  example:
+    situation: null
+    text: 기말 끝나고 같이 학식 먹을 사람 1일 구합니다. 진지합니다
+    situation_en: null
+    text_en: Seeking a 1-day cafeteria buddy after finals. Serious
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2026-12
+risk:
+  level: low
+  note: 형식만 따라 하고, 특정인의 모집 영상은 그대로 쓰지 말고 직접 찍은 화면으로 하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 크리스마스
+  - 솔로
+  - 모집
+  - 연말
+  - 데이트
+  - 외로움
+  topic:
+  - 연애
+  - 명절·기념일
+  - 인터넷 문화
+  - 말투·대사
+  find:
+  - 크리스마스 데이트 구함
+  - 하루짜리 애인
+  - 솔로 크리스마스
+  - 남친 구합니다
+  - 여친 구합니다
+  - 진지합니다 DM
+  - 솔로 탈출 모집글
+  - 카메라 보고 구인
+variants:
+- text: 크리스마스에 대방어 먹으러 갈 사람 구함
+  note: '밈뉴스: 구하는 대상을 바꾼 글 사례'
+  src: https://www.memenews.kr/memes/143
+  best: true
+  text_en: Looking for someone to go eat winter yellowtail with on Christmas
+  note_en: 'Meme news: example post with a swapped target'
+- text: 데이트하실 강아지 구합니다
+  note: '밈뉴스: 구하는 대상을 바꾼 글 사례'
+  src: https://www.memenews.kr/memes/143
+  text_en: Looking for a dog to go on a date with
+  note_en: 'Meme News: a post with the target swapped'
+- text: 크리스마스에 데이트 하실 1일 여자친구 구합니다
+  note: '스포츠조선: 방송 출연자가 2026-12-02 올린 영상 문구로 보도(같은 틀의 사용 사례)'
+  src: https://www.sportschosun.com/entertainment/2026-12-02/202612020100015990000877
+  text_en: Looking for a one-day girlfriend for a Christmas date
+  note_en: 'Sports Chosun: caption a TV personality posted on 2026-12-02'

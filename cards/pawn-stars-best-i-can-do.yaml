@@ -1,0 +1,128 @@
+id: pawn-stars-best-i-can-do
+name:
+  ko: 최대 이게 다야 (전당포 사나이들)
+  en: Best I Can Do Is
+aliases:
+- Pawn Stars Best I Can Do
+- 릭 해리슨 짤
+- 후려치기 짤
+kind: image
+origin:
+  region: global
+  source: 리얼리티 TV 쇼 Pawn Stars (전당포 사나이들)
+  year: 2009
+  who: Rick Harrison
+  line: Best I can do is...
+  look: 전당포 카운터 뒤에서 태연하게 손을 모으고 뻔뻔하게 협상하는 대머리 사장 클로즈업.
+  verified: web
+  src: https://knowyourmeme.com/memes/best-i-can-do-is
+  src2: https://imgflip.com/meme/77045868/Pawn-Stars-Best-I-Can-Do
+fetch:
+  query:
+  - Pawn Stars Best I Can Do template
+  - 전당포 사나이들 짤
+  urls:
+  - url: https://imgflip.com/meme/77045868/Pawn-Stars-Best-I-Can-Do
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/19vcz0.jpg
+  page: https://imgflip.com/meme/77045868/Pawn-Stars-Best-I-Can-Do
+  file: cache/_templates/pawn-stars-best-i-can-do.jpg
+  size:
+  - 624
+  - 352
+  blank: true
+  animated: false
+  boxes:
+  - name: 기대한 것·노력
+    x: 0.04
+    y: 0.02
+    w: 0.92
+    h: 0.24
+    style: outline
+    align: center
+    valign: top
+  - name: 최대 해줄 수 있는 건 이것뿐
+    x: 0.04
+    y: 0.72
+    w: 0.92
+    h: 0.26
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: imgflip 표준 빈 틀.
+meaning: 큰 기대에 박한 값을 부르는 후려치기 짤
+explain: 미국 리얼리티 쇼 '전당포 사나이들'에서 가격을 흥정하는 장면에서 온 짤이다. 'Best I can do is…' 뒤에 터무니없이 작은 값이나 보상을 적는다. 들인 노력에 비해 돌아오는
+  것이 초라할 때 쓴다.
+meaning_en: '''Best I can do is…'': offering a laughably small price or reward'
+emotion:
+- 뻔뻔함
+- 허무
+- 협상
+- 웃김
+use_when:
+- 방 청소를 다 했는데 용돈이 천 원일 때
+- 야근한 대가가 사탕 한 알일 때
+- 중고로 거의 새 기타를 내놨는데 반의반 값을 부를 때
+- 게임 이벤트를 다 깼는데 보상이 물약 하나일 때
+use_when_en:
+- When you clean the whole house for pocket change
+- When overtime earns you one candy
+- When a buyer offers a quarter for your nearly new guitar
+- When finishing the whole game event gets you one potion
+avoid: []
+swap:
+  keep:
+  - 뻔뻔한 미소와 '최대 이게 다야' 문구
+  change:
+  - 위 칸(상대 요구/내 기대)
+  - 아래 칸(박한 현실 제안)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: null
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: TV 방송 캡처에 저작권이 있고 실제 인물이 나와요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 'me: makes meme / All of imgflip: BEST I CAN DO IS 1 UPVOTE'
+  note: imgflip 템플릿 페이지 대표 짤 글자
+  src: https://imgflip.com/meme/77045868/Pawn-Stars-Best-I-Can-Do
+  best: true
+  note_en: imgflip template page top meme text
+labels:
+  see:
+  - 대머리 아저씨
+  - 전당포
+  - 손
+  topic:
+  - 쇼핑
+  from:
+  - 전당포 사나이들
+  find:
+  - 박한 보상
+  - 후려치기
+  - 물건 값 깎기
+  - 뻔뻔한 협상
+  - 전당포 사장
+  - 이게 최선이야
+  - 거래 거절
+  - 적은 돈 제시

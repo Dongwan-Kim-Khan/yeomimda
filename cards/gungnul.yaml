@@ -1,0 +1,128 @@
+id: gungnul
+name:
+  ko: 국룰
+  en: Gungnul
+aliases:
+- 국민 룰
+- 국민룰
+- 國rule
+- Common rule
+kind: line
+origin:
+  region: kr
+  source: '''국민 룰'', 워크래프트3 유즈맵·아바온라인에서 시작(2009~2010년경)'
+  year: 2010
+  who: 게이머
+  line: 국룰
+  look: ''
+  verified: web
+  src: https://namu.wiki/w/%EA%B5%AD%EB%A3%B0
+fetch:
+  query:
+  - 국룰 유래
+  urls: []
+  local: null
+meaning: 모두가 인정하는 불문율
+explain: '''국민 룰''의 줄임말로 모두가 인정하는 불문율. 2010년경 게임 커뮤니티에서 시작됐고, ''원래 이렇게 하는 거지'' 싶은 때 쓴다.'
+meaning_en: '''National rule'' — an unwritten rule everyone accepts.'
+emotion:
+- 공감
+- 당연함
+use_when:
+- '''원래 이렇게 하는 거지'' 장면'
+- 치킨엔 무조건 콜라라고 모두가 동의할 때
+- 소개팅에서 첫 만남엔 밥을 먹는다는 암묵의 규칙을 따를 때
+- 엘리베이터에서 내리는 사람 먼저 보내는 장면
+use_when_en:
+- '''This is just how it''s done'' scenes'
+- When everyone agrees chicken must come with cola
+- When you follow the unwritten rule of dinner on a first date
+- When everybody lets people exit the elevator first
+avoid:
+- 옛날 말투인데 요즘 유행처럼 쓰기
+- 공식 규칙처럼 보이게 단정하기
+- 단어만 크게 넣고 상황 설명 없이 쓰기
+avoid_en:
+- Using it as if it were a current trend
+- Stating it as though it were an official rule
+- Showing just the word in big text with no situation explained
+swap:
+  keep:
+  - 단어
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. '원래 이렇게 하는 거지' 컷에 단어만 박에 맞춰. 소리 없음.
+  example:
+    situation: 시험 끝나면 치킨
+    text: 국룰
+    situation_en: Chicken after exams
+    text_en: 국룰 (the unwritten national rule)
+tts:
+  ok: true
+  read: '**국룰**~'
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-20'
+labels:
+  people: []
+  works:
+  - 워크래프트3 유즈맵 파이트 오브 캐릭터즈
+  - 아바 온라인(칼전 국룰)
+  - 경매 디펜스(스타크래프트 유즈맵, 2017 트위치)
+  situations:
+  - 불문율
+  - 관례
+  - 암묵적 규칙
+  - 게임
+  - 대학생활
+  - 우기기
+  - 당연한 것
+  topic:
+  - 줄임말·신조어
+  - 게임
+  - 인터넷 문화
+  from:
+  - 워크래프트3
+  find:
+  - 모두가 인정하는 룰
+  - 불문율
+  - 당연한 선택
+  - 다들 이렇게 한다
+  - 국민 룰
+  - 정석 선택
+  - 누구나 아는 규칙
+  - 정해진 법칙
+variants:
+- text: 동룰(동네rule)
+  note: '국룰에서 파생: 지역마다 다른 룰(로컬룰·하우스룰과 동의어)'
+  src: https://namu.wiki/w/%EA%B5%AD%EB%A3%B0
+  use: false
+- text: 칼전 국룰 / 롱 스나 국룰
+  note: 아바 온라인에서 쓰이기 시작한 특정 무기 규칙들
+  src: https://namu.wiki/w/%EA%B5%AD%EB%A3%B0
+  text_en: Knife fight is 국룰 (the unwritten rule) / sniping at long range is 국룰
+  note_en: Weapon rules that began in the game A.V.A Online
+- text: 첫 경매는 1원으로 통일하는 게 '국룰'
+  note: 2017 트위치 스트리머 경매 디펜스에서 낚시 멘트로 퍼져 일반화된 쓰임
+  src: https://namu.wiki/w/%EA%B5%AD%EB%A3%B0
+  text_en: Everyone bidding 1 won in the first auction is 국룰 (the unwritten rule)
+  note_en: Spread as a bait line in a 2017 Twitch auction game, then went general
+- text: 개강 첫날은 오티만 하고 끝나는 게 국룰이지
+  note: 일상 예시
+  src: https://namu.wiki/w/%EA%B5%AD%EB%A3%B0
+  best: true
+  text_en: It's 국룰 (the unwritten rule) that the first day of term is just orientation
+  note_en: Everyday example given

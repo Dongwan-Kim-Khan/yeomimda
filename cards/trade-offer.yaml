@@ -1,0 +1,127 @@
+id: trade-offer
+name:
+  ko: 트레이드 오퍼 (거래 제안)
+  en: Trade Offer
+aliases:
+- Trade Offer
+- i receive you receive
+- 거래 제안 밈
+kind: image
+origin:
+  region: global
+  source: 틱톡 @kalebsguide(Kaleb Mitchell)의 '거래 제안' 영상, 2021년 밈 확산
+  year: 2021
+  who: Kaleb Mitchell
+  line: 'TRADE OFFER / i receive: / you receive:'
+  look: 보라 조명 방, 긴 머리 정장 남자가 손끝을 모은 채 정면, 위에 빨간 '⚠️TRADE OFFER⚠️' 띠, 왼쪽 'i receive:' 오른쪽 'you receive:'
+  verified: checked
+  src: https://imgflip.com/memetemplate/309868304/Trade-Offer
+fetch:
+  query: []
+  urls:
+  - url: https://i.imgflip.com/54hjww.jpg
+    start: null
+    end: null
+    note: imgflip 빈 틀 607x794
+template:
+  url: https://i.imgflip.com/54hjww.jpg
+  page: https://imgflip.com/memetemplate/309868304/Trade-Offer
+  file: cache/_templates/trade-offer.jpg
+  size:
+  - 607
+  - 794
+  blank: true
+  animated: false
+  boxes:
+  - name: 내가 받는 것
+    x: 0.02
+    y: 0.24
+    w: 0.36
+    h: 0.26
+    style: outline
+    align: center
+    valign: top
+  - name: 네가 받는 것
+    x: 0.62
+    y: 0.24
+    w: 0.36
+    h: 0.26
+    style: outline
+    align: center
+    valign: top
+  caption: null
+  note: imgflip 인기 100 공식 빈 틀. i receive / you receive 아래 양옆 빈 공간에 입력
+meaning: 한쪽에 훨씬 유리한 거래를 당당하게 제안
+explain: 틱톡에서 정장 남자가 'TRADE OFFER' 아래 'i receive:'와 'you receive:'를 나눠 보여 주는 2021년 밈. 한쪽에 훨씬 유리한 거래를 당당히 제안할 때 쓴다.
+meaning_en: Confidently proposing a deal that is way better for one side.
+emotion:
+- 뻔뻔함
+- 비꼼
+use_when:
+- 서비스가 '공짜'를 주고 내 데이터·시간·취향을 가져가는 구조
+- 손해 보는 교환을 웃기게 보여 줄 때
+- 무료 체험을 주고 내 카드 정보와 개인정보를 가져갈 때
+- 팀플에서 내 일은 다 주고 돌아오는 건 감사 인사뿐일 때
+- 중고거래에서 헐값에 달라는 구매자를 만났을 때
+use_when_en:
+- Services giving 'free' stuff while taking your data, time and tastes
+- Showing a losing trade in a funny way
+- When a free trial takes your card and personal info in return
+- When you give all the work and get only thanks back
+- When a buyer wants a lowball deal on your used item
+avoid:
+- i receive / you receive 자리를 바꾸기(제안하는 쪽이 i)
+- 라벨 없이 짤만 쓰기
+avoid_en:
+- Swapping the 'i receive / you receive' slots (the proposer is 'i')
+- Using the image without labels
+swap:
+  keep:
+  - TRADE OFFER 띠
+  - i receive / you receive 자리
+  change:
+  - 두 칸 아래 받는 것 라벨, 사람 아래 제안하는 쪽 이름
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 캐러셀 생각 장 오른쪽 칸. 라벨은 흰 글씨 + 검정 테두리.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+risk:
+  level: mid
+  tags: []
+  note: 실존 인물(틱톡커)의 얼굴이 나오니 조롱하는 라벨은 붙이지 마세요.
+updated: '2026-12-21'
+variants:
+- text: $138 a month from your bank account; A subscription you forgot to cancel six months ago
+  note: imgflip 짤(제목 'get scamed'), i receive / you receive 칸에 넣은 글
+  src: https://imgflip.com/i/b7anbp
+  best: true
+  note_en: 'imgflip (title ''get scamed''): i receive / you receive text'
+- text: Nothing; Nothing
+  note: imgflip 짤(제목 'Dunno why this made me laugh'), 양쪽 다 Nothing
+  src: https://imgflip.com/i/b6jrai
+  note_en: 'imgflip (title ''Dunno why this made me laugh''): both Nothing'
+labels:
+  see:
+  - 정장
+  - 보라색 조명
+  - 남자
+  - 빨간 띠
+  topic:
+  - 영어권 밈
+  - 비교·대결
+  - 경제·주식
+  find:
+  - 불공평한 거래
+  - 거래 제안 짤
+  - 내가 받는 것 네가 받는 것
+  - 보라 조명 남자
+  - 일방적인 제안
+  - 손끝 모은 남자
+  - 유리한 거래
+  - 교환 제안

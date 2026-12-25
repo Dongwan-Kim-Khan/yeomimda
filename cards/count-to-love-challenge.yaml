@@ -1,0 +1,139 @@
+id: count-to-love-challenge
+name:
+  ko: 카투럽 챌린지
+  en: Count To Love challenge
+aliases:
+- Count To Love 챌린지
+- 카투럽
+- 숫자송
+- MZ세대 숫자송
+- Count To Love 킬링파트 챌린지
+kind: format
+origin:
+  region: kr
+  source: BOYNEXTDOOR 〈Count To Love (Korean Ver.)〉 킬링파트 챌린지
+  year: 2026
+  who: BOYNEXTDOOR
+  line: 우리 한 번 싸우면 이틀은 가니까
+  look: '''우리 한 번 싸우면 이틀은 가니까''에 맞춰 팔을 휘두르는 안무'
+  verified: checked
+  src: https://namu.wiki/w/%EC%B9%B4%ED%88%AC%EB%9F%BD%20%EC%B1%8C%EB%A6%B0%EC%A7%80
+fetch:
+  query:
+  - 카투럽 챌린지
+  - Count To Love 챌린지 보넥도
+  urls:
+  - url: https://www.youtube.com/watch?v=QXpQJmNe4Bk
+    start: '0:00.0'
+    end: '0:05.8'
+    note: BOYNEXTDOOR(공식) — 'Count To Love (Korean Ver.)'(2:39). 챌린지 구절이 0:00부터 나오고 후렴 1:00 부근에서 반복됨.
+  - url: https://www.youtube.com/watch?v=dPCjTyuOD7g
+    start: null
+    end: null
+    note: M2(공식) — M2 40초 요약 영상(2026-10-15). 챌린지 구간 시각은 못 잡음. 챌린지는 2026-09-29 한국어 버전 수록 뒤 유행.
+  local: null
+meaning: BOYNEXTDOOR 곡에 맞춰 팔을 휘두르는 춤
+explain: BOYNEXTDOOR의 'Count To Love' 하이라이트에 맞춰 추는 챌린지로, 2026년 9월 말 곡이 나온 뒤 아이돌 사이에서 유행했다. 노랫말에 1부터 5까지가 담겨 요즘 숫자송이라는
+  별명도 붙었다. 친구나 연인과 투닥거리는 장면에 곁들여 춤출 때 쓴다.
+meaning_en: An arm-swinging dance challenge to BOYNEXTDOOR's 'Count To Love'
+emotion:
+- 장난
+- 투닥
+use_when:
+- 설거지 당번을 두고 룸메이트와 실랑이할 때
+- 약속에 늦은 연인에게 삐진 티를 춤으로 낼 때
+- 동아리 뒤풀이에서 단체 숏폼 하나 찍자고 할 때
+- 마지막 만두 하나를 두고 남매가 눈치 싸움을 할 때
+use_when_en:
+- When you and your roommate bicker over dish duty
+- When you dance out your sulk at a late partner
+- When the club wants a group short at the after-party
+- When siblings face off over the last dumpling
+avoid:
+- 두 사람이 싸우는 실제 갈등을 소재로 삼기
+- 가사를 자막으로 옮기기
+- 아이돌 멤버 영상 그대로 쓰기
+avoid_en:
+- Using a real fight between two people as material
+- Putting the lyrics in captions
+- Using the idol members' videos as is
+swap:
+  keep:
+  - 가사 '우리 한 번 싸우면 이틀은 가니까' 구간 + 팔 휘두르기
+  change:
+  - 참여자
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 전체 화면 4초. 티격태격 컷에서 팔 휘두르는 안무를 해당 구간 박에 맞춘다. 음원은 인스타 릴스에만 쓰고 가사는 자막으로 옮기지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-09
+risk:
+  level: high
+  note: 노래(BOYNEXTDOOR)와 안무 모두 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - BOYNEXTDOOR(보이넥스트도어)
+  - 리브·메이(RESCENE)
+  - 민주·이로하(ILLIT)
+  - 설윤·배이(NMIXX)
+  - 현진·승민(Stray Kids)
+  works:
+  - Count To Love (Korean Ver.)
+  - 'HOME: DELUXE(정규 1집 리패키지)'
+  - BOYLIFE(일본 싱글 2집, 타이틀 곡)
+  situations:
+  - 아이돌 챌린지
+  - 팔 휘두르기 안무
+  - 숫자
+  - 사랑 싸움
+  - 참기
+  - 킬링파트
+  - 호구
+  see:
+  - 춤
+  - 팔
+  - 아이돌
+  topic:
+  - 춤
+  - 아이돌
+  - 노래
+  - 틱톡 챌린지
+  from:
+  - 보이넥스트도어
+  - BOYNEXTDOOR
+  find:
+  - 숫자 세는 노래
+  - 팔 휘두르는 안무
+  - 싸우면 이틀 간다
+  - 남자 아이돌 춤 따라하기
+  - 킬링파트 안무
+  - 숫자송 춤
+  - 아이돌 챌린지 영상
+variants:
+- text: 와 최준 카투럽 안무로 해주네
+  note: '디시 야구 예능 갤 글 제목: 선수가 카투럽 춤을 춤'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kingkingman2&no=169962
+  best: true
+  text_en: Wow, Choi Jun is doing it with the 카투럽 (Count to Love) choreography
+  note_en: DC Inside baseball-show board title; a player does the dance
+- text: 카투럽 다른 선수가 추는거 보고 싶은데
+  note: 같은 갤 글 제목
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kingkingman2&no=169349
+  text_en: I'd like to see another player dance 카투럽 (Count to Love)
+  note_en: post title in the same gallery
+- text: 지명이가 카투럽 개인 버전 외워 왔으면
+  note: '같은 갤 글 제목: 1인 버전 안무를 기대'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kingkingman2&no=168809
+  text_en: Hope Jimyeong memorized the solo version of 카투럽 (Count to Love)
+  note_en: Post title in the same gallery; hoping for a solo version

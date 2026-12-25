@@ -1,0 +1,131 @@
+id: shinsa-dapge
+name:
+  ko: 젊은 친구, 신사답게 행동해
+  en: Act like a gentleman, young man
+aliases:
+- 신사답게 행동해
+- 곽철용 신사답게
+- 신사답게
+kind: line
+origin:
+  region: kr
+  source: 타짜 (영화)
+  year: 2006
+  who: 곽철용(김응수)
+  line: 어이 젊은 친구, 신사답게 행동해.
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EA%B3%BD%EC%B2%A0%EC%9A%A9
+  src2: https://namu.wiki/w/%ED%83%80%EC%A7%9C(%EC%98%81%ED%99%94)/%EB%AA%85%EB%8C%80%EC%82%AC
+fetch:
+  query:
+  - 타짜 곽철용 신사답게
+  urls:
+  - url: https://www.youtube.com/watch?v=iLyk2Yw7pA0
+    start: '1:47.7'
+    end: '1:51.7'
+    note: 영화 타짜(2006) 곽철용이 고니에게 말하는 장면
+  local: null
+meaning: 곽철용의 점잖은 경고
+explain: 영화 〈타짜〉에서 곽철용이 하는 점잖은 경고 대사. 선을 넘으려는 무례한 상대를 점잖게 말릴 때 쓴다.
+meaning_en: '''Young man, act like a gentleman'' — Gwak Cheol-yong''s (Tazza) calm warning.'
+emotion:
+- 점잖
+- 허세
+use_when:
+- 무례한 상대를 말릴 때
+- 회식에서 취한 친구가 목소리를 높이며 점점 선을 넘으려 할 때
+- 식당에서 새치기하려는 사람에게 점잖게 한마디 할 때
+- 친구들이 서로 장난으로 몸싸움을 시작하려 할 때
+use_when_en:
+- Stopping someone being rude
+- When a tipsy friend at a dinner gets louder and starts crossing the line
+- When you calmly tell off someone cutting the restaurant line
+- When friends start roughhousing and you step in to cool it
+avoid:
+- 진짜 폭력·위협 상황을 말리는 척 가볍게 다루기
+- 영화 장면을 길게 쓰기(저작권)
+- 대사를 바꿔 쓰기
+avoid_en:
+- Making light of real violence or threats while pretending to calm things down
+- Using the movie scene for long (copyright)
+- Rewording the line
+swap:
+  keep:
+  - 대사
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 무례한 상대를 말리는 컷에 점잖게 대사 그대로 얹는다. 무음.
+  example:
+    situation: 새치기하는 사람에게
+    text: 젊은 친구, 신사답게 행동해
+    situation_en: To someone cutting in line
+    text_en: Young friend, act like a gentleman
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 곽철용
+  - 고니
+  works:
+  - 타짜(2006)
+  situations:
+  - 경고
+  - 점잖은 협박
+  - 돈 잃음
+  - 허세
+  - 체면
+  - 도박
+  - 예의
+  - 점잖게
+  see:
+  - 아저씨
+  - 조폭
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 타짜
+  find:
+  - 점잖게 경고하는 말
+  - 도박판 영화
+  - 조폭 대사
+  - 젊은이에게 하는 말
+  - 정중한 협박
+  - 예의 지키라는 말
+  - 영화 명대사
+variants:
+- text: 어이 숏 친구, 신사답게 행동해
+  note: 디시 미국 주식 갤러리 글 제목. 공매도 치는 사람에게 대사를 바꿔 던짐
+  src: https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=18782819
+  best: true
+  text_en: Hey, short-seller friend, act like a gentleman
+  note_en: DC US stocks gallery title, aimed at short sellers
+- text: 대신 이 돈은 우리가 먹습니다, 신사답게.
+  note: 곽철용의 '신사답게 행동해'에 고니가 받아친 대사
+  src: https://namu.wiki/w/%ED%83%80%EC%A7%9C(%EC%98%81%ED%99%94)/%EB%AA%85%EB%8C%80%EC%82%AC
+  use: false
+- text: 어이 젊은 친구, 신사답게 행동해. 보름 후에 다시 와.
+  note: 이어지는 대사
+  src: https://namu.wiki/w/%EA%B3%BD%EC%B2%A0%EC%9A%A9
+  use: false
+- text: 또 싸우네 신사답게 행동해 신사답게
+  note: 디시 숲 롤대남 갤러리 글 제목. 갤러리에서 싸우는 사람들을 말리며 씀
+  src: https://gall.dcinside.com/mini/board/view/?id=sooplol&no=4557949
+  text_en: Fighting again. Act like gentlemen, gentlemen
+  note_en: DC SOOP gallery title, calming a fight

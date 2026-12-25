@@ -1,0 +1,112 @@
+id: geureon-jiseun-hajimaraya
+name:
+  ko: 그런 짓은 하지 말아야 했는데
+  en: I shouldn't have done that (SpongeBob's "Ripped Pants")
+aliases:
+- 그런짓은 하지말아야했는데
+- 스폰지밥 찢어진 바지 노래
+- 스폰지밥 후회 노래
+- Ripped Pants
+kind: scene
+origin:
+  region: kr
+  source: 네모바지 스폰지밥 1기 2화 '찢어진 바지'(Ripped Pants) 노래
+  year: 1999
+  who: 스폰지밥
+  line: 그런 짓은 하지 말아야 했는데
+  look: 무대 마이크 앞에서 기타를 안고 눈을 반쯤 감은 채 노래하는 스폰지밥, 관객이 웃으며 보는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%B0%A2%EC%96%B4%EC%A7%84%20%EB%B0%94%EC%A7%80
+  src2: https://readonly.wiki/w/%EB%84%A4%EB%AA%A8%EB%B0%94%EC%A7%80%20%EC%8A%A4%ED%8F%B0%EC%A7%80%EB%B0%A5/%EB%B0%A9%EC%98%81%20%EB%AA%A9%EB%A1%9D
+fetch:
+  query:
+  - 스폰지밥 그런 짓은 하지 말아야 했는데
+  urls:
+  - url: https://www.youtube.com/watch?v=tMayAhZw7WI
+    start: '0:38.6'
+    end: '0:45.0'
+    note: 스폰지밥이 무대에서 노래의 첫 소절을 부르는 장면
+  local: null
+meaning: 뒤늦게 후회하는 처지를 노래하듯 읊는 말
+explain: 애니메이션 〈네모바지 스폰지밥〉 1기 〈찢어진 바지〉에서 스폰지밥이 바지를 일부러 찢어 사람들을 웃기다가 모두 떠난 뒤 부르는 노래의 첫 마디다. 한국어판 제목은 이 가사에서 따서 부르기도
+  한다. 뻔한 실수를 하고 후회할 때 쓴다.
+meaning_en: The opening line of SpongeBob's regretful song in 'Ripped Pants', used when you regret an obviously
+  bad decision.
+emotion:
+- 후회
+- 자책
+- 씁쓸
+use_when:
+- 시험 전날 밤새 게임을 하다 새벽 4시가 됐을 때
+- 과제를 마감 당일 아침에 시작해 놓고 후회할 때
+- 충동적으로 시킨 야식 때문에 다음 날 속이 안 좋을 때
+- 단톡방에 보내면 안 될 말을 보내 버렸을 때
+use_when_en:
+- When it's 4 a.m. the night before an exam and you're still gaming
+- When you start an assignment the morning it's due and regret it
+- When a late-night snack order wrecks your stomach the next day
+- When you send something to the group chat that you shouldn't have
+avoid:
+- 진짜 큰 잘못이나 피해를 입힌 일에 가볍게 쓰기
+- 광고·공모전에 만화 원본 장면 쓰기
+- 노래 가사 전체를 자막으로 옮겨 쓰기
+avoid_en:
+- Making light of a truly serious wrong or harm
+- Using the original cartoon clip in ads or contests
+- Subtitling the entire song lyrics
+swap:
+  keep:
+  - 처연하게 읊는 노래 톤
+  - 첫 마디
+  change:
+  - 후회하는 일
+edit:
+  layout: hero
+  sec: 6.5
+  audio: original
+  note: 6초쯤, 원래 소리 그대로. 후회할 짓을 하는 장면을 먼저 보여 주고 노래 첫 마디에 맞춘다.
+  example:
+    situation: 시험 전날 새벽 4시까지 게임했을 때
+    text: 그런 짓은 하지 말아야 했는데
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 만화와 노래 원본이라 저작권은 방송사와 제작사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 스폰지밥
+  works:
+  - 네모바지 스폰지밥
+  situations:
+  - 후회
+  - 자책
+  - 실수
+  - 밤샘
+  see:
+  - 무대
+  - 마이크
+  - 기타
+  - 스폰지밥
+  topic:
+  - 애니·만화
+  - 노래
+  - 말투·대사
+  from:
+  - 네모바지 스폰지밥
+  find:
+  - 기타 치며 노래하는 스폰지밥
+  - 스폰지밥 후회 노래
+  - 찢어진 바지 노래
+  - 스폰지밥 우울한 노래
+  - 후회할 때 쓰는 노래

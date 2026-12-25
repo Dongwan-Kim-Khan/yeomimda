@@ -1,0 +1,108 @@
+id: ppyororong
+name:
+  ko: 뾰로롱
+  en: Ppyororong
+aliases: []
+kind: sound
+origin:
+  region: kr
+  source: 만화·예능 자막 효과음
+  year: null
+  who: null
+  line: null
+  look: null
+  verified: memory
+  src: null
+fetch:
+  query:
+  - 뾰로롱 효과음
+  - 마법 효과음 예능
+  urls:
+  - url: https://www.youtube.com/watch?v=28s6gdqKpsA
+    start: '0:00.0'
+    end: '0:09.0'
+    note: 효과음 플레이리스트 — '샤라라랄 (뾰로롱) 효과음' 9초. 문서 없음(일반 효과음).
+  local: null
+meaning: 마법 지팡이가 반짝이는 효과음
+explain: 만화나 예능 자막에 붙어 온 '뾰로롱' 하는 반짝 소리다. 마법을 부린 것처럼 모습이 바뀌거나 좋은 일이 생긴다는 신호가 된다. 순식간에 달라진 장면을 귀엽게 넘길 때 쓴다.
+meaning_en: The sparkly magic-wand sound for transformations or lucky turns
+emotion:
+- 반짝
+- 기대
+- 귀여움
+use_when:
+- 민낯에서 화장을 마친 얼굴로 넘어갈 때
+- 잠옷 차림이 출근복으로 한 번에 바뀔 때
+- 난장판 책상이 다음 컷에서 말끔해질 때
+- 빈 냉장고가 장을 본 뒤 가득 찼을 때
+use_when_en:
+- When a bare face cuts to a finished makeup look
+- When pajamas turn into work clothes in one cut
+- When a messy desk is spotless in the next shot
+- When the empty fridge is full after shopping
+avoid:
+- 소리를 직접 들어 확인하지 않고 쓰기
+- 소리를 길게 틀기
+- 변신·해결 맥락이 없는 곳에 쓰기
+avoid_en:
+- Using it without checking the sound (no source file)
+- Playing it long
+- Using it where there's no transformation or 'problem solved' context
+swap:
+  keep:
+  - 밝고 짧은 상승음
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 변신·정리 전후 전환 순간에 소리를 컷 첫 박에 맞춘다. 쓰기 전 소리를 들어 확인하고 원음 -12~-6dB.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 소리로 쓰는 밈이라 쓰기 전에 먼저 들어 보세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 마법
+  - 변신
+  - 반짝
+  - 귀여운 연출
+  - 자막 효과음
+  - 요술
+  - 상황 반전
+  topic:
+  - 효과음
+  - 애니·만화
+  find:
+  - 마법 소리
+  - 반짝이는 소리
+  - 변신 효과음
+  - 마법 지팡이
+  - 요정 소리
+  - 좋은 일 생길 때 소리
+  - 자막 효과음
+variants:
+- text: 마법삼촌으로 변신!! 뾰로롱
+  note: '루리웹 ''리센느 새 응원봉 나왔네'' 글 본문(두 줄: ''마법삼촌으로 변신!!'' / ''뾰로롱''). 요술봉 같은 응원봉을 보고 변신 소리를 붙임'
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/77137081
+  best: true
+  text_en: Transform into Magic Uncle!! 뾰로롱 (sparkle sound)
+  note_en: Ruliweb post on a wand-like new idol light stick
+- text: 뾰로롱 왓삐~☆
+  note: 루리웹 블루아카 만화 글 본문. 마법 주문처럼 붙인 말
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/77663870
+  text_en: 뾰로롱 왓삐~☆ (a sparkly magic-spell sound)
+  note_en: Ruliweb Blue Archive comic post; said like a magic spell

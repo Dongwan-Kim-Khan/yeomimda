@@ -1,0 +1,107 @@
+id: ajik-han-bal
+name:
+  ko: 아직 한 발 남았다
+  en: There's still one bullet left. (The Man from Nowhere)
+aliases:
+- 아직 한발 남았다
+- 아저씨 원빈 한 발 남았다
+- 원빈 방탄유리 한 발
+- 아직 한 발 남았다 아저씨
+kind: scene
+origin:
+  region: kr
+  source: 아저씨 (영화) 주차장 장면
+  year: 2010
+  who: 차태식(원빈 분)
+  line: 아직 한 발 남았다.
+  look: 푸른 조명 속에서 입 부분만 보이는 어두운 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%84%EC%A0%80%EC%94%A8(%EC%98%81%ED%99%94)
+  src2: https://blog.naver.com/sailerman/224335583229
+fetch:
+  query:
+  - 아저씨 아직 한 발 남았다
+  urls:
+  - url: https://www.youtube.com/watch?v=4aHKn9X6LvY
+    start: '1:43.0'
+    end: '1:44.9'
+    note: 푸른 조명 속 차태식의 입 클로즈업에서 '아직 한 발 남았다'가 나오는 장면
+  local: null
+meaning: 결정타가 아직 남아 있다고 낮게 알리는 한마디
+explain: 영화 〈아저씨〉(2010)의 주차장 장면에서 차태식(원빈)이 방탄유리를 뚫은 뒤 악당 만석에게 남긴 말이다. 총알이 아직 남았다는 뜻으로, 끝난 줄 알았던 상대에게 아직 끝이 아니라고
+  알릴 때 쓴다.
+meaning_en: A low warning that the finishing blow is still to come.
+emotion:
+- 섬뜩
+- 결정타
+- 비장
+use_when:
+- 밤새 쓴 과제를 제출하고 안심한 친구에게 "참고문헌 정리가 남았다"고 알려 줄 때
+- 기말고사 하나 끝났다고 좋아하는 친구에게 다음 시험을 알려 줄 때
+- 치킨 한 마리를 다 먹은 줄 알았는데 한 조각이 남았을 때
+- 다 끝났다고 한 상대에게 아직 반전이 있다고 말할 때
+use_when_en:
+- When you remind a friend who just submitted an essay that the bibliography is still left
+- When you tell a friend celebrating one finished exam that another one is coming
+- When you find one more piece of chicken left
+- When you tell someone who thought it was over that there's still a twist
+avoid:
+- 실제 총기 사건이나 폭력 사건 영상
+- 광고·공모전에 원본 장면 그대로 쓰기
+avoid_en:
+- Videos of real shootings or violent incidents
+- Using the original movie scene as-is in ads or contests
+swap:
+  keep:
+  - 낮게 가라앉은 목소리
+  - 푸른 어둠 속 클로즈업
+  change:
+  - 남아 있는 것
+edit:
+  layout: hero
+  sec: 2.0
+  audio: original
+  note: 2초쯤, 원래 소리 그대로. 앞에 안심하는 장면을 1초 먼저 보여 준다.
+  example:
+    situation: 다 끝났다고 좋아하는 친구에게 아직 과제가 남았다는 걸 알려 줄 때
+    text: 아직 한 발 남았다
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 원빈
+  works:
+  - 아저씨
+  situations:
+  - 결정타
+  - 반전
+  - 아직 안 끝남
+  - 경고
+  see:
+  - 푸른 조명
+  - 입 클로즈업
+  - 어두운 주차장
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 아저씨
+  find:
+  - 원빈 입 클로즈업
+  - 한 발 남았다
+  - 아저씨 명대사
+  - 푸른 조명 총 장면
+  - 원빈 주차장 장면

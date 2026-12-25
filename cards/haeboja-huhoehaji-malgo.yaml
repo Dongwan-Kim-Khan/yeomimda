@@ -1,0 +1,113 @@
+id: haeboja-huhoehaji-malgo
+name:
+  ko: 해보자, 후회하지 말고
+  en: Let's do this, no regrets (Kim Yeon-koung)
+aliases:
+- 해보자 해보자 후회하지 말고
+- 김연경 해보자
+- 식빵 언니 명언
+kind: scene
+origin:
+  region: kr
+  source: 2020 도쿄 올림픽 여자배구 도미니카공화국전
+  year: 2021
+  who: 김연경(여자배구 국가대표 주장)
+  line: 해보자, 후회하지 말고
+  look: 작전 시간에 김연경이 손뼉을 치며 동료들을 모아 놓고 간절하게 외치는 장면
+  verified: checked
+  src: https://www.womennews.co.kr/news/articleView.html?idxno=214572
+  src2: https://www.youtube.com/watch?v=qCRbkIqUpsQ
+fetch:
+  query:
+  - 김연경 해보자 후회하지 말고
+  - 도쿄올림픽 도미니카전 김연경 작전타임
+  urls:
+  - url: https://www.youtube.com/watch?v=qCRbkIqUpsQ
+    start: '0:43.5'
+    end: '0:53.0'
+    note: 14F 일사에프 (MBC) — 2020 도쿄 올림픽 도미니카공화국전 작전 시간에서 김연경이 동료들을 독려하는 장면
+  local: null
+meaning: 불리한 상황에서도 포기하지 말고 끝까지 해 보자는 다짐
+explain: 2021년 열린 2020 도쿄 올림픽 여자배구 조별리그 도미니카공화국전 4세트 작전 시간에서 주장 김연경이 외친 말이다. 실제로는 '해보자'를 다섯 번 연달아 외친 뒤 '후회하지 말고'로
+  이어졌다. 별명 '식빵 언니'와 함께 화제를 모았고, 중요한 시험이나 도전을 앞두고 마음을 다잡을 때 쓴다.
+meaning_en: Volleyball captain Kim Yeon-koung shouting encouragement during a tense timeout against the Dominican
+  Republic at Tokyo 2020, used to rally yourself before a tough challenge.
+emotion:
+- 결의
+- 감동
+- 응원
+- 간절함
+use_when:
+- 기말고사 전날 밤새 공부하러 책상에 앉을 때
+- 면접장 문을 열기 직전에 심호흡하며 다짐할 때
+- 게임 팀이 크게 밀릴 때 팀원들 사기를 끌어올릴 때
+- 미뤄 둔 운동을 오랜만에 다시 시작할 때
+use_when_en:
+- When sitting down for an all-nighter before finals
+- When taking a deep breath right before walking into a job interview
+- When rallying your team from a huge deficit in a game
+- When finally restarting a workout routine you kept putting off
+avoid:
+- 가볍게 웃기려는 사고·실패 조롱 영상
+- 무리한 위험 행동을 부추기는 콘텐츠
+avoid_en:
+- Videos mocking accidents or failures for cheap laughs
+- Content encouraging reckless or dangerous dares
+swap:
+  keep:
+  - '''해보자'' 반복 리듬'
+  - 진심 어린 주장 리더십
+  change:
+  - 도전하는 일
+  - 상황 자막
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 박수 소리와 외침을 살리되 배경 음악은 잔잔하게 깔아 진지한 감동이나 반전 개그로 쓴다.
+  example:
+    situation: 발표 5분 전 대본 마지막으로 넘길 때
+    text: 해보자 해보자 후회하지 말고
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2021
+risk:
+  level: high
+  note: 올림픽 중계 영상과 선수 초상이라 방송사·소속사 권리를 피해 패러디로 쓰는 게 좋아요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 김연경
+  works:
+  - 2020 도쿄 올림픽
+  situations:
+  - 응원
+  - 결심
+  - 시험
+  - 면접
+  - 스포츠 경기
+  see:
+  - 배구 코트
+  - 유니폼
+  - 손뼉 치는 모습
+  - 작전 시간
+  topic:
+  - 스포츠
+  - 말투·대사
+  from:
+  - 2020 도쿄 올림픽
+  find:
+  - 배구 주장 작전타임 외침
+  - 김연경 명언 후회하지 말고
+  - 식빵언니 도쿄올림픽
+  - 여자배구 응원 짤
+  - 도미니카전 김연경

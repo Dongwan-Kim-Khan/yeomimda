@@ -1,0 +1,143 @@
+id: who-killed-hannibal
+name:
+  ko: 총 쏘고 왜 죽었냐고 묻기
+  en: Who Killed Hannibal?
+aliases:
+- Why Would X Do This
+- Eric Andre Shooting
+- 자기가 해놓고 남 탓
+kind: image
+origin:
+  region: global
+  source: TV 쇼 The Eric Andre Show 시즌 2 6화
+  year: 2013
+  who: Eric Andre와 Hannibal Buress
+  line: Who killed Hannibal?
+  look: 위 칸엔 정장 남자가 앉은 남자에게 총을 쏘고, 아래 칸엔 카메라를 돌아보며 어이없게 묻는 2단 세로 캡처.
+  verified: web
+  src: https://knowyourmeme.com/memes/who-killed-hannibal
+  src2: https://imgflip.com/meme/Who-Killed-Hannibal
+fetch:
+  query:
+  - Who Killed Hannibal meme template
+  - Eric Andre shooting meme
+  urls:
+  - url: https://imgflip.com/meme/Who-Killed-Hannibal
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/28s2gu.jpg
+  page: https://imgflip.com/meme/Who-Killed-Hannibal
+  file: cache/_templates/who-killed-hannibal.jpg
+  size:
+  - 1280
+  - 1440
+  blank: true
+  animated: false
+  boxes:
+  - name: 쏘는 사람(원인)
+    x: 0.54
+    y: 0.23
+    w: 0.3
+    h: 0.15
+    style: outline
+    align: center
+    valign: middle
+  - name: 맞는 사람(결과)
+    x: 0.08
+    y: 0.26
+    w: 0.34
+    h: 0.15
+    style: outline
+    align: center
+    valign: middle
+  - name: 남 탓 질문
+    x: 0.04
+    y: 0.84
+    w: 0.92
+    h: 0.14
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: 2단 고화질 빈 틀.
+meaning: 자기가 저질러 놓고 남 일처럼 묻는 짤
+explain: 미국 코미디 쇼 디 에릭 안드레 쇼 시즌2의 장면이다. 진행자가 옆 사람을 총으로 쏘고는 카메라를 보며 누가 그랬냐고 묻는다. 본인이 망쳐 놓고 천연덕스럽게 남 탓할 때 쓴다.
+meaning_en: Causing the mess and asking who did it
+emotion:
+- 적반하장
+- 어이없음
+- 풍자
+- 웃김
+use_when:
+- 밤새 게임하고 아침에 누가 알람을 껐냐고 따질 때
+- 단톡방에 싸움 붙여 놓고 분위기 왜 이러냐고 할 때
+- 화분에 물을 한 달 안 주고 왜 시들었냐고 할 때
+- 내가 지운 파일을 두고 누가 지웠냐고 팀에 물을 때
+use_when_en:
+- When you ask who turned off your alarm after gaming all night
+- When you start a chat fight then ask why it's tense
+- When you skip watering a month and wonder why it died
+- When you ask the team who deleted your own deletion
+avoid: []
+swap:
+  keep:
+  - 1칸 발사·2칸 시치미 반문 구조
+  change:
+  - 쏘는 사람(원인 제공자)
+  - 맞는 사람(피해 대상)
+  - 하단 자막('왜 X가 이랬지?')
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 쏘는 컷에 내가 한 짓을 적고, 돌아보는 컷에 '누가 이랬어?'를 단다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 방송(Adult Swim) 캡처이고 총기 연출 장면이 들어 있어요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: fast food / your heart [gunshots] Have a Big Mac
+  note: 'Know Your Meme 예시 갤러리: 쏜 쪽=패스트푸드, 쓰러진 쪽=내 심장'
+  src: https://knowyourmeme.com/memes/who-killed-hannibal
+  best: true
+  note_en: 'Know Your Meme gallery: shooter=fast food, victim=my heart'
+- text: the environment / humanity [gunshot] it's cold outside
+  note: 'Know Your Meme 예시 갤러리: 환경 파괴하고 ''춥다''고 하는 인류'
+  src: https://knowyourmeme.com/memes/who-killed-hannibal
+  note_en: 'Know Your Meme gallery: humanity wrecks nature, says ''it''s cold'''
+- text: AMERICAN EDUCATION SYSTEM / STUDENTS HEALTH / "VIDEO GAMES DO THIS"
+  note: imgflip 인기 짤 글자
+  src: https://imgflip.com/meme/Who-Killed-Hannibal
+  note_en: imgflip top meme text
+labels:
+  see:
+  - 정장
+  - 총
+  - 남자
+  topic:
+  - 영화
+  - 표정 짤
+  - 영어권 밈
+  find:
+  - 총 쏘고 왜 죽었냐
+  - 자기가 해놓고 남 탓
+  - 적반하장
+  - 뻔뻔한 질문
+  - 어이없는 되물음
+  - 카메라 돌아보는 남자
+  - 모순 짤
+  - 직접 망쳐놓고

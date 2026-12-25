@@ -1,0 +1,150 @@
+id: meolkka-yo
+name:
+  ko: 오늘의 포켓몬은 뭘까요? (뭘까~요?)
+  en: Who's that Pokemon
+aliases:
+- Who's That Pokémon?
+- だ～れだ？
+- 포켓몬 아이캐치 실루엣 퀴즈
+- 포켓몬 실루엣 퀴즈
+- 위에서 본 푸린
+- 오박사의 포켓몬 강좌
+- ポケモンシルエットクイズ
+kind: format
+origin:
+  region: kr
+  source: 포켓몬스터 애니 아이캐치 '뭘까~~~요?'(SBS 더빙)
+  note: '''오늘의 포켓몬은 뭘까요?''는 에피소드 끝 ''오박사의 포켓몬 강좌'' 대사로 따로 있음(나무위키). 밈은 둘을 섞어 부름.'
+  year: null
+  who: 한지우 역 최덕희
+  line: 뭘까~~~요? (아이캐치) / 오늘의 포켓몬은 뭘까요? (오박사의 포켓몬 강좌) / だ～れだ？ / Who's That Pokémon?
+  look: 실루엣을 보여주고 유추할 시간을 준 뒤 화면이 변하며 정답 공개
+  verified: checked
+  src: https://namu.wiki/w/%EC%98%A4%EB%8A%98%EC%9D%98%20%ED%8F%AC%EC%BC%93%EB%AA%AC%EC%9D%80%20%EB%AD%98%EA%B9%8C%EC%9A%94
+fetch:
+  query:
+  - 뭘까요 포켓몬 아이캐치 SBS 더빙
+  urls:
+  - url: https://www.youtube.com/watch?v=jgYu6o4xaDQ
+    start: '0:00.0'
+    end: '0:12.5'
+    note: SBS 방영분 녹화 업로드(공식 아님, 방송사 공식 클립은 못 찾음).
+  local: null
+meaning: 실루엣 퀴즈 형식 아이캐치
+explain: 〈포켓몬스터〉 애니의 아이캐치 '뭘까~~~요?'(SBS 더빙). 실루엣만 보여 주고 맞힐 시간을 준 뒤 정답을 공개하는 퀴즈 형식이다. 가려진 사진을 맞히게 할 때 쓴다.
+meaning_en: '''Who''s that Pokémon?'' — the silhouette-quiz eyecatch format.'
+emotion:
+- 호기심
+- 재미
+use_when:
+- 정답 맞히기 영상
+- 실루엣 → 공개
+- 가려진 사진을 보여 주고 무슨 음식인지 맞히게 할 때
+- 친구에게 어릴 적 사진 속 인물이 누구인지 맞혀 보라고 할 때
+- 여행지의 일부만 보여 주고 어디인지 맞히게 할 때
+use_when_en:
+- Guess-the-answer videos
+- Silhouette → reveal
+- When you show a hidden photo and ask what dish it is
+- When you make friends guess who's in a childhood photo
+- When you show part of a trip photo and ask where it is
+avoid:
+- 실루엣 없이 곧바로 정답을 보이기(퀴즈 형식이 핵심)
+- 정답 공개 전 기다림 없이 컷 넘기기
+- 애니 원본 화면·소리를 그대로 쓰기(저작권)
+avoid_en:
+- Showing the answer right away, no silhouette (the quiz format is the point)
+- Cutting away with no pause before the reveal
+- Using the anime's original picture or sound as is (copyright)
+swap:
+  keep:
+  - 실루엣 + '뭘까요?' → 공개
+  change:
+  - 정답 대상
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: '실루엣을 먼저 1.5~2초 보이고 ''뭘까요?'' 자막, 이어서 정답 공개 컷으로 전환. 소리는 새로 만들거나 무음. / 주의: ''오늘의 포켓몬은 뭘까요?''는 오박사의 포켓몬 강좌
+    대사, 아이캐치 실루엣 퀴즈 대사는 ''뭘까~~~요?''(SBS 더빙) — 어느 소리인지 구분해서 쓸 것'
+  example:
+    situation: 실루엣으로 오늘의 학식 맞히기
+    text: 오늘의 학식은 뭘까~~~요?
+    situation_en: Guessing today's cafeteria menu by silhouette
+    text_en: What's today's cafeteria meal~~~?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 애니메이션 그림에는 저작권이 있지만 형식만 따라 하는 건 괜찮아요.
+examples: []
+updated: '2026-12-15'
+labels:
+  people:
+  - 한지우(성우 최덕희)
+  - 오박사
+  - 나빛나
+  - 마박사
+  - 정인이
+  - 간호순
+  works:
+  - 포켓몬스터 애니메이션 무인편 51화(일본판 56화) 시험은 싫어! 시합이 좋아!
+  - 오박사의 포켓몬 강좌
+  - ポケモンとんとんとん(포켓몬 똑똑똑)
+  - 포켓몬스터 썬&문 포켓 퀴즈
+  situations:
+  - 퀴즈
+  - 정체 공개
+  - 반전
+  - 낚시
+  - 실루엣
+  - 정답 맞히기
+  - 뒤통수
+  see:
+  - 포켓몬
+  - 실루엣
+  - 피카츄
+  - 캐릭터
+  topic:
+  - 애니·만화
+  - 게임
+  - 효과음
+  from:
+  - 포켓몬스터
+  - 포켓몬
+  find:
+  - 실루엣 퀴즈
+  - 정체 맞히기
+  - 그림자만 보이는 캐릭터
+  - 오늘의 포켓몬
+  - 정답 공개 전 화면
+  - 아이캐치
+  - 이 포켓몬 누구
+  - 궁금한 정체
+variants:
+- text: 찌리리공인 줄 알았지만 사실은 아래(또는 위)에서 본 푸린
+  note: 대표로 쓰는 말, 원작 무인편 시험 문제에서 나온 '위에서 본 푸린'
+  src: https://namu.wiki/w/%EC%98%A4%EB%8A%98%EC%9D%98%20%ED%8F%AC%EC%BC%93%EB%AA%AC%EC%9D%80%20%EB%AD%98%EA%B9%8C%EC%9A%94
+  best: true
+  text_en: Thought it was Voltorb, but it's actually Jigglypuff seen from below (or above)
+  note_en: The classic example from the original anime
+- text: 아보크인 줄 알았는데 연 타고 있는 피카츄 / 옆에서 본 고래왕자
+  note: 예시 문장
+  src: https://namu.wiki/w/%EC%98%A4%EB%8A%98%EC%9D%98%20%ED%8F%AC%EC%BC%93%EB%AA%AC%EC%9D%80%20%EB%AD%98%EA%B9%8C%EC%9A%94
+  text_en: Thought it was Arbok, but it's Pikachu riding a kite / Wailord seen from the side
+  note_en: Example sentence
+- text: 디그다 실루엣 → 고인의 묘비
+  note: 정신공격 형태
+  src: https://namu.wiki/w/%EC%98%A4%EB%8A%98%EC%9D%98%20%ED%8F%AC%EC%BC%93%EB%AA%AC%EC%9D%80%20%EB%AD%98%EA%B9%8C%EC%9A%94
+  use: false
+- text: 누가 봐도 삐삐인데 피카츄라고 답했더니 정답이 삐삐
+  note: 서양권에서 유명한 한 번 더 비튼 패턴
+  src: https://namu.wiki/w/%EC%98%A4%EB%8A%98%EC%9D%98%20%ED%8F%AC%EC%BC%93%EB%AA%AC%EC%9D%80%20%EB%AD%98%EA%B9%8C%EC%9A%94
+  use: false

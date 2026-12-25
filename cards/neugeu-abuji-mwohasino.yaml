@@ -1,0 +1,128 @@
+id: neugeu-abuji-mwohasino
+name:
+  ko: 느그 아부지 뭐하시노?
+  en: What does your father do?
+aliases:
+- 아부지 뭐하시노
+- 느그 아부지 뭐하시노
+- 아부지 뭐하시노? 말해라
+kind: line
+origin:
+  region: kr
+  source: 영화 친구 (곽경택, 2001)
+  year: 2001
+  who: 담임선생 (김광규 분)
+  line: 아부지 뭐하시노? 말해라! 아부지 뭐하시노?
+  look: 교실에서 담임이 학생에게 따귀를 때리며 추궁하는 장면. 사투리 억양이 핵심(원본).
+  verified: checked
+  src: https://namu.wiki/w/%EC%B9%9C%EA%B5%AC%28%EC%98%81%ED%99%94%29
+  src2: http://www.iaynews.com/m/page/view.php?no=16581
+fetch:
+  query:
+  - 아부지 뭐하시노 친구 영화
+  - 느그 아부지 뭐하시노 김광규
+  urls:
+  - url: https://www.youtube.com/watch?v=SFiMZqJI9Ok
+    start: '1:18.0'
+    end: '1:25.5'
+    note: 담임(김광규)이 학생(장동건) 볼을 잡으며 '아부지 뭐하시노? 말해라! 아부지 뭐하시노?' 추궁하고 '건달입니다'라고 답하는 대표 장면. 0:35~0:40에도 앞 학생(장의사) 장면
+      있음.
+  local: null
+meaning: 상대의 집안이나 배경을 캐묻는 압박 질문
+explain: 영화 「친구」(2001)에서 담임이 학생의 뺨을 때리며 아버지가 무엇을 하시냐고 다그친 사투리 대사다. 요즘은 폭력 장면은 빼고 말투만 따와, 누군가의 정체나 뒷배를 장난스럽게 캐물을
+  때 쓴다.
+meaning_en: '''What does your father do?'' — a pressing question from the film Friend, now a joke for probing someone''s
+  background'
+emotion:
+- 압박
+- 추궁
+- 웃김
+use_when:
+- 후배가 비싼 노트북을 세 대나 들고 왔을 때
+- 친구가 처음 간 식당에서 사장님과 반갑게 인사할 때
+- 신입이 첫날부터 대표님을 이름으로 부를 때
+- 게임 초보라던 친구가 랭커 실력을 보일 때
+use_when_en:
+- When a junior shows up with three pricey laptops
+- When your friend greets the owner like family
+- When the new hire calls the boss by first name
+- When the 'beginner' plays like a ranked pro
+avoid:
+- 원본 영화 장면·음성 통째 사용
+- 폭력·죽음 장면을 가볍게 웃기는 용도로만 소비
+avoid_en:
+- Using the whole original film scene or audio
+- Treating the violence and death scenes as nothing but a light joke
+swap:
+  keep:
+  - '''아부지 뭐하시노'' 사투리와 반복'
+  change:
+  - '''아부지'' 자리를 ''전공/학번'' 등으로 바꾸는 변형'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 상대가 사고 친 컷 뒤에 화면을 어둡게 하고 사투리 말투의 자막만 띄운다. 때리는 장면은 넣지 않는다.
+  example:
+    situation: 면접 압박 질문 장면
+    text: 느그 아부지 뭐하시노?(전공 뭐하시노)
+    situation_en: Pressure interview
+    text_en: What does your father do? (your major?)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 원본 장면은 폭력적인 체벌이에요. 대사 자막이나 합성 음성으로만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김광규
+  - 유오성
+  - 장동건
+  works:
+  - 친구
+  situations:
+  - 추궁
+  - 캐묻기
+  - 면접
+  - 배경
+  - 체벌
+  see:
+  - 학생
+  - 선생님
+  - 교실
+  - 따귀
+  topic:
+  - 영화
+  - 학교
+  - 말투·대사
+  from:
+  - 친구
+  find:
+  - 선생이 학생 때림
+  - 부산 사투리 교실
+  - 아버지 직업 캐묻기
+  - 압박 질문
+  - 교실 따귀
+  - 담임 추궁
+  - 출신 따지기
+  - 학교 영화 명장면
+variants:
+- text: 내는 니 시다바리가?
+  note: 같은 영화의 다른 명대사
+  src: https://namu.wiki/w/%EC%B9%9C%EA%B5%AC%28%EC%98%81%ED%99%94%29
+  use: false
+- text: 느그 부모님 뭐하시노?
+  note: 조선일보 기사 제목. 아빠 찬스를 꼬집는 데 바꿔 씀
+  src: https://namu.wiki/w/%EB%8A%90%EA%B7%B8%20%EC%95%84%EB%B6%80%EC%A7%80%20%EB%AD%90%ED%95%98%EC%8B%9C%EB%85%B8
+  text_en: 느그 부모님 뭐하시노? (What do your parents do?)
+  note_en: Chosun Ilbo headline criticizing nepotism

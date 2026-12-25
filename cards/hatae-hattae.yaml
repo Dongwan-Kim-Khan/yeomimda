@@ -1,0 +1,121 @@
+id: hatae-hattae
+name:
+  ko: 하태핫태
+  en: Hatae-hattae
+aliases:
+- 하얗게 태우자 핫하게 태워
+kind: line
+origin:
+  region: kr
+  source: 오션월드 2016 TV-CF (지코 출연)
+  year: 2016
+  who: 지코
+  line: 하얗게 태우자 핫하게 태워
+  look: '''하얗게 태우자 핫하게 태워''의 줄임말 광고 멘트'
+  verified: checked
+  src: https://namu.wiki/w/%ED%95%98%ED%83%9C%ED%95%AB%ED%83%9C
+fetch:
+  query:
+  - 하태핫태 지코 오션월드
+  - 하얗게 태우자 핫하게 태워
+  urls:
+  - url: https://www.youtube.com/watch?v=A-zuY-_QcMk
+    start: '0:04.5'
+    end: '0:06.5'
+    note: 소노호텔앤리조트(공식) — 0:04.5 선글라스 쓴 지코 정면과 왼쪽 '하태핫태' 큰 자막(선명). 0:05.5 '하얗게 태우자', 0:06.0 '핫하게 태워' 문구 이어짐
+  local: null
+meaning: 열정적으로 즐기자는 광고 문구. 이후 유행어·밈으로 쓰임
+explain: '''하얗게 태우자 핫하게 태워''의 줄임말로, 오션월드 2016 TV-CF에서 지코가 한 광고 멘트. 열정적으로 즐기자고 할 때 쓰는 유행어가 됐다.'
+meaning_en: An ad slogan meaning 'let's enjoy it passionately' that later became a catchphrase and meme.
+emotion:
+- 신남
+- 열정
+use_when:
+- 여름·물놀이·불태우는 장면 자막
+- 열심히 하자는 의욕 컷
+- 종강 후 방학 첫날 불태우자고 외칠 때
+- 여름 바다에서 신나게 물장구칠 때
+- 시험 마지막 날 친구들과 신나게 놀러 갈 때
+use_when_en:
+- Captions for summer, water play or going all-out
+- Shots of being motivated to work hard
+- When you shout to burn it up on the first day of break
+- When you splash around happily at the summer beach
+- When you go party with friends after the last exam
+avoid:
+- 진지한 운동·성취 장면에 쓰기(광고 말투가 가벼움)
+- 광고 원본 영상·가수 얼굴을 쓰기
+- 2016년 여름 광고인데 새 밈처럼 소개하기
+avoid_en:
+- Serious workout or achievement scenes (the ad tone is too light)
+- Using the original ad footage or the singer's face
+- Introducing it as a new meme (it's a summer 2016 ad)
+swap:
+  keep:
+  - 원 문구
+  change:
+  - '''태우자'' 대상'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 여름·물놀이 컷에 한 줄로 올린다.
+  example:
+    situation: 종강 파티
+    text: 하얗게 태우자 핫하게 태워
+    situation_en: End-of-term party
+    text_en: Burn it all white, burn it hot
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 광고 영상 원본에 권리가 있어요. 문구만 쓰면 안전해요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 지코
+  - 하태경(별명 '하태핫태'의 주인공)
+  works:
+  - 오션월드 2016 TV-CF
+  situations:
+  - 열정
+  - 불태우기
+  - 물놀이
+  - 광고 문구
+  - 여름
+  - 놀기
+  see:
+  - 물놀이
+  - 수영장
+  - 물
+  - 광고
+  topic:
+  - 광고
+  - 여행
+  - 날씨·계절
+  from:
+  - 오션월드
+  find:
+  - 하얗게 태우자
+  - 핫하게 태워
+  - 여름 워터파크 광고
+  - 물놀이 광고 멘트
+  - 열정적으로 놀자
+  - 오션월드 광고
+  - 더운 날 광고
+  - 피서 광고 문구
+variants:
+- text: 노초가 제일 하태핫태
+  note: '디시 갤러리 글 제목: 제일 뜨겁다(잘나간다)는 뜻으로 씀'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=sls&no=1753584
+  best: true
+  text_en: 노초 is the most 하태핫태 (hot right now)
+  note_en: DC gallery title; means the hottest, most popular

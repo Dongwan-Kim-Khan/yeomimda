@@ -1,0 +1,114 @@
+id: jsa-chocopie
+name:
+  ko: 초코파이 배 찢어지게 먹을 수 있지 (JSA)
+  en: Choco Pie until your stomach bursts (JSA)
+aliases:
+- 공동경비구역 JSA 초코파이
+- 남조선 초코파이
+- 오경필 중사
+kind: scene
+origin:
+  source: 영화 공동경비구역 JSA (2000, 박찬욱 감독)
+  year: 2000
+  who: 오경필 중사 (배우 송강호)
+  line: 초코파이 배 찢어지게 먹을 수 있지.
+  look: 어두운 북측 초소 안에서 송강호가 초코파이를 입에 물고 정겨우면서도 묵직하게 미소 짓는 장면.
+  verified: checked
+  src: https://namu.wiki/w/%EA%B3%B5%EB%8F%99%EA%B2%BD%EB%B9%84%EA%B5%AC%EC%97%AD%20JSA
+  src2: https://ko.wikipedia.org/wiki/%EA%B3%B5%EB%8F%99%EA%B2%BD%EB%B9%84%EA%B5%AC%EC%97%AD_JSA
+fetch:
+  query:
+  - 공동경비구역 JSA 초코파이
+  - 송강호 초코파이 배 찢어지게
+  urls:
+  - url: https://www.youtube.com/watch?v=RyW8h_Ov5PQ
+    start: '0:57.7'
+    end: '1:01.5'
+    note: subs / mid
+  local: null
+meaning: 초코파이를 내세워 같이 가자고 꾀는 영화 대사
+explain: 영화 「공동경비구역 JSA」에서 남한 병사 이수혁이 북한군 중사 오경필에게 남쪽으로 내려오라고 떠보며 한 말이다. 간식을 잔뜩 먹을 수 있다는 것으로 상대를 꾀는 대사라, 먹을 것을 걸고
+  누군가를 데려오려 할 때 쓴다.
+meaning_en: A movie line tempting someone to come over by promising all the Choco Pies they can eat
+emotion:
+- 따뜻함
+- 먹방
+- 유쾌
+- 여유
+use_when:
+- 동아리 부원을 모으려고 치킨을 무한정 사 주겠다고 꾈 때
+- 야근하기 싫다는 동료를 탕비실 간식으로 붙잡을 때
+- 게임을 접은 친구를 야식 쏜다며 다시 불러들일 때
+- 이사 도와 달라며 짜장면과 탕수육을 약속할 때
+use_when_en:
+- When you lure club recruits with unlimited fried chicken
+- When you keep a coworker from leaving early with pantry snacks
+- When you bribe a friend back into the game with late-night food
+- When you promise a feast to get help moving
+avoid:
+- 정치적 조롱 과몰입
+avoid_en:
+- Getting carried away with political mockery
+swap:
+  keep:
+  - 초코파이 소품
+  - 담백한 북한 사투리 억양
+  change:
+  - 간식·보상 이름
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 상대를 꾀는 컷에 대사를 아래 자막으로 깔고, 상대가 정색하는 표정 컷을 1초 붙인다.
+  example:
+    situation: 시험 끝나고 편의점 털어 왔을 때
+    text: 초코파이 배 찢어지게 먹을 수 있지.
+    situation_en: Back from raiding the convenience store after exams
+    text_en: We can eat Choco Pies till we burst.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 원본에 저작권이 있으니 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 송강호
+  - 이병헌
+  - 신하균
+  works:
+  - 공동경비구역 JSA
+  situations:
+  - 간식
+  - 우정
+  - 보상
+  - 화해
+  - 군대
+  see:
+  - 초코파이
+  - 군인
+  - 초소
+  topic:
+  - 영화
+  - 군대
+  - 음식
+  from:
+  - 공동경비구역 JSA
+  - JSA
+  find:
+  - 초코파이 먹는 장면
+  - 초소에서 간식
+  - 배 찢어지게 먹다
+  - 간식으로 화해
+  - 군인이 웃는 장면
+  - 초코파이 한 입
+  - 따뜻한 군대 장면

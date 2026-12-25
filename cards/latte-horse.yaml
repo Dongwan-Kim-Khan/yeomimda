@@ -1,0 +1,117 @@
+id: latte-horse
+name:
+  ko: 라떼는 말이야
+  en: Latte is a horse (Back in my day)
+aliases:
+- Latte is horse
+- 라떼 드립
+- 라떼 화법
+- 나 때는 말이야 패러디
+kind: line
+origin:
+  region: kr
+  source: 온라인 커뮤니티·방송 유행어 (삼성생명 광고로 확산)
+  year: 2019
+  who: 온라인 이용자
+  line: 라떼는 말이야
+  look: 말 그림이 그려진 머그컵에 라떼를 담거나 커피와 말 사진을 나란히 붙여 보여 주는 연출
+  verified: web
+  src: https://namu.wiki/w/%EB%9D%BC%EB%96%BC%EB%8A%94%20%EB%A7%90%EC%9D%B4%EC%95%BC
+  src2: https://www.mk.co.kr/news/society/8782224
+fetch:
+  query:
+  - 라떼는 말이야 뜻
+  - Latte is horse
+  urls: []
+  local: null
+meaning: ‘나 때는 말이야’를 비꼰 꼰대 화법 농담
+explain: 윗사람이 옛날 경험을 꺼내며 훈계할 때 쓰는 말을 커피 라떼와 동물 말 발음으로 비튼 말놀이다. 2018년 끝자락부터 2019년 초 온라인에서 쓰이기 시작해 2019년 봄 배우 김병철이
+  나온 삼성생명 광고로 크게 알려졌다. 옛날 얘기를 시작하려는 상사나 친구를 웃기며 막거나 스스로 머쓱하게 운을 뗄 때 쓴다.
+meaning_en: A pun mocking the condescending Korean phrase 'back in my day' by turning it into 'latte is a horse.'
+emotion:
+- 비꼼
+- 웃김
+- 공감
+use_when:
+- 복학생 선배가 자기 신입생 시절 술자리를 길게 꺼낼 때
+- 팀 회의에서 상사가 예전 보고서 양식을 다시 꺼낼 때
+- 동생 앞에서 내가 중학생 때 쓰던 폰 얘기를 시작할 때
+- 알바 선임이 예전 마감 청소 속도를 자랑하려 할 때
+use_when_en:
+- When an older student starts rambling about freshman drinking nights
+- When a manager brings up the old report format during a meeting
+- When you catch yourself talking about your old middle school phone
+- When a senior part-timer brags about how fast they used to close the shop
+avoid:
+- 진지하게 조언을 구하는 후배와의 상담 자리
+- 실제 세대 갈등이나 나이 차별을 공격하는 댓글
+avoid_en:
+- Serious mentoring or advice talks with a junior
+- Comments attacking another generation out of genuine hostility
+swap:
+  keep:
+  - ‘나 때’ 대신 ‘라떼’로 비튼 말투
+  change:
+  - 뒤에 붙이는 옛날 경험담
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 말풍선이나 자막으로 가볍게 넣으면 된다. 컵에 라떼가 담긴 컷을 1초쯤 곁들여도 뜻이 바로 산다.
+  example:
+    situation: 신입 알바생한테 예전 포스기 얘기를 꺼내려는 순간
+    text: 라떼는 말이야… 아 죄송합니다
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 일상에서 흔히 쓰는 말놀이라 글이나 대사로 쓰기에는 부담이 거의 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김병철
+  works: []
+  situations:
+  - 훈계
+  - 세대차이
+  - 장난
+  - 머쓱함
+  see:
+  - 커피
+  - 머그컵
+  - 말 그림
+  topic:
+  - 광고
+  - 말투·대사
+  - 회사
+  - 학교
+  - 줄임말·신조어
+  from:
+  - 삼성생명 책임지는 인생금융
+  find:
+  - 나 때는 말이야 커피
+  - 라떼 이즈 홀스
+  - 꼰대 놀리는 말
+  - 말 그림 머그컵 광고
+  - 옛날 얘기 꺼낼 때 밈
+variants:
+- text: Latte is horse
+  note: 온라인 커뮤니티와 기사에서 영어 직역 농담으로 함께 쓰인 표현
+  src: https://www.mk.co.kr/news/society/8782224
+  text_en: Latte is horse
+  note_en: A joke literal translation used in online communities and news.
+- text: 라떼는 말이야. 말이야
+  note: 2019년 삼성생명 〈책임지는 인생금융〉 광고에서 김병철이 던진 대사
+  src: https://www.mk.co.kr/news/society/8782224
+  text_en: Latte is... horse
+  note_en: Kim Byung-chul's line in a 2019 Samsung Life ad.

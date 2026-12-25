@@ -1,0 +1,126 @@
+id: son-nun
+name:
+  ko: 손은 눈보다 빠르다
+  en: The hand is quicker than the eye
+aliases:
+- 평경장 손은 눈보다 빠르다
+kind: line
+origin:
+  region: kr
+  source: 타짜 (영화)
+  year: 2006
+  who: 평경장(백윤식)
+  line: 손은 눈보다 빠르다
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%ED%83%80%EC%A7%9C(%EC%98%81%ED%99%94)/%EB%AA%85%EB%8C%80%EC%82%AC
+  src2: null
+fetch:
+  query:
+  - 타짜 손은 눈보다 빠르다
+  urls:
+  - url: https://www.youtube.com/watch?v=A0vnonUyP5o
+    start: '0:49.5'
+    end: '0:53.0'
+    note: '영화 타짜(2006) 평경장(백윤식)이 고니에게 화투 기술을 가르치는 장면. 자막 대사: "손은 눈보다 빠르다"'
+  local: null
+meaning: 손기술이 눈을 속임
+explain: 영화 〈타짜〉에서 평경장이 하는 대사로, 손기술이 눈을 속인다는 말. 컷이 순식간에 지나가거나 칼질이 눈에 안 보일 만큼 빠른 순간에 쓴다.
+meaning_en: '"The hand is quicker than the eye" — sleight of hand fooling the eye.'
+emotion:
+- 자신감
+use_when:
+- 빠른 손동작·편집 컷
+- 편집에서 컷이 순식간에 지나가며 마술처럼 보일 때
+- 요리 영상에서 칼질이 눈에 안 보일 만큼 빠를 때
+- 마술사가 카드를 눈앞에서 바꿔치기할 때
+use_when_en:
+- Fast hand moves or edit cuts
+- When edit cuts flash by like a magic trick
+- When the knife work in a cooking video is too fast to see
+- When a magician swaps cards right before your eyes
+avoid:
+- 진짜 사기·소매치기를 가볍게 다루기
+- 영화 장면을 길게 쓰기(저작권)
+- 빠른 손동작 컷 없이 쓰기
+avoid_en:
+- Treating real fraud or pickpocketing lightly
+- Using a long film scene (copyright)
+- Using it without a shot of fast hand movement
+swap:
+  keep:
+  - 대사
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 빠른 손동작·편집 컷에 대사 그대로 얹는다. 무음.
+  example:
+    situation: 뷔페 접시에 빠르게 담기
+    text: 손은 눈보다 빠르다
+    situation_en: Loading a buffet plate fast
+    text_en: The hand is quicker than the eye
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 평경장
+  - 고니
+  works:
+  - 타짜(2006)
+  situations:
+  - 손기술
+  - 속임수
+  - 눈속임
+  - 마술
+  - 빠름
+  - 도박
+  - 타짜
+  - 사기
+  see:
+  - 손
+  - 카드
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 타짜
+  find:
+  - 손기술 속임수
+  - 도박 영화 대사
+  - 빠른 손놀림
+  - 화투 치는 장면
+  - 눈속임
+  - 타짜 명대사
+  - 도박꾼 대사
+variants:
+- text: 손은 눈보다 빠르다! 대도 송지효!
+  note: '런닝맨 클립 쇼츠 제목: 송지효가 몰래 집어 간 장면에 붙임'
+  src: https://www.youtube.com/watch?v=KlhLYXRt2K8
+  best: true
+  text_en: The hand is quicker than the eye! Master thief Song Ji-hyo!
+  note_en: 'Running Man clip title: Song Ji-hyo sneaking something away'
+- text: 손은 눈보다 빠르다는걸 증명하는 마술사
+  note: 마술 영상 제목
+  src: https://www.youtube.com/watch?v=TOdA_wb8Zas
+  text_en: A magician proving the hand is quicker than the eye
+  note_en: Magic video title
+- text: 분명 손은 눈보다 빠르다 했는데.. 😿
+  note: '유튜브 쇼츠 제목: 손이 느려 실패한 상황에 비틀어 씀'
+  src: https://www.youtube.com/watch?v=7_srEIpOUIE
+  text_en: They did say the hand is quicker than the eye.. 😿
+  note_en: Shorts title; twisted for failing with slow hands

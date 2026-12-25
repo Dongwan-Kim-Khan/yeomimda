@@ -1,0 +1,111 @@
+id: i-am-groot
+name:
+  ko: 아이 엠 그루트
+  en: I Am Groot
+aliases:
+- I am Groot
+- 나는 그루트다
+kind: scene
+origin:
+  region: global
+  source: 가디언즈 오브 갤럭시 (영화)
+  year: 2014
+  who: 그루트(빈 디젤 목소리)
+  line: I am Groot.
+  look: 나무 외계인 그루트가 팔을 뻗고 입을 크게 벌려 소리치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EA%B7%B8%EB%A3%A8%ED%8A%B8(%EB%A7%88%EB%B8%94%20%EC%8B%9C%EB%84%A4%EB%A7%88%ED%8B%B1%20%EC%9C%A0%EB%8B%88%EB%B2%84%EC%8A%A4)
+  src2: https://knowyourmeme.com/memes/i-am-groot
+fetch:
+  query:
+  - I am Groot Guardians of the Galaxy
+  - 아이 엠 그루트
+  - 그루트 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=z8Aorsnrq7M
+    start: '0:31.2'
+    end: '0:35.8'
+    note: Marvel Entertainment — 그루트가 'I am Groot'라고 말하고 크게 포효하는 공식 모음 영상 구간
+  local: null
+meaning: 차마 하기 힘든 말을 이 대사 하나로 대신하는 표현
+explain: '영화 〈가디언즈 오브 갤럭시〉의 나무 캐릭터 그루트가 억양만 바꿔 되풀이하는 대사다. 국내에서는 2018년 〈어벤져스: 인피니티 워〉 무렵 욕이나 하기 곤란한 말을 ''아이 엠 그루트''로
+  바꿔 적는 드립이 한때 유행했다. 속마음을 돌려 말할 때 쓴다.'
+meaning_en: Groot's only spoken line from Guardians of the Galaxy; in Korean online culture it also stands in for
+  censored insults or unspoken complaints.
+emotion:
+- 유머
+- 억눌린 분노
+- 풍자
+use_when:
+- 조별 과제에서 무임승차한 팀원에게 하고 싶은 말을 삼킬 때
+- 단톡방에서 욕 대신 점잖은 척 감정을 표현하고 싶을 때
+- 친구가 뻔한 거짓말을 해서 속마음을 돌려 말하고 싶을 때
+- 회사 회의에서 억지 요구를 듣고 표정 관리를 할 때
+use_when_en:
+- When holding back what you really want to say to a freeloading teammate
+- When you want to vent in a group chat without swearing
+- When a friend tells an obvious lie and you react sarcastically
+- When keeping a straight face through an unreasonable request at work
+avoid:
+- 특정인을 겨냥한 실제 비방이나 욕설의 우회 수단
+- 상업 광고나 영상에 영화 장면을 허락 없이 삽입하는 경우
+avoid_en:
+- Bypassing defamation rules to attack a real individual
+- Inserting the copyrighted movie clip into commercial ads without permission
+swap:
+  keep:
+  - 단 세 단어만 고집하는 말투
+  - 듣는 사람이 큰 의미처럼 과장해 해석하는 리액션
+  change:
+  - 속으로 삼킨 불만의 내용
+  - 주변의 해석 자막
+edit:
+  layout: hero
+  sec: 4.5
+  audio: original
+  note: 4초 안팎으로 외치는 장면만 끊어 넣고, 바로 다음 컷에 '어떻게 그런 말을...' 같은 자막을 붙인다.
+  example:
+    situation: 발표 하루 전에 자료를 다 갈아엎자는 팀장의 카톡을 봤을 때
+    text: 아이 엠 그루트
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 마블 영화 장면과 대사라 저작권은 디즈니·마블 스튜디오에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 그루트
+  - 빈 디젤
+  works:
+  - 가디언즈 오브 갤럭시
+  situations:
+  - 참기
+  - 속마음
+  - 티키타카
+  - 불만
+  see:
+  - 나무 캐릭터
+  - 외침
+  - 영화 장면
+  topic:
+  - 영화
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 가디언즈 오브 갤럭시
+  - 마블
+  find:
+  - 하고 싶은 말 대신 그루트
+  - 나무 인간 한마디 짤
+  - 마블 메모장 드립
+  - I am Groot

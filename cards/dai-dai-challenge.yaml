@@ -1,0 +1,133 @@
+id: dai-dai-challenge
+name:
+  ko: Dai Dai 월드컵 댄스
+  en: null
+aliases:
+- Dai Dai 챌린지
+- 저지댄스
+- 축구댄스
+- 월드컵 챌린지
+kind: format
+origin:
+  region: global
+  source: 북중미 월드컵의 공식 노래 'Dai Dai'(Shakira·Burna Boy) 뮤직비디오
+  note: 경기 결과에 따라 표정과 동작을 바꾸는 전환 영상으로도 만든다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/136
+  src2: https://namu.wiki/w/2026%20FIFA%20%EC%9B%94%EB%93%9C%EC%BB%B5
+fetch:
+  query:
+  - Dai Dai 월드컵 댄스
+  urls:
+  - url: https://www.youtube.com/watch?v=fcnDmrtj6Sk
+    start: '3:32.5'
+    end: '3:42.0'
+    note: shakiraVEVO(공식) — Shakira 공식 'Dai Dai (Official Video)'(4:01). 3:12쯤부터 판자촌 세트와 축구장 군무가 나옴.
+  local: null
+meaning: 응원 유니폼을 입고 추는 2026 월드컵 공식곡 춤
+explain: 샤키라와 버나 보이가 부른 2026 월드컵 공식곡 'Dai Dai'의 뮤직비디오 안무에서 나왔다. 유니폼이나 응원 색을 맞춰 입고 후렴의 골반과 팔 동작을 따라 한다. 대회 기간에 응원하는
+  팀을 뽐낼 때 쓴다.
+meaning_en: 'Global dance challenge: wear a jersey and copy the chorus moves of Shakira and Burna Boy''s 2026 World
+  Cup song.'
+emotion:
+- 응원
+- 축제
+use_when:
+- 우리 팀 골이 터져 거실에서 같이 뛰며 환호할 때
+- 치킨을 시켜 놓고 친구들과 새벽 경기를 기다릴 때
+- 유니폼을 맞춰 입고 광장에서 다 같이 춤출 때
+- 학교 체육대회에서 반 티를 입고 기세를 올릴 때
+use_when_en:
+- When your team scores and the living room erupts
+- When you wait for a dawn match with chicken and friends
+- When you dance in matching jerseys in the plaza
+- When your class shirts hype up sports day
+avoid:
+- 월드컵 공식곡 저작권을 확인하지 않고 공모전·광고에 쓰기
+- 유니폼·응원 색 없이 평범한 옷으로 쓰기
+- 특정 국가·팀을 비하하는 연출
+avoid_en:
+- Contest entries or ads (official World Cup song copyright)
+- Doing it in plain clothes, without a jersey or team colors
+- Staging it to put down a country or team
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 후렴 동작을 하다 손으로 화면을 가리는 순간 다른 나라 유니폼으로 갈아입은 컷을 잇는다.
+  example:
+    situation: 과잠 입고 찍는 월드컵 챌린지
+    text: Dai Dai 과잠 ver.
+    situation_en: World Cup challenge in varsity jackets
+    text_en: Dai Dai, varsity-jacket ver.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-5
+risk:
+  level: high
+  note: 월드컵 공식곡이라 노래에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 샤키라
+  - 버나 보이
+  works:
+  - 2026 FIFA 월드컵 공식곡 Dai Dai
+  situations:
+  - 월드컵
+  - 응원
+  - 유니폼
+  - 축구
+  - 댄스
+  - 여행
+  - 체육대회
+  see:
+  - 춤
+  - 축구
+  - 유니폼
+  topic:
+  - 춤
+  - 축구
+  - 틱톡 챌린지
+  - 노래
+  from:
+  - 월드컵
+  - FIFA 월드컵
+  find:
+  - 월드컵 노래 춤
+  - 유니폼 입고 춤
+  - 축구 유니폼 챌린지
+  - 후렴 안무 따라하기
+  - 샤키라 노래
+  - 월드컵 공식곡
+  - 축구 응원 댄스
+  - 저지 입고 추는 춤
+variants:
+- text: 가보자⚽️ DaiDai🔥Shakira BurnaBoy Dance
+  note: 한국 계정의 Dai Dai 댄스 쇼츠 제목
+  src: https://www.youtube.com/shorts/4dFI9LP8a4k
+  best: true
+  text_en: Let's go⚽️ DaiDai🔥Shakira BurnaBoy Dance
+  note_en: Title of a Korean account's Dai Dai dance Shorts
+- text: Pick your team! 🔥👉 | Follow Me | Dai Dai Dance Challenge
+  note: 응원 팀 고르기 식 Dai Dai 챌린지 쇼츠 제목
+  src: https://www.youtube.com/shorts/XG7a19PUtzk
+  note_en: 'Shorts title: Dai Dai challenge, pick-your-team style'
+- text: 'Expectation vs. Reality: Dai Dai Dance Challenge! 😂'
+  note: 기대 vs 현실 형식으로 Dai Dai 안무를 따라 한 쇼츠 제목
+  src: https://www.youtube.com/shorts/UYuNkcDiOng
+  note_en: 'Shorts title: Dai Dai dance, expectation vs reality'

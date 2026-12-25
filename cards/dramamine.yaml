@@ -1,0 +1,110 @@
+id: dramamine
+name:
+  ko: Dramamine
+  en: Dramamine (Hopeless Core Audio)
+aliases:
+- Flawed Mangoes Dramamine
+- Hopeless Core
+- 호프리스코어
+kind: sound
+origin:
+  region: global
+  source: Flawed Mangoes의 연주곡 'Dramamine'
+  year: 2024
+  who: Flawed Mangoes
+  line: null
+  look: 우울하고 몽환적인 기타 연주곡을 실패·체념 영상 위에 얹는 편집 형식
+  verified: checked
+  src: https://knowyourmeme.com/memes/hopeless-core
+  src2: https://www.youtube.com/watch?v=UeSDvg5xsWI
+fetch:
+  query:
+  - Flawed Mangoes Dramamine
+  - hopeless core music
+  urls:
+  - url: https://www.youtube.com/watch?v=UeSDvg5xsWI
+    start: '0:00.0'
+    end: '0:08.0'
+    note: 〈Dramamine〉 공식 비주얼라이저 도입부 연주 구간
+  local: null
+meaning: 답 없는 실패 영상을 감동적으로 포장하는 반어 배경음악
+explain: Flawed Mangoes의 연주곡 〈Dramamine〉이다. 2024년 11월 틱톡에서, 희망을 주는 'Hopecore' 영상을 뒤집은 'Hopeless Core' 편집에 이 곡이 자주
+  깔리며 밈 배경음악이 됐다. 의욕 꺾이는 말이나 엉망인 실수를 괜히 감동적인 장면처럼 꾸밀 때 쓴다.
+meaning_en: An atmospheric instrumental by Flawed Mangoes paired with 'Hopeless Core' TikTok edits that present
+  dismal failures in a mock-inspirational style.
+emotion:
+- 허무
+- 체념
+- 반어
+- 웃김
+use_when:
+- 시험을 완전히 망치고 캠퍼스 하늘만 멍하니 올려다보는 릴스를 만들 때
+- 야식을 안 먹겠다던 다짐이 30분 만에 깨진 장면을 장엄하게 편집할 때
+- 회사 점심시간에 쏟은 커피 잔을 느린 화면으로 보여 줄 때
+- 자취방 설거지 더미를 감성 브이로그처럼 포장할 때
+use_when_en:
+- When filming yourself staring blankly at the campus sky after bombing an exam
+- When dramatically editing the moment your 'no late-night snacks' vow broke 30 minutes later
+- When playing a slow-motion shot of coffee spilled on your desk at work
+- When framing a mountain of unwashed dishes like an aesthetic vlog
+avoid:
+- 실제 우울·자해 등 무거운 사연을 가볍게 희화화하는 영상
+- 상업 광고에 음원 사용 허가 없이 그대로 삽입하는 경우
+avoid_en:
+- Videos trivializing serious depression or self-harm
+- Commercial ads using the copyrighted track without licensing
+swap:
+  keep:
+  - 잔잔하게 고조되는 몽환적 기타 선율
+  - 참혹한 현실과 감성적인 편집의 대비
+  change:
+  - 체념하거나 실패한 일상 클립
+edit:
+  layout: audio_only
+  sec: 8.0
+  audio: original
+  note: 헛웃음 나는 실패 장면이 끝난 뒤 1초 정지하고 기타 파트가 커지는 지점을 맞춘다.
+  example:
+    situation: 월세 내고 통장 잔고 4,200원 남았을 때 감성 브이로그 컷
+    text: '#hopelesscore'
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2024-11
+risk:
+  level: high
+  note: 상업 발매 음원이라 저작권은 Flawed Mangoes와 음원사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Flawed Mangoes
+  works:
+  - Dramamine
+  situations:
+  - 체념
+  - 실패
+  - 반어
+  - 감성 편집
+  see:
+  - 느린 화면
+  - 어두운 분위기
+  - 틱톡 편집
+  topic:
+  - 영어권 밈
+  - 노래
+  - 효과음
+  - 틱톡 챌린지
+  from:
+  - Flawed Mangoes
+  - 틱톡
+  find:
+  - 호프리스코어 배경음악
+  - 망한 상황 감성 브금
+  - Flawed Mangoes 기타곡
+  - hopeless core 브금

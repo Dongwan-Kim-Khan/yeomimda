@@ -1,0 +1,121 @@
+id: mission-impossible
+name:
+  ko: 미션 임파서블 테마
+  en: Mission Impossible theme
+aliases:
+- 미션 임파서블 메인 테마
+- Mission Impossible Main Theme
+- 미임 테마
+- 첩보 영화 BGM
+kind: sound
+origin:
+  region: global
+  source: 미션 임파서블 메인 테마 (랄로 쉬프린 작곡, TV 시리즈 → 1996 영화가 계승)
+  year: null
+  who: Lalo Schifrin
+  line: null
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EB%AF%B8%EC%85%98%20%EC%9E%84%ED%8C%8C%EC%84%9C%EB%B8%94(%EC%98%81%ED%99%94)
+  src2: null
+fetch:
+  query:
+  - Mission Impossible theme
+  urls:
+  - url: https://www.youtube.com/watch?v=O07WucFwdq8
+    start: '0:00.0'
+    end: '0:10.0'
+    note: 'Lalo Schifrin - Topic(공식) — ''Lalo Schifrin - Topic''(자동 생성 공식 토픽 채널) ''Mission: Impossible''.'
+  - url: https://www.myinstants.com/en/instant/mission-impossible-theme-short/
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 5/4박자 - 침투·잠입 장면
+explain: 랄로 쉬프린이 작곡한 〈미션 임파서블〉 메인 테마. 5/4박자 곡으로 TV 시리즈에서 1996년 영화로 이어졌고, 몰래 침투하거나 잠입하는 장면에 쓴다.
+meaning_en: The Mission Impossible theme (5/4 time) — for sneaking and infiltration scenes.
+emotion:
+- 긴장
+- 잠입
+- 첩보
+use_when:
+- 카메라 몰래 가는 컷
+- '''임무'' 자막 컷'
+- 도입 퀘스트 카운트다운
+use_when_en:
+- Sneaking past the camera
+- '''Mission'' caption shots'
+- An opening quest countdown
+avoid:
+- 테마 음악을 길게 틀기(저작권)
+- 학교·공모전 제출 영상(음원·영화 저작권)
+- 잠입·임무 상황이 아닌 곳에 쓰기
+avoid_en:
+- Playing the theme long
+- School or contest videos (music and film copyright)
+- Scenes that are not sneaking or a mission
+swap:
+  keep:
+  - 5박 리듬 1~4마디
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 1~4마디(5박 리듬) 안쪽만 빌려 잠입 컷에 깐다. 원음 -12~-6dB, 첫 음을 컷 첫 박에.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 원곡과 영화 음원에 저작권이 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 랄로 쉬프린
+  - 대니 엘프먼
+  - U2
+  - 톰 크루즈
+  works:
+  - 미션 임파서블(1996 영화)
+  - Mission Impossible - Main Theme
+  situations:
+  - 잠입
+  - 첩보
+  - 몰래 하기
+  - 임무 시작
+  - 긴장감
+  - 살금살금
+  - 작전 개시
+  see:
+  - 스파이
+  topic:
+  - 영화
+  - 효과음
+  - 노래
+  from:
+  - 미션 임파서블
+  find:
+  - 잠입 음악
+  - 스파이 배경음
+  - 5박자 테마
+  - 첩보 작전 소리
+  - 몰래 움직일 때
+  - 긴장되는 음악
+  - 도둑 같은 장면
+  - 비밀 작전 음악
+variants:
+- text: 와 테슬라 데이장 차트 미션임파서블;;
+  note: '디시 나스닥 갤 글 제목: 아슬아슬한 주가 차트를 미션 임파서블에 빗댐'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=nasdaq&no=513324
+  best: true
+  text_en: Wow, Tesla's daytime chart is 미션임파서블 (Mission Impossible);;
+  note_en: DC Inside Nasdaq board title; a nail-biting stock chart

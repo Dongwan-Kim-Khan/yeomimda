@@ -1,0 +1,131 @@
+id: they-dont-know
+name:
+  ko: 파티 구석 워작 (그들은 모르지)
+  en: They Don't Know
+aliases:
+- I Wish I Was At Home
+- They don't know
+- 파티 구석남
+- 아무도 모르지
+kind: image
+origin:
+  region: global
+  source: 유머 사이트 Sad and Useless (2009 원형) + 2020 Twitter/Reddit 재유행
+  year: 2009
+  who: 구석에 서서 음료 든 Wojak (Feels Guy)
+  line: They don't know...
+  look: 파티에서 춤추는 커플들을 등지고 왼쪽 구석에 컵 들고 뾰루퉁 서 있는 단순 흑백 선화 워작.
+  verified: web
+  src: https://knowyourmeme.com/memes/i-wish-i-was-at-home-they-dont-know
+  src2: https://imgflip.com/meme/284929871/They-dont-know
+fetch:
+  query:
+  - They don't know meme template
+  - 파티 구석 워작 짤
+  urls:
+  - url: https://imgflip.com/meme/284929871/They-dont-know
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/4pn1an.png
+  page: https://imgflip.com/meme/284929871/They-dont-know
+  file: cache/_templates/they-dont-know.png
+  size:
+  - 671
+  - 673
+  blank: true
+  animated: false
+  boxes:
+  - name: 구석 남자 속마음
+    x: 0.32
+    y: 0.02
+    w: 0.66
+    h: 0.2
+    style: dark
+    align: center
+    valign: middle
+  caption: null
+  note: 흰 바탕 선화 빈 틀. 인물은 왼쪽 구석에 서 있음.
+meaning: 파티 구석에서 혼자 속으로 우쭐대는 그림
+explain: 춤추는 사람들을 등지고 구석에서 컵을 든 워작 그림이다. 2009년에 나온 원형이 2020년 해외에서 다시 유행했다. 아무도 관심 없는 내 자랑거리를 혼자 곱씹으며 '쟤들은 모르겠지'
+  할 때 쓴다.
+meaning_en: A drawing of a loner at a party privately feeling superior
+emotion:
+- 외로움
+- 뿌듯함
+- 자조
+- 웃김
+use_when:
+- 술자리 구석에서 나만 게임 랭킹 상위권인 걸 떠올릴 때
+- 다들 과제 얘기하는데 나 혼자 벌써 제출해 둔 걸 속으로 뿌듯해할 때
+- 회식 자리에서 사실 내 부계정 글이 인기글인 걸 숨기고 있을 때
+- 결혼식장에서 신랑이 내 옛날 팀원이었던 걸 혼자만 알 때
+use_when_en:
+- When you stand in the corner thinking about your high game rank
+- When everyone talks about the assignment and you already handed it in
+- When nobody at the work dinner knows your side account went viral
+- When only you know the groom used to be your teammate
+avoid: []
+swap:
+  keep:
+  - 파티 무리와 동떨어진 구석 워작 구도
+  change:
+  - 상단/말풍선 속 '그들은 ~라는 걸 모르지' 문구
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 시끌벅적한 모임 컷 뒤에 구석에 선 내 모습을 멈추고 머리 위에 '쟤들은 모르겠지…'를 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 쟤들은 내가 만갤에 멋진 친구가 있는 줄 모르겠지
+  note: 디시 만화 갤러리 글 제목(2026). 파티 구석 짤의 속말 꼴 그대로 씀
+  src: https://gall.dcinside.com/board/view/?id=comic_new6&no=6864137
+  best: true
+  text_en: They don't know I have a cool friend on the comics board
+  note_en: DC comics board post title (2026)
+- text: They don't know I gutted 40 goblins before coming here
+  note: 'Know Your Meme 예시 갤러리: 파티 구석 사람 머리 위 말풍선 글'
+  src: https://knowyourmeme.com/memes/i-wish-i-was-at-home-they-dont-know
+  note_en: 'Know Your Meme gallery: thought bubble over guy in party corner'
+- text: They don't know I'm mildly popular on left twitter
+  note: 2020-11 트위터에서 2020년 재유행 때 쓴 글
+  src: https://knowyourmeme.com/memes/i-wish-i-was-at-home-they-dont-know
+  note_en: 'Know Your Meme example: tweet from the 2020 revival, 2020-11'
+- text: 'Introverts be like: When your mom forces you to go to the party'
+  note: imgflip 'They don't know' 인기 짤 글자(엄마가 파티 억지로 보낸 내향인)
+  src: https://imgflip.com/meme/284929871/They-dont-know
+  note_en: imgflip 'They don't know' top text (introvert sent by mom)
+labels:
+  see:
+  - 컵
+  - 파티
+  topic:
+  - 표정 짤
+  - 인터넷 문화
+  - 영어권 밈
+  find:
+  - 파티 구석 사람
+  - 아싸 짤
+  - 혼자 서 있는 사람
+  - 흑백 선화 파티
+  - 속으로만 생각
+  - 구석에서 혼자
+  - 아무도 모르는 우월감
+  - 컵 든 구석 남자

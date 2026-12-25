@@ -1,0 +1,117 @@
+id: polyester-meme
+name:
+  ko: 폴리에스터
+  en: null
+aliases:
+- 폴리에스터 에딧
+- Polyester Edit
+- 폴리에스터 라이프스타일
+- 폴리에스터 같다
+kind: line
+origin:
+  region: global
+  source: 미국 영상 편집 커뮤니티의 '폴리에스터 에딧'이라는 혹평, 2026년 8월 무렵 확산
+  note: 비단이나 면 같은 천연 섬유와 견줘 가짜 같다는 뜻이며, 국내에는 2026년 8월 언론 보도로 알려졌다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/172
+fetch:
+  query:
+  - 폴리에스터
+  urls: []
+  local: null
+meaning: 싸구려 티 나는 가짜 같음을 비꼬는 말
+explain: 미국 영상 편집 커뮤니티에서 성의 없고 조잡한 편집을 '폴리에스터 에딧'이라고 깎아내리던 데서 나왔다. 값싼 합성섬유에 빗댄 말이다. 사람이나 생활 방식이 그럴듯하게 꾸몄지만 어딘가 싸
+  보일 때 쓴다.
+meaning_en: Slang for something that feels fake and cheap
+emotion:
+- 조롱
+- 싸구려
+use_when:
+- 감성 브이로그에서 억지로 꾸민 티가 날 때
+- 인스타에서 연출한 티가 역력한 사진을 봤을 때
+- 쿨한 척 꾸민 말투가 오히려 어색하게 들릴 때
+- 유행 지난 효과를 잔뜩 넣은 영상을 볼 때
+use_when_en:
+- When a moody vlog is clearly staged
+- When you spot an obviously posed photo on Instagram
+- When someone's cool act sounds awkward instead
+- When a video is stuffed with dated effects
+avoid:
+- 실제 사람의 외모·옷차림을 조롱하기
+- 형용사처럼 쓰지 않고 낱말만 던지기
+- 억지 꾸밈이 보이지 않는 컷에 쓰기
+avoid_en:
+- Mocking a real person's looks or clothes
+- Throwing out the bare word instead of using it like an adjective
+- Using it on a shot where no forced styling is visible
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 한껏 꾸민 장면을 보여 준 뒤 어색한 부분을 확대하고 '폴리에스터'라는 상표 라벨 모양 자막을 붙인다.
+  example:
+    situation: 억지로 꾸민 감성 브이로그
+    text: 폴리에스터 에딧
+    situation_en: A forced-aesthetic vlog
+    text_en: Polyester edit
+tts:
+  ok: true
+  read: 너 좀 / **폴리에스터** / 같다~
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-8
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 나무위키 2026년 인터넷 밈 분류(Polyester Edit 등재)
+  situations:
+  - 싼티
+  - 허세
+  - 조잡한 편집
+  - 억지 고급
+  - 조롱
+  - 인테리어
+  - 명품 도배
+  topic:
+  - 줄임말·신조어
+  find:
+  - 성의 없는 편집
+  - 조잡한 영상
+  - 가짜 같은 느낌
+  - 억지로 꾸민 티
+  - 합성섬유
+  - 싸구려 편집
+  - 티 나는 가짜
+  - 편집자 조롱
+variants:
+- text: 폴리에스터 라이프스타일
+  note: 틱톡 댓글, 꾸며낸 듯한 일상 영상에 (기사 인용)
+  text_en: polyester lifestyle
+  note_en: TikTok comment on a too-perfect routine (quoted in news)
+  src: https://view.asiae.co.kr/article/2026081908540476489
+  best: true
+- text: 폴리에스터 스파이더맨 편집
+  note: 뻔한 영화 짜깁기 영상을 부른 말 (기사 인용)
+  text_en: polyester Spider-Man edit
+  note_en: What users called a cheesy movie edit (news)
+  src: https://www.kmib.co.kr/article/view.asp?arcid=9000004045
+- text: 폴리에스터 호날두
+  note: 비슷하게 만든 호날두 영상의 제목 (기사 인용)
+  text_en: polyester Ronaldo
+  note_en: Title of a similar Ronaldo edit (news)
+  src: https://www.kmib.co.kr/article/view.asp?arcid=9000004045

@@ -1,0 +1,114 @@
+id: museun-mayak
+name:
+  ko: 무슨 마약하시길래 이런 생각을 했어요?
+  en: What were you guys smokin'?
+aliases:
+- 무슨 마약을 하셨길래 이런 생각을 하셨어요
+- 무슨 마약하시길래
+- What were you guys smokin
+kind: scene
+origin:
+  region: global
+  source: 애니메이션 〈심슨 가족〉 시즌 8 14화 (The Itchy & Scratchy & Poochie Show)
+  year: 1997
+  who: 오토 만(Otto Mann)
+  line: 무슨 마약하시길래 이런 생각을 했어요?
+  look: 헤드셋을 낀 버스 기사 오토 만이 녹음실에서 대본을 읽다 비웃듯 제작진을 쳐다보는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%AC%B4%EC%8A%A8%20%EB%A7%88%EC%95%BD%ED%95%98%EC%8B%9C%EA%B8%B8%EB%9E%98%20%EC%9D%B4%EB%9F%B0%EC%83%9D%EA%B0%81%EC%9D%84%20%ED%96%88%EC%96%B4%EC%9A%94%3F
+  src2: http://www.simpsonsarchive.com/episodes/4F12.html
+fetch:
+  query:
+  - 심슨 무슨 마약하시길래
+  - Simpsons What were you guys smokin
+  urls:
+  - url: https://www.youtube.com/watch?v=lCmX1XAsjsM
+    start: '0:09.7'
+    end: '0:15.3'
+    note: 〈심슨 가족〉 오디션에서 오토가 제작진에게 대사를 묻고 '로티세리 치킨' 답을 듣는 장면
+  local: null
+meaning: 상식을 벗어난 기괴하거나 황당한 아이디어에 던지는 반문
+explain: 1997년 미국 애니메이션 〈심슨 가족〉 시즌 8 14화에서 새 캐릭터 푸치의 오디션 대본을 읽은 버스 기사 오토 만이 한 대사다. 원문은 'What were you guys smokin'
+  when you came up with that?'이고, EBS 더빙판은 '대체 뭘 먹고 이런 멍청한 생각을 해냈어요?'로 순화됐다. 너무 병맛이거나 기발한 발상에 비아냥 반, 감탄 반으로 쓴다.
+meaning_en: A reaction quote from The Simpsons season 8 episode 14, used whenever an idea is wildly bizarre or hilariously
+  unhinged.
+emotion:
+- 황당
+- 비아냥
+- 감탄
+use_when:
+- 상상을 뛰어넘는 병맛 광고나 괴작 굿즈를 발견했을 때
+- 친구가 말도 안 되는 사업 아이디어나 데이트 계획을 진지하게 말할 때
+- 게임 업데이트 패치 노트에 이해 못 할 밸런스 조정이 떴을 때
+- 기상천외한 조별 과제 주제를 발표장에서 처음 들었을 때
+use_when_en:
+- When seeing an unhinged commercial or bizarre piece of merchandise
+- When a friend pitches a wildly unrealistic business idea with a straight face
+- When game patch notes introduce a completely baffling balance change
+- When hearing an absurd group project topic for the first time
+avoid:
+- 실제 마약 범죄·투약 보도나 피해 관련 콘텐츠
+- 특정 개인을 상대로 마약 복용 의혹을 사실처럼 암시하는 글
+avoid_en:
+- Real drug crime news or addiction-related posts
+- Implying a real person actually uses illegal drugs
+swap:
+  keep:
+  - 대본이나 기획안을 보며 황당하게 되묻는 어조
+  change:
+  - 놀라거나 비아냥거리는 대상
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 황당한 결과물을 먼저 보여 준 뒤 오토가 질문하고 제작진이 답하는 5.6초 컷을 바로 이어 붙인다.
+  example:
+    situation: 민트초코에 탕후루를 올린 신메뉴 광고를 봤을 때
+    text: 무슨 마약하시길래 이런 생각을 했어요?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 해외 TV 애니메이션 장면이라 영상·음원 저작권은 원작사에 있고 마약 표현 심의도 주의해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 오토 만
+  works:
+  - 심슨 가족
+  - The Simpsons
+  situations:
+  - 황당
+  - 병맛
+  - 감탄
+  - 기획
+  see:
+  - 노란 피부
+  - 헤드셋
+  - 대본
+  - 녹음실
+  topic:
+  - 애니·만화
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 심슨 가족
+  find:
+  - 심슨 버스 기사 오디션 짤
+  - 대체 뭘 먹고 이런 생각
+  - 로티세리 치킨 심슨 대사
+  - 약빤 기획 반응 짤
+variants:
+- text: 대체 뭘 먹고 이런 멍청한 생각을 해냈어요?
+  note: 〈심슨 가족〉 EBS 한국어 더빙판의 순화 대사
+  src: https://namu.wiki/w/%EB%AC%B4%EC%8A%A8%20%EB%A7%88%EC%95%BD%ED%95%98%EC%8B%9C%EA%B8%B8%EB%9E%98%20%EC%9D%B4%EB%9F%B0%EC%83%9D%EA%B0%81%EC%9D%84%20%ED%96%88%EC%96%B4%EC%9A%94%3F
+  text_en: What on earth were you eating to come up with something this dumb?
+  note_en: The softened line used in the Korean EBS broadcast dub

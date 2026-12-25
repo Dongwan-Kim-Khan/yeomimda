@@ -1,0 +1,115 @@
+id: kungkungtta
+name:
+  ko: 쿵쿵따
+  en: Kungkungtta (3-syllable word chain game)
+aliases:
+- 공포의 쿵쿵따
+- 쿵쿵따리 쿵쿵따
+- MC대격돌 쿵쿵따
+kind: format
+origin:
+  region: kr
+  source: KBS 2TV 〈슈퍼TV 일요일은 즐거워〉 (2002)
+  year: 2002
+  who: 강호동, 유재석, 이휘재, 김한석
+  line: 쿵쿵따리 쿵쿵따
+  look: 네 박자 리듬에 맞춰 출연자들이 세 글자 단어로 끝말잇기를 주고받는 예능 게임
+  verified: checked
+  src: https://namu.wiki/w/%EC%BF%B5%EC%BF%B5%EB%94%B0
+  src2: https://www.joongang.co.kr/article/4389814
+fetch:
+  query:
+  - 공포의 쿵쿵따
+  - 쿵쿵따 레전드
+  urls:
+  - url: https://www.youtube.com/watch?v=HUrIlxR8CEw
+    start: '0:07.8'
+    end: '0:12.6'
+    note: 'KBS Entertain: 깔깔티비 — ''공포의 쿵쿵따'' 타이틀과 강호동·이휘재·유재석·김한석 오프닝 장면'
+  local: null
+meaning: 박자에 맞춰 세 글자 단어로 끝말잇기를 하는 국민 예능 게임
+explain: 2002년 KBS 2TV 〈슈퍼TV 일요일은 즐거워〉의 'MC대격돌 - 공포의 쿵쿵따' 코너로 크게 유행했다. '쿵쿵따리 쿵쿵따' 박자에 맞춰 세 글자 단어로 끝말잇기를 하고, 막히면
+  벌칙을 받는다. MT에서 놀 때나 그 시절 예능을 흉내 낼 때 쓴다.
+meaning_en: A wildly popular 2002 KBS variety show game where players chain 3-syllable Korean words to a rhythmic
+  'kung-kung-tta' beat or face penalties.
+emotion:
+- 긴장
+- 신남
+- 추억
+- 승부욕
+use_when:
+- 대학교 MT나 동아리 술자리에서 다 같이 할 말 게임을 찾을 때
+- 친구끼리 심심할 때 차 안이나 지하철에서 끝말잇기 대결을 벌일 때
+- 유튜브 예능에서 출연진에게 빠른 순발력 벌칙 게임을 시킬 때
+- 2000년대 초반 예능 추억을 떠올리며 복고 콘셉트 영상을 찍을 때
+use_when_en:
+- When picking a quick group party game at a college retreat or club gathering
+- When killing time with friends playing a fast word-chain match on a road trip
+- When adding a rapid-fire penalty round to a YouTube variety show
+- When filming a nostalgic early-2000s Korean TV parody
+avoid:
+- 과격한 신체 벌칙이나 강압적인 술자리 강요
+- 방송 원본 클립을 허락 없이 광고나 상업 영상에 쓰기
+avoid_en:
+- Harsh physical punishments or forced drinking penalties
+- Using copyrighted KBS broadcast footage in ads or commercial videos
+swap:
+  keep:
+  - '''쿵쿵따리 쿵쿵따'' 리듬'
+  - 세 글자 끝말잇기 규칙
+  change:
+  - 벌칙 내용이나 금지 단어 조건
+edit:
+  layout: full
+  sec: 5.0
+  audio: none
+  note: 네 박자 리듬 효과음과 함께 말한 단어를 크게 자막으로 박자에 맞춰 띄운다.
+  example:
+    situation: MT 밤에 할 게임이 떨어졌을 때
+    text: 쿵쿵따리 쿵쿵따! 세 글자 끝말잇기 시작
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 방송 코너 원본 클립의 저작권은 방송사에 있지만, 게임 규칙을 따라 노는 건 괜찮아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 강호동
+  - 유재석
+  - 이휘재
+  - 김한석
+  - 임창정
+  works:
+  - 슈퍼TV 일요일은 즐거워
+  - 공포의 쿵쿵따
+  situations:
+  - 단체 게임
+  - 술자리 게임
+  - 끝말잇기
+  - 레트로 예능
+  see:
+  - 스튜디오
+  - 박수 리듬
+  - MC들
+  topic:
+  - 예능
+  - 게임
+  - 말투·대사
+  from:
+  - 슈퍼TV 일요일은 즐거워
+  - KBS
+  find:
+  - 세 글자 끝말잇기 예능
+  - 강호동 유재석 끝말잇기
+  - 정발산 산기슭 슭곰발
+  - 쿵쿵따리 쿵쿵따

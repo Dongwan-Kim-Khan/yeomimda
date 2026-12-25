@@ -1,0 +1,127 @@
+id: labamba-appa
+name:
+  ko: 라밤바 아빠
+  en: null
+aliases:
+- 라밤바좌
+- 아빠삐의 라밤바
+- 라밤바급
+- 우리 집 라밤바 아빠
+kind: scene
+origin:
+  region: kr
+  source: 2027 KBO 신인 드래프트 현장의 롯데 지명 선수 아버지 (2026년 9월)
+  note: 롯데 연고지 부산에 맞춰 아들이 선장이 되라는 뜻을 담아 불렀고, 영상은 하루 만에 160만 회를 넘겼다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/235
+fetch:
+  query:
+  - 라밤바 아빠
+  urls:
+  - url: https://www.youtube.com/watch?v=5kMXSUH-grM
+    start: '0:57.5'
+    end: '1:12.0'
+    note: KBO(공식) — KBO 공식 '아버지의 신나는 라밤바와 함께🎶 …' 공식 영상(2026-09-21, 2분21초).
+  - url: https://www.youtube.com/watch?v=_EiOvJFHoJg
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=Z25m281cm4I
+    start: null
+    end: null
+    note: Giants TV(공식) — 롯데 공식 14:41 풀. 연합뉴스TV TaeQ1HZQfvs 4:22 대안
+  local: null
+meaning: 아들 지명에 '라 밤바'를 열창한 아버지 장면
+explain: 한 고교 투수가 2027년 KBO 신인을 뽑는 자리에서 롯데의 1라운드 지명을 받았다. 그러자 소감을 말하겠다던 아버지가 '라 밤바'를 불렀고 아들은 얼굴을 감쌌다. 자식 일에 당사자보다
+  더 신난 사람을 부를 때 쓴다.
+meaning_en: '''La Bamba dad'' — a father who went viral belting out ''La Bamba'' when his son was drafted by the
+  Lotte Giants in the KBO draft.'
+emotion:
+- 감동
+- 신남
+use_when:
+- 내 합격 문자에 엄마가 거실에서 춤을 출 때
+- 아빠가 내 졸업식에서 제일 크게 이름을 부를 때
+- 동생 첫 월급에 온 가족 중 할머니가 제일 신났을 때
+- 친구 고백 성공에 내가 더 소리를 지를 때
+use_when_en:
+- When mom dances in the living room at your acceptance text
+- When dad yells your name loudest at graduation
+- When grandma is the most hyped about a first paycheck
+- When you scream louder than the friend whose crush said yes
+avoid:
+- 실존 일가(아버지·선수 아들)를 조롱하는 쪽으로 쓰기
+- '''라 밤바'' 노래 부분을 소리 없이 자막만 쓰기'
+- 학교·공모전 제출 영상(방송·음원 저작권)
+avoid_en:
+- Using it to mock the real family (the father, his player son)
+- Captions only for the 'La Bamba' part, with no sound
+- School or contest submissions (broadcast and music copyright)
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 기쁜 소식 컷 뒤에 열창하는 어른을 붙이고, 민망해하는 당사자 얼굴을 당겨 잡는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-9
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 라 밤바
+  - 2027 KBO 신인 드래프트
+  - 롯데 자이언츠
+  situations:
+  - 아빠
+  - 부모
+  - 드래프트
+  - 야구
+  - 열정
+  - 민망함
+  - 지명 소감
+  - 가족
+  see:
+  - 아빠
+  - 야구선수
+  - 야구
+  topic:
+  - 야구
+  - 가족
+  - 노래
+  from:
+  - 롯데 자이언츠
+  - KBO
+  find:
+  - 아빠가 노래하는 영상
+  - 드래프트 지명 기쁨
+  - 열창하는 아버지
+  - 라밤바 열창
+  - 야구 신인 아버지
+  - 아들 자랑하는 아빠
+  - 신나서 노래하는 아빠
+  - 야구 드래프트 화제
+variants:
+- text: 라밤바좌 같은 아버지 둔 집안 특징 유복하고 화목함
+  note: 디시 야구 갤러리 글 제목, 신인 지명식 뒤
+  text_en: Families with a dad like the La Bamba guy are well-off and happy
+  note_en: DC baseball gallery title, after the rookie draft
+  src: https://gall.dcinside.com/board/view/?id=doosanbears_new1&no=11678923
+  best: true

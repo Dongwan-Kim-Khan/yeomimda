@@ -1,0 +1,142 @@
+id: overly-attached-girlfriend
+name:
+  ko: 집착하는 여자친구
+  en: Overly Attached Girlfriend
+aliases:
+- Overly Attached Girlfriend
+- 얀데레 여친
+- OAG
+kind: image
+origin:
+  region: global
+  source: Laina Morris(wzr0713)의 Justin Bieber 'Boyfriend' 가사 바꾸기 영상
+  year: 2012
+  who: 라이나 모리스(Laina Morris)
+  line: null
+  look: 동공 확장된 눈과 썩은 미소의 얀데레 표정 클로즈업 + 집착 문구 캡션
+  verified: checked
+  src: https://namu.wiki/w/Overly%20Attached%20Girlfriend
+fetch:
+  query:
+  - Overly Attached Girlfriend meme
+  urls:
+  - url: https://www.youtube.com/watch?v=Yh0AhrY9GjA
+    start: '2:47.5'
+    end: '2:56.5'
+    note: Laina Morris의 'JB Fanvideo'(182초, 2012-06-06~07 업로드). 저스틴 비버 'Boyfriend'를 개사해 웹캠으로 부른 영상이고, 2:48~2:56쯤
+      눈을 크게 뜬 채 소름 끼치게 웃는 얼굴이 이어짐.
+  - url: https://media.giphy.com/media/tYligZtoDB6N2/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Crazy Eyes GIF'
+  local: null
+template:
+  url: https://i.imgflip.com/25w8.jpg
+  page: https://imgflip.com/memetemplate/Overly-Attached-Girlfriend
+  file: cache/_templates/overly-attached-girlfriend.jpg
+  size:
+  - 500
+  - 370
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: imgflip 공식 빈 틀. 표정 클로즈업 반응·캡션 짤
+meaning: 집착·스토킹 수준의 애정 표현을 빗댄 밈
+explain: 2012년 저스틴 비버 'Boyfriend' 가사를 바꿔 부른 영상 속, 동공이 커진 섬뜩한 미소의 얼굴에 집착 문구를 붙인 밈. 스토킹에 가까울 만큼 과하게 달라붙는 애정을 빗댄다.
+meaning_en: Overly Attached Girlfriend — affection so clingy it borders on stalking.
+emotion:
+- 집착
+- 소름
+- 장난
+use_when:
+- 과하게 달라붙는 상황 자막
+- 답장이 1분만 늦어도 부재중 전화가 쌓여 있을 때
+- 약속 장소마다 친구가 따라오겠다고 달라붙을 때
+- 치킨 한 조각마다 나눠 먹자며 집요하게 쳐다볼 때
+use_when_en:
+- Captions for overly clingy situations
+- When a one-minute reply delay piles up missed calls
+- When a friend insists on tagging along everywhere you go
+- When someone stares at you insistently to share every single piece of chicken
+avoid:
+- 실제 스토킹·집착 피해를 가볍게 다루기
+- 실존 인물 사진·영상을 쓰기
+- 여성을 비하하는 쪽으로 쓰기
+avoid_en:
+- Treating real stalking or obsession harm lightly
+- Using the real person's photo or video
+- Using it to put down women
+swap:
+  keep:
+  - 표정 클로즈업+캡션
+  change:
+  - 문구
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2초. 과하게 달라붙는 상황 컷에 표정 클로즈업과 자막을 박에 맞춰 올린다. 사진은 내가 찍은 것으로 대체한다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 실제 인물의 사진과 영상이에요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 라이나 모리스(Laina Morris, 유튜브 wzr0713)
+  - 저스틴 비버(원곡 가수)
+  - 지미 팰런(레이트 나이트 출연)
+  - 지미 타르토
+  works:
+  - Boyfriend(저스틴 비버) 가사 바꾸기 영상
+  - 레이트 나이트
+  situations:
+  - 집착
+  - 얀데레
+  - 질투
+  - 감시
+  - 연애 집착 개그
+  - 무서운 표정
+  see:
+  - 여자
+  - 눈
+  - 미소
+  topic:
+  - 연애
+  find:
+  - 집착하는 여자
+  - 소름 돋는 미소
+  - 스토커 같은 애정
+  - 동공 큰 얼굴
+  - 얀데레
+  - 무서운 여친
+  - 집착 표정
+  - 사랑이 과한
+variants:
+- text: 'Overly Attached Girlfriend: This smile has Wi-Fi surveillance'
+  note: 감시 기술 농담에 밈을 붙인 영상 제목
+  src: https://www.youtube.com/watch?v=rIKnwkLqwDg
+  best: true
+  note_en: 'Video title: the meme on a surveillance-tech joke'
+- text: Overly Attached Boyfriend
+  note: 바리에이션
+  src: https://namu.wiki/w/Overly%20Attached%20Girlfriend
+  use: false
+- text: Misunderstood Friendly Girlfriend
+  note: 바리에이션
+  src: https://namu.wiki/w/Overly%20Attached%20Girlfriend
+  use: false
+- text: Underly Attached Girlfriend
+  note: 크리스틴 스튜어트 무표정 사진 버전
+  src: https://namu.wiki/w/Overly%20Attached%20Girlfriend
+  use: false

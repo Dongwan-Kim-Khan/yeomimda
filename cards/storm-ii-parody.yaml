@@ -1,0 +1,138 @@
+id: storm-ii-parody
+name:
+  ko: STORM II 패러디(한 명만 가만히, 주변이 군무)
+  en: null
+aliases:
+- STORM II
+- STORM 뮤비 밈
+- 한 명만 가만히 군무
+kind: scene
+origin:
+  region: global
+  source: GENER8TION × Yung Lean 'STORM' 뮤직비디오 STORM II 장면
+  year: 2026
+  who: null
+  line: null
+  look: 중앙 인물 정지 + 주변 인물 다수 군무
+  verified: checked
+  src: https://gogumafarm.kr/%eb%82%b4%ea%b0%80-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b4%ec%97%88%ec%9c%bc%eb%a9%b4-%ec%9d%b4-%eb%b0%88%ec%9d%80-%ea%bc%ad-%ec%86%8c%ea%b0%9c%ed%95%98%ea%b3%a0-%ec%8b%b6%ec%9d%8c-2026/
+fetch:
+  query:
+  - STORM II 패러디 릴스
+  urls:
+  - url: https://www.youtube.com/watch?v=x6_mbnsh6VU
+    start: '4:38.5'
+    end: '4:46.5'
+    note: GENER8ION(공식) — GENER8ION × Yung Lean 공식 'STORM' 뮤직비디오 중 STORM II 파트(known_url). 흰 셔츠를 입은 중앙 인물(Yung Lean)만
+      정지해 있고 주변 검은 정장 군중이 격렬하게 군무를 추는 원본 장면
+  - url: https://youtu.be/x6_mbnsh6VU
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 한 사람만 서 있고 주변 인물이 일제히 군무를 추는 구도.
+explain: GENER8TION × Yung Lean의 〈STORM〉 뮤직비디오 STORM II 장면에서 나온 구도로, 한 명만 가만히 서 있고 주변이 일제히 군무를 춘다.
+meaning_en: A composition where one person stands still while everyone around them dances in unison.
+emotion:
+- 기괴
+- 웃음
+use_when:
+- 한 명 vs 군단 구도 패러디
+- 회식에서 한 명만 가만히 있고 주변이 흥겹게 놀 때
+- 교실 한가운데서 모두가 춤추는데 나만 서 있을 때
+- 친구 결혼식 피로연에서 한 명만 정색하고 있을 때
+use_when_en:
+- One-vs-crowd parodies
+- When everyone at the team dinner parties and one person sits still
+- When everyone in class dances and you stand frozen in the middle
+- When everyone goes wild at a reception except one stone-faced person
+avoid:
+- 뮤직비디오 원본·음원을 길게 쓰기(저작권)
+- 유행이 지났는데 새 밈처럼 소개하기
+- 한 명 vs 군단 구도 없이 쓰기
+avoid_en:
+- Long use of the original music video or track (copyright)
+- Introducing this dated format as a new meme
+- Using it without the one-person-vs-crowd layout
+swap:
+  keep:
+  - 중앙 정지 + 군무 구도
+  change:
+  - 인물·소재
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 한 명만 가만히 있고 주변이 군무를 추는 구도를 직접 찍어 박에 맞춘다. 음원은 쓰지 않거나 1초 안쪽. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-09
+risk:
+  level: high
+  note: 뮤직비디오 영상과 음원에 저작권이 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - GENER8TION
+  - 영 린(스웨덴 래퍼, 문서 표기)
+  - 박명수(패러디 사례)
+  works:
+  - STORM / STORM II 뮤직비디오
+  - 무한도전
+  situations:
+  - 혼자만 가만히
+  - 주변은 난리
+  - 센터
+  - 군무
+  - AI 패러디
+  - 교복
+  - 시각적 임팩트
+  see:
+  - 춤
+  - 군무
+  - 사람들
+  topic:
+  - 춤
+  - 노래
+  - 영어권 밈
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 한 명만 가만히
+  - 주변은 다 춤춤
+  - 가운데 정지
+  - 군무 속 혼자 서 있기
+  - 뮤직비디오 패러디
+  - 중앙 인물만 정지
+  - 다 같이 춤추는데
+variants:
+- text: STORM II, But Make It One Piece
+  note: 유튜브 영상 제목, 원피스 캐릭터로 바꾼 패러디
+  src: https://www.youtube.com/watch?v=z8X_zjczet0
+  best: true
+  note_en: 'YouTube video title: parody with One Piece characters'
+- text: 리트리버 군단으로 재현
+  note: '고구마팜 2026-09-21: 한국 크리에이터의 릴스 사례'
+  src: https://gogumafarm.kr/%eb%82%b4%ea%b0%80-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b4%ec%97%88%ec%9c%bc%eb%a9%b4-%ec%9d%b4-%eb%b0%88%ec%9d%80-%ea%bc%ad-%ec%86%8c%ea%b0%9c%ed%95%98%ea%b3%a0-%ec%8b%b6%ec%9d%8c-2026/
+  use: false
+- text: 박명수 등 익숙한 인물을 센터에 세운 AI 패러디
+  note: 대중에게 익숙한 인물을 중심에 세운 패러디
+  src: https://gogumafarm.kr/%eb%82%b4%ea%b0%80-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b4%ec%97%88%ec%9c%bc%eb%a9%b4-%ec%9d%b4-%eb%b0%88%ec%9d%80-%ea%bc%ad-%ec%86%8c%ea%b0%9c%ed%95%98%ea%b3%a0-%ec%8b%b6%ec%9d%8c-2026/
+  use: false
+- text: 요즘 유행한다길래 테토녀 끓여왔습니다
+  note: 유튜브 쇼츠 제목, STORM II 구도로 찍은 패러디
+  src: https://www.youtube.com/shorts/JqSUPLMb_fo
+  text_en: Heard it's trending, so I cooked up a 테토녀 (high-testosterone-type woman)
+  note_en: YouTube Shorts title; parody in the STORM II layout
+- text: STORM II But It’s Cats & Mice 😭🐱🐭
+  note: 유튜브 쇼츠 제목(#StormTrend), 고양이·쥐로 바꾼 패러디
+  src: https://www.youtube.com/shorts/-mXAfZEgX3k
+  note_en: 'YouTube Shorts title (#StormTrend): cat-and-mouse parody'

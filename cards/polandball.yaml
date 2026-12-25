@@ -1,0 +1,107 @@
+id: polandball
+name:
+  ko: 폴란드볼
+  en: Polandball (Countryballs comics)
+aliases:
+- 컨트리볼
+- Polandball
+- Countryballs
+- 나라공
+kind: format
+origin:
+  region: global
+  source: 독일 이미지보드 Krautchan /int/ (2009)
+  year: 2009
+  who: ''
+  line: Poland cannot into space.
+  look: 각 나라 국기를 칠한 동그란 공에 눈만 그려 넣은 단순한 그림판 스타일 만화.
+  verified: web
+  src: https://namu.wiki/w/%ED%8F%B4%EB%9E%80%EB%93%9C%EB%B3%BC
+  src2: https://knowyourmeme.com/memes/polandball
+fetch:
+  query:
+  - 폴란드볼
+  - 컨트리볼
+  - Polandball
+  urls: []
+  local: null
+meaning: 나라를 국기 공으로 그려 국제 관계와 역사를 풍자하는 만화
+explain: 2009년 9월 독일 커뮤니티 Krautchan에서 한 영국 이용자가 그림판으로 위아래가 뒤집힌 폴란드 국기 공 만화를 그린 데서 출발했다. 곧 다른 나라도 공으로 그리는 '컨트리볼'로
+  번지며 역사와 외교를 가볍게 풍자하는 형식이 됐다. 세계사나 국제 뉴스를 귀엽고 단순한 만화로 풀 때 쓴다.
+meaning_en: A user-generated webcomic format started on Krautchan in 2009 depicting countries as hand-drawn flag-colored
+  balls with eyes to satirize history and geopolitics.
+emotion:
+- 풍자
+- 유머
+- 지식
+- 귀여움
+use_when:
+- 복잡한 세계사 조약이나 나라 간 관계를 짧은 4컷 만화로 쉽게 풀 때
+- 국제 스포츠 대회 조 추첨 결과를 나라별 캐릭터 대화로 꾸밀 때
+- 해외여행 중 겪은 문화 차이를 국기 공 캐릭터 둘의 대화로 정리할 때
+- 전공 역사·정치 발표 자료에 가벼운 이해용 삽화를 넣을 때
+use_when_en:
+- When simplifying a tangled historical treaty or rivalry into a quick 4-panel comic
+- When turning an international sports group draw into banter between flag-ball characters
+- When illustrating culture shock from traveling abroad with two countryball characters
+- When adding a lighthearted visual explainer to a history or politics presentation
+avoid:
+- 특정 국가나 국민을 깎아내리거나 혐오하는 고정관념 만화
+- 전쟁 피해자나 실제 분쟁 참상을 가볍게 조롱하는 내용
+avoid_en:
+- Comics reinforcing hostile stereotypes or mocking a nationality
+- Making light of war victims or real ongoing conflict tragedies
+swap:
+  keep:
+  - 둥근 국기 공 모양에 단순한 눈만 그리는 그림판 스타일
+  change:
+  - 등장하는 나라와 대화 주제(역사·스포츠·여행·문화)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 입이나 팔다리 없이 눈 모양 변화만으로 감정을 표현하고, 컷당 대사 한 줄씩 짧게 넣는다.
+  example:
+    situation: 한국과 유럽의 카페 물 문화 차이를 짧은 만화로 그릴 때
+    text: 컨트리볼 4컷
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 정해진 원작자 없이 여럿이 그리는 형식이라 직접 그린 그림은 쓸 수 있지만, 남이 그린 만화를 그대로 퍼오면 저작권에 걸려요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 역사
+  - 외교
+  - 문화 차이
+  - 스포츠 대회
+  - 풍자
+  see:
+  - 국기 공
+  - 둥근 캐릭터
+  - 단순한 눈
+  - 그림판 만화
+  topic:
+  - 영어권 밈
+  - 애니·만화
+  - 역사
+  - 인터넷 문화
+  from:
+  - Krautchan
+  find:
+  - 국기 모양 공 캐릭터 만화
+  - 나라 의인화 공
+  - 뒤집힌 폴란드 국기
+  - 역사 풍자 그림판 만화

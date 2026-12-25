@@ -1,0 +1,109 @@
+id: choeae
+name:
+  ko: 최애·차애
+  en: Choi-ae & Cha-ae (Bias & Second favorite)
+aliases:
+- 최애
+- 차애
+- 최애캐
+kind: line
+origin:
+  region: kr
+  source: 한자어 最愛·팬덤 용어
+  year: null
+  who: null
+  line: 최애 / 차애
+  look: 별도 정해진 장면 없이 인물·메뉴·캐릭터의 선호 순위를 나눌 때 붙이는 말
+  verified: web
+  src: https://namu.wiki/w/%EC%B5%9C%EC%95%A0
+  src2: https://www.joongang.co.kr/article/25263176
+fetch:
+  query:
+  - 최애 뜻
+  - 차애 뜻
+  urls: []
+  local: null
+meaning: 가장 좋아하는 대상과 그다음으로 좋아하는 대상
+explain: ‘최애’는 원래 국어사전에도 실린 한자어지만, 2010년대 애니메이션·아이돌 팬덤에서 ‘최애캐’를 줄여 쓰면서 일상 말로 자리 잡았다. 바로 다음 순위는 ‘차애’라고 부르며, 이제는 연예인뿐
+  아니라 음식·카페·캐릭터 가운데 1순위와 2순위를 꼽을 때 쓴다.
+meaning_en: '''Choi-ae'' is your number-one favorite (like a K-pop bias), and ''cha-ae'' is your second favorite.
+  It started in fandoms and now applies to foods, spots, and more.'
+emotion:
+- 애정
+- 취향
+- 설렘
+use_when:
+- 아이돌 그룹 멤버 가운데 제일 아끼는 사람을 친구에게 소개할 때
+- 자주 가는 빵집에서 가장 좋아하는 메뉴와 두 번째 메뉴를 고를 때
+- 좋아하는 웹툰 캐릭터 순위를 정해 잡담할 때
+- 연말 결산으로 올해 가장 자주 들은 노래를 소개할 때
+use_when_en:
+- When telling a friend which group member is your top favorite
+- When picking your first and second favorite pastries at a bakery
+- When ranking favorite webtoon characters in casual chat
+- When naming the track you played the most in a year-end recap
+avoid:
+- 공식 문서에서 '선호 제품' 같은 객관 용어가 필요할 때
+- 가족이나 동료를 노골적으로 서열 매겨 상처 줄 수 있는 자리
+avoid_en:
+- Formal documents requiring neutral terms like 'preferred option'
+- Moments where openly ranking family or coworkers could hurt feelings
+swap:
+  keep:
+  - 1순위·2순위 대비
+  change:
+  - 대상(가수, 캐릭터, 음식, 장소 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 선택지 두 개를 나란히 보여 주며 '최애 / 차애' 라벨로 비교하면 보기 쉽다.
+  example:
+    situation: 단골 카페 추천 메뉴 두 가지를 친구에게 적어 줄 때
+    text: 여긴 아인슈페너가 최애고 라떼가 차애야
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 사전에 등재된 한자어와 팬덤 표현이라 영상이나 글 어디든 편하게 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 취향 소개
+  - 순위
+  - 팬 활동
+  - 일상 추천
+  see:
+  - 1순위 표기
+  - 취향 리스트
+  topic:
+  - 줄임말·신조어
+  - 덕질
+  - 아이돌
+  - 비교·대결
+  from:
+  - 팬덤 문화
+  find:
+  - 가장 좋아하는 멤버 부르는 말
+  - 최애 다음 두 번째 좋아하는 사람
+  - 오시 한국어로 뭐라고 하는지
+  - 팬덤에서 1순위 2순위 부르는 단어
+  - 영어 바이어스 한국어 표현
+variants:
+- text: 삼애
+  note: 최애·차애 다음 세 번째 대상을 가리키며 숫자를 붙여 늘리는 팬덤 용법
+  src: https://namu.wiki/w/%EC%B5%9C%EC%95%A0
+  text_en: Sam-ae (third favorite)
+  note_en: Fandom extension counting downward after first and second favorites

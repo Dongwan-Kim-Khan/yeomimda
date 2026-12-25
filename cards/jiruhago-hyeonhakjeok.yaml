@@ -1,0 +1,104 @@
+id: jiruhago-hyeonhakjeok
+name:
+  ko: 지루하고 현학적
+  en: Boring and pedantic
+aliases:
+- 지루하고 현학적인 설명
+kind: line
+origin:
+  region: kr
+  source: 레딧 만화 → X 번역본 〈그럼 죽어〉 밈
+  year: 2022
+  who: null
+  line: 지루하고 현학적임
+  look: '''나쁜 답변(설명 중)''과 ''좋은 답변(그럼 죽어)''을 나란히 비교하는 만화와 개죽이 패러디 짤'
+  verified: web
+  src: https://namu.wiki/w/%EA%B7%B8%EB%9F%BC%20%EC%A3%BD%EC%96%B4
+  src2: https://arca.live/b/society/152432705
+fetch:
+  query:
+  - 지루하고 현학적임 밈
+  - 그럼 죽어 나무위키
+  urls: []
+  local: null
+meaning: 쓸데없이 길고 아는 척하는 설명을 짧게 놀리는 말
+explain: 2022년 11월 레딧 만화를 2024년 9월 X에서 새로 그려 옮긴 〈그럼 죽어〉에서 나왔다. 긴 설명을 하는 '나쁜 답변'의 단점으로 적힌 '지루하고 현학적임'만 따로 쓰이게 됐다.
+  길고 잘난 체하는 글을 짧게 비꼴 때 쓴다.
+meaning_en: Pulled from the viral 'Then die' comparison comic meme, used to tease overly long, pretentious explanations.
+emotion:
+- 지루함
+- 비꼼
+- 웃김
+use_when:
+- 친구가 단순한 영화 감상 대신 어려운 철학 용어를 잔뜩 늘어놓을 때
+- 단톡방에 농담을 던졌는데 누가 진지한 장문 설명을 달았을 때
+- 게임 공략 글을 열었는데 서론만 세 화면을 넘어갈 때
+- 전공 책 한 문단을 읽었는데 무슨 소리인지 하나도 안 들어올 때
+use_when_en:
+- When a friend swaps a simple movie take for heavy philosophy jargon
+- When someone replies to a joke with a serious essay in the group chat
+- When a game guide spends three scrolls on intro fluff
+- When a dense textbook paragraph makes zero sense
+avoid:
+- 전문 안전 지침이나 꼭 읽어야 하는 공지글을 무시하는 용도
+- 진짜 도움이 되는 정성스러운 질문 답변을 향한 조롱
+avoid_en:
+- Dismissing safety instructions or essential notices
+- Mocking genuinely helpful, thoughtful answers
+swap:
+  keep:
+  - 담백한 평서형 평가 어조('~임')
+  change:
+  - 앞에 붙는 긴 설명·글·작품 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 긴 텍스트 화면이 빠르게 스크롤되는 장면 위에 빨간 줄을 긋고 한 줄 도장처럼 찍어 주면 깔끔하다.
+  example:
+    situation: 간단한 규칙을 묻는 친구에게 조장이 10줄짜리 원칙을 보낼 때
+    text: 지루하고 현학적임
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2024-09
+risk:
+  level: mid
+  note: 문구 자체는 부담이 적지만, 개죽이나 원작 패러디 짤을 함께 쓸 때는 이미지 출처와 저작권을 확인해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 긴 설명
+  - 세 줄 요약 필요
+  - 어려운 말
+  - 논쟁 종결
+  see:
+  - 나쁜 답변 비교표
+  - 개죽이 짤
+  topic:
+  - 애니·만화
+  - 표정 짤
+  - 말투·대사
+  from:
+  - 레딧
+  - X
+  find:
+  - 나쁜 답변 좋은 답변 만화
+  - 개죽이 그럼 죽어
+  - 쓸데없이 긴 설명 짤
+  - 현학적인 글 놀릴 때
+variants:
+- text: 나무위키 ETF 문서(지루하고 현학적임)
+  note: 아카라이브 게시글 제목에서 어려운 설명을 요약하며 쓴 예
+  src: https://arca.live/b/society/152432705
+  text_en: Namuwiki ETF entry (boring and pedantic)
+  note_en: Used in an Arca.live post title mocking a dense wiki intro.

@@ -1,0 +1,119 @@
+id: dwitgongbu
+name:
+  ko: 뒷공부
+  en: null
+aliases:
+- 뒷공부
+- 뒷공부 했나 보다
+- 시험기간 유행어
+kind: line
+origin:
+  region: kr
+  source: 2026년 대학 시험 기간 유행어
+  year: 2026
+  who: null
+  line: 같이 놀아놓고 뒤에서 공부하냐
+  look: null
+  verified: web
+  src: https://www.careet.net/1895
+fetch:
+  query:
+  - 뒷공부 밈 시험기간
+  urls:
+  - url: https://www.instagram.com/reels/DXRoZmEk5Xf/
+    start: null
+    end: null
+    note: 인스타그램 — 시험기간에 노는 척하며 몰래 공부한 친구를 놀리는 말로 쓰이는 문구 밈. 이 릴스가 원본 영상인지는 확인하지 못함.
+  local: null
+meaning: 노는 척하면서 뒤에서 몰래 하는 공부
+explain: 2026년 4월 대학 시험 기간에 눈길을 끈 말이다. 같이 놀 때는 아무것도 안 한 것처럼 굴고 혼자 몰래 공부하는 것을 가리킨다. 다 같이 망하자던 친구의 성적이 유난히 좋을 때 놀리며
+  쓴다.
+meaning_en: Secretly studying while acting like you're only playing.
+emotion:
+- 배신감
+- 장난
+use_when:
+- 공부 하나도 안 했다던 동기가 과 수석을 했을 때
+- 같이 노래방 간 친구가 새벽에 도서관 인증을 올렸을 때
+- 자격증 접수도 안 한 줄 알았던 친구가 합격 문자를 보여 줄 때
+- 게임하자던 룸메이트 가방에서 빽빽한 요약 노트가 나올 때
+use_when_en:
+- When the friend who studied 'nothing' tops the department
+- When your karaoke buddy posts from the library at dawn
+- When a friend shows a pass text for a test you never knew about
+- When dense notes fall out of your gamer roommate's bag
+avoid:
+- 실제로 몰래 공부한 친구를 공개 망신주기
+- 시험 직후 결과가 안 좋은 친구에게 쓰기
+avoid_en:
+- Publicly shaming a friend who really studied in secret
+- Using it on a friend who did badly right after an exam
+swap:
+  keep:
+  - 친구가 몰래 공부하는 구도
+  change:
+  - 누가 뭘 뒷○○하는지
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 같이 놀던 컷 다음에 스탠드 켠 책상 컷을 붙이고 '뒷공부'를 박에 맞춰 띄운다.
+  example:
+    situation: 같이 놀던 친구가 A+
+    text: 같이 놀아놓고 뒤에서 공부하냐
+    situation_en: The friend I goofed off with got an A+
+    text_en: We played together and you studied behind my back?
+tts:
+  ok: true
+  read: 같이 놀아놓고 / **뒤에서** / 공부하냐~
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-04
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 시험기간
+  - 성적
+  - 친구 견제
+  - 노는 척
+  - 대학생
+  - 공부
+  - 중간고사
+  see:
+  - 책
+  - 친구
+  topic:
+  - 시험
+  - 학교
+  - 친구
+  - 줄임말·신조어
+  find:
+  - 몰래 공부하는 친구
+  - 놀면서 뒤에서 공부
+  - 시험기간 놀림
+  - 같이 놀고 공부
+  - 거짓말쟁이 친구
+  - 공부 안 한다더니
+  - 시험 기간 유행어
+  - 뒤에서 공부하냐
+variants:
+- text: 같이 놀아놓고 뒤에서 공부하냐
+  note: '캐릿 2026-04-29: 친구를 가볍게 견제하거나 놀리는 말'
+  src: https://www.careet.net/1895
+  text_en: You hung out with me and then studied behind my back?
+  note_en: 'Careet 2026-04-29: lightly teasing a friend'
+- text: 다들 노는 척하더니 성적 좋은 거 보니 뒷공부 했나 보다
+  note: 캐릿 2026-04-29 인용 문장
+  src: https://www.careet.net/1895
+  best: true
+  text_en: Everyone acted like they were slacking, but with those grades they must've done 뒷공부 (secret studying)
+  note_en: Sentence quoted by Careet, 2026-04-29

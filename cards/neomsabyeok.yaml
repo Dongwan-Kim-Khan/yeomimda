@@ -1,0 +1,122 @@
+id: neomsabyeok
+name:
+  ko: 넘사벽
+  en: Out of my league ("uncrossable 4th-dimensional wall")
+aliases:
+- 넘을 수 없는 사차원의 벽
+- 넘사
+kind: line
+origin:
+  region: kr
+  source: 인터넷 속어(처음 쓴 사람은 알려지지 않음)
+  year: null
+  who: null
+  line: 넘을 수 없는 사차원의 벽
+  look: 글자 한 줄. 두 대상을 비교하는 화면에서 한쪽에 "넘사벽" 자막.
+  verified: web
+  src: https://namu.wiki/w/%EB%84%98%EC%82%AC%EB%B2%BD
+  src2: https://slangdunk.com/ko/w/ko/%EB%84%98%EC%82%AC%EB%B2%BD
+fetch:
+  query:
+  - 넘사벽 뜻
+  - 넘을 수 없는 사차원의 벽
+  urls: []
+  local: null
+meaning: 차이가 너무 커서 비교가 안 되는 수준
+explain: '''넘을 수 없는 사차원의 벽''을 줄인 인터넷 말이다. 예전에는 부등호 사이에 끼워 썼고, 지금은 ''A가 넘사다''처럼 문장 안에서 쓴다. 한쪽이 압도적으로 뛰어나 따라잡을 수 없다고
+  할 때 쓴다.'
+meaning_en: 'Short for ''a fourth-dimensional wall nobody can climb'': so far ahead that comparing is pointless'
+emotion:
+- 감탄
+- 자조
+- 비교
+use_when:
+- 친구가 끓인 라면을 먹고 내 라면과 급이 다름을 알았을 때
+- 같은 날 알바를 시작한 동기가 혼자 마감을 끝낼 때
+- 게임 첫 판인 동생이 내 최고 점수를 두 배로 넘길 때
+- 옆 팀 발표를 듣고 우리 자료를 조용히 덮을 때
+use_when_en:
+- When a friend's instant noodles are in a different league from yours
+- When a coworker who started the same day closes the shop alone
+- When your sibling doubles your high score on the first try
+- When you quietly close your slides after the other team presents
+avoid:
+- 상대 외모·신체를 평가하는 비교에 쓰기
+avoid_en:
+- Using it in comparisons that rate someone's looks or body
+swap:
+  keep:
+  - '"넘사벽"이라는 줄임말'
+  - 압도적 격차를 뜻하는 쓰임
+  change:
+  - 비교 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 비교 대상 둘을 차례로 보여 준 뒤, 앞선 쪽 컷에서 '넘사벽' 세 글자를 화면 가득 띄운다.
+  example:
+    situation: 우리 과 수석이랑 나 사이에 넘사벽
+    text: 넘사벽
+    situation_en: 'Between our department''s top student and me: 넘사벽'
+    text_en: 넘사벽 (an uncrossable wall)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 실력 차이
+  - 비교
+  - 압도적
+  - 성적
+  - 감탄
+  see:
+  - 벽
+  topic:
+  - 줄임말·신조어
+  - 비교·대결
+  find:
+  - 비교 불가
+  - 압도적 차이
+  - 넘을 수 없는 벽
+  - 한쪽이 너무 강함
+  - 격차
+  - 실력 차이
+  - 클래스가 다름
+  - 비교 대상 아님
+variants:
+- text: 터미네이터 시리즈는 2가 워낙 넘사벽이라 그렇지
+  note: 오늘의유머 글 제목, 2편이 압도적이라는 뜻
+  src: https://www.todayhumor.co.kr/board/view.php?table=freeboard&no=1863187
+  best: true
+  text_en: It's just that Terminator 2 is so 넘사벽 (out of reach) in the series
+  note_en: 'Today''s Humor title: the second film is far superior'
+- text: A>>>>>넘사벽>>>>>B
+  note: 겹쳐진 부등호 사이에 끼워 쓰던 옛 사용법(지금은 사장)
+  src: https://namu.wiki/w/%EB%84%98%EC%82%AC%EB%B2%BD
+  use: false
+- text: 라면계의 넘사벽 6황제
+  note: 오늘의유머 글 제목
+  src: https://www.todayhumor.co.kr/board/view.php?table=humorbest&no=1660242
+  text_en: The 6 넘사벽 (out-of-reach) emperors of the ramen world
+  note_en: Today's Humor post title
+- text: 카이도 보면 커리어 넘사벽인듯
+  note: 네이트판 글 제목
+  src: https://pann.nate.com/talk/359172409
+  text_en: Looking at Kaido, his career is 넘사벽 (out of reach)
+  note_en: Nate Pann post title

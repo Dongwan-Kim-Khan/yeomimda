@@ -1,0 +1,105 @@
+id: dalgona-coffee
+name:
+  ko: 달고나 커피
+  en: Dalgona Coffee
+aliases:
+- 400번 저어 만드는 커피
+- 달고나 라떼
+kind: format
+origin:
+  region: global
+  source: KBS2 〈신상출시 편스토랑〉
+  year: 2020
+  who: 정일우
+  line: null
+  look: 인스턴트 커피·설탕·뜨거운 물을 수백 번 저어 낸 갈색 거품을 우유 위에 올린 모습
+  verified: web
+  src: https://www.joongang.co.kr/article/23722443
+  src2: https://www.mk.co.kr/news/hot-issues/12103827
+fetch:
+  query:
+  - 달고나 커피 유래
+  - 달고나 커피 400번
+  urls: []
+  local: null
+meaning: 집에서 커피를 수백 번 저어 거품을 올리는 홈카페 유행
+explain: 2020년 KBS2 〈신상출시 편스토랑〉에서 배우 정일우가 마카오에서 맛본 거품 커피를 달고나 같다고 소개하며 이름이 붙었다. 코로나19로 집에 머물던 때 수백 번 저어 인증하는 놀이로
+  번졌다. 별것 아닌 일에 팔 아프게 공들이는 걸 웃기게 담을 때 쓴다.
+meaning_en: The 2020 lockdown home-cafe trend of whipping instant coffee, sugar, and hot water hundreds of times
+  into a foam topped over milk, named by actor Jung Il-woo on a Korean TV show.
+emotion:
+- 뿌듯함
+- 노가다
+- 웃김
+use_when:
+- 비 오는 주말 집에서 시간 때울 거리를 찾을 때
+- 결과물보다 만드는 팔뚝 고생을 자랑하고 싶을 때
+- 2020년 집콕 시절 추억을 꺼내 이야기할 때
+- 사소한 일에 필요 이상으로 정성을 쏟은 걸 비웃을 때
+use_when_en:
+- When killing time at home on a rainy weekend
+- When bragging about sore arms more than the finished drink
+- When reminiscing about 2020 stay-at-home days
+- When joking about putting way too much manual effort into something tiny
+avoid:
+- 카페인·당류 섭취가 제한되는 사람에게 권하는 광고성 글
+- 방송 장면을 출처·허락 없이 상업 콘텐츠에 쓰는 일
+avoid_en:
+- Promotional posts pushing caffeine or sugar to people who should avoid them
+- Dropping TV broadcast clips into commercial content without permission
+swap:
+  keep:
+  - 커피·설탕·뜨거운 물을 수백 번 젓는 팔 아픈 수작업
+  - 우유 위 꾸덕한 갈색 거품
+  change:
+  - 거품을 올릴 음료나 젓는 도구
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 젓기 시작 시각과 거품이 완성된 시각을 배속 타임랩스로 붙이면 수고로움이 잘 보인다.
+  example:
+    situation: 전동 거품기 없이 숟가락으로 홈카페를 열었다가 팔이 저릴 때
+    text: 400번이라더니 1000번 젓고 팔을 잃었다
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2020-03
+risk:
+  level: low
+  note: 직접 찍은 음료 레시피·영상은 자유롭게 써도 되지만 방송 화면은 저작권이 따로 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 정일우
+  works:
+  - 신상출시 편스토랑
+  situations:
+  - 집콕
+  - 홈카페
+  - 노가다
+  - 추억
+  see:
+  - 커피 거품
+  - 우유
+  - 유리컵
+  - 거품기
+  topic:
+  - 예능
+  - 음식
+  - 영어권 밈
+  - 인터넷 문화
+  from:
+  - 신상출시 편스토랑
+  find:
+  - 400번 저어 만드는 커피
+  - 코로나 집콕 음료 유행
+  - 정일우 마카오 커피
+  - 우유 위 커피 거품

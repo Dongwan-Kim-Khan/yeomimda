@@ -1,0 +1,107 @@
+id: haneure-seogetda
+name:
+  ko: 내가 하늘에 서겠다
+  en: I Will Stand in Heaven (Aizen)
+aliases:
+- 이제부터는 내가 하늘에 서겠다
+- 아이젠 하늘에 서겠다
+kind: scene
+origin:
+  region: kr
+  source: 애니 〈블리치〉 (소울 소사이어티 편)
+  year: null
+  who: 아이젠 소스케
+  line: 이제부터는… 내가 하늘에 서겠다.
+  look: 안경을 벗고 앞머리를 쓸어올리며 차가운 눈빛으로 올려다보는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%84%EC%9D%B4%EC%A0%A0%20%EC%86%8C%EC%8A%A4%EC%BC%80
+  src2: https://www.gamechosun.co.kr/webzine/article/view.php?no=213636
+fetch:
+  query:
+  - 블리치 아이젠 내가 하늘에 서겠다
+  - 내가 하늘에 서겠다 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=E7yd79v43MA
+    start: '0:53.4'
+    end: '1:00.0'
+    note: 〈블리치〉 아이젠이 안경을 벗은 뒤 하늘에 서겠다고 말하는 장면 (화면 가운데에 그림이 작게 들어 있는 영상)
+  local: null
+meaning: 온화한 척하던 인물이 야망을 드러내며 판을 뒤엎는 선언
+explain: 애니 〈블리치〉 소울 소사이어티 편 끝에서 아이젠 소스케가 정체를 드러내며 안경을 벗고 머리를 넘긴 뒤 하는 대사다. 더빙판은 '지금부터는… 내가 하늘에 서겠다.'다. 얌전하던 사람이
+  갑자기 1등이나 판의 지배자를 선언하는 허세 개그에 쓴다.
+meaning_en: Aizen's dramatic villain reveal in Bleach, used to parody sudden over-the-top ambition or claiming the
+  top spot.
+emotion:
+- 허세
+- 비장
+- 반전
+- 웃김
+use_when:
+- 평소 조용하던 친구가 시험 1등이나 조장을 갑자기 맡겠다고 나설 때
+- 게임에서 계속 지다가 갑자기 본캐를 꺼내며 결의를 다질 때
+- 안경 벗고 머리만 넘겼는데 혼자 드라마 찍는 척할 때
+- 동아리나 대회에서 우승하겠다고 진지하게 큰소리칠 때
+use_when_en:
+- When a quiet friend suddenly declares they're taking first place or leading the team
+- When someone switches to their main character after a losing streak
+- When you take off your glasses, slick your hair back, and strike a dramatic pose
+- When making an overly serious vow to win a casual club tournament
+avoid:
+- 애니 원본 장면을 광고·공모전 영상에 그대로 쓰기
+- 진지한 회의나 사과 상황에서 장난 선언으로 끼워 넣기
+avoid_en:
+- Using the original anime clip in ads or contests
+- Dropping the arrogant villain line into serious meetings or apologies
+swap:
+  keep:
+  - 차분하고 거만한 선언 톤
+  - 머리 쓸어올리는 연출
+  change:
+  - 하늘 대신 과목·게임·회사·동아리 같은 무대
+edit:
+  layout: hero
+  sec: 6.5
+  audio: original
+  note: 앞머리를 쓸어올리는 동작을 먼저 보여 주고 마지막 한 줄 자막을 짧게 끊어 넣는다.
+  example:
+    situation: 새 학기 조별과제 앞두고 슬며시 PPT 템플릿을 열 때
+    text: 이제부터는… 내가 하늘에 서겠다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션 방송 장면이라 저작권은 제작사·배급사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 아이젠 소스케
+  works:
+  - 블리치
+  situations:
+  - 선언
+  - 반전
+  - 허세
+  - 각성
+  see:
+  - 머리 넘김
+  - 흰 옷
+  - 남자 캐릭터
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 블리치
+  find:
+  - 안경 벗고 머리 넘기는 흑막
+  - 아이젠 반전 대사
+  - 천좌의 공백
+  - 중2병 명대사

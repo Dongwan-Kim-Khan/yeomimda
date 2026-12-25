@@ -1,0 +1,142 @@
+id: gisaengyu-hasaengnyang
+name:
+  ko: 기생유 하생량
+  en: Since Zhou Yu was born, why Zhuge Liang?
+aliases:
+- 하늘은 주유를 낳고 어찌 제갈량을 낳았는가
+- 주유엔딩
+- 하늘은 왜
+- 旣生瑜何生亮
+- 하늘은 왜 ○○를 낳고 ○○를 낳았는가
+kind: line
+origin:
+  region: kr
+  source: 삼국지연의 57회 (주유의 유언)
+  year: 2025
+  who: 주유
+  line: 하늘은 이미 주유를 낳았는데, 어찌하여 또 제갈량을 낳았는가?
+  look: 주로 라이벌 비교 자막이나 LoL 하이라이트 위에 한자·텍스트로 얹는 형태
+  verified: checked
+  src: https://namu.wiki/w/%EA%B8%B0%EC%83%9D%EC%9C%A0%20%ED%95%98%EC%83%9D%EB%9F%89
+fetch:
+  query:
+  - 기생유 하생량 밈
+  - 旣生瑜何生亮
+  urls:
+  - url: https://www.youtube.com/watch?v=vEH8Vo3gsB8
+    start: '0:05.0'
+    end: '0:14.0'
+    note: 주유가 피를 토하는 일러스트 위에 '"하늘은 왜 나를 낳고 제갈량을 낳았는가!"' 제목 배너가 뜨는 장면 (해설 영상)
+  local: null
+meaning: 더 센 라이벌 때문에 늘 2등인 억울함
+explain: 삼국지연의 57회에서 주유가 숨지며 왜 나를 낳고 또 제갈량을 낳았느냐고 탄식한 말이다. 지금은 스포츠·게임에서 막강한 경쟁자에게 가려 1등을 못 하는 처지를 한탄하거나 놀릴 때 쓴다.
+meaning_en: The lament of always being second because a stronger rival was born in the same era
+emotion:
+- 억울
+- 한탄
+- 웃김
+use_when:
+- 밤새 만든 발표를 했는데 다음 조가 영상까지 만들어 왔을 때
+- 볼링에서 최고 점수를 냈는데 친구가 딱 3점 더 냈을 때
+- 이번 달 우수 알바를 노렸는데 같은 타임 동료가 더 잘할 때
+- 형제 중 내가 상을 받은 날 동생이 더 큰 상을 가져올 때
+use_when_en:
+- When the next team's presentation has a full video
+- When you bowl your best and a friend beats it by 3
+- When your shift partner outshines you for employee of the month
+- When your sibling brings home a bigger award the same day
+avoid:
+- 진짜 라이벌을 깎아내리는 용도로 쓰기
+- 원문 문형을 한 줄로 안 읽히게 늘이기
+- LCK 같은 중계 영상 화면을 그대로 쓰기(저작권)
+avoid_en:
+- Putting down a real rival
+- Stretching the original pattern so it no longer reads as one line
+- Using broadcast footage (e.g. LCK) as is (copyright)
+swap:
+  keep:
+  - '''이미 ○○를 낳았는데 어찌 또 ○○를''의 문형'
+  change:
+  - ○○ 자리에 두 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 순위표의 2등 칸을 확대하고, 하늘을 올려다보는 컷에 두 이름을 넣은 탄식 한 줄을 띄운다.
+  example:
+    situation: 과 2등만 3년째
+    text: 하늘은 이미 나를 낳았는데, 어찌하여 또 과탑을 낳았는가?
+    situation_en: Second in the department for 3 years
+    text_en: Heaven already made me — why also make the top student?
+tts:
+  ok: true
+  read: 이미 / **○○를** / 낳았는데 / 어찌 또 / **○○를**~
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 고사성어라 자유롭게 쓸 수 있지만, LCK 장면을 쓰면 중계 저작권이 걸려요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 주유
+  - 제갈량
+  - 이현우(LCK 해설)
+  - 쇼메이커
+  - 페이커
+  works:
+  - 삼국지연의 57회
+  - 리그 오브 레전드
+  - LCK
+  - 월간바둑(1999년 4월호 만화)
+  situations:
+  - 라이벌
+  - 질투
+  - 2인자
+  - 천적
+  - 패배
+  - 상성
+  - 스포츠
+  - 한탄
+  - 경쟁
+  see:
+  - 한자
+  - 글자
+  topic:
+  - 역사
+  - e스포츠
+  - 게임
+  - 비교·대결
+  from:
+  - 삼국지
+  - 리그오브레전드
+  - 롤
+  find:
+  - 라이벌 때문에 1등 못 함
+  - 하늘은 왜 나를 낳고
+  - 강한 라이벌 한탄
+  - 주유 제갈량
+  - 억울한 2인자
+  - 하이라이트 위 한자 자막
+  - 삼국지 명대사
+  - 라이벌 조롱
+variants:
+- text: 하늘은 왜!! ○○를 낳고 ○○를 낳았는가!
+  note: LCK 해설 이현우 중계에서 자주 써 롤판 재유행, 이름을 몰라 '하늘은 왜'로 부름
+  src: https://namu.wiki/w/%EA%B8%B0%EC%83%9D%EC%9C%A0%20%ED%95%98%EC%83%9D%EB%9F%89
+  use: false
+- text: 어째서 하늘은 효춘이를 낳으시고 또 창호까지 낳으셨단 말입니까!!
+  note: 한국기원 월간바둑 1999년 4월호 만화(바둑 라이벌 이창호·조훈현식 구도)에서 쓰인 예
+  src: https://namu.wiki/w/%EA%B8%B0%EC%83%9D%EC%9C%A0%20%ED%95%98%EC%83%9D%EB%9F%89
+  best: true
+  text_en: Why did heaven give birth to Hyo-chun and then also Chang-ho!!
+  note_en: 1999 Monthly Baduk comic about Go rivals
+- text: 왜 하늘은 A를 낳고 B, C, D, E…Z를 낳으셨는가
+  note: 별 볼 일 없는 대상을 조롱하는 용법. 댓글에 '하늘 다산왕이네', '많이도 낳았네'
+  src: https://namu.wiki/w/%EA%B8%B0%EC%83%9D%EC%9C%A0%20%ED%95%98%EC%83%9D%EB%9F%89
+  use: false

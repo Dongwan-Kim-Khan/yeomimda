@@ -1,0 +1,139 @@
+id: meowl
+name:
+  ko: 미울
+  en: Meowl
+aliases:
+- Meow+Owl
+- 고양이 부엉이 합성
+kind: image
+origin:
+  region: global
+  source: 2013년 포토샵 합성(중국 고양이 서과피 + 부엉이)
+  year: 2013
+  who: 서과피(고양이)
+  line: null
+  look: 고양이 머리와 부엉이 몸을 합성한 캐릭터 이미지
+  verified: web
+  src: https://namu.wiki/w/Meowl
+fetch:
+  query:
+  - Meowl meme
+  - 야옹이 부엉이 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=hhE7QMXRE1g
+    start: null
+    end: null
+    note: 'Yael Naim(공식 채널) — ''New Soul (Official Video)''(3분 42초). 이미지 밈이라 영상 시각은 없고, 밈 영상에 흔히 깔리는 배경 소리의 원곡 공식
+      뮤직비디오(나무위키: 주로 배속 음원 사용).'
+  local: null
+template:
+  url: https://i.kym-cdn.com/photos/images/newsfeed/003/139/712/66c.png
+  page: https://knowyourmeme.com/photos/3139712-meowl
+  file: cache/_templates/meowl.png
+  size:
+  - 716
+  - 1080
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: KYM 아카이브 2013 원작 웨이보 합성 원본(서과피+부엉이, 하단 원작자 로고만 있음)
+meaning: 고양이+부엉이 합성 캐릭터. 2025-08경부터 해외 인기
+explain: 고양이 머리와 부엉이 몸을 합성한 캐릭터. 2013년 중국 고양이 서과피 사진을 포토샵으로 합성한 것이고, 2025년 8월경부터 해외에서 인기를 얻었다.
+meaning_en: A cat + owl hybrid character, popular abroad since around Aug 2025.
+emotion:
+- 엉뚱
+- 귀여움
+- 기괴함
+use_when:
+- 이상한 동물 소재
+- 고양이와 부엉이를 섞은 듯한 괴상한 생명체를 마주쳤을 때
+- AI가 만든 이상한 합성 동물 그림을 공유할 때
+use_when_en:
+- Weird animal content
+- When you spot a creature that looks like a cat-owl mix
+- When you share a strange AI-made hybrid animal picture
+avoid:
+- 합성 사진 출처를 모르고 그대로 쓰기
+- 실제 고양이·부엉이 사진을 도용하기
+- 낯선 캐릭터인데 설명 한 줄 없이 쓰기
+avoid_en:
+- Using the edited image as is without knowing its source
+- Taking real cat or owl photos without permission
+- No one-line explanation for an unfamiliar character
+swap:
+  keep:
+  - 합성 외형
+  change:
+  - 자막
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2초. 이상한 동물이 나오는 컷에 이미지 통째로, 무음. 박 첫머리에 툭 올린다.
+  example:
+    situation: 새벽에 깨어 있는 나
+    text: (미울 짤) 아직 안 잠
+    situation_en: Me, awake at dawn
+    text_en: (Meowl image) Still not asleep
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-08
+risk:
+  level: mid
+  note: 합성 사진과 실제 고양이 사진은 출처를 확인하세요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 서과피(MelonPi·西瓜皮, 원본 고양이)
+  works:
+  - Sora(AI 영상 제작)
+  - Yael Naim - New Soul(배경음악, 제목만)
+  - 쥬쥬아이 - 好想你(간혹 사용, 제목만)
+  situations:
+  - 고양이
+  - 부엉이
+  - 합성
+  - AI 영상
+  - 브레인롯
+  - 동물
+  - 실사 영상
+  see:
+  - 고양이
+  - 부엉이
+  - 합성 캐릭터
+  - 동물
+  topic:
+  - 동물
+  - 캐릭터
+  - 영어권 밈
+  from:
+  - Sora
+  find:
+  - 고양이 부엉이 합성
+  - 머리는 고양이 몸은 부엉이
+  - 이상한 합성 동물
+  - 포토샵 합성
+  - AI 영상 인기
+  - 반은 고양이 반은 새
+  - 합성 캐릭터
+  - 미스터리한 동물
+variants:
+- text: 건강검진 받는 meowl
+  note: 디시 meowl 갤러리 글 제목
+  src: https://gall.dcinside.com/mgallery/board/view/?id=meowl&no=107
+  best: true
+  text_en: meowl getting a health checkup
+  note_en: DC meowl gallery post title
+- text: meowl과 크리스마스
+  note: 디시 meowl 갤러리 글 제목
+  src: https://gall.dcinside.com/mgallery/board/view/?id=meowl&no=121
+  text_en: meowl and Christmas
+  note_en: DC meowl gallery post title

@@ -1,0 +1,172 @@
+id: migan-eogeuro
+name:
+  ko: 미안하다 이거 보여주려고 어그로끌었다
+  en: Sorry, I baited you to show this
+aliases:
+- 미안하다 어그로 끌었다
+- 나루토 사스케 싸움수준
+- 가슴이 웅장해진다
+- 나루토 VS 사스케
+kind: image
+origin:
+  region: kr
+  source: 디시인사이드 꾸준글(나루토·사스케 만화 짤방 + 장문 낚시글)
+  year: 2019
+  who: 익명 게시글
+  line: 미안하다 이거 보여주려고 어그로끌었다.. 나루토 사스케 싸움수준 ㄹㅇ실화냐?
+  look: 제목 낚시 뒤 만화(나루토) 짤방 + 긴 한 덩어리 글. 2020년 3월 널리 퍼짐
+  verified: web
+  src: https://namu.wiki/w/%EB%AF%B8%EC%95%88%ED%95%98%EB%8B%A4%20%EC%9D%B4%EA%B1%B0%20%EB%B3%B4%EC%97%AC%EC%A3%BC%EB%A0%A4%EA%B3%A0%20%EC%96%B4%EA%B7%B8%EB%A1%9C%EB%81%8C%EC%97%88%EB%8B%A4
+fetch:
+  query:
+  - 미안하다 이거 보여주려고 어그로끌었다
+  - 어그로끌었다 나루토 사스케 짤
+  urls: []
+  local: null
+template:
+  url: https://i.namu.wiki/i/MovlgSHC0OuAZGP87_Ia-sDcejyOF4jkRHSUkf_jpsbB1FSmyZJMffArtbT5nZxzj0gd07-fXKEYqW8kZYcHNzmXmiRnfnj1Q-haLixKMaSdfrgTp4tTJ9jgSrYHoHSV6RgN9U2JFFj2t6jzKvaqCw.webp
+  page: https://namu.wiki/w/%EB%AF%B8%EC%95%88%ED%95%98%EB%8B%A4%20%EC%9D%B4%EA%B1%B0%20%EB%B3%B4%EC%97%AC%EC%A3%BC%EB%A0%A4%EA%B3%A0%20%EC%96%B4%EA%B7%B8%EB%A1%9C%EB%81%8C%EC%97%88%EB%8B%A4
+  file: cache/_templates/migan-eogeuro.webp
+  size:
+  - 784
+  - 423
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 나루토 vs 사스케 싸움 짤방(기존 humoruniv 302 대신 i.namu.wiki 사용, 784x423, hotlink_ok=true).
+meaning: 낚아 놓고 사과하며 갑자기 열광적으로 감탄하는 낚시 글 형식
+explain: 2019년 디시인사이드 나루토·사스케 만화 짤방과 낚시글에서 나온 형식. 제목으로 낚아 놓고 사과하다 갑자기 열광적으로 감탄한다. 제목은 거창한데 내용이 시시할 때 쓴다.
+meaning_en: '''Sorry, I baited you to show you this'' — a clickbait format that apologizes, then suddenly gushes
+  with excitement.'
+emotion:
+- 낚시
+- 열광
+- 뜬금없음
+use_when:
+- 뻔한 낚시 제목 뒤 뜬금없이 열광하는 장면
+- '''가슴이 웅장해진다'' 류 자막 얹을 때'
+- 제목은 심각한데 열어 보니 강아지 사진뿐일 때
+- 긴급 공지라더니 새로 산 장비를 자랑할 때
+- 낚시 글인 걸 알면서도 끝까지 보게 되는 장면
+use_when_en:
+- Random excitement after an obvious bait title
+- Adding 'my heart swells with pride'-style captions
+- When the title sounds serious but it's just puppy photos
+- When an urgent notice turns out to be a new gadget brag
+- A scene of reading to the end though you know it's clickbait
+avoid:
+- 옛날 밈인데 새 밈처럼 쓰기
+- 제목과 본문 낙차 없이 쓰기
+- 나루토 이미지를 크게 쓰기(저작권)
+avoid_en:
+- Using this dated meme as if it were new
+- Using it with no gap between the title and the content
+- Using the Naruto image large (copyright)
+swap:
+  keep:
+  - 제목-본문 낙차
+  - '''어그로끌었다'' 문장'
+  change:
+  - 감탄 대상(나루토 자리)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2초. 낚시 제목 컷 직후 열광하는 본문 컷으로 낙차를 둔다. 무음.
+  example:
+    situation: 낚시 제목 뒤 학식 사진
+    text: 미안하다 이거 보여주려고 어그로끌었다.. 학식 수준 ㄹㅇ실화냐?
+    situation_en: A cafeteria photo behind a clickbait title
+    text_en: Sorry, I baited you to show this.. is this cafeteria food for real?
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 나루토 만화 짤이 쓰였고 저작권이 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 우즈마키 나루토
+  - 우치하 사스케
+  - 이재석(스트리머)
+  - 허경영
+  works:
+  - 나루토 질풍전 476~477화
+  - '보루토: 나루토 더 무비'
+  - 디시인사이드
+  situations:
+  - 낚시글
+  - 어그로
+  - 갑자기 감탄
+  - 전설의 대결
+  - 합체·대결 장면
+  - 웅장함
+  - 억지 감동
+  see:
+  - 만화 캐릭터
+  - 닌자
+  topic:
+  - 애니·만화
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 나루토
+  - 나루토 질풍전
+  - 보루토
+  find:
+  - 낚시글 사과
+  - 어그로 끌어서 미안
+  - 사스케 싸움 수준
+  - 만화 짤 보여주기
+  - 갑자기 감탄하는 글
+  - 가슴이 웅장해진다
+  - 장문 낚시
+  - 제목 낚시 후 감탄
+variants:
+- text: XX OO 싸움 수준 ㄹㅇ실화냐
+  note: 전문 대신 대표 문구만 따서 쓰는 형식
+  src: https://namu.wiki/w/%EB%AF%B8%EC%95%88%ED%95%98%EB%8B%A4%20%EC%9D%B4%EA%B1%B0%20%EB%B3%B4%EC%97%AC%EC%A3%BC%EB%A0%A4%EA%B3%A0%20%EC%96%B4%EA%B7%B8%EB%A1%9C%EB%81%8C%EC%97%88%EB%8B%A4
+  use: false
+- text: 그 찐따같던 XX가 맞냐?
+  note: 대표 문구
+  src: https://namu.wiki/w/%EB%AF%B8%EC%95%88%ED%95%98%EB%8B%A4%20%EC%9D%B4%EA%B1%B0%20%EB%B3%B4%EC%97%AC%EC%A3%BC%EB%A0%A4%EA%B3%A0%20%EC%96%B4%EA%B7%B8%EB%A1%9C%EB%81%8C%EC%97%88%EB%8B%A4
+  use: false
+- text: 가슴이 웅장해진다
+  note: 가장 널리 퍼진 단문. 광고·게임 업적 등에서 패러디
+  src: https://namu.wiki/w/%EB%AF%B8%EC%95%88%ED%95%98%EB%8B%A4%20%EC%9D%B4%EA%B1%B0%20%EB%B3%B4%EC%97%AC%EC%A3%BC%EB%A0%A4%EA%B3%A0%20%EC%96%B4%EA%B7%B8%EB%A1%9C%EB%81%8C%EC%97%88%EB%8B%A4
+  use: false
+- text: 가슴이 쪼그라든다 / 가슴이 옹졸해진다
+  note: 약골끼리·치졸한 싸움일 때 기출변형
+  src: https://namu.wiki/w/%EB%AF%B8%EC%95%88%ED%95%98%EB%8B%A4%20%EC%9D%B4%EA%B1%B0%20%EB%B3%B4%EC%97%AC%EC%A3%BC%EB%A0%A4%EA%B3%A0%20%EC%96%B4%EA%B7%B8%EB%A1%9C%EB%81%8C%EC%97%88%EB%8B%A4
+  text_en: My chest is shrinking / My chest is getting petty
+  note_en: Variant for fights between weaklings or petty fights
+- text: 웅장이 가슴해진다
+  note: 뒤집은 변형
+  src: https://namu.wiki/w/%EB%AF%B8%EC%95%88%ED%95%98%EB%8B%A4%20%EC%9D%B4%EA%B1%B0%20%EB%B3%B4%EC%97%AC%EC%A3%BC%EB%A0%A4%EA%B3%A0%20%EC%96%B4%EA%B7%B8%EB%A1%9C%EB%81%8C%EC%97%88%EB%8B%A4
+  text_en: 웅장이 가슴해진다 (a flipped 'my heart swells with grandeur')
+  note_en: Reversed variant
+- text: 또락스가 웅장해진다
+  note: Escape from Tarkov 커뮤에서의 말장난
+  src: https://namu.wiki/w/%EB%AF%B8%EC%95%88%ED%95%98%EB%8B%A4%20%EC%9D%B4%EA%B1%B0%20%EB%B3%B4%EC%97%AC%EC%A3%BC%EB%A0%A4%EA%B3%A0%20%EC%96%B4%EA%B7%B8%EB%A1%9C%EB%81%8C%EC%97%88%EB%8B%A4
+  text_en: Ttorax is getting grand
+  note_en: 'Section 6: wordplay in the Escape from Tarkov community'
+- text: 미안하다, 어그로만 끌었다
+  note: 사이버펑크 2077 도전과제 이름
+  src: https://namu.wiki/w/%EB%AF%B8%EC%95%88%ED%95%98%EB%8B%A4%20%EC%9D%B4%EA%B1%B0%20%EB%B3%B4%EC%97%AC%EC%A3%BC%EB%A0%A4%EA%B3%A0%20%EC%96%B4%EA%B7%B8%EB%A1%9C%EB%81%8C%EC%97%88%EB%8B%A4
+  best: true
+  text_en: Sorry, all I did was bait you
+  note_en: Cyberpunk 2077 achievement name
+- text: 진짜 세계관 최강자들의 싸움이다...
+  note: Library of Ruina 도전과제
+  src: https://namu.wiki/w/%EB%AF%B8%EC%95%88%ED%95%98%EB%8B%A4%20%EC%9D%B4%EA%B1%B0%20%EB%B3%B4%EC%97%AC%EC%A3%BC%EB%A0%A4%EA%B3%A0%20%EC%96%B4%EA%B7%B8%EB%A1%9C%EB%81%8C%EC%97%88%EB%8B%A4
+  text_en: This really is a fight between the strongest in the universe...
+  note_en: A Library of Ruina achievement

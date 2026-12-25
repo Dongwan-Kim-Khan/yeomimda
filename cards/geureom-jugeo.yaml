@@ -1,0 +1,100 @@
+id: geureom-jugeo
+name:
+  ko: 그럼 죽어
+  en: Then die (bad reply / good reply)
+aliases:
+- 개죽이 그럼 죽어
+- 좋은 답변 나쁜 답변
+kind: image
+origin:
+  region: global
+  source: 2022년 11월 레딧 만화를 2024년 X에서 다시 그려 번역한 짤
+  year: 2022
+  who: (만화 캐릭터)
+  line: 그럼 죽어
+  look: '''나쁜 답변''과 ''좋은 답변''을 견줘 놓고, 좋은 답변은 ''그럼 죽어'' 한마디로 끝내는 만화'
+  verified: web
+  src: https://namu.wiki/w/%EA%B7%B8%EB%9F%BC%20%EC%A3%BD%EC%96%B4
+  src2: https://gall.dcinside.com/mgallery/board/view/?id=lostmedia&no=34204
+fetch:
+  query:
+  - 그럼 죽어 밈 짤
+  urls: []
+  local: null
+meaning: 긴 설명 대신 한마디로 논쟁을 끊는 막무가내 답
+explain: '''네 글이 이해가 안 돼''에 길게 설명하지 말고 ''그럼 죽어'' 한마디면 된다고 우기는 만화다. 2022년 레딧 그림을 2024년 X에서 번역해 다시 그리며 퍼졌고, 강아지 ''개죽이''
+  버전으로 더 유행했다. 설명하기 지칠 때 친한 사이에서 쓴다.'
+meaning_en: A comic claiming the best answer to 'I don't get your point' is a blunt 'then die'.
+emotion:
+- 귀찮음
+- 막무가내
+- 웃김
+use_when:
+- 친구가 게임 규칙을 다섯 번째 다시 물을 때
+- 민트초코 논쟁이 한 시간을 넘겼을 때
+- 단톡방에서 다 쓴 공지를 안 읽고 또 물을 때(친한 사이)
+- 조별 과제 회의가 같은 얘기로 맴돌 때 속으로
+use_when_en:
+- When a friend asks the game rules a fifth time
+- When the mint-chocolate debate passes an hour
+- When a close friend asks what the notice already says
+- When a meeting goes in circles (said in your head)
+avoid:
+- 우울하거나 힘들다고 말하는 사람에게
+- 처음 보는 사람과의 댓글 다툼
+avoid_en:
+- To someone who says they're struggling
+- In comment fights with strangers
+swap:
+  keep:
+  - 긴 쪽과 짧은 쪽을 나란히 놓는 대비
+  change:
+  - 질문
+  - 상황
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 긴 설명 화면을 2초 보여 주고 짤을 툭 끼운다. 1.5초.
+  example:
+    situation: 왜 지각했냐는 질문이 세 번째일 때
+    text: 그럼 죽어
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2024-09
+risk:
+  level: mid
+  note: 죽으라는 말이라 친한 사이가 아니면 상처나 신고 거리가 돼요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 논쟁
+  - 설명하기 귀찮음
+  - 말싸움
+  - 결론
+  see:
+  - 강아지
+  - 4컷
+  - 비교표
+  topic:
+  - 표정 짤
+  - 애니·만화
+  - 영어권 밈
+  - 인터넷 문화
+  - 비교·대결
+  from:
+  - 레딧
+  find:
+  - 한마디로 논쟁 끝내는 짤
+  - 강아지가 그럼 죽어
+  - 나쁜 답변 좋은 답변 만화
+  - 개죽이 짤 대사

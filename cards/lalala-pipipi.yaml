@@ -1,0 +1,121 @@
+id: lalala-pipipi
+name:
+  ko: 라라라 피피피
+  en: LALALA PIPIPI
+aliases:
+- LALALA PIPIPI
+- Aemeath Meme
+- Aemeath Brainrot
+kind: sound
+origin:
+  region: global
+  source: '요루시카 〈마타사부로〉 아카펠라 커버 × 명조: 워더링 웨이브'
+  year: 2026
+  who: 에이메스(캐릭터), 미나토 유키나(목소리)
+  line: 라라라 피피피
+  look: 게임 캐릭터 에이메스의 움직이는 이모티콘이 반복 멜로디에 맞춰 들썩이는 짧은 영상
+  verified: checked
+  src: https://namu.wiki/w/%EB%9D%BC%EB%9D%BC%EB%9D%BC%20%ED%94%BC%ED%94%BC%ED%94%BC
+  src2: https://namu.wiki/w/%EB%A7%88%ED%83%80%EC%82%AC%EB%B6%80%EB%A1%9C
+fetch:
+  query:
+  - 라라라 피피피 에이메스
+  - LALALA PIPIPI Aemeath
+  urls:
+  - url: https://www.youtube.com/watch?v=Dro2-l5H2nE
+    start: '0:00.0'
+    end: '0:09.5'
+    note: 분홍 머리 에이메스 이모티콘이 확성기·종·응원봉을 흔드는 반복 영상의 앞부분
+  local: null
+meaning: 아카펠라 커버음과 게임 캐릭터를 붙인 반복 중독 밈
+explain: '요루시카의 2021년 곡 〈마타사부로〉를 중국 빌리빌리 이용자가 〈BanG Dream!〉 미나토 유키나 목소리로 아카펠라 커버한 음원에서 나왔다. 여기에 〈명조: 워더링 웨이브〉 에이메스
+  이모티콘을 얹은 영상이 2026년 하반기 쇼츠와 틱톡에서 퍼졌다. 배경에 깔며 멍하거나 신난 캐릭터 짤을 반복해 보여 줄 때 쓴다.'
+meaning_en: A looping meme combining an a cappella cover of Yorushika's Matasaburo (with Yukina Minato's voice)
+  and an animated emote of Aemeath from Wuthering Waves.
+emotion:
+- 중독
+- 귀여움
+- 황당
+use_when:
+- 아무 생각 없이 게임 로딩 화면을 무한히 쳐다볼 때
+- 과제 하기 싫어 머릿속에 같은 노래만 맴돌 때
+- 친구가 엉뚱한 짤을 단톡방에 계속 도배할 때
+- 알바 끝나고 퇴근 버스에서 멍때리는 기분을 담을 때
+use_when_en:
+- Staring blankly at an endless game loading screen
+- When one catchy tune gets stuck on repeat while avoiding homework
+- When a friend keeps spamming goofy GIFs in the group chat
+- Capturing the zoned-out mood on the bus home after a shift
+avoid:
+- 조용하고 진지한 다큐멘터리나 추모 영상
+- 음원 권리 확인 없이 상업 광고 배경음악으로 쓰기
+avoid_en:
+- Quiet, serious documentaries or memorial videos
+- Using the track as commercial ad music without clearing rights
+swap:
+  keep:
+  - 반복되는 '라라라 피피피' 구간
+  - 박자에 맞춘 단순한 움직임
+  change:
+  - 등장하는 게임·애니 캐릭터
+  - 리믹스 장르
+edit:
+  layout: audio_only
+  sec: 8.0
+  audio: original
+  note: 3~6초 루프 영상으로 박자에 맞춰 캐릭터 짤을 흔들리게 편집한다.
+  example:
+    situation: 시험 끝난 날 밤 뇌가 완전히 비었을 때
+    text: 라라라 피피피
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 원곡과 게임 캐릭터, 목소리 소스가 모두 다른 저작권자에게 있어 상업용으로 쓰면 위험해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 요루시카
+  - 미나토 유키나
+  - 에이메스
+  works:
+  - 마타사부로
+  - '명조: 워더링 웨이브'
+  - BanG Dream!
+  situations:
+  - 멍때림
+  - 무한 반복
+  - 덕질
+  - BGM
+  see:
+  - 움직이는 이모티콘
+  - 게임 캐릭터
+  - 루프 영상
+  topic:
+  - 노래
+  - 게임
+  - 일본 밈
+  - 틱톡 챌린지
+  from:
+  - 마타사부로
+  - '명조: 워더링 웨이브'
+  find:
+  - 라라라 피피피 에이메스
+  - 명조 분홍머리 춤추는 짤
+  - 요루시카 마타사부로 아카펠라 밈
+  - LALALA PIPIPI 펑크 리믹스
+  - Aemeath Brainrot
+variants:
+- text: LALALA PIPIPI FUNK
+  note: 브라질리언 펑크 리믹스 제목
+  src: https://namu.wiki/w/%EB%9D%BC%EB%9D%BC%EB%9D%BC%20%ED%94%BC%ED%94%BC%ED%94%BC
+  text_en: LALALA PIPIPI FUNK
+  note_en: Title of a Brazilian phonk/funk remix of the meme sound

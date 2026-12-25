@@ -1,0 +1,112 @@
+id: dudeoji-samchon
+name:
+  ko: 두더지 삼촌
+  en: Don't touch moles recklessly (copypasta)
+aliases:
+- 두더쥐 삼촌
+- 삼촌이 두더지
+- 두더지 함부로 만지지 마라
+- 너희는 두더지 함부로 만지지 마라
+- 너네 두더지 함부로 만지지마라
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 등 커뮤니티 괴담 형식 유머 글
+  year: 2021
+  who: null
+  line: 너희는 두더지 함부로 만지지 마라
+  look: 철인삼종을 완주한 건강한 지인이나 삼촌이 시골 밭에서 두더지를 만졌다가 땅속으로 끌려갔다는 짧은 썰 글
+  verified: web
+  src: https://www.newstok.net/news/articleView.html?idxno=6355
+  src2: https://talk.op.gg/s/lol/humor/7177300/%EB%84%88%ED%9D%AC%EB%8A%94%20%EB%91%90%EB%8D%94%EC%A7%80%20%ED%95%A8%EB%B6%80%EB%A1%9C%20%EB%A7%8C%EC%A7%80%EC%A7%80%20%EB%A7%88%EB%9D%BC
+fetch:
+  query:
+  - 두더지 함부로 만지지 마라
+  - 두더지 삼촌 밈
+  urls: []
+  local: null
+meaning: 무해한 동물에게 당했다는 황당한 낚시 괴담
+explain: 철인삼종까지 완주하던 건강한 지인이 시골 밭에서 두더지를 만졌다가 땅속으로 끌려갔다는 커뮤니티 허풍 글에서 나왔다. 진지한 경험담처럼 시작해 황당하게 끝나는 게 웃음이다. 작고 만만해
+  보여도 함부로 건드리지 말라고 과장할 때 쓴다.
+meaning_en: An absurd Korean copypasta warning never to touch a mole because an athletic acquaintance supposedly
+  got dragged underground by one.
+emotion:
+- 황당
+- 낚시
+- 웃김
+- 과장
+use_when:
+- 시골이나 공원에서 귀여운 두더지 사진·영상이 올라왔을 때
+- 만만하게 본 과제나 업무에 예상 밖으로 호되게 당했을 때
+- 작고 약해 보이는 게임 몬스터나 캐릭터에게 어이없이 졌을 때
+- 친구가 별일 아니라며 무리한 알바·약속을 덥석 맡으려 할 때
+use_when_en:
+- When someone posts a photo or clip of a cute mole in a field
+- When a seemingly easy school or work task unexpectedly crushes you
+- When a tiny, harmless-looking video game enemy wipes you out
+- When a friend carelessly volunteers for a brutally hard favor
+avoid:
+- 실제 야생동물 사고나 실종 사건 소식 아래
+- 공포·재난 안내처럼 진짜 경고가 필요한 글
+avoid_en:
+- Under real wildlife attack or missing-person news
+- In genuine safety advisories that require accurate warnings
+swap:
+  keep:
+  - 진지한 경고 투 첫 줄('○○ 함부로 만지지 마라')
+  - 건강한 스펙의 인물이 황당하게 당하는 대비
+  change:
+  - 위험 대상(두더지를 다른 동물·게임 캐릭터·일감으로 교체)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 심각한 내레이션이나 흑백 컷 위에 두더지(또는 문제의 작은 대상) 사진을 천천히 확대하며 띄운다.
+  example:
+    situation: 게임에서 제일 약해 보이는 슬라임 보스한테 두 번 연속 죽었을 때
+    text: 너희는 슬라임 함부로 만지지 마라
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 커뮤니티에서 떠도는 허구 유머 글이라 부담 없이 변형해 써도 돼요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 낚시
+  - 허풍 괴담
+  - 과장
+  - 반전
+  - 동물 드립
+  see:
+  - 두더지
+  - 밭
+  - 경고 문구
+  topic:
+  - 동물
+  - 말투·대사
+  from:
+  - 디시인사이드
+  find:
+  - 철인삼종 두더지
+  - 두더지 만졌다가 땅속으로 끌려감
+  - 지인분 돌아가심 두더지
+  - 시골 밭 두더지 썰
+  - OO 함부로 만지지 마라
+variants:
+- text: 나 아는 지인은 치코리타에 돌아가셨어
+  note: 뉴스톡 기사 속 누리꾼 댓글로 두더지를 포켓몬 캐릭터로 바꾼 드립
+  src: https://www.newstok.net/news/articleView.html?idxno=6355
+  text_en: An acquaintance of mine was lost to a Chikorita
+  note_en: Comment quoted in NewsTok swapping the mole for a harmless Pokemon

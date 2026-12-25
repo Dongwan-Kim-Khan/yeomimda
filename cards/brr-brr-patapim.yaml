@@ -1,0 +1,130 @@
+id: brr-brr-patapim
+name:
+  ko: 브르르 브르르 파타핌
+  en: Brr Brr Patapim
+aliases:
+- Patapim
+- 파타핌
+kind: image
+origin:
+  region: global
+  source: AI로 만든 이탈리안 브레인롯 캐릭터. 코가 길고 발이 큰 나무 원숭이 모습. 2025-02 틱톡 영상에서 시작, 3월 말 유튜브·틱톡에서 유행
+  year: 2025
+  who: AI 캐릭터
+  line: Brr brr Patapim, il mio cappello è pieno di Slim!
+  look: 코주부원숭이와 나무가 합쳐진 모습에 큰 발. 이탈리아어 AI 음성이 "브르르 브르르 파타핌" 하고 시작해 이상한 이야기를 낭독한다.
+  verified: web
+  src: https://knowyourmeme.com/memes/brr-brr-patapim
+  src2: https://namu.wiki/w/%EB%B8%8C%EB%A5%B4%EB%A5%B4%20%EB%B8%8C%EB%A5%B4%EB%A5%B4%20%ED%8C%8C%ED%83%80%ED%95%8C
+fetch:
+  query:
+  - Brr Brr Patapim
+  - 브르르 브르르 파타핌
+  urls: []
+  local: null
+template:
+  url: https://i.kym-cdn.com/entries/icons/original/000/053/603/brr-brr-patapim.jpg
+  page: https://knowyourmeme.com/memes/brr-brr-patapim
+  file: cache/_templates/brr-brr-patapim.jpg
+  size:
+  - 2726
+  - 1532
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 코주부원숭이+나무 AI 캐릭터 원본 고해상도 이미지. 기존 yumcut.com 대신 KYM 원본 사용.
+meaning: 나무와 코주부원숭이를 합친 AI 캐릭터
+explain: 긴 코에 큰 발을 가진 숲속 캐릭터로, 2025년에 퍼진 이탈리안 브레인롯 가운데 하나다. 이탈리아어 AI 목소리가 이름을 외치며 시작하고, 퉁퉁퉁 사후르 같은 캐릭터와 누가 센지 자주
+  겨룬다. 뜬금없는 등장이나 대결 구도를 만들 때 쓴다.
+meaning_en: An AI brainrot creature that is part tree, part proboscis monkey
+emotion:
+- 엉뚱함
+- 웃김
+- 브레인롯
+use_when:
+- 아빠 슬리퍼를 신고 쿵쿵대며 거실에 나타났을 때
+- 추워서 입술을 떨다가 소리가 이름처럼 새어 나올 때
+- 초등학생 조카가 누가 더 센지 캐릭터 대결을 걸어올 때
+- 산에 갔다가 원숭이를 닮은 나무 옹이를 발견했을 때
+use_when_en:
+- When you stomp into the living room in dad's slippers
+- When your shivering lips start sounding like the name
+- When your little nephew challenges you to a character battle
+- When you spot a tree knot that looks like a monkey
+avoid:
+- AI 캐릭터를 실제 인물 얼굴과 합성
+avoid_en:
+- Merging the AI character with a real person's face
+swap:
+  keep:
+  - '"브르르 브르르 파타핌" 외치기'
+  change:
+  - 소개할 대상
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 큰 신발이나 발을 화면 가득 먼저 보여 주고, 쿵 하는 순간 '브르르 브르르 파타핌' 글자와 함께 얼굴로 올라간다.
+  example:
+    situation: 월요일 아침 내 상태 "브르르 브르르 파타핌"
+    text: Brr brr Patapim!
+    situation_en: 'My state on Monday morning: ''Brr brr Patapim'''
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-03
+risk:
+  level: mid
+  note: AI로 만든 캐릭터라 원작자가 분명하지 않아요. 영상을 그대로 가져오기보다 이름이나 말투만 쓰는 쪽이 안전해요. 원래 영상의 말에는 욕설이나 선정적인 표현이 섞인 것도 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - Italian Brainrot
+  situations:
+  - 브레인롯
+  - 힘 겨루기
+  - AI 영상
+  - 뜬금없음
+  see:
+  - 원숭이
+  - 나무
+  - 큰 발
+  - 캐릭터
+  topic:
+  - 캐릭터
+  - AI·기술
+  - 영어권 밈
+  - 동물
+  from:
+  - 이탈리안 브레인롯
+  find:
+  - 코주부원숭이 나무
+  - 이탈리아어 AI 캐릭터
+  - 큰 발 가진 괴물
+  - 퉁퉁퉁 사후르 친구
+  - 이상한 AI 동물
+  - 브르르 하는 캐릭터
+variants:
+- text: 어떻게 콜라이름이 부르르부르르파타핌 ㅋㅋ
+  note: 디시 리그 오브 레전드 갤러리 글 제목. 이상한 이름을 보고 브레인롯 캐릭터 이름을 갖다 붙임
+  src: https://gall.dcinside.com/board/view/?id=leagueoflegends6&no=16909646
+  best: true
+  text_en: How is a cola named Brr Brr Patapim lol
+  note_en: DC LoL gallery title; odd name likened to a brainrot character
+- text: Brr Brr Patapim VS Tung Tung Tung Sahur
+  note: 2025-03-24 틱톡에서 두 브레인롯 캐릭터를 대결시킨 힘겨루기 영상 캡션(좋아요 49.4만+)
+  src: https://knowyourmeme.com/memes/brr-brr-patapim
+  note_en: 2025-03-24 TikTok battle between two brainrot characters (494K+ likes)
+- text: 브르르 브르르 파타핌 퉁퉁퉁사후르 좋아하는 사람들은 재밌게볼듯
+  note: 디시 상업영화 갤러리 '영화가 150분짜리 이탈리안 브레인롯임' 글 본문. 정신없는 영화를 평하면서
+  src: https://gall.dcinside.com/mgallery/board/view/?id=commercial_movie&no=2056029
+  text_en: People who like 브르르 브르르 파타핌 and Tung Tung Tung Sahur will probably enjoy it
+  note_en: DC Inside film board post reviewing a chaotic movie

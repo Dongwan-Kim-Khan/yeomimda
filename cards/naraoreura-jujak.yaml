@@ -1,0 +1,113 @@
+id: naraoreura-jujak
+name:
+  ko: 날아오르라 주작이여
+  en: Soar, Vermilion Bird (it's rigged!)
+aliases:
+- 주작송
+- 환상게임 주제곡
+kind: sound
+origin:
+  region: kr
+  source: 투니버스 〈환상게임〉 한국판 주제곡 '사랑하는 사람을 위하여' (김현아)
+  year: 2001
+  who: 김현아
+  line: 날아오르라 주작이여
+  look: 조작이 의심되는 장면에 웅장한 애니 주제가를 배경음악으로 깐다
+  verified: checked
+  src: https://namu.wiki/w/%EB%82%A0%EC%95%84%EC%98%A4%EB%A5%B4%EB%9D%BC%20%EC%A3%BC%EC%9E%91%EC%9D%B4%EC%97%AC
+  src2: https://namu.wiki/w/%EC%A3%BC%EC%9E%91(%EC%9D%80%EC%96%B4)
+fetch:
+  query:
+  - 환상게임 한국판 오프닝 사랑하는 사람을 위하여
+  urls:
+  - url: https://www.youtube.com/watch?v=Li2ZFjLkw7A
+    start: '0:03.6'
+    end: '0:07.2'
+    note: 투니버스판 〈환상게임〉 오프닝 첫 소절, 붉은 새가 날아오르는 장면
+  local: null
+meaning: 조작(주작)을 비꼬며 띄우는 노래와 문구
+explain: 투니버스판 〈환상게임〉 주제곡 첫머리의 노랫말이다. 스타크래프트 승부조작 사건 뒤 '조작'을 돌려 '주작'이라 부르면서 조작을 상징하는 노래가 됐다. 누가 봐도 꾸며 낸 티가 나는 글이나
+  영상에 '주작 아니냐'는 뜻으로 쓴다.
+meaning_en: A Korean anime theme line used to call something staged, since 'jujak' (Vermilion Bird) is slang for
+  'faked'.
+emotion:
+- 의심
+- 비꼼
+- 웃김
+use_when:
+- 친구가 시험 공부 하나도 안 했다면서 만점을 받아 왔을 때
+- 단톡방에 너무 완벽한 연애 썰이 올라왔을 때
+- 게임에서 뽑기 한 번에 최고 등급이 나왔다는 인증을 봤을 때
+- 동생이 혼자 다 치웠다며 방 사진을 보낼 때
+- 가위바위보를 다섯 번 연속 같은 사람이 이겼을 때
+use_when_en:
+- When a friend who 'didn't study at all' gets a perfect score
+- When a too-perfect love story shows up in the group chat
+- When someone posts a one-pull jackpot in a game
+- When your sibling sends a photo claiming they cleaned alone
+- When the same person wins rock-paper-scissors five times in a row
+avoid:
+- 근거 없이 실제 사람을 조작범으로 모는 글
+- 광고·공모전 영상에 노래 음원 그대로 넣기
+avoid_en:
+- Accusing a real person of fraud without proof
+- Putting the actual song in ads or contest videos
+swap:
+  keep:
+  - 노래가 터지는 첫 소절
+  change:
+  - 조작이 의심되는 대상
+edit:
+  layout: audio_only
+  sec: 3.5
+  audio: original
+  note: 의심스러운 장면이 나오는 순간 노래 첫 소절부터 2~3초. 앞은 조용하게 둔다.
+  example:
+    situation: 친구의 무결점 다이어트 후기를 봤을 때
+    text: 날아오르라 주작이여
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 애니 주제곡 음원에는 저작권이 있고, 근거 없이 조작이라고 몰면 다툼이 될 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김현아
+  works:
+  - 환상게임
+  situations:
+  - 조작 의심
+  - 인증
+  - 거짓말
+  - 폭로
+  see:
+  - 노래
+  - 붉은 새
+  - 애니
+  topic:
+  - 애니·만화
+  - 노래
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 환상게임
+  find:
+  - 주작일 때 나오는 노래
+  - 조작 폭로 브금
+  - 주작 노래 애니
+  - 환상게임 주작 노래
+variants:
+- text: 주작작 주주작
+  note: 2013년 이후 더 많이 쓴 다른 주작 드립
+  src: https://namu.wiki/w/%EC%A3%BC%EC%9E%91(%EC%9D%80%EC%96%B4)
+  text_en: ju-ja-jak ju-ju-jak
+  note_en: A later chant used for the same accusation

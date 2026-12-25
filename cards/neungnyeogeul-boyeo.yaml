@@ -1,0 +1,102 @@
+id: neungnyeogeul-boyeo
+name:
+  ko: 당신의 능력을 보여 주세요
+  en: Show your ability (Samsung Card)
+aliases:
+- 히딩크 당신의 능력을 보여주세요
+- 삼성카드 당신의 능력
+kind: line
+origin:
+  region: kr
+  source: 〈삼성카드〉 TV 광고 (2002)
+  year: 2002
+  who: 삼성카드 광고 (거스 히딩크 편)
+  line: 당신의 능력을 보여 주세요
+  look: 2002년 월드컵을 앞두고 거스 히딩크 감독이 나온 카드 광고
+  verified: web
+  src: https://www.seoul.co.kr/news/2002/07/22/20020722014002
+  src2: https://cine21.com/news/view/?mag_id=10455
+fetch:
+  query:
+  - 삼성카드 당신의 능력을 보여주세요 히딩크
+  urls: []
+  local: null
+meaning: 기대를 걸며 실력을 발휘해 보라고 부추기는 광고 문구
+explain: 2002년 〈삼성카드〉 TV 광고 문구다. 월드컵을 앞두고 거스 히딩크 감독이 나온 편에서 '당신의 능력을 보여 주세요'라고 말해 화제가 됐고, 대표팀이 4강까지 오르며 더 회자됐다.
+  중요한 도전이나 내기를 앞둔 사람을 장난스럽게 응원할 때 쓴다.
+meaning_en: A 2002 Samsung Card ad line from the spot featuring coach Guus Hiddink, used playfully to hype someone
+  up before a big test.
+emotion:
+- 응원
+- 기대
+- 장난
+- 비장
+use_when:
+- 조별 발표를 앞두고 가장 준비 잘한 팀원이 마이크를 잡을 때
+- 인형 뽑기 기계 앞에 마지막 천 원짜리를 든 친구를 부추길 때
+- 노래방에서 고음 노래를 예약한 친구에게 마이크를 넘길 때
+- 팀전 게임에서 혼자 살아남은 아군에게 화면을 맡길 때
+use_when_en:
+- When the best-prepared teammate steps up to the mic for a group presentation
+- When a friend puts their last bill into a claw machine
+- When handing the karaoke mic to someone who picked a high-note song
+- When one teammate is left alive to clutch a round in a game
+avoid:
+- 신입이나 후배에게 과한 부담을 주는 진짜 업무 압박
+- 카드사 광고 원본 영상을 무단으로 삽입하기
+avoid_en:
+- Putting genuine unfair pressure on a rookie or junior coworker
+- Reusing the original credit-card commercial clip without permission
+swap:
+  keep:
+  - 정중하면서도 비장한 '당신의 ○○을 보여 주세요' 어투
+  change:
+  - 기대하는 실력이나 분야
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 승부가 걸린 동작 직전에 1초 멈춤과 함께 진지한 명조체 자막으로 띄운다.
+  example:
+    situation: 매운맛 4단계를 시킨 친구 앞에 숟가락이 놓인 순간
+    text: 당신의 능력을 보여 주세요
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 기업 TV 광고와 출연자 초상이 얽혀 있어 원본 영상 대신 문구만 가볍게 쓰는 게 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 거스 히딩크
+  works:
+  - 삼성카드 광고
+  situations:
+  - 응원
+  - 도전
+  - 기대
+  - 발표
+  see:
+  - 신용카드 광고
+  - 자전거 타는 정우성
+  - 월드컵 감독
+  topic:
+  - 광고
+  - 말투·대사
+  - 축구
+  - 스포츠
+  from:
+  - 삼성카드
+  find:
+  - 히딩크 카드 광고
+  - 2002 월드컵 카드 광고
+  - 삼성카드 능력 문구

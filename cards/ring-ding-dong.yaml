@@ -1,0 +1,108 @@
+id: ring-ding-dong
+name:
+  ko: 링딩동
+  en: Ring Ding Dong (CSAT Banned Song)
+aliases:
+- Ring Ding Dong
+- 수능 금지곡 링딩동
+kind: sound
+origin:
+  region: kr
+  source: 샤이니 미니 3집 〈2009, Year Of Us〉 타이틀곡 〈Ring Ding Dong〉
+  year: 2009
+  who: 샤이니
+  line: 링딩동
+  look: SHINee 글자가 크게 걸린 어두운 세트에서 검은 옷을 입은 샤이니 멤버들이 군무를 추는 뮤직비디오 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%A7%81%EB%94%A9%EB%8F%99
+  src2: https://www.joongang.co.kr/article/19035222
+fetch:
+  query:
+  - 샤이니 Ring Ding Dong SMTOWN
+  - 링딩동 수능 금지곡
+  urls:
+  - url: https://www.youtube.com/watch?v=roughtzsCDI
+    start: '0:17.5'
+    end: '0:24.5'
+    note: SMTOWN — 어두운 세트에서 '링딩동' 후렴에 맞춰 군무를 추는 뮤직비디오 장면
+  local: null
+meaning: 시험 전에 들으면 머릿속에 계속 맴도는 대표 중독 곡
+explain: 2009년 10월 발매된 샤이니 미니 3집 타이틀곡 〈Ring Ding Dong〉에서 나왔다. 유영진이 쓴 반복적인 후렴이 머릿속에서 떠나지 않아 수험생들 사이에서 시험 전에 피할 곡으로
+  불렸다. 집중해야 하는데 쓸데없는 멜로디나 말이 자꾸 맴돌 때 쓴다.
+meaning_en: SHINee's 2009 hook song famously dubbed a 'CSAT banned song' in Korea because its repetitive chorus
+  gets stuck in students' heads.
+emotion:
+- 중독
+- 당황
+- 웃김
+use_when:
+- 시험 전날 도서관에서 자꾸 다른 노랫말이 머릿속에 맴돌 때
+- 과제나 코딩에 집중해야 하는데 한 구절이 계속 재생될 때
+- 친구가 시험 앞두고 굳이 중독성 있는 영상을 보내왔을 때
+- 알바 중 매장 BGM을 하루 종일 들어 퇴근 뒤에도 들릴 때
+use_when_en:
+- When a catchy chorus keeps looping in your head the night before an exam
+- When a single phrase blocks you from focusing on homework or coding
+- When a friend sends an earworm video right before your test
+- When a store BGM keeps replaying in your head after your shift
+avoid:
+- 수익화 영상이나 광고에 원곡 음원 그대로 삽입하기
+- 진짜 불안이나 수면 문제를 겪는 사람에게 장난으로 틀기
+avoid_en:
+- Embedding the original song directly in monetized videos or ads
+- Playing it as a prank on someone dealing with real anxiety or insomnia
+swap:
+  keep:
+  - 반복 후렴의 압박감
+  - 시험·집중 방해라는 맥락
+  change:
+  - 집중을 깨는 상황이나 대상
+edit:
+  layout: audio_only
+  sec: 7.0
+  audio: original
+  note: 공부하거나 고민하는 얼굴 뒤에 후렴 2~3초만 짧게 치고 끊는다.
+  example:
+    situation: 기말고사 전날 30분만 쉬려다 숏츠에서 중독성 있는 멜로디를 들었을 때
+    text: 내 집중력은 이미 링딩동
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 음원과 뮤직비디오 저작권이 기획사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 샤이니
+  works:
+  - Ring Ding Dong
+  situations:
+  - 집중 방해
+  - 시험 기간
+  - 귀벌레
+  - 중독
+  see:
+  - 군무
+  - 어두운 세트
+  - 아이돌 무대
+  topic:
+  - 노래
+  - 아이돌
+  - 시험
+  - 학교
+  from:
+  - Ring Ding Dong
+  find:
+  - 수능 전에 듣지 말라는 노래
+  - 샤이니 중독 노래
+  - 머릿속에 맴도는 2009년 아이돌 곡
+  - 수험생 금지곡 1위

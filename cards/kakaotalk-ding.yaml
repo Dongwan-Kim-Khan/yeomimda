@@ -1,0 +1,124 @@
+id: kakaotalk-ding
+name:
+  ko: 카톡 알림음(까톡)
+  en: KakaoTalk notification
+aliases:
+- KakaoTalk 벨소리
+- 카톡 벨소리
+- 까똑
+- 카카오톡 알림음
+kind: sound
+origin:
+  region: kr
+  source: 카카오톡
+  year: null
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.myinstants.com/en/search/?name=korean
+fetch:
+  query:
+  - 카톡 소리 효과음
+  - KakaoTalk sound
+  urls:
+  - url: https://www.youtube.com/watch?v=HFv4DaYEfHA
+    start: '0:00.0'
+    end: '0:00.6'
+    note: '''카톡 알림음'' 1.4초 효과음 영상(2021-11-09). 소리는 0:00~0:00.6에 한 번 남. 카카오톡 공식 채널의 효과음 영상은 못 찾음.'
+  - url: https://www.myinstants.com/en/instant/kakaotalk-belsori-2042/
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 카카오톡 메시지 도착 소리 '카톡'
+explain: 카카오톡 메시지가 도착할 때 나는 알림음 '카톡'. 답장을 기다리다 알림이 울리는 순간이나 메시지가 오는 장면에 효과음으로 쓴다.
+meaning_en: The KakaoTalk message alert sound, 'ka-tok'.
+emotion:
+- 알림
+- 반가움
+use_when:
+- 메시지 화면 도착 컷 프레임 맞춰
+- 답장 기다리다 오는 순간
+- 좋아하는 사람의 답장을 기다리다 알림이 울릴 때
+- 합격 발표 날 문자가 오는 순간 심장이 뛸 때
+- 엄마가 보낸 메시지가 도착해 폰을 확인할 때
+use_when_en:
+- Timed to a message arriving on screen
+- The moment a long-awaited reply comes
+- When a notification rings while waiting for a crush's reply
+- When your heart jumps as a text arrives on result day
+- When your mom's message arrives and you check your phone
+avoid:
+- 알림음을 너무 길게 반복해 소음처럼 쓰기
+- 실제 카톡 화면에 타인 대화·이름이 보이게 쓰기
+- 메시지가 오는 화면 컷 프레임 없이 소리만 쓰기
+avoid_en:
+- Repeating the alert so long it becomes noise
+- Showing other people's chats or names on a real KakaoTalk screen
+- Using only the sound with no shot of a message arriving
+swap:
+  keep:
+  - 짧은 그 소리
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 소리만(audio_only) 1초 안쪽. 메시지 도착 프레임에 맞춰 한 번만, -12~-6dB. 화면에 실제 대화가 나오면 블러 처리.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 카카오 앱 소리예요. 밈 효과음으로 널리 퍼졌어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people: []
+  works:
+  - 카카오톡
+  situations:
+  - 메시지 도착
+  - 알림
+  - 카톡
+  - 답장
+  - 핸드폰
+  - 일상
+  - 효과음
+  see:
+  - 카카오톡
+  - 휴대폰
+  topic:
+  - 효과음
+  - 스마트폰·메신저
+  from:
+  - 카카오톡
+  find:
+  - 카톡 소리
+  - 메시지 알림음
+  - 띠링 알림
+  - 카톡 왔다
+  - 알림 소리
+  - 까똑 소리
+  - 메신저 알림
+variants:
+- text: 꾸붕이 까톡 2주째 0개라서 울었어 ㅠㅠ
+  note: '디시 바르셀로나 갤 글 제목: 카톡 알림이 안 온다는 자조'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=barca&no=3124297
+  best: true
+  text_en: 꾸붕이 (a gallery user) cried over 0 까톡 (KakaoTalk pings) for two weeks
+  note_en: DC Barcelona gallery title; joking that no messages come
+- text: 까톡 까톡
+  note: '디시 걸그룹 갤 글 제목: 알림음 소리를 글자로'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kpopgirlgroup&no=2283129
+  text_en: 까톡 까톡 (ka-tok, ka-tok)
+  note_en: 'DC girl-group gallery title: the alert sound in letters'

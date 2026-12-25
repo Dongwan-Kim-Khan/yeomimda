@@ -1,0 +1,112 @@
+id: buriburi-dance
+name:
+  ko: 부리부리 댄스
+  en: Buriburi dance (Shin-chan butt dance)
+aliases:
+- 짱구 엉덩이 춤
+- 부리부리 춤
+- 엉덩이 실룩실룩
+kind: scene
+origin:
+  region: kr
+  source: 짱구는 못말려 (원작 만화·TV 애니)
+  year: 1990
+  who: 신짱구(노하라 신노스케)
+  line: 엉덩이 실룩실룩~
+  look: 두 손으로 엉덩이를 잡거나 허리를 뒤로 빼고 좌우로 흔들며 약 올리는 춤
+  verified: checked
+  src: https://namu.wiki/w/%EB%85%B8%ED%95%98%EB%9D%BC%20%EC%8B%A0%EB%85%B8%EC%8A%A4%EC%BC%80
+  src2: https://www.youtube.com/watch?v=VScFmm9B6xU
+fetch:
+  query:
+  - 짱구는 못말려 부리부리 댄스
+  - 짱구 엉덩이 춤
+  urls:
+  - url: https://www.youtube.com/watch?v=q5uAnFzYRWs
+    start: '0:00.5'
+    end: '0:05.0'
+    note: 수영장에서 짱구가 '엉덩이 실룩실룩'하며 춤추는 장면
+  local: null
+meaning: 상대를 약 올리거나 신났을 때 추는 엉덩이 춤
+explain: 일본 만화·애니메이션 〈짱구는 못말려〉의 주인공 신짱구가 즐겨 추는 대표 엉덩이 춤이다. 한국에서는 짱구 특유의 능청스러운 동작으로 알려져 숏폼·틱톡에서 자주 따라 춘다. 2023년 바밍타이거의
+  곡 〈Buriburi〉도 이 춤에서 영감을 받았다. 신나거나 장난으로 약 올릴 때 쓴다.
+meaning_en: Shin-chan's signature goofy butt-wiggling dance from Crayon Shin-chan, widely copied in short-form videos
+  to tease friends or celebrate.
+emotion:
+- 유쾌함
+- 장난
+- 신남
+use_when:
+- 금요일 퇴근이나 종강 직전에 기분이 주체 안 될 때
+- 친구와 내기에서 이긴 뒤 얄밉게 세리머니할 때
+- 할 일은 산더미인데 딴짓하며 흥얼거릴 때
+- 아이들이나 반려동물이 엉덩이를 흔들며 걸어갈 때
+use_when_en:
+- When you cannot contain your joy right before leaving work on Friday
+- When doing a smug victory dance after winning a bet with a friend
+- When procrastinating cheerfully with a pile of chores waiting
+- When a kid or pet wiggles their butt while walking
+avoid:
+- 노출이 심한 원작 초기 장면을 전체 공개 계정에 그대로 올리기
+- 진지한 사과나 공식 안내 영상
+avoid_en:
+- Posting raw early uncensored scenes on general-audience accounts
+- Serious apologies or official announcements
+swap:
+  keep:
+  - 엉덩이를 좌우로 리듬감 있게 흔드는 능청스러운 동작
+  change:
+  - 추는 사람과 배경 음악
+edit:
+  layout: hero
+  sec: 4.5
+  audio: original
+  note: 경쾌한 비트에 맞춰 3~4초 반복 편집하거나 춤 시작 박자에 효과음을 얹는다.
+  example:
+    situation: 기말고사 마지막 과목 제출 버튼을 눌렀을 때
+    text: 엉덩이 실룩실룩~
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션 영상이라 저작권은 원작사와 배급사에 있고, 노출 장면은 피하는 게 좋아요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 우스이 요시토
+  works:
+  - 짱구는 못말려
+  situations:
+  - 세리머니
+  - 신남
+  - 약 올리기
+  - 댄스
+  see:
+  - 수영장
+  - 엉덩이 춤
+  - 어린이 캐릭터
+  topic:
+  - 애니·만화
+  - 춤
+  from:
+  - 짱구는 못말려
+  find:
+  - 짱구 엉덩이 흔드는 춤
+  - 실룩실룩 댄스 짤
+  - 부리부리 챌린지
+  - 짱구 수영장 엉덩이춤
+variants:
+- text: Buriburi (바밍타이거)
+  note: 짱구 부리부리 댄스에서 영감을 받아 만든 정규 1집 수록곡(2023)
+  src: https://www.youtube.com/watch?v=VScFmm9B6xU
+  text_en: Buriburi (Balming Tiger)
+  note_en: 2023 track inspired by Shin-chan's Buriburi dance

@@ -1,0 +1,137 @@
+id: john-politics
+name:
+  ko: John Politics
+  en: null
+aliases:
+- 존 폴리틱스
+- 글렌 파월 대통령짤
+- OO Politics
+- is he john politics
+kind: image
+origin:
+  region: global
+  source: 2025-09 GQ 인터뷰 화보(배우 글렌 파월)
+  note: 화보부터가 남성들의 환상을 비꼬려던 것이었는데, 그 사진이 다시 놀림감이 됐다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/185
+fetch:
+  query:
+  - John Politics
+  urls:
+  - url: https://www.youtube.com/watch?v=KGAaL1u7CxA
+    start: null
+    end: null
+    note: 이미지 밈이라 시각 없음. 원본은 GQ 화보 사진(영상 아님, GQ 원문 URL은 못 찾음).
+  local: null
+template:
+  url: https://i.imgflip.com/ay0dev.png
+  page: https://imgflip.com/meme/661786087/John-Politics
+  file: cache/_templates/john-politics.png
+  size:
+  - 566
+  - 525
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 글렌 파월 GQ 가짜 대선후보 화보(John Politics) 빈 틀.
+meaning: 게임 속 정치인처럼 번지르르한 사람을 놀리는 짤
+explain: 배우 글렌 파월이 2025년 GQ 화보에서 성조기 앞에 선 가짜 대선후보를 연기한 사진이다. 2026년 7월 다시 돌며 한 X 이용자의 글로 'John Politics'라는 가명이 붙었다.
+  지나치게 꾸민 사진이나 어색한 홍보물을 놀릴 때 쓴다.
+meaning_en: Glen Powell's photoshoot posing in front of a US flag like a 'fake presidential candidate', likened
+  to a GTA politician.
+emotion:
+- 어색
+- 유머
+use_when:
+- 프로필 사진을 지나치게 비장하게 찍어 올린 친구를 놀릴 때
+- 졸업사진에서 괜히 자세를 잡다 어색해졌을 때
+- 선거 포스터처럼 손을 내밀고 셀카를 찍었을 때
+- 너무 반듯해서 게임 속 인물 같은 사람을 봤을 때
+use_when_en:
+- When you tease a friend's overly solemn profile photo
+- When your grad photo pose comes out stiff
+- When your selfie looks like a campaign poster
+- When someone looks so polished they seem like a game NPC
+avoid:
+- 실존 배우를 조롱하는 연출
+- 실제 정치 선전으로 읽히게 쓰기
+- 성조기 구도 없이 일반 포즈 사진에 쓰기
+avoid_en:
+- Mocking the real actor
+- Use that reads as real political propaganda
+- Ordinary posed photos without the US-flag layout
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 과하게 폼 잡은 사진에 성조기풍 배경을 깔고 아래에 '○○ Politics'를 선거 현수막 글씨로 붙인다.
+  example:
+    situation: 학생회장 선거 포스터 패러디
+    text: Vote for me
+    situation_en: Student-president election poster parody
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-7
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 글렌 파월
+  works:
+  - GQ 인터뷰 화보(2025년 9월)
+  - GTA
+  situations:
+  - 번지르르함
+  - NPC
+  - 가짜 정치인
+  - 화보
+  - 비현실적 완벽함
+  - 프로필 사진
+  - 게임 비유
+  see:
+  - 성조기
+  - 정장 입은 남자
+  - 배우
+  topic:
+  - 영화
+  - 인터넷 문화
+  - 게임
+  from:
+  - GTA
+  find:
+  - 가짜 대선후보
+  - 성조기 앞 포즈
+  - 정치인 같은 화보
+  - GTA 정치인
+  - 대통령 후보 짤
+  - 정치인 컨셉 사진
+  - 가명 밈
+variants:
+- text: john politics 😭 ✌️
+  note: 틱톡 캡션, 번지르르한 대통령풍 사진 밈
+  text_en: john politics 😭 ✌️
+  note_en: TikTok caption on the glossy presidential photo meme
+  src: https://trending.knowyourmeme.com/editorials/guides/who-is-john-politics-the-viral-glen-powell-president-memes-on-tiktok-and-twitter-explained
+  best: true
+- text: Final John Politics post😢
+  note: 틱톡 캡션, 이 밈 마지막 게시물이라며
+  text_en: Final John Politics post😢
+  note_en: TikTok caption announcing a last post of the meme
+  src: https://trending.knowyourmeme.com/editorials/guides/who-is-john-politics-the-viral-glen-powell-president-memes-on-tiktok-and-twitter-explained

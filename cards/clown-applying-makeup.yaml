@@ -1,0 +1,151 @@
+id: clown-applying-makeup
+name:
+  ko: 광대 분장 단계
+  en: Clown Applying Makeup
+aliases:
+- Putting on Clown Makeup
+- Clown Makeup Tutorial
+- 광대 화장 밈
+- 삐에로 분장
+kind: image
+origin:
+  region: global
+  source: YouTube 채널 SmiffysFancyDress 'Male Clown Make-up Tutorial' (2015 업로드, 2019 유행)
+  year: 2015
+  who: 광대 분장을 하는 남성
+  line: null
+  look: 왼쪽 열에 4개의 텍스트 칸, 오른쪽 열에 맨얼굴→베이스→눈화장→완성된 광대까지 4단계 사진이 세로로 놓인 표.
+  verified: web
+  src: https://knowyourmeme.com/memes/putting-on-clown-makeup
+  src2: https://imgflip.com/meme/Clown-Applying-Makeup
+fetch:
+  query:
+  - Clown Applying Makeup template
+  - 광대 분장 밈
+  urls:
+  - url: https://imgflip.com/meme/Clown-Applying-Makeup
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/38el31.jpg
+  page: https://imgflip.com/meme/Clown-Applying-Makeup
+  file: cache/_templates/clown-applying-makeup.jpg
+  size:
+  - 750
+  - 798
+  blank: true
+  animated: false
+  boxes:
+  - name: 1단계 합리화
+    x: 0.02
+    y: 0.015
+    w: 0.52
+    h: 0.225
+    style: dark
+    align: center
+    valign: middle
+  - name: 2단계 합리화
+    x: 0.02
+    y: 0.26
+    w: 0.52
+    h: 0.23
+    style: dark
+    align: center
+    valign: middle
+  - name: 3단계 합리화
+    x: 0.02
+    y: 0.51
+    w: 0.52
+    h: 0.23
+    style: dark
+    align: center
+    valign: middle
+  - name: 4단계 합리화
+    x: 0.02
+    y: 0.76
+    w: 0.52
+    h: 0.225
+    style: dark
+    align: center
+    valign: middle
+  caption: null
+  note: 왼쪽 4칸 흰 여백 표준 빈 틀.
+meaning: 헛된 생각을 이어갈수록 광대가 되어 가는 자조 짤
+explain: 광대 분장 강좌 영상의 장면을 맨얼굴부터 완성까지 네 칸으로 늘어놓은 짤로, 2019년 트위터에서 퍼졌다. 칸마다 점점 무리한 생각이나 변명을 적으면 마지막엔 완벽한 광대가 된다. 혼자
+  착각을 키운 과정을 스스로 놀릴 때 쓴다.
+meaning_en: 'A self-mocking image: each step of wishful thinking turns you further into a clown.'
+emotion:
+- 자조
+- 후회
+- 어이없음
+- 현타
+use_when:
+- 답장 없는 썸 상대를 바빠서 그럴 거라고 계속 감싸 줄 때
+- 교수님이 시험을 쉽게 낸다는 말만 믿고 책을 덮었을 때
+- 이번 달은 아낄 거라 해 놓고 세일이라서 산 건 괜찮다고 우길 때
+- 팀장의 곧 연봉 올려 준다는 말을 삼 년째 믿고 있을 때
+use_when_en:
+- When you keep excusing a crush who never texts back
+- When you close the book because the professor said the exam would be easy
+- When sale purchases somehow don't count against your budget
+- When you've believed the raise is coming for three years
+avoid: []
+swap:
+  keep:
+  - 1단계에서 4단계로 갈수록 완성되는 광대 분장 순서
+  change:
+  - 1~4단계 왼쪽 텍스트 칸
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 직접 분장한 네 컷이나 코 붙이기 연출을 쓰고, 생각이 한 단계 늘 때마다 한 줄씩 얹는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 실존 일반인이 나온 화장 영상 캡처라 얼굴을 바꾸거나 쓰지 않는 쪽이 안전해요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: we overwork kids; we give them lots of homework; we give kids depression; why do they hate school
+  note: 'imgflip 인기 짤: 4칸 분장 단계에 한 줄씩'
+  src: https://imgflip.com/i/4lny1g
+  note_en: 'imgflip top meme: a line on each of 4 makeup stages'
+- text: I'll just check one email before bed; Ooh, a 2-minute video about ancient spoons
+  note: 'imgflip 인기 짤: 자기 전 딴짓이 커지는 단계'
+  src: https://imgflip.com/i/ap68ja
+  note_en: 'imgflip top meme: bedtime distractions escalating'
+- text: Someone makes a game; They add "Alpha" or "Beta" at the end of the title/logo
+  note: 'imgflip 인기 짤: 게임 개발자 단계'
+  src: https://imgflip.com/i/ahd9hx
+  note_en: 'imgflip top meme: game developer stages'
+labels:
+  see:
+  - 광대
+  - 화장
+  - 얼굴
+  - 표
+  topic:
+  - 표정 짤
+  - 인터넷 문화
+  - 영어권 밈
+  find:
+  - 광대 분장하는 단계
+  - 점점 광대가 됨
+  - 바보 되는 과정
+  - 합리화 자조
+  - 4단계 화장 변신
+  - 피에로 분장
+  - 맨얼굴에서 광대로
+  - 스스로 바보 만드는 짤

@@ -1,0 +1,115 @@
+id: hoyi-gwonri
+name:
+  ko: 호의가 계속되면 권리인 줄 알아요
+  en: Kindness repeated becomes a right
+aliases: []
+kind: line
+origin:
+  region: kr
+  source: 부당거래 (영화)
+  year: 2010
+  who: null
+  line: 호의가 계속되면은 그게 권리인 줄 알아요.
+  look: null
+  verified: checked
+  src: https://www.wikitree.co.kr/articles/1003501
+fetch:
+  query:
+  - 부당거래 호의가 계속되면 권리인 줄 알아요
+  urls:
+  - url: https://www.youtube.com/watch?v=EcTKvwthsMU
+    start: '0:42.0'
+    end: '0:47.0'
+    note: 영화 부당거래 주양 검사(류승범) '호의가 계속되면은 그게 권리인 줄 알아요.' 장면
+  local: null
+meaning: 계속 베푼 호의를 당연시하는 상대에게
+explain: 영화 〈부당거래〉(2010)의 대사 '호의가 계속되면은 그게 권리인 줄 알아요'. 계속 베푼 호의를 당연하게 여기는 상대에게 쓴다.
+meaning_en: '''Keep being kind and they think it''s their right'' — for someone who takes your kindness for granted.'
+emotion:
+- 짜증
+- 명언
+use_when:
+- 은근 갑질·부탁 거절
+- 친구가 매번 과제 도와 달라고 당연하게 부탁할 때
+- 한 번 밥을 사 줬더니 계속 나만 내길 바랄 때
+- 룸메이트가 내 물건을 허락 없이 계속 쓸 때
+use_when_en:
+- Subtle bossing around, or refusing a favor
+- When a friend assumes you'll help with homework every time
+- When you paid once and now you're expected to pay always
+- When your roommate keeps using your things without asking
+avoid:
+- 영화 원본 장면을 길게 쓰기
+- 실제로 도움을 준 상대에게 훈계하듯 쓰기
+- 대사 순서를 바꾸기
+avoid_en:
+- Using the original film scene at length
+- Saying it like a lecture to someone who really helped you
+- Changing the order of the line
+swap:
+  keep:
+  - 대사
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 은근 갑질·부탁 거절 컷에 대사 문구만 박에 맞춰. 소리 없음.
+  example:
+    situation: 매번 노트 빌려 가는 친구
+    text: 호의가 계속되면은 그게 권리인 줄 알아요.
+    situation_en: The friend who borrows my notes every time
+    text_en: Keep being kind and they think it's their right.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people: []
+  works:
+  - 부당거래
+  - 한국영상자료원 '대사극장' 한국 영화 명대사 100선(75번째)
+  situations:
+  - 호의
+  - 권리
+  - 인간관계
+  - 부탁
+  - 배은망덕
+  - 직장
+  - 당연하게 여김
+  topic:
+  - 친구
+  - 말투·대사
+  - 영화
+  from:
+  - 부당거래
+  find:
+  - 호의가 계속되면
+  - 당연하게 여기는 사람
+  - 영화 명대사
+  - 계속 부탁하는 친구
+  - 베풀면 권리인 줄
+  - 배은망덕
+  - 거절할 때
+variants:
+- text: 호이가 계속되면 둘리인 줄 안다
+  note: 텐아시아 칼럼 제목. '호의→호이', '권리→둘리' 말장난
+  src: https://www.tenasia.co.kr/article/2020012344524
+  best: true
+  text_en: Keep saying 'hoi' and they think you're Dooly
+  note_en: TenAsia column title; pun on hoyi→hoi, gwonri→Dooly
+- text: 호이가 계속되니 둘리인 줄 아냐?
+  note: 칼럼에 나온 변형 문장
+  src: https://www.tenasia.co.kr/article/2020012344524
+  text_en: The 'hoi' keeps going, so you think you're Dooly? (a sound pun on the line)
+  note_en: Variant sentence in the same column

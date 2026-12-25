@@ -1,0 +1,13 @@
+{
+  "name": "yeomimda",
+  "displayName": "여밈다 — Korean Meme Cards",
+  "version": "0.1.0",
+  "description": "여밈다(여기 밈 다 있어요) — Korean Meme Cards. 한국어 밈 카드 2,000장+ — 영상·캐러셀 장면에 맞는 밈(장면·짤·소리·문구)을 찾고, 원본 링크·시각·넣는 법·위험 표시까지 알려 주는 스킬 + MCP. Korean meme cards: find the right Korean meme for a scene, with source links, timestamps and usage rules.",
+  "author": {
+    "name": "Dongwan-Kim-Khan"
+  },
+  "homepage": "https://github.com/Dongwan-Kim-Khan/yeomimda",
+  "repository": "https://github.com/Dongwan-Kim-Khan/yeomimda",
+  "license": "MIT",
+  "keywords": ["korean", "meme", "memes", "한국어", "밈", "shorts", "reels", "video-editing", "mcp"]
+}

@@ -1,0 +1,112 @@
+id: sasuke-iyagi
+name:
+  ko: 사스케 이야기가 안 끝난다
+  en: Sasuke, the Story Never Ends
+aliases:
+- 사스케 대화가 안 끝난다
+- 얘기가 안 끝난다 사스케
+kind: format
+origin:
+  region: kr
+  source: 만화 〈나루토〉 404화 커뮤니티 왜곡 짤
+  year: null
+  who: 우치하 오비토·우치하 사스케·호시가키 키사메
+  line: 사스케… 이야기가 안 끝난다…
+  look: 오비토가 같은 설명을 되풀이하고 사스케가 계속 반문하는 사이 키사메가 엉뚱한 말을 얹는 만화 컷 편집 짤
+  verified: web
+  src: https://namu.wiki/w/%EC%9A%B0%EC%B9%98%ED%95%98%20%EC%82%AC%EC%8A%A4%EC%BC%80
+  src2: https://arca.live/b/bluearchive/97972524
+fetch:
+  query:
+  - 사스케 이야기가 안 끝난다
+  - 난독증 사스케 왜곡짤
+  urls: []
+  local: null
+meaning: 몇 번 설명해도 못 알아들어 대화가 제자리를 도는 상황
+explain: 만화 〈나루토〉 404화 장면에 한국 커뮤니티가 엉뚱한 대사를 합성해 만든 왜곡 짤이다. 오비토가 똑같은 설명을 해도 사스케가 계속 되물어 '이야기가 안 끝난다'고 한탄하는 구도로, 설명을
+  해도 이해가 안 되는 답답한 소통을 비유할 때 쓴다.
+meaning_en: An edited Naruto manga meme where Obito sighs 'the story never ends' because Sasuke keeps misunderstanding
+  the same explanation.
+emotion:
+- 답답
+- 황당
+- 무한반복
+- 웃김
+use_when:
+- 게임 뉴비한테 공략을 세 번 설명했는데 또 같은 걸 물어볼 때
+- 조별과제 회의에서 같은 안건이 한 시간째 제자리걸음일 때
+- 부모님께 스마트폰 설정을 알려 드렸는데 다시 처음으로 돌아갔을 때
+- 단톡방에 공지를 올렸는데 똑같은 질문 댓글이 계속 달릴 때
+use_when_en:
+- When you explain a game mechanic three times and the newbie asks the same question again
+- When a group project meeting goes in circles on the same agenda for an hour
+- When you show your parents a phone setting and end up right back at step one
+- When people keep asking the exact question already answered in the pinned notice
+avoid:
+- 실제 404화 원작 대사처럼 인용하는 리뷰 영상
+- 학습이나 이해가 느린 사람을 비하하는 맥락
+avoid_en:
+- Quoting the edited meme dialogue as real chapter 404 canon
+- Mocking someone who genuinely struggles with reading or learning
+swap:
+  keep:
+  - 설명하는 쪽과 계속 되묻는 쪽의 반복 구조
+  - 끝 줄 '이야기가 안 끝난다' 한탄
+  change:
+  - 설명 주제와 등장인물 이름
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 질문과 답변이 맴도는 캡처 뒤에 마지막 한 줄 자막으로 붙여 호흡을 끊어 준다.
+  example:
+    situation: 단톡방 공지 안 읽고 똑같은 질문만 다섯 번째 올라올 때
+    text: 사스케… 이야기가 안 끝난다…
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 만화 원작 컷을 편집한 템플릿이라 저작권은 출판사·작가 쪽에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 우치하 사스케
+  - 우치하 오비토
+  - 호시가키 키사메
+  works:
+  - 나루토
+  situations:
+  - 소통불가
+  - 반복질문
+  - 답답함
+  - 회의
+  see:
+  - 만화 컷
+  - 말풍선 합성
+  - 사스케
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 나루토
+  find:
+  - 설명해도 못 알아듣는 사스케
+  - 오비토 한탄 짤
+  - 같은 질문 반복 밈
+  - 나루토 왜곡 만화
+variants:
+- text: 얘기가 안 끝난다 사스케
+  note: 아카라이브 메이플랜드 채널 게시글 제목
+  src: https://arca.live/b/mapleland/182872520
+  text_en: The conversation isn't ending, Sasuke
+  note_en: Post title on Arca.live Mapleland channel

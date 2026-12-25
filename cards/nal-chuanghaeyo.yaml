@@ -1,0 +1,129 @@
+id: nal-chuanghaeyo
+name:
+  ko: 날 추앙해요
+  en: Worship me (idolize me)
+aliases:
+- 추앙해요
+- 추앙
+- 추앙커플
+- 나의 해방일지 명대사
+kind: line
+origin:
+  region: kr
+  source: 드라마 나의 해방일지 (2화)
+  year: null
+  who: 염미정 (김지원 분) → 구씨 (손석구 분)
+  line: 날 추앙해요. 난 한 번도 채워진 적이 없어.
+  look: 염미정이 구씨에게 '할 일 줘요?' 하고 되받으며 말하는 장면. 자막은 담담한 톤으로 짧게.
+  verified: web
+  src: https://namu.wiki/w/%EB%82%98%EC%9D%98%20%ED%95%B4%EB%B0%A9%EC%9D%BC%EC%A7%80/%EB%AA%85%EB%8C%80%EC%82%AC
+  src2: https://www.bizhankook.com/bk/article/23727
+fetch:
+  query:
+  - 날 추앙해요 나의 해방일지
+  - 추앙 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=Qosfj2uv0Cs
+    start: null
+    end: null
+    note: JTBC Drama(공식) — JTBC Drama 공식 Qosfj2uv0Cs 116초 '[추앙 엔딩] 난 한 번은 채워지고 싶어.. 그러니깐 날 추앙해요.. 나의 해방일지' — 염미정이
+      구씨에게 말하는 장면 엔딩(자막 없어 대사 시각은 못 잡음).
+  local: null
+meaning: 사랑보다 더, 우러러 달라고 요구하는 대사
+explain: 드라마 '나의 해방일지' 2화에서 염미정이 구씨에게 한 말이다. 한 번도 채워진 적이 없으니 사랑으론 안 되고 추앙해 달라고 한다. 요즘은 칭찬과 응원을 대놓고 달라고 장난칠 때 쓴다.
+meaning_en: '''Worship me'' — now a joking way to demand praise.'
+emotion:
+- 담담한 고백
+- 결핍
+- 웃김
+use_when:
+- 처음 만든 계란말이가 안 터지고 말렸을 때
+- 밤새 고친 코드가 드디어 돌아갔을 때
+- 월요일부터 금요일까지 한 번도 지각 안 했을 때
+- 친구 노트북을 고쳐 주고 반응을 기다릴 때
+use_when_en:
+- When your first rolled omelet holds together
+- When the code you fixed all night finally runs
+- When you aren't late once all week
+- When you fix a friend's laptop and await applause
+avoid:
+- 원문의 비속어 부분 그대로 쓰기
+avoid_en:
+- Using the vulgar part of the original line as is
+swap:
+  keep:
+  - '''날 추앙해요'' 문장과 담담한 말투'
+  change:
+  - 앞에 오는 이유 자막
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 작은 성과를 자랑하는 컷 뒤에 담담한 얼굴을 잡고 '날 추앙해요'만 조용히 띄운다.
+  example:
+    situation: 과제 A+ 받은 나
+    text: 날 추앙해요
+    situation_en: Me with an A+ on the assignment
+    text_en: worship me
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 드라마 장면과 음성에는 저작권이 있어요. 문구는 안전하지만 원문의 비속어 부분은 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 염미정
+  - 구씨
+  - 김지원
+  - 손석구
+  works:
+  - 나의 해방일지
+  situations:
+  - 칭찬 요구
+  - 고백
+  - 팬심
+  - 자랑
+  - 결핍
+  see:
+  - 남자
+  - 여자
+  topic:
+  - 드라마
+  - 연애
+  - 말투·대사
+  from:
+  - 나의 해방일지
+  - 해방일지
+  find:
+  - 존경해 달라
+  - 사랑 대신 추앙
+  - 채워진 적 없어
+  - 칭찬해 달라
+  - 드라마 명대사
+  - 애정 요구
+  - 응원 부탁
+  - 남자 주인공 대사
+variants:
+- text: 할일 줘요? 날 추앙해요
+  note: 디시 마이너갤 글 제목, 할 일 달라는 말에 대사 비틀어 받아침
+  src: https://gall.dcinside.com/mini/board/view/?id=todagtodag&no=122973
+  best: true
+  text_en: Give you something to do? 날 추앙해요 (Worship me)
+  note_en: 'DC minor gallery title: twisting the line as a comeback'
+- text: 혹시 내가 추앙해 줄까요? 그쪽도 채워진 적이 없는 것 같아서.
+  note: 같은 드라마 대사
+  src: https://namu.wiki/w/%EB%82%98%EC%9D%98%20%ED%95%B4%EB%B0%A9%EC%9D%BC%EC%A7%80/%EB%AA%85%EB%8C%80%EC%82%AC
+  use: false
+- text: 전 해방이 하고 싶어요
+  note: 함께 유행한 대사(비즈한국 칼럼 서술)
+  src: https://www.bizhankook.com/bk/article/23727
+  use: false

@@ -1,0 +1,119 @@
+id: saekkkal-seokgi
+name:
+  ko: 마제타라 챌린지
+  en: Color Mixing (Mazetara Challenge)
+aliases:
+- 색깔 섞기
+- 색깔 섞기 챌린지
+- 마제타라
+- Color Mixing
+kind: sound
+origin:
+  region: global
+  source: 일본 어린이 교육 프로그램 〈도코데모 잠보리〉 〈Color Mixing〉
+  year: 2026
+  who: 도코데모 잠보리
+  line: null
+  look: 두 손바닥에 다른 색을 칠해 비빈 뒤, 합쳐진 색의 메이크업·옷·음식·캐릭터를 보여 주는 숏폼 구도
+  verified: checked
+  src: https://namu.wiki/w/Color%20Mixing
+  src2: https://www.ad.co.kr/journal/column/show.do?ukey=592022
+fetch:
+  query:
+  - 색깔 섞기 밈 원본
+  - どこでもジャンボリー Color Mixing
+  urls:
+  - url: https://www.youtube.com/watch?v=9s2Mo3J7ti0
+    start: '0:04.7'
+    end: '0:10.5'
+    note: 〈Color Mixing ピンク〉 공식 음원 후렴(고정 커버 이미지)
+  local: null
+meaning: 두 색을 섞어 어떤 색이 되는지 보여 주는 숏폼 챌린지
+explain: 일본 어린이 교육 프로그램 〈도코데모 잠보리〉의 색 섞기 노래 〈Color Mixing〉에서 나왔다. 반복되는 멜로디가 귀에 남아 2026년 초 한국 릴스·쇼츠에서 잔망루피 공식 채널
+  등이 따라 하며 유행했다. 두 가지 색을 보여 주고 섞은 색의 메이크업·옷·음식을 공개하는 영상을 만들 때 쓴다.
+meaning_en: A short-form challenge set to a Japanese kids' color-mixing song, revealing the blended color as an
+  outfit, makeup, or food.
+emotion:
+- 신남
+- 귀여움
+- 중독
+use_when:
+- 두 가지 톤을 섞은 메이크업이나 코디 변화를 릴스로 보여 줄 때
+- 친구·연인과 서로 다른 색 소품을 맞춰 커플 결과를 공개할 때
+- 색감이 비슷한 음식·디저트를 조합해 만드는 먹방 쇼츠를 찍을 때
+- 좋아하는 캐릭터 두 명의 색을 합쳐 새 조합 팬아트를 그릴 때
+- 브랜드 로고나 제품 색깔 두 가지를 합쳐 신메뉴를 소개할 때
+use_when_en:
+- When showing a makeup or outfit transition blending two colors
+- When revealing a matching couple look or item from two opposite colors
+- When combining two colorful foods or desserts in a short food clip
+- When drawing fan art fusing two characters' signature colors
+- When unveiling a new product matching a brand's signature color mix
+avoid:
+- 상업 광고 영상에 원곡 음원 허락 없이 쓰기
+- 색상 전환 없이 엉뚱한 장면만 길게 잇기
+avoid_en:
+- Using the original track without permission in commercial ads
+- Dragging on with unrelated shots and no color change
+swap:
+  keep:
+  - 두 색 제시 뒤 비비는 손동작
+  - 결과 색과 맞춘 장면 전환
+  change:
+  - 섞는 두 가지 색
+  - 결과로 보여 줄 코디·음식·캐릭터
+edit:
+  layout: audio_only
+  sec: 6.0
+  audio: original
+  note: 두 색 이름을 화면에 띄우고 박자에 맞춰 섞은 색 장면으로 전환한다.
+  example:
+    situation: 고구마 라떼와 딸기 시럽을 섞어 핑크 음료를 만들 때
+    text: 빨강 + 하양 = 분홍
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-01
+risk:
+  level: high
+  note: 어린이 프로그램 음원에 저작권이 있어요. 영상에 쓸 때는 사용 허락 범위를 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 도코데모 잠보리
+  works:
+  - Color Mixing
+  - 도코데모 잠보리
+  situations:
+  - 색깔 전환
+  - 챌린지
+  - 메이크업
+  - 코디
+  - 먹방
+  see:
+  - 손바닥
+  - 물감
+  - 색 전환
+  - 두 색
+  topic:
+  - 노래
+  - 영어권 밈
+  - 춤
+  - 일본 밈
+  - 틱톡 챌린지
+  from:
+  - 도코데모 잠보리
+  - 일본 키즈 콘텐츠
+  find:
+  - 두 색 비벼서 바뀌는 릴스
+  - 일본 색깔 공부 노래
+  - 손바닥 색깔 비비는 챌린지
+  - 빨강 하양 분홍 노래
+  - 잔망루피 색깔 섞기

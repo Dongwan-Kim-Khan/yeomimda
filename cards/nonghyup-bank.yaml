@@ -1,0 +1,118 @@
+id: nonghyup-bank
+name:
+  ko: 그대 농협은행
+  en: You're Nonghyup Bank (Bank Flirting Meme)
+aliases:
+- 농협은행 챌린지
+- 은행 플러팅 챌린지
+- Onion하세요
+kind: sound
+origin:
+  region: kr
+  source: 이짜나언짜나(EZUZ) 〈Onion하세요〉
+  year: 2024
+  who: 이짜나언짜나(이찬, 박원찬)
+  line: 그대 농협은행
+  look: 외국인 말투를 흉내 내며 능청스럽게 춤추고 은행 이름으로 말장난하는 챌린지
+  verified: checked
+  src: https://www.newsis.com/view/NISX20240115_0002592844
+  src2: https://www.sportsworldi.com/newsView/20240715517223
+fetch:
+  query:
+  - 그대 농협은행 원본
+  - 이짜나언짜나 Onion하세요
+  urls:
+  - url: https://www.youtube.com/watch?v=WpwwymvsSgM
+    start: '0:18.6'
+    end: '0:22.9'
+    note: 〈Onion하세요〉 MV에서 양파 캐릭터가 '그대 농협은행'을 부르는 장면
+  local: null
+meaning: '''농협은행''을 ''너무 예쁘네''로 쓰는 은행 이름 칭찬·플러팅 밈'
+explain: 편의점 알바 중 외국인 손님이 한 '농협은행을 아냐'는 말이 '너무 예쁘네요'로 들렸다는 커뮤니티 글에서 시작했다. 이짜나언짜나(EZUZ)가 이 말장난으로 〈Onion하세요〉를 만들었고,
+  은행 이름으로 칭찬하는 춤 챌린지가 2024년 초 숏폼에서 크게 퍼졌다. 장난스럽게 칭찬하거나 능청스럽게 플러팅할 때 쓴다.
+meaning_en: A bank-name pun meme where 'Nonghyup Bank' stands in for 'you're so pretty', from EZUZ's 'Onion Haseyo'.
+emotion:
+- 유쾌
+- 능청
+- 장난
+use_when:
+- 친구·연인이 꾸미고 나왔을 때 장난스럽게 칭찬하고 싶을 때
+- 단톡방에서 어색한 분위기를 능청스러운 아재개그로 풀 때
+- 예쁜 디저트나 굿즈 사진을 올리며 주접 캡션을 달 때
+- 반려동물 얼굴을 클로즈업하고 칭찬 자막을 붙일 때
+- 숏폼에서 간단한 춤과 함께 은행 이름 드립을 따라 할 때
+use_when_en:
+- When teasingly complimenting a friend or partner who dressed up
+- When breaking awkward silence in a group chat with a cheeky pun
+- When captioning cute merch or dessert photos with playful flattery
+- When zooming in on a pet's face with an overly sweet caption
+- When filming a quick dance challenge with punny bank names
+avoid:
+- 초면인 상대에게 무례하게 들릴 수 있는 외모 언급
+- 실제 은행 홍보·광고에 음원 무단 사용
+- 은행 업무 안내나 공식 공지 문구
+avoid_en:
+- Commenting on a stranger's appearance in a way that feels rude
+- Using the song in real bank ads without permission from the rights holders
+- Official bank notices or customer service messages
+swap:
+  keep:
+  - 은행 이름과 비슷한 발음 말장난
+  - 능청스러운 외국인 컨셉 억양
+  change:
+  - 칭찬할 대상
+  - 장면·춤 동작
+edit:
+  layout: audio_only
+  sec: 4.5
+  audio: original
+  note: 짧은 리듬 구간에 맞춰 칭찬할 대상을 클로즈업하고 '농협은행' 부분에 글자를 크게 띄운다.
+  example:
+    situation: 친구가 미용실 다녀와서 사진 보냈을 때
+    text: 그대 농협은행
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2024-01
+risk:
+  level: high
+  note: 이짜나언짜나의 음원이라 저작권이 있어요. 영상에 쓸 때는 사용 허락 범위를 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이짜나언짜나
+  - 이찬
+  - 박원찬
+  works:
+  - Onion하세요
+  situations:
+  - 칭찬
+  - 플러팅
+  - 말장난
+  - 주접
+  - 챌린지
+  see:
+  - 춤
+  - 두 남자
+  - 플러팅
+  topic:
+  - 노래
+  - 말투·대사
+  - 춤
+  - 연애
+  from:
+  - 이짜나언짜나
+  - 온라인 커뮤니티
+  find:
+  - 예쁘다는 뜻의 은행 이름 밈
+  - 외국인 발음 농협은행
+  - 은행 플러팅 노래
+  - 이짜나언짜나 은행 챌린지
+  - 너무 예쁘네 발음 장난

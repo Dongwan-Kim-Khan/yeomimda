@@ -1,0 +1,179 @@
+id: wojak
+name:
+  ko: 워작(Feels Guy)
+  en: Wojak
+aliases:
+- Feels Guy
+- 보약
+- 워잭
+- Wojak
+- That feel when
+- tfw
+- I know that feel bro
+- Feels guy
+- Be like 밈
+kind: image
+origin:
+  region: global
+  source: 4chan·Reddit 서양 인터넷
+  year: null
+  who: null
+  line: null
+  look: 흰 피부의 대머리 남성이 슬픈 표정으로 그려진 간단한 선화
+  verified: checked
+  src: https://namu.wiki/w/Wojak
+fetch:
+  query:
+  - wojak meme
+  - feels guy
+  urls:
+  - url: https://www.youtube.com/watch?v=-YRcYIys0yA
+    start: '11:41.0'
+    end: '12:40.0'
+    note: The Digital Saloon ('The Secret Evolution of Rage Comics' 설명 영상, 19분 9초, 2024-06-08) — 이미지 밈이라 원본 영상은
+      없고 설명 영상의 해당 구간.
+  local: null
+template:
+  url: https://pngimg.com/uploads/wojak/wojak_PNG109612.png
+  page: https://pngimg.com/image/109612
+  file: cache/_templates/wojak.png
+  size:
+  - 1080
+  - 1364
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 고화질 투명 PNG 워작(Feels Guy) 기본 선화(정장 변형, 1080x1364, 글자 없음)
+meaning: 온갖 사람의 감정을 대신하는 선화 캐릭터
+explain: 4chan 같은 서양 커뮤니티에서 쓰던 흰 대머리 선화로 'Feels Guy'라고도 부른다. 우는 얼굴, 우쭐한 얼굴 등 변형이 아주 많다. 이름 없는 누군가가 되어 내 처지나 기분을
+  그려 보일 때 쓴다.
+meaning_en: A simple drawn everyman for any feeling
+emotion:
+- 슬픔
+- 자조
+- 공감
+use_when:
+- 좋아하던 과자가 단종된 걸 알고 혼자 추억에 잠길 때
+- 예전엔 반응 좋던 내 게시물이 이제 하트 다섯 개일 때
+- 연휴 마지막 밤에 불 끄고 천장만 볼 때
+- 친구들 여행 사진을 보며 혼자 당직 설 때
+use_when_en:
+- When you learn your childhood snack is discontinued
+- When your posts used to hit and now get five likes
+- When you stare at the ceiling on the last holiday night
+- When you work the shift while friends travel
+avoid:
+- 혐오 변형을 쓰기
+- 특정 집단을 비하하는 쪽으로 쓰기
+- 원본 커뮤니티 이미지를 출처 없이 크게 쓰기
+avoid_en:
+- Using the hateful variants
+- Using it to put down a specific group
+- Using original community images big with no source
+swap:
+  keep:
+  - 단순한 선화
+  change:
+  - 변형 종류
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2초. 찌질한 나를 표현하는 컷에 단순한 선화 이미지를 박에 맞춰 올린다. 혐오 변형은 쓰지 않는다. 무음.
+  example:
+    situation: 시험 끝난 나 vs 시험 전 나
+    text: (워작 표정 비교)
+    situation_en: Me after the exam vs me before
+    text_en: (Wojak face comparison)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 혐오 표현으로 바뀐 변형이 있으니 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Wojak(폴란드계 유저 이름에서 유래)
+  - 청원이(유튜버)
+  works:
+  - 4chan
+  - 레딧
+  - Krautchan
+  - 크루즈 패밀리(Grug 모티브)
+  situations:
+  - 공감
+  - 슬픔
+  - 외로움
+  - 체념
+  - 익명
+  - 감정 표현
+  - 비웃음
+  - 절망
+  see:
+  - 남자
+  - 대머리
+  - 슬픈 얼굴
+  topic:
+  - 인터넷 문화
+  - 캐릭터
+  - 표정 짤
+  find:
+  - 슬픈 대머리 남자
+  - 흑백 선화 남자
+  - 익명 사람 그림
+  - 우울한 얼굴
+  - 그림판 남자
+  - 감정 캐릭터
+  - 펠스 가이
+  - 변형 많은 얼굴
+variants:
+- text: Crying Wojak / Frustrated Wojak (눈물 흘리며 절규)
+  note: 서러움·분노·절망 표현, 가장 널리 쓰이는 변형
+  src: https://namu.wiki/w/Wojak
+  use: false
+- text: Pink Wojak
+  note: 붉은 피부·피눈물, 2018 암호화폐 붐 때 /biz/에서 인기
+  src: https://namu.wiki/w/Wojak
+  use: false
+- text: Smug Wojak
+  note: 페페처럼 잘난 체하며 비웃는 표정
+  src: https://namu.wiki/w/Wojak
+  use: false
+- text: '>tfw too intelligent'
+  note: 뇌를 크게 그린 변형, 반어적으로 자칭 천재 조롱
+  src: https://namu.wiki/w/Wojak
+  use: false
+- text: Brainlet Wojak
+  note: 뇌를 작게·침 흘리는 멍청한 변형
+  src: https://namu.wiki/w/Wojak
+  use: false
+- text: Grug / Norf FC / NPC Wojak / Doomer / Bloomer / Coomer / Boomer / Zoomer
+  note: 파생 캐릭터 이름들
+  src: https://namu.wiki/w/Wojak
+  use: false
+- text: That feel when you have no girlfriend
+  note: '"That feel when…" 문형 예시. 문법상 feeling이지만 feel로 쓰는 게 불문율'
+  src: https://namu.wiki/w/Wojak
+  use: false
+- text: ME LOOKING AT THE MEME I MADE THAT GOT OVER 500 UPVOTES; NOW I'M LUCKY TO GET 5
+  note: imgflip 사용자 짤(워작 가면 틀), 추천 수가 줄어든 처지
+  src: https://imgflip.com/i/8av54p
+  note_en: 'imgflip user (mask template): upvotes dropped'
+- text: WHEN YOUR SHOPPING AND REMEMBER SOMETHING FROM YOU'RE CHILDHOOD THEN FIGURE OUT IT'S DISCONTINUED
+  note: imgflip 사용자 짤(워작 가면 틀), 어릴 적 물건이 단종된 걸 알았을 때
+  src: https://imgflip.com/i/7k3xek
+  note_en: 'imgflip user (mask template): childhood item discontinued'
+- text: ㅋㅋㅋㅋ오늘만 워잭 분신술 채널 5개봣다
+  note: 디시 크리에이터 갤러리 글 제목, 워잭 그림 쓰는 유튜브 채널이 늘어난 것을 두고
+  src: https://gall.dcinside.com/mgallery/board/view/?id=creator&no=228061
+  text_en: lol I saw 5 Wojak clone channels today alone
+  note_en: 'DC creator gallery title: more YouTube channels using Wojak art'

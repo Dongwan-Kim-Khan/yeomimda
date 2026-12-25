@@ -1,0 +1,139 @@
+id: geumchigeo-game
+name:
+  ko: 금칙어 게임
+  en: Forbidden Word Game
+aliases: []
+kind: format
+origin:
+  region: kr
+  source: 무한도전 (MBC) 세븐 특집
+  year: null
+  who: 무한도전 멤버들
+  line: (머리 위 모자에 자기 금칙어가 적힘)
+  look: 각자 머리 위에 금칙어가 적힌 모자를 쓰고, 자기 금칙어를 말하면 탈락하는 게임
+  verified: checked
+  src: https://namu.wiki/w/%EA%B8%88%EC%B9%99%EC%96%B4%20%EA%B2%8C%EC%9E%84
+fetch:
+  query:
+  - 무한도전 세븐 금칙어 게임
+  urls:
+  - url: https://www.youtube.com/watch?v=EyklpMWK8hk
+    start: '0:10.0'
+    end: '0:28.5'
+    note: 오분순삭(공식) — 무한도전 세븐 특집 금지어 게임 장면. 모자가 아니라 등 뒤에 금지어 종이를 붙이고 상단 자막에 각자의 금지어가 표시됨.
+  local: null
+meaning: 남 금칙어는 보이는데 내 건 모르는 게임
+explain: 〈무한도전〉 세븐 특집의 게임으로, 머리 위 모자에 적힌 금칙어는 남만 볼 수 있고 자기 금칙어를 말하면 탈락한다. 말 조심해야 하거나 서로 유도하는 상황에 쓴다.
+meaning_en: A game where you can see others' forbidden words but not your own.
+emotion:
+- 긴장
+- 웃음
+- 눈치
+use_when:
+- 말 조심해야 하는 상황 콩트
+- 서로 유도하는 대화 장면
+- 술자리에서 말하면 안 되는 단어를 서로 유도할 때
+- 면접관이 은근히 약점을 말하게 유도하는 장면
+- 비밀을 지켜야 하는 친구 앞에서 입이 근질거릴 때
+use_when_en:
+- Skits where you must watch what you say
+- Conversations baiting each other
+- When friends bait each other into saying a banned word at a drinking game
+- When an interviewer subtly tries to lure out your weak point
+- When you're itching to spill a secret in front of a friend
+avoid:
+- 방송 화면을 그대로 길게 쓰기(MBC)
+- 실제 비밀·약점을 금칙어로 정해 곤란하게 하기
+- 머리 위 모자 구도 없이 규칙만 설명하기
+avoid_en:
+- Long use of the TV footage as is (MBC)
+- Embarrassing someone by making a real secret or weakness the forbidden word
+- Only explaining the rules, without the word-on-the-hat setup
+swap:
+  keep:
+  - 머리 위 금칙어 모자 구도
+  change:
+  - 금칙어 단어
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 전체 화면 4초. 머리 위 금칙어 모자 구도를 재현해 서로 유도하는 대화 컷을 박에 맞춘다. 소리 없음, 방송 화면은 쓰지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 게임 형식은 자유롭게 써도 되지만, 방송 화면의 저작권은 MBC에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 무한도전 멤버들
+  works:
+  - 무한도전
+  - 무한도전 세븐 특집
+  - 위험한 초대
+  - 가족오락관
+  - 유유백서
+  situations:
+  - 술게임
+  - 대화 유도
+  - 실수
+  - 탈락
+  - 모자
+  - 눈치싸움
+  - 친구들과 놀기
+  see:
+  - 모자
+  - 글자
+  - 사람들
+  topic:
+  - 예능
+  - 코미디
+  - 친구
+  from:
+  - 무한도전
+  - 무도
+  - 가족오락관
+  find:
+  - 머리 위 모자에 글자
+  - 말하면 탈락하는 게임
+  - 내 금지어는 모르는 게임
+  - 예능 말 조심 게임
+  - 모자 쓰고 하는 게임
+  - 상대 단어만 보이는
+  - 말실수 유도하기
+  - 파티 게임
+variants:
+- text: 빠따 100대 걸고 금칙어 게임하기ㅋㅋㅋ
+  note: 벌칙을 걸고 친구끼리 한 금칙어 게임 영상 제목
+  src: https://www.youtube.com/watch?v=fOd_q9gcg48
+  best: true
+  text_en: Playing 금칙어 (forbidden word) game with 100 bat swats at stake lol
+  note_en: 'Video title: friends play it with a penalty'
+- text: 금칙어를 '아니'로 정한 당연하지 게임
+  note: 팀 금칙어 '아니'를 말하면 점수가 깎임
+  src: https://namu.wiki/w/%EA%B8%88%EC%B9%99%EC%96%B4%20%EA%B2%8C%EC%9E%84
+  use: false
+- text: 머리 위 모자에 자기 금칙어를 적어 쓰는 방식
+  note: 일반적인 진행법. 상대 금칙어만 보이고 내 건 모름
+  src: https://namu.wiki/w/%EA%B8%88%EC%B9%99%EC%96%B4%20%EA%B2%8C%EC%9E%84
+  use: false
+- text: '“미슐랭 식당”에서 하면 안되는 말을 해보자!  #금지어게임'
+  note: 식당 상황극에 금지어 게임을 얹은 영상 제목
+  src: https://www.youtube.com/watch?v=kHU-UzY0dVg
+  text_en: 'Let''s say things you must not say at a "Michelin restaurant"! #ForbiddenWordGame'
+  note_en: 'Video title: forbidden-word game on a restaurant skit'
+- text: 급식선생님vs학생 금지어 대결 누가 이길까?!?!
+  note: 학교 상황극 쇼츠 제목
+  src: https://www.youtube.com/watch?v=3JVaj9j2CYU
+  text_en: Cafeteria teacher vs student 금지어 (forbidden-word) battle — who wins?!
+  note_en: School-skit Shorts title

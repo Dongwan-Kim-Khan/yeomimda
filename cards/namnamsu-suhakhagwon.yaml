@@ -1,0 +1,151 @@
+id: namnamsu-suhakhagwon
+name:
+  ko: 남남수수학학원
+  en: Namnamsu Math Academy chat gag
+aliases:
+- 남남수수학학원원장장기기증증서서명명단단체체결결사반대대안
+- 남남수
+- 남남수 수학학원
+kind: image
+origin:
+  region: kr
+  source: 유튜버 1분노래 쇼츠(2024-10-24)에서 퍼진 카톡 짤(실제 인천 부평구 수학학원 이름 기반)
+  year: 2024
+  who: null
+  line: 남남수수학학원원장 남남수님 (카톡 원본의 반복 드립)
+  line_note: '''장기기증증서서명명단단체체결결사반대대안''처럼 이어 가는 건 파생 낱말잇기 변형'
+  look: 카톡 대화 형태 캡처, 글자를 두 번씩 이어붙인 긴 한 줄
+  verified: web
+  src: https://namu.wiki/w/%EB%82%A8%EB%82%A8%EC%88%98%EC%88%98%ED%95%99%ED%95%99%EC%9B%90
+  doubt: 긴 전체 문구는 원본 쇼츠 화면에서 다 확인하지 못함
+fetch:
+  query:
+  - 남남수수학학원 짤
+  urls:
+  - url: https://www.youtube.com/watch?v=zsfpb3DZYwM
+    start: null
+    end: null
+    note: 쇼츠 '남남수수학학원원장남남수님께 여쭤보고 싶은 말'(68초, 2024-10-24). 카톡 대화를 재구성해 노래처럼 읽는 영상으로 나무위키가 원본으로 지목함. 이미지(카톡) 밈이라 시각은
+      필요 없음.
+  local: null
+template:
+  url: https://image.fmkorea.com/files/attach/new5/20250328/8184710150_486616_410e245fa547d61912b739d093d3b8f3.jpg
+  page: https://www.fmkorea.com/8184710150
+  file: cache/_templates/namnamsu-suhakhagwon.jpg
+  size:
+  - 1280
+  - 4662
+  blank: false
+  animated: false
+  boxes: []
+  caption: top
+  note: 1분노래 카톡 대화 캡처 원본(고정 대화 짤이라 글자 박힘). 카톡 원본 대사는 '남남수수학학원원장 남남수님' 반복 드립이고 '장기기증증서서명명단...'은 파생 낱말잇기 변형임.
+meaning: 같은 글자를 두 번씩 이어 붙이는 말장난
+explain: 인천 부평의 실제 수학학원 이름을 소재로 한 카톡 모양 짤이 2024년 유튜버 1분노래의 영상으로 퍼졌다. 카톡 대화는 꾸며 낸 것으로 추정된다. 음절이 겹쳐 어디서 끊어 읽을지 헷갈리는
+  긴 문장으로 장난칠 때 쓴다.
+meaning_en: Wordplay that doubles syllables so you can't tell where to split the words
+emotion:
+- 황당
+- 웃김
+use_when:
+- 친구에게 끊어 읽기 힘든 긴 톡을 보내 골탕 먹일 때
+- 동아리 이름을 말했는데 음절이 겹쳐 다들 헷갈릴 때
+- 위원회 선임 위원 같은 긴 직함을 읽다 혀가 꼬일 때
+- 학원 간판을 보고 어디까지가 이름인지 한참 따질 때
+use_when_en:
+- When you prank a friend with a text that's impossible to parse
+- When your club name's doubled syllables confuse everyone
+- When a long committee title ties your tongue
+- When you puzzle over where a sign's name ends
+avoid:
+- 실제 학원 광고처럼 보이게 쓰기
+- 카톡 캡처 형태를 깨고 평범한 자막으로 쓰기
+- 원문을 그대로 외워 붙이기(새로 지어 붙이는 게 재미)
+avoid_en:
+- Making it look like a real academy ad
+- Dropping the KakaoTalk screenshot look for a plain caption
+- Making up a new version instead of quoting the original wording
+swap:
+  keep:
+  - 각 음절 두 번씩 반복한 한 줄 문구
+  change:
+  - 새 문구는 같은 방식으로 직접 지어 붙이기
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2.0초, 무음. 긴 한 줄 문구를 카톡 말풍선 형태로 한 번에 보여 준다.
+  example:
+    situation: 시험공부 하다 눈이 풀림
+    text: 중중간간고고사사
+    situation_en: Eyes glazing over while studying
+    text_en: 중중간간고고사사 (mid-mid-term-term, doubled syllables)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: 실제 학원 이름이라 광고처럼 보이지 않게 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 1분노래(유튜버)
+  works:
+  - 유튜버 1분노래 영상(카톡 형태로 재구성)
+  - 카카오맵 리뷰 드립
+  - 인천 부평구 산곡동 남남수 수학학원(실존)
+  situations:
+  - 언어유희
+  - 끊어 읽기
+  - 발음 어려움
+  - 카톡 짤
+  - 같은 글자 겹침
+  - 빠르게 읽기
+  see:
+  - 학원
+  - 카톡
+  topic:
+  - 줄임말·신조어
+  - 학교
+  - 스마트폰·메신저
+  from:
+  - 1분노래
+  find:
+  - 글자 반복
+  - 두 번씩 붙은 글자
+  - 수학학원 이름
+  - 읽기 힘든 문장
+  - 카톡 캡처
+  - 언어유희
+  - 긴 한 줄
+  - 원장님 이름
+variants:
+- text: 남남수수학학원원장남남수님께 여쭤보고 싶은 말
+  note: 반복 드립을 노래 제목처럼 쓴 영상
+  src: https://www.youtube.com/watch?v=zsfpb3DZYwM
+  best: true
+  text_en: A question for Nam Nam-su, head of Nam Nam-su Math Academy (the syllables run together)
+  note_en: Video using the repetition joke like a song title
+- text: 남남수수학학원원장장기기증증서서명명단단체체결결사반대대안안건건의의결결과과정
+  note: 밈 전체 내용에 추가로 더 붙는 경우
+  src: https://namu.wiki/w/%EB%82%A8%EB%82%A8%EC%88%98%EC%88%98%ED%95%99%ED%95%99%EC%9B%90
+  use: false
+- text: 수수한한복복장의남남수수학학원원장장기기증서서명명단단체체결결사반대대안에남남수전전긍긍
+  note: 같은 방식의 확장형
+  src: https://namu.wiki/w/%EB%82%A8%EB%82%A8%EC%88%98%EC%88%98%ED%95%99%ED%95%99%EC%9B%90
+  use: false
+- text: 오병원병원의병원장오병원병원장님
+  note: 같은 음절을 겹쳐 쓰는 비슷한 말놀이
+  src: https://namu.wiki/w/%EB%82%A8%EB%82%A8%EC%88%98%EC%88%98%ED%95%99%ED%95%99%EC%9B%90
+  use: false
+- text: 마마무무대대박
+  note: 같은 음절을 겹쳐 쓰는 비슷한 말놀이
+  src: https://namu.wiki/w/%EB%82%A8%EB%82%A8%EC%88%98%EC%88%98%ED%95%99%ED%95%99%EC%9B%90
+  use: false

@@ -1,0 +1,144 @@
+id: sad-cat-dance
+name:
+  ko: 새드캣 댄스(코베니 춤)
+  en: Sad Cat Dance
+aliases:
+- 코베니 댄스
+- Ankha Zone 춤
+- 슬픈 고양이 댄스
+- Sad Cat Dance
+- 냥댄스
+- 고양이 손짓 댄스
+- 그랜절 후 춤을 추는 슬픈 고양이 댄스
+- Sad Cat Dance Meme
+kind: scene
+origin:
+  region: global
+  source: 체인소맨 히가시야마 코베니가 Ankha Zone 영상에 맞춰 춤추는 유튜브 밈
+  year: 2021
+  who: 히가시야마 코베니(체인소맨)
+  line: null
+  look: 고양이 손짓 춤, 패러디는 그랜절로 시작하는 경우 많음
+  verified: checked
+  src: https://namu.moe/w/Sad%20Cat%20Dance
+  korea_note: 2022-08 왈도쿤 트윗이 확산시킴, 더빙레이디·하우카우·짤툰 등 한국 유튜브 패러디
+  src2: https://namu.wiki/w/Sad%20Cat%20Dance
+fetch:
+  query:
+  - Sad Cat Dance
+  - Kobeni dance Ankha Zone
+  - 새드캣 댄스
+  urls:
+  - url: https://www.youtube.com/watch?v=eL_vd2Xcqu4
+    start: '0:08.5'
+    end: '0:16.5'
+    note: 0:07 우는 코베니 컷 직후 0:09부터 DDR 게임기 위에서 춤추는 장면
+  local: null
+meaning: 필사적으로 비는 듯한 춤. 사과·애원·눈물나는 상황에 씀
+explain: 〈체인소맨〉 히가시야마 코베니가 Ankha Zone 영상에 맞춰 고양이 손짓 춤을 추는 유튜브 밈. 필사적으로 비는 듯해서 사과하거나 애원할 때 쓴다.
+meaning_en: A dance that looks like desperate begging, used for apologizing, pleading or tearful moments.
+emotion:
+- 애원
+- 슬픔
+- 코믹
+use_when:
+- 사과하며 비는 장면
+- 눈물 겹지만 웃긴 장면
+- 과제 제출이 늦은 걸 교수님께 메일로 비는 장면
+- 약속을 잊은 걸 친구에게 사과하러 갈 때
+- 엄마한테 용돈 올려 달라고 간절히 부탁할 때
+use_when_en:
+- Begging while apologizing
+- Tearful yet funny scenes
+- When you email your professor begging for a late submission
+- When you go apologize to a friend after forgetting plans
+- When you desperately ask your mom for a bigger allowance
+avoid:
+- 옛날 밈인데 새 밈처럼 소개하기
+- 곡·애니 원본을 길게 쓰기(저작권)
+- 진짜 위기·애원에 가볍게 쓰기
+avoid_en:
+- Introducing this old meme as a new one
+- Using the original song or anime at length (copyright)
+- Using it lightly for a real crisis or real pleading
+swap:
+  keep:
+  - 고양이 손짓 춤
+  change:
+  - 얼굴 합성 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 사과하며 비는 컷에 고양이 손짓 춤을 박에 맞춰 올린다. 곡은 쓰지 않거나 1초 안쪽. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 10s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션과 곡 모두 저작권이 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 히가시야마 코베니
+  - 왈도쿤(스트리머, 2022-08-27 영상)
+  - 아인(일러스트레이터, 선물 영상 제작)
+  - 클레(2022-04 틱톡 사례의 캐릭터)
+  works:
+  - 체인소 맨
+  - Ankha Zone(2021-11 첫 영상 노래)
+  - Gypsy in my mind(never dull, speed up)
+  - Escape from Tarkov(공식 패러디)
+  situations:
+  - 부탁
+  - 애원
+  - 귀엽게 부탁하기
+  - 슬픈 표정
+  - 춤
+  - 애니 밈
+  - 그랜절
+  see:
+  - 고양이
+  - 춤
+  - 캐릭터
+  topic:
+  - 춤
+  - 애니·만화
+  - 동물
+  from:
+  - 체인소맨
+  - Ankha Zone
+  find:
+  - 손 비비며 비는 춤
+  - 고양이 손짓 춤
+  - 사과하는 춤
+  - 애원하는 춤
+  - 슬픈 고양이
+  - 빌고 있는 캐릭터
+  - 이집트 고양이 춤
+variants:
+- text: 내가 좋으면 슬픈고양이댄스 춰봐
+  note: 네이트판 글 제목
+  src: https://pann.nate.com/talk/368189350
+  best: true
+  text_en: If you like me, do the 슬픈고양이댄스 (sad cat dance)
+  note_en: Nate Pann post title
+- text: 그랜절 후 부탁하듯 춤추는 고양이
+  note: 해외 패러디의 절반 가까이는 그랜절하며 부탁하는 장면으로 시작
+  src: https://namu.wiki/w/Sad%20Cat%20Dance
+  use: false
+- text: 히가시야마 코베니가 Ankha Zone에 맞춰 춤
+  note: 2021-11 유튜브 밈 영상이 시작(원작의 억지로 DDR을 하며 울먹이는 듯 춤추는 장면에서 착안)
+  src: https://namu.wiki/w/Sad%20Cat%20Dance
+  use: false
+- text: 클레(2022-04) / 코베니(2022-07 이전)에 Gypsy in my mind(speed up)
+  note: 밈 요소가 완성된 시기
+  src: https://namu.wiki/w/Sad%20Cat%20Dance
+  use: false

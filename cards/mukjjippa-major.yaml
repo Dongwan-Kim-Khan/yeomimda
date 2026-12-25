@@ -1,0 +1,133 @@
+id: mukjjippa-major
+name:
+  ko: 대학시절 묵찌빠를 전공했단 사실
+  en: null
+aliases:
+- 묵찌빠 전공
+- 묵찌빠 유학
+- 오페라 리타 묵찌빠
+- 난 대학시절 묵찌빠를 전공했단 사실
+- 내 이름은 묵찌빠란 사실
+kind: sound
+origin:
+  region: kr
+  source: 오페라 리타의 '묵찌빠' 넘버(재발굴 밈) — 나무위키 '2024년 인터넷 밈' 분류
+  year: 2024
+  who: null
+  line: 대학시절 묵찌빠를 전공했단 사실
+  look: 묵찌빠로 대결하는 두 남자, 묵찌빠로 대학 전공·유학까지 갔다고 주장하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%82%9C%20%EB%8C%80%ED%95%99%EC%8B%9C%EC%A0%88%20%EB%AC%B5%EC%B0%8C%EB%B9%A0%EB%A5%BC%20%EC%A0%84%EA%B3%B5%ED%96%88%EB%8B%A8%20%EC%82%AC%EC%8B%A4
+  src2: null
+fetch:
+  query:
+  - 오페라 리타 묵찌빠
+  - 대학시절 묵찌빠를 전공했단 사실
+  urls:
+  - url: https://www.youtube.com/watch?v=O4M6ocQ9Jn8
+    start: 114.0
+    end: 118.2
+    note: 오페라 리타 제야음악회 영상.
+  local: null
+meaning: 묵찌빠를 대학에서 전공했다는 허풍 노랫말
+explain: 오페라 「리타」를 국내에서 옮긴 공연의 '묵찌빠' 노래가 2024년 무렵 다시 발굴된 밈이다. 하찮은 놀이를 전공했다고 비장하게 내세우는 것이 웃겨, 별것 아닌 특기를 대단한 경력처럼
+  자랑할 때 쓴다.
+meaning_en: A mock-serious lyric claiming you majored in a children's hand game
+emotion:
+- 어이없음
+- 웃김
+use_when:
+- 자기소개서 특기란에 라면 물 맞추기를 비장하게 적을 때
+- 점심값 내기 가위바위보에 온 인생을 걸 때
+- 친구가 종이접기만큼은 지지 않는다며 나설 때
+- 설거지 당번을 정하는 게임에서 필승법을 늘어놓을 때
+use_when_en:
+- When you list ramen-water measuring as a serious skill
+- When you stake your life on rock-paper-scissors for lunch
+- When a friend swears no one can beat them at origami
+- When you lecture on winning the dishwashing game
+avoid:
+- 가사를 자막으로 옮겨 적기(가사 저작권)
+- 뮤지컬 원본 음원을 그대로 쓰기
+- 진짜 전공을 폄하하는 맥락에 쓰기
+avoid_en:
+- Copying the lyrics into captions (lyrics copyright)
+- Using the original musical recording in contest entries or ads
+- Using it in a context that looks down on a real major
+swap:
+  keep:
+  - '''묵찌빠를 전공했단 사실'' 문구'
+  change:
+  - 전공 낱말
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 진지한 대결 컷의 박에 맞춰 시작점을 잡고 전공 낱말만 자막으로 바꾼다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 뮤지컬 넘버의 음원과 영상에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이경수(뮤지컬 배우, 베페 역)
+  - 최재림(가스파로 역)
+  - 양준모(연출·도니체티 해설 역)
+  - 전미도(드라마투르기)
+  - 장유리(리타 역)
+  works:
+  - 오페라 리타(도니체티 1841, 2014 한국 버전 '쉬운 오페라')
+  - 묵찌빠(김근육 시리즈 캐릭터, 2024)
+  - DBpia 인스타그램 영상(KAIST '인공지능 묵찌빠 로봇 개발을 위한 알고리즘 연구' 논문 소개)
+  situations:
+  - 허무맹랑
+  - 전공
+  - 유학
+  - 학과 소개
+  - 가위바위보
+  - 진지한 허세
+  see:
+  - 가위바위보
+  - 손
+  - 남자들
+  - 오페라 무대
+  topic:
+  - 노래
+  - 코미디
+  - 학교
+  from:
+  - 오페라 리타
+  - 묵찌빠
+  find:
+  - 묵찌빠 대결
+  - 대학 전공 드립
+  - 오페라 가사 웃김
+  - 허무맹랑한 가사
+  - 두 남자 대결
+  - 가위바위보 노래
+  - 묵찌빠 유학
+  - 로봇 논문
+variants:
+- text: '"묵찌빠학과" 학생이 입대한다면? #만우절'
+  note: 만우절 상황극 쇼츠 제목
+  src: https://www.youtube.com/watch?v=l3EAQINnySI
+  best: true
+  text_en: 'What if a "Mukjjippa major" student enlisted? #AprilFools'
+  note_en: April Fools' skit Shorts title
+- text: 난 묵찌빠로 유학까지 다녀왔단 사실
+  note: 가스파로 역(최재림) 쪽 대사
+  src: https://namu.wiki/w/%EB%82%9C%20%EB%8C%80%ED%95%99%EC%8B%9C%EC%A0%88%20%EB%AC%B5%EC%B0%8C%EB%B9%A0%EB%A5%BC%20%EC%A0%84%EA%B3%B5%ED%96%88%EB%8B%A8%20%EC%82%AC%EC%8B%A4
+  use: false
+- text: 내 이름은 묵찌빠란 사실
+  note: 김근육 시리즈의 '묵찌빠' 캐릭터(목소리는 이경수)
+  src: https://namu.wiki/Search?q=%EB%8C%80%ED%95%99%EC%8B%9C%EC%A0%88%20%EB%AC%B5%EC%B0%8C%EB%B9%A0%EB%A5%BC%20%EC%A0%84%EA%B3%B5%ED%96%88%EB%8B%A8%20%EC%82%AC%EC%8B%A4
+  use: false

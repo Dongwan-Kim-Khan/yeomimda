@@ -1,0 +1,103 @@
+id: hambeon-haeboipsideo
+name:
+  ko: 마, 함 해보입시더
+  en: Let's Give It a Try
+aliases:
+- 알겠심더 마 함 해보입시더
+- 최동원 해보입시더
+kind: line
+origin:
+  region: kr
+  source: 1984년 한국시리즈 최동원 일화 (스포츠 2.0 인터뷰 회고)
+  year: 1984
+  who: 최동원
+  line: 알겠심더. 마, 함 해 보입시더.
+  look: 고 최동원 선수가 1984년 한국시리즈 강병철 감독의 요청을 받아들이며 했다고 회고한 말
+  verified: web
+  src: https://namu.wiki/w/%EC%B5%9C%EB%8F%99%EC%9B%90
+  src2: https://www.joongang.co.kr/article/25192979
+fetch:
+  query:
+  - 마 함 해보입시더
+  - 최동원 어록
+  urls: []
+  local: null
+meaning: 버거운 일 앞에서도 피하지 않고 부딪혀 보겠다는 결연한 한마디
+explain: 1984년 한국시리즈에서 롯데 자이언츠의 최동원이 강병철 감독의 연투 부탁을 받고 '알겠심더. 마, 함 해 보입시더'라고 답했다고 훗날 인터뷰에서 전한 말이다. 그는 홀로 4승을 따내며
+  팀 우승을 이끌었다. 막막한 과제나 큰 도전을 앞두고 각오를 다질 때 쓴다.
+meaning_en: A Busan-dialect quote remembered from legendary pitcher Choi Dong-won accepting a grueling 1984 Korean
+  Series workload, used to steel yourself for a daunting challenge.
+emotion:
+- 투지
+- 각오
+- 결연
+- 든든
+use_when:
+- 마감까지 밤을 새워야 끝날 과제를 막 열었을 때
+- 다들 포기하려던 팀플 마지막 발표를 자진해서 맡을 때
+- 밀린 헬스장 루틴을 오랜만에 다시 시작하러 들어갈 때
+- 어려운 자격증 시험 접수 버튼을 누르기 직전에
+use_when_en:
+- Opening a huge assignment you have to pull an all-nighter to finish
+- Volunteering to deliver the final presentation everyone else avoided
+- Walking back into the gym after skipping weeks of workouts
+- Right before clicking register for a tough certification exam
+avoid:
+- 건강을 해치는 무리한 야근이나 과로를 미화하는 문구
+- 고인이나 유가족에게 예의에 어긋나는 장난
+avoid_en:
+- Glorifying harmful overwork or burnout
+- Disrespectful jokes aimed at the late player or his family
+swap:
+  keep:
+  - 부산 사투리의 담백하고 단단한 말맛
+  change:
+  - 맞닥뜨린 도전 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 과장된 목소리보다 담담하게 한 줄 자막으로 띄워야 원래 말의 묵직한 느낌이 산다.
+  example:
+    situation: 전공 시험 범위 200쪽을 펼쳐 놓고 첫 장을 넘길 때
+    text: 마, 함 해보입시더
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 인터뷰 어록이라 말 자체는 쓸 수 있지만 고인의 사진이나 중계 영상은 저작권과 초상권을 확인해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 최동원
+  - 강병철
+  works: []
+  situations:
+  - 도전
+  - 각오
+  - 마감
+  - 투지
+  see:
+  - 사투리 어록
+  - 야구 레전드
+  - 결심 자막
+  topic:
+  - 스포츠
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 1984년 한국시리즈
+  find:
+  - 롯데 최동원 명언
+  - 사투리로 한번 해봅시다
+  - 1984 한국시리즈 4승 투수 말
+  - 도전 정신 사투리 한마디

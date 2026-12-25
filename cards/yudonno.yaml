@@ -1,0 +1,113 @@
+id: yudonno
+name:
+  ko: 유돈노
+  en: Yu-Don-No
+aliases:
+- 순혈 멤버
+- 알래스카 팀
+kind: format
+origin:
+  region: kr
+  source: 무한도전 (MBC) 230회 연말정산 뒤끝공제 특집에서 명칭 유래
+  year: null
+  who: '정형돈이 처음 부름 (대상: 유재석·정형돈·노홍철)'
+  line: null
+  look: 유재석·정형돈·노홍철 원년 멤버 세 명
+  verified: checked
+  src: https://namu.wiki/w/%EC%9C%A0%EB%8F%88%EB%85%B8
+fetch:
+  query:
+  - 무한도전 유돈노 유재석 정형돈 노홍철
+  urls:
+  - url: https://www.youtube.com/watch?v=yeLbnNvrgVc
+    start: '4:31.5'
+    end: '4:41.0'
+    note: 'MBCentertainment(공식) — 무한도전 230회 연말정산 뒤끝공제 #08(2011-01-01) 유돈노 명칭 유래 원본 장면.'
+  local: null
+meaning: 무한도전 에이스 세 명
+explain: 〈무한도전〉 230회 특집에서 정형돈이 처음 부른 이름으로, 유재석·정형돈·노홍철 원년 멤버 세 명을 가리킨다. 세 명이 같이 나올 때 자막으로 쓴다.
+meaning_en: Yu-Don-No — Infinite Challenge's three aces (Yoo Jae-suk, Jeong Hyeong-don, Noh Hong-chul).
+emotion:
+- 그리움
+- 호감
+use_when:
+- 세 명이 같이 나올 때 자막
+- 세 명의 단짝이 오랜만에 한자리에 모였을 때
+- 옛날 단짝 셋이 함께 찍은 사진을 발견했을 때
+use_when_en:
+- Caption when those three appear together
+- When three old friends finally gather again
+- When you find an old photo of the three best friends
+avoid:
+- 실존 연예인을 비하하는 쪽으로 쓰기
+- MBC 방송 원본을 그대로 쓰기(저작권)
+- 세 명이 같이 나오지 않는 컷에 쓰기
+avoid_en:
+- Using it to put down the real celebrities
+- Using the original MBC footage as is (copyright)
+- Using it on a shot where the three don't appear together
+swap:
+  keep:
+  - 세 명 이름 앞글자
+  change:
+  - 셋의 이름
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초. 세 명이 함께 나오는 컷에 세 명 이름 앞글자 자막을 박에 맞춰 띄운다. 문구만 쓰고 방송 원본은 쓰지 않는다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: MBC 방송 영상과 자막에는 저작권이 있어요. 문구만 쓰면 괜찮아요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 유재석
+  - 정형돈
+  - 노홍철
+  - 강명석(230회 게스트, 에이스로 지목)
+  works:
+  - 무한도전(MBC) 230회 연말정산 뒤끝공제 특집
+  - 미쓰에이 'Bad Girl Good Girl'(명칭의 소리 유래, 가사는 옮기지 않음)
+  situations:
+  - 에이스 조합
+  - 원년 멤버
+  - 토크로 분량 뽑기
+  - 셋이 케미
+  - 무한도전 추억
+  - 핵심 3인
+  see:
+  - 남자 셋
+  - 예능 멤버
+  topic:
+  - 예능
+  - 줄임말·신조어
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 무도 원년 멤버
+  - 세 명 조합
+  - 유재석 정형돈 노홍철
+  - 원년 멤버 셋
+  - 에이스 셋
+  - 무도 삼인방
+  - 옛날 멤버
+  - 호칭 합친 말
+variants:
+- text: 그 시절, 우리가 좋아했던 유돈노
+  note: MBC 유튜브 '오분순삭' 무한도전 모음 영상 제목
+  src: https://namu.wiki/w/%EC%9C%A0%EB%8F%88%EB%85%B8
+  best: true
+  text_en: Back then, the 유돈노 (Yu-Don-No trio) we loved
+  note_en: MBC YouTube Infinite Challenge compilation title

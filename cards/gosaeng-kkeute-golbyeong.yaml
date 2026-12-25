@@ -1,0 +1,119 @@
+id: gosaeng-kkeute-golbyeong
+name:
+  ko: 고생 끝에 골병 난다 (박명수 어록)
+  en: Hardship ends in chronic illness (Park Myung-soo quote)
+aliases:
+- 고생끝에 골병난다
+kind: line
+origin:
+  region: kr
+  source: 박명수 어록 — 무한도전·예능 등에서 하는 '현실 조언' 말투
+  year: null
+  who: 박명수
+  line: 고생 끝에 골병 난다
+  look: 문구. 큰 자막 한 줄. 방송 장면 없이 글자만으로도 통함.
+  verified: web
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%20%EC%96%B4%EB%A1%9D
+  src2: https://anypost.wangjas.com/entry/%EB%B0%95%EB%AA%85%EC%88%98-%EC%96%B4%EB%A1%9D-%EB%AA%A8%EC%9D%8C-%ED%98%84%EC%8B%A4%EC%A0%81%EC%9D%B8-%EB%BC%88%EB%95%8C%EB%A6%AC%EB%8A%94-%EC%A1%B0%EC%96%B8-%E3%85%8B%E3%85%8B
+fetch:
+  query:
+  - 박명수 어록 고생 끝에 골병난다
+  urls: []
+  local: null
+meaning: 고생해 봤자 몸만 상한다는 냉소적인 말
+explain: '''고생 끝에 낙이 온다''를 뒤집은 말로 박명수의 어록으로 알려졌다. 참고 버티면 보상이 온다는 뻔한 위로를 비틀어, 무리하다 몸이 먼저 망가졌을 때 자조하며 쓴다.'
+meaning_en: '''After hardship comes chronic illness'' — a cynical flip of ''after hardship comes joy'''
+emotion:
+- 냉소
+- 웃픔
+- 체념
+use_when:
+- 사흘 밤새워 시험을 보고 그대로 몸살이 났을 때
+- 알바 대타를 연달아 뛰고 허리를 못 펼 때
+- 이사 비용 아끼려고 냉장고를 직접 옮겼을 때
+- 선배가 젊을 땐 사서 고생하라고 조언할 때
+use_when_en:
+- When three all-nighters end in a fever
+- When back-to-back cover shifts leave you unable to stand straight
+- When you move the fridge yourself to save money
+- When a senior says you should seek hardship while young
+avoid:
+- 실제 건강 문제를 겪는 사람을 놀리는 쓰임
+avoid_en:
+- Using it to tease someone with a real health problem
+swap:
+  keep:
+  - '''고생 끝에 ~''로 시작해 속담을 뒤집는 구조'
+  change:
+  - 골병 대신 뒤집어 쓸 낱말(속담 변형)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 밤샘 컷을 빠르게 넘긴 뒤 파스 붙인 모습에서 멈추고 문구를 큰 글씨 한 줄로 띄운다.
+  example:
+    situation: 시험 끝나자마자 몸져누운 나
+    text: 고생 끝에 골병 난다
+    situation_en: Bedridden right after exams
+    text_en: hardship ends in illness
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 문구는 안전해요. 박명수의 방송 클립과 얼굴은 방송사 저작물이라 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박명수
+  works:
+  - 무한도전
+  situations:
+  - 과로
+  - 벼락치기
+  - 번아웃
+  - 속담 뒤집기
+  - 몸살
+  see:
+  - 글자
+  - 자막
+  topic:
+  - 예능
+  - 말투·대사
+  - 건강·운동
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 열심히 해도 몸만 상함
+  - 고생하면 병 난다
+  - 냉소적 조언
+  - 박명수 어록
+  - 고생 끝에 낙이 온다 반대
+  - 무리하지 말라는 말
+  - 박명수 명언
+  - 열심히 하면 손해
+variants:
+- text: 어려운 길은 길이 아니다,고생 끝에 골병 든다.
+  note: 육아 상담 유튜브 영상 제목 속 문장
+  src: https://www.youtube.com/watch?v=7VVKV-Qwij4
+  best: true
+  text_en: A hard road is no road; 고생 끝에 골병 든다 (hardship ends in illness).
+  note_en: line in a parenting-advice YouTube title
+- text: 세번 참으면 호구된다
+  note: 블로그 어록 모음에 같이 실린 줄
+  src: https://anypost.wangjas.com/entry/%EB%B0%95%EB%AA%85%EC%88%98-%EC%96%B4%EB%A1%9D-%EB%AA%A8%EC%9D%8C-%ED%98%84%EC%8B%A4%EC%A0%81%EC%9D%B8-%EB%BC%88%EB%95%8C%EB%A6%AC%EB%8A%94-%EC%A1%B0%EC%96%B8-%E3%85%8B%E3%85%8B
+  use: false
+- text: 고생 끝에 '골병'만 남은 5060을 위한 현실적인 조언
+  note: 중장년 대상 유튜브 영상 제목
+  src: https://www.youtube.com/watch?v=pfdS6ODdyQ0
+  text_en: Realistic advice for people in their 50s-60s left with only 골병 (a worn-out body) after hardship
+  note_en: Title of a YouTube video for middle-aged viewers

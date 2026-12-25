@@ -1,0 +1,123 @@
+id: swings-fan-aniya
+name:
+  ko: 스윙스 팬은 아님
+  en: null
+aliases:
+- 스윙스 입덕 부정기
+- (팬은 아님)
+- 팬은 X
+kind: line
+origin:
+  region: kr
+  source: '한 온라인 커뮤니티 글 ''스윙스 입덕 부정기'', 스윙스가 영화 ''타짜: 벨제붑의 노래'' 무대인사에서 직접 낭독(낭독 영상 인스타 스토리 2026-09-23)'
+  note: '스윙스는 ''타짜: 벨제붑의 노래''에 본명 문지훈으로 출연했고, 낭독 영상을 인스타 스토리에도 올렸다.'
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/266
+fetch:
+  query:
+  - 스윙스 팬은 아님
+  urls: []
+  local: null
+meaning: 칭찬해 놓고 '팬은 아님'을 덧붙이는 말투
+explain: 래퍼 스윙스를 한껏 치켜세우면서도 끝마다 팬은 아니라고 발을 빼는 글이 있었는데, 2026년 9월 본인이 영화 무대인사에서 이를 읽으며 크게 퍼졌다. 아니라고 할수록 좋아하는 티가 난다.
+  쑥스러운 호감을 돌려 말할 때 쓴다.
+meaning_en: Praising someone while insisting you're not a fan
+emotion:
+- 입덕부정
+- 애정
+use_when:
+- 친구 노래를 칭찬해 놓고 팬은 아니라고 우길 때
+- 옛 연인 소식을 챙겨 보며 신경 안 쓴다고 할 때
+- 맛있다고 하면서 그 가게에 자주 가는 건 아니라고 할 때
+- 선배 발표가 멋있었는데 티 내기 쑥스러울 때
+use_when_en:
+- Praising a friend's singing but insisting you're no fan
+- Checking on your ex while claiming you don't care
+- Loving a restaurant but denying you're a regular
+- Admiring a senior's presentation without wanting to show it
+avoid:
+- 실존 래퍼를 조롱하는 쪽으로 쓰기
+- 칭찬 없이 '팬은 아님'만 쓰기
+- 낭독 영상 원본을 길게 쓰기
+avoid_en:
+- Using it to mock the real rapper
+- Writing only 'not a fan' with no praise
+- Using a long piece of the original on-stage reading video
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 칭찬 자막을 한 줄씩 길게 띄우고 줄마다 끝에 작은 괄호로 '(팬은 아님)'을 늦게 붙인다.
+  example:
+    situation: 교수님 칭찬 릴스
+    text: 강의 진짜 잘하심. 팬은 아님.
+    situation_en: A reel praising the professor
+    text_en: Really great lectures. Not a fan, though.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-9
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 스윙스
+  - 변요한
+  works:
+  - '타짜: 벨제붑의 노래(영화)'
+  situations:
+  - 입덕 부정
+  - 쑥스러운 호감
+  - 칭찬 뒤 선긋기
+  - 츤데레 화법
+  - 무대인사
+  - 팬 아닌 척
+  see:
+  - 영화 무대인사
+  topic:
+  - 영화
+  - 노래
+  - 덕질
+  from:
+  - 타짜
+  find:
+  - 팬 아니라는 말
+  - 입덕 부정
+  - 좋아하는 거 부정
+  - 팬은 아님 글
+  - 칭찬하면서 팬 아님
+  - 입덕 부정기 글
+  - 무대인사 낭독
+  - 팬 아닌 척
+variants:
+- text: 스윙스 멋있는거같아 팬은❌️ 그냥 멘탈이
+  note: 더쿠 글 제목, 스윙스를 칭찬하며
+  text_en: I think Swings is cool, not a fan❌️ just his mindset
+  note_en: Theqoo post title praising rapper Swings
+  src: https://theqoo.net/square/4352700237
+  best: true
+- text: 스윙스 정말 센스 넘친다(팬 된 건 X)
+  note: 마이데일리 기사에 인용된 네티즌 글
+  text_en: Swings is really witty (haven't become a fan X)
+  note_en: Netizen comment quoted by MyDaily
+  src: https://www.mydaily.co.kr/page/view/2026100115591290837
+- text: 요즘 스윙스 너무 웃기고 호감이다(이성적 호감은 X)
+  note: 마이데일리 기사에 인용된 네티즌 글
+  text_en: Swings is so funny and likable lately (not attracted to him X)
+  note_en: Netizen comment quoted by MyDaily
+  src: https://www.mydaily.co.kr/page/view/2026100115591290837

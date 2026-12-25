@@ -1,0 +1,125 @@
+id: photo-as-reel
+name:
+  ko: 사진만으로 릴스 흉내
+  en: null
+aliases:
+- 사진만 찍었는데 릴스
+- 사진밖에 없는데
+- 사진으로 릴스
+- 포토샵 밈
+- 사진 릴스
+- 사진밖에 없는데 인스타그램이 릴스를 좋아할 때
+- 인스타그램이 릴스를 좋아할 때
+- Instagram prefers reels
+- 사진 릴스 밈
+- 사진밖에 없는데 인스타엔 릴스를 올려야 할 때
+kind: format
+origin:
+  region: global
+  source: 사진작가 Jamie Morris의 2026-05 영상, 2026-07 국내 크리에이터·브랜드 계정으로 확산
+  note: 7월부터는 국내 창작자와 브랜드, 구청 계정까지 따라 했다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/147
+  src2: https://onmeme.com/instagram-prefers-reels
+fetch:
+  query:
+  - 사진만으로 릴스 흉내
+  urls: []
+  local: null
+meaning: 사진 일부를 억지로 움직여 영상인 척하는 편집
+explain: Jamie Morris라는 사진가가 2026년 5월에 릴스가 잘 밀리는데 손에는 정지 화면밖에 없는 처지를 개그로 만든 것이 시작이다. 사진 속 사람이나 물건을 오려 우스꽝스럽게 늘리고
+  옮긴다. 찍어 둔 영상 없이 릴스를 올려야 할 때 쓴다.
+meaning_en: Faking a video by crudely moving parts of a still photo
+emotion:
+- 아이디어
+- 과장
+use_when:
+- 여행에서 사진만 찍고 영상은 하나도 안 남겼을 때
+- 사진 속 고양이 꼬리만 흔들어 살아 있는 척할 때
+- 상품 사진밖에 없는데 릴스를 올려야 할 때
+- 행사 사진 한 장으로 급히 영상을 만들어야 할 때
+use_when_en:
+- When you took only photos on a trip and no video
+- Wiggling just the cat's tail in a still to fake life
+- When you only have product photos but need a reel
+- When you must make a video out of one event photo
+avoid:
+- 영상이 아니라 사진을 꾸민 척하며 속이는 용도
+- 확대·이동이 어색하게 길어지기
+- 낡은 효과처럼 보이게 과하게 흔들기
+avoid_en:
+- Using it to trick people by passing a dressed-up photo off as video
+- Letting the zoom or movement drag on awkwardly
+- Shaking it so much it looks like a dated effect
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 사진을 1초쯤 가만히 보여 준 뒤 한 부분만 오려 투박하게 늘리거나 화면 밖으로 날리고, 첫 화면에 사정을 자막으로 적는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-5
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Jamie Morris
+  works:
+  - Jamie Morris 원조 영상(2026-05)
+  - Instagram 릴스
+  situations:
+  - 사진작가
+  - 상품 사진
+  - 여행 계정
+  - 릴스 강요
+  - 투박한 모션
+  - 브랜드 계정
+  - 셀프 개그
+  - 사진만 있음
+  - 알고리즘
+  - 릴스
+  - 편집
+  - 자조
+  see:
+  - 사진
+  - 카메라
+  topic:
+  - 인터넷 문화
+  - 틱톡 챌린지
+  find:
+  - 사진을 움직이는 척
+  - 사진인데 영상 같음
+  - 사진 늘리기
+  - 사진작가 영상
+  - 포토샵 효과
+  - 정지 사진 애니메이션
+  - 사진만 찍음
+  - 과장된 움직임
+variants:
+- text: 영상으로 화려하게 돌아오고 싶었으나..? 이미지 밖에 없던 ○○…
+  note: 종로구 공식 계정 사례(2026-07-02)
+  src: https://onmeme.com/instagram-prefers-reels
+  text_en: Wanted a flashy comeback with video..? But ○○ only had images…
+  note_en: Jongno District official account case (2026-07-02)
+  best: true
+- text: 가진 게 사진밖에 없는데 인스타그램은 릴스를 밀어줄 때
+  note: 뉴스레터 트렌드어워드에 실린 예
+  src: https://maily.so/trendaword/posts/92zek417zep
+  text_en: When all I have is photos but Instagram pushes Reels
+  note_en: Trend A Word usage

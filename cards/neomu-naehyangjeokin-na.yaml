@@ -1,0 +1,120 @@
+id: neomu-naehyangjeokin-na
+name:
+  ko: ○○하기엔 너무 내향적인 나
+  en: Too introverted to ○○ (walking-backwards-and-vanishing reel)
+aliases:
+- 인플루언서 하기엔 너무 내향적인 나
+- 가게 홍보하기엔 너무 내향적인 나
+- too shy for outfit check
+- 너무 내향적인 나 챌린지
+kind: format
+origin:
+  region: kr
+  source: 해외 'too shy for outfit check' 릴스 → 국내 번안 (2026-11 중순)
+  year: 2026
+  who: 틱톡·릴스 창작자들(연예인·가게 사장님 참여)
+  line: 인플루언서 하기엔 너무 내향적인 나
+  look: 자막 '○○하기엔 너무 내향적인 나'를 띄운 채 휴대폰으로 촬영하며 뒤로 멀어지다가 앞을 지나는 행인과 함께 화면 밖으로 사라지는 짧은 릴스.
+  verified: web
+  src: https://maily.so/trendaword/posts/d5ryyvk8r1w
+  src2: https://sinjo.genericit.co.kr/w/%ED%95%98%EA%B8%B0%EC%97%94-%EB%84%88%EB%AC%B4-%EB%82%B4%ED%96%A5%EC%A0%81%EC%9D%B8-%EB%82%98/
+fetch:
+  query:
+  - 너무 내향적인 나 릴스
+  - too shy for outfit check
+  urls: []
+  local: null
+meaning: 비장하게 시작하다가 부끄러워 사라지는 릴스
+explain: 해외의 'too shy for outfit check' 릴스가 2026년 11월 국내로 넘어왔다. '○○하기엔 너무 내향적인 나' 자막을 띄우고 뒤로 물러나다 행인에 가려 사라진다. 해야
+  하는데 쑥스러운 일을 웃기게 보여 줄 때 쓴다.
+meaning_en: '''Too introverted to ○○'': a reel where you start boldly, back away and vanish'
+emotion:
+- 수줍음
+- 반전
+- 웃김
+use_when:
+- 사장님이 가게 홍보 영상을 찍다가 문 뒤로 숨고 싶을 때
+- 동아리 모집 영상을 맡았는데 카메라만 보면 도망가고 싶을 때
+- 오늘 입은 옷을 자랑하고 싶지만 지나가는 사람이 신경 쓰일 때
+- 회사 계정 첫 출연자로 뽑힌 신입이 얼어붙을 때
+use_when_en:
+- When a shop owner filming a promo wants to hide behind the door
+- When you're in charge of the club recruiting video but want to flee the camera
+- When you want to show off your outfit but people keep walking by
+- When the new hire picked for the company account freezes up
+avoid:
+- 원본 릴스를 그대로 다시 올리기
+avoid_en:
+- Re-uploading the original reel as is
+swap:
+  keep:
+  - 뒤로 멀어지며 행인과 함께 사라지는 연출
+  - '''○○하기엔 너무 내향적인 나'' 자막'
+  change:
+  - ○○(하고 싶은 일)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 휴대폰을 고정하고 카메라를 보며 뒷걸음치다가, 앞으로 행인이 지나가는 순간 화면 밖으로 빠진다.
+  example:
+    situation: null
+    text: 유튜브 구독 부탁하기엔 너무 내향적인 나
+    situation_en: null
+    text_en: Me, too introverted to ask for YouTube subs
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-11
+risk:
+  level: low
+  note: 원본 릴스 영상은 쓰지 말고 직접 촬영하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - Instagram 릴스
+  - TikTok
+  situations:
+  - 내향
+  - 수줍음
+  - 홍보
+  - 발표
+  - 반전
+  see:
+  - 휴대폰
+  - 행인
+  topic:
+  - 말투·대사
+  find:
+  - 촬영하다 사라짐
+  - 내성적인 사람
+  - 소심한 홍보
+  - 가게 홍보 영상
+  - 뒤로 멀어지는 촬영
+  - 수줍은 인플루언서
+  - 내향인 개그
+  - 화면 밖으로 사라지기
+variants:
+- text: 인플루언서 하기엔 너무 내향적인 나
+  note: 뉴스레터 트렌드어워드 664호에 실린 실제 릴스 자막
+  src: https://maily.so/trendaword/posts/d5ryyvk8r1w
+  best: true
+  text_en: Me, too introverted to be an influencer
+  note_en: 'Real Reels caption quoted in Trend Award #664 usage'
+- text: 가게 홍보하기엔 너무 내향적인 나
+  note: 뉴스레터 트렌드어워드에 실린 예(2026-11-25 호)
+  src: https://maily.so/trendaword/posts/d5ryyvk8r1w
+  text_en: Me, too introverted to promote my shop
+  note_en: Trend Award usage 1 (2026-11-25 issue)
+- text: too shy for outfit check
+  note: 해외 원본 릴스 자막. 틱톡에서 이 문구로 검색하면 같은 형식 릴스가 나온다고 소개
+  src: https://maily.so/trendaword/posts/d5ryyvk8r1w
+  note_en: Overseas original Reel caption; searchable on TikTok

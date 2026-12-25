@@ -1,0 +1,137 @@
+id: jiji-cheolhoe
+name:
+  ko: 유재석 지지를 철회합니다
+  en: I Withdraw My Support for Yoo Jae-suk
+aliases:
+- 유재석 지지 철회
+- 지지철회
+- 지지 철회
+- 무도 선택 2014 지지 철회
+kind: line
+origin:
+  region: kr
+  source: 무한도전 (MBC) 선택 2014 (2014-05-10·17 방송분, 경향신문 2014-05-19)
+  year: 2014
+  who: 박명수
+  line: 유재석 지지를 철회합니다. 철회!
+  look: ''
+  verified: checked
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98/%ED%8A%B9%EC%A7%95
+  src2: https://www.khan.co.kr/article/201405192103175/amp
+fetch:
+  query:
+  - 박명수 유재석 지지를 철회합니다
+  urls:
+  - url: https://www.youtube.com/watch?v=CVFazOwGUDw
+    start: '1:42.1'
+    end: '1:47.5'
+    note: MBCentertainment(공식) — 무한도전 선택 2014 (3) 최종토론회(2014-05-17)에서 박명수가 '유재석의 지지를 철회합니다'라고 말하는 장면. 1:11.5~1:20에는
+      '유재석 후보의 지지를 전면 철회하겠습니다'가 나옴.
+  local: null
+meaning: 지지 철회 선언
+explain: 〈무한도전〉 '선택 2014'에서 박명수가 한 대사 '유재석 지지를 철회합니다. 철회!'. 지지하던 대상에게서 등을 돌린다고 선언할 때 쓴다.
+meaning_en: '"I withdraw my support for Yoo Jae-suk" — declaring you''re pulling your support.'
+emotion:
+- 배신
+- 웃음
+use_when:
+- 지지하던 대상을 버리는 장면
+- 맛집이 불친절해서 단골에서 손을 뗄 때
+- 응원하던 팀이 계속 져서 팬 선언을 접을 때
+- 좋아하던 유튜버의 광고가 너무 많아 구독을 끊을 때
+use_when_en:
+- Abandoning something you used to support
+- When a restaurant's rude service makes you drop it as a regular
+- When your team keeps losing and you give up being a fan
+- When too many ads make you unsubscribe from a favorite YouTuber
+avoid:
+- 실제 정치 지지 철회로 오해되는 맥락
+- 유재석 본인을 조롱하는 연출
+avoid_en:
+- Contexts where it could be mistaken for real political withdrawal
+- Staging that mocks Yoo Jae-suk himself
+swap:
+  keep:
+  - 선언 어투
+  change:
+  - 대상 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 지지하던 대상을 버리는 컷에 선언 어투 문구를 박에 맞춰. 소리 없음.
+  example:
+    situation: 시험 범위 늘린 교수님
+    text: 교수님 지지를 철회합니다. 철회!
+    situation_en: The professor who expanded the exam range
+    text_en: I withdraw my support for the professor. Withdrawn!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 짧은 대사라 문구만 쓰면 부담이 적어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 박명수
+  - 유재석
+  - 정형돈
+  - 노홍철
+  - 정관용(토론회 사회자)
+  works:
+  - 무한도전 선택 2014(2014-05-10·05-17 방송)
+  situations:
+  - 배신
+  - 변덕
+  - 선거
+  - 토론
+  - 정치 풍자
+  - 기분 나쁨
+  - 손바닥 뒤집기
+  see:
+  - 유재석
+  - 자막
+  topic:
+  - 예능
+  - 정치
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 지지 철회 선언
+  - 철회
+  - 지지를 거두겠다
+  - 선거 방송 유행어
+  - 박명수 선언
+  - 마음 돌렸다
+  - 실망해서 돌아섬
+variants:
+- text: 오늘부터 파이어볼에 대한 지지를 철회한다
+  note: 디시 세차 갤 글 제목 — 세차 용품 브랜드에 지지 철회 선언
+  src: https://gall.dcinside.com/mgallery/board/view/?id=washcar&no=354895
+  best: true
+  text_en: From today I withdraw my support for Fireball
+  note_en: DC Inside car-wash board title; dropping a car-care brand
+- text: 한 후보를 떨어뜨리기 위해 출마했다든가, 기분을 조금 나쁘게 했다고 갑자기 지지철회를 한다
+  note: 선택 2014 편의 풍자
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98/%ED%8A%B9%EC%A7%95
+  use: false
+- text: 박명수의 '유재석 지지 철회'
+  note: '경향신문 2014-05-19: 선택2014가 정치권 이합집산을 떠올리게 한 장면으로 꼽음'
+  src: https://www.khan.co.kr/article/201405192103175/amp
+  use: false
+- text: 토마코마이의지지를철회한다
+  note: 디시 우마무스메 갤 글 제목 — 게임 캐릭터(이벤트)에 갖다 씀
+  src: https://gall.dcinside.com/mgallery/board/view/?id=umamusu&no=6337653
+  text_en: I withdraw my support for Tomakomai
+  note_en: DC Uma Musume gallery title; applied to a game event

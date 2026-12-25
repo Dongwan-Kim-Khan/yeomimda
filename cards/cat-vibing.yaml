@@ -1,0 +1,139 @@
+id: cat-vibing
+name:
+  ko: 고개 까딱 고양이
+  en: Cat Vibing
+aliases:
+- Cat Vibing to Street Music
+- Vibing Cat
+- CatJAM
+- Cat Vibing to Ievan Polkka
+kind: scene
+origin:
+  region: global
+  source: 틱톡에 올라온 고양이 Minette 영상(2020-04), 이에반 폴카 합성판 2020-10
+  year: 2020
+  who: null
+  line: null
+  look: 흰 고양이가 눈 감고 박자에 맞춰 고개를 까딱
+  verified: checked
+  src: https://knowyourmeme.com/memes/cat-vibing-to-street-musicians-ievan-polkka
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=fDguQRwTeHo
+    start: '0:00.0'
+    end: '0:06.0'
+    note: 원본 영상 'CATJAM original tiktok'(6초, 2020-11). 흰 고양이가 카메라 앞에서 눈을 감고 고개를 까딱이는 원본 틱톡(분홍 담요 옆, 틱톡
+      워터마크 있음).
+  - url: https://media.giphy.com/media/I3BESKgC6gnv6nFzlg/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Relaxed Feels Good GIF'
+  - url: https://www.youtube.com/watch?v=NUYvbT6vTPs
+    start: null
+    end: null
+    note: 터키 거리 악사 Bilal Göregen의 이에반 폴카 영상(2:55)에 고양이를 붙인 게 이 밈. 고양이 장면 시각 없음(합성 밈)
+  local: null
+meaning: 음악·상황에 푹 빠져 즐김
+explain: 흰 고양이가 눈을 감고 박자에 맞춰 고개를 까딱이는 영상. 2020년 틱톡에 올라온 고양이 영상에서 나왔고, 좋아하는 노래에 푹 빠져 흥이 오를 때 쓴다.
+meaning_en: Totally into the music or moment, just vibing.
+emotion:
+- 흥
+- 만족
+use_when:
+- 좋아하는 노래·상황에 흥 오를 때
+- 이어폰 속 최애 노래가 후렴에 들어갈 때
+- 지하철에서 좋은 노래에 몰래 고개를 까딱일 때
+- 좋아하는 간식을 먹으며 노래를 들을 때
+use_when_en:
+- Getting hyped by a favorite song or situation
+- When your favorite song hits the chorus in your earbuds
+- When you secretly bob your head to a great song on the subway
+- When you listen to music while enjoying your favorite snack
+avoid:
+- 옛날 밈인데 요즘 유행처럼 쓰기
+- 음악과 박자가 안 맞게 얹기
+- 실존 고양이 주인 영상을 출처 없이 쓰기
+avoid_en:
+- Using it as if it were a current trend
+- Laying it over music when the beat doesn't match
+- Using the cat owner's video without credit
+swap:
+  keep:
+  - 고개 까딱 박자
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 좋아하는 노래가 나오는 컷에 고개 까딱 박을 곡 박과 맞춘다. 소리는 원음 또는 곡. 낡은 밈이라 사용 전 알린다.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 원본 영상을 그대로 가져다 쓰는 건 조심하세요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - Minette(고양이 이름)
+  - Bilal Göregen(거리 탬버린 연주자)
+  works:
+  - Ievan Polkka(이에반 폴카) 거리 연주 영상(2019-06-17)
+  - Vibing Cat / CatJAM(BetterTTV 트위치 이모트, 2020-07)
+  situations:
+  - 음악에 빠져 즐김
+  - 대상 라벨링 밈
+  - 리듬 타기
+  - 신나는 순간
+  - 리액션
+  see:
+  - 고양이
+  - 흰 고양이
+  - 고개 까딱
+  topic:
+  - 동물
+  - 노래
+  - 표정 짤
+  from:
+  - 트위치
+  find:
+  - 박자 타는 고양이
+  - 고개 흔드는 고양이
+  - 음악에 빠진 동물
+  - 눈 감고 까딱까딱
+  - 리듬 타는 흰 고양이
+  - 신나게 즐기는 고양이
+variants:
+- text: 아따 노래좋노~ Catjam
+  note: 디시 롤 갤러리 글 제목, 방송 노래가 좋을 때 붙이는 이모트 이름
+  src: https://gall.dcinside.com/board/view/?id=leagueoflegends4&no=10051122
+  best: true
+  text_en: Wow, this song's good~ Catjam
+  note_en: DC LoL gallery title; emote name used when stream music is good
+- text: Cats Vibing to Gasolina 🔥🐾
+  note: '유튜브 쇼츠 제목: 노래만 바꿈'
+  src: https://www.youtube.com/shorts/0uyT8Sfk4Rg
+  note_en: 'YouTube Shorts title: only the song swapped'
+- text: When you order 10 chicken nuggets but get 11
+  note: 2020-07-30 틱톡에서 고양이 영상에 붙인 자막 밈
+  src: https://knowyourmeme.com/memes/catjam-vibing-cat
+  note_en: 'Know Your Meme CatJAM entry: 2020-07-30 TikTok caption meme'
+- text: Dad and the Dog 밈
+  note: 2020-10-21 인스타 게시물
+  src: https://knowyourmeme.com/memes/cat-vibing-to-street-musicians-ievan-polkka
+  use: false
+- text: これ作ってたら朝が来てた
+  note: 'Know Your Meme ''Various Examples''에 실린 트윗: 밤새 만들다 아침이 됨 (일본 탬버린 연주자)'
+  src: https://knowyourmeme.com/memes/cat-vibing-to-street-musicians-ievan-polkka
+  note_en: 'Know Your Meme tweet (JP tambourine player): made it till morning'
+- text: Cat Vibing Meme (DNK 2021 EDM Remix)
+  note: '유튜브 쇼츠 제목: 리믹스'
+  src: https://www.youtube.com/shorts/f36P0o3x62Q
+  note_en: 'YouTube Shorts title: remix'

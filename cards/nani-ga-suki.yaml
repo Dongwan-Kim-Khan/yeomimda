@@ -1,0 +1,133 @@
+id: nani-ga-suki
+name:
+  ko: 나니가스키
+  en: null
+aliases:
+- 나니가스키 챌린지
+- 아이스크림 챌린지(러브라이브)
+- 민초 담당
+- 딸기맛 담당
+- AiScReam 아이스크림
+kind: sound
+origin:
+  region: global
+  source: AiScReam의 곡 '愛♡スクリ～ム!'(2025년 1월)
+  note: 한국에서는 2025년 4월 스포티파이 바이럴 차트 1위에 올랐다.
+  year: 2025
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/83
+fetch:
+  query:
+  - 나니가스키
+  urls:
+  - url: https://www.youtube.com/watch?v=8Yy7Jzle338
+    start: '1:31.5'
+    end: '1:39.8'
+    note: ラブライブ！シリーズ公式チャンネル(공식) — 밈이 되는 첫 질문-답 한 쌍 = 91.5~99.8초.
+  - url: https://www.youtube.com/watch?v=XCSrvSAC5rE
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=LYw936hYYh0
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 뭐가 좋냐고 묻고 '너'라고 답하는 챌린지
+explain: '''러브라이브!''의 유닛 AiScReam이 2025년 1월에 낸 곡에서 나왔다. ''나니가 스키?'' 하고 물으면 민트초코보다 네가 좋다고 받는다. 틱톡 립싱크로 번졌고, 좋아하는
+  마음을 장난스레 주고받을 때 쓴다.'
+meaning_en: '''What do you like?'' / ''I like you more'' — a Q&A challenge from a Love Live! unit song.'
+emotion:
+- 설렘
+- 고백
+use_when:
+- 좋아하는 음식을 묻는 말에 너라고 답할 때
+- 커플이 마주 보고 질문과 대답을 나눌 때
+- 반려견에게 간식과 나 중 뭐가 좋냐고 물을 때
+- 셋이 역할을 나눠 립싱크할 때
+use_when_en:
+- When asked your favorite food and you answer 'you'
+- When a couple trades the question and answer face to face
+- 'When you ask your dog: treats or me?'
+- When three friends split the parts for a lip sync
+avoid:
+- 곡 원본을 길게 깔기(음원 저작권)
+- 질문-대답 구조 없이 곡만 쓰기
+- 학교·공모전 제출 영상
+avoid_en:
+- Playing the original song long (music copyright)
+- Using just the song, without the question-and-answer structure
+- Videos submitted to schools or contests
+swap:
+  keep: []
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 묻는 사람과 답하는 사람을 컷으로 번갈아 잡고 '아나타'에서 손가락으로 렌즈를 가리킨다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-4
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - AiScReam(아이스크림 유닛)
+  - 루비
+  works:
+  - 러브라이브!
+  - 愛♡スクリ～ム!(아이스크림)
+  situations:
+  - 질문과 대답
+  - 커플
+  - 최애
+  - 립싱크
+  - J-POP
+  - 애니
+  - 좋아하는 마음
+  see:
+  - 아이스크림
+  - 여학생
+  topic:
+  - 아이돌
+  from:
+  - 러브라이브
+  find:
+  - 뭐 좋아해 챌린지
+  - 아이스크림 챌린지
+  - 민트초코 담당
+  - 일본 애니 노래
+  - 너를 더 좋아해
+  - 애니 아이돌 춤
+  - 귀여운 챌린지
+  - 좋아하는 맛
+variants:
+- text: 나니가스키 왜케 중독되냐
+  note: 네이트판 글 제목. 챌린지 소리가 자꾸 맴돈다는 말
+  src: https://pann.nate.com/talk/374262743
+  best: true
+  text_en: Why is 나니가스키 (nani ga suki) so addictive?
+  note_en: Nate Pann title; the challenge sound stuck in the head
+- text: 나니가스키를 현실에서 하는구나
+  note: 루리웹 유머 게시판 글 제목
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/76966525
+  text_en: So people actually do 나니가스키 in real life
+  note_en: Ruliweb humor post title (seen in search results only)
+- text: 트릭컬) 란쨩~☆ "하!잇!" 나니가스키~?
+  note: 루리웹 유머 게시판 글 제목. 이름 부르기를 다른 게임 캐릭터로 바꿈
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/77232785
+  text_en: Trickcal) Ran-chan~☆ "Ha! It!" 나니가스키 (what do you like)~?
+  note_en: 'Ruliweb humor board title: name call swapped for a game character'

@@ -1,0 +1,126 @@
+id: passo-bem-solto
+name:
+  ko: 와쏘베이쏘
+  en: PASSO BEM SOLTO
+aliases:
+- 와쏘베이쏘
+- 와쏘베이쏘 노래
+- PASSO BEM SOLTO
+- 브라질리언 펑크 와쏘베이쏘
+- 와쏘베쏘
+kind: sound
+origin:
+  region: global
+  source: ATLXS 브라질리언 펑크 곡
+  year: 2025
+  who: ATLXS
+  line: null
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/PASSO%20BEM%20SOLTO
+fetch:
+  query:
+  - PASSO BEM SOLTO slowed 릴스
+  - 와쏘베이쏘 노래
+  urls:
+  - url: https://www.youtube.com/watch?v=FrqdRTJz-k0
+    start: '0:00.0'
+    end: '0:20.0'
+    note: 'ATLXS(공식) — ATLXS 공식 채널 ''PASSO BEM SOLTO (Slowed)''. 나무위키: 2025-02-18 발매, 이 슬로우드 버전(1:56)이 릴스·쇼츠에서 가장
+      흔한 판, 기본판 1:43(별도 영상).'
+  local: null
+meaning: 숏폼 반전 장면에 자주 깔리는 브라질 펑크 곡
+explain: ATLXS가 2025년 2월에 낸 'PASSO BEM SOLTO'로, 귀에 들리는 대로 '와쏘베이쏘'라 부른다. 릴스와 쇼츠에서는 느린 버전이 가장 흔하다. 반전이 터지는 순간에 💀 이모지와
+  함께 얹을 때 쓴다.
+meaning_en: A Brazilian funk track often laid over twist moments in short videos
+emotion:
+- 반전
+- 쿨함
+use_when:
+- 멋지게 덩크를 뛰었는데 그물에도 안 닿았을 때
+- 교수님께 보낸 메일 첫 줄에 오타가 난 걸 발견했을 때
+- 헬스장에서 자신 있게 든 바벨에 깔려 버렸을 때
+- 친구 험담을 한 대화창이 바로 그 친구 방이었을 때
+use_when_en:
+- When your big dunk doesn't even touch the net
+- When you spot a typo in the first line of an email to your professor
+- When the barbell you lifted so proudly pins you
+- When you gossip in the chat with the very friend you meant
+avoid:
+- 원곡 원속도(slowed 아님)로 깔아 밈 분위기 깨기
+- 원곡을 길게 깔기
+- 음악 저작권을 확인하지 않고 학교·공모전 영상에 쓰기
+avoid_en:
+- Playing it at original speed (not slowed), which breaks the meme mood
+- Playing the original song for long
+- School or contest entries
+swap:
+  keep:
+  - slowed 버전 느낌
+  change:
+  - 자막
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 반전 컷이 터지는 순간 slowed 느낌의 곡 도입을 원음으로 얹고 💀 이모지를 같은 박에 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 노래에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - ATLXS
+  - Diego Basile(작사)
+  - Meduza
+  works:
+  - Steal a Brainrot
+  - Loopsy 'Brazilian Phonk Vocals Vol. 1'(보컬 샘플 팩)
+  situations:
+  - 반전
+  - 놀람
+  - 파티
+  - 주말
+  - 막춤
+  - 브레인롯
+  - 쇼츠 편집
+  topic:
+  - 노래
+  find:
+  - 브라질 펑크
+  - 펑크 노래
+  - 반전 장면 음악
+  - 슬로우 버전
+  - 쇼츠 인기곡
+  - 해골 이모지 영상
+  - 릴스 배경음
+  - 느린 펑크
+variants:
+- text: 집에 도라와쏘베이쏘 둥둥 아 오 에오 와쏘베이쏘
+  note: '디시 갤러리 글 제목: ''돌아왔어''를 와쏘베이쏘에 붙인 말장난'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=nenekomashiro&no=491764
+  best: true
+  text_en: I'm back home-wassobeisso, dum dum ah oh eh-oh 와쏘베이쏘
+  note_en: DC gallery title; pun joining 'I'm back' to the song
+- text: 💀 이모지를 반전·놀라운 순간에 넣는 편집 형식
+  note: 국내외에서 반전·놀랄 상황에 💀 이모지를 넣는 편집이 이 노래와 함께 유행
+  src: https://namu.wiki/w/PASSO%20BEM%20SOLTO
+  use: false
+- text: Slowed 버전
+  note: 릴스·쇼츠에서 가장 흔히 나오는 버전(1:56). 기본 버전 1:43, Sped Up 1:32 등 여러 속도판 있음
+  src: https://namu.wiki/w/PASSO%20BEM%20SOLTO
+  use: false
+- text: MEDUZA REMIX
+  note: 메두자 리믹스 버전
+  src: https://namu.wiki/w/PASSO%20BEM%20SOLTO
+  use: false

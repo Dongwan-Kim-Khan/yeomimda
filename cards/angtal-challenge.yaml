@@ -1,0 +1,141 @@
+id: angtal-challenge
+name:
+  ko: 앙탈 챌린지
+  en: null
+aliases:
+- OVERDRIVE 앙탈 파트
+- TWS 앙탈
+- 앙탈 파트
+- OVERDRIVE 앙탈
+- Umm umm 안무
+- 도훈 앙탈
+kind: format
+origin:
+  region: kr
+  source: TWS 미니 4집 《play hard》 타이틀곡 〈OVERDRIVE〉 킬링 파트 (2025-10-13 발매)
+  year: 2025
+  who: 도훈(TWS) 안무
+  line: Umm- umm-
+  look: '''Umm- umm-'' 하는 앙탈 부분에서 손가락을 깨문 채 어깨를 좌우로 흔드는 안무'
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%99%ED%83%88%20%EC%B1%8C%EB%A6%B0%EC%A7%80
+fetch:
+  query:
+  - 앙탈 챌린지 TWS
+  - OVERDRIVE 앙탈 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=-4zxUfjDcjs
+    start: '0:00.0'
+    end: '0:21.5'
+    note: M2(공식) — 'MOVE TO PERFORMANCE' 22초, 제목이 '챌린지 반응 좋은 투어스 신곡 앙탈 파트'. 클립 전체가 해당 파트.
+  - url: https://www.youtube.com/watch?v=7UCn3pRTm1U
+    start: null
+    end: null
+    note: 나무위키 문서에 박힌 영상, 원본인지 미확인
+  local: null
+meaning: 손가락을 물고 어깨를 흔들며 귀엽게 떼쓰는 춤 챌린지
+explain: 그룹 TWS의 노래 'OVERDRIVE' 하이라이트에서 멤버 도훈이 추는 안무에서 시작했다. 'Umm- umm-' 소리에 맞춰 손가락을 물고 어깨를 흔든다. 아이돌과 시상식까지 따라 했으며,
+  귀엽게 투정을 부리고 싶을 때 쓴다.
+meaning_en: 'A cute whining dance: bite a finger and wiggle your shoulders to the ''umm- umm-'' part'
+emotion:
+- 애교
+- 귀여움
+- 장난
+use_when:
+- 친구에게 마라탕을 같이 먹어 달라고 조를 때
+- 엄마에게 용돈을 올려 달라고 떼를 쓸 때
+- 시상식 전광판에 얼굴이 잡혀 뭐라도 해야 할 때
+- 연인이 게임만 해서 나 좀 보라고 투정할 때
+use_when_en:
+- When you pester a friend to get malatang with you
+- When you whine to your mom for a bigger allowance
+- When the big screen catches you and you have to do something
+- When your partner keeps gaming and you want attention
+avoid:
+- 안무를 따라 하지 않고 곡·글자만 쓰기
+- 상업적 광고에서 음원을 그대로 쓰기(저작권)
+- 안무가·아이돌을 조롱하는 연출
+avoid_en:
+- Using only the song or text without doing the dance
+- Using the track as is in commercial ads (copyright)
+- Mocking the choreographer or the idols
+swap:
+  keep:
+  - 손가락 물고 어깨 흔들기 안무
+  change:
+  - 참여자
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 전체 화면 4초 안팎. 하이라이트 'Umm- umm-' 구간에 맞춰 손가락 물고 어깨 흔드는 동작. 음원 원음 쓰되 인스타 릴스에만, 박에 동작 타이밍을 맞춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-10
+risk:
+  level: high
+  note: 노래와 안무 모두 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 도훈(TWS)
+  - 호시(세븐틴)
+  - 제이(엔하이픈)
+  - 건호(CORTIS)
+  - 혜리
+  - 김유정
+  works:
+  - TWS OVERDRIVE
+  - TWS play hard
+  - 아시아 아티스트 어워즈(AAA)
+  - MBC 방송연예대상
+  situations:
+  - 애교
+  - 귀여운 안무
+  - 손가락 물기
+  - 어깨 흔들기
+  - 아이돌
+  - 시상식
+  - 챌린지
+  see:
+  - 손가락
+  - 어깨
+  - 춤
+  - 아이돌
+  topic:
+  - 아이돌
+  - 춤
+  - 틱톡 챌린지
+  from:
+  - TWS
+  find:
+  - 손가락 물고 어깨 흔들기
+  - 아이돌 챌린지 춤
+  - 귀여운 안무
+  - 하이라이트 파트 춤
+  - 어깨춤 챌린지
+  - 엄엄 하는 춤
+variants:
+- text: 앙탈챌린지 하기싫어서 숨어버린 "코르티스"
+  note: 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/R_Q6OJyuheY
+  best: true
+  text_en: '"CORTIS" hid because they didn''t want to do the 앙탈 (cute whining) challenge'
+  note_en: YouTube Shorts title
+- text: 전광판 잡혀서 신난 아저씨들 | 엔하이픈 앙탈챌린지(?)
+  note: '유튜브 쇼츠 제목: 시상식 전광판에 잡힌 아이돌이 앙탈 동작'
+  src: https://www.youtube.com/shorts/XM2xuOvP0k0
+  text_en: Guys thrilled to be on the big screen | ENHYPEN 앙탈 (cute whining) challenge(?)
+  note_en: 'YouTube Shorts title: idols caught on an award-show screen'
+- text: '앙탈경렬과 앙탈챌린지😋 #데블스플랜3'
+  note: '유튜브 쇼츠 제목: 예능 출연자 이름에 ''앙탈'' 붙임'
+  src: https://www.youtube.com/shorts/2n8kqTtiEvE
+  text_en: '앙탈 (cute-whining) Gyeongryeol and the 앙탈 challenge😋 #DevilsPlan3'
+  note_en: 'YouTube Shorts title: ''앙탈'' added to a cast member''s name'

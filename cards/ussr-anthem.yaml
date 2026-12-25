@@ -1,0 +1,111 @@
+id: ussr-anthem
+name:
+  ko: 소련 국가
+  en: State Anthem of the Soviet Union
+aliases:
+- 소비에트 연방 국가
+- USSR Anthem
+- 소련 브금
+kind: sound
+origin:
+  region: global
+  source: 알렉산드르 알렉산드로프 작곡 〈소비에트 사회주의 공화국 연방 국가〉 (1944)
+  year: 1944
+  who: 알렉산드르 알렉산드로프(작곡)
+  line: null
+  look: 붉은 배경·낫과 망치 상징과 함께 웅장하게 울려 퍼지는 관현악·합창 도입부
+  verified: checked
+  src: https://namu.wiki/w/%EC%86%8C%EB%A0%A8%20%EA%B5%AD%EA%B0%80
+  src2: https://meme.com/memes/ussr-anthem
+fetch:
+  query:
+  - National Anthem of USSR
+  - 소련 국가 브금 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=U06jlgpMtQs
+    start: '0:00.0'
+    end: '0:08.0'
+    note: 붉은 별 배경과 함께 소련 국가 도입부가 시작되는 장면
+  local: null
+meaning: 평범한 장면을 과하게 웅장하고 비장하게 만드는 음악 밈
+explain: 1944년부터 1991년까지 쓰인 옛 소련 국가다. 2016년 말부터 유튜브에서 이 웅장한 선율을 엉뚱한 영상에 깔거나 여러 방식으로 바꿔 부르는 반어적 밈이 퍼졌다. 별것 아닌 일을
+  거창한 사건처럼 꾸밀 때 쓴다.
+meaning_en: A music meme that makes ordinary moments absurdly grand and solemn.
+emotion:
+- 웅장
+- 과장
+- 풍자
+use_when:
+- 단체 급식 줄이 역사적 행진처럼 길게 늘어선 장면을 편집할 때
+- 친구가 잼 뚜껑 하나를 온 힘을 다해 여는 순간에
+- 망치와 낫처럼 생긴 물건 두 개가 우연히 엇갈려 놓였을 때
+- 별것 아닌 단체 사진을 역사적 대사건처럼 비장하게 연출할 때
+- 룸메이트가 비장하게 분리수거를 들고 나서는 장면에
+use_when_en:
+- When editing a long cafeteria line to look like a historic march
+- When a friend strains with all their might to open a jam jar
+- When two objects shaped like a hammer and sickle accidentally cross
+- When turning an ordinary group photo into an overly epic historical moment
+- When your roommate solemnly heads out to take the recycling
+avoid:
+- 공산주의·실제 전쟁 피해나 정치 갈등을 가볍게 조롱하는 맥락
+- 공식 행사나 광고에 음원을 무단으로 길게 삽입하는 편집
+avoid_en:
+- Lightheartedly mocking real wars, victims of communism, or political conflicts
+- Inserting the copyrighted recording at length into official events or ads
+swap:
+  keep:
+  - 웅장한 도입부 4~8초
+  change:
+  - 과장할 상황
+edit:
+  layout: audio_only
+  sec: 8.0
+  audio: original
+  note: 도입부 3~8초만 짧게 깔고 화면에 붉은 필터를 얹는다. 볼륨을 과하게 키우면 청각 부담이 크니 조절한다.
+  example:
+    situation: 친구가 온 힘을 다해 잼 뚜껑을 여는 순간
+    text: (소련 국가 도입부 웅장하게 재생)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 녹음·연주 음원에 저작권이 있고 정치적 상징이 담겨 있어 수익화 영상이나 공식 행사에서는 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 알렉산드르 알렉산드로프
+  works:
+  - 소비에트 연방 국가
+  situations:
+  - 공유
+  - 무임승차
+  - 과장
+  - 반전
+  - 비장함
+  see:
+  - 붉은 화면
+  - 별
+  - 낫과 망치
+  topic:
+  - 노래
+  - 효과음
+  - 영어권 밈
+  from:
+  - 소련
+  - 유튜브
+  find:
+  - 소련 국가 브금
+  - 웅장한 합창 밈
+  - 비장한 배경음악
+  - 러시아 국가 같은 멜로디
+  - 낫과 망치 나올 때 소리

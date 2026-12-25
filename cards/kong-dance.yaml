@@ -1,0 +1,110 @@
+id: kong-dance
+name:
+  ko: 콩댄스
+  en: Kong Dance (Hong Jin-ho)
+aliases:
+- 홍진호 콩댄스
+- 판관콩청천
+kind: scene
+origin:
+  region: kr
+  source: 2004년 투나SG 팬미팅 (MBC GAME 〈WAU〉 방송)
+  year: 2004
+  who: 홍진호
+  line: null
+  look: 무대 위에서 박자와 어긋난 독특한 막춤을 추는 홍진호의 모습
+  verified: checked
+  src: https://namu.wiki/w/%EC%BD%A9%EB%8C%84%EC%8A%A4
+  src2: https://ko.wikipedia.org/wiki/%ED%99%8D%EC%A7%84%ED%98%B8
+fetch:
+  query:
+  - 홍진호 콩댄스 원본
+  - 콩댄스 포청천
+  urls:
+  - url: https://www.youtube.com/watch?v=acCDUKIjt68
+    start: '3:16.0'
+    end: '3:23.8'
+    note: 2004년 투나SG 팬미팅 무대에서 홍진호가 막춤을 추는 MBC GAME 방송 원본 장면
+  local: null
+meaning: 홍진호의 엉성한 막춤 영상에 음악을 입혀 노는 고전 밈
+explain: 2004년 2월 15일 SG패밀리 팬미팅에서 홍진호가 후배들 대신 분위기를 띄우려고 춘 막춤이 MBC GAME 방송에 타며 알려졌다. 2007년 2월 드라마 〈판관 포청천〉 주제가를 입힌
+  '판관콩청천' 합성이 큰 화제를 모았다. 어설프고 웃긴 춤을 가리키거나 벌칙 댄스를 예고할 때 쓴다.
+meaning_en: Ex-pro gamer Hong Jin-ho's hilariously awkward freestyle dance from a 2004 fan meeting, turned into
+  a classic Korean meme via music-sync parodies like 'Judge Kongcheongcheon'.
+emotion:
+- 웃김
+- 민망함
+- 어설픔
+use_when:
+- 친구와 게임 내기에서 진 사람에게 벌칙 춤을 시킬 때
+- 회식이나 축제에서 어색하게 몸치 댄스를 춰야 할 때
+- 어떤 노래를 틀어도 박자가 묘하게 맞는 엉뚱한 영상을 만들 때
+- 지우고 싶은 옛날 흑역사 영상을 꺼내 웃을 때
+use_when_en:
+- When making the loser of a gaming bet do a penalty dance
+- When having to do an awkward dance at a party or festival
+- When syncing a goofy clip to totally unrelated background music
+- When laughing over an embarrassing old throwback video
+avoid:
+- 춤이나 외모를 악의적으로 조롱하는 콘텐츠
+- 방송 원본이나 배경 음악을 허락 없이 상업 홍보에 쓰는 일
+avoid_en:
+- Mean-spirited mockery of someone's dancing or appearance
+- Using the broadcast footage or background songs in commercial ads without permission
+swap:
+  keep:
+  - 어색하면서도 열정적인 막춤 동작
+  - 엉뚱한 배경음악과의 박자 싱크
+  change:
+  - 입히는 배경 음악이나 벌칙 상황
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 원본 소리 대신 웅장하거나 엉뚱한 배경음악을 얹으면 합성 밈 특유의 재미가 훨씬 살아난다.
+  example:
+    situation: 친구가 '내가 지면 콩댄스 춘다'고 선언한 뒤 바로 졌을 때
+    text: 약속대로 콩댄스 시간입니다
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2007-02
+risk:
+  level: high
+  note: 옛 방송 화면과 삽입된 노래 모두 저작권이 따로 있어서 상업용 사용은 피해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 홍진호
+  works:
+  - 스타크래프트
+  situations:
+  - 막춤
+  - 벌칙
+  - 흑역사
+  - 합성
+  see:
+  - 무대
+  - 막춤
+  - 관객
+  - 남자
+  topic:
+  - 게임
+  - 춤
+  - 스포츠
+  - 인터넷 문화
+  from:
+  - 투나SG 팬미팅
+  - MBC GAME
+  find:
+  - 프로게이머 팬미팅 막춤
+  - 포청천 음악 합성 춤
+  - 홍진호 흑역사 댄스
+  - 노래 다 맞는 이상한 춤

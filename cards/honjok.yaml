@@ -1,0 +1,111 @@
+id: honjok
+name:
+  ko: 혼족
+  en: Honjok (people who enjoy being alone)
+aliases:
+- 나홀로족
+- 혼밥
+- 혼술
+- 혼영
+kind: line
+origin:
+  region: kr
+  source: 혼자 활동하는 사람을 이르는 줄임말
+  year: null
+  who: null
+  line: 혼밥·혼술·혼영
+  look: 자막 한 줄. 혼자 밥·영화·여행하는 장면 위 "혼족".
+  verified: web
+  src: https://namu.wiki/w/%ED%98%BC%EC%A1%B1
+  src2: https://slangdunk.com/ko/w/ko/%ED%98%BC%EC%A1%B1
+fetch:
+  query:
+  - 혼족 뜻
+  - 혼밥 혼술 혼영
+  urls: []
+  local: null
+meaning: 혼자 밥 먹고 여가·쇼핑·여행을 즐기는 사람이나 성향
+explain: '''혼자''와 ''족''을 합친 말로, 혼자 밥 먹고 영화 보고 여행하며 즐기는 사람이나 그런 성향. 혼밥·혼술·혼영 같은 말과 함께 쓴다.'
+meaning_en: People who enjoy eating, hobbies, shopping and travel alone ('honja' = alone + 'jok' = tribe).
+emotion:
+- 편안함
+- 자유
+- 여유
+use_when:
+- 혼자 학식·카페·영화 장면
+- 1인 가구 브이로그
+- 교환 학기 혼자 여행
+use_when_en:
+- Eating, café or movies alone
+- Single-household vlogs
+- Traveling solo during exchange semester
+avoid:
+- 혼자 있는 사람을 외롭다고 단정
+avoid_en:
+- Assuming that people who are alone must be lonely
+swap:
+  keep:
+  - '"혼족" 줄임말'
+  - 혼밥·혼술 같은 짝꿍말
+  change:
+  - 혼자 하는 활동
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: null
+  example:
+    situation: 혼자 먹는 학식 한 판
+    text: 혼밥 레벨 99
+    situation_en: A tray of cafeteria food eaten alone
+    text_en: Solo dining, level 99
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people: []
+  works: []
+  situations:
+  - 혼자
+  - 1인 가구
+  - 학식
+  - 여행
+  - 브이로그
+  see:
+  - 혼자 밥
+  topic:
+  - 친구
+  - 줄임말·신조어
+  - 음식
+  find:
+  - 혼자 밥 먹는 사람
+  - 혼자 노는 사람
+  - 나홀로 생활
+  - 혼자 영화
+  - 혼자 여행
+  - 1인 가구
+  - 혼밥 혼술 혼영
+variants:
+- text: 크리스마스이브엔 혼족
+  note: 디시 기타음식 갤 글 제목, 혼자 먹는 이브 저녁 사진(본문 '사실은 엄마랑 먹음')
+  src: https://gall.dcinside.com/board/view/?id=food&no=3701901
+  best: true
+  text_en: On Christmas Eve, I'm a 혼족 (solo person)
+  note_en: DC Inside food board title; solo dinner (actually with mom)
+- text: 현재 경동시장에서 혼족으로 낮술 하는 중 ㅇㅇ
+  note: 디시 중도보수 갤 글 제목, 혼자 시장 낮술 인증
+  src: https://gall.dcinside.com/mgallery/board/view/?id=centristconservatis&no=1784832
+  text_en: Day-drinking alone as a 혼족 (solo-life person) at Gyeongdong Market right now
+  note_en: DC gallery title; proof of solo market day-drinking

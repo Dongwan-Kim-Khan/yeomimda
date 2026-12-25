@@ -1,0 +1,118 @@
+id: freaked-out-bob
+name:
+  ko: FREAKED OUT Bob
+  en: null
+aliases:
+- Bob Girl
+- Get that bob
+- 단발 밈
+- FREAKED OUT 밈
+kind: scene
+origin:
+  region: global
+  source: Fat Papi·prodshushy 'FREAKED OUT' 일부가 'get that bob'으로 들려 단발머리 밈으로 번짐
+  note: 머리 모양 말고도 메뉴 이름이나 가게 상품 이름을 넣어 따라 한다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/128
+fetch:
+  query:
+  - FREAKED OUT Bob
+  urls:
+  - url: https://www.youtube.com/watch?v=Q6978DnF8C4
+    start: '0:33.5'
+    end: '0:37.0'
+    note: Fat Papi(공식) — Fat Papi·prodshushy 'FREAKED OUT' 공식 MV(2026-07-09, 2분51초).
+  local: null
+meaning: 어떤 이유를 대든 답이 똑같이 'bob'인 무표정 개그
+explain: 노래 'FREAKED OUT'(Fat Papi, prodshushy)의 한 대목이 'get that bob'으로 들린 데서 왔다. 머리를 단발로 잘라야 하는 까닭을 번호까지 매겨 늘어놓는데
+  칸마다 답은 전부 bob이다. 따질 것 없이 하나만 밀어붙이고 싶을 때 쓴다.
+meaning_en: Deadpan comedy listing reasons to get a bob haircut where every answer is just 'bob'.
+emotion:
+- 무표정
+- 반복
+use_when:
+- 단발로 자를지 고민하는 친구를 무작정 부추길 때
+- 점심 뭐 먹을지 물을 때마다 돈가스라고 답할 때
+- 최애를 좋아하는 이유가 전부 얼굴일 때
+- 우리 가게 대표 메뉴 하나만 줄기차게 권할 때
+use_when_en:
+- When you push a friend who is unsure about getting a bob
+- When every lunch question gets the answer pork cutlet
+- When every reason you love your bias is their face
+- When you keep recommending the one signature dish
+avoid:
+- 진지한 설명 영상에 쓰기
+- '''bob'' 반복이 아닌 답을 섞기'
+- 원곡 〈FREAKED OUT〉의 저작권을 확인하지 않고 공모전·광고에 쓰기
+avoid_en:
+- Using it in serious explainer videos
+- Mixing in answers other than the repeated 'bob'
+- Contest entries or ads without checking the song's (FREAKED OUT) copyright
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: '''이걸 해야 하는 이유 4가지'' 제목 뒤에 번호를 박마다 하나씩 띄우고 답은 모두 같은 낱말로 채운 뒤 춤으로 끝낸다.'
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-7
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Fat Papi
+  - prodshushy
+  works:
+  - FREAKED OUT
+  situations:
+  - 반복 개그
+  - 단발머리
+  - 미용실
+  - 무표정
+  - 추천 목록
+  - 제품 홍보
+  - 허무
+  see:
+  - 여자
+  - 단발머리
+  - 무표정
+  topic:
+  - 패션·외모
+  - 코미디
+  - 영어권 밈
+  - 노래
+  find:
+  - 단발머리 해야 하는 이유
+  - 전부 똑같은 대답
+  - 무표정 코미디
+  - 밥 하고 외침
+  - 머리 자르고 싶음
+  - 반복 대답 개그
+  - 단발 권유 영상
+  - 여자 단발 변신
+variants:
+- text: 'Reasons to get a bob:'
+  note: 유튜브 쇼츠 제목, 이 소리에 맞춰 이유를 나열하는 형식
+  src: https://www.youtube.com/shorts/u5Y4jLjiO6Q
+  best: true
+  note_en: 'YouTube Shorts title: listing reasons to this sound'
+- text: 'Have I given enough reasons yet? #bob #freakedout #bobgirl'
+  note: 유튜브 쇼츠 제목, 단발 이유를 전부 'bob'으로 대는 영상
+  src: https://www.youtube.com/shorts/zrC1UTHefko
+  note_en: 'YouTube Shorts title: every bob-cut reason is ''bob'''

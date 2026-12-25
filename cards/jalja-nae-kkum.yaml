@@ -1,0 +1,109 @@
+id: jalja-nae-kkum
+name:
+  ko: 잘자~ 내 꿈 꿔~
+  en: Goodnight, Dream of Me (016 Ad)
+aliases:
+- 내 꿈 꿔
+- 016 잘자 내 꿈 꿔
+- 이정현 내 꿈 꿔
+kind: scene
+origin:
+  region: kr
+  source: KTF n016 TV 광고
+  year: 1999
+  who: 이정현, 조성모
+  line: 잘자~ 내 꿈 꿔~
+  look: 밤거리에서 빨간 코트와 흰 모자를 쓴 이정현이 전화로 미소 지으며 손 흔드는 장면
+  verified: checked
+  src: https://origin-news.appstory.co.kr/plan8477
+  src2: https://www.khan.co.kr/article/200012251708421
+fetch:
+  query:
+  - 잘자 내 꿈 꿔
+  - 016 이정현 조성모 광고
+  - n016 잘자 내 꿈 꿔
+  urls:
+  - url: https://www.youtube.com/watch?v=58-BhAKjTZM
+    start: '0:10.1'
+    end: '0:14.3'
+    note: 1999년 016 프리텔 광고에서 이정현이 조성모에게 '잘자 내 꿈꿔'라고 말하는 장면
+  local: null
+meaning: 1999년 광고에서 유행한 애교 섞인 밤 인사 멘트
+explain: 1999년 KTF n016 TV 광고에서 이정현이 조성모에게 전화로 건넨 '나야, 잘 자. 내 꿈 꿔'에서 나왔다. 광고에 나온 반짝이 곰돌이 인형까지 함께 화제가 됐다. 지금 들으면
+  오글거려서 다정하게 또는 장난스럽게 밤 인사를 할 때 쓴다.
+meaning_en: A famously cute goodnight line whispered by Lee Jung-hyun to Jo Sung-mo in a 1999 Korean mobile carrier
+  commercial, now used affectionately or with playful nostalgia.
+emotion:
+- 애교
+- 설렘
+- 추억
+use_when:
+- 연인이나 친한 친구에게 장난스럽게 오글거리는 밤 인사를 할 때
+- 세기말·1990년대 후반 감성 브이로그를 마무리할 때
+- 하루 일과나 방송을 닫는 클로징 멘트로 웃음을 주고 싶을 때
+- 과거 광고 유행어 패러디 콘텐츠를 만들 때
+use_when_en:
+- When teasing a partner or close friend with a cheesy goodnight line
+- When closing out a late-90s retro-themed vlog
+- When wrapping up a stream or daily video with a playful sign-off
+- When parodying classic Korean commercial catchphrases
+avoid:
+- 격식을 차려야 하는 직장 상사·거래처 인사
+- 상업 광고나 영상에 옛 광고 영상을 허락 없이 그대로 쓰는 경우
+avoid_en:
+- Formal messages to bosses or business clients
+- Reusing the original TV commercial footage in ads without permission
+swap:
+  keep:
+  - 늘어뜨려 말하는 애교 톤
+  - 가볍게 손을 흔드는 마무리 동작
+  change:
+  - '''내 꿈'' 자리에 넣을 농담 대상'
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 영상 클로징에 부드럽게 페이드 인하고, 물결표 자막으로 오글거리는 분위기를 살린다.
+  example:
+    situation: 친구들과 밤샘 게임 방을 닫으며 단체방에 인사할 때
+    text: 잘자~ 내 꿈 꿔~
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 옛날 TV 광고 영상과 음성이지만 저작권은 광고주와 제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이정현
+  - 조성모
+  works:
+  - KTF n016 TV 광고
+  situations:
+  - 밤 인사
+  - 연애
+  - 클로징
+  - 추억
+  see:
+  - 빨간 코트
+  - 흰 모자
+  - 휴대전화
+  topic:
+  - 광고
+  - 말투·대사
+  from:
+  - KTF n016
+  find:
+  - 1999년 휴대폰 광고 밤 인사
+  - 곰돌이 인형 유행시킨 광고
+  - 조성모 이정현 CF 멘트
+  - 016 애교 멘트

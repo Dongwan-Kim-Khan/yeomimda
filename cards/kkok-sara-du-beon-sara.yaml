@@ -1,0 +1,123 @@
+id: kkok-sara-du-beon-sara
+name:
+  ko: 꼭 사라 두 번 사라
+  en: Definitely buy it, buy it twice
+aliases:
+- 꼭 해라 두 번 해라
+- 꼭 사라 두 권 사라
+- 두 번 사라
+kind: line
+origin:
+  region: kr
+  source: 게임 만화 모음집 〈아수라장〉·디시인사이드
+  year: 2002
+  who: 정태룡(작가·게임 제작자)
+  line: 꼭 사라 두 번 사라
+  look: 텍스트·댓글·후기 문구로 쓰이는 반어적 추천 표현
+  verified: web
+  src: https://namu.wiki/w/%EA%BC%AD%20%ED%95%B4%EB%9D%BC%20%EB%91%90%20%EB%B2%88%20%ED%95%B4%EB%9D%BC
+  src2: https://www.chosun.com/site/data/html_dir/2011/12/28/2011122801452.html
+fetch:
+  query:
+  - 꼭 사라 두 번 사라
+  - 꼭 해라 두 번 해라
+  urls: []
+  local: null
+meaning: 진짜 강추하거나 반대로 나만 당하기 억울할 때 권하는 말
+explain: 정태룡이 게임 잡지와 단행본 〈아수라장〉에서 쓰던 '꼭 사라, 두 권 사라'가 디시인사이드에서 '꼭 사라 두 번 사라', '꼭 해라 두 번 해라'로 퍼졌다. 원래는 강한 추천이지만, 지금은
+  별로였던 걸 남에게도 떠미는 비꼬는 말로도 자주 쓰인다. 만족하거나 반대로 낚시하듯 추천할 때 쓴다.
+meaning_en: An emphatic online recommendation originally meaning 'buy two copies,' now often used sarcastically
+  to drag others into the same bad experience.
+emotion:
+- 반어
+- 장난
+- 추천
+- 물귀신
+use_when:
+- 진짜 잘 산 자취 필수템을 친구에게 영업할 때
+- 지독하게 어려웠던 교양 강의를 후배에게 추천하며 놀릴 때
+- 야근이 몰리는 팀에 새 인원을 데려오고 싶을 때
+- 맛없는 식당에 다녀온 뒤 친구에게도 가 보라고 장난칠 때
+- 가성비 좋은 할인 행사를 단톡방에 공유할 때
+use_when_en:
+- Strongly recommending a genuinely great dorm essential to a friend
+- Teasing a junior by recommending a brutally hard elective course
+- Joking about bringing someone else into your overloaded team
+- Playfully telling a friend to try a terrible restaurant you suffered through
+- Sharing a great discount deal in a group chat
+avoid:
+- 실제로 큰 피해를 주는 사기·위험 상품 추천
+- 진지한 소비 피해 후기에 장난스럽게 달기
+avoid_en:
+- Recommending scams or genuinely harmful products
+- Posting it jokingly on serious consumer damage reviews
+swap:
+  keep:
+  - 꼭 ○○라, 두 번 ○○라 리듬
+  change:
+  - 사라 자리에 해라·가라·들어라 같은 동사
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 후기·리뷰 화면 위에 큰 자막으로 1~2초 띄운다. 반어 뜻일 땐 무표정이나 쓴웃음을 붙인다.
+  example:
+    situation: 과제만 매주 3개씩 내주는 교양 강의를 후배에게 소개할 때
+    text: 이 강의 꼭 들어라 두 번 들어라
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2011
+risk:
+  level: low
+  note: 일상적인 말투로 굳은 인터넷 문구라 부담 없이 쓸 수 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 정태룡
+  works:
+  - 아수라장
+  situations:
+  - 추천
+  - 리뷰
+  - 장난
+  - 반어
+  - 물귀신
+  see:
+  - 자막
+  - 댓글
+  topic:
+  - 말투·대사
+  - 게임
+  from:
+  - 디시인사이드
+  - 아수라장
+  find:
+  - 두 번 해라 밈
+  - 나만 당할 수 없다 추천
+  - 물귀신 추천 문구
+  - 정태룡 유행어
+  - 후기 반어법 추천
+variants:
+- text: 군대 가라 두 번 가라
+  note: 커뮤니티에서 두 번 하기 싫은 일을 비꼬아 쓴 말
+  src: https://namu.wiki/w/%EA%BC%AD%20%ED%95%B4%EB%9D%BC%20%EB%91%90%20%EB%B2%88%20%ED%95%B4%EB%9D%BC
+  text_en: Go to the military, go twice
+  note_en: A sarcastic online twist wishing someone to repeat something miserable
+- text: 수능 잘 쳐라 두 번 쳐라
+  note: 커뮤니티에서 재수를 빗대어 장난치는 말
+  src: https://namu.wiki/w/%EA%BC%AD%20%ED%95%B4%EB%9D%BC%20%EB%91%90%20%EB%B2%88%20%ED%95%B4%EB%9D%BC
+  text_en: Ace the CSAT, take it twice
+  note_en: Used playfully online to tease someone about retaking the college entrance exam
+- text: 파라 하세요. 두 번 하세요.
+  note: 게임 〈오버워치〉 영웅 파라의 패러디 대사
+  src: https://namu.wiki/w/%EA%BC%AD%20%ED%95%B4%EB%9D%BC%20%EB%91%90%20%EB%B2%88%20%ED%95%B4%EB%9D%BC
+  text_en: Play Pharah. Play her twice.
+  note_en: A parody voice line of the hero Pharah in Overwatch

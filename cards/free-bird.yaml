@@ -1,0 +1,123 @@
+id: free-bird
+name:
+  ko: Free Bird 기타 솔로
+  en: Free Bird guitar solo
+aliases:
+- Free Bird
+- 프리버드
+- 프리 버드 솔로
+- Play Free Bird
+kind: sound
+origin:
+  region: global
+  source: Lynyrd Skynyrd — Free Bird
+  year: 1973
+  who: Lynyrd Skynyrd
+  line: null
+  look: 격렬한 싸움이나 압도적인 게임 장면 위로 빠른 기타 솔로가 터지는 영상
+  verified: checked
+  src: https://namu.wiki/w/Free%20Bird
+  src2: https://knowyourmeme.com/memes/free-bird-song
+fetch:
+  query:
+  - Free Bird solo meme
+  - 프리버드 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=0LwcvjNJTuM
+    start: '4:55.0'
+    end: '5:03.0'
+    note: 기타 솔로가 시작되는 부분
+  local: null
+meaning: 신들린 활약 장면에 까는 폭주 기타 솔로
+explain: 레너드 스키너드가 1973년에 낸 곡 Free Bird의 후반부 기타 솔로를 싸움·게임의 압도적인 장면에 까는 밈이다. 영화 〈킹스맨〉의 교회 싸움 장면에도 쓰였다. 누군가 폭주하듯 몰아칠
+  때 쓴다.
+meaning_en: The blazing guitar solo from Lynyrd Skynyrd's Free Bird, laid over fights and dominant game plays.
+emotion:
+- 폭주
+- 흥분
+- 압도
+use_when:
+- 게임에서 혼자 다 쓸어 담는 장면에
+- 설거지가 산더미인데 갑자기 불붙어 해치울 때
+- 마감 직전에 타자가 미친 듯이 빨라질 때
+- 볼링장에서 연속 스트라이크를 칠 때
+- 노래방에서 누가 마이크를 놓지 않고 폭주할 때
+use_when_en:
+- On a clip of one player wiping everyone out
+- When you suddenly blitz a mountain of dishes
+- When your typing goes wild right before a deadline
+- When you hit strike after strike
+- When someone hogs the karaoke mic and goes off
+avoid:
+- 총기 난사나 실제 폭력 영상
+- 광고나 공모전에 원곡을 그대로 깔기
+avoid_en:
+- Real shootings or violence
+- Using the original recording in ads or contests
+swap:
+  keep:
+  - 솔로가 터지는 타이밍
+  change:
+  - 몰아치는 장면
+edit:
+  layout: audio_only
+  sec: 8.0
+  audio: original
+  note: 5~8초. 속도가 붙는 순간부터 솔로를 깐다.
+  example:
+    situation: 알바 마감 청소를 신들린 속도로 끝낼 때
+    text: (Free Bird 솔로 시작)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 음원 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Lynyrd Skynyrd
+  works:
+  - '킹스맨: 시크릿 에이전트'
+  situations:
+  - 활약
+  - 폭주
+  - 싸움
+  - 집중
+  see:
+  - 기타
+  - 싸움 장면
+  - 게임 화면
+  topic:
+  - 노래
+  - 영어권 밈
+  - 게임
+  - 영화
+  - 인터넷 문화
+  from:
+  - 음악
+  find:
+  - 싸움 장면에 깔리는 기타 솔로
+  - 킹스맨 교회 노래
+  - 압살할 때 나오는 노래
+  - free bird 뜻
+  - 프리버드 솔로 밈
+variants:
+- text: Sorry Officer, the speed limit does not apply when I'm listening to Free Bird
+  note: 과속 농담
+  src: https://knowyourmeme.com/memes/free-bird-song
+  text_en: Sorry Officer, the speed limit does not apply when I'm listening to Free Bird
+  note_en: Speeding joke
+- text: Play Free Bird!
+  note: 공연에서 장난으로 외치는 요청
+  src: https://faroutmagazine.co.uk/what-is-the-lore-behind-the-free-bird-call/
+  text_en: Play Free Bird!
+  note_en: A joke request shouted at concerts

@@ -1,0 +1,110 @@
+id: eheii-jojyeonne
+name:
+  ko: 에헤이, 조졌네 이거
+  en: Ehey, this is screwed (Soonja Mother)
+aliases:
+- 순자엄마 조졌네
+- 조졌네 이거
+kind: scene
+origin:
+  region: kr
+  source: 유튜브 〈순자엄마〉 '먹방) 저 닭새끼가 또우네' 영상
+  year: 2019
+  who: 순자엄마
+  line: 에헤이, 조졌네 이거
+  look: 시골 마당 솥에서 삶은 닭을 꺼내다 떨어뜨리고 웃는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%88%9C%EC%9E%90%EC%97%84%EB%A7%88
+  src2: https://www.newsis.com/view/NISX20230310_0002222172
+fetch:
+  query:
+  - 순자엄마 에헤이 조졌네 이거
+  - 저 닭새끼가 또우네
+  urls:
+  - url: https://www.youtube.com/watch?v=rgDH_x3F-kE
+    start: '1:16.0'
+    end: '1:20.3'
+    note: 솥에서 꺼낸 백숙을 떨어뜨리고 '에헤이, 조졌네 이거'라고 말하는 장면
+  local: null
+meaning: 공들인 일을 어이없이 망쳤을 때 내뱉는 허탈한 탄식
+explain: 유튜버 〈순자엄마〉의 영상 '먹방) 저 닭새끼가 또우네'에서 나온 말이다. 우는 닭 때문에 촬영이 계속 끊기자 그 닭을 잡아 백숙으로 끓였는데, 솥에서 꺼내다 바닥에 떨어뜨리고는 웃으며
+  '에헤이, 조졌네 이거'라고 했다. 공들인 일이 한순간에 망가져 헛웃음이 날 때 쓴다.
+meaning_en: A resigned, darkly funny sigh from YouTuber Soonja Mother after accidentally dropping a whole boiled
+  chicken on the ground, used when effort suddenly falls apart.
+emotion:
+- 허탈
+- 망함
+- 웃김
+- 해탈
+use_when:
+- 밤새 끓인 찌개 냄비를 들고 가다 부엌 바닥에 쏟았을 때
+- 저장 버튼 누르기 직전에 과제 프로그램이 강제로 꺼졌을 때
+- 중요한 게임 결승전에서 버튼 하나 잘못 눌러 바로 졌을 때
+- 완벽하게 포장한 케이크 상자를 친구 집 앞에서 놓쳤을 때
+use_when_en:
+- When you spill a pot of stew you simmered all night onto the kitchen floor
+- When your software crashes right before you hit save on an assignment
+- When you misclick one button in a crucial game match and instantly lose
+- When you drop a carefully boxed cake right outside your friend's door
+avoid:
+- 실제 사고나 큰 인명 피해가 난 뉴스 영상
+- 공모전이나 상업 광고에 유튜브 원본 영상 그대로 쓰기
+avoid_en:
+- News clips of real accidents or serious casualties
+- Using the original YouTube clip as-is in contests or commercial ads
+swap:
+  keep:
+  - '''에헤이, 조졌네 이거'' 특유의 구수하고 허탈한 억양'
+  change:
+  - 직전에 망친 상황 장면
+edit:
+  layout: hero
+  sec: 4.5
+  audio: original
+  note: 약 3.8초, 원래 소리 그대로. 직전 실수 컷을 보여 준 뒤 떨어지는 순간부터 바로 붙인다.
+  example:
+    situation: 완성한 레고 세트를 옮기다 바닥에 산산조각 냈을 때
+    text: 에헤이, 조졌네 이거
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2023-02
+risk:
+  level: mid
+  note: 유튜브 원본 영상에는 저작권이 있어요. 문구와 말투에는 비속어 느낌이 살짝 남아 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 순자엄마
+  works:
+  - 먹방) 저 닭새끼가 또우네
+  situations:
+  - 실수
+  - 물거품
+  - 떨어뜨림
+  - 망함
+  - 해탈
+  see:
+  - 가마솥
+  - 백숙
+  - 시골 마당
+  - 웃음 자막
+  topic:
+  - 유튜버·스트리머
+  - 말투·대사
+  from:
+  - 순자엄마
+  find:
+  - 닭 백숙 떨어뜨리는 할머니
+  - 시골 할머니 조졌네
+  - 순자엄마 가마솥 짤
+  - 완성 직전에 망했을 때 클립
+  - 구수한 사투리 망했다 짤

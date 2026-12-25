@@ -1,0 +1,117 @@
+id: jinhaeng-sikyeo
+name:
+  ko: 진행시켜
+  en: Proceed. (Lee Kyung-young meme)
+aliases:
+- 이경영 진행시켜
+- 재밌네 진행시켜
+- 어게인 마이 라이프 진행시켜
+- 진행시켜 이경영 밈
+kind: scene
+origin:
+  region: kr
+  source: 어게인 마이 라이프 (SBS 드라마) 14회
+  year: 2022
+  who: 조태섭(이경영 분)
+  line: 진행시켜.
+  look: 서재 같은 방에서 안경을 쓴 흰머리 남자가 아랫사람에게 낮은 목소리로 지시하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B2%BD%EC%98%81(1960)
+  src2: https://sports.khan.co.kr/article/202206231712003
+fetch:
+  query:
+  - 이경영 진행시켜
+  - 어게인 마이 라이프 진행시켜
+  urls:
+  - url: https://www.youtube.com/watch?v=wTlPvmi13u0
+    start: '19:00.9'
+    end: '19:02.8'
+    note: SBS Catch — 조태섭이 준비를 확인한 뒤 '진행시켜'라고 말하는 장면
+  local: null
+meaning: 높은 사람이 일을 그대로 밀어붙이라는 말
+explain: 배우 이경영이 높은 자리에서 일을 밀어붙이는 역을 자주 맡아 생긴 밈. 2022년 SBS 〈어게인 마이 라이프〉 14회에서 조태섭이 실제로 이 말을 했고, 작가는 일부러 넣은 대사라고
+  밝혔다. 누군가 일을 일사천리로 밀어붙일 때 쓴다.
+meaning_en: A boss figure's order to push the plan forward, made famous by actor Lee Kyung-young's many authority
+  roles.
+emotion:
+- 지시
+- 권위
+- 웃김
+use_when:
+- 조장이 발표 순서를 정해 놓고 '이대로 가자'고 할 때
+- 동아리 회장이 MT 장소를 혼자 결정하고 통보할 때
+- 과대표가 투표도 없이 학과 티셔츠 색을 정했을 때
+- 엄마가 이삿짐 센터 업체를 이미 정해 두고 연락만 하라고 할 때
+use_when_en:
+- When a team leader sets the presentation order and says 'let's go with this'
+- When a club president picks the retreat spot alone and just announces it
+- When a class rep chooses the department T-shirt color without a vote
+- When a parent has already chosen the moving company and just tells you to call
+avoid:
+- 실제 정치인·기업인의 비리 보도에 얹어 조롱하기
+- 일을 강요당한 사람의 진지한 사연
+- 광고·공모전에 드라마 장면 그대로 쓰기
+avoid_en:
+- Mocking real politicians or executives over scandal reports
+- Serious stories of someone being forced into work
+- Using the drama clip as-is in ads or contests
+swap:
+  keep:
+  - 낮고 무게 있는 짧은 한마디
+  change:
+  - 밀어붙이는 일
+edit:
+  layout: hero
+  sec: 2.0
+  audio: original
+  note: 1.5~2초, 원래 소리 그대로. 앞에 상대가 준비를 마쳤다고 말하는 컷을 붙이면 더 잘 읽힌다.
+  example:
+    situation: 조장이 발표 순서를 정해 놓고 의견도 안 물을 때
+    text: 진행시켜.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 이경영
+  works:
+  - 어게인 마이 라이프
+  situations:
+  - 지시
+  - 밀어붙임
+  - 결정
+  - 권위
+  see:
+  - 흰머리
+  - 안경
+  - 서재
+  - 카디건
+  - 중년 남자
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 어게인 마이 라이프
+  find:
+  - 흰머리 안경 남자 지시하는 장면
+  - 이경영 짤
+  - 높은 사람이 일 시키는 밈
+  - 진행시켜 이경영
+  - 재밌네 진행시켜
+variants:
+- text: 재밌네, 진행시켜!
+  note: 이경영 밈에 '재밌네'를 붙인 꼴. 게임 광고에서 이경영이 직접 이 말을 하기도 했다
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B2%BD%EC%98%81(1960)
+  text_en: Interesting, proceed!
+  note_en: Adds 'interesting' to the meme; Lee Kyung-young said it himself in a mobile game ad.

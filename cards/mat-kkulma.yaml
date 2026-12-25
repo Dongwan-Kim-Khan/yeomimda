@@ -1,0 +1,117 @@
+id: mat-kkulma
+name:
+  ko: 맛꿀마
+  en: Mat-kkulma (Fake Dialect for Delicious)
+aliases:
+- 쌉꿀마
+kind: line
+origin:
+  region: kr
+  source: 유튜브 〈피식대학〉 메이드 인 경상도
+  year: null
+  who: 이용주
+  line: 맛꿀마
+  look: (대사·유행어 위주, 영상 장면 고정 없음)
+  verified: web
+  src: https://www.careet.net/1281
+  src2: https://www.ad.co.kr/journal/column/show.do?ukey=571324
+fetch:
+  query:
+  - 맛꿀마 피식대학
+  - 피식대학 경상도 호소인 포항
+  urls: []
+  local: null
+meaning: 가짜 경상도 사투리에서 나온 '맛있다' 감탄사
+explain: 유튜브 〈피식대학〉의 〈메이드 인 경상도〉에서 개그맨 이용주가 실제로는 없는 가짜 경상도 사투리처럼 만든 말이다. '맛있다'를 찰지게 부르는 말로 퍼졌으며 음식뿐 아니라 멋지거나 마음에
+  드는 대상을 칭찬할 때 쓴다.
+meaning_en: A made-up dialect-sounding slang word meaning 'delicious,' coined on the YouTube show Psick Univ's Made
+  in Gyeongsangdo and also used to praise anything impressive.
+emotion:
+- 감탄
+- 유쾌
+- 장난
+use_when:
+- 자취방에서 대충 끓인 야식 라면이 예상 외로 끝내줄 때
+- 친구와 간 맛집에서 첫 입을 먹자마자 리액션할 때
+- 학식 신메뉴가 평소보다 훨씬 괜찮게 나왔을 때
+- 좋아하는 가수의 무대나 코디 조합이 찰떡일 때
+use_when_en:
+- When a thrown-together late-night ramen turns out surprisingly great
+- When reacting to the first bite at a new restaurant with friends
+- When a new campus cafeteria menu actually hits the spot
+- When your favorite singer's stage or outfit combo looks amazing
+avoid:
+- 실제 경상도 사투리로 잘못 소개하는 교육·정보 콘텐츠
+- 진지한 음식 비평이나 공식 식당 안내문
+avoid_en:
+- Educational content presenting it as an authentic Gyeongsang dialect word
+- Formal restaurant descriptions or serious food criticism
+swap:
+  keep:
+  - 맛꿀마 어감
+  - 과장된 칭찬 톤
+  change:
+  - 칭찬하는 음식이나 조합
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 첫 입 먹는 순간 1초 자막으로 띄우면 리듬이 산다.
+  example:
+    situation: 고구마에 김치 올려 먹어 보고 반했을 때
+    text: 이 조합 완전 맛꿀마네
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2024-01
+risk:
+  level: low
+  note: 말투만 빌려 쓰는 신조어라 부담은 적지만 방송 화면을 잘라 쓰면 채널 저작권이 걸려 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이용주
+  works:
+  - 피식대학
+  - 메이드 인 경상도
+  situations:
+  - 먹방
+  - 감탄
+  - 칭찬
+  - 주접
+  - 리액션
+  see:
+  - 자막
+  - 음식
+  - 리액션
+  topic:
+  - 유튜버·스트리머
+  - 예능
+  - 말투·대사
+  - 음식
+  from:
+  - 피식대학
+  - 메이드 인 경상도
+  find:
+  - 맛있다 신조어
+  - 피식대학 가짜 사투리
+  - 경상도 호소인 유행어
+  - JMT 대체 말
+  - 이용주 맛있다 밈
+variants:
+- text: 여기 파스타 맛꿀마
+  note: 캐릿 기사에서 든 맛집 감탄 예문
+  src: https://www.careet.net/1281
+  text_en: The pasta here is mat-kkulma
+  note_en: Example food compliment from the Careet article
+- text: 고구마+김치 조합 맛꿀마!
+  note: 캐릿 기사에서 든 음식 조합 칭찬 예문
+  src: https://www.careet.net/1281
+  text_en: Sweet potato + kimchi combo is mat-kkulma!
+  note_en: Example pairing compliment from the Careet article

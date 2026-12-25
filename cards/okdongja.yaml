@@ -1,0 +1,133 @@
+id: okdongja
+name:
+  ko: 야라뇨? 제 이름은 옥동자예요~!
+  en: Don't call me 'ya', my name is Okdongja
+aliases:
+- 옥동자
+- 정종철 옥동자
+- 옥장군
+- 패션옥
+- 옥개소문
+kind: line
+origin:
+  region: kr
+  source: 개그콘서트 봉숭아 학당 (KBS)
+  year: 2003
+  who: 정종철
+  line: 야라뇨? 제 이름은 옥동자예요~! / 헤헤헤헤헤헤~ 얼굴도 못생긴 것들이 잘난 척 하기는
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EC%98%A5%EB%8F%99%EC%9E%90%28%EB%B4%89%EC%88%AD%EC%95%84%20%ED%95%99%EB%8B%B9%29
+  src2: null
+fetch:
+  query:
+  - 옥동자 정종철 야라뇨
+  urls: []
+  local: null
+meaning: 호칭을 지적하는 아이 캐릭터 유행어
+explain: 〈개그콘서트〉 '봉숭아 학당'에서 정종철이 연기한 옥동자의 대사로, '야'라고 부르지 말라며 호칭에 발끈하는 말. 이름이나 별명이 잘못 불려 따질 때 쓴다.
+meaning_en: '''Don''t call me "hey" — my name is Okdongja!'' — a catchphrase of a kid character correcting how he''s
+  addressed.'
+emotion:
+- 익살
+- 장난
+use_when:
+- 호칭에 발끈하는 장면
+- 친구가 별명 대신 이상한 호칭으로 불러 발끈할 때
+- 선배가 내 이름을 틀리게 부르자 정정할 때
+- 동생이 나를 놀리는 별명으로 불러서 따질 때
+use_when_en:
+- Getting worked up about what you're called
+- When a friend calls you by a weird nickname and you protest
+- When a senior gets your name wrong and you correct them
+- When your sibling uses a teasing nickname and you push back
+avoid:
+- 방송 원본을 그대로 길게 쓰기(저작권)
+- 호칭을 지적하는 장면 없이 문구만 쓰기
+- 아이 같은 말투를 바꿔 쓰기
+avoid_en:
+- Using a long original broadcast clip as is (copyright)
+- Using only the phrase with no scene of correcting how he's called
+- Changing the childlike way of speaking
+swap:
+  keep:
+  - 아이 같은 말투
+  change:
+  - 호칭
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 호칭에 발끈하는 컷에 문구만 아이 같은 말투로 얹는다. 무음.
+  example:
+    situation: 선배가 '야'라고 부를 때
+    text: 야라뇨? 제 이름은 김새내기예요~!
+    situation_en: When a senior calls me 'hey'
+    text_en: '''Hey''? My name is Kim Freshman~!'
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 방송사 영상과 자막에 저작권이 있어요. 원본 장면은 짧게만 인용하고, '옥동자'가 외모를 놀리는 말로도 쓰이니 외모 비하로 읽히지 않게 하세요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 정종철
+  - 김미화
+  - 박미선
+  - 노통장
+  - 이태식
+  - 심현섭
+  - 심맹구(캐릭터)
+  works:
+  - 개그콘서트 봉숭아 학당(2002-06-09 등장~2004-05-30 하차)
+  situations:
+  - 호칭 지적
+  - 잘난 척
+  - 못생김 자조
+  - 옥동자
+  - 반응 짤
+  - 얼굴 드립
+  see:
+  - 아기
+  - 남자
+  - 어린이
+  topic:
+  - 코미디
+  - 예능
+  - 말투·대사
+  from:
+  - 개그콘서트
+  - 봉숭아 학당
+  find:
+  - 아기 얼굴 아저씨
+  - 이름 지적하는 아이
+  - 호칭 정정
+  - 혀 짧은 아이 캐릭터
+  - 어른이 아이 연기
+  - 옛날 개그 캐릭터
+  - 헤헤헤 웃음
+  - 대머리 아기
+variants:
+- text: 댁이라뇨! 전 옥동자예요!
+  note: 루리웹 2003년 '당신들은 누구에여????' 글 댓글. 호칭만 바꿔 유행어로 대답
+  src: https://bbs.ruliweb.com/etcs/board/300160/read/758704
+  best: true
+  text_en: '''Don''t call me "you"!'' I''m 옥동자 (Okdongja)!'
+  note_en: Ruliweb 2003 comment; the catchphrase with the address changed
+- text: 너라뇨? 제 이름은 옥동자예요~!
+  note: 박미선이 '너'라고 부를 때 쓰던 틀
+  src: https://namu.wiki/w/%EC%98%A5%EB%8F%99%EC%9E%90%28%EB%B4%89%EC%88%AD%EC%95%84%20%ED%95%99%EB%8B%B9%29
+  use: false
+- text: 제가요 어제 앙드레 김 선생님/이덕화 아저씨를 만났는데요 아 그분이 글쎄?!
+  note: 성대모사 연기 뒤 이어지던 틀
+  src: https://namu.wiki/w/%EC%98%A5%EB%8F%99%EC%9E%90%28%EB%B4%89%EC%88%AD%EC%95%84%20%ED%95%99%EB%8B%B9%29
+  use: false

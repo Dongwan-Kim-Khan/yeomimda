@@ -1,0 +1,138 @@
+id: futurama-fry
+name:
+  ko: ~인지 아닌지 헷갈리는 프라이
+  en: Futurama Fry / Not Sure If
+aliases:
+- Not sure if
+- 눈 가늘게 뜬 프라이
+- 의심 프라이
+kind: image
+origin:
+  region: global
+  source: 애니메이션 퓨처라마 (Futurama) 시즌 2 'The Lesser of Two Evils' (2011 밈화)
+  year: 2011
+  who: Philip J. Fry
+  line: Not sure if X, or just Y.
+  look: 눈을 가늘게 뜨고 의심스럽게 옆을 쳐다보는 프라이 클로즈업, 위·아래 두 줄 자막.
+  verified: web
+  src: https://knowyourmeme.com/memes/futurama-fry-not-sure-if
+  src2: https://imgflip.com/meme/Futurama-Fry
+fetch:
+  query:
+  - Futurama Fry Not Sure If template
+  - 프라이 의심 짤
+  urls:
+  - url: https://imgflip.com/meme/Futurama-Fry
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/1bgw.jpg
+  page: https://imgflip.com/meme/Futurama-Fry
+  file: cache/_templates/futurama-fry.jpg
+  size:
+  - 552
+  - 414
+  blank: true
+  animated: false
+  boxes:
+  - name: ~인지
+    x: 0.04
+    y: 0.02
+    w: 0.92
+    h: 0.22
+    style: outline
+    align: center
+    valign: top
+  - name: 그냥 ~인지 모르겠음
+    x: 0.04
+    y: 0.74
+    w: 0.92
+    h: 0.24
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: imgflip 표준 빈 틀.
+meaning: X인지 Y인지 헷갈려 눈을 가늘게 뜨는 짤
+explain: 애니메이션 〈퓨처라마〉의 프라이가 눈을 가늘게 뜨고 노려보는 장면이다. 'Not sure if ~ or ~' 꼴로 위아래에 두 가지 해석을 적는다. 진심인지 놀리는 건지처럼 어느 쪽인지
+  판단이 안 설 때 쓴다.
+meaning_en: Fry from Futurama squinting, unsure whether it's one thing or another.
+emotion:
+- 의심
+- 혼란
+- 애매함
+- 웃김
+use_when:
+- 교수님이 '다들 잘 썼던데요' 하며 묘하게 웃을 때
+- 썸 타는 사람이 'ㅋㅋ' 두 개만 보내왔을 때
+- 팀장이 일찍 퇴근하라는데 진짜 가도 되는지 모를 때
+- 몸이 으슬으슬한 게 감기인지 그냥 출근하기 싫은 건지 모를 때
+use_when_en:
+- When the professor says 'you all did well' with an odd smile
+- When your crush replies with just a tiny 'lol'
+- When your boss says leave early and you're not sure they mean it
+- When you can't tell if it's a cold or you just hate work
+avoid: []
+swap:
+  keep:
+  - 눈 가늘게 뜬 표정과 'A인지 / 그냥 B인지' 양분 자막
+  change:
+  - 위 칸(가설 A)
+  - 아래 칸(가설 B)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 애매한 말을 들은 컷 뒤에 눈을 가늘게 뜬 얼굴을 천천히 당기고, 위아래에 '~인지' '~인지' 두 줄을 넣는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: TV 애니메이션 장면이라 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: Not sure if new episode, or just rerun of episode I watched drunk
+  note: Know Your Meme 예. 재방송인지 헷갈릴 때
+  src: https://knowyourmeme.com/memes/futurama-fry-not-sure-if
+  best: true
+  note_en: 'Know Your Meme example: unsure if it''s a rerun'
+- text: Not sure if trolling, or just stupid
+  note: Know Your Meme에 실린 가장 흔한 문구
+  src: https://knowyourmeme.com/memes/futurama-fry-not-sure-if
+  note_en: Most common caption listed on Know Your Meme
+- text: NOT SURE IF I SUCK AT MAKING MEMES OR IF Y'ALL SUCK AT USING THE UPVOTE BUTTON
+  note: imgflip 대표 짤
+  src: https://imgflip.com/i/2o2a8b
+  note_en: imgflip top meme
+labels:
+  see:
+  - 남자
+  - 눈
+  - 의심
+  topic:
+  - 표정 짤
+  - 애니·만화
+  - 영어권 밈
+  from:
+  - 퓨처라마
+  - Futurama
+  find:
+  - 눈 가늘게 뜬 남자
+  - 의심스러운 표정
+  - 헷갈리는 표정
+  - 두 가지 중 뭔지 모름
+  - 실눈 뜨고 쳐다봄
+  - 못 믿는 눈빛
+  - 애매한 상황
+  - 옆 보는 만화 캐릭터

@@ -1,0 +1,111 @@
+id: heugyeoksa
+name:
+  ko: 흑역사
+  en: Dark history (embarrassing past)
+aliases:
+- 黒歴史
+- embarrassing past
+kind: line
+origin:
+  region: kr
+  source: 일본 애니메이션 『∀ 건담』(1999)의 설정 용어
+  year: 1999
+  who: null
+  line: 흑역사
+  look: 자막 한 줄. 옛날 사진·영상·게시글이 튀어나오는 컷에 "흑역사 발견".
+  verified: web
+  src: https://namu.wiki/w/%ED%9D%91%EC%97%AD%EC%82%AC
+  src2: https://slangdunk.com/ko/w/ko/%ED%9D%91%EC%97%AD%EC%82%AC
+fetch:
+  query:
+  - 흑역사 뜻
+  - 흑역사 유래 턴에이 건담
+  urls: []
+  local: null
+meaning: 누가 꺼내면 이불을 차게 되는 지난날의 부끄러운 일
+explain: 일본 애니메이션 『∀ 건담』의 설정 용어 '흑역사'에서 온 말로, 떠올리면 부끄러워 감추고 싶은 과거의 실패나 실수. 옛 사진이나 SNS 글을 꺼낼 때 쓴다.
+meaning_en: '''Dark history'' — past failures or mistakes you''re embarrassed to remember.'
+emotion:
+- 민망
+- 웃김
+- 공감
+use_when:
+- 옛날 사진·싸이월드·SNS 글을 꺼낼 때
+- '"이건 내 흑역사" 소개 자막'
+- 합격·불합격 전 실패 회고
+use_when_en:
+- Digging up old photos or social media posts
+- '''This is my dark history'' caption'
+- Looking back on failures before results
+avoid:
+- 남의 실제 과거(사고·피해 사건)에 붙이기
+avoid_en:
+- Putting it on someone else's real past (accidents, harm)
+swap:
+  keep:
+  - '"흑역사"라는 낱말'
+  - 감추고 싶은 과거라는 뜻
+  change:
+  - 어떤 과거(사진·글·행동)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: null
+  example:
+    situation: 2019년 내 프로필 사진
+    text: 흑역사
+    situation_en: My 2019 profile photo
+    text_en: 흑역사 (embarrassing past)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - ∀ 건담
+  situations:
+  - 부끄러운 과거
+  - 옛날 사진
+  - 실수
+  - 민망
+  see:
+  - 옛날 사진
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  from:
+  - 건담
+  find:
+  - 부끄러운 과거
+  - 지우고 싶은 기억
+  - 옛날 사진 발견
+  - 오래된 게시글 튀어나옴
+  - 창피한 실수
+  - 숨기고 싶은 과거
+  - 이불킥 기억
+  - 어릴 때 흑역사
+variants:
+- text: 이불킥 부르는 흑역사
+  note: 세계일보 기사 제목 속 표현. 직장 내 흑역사 설문
+  src: https://www.segye.com/newsView/20170202000897
+  best: true
+  text_en: 흑역사 (embarrassing past) that makes you kick your blanket
+  note_en: Phrase in a Segye Ilbo headline; workplace survey
+- text: 지금 생각하면 흑역사
+  note: 슬랭덩크 설명에서 부끄러운 과거를 가리킬 때 쓰는 말로 정리
+  src: https://slangdunk.com/ko/w/ko/%ED%9D%91%EC%97%AD%EC%82%AC
+  use: false

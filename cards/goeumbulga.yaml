@@ -1,0 +1,109 @@
+id: goeumbulga
+name:
+  ko: 고음불가
+  en: Go-eum Bul-ga (Can't hit high notes)
+aliases:
+- 개콘 고음불가
+- 이수근 고음불가
+kind: scene
+origin:
+  region: kr
+  source: KBS 개그콘서트 〈고음불가〉
+  year: 2006
+  who: 이수근·류담·변기수
+  line: 천상의 하모니, 신이 버린 완벽한 목소리
+  look: 긴 가발을 쓴 이수근이 가운데 서서 멀쩡히 부르는 두 사람 사이에서 저음으로 노래를 망치는 무대 장면
+  verified: checked
+  src: https://namu.wiki/w/%EA%B3%A0%EC%9D%8C%EB%B6%88%EA%B0%80(%EA%B0%9C%EA%B7%B8%EC%BD%98%EC%84%9C%ED%8A%B8)
+  src2: https://www.youtube.com/watch?v=h9w8TWOJIC4
+fetch:
+  query:
+  - 개그콘서트 고음불가 이수근
+  - 고음불가 327회
+  urls:
+  - url: https://www.youtube.com/watch?v=h9w8TWOJIC4
+    start: '1:21.5'
+    end: '1:27.0'
+    note: 'KBS COMEDY: 크큭티비 — 긴 가발의 이수근이 고음 구간을 저음으로 흔들며 부르는 장면'
+  local: null
+meaning: 고음 부분을 일부러 낮고 어색한 저음으로 꺾어 웃기는 음악 개그
+explain: 2006년 1월부터 7월까지 방영한 KBS 〈개그콘서트〉 코너다. 류담·변기수가 반듯하게 노래하다 고음 대목에서 가운데 선 이수근이 긴 가발을 흔들며 낮은 음으로 받아쳐 큰 인기를 끌었다.
+  노래방이나 도전 장면에서 고음이 안 올라갈 때 쓴다.
+meaning_en: A 2006 Gag Concert music skit where Lee Soo-geun, wearing a long wig between two straight-faced singers,
+  ruins every high note with an off-key low register.
+emotion:
+- 반전
+- 허탈
+- 웃김
+use_when:
+- 노래방에서 후렴 고음만 나오면 목소리가 꺾이거나 낮아질 때
+- 실력자가 멋지게 시범을 보인 뒤 내 차례에서 망하는 컷
+- 기대한 클라이맥스가 힘없이 주저앉는 편집 포인트를 줄 때
+- 2000년대 개그콘서트 음악 개그를 떠올리며 농담할 때
+use_when_en:
+- When your voice drops or cracks every time the karaoke chorus hits a high note
+- Cutting from a polished demo straight to your botched attempt
+- Highlighting a climax that deflates into a flat anticlimax
+- Making a callback joke to 2000s Gag Concert music comedy
+avoid:
+- 노래 실력이 약한 사람의 무대를 악의적으로 놀리는 편집
+- 방송 음원·장면을 상업 영상에 허락 없이 쓰기
+avoid_en:
+- Cruelly mocking someone who genuinely struggles to sing
+- Using the broadcast clip or audio in commercial videos without permission
+swap:
+  keep:
+  - 진지한 두 사람 대비
+  - 고음 대목의 저음 반전
+  change:
+  - 도전하다 실패하는 노래나 상황
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 후렴 직전까지 멀쩡하게 가다가 고음 꺾이는 5초 구간을 겹쳐 자막으로 '고음불가'를 띄운다.
+  example:
+    situation: 코인노래방에서 원키로 부르려다 후렴에서 두 옥타브 내릴 때
+    text: 신이 버린 완벽한 목소리, 고음불가
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 방송 장면과 가요 반주가 함께 들어가 저작권은 KBS와 음원사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이수근
+  - 류담
+  - 변기수
+  works:
+  - 개그콘서트
+  situations:
+  - 노래방
+  - 실패
+  - 반전
+  - 도전
+  see:
+  - 긴 가발
+  - 마이크
+  - 남자 셋
+  topic:
+  - 코미디
+  - 노래
+  from:
+  - 개그콘서트
+  - 고음불가
+  find:
+  - 긴 가발 쓰고 저음으로 부르는 개그맨
+  - 신이 버린 목소리
+  - 노래방 고음 실패 짤
+  - 개콘 음치 개그

@@ -1,0 +1,114 @@
+id: oksangeuro-ollawa
+name:
+  ko: 옥상으로 올라와
+  en: Come up to the rooftop
+aliases:
+- 옥상으로 따라와
+- 옥땅으로 따다와
+- 니가 그렇게 싸움을 잘해
+kind: scene
+origin:
+  region: kr
+  source: 말죽거리 잔혹사 (영화)
+  year: 2004
+  who: 김현수(권상우 분)
+  line: 옥상으로 올라와.
+  look: 교복을 입고 분노에 찬 얼굴로 선도부장을 향해 외치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%A7%90%EC%A3%BD%EA%B1%B0%EB%A6%AC%20%EC%9E%94%ED%98%B9%EC%82%AC
+  src2: https://www.obsnews.co.kr/news/articleView.html?idxno=1199741
+fetch:
+  query:
+  - 말죽거리 잔혹사 옥상으로 올라와
+  urls:
+  - url: https://www.youtube.com/watch?v=p6wb-8fJxqY
+    start: '0:08.6'
+    end: '0:12.5'
+    note: 말죽거리 잔혹사 교실에서 현수(권상우)가 '네가 그렇게 싸움을 잘해? 옥상으로 올라와'를 외치는 장면
+  local: null
+meaning: 참았던 불만이 터져 정면 승부를 신청하는 말
+explain: 2004년 영화 〈말죽거리 잔혹사〉에서 김현수(권상우)가 선도부장에게 '네가 그렇게 싸움을 잘해? 옥상으로 올라와'라고 외친 장면이다. 흔히 '옥상으로 따라와'나 발음을 흉내 낸 '옥땅으로
+  따다와'로도 퍼졌다. 장난스러운 기싸움이나 승부를 걸 때 쓴다.
+meaning_en: From Once Upon a Time in High School, often parodied by mimicking Kwon Sang-woo's pronunciation. Used
+  playfully to challenge someone.
+emotion:
+- 분노
+- 도전
+- 웃김
+use_when:
+- 친구랑 보드게임하다 져서 재대결을 신청할 때
+- 커뮤니티에서 취향 논쟁이 붙어 장난으로 부를 때
+- 피파나 롤에서 1대1 실력을 겨루자고 할 때
+- 운동회에서 반 대항전으로 맞붙기 직전일 때
+use_when_en:
+- When demanding a rematch after losing a board game
+- When playfully calling someone out in a friendly debate
+- When challenging a friend to a 1v1 game match
+- Right before facing off in a campus sports day event
+avoid:
+- 실제 학교폭력·폭행 예고 글
+- 특정인을 위협하는 글
+avoid_en:
+- Real school violence or assault threats
+- Intimidating a specific person
+swap:
+  keep:
+  - 비장하게 부르는 외침
+  - 옥상으로 올라와 문구
+  change:
+  - 대결 종목과 장소
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 2초쯤 외치는 장면만 원음으로 붙이고, 바로 승부 종목을 자막으로 적어 준다.
+  example:
+    situation: 친구가 철권으로 나한테 3연승 하고 웃을 때
+    text: 네가 그렇게 잘해? 옥상으로 올라와
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2004
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 제작사와 배급사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 권상우
+  - 유하
+  works:
+  - 말죽거리 잔혹사
+  situations:
+  - 도전
+  - 기싸움
+  - 재대결
+  - 분노
+  see:
+  - 교복
+  - 교실
+  - 화난 남자
+  - 옥상
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 말죽거리 잔혹사
+  find:
+  - 권상우 옥상 명대사
+  - 옥땅으로 따다와
+  - 니가 그렇게 싸움을 잘해
+  - 쌍절곤 영화 대사
+variants:
+- text: 네가 그렇게 따움을 잘해? 옥땅으로 따다와
+  note: 발음 패러디 (tvN 〈인생술집〉 권상우 방송 기사)
+  src: https://www.wikitree.co.kr/articles/347877
+  text_en: Oh, you're that good at fighting? Come up to the wooftop
+  note_en: Pronunciation parody discussed on tvN Life Bar

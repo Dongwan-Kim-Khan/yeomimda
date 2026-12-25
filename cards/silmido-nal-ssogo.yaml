@@ -1,0 +1,116 @@
+id: silmido-nal-ssogo
+name:
+  ko: 날 쏘고 가라 (실미도)
+  en: Shoot me and go (Silmido)
+aliases:
+- 날 쏘고 가라
+- 실미도 설경구
+- 나를 쏘고 가라
+kind: scene
+origin:
+  source: 영화 실미도 (2003, 강우석 감독)
+  year: 2003
+  who: 최재헌 준위 / 교육대장 (배우 안성기)
+  line: 날 쏘고 가라.
+  look: 총을 겨눈 대치 상황에서 최재헌 준위(안성기)가 체념하듯 말하는 장면.
+  verified: checked
+  src: https://namu.wiki/w/%EC%8B%A4%EB%AF%B8%EB%8F%84%28%EC%98%81%ED%99%94%29
+  src2: https://ko.wikipedia.org/wiki/%EC%8B%A4%EB%AF%B8%EB%8F%84_%28%EC%98%81%ED%99%94%29
+fetch:
+  query:
+  - 실미도 날 쏘고 가라
+  - 실미도 안성기 명장면
+  urls:
+  - url: https://www.youtube.com/watch?v=qUolTUz-Z-E
+    start: '0:09.0'
+    end: '0:13.0'
+    note: 클립(18초). 자동자막이 대사를 제대로 받아 적지 못해 원문 대사는 따로 확인해야 함.
+  local: null
+meaning: 갈 거면 나부터 쏘라는 비장한 말
+explain: 2003년 영화 '실미도'에서 최재헌이 총을 겨눈 강인찬에게 체념하듯 건네는 대사다. 일상에서는 누군가를 말리거나 뒤에 남겠다고 할 때 지나치게 비장하게 흉내 내며 쓴다.
+meaning_en: '''Shoot me first'', said with mock drama when blocking someone'
+emotion:
+- 비장
+- 결연
+- 체념
+- 웃김
+use_when:
+- 노래방에서 먼저 집에 가려는 친구를 문 앞에서 붙잡을 때
+- 다 진 게임에서 항복 투표가 올라왔을 때
+- 동생이 마지막 남은 만두를 가져가려 할 때
+- 지각할 것 같아 친구에게 먼저 뛰어가라고 할 때
+use_when_en:
+- When you block a friend leaving karaoke early
+- When a surrender vote pops up in a lost game
+- When your sibling reaches for the last dumpling
+- When you tell a friend to run ahead without you
+avoid:
+- 실제 총기·자해 맥락
+avoid_en:
+- Contexts involving real guns or self-harm
+swap:
+  keep:
+  - 비장한 정면 대치 톤
+  - '"날 쏘고 가라"'
+  change:
+  - 상황(과제, 점심 메뉴 등)
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 팔을 벌려 문을 막는 컷을 느리게 잡고, 대사 앞의 잡음을 끊어 조용히 만든 뒤 한 줄만 띄운다.
+  example:
+    situation: 다이어트 중인 친구가 치킨 시키자고 끌고 갈 때
+    text: 날 쏘고 가라…
+    situation_en: A dieting friend drags me off to order chicken
+    text_en: Shoot me and go…
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 원본 영상에는 저작권이 있어요. 대사 문구만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 안성기
+  - 설경구
+  works:
+  - 실미도
+  situations:
+  - 비장
+  - 대치
+  - 과장
+  - 포기
+  - 영화
+  see:
+  - 군인
+  - 총
+  topic:
+  - 영화
+  - 군대
+  - 말투·대사
+  from:
+  - 실미도
+  find:
+  - 총구 앞에 막아선 사람
+  - 나부터 쏘고 가라
+  - 비장한 대사
+  - 체념하는 대사
+  - 대치 장면
+  - 영화 명장면
+  - 막아서는 군인
+variants:
+- text: 시즌 말에는 서렌 쳐줄게 날 쏘고 가라
+  note: 디시 디지몬TCG 갤 글 '다이아 5인데 왜 서렌해줘'(2026-12) 끝줄
+  src: https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=522423
+  text_en: At season's end I'll surrender for you — 날 쏘고 가라 (shoot me and go)
+  note_en: Last line of a DC Digimon TCG gallery post (2026-12)

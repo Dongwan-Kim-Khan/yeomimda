@@ -1,0 +1,111 @@
+id: metro-typing
+name:
+  ko: 메트로타이핑
+  en: Metro Typing (Seoul subway typing game)
+aliases:
+- 메트로 타이핑
+- 지하철 타이핑 게임
+- 한컴타자 추억
+kind: format
+origin:
+  region: kr
+  source: 서울 지하철역 이름을 차례로 쳐서 한 노선을 끝내는 웹게임 (2026년 7월 X의 플레이 영상으로 알려짐)
+  year: 2026
+  who: X 이용자들
+  line: 출근길에 메트로타이핑하니까 시간 순삭
+  look: 한컴타자연습 같은 화면에서 노선을 정해 지하철역 이름을 빠르게 타이핑하는 플레이 영상(손은 키보드, 화면은 역명 입력).
+  verified: web
+  src: https://maily.so/trendaword/posts/2qzp14qxz4x
+  src2: https://v.daum.net/v/20260724070301235
+fetch:
+  query:
+  - 메트로타이핑
+  - 메트로 타이핑 한컴타자
+  - 메트로타이핑 2호선
+  urls: []
+  local: null
+meaning: 지하철 노선을 골라 역 이름을 빨리 치는 타자 게임
+explain: 노선을 하나 고른 뒤 서울 지하철역 이름을 차례로 치는 웹게임이다. 2026년 7월 X에 올라온 영상으로 알려졌고, 학교 컴퓨터실에서 하던 한컴타자가 떠오른다는 사람이 많았다. 출근길이나
+  일하기 싫을 때 잠깐 하거나 타수를 자랑할 때 쓴다.
+meaning_en: A Seoul subway typing game evoking elementary-school typing practice; played on commutes or while slacking
+  at work.
+emotion:
+- 추억
+- 승부욕
+- 시간 순삭
+use_when:
+- 컴퓨터실·타자 추억 소재
+- 지하철·출근길 장면에 게임 화면 삽입(직접 플레이 녹화)
+- '''내 타수 자랑'' 숏폼'
+use_when_en:
+- Nostalgia about computer class and typing
+- Inserting your own gameplay over subway or commute shots
+- Shorts bragging about your typing speed
+avoid: []
+swap:
+  keep:
+  - 노선 선택 → 역 이름 타이핑 완주 형식
+  change:
+  - 노선(2호선, 9호선)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: null
+  example:
+    situation: 회사에서 몰래 타자 연습하다가
+    text: 메트로타이핑 2호선 완주
+    situation_en: Sneaking in typing practice at work
+    text_en: Finished Line 2 on Metro Typing
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-07
+risk:
+  level: mid
+  note: 게임 화면은 제작자 저작물이에요. 직접 플레이를 녹화해 짧게 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 한컴타자연습(추억 소재)
+  situations:
+  - 타자
+  - 추억
+  - 지하철
+  - 출근길
+  - 게임
+  - 월급루팡
+  see:
+  - 키보드
+  - 지하철
+  - 컴퓨터 화면
+  - 타자
+  topic:
+  - 컴퓨터·개발
+  - 게임
+  - 교통
+  from:
+  - 한컴타자연습
+  find:
+  - 지하철역 이름 치기
+  - 타자 게임
+  - 역명 타이핑
+  - 노선 완주 게임
+  - 컴퓨터실 추억
+  - 출근길 게임
+  - 월급루팡 게임
+  - 타자 연습 추억
+variants:
+- text: 메트로타이핑에 별별 지하철역이 다있더라
+  note: 뉴스레터 트렌드어워드 586호에 실린 예
+  src: https://maily.so/trendaword/posts/2qzp14qxz4x
+  best: true
+  text_en: 메트로타이핑 (Metro Typing) has every kind of subway station
+  note_en: Usage example from Trend A Word no. 586

@@ -1,0 +1,110 @@
+id: ui-akma
+name:
+  ko: ○○의 악마
+  en: The ○○ Devil
+aliases:
+- 남자의 악마
+- 여자의 악마
+kind: line
+origin:
+  region: global
+  source: 일본 만화 〈체인소 맨〉의 '○○의 악마' 이름 짓기
+  year: 2024
+  who: 팬과 인터넷 이용자
+  line: 남자의 악마
+  look: 인물 사진에 '○○의 악마'라는 이름표를 붙인다
+  verified: web
+  src: https://www.instiz.net/name_enter/98710169
+  src2: https://www.a-ha.io/questions/495797fb4fdd01f986e5a2f9b6af53d1
+fetch:
+  query:
+  - 남자의 악마 여자의 악마 뜻
+  urls: []
+  local: null
+meaning: 그 특성이 무서울 만큼 센 존재라고 치켜세우는 말
+explain: 〈체인소 맨〉에서 사람들이 두려워하는 것마다 '○○의 악마'가 있고, 두려움이 클수록 강해지는 설정을 빌렸다. '남자의 악마', '느좋의 악마'처럼 어떤 매력이나 특성이 압도적인 사람을
+  주접스럽게 칭찬할 때 쓴다.
+meaning_en: 'Borrowed from Chainsaw Man: calling someone the ''Devil of X'' means they embody X to an overwhelming
+  degree.'
+emotion:
+- 감탄
+- 주접
+- 과장
+use_when:
+- 친구가 무대에서 평소와 딴판으로 멋있었을 때
+- 뷔페에서 케이크만 여덟 접시 먹는 친구를 봤을 때
+- 과제를 마감 1분 전에만 내는 선배를 부를 때
+- 최애의 새 화보가 지나치게 잘 나왔을 때
+use_when_en:
+- When a friend is shockingly cool on stage
+- When a friend eats eight plates of cake at a buffet
+- When naming the senior who always submits at the last minute
+- When your favorite star's new photos are too good
+avoid:
+- 종교를 진지하게 믿는 사람에게 별명으로 붙이기
+- 범죄자나 사고 가해자에게 붙이기
+avoid_en:
+- Giving it as a nickname to someone devout
+- Applying it to criminals or people who caused accidents
+swap:
+  keep:
+  - '''○○의 악마''라는 틀'
+  change:
+  - 앞에 넣는 특성
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 인물 컷에 굵은 이름표 1.5초. 낮은 효과음을 함께 깐다.
+  example:
+    situation: 야식 앞에서 멈추지 않는 룸메이트
+    text: 야식의 악마
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2024-11
+risk:
+  level: low
+  note: '''악마''라는 말을 칭찬으로 듣지 않는 사람도 있어요.'
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 체인소 맨
+  situations:
+  - 칭찬
+  - 덕질
+  - 몰입
+  - 별명
+  see:
+  - 사진
+  - 이름표
+  topic:
+  - 애니·만화
+  - 일본 밈
+  - 덕질
+  - 말투·대사
+  from:
+  - 체인소 맨
+  find:
+  - 남자의 악마 무슨 뜻
+  - 악마 붙이는 주접
+  - 체인소맨 말투 밈
+  - 뭐뭐의 악마
+variants:
+- text: 여자의 악마
+  note: 인스타에서 본 꾸민 여자 연예인 칭찬
+  src: https://www.a-ha.io/questions/495797fb4fdd01f986e5a2f9b6af53d1
+  text_en: Devil of Women
+  note_en: Praise seen on Instagram
+- text: 느좋의 악마
+  note: 커뮤니티 댓글의 응용 예
+  src: https://www.instiz.net/name_enter/94107613
+  text_en: Devil of Good Vibes
+  note_en: Example from a forum reply

@@ -1,0 +1,107 @@
+id: yagwang-gongnyong
+name:
+  ko: 야광 공룡
+  en: Glow-in-the-dark dinosaur
+aliases:
+- 야광 공룡이야
+- 야광 공룡이다
+- 야광공룡이라네
+kind: line
+origin:
+  region: kr
+  source: 아카라이브 등 게임 커뮤니티의 반전 유머 글
+  year: null
+  who: null
+  line: 야광 공룡이야
+  look: 불 끄고 이불 속으로 들어오라고 분위기를 잡은 뒤 어둠 속에서 반짝이는 야광 공룡 장난감을 보여 주는 반전 상황
+  verified: web
+  src: https://arca.live/b/counterside/25331345
+  src2: https://namu.wiki/w/%EB%91%90%EB%91%90(%ED%8A%B8%EB%A6%AD%EC%BB%AC%20%EB%A6%AC%EB%B0%94%EC%9D%B4%EB%B8%8C)
+fetch:
+  query:
+  - 야광 공룡이야 밈
+  - 야광공룡이라네
+  urls: []
+  local: null
+meaning: 은근한 기대를 유치하고 순수한 자랑으로 깨는 반전
+explain: 불을 끄고 이불 속으로 들어오라며 분위기를 잡더니, 막상 들어가니 '야광 공룡이야'라며 장난감을 자랑하는 유머에서 나왔다. 게임 캐릭터 패러디로도 퍼졌다. 거창한 기대를 유치한 자랑거리로
+  깨뜨릴 때 쓴다.
+meaning_en: A wholesome bait-and-switch meme where someone invites you under the dark blanket with suggestive suspense,
+  only to proudly show off a glow-in-the-dark dinosaur toy.
+emotion:
+- 반전
+- 순수
+- 허무
+- 귀여움
+use_when:
+- 연인이 불 끄고 잠깐 이리 와 보라고 진지하게 부른 뒤 새로 산 굿즈를 보여 줄 때
+- 친구가 대단한 비밀이라며 귓속말로 아주 사소한 자랑을 할 때
+- 새벽에 상사나 동료가 '중요한 얘기 있다'고 해 놓고 엉뚱한 사진을 보낼 때
+- 무서운 일인 줄 알고 긴장했다가 유치하고 귀여운 결과물이 나왔을 때
+use_when_en:
+- When your partner turns off the lights mysteriously only to show a new figurine
+- When a friend whispers 'I have a huge secret' and shares something silly
+- When someone texts 'we need to talk' late at night just to show a funny photo
+- When heavy tension dissolves into something unexpectedly childish and cute
+avoid:
+- 진짜 무거운 고백이나 진지한 사과를 기다리는 자리
+- 상대를 실제로 속여 불쾌감을 주는 낚시
+avoid_en:
+- Moments expecting a genuinely serious confession or apology
+- Pranks that mislead someone in a frustrating or hurtful way
+swap:
+  keep:
+  - 불 끄고 이불 속으로 부르는 은근한 도입
+  - 갑자기 해맑게 내미는 '야광 공룡' 반전
+  change:
+  - 기대감을 깨는 유치하고 소소한 자랑거리
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 앞 3초는 어둡고 진지한 톤으로 기대를 끌어올린 뒤, 밝고 해맑은 자막 한 줄과 물건 클로즈업으로 끊는다.
+  example:
+    situation: 친구가 '아무한테도 말하지 마, 엄청난 거 보여 줄게' 해 놓고 한정판 스티커를 꺼낼 때
+    text: 이거 봐, 야광 공룡이야
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 커뮤니티에서 퍼진 짧은 농담 대사라 직접 연출해 써도 부담이 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 트릭컬 리바이브
+  situations:
+  - 반전
+  - 낚시
+  - 귀여움
+  - 자랑
+  - 허무 개그
+  see:
+  - 이불 속
+  - 어두운 방
+  - 빛나는 공룡 장난감
+  topic:
+  - 말투·대사
+  - 게임
+  - 표정 짤
+  from:
+  - 아카라이브
+  - 트위터
+  find:
+  - 이불 속으로 들어와 봐
+  - 불 끄고 들어오라더니 야광 공룡
+  - 야광공룡이라네
+  - 기대했는데 건전함
+  - 건전한 반전 밈

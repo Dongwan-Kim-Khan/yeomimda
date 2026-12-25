@@ -1,0 +1,127 @@
+id: school-bell
+name:
+  ko: 학교 종소리(딩동댕동)
+  en: School bell
+aliases:
+- 학교종
+- 학교 종소리
+- 예비종
+- 웨스트민스터 차임
+- 빅 벤 종소리
+- 시보
+kind: sound
+origin:
+  region: kr
+  source: 한국 학교 종소리
+  year: null
+  who: null
+  line: null
+  look: null
+  verified: memory
+  src: https://namu.wiki/w/%ED%95%99%EA%B5%90%EC%A2%85
+  src2: null
+fetch:
+  query:
+  - 학교 종소리 효과음
+  - 딩동댕동 효과음
+  urls:
+  - url: https://www.youtube.com/watch?v=ASRclsj-zQU
+    start: '0:00.0'
+    end: null
+    note: title / low / '학교종소리(sound effect)' 1:05(제목 기준, 소리 미확인). 문서 없음.
+  local: null
+meaning: 학교 수업 시작·끝 종
+explain: 한국 학교에서 수업 시작과 끝을 알리는 '딩동댕동' 종소리. 수업이나 시험 장면, 점심시간, 종강 뒤 마지막 수업이 끝나는 순간에 깐다.
+meaning_en: The school bell ('ding-dong-daeng-dong') for the start or end of class.
+emotion:
+- 향수
+- 일상
+use_when:
+- 수업·시험 장면 도입
+- 시험 끝/시작 컷
+- 점심시간 종이 울려 모두가 일어나는 장면
+- 옛 모교 앞을 지나며 학창 시절이 떠오를 때
+- 종강 후 마지막 수업 종이 울리는 순간
+use_when_en:
+- Opening a class or exam scene
+- End/start of an exam
+- When the lunch bell rings and everyone stands up
+- When walking by your old school brings back memories
+- When the final class bell rings after the last lecture
+avoid:
+- 수업·시험이 아닌 곳에 쓰기
+- 길게 틀기
+- 4음 멜로디를 바꿔 쓰기
+avoid_en:
+- Scenes that aren't about class or exams
+- Playing it for long
+- Changing the four-note melody
+swap:
+  keep:
+  - 딩동댕동 4음
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 시험 시작·끝 컷 첫 박에 딩동댕동 4음을 맞춘다. 원음 -12~-6dB.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 이시모토 쿠니오(일본 시보장치 발명가)
+  works:
+  - TOA 시보기
+  - 인켈 PW-9242
+  - 소녀의 기도(종소리 곡)
+  - 엘리제를 위하여(종소리 곡)
+  - Westminster Chimes
+  situations:
+  - 수업 시작
+  - 수업 끝
+  - 쉬는 시간
+  - 학교
+  - 등교
+  - 지각
+  - 점심시간
+  - 추억
+  see:
+  - 학교
+  - 종
+  topic:
+  - 학교
+  - 효과음
+  find:
+  - 수업 시작 종
+  - 쉬는 시간 종소리
+  - 딩동댕동 소리
+  - 학교 종
+  - 수업 끝 종
+  - 예비종
+  - 종 울리는 소리
+variants:
+- text: 여기는 종소리도 1.5배 때려버리네
+  note: 디시 대세는 백합 갤러리 글 제목, 작품 속 학교 종이 너무 빨리 울린다며(본문 '딩동댕동 개빨라')
+  src: https://gall.dcinside.com/mgallery/board/view/?id=lilyfever&no=1739621
+  best: true
+  text_en: Here even the bell rings at 1.5x speed
+  note_en: DC yuri gallery title; school bell rings too fast
+- text: 불 다 꺼진 무대에서 종소리 딩동댕동 나면서
+  note: 디시 걸그룹 여자친구 갤러리 글 제목, 학교 종소리로 시작하는 무대를 상상하며
+  src: https://gall.dcinside.com/board/view/?id=gf&no=4821639
+  text_en: On a stage with all lights off, the bell goes ding-dong-daeng-dong and...
+  note_en: DC GFriend gallery post title, imagining a stage

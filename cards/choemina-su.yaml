@@ -1,0 +1,123 @@
+id: choemina-su
+name:
+  ko: 내가 누군데. 나 최미나수예요~
+  en: null
+aliases:
+- 최미나수면 하겠다
+- 그래, 최미나수니까
+- 내가 누군데 나 ○○○이에요
+kind: line
+origin:
+  region: kr
+  source: 넷플릭스 솔로지옥5 최미나수
+  year: 2026
+  who: 최미나수
+  line: 내가 누군데. 나 최미나수예요~
+  look: null
+  verified: checked
+  src: https://brunch.co.kr/@mobiinside/7117
+fetch:
+  query:
+  - 최미나수 내가 누군데
+  - 솔로지옥5 최미나수
+  urls:
+  - url: https://www.youtube.com/watch?v=Uq9fZF1gL1w
+    start: '0:35.5'
+    end: '0:41.0'
+    note: 솔로지옥5 장면을 쓴 '저 최미나수에요~' 편집 쇼츠(47초). 방송사(넷플릭스) 원본은 아니며 자막이 부정확해 대사는 소리로 확인하지 못함.
+  local: null
+meaning: 당당한 자기소개식 밈. 이름 자리에 자기 이름을 넣어 쓴다.
+explain: 넷플릭스 〈솔로지옥5〉 출연자의 대사 '내가 누군데. 나 ○○○예요~'. 이름 자리에 내 이름을 넣어 당당하게 자기소개하거나 등장할 때 쓴다.
+meaning_en: '''Who do you think I am? I''m Choi Mina-su~'' — a confident self-intro; swap in your own name.'
+emotion:
+- 자신감
+- 허세
+- 장난
+use_when:
+- 자기소개 컷
+- 당당한 등장 장면
+- 새 학기 첫 수업에서 당당하게 자기소개를 할 때
+- 동아리 면접에서 허세를 부리며 이름을 댈 때
+- 친구 모임에 당당하게 입장하며 나를 소개할 때
+use_when_en:
+- Self-introduction shots
+- A confident entrance
+- When you boldly introduce yourself in the first class of a new semester
+- When you swagger and state your name at a club interview
+- When you enter a friend gathering confidently and introduce yourself
+avoid:
+- 이름 자리에 실존 인물을 넣어 조롱하기
+- 방송 캡처를 그대로 쓰기(넷플릭스 저작권)
+- 유행이 지났는데 요즘 밈처럼 쓰기
+avoid_en:
+- Putting a real person's name in the slot to mock them
+- Using the show's screenshots as is (Netflix copyright)
+- Using it as if it were a current trend
+swap:
+  keep:
+  - 내가 누군데. 나 ○○예요~ 구조
+  change:
+  - 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 당당한 등장·자기소개 컷에 '내가 누군데. 나 ○○예요~' 구조로 이름만 바꿔 박에 맞춰 띄운다. 소리 없음.
+  example:
+    situation: 발표 시작할 때
+    text: 내가 누군데. 나 3학년 복학생이에요~
+    situation_en: Starting a presentation
+    text_en: Who do you think I am? I'm a returning junior~
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  popular_since: 2026-01
+risk:
+  level: mid
+  note: 방송 캡처를 쓰면 저작권은 넷플릭스에 있어요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 최미나수
+  - 홍진경(패널, '작작하세요' 반응)
+  works:
+  - 솔로지옥5(넷플릭스, 2026)
+  situations:
+  - 당당한 자기소개
+  - 자신감
+  - 허세
+  - 이름 넣기
+  - 솔로지옥
+  - 플러팅
+  topic:
+  - 예능
+  - 말투·대사
+  - 연애
+  from:
+  - 솔로지옥
+  - 솔로지옥5
+  - 넷플릭스
+  find:
+  - 당당한 자기소개
+  - 나 누군지 알아
+  - 내 이름 넣는 대사
+  - 자신감 넘치는 말투
+  - 이름으로 밀어붙이기
+  - 콧소리 말투
+  - 연애 프로그램 대사
+  - 그래 내가 한다
+variants:
+- text: 내가 누군데. 나 ○○○이예요~
+  note: '모비인사이드 브런치 2026-02-23: 최미나수 발언을 따라 자기 이름을 넣어 자신감·당당함을 표현'
+  src: https://brunch.co.kr/@mobiinside/7117
+  use: false
+- text: 그래, 최미나수니까 / 최미나수면 하겠다
+  note: 패널들이 이 장면 이후 이름 그대로 활용한 반응
+  src: https://brunch.co.kr/@mobiinside/7117
+  text_en: Right, because she's Choi Mina-su / If it's Choi Mina-su, she'd do it
+  note_en: How the show's panel reused the name afterwards

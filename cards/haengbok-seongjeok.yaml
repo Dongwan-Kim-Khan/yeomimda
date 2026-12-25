@@ -1,0 +1,121 @@
+id: haengbok-seongjeok
+name:
+  ko: 행복은 성적순이 아니잖아요
+  en: Happiness isn't about grades
+aliases: []
+kind: line
+origin:
+  region: kr
+  source: 행복은 성적순이 아니잖아요 (영화)
+  year: 1989
+  who: null
+  line: 행복은 결코 성적순이 아니잖아요?
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%ED%96%89%EB%B3%B5%EC%9D%80%20%EC%84%B1%EC%A0%81%EC%88%9C%EC%9D%B4%20%EC%95%84%EB%8B%88%EC%9E%96%EC%95%84%EC%9A%94
+  src2: https://www.wikitree.co.kr/articles/1003501
+fetch:
+  query:
+  - 행복은 성적순이 아니잖아요
+  urls:
+  - url: https://www.youtube.com/watch?v=dU8jJ4YDY8Q
+    start: '96:36.3'
+    end: '96:44.4'
+    note: '영화 행복은 성적순이 아니잖아요(1989) 원본 풀영상 중 ''행복은 결코 성적순이 아니잖아요.'' 대사 장면 (자막: 이렇게 무서운 세상에서 살도록 내버려 두셨나요? 행복은 결코
+      성적순이 아니잖아요.)'
+  local: null
+meaning: 입시 경쟁에 대한 항변
+explain: 영화 〈행복은 성적순이 아니잖아요〉(1989)의 제목이자 대사. 입시 경쟁에 대한 항변으로, 성적 얘기가 나올 때 쓴다.
+meaning_en: '"Happiness isn''t ranked by grades" — a protest against exam competition.'
+emotion:
+- 항변
+- 위로
+use_when:
+- 시험·성적 얘기 장면
+- 시험 점수가 나쁜 친구를 위로하며 말할 때
+- 엄마가 성적표를 보고 한숨 쉴 때 항변할 때
+- 석차 얘기하는 친척 앞에서 한마디 덧붙일 때
+use_when_en:
+- Scenes about exams and grades
+- When you comfort a friend with a bad exam score
+- When mom sighs at your report card and you protest
+- When you chime in against a relative obsessed with rankings
+avoid:
+- 영화 원본 장면을 길게 쓰기
+- 실제 성적으로 힘든 학생에게 장난으로 쓰기
+- 입시 경쟁을 정치적 주장으로 쓰기
+avoid_en:
+- Using the original movie scene for long
+- Using it as a joke on students really struggling with grades
+- Using exam competition as a political argument
+swap:
+  keep:
+  - 대사
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 시험·성적 이야기 컷에 대사 문구만. 소리 없음.
+  example:
+    situation: 성적표 받은 날
+    text: 행복은 결코 성적순이 아니잖아요?
+    situation_en: The day I got my report card
+    text_en: Happiness is never ranked by grades, right?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 강우석(감독)
+  - 김보성
+  - 이미연
+  - 김창완(음악)
+  works:
+  - 행복은 성적순이 아니잖아요(1989)
+  - 그래, 가끔 하늘을 보자(후속작)
+  - 이말년씨리즈
+  situations:
+  - 성적
+  - 학업 스트레스
+  - 시험
+  - 교육열
+  - 공부
+  - 경쟁
+  - 위로
+  see:
+  - 학생
+  - 교복
+  topic:
+  - 학교
+  - 시험
+  - 말투·대사
+  from:
+  - 이말년씨리즈
+  find:
+  - 공부 못해도 행복
+  - 입시 경쟁 항변
+  - 성적으로 행복 못 정함
+  - 시험 망친 학생 변명
+  - 성적순 아니다
+  - 공부 스트레스
+  - 학창시절 대사
+  - 입시 지옥
+variants:
+- text: 돼지는 족발순이 아니잖아요
+  note: 이말년씨리즈가 영화 제목을 패러디한 편 제목
+  src: https://namu.wiki/w/%ED%96%89%EB%B3%B5%EC%9D%80%20%EC%84%B1%EC%A0%81%EC%88%9C%EC%9D%B4%20%EC%95%84%EB%8B%88%EC%9E%96%EC%95%84%EC%9A%94
+  best: true
+  text_en: Pigs aren't ranked by their trotters, you know
+  note_en: Webtoon Lee Mal-nyeon Series episode title parodying the film

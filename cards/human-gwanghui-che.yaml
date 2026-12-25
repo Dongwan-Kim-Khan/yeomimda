@@ -1,0 +1,136 @@
+id: human-gwanghui-che
+name:
+  ko: 휴먼광희체
+  en: Human Gwanghui Font
+aliases:
+- 광희 폰트
+- 광희체
+- 황광희 말투
+kind: image
+origin:
+  region: kr
+  source: 무한도전·놀면 뭐하니? (MBC)
+  year: null
+  who: 황광희
+  line: 두번씩이나 이 거지같은 섬에 버려지다니
+  look: 삐뚤빼뚤하고 나풀거리는 황광희 전용 자막 폰트
+  verified: checked
+  src: https://namu.wiki/w/%ED%9C%B4%EB%A8%BC%EA%B4%91%ED%9D%AC%EC%B2%B4
+fetch:
+  query:
+  - 휴먼광희체 폰트
+  urls:
+  - url: https://www.youtube.com/watch?v=8xPFwWb-8F8
+    start: '0:04.5'
+    end: '0:10.5'
+    note: TV-People(공식) — 무한도전 주말의 명화 잭 스패로우 더빙에서 휴먼광희체 폰트 자막('두 번씩이나 이 거지 같은 섬에 / 버려지다니이')이 화면에 뜨는 대표 장면
+  local: null
+template:
+  url: https://m1.daumcdn.net/cfile283/image/99E9014A5C08793209D894
+  page: https://www.youtube.com/watch?v=8xPFwWb-8F8
+  file: cache/_templates/human-gwanghui-che.png
+  size:
+  - 1024
+  - 580
+  blank: false
+  animated: false
+  boxes: []
+  caption: top
+  note: 무한도전 무한상사 황광희 휴먼광희체 자막 캡처(자막 폰트 자체가 밈이라 글자 포함).
+meaning: 하찮고 나풀나풀한 황광희 캐릭터에 쓰는 자막체
+explain: 〈무한도전〉·〈놀면 뭐하니?〉에서 황광희를 두고 쓰던, 삐뚤빼뚤하고 나풀거리는 자막 글씨체. 서툴거나 하찮은 인물의 모습에 자막으로 달 때 쓴다.
+meaning_en: A caption font style used for Hwang Kwang-hee's flimsy, fluttery, pathetic character.
+emotion:
+- 하찮음
+- 귀여움
+use_when:
+- 하찮은 인물의 자막
+- 진지한데 발연기인 장면에 자막
+- 서툴러서 귀여운 후배의 실수를 자막으로 놀릴 때
+- 갑자기 무인도 같은 곳에 떨어진 친구를 자막으로 놀릴 때
+- 연기가 어색한 친구의 영상에 하찮은 자막을 달 때
+use_when_en:
+- Captions for a pathetic character
+- Captions on serious-but-badly-acted scenes
+- When you caption a cute junior's clumsy mistake
+- When you caption a friend stranded somewhere comically
+- When you add goofy captions to a stiff friend's acting
+avoid:
+- 폰트(윤디자인 Yoon 지희) 저작권 확인 없이 상업 영상에 쓰기
+- 황광희를 조롱하는 용도
+- 삐뚤빼뚤 느낌 없이 일반 폰트로 쓰기
+avoid_en:
+- Commercial videos without checking the font license (Yoon Design 'Jihee')
+- Mocking Hwang Kwang-hee
+- Using a normal font, without the wobbly feel
+swap:
+  keep:
+  - 삐뚤빼뚤 폰트 느낌
+  change:
+  - 자막 문구
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 주인공 칸에 2초. 하찮거나 진지한데 발연기인 컷에 자막으로 쓴다. 폰트 라이선스를 먼저 확인한다. 소리 없음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 폰트 원본(윤디자인) 저작권을 확인하고 쓰세요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 황광희
+  - 김태호 PD
+  - 안지환(성우)
+  works:
+  - 무한도전
+  - 놀면 뭐하니?
+  - 라디오스타
+  - 무한도전 주말의 명화 특집
+  situations:
+  - 폰트
+  - 자막
+  - 과장된 말투
+  - 발연기
+  - 진지한 표정
+  - 호들갑
+  - 귀여움
+  see:
+  - 자막
+  - 글씨체
+  topic:
+  - 예능
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 무한도전
+  - 놀면 뭐하니
+  find:
+  - 삐뚤빼뚤 자막
+  - 하찮은 글씨체
+  - 귀여운 손글씨 폰트
+  - 광희 자막
+  - 나풀거리는 글자
+  - 예능 자막 폰트
+  - 섬에 버려진 자막
+variants:
+- text: 야 얘 진짜 완전 귀엽지 않냐 난리났다 난리났어 이게 무슨 일이냐 이게 너무 대박이다 증말
+  note: 원래 '휴먼광희체'로 불린 황광희 말투 흉내(트위터 예시)
+  src: https://namu.wiki/w/%ED%9C%B4%EB%A8%BC%EA%B4%91%ED%9D%AC%EC%B2%B4
+  text_en: Hey, isn't this one totally cute? It's crazy, crazy, what is going on, this is so awesome, really
+  note_en: imitation of Hwang Kwang-hee's speech (Twitter example)
+- text: 두번씩이나 이 거지같은 섬에 버려지다니
+  note: 주말의 명화 특집에서 광희가 더빙한 잭 스패로우 대사(MBC 더빙본 대본)
+  src: https://namu.wiki/w/%ED%9C%B4%EB%A8%BC%EA%B4%91%ED%9D%AC%EC%B2%B4
+  use: false

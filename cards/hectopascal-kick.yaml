@@ -1,0 +1,135 @@
+id: hectopascal-kick
+name:
+  ko: 헥토파스칼 킥
+  en: Hectopascal kick
+aliases:
+- 985 헥토파스칼
+- 초속 23미터 이단 옆차기
+kind: scene
+origin:
+  region: kr
+  source: 단팥빵 (드라마)
+  year: 2004
+  who: 가란(아역 심은경)
+  line: 빵 때문에 남준에게 책상을 밟고 날아차기
+  look: 첫 회 장면. 타격감 있는 날아차기에 자막이 달린 짤방
+  verified: checked
+  src: https://namu.wiki/w/%ED%97%A5%ED%86%A0%ED%8C%8C%EC%8A%A4%EC%B9%BC%20%ED%82%A5
+fetch:
+  query:
+  - 헥토파스칼 킥
+  - 단팥빵 날아차기
+  urls:
+  - url: https://www.youtube.com/watch?v=inTLRbwfv7o
+    start: '0:01.5'
+    end: '0:11.0'
+    note: 개인 채널 '헥토파스칼킥'(17초, 2020-05-17). 하단에 태풍 뉴스 자막이 합성된 밈 원형 짤 그대로이고, 5초쯤 날아차기 표정과 8초쯤 도약 발차기가 나옴.
+  local: null
+meaning: 화가 나 날아차기를 하는 장면 짤. 필살기 이름
+explain: 드라마 〈단팥빵〉 첫 회에서 가란이 빵 때문에 책상을 밟고 날아차기를 한 장면의 짤로, '985 헥토파스칼'처럼 필살기 이름이 붙는다. 화가 나 날아차기를 날리고 싶을 때 쓴다.
+meaning_en: Image of an angry flying kick, named like a special move.
+emotion:
+- 통쾌
+- 분노
+use_when:
+- 갑자기 날아차기 하는 컷
+- 응징 장면
+- 빵을 가로챈 친구에게 화가 폭발할 때
+- 새치기하는 사람에게 속으로 날아차기를 날릴 때
+- 게임에서 팀킬한 동료에게 분노할 때
+use_when_en:
+- Shots of a sudden flying kick
+- Punishment scenes
+- When you explode at a friend who stole your bread
+- When you mentally dropkick a line-cutter
+- When you rage at a teammate who killed you in a game
+avoid:
+- 방송 원본 장면을 길게 쓰기(저작권)
+- 진짜 폭력을 부추기는 용도
+- 화난 날아차기 컷이 아닌 평범한 장면에 쓰기
+avoid_en:
+- Using a long original broadcast scene (copyright)
+- Using it to encourage real violence
+- Using it on an ordinary scene, not an angry flying-kick shot
+swap:
+  keep:
+  - 날아차기 자세
+  change:
+  - 맞는 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 갑자기 날아차기를 하는 컷에 타격 순간을 박에 맞춘다. 원음 효과음만 낮게.
+  example:
+    situation: 내 컵라면 먹은 룸메에게
+    text: 헥토파스칼 킥!
+    situation_en: To the roommate who ate my cup noodles
+    text_en: Hectopascal kick!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 방송 영상과 자막의 저작권은 방송사에 있어요. 쓰더라도 짧게만 인용하세요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 가란(아역 심은경, 성인역 최강희)
+  - 남준
+  - 선희
+  - 혜잔
+  works:
+  - 단팥빵(2004 드라마, 첫 회)
+  - 거침없이 하이킥
+  - 써니
+  - 펜트하우스
+  - 던전앤파이터 스트라이커 스킬
+  - 그랜드체이스
+  situations:
+  - 분노
+  - 날아차기
+  - 싸움
+  - 친구 편들기
+  - 빵
+  - 타격감
+  - 태풍 자막 싱크로
+  see:
+  - 남자
+  - 날아차기
+  - 책상
+  - 빵
+  topic:
+  - 드라마
+  - 코미디
+  - 말투·대사
+  from:
+  - 단팥빵
+  - 하이킥
+  find:
+  - 책상 밟고 날아차기
+  - 화나서 날아 차는
+  - 초속 23미터 옆차기
+  - 985 헥토파스칼
+  - 필살기 이름
+  - 날아차기 장면
+  - 화나서 발차기
+  - 빵 때문에 차기
+variants:
+- text: 도전정신 - 985 헥토파스칼
+  note: 던전앤파이터 칭호 이름(몹 히트 시 985 대미지)
+  src: https://namu.wiki/w/%ED%97%A5%ED%86%A0%ED%8C%8C%EC%8A%A4%EC%B9%BC%20%ED%82%A5
+  best: true
+  text_en: Challenger Spirit - 985 hectopascals
+  note_en: A Dungeon Fighter title name (985 damage on hit)
+- text: hPa 시리즈
+  note: 백괴사전에서 Ryu☆의 nm시리즈를 패러디한 이름
+  src: https://namu.wiki/w/%ED%97%A5%ED%86%A0%ED%8C%8C%EC%8A%A4%EC%B9%BC%20%ED%82%A5
+  use: false

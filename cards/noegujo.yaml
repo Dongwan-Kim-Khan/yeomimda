@@ -1,0 +1,107 @@
+id: noegujo
+name:
+  ko: 뇌구조
+  en: Brain Structure Diagram Meme
+aliases:
+- 뇌구조 테스트
+kind: format
+origin:
+  region: kr
+  source: 2000년대 중후반 인터넷 유행 형식
+  year: 2007
+  who: null
+  line: null
+  look: 사람 머리 옆모습 안의 뇌를 여러 칸으로 나누고, 칸 크기마다 관심사나 생각을 글자로 채운 그림
+  verified: web
+  src: https://namu.wiki/w/%EB%87%8C%EA%B5%AC%EC%A1%B0
+  src2: https://www.edaily.co.kr/News/Read?newsId=01262806586314456&mediaCodeNo=258
+fetch:
+  query:
+  - 뇌구조 짤
+  - 싸이월드 뇌구조
+  urls: []
+  local: null
+meaning: 머릿속 관심사와 생각을 뇌 그림 비율로 나타낸 형식
+explain: 2000년대 중후반 인터넷에서 유행한 자기소개 겸 패러디 형식이다. 뇌 그림을 크고 작은 칸으로 나눠 큰 칸에는 주된 관심사를, 콩알만 한 칸에는 신경 쓰지 않는 일을 적는다. 친구 성향을
+  놀리거나 드라마 캐릭터를 요약할 때 쓴다.
+meaning_en: A mid-to-late 2000s Korean internet diagram meme dividing a brain into labeled sections to joke about
+  what someone thinks about most.
+emotion:
+- 공감
+- 웃김
+- 추억
+use_when:
+- 시험 기간인데 머릿속 절반이 야식 메뉴로 찬 대학생을 그릴 때
+- 드라마나 웹툰 주인공의 속마음을 한 장으로 요약해 공유할 때
+- 직장인의 금요일 오후 머릿속을 '퇴근' 한 단어로 도배할 때
+- 반려견이나 고양이의 산책·간식 생각을 의인화해 표현할 때
+use_when_en:
+- When joking that half a student's brain during finals is late-night snacks
+- When summarizing a drama or webtoon character's priorities in one image
+- When filling a Friday-afternoon office worker's brain entirely with 'clocking out'
+- When personifying a pet's thoughts around walks and treats
+avoid:
+- 실제 인물의 질병이나 장애를 희화화하는 묘사
+- 특정 집단에 대한 편견을 뇌 크기로 단정 짓는 그림
+avoid_en:
+- Joking about actual neurological conditions or disabilities
+- Using brain diagrams to reinforce stereotypes about groups
+swap:
+  keep:
+  - 뇌 단면을 면적별로 나눈 시각 구도
+  - 큰 칸과 아주 작은 구석의 대비
+  change:
+  - 주인공 대상
+  - 칸마다 적히는 생각 목록
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 가장 작은 점에 핵심 할 일을 적고 마지막에 줌인해 보여 주면 웃음 포인트가 분명해진다.
+  example:
+    situation: 기말고사 전날 머릿속을 표현할 때
+    text: '큰 칸: 종강·배달음식 / 점만 한 칸: 전공 공부'
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 직접 그린 뇌 그림 틀에 글자를 넣는 형식이라 저작권 걱정은 거의 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 자기소개
+  - 캐릭터분석
+  - 성향비교
+  - 공감
+  see:
+  - 머리 옆모습
+  - 나뉜 뇌 그림
+  - 비율 텍스트
+  topic:
+  - 인터넷 문화
+  - 표정 짤
+  - 비교·대결
+  from:
+  - 싸이월드
+  find:
+  - 머릿속 생각 비율 그림
+  - 옛날 뇌구조 짤
+  - 캐릭터 생각 정리 짤
+  - 상근이 뇌구조
+variants:
+- text: 상근이 뇌구조
+  note: 2008년 2월 이데일리 기사 제목에 실린 〈1박 2일〉 패러디
+  src: https://www.edaily.co.kr/News/Read?newsId=01262806586314456&mediaCodeNo=258
+  text_en: Sanggeun's Brain Structure
+  note_en: Parody diagram of the 2 Days & 1 Night dog featured in a 2008 Edaily article

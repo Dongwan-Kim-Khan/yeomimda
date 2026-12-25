@@ -1,0 +1,120 @@
+id: dp-han-hoyeol
+name:
+  ko: 한호열 상병 (D.P. 구교환)
+  en: Corporal Han Ho-yeol (D.P.)
+aliases:
+- 한호열
+- 구교환 D.P.
+- 한호열 뽀글이
+kind: scene
+origin:
+  source: 넷플릭스 오리지널 드라마 D.P. 시즌1 (2021)
+  year: 2021
+  who: 한호열 (배우 구교환)
+  line: null
+  look: 5:5 가르마와 능청스러운 말투, 엉뚱한 허세를 부리면서도 결정적 순간엔 후임을 챙기는 D.P. 조장 한호열.
+  verified: checked
+  src: https://namu.wiki/w/%ED%95%9C%ED%98%B8%EC%97%B4
+  src2: https://ko.wikipedia.org/wiki/D.P.
+fetch:
+  query:
+  - D.P. 한호열
+  - 구교환 한호열 뽀글이
+  urls:
+  - url: https://www.youtube.com/watch?v=3lOxT7TsHpc
+    start: '1:41.0'
+    end: '1:49.0'
+    note: 〈D.P.〉 한호열 첫 등장, 샤워장에서 능청 떠는 대목
+  local: null
+meaning: 뺀질대지만 일 터지면 제일 든든한 선임
+explain: 넷플릭스 드라마 'D.P.'에서 구교환이 연기한 탈영병 체포조 조장 한호열이다. 능청과 허세가 많지만 말솜씨로 난감한 일을 풀고 후임을 챙긴다. 장난만 치는 줄 알았던 선배가 결정적인
+  때 도와줄 때 쓴다.
+meaning_en: A goofy-looking senior who turns out the most dependable in a crisis.
+emotion:
+- 능청
+- 유쾌
+- 든든함
+- 쿨함
+use_when:
+- 농담만 하던 알바 선배가 진상 손님을 웃으며 돌려보낼 때
+- 놀기만 하는 줄 알았던 조원이 발표 질문을 다 받아칠 때
+- 장난꾸러기 사수가 내 실수를 조용히 수습해 줄 때
+- 까불던 친구가 내가 길을 잃자 바로 데리러 올 때
+use_when_en:
+- When the joker at work smoothly sends off a rude customer
+- When the slacker teammate handles every presentation question
+- When your goofy mentor quietly fixes your mistake
+- When your clownish friend comes straight to get you when you're lost
+avoid:
+- 탈영 미화
+avoid_en:
+- Glorifying desertion
+swap:
+  keep:
+  - 능청스러운 여유
+  - 개성 있는 말투
+  change:
+  - 상황 자막
+edit:
+  layout: hero
+  sec: 8
+  audio: original
+  note: 장난치는 컷 두 개를 빠르게 보여 준 뒤 조용히 도와주는 컷에서 음악을 낮춘다.
+  example:
+    situation: 시험 전날 노는 척하다가 핵심 요약본 슬쩍 던져주는 선배
+    text: 든든한 한호열 스타일
+    situation_en: A senior who 'slacks' yet slips you the key summary
+    text_en: Reliable, Han Ho-yeol style
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 넷플릭스 오리지널 드라마라 저작권은 넷플릭스에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 구교환
+  works:
+  - D.P.
+  situations:
+  - 선배
+  - 능청
+  - 든든함
+  - 군대
+  - 분위기
+  see:
+  - 군인
+  - 병장
+  - 가르마
+  topic:
+  - 군대
+  - 드라마
+  - 말투·대사
+  from:
+  - D.P.
+  - 디피
+  - 넷플릭스
+  find:
+  - 능청스러운 선임
+  - 허세 부리는 병장
+  - 믿음직한 상사
+  - 군대 선임
+  - 5대5 가르마
+  - 뺀질거리는 군인
+  - 유쾌한 조장
+  - 후임 챙기는 선임
+variants:
+- text: 군인들은 디피 한호열 안준호오빠들처럼 생긴줄 알았는데
+  note: '디시 우울증 갤러리 글 제목: 기대한 군인 모습의 기준으로 한호열을 듦'
+  src: https://gall.dcinside.com/board/view/?id=depression_new1&no=15189841
+  best: true
+  text_en: I thought soldiers looked like D.P.'s Han Ho-yeol and An Jun-ho
+  note_en: 'DC depression gallery title: Han Ho-yeol as the expected look'

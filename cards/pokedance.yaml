@@ -1,0 +1,139 @@
+id: pokedance
+name:
+  ko: 포케댄스
+  en: POKÉDANCE
+aliases:
+- Pokédance
+- POKÉDANCE
+- 포케댄스 챌린지
+- 포켓몬 댄스
+- Boogie woogie bang-bang 춤
+kind: sound
+origin:
+  region: global
+  source: 포켓몬 공식 유튜브 포켓몬데이 2024 기념 영상(2024-02-27, 보컬 나나히라)
+  year: 2024
+  who: 포켓몬 공식 채널, 나나히라
+  line: null
+  look: 역대 세대 스타팅 포켓몬 + 트레이너들이 간단한 춤을 추는 애니메이션
+  verified: checked
+  src: https://namu.wiki/w/POK%C3%89DANCE
+fetch:
+  query:
+  - 포케댄스 한국어 버전
+  - POKÉDANCE Pokemon Day
+  urls:
+  - url: https://www.youtube.com/watch?v=9NdrlYmGbxA
+    start: '0:03.7'
+    end: '0:12.0'
+    note: 포켓몬 공식 채널 Pokémon Korea, Inc.(공식) — '[공식]Pokémon Day 기념! 역대 파트너 포켓몬들이 춤추는 POKÉDANCE 애니메이션 MV'(80초, 2024-02-27).
+      4.3~11.9초에 1세대 트레이너와 이상해씨·파이리·꼬부기가 같은 춤을 추고 12초에 2세대로 전환됨.
+  local: null
+meaning: 포켓몬데이 영상의 따라 추기 쉬운 춤
+explain: 포켓몬 공식 유튜브가 2024년 2월 27일 포켓몬데이를 기념해 올린 영상과 춤이다. 가수 나나히라가 부른 노래에 동작이 단순해 숏폼에서 인기였고, 여럿이 귀엽게 춤을 따라 출 때 쓴다.
+meaning_en: The easy-to-copy dance from the Pokémon Day video
+emotion:
+- 신남
+- 향수
+use_when:
+- 축제 부스 앞에서 손님을 끌려고 동아리원이 나란히 춤출 때
+- 사촌 동생에게 춤을 배우다 내가 더 신나 버렸을 때
+- 회식 장기자랑에서 몸치도 할 만한 안무를 찾을 때
+- 포켓몬빵에서 원하던 띠부씰이 나와 들썩일 때
+use_when_en:
+- When club members dance in a row to draw a festival crowd
+- When your little cousin teaches you and you get too into it
+- When you need an easy routine for the company talent show
+- When your Pokémon bread has the sticker you wanted
+avoid:
+- 원곡·공식 영상을 그대로 길게 쓰기(닌텐도·포켓몬 권리)
+- 음악 저작권을 확인하지 않고 학교·공모전 영상에 쓰기
+- 추억 소재가 아닌 장면에 아무 이유 없이 쓰기
+avoid_en:
+- Long use of the song or official video (Nintendo/Pokémon rights)
+- Using it in school or contest entries
+- Using it for no reason in a scene that isn't about nostalgia
+swap:
+  keep:
+  - 춤 동작
+  - 곡
+  change:
+  - 대상 자막
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 포켓몬 추억 소재 컷에 곡 도입 1~2초만 원음으로 얹고 컷을 곡 박에 맞춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 포켓몬 공식 영상과 음원이라 저작권은 닌텐도와 포켓몬에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 나나히라(보컬)
+  - 카리야 히토미
+  - 칸타로
+  - 엔하이픈(콜라보)
+  works:
+  - 포켓몬스터
+  - Pokémon Day 2024 영상
+  - 블루 아카이브(2차 창작)
+  situations:
+  - 귀여움
+  - 신남
+  - 댄스 챌린지
+  - 친구
+  - 포켓몬
+  - 숏폼 안무
+  see:
+  - 포켓몬
+  - 춤
+  - 만화 캐릭터
+  topic:
+  - 애니·만화
+  - 춤
+  from:
+  - 포켓몬스터
+  - 포켓몬
+  find:
+  - 포켓몬 춤
+  - 스타팅 포켓몬
+  - 포켓몬데이
+  - 단체 댄스
+  - 애니 캐릭터 춤
+  - 간단한 안무
+  - 귀여운 포켓몬
+  - 트레이너 춤
+variants:
+- text: 저랑 같이 포케댄스 출 만붕이 구함
+  note: 디시 만화 갤러리 글 제목, 포케댄스 영상을 올리며 같이 출 사람을 찾는 농담
+  src: https://gall.dcinside.com/board/view/?id=comic_new6&no=7426808
+  best: true
+  text_en: Looking for a 만붕이 (manga gallery user) to do 포케댄스 (POKÉDANCE) with me
+  note_en: DC manga gallery post title
+- text: POKÉDANCE ENHYPEN
+  note: 엔하이픈이 공식 콜라보해 포켓몬 공식 채널에 올라간 영상
+  src: https://namu.wiki/w/POK%C3%89DANCE
+  use: false
+- text: 블루 아카이브 캐릭터로 치환한 2차 창작 영상
+  src: https://namu.wiki/w/POK%C3%89DANCE
+  use: false
+- text: 맨 처음 4마디만 쓰는 밈 사용
+  note: 밈으로서는 맨 처음 4마디가 주로 사용됨(검지 번갈아 찌르며 엉덩이 튕기는 단조로운 안무)
+  src: https://namu.wiki/w/POK%C3%89DANCE
+  use: false
+- text: 로하 포케댄스 귀여웡
+  note: 디시 키즈나 아이 갤러리 글 제목, 버튜버가 포케댄스를 춘 걸 보고
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kizunaai&no=13448420
+  text_en: Roha's 포케댄스 (POKÉDANCE) is so cute
+  note_en: DC Kizuna AI gallery title, on a VTuber's dance

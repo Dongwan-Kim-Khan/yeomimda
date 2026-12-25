@@ -1,0 +1,139 @@
+id: dormammu-georaereul-hareowatda
+name:
+  ko: 도르마무! 거래를 하러 왔다
+  en: Dormammu, I've come to bargain
+aliases:
+- 도르마무
+- 도르마무 거래
+- 도르마무하다
+- I've come to bargain
+kind: scene
+origin:
+  region: kr
+  source: 영화 닥터 스트레인지 (마블)
+  year: null
+  who: 닥터 스트레인지 → 도르마무
+  line: 도르마무! 거래를 하러 왔다.
+  look: 스트레인지가 죽을 때마다 시간을 되돌려 같은 말을 반복하는 장면. 자막은 같은 문장을 계속 반복하는 형태.
+  verified: checked
+  src: https://namu.wiki/w/%EB%8F%84%EB%A5%B4%EB%A7%88%EB%AC%B4
+  src2: https://footsell.com/g2/bbs/board.php?bo_table=m34&wr_id=399389
+fetch:
+  query:
+  - 도르마무 거래를 하러 왔다
+  - Dormammu I've come to bargain
+  urls:
+  - url: https://www.youtube.com/watch?v=DCrFkaZL254
+    start: '0:36.9'
+    end: '0:42.5'
+    note: Marvel Entertainment — 닥터 스트레인지가 도르마무에게 처음 거래를 하러 왔다고 말하는 장면(영어 원음)
+  local: null
+meaning: 원하는 답이 나올 때까지 끈질기게 반복하기
+explain: 마블 영화 '닥터 스트레인지'에서 주인공이 죽을 때마다 시간을 되돌려 악당 도르마무에게 같은 말을 건네는 대사다. 상대가 질려서 들어줄 때까지 버티는 상황을 뜻하고, 게임에서는 저장과
+  불러오기를 거듭하는 것도 가리킨다. 될 때까지 다시 들이밀 때 쓴다.
+meaning_en: Repeating the same ask until you get the answer you want.
+emotion:
+- 끈질김
+- 반복
+- 웃김
+use_when:
+- 교수님께 성적 정정 메일을 세 번째 보낼 때
+- 수강 신청 실패 창에서 새로고침을 백 번 누를 때
+- 중고 거래에서 천 원만 깎아 달라고 다섯 번 물을 때
+- 치킨 시키자고 룸메이트 방문을 또 두드릴 때
+use_when_en:
+- When you email the professor about your grade a third time
+- When you hit refresh a hundred times at course registration
+- When you ask five times for a small discount on a used item
+- When you knock on your roommate's door again about chicken
+avoid:
+- 실제 판매자에게 흥정 대신 장난 문자로 시간 낭비
+avoid_en:
+- Wasting a real seller's time with prank messages instead of haggling
+swap:
+  keep:
+  - '''도르마무! 거래를 하러 왔다.'' 반복'
+  change:
+  - 거래 대상(원하는 것)
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 같은 등장 컷을 세 번 이어 붙이며 점점 짧게 자르고, 자막은 같은 문장을 그대로 반복한다.
+  example:
+    situation: AI에게 열 번째 같은 요청
+    text: 챗지피티! 거래를 하러 왔다.
+    situation_en: Tenth same request to AI
+    text_en: ChatGPT! I've come to bargain.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면과 음성은 저작권이 마블과 디즈니에 있어요. 대사를 자막이나 합성 음성으로 반복하는 건 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 닥터 스트레인지
+  - 도르마무
+  works:
+  - 닥터 스트레인지
+  - MCU
+  situations:
+  - 반복
+  - 끈질김
+  - 흥정
+  - 재시도
+  - 리셋
+  see:
+  - 마법사
+  - 망토
+  - 얼굴
+  topic:
+  - 영화
+  - 게임
+  - 말투·대사
+  from:
+  - 닥터 스트레인지
+  - 마블
+  - MCU
+  find:
+  - 죽고 되돌려 같은 말 반복
+  - 끈질기게 반복
+  - 시간이 반복되는 장면
+  - 될 때까지 다시 함
+  - 세이브 로드 반복
+  - 상대가 질릴 때까지
+  - 마블 대사
+  - 같은 말 계속 하기
+variants:
+- text: 도르마무! 거래를 하러왔다! / 제발 5성시즌카드들 보관함 없다고 조합에 처박기 전으로 되돌려줘!
+  note: 컴투스프로야구 갤러리 글 제목+본문, 게임에서 실수하기 전으로 되돌리고 싶을 때(2026-12-16)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=cpyv22&no=1676953
+  text_en: Dormammu! I've come to bargain! / Please take me back to before I dumped my 5-star season cards into
+    fusion!
+  note_en: Com2uS Pro Baseball gallery post; undoing a mistake (2026-12-16)
+- text: 도르마무 거래를 하러왔다! (중고거래 문자)
+  note: 중고나라 판매글에 이 문자를 보내고 잠수한 사례를 올린 풋셀 Q&A 글(2018-06-11)
+  src: https://footsell.com/g2/bbs/board.php?bo_table=m34&wr_id=399389
+  text_en: 도르마무 거래를 하러왔다! (Dormammu, I've come to bargain!) (secondhand-deal text)
+  note_en: 'Q&A post: someone texted this to a seller and vanished (2018)'
+- text: 도르마무..거래를 하러왔다.. 켠왕 끝판 보스 누가 이기나보자 진짜...하!!
+  note: 게임 끝판 보스를 깰 때까지 계속 도전하는 영상 제목
+  src: https://www.youtube.com/watch?v=YqkLbziI568
+  text_en: Dormammu.. I've come to bargain.. final boss, let's see who wins, seriously...ha!!
+  note_en: 'video title: retrying a final boss until it''s beaten'
+- text: 도르마무! 거래를 하러왔다!! [슬더스2]
+  note: 게임을 될 때까지 다시 하는 영상 제목
+  src: https://www.youtube.com/watch?v=u1857VB8P6A
+  best: true
+  text_en: 도르마무! 거래를 하러왔다 (Dormammu, I've come to bargain)!! [Slay the Spire 2]
+  note_en: Title of a video retrying a game until it works

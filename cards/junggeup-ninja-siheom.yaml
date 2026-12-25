@@ -1,0 +1,115 @@
+id: junggeup-ninja-siheom
+name:
+  ko: 중급 닌자 시험
+  en: Chunin Exam (Narutoverse Cheating Exam)
+aliases:
+- 온 세상이 중급닌자 시험장
+- 중급닌자 선발 시험 제1시험
+kind: line
+origin:
+  region: kr
+  source: 만화 〈나루토〉 1부 중급닌자 시험 편 제1시험
+  year: null
+  who: 모리노 이비키 (시험 감독관)
+  line: null
+  look: 수험생들이 사륜안·백안·벌레 같은 온갖 술법으로 몰래 답을 베끼는 필기시험 장면
+  verified: web
+  src: https://novawiki.app/%EC%A4%91%EA%B8%89%EB%8B%8C%EC%9E%90%EC%8B%9C%ED%97%98
+  src2: https://m.inews24.com/v/2026686
+fetch:
+  query:
+  - 나루토 중급닌자 시험 1차
+  - 중급닌자 시험 컨닝
+  urls: []
+  local: null
+meaning: 실력 대신 안 들키고 컨닝하는 솜씨로 갈리는 시험을 비꼬는 말
+explain: 〈나루토〉 1부 제1시험은 풀기 어려운 문제를 내고 들키지 않는 부정행위로 정보 수집 능력을 보는 시험이었다. 2026년 11월 AI 시험 부정행위 논란 뒤 현실 시험 대책을 비꼬는 말로
+  다시 퍼졌다. 허술한 시험이나 꼼수가 판치는 경쟁을 풍자할 때 쓴다.
+meaning_en: Referring to Naruto's first Chunin Exam, where cheating undetected was the real test; revived in Nov
+  2026 to satirize AI exam cheating.
+emotion:
+- 풍자
+- 냉소
+- 황당
+use_when:
+- 온라인 오픈북 시험이 사실상 누가 검색·AI를 잘 쓰나 대결이 됐을 때
+- 과제·면접 평가 기준이 허술해서 꼼수 쓰는 사람이 유리해 보일 때
+- 자격증 시험이나 학교 시험 부정행위 뉴스에 어이없을 때
+- 규칙은 엄격한데 단속이 따라가지 못하는 대회를 볼 때
+use_when_en:
+- When an online open-book exam turns into a contest of who prompts AI fastest
+- When loose grading rules make shortcuts seem more rewarding than studying
+- When reacting to news about cheating scandals on major exams
+- When a competition has strict rules on paper that nobody can enforce
+avoid:
+- 특정 수험생이나 학교를 부정행위자로 지목해 조롱하는 영상
+- 실제 컨닝 방법을 소개하거나 권하는 콘텐츠
+avoid_en:
+- Accusing specific students or schools of cheating
+- Showing or encouraging actual ways to cheat on exams
+swap:
+  keep:
+  - 컨닝이 사실상 능력 평가가 된 아이러니
+  change:
+  - 수능·온라인 시험·과제 같은 평가 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 허술한 시험 규칙 화면 뒤에 1~2줄 자막으로 띄우면 맥락이 바로 산다.
+  example:
+    situation: 교수님이 비대면 시험을 오픈북+캠 없음으로 공지했을 때
+    text: 이거 완전 중급 닌자 시험 아니냐
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-11
+risk:
+  level: low
+  note: 작품 설정을 빗댄 말이라 글로 쓰기엔 무리가 없고, 원작 장면을 쓸 때만 저작권을 챙기면 돼요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 모리노 이비키
+  - 우즈마키 나루토
+  - 우치하 사스케
+  works:
+  - 나루토
+  situations:
+  - 시험
+  - 부정행위
+  - 풍자
+  - AI
+  see:
+  - 시험장
+  - 수험생
+  - 부정행위
+  topic:
+  - 애니·만화
+  - 뉴스
+  - 말투·대사
+  from:
+  - 나루토
+  find:
+  - 안 들키면 장사 시험
+  - AI 안경 수능 밈
+  - 나루토 필기시험 컨닝
+  - 온 세상이 시험장
+variants:
+- text: 중급닌자시험 보라고?
+  note: 아이뉴스24 2026년 11월 기사 제목
+  src: https://m.inews24.com/v/2026686
+  text_en: Are we supposed to take the Chunin Exams?
+  note_en: Headline of a November 2026 iNews24 article
+- text: 온 세상이 중급닌자 시험장이 돼버렸다
+  note: 아이뉴스24 기사에 인용된 누리꾼 반응
+  src: https://m.inews24.com/v/2026686
+  text_en: The whole world has turned into a Chunin Exam hall
+  note_en: Netizen reaction quoted in iNews24

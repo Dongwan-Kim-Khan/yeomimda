@@ -1,0 +1,137 @@
+id: spooky-scary-skeletons
+name:
+  ko: 스푸키 스캐리 스켈레톤
+  en: Spooky Scary Skeletons
+aliases:
+- Spooky Scary Skeletons
+- 해골 춤 밈
+- The Skeleton Dance 합성
+- 스푸키 스케리 스켈레톤즈
+- Living Tombstone 리믹스
+kind: sound
+origin:
+  region: global
+  source: Andrew Gold의 노래(1996). The Living Tombstone의 빠른 리믹스에 1929년 디즈니 애니메이션 'The Skeleton Dance'를 얹은 영상으로 유명
+  year: 1996
+  who: Andrew Gold / The Living Tombstone
+  line: null
+  look: 해골이 춤추는 1929 디즈니 애니메이션에 이 노래 얹음
+  verified: web
+  src: https://namu.wiki/w/Spooky%20Scary%20Skeletons
+fetch:
+  query:
+  - spooky scary skeletons remix
+  urls:
+  - url: https://www.youtube.com/watch?v=q6-ZGAGcJrk
+    start: '0:06.5'
+    end: '0:18.5'
+    note: The Living Tombstone(공식) — The Living Tombstone 공식 'Spooky Scary Skeletons (Remix) - Extended Mix'.
+  local: null
+meaning: 핼러윈 분위기 BGM 밈
+explain: Andrew Gold의 1996년 노래를 빠르게 리믹스해 1929년 디즈니 애니메이션의 해골 춤에 얹은 밈. 핼러윈 분위기를 낼 때 배경 음악으로 쓴다.
+meaning_en: A Halloween-mood BGM meme.
+emotion:
+- 핼러윈
+- 신남
+- 으스스
+use_when:
+- 핼러윈 영상 BGM
+- 해골 소재
+- 할로윈 파티에서 분장한 친구들이 몰려들 때
+- 밤에 해골 장식이 가득한 거리를 걸을 때
+- 엑스레이를 보며 내 뼈 모양을 구경할 때
+use_when_en:
+- Halloween video BGM
+- Skeleton themes
+- When friends in costumes show up at a Halloween party
+- When you walk a night street full of skeleton decorations
+- When you look at an x-ray of your own bones
+avoid:
+- 곡 원본을 길게 깔기(리믹스 포함 음원 권리)
+- 핼러윈이 아닌 시기에 맥락 없이 쓰기
+- 학교·공모전 제출 영상
+avoid_en:
+- Playing the original song at length (rights, remixes included)
+- Using it with no context outside Halloween season
+- School or contest videos
+swap:
+  keep:
+  - 리믹스 리듬
+  change:
+  - 해골 대상
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 해골·핼러윈 소재 컷에 리믹스 리듬을 첫 박에 맞춘다. 원음 -12~-6dB. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 리믹스를 포함한 음원에 권리가 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - Andrew Gold
+  - The Living Tombstone
+  works:
+  - The Skeleton Dance(1929, 디즈니 실리 심포니)
+  - Forsaken 쿨키드 추격테마
+  - Doom By Fate
+  situations:
+  - 할로윈
+  - 해골
+  - 으스스
+  - 춤
+  - 해골 등장
+  - 2000년대 인터넷
+  - 오싹
+  see:
+  - 해골
+  - 춤
+  topic:
+  - 노래
+  - 춤
+  - 영어권 밈
+  from:
+  - 디즈니
+  find:
+  - 해골이 춤춤
+  - 핼러윈 노래
+  - 옛날 흑백 애니
+  - 뼈다귀 춤
+  - 으스스한 노래
+  - 해골 군무
+  - 핼러윈 배경음악
+variants:
+- text: 사신 스푸키 스켈레톤만 부르나ㅋㅋㅋ
+  note: 디시 버튜버 갤 글 제목, 방송에서 이 노래만 계속 부르는 걸 보고
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kizunaai&no=13357603
+  best: true
+  text_en: Does Sasin only sing Spooky Skeletons lol
+  note_en: DC VTuber gallery title; a streamer keeps singing it
+- text: spooky scary stone
+  note: 유튜브 쇼츠 제목, 해골 대신 돌을 넣은 패러디
+  src: https://www.youtube.com/shorts/y1JIoaqDBDU
+  note_en: 'YouTube Shorts title: parody with a rock for the skeleton'
+- text: The Living Tombstone 리믹스
+  note: 유명한 리믹스 버전(원본 영상은 만든 사람이 지웠음)
+  src: https://namu.wiki/w/Spooky%20Scary%20Skeletons
+  use: false
+- text: 로블록스 Team c00lkidd 테마
+  note: 해커 그룹 모티브 캐릭터(Forsaken 쿨키드, Doom By Fate C000lkidd) 추격 테마에 리믹스로 들어감
+  src: https://namu.wiki/w/Spooky%20Scary%20Skeletons
+  use: false
+- text: Spooky Scary Bandicoots
+  note: 유튜브 영상 제목, 게임 캐릭터를 이 곡에 맞춰 춤추게 한 편집
+  src: https://www.youtube.com/watch?v=6Cpck4h6KRA
+  note_en: 'YouTube video title: game character dancing to the song'

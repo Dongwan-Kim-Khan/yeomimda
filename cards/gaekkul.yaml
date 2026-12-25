@@ -1,0 +1,103 @@
+id: gaekkul
+name:
+  ko: 개꿀
+  en: Gaekkul (Sweet Deal / Huge Win)
+aliases:
+- 개꿀띠
+kind: line
+origin:
+  region: kr
+  source: 온라인 게임·군대·일상 속어
+  year: null
+  who: null
+  line: 개꿀
+  look: 별다른 노력 없이 큰 이득이나 편한 상황을 만났을 때 내뱉는 짧은 감탄사
+  verified: web
+  src: https://namu.wiki/w/%EA%B0%9C%EA%BF%80
+  src2: https://www.hani.co.kr/arti/opinion/column/687816.html
+fetch:
+  query:
+  - 개꿀 뜻
+  - 개꿀 유래
+  urls: []
+  local: null
+meaning: 수고 없이 뜻밖의 큰 이득을 봤을 때 쓰는 감탄사
+explain: 강조하는 접두사 '개-'에 좋은 것을 뜻하는 속어 '꿀'을 붙인 말이다. 별로 애쓰지 않았는데 뜻밖에 큰 이득이나 편한 상황을 얻었을 때 감탄사처럼 쓴다. 군대에서 편한 일을 맡았을 때처럼
+  운이 좋다고 느낄 때 쓴다.
+meaning_en: A Korean slang exclamation combining the intensifier 'gae-' and 'kkul' (honey), used when getting an
+  effortless win or unexpectedly easy deal.
+emotion:
+- 신남
+- 만족
+- 안도
+- 운 좋음
+use_when:
+- 전공 필수 수업이 갑자기 휴강 공지로 떴을 때
+- 꿀알바 자리를 찾아 생각보다 훨씬 덜 힘들었을 때
+- 게임에서 상대 실수로 손쉽게 이겼을 때
+- 할인 쿠폰이 중복 적용돼 반값으로 결제했을 때
+use_when_en:
+- When a mandatory lecture gets suddenly canceled
+- When a part-time shift turns out way easier than expected
+- When an opponent blunders and hands you an easy game win
+- When discount coupons stack and cut your checkout price in half
+avoid:
+- 어르신이나 직장 상사 앞에서의 공식 보고
+- 비속어 접두사 '개-'가 어울리지 않는 공공 안내문·아동 콘텐츠
+avoid_en:
+- Formal reports in front of elders or bosses
+- Public notices or kids' content where the slang intensifier 'gae-' feels too coarse
+swap:
+  keep:
+  - 짧고 시원한 감탄 톤
+  - 노력 대비 큰 이득의 기쁨
+  change:
+  - 뒤에 붙는 말(개꿀잼, 개꿀알바, 개꿀띠)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 강조할 때 짧은 팝 효과음과 함께 화면 한가운데 굵게 띄우면 만족감이 잘 전달된다.
+  example:
+    situation: 팀플 발표 준비가 덜 됐는데 갑자기 다음 주로 밀렸을 때
+    text: 와 이건 진짜 개꿀이다
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 흔한 속어라 저작권 걱정은 없지만, 비속어 느낌의 접두사가 있어 공식 자리에선 조심해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 이득
+  - 운 좋음
+  - 휴강
+  - 꿀알바
+  see:
+  - 텍스트
+  - 자막
+  - 채팅창
+  - 벌꿀 아이콘
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  - 군대
+  - 인터넷 문화
+  from:
+  - 온라인 커뮤니티
+  find:
+  - 노력 없이 이득 봤을 때 쓰는 말
+  - 개이득 비슷한 말
+  - 편한 보직 알바 감탄사
+  - 개꿀띠 원말

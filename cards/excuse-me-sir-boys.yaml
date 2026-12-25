@@ -1,0 +1,147 @@
+id: excuse-me-sir-boys
+name:
+  ko: Excuse Me Sir (더 보이즈 AI 편집)
+  en: Excuse Me Sir
+aliases:
+- 익스큐즈 미 써
+- Charlie's Inferno 밈
+- 0 pages read 0 episodes watched LARP is free
+- LARP is free
+- 더 보이즈 Excuse Me Sir
+- Charlie's Inferno
+kind: scene
+origin:
+  region: global
+  source: 틱톡커 @timandmichael4의 2026-05-05 영상, 드라마 '더 보이즈' 정지화상 편집
+  note: That Handsome Devil 〈Charlie's Inferno〉를 삽입.
+  year: 2026
+  who: '@timandmichael4 (편집자)'
+  line: Excuse me sir
+  look: 어둡고 칙칙한 원작 장면의 야외 배경이 전부 화창한 푸른 하늘로 바뀌고 발랄한 노래가 깔림. 하늘 보며 미소 짓는 빌리 부처 썸네일
+  verified: checked
+  src: https://namu.wiki/w/Excuse%20Me%20Sir
+fetch:
+  query:
+  - Excuse me sir 밈 Charlie's Inferno
+  - The Boys Excuse me sir edit
+  - 익스큐즈 미 써 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=3zB1mFvVdgo
+    start: '0:05.0'
+    end: '0:17.0'
+    note: '''CHARLIE''S INFERNO (EXCUSE ME SIR) [BEST PART + TIKTOK VERSION]''(3분 18초, 2026-05-28). 더 보이즈 만화 컷과
+      타이포 애니메이션을 이어 붙인 편집. 틱톡 원본(@timandmichael4)은 유튜브에서 못 찾음.'
+  - url: https://www.youtube.com/watch?v=UbR_cocya4Q
+    start: null
+    end: null
+    note: That Handsome Devil - Charlie's Inferno 팬 비디오(3:46), 음원용. 틱톡 원본 편집은 못 찾음.
+  local: null
+meaning: 어두운 장면을 화창하고 발랄하게 바꾼 편집
+explain: 2026년 5월 틱톡에서 드라마 '더 보이즈' 장면의 배경을 파란 하늘로 바꾸고 밝은 노래를 얹은 영상이 퍼졌고, 노래의 한 구절이 밈 이름이 됐다. 원작을 안 보고 즐긴다는 자조도 따라붙었다.
+  분위기를 엉뚱하게 뒤집을 때 쓴다.
+meaning_en: Re-skinning a grim scene with blue skies and a cheerful song
+emotion:
+- 부조화
+- 웃김
+- 천국 같은
+use_when:
+- 성적 확인 버튼을 누르기 직전의 얼굴을 해맑게 꾸밀 때
+- 월요일 아침 회의실의 무거운 공기를 천국처럼 바꿀 때
+- 안 본 드라마 얘기에 다 아는 척 끼어들었다가 자백할 때
+- 싸우고 말 없는 친구 둘 사진에 꽃밭 배경을 깔 때
+use_when_en:
+- When you brighten up your face right before checking grades
+- When you turn a grim Monday meeting room into heaven
+- When you confess you never watched the show you were discussing
+- When you put a flower field behind two friends not speaking
+avoid:
+- 드라마 영상·음원을 그대로 길게 쓰기(저작권)
+- 원작을 모르는 사람에게 설명 없이 쓰기
+- 진짜 비극을 밝은 노래로 뒤집는 연출
+avoid_en:
+- Long use of the drama footage or music as is (copyright)
+- Using it with no explanation for people who don't know the original
+- Flipping a real tragedy with a cheerful song
+swap:
+  keep:
+  - 푸른 하늘 배경과 발랄한 노래의 대비
+  change:
+  - 편집 대상 장면·작품
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 심각한 표정 컷의 배경만 새파란 하늘로 갈아 끼우고 발랄한 노래를 갑자기 터뜨린다. 음원은 인스타 릴스 앱 안의 것만 쓴다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-05
+risk:
+  level: high
+  note: 드라마 영상과 음원에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - '@timandmichael4(틱톡 편집자)'
+  - 빌리 부처
+  - 홈랜더
+  - 블랙 누아르
+  - That Handsome Devil(Charlie's Inferno)
+  works:
+  - 더 보이즈
+  - Charlie's Inferno
+  situations:
+  - 정체 밝히기
+  - 부조화
+  - 밝은 분위기
+  - 원작 모르고 즐김
+  - LARP
+  - 정지 이미지 애니메이션
+  - 천국 같은 하늘
+  - 드라마 종영
+  see:
+  - 하늘
+  - 노래
+  - 남자
+  topic:
+  - 드라마
+  - 노래
+  - 인터넷 문화
+  - 영어권 밈
+  from:
+  - 더 보이즈
+  - The Boys
+  find:
+  - 어두운 장면에 밝은 노래
+  - 푸른 하늘로 바꾼 영상
+  - 분위기 정반대
+  - 웃으며 하늘 보는 남자
+  - 원작 안 보고 아는 척
+  - 부조화 편집
+  - 틱톡 편집 영상
+  - 발랄한 노래 깔기
+variants:
+- text: Excuse Me Sir But It's Family Guy 😧
+  note: 유튜브 영상 제목, 같은 노래·장면 구성을 패밀리 가이 장면으로 바꿔 편집
+  src: https://www.youtube.com/watch?v=ekrkAol_g_M
+  best: true
+  note_en: 'YouTube video title: same song/edit with Family Guy scenes'
+- text: 읽은 페이지 수 0 본 에피소드 수 0 하지만 LARP는 공짜
+  note: 원작을 모르고 즐기는 자조 댓글(영문 원문 '0 pages read 0 episodes watched LARP is free'); 원본·패러디 영상 댓글로 계속 달림
+  src: https://namu.wiki/w/Excuse%20Me%20Sir
+  text_en: 0 pages read, 0 episodes watched, but LARP is free
+  note_en: Self-mocking comment by people who don't know the original
+- text: Excuse Me Sir 패러디(하프라이프·마인크래프트·마리오·소닉·FNAF 등 다른 작품 애니메이션 버전)
+  note: 패러디·커버·리믹스 제목들
+  src: https://namu.wiki/w/Excuse%20Me%20Sir
+  use: false
+- text: 'excuse me sir acapella🗣 #excusemesir #acapella #memes #popular #hoyoverse'
+  note: 유튜브 쇼츠 제목, 밈 노래를 입으로 부른 아카펠라 커버
+  src: https://www.youtube.com/watch?v=BIkMdLSGUvo
+  note_en: 'YouTube Shorts title: a cappella cover of the meme song'

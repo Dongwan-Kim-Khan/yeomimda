@@ -1,0 +1,120 @@
+id: hmh-gmg
+name:
+  ko: HMH / GMG (하면 해, 가면 가)
+  en: HMH / GMG (if I do, I do / if I go, I go)
+aliases:
+- 하면 해
+- 가면 가
+- 하면 함
+- 가면 감
+- HMH GMG
+kind: line
+origin:
+  region: kr
+  source: NCT 재현이 팬 소통 앱(버블)에서 하던 말이 HMH·GMG로 줄어 유행
+  note: 웹예능 '전과자'와 '돌박2일'에 나오면서 더 널리 알려졌다.
+  year: 2025
+  who: NCT 재현 / 팬들
+  line: 하면 해(HMH), 가면 가(GMG)
+  look: null
+  verified: web
+  src: https://maily.so/trendaword/posts/8mo5p91nz9p
+  src2: https://gogumafarm.kr/%ec%9d%b8%ea%b8%b0-%eb%b0%88-%ec%95%8c%eb%a9%b4-%ed%95%98%eb%a3%b0%eb%9d%bc%eb%9d%bc-%eb%82%a0%ec%95%84%ec%84%9c-%ea%b6%81%ec%a0%84%ec%9c%bc%eb%a1%9c-%ea%b0%88-%ec%88%98%eb%8f%84-%ec%9e%88%ec%96%b4/
+fetch:
+  query:
+  - HMH 하면 해 뜻
+  - GMG 가면 가 밈
+  - 재현 하면 해
+  urls: []
+  local: null
+meaning: '''하면 해, 가면 가''로 무엇이든 덤덤히 받는 말'
+explain: NCT 재현이 팬 소통 앱 버블에서 자주 하던 말이 HMH·GMG로 줄어 2025년 6월 무렵 퍼졌다. 하게 되면 하고 가게 되면 간다는 뜻이다. 제안을 쿨하게 받거나 쌓인 일을 일단
+  해치우자고 마음먹을 때 쓴다.
+meaning_en: '''If it''s on, I do it; if we go, I go'' — a calm yes to anything'
+emotion:
+- 쿨함
+- 체념
+- 위로
+use_when:
+- 친구가 지금 당장 바다 보러 가자고 단톡방에 던졌을 때
+- 과제 세 개와 알바가 겹친 주를 앞두고 마음을 다잡을 때
+- 무서운 자전거 내리막 앞에서 눈 딱 감고 페달을 밟을 때
+- 사장님이 주말에 대타를 뛰어 줄 수 있냐고 물었을 때
+use_when_en:
+- When a friend says 'let's go see the sea right now'
+- When three assignments and shifts land in the same week
+- When you face a scary downhill on your bike and just pedal
+- When your boss asks you to cover a weekend shift
+avoid: []
+swap:
+  keep:
+  - HMH·GMG 영문 초성 표기
+  change:
+  - 앞말(여름 다이어트 HMH, 오늘 알바 GMG)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 할 일 목록이 쌓이는 컷 뒤에 'HMH' 세 글자를 화면 가운데 크게 찍고 바로 일을 시작하는 컷으로 넘긴다.
+  example:
+    situation: 기말 과제 언제 하냐는 말에
+    text: HMH(하면 해)
+    situation_en: Asked when I'll do my final assignment
+    text_en: HMH (if I do it, I do it)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-06
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - NCT 재현
+  works:
+  - NCT 버블
+  - 전과자
+  - 돌박2일
+  situations:
+  - 할 일
+  - 약속
+  - 쿨함
+  - 체념
+  - 용기
+  - 대답
+  see:
+  - 자막
+  topic:
+  - 줄임말·신조어
+  - 아이돌
+  - 말투·대사
+  from:
+  - NCT
+  - 전과자
+  find:
+  - 하면 한다 가면 간다
+  - 쿨하게 받아치는 대답
+  - 할 일 많을 때 위로
+  - 일단 하면 된다
+  - 질문에 쿨한 대답
+  - 하면 해 가면 가
+  - 담백한 대답
+  - 가면 가는 거지
+variants:
+- text: 여름 다이어트 HMH! / 오늘 알바 GMG.
+  note: 뉴스레터 트렌드어워드 410호에 실린 예
+  src: https://maily.so/trendaword/posts/8mo5p91nz9p
+  best: true
+  text_en: Summer diet HMH (if I do, I do)! / Today's part-time shift GMG (if I go, I go).
+  note_en: Example from the Trend A Word newsletter, no. 410
+- text: HMH(하면 함) & GMG(가면 감)
+  note: 고구마팜 2025-06 표기
+  src: https://gogumafarm.kr/%ec%9d%b8%ea%b8%b0-%eb%b0%88-%ec%95%8c%eb%a9%b4-%ed%95%98%eb%a3%b0%eb%9d%bc%eb%9d%bc-%eb%82%a0%ec%95%84%ec%84%9c-%ea%b6%81%ec%a0%84%ec%9c%bc%eb%a1%9c-%ea%b0%88-%ec%88%98%eb%8f%84-%ec%9e%88%ec%96%b4/
+  use: false

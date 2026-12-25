@@ -1,0 +1,142 @@
+id: haha-inyeoseok
+name:
+  ko: 하하하 이녀석 하하하
+  en: '"Hahaha, you rascal, hahaha"'
+aliases:
+- 이녀석 하하하
+kind: image
+origin:
+  region: kr
+  source: 일본 만화 『소노다 삼국지』 속 조조·사마의 장면 짤방
+  year: null
+  who: 조조·사마의(만화 캐릭터)
+  line: 하하하 이녀석 하하하
+  look: '만화 컷: 한 인물이 "이 녀석 하하하", 옆 인물이 "하하하" 하며 웃는 어색한 대화.'
+  verified: web
+  src: https://namu.wiki/w/%ED%95%98%ED%95%98%ED%95%98%20%EC%9D%B4%EB%85%80%EC%84%9D%20%ED%95%98%ED%95%98%ED%95%98
+  src2: https://bbs.ruliweb.com/hobby/board/300110/read/15428931
+fetch:
+  query:
+  - 하하하 이녀석 하하하 짤
+  - 소노다 삼국지 조조 사마의
+  urls: []
+  local: null
+template:
+  url: https://lh3.googleusercontent.com/-XyLRo7b6ZpE/Wq4Ulc3Ho3I/AAAAAAABtMk/u5ayN-8wa8gOHzCAhhQZCTkM18Z-Vv4QwCHMYCw/s0/a3ed84649715a7a4105aac65642640887a1f8e57.gif
+  page: https://namu.wiki/w/%ED%95%98%ED%95%98%ED%95%98%20%EC%9D%B4%EB%85%80%EC%84%9D%20%ED%95%98%ED%95%98%ED%95%98
+  file: cache/_templates/haha-inyeoseok.gif
+  size:
+  - 306
+  - 396
+  blank: false
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 소노다 삼국지 원본 만화 컷(정지 GIF, 짧은 변 306px, 글자 포함). 확인 완료.
+meaning: 헛웃음만 나오는 무안하거나 한심한 상황에 쓰는 짤
+explain: 일본 만화 『소노다 삼국지』에서 사마의가 주군 조조에게 아슬아슬한 농담을 던지고 둘이 웃는 장면이다. 웃고는 있지만 헛웃음만 나올 만큼 무안하거나 한심할 때 쓴다.
+meaning_en: A manga panel of forced laughter, used for awkward or silly moments where all you can do is laugh.
+emotion:
+- 어색
+- 헛웃음
+- 황당
+use_when:
+- 회식에서 던진 농담에 팀장님만 억지로 웃어 줄 때
+- 친구가 시험 범위를 통째로 잘못 외워 왔다고 할 때
+- 조별 과제 팀원이 마감 날에야 주제가 뭐냐고 물을 때
+- 집안일을 돕겠다던 동생이 빨래를 온통 분홍색으로 만들었을 때
+use_when_en:
+- When only your boss forces a laugh at your joke
+- When a friend says they studied the wrong chapters for the exam
+- When a teammate asks what the topic is on deadline day
+- When your helpful sibling turns all the laundry pink
+avoid:
+- 만화 원본 컷을 출처 없이 상업 영상에 쓰기
+avoid_en:
+- Using original comic panels in commercial videos without credit
+swap:
+  keep:
+  - 한 컷 속 두 사람이 웃는 구도
+  - '"하하하 이녀석 하하하" 문구'
+  change:
+  - 만화 대신 직접 그린 인물
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 실수가 드러난 컷 바로 뒤에 짤을 2초 띄우고 '하하하'만 크게 얹는다. 만화 컷은 직접 그려 쓴다.
+  example:
+    situation: 교수님 농담에 반응해야 하는데 침묵하는 강의실
+    text: 하하하 이녀석 하하하
+    situation_en: Silent classroom after the professor's joke
+    text_en: Hahaha, you rascal, hahaha
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 일본 출판사에 저작권이 있는 만화 컷이라, 직접 그린 컷으로 바꾸는 걸 권해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 조조
+  - 사마의
+  works:
+  - 소노다 삼국지
+  situations:
+  - 헛웃음
+  - 어색한 농담
+  - 황당
+  - 무안한 상황
+  see:
+  - 만화
+  - 남자 두 명
+  - 웃는 얼굴
+  topic:
+  - 애니·만화
+  - 표정 짤
+  - 인터넷 문화
+  from:
+  - 소노다 삼국지
+  find:
+  - 어색하게 웃는 만화
+  - 헛웃음 나는 상황
+  - 한심한 상황 반응
+  - 이 녀석 하하하
+  - 무안할 때 짤
+  - 어이없어서 웃음
+  - 웃고 넘기는 장면
+  - 옆에서 같이 웃는 컷
+variants:
+- text: 하하하 이녀석 포켓몬을 한 종류밖에 안 키우잖아?
+  note: 인벤 글 제목, 한심한 상황에 짤 대사를 붙임
+  src: http://www.inven.co.kr/board/webzine/2097/1316084
+  best: true
+  text_en: 하하하 이녀석 (hahaha, you rascal), you only raise one kind of Pokémon?
+  note_en: Inven post title; the image line on a pathetic situation
+- text: 이 사람이!
+  note: 정발판에서 조조 대사가 이렇게 번역됨
+  src: https://namu.wiki/w/%ED%95%98%ED%95%98%ED%95%98%20%EC%9D%B4%EB%85%80%EC%84%9D%20%ED%95%98%ED%95%98%ED%95%98
+  use: false
+- text: 이녀석! 하하하! / 하하하!
+  note: 소노다 삼국지 원문 대사 컷
+  src: https://namu.wiki/w/%ED%95%98%ED%95%98%ED%95%98%20%EC%9D%B4%EB%85%80%EC%84%9D%20%ED%95%98%ED%95%98%ED%95%98
+  use: false
+- text: 하하하 수리비 너 이녀석 하하하
+  note: 인벤 히어로즈 게시판 글 제목, 수리비를 보고 헛웃음
+  src: http://www.inven.co.kr/board/heroes/2034/347863
+  text_en: Hahaha, repair bill, you rascal, hahaha
+  note_en: Inven Heroes board title; a hollow laugh at a repair bill
+- text: 카쿠 이녀석 하하하
+  note: 인벤 퍼즐앤드래곤 게시판 글 제목, 이름을 넣어 씀
+  src: http://www.inven.co.kr/board/pad/3310/385994
+  text_en: 카쿠 이녀석 하하하 (Kaku, you rascal, hahaha)
+  note_en: Inven Puzzle & Dragons board title; with a name put in

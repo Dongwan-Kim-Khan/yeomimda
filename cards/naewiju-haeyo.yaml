@@ -1,0 +1,127 @@
+id: naewiju-haeyo
+name:
+  ko: 내 위주로 해
+  en: Do It Around Me
+aliases:
+- 내 위주로 하라고
+- 야 야 내 위주로
+- 박명수 내 위주
+- 유재석 박명수 흉내
+kind: line
+origin:
+  region: kr
+  source: 무한도전 (MBC)
+  year: null
+  who: 박명수
+  line: 내 위주로 해
+  look: 박명수가 자기 위주로 진행하라고 외치는 상황
+  verified: checked
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%20%EC%96%B4%EB%A1%9D
+fetch:
+  query:
+  - 박명수 내 위주로 해
+  urls:
+  - url: https://www.youtube.com/watch?v=7xwX7TgG9NU
+    start: '4:24.7'
+    end: '4:31.3'
+    note: '오분순삭(공식) — 무한도전 박명수 주인공병 모음 중 녹화 전 주문 장면. 자막 대사: "저기 내 위주로 하고 내 위주로, 프로필도 좋아요. 내 위주로 좀 찍어주고 게스트 신경 쓰지
+      마"'
+  local: null
+meaning: 자기중심 진행 요구
+explain: 〈무한도전〉에서 박명수가 자기 위주로 진행하라고 외친 대사. 모든 걸 자기에게 맞추라고 요구하는 사람에게 쓴다.
+meaning_en: '"Make it about me" — demanding everything revolve around yourself.'
+emotion:
+- 뻔뻔
+- 웃음
+use_when:
+- 자기만 챙기는 사람 장면
+- 조별 모임 시간을 자기 일정에만 맞추라고 할 때
+- 단체 여행 메뉴를 자기 입맛대로 정하려는 친구를 볼 때
+- 단체 사진에서 자기가 예쁘게 나온 컷만 고르라고 할 때
+use_when_en:
+- Scenes of someone who only looks out for themselves
+- When someone demands the meeting fit only their schedule
+- When a friend sets the group trip menu to their own taste
+- When someone insists on the shot where only they look good
+avoid:
+- 진짜 팀 작업에서 책임 회피로 쓰기
+- 당당한 어투를 빼고 공손하게 바꿔 쓰기
+- 방송 원음을 길게 쓰기(저작권)
+avoid_en:
+- Using it to dodge responsibility in real teamwork
+- Making it polite and losing the confident tone
+- Long use of the original broadcast audio (copyright)
+swap:
+  keep:
+  - 당당한 어투
+  change:
+  - 없음
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 자기만 챙기는 컷에 당당한 어투로 얹는다. 무음.
+  example:
+    situation: 조별 회의 첫마디
+    text: 내 위주로 해
+    situation_en: First words at the team meeting
+    text_en: Make it about me
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 짧은 대사라 문구만 쓰면 부담이 적어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박명수
+  - 유재석
+  works:
+  - 무한도전
+  - 무한도전 체인지
+  situations:
+  - 자기중심
+  - 분량 욕심
+  - 주인공병
+  - 관심 독차지
+  - 지시
+  - 갑질
+  - 박명수 흉내
+  see:
+  - 아저씨
+  topic:
+  - 예능
+  - 말투·대사
+  - 코미디
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 내 중심으로
+  - 자기 위주 진행
+  - 버럭하는 아저씨
+  - 내 말대로 해
+  - 박명수 버럭
+  - 나 먼저 해줘
+  - 자기중심 요구
+  - 진행 요구
+variants:
+- text: 내위주로 판돌리란 말이야
+  note: 네이트판 글 제목, 판(게시판)을 자기 중심으로 돌리라는 박명수식 억지
+  src: https://pann.nate.com/talk/200080477
+  best: true
+  text_en: I said run this board around me!
+  note_en: 'Nate Pann post title: a Park Myung-soo-style demand'
+- text: 야, 야. 내 위주로 하라고
+  note: 〈무한도전〉 '체인지' 편에서 박명수로 변신한 유재석이 자주 한 말
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%20%EC%96%B4%EB%A1%9D
+  use: false

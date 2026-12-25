@@ -1,0 +1,133 @@
+id: gotgam-challenge
+name:
+  ko: 곶감 챌린지
+  en: null
+aliases:
+- 미안 이제 곶감
+- 곶감챌린지
+- 미안 이제 곧 감
+kind: format
+origin:
+  region: kr
+  source: '''왜요쌤''과 음원 크리에이터 행복한피자빵의 ''곶감 챌린지'' 영상(2026-10-26)'
+  note: 곶감으로 유명한 상주시는 챌린지 릴스를 보내면 지역화폐를 주는 축제 행사를 열었다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/305
+  src2: https://maily.so/trendaword/posts/x1zg6gn3rqg
+fetch:
+  query:
+  - 곶감 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=ERUgWMyYpcM
+    start: '0:00.0'
+    end: '0:15.0'
+    note: 왜요쌤(공식) — 채널 쇼츠 목록에서 찾음(번역 제목 'Dried Persimmon Challenge'). 15초 전체가 챌린지 한 판이라 전체 사용 권장.
+  - url: https://www.youtube.com/watch?v=eC4r4DD4C3E
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=vsxysFo6Xu4
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: '''곧 감''을 과일 ''곶감''으로 바꾼 말장난 노래 춤'
+explain: 2026년 10월 말 왜요쌤이 노래를 만드는 행복한피자빵과 함께 올린 영상이 시작이다. 늦었을 때 보내는 '이제 곧 감'이 곶감이 되고, 단감·홍시로 말장난이 이어진다. 아이돌과 지자체도
+  따라 췄으며, 약속에 늦은 걸 귀엽게 알릴 때 쓴다.
+meaning_en: A short dance challenge to a pun song turning 'sorry, coming soon (got gam)' into 'gotgam' (dried persimmon).
+  Started late Oct 2026; idols and local governments joined.
+emotion:
+- 말장난
+- 경쾌
+use_when:
+- 약속 시간이 지났는데 아직 집일 때
+- 버스를 놓쳐 친구에게 조금만 기다려 달라고 할 때
+- 소개팅에 늦은 걸 웃으며 넘기고 싶을 때
+- 어디냐고 재촉하는 톡이 쌓였을 때
+use_when_en:
+- When it's past meeting time and you're still home
+- When you missed the bus and ask your friend to wait
+- When you want to laugh off being late to a blind date
+- When messages asking where you are pile up
+avoid:
+- 진짜 약속을 어긴 상대에게 변명으로 쓰기
+- 음악 저작권을 확인하지 않고 공모전·광고에 쓰기
+avoid_en:
+- Using it as an excuse to someone whose promise you really broke
+- Contest entries or ads without checking the music copyright
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: '''너 어디야?'' 톡 화면 다음에 곶감을 들이밀며 ''미안, 이제 곶감'' 자막을 띄우고 짧게 춤춘다.'
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-10
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 왜요쌤
+  - 행복한피자빵
+  - 릴리·지우(NMIXX)
+  works:
+  - 윤정아 윤정아 왜요쌤 왜요쌤 챌린지(전작)
+  situations:
+  - 지각
+  - 약속
+  - 말장난
+  - 과일
+  - 춤 챌린지
+  - 지자체 홍보
+  - 지역화폐
+  see:
+  - 곶감
+  - 춤
+  - 손
+  topic:
+  - 틱톡 챌린지
+  - 노래
+  - 음식
+  - 춤
+  find:
+  - 미안 이제 곧 감
+  - 약속 늦을 때 하는 말
+  - 곶감 말장난 노래
+  - 늦는다고 말할 때 춤
+  - 짧은 춤 챌린지
+  - 과일 말장난
+  - 지각 변명 노래
+  - 곧 간다 곶감
+variants:
+- text: 타비도 미안 이제 곶감!
+  note: 버튜버가 챌린지를 따라 한 쇼츠 제목
+  text_en: 'Tabi too: sorry, gotgam now! (pun on ''almost leaving'')'
+  note_en: Title of a VTuber's challenge short
+  src: https://www.youtube.com/shorts/-3sZ5yXAP0Q
+  best: true
+- text: 미안 이제 곶감 🙏🏻
+  note: 걸그룹 NMIXX 공식 채널의 춤 쇼츠 제목
+  text_en: Sorry, gotgam now 🙏🏻
+  note_en: Dance short title on NMIXX's official channel
+  src: https://www.youtube.com/shorts/wk_KNLjprSg
+- text: 미안 이제 곶감😢 이라 하면 단감🍊 지금 이게 몇 시야🕒💢 홍시야?🍊 연시야?🍊
+  note: 감 이름으로 말장난을 이어 간 커버 쇼츠 제목
+  text_en: If you say 'sorry, gotgam now' 😢, I say 'dangam' 🍊 What time is it 💢 Hongsi? Yeonsi? (persimmon puns)
+  note_en: Cover short chaining persimmon-name puns
+  src: https://www.youtube.com/shorts/fi2QaqoeGEE

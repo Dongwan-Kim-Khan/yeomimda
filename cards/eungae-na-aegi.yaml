@@ -1,0 +1,113 @@
+id: eungae-na-aegi
+name:
+  ko: 응애, 나 애기
+  en: Waaah, I'm just a baby
+aliases:
+- 응애 나 아기
+- 응애 나 애기 ○○
+- 응애 맘마줘
+- 응애 나 아기 ○○ 맘마조
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 등 한국 온라인 커뮤니티
+  year: 2020
+  who: 온라인 커뮤니티 이용자
+  line: 응애, 나 애기 ○○
+  look: 다 큰 사람이나 게임 캐릭터가 아기 말투로 조르는 댓글·디시콘 문구
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%91%EC%95%A0%20%EB%82%98%20%EC%95%84%EA%B8%B0%20XX
+  src2: https://series.naver.com/novel/detail.series?productNo=6324903
+fetch:
+  query:
+  - 응애 나 애기
+  - 응애 나 아기 맘마조
+  urls: []
+  local: null
+meaning: 어른이 아기인 척 떼쓰거나 부탁할 때 쓰는 말
+explain: 2020년 5월 무렵 디시인사이드 게임 게시판에서 퍼진 유아퇴행 콘셉트 유행어다. 2019년 찌그러진 핑크빈 이모티콘의 '응애 맘마조'와 합쳐져 널리 쓰였다. 게임에서 도움을 구하거나
+  일상에서 귀찮은 일을 떠넘기며 장난스럽게 징징댈 때 쓴다.
+meaning_en: A playful baby-talk meme from Korean gaming forums used when an adult pretends to be a helpless baby
+  to ask for favors or attention.
+emotion:
+- 어리광
+- 장난
+- 능청
+use_when:
+- 게임 뉴비가 고수 친구에게 장비나 버스를 부탁할 때
+- 금요일 야근이나 집안일이 너무 하기 싫어 떼쓰는 척할 때
+- 신입이나 후배가 모르는 걸 물으면서 귀엽게 도움을 청할 때
+- 아기 동물이나 캐릭터 사진에 귀여운 말풍선을 붙일 때
+use_when_en:
+- When a game newbie begs a veteran friend for a carry or gear
+- When joking around like a baby because you do not want to do chores or overtime
+- When a newcomer playfully asks for help with something unfamiliar
+- When captioning a cute photo of a baby animal or character
+avoid:
+- 직장 상사나 거래처에 보내는 공식 업무 메시지
+- 실제로 발달이나 건강 문제를 겪는 사람을 놀리는 글
+avoid_en:
+- Formal work messages to bosses or clients
+- Mocking people with real developmental or health conditions
+swap:
+  keep:
+  - 응애로 시작해 나 애기 ○○로 자신을 낮추는 말투
+  change:
+  - 애기 뒤에 붙는 직업·캐릭터·상황 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 능청스러운 표정이나 게임 캐릭터 위에 아기 젖병 효과와 함께 짧은 자막으로 띄운다.
+  example:
+    situation: 새 게임을 깔고 고수 친구한테 처음 파티를 부탁할 때
+    text: 응애, 나 애기 뉴비. 버스 태워 줘
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2020
+risk:
+  level: low
+  note: 흔한 인터넷 말투라 자유롭게 쓸 수 있지만 성적인 변형이나 비하로 쓰지 않는 게 좋아요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people: []
+  works:
+  - 메이플스토리
+  situations:
+  - 부탁
+  - 뉴비
+  - 징징
+  - 장난
+  see:
+  - 아기 말투
+  - 댓글
+  - 이모티콘
+  topic:
+  - 말투·대사
+  - 게임
+  from:
+  - 디시인사이드
+  find:
+  - 어른이 아기인 척 밈
+  - 응애 맘마줘 유래
+  - 나 뉴비 응애 짤
+  - 핑키빈콘 응애
+variants:
+- text: 응애 나 애기 대마법사, 아카데미 다녀
+  note: 유행어 틀을 그대로 제목에 쓴 네이버 시리즈 웹소설
+  src: https://series.naver.com/novel/detail.series?productNo=6324903
+  text_en: Waaah, I'm a baby archmage attending the academy
+  note_en: Naver Series web novel title borrowing the meme format
+- text: 응애~ 나 숏쳤어요!
+  note: 주식·투자 하락장에서 쓰인 유튜브 영상 제목
+  src: https://www.youtube.com/watch?v=o2AssdgdZOY
+  text_en: Waaah, I went short!
+  note_en: YouTube title adapting the meme to stock trading

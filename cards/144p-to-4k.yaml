@@ -1,0 +1,149 @@
+id: 144p-to-4k
+name:
+  ko: 144p에서 4K로 (AI 업스케일 밈)
+  en: 144p to 4K
+aliases:
+- 144p 4K 밈
+- AI 화질 복원 밈
+- 144p to 4K
+- 업스케일 밈
+kind: format
+origin:
+  region: global
+  source: 2026-04 중반 해외 커뮤니티 유행, 저화질 영상 캡처를 생성형 AI로 4K화하는 형식
+  note: BGM은 카니 플랜시스 〈Pretty Little Baby〉 중 'You Can Ask The Flowers' 구절(Gym Edit 밈 BGM으로 유명).
+  year: 2026
+  who: null
+  line: null
+  look: 저화질(144p) 옛 영상이 4K로 선명해지는 비교, 문장이 끝날 때마다 웅장하게 강조되는 연출
+  verified: checked
+  src: https://namu.wiki/w/144p%20to%204K
+fetch:
+  query:
+  - 144p to 4K 밈
+  - 144p to 4K meme AI
+  - You Can Ask The Flowers Gym Edit
+  urls:
+  - url: https://www.youtube.com/watch?v=6TMiEoJeZ9U
+    start: '0:00.0'
+    end: '0:22.5'
+    note: 'Nia Blake - Topic(공식) — 밈 BGM 원본. 나무위키 문서 본문에 이 영상이 임베드돼 있음: Nia Blake ''YOU CAN ASK THE FLOWERS (HORROR
+      MIX)''.'
+  local: null
+meaning: 저화질 영상이 4K로 확 선명해지는 업그레이드 과장 형식
+explain: 2026년 4월 중순부터 해외 커뮤니티에서 유행한 영상 형식이다. 144p처럼 뭉개진 옛 영상을 AI로 4K처럼 살려 내며 변화를 웅장하게 부풀려 보여 준다. 낡은 것이 새것처럼 확 달라졌다고
+  뽐낼 때 쓴다.
+meaning_en: A format that dramatically 'upgrades' a blurry clip to crisp 4K to exaggerate an improvement
+emotion:
+- 웅장
+- 웃김
+- 낡은 것을 새것처럼
+use_when:
+- 초등학교 졸업 사진을 선명하게 살려 친구 단톡방에 뿌릴 때
+- 새 안경을 맞추고 처음 써서 세상이 또렷해졌을 때
+- 뿌옇던 자취방 창문을 닦고 바깥이 훤히 보일 때
+- 금이 간 휴대폰에서 새 기종으로 바꾸고 첫 영상을 틀 때
+use_when_en:
+- When you sharpen an elementary school photo and drop it in the group chat
+- When you put on new glasses and the world suddenly gets crisp
+- When you clean a foggy window and can finally see outside
+- When you switch from a cracked phone to a new one and play a video
+avoid:
+- AI 가공 사실을 숨기고 원본인 척 올리기
+- 저화질 소스가 너무 짧거나 비교 대비가 약한 컷
+- 웅장한 BGM 없이 자막만으로 쓰기(비교 연출이 안 산다)
+avoid_en:
+- Hiding the AI editing and posting it as if it were the original
+- A low-res source that is too short, or a weak before/after contrast
+- Captions only, with no epic music (the comparison falls flat)
+swap:
+  keep:
+  - 저화질→4K 비교 구조
+  - 웅장한 BGM 강조
+  change:
+  - 고화질화할 대상 영상
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 전체 화면으로 4초 안팎. 144p 느낌의 거친 화면에서 선명한 화면으로 바뀌는 순간을 BGM 강조 박에 맞춘다. 소리는 BGM만, 원음 없음.
+  example:
+    situation: 옛날 싸이월드 사진 AI로 살리기
+    text: 144p → 4K
+    situation_en: Reviving old Cyworld photos with AI
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-04
+risk:
+  level: mid
+  note: AI로 가공한 영상이고, 원본 영상과 배경 음악에는 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 카니 플랜시스(BGM 가수, 문서 표기)
+  - 윈스턴 처칠
+  - 존 F. 케네디
+  - 넬슨 만델라
+  - 마하트마 간디
+  works:
+  - Pretty Little Baby(BGM)
+  - You Can Ask The Flowers Gym Edit
+  - Grok(도구)
+  - 2002 FIFA 월드컵 한국·일본
+  - 2008 베이징 올림픽
+  - 새턴 V
+  - 부란
+  situations:
+  - 화질 복원
+  - 과거 영상
+  - 업그레이드
+  - AI
+  - 웅장함
+  - 레트로
+  - 과장
+  see:
+  - 옛날 영상
+  - 저화질
+  - 고화질
+  topic:
+  - AI·기술
+  - 인터넷 문화
+  - 표정 짤
+  find:
+  - 화질 좋아지는 영상
+  - 저화질 고화질 비교
+  - AI로 화질 복원
+  - 옛날 영상 선명하게
+  - 웅장한 업그레이드
+  - 흐릿한 영상 선명해짐
+variants:
+- text: 144p에서 4K로 변신한 마이클 잭슨…
+  note: 유튜브 쇼츠 제목. 옛 마이클 잭슨 영상을 4K로 바꾼 영상
+  src: https://www.youtube.com/shorts/kuVB3S5Zc0Q
+  best: true
+  text_en: Michael Jackson transformed from 144p to 4K…
+  note_en: YouTube Shorts title; old MJ clip upscaled to 4K
+- text: '144p to 4K😂 #shorts #relatable #glasses'
+  note: 안경 벗었다 쓸 때 시야를 144p→4K로 표현한 공감 쇼츠
+  src: https://www.youtube.com/shorts/7Sqk_NRMPKg
+  note_en: 'Relatable Short: glasses off/on shown as 144p→4K'
+- text: 스포츠·과학기술·위인 영상을 4K로
+  note: 과거 월드컵·올림픽, 새턴 V·부란 같은 우주 탐사 장비, 위인 영상도 대상이 됨
+  src: https://namu.wiki/w/144p%20to%204K
+  use: false
+- text: 화질 구린 옛 밈의 화질을 극단적으로 올리기
+  note: 예시 문장
+  src: https://namu.wiki/w/144p%20to%204K
+  use: false
+- text: 레트로 테크, 144p에서 4K로! 👴
+  note: 유튜브 쇼츠 제목. 옛 기기 화면을 고화질화한 영상
+  src: https://www.youtube.com/shorts/t8Z044OMMyc
+  text_en: Retro tech, from 144p to 4K! 👴
+  note_en: YouTube Shorts title; old device screens upscaled

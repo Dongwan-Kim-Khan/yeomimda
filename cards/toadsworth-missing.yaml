@@ -1,0 +1,145 @@
+id: toadsworth-missing
+name:
+  ko: 토즈워스 실종 밈
+  en: null
+aliases:
+- 토즈워스 어디 갔나
+- What Happened to Toadsworth
+- Mario Mandate
+kind: image
+origin:
+  region: global
+  source: 닌텐도 '슈퍼 마리오 선샤인'(2002) 데뷔 캐릭터 토즈워스, 2026 여름 선샤인 리디자인 대표 이미지(키 아트)에서 빠져 '토즈워스는 어디 갔나' 폭발(Know Your Meme,
+    8월 초)
+  note: 팬들은 실종 전단지와 추모 합성, 음모론 영상을 만들며 놀았다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/187
+fetch:
+  query:
+  - 토즈워스 실종 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=ETetkPgElvI
+    start: null
+    end: null
+    note: '''The state of Toadsworth in 2026''(11초 팬 쇼츠, 2026-08-02). 이미지·음모론 밈이라 영상 시각은 없고 Know Your Meme의 ''Toadsworth
+      Is Dead'' 항목을 참고함.'
+  local: null
+template:
+  url: https://i.imgflip.com/7jddbw.png
+  page: https://imgflip.com/memetemplate/455799740/Toadsworth
+  file: cache/_templates/toadsworth-missing.png
+  size:
+  - 1151
+  - 1884
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: imgflip 고화질 투명 PNG(토즈워스 공식 렌더). 추모·실종 밈용 반응/합성 이미지
+meaning: 마리오에서 사라진 늙은 키노피오를 찾는 밈
+explain: 토즈워스는 2002년 '슈퍼 마리오 선샤인'에서 데뷔한 피치 공주의 집사인데 한동안 신작에 안 나왔다. 2026년 여름 선샤인 새 대표 그림에서도 빠지자 지워졌다는 음모론과 추모 놀이가
+  터졌다. 말없이 사라진 것을 찾을 때 쓴다.
+meaning_en: Conspiracy and tribute memes about Toadsworth, the old Toad who vanished from the Mario series after
+  2012.
+emotion:
+- 추모
+- 음모론
+use_when:
+- 단톡방에서 소식이 끊긴 친구를 찾을 때
+- 늘 나오던 캐릭터가 후속작에서 사라졌을 때
+- 자주 먹던 과자가 소리 없이 단종됐을 때
+- 회사 간식 복지가 어느 날 조용히 없어졌을 때
+use_when_en:
+- Looking for a friend who vanished from the group chat
+- When a regular character disappears from the sequel
+- When your favorite snack is quietly discontinued
+- When the office snack perk silently goes away
+avoid:
+- 게임 캐릭터를 실제 실종·사망 사건처럼 다루기
+- 닌텐도 이미지를 크게 오래 쓰기(저작권)
+- 지난 이야기인데 새 소식처럼 소개하기
+avoid_en:
+- Treating a game character like a real missing-person or death case
+- Long, large use of Nintendo images (copyright)
+- Introducing this old conspiracy theory as news
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 흑백으로 바꾼 사진에 '사람을 찾습니다' 전단 틀을 씌우고, 마지막으로 본 때를 진지하게 적는다.
+  example:
+    situation: 사라진 조원 찾기
+    text: 토즈워스는 어디에
+    situation_en: Finding the teammate who vanished
+    text_en: Where is Toadsworth
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-8
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 토즈워스
+  - 피치 공주
+  works:
+  - 슈퍼 마리오 선샤인
+  - 닌텐도
+  situations:
+  - 실종
+  - 음모론
+  - 추모
+  - 사라진 것
+  - 단종
+  - 복지 삭감
+  - 옛날 캐릭터
+  - 닌텐도
+  see:
+  - 노인
+  - 버섯
+  - 마리오 캐릭터
+  topic:
+  - 게임
+  - 캐릭터
+  - 영어권 밈
+  from:
+  - 슈퍼 마리오
+  - 닌텐도
+  find:
+  - 사라진 캐릭터
+  - 마리오 할아버지
+  - 노인 키노피오
+  - 어디 갔나
+  - 추모 밈
+  - 음모론 밈
+  - 게임 캐릭터 실종
+  - 마리오 집사
+variants:
+- text: Nintendo KILLED Toadsworth Again?! 😭
+  note: 유튜브 쇼츠 제목, 닌텐도가 토즈워스를 또 지웠다는 반농담 분노
+  src: https://www.youtube.com/watch?v=Z4MdBXwacsE
+  best: true
+  note_en: 'YouTube Shorts: half-joking rage, Toadsworth deleted again'
+- text: 'The Disappearance of Toadsworth #supermario #marioseries #Savetoadsworth'
+  note: 유튜브 쇼츠 제목, 실종 사건처럼 다루는 음모론 영상
+  src: https://www.youtube.com/watch?v=I2jrKRDQYYA
+  note_en: 'YouTube Shorts: conspiracy video, like a missing-person case'
+- text: Nintendo Intentionally Erasing Toadsworth From The Super Mario Universe
+  note: 유튜브 영상 제목, '닌텐도가 일부러 지운다' 음모론 형식
+  src: https://www.youtube.com/watch?v=NUycD4V0rA0
+  note_en: 'YouTube title: ''Nintendo deletes him on purpose'' conspiracy'

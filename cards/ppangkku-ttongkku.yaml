@@ -1,0 +1,151 @@
+id: ppangkku-ttongkku
+name:
+  ko: 빵꾸똥꾸
+  en: Ppangkku Ttongkku
+aliases:
+- 큰 빵꾸똥꾸
+- 작은 빵꾸똥꾸
+- 깝죽이 빵꾸똥꾸
+- 빵꾸똥꾸 앵커 방송사고
+- YTN 빵꾸똥꾸
+kind: line
+origin:
+  region: kr
+  source: 지붕뚫고 하이킥 (MBC 시트콤)
+  year: 2009
+  who: 정해리(진지희)
+  line: 야! 이 빵꾸똥꾸야!!!
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EB%B9%B5%EA%BE%B8%EB%98%A5%EA%BE%B8
+fetch:
+  query:
+  - 빵꾸똥꾸 지붕뚫고 하이킥
+  - 정해리 빵꾸똥꾸
+  urls:
+  - url: https://www.youtube.com/watch?v=jmq8eBCh6cE
+    start: '0:27.5'
+    end: '0:31.5'
+    note: MBCentertainment(공식) — MBC 공식 오분순삭 '지붕뚫고 하이킥' 클립. 머리를 맞은 정해리가 소리치며 '아 왜 때려 빵꾸똥꾸야!!'(0:28 해리 클로즈업, 0:30
+      아줌마들 놀람).
+  local: null
+meaning: 얄미운 사람에게 퍼붓는 아이 말투의 욕
+explain: MBC 시트콤 '지붕뚫고 하이킥'에서 정해리(진지희)가 마음에 안 드는 사람에게 자주 외친 말이다. 둘을 가를 땐 '큰·작은 빵꾸똥꾸'라 부르며, 얄밉지만 심한 말은 하기 싫을 때 쓴다.
+meaning_en: A childish insult shouted at someone who annoys you
+emotion:
+- 짜증
+- 장난
+use_when:
+- 아껴 둔 요거트를 가족이 먹고 빈 통만 남겨 놨을 때
+- 친구가 내 자는 얼굴을 찍어 단톡방에 올렸을 때
+- 조카가 내 피규어 팔을 부러뜨리고 메롱 할 때
+- 게임에서 친구가 내 아이템만 쏙 주워 갈 때
+use_when_en:
+- When family eats your yogurt and leaves the empty cup
+- When a friend posts your sleeping face to the group chat
+- When your nephew breaks your figure and sticks out their tongue
+- When a friend snatches your loot in a game
+avoid:
+- 방송 원본을 길게 쓰기(저작권)
+- 실제 아이에게 욕으로 쓰기
+- 아이가 쏘아붙이는 말투를 빼고 쓰기
+avoid_en:
+- Using the original TV footage for long (copyright)
+- Using it as a real insult to a child
+- Dropping the child's snappy tone
+swap:
+  keep:
+  - 아이가 쏘아붙이는 말투
+  - 야! 이 ~야!!!
+  change:
+  - 대상 낱말
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 얄미운 컷에 '야! 이 ~야!!!' 틀로 큼직하게, 변형은 '큰 OO, 작은 OO'. 무음.
+  example:
+    situation: 내 간식 먹은 동생에게
+    text: 야! 이 빵꾸똥꾸야!!!
+    situation_en: To the sibling who ate my snack
+    text_en: Hey! You 빵꾸똥꾸 (stinky poopyhead)!!!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 방송 영상과 자막의 저작권은 방송사에 있어요. 쓰더라도 짧게만 인용하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 정해리(진지희)
+  - 신신애
+  - 신세경
+  - 정준혁
+  - 이순재
+  - 이종구(YTN 앵커)
+  - 이여진(YTN 기자)
+  - 박신혜(성인 정해리)
+  - 김병욱(PD)
+  works:
+  - 지붕뚫고 하이킥
+  - 순풍산부인과(505화)
+  - YTN 뉴스출발
+  situations:
+  - 어린이
+  - 욕 아닌 욕
+  - 애들 싸움
+  - 귀여운 짜증
+  - 웃참 실패
+  - 방송사고
+  - 남매·자매 싸움
+  see:
+  - 어린이
+  topic:
+  - 말투·대사
+  - 드라마
+  - 코미디
+  from:
+  - 지붕뚫고 하이킥
+  - 하이킥
+  - 순풍산부인과
+  find:
+  - 애가 욕하는 장면
+  - 귀여운 욕
+  - 꼬마 화내는 말
+  - 시트콤 아이 욕
+  - 얄미울 때 하는 말
+  - 어린이 짜증
+  - 뉴스 앵커 말실수
+variants:
+- text: 유게이 빵꾸똥꾸들아!
+  note: 루리웹 유머 게시판 글 제목. 게시판 사람들을 부르는 말로
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/77778792
+  best: true
+  text_en: You Ruliweb humor-board 빵꾸똥꾸 (poopyheads)!
+  note_en: Ruliweb humor board title, addressing the board's users
+- text: 으하하! 빵꾸똥꾸들이 다 모였네? 큰 빵꾸똥꾸, 작은 빵꾸똥꾸, 깝죽이 빵꾸똥꾸!
+  note: 앞말을 바꿔 부른 대사
+  src: https://namu.wiki/w/%EB%B9%B5%EA%BE%B8%EB%98%A5%EA%BE%B8
+  use: false
+- text: 왜 때려! 이 빵꾸똥꾸야!
+  note: 지붕뚫고 하이킥 119회 말미 성인 정해리(박신혜)가 남편 강세호에게 한 대사
+  src: https://namu.wiki/w/%EB%B9%B5%EA%BE%B8%EB%98%A5%EA%BE%B8
+  use: false
+- text: YTN 앵커 이종구가 '빵꾸똥꾸' 보도 중 웃음을 못 참은 방송사고(2009-12-23)
+  note: YTN 보도 방송사고
+  src: https://namu.wiki/w/%EB%B9%B5%EA%BE%B8%EB%98%A5%EA%BE%B8
+  use: false
+- text: 유게이! 이 빵꾸똥꾸들아!!!
+  note: 루리웹 유머 게시판 글 제목
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/77642644
+  text_en: Yugei! You 빵꾸똥꾸 (stinky poopyheads)!!!
+  note_en: Ruliweb humor title (seen in search results only)

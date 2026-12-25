@@ -1,0 +1,106 @@
+id: snowman-elsa
+name:
+  ko: 같이 눈사람 만들래?
+  en: Do you want to build a snowman?
+aliases:
+- 두 유 워너 빌드 어 스노우맨
+- Do You Want to Build a Snowman
+- 눈사람 만들래
+kind: scene
+origin:
+  region: kr
+  source: 영화 〈겨울왕국〉(2013)
+  year: 2013
+  who: 안나
+  line: 같이 눈사람 만들래?
+  look: 어린 안나가 닫힌 방문을 두드리며 말을 거는 장면
+  verified: checked
+  src: https://namu.wiki/w/Do%20You%20Want%20to%20Build%20a%20Snowman?
+  src2: https://m.blog.naver.com/camille9811/224525211908
+fetch:
+  query:
+  - 겨울왕국 같이 눈사람 만들래
+  - Do You Want to Build a Snowman
+  urls:
+  - url: https://www.youtube.com/watch?v=yI_VFVxEdYI
+    start: '0:05.8'
+    end: '0:12.0'
+    note: DisneyMusicKoreaVEVO — 어린 안나가 문을 두드리며 같이 눈사람 만들자고 하는 장면
+  local: null
+meaning: 닫힌 문 앞에서 놀자고 조르기
+explain: 〈겨울왕국〉에서 안나가 언니 엘사의 닫힌 방문을 두드리며 건네는 노래 속 말. 문을 두드리는 장면만 따서 여러 패러디가 나왔다. 대답 없는 사람에게 같이 하자고 계속 조를 때 쓴다.
+meaning_en: Anna knocking on her sister's closed door, parodied when pestering someone who won't answer.
+emotion:
+- 귀여움
+- 조름
+- 서운함
+use_when:
+- 첫눈 오는 날 친구를 불러낼 때
+- 화장실에 들어간 가족이 30분째 안 나올 때
+- 시험 기간 도서관에 틀어박힌 친구에게 밥 먹자고 할 때
+- 접속은 돼 있는데 답 없는 친구에게 게임하자고 보낼 때
+- 삐진 애인의 방문 앞에서 슬쩍 말을 걸 때
+use_when_en:
+- When you try to lure a friend out on the first snow
+- When a family member has been in the bathroom for 30 minutes
+- When you ask a friend holed up studying to grab food
+- When a friend is online but won't answer your game invite
+- When you try to talk to your sulking partner through the door
+avoid:
+- 원곡과 영화 장면을 그대로 광고에 쓰기
+- 혼자 있고 싶다고 분명히 말한 사람 계속 부르기
+avoid_en:
+- Using the song or clip in ads
+- Pushing someone who clearly asked to be left alone
+swap:
+  keep:
+  - 문 두드리며 '같이 ○○할래?'
+  change:
+  - 같이 하자는 일
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 노크 소리 세 번 뒤에 말풍선으로 띄우면 노래 없이도 알아본다.
+  example:
+    situation: 시험 기간에 방에서 안 나오는 룸메이트에게
+    text: 같이 치킨 먹을래?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 디즈니 영화와 노래라 저작권이 강해요. 직접 따라 찍는 편이 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 겨울왕국
+  situations:
+  - 크리스마스
+  - 연말
+  - 눈
+  - 조르기
+  see:
+  - 방문
+  - 어린이
+  - 눈
+  topic:
+  - 영화
+  - 애니·만화
+  - 노래
+  from:
+  - 겨울왕국
+  find:
+  - 문 두드리며 놀자고 하는 아이
+  - 겨울왕국 안나 노크
+  - 눈사람 만들자 노래
+  - 엘사 방문 앞

@@ -1,0 +1,121 @@
+id: sindosi-ajaedeul
+name:
+  ko: 신도시 아재들
+  en: New Town Dads (Class of '05 Is Here)
+aliases:
+- 05학번이즈히어
+- 피식대학 신도시 아재들
+- 슬픈 신도시 아재들
+- 신도시 유부남
+kind: format
+origin:
+  region: kr
+  source: 피식대학 〈05학번이즈히어〉 (유튜브 웹 시트콤)
+  year: 2022
+  who: 김민수·배용남(이용주 분)·정재혁(정재형 분)·류인나(박세미 분)
+  line: null
+  look: 깃 세운 카라티와 스냅백을 쓰고 카니발을 몰거나 집에 모여 주식·육아 얘기를 나누는 30~40대 유부남들
+  verified: web
+  src: https://namu.wiki/w/05%ED%95%99%EB%B2%88%EC%9D%B4%EC%A6%88%ED%9E%88%EC%96%B4
+  src2: https://www.munhwa.com/article/11320403
+fetch:
+  query:
+  - 신도시 아재들 피식대학
+  - 05학번이즈히어
+  urls: []
+  local: null
+meaning: 신도시 30~40대 유부남·부부의 현실을 담은 코미디
+explain: 피식대학 〈05학번이즈백〉의 후속 세계관인 〈05학번이즈히어〉에서 2022년 6월부터 그린 시리즈다. 2000년대에 잘 놀던 형들이 2020년대 신도시 30~40대 가장이 되어 스냅백,
+  카니발, 주식·코인 얘기로 하루를 버티는 모습을 세밀하게 그렸다. 나이 든 친구나 아저씨 감성의 짠하고 웃긴 일상을 빗댈 때 쓴다.
+meaning_en: A sequel sitcom on Psick Univ depicting stylish 2000s youths now living as tired 30s-40s suburban husbands
+  and parents in Korean new towns.
+emotion:
+- 현실감
+- 웃픔
+- 공감
+- 짠함
+use_when:
+- 예전에 멋 부리던 선배가 결혼 후 카니발·육아 얘기만 꺼낼 때
+- 주말에 친구들끼리 만나서 주식·부동산·건강검진 얘기로 흐를 때
+- 유행에 안 뒤처지려 애쓰는 3040 패션이나 차 안 소품을 볼 때
+- 어릴 적 사진과 지금의 피곤한 모습을 비교하며 웃플 때
+use_when_en:
+- When a formerly stylish older friend now only talks minivans and parenting
+- When a weekend hangout turns into stocks, housing, and health checkups
+- When spotting someone trying hard to keep up with trends in suburban dad gear
+- When comparing old party photos with your tired present-day self
+avoid:
+- 신도시 주민이나 3040 가장을 일방적으로 비하·조롱하는 글
+- 피식대학 원본 장면을 허락 없이 자동차·부동산 광고에 쓰는 것
+avoid_en:
+- Mocking suburban residents or working parents in a mean-spirited way
+- Using Psick Univ clips in real estate or car ads without clearance
+swap:
+  keep:
+  - 스냅백·카라티 같은 디테일과 웃픈 현실 톤
+  change:
+  - 결혼·나이 듦으로 바뀐 친구나 나의 관심사
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 과거 사진 한 장과 지금의 현실적인 대화 화면을 나란히 붙이면 웃픈 대비가 확실하게 산다.
+  example:
+    situation: 동기 단톡방 대화가 연애에서 적금·주식·육아로 완전히 넘어갔을 때
+    text: 우리도 이제 신도시 아재들 시즌 시작이네
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 유튜브 오리지널 코너라 영상이나 캐릭터 사진을 그대로 쓰면 저작권·초상권 문제가 생길 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이용주
+  - 정재형
+  - 김민수
+  - 박세미
+  - 배용남
+  - 정재혁
+  - 류인나
+  works:
+  - 피식대학
+  - 05학번이즈히어
+  situations:
+  - 결혼
+  - 유부남
+  - 아재
+  - 현실감
+  see:
+  - 스냅백
+  - 카라티
+  - 카니발
+  - 마블 굿즈
+  topic:
+  - 유튜버·스트리머
+  - 코미디
+  - 가족
+  - 패션·외모
+  from:
+  - 피식대학
+  find:
+  - 피식대학 40대 유부남 콩트
+  - 05학번 2020년대 후속
+  - 스냅백 카니발 아재
+  - 신도시 유부남룩 밈
+  - 동탄 아재 패러디
+variants:
+- text: 슬픈 신도시 아재들
+  note: 피식대학이 인터뷰에서 밝힌 초기 기획 제목
+  src: https://www.munhwa.com/article/11320403
+  text_en: Sad New Town Dads
+  note_en: Early working title revealed by Psick Univ in a Munhwa Ilbo interview

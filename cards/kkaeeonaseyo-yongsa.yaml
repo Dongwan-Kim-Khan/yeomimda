@@ -1,0 +1,108 @@
+id: kkaeeonaseyo-yongsa
+name:
+  ko: 깨어나세요, 용사여
+  en: Awaken, Hero! (Sleeping Student Bus Meme)
+aliases:
+- 일어나세요 용사여
+- 버스 용사 짤
+- 영혼 깨우기 짤
+kind: line
+origin:
+  region: kr
+  source: 인터넷 합성 사진 (판타지풍 자막)
+  year: null
+  who: null
+  line: 깨어나세요, 용사여!
+  look: 버스에서 잠든 사람 옆에 반투명한 얼굴과 '깨어나세요, 용사여' 자막을 얹은 합성 사진
+  verified: web
+  src: https://namu.wiki/w/%EA%B9%A8%EC%96%B4%EB%82%98%EC%84%B8%EC%9A%94,%20%EC%9A%A9%EC%82%AC%EC%97%AC!
+  src2: http://www.todayhumor.co.kr/?bestofbest_88055
+fetch:
+  query:
+  - 깨어나세요 용사여
+  - 깨어나세요 용사여 짤
+  urls: []
+  local: null
+meaning: 곤히 잠든 사람을 전설의 용사처럼 비장하게 깨우는 말
+explain: 버스에서 곯아떨어진 사람 사진에 비장한 판타지풍 자막을 얹은 옛날 합성 짤에서 나온 말이다. 이세계 만화에서 전설의 용사를 깨우는 듯한 말투가 웃음 포인트라, 게임 대사로도 여러 번 패러디됐다.
+  잠든 사람을 깨우거나 오래 잠수 탄 친구를 부를 때 쓴다.
+meaning_en: A classic Korean Photoshopped meme showing a translucent figure beside a student fast asleep on a bus,
+  paired with dramatic fantasy RPG dialogue.
+emotion:
+- 웃김
+- 피곤
+- 병맛
+use_when:
+- 전공 수업 맨 뒷자리에서 턱을 괸 채 곯아떨어진 동기를 볼 때
+- MT 다녀온 다음 날 거실에서 꼼짝도 못 하는 친구를 깨울 때
+- 야근 뒤 지하철 막차에서 꾸벅꾸벅 조는 내 모습을 떠올릴 때
+- 오래 잠수 탄 단톡방 멤버나 게임 파티원을 호출할 때
+use_when_en:
+- When a classmate is knocked out in the back row of a lecture
+- When waking a friend who crashed on the living room floor after a retreat
+- When picturing yourself nodding off on the last subway home after overtime
+- When summoning a friend who has been silent in a group chat or game lobby
+avoid:
+- 실제로 쓰러지거나 의식을 잃은 응급 환자 사진
+- 당사자 동의 없는 보통 사람의 잠든 사진 합성
+avoid_en:
+- Photos of real medical emergencies or unconscious people
+- Photoshopping ordinary people sleeping without their consent
+swap:
+  keep:
+  - 지친 모습과 비장한 판타지 대사의 괴리감
+  change:
+  - 잠든 대상이나 깨우는 이유
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 졸고 있는 사람 옆에 흐릿한 얼굴을 덧대고 굵은 명조체 자막을 띄우면 원작 느낌이 산다.
+  example:
+    situation: 점심시간이 끝났는데 엎드려 일어나지 않는 동기를 흔들 때
+    text: 깨어나세요, 용사여! 오후 수업 시작입니다
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 실존 일반인 사진이 원본이라 사진은 쓰지 말고 말투만 따라 쓰는 게 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 월드 오브 워크래프트
+  situations:
+  - 졸음
+  - 기상
+  - 잠수호출
+  - 패러디
+  see:
+  - 버스 안
+  - 잠든 학생
+  - 반투명 합성
+  topic:
+  - 표정 짤
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 웃긴대학
+  find:
+  - 버스에서 자는 학생 합성
+  - 영혼이 깨우는 짤
+  - 판타지 부활 드립
+  - 졸고 있는 친구 깨우기
+variants:
+- text: 일어나세요, 용감한 쿠키
+  note: '게임 〈쿠키런: 킹덤〉 패러디 대사'
+  src: https://namu.wiki/w/%EA%B9%A8%EC%96%B4%EB%82%98%EC%84%B8%EC%9A%94,%20%EC%9A%A9%EC%82%AC%EC%97%AC!
+  text_en: Wake up, GingerBrave
+  note_en: 'Parody line in the game Cookie Run: Kingdom'

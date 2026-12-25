@@ -1,0 +1,111 @@
+id: byeongi-neoko
+name:
+  ko: 변기에 넣고서 내려
+  en: Put it in the toilet and flush
+aliases:
+- 빅변내
+- 변기에 넣고 내려
+kind: sound
+origin:
+  region: kr
+  source: 김상민그는감히전설이라고할수있다 〈Naughty Talk + VANCOUVER FLOW〉 (Feat. GGM Kimbo, Rich Iggy)
+  year: 2026
+  who: 김상민그는감히전설이라고할수있다
+  line: 변기에 넣고서 내려
+  look: 검은 배경 위에 붉은빛과 흰색으로 가사가 스크롤되는 공식 리릭 비디오
+  verified: checked
+  src: https://www.instablank.com/meme/174
+  src2: https://www.xportsnews.com/article/2140459
+fetch:
+  query:
+  - Naughty Talk VANCOUVER FLOW 김상민
+  urls:
+  - url: https://www.youtube.com/watch?v=qJzRsQ_6i6k
+    start: '1:30.9'
+    end: '1:35.5'
+    note: 공식 리릭 비디오에서 '변기에 넣고서 내려' 후렴이 나오는 구간
+  local: null
+meaning: 마음에 안 드는 대상이나 골칫거리를 시원하게 치워 버리라는 말
+explain: 2026년 4월 래퍼들의 디스전에서 김상민그는감히전설이라고할수있다가 빅나티를 겨냥해 낸 〈Naughty Talk + VANCOUVER FLOW〉의 반복 구절이다. '빅변내'라는 줄임말로도
+  퍼졌다. 거슬리는 일이나 골칫거리를 시원하게 치워 버리고 싶을 때 쓴다.
+meaning_en: A blunt hook from an April 2026 Korean hip-hop diss track aimed at BIG Naughty, reused online to joke
+  about flushing away annoyances.
+emotion:
+- 통쾌
+- 과장
+- 조롱
+- 짜증
+- 중독
+use_when:
+- 밀린 시험 범위나 과제 목록을 다 없애 버리고 싶을 때
+- 오류가 끝없이 튀어나오는 코드를 지우고 새로 짜고 싶을 때
+- 망한 요리나 실패한 다이어트 식단을 보며 투덜거릴 때
+- 게임에서 계속 말리는 버그나 너프된 캐릭터를 놀릴 때
+use_when_en:
+- When you wish you could flush away a pile of exams and assignments
+- When you want to scrap buggy code and start over from scratch
+- When grumbling over a failed dish or awful diet meal
+- When joking about a broken game bug or heavily nerfed character
+avoid:
+- 실제 인물을 겨냥한 악플이나 괴롭힘 댓글에 붙이기
+- 상업 영상이나 광고에 디스곡 음원을 허락 없이 쓰기
+avoid_en:
+- Harassing or piling hate comments onto real people
+- Using the diss track audio in commercial content without permission
+swap:
+  keep:
+  - '''○○을 변기에 넣고서 내려'' 문장 틀과 반복 어감'
+  change:
+  - 치워 버리고 싶은 물건·상황
+edit:
+  layout: audio_only
+  sec: 4.5
+  audio: original
+  note: 4초쯤. 거슬리는 사물이나 일정표를 비춘 직후 효과음과 함께 끊어 붙인다.
+  example:
+    situation: 안 풀리는 전공 과제 프린트 뭉치를 볼 때
+    text: 이 과제를 변기에 넣고서 내려
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-04
+risk:
+  level: high
+  note: 음원 원본이라 저작권이 있고, 상대를 겨냥한 디스곡에서 나온 말이라 사람에게 쓰지 않도록 주의하세요.
+  person_issue: true
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 빅나티
+  - 스윙스
+  - 김상민그는감히전설이라고할수있다
+  works:
+  - Naughty Talk + VANCOUVER FLOW
+  situations:
+  - 처분
+  - 짜증
+  - 디스전
+  - 힙합
+  - 속풀이
+  see:
+  - 검은 배경
+  - 가사 영상
+  - 빨간 글씨
+  topic:
+  - 노래
+  - 말투·대사
+  from:
+  - 힙합 디스전
+  - Naughty Talk
+  find:
+  - 빅변내 뜻
+  - 빅나티 스윙스 디스곡
+  - 변기 밈 노래
+  - 김감전 디스곡 가사
+  - 시원하게 치워 버리는 밈

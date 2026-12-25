@@ -1,0 +1,143 @@
+id: slickback
+name:
+  ko: 슬릭백 챌린지
+  en: Slickback challenge
+aliases:
+- 슬릭백
+- Slickback
+- Jubi Slide
+- 주비 슬라이드
+- 초전도체 춤
+- 리버스 슬릭백
+kind: format
+origin:
+  region: kr
+  source: 미국 틱톡 jubi2fye(2022), 한국은 한 틱톡 영상으로 유행
+  year: 2022
+  who: 원조 jubi2fye(미국 틱톡)
+  line: null
+  look: 옆으로 미끄러지듯 걷는 춤, 배경음 LAKIM 'A Pimp Named SlickBack'
+  verified: web
+  src: https://namu.wiki/w/%EC%8A%AC%EB%A6%AD%EB%B0%B1
+fetch:
+  query:
+  - 슬릭백 챌린지
+  - A Pimp Named Slickback
+  urls:
+  - url: https://www.youtube.com/watch?v=VB8lIwhOsP4
+    start: '0:13.5'
+    end: '0:27.5'
+    note: lakimisalive(공식) — 귀로 확인 필요.
+  local: null
+meaning: 미끄러지듯 걷는 춤 챌린지
+explain: 옆으로 미끄러지듯 걷는 춤 챌린지로, 2022년 미국 틱톡에서 시작해 한국에서도 유행했다. 배경음은 LAKIM의 〈A Pimp Named SlickBack〉이다.
+meaning_en: A dance challenge of walking as if gliding.
+emotion:
+- 신남
+- 장난
+use_when:
+- 걷는 장면을 미끄러지게 하는 컷
+- 복도에서 친구들끼리 미끄러지듯 걸으며 장난칠 때
+- 눈길에서 아슬아슬하게 미끄러지듯 걸어갈 때
+- 패션쇼처럼 옷을 입고 거리를 폼 나게 걸을 때
+use_when_en:
+- Making a walking shot look like gliding
+- When friends glide down the hallway goofing around
+- When you glide along an icy sidewalk without falling
+- When you strut down the street in a fresh outfit like a runway
+avoid:
+- 곡 원본을 길게 깔기(음원 저작권)
+- 옛날 챌린지인데 새 밈처럼 소개하기
+- 미끄러지는 동작 없이 쓰기
+avoid_en:
+- Playing the original song for long (music copyright)
+- Introducing this dated challenge as a new meme
+- Using it without the gliding move
+swap:
+  keep:
+  - 미끄러지는 동작
+  change:
+  - 장소
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: full 4초. 걷는 장면에서 옆으로 미끄러지는 동작을 박에 맞춘다. 곡은 쓰지 않거나 1초 안쪽. 릴스 전용.
+  example:
+    situation: 복도에서 미끄러지듯
+    text: 슬릭백 강의실 ver.
+    situation_en: Gliding down the hallway
+    text_en: Slickback, classroom ver.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 배경음악에 저작권이 있고 가사에 혐오 표현이 있어요. 원곡은 쓰지 마세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - jubi2fye(원조 미국 틱톡커)
+  - 신영석(V리그 올스타전 세리머니)
+  - 임명옥
+  works:
+  - A Pimp Named SlickBack(LAKIM, 배경음악)
+  - 틱톡
+  - 크록스(광고 효과 사례)
+  - V리그 올스타전(2023-24)
+  situations:
+  - 춤 챌린지
+  - 공중부양처럼 보임
+  - 미끄러지듯 걷기
+  - 틱톡
+  - 세리머니
+  - 착시
+  - V리그
+  see:
+  - 춤
+  - 크록스
+  topic:
+  - 틱톡 챌린지
+  - 춤
+  from:
+  - 틱톡
+  find:
+  - 미끄러지듯 걷는 춤
+  - 옆으로 걷는 춤
+  - 미끄러지는 춤
+  - 틱톡 걸음 춤
+  - 슬라이드 춤
+  - 발 춤
+  - 걷기 챌린지
+variants:
+- text: 판타지 축제의 광장에선 슬릭백을 빼놓을 수 없지
+  note: 디시 장르소설 갤 글 제목 — 판타지 세계 축제에 슬릭백을 끼워 넣음
+  src: https://gall.dcinside.com/mgallery/board/view/?id=genrenovel&no=13356200
+  best: true
+  text_en: You can't leave out the 슬릭백 (slickback) at a fantasy festival square
+  note_en: DC Inside genre-fiction board title; slickback in fantasy
+- text: 리버스 슬릭백
+  note: 거꾸로 버전
+  src: https://namu.wiki/w/%EC%8A%AC%EB%A6%AD%EB%B0%B1
+  use: false
+- text: 슬리퍼 신고 미끄러운 바닥에서 하는 방법
+  note: 정통 슬릭백보다 쉬운 변형
+  src: https://namu.wiki/w/%EC%8A%AC%EB%A6%AD%EB%B0%B1
+  use: false
+- text: 초전도체 춤
+  note: 2023년 7~8월 초전도체 밈과 합쳐진 별칭
+  src: https://namu.wiki/w/%EC%8A%AC%EB%A6%AD%EB%B0%B1
+  use: false
+- text: 아아..이것은 "슬릭백"이란거다..
+  note: 디시 장르소설 갤 글 제목 — 미끄러지듯 움직이는 장면을 보고
+  src: https://gall.dcinside.com/mgallery/board/view/?id=genrenovel&no=13404890
+  text_en: Ahh.. this is what they call the "슬릭백 (slickback)"..
+  note_en: DC genre fiction gallery title, on a gliding move

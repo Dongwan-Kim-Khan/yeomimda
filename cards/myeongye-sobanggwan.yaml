@@ -1,0 +1,109 @@
+id: myeongye-sobanggwan
+name:
+  ko: 금잔디 명예소방관
+  en: Geum Jan-di's honorary firefighter (Boys Over Flowers)
+aliases:
+- 시켜줘 금잔디 명예소방관
+- 금잔디 명예 소방관
+- 윤지후 명예소방관
+kind: scene
+origin:
+  region: kr
+  source: 꽃보다 남자 (KBS2 드라마) 10화
+  year: 2009
+  who: 윤지후(김현중 분)
+  line: 시켜줘, 금잔디 명예소방관
+  look: 오토바이 헬멧을 쓴 남자가 밤거리에서 금잔디를 보며 은근히 미소 지어 말하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%9C%A4%EC%A7%80%ED%9B%84
+  src2: https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0002686094
+fetch:
+  query:
+  - 꽃보다 남자 10화 금잔디 명예소방관 KBS Drama Classic
+  urls:
+  - url: https://www.youtube.com/watch?v=HYQFJi9hQkU
+    start: '3:44.6'
+    end: '3:51.5'
+    note: KBS Drama Classic — 오토바이 헬멧을 쓴 윤지후가 '시켜줘, 그럼... 금잔디 명예소방관'이라고 말하는 장면
+  local: null
+meaning: 상대에게 무슨 일이 생기면 언제든 달려가겠다는 오글거리는 표현
+explain: 'KBS2 드라마 〈꽃보다 남자〉 10화에서 금잔디(구혜선)가 마음에 비상벨이 울리면 언제나 선배가 나타난다고 하자 윤지후(김현중)가 한 말이다. 실제 대사는 ''시켜줘, 그럼''(잔디:
+  ''뭘요?'') ''금잔디 명예소방관''으로 나뉜다. 과장되게 흑기사 자청을 하거나 옛날 감성 멘트를 흉내 낼 때 쓴다.'
+meaning_en: A famously cheesy line from Boys Over Flowers where Yoon Ji-hoo asks to be Geum Jan-di's 'honorary firefighter',
+  used playfully when offering over-the-top protection or mimicking 2000s K-drama romance.
+emotion:
+- 오글거림
+- 다정함
+- 민망
+- 웃김
+use_when:
+- 친구가 과제하다 막혀서 도움 요청할 때 장난스레 나설 때
+- 누군가 커피를 엎지르거나 사고 칠 때마다 매번 뒤처리해 줄 때
+- 후배나 동생이 위기라고 연락해 와서 바로 달려갈 때
+- 2000년대 하이틴 드라마 감성을 장난스럽게 흉내 낼 때
+use_when_en:
+- When you dramatically volunteer to rescue a stuck friend on an assignment
+- When you always end up cleaning up after the same clumsy friend
+- When a younger sibling or junior calls for help and you head right over
+- When you playfully imitate late-2000s K-drama cheesiness
+avoid:
+- 실제 화재·재난 구조 현장을 가볍게 다루는 글
+- 실제 소방관의 노고를 희화화하는 맥락
+avoid_en:
+- Making light of real fires or emergency rescues
+- Mocking the real work of firefighters
+swap:
+  keep:
+  - '''시켜줘, ○○ 명예소방관'' 문장 틀'
+  - 진지하고 오글거리는 말투
+  change:
+  - 금잔디 자리를 도와주는 사람·대상 이름으로 교체
+edit:
+  layout: hero
+  sec: 7.0
+  audio: original
+  note: 6.9초, 원음 그대로. 실제 대사 앞뒤에 '뭘요?'가 들어가 있어 자막으로 짧게 박자를 맞춰 주면 좋다.
+  example:
+    situation: 룸메이트가 매번 요리를 태워 내가 환기해 줄 때
+    text: 시켜줘, 너네 집 명예소방관
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2009
+risk:
+  level: high
+  note: KBS 방송 장면이라 저작권은 방송사에 있고 출연 배우 초상권도 주의해야 해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 김현중
+  - 구혜선
+  works:
+  - 꽃보다 남자
+  situations:
+  - 흑기사
+  - 도움
+  - 오글거림
+  - 과거 회상
+  see:
+  - 오토바이 헬멧
+  - 가죽 재킷
+  - 남자
+  - 여자
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 꽃보다 남자
+  find:
+  - 오토바이 헬멧 남자 소방관 대사
+  - 꽃보다 남자 윤지후 명대사
+  - 비상벨 울리면 나타나는 선배
+  - 시켜줘 명예소방관 짤
+  - 2000년대 오글거리는 드라마 대사

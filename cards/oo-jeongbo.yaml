@@ -1,0 +1,114 @@
+id: oo-jeongbo
+name:
+  ko: OO 정보
+  en: null
+aliases:
+- 정보 좀요
+- 정보 요구 밈
+- 엄마 정보
+- 아빠 정보
+- 다음 화 정보
+kind: line
+origin:
+  region: kr
+  source: SNS 댓글 문화(X)
+  year: 2026
+  who: null
+  line: 엄마 정보 / 아빠 정보 / 다음 화 정보
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%eb%82%b4%ea%b0%80-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b4%ec%97%88%ec%9c%bc%eb%a9%b4-%ec%9d%b4-%eb%b0%88%ec%9d%80-%ea%bc%ad-%ec%86%8c%ea%b0%9c%ed%95%98%ea%b3%a0-%ec%8b%b6%ec%9d%8c-2026/
+fetch:
+  query:
+  - 아빠 정보 밈
+  urls: []
+  local: null
+meaning: 부러운 것을 보고 'OO 정보'라고 다는 댓글
+explain: 물건이나 장소를 묻던 '정보 좀요'를 비튼 댓글이다. '엄마 정보', '다음 화 정보'처럼 알 수 없는 것에도 붙여, 나도 갖고 싶다거나 빨리 보고 싶다는 마음을 짧게 드러낼 때 쓴다.
+meaning_en: '''___ info'': a comment showing envy or eagerness, like asking where to get one'
+emotion:
+- 부러움
+- 장난
+use_when:
+- 친구 아빠가 도시락에 편지를 넣어 준 걸 봤을 때
+- 옆자리 동료의 상사가 먼저 퇴근하라고 할 때
+- 웹툰이 결정적인 장면에서 끊겼을 때
+- 남의 애인이 비 오는 날 우산 들고 마중 나왔을 때
+use_when_en:
+- When a friend's dad tucks a note into their lunch box
+- When a coworker's boss tells them to leave early
+- When a webtoon cuts off at the key moment
+- When someone's partner shows up with an umbrella in the rain
+avoid:
+- 묻는 상대가 없는데 부러움 없는 컷에 쓰기
+- 실제 사람의 가정사(엄마·아빠)를 비하하듯 쓰기
+- '''OO 정보'' 틀을 깨고 쓰기'
+avoid_en:
+- Using it on a shot with no one to ask and nothing to envy
+- Using it to belittle someone's real family matters (mom, dad)
+- Breaking the '○○ info' pattern
+swap:
+  keep:
+  - OO 정보
+  change:
+  - OO
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 부러운 대상 컷 첫 박에 'OO 정보'로 얹는다. 무음.
+  example:
+    situation: 친구 자취방 사진
+    text: 인테리어 정보
+    situation_en: Photo of a friend's studio
+    text_en: 인테리어 정보 (interior info = I'm jealous)
+tts:
+  ok: true
+  read: '**부러운** 대상 / 정보~'
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-09
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 부러움
+  - 기대감
+  - 댓글
+  - 갖고 싶음
+  - 옷·장소 정보 요청
+  - 가족
+  - 다음 편 궁금
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  find:
+  - 부러움 댓글
+  - 정보 좀요
+  - 엄마 정보
+  - 좋아 보일 때 댓글
+  - 나도 갖고 싶다
+  - 부러운 마음 표현
+  - SNS 댓글 말투
+  - 정보 요구
+variants:
+- text: 엄마 정보 / 아빠 정보
+  note: 다정한 부모님을 보고 '저런 부모님을 갖고 싶다'는 부러움을 표현
+  src: https://gogumafarm.kr/%eb%82%b4%ea%b0%80-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b4%ec%97%88%ec%9c%bc%eb%a9%b4-%ec%9d%b4-%eb%b0%88%ec%9d%80-%ea%bc%ad-%ec%86%8c%ea%b0%9c%ed%95%98%ea%b3%a0-%ec%8b%b6%ec%9d%8c-2026/
+  use: false
+- text: 다음 화 정보
+  note: 영상이 재밌어 다음 이야기가 궁금할 때 다는 댓글
+  src: https://gogumafarm.kr/%eb%82%b4%ea%b0%80-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b4%ec%97%88%ec%9c%bc%eb%a9%b4-%ec%9d%b4-%eb%b0%88%ec%9d%80-%ea%bc%ad-%ec%86%8c%ea%b0%9c%ed%95%98%ea%b3%a0-%ec%8b%b6%ec%9d%8c-2026/
+  use: false
+- text: (제품명) 정보
+  note: 브랜드가 소비자 게시물에 제품명을 넣어 받아치는 활용 예시
+  src: https://gogumafarm.kr/%eb%82%b4%ea%b0%80-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b4%ec%97%88%ec%9c%bc%eb%a9%b4-%ec%9d%b4-%eb%b0%88%ec%9d%80-%ea%bc%ad-%ec%86%8c%ea%b0%9c%ed%95%98%ea%b3%a0-%ec%8b%b6%ec%9d%8c-2026/
+  use: false

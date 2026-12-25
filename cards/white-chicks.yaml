@@ -1,0 +1,112 @@
+id: white-chicks
+name:
+  ko: 화이트 칙스
+  en: White Chicks (A Thousand Miles)
+aliases:
+- 테리 크루즈 A Thousand Miles
+- 라트렐 열창
+- White Chicks car scene
+kind: scene
+origin:
+  region: global
+  source: 화이트 칙스 (영화) · 버네사 칼턴 〈A Thousand Miles〉
+  year: 2004
+  who: 라트렐 스펜서(테리 크루즈 분)
+  line: How did you know? I love this song!
+  look: 덩치 큰 남자가 차 안에서 눈을 크게 뜨고 고개를 흔들며 팝송을 열창하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%ED%99%94%EC%9D%B4%ED%8A%B8%20%EC%B9%99%EC%8A%A4
+  src2: https://knowyourmeme.com/memes/a-thousand-miles
+fetch:
+  query:
+  - White Chicks A Thousand Miles Terry Crews
+  - 화이트 칙스 테리 크루즈 노래
+  urls:
+  - url: https://www.youtube.com/watch?v=-RNG_tTXXcg
+    start: '1:03.8'
+    end: '1:12.8'
+    note: 라트렐이 운전석에서 고개를 흔들며 〈A Thousand Miles〉를 따라 부르는 장면
+  local: null
+meaning: 거친 인상과 반대로 감성 팝송에 푹 빠져 열창하는 반전
+explain: 2004년 영화 〈화이트 칙스〉에서 라트렐(테리 크루즈)이 차 안에서 버네사 칼턴의 팝송 〈A Thousand Miles〉를 온몸으로 따라 부르는 장면이다. 2008년과 2013년 유튜브에
+  올라온 클립이 수백만 조회 수를 기록하며 퍼졌다. 겉모습과 전혀 다른 취향에 진심으로 신났을 때 쓴다.
+meaning_en: A scene from White Chicks (2004) where Terry Crews passionately sings along to Vanessa Carlton's pop
+  hit 'A Thousand Miles', used for unexpected soft-side enthusiasm.
+emotion:
+- 신남
+- 반전
+- 웃김
+use_when:
+- 무뚝뚝한 헬창 친구가 플레이리스트에서 발라드를 진심으로 따라 부를 때
+- 남들 앞에선 안 듣는 척하던 추억의 팝송이 카페에서 나올 때
+- 출근길 차 안에서 혼자 텐션을 최대로 올린 모습을 표현할 때
+- 겉으로는 시크한 선배가 귀여운 캐릭터 굿즈에 눈을 반짝일 때
+use_when_en:
+- When a tough-looking gym buddy belts out a pop ballad in the car
+- When a nostalgic pop song you pretend not to like plays at a cafe
+- When hyping yourself up alone during the morning drive to work
+- When a cool senior secretly lights up over cute character merch
+avoid:
+- 진지한 추모·사건 소식 영상
+- 음원과 영화 장면을 광고·상업 영상에 그대로 넣기
+avoid_en:
+- Serious memorials or tragic news clips
+- Using the movie footage and pop song directly in commercial ads
+swap:
+  keep:
+  - 덩치와 대비되는 해맑은 표정
+  - 과장되게 고개와 팔을 흔드는 리듬
+  change:
+  - 따라 부르는 노래나 상황
+  - 반전 취향의 대상
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 음악이 터지는 순간 3~5초 짧게 넣는다. 앞뒤에 진지한 표정을 붙이면 반전이 산다.
+  example:
+    situation: 혼자 코인노래방 가서 아무도 모를 줄 알았던 걸그룹 노래를 켰을 때
+    text: (차 안에서 고개 흔들며 열창하는 테리 크루즈)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면과 팝송 음원이 함께 들어 있어 저작권은 배급사와 음반사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 테리 크루즈
+  - 버네사 칼턴
+  works:
+  - 화이트 칙스
+  - A Thousand Miles
+  situations:
+  - 반전 취향
+  - 드라이브
+  - 열창
+  - 흥분
+  see:
+  - 차 안
+  - 근육질 남자
+  - 고개 흔들기
+  - 열창
+  topic:
+  - 영화
+  - 노래
+  - 영어권 밈
+  - 표정 짤
+  from:
+  - 화이트 칙스
+  find:
+  - 차에서 팝송 열창하는 흑인 배우
+  - 화이트 칙스 차 안 노래 장면
+  - 테리 크루즈 노래 밈
+  - A Thousand Miles 차 안 짤

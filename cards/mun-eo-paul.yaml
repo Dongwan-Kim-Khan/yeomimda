@@ -1,0 +1,104 @@
+id: mun-eo-paul
+name:
+  ko: 점쟁이 문어 파울
+  en: Paul the Octopus
+aliases:
+- 문어 파울
+- 예언자 문어 파울
+- 파울 문어
+kind: image
+origin:
+  region: global
+  source: 2010 남아공 월드컵 (독일 오베르하우젠 수족관)
+  year: 2010
+  who: 참문어 파울
+  line: null
+  look: 두 나라 국기가 붙은 투명 상자 중 하나에 달라붙어 홍합을 먹는 수족관 문어
+  verified: web
+  src: https://namu.wiki/w/%ED%8C%8C%EC%9A%B8(%EB%AC%B8%EC%96%B4)
+  src2: https://www.munhwa.com/article/10725173
+fetch:
+  query:
+  - 점쟁이 문어 파울 2010 월드컵
+  urls: []
+  local: null
+meaning: 승패나 결과를 신기할 만큼 척척 맞히는 존재의 별명
+explain: 2010년 남아공 월드컵 때 화제가 된 독일 오베르하우젠 수족관의 문어다. 두 나라 국기가 붙은 상자 속 홍합을 먼저 고르는 방식으로 독일 경기와 결승전 결과를 모두 맞혔다. 결과를 연달아
+  맞히는 사람이나 동물을 부를 때 쓴다.
+meaning_en: The aquarium octopus in Oberhausen, Germany that picked 2010 World Cup winners by opening flag-labeled
+  mussel boxes, used as a nickname for uncanny predictors.
+emotion:
+- 신기함
+- 감탄
+- 웃김
+- 추억
+use_when:
+- 친구가 찍은 객관식 시험 문제들이 줄줄이 정답일 때
+- 승부 예측 이벤트에서 한 사람이 모든 경기를 맞혔을 때
+- 맛집을 고를 때마다 실패 없는 동료를 치켜세울 때
+- 주식이나 코인 흐름을 우연히 연달아 맞혀 버렸을 때
+use_when_en:
+- When every multiple-choice guess a friend made turns out right
+- When someone nails every match in a sports prediction bracket
+- When praising a coworker who never misses with lunch picks
+- When someone accidentally calls several market moves in a row
+avoid:
+- 투자 리딩이나 도박 승률 보장을 홍보하는 문구로 쓰기
+- 언론사 통신 사진이나 방송 화면을 출처 없이 무단 사용하기
+avoid_en:
+- Promoting guaranteed investment tips or gambling picks
+- Using news wire photos or broadcast footage without permission
+swap:
+  keep:
+  - 두 선택지 중 하나를 찍어 맞히는 예측 구도
+  change:
+  - 예측하는 경기·시험·일상 주제
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 적중 장면 옆에 수족관 문어 일러스트나 '점쟁이' 자막을 짧게 얹는다.
+  example:
+    situation: 월드컵 8강부터 결승까지 혼자 다 맞힌 친구를 가리킬 때
+    text: 우리 과 점쟁이 문어 파울
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 언론 보도 사진이나 해외 방송 영상에는 저작권이 있어 직접 그린 그림이나 문구만 쓰는 편이 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 2010 FIFA 월드컵 남아프리카 공화국
+  situations:
+  - 예측
+  - 적중
+  - 내기
+  - 신기함
+  see:
+  - 수족관 문어
+  - 국기 상자
+  - 홍합
+  topic:
+  - 스포츠
+  - 축구
+  - 동물
+  - 영어권 밈
+  - 표정 짤
+  from:
+  - 2010 월드컵
+  find:
+  - 월드컵 예언 문어
+  - 독일 수족관 문어
+  - 경기 다 맞힌 문어
+  - 홍합 상자 문어

@@ -1,0 +1,119 @@
+id: parents-age-compare
+name:
+  ko: 부모님 나이 비교 챌린지
+  en: null
+aliases:
+- Me at the Same Age
+- Me vs My Parents At My Age
+- 같은 나이 챌린지
+- 부모님 같은 나이
+- 부모님 나이 비교
+kind: format
+origin:
+  region: global
+  source: 해외 숏폼의 'Me at the Same Age' 형식, 2026년 8월 국내 릴스·쇼츠로 확산
+  note: 앨범이나 부모님 휴대폰에서 옛 사진을 뒤지는 과정까지 영상으로 만들기도 한다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/205
+fetch:
+  query:
+  - 부모님 나이 비교 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=9oqJUUuzO0o
+    start: '0:04.0'
+    end: '0:26.0'
+    note: 해외 'Me Vs My Parents At My Age' 트렌드를 해설한 쇼츠(60초, 2024-06-06). 4~26초에 부모님의 결혼사진과 현재의 나를 비교하는 사례 화면이 나옴.
+      한국 원본 영상은 특정하지 못함.
+  - url: https://www.youtube.com/watch?v=xswPR6q-_wc
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 같은 나이 때의 부모님과 나를 비교하는 챌린지
+explain: 해외 숏폼의 'Me at the Same Age' 형식이 2026년 8월 국내에 퍼진 것이다. 지금 내 나이였을 때의 부모님 사진을 찾아 내 모습과 나란히 놓는다. 그 나이에 벌써 가정을
+  꾸린 부모님과 아직 서툰 나를 견주며 웃거나 뭉클해할 때 쓴다.
+meaning_en: Comparing yourself with your parents at the same age
+emotion:
+- 뭉클
+- 자조
+use_when:
+- 부모님이 내 나이에 이미 나를 키웠다는 걸 깨달을 때
+- 엄마의 스무 살 사진과 내 사진을 나란히 놓을 때
+- 아빠가 입사한 나이에 나는 아직 학생인 걸 볼 때
+- 명절에 앨범을 넘기다 나와 똑 닮은 얼굴을 발견할 때
+use_when_en:
+- Realizing your parents were already raising you at your age
+- Putting mom's photo at twenty next to yours
+- Seeing that dad had a job at the age you're still a student
+- Finding your own face in an old family album
+avoid:
+- 부모님 사진을 허락 없이 쓰기
+- 사진을 합성해 연출하기
+- 비교로 부모님·나를 깎아내리는 쪽으로 쓰기
+avoid_en:
+- Using your parents' photos without their permission
+- Faking it with edited photos
+- Using the comparison to put down your parents or yourself
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 부모님 옛 사진을 왼쪽, 지금의 나를 오른쪽에 두고 위에 같은 나이를 크게 적은 뒤 한 줄 반응을 늦게 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-8
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 가족
+  - 명절
+  - 부모님 생신
+  - 옛날 사진
+  - 뭉클함
+  - 자조
+  - 닮은 점
+  see:
+  - 부모님
+  - 사진
+  topic:
+  - 가족
+  find:
+  - 부모님 젊을 때
+  - 나와 비교
+  - 같은 나이 사진
+  - 엄마 아빠 어렸을 때
+  - 옛날 사진 비교
+  - 닮은 가족
+  - 부모님 사진
+  - 세월 비교
+variants:
+- text: My Parents At Age 30 vs. Me At Age 30
+  note: 유튜브 쇼츠 제목, 30살끼리 비교
+  text_en: My Parents At Age 30 vs. Me At Age 30
+  note_en: YouTube Shorts title comparing age 30
+  src: https://www.youtube.com/watch?v=77Iiur6w5D8
+  best: true
+- text: My Parents My Age VS Me
+  note: 유튜브 콩트 영상 제목
+  text_en: My Parents My Age VS Me
+  note_en: Title of a YouTube comedy sketch
+  src: https://www.youtube.com/watch?v=ORaS9kGxtAo

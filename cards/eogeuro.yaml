@@ -1,0 +1,100 @@
+id: eogeuro
+name:
+  ko: 어그로
+  en: Aggro (Attention-seeking provocation)
+aliases:
+- 어그로 끌다
+- aggro
+kind: line
+origin:
+  region: kr
+  source: 온라인 게임(MMORPG) 용어 aggro
+  year: null
+  who: null
+  line: 어그로 끌다
+  look: 상대의 화나 시선을 자신 쪽으로 몰리게 만드는 행동이나 자극적인 제목
+  verified: web
+  src: https://namu.wiki/w/%EC%96%B4%EA%B7%B8%EB%A1%9C
+  src2: https://www.mt.co.kr/tech/2024/05/02/2024042307551994149
+fetch:
+  query:
+  - 어그로 게임 탱커
+  urls: []
+  local: null
+meaning: 상대의 시선이나 분노를 일부러 끌어 모으는 행위
+explain: 영단어 aggravation이나 aggression을 줄여 만든 게임 말 'aggro'에서 왔다. 원래 MMORPG에서 탱커가 적의 시선과 공격을 자기 몸으로 받아 팀을 보호하는 전술을
+  가리켰다. 온라인으로 번지며 자극적인 제목·댓글·행동으로 굳이 남의 관심을 끄는 일을 말할 때 쓴다.
+meaning_en: Borrowed from the gaming term 'aggro', originally describing a tank drawing monster attacks, now used
+  in Korea for baiting attention or anger online.
+emotion:
+- 짜증
+- 어이없음
+- 경계
+use_when:
+- 내용과 상관없이 자극적인 문구로 클릭만 유도하는 영상 제목을 볼 때
+- 단체 대화방에서 일부러 엉뚱한 말을 던져 반응을 떠보는 친구가 있을 때
+- 게임 파티에서 탱커가 보스 공격을 자기 쪽으로 돌릴 때
+- 논란이 될 만한 댓글을 써서 답글 싸움을 부르는 글을 가리킬 때
+use_when_en:
+- Calling out a clickbait title unrelated to the actual video
+- Teasing a friend who throws out outrageous lines in a group chat for reactions
+- Describing a game tank pulling boss aggro for the party
+- Pointing out a comment clearly written to spark a fight
+avoid:
+- 실제 피해나 괴롭힘 사건을 가볍게 표현하는 상황
+- 공식 기사나 보고서의 객관적 서술
+avoid_en:
+- Downplaying real harassment or harm incidents
+- Objective wording in formal news or official reports
+swap:
+  keep:
+  - '''어그로를 끌다''라는 동사 결합'
+  change:
+  - 주체나 대상(제목·댓글·사람)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 자극적인 썸네일이나 반전 대사를 캡처해 보여 준 뒤 짧게 띄우면 웃기다.
+  example:
+    situation: 썸네일에 "충격 결말"이라고 써 놓고 아무 일도 없을 때
+    text: 어그로 제대로 끌었네
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 일상에서 흔히 쓰는 게임 유래 은어라 저작권 문제는 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 자극적 제목
+  - 도발
+  - 관심 끌기
+  - 게임 전술
+  see:
+  - 제목 자막
+  - 댓글창
+  - 글자
+  topic:
+  - 게임
+  - 줄임말·신조어
+  - 인터넷 문화
+  from:
+  - 온라인 게임
+  find:
+  - 관종 비슷한 게임 말
+  - 클릭 유도 제목 은어
+  - 탱커 도발 용어
+  - 분탕질 시선 끌기

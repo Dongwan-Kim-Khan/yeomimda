@@ -1,0 +1,128 @@
+id: shakira-computer
+name:
+  ko: 샤키라 컴퓨터 짤
+  en: null
+aliases:
+- 샤키라 재현샷
+- 샤키라 컴퓨터 재현
+kind: image
+origin:
+  region: global
+  source: 꺼진 컴퓨터 앞에 앉은 젊은 샤키라 사진, 2018년경부터 스페인어권 이미지 매크로
+  note: 샤키라가 다시 올린 사진은 프린터 앞에 앉은 모습이라, 원본과 나란히 놓고 비교하는 짤도 나왔다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/186
+fetch:
+  query:
+  - 샤키라 컴퓨터 짤
+  urls: []
+  local: null
+template:
+  url: https://i.imgflip.com/50ahe1.png
+  page: https://imgflip.com/memetemplate/302819977/Shakira-in-her-computer
+  file: cache/_templates/shakira-computer.png
+  size:
+  - 617
+  - 786
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: imgflip 빈 틀(1997년 꺼진 컴퓨터 앞 샤키라 원본 사진). 위 띠 글자로 상황 표시
+meaning: 꺼진 컴퓨터 앞에 얌전히 앉은 샤키라 짤
+explain: 1997년 콜롬비아 신문이 찍은 젊은 샤키라의 사진으로, 2018년 무렵부터 스페인어권에서 짤로 쓰였다. 2026년 8월 본인이 비슷한 구도를 다시 찍어 올려 또 떴다. 기기 앞에서 아무것도
+  못 하고 멍하니 앉아 있을 때 쓴다.
+meaning_en: Classic photo of a young Shakira sitting at a turned-off computer, recreated by Shakira herself in Aug
+  2026.
+emotion:
+- 멍함
+- 고전
+use_when:
+- 와이파이가 끊겨 아무것도 못 하고 앉아 있을 때
+- 노트북 배터리가 나가 화면이 까맣게 됐을 때
+- 과제 파일이 안 열려 모니터만 볼 때
+- 새 직장 첫날 뭘 해야 할지 모를 때
+use_when_en:
+- Sitting helplessly when the Wi-Fi drops
+- When your laptop battery dies and the screen goes black
+- Staring at the monitor when your assignment won't open
+- Having no idea what to do on your first day at work
+avoid:
+- 실존 가수를 조롱하는 쪽으로 쓰기
+- 사진을 크게 오래 쓰기(저작권)
+- 꺼진 화면 앞 멍한 낙차 없이 쓰기
+avoid_en:
+- Using it to mock the real singer
+- Using the photo large and long (copyright)
+- Without the blank stare at a switched-off screen
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 화면이 꺼지거나 오류가 뜬 직후에 이 사진을 정지 화면으로 붙이고 아래에 '○○할 때의 나'를 적는다.
+  example:
+    situation: 과제 파일 날아간 노트북 앞
+    text: (꺼진 컴퓨터 앞 샤키라)
+    situation_en: At a laptop that lost my assignment file
+    text_en: (Shakira at a turned-off computer)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-8
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 샤키라
+  works:
+  - El Heraldo(콜롬비아 신문)
+  situations:
+  - 인터넷 안 됨
+  - 무력감
+  - 일하는 척
+  - 과제
+  - 컴퓨터
+  - 멍때림
+  - 공부 안 됨
+  see:
+  - 여자
+  - 컴퓨터
+  - 모니터
+  topic:
+  - 인터넷 문화
+  - 노래
+  find:
+  - 꺼진 컴퓨터 앞
+  - 옛날 사진 재현
+  - 컴퓨터 앞에 앉은 가수
+  - 재현샷
+  - 멍하니 모니터
+  - 고전 짤
+  - 신문 사진
+variants:
+- text: Me canceling my plans to stay home and play The Sims
+  note: 레딧 짤 제목, 약속 깨고 집에서 게임
+  text_en: Me canceling my plans to stay home and play The Sims
+  note_en: 'Reddit meme title: skipping plans to game at home'
+  src: https://knowyourmeme.com/memes/shakira-on-the-computer
+  best: true
+- text: I was sooo locked in today, didn't get anything done. But I was like super aware of it
+  note: 텀블러 짤 글, 집중한 척 아무것도 못 한 날
+  text_en: I was sooo locked in today, didn't get anything done. But I was like super aware of it
+  note_en: 'Tumblr caption: looked locked in, got nothing done'
+  src: https://knowyourmeme.com/memes/shakira-on-the-computer

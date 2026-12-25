@@ -1,0 +1,116 @@
+id: wolgeup-lupang
+name:
+  ko: 월급루팡
+  en: Salary Thief (Wolgeup Lupin)
+aliases:
+- 월루
+- 월급 루팡
+kind: line
+origin:
+  source: 온라인 커뮤니티 신조어 (괴도 아르센 뤼팽 + 월급)
+  year: 2011
+  who: null
+  line: 월급루팡
+  look: 모니터 앞에 앉아 딴짓하거나 시계만 보며 퇴근 기다리는 직장인 자막으로 주로 쓰임.
+  verified: web
+  src: https://namu.wiki/w/%EC%9B%94%EA%B8%89%20%EB%A3%A8%ED%8C%A1
+  src2: https://www.instablank.com/slang/709
+  note: 월급 도둑이라는 표현은 이 말이 유행하기 전부터 쓰였다.
+fetch:
+  query:
+  - 월급루팡 뜻
+  - 월루 밈 짤
+  urls: []
+  local: null
+meaning: 일은 대충 하고 월급만 챙기는 직장인
+explain: 괴도 뤼팽처럼 월급을 슬쩍 훔쳐 간다는 뜻으로 2011년 무렵부터 유행한 말이며, 줄여서 '월루'라고도 한다. 남을 비꼬기도 하지만 스스로를 낮춰 말하기도 한다. 근무 시간에 딴짓하며
+  퇴근만 기다릴 때 쓴다.
+meaning_en: '''Salary thief'' (a pun on Lupin) — self-mockery or a jab about barely working while still getting
+  paid.'
+emotion:
+- 능청
+- 자조
+- 무기력
+use_when:
+- 아무것도 안 한 것 같은데 벌써 오후 6시일 때
+- 인턴/직장 일상에서 딴짓하다 퇴근할 때
+- 회사에서 모니터만 보다 시계를 확인하면 퇴근 직전일 때
+- 업무 시간에 슬쩍 쇼핑 앱을 켜 두었을 때
+- 할 일 없는 금요일 오후 시간만 보내며 버틸 때
+use_when_en:
+- It's already 6 p.m. and you feel like you did nothing
+- Goofing off at an internship or job until it's time to leave
+- When you stare at the monitor and it is suddenly closing time
+- When you quietly keep a shopping app open at work
+- When you just run out the clock on an empty Friday afternoon
+avoid:
+- 실제 동료나 특정인을 근무 태만으로 공개 지목할 때
+avoid_en:
+- Publicly naming a real coworker or specific person as a slacker
+swap:
+  keep:
+  - 일보다 시간이 먼저 흐른다는 웃픈 뉘앙스
+  change:
+  - 앞에 한 짓(AI 돌리고 구경, 캘린더 정리 등)만 바꿔 자조
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 바쁘게 타자 치는 뒷모습을 보여 준 뒤 화면 속 쇼핑몰 창을 확대하고, 괴도 모자 그림과 '월급루팡'을 얹는다.
+  example:
+    situation: 아무것도 안 한 것 같은데 벌써 오후 6시
+    text: 오늘도 성실하게 월루 완료
+    situation_en: Feels like I did nothing, and it's already 6 p.m.
+    text_en: Another day of diligent 월루 (slacking on the clock), done
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 직장
+  - 인턴
+  - 딴짓
+  - 퇴근
+  - 시간 순삭
+  see:
+  - 모니터
+  - 시계
+  - 직장인
+  topic:
+  - 회사
+  - 줄임말·신조어
+  - 돈
+  find:
+  - 일 안 하고 월급
+  - 회사에서 딴짓
+  - 퇴근 기다림
+  - 시계만 보는 직장인
+  - 월급 도둑
+  - 일 안 하는 직원
+  - 직장인 자조
+  - 딴짓하는 사원
+variants:
+- text: 월급 좀도둑
+  note: 대도둑이라기엔 월급 자체가 적다며 자조할 때 쓰는 파생 표현
+  src: https://namu.wiki/w/%EC%9B%94%EA%B8%89%20%EB%A3%A8%ED%8C%A1
+  text_en: 월급 좀도둑 (salary petty thief)
+  note_en: 'Namuwiki: spin-off when the salary is too small for a ''master thief'''
+- text: 비자발적 루팡
+  note: 업무 분장을 못 받은 신입이나 일감이 없는 직원이 어쩌다 멍때리게 될 때 쓰는 표현
+  src: https://namu.wiki/w/%EC%9B%94%EA%B8%89%20%EB%A3%A8%ED%8C%A1
+  text_en: Involuntary 루팡 (salary thief)
+  note_en: 'Namuwiki: said when staff with no work end up idle'

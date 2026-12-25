@@ -1,0 +1,110 @@
+id: kawaii-dake
+name:
+  ko: 귀엽기만 하면 안 되나요?
+  en: Kawaii Dake ja Dame desu ka?
+aliases:
+- かわいいだけじゃだめですか？
+- 카와이이다케쟈다메데스카
+- 큐티 스트리트 챌린지
+kind: sound
+origin:
+  region: global
+  source: CUTIE STREET 데뷔 싱글 〈かわいいだけじゃだめですか？〉
+  year: 2024
+  who: CUTIE STREET
+  line: 귀엽기만 하면 안 되나요?
+  look: 볼과 얼굴 주변을 살리는 경쾌한 포인트 안무를 따라 추는 챌린지 영상
+  verified: checked
+  src: https://namu.wiki/w/%E3%81%8B%E3%82%8F%E3%81%84%E3%81%84%E3%81%A0%E3%81%91%E3%81%98%E3%82%83%E3%81%A0%E3%82%81%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F
+  src2: https://www.kmjournal.net/news/articleView.html?idxno=10224
+fetch:
+  query:
+  - CUTIE STREET 귀엽기만 하면 안 되나요
+  - 큐티 스트리트 엠카운트다운
+  urls:
+  - url: https://www.youtube.com/watch?v=aanKhmeCl-s
+    start: '1:21.0'
+    end: '1:26.2'
+    note: 〈엠카운트다운〉 한국어 무대에서 CUTIE STREET가 제목 구절 "귀엽기만 하면 안 되나요?"를 부르는 후렴
+  local: null
+meaning: 귀여움만으로는 안 되냐고 당차게 묻는 아이돌 곡
+explain: 일본 8인조 걸그룹 CUTIE STREET가 2024년 9월 낸 첫 디지털 싱글이다. 2026년 3월 〈엠카운트다운〉에서 한국어로 부른 무대가 화제가 됐고 4월에 한국어 음원도 나왔다.
+  뻔뻔하게 귀여움을 내세우는 영상이나 챌린지를 찍을 때 쓴다.
+meaning_en: An idol song that boldly asks whether being cute isn't enough
+emotion:
+- 귀여움
+- 당당
+- 유쾌
+use_when:
+- 반려동물이 사고를 쳐놓고 빤히 쳐다볼 때
+- 약속에 조금 늦었는데 웃으며 넘어가고 싶을 때
+- 친구·아이돌과 함께 짧은 안무 챌린지를 찍을 때
+- 요리 모양은 망했지만 나름 귀엽게 우겨 볼 때
+use_when_en:
+- When your pet makes a mess and stares innocently at you
+- Trying to laugh off showing up slightly late to meet friends
+- Filming a quick dance challenge clip with friends or idols
+- When homemade food looks crooked but you insist it is cute
+avoid:
+- 음원 저작권 허가 없이 상업 영상 배경음으로 넣기
+- 큰 실수나 사과가 필요한 상황에서 변명으로 쓰기
+avoid_en:
+- Using the track in commercial videos without licensing
+- Using it as an excuse during serious mistakes or apologies
+swap:
+  keep:
+  - 경쾌한 제목 구절
+  - 발랄한 표정과 손동작 안무
+  change:
+  - 귀엽기만 해도 되냐고 묻는 대상
+edit:
+  layout: audio_only
+  sec: 5.0
+  audio: original
+  note: 제목 후렴 구간에 맞춰 표정 클로즈업이나 손동작을 컷 편집한다.
+  example:
+    situation: 고양이가 컵을 떨어뜨리고 모른 척할 때
+    text: 귀엽기만 하면 안 되나요?
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-03
+risk:
+  level: high
+  note: 가수와 방송사 저작권이 걸린 음원·무대라 개인 SNS 챌린지 외에는 음원 사용에 주의해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - CUTIE STREET
+  works:
+  - かわいいだけじゃだめですか？
+  - 엠카운트다운
+  situations:
+  - 애교
+  - 변명
+  - 챌린지
+  - 반려동물
+  see:
+  - 아이돌 무대
+  - 포인트 안무
+  - 한국어 커버
+  topic:
+  - 노래
+  - 아이돌
+  - 일본 밈
+  - 틱톡 챌린지
+  - 춤
+  from:
+  - CUTIE STREET
+  - 엠카운트다운
+  find:
+  - 큐티 스트리트 엠카 한국어
+  - 카와이 다케쟈 다메데스카
+  - 귀여움 챌린지 일본 아이돌
+  - 큐스토 한국어 버전

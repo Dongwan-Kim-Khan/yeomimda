@@ -1,0 +1,118 @@
+id: poseuga-hamkkehagil
+name:
+  ko: 포스가 함께하길 (May the Force be with you)
+  en: May the Force be with you
+aliases:
+- May the Force be with you
+- 포스가 당신과 함께하기를
+- May the 4th be with you
+- 스타워즈 데이 인사
+kind: line
+origin:
+  region: kr
+  source: 영화 스타워즈
+  year: null
+  who: 스타워즈 등장인물들(인사말)
+  line: May the Force be with you. (포스가 당신과 함께하기를)
+  look: 자막 한 줄. 5월 4일(May the Fourth) 말장난 '메이 더 포스'와 함께 인사로 쓴다.
+  verified: checked
+  src: https://www.econovill.com/news/articleView.html?idxno=693032
+  src2: https://www.nocutnews.co.kr/news/4408357
+fetch:
+  query:
+  - 포스가 함께하길
+  - May the 4th be with you
+  urls:
+  - url: https://www.youtube.com/watch?v=VH83SsL_fIQ
+    start: '0:00.0'
+    end: '0:03.5'
+    note: 스타워즈 'May the Force be with you' 명대사 모음. 0:01~0:02에 오비완 케노비가 이 대사를 외침.
+  local: null
+meaning: 행운을 빌어 주는 스타워즈 인사
+explain: 영화 '스타워즈'의 대사 'May the Force be with you'다. 앞부분의 발음이 영어 '5월 4일'과 닮아서 팬들은 그날을 '스타워즈 데이'로 기념한다. 큰일을 앞둔 사람에게
+  행운을 빌며 보낼 때 쓴다.
+meaning_en: '''May the Force be with you'': a Star Wars good-luck farewell'
+emotion:
+- 응원
+- 행운
+- 팬심
+use_when:
+- 면접장에 들어가는 친구에게 톡을 보낼 때
+- 첫 출근하는 룸메를 현관에서 배웅할 때
+- 수강신청 1분 전 단톡방에 한마디 남길 때
+- 5월 4일에 광선검 흉내를 내며 인사할 때
+use_when_en:
+- When you text a friend heading into an interview
+- When you see off your roommate on their first day of work
+- When you post a line a minute before course registration
+- When you greet someone with a pretend lightsaber on May 4th
+avoid:
+- 스타워즈 공식 로고·테마곡 무단 사용
+avoid_en:
+- Unlicensed use of the official Star Wars logo or theme music
+swap:
+  keep:
+  - '''포스가 함께하길'' 문장'
+  change:
+  - '''포스'' 자리(응원 대상)'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 출발하는 뒷모습 컷 끝에 자막 한 줄로 얹고, 영화 음악 대신 직접 낸 '웅' 소리를 짧게 붙인다.
+  example:
+    situation: 기말 전날 친구에게
+    text: 포스가 함께하길
+    situation_en: To a friend before finals
+    text_en: may the Force be with you
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 스타워즈 로고와 음악, 장면에는 루카스필름과 디즈니의 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 스타워즈
+  situations:
+  - 응원
+  - 행운 빌기
+  - 5월 4일
+  - 작별 인사
+  topic:
+  - 영화
+  - 말투·대사
+  - 명절·기념일
+  from:
+  - 스타워즈
+  find:
+  - 행운을 빌어요
+  - 작별 인사
+  - 응원 인사
+  - 5월 4일
+  - 스타워즈 데이
+  - 포스와 함께
+  - 영화 명대사
+  - SF 영화 인사
+variants:
+- text: 서울, 포스가 함께 하기를
+  note: '''스타워즈 데이 2025'' DDP 행사 기사 제목(이코노믹리뷰)'
+  src: https://www.econovill.com/news/articleView.html?idxno=693032
+  best: true
+  text_en: Seoul, may the Force be with you
+  note_en: Economic Review headline on the 'Star Wars Day 2025' DDP event
+- text: May the Fourth (5월 4일 인사)
+  note: 명대사와 5월 4일의 발음 유사성에서 유래(이코노믹리뷰 서술)
+  src: https://www.econovill.com/news/articleView.html?idxno=693032
+  use: false

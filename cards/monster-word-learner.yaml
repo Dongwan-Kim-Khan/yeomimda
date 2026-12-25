@@ -1,0 +1,125 @@
+id: monster-word-learner
+name:
+  ko: 단어 습득하는 몬스터
+  en: null
+aliases:
+- 00 습득하는 몬스터
+- 습득하는 몬스터
+- '#단어습득하는몬스터'
+kind: format
+origin:
+  region: kr
+  source: X 유저 트윗 해시태그
+  year: 2026
+  who: null
+  line: null
+  look: 해시태그와 몬스터 이모지
+  verified: web
+  src: https://gogumafarm.kr/%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ec%95%8c%eb%a0%a4-%eb%8b%ac%eb%9e%ac%ec%a7%80-2026%eb%85%84-1%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+  src2: https://maily.so/trendaword/posts/2nzn7d5grp5
+fetch:
+  query:
+  - 단어 습득하는 몬스터 밈
+  urls: []
+  local: null
+meaning: 새로 배운 표현을 챙겨 간다고 알리는 해시태그
+explain: X에 올라온 '단어 습득하는 몬스터'라는 말이 해시태그로 다시 퍼진 것이다. 처음 보는 낱말 조합이나 기억해 둘 표현을 챙긴다는 뜻이며, '일본어'나 '최애'처럼 앞말을 바꿔 무언가를
+  새로 알게 됐을 때 쓴다.
+meaning_en: '''Word-acquiring monster'' — a tag for grabbing a new expression for yourself'
+emotion:
+- 장난
+- 인정
+use_when:
+- 후배가 쓴 처음 듣는 줄임말을 받아 적을 때
+- 교환학생 친구에게 현지 인사말을 배웠을 때
+- 회의에서 들은 그럴듯한 업계 용어를 바로 써먹을 때
+- 댓글에서 기막힌 비유를 발견해 저장할 때
+use_when_en:
+- When you jot down a junior's new abbreviation
+- When an exchange friend teaches you a local greeting
+- When you instantly reuse fancy jargon from a meeting
+- When you save a brilliant comparison from the comments
+avoid:
+- 해시태그 없이 문장만 쓰기
+- 배운 단어가 아닌 평범한 문장에 붙이기
+avoid_en:
+- Only the sentence, without the hashtag
+- Attaching it to an ordinary sentence, not a newly learned word
+swap:
+  keep:
+  - 해시태그 문구
+  change:
+  - 앞 낱말(독서하는 몬스터 등)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초. 새로 가져온 표현 자막 아래에 해시태그 문구를 박에 맞춰 띄운다. 무음.
+  example:
+    situation: 새 유행어 배워 감
+    text: '#단어습득하는몬스터'
+    situation_en: Picking up a new buzzword
+    text_en: '#WordLearningMonster'
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  popular_since: 2026-01
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - X(트위터)
+  situations:
+  - 새로 배운 말
+  - 처음 보는 단어 조합
+  - 기억해 두고 싶은 표현
+  - 공부·독서
+  - 인용 트윗
+  - 엉뚱한 상황
+  see:
+  - 몬스터 이모지
+  topic:
+  - 인터넷 문화
+  - 줄임말·신조어
+  - 말투·대사
+  from:
+  - X
+  find:
+  - 새 표현 가져가기
+  - 해시태그 놀이
+  - 단어 습득
+  - 말 배우는 몬스터
+  - 트윗 해시태그
+  - 유행어 주워 먹기
+  - 배운 말 따라 쓰기
+  - 몬스터 이모지 태그
+variants:
+- text: 문장 습득하는 몬스터
+  note: '뉴스레터 트렌드어워드 495호: 초반엔 ''단어 습득하는 몬스터''나 이것으로 주로 쓰임'
+  src: https://maily.so/trendaword/posts/2nzn7d5grp5
+  text_en: 문장 습득하는 몬스터 (sentence-learning monster)
+  note_en: 'Trend A Word #495: one of the early common forms'
+- text: 독서하는 몬스터
+  note: '고구마팜 2026-01-26: 하고 있는 일·새로 배운 것을 앞에 붙임'
+  src: https://gogumafarm.kr/%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ec%95%8c%eb%a0%a4-%eb%8b%ac%eb%9e%ac%ec%a7%80-2026%eb%85%84-1%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+  text_en: 독서하는 몬스터 (book-reading monster)
+  note_en: 'Gogumafarm 2026-01-26: put what you''re doing or learned in front'
+- text: 트렌드 습득하는 몬스터 / 최애 습득하는 몬스터 / 일본어 습득하는 몬스터
+  note: 뉴스레터 트렌드어워드 495호(2026-03-05)에 실린 예
+  src: https://maily.so/trendaword/posts/2nzn7d5grp5
+  text_en: Trend-learning monster / fave-learning monster / Japanese-learning monster
+  note_en: 'Newsletter #495 (2026-03-05) usage examples'
+- text: 알콜 습득하는 몬스터
+  note: '뉴스레터 트렌드어워드 495호: 단어가 아니라 뭐든 새로우면 붙이는 확장 예시'
+  src: https://maily.so/trendaword/posts/2nzn7d5grp5
+  best: true
+  text_en: Alcohol-learning monster
+  note_en: 'Maily #495: extended to anything new, not just words'

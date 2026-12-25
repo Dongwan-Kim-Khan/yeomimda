@@ -1,0 +1,160 @@
+id: eoseo-ta-kospi
+name:
+  ko: 어서 타! (코스피 폭등)
+  en: null
+aliases:
+- 설명할 시간이 없어, 어서 타
+- 설명할 시간이 없어, 빨리 타
+- 어이 김씨 빨리 타
+- 어서 내려
+kind: image
+origin:
+  region: kr
+  source: '''신세기 에반게리온'' 미사토가 신지를 차에 태우는 장면의 ''설명할 시간이 없어, 어서 타!'''
+  note: 주가가 빠질 때는 '어서 내려'로 바꾼 판도 돌았고, 키움증권은 유해진이 나오는 광고에 가져다 썼다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/29
+  src2: https://namu.wiki/w/%EC%84%A4%EB%AA%85%ED%95%A0%20%EC%8B%9C%EA%B0%84%EC%9D%B4%20%EC%97%86%EC%96%B4,%20%EB%B9%A8%EB%A6%AC%20%ED%83%80
+fetch:
+  query:
+  - 어서 타! (코스피 폭등)
+  urls:
+  - url: https://www.youtube.com/watch?v=JgTxOYJtR5I
+    start: '0:36.0'
+    end: '0:42.5'
+    note: YTN(공식) — YTN 앵커리포트 2026-02-26(80초). 0:36.5~0:42에 이재용 회장이 전쟁터 배경에서 차 문을 열고 손을 내미는 AI 그림 밈('설명할 시간이 없어
+      어서 타!')이 전체 화면으로 나옴.
+  - url: https://www.youtube.com/watch?v=zBbCcf04gwo
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=aV0mhRvHAkY
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=NaD_DD4M7rg
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+template:
+  url: https://i3.ruliweb.com/img/26/02/26/19c99abcca9c77d.webp
+  page: https://www.youtube.com/watch?v=JgTxOYJtR5I
+  file: cache/_templates/eoseo-ta-kospi.jpg
+  size:
+  - 887
+  - 596
+  blank: false
+  animated: false
+  boxes: []
+  caption: top
+  note: 코스피 폭등 "설명할 시간이 없어 어서 타!" AI 패러디(HBM4 로켓+이재용) 짤. webp→jpg 변환.
+meaning: 급등하는 주식에 얼른 올라타라고 재촉하는 짤
+explain: '''신세기 에반게리온''에서 미사토가 신지를 차에 태우는 장면의 대사에서 나왔다. 2026년 코스피가 치솟자 AI로 그린 기업 총수가 차 문을 열고 타라고 하는 그림이 돌았다. 지금
+  안 타면 늦는다고 부추길 때 쓴다.'
+meaning_en: '''Hurry, get on!'' — a stock meme born when KOSPI was hitting record highs.'
+emotion:
+- 급함
+- 주식
+use_when:
+- 내가 안 산 종목이 치솟는데 친구가 빨리 사라고 할 때
+- 닫히기 직전인 엘리베이터에서 친구가 얼른 타라고 부를 때
+- 신상 맛집 오픈런에 당장 따라나서라고 할 때
+- 유행에 뒤처진 친구를 지금이라도 끌어들일 때
+use_when_en:
+- When a stock you skipped soars and a friend says buy now
+- When a friend yells to hop into the closing elevator
+- When someone drags you to queue at a new restaurant
+- When you pull a late friend into a trend
+avoid:
+- 투자 권유로 읽히게 쓰기(주식 급등에 올라타라는 뜻)
+- 실존 기업 총수 얼굴을 조롱 용도로 쓰기
+- AI로 만든 인물을 실제 사진처럼 속이기
+avoid_en:
+- Wording that reads as investment advice (it means jump on a surging stock)
+- Using a real company chairman's face to mock him
+- Passing off AI-made people as real photos
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 차 문이 벌컥 열리는 컷에 '설명할 시간이 없어, 어서 타!'를 띄우고 급정거 소리를 넣는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-5
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이재용
+  - 최태원
+  - 정의선
+  - 유해진
+  - 카츠라기 미사토
+  - 이카리 신지
+  - 젠슨 황
+  works:
+  - 신세기 에반게리온
+  - 키움증권 광고(유해진)
+  situations:
+  - 주식 급등
+  - 코스피
+  - 급함
+  - 막차
+  - 투자
+  - 유행 합류
+  - 타이밍
+  see:
+  - 차
+  - 자동차
+  - 로봇
+  topic:
+  - 경제·주식
+  - 애니·만화
+  - 일본 밈
+  from:
+  - 에반게리온
+  - 신세기 에반게리온
+  - 키움증권
+  find:
+  - 설명할 시간 없어 빨리 타
+  - 주식 폭등
+  - 빨리 올라타
+  - 차에 타라는 말
+  - 오르는 주식 급하게
+  - 지금 사야 해
+  - 투자 권유 밈
+  - 코스피 상승장
+variants:
+- text: 설명할 시간이 없어, 어서 내려!!
+  note: 코스피 하락 때 나온 반대 버전
+  src: https://namu.wiki/w/%EC%84%A4%EB%AA%85%ED%95%A0%20%EC%8B%9C%EA%B0%84%EC%9D%B4%20%EC%97%86%EC%96%B4,%20%EB%B9%A8%EB%A6%AC%20%ED%83%80
+  text_en: No time to explain, hurry and get off!!
+  note_en: 'Namuwiki: the reverse version from when KOSPI fell'
+- text: 어이 김씨 빨리 타
+  note: 2026년 3월 코스피 급락 예상 때 인스턴트 커피를 빨리 '탄다'는 말장난 파생
+  src: https://namu.wiki/w/%EC%84%A4%EB%AA%85%ED%95%A0%20%EC%8B%9C%EA%B0%84%EC%9D%B4%20%EC%97%86%EC%96%B4,%20%EB%B9%A8%EB%A6%AC%20%ED%83%80
+  text_en: Hey Mr. Kim, hurry and 타 (get on / mix it)
+  note_en: 'Namuwiki: Mar 2026 pun on ''mixing'' instant coffee before a KOSPI drop'
+- text: 내가 다시 온다 캤제, 으이? 어서 타
+  note: 코스피가 다시 반등하자 추가된 문구
+  src: https://namu.wiki/w/%EC%84%A4%EB%AA%85%ED%95%A0%20%EC%8B%9C%EA%B0%84%EC%9D%B4%20%EC%97%86%EC%96%B4,%20%EB%B9%A8%EB%A6%AC%20%ED%83%80
+  best: true
+  text_en: I told ya I'd be back, didn't I? 어서 타 (Hurry, get on)
+  note_en: 'Namuwiki: line added when KOSPI rebounded'

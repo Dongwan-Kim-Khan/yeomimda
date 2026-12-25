@@ -1,0 +1,122 @@
+id: gananhage-kasseo
+name:
+  ko: 가난하게 컸어?
+  en: null
+aliases:
+- 가난하게 컸어
+- 하도 잘 참아서
+- 작은 아씨들 가난하게 컸어
+kind: line
+origin:
+  region: kr
+  source: tvN 드라마 '작은 아씨들'(2022) 장마리(공민정)가 오인경(남지현)에게 한 대사
+  note: 김고은이 2026년 10월 부산국제영화제에서 이 대사가 다시 화제인 것을 직접 이야기했다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/271
+fetch:
+  query:
+  - 가난하게 컸어?
+  urls:
+  - url: https://www.youtube.com/watch?v=-rIjHa6I6N8
+    start: '1:04.5'
+    end: '1:15.5'
+    note: 'tvN DRAMA(공식) — ''남지현, 훅 들어온 선배 공민정의 한마디에 상처 #작은아씨들 EP.1''(81초). 1:06쯤 장마리(공민정)가 후배 오인경(남지현)에게 ''가난하게
+      컸어?''라고 묻는 장면.'
+  local: null
+meaning: 지나치게 잘 참고 아끼는 사람에게 던지는 드라마 대사
+explain: 드라마 '작은 아씨들'(2022)에서 기자 선배가 후배에게 묻고 '하도 잘 참아서'라고 덧붙인 말이다. 2026년에 짤과 짧은 영상으로 다시 돌았다. 실제 형편을 묻는 게 아니라, 궁상맞게
+  아끼거나 버티는 친한 사람을 장난으로 놀릴 때 쓴다.
+meaning_en: '''Did you grow up poor?'' — a line from the 2022 drama Little Women that trended again in clips; it
+  spread more after Kim Go-eun mentioned it at BIFF in Oct 2026.'
+emotion:
+- 어이없음
+- 짜증
+use_when:
+- 친구가 남은 양념까지 밥에 싹싹 비벼 먹을 때
+- 동료가 야근을 군말 없이 버틸 때
+- 추운데도 난방비 아낀다며 패딩을 입고 잘 때
+- 다 쓴 치약을 가위로 갈라 쓰는 걸 봤을 때
+use_when_en:
+- When a friend mixes rice into the very last of the sauce
+- When a coworker endures overtime without a word
+- When someone sleeps in a puffer to save on heating
+- When you see someone cut open an empty toothpaste tube
+avoid:
+- 실제 가난·빈곤을 조롱하는 용도
+- 드라마 대사를 출처 없이 인용하기
+- 상대에게 던지는 말로 쓰다 실제 모욕이 되는 경우
+avoid_en:
+- Mocking real poverty
+- Quoting the drama line without credit
+- Saying it at someone so that it becomes a real insult
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 치약을 끝까지 짜는 손을 가까이 잡은 뒤, 정색한 얼굴 컷에 질문을 자막으로 띄우고 1초 멈춘다.
+  example:
+    situation: 편의점 1+1만 고르는 나
+    text: 가난하게 컸어?
+    situation_en: Me picking only 1+1 deals at the store
+    text_en: Did you grow up poor?
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-10
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 공민정(장마리 역)
+  - 남지현(오인경 역)
+  - 김고은(오인주 역)
+  works:
+  - 작은 아씨들
+  - 은중과 상연
+  situations:
+  - 참음
+  - 아낌
+  - 절약
+  - 상처
+  - 드라마 대사
+  - 친구 장난
+  - 야근
+  see:
+  - 배우
+  - 드라마 장면
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 작은 아씨들
+  - 은중과 상연
+  find:
+  - 가난하게 컸냐 대사
+  - 잘 참는다고 말할 때
+  - 드라마 명대사 짤
+  - 참을성 좋다고 비꼴 때
+  - 재유행한 드라마 대사
+  - 어이없는 칭찬 대사
+  - 궁금하다는 눈빛 대사
+variants:
+- text: '"너 가난하게 컸어..?" 진선규X박보경 부부의 깊이가 다른(?) 가난 챌린지'
+  note: MBC 예능 선공개 제목, 알뜰한 부부
+  text_en: '"Did you grow up poor..?" The couple''s next-level(?) frugality challenge'
+  note_en: MBC variety preview title about a thrifty couple
+  src: https://www.youtube.com/watch?v=ttgy82wFAqA
+  best: true

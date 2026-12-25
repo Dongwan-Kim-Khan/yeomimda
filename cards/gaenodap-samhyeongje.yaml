@@ -1,0 +1,110 @@
+id: gaenodap-samhyeongje
+name:
+  ko: 개노답 삼형제
+  en: Hopeless Trio (Oishinbo Ramen Trio)
+aliases:
+- 라면 삼총사
+- 개노답 삼총사
+- 개노답 삼인방
+kind: image
+origin:
+  region: global
+  source: 만화 〈맛의 달인〉 38권 라면 전쟁 편
+  year: null
+  who: 라면 삼총사(다이시 유조·데가와 미노루·타키 야스시)
+  line: 라면 삼총사를 데려왔단다
+  look: 검은 민소매 차림의 건장한 남자 세 명이 위아래 세 컷에 차례로 소개되는 만화 장면
+  verified: web
+  src: https://namu.wiki/w/%EB%9D%BC%EB%A9%B4%20%EC%82%BC%EC%B4%9D%EC%82%AC
+  src2: https://www.pullbbang.com/board/boardView.pull?code=17409296
+fetch:
+  query:
+  - 개노답 삼형제 원본
+  - 맛의 달인 라면 삼총사
+  urls: []
+  local: null
+meaning: 답이 없는 문제 사례 셋을 한 컷에 묶어 소개하는 만화 패러디 틀
+explain: 일본 만화 〈맛의 달인〉 38권의 '라면 삼총사' 소개 장면에 대사를 바꿔 만든 짤이다. 원작에선 망해가는 라면집을 돕는 면·수프·고명 전문가들이지만, 패러디에선 어떤 주제의 최악 유형
+  셋을 꼽는 틀로 굳었다. 감당 안 되는 진상이나 실패 조합 셋을 늘어놓을 때 쓴다.
+meaning_en: A manga panel meme from Oishinbo repurposed to introduce three hopeless offenders or worst-case examples
+  of a topic.
+emotion:
+- 어이없음
+- 비꼼
+- 공감
+- 웃김
+use_when:
+- 조별 과제에서 연락 두절·무임승차·오탈자 지옥 팀원 셋이 모였을 때
+- 알바 중 만나는 최악의 손님 유형 셋을 묶어 썰 풀 때
+- 시험 기간 집중력을 갉아먹는 스마트폰 앱 셋을 고백할 때
+- 자취방 설거지·빨래·쓰레기 미루기를 한 번에 소개할 때
+use_when_en:
+- When a group project ends up with a ghost, a freerider, and a last-minute typo machine
+- When listing the three worst types of customers at a part-time job
+- When confessing the three apps ruining your exam study focus
+- When introducing the pile of dishes, laundry, and trash in your room
+avoid:
+- 특정 일반인 셋의 얼굴을 합성해 조롱·신상 털기에 쓰기
+- 장애·지역·성별 등 집단 전체를 비하하는 분류에 쓰기
+avoid_en:
+- Pasting photos of ordinary people to mock or dox them
+- Using the template to stereotype or demean protected groups
+swap:
+  keep:
+  - 세 컷 소개 구성
+  - 마지막 칸을 가장 심각한 사례로 배치
+  change:
+  - 주제
+  - 세 사람의 별명과 문제 행동
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 말풍선 글자만 바꿔 세 칸을 0.5초 간격으로 차례로 띄운다. 마지막 칸에 가장 공감되는 항목을 넣어 웃음을 터뜨린다.
+  example:
+    situation: 시험 전날 나를 망치는 유혹 셋을 소개할 때
+    text: 시험 전날 개노답 삼형제다 / 유튜브 알고리즘 / 야식 배달 / 갑작스런 방 청소
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2015-02
+risk:
+  level: high
+  note: 출판 만화 컷이라 저작권은 작가와 출판사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 다이시 유조
+  - 데가와 미노루
+  - 타키 야스시
+  works:
+  - 맛의 달인
+  situations:
+  - 진상
+  - 문제 유형 정리
+  - 팀플
+  - 공감 개그
+  see:
+  - 만화 3컷
+  - 민소매 남자 셋
+  - 흑백 만화
+  topic:
+  - 애니·만화
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 맛의 달인
+  - 후타바 채널
+  - 루리웹
+  find:
+  - 만화 남자 셋 소개 짤
+  - 라면 전문가 셋 밈
+  - 답 없는 세 유형 짤
+  - 검은 런닝 3명 만화

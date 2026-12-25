@@ -1,0 +1,118 @@
+id: wakppu-ball
+name:
+  ko: 왁뿌볼
+  en: Wax Breaking Ball (Wakppu Ball)
+aliases:
+- 왁스 뿌시기 볼
+- Wax Breaking Ball
+kind: line
+origin:
+  region: kr
+  source: 틱톡·숏폼 촉감 완구 유행
+  year: 2025
+  who: (특정 인물 없음)
+  line: 왁뿌볼
+  look: 말랑한 클레이 겉면에 굳힌 왁스를 손으로 눌러 바삭하게 부수는 장면
+  verified: web
+  src: https://namu.wiki/w/%EC%99%81%EB%BF%8C%EB%B3%BC
+  src2: https://www.hani.co.kr/arti/economy/economy_general/1267879.html
+fetch:
+  query:
+  - 왁뿌볼 뜻
+  - 왁뿌볼 asmr
+  urls: []
+  local: null
+meaning: 왁스 코팅을 부수며 소리·촉감을 즐기는 스트레스 해소 완구
+explain: '''왁스 뿌시기 볼''을 줄인 말로, 말랑한 클레이 겉을 왁스로 코팅한 뒤 손가락으로 눌러 깨뜨리는 소리를 즐기는 완구다. 2025년 말 해외 숏폼에서 스퀴시에 왁스를 입히는 영상이
+  유행한 뒤 2026년 여름 한국 문구점과 온라인 쇼핑몰까지 번졌다. ASMR이나 디저트·장난감 바삭함을 빗댈 때 쓴다.'
+meaning_en: Short for 'wax breaking ball', a sensory ASMR stress-relief toy where you crush a thin wax shell coated
+  over soft clay.
+emotion:
+- 쾌감
+- 힐링
+- 신기함
+use_when:
+- 바삭하게 깨지는 초콜릿 코팅 디저트를 먹기 직전에
+- 팀플 회의 끝나고 손에 잡히는 걸 꾹 쥐어짜고 싶을 때
+- 문구점에서 유행템을 찾고 인증샷을 올릴 때
+- 딱딱한 눈 덩이나 얼음층을 발로 밟아 부술 때
+use_when_en:
+- Right before cracking open a crisp chocolate-coated dessert
+- Wanting to squeeze something to vent right after a group project meeting
+- Posting a photo after finding the trendy item at a stationery shop
+- Stepping on a thin crust of frozen snow or ice to crunch it
+avoid:
+- 어린이 대상 DIY 영상에서 안전 주의 없이 소개하기
+- 전자레인지 가열을 아무 안내 없이 따라 하게 만들기
+avoid_en:
+- Showing DIY versions to kids without safety warnings
+- Encouraging viewers to microwave the toy without caution
+swap:
+  keep:
+  - 겉면이 바삭하게 부서지는 느낌
+  - '''왁뿌''라는 줄임말 어감'
+  change:
+  - 부수는 대상(장난감, 디저트 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 소리(파사삭)를 살려 자막과 함께 넣는다.
+  example:
+    situation: 편의점에서 초콜릿 껍질 깨 먹는 디저트를 샀을 때
+    text: 오늘의 스트레스 해소 왁뿌볼
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-06
+risk:
+  level: low
+  note: 유행 단어 자체는 자유롭게 쓸 수 있지만 일부 제품에서 유해물질이 검출된 적이 있어 제품 추천은 조심해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 스트레스 해소
+  - ASMR
+  - 유행템
+  - 디저트
+  see:
+  - 말랑이
+  - 왁스 코팅
+  - 손으로 누르기
+  topic:
+  - 줄임말·신조어
+  - 틱톡 챌린지
+  - 쇼핑
+  from:
+  - 숏폼 완구 유행
+  find:
+  - 왁스 뿌시기 볼 줄임말
+  - 겉에 왁스 바른 말랑이
+  - 바삭 소리 나는 장난감
+  - 파사삭 깨지는 볼 ASMR
+  - 창신동 완구거리 유행템
+variants:
+- text: 청사과 왁뿌볼
+  note: 패션 플랫폼 검색량이 크게 늘어난 인기 색상 상품명
+  src: https://www.hani.co.kr/arti/economy/economy_general/1267879.html
+  text_en: Green apple wakppu ball
+  note_en: Popular flavor/color variant whose searches surged on shopping platforms
+- text: 제주감귤왁뿌볼
+  note: 세븐일레븐이 초콜릿 코팅 디저트로 출시한 상품명
+  src: https://www.hani.co.kr/arti/economy/economy_general/1267879.html
+  text_en: Jeju tangerine wakppu ball
+  note_en: A chocolate-coated dessert released by 7-Eleven inspired by the toy
+- text: 왁뿌 크루아상
+  note: 카라멜 시럽 등을 입혀 깨 먹는 빵류를 부르는 말
+  src: https://namu.wiki/w/%EC%99%81%EB%BF%8C%EB%B3%BC
+  text_en: Wakppu croissant
+  note_en: Nickname for croissants coated in crackly caramel glaze

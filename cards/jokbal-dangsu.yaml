@@ -1,0 +1,143 @@
+id: jokbal-dangsu
+name:
+  ko: 족발당수
+  en: Jokbal dangsu
+aliases:
+- 足발唐手
+- 족발당수 킥
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC) 우리 미팅했어요 특집 (2008)
+  year: 2008
+  who: 정형돈
+  line: (발차기)
+  look: 정형돈이 대충 날리는 발차기. 노홍철의 막춤을 저지하며 처음 사용
+  verified: checked
+  src: https://namu.wiki/w/%EC%A1%B1%EB%B0%9C%EB%8B%B9%EC%88%98
+fetch:
+  query:
+  - 무한도전 정형돈 족발당수 우리 미팅했어요
+  urls:
+  - url: https://www.youtube.com/watch?v=dzFOlwzhIeo
+    start: '1:21.5'
+    end: '1:27.0'
+    note: '오분순삭(공식) — 무한도전 족발당수 모음(해양구조대 편) 정형돈이 정준하에게 날아차기 족발당수를 명중시키는 장면 (화면 자막: 족발 / 족발 당수 / 족발 당수 명중)'
+  local: null
+meaning: 정형돈 필살 발차기
+explain: 〈무한도전〉 우리 미팅했어요 특집(2008)에서 정형돈이 노홍철의 막춤을 막으며 처음 쓴, 대충 날리는 발차기. 장난치는 상대를 발로 가볍게 밀어낼 때 쓴다.
+meaning_en: Jeong Hyeong-don's signature finishing kick.
+emotion:
+- 웃김
+- 몸개그
+use_when:
+- 발차기 장면 효과
+- 투닥투닥 컷
+- 친구가 장난치다 대충 날리는 발차기를 막아 낼 때
+- 동생이 까불 때 가볍게 발로 밀어내는 장면
+- 예능처럼 어설픈 발차기 한 방으로 상황을 정리할 때
+use_when_en:
+- Effect for kick scenes
+- Playful scuffles
+- When you block a friend's half-hearted playful kick
+- When you lightly shove a pestering younger sibling away with your foot
+- When one clumsy kick settles a silly skirmish
+avoid:
+- MBC 원본 영상을 길게 쓰기(저작권)
+- 정형돈을 조롱하는 연출
+- 진짜 폭행처럼 읽히게 쓰기
+avoid_en:
+- Using the original MBC footage at length (copyright)
+- Staging it to mock Jeong Hyeong-don
+- Using it so it reads as a real assault
+swap:
+  keep:
+  - 대충 날리는 발차기
+  change:
+  - 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 발차기·투닥 컷에서 대충 날리는 발차기 순간을 박에 맞춘다. 원음 효과음만 낮게.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 영상과 자막에는 저작권이 있어요. 문구만 쓰면 괜찮아요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 정형돈
+  - 노홍철(최초 피해자)
+  - 정준하(주 피해자)
+  - 길
+  - 성시경
+  works:
+  - 무한도전 우리 미팅했어요 특집(2008)
+  - SOS 해양구조대 특집(2009-07)
+  - 무한도전 WM7(2010)
+  - 남녀탐구생활
+  situations:
+  - 발차기
+  - 제지
+  - 웃음 타격
+  - 몸개그
+  - 드롭킥
+  - 막춤 저지
+  - 안전수칙 홍보
+  see:
+  - 발차기
+  - 정형돈
+  topic:
+  - 예능
+  - 코미디
+  - 스포츠
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 대충 날리는 발차기
+  - 족발 발차기
+  - 필살 발차기
+  - 허술한 발차기
+  - 막춤 저지
+  - 옛날 예능 발차기
+  - 무도 필살기
+variants:
+- text: '[귀멸의 칼날] 렌고쿠 족발당수'
+  note: 애니 캐릭터 발차기 장면에 붙인 영상 제목
+  src: https://www.youtube.com/watch?v=IeMC6fASrv8
+  best: true
+  text_en: '[Demon Slayer] Rengoku''s 족발당수 (signature kick)'
+  note_en: video title on an anime character's kick scene
+- text: 닭발당수
+  note: 박명수가 비슷한 발차기를 할 때 붙은 패러디 자막
+  src: https://namu.wiki/w/%EC%A1%B1%EB%B0%9C%EB%8B%B9%EC%88%98
+  use: false
+- text: 맨발당수
+  note: 2012 MBC 연예대상 뒤 박명수가 발차기할 때 뜬 자막
+  src: https://namu.wiki/w/%EC%A1%B1%EB%B0%9C%EB%8B%B9%EC%88%98
+  use: false
+- text: 족발슬램
+  note: 2008 베이징 올림픽 특집 레슬링편에서 선보인 기술(관련 기술)
+  src: https://namu.wiki/w/%EC%A1%B1%EB%B0%9C%EB%8B%B9%EC%88%98
+  use: false
+- text: 원이&미나미 앞에서 족발당수 날리는 마스코트 ㅋㅋㅋ (ft. 무한도전)
+  note: 야구장 마스코트 발차기 쇼츠 제목
+  src: https://www.youtube.com/watch?v=aKStFl4oJ_I
+  text_en: Mascot throwing a 족발당수 (signature kick) in front of Wonyi & Minami lol (ft. Infinite Challenge)
+  note_en: 'Shorts title: a ballpark mascot''s kick'
+- text: 길거리에서 대선배 명치에 족발당수 꽂아버린 여배우 ㅋㅋㅋ
+  note: 예능 속 발차기 장면 쇼츠 제목
+  src: https://www.youtube.com/watch?v=Th5QAx1usxM
+  text_en: Actress lands a 족발당수 (flying kick) on a senior's solar plexus in the street lol
+  note_en: Shorts title of a kick scene from a variety show

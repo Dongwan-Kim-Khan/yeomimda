@@ -1,0 +1,117 @@
+id: molru
+name:
+  ko: 몰?루
+  en: Mol?ru (I Dunno)
+aliases:
+- 몰루콘
+- 아로나 몰?루
+- ㅁ?ㄹ
+kind: image
+origin:
+  region: kr
+  source: 블루 아카이브 2차 창작 디시콘 '기적의 블루아카콘!' (아로나)
+  year: 2021
+  who: 아로나
+  line: 몰?루
+  look: 파란 머리 캐릭터 아로나가 멍한 표정으로 양팔을 W자로 들어 올리며 어깨를 으쓱하는 이모티콘
+  verified: web
+  src: https://namu.wiki/w/%EB%AA%B0%3F%EB%A3%A8
+  src2: https://www.youtube.com/watch?v=A_zFb-zVM4o
+fetch:
+  query:
+  - 몰?루
+  - 아로나 몰루콘
+  - 블루 아카이브 몰?루
+  urls: []
+  local: null
+meaning: 모른다는 말을 멍하고 얄밉게 둘러대는 대답 밈
+explain: 2021년 2월 〈블루 아카이브〉 팬이 만든 디시콘 '기적의 블루아카콘!'에 아로나 캐릭터와 커뮤니티 말투 'ㅁ?ㄹ'을 합쳐 넣으며 폭발적으로 퍼졌다. 이후 넥슨이 국내 사전등록 카카오톡
+  이모티콘으로 공식 채택했다. 진짜 모르거나 알면서도 장난스럽게 대답을 피할 때 쓴다.
+meaning_en: A playful 'I dunno?' meme combining the Korean shorthand '몰루' with a blank-faced Arona sticker from
+  Blue Archive fan art, later adopted into official promotional stickers.
+emotion:
+- 시치미
+- 능청
+- 귀여움
+- 킹받음
+use_when:
+- 친구 단톡방에서 질문이 올라왔는데 귀찮거나 진짜 모를 때
+- 시험 끝나고 친구가 답을 물어보는데 어영부영 넘어갈 때
+- 팀플 회의에서 예상치 못한 질문이 들어온 상황을 자조적으로 표현할 때
+- 단어나 이름에 물음표를 끼워 넣어 어설픈 패러디 말장난을 만들 때
+- 고양이나 캐릭터가 멍하게 앉아 있는 짤에 한 줄 자막을 달 때
+use_when_en:
+- Replying to a friend's group-chat question when you genuinely have no clue
+- Dodging a classmate asking for exam answers after the test
+- Making a self-deprecating joke about blanking during a team meeting
+- Slipping a question mark into a word or name as a goofy parody pun
+- Captioning a blank-faced pet or character reaction image
+avoid:
+- 업무 보고나 고객 응대처럼 정확한 답변이 필요한 자리
+- 상대가 급하고 진지한 도움을 요청하는 상황
+- 무허가 2차 창작 이미지를 상업 광고나 굿즈에 쓰기
+avoid_en:
+- Work reports or customer support where accurate answers matter
+- Urgent or serious requests for help
+- Using fan-made sticker artwork in unlicensed commercial ads or merch
+swap:
+  keep:
+  - 가운데에 물음표를 끼운 '몰?루' 표기
+  - 어깨를 으쓱하는 멍한 태도
+  change:
+  - 물음표를 넣는 다른 낱말·캐릭터 이름(아!루 등)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 대답 대신 정지 짤로 1초 툭 띄우거나, 짧은 물음표 효과음을 붙이면 시치미 떼는 맛이 산다.
+  example:
+    situation: 친구가 '내일 발표 자료 네가 맡았지?'라고 물을 때
+    text: 몰?루
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2021-02
+risk:
+  level: mid
+  note: 게임 캐릭터를 활용한 2차 창작·공식 이모티콘이라 이미지는 개인적·가벼운 용도로만 쓰는 게 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 아로나
+  works:
+  - 블루 아카이브
+  situations:
+  - 질문 회피
+  - 모름
+  - 장난
+  - 단톡방 짤
+  see:
+  - 파란 머리 캐릭터
+  - 양팔 으쓱
+  - 멍한 표정
+  - 물음표
+  topic:
+  - 게임
+  - 표정 짤
+  - 말투·대사
+  from:
+  - 블루 아카이브
+  find:
+  - 아로나 어깨 으쓱 짤
+  - 블루아카 모르는 척 이모티콘
+  - ㅁ?ㄹ 짤
+  - 가운데 물음표 밈
+variants:
+- text: 몰?루는 건가...
+  note: 명일방주 켈시콘 등 여러 게임 팬덤으로 번진 문장형 패러디
+  src: https://namu.wiki/w/%EB%AA%B0%3F%EB%A3%A8
+  text_en: Are you saying you don't know...?
+  note_en: A sentence-form parody adopted across other game fandoms such as Arknights

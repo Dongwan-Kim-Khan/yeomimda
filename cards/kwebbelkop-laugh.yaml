@@ -1,0 +1,124 @@
+id: kwebbelkop-laugh
+name:
+  ko: 쿠에벨콥 웃음소리
+  en: null
+aliases:
+- Kwebbelkop Laughing
+- 쿠에벨콥 웃음
+- 쿠에벨콥 웃음소리
+- YourRAGE 웃음소리
+- 브레인롯 웃음
+kind: sound
+origin:
+  region: global
+  source: YourRAGE의 웃음소리를 Kwebbelkop 얼굴에 입힌 틱톡 편집(2026년)
+  note: 소리의 주인과 얼굴의 주인이 서로 다른 사람이다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/181
+fetch:
+  query:
+  - 쿠에벨콥 웃음소리
+  urls:
+  - url: https://www.youtube.com/watch?v=fawYcHkfiQw
+    start: '0:00.0'
+    end: '0:05.8'
+    note: '''YourRage Laugh Sound Effect''(6초, 2026-01-12, 비공식 효과음 업로드, 화면은 스피커 아이콘 고정). 원본은 YourRAGE 방송 중 웃음소리이고,
+      Kwebbelkop 얼굴 영상과 엮은 편집이 틱톡에서 유행함.'
+  local: null
+meaning: 새된 괴상한 웃음을 붙이는 효과음 밈
+explain: 원래는 YourRAGE라는 미국 방송인이 방송 중에 낸 새된 웃음이다. 네덜란드 출신 Kwebbelkop이 활짝 웃는 얼굴에 이 소리를 덧입힌 편집이 2026년 틱톡에서 돌았다. 어이없는
+  장면을 마무리할 때 쓴다.
+meaning_en: A sound meme pairing streamer YourRAGE's bizarre laugh with YouTuber Kwebbelkop's face; a signature
+  brainrot sound of summer 2026.
+emotion:
+- 괴상
+- 브레인롯
+use_when:
+- 친구가 계단에서 혼자 헛발질했을 때
+- 새벽에 별것도 아닌 일로 웃음이 안 멈출 때
+- 자신만만하던 요리가 새까맣게 나왔을 때
+- 말도 안 되는 변명을 진지하게 들었을 때
+use_when_en:
+- When your friend misses a step all by themselves
+- When you can't stop laughing at nothing at 3am
+- When your confident cooking comes out charcoal
+- When you hear a ridiculous excuse told with a straight face
+avoid:
+- 진지하거나 슬픈 장면 뒤에 얹기(웃음소리라 분위기를 깸)
+- 소리 없이 자막으로만 쓰기
+- 웃음소리를 길게 반복해 귀 아프게 깔기
+avoid_en:
+- After serious or sad scenes (the laugh breaks the mood)
+- Captions only, with no sound
+- Looping the laugh so long it hurts the ears
+swap:
+  keep: []
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 황당한 장면이 끝나는 순간 다른 소리를 끄고 웃음만 2초쯤 크게 튼다.
+  example:
+    situation: 어이없이 웃긴 컷
+    text: (괴상한 웃음소리)
+    situation_en: An absurdly funny cut
+    text_en: (bizarre laugh)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-7
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - YourRAGE
+  - Kwebbelkop
+  works: []
+  situations:
+  - 웃음
+  - 브레인롯
+  - 사운드 밈
+  - 리액션
+  - 어이없음
+  - 트랜지션
+  - 엣지 편집
+  see:
+  - 웃는 얼굴
+  topic:
+  - 효과음
+  - 유튜버·스트리머
+  - 틱톡 챌린지
+  from:
+  - 유튜브
+  find:
+  - 이상한 웃음소리
+  - 괴상한 웃음
+  - 브레인롯 소리
+  - 웃는 유튜버 얼굴
+  - 스트리머 웃음 편집
+  - 하하하 웃는 소리
+  - 웃음 사운드
+  - 틱톡 웃음 밈
+variants:
+- text: Kwebbelkop’s laugh is so funny bro
+  note: 틱톡에서 이 웃음소리를 붙인 편집 영상 캡션
+  src: https://knowyourmeme.com/memes/kwebbelkop-laughing-yourrage-laugh
+  best: true
+  note_en: TikTok caption on an edit with this laugh
+- text: ik its the yourrage laugh dont attack me
+  note: 틱톡 영상 캡션, 사실 YourRAGE 웃음인 걸 안다고 미리 밝힘
+  src: https://knowyourmeme.com/memes/kwebbelkop-laughing-yourrage-laugh
+  note_en: 'TikTok caption: knows it''s really YourRAGE''s laugh'

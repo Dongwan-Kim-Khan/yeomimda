@@ -1,0 +1,115 @@
+id: nae-chingu-jinseok
+name:
+  ko: 내 친구 진석이
+  en: My friend Jinseok
+aliases:
+- 윤가놈 내 친구 진석
+- 내가 왜 니 친구야
+- 오늘만 친구하지 말자 진석아
+kind: line
+origin:
+  region: kr
+  source: 윤가놈(치지직·트위치) 방송
+  year: null
+  who: 윤가놈(윤진석)
+  line: 내 친구 진석이
+  look: 시청자들이 본명을 부르며 친구 행세를 하자 윤가놈이 정색하며 '내가 왜 니네랑 친구를 해야 되냐고' 외치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%9C%A4%EA%B0%80%EB%86%88
+  src2: https://bbs.ruliweb.com/community/board/300143/read/74765416
+fetch:
+  query:
+  - 윤가놈 내 친구 진석
+  - 내가 왜 니 친구야
+  urls:
+  - url: https://www.youtube.com/watch?v=B49h8RdrsuY
+    start: '0:03.0'
+    end: '0:10.1'
+    note: 이름·번호·얼굴도 모른다며 '내가 왜 니네랑 친구를 해야 되냐고' 외치는 장면
+  local: null
+meaning: 상대가 싫어하는데도 억지로 절친 행세를 하며 놀리는 말
+explain: 스트리머 윤가놈(본명 윤진석)의 시청자들이 본명을 부르며 친구라고 우기고, 윤가놈이 '내가 왜 니 친구냐'고 화내는 것까지가 한 세트인 밈이다. '오늘만 친구하지 말자 진석아' 같은 변형도
+  있다. 일부러 친한 척하며 놀리거나 장난으로 거리를 둘 때 쓴다.
+meaning_en: Pretending to be best friends with someone (originally streamer Yoon Ga-nom) to get an exasperated denial.
+emotion:
+- 놀림
+- 장난
+- 당황
+use_when:
+- 게임 방송이나 대회 채팅에서 뜬금없이 아는 사람인 척 드립을 칠 때
+- 유명해진 친구나 선배가 나오는 영상을 보고 억지로 친한 척할 때
+- 친구가 민망한 실수를 해서 장난스럽게 손절 선언을 할 때
+- 가까운 지인에게 일부러 선을 긋는 리액션을 받아내고 싶을 때
+use_when_en:
+- When making a fake-acquaintance joke in a live game chat
+- When jokingly bragging about a friend who got slightly famous
+- When playfully disowning a friend after an embarrassing blunder
+- When teasing someone who always reacts strongly to over-familiarity
+avoid:
+- 실제 방송인·연예인에게 사생활 침해나 스토킹으로 느껴질 선 넘은 연락
+- 상대가 진지하게 불편하다고 밝힌 모임이나 채팅창
+avoid_en:
+- Cross-the-line messages that feel like stalking to real creators
+- Chats where the other person has seriously asked you to stop
+swap:
+  keep:
+  - 내 친구 + 본명 호칭 구조
+  - 내가 왜 니 친구냐 식의 정색 반응
+  change:
+  - 앞에 붙이는 수식어
+  - 대상 이름
+edit:
+  layout: band
+  sec: 7.0
+  audio: none
+  note: 상대의 당황·정색 리액션과 함께 한 줄 자막으로 짧게 꽂는다.
+  example:
+    situation: 친구가 단체 채팅방에 흑역사 사진을 올렸을 때
+    text: 오늘만 친구하지 말자 진석아
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 본인이 지나친 친한 척을 꺼린다고 밝힌 적이 있으니 선을 넘지 않게 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 윤가놈
+  works:
+  - 윤가놈 방송
+  situations:
+  - 놀림
+  - 친한 척
+  - 채팅 드립
+  - 게임
+  see:
+  - 방송 화면
+  - 채팅창
+  - 남자
+  topic:
+  - 유튜버·스트리머
+  - 게임
+  - 말투·대사
+  - 친구
+  from:
+  - 치지직
+  find:
+  - 윤가놈 내가 왜 니 친구야
+  - 치지직 본명 드립
+  - 진석아 오늘만 친구하지 말자
+  - LCK 채팅 내 친구 진석이
+variants:
+- text: 오늘만 친구하지 말자 진석아
+  note: 대표 변형
+  src: https://namu.wiki/w/%EC%9C%A4%EA%B0%80%EB%86%88
+  text_en: Let's not be friends just for today, Jinseok
+  note_en: Variant

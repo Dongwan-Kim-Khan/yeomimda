@@ -1,0 +1,102 @@
+id: wanso
+name:
+  ko: 완소
+  en: Wanso (totally precious)
+aliases:
+- 완전 소중
+- 완소남
+- 완소녀
+- 완소템
+kind: line
+origin:
+  region: kr
+  source: 2000년대 중반 팬덤·인터넷 커뮤니티
+  year: null
+  who: 인터넷 이용자
+  line: 완소
+  look: (말뿐인 신조어)
+  verified: web
+  src: https://namu.wiki/w/%EC%99%84%EC%86%8C
+  src2: https://www.jjan.kr/article/20070507224704
+fetch:
+  query:
+  - 완소 뜻
+  - 완소남 신조어
+  urls: []
+  local: null
+meaning: '''완전 소중한''을 두 글자로 줄인 애정 표현'
+explain: 2000년대 중반 프로게이머 팬덤과 드라마 시청자 게시판 등에서 '완전 소중한'을 줄여 쓰며 퍼진 말이다. 좋아하는 인물 이름이나 물건 앞에 '완소○○'처럼 붙여 애정을 드러냈고, 2007년
+  포털 인기 신조어 결산에도 완소남이 꼽혔다. 아끼는 물건이나 최애를 옛 감성으로 치켜세울 때 쓴다.
+meaning_en: A 2000s Korean contraction of 'totally precious' (완전 소중한), prefixed to people or favorite items.
+emotion:
+- 애정
+- 호감
+- 추억
+use_when:
+- 10년째 버리지 못한 애착 후드티를 친구에게 소개할 때
+- 자취방에 들인 미니 식기세척기 덕분에 설거지 시간이 줄었을 때
+- 학식 메뉴 중 유일하게 줄 서서 먹는 반찬이 나온 날
+- 중고로 싸게 업어 온 기계식 키보드가 손에 딱 맞을 때
+- 2000년대 싸이월드 감성으로 반려동물 사진에 자막을 달 때
+use_when_en:
+- Showing off a worn hoodie you still cherish after ten years
+- Praising a mini dishwasher that rescued your small apartment life
+- Celebrating the one campus cafeteria side dish worth waiting in line for
+- Talking about a bargain secondhand keyboard that feels just right
+- Adding nostalgic 2000s Cyworld-style captions to a pet photo
+avoid:
+- 진지한 공식 보도자료나 학술 글의 수식어
+- 10대 대상 요즘 유행어인 척 포장하는 광고 카피
+avoid_en:
+- Formal press releases or academic writing
+- Ads pitching it to teenagers as brand-new slang
+swap:
+  keep:
+  - 두 글자 접두어 '완소'
+  change:
+  - 뒤에 붙는 사람이나 물건
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 2000년대 추억 분위기를 낼 때 자막에 두 글자만 굵게 얹어 준다.
+  example:
+    situation: 자취방에 들인 전기장판이 너무 따뜻할 때
+    text: 올겨울 내 완소템 등극
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2005'
+risk:
+  level: low
+  note: 일상 신조어라 저작권 걱정 없이 편하게 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 애정
+  - 추천
+  - 자랑
+  - 추억
+  see:
+  - 자막
+  - 텍스트
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 덕질
+  from:
+  - 인터넷 커뮤니티
+  find:
+  - 완전 소중 줄임말
+  - 2000년대 싸이월드 말투
+  - 완소남 원래 뜻
+  - 아끼는 물건 앞 접두어

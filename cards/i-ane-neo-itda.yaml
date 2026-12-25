@@ -1,0 +1,108 @@
+id: i-ane-neo-itda
+name:
+  ko: 이 안에 너 있다
+  en: You're in here (Lovers in Paris)
+aliases:
+- 파리의 연인 이동건 이 안에 너 있다
+- 윤수혁 가슴에 손 얹기
+- 이동건 명대사
+- 이안에너있다
+kind: scene
+origin:
+  region: kr
+  source: 파리의 연인 (SBS 드라마) 6화
+  year: 2004
+  who: 윤수혁(이동건 분)
+  line: 이 안에 너 있다
+  look: 어두운 가게 안에서 남자가 여자의 손을 자기 가슴에 얹게 하고 마주 보며 고백하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%ED%8C%8C%EB%A6%AC%EC%9D%98%20%EC%97%B0%EC%9D%B8
+  src2: https://blog.naver.com/misokkom/224478776783
+fetch:
+  query:
+  - 파리의 연인 이 안에 너 있다
+  urls:
+  - url: https://www.youtube.com/watch?v=93SoAjhX4_E
+    start: '0:09.1'
+    end: '0:13.6'
+    note: 윤수혁이 '이 안에 너 있다'라고 말하는 장면(24초 클립)
+  local: null
+meaning: 가슴에 손을 얹게 하며 건네는 진지한 고백
+explain: SBS 드라마 〈파리의 연인〉에서 윤수혁(이동건)이 다른 사람만 생각하는 강태영에게 자기 가슴에 손을 얹게 하고 건넨 고백. 이동건을 대표하는 명대사로 지금도 꼽힌다. 진지한 척 마음을
+  전하거나 장난스럽게 고백할 때 쓴다.
+meaning_en: A serious confession made with her hand on his chest, now used for sincere or joking declarations.
+emotion:
+- 고백
+- 진지함
+- 설렘
+use_when:
+- 친구가 요즘 마음에 둔 사람 있냐고 물을 때 장난으로 받아칠 때
+- 시험 기간에 노트를 빌려준 친구에게 감동한 척할 때
+- 생일을 챙겨 준 친구에게 진심인 척 고마움을 전할 때
+- 마지막 남은 치킨 조각을 양보받고 오버해서 감동할 때
+use_when_en:
+- When a friend asks who you have a crush on and you joke back
+- When you act deeply moved after a friend lends you their notes during exams
+- When you thank a friend who remembered your birthday, with exaggerated sincerity
+- When someone gives up the last piece of chicken and you overreact
+avoid:
+- 진짜 고백이나 이별처럼 분위기가 무거운 자리
+- 광고·공모전에 드라마 장면 그대로 쓰기
+avoid_en:
+- Real confessions or breakups where the mood is heavy
+- Using the drama clip as-is in ads or contests
+swap:
+  keep:
+  - 가슴에 손을 얹는 동작
+  - 낮고 진지한 목소리
+  change:
+  - 마음을 전하는 대상
+edit:
+  layout: hero
+  sec: 4.5
+  audio: original
+  note: 4~5초, 원래 소리 그대로. 앞에 마음에 둔 사람을 묻는 장면을 1초 먼저 보여 준다.
+  example:
+    situation: 친구가 요즘 마음에 둔 사람 있냐고 물을 때
+    text: 이 안에 너 있다
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 이동건
+  - 김정은
+  works:
+  - 파리의 연인
+  situations:
+  - 고백
+  - 짝사랑
+  - 진심
+  - 장난
+  see:
+  - 가슴에 손
+  - 어두운 가게
+  - 남자 얼굴
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 파리의 연인
+  find:
+  - 가슴에 손 얹고 고백하는 장면
+  - 이동건 명대사
+  - 파리의 연인 고백
+  - 마음속에 네가 있다고 말하는 짤
+  - 옛날 드라마 고백 대사

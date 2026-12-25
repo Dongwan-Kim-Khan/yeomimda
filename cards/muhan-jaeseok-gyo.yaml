@@ -1,0 +1,140 @@
+id: muhan-jaeseok-gyo
+name:
+  ko: 무한재석교 (유느님)
+  en: Church of Jaesuk
+aliases:
+- 무한재석교
+- 유느님
+- 유재 석가모니
+- 재석교
+- 형제 시리즈
+- 형제들이여
+kind: format
+origin:
+  region: kr
+  source: 무한도전 (MBC) 빨간 하이힐의 진실 편 (36회, 2007-01-13)
+  year: 2007
+  who: 하하·노홍철 등
+  line: 내가 너희를 웃기게 하리라
+  look: 유재석을 유일신 유느님으로 찬양하는 패러디 종교
+  verified: checked
+  src: https://namu.wiki/w/%EB%AC%B4%ED%95%9C%EC%9E%AC%EC%84%9D%EA%B5%90
+fetch:
+  query:
+  - 무한도전 무한재석교 유느님 빨간 하이힐의 진실
+  urls:
+  - url: https://www.youtube.com/watch?v=LXm-hnWGRt0
+    start: '0:23.5'
+    end: '0:29.5'
+    note: 오분순삭(공식) — 무한도전 무한재석교 특집 편집본. 후광 그래픽 속 유재석이 양팔을 벌리고 등장하며 화면 자막 "내가 너희를 웃기게 하리라 / 무한재석교"가 뜨는 원본 장면
+  local: null
+meaning: 유재석 숭배 개그
+explain: 〈무한도전〉 '빨간 하이힐의 진실' 편(2007)에서 나온, 유재석을 유느님이라 부르며 신처럼 떠받드는 패러디 종교 개그. 구원자 같은 사람이 나타났을 때 쓴다.
+meaning_en: '''Church of Jaesuk'' — a joke worshipping Yoo Jae-suk as a god (''Yoo-nim'').'
+emotion:
+- 존경
+- 웃김
+use_when:
+- 유재석 나올 때 자막
+- 신 등장 연출
+- 과제 구원자 선배가 도서관에 나타났을 때
+- 배고플 때 치킨을 든 친구가 문을 열 때
+- 조별 과제를 혼자 다 해결해 주는 조원이 나타났을 때
+use_when_en:
+- Captions when Yoo Jae-suk appears
+- A godlike entrance
+- When the senior who saves your assignment appears at the library
+- When a friend opens the door holding chicken as you starve
+- When a teammate shows up and solves the group project alone
+avoid:
+- 실존 인물을 실제로 숭배·비하하는 쪽으로 쓰기
+- MBC 원본 영상·자막을 그대로 쓰기(저작권)
+- 유느님 호칭 없이 쓰기
+avoid_en:
+- Actually worshipping or putting down the real person
+- Using the original MBC footage or captions as is (copyright)
+- Using it without the 'Yoo-nim' title
+swap:
+  keep:
+  - 유느님 호칭
+  change:
+  - 대상
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초. 유재석이 등장하는 순간 '유느님' 호칭 자막을 박에 맞춰 얹는다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: MBC 방송 영상과 자막에는 저작권이 있어요. 문구만 쓰면 괜찮아요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 유재석
+  - 김태호
+  - 박명수
+  - 하하
+  - 노홍철
+  - 데프콘
+  - 유지호
+  works:
+  - 무한도전 36회 빨간 하이힐의 진실 편
+  - 무한도전
+  situations:
+  - 유재석 찬양
+  - 팬덤
+  - 신앙 패러디
+  - 국민 MC
+  - 믿음
+  - 종교 드립
+  - 무도 팬
+  see:
+  - 하이힐
+  - 신도
+  topic:
+  - 예능
+  - 종교
+  - 코미디
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 유재석 숭배
+  - 유느님 패러디
+  - 가짜 종교 콩트
+  - 형제들이여
+  - 찬양 개그
+  - 유재석 신격화
+  - 무도 형제 시리즈
+  - 신처럼 모시기
+variants:
+- text: 유재석의 정 당첨된 무한재석교 교인 ㅋㅋㅋㅋ
+  note: 디시 드라마 갤 글, 시상식에서 유재석 챙김 받은 하하를 두고
+  src: https://gall.dcinside.com/board/view/?id=drama_new3&no=21526560
+  best: true
+  text_en: A 무한재석교 (Church of Jaesuk) believer who won Yoo Jae-suk's affection lol
+  note_en: DC drama gallery; Haha looked after by Yoo at an awards show
+- text: 내가 너희를 웃기게 하리라
+  note: 무한재석교 슬로건, 2007-01-13 처음 등장
+  src: https://namu.wiki/w/%EB%AC%B4%ED%95%9C%EC%9E%AC%EC%84%9D%EA%B5%90
+  use: false
+- text: 형제들이여…
+  note: 시청자 헌신이 부족할 때 유재석이 보내는 장문의 잔소리 문자 '형제 시리즈'
+  src: https://namu.wiki/w/%EB%AC%B4%ED%95%9C%EC%9E%AC%EC%84%9D%EA%B5%90
+  use: false
+- text: 나는 무한재석교 하하마냥 충성도 100% 개청자였는데
+  note: 디시 갤 글('이건 아니잖슴'), 오래 본 시청자로서의 충성을 무한재석교에 빗댐
+  src: https://gall.dcinside.com/mgallery/board/view/?id=calmdownlife&no=145361
+  text_en: I was a 100% loyal viewer, like Haha in 무한재석교 (the Church of Jaesuk)
+  note_en: 'DC gallery post: long-time viewer loyalty compared to it'

@@ -1,0 +1,119 @@
+id: naaeri
+name:
+  ko: 나애리, 이 나쁜 계집애
+  en: Na Ae-ri, you bad girl!
+aliases:
+- 나애리 나쁜 기집애
+- 나애리 건방진 계집애
+- 달려라 하니 나애리
+kind: line
+origin:
+  region: kr
+  source: 달려라 하니(KBS 애니)·개그콘서트(봉숭아 학당)
+  year: 2001
+  who: 하니(달려라 하니)·김지혜(개그우먼)
+  line: 나애리, 이 나쁜 계집애!
+  look: 얄미운 라이벌을 떠올리며 억울하게 발을 구르거나 이를 악무는 모습
+  verified: web
+  src: https://namu.wiki/w/%ED%95%98%EB%8B%88(%EA%B0%9C%EA%B7%B8%EC%BD%98%EC%84%9C%ED%8A%B8)
+  src2: https://imnews.imbc.com/replay/2025/nwdesk/article/6762643_36799.html
+fetch:
+  query:
+  - 나애리 이 나쁜 계집애
+  - 개그콘서트 김지혜 하니
+  urls: []
+  local: null
+meaning: 얄미운 라이벌이나 밉상을 장난스럽게 탓하는 말
+explain: 1988년 〈달려라 하니〉 본편에서는 심의 때문에 '나애리, 건방진 계집애'로 순화됐고, 2001~2002년 〈개그콘서트〉에서 김지혜가 '나애리, 나쁜 기집애!'로 유행시키며 굳어졌다.
+  2025년 극장판 제목에도 쓰였다. 얄미운 경쟁 상대를 장난스럽게 원망할 때 쓴다.
+meaning_en: A famous rival-scolding catchphrase from Run Hani, actually broadcast as 'cheeky girl' in 1988 before
+  Gag Concert popularized 'bad girl' in 2001.
+emotion:
+- 억울함
+- 투정
+- 추억
+use_when:
+- 친구가 얄미운 꼼수로 게임 내기에서 이겼을 때
+- 다이어트 중인데 친구가 옆에서 맛있게 야식 먹는 사진을 보냈을 때
+- 좋아하던 한정판 메뉴가 내 바로 앞 사람에게 품절됐을 때
+- 드라마나 웹툰 속 얄미운 악역이 주인공을 방해할 때
+use_when_en:
+- When a friend wins a game bet with an annoying little trick
+- When a friend sends a late-night food photo while you are dieting
+- When the person right in front of you buys the last limited item
+- When a petty villain blocks the hero in a drama or webtoon
+avoid:
+- 특정 성별이나 사람을 실제로 비하·모욕하는 욕설 상황
+- 진지한 갈등이나 직장 내 괴롭힘을 가볍게 넘기는 글
+avoid_en:
+- Actually insulting or demeaning someone over gender
+- Brushing off serious conflicts or workplace harassment
+swap:
+  keep:
+  - 상대 이름을 부른 뒤 이 나쁜 계집애라고 외치는 억울한 투정 톤
+  change:
+  - 나애리 자리에 넣는 라이벌 이름이나 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 억울한 표정이나 허탈한 순간에 2~3초 자막을 크게 얹고 숨을 들이키는 효과음을 붙인다.
+  example:
+    situation: 친구가 내가 찜해 둔 마지막 케이크를 먼저 결제했을 때
+    text: 나애리, 이 나쁜 계집애!
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2001
+risk:
+  level: low
+  note: 말 자체는 널리 쓰이지만 '계집애'라는 표현이 거슬릴 수 있어 친한 사이에서만 쓰는 게 좋아요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 이진주
+  - 김지혜
+  works:
+  - 달려라 하니
+  - 개그콘서트
+  - '나쁜계집애: 달려라 하니'
+  situations:
+  - 라이벌
+  - 역전패
+  - 억울함
+  - 품절
+  see:
+  - 육상
+  - 달리기
+  - 단발머리
+  - 억울한 표정
+  topic:
+  - 애니·만화
+  - 코미디
+  - 말투·대사
+  from:
+  - 달려라 하니
+  - 개그콘서트
+  find:
+  - 하니 라이벌 이름
+  - 건방진 계집애 원작
+  - 김지혜 하니 유행어
+  - 나쁜 계집애 만델라 효과
+variants:
+- text: 나애리, 나쁜 기집애!
+  note: 〈개그콘서트〉 봉숭아 학당(2001~2002) 김지혜 유행어
+  src: https://namu.wiki/w/%ED%95%98%EB%8B%88(%EA%B0%9C%EA%B7%B8%EC%BD%98%EC%84%9C%ED%8A%B8)
+  text_en: Na Ae-ri, you bad girl!
+  note_en: Catchphrase used by Kim Ji-hye on Gag Concert (2001-2002)
+- text: '나쁜계집애: 달려라 하니'
+  note: 40주년 극장판 공식 제목(2025)
+  src: https://www.allurekorea.com/2025/10/12/y2k%EC%8C%80%EB%A1%B1%E2%91%A6-%EC%9B%90%EC%A1%B0-%EB%82%98%EC%81%9C-%EA%B3%84%EC%A7%91%EC%95%A0%EA%B0%80-%EC%98%A8%EB%8B%A4-%EB%8B%AC%EB%A0%A4%EB%9D%BC-%ED%95%98%EB%8B%88-40%EC%A3%BC%EB%85%84/
+  text_en: 'Bad Girl: Run Hani'
+  note_en: Official title of the 40th anniversary theatrical film (2025)

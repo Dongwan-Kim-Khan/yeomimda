@@ -1,0 +1,102 @@
+id: bacchus-gajok
+name:
+  ko: 풀려라 피로, 박카스
+  en: Unwind, fatigue (Bacchus)
+aliases:
+- 풀려라 피로
+- 풀려라 5천만 풀려라 피로
+- 풀려라 4800만
+kind: line
+origin:
+  region: kr
+  source: 동아제약 〈박카스〉 TV 광고
+  year: 2012
+  who: 박카스 광고
+  line: 풀려라, 4,800만! 풀려라, 피로!
+  look: 회사원·취업준비생·워킹맘 등의 고단한 하루를 보여 주는 박카스 광고
+  verified: web
+  src: https://www.dapharm.com/ko/newsroom/press/7
+  src2: https://www.the-pr.co.kr/news/articleView.html?idxno=8538
+fetch:
+  query:
+  - 박카스 풀려라 피로 광고
+  urls: []
+  local: null
+meaning: 쌓인 피로와 답답한 일이 모두 잘 풀리길 바라는 응원 문구
+explain: 2012년 3월부터 동아제약 〈박카스〉가 내건 광고 카피다. 처음에는 '풀려라, 4,800만! 풀려라, 피로!'로 시작했고, 이후 '풀려라, 5천만! 풀려라, 피로!'로 이어졌다. 몸의
+  피로뿐 아니라 막힌 일도 함께 풀리길 바란다는 뜻을 담았다. 지친 하루를 보낸 나나 주변을 가볍게 위로할 때 쓴다.
+meaning_en: A 2012 Bacchus energy-drink ad slogan wishing away both exhaustion and stalled troubles across Korea.
+emotion:
+- 위로
+- 피곤
+- 응원
+- 공감
+use_when:
+- 월요일부터 금요일까지 야근을 마치고 주말을 맞았을 때
+- 시험 기간 밤샘 공부가 끝나고 드디어 책상을 덮을 때
+- 안 풀리던 버그가 퇴근 직전에 해결됐을 때
+- 힘든 하루를 보낸 동료 책상에 에너지 음료를 슬쩍 놓아 줄 때
+use_when_en:
+- When Friday arrives after working overtime every night of the week
+- When exam week ends and you finally close your textbooks after all-nighters
+- When a stubborn bug finally gets fixed right before clocking out
+- When you quietly leave an energy drink on an exhausted coworker's desk
+avoid:
+- 의학적 피로 치료 효과를 보장하는 것처럼 단정하는 건강 홍보
+- 실제 브랜드 광고 영상이나 로고를 무단으로 상업 콘텐츠에 쓰기
+avoid_en:
+- Health promotions claiming guaranteed medical fatigue relief
+- Using the official commercial video or logo without permission
+swap:
+  keep:
+  - '''풀려라 ○○, 풀려라 피로'' 대칭 구절'
+  change:
+  - 풀리기를 바라는 대상이나 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 힘든 일과를 빠르게 보여 준 뒤 기지개를 켜는 컷에 자막으로 띄운다.
+  example:
+    situation: 전공 과제 네 개를 하루에 다 끝내고 기숙사에 쓰러진 상황
+    text: 풀려라 종강! 풀려라 피로!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 상표가 포함된 기업 광고 문구라 광고 원본 영상이나 음원을 쓰면 저작권 문제가 생길 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 박카스
+  situations:
+  - 야근
+  - 시험 끝
+  - 위로
+  - 피곤
+  see:
+  - 박카스 병
+  - 피곤한 직장인
+  - 수험생
+  topic:
+  - 광고
+  - 말투·대사
+  - 회사
+  - 건강·운동
+  from:
+  - 박카스
+  find:
+  - 풀려라 피로
+  - 풀려라 5천만
+  - 풀려라 4800만
+  - 박카스 슬로건

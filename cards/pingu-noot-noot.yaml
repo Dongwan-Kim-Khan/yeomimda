@@ -1,0 +1,122 @@
+id: pingu-noot-noot
+name:
+  ko: 핑구 눗눗 (Terrified Noot Noot)
+  en: Pingu "Noot Noot" (Terrified Noot Noot)
+aliases:
+- 핑구 눗눗
+- Noot Noot
+- Terrified Noot Noot
+- 겁먹은 핑구
+- 핑구 무표정 밈
+kind: scene
+origin:
+  region: global
+  source: 꼬마펭귄 핑구의 'Noot Noot'을 쓴 Telepurte 숏폼 애니메이션 (2022)
+  year: 2022
+  who: 핑구(캐릭터), Telepurte(제작자)
+  line: Noot noot
+  look: 하얀 화면에서 펭귄이 '눗눗' 하고 울다가 갑자기 파란 화면에 눈이 커진 얼굴 클로즈업으로 굳어 버리는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EA%BC%AC%EB%A7%88%ED%8E%AD%EA%B7%84%20%ED%95%91%EA%B5%AC
+  src2: https://knowyourmeme.com/memes/noot-noot
+fetch:
+  query:
+  - 핑구 눗눗 밈
+  - terrified noot noot
+  urls:
+  - url: https://www.youtube.com/watch?v=bnmAi53H520
+    start: '0:00.5'
+    end: '0:09.0'
+    note: 핑구가 눗눗 하다 겁에 질려 굳는 숏폼 애니메이션
+  local: null
+meaning: 별일 아닌 척하다 충격적인 광경에 얼어붙는 순간
+explain: 어린이 애니메이션 〈꼬마펭귄 핑구〉의 'Noot Noot' 소리를 이용해, 2022년 숏폼 애니메이터 Telepurte가 올린 영상이다. 핑구가 눗눗 하다 모차르트 레퀴엠 음악과 함께
+  놀라 굳어 버린다. 어이없거나 무서운 걸 마주하고 말문이 막힐 때 쓴다.
+meaning_en: Pingu goes 'noot noot' then freezes in terror to classical music, used when you're stunned into silence
+  by something shocking.
+emotion:
+- 공포
+- 경악
+- 당황
+- 웃김
+use_when:
+- 성적 정정 기간에 점수 하락 소식이 올라왔을 때
+- 카톡 읽씹했는데 상대가 '봤어?' 하고 전화를 걸어올 때
+- 팀플 발표 바로 직전에 USB가 없다는 걸 알았을 때
+- 학식 식판에 올려 둔 음식을 뒤돌아보니 누가 먹고 있을 때
+use_when_en:
+- When news of dropping grades posts during the correction period
+- When you left someone on read and they call asking 'did you see it?'
+- When you realize right before the team presentation that the USB is missing
+- When you turn around and someone is eating the food on your cafeteria tray
+avoid:
+- 실제 사고·재난 소식에 웃기게 붙이기
+- 진짜 공포를 겪은 사람을 놀리는 글
+- 광고·공모전에 원본 애니메이션 그대로 쓰기
+avoid_en:
+- Attaching it jokingly to real accident or disaster news
+- Posts mocking someone who truly went through something scary
+- Using the original animation as is in ads or contests
+swap:
+  keep:
+  - 눗눗 소리 뒤의 갑작스러운 정적
+  - 크게 뜬 눈의 클로즈업
+  change:
+  - 놀라게 한 상황
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 8초쯤, 원래 소리 그대로. 앞에 충격적인 장면을 1초 먼저 보여 주고 눗눗 소리에서 장면을 바꾼다.
+  example:
+    situation: 메일함에 '성적 이의신청 결과'라는 제목이 보일 때
+    text: 눗눗
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 핑구 캐릭터와 숏폼 애니메이션의 권리는 각 제작자에게 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - Telepurte
+  works:
+  - 꼬마펭귄 핑구
+  situations:
+  - 경악
+  - 얼어붙음
+  - 당황
+  - 말문 막힘
+  see:
+  - 펭귄
+  - 눈 큰 클로즈업
+  - 하얀 배경
+  - 파란 배경
+  topic:
+  - 애니·만화
+  - 동물
+  - 영어권 밈
+  - 효과음
+  from:
+  - 꼬마펭귄 핑구
+  find:
+  - 핑구 놀란 얼굴 밈
+  - 펭귄 눗눗 소리
+  - 눈 커진 펭귄 클로즈업
+  - 펭귄 무표정으로 쳐다보는 영상
+  - 핑구 레퀴엠 밈
+variants:
+- text: '''It''s high noon''의 noon을 noot noot으로 바꾼 영상'
+  note: 오버워치 캐서디 궁극기 대사에 핑구를 합성한 영상
+  src: https://namu.wiki/w/%EA%BC%AC%EB%A7%88%ED%8E%AD%EA%B7%84%20%ED%95%91%EA%B5%AC
+  text_en: '''It''s high noon'' with noon swapped for noot noot'
+  note_en: Videos mixing Pingu into the Overwatch character Cassidy's ultimate line
+  use: false

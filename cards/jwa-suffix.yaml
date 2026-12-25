@@ -1,0 +1,106 @@
+id: jwa-suffix
+name:
+  ko: ○○좌
+  en: -jwa suffix (Master of X)
+aliases:
+- 대식좌
+- 좌 붙이기
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 '본좌' 축약에서 온 접미사
+  year: null
+  who: 온라인 커뮤니티 이용자
+  line: ○○좌
+  look: ''
+  verified: web
+  src: https://namu.wiki/w/%EB%B3%B8%EC%A2%8C
+  src2: https://www.asiatoday.co.kr/kn/view.php?key=20230203000918503
+fetch:
+  query:
+  - ~좌 뜻
+  - 소식좌 뜻
+  - 본좌 유래
+  urls: []
+  local: null
+meaning: 특정 분야에서 눈에 띄는 사람 뒤에 붙이는 호칭
+explain: 무협과 인터넷에서 쓰던 '본좌'를 줄여 '좌'만 낱말 뒤에 붙인 말이다. 디시인사이드 스타크래프트 갤러리의 '햇반좌', '광고좌'처럼 눈에 띄는 사람을 부르다가 '소식좌', '대식좌'로도
+  이어졌다. 특징이 뚜렷한 사람을 치켜세우거나 놀리듯 부를 때 쓴다.
+meaning_en: A Korean slang suffix shortened from 'bonjwa' (master/lord), attached to a word to nickname someone
+  notable for a trait—either admiringly or sarcastically.
+emotion:
+- 감탄
+- 장난
+- 비꼼
+use_when:
+- 모임마다 남긴 음식을 다 해치우는 친구에게 별명을 붙일 때
+- 커피를 하루 네 잔씩 마시는 동기를 부를 때
+- 새벽마다 단톡에 소식을 먼저 전하는 친구를 가리킬 때
+- 음식을 조금씩만 먹는 예능 장면에 자막을 달 때
+use_when_en:
+- When nicknaming a friend who always finishes everyone's leftovers
+- When referring to a coworker who drinks four coffees a day
+- When teasing a friend who always drops breaking news first in the group chat
+- When captioning a variety-show clip of someone eating tiny portions
+avoid:
+- 외모나 신체 결함 뒤에 붙여 놀리는 별명 만들기
+- 특정 개인이나 가게 이름과 묶어 공개 게시물에서 조롱하기
+avoid_en:
+- Attaching the suffix to appearance or disability to mock someone
+- Pairing it with real names or shop names to ridicule people publicly
+swap:
+  keep:
+  - 특징 낱말 뒤에 붙는 '좌' 한 글자
+  change:
+  - 앞에 넣는 행동·특징 낱말
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 인물이 처음 등장할 때 이름표처럼 짧은 자막을 붙여 캐릭터를 한 번에 설명한다.
+  example:
+    situation: 점심에 김밥 반 줄만 먹고 배부르다는 친구를 소개할 때
+    text: 우리 팀 공식 소식좌
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 말뿐인 접미사라 저작권 부담은 없지만, 특정 개인을 놀리는 별명으로 쓰면 모욕이 될 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 별명
+  - 감탄
+  - 먹방
+  - 장난
+  see:
+  - 자막
+  - 댓글
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 디시인사이드
+  find:
+  - 사람 이름 뒤에 좌 붙이는 뜻
+  - 소식좌의 좌가 무슨 뜻
+  - 본좌에서 줄어든 말
+  - 인터넷 별명 접미사 좌
+variants:
+- text: 소식좌 먹방? 적게 먹는 꿀팁?!
+  note: 아시아투데이 카드뉴스 제목
+  src: https://www.asiatoday.co.kr/kn/view.php?key=20230203000918503
+  text_en: Small-eater (sosik-jwa) mukbang? Tips for eating less?!
+  note_en: Asia Today card-news headline

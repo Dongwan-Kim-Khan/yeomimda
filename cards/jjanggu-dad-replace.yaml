@@ -1,0 +1,109 @@
+id: jjanggu-dad-replace
+name:
+  ko: 아버지를 대신할 수는 없어
+  en: No one can replace a father
+aliases:
+- 아버지를 대신할 수는 없어
+- 누가 대신 일할 수는 있어도
+kind: line
+origin:
+  region: kr
+  source: 짱구는 못말려 극장판 '엄청 맛있어! B급 음식 서바이벌!' (2013, 더빙)
+  year: 2013
+  who: 신형만
+  line: 누가 대신 일할 수는 있어도, 아버지를 대신할 수는 없어!
+  look: null
+  verified: checked
+  src: https://www.wikitree.co.kr/articles/247129
+fetch:
+  query:
+  - 짱구 누가 대신 일할 수는 있어도
+  urls:
+  - url: https://www.youtube.com/watch?v=cwgU5RjaWDw
+    start: '0:32.3'
+    end: '0:37.5'
+    note: 짱구는 못말려 극장판에서 신형만이 '일은 대신 할 수 있어도, 아버지는 대신할 수 없으니까'라고 말하는 명대사 장면.
+  local: null
+meaning: 가장의 자리
+explain: 〈짱구는 못말려〉 극장판(2013, 더빙)에서 신형만이 한 대사 '누가 대신 일할 수는 있어도, 아버지를 대신할 수는 없어!'. 가장의 자리가 얼마나 큰지 말할 때 쓴다.
+meaning_en: '''No one can replace a father'' — about the role of the head of the family (Crayon Shin-chan).'
+emotion:
+- 감동
+use_when:
+- 가족·효도 영상
+- 아버지가 아프셔서 대신 일했지만 그 빈자리가 크게 느껴질 때
+- 명절에 아버지가 안 계신 식탁이 허전할 때
+- 가족을 위해 일하는 아버지의 뒷모습이 새삼스러울 때
+use_when_en:
+- Family or filial-love videos
+- When you cover for your sick dad and feel the gap he leaves
+- When the holiday table feels empty without your dad
+- When you see your dad's back as he works for the family
+avoid:
+- 애니 원본 장면을 길게 쓰기(저작권)
+- 실제 가족을 겨냥한 훈계
+- 효도 강요처럼 보이게 쓰기
+avoid_en:
+- Using a long piece of the original anime scene (copyright)
+- Lecturing aimed at a real family
+- Making it look like pressure to be a dutiful child
+swap:
+  keep:
+  - 대사
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 가족·효도 영상에 대사만 박에 맞춰. 소리 없음.
+  example:
+    situation: 알바 대타 구할 때
+    text: 누가 대신 일할 수는 있어도, 아버지를 대신할 수는 없어!
+    situation_en: Looking for someone to cover my shift
+    text_en: Someone can cover the work, but no one can replace a father!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 애니메이션 장면이라 저작권이 있어요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 신형만(짱구 아빠)
+  works:
+  - '짱구는 못말려 극장판: 엄청 맛있어! B급 음식 서바이벌!(2013)'
+  situations:
+  - 아버지
+  - 가장
+  - 책임
+  - 퇴근
+  - 직장
+  - 가족
+  - 대체 불가
+  see:
+  - 아빠
+  - 짱구 아빠
+  - 가장
+  topic:
+  - 애니·만화
+  - 가족
+  - 말투·대사
+  from:
+  - 짱구는 못말려
+  find:
+  - 아버지를 대신할 수 없다
+  - 가장의 자리
+  - 대신 일할 수 있어도
+  - 아빠의 무게
+  - 극장판 명대사
+  - 감동 대사
+  - 아빠 명대사
+variants: []

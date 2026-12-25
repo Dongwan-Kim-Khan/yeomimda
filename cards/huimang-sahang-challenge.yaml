@@ -1,0 +1,139 @@
+id: huimang-sahang-challenge
+name:
+  ko: 희망사항 챌린지 (난 그런 여자가 좋더라)
+  en: null
+aliases:
+- 희망사항
+- 난 그런 여자(남자)가 좋더라
+- 난 그런 여자가 좋더라 챌린지
+- 희망사항 챌린지
+kind: format
+origin:
+  region: kr
+  source: 변진섭 〈희망사항〉 (1989, 2집 《너에게로 또 다시》 수록, 노영심 작사·작곡). 2026년 aespa 카리나가 챌린지를 시작
+  year: 2026
+  who: aespa 카리나 (챌린지 시작) / 원곡 변진섭·노영심
+  line: 난 그런 여자가 좋더라 (이상형을 나열하는 구간)
+  look: 이상형 나열 후 '난 그런 여자(남자)가 좋더라'로 끝나는 구간에 맞춘 숏폼. 다수의 여성 인플루언서가 올림
+  verified: web
+  src: https://namu.wiki/w/%ED%9D%AC%EB%A7%9D%EC%82%AC%ED%95%AD%28%EB%B3%80%EC%A7%84%EC%84%AD%29
+fetch:
+  query:
+  - 희망사항 챌린지 카리나
+  - 변진섭 희망사항 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=s2z3N3bbdIQ
+    start: '0:13.5'
+    end: '0:33.0'
+    note: '''카리나의 청바지 릴스 원본'' 재업로드(3:01, 팬 채널). 0:15.8쯤부터 ''잘 어울리는 여자'' 구간이 나오지만 카리나 릴스가 어디서 끝나는지는 확인하지 못함.'
+  - url: https://www.youtube.com/watch?v=4trNHg095yo
+    start: null
+    end: null
+    note: 나무위키 문서에 박힌 영상, 원본인지 미확인
+  - url: https://www.youtube.com/watch?v=sThrLRs77U4
+    start: null
+    end: null
+    note: 나무위키 문서에 박힌 영상, 원본인지 미확인
+  local: null
+meaning: 원하는 이상형을 늘어놓는 노래 챌린지
+explain: 변진섭이 1989년에 낸 '희망사항'에서 이상형을 읊는 대목을 쓴다. 2026년 에스파 카리나가 챌린지를 시작해 여러 인플루언서가 따라 올렸다. 연애 상대나 갖고 싶은 것의 까다로운 조건을
+  줄줄이 말할 때 쓴다.
+meaning_en: A challenge set to an old song listing your ideal type
+emotion:
+- 설렘
+- 장난
+- 로망
+use_when:
+- 소개팅 주선자에게 조건을 다섯 개째 말할 때
+- 자취방을 구하며 싸고 넓고 역 앞인 곳을 찾을 때
+- 알바 고를 때 꿀 빠는 조건만 늘어놓을 때
+- 친구들과 밤새 미래의 연인 얘기를 할 때
+use_when_en:
+- When you give your matchmaker a fifth requirement
+- When you want a room that's cheap, big and next to the station
+- When you list only cushy conditions for a part-time job
+- When friends talk about future partners all night
+avoid:
+- 여성을 수동적으로 그렸다는 비판이 있던 곡 맥락을 모르고 쓰기
+- 가사를 자막으로 옮기기
+- 이상형 나열이 아닌 일반 소개로 쓰기
+avoid_en:
+- Using it unaware the song was criticized for showing women as passive
+- Copying the lyrics into captions
+- Using it as a general intro, not a list of your ideal type
+swap:
+  keep:
+  - 노래의 이상형 나열 → '좋더라' 구조
+  change:
+  - 이상형 나열 내용
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 전체 화면 4초. 이상형·조건을 박에 맞춰 한 줄씩 나열한 뒤 '난 그런 ○○가 좋더라' 문형으로 마무리. 소리는 음원을 쓰지 않거나 인스타 앱 오디오만.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 노래 저작권은 변진섭·노영심에게 있어요. 여성을 수동적으로 그렸다는 비판을 받은 적이 있는 곡이에요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 변진섭
+  - 노영심
+  - 카리나(aespa)
+  - 태양(BIGBANG, 'I need a girl' 오마주)
+  works:
+  - 너에게로 또 다시(2집 앨범)
+  - 희망사항(1989)
+  situations:
+  - 이상형
+  - 이상형 나열
+  - 챌린지
+  - 옛날 노래
+  - 노래방
+  - 오마주
+  - 여성 인플루언서
+  see:
+  - 춤
+  - 커플
+  topic:
+  - 노래
+  - 틱톡 챌린지
+  - 연애
+  from:
+  - 희망사항
+  find:
+  - 이상형 말하기
+  - 난 그런 여자가 좋더라
+  - 이상형 나열 노래
+  - 옛날 노래 챌린지
+  - 이상형 조건 읊기
+  - 숏폼 이상형 영상
+  - 변진섭 노래
+variants:
+- text: '희망사항이 많으시네..😅 #shorts #챌린지'
+  note: 희망사항 챌린지 쇼츠 제목
+  src: https://www.youtube.com/shorts/bfkGbpbNLFU
+  best: true
+  text_en: 'You sure have a lot of wishes..😅 #shorts #challenge'
+  note_en: Shorts title for the challenge
+- text: 난 그런 여자(남자)가 좋더라
+  note: 후배 가수들이 오마주할 때 주로 쓰이는 부분
+  src: https://namu.wiki/w/%ED%9D%AC%EB%A7%9D%EC%82%AC%ED%95%AD%28%EB%B3%80%EC%A7%84%EC%84%AD%29
+  use: false
+- text: '"댓글로 이상형 적고 가세요" #댄스챌린지 #희망사항챌린지'
+  note: 희망사항 챌린지 쇼츠 제목, 댓글로 이상형을 받음
+  src: https://www.youtube.com/shorts/GFnzJ0sgzMA
+  text_en: '"Leave your ideal type in the comments" #DanceChallenge #희망사항챌린지'
+  note_en: Challenge Shorts title asking for ideal types in comments

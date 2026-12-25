@@ -1,0 +1,130 @@
+id: qiu-qiu-young-drug
+name:
+  ko: Qiu Qiu (회춘단 · 챱츄)
+  en: Qiu Qiu
+aliases:
+- 챱츄
+- 찹츄
+- 챱추
+- 잡채
+- 잡주
+- 차추
+- 회춘단
+- Young Drug
+- 척추
+- 척추리버
+- 찹츄리버
+- Qiā Qiù
+kind: sound
+origin:
+  region: global
+  source: 중국 밴드 회춘단(回春丹, Young Drug)의 2023년 노래. 후렴구는 광둥어. 2026년 초 릴스·유튜브 쇼츠에서 바이럴
+  year: 2023
+  who: 회춘단 (Young Drug)
+  line: null
+  look: null
+  verified: web
+  src: https://namu.wiki/w/Qiu%20Qiu
+fetch:
+  query:
+  - Qiu Qiu Young Drug
+  - 챱츄 밈
+  - 회춘단 Qiu Qiu 릴스
+  urls:
+  - url: https://www.youtube.com/watch?v=IHvR_MvM_bE
+    start: '0:04.0'
+    end: '0:20.0'
+    note: 소니뮤직코리아 Sony Music Korea(공식) — '[한글 가사] Young Drug (回春丹 / 회춘단) - Qiu Qiu (丘丘)'(231초, 2026-03-30). 정지 이미지와
+      가사 영상이라 소리만 쓰며, 후렴 훅은 곡 시작 4.5초쯤부터 20초 사이로 추정됨.
+  local: null
+meaning: 챱츄로 들리는 후렴이 귀에 박히는 중국 노래
+explain: 중국 밴드 회춘단이 2023년에 낸 노래로, 2026년 초 릴스와 쇼츠에서 퍼졌다. 광둥어 후렴이 '챱츄'나 '잡채'처럼 들린다. 골든 리트리버 영상이나 학교 소개처럼 통통 튀는 영상에
+  배경으로 깔 때 쓴다.
+meaning_en: A 2023 Chinese song whose Cantonese hook sounds like 'chapchu' to Korean ears and backs bouncy reels.
+emotion:
+- 중독성
+- 귀여움
+- 신남
+use_when:
+- 산책 나온 강아지가 엉덩이를 흔들며 앞서 걸을 때
+- 동아리 부원들이 한 명씩 튀어나오며 인사할 때
+- 자취생이 잡채를 만들며 후렴을 따라 흥얼거릴 때
+- 축제 부스 간식을 하나씩 들어 보여 줄 때
+use_when_en:
+- When your dog trots ahead wiggling its rear
+- When club members pop into frame one by one
+- When you hum the hook while making japchae
+- When you show off festival booth snacks one at a time
+avoid:
+- 곡 원본을 길게 깔기(음원 저작권)
+- 가사를 자막에 옮겨 적기
+- 학교·공모전 제출 영상
+avoid_en:
+- Playing the original song for long (music copyright)
+- Copying the lyrics into captions
+- School or contest videos
+swap:
+  keep:
+  - 후렴 훅 구간
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 후렴 훅을 컷 전환 박에 맞춰 반복 컷에 짧게 빌린다. 원음 -12~-6dB. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 노래에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 회춘단(回春丹, Young Drug)
+  works:
+  - ONE UNIVERSE FESTIVAL(2026-07-25 내한)
+  - 골든 리트리버 영상
+  situations:
+  - 강아지 영상
+  - 골든 리트리버
+  - 대학교 소개 영상
+  - BGM
+  - 중독성
+  - 릴스
+  - 쇼츠
+  see:
+  - 강아지
+  - 골든 리트리버
+  topic:
+  - 노래
+  - 중국 밈
+  - 동물
+  from:
+  - 회춘단
+  find:
+  - 찹츄 노래
+  - 잡채 노래
+  - 중국 노래 릴스
+  - 중독성 있는 후렴
+  - 강아지 영상 배경음악
+  - 챱추 챱추
+  - 릴스 BGM
+variants:
+- text: 척추리버 / 찹츄리버 / 찹츄
+  note: 골든 리트리버 영상에 이 노래가 자주 쓰이면서 리트리버를 부르는 별명이 됨
+  src: https://namu.wiki/w/Qiu%20Qiu
+  use: false
+- text: 이 노래가 나올 때마다 허리를 폈다
+  note: 댓글 반응
+  src: https://namu.wiki/w/Qiu%20Qiu
+  best: true
+  text_en: Every time this song came on, I straightened my back
+  note_en: Comment reaction

@@ -1,0 +1,115 @@
+id: yesul-bissago
+name:
+  ko: 예술은 비싸고 인생은 더럽다
+  en: Art Is Expensive, Life Is Dirty
+aliases:
+- 박명수 명언
+- 예술은 길고 인생은 짧다 패러디
+kind: line
+origin:
+  region: kr
+  source: 박명수 어록이라며 퍼진 말. '예술은 길고 인생은 짧다'를 비틂
+  year: null
+  who: 박명수
+  line: 예술은 비싸고 인생은 더럽다
+  look: ''
+  verified: web
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98/%ED%8A%B9%EC%A7%95
+  src2: null
+fetch:
+  query:
+  - 박명수 예술은 비싸고 인생은 더럽다
+  urls: []
+  local: null
+meaning: '''예술은 길고 인생은 짧다''를 비튼 어록'
+explain: '''예술은 길고 인생은 짧다''를 비튼 말로, 박명수 어록이라며 퍼졌다. 돈 없는 예술가나 취준생의 자조를 담아 쓴다.'
+meaning_en: '"Art is expensive and life is dirty" — a twist on ''art is long, life is short''.'
+emotion:
+- 냉소
+- 자조
+use_when:
+- 돈 없는 예술가·취준 자조
+- 재료비만 수십만 원인데 팔리지 않는 작품을 앞에 둘 때
+- 취업 준비하며 자격증 응시료만 계속 나갈 때
+- 전시 준비하다 통장이 비고 인생이 더럽게 느껴질 때
+use_when_en:
+- Self-mockery as a broke artist or job seeker
+- When you face unsold work that cost a fortune in supplies
+- When exam fees keep draining your bank while job hunting
+- When preparing an exhibit empties your account
+avoid:
+- 박명수가 말했다고 쓰기(실제 발언 아님)
+- 진짜 가난한 예술가를 조롱하는 쪽으로 쓰기
+- 속담 비틂 구조를 깨기
+avoid_en:
+- Writing that Park Myung-soo said it (he didn't actually say it)
+- Using it to mock artists who are truly poor
+- Breaking the twisted-proverb structure
+swap:
+  keep:
+  - 속담 비틂
+  change:
+  - 없음
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 돈 없는 예술가·취준 자조 컷에 문장 그대로 박에 맞춰 얹는다. 무음.
+  example:
+    situation: 전공 서적 가격 보고
+    text: 예술은 비싸고 인생은 더럽다
+    situation_en: Seeing the price of major textbooks
+    text_en: Art is expensive and life is dirty
+tts:
+  ok: true
+  read: 예술은 비싸고 / **인생은** 더럽다~
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  - 10s
+  popular_since: null
+risk:
+  level: low
+  note: 박명수가 실제로 한 말이 아니니 '박명수가 말했다'고 쓰지 마세요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 박명수
+  works:
+  - 무한도전
+  situations:
+  - 돈
+  - 인생
+  - 냉소
+  - 현실
+  - 자조
+  - 예술
+  - 푸념
+  - 격언 비틀기
+  topic:
+  - 예능
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 예술 속담 비틀기
+  - 인생은 짧다 변형
+  - 웃긴 어록
+  - 돈 없는 예술가
+  - 명언 패러디
+  - 현실적인 명언
+  - 무도 어록
+variants:
+- text: 돈 있으면 때려. 돈 있으면, 까도 내가 까
+  note: 박명수가 한 비슷한 말
+  src: https://namu.wiki/w/박명수/특징
+  use: false
+- text: early bird가 very tired 하다
+  note: '"일찍 일어난 새" 격언을 비튼 어록'
+  src: https://namu.wiki/w/박명수/특징
+  use: false

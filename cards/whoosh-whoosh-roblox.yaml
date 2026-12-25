@@ -1,0 +1,152 @@
+id: whoosh-whoosh-roblox
+name:
+  ko: 후스 후스 밈
+  en: null
+aliases:
+- Huss Huss Huss
+- 허스 허스 허스
+- In This Town 밈
+- 허스 허스
+kind: sound
+origin:
+  region: global
+  source: 2026-11-13에 올라온 틱톡 영상
+  note: 브라질리언 펑크풍 리믹스가 춤 음원으로 인기를 얻었고, 코르티스도 자기 곡 'REDRED'를 넣은 영상을 올렸다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/311
+  src2: https://namu.wiki/w/Huss%20Huss%20Huss
+fetch:
+  query:
+  - 후스 후스 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=0Dk1IvE6gaw
+    start: '0:02.5'
+    end: '0:15.0'
+    note: '''Huss huss huss (original)'' 15초. 비공식 재업이지만 TikTok 원본 클립을 그대로 올린 것으로 보임(TikTok 원본 URL은 못 구함).'
+  - url: https://www.youtube.com/watch?v=OTLSN4748vE
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=gqpi-JQW_nM
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=EscSjIkcXec
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=SeZulaaB40A
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=8yKohRBJGJk
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=h3iDqi6Hrw0
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 남들 놀 때 혼자 버티며 내는 '후스 후스' 숨소리
+explain: 2026년 11월 틱톡에 올라온, 로블록스풍 아이가 동네에서 자기만 파티에 안 간다며 혼자 농구를 연습하는 영상에서 나왔다. 대사 사이의 거친 숨소리가 웃음거리다. 남들 쉴 때 홀로 운동하거나
+  공부하는 처지를 내보일 때 쓴다.
+meaning_en: Heavy 'huss huss' breaths of grinding alone while everyone parties
+emotion:
+- 헉헉
+- 외로움
+use_when:
+- 친구들이 노는 주말에 혼자 도서관에 있을 때
+- 다들 술집 갈 때 나만 새벽 러닝을 할 때
+- 연말 약속 철에 나만 야근할 때
+- 시험 기간에 혼자 문제집과 씨름할 때
+use_when_en:
+- Stuck in the library on a weekend while friends play
+- Going for a dawn run while everyone else hits the bar
+- Working late during year-end party season
+- Wrestling with a workbook alone during exams
+avoid:
+- 소리를 길게 깔기
+- 원본 음성을 출처 확인 없이 쓰기
+- 운동·공부가 아닌 맥락에 쓰기
+avoid_en:
+- Playing it long
+- Using the original voice without checking the source
+- Using it in contexts other than working out or studying
+swap:
+  keep: []
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 놀러 간 친구들 사진을 먼저 보여 주고 혼자 연습하는 컷으로 넘긴 뒤, 숨을 내쉴 때마다 '후스'를 하나씩 찍는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - djfunkyehh(리믹스 제작자)
+  - CORTIS 제임스
+  works:
+  - CORTIS REDRED
+  - 브라질리언 펑크 리믹스
+  - 로블록스풍 캐릭터 영상
+  situations:
+  - 혼자 연습
+  - 야근
+  - 공부
+  - 남들 놀 때
+  - 자조
+  - 농구
+  - 끈기
+  - 댄스 챌린지
+  see:
+  - 로블록스 캐릭터
+  topic:
+  - 노래
+  - 게임
+  - 틱톡 챌린지
+  from:
+  - 로블록스
+  - CORTIS
+  find:
+  - 파티 안 가는 나
+  - 남들 놀 때 공부
+  - 혼자 버티는 자조
+  - 로블록스 영상
+  - 후스후스 소리
+  - 운동 공부하는 나
+  - 브라질 펑크
+  - 나만 안 나감
+variants:
+- text: 이 마을에선 나 말고 전부 다람디 파티를 해 🥳
+  note: 디시 글 제목. 본문은 '후스후스후스 후스후스후스'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=staraiload&no=6410199
+  best: true
+  text_en: Everyone in this town but me goes to the 다람디 party 🥳
+  note_en: DC post title; body is just 'whoosh whoosh'
+- text: In this town 형식의 영상들
+  note: '나무위키 여담: 밈이 유명해지자 이 형식이 많이 생김'
+  src: https://namu.wiki/w/Huss%20Huss%20Huss
+  use: false
+- text: 이 마을에서는 모든 사람이 판갤을 함
+  note: 디시 판타지 갤 글 제목
+  src: https://gall.dcinside.com/board/view/?id=fantasy_new2&no=10290631
+  text_en: In this town, everyone is on 판갤 (the fantasy gallery)
+  note_en: DC fantasy gallery post title

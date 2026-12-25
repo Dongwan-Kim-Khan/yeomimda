@@ -1,0 +1,116 @@
+id: jinjja-sam-gas
+name:
+  ko: 샘 해밍턴 화생방 탈출 (전광석화 탈출)
+  en: Sam Hammington gas chamber escape (Real Men)
+aliases:
+- 샘 해밍턴 화생방
+- 진짜 사나이 가스실 탈출
+- 교육생 왜 혼자 뛰쳐나왔습니까
+kind: scene
+origin:
+  source: MBC 일밤 - 진짜 사나이 11회 (2013-06-23)
+  year: 2013
+  who: 샘 해밍턴 (출연자), 장혁 (동기)
+  line: 교육생 왜 혼자 뛰쳐나왔습니까! / 다른 전우들 다 같이 고생하고 있는데 왜 혼자 뛰쳐나왔습니까!
+  look: 화생방 CS탄을 못 버틴 샘 해밍턴이 문을 박차고 뛰쳐나온 뒤, 교관에게 혼나며 눈물·콧물 쏟고 장혁이 "전광석화 같은 속도였다"고 회상하는 장면.
+  verified: checked
+  src: https://ko.wikipedia.org/wiki/%EC%A7%84%EC%A7%9C_%EC%82%AC%EB%82%98%EC%9D%B4
+  src2: https://www.etoday.co.kr/news/view/751869
+fetch:
+  query:
+  - 진짜 사나이 샘 해밍턴 화생방
+  - 샘 이병 가스실 탈출
+  urls:
+  - url: https://www.youtube.com/watch?v=e9qoOpDXznA
+    start: '3:39.7'
+    end: '3:49.5'
+    note: subs / mid
+  local: null
+meaning: 못 견디고 제일 먼저 뛰쳐나갔다가 딱 걸리는 장면
+explain: 2013년 6월 MBC '진짜 사나이'의 화생방 훈련에서 샘 해밍턴이 가스를 못 참고 문을 박차고 나와 눈물 콧물을 쏟으며 혼난다. 괴로운 자리에서 혼자 먼저 탈출할 때 쓴다.
+meaning_en: Sam Hammington bolting from the gas chamber on 'Real Men' (2013) and getting scolded.
+emotion:
+- 도망
+- 당황
+- 고통
+- 웃김
+use_when:
+- 공포 체험관에서 친구들을 두고 혼자 출구로 달릴 때
+- 매운 라면 챌린지에서 한 입 만에 물을 찾아 뛸 때
+- 회식 2차 가자는 말이 나오자마자 지하철역으로 뛸 때
+- 삼겹살 연기가 가득한 자취방에서 베란다로 튀어 나갈 때
+use_when_en:
+- When you abandon friends and sprint out of the haunted house
+- When one bite of fire noodles sends you running for water
+- When round two is mentioned and you dash to the subway
+- When you burst onto the balcony from a smoke-filled room
+avoid:
+- 특정 국적을 비하하는 쪽으로 쓰기
+avoid_en:
+- Don't link it to insults about any nationality
+swap:
+  keep:
+  - 탈출 직후 "왜 혼자 뛰쳐나왔습니까" 구도
+  - 전광석화 회상
+  change:
+  - 탈출한 장소(조별과제, 강의실, 헬스장 등)
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 참는 얼굴을 짧게 보여 주다가 문이 벌컥 열리는 컷을 빠르게 붙이고 '왜 혼자 나왔습니까'를 띄운다.
+  example:
+    situation: 회식 1차 끝나고 제일 먼저 튀었을 때
+    text: 왜 혼자 뛰쳐나왔습니까!
+    situation_en: First to bolt after round one of the team dinner
+    text_en: Why did you run out alone!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 샘 해밍턴
+  - 장혁
+  works:
+  - 진짜 사나이
+  situations:
+  - 탈주
+  - 도망
+  - 포기
+  - 훈련소
+  - 웃김
+  see:
+  - 군인
+  - 화생방
+  - 가스
+  topic:
+  - 군대
+  - 예능
+  - 말투·대사
+  from:
+  - 진짜 사나이
+  find:
+  - 가스실 탈출
+  - 화생방 훈련
+  - 혼자 뛰쳐나옴
+  - 눈물 콧물
+  - 교관에게 혼남
+  - 못 버티고 도망
+  - 전광석화 탈출
+variants:
+- text: 정말 전광석화 같은 느낌으로
+  note: 같은 클립 4:21~4:27 장혁 인터뷰 자막
+  src: https://www.youtube.com/watch?v=e9qoOpDXznA
+  use: false

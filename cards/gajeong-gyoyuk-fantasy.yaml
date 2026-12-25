@@ -1,0 +1,130 @@
+id: gajeong-gyoyuk-fantasy
+name:
+  ko: 가정교육을 판타지로 받았다
+  en: null
+aliases:
+- 가정교육 판타지로 받았다
+- 국어듣기평가
+- ~를 ~로 배웠다
+kind: format
+origin:
+  region: kr
+  source: 2002년 '국어듣기평가' 음원 → 월야환담 시리즈 인용
+  year: 2002
+  who: null
+  line: 가정교육을 판타지로 받았다
+  look: '글자 형식: ''(분야)를 (소재)로 배웠다'''
+  verified: web
+  src: https://namu.wiki/w/%EA%B0%80%EC%A0%95%EA%B5%90%EC%9C%A1%EC%9D%84%20%ED%8C%90%ED%83%80%EC%A7%80%EB%A1%9C%20%EB%B0%9B%EC%95%98%EB%8B%A4
+fetch:
+  query:
+  - 국어듣기평가 가정교육 판타지
+  - ~로 배웠다 밈
+  urls: []
+  local: null
+meaning: 어이없는 행동을 두고 '그걸 ○○로 배웠냐'고 비꼬는 틀
+explain: '''(분야)를 (소재)로 배웠다'' 꼴로 어이없는 행동을 비꼬는 틀. 2002년 ''국어듣기평가'' 음원에서 왔고 월야환담 시리즈에서 인용됐다. 어설픈 사람을 놀릴 때 쓴다.'
+meaning_en: '"Did you learn manners from fantasy?" — a template mocking absurd behavior as if learned from ○○.'
+emotion:
+- 비꼼
+- 어이없음
+use_when:
+- '''○○를 게임으로 배운 사람'' 같은 자막'
+- 특정 분야에 어설픈 사람을 놀릴 때
+- 운전을 게임으로 배운 듯 곡예 운전을 하는 친구를 볼 때
+- 요리를 쇼츠로만 배웠는지 중요한 과정을 다 건너뛸 때
+- 연애를 드라마로 배운 듯 비현실적인 이벤트만 꿈꿀 때
+use_when_en:
+- Captions like 'someone who learned ○○ from games'
+- Teasing someone clumsy in a field
+- Watching a friend drive like they learned it from a video game
+- Skipping all the key steps as if you learned cooking from shorts
+- Dreaming of unrealistic romantic events as if you learned dating from dramas
+avoid:
+- 2002년 원음원(욕설 모음집)을 쓰기
+- 실제 학력·가정환경을 비하하는 데 쓰기
+- '''(분야)를 (소재)로 배웠다'' 틀을 흐리기'
+avoid_en:
+- Using the original 2002 audio (a compilation of swearing)
+- Using it to put down someone's real education or family background
+- Blurring the 'learned (field) from (thing)' pattern
+swap:
+  keep:
+  - '''(분야)를 (소재)로 배웠다'' 틀'
+  change:
+  - 분야·소재 낱말
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초, 무음. 자막 한 줄을 크게 띄우고 소재는 가볍게 바꾼다.
+  example:
+    situation: 단톡방 공지 안 읽고 질문만 하는 사람
+    text: 가정교육을 판타지로 받았다
+    situation_en: Someone who asks without reading the chat notice
+    text_en: Learned their manners from fantasy
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 원음원은 욕설 모음집이라 쓰지 말고 문구만 쓰세요.
+examples: []
+updated: '2026-12-15'
+labels:
+  people:
+  - 홍정훈(월야환담 작가)
+  works:
+  - 국어듣기평가(2002 보이스웨어 음원)
+  - 월야환담 창월야
+  - 드래곤 라자
+  situations:
+  - 무개념
+  - 독학
+  - 엉뚱한 출처
+  - 아마추어 티
+  - 게임으로 배움
+  - 상식 없음
+  - 교육
+  topic:
+  - 말투·대사
+  - 인터넷 문화
+  - 애니·만화
+  - 게임
+  from:
+  - 월야환담
+  - 드래곤 라자
+  find:
+  - 어이없는 행동 비꼼
+  - 그걸 그렇게 배웠냐
+  - 소설로 배웠다
+  - 잘못 배운 지식
+  - 판타지로 배움
+  - 웹소설 말투
+  - 상식이 이상함
+  - 배운 게 이상할 때
+variants:
+- text: 개념을 무공서로 익혔다
+  note: 낱말을 바꾼 변형
+  src: https://namu.wiki/w/%EA%B0%80%EC%A0%95%EA%B5%90%EC%9C%A1%EC%9D%84%20%ED%8C%90%ED%83%80%EC%A7%80%EB%A1%9C%20%EB%B0%9B%EC%95%98%EB%8B%A4
+  best: true
+  text_en: Learned common sense from a martial arts manual
+  note_en: Same frame, different words
+- text: 수학을 당구로 배웠다 / 사랑을 글로 배웠다
+  note: 엉뚱한 데서 배웠다고 하는 꼴
+  src: https://namu.wiki/w/%EA%B0%80%EC%A0%95%EA%B5%90%EC%9C%A1%EC%9D%84%20%ED%8C%90%ED%83%80%EC%A7%80%EB%A1%9C%20%EB%B0%9B%EC%95%98%EB%8B%A4
+  use: false
+- text: 건축학을 마인크래프트로 배웠다 / 격투기를 철권으로 배웠다 / 군사학을 스타크래프트로 배웠다
+  note: 게임·만화로 익힌 척하는 꼴
+  src: https://namu.wiki/w/%EA%B0%80%EC%A0%95%EA%B5%90%EC%9C%A1%EC%9D%84%20%ED%8C%90%ED%83%80%EC%A7%80%EB%A1%9C%20%EB%B0%9B%EC%95%98%EB%8B%A4
+  use: false
+- text: 영어를 네모바지 스폰지밥으로 배웠다 / 도시학을 심시티로 배웠다 / 레이싱 운전을 그란 투리스모로 배웠다
+  note: 게임·만화로 정말 배웠다는 꼴
+  src: https://namu.wiki/w/%EA%B0%80%EC%A0%95%EA%B5%90%EC%9C%A1%EC%9D%84%20%ED%8C%90%ED%83%80%EC%A7%80%EB%A1%9C%20%EB%B0%9B%EC%95%98%EB%8B%A4
+  use: false

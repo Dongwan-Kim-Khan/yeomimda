@@ -1,0 +1,112 @@
+id: banmo
+name:
+  ko: 반모
+  en: Ban-mo (Casual speech mode)
+aliases:
+- 반말 모드
+kind: line
+origin:
+  region: kr
+  source: 온라인 커뮤니티·유튜브 댓글 문화
+  year: null
+  who: null
+  line: 반모
+  look: 별도 정해진 장면 없이 온라인 댓글이나 채팅에서 서로 말을 놓자는 합의
+  verified: web
+  src: https://namu.wiki/w/%EB%B0%98%EB%AA%A8
+  src2: https://www.news1.kr/it-science/general-it/4309708
+fetch:
+  query:
+  - 반모 뜻
+  - 반박 반튀 뜻
+  urls: []
+  local: null
+meaning: 온라인에서 합의하고 서로 반말로 대화하는 ‘반말 모드’
+explain: ‘반말 모드’를 줄여 부르는 말로, 2010년대 초반 디시인사이드에서 생겨나 이후 유튜브 댓글창 등에서 10대·초등학생 사이로 퍼졌다. 소통이 적으면 관계를 끊는 ‘반박’ 같은 규칙까지
+  함께 쓰이기도 한다. 온라인에서 처음 만난 사람과 서로 합의해 편하게 말을 놓을 때 쓴다.
+meaning_en: Short for 'banmal mode' (casual speech mode), an online agreement between strangers—especially teens
+  and kids on YouTube—to talk informally with each other.
+emotion:
+- 친근함
+- 유대
+- 장난
+use_when:
+- 오픈채팅이나 게임 길드에서 나이가 비슷한 사람과 말을 놓기로 할 때
+- 유튜브 댓글창에서 서로 소통하며 친구를 구할 때
+- 존댓말로 어색하게 대화하던 지인과 편하게 이야기하자고 제안할 때
+- 오랜만에 연락한 예전 온라인 친구가 아직 반말 사이인지 확인할 때
+use_when_en:
+- When agreeing to speak casually with someone your age in a game guild
+- When making online friends in YouTube comment threads
+- When switching from stiff polite speech to casual talk with an acquaintance
+- When checking if you are still on casual terms with an old online friend
+avoid:
+- 업무 거래처나 나이 차가 큰 상대에게 먼저 요구하는 상황
+- 공개 게시판에서 특정인끼리만 반말로 배척하는 친목 행위
+avoid_en:
+- Asking business contacts or much older people to drop honorifics first
+- Cliquish threads where only insiders speak casually and shut newcomers out
+swap:
+  keep:
+  - 상호 합의 후 말 놓기
+  change:
+  - 반신·반박·평반 같은 파생 규칙
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 10대 온라인 문화를 다룰 때 '반박'처럼 일반 뜻과 헷갈리는 파생어를 한 줄 괄호로 풀어 주면 좋다.
+  example:
+    situation: 게임 파티에서 동갑인 팀원을 만나 어색한 존댓말을 풀고 싶을 때
+    text: 동갑이면 우리 그냥 반모 할래요?
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: 일상 말이지만 친하지 않은 상대나 공적 자리에서 먼저 반모를 청하면 무례하게 들릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 댓글 소통
+  - 온라인 친구
+  - 말 놓기
+  - 규칙
+  see:
+  - 유튜브 댓글
+  - 메신저 대화
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 스마트폰·메신저
+  - 유튜버·스트리머
+  - 친구
+  from:
+  - 디시인사이드
+  - 유튜브 댓글
+  find:
+  - 온라인에서 반말하자는 줄임말
+  - 유튜브 댓글에 반신 반박 뜻
+  - 초등학생들 사이 반모방 의미
+  - 서로 말 놓기 합의하는 신조어
+  - 평반 반위 반박이랑 같은 계열 말
+variants:
+- text: 반박
+  note: 논쟁 용어가 아니라 반말 모드 박탈을 뜻하는 말
+  src: https://namu.wiki/w/%EB%B0%98%EB%AA%A8
+  text_en: Ban-bak (casual-mode revocation)
+  note_en: Not 'rebuttal,' but canceling the agreed casual-speech friendship
+- text: 반위
+  note: 소통이 적어 반박당할 위기에 놓였다는 뜻
+  src: https://namu.wiki/w/%EB%B0%98%EB%AA%A8
+  text_en: Ban-wi (revocation warning)
+  note_en: Being at risk of losing casual-speech status due to low interaction

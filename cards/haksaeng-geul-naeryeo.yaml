@@ -1,0 +1,107 @@
+id: haksaeng-geul-naeryeo
+name:
+  ko: 학생, 글 내려
+  en: Student, Take This Post Down
+aliases: []
+kind: line
+origin:
+  region: kr
+  source: 온라인 커뮤니티 댓글 문화
+  year: null
+  who: 커뮤니티 댓글
+  line: 학생 글 내려.. ^^
+  look: 뼈 때리는 글이나 흑역사 글 아래 웃는 표시와 함께 달리는 댓글
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%B4%20%EB%B6%84%20%EC%A3%BD%EC%97%88%EB%8B%A4%EA%B3%A0%20%ED%95%A9%EB%8B%88%EB%8B%A4.%20%EA%B8%80%20%EB%82%B4%EB%A0%A4%EC%A3%BC%EC%84%B8%EC%9A%94.
+  src2: https://mlbpark.donga.com/mp/b.php?id=202409030096969114
+fetch:
+  query:
+  - 학생 글 내려
+  - 학생 글 내려^^ 유래
+  urls: []
+  local: null
+meaning: 정곡을 찔렸을 때 능청스럽게 글 삭제를 요청하는 말
+explain: 따로 확인된 원본 하나가 있는 것이 아니라 커뮤니티 댓글에서 퍼진 말투다. 윗사람이 어린 학생을 타이르듯 '^^'를 붙여 글을 지우라고 말한다. 정곡을 찌르는 글에 뼈를 맞았거나, 자학
+  개그로 에둘러 인정할 때 쓴다.
+meaning_en: A mock-condescending comment meme telling someone to delete a post that hit too close to home.
+emotion:
+- 당황
+- 능청
+- 인정
+use_when:
+- 친구 단톡방에 내 과거 흑역사 캡처가 올라왔을 때
+- SNS에서 내 생활 습관을 정확히 짚는 뼈 때리는 글을 봤을 때
+- 알바 후기나 대학생 공감 글이 내 이야기 같을 때
+- 게임 실수 장면이 커뮤니티에 올라왔을 때
+use_when_en:
+- When a friend drops an old embarrassing screenshot in the group chat
+- When a viral post describes your bad habits a little too accurately
+- When a part-time job or college meme feels like a personal call-out
+- When a clip of your worst gaming blunder gets posted online
+avoid:
+- 실제로 미성년자나 게시자에게 압박·협박을 주는 상황
+- 범죄·피해 고발 글을 입막음하는 맥락
+avoid_en:
+- Actually pressuring or intimidating minors or posters
+- Silencing reports of real wrongdoing or harm
+swap:
+  keep:
+  - '''학생'' 호칭과 ''^^'' 기호'
+  - 능청스럽게 타이르는 말투
+  change:
+  - 앞 상황이나 글 내용
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 영상 마지막 컷에서 팩트 폭행 자막 아래 댓글창 팝업처럼 띄우면 깔끔하다.
+  example:
+    situation: 친구가 '미루다 밤새우는 사람 특징' 글을 태그했을 때
+    text: 학생 글 내려.. ^^
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 특정 원본이 없는 커뮤니티 댓글 말투라 저작권 부담은 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 팩트 폭행
+  - 흑역사
+  - 자학
+  - 댓글 드립
+  see:
+  - 커뮤니티 댓글
+  - 눈웃음 이모티콘
+  topic:
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 커뮤니티
+  find:
+  - 정곡 찔렸을 때 댓글
+  - 뼈 맞아서 글 지우라고 하는 밈
+  - 좋은 말 할 때 글 내려라
+  - 삭제해라 애송이
+variants:
+- text: 좋은 말 할 때 글 내려라
+  note: 비슷한 댓글 표현
+  src: https://namu.wiki/w/%EC%9D%B4%20%EB%B6%84%20%EC%A3%BD%EC%97%88%EB%8B%A4%EA%B3%A0%20%ED%95%A9%EB%8B%88%EB%8B%A4.%20%EA%B8%80%20%EB%82%B4%EB%A0%A4%EC%A3%BC%EC%84%B8%EC%9A%94.
+  text_en: Take the post down while I'm asking nicely
+  note_en: Related comment phrase listed alongside it
+- text: 삭제해라 애송이
+  note: 비슷한 댓글 표현
+  src: https://namu.wiki/w/%EC%9D%B4%20%EB%B6%84%20%EC%A3%BD%EC%97%88%EB%8B%A4%EA%B3%A0%20%ED%95%A9%EB%8B%88%EB%8B%A4.%20%EA%B8%80%20%EB%82%B4%EB%A0%A4%EC%A3%BC%EC%84%B8%EC%9A%94.
+  text_en: Delete it, kid
+  note_en: Related comment phrase listed alongside it

@@ -1,0 +1,124 @@
+id: rubber-duck-debugging
+name:
+  ko: 고무오리 디버깅
+  en: Rubber Duck Debugging
+aliases:
+- 러버덕 디버깅
+- 오리 디버깅
+kind: image
+origin:
+  region: global
+  source: 책 《실용주의 프로그래머(The Pragmatic Programmer)》
+  year: 1999
+  who: null
+  line: 고무 오리에게 한 줄씩 설명하다가 버그 원인을 스스로 깨달음
+  look: 모니터 옆에 놓인 노란 고무 오리(러버덕)를 보며 진지하게 코딩을 설명하는 사진·일러스트.
+  verified: web
+  src: https://ko.wikipedia.org/wiki/%EA%B3%A0%EB%AC%B4_%EC%98%A4%EB%A6%AC_%EB%94%94%EB%B2%84%EA%B9%85
+  src2: https://sunphiz.me/wp/archives/2485
+fetch:
+  query:
+  - rubber duck debugging meme
+  - 고무오리 디버깅 짤
+  urls: []
+  local: null
+template:
+  url: https://upload.wikimedia.org/wikipedia/commons/2/25/Rubber_Duck_with_Emacs.jpg
+  page: https://commons.wikimedia.org/wiki/File:Rubber_Duck_with_Emacs.jpg
+  file: cache/_templates/rubber-duck-debugging.jpg
+  size:
+  - 7000
+  - 4663
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 코드 화면(Emacs)이 켜진 노트북 위에 놓인 노란 고무오리 사진(위키미디어 커먼스).
+meaning: 인형에게 설명하다 스스로 답을 찾는 방법
+explain: 책 '실용주의 프로그래머'에서 나온 말이다. 책상 위 고무 오리에게 코드의 목적을 말하고 한 줄씩 설명하다 보면 틀린 곳이 보인다. 남에게 풀어 말하다가 제 실수를 알아챌 때 쓴다.
+meaning_en: Explaining a problem to a toy until you spot the answer yourself
+emotion:
+- 허탈
+- 공감
+- 집중
+use_when:
+- 질문 메일을 길게 쓰다가 답을 알아 버려 지울 때
+- 강아지에게 가계부를 설명하다 빠진 지출을 찾았을 때
+- 동료를 불러 놓고 말하던 중에 '아, 됐어요' 할 때
+- 안 켜지는 프린터 상황을 말하다 전원선이 떠올랐을 때
+use_when_en:
+- When writing a long question email answers it for you
+- When explaining your budget to your dog reveals a missing expense
+- When you call a coworker over and say 'never mind' mid-sentence
+- When describing the dead printer reminds you of the power cord
+avoid:
+- 에러 없이 잘 된 코딩 장면에 넣기
+avoid_en:
+- Coding scenes that went well with no errors
+swap:
+  keep:
+  - 노란 고무 오리 상징
+  - 말로 설명하다 현타 오는 흐름
+  change:
+  - 오리 자리에 AI·인형·친구를 대입해 변형 가능
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 오리를 마주 보고 말하는 컷을 길게 가다가, 중간에 말을 뚝 끊고 '아'와 함께 오리를 당겨 잡는다.
+  example:
+    situation: 3시간 동안 찾아 헤맨 버그 원인이 오타 한 글자
+    text: 오리한테 설명하다가 오타 발견함
+    situation_en: A 3-hour bug hunt; the cause was a one-letter typo
+    text_en: Found the typo while explaining it to the duck
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 실용주의 프로그래머
+  situations:
+  - 디버깅
+  - 오타
+  - 삽질
+  - 깨달음
+  - 코딩
+  see:
+  - 오리
+  - 고무 오리
+  - 모니터
+  topic:
+  - 컴퓨터·개발
+  - 동물
+  find:
+  - 오리한테 설명
+  - 코딩하다 막혔을 때
+  - 에러 찾는 방법
+  - 노란 오리 인형
+  - 개발자 오리
+  - 혼잣말하다 깨달음
+  - 버그 원인 찾기
+variants:
+- text: 그냥 러버덕 옆에 두고 설명하는거랑 다를거 없잖아
+  note: 디시 마이너갤 글 본문, 거울 보고 혼잣말로 생각 정리하는 걸 두고
+  src: https://gall.dcinside.com/mgallery/board/view/?id=alternative_history&no=844055
+  best: true
+  text_en: It's no different from putting a rubber duck next to you and explaining
+  note_en: DC minor gallery post; on thinking aloud to a mirror
+- text: 러버덕 디버깅에 쓰려는데 넨도 뭐가좋으려나??
+  note: 디시 넨드로이드 갤러리 글 제목, 공부할 때 개념 설명 들어줄 피규어를 고르며
+  src: https://gall.dcinside.com/mgallery/board/view/?id=nendoroid&no=238861
+  text_en: I want one for rubber duck debugging — which Nendoroid would be good??
+  note_en: 'DC Nendoroid gallery title: a figure to explain concepts to'

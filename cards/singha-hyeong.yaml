@@ -1,0 +1,113 @@
+id: singha-hyeong
+name:
+  ko: 싱하형
+  en: Singha-hyeong (DC Inside Bruce Lee meme)
+aliases:
+- 형왔다
+- 싱하
+kind: image
+origin:
+  region: kr
+  source: 디시인사이드 스타크래프트 갤러리 (2004년)
+  year: 2004
+  who: 이소룡(영화 〈용쟁호투〉 장면 캡처)
+  line: 형왔다!!! 10초 준다. 지금당장 굴다리로 튀어나와라.
+  look: 영화 〈용쟁호투〉에서 얼굴을 찡그린 이소룡 캡처와 거친 반말 경고 글
+  verified: web
+  src: https://namu.wiki/w/%EC%8B%B1%ED%95%98%ED%98%95
+  src2: https://n.news.naver.com/mnews/article/020/0000326449?sid=103
+fetch:
+  query:
+  - 싱하형 유래
+  - 싱하형 10초 준다 굴다리
+  urls: []
+  local: null
+meaning: '''형 왔다'', ''10초 준다''며 과장되게 혼내러 부르는 옛 인터넷 밈'
+explain: 2004년 디시인사이드 스타크래프트 갤러리 이용자 '싱하'가 이소룡 영화 〈용쟁호투〉의 찡그린 표정과 함께 '형 왔다', '굴다리로 나와라'는 글을 올려 유행했다. '정확히 10초 준다'
+  같은 과장된 경고 말투가 필수요소로 퍼졌다. 지금은 추억의 레트로 개그로 친구를 장난스레 소환할 때 쓴다.
+meaning_en: A mid-2000s Korean internet meme pairing a grimacing Bruce Lee frame from Enter the Dragon with exaggerated
+  'big bro is here, 10 seconds' threats.
+emotion:
+- 과장
+- 추억
+- 장난
+use_when:
+- 단톡방에 안 읽고 잠수 탄 친구를 10초 안에 튀어나오라 부를 때
+- 게임 파티 인원이 한 명 비어서 급히 친구를 호출할 때
+- 약속 시간에 늦은 친구에게 옛날 감성으로 장난 경고를 보낼 때
+- 조별과제 마감 직전 연락 두절된 팀원을 웃기게 찾을 때
+- 2000년대 인터넷 추억을 이야기하는 레트로 콘텐츠를 만들 때
+use_when_en:
+- When summoning a friend who's ghosting the group chat to show up in 10 seconds
+- When your gaming lobby is short one player and you urgently call a friend
+- When sending a retro mock-threat to a friend who's late to meet up
+- When jokingly tracking down a missing group-project teammate before a deadline
+- When making nostalgic content about 2000s Korean internet culture
+avoid:
+- 원문에 섞인 욕설과 폭력 표현을 그대로 옮긴 공개 게시물
+- 잘 모르는 상대에게 진짜 협박처럼 읽히는 메시지
+avoid_en:
+- Public posts copying the original profanity and violent threats verbatim
+- Messages to strangers that could read like a real threat
+swap:
+  keep:
+  - '''형왔다'' + ''10초 준다'' + ''굴다리'' 말투'
+  change:
+  - 소환하는 대상과 장소·이유
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 욕설은 덜어내고 '형왔다'와 '10초 준다' 문구만 자막으로 써도 충분히 통한다.
+  example:
+    situation: 배달 음식 도착했는데 방에서 안 나오는 룸메를 부를 때
+    text: 형왔다. 정확히 10초 준다. 거실 식탁으로 튀어나와라.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 이소룡 얼굴 짤은 영화 〈용쟁호투〉 장면이라 저작권과 초상권 주의가 필요하고 원문에 욕설이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이소룡
+  works:
+  - 용쟁호투
+  situations:
+  - 호출
+  - 장난 경고
+  - 추억
+  - 과장
+  see:
+  - 이소룡
+  - 찡그린 표정
+  - 노란 트레이닝복
+  topic:
+  - 영화
+  - 표정 짤
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 디시인사이드
+  - 용쟁호투
+  find:
+  - 이소룡 찡그린 짤
+  - 정확히 10초 준다
+  - 굴다리 밑으로 집합
+  - 2000년대 디시 필수요소
+  - 형왔다 밈
+variants:
+- text: 정확히 10초 준다. 9초, 11초 그딴 거 없다.
+  note: 대표 경고 문구
+  src: https://namu.wiki/w/%EC%8B%B1%ED%95%98%ED%98%95
+  text_en: I'm giving you exactly 10 seconds. No 9 seconds, no 11 seconds.
+  note_en: Signature mock-warning line

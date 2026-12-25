@@ -1,0 +1,131 @@
+id: laugh-track
+name:
+  ko: 예능 웃음소리(방청객 웃음)
+  en: Studio laugh track
+aliases:
+- Laugh track
+- laughter track
+- canned laughter
+- 통조림 웃음
+- 통조림 웃음소리
+- 방청객 웃음
+kind: sound
+origin:
+  region: kr
+  source: 시트콤·예능 웃음 트랙
+  year: null
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://en.wikipedia.org/wiki/Laugh_track
+  src2: null
+fetch:
+  query:
+  - laugh track sound effect
+  - 웃음소리 효과음
+  urls:
+  - url: https://www.youtube.com/watch?v=p6PWPb-DCkI
+    start: '0:00.9'
+    end: '0:05.7'
+    note: '''Sitcom Laughing'' 8초 효과음, 소리 0.9~5.7초(소리 크기 확인).'
+  local: null
+meaning: 방청객 웃음 - 안 웃긴 말에도 웃음을 깔아 아재개그를 강조
+explain: 시트콤·예능에서 안 웃긴 말 뒤에도 깔아 주는 방청객 웃음소리. 썰렁한 아재개그나 어색한 대사 뒤에 붙여 웃음을 강조하거나 놀릴 때 쓴다.
+meaning_en: TV studio audience laughter, laid under unfunny lines to emphasize a dad joke.
+emotion:
+- 웃김
+- 어이없음
+use_when:
+- 본인이 한 썰렁한 농담 뒤 1초 뒤에 깔기
+- 자기 대사 직후 어색한 장면
+- 엄마의 아재개그 뒤에 가족 모두가 침묵할 때
+- 발표 끝에 준비한 드립이 아무 반응 없이 묻힐 때
+- 단톡방에 올린 드립에 아무도 답하지 않을 때
+use_when_en:
+- One second after your own lame joke
+- Awkward moment right after your line
+- When everyone goes silent after mom's dad joke
+- When the joke you planned for your presentation gets no reaction
+- When nobody responds to the joke you posted in the group chat
+avoid:
+- 웃음소리를 길고 크게 깔기
+- 정말 웃긴 대목에 얹어 웃음을 죽이기(썰렁한 말에 얹어야 함)
+- 남의 불행·진지한 장면에 깔기
+avoid_en:
+- Playing the laughter long and loud
+- Putting it on a truly funny part and killing the laugh (use on flat lines)
+- Playing it under others' misfortune or serious scenes
+swap:
+  keep:
+  - 짧게(1~2초)
+  - 음량 낮게
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1~2초. 썰렁한 말이 끝나고 약 1초 뒤에 낮은 음량(-18dB쯤)으로 깐다. 길게 깔지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 저작권 걱정 없이 쓸 수 있는 방청객 소리가 Pixabay와 Freesound에 많아요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - Charles Douglass(웃음 트랙 개척자)
+  works:
+  - 시트콤
+  - 스케치 코미디
+  situations:
+  - 아재개그
+  - 썰렁한 농담
+  - 시트콤
+  - 예능
+  - 웃음 강조
+  - 어색한 침묵
+  - 억지 웃음
+  see:
+  - 방청객
+  topic:
+  - 효과음
+  - 예능
+  - 코미디
+  from:
+  - 시트콤
+  find:
+  - 방청객 웃음소리
+  - 웃음 깔기
+  - 안 웃긴데 웃는 소리
+  - 아재개그 효과음
+  - 시트콤 웃음
+  - 깔깔 웃는 소리
+  - 녹음된 웃음
+  - 웃음 효과음
+variants:
+- text: 아버지 내릴 때 효과음으로 웃음소리 나오면 딱이네 ㅋㅋㅋ
+  note: 루리웹 유머 게시판 댓글. 시트콤 같은 장면에 웃음소리를 깔자는 말
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/72133213
+  best: true
+  text_en: A laugh track playing when Dad gets off would be perfect lol
+  note_en: 'Ruliweb comment: add laughs to a sitcom-like scene'
+- text: 예능프로에서 방청객 웃음소리 넣는거 같은 느낌이라
+  note: 루리웹 글. 'ㅋㅋㅋㅋㅋ' 도배 댓글을 방청객 웃음소리에 빗댐
+  src: https://bbs.ruliweb.com/etcs/board/300713/read/32337772
+  text_en: It feels like adding studio audience laughter on a variety show
+  note_en: 'Ruliweb post: likens ''lol'' spam comments to a laugh track'
+- text: 적절한 타이밍에 방청객 웃음소리도 나옴
+  note: 루리웹 유머 게시판 댓글
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/69292997
+  text_en: Studio audience laughter even comes in at just the right time
+  note_en: Ruliweb humor board comment

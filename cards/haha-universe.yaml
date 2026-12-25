@@ -1,0 +1,158 @@
+id: haha-universe
+name:
+  ko: 하하 유니버스
+  en: Haha Universe
+aliases:
+- 하하버스
+- 하하+유니버스
+kind: line
+origin:
+  region: kr
+  source: 무한도전 (MBC) 50회 특집 등
+  year: null
+  who: 하하
+  line: 인기가 많은데, 나는 그걸 티를 안내!
+  look: 하하가 완벽한 캐릭터(엘리트·싸움 잘함·잘생김·인기 최고인데 내성적) 설정을 우기고 유재석이 "왜 이리 티를 안내요?" 하며 웃는 장면
+  verified: checked
+  src: https://namu.wiki/w/%ED%95%98%ED%95%98%20%EC%9C%A0%EB%8B%88%EB%B2%84%EC%8A%A4
+fetch:
+  query:
+  - 하하 유니버스 인기가 많은데 티를 안내
+  - 하하버스
+  urls:
+  - url: https://www.youtube.com/watch?v=qHRHryTMvco
+    start: '3:47.5'
+    end: '3:55.5'
+    note: '오분순삭(공식) — 무한도전 50회 특집 하하 유니버스 모음 중 하하가 ''나는 그걸 티를 안 내'' 말하고 유재석이 웃는 장면 (자막: 나는 그걸 티를 않네)'
+  local: null
+meaning: 인기 많고 완벽한데 본인만 모른다는 셀프 설정
+explain: 〈무한도전〉에서 하하가 자기는 완벽하고 인기도 많은데 티를 안 낸다고 우기는 셀프 설정. '나는 사실 대단한데 티를 안 낸다'며 자뻑할 때 쓴다.
+meaning_en: A self-made premise that you're popular and perfect but just don't realize it.
+emotion:
+- 허세
+- 웃음
+- 자뻑
+use_when:
+- 셀프로 설정 놀이할 때
+- '''내가 사실은…'' 자뻑 장면'
+- 나는 사실 인기가 많은데 티를 안 낸다고 우길 때
+- 혼자 점심 먹으면서 사실은 친구가 많다고 둘러댈 때
+- 동네에서 나만 모르는 유명인이라고 자기 설정을 붙일 때
+use_when_en:
+- Playing out a self-made premise
+- Self-loving 'actually, I'm…' moments
+- When you insist you're secretly popular but don't show it
+- When you claim lots of friends while eating lunch alone
+- When you invent that you're a local celeb nobody recognized
+avoid:
+- MBC 원본 영상을 길게 쓰기(저작권)
+- 하하를 조롱하는 연출
+- 셀프 설정(~인데 나는 몰라) 구조 없이 자랑만 하기
+avoid_en:
+- Using the original MBC footage at length (copyright)
+- Staging it to mock Haha
+- Plain bragging without the self-made premise ('...but I don't know it')
+swap:
+  keep:
+  - '''~인데 나는 몰라'' 구조'
+  change:
+  - 설정 내용
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초씩 두 줄. 셀프 설정 문장 뒤 한 박 쉬고 받아치기. 소리 없음.
+  example:
+    situation: 동아리 자기소개
+    text: 인기가 많은데, 나는 그걸 티를 안내!
+    situation_en: Club self-introduction
+    text_en: I'm popular, but I just don't show it!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 장면이라 저작권은 방송사와 제작사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 하하
+  - 유재석
+  - 정준하
+  - 김태호 PD
+  - EXO 디오
+  - EXO 세훈
+  - 마마무 문별
+  - 소녀시대 태연
+  works:
+  - 무한도전 50회 특집
+  - 무한도전 479회 특집
+  - 무한도전 셀럽이 되고 싶어 특집
+  situations:
+  - 인기 많은데 모름
+  - 내성적
+  - 메리 수
+  - 설정놀이
+  - 덕질
+  - 아이돌
+  - 자기 소개
+  - 엄친아
+  see:
+  - 남자
+  - 예능 출연자
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 인기 많은데 티 안 냄
+  - 나만 모르는 완벽 설정
+  - 잘생기고 싸움 잘하는 척
+  - 셀프 캐릭터 설정
+  - 왜 티를 안 내요
+  - 인기 최고인데 내성적
+  - 하하 우기기
+  - 혼자 설정 놀이
+variants:
+- text: 하하 유니버스? 아니 석진 유니버스
+  note: 쇼츠 제목 — BTS 진의 자기 세계관에 갖다 씀
+  src: https://www.youtube.com/watch?v=1NtjOk_Oklo
+  best: true
+  text_en: 하하 유니버스 (Haha universe)? No, Seokjin universe
+  note_en: Shorts title applied to BTS Jin's own "universe"
+- text: 하하 씨는 왜 이리 티를 안내요?
+  note: 유재석의 반응(무한도전 50회 특집)
+  src: https://namu.wiki/w/%ED%95%98%ED%95%98%20%EC%9C%A0%EB%8B%88%EB%B2%84%EC%8A%A4
+  use: false
+- text: 나 완전 엘리트, 난 하버드 대학교, 성격도 좋아, 싸움도 잘해, 그런데 내성적!
+  note: 하하가 캐릭터극마다 주장한 설정
+  src: https://namu.wiki/w/%ED%95%98%ED%95%98%20%EC%9C%A0%EB%8B%88%EB%B2%84%EC%8A%A4
+  use: false
+- text: 진짜 잘생긴 하선생! 난리나! 인기 최고인데, 나는 몰라, 내가 인기 있는 걸 모르는 선생님!
+  note: 하하 설정놀이 대사
+  src: https://namu.wiki/w/%ED%95%98%ED%95%98%20%EC%9C%A0%EB%8B%88%EB%B2%84%EC%8A%A4
+  use: false
+- text: 지가 엑스트라인 줄 몰라
+  note: 정준하(479회 특집)
+  src: https://namu.wiki/w/%ED%95%98%ED%95%98%20%EC%9C%A0%EB%8B%88%EB%B2%84%EC%8A%A4
+  use: false
+- text: '○○버스 (예: 하하버스) — 팬이 아이돌이 인기를 실감 못 한다며 붙이는 말'
+  note: EXO 디오·세훈, 마마무 문별, 소녀시대 태연 팬들
+  src: https://namu.wiki/w/%ED%95%98%ED%95%98%20%EC%9C%A0%EB%8B%88%EB%B2%84%EC%8A%A4
+  use: false
+- text: 하하 유니버스속에 빠져버린 이새롬
+  note: 쇼츠 제목 — 다른 출연자가 하하식 자뻑 세계관에 휘말림
+  src: https://www.youtube.com/watch?v=r0EQI5ki1GI
+  text_en: Lee Sae-rom, fallen into the 하하 유니버스 (Haha universe)
+  note_en: Shorts title; a guest swept into Haha's self-praise world

@@ -1,0 +1,113 @@
+id: anida-i-angmaya
+name:
+  ko: 아니다, 이 악마야
+  en: No, you devil (Green Lantern bad sub)
+aliases:
+- 아니다 이 악마야
+- 반지닦이
+- 내 앞에서 사라지지
+- 그린 랜턴 오역 자막
+kind: scene
+origin:
+  region: kr
+  source: '영화 〈그린 랜턴: 반지의 선택〉 비공식 오역 자막'
+  year: 2011
+  who: 할 조던(라이언 레이놀즈 분)
+  line: 아니다 이 악마야, 내 앞에서 사라지지.
+  look: 초록빛 반지 힘을 모으는 히어로와 화면 아래 어색한 자막이 뜬 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%84%EB%8B%88%EB%8B%A4%20%EC%9D%B4%20%EC%95%85%EB%A7%88%EC%95%BC
+  src2: https://librewiki.net/wiki/%EB%B0%98%EC%A7%80%EB%8B%A6%EC%9D%B4
+fetch:
+  query:
+  - 그린 랜턴 아니다 이 악마야
+  - 반지닦이 맹세 오역
+  urls:
+  - url: https://www.youtube.com/watch?v=yAAbcN2JK_g
+    start: '0:17.0'
+    end: '0:21.6'
+    note: 비공식 오역 자막 '아니다, 이 악마야 / 내 앞에서 사라지지'가 나오는 장면
+  local: null
+meaning: 말도 안 되는 제안이나 유혹을 엉뚱하게 단호히 거절함
+explain: '2011년 영화 〈그린 랜턴: 반지의 선택〉의 웹하드용 비공식 자막이 원문 ''No evil shall escape my sight''(어떤 악도 내 시야를 벗어나지 못하리라)를 엉터리로
+  번역하면서 퍼졌다. 같은 자막에서 ''반지를 닦아주는 이''라는 오역도 나와 ''반지닦이''로 유명하다. 황당한 유혹이나 헛소리를 딱 잘라 거절할 때 쓴다.'
+meaning_en: A hilariously mistranslated Korean fan-sub line from Green Lantern (2011), used to dramatically reject
+  absurd temptations or nonsense.
+emotion:
+- 황당
+- 단호
+- 웃김
+use_when:
+- 다이어트 중인데 친구가 밤늦게 야식을 먹자고 유혹할 때
+- 공부해야 할 때 게임 접속하라는 알림이나 친구 연락이 올 때
+- 월급날 직후 할인 알림이 쏟아져 지갑이 흔들릴 때
+- 커뮤니티에서 말도 안 되는 억지 주장을 장난스럽게 반박할 때
+use_when_en:
+- When a friend tempts you with late-night snacks while you're dieting
+- When you're trying to study and a friend invites you to play a game
+- When endless sale alerts hit right after payday
+- When jokingly shutting down a ridiculous argument online
+avoid:
+- 실제 범죄·종교·정신건강 관련 심각한 갈등 영상
+- 영화 원본 영상을 상업 광고나 공모전에 무단 삽입하기
+avoid_en:
+- Serious content about crime, religion, or mental health
+- Using the copyrighted movie footage in commercial ads or contests
+swap:
+  keep:
+  - 아니다 이 ~야
+  change:
+  - 악마 대신 유혹하는 대상이나 친구 별명
+edit:
+  layout: hero
+  sec: 4.5
+  audio: original
+  note: 3~4초로 짧게 끊어 유혹하는 메시지 캡처 뒤에 붙이고, 초록 자막 강조를 주면 알아보기 쉽다.
+  example:
+    situation: 시험 기간에 친구가 '딱 한 판만 하자'고 보냈을 때
+    text: 아니다, 이 악마야!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면과 자막 캡처는 제작사 저작권이 있어 영상 그대로 쓰기엔 위험해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 라이언 레이놀즈
+  works:
+  - '그린 랜턴: 반지의 선택'
+  situations:
+  - 유혹 거절
+  - 발번역
+  - 억지 주장 반박
+  - 다이어트
+  see:
+  - 초록빛 반지
+  - 슈퍼히어로
+  - 오역 자막
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - '그린 랜턴: 반지의 선택'
+  find:
+  - 그린 랜턴 오역 자막
+  - 반지닦이 영화 밈
+  - 내 앞에서 사라지지 자막
+  - 수도악마 맹세
+  - 유혹 물리치는 히어로 짤
+variants:
+- text: 아니다 이 여섯살아
+  note: 웹툰 〈유치원의 하루〉 94화 패러디 대사
+  src: https://namu.wiki/w/%EC%95%84%EB%8B%88%EB%8B%A4%20%EC%9D%B4%20%EC%95%85%EB%A7%88%EC%95%BC
+  text_en: No, you six-year-old
+  note_en: Parody line in episode 94 of the webtoon Kindergarten Day

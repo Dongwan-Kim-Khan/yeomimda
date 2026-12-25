@@ -1,0 +1,127 @@
+id: hyeongi-wae-geogiseo-nawa
+name:
+  ko: 형이 왜 거기서 나와
+  en: Why are you coming out from there, hyung? (Infinite Challenge)
+aliases:
+- 형이 왜 거기서 나와...?
+- 형왜거
+- 정형돈 형이 왜 거기서 나와
+- 무한도전 유혹의 거인
+kind: scene
+origin:
+  region: kr
+  source: MBC 〈무한도전〉 408회 〈유혹의 거인〉
+  year: 2014
+  who: 정형돈·유재석(방송인)
+  line: 형이 왜 거기서 나와…?
+  look: 술자리 몰래카메라에 걸린 정형돈이 유재석을 보고 눈이 휘둥그레진 채 멍해지는 얼굴과 꽃 장식 자막
+  verified: checked
+  src: https://namu.wiki/w/%ED%98%95%EC%9D%B4%20%EC%99%9C%20%EA%B1%B0%EA%B8%B0%EC%84%9C%20%EB%82%98%EC%99%80
+  src2: https://www.donga.com/news/article/all/20171121/87384247/1
+fetch:
+  query:
+  - 무한도전 유혹의 거인 형이 왜 거기서 나와
+  - 정형돈 레전드 짤 탄생의 순간
+  urls:
+  - url: https://www.youtube.com/watch?v=P3lFNst97yw
+    start: '3:13.0'
+    end: '3:22.5'
+    note: MBCentertainment (오분순삭) — 〈유혹의 거인〉에서 유재석을 발견한 정형돈 얼굴에 '형이 왜 거기서 나와...?' 자막이 뜨는 장면
+  local: null
+meaning: 전혀 예상하지 못한 곳에서 뜻밖의 인물이 나타난 놀라움
+explain: 2014년 MBC 〈무한도전〉 〈유혹의 거인〉 특집에서 몰래카메라에 속은 정형돈이 유재석을 보고 놀라는 장면에 붙은 자막이다. 실제로 정형돈은 '어...?'만 했을 뿐 대사는 아니다.
+  이후 '니가 왜 거기서 나와' 등으로도 퍼졌고, 엉뚱한 곳에 뜻밖의 사람이나 물건이 튀어나올 때 쓴다.
+meaning_en: A famous pink flower-decorated caption added over Jung Hyung-don's shocked face when Yoo Jae-suk popped
+  out in a 2014 Infinite Challenge prank; used when someone unexpected shows up.
+emotion:
+- 황당
+- 놀람
+- 당황
+- 웃김
+use_when:
+- 동네 편의점에 잠옷 입고 갔다가 전 애인이나 교수님을 마주쳤을 때
+- 게임 이벤트에 뜬금없는 유명 캐릭터가 콜라보로 나왔을 때
+- 예능이나 드라마를 보다가 다른 분야 전문가가 깜짝 등장했을 때
+- 가방 바닥에서 한 달 전 잃어버린 이어폰을 발견했을 때
+use_when_en:
+- When you run into your professor at a convenience store in pajamas
+- When a totally unexpected character appears in a game crossover
+- When an expert from another field makes a surprise cameo on TV
+- When you find a long-lost earbud at the bottom of your bag
+avoid:
+- 허락 없이 사적인 장소에서 찍은 지인의 모습에 붙이는 영상
+- 몰래 촬영한 일반인 얼굴을 조롱하는 게시물
+avoid_en:
+- Videos filmed in private spaces without permission
+- Mocking strangers caught on candid camera
+swap:
+  keep:
+  - 눈이 동그래진 놀란 클로즈업
+  - 꽃 장식과 '○○이 왜 거기서 나와...?' 자막
+  change:
+  - '''형'' 자리에 넣을 사람·물건'
+  - 나타난 장소
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 상대가 나타난 직후 멍한 표정으로 천천히 줌인하며 분홍 꽃 자막을 띄운다.
+  example:
+    situation: 평일 낮 카페에 갔는데 휴가 낸 팀장님과 눈이 마주쳤을 때
+    text: 팀장님이 왜 거기서 나와...?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2014
+risk:
+  level: high
+  note: 예능 방송 화면이라 저작권은 방송사에 있어서 놀란 표정과 자막만 패러디하면 안전해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 정형돈
+  - 유재석
+  - 서장훈
+  works:
+  - 무한도전
+  situations:
+  - 깜짝 등장
+  - 놀람
+  - 반전
+  - 우연
+  - 몰래카메라
+  see:
+  - 식당 안
+  - 눈 동그란 남자 클로즈업
+  - 꽃 모양 자막
+  topic:
+  - 예능
+  - 표정 짤
+  - 말투·대사
+  from:
+  - 무한도전
+  find:
+  - 정형돈 놀라는 짤
+  - 무한도전 유재석 갑툭튀
+  - 꽃 자막 당황 짤
+  - 니가 왜 거기서 나와 원본
+  - 형왜거 짤
+variants:
+- text: 니가 왜 거기서 나와
+  note: 가수 영탁이 이 짤에서 영감을 받아 발표한 노래 제목
+  src: https://namu.wiki/w/%ED%98%95%EC%9D%B4%20%EC%99%9C%20%EA%B1%B0%EA%B8%B0%EC%84%9C%20%EB%82%98%EC%99%80
+  text_en: Why are you coming out from there?
+  note_en: Title of the hit trot song by Young Tak inspired by this meme
+- text: 의류대가 왜 여기서 나와...?
+  note: 〈무한도전〉 진짜 사나이 특집에서 제작진이 직접 패러디한 자막
+  src: https://namu.wiki/w/%ED%98%95%EC%9D%B4%20%EC%99%9C%20%EA%B1%B0%EA%B8%B0%EC%84%9C%20%EB%82%98%EC%99%80
+  text_en: Why is the duffel bag coming out from here...?
+  note_en: Self-parody caption used in a later Infinite Challenge episode

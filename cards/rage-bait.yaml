@@ -1,0 +1,103 @@
+id: rage-bait
+name:
+  ko: 레이지베이트
+  en: Rage Bait
+aliases:
+- Rage Bait
+- 분노 미끼
+- 레이지베이팅
+kind: line
+origin:
+  region: global
+  source: 유즈넷·인터넷 용어 · 옥스퍼드 2025 올해의 단어
+  year: 2002
+  who: (인터넷 용어)
+  line: null
+  look: 조회수나 댓글을 늘리려고 일부러 황당하거나 화나는 주장·장면을 올리는 콘텐츠
+  verified: web
+  src: https://corp.oup.com/news/the-oxford-word-of-the-year-2025-is-rage-bait/
+  src2: https://knowyourmeme.com/memes/rage-bait
+fetch:
+  query:
+  - rage bait oxford 2025
+  - 레이지베이트 뜻
+  urls: []
+  local: null
+meaning: 일부러 화를 돋워 클릭·댓글을 끄는 미끼 콘텐츠
+explain: 조회수나 댓글을 끌려고 보는 사람이 일부러 화나게 만든 글·영상을 말한다. 2002년 유즈넷에서 처음 쓰였고, 사용량이 1년 새 3배로 늘어 옥스퍼드대 출판부가 2025년 올해의 단어로
+  뽑았다. '어그로'와 가깝고, 화를 돋우려는 낚시라는 걸 짚을 때 쓴다.
+meaning_en: Online content crafted to provoke anger or frustration to drive clicks and comments; named Oxford University
+  Press's 2025 Word of the Year after usage tripled.
+emotion:
+- 냉소
+- 어이없음
+- 경계
+- 짜증
+use_when:
+- SNS에 일부러 말도 안 되는 요리 레시피가 올라와 댓글 창이 터질 때
+- 자극적인 제목만 보고 열받기 전에 친구를 진정시킬 때
+- 누가 봐도 논란 노린 의견 글이 추천 피드에 자꾸 뜰 때
+- 단톡방에 낚시성 논쟁 주제가 올라왔을 때
+use_when_en:
+- When an intentionally absurd cooking video sparks angry comments online
+- When telling a friend not to fall for a provocative headline
+- When obvious controversy-chasing posts keep flooding your feed
+- When someone drops a blatantly divisive bait question in a group chat
+avoid:
+- 실제로 피해자나 당사자가 억울함을 호소하는 글에 섣불리 딱지 붙이기
+- 근거 없이 특정 언론·개인 콘텐츠를 조회수 장사로 단정하기
+avoid_en:
+- Dismissing genuine complaints or testimony from real victims as bait
+- Accusing a creator or outlet of outrage farming without basis
+swap:
+  keep:
+  - 분노를 유도해 반응을 챙기는 구조 지적
+  change:
+  - 화나게 만드는 낚시 소재
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 댓글 창이 폭발하는 장면 위에 무표정 자막으로 '레이지베이트' 도장을 쾅 찍듯 띄우면 명쾌하다.
+  example:
+    situation: 김치찌개에 딸기잼 넣는 영상을 진지하게 올린 릴스를 볼 때
+    text: 이건 진짜 레이지베이트다, 댓글 달면 지는 거임
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 일상적인 비평·신조어지만, 실제 사람을 가리켜 근거 없이 악의적이라고 몰아세우는 표현은 피하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 어그로 판별
+  - 댓글 싸움
+  - 알고리즘 피로
+  - 낚시 글
+  see:
+  - 자극적 제목
+  - 댓글 창
+  topic:
+  - 영어권 밈
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 인터넷
+  find:
+  - 일부러 화나게 해서 조회수 끄는 글
+  - 옥스퍼드 2025 올해의 단어
+  - 분노 유발 낚시 영어 표현
+  - 클릭베이트 대신 분노 미끼
+  - 어그로 영어 단어

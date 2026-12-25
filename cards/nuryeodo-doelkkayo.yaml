@@ -1,0 +1,106 @@
+id: nuryeodo-doelkkayo
+name:
+  ko: 누려도 될까요
+  en: Am I allowed to enjoy this?
+aliases:
+- 제가 이걸 누려도 될까요
+- 이걸 제가 누려도 될까요
+- 누리다
+kind: line
+origin:
+  region: kr
+  source: '''누리다'' 말버릇 (유튜브 〈침착맨〉 방송)'
+  year: 2024
+  who: 침착맨
+  line: 이걸 제가 다 누려도 될까요?
+  look: 과분한 혜택이나 좋은 콘텐츠 앞에서 호들갑스럽게 감격하는 문구
+  verified: web
+  src: https://namu.wiki/w/%EC%B9%A8%EC%B0%A9%EB%A7%A8/%EB%B0%88
+  src2: https://www.fastpapermag.com/2025/11/27/%ED%83%9C%ED%92%8D%EC%83%81%EC%82%AC-%ED%8C%9D%EC%97%85%EC%8A%A4%ED%86%A0%EC%96%B4-%EC%9D%B4%EA%B1%B8-%EC%A0%9C%EA%B0%80-%EB%8B%A4-%EB%88%84%EB%A0%A4%EB%8F%84-%EB%90%A0%EA%B9%8C%EC%9A%94/
+fetch:
+  query:
+  - 제가 이걸 누려도 될까요
+  - 침착맨 누리다 밈
+  urls: []
+  local: null
+meaning: 과분한 행운이나 호사를 겸손하게 자랑하는 감탄사
+explain: 2024년 10월 〈침착맨〉 방송에서 나와 2025년 내내 쓰인 '누리다' 말버릇에서 온 표현이다. 먹고 즐기고 혜택 보는 일을 다 '누린다'고 한다. 뜻밖의 호사를 만나 '이걸 제가
+  다 누려도 될까요' 하고 과장되게 감격할 때 쓴다.
+meaning_en: Spun out of streamer Calm Down Man's habit of using the word 'nurida' (enjoy), jokingly asking if you
+  deserve a surprisingly great perk or moment.
+emotion:
+- 감격
+- 기쁨
+- 너스레
+use_when:
+- 예매 실패할 줄 알았던 콘서트나 팝업스토어에 당첨됐을 때
+- 알바 끝나고 사장님이 챙겨 준 특식이나 보너스를 받았을 때
+- 친구들과 간 맛집이 기대 이상으로 푸짐하게 나올 때
+- 기대 안 한 무료 도구로 과제나 업무가 단숨에 끝났을 때
+use_when_en:
+- When you actually snag tickets to a concert or pop-up you thought would sell out
+- When your boss sends you home with a surprise bonus or feast after a shift
+- When a dinner spot turns out way more generous than expected
+- When a free tool solves an assignment or chore in minutes
+avoid:
+- 남을 깎아내리거나 비꼬려는 의도의 빈정거림
+- 진짜 피해나 손해를 본 사람 앞에서 호사를 자랑하는 글
+avoid_en:
+- Using it sarcastically to put someone down
+- Bragging about perks in front of someone dealing with real hardship
+swap:
+  keep:
+  - '''제가 이걸''로 낮추는 과장된 공손함'
+  - 핵심 동사 '누려도'
+  change:
+  - 누리는 대상(특식·팝업·굿즈·연차)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 좋은 물건이나 음식을 화면 가득 천천히 비추면서, 떨리는 듯 조심스러운 말투의 자막으로 띄우면 맛있다.
+  example:
+    situation: 이벤트에 당첨돼서 한정판 굿즈 한 상자가 집에 도착했을 때
+    text: 제가 이걸 다 누려도 될까요?
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 유행한 말투를 글로 쓰는 정도라 저작권 부담은 낮지만, 원본 방송 장면을 쓰면 채널 정책을 지켜야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 침착맨
+  works:
+  - 침착맨
+  situations:
+  - 호사
+  - 당첨 후기
+  - 팝업스토어
+  - 소확행
+  see:
+  - 굿즈 인증
+  - 특식 사진
+  topic:
+  - 유튜버·스트리머
+  - 말투·대사
+  from:
+  - 침착맨
+  find:
+  - 침착맨 누리다 말버릇
+  - 이걸 제가 다 누려도 될까요
+  - 과분한 호사 감탄 드립
+variants:
+- text: 태풍상사 팝업스토어, 이걸 제가 다 누려도 될까요?
+  note: 패스트페이퍼 팝업스토어 기사 제목
+  src: https://www.fastpapermag.com/2025/11/27/%ED%83%9C%ED%92%8D%EC%83%81%EC%82%AC-%ED%8C%9D%EC%97%85%EC%8A%A4%ED%86%A0%EC%96%B4-%EC%9D%B4%EA%B1%B8-%EC%A0%9C%EA%B0%80-%EB%8B%A4-%EB%88%84%EB%A0%A4%EB%8F%84-%EB%90%A0%EA%B9%8C%EC%9A%94/
+  text_en: Typhoon Company pop-up store—am I allowed to enjoy all of this?
+  note_en: Fastpaper pop-up store headline.

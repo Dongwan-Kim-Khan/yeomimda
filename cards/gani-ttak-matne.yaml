@@ -1,0 +1,109 @@
+id: gani-ttak-matne
+name:
+  ko: 간이 딱 맞네
+  en: Seasoned just right
+aliases:
+- 간이 딱 맞아
+- ㄱㅇㄸㅁㄴ
+- 이제야 간이 딱 맞네
+kind: line
+origin:
+  region: kr
+  source: 치지직 스트리머 쾅준·위버멘쉬 너구리 방송
+  year: 2025
+  who: 쾅준, 위버멘쉬 너구리
+  line: 간이 딱 맞네
+  look: 게임 난이도나 상황이 입맛에 맞게 맞아떨어졌을 때 만족스럽게 내뱉는 채팅·말투
+  verified: web
+  src: https://namu.wiki/w/%EC%9C%84%EB%B2%84%EB%A9%98%EC%89%AC%20%EB%84%88%EA%B5%AC%EB%A6%AC
+  src2: https://gall.dcinside.com/mgallery/board/view/?id=chzzk&no=8349221
+fetch:
+  query:
+  - 간이 딱 맞네 밈
+  - 위버멘쉬 너구리 간이 딱 맞네
+  urls: []
+  local: null
+meaning: 난이도나 밸런스, 상황이 딱 원하던 만큼 맞을 때의 만족
+explain: 치지직 스트리머 쾅준에게서 전해진 말로, 위버멘쉬 너구리가 게임 밸런스 등이 마음에 들 때마다 시도 때도 없이 반복하며 밈이 됐다. 초성 'ㄱㅇㄸㅁㄴ'으로도 쓴다. 난이도나 상황이 딱
+  원하던 만큼 맞아 만족스러울 때 쓴다.
+meaning_en: A Chzzk streamer catchphrase used when game balance, difficulty, or a chaotic situation turns out just
+  right.
+emotion:
+- 만족
+- 유쾌
+- 놀림
+use_when:
+- 게임 패치 뒤 캐릭터 성능이나 난이도가 적당히 조절됐을 때
+- 싱겁던 조별 과제나 대회 판이 갑자기 흥미진진해졌을 때
+- 친구들 모임 분위기가 어색하다가 드디어 웃음이 터질 때
+- 과하지도 덜하지도 않게 일정이나 예산이 딱 맞아떨어졌을 때
+use_when_en:
+- When a game patch finally hits the sweet spot of balance
+- When a dull group project or match suddenly gets exciting
+- When an awkward hangout finally warms up and clicks
+- When your budget or schedule works out cleanly
+avoid:
+- 음식이 상하거나 위생 문제가 생긴 진짜 후기
+- 타인의 불행이나 싸움을 반기는 악의적 댓글
+avoid_en:
+- Real food-safety complaints or spoiled-meal reviews
+- Gleeful comments cheering on someone else's real misfortune
+swap:
+  keep:
+  - 음식 간에 빗대 만족감을 표현하는 말투
+  change:
+  - 앞에 붙이는 부사(이제야/오늘은)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 밸런스가 딱 맞은 순간 화면 구석에 짧게 띄우거나 초성으로 가볍게 넣는다.
+  example:
+    situation: 팀플 발표 직전 자료가 딱 10분 분량으로 맞춰졌을 때
+    text: 이제야 간이 딱 맞네
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2025-11
+risk:
+  level: low
+  note: 말로만 퍼진 유행어라 짧은 자막이나 댓글로 쓰기 무난해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 쾅준
+  - 위버멘쉬 너구리
+  works:
+  - 위버멘쉬 너구리 치지직 방송
+  situations:
+  - 게임 밸런스
+  - 만족
+  - 채팅 반응
+  - 패치
+  see:
+  - 게임 화면
+  - 치지직 채팅창
+  topic:
+  - 게임
+  - 유튜버·스트리머
+  - 말투·대사
+  from:
+  - 치지직
+  find:
+  - ㄱㅇㄸㅁㄴ 뜻
+  - 치지직 간이 딱맞아
+  - 풍니키 간이 딱맞네
+  - 이제야 간이 딱맞네
+variants:
+- text: ㄱㅇㄸㅁㄴ
+  note: 초성 형태
+  src: https://namu.wiki/w/%EC%9C%84%EB%B2%84%EB%A9%98%EC%89%AC%20%EB%84%88%EA%B5%AC%EB%A6%AC
+  text_en: ㄱㅇㄸㅁㄴ (initial consonants)
+  note_en: Choseong abbreviation

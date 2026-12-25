@@ -1,0 +1,129 @@
+id: yeogikkaji-imnida
+name:
+  ko: 여기까지입니다
+  en: That's All
+aliases:
+- 데우스 엑스 마키나 박명수
+- 박명수 수습 불가
+kind: line
+origin:
+  region: kr
+  source: 박명수 어록. 말싸움이나 몸싸움에서 밀리거나 수습이 안 될 때 하는 말
+  year: null
+  who: 박명수
+  line: 여기까지입니다.
+  look: 개그 멘트가 수습 불가일 때 쓰는 마무리
+  verified: checked
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98/%ED%8A%B9%EC%A7%95
+  src2: null
+fetch:
+  query:
+  - 박명수 여기까지입니다
+  urls:
+  - url: https://www.youtube.com/watch?v=hv2Q3PS04Vk
+    start: '3:30.5'
+    end: '3:35.8'
+    note: '오분순삭(공식) — 무한도전 박명수 ''여기까지입니다'' 모음 공식 클립 중 대표 구간. 자막 대사: "제 얘기는 그 얘기입니다. 여기까지입니다. 저희들의 얘기는 요겁니다." (1:15.0~1:18.5,
+      4:00.0~4:03.5 등에도 반복 등장)'
+  local: null
+meaning: 수습 불가 상황 강제 종료
+explain: 박명수 어록으로 퍼진 '여기까지입니다'로, 말싸움에서 밀리거나 수습이 안 될 때 하는 말. 분위기가 얼어붙었을 때 상황을 억지로 끝낼 때 쓴다.
+meaning_en: '''That''s all'' — forcibly ending a situation that can''t be saved.'
+emotion:
+- 민망
+- 체념
+- 웃음
+use_when:
+- 말실수 후 급하게 끝내는 장면
+- 농담이 아무도 안 웃어 순식간에 분위기가 얼어붙을 때
+- 발표 중에 말이 꼬여서 그냥 끝내고 싶을 때
+- 건배사를 하다가 할 말을 잃고 마무리할 때
+use_when_en:
+- Hurriedly wrapping up after a slip of the tongue
+- When your joke bombs and the room freezes
+- When you tangle your words in a talk and want to just stop
+- When you run out of words in a toast and wrap it up
+avoid:
+- 진짜 사고·재난 보도 마무리에 쓰기
+- 갑자기 끊는 어투 없이 길게 쓰기
+- 말실수 맥락 없이 쓰기
+avoid_en:
+- Wrapping up a real accident or disaster report
+- Dragging it out, without the abrupt cut-off tone
+- Using it with no slip-of-the-tongue context
+swap:
+  keep:
+  - 갑자기 끊는 어투
+  change:
+  - 없음
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 말실수 직후 컷에서 '여기까지입니다.'를 박에 맞춰 갑자기 끊는다. 무음.
+  example:
+    situation: 새벽 4시 과제 포기
+    text: 여기까지입니다.
+    situation_en: Giving up on homework at 4 a.m.
+    text_en: That's all.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 짧은 대사라 문구만 쓰면 부담이 적어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박명수
+  - 유재석
+  works:
+  - 무한도전
+  situations:
+  - 수습 불가
+  - 개그 실패
+  - 끝내기
+  - 말문 막힘
+  - 밀릴 때
+  - 강제 종료
+  - 발표 끝
+  - 분위기 정리
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 개그 수습 불가
+  - 마무리 멘트
+  - 여기서 끝낼게
+  - 강제 종료
+  - 썰렁할 때
+  - 그만하는 말
+  - 수습이 안 될 때
+  - 웃긴 마무리
+variants:
+- text: ㅋㅋ 담비 아이큐 여기까지입니다🤭🤣
+  note: 반려동물이 엉뚱한 행동을 하는 쇼츠 제목
+  src: https://www.youtube.com/watch?v=oHYVWrhCx8s
+  best: true
+  text_en: lol Dambi's IQ — 여기까지입니다 (that's all)🤭🤣
+  note_en: 'Start of a Shorts title: a pet doing something silly'
+- text: 우쒸, 야↗야↗야↗!
+  note: 박명수의 다른 유행어
+  src: https://namu.wiki/w/박명수/특징
+  use: false
+- text: 안녕하셨쎄요
+  note: 박명수가 먼저 썼는데 유재석이 더 잘 살려서 유재석 말처럼 됐다고 함
+  src: https://namu.wiki/w/박명수/특징
+  use: false

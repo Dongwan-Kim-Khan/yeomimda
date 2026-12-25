@@ -1,0 +1,97 @@
+id: gem-alert
+name:
+  ko: Gem Alert
+  en: Gem Alert
+aliases:
+- 젬 얼럿
+- 돋보기 보석 짤
+- gem alert meme
+kind: image
+origin:
+  region: global
+  source: TikTok 몰래 화면 보기 장난 영상의 편집 짤
+  year: 2025
+  who: 돋보기를 든 사람
+  line: gem alert
+  look: 돋보기를 든 사람이 다이아몬드 보석을 들여다보고 위에 'gem alert' 글자
+  verified: web
+  src: https://knowyourmeme.com/memes/gem-alert-magnifying-glass-looking-at-peoples-phones-prank-edits
+  src2: https://namu.wiki/w/Gem%20Alert
+fetch:
+  query:
+  - Gem Alert meme
+  urls: []
+  local: null
+meaning: 보석 같은 게시물을 찾았다는 감탄
+explain: 틱톡의 남의 휴대폰 화면 훔쳐보기 장난 영상 장면에서 휴대폰을 보석으로 바꾸고 'gem alert'를 적은 짤이다. 좋은 글을 gem(보석)이라 부르는 말에서 왔고 2026년 1월 중순부터
+  유행했다. 기발한 영상이나 글을 칭찬하는 댓글로 쓴다.
+meaning_en: A magnifying-glass reaction image that flags a great post as a gem.
+emotion:
+- 감탄
+- 발견
+- 웃김
+use_when:
+- 동기가 올린 필기 정리본이 완벽할 때
+- 알고리즘에서 숨은 명곡을 건졌을 때
+- 중고장터에서 말도 안 되는 가격을 발견했을 때
+- 친구의 옛날 사진 앨범에서 명장면을 찾았을 때
+use_when_en:
+- When a classmate's notes are perfect
+- When the algorithm hands you a hidden great song
+- When you find an unbelievable deal on a secondhand app
+- When you find a classic shot in a friend's old album
+avoid:
+- 남의 휴대폰 화면을 실제로 훔쳐보고 올리기
+- 비꼼으로 읽힐 수 있는 사과문 댓글
+avoid_en:
+- Actually peeking at strangers' phones and posting it
+- Commenting on apology posts where it reads as sarcasm
+swap:
+  keep:
+  - 돋보기와 보석
+  change:
+  - 칭찬할 대상
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 좋은 장면이 나온 직후 화면 한쪽에 1초 붙인다.
+  example:
+    situation: 친구가 시험 족보를 공유했을 때
+    text: gem alert
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-01
+risk:
+  level: mid
+  note: 틱톡커가 기차에서 남의 휴대폰을 들여다본 영상이 원본이라 찍힌 사람이 나와요. 글자 'gem alert'만 빌리면 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 칭찬
+  - 발견
+  - 댓글
+  see:
+  - 돋보기
+  - 보석
+  - 글자
+  topic:
+  - 영어권 밈
+  - 표정 짤
+  - 인터넷 문화
+  from:
+  - TikTok
+  find:
+  - 돋보기로 보석 보는 짤
+  - 좋은 게시물 발견 짤
+  - 젬 알러트
+  - 폰 훔쳐보는 돋보기

@@ -1,0 +1,113 @@
+id: kkotgil-manhi-geotja
+name:
+  ko: 꽃길만 걷자
+  en: Let's only walk flower paths
+aliases:
+- 꽃길만 걸어요
+- 꽃길만 걷게 해드릴게요
+kind: line
+origin:
+  region: kr
+  source: 아이돌 팬덤 응원 문구(프로듀스 101 김세정 소감으로 더 알려짐)
+  year: 2016
+  who: null
+  line: 꽃길만 걷자
+  look: 글자 한 줄 + 꽃길 이미지. 응원·새해 인사 자막.
+  verified: web
+  src: https://namu.wiki/w/%EA%BD%83%EA%B8%B8%EB%A7%8C%20%EA%B1%B7%EC%9E%90
+  src2: https://www.daily.co.kr/life3128131721
+fetch:
+  query:
+  - 꽃길만 걷자 뜻
+  - 꽃길만 걷자 유래
+  urls: []
+  local: null
+meaning: 좋은 일만 생기기를 바란다는 비유적인 응원 말
+explain: 아이돌 팬덤의 응원 문구로, 〈프로듀스 101〉 김세정의 소감으로 더 알려졌다. 앞으로 좋은 일만 생기기를 바란다는 뜻으로 합격·졸업·새해 인사에 쓴다.
+meaning_en: '"Let''s only walk flower paths" — wishing that only good things come your way.'
+emotion:
+- 응원
+- 희망
+- 따뜻함
+use_when:
+- 합격·졸업·새출발 응원 자막
+- 새해·종강 인사
+- 친구에게 보내는 응원 컷
+use_when_en:
+- Cheering captions for acceptance, graduation or a fresh start
+- New Year or end-of-semester greetings
+- Shots sending encouragement to a friend
+avoid:
+- 아픈 사람에게 가볍게 던지기
+avoid_en:
+- Tossing it lightly at someone who is sick or hurting
+swap:
+  keep:
+  - '"꽃길만 걷자" 문장'
+  - 응원하는 따뜻한 톤
+  change:
+  - '"꽃" 자리를 다른 낱말로 바꾼 변형(대상길만 걷자)'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: null
+  example:
+    situation: 졸업 축하 단톡방 자막
+    text: 꽃길만 걷자
+    situation_en: Caption in a graduation group chat
+    text_en: Let's only walk flower paths (꽃길만 걷자)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 문구만 쓰고, 특정 가수 영상이나 노래 가사는 넣지 마세요.
+examples: []
+updated: '2026-12-15'
+labels:
+  people: []
+  works: []
+  situations:
+  - 응원
+  - 합격
+  - 졸업
+  - 새해
+  - 아이돌
+  see:
+  - 꽃길
+  - 꽃
+  topic:
+  - 아이돌
+  - 덕질
+  - 말투·대사
+  from:
+  - 프로듀스 101
+  find:
+  - 꽃길만 걷자는 응원
+  - 좋은 일만 생기길
+  - 새해 인사
+  - 응원 문구
+  - 행운을 비는 말
+  - 팬덤 응원
+  - 앞길 축복
+  - 덕담 자막
+variants:
+- text: 앞으로 꽃길만 걷게 해드릴게요
+  note: '데일리: 프로듀스101 1위 소감으로 기사에서 인용'
+  src: https://www.daily.co.kr/life3128131721
+  best: true
+  text_en: From now on I'll make sure you walk only flower paths
+  note_en: 'Daily: quoted as a Produce 101 first-place speech'
+- text: 대상길만 걷자
+  note: 꽃 자리를 다른 말로 바꾼 변형
+  src: https://namu.wiki/w/%EA%BD%83%EA%B8%B8%EB%A7%8C%20%EA%B1%B7%EC%9E%90
+  text_en: 대상길만 걷자 (Let's only walk the grand-prize path)
+  note_en: 'Namuwiki: variant replacing ''flower'' with another word'

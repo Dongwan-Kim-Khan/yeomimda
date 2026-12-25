@@ -1,0 +1,109 @@
+id: gyehoek-itguna
+name:
+  ko: 너는 계획이 다 있구나
+  en: You've got a plan for everything, huh? (Parasite)
+aliases:
+- 기생충 너는 계획이 다 있구나
+- 아들아 너는 계획이 다 있구나
+- 송강호 계획이 다 있구나
+- 역시 너는 계획이 다 있구나
+kind: scene
+origin:
+  region: kr
+  source: 기생충 (영화)
+  year: 2019
+  who: 기택(송강호 분)
+  line: 오~ 너는 계획이 다 있구나?
+  look: 반지하 집 안에서 회색 티셔츠 차림의 아버지가 아들을 보며 대견하다는 듯 말하는 장면
+  verified: checked
+  src: https://www.nocutnews.co.kr/news/5162363
+  src2: https://namu.wiki/w/%EA%B8%B0%EC%83%9D%EC%B6%A9(%EC%98%81%ED%99%94)
+fetch:
+  query:
+  - 기생충 너는 계획이 다 있구나
+  urls:
+  - url: https://www.youtube.com/watch?v=-Ysf0_EvgEc
+    start: '0:13.1'
+    end: '0:16.6'
+    note: 기우의 말을 듣고 기택이 '너는 계획이 다 있구나'라고 말하는 장면
+  local: null
+meaning: 계획이 철저한 상대를 대견해하는 말
+explain: 영화 〈기생충〉 초반, 아들 기우가 가짜 재학증명서를 들고 과외 면접을 나서며 '내년에 그 대학에 꼭 들어갈 거'라고 하자 아버지 기택이 대견하다는 듯 던진 말. 상대가 거침없이 일을
+  꾸미는 걸 보고 감탄할 때 쓴다.
+meaning_en: A proud, impressed remark to someone who seems to have everything planned out.
+emotion:
+- 감탄
+- 대견함
+- 칭찬
+use_when:
+- 친구가 시험 일주일 전에 과목별 계획표를 짜 왔을 때
+- 조별과제 역할 분담표를 누가 미리 만들어 왔을 때
+- 룸메이트가 주말 여행 일정을 분 단위로 짜 놨을 때
+- 후배가 취업 준비 로드맵을 술술 설명할 때
+use_when_en:
+- When a friend shows up with a subject-by-subject study plan a week before exams
+- When someone has already made the group-project task chart
+- When your roommate has planned the weekend trip minute by minute
+- When a junior walks you through a whole career roadmap
+avoid:
+- 실제 서류 위조·학력 위조 사건 뉴스
+- 면접·평가처럼 진지하게 칭찬해야 하는 자리
+- 광고·공모전에 영화 장면 그대로 쓰기
+avoid_en:
+- News about real document or degree forgery
+- Serious settings like interviews or reviews where real praise is expected
+- Using the movie clip as-is in ads or contests
+swap:
+  keep:
+  - 대견해하는 말투
+  change:
+  - 상대가 세운 계획
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 2~3초, 원래 소리 그대로. 앞에 상대가 계획을 말하는 장면을 먼저 보여 준다.
+  example:
+    situation: 친구가 시험 일주일 전에 과목별 계획표를 짜 왔을 때
+    text: 오~ 너는 계획이 다 있구나?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 송강호
+  - 최우식
+  works:
+  - 기생충
+  situations:
+  - 감탄
+  - 대견함
+  - 계획
+  - 칭찬
+  see:
+  - 반지하
+  - 회색 티셔츠
+  - 아버지
+  - 남자
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 기생충
+  find:
+  - 송강호 계획이 다 있구나
+  - 아들 대견해하는 아버지
+  - 반지하 아버지 칭찬
+  - 기생충 아버지 대사
+  - 계획 다 있다고 감탄

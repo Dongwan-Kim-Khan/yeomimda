@@ -1,0 +1,146 @@
+id: rat-dance-chess
+name:
+  ko: 쥐 춤 (Rat Dance)
+  en: Rat Dance
+aliases:
+- Rat Dance
+- 쥐댄스
+- 쥐 춤
+- Chess 쥐
+kind: format
+origin:
+  region: global
+  source: 틱톡 3D 애니 제작자 ratomilton 영상(원곡 Joyful의 Chess)
+  year: 2025
+  who: ratomilton
+  line: null
+  look: 쥐가 노래에 맞춰 춤추는 3D 영상 + 챌린지
+  verified: checked
+  src: https://namu.wiki/w/Rat%20Dance
+fetch:
+  query:
+  - Rat Dance 챌린지 한국
+  - 쥐 춤 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=hHGtsoTSLJM
+    start: '0:00.0'
+    end: '0:10.0'
+    note: ratomilton(공식) — 틱톡 원본(2025-01-02)은 YouTube에 없음.
+  - url: https://www.youtube.com/watch?v=rB1X2LT_5QU
+    start: null
+    end: null
+    note: title / low / Rat Dance 튜토리얼 7:13; 원곡/원본 밈은 미확인
+  local: null
+meaning: 춤추는 3D 쥐를 그대로 따라 추는 챌린지
+explain: 3D 애니메이션을 만드는 틱톡커 ratomilton이 2025년 1월 Joyful의 'Chess'에 맞춰 쥐가 춤추는 영상을 올리며 시작됐다. 사람과 캐릭터가 같은 동작을 따라 하며 웃긴
+  춤을 뽐낼 때 쓴다.
+meaning_en: A challenge copying the dancing 3D rat
+emotion:
+- 신남
+- 귀여움
+- 웃음
+use_when:
+- 시험 끝난 강의실 앞에서 친구 둘이 갑자기 춤출 때
+- 몸치인 아빠에게 요즘 춤을 시켜 봤을 때
+- 동아리 발표회에 급히 넣을 쉬운 순서가 필요할 때
+- 마감을 끝낸 새벽에 혼자 거울 앞에서 들썩일 때
+use_when_en:
+- When two friends suddenly dance outside the exam room
+- When you get your stiff dad to try a trendy dance
+- When your club show needs a quick easy act
+- When you wiggle at the mirror after a deadline
+avoid:
+- 쥐 춤 동작과 박이 어긋나게 따라 하기
+- 원본 3D 영상·음원을 그대로 길게 쓰기(원작자 권리)
+- 음악 저작권을 확인하지 않고 학교·공모전 영상에 쓰기
+avoid_en:
+- Copying the rat dance moves off the beat
+- Long use of the original 3D video or music (creator's rights)
+- Using it in school or contest entries
+swap:
+  keep:
+  - 쥐 춤 동작과 박자
+  change:
+  - 춤추는 대상
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: full 4초. 동작 한 루프를 박에 맞춰 통으로 쓰고, 소리는 앱 '오디오 사용'으로 빌리거나 동작만 쓴다(카드 audio가 none이라 소리 여부 먼저 결정).
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 원곡 음원과 3D 영상 원작자에게 권리가 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - ratomilton
+  - Joyful(원곡 Chess 프로듀서, 우크라이나)
+  - IShowSpeed
+  works:
+  - Chess(Joyful)
+  - 틱톡
+  situations:
+  - 춤 챌린지
+  - 귀여움
+  - 빙글빙글
+  - 신나는 순간
+  - 쥐
+  - 틱톡 밈
+  see:
+  - 쥐
+  - 춤
+  - 동물
+  topic:
+  - 춤
+  - 틱톡 챌린지
+  - 동물
+  from:
+  - 틱톡
+  find:
+  - 쥐가 춤추는 영상
+  - 3D 쥐
+  - 쥐 따라 춤
+  - 따라 추는 챌린지
+  - 춤추는 생쥐
+  - 체스 노래
+  - 쥐 3D 애니
+variants:
+- text: 몸치 쌍둥이에게 ‘쥐댄스’ 가르쳐봤더니?🐭🤣
+  note: 춤 못 추는 사람에게 쥐 춤을 가르치는 쇼츠 제목
+  src: https://www.youtube.com/shorts/wdZkZ7ORakg
+  best: true
+  text_en: What happened when I taught bad-dancer twins the 쥐댄스 (rat dance)? 🐭🤣
+  note_en: 'Shorts title: teaching the rat dance to bad dancers'
+- text: 쉘 위 (랫)댄스~🐭 (오징어 게임 버전)
+  note: 브레드 이발소 채널
+  src: https://namu.wiki/w/Rat%20Dance
+  use: false
+- text: 톰과 제리 버전 (마지막에 철권을 섞음)
+  src: https://namu.wiki/w/Rat%20Dance
+  use: false
+- text: 그린의 🐭 Rat Dance 챌린지
+  note: 레인보우 버블젬 시리즈
+  src: https://namu.wiki/w/Rat%20Dance
+  use: false
+- text: 국가별 버전 / 사이버도깨비 / 소닉
+  src: https://namu.wiki/w/Rat%20Dance
+  use: false
+- text: Joyful 본인이 올린 Chess 애니메이션 MV(2026-01-15경)
+  note: 영상 1분 43초에 그 쥐가 나와 Rat Dance를 춤
+  src: https://namu.wiki/w/Rat%20Dance
+  use: false
+- text: 쥐댄스 추고 싶어서 게스트로 쥐 초대했습니다🐭
+  note: 댄스 팀이 쥐 인형 탈을 쓴 게스트와 쥐 춤을 추는 쇼츠 제목
+  src: https://www.youtube.com/shorts/8uU_NBwpiHk
+  text_en: I wanted to do the 쥐댄스 (rat dance), so I invited a rat as a guest🐭
+  note_en: Shorts title; a dance team with a rat-costume guest

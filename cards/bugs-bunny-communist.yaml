@@ -1,0 +1,134 @@
+id: bugs-bunny-communist
+name:
+  ko: 우리의 것 (공산주의 벅스 바니)
+  en: Communist Bugs Bunny
+aliases:
+- Bugs bunny communist
+- We Have Bugs Bunny
+- 우리 과제 벅스 바니
+- 공산 벅스 바니
+kind: image
+origin:
+  region: global
+  source: 루니 툰 단편 애니메이션 'A Wild Hare' (1940) 기반 붉은 필터 합성
+  year: 1940
+  who: Bugs Bunny (벅스 바니)
+  line: Our...
+  look: 붉은색 필터와 구소련 깃발 배경 앞에서 두 손을 가슴에 모으고 간절하게 말하는 벅스 바니 캡처.
+  verified: web
+  src: https://knowyourmeme.com/memes/communist-bugs-bunny
+  src2: https://imgflip.com/meme/249257686/Bugs-bunny-communist
+fetch:
+  query:
+  - Communist Bugs Bunny meme template
+  - 우리의 것 벅스 바니 짤
+  urls:
+  - url: https://imgflip.com/meme/249257686/Bugs-bunny-communist
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/44eggm.png
+  page: https://imgflip.com/meme/249257686/Bugs-bunny-communist
+  file: cache/_templates/bugs-bunny-communist.png
+  size:
+  - 460
+  - 284
+  blank: true
+  animated: false
+  boxes:
+  - name: 상대가 '내 X'라 한 것
+    x: 0.04
+    y: 0.02
+    w: 0.92
+    h: 0.24
+    style: outline
+    align: center
+    valign: top
+  - name: 우리의 X
+    x: 0.04
+    y: 0.72
+    w: 0.92
+    h: 0.26
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: imgflip 표준 빈 틀.
+meaning: 남의 것을 '우리 것'이라며 슬쩍 나눠 쓰자는 짤
+explain: 루니 툰의 벅스 바니 장면에 붉은 필터와 소련 상징을 합성한 짤이다. 누가 '내 것'이라고 하면 벅스 바니가 '우리 것'이라고 받아친다. 2020년에 널리 퍼졌고, 친구 물건에 은근슬쩍
+  숟가락을 얹을 때 쓴다.
+meaning_en: '''Not yours — ours'': cheekily claiming a share of someone''s stuff'
+emotion:
+- 뻔뻔함
+- 유머
+- 공유
+- 풍자
+use_when:
+- 옆자리 친구의 하나뿐인 펜을 말없이 가져다 쓸 때
+- 룸메이트가 사 온 과자 봉지에 손을 넣을 때
+- 친구의 구독 계정 비밀번호를 당연히 쓸 때
+- 동생이 아껴 둔 케이크를 가족 것이라고 우길 때
+use_when_en:
+- When you help yourself to your neighbour's only pen
+- When your hand goes into your roommate's snack bag
+- When you treat a friend's streaming login as yours
+- When you claim your sibling's saved cake belongs to the family
+avoid: []
+swap:
+  keep:
+  - 두 손 모은 벅스 바니와 '내 → 우리' 말장난
+  change:
+  - 위 칸(네가 만든 것)
+  - 아래 칸('우리의 X'로 바꾸기)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 주인이 '내 거'라고 하는 컷 뒤에 짤을 띄우고 '우리'만 빨간 글자로 키운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 워너브라더스 캐릭터 저작권이 있고, 구소련 상징을 패러디해서 정치적으로 민감할 수 있어요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 'Me: Has pencil  My classmate:; OUR PENCIL'
+  note: imgflip 짤
+  src: https://imgflip.com/i/5aoqxs
+  best: true
+  note_en: imgflip meme (170K views, 625 upvotes)
+- text: 'ME: "I''M GROWING A VEGETABLE GARDEN!" THE LOCAL WILDLIFE:'
+  note: imgflip 짤
+  src: https://imgflip.com/i/8mmgp1
+  note_en: imgflip meme
+labels:
+  see:
+  - 토끼
+  - 붉은 화면
+  - 소련 깃발
+  - 손 모은 모습
+  topic:
+  - 캐릭터
+  - 애니·만화
+  - 정치
+  - 영어권 밈
+  from:
+  - 벅스 바니
+  find:
+  - 우리 것이라고 우김
+  - 공유 요구하는 토끼
+  - 은근슬쩍 무임승차
+  - 내 것 아니고 우리 것
+  - 붉은 화면 토끼
+  - 조별과제 무임승차

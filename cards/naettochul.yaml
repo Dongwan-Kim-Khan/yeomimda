@@ -1,0 +1,98 @@
+id: naettochul
+name:
+  ko: 내또출
+  en: Naettochul (Back to work tomorrow)
+aliases:
+- 내일 또 출근
+- 내일 또 1교시
+kind: line
+origin:
+  region: kr
+  source: 직장인·대학생 온라인 줄임말
+  year: null
+  who: 불특정
+  line: 내또출
+  look: 텍스트 줄임말 표현
+  verified: web
+  src: https://www.edaily.co.kr/News/Read?newsId=02591206635542008&mediaCodeNo=257
+  src2: https://www.sedaily.com/article/13023091
+fetch:
+  query:
+  - 내또출
+  - 내일 또 출근
+  urls: []
+  local: null
+meaning: '''내일 또 출근''을 줄여 일요일 밤 허탈함을 적는 말'
+explain: '''내일 또 출근한다''의 줄임말로, 월요병과 맞닿은 직장인 푸념 표현이다. 대학생은 ''내일 또 1교시''라는 뜻으로 바꿔 쓰기도 한다. 주말이 순식간에 지나가고 다시 출근이나 등교를
+  앞두고 있을 때 한숨 섞어 쓴다.'
+meaning_en: Short for 'going to work again tomorrow,' capturing the Sunday-night dread before Monday.
+emotion:
+- 피곤
+- 한탄
+- 허탈
+use_when:
+- 일요일 밤 개그 프로그램 엔딩이 나올 때 한숨을 쉴 때
+- 연휴 마지막 날 밤 알람을 다시 맞추며 씁쓸할 때
+- 대학생이 다음 날 아침 9시 1교시를 떠올리며 침대에 누울 때
+- 겨우 하루 쉬었는데 주말 알바 출근이 돌아올 때
+use_when_en:
+- When sighing as Sunday night wraps up before Monday morning
+- When resetting alarms at the end of a long holiday weekend
+- When a college student dreads a 9 a.m. class tomorrow
+- When facing another shift after only a single day off
+avoid:
+- 구직이나 실직으로 힘든 사람에게 가볍게 농담하기
+- 사내 공식 일정 안내 문구
+avoid_en:
+- Joking casually around someone dealing with job loss
+- Official company schedule notices
+swap:
+  keep:
+  - '''또''가 살아 있는 세 글자 압축'
+  change:
+  - 직장인 출근·대학생 1교시 등 상황 바꾸기
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 시계 시각이 자정으로 넘어가는 컷이나 알람 화면과 겹치면 공감이 빠르다.
+  example:
+    situation: 일요일 밤 11시에 월요일 아침 알람 5개를 켜 둘 때
+    text: 하… 벌써 내또출이네
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 일상 푸념으로 쓰는 줄임말이라 저작권 문제가 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 월요병
+  - 일요일 밤
+  - 연휴 끝
+  - 알람 설정
+  see:
+  - 휴대폰 알람
+  - 피곤한 얼굴
+  topic:
+  - 줄임말·신조어
+  - 회사
+  - 학교
+  from:
+  - 인터넷 신조어
+  find:
+  - 내일 또 출근 줄임말
+  - 월요병 신조어
+  - 일요일 밤 직장인 줄임말
+  - 연중 라이브 황정민 신조어 퀴즈

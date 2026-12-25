@@ -1,0 +1,159 @@
+id: epic-handshake
+name:
+  ko: 근육남 악수 (의외의 공통점)
+  en: Epic Handshake
+aliases:
+- Predator Handshake
+- 프레데터 악수
+- 아놀드 악수
+- 대동단결 악수
+kind: image
+origin:
+  region: global
+  source: 영화 프레데터 (Predator, 1987) — 2007 YouTube 업로드 후 밈화
+  year: 2007
+  who: Dutch(아놀드 슈워제네거)와 Dillon(칼 웨더스)
+  line: Dillon! You son of a bitch!
+  look: 왼쪽과 오른쪽에서 두 굵은 팔이 중앙에서 힘차게 맞잡는 3칸 라벨용 일러스트/합성 구도.
+  verified: web
+  src: https://knowyourmeme.com/memes/epic-handshake
+  src2: https://imgflip.com/meme/Epic-Handshake
+fetch:
+  query:
+  - Epic Handshake meme template
+  - 프레데터 악수 짤
+  urls:
+  - url: https://imgflip.com/meme/Epic-Handshake
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/28j0te.jpg
+  page: https://imgflip.com/meme/Epic-Handshake
+  file: cache/_templates/epic-handshake.jpg
+  size:
+  - 900
+  - 645
+  blank: true
+  animated: false
+  boxes:
+  - name: 집단 A
+    x: 0.03
+    y: 0.48
+    w: 0.31
+    h: 0.22
+    style: outline
+    align: center
+    valign: middle
+  - name: 집단 B
+    x: 0.64
+    y: 0.48
+    w: 0.33
+    h: 0.22
+    style: outline
+    align: center
+    valign: middle
+  - name: 의외의 공통점
+    x: 0.21
+    y: 0.05
+    w: 0.36
+    h: 0.22
+    style: outline
+    align: center
+    valign: middle
+  caption: null
+  note: 글자 없는 원본 빈 틀.
+meaning: 전혀 다른 둘이 한 가지로 통함을 보이는 짤
+explain: 1987년 영화 '프레데터'에서 두 사람이 팔씨름하듯 손을 맞잡는 인사 장면이 원본이다. 이를 그린 수채화에 양쪽 팔과 맞잡은 손마다 이름을 적어 쓴다. 앙숙이거나 남남 같은 둘의 뜻밖의
+  공통점을 짚을 때 쓴다.
+meaning_en: Two very different sides bonding over one thing in common.
+emotion:
+- 동지애
+- 공감
+- 호쾌함
+- 반전
+use_when:
+- 민초파와 반민초파가 가격 인상엔 같이 화낼 때
+- 야구 라이벌 팬끼리 심판 욕으로 하나 될 때
+- 사장과 알바생이 마감 직전 손님을 함께 두려워할 때
+- 아빠와 강아지가 저녁 고기 냄새에 같이 달려올 때
+use_when_en:
+- When mint-choco lovers and haters both rage at a price hike
+- When rival fans unite against the umpire
+- When boss and part-timer both dread a last-minute customer
+- When dad and the dog both rush to the smell of meat
+avoid: []
+swap:
+  keep:
+  - 양쪽 팔과 중앙 맞잡은 손 3포인트 구조
+  change:
+  - 왼쪽 팔 라벨(집단 A)
+  - 오른쪽 팔 라벨(집단 B)
+  - 가운데 손 라벨(공통점)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 두 사람이 양옆에서 손을 뻗어 탁 잡는 순간에 양팔 이름과 가운데 공통점을 차례로 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 프레데터 장면을 바탕으로 한 팬아트와 패러디 일러스트예요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 울면서 슈리커 둥지 찢고 프레데터 악수 갈겼다
+  note: 디시 헬다이버즈 갤러리 글 본문. 게임에서 도와준 모르는 유저와 통했을 때
+  src: https://gall.dcinside.com/mgallery/board/view/?id=helldiversseries&no=109941
+  best: true
+  text_en: Tore up a Shrieker nest in tears and did the Predator handshake
+  note_en: DC Helldivers gallery; clicking with a helpful stranger
+- text: hate closed doors; cats; parents
+  note: 'imgflip 짤: 고양이와 부모님의 공통점'
+  src: https://imgflip.com/i/alou9f
+  note_en: 'imgflip: what cats and parents have in common'
+- text: Being a villain and a good father; Doofenshmirtz; Bowser
+  note: 'imgflip 짤: 두 캐릭터의 공통점을 악수 자리에'
+  src: https://imgflip.com/i/ap3nnx
+  note_en: 'imgflip: two characters'' common trait on the handshake'
+- text: Carrying YouTube & the rest of the internet with their songs; TheFatRat; Kevin MacLeod
+  note: 'imgflip 짤: 무료 음악 작곡가 두 사람의 공통점'
+  src: https://imgflip.com/i/aijeua
+  note_en: 'imgflip: what two free-music composers share'
+- text: 프레데터 악수씬 그대로 오마주 했네 ㅋㅋ
+  note: 디시 킹덤 컴 갤러리 글 본문. 게임 컷씬이 이 악수 장면을 따라 한 걸 보고
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kingdomcomegame&no=113942
+  text_en: They paid homage to the Predator handshake scene exactly lol
+  note_en: DC Kingdom Come gallery post; a cutscene copying the handshake
+labels:
+  see:
+  - 팔
+  - 악수
+  - 근육
+  topic:
+  - 영화
+  - 비교·대결
+  - 영어권 밈
+  from:
+  - 프레데터
+  - Predator
+  find:
+  - 굵은 팔 악수
+  - 의외의 공통점
+  - 서로 다른 둘이 통함
+  - 양쪽에서 맞잡는 손
+  - 근육질 팔뚝
+  - 대동단결
+  - 두 집단이 공감
+  - 세 칸 라벨 짤

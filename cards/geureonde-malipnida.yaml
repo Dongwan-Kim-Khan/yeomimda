@@ -1,0 +1,130 @@
+id: geureonde-malipnida
+name:
+  ko: 그런데 말입니다
+  en: But, you know
+aliases:
+- 그것이 알고싶다 김상중
+kind: line
+origin:
+  region: kr
+  source: SBS 그것이 알고싶다
+  year: 2011
+  who: 김상중
+  line: 그런데 말입니다.
+  look: 진행자 김상중이 스튜디오에서 낮은 목소리로 뒤집는 멘트, 잠깐 정적 뒤에 말함
+  verified: web
+  src: https://namu.wiki/w/%EA%B7%B8%EB%9F%B0%EB%8D%B0%20%EB%A7%90%EC%9E%85%EB%8B%88%EB%8B%A4
+fetch:
+  query:
+  - 그것이 알고싶다 그런데 말입니다 김상중
+  - 그런데 말입니다 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=62bJdCn7voI
+    start: null
+    end: null
+    note: '''2014년 그것이 알고싶다 MC 김상중 그런데 말입니다 모음집'' 84초(팬 편집). 자막 0:14부터 ''그런데 말입니다''가 반복(모음집이라 여러 번).'
+  local: null
+meaning: 이야기가 반전되기 직전에 던지는 그것이 알고싶다의 대표 멘트
+explain: SBS 〈그것이 알고싶다〉에서 김상중이 낮은 목소리로 던지는 대표 멘트. 평범한 이야기 끝에 반전이나 의심을 걸 때 쓴다.
+meaning_en: '''But here''s the thing…'' — the signature line of crime show ''Unanswered Questions'' right before
+  a twist.'
+emotion:
+- 긴장
+- 반전
+- 진지
+use_when:
+- 평범한 이야기 끝에 반전·의심 거는 컷
+- 사소한 일을 심각한 사건처럼 풀 때
+- 평범한 하루 이야기 끝에 사실 뭔가 이상했다고 말할 때
+- 룸메이트의 냉장고 속 푸딩이 사라진 사건을 추리할 때
+- 친구가 갑자기 착해졌길래 수상하게 의심하는 장면
+use_when_en:
+- Adding a twist or doubt at the end of a normal story
+- Telling a trivial thing like a serious case
+- When an ordinary day story ends with 'something was actually off'
+- When you investigate the pudding missing from the fridge
+- When a friend suddenly acts nice and you get suspicious
+avoid:
+- 반전 없이 그냥 말만 붙이기(앞에 평범한 이야기가 있어야 반전이 읽힘)
+- 진짜 사건·사고 이야기에 장난으로 쓰기
+- 방송 원본 목소리·진행자 얼굴을 그대로 쓰기
+avoid_en:
+- Adding the line with no twist (it needs an ordinary story first)
+- Joking with it about real crimes or accidents
+- Using the host's original voice or face in contest entries or ads
+swap:
+  keep:
+  - 낮은 톤과 한 박 쉼
+  change:
+  - 뒤에 오는 반전 내용(자막)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 평범한 컷 뒤에 한 박 쉬고 자막 '그런데 말입니다.'를 띄운 다음 반전 컷으로 넘긴다.
+  example:
+    situation: 시험 잘 봤다던 친구
+    text: 그런데 말입니다.
+    situation_en: The friend who said the exam went well
+    text_en: But here's the thing…
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 방송사에 저작권이 있고, 김상중 목소리를 쓰면 초상·음성 문제가 생길 수 있어요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 김상중
+  works:
+  - 그것이 알고싶다
+  - 징비록
+  situations:
+  - 반전
+  - 이야기 전환
+  - 미스터리
+  - 추리
+  - 진지한 어조
+  - 긴장
+  - 질문 던지기
+  see:
+  - 아저씨
+  - 스튜디오
+  - 진행자
+  topic:
+  - 예능
+  - 뉴스
+  - 말투·대사
+  from:
+  - 그것이 알고 싶다
+  - 그알
+  find:
+  - 그런데 말입니다 진행자
+  - 반전 직전 멘트
+  - 김상중 낮은 목소리
+  - 미스터리 프로 진행자
+  - 뒤집기 직전 한마디
+  - 이야기 반전 말투
+  - 정적 후 대사
+  - 탐사 프로그램 진행자
+variants:
+- text: 고맙습니다. 그런데 말입니다. 제 나이에 공로상을 받기엔 이른 것 아닙니까?
+  note: 2012 SBS 연예대상 공로상 수상소감
+  src: https://namu.wiki/w/%EA%B7%B8%EB%9F%B0%EB%8D%B0%20%EB%A7%90%EC%9E%85%EB%8B%88%EB%8B%A4
+  best: true
+  text_en: 'Thank you. 그런데 말입니다 (but here''s the thing): isn''t it early for a merit award at my age?'
+  note_en: 2012 SBS Entertainment Awards acceptance speech
+- text: 야, 그런데 말입니다다!
+  note: 징비록 촬영 때 학생들이 '류성룡이다!' 대신 이렇게 알아봤다는 일화
+  src: https://namu.wiki/w/%EA%B7%B8%EB%9F%B0%EB%8D%B0%20%EB%A7%90%EC%9E%85%EB%8B%88%EB%8B%A4
+  text_en: Hey, it's 그런데 말입니다 (but here's the thing)!
+  note_en: 'Anecdote: students recognized the actor this way on set'

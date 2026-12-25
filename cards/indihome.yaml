@@ -1,0 +1,141 @@
+id: indihome
+name:
+  ko: 인디홈 (Indihome Paket Phoenix)
+  en: null
+aliases:
+- Indihome Paket
+- 인디홈 밈
+- Indihome Paket Phoenix
+- 새로운 릭롤링
+kind: scene
+origin:
+  region: global
+  source: 인도네시아 텔콤의 가정용 인터넷 '인디홈' 광고, 2020년 무렵 밈이 됨
+  year: null
+  who: null
+  line: null
+  look: 인도네시아 영업사원 아구스·프라스가 나오는 광고 영상, 뜬금없이 끼어들어 웃음을 줌
+  verified: checked
+  src: https://namu.wiki/w/%EC%9D%B8%EB%94%94%ED%99%88
+fetch:
+  query:
+  - Indihome Paket Phoenix meme
+  - 인디홈 밈 인도네시아 광고
+  urls:
+  - url: https://www.youtube.com/watch?v=M23pvJcLOHY
+    start: '0:00.0'
+    end: '0:14.0'
+    note: '''IndiHome paket phoenix (original iklan)'' 26초.'
+  - url: https://www.youtube.com/watch?v=_IneeB-UDFA
+    start: null
+    end: null
+    note: title / mid / Paket Phoenix full version(4:22), 제목 기준
+  local: null
+meaning: 뜬금없는 순간에 튀어나오는 인도네시아 인터넷 광고
+explain: 인도네시아 국영 통신사 텔콤의 가정용 인터넷 '인디홈' 광고다. 'want to be dominated' 밈에 붙으며 세계로 퍼졌고, 영상 중간에 갑자기 광고로 넘어가는 낚시에 많이 쓴다.
+  분위기를 생뚱맞게 깨뜨릴 때 쓴다.
+meaning_en: An Indonesian IndiHome internet ad that jumps into unrelated videos like a new rickroll.
+emotion:
+- 뜬금없음
+- 웃김
+use_when:
+- 공포 영상에서 문을 열자 귀신 대신 영업사원이 나올 때
+- 친구에게 비밀 영상이라며 낚시 링크를 보낼 때
+- 고백하려는 순간 휴대폰에서 광고가 크게 터질 때
+- 발표 영상 재생 버튼을 눌렀는데 광고부터 흘러나올 때
+use_when_en:
+- When the horror door opens to a salesman instead of a ghost
+- When you send a friend a 'secret video' bait link
+- When an ad blares just as you're about to confess
+- When your presentation video opens with an ad
+avoid:
+- 분위기가 진지해야 하는 장면에 끼우기
+- 원본 광고 영상·음악을 유료 광고에 쓰기
+- 한국 20대에게 설명 없이 던지기(모르는 사람이 많을 수 있음)
+avoid_en:
+- Slipping it into a scene that needs a serious mood
+- Using the original ad video or music in contest entries or paid ads
+- Throwing it at Koreans in their 20s unexplained (check if they know it)
+swap:
+  keep:
+  - 광고 영상·음악 원형
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초, 원음. 갑자기 분위기를 깰 때 한 번만 삽입하고 소리 시작을 박에 맞춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 광고 영상과 음악에 원본 저작권이 있어요. 한국 20대 사이 인지도는 중간 정도예요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 텔콤 인도네시아 Indihome Paket 광고
+  - want to be dominated 밈
+  - Milthm(만우절 리믹스 곡)
+  situations:
+  - 갑툭튀
+  - 뜬금없음
+  - 낚시 영상
+  - 릭롤
+  - 광고 영상 전환
+  - 반전
+  - 흥겨운 음악
+  see:
+  - 영업사원
+  - 광고
+  - 남자
+  topic:
+  - 광고
+  - 인터넷 문화
+  - 효과음
+  from:
+  - 인디홈
+  find:
+  - 뜬금없이 튀어나오는 음악
+  - 인도네시아 광고
+  - 갑자기 흥겨운 노래
+  - 영업사원 광고
+  - 엉뚱한 곳에서 노래
+  - 외국 광고 밈
+  - 광고 음악 뜬금
+variants:
+- text: 왜 안 인디홈
+  note: 루리웹 유머 게시판 댓글, 인디홈 영상이 안 나오자 아쉬워하는 반응
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/58215789
+  best: true
+  text_en: Why no 인디홈 (Indihome)?
+  note_en: Ruliweb comment, sad the Indihome clip didn't appear
+- text: indihome paket phoenix jumpscare
+  note: 유튜브 제목. 동물 영상 중간에 인디홈 광고가 튀어나오는 낚시
+  src: https://www.youtube.com/watch?v=-rdR9_eGT9c
+  note_en: 'YouTube title: bait — IndiHome ad pops up mid animal video'
+- text: want to be dominated (4번 칸에 인디홈 영상)
+  note: 일본인 트위터 유저의 4성향 여자 캐릭터 밈 4번에 인디홈을 넣은 콜라보가 유행 계기
+  src: https://namu.wiki/w/%EC%9D%B8%EB%94%94%ED%99%88
+  use: false
+- text: Indian Phone Commercial But it's IndiHome Paket Phoenix - Meme Animation
+  note: 유튜브 제목. 다른 광고 영상을 인디홈 광고로 바꿔치기
+  src: https://www.youtube.com/watch?v=cr1f7FfZuJ8
+  note_en: 'YouTube title: another ad swapped for the IndiHome ad'
+- text: Indihome Paket Phoenix Meme, But This One Hits Hard
+  note: 유튜브 제목. 'But ~' 형식 변형판
+  src: https://www.youtube.com/watch?v=L-cJ1nQkLPQ
+  note_en: 'YouTube title: ''But ~'' format variant'
+- text: 인디홈의 나라.....어째서...
+  note: 루리웹 유머 게시판 댓글, 인도네시아 얘기에 인디홈을 꺼냄
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/69957284
+  text_en: The land of 인디홈 (Indihome)..... why...
+  note_en: Ruliweb comment on a post about Indonesia

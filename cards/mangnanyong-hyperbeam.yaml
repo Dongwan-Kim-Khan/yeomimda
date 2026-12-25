@@ -1,0 +1,113 @@
+id: mangnanyong-hyperbeam
+name:
+  ko: 망나뇽! 파괴광선!
+  en: Dragonite, Hyper Beam!
+aliases:
+- 목호 파괴광선
+- 사람에게 파괴광선
+- Lance Hyper Beam
+kind: scene
+origin:
+  region: global
+  source: 포켓몬스터 금·은 (하트골드·소울실버) 황토마을 로켓단 아지트 이벤트
+  year: 1999
+  who: 목호
+  line: 망나뇽! 파괴광선!
+  look: 챔피언 목호가 로켓단에 협력하던 사람을 향해 망나뇽에게 파괴광선을 지시하는 게임 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%AA%A9%ED%98%B8
+  src2: https://www.youtube.com/watch?v=HNgFA4Vhj8w
+fetch:
+  query:
+  - 목호 망나뇽 파괴광선
+  - Lance Dragonite Hyper Beam
+  urls:
+  - url: https://www.youtube.com/watch?v=HNgFA4Vhj8w
+    start: '0:01.8'
+    end: '0:06.0'
+    note: 포켓몬스터 크리스탈 황토마을 기프트숍에서 목호가 사람에게 파괴광선을 쏘라고 지시하는 장면
+  local: null
+meaning: 과잉 진압하거나 지나치게 센 수단을 태연하게 꺼낼 때 쓰는 말
+explain: 1999년 게임 〈포켓몬스터 금·은〉에서 챔피언 목호가 로켓단에 협력하던 태권왕(사람)을 제압하며 망나뇽에게 파괴광선을 쓰라고 명령한 장면에서 나왔다. 사람에게 최강급 기술을 쏘는 과잉
+  대응이 밈이 됐다. 작은 문제에 지나치게 센 방법을 꺼낼 때 쓴다.
+meaning_en: A notorious Pokémon Gold/Silver moment where Champion Lance orders Dragonite to fire Hyper Beam directly
+  at a human, used to joke about extreme overkill.
+emotion:
+- 황당함
+- 과잉
+- 웃김
+- 살벌함
+use_when:
+- 방 안 모기 한 마리 잡겠다고 온 집안에 살충제를 난사할 때
+- 사소한 과제 버그를 고치려다 코드 전체를 갈아엎을 때
+- 친구와 가벼운 내기나 보드게임을 하면서 전력을 다할 때
+- 알바 중 작은 실수를 두고 지나치게 거창한 해결책을 꺼낼 때
+- 게임에서 잡몹 한 마리에 궁극기를 낭비하는 장면을 편집할 때
+use_when_en:
+- Emptying an entire can of bug spray on a single mosquito
+- Rewriting the whole codebase just to fix one tiny homework bug
+- Going completely try-hard in a casual board game with friends
+- Suggesting an absurdly dramatic fix for a minor part-time job hiccup
+- Wasting an ultimate skill on a weak mob in a game clip
+avoid:
+- 실제 폭력이나 무기·위협 사건을 다루는 글
+- 누군가를 향해 진짜 위협하는 말처럼 들릴 수 있는 상황
+avoid_en:
+- Posts about real violence, weapons, or physical threats
+- Situations where it could sound like a genuine threat against someone
+swap:
+  keep:
+  - 차분한 명령조
+  - 대상에 비해 지나치게 센 기술 조합
+  change:
+  - 기술을 쏠 상대
+  - 지시할 과장된 행동
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 앞에 사소한 문제를 띄우고 '망나뇽! 파괴광선!' 자막과 강한 광선 효과음을 붙이면 웃음이 난다.
+  example:
+    situation: 기숙사 방에 바퀴벌레가 나왔을 때
+    text: 망나뇽! 파괴광선!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 게임 원작 대사와 화면이라 저작권은 닌텐도와 포켓몬 컴퍼니에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 목호
+  - 망나뇽
+  works:
+  - 포켓몬스터 금·은
+  - 포켓몬스터 하트골드·소울실버
+  situations:
+  - 과잉 대응
+  - 궁극기 낭비
+  - 게임
+  - 반전 캐릭터
+  see:
+  - 포켓몬 도트 화면
+  - 기프트숍
+  - 파괴광선 이펙트
+  topic:
+  - 게임
+  - 말투·대사
+  - 영어권 밈
+  from:
+  - 포켓몬스터 금·은
+  find:
+  - 목호 사람한테 파괴광선 쏘는 장면
+  - 포켓몬 챔피언 과잉진압
+  - 황토마을 태권왕 파괴광선
+  - 과잉 대응 포켓몬 드립

@@ -1,0 +1,137 @@
+id: chulbaal
+name:
+  ko: 출바알
+  en: Chul-baal
+aliases:
+- 출바알~
+- 박명수 출발
+- 박명수 출바알
+- 출발 억양
+kind: sound
+origin:
+  region: kr
+  source: 무한도전 (MBC, 2007~)
+  year: 2007
+  who: 박명수
+  line: 출바알~
+  look: 콩트나 상황을 끌어갈 때 억양과 표정을 과장해 외침
+  verified: checked
+  src: https://namu.wiki/w/%EC%B6%9C%EB%B0%94%EC%95%8C
+fetch:
+  query:
+  - 박명수 출바알 무한도전 장면
+  urls:
+  - url: https://www.youtube.com/watch?v=1hWLKW4e9TU
+    start: '7:39.5'
+    end: '7:44.5'
+    note: 오분순삭(공식) — 무한도전 박명수 '출바알↗' 모음집 중 '뜁시다 출바알~' 외치며 달리는 장면 (11:40.5-11:43.0 '광화문 간다 출발!' 장면도 포함)
+  local: null
+meaning: 출발을 외치는 박명수식 억양
+explain: 〈무한도전〉에서 박명수가 출발을 외치며 '출바알~' 하고 길게 끄는 억양. 여행이나 이동을 시작하는 장면에 효과음이나 자막으로 쓴다.
+meaning_en: '"Let''s gooo" (departure) in Park Myung-soo''s signature drawn-out intonation.'
+emotion:
+- 신남
+- 허세
+use_when:
+- 출발·이동 장면 효과음/자막
+- 여행 가는 컷
+- 방학 첫날 캐리어를 끌고 공항으로 나설 때
+- 새벽 첫차를 타려고 친구들이 하나둘 모일 때
+- 퇴근 시간이 되자마자 사무실 문을 박차고 나갈 때
+- 게임 시작 직전 팀원이 가자고 외치는 장면
+use_when_en:
+- Sound effect or caption for leaving or moving
+- Shots of heading off on a trip
+- When you roll your suitcase out for the airport on day one of break
+- When friends gather one by one for the first early-morning train
+- When you burst out of the office the second work ends
+- When a teammate shouts "let's go" right before the match starts
+avoid:
+- MBC 원본 영상·자막을 길게 쓰기(저작권)
+- 박명수를 조롱하는 연출
+- 억양을 늘이지 않고 평범하게 '출발' 하기
+avoid_en:
+- Long use of the original MBC footage or captions (copyright)
+- Mocking Park Myung-soo
+- Saying a plain 'chulbal' without stretching the intonation
+swap:
+  keep:
+  - 길게 늘이는 억양
+  change:
+  - 없음
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 소리만(audio_only) 1초. 이동·여행 컷이 시작되는 박에 맞춰 억양을 길게 끌어 쓴다. 소리를 못 쓰면 '출바알~' 문구만 띠 글자로.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 영상과 자막에는 저작권이 있어요. 문구만 쓰면 괜찮아요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 박명수
+  - 김연우
+  works:
+  - 뜨거운 형제들
+  - 무한도전 타인의 삶(박명수 편)
+  - 할명수
+  - 두시의 데이트 박명수입니다
+  situations:
+  - 출발
+  - 콩트
+  - 상황 웃기게 이끌기
+  - 여행 시작
+  - 추격 시작
+  - 억양 개그
+  - 고음
+  see:
+  - 외침
+  topic:
+  - 예능
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  - 뜨거운 형제들
+  find:
+  - 출발 외치는 말투
+  - 길게 늘이는 출발
+  - 의기양양 외침
+  - 출발하자는 소리
+  - 억양 과장
+  - 출발 신호 밈
+  - 다 같이 출발할 때
+  - 박명수 말투
+variants:
+- text: 팬싸 출바알~
+  note: '디시 마이너갤 글 제목: 팬사인회 가면서'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=rescene1&no=1202404
+  best: true
+  text_en: Off to the fan sign, 출바알 (let's gooo)~
+  note_en: 'DC minor gallery post title: heading to a fan sign event'
+- text: 출바→을↑!!
+  note: '''출발''의 마지막 ''을''을 높게 끌어 발음'
+  src: https://namu.wiki/w/%EC%B6%9C%EB%B0%94%EC%95%8C
+  use: false
+- text: 킨텍스로 출바알
+  note: '디시 마이너갤 글 제목: 행사장 가는 길에'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=dfip&no=6004686
+  text_en: Off to KINTEX, 출바알 (let's gooo)
+  note_en: 'DC minor gallery title: on the way to an event'
+- text: 슨타 랠리 출바알 뿌뿌
+  note: '디시 국내주식갤 글 제목: 산타 랠리 시작을 기대하며'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4118650
+  text_en: Santa rally, 출바알 (off we gooo), toot toot
+  note_en: DC Inside Korean stocks board title; hoping for a Santa rally

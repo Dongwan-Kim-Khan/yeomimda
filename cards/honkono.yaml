@@ -1,0 +1,104 @@
+id: honkono
+name:
+  ko: 혼코노
+  en: Hon-ko-no (Solo coin karaoke)
+aliases:
+- 혼자 코인노래방
+- 혼자 코노
+kind: line
+origin:
+  region: kr
+  source: 한국 1인 여가 문화 신조어
+  year: null
+  who: null
+  line: 혼코노
+  look: 작은 부스에 혼자 들어가 곡 수만큼 동전을 넣고 노래하는 모습
+  verified: web
+  src: https://namu.wiki/w/%ED%98%BC%EC%BD%94%EB%85%B8
+  src2: http://www.mediadj.kr/news/articleView.html?idxno=22724
+fetch:
+  query:
+  - 혼코노 뜻
+  - 혼자 코인노래방
+  urls: []
+  local: null
+meaning: 혼자서 코인노래방에 가 노래를 부르는 일
+explain: ‘혼자’와 ‘코인노래방’을 줄여 붙인 말이다. 시간이 아니라 곡 수만큼 돈을 내는 코인노래방이 늘고, 혼밥·혼술처럼 혼자 즐기는 문화가 주목받으며 퍼졌다. 남 눈치 보지 않고 부르고 싶은
+  노래를 부르며 스트레스를 풀 때 쓴다.
+meaning_en: A contraction of 'solo' and 'coin karaoke.' Referring to visiting a coin-operated booth alone to belt
+  out whatever songs you want without an audience.
+emotion:
+- 해방감
+- 힐링
+- 스트레스 해소
+- 일상
+use_when:
+- 시험이나 야근을 끝내고 집에 가기 전 몇 곡만 부르고 싶을 때
+- 친구들 앞에서는 부끄러운 애니송이나 옛날 발라드를 마음껏 부를 때
+- 약속 시간까지 20분쯤 애매하게 남아 근처 부스에 들어갈 때
+- 새로 연습 중인 고음 곡을 혼자 반복해서 불러 볼 때
+use_when_en:
+- When you want to sing a few quick songs alone after exams or overtime
+- When belting out anime themes or old ballads you'd skip around friends
+- When killing 20 spare minutes before meeting someone
+- When practicing a tricky high-note chorus by yourself on repeat
+avoid:
+- 혼자 노는 사람을 쓸쓸하거나 이상한 사람처럼 비웃는 말투
+- 노래방 반주 음원을 배경에 무단으로 깔아 업로드하기
+avoid_en:
+- Mocking solo leisure as sad or weird
+- Uploading karaoke backing tracks without music clearance
+swap:
+  keep:
+  - 혼자+코노 줄임 구조
+  change:
+  - 가는 이유(스트레스, 연습, 시간 떼우기 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 노래방 실제 소리를 넣을 때는 반주 저작권을 피해 효과음이나 무음 타임랩스로 대체한다.
+  example:
+    situation: 팀플 발표가 끝난 날 바로 집 근처 부스로 향할 때
+    text: 오늘은 3천 원어치 혼코노 각이다
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 말 자체는 안전하지만, 노래방 화면과 반주 소리에는 음악 저작권이 있어 짧게도 조심해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 스트레스 해소
+  - 혼자 놀기
+  - 노래 연습
+  - 시간 보내기
+  see:
+  - 코인노래방 부스
+  - 마이크
+  - 혼자
+  topic:
+  - 줄임말·신조어
+  - 노래
+  - 회사
+  - 학교
+  - 친구
+  from:
+  - 코인노래방 문화
+  find:
+  - 혼자 노래방 가는 거 줄임말
+  - 혼밥 혼술 같은 노래방 신조어
+  - 동전 넣고 혼자 부르는 곳 표현
+  - 스트레스 풀러 혼자 코노 가는 말
+  - 코인노래방 혼자 이용하는 문화 단어

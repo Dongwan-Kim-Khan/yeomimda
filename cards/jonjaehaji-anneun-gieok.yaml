@@ -1,0 +1,107 @@
+id: jonjaehaji-anneun-gieok
+name:
+  ko: 존재하지 않는 기억
+  en: Memories That Don't Exist
+aliases:
+- 존재하지 않던 기억
+- 存在しない記憶
+- Memories That Don't Exist
+kind: scene
+origin:
+  region: kr
+  source: 만화 〈주술회전〉 35화(애니 1기 교류회 편)
+  year: 2018
+  who: 토도 아오이
+  line: 순간, 토도의 머릿속을 가득 채운 존재하지 않는 기억
+  look: 초면인 이타도리 유지를 두고 토도 아오이가 혼자 학창 시절 추억을 떠올리며 감격하는 회상 장면
+  verified: web
+  src: https://namu.wiki/w/%EC%A1%B4%EC%9E%AC%ED%95%98%EC%A7%80%20%EC%95%8A%EB%8A%94%20%EA%B8%B0%EC%96%B5
+  src2: https://bbs.ruliweb.com/community/board/300143/read/76985124
+fetch:
+  query:
+  - 주술회전 토도 아오이 존재하지 않는 기억
+  - 토도 브라더 회상
+  urls: []
+  local: null
+meaning: 일어난 적 없는 과거를 진짜처럼 떠올리는 과몰입 개그
+explain: 만화 〈주술회전〉 35화에서 토도 아오이가 초면인 이타도리 유지와 취향이 같다는 이유만으로 중학교 단짝이었다는 가짜 추억을 떠올린 데서 나왔다(1기 애니에선 이 내레이션을 뺐다). 없던
+  과거를 지어내 과몰입하거나 뜬금없이 친한 척할 때 쓴다.
+meaning_en: A Jujutsu Kaisen narration gag where Aoi Todo hallucinates a whole childhood friendship with a stranger,
+  used for fake nostalgia and playful delusions.
+emotion:
+- 황당
+- 과몰입
+- 웃김
+- 친근함
+use_when:
+- 방금 만난 동기랑 최애 메뉴가 같아서 10년 지기처럼 구는 친구를 볼 때
+- 연예인·캐릭터의 가상 과거 설정에 과몰입해 드립을 칠 때
+- 어색한 소개팅 상대가 나랑 같은 동네 살았다며 급격히 친한 척할 때
+- 오래된 사진·합성 짤을 보고 있지도 않던 추억을 꾸며 낼 때
+use_when_en:
+- When someone acts like childhood besties with a stranger over one shared favorite food
+- When fandoms get wildly invested in fake alternate-universe lore
+- When a first date suddenly acts like lifelong neighbors after hearing your hometown
+- When people invent fake nostalgia over an edited throwback image
+avoid:
+- 실제 기억 장애나 치매 환자를 웃음거리로 삼는 영상
+- 남에게 없던 과거를 뒤집어씌우는 악성 루머 게시물
+avoid_en:
+- Making fun of real memory disorders or dementia
+- Spreading fabricated rumors about a real person's past
+swap:
+  keep:
+  - 엄숙한 내레이션 말투
+  - 가짜 회상 필터나 몽타주
+  change:
+  - 인물 이름
+  - 갑자기 떠오른 엉뚱한 과거
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 취향이 맞는 순간 화면을 흑백·세피아 톤으로 바꾸고 2~3초간 가짜 추억 컷을 빠르게 넘기면 웃음이 터진다.
+  example:
+    situation: 첫날 같은 조원이 나랑 똑같은 아이스 아메리카노를 들고 왔을 때
+    text: 순간, 머릿속을 가득 채운 존재하지 않는 기억
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 만화·애니메이션 장면이라 저작권은 원작사와 제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 토도 아오이
+  - 이타도리 유지
+  works:
+  - 주술회전
+  situations:
+  - 착각
+  - 과몰입
+  - 초면
+  - 가짜 추억
+  - 패러디
+  see:
+  - 회상 장면
+  - 눈물 글썽이는 남자
+  - 세피아 필터
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 주술회전
+  find:
+  - 가짜 추억 떠오르는 애니 장면
+  - 초면에 베프 착각하는 캐릭터
+  - 머릿속을 가득 채운 밈
+  - 토도 브라더

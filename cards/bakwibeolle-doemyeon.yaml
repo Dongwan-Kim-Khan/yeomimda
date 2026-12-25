@@ -1,0 +1,108 @@
+id: bakwibeolle-doemyeon
+name:
+  ko: 내가 갑자기 바퀴벌레가 되면 어떻게 할 거야?
+  en: What would you do if I suddenly turned into a cockroach?
+aliases:
+- 바퀴벌레 질문
+- 바퀴벌레 질문 놀이
+- 내가 바퀴벌레가 되면
+kind: line
+origin:
+  region: kr
+  source: 트위터 등 SNS의 '바퀴벌레 질문' 놀이
+  year: 2023
+  who: null
+  line: 내가 갑자기 바퀴벌레가 되면 어떻게 할 거야?
+  look: 가족·연인·친구에게 보낸 엉뚱한 카톡 질문과 극과 극 답변 캡처
+  verified: web
+  src: https://www.hankookilbo.com/news/article/A2023043014070004133
+  src2: http://www.jjunews.org/news/articleView.html?idxno=4317
+fetch:
+  query:
+  - 내가 갑자기 바퀴벌레가 되면 어떻게 할 거야
+  - 바퀴벌레 챌린지 밈
+  urls: []
+  local: null
+meaning: 어떤 모습이 되어도 나를 아껴 줄지 떠보는 엉뚱한 애정 확인 질문
+explain: 2023년 3월 한 네티즌이 카프카의 소설 〈변신〉을 읽고 어머니에게 '내가 바퀴벌레가 되면 어떡할 거냐'고 물은 글이 SNS에서 크게 퍼졌다. 이후 부모·친구·연인·아이돌에게 같은 질문을
+  던지고 답을 공유하는 놀이가 됐다. 엉뚱한 질문으로 상대가 나를 얼마나 아끼는지 떠볼 때 쓴다.
+meaning_en: A viral 2023 Korean question game. After a netizen asked her mother what she'd do if she turned into
+  a cockroach (inspired by Kafka's The Metamorphosis), people kept asking parents, partners and idols the same thing
+  to test their love.
+emotion:
+- 황당
+- 애정
+- 웃김
+- 감동
+use_when:
+- 연인이나 친한 친구에게 카톡으로 엉뚱한 애정 테스트를 할 때
+- 부모님께 진지하게 물어봤다가 '세스코 부른다'는 현실 답장을 받을 때
+- 팬사인회나 라이브 방송에서 아이돌 성격을 엿보는 질문으로 던질 때
+- 가족 단톡방이 조용해서 웃긴 대화 주제를 던지고 싶을 때
+use_when_en:
+- When sending an absurd affection test over text to a partner or close friend
+- When you ask your parents seriously and get a blunt answer about calling pest control
+- When fans ask K-pop idols silly hypothetical questions during livestreams
+- When you want to spark a funny conversation in a quiet family group chat
+avoid:
+- 실제 벌레 혐오 사진을 예고 없이 화면에 크게 띄우는 영상
+- 질문에 답한 가족이나 지인의 이름·얼굴을 동의 없이 올리기
+avoid_en:
+- Flashing graphic images of real cockroaches without warning
+- Posting real names or faces of family members who gave blunt replies without consent
+swap:
+  keep:
+  - '''내가 갑자기 ~가 되면 어떻게 할 거야?'' 질문 틀'
+  change:
+  - 상대의 극과 극 답변(감동형·현실형·무시형)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 실제 바퀴벌레 사진 대신 카톡 말풍선 그래픽과 귀여운 일러스트로 대화를 재연하면 거부감이 없다.
+  example:
+    situation: 새벽에 잠 안 오는 연인에게 뜬금없이 카톡을 보낼 때
+    text: 내가 갑자기 바퀴벌레가 되면 어떻게 할 거야?
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2023-03
+risk:
+  level: low
+  note: 말투 자체는 저작권 부담이 없어요. 카톡 캡처나 방송 화면은 동의·저작권을 확인해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 프란츠 카프카
+  works:
+  - 변신
+  situations:
+  - 애정 테스트
+  - 카톡 장난
+  - 부모님 반응
+  - 연인 질문
+  - 아이돌 질문
+  see:
+  - 카톡 캡처
+  - 질문과 답변
+  - 말풍선
+  topic:
+  - 말투·대사
+  - 표정 짤
+  - 연애
+  from:
+  - 트위터
+  - SNS
+  find:
+  - 바퀴벌레가 되면 어떡할거야 밈
+  - 부모님 바퀴벌레 카톡 테스트
+  - 아이돌 바퀴벌레 질문
+  - 카프카 변신 챌린지
+  - 연인 애정 테스트 엉뚱한 질문

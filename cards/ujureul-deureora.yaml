@@ -1,0 +1,121 @@
+id: ujureul-deureora
+name:
+  ko: 우주를 드는 비디디
+  en: Lift the Universe (Bdd)
+aliases:
+- 비디디야 우주를 들어줘
+- 우주를 든 비디디
+- 우주 드는 비디디
+- 우주를 들어라
+kind: line
+origin:
+  region: kr
+  source: 2025년 LCK컵·정규시즌 초반 (kt 롤스터 비디디의 활약)
+  year: 2025
+  who: 비디디(곽보성)
+  line: 우주를 드는 비디디
+  look: 팀이 밀리는 상황에서 미드 라이너 한 명이 게임을 붙들고 버티는 장면
+  verified: web
+  src: https://namu.wiki/w/%EA%B3%BD%EB%B3%B4%EC%84%B1
+  src2: https://www.youtube.com/watch?v=fgAq58rgBjQ
+fetch:
+  query:
+  - 비디디 우주를 들어라
+  - 비디디야 우주를 들어줘 LCK
+  urls: []
+  local: null
+meaning: 통나무를 넘어 우주까지 들듯 혼자 팀을 이끄는 활약
+explain: 2025년 kt 롤스터의 다른 팀원들이 부진할 때 비디디가 혼자 힘으로 팀을 이기게 하자, '통나무(부진한 팀원) 들기'를 넘어 우주를 들어 올린다는 밈이 생겼다. LCK 공식 하이라이트
+  제목에도 쓰였다. 한 사람이 일을 다 떠맡아 버틸 때 쓴다.
+meaning_en: A Korean LoL esports meme praising a player carrying a struggling team so hard it is like lifting the
+  entire universe.
+emotion:
+- 감탄
+- 처절함
+- 웃김
+use_when:
+- 조별 과제에서 발표·자료·대본을 혼자 다 맡았을 때
+- 게임에서 팀원 넷이 말렸는데 한 명이 역전각을 만들었을 때
+- 동아리 행사 직전 펑크 난 자리를 한 사람이 메울 때
+- 가게가 바쁜 날 경력 알바 한 명이 주문과 서빙을 다 처리할 때
+- 연말 정산 시즌에 팀 에이스 한 명이 마감을 끝까지 끌고 갈 때
+use_when_en:
+- When one person ends up doing the slides, research, and script for a group project
+- When one player drags a four-person deficit back into a win in a game
+- When one club member covers every canceled slot right before an event
+- When one veteran part-timer handles orders and tables alone during a rush
+- When the team ace carries a project across the finish line during crunch time
+avoid:
+- 실제로 부진한 팀원이나 일반인 동료를 깎아내리는 글
+- 상업 광고에 공식 경기 화면을 허락 없이 넣기
+avoid_en:
+- Tearing down struggling teammates or ordinary coworkers
+- Using official match footage in commercial ads without permission
+swap:
+  keep:
+  - '''우주를 들다''라는 표현'
+  change:
+  - 앞에 붙는 사람 이름이나 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 혼자 수습하는 장면 위로 1.5~2초 굵은 자막으로 띄운다. 무거운 물건을 드는 듯한 짧은 효과음을 얹으면 맛있다.
+  example:
+    situation: 조원 세 명이 잠수 탄 날 혼자 PPT를 열었을 때
+    text: 오늘도 우주를 드는 나
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 경기 영상과 선수 이름에 권리가 있어서 공식 하이라이트 화면을 쓸 때는 주의해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 비디디(곽보성)
+  works:
+  - 리그 오브 레전드
+  - LCK
+  - 2025 월드 챔피언십
+  situations:
+  - 하드캐리
+  - 팀플
+  - 원맨쇼
+  - 고군분투
+  see:
+  - 경기 화면
+  - 자막
+  - 프로게이머
+  topic:
+  - 게임
+  - 스포츠
+  - 말투·대사
+  from:
+  - LCK
+  - kt 롤스터
+  find:
+  - 통나무 드는 선수
+  - 비디디 캐리
+  - 혼자 다 하는 팀플
+  - 우주 드는 짤
+  - 원장롤 밈
+variants:
+- text: 비디디야 우주를 들어줘
+  note: LCK 공식 채널 2025 월드 챔피언십 4강 GEN vs KT 3게임 하이라이트 제목
+  src: https://www.youtube.com/watch?v=fgAq58rgBjQ
+  text_en: Bdd, lift the universe for us
+  note_en: Title of LCK's official 2025 Worlds semifinal Game 3 highlight (GEN vs KT)
+- text: 우주를 든 비디디
+  note: 유튜브 스트리머 반응 모음 영상 제목(KT vs T1)
+  src: https://www.youtube.com/watch?v=OkOXy80O4es
+  text_en: Bdd holding up the universe
+  note_en: YouTube streamer reaction compilation title (KT vs T1)

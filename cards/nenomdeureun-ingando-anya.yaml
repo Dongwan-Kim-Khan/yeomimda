@@ -1,0 +1,129 @@
+id: nenomdeureun-ingando-anya
+name:
+  ko: 네놈들은 인간도 아냐
+  en: You guys aren't even human
+aliases:
+- 그러고도 사람이야
+- お前ら人間じゃねえ
+- 웅이 명대사
+- 인간 관악기
+kind: scene
+origin:
+  region: kr
+  source: 포켓몬스터 애니메이션 (한국어 더빙) — 한국어 더빙판 실제 대사는 '그러고도 사람이야!!!?'(더빙 173화), '네놈들은 인간도 아냐'는 일본어판 대사를 옮긴 말
+  year: null
+  who: 웅이
+  line: '웅이: 처음 만났을 때, 그리고 내 손 안에 들어왔을 때! … 그러고도 사람이야!!!? (お前ら人間じゃねえ！！！)'
+  look: 몬스터볼을 훔치려는 상대에게 일행이 분노하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%84%A4%EB%86%88%EB%93%A4%EC%9D%80%20%EC%9D%B8%EA%B0%84%EB%8F%84%20%EC%95%84%EB%83%90
+fetch:
+  query:
+  - 네놈들은 인간도 아냐 포켓몬 웅이
+  - 몬스터볼 훔쳐가려 하다니
+  urls:
+  - url: https://www.youtube.com/watch?v=CnHbRnxcjdo
+    start: '0:00.0'
+    end: '0:04.5'
+    note: 한국어 더빙판(AG 176화 '그러고도 사람이야!!!?') 클립은 유튜브 검색에 안 잡혀 못 찾음(한국어 질의는 엉뚱한 영상만 나옴).
+  local: null
+meaning: 소중한 것을 훔치는 상대에게 분노하는 대사
+explain: 〈포켓몬스터〉 애니에서 웅이가 몬스터볼을 훔치려는 상대에게 분노하며 한 대사로, 한국어 더빙 실제 대사는 '그러고도 사람이야!!!?'. 소중한 걸 건드린 사람에게 쓴다.
+meaning_en: '''You guys aren''t even human!'' — a furious line at someone who steals something precious.'
+emotion:
+- 분노
+- 격앙
+use_when:
+- 소중한 걸 건드린 사람에게
+- 아껴 둔 컵라면을 누가 몰래 먹었을 때
+- 동생이 내 게임 세이브 파일을 지워 버렸을 때
+- 마지막 치킨 한 조각을 친구가 가로채 갔을 때
+use_when_en:
+- At someone who touched something precious
+- When someone secretly ate the cup noodles you were saving
+- When your sibling deletes your game save file
+- When a friend snatches the last piece of chicken
+avoid:
+- 진짜 도난·피해 상황에 가볍게 쓰기
+- 애니 원음을 길게 쓰기(저작권)
+- 소중한 걸 건드렸다는 맥락 없이 외치기
+avoid_en:
+- Using it lightly for real theft or harm
+- Using the anime's original audio at length (copyright)
+- Shouting it with no context of something precious being touched
+swap:
+  keep:
+  - 외치는 분노
+  change:
+  - 훔친 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 소중한 걸 건드린 컷 직후 외치는 분노를 원음으로 짧게 인용하고 박 첫머리에 시작한다.
+  example:
+    situation: 냉장고에 넣어 둔 내 푸딩이 사라짐
+    text: 그러고도 사람이야!!!?
+    situation_en: My pudding vanished from the fridge
+    text_en: And you call yourself human!!!?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 애니메이션 장면이라 저작권이 있어요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 웅이(일본 성우 우에다 유지)
+  - 지우
+  - 봄이
+  - 정인이
+  - 로켓단 삼인방(로사·로이·나옹)
+  - 로미
+  - 로젠
+  works:
+  - 포켓몬스터 AG 176화(한국 더빙판 173화) '로켓단 해체?! 각자의 길!'
+  - 포켓몬스터 관동편 11화(웅이의 첫 분노)
+  - 니코니코 동화 필수요소(인간 관악기)
+  situations:
+  - 분노
+  - 소중한 것을 훔침
+  - 참았던 화
+  - 인간 관악기
+  - 일갈
+  - 도둑
+  see:
+  - 남자 아이
+  - 몬스터볼
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 포켓몬스터
+  - 포켓몬
+  find:
+  - 분노하는 소년
+  - 도둑에게 화냄
+  - 그러고도 사람이야
+  - 소중한 걸 훔침
+  - 웅이 대사
+  - 빼앗긴 분노
+  - 애니 명장면
+  - 로켓단
+variants:
+- text: 그러고도 사람이야!!!?
+  note: 한국어 더빙판에서 순화된 대사
+  src: https://namu.wiki/w/%EB%84%A4%EB%86%88%EB%93%A4%EC%9D%80%20%EC%9D%B8%EA%B0%84%EB%8F%84%20%EC%95%84%EB%83%90
+  use: false
+- text: 너 같은 건 포켓몬 트레이너의 자격도 없어!
+  note: 관동편 11화에서 웅이가 나이기에게 한 일갈
+  src: https://namu.wiki/w/%EB%84%A4%EB%86%88%EB%93%A4%EC%9D%80%20%EC%9D%B8%EA%B0%84%EB%8F%84%20%EC%95%84%EB%83%90
+  use: false

@@ -1,0 +1,108 @@
+id: wonhyo-haegolmul
+name:
+  ko: 원효대사 해골물
+  en: Master Wonhyo's Skull Water
+aliases:
+- 해골물
+- 원효 해골물
+kind: line
+origin:
+  region: kr
+  source: 원효 설화 (『임간록』 기록)
+  year: null
+  who: 원효
+  line: 원효대사 해골물
+  look: 해골에 고인 썩은 물을 달게 마셨다 깨달음을 얻은 신라 승려 일화를 빗댄 표현
+  verified: web
+  src: https://namu.wiki/w/%EC%9B%90%ED%9A%A8
+  src2: https://m.ruliweb.com/community/board/300143/read/34096904
+fetch:
+  query:
+  - 원효대사 해골물
+  - 원효대사 해골물 경험
+  urls: []
+  local: null
+meaning: 모르고 잘 누리다 뒤늦게 실체를 알고 기겁하는 상황
+explain: 당나라로 유학 가던 신라 승려 원효가 밤중 무덤에서 물을 달게 마셨는데 아침에 보니 해골에 고인 썩은 물이라 깨달음을 얻었다는 설화에서 왔다. 이 이야기는 12세기 초 송나라 책 〈임간록〉에
+  처음 보인다. 알고 보니 찝찝하거나 허무한 진실을 뒤늦게 알아차렸을 때 쓴다.
+meaning_en: A saying from a Korean Buddhist legend, used when you happily enjoy something until you later discover
+  an embarrassing or gross truth about it.
+emotion:
+- 황당
+- 자조
+- 허탈
+- 충격
+use_when:
+- 정수기 레버를 몇 달째 수돗물 모드로 두고 맛있게 마신 걸 알았을 때
+- 극찬하며 쓰던 화장품이 알고 보니 유통기한이 지난 거였을 때
+- 좋아하던 맛집의 주방 위생 논란 기사를 뒤늦게 읽었을 때
+- 잘 쓰던 공기청정기 필터가 비닐도 안 뜯긴 채였다는 걸 알았을 때
+use_when_en:
+- Realizing you kept your faucet purifier on tap mode for months while praising the taste
+- Discovering the skincare product you loved was already expired
+- Finding out your favorite restaurant failed a hygiene check
+- Seeing the plastic wrap was still on your air purifier filter all along
+avoid:
+- 진짜 식중독이나 오염 사고 피해자를 놀리는 글
+- 종교를 진지하게 모욕하는 표현
+avoid_en:
+- Mocking victims of real food poisoning or contamination
+- Seriously mocking religion
+swap:
+  keep:
+  - 몰랐을 때의 만족과 안 뒤의 충격 대비
+  change:
+  - 착각하고 누렸던 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 먼저 만족해하던 장면을 짧게 보여 준 뒤 진실 공개 컷에서 자막으로 띄우면 대비가 살아난다.
+  example:
+    situation: 몇 달 동안 전원 코드를 뺀 채 발열 방석 덕을 봤다고 믿었을 때
+    text: 오늘 원효대사 해골물 제대로 마셨네
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 옛 설화에서 온 말이라 편하게 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 원효
+  works: []
+  situations:
+  - 뒤늦은 발견
+  - 착각
+  - 허탈
+  - 현타
+  see:
+  - 옛 설화
+  - 마음먹기
+  - 반전 사연
+  topic:
+  - 역사
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 원효
+  find:
+  - 수돗물 정수기 착각 썰
+  - 알고 보니 역겨웠던 비유
+  - 모르고 먹다 나중에 충격
+  - 마음먹기 달렸다 고사
+variants:
+- text: 원효대사 해골물 경험했다.
+  note: 루리웹 글 제목 — 3개월간 수돗물 모드를 정수물로 알고 마신 사연
+  src: https://m.ruliweb.com/community/board/300143/read/34096904
+  text_en: I experienced Master Wonhyo's skull water.
+  note_en: Ruliweb post title about drinking tap water thinking it was filtered for three months

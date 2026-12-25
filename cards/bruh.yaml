@@ -1,0 +1,135 @@
+id: bruh
+name:
+  ko: 브러
+  en: Bruh
+aliases:
+- Bruh
+- bruh sound effect
+- Bruh Moment
+- Bruh Zone
+- bruh 효과음
+- bruh 기절 바인
+- '#BruhMovement'
+- Bruh Movement
+kind: sound
+origin:
+  region: global
+  source: 2014년 바인(Vine) 영상에 덧입힌 'bruh' 목소리에서 시작
+  year: 2014
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src2: null
+  src: https://knowyourmeme.com/memes/bruh
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=2ZIpFytCSVc
+    start: '0:00.0'
+    end: '0:01.1'
+    note: '''bruh'' 효과음만 있는 1초 영상'
+meaning: 허탈한 '하…'
+explain: 허탈한 '하…'에 가까운 영어 감탄사 'bruh'. 2014년 바인 영상에 덧입힌 목소리에서 시작됐고, 기대가 무너졌을 때 쓴다.
+meaning_en: A deflated "ugh..." of disbelief.
+emotion:
+- 허탈
+- 어이없음
+use_when:
+- 기대가 무너진 순간
+- 기대하던 택배를 열었는데 엉뚱한 물건이 들어 있을 때
+- 치킨을 시켰는데 빠진 메뉴가 있을 때
+- 수업에 갔더니 휴강 공지를 이제야 봤을 때
+use_when_en:
+- The moment expectations collapse
+- When the package you were waiting for contains the wrong item
+- When your chicken order arrives missing an item
+- When you get to class and only now see the cancellation notice
+avoid:
+- 진짜 심각한 실패·사고 장면에 얹기
+- 학교·공모전 제출 영상(남이 만든 소리라 저작권을 확인해야 함)
+- 볼륨을 크게 틀어 음악을 덮기
+avoid_en:
+- Truly serious failures or accidents
+- School or contest submissions (check the rights; someone else made the sound)
+- Playing it so loud it covers the music
+swap:
+  keep:
+  - 원음
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 릴스 전용(공모전·학교 제출 영상 금지). 효과음 크기 -12~-6dB, 폰 대역에서 들리는지 확인.
+  example:
+    situation: 택배 열었는데 다른 물건
+    text: bruh
+    situation_en: 'Opened the parcel: wrong item'
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 존 월(John Wall)
+  - CallHimBzar
+  - Headgraphix
+  works:
+  - Vine 리믹스
+  - 'Bruh Sound Effect #2'
+  - The Bruh Movement Compilation
+  situations:
+  - 허탈
+  - 실망
+  - 어이없음
+  - 좌절
+  - 기절하는 장면
+  - 멍때림
+  topic:
+  - 효과음
+  - 영어권 밈
+  - 인터넷 문화
+  from:
+  - 바인
+  find:
+  - 허탈할 때 소리
+  - 어이없는 효과음
+  - 하 하는 소리
+  - 황당한 순간 소리
+  - 한숨 같은 말
+  - 어이없다는 반응
+variants:
+- text: 요즘은 gang 같은 거 안 쓰고 죄다 bro 쓰지. BRUH.
+  note: 루리웹 '딘딘 영어실력 듣고 개빡친 샘 해밍턴.mp4' 글 댓글. 말끝에 허탈한 감탄사로 붙임
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/76218194
+  best: true
+  text_en: These days nobody says 'gang', it's all 'bro'. BRUH.
+  note_en: Ruliweb comment; a deflated interjection at the end
+- text: 'Bruh Sound Effect #2'
+  note: 따로 퍼진 효과음 밈
+  src: https://knowyourmeme.com/memes/bruh
+  use: false
+- text: Bruh Moment
+  note: 따로 이름이 붙은 파생 밈
+  src: https://knowyourmeme.com/memes/bruh
+  use: false
+- text: Girls Who Say Bruh vs. Girls Who Say Hiii
+  note: 말투를 비교하는 파생 밈
+  src: https://knowyourmeme.com/memes/bruh
+  use: false
+- text: bruh형
+  note: 루리웹 '여러 타입의 고양이들.jpg' 글 댓글. 허탈한 표정 고양이 유형을 가리켜 부른 말
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/69793541
+  text_en: bruh type
+  note_en: Ruliweb comment on a 'types of cats' post; the deflated-face cat

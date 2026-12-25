@@ -1,0 +1,138 @@
+id: brainrot
+name:
+  ko: 브레인롯
+  en: Brain rot
+aliases:
+- 브레인랏
+- 이탈리안 브레인롯
+- 브레인 롯
+- Brainrot
+- Brain rot
+kind: format
+origin:
+  region: global
+  source: Gen Z가 Gen Alpha 유행 밈을 비꼰 말, 옥스퍼드 2024 올해의 단어
+  year: 2023
+  who: null
+  line: brain rot
+  look: 의미 없고 질 낮은 영상 모음, AI 이미지 캐릭터 영상(Italian Brainrot)
+  verified: checked
+  src: https://namu.moe/w/Brainrot
+  korea_note: 한국에선 이탈리안 브레인롯으로 널리 알려짐(문서 확인)
+fetch:
+  query:
+  - brainrot
+  - 브레인롯
+  urls:
+  - url: https://www.youtube.com/watch?v=IxD9P0ljKXU
+    start: '0:08.8'
+    end: '0:18.5'
+    note: CBS Mornings(공식) — 옥스퍼드 올해의 단어 'brain rot' 사전 정의 카드가 화면 가득 뜨는 장면.
+  local: null
+meaning: 뇌가 썩는 듯한 저질 콘텐츠(한국어 '뇌절'과 비슷)
+explain: 뇌가 썩는 듯 의미 없고 질 낮은 콘텐츠를 가리키는 말. Gen Z가 Gen Alpha의 유행 밈을 비꼬며 썼고 2024년 옥스퍼드 올해의 단어가 됐다. 난장판 영상에 자막으로 붙인다.
+meaning_en: Junk content that feels like it rots your brain (similar to Korean 'noejeol').
+emotion:
+- 황당
+- 자조
+use_when:
+- 의미 없이 난장판인 장면에 자막 '브레인롯'
+- 의미 없는 말만 오가는 단톡방 채팅을 볼 때
+- 쇼츠를 세 시간 연속 보다 뇌가 녹는 기분일 때
+- 친구들끼리만 아는 이상한 유행어가 쏟아질 때
+use_when_en:
+- Caption 'brainrot' on a pointless, chaotic scene
+- When you read a group chat with nothing but nonsense
+- When three hours of shorts leaves your brain feeling melted
+- When your friends fire off inside jokes nobody else understands
+avoid:
+- 제작자·특정 세대를 진지하게 비하하는 용도
+- '''브레인롯''이라는 뜻을 모르는 대상에게 설명 없이 쓰기'
+- 정말 난장판이 아닌 정돈된 영상에 쓰기
+avoid_en:
+- Seriously putting down creators or a whole generation
+- Using it unexplained with people who don't know the word
+- Tidy videos that aren't actually chaotic
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 전체 화면 4초 안쪽. 의미 없이 난장판인 컷 위에 '브레인롯' 글자를 박에 맞춰 크게. 소리 없음.
+  example:
+    situation: 새벽 쇼츠 3시간째
+    text: brain rot 진행 중
+    situation_en: Third hour of Shorts at dawn
+    text_en: Brain rot in progress
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 헨리 데이비드 소로(1854 '월든'에 어원)
+  - Law By Mike
+  - Xiaomanyc
+  - 파티마 페이만
+  works:
+  - 월든
+  - Italian Brainrot
+  - Steal a Brainrot
+  - 옥스퍼드 2024 올해의 단어
+  situations:
+  - Z세대
+  - 알파세대
+  - 억지 밈
+  - 뇌절
+  - 숏폼
+  - 저퀄리티
+  - 세대 갈등
+  - AI 생성물
+  see:
+  - 이상한 캐릭터
+  - AI 영상
+  topic:
+  - AI·기술
+  - 인터넷 문화
+  - 줄임말·신조어
+  from:
+  - 이탈리안 브레인롯
+  find:
+  - 뇌 썩는 영상
+  - 저질 콘텐츠
+  - 의미 없는 영상 모음
+  - AI 이상한 캐릭터
+  - 뇌절 영상
+  - 쓸데없이 중독되는 영상
+variants:
+- text: 브레인롯이 금지된 세상?!
+  note: 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/F-1sUYOtcwA
+  best: true
+  text_en: A world where 브레인롯 (brainrot) is banned?!
+  note_en: YouTube Shorts title
+- text: 브레인롯캐릭들이 엽기떡볶이 먹방을 한다면??
+  note: '유튜브 쇼츠 제목: 이탈리안 브레인롯 캐릭터 먹방'
+  src: https://www.youtube.com/shorts/fB33MFhdUDA
+  text_en: What if 브레인롯 (brainrot) characters did a spicy tteokbokki mukbang??
+  note_en: 'YouTube Shorts title: Italian brainrot characters eating'
+- text: Brainrot ahh textbook 😭🙏
+  note: '유튜브 쇼츠 제목: 교과서에 실린 브레인롯 밈'
+  src: https://www.youtube.com/shorts/yEVCm6ibRYI
+  note_en: 'YouTube Shorts title: a brainrot meme in a textbook'
+- text: Grading Chad's Brainrot Test🗿
+  note: 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/nGBW9r_ipwc
+  note_en: YouTube Shorts title

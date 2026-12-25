@@ -1,0 +1,111 @@
+id: appa-himnaeseyo
+name:
+  ko: 아빠 힘내세요
+  en: Cheer up, Dad (Children's Song)
+aliases:
+- BC카드 아빠 힘내세요
+- 아빠 힘내세요 동요
+kind: sound
+origin:
+  region: kr
+  source: 권연순 작사·한수성 작곡 〈아빠 힘내세요〉 (1997) / BC카드 광고 (2004)
+  year: 2004
+  who: 권연순·한수성
+  line: 아빠 힘내세요
+  look: 남매로 나온 어린 모델들이 노래를 부르던 2004년 BC카드 TV 광고
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%84%EB%B9%A0%20%ED%9E%98%EB%82%B4%EC%84%B8%EC%9A%94
+  src2: https://www.joongang.co.kr/article/425286
+fetch:
+  query:
+  - BC카드 아빠 힘내세요 광고
+  urls:
+  - url: https://www.youtube.com/watch?v=j0ocGiXBkpE
+    start: '0:00.2'
+    end: '0:06.5'
+    note: 2004년 BC카드 광고에서 남매가 '아빠 힘내세요'를 부르는 장면
+  local: null
+meaning: 지친 가족이나 주변을 순수하고 짠하게 응원하는 국민 동요
+explain: 1997년 제15회 MBC 창작동요제 입선곡으로 권연순이 노랫말을, 한수성이 곡을 썼다. 외환 위기 때 아버지를 위로하는 노래로 알려졌고 2004년 BC카드 광고에 쓰이며 더 유명해졌다.
+  지친 가족이나 동료를 짠하면서도 유쾌하게 응원할 때 쓴다.
+meaning_en: A 1997 Korean children's song that surged in popularity via a 2004 BC Card commercial, used for earnest
+  or humorous encouragement to weary people.
+emotion:
+- 응원
+- 위로
+- 짠함
+- 가족
+use_when:
+- 야근하고 귀가한 부모님이나 배우자에게 애교 섞어 응원할 때
+- 알바 겹친 날 친구에게 커피를 건네며 장난스럽게 힘을 줄 때
+- 지갑이 얇아진 월말에 스스로를 토닥이며 웃어넘길 때
+- 주말에도 집안일과 육아로 쉴 틈 없는 모습을 담을 때
+use_when_en:
+- When playfully cheering up a parent or spouse coming home after overtime
+- When handing a coffee to a friend juggling back-to-back part-time shifts
+- When laughing through a tight budget at the end of the month
+- When showing nonstop weekend chores and parenting
+avoid:
+- 광고나 상업 영상에 음원 그대로 깔기
+- 실제로 크게 낙심한 사람에게 비아냥조로 부르기
+avoid_en:
+- Using the original recording inside commercial videos without licensing
+- Singing it sarcastically to someone who is genuinely distressed
+swap:
+  keep:
+  - 밝고 순수한 동요 가락
+  change:
+  - 힘내라고 부르는 대상
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 지친 표정을 보여 주는 2~3초 구간에 짧게 얹고, 곡 저작권과 음원 사용 범위를 먼저 확인한다.
+  example:
+    situation: 주말 특근 끝나고 어깨가 축 처진 팀장님을 볼 때
+    text: 팀장님 힘내세요
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 저작권이 보호되는 창작 동요이자 기업 광고 삽입 음원이라 소리 파일 사용 시 허락이 필요해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 권연순
+  - 한수성
+  works:
+  - 아빠 힘내세요
+  - BC카드 광고
+  situations:
+  - 응원
+  - 퇴근
+  - 가족
+  - 짠함
+  see:
+  - 남매 아이
+  - 신용카드 광고
+  - 현관 앞 아빠
+  topic:
+  - 광고
+  - 노래
+  - 가족
+  - 회사
+  from:
+  - 아빠 힘내세요
+  - BC카드
+  find:
+  - BC카드 동요 광고
+  - MBC 창작동요제 아빠
+  - 아빠 응원 동요
+  - 퇴근길 짠한 노래

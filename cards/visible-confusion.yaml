@@ -1,0 +1,133 @@
+id: visible-confusion
+name:
+  ko: '[visible confusion]'
+  en: Visible Confusion
+aliases:
+- 오비완 혼란
+- Visible Confusion
+- Obi-Wan confused
+- 프리퀄 밈 혼란 오비완
+kind: image
+origin:
+  region: global
+  source: 스타워즈 에피소드 2
+  year: 2019
+  who: 오비완 케노비
+  line: '[visible confusion]'
+  look: 오비완이 당황한 얼굴, 아래 노란 자막 [visible confusion]
+  verified: checked
+  src: https://knowyourmeme.com/memes/visible-confusion
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=fyQYuPiBZbI
+    start: '1:55.5'
+    end: '1:59.0'
+    note: 스타워즈 에피소드 2 카미노 장면의 제3자 클립. 1:56~1:58.5에 오비완 클로즈업(흰 곡선 배경)이 나오며 GIPHY 짤과 같은 컷.
+  - url: https://media.giphy.com/media/1X7lCRp8iE0yrdZvwd/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Confused Confusion GIF'
+  local: null
+template:
+  url: https://i.imgflip.com/2hwufo.jpg
+  page: https://imgflip.com/memetemplate/151018260/Visible-Confusion
+  file: cache/_templates/visible-confusion.jpg
+  size:
+  - 1626
+  - 787
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: imgflip 고화질 공식 틀(고유 노란 자막 [visible confusion] 포함). 위에 상황 띠 글자
+meaning: 이해가 안 돼 대놓고 당황
+explain: 〈스타워즈 에피소드 2〉의 오비완이 당황한 얼굴에 노란 자막 '[visible confusion]'을 붙인 짤. 말이 이해되지 않아 대놓고 당황할 때 쓴다.
+meaning_en: Openly confused because you don't understand.
+emotion:
+- 혼란
+- 당황
+use_when:
+- 말이 이해 안 될 때
+- 교수님 설명이 하나도 이해 안 돼서 표정에 다 드러날 때
+- 친구가 갑자기 외계어 같은 은어를 쏟아 낼 때
+- 회의에서 아무도 안 알려 준 약어가 튀어나올 때
+use_when_en:
+- When what they said makes no sense
+- When the professor's explanation leaves you visibly lost
+- When a friend suddenly uses slang you do not understand
+- When an unexplained acronym pops up in a meeting
+avoid:
+- 옛날 밈인데 새 밈처럼 소개하기
+- 영화 이미지를 크게 오래 쓰기(저작권)
+- 노란 괄호 자막 없이 쓰기
+avoid_en:
+- Presenting this dated meme as if it were new
+- Using the movie image large and long (copyright)
+- Without the yellow bracket caption
+swap:
+  keep:
+  - 노란 괄호 자막
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2초. 말이 이해 안 되는 컷에 오비완 짤과 노란 괄호 자막을 박 첫머리에 올린다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권이 있어요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 오비완 케노비(이완 맥그리거)
+  works:
+  - '스타워즈: 에피소드 2 – 클론의 습격(2002)'
+  - r/prequelmemes
+  - Descriptive Noise 밈 계열
+  situations:
+  - 당황
+  - 상황 파악 안 됨
+  - 혼란
+  - 이해 불가
+  - 프리퀄 밈
+  - 리액션 이미지
+  see:
+  - 남자
+  - 당황한 얼굴
+  - 노란 자막
+  topic:
+  - 영화
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 스타워즈
+  find:
+  - 당황한 오비완
+  - 대놓고 당황
+  - 이해 안 된다 짤
+  - 노란 자막 당황
+  - 혼란한 표정
+  - 멘붕 자막
+  - 당황 표시
+  - 영화 속 당황
+variants:
+- text: '[visible confusion]'
+  note: 대괄호 안에 자막을 다는 표준 꼴
+  src: https://knowyourmeme.com/memes/visible-confusion
+  use: false
+- text: When you're just trying to make your first post, but you realize that this subreddit is being overrun with
+    post of muscular men
+  note: 2018-02-03 레딧 게시물(추천 2.2만)
+  src: https://knowyourmeme.com/memes/visible-confusion
+  note_en: 2018-02-03 Reddit post (22K upvotes)

@@ -1,0 +1,121 @@
+id: lee-gwangsu-bubble
+name:
+  ko: 이광수 버블 (월 5천 원에 카톡하는 법)
+  en: Lee Kwang-soo's Bubble (5,000 won a month to get his DMs)
+aliases:
+- 이광수 버블
+- 광수 버블
+- 이광수 버블 구독
+- 광수한테 돈 5천원 쓸 수 없어
+- 이광수 버블이야?
+kind: line
+origin:
+  region: kr
+  source: 배우 이광수 팬 소통 플랫폼 '버블' 개설(2026-10-01) + 유재석 뜬뜬·틈만나면 발언
+  year: 2026
+  who: 이광수 / 유재석(발언)
+  line: 광수한테 돈 5천원씩 쓸 수 없어요
+  look: 예능 속 유재석이 '점심 한 끼가 1만 원인데 버블을 5천 원이나 받아?' 하고 발끈하는 장면. 이광수가 쉴 새 없이 보내는 폭탄 메시지 캡처가 밈 소재.
+  verified: web
+  src: https://biz.chosun.com/entertainment/enter_general/2026/10/05/MYZDOYTEMM3TAZJSHEYDAMJYMQ/
+  src2: https://www.insight.co.kr/news/578535
+fetch:
+  query:
+  - 이광수 버블
+  - 유재석 이광수 버블 5천원
+  urls: []
+  local: null
+meaning: 알림 폭탄과 구독료를 이광수 버블에 빗댄 농담
+explain: 2026년 10월 배우 이광수가 팬 소통 앱 '버블'을 열자, 유재석이 방송에서 광수에게 5천 원씩 쓸 수 없다고 선을 그어 화제가 됐다. 이광수는 메시지를 쉴 새 없이 보냈다. 누가
+  톡을 연달아 쏟아낼 때 쓴다.
+meaning_en: A joke comparing nonstop messages, and a 5,000-won fee, to actor Lee Kwang-soo's 'Bubble' fan app.
+emotion:
+- 웃김
+- 물가 체감
+- 알림 폭탄
+use_when:
+- 친구가 여행 사진 설명을 톡 서른 개로 나눠 보낼 때
+- 수업 끝나고 폰을 켰더니 엄마 메시지가 끝없이 쌓여 있을 때
+- 연애를 시작한 친구가 점심 메뉴까지 실시간 중계할 때
+- 구독료 5천 원 결제 문자를 보고 학식 값과 비교할 때
+use_when_en:
+- When a friend splits a trip story into thirty texts
+- When you check your phone after class and Mom's messages pile up
+- When a newly dating friend live-reports even lunch
+- When you compare a 5,000 won subscription with a cafeteria meal
+avoid:
+- 특정 연예인을 조롱하는 구도
+avoid_en:
+- A setup that mocks a specific celebrity
+swap:
+  keep:
+  - '''버블'' = 월 5천 원 구독, 폭탄 메시지 상황'
+  change:
+  - 알림 보내는 사람(친구·교수님 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 직접 만든 알림창을 빠르게 쌓아 올린 뒤, 마지막에 '5천 원' 글자를 크게 띄운다.
+  example:
+    situation: 단톡 알림 99+
+    text: 이광수 버블이야?
+    situation_en: 99+ group chat alerts
+    text_en: is this Lee Kwang-soo's Bubble?
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-10
+risk:
+  level: mid
+  note: 실제 연예인 이름과 방송 장면을 쓰면 초상권과 저작권 문제가 생길 수 있어요. 문구와 직접 만든 알림 캡처로 만드세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이광수
+  - 유재석
+  works:
+  - 버블
+  - 핑계고(뜬뜬)
+  - 틈만나면,
+  situations:
+  - 구독료
+  - 물가
+  - 알림
+  - 카톡
+  - 폭탄 메시지
+  see:
+  - 휴대폰
+  - 카톡 알림
+  - 점심 식사
+  topic:
+  - 스마트폰·메신저
+  - 예능
+  - 돈
+  from:
+  - 핑계고
+  - 틈만나면
+  - 버블
+  find:
+  - 월 5천원 구독
+  - 알림 폭탄
+  - 팬 메시지 구독
+  - 카톡 알림 쉴 새 없이
+  - 구독료 물가 개그
+  - 점심값 비교
+  - 메시지 폭탄 상황
+  - 유재석 발끈
+variants:
+- text: 너 오늘 왜 이렇게 카톡 많이 보내? 이광수 버블이야?
+  note: 뉴스레터 트렌드어워드에 실린 예(2026-10-20 호)
+  src: https://maily.so/trendaword/posts/l1zq1vjjr5x
+  best: true
+  text_en: Why so many KakaoTalk messages today? Are you 이광수 버블 (Lee Kwang-soo's Bubble)?
+  note_en: Trend Award usage (2026-10-20 issue)

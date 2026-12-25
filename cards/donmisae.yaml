@@ -1,0 +1,110 @@
+id: donmisae
+name:
+  ko: 돈미새
+  en: Donmisae (money-obsessed person)
+aliases:
+- 돈에 미친 새끼
+kind: line
+origin:
+  region: kr
+  source: 인터넷 방송인 룩삼의 방송에서 시작된 신조어
+  year: null
+  who: 룩삼(인터넷 방송인)
+  line: 돈미새
+  look: 돈만 밝히는 행동에 장난이나 비꼼으로 붙이는 짧은 댓글·자막
+  verified: web
+  src: https://namu.wiki/w/%EB%8F%88%EB%AF%B8%EC%83%88
+  src2: https://www.a-ha.io/questions/45f67257c0e521a587b5148881807e4d
+fetch:
+  query:
+  - 돈미새 뜻
+  - 돈미새 유래 룩삼
+  urls: []
+  local: null
+meaning: 돈과 이익에만 지나치게 집착하는 사람
+explain: '''돈에 미친 새끼''를 줄인 비속어로, 인터넷 방송인 룩삼의 방송에서 유행하기 시작했다. 먼저 쓰이던 ''자낳괴''처럼 뭐든 돈을 기준으로 따지는 사람을 가리킨다. 친구끼리 놀리거나
+  지나치게 돈만 밝히는 모습을 꼬집을 때 쓴다.'
+meaning_en: A blunt Korean slang abbreviation ('crazy-for-money bastard') popularized by streamer LookSam, used
+  to tease or criticize someone who judges everything solely by money.
+emotion:
+- 비꼼
+- 장난
+- 어이없음
+- 경계
+use_when:
+- 게임에서 팀 승리보다 자기 골드 챙기기에만 열을 올리는 친구를 놀릴 때
+- 휴일 근무는 시키면서 수당 얘기는 쏙 빼는 상사를 떠올릴 때
+- 오래 못 본 지인이 안부도 없이 곧바로 투자 상품부터 권할 때
+- 구독자 반응보다 광고 단가만 따지는 장면이 우스꽝스럽게 보일 때
+use_when_en:
+- When teasing a gamer friend who chases coins instead of helping the team win
+- When complaining about a boss who asks for weekend work without overtime pay
+- When an old acquaintance skips hello and pitches an investment right away
+- When poking fun at a creator who clearly only cares about ad payouts
+avoid:
+- 아이들이 보는 콘텐츠나 공공기관 홍보물
+- 실제 인물이나 가게를 향해 악의적으로 퍼뜨리는 비방 댓글
+avoid_en:
+- Family-friendly videos or public-sector campaigns
+- Maliciously labeling real individuals or businesses online
+swap:
+  keep:
+  - 돈만 따진다는 강한 풍자·농담 뉘앙스
+  change:
+  - 앞 글자(돈)를 다른 관심 대상으로 바꾸는 말투
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 욕설 유래가 있으므로 가벼운 예능 자막에선 표정을 풀고 계산기 효과음 정도로만 받쳐 웃음 포인트로 쓴다.
+  example:
+    situation: 친구가 더치페이 10원까지 칼같이 청구할 때
+    text: 진짜 대단한 돈미새네
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 원래 뜻에 '돈에 미친 새끼'라는 욕설이 들어간 비속어예요. 장난이 아닌 상대나 공식 채널에 쓰면 거칠고 모욕적으로 들릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 룩삼
+  works: []
+  situations:
+  - 돈 집착
+  - 놀림
+  - 장난
+  - 자본주의
+  see:
+  - 돈다발
+  - 계산기
+  - 지갑
+  - 영수증
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 돈
+  from:
+  - 트위치
+  - 룩삼
+  find:
+  - 돈만 밝히는 사람 신조어
+  - 자낳괴 비슷한 요즘 말
+  - 룩삼 유행어
+  - 미새 시리즈 뜻
+  - 돈에 미친 줄임말
+variants:
+- text: 시미새
+  note: 돈보다 시청자를 좋아한다는 룩삼의 방송 농담에서 파생된 말
+  src: https://namu.wiki/w/%EB%8F%88%EB%AF%B8%EC%83%88
+  text_en: Simisae (viewer-obsessed)
+  note_en: Spin-off coined from LookSam's joke about loving viewers over money

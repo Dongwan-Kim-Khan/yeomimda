@@ -1,0 +1,117 @@
+id: sonjeol
+name:
+  ko: 손절
+  en: Sonjeol (cutting ties to limit loss)
+aliases:
+- 손절하다
+- 손절치다
+- 손절매
+kind: line
+origin:
+  region: kr
+  source: 주식 용어 손절매(損切賣)에서 파생된 인터넷 신조어
+  year: null
+  who: null
+  line: 손절
+  look: 관계나 습관을 단칼에 끊겠다는 뜻의 자막·말풍선
+  verified: web
+  src: https://namu.wiki/w/%EC%86%90%EC%A0%88%EB%A7%A4
+  src2: http://topclass.chosun.com/news/articleView.html?idxno=10544
+fetch:
+  query:
+  - 손절 뜻
+  - 손절 유래 손절매
+  urls: []
+  local: null
+meaning: 손해를 줄이기 위해 관계나 습관을 단호히 끊는 것
+explain: 주가가 더 내릴 것 같을 때 손해를 보고 파는 '손절매'를 줄인 말이다. 2000년대 주식 커뮤니티에서 쓰였고, 가상화폐에 관심이 몰리면서 일상으로 넘어왔다. 나를 피곤하게 하는 사람이나
+  끊고 싶은 습관·가게를 정리할 때 쓴다.
+meaning_en: Shortened from a stock-trading term for selling at a loss, now widely used in everyday Korean to mean
+  cutting off a toxic friend, bad habit, or disappointing brand.
+emotion:
+- 단호함
+- 후련함
+- 체념
+- 결단
+use_when:
+- 약속 시간을 매번 어기고 미안해하지 않는 지인과 거리를 둘 때
+- 밤늦게 야식 시켜 먹는 습관을 오늘부터 끊겠다고 다짐할 때
+- 가격만 오르고 양은 확 줄어든 단골 가게에 더 안 가기로 할 때
+- 팀플에서 계속 연락을 피하는 조원 몫을 기대지 않고 정리할 때
+use_when_en:
+- When you distance yourself from someone who constantly flakes without apology
+- When you swear off late-night takeout starting today
+- When you stop visiting a favorite diner after prices soar and portions shrink
+- When you stop relying on a group-project teammate who never replies
+avoid:
+- 심각한 갈등이나 이별 상담에서 상대 인격을 깎아내리는 말
+- 기업 공지나 공식 계약 해지 안내 문구
+avoid_en:
+- Personal attacks during serious relationship conflicts
+- Official business notices or contract termination letters
+swap:
+  keep:
+  - 더 잃기 전에 딱 끊는다는 뉘앙스
+  change:
+  - 끊어 내려는 사람·습관·대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 가볍게 웃기려는 컷이라면 주식 차트가 뚝 떨어지는 그림이나 앱 삭제 화면 뒤에 '손절 완료' 자막을 붙인다.
+  example:
+    situation: 매일 새벽까지 보던 숏폼 앱을 지우면서
+    text: 알고리즘이랑 오늘부로 손절한다
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 일상적인 신조어라 편하게 쓸 수 있지만, 특정 개인을 공개적으로 저격하며 붙이면 갈등이 커질 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 절교
+  - 관계 정리
+  - 습관 끊기
+  - 결심
+  see:
+  - 차단 화면
+  - 카톡
+  - 가위
+  - 단칼
+  topic:
+  - 줄임말·신조어
+  - 경제·주식
+  - 친구
+  - 인터넷 문화
+  from:
+  - 주식 용어
+  find:
+  - 관계 끊는 신조어
+  - 주식에서 온 절교 말
+  - 연락 끊다 인터넷 말
+  - 손절매 줄임말
+  - 인간관계 정리 표현
+variants:
+- text: 담배랑 이제 손절한다
+  note: 톱클래스 기사에서 소개된 나쁜 습관 끊기 용례
+  src: http://topclass.chosun.com/news/articleView.html?idxno=10544
+  text_en: I'm cutting ties with cigarettes now
+  note_en: Everyday usage example quoted in a TopClass column
+- text: 익절
+  note: 반대로 이익을 남기고 파는 투자 용어에서 온 짝 표현
+  src: https://namu.wiki/w/%EC%86%90%EC%A0%88%EB%A7%A4
+  text_en: Ikjeol (taking profit)
+  note_en: Opposite trading term

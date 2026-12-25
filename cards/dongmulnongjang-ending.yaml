@@ -1,0 +1,103 @@
+id: dongmulnongjang-ending
+name:
+  ko: 동물농장 엔딩
+  en: Animal Farm Ending
+aliases:
+- 동물농장 엔딩 멘트
+- 오래오래 행복하게 살아야 한다
+- 동물농장 엔딩 드립
+kind: line
+origin:
+  region: kr
+  source: TV 동물농장 (SBS 시사교양)
+  year: null
+  who: 성우 내레이션(안지환·남도형)
+  line: 오래오래 행복하게 살아야 한다
+  look: 에피소드 마지막에 동물과 보호자의 평온한 모습 위로 따뜻한 마무리 내레이션이 흐르는 구도
+  verified: web
+  src: https://namu.wiki/w/TV%20%EB%8F%99%EB%AC%BC%EB%86%8D%EC%9E%A5
+  src2: https://v.daum.net/v/z3kV0OLKlf
+fetch:
+  query:
+  - 동물농장 엔딩 멘트
+  - 오래오래 행복하게 살아야 한다
+  urls: []
+  local: null
+meaning: 어떤 대상에게 따뜻한 마무리 덕담을 건네는 방송식 엔딩 말투
+explain: SBS 〈TV 동물농장〉이 편 끝에 출연 동물의 행복을 빌며 '오래오래 행복하게 살아야 한다'고 하던 내레이션에서 나왔다. 동물이 아닌 화제의 인물 소식에도 댓글로 달리며, 누군가의 앞날을
+  방송처럼 훈훈하게 빌어 줄 때 쓴다.
+meaning_en: A warm, TV-show-style closing line borrowed from SBS's 'TV Animal Farm', wishing someone a long, happy
+  life.
+emotion:
+- 훈훈함
+- 과장
+- 드립
+use_when:
+- 밤새 고장 났던 자취방 와이파이가 겨우 고쳐졌을 때
+- 사고만 치던 동아리의 막내 기수가 무사히 발표를 끝냈을 때
+- 팀원이 게임에서 크게 말린 뒤 마지막 판에 캐리하고 퇴장할 때
+- 친구 연애 썰이 우여곡절 끝에 해피엔딩으로 마무리됐을 때
+use_when_en:
+- When the dorm Wi-Fi that broke all night finally comes back
+- When the club's clumsiest junior finishes a presentation cleanly
+- When a teammate feeds all game then carries the final round
+- When a friend's messy dating story wraps up happily
+avoid:
+- 실제 사별·사고 소식에 가볍게 붙이는 댓글
+- 방송사 실제 내레이션 음원을 허락 없이 상업 영상에 쓰기
+avoid_en:
+- Dropping it lightly under real bereavement or accident posts
+- Using the actual broadcast narration audio in commercial videos without permission
+swap:
+  keep:
+  - '"오래오래 행복하게/건강해야 한다" 끝맺음 말투'
+  change:
+  - 앞에 부르는 대상 이름과 소원 내용
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 영상 끝 2~3초에 자막과 따뜻한 내레이션 톤으로 얹는다.
+  example:
+    situation: 겨우 살아난 내 노트북을 덮으며
+    text: 앞으로는 충전기 잘 꽂고 오래오래 버텨야 한다~
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 말투만 자막이나 글로 쓰는 건 괜찮지만, 방송 화면이나 성우 음원은 SBS에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - TV 동물농장
+  situations:
+  - 마무리
+  - 덕담
+  - 해피엔딩
+  - 동정
+  - 유머
+  see:
+  - 엔딩 자막
+  - 내레이션
+  - 동물
+  topic:
+  - 예능
+  - 말투·대사
+  from:
+  - TV 동물농장
+  find:
+  - 오래오래 행복하게 살아야 한다
+  - 일요일 아침 동물 프로그램 마무리 멘트
+  - 갑자기 감동적으로 끝내는 엔딩
+  - 동물농장 성우 말투 드립

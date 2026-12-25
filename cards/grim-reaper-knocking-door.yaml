@@ -1,0 +1,163 @@
+id: grim-reaper-knocking-door
+name:
+  ko: 문 두드리는 사신
+  en: Death Knocking on Doors
+aliases:
+- Grim Reaper Knocking Door
+- 사신 도장깨기 짤
+- 다음 차례 사신
+kind: image
+origin:
+  region: global
+  source: Taringa 게시물 (xelha999, 2013)
+  year: 2013
+  who: 저승사자(Grim Reaper)
+  line: null
+  look: 왼쪽의 열려 있고 피가 흐르는 문들을 지나 맨 오른쪽 닫힌 문을 두드리는 사신 일러스트.
+  verified: web
+  src: https://knowyourmeme.com/memes/death-knocking-on-doors
+  src2: https://imgflip.com/meme/104893621/Grim-Reaper-Knocking-Door
+fetch:
+  query:
+  - Grim Reaper knocking door template
+  - 문 두드리는 사신 짤
+  urls:
+  - url: https://imgflip.com/meme/104893621/Grim-Reaper-Knocking-Door
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/3afsd7.png
+  page: https://imgflip.com/meme/104893621/Grim-Reaper-Knocking-Door
+  file: cache/_templates/grim-reaper-knocking-door.png
+  size:
+  - 840
+  - 500
+  blank: true
+  animated: false
+  boxes:
+  - name: 사신 (변화·파괴자)
+    x: 0.67
+    y: 0.54
+    w: 0.14
+    h: 0.25
+    style: light
+    align: center
+    valign: middle
+  - name: 이미 당한 대상 1
+    x: 0.285
+    y: 0.28
+    w: 0.08
+    h: 0.36
+    style: dark
+    align: center
+    valign: middle
+  - name: 이미 당한 대상 2
+    x: 0.49
+    y: 0.24
+    w: 0.1
+    h: 0.44
+    style: dark
+    align: center
+    valign: middle
+  - name: 다음 차례 (닫힌 문)
+    x: 0.82
+    y: 0.19
+    w: 0.135
+    h: 0.33
+    style: dark
+    align: center
+    valign: middle
+  caption: null
+  note: 고화질 워터마크 없는 imgflip 빈 틀(3afsd7.png). 이전 사본은 작고 워터마크가 있어 교체.
+meaning: 하나씩 끝장내고 다음 차례를 찾아온 사신 짤
+explain: 2013년 타링가 게시물에 올라온 만화 그림이다. 사신이 피 흘리는 문들을 지나 아직 닫힌 다음 문을 두드린다. 무언가가 대상을 차례로 없애거나 대체하며 다가올 때 쓴다.
+meaning_en: The Grim Reaper finishing off one target after another and knocking on the next door
+emotion:
+- 긴장
+- 풍자
+- 공포
+- 유머
+use_when:
+- 인상된 물가가 커피와 김밥을 거쳐 학식을 노릴 때
+- 감기가 룸메이트들을 차례로 눕히고 내 방으로 올 때
+- 조별 발표 순서가 앞 조를 지나 우리 조에 닿을 때
+- 구독료 인상이 앱마다 번지다 마지막 앱에 올 때
+use_when_en:
+- When price hikes pass coffee and gimbap and reach the cafeteria
+- When a cold takes your roommates one by one and heads for you
+- When presentations work their way down to your team
+- When subscription price hikes spread to your last app
+avoid: []
+swap:
+  keep:
+  - 왼쪽 지난 문들과 오른쪽 노크 중인 다음 문 순서
+  change:
+  - 사신 라벨(파괴자/변화)
+  - 지나간 문들(이미 끝난 것)
+  - 오른쪽 문(다음 타깃)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 문마다 이름표를 붙여 왼쪽부터 하나씩 훑고, 마지막 닫힌 문에서 두드리는 소리 세 번을 넣는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 해외 커뮤니티에서 나온 만화 일러스트예요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 그 사신이 낫들고 문 두드리는 짤 곧 나오겠네
+  note: 디시 한국 여자아이돌 갤러리 글 제목. 그룹이 차례로 당하고 있다며 다음 차례를 꼽는 글
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kpopgirlgroup&no=1168758
+  best: true
+  text_en: The grim-reaper-knocking-on-the-door meme is coming soon
+  note_en: DC girl-group board post title
+- text: He's on a kill strike
+  note: 레딧 변형(윌 스미스·알라딘·유튜브 리와인드 문) 글 제목
+  src: https://knowyourmeme.com/memes/death-knocking-on-doors
+  note_en: Reddit variant title (Will Smith/Aladdin/Rewind door)
+- text: Knock knock, who's there? DEMOCRACY MADAFAQA!
+  note: 9GAG에 원본 만화가 올라온 글 제목
+  src: https://knowyourmeme.com/memes/death-knocking-on-doors
+  note_en: 9GAG post title with the original comic
+- text: (대충 사신이 문 두드리는 짤)
+  note: 디시 이세계아이돌 갤러리 글 제목. 본문은 '(대충 다시보기 하나씩 줄그어지는 짤)' — 다시보기가 차례로 내려가는 상황
+  src: https://gall.dcinside.com/mini/board/view/?id=isekaidol&no=789642
+  text_en: (insert grim reaper knocking on the door meme)
+  note_en: DC VTuber-idol board post title
+- text: 사신이 솦갤 문에 똑똑 두드리는 짤
+  note: 디시 소녀전선 갤러리 글 제목. 다른 게임 다음으로 우리 차례라는 뜻으로 '누가 만들어와라'고 씀
+  src: https://gall.dcinside.com/mgallery/board/view/?id=gfl2&no=3996859
+  text_en: The meme of the reaper knocking on our board's door
+  note_en: 'DC game board post title: ''our turn is next'''
+labels:
+  see:
+  - 사신
+  - 문
+  - 피
+  - 일러스트
+  topic:
+  - 영어권 밈
+  - 공포
+  - 인터넷 문화
+  find:
+  - 문 두드리는 사신
+  - 닫힌 문 앞 저승사자
+  - 차례로 정리하고 다음 차례
+  - 피 흐르는 문들
+  - 저승사자 일러스트
+  - 다음 타겟 찾아옴
+  - 순서대로 망하는 상황
+  - 죽음의 방문

@@ -1,0 +1,106 @@
+id: ending-yojeong
+name:
+  ko: 엔딩 요정
+  en: Ending Fairy
+aliases:
+- Ending fairy
+kind: format
+origin:
+  region: kr
+  source: K팝 음악 방송 (〈인기가요〉·〈프로듀스 101〉)
+  year: 2013
+  who: 시우민, 정채연
+  line: null
+  look: 무대가 끝난 직후 카메라가 한 멤버의 얼굴을 가까이 잡아 숨을 고르거나 포즈를 취하며 마무리하는 컷
+  verified: web
+  src: https://namu.wiki/w/%EC%97%94%EB%94%A9%EC%9A%94%EC%A0%95
+  src2: https://isplus.com/article/view/isp202508310179
+fetch:
+  query:
+  - 엔딩요정 유래
+  - 정채연 엔딩요정
+  - 시우민 엔딩요정
+  urls: []
+  local: null
+meaning: 무대 마지막 단독 클로즈업을 장식하는 멤버나 그 연출
+explain: 2013년 6월 9일 SBS 〈인기가요〉에서 엑소 시우민이 머리의 꽃가루를 터는 모습에 팬들이 붙인 말에서 시작됐고, 2016년 〈프로듀스 101〉 정채연의 〈다시 만난 세계〉 엔딩 컷으로
+  대중화됐다. 지금은 포즈나 소품으로 웃음을 주는 연출로도 쓰인다. 어떤 일이나 영상을 멋지게 끝낸 마지막 컷에 쓴다.
+meaning_en: A K-pop term for the member who gets the final close-up shot as a music show stage ends, now also used
+  jokingly for any dramatic closing pose.
+emotion:
+- 멋짐
+- 웃김
+- 마무리
+use_when:
+- 장기자랑이나 댄스 챌린지 끝에 카메라를 빤히 보며 숨 고를 때
+- 친구와 찍은 브이로그 마지막 장면을 아이돌 엔딩 샷처럼 꾸밀 때
+- 발표나 회의를 마친 뒤 의도적으로 진지한 표정으로 마무리할 때
+- 반려동물이 뛰놀다 카메라 앞을 딱 쳐다보며 멈췄을 때
+use_when_en:
+- When staring into the camera catching your breath after a dance challenge
+- When framing the last shot of a vlog with friends like a music show close-up
+- When holding an overly dramatic pose after finishing a presentation
+- When a pet stops zooming around and locks eyes with the camera
+avoid:
+- 음악방송 캡처 사진이나 방송 영상을 무단으로 상업용 편집에 넣는 일
+avoid_en:
+- Using unlicensed music show broadcast clips or screenshots in commercial edits
+swap:
+  keep:
+  - 마지막 정면 클로즈업
+  - 숨 고르는 표정이나 짧은 포즈
+  change:
+  - 인물이나 동물, 마무리 소품
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 끝에 2~3초 정면 클로즈업을 붙이고 천천히 줌인하며 이름 자막을 작게 띄운다.
+  example:
+    situation: 친구와 거실 청소 끝내고 땀 닦으며 카메라를 바라볼 때
+    text: 청소 끝, 오늘의 엔딩 요정
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 형식 자체를 직접 촬영해 패러디하는 건 괜찮지만 실제 음악 방송 엔딩 장면은 방송사에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 시우민
+  - 정채연
+  works:
+  - 인기가요
+  - 프로듀스 101
+  situations:
+  - 마무리
+  - 클로즈업
+  - 포즈
+  - 덕질
+  see:
+  - 얼굴 클로즈업
+  - 숨 몰아쉬는 표정
+  - 꽃가루
+  topic:
+  - 아이돌
+  - 덕질
+  - 예능
+  - 표정 짤
+  - 줄임말·신조어
+  from:
+  - 인기가요
+  - 프로듀스 101
+  find:
+  - 음악방송 마지막 단독샷
+  - 무대 끝 클로즈업 포즈
+  - 아이돌 숨 고르는 엔딩
+  - 프로듀스 정채연 엔딩

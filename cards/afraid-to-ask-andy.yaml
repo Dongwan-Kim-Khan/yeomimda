@@ -1,0 +1,123 @@
+id: afraid-to-ask-andy
+name:
+  ko: 이제 와서 물어보기 무서움 (앤디)
+  en: Afraid to Ask Andy
+aliases:
+- At this point I'm too afraid to ask
+- 크리스 프랫 앤디 짤
+kind: image
+origin:
+  region: global
+  source: 시트콤 Parks and Recreation 시즌 6 'A New Slogan'
+  year: 2014
+  who: Andy Dwyer (크리스 프랫 분)
+  line: '...and at this point I''m too afraid to ask.'
+  look: 조금 멍하고 겁먹은 눈으로 정면을 보는 수염 난 남자의 캡처, 위/아래 두 줄 자막 자리.
+  verified: web
+  src: https://knowyourmeme.com/memes/afraid-to-ask-andy
+  src2: https://imgflip.com/meme/Afraid-To-Ask-Andy
+fetch:
+  query:
+  - Afraid to Ask Andy template
+  - 이제 와서 물어보기 무서움 짤
+  urls:
+  - url: https://imgflip.com/meme/Afraid-To-Ask-Andy
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/emccr.jpg
+  page: https://imgflip.com/meme/Afraid-To-Ask-Andy
+  file: cache/_templates/afraid-to-ask-andy.jpg
+  size:
+  - 620
+  - 607
+  blank: true
+  animated: false
+  boxes:
+  - name: ~가 뭔지 아직도 모르지만
+    x: 0.04
+    y: 0.02
+    w: 0.92
+    h: 0.2
+    style: outline
+    align: center
+    valign: top
+  - name: 이제 와 물어보기 무섭다
+    x: 0.04
+    y: 0.75
+    w: 0.92
+    h: 0.23
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: imgflip 표준 빈 틀.
+meaning: 다 아는 것 같아 이제 와 묻기 민망할 때 쓰는 짤
+explain: 시트콤 〈Parks and Recreation〉의 앤디가 멍한 눈으로 정면을 보는 장면에 글을 얹은 짤이다. 뭔지 모르는데 이제는 무서워서 못 묻겠다는 문구가 붙는다. 남들은 다 아는
+  듯한 말이나 유행을 혼자만 모른 채 시간이 지나 버렸을 때 쓴다.
+meaning_en: For when everyone seems to know something you don't and it feels too late to ask.
+emotion:
+- 민망함
+- 불안
+- 공감
+- 웃김
+use_when:
+- 학기 내내 인사한 동기 이름을 아직도 모를 때
+- 회의에서 다들 쓰는 약어를 석 달째 뜻도 모르고 끄덕일 때
+- 친구들이 다 본 드라마 얘기에 아는 척 맞장구치고 있을 때
+- 알바 첫날 들은 메뉴 줄임말을 한 달 뒤에도 못 알아들을 때
+use_when_en:
+- When you still don't know the name of a classmate you've greeted all semester
+- When you've nodded at the same office acronym for three months
+- When you play along as friends discuss a show you never watched
+- When a month into a job you still don't get the menu shorthand
+avoid: []
+swap:
+  keep:
+  - 눈치 보는 표정과 '이제 와서 물어보기 무섭다' 펀치라인
+  change:
+  - 위 칸(모르지만 넘겨 온 개념·용어)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 다들 아는 말이 나오는 컷 뒤에 짤을 2초 띄우고 위에는 그 말을, 아래에는 '이제 못 물어보겠음'을 적는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 시트콤 장면이라 저작권은 NBC에 있어요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 이제와서 물어보기에는 너무 늦은 질문이다...
+  note: 루리웹 유머 게시판 댓글
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/76990350
+  best: true
+  text_en: It's a question that's too late to ask at this point...
+  note_en: Ruliweb humor board comment (Andy image unconfirmed)
+labels:
+  see:
+  - 수염 난 남자
+  - 멍한 표정
+  topic:
+  - 표정 짤
+  - 영어권 밈
+  - 인터넷 문화
+  find:
+  - 이제 와서 물어보기 민망
+  - 혼자만 모르는 상황
+  - 겁먹은 눈 남자
+  - 다들 아는데 나만 모를 때
+  - 멍한 얼굴 짤
+  - 물어보기 무서움

@@ -1,0 +1,120 @@
+id: millennial-pr-vs-genz
+name:
+  ko: 밀레니얼 PR팀 vs 젠지 소셜팀
+  en: null
+aliases:
+- 밀레니얼 vs 젠지
+- Millennial PR Team vs Gen Z Social Team
+- it's giving clean
+- 밀레니얼 PR팀 젠지 소셜팀
+kind: format
+origin:
+  region: global
+  source: 타이드 등 해외 브랜드 계정의 비교 게시물(2026년 4월 말)
+  note: 6월에는 국내로도 퍼졌고, 유행어를 억지로 쓰면 오히려 어색해진다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/50
+fetch:
+  query:
+  - 밀레니얼 PR팀 vs 젠지 소셜팀
+  urls:
+  - url: https://www.youtube.com/watch?v=rdPtQPqMGhY
+    start: '0:12.0'
+    end: '0:27.0'
+    note: Know Your Meme — 이 포맷을 해설한 52초 쇼츠(2026-05-21).
+  local: null
+meaning: 같은 홍보를 두 세대 말투로 나란히 보여 주기
+explain: 화면을 둘로 나눠 한쪽은 길고 공손한 설명을, 다른 쪽은 짧은 유행어 한 줄을 적는다. 2026년 4월 말 세제 브랜드 타이드 게시물을 비롯해 여러 회사 계정에서 번졌고, 말투 차이를
+  웃음거리로 삼을 때 쓴다.
+meaning_en: 'Comparison meme: a Millennial PR team presents a product long and polite, a Gen Z social team with
+  short slang and emoji.'
+emotion:
+- 세대차
+- 유머
+use_when:
+- 동아리 모집 글을 회장 말투와 신입 말투로 나눠 쓸 때
+- 가게 신메뉴를 사장님과 알바생이 각각 소개할 때
+- 부모님 카톡과 내 카톡으로 같은 안부를 전할 때
+- 교수님 공지를 과 단톡방 말투로 옮길 때
+use_when_en:
+- When the club president and a freshman write the same ad
+- When the owner and the part-timer each pitch the new menu
+- When your parents and you text the same greeting
+- When you translate the professor's notice into group chat speak
+avoid:
+- 두 세대 중 한쪽을 비하하는 쪽으로 쓰기
+- 말투 대조 없이 한 문장만 쓰기
+- 글자가 길어서 한눈에 안 읽히기
+avoid_en:
+- Putting down one of the two generations
+- A single sentence with no contrast in speech styles
+- Text too long to read at a glance
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 왼쪽 긴 글이 끝까지 올라가게 둔 뒤 오른쪽 한 줄을 효과음과 함께 뚝 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-5
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 타이드(Tide)
+  - 아메리칸 익스프레스 골드카드
+  - 웬디스
+  - 배스킨라빈스
+  - 펫코
+  situations:
+  - 세대 차이
+  - 브랜드 SNS
+  - 공식 문구 vs 속마음
+  - 장황함 vs 간결
+  - 마케팅
+  - 젠지 말투
+  - 분할 화면
+  see:
+  - 공지문
+  - 이모지
+  topic:
+  - 광고
+  - 인터넷 문화
+  - 비교·대결
+  from:
+  - 타이드
+  - 웬디스
+  - 배스킨라빈스
+  find:
+  - 세대별 말투 비교
+  - 길고 정중한 글 vs 짧은 글
+  - 브랜드 공지 패러디
+  - 슬랭과 이모지
+  - 같은 공지 두 가지
+  - 밀레니얼과 젠지
+  - 홍보팀 말투
+  - SNS 담당자 비교
+variants:
+- text: It's gas.
+  note: 파리바게뜨 케이크 비교 게시물의 젠지 쪽 문구
+  text_en: It's gas.
+  note_en: Gen Z side of a Paris Baguette cake comparison post
+  src: https://www.hankookilbo.com/news/article/A2026061014190000970
+  best: true

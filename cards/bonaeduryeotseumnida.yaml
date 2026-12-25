@@ -1,0 +1,111 @@
+id: bonaeduryeotseumnida
+name:
+  ko: 보내드렸습니다^^
+  en: Sent it to you ^^ (prank reply)
+aliases:
+- 보내드렸습니다
+- 네 알려드렸습니다^^
+- 잘 받았습니다^^
+- X0분 뒤에 메일 확인해 보세요
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 GTA 갤러리의 한 고정닉이 달던 댓글(2005~2013)
+  year: 2005
+  who: Wu Zi Mu (GTA 갤러리)
+  line: 보내드렸습니다^^
+  look: 자료·출처·링크를 구걸하거나 묻는 댓글 아래 아무것도 안 보내고 '보내드렸습니다^^'만 달랑 다는 눈웃음 댓글.
+  verified: web
+  src: https://namu.wiki/w/%EB%B3%B4%EB%82%B4%EB%93%9C%EB%A0%B8%EC%8A%B5%EB%8B%88%EB%8B%A4
+  src2: https://kin.naver.com/qna/detail.nhn?d1id=2&dirId=20313&docId=273288010
+fetch:
+  query:
+  - 보내드렸습니다 밈 유래
+  - Wu Zi Mu 보내드렸습니다
+  urls: []
+  local: null
+meaning: 아무것도 안 보내고 '보냈다'고 낚는 댓글
+explain: 디시인사이드 GTA 갤러리의 한 고정닉이 요청 글마다 똑같이 달던 말에서 나왔다고 한다. 메일로 보내 달라는 글에 이 댓글만 남기고 실제로는 아무것도 안 보내는 게 핵심이다. 무리한 부탁을
+  능청스럽게 넘기거나 상대를 골탕 먹일 때 쓴다.
+meaning_en: '''Sent it ^^'' - a comment prank that claims to have sent something without sending anything.'
+emotion:
+- 장난
+- 낚시
+- 능청
+- 어이없음
+use_when:
+- 과제 파일 좀 보내 달라는 말을 웃으며 넘길 때
+- 동생이 용돈을 보내 달라고 조를 때
+- 친구가 맛집 링크를 또 달라고 해서 장난칠 때
+- 조별 과제 마감 직전 자료 냈다고 우기며 버틸 때
+use_when_en:
+- When you laugh off a request to send your assignment
+- When your little sibling begs you to send pocket money
+- When a friend asks for that restaurant link yet again
+- When you insist you submitted your part right before the deadline
+avoid: []
+swap:
+  keep:
+  - 존댓말+'^^' 능청스러운 톤
+  change:
+  - 동사(알려드렸습니다, 보내드렸습니다, 잘 받았습니다)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 자료를 달라는 댓글 화면 아래에 '보내드렸습니다^^' 답글만 톡 올리고 소리 없이 1.5초 멈춘다.
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: '''system32 폴더 삭제'' 같은 컴퓨터를 망가뜨리는 악성 낚시는 절대 쓰지 마세요.'
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 보내드렸습니다. 재밌게 하세요.
+  note: GTA 갤러리 고정닉 Wu Zi Mu의 원조 리플.
+  src: https://namu.wiki/w/%EB%B3%B4%EB%82%B4%EB%93%9C%EB%A0%B8%EC%8A%B5%EB%8B%88%EB%8B%A4
+  use: false
+- text: 잘 받았습니다^^
+  note: 드립을 아는 사람이 받아칠 때 다는 맞장구 대댓글.
+  src: https://namu.wiki/w/%EB%B3%B4%EB%82%B4%EB%93%9C%EB%A0%B8%EC%8A%B5%EB%8B%88%EB%8B%A4
+  best: true
+  text_en: Got it, thanks ^^
+  note_en: Reply by someone who gets the joke and plays along
+- text: 네~알려드렸습니다^^ / 네 보내드렸습니다~
+  note: 카카오팟·유튜브·트위치 출처 질문으로 확장된 변형.
+  src: https://namu.wiki/w/%EB%B3%B4%EB%82%B4%EB%93%9C%EB%A0%B8%EC%8A%B5%EB%8B%88%EB%8B%A4
+  text_en: Yes~ I told you ^^ / Yes, I sent it to you~
+  note_en: Variant spread to source questions on KakaoPot, YouTube, Twitch
+- text: X0분 뒤에 메일 확인해 보세요
+  note: 닌텐도 DS·PSP 갤러리 진화형 낚시 댓글.
+  src: https://namu.wiki/w/%EB%B3%B4%EB%82%B4%EB%93%9C%EB%A0%B8%EC%8A%B5%EB%8B%88%EB%8B%A4
+  text_en: Check your email in X0 minutes
+  note_en: evolved prank comment from Nintendo DS/PSP galleries
+- text: 오버워치 선물좀 (지식iN 침투 사례)
+  note: 나무위키가 네이버 지식iN 확산 예시로 인용한 질문글.
+  src: https://kin.naver.com/qna/detail.nhn?d1id=2&dirId=20313&docId=273288010
+  use: false
+labels:
+  see:
+  - 눈웃음
+  - 댓글
+  topic:
+  - 인터넷 문화
+  - 말투·대사
+  - 컴퓨터·개발
+  find:
+  - 보냈다고 거짓말
+  - 자료 달라는 댓글에 답
+  - 눈웃음 댓글
+  - 아무것도 안 보내고 답함
+  - 링크 달라 하면
+  - 낚시 댓글

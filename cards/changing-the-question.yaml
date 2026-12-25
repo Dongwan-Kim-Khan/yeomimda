@@ -1,0 +1,123 @@
+id: changing-the-question
+name:
+  ko: Changing the Question
+  en: null
+aliases:
+- 질문 바꾸기
+- 질문 바꾸기 밈
+- 인터뷰 더빙 밈
+- 동료 질문 바꾸기
+- 더빙밈
+kind: format
+origin:
+  region: global
+  source: 무난한 질문과 차분한 답을 찍은 뒤 질문 음성만 황당한 내용으로 바꾸는 편집 포맷
+  note: 당사자를 비하하거나 심한 오해를 살 질문은 피하는 것이 좋다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/131
+fetch:
+  query:
+  - Changing the Question
+  urls:
+  - url: https://www.youtube.com/watch?v=unGUSWqG7oM
+    start: '0:00.0'
+    end: '0:12.5'
+    note: '''We Changed the Questions to Make Our Coworkers Sound Crazy''(41초, 2026-07-16). 화면 하단에 엉뚱하게 바꾼 질문 자막을
+      띄우고 답변자의 평범한 답이 어긋나 보이게 하는 형식의 예시.'
+  local: null
+meaning: 답은 두고 질문만 황당하게 바꿔 치는 인터뷰 편집
+explain: 동료나 친구에게 평범한 것을 물어 차분한 답을 받은 다음, 편집할 때 질문 목소리만 이상한 내용으로 갈아 끼운다. 2026년 7월 틱톡에서 늘었다. 멀쩡하게 대답한 사람을 엉뚱한 사람으로
+  만들어 놀릴 때 쓴다.
+meaning_en: 'Dub meme: film a normal interview answer, then swap in a totally absurd question so the answer becomes
+  embarrassing.'
+emotion:
+- 황당
+- 더빙
+use_when:
+- 회사 동료의 점심 메뉴 답변을 고백처럼 바꿀 때
+- 친구의 진지한 대답에 황당한 질문을 붙여 놀 때
+- 가족에게 여행 후기를 묻고 질문만 바꿔 웃길 때
+- 동아리 소개 인터뷰를 상황극으로 비틀 때
+use_when_en:
+- When you turn a coworker's lunch answer into a confession
+- When you pin a ridiculous question on a friend's serious reply
+- When you swap the question after asking family about a trip
+- When you twist a club intro interview into a skit
+avoid:
+- 답변자의 동의 없이 질문을 바꿔 올리기
+- 답변자를 진짜로 곤란하게 하는 질문 더빙
+- 질문과 답이 어울리지 않아 웃음이 안 나는 경우
+avoid_en:
+- Posting a swapped question without the answerer's consent
+- Dubbing in a question that truly puts the answerer in trouble
+- Cases where question and answer don't fit, so it isn't funny
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 답변 컷만 이어 붙이고 새로 녹음한 질문을 각 답 앞에 넣는다. 자막도 바뀐 질문으로 단다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-7
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - SocialPilot 틱톡 트렌드(7월 16일)
+  situations:
+  - 동료
+  - 친구
+  - 인터뷰
+  - 팀 소개
+  - 메뉴 추천
+  - 여행 후기
+  - 학교 생활
+  - 황당한 질문
+  - 더빙
+  see:
+  - 인터뷰
+  - 마이크
+  topic:
+  - 인터넷 문화
+  - 틱톡 챌린지
+  - 코미디
+  from:
+  - 틱톡
+  find:
+  - 인터뷰 질문 바꿔치기
+  - 엉뚱한 질문 더빙
+  - 답변자 난감
+  - 질문만 다른 영상
+  - 황당한 질문 덧입히기
+  - 인터뷰 더빙
+variants:
+- text: Change the Question Trend on my BOSS!
+  note: 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/3NJTkCqOxbs
+  best: true
+  note_en: YouTube Shorts title
+- text: We Changed the Questions to Make Our Coworkers Sound Crazy 😂
+  note: '유튜브 쇼츠 제목: 회사 동료 인터뷰'
+  src: https://www.youtube.com/watch?v=unGUSWqG7oM
+  note_en: 'YouTube Shorts title: coworker interviews'
+- text: Editing Questions To Make My Coworkers Look Insane
+  note: 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/lfBLsEsocUs
+  note_en: YouTube Shorts title

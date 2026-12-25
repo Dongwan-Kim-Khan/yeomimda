@@ -1,0 +1,113 @@
+id: jingnyeol-5gitong
+name:
+  ko: 직렬 5기통 춤
+  en: Straight-Five Engine Dance (Crayon Pop)
+aliases:
+- 빠빠빠 춤
+- 엔진춤
+- 5기통 직렬춤
+- 크레용팝 헬멧 춤
+kind: scene
+origin:
+  region: kr
+  source: 크레용팝 싱글 〈빠빠빠〉 (2013)
+  year: 2013
+  who: 크레용팝
+  line: null
+  look: 알록달록한 트레이닝복이나 빨간 상의·흰 치마에 헬멧과 흰 장갑을 착용한 멤버 다섯이 일렬로 번갈아 뛰는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EB%B9%A0%EB%B9%A0%EB%B9%A0
+  src2: https://www.sisajournal.com/news/articleView.html?idxno=137971
+fetch:
+  query:
+  - 크레용팝 빠빠빠 안무버전
+  - 직렬 5기통 춤
+  urls:
+  - url: https://www.youtube.com/watch?v=yMqL1iWfku4
+    start: '1:45.2'
+    end: '1:49.0'
+    note: 헬멧을 쓴 멤버 다섯이 일렬로 서서 번갈아 뛰는 안무 장면
+  local: null
+meaning: 다섯 명이 엔진 피스톤처럼 번갈아 뛰는 점프 안무
+explain: 2013년 6월 발매된 크레용팝 〈빠빠빠〉의 안무다. 헬멧을 쓴 멤버 다섯 명이 일렬로 서서 번갈아 뛰는 동작이 직렬 5기통 엔진의 피스톤 같다며 한 커뮤니티 이용자가 이름 붙였다. 여럿이
+  엇갈려 뛰는 모습이나 엉뚱한 팀워크를 웃기게 보여 줄 때 쓴다.
+meaning_en: Crayon Pop's 2013 helmet-clad jump choreography where five members bounce alternately like pistons in
+  a straight-five engine.
+emotion:
+- 유쾌
+- 엉뚱
+- 흥
+use_when:
+- MT나 대학 축제 장기자랑 무대를 급하게 준비할 때
+- 친구들끼리 단체로 줄 서서 사진이나 숏폼을 찍을 때
+- 회사 워크숍이나 팀 회식에서 신난 기분을 과장할 때
+- 게임 파티 다섯 명이 타이밍 안 맞게 스킬을 번갈아 쓸 때
+- 결혼식 축가나 깜짝 이벤트를 코믹하게 꾸밀 때
+use_when_en:
+- When quickly preparing a talent-show stage for a campus trip or festival
+- When lining up with friends to shoot a goofy group video or photo
+- When exaggerating team hype at a company retreat or dinner
+- When five teammates trigger skills out of sync in a game party
+- When planning a comedic surprise performance at a wedding
+avoid:
+- 광고나 상업 행사 영상에 원곡 음원·뮤비 무단 사용
+- 안전 문제나 사고 장면에 헬멧 모습 합성하기
+avoid_en:
+- Using the original audio or music video without license in commercial content
+- Editing helmeted clips onto real safety incidents or accidents
+swap:
+  keep:
+  - 일렬 배치와 번갈아 뛰는 박자
+  - 헬멧·장갑 차림
+  change:
+  - 뛰는 인원이나 비유하는 대상
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 다섯 명이 위아래로 엇갈려 뛰는 2~4초 구간만 루프해도 바로 알아본다.
+  example:
+    situation: 5인 파티에서 궁극기를 한 박자씩 늦게 전부 헛썼을 때
+    text: 고장 난 직렬 5기통
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 음원과 뮤직비디오 저작권이 기획사와 음반사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 크레용팝
+  works:
+  - 빠빠빠
+  situations:
+  - 단체 행동
+  - 장기자랑
+  - 타이밍 어긋남
+  - 신남
+  see:
+  - 헬멧
+  - 트레이닝복
+  - 흰 장갑
+  - 일렬 점프
+  topic:
+  - 노래
+  - 아이돌
+  - 춤
+  - 인터넷 문화
+  from:
+  - 빠빠빠
+  find:
+  - 헬멧 쓰고 일렬로 뛰는 걸그룹
+  - 크레용팝 점프 춤
+  - 피스톤처럼 번갈아 뛰는 안무
+  - 트레이닝복 오토바이 헬멧 춤

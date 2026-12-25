@@ -1,0 +1,146 @@
+id: sigma-face
+name:
+  ko: 시그마 밈
+  en: Sigma
+aliases:
+- 시그마 메일
+- 시그마 걸
+- 시그마 표정
+- 시그마 남성
+- 시그마 짤
+- 시그마 밈
+kind: format
+origin:
+  region: global
+  source: 아메리칸 사이코 크리스찬 베일 표정 편집, 시그마 메일 밈
+  year: null
+  who: 크리스찬 베일(영화 아메리칸 사이코 표정)
+  line: null
+  look: 무표정에 가까운 정색 클로즈업, 어두운 톤 편집
+  verified: web
+  src: https://maily.so/trendaword/posts/fed7bc4b
+  korea_note: '트렌드어워드: 한국에선 ''시그마 걸''이 더 많이 쓰임. 유행 여부는 최근 확인 안 함'
+fetch:
+  query:
+  - sigma male meme
+  - 시그마 밈
+  urls:
+  - url: https://media.giphy.com/media/qwr614iHK9bqdXfeF8/giphy.mp4
+    start: null
+    end: null
+    note: GIPHY(영화 아메리칸 사이코 짤) — 'Patrick Bateman Man GIF'(3.5초). 시그마 표정은 영화 아메리칸 사이코에서 크리스찬 베일(패트릭 베이트먼)이 짓는 표정이며,
+      시그마 밈은 이 표정으로 끝나는 것이 포인트.
+  local: null
+meaning: 강한 카리스마·독고다이 분위기를 우스꽝스럽게 연출
+explain: 영화 〈아메리칸 사이코〉 크리스찬 베일의 무표정에 가까운 정색 클로즈업을 어둡게 편집한 밈. 혼자 쿨하게 결단하는 척하는 독고다이 분위기를 우스꽝스럽게 연출할 때 쓴다.
+meaning_en: Comically playing up a strong, charismatic lone-wolf vibe.
+emotion:
+- 카리스마
+- 정색
+use_when:
+- 혼자 쿨하게 결단하는 척하는 컷
+- 카페에서 혼자 공부하며 쿨한 척 앉아 있을 때
+- 조별과제 중 말 없이 파일만 올리고 사라질 때
+- 친구들이 다 몰려가는데 나는 혼자 길을 갈 때
+use_when_en:
+- Pretending to coolly decide alone
+- When you sit alone studying in a cafe acting cool
+- When you silently upload your part and vanish from the group
+- When everyone follows the crowd and you walk the other way
+avoid:
+- 옛날 밈인데 새 밈처럼 소개하기
+- 영화 장면을 크게 쓰기(저작권)
+- 정색 표정과 어두운 톤 없이 쓰기
+avoid_en:
+- Introducing this old meme as a new one
+- Using the film scene big (copyright)
+- Using it without the stern face and dark tone
+swap:
+  keep:
+  - 정색 표정
+  - 어두운 편집
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초. 혼자 쿨하게 결단하는 척하는 컷에 정색 클로즈업과 어두운 톤을 박에 맞춰 쓴다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: '2023'
+risk:
+  level: mid
+  note: 영화 장면에는 저작권이 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 크리스찬 베일(아메리칸 사이코)
+  - 체리(크레이지 그레빠, 해시태그엔 '쉐리'로 표기)
+  - 하다(HADA)
+  - 나문희
+  - 다빈
+  works:
+  - 아메리칸 사이코
+  - 크레이지 그레빠(유튜브)
+  - 웹툰 여자친구(짤 출처 표기)
+  situations:
+  - 카리스마
+  - 자발적 아싸
+  - 혼자가 편함
+  - 남 신경 안 씀
+  - 독립적
+  - 능력 있는 척
+  - 스모키 화장 분위기
+  see:
+  - 정색
+  - 남자
+  - 얼굴
+  topic:
+  - 표정 짤
+  - 영어권 밈
+  - 인터넷 문화
+  from:
+  - 아메리칸 사이코
+  find:
+  - 무표정 클로즈업
+  - 카리스마 표정
+  - 독고다이
+  - 멋있는 척
+  - 어두운 톤 얼굴
+  - 쿨한 남자
+  - 정색한 얼굴
+variants:
+- text: 얼굴이 너무 시그마표정인데
+  note: 루리웹 댓글, 피규어 얼굴을 보고
+  src: https://bbs.ruliweb.com/etcs/board/300017/read/2362181
+  best: true
+  text_en: That face is such a 시그마 (sigma) expression
+  note_en: Ruliweb comment on a figure's face
+- text: real sigma shows respect
+  note: 우는 여자를 보고 눈물이 고이는 시그마 영상에 달린 댓글
+  src: https://knowyourmeme.com/memes/sigma-face
+  note_en: Comment on a sigma video (tearing up at a crying woman)
+- text: 시그마 걸 / 시그마 메일
+  note: '뉴스레터 트렌드어워드 197호(2023-02-28): 해외는 남자 버전(시그마 메일) 위주, 국내는 여자 버전(시그마 걸)로 쇼츠·릴스·틱톡에서 유행'
+  src: https://maily.so/trendaword/posts/fed7bc4b
+  use: false
+- text: 시그마 걸이 할 법한 행동을 한 뒤 시그마 표정을 짓는 영상 형식
+  note: 밈 자체가 이 표정을 지으며 끝나는 것이 포인트
+  src: https://maily.so/trendaword/posts/fed7bc4b
+  use: false
+- text: Sigma must respect everyone.
+  note: 슬픈 여자에게 친절하게 대하고 시그마 표정을 짓는 틱톡 영상(2022-11) 캡션
+  src: https://knowyourmeme.com/memes/sigma-face
+  note_en: 'TikTok caption (2022-11): a kind act, then the sigma face'
+- text: 이 아저씨 시그마 표정 안짓는거 왜캐 어색하지 ㅋㅋ
+  note: 루리웹 유머 게시판 댓글
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/60589692
+  text_en: Why is it so awkward that this guy isn't doing the 시그마 (sigma) face lol
+  note_en: Ruliweb humor board comment

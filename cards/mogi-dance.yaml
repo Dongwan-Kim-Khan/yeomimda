@@ -1,0 +1,143 @@
+id: mogi-dance
+name:
+  ko: 엄청 커다란 모기가 나의 발을 물었어!
+  en: Giant mosquito bit my foot
+aliases:
+- 모기춤
+- 여름이 오는 춤사위
+- 엄청 커다란 모기
+- 모기의 저주
+- 아모기 파티
+kind: scene
+origin:
+  region: kr
+  source: 지붕뚫고 하이킥 4화 (MBC)
+  year: 2009
+  who: 이광수 (극중 연예인 지망생)
+  line: 엄청 커다란 모기가 나의 발을 물었어!
+  look: 춤과 노래를 같이 하는 장면. 극중에서는 연예인 지망생이 춤 연습을 하는 설정
+  verified: checked
+  src: https://namu.wiki/w/%EC%97%84%EC%B2%AD%20%EC%BB%A4%EB%8B%A4%EB%9E%80%20%EB%AA%A8%EA%B8%B0%EA%B0%80%20%EB%82%98%EC%9D%98%20%EB%B0%9C%EC%9D%84%20%EB%AC%BC%EC%97%88%EC%96%B4!
+fetch:
+  query:
+  - 엄청 커다란 모기가 나의 발을 물었어
+  - 이광수 모기춤
+  urls:
+  - url: https://www.youtube.com/watch?v=eb1c0-lTEj0
+    start: 3.0
+    end: 7.5
+    note: TV-People(공식) — MBC 지붕뚫고 하이킥 TVPP 19초 클립. 자막상 "엄청 커다란 모기가 나의 발을 물었어" 3.0~7.5초
+  local: null
+meaning: 모기에 물렸다며 추는 어설픈 노래와 춤
+explain: MBC 「지붕뚫고 하이킥」 4화에서 연예인 지망생 역의 이광수가 춤 연습이라며 선보인 모기춤이다. 가려움을 하소연하는 엉성한 노래와 몸짓이 뒤늦게 두 번 다시 떴다. 어설픈 재롱을 당당히
+  보여 줄 때 쓴다.
+meaning_en: A goofy song-and-dance about a giant mosquito bite from a Korean sitcom
+emotion:
+- 황당
+- 웃김
+use_when:
+- 축제 장기자랑에서 준비 없이 즉석 춤을 출 때
+- 회식 자리에서 떠밀려 일어나 아무 동작이나 할 때
+- 종아리를 긁다가 그대로 춤이 돼 버릴 때
+- 조카를 웃기려고 거실에서 몸을 마구 흔들 때
+use_when_en:
+- When you improvise a dance at the talent show
+- When coworkers push you up and you just flail
+- When scratching your leg turns into a dance
+- When you wiggle wildly to make a kid laugh
+avoid:
+- 실존 배우를 놀리는 쪽으로 쓰기
+- 방송 원본을 길게 쓰기(저작권)
+- 새로 나온 밈처럼 소개하기
+avoid_en:
+- Teasing the real actor (risky if tied to the Lee Kwang-soo controversy)
+- Using the original TV footage for long (copyright)
+- Using it like a new meme (sources say its run is over)
+swap:
+  keep:
+  - 노래와 춤이 한 세트
+  change:
+  - 모기에 물린 부위·대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 어설픈 춤·노래 컷에 원본을 짧게 인용하되 노래와 춤을 한 세트로 자른다. 원음, 박 첫머리에 시작.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 방송 영상과 자막의 저작권은 방송사에 있어요. 쓰더라도 짧게만 인용하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이광수
+  - 지석진
+  - 나영석
+  - 한기범
+  - 디오
+  - 정국
+  - 리즈
+  - 가을
+  - 범규
+  - 조유리
+  works:
+  - 지붕뚫고 하이킥 4화
+  - 런닝맨
+  - 지구오락실
+  - 1,2,3 IVE
+  - 괜찮아, 사랑이야(조인성 종영 때 모기춤)
+  - 애니메이션 런닝맨 11화(롱키)
+  - 키에커 '엄청 커다란 모기'
+  - 빨간내복야코 '분노의 모기 송'
+  situations:
+  - 간지러움
+  - 여름
+  - 춤
+  - 어색한 춤
+  - 웃음참기
+  - 패러디 챌린지
+  - 역주행
+  see:
+  - 모기
+  - 춤
+  - 발
+  topic:
+  - 드라마
+  - 춤
+  - 코미디
+  from:
+  - 지붕뚫고 하이킥
+  - 런닝맨
+  find:
+  - 모기 노래
+  - 이상한 춤
+  - 어이없는 노래
+  - 발 물린 춤
+  - 시트콤 춤 장면
+  - 연예인 지망생
+  - 여름 춤
+  - 모기에 물렸다
+variants:
+- text: 이광수 모기 춤 1시간 동안 쉬지 않고 춰보기
+  note: 짱재영 챌린지
+  src: https://namu.wiki/w/%EC%97%84%EC%B2%AD%20%EC%BB%A4%EB%8B%A4%EB%9E%80%20%EB%AA%A8%EA%B8%B0%EA%B0%80%20%EB%82%98%EC%9D%98%20%EB%B0%9C%EC%9D%84%20%EB%AC%BC%EC%97%88%EC%96%B4!
+  use: false
+- text: 분노의 모기 송
+  note: 빨간내복야코 노래에 모기춤 그림 등장
+  src: https://namu.wiki/w/%EC%97%84%EC%B2%AD%20%EC%BB%A4%EB%8B%A4%EB%9E%80%20%EB%AA%A8%EA%B8%B0%EA%B0%80%20%EB%82%98%EC%9D%98%20%EB%B0%9C%EC%9D%84%20%EB%AC%BC%EC%97%88%EC%96%B4!
+  use: false
+- text: 우리 쿠가가 그만 팔을 다쳤어! 맘이 아팠어! (×5)
+  note: 애니메이션 런닝맨 11화에서 롱키(이광수 모티브)의 모기춤 패러디 대사
+  src: https://namu.wiki/w/%EC%97%84%EC%B2%AD%20%EC%BB%A4%EB%8B%A4%EB%9E%80%20%EB%AA%A8%EA%B8%B0%EA%B0%80%20%EB%82%98%EC%9D%98%20%EB%B0%9C%EC%9D%84%20%EB%AC%BC%EC%97%88%EC%96%B4!
+  best: true
+  text_en: Our Kuga went and hurt his arm! It broke my heart! (×5)
+  note_en: 'Footnote: mosquito-dance parody line in Running Man anime ep. 11'

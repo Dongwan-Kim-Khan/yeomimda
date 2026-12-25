@@ -1,0 +1,147 @@
+id: sujeo-gyegeupron
+name:
+  ko: 금수저·흙수저(수저계급론)
+  en: Spoon class theory
+aliases:
+- 수저계급론
+- 수저론
+- 금수저
+- 흙수저
+- 은수저
+- 동수저
+- 철수저
+- 나무수저
+- 플라스틱수저
+- 다이아몬드수저
+- 훔친수저
+- 광물티어
+kind: line
+origin:
+  region: kr
+  source: 경제력을 수저에 비유한 담론, 2015년 신조어 1위(금수저)
+  year: 2015
+  who: 네티즌
+  line: 금수저 / 흙수저
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EC%88%98%EC%A0%80%EA%B3%84%EA%B8%89%EB%A1%A0
+fetch:
+  query:
+  - 수저계급론 금수저 흙수저
+  urls: []
+  local: null
+meaning: 부모의 경제력에 따라 출발선이 다르다는 자조
+explain: 부모의 경제력을 금수저·흙수저 같은 수저에 비유한 말로, 출발선이 다르다는 자조를 담는다. 2015년 신조어 1위였고, 친구와 처지가 비교될 때 쓴다.
+meaning_en: '''Gold spoon vs. dirt spoon'' — self-mocking theory that your starting line depends on your parents''
+  wealth.'
+emotion:
+- 자조
+- 불평등
+use_when:
+- 출발선 차이를 보여주는 비교 장면
+- 친구들은 부모님 도움으로 집을 얻는데 나는 월세를 내고 있을 때
+- 같은 대학 합격인데 학원비 차이가 크게 날 때
+- 방학에 해외여행 가는 친구와 알바하는 내가 비교될 때
+use_when_en:
+- Comparisons showing different starting lines
+- When friends get homes with parental help and you pay rent yourself
+- When two accepted students had very different prep budgets
+- When a friend flies abroad on break while you work a part-time job
+avoid:
+- 실제 가난·가정 형편을 놀리는 쪽으로 쓰기
+- 특정 사람을 금수저·흙수저로 단정하기
+- 비교 대상 없이 낱말만 쓰기
+avoid_en:
+- Making fun of real poverty or family circumstances
+- Labelling a specific person a gold spoon or dirt spoon
+- Using just the word, with nothing to compare against
+swap:
+  keep:
+  - 수저 비유
+  change:
+  - 수저 종류
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 출발선이 다른 두 컷을 박에 맞춰 연달아 보여 주며 '금수저 / 흙수저'를 얹는다. 무음.
+  example:
+    situation: 친구 자취방 vs 내 고시원
+    text: 금수저 / 흙수저
+    situation_en: A friend's studio vs my tiny gosiwon room
+    text_en: Gold spoon / dirt spoon
+tts:
+  ok: true
+  read: '**금**수저 / **흙**수저~'
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 실제 형편을 놀리는 말로 들리지 않게 쓰세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 산체스
+  works:
+  - Fortunate Son(크리던스 클리어워터 리바이벌, 은수저 인용)
+  - Substitute(더 후, 플라스틱 수저 인용)
+  - 21세기 자본
+  - 흙수저 갤러리(디시인사이드)
+  situations:
+  - 금수저 흙수저
+  - 계층
+  - 부모 재력
+  - 불공평
+  - 출신 차이
+  - 교육 격차
+  - 양극화
+  - 취업
+  see:
+  - 수저
+  topic:
+  - 돈
+  - 경제·주식
+  - 줄임말·신조어
+  find:
+  - 부모 재력
+  - 집안 좋은 사람
+  - 가난한 집 자조
+  - 출발선 다름
+  - 금수저 흙수저
+  - 부자 부모
+  - 수저 색깔
+  - 신분제 농담
+variants:
+- text: 흙수저 만붕이 최후의 만찬...
+  note: 디시 만화 갤러리 글 제목 — 초라한 식사 사진에
+  src: https://gall.dcinside.com/board/view/?id=comic_new6&no=7612153
+  best: true
+  text_en: A 흙수저 (dirt-spoon) gallery user's last supper...
+  note_en: DC comics gallery title, on a photo of a shabby meal
+- text: 다이아몬드수저 / 동수저 / 철수저 / 나무수저 / 플라스틱수저
+  src: https://namu.wiki/w/%EC%88%98%EC%A0%80%EA%B3%84%EA%B8%89%EB%A1%A0
+  use: false
+- text: 광물티어
+  note: 게임에서 쓰는 말
+  src: https://namu.wiki/w/%EC%88%98%EC%A0%80%EA%B3%84%EA%B8%89%EB%A1%A0
+  use: false
+- text: 은수저를 물고 태어나다 (born with a silver spoon)
+  note: 오래된 영문 관용구, 귀족 아이를 은수저로 먹인 데서 유래
+  src: https://namu.wiki/w/%EC%88%98%EC%A0%80%EA%B3%84%EA%B8%89%EB%A1%A0
+  use: false
+- text: 흙수저 불독 저녁식사
+  note: 디시 메이플랜드 갤러리 글 제목 — 소박한 저녁을 흙수저에 빗댐
+  src: https://gall.dcinside.com/mgallery/board/view/?id=mapleland&no=4161089
+  text_en: A 흙수저 (dirt-spoon, poor) Bulldog's dinner
+  note_en: 'DC MapleLand gallery title: a humble dinner'
+- text: 흙수저 근성인가
+  note: 디시 만화 갤러리 '식당알바하면 손님들 음식 남기는거…' 글 본문 — 남은 음식이 아까워 먹는 자신을 두고
+  src: https://gall.dcinside.com/board/view/?id=comic_new6&no=7611888
+  text_en: Is it my 흙수저 (dirt-spoon, born-poor) nature?
+  note_en: DC Inside comics board post; eating leftovers at a diner job

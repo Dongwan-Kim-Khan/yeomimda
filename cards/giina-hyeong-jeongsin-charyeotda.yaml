@@ -1,0 +1,185 @@
+id: giina-hyeong-jeongsin-charyeotda
+name:
+  ko: 기인아 형 정신 차렸다
+  en: null
+aliases:
+- 기인아 걱정하지마
+- 국대 보내줄게
+- 룰러 정신 차렸다
+- 형 정신차렸다
+- 얘들아 형 정신차렸다
+- 누나 정신차렸다
+kind: line
+origin:
+  region: kr
+  source: LCK 젠지 룰러(박재혁)가 2026-05-22 경기에서 경기력을 회복한 뒤 나온 치매 시리즈 밈
+  note: 아이치·나고야 아시안게임 대표 명단이 발표된(5/20) 이틀 뒤 경기에서 나왔다.
+  year: 2026
+  who: 룰러 (팬이 쓰는 대사)
+  line: 기인아 걱정하지마 / 형 이제 정신 차렸다 너 꼭 국대 보내 줄게
+  look: 룰러의 당당한 사진짤 + 자신만만한 대사 자막
+  verified: checked
+  src: https://namu.wiki/w/%EA%B8%B0%EC%9D%B8%EC%95%84%20%ED%98%95%20%EC%A0%95%EC%8B%A0%20%EC%B0%A8%EB%A0%B8%EB%8B%A4
+fetch:
+  query:
+  - 기인아 형 정신 차렸다 룰러
+  - 룰러 국대 보내줄게
+  urls:
+  - url: https://www.youtube.com/watch?v=9MtKxZanw5A
+    start: '0:21.8'
+    end: '0:25.5'
+    note: LCK(공식) — LCK 공식 하이라이트('형.. (중략).. 차렸다') 밴픽 화면 속 룰러 모습 (원본은 사진짤+자막 텍스트 밈으로 유튜브에 원글 없음)
+  - url: https://www.youtube.com/watch?v=OY17geMEtWk
+    start: null
+    end: null
+    note: LCK(공식) — 이미지(사진짤+자막) 밈이라 영상 시각은 없음. 룰러(박재혁)의 정장 사진(2022 LCK 스프링 결승 오프닝 촬영, 구두 대신 운동화)에 '기인아 걱정하지마…' 문구를
+      붙인 짤로, 2026-05-22 롤갤 원글에서 시작됨.
+  local: null
+meaning: 일이 끝난 뒤에야 큰소리치는 뒷북 약속
+explain: 젠지 룰러가 부진한 사이 팀 동료 기인의 아시안게임 대표 선발이 불발됐는데, 명단 발표 뒤 룰러가 살아나며 나온 밈이다. 이미 늦었는데 이제 정신 차렸다고 자신만만하게 약속할 때 쓴다.
+meaning_en: A confident 'I've got my act together now' that comes after it's already too late
+emotion:
+- 뒷북
+- 자신만만
+- 어이없음
+use_when:
+- 기말 성적이 뜬 뒤에 이제부터 도서관에 살겠다고 할 때
+- 생일이 지나고 나서 올해 선물은 진짜 좋은 걸 주겠다고 할 때
+- 친구 이사가 다 끝난 뒤 짐은 내가 옮기겠다고 나타날 때
+- 경기 종료 직전에야 몸이 풀렸다며 더 하자고 할 때
+use_when_en:
+- When you swear to live in the library after final grades are out
+- When you promise a great gift after the birthday has passed
+- When you show up to move boxes after the move is done
+- When you finally warm up as the game ends and want to keep playing
+avoid:
+- 실존 프로게이머 사진·실명을 조롱하는 용도
+- 롤 팬이 아니면 알 수 없는 맥락 설명 없이 쓰기
+- 선수 성적을 단정하는 글자 추가
+avoid_en:
+- Using a real pro gamer's photo or real name for mockery
+- Using it without the context that only LoL fans would know
+- Adding text that makes firm claims about a player's results
+swap:
+  keep:
+  - '''형 정신 차렸다 ... 보내 줄게'' 구조'
+  change:
+  - 대상 이름(기인 → 친구 이름)
+  - 약속 내용
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 마감이 지난 시각을 보여 준 뒤 당당한 얼굴에 '형 이제 정신 차렸다'를 두 줄로 띄운다.
+  example:
+    situation: 시험 전날 밤 11시 조원에게
+    text: 민수야 걱정하지마 / 형 이제 정신 차렸다 너 꼭 A 받게 해 줄게
+    situation_en: To a teammate at 11 p.m. before the exam
+    text_en: Minsu, don't worry / Bro's come to his senses; I'll get you that A
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  popular_since: 2026-05
+risk:
+  level: mid
+  note: 실제 프로게이머의 사진과 실명이 쓰이는 밈이라 사진보다 문구만 쓰는 쪽이 안전해요. 롤 팬이 아니면 잘 몰라요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 룰러(박재혁)
+  - 기인
+  - 스코어
+  - 캐니언
+  - 기인(김기인)
+  - 도란
+  - 리헨즈
+  - 유칼
+  works:
+  - 리그 오브 레전드
+  - LCK
+  - Gen.G
+  - 2026 아이치·나고야 아시안 게임
+  - 2026 월즈
+  - 롤갤
+  - LCK(Gen.G)
+  - 리그 오브 레전드 갤러리
+  situations:
+  - 뒷북
+  - 늦은 깨달음
+  - 버스 떠난 뒤
+  - 부진 탈출
+  - e스포츠
+  - 치매 밈
+  - 자신만만
+  - 버스 떠남
+  - 폼 회복
+  - 이스포츠
+  - 스포츠 댓글
+  - 자조
+  - 동료에게 사과
+  see:
+  - 게이머
+  - 남자
+  - 사진
+  topic:
+  - e스포츠
+  - 게임
+  - 인터넷 문화
+  from:
+  - 리그오브레전드
+  - 롤
+  - LCK
+  find:
+  - 정신 차렸다 국대 보내줄게
+  - 뒷북 자신만만 약속
+  - 룰러 사진 자막
+  - 버스 떠난 뒤 약속
+  - 국가대표 보내준다는 말
+  - 롤 선수 자신감
+  - 늦게 정신 차린 사람
+  - 당당한 약속 짤
+variants:
+- text: 형 정신차렸다. 군대 보내줄게.
+  note: 초기 변형. 기인 군대행 드립
+  src: https://namu.wiki/w/%EA%B8%B0%EC%9D%B8%EC%95%84%20%ED%98%95%20%EC%A0%95%EC%8B%A0%20%EC%B0%A8%EB%A0%B8%EB%8B%A4
+  best: true
+  text_en: Bro has come to his senses. I'll send you to the army.
+  note_en: 'Early variant: joke about Kiin going to the army'
+- text: 기인아 중국 아겜 불참이래. / 근데 너는 왜 불참이야?
+  note: 초기 드립 형식
+  src: https://namu.wiki/w/%EA%B8%B0%EC%9D%B8%EC%95%84%20%ED%98%95%20%EC%A0%95%EC%8B%A0%20%EC%B0%A8%EB%A0%B8%EB%8B%A4
+  text_en: Kiin, they say China is skipping the Asian Games. / But why are you skipping?
+  note_en: the early joke format
+- text: 얘들아 정신 차려라 / 얘들아 왜 정신 안 차리냐
+  note: 룰러가 팀원들에게 역으로 말하는 반전 변형
+  src: https://namu.wiki/w/%EA%B8%B0%EC%9D%B8%EC%95%84%20%ED%98%95%20%EC%A0%95%EC%8B%A0%20%EC%B0%A8%EB%A0%B8%EB%8B%A4
+  text_en: Guys, come to your senses / Guys, why won't you come to your senses?
+  note_en: 'Twist variant: Ruler says it back to his teammates'
+- text: 얘들아 형 정신차렸다....얘들아?
+  note: 2026 월즈 결승, 룰러만 잘하고 우승 실패한 뒤 쓰임
+  src: https://namu.wiki/w/%EA%B8%B0%EC%9D%B8%EC%95%84%20%ED%98%95%20%EC%A0%95%EC%8B%A0%20%EC%B0%A8%EB%A0%B8%EB%8B%A4
+  text_en: Guys, bro has come to his senses.... guys?
+  note_en: 'Used after the 2026 Worlds final: Ruler played well but lost'
+- text: 기인아 걱정하지마 / 형 이제 정신 차렸다 / 너 꼭 국대 보내 줄게
+  note: 원본 롤갤 글. 2026-05-20 아시안게임 엔트리 탈락 4일 뒤 룰러가 부진에서 살아나며 나온 뒷북 치매 시리즈 밈.
+  src: https://namu.wiki/w/%EA%B8%B0%EC%9D%B8%EC%95%84%20%ED%98%95%20%EC%A0%95%EC%8B%A0%20%EC%B0%A8%EB%A0%B8%EB%8B%A4
+  use: false
+- text: 기인아 중국 아겜 불참이래./근데 너는 왜 불참이야?
+  note: 기인의 군면제 불발에 초점을 맞춘 초기 변형 드립.
+  src: https://namu.wiki/w/%EA%B8%B0%EC%9D%B8%EC%95%84%20%ED%98%95%20%EC%A0%95%EC%8B%A0%20%EC%B0%A8%EB%A0%B8%EB%8B%A4
+  text_en: Kiin, China's skipping the Asian Games. / But why are you skipping?
+  note_en: Early variant about Kiin missing a military exemption
+- text: 누나 정신차렸다
+  note: 8월 13일 한화전 2세트 룰러의 비원딜 세라핀 활약 후 나온 변형 짤.
+  src: https://namu.wiki/w/%EA%B8%B0%EC%9D%B8%EC%95%84%20%ED%98%95%20%EC%A0%95%EC%8B%A0%20%EC%B0%A8%EB%A0%B8%EB%8B%A4
+  text_en: Big sis has come to her senses
+  note_en: variant image after Ruler's Seraphine game, Aug 13
+- text: XX아 형 이제 정신 차렸다 / 너 꼭 XX 보내 줄게
+  note: 타 선수(도란·리헨즈·오너·유칼·텍스처) 및 일반 상황에 쓰이는 문장 틀.
+  src: https://namu.wiki/w/%EA%B8%B0%EC%9D%B8%EC%95%84%20%ED%98%95%20%EC%A0%95%EC%8B%A0%20%EC%B0%A8%EB%A0%B8%EB%8B%A4
+  use: false

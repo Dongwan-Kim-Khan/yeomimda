@@ -1,0 +1,102 @@
+id: pov-1percent-rich
+name:
+  ko: 'POV: 1% 부자의 삶'
+  en: null
+aliases:
+- POV 상위 1%
+- 상위 1%의 삶
+- 상위 1프로 POV
+- 티 나는 합성
+kind: format
+origin:
+  region: kr
+  source: 2026 상반기 인스타그램 릴스 '상위 1%의 삶' 1인칭(POV) 포맷, 1임자·정돌레 등이 주도
+  note: 연봉 500억 직장인, 월세 1억 원의 집처럼 과장된 설정을 현실처럼 연출.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/95
+fetch:
+  query:
+  - 'POV: 1% 부자의 삶'
+  urls: []
+  local: null
+meaning: 티 나는 합성으로 부자 일상을 흉내 내는 밈
+explain: 2026년 상반기 릴스에서 '상위 1%의 삶'을 1인칭 시점으로 보여 주는 형식이 떴다. 말도 안 되게 호화로운 설정을 일부러 어설프게 합성해 진짜인 척한다. 평범한 내 방이나 출근길을
+  재벌의 하루처럼 허풍 떨 때 쓴다.
+meaning_en: '''POV: the life of the 1% rich'' — a reel meme acting out an unrealistic rich lifestyle with low-quality
+  photo edits.'
+emotion:
+- 과장
+- 허세
+use_when:
+- 월세방에서 억만장자의 하루를 흉내 낼 때
+- 라면을 먹으며 고급 코스 요리인 척할 때
+- 마을버스를 타고 전용기에 탄 척할 때
+- 학교 도서관 자리를 한강 보이는 집무실로 꾸밀 때
+use_when_en:
+- Playing a billionaire's day in your rented room
+- Treating instant ramen like a fine dining course
+- Acting like the neighborhood bus is your private jet
+- Turning your library desk into a penthouse office
+avoid:
+- 실제 부자·재벌을 비꼬는 쪽으로 쓰기
+- 합성이 티 나지 않게 진짜처럼 보이게 만들기
+- 저화질 합성 느낌 없이 쓰기(어설픔이 핵심)
+avoid_en:
+- Using it to jab at real rich people or tycoons
+- Making the edit seamless so it looks real
+- Using it without the low-quality edit look (the clumsiness is the point)
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 1인칭으로 평범한 방을 찍고 창밖 한강이나 조각상을 가장자리가 티 나게 오려 붙인 뒤, 자막은 아주 태연하게 적는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-6
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 1임자(@1imza___)
+  - 정돌레(@jungdolle_official)
+  works: []
+  situations:
+  - 허세
+  - 과장
+  - 합성
+  - 부자
+  - 상황극
+  - 브랜드 마케팅
+  - 댓글 티키타카
+  see:
+  - 돈
+  - 저택
+  topic:
+  - 돈
+  - 코미디
+  find:
+  - 부자 일상
+  - 상위 1프로
+  - 티 나는 합성
+  - 저화질 합성
+  - 1인칭 영상
+  - 부자 코스프레
+  - 비현실적인 삶
+  - 가짜 부자 영상
+variants: []

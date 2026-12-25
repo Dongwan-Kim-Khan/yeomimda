@@ -1,0 +1,164 @@
+id: rickroll
+name:
+  ko: 릭롤링
+  en: Rickrolling
+aliases:
+- 릭롤
+- Never Gonna Give You Up
+- Rickrolling
+- dQw4w9WgXcQ
+- 릭롤 낚시
+- 낚시 영상
+- Never gonna tell a lie
+kind: format
+origin:
+  region: global
+  source: Rick Astley 'Never Gonna Give You Up'(1987), 릭롤은 2007-05 4chan에서 시작 → 2008년부터 널리 유행
+  year: 1987
+  who: 릭 애스틀리
+  line: null
+  look: 1987년 곡의 공식 뮤직비디오(코트 입은 릭 애스틀리의 춤)를 다른 링크인 척 보여주는 낚시
+  verified: checked
+  src: https://namu.wiki/w/Never%20Gonna%20Give%20You%20Up
+fetch:
+  query:
+  - Rick Astley Never Gonna Give You Up official
+  - 릭롤링
+  urls:
+  - url: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+    start: '0:42.5'
+    end: '0:51.5'
+    note: Rick Astley(공식) — 공식 채널 Rick Astley의 'Never Gonna Give You Up (Official Video) (4K Remaster)'.
+  - url: https://media.giphy.com/media/Vuw9m5wXviFIQ/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Rick Astley GIF'
+  local: null
+meaning: 낚시 링크로 릭 애스틀리 노래를 틀게 하는 장난
+explain: 2007년 4chan에서 시작해 이듬해부터 널리 퍼졌다. 다른 내용인 척한 링크를 누르면 1987년 곡 'Never Gonna Give You Up'의 뮤직비디오가 나온다. 기대하게 해
+  놓고 골려 줄 때 쓴다.
+meaning_en: Baiting someone into watching the 'Never Gonna Give You Up' video
+emotion:
+- 낚시
+- 당했다
+- 뻔뻔함
+use_when:
+- 시험 답안 유출이라며 친구에게 링크를 보낼 때
+- 발표 자료 마지막 QR코드를 장난으로 바꿔 둘 때
+- 단톡방에 내 연애 소식 공개라고 낚을 때
+- 게임 비밀 공략이라며 동생을 속일 때
+use_when_en:
+- When you send a friend a 'leaked exam answers' link
+- When you swap the QR code on your last slide
+- When you bait the chat with 'my dating news'
+- When you fool your sibling with a 'secret game guide'
+avoid:
+- 뮤직비디오 원본을 길게 쓰기(Content ID, 음반사 저작권)
+- 기대감 없이 곧바로 보여 주기(속는 구도가 핵심)
+- 학교·공모전 제출 영상
+avoid_en:
+- Using the original music video for long (Content ID, label copyright)
+- Showing it right away with no build-up (being tricked is the point)
+- Videos submitted to schools or contests
+swap:
+  keep:
+  - 속는 구도(기대 → 뜻밖의 이 영상)
+  - 원곡 뮤직비디오 화면
+  change:
+  - 속이는 문구·링크 이름
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: full 4초. '정답 공개' 하는 척 기대를 올린 뒤 박에 맞춰 뮤직비디오로 전환한다. 소리는 쓰지 않거나 1초 안쪽만. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 음반사(RCA)에 저작권이 있어서 짧게 인용해도 유튜브 자동 저작권 검사에 걸릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 릭 애스틀리
+  - Cotter548(최초 릭롤)
+  - 스톡 에이트켄 워터맨(프로듀서)
+  works:
+  - Never Gonna Give You Up(1987, 앨범 Whenever You Need Somebody)
+  - 4chan /v/
+  - 2008 유튜브 만우절 릭롤
+  - '주먹왕 랄프 2: 인터넷 속으로 쿠키 영상'
+  - 가디언즈 오브 갤럭시(게임)
+  - 붕괴 스타레일
+  situations:
+  - 낚시
+  - 속임수
+  - 만우절
+  - 링크 바꿔치기
+  - 기대 배신
+  - 장난
+  - 80년대 팝
+  see:
+  - 남자
+  - 춤
+  - 코트
+  topic:
+  - 노래
+  - 인터넷 문화
+  - 영어권 밈
+  from:
+  - 릭 애스틀리
+  find:
+  - 낚시 영상
+  - 속았다 영상
+  - 링크 낚시
+  - 80년대 뮤직비디오
+  - 코트 입고 춤추는 남자
+  - 갑자기 나오는 노래
+  - 만우절 장난
+variants:
+- text: Three band students casually rickroll hundreds of parents
+  note: 유튜브 영상 제목, 학교 공연에서 학생 셋이 이 곡을 연주해 학부모들을 릭롤
+  src: https://www.youtube.com/watch?v=ePUNNEyZIg0
+  note_en: 'YouTube title: 3 students rickroll parents at a school show'
+- text: '(단어)Roll''D (예: McRoll''D)'
+  note: 릭롤 직후 한동안 동영상 낚시를 부르던 이름
+  src: https://namu.wiki/w/%EB%A6%AD%EB%A1%A4%EB%A7%81
+  use: false
+- text: dQ…
+  note: 유튜브 검색창에 'dQ'만 쳐도 공식 MV ID(dQw4w9WgXcQ)가 뜰 만큼 퍼졌고 이 ID 자체가 릭롤링의 동의어가 됨
+  src: https://namu.wiki/w/%EB%A6%AD%EB%A1%A4%EB%A7%81
+  use: false
+- text: 링크 낚시(GTA4 스포일러라며 MV 링크 올리기)
+  note: 2007년 5월 4chan /v/에서 처음 쓰인 방식
+  src: https://namu.wiki/w/%EB%A6%AD%EB%A1%A4%EB%A7%81
+  use: false
+- text: Red Sox get Rick Roll'd by Padres
+  note: 유튜브 영상 제목, 야구장에서 상대 팀 선수 소개 음악을 이 곡으로 틀어 버린 장면
+  src: https://www.youtube.com/watch?v=qDs7KkGcQ6M
+  note_en: 'YouTube title: rival''s walk-up song swapped at a ballpark'
+- text: 마을버스에서 릭롤 당함
+  note: 버스에서 이 노래가 나왔다는 글 제목(디시)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=otoko&no=836329
+  best: true
+  text_en: Got 릭롤 (rickrolled) on a neighborhood bus
+  note_en: DC Inside title; the song played on a bus
+- text: 어떻게 리딤코드가 릭롤
+  note: 게임 쿠폰 코드인 줄 알았는데 낚시였다는 글 제목(디시)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=staraiload&no=6294086
+  text_en: How is the redeem code a 릭롤 (rickroll)?
+  note_en: 'DC post title: a game coupon code was a prank'
+- text: 릭롤당한 나 (일상맞나?)
+  note: 영상 제목
+  src: https://www.youtube.com/watch?v=qQ2yTI2Cckg
+  text_en: Me getting rickrolled (is this even daily life?)
+  note_en: Video title

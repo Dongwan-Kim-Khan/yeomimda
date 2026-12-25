@@ -1,0 +1,139 @@
+id: super-idol
+name:
+  ko: 슈퍼 아이돌
+  en: Super Idol
+aliases:
+- Super Idol 的笑容都没你的甜
+- 왓슨스 노래
+- 슈퍼아이돌
+- 증류쉐이
+- Super idol的笑容
+- 热爱105°C的你
+- 증류수 노래
+kind: sound
+origin:
+  region: global
+  source: 2021년 중반 틱톡에서 톈이밍이 왓슨스(홍콩) 증류수 광고곡(2019)을 따라 부른 커버 영상이 밈화 (광고 영상 자체가 아님, 나무위키)
+  year: null
+  who: null
+  line: null
+  look: 곡에 맞춰 귀엽게 춤·리액션하는 영상
+  verified: checked
+  src: https://namu.moe/w/%EB%B0%88(%EC%9D%B8%ED%84%B0%EB%84%B7%20%EC%9A%A9%EC%96%B4)/%ED%95%B4%EC%99%B8
+  korea_note: 나무위키 해외 밈 목록에서 한국에도 잘 알려진 곡으로 소개(상세 문서 미확인)
+  src2: https://namu.wiki/w/Super%20idol%E7%9A%84%E7%AC%91%E5%AE%B9
+fetch:
+  query:
+  - Super Idol 笑容都没你的甜
+  - 슈퍼 아이돌 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=bGzcsJH9Quk
+    start: '0:00.5'
+    end: '0:08.0'
+    note: 홍콩 왓슨스 계열 증류수 광고용 곡이 틱톡에서 한 중국 남성이 왓슨스 증류수를 들고 노래한 영상으로 밈이 됐다는 서술(namu.moe)에 연결되는 곡 영상(Tian Yiming). 원
+      광고 영상은 못 찾음.
+  local: null
+meaning: 달콤한 밈 BGM
+explain: 2021년 중반 틱톡에서 왓슨스 증류수 광고곡(2019)을 따라 부른 커버 영상이 퍼진 밈. 달콤한 노래에 맞춰 귀엽게 춤추거나 반응하는 영상의 배경음악으로 쓴다.
+meaning_en: Sweet-sounding meme BGM.
+emotion:
+- 귀여움
+- 달달함
+use_when:
+- 귀여운 모먼트 BGM
+- 친구가 귀여운 표정으로 장난스럽게 춤출 때
+- 카페에서 달달한 디저트가 나올 때
+- 강아지가 귀엽게 고개를 갸웃거릴 때
+use_when_en:
+- BGM for cute moments
+- When a friend dances goofily with a cute face
+- When a sweet dessert arrives at the cafe
+- When a puppy tilts its head cutely
+avoid:
+- 곡 원본을 길게 깔기(음원 저작권)
+- 가사를 자막에 옮겨 적기
+- 학교·공모전 제출 영상
+avoid_en:
+- Playing the original song at length (song copyright)
+- Copying the lyrics into captions
+- School or contest videos
+swap:
+  keep: []
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 귀여운 모먼트 컷에 곡 시작을 첫 박에 맞춘다. 원음 -12~-6dB. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: '2021'
+risk:
+  level: high
+  note: 노래에 저작권이 있어요. 가사를 길게 옮겨 쓰지 마세요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 톈이밍(커버 가수)
+  - 아쓰(阿肆, 원곡 작곡·노래)
+  works:
+  - 热爱105°C的你(왓슨스 증류수 광고곡, 2019)
+  - Mr. Incredible Becoming Uncanny(패러디)
+  - Social Credit 밈
+  situations:
+  - 달콤함
+  - 느끼함
+  - 뜬금없음
+  - 댄스 챌린지
+  - 도네이션 영상
+  - 틱톡
+  - 과한 광고풍
+  see:
+  - 춤
+  - 귀여운 표정
+  topic:
+  - 노래
+  - 틱톡 챌린지
+  - 중국 밈
+  from:
+  - 틱톡
+  find:
+  - 달콤한 노래
+  - 중국 틱톡 노래
+  - 웃음이 달다
+  - 귀여운 춤 노래
+  - 중국어 노래
+  - 틱톡 배경음악
+  - 중국 광고 노래
+  - 증류수 노래
+variants:
+- text: 소다팝 아니고 105도 증류쉐이 같음
+  note: 루리웹 유머 게시판 댓글. 다른 노래가 이 노래처럼 들린다는 말
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/71461933#cmt
+  best: true
+  text_en: Not Soda Pop; it sounds like '105°C distilled water'
+  note_en: 'Ruliweb comment: another song sounds like this one'
+- text: Mr. Incredible Becoming Uncanny 패러디
+  note: BGM에 슈퍼아이돌을 음만 바꿔 넣은 확장판 여러 개가 있다고 나무위키에 적힘
+  src: https://namu.wiki/w/Super%20idol%E7%9A%84%E7%AC%91%E5%AE%B9
+  use: false
+- text: Social Credit 밈과 결합
+  note: 서구권에서는 중국 풍자용으로 쓰였으나 한국에서는 우스꽝스러움·뜬금없는 전개로 소비
+  src: https://namu.wiki/w/Super%20idol%E7%9A%84%E7%AC%91%E5%AE%B9
+  use: false
+- text: 증류쉐이~ (마지막 물 뿌리는 부분)
+  note: 임팩트가 커서 한국에선 이렇게도 부름
+  src: https://namu.wiki/w/Super%20idol%E7%9A%84%E7%AC%91%E5%AE%B9
+  use: false
+- text: 증류쉐이 같은 노래는 안 되려나.
+  note: 루리웹 유머 게시판 댓글
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/60707414#cmt
+  text_en: I wonder if a song like 증류쉐이 wouldn't work.
+  note_en: Ruliweb humor comment (confirmed via search results only)

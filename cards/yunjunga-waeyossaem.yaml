@@ -1,0 +1,142 @@
+id: yunjunga-waeyossaem
+name:
+  ko: 윤정아 윤정아 왜요쌤 왜요쌤
+  en: null
+aliases:
+- 윤정아 윤정아
+- 왜요쌤 왜요쌤
+- 윤정아 챌린지
+- 왜요쌤 챌린지
+kind: format
+origin:
+  region: kr
+  source: 초등학생들이 올린 인스타 릴스 (가사는 정이랑 '쇼팽피아노학원'의 서윤정 캐릭터에서)
+  year: 2026
+  who: null
+  line: 윤정아~ 윤정아~ / 왜요쌤~ 왜요쌤~(호출·응답 구조만)
+  look: 올림머리 두 명, 나른한 목소리와 박자 맞춘 몸짓
+  verified: web
+  src: https://gogumafarm.kr/%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ec%95%8c%eb%a0%a4-%eb%8b%ac%eb%9e%ac%ec%a7%80-2026%eb%85%84-1%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+fetch:
+  query:
+  - 윤정아 챌린지 왜요쌤
+  urls:
+  - url: https://www.youtube.com/watch?v=ZsRIk5sxcaM
+    start: '0:05.5'
+    end: '0:13.0'
+    note: 파생 뮤비 쇼츠 '윤덩아 왜요쌤 뮤비'(38초, 2026-02-14). 원본(인스타 릴스)은 유튜브에 없어 못 찾음. 호출-응답 구조는 쇼팽피아노학원(정이랑의 진기명기 채널)에서 따온
+      것으로 문서(고구마팜 2026-01-26)에 나옴.
+  local: null
+  queries: []
+meaning: 힘 빠진 목소리로 부르고 답하는 춤 챌린지
+explain: 2026년 1월 한 초등학생의 릴스에서 시작됐고, 노래 속 이름은 개그맨 정이랑의 '쇼팽피아노학원' 속 초등학생 서윤정에서 따왔다. 나른한 목소리에 맞춰 살랑살랑 춤춘다. 혼내는 말에
+  건성으로 대꾸하는 상황극을 할 때 쓴다.
+meaning_en: A limp call-and-response dance challenge ('Yoonjung!' 'Yes, teacher?').
+emotion:
+- 능청
+- 체념
+- 장난
+use_when:
+- 조교님이 출석을 다시 부르자 늘어지게 대답할 때
+- 점장님이 이름을 두 번 부를 때까지 딴짓할 때
+- 룸메이트가 설거지하라고 부르는데 누워서 답할 때
+- 동아리 후배와 호흡 맞춰 장기자랑을 준비할 때
+use_when_en:
+- When you drawl back as the TA calls roll again
+- When you ignore your manager until the second call
+- When you answer a roommate's dish reminder lying down
+- When you rehearse a talent-show bit with a junior
+avoid:
+- 원곡 음원을 길게 깔기
+- 가사를 자막에 옮겨 적기
+- 혼내는 쪽을 실제 선생님으로 조롱하기
+avoid_en:
+- Playing the original track for long
+- Copying the lyrics into captions
+- Mocking a real teacher as the one doing the scolding
+swap:
+  keep:
+  - 이름 반복 + 왜요쌤 응답
+  change:
+  - 이름
+  - 혼나는 이유
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: full 4초. A가 이름을 부르고 B가 '왜요쌤~'으로 대답하는 호출·응답을 박에 맞춰 반복한다. 곡은 쓰지 않거나 1초 안쪽. 릴스 전용.
+  example:
+    situation: 지각해서 혼나는 중
+    text: 민수야~ 민수야~ / 왜요쌤~ 왜요쌤~
+    situation_en: Getting scolded for being late
+    text_en: Minsu~ Minsu~ / Why, teacher~ Why, teacher~
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-01
+risk:
+  level: high
+  note: 원곡 음원에 저작권이 있어요. 가사를 길게 옮겨 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 고윤정(동명이인 배우, 챌린지 참여)
+  - 정이랑(개그맨, 유튜브 쇼팽피아노학원)
+  - 서윤정(콘텐츠 속 초등학생 캐릭터)
+  works:
+  - 유튜브 쇼팽피아노학원
+  - 듀오링고 코리아(브랜드 사례)
+  situations:
+  - 혼나는 상황
+  - 선생님
+  - 피아노학원
+  - 챌린지
+  - 춤
+  - 귀여운 사과
+  - 몰래 먹다 걸림
+  see:
+  - 올림머리
+  - 학원
+  - 춤
+  topic:
+  - 춤
+  - 틱톡 챌린지
+  - 학교
+  from:
+  - 쇼팽피아노학원
+  find:
+  - 혼나는 상황 춤
+  - 호출 응답 춤
+  - 영혼 없는 춤
+  - 선생님 부르기
+  - 나른한 목소리
+  - 박자 타는 춤
+  - 쌤 왜요
+  - 올림머리 두 명
+variants:
+- text: '버터떡 찾던 왜요쌤 근황 #왜요쌤 #dance #윤정아 #challenge #kpop'
+  note: 챌린지 쇼츠 제목
+  src: https://www.youtube.com/watch?v=TjRYNKjmKVQ
+  best: true
+  text_en: 'Update on the 왜요쌤 (''why, teacher'') who was looking for butter rice cake #왜요쌤 #dance #윤정아 #challenge
+    #kpop'
+  note_en: Challenge Shorts title
+- text: 이름 부분과 '~하지 말랬지' 앞부분을 바꿈
+  note: '고구마팜 2026-01-26: 이용자 변형 방식(가사 원문은 옮기지 않음). 블로그 제목처럼 텍스트만으로도 사용'
+  src: https://gogumafarm.kr/%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ec%95%8c%eb%a0%a4-%eb%8b%ac%eb%9e%ac%ec%a7%80-2026%eb%85%84-1%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+  use: false
+- text: 듀링이 호칭으로 개사한 듀오링고 브랜드 영상
+  note: 마스코트 둘이 유저 애칭 '듀링이'를 부르며 장소·음식만 바꾼 개사, 하루 만에 호응
+  src: https://gogumafarm.kr/%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ec%95%8c%eb%a0%a4-%eb%8b%ac%eb%9e%ac%ec%a7%80-2026%eb%85%84-1%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+  use: false
+- text: '🗣️찌엘아 왜요쌤 (원본밈: #윤정아 윤정아) #잼못타 #로블록스'
+  note: 이름을 바꿔 부른 로블록스 쇼츠 제목
+  src: https://www.youtube.com/watch?v=-1Rv0dRQzUU
+  text_en: '🗣️ Jjiel! 왜요쌤 (Why, teacher?) (original meme: #윤정아 윤정아) #Roblox'
+  note_en: Roblox Shorts title with the name swapped

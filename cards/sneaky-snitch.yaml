@@ -1,0 +1,128 @@
+id: sneaky-snitch
+name:
+  ko: Sneaky Snitch(살금살금 브금)
+  en: Sneaky Snitch
+aliases:
+- Sneaky Snitch
+- 살금살금 브금
+- Everybody Wanna Be A Superstar(Young Thug x Sneaky Snitch 매시업)
+kind: sound
+origin:
+  region: global
+  source: Kevin MacLeod (incompetech) - 유튜브 오디오 라이브러리에도 있음
+  year: null
+  who: Kevin MacLeod
+  line: null
+  look: null
+  verified: checked
+  src: https://licensing.routenote.com/blog/?p=5928
+  src2: null
+fetch:
+  query:
+  - Sneaky Snitch Kevin MacLeod
+  - incompetech Sneaky Snitch
+  urls:
+  - url: https://www.youtube.com/watch?v=QrqjLoPbnyY
+    start: '0:00.0'
+    end: '0:22.2'
+    note: 'Kevin MacLeod Archive(공식) — ''Kevin MacLeod: Sneaky Snitch''. 곡은 Kevin MacLeod(incompetech, CC BY 곡 —
+      쓰면 저작자 표시 필요).'
+  - url: https://www.myinstants.com/en/instant/sneaky-snitch/
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 피치카토 살금살금 - 몰래 하는 행동 BGM
+explain: Kevin MacLeod가 만든 피치카토 곡 〈Sneaky Snitch〉로, 살금살금 걷는 듯한 소리. 야식을 몰래 먹는 것처럼 몰래 하는 행동 장면의 배경음으로 쓴다.
+meaning_en: Tiptoeing pizzicato BGM for doing something sneaky.
+emotion:
+- 살금살금
+- 장난
+- 몰래
+use_when:
+- 몰래 뭔가 하는 컷(야식·몰래 가기)
+- '''조용히…'' 자막 뜨는 컷'
+- 리뷰 도망 컷
+use_when_en:
+- Sneaking around (late snacks, slipping out)
+- Shots with a 'quietly...' caption
+- Running away from a review
+avoid:
+- 오래된 곡인데 새 곡처럼 소개하기
+- CC BY 출처 표기를 빼먹기
+- 음량을 키워 말소리를 덮기
+avoid_en:
+- Presenting this old track as something fresh
+- Leaving out the CC BY credit
+- Turning it up so it covers the voice
+swap:
+  keep:
+  - 시작 피치카토 도입부
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 몰래 하는 컷에 피치카토 도입부를 박에 맞춰 낮게 깐다. 출처 표기 필요. 말소리와 겹치면 -20dB.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: Kevin MacLeod 곡이라 쓸 때 만든 사람 이름을 같이 적어 주세요(CC BY). 오래 쓰인 곡이라 낡은 느낌이 나요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - Kevin MacLeod
+  - Young Thug(매시업 상대 가수)
+  works:
+  - incompetech
+  - RouteNote Licensing
+  - TikTok
+  - Goofy Ahh(KYM 시리즈)
+  - Four In A Bed · Come Dine With Me(RouteNote이 비유한 TV 프로)
+  situations:
+  - 살금살금
+  - 몰래
+  - 들통날 것 같음
+  - 장난
+  - 민망한 순간
+  - 도둑질
+  - 코미디 BGM
+  topic:
+  - 효과음
+  - 영어권 밈
+  find:
+  - 몰래 하는 행동 음악
+  - 살금살금 걷는 소리
+  - 피치카토 소리
+  - 도둑 BGM
+  - 발소리 죽이고
+  - 몰래 가는 장면
+  - 음흉한 배경음
+variants:
+- text: '"Bro Found The Ultimate Edit Music 🗿" - Lalo Salamanca | Sneaky Snitch'
+  note: 유튜브 쇼츠 제목, 드라마 인물이 몰래 움직이는 장면에 이 곡을 깔아 편집
+  src: https://www.youtube.com/watch?v=s9pXlvr4gjw
+  best: true
+  note_en: 'YouTube Shorts: song over a drama character sneaking'
+- text: Everybody Wanna Be A Superstar / Young Thug x Kevin MacLeod's "Sneaky Snitch"
+  note: 2022년 5월 틱톡 영상에서 Young Thug 'Superstar'와 이 곡을 섞은 리믹스가 'goofy ahh' 사운드로 퍼지고 2023년 초 슬라이드쇼에도 쓰임
+  src: https://amp.knowyourmeme.com/memes/everybody-wanna-be-a-superstar-young-thug-x-kevin-macleods-sneaky-snitch
+  use: false
+- text: 'Sneaky Snitch #memes #breakingbad #shorts'
+  note: 유튜브 쇼츠 제목, 브레이킹 배드 장면에 이 곡을 붙인 밈 편집
+  src: https://www.youtube.com/watch?v=K4DofuwpjEE
+  note_en: 'YouTube Shorts title: meme edit on a Breaking Bad scene'
+- text: 소개팅녀가 술을 천천히 마신 이유
+  note: 유튜브 쇼츠 제목. 속셈이 있는 상황 영상에 브금으로 넣고 설명란에 곡명 표기
+  src: https://www.youtube.com/shorts/A6TzibbX-7Y
+  text_en: Why my blind date drank so slowly
+  note_en: YouTube Shorts title; used as BGM for a hidden-motive scene

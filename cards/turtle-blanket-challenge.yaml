@@ -1,0 +1,132 @@
+id: turtle-blanket-challenge
+name:
+  ko: 다비치 거북이 챌린지
+  en: null
+aliases:
+- 이불 거북이
+- 이불 거북이 챌린지
+- 다비치 거북이 챌린지(이불 거북이)
+- 거북이 챌린지
+- 지나가는 거북입니다
+kind: format
+origin:
+  region: kr
+  source: X에서 주목받은 해외 이불 거북이 영상에 다비치 '거북이'를 BGM으로 넣으며 시작, 10월부터 릴스에서 모방 영상 급증
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/283
+  note: 가게에서는 쟁반을, 사무실에서는 무릎담요를 등껍질로 삼기도 한다.
+fetch:
+  query:
+  - 다비치 거북이 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=12u5oZpowzs
+    start: '0:00.0'
+    end: '0:09.5'
+    note: DAVICHI(공식) — 소리 원본 = 다비치 '거북이'(2013) 공식 채널 영상(224초).
+  - url: https://www.youtube.com/watch?v=S98vfStAxyA
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 이불을 등껍질처럼 쓰고 기어가는 놀이
+explain: 외국의 누군가가 이불을 쓰고 기는 영상이 X에서 눈에 띄었고, 여기에 '거북이'라는 다비치 노래를 붙인 것이 시작이다. 2026년 10월에는 릴스로 번졌다. 담요나 쟁반을 등에 얹고 느릿느릿
+  기어간다. 추워서 이불 밖으로 나가기 싫은 마음을 보여 줄 때 찍는다.
+meaning_en: Crawling like a turtle with a blanket as the shell
+emotion:
+- 귀여움
+- 느림
+use_when:
+- 추운 아침 이불을 뒤집어쓴 채 화장실에 갈 때
+- 일요일 오후에 이불째 거실까지 기어갈 때
+- 카페 사장이 쟁반을 지고 신메뉴를 알릴 때
+- 사무실에서 담요를 두른 채 동료 뒤를 지나갈 때
+use_when_en:
+- Heading to the bathroom wrapped in your blanket on a cold morning
+- Crawling to the living room with your duvet on a Sunday
+- A cafe owner promoting a new menu with a tray on their back
+- Sneaking past a coworker wrapped in a lap blanket
+avoid:
+- 곡 원본을 길게 깔기(음원 저작권)
+- 이불 등껍질 없이 기어가기만 찍기
+- 학교·공모전 제출 영상
+avoid_en:
+- Playing the original song at length (song copyright)
+- Filming only the crawling, with no blanket shell
+- School or contest videos
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 바닥 높이에 카메라를 두고 이불 더미가 화면 한쪽에서 천천히 들어오게 한 뒤, 고개를 내밀 때 '지나가는 거북입니다'를 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-10
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 다비치
+  works:
+  - 다비치 '거북이'
+  - 인스타그램 릴스
+  situations:
+  - 이불 속
+  - 추위
+  - 기상 거부
+  - 기어가기
+  - 귀여움
+  - 집콕
+  - 매장 홍보
+  see:
+  - 이불
+  - 거북이
+  - 기어가기
+  topic:
+  - 노래
+  - 틱톡 챌린지
+  - 동물
+  from:
+  - 다비치
+  - 릴스
+  find:
+  - 이불 쓰고 기어가기
+  - 거북이 등껍질 이불
+  - 이불 거북이
+  - 이불 뒤집어쓴 영상
+  - 기어가는 챌린지
+  - 거북이 노래 영상
+  - 이불 쓰고 걷기
+  - 거북이 챌린지
+variants:
+- text: 지나가는 거북입니다. 계속 지나갈게요🐢
+  note: 유튜브 영상 제목, 이불 쓰고 기어가기
+  text_en: Just a turtle passing by. I'll keep on passing 🐢
+  note_en: 'YouTube title: crawling under a blanket'
+  src: https://www.youtube.com/watch?v=S98vfStAxyA
+  best: true
+- text: 이불 덮고 잤을 뿐인데 거북이가 돼버림 🐢
+  note: 유튜브 영상 제목, 이불이 등껍질 된 모습
+  text_en: I just slept under my blanket and turned into a turtle 🐢
+  note_en: 'YouTube title: the blanket as a shell'
+  src: https://www.youtube.com/watch?v=IeU6MGob1E0
+- text: '#거북이 #다비치 #방구석여행 이거 찍다가 현타옴..ㅋㅋㅋㅋㅋ🤣🤣🤣'
+  note: 유튜브 영상 제목, 직접 따라 찍은 후기
+  text_en: '#turtle #Davichi #roomtrip Filming this made me question my life lol 🤣🤣🤣'
+  note_en: YouTube title after trying the challenge
+  src: https://www.youtube.com/watch?v=FKnvz13Xe5Q

@@ -1,0 +1,142 @@
+id: dongjak-gutman
+name:
+  ko: 동작 그만, 밑장 빼기냐
+  en: Freeze. Dealing from the bottom?
+aliases:
+- 동작 그만
+- 밑장빼기냐
+- 타짜 밑장빼기
+kind: line
+origin:
+  region: kr
+  source: 타짜 (영화)
+  year: 2006
+  who: 아귀(김윤석)가 고니의 밑장빼기를 잡아낼 때
+  line: 동작 그만, 밑장 빼기냐
+  look: null
+  verified: checked
+  src: https://www.fnnews.com/news/202207220546283407
+  src2: https://namu.wiki/w/%ED%83%80%EC%A7%9C(%EC%98%81%ED%99%94)/%EB%AA%85%EB%8C%80%EC%82%AC
+fetch:
+  query:
+  - 타짜 동작 그만 밑장빼기냐
+  urls:
+  - url: https://www.youtube.com/watch?v=uJrDhx8Oe_0
+    start: '3:39.0'
+    end: '3:44.0'
+    note: '영화 타짜 마지막 대국 장면, 아귀가 고니 손목을 잡으며 ''동작 그만, 밑장 빼기냐?'' 외치는 장면 (이어지는 대사: 뭐야? 내 패하고 정마담 패 밑에서 뺐지)'
+  local: null
+meaning: 반칙 현장을 잡아냄
+explain: 영화 〈타짜〉에서 아귀가 고니의 밑장빼기를 잡아내며 한 말 '동작 그만, 밑장 빼기냐'. 반칙이나 꼼수를 쓰다 걸렸을 때 쓴다.
+meaning_en: '''Freeze! Dealing from the bottom?'' — catching someone in the act of cheating.'
+emotion:
+- 적발
+- 긴장
+use_when:
+- 반칙·꼼수 걸릴 때
+- 보드게임에서 친구가 몰래 카드를 바꿔치기할 때
+- 시험 중 옆자리가 슬쩍 커닝하다 걸릴 때
+- 가위바위보를 하고 나서 슬쩍 손을 바꿀 때
+use_when_en:
+- Catching cheating or sneaky tricks
+- When a friend secretly swaps a card in a board game
+- When the person next to you gets caught sneaking a peek during an exam
+- When someone switches their hand after rock-paper-scissors
+avoid:
+- 영화 원본 장면을 길게 쓰기
+- 진짜 도박·사기 피해를 가볍게 다루기
+- 반칙이 아닌 평범한 장면에 쓰기
+avoid_en:
+- Using a long original film scene
+- Treating real gambling or fraud damage lightly
+- Using it on an ordinary scene with no cheating
+swap:
+  keep:
+  - 대사
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 꼼수가 들키는 컷에 문구만 박에 맞춰. 소리 없음.
+  example:
+    situation: 친구가 내 감자튀김 몰래 가져감
+    text: 동작 그만, 밑장 빼기냐
+    situation_en: A friend sneaks my fries
+    text_en: Freeze — dealing from the bottom?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 아귀
+  - 고니
+  - 정 마담
+  - 조승우
+  - 김혜수
+  - 김윤석(출연진)
+  works:
+  - 타짜(2006)
+  situations:
+  - 반칙
+  - 속임수
+  - 현장 적발
+  - 도박
+  - 거짓말
+  - 증거
+  - 눈치채기
+  see:
+  - 카드
+  - 도박판
+  - 화투
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 타짜
+  find:
+  - 반칙 잡는 장면
+  - 화투판 반칙
+  - 카드 밑에서 빼기
+  - 도박 영화 명대사
+  - 속임수 걸림
+  - 동작 그만
+  - 도박꾼 대사
+  - 사기 치다 걸림
+variants:
+- text: 동작그만 첫판부터 장난질이냐
+  note: 디시 게임 갤 글 제목, 첫 뽑기부터 이상한 결과가 나오자
+  src: https://gall.dcinside.com/mgallery/board/view/?id=sevennightsrebirth&no=1442327
+  best: true
+  text_en: 동작그만 (freeze), cheating from the very first round?
+  note_en: DC game gallery title, after an odd first gacha pull
+- text: 손은 눈보다 빠르다!
+  note: 평 경장의 대사. 타짜 대표 대사로 같이 꼽힘
+  src: https://namu.wiki/w/%ED%83%80%EC%A7%9C(%EC%98%81%ED%99%94)/%EB%AA%85%EB%8C%80%EC%82%AC
+  use: false
+- text: 나 이대 나온 여자야
+  note: fnnews 기사가 같이 든 타짜 대표 밈 대사(정 마담)
+  src: https://www.fnnews.com/news/202207220546283407
+  use: false
+- text: OpenAI 사용자들에게 밑장뺴기 하다 걸렸네
+  note: 디시 갤 글 제목, 서비스가 몰래 바꾼 걸 잡아냈다며
+  src: https://gall.dcinside.com/board/view/?id=idolmaster_new1&no=10084140
+  text_en: OpenAI got caught 밑장빼기 (dealing from the bottom) on its users
+  note_en: DC gallery title; caught a service changing things quietly
+- text: 룰렛 밑장 빼기 ㅋㅋㅋㅋ
+  note: 디시 게임 갤 글 제목, 게임 룰렛 결과가 조작 같다며
+  src: https://gall.dcinside.com/mgallery/board/view/?id=sevennightsrebirth&no=1440869
+  text_en: Roulette 밑장 빼기 (dealing from the bottom) lol
+  note_en: DC game gallery title; the roulette result looks rigged

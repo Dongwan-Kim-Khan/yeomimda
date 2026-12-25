@@ -1,0 +1,109 @@
+id: elastine
+name:
+  ko: 엘라스틴 했어요
+  en: I used Elastine
+aliases:
+- 다시 엘라스틴 했어요
+- 전지현 엘라스틴
+- 나 엘라스틴 했어
+kind: line
+origin:
+  region: kr
+  source: LG생활건강 〈엘라스틴〉 TV 광고
+  year: 2001
+  who: 전지현
+  line: 엘라스틴 했어요
+  look: 긴 생머리를 찰랑이며 웃는 전지현의 샴푸 광고 모습
+  verified: web
+  src: https://namu.wiki/w/%EC%97%98%EB%9D%BC%EC%8A%A4%ED%8B%B4(%ED%97%A4%EC%96%B4%EC%BC%80%EC%96%B4)
+  src2: https://www.lg.co.kr/media/release/20617
+fetch:
+  query:
+  - 전지현 엘라스틴 했어요
+  urls: []
+  local: null
+meaning: 윤기 나는 머릿결이나 한껏 가꾼 상태를 뽐내는 광고 말투
+explain: 2001년 출시된 LG생활건강 헤어케어 브랜드 〈엘라스틴〉 광고에서 전지현이 한 말이다. 찰랑이는 긴 생머리 장면과 함께 유명해졌고, 2019년 전지현이 모델로 다시 뽑히며 또 언급됐다.
+  머릿결이나 외모가 유독 잘 정돈된 날 농담처럼 뽐낼 때 쓴다.
+meaning_en: A famous 2001 Korean shampoo ad catchphrase by Jun Ji-hyun, used playfully when showing off shiny hair
+  or a fresh look.
+emotion:
+- 자신감
+- 능청
+- 추억
+- 칭찬
+use_when:
+- 미용실에서 클리닉 받고 나온 뒤 친구가 머릿결을 칭찬할 때
+- 면접이나 소개팅 아침에 드라이가 뜻밖에 완벽하게 잡혔을 때
+- 강아지나 고양이 털이 빗질 뒤 반질반질하게 빛날 때
+- 장마철에도 곱슬거림 없이 앞머리를 사수했을 때
+use_when_en:
+- When a friend compliments your hair after a salon treatment
+- When your morning blowout turns out unexpectedly spotless before a date
+- When a pet's coat gleams after brushing
+- When your bangs somehow survive a humid rainy day
+avoid:
+- 탈모 고민을 진지하게 털어놓는 대화에 놀림조로 붙이기
+- 타사 헤어 제품 홍보 영상에 그대로 삽입하기
+avoid_en:
+- Teasing someone who is seriously talking about hair loss
+- Placing the brand name unchanged inside a competing hair product ad
+swap:
+  keep:
+  - 브랜드명을 동사처럼 쓰는 '했어요' 말투
+  change:
+  - 관리하거나 바꾼 대상 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 자막 한 줄만 띄우거나 머리를 쓸어 넘기는 동작에 가볍게 얹어 1~2초 쓴다.
+  example:
+    situation: 고데기하고 등교했더니 동기가 머리가 반짝거린다며 묻는 상황
+    text: 저 엘라스틴 했어요
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 상표가 들어간 TV 광고 문구라 영상 원본을 쓰면 저작권·상표권 문제가 생길 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 전지현
+  works:
+  - 엘라스틴
+  situations:
+  - 칭찬
+  - 외모
+  - 장난
+  - 추억
+  see:
+  - 긴 생머리
+  - 머릿결
+  - 샴푸 광고
+  topic:
+  - 광고
+  - 말투·대사
+  - 패션·외모
+  from:
+  - 엘라스틴
+  find:
+  - 찰랑이는 머리 광고
+  - 전지현 샴푸 광고
+  - 머릿결 칭찬 대답
+  - LG생활건강 샴푸 문구
+variants:
+- text: 다시 엘라스틴 했어요
+  note: 2019년 전지현 재발탁 보도 기사 제목
+  src: https://www.cosinkorea.com/news/article.html?no=31487
+  text_en: I used Elastine again
+  note_en: Headline of a 2019 news article on Jun Ji-hyun returning as model

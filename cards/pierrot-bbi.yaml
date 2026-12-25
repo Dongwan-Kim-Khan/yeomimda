@@ -1,0 +1,140 @@
+id: pierrot-bbi
+name:
+  ko: 삐에로 밈 (OO삐)
+  en: null
+aliases:
+- 삐에로 붐
+- OO삐
+- 삐바삐
+- 개대박삐
+- 선배삐
+- 삐출
+- 삐에로 출신
+- 정통삐
+kind: line
+origin:
+  region: kr
+  source: 2026-08-13 온라인 커뮤니티 고민 글('삐에로 남친이랑 결혼할 수 있어?')
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://gogumafarm.kr/%eb%8c%80%eb%b0%95%ec%82%90-%ec%82%90%eb%b0%94%ec%82%90-%eb%b0%88%ec%9e%98%ec%95%8c%ec%82%90-%eb%a7%8c%eb%93%a4%ec%96%b4-%ec%a3%bc%eb%8a%94-2026%eb%85%84-8%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88/
+fetch:
+  query:
+  - 삐에로 붐 밈
+  - 삐출 연예인
+  urls:
+  - url: https://www.youtube.com/watch?v=WmfLQpxd1Cs
+    start: '1:59.0'
+    end: '2:02.5'
+    note: SBS 뉴스(공식) — SBS 뉴스 공식 현장영상('피에로 밈' 뭐길래). 화면 하단 '박건우 | 10년 차 정통삐' 명패와 함께 '본격적으로 삐에로 활동을 하기 시작하면서 정통적인
+      코스를 밟았다고 말씀드릴 수 있죠' 자막.
+  - url: https://youtu.be/Qe9mVNyNCjM
+    start: null
+    end: null
+    note: 초록우산 — 문구 밈이라 시각은 없음. '삐에로 이용주 14년 만에 복귀했습니다 l 피식대학 이용주, 정재형, 김민수ㅣ친구따라 아프리카 티저'(63초, 2026-08-20). 삐에로(이용주)
+      소재 영상이 맞지만 밈의 시작점인지는 확인하지 못함.
+  local: null
+meaning: 삐에로를 'OO삐'로 줄여 부르는 말장난
+explain: 2026년 8월 '삐에로 남친이랑 결혼할 수 있어?'라는 고민 글에서 시작됐다. 글쓴이가 '선배삐', '개대박삐', '삐바삐'처럼 줄여 부른 것이 재미있다며 퍼졌다. 낱말 끝에 '삐'를
+  붙여 놀 때 쓴다.
+meaning_en: Short '-ppi' names for clowns (pierrot), spun off from a relationship advice post
+emotion:
+- 웃음
+- 장난
+use_when:
+- 동아리 선배를 장난스럽게 선배삐라고 부를 때
+- 사람마다 다르다는 말을 삐바삐로 바꿔 할 때
+- 친구가 풍선으로 강아지를 만들어 보일 때
+- 단톡방에서 말끝마다 삐를 붙이며 놀 때
+use_when_en:
+- When you playfully call your club senior 'seonbae-ppi'
+- When you say 'it varies by person' as 'ppi-ba-ppi'
+- When a friend twists a balloon into a dog
+- When the group chat ends every word with '-ppi'
+avoid:
+- 실존 방송인을 놀리는 쪽으로 쓰기
+- '''~삐'' 호칭 맥락 없이 낱말만 쓰기'
+- 이름을 단정해 소개하기
+avoid_en:
+- Making fun of the real TV personality
+- Using just the word without the '-ppi' nickname context
+- Stating whose name it is as certain
+swap:
+  keep:
+  - ~삐 호칭
+  change:
+  - 앞 낱말
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 단어 끝에 '삐'를 붙이는 말장난 한 줄만, 박 첫머리에 얹는다. 무음.
+  example:
+    situation: 동아리 선배 호칭
+    text: 선배삐
+    situation_en: What to call a club senior
+    text_en: 선배삐 (senior + -ppi)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-08
+risk:
+  level: mid
+  note: 실제 방송인을 언급할 때 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이용주
+  - 이은지
+  - 허경환
+  - 윤경호
+  - 버드리(품바)
+  works:
+  - 초록우산 영상 '삐에로 이용주 14년 만에 복귀했습니다'
+  situations:
+  - 삐에로
+  - 호칭
+  - 직업
+  - 커뮤니티 고민 글
+  - 품바
+  - 결혼 고민
+  - 연예인 출신
+  see:
+  - 광대
+  topic:
+  - 예능
+  - 줄임말·신조어
+  find:
+  - 광대 출신
+  - 삐에로 호칭
+  - 선배삐
+  - 방송인 화제
+  - 삐에로 남자친구
+  - 삐바삐
+  - 광대 분장
+  - 호칭 놀이
+variants:
+- text: 선배삐 / 개대박삐 / 삐바삐
+  note: 고민 글 작성자가 삐에로 남친의 특징을 'OO삐'로 줄여 부른 표현(삐바삐 = 사람 바이 사람의 변형)
+  src: https://gogumafarm.kr/%eb%8c%80%eb%b0%95%ec%82%90-%ec%82%90%eb%b0%94%ec%82%90-%eb%b0%88%ec%9e%98%ec%95%8c%ec%82%90-%eb%a7%8c%eb%93%a4%ec%96%b4-%ec%a3%bc%eb%8a%94-2026%eb%85%84-8%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88/
+  text_en: 선배삐 / 개대박삐 / 삐바삐 (words with the clown suffix '-삐')
+  note_en: A poster's shorthand for traits of her clown boyfriend
+- text: 삐출(삐에로 출신)
+  note: 삐에로 출신 방송인이 많다는 사실이 바이럴되며 생긴 말
+  src: https://gogumafarm.kr/%eb%8c%80%eb%b0%95%ec%82%90-%ec%82%90%eb%b0%94%ec%82%90-%eb%b0%88%ec%9e%98%ec%95%8c%ec%82%90-%eb%a7%8c%eb%93%a4%ec%96%b4-%ec%a3%bc%eb%8a%94-2026%eb%85%84-8%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88/
+  use: false
+- text: 삐의 귀환 / 정통삐가 온다
+  note: 초록우산 영상에 달린 댓글 반응
+  src: https://gogumafarm.kr/%eb%8c%80%eb%b0%95%ec%82%90-%ec%82%90%eb%b0%94%ec%82%90-%eb%b0%88%ec%9e%98%ec%95%8c%ec%82%90-%eb%a7%8c%eb%93%a4%ec%96%b4-%ec%a3%bc%eb%8a%94-2026%eb%85%84-8%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88/
+  best: true
+  text_en: The return of 삐 (Ppi) / the authentic 삐 is coming
+  note_en: Comment reactions on a ChildFund Korea video

@@ -1,0 +1,126 @@
+id: naengmyeon-chugyeok
+name:
+  ko: 냉면집 추격씬
+  en: Naengmyeon Restaurant Chase
+aliases:
+- 냉면집 도주씬
+- 돈가방 추격전
+- 악인 2종 경기
+- 데블 매치
+- 신구 악마 콤비
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC) 돈가방을 갖고 튀어라
+  year: null
+  who: 박명수 vs 노홍철
+  line: (자막 중심)
+  look: 브금과 어우러진 긴장감의 냉면집 신경전과 한강 추격
+  verified: checked
+  src: https://namu.wiki/w/%EB%AC%B4%ED%95%9C%EB%8F%84%EC%A0%84%20%EB%A0%88%EC%A0%84%EB%93%9C
+fetch:
+  query:
+  - 무한도전 돈가방 냉면집 박명수 노홍철
+  urls:
+  - url: https://www.youtube.com/watch?v=6m50EfuMGxw
+    start: '4:32.5'
+    end: '4:41.5'
+    note: 올끌 (All of MBClassic)(공식) — 무한도전 돈가방을 갖고 튀어라 2편(2008-06-28) 냉면집 추격씬 하이라이트. 노홍철이 돈가방을 낚아채 도주하고 박명수가 추격함.
+  local: null
+meaning: 두 악마 콤비의 데블매치
+explain: 〈무한도전〉 '돈가방을 갖고 튀어라'에서 박명수와 노홍철이 냉면집에서 신경전을 벌이다 한강 추격까지 이어진 장면. 둘을 '데블 매치'라 부른다. 눈치 싸움할 때 쓴다.
+meaning_en: Naengmyeon restaurant chase scene — two devilish rivals in a battle of wits.
+emotion:
+- 긴장
+- 웃음
+use_when:
+- 두 사람이 서로 눈치 싸움하는 장면
+- 마지막 치킨 조각을 두고 서로 눈치 싸움할 때
+- 룸메이트와 누가 먼저 설거지할지 신경전을 벌일 때
+- 계산서 앞에서 서로 눈치만 볼 때
+use_when_en:
+- Two people sizing each other up
+- When you size each other up over the last chicken piece
+- When you and your roommate stare off over who washes up first
+- When everyone eyes each other as the bill arrives
+avoid:
+- 방송 원본을 길게 쓰기(MBC 저작권)
+- 긴장 없는 일상 장면에 브금만 깔기
+- 학교·공모전 제출 영상
+avoid_en:
+- Using a long original broadcast clip (MBC copyright)
+- Just playing the BGM on an everyday scene with no tension
+- School or contest videos
+swap:
+  keep:
+  - 브금 긴장감
+  change:
+  - 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 두 사람이 눈치 싸움하는 컷에 긴장감 있는 브금을 원음으로 짧게 깔고, 자막으로 상황만 한 줄.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 장면이라 저작권은 방송사와 제작사에 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 박명수
+  - 노홍철
+  - 유재석
+  - 전진
+  works:
+  - 무한도전 돈가방을 갖고 튀어라(2008-06-21~07-05, 110~112회)
+  situations:
+  - 추격전
+  - 도주
+  - 배신
+  - 돈가방
+  - 악당
+  - 몸개그
+  - 브금 긴장감
+  see:
+  - 냉면
+  - 돈가방
+  - 한강
+  topic:
+  - 예능
+  - 음식
+  - 코미디
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 냉면집 대치
+  - 돈가방 추격
+  - 악당 콤비
+  - 긴장감 브금
+  - 한강 추격전
+  - 음식점 신경전
+  - 악역 연기
+  - 추격씬 예능
+variants:
+- text: 냉면집은 머리속에서 FHD로 재생가능 ㅋㅋㅋㅋㅋㅋ
+  note: 디시 두산 베어스 갤러리 글 본문(2020-09-12, 제목 '본인 무도 레전드는 돈가방을 들고 튀어라')
+  src: https://gall.dcinside.com/board/view/?id=doosanbears_new1&no=3070216
+  best: true
+  text_en: I can replay the naengmyeon restaurant scene in my head in Full HD lololol
+  note_en: DC Doosan Bears board post (2020-09)
+- text: 그 노홍ㅊ 냉면씬 카메라 감독이며 전부 방심하고 있던 찰나
+  note: 디시 런닝맨 마이너 갤러리 글 본문(2016-01-17, 제목 '광수 이름표 장면 그거랑 똑같은거 아님?'). 런닝맨 돌발 장면을 이 장면에 견줌
+  src: https://gall.dcinside.com/mgallery/board/view/?id=runningman&no=50674
+  text_en: Like that Noh Hong-chul naengmyeon scene, when the camera crew and everyone let their guard down
+  note_en: DC Running Man board post (2016-01) comparing a scene

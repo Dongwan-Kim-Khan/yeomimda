@@ -1,0 +1,156 @@
+id: tiki-phonk-bro
+name:
+  ko: 야 브로 😭🙏 왜 티키 폰크 안 썼어
+  en: Hey brother, why didn't you use Tiki Phonk
+aliases:
+- 티키 폰크 댓글
+- 야 브로 하나만 물어보자
+- 왜 티키 티키 폰크 안 쓴 거야
+- Tiki Phonk copypasta
+- Emojipasta
+- Yara Yara Phonk 버전
+kind: line
+origin:
+  region: global
+  source: 2026년 5월 해외 인스타그램 편집 영상(주로 Yara Yara Phonk)에 달리던 영어 댓글이 8월 국내 틱톡으로 퍼짐. 유튜브에는 한참 뒤에 번역판이 돌았음
+  year: 2026
+  who: null
+  line: 야 브로 😭🙏 하나만 물어보자, 이번엔 왜 티키 티키 폰크 안 쓴 거야? 🗿 솔직히 티키 폰크였으면 분위기랑 완전 찰떡 맞았고, 편집이 훨씬 더 에너지 넘쳤을 거야 ⚡🔥
+  look: 유튜브 댓글 한 덩어리. 😭🙏 🗿 ⚡🔥 🎧💥 이모지가 정해진 자리에 박힌 긴 훈수 문장. 곡 이름 자리만 바꿔 씀(인 디스 타운 폰크 등)
+  verified: checked
+  src: https://namu.wiki/w/Hey%20brother%20%F0%9F%98%AD%F0%9F%99%8F%20I%20gotta%20ask%2C%20why%20didn%E2%80%99t%20you%20use%20Tiki%20Phonk%20this%20time%3F%20%F0%9F%97%BF%20Honestly%2C%20Tiki%20Phonk%20would%E2%80%99ve%20matched%20the%20whole%20vibe%20perfectly%20and%20made%20the%20edit%20way%20more%20energetic%20%E2%9A%A1%F0%9F%94%A5
+  src2: null
+fetch:
+  query:
+  - Tiki Phonk
+  - 티키 티키 폰크
+  urls:
+  - url: https://www.youtube.com/watch?v=5L4nfHpdV5I
+    start: '0:00.0'
+    end: '0:04.5'
+    note: '티키 폰크 밈 해설 영상 도입부. ''Girls: laugh if you Hate tiki tiki'' → ''Me and the boys'' 예시 짤이 표시됨. 원래는 해외 인스타·유튜브
+      댓글 카피파스타 밈.'
+  local: null
+meaning: 왜 그 노래 안 썼냐고 훈수 두는 복붙 댓글
+explain: 해외 인스타그램 편집 영상에 달리던 영어 훈수 댓글이 2026년 8월 국내 틱톡으로 퍼졌다. 긴 문장과 이모지는 그대로 두고 곡 이름만 바꿔 붙인다. 남의 선택에 진지한 척 오지랖을 부릴
+  때 쓴다.
+meaning_en: A copy-paste comment asking 'bro, why didn't you use Tiki Phonk?', with the song name swapped.
+emotion:
+- 오지랖
+- 웃김
+- 진지한 척
+use_when:
+- 친구가 올린 여행 영상에 선곡이 아쉽다고 장난칠 때
+- 점심 사진을 보고 왜 마라탕이 아니냐고 따질 때
+- 발표 자료에 왜 화면 전환 효과를 안 넣었냐고 놀릴 때
+- 내 브이로그에 내가 먼저 훈수 댓글을 달아 둘 때
+use_when_en:
+- When you tease a friend's trip video about its song
+- When you demand to know why lunch wasn't malatang
+- When you mock slides for having no transitions
+- When you leave the nagging comment on your own vlog
+avoid:
+- 실제 남의 영상에 훈수 댓글로 달기(도배)
+- 이모지 자리를 바꿔 쓰기
+- '''야 브로 😭🙏 하나만 물어보자'' 시작을 빼고 쓰기'
+avoid_en:
+- Posting it as a know-it-all comment on real people's videos (spam)
+- Moving the emoji to a different spot
+- Dropping the '야 브로 😭🙏 하나만 물어보자' opening
+swap:
+  keep:
+  - '''야 브로 😭🙏 하나만 물어보자'' 시작'
+  - 이모지 자리(😭🙏 🗿 ⚡🔥)
+  - '''~였으면 분위기랑 완전 찰떡'' 훈수 말투'
+  change:
+  - '''티키 티키 폰크'' 자리의 곡·도구 이름'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 내 편집·BGM 선택에 스스로 훈수 두는 댓글 캡처 형식으로 곡 이름 자리만 바꿔 얹는다. 무음.
+  example:
+    situation: 친구 편집 영상 댓글
+    text: 야 브로 😭🙏 왜 이번엔 티키 폰크 안 쓴 거야? 🗿
+    situation_en: Comment on a friend's edit
+    text_en: Bro 😭🙏 why didn't you use Tiki Phonk this time? 🗿
+tts:
+  ok: true
+  read: 야 브로~ / 하나만 **물어보자** / 이번엔 왜 / **티키 폰크** / 안 쓴 거야?
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-08
+risk:
+  level: low
+  note: null
+examples:
+- where: 요즘밈 댓글 (2026-12-12 '하나 더 있다는 온도')
+  url: https://www.youtube.com/watch?v=mdeOO2FOLMY
+  note: 티키 티키 폰크 원형
+- where: 밈달팽이 댓글 (2026-12-08 Pleccative Numbers)
+  url: https://www.youtube.com/watch?v=r9EiiF4u3iU
+  note: '''인 디스 타운 폰크''로 곡 이름만 바꾼 변형'
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - Tiki Phonk
+  - Yara Yara Phonk
+  - 소갈비찜 레시피 밈(유튜브 전파 형태)
+  situations:
+  - 편집 훈수
+  - 댓글 복붙
+  - 음악 추천
+  - 저퀄리티 영상 비꼬기
+  - 오지랖
+  - 숏폼 편집
+  - 이모지
+  see:
+  - 이모지
+  topic:
+  - 인터넷 문화
+  - 노래
+  - 유튜버·스트리머
+  from:
+  - 유튜브
+  find:
+  - 남의 영상 훈수
+  - 댓글 복붙
+  - 이 노래 썼어야지
+  - 이모지 가득 댓글
+  - 진지한 오지랖
+  - 노래 추천 댓글
+  - 복사 붙여넣기 댓글
+  - 폰크 노래 댓글
+variants:
+- text: Brother Play Tiki Tiki Phonk
+  note: 해외 유튜브 영상 제목, 댓글을 짧은 요구로 바꿈
+  src: https://www.youtube.com/watch?v=5L4nfHpdV5I
+  best: true
+  note_en: 'Overseas YouTube title: comment turned into a short demand'
+- text: 티키 폰크를 야라야라 폰크로 바꾼 버전
+  note: 유행하자 곡 이름만 바꾼 변형
+  src: https://namu.wiki/w/Hey%20brother%20%F0%9F%98%AD%F0%9F%99%8F%20I%20gotta%20ask%2C%20why%20didn%E2%80%99t%20you%20use%20Tiki%20Phonk%20this%20time%3F%20%F0%9F%97%BF%20Honestly%2C%20Tiki%20Phonk%20would%E2%80%99ve%20matched%20the%20whole%20vibe%20perfectly%20and%20made%20the%20edit%20way%20more%20energetic%20%E2%9A%A1%F0%9F%94%A5
+  use: false
+- text: 티키 폰크를 쓴 것을 칭찬하는 버전
+  note: 원문과 반대로 쓴 걸 칭찬
+  src: https://namu.wiki/w/Hey%20brother%20%F0%9F%98%AD%F0%9F%99%8F%20I%20gotta%20ask%2C%20why%20didn%E2%80%99t%20you%20use%20Tiki%20Phonk%20this%20time%3F%20%F0%9F%97%BF%20Honestly%2C%20Tiki%20Phonk%20would%E2%80%99ve%20matched%20the%20whole%20vibe%20perfectly%20and%20made%20the%20edit%20way%20more%20energetic%20%E2%9A%A1%F0%9F%94%A5
+  use: false
+- text: 티키 폰크를 일부러 안 썼다고 하는 버전
+  src: https://namu.wiki/w/Hey%20brother%20%F0%9F%98%AD%F0%9F%99%8F%20I%20gotta%20ask%2C%20why%20didn%E2%80%99t%20you%20use%20Tiki%20Phonk%20this%20time%3F%20%F0%9F%97%BF%20Honestly%2C%20Tiki%20Phonk%20would%E2%80%99ve%20matched%20the%20whole%20vibe%20perfectly%20and%20made%20the%20edit%20way%20more%20energetic%20%E2%9A%A1%F0%9F%94%A5
+  use: false
+- text: 긴 글을 요약한 버전
+  src: https://namu.wiki/w/Hey%20brother%20%F0%9F%98%AD%F0%9F%99%8F%20I%20gotta%20ask%2C%20why%20didn%E2%80%99t%20you%20use%20Tiki%20Phonk%20this%20time%3F%20%F0%9F%97%BF%20Honestly%2C%20Tiki%20Phonk%20would%E2%80%99ve%20matched%20the%20whole%20vibe%20perfectly%20and%20made%20the%20edit%20way%20more%20energetic%20%E2%9A%A1%F0%9F%94%A5
+  use: false
+- text: 소갈비찜 레시피 밈 형태로 저퀄리티 영상을 비꼬기
+  note: 유튜브에는 유행이 한참 지난 뒤 이 형태로 전파됐다고 함
+  src: https://namu.wiki/w/Hey%20brother%20%F0%9F%98%AD%F0%9F%99%8F%20I%20gotta%20ask%2C%20why%20didn%E2%80%99t%20you%20use%20Tiki%20Phonk%20this%20time%3F%20%F0%9F%97%BF%20Honestly%2C%20Tiki%20Phonk%20would%E2%80%99ve%20matched%20the%20whole%20vibe%20perfectly%20and%20made%20the%20edit%20way%20more%20energetic%20%E2%9A%A1%F0%9F%94%A5
+  use: false
+- text: 야 브로 하나만 물어보자 이번엔 왜 티키티키 퐁크 뭐시기
+  note: 게임 맵(tiki tiki house) 영상 제목에 댓글 첫머리를 대충 줄여 붙임
+  src: https://www.youtube.com/watch?v=thNa-IndlaI
+  text_en: 'Hey bro, let me ask one thing: why this time the tiki-tiki phonk whatever'
+  note_en: Game map video title, loosely shortening the comment

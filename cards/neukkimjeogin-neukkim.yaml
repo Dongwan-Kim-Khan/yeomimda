@@ -1,0 +1,121 @@
+id: neukkimjeogin-neukkim
+name:
+  ko: 느낌적인 느낌
+  en: null
+aliases:
+- 어떤~ 느낌적인 느낌
+- 어떤 느낌적인 느낌
+- 돌아보지 마 유상무
+kind: line
+origin:
+  region: kr
+  source: KBS 개그콘서트 '돌아보지 마' 코너 — 유상무(2010년 초반부터 확산)
+  year: null
+  who: 유상무
+  line: 어떤~ 느낌적인 느낌
+  look: 개그콘서트 코너 대사
+  verified: web
+  src: https://namu.wiki/w/%EB%8A%90%EB%82%8C%EC%A0%81%EC%9D%B8%20%EB%8A%90%EB%82%8C
+fetch:
+  query:
+  - 느낌적인 느낌 유상무 개콘 돌아보지마
+  urls: []
+  local: null
+meaning: 딱 집어 말하기 어려운 미묘한 느낌
+explain: '''개그콘서트''의 ''돌아보지 마'' 코너에서 개그맨 유상무가 한 ''어떤~ 느낌적인 느낌''이 시작이다. 설명은 안 되지만 서로 통하는 기분을 가리킨다. 뭔가 있는데 말로 못 할
+  때 쓴다.'
+meaning_en: '''A feeling-ish feeling'': a subtle sense you can''t quite explain'
+emotion:
+- 애매함
+- 공감
+use_when:
+- 냉장고 속 우유가 멀쩡해 보이는데 왠지 마시기 싫을 때
+- 팀장님 말투가 평소와 똑같은데 어딘가 화난 것 같을 때
+- 헬스장에 세 번 갔는데 벌써 어깨가 넓어진 것 같을 때
+- 썸 타는 사람의 답장이 미묘하게 달라졌을 때
+use_when_en:
+- When the milk looks fine but you somehow don't want to drink it
+- When your boss sounds normal but seems a bit angry
+- When three gym visits make your shoulders feel broader
+- When your crush's replies feel subtly different
+avoid:
+- 방송 원본 영상을 공모전·광고 영상에 그대로 쓰기(저작권)
+- 설명이 가능한 상황에 쓰기(모호함이 핵심)
+- 낱말을 바꿔 쓰기
+avoid_en:
+- Using the original broadcast video in contest entries or ads
+- Using it where things can be explained (vagueness is the point)
+- Changing the words
+swap:
+  keep:
+  - '''느낌적인 느낌'''
+  change:
+  - 앞에 오는 상황 문장
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 딱 꼬집어 말하지 못하는 컷에 한 줄로 올린다.
+  example:
+    situation: 이번 시험 붙을 것 같은 이유
+    text: 어떤~ 느낌적인 느낌
+    situation_en: Why I feel I'll pass this exam
+    text_en: Some kind of~ feeling-ish feeling
+tts:
+  ok: true
+  read: 어떤~ / **느낌적인** / 느낌~
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 방송 원본 영상을 쓰면 KBS 저작물이에요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 유상무
+  - 승헌쓰(유튜브 닉네임)
+  works:
+  - KBS 개그콘서트 '돌아보지 마' 코너(2008-06-15~06-22 방영)
+  situations:
+  - 미묘한 느낌
+  - 말 안 해도 통함
+  - 설명하기 어려움
+  - 눈치
+  - 분위기
+  - 직감
+  see:
+  - 남자
+  topic:
+  - 코미디
+  - 말투·대사
+  - 예능
+  from:
+  - 개그콘서트
+  - 돌아보지 마
+  find:
+  - 설명하기 힘든 느낌
+  - 어떤 느낌
+  - 애매한 느낌
+  - 표현 못하겠을 때
+  - 뭔가 이상한 분위기
+  - 개그맨 유행어
+  - 느낌이 오는
+  - 모호한 감각
+variants:
+- text: 리뷰에 살짝 사기당한 느낌적인 느낌
+  note: '루리웹 유머 게시판 게시물 제목: 확신은 없지만 그런 느낌이 들 때 쓴 글'
+  src: https://m.ruliweb.com/community/board/300143/read/75479409
+  best: true
+  text_en: A 느낌적인 느낌 (vague feeling) that the reviews slightly scammed me
+  note_en: Ruliweb humor board title; unsure, but it feels that way
+- text: '[잡담] 요즘따라 근육이 살짝 붙은 느낌적인 느낌'
+  note: '루리웹 유머 게시판 게시물 제목: 애매한 체감을 가볍게 표현할 때 쓴 글'
+  src: https://bbs.ruliweb.com/community/board/300143/read/67495621
+  text_en: '[Chat] Lately a 느낌적인 느낌 (vague feeling) that I''ve gained a bit of muscle'
+  note_en: Ruliweb humor post title; a real use for a vague sense

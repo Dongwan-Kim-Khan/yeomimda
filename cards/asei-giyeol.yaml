@@ -1,0 +1,125 @@
+id: asei-giyeol
+name:
+  ko: 아쎄이! / 새끼... 기열!
+  en: Assay! / Weakling! (Marine meme, SFW)
+aliases:
+- 아쎄이
+- 새끼 기열
+- 기열찐빠
+- 해병문학 순화
+kind: line
+origin:
+  source: 디시인사이드 해병대 갤러리 발 인터넷 밈(해병문학 순화 표현)
+  year: 2021
+  who: 선임 해병 (가상 캐릭터)
+  line: 아쎄이! / 새끼... 기열!
+  look: 군대 특유의 과장된 기합 문화를 비틀어 신참을 "아쎄이", 어설픈 실수를 "기열"이라고 부르는 병맛 말투 밈.
+  verified: web
+  src: https://namu.wiki/w/%EC%95%84%EC%8E%84%EC%9D%B4
+  src2: https://withoutwar.org/?p=19020
+fetch:
+  query:
+  - 아쎄이 새끼 기열
+  - 아쎄이 유래
+  urls: []
+  local: null
+meaning: 어설픈 실수를 해병대 군기 말투로 과장해 놀리는 말
+explain: 디시인사이드 해병대 갤러리의 패러디 글에서 퍼진 말투다. '아쎄이'는 해병대에서 신병을 부르는 말이고, '기열'은 그 글에서 못난 짓을 탓할 때 붙인다. 친구나 자신의 허술한 모습을 장난스럽게
+  혼낼 때 쓴다.
+meaning_en: Mock drill-sergeant marine slang for teasing clumsiness or weakness
+emotion:
+- 과장
+- 병맛
+- 웃김
+- 타박
+use_when:
+- 친구가 매운 라면 한 입에 물을 찾아 뛰어갈 때
+- 헬스장에서 스쿼트 다섯 개 만에 주저앉았을 때
+- 아침 수업 알람을 끄고 다시 잔 동기를 깨울 때
+- 신입 알바가 앞치마를 거꾸로 두르고 나타났을 때
+use_when_en:
+- When a friend runs for water after one bite of spicy ramen
+- When you collapse after five squats at the gym
+- When you wake a classmate who slept through the morning alarm
+- When the new part-timer shows up with the apron upside down
+avoid:
+- 수위 높은 해병문학 원문을 가져다 쓰기
+- 실제 해병대 장병·피해자 비하
+avoid_en:
+- Borrowing the extreme original stories (sexual, gross or murder content)
+- Putting down real marines or victims
+swap:
+  keep:
+  - 짧은 느낌표 리듬
+  - 순화된 "아쎄이 / 기열!" 선에서만 사용
+  change:
+  - 상황(지각, 다이어트 실패 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 실수 컷에서 화면을 살짝 흔들고 '새끼... 기열!'만 굵게 띄운다. 거친 원글 표현은 넣지 않는다.
+  example:
+    situation: 알람 5번 끄고 지각한 친구에게
+    text: 새끼… 기열!
+    situation_en: To a friend who snoozed 5 alarms and was late
+    text_en: You little… 기열! (slacker!)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 원 출처에는 성적·폭력적이거나 특정 병과를 깎아내리는 표현이 많아요. 순화된 단어만 쓰고, 실제 해병대 비하나 성적인 밈은 절대 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 해병문학
+  situations:
+  - 군기
+  - 실수
+  - 장난
+  - 과장
+  - 챌린지
+  see:
+  - 군인
+  - 신병
+  topic:
+  - 군대
+  - 말투·대사
+  - 코미디
+  find:
+  - 군대 기합 말투
+  - 신병 놀리기
+  - 과장된 군기
+  - 어설픈 실수 놀림
+  - 병맛 군대 유머
+  - 군대 말장난
+variants:
+- text: '시리 : 아쎄이 기열!'
+  note: '유튜브 쇼츠 제목: 시리에게 해병 말투를 시킨 영상'
+  src: https://www.youtube.com/shorts/cVnIdGo-FA8
+  best: true
+  text_en: 'Siri: 아쎄이 기열! (Recruit, you weakling!)'
+  note_en: 'YouTube Shorts title: making Siri talk like a marine'
+- text: 기열!
+  note: 언론·커뮤니티에서 단독 감탄사로 순화 사용됨
+  src: https://namu.wiki/w/%EA%B8%B0%EC%97%B4
+  use: false
+- text: '[해병광고] 호호우! 아쎄이? 이 해병 전자레인지를 써보게!'
+  note: '유튜브 쇼츠 제목: 해병 말투 광고 패러디'
+  src: https://www.youtube.com/shorts/7waif2j7di0
+  text_en: '[Marine ad] Ho-ho! 아쎄이 (rookie)? Try this Marine microwave!'
+  note_en: 'YouTube Shorts title: ad parody in Marine speech'
+- text: 우리 아쎄이 하나 더 먹어라
+  note: 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/X3rTKyiHaAA
+  text_en: Here, our 아쎄이 (rookie), eat one more
+  note_en: YouTube Shorts title

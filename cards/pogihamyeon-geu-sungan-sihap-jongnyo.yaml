@@ -1,0 +1,111 @@
+id: pogihamyeon-geu-sungan-sihap-jongnyo
+name:
+  ko: 포기하면 그 순간이 바로 시합 종료예요
+  en: The moment you give up is when the game is over
+aliases:
+- 포기하면 시합 종료
+- 안선생님 명대사
+kind: line
+origin:
+  region: kr
+  source: 만화 슬램덩크 (이노우에 타케히코)
+  year: null
+  who: 안 선생님(안한수)
+  line: 포기? 포기하면 그 순간이 바로 시합 종료예요...
+  look: 산왕전 중 안 선생님이 강백호의 물음에 답하는 장면.
+  verified: web
+  src: https://namu.wiki/w/%EC%95%88%ED%95%9C%EC%88%98
+  src2: http://letter.ziness.co.kr/letter/?id=3369
+fetch:
+  query:
+  - 포기하면 그 순간이 시합 종료 안선생님
+  urls: []
+  local: null
+meaning: 포기하지 말라고 붙잡는 명대사
+explain: 만화 '슬램덩크' 산왕전에서 안 선생님이 강백호에게 한 말이다. 끝까지 버티면 아직 진 것이 아니라는 격려다. 지고 있거나 그만두고 싶은 사람을 붙잡을 때 쓴다.
+meaning_en: '''Give up and the game is over right then'': Coach Anzai''s line from Slam Dunk'
+emotion:
+- 격려
+- 각오
+- 뭉클
+use_when:
+- 과제 분량이 반도 안 찼는데 동이 트기 시작할 때
+- 수강신청에 실패하고 취소표를 계속 새로고침할 때
+- 러닝 마지막 1킬로에서 걷고 싶어질 때
+- 뽑기 인형이 입구에 걸린 채 동전이 하나 남았을 때
+use_when_en:
+- When dawn breaks and your paper is half done
+- When you keep refreshing for a dropped class seat
+- When you want to walk the last kilometer of your run
+- When the claw toy is on the edge and you have one coin left
+avoid:
+- 강요하는 훈계 톤
+avoid_en:
+- A pushy, lecturing tone
+swap:
+  keep:
+  - '''포기하면 그 순간이 바로 시합 종료'''
+  change:
+  - '''시합'' 자리(시험·마감)'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 지고 있는 컷에서 소리를 죽이고 '포기?'를 먼저 띄운 뒤, 다음 박에 뒤 문장을 채우며 음악을 다시 올린다.
+  example:
+    situation: 기말 전날 새벽
+    text: 포기하면 그 순간이 바로 시험 종료예요
+    situation_en: Dawn before finals
+    text_en: give up and the exam is over
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 문구는 자유롭게 써도 돼요. 만화 컷과 애니메이션, 극장판 장면의 저작권은 슈에이샤와 토에이에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 안한수
+  - 강백호
+  works:
+  - 슬램덩크
+  situations:
+  - 격려
+  - 포기
+  - 역전
+  - 응원
+  see:
+  - 농구
+  - 선생님
+  - 아저씨
+  topic:
+  - 애니·만화
+  - 스포츠
+  - 말투·대사
+  from:
+  - 슬램덩크
+  find:
+  - 포기하지 마
+  - 응원 명대사
+  - 시험 응원 문구
+  - 끝까지 해야 해
+  - 농구 감독 대사
+  - 격려 말
+  - 공부 응원
+  - 취업 응원 영상
+variants:
+- text: 포기하면 편해
+  note: '나무위키 ''안한수'' 오마주 및 패러디: 한국에서 가장 유명한 안 선생님 짤방 왜곡 대사로 소개'
+  src: https://namu.wiki/w/%EC%95%88%ED%95%9C%EC%88%98
+  best: true
+  text_en: Giving up makes things easy
+  note_en: 'Namuwiki: the most famous twisted Coach Anzai image line'

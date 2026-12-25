@@ -1,0 +1,109 @@
+id: rimario
+name:
+  ko: 리마리오 더듬이 춤
+  en: Limario Antenna Dance
+aliases:
+- 리마리오
+- 더듬이 춤
+kind: scene
+origin:
+  region: kr
+  source: SBS 웃음을 찾는 사람들 〈비둘기 합창단〉
+  year: 2004
+  who: 리마리오(이상훈 분)
+  line: null
+  look: 화려한 무늬 셔츠를 입은 리마리오와 출연진이 음악에 맞춰 팔을 뻗으며 춤추는 무대 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%A6%AC%EB%A7%88%EB%A6%AC%EC%98%A4(%EC%9B%83%EC%B0%BE%EC%82%AC)
+  src2: https://www.youtube.com/watch?v=ul8tT4tfTFA
+fetch:
+  query:
+  - 웃찾사 리마리오 더듬이 춤
+  - 비둘기 합창단 리마리오
+  urls:
+  - url: https://www.youtube.com/watch?v=ul8tT4tfTFA
+    start: '9:12.5'
+    end: '9:18.5'
+    note: BBACKENT - SBS OLD ENTERTAINMENT — 리마리오와 출연진이 함께 더듬이 춤을 추는 장면
+  local: null
+meaning: 과하게 느끼한 콘셉트 뒤에 팔을 흔들며 추는 트레이드마크 춤
+explain: 2004년 SBS 〈웃음을 찾는 사람들〉의 〈비둘기 합창단〉에서 리마리오 역의 이상훈이 춘 춤이다. 느끼한 개그가 절정에 이르거나 코너가 끝날 때 뚝 끊듯 춰서 관객을 웃겼고, 리마리오의
+  상징이 됐다. 느끼한 말이나 장면 뒤에 능청스럽게 붙일 때 쓴다.
+meaning_en: Trademark dance performed by comedian Lee Sang-hoon as the overly greasy character Limario on SBS's
+  'People Looking for a Laugh' (2004).
+emotion:
+- 느끼함
+- 능청
+- 신남
+use_when:
+- 친구에게 일부러 느끼한 칭찬이나 플러팅을 던진 직후 컷
+- 버터·치즈·기름진 음식이 듬뿍 올라가는 먹방 장면
+- 단체 사진이나 회식 자리에서 2000년대 추억 댄스로 분위기를 띄울 때
+- 과한 허세 멘트 뒤에 멋쩍게 넘어가며 박자를 끊고 싶을 때
+use_when_en:
+- Right after delivering a deliberately cheesy pickup line to a friend
+- Showing extra-greasy food topped with butter or cheese in a food clip
+- Reviving classic 2000s nostalgia dance moves at a group hangout
+- Breaking the tension right after an overly dramatic brag
+avoid:
+- 불쾌감이나 부담을 주는 원치 않는 추파 상황
+- 지상파 방송 장면과 배경 음악을 광고에 허락 없이 쓰기
+avoid_en:
+- Unwanted flirting that makes someone uncomfortable
+- Using the broadcast clip and music in ads without permission
+swap:
+  keep:
+  - 긴장감 없는 느끼한 미소
+  - 팔을 좌우로 뻗는 스텝
+  change:
+  - 앞에 붙일 느끼한 대사나 음식
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 느끼한 대사나 치즈 클로즈업 직후 5~6초 댄스 컷을 넣어 리듬감 있게 끊는다.
+  example:
+    situation: 치즈 폭탄 피자 위에서 치즈가 끝없이 늘어날 때
+    text: 리마리오 더듬이 춤 컷 삽입
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 지상파 방송 장면과 배경 음악이라 저작권은 SBS와 권리사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이상훈
+  works:
+  - 웃음을 찾는 사람들
+  - 비둘기 합창단
+  situations:
+  - 느끼함
+  - 먹방
+  - 춤
+  - 추억
+  see:
+  - 긴 생머리
+  - 화려한 셔츠
+  - 군무
+  - 개그 무대
+  topic:
+  - 코미디
+  - 춤
+  from:
+  - 웃음을 찾는 사람들
+  - 비둘기 합창단
+  find:
+  - 웃찾사 느끼한 춤
+  - 팔 뻗는 개그 춤
+  - 리마리오 오 베이베
+  - 기름진 음식 짤

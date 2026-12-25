@@ -1,0 +1,132 @@
+id: ildeungman-gieokhaneun
+name:
+  ko: 1등만 기억하는 더러운 세상
+  en: 'Dirty world that only remembers #1'
+aliases:
+- 일등만 기억하는 더러운 세상
+- 국가가 나한테 해 준 게 뭐가 있냐
+- 나를 술푸게 하는 세상 박성광
+- 더러운 세상
+kind: scene
+origin:
+  region: kr
+  source: 개그콘서트 (KBS) 코너 '나를 술푸게 하는 세상'
+  year: 2009
+  who: 취객(박성광 분)
+  line: 1등만 기억하는 더러운 세상!
+  look: 셔츠 단추가 풀린 검은 정장을 입고 헝클어진 머리로 경찰서 책상 앞에서 비틀거리며 소리치는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EB%82%98%EB%A5%BC%20%EC%88%A0%ED%91%B8%EA%B2%8C%20%ED%95%98%EB%8A%94%20%EC%84%B8%EC%83%81
+  src2: https://nownews.seoul.co.kr/news/newsView.php?id=20091228601002
+fetch:
+  query:
+  - 개그콘서트 나를 술푸게 하는 세상 박성광
+  - 1등만 기억하는 더러운 세상
+  urls:
+  - url: https://www.youtube.com/watch?v=RXnkPgMX_Vw
+    start: '1:56.2'
+    end: '2:03.8'
+    note: KBS Entertain — 취객 분장의 박성광이 경찰 앞에서 비틀거리며 '국가가 나한테 해 준 게 뭐가 있냐, 1등만 기억하는 더러운 세상'을 외치는 장면
+  local: null
+meaning: 노력해도 1등이나 주류만 알아주는 현실을 과장되게 한탄하는 말
+explain: 2009~2010년 KBS 〈개그콘서트〉 코너 〈나를 술푸게 하는 세상〉에서 취객 역 박성광이 경찰서에서 울부짖던 유행어다. '국가가 나한테 해 준 게 뭐가 있냐!'와 짝을 이뤄 1등
+  중심 경쟁 사회를 꼬집으며 크게 유행했다. 억울하지만 웃픈 2등·비주류의 설움을 유쾌하게 하소연할 때 쓴다.
+meaning_en: A drunk character's theatrical rant against society only remembering winners, used to jokingly lament
+  being runner-up or overlooked.
+emotion:
+- 억울함
+- 분노
+- 자조
+- 웃김
+use_when:
+- 게임에서 팀 내 기여도 2등인데 MVP를 아쉽게 놓쳤을 때
+- 공모전이나 시험에서 1점 차이로 합격선 밑에 떨어졌을 때
+- 친구들끼리 내기에서 끝까지 버티다 마지막에 꼴찌했을 때
+- 유명 맛집 옆 숨은 단골 가게가 줄도 안 서고 텅 비어 있을 때
+use_when_en:
+- When you finish second in contribution in a game and barely miss MVP
+- When you miss a cutoff or contest prize by a single point
+- When you survive until the end of a bet with friends only to lose last
+- When your favorite hidden spot stays empty next to a viral restaurant
+avoid:
+- 실제 차별·불법 사건이나 심각한 사회 피해 맥락
+- 상업 광고나 공모전에 방송 화면을 허락 없이 쓰기
+avoid_en:
+- Real discrimination, crime, or serious social tragedy contexts
+- Using the broadcast clip in ads or contests without permission
+swap:
+  keep:
+  - 취한 듯 혀 꼬부라진 절규 톤
+  - '''○○만 기억하는 더러운 세상'' 틀'
+  change:
+  - 앞의 '1등' 자리(시청률·한우 등급·첫사랑 등)
+edit:
+  layout: hero
+  sec: 7.5
+  audio: original
+  note: 성적표나 결과 화면을 보여 준 직후 3~7초 클립을 이어 붙인다. 자막은 '1등' 자리만 상황에 맞게 바꿔도 잘 통한다.
+  example:
+    situation: 게임 끝났는데 1킬 차이로 MVP를 놓쳤을 때
+    text: 1등만 기억하는 더러운 세상!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2009'
+risk:
+  level: high
+  note: KBS 예능 방송 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 박성광
+  - 이광섭
+  - 허안나
+  - 류근지
+  works:
+  - 개그콘서트
+  - 나를 술푸게 하는 세상
+  situations:
+  - 억울함
+  - 2등의 설움
+  - 자조
+  - 하소연
+  see:
+  - 정장
+  - 취객
+  - 경찰서 세트
+  - 소리치는 남자
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - 개그콘서트
+  find:
+  - 박성광 취객 1등
+  - 경찰서에서 소리치는 개그맨
+  - 일등만 기억하는 더러운 세상
+  - 2등 억울 짤
+  - 국가가 나한테 해준 게 뭐가 있냐
+variants:
+- text: 시청률만 기억하는 더러운 KBS
+  note: 2020년 개그콘서트 종영 특집에서 박성광이 직접 바꿔 외친 말(인사이트 보도)
+  src: https://www.insight.co.kr/news/290909
+  text_en: Dirty KBS that only remembers ratings
+  note_en: Park Sung-kwang's self-parody on Gag Concert's 2020 finale
+- text: 1등급 한우만 기억하는 더러운 순경!!!
+  note: 크큭티비 공식 업로드 제목에 쓰인 변주
+  src: https://www.youtube.com/watch?v=bxj8z4Wr2IU
+  text_en: Dirty cop who only remembers grade-1 beef!!!
+  note_en: Variant featured in KBS Comedy's official upload title
+- text: 1등끼리만 사귀는 더러운 세상!
+  note: 서울신문 2009년 기사 속 첫 방송 응용 대사
+  src: https://nownews.seoul.co.kr/news/newsView.php?id=20091228601002
+  text_en: 'Dirty world where only #1s date each other!'
+  note_en: First-episode line cited in a 2009 Seoul Shinmun article

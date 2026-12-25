@@ -1,0 +1,134 @@
+id: mitbadak
+name:
+  ko: 밑바닥에도 바닥이란 게 있다는 걸!
+  en: Even the bottom has a bottom
+aliases:
+- 나보다 못난 놈도 있다는 걸
+- 바닥 밑에 더 바닥이 있다
+- 밑에는 더 밑이 있다
+- 바닥 밑에는 지하가 있다
+- 下には下がいるという事を
+- 대현자 만죠메 선생
+kind: line
+origin:
+  region: kr
+  source: 유희왕 듀얼몬스터즈 GX 35화 (한국어 더빙 '나보다 못난 놈도 있다는 걸!')
+  year: null
+  who: 만죠메 쥰
+  line: 밑바닥에도 바닥이란 게 있다는 걸! (下には下がいるという事を！)
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EB%B0%91%EB%B0%94%EB%8B%A5%EC%97%90%EB%8F%84%20%EB%B0%94%EB%8B%A5%EC%9D%B4%EB%9E%80%20%EA%B2%8C%20%EC%9E%88%EB%8B%A4%EB%8A%94%20%EA%B1%B8!
+fetch:
+  query:
+  - 밑바닥에도 바닥이란 게 있다는 걸 유희왕
+  urls: []
+  local: null
+meaning: 바닥보다 더 아래가 있다는 걸 깨닫는 대사
+explain: 애니 「유희왕 듀얼몬스터즈 GX」 35화에서 만죠메가 자기보다 못한 카드들을 두고 한 말이다. '위에는 위가 있다'를 뒤집은 표현이라, 최악인 줄 알았는데 더 심한 경우를 발견했을 때
+  쓴다.
+meaning_en: '''Even the bottom has a bottom'' — finding someone worse off than you thought possible'
+emotion:
+- 도발
+- 자조
+use_when:
+- 내 점수가 꼴찌인 줄 알았는데 더 낮은 친구를 만났을 때
+- 내 방이 최악인 줄 알았다가 룸메이트 책상을 봤을 때
+- 통장 잔고를 자랑하듯 비교하다 마이너스가 나올 때
+- 지각했다고 뛰어왔는데 아직 자고 있는 팀원이 있을 때
+use_when_en:
+- When you meet someone who scored even lower than you
+- When you thought your room was worst until you saw your roommate's desk
+- When comparing empty wallets and one is in overdraft
+- When you rush in late and a teammate is still asleep
+avoid:
+- 실제 약자를 깎아내리는 서열 놀이
+- 원문 말투를 바꿔 쓰기
+- 애니 원본·아마추어 자막 그대로 가져다 쓰기(자막 의역 출처)
+avoid_en:
+- A ranking game that puts down people who are truly vulnerable
+- Changing the tone of the original line
+- Using the anime original or fan subtitles as is (the line is a fan translation)
+swap:
+  keep:
+  - '''아래에는 아래'''
+  change:
+  - 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 자조하는 컷 위에 문장 그대로, 첫 박에 얹는다. 무음.
+  example:
+    situation: 내 성적보다 낮은 사람 발견
+    text: 밑바닥에도 바닥이란 게 있다는 걸!
+    situation_en: Found someone with a lower grade than mine
+    text_en: Even the bottom has a bottom!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 애니메이션 원본이에요. 자막 의역은 아마추어 자막을 바탕으로 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 만죠메 쥰
+  - 만죠메 쵸사쿠
+  - 방해꾼 삼형제(그린·블랙·옐로)
+  - 쥬다이
+  - 고카이도 호잔
+  works:
+  - 유희왕 듀얼몬스터즈 GX 35화·88화
+  - 유희왕 ARC-V(재평가 계기)
+  situations:
+  - 설상가상
+  - 점입가경
+  - 끝없는 추락
+  - 후속작 망함
+  - 논란 연속
+  - 비교
+  - 바닥 뚫음
+  see:
+  - 카드 게임
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 게임
+  from:
+  - 유희왕
+  find:
+  - 더 못난 사람도 있다
+  - 바닥 밑에 바닥
+  - 위에는 위가 있다 반대
+  - 자조 대사
+  - 낮은 곳에도 층
+  - 나보다 못한 사람
+  - 유희왕 대사
+  - 최하위 위로
+variants:
+- text: 밑바닥에도 바닥이라는게 있다는 걸 오늘 알았다
+  note: 디시 둠 갤 글 제목 — 게임·상황이 더 나빠질 수 있음을 알았을 때
+  src: https://gall.dcinside.com/mgallery/board/view/?id=doom&no=46066
+  best: true
+  text_en: Today I learned that even the bottom has a bottom
+  note_en: DC Doom gallery title; when things can still get worse
+- text: 바닥 밑에 더 바닥이 있다 / 밑에는 더 밑이 있다 / 바닥 밑에는 지하가 있다 / 지하를 넘어 내핵까지 뚫는다
+  note: 짤방 자막을 정확히 인용하지 않고 변용한 표현들
+  src: https://namu.wiki/w/%EB%B0%91%EB%B0%94%EB%8B%A5%EC%97%90%EB%8F%84%20%EB%B0%94%EB%8B%A5%EC%9D%B4%EB%9E%80%20%EA%B2%8C%20%EC%9E%88%EB%8B%A4%EB%8A%94%20%EA%B1%B8!
+  use: false
+- text: 나보다 못난 놈도 있다는 걸! 얘네들에 비하면 나같은 건 훌륭 그 자체야!
+  note: 한국어 더빙판 대사
+  src: https://namu.wiki/w/%EB%B0%91%EB%B0%94%EB%8B%A5%EC%97%90%EB%8F%84%20%EB%B0%94%EB%8B%A5%EC%9D%B4%EB%9E%80%20%EA%B2%8C%20%EC%9E%88%EB%8B%A4%EB%8A%94%20%EA%B1%B8!
+  use: false
+- text: 바닥 밑에는 지하가 있다
+  note: 2000년 동아일보 기사 제목, 주식판의 비슷한 말. 영화 작전의 '바닥인 줄 알고 사는 놈들, 지하실 구경하게 될 겁니다'
+  src: https://namu.wiki/w/%EB%B0%91%EB%B0%94%EB%8B%A5%EC%97%90%EB%8F%84%20%EB%B0%94%EB%8B%A5%EC%9D%B4%EB%9E%80%20%EA%B2%8C%20%EC%9E%88%EB%8B%A4%EB%8A%94%20%EA%B1%B8!
+  use: false

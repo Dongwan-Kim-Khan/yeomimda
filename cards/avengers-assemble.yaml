@@ -1,0 +1,123 @@
+id: avengers-assemble
+name:
+  ko: 어벤져스 어셈블 (엔드게임)
+  en: Avengers... Assemble. (Endgame)
+aliases:
+- 어벤져스 어셈블
+- 캡틴 아메리카 어셈블
+- 엔드게임 포털 장면
+- Avengers Assemble
+- 다 같이 모이는 장면
+kind: scene
+origin:
+  region: global
+  source: '어벤져스: 엔드게임 최후의 전투 포털 장면'
+  year: 2019
+  who: 스티브 로저스(캡틴 아메리카, 크리스 에반스 분)
+  line: Avengers... Assemble.
+  look: 황폐한 전장에서 방패를 든 영웅이 낮게 말하자 뒤로 수많은 포털이 열리며 동료들이 몰려나오는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4:%20%EC%97%94%EB%93%9C%EA%B2%8C%EC%9E%84
+  src2: https://www.gpkorea.com/news/articleView.html?idxno=146713
+fetch:
+  query:
+  - 어벤져스 어셈블
+  - 엔드게임 캡틴 어셈블 장면
+  urls:
+  - url: https://www.youtube.com/watch?v=afhf2-Rk4d8
+    start: '0:12.5'
+    end: '0:21.0'
+    note: 캡틴 아메리카가 'Avengers… Assemble'을 외치는 장면
+  local: null
+meaning: 흩어졌던 사람들이 한자리에 다 모이는 결정적 순간
+explain: '영화 〈어벤져스: 엔드게임〉 최후의 전투에서 캡틴 아메리카가 낮게 외치자 포털이 열리며 모든 영웅이 나타난다. 원작 코믹스에서 캡틴을 상징하던 대사를 그대로 가져와 극장에서 환호가 터졌다.
+  다 같이 한자리에 모이는 순간을 크게 연출할 때 쓴다.'
+meaning_en: Captain America's low call as portals open and every hero arrives, used for the big moment when everyone
+  finally gathers.
+emotion:
+- 전율
+- 결집
+- 웅장함
+- 웃김
+use_when:
+- 졸업 후 처음으로 고등학교 친구 열 명이 다 모였을 때
+- 조별 과제 마지막 날 모든 조원이 처음으로 한 방에 모였을 때
+- 동아리 MT 단체 사진 찍으러 다 같이 모일 때
+- 기숙사 룸메이트들이 야식 시키자고 전부 방에 모일 때
+use_when_en:
+- When ten high-school friends gather together for the first time since graduation
+- When every teammate finally shows up in one room on the last day of the group project
+- When the whole club comes together for the MT group photo
+- When all your dorm roommates pile into one room for a late-night order
+avoid:
+- 실제 재난·사고 현장 영상
+- 진지한 추모·행사 영상
+- 광고·공모전에 영화 장면 그대로 쓰기
+avoid_en:
+- Footage of real disasters or accidents
+- Serious memorial or ceremony videos
+- Using the film clip as is in ads or contests
+swap:
+  keep:
+  - 낮고 묵직한 목소리
+  - 뒤로 열리는 포털
+  change:
+  - 모이는 사람들
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 8초쯤, 원래 소리 그대로. 앞에 혼자 기다리는 장면을 2초 보여 주고 '어셈블'에서 단체 컷으로 바꾼다.
+  example:
+    situation: 졸업 후 처음으로 친구 열 명이 다 모였을 때
+    text: 어벤져스... 어셈블.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 마블·디즈니에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 크리스 에반스
+  works:
+  - '어벤져스: 엔드게임'
+  - 어벤져스
+  situations:
+  - 집합
+  - 결집
+  - 전율
+  - 모임
+  see:
+  - 포털
+  - 전장
+  - 방패 든 영웅
+  - 수많은 군중
+  topic:
+  - 영화
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 어벤져스
+  - '어벤져스: 엔드게임'
+  - 마블
+  find:
+  - 포털에서 영웅들 쏟아져 나오는 장면
+  - 캡틴 아메리카 모여라
+  - 다 같이 모일 때 쓰는 짤
+  - 어벤져스 마지막 전투 대사
+  - 영웅이 한꺼번에 등장하는 장면
+variants:
+- text: 어벤져스 리어셈블
+  note: 엔드게임 재개봉 때 포스터와 예고편에 쓰인 말
+  src: https://namu.wiki/w/%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4:%20%EC%97%94%EB%93%9C%EA%B2%8C%EC%9E%84
+  text_en: Avengers Reassemble
+  note_en: Wording used on the re-release poster and trailer

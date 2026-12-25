@@ -1,0 +1,139 @@
+id: pyeonha-ge-isseo
+name:
+  ko: 편하게 있어
+  en: Make yourself comfortable
+aliases:
+- 편~하게 있어
+- 김과장 송대리
+- 병철이가 먹고 싶대잖아
+- 싱빙칠
+kind: line
+origin:
+  region: kr
+  source: 개그콘서트 '편하게 있어' 코너 (KBS)
+  year: 2013
+  who: 김준현
+  line: 편하게 있어.
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%ED%8E%B8%ED%95%98%EA%B2%8C%20%EC%9E%88%EC%96%B4
+  src2: null
+fetch:
+  query:
+  - 편하게 있어 김준현 개콘
+  urls: []
+  local: null
+meaning: 여유로운 말투로 편하게 있으라고 하는 말
+explain: 〈개그콘서트〉 '편하게 있어' 코너에서 김준현이 여유로운 말투로 하던 대사. 집에 온 손님이나 어색해하는 후배에게 느긋하게 편히 있으라고 할 때 쓴다.
+meaning_en: '''Make yourself comfortable'' — said in a laid-back, relaxed tone.'
+emotion:
+- 여유
+- 익살
+use_when:
+- 손님 맞이하는 장면
+- 집에 놀러 온 친구에게 편하게 있으라고 하며 소파를 내줄 때
+- 처음 온 후배가 어색해하자 느긋하게 말을 걸 때
+- 손님을 맞이하며 여유롭게 차를 건넬 때
+use_when_en:
+- Welcoming guests
+- When you offer a guest your sofa and tell them to make themselves at home
+- When you casually tell an awkward newcomer to relax
+- When you hand a guest tea with a relaxed attitude
+avoid:
+- 방송 원본을 길게 쓰기(저작권)
+- 진짜 방치·무시 상황에 쓰기
+- 여유로운 말투 없이 쓰기
+avoid_en:
+- Using the original TV footage for long (copyright)
+- Using it for real neglect or being ignored
+- Using it without the relaxed tone
+swap:
+  keep:
+  - 여유로운 말투
+  change:
+  - 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 손님 맞이하는 컷에 문장 그대로 여유롭게 얹는다. 무음.
+  example:
+    situation: 친구 자취방에 두고 편의점 감
+    text: 편하게 있어. / 금~방 갔다 올게.
+    situation_en: Leaving a friend in my studio for a store run
+    text_en: Make yourself comfortable. / I'll be riiight back.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 방송 영상과 자막의 저작권은 방송사에 있어요. 쓰더라도 짧게만 인용하세요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 김준현(김과장)
+  - 송병철(송대리)
+  - 이종훈(김과장 아버지, 92세)
+  - 이수지(김과장 아내)
+  - 박은영
+  works:
+  - 개그콘서트
+  - 편하게 있어(2013-08-04~2014-05-25)
+  situations:
+  - 부담스러운 배려
+  - 과한 친절
+  - 상사
+  - 회식
+  - 불편함
+  - 눈치
+  - 손님 집
+  see:
+  - 회사원
+  - 아저씨
+  topic:
+  - 회사
+  - 코미디
+  - 예능
+  from:
+  - 개그콘서트
+  - 개콘
+  find:
+  - 편하게 있으라는 말
+  - 직장 상사 개그
+  - 과장님 대리님
+  - 여유로운 말투
+  - 병철이가 먹고 싶대
+  - 개그 코너 대사
+  - 느긋한 상사
+variants:
+- text: 편~하게쳐!! 반말도해 욕도해 다해도돼 편~~~~하게있어그냥
+  note: 디시 버츄얼 스트리머 갤러리 글 본문(2026), 방송 채팅 규칙을 알리며 코너 말투를 따라 씀(뒤에 '단 기분나쁠시…'가 붙음)
+  src: https://gall.dcinside.com/mini/board/view/?id=virtual_streamer&no=2272207
+  best: true
+  text_en: Just ta~lk comfortably!! Casual speech, swearing, anything goes, just be co~mfy
+  note_en: DC VTuber board post (2026) on stream chat rules
+- text: 병철이가 ○○ 먹고 싶대잖아!! 병철이가!!
+  note: 아내와 싸울 때 송대리 핑계 대는 대사
+  src: https://namu.wiki/w/%ED%8E%B8%ED%95%98%EA%B2%8C%20%EC%9E%88%EC%96%B4
+  use: false
+- text: 아이, 진짜 불편해!
+  note: 송병철(송대리)의 코너 마무리 대사
+  src: https://namu.wiki/w/%ED%8E%B8%ED%95%98%EA%B2%8C%20%EC%9E%88%EC%96%B4
+  use: false
+- text: 싱빙칠? / 빙칠이 왔구나!
+  note: 귀 어두운 아버지(이종훈)가 병철 이름을 틀리게 부르는 패턴
+  src: https://namu.wiki/w/%ED%8E%B8%ED%95%98%EA%B2%8C%20%EC%9E%88%EC%96%B4
+  use: false
+- text: 한 잔 더(손가락 제스처 + '똙!' 흡착음)
+  src: https://namu.wiki/w/%ED%8E%B8%ED%95%98%EA%B2%8C%20%EC%9E%88%EC%96%B4
+  use: false
+- text: 아주 센스장이야~! / 질투나~!
+  note: 김준현
+  src: https://namu.wiki/w/%ED%8E%B8%ED%95%98%EA%B2%8C%20%EC%9E%88%EC%96%B4
+  use: false

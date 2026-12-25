@@ -1,0 +1,121 @@
+id: bura-hide
+name:
+  ko: 부라는 게 숨긴다고 숨겨지는 것도 아니고
+  en: null
+aliases:
+- 숨긴다고 숨겨지는 것도 아니고
+- 분명 불법적인 일을 하고 있을 것
+kind: line
+origin:
+  region: kr
+  source: 스레드에 올라온 글과 댓글
+  year: 2026
+  who: null
+  line: 부라는 게 숨긴다고 숨겨지는 것도 아니고 / 일반적인 벌이로는 저런 생활은 불가능함… 분명 불법적인 일을 하고 있을 것
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%eb%82%98-%ec%99%9c-%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c%ea%b0%80-%ec%98%81%ec%9b%90%ed%95%a0-%ea%b1%b0-%ea%b0%99%ec%a7%80-2026%eb%85%84-10%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8/
+fetch:
+  query:
+  - 부라는 게 숨긴다고 숨겨지는 것도 아니고
+  urls: []
+  local: null
+meaning: 감추려 해도 티 난다며 부를 과장해 뽐내는 말
+explain: 스레드에서 한 이용자가 스팸을 수북이 올린 밥상 사진에 부는 숨길 수 없다는 식의 글을 쓰자, 다른 이용자가 불법적인 일을 하는 게 분명하다고 받아친 데서 퍼졌다. 소소한 호사를 재벌처럼
+  부풀려 자랑하거나 부러워할 때 쓴다.
+meaning_en: Mock bragging that wealth just can't be hidden
+emotion:
+- 허세
+- 부러움
+- 장난
+use_when:
+- 자취방 라면에 치즈를 두 장 얹고 사진을 찍을 때
+- 친구가 편의점에서 비싼 아이스크림을 망설임 없이 집을 때
+- 동기가 학식 대신 배달을 사흘 연속 시켰을 때
+- 겨울에 딸기를 한 팩 통째로 혼자 먹는 사람을 봤을 때
+use_when_en:
+- When you photograph ramen topped with two slices of cheese
+- When a friend grabs pricey ice cream without hesitating
+- When a classmate orders delivery three days straight
+- When you see someone eat a whole box of winter strawberries alone
+avoid:
+- 진짜 불법 의혹을 사실처럼 단정하기
+- 특정인의 부를 조롱하는 용도
+- 두 문장 짝 중 하나만 쓰기(댓글 반응이 웃음 포인트)
+avoid_en:
+- Stating suspicions of illegal activity as fact
+- Mocking a specific person's wealth
+- Using only one of the two lines (the comment reply is the joke)
+swap:
+  keep:
+  - 두 문장 짝
+  change:
+  - 부의 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 계란 두 개 올린 라면 같은 소박한 호사를 천천히 확대하며 자랑 문장을 띄우고, 한 박 쉬고 '분명 불법적인…' 댓글을 붙인다.
+  example:
+    situation: 친구 새 노트북 자랑
+    text: 부라는 게 숨긴다고 숨겨지는 것도 아니고
+    situation_en: A friend showing off a new laptop
+    text_en: Wealth isn't something you can hide by hiding it
+tts:
+  ok: true
+  read: 부라는 게 / **숨긴다고** / 숨겨지는 것도 / 아니고~
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-10
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - STONE MUSIC(채널)
+  - 발라드 대공 귀족 회의
+  situations:
+  - 자랑
+  - 과장
+  - 부러움
+  - 불법
+  - 부자
+  - 밥상
+  - 스팸
+  - 권력
+  see:
+  - 부자
+  - 고급 생활
+  topic:
+  - 돈
+  - 말투·대사
+  - 인터넷 문화
+  find:
+  - 부자는 숨겨지지 않는다
+  - 감출 수 없는 매력
+  - 저런 생활 불법일 것
+  - 과장된 자랑
+  - 돈 많은 사람 티
+  - 불법 의심 댓글
+variants:
+- text: 왕자라는 게 숨긴다고 숨겨지는 것도 아니고
+  note: 스톤뮤직 유튜브 채널이 '발라드 대공 귀족 회의' 영상 제목에 사용
+  src: https://gogumafarm.kr/%eb%82%98-%ec%99%9c-%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c%ea%b0%80-%ec%98%81%ec%9b%90%ed%95%a0-%ea%b1%b0-%ea%b0%99%ec%a7%80-2026%eb%85%84-10%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8/
+  best: true
+  text_en: Being a prince isn't something you can hide just by trying
+  note_en: Used in a Stone Music YouTube video title
+- text: 이거 다 먹어 본 사람은 분명 불법적인 일을 하고 있을 것
+  note: F&B 인스타그램 매거진이 한정선·고디바·노티드 제품 이미지에 사용
+  src: https://gogumafarm.kr/%eb%82%98-%ec%99%9c-%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c%ea%b0%80-%ec%98%81%ec%9b%90%ed%95%a0-%ea%b1%b0-%ea%b0%99%ec%a7%80-2026%eb%85%84-10%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8/
+  text_en: Anyone who has eaten all of these must be doing something illegal
+  note_en: F&B Instagram magazine, on Godiva, Knotted etc. product images
+- text: 일반적인 벌이로는 저런 생활은 불가능함… 분명 불법적인 일을 하고 있을 것
+  note: 원글에 달린 댓글(스레드)
+  src: https://gogumafarm.kr/%eb%82%98-%ec%99%9c-%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c%ea%b0%80-%ec%98%81%ec%9b%90%ed%95%a0-%ea%b1%b0-%ea%b0%99%ec%a7%80-2026%eb%85%84-10%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8/
+  use: false

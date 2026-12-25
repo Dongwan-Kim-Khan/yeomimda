@@ -1,0 +1,137 @@
+id: workdol-looks-check
+name:
+  ko: 외모 체크
+  en: Looks check
+aliases:
+- 외모 췍
+- 외모 체크!
+- 외모 췍~!
+kind: line
+origin:
+  region: kr
+  source: 워크돌2 (유튜브)
+  year: 2026
+  who: 엔믹스 해원
+  line: 외모 체크
+  look: null
+  verified: checked
+  src: https://news.tf.co.kr/read/ogmeta/2373068.htm
+  src2: https://enews.imbc.com/News/ViewAmp/427994
+fetch:
+  query:
+  - 엔믹스 해원 외모 체크
+  urls:
+  - url: https://www.youtube.com/watch?v=i3rrSbYhPnY
+    start: '1:37.3'
+    end: '1:42.3'
+    note: '워크맨-Workman(공식) — 워크돌2 승무원 알바 편 엔믹스 해원 원조 장면. 공식 한글 자막: "[출근 전 상태 점검] 외모 체크!"'
+  local: null
+meaning: 거울을 보며 장난스럽게 외치는 말
+explain: 유튜브 '워크돌'에서 승무원 체험을 하던 엔믹스 해원이 거울 앞에서 유니폼을 살피며 외친 말이다. 본인은 예쁜 척이 쑥스러워 한 장난이라고 했다. 거울이나 화면에 비친 내 모습을 점검할
+  때 쓴다.
+meaning_en: '''Looks check!'': the playful mirror shout from NMIXX''s Haewon on Workdol.'
+emotion:
+- 자신감
+- 장난
+use_when:
+- 소개팅 가게 문 앞에서 유리에 비친 앞머리를 고칠 때
+- 화상 면접 시작 전 카메라를 켜고 옷깃을 만질 때
+- 엘리베이터에 혼자 타자마자 거울부터 들여다볼 때
+- 축제 무대에 오르기 전 친구들과 화장을 확인할 때
+use_when_en:
+- When you fix your bangs in the glass before a blind date
+- When you adjust your collar before a video interview
+- When you hit the mirror the moment you're alone in the lift
+- When you check makeup with friends before going on stage
+avoid:
+- 실제 외모 평가·비하로 쓰기
+- 웹예능 클립을 그대로 쓰기
+- 거울·셀카 컷이 없는 곳에 쓰기
+avoid_en:
+- Using it to actually judge or insult someone's looks
+- Using the web-show clip as is
+- Scenes with no mirror or selfie shot
+swap:
+  keep:
+  - 외침
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 1.5초. 거울 컷 첫 박에 외침 글자를 얹는다. 무음 또는 직접 외침.
+  example:
+    situation: 강의실 들어가기 전 거울
+    text: 외모 체크
+    situation_en: At the mirror before entering the classroom
+    text_en: Looks check
+tts:
+  ok: true
+  read: '**외모** 체크~'
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: '2024'
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 해원(엔믹스)
+  - 김신영
+  works:
+  - 워크돌(시즌 2·3 MC)
+  - 워크맨
+  - MBC FM4U 정오의 희망곡 김신영입니다
+  situations:
+  - 거울
+  - 셀프 칭찬
+  - 머쓱함
+  - 승무원 유니폼
+  - 예쁜 척 장난
+  - 숏폼 패러디
+  - 확인
+  see:
+  - 거울
+  - 유니폼
+  - 승무원
+  topic:
+  - 예능
+  - 아이돌
+  - 말투·대사
+  from:
+  - 워크돌
+  - 워크맨
+  find:
+  - 거울 보며 외침
+  - 외모 확인
+  - 유니폼 체크
+  - 승무원 체험
+  - 거울 앞 확인
+  - 외모 체크 외침
+  - 옷매무새 확인
+  - 아이돌 거울
+variants:
+- text: 녹화 전 해산물 상태 췌크!
+  note: 개그콘서트 쇼츠 제목 — 외모 체크를 해산물 상태 점검에 갖다 씀
+  src: https://www.youtube.com/watch?v=-HsyQSqz-Fg
+  best: true
+  text_en: Seafood condition check before filming!
+  note_en: Gag Concert Shorts title; 'looks check' applied to seafood
+- text: 외모 체크! (노래방 톤)
+  note: 해원이 라디오(2024-08-26)에서 직접 보여준 말투
+  src: https://enews.imbc.com/News/ViewAmp/427994
+  use: false
+- text: 다른 멤버들의 외모 체크
+  note: 인터뷰에서 해원 외모 체크로 유명한데 멤버들 것도 궁금하다는 질문이 나온다고 해원이 말함
+  src: https://enews.imbc.com/News/ViewAmp/427994
+  use: false
+- text: '여친룩으로 #외모체크'
+  note: 쇼츠 제목 — 데이트 옷차림 점검 영상
+  src: https://www.youtube.com/watch?v=Grxg8HCAhhs
+  text_en: '#외모체크 (looks check) in a girlfriend look'
+  note_en: 'Shorts title: checking a date outfit'

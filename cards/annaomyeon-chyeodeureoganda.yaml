@@ -1,0 +1,139 @@
+id: annaomyeon-chyeodeureoganda
+name:
+  ko: 안 나오면 쳐들어간다
+  en: null
+aliases:
+- 안 나오면 쳐들어간다
+- 붐 믹스
+- It's Me 붐 리믹스
+- 쿵짜작 쿵짝
+- 잇츠 미 붐믹스
+- 안나오면 쳐들어간다 쿵짜라쿵짝
+- 쿵짜라쿵짝
+kind: sound
+origin:
+  region: kr
+  source: tvN <놀라운 토요일> 붐·아일릿 원희
+  year: 2026
+  who: 붐
+  line: 안 나오면 쳐들어간다
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/MAMIHLAPINATAPAI(ILLIT)
+  src2: https://www.mk.co.kr/news/musics/12046207
+fetch:
+  query:
+  - 안 나오면 쳐들어간다 붐 놀토
+  urls:
+  - url: https://www.youtube.com/watch?v=Hx5iIqNDHp0
+    start: '9:56.0'
+    end: '10:01.5'
+    note: tvN D ENT(공식) — [놀라운토요일] 아일릿 <It's Me> 붐 믹스 ver.(973초). 약 9:57에 붐이 나오는 컷에 방송 자막 '안 나오면 쳐들어간다'가 뜸.
+  local: null
+meaning: 아일릿 'It's Me' 박자에 붐이 얹은 구호 애드리브
+explain: 2026년 5월 tvN 〈놀라운 토요일〉에서 아일릿 원희가 'It's Me' 춤을 추자 붐이 박자에 맞춰 옛 구호 "안 나오면 쳐들어간다"를 외쳤다. 묘하게 잘 맞아 챌린지까지 나왔지만
+  지금은 한풀 꺾였다. 안 나오는 사람을 신나게 재촉할 때 쓴다.
+meaning_en: '''If you don''t come out, we''re coming in'' - an old chant Boom threw over ILLIT''s ''It''s Me'' beat
+  on Amazing Saturday.'
+emotion:
+- 장난
+- 중독
+use_when:
+- 화장실을 30분째 차지한 룸메이트를 문 두드리며 부를 때
+- 게임 약속 시간이 지났는데 친구가 접속을 안 할 때
+- 조별 과제 단톡방에서 혼자 답 없는 조원을 부를 때
+- 약속 장소에 도착했는데 친구가 아직 집에서 준비 중일 때
+use_when_en:
+- When your roommate has had the bathroom for half an hour
+- When it's past game time and your friend hasn't logged on
+- When one teammate goes silent in the project chat
+- When you're at the meeting spot and your friend is still getting ready
+avoid:
+- 유행이 지났는데 요즘 감성 장면에 섞기
+- 비트 없이 말만 쓰기
+- 학교·공모전 제출용(방송·음원 저작권)
+avoid_en:
+- Mixing this dated meme into a trendy, current-style edit
+- Using only the words without the beat
+- School or contest entries (broadcast and music copyright)
+swap:
+  keep:
+  - 전문
+  change:
+  - 없음
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 구호만 1초 안쪽으로 따서, 닫힌 문이 보이는 컷으로 넘어가는 박에 한 번만 깐다.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 방송과 노래 모두 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 붐
+  - 원희
+  - 아일릿
+  - 원희(ILLIT)
+  - 이정현(곡 '와'와 합성 영상이 많음)
+  - 이준(챌린지 진행, 유재석이 유퀴즈에서 언급)
+  works:
+  - 놀라운 토요일
+  - It's Me(아일릿)
+  - 놀라운 토요일 415회(방송 2026-05-02)
+  - ILLIT 'It's Me'(미니 4집 MAMIHLAPINATAPAI, 2026-04-30)
+  - 아니 근데 진짜!(붐 출연)
+  - 살롱드립 EP.138 TEO
+  situations:
+  - 재촉
+  - 약속
+  - 친구 부르기
+  - 박자
+  - 문 안 열 때 재촉
+  - 호출
+  - 쿵짜라쿵짝 박자
+  - 챌린지
+  - 아이돌 댄스
+  - 불러내기
+  topic:
+  - 예능
+  - 아이돌
+  - 효과음
+  - 노래
+  from:
+  - 놀라운 토요일
+  - 놀토
+  find:
+  - 안 나오면 들어간다
+  - 문 앞에서 소리침
+  - 애드리브 노래
+  - 나오라고 협박
+  - 재촉하는 말
+  - 아일릿 리믹스
+variants:
+- text: 아일릿 신곡 제목이 〈안 나오면 쳐들어간다〉⁉️
+  note: 디글 공식 YouTube 제목 일부(2026-05-04)
+  src: https://onmeme.com/an-naomyeon-chyeodeureoganda
+  text_en: ILLIT's new song is titled 'If You Don't Come Out, We're Coming In'⁉️
+  note_en: part of an official DIGGLE YouTube title (2026-05-04)
+- text: 안 나오면 쳐들어간다 × It's Me (붐 믹스)
+  note: 다른 곡과 섞은 믹스로도 돎
+  src: https://onmeme.com/an-naomyeon-chyeodeureoganda
+  use: false
+- text: 안 좋아하면 쳐들어간다 쿵짜라쿵짝
+  note: 2026-05-05 TEO '살롱드립' EP.138(아일릿 원희·윤아) 영상 제목
+  src: https://namu.wiki/w/MAMIHLAPINATAPAI(ILLIT)
+  best: true
+  text_en: If you don't like me, I'm barging in, kung-jjara-kung-jjak
+  note_en: 'Namuwiki table: title of a May 2026 ''Salon Drip'' episode'

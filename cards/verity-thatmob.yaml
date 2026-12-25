@@ -1,0 +1,136 @@
+id: verity-thatmob
+name:
+  ko: 베리티 (3일 뒤에 뭔가 올 거야)
+  en: Verity
+aliases:
+- It's me, It's Verity
+- Something is coming in 3 days
+- 베리티
+- Verity
+- 3일 뒤에 뭔가 올 거야
+- 폴시티
+- 러비티
+- 크룰티
+- 오비시티
+kind: scene
+origin:
+  region: kr
+  source: 마인크래프트 유튜버 ThatMob이 만든 캐릭터 베리티
+  year: null
+  who: 베리티
+  line: 3일 뒤에 뭔가 올 거야... (Something is coming in 3 days...)
+  look: 둥글고 노란 몸에 항상 미소 짓는 도우미 캐릭터. 시간이 지나면 정색·소름 끼치는 미소를 짓다가 3일 뒤 깡마르고 기다란 괴물로 변해 플레이어를 공격
+  verified: checked
+  src: https://namu.wiki/w/%EB%B2%A0%EB%A6%AC%ED%8B%B0
+  src2: null
+fetch:
+  query:
+  - Verity ThatMob 마인크래프트
+  - It's Verity Horror Skunx
+  urls:
+  - url: https://www.youtube.com/watch?v=f6f3PhauXyg
+    start: '11:38.0'
+    end: '11:47.5'
+    note: ThatMob(공식) — 'VERITY™ [FULL MINECRAFT MOVIE]'(3888초, 2026-07-12). 11:38쯤 'Something is coming in 3 days.'가
+      나오는 첫 대사 구간이 밈 장면.
+  local: null
+meaning: 착한 도우미인 척하다 괴물이 되는 캐릭터
+explain: 마인크래프트 유튜버 ThatMob이 만든 노란 도우미다. 웃으며 질문에 답해 주다가 정색하고 '3일 뒤에 뭔가 올 거야'라고 한 뒤 기다란 괴물로 변한다. 친절하던 상대가 돌변하는 반전을
+  보여 줄 때 쓴다.
+meaning_en: A sweet helper who turns into a monster
+emotion:
+- 섬뜩함
+- 반전
+- 공포
+use_when:
+- 빌려준 돈 얘기를 웃으며 하던 친구 목소리가 낮아질 때
+- 상냥하던 앱이 무료 기간 끝나자 결제를 들이밀 때
+- 첫날엔 천사 같던 사장이 일주일 뒤 돌변할 때
+- 밥 사 준다던 선배가 다 먹자 부탁을 꺼낼 때
+use_when_en:
+- When a smiling friend's voice drops over money owed
+- When a friendly app demands payment after the trial
+- When the angelic boss changes after a week
+- When a senior asks a favor right after buying you a meal
+avoid:
+- 어린이가 보는 영상에 호러 반전을 넣기
+- ThatMob 원작 영상을 그대로 쓰기
+- 웃는 얼굴→정색→경고 흐름을 건너뛰기
+avoid_en:
+- Putting the horror twist in videos that children watch
+- Using ThatMob's original video as is
+- Skipping the smile → straight face → warning flow
+swap:
+  keep:
+  - 웃는 얼굴 → 정색 → 3일 뒤 경고 흐름
+  change:
+  - 대상(캐릭터)
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 귀여운 척하다 정색하는 컷에 웃는 얼굴→정색 순서로 짧게 보이고 '3일 뒤에 뭔가 올 거야' 자막을 박에 맞춘다. 원작 영상은 쓰지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: ThatMob이 만든 캐릭터와 영상이라, 그대로 쓰기 전에 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - ThatMob
+  - Whispy(성우)
+  - Horror Skunx
+  works:
+  - 마인크래프트
+  - It's me, It's Verity(Horror Skunx 노래)
+  situations:
+  - 반전
+  - 불길한 예고
+  - 마감
+  - 3일 뒤
+  - 착한 척
+  - 공포
+  - 기한
+  - 경고
+  see:
+  - 노란 캐릭터
+  - 미소
+  - 괴물
+  topic:
+  - 게임
+  - 공포
+  - 캐릭터
+  from:
+  - 마인크래프트
+  find:
+  - 웃는 노란 캐릭터
+  - 착한 척 괴물
+  - 3일 뒤 변함
+  - 마인크래프트 모드
+  - 미소 짓는 도우미
+  - 소름 끼치는 웃음
+  - 반전 호러
+  - 친절한 괴물
+variants:
+- text: something is coming to touch you in 3 days
+  note: 대사를 바꿔 쓴 영상 제목
+  src: https://www.youtube.com/watch?v=gc54HYKkmUM
+  best: true
+  note_en: Video title with the line reworded
+- text: 폴시티(Falsity), 러비티(Loviety), 크룰티(Cruelty), 오비시티(Obesity)
+  note: 베리티를 비튼 패러디 캐릭터들
+  src: https://namu.wiki/w/베리티
+  use: false
+- text: It's me, It's Verity
+  note: 유튜버 Horror Skunx가 만든 노래 제목
+  src: https://namu.wiki/w/베리티
+  use: false

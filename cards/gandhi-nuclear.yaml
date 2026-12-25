@@ -1,0 +1,106 @@
+id: gandhi-nuclear
+name:
+  ko: 핵 쏘는 간디
+  en: Nuclear Gandhi
+aliases:
+- 패왕 간디
+- Nuclear Gandhi
+- 문명 간디
+kind: image
+origin:
+  region: global
+  source: 게임 〈시드 마이어의 문명〉 시리즈 (1991~)
+  year: 1991
+  who: 마하트마 간디(게임 〈문명〉 지도자)
+  line: Our words are backed with NUCLEAR WEAPONS!
+  look: 게임 화면 속 마하트마 간디가 평온한 표정으로 핵무기 협박이나 선전포고 대사를 띄우는 장면
+  verified: web
+  src: https://namu.wiki/w/%EA%B0%84%EB%94%94(%EB%AC%B8%EB%AA%85%20%EC%8B%9C%EB%A6%AC%EC%A6%88)
+  src2: https://en.wikipedia.org/wiki/Nuclear_Gandhi
+fetch:
+  query:
+  - 핵 쏘는 간디
+  - 문명 간디 버그
+  - Nuclear Gandhi
+  urls: []
+  local: null
+meaning: 평화의 상징인 간디가 게임에선 핵무기를 휘두르는 반전 캐릭터 밈
+explain: 전략 게임 〈문명〉 초기작에서 공격성 수치가 1에서 2가 빠져 255로 뛰는 버그 탓에 간디가 호전광이 됐다는 이야기가 유명하다. 2020년 시드 마이어가 회고록에서 버그는 없었다고 밝혔으나,
+  〈문명 5〉(2010)부터는 개발진이 농담 삼아 간디의 핵 선호도를 최고치인 12로 넣었다. 온순해 보이던 사람이 돌변할 때 쓴다.
+meaning_en: A famous Civilization series meme portraying pacifist Mahatma Gandhi as a nuke-happy warmonger—born
+  from an integer-underflow myth and later made real as a joke in Civilization V.
+emotion:
+- 반전
+- 황당함
+- 웃김
+use_when:
+- 평소 제일 착하고 조용하던 친구가 게임에서 갑자기 팀킬을 할 때
+- 친절하던 팀장님이 마감 날에 매서운 피드백을 폭격처럼 날릴 때
+- 평소 화 안 내던 엄마가 어지른 방을 보고 한 번에 폭발했을 때
+- 보드게임에서 착한 척하던 친구가 갑자기 배신할 때
+use_when_en:
+- When the quietest, nicest friend suddenly goes ruthless in a video game
+- When a gentle manager drops brutal feedback on deadline day
+- When a normally calm parent finally snaps after seeing a messy room
+- When a friend who played nice in a board game suddenly betrays everyone
+avoid:
+- 실제 역사 인물 마하트마 간디의 행적과 게임 밈을 사실처럼 섞는 설명
+- 실제 전쟁·핵 공격 피해를 가볍게 비유하는 자리
+avoid_en:
+- Confusing the game meme with real-life Mahatma Gandhi's actual history
+- Using nuclear-attack jokes about real wars or casualties
+swap:
+  keep:
+  - 평화로운 이미지와 과격한 행동의 반전
+  change:
+  - 갑자기 돌변한 인물이나 상황
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 온순한 평상시 컷과 빨간 경고등 효과음이 터지는 돌변 컷을 나란히 붙이면 이해가 빠르다.
+  example:
+    situation: 평소 화 한 번 안 내던 조장이 발표 전날 무임승차 조원 이름을 뺄 때
+    text: 그의 말은 핵무기로 뒷받침된다
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 게임 화면과 캐릭터 원본 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 마하트마 간디
+  - 시드 마이어
+  works:
+  - 시드 마이어의 문명
+  - 문명 5
+  situations:
+  - 반전
+  - 급발진
+  - 버그괴담
+  - 게임드립
+  see:
+  - 인도 지도자
+  - 안경 쓴 남자
+  - 핵무기 대사
+  topic:
+  - 게임
+  - 영어권 밈
+  - 표정 짤
+  - 컴퓨터·개발
+  from:
+  - 문명
+  find:
+  - 문명 시리즈 핵 간디
+  - 오버플로 255 전설
+  - 평화주의자 급발진
+  - 패왕 간디

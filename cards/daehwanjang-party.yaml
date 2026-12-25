@@ -1,0 +1,107 @@
+id: daehwanjang-party
+name:
+  ko: 대환장 파티
+  en: Total Trainwreck Party
+aliases:
+- 대환장
+kind: line
+origin:
+  region: kr
+  source: 한국 인터넷 신조어('환장' + '파티')
+  year: null
+  who: null
+  line: 대환장 파티
+  look: 실수와 황당한 사고가 한꺼번에 겹친 영상·사진 위에 굵은 자막으로 붙이는 문구
+  verified: web
+  src: https://namu.wiki/w/%ED%99%98%EC%9E%A5
+  src2: https://www.sportschosun.com/baseball/2023-08-23/202308230100166840021164
+fetch:
+  query:
+  - 대환장 파티 뜻
+  - 대환장파티 예시
+  urls: []
+  local: null
+meaning: 어이없는 실수와 혼란이 한꺼번에 터진 총체적 난국을 가리키는 말
+explain: 마음과 창자가 꼬일 만큼 정신을 못 차린다는 뜻의 '환장'에 큰 '대(大)'와 '파티'를 붙여 만든 신조어다. '환상의 콜라보'를 비틀어 '환장의 콜라보'라고 하듯 즐거운 축제가 아니라
+  뒤죽박죽 난장판을 반어적으로 부른다. 실수가 연달아 터져 수습이 안 되는 상황을 웃으며 요약할 때 쓴다.
+meaning_en: A Korean slang phrase meaning an utter circus or total chaos where one absurd disaster piles onto another.
+emotion:
+- 혼란
+- 어이없음
+- 멘붕
+- 웃김
+use_when:
+- 요리하다가 소금 쏟고 프라이팬까지 태워 먹으며 주방이 난리 났을 때
+- 응원하는 스포츠 팀이 9회 말 연속 실책으로 역전패할 때
+- 친구들과 떠난 여행 첫날부터 기차 놓치고 우산까지 부러졌을 때
+- 조별 발표에서 파일 호환이 깨지고 마이크까지 안 나올 때
+use_when_en:
+- When cooking turns into spilled salt, smoke, and a burned pan all at once
+- When your favorite sports team blows a lead with back-to-back errors
+- When a trip starts with a missed train and a broken umbrella
+- When slides break and the mic dies right before a group presentation
+avoid:
+- 실제 인명 피해가 난 재해·사건 보도 제목에 붙이기
+- 타인의 심각한 개인 실패나 질병을 놀리는 맥락
+avoid_en:
+- Using it on tragic disasters or accidents with real casualties
+- Mocking someone's serious personal crisis or illness
+swap:
+  keep:
+  - '''대환장'' 강조'
+  - 실수가 여러 개 겹친 반어적 분위기
+  change:
+  - 파티 자리에 넣을 단어(수비, 요리, 출근길 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 실수 장면 3~4컷을 빠른 속도로 이어 붙이고 화면 가운데에 큼직한 경고색 자막으로 띄운다.
+  example:
+    situation: 새벽에 라면 끓이다 냄비 엎고 양말까지 젖었을 때
+    text: 오늘 아침 우리 집 주방 진짜 대환장 파티
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 누구나 쓰는 일상 신조어라 저작권 걱정 없이 자유롭게 써도 돼요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 총체적 난국
+  - 연속 실수
+  - 멘붕
+  - 혼란
+  see:
+  - 어지러운 방
+  - 실수 연발 영상
+  - 굵은 자막
+  topic:
+  - 말투·대사
+  - 예능
+  - 스포츠
+  from:
+  - 인터넷 커뮤니티
+  find:
+  - 뒤죽박죽 혼란 신조어
+  - 실수 연발 파티 밈
+  - 환장의 콜라보 비슷한 말
+  - 멘붕 상황 한마디
+variants:
+- text: 9회 2사 후 벌어진 '대환장파티'
+  note: 스포츠조선 프로야구 경기 기사 제목에 실제로 쓰인 표현
+  src: https://www.sportschosun.com/baseball/2023-08-23/202308230100166840021164
+  text_en: A 'total trainwreck party' broke out with two outs in the 9th
+  note_en: Actual Sports Chosun baseball headline describing consecutive fielding errors.

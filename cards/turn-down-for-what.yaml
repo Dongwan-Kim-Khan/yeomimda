@@ -1,0 +1,120 @@
+id: turn-down-for-what
+name:
+  ko: Turn Down for What (신나는 드롭)
+  en: Turn Down for What
+aliases:
+- 턴 다운 포 왓
+- DJ 스네이크 릴 존
+- TD4W
+- 신나는 브금 밈
+- 놀자 브금
+kind: sound
+origin:
+  region: global
+  source: DJ Snake & Lil Jon 〈Turn Down for What〉 (2013)
+  year: 2013
+  who: DJ 스네이크, 릴 존
+  line: Turn down for what!
+  look: 조용하던 장면이 외침과 함께 바뀌며 사람들이 갑자기 신나게 몸을 흔드는 장면
+  verified: checked
+  src: https://namu.wiki/w/Turn%20Down%20For%20What
+  src2: https://knowyourmeme.com/memes/turn-down-for-what
+fetch:
+  query:
+  - turn down for what 밈
+  - DJ Snake Lil Jon 브금
+  urls:
+  - url: https://www.youtube.com/watch?v=QFy0hQ3lY-w
+    start: '0:18.9'
+    end: '0:24.0'
+    note: 〈Turn Down for What〉 공식 음원, 외침 뒤 드롭이 나오는 구간
+  local: null
+meaning: '''지금 멈출 이유가 있어?'' 하고 분위기를 끌어올리는 한 방'
+explain: DJ Snake와 Lil Jon이 2013년에 낸 노래의 외침과 뒤이은 드롭이다. 'Turn down for what'은 계속 놀자는 뜻으로 쓰는 반문이고, 노래가 퍼지면서 흥을 터뜨리는
+  장면에 깔렸다. 조용하던 상황이 갑자기 신나게 바뀔 때 쓴다.
+meaning_en: A shout and beat drop used to blow a scene up into a party, as in 'why would we stop now?'
+emotion:
+- 신남
+- 흥분
+- 텐션업
+- 웃김
+use_when:
+- 시험이 끝나는 종이 울리고 다 같이 교문을 나설 때
+- 월급날 알림이 뜨고 친구에게 '오늘 한잔?' 하고 보낼 때
+- 과제 제출 버튼을 누른 순간
+- 축제 라인업에 좋아하는 가수 이름이 떴을 때
+use_when_en:
+- When the bell rings at the end of the exam and everyone heads out together
+- When the payday alert pops up and you text a friend, 'Drinks tonight?'
+- The moment you hit submit on the assignment
+- When your favorite singer shows up in the festival lineup
+avoid:
+- 진지한 공지·행사 영상
+- 실제 사고·사망 소식에 얹기
+- 광고·공모전에 원곡을 그대로 쓰기
+avoid_en:
+- Serious announcements or ceremony videos
+- Laying it over real accident or death news
+- Using the original song as is in ads or contests
+swap:
+  keep:
+  - 외침 바로 뒤에 터지는 드롭
+  - 갑자기 바뀌는 분위기
+  change:
+  - 신나게 만든 계기
+edit:
+  layout: audio_only
+  sec: 5.0
+  audio: original
+  note: 3~5초, 원래 소리 그대로. 앞에 조용하고 지친 장면을 1초 먼저 보여 주고 외침에 맞춰 장면을 바꾼다.
+  example:
+    situation: 기말고사 마지막 시험 종이 울렸을 때
+    text: Turn down for what!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 음악 원곡이라 저작권이 걸려 있어요. 공식 뮤직비디오는 선정적인 장면이 있어서 영상 없이 소리만 쓰는 게 좋아요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - DJ 스네이크
+  - 릴 존
+  works:
+  - Turn Down for What
+  situations:
+  - 신남
+  - 분위기 반전
+  - 흥폭발
+  - 파티
+  see:
+  - 춤추는 사람
+  - 갑자기 신나는 장면
+  - 파티
+  topic:
+  - 노래
+  - 영어권 밈
+  - 효과음
+  from:
+  - Turn Down for What
+  find:
+  - 신나는 브금 밈
+  - 갑자기 신나는 노래 효과음
+  - 턴 다운 포 왓
+  - 분위기 반전 노래
+  - DJ 스네이크 밈
+variants:
+- text: Turn Down For What -MLG Airhorn Remix-
+  note: 멜로디를 에어호른 소리로 바꾼 리믹스
+  src: https://namu.wiki/w/Turn%20Down%20For%20What
+  text_en: Turn Down For What -MLG Airhorn Remix-
+  note_en: A remix that swaps the melody for airhorn sounds
+  use: false

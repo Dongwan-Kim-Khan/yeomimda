@@ -1,0 +1,146 @@
+id: something-of-a-scientist
+name:
+  ko: 나도 일종의 과학자야
+  en: I'm Something of a Scientist Myself
+aliases:
+- You know, I'm something of a scientist myself
+- 노먼 오스본 밈
+- 나도 일종의 ~야
+kind: image
+origin:
+  region: global
+  source: 영화 스파이더맨 (Spider-Man, 2002) → 2016 4chan 밈화
+  year: 2016
+  who: Norman Osborn (윌럼 더포 분)
+  line: You know, I'm something of a scientist myself.
+  look: 은은하고 자신만만한 미소를 짓는 정장 중년 남자의 클로즈업, 하단 노란 자막 스타일.
+  verified: web
+  src: https://knowyourmeme.com/memes/im-something-of-a-scientist-myself
+  src2: https://imgflip.com/meme/133946291/You-know-Im-something-of-a-scientist-myself
+fetch:
+  query:
+  - I'm something of a scientist myself template
+  - 나도 일종의 과학자야 짤
+  urls:
+  - url: https://imgflip.com/meme/133946291/You-know-Im-something-of-a-scientist-myself
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/27qxmb.jpg
+  page: https://imgflip.com/meme/133946291/You-know-Im-something-of-a-scientist-myself
+  file: cache/_templates/something-of-a-scientist.jpg
+  size:
+  - 1200
+  - 600
+  blank: true
+  animated: false
+  boxes:
+  - name: 별거 아닌 초보 행동
+    x: 0.04
+    y: 0.02
+    w: 0.92
+    h: 0.2
+    style: outline
+    align: center
+    valign: top
+  - name: 나도 일종의 ~이야
+    x: 0.04
+    y: 0.74
+    w: 0.92
+    h: 0.24
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: 고화질 빈 틀.
+meaning: 살짝 해 본 걸로 전문가인 척 너스레 떠는 짤
+explain: 2002년 영화 '스파이더맨'에서 오스본이 과학을 잘한다는 주인공에게 자기도 과학자 비슷한 사람이라고 하는 장면이다. 2016년 4chan에서 밈이 됐다. 조금 해 본 걸 가지고 그 분야
+  사람처럼 뿌듯해할 때 쓴다.
+meaning_en: Acting like an expert after barely trying something
+emotion:
+- 허세
+- 자부심
+- 유머
+- 공감
+use_when:
+- 형광등 하나를 갈고 나서 전기 기사처럼 뿌듯해할 때
+- 교양 법학을 한 학기 듣고 친구에게 판결을 설명할 때
+- AI가 짜 준 코드가 한 번에 돌아가 개발자가 된 기분일 때
+- 영상 자막 한 번 넣어 보고 편집자라고 소개할 때
+use_when_en:
+- When you change one light bulb and feel like an electrician
+- When one law elective makes you explain court rulings
+- When AI-written code runs and you feel like a developer
+- When you add one subtitle and call yourself an editor
+avoid: []
+swap:
+  keep:
+  - 자신감 있는 미소와 '나도 일종의 ~야' 패러디 문장
+  change:
+  - 위 칸(초보 수준의 행동)
+  - 아래 칸('과학자' 자리 직업명 바꾸기)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 어설픈 성공 컷 뒤에 미소 클로즈업을 붙이고 노란 자막의 직업 낱말만 바꾼다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 스파이더맨 장면이라 저작권은 소니와 마블에 있어요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: ※의사도 일종의 과학자다
+  note: 루리웹 유머 게시판 글 댓글. 의사가 장난스러운 실험을 한 이야기에 붙임
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/77691180
+  best: true
+  text_en: ※ Doctors are also something of a scientist
+  note_en: Ruliweb comment on a doctor's prank-experiment story
+- text: you know i'm something of a football expert myself
+  note: 'imgflip 인기 짤: 월드컵 때만 축구 전문가인 척하는 사람'
+  src: https://imgflip.com/i/auomy0
+  note_en: 'imgflip top: football expert only during the World Cup'
+- text: When they kick the car in a movie and it actually starts working; You know, I'm somewhat of a mechanic myself
+  note: 'imgflip 인기 짤: 차를 걷어차서 고친 뒤 정비사인 척(앞부분 포함)'
+  src: https://imgflip.com/i/aqi7m6
+  note_en: 'imgflip top: kicks car fixed, plays mechanic (incl. start)'
+- text: how it feels to put code in chatGPT and it outputs the correct code; I'm something of a programmer myself
+  note: 'imgflip 짤: 챗GPT가 짠 코드로 프로그래머인 척'
+  src: https://imgflip.com/i/aqw0fq
+  note_en: 'imgflip: ''programmer'' thanks to ChatGPT-written code'
+- text: 나도 일종의 과학자란다.
+  note: 루리웹 유머 게시판 '싸가지없는 대학 동기여자애 참교육하기' 글의 베스트 댓글. 복수를 실험처럼 꼼꼼히 한 이야기에 붙임
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/76760966
+  text_en: I'm something of a scientist myself.
+  note_en: Ruliweb best comment on a meticulous-revenge story
+labels:
+  see:
+  - 아저씨
+  - 양복
+  - 미소
+  topic:
+  - 영화
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 스파이더맨
+  find:
+  - 전문가인 척
+  - 초보가 아는 척
+  - 자신만만한 미소
+  - 정장 입은 아저씨
+  - 너스레 떠는 사람
+  - 조금 아는 걸로 으스댐
+  - 노란 자막 짤

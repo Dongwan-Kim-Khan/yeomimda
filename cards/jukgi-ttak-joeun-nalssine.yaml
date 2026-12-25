@@ -1,0 +1,123 @@
+id: jukgi-ttak-joeun-nalssine
+name:
+  ko: 거 죽기 딱 좋은 날씨네
+  en: Perfect weather to die
+aliases:
+- 죽기 딱 좋은 날씨네
+- 이중구 마지막 대사
+kind: line
+origin:
+  region: kr
+  source: 영화 신세계
+  year: 2013
+  who: 이중구 (박성웅 분)
+  line: 하아, 거 죽기 딱 좋은 날씨네.
+  look: 이중구가 정청계 조직원들에게 둘러싸인 아지트 고층에서 하는 생전 마지막 말.
+  verified: checked
+  src: https://namu.wiki/w/%EC%9D%B4%EC%A4%91%EA%B5%AC%28%EC%8B%A0%EC%84%B8%EA%B3%84%29
+  src2: https://www.stardailynews.co.kr/news/articleView.html?idxno=470624
+fetch:
+  query:
+  - 거 죽기 딱 좋은 날씨네
+  - 신세계 이중구 마지막
+  urls:
+  - url: https://www.youtube.com/watch?v=iMvq5Xdti70
+    start: '1:22.0'
+    end: '1:28.5'
+    note: 영화 신세계 마지막 장면(이중구, 박성웅). 1:22~1:28 정장 조직원들에 둘러싸여 소파에 앉아 웃으며 대사를 치고 암전되는 구간. 자막이 없어 시각은 장면 추정.
+  local: null
+meaning: 끝장난 상황을 담담히 받아들이는 반어 한마디
+explain: 영화 「신세계」에서 배우 박성웅이 맡은 이중구가 죽음을 앞두고 남긴 마지막 대사다. 끝을 각오한 쓴웃음이 담겨 있어, 날씨만 쓸데없이 좋거나 도저히 빠져나갈 수 없는 상황에 처했을 때
+  쓴다.
+meaning_en: '''What a fine day to die'' — a wry line for facing doom calmly'
+emotion:
+- 체념
+- 허세
+- 씁쓸
+use_when:
+- 벚꽃이 만개한 날 중간고사 시험장에 들어갈 때
+- 맑은 주말 아침에 출근하라는 연락을 받았을 때
+- 바람 좋은 오후에 체력 측정 오래달리기 줄에 설 때
+- 화창한 날 밀린 빨래와 설거지를 마주할 때
+use_when_en:
+- When you walk into midterms with cherry blossoms in full bloom
+- When work calls you in on a sunny weekend
+- When you line up for the fitness-test run on a breezy day
+- When a lovely day greets you with piles of laundry and dishes
+avoid:
+- 자해·자살을 가볍게 다루는 맥락
+- 추락 장면 이미지 사용
+avoid_en:
+- Contexts that treat self-harm or suicide lightly
+- Using images of the falling scene
+swap:
+  keep:
+  - '''거 죽기 딱 좋은 날씨네'' 말맛'
+  change:
+  - '''죽기'' 자리를 상황에 맞게(시험 보기·야근하기 등)'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 맑은 하늘 컷 뒤에 벌어진 일을 보여 주고, 영화 장면 없이 대사 자막만 천천히 띄운다.
+  example:
+    situation: 기말 첫날 아침 맑은 하늘
+    text: 거 시험 보기 딱 좋은 날씨네
+    situation_en: Clear sky on finals morning
+    text_en: nice day for an exam, huh
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 원본은 추락사 장면이에요. 대사 자막만 쓰고 장면은 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박성웅
+  - 이중구
+  works:
+  - 신세계
+  situations:
+  - 반어
+  - 체념
+  - 날씨
+  - 마감
+  - 시험
+  see:
+  - 남자
+  - 정장
+  - 고층 건물
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 신세계
+  find:
+  - 죽기 딱 좋은 날씨
+  - 마지막 대사
+  - 끝을 각오한 순간
+  - 쓴웃음
+  - 날씨 좋은 날 반어
+  - 조폭 영화 명대사
+  - 포위당한 남자
+variants:
+- text: 얼어죽기 딱 좋은 날씨로군
+  note: '디시 만화갤 글 제목: 한파 날씨에 대사를 비틀어 씀'
+  src: https://gall.dcinside.com/board/view/?id=comic_new6&no=7571355
+  best: true
+  text_en: Nice weather to freeze to death
+  note_en: DC Inside comics board title; the line twisted for a cold snap
+- text: 거 유메 선배 죽기 딱 좋은 날씨네 << 누구 대사임
+  note: '디시 블루아카이브 갤 글 제목: 게임 캐릭터 이름을 넣어 패러디'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20058703
+  text_en: '''Nice day to die, huh, Yume-senpai'' << whose line is this?'
+  note_en: DC Blue Archive title; parody with a character's name

@@ -1,0 +1,146 @@
+id: rollin-bravegirls
+name:
+  ko: 롤린
+  en: Rollin' (Brave Girls)
+aliases:
+- Rollin'
+- 롤린 역주행
+- 가오리춤
+- 허수아비춤
+- 위문열차 롤린
+kind: sound
+origin:
+  region: kr
+  source: 브레이브걸스 미니 4집 'Rollin'' 타이틀곡
+  year: 2017
+  who: 브레이브걸스
+  line: null
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EB%A1%A4%EB%A6%B0
+fetch:
+  query:
+  - 브레이브걸스 롤린
+  - 롤린 밈 패러디
+  urls:
+  - url: https://www.youtube.com/watch?v=-Axm4IYHVYk
+    start: '0:53.5'
+    end: '1:05.0'
+    note: 'Brave Entertainment(공식) — 내용 확인은 못 했으나 틀린 링크라는 증거는 없음. 대신 확인 가능한 공식 영상으로 구간을 잡음: 브레이브엔터테인먼트 공식 채널 ''[MV]
+      브레이브걸스 - 롤린 (Rollin) Dance ver.''.'
+  - url: https://www.youtube.com/watch?v=aIl0pRlx_M4
+    start: null
+    end: null
+    note: Brave Entertainment / 공식 / title / high / 공식 MV 3:38
+  local: null
+meaning: 신나는 장면과 패러디에 깔리는 노래
+explain: 브레이브걸스가 2017년 낸 미니 4집 타이틀곡으로, 2021년에 밈이 되며 다시 크게 떴다. 후렴이 귀에 잘 붙고 '가오리춤'으로 불리는 안무가 유명하며, 흥겹게 버티거나 노는 장면에
+  깔 때 쓴다.
+meaning_en: Brave Girls' catchy song used for lively scenes and parodies
+emotion:
+- 신남
+- 흥겨움
+use_when:
+- 야근 중에 다 같이 정신 놓고 의자에서 춤출 때
+- 잊고 있던 게시물이 뒤늦게 터져 알림이 쏟아질 때
+- 비바람에 뒤집힌 우산을 들고도 꿋꿋이 걸을 때
+- 군대 다녀온 친구가 후렴만 나오면 벌떡 일어날 때
+use_when_en:
+- When the whole office loses it and chair-dances during overtime
+- When an old post suddenly blows up
+- When you march on with an umbrella flipped inside out
+- When a friend fresh from the army jumps up at the chorus
+avoid:
+- 가사를 자막으로 옮겨 적기(가사 저작권)
+- 음악 저작권을 확인하지 않고 공모전·광고에 쓰기
+- 슬프거나 진지한 장면 BGM으로 깔기
+avoid_en:
+- Copying the lyrics into captions (lyrics copyright)
+- Contest entries or paid ads (it's a commercial track)
+- Using it as BGM for sad or serious scenes
+swap:
+  keep:
+  - 후렴 'Rollin' Rollin' Rollin''
+  change:
+  - 가사나 대상을 상황에 맞게 패러디
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 신나는 몽타주 첫 박에 후렴이 닿게 시작점을 맞춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 노래에 저작권이 있어서 유튜브 자동 저작권 검사에 걸려요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 브레이브걸스(민영·유정·은지·유나)
+  - 용감한 형제
+  - 차쿤
+  - 투챔프
+  - 박용진(롤린 춤 별명)
+  works:
+  - 미니 4집 Rollin'(2017-03-07)
+  - 롤린 New Version(2018)
+  - 위문열차
+  - 육사오
+  - SUMMER QUEEN
+  situations:
+  - 역주행
+  - 군대
+  - 위문열차
+  - 춤
+  - 중독성
+  - 재평가
+  - 여름
+  see:
+  - 춤
+  - 가수
+  topic:
+  - 노래
+  - 춤
+  - 아이돌
+  from:
+  - 브레이브걸스
+  find:
+  - 역주행 노래
+  - 가오리 춤
+  - 군대 위문 공연
+  - 후렴 중독 노래
+  - 롤린롤린
+  - 걸그룹 춤
+  - 군부대 공연
+variants:
+- text: 아이유라는 태풍 앞에서도 가오리춤을 추며 뚝심있게 버티고있음 ㅜㅜ
+  note: 루리웹 글 "브브걸 롤린 차트순위 근황" 본문. 차트에서 버티는 모습을 안무에 빗댐
+  src: https://bbs.ruliweb.com/etcs/board/300780/read/51461106
+  best: true
+  text_en: Even facing the typhoon that is IU, it holds firm doing the 가오리춤 (stingray dance) (sob)
+  note_en: Ruliweb post body on Rollin's chart ranking
+- text: 농담곰 롤린 / 스폰지밥 - 롤린 / 고길동 - 종로롤린 / 이광수 - 롤린
+  note: 채널별 패러디 영상 목록(분홍밤·여유만만·엔트리 등)
+  src: https://namu.wiki/w/%EB%A1%A4%EB%A6%B0
+  use: false
+- text: 탈모롤린 / 강아지 커버 / 하츠네 미쿠 - 롤린 / 무야호
+  note: 패러디 목록의 영상 제목
+  src: https://namu.wiki/w/%EB%A1%A4%EB%A6%B0
+  use: false
+- text: 가오리춤·허수아비춤 이모티콘 댓글
+  note: 댓글의 가오리춤·허수아비춤 이모티콘이 밈이 됨
+  src: https://namu.wiki/w/%EB%A1%A4%EB%A6%B0
+  use: false
+- text: 그스파 안무 나만 쁘.걸 가오리춤 생각나니
+  note: 디시 빌보드 갤러리 글 제목. 다른 그룹 안무를 보고 롤린 가오리춤을 떠올림
+  src: https://gall.dcinside.com/mgallery/board/view/?id=billboard&no=3905382
+  text_en: Is it just me, or does 그스파's choreo remind you of Brave Girls' 가오리춤 (stingray dance)?
+  note_en: DC Billboard gallery post title

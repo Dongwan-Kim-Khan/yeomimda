@@ -1,0 +1,137 @@
+id: rule-ihae-myeongsu
+name:
+  ko: 룰을 이해한 박명수
+  en: Myungsu Who Got the Rules
+aliases:
+- 박명수의 룰 이해력
+kind: format
+origin:
+  region: kr
+  source: 무한도전 (MBC) 빙고·돈가방을 갖고 튀어라 등
+  year: null
+  who: 박명수
+  line: (빙고에서 노홍철 지명 뒤 "나~!")
+  look: 평소 룰을 못 알아듣던 박명수가 돈이 걸리면 룰의 허점을 정확히 찔러 모두를 당황시킴. 평소와 반대의 날카로운 눈빛 컷
+  verified: checked
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%EC%9D%98%20%EB%A3%B0%20%EC%9D%B4%ED%95%B4%EB%A0%A5
+fetch:
+  query:
+  - 룰을 이해한 박명수
+  - 박명수 룰 이해력 레전드
+  urls:
+  - url: https://www.youtube.com/watch?v=c0OB-j2sUq0
+    start: '4:02.5'
+    end: '4:10.5'
+    note: MBCentertainment(공식) — 무한도전 서울 한바퀴 빙고(2010-09-25) '홍철 없는 홍철팀' 설계 장면. 박명수가 노홍철을 지목("너!")하며 자막 '명수팀으로 홍철
+      지목!'이 뜨고 룰의 허점을 찌름(4:14~4:16).
+  local: null
+meaning: 평소엔 멍청한데 이득 앞에서만 천재가 되는 반전
+explain: 〈무한도전〉에서 평소 룰을 못 알아듣던 박명수가 돈이 걸리면 룰의 허점을 정확히 찌르는 모습. 평소엔 허술하다가 이득 앞에서만 똑똑해지는 사람에게 쓴다.
+meaning_en: '''Myung-soo who got the rules'' — a twist where someone usually clueless becomes a genius only when
+  there''s something to gain.'
+emotion:
+- 반전
+- 당황
+- 감탄
+use_when:
+- 허술하던 인물이 결정적일 때 똑똑해지는 컷
+- 돈·상품이 걸리자 갑자기 집중하는 장면
+- 평소 설렁설렁하던 친구가 공짜 경품이 걸리자 눈빛이 달라질 때
+- 용돈이 걸린 내기에서만 갑자기 머리가 팽팽 돌아갈 때
+- 평소 말이 없던 팀원이 점수 계산 앞에서 가장 빠를 때
+use_when_en:
+- A sloppy person getting smart at the key moment
+- Suddenly focusing once money or prizes are at stake
+- When your lazy friend turns razor-sharp once a free prize is on the line
+- When you suddenly think brilliantly in a bet with money at stake
+- When a quiet teammate is fastest at doing the score math
+avoid:
+- MBC 원본을 그대로 쓰기(저작권)
+- 평소 멍청한 쪽과 날카로운 쪽의 대비 없이 쓰기
+- 돈·이득이 걸리지 않은 장면에 쓰기
+avoid_en:
+- Using the original MBC footage as is (copyright)
+- No contrast between the usual clueless side and the sharp side
+- Scenes with no money or gain at stake
+swap:
+  keep:
+  - 평소 멍청함 → 갑자기 날카로움 대비
+  change:
+  - 어떤 인물의 이득 장면
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초. 평소의 허술한 컷 → 돈이 걸린 순간 날카로운 눈빛 컷의 대비를 박에 맞춰 보여 준다. 원본은 짧은 인용만, 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 장면이라 저작권은 방송사와 제작사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 박명수
+  - 노홍철
+  - 유재석
+  - 정형돈
+  - 정준하
+  works:
+  - 무한도전
+  - 무한도전 빙고
+  - 무한도전 돈가방을 갖고 튀어라
+  - 무한도전 여드름 브레이크
+  - 무한도전 의좋은 형제
+  - 무한도전 의상한 형제
+  - 무한도전 예능의 신
+  situations:
+  - 반전
+  - 눈치
+  - 꼼수
+  - 이득
+  - 돈 걸린 상황
+  - 게임
+  - 추격전
+  - 잔머리
+  see:
+  - 아저씨
+  - 눈빛
+  topic:
+  - 예능
+  - 표정 짤
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 평소와 다른 눈빛
+  - 룰 이해력 만렙
+  - 돈 걸리면 똑똑해짐
+  - 날카로운 눈
+  - 게임 허점 찌르기
+  - 갑자기 천재
+  - 반전 진지함
+variants:
+- text: 집중하는 고세구 = 룰을 이해한 박명수 급임
+  note: '디시 스트리밍 갤 글 제목(2025-05): 평소 허당인 스트리머가 게임에 집중해 잘할 때'
+  src: https://gall.dcinside.com/mini/board/view/?id=soopstreaming&no=1276386
+  best: true
+  text_en: A focused Gosegu = 룰을 이해한 박명수 (Park Myung-soo who got the rules) level
+  note_en: DC Inside streaming board title (2025-05); klutz plays well
+- text: 박명수가 룰을 이해하지 못하면 웃기지만 룰을 이해하면 무섭다
+  note: 룰을 이해한 박명수를 두고 한 말
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%EC%9D%98%20%EB%A3%B0%20%EC%9D%B4%ED%95%B4%EB%A0%A5
+  use: false
+- text: 룰을 이해한 박명수, 가요제의 정형돈
+  note: '디시 삼성 라이온즈 갤 글 제목(2026-07): 의외로 잘하는 선수를 무도 비유로'
+  src: https://gall.dcinside.com/board/view/?id=samsunglions_new&no=17865252
+  text_en: Park Myung-soo once he got the rules, Jeong Hyeong-don at the song festival
+  note_en: DC Samsung Lions title (2026-07); a surprisingly good player

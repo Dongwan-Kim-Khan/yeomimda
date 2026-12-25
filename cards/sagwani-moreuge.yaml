@@ -1,0 +1,105 @@
+id: sagwani-moreuge
+name:
+  ko: 사관이 모르게 하라
+  en: Do Not Let the Historian Know
+aliases:
+- 사관이 알게 하지 말라
+- 물령사관지지
+- 태종 낙마 실록
+kind: line
+origin:
+  region: kr
+  source: 『태종실록』 태종 4년 2월 8일 기사
+  year: 1404
+  who: 태종
+  line: 사관이 알게 하지 말라
+  look: 사냥 중 말에서 떨어진 임금의 입단속과 그 말까지 기록한 실록 일화
+  verified: web
+  src: https://namu.wiki/w/%ED%83%9C%EC%A2%85(%EC%A1%B0%EC%84%A0)
+  src2: https://www.joongang.co.kr/article/23763204
+fetch:
+  query:
+  - 사관이 모르게 하라
+  - 태종 낙마 사관
+  urls: []
+  local: null
+meaning: 숨기고 싶은 실수나 흑역사가 오히려 그대로 박제될 때 쓰는 말
+explain: 1404년 〈태종실록〉에 적힌 일화에서 왔다. 태종이 노루를 쏘다 말에서 떨어지자 주변에 '사관이 알게 하지 말라'고 했는데, 사관은 그 말까지 그대로 기록했다. 창피한 실수를 덮으려다
+  오히려 더 또렷이 남게 될 때 쓴다.
+meaning_en: From the 1404 Annals of King Taejong, where the king fell off his horse and ordered historians not to
+  record it—so they recorded both. Used when trying to hide a blunder only preserves it.
+emotion:
+- 민망
+- 허탈
+- 풍자
+- 웃김
+use_when:
+- 오타를 급히 지웠는데 이미 단톡방에 캡처돼 있을 때
+- 카메라가 꺼진 줄 알고 혼잣말을 했다가 녹화본에 그대로 담겼을 때
+- 넘어지자마자 아무도 안 봤지 하며 일어났는데 친구가 영상을 찍고 있었을 때
+- 조별 과제 회의록에 쓰지 말아 달라는 실언이 그대로 올라갔을 때
+use_when_en:
+- Deleting a typo immediately only to find someone already took a screenshot
+- Thinking the camera was off while muttering to yourself during a recording
+- Tripping and pretending nothing happened while your friend was filming
+- Having an embarrassing slip written straight into the meeting minutes
+avoid:
+- 타인의 불법 유출이나 사생활 피해 상황
+- 진지한 추모나 사고 기록 영상
+avoid_en:
+- Situations involving illegal leaks or real privacy violations
+- Serious accident or memorial videos
+swap:
+  keep:
+  - 숨기려던 명령 자체가 남아 버린 역설
+  change:
+  - 사관 자리(편집자·단톡방·기록자)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 실수 직후 화면을 흑백으로 멈추고 붓글씨 느낌 자막을 띄우면 박제 느낌이 살아난다.
+  example:
+    situation: 촬영 중 발이 꼬여 넘어진 직후 편집자에게 말할 때
+    text: 사관이 모르게 하라
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 옛 역사 기록에서 나온 표현이라 저작권 걱정 없이 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 태종
+  works:
+  - 태종실록
+  situations:
+  - 실수
+  - 흑역사
+  - 박제
+  - 민망
+  see:
+  - 실록 기록
+  - 사극풍 자막
+  - 말실수
+  topic:
+  - 역사
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 태종실록
+  find:
+  - 조선 왕 말에서 떨어져서 숨기려 한 일화
+  - 勿令史官知之 뜻
+  - 편집자 모르게 하라 원본
+  - 태종 실록 기록 정신

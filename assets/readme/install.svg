@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="392" viewBox="0 0 1200 392" role="img" aria-labelledby="title desc">
+  <title id="title">쓰는 방법 네 가지</title>
+  <desc id="desc">1. 플러그인: Claude Code에서 스킬과 MCP 서버를 한 번에 설치한다. 2. MCP 서버 + 스킬 폴더: Codex CLI, Gemini CLI, Antigravity. 3. MCP 서버만: Cursor, Claude 데스크톱 앱. 4. 설치 없이: 사이트에서 검색하거나 명령줄 meme.py로 쓴다.</desc>
+
+  <rect width="1200" height="392" rx="28" fill="#FFF1EA"/>
+
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
+    <!-- 1 플러그인 -->
+    <g transform="translate(48 40)">
+      <rect width="264" height="312" rx="24" fill="#FF5A36"/>
+      <circle cx="44" cy="44" r="22" fill="#FFFFFF"/>
+      <text x="44" y="53" text-anchor="middle" font-size="25" font-weight="900" fill="#FF5A36">1</text>
+      <text x="24" y="108" font-size="28" font-weight="900" fill="#FFFFFF">플러그인</text>
+      <text x="24" y="138" font-size="19" font-weight="700" fill="#FFE2D6">스킬 + MCP 한 번에</text>
+      <rect x="24" y="158" width="216" height="40" rx="12" fill="#FFFFFF"/>
+      <circle cx="46" cy="178" r="7" fill="#D97757"/>
+      <text x="62" y="185" font-size="20" font-weight="800" fill="#1A1A1A">Claude Code</text>
+      <text x="24" y="280" font-size="19" font-weight="700" fill="#FFFFFF">명령 두 줄이면 끝</text>
+    </g>
+
+    <!-- 2 MCP + 스킬 폴더 -->
+    <g transform="translate(328 40)">
+      <rect width="264" height="312" rx="24" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="3"/>
+      <circle cx="44" cy="44" r="22" fill="#1A1A1A"/>
+      <text x="44" y="53" text-anchor="middle" font-size="25" font-weight="900" fill="#FFFFFF">2</text>
+      <text x="24" y="108" font-size="28" font-weight="900" fill="#1A1A1A">MCP + 스킬</text>
+      <text x="24" y="138" font-size="19" font-weight="700" fill="#5C5C5C">서버 등록 + 폴더 복사</text>
+      <rect x="24" y="158" width="216" height="40" rx="12" fill="#1A1A1A"/>
+      <circle cx="46" cy="178" r="7" fill="#FFFFFF"/>
+      <text x="62" y="185" font-size="20" font-weight="800" fill="#FFFFFF">Codex CLI</text>
+      <rect x="24" y="204" width="216" height="40" rx="12" fill="#1A1A1A"/>
+      <circle cx="46" cy="224" r="7" fill="#4C8DFF"/>
+      <text x="62" y="231" font-size="20" font-weight="800" fill="#FFFFFF">Gemini CLI</text>
+      <rect x="24" y="250" width="216" height="40" rx="12" fill="#1A1A1A"/>
+      <circle cx="46" cy="270" r="7" fill="#34A853"/>
+      <text x="62" y="277" font-size="20" font-weight="800" fill="#FFFFFF">Antigravity</text>
+    </g>
+
+    <!-- 3 MCP만 -->
+    <g transform="translate(608 40)">
+      <rect width="264" height="312" rx="24" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="3"/>
+      <circle cx="44" cy="44" r="22" fill="#1A1A1A"/>
+      <text x="44" y="53" text-anchor="middle" font-size="25" font-weight="900" fill="#FFFFFF">3</text>
+      <text x="24" y="108" font-size="28" font-weight="900" fill="#1A1A1A">MCP만</text>
+      <text x="24" y="138" font-size="19" font-weight="700" fill="#5C5C5C">설정 파일에 서버 등록</text>
+      <rect x="24" y="158" width="216" height="40" rx="12" fill="#1A1A1A"/>
+      <circle cx="46" cy="178" r="7" fill="#FFD166"/>
+      <text x="62" y="185" font-size="20" font-weight="800" fill="#FFFFFF">Cursor</text>
+      <rect x="24" y="204" width="216" height="40" rx="12" fill="#1A1A1A"/>
+      <circle cx="46" cy="224" r="7" fill="#D97757"/>
+      <text x="62" y="231" font-size="20" font-weight="800" fill="#FFFFFF">Claude 데스크톱</text>
+    </g>
+
+    <!-- 4 설치 없이 -->
+    <g transform="translate(888 40)">
+      <rect width="264" height="312" rx="24" fill="#1A1A1A"/>
+      <circle cx="44" cy="44" r="22" fill="#FF5A36"/>
+      <text x="44" y="53" text-anchor="middle" font-size="25" font-weight="900" fill="#FFFFFF">4</text>
+      <text x="24" y="108" font-size="28" font-weight="900" fill="#FFFFFF">에이전트 없이</text>
+      <text x="24" y="138" font-size="19" font-weight="700" fill="#B8AFA8">구경만 해도 돼요</text>
+      <rect x="24" y="158" width="216" height="40" rx="12" fill="#FFFFFF"/>
+      <text x="40" y="185" font-size="20" font-weight="800" fill="#1A1A1A">사이트에서 검색</text>
+      <rect x="24" y="204" width="216" height="40" rx="12" fill="#FFFFFF"/>
+      <text x="40" y="231" font-size="20" font-weight="800" fill="#1A1A1A">명령줄 <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="19">meme.py</tspan></text>
+    </g>
+  </g>
+</svg>

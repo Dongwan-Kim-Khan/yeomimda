@@ -1,0 +1,128 @@
+id: jsa-geurimja
+name:
+  ko: 야, 그림자 넘어왔어, 조심하라우
+  en: The shadow crossed over
+aliases:
+- 그림자 넘어왔어
+- 조심하라우
+- JSA 그림자
+- 공동경비구역 JSA 명대사
+kind: line
+origin:
+  region: kr
+  source: 공동경비구역 JSA (영화)
+  year: 2000
+  who: null
+  line: 야, 야, 야. 그림자 넘어왔어. 조심하라.
+  look: null
+  verified: local
+  src: https://www.wikitree.co.kr/articles/1003501
+fetch:
+  query:
+  - JSA 그림자 넘어왔어
+  urls:
+  - url: https://www.youtube.com/watch?v=djC86Kv7Vvk
+    start: '0:05.5'
+    end: '0:13.0'
+    note: 영화 공동경비구역 JSA에서 송강호(오경필)가 군사분계선 그림자를 보며 '야, 야, 야. 구림자 넘어왔어. 조심하라.'라고 경고하는 장면(0:14~0:15에 그림자 풀샷). 같은 장면이
+      KBS 뉴스에도 수록됨.
+  local: null
+meaning: 사소한 선 넘기에도 긴장 (북한말)
+explain: 영화 〈공동경비구역 JSA〉(2000)의 대사 '야, 야, 야. 그림자 넘어왔어. 조심하라.' 북한 말투로 경계선을 넘은 걸 경고한다. 사소한 선 침범에 긴장하며 경고할 때 쓴다.
+meaning_en: '''Hey, your shadow crossed over, careful!'' (North Korean accent, from the film JSA) — tense even over
+  a tiny boundary crossing.'
+emotion:
+- 긴장
+- 웃음
+use_when:
+- 선 넘는 장난
+- 룸메이트가 내 자리를 살짝 침범하자 경고할 때
+- 친구가 내 감자튀김에 손을 뻗을 때 긴장하는 장면
+- 형제가 책상 가운데 선을 넘어올 때 경고하는 장면
+use_when_en:
+- Pranks that cross the line
+- When you warn a roommate who slightly crossed into your space
+- When a friend reaches for your fries and tension rises
+- When a sibling crosses the line down the middle of the desk
+avoid:
+- 북한 말투로 북한 사람·탈북민을 조롱하는 연출
+- 영화 원본 장면을 길게 쓰기
+- 선을 넘는 진짜 위협 상황에 쓰기
+avoid_en:
+- Using a North Korean accent to mock North Koreans or defectors
+- Using a long piece of the original movie scene
+- Truly threatening situations where a line is crossed
+swap:
+  keep:
+  - 북한식 억양
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 선 넘는 장난 컷에 대사 문구만 박에 맞춰. 소리 없음.
+  example:
+    situation: 룸메가 내 책상 선 넘음
+    text: 야, 야, 야. 그림자 넘어왔어. 조심하라.
+    situation_en: Roommate crossed the line onto my desk
+    text_en: Hey, hey, hey. Your shadow crossed over. Careful.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people: []
+  works:
+  - 공동경비구역 JSA
+  - 한국영상자료원 '대사극장' 한국 영화 명대사 100선
+  situations:
+  - 선 넘기
+  - 긴장
+  - 조심
+  - 경계
+  - 경고
+  - 사소한 위반
+  - 북한말
+  see:
+  - 군인
+  - 초소
+  - 그림자
+  topic:
+  - 영화
+  - 군대
+  - 말투·대사
+  from:
+  - 공동경비구역 JSA
+  - JSA
+  find:
+  - 그림자 넘어왔어
+  - 선 넘는 것 조심
+  - 사소한 것에 긴장
+  - 북한 말투
+  - 국경 초소 장면
+  - 선 넘지 마
+  - 조심하라우
+variants:
+- text: 🐶 멍멍 공동 경비구역 JSA 🐶 야야 그림자 넘어왔어 조심하라우 🐕
+  note: 강아지 두 마리 영상에 JSA 대사를 붙인 패러디 쇼츠 제목
+  src: https://www.youtube.com/shorts/leDhm2nfEKA
+  best: true
+  text_en: 🐶 Woof-woof Joint Security Area JSA 🐶 Hey, your shadow crossed over, careful 🐕
+  note_en: 'parody Shorts title: JSA line on a video of two dogs'
+- text: '"야야야, 그림자 넘어왔어, 조심하라우!"  영화 공동경비구역(JSA) 촬영지 신성리 갈대밭을 가다'
+  note: 촬영지 여행 쇼츠 제목 앞에 대사를 붙임
+  src: https://www.youtube.com/shorts/rHlJ5LkbQaM
+  text_en: '"Hey hey hey, your shadow crossed over, careful!" Visiting Sinseong-ri reed field, where the film JSA
+    was shot'
+  note_en: Travel Shorts title with the line put in front

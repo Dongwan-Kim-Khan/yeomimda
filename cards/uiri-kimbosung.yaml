@@ -1,0 +1,115 @@
+id: uiri-kimbosung
+name:
+  ko: 의리!
+  en: Loyalty! (Kim Bo-sung)
+aliases:
+- 으리
+- 김보성 의리
+- 김보성 비락식혜
+- 우리 몸에 대한 의리
+kind: scene
+origin:
+  region: kr
+  source: 팔도 비락식혜 광고 '으리의 김보성'
+  year: 2014
+  who: 김보성
+  line: 의리!
+  look: 검은 선글라스와 정장을 입은 김보성이 비락식혜 캔을 번쩍 들며 비장하게 외치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%B9%84%EB%9D%BD%EC%8B%9D%ED%98%9C
+  src2: https://www.sisaweek.com/news/articleView.html?idxno=22855
+fetch:
+  query:
+  - 비락식혜 김보성 의리 광고
+  urls:
+  - url: https://www.youtube.com/watch?v=o5wBnUpV_xU
+    start: '0:20.6'
+    end: '0:22.9'
+    note: Paldo — 김보성이 비락식혜 캔을 들고 '우리 몸에 대한 의리'를 외치는 장면
+  local: null
+meaning: 과장된 비장미로 '으리'를 외치며 모든 말에 억지 라임을 붙이는 개그
+explain: 2014년 팔도 비락식혜 광고에서 배우 김보성이 '우리 몸에 대한 의리', '항아으리', '마무으리'처럼 '리'로 끝나는 말에 억지로 의리를 끼워 넣어 큰 인기를 끌었다. 사소한 부탁에도
+  지나치게 비장하게 믿음과 우정을 외칠 때 쓴다.
+meaning_en: An over-the-top shout of 'loyalty!' (pronounced 'euri') from a 2014 rice-drink ad starring Kim Bo-sung,
+  punning '-ri' words with dramatic bravado.
+emotion:
+- 비장
+- 과장
+- 열혈
+- 웃김
+use_when:
+- 친구가 벼락치기 과제나 자취방 이사를 도와줬을 때
+- 식단 조절 중에 커피 대신 물이나 건강음료를 고를 때
+- 헬스장에서 마지막 한 세트를 버티며 파이팅을 외칠 때
+- 회식·모임 끝맺음에 장난스럽게 '마무으리'를 넣을 때
+use_when_en:
+- When a friend helps you cram or move apartments at the last minute
+- When choosing water or a healthy drink instead of soda
+- When hyping yourself up for the last rep at the gym
+- When joking 'mamu-euri' to wrap up a hangout or meeting
+avoid:
+- 실제 다툼이나 불법적인 조직 문화를 미화하는 영상
+- 기업 광고에 원본 광고 영상 무단 삽입
+avoid_en:
+- Videos glorifying real fights or gang culture
+- Unauthorized use of the original ad clip in commercial ads
+swap:
+  keep:
+  - 비장한 외침 톤
+  - '''으리'' 말장난'
+  change:
+  - 의리를 지키는 대상이나 '-리' 단어
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 외치는 2초 남짓만 짧게 넣고 붓글씨 스타일로 '의리!'를 화면 한쪽에 크게 박아 준다.
+  example:
+    situation: 친구가 시험 직전 필기 노트를 통째로 공유해 줬을 때
+    text: 우정에 대한 의리!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2014
+risk:
+  level: high
+  note: 상업 광고 영상이라 저작권과 모델 초상권이 따로 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 김보성
+  works:
+  - 비락식혜
+  situations:
+  - 우정
+  - 과장된 비장함
+  - 말장난
+  - 파이팅
+  see:
+  - 선글라스
+  - 검은 정장
+  - 음료 캔
+  - 주먹
+  topic:
+  - 광고
+  - 말투·대사
+  from:
+  - 비락식혜
+  find:
+  - 선글라스 쓰고 으리 외치는 배우
+  - 마무으리 원본
+  - 신토부으리 광고
+  - 김보성 식혜 CF
+variants:
+- text: 항아으리 / 신토부으리 / 회오으리 / 마무으리
+  note: 비락식혜 광고 본편과 당시 언론 보도에서 쓰인 '으리' 말장난
+  src: https://www.sisaweek.com/news/articleView.html?idxno=22855
+  text_en: Hanga-euri / Shintobu-euri / Hoeo-euri / Mamu-euri
+  note_en: '''-euri'' wordplay slogans featured in the original ad and press coverage'

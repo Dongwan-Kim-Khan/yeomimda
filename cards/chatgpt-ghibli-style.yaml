@@ -1,0 +1,125 @@
+id: chatgpt-ghibli-style
+name:
+  ko: ChatGPT 지브리풍 이미지 생성 유행
+  en: ChatGPT Ghibli-style image trend
+aliases:
+- 지브리 스타일로 변환해줘
+- 지브리풍 이미지
+- 지브리 프사
+- 지브리 프로필
+- GPT-4o 이미지 생성 유행
+kind: format
+origin:
+  region: global
+  source: ChatGPT(GPT-4o) 이미지 생성 기능으로 사진을 스튜디오 지브리 화풍으로 바꾸는 유행
+  year: 2025
+  who: null
+  line: null
+  look: 내 사진·유명인 사진을 지브리 풍 일러스트로 변환해 올리는 형식 (2025-03-26~2025-06)
+  verified: checked
+  src: https://namu.wiki/w/ChatGPT%20%EC%A7%80%EB%B8%8C%EB%A6%AC%ED%92%8D%20%EC%9D%B4%EB%AF%B8%EC%A7%80%20%EC%83%9D%EC%84%B1%20%EC%9C%A0%ED%96%89
+  src2: null
+fetch:
+  query:
+  - ChatGPT 지브리풍 변환
+  - 지브리 스타일 AI 이미지
+  urls:
+  - url: https://www.youtube.com/watch?v=AeUx8ltLhlI
+    start: '0:01.0'
+    end: '0:32.0'
+    note: MBCNEWS(공식) — MBC 뉴스 공식 '지브리 화풍 7억 개‥저작권·초상권 위협'.
+  local: null
+meaning: AI 이미지 생성으로 사진을 만화 화풍으로 바꾸는 놀이
+explain: 2025년 ChatGPT(GPT-4o) 이미지 생성으로 사진을 스튜디오 지브리 화풍 일러스트로 바꿔 올리던 유행. 그해 AI 그림 유행을 돌아볼 때 말로 언급한다.
+meaning_en: The game of using AI image generation to turn photos into a Ghibli-like cartoon style.
+emotion:
+- 신기함
+- 감성
+use_when:
+- 2025년 AI 그림 유행을 말로 언급할 때(자막·대사로만)
+- AI 유행 회고·비교 소재
+- 친구들이 만화풍 프로필 사진을 줄줄이 올려서 유행을 실감할 때
+- AI 그림 유행이 몇 달 만에 식은 걸 돌아볼 때
+use_when_en:
+- Mentioning the 2025 AI art trend (captions or lines only)
+- Looking back on or comparing AI trends
+- When friends keep posting cartoon-style profile pics and you feel the trend
+- When you look back at how the AI art craze faded within months
+avoid:
+- AI로 만든 티 나는 그림·화풍 변환을 영상에 넣기(AI 슬롭으로 보임)
+- 특정 스튜디오 화풍을 그대로 따라 한 이미지를 올리기(화풍 저작권 논쟁)
+- 지금 새 유행처럼 소개하기(2025년 봄 유행이라 낡음)
+avoid_en:
+- Putting obviously AI-made art or style swaps in a video (looks like AI slop)
+- Posting images that copy a studio's art style (style copyright debate)
+- Presenting it as a new trend (it's from spring 2025 and dated)
+swap:
+  keep:
+  - 원본 사진 ↔ 지브리풍 결과 대비
+  change:
+  - 변환 대상 사진
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초, 무음. 쓴다면 'AI가 만든 그림' 비판·해설 장면의 before/after 한 컷으로만 짧게, 결과물은 검증용 화면으로 취급한다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2025-03
+risk:
+  level: mid
+  note: 지브리 화풍 저작권 논쟁이 있었어요. AI 티 나는 그림이 영상 톤과 어울리는지 먼저 확인하세요.
+examples: []
+updated: '2026-12-15'
+labels:
+  people:
+  - 샘 올트먼
+  - 미야자키 하야오
+  works:
+  - 스튜디오 지브리
+  - ChatGPT GPT-4o
+  - OpenAI
+  situations:
+  - AI 이미지
+  - 프로필 사진
+  - 저작권 논란
+  - 화풍 변환
+  - 유행 따라가기
+  - 사진 변환
+  - AI 열풍
+  - 감성
+  see:
+  - 일러스트
+  - 풍경
+  - 사진 변환
+  topic:
+  - AI·기술
+  - 애니·만화
+  - 인터넷 문화
+  from:
+  - 지브리
+  - 챗지피티
+  find:
+  - 사진을 만화처럼 변환
+  - 지브리 풍 프로필
+  - AI 그림체 바꾸기
+  - 내 사진 일러스트로
+  - 만화 화풍 변환
+  - 따뜻한 애니 그림
+variants:
+- text: 지브리 스타일로 변환해줘
+  note: 언론 기사 제목에도 쓰인 이용자 요청 문구
+  src: https://namu.wiki/w/ChatGPT%20%EC%A7%80%EB%B8%8C%EB%A6%AC%ED%92%8D%20%EC%9D%B4%EB%AF%B8%EC%A7%80%20%EC%83%9D%EC%84%B1%20%EC%9C%A0%ED%96%89
+  best: true
+  text_en: Convert it to Ghibli style
+  note_en: User prompt also used in news headlines
+- text: 너도나도 지브리 프사
+  note: 유행을 전하는 기사 제목
+  src: https://namu.wiki/w/ChatGPT%20%EC%A7%80%EB%B8%8C%EB%A6%AC%ED%92%8D%20%EC%9D%B4%EB%AF%B8%EC%A7%80%20%EC%83%9D%EC%84%B1%20%EC%9C%A0%ED%96%89
+  use: false

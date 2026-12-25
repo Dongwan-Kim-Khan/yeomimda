@@ -1,0 +1,110 @@
+id: execution-clap
+name:
+  ko: 처형박수
+  en: Execution Clap
+aliases:
+- Execution Clap
+- 処刑拍手
+kind: sound
+origin:
+  region: kr
+  source: TRAP CHICK 오리지널 곡 〈처형박수〉 (feat. 카사네 테토)
+  year: 2026
+  who: 카사네 테토
+  line: 처형박수
+  look: 정장과 흰 장갑 차림의 카사네 테토가 등장해 박수 리듬에 맞춰 군중 심리를 비추는 MV
+  verified: checked
+  src: https://namu.wiki/w/%EC%B2%98%ED%98%95%EB%B0%95%EC%88%98
+  src2: https://www.youtube.com/watch?v=YcxhmHEykPg
+fetch:
+  query:
+  - TRAP CHICK 처형박수
+  - 처형박수 카사네 테토
+  urls:
+  - url: https://www.youtube.com/watch?v=YcxhmHEykPg
+    start: '0:06.8'
+    end: '0:11.8'
+    note: 붉은 배경의 처형박수 제목과 함께 카사네 테토가 등장하는 공식 MV 도입부
+  local: null
+meaning: 온라인 마녀사냥을 풍자한 카사네 테토 인기 곡
+explain: 한국 프로듀서 TRAP CHICK이 2026년 2월 공개한 카사네 테토의 노래다. 횃불과 돌 같은 상징으로 온라인 마녀사냥을 꼬집었고, 그해 9월 유튜브 조회수 4,000만 회를 넘겼다.
+  여럿이 한 명을 몰아가는 장난 상황극이나 캐릭터 팬 영상에 깔 때 쓴다.
+meaning_en: A 2026 Synthesizer V original track by Korean producer TRAP CHICK featuring Kasane Teto, satirizing
+  online witch hunts.
+emotion:
+- 섬뜩
+- 풍자
+- 중독
+use_when:
+- 게임에서 팀원 한 명이 실수하자 다 같이 몰아가는 장면을 과장할 때
+- 좋아하는 애니·게임 캐릭터로 어두운 분위기 팬 영상을 만들 때
+- 단톡방에서 엉뚱한 범인을 찾으며 장난스레 심판할 때
+- 인터넷 논란과 군중 심리를 짧은 영상으로 비틀고 싶을 때
+use_when_en:
+- Overdramatizing a game lobby piling on one teammate after a mistake
+- Making a dark-toned fan animation starring favorite game or anime characters
+- Playfully putting a friend on 'trial' in the group chat for a silly goof
+- Satirizing online pile-ons and mob mentality in a short clip
+avoid:
+- 실제 사람을 겨냥한 집단 비난이나 사이버 불링 영상
+- 원곡자 허락 없는 상업적 음원 재사용
+avoid_en:
+- Clips targeting real individuals for pile-ons or cyberbullying
+- Commercial reuse of the audio without the creator's permission
+swap:
+  keep:
+  - 절도 있는 박수 리듬
+  - 정장·흰 장갑의 서늘한 분위기
+  change:
+  - 등장 캐릭터와 심판 대상
+edit:
+  layout: audio_only
+  sec: 5.0
+  audio: original
+  note: 박수 소리가 떨어지는 박자에 맞춰 컷 전환과 화면 깜빡임을 준다.
+  example:
+    situation: 보드게임에서 아무 이유 없이 나만 마피아로 몰렸을 때
+    text: 처형박수 시작
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-02
+risk:
+  level: high
+  note: 작곡가와 일러스트레이터의 저작권이 있는 곡이라 공식 MV나 음원 사용 시 출처와 이용 조건을 지켜야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - TRAP CHICK
+  - Saku Ram
+  - 카사네 테토
+  works:
+  - 처형박수
+  situations:
+  - 마녀사냥 풍자
+  - 팬 영상
+  - 심판 드립
+  - 덕질
+  see:
+  - 카사네 테토
+  - 정장
+  - 박수 연출
+  topic:
+  - 노래
+  - 캐릭터
+  - 덕질
+  - 인터넷 문화
+  from:
+  - TRAP CHICK
+  - 카사네 테토
+  find:
+  - 트랩칙 처형박수
+  - 카사네 테토 신곡 박수
+  - 마녀사냥 보카로 곡
+  - TJ 52691 처형박수

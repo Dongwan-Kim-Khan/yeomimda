@@ -1,0 +1,114 @@
+id: my-strength-is
+name:
+  ko: 내 장점이 뭔지 알아? 바로 ○○인 거야
+  en: Wanna know my strength? It's ○○
+aliases:
+- 내 장점이 뭔지 알아
+- 바로 솔직한 거야 밈
+- 바로 광고 잘 하는 거야
+kind: line
+origin:
+  region: kr
+  source: 아이브 'After LIKE'(2022-08-22) 일부 구간을 틀로 삼은 밈(2022-08 말 소개)
+  year: 2022
+  who: 아이브 가을(원 구간) / SNS 이용자
+  line: 내 장점이 뭔지 알아? 바로 ○○인 거야
+  look: 문구 밈. '내 장점이 뭔지 알아?'로 묻고 이어서 자랑하고 싶은 점을 넣는 자막. 원래 가사 자리에 자기 장점·최애 장점을 넣음.
+  verified: web
+  src: https://www.memenews.kr/memes/48
+  src2: https://blog.hsad.co.kr/3289
+fetch:
+  query:
+  - 내 장점이 뭔지 알아 바로
+  - 내 장점이 뭔지 알아 밈 아이브
+  urls: []
+  local: null
+meaning: 단점이나 자랑을 당당한 장점처럼 내놓는 말
+explain: 2022년 8월 나온 아이브 'After LIKE'에서 가을이 맡은 대목을 틀로 삼았다. 빈자리에 자랑거리나 우스운 버릇을 넣으며, 자기 자랑을 뻔뻔하게 하거나 최애를 치켜세울 때 쓴다.
+meaning_en: '''Wanna know my strength? It''s ○○'' — framing a flaw, silly habit or fan obsession as a proud strength.'
+emotion:
+- 당당함
+- 능청
+- 주접
+use_when:
+- 월급을 하루 만에 다 쓰는 솜씨를 뽐낼 때
+- 점심 먹으며 저녁 메뉴를 고민하는 나를 소개할 때
+- 동아리 첫 모임 자기소개가 막막할 때
+- 최애의 귀여운 점을 하나씩 늘어놓을 때
+use_when_en:
+- When you brag about spending your paycheck in a day
+- When you introduce yourself as planning dinner during lunch
+- When you're stuck on your club introduction
+- When you list your bias's cute points one by one
+avoid:
+- 원곡 음원 그대로 깔기
+avoid_en:
+- Playing the original song audio as is
+swap:
+  keep:
+  - '''내 장점이 뭔지 알아? 바로 ~ 거야'' 틀'
+  change:
+  - 장점 자리(꾸준한·뻔뻔한·TMI 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 질문을 말한 뒤 한 박 멈추고, 엉뚱한 답을 자막 크게 띄우며 윙크 컷을 붙인다.
+  example:
+    situation: null
+    text: 내 장점이 뭔지 알아? 바로 시험 전날에만 집중되는 거야
+    situation_en: null
+    text_en: Wanna know my strength? Focusing only the night before
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 아이브 곡의 소절이라 음원은 쓰지 말고 문구만 자막으로 쓰세요. 가사를 길게 옮겨 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 가을(아이브)
+  works:
+  - After LIKE(아이브)
+  situations:
+  - 자기소개
+  - 자랑
+  - 주접
+  - 장점
+  - TMI
+  topic:
+  - 아이돌
+  - 말투·대사
+  - 덕질
+  from:
+  - 아이브
+  - After LIKE
+  find:
+  - 장점 자랑
+  - 당당한 말투
+  - 단점을 장점으로
+  - 최애 자랑
+  - 자막 틀
+  - 주접 떨기
+  - 내 장점 소개
+  - 습관을 장점으로 포장
+variants:
+- text: 내 장점이 뭔지 알아? 바로 광고 잘 하는 거야
+  note: HSAD 블로그 '월간 2022밈' 10월편 제목
+  src: https://blog.hsad.co.kr/3289
+  text_en: Know what my strength is? It's being good at advertising
+  note_en: HSAD blog "Monthly 2022 Memes" October edition title
+- text: 내 장점이 뭔지 알아? 바로 꾸준한 거야
+  note: 밈뉴스 예시
+  src: https://www.memenews.kr/memes/48
+  best: true
+  text_en: Wanna know my strength? It's that I'm consistent
+  note_en: Meme News example

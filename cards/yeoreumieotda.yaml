@@ -1,0 +1,130 @@
+id: yeoreumieotda
+name:
+  ko: 여름이었다
+  en: It was summer
+aliases:
+- 여름이 엇 다
+kind: format
+origin:
+  region: kr
+  source: 2019 트위터에서 시작된 드립
+  year: 2019
+  who: null
+  line: 여름이었다.
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EC%97%AC%EB%A6%84%EC%9D%B4%EC%97%88%EB%8B%A4
+  doubt: 2019년으로 알려졌지만, 원본으로 꼽히는 트윗은 2020년 8월 21일에 올라온 것으로 보여 연도가 엇갈림
+fetch:
+  query:
+  - 여름이었다 드립
+  urls:
+  - url: https://twitter.com/Not_mememy/status/1296742428192342016
+    start: null
+    end: null
+    note: 문구 밈이라 시각은 없음. 나무위키가 '개소리 써놓고 끝에 여름이었다.만 붙이면 그럴싸해진다'는 조언 트윗을 시작으로 소개하며 건 원트윗 링크. X 로그인이 필요해 직접 열어 보지는
+      못함.
+  local: null
+meaning: 아무 말 끝에 붙여 아련하게 포장하는 드립
+explain: 2019년 트위터에서 시 창작 과제를 고민하는 사람에게 아무 말이나 쓰고 끝에 '여름이었다'를 붙이면 그럴듯해진다고 조언한 글이 퍼지며 유행했다. 시시한 이야기를 괜히 감성적인 글처럼
+  꾸밀 때 쓴다.
+meaning_en: Adding 'It was summer' to make any nonsense sound wistful.
+emotion:
+- 아련
+- 웃김
+- 허세
+use_when:
+- 선풍기 앞에서 수박씨를 뱉다가 괜히 분위기 잡을 때
+- 계절학기 재수강 후기를 첫사랑 얘기처럼 쓸 때
+- 모기 물린 다리를 긁은 일기를 소설처럼 마무리할 때
+- 편의점 야간 알바 중 있었던 시시한 일을 올릴 때
+use_when_en:
+- When you turn spitting watermelon seeds into a mood
+- When you write up a summer retake like a first love
+- When you end a diary about mosquito bites like a novel
+- When you post a dull night-shift story
+avoid:
+- 진짜 추억·상실을 놀리는 맥락에 쓰기
+- '''여름이었다.''를 앞 문장 없이 단독으로 쓰기'
+- 앞 문장이 길어 읽기 어렵게 쓰기
+avoid_en:
+- Contexts that make fun of real memories or loss
+- Using '여름이었다.' alone, with no sentence before it
+- A sentence before it so long it is hard to read
+swap:
+  keep:
+  - 엉뚱한 문장 뒤에 마침표와 함께 '여름이었다.'로 끝맺기
+  change:
+  - 앞 문장 내용만 교체
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초, 무음. 엉뚱한 독백을 먼저 띄우고 한 박 뒤 '여름이었다.'로 마무리한다.
+  example:
+    situation: 12월에 에어컨 튼 이유
+    text: 여름이었다.
+    situation_en: Why the AC was on in December
+    text_en: It was summer.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 안산(양궁 금메달 소감에서 사용)
+  - 프랑수아즈 사강(원조라고 주장하는 네티즌 언급)
+  works:
+  - 알바몬 광고
+  - 풀무원 샘물 광고
+  - 그녀석 정복기 22화
+  - 빌드업 55화
+  - 개그콘서트 '심곡 파출소'
+  situations:
+  - 헛소리 포장
+  - 감성 포장
+  - 아련
+  - 글쓰기
+  - 시 쓰기
+  - 뜬금없는 마무리
+  - 댓글 드립
+  topic:
+  - 광고
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 개그콘서트
+  find:
+  - 여름이었다 드립
+  - 아련한 포장
+  - 감성 문장
+  - 말 같지 않은 문장
+  - 끝에 붙이는 말
+  - 그해 여름
+  - 추억 드립
+  - 감성 한 줄
+variants:
+- text: 여드름이었다
+  note: 여름 중간에 '드'만 넣은 변형, 댓글에 자주 보임
+  src: https://namu.wiki/w/%EC%97%AC%EB%A6%84%EC%9D%B4%EC%97%88%EB%8B%A4
+  best: true
+  text_en: It was a pimple (여드름, one syllable added to 여름 "summer")
+  note_en: 'Section 4: variant often seen in comments'
+- text: 겨울이었다
+  note: 여름을 겨울로 바꾼 변형
+  src: https://namu.wiki/w/%EC%97%AC%EB%A6%84%EC%9D%B4%EC%97%88%EB%8B%A4
+  use: false
+- text: 가을이었다.
+  note: 개그콘서트 '심곡 파출소'의 주취자 이가을(이수경) 고정 대사(밈과 다른 유래)
+  src: https://namu.wiki/w/%EC%97%AC%EB%A6%84%EC%9D%B4%EC%97%88%EB%8B%A4
+  use: false

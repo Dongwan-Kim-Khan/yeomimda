@@ -1,0 +1,109 @@
+id: red-flag
+name:
+  ko: Red flag (레드 플래그)
+  en: Red Flag
+aliases:
+- Red flag
+- 레드 플래그
+- 빨간 깃발 이모지
+kind: line
+origin:
+  region: global
+  source: 트위터 빨간 깃발(🚩) 이모지 유행
+  year: 2021
+  who: (트위터·틱톡 이용자)
+  line: 🚩🚩🚩
+  look: (문장 뒤에 빨간 깃발 이모지 줄줄이 붙이기)
+  verified: web
+  src: https://knowyourmeme.com/memes/red-flag-emoji-%F0%9F%9A%A9
+  src2: https://emojipedia.org/triangular-flag
+fetch:
+  query:
+  - red flag meme
+  - red flag emoji
+  urls: []
+  local: null
+meaning: 연애나 인간관계에서 피해야 할 위험 신호를 빨간 깃발로 표시하는 말
+explain: 위험을 알리는 빨간 깃발에서 온 말로, 피해야 할 사람의 신호를 뜻한다. 2021년 10월 트위터에서 문제 되는 말이나 습관 뒤에 🚩를 줄줄이 붙이는 글이 크게 유행했다. 진지한 연애
+  경고는 물론 사소한 취향 차이까지 '위험 신호'라고 과장해 놀릴 때 쓴다.
+meaning_en: A warning sign of problematic behavior in dating or relationships, popularized as a string of red flag
+  emojis.
+emotion:
+- 경고
+- 의심
+- 장난
+- 공감
+use_when:
+- 소개팅 상대가 식당 직원에게 반말로 짜증을 낼 때
+- 썸 타는 사람이 전 애인들은 전부 이상했다며 탓만 할 때
+- 친구가 '나는 드라마 볼 때 무조건 2배속으로 봐'라고 고백할 때
+- 새로 들어간 아르바이트 공고에 '가족 같은 분위기'가 강조돼 있을 때
+use_when_en:
+- When a blind date snaps rudely at the restaurant staff
+- When a crush blames every single ex for being 'crazy'
+- When a friend casually confesses to watching every drama at 2x speed
+- When a part-time job listing insists the workplace is 'just like a family'
+avoid:
+- 실제 데이트 폭력·스토킹 피해 상담에 가볍게 이모지만 달기
+- 스크린 리더 이용자를 배려하지 않고 이모지를 수십 개 도배하기
+avoid_en:
+- Replying flippantly with emojis to real abuse or stalking concerns
+- Spamming dozens of flag emojis that overwhelm screen readers
+swap:
+  keep:
+  - 짧은 발언 한 줄 + 뒤에 붙는 붉은 깃발 3개쯤
+  change:
+  - 위험 신호로 꼽는 말이나 행동
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위험 발언이 나온 순간 효과음과 함께 붉은 깃발을 하나씩 꽂으면 리듬감이 산다.
+  example:
+    situation: 소개팅 첫날 '나는 화나면 며칠씩 연락 안 해'라고 할 때
+    text: 완전 레드 플래그 🚩🚩🚩
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2021-10
+risk:
+  level: low
+  note: 흔한 관용구와 기본 이모지 조합이라 자유롭게 써도 괜찮아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 연애
+  - 경고
+  - 취향
+  - 거를 타선
+  see:
+  - 빨간 깃발
+  topic:
+  - 영어권 밈
+  - 연애
+  - 친구
+  - 스마트폰·메신저
+  - 줄임말·신조어
+  from:
+  - Twitter
+  find:
+  - 연애 위험 신호 밈
+  - 빨간 깃발 이모지 뜻
+  - 레드플래그 반대말
+  - 거를 사람 특징 밈
+  - 그린 플래그 레드 플래그
+variants:
+- text: I'm not on Twitter 🚩🚩🚩
+  note: 트위터 공식 계정이 2021년 10월 올리며 유행을 터뜨린 문장
+  src: https://knowyourmeme.com/memes/red-flag-emoji-%F0%9F%9A%A9
+  text_en: I'm not on Twitter 🚩🚩🚩
+  note_en: The October 2021 post from Twitter's own account that accelerated the trend

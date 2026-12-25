@@ -1,0 +1,109 @@
+id: oh-no-anyway
+name:
+  ko: 오 노! 어쨌든 (Oh No! Anyway)
+  en: Oh No! Anyway
+aliases:
+- Oh no anyway
+- 제레미 클락슨 어쨌든
+kind: scene
+origin:
+  region: global
+  source: BBC 《Top Gear》 방송 장면
+  year: 2008
+  who: 제레미 클락슨 (Jeremy Clarkson)
+  line: Oh no! ... Anyway,
+  look: 위 칸에 살짝 걱정하는 척 표정('Oh no!'), 아래 칸에 딴 데 보며 시큰둥하게 넘기는 2칸 짤('Anyway').
+  verified: checked
+  src: https://knowyourmeme.com/memes/oh-no-anyway
+  src2: https://supermeme.ai/meme/Oh-no-Anyway-meme-template
+fetch:
+  query:
+  - oh no anyway meme top gear
+  - 오 노 어쨌든 짤
+  urls:
+  - url: https://www.youtube.com/watch?v=bxJJXQ4MkE8
+    start: '0:04.3'
+    end: '0:07.0'
+    note: 스튜디오에서 클락슨이 'Oh no' 하고 바로 넘어가는 장면
+  - url: https://knowyourmeme.com/memes/oh-no-anyway
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 걱정하는 척하고 바로 딴 얘기로 넘어가는 짤
+explain: BBC '탑 기어'에서 제러미 클라크슨이 잠깐 안타까운 표정을 지었다가 곧장 다음으로 넘어가는 장면이다. 남의 소식이나 별일 아닌 문제에 예의상 놀라 주고 관심 없는 티를 낼 때 쓴다.
+meaning_en: A reaction for faking concern and then moving straight on
+emotion:
+- 무관심
+- 능청
+- 냉소
+use_when:
+- 안 하는 게임의 서버가 터졌다는 말을 들었을 때
+- 친구가 똑같은 연애 하소연을 또 꺼냈을 때
+- 옆 부서 회식이 취소됐다는 공지를 봤을 때
+- 내가 안 산 주식이 떨어졌다는 얘기를 들었을 때
+use_when_en:
+- When you hear the server of a game you don't play crashed
+- When a friend brings up the same love trouble again
+- When another team's company dinner gets cancelled
+- When a stock you never bought goes down
+avoid:
+- 진짜 도움이나 공감이 필요한 큰 사고에 붙이기
+avoid_en:
+- Don't attach it to serious accidents that need real help or sympathy
+swap:
+  keep:
+  - 1초 걱정 → 즉시 관심 끄는 템포
+  change:
+  - 위에 문제 상황, 아래 바로 하는 딴짓/선택 문구 배치
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: '''Oh no!'' 컷은 표정을 1초 보여 주고, ''Anyway''에서 뚝 끊어 내 얘기 화면으로 바로 넘긴다.'
+  example:
+    situation: 방 치우기 귀찮아서 그냥 불 끄고 눈 감음
+    text: 어이쿠 더럽네! ... 어쨌든 잘 자
+    situation_en: Too lazy to clean, so lights off and eyes shut
+    text_en: Oh no, it's filthy! ... Anyway, good night
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: BBC Top Gear 방송 장면이라 저작권에 주의하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Jeremy Clarkson
+  works:
+  - Top Gear
+  situations:
+  - 회피
+  - 무관심
+  - 딴짓
+  - 포기
+  - 귀찮음
+  see:
+  - 남자
+  topic:
+  - 예능
+  from:
+  - 탑기어
+  find:
+  - 걱정하는 척
+  - 시큰둥한 반응
+  - 신경 안 씀
+  - 어쨌든 넘어감
+  - 두 칸 짤
+  - 문제 생겼지만 무시
+  - 대충 넘기는 태도
+  - 못 본 척
+variants: []

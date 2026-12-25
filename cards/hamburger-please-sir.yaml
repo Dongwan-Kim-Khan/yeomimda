@@ -1,0 +1,111 @@
+id: hamburger-please-sir
+name:
+  ko: 햄버거 플리즈 서
+  en: I Want A Hamburger Please Sir
+aliases:
+- I Want A Hamburger Please Sir
+- Please sir a hamburger
+- Pogo Forget 햄버거
+kind: sound
+origin:
+  region: global
+  source: Pogo 〈Forget〉 (2015, 디즈니 영화 음성 샘플 리믹스)
+  year: 2015
+  who: Pogo(음악가), 피노키오·지미니 크리켓 샘플
+  line: I want a hamburger, please sir
+  look: 동물이나 캐릭터가 햄버거 가게 카운터에서 주문하거나 조르는 애니메이션·편집 영상
+  verified: checked
+  src: https://knowyourmeme.com/memes/i-want-a-hamburger-please-sir
+  src2: https://songseek.com/meme/i-want-a-hamburger-please-sir
+fetch:
+  query:
+  - Pogo Forget official
+  - I want a hamburger please sir meme
+  urls:
+  - url: https://www.youtube.com/watch?v=vOreqez4v9Y
+    start: '1:02.5'
+    end: '1:20.0'
+    note: 〈Forget〉 공식 영상의 햄버거처럼 들리는 구간 (피노키오 등 디즈니 장면)
+  local: null
+meaning: 잘게 자른 영화 음성이 햄버거 주문처럼 들리는 리믹스 밈
+explain: 음악가 Pogo가 2015년 낸 〈Forget〉에서 디즈니 영화 음성을 잘라 붙인 대목이 햄버거를 공손히 주문하는 말처럼 들려 2026년 11~12월 틱톡·유튜브에서 유행했다. 반려동물이나
+  캐릭터가 음식을 조르거나 주문하는 짧은 영상에 쓴다.
+meaning_en: A misheard vocal chop from Pogo's 2015 song 'Forget' (1:03–1:20, sampling Disney's Pinocchio), revived
+  in late 2026 for videos of pets or characters politely ordering fast food.
+emotion:
+- 귀여움
+- 황당함
+- 웃김
+- 중독성
+use_when:
+- 강아지나 고양이가 밥그릇 앞에서 간식을 쳐다보는 영상을 편집할 때
+- 애니 캐릭터가 패스트푸드 카운터에서 점잖게 주문하는 패러디를 만들 때
+- 배고픈데 막차나 과제 때문에 못 먹고 참고 있는 심정을 올릴 때
+- 들릴락 말락 하는 외국어 몬더그린(잘못 들리는 소리) 영상을 모을 때
+use_when_en:
+- When editing a clip of a dog or cat staring expectantly for treats
+- When animating a character politely ordering at a fast-food counter
+- When expressing late-night cravings while stuck finishing homework
+- When making a compilation of funny misheard audio clips
+avoid:
+- 원곡 음원과 디즈니 영화 장면을 수익 광고나 공모전에 무단으로 쓰는 일
+- 음식 주문 매장 직원이나 실제 손님 얼굴을 몰래 찍어 합성하는 영상
+avoid_en:
+- Using the track or Disney movie clips in commercial ads without clearance
+- Filming real fast-food staff or customers secretly for meme edits
+swap:
+  keep:
+  - 공손하고 끊기는 리듬의 햄버거 주문 몬더그린 구간(1:03~1:20)
+  change:
+  - 주문하는 주체(동물, 캐릭터, 나 자신)와 배경
+edit:
+  layout: audio_only
+  sec: 8.0
+  audio: original
+  note: 전체 구간(17.5초) 중 앞부분 4~8초만 잘라 캐릭터 입 모양이나 동물 표정 클로즈업에 맞추면 깔끔하다.
+  example:
+    situation: 야식 시켜 달라고 쳐다보는 반려견 영상에 자막으로 얹기
+    text: I want a hamburger, please sir
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-11
+risk:
+  level: high
+  note: 원곡 음원과 디즈니 애니메이션 샘플이 모두 들어 있어 저작권을 확인해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Pogo
+  - 피노키오
+  works:
+  - Forget
+  - 피노키오
+  situations:
+  - 배고픔
+  - 주문
+  - 귀여움
+  - 몬더그린
+  see:
+  - 애니메이션 짜깁기
+  - 피노키오
+  - 지미니 크리켓
+  topic:
+  - 노래
+  - 영어권 밈
+  - 틱톡 챌린지
+  - 효과음
+  from:
+  - Forget
+  find:
+  - 햄버거 주문처럼 들리는 디즈니 리믹스
+  - 피노키오 샘플 전자음악
+  - 고양이 햄버거 주문 소리
+  - Pogo 노래 몬더그린

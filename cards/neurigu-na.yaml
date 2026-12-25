@@ -1,0 +1,133 @@
+id: neurigu-na
+name:
+  ko: 느리구나 쓰러지는 것조차
+  en: null
+aliases:
+- 느리구나 대피하는 것조차
+- 느리구나
+kind: line
+origin:
+  region: kr
+  source: 애니 <블리치> 명대사, 유튜브 '소방관 삼촌' 화재 대피 영상
+  year: 2026
+  who: null
+  line: 느리구나, 쓰러지는 것조차
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%eb%82%b4%ea%b0%80-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b4%ec%97%88%ec%9c%bc%eb%a9%b4-%ec%9d%b4-%eb%b0%88%ec%9d%80-%ea%bc%ad-%ec%86%8c%ea%b0%9c%ed%95%98%ea%b3%a0-%ec%8b%b6%ec%9d%8c-2026/
+fetch:
+  query:
+  - 느리구나 쓰러지는 것조차 블리치
+  urls:
+  - url: https://www.youtube.com/watch?v=jEybalnVvYI
+    start: null
+    end: null
+    note: 블리치 바쿠야 '느리구나. 쓰러지는 것조차.' 팬 클립(24초). 제목으로만 확인했고 24초 전체가 그 장면으로 추정됨. 블리치 공식 채널 원본은 못 찾음.
+  local: null
+meaning: 상대의 굼뜬 반응을 얕잡아 도발하는 말
+explain: 애니 「블리치」에서 상대를 단숨에 제압하며 던진 대사다. 유튜브 '소방관 삼촌'의 대피 영상 제목이 '느리구나, 대피하는 것조차'로 바꿔 쓰며 퍼졌다. 남이 한 박자씩 늦을 때 놀리며
+  쓴다.
+meaning_en: '''So slow, even at falling'' — mocking someone who''s always a beat behind'
+emotion:
+- 도발
+- 비장함
+use_when:
+- 치킨을 다 먹은 뒤에야 친구가 젓가락을 들 때
+- 수강 신청 버튼을 누르기도 전에 자리가 다 찼을 때
+- 단체 사진 다 찍었는데 혼자 이제 포즈를 잡을 때
+- 지난주 유행어를 팀장이 오늘 처음 써먹을 때
+use_when_en:
+- When your friend reaches for chicken after it's gone
+- When the class fills before you even click
+- When you're still posing after the group photo
+- When your boss debuts last week's slang today
+avoid:
+- 진짜 쓰러진 사람·사고 상황에 쓰기
+- 유행이 지났는데 새 밈처럼 쓰기
+- 애니 원본을 길게 쓰기(저작권)
+avoid_en:
+- Using it on a person who really collapsed or in an accident
+- Using this dated meme as if it were new
+- Using the original anime for long (copyright)
+swap:
+  keep:
+  - 전문
+  change:
+  - 동사 자리
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 반응이 느린 컷 직후 박에 전문을 얹는다. 무음.
+  example:
+    situation: 알람 듣고 일어나는 나
+    text: 느리구나, 일어나는 것조차
+    situation_en: Me getting up after the alarm
+    text_en: So slow, even at getting up
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  popular_since: 2026-09
+risk:
+  level: mid
+  note: 문구는 안전하지만 애니 장면에는 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 블리치(애니메이션)
+  - 유튜브 소방관 삼촌
+  - 유튜브 우정잉(출처 표기)
+  situations:
+  - 도발
+  - 반응이 느림
+  - 제압
+  - FOMO
+  - 재촉
+  - 화재 대피(바이럴 영상)
+  - 신제품·프로모션 재촉
+  see:
+  - 소방관
+  - 불
+  - 남자
+  topic:
+  - 애니·만화
+  from:
+  - 블리치
+  - 소방관 삼촌
+  find:
+  - 대피가 느리다
+  - 화재 대피 영상
+  - 도발하는 대사
+  - 느리다고 놀림
+  - 소방관 영상
+  - 쓰러진 적 도발
+  - 애니 명대사
+  - 화재 때 느린 사람
+variants:
+- text: 느리구나… 월급을 쓰는 것조차
+  note: 유튜브 영상 제목, '쓰러지는'을 다른 동작으로 바꿈
+  src: https://www.youtube.com/watch?v=wCcgf9wvF9U
+  best: true
+  text_en: So slow… even at spending your paycheck
+  note_en: YouTube title; 'falling down' swapped for another action
+- text: 느리구나, 대피하는 것조차
+  note: '고구마팜 2026-09-21: 소방관 삼촌 채널이 화재 대피 방법 영상 제목으로 쓰고 X에서 크게 바이럴. 댓글엔 블리치 다른 대사 패러디가 이어짐'
+  src: https://gogumafarm.kr/%eb%82%b4%ea%b0%80-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b4%ec%97%88%ec%9c%bc%eb%a9%b4-%ec%9d%b4-%eb%b0%88%ec%9d%80-%ea%bc%ad-%ec%86%8c%ea%b0%9c%ed%95%98%ea%b3%a0-%ec%8b%b6%ec%9d%8c-2026/
+  text_en: So slow, even at evacuating
+  note_en: 'Gogumafarm 2026-09-21: firefighter channel''s evacuation video title'
+- text: 느리구나, 내리는 것조차… 크리스마스 케이크 35배의 정체
+  note: 유튜브 영상 제목
+  src: https://www.youtube.com/watch?v=TGTaanLcuhQ
+  text_en: So slow, even at coming down… the truth behind a 35× Christmas cake
+  note_en: YouTube video title
+- text: 「느리구나, 불타는 것 조차」 메이플 직업분석보고서 불독 편
+  note: 메이플스토리 직업 분석 영상 제목
+  src: https://www.youtube.com/watch?v=I-YWZ8fMj_M
+  text_en: '"So slow, even at burning" MapleStory class analysis report: Fire/Poison Mage'
+  note_en: MapleStory class analysis video title

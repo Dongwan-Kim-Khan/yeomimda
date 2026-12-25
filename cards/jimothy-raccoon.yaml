@@ -1,0 +1,133 @@
+id: jimothy-raccoon
+name:
+  ko: 지모시 (짧뚱 너구리)
+  en: null
+aliases:
+- 지모시
+- Jimothy
+- 짧뚱이
+- 짧뚱이 너구리
+- 시애틀 너구리
+- 짧은 척추 증후군 너구리
+kind: image
+origin:
+  region: global
+  source: 2026-07-14 미국 시애틀 밸러드 동네에서 찍혀 인스타그램으로 퍼진 영상
+  note: 현지 방송사가 직접 취재해 실제로 사는 동물임을 확인했고, 보호 단체는 멀리서만 지켜보자고 당부했다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/243
+fetch:
+  query:
+  - 지모시 (짧뚱 너구리)
+  urls:
+  - url: https://www.youtube.com/watch?v=DVawL3ELAS8
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=hrR5u5gb38I
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.instagram.com/p/DayHOfryG7Z/
+    start: null
+    end: null
+    note: 2026-07-14 집주인이 13주년 기념일에 뒷마당에서 짧은 척추 증후군 너구리 Jimothy가 달리는 영상을 올린 원본. 주소는 Know Your Meme 임베드에서 가져옴.
+  local: null
+template:
+  url: https://i.imgflip.com/b47hvm.png
+  page: https://imgflip.com/meme/672196162/Jimothy-the-raccoon
+  file: cache/_templates/jimothy-raccoon.png
+  size:
+  - 552
+  - 486
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: 시애틀 짧뚱 너구리 지모시 원본 사진 빈 틀.
+meaning: 몸이 유난히 짧고 동그란 시애틀 너구리
+explain: 2026년 7월 시애틀 주택가에서 찍힌 영상으로 알려졌다. 척추가 짧아지는 희귀 질환 때문에 공처럼 뒤뚱거리는 모습이라 AI 영상으로 의심받았지만 실제 동물이었다. 동그랗고 짧뚱한 것을
+  보거나 어리둥절한 반응을 할 때 쓴다.
+meaning_en: Jimothy, a Seattle raccoon with an extremely short body; went viral worldwide despite claims it was
+  AI.
+emotion:
+- 귀여움
+- 신기
+use_when:
+- 다리가 아주 짧은 동물이 뒤뚱뒤뚱 걸을 때
+- 패딩을 껴입은 친구가 공처럼 보일 때
+- 이불 속에 웅크린 정체 모를 덩어리를 발견했을 때
+- 진짜 동물 맞나 싶게 생긴 생명체를 봤을 때
+use_when_en:
+- When a very short-legged animal waddles by
+- When a friend in a puffer looks like a ball
+- When you find a mystery lump curled under the blanket
+- When a creature looks too odd to be real
+avoid:
+- AI 생성 의혹이 있는 영상을 실제 동물이라 단정하기
+- 원 영상을 출처 없이 쓰기
+avoid_en:
+- Asserting it's a real animal when the video may be AI-made
+- Using the original video without credit
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 둥근 물체나 웅크린 반려동물을 확대한 뒤 지모시 사진을 옆에 나란히 붙이고 '지모시?'라고 묻는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-7
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - KBS 뉴스
+  - FOX 13 Seattle
+  situations:
+  - 동물
+  - 당혹
+  - 리액션 짤
+  - AI 의심
+  - 귀여움
+  - 둥근 물체
+  see:
+  - 너구리
+  - 동물
+  topic:
+  - 동물
+  - 뉴스
+  - AI·기술
+  from:
+  - KBS 뉴스
+  find:
+  - 다리 짧은 너구리
+  - 몸이 짧은 너구리
+  - AI 의혹 너구리
+  - 시애틀 너구리
+  - 짧뚱한 동물
+  - 귀여운 너구리 영상
+  - 땅딸막한 너구리
+variants:
+- text: 와우 너굴맨 '지모시'가 와우 애완동물 추가됩니다.
+  note: 루리웹 게임 뉴스 글 제목, 게임 펫이 된 소식
+  text_en: Raccoon man 'Jimothy' is being added to WoW as a pet.
+  note_en: 'Ruliweb post title: he becomes a game pet'
+  src: https://bbs.ruliweb.com/news/board/300007/read/2351801
+  best: true

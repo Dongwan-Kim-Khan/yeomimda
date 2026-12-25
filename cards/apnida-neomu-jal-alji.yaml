@@ -1,0 +1,108 @@
+id: apnida-neomu-jal-alji
+name:
+  ko: 압니다. 너무 잘 알지요
+  en: I know. I know very well. (The Attorney)
+aliases:
+- 변호인 송강호 압니다 너무 잘 알지요
+- 국가란 국민입니다 장면
+- 송우석 법정 명대사
+- 변호인 명대사
+kind: scene
+origin:
+  region: kr
+  source: 변호인 (영화)
+  year: 2013
+  who: 송우석(송강호 분)
+  line: 압니다. 너무 잘 알지요.
+  look: 법정에서 양복 입은 남자가 몸을 앞으로 숙이고 상대를 노려보며 받아치는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%EB%B3%80%ED%98%B8%EC%9D%B8(%EC%98%81%ED%99%94)
+  src2: https://growthing.co.kr/quotes/466
+fetch:
+  query:
+  - 변호인 압니다 너무 잘 알지요
+  urls:
+  - url: https://www.youtube.com/watch?v=XxIFvOqcCU0
+    start: '9:36.2'
+    end: '9:39.9'
+    note: 송우석이 '압니다. 너무 잘 알지요'라고 받아치는 법정 장면
+  local: null
+meaning: 모른다고 몰아붙이는 상대를 당당히 받아치는 말
+explain: 영화 〈변호인〉 법정 장면에서 송우석(송강호)이 '국가가 뭔지 몰라?'라고 몰아붙인 증인에게 받아친 말. 바로 이어 헌법 제1조 2항을 외쳐 유명해졌다. 상대가 얕잡아볼 때 당당하게 되받을
+  때 쓴다.
+meaning_en: A courtroom comeback from the film The Attorney, answering an accuser who asks 'don't you even know
+  what a country is?'
+emotion:
+- 당당함
+- 분노
+- 반격
+use_when:
+- 교수님이 이 정도는 알고 있겠지 하고 물어볼 때
+- 친구가 너 이 노래 모르지 하고 떠볼 때
+- 조교가 출석 방식은 아시죠 하고 확인할 때
+- 상대가 그게 얼마나 힘든지 알기나 하냐고 따질 때
+use_when_en:
+- When a professor asks if you know the basics
+- When a friend teases that you probably don't know this song
+- When a TA checks that you know the attendance rules
+- When someone asks if you even know how hard it is
+avoid:
+- 진짜 법정·재판 이야기를 가볍게 만드는 영상
+- 광고·공모전에 영화 장면 그대로 쓰기
+avoid_en:
+- Videos that trivialize real court cases
+- Using the film clip as-is in ads or contests
+swap:
+  keep:
+  - 몸을 숙이고 쏘아보는 자세
+  - 또박또박 끊는 말투
+  change:
+  - 받아치는 질문
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 3~4초, 원래 소리 그대로. 앞에 무시당하는 장면을 먼저 보여 준다.
+  example:
+    situation: 교수님이 이 정도는 알고 있겠지 하고 물어볼 때
+    text: 압니다. 너무 잘 알지요.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 송강호
+  works:
+  - 변호인
+  situations:
+  - 반박
+  - 당당함
+  - 받아치기
+  - 질문
+  see:
+  - 법정
+  - 양복 입은 남자
+  - 클로즈업
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 변호인
+  find:
+  - 송강호 법정 명장면
+  - 변호인 국가란 국민입니다
+  - 압니다 너무 잘 알지요 짤
+  - 양복 입고 노려보는 남자
+  - 영화 법정 대사

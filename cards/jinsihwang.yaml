@@ -1,0 +1,106 @@
+id: jinsihwang
+name:
+  ko: 진시황은 살아 있습니까
+  en: Is Qin Shi Huang still alive?
+aliases:
+- 진시황은 아직 살아 있습니까
+- 진시황 살아있나
+- 진시황 괴담
+kind: line
+origin:
+  region: kr
+  source: 인터넷 괴담 '진시황은 아직 살아 있습니까?' (스레딕에 올라온 글)
+  year: null
+  who: 괴담 속 산속 사람들
+  line: 진시황은 아직 살아 있습니까?
+  look: (말 밈) 세상 소식을 전혀 모르는 사람이 진지하게 묻는 질문
+  verified: web
+  src: https://namu.wiki/w/%EC%98%88%EB%A0%8C
+  src2: https://www.instiz.net/name/53949825
+fetch:
+  query:
+  - 진시황은 살아있습니까 괴담
+  urls: []
+  local: null
+meaning: 세상 소식에 한참 뒤처진 사람을 놀리는 말
+explain: 중국 산속에 숨어 살던 사람들이 진나라 때인 줄 알고 진시황의 생사를 묻는다는 인터넷 괴담에서 나왔다. 누가 다 지난 일을 새 소식처럼 꺼내거나 문명과 떨어져 살다 온 것처럼 굴 때 쓴다.
+meaning_en: Teases someone who is wildly out of date, as if they had been cut off from civilization.
+emotion:
+- 어이없음
+- 놀림
+- 웃김
+use_when:
+- 친구가 몇 년 전에 끝난 유행을 요즘 것처럼 말할 때
+- 휴가 나온 군인 친구가 옛날 노래를 신곡이라고 할 때
+- 시험 기간 내내 폰을 안 본 동기가 지난 일을 묻고 다닐 때
+- 회사 동료가 이미 없어진 서비스를 아직 쓰냐고 물을 때
+- 오래 접었던 게임에 돌아온 친구가 옛 최강 캐릭터를 찾을 때
+use_when_en:
+- When a friend talks about a long-dead trend as if it were new
+- When a friend on military leave calls an old song new
+- When a classmate who skipped their phone all exam week asks old news
+- When a coworker asks about a service that shut down long ago
+- When a returning player looks for the old strongest character
+avoid:
+- 해외에 있었거나 아팠던 사정으로 소식을 모르는 사람을 몰아세울 때
+- 중국 사람을 낮춰 보는 말과 섞어 쓰기
+avoid_en:
+- Mocking someone who missed news because of illness or time abroad
+- Mixing it with put-downs about Chinese people
+swap:
+  keep:
+  - '''~은 아직 살아 있습니까?'' 존댓말 질문'
+  change:
+  - 진시황 자리에 옛날 것 넣기
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 뒷북치는 말 바로 뒤에 화면을 멈추고 진지한 말투 자막으로 띄운다.
+  example:
+    situation: 휴학하고 돌아온 선배가 없어진 학식 메뉴를 찾을 때
+    text: 진시황은 아직 살아 있습니까?
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 말만 쓰는 밈이라 부담이 적어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 뒷북
+  - 유행 지난 이야기
+  - 소식 모름
+  - 오랜만에 복귀
+  see:
+  - 괴담
+  - 옛날 사람
+  - 산속
+  topic:
+  - 인터넷 문화
+  - 말투·대사
+  - 역사
+  from:
+  - 괴담
+  find:
+  - 뒷북 칠 때 드립
+  - 진시황 죽었냐고 묻는 괴담
+  - 만리장성 다 쌓았냐
+  - 문명과 단절된 사람 드립
+  - 교수님 중국 괴담
+variants:
+- text: 진시황은 죽었습니까?
+  note: 디미토리 글 제목에서 쓴 꼴
+  src: https://www.dmitory.com/issue/330198426
+  text_en: Is Qin Shi Huang dead?
+  note_en: Used in a Korean forum post title

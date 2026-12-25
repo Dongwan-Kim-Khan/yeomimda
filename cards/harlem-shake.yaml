@@ -1,0 +1,137 @@
+id: harlem-shake
+name:
+  ko: 하를렘 셰이크
+  en: Harlem Shake
+aliases: []
+kind: format
+origin:
+  region: global
+  source: 유튜버 Filthy Frank의 영상(2013)에서 퍼진 춤 영상 밈. 곡은 Baauer의 'Harlem Shake'
+  year: 2013
+  who: null
+  line: null
+  look: 한 사람만 춤추다가 15초쯤 뒤 모두 갑자기 미친 듯이 춤추는 영상
+  verified: checked
+  src: https://namu.wiki/w/Harlem%20Shake
+  korea_note: 한국 맥도날드 너겟 광고가 이 형식을 씀(문서 확인). 낡은 밈이라 아재 느낌 가능
+  src2: null
+fetch:
+  query:
+  - Harlem Shake 2013
+  - 하를렘 셰이크
+  urls:
+  - url: https://www.youtube.com/watch?v=8vJiSSAMNWw
+    start: '0:00.0'
+    end: '0:36.0'
+    note: 하를렘 셰이크 영상. 원조는 유튜버 Filthy Frank의 영상이고, 이후 패러디는 평범한 곳에서 한 명만 춤추다 15초 지점부터 모두 난장판이 되는 형식으로 굳어짐.
+  local: null
+meaning: 평범하다가 갑자기 난장판으로 변하는 컷 전환
+explain: 한 사람만 춤추다 15초쯤 뒤 모두가 갑자기 미친 듯이 춤추는 영상 밈으로, 곡은 Baauer의 〈Harlem Shake〉. 조용하다가 갑자기 난장판이 될 때 쓴다.
+meaning_en: A cut where an ordinary scene suddenly turns into total chaos.
+emotion:
+- 난장판
+- 신남
+use_when:
+- 조용하다가 폭발하는 장면 전환
+- 조용한 도서관이 시험 끝나자마자 난장판이 될 때
+- 선생님이 나가자마자 반 전체가 미친 듯 떠들 때
+- 조용한 회의실에서 점심시간 종소리에 모두 폭발할 때
+use_when_en:
+- Transition from quiet to explosive
+- When a quiet library turns wild the moment exams end
+- When the whole class goes wild the second the teacher leaves
+- When a quiet meeting erupts as the lunch bell rings
+avoid:
+- 조용 → 폭발 구조 없이 난장판만 쓰기
+- 옛날 밈인데 요즘 유행처럼 쓰기
+- 실제 소란·사고 장면에 쓰기
+avoid_en:
+- Chaos only, without the quiet-then-explosion structure
+- Using it as if it were a current trend
+- Scenes of a real disturbance or accident
+swap:
+  keep:
+  - 조용 → 폭발 구조
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 전체 화면 4초. 한 사람만 움직이는 조용한 컷 뒤 한 박에 모두가 폭발하는 컷으로 전환한다. 소리는 곡 박에 맞춘다. 낡은 밈이라 사용 전 알린다.
+  example:
+    situation: 조용하던 열람실
+    text: (컷이 바뀌며) 갑자기 난장판
+    situation_en: A quiet reading room
+    text_en: (cut) sudden chaos
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 노래에 저작권이 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - Filthy Frank
+  - Pink Guy
+  - Baauer(바우어)
+  - 르브론 제임스
+  - 드웨인 웨이드
+  works:
+  - Harlem Shake(Baauer, 2012)
+  - 빌보드 핫 100 1위(2013-03)
+  - 마이애미 히트 선수단 버전
+  situations:
+  - 난장판
+  - 갑자기 변함
+  - 컷 전환
+  - 15초 뒤 폭발
+  - 패러디 영상
+  - 단체 춤
+  see:
+  - 춤
+  - 사람들
+  - 헬멧
+  topic:
+  - 춤
+  - 틱톡 챌린지
+  - 영어권 밈
+  - 노래
+  from:
+  - 하를렘 셰이크
+  find:
+  - 갑자기 다 같이 미친 춤
+  - 한 사람만 춤추다 난장판
+  - 15초 후 다 같이 춤추는
+  - 컷 전환되며 단체 춤
+  - 평범하다 갑자기 이상해짐
+  - 사무실 단체 춤 영상
+  - 빌보드 1위 노래
+  - 단체 춤 챌린지
+variants:
+- text: 갑자기 분위기 할렘셰이크
+  note: 루리웹 유머 게시판 댓글. 조용하다가 갑자기 난장판이 되는 영상에 단 말
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/40978007
+  best: true
+  text_en: Suddenly the mood goes 할렘셰이크 (Harlem Shake)
+  note_en: Ruliweb comment on a calm video that turns chaotic
+- text: Do the Harlem Shake!
+  note: 곡 샘플링 문구. 이 말이 끝나자마자 컷이 바뀌며 모두가 발광하는 규격
+  src: https://namu.wiki/w/Harlem%20Shake
+  use: false
+- text: 한국 맥도날드 너겟 광고
+  note: 이 밈을 이용했으나 음악은 다름
+  src: https://namu.wiki/w/Harlem%20Shake
+  use: false
+- text: 어떤 호머의 할렘쉐이크
+  note: 루리웹 유머 게시판 글 제목(2013년 유행 당시 패러디 영상)
+  src: https://bbs.ruliweb.com/etcs/board/300712/read/21413518
+  text_en: A certain Homer's 할렘쉐이크 (Harlem Shake)
+  note_en: Ruliweb humor title (parody video from the 2013 craze)

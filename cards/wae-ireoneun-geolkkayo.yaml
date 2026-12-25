@@ -1,0 +1,109 @@
+id: wae-ireoneun-geolkkayo
+name:
+  ko: 왜 이러는 걸까요?
+  en: Why do they do this? (Uncomfortable Truth)
+aliases:
+- 황현희 왜 이러는 걸까요
+- 불편한 진실 황현희
+- 개콘 불편한 진실
+kind: scene
+origin:
+  region: kr
+  source: 개그콘서트 '불편한 진실' (KBS 코미디)
+  year: 2011
+  who: 황현희
+  line: 왜 이러는 걸까요?
+  look: 밝은 무대에서 갈색 정장 차림의 남자가 정면을 보고 담담하게 묻는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%B6%88%ED%8E%B8%ED%95%9C%20%EC%A7%84%EC%8B%A4(%EA%B0%9C%EA%B7%B8%EC%BD%98%EC%84%9C%ED%8A%B8)
+  src2: https://www.newsen.com/news_view.php?uid=201207222146100610
+fetch:
+  query:
+  - 황현희 왜 이러는 걸까요
+  urls:
+  - url: https://www.youtube.com/watch?v=FBWiEMhXxcw
+    start: '1:54.2'
+    end: '1:55.8'
+    note: 'KBS COMEDY: 크큭티비 — 불편한 진실에서 황현희가 얼굴 가까이 잡힌 채 ''왜 이러는 걸까요?'' 하는 장면'
+  local: null
+meaning: 남의 이상한 행동을 짚으며 던지는 한마디
+explain: KBS 〈개그콘서트〉의 코너 '불편한 진실'에서 황현희가 상황극이 끝날 때마다 던진 유행어. 일상에서 누구나 한 번쯤 하는 어색한 행동을 짚으며 무표정하게 묻는다. 남의 이상한 행동을
+  보고 어이없어할 때 쓴다.
+meaning_en: A deadpan catchphrase from a Gag Concert sketch, used to call out someone's odd everyday behavior.
+emotion:
+- 어이없음
+- 의문
+- 웃김
+use_when:
+- 조별 과제 단톡방에서 마감 직전에야 다들 말이 많아질 때
+- 도서관 앞자리 사람이 내내 소리 내서 껌을 씹을 때
+- 엘리베이터가 와 있는데 이미 눌린 버튼을 또 누르는 사람을 볼 때
+- 신호등이 빨간데 옆 사람이 건너니 따라 건너는 사람들을 볼 때
+use_when_en:
+- When the group chat only gets chatty right before the deadline
+- When the person in front of you in the library chews gum loudly the whole time
+- When someone keeps pressing an elevator button that's already lit
+- When people follow a stranger across a red light
+avoid:
+- 실제 사고나 재난을 두고 하는 말
+- 특정 개인의 약점을 놀리는 글에 붙이기
+- 광고·공모전에 개그 장면 그대로 쓰기
+avoid_en:
+- Real accidents or disasters
+- Pinning it on a real person to mock their weakness
+- Using the clip as is in ads or contests
+swap:
+  keep:
+  - 무표정한 목소리
+  - 끝을 올리는 말투
+  change:
+  - 짚는 행동
+edit:
+  layout: hero
+  sec: 1.5
+  audio: original
+  note: 1.5초쯤, 원래 소리 그대로. 앞에 이상한 행동을 1~2초 먼저 보여 준다.
+  example:
+    situation: 단톡방에서 읽씹하던 사람이 마감 직전에 먼저 말을 걸 때
+    text: 왜 이러는 걸까요?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 방송 장면이라 저작권은 KBS에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 황현희
+  works:
+  - 개그콘서트
+  - 불편한 진실
+  situations:
+  - 어이없음
+  - 남의 행동 지적
+  - 일상 불편
+  - 공감
+  see:
+  - 무대
+  - 정장 입은 남자
+  - 무표정
+  topic:
+  - 코미디
+  - 말투·대사
+  from:
+  - 개그콘서트
+  - 불편한 진실
+  find:
+  - 정장 입은 개그맨이 왜 이러냐고 묻는 장면
+  - 황현희 유행어
+  - 이상한 행동 지적하는 짤
+  - 개콘 무표정 개그맨
+  - 왜 이러는 걸까요 짤

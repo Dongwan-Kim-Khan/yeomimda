@@ -1,0 +1,129 @@
+id: modeun-media-naeyeyo
+name:
+  ko: 모든 미디어가 나예요
+  en: All media is me
+aliases:
+- 모든 카메라가 나예요
+- 모든 비디오가 너다
+- 유거성 박명수 흉내
+- 거성쇼
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC) 네 멋대로 해라 (정형돈 체인지 코너)
+  year: null
+  who: 유재석(박명수 흉내)
+  line: 요즘은 다... 모든 미디어에...가 나예요...
+  look: 유재석이 박명수 흉내로 유거성 역할. 박명수·정준하·정형돈이 지켜봄
+  verified: checked
+  src: https://namu.wiki/w/%EB%AA%A8%EB%93%A0%20%EB%AF%B8%EB%94%94%EC%96%B4%EA%B0%80%20%EB%82%98%EC%98%88%EC%9A%94
+fetch:
+  query:
+  - 무한도전 모든 미디어가 나예요 유재석 박명수 흉내
+  urls:
+  - url: https://www.youtube.com/watch?v=P3gdFEB_tIc
+    start: '0:16.7'
+    end: '0:21.2'
+    note: '오분순삭(공식) — 무한도전 네 멋대로 해라 특집(2007-09-01) 유재석이 박명수(유거성) 흉내를 내는 장면. 자막 대사: "요즘은 다 아니 모든 미디어에가 나예요"'
+  local: null
+meaning: 분량 욕심 많은 박명수를 흉내 낸 즉흥 애드립
+explain: 〈무한도전〉에서 유재석이 분량 욕심 많은 박명수를 흉내 내며 즉흥으로 한 '요즘은 다... 모든 미디어에...가 나예요'. 나만 나오고 싶은 욕심을 놀릴 때 쓴다.
+meaning_en: '''All media is me'' — an ad-lib imitating Park Myeong-su''s greed for screen time.'
+emotion:
+- 자뻑
+- 허세
+- 웃김
+use_when:
+- 자기 등장 분량 욕심 개그
+- 나만 보여야 하는 장면
+- 단체 사진마다 자기만 앞에 서려는 친구를 볼 때
+- 발표 슬라이드마다 자기 사진을 넣는 팀원을 볼 때
+- 영상 인트로에 내 얼굴을 계속 넣고 싶을 때
+use_when_en:
+- Jokes about wanting more screen time
+- Scenes where only I should be shown
+- When a friend always pushes to the front of group photos
+- When a teammate puts their own photo on every slide
+- When you want your face in every video intro
+avoid:
+- 박명수가 실제 한 말인 것처럼 소개하기(유재석 즉흥 애드립)
+- 방송 장면을 길게 쓰기(저작권)
+- 분량 욕심 없는 장면에 쓰기
+avoid_en:
+- Introducing it as Park Myung-soo's own words (Yoo Jae-suk's ad-lib)
+- Using a long piece of the TV scene (copyright)
+- Scenes with no greed for screen time
+swap:
+  keep:
+  - 대사
+  change:
+  - 미디어 자리에 다른 말
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 분량 욕심을 부리는 컷에 짧게 인용하고 대사는 원음으로. 방송 원본이라 2.5초를 넘기지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 무한도전 장면이에요. 박명수가 실제로 한 말이 아니라 유재석의 즉흥 애드립이에요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 유재석
+  - 박명수
+  - 정형돈
+  - 정준하
+  - 길
+  - 하하
+  works:
+  - 무한도전 네 멋대로 해라
+  - 무한도전 코미디 하와 수
+  situations:
+  - 관심 독차지
+  - 분량 욕심
+  - 박명수 흉내
+  - 자기 위주
+  - 카메라
+  - 인기 과시
+  - 관종
+  see:
+  - 카메라
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 박명수 흉내
+  - 분량 욕심
+  - 모든 화면에 나 나오기
+  - 유재석 성대모사
+  - 즉흥 애드립
+  - 화면 독차지
+  - 방송 욕심
+  - 흉내 내기
+variants:
+- text: 모든 카메라가 나예요
+  note: 2013-05-18 간다 간다 뿅간다 특집에서 유재석이 패러디
+  src: https://namu.wiki/w/%EB%AA%A8%EB%93%A0%20%EB%AF%B8%EB%94%94%EC%96%B4%EA%B0%80%20%EB%82%98%EC%98%88%EC%9A%94
+  best: true
+  text_en: Every camera is me
+  note_en: Parodied by Yoo Jae-suk in a 2013-05-18 special
+- text: 모든 비디오가 너다
+  note: 2017-02-02 뗏목 한강 종주 특집에서 유재석이 패러디
+  src: https://namu.wiki/w/%EB%AA%A8%EB%93%A0%20%EB%AF%B8%EB%94%94%EC%96%B4%EA%B0%80%20%EB%82%98%EC%98%88%EC%9A%94
+  text_en: All videos are you
+  note_en: Yoo Jae-suk's parody on a 2017-02-02 raft special

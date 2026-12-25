@@ -1,0 +1,107 @@
+id: geojibang
+name:
+  ko: 거지방
+  en: Beggar Chat (Frugal Open Chat)
+aliases:
+- 거지방 오픈채팅
+- 카톡 거지방
+kind: format
+origin:
+  region: kr
+  source: 카카오톡 오픈채팅방 절약 놀이 문화 (2023년 언론 보도)
+  year: 2023
+  who: null
+  line: null
+  look: 오픈채팅방에 지출 금액을 올리면 다른 참여자들이 단호하고 웃긴 말로 혼내는 캡처
+  verified: web
+  src: https://www.joongang.co.kr/article/25157007
+  src2: https://mobile.newsis.com/view/NISX20230417_0002269594
+fetch:
+  query:
+  - 거지방 뜻
+  - 거지방 레전드
+  - 거지방 오픈채팅
+  urls: []
+  local: null
+meaning: 지출 내역을 올려 서로 혼내며 돈을 아끼는 오픈채팅 놀이
+explain: 2023년 4월 청년들 사이에서 화제가 된 카카오톡 오픈채팅방 놀이다. 참여자가 지출 내역이나 사고 싶은 것을 올리면 다른 사람들이 걸어 다니라거나 회사 물을 마시라며 재치 있게 타박한다.
+  충동구매를 참거나 절약하는 처지를 웃기게 풀 때 쓴다.
+meaning_en: A Korean KakaoTalk open-chat trend from 2023 where participants post every small expense so strangers
+  playfully scold them into saving money.
+emotion:
+- 절약
+- 웃김
+- 자조
+use_when:
+- 카페에서 비싼 음료를 사기 전에 친구들에게 말려 달라고 할 때
+- 택시를 타려다 걸어가라며 서로 타박하는 단톡방 대화를 연출할 때
+- 한 달 용돈이 바닥나 장난스럽게 절약 다짐을 올릴 때
+- 배달 앱을 켜 두고 결제 버튼을 고민하는 브이로그 자막을 넣을 때
+use_when_en:
+- Asking friends to talk you out of buying an overpriced cafe drink
+- Staging a group chat where everyone roasts someone for calling a cab
+- Joking about strict saving after blowing your monthly allowance
+- Captioning a vlog clip where you hesitate over a delivery app checkout
+avoid:
+- 실제 경제적 어려움을 겪는 사람을 조롱하는 맥락
+- 저소득층 비하로 읽힐 수 있는 공익·브랜드 광고 문구
+avoid_en:
+- Mocking people facing real financial hardship
+- Public-interest or brand ads where calling yourself a beggar feels insensitive
+swap:
+  keep:
+  - 지출 보고 뒤 단호하고 재치 있는 타박
+  change:
+  - 지출 품목·금액·대체 절약 조언
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 채팅 말풍선 그래픽으로 지출 내역과 짧은 타박을 1초 간격으로 띄우면 템포가 좋다.
+  example:
+    situation: 점심에 커피 5,300원 썼다고 단톡방에 올렸을 때
+    text: '거지방 입성 1일차: 탕비실 물 마시세요'
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2023-04
+risk:
+  level: low
+  note: 가난한 이들을 비하할 수 있다는 지적이 있어 브랜드 계정에서는 조심해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 절약
+  - 지출
+  - 단톡방
+  - 충동구매
+  see:
+  - 채팅 캡처
+  - 영수증
+  topic:
+  - 스마트폰·메신저
+  - 인터넷 문화
+  - 돈
+  - 쇼핑
+  from:
+  - 카카오톡 오픈채팅
+  find:
+  - 돈 쓰면 혼내 주는 단톡방
+  - 지출 공유 절약방
+  - 택시 탔다 하면 걸으라는 채팅
+  - 무지출 챌린지 카톡방
+variants:
+- text: 신흥거지
+  note: 중앙일보 기사 제목·채팅방 소개에서 절약방 참여자를 가리켜 쓴 말
+  src: https://www.joongang.co.kr/article/25157007
+  text_en: Rising beggar
+  note_en: Used in a JoongAng Ilbo headline and chat intros to jokingly refer to newcomers in frugal open chats.

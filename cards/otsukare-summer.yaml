@@ -1,0 +1,131 @@
+id: otsukare-summer
+name:
+  ko: 오츠카레 섬머
+  en: null
+aliases:
+- 오츠카레 썸머
+- 오츠카레써머
+- おつかれSummer
+- 수고했어 여름
+- 할카리
+kind: format
+origin:
+  region: global
+  source: 일본 듀오 HALCALI 'おつかれSummer'(2003), 틱톡 재조명으로 22년 만에 공식 MV 공개
+  note: 나온 지 22년이 지나서야 공식 뮤직비디오가 생겼고, 국내에서는 아이돌과 유명인도 챌린지에 참여했다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/153
+fetch:
+  query:
+  - 오츠카레 섬머
+  urls:
+  - url: https://www.youtube.com/watch?v=ViFHruS6oO8
+    start: '0:07.0'
+    end: '0:19.0'
+    note: FOR LIFE MUSIC ENTERTAINMENT(공식) — HALCALI 'おつかれSUMMER' 공식 MV.
+  - url: https://www.youtube.com/watch?v=IzoyvUQYCCg
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=bOxGYf2ch3Q
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=ofWoNDkLqac
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=a0g2xZMQGIY
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=O-Ubkx-KuDY
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: '''수고했어, 여름'' 후렴에 맞춰 추는 여름 챌린지'
+explain: HALCALI라는 일본 여성 듀오의 2003년 곡 'おつかれSummer'가 틱톡에서 다시 뜨며 생긴 챌린지다. 후렴에 맞춰 춤추거나 입 모양을 맞춘다. 여름이 끝나 갈 무렵이나 하던 일을
+  마무리하는 날을 남길 때 쓴다.
+meaning_en: A summer dance challenge to a chorus that says 'good work, summer'
+emotion:
+- 아련
+- 여름
+use_when:
+- 여름방학 마지막 날 해 지는 하늘을 보며 아쉬울 때
+- 성수기가 끝난 해변에서 올여름을 돌아볼 때
+- 여름 알바를 마치고 마지막 퇴근을 할 때
+- 여름 동안 찍은 사진을 모아 마무리 영상을 만들 때
+use_when_en:
+- When you feel wistful watching the sunset on the last day of summer break
+- Looking back on the summer from a beach after peak season
+- Clocking out for the last time from a summer job
+- Putting your summer photos into a wrap-up video
+avoid:
+- 곡 원본을 길게 깔기(음원 저작권)
+- 여름이 아닌 시기에 쓰기(시즌 밈)
+- 학교·공모전 제출 영상
+avoid_en:
+- Playing the original song at length (song copyright)
+- Using it outside summer (it's a seasonal meme)
+- School or contest videos
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 바다나 노을 컷을 이어 붙이다가 후렴이 시작되는 순간 춤 컷으로 바꾸고 '오츠카레 섬머' 자막을 얹는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-6
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - HALCALI(할카리)
+  works:
+  - おつかれSummer(2003)
+  - HALCALI 공식 MV
+  situations:
+  - 여름 끝
+  - 방학 끝
+  - 퇴근길
+  - 휴가 브이로그
+  - 마무리
+  - 시티팝
+  - 수고했어
+  topic:
+  - 노래
+  from:
+  - HALCALI
+  find:
+  - 수고했어 여름
+  - 일본 옛날 노래
+  - 역주행한 노래
+  - 여름 끝날 때
+  - 일본어 노래
+  - 여름 노래
+  - 2000년대 일본 가요
+  - 이제 여름도 끝
+variants:
+- text: Otsukare SUMMER Dance Cover 🐺❤️
+  note: 쇼츠 제목, 후렴 춤을 따라 춘 영상
+  text_en: Otsukare SUMMER Dance Cover 🐺❤️
+  note_en: Shorts title for a cover of the chorus dance
+  src: https://www.youtube.com/shorts/91bqFWQQ9Us
+  best: true

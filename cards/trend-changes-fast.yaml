@@ -1,0 +1,127 @@
+id: trend-changes-fast
+name:
+  ko: 대한민국 유행 진짜 훅훅 바뀌는 듯
+  en: null
+aliases:
+- 그럼 다음은 무조건 ~겠지
+- 다음은 무조건
+kind: format
+origin:
+  region: kr
+  source: X 계정주 이미지 밈
+  year: 2026
+  who: null
+  line: 대한민국 유행 진짜 훅훅 바뀌는 듯 / 두쫀쿠 유행 끝나가니까 봄동 비빔밥 유행함 / 그럼 다음은 무조건 ~겠지
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%ec%95%8c-%ec%88%98-%ec%9e%88%eb%8f%84%eb%a1%9d-%ea%b8%b0%eb%8f%84%ed%95%b4-%eb%93%9c%eb%a6%b4%ea%b2%8c%ec%9a%94-2026%eb%85%84-3/
+fetch:
+  query:
+  - 그럼 다음은 무조건 겠지 밈
+  urls:
+  - url: https://x.com/oliveyoung/status/2032351010912682365?s=20
+    start: null
+    end: null
+    note: 시각 미확인
+  - url: https://x.com/oliveyoung/status/2032351010912682365
+    start: null
+    end: null
+    note: 올리브영 공식 X (@oliveyoung) — 문서(gogumafarm)가 이 트윗을 활용 사례로 인용하며 원 밈은 X의 한 사용자 이미지(계정주 요청으로 이미지만 인용, 계정·날짜
+      문서에 없음)라고 함 — 원본 트윗 URL은 못 찾음.
+  local: null
+meaning: 다음 유행은 내 최애라고 우기는 글 형식
+explain: '''대한민국 유행 진짜 훅훅 바뀌는 듯''으로 시작해 두쫀쿠 다음 봄동 비빔밥처럼 유행을 늘어놓는다. 마지막 ''그럼 다음은 무조건 ~겠지''에 좋아하는 작품이나 사람을 넣어 떠 주길
+  바랄 때 쓴다.'
+meaning_en: A post format wishing your favorite becomes the next trend
+emotion:
+- 희망
+- 장난
+use_when:
+- 아무도 모르는 내 최애 밴드가 다음 차례라고 우길 때
+- 우리 과 앞 떡볶이집도 이제 줄 서야 한다고 밀 때
+- 내가 혼자 하던 뜨개질이 다음 취미 열풍이길 바랄 때
+- 몇 년째 응원한 팀도 올해는 뜰 거라고 희망을 걸 때
+use_when_en:
+- When you insist your unknown favorite band is next
+- When you push your local tteokbokki shop as the next hit
+- When you hope your knitting habit becomes the next craze
+- When you believe your team will finally be trendy this year
+avoid:
+- 남의 이미지를 허락 없이 쓰기(원본은 계정주 허락)
+- 내 취향이 없는데 억지로 홍보하기
+- '''그럼 다음은 무조건 ~겠지'' 마무리 없이 쓰기'
+avoid_en:
+- Using others' images without permission (the original had the owner's OK)
+- Forcing a promo when you have no real favorite
+- Leaving off the ending 'so next it's definitely ~'
+swap:
+  keep:
+  - 그럼 다음은 무조건 ~겠지 마무리
+  change:
+  - ~ 자리 대상
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초. '유행 끝나가니까 ~ 유행함' 두 줄을 먼저 보이고 마지막 박에 '그럼 다음은 무조건 ~겠지'로 내 취향을 얹는다. 문구만 쓴다. 무음.
+  example:
+    situation: 내가 좋아하는 붕어빵 붐 바라기
+    text: 그럼 다음은 무조건 붕어빵이겠지
+    situation_en: Hoping for a boom in bungeoppang, my favorite
+    text_en: So next it's definitely bungeoppang
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-03
+risk:
+  level: mid
+  note: 원본 이미지는 계정주의 허락으로 쓰였으니 문구만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 올리브영 트윗
+  - 스토브 트윗
+  - ITZY 'THAT'S A NO NO'
+  situations:
+  - 유행
+  - 트렌드
+  - 다음 유행
+  - 붐업
+  - 덕질
+  - 팬심
+  - 기대
+  - 홍보
+  topic:
+  - 인터넷 문화
+  - 줄임말·신조어
+  - 패션·외모
+  from:
+  - 올리브영
+  find:
+  - 유행 빨리 바뀜
+  - 다음 유행 예측
+  - 다음은 무조건
+  - 유행 주기 짧음
+  - 내가 좋아하는 게 뜨길
+  - 붐 기다리는 말
+  - 트윗 이미지 형식
+  - 유행 바뀌는 속도
+variants:
+- text: 그 다음이 진짜로 있지-댓츠어노노라니
+  note: ITZY 팬이 마지막 문장을 바꾼 변형(고구마팜 기사)
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%ec%95%8c-%ec%88%98-%ec%9e%88%eb%8f%84%eb%a1%9d-%ea%b8%b0%eb%8f%84%ed%95%b4-%eb%93%9c%eb%a6%b4%ea%b2%8c%ec%9a%94-2026%eb%85%84-3/
+  text_en: So what comes next really is ITZY - That's a No No?
+  note_en: Variant by an ITZY fan changing the last line (Gogumafarm)
+- text: 봄동 비빔밥 유행 끝나가니까 버터떡 유행하고 / 버터떡 유행 끝나가니까 창억떡 유행함
+  note: 유행어를 이어서 나열한 새 버전
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%ec%95%8c-%ec%88%98-%ec%9e%88%eb%8f%84%eb%a1%9d-%ea%b8%b0%eb%8f%84%ed%95%b4-%eb%93%9c%eb%a6%b4%ea%b2%8c%ec%9a%94-2026%eb%85%84-3/
+  best: true
+  text_en: As the bomdong bibimbap fad ends, butter rice cake trends / as that ends, Changeok rice cake trends
+  note_en: New version chaining fads; article spells it "창억떡"

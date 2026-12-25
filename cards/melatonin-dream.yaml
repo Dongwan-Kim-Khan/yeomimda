@@ -1,0 +1,119 @@
+id: melatonin-dream
+name:
+  ko: 멜라토닌 먹고 꾸는 꿈 같다
+  en: null
+aliases:
+- 멜라토닌 꿈
+- melatonin dream
+- 멜라토닌 먹고 꾼 꿈 같다
+kind: line
+origin:
+  region: kr
+  source: 해외 SNS의 'melatonin dream' 경험담이 2026년 국내 드립으로 번짐
+  note: 실제 복용 효과를 설명하는 말이 아니라 인터넷식 과장이다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/119
+fetch:
+  query:
+  - 멜라토닌 먹고 꾸는 꿈 같다
+  urls: []
+  local: null
+meaning: 앞뒤 없이 기괴한 현실을 꿈에 빗댄 말
+explain: 멜라토닌을 먹고 자면 이상하게 생생한 꿈을 꾼다는 해외 경험담에서 나왔다. 국내에서는 2026년 들어 긴 문장 드립으로 퍼졌다. 현실인데 사람과 사건이 뜬금없이 이어질 때 쓴다.
+meaning_en: '''Feels like a melatonin dream'' — a surreal meme for real-life scenes that go bizarre and make no
+  sense.'
+emotion:
+- 기괴
+- 초현실
+use_when:
+- 회의하는 줄 알고 갔더니 부장님이 마술을 보여 줄 때
+- 새벽에 뜬 AI 영상의 전개를 따라갈 수 없을 때
+- 전혀 안 어울리는 두 사람이 같이 밥을 먹고 있을 때
+- 길에서 말 탄 사람이 신호를 기다리고 있을 때
+use_when_en:
+- When you show up to a meeting and the boss does magic tricks
+- When a 3am AI video makes no sense at all
+- When two totally mismatched people are sharing lunch
+- When someone on horseback waits at the traffic light
+avoid:
+- 진지한 사건·사고 영상에 붙이기
+- '''꿈 같다'' 이유가 없는 평범한 장면에 쓰기'
+- 끝없이 길게 자막 깔기(한 줄로 끝)
+avoid_en:
+- Putting it on serious incident or accident footage
+- Using it on an ordinary scene with no reason to feel 'like a dream'
+- Running the caption on and on (one line is enough)
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 이상한 장면 위에 자막을 얹고 화면을 살짝 뿌옇게 하며 소리에 울림을 준다.
+  example:
+    situation: 개강 첫 주 시간표
+    text: 멜라토닌 먹고 꾸는 꿈 같다
+    situation_en: My timetable in the first week of term
+    text_en: Feels like a melatonin dream
+tts:
+  ok: true
+  read: 멜라토닌 먹고 / 꾸는 **꿈** / 같다~
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-7
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 황당한 전개
+  - 초현실
+  - AI 영상
+  - 앞뒤 안 맞는 하루
+  - 뜬금없는 사건
+  - 꿈 같음
+  see:
+  - 꿈
+  - 잠자는 사람
+  topic:
+  - 잠
+  - 인터넷 문화
+  - 영어권 밈
+  find:
+  - 꿈같은 현실
+  - 개연성 없는 상황
+  - 기괴하게 흘러가는 장면
+  - 초현실 상황
+  - 잠들기 전 약
+  - 황당한 전개
+  - 이상한 꿈 느낌
+  - 현실이 꿈 같을 때
+variants:
+- text: 내인생뭔가 싸구려 멜라토닌먹고 꾸는 꿈같음
+  note: '디시 갤 글 제목: 자기 인생을 자조하며'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=ehxosu&no=87412
+  best: true
+  text_en: My life feels like a dream you have on cheap melatonin
+  note_en: DC Inside board title; self-mocking about one's life
+- text: 함줘랑 감자 1등 싸움 멜라토닌 먹고 꾸는 꿈 같긔
+  note: '디시 갤 글 제목: 말도 안 되는 순위 경쟁 상황에'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=happylb&no=136632
+  text_en: Hamjwo and Gamja fighting for 1st feels like a 멜라토닌 (melatonin) dream
+  note_en: DC gallery title, on an absurd ranking race
+- text: 약간 멜라토닌 먹고 꾸는 꿈? 같은 조합
+  note: '디시 갤 글 제목: 어울리지 않는 조합을 보고'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=danggo&no=106119
+  text_en: A combo kind of like a dream you have after taking melatonin?
+  note_en: DC gallery title; on seeing a mismatched combination

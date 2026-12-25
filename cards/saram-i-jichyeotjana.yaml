@@ -1,0 +1,118 @@
+id: saram-i-jichyeotjana
+name:
+  ko: 사람이 지쳤잖아
+  en: People get tired, you know
+aliases:
+- 사람이 힘들잖아
+- 사람이지쳤잖아힘들잖아괴롭잖아
+- 지쳤잖아 밈
+kind: line
+origin:
+  region: kr
+  source: 223.32의 동명 곡(2026-01-11 공개) 속 짧은 구절 → X 텍스트 밈
+  year: 2026
+  who: 트위터(X) 이용자들 / 원곡 223.32
+  line: 사람이 지쳤잖아
+  look: 문장을 띄어쓰기 없이 붙여 쓰고 '-잖아'를 이어 붙이며, 뒤에 자기 상황(공부·출근·수면·팬 활동)을 덧붙이는 텍스트 밈.
+  verified: web
+  src: https://onmeme.com/saram-i-jichyeotjana
+  src2: https://maily.so/trendaword/posts/32z8d311rn4
+fetch:
+  query:
+  - 사람이 지쳤잖아 밈
+  - 223.32 사람이 지쳤잖아
+  urls: []
+  local: null
+meaning: 지치고 힘들다고 과장해서 하소연하는 말
+explain: 2026년 1월에 나온 223.32의 노래 '사람이 지쳤잖아'에서 나왔다. 제목 구절을 띄어쓰기 없이 붙여 쓰거나 '~잖아'를 이어 붙이고 공부, 출근, 잠 같은 자기 사정을 덧붙인다.
+  더는 못 하겠다고 엄살 부릴 때 쓴다.
+meaning_en: An exaggerated 'a person gets worn out, you know'
+emotion:
+- 지침
+- 하소연
+- 웃김
+use_when:
+- 시험이 사흘 내리 이어진 마지막 날 책상에 엎드릴 때
+- 마감 알바를 끝냈는데 내일 오픈도 맡아 달라는 연락을 받을 때
+- 응원하는 팀이 또 역전패해서 할 말을 잃었을 때
+- 설거지를 마치고 앉자마자 빨래가 다 됐다는 알림이 울릴 때
+use_when_en:
+- When you collapse on your desk after a third day of exams
+- When you finish a closing shift and are asked to open tomorrow
+- When your team blows the lead yet again
+- When the laundry beeps just as you sit down after the dishes
+avoid:
+- 가사 전체 옮기기
+- 실제 우울을 조롱하기
+avoid_en:
+- Copying the full lyrics
+- Mocking real depression
+swap:
+  keep:
+  - 붙여 쓴 문장과 '-잖아' 연타
+  change:
+  - 뒤에 덧붙이는 사정(공부·수면 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 축 늘어진 컷에 글자를 띄어쓰기 없이 한 줄로 붙여 천천히 흘린다.
+  example:
+    situation: 기말고사 마지막 날
+    text: 사람이지쳤잖아
+    situation_en: Last day of finals
+    text_en: 사람이지쳤잖아 (people get tired, you know)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-03
+risk:
+  level: mid
+  note: 원곡은 가수의 저작물이라 곡명 구절만 자막으로 쓰세요. 노래와 가사는 옮겨 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - '223.32'
+  works:
+  - 사람이 지쳤잖아(223.32)
+  situations:
+  - 피로
+  - 하소연
+  - 공부
+  - 출근
+  - 마감
+  topic:
+  - 줄임말·신조어
+  - 노래
+  - 인터넷 문화
+  find:
+  - 지쳤다는 하소연
+  - 힘들다고 과장
+  - 피곤하다는 호소
+  - 띄어쓰기 없는 문장
+  - 공부 출근 지침
+  - 괴롭잖아
+  - 하소연 문구
+variants:
+- text: 사람이지쳤잖아언제까지아플건데….
+  note: '디시 야구 갤 글 제목(2026-11): 부상이 길어진 선수에게'
+  src: https://gall.dcinside.com/board/view/?id=baseball_new13&no=2797749
+  best: true
+  text_en: People get tired, you know; how long are you going to be hurt….
+  note_en: DC baseball gallery title (2026-11), to a long-injured player
+- text: 사람이지쳤잖아그만해야하는거잖아
+  note: X에서 수면 상황을 덧붙인 변형(2026-03-20)
+  src: https://onmeme.com/saram-i-jichyeotjana
+  text_en: I'm worn out, you know, so it has to stop
+  note_en: X variant about sleep (Onmeme, 2026-03-20)
+- text: 첼시팬이힘들잖아지쳤잖아그만해야하잖아
+  note: '디시 첼시 갤 글 제목(2026-11): 띄어쓰기 없이 몰아치는 원문 말투 그대로 응원팀 하소연'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=chel&no=4330962
+  text_en: Chelsea fans are struggling, they're exhausted, it has to stop (written with no spaces)
+  note_en: DC Chelsea gallery title (2026-11), in the original no-space style

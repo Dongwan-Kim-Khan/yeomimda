@@ -1,0 +1,165 @@
+id: mr-incredible-uncanny
+name:
+  ko: 미스터 인크레더블 언캐니
+  en: Mr. Incredible Becoming Uncanny
+aliases:
+- 인크레더블 절망
+- Becoming Canny 희망
+- Traumatized Mr. Incredible
+- People Who Don't Know vs. People Who Know
+- Mr. Incredible Becoming Uncanny
+- Evolving Meme(진화하는 밈)
+- 로버트 파 언캐니 페이즈
+- 모르는 사람 아는 사람
+- 아는 사람 모르는 사람
+kind: format
+origin:
+  region: global
+  source: '''인크레더블 2'' 컨셉아트를 StyleGAN으로 바꾼 이미지(Reddit 2020-11)'
+  note: 단계마다 무서워지는 Phase 영상 형식은 2021-09에 시작해 2021-12에 크게 유행.
+  year: 2020
+  who: 로버트 파(미스터 인크레더블)
+  line: null
+  look: 웃는 아빠 얼굴이 단계마다 흑백·왜곡되며 무서워지는 영상(Phase)
+  verified: checked
+  src: https://namu.wiki/w/Mr.%20Incredible%20Becoming%20Uncanny
+  korea_note: 한국에선 '절망/희망' 이름으로 부름, 소맥거핀·Wall Su 등 사용(문서 확인)
+  src2: null
+fetch:
+  query:
+  - Mr Incredible becoming uncanny
+  - 인크레더블 언캐니
+  urls:
+  - url: https://www.youtube.com/watch?v=tPYAiGRPk6w
+    start: '0:00.0'
+    end: '0:33.0'
+    note: '영상 버전의 원본 업로드: Know Your Meme이 ''2021-09-27 유튜브에 올라온 "mr incredible becoming uncanny"''로 기록한 바로 그 영상.'
+  local: null
+meaning: 모르면 약, 아는 게 병 / 상황이 점점 나빠짐
+explain: 〈인크레더블 2〉 컨셉아트를 StyleGAN으로 바꾼 이미지(2020년 Reddit)로, 웃던 얼굴이 단계마다 흑백으로 일그러져 무서워진다. 상황이 점점 나빠질 때 쓴다.
+meaning_en: Mr. Incredible getting creepier step by step — ignorance is bliss / things keep getting worse.
+emotion:
+- 절망
+- 공포
+- 반전
+use_when:
+- 좋았던 상황이 점점 안 좋아지는 단계 컷
+- 신나게 쓴 포트폴리오를 점검할수록 문제가 보일 때
+- 여행 계획이 하나씩 틀어지는 걸 단계별로 보여 줄 때
+- 맛집인 줄 알았는데 후기를 읽을수록 불안해질 때
+use_when_en:
+- Steps where a good situation gets worse and worse
+- When checking your portfolio reveals more flaws each time
+- When you show a trip plan unraveling step by step
+- When you read reviews and grow more uneasy about the place
+avoid:
+- 참사·사고 소재에 쓰기(한국에서 비판받은 전례)
+- 단계 구조 없이 한 장만 쓰기
+- 옛날 형식인데 새 밈처럼 소개하기
+avoid_en:
+- Disasters or accidents (it has been criticized for this in Korea)
+- A single image with no step-by-step structure
+- Introducing this old format as a new meme
+swap:
+  keep:
+  - 단계 구조
+  - 점점 왜곡
+  change:
+  - 각 단계 자막
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초. 좋은 상황→점점 나쁜 상황 단계를 1.5초 안팎 컷으로 쌓고, 마지막 컷에서 왜곡이 터지게 한다. 무음.
+  example:
+    situation: 시험 범위를 알아 갈수록
+    text: 1장만이네 → 10장? → 교재 전체?
+    situation_en: The more I learn about the exam scope
+    text_en: Just chapter 1 → 10 chapters? → the whole textbook?
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2021-12
+risk:
+  level: mid
+  note: 한국에서 참사를 소재로 쓴 영상이 비판받은 적이 있으니 소재를 조심하세요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 로버트 파(미스터 인크레더블)
+  - 대쉬 파
+  - 헬렌 파
+  - 윈스턴 데버
+  - Nathan Shipley(트위터, StyleGAN 이미지)
+  works:
+  - 인크레더블 2
+  - StyleGAN
+  - Pizza Tower(대체 유행)
+  - Trollge
+  situations:
+  - 모르면 약 아는 게 병
+  - 점점 나빠지는 상황
+  - 겉과 속이 다름
+  - 고퀄 vs 저퀄
+  - 단계별 악화
+  - 비교
+  - 학교 서류(원 유래 짤)
+  see:
+  - 아빠
+  - 웃는 얼굴
+  - 흑백 얼굴
+  topic:
+  - 애니·만화
+  - 영어권 밈
+  - 공포
+  from:
+  - 인크레더블
+  - StyleGAN
+  find:
+  - 얼굴 점점 무서워짐
+  - 웃는 얼굴 왜곡
+  - 상황 악화 단계
+  - 아는 게 병
+  - 단계별 변하는 표정
+  - 불안해지는 얼굴
+  - 언캐니 단계
+  - 밝았다가 어두워지는 얼굴
+variants:
+- text: 당신의 학교 급식(인크레더블 밈)
+  note: 유튜브 쇼츠 제목. 급식 메뉴가 나빠질수록 얼굴이 무서워지는 형식
+  src: https://www.youtube.com/shorts/NPrV-efP6T4
+  best: true
+  text_en: Your school lunch (Incredible meme)
+  note_en: Shorts title; face gets scarier as the lunch menu worsens
+- text: Rarest probabilities ever known | Mr incredible becoming uncanny
+  note: 드문 확률을 단계별로 보여 준 영상 제목
+  src: https://www.youtube.com/watch?v=9_r4mIXyb78
+  note_en: 'Video title: rare odds shown step by step'
+- text: People Who Don't Know vs. People Who Know
+  note: 겉은 멀쩡하나 속은 잔혹한 것을 '모르는 사람 vs 아는 사람'으로 비교하는 쓰임
+  src: https://namu.wiki/w/Mr.%20Incredible%20Becoming%20Uncanny
+  use: false
+- text: Mr. Incredible Becoming Canny(희망편)
+  note: 반대로 점점 좋아지는 버전
+  src: https://namu.wiki/w/Mr.%20Incredible%20Becoming%20Uncanny
+  use: false
+- text: Mr. Incredible Becoming idiot / Mr. Incredible Becoming Uncanny - disturbing facts
+  note: 파생 밈
+  src: https://namu.wiki/w/Mr.%20Incredible%20Becoming%20Uncanny
+  use: false
+- text: Mr.인크레더블이 김밥을 주문한다면? (인크레더블 밈)
+  note: 유튜브 쇼츠 제목. 김밥 주문 상황이 꼬일수록 표정이 변하는 형식
+  src: https://www.youtube.com/shorts/U2kcEOpClJ0
+  text_en: What if Mr. Incredible orders gimbap? (Incredible meme)
+  note_en: 'YouTube Shorts title: face changes as the order goes wrong'
+- text: 당신이 싸워야 하는 사람!!! (인크레더블밈 절망편)
+  note: 유튜브 쇼츠 제목. 상대가 셀수록 표정이 어두워지는 절망편
+  src: https://www.youtube.com/shorts/LpoQVUKAcPU
+  text_en: The person you have to fight!!! (Incredible meme, despair edition)
+  note_en: YouTube Shorts title; the face darkens as foes get stronger

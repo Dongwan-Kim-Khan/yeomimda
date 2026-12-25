@@ -1,0 +1,126 @@
+id: jiren-dancing
+name:
+  ko: 지렌 댄스 (드래곤볼 춤)
+  en: Jiren Dancing / "I'm So In Love With You" Dragon Ball Dance
+aliases:
+- Jiren Dancing
+- I'm So In Love With You Dragon Ball Dance
+- Dragon Ball Dance
+kind: sound
+origin:
+  region: global
+  source: 2026-09 TikTok @dblgiuzman의 드래곤볼 캐릭터 춤 AI 영상 + Mthu "it's like i'm not even here"
+  year: 2026
+  who: 지렌(드래곤볼 캐릭터)
+  line: W-Wait.. the song... don't dance don't dance... i-i can't control it... NANI???
+  look: 춤추는 지렌(AI 애니메이션) 영상. 문구와 함께 사람이 같은 춤을 따라 추는 영상이 퍼졌다.
+  verified: checked
+  src: https://namu.wiki/w/Jiren%20Dancing
+  src2: https://knowyourmeme.com/memes/im-so-in-love-with-you-dragon-ball-dance-jiren-dancing
+fetch:
+  query:
+  - Jiren dancing meme
+  - 지렌 춤 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=6YxCUaOeGd0
+    start: '0:06.0'
+    end: '0:12.0'
+    note: '''jiren dance (original meme)''. 0:06부터 ''Original 9/10'' 표기와 함께 근육질 지렌이 춤추는 장면.'
+  - url: https://www.youtube.com/watch?v=DM6hQFIZCWU
+    start: null
+    end: null
+    note: 소리·AI 영상 밈.
+  local: null
+meaning: 노래가 나오면 몸이 저절로 춤추는 밈
+explain: 틱톡에 올라온 드래곤볼 캐릭터 지렌의 AI 춤 영상에 Mthu의 'it's like i'm not even here'를 붙인 것이 2026년 10월부터 퍼졌다. 추지 말라고 말려도 몸이
+  말을 안 듣는 상황이다. 특정 노래에 저절로 반응할 때 쓴다.
+meaning_en: 'Jiren dancing: a song plays and your body starts dancing even though you tell it not to.'
+emotion:
+- 신남
+- 어이없음
+- 흥얼
+use_when:
+- 도서관에서 이어폰 속 노래에 어깨가 혼자 들썩일 때
+- 알바 중 매장에 최애곡이 나와 쟁반을 든 채 흔들 때
+- 진지한 회의 중에 옆자리 벨소리가 하필 그 노래일 때
+- 청소하기 싫다던 동생이 음악을 틀자 걸레를 들고 춤출 때
+use_when_en:
+- When your shoulders move on their own to a song in the library
+- When your favorite song plays at work and you sway holding a tray
+- When a phone rings with that song in a serious meeting
+- When your sibling who hates cleaning starts dancing with the mop
+avoid:
+- 원곡을 길게 그대로 깔기
+- 타인 춤 영상을 허락 없이 가져오기
+avoid_en:
+- Playing the original song for long as is
+- Taking other people's dance videos without permission
+swap:
+  keep:
+  - 지렌이 춤추는 구도
+  - 위에 붙이는 영어 자막 형식
+  change:
+  - 춤추게 만드는 노래·상황
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 말리는 영어 문구를 자막으로 먼저 띄우고, 박이 터지는 컷부터 몸이 흔들리게 붙인다.
+  example:
+    situation: 시험 끝나는 종이 울리자 내 몸
+    text: (지렌 춤)
+    situation_en: My body when the end-of-exam bell rings
+    text_en: (Jiren dance)
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-10
+risk:
+  level: high
+  note: 드래곤볼 캐릭터와 원곡 음원에는 권리자가 있어요. 가사를 길게 옮겨 쓰지 마세요. AI 애니메이션은 출처 계정이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 지렌
+  - 손오공
+  works:
+  - 드래곤볼
+  situations:
+  - 춤
+  - 챌린지
+  - 노래 때문에 몸이 반응
+  - 숏폼
+  see:
+  - 지렌
+  - 손오공
+  - 춤
+  topic:
+  - 애니·만화
+  - 춤
+  - 틱톡 챌린지
+  from:
+  - 드래곤볼
+  find:
+  - 애니 캐릭터가 춤
+  - 노래 나오면 춤춤
+  - 자기도 모르게 춤
+  - 드래곤볼 춤
+  - AI 애니 춤 영상
+  - 춤 참기 힘든 노래
+  - 캐릭터 댄스 챌린지
+variants:
+- text: W-Wait.. the song... don't dance don't dance... i-i can't control it... NANI???
+  note: 주로 함께 쓰이는 문구
+  src: https://namu.wiki/w/Jiren%20Dancing
+  best: true
+  note_en: 'Namuwiki: phrase usually used with it'
+- text: It's like I'm not even here X Full Power Jiren Dancing
+  note: 유튜브 리믹스 제목. 노래 제목 X 지렌 춤
+  src: https://www.youtube.com/watch?v=0U3gMXx0N3I
+  note_en: 'YouTube remix title: song title X Jiren dance'

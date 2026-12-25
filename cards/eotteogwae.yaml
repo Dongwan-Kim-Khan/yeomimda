@@ -1,0 +1,121 @@
+id: eotteogwae
+name:
+  ko: 나 게임 중인데 전화 걸면 어떠괘!!!!
+  en: Eotteogwae (what if you call while I'm gaming)
+aliases:
+- 어떠괘
+- 29시간 게임
+kind: line
+origin:
+  region: kr
+  source: '2025-09 X에서 화제가 된 대화: ''나게임중인데전화걸면어떠괘!!!!'' → ''너 하루에 29시간 게임 하는데 나 대체 언제 전화 걸어야돼'''
+  year: 2025
+  who: X 이용자
+  line: 나게임중인데전화걸면어떠괘!!!!!! / (답) 29시간 ~ 하는데 나 대체 언제 전화 걸어야 돼
+  look: null
+  verified: web
+  src: https://maily.so/trendaword/posts/g1o4kxngrve
+  src2: https://gogumafarm.kr/%ea%b7%80%ed%95%98%ea%b2%8c-%ec%9e%90%eb%9e%80-%eb%82%b4%ea%b0%80-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88%ec%9d%80-%ec%95%8c%ec%95%84%ec%95%bc-%ed%95%98%ec%a7%80-%ec%95%8a%ec%9d%84%ea%b9%8c-202/
+fetch:
+  query:
+  - 나 게임중인데 전화걸면 어떠괘
+  - 어떠괘 밈 29시간
+  urls: []
+  local: null
+meaning: 푹 빠진 일 중에 연락하지 말라는 다급한 투정
+explain: 2025년 9월 X에서 게임 중에 전화하면 어떡하느냐는 띄어쓰기 없는 문자에, 하루 29시간 게임하면 언제 전화하냐는 답이 온 대화가 화제였다. '게임' 자리에 내가 빠진 것을 넣는다.
+  덕질이나 과몰입 중임을 호들갑스럽게 알릴 때 쓴다.
+meaning_en: '''What if you call while I''m busy gaming!'': swap in your obsession.'
+emotion:
+- 다급
+- 과몰입
+- 장난
+use_when:
+- 응원 팀 9회 말 만루에 엄마 전화가 울릴 때
+- 드라마 마지막 회를 보는데 친구가 영상 통화를 걸 때
+- 수강 신청 1분 전에 택배 기사 전화가 올 때
+- 랭크 게임 마지막 한타에 조장 전화가 뜰 때
+use_when_en:
+- When mom calls with bases loaded in the ninth
+- When a friend video-calls during the finale
+- When a delivery call lands a minute before course registration
+- When the team lead rings mid final fight
+avoid:
+- 원문의 욕설 그대로 사용
+avoid_en:
+- Using the swear words from the original text as is
+swap:
+  keep:
+  - 띄어쓰기 없는 다급한 문장
+  - '''어떠괘!!!'' 끝맺음'
+  - 29시간 답장
+  change:
+  - 게임 자리의 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띄어쓰기 없는 말풍선을 화면 흔들림 없이 크게 띄우고, 다음 컷에 '29시간' 답장 말풍선을 올린다.
+  example:
+    situation: 코딩하는데 전화가 올 때
+    text: 나코딩중인데전화걸면어떠괘!!!!
+    situation_en: When the phone rings while I'm coding
+    text_en: whatifyoucallwhileimcoding!!!!
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-09
+risk:
+  level: low
+  note: 욕설이 섞인 원문 답장은 순화해서 쓰고, 원문 그대로는 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 과몰입
+  - 덕질
+  - 게임
+  - 전화
+  - 다급
+  - 시간 과장
+  see:
+  - 전화
+  - 휴대폰
+  topic:
+  - 게임
+  - 친구
+  - 스마트폰·메신저
+  - 말투·대사
+  find:
+  - 띄어쓰기 없는 문자
+  - 다급한 말투
+  - 게임 중인데 전화
+  - 29시간 과장
+  - 급하게 보낸 카톡
+  - 답장 개그
+  - 덕질 중에 전화
+  - 시험 중에 전화
+variants:
+- text: 나트워드보는데전화걸면어떠괘!!!
+  note: 뉴스레터 트렌드어워드에 독자가 보낸 문장
+  src: https://maily.so/trendaword/posts/g1o4kxngrve
+  best: true
+  text_en: What if you call while I'm reading 트워드!!!
+  note_en: Reader's sentence in the Trend A Word newsletter's usage section
+- text: 나직캠보는데전화걸면어떠괘!!!
+  note: 뉴스레터 트렌드어워드 431호에 실린 예
+  src: https://maily.so/trendaword/posts/g1o4kxngrve
+  text_en: WhatIfYouCallWhileImWatchingAFancam!!!
+  note_en: Usage example from newsletter Trend A Word no. 431
+- text: 나위즈덕후보는중인데전화걸면어떠괘!!!!!!!!!!!
+  note: kt wiz 구단 유튜브 '위즈덕후' 영상 제목
+  src: https://gogumafarm.kr/%ea%b7%80%ed%95%98%ea%b2%8c-%ec%9e%90%eb%9e%80-%eb%82%b4%ea%b0%80-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88%ec%9d%80-%ec%95%8c%ec%95%84%ec%95%bc-%ed%95%98%ec%a7%80-%ec%95%8a%ec%9d%84%ea%b9%8c-202/
+  text_en: WhatIfYouCallWhileImWatchingWizDeokhu!!!!!!!!!!!
+  note_en: title of kt wiz's 'Wiz Deokhu' YouTube video

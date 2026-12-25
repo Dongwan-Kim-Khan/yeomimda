@@ -1,0 +1,140 @@
+id: bureopjiga-anha
+name:
+  ko: 부럽지가 않어
+  en: I'm not jealous
+aliases:
+- 장기하 부럽지가 않어
+- 부럽지가 않어 장기하
+- 부럽지가 않어 챌린지
+- 부럽지가 않어 사투리 버전
+- 공중부양 타이틀
+kind: sound
+origin:
+  region: kr
+  source: 장기하 EP '공중부양' 타이틀곡(2022-02-22 발매)
+  year: 2022
+  who: 장기하
+  line: 나는 부럽지가 않어
+  look: 뮤직비디오 속 장기하의 무심한 표정·춤, 사투리·직업별 패러디 버전이 많음
+  verified: checked
+  src: https://namu.wiki/w/%EB%B6%80%EB%9F%BD%EC%A7%80%EA%B0%80%20%EC%95%8A%EC%96%B4
+  src2: null
+fetch:
+  query:
+  - 장기하 부럽지가 않어 뮤직비디오
+  - 부럽지가 않어 패러디
+  urls:
+  - url: https://www.youtube.com/watch?v=Lvz60xNxszc
+    start: 16.7
+    end: 20.0
+    note: MOrecords(공식) — 공식 MV의 첫 후렴 자막 구간(16.7~20.0초, 자동자막 기준).
+  local: null
+meaning: 남이 자랑해도 하나도 안 부럽다고 능청스럽게 넘기는 노래
+explain: 장기하의 EP '공중부양' 타이틀곡. 남이 자랑해도 하나도 안 부럽다고 능청스럽게 넘기는 노래로, 질투를 숨기며 안 부러운 척할 때 쓴다.
+meaning_en: '''I''m not jealous'' — a song about cheekily brushing off someone''s bragging as not enviable at all.'
+emotion:
+- 능청
+- 허세
+- 여유
+use_when:
+- 자랑하는 친구에게 안 부러운 척하는 장면
+- 질투를 숨기는 컷
+- 친구가 해외여행을 자랑해도 안 부러운 척할 때
+- 동기의 취업 소식에 쿨한 척 넘길 때
+- 친구가 새 아이폰을 자랑해도 내 폰이 좋다고 버틸 때
+use_when_en:
+- Pretending not to envy a friend who's bragging
+- Hiding your jealousy
+- When a friend brags about a trip abroad and you pretend not to be jealous
+- When you play it cool about a classmate's job offer
+- When a friend flaunts a new iPhone and you insist your own is fine
+avoid:
+- 가사를 자막으로 옮겨 적기(가사 저작권)
+- 진짜 질투·우울이 보이는 장면에 비꼬듯 쓰기
+- 음악·뮤직비디오 저작권을 확인하지 않고 공모전·광고에 쓰기
+avoid_en:
+- Copying the lyrics into captions (lyric copyright)
+- Using it sarcastically where real jealousy or gloom shows
+- Contest entries or paid ads (music and video copyright)
+swap:
+  keep:
+  - 무심한 말투와 박자
+  change:
+  - 자랑하는 대상 자막
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 친구가 자랑하는 컷에 곡 시작점을 맞추고, 무심한 표정 컷을 박에 맞춰 붙인다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 음악과 뮤직비디오에 저작권이 있으니 가사를 길게 옮겨 쓰지 마세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 장기하
+  - 이용진
+  - 이덕화
+  - 정은지
+  - 정국
+  - 고우림
+  works:
+  - 장기하 EP 공중부양
+  - 유희열의 스케치북
+  - 이제 만나러 갑니다
+  situations:
+  - 자랑
+  - 질투
+  - 허세
+  - 능청
+  - 남이 가진 것
+  - 돈 자랑
+  - 부러움
+  - 괜찮은 척
+  see:
+  - 남자
+  - 무표정
+  - 춤
+  - 뮤직비디오
+  topic:
+  - 노래
+  - 춤
+  - 틱톡 챌린지
+  from:
+  - 장기하
+  find:
+  - 하나도 안 부럽다
+  - 남 자랑 무시하기
+  - 능청스러운 노래
+  - 무심한 표정 춤
+  - 부럽지 않은 척
+  - 자랑해도 안 부러움
+variants:
+- text: 혼자여도 부럽지가 않어~ ‘나 혼자 생활 꿀팁’이 있으니까!
+  note: 유튜브 영상 제목, 1인 생활 꿀팁 영상에 곡을 개사해 붙임
+  src: https://www.youtube.com/watch?v=9tB7pwhTEKI
+  best: true
+  text_en: Even alone, 부럽지가 않어 (I'm not jealous)~ because I have "living-alone tips"!
+  note_en: YouTube title; song reworded for solo-living tips
+- text: 부럽지가 않어 제주·전북·충청·부산·대구·경상도·강원 사투리 ver
+  note: 지역 사투리로 부른 버전들
+  src: https://namu.wiki/w/%EB%B6%80%EB%9F%BD%EC%A7%80%EA%B0%80%20%EC%95%8A%EC%96%B4
+  use: false
+- text: 중년 ver / 애엄마 자식자랑 Ver / 직장인 ver
+  note: 패러디 목록
+  src: https://namu.wiki/w/%EB%B6%80%EB%9F%BD%EC%A7%80%EA%B0%80%20%EC%95%8A%EC%96%B4
+  use: false
+- text: 우리를 부러워하라 답가
+  note: 이제 만나러 갑니다에서 북한 선전가요 우리를 부러워하라에 대한 한국인의 답가로 언급
+  src: https://namu.wiki/w/%EB%B6%80%EB%9F%BD%EC%A7%80%EA%B0%80%20%EC%95%8A%EC%96%B4
+  use: false

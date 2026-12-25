@@ -1,0 +1,109 @@
+id: jet2-holiday
+name:
+  ko: Jet2 홀리데이
+  en: Nothing Beats a Jet2 Holiday
+aliases:
+- Nothing beats a Jet2 holiday
+- 달링 홀드 마이 핸드
+- 젯투 홀리데이
+- Darling Hold My Hand
+kind: sound
+origin:
+  region: global
+  source: 'Jet2holidays TV 광고 (배경곡: 제스 글린 〈Hold My Hand〉)'
+  year: 2024
+  who: Jet2holidays 광고 내레이션
+  line: Nothing beats a Jet2 holiday!
+  look: (소리 밈)
+  verified: checked
+  src: https://knowyourmeme.com/memes/nothing-beats-a-jet2-holiday
+  src2: https://www.meme.com/memes/nothing-beats-a-jet2-holiday
+fetch:
+  query:
+  - Nothing beats a Jet2 holiday
+  - Jet2 holiday ad
+  urls:
+  - url: https://www.youtube.com/watch?v=YQZEoZ4W0ac
+    start: '0:00.0'
+    end: '0:04.5'
+    note: '''Nothing beats a Jet2 holiday!'' 내레이션이 나오는 광고 도입부'
+  local: null
+meaning: 신나는 여행 광고 음성을 재앙·실패 영상에 얹는 반어
+explain: 영국 여행사 Jet2holidays가 2024년 유튜브에 올린 광고에 제스 글린의 〈Hold My Hand〉와 발랄한 내레이션 'Nothing beats a Jet2 holiday!'가
+  깔렸다. 틱톡 이용자들이 이 음원을 엉망진창인 여행 실패나 황당한 사고 영상에 붙여 비꼬는 놀이가 유행했다. 완벽해야 할 계획이 크게 꼬인 순간을 반어로 놀릴 때 쓴다.
+meaning_en: An upbeat British holiday ad voiceover layered ironically over chaotic travel fails and mishaps.
+emotion:
+- 반어
+- 당황
+- 웃김
+use_when:
+- 기대하고 간 해외 숙소 창문을 열었더니 바로 옆 건물 벽만 보일 때
+- 휴가 첫날 비가 쏟아져 일정이 전부 취소됐을 때
+- 야외 피크닉에서 갈매기가 내 샌드위치를 통째로 물어 갔을 때
+- 공항에 도착해서야 여권을 집에 두고 온 걸 알았을 때
+use_when_en:
+- When your hyped hotel room window opens straight onto a brick wall
+- When pouring rain cancels every plan on day one of your vacation
+- When a seagull steals your whole sandwich during a picnic
+- When you reach the airport and realize your passport is still at home
+avoid:
+- 진짜 인명 피해가 난 여행·항공 사고 영상
+- 광고·공모전에 원곡과 광고 음성을 허락 없이 쓰기
+avoid_en:
+- Real travel or aviation accidents with injuries
+- Using the commercial audio or song in ads without permission
+swap:
+  keep:
+  - 밝은 내레이션과 엉망인 화면의 대비
+  change:
+  - 배경이 되는 망한 상황
+edit:
+  layout: audio_only
+  sec: 4.5
+  audio: original
+  note: 망가지는 장면을 보여 주며 밝은 광고 음성이 치고 들어오게 컷을 맞춘다.
+  example:
+    situation: 수영장 딸린 펜션이라더니 고무 튜브만 놓여 있을 때
+    text: Nothing beats a Jet2 holiday!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2025-03
+risk:
+  level: high
+  note: 상업 광고 내레이션과 대중가요 음원이 겹쳐 저작권은 각 권리사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 제스 글린
+  works:
+  - Hold My Hand
+  situations:
+  - 여행 실패
+  - 반어
+  - 황당
+  - 실수
+  see:
+  - 비행기 탑승
+  - 리조트 수영장
+  topic:
+  - 광고
+  - 노래
+  - 영어권 밈
+  - 여행
+  - 틱톡 챌린지
+  from:
+  - Jet2holidays
+  find:
+  - 달링 홀드 마이 핸드
+  - 여행 망한 영상 브금
+  - 영국 여행사 광고 밈
+  - 젯투 광고 소리
+  - 실패 영상 신나는 노래

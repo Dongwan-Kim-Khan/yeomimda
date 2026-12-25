@@ -1,0 +1,152 @@
+id: undong-manideunda
+name:
+  ko: 운동 많이 된다 / 스트레스 많이 받을 거야
+  en: null
+aliases:
+- 김동현 밈
+- 김동현 격려 화법
+- 스트롱 스트롱
+- 대화가 된다
+- 자기 전에 생각 많이 날 거야
+- 큰 경험이다 큰 경험이다
+- 매미킴 멘트 모음
+- 그런 스트레스도 필요해
+kind: line
+origin:
+  region: kr
+  source: 전 UFC 파이터 김동현 유튜브 '매미킴'(스파링 훈련)
+  year: 2025
+  who: 김동현
+  line: 운동 많이 된다… 오늘 스트레스 많이 받을 거야 / 스트롱 스트롱 / 대화가 된다 / 오늘 자기 전에 생각 많이 날 거야
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EA%B9%80%EB%8F%99%ED%98%84(1981)
+  src2: https://gogumafarm.kr/%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ec%95%8c%eb%a0%a4-%eb%8b%ac%eb%9e%ac%ec%a7%80-2026%eb%85%84-1%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+fetch:
+  query:
+  - 김동현 운동 많이 된다
+  - 매미킴 스트롱 스트롱
+  urls:
+  - url: https://www.youtube.com/watch?v=Y12ZQzh12Rw
+    start: '0:57.5'
+    end: '1:08.0'
+    note: 483초(2026-01-21) '김동현 "운동 많이 된다" 모음집'(팬 편집).
+  - url: https://youtu.be/Y12ZQzh12Rw
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 힘든 일을 담담하게 예고하는 김동현 말투
+explain: 전 UFC 선수 김동현이 유튜브 '매미킴'에서 스파링하며 하던 말들이다. 혼나는 상황도 '운동 많이 된다', '스트레스 많이 받을 거야'라고 차분히 말해 웃기다. 고생길이 뻔한 사람을
+  격려하듯 놀릴 때 쓴다.
+meaning_en: Calmly announcing hardship, Kim Dong-hyun style
+emotion:
+- 담담함
+- 체념
+- 응원
+use_when:
+- 신입 알바에게 크리스마스 근무표를 건네줄 때
+- 조카 셋을 하루 동안 맡게 된 친구를 배웅할 때
+- 헬스장에 처음 간 친구가 하체 운동부터 시작할 때
+- 팀플에서 연락 안 되는 조원과 같은 조가 된 친구를 위로할 때
+use_when_en:
+- When you hand a rookie the Christmas shift schedule
+- When a friend goes off to babysit three kids
+- When a gym newbie starts with leg day
+- When a friend gets the teammate who never replies
+avoid:
+- 진짜 학대·고문처럼 읽히게 쓰기
+- 유튜브 원본 소리를 그대로 쓰기(저작권)
+- 담담하고 반복적인 말투를 빼고 쓰기
+avoid_en:
+- Using it so it reads like real abuse or torture
+- Using the original YouTube audio as is (copyright)
+- Dropping the calm, repetitive way of speaking
+swap:
+  keep:
+  - 담담하고 반복적인 말투
+  change:
+  - '''○○ 많이 된다'' 낱말'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 쉬운 척 시련을 예고하는 컷 직전에 '운동 많이 된다…'를 담담하게 얹는다. 무음.
+  example:
+    situation: 기말 3개 하루에
+    text: 공부 많이 된다… 오늘 스트레스 많이 받을 거야
+    situation_en: Three finals in one day
+    text_en: Good studying… you'll get a lot of stress today
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2026-01
+risk:
+  level: mid
+  note: 유튜브 원본 소리를 쓰면 저작권 문제가 있지만, 문구는 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김동현
+  - 안드레
+  works:
+  - 매미킴(유튜브)
+  - UFC
+  - '피지컬: 100 언더그라운드/아시아'
+  situations:
+  - 힘든 훈련
+  - 공부
+  - 시험
+  - 스파링
+  - 격려
+  - 담담함
+  - 야근
+  - 스트레스
+  see:
+  - 격투기 선수
+  topic:
+  - 스포츠
+  - 유튜버·스트리머
+  - 말투·대사
+  from:
+  - UFC
+  - 피지컬 100
+  find:
+  - 힘든 상황 담담
+  - 격려처럼 들리는 말
+  - 김동현 화법
+  - 스트레스 받을 거야
+  - 운동 된다는 말
+  - 담담하게 겁줌
+  - 웃긴 위로
+  - 격투기 해설
+variants:
+- text: 스트레스 많이 받겠다 / 이런 스트레스도 필요하다 / 근데 스트레스 있어야 돼
+  note: 같은 말투의 문장들
+  src: https://namu.wiki/w/김동현(1981)
+  use: false
+- text: 대화가 된다/안 된다 · 스트롱 스트롱 · 굿 파트너 · 오늘 자기 전에 생각 많이 날 거야
+  note: 같은 말투의 문장들
+  src: https://namu.wiki/w/김동현(1981)
+  use: false
+- text: 상대 ○○○(ufc) 급이다 / 여기서 제일 잘하는 사람이야
+  note: 같은 말투의 문장들
+  src: https://namu.wiki/w/김동현(1981)
+  use: false
+- text: 공부 많이 된다 이거
+  note: 듀오링고 브랜드 계정이 이 밈으로 올린 문구(고구마팜 기사)
+  src: https://gogumafarm.kr/%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ec%95%8c%eb%a0%a4-%eb%8b%ac%eb%9e%ac%ec%a7%80-2026%eb%85%84-1%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+  best: true
+  text_en: You get a lot of studying done with this
+  note_en: Duolingo brand account's line (Goguma Farm article)
+- text: 보훈 많이 된다 자기 전에 생각날 거야
+  note: 국가보훈부가 3.1운동 기념비 릴스 댓글로 사용(고구마팜 기사)
+  src: https://gogumafarm.kr/%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ec%95%8c%eb%a0%a4-%eb%8b%ac%eb%9e%ac%ec%a7%80-2026%eb%85%84-1%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+  text_en: Lots of 보훈 (honoring patriots); you'll think of it before bed
+  note_en: Veterans ministry's comment on a March 1st memorial reel

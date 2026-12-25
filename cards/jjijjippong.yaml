@@ -1,0 +1,102 @@
+id: jjijjippong
+name:
+  ko: 찌찌뽕
+  en: Jinx! (Jjijjippong)
+aliases: []
+kind: line
+origin:
+  region: kr
+  source: 전래 구전 놀이 (KBS 〈개그콘서트〉에서 이병진 활용)
+  year: null
+  who: ''
+  line: 찌찌뽕
+  look: 두 사람이 동시에 같은 말을 했을 때 웃으며 외치는 짧은 감탄사
+  verified: web
+  src: https://namu.wiki/w/%EC%B0%8C%EC%B0%8C%EB%BD%95
+  src2: https://www.a-ha.io/questions/4d0684de3cdb5db3b3f9de6230c5d651
+fetch:
+  query:
+  - 찌찌뽕
+  - 찌찌뽕 겨울왕국
+  urls: []
+  local: null
+meaning: 우연히 같은 말을 동시에 했을 때 반가움이나 장난으로 외치는 말
+explain: 정확한 유래는 알려져 있지 않지만 두 사람이 동시에 같은 말을 하면 먼저 외치는 한국 놀이 표현이다. KBS 〈개그콘서트〉에서 개그맨 이병진이 외친 뒤 유행했고, 영화 〈겨울왕국〉의 'Jinx'도
+  '찌찌뽕'으로 옮겨졌다. 생각이 똑같이 통했을 때 장난스레 쓴다.
+meaning_en: Korea's version of 'Jinx!', shouted playfully when two people accidentally say the exact same thing
+  at the same moment.
+emotion:
+- 반가움
+- 장난
+- 공감
+- 웃김
+use_when:
+- 친구와 점심 메뉴를 고르다 동시에 같은 음식 이름을 말했을 때
+- 연인과 채팅방에서 동시에 같은 이모티콘을 보냈을 때
+- 회의에서 동료와 똑같은 아이디어를 한꺼번에 꺼냈을 때
+- 가족과 TV를 보다가 같은 장면에서 똑같은 한마디를 내뱉었을 때
+use_when_en:
+- When you and a friend blurt out the exact same lunch menu at the same time
+- When you and your partner send the exact same sticker in chat simultaneously
+- When a coworker voices the exact same idea during a meeting
+- When someone in your family makes the exact same comment watching TV
+avoid:
+- 상대방이 원치 않는 신체 접촉을 장난으로 정당화할 때
+- 선후배나 위계 관계에서 강요하는 술자리·단체 놀이
+avoid_en:
+- Using it to excuse unwanted physical contact
+- Forcing it in hierarchical drinking games or hazing
+swap:
+  keep:
+  - 동시에 같은 말이 나온 순간 외치는 리듬
+  change:
+  - 겹친 말이나 반응 방식(말로만 외치기·하이파이브 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 두 사람의 대사가 겹치는 순간 화면을 정지하고 가벼운 효과음과 함께 띄운다.
+  example:
+    situation: '''배고프다''를 친구랑 정확히 동시에 외쳤을 때'
+    text: 오 찌찌뽕!
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 누구나 아는 옛 놀이 말이라 말로 쓰는 데는 저작권 걱정이 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이병진
+  works:
+  - 개그콘서트
+  - 겨울왕국
+  situations:
+  - 동시 발언
+  - 마음이 통함
+  - 친구 장난
+  see:
+  - 자막
+  - 말풍선
+  topic:
+  - 코미디
+  - 말투·대사
+  - 친구
+  from:
+  - 개그콘서트
+  - 겨울왕국
+  find:
+  - 동시에 같은 말 할 때 외치는 말
+  - 한국판 징스
+  - 겨울왕국 Jinx 번역
+  - 뽕찌찌

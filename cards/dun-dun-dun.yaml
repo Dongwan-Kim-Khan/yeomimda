@@ -1,0 +1,121 @@
+id: dun-dun-dun
+name:
+  ko: 던 던 던(드라마 충격 스팅어)
+  en: Dun dun dun
+aliases:
+- Law & Order dun dun
+- The Clang
+- chung chung
+- 던던
+- dun dun
+kind: sound
+origin:
+  region: global
+  source: '''Dun dun duuun!'' 3화음 충격 스팅어, 가장 흔한 녹음은 1984 Dick Walter ''Shock Horror (A)''(위키백과·Know Your Meme)'
+  note: Law & Order의 'dun dun'(The Clang, 마이크 포스트 작곡)은 다른 소리.
+  year: null
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://en.wikipedia.org/wiki/Dun_dun_duuun!
+  src2: https://www.nbc.com/nbc-insider/law-order-theme-song
+fetch:
+  query:
+  - dun dun dun sound
+  urls:
+  - url: https://www.youtube.com/watch?v=cphNpqKpKc4
+    start: '0:00.0'
+    end: '0:03.7'
+    note: 효과음 전체가 약 3.7초(YouTube 'DUN DUN DUUUUN!!! (Dramatic Sound Effect)', 2014-09-23, 비공식 효과음 업로드).
+  - url: https://www.myinstants.com/en/instant/dun-dun-duuun/
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 충격적 사실 공개 때 '던던던'
+explain: 드라마에서 충격적인 사실이 드러날 때 깔리는 세 화음의 충격 효과음. 범인을 밝히거나 성적을 확인한 직후처럼 놀라운 순간에 얹는다.
+meaning_en: The dramatic 'dun dun dun' sting when a shocking fact is revealed.
+emotion:
+- 충격
+- 반전
+use_when:
+- 충격 사실 직후 던던던
+- '''범인은…'' 자막 컷'
+- 성적 공개 화면을 새로고침한 직후 점수를 확인했을 때
+- 단톡방에서 사실 다 알고 있었다는 폭로가 나왔을 때
+- 영수증을 펼쳤더니 숨은 추가 요금이 나왔을 때
+use_when_en:
+- '''Dun dun dun'' right after a shocking fact'
+- A 'The culprit is…' caption shot
+- The moment you refresh and see your grade
+- When someone reveals in the group chat that they knew everything
+- When you unfold the receipt and find a hidden extra charge
+avoid:
+- 충격 사실이 아닌 평범한 컷에 쓰기
+- Law & Order 원 소리를 그대로 쓰기(NBC 저작)
+- 3음을 자르고 쓰기
+avoid_en:
+- Using it on an ordinary shot with no shocking fact
+- Using the original Law & Order sound as is (owned by NBC)
+- Cutting the three notes short
+swap:
+  keep:
+  - 3음
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 소리만(audio_only) 3음을 충격 자막이 뜨는 프레임에 맞춘다. 1초 안쪽, -12~-6dB.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: Law & Order 소리는 NBC 저작물이에요.
+examples: []
+updated: '2026-12-15'
+labels:
+  people:
+  - 마이크 포스트(Mike Post)
+  - 딕 울프(Dick Wolf)
+  - 댄 럭스(Danny Lux)
+  works:
+  - Law & Order
+  - 'Law & Order: SVU'
+  - SNL 2007 스케치
+  situations:
+  - 충격 사실
+  - 반전
+  - 장면 전환
+  - 수사물 패러디
+  - 범인 공개
+  - 폭로
+  - 결정적 순간
+  topic:
+  - 효과음
+  - 드라마
+  from:
+  - 로 앤 오더
+  - Law & Order
+  find:
+  - 충격 효과음
+  - 사건 터질 때 소리
+  - 범죄 드라마 소리
+  - 반전 공개 소리
+  - 던던 소리
+  - 극적인 효과음
+  - 경찰 드라마 음향
+  - 충격적인 사실 알림
+variants:
+- text: Dun dun, ding ding, chung chung, whatever the hell that thing is
+  note: 작곡가 마이크 포스트가 이 소리의 이름을 두고 농담한 말. NBC에서는 'The Clang'이라고 부름
+  src: https://www.nbc.com/nbc-insider/law-order-theme-song
+  use: false

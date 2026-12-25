@@ -1,0 +1,108 @@
+id: ibulkick
+name:
+  ko: 이불킥
+  en: Blanket kick (cringe at night)
+aliases:
+- 이불 뻥뻥 차다
+- 이불뻥
+- 이불킥 각
+kind: line
+origin:
+  region: kr
+  source: 2013년경 인터넷에서 퍼진 신조어
+  year: 2013
+  who: null
+  line: 이불 속 발길질
+  look: 침대 위에서 이불을 걷어차며 뒤척이는 장면 + "이불킥" 자막.
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%B4%EB%B6%88%ED%82%A5
+  src2: https://slangdunk.com/ko/w/ko/%EC%9D%B4%EB%B6%88%ED%82%A5
+fetch:
+  query:
+  - 이불킥 뜻
+  - 이불킥 유래
+  urls: []
+  local: null
+meaning: 창피한 기억에 누워서 이불을 걷어차는 일
+explain: '''이불''과 ''킥''을 합친 말로 2013년 무렵 인터넷에 퍼졌다. 잠자리에 누웠다가 지난 실수나 흑역사가 불쑥 떠올라 몸부림치는 것을 말한다. 뒤늦게 부끄러움이 밀려올 때 쓴다.'
+meaning_en: Kicking at your covers at night because you just remembered something embarrassing
+emotion:
+- 민망
+- 후회
+- 공감
+use_when:
+- 점원의 '맛있게 드세요'에 '네, 맛있게 드세요'라 답한 게 떠오를 때
+- 교수님을 엄마라고 부른 순간이 자기 전에 재생될 때
+- 취해서 옛 친구에게 보낸 긴 메시지를 아침에 확인했을 때
+- 손 흔든 사람이 내 뒤 사람에게 인사한 거였음을 곱씹을 때
+use_when_en:
+- When you recall answering 'enjoy your meal' back to the waiter
+- When calling your professor 'mom' replays at bedtime
+- When you read the long drunk message you sent an old friend
+- When you relive waving back at someone greeting the person behind
+avoid:
+- 남의 아픈 실수를 놀리는 용도
+avoid_en:
+- Teasing someone about their painful mistake
+swap:
+  keep:
+  - 잠자리에서 이불을 차는 행동 묘사
+  - 부끄러운 기억이 원인이라는 점
+  change:
+  - 떠오른 흑역사 내용
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 불 끈 방에 누운 컷에 낮의 실수 장면을 짧게 끼워 넣고, 이불이 솟구치는 순간 '이불킥'을 띄운다.
+  example:
+    situation: 3년 전 인스타 올린 글 발견
+    text: 이불킥
+    situation_en: Found an Instagram post from 3 years ago
+    text_en: 이불킥 (cringing in bed)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 흑역사
+  - 민망
+  - 밤
+  - 후회
+  - 자기 전
+  see:
+  - 이불
+  - 침대
+  topic:
+  - 잠
+  - 줄임말·신조어
+  - 표정 짤
+  find:
+  - 이불 걷어차기
+  - 창피한 기억 떠올림
+  - 자기 전 후회
+  - 흑역사 생각남
+  - 밤에 뒤척임
+  - 이불 뻥뻥
+  - 민망해서 발버둥
+variants:
+- text: 이불킥 각
+  note: '슬랭덩크 커뮤니티 설명: 후회스러운 언행을 두고 쓰는 말'
+  src: https://slangdunk.com/ko/w/ko/%EC%9D%B4%EB%B6%88%ED%82%A5
+  best: true
+  text_en: Total 이불킥 (cringe-in-bed) material
+  note_en: 'Slang-site note: said of words or acts you regret'

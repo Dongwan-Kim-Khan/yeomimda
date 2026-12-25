@@ -1,0 +1,114 @@
+id: yeogikkajiga-template
+name:
+  ko: 여기까지가 템플릿
+  en: Up to here is the template
+aliases:
+- 여기까지 템플릿임
+- 여기까지가 템플릿입니다
+kind: line
+origin:
+  region: kr
+  source: 인터넷 커뮤니티 댓글 문화
+  year: null
+  who: 온라인 커뮤니티
+  line: 여기까지가 템플릿임
+  look: 뻔한 글이나 그에 달리는 정형화된 댓글 흐름을 끊으며 다는 짧은 댓글
+  verified: web
+  src: https://namu.wiki/w/%ED%85%9C%ED%94%8C%EB%A6%BF
+  src2: https://arca.live/b/akendfield/163125628
+fetch:
+  query:
+  - 여기까지가 템플릿임
+  - 여기까지가 템플릿
+  urls: []
+  local: null
+meaning: 정형화된 글과 흔한 댓글 반응까지 한 세트로 묶어 끝내는 말
+explain: 단어만 바꿔 돌려 쓰는 정해진 글을 커뮤니티에서는 '템플릿'이라 부른다. 거기 달리는 뻔한 반응까지 밈이 되면서, 그 흐름 끝에 '여기까지가 템플릿임'이라고 달게 됐다. 뻔한 댓글 주고받기를
+  마무리할 때 쓴다.
+meaning_en: A meta comment used in Korean forums to declare that both a cliché copypasta post and its predictable
+  replies are part of one template.
+emotion:
+- 냉소
+- 장난
+- 웃김
+use_when:
+- 단톡방에 매일 똑같은 변명 레퍼토리가 올라왔을 때
+- 커뮤니티에 본 적 있는 전개의 썰과 뻔한 댓글이 그대로 달렸을 때
+- 친구들이 매번 같은 순서로 티격태격하다가 웃으며 마무리할 때
+- 과제나 회식 자리에서 예측 가능한 멘트가 연달아 나왔을 때
+use_when_en:
+- When the exact same excuse routine pops up in a group chat again
+- When a forum post and its replies follow a super predictable script
+- When wrapping up friends' usual back-and-forth banter with a laugh
+- When predictable lines keep repeating during a project or team dinner
+avoid:
+- 진지하게 도움을 구하는 질문 글에 장난만 이어 가는 상황
+- 특정 커뮤니티 은어에 익숙하지 않은 공식 안내·홍보 문구
+avoid_en:
+- Flooding a sincere help request with nothing but template jokes
+- Using niche forum slang in official announcements or promo copy
+swap:
+  keep:
+  - '''여기까지가 ~임''으로 흐름을 끊는 메타 선언'
+  change:
+  - '''템플릿''과 발음이 비슷한 낱말'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 대화 캡처 화면 마지막 줄 아래에 작은 댓글 모양 자막으로 붙이면 자연스럽다.
+  example:
+    situation: 친구들이 매번 같은 레퍼토리로 티격태격한 뒤 대화 끝에 붙일 때
+    text: 여기까지가 템플릿임
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: 커뮤니티에서 쓰이는 일상 말장난이라 저작권이나 권리 위험이 낮아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 댓글
+  - 클리셰
+  - 마무리
+  - 언어유희
+  see:
+  - 댓글창
+  - 텍스트
+  - 캡처
+  topic:
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 온라인 커뮤니티
+  find:
+  - 커뮤니티 복붙 글 드립
+  - 이건 무슨 템플릿임
+  - 여기까지가 템플런임
+  - 뻔한 댓글 마무리 밈
+variants:
+- text: 여기까지가 템플런임
+  note: 아카라이브 댓글에서 '템플릿'을 비슷한 발음의 낱말로 바꾼 놀이
+  src: https://arca.live/b/akendfield/163125628
+  text_en: Up to here is the Temple Run
+  note_en: Wordplay swapping 'template' with a similar-sounding word in arca.live comments.
+- text: 여기까지가 다크템플러임
+  note: 아카라이브 댓글에서 게임 유닛 이름으로 바꾼 언어유희
+  src: https://arca.live/b/akendfield/163125628
+  text_en: Up to here is the Dark Templar
+  note_en: Wordplay swapping 'template' with a game unit name in arca.live comments.
+- text: 이건또무슨템플스테이임
+  note: 아카라이브 댓글에서 '템플스테이'로 바꾼 변형
+  src: https://arca.live/b/akendfield/163125628
+  text_en: What kind of Templestay is this?
+  note_en: Wordplay swapping 'template' with 'Templestay' in arca.live comments.

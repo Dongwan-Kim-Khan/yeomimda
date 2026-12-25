@@ -1,0 +1,109 @@
+id: hanhanmiil
+name:
+  ko: 한한미일 (한 달에 한 번 한국에 가는 미친 일본인)
+  en: Hanhanmiil (the Japanese creator who visits Korea monthly)
+aliases:
+- 한한미일
+- 소야
+- soya_kr_beauty
+- 한 달에 한 번 한국에 가는 일본인
+kind: line
+origin:
+  region: kr
+  source: 일본인 뷰티 크리에이터 soya의 릴스 '月一渡韓する理由'(2026-06-04) → 트렌드어워드 657호(2026-11-16)로 재유행
+  year: 2026
+  who: 크리에이터 soya (@soya_kr_beauty)
+  line: 한 달에 한 번 한국에 가는 미친 일본인 (줄여서 한한미일)
+  look: 한국어 자막을 직접 달고 올리브영 쇼핑·피부 관리·맛집 투어를 하는 한국 여행 릴스. 자막과 배경 음원 가사가 딱 맞는 구성이 반복 시청을 부름.
+  verified: web
+  src: https://maily.so/trendaword/posts/xyowyyg8z28
+  src2: https://www.instablank.com/meme/299
+fetch:
+  query:
+  - 한한미일
+  - 한한미일 소야
+  urls: []
+  local: null
+meaning: 한국을 매달 올 만큼 진심으로 즐기는 일본인의 별명
+explain: '''한 달에 한 번 한국에 가는 미친 일본인''을 줄인 말이다. 일본인 뷰티 크리에이터 soya의 릴스가 2026년 가을 다시 화제가 되며 퍼졌다. ''미친''은 그만큼 진심이라는 감탄이라,
+  한국 맛집과 꿀템을 현지인보다 잘 아는 외국인을 치켜세울 때 쓴다.'
+meaning_en: 'Nickname: ''crazy Japanese who visits Korea once a month'' — a playful compliment for a foreigner who
+  knows Korea''s hidden gems better than locals.'
+emotion:
+- 감탄
+- 반가움
+- 칭찬
+use_when:
+- 한국 여행·교환학생 외국인 친구 소개
+- 올리브영·맛집 꿀템 장면 자막
+- '''너 거의 한한미일이다''식 칭찬'
+use_when_en:
+- Introducing a foreign traveler or exchange student friend
+- Captions for Olive Young finds or great restaurants
+- '''You''re basically a Hanhanmiil'' compliment'
+avoid:
+- 특정 인물을 알아볼 수 있게 조롱
+avoid_en:
+- Mocking a specific person in a recognizable way
+swap:
+  keep:
+  - '''한 달에 한 번 ~ 가는 ~'' 줄임말 구조'
+  change:
+  - 가는 곳(부산 등)·사람 집단
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 올리브영 바구니나 맛집 지도 컷에 '한한미일'을 크게 띄우고 바로 밑에 작게 풀어 쓴다.
+  example:
+    situation: 교환학생 친구가 서울 맛집을 더 잘 알 때
+    text: 한국인 자리 뺏기겠어, 한한미일
+    situation_en: When an exchange student knows Seoul eateries better than me
+    text_en: They'll take our spot — 한한미일 (a monthly Korea visitor)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: mid
+  note: 특정 크리에이터의 이름과 영상은 쓰지 말고 말 틀만 쓰세요. 개인 별명에서 나온 말이라 일반 명사처럼 쓰면 어색할 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - soya
+  works:
+  - Instagram @soya_kr_beauty
+  situations:
+  - 한국 여행
+  - 올리브영
+  - 맛집
+  - 외국인
+  - 칭찬
+  see:
+  - 여자
+  - 외국인
+  - 올리브영
+  - 화장품
+  - 쇼핑
+  topic:
+  - 여행
+  - 쇼핑
+  - 패션·외모
+  - 일본 밈
+  from:
+  - 인스타그램
+  find:
+  - 한국 좋아하는 일본인
+  - 올리브영 쇼핑 일본인
+  - 한국 여행 릴스
+  - 자막 맞춘 음악 영상
+  - 피부 관리 맛집 투어
+  - 외국인 한국 꿀템
+  - 한국 팬 외국인
+  - 진심으로 한국 즐기는
+variants: []

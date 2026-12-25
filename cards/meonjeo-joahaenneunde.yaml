@@ -1,0 +1,104 @@
+id: meonjeo-joahaenneunde
+name:
+  ko: 내가 먼저 좋아했는데
+  en: I Liked Them First (BSS)
+aliases:
+- BSS
+- 보쿠가 사키니 스키닷타노니
+- 박살난 순정
+kind: line
+origin:
+  region: global
+  source: 일본 서브컬처 용어 BSS (僕が先に好きだったのに)
+  year: 2015
+  who: 서브컬처·인터넷 용어
+  line: 내가 먼저 좋아했는데
+  look: 고백하지 못한 짝사랑 상대가 다른 사람과 이어진 걸 보며 혼자 씁쓸해하는 구도
+  verified: web
+  src: https://namu.wiki/w/BSS(%EC%9E%A5%EB%A5%B4)
+  src2: https://meme-radar-6eq.pages.dev/slang/bss
+fetch:
+  query:
+  - 내가 먼저 좋아했는데 BSS
+  - BSS 뜻
+  urls: []
+  local: null
+meaning: 고백도 못 한 짝사랑을 다른 사람에게 먼저 놓친 씁쓸함
+explain: 일본어 '僕が先に好きだったのに(보쿠가 사키니 스키닷타노니)'의 앞글자를 딴 'BSS'를 우리말로 옮긴 것이다. 연인을 빼앗기는 NTR과 달리 사귀지도 못한 채 지켜보다 놓친 상황을 말한다.
+  짝사랑 상대가 다른 사람과 먼저 이어졌을 때 쓴다.
+meaning_en: Korean translation of the Japanese acronym BSS ('I liked them first'), describing watching an unconfessed
+  crush end up with someone else.
+emotion:
+- 씁쓸
+- 아쉬움
+- 질투
+- 자조
+use_when:
+- 고백하려고 뜸 들이던 동아리 후배가 다른 사람과 연애를 시작했을 때
+- 짝사랑하던 사람의 프로필에 커플 사진이 올라왔을 때
+- 오래 지켜보기만 한 소꿉친구가 연애 소식을 알려 왔을 때
+- 드라마에서 먼저 좋아한 인물이 고백도 못 하고 밀려날 때
+use_when_en:
+- When a crush you never confessed to starts dating someone else
+- When your crush's profile photo suddenly becomes a couple photo
+- When a childhood friend you only watched from afar announces a relationship
+- When a drama character who loved first loses out without ever confessing
+avoid:
+- 상대에게 실제로 사귀는 듯이 집착·원망하는 심각한 연애 갈등 영상
+- 성인물 장르 용어 그대로 미성년 시청자 대상 콘텐츠에 쓰기
+avoid_en:
+- Videos encouraging obsessive resentment over someone who owes no relationship
+- Bringing adult-genre associations into kid-friendly content
+swap:
+  keep:
+  - 표현하지 못하고 먼저 놓친 억울함
+  - 사귀는 사이가 아니었다는 자조
+  change:
+  - 좋아했던 상대
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 잔잔하거나 슬픈 배경음악을 잠깐 깔고 한숨 섞인 말투의 자막으로 띄운다.
+  example:
+    situation: 고백 타이밍만 재던 사람이 사귄다는 소식을 들었을 때
+    text: 아… 내가 먼저 좋아했는데…
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 성인물 장르 이름으로도 쓰이는 말이라 쓰는 자리를 가려야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 짝사랑
+  - 실연
+  - 놓침
+  - 덕질
+  see:
+  - 텍스트
+  - 자막
+  topic:
+  - 영어권 밈
+  - 말투·대사
+  - 애니·만화
+  - 일본 밈
+  - 연애
+  from:
+  - 일본 커뮤니티
+  find:
+  - 고백 못 하고 뺏긴 짝사랑
+  - 박살난 순정
+  - NTR 말고 BSS
+  - 와따시가 사키니 스키닷타노니

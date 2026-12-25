@@ -1,0 +1,127 @@
+id: i-am-your-father
+name:
+  ko: 내가 네 아버지다 (I am your father)
+  en: I am your father (Luke, I am your father)
+aliases:
+- I Am Your Father
+- 루크 내가 네 아버지다
+- 다스 베이더 반전
+- 아임 유어 파더
+kind: line
+origin:
+  region: global
+  source: '영화 스타워즈: 제국의 역습 (1980)'
+  year: 1980
+  who: 다스 베이더 → 루크 스카이워커
+  line: 'I am your father. (자막: 내가 네 아버지다)'
+  look: 광선검 대결 중 베이더가 루크에게 반전 사실을 밝히는 장면. 패러디는 같은 구도에서 대사만 바꾼다.
+  verified: web
+  src: https://namu.wiki/w/I%20Am%20Your%20Father
+  src2: https://brunch.co.kr/@shinis/18
+fetch:
+  query:
+  - I am your father 밈
+  - 내가 네 아버지다 스타워즈
+  urls:
+  - url: https://www.youtube.com/watch?v=fz4gS9XE-XQ
+    start: null
+    end: null
+    note: 스타워즈 에피소드5 장면 팬 업로드(127초). 대사 시각은 못 잡았고 루카스필름 공식 클립은 못 찾음.
+  local: null
+meaning: 뜻밖의 정체를 밝히는 반전 대사
+explain: '1980년 영화 ''스타워즈: 제국의 역습''에서 다스 베이더가 루크에게 자기가 아버지라고 밝히는 말이다. ''내가 네 ○○다''로 바꿔 패러디한다. 믿기 힘든 정체나 관계를 터뜨릴
+  때 쓴다.'
+meaning_en: '''I am your father'' from ''The Empire Strikes Back'' (1980): the ultimate identity twist, often remixed.'
+emotion:
+- 충격
+- 반전
+- 웃김
+use_when:
+- 익명 게시판에서 다투던 상대가 옆자리 동기였을 때
+- 게임에서 매번 나를 괴롭히던 고수가 동생이었을 때
+- 마니토가 평소 제일 무뚝뚝하던 팀장이었을 때
+- 맛집 리뷰를 극찬한 사람이 알고 보니 사장 본인이었을 때
+use_when_en:
+- When your anonymous forum rival is the classmate beside you
+- When the pro who keeps beating you online is your sibling
+- When your secret Santa is the grumpiest manager
+- When the glowing review turns out to be by the owner
+avoid:
+- 스타워즈 음악·효과음 원본 사용
+avoid_en:
+- Using the original Star Wars music or sound effects
+swap:
+  keep:
+  - '''내가 네 ○○다'' 문형'
+  - 낮고 무거운 톤(자막은 짧게)
+  change:
+  - '''아버지'' 자리(반전 대상)'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 정체를 숨긴 채 뜸을 들이다가 화면을 어둡게 하고 '내가 네 ○○다'를 한 글자씩 띄운다.
+  example:
+    situation: 이번 학기 학점
+    text: 내가 네 학점이다
+    situation_en: This term's GPA
+    text_en: I am your GPA
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면·음성·테마곡의 저작권은 루카스필름과 디즈니에 있어요. 대사 자막은 괜찮아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 다스 베이더
+  - 루크 스카이워커
+  - 마크 해밀
+  works:
+  - 스타워즈
+  situations:
+  - 반전
+  - 폭로
+  - 정체
+  - 클리셰
+  - 패러디
+  see:
+  - 다스 베이더
+  - 광선검
+  - 아버지
+  topic:
+  - 영화
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 스타워즈
+  find:
+  - 내가 네 아버지다
+  - 반전 폭로
+  - 정체를 밝히는 장면
+  - 광선검 대결 중 반전
+  - 검은 갑옷 악당
+  - 알고 보니 내가 너의
+  - 충격 반전 대사
+variants:
+- text: 내가 너의 엄마다
+  note: 스타워즈 패러디 영화 썸 워즈에서 '내가 너의 아버지다' 대신 쓰인 반전
+  src: https://namu.wiki/w/I%20Am%20Your%20Father
+  best: true
+  text_en: I am your mother
+  note_en: twist in the Star Wars parody Thumb Wars
+- text: 나는 네 아버지의 형제의 조카의 사촌의 전 룸메이트다
+  note: 스페이스볼(1987) 패러디
+  src: https://namu.wiki/w/I%20Am%20Your%20Father
+  text_en: I am your father's brother's nephew's cousin's former roommate
+  note_en: Spaceballs (1987) parody

@@ -1,0 +1,120 @@
+id: wae-apeun-sangcheo
+name:
+  ko: 왜 또 아픈 상처에 소금을 뿌리십니까
+  en: Why rub salt in an old wound again?
+aliases:
+- 왜 아픈 상처에 소금을 뿌리십니까
+- 낭만어부
+kind: scene
+origin:
+  region: kr
+  source: 다큐멘터리 3일 (KBS) 415화
+  year: 2015
+  who: 문어잡이 배 선장
+  line: 왜 또 아픈 상처에 소금을 뿌리십니까
+  look: 구명조끼를 입은 문어잡이 배 선장이 배 위에서 고개를 돌리며 담담하게 답하는 인터뷰 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%99%9C%20%EB%98%90%20%EC%95%84%ED%94%88%20%EC%83%81%EC%B2%98%EC%97%90%20%EC%86%8C%EA%B8%88%EC%9D%84%20%EB%BF%8C%EB%A6%AC%EC%8B%AD%EB%8B%88%EA%B9%8C
+  src2: https://www.univ20.com/Twenties/Detail/4761
+fetch:
+  query:
+  - 다큐멘터리 3일 낭만어부 왜 또 아픈 상처에 소금을 뿌리십니까
+  - KBS 다큐3일 415화 낭만어부
+  urls:
+  - url: https://www.youtube.com/watch?v=Agis2jlOLwk
+    start: '1:24.9'
+    end: '1:28.3'
+    note: KBS광주 — 선장이 PD의 꿈 질문에 '왜 또 아픈 상처에 소금을 뿌리십니까'라고 답하는 장면
+  local: null
+meaning: 못 이룬 꿈이나 아픈 기억을 건드릴 때 쓰는 묵직한 대답
+explain: 2015년 8월 KBS 〈다큐멘터리 3일〉 415화에서 PD가 어릴 적 꿈을 묻자 문어잡이 배 선장이 이렇게 답하며 국문학과를 가고 싶었다고 했다. 이어 시를 읊어 '낭만어부'로 불리게
+  됐다. 아픈 기억이나 흑역사를 건드리는 질문에 일부러 비장하게 받아칠 때 쓴다.
+meaning_en: A poignant yet memeable reply from a fisherman on KBS Documentary 3 Days when asked about his unrealized
+  childhood dream.
+emotion:
+- 아련함
+- 체념
+- 낭만
+- 웃김
+use_when:
+- 명절에 친척이 취업이나 졸업 계획을 갑자기 물어볼 때
+- 동기들과 얘기하다가 재수·휴학 시절의 쓰라린 기억이 소환됐을 때
+- 친구에게 옛날 연애 흑역사를 들춰 놀림받을 때
+- 직장 상사가 이번 달 적금이나 성과급 이야기를 꺼냈을 때
+use_when_en:
+- When relatives suddenly ask about your job hunt or graduation plans at a family gathering
+- When classmates bring up painful memories from exam retakes or a leave of absence
+- When friends tease you about an embarrassing past breakup
+- When someone brings up your empty savings or missed bonus at work
+avoid:
+- 실제 큰 사고나 상실로 슬퍼하는 사람에게 장난으로 쓰기
+- 이미 힘든 일을 겪고 있는 사람에게 장난스럽게 건네기
+avoid_en:
+- Joking with someone grieving a real loss or tragedy
+- Saying it lightly to someone currently going through real hardship
+swap:
+  keep:
+  - 차분하고 진지한 하오체 말투
+  - '''상처에 소금을 뿌리십니까'' 리듬'
+  change:
+  - 질문하는 상대와 건드려진 주제
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 질문 자막 뒤 0.5초 정적을 두고 진지한 다큐 인터뷰처럼 붙이면 대비가 잘 산다.
+  example:
+    situation: 개강 첫 주에 동기한테 '방학 때 뭐 했어?'라는 질문을 들었을 때
+    text: 왜 또 아픈 상처에 소금을 뿌리십니까
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: KBS 방송 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 다큐멘터리 3일
+  situations:
+  - 흑역사
+  - 질문
+  - 체념
+  - 낭만
+  - 뼈맞음
+  see:
+  - 어부
+  - 바다
+  - 인터뷰
+  - 중년 남자
+  topic:
+  - 예능
+  - 말투·대사
+  from:
+  - 다큐멘터리 3일
+  find:
+  - 낭만어부 국문학과 인터뷰
+  - 어릴 적 꿈이 뭐냐고 물었을 때 선장
+  - 다큐3일 시 읊는 어부
+  - 한 잔은 이미 초라해진 나를 위하여
+  - 아픈 기억 건드렸을 때 짤
+variants:
+- text: 왜 또 아픈 상처에 소금을 뿌리십니까, '대학생'에게도 '그해 9월'은 있었습니다
+  note: 대학내일20대연구소 기사 제목
+  src: https://www.univ20.com/Twenties/Detail/4761
+  text_en: Why rub salt in an old wound again — college students also had 'that September'
+  note_en: Headline of a Univ20 article
+- text: “왜 또 아픈 상처에 소금을 뿌리십니까” 이미 초라해진 나를 위한 플리
+  note: 멜론 DJ 플레이리스트 제목
+  src: https://www.melon.com/mymusic/dj/mymusicdjplaylistview_inform.htm?plylstSeq=536600180
+  text_en: '''Why rub salt in an old wound again'' — playlist for my already humbled self'
+  note_en: Melon DJ playlist title

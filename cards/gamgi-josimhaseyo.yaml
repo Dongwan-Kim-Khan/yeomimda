@@ -1,0 +1,111 @@
+id: gamgi-josimhaseyo
+name:
+  ko: 감기 조심하세요
+  en: Watch Out for Colds (Panpyrin Ad)
+aliases:
+- 판피린 감기 조심하세요
+- 감기 조심하세요 광고
+kind: sound
+origin:
+  region: kr
+  source: 동아제약 〈판피린〉 광고
+  year: null
+  who: 장유진(성우)
+  line: 감기 조심하세요~
+  look: 땡땡이 두건을 쓴 판피린 모델·인형이 약 상자를 들고 미소 지으며 인사하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%ED%8C%90%ED%94%BC%EB%A6%B0
+  src2: https://daily.hankooki.com/news/articleView.html?idxno=762292
+fetch:
+  query:
+  - 판피린 감기 조심하세요 광고
+  - 동아제약 판피린 공식 광고
+  urls:
+  - url: https://www.youtube.com/watch?v=29pxGi8PWZI
+    start: '0:01.8'
+    end: '0:05.8'
+    note: 동아제약 OFFICIAL — 2020년 판피린 종합편에서 두건을 쓴 모델이 인사하는 장면
+  local: null
+meaning: 환절기나 이별 인사마다 자동으로 떠오르는 장수 감기약 광고 문구
+explain: 1960년대 말 동아제약 감기약 〈판피린〉 광고에 들어간 문구로, 성우 장유진의 목소리와 두건 쓴 인형으로 널리 알려졌다. 박보영 등 뒤의 모델들도 같은 대사를 이어 갔다. 날씨가 갑자기
+  추워지거나 누군가를 챙겨 줄 때 광고 말투를 흉내 내며 쓴다.
+meaning_en: The iconic catchphrase of Panpyrin cold medicine ads since the late 1960s, known for its polka-dot headscarf
+  and gentle warning tone.
+emotion:
+- 다정
+- 추억
+- 따뜻함
+- 웃김
+use_when:
+- 환절기에 반팔 입고 나온 친구에게 한마디 던질 때
+- 에어컨 빵빵한 강의실·사무실에서 겉옷 챙기라고 말할 때
+- 갑자기 기온이 뚝 떨어진 날 브이로그 마무리 인사를 넣을 때
+- 땡땡이 두건을 쓰고 옛날 광고 성대모사를 할 때
+use_when_en:
+- When teasing a friend who wore short sleeves during a cold snap
+- When telling coworkers to grab a jacket in a freezing office
+- When closing a vlog on a sudden chilly day
+- When doing a retro ad impersonation in a polka-dot headscarf
+avoid:
+- 독감·고열 환자에게 의학적 조언 대신 광고 대사만 붙이기
+- 광고 목소리나 영상을 다른 약 홍보에 가져다 쓰기
+avoid_en:
+- Replacing real medical advice for severe illness with the ad line
+- Reusing the ad's voice or footage to promote another medicine
+swap:
+  keep:
+  - 끝을 살짝 올리는 다정한 억양
+  - 두건 캐릭터 이미지
+  change:
+  - 조심하라고 당부하는 상황
+edit:
+  layout: audio_only
+  sec: 4.0
+  audio: original
+  note: 영상 끝맺음 2~4초에 넣는다. 땡땡이 두건 일러스트나 약 상자 없이 목소리 억양만 흉내 내도 다 알아듣는다.
+  example:
+    situation: 갑자기 영하로 떨어진 날 등교하는 친구에게 인사할 때
+    text: 이 날씨에 반팔? 감기 조심하세요~
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 광고 음원과 영상은 동아제약의 것이라 그대로 가져다 쓸 때는 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 장유진
+  - 박보영
+  works:
+  - 판피린 광고
+  situations:
+  - 환절기
+  - 인사
+  - 안부
+  - 성대모사
+  see:
+  - 땡땡이 두건
+  - 감기약 상자
+  - 웃는 모델
+  topic:
+  - 광고
+  - 말투·대사
+  - 효과음
+  from:
+  - 판피린
+  - 동아제약
+  find:
+  - 땡땡이 두건 감기약 광고
+  - 국민 감기약 유행어
+  - 환절기 인사 짤
+  - 옛날 약 광고 목소리

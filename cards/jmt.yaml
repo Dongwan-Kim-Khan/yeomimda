@@ -1,0 +1,125 @@
+id: jmt
+name:
+  ko: 존맛(JMT, 존맛탱)
+  en: JMT
+aliases:
+- 존맛탱
+- JMTGR
+- 존맛탱구리
+- 꿀맛
+- 핵꿀맛
+kind: line
+origin:
+  region: kr
+  source: 2000년대 중반 줄임말 열풍
+  year: 2005
+  who: 커뮤니티
+  line: 존맛탱
+  look: ''
+  verified: web
+  src: https://namu.wiki/w/%EC%A1%B4%EB%A7%9B
+fetch:
+  query:
+  - 존맛탱 유래
+  urls: []
+  local: null
+meaning: 엄청 맛있다
+explain: '''존나 맛있다''를 줄인 ''존맛탱''을 알파벳으로 쓴 말로 아주 맛있다는 뜻. 2000년대 중반 줄임말 열풍 때 생겼고, 음식 먹는 장면 자막에 붙인다.'
+meaning_en: Super delicious (slangy 'damn tasty').
+emotion:
+- 감탄
+- 식욕
+use_when:
+- 음식 먹는 장면 자막
+- 첫 입에 눈이 번쩍 뜨이는 라면을 먹을 때
+- 시험 끝나고 먹는 삼겹살이 유독 맛있을 때
+- 편의점 신상 디저트가 기대 이상으로 맛있을 때
+use_when_en:
+- Captions on eating scenes
+- When the first bite of ramen makes your eyes pop
+- When post-exam pork belly tastes extra good
+- When a new convenience store dessert beats expectations
+avoid:
+- 공식·어린이·학교 자리에 쓰기('존나' 어원 비속어)
+- 음식이 맛없는데 반어 없이 쓰기
+avoid_en:
+- Formal, children's or school settings (it comes from a vulgar word)
+- Using it without irony when the food tastes bad
+swap:
+  keep:
+  - 단어
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 음식 먹는 컷에 문구만 박에 맞춰. 소리 없음. 어원이 비속어라 공식 매체엔 쓰지 않는다.
+  example:
+    situation: 학교 앞 새로 생긴 떡볶이
+    text: 존맛탱
+    situation_en: New tteokbokki place near campus
+    text_en: 존맛탱 (super tasty)
+tts:
+  ok: true
+  read: '**존맛탱**~'
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: '''존나''에서 나온 비속어라 방송 자막에도 쓰이지만 공식 매체에서는 조심하세요.'
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 광희
+  - 이미주
+  - 박정수
+  works:
+  - 와썹맨(노량진 JMT 음식, 2019-01)
+  - 괄도네넴띤(팔도 2019-02)
+  - 놀면 뭐하니? 가상 회사 JMT
+  - 라디오스타
+  - 네고왕
+  - 마이 리틀 텔레비전 V2
+  situations:
+  - 음식
+  - 맛집
+  - 먹방
+  - 맛있다
+  - 광고
+  - 방송
+  - 칭찬
+  topic:
+  - 줄임말·신조어
+  - 음식
+  - 말투·대사
+  find:
+  - 엄청 맛있다
+  - 맛있을 때 쓰는 말
+  - 존맛탱
+  - 맛집 후기 말투
+  - 음식 사진 자막
+  - 먹방 줄임말
+  - 맛 평가
+variants:
+- text: '오른손으로 비비고~ 왼손으로 비비고~ #JMT'
+  note: 팔도 비빔면 35주년 괄도네넴띤 광고 문구(2019-02)
+  src: https://namu.wiki/w/%EC%A1%B4%EB%A7%9B
+  best: true
+  text_en: 'Mix with your right hand~ mix with your left hand~ #JMT (super tasty)'
+  note_en: Paldo Bibim Men 35th-anniversary ad copy (2019-02)
+- text: JMT! 여러분 이게 뭔지 아시죠? '존.맛.탱'이래요
+  note: MBN 오늘도 배우다 제작발표회에서 배우 박정수가 한 말
+  src: https://namu.wiki/w/%EC%A1%B4%EB%A7%9B
+  text_en: JMT! You all know what this is, right? They say it's '존.맛.탱' (super tasty)
+  note_en: Said by actress Park Jung-soo at an MBN show press event
+- text: JMTGR(존맛탱구리)
+  note: 억지 밈 취급, 거의 안 쓰임
+  src: https://namu.wiki/w/%EC%A1%B4%EB%A7%9B
+  use: false

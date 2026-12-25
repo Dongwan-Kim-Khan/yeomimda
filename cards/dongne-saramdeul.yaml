@@ -1,0 +1,108 @@
+id: dongne-saramdeul
+name:
+  ko: 동네 사람들 (제주 사투리)
+  en: Jeju Dialect News Clip ('Dongne Saramdeul')
+aliases:
+- 동네 사람들
+- 이 셋동네 사름들
+- 제주도 찐 사투리
+kind: scene
+origin:
+  region: kr
+  source: JTBC 뉴스 태풍 마이삭 제주도 현장 인터뷰 (2020)
+  year: 2020
+  who: 제주도 지역 주민(할머니)
+  line: 밝도록 잠 한잠들 안 잣수다, 이 셋동네 사름들.
+  look: 태풍 피해를 입은 제주 주민이 진한 방언으로 빠르게 인터뷰하는 뉴스 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%A0%9C%EC%A3%BC%EB%8F%84%20%EC%B0%90%20%EC%82%AC%ED%88%AC%EB%A6%AC
+  src2: https://www.newsnjeju.com/news/articleView.html?idxno=84831
+fetch:
+  query:
+  - 제주도 찐 사투리
+  - 제주도 할머니 동네 사람들
+  urls:
+  - url: https://www.youtube.com/watch?v=MySipIsyGtg
+    start: '1:02.8'
+    end: '1:13.6'
+    note: JTBC News — 태풍 마이삭 뉴스의 제주 주민 사투리 인터뷰
+  local: null
+meaning: 알아듣기 힘든 제주 방언이 힙합 랩처럼 들려 퍼진 인터뷰 밈
+explain: 2020년 태풍 마이삭 때 JTBC 뉴스에 나온 제주 주민의 인터뷰가 자막 없이는 알아듣기 힘든 방언과 리듬감으로 화제가 됐다. 랩처럼 들린다며 비트를 입힌 영상과 패러디가 이어졌다.
+  찰진 사투리나 속사포 말투를 재미있게 살릴 때 쓴다.
+meaning_en: A 2020 JTBC News typhoon interview went viral because the speaker's thick Jeju dialect sounded like
+  rapid-fire hip-hop lyrics ending in 'people of this neighborhood.'
+emotion:
+- 신기함
+- 유쾌함
+- 리듬감
+use_when:
+- 지방 출신 친구가 흥분해서 사투리 속사포를 쏟아낼 때
+- 외국어처럼 전혀 안 들리는 전문 용어나 방언을 웃기게 소개할 때
+- 밤새 잠 못 자고 과제나 일을 마무리한 피곤한 아침을 묘사할 때
+- 리믹스나 비트 위에 사투리 대사를 얹어 숏폼을 만들 때
+use_when_en:
+- When a friend gets excited and unleashes rapid-fire regional dialect
+- When joking about jargon or dialect that sounds like a foreign language
+- When describing an all-nighter where nobody in the group slept a wink
+- When putting a snappy regional quote over a hip-hop beat for a short
+avoid:
+- 제주 방언 사용자나 지역 주민을 비하하는 맥락
+- 태풍 피해 상황을 웃음거리로 삼기
+- 방송사 허락 없이 뉴스 원본 영상을 그대로 다시 올리기
+avoid_en:
+- Mocking Jeju dialect speakers or local residents
+- Making fun of the typhoon damage itself
+- Re-uploading the original news clip without the broadcaster's permission
+swap:
+  keep:
+  - 빠른 사투리 리듬과 '동네 사람들' 마무리
+  change:
+  - 앞부분에 얹는 상황이나 비트
+edit:
+  layout: hero
+  sec: 8
+  audio: original
+  note: 뉴스 원본 영상은 그대로 쓰지 말고, 직접 읽어 녹음하거나 자막 중심으로 만든다.
+  example:
+    situation: 팀플 때문에 동아리방에서 다 같이 밤샜을 때
+    text: 밝도록 잠 한잠들 안 잤수다, 이 동네 사람들
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 실존 일반인의 뉴스 인터뷰예요. 얼굴이 나온 화면 대신 말투만 빌려 쓰는 편이 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - JTBC 뉴스룸
+  situations:
+  - 사투리
+  - 속사포
+  - 밤샘
+  - 리믹스
+  see:
+  - 뉴스 인터뷰
+  - 태풍 현장
+  - 할머니
+  topic:
+  - 뉴스
+  - 말투·대사
+  - 유튜버·스트리머
+  from:
+  - JTBC 뉴스
+  find:
+  - 알아 들을 수 없는 제주도 사투리
+  - 태풍 마이삭 할머니 인터뷰
+  - 외국 힙합 같은 제주어
+  - 잠 한잠 안 잤다 제주어

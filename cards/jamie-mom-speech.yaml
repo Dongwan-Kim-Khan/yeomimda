@@ -1,0 +1,126 @@
+id: jamie-mom-speech
+name:
+  ko: 제이미맘 말투
+  en: Jamie-mom speech (Daechi-dong mom parody)
+aliases:
+- 제이미맘
+- 대치맘 말투
+- 휴먼다큐 자식이 좋다
+- 제이미파파
+kind: format
+origin:
+  region: kr
+  source: 유튜브 '핫이슈지' 페이크 다큐 '휴먼다큐 자식이 좋다'(2025-02-04 첫 편) 이수지 부캐
+  year: 2025
+  who: 이수지(제이미맘 이소담)
+  line: null
+  look: 나긋한 존댓말 사이에 영어 낱말을 끼우는 연기. 자막도 점잖은 존댓말에 영어 낱말 하나를 섞어 적는다.
+  verified: checked
+  src: https://www.memenews.kr/memes/78
+  src2: https://magazine.hankyung.com/job-joy/article/202503257763d
+fetch:
+  query:
+  - 제이미맘 말투
+  - 휴먼다큐 자식이 좋다 이수지
+  urls:
+  - url: https://www.youtube.com/watch?v=1XpyBBHTRhk
+    start: '2:42.0'
+    end: '2:49.5'
+    note: 핫이슈지(공식) — 원본 채널 EP.01 차 안 인터뷰(패딩 차림). '제이미의 배변 훈련 성공해서 똥을 변기에 쌌다고 말씀을 해주시는 거거든요'라며 감격하는 대표 말투 장면(완료)
+  local: null
+meaning: 별것 아닌 일을 영재 교육처럼 포장하는 강남 엄마 말투
+explain: 개그우먼 이수지가 유튜브 '핫이슈지'의 가짜 다큐에서 연기한 '제이미맘'의 말투다. 나긋한 존댓말에 영어 낱말을 섞어 아이의 사소한 행동까지 재능이라고 치켜세운다. 별것 아닌 일을 우아하게
+  자랑하거나 변명할 때 쓴다.
+meaning_en: 'Parody of an upscale Gangnam mom''s speech: elegantly bragging about trivial things as genius feats,
+  sprinkled with English.'
+emotion:
+- 풍자
+- 웃김
+- 능청
+use_when:
+- 별것 아닌 일을 대단한 성과처럼 소개할 때
+- 시험·과제를 우아하게 합리화하는 장면
+- 교양 있는 척 자랑하는 컷
+use_when_en:
+- Presenting a small thing as a huge achievement
+- Elegantly rationalizing exams or assignments
+- Showing off while acting cultured
+avoid:
+- 특정 지역·학부모를 비하하는 쓰임
+- 원본 영상 재현
+avoid_en:
+- Putting down a specific area or its parents
+- Recreating the original video
+swap:
+  keep:
+  - 우아한 존댓말
+  - 영어 섞기
+  - 사소한 일을 영재 성취처럼 말하는 구조
+  change:
+  - 자랑하는 내용
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: null
+  example:
+    situation: 학식에서 돈까스를 골랐다는 걸 영재 성취처럼 소개
+    text: Sorry, 오늘 3교시 지각은 intentional한 선택이었답니다
+    situation_en: Presenting a cafeteria cutlet pick like a prodigy's feat
+    text_en: Sorry, being late to 3rd period today was an intentional choice
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2025-02
+risk:
+  level: high
+  note: 원본은 핫이슈지 영상이에요. 말투만 쓰고 클립이나 연기를 그대로 따라 하지 마세요. 특정 학부모나 지역을 비하하는 맥락도 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이수지
+  works:
+  - 핫이슈지
+  - 휴먼다큐 자식이 좋다
+  situations:
+  - 풍자
+  - 자랑
+  - 교양
+  - 합리화
+  - 영어 섞기
+  - 대치동
+  see:
+  - 엄마
+  - 교양 있는 여자
+  topic:
+  - 육아
+  - 코미디
+  - 유튜버·스트리머
+  from:
+  - 핫이슈지
+  - 이수지
+  find:
+  - 영어 섞인 우아한 말투
+  - 대치동 엄마 말투
+  - 영재 자랑하는 엄마
+  - 교양 있게 과장
+  - 사소한 걸 영재 성취처럼
+  - 우아한 존댓말
+  - 엄마 연기
+variants:
+- text: 반포 살고 사립 보내는 애엄마 말투와 표정이 딱 제이미맘이라 웃겼는데
+  note: 디시 그것이 알고 싶다 갤러리 글 "제이미맘이 현실이었네" 본문. 방송에 나온 사람 말투를 제이미맘에 빗댐
+  src: https://gall.dcinside.com/board/view/?id=sbsdocu&no=1049748
+  best: true
+  text_en: A Banpo mom with a private-school kid talked and looked just like 제이미맘 (Jamie's mom), so funny
+  note_en: DC 'Unanswered Questions' gallery post body
+- text: 제이미파파
+  note: '밈뉴스: 다른 채널이 만든 패러디'
+  src: https://www.memenews.kr/memes/78
+  use: false

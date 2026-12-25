@@ -1,0 +1,110 @@
+id: galteya-galteya
+name:
+  ko: 갈테야 갈테야 (연못으로 갈테야)
+  en: Galteya galteya (I will go to the pond)
+aliases:
+- 갈테야테야
+- 나는나는 갈테야
+- 연못으로 갈테야
+- 콘서트에 갈테야
+kind: line
+origin:
+  region: kr
+  source: 2007년 네이버 지식인 질문 '나는나는 갈테야 연못으로 갈테야'가 원본. 2025-08 X에서 '갈테야 콘서트에 갈테야' 짤로 재유행
+  year: 2025
+  who: X 이용자들(원본은 네이버 지식인 질문자)
+  line: 갈테야 갈테야 콘서트에 갈테야 / 갈테야 갈테야 연못으로 갈테야
+  look: null
+  verified: web
+  src: https://maily.so/trendaword/posts/g1o4kpq6rve
+  src2: https://gogumafarm.kr/%ea%b0%88%ed%85%8c%ec%95%bc-%ea%b0%88%ed%85%8c%ec%95%bc-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%eb%b3%b4%eb%9f%ac-%ea%b0%88%ed%85%8c%ec%95%bc-2025%eb%85%84-8%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+fetch:
+  query:
+  - 갈테야 갈테야 밈
+  - 나는나는 갈테야 연못으로
+  - 갈테야테야 콘서트
+  urls: []
+  local: null
+meaning: 가고 싶고 보고 싶은 마음을 조르듯 반복하는 말
+explain: 2007년 네이버 지식인 질문에 나온 '연못으로 갈테야'가 원본이고, 2025년 8월 X에서 '콘서트에 갈테야' 짤로 다시 돌았다. 가기 힘든 곳이나 너무 좋은 것을 간절히 바랄 때 쓴다.
+meaning_en: '"I''ll go, I''ll go" — a pleading chant for a place you long to go or something you''re dying to see'
+emotion:
+- 간절함
+- 열망
+- 덕질
+use_when:
+- 좋아하는 가수 콘서트 예매에 실패하고도 미련이 남을 때
+- 수업 중에 자취방 침대가 눈앞에 아른거릴 때
+- 친구가 올린 바다 사진을 보며 알바 시간표를 확인할 때
+- 직관 가고 싶은데 그날이 하필 전공 시험일 때
+use_when_en:
+- When you missed out on concert tickets but can't let go
+- When your bed at home keeps flashing before your eyes in class
+- When a friend posts beach photos and you check your work shifts
+- When the game you want to see falls on exam day
+avoid: []
+swap:
+  keep:
+  - '''갈테야 갈테야 ○○로 갈테야'' 반복 구조'
+  change:
+  - 가는 곳(겨울 왕국, 콘서트, 침대)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 해맑게 걸어가는 컷 위에 '갈테야 갈테야'를 두 번 띄우고, 막히는 장면에서 뚝 끊는다.
+  example:
+    situation: 시험이 아직 남은 날
+    text: 갈테야 갈테야 방학으로 갈테야
+    situation_en: Exams still left
+    text_en: I'll go, I'll go, I'll go to vacation
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-08
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 간절
+  - 가고 싶다
+  - 콘서트
+  - 퇴근
+  - 방학
+  - 덕질
+  see:
+  - 연못
+  topic:
+  - 노래
+  - 줄임말·신조어
+  - 덕질
+  find:
+  - 콘서트 가고 싶을 때
+  - 가고 싶은데 못 갈 때
+  - 간절하게 가고 싶다
+  - 직관 가고 싶어
+  - 노래 따라 부르는 대사
+  - 나는 나는 가고 싶다
+  - 연못 가는 노래
+  - 갈 수 없는 곳 그리움
+variants:
+- text: 갈테야 갈테야 침대로 갈테야
+  note: 뉴스레터 트렌드어워드 426호 제목(2025-08-14)
+  src: https://maily.so/trendaword/posts/g1o4kpq6rve
+  best: true
+  text_en: 갈테야 갈테야 (I'll go, I'll go), I'll go to bed
+  note_en: Trend A Word no. 426 title (2025-08-14)
+- text: 나는나는 갈테야 연못으로 갈테야
+  note: '뉴스레터 트렌드어워드 426호: 2007 네이버 지식인 원본'
+  src: https://maily.so/trendaword/posts/g1o4kpq6rve
+  use: false

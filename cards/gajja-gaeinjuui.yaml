@@ -1,0 +1,125 @@
+id: gajja-gaeinjuui
+name:
+  ko: 4번은 개인주의야 (팀워크 없어)
+  en: Number 4 is individualistic (Fake Men)
+aliases:
+- 4번은 개인주의야
+- 4번은 혼자밖에 생각하지 않아
+- 4번 교육생 개인주의
+kind: scene
+origin:
+  source: 피지컬갤러리 유튜브 가짜사나이 1기 2화
+  year: 2020
+  who: 이근 (교육대장), 4번 교육생
+  line: 4번은 팀워크가 없어. 4번은 개인주의야. 4번은 혼자밖에 생각하지 않아.
+  look: IBS 보트 훈련 도중 4번 교육생이 힘들어하며 팀과 엇박자를 내자 이근 교관이 노려보며 단호하게 짚어내는 장면.
+  verified: checked
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B7%BC%2F%EC%96%B4%EB%A1%9D
+  src2: https://www.munhwa.com/article/11206435
+fetch:
+  query:
+  - 가짜사나이 4번은 개인주의야
+  - 4번은 팀워크가 없어
+  urls:
+  - url: https://www.youtube.com/watch?v=h5g0SwFs7ro
+    start: '0:03.4'
+    end: '0:10.7'
+    note: subs / mid
+  local: null
+meaning: 팀에서 혼자 따로 노는 사람을 꼬집는 말
+explain: 피지컬갤러리의 '가짜사나이' 1기에서 보트 훈련 중 팔을 제대로 못 뻗는 4번 교육생을 보고 이근 교관이 한 말이다. 자리를 바꿔 '누구는 무슨 주의야' 식으로 패러디한다. 협동해야 할
+  때 혼자 마이웨이인 걸 지적할 때 쓴다.
+meaning_en: Calling out the one who ignores the team and goes solo.
+emotion:
+- 지적
+- 황당
+- 웃김
+- 긴장
+use_when:
+- 고기 굽는데 한 명만 자기 것 먼저 집어 먹을 때
+- 단체 게임에서 팀원이 혼자 적진으로 들어갈 때
+- 대청소 날 누구는 자기 책상만 닦고 앉을 때
+- 과 단체복을 맞췄는데 나만 사복으로 왔을 때
+use_when_en:
+- When one person grabs the grilled meat first
+- When a teammate charges the enemy base alone
+- When someone wipes only their own desk on cleaning day
+- When you're the only one not wearing the group shirt
+avoid:
+- 특정 실존인물 괴롭힘·집단 따돌림 맥락
+avoid_en:
+- Bullying or ganging up on a specific real person
+swap:
+  keep:
+  - '"○번은 팀워크가 없어 / 개인주의야" 3단 리듬'
+  change:
+  - '"4번" 자리(팀원·이름·역할)'
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 다 같이 움직이는 컷에서 혼자 딴짓하는 사람을 동그라미 치고 문장을 끊어 한 줄씩 띄운다.
+  example:
+    situation: 다 같이 컵라면 먹는데 혼자 치킨 시킨 동기
+    text: 4번은 팀워크가 없어. 개인주의야.
+    situation_en: Classmate orders chicken while we all eat cup noodles
+    text_en: No. 4 has no teamwork. An individualist.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 유튜브(피지컬갤러리) 콘텐츠예요. 특정 실존 인물을 깎아내리지 말고 상황 패러디로 쓰세요.
+  person_issue: true
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이근
+  works:
+  - 가짜사나이
+  situations:
+  - 팀플
+  - 협업
+  - 이기심
+  - 마이웨이
+  - 군대
+  see:
+  - 교관
+  - 군인
+  - 보트
+  - 팀
+  topic:
+  - 군대
+  - 유튜버·스트리머
+  - 친구
+  - 학교
+  from:
+  - 가짜사나이
+  find:
+  - 조별과제 혼자 노는 사람
+  - 팀워크 없는 사람
+  - 혼자만 생각함
+  - 보트 훈련
+  - 팀 프로젝트 지적
+  - 엇박자 내는 사람
+  - 교관이 노려봄
+  - 번호로 부르는 지적
+variants:
+- text: 개인주의는 못말려
+  note: 유튜브 영상 제목('짱구는 못말려' 비틂), 설명란에 '4번은 개인주의야'
+  src: https://www.youtube.com/watch?v=at_LIn00fFc
+  best: true
+  text_en: Individualism can't be stopped
+  note_en: YouTube title (twist on Crayon Shin-chan's Korean title)
+- text: 4번은 혼자밖에 생각하지 않아
+  note: 바로 이어지는 원문 대사
+  src: https://www.youtube.com/watch?v=h5g0SwFs7ro
+  use: false

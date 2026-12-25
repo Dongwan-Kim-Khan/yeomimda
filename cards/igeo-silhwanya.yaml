@@ -1,0 +1,112 @@
+id: igeo-silhwanya
+name:
+  ko: 이거 실화냐?
+  en: Is this a true story? (For real?)
+aliases:
+- 실화냐
+- 이거 실화임?
+- ㄹㅇ 실화냐
+kind: line
+origin:
+  region: kr
+  source: 다음팟(tv팟) 영화·드라마 방송 채팅 (2015년 이전)
+  year: 2015
+  who: null
+  line: 이거 실화냐?
+  look: 믿기지 않거나 어이없는 화면 위에 띄우는 짧은 물음표 자막
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B1%B0%20%EC%8B%A4%ED%99%94%EB%83%90
+  src2: https://www.wikitree.co.kr/articles/325544
+fetch:
+  query:
+  - 이거 실화냐 유래
+  - 이거 실화냐 뜻
+  urls: []
+  local: null
+meaning: 말도 안 되거나 믿기 힘든 일에 던지는 감탄형 질문
+explain: 다음팟 영화·드라마 방송에서 중간에 들어온 시청자들이 내용과 상관없이 실화인지 묻던 채팅이 굳어진 말이다. 이후 BJ 겸 유튜버 보겸이 방송에서 자주 써서 널리 알려졌고, 2017년 KBS
+  〈개그콘서트〉 코너 이름으로도 쓰였다. 황당하거나 놀라운 소식을 보고 진짜인지 되물을 때 쓴다.
+meaning_en: A catchphrase asking 'is this really true?' that started as troll questions in Daum Pot movie streams
+  and became a staple reaction to unbelievable news.
+emotion:
+- 황당함
+- 놀람
+- 의심
+use_when:
+- 월요일 1교시 직전에 휴강 공지가 떴을 때
+- 카드 결제 문자에 예상의 두 배 넘는 금액이 찍혔을 때
+- 가챠나 추첨에서 말도 안 되는 낮은 확률이 터졌을 때
+- 맑다는 예보를 믿고 우산 없이 나오자마자 폭우가 쏟아질 때
+use_when_en:
+- When a class gets cancelled right before the Monday morning lecture
+- When a card alert shows double the bill you expected
+- When you beat absurdly tiny odds in a raffle or gacha pull
+- When it pours right after you step out trusting a sunny forecast
+avoid:
+- 피해자나 사망자가 있는 무거운 사건 보도
+- 진지한 공식 사과문이나 공지문
+avoid_en:
+- Serious news reports involving victims or deaths
+- Formal apologies or official notices
+swap:
+  keep:
+  - 실화냐는 어투와 되묻는 리듬
+  change:
+  - 놀란 대상이나 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 놀라운 화면이 뜨는 타이밍에 굵은 자막과 짤막한 멈춤 컷을 같이 넣으면 살아난다.
+  example:
+    situation: 과제를 내려는 마감 10분 전에 서버 점검 안내가 뜬 순간
+    text: 이거 실화냐?
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 일상에서 쓰기 안전한 유행어지만 무거운 사건 앞에서는 가볍게 보일 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 보겸
+  works:
+  - 개그콘서트
+  - 마이 리틀 텔레비전
+  situations:
+  - 놀람
+  - 황당함
+  - 반전
+  - 어이없음
+  see:
+  - 물음표 자막
+  - 글자
+  - 놀란 반응
+  topic:
+  - 말투·대사
+  - 유튜버·스트리머
+  - 인터넷 문화
+  - 줄임말·신조어
+  from:
+  - 다음팟
+  - 보겸
+  find:
+  - 진짜냐고 놀라는 유행어
+  - 어이없을 때 쓰는 말
+  - 감동실화 원본 말
+  - 실화 기반이냐 드립
+variants:
+- text: 감동실화
+  note: 눈물 날 만큼 웃기거나 어이없는 상황을 비틀어 부르는 파생 표현
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B1%B0%20%EC%8B%A4%ED%99%94%EB%83%90
+  text_en: Touching true story
+  note_en: Ironic twist used for absurdly funny or unbelievable moments.

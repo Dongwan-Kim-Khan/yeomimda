@@ -1,0 +1,150 @@
+id: badeulbadeul-dongmulcon
+name:
+  ko: 바들바들 동물콘
+  en: Shaking animal con ('Hold me' dccon)
+aliases:
+- 안아줘요콘
+- 부들잼 동물콘
+- 안아줘요
+- 안아줘요 동물콘
+- 그림판 동기갤콘
+- 부드라미 이모티콘
+- 화났어요콘
+- 안아줘요 동물맨션
+kind: image
+origin:
+  region: kr
+  source: '디시콘·카카오톡 이모티콘(제작: 부드라미/부들잼)'
+  year: 2020
+  who: 부드라미(부들잼)
+  line: 안아줘요
+  look: 그림판 픽셀 느낌의 귀여운 동물 캐릭터가 존댓말로 말하며 바들바들 떠는 이모티콘
+  verified: web
+  src: https://namu.wiki/w/%EB%B0%94%EB%93%A4%EB%B0%94%EB%93%A4%20%EB%8F%99%EB%AC%BC%EC%BD%98
+fetch:
+  query:
+  - 안아줘요 디시콘
+  - 바들바들 동물콘 카카오톡
+  urls: []
+  local: null
+template:
+  url: https://item.kakaocdn.net/do/42bcbd72d2d53c021d1f49f755e38853dca0edec0d9981e61b3ffe9f12b409b4-g
+  page: https://e.kakao.com/t/shaky-flying-squirrel-needs-a-hug
+  file: cache/_templates/badeulbadeul-dongmulcon.webp
+  size:
+  - 360
+  - 360
+  blank: true
+  animated: true
+  boxes: []
+  caption: bottom
+  note: 카카오 이모티콘 공식 '바들바들 안아줘요콘' 움직이는 WebP(기존 chunchu HEAD 404 대신 카카오 CDN 사용, 360x360, hotlink_ok=true).
+meaning: 귀엽고 순한 말투로 안아달라/응원해달라 하는 이모티콘
+explain: 디시콘·카카오톡 이모티콘으로 나온, 그림판 느낌의 동물 캐릭터가 존댓말로 '안아줘요' 하며 바들바들 떠는 이모티콘. 위로나 응원을 귀엽게 부탁할 때 붙인다.
+meaning_en: A trembling animal emoticon that asks for a hug or cheering in a cute, gentle voice.
+emotion:
+- 귀여움
+- 애교
+- 위로
+use_when:
+- 귀여운 반응 스티커 오버레이
+- 위로·응원 장면
+- 시험 끝난 친구에게 안아 주고 싶다고 귀엽게 전할 때
+- 힘든 하루를 보낸 나에게 위로 스티커를 붙일 때
+- 무서운 일 앞에서 애교로 응원을 부탁할 때
+use_when_en:
+- Cute reaction sticker overlay
+- Comforting or cheering-up scenes
+- When you cutely tell a friend who finished exams that you'd like to hug them
+- When you stick a comforting sticker on yourself after a hard day
+- When you cutely ask for cheering before something scary
+avoid:
+- 상대를 놀리거나 공격하는 장면에 쓰기(순하고 귀여운 톤이 깨짐)
+- 말풍선 존댓말을 반말·욕으로 바꾸기
+- 이모티콘을 허락 없이 공모전·광고 영상에 넣기(저작권)
+avoid_en:
+- Scenes teasing or attacking someone (breaks the gentle, cute tone)
+- Changing the polite speech bubble into casual talk or swearing
+- Ads or contest entries without permission (emoticon copyright)
+swap:
+  keep:
+  - 픽셀 스타일 동물 캐릭터와 존댓말
+  change:
+  - 말풍선 대사만 상황에 맞게
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2.0초, 무음. 위로·응원 컷 옆 스티커처럼 얹고 말풍선 대사만 상황에 맞게 바꾼다.
+  example:
+    situation: 시험 끝나고 친구한테
+    text: 안아줘요
+    situation_en: To a friend after exams
+    text_en: Hug me, please
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 이모티콘 저작권은 부드라미에 있어요. 상업 영상에 쓰려면 허락이 필요해요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 부드라미(부들잼)
+  - 키에사맘
+  - 안아주는노무현
+  works:
+  - 디시콘
+  - 카카오톡 이모티콘
+  - 바들바들 동물콘 2·3
+  - 바들바들 안아줘요콘
+  - 화났어요의 코딩 생활
+  situations:
+  - 귀여움
+  - 응원
+  - 위로
+  - 안아달라
+  - 존댓말
+  - 댓글
+  - 픽셀 레트로
+  - 화났어요
+  see:
+  - 동물
+  - 캐릭터
+  - 이모티콘
+  topic:
+  - 동물
+  - 캐릭터
+  - 인터넷 문화
+  from:
+  - 디시콘
+  - 카카오톡
+  find:
+  - 떨고 있는 동물 이모티콘
+  - 귀여운 안아줘요
+  - 존댓말 이모티콘
+  - 그림판 느낌 동물
+  - 바들바들 떠는 캐릭터
+  - 부탁하는 동물
+variants:
+- text: 바들바들 동물콘 안아줘요처럼 안고싶다
+  note: 디시 마영전갤 글 제목, 게임 캐릭터를 안아줘요 날다람쥐처럼 안고 싶다며
+  src: https://gall.dcinside.com/board/view/?id=mabi_heroes2&no=554609
+  best: true
+  text_en: I want to hug it like the 'hug me' 바들바들 동물콘 (trembling animal emoticon)
+  note_en: DC Vindictus gallery title, about a game character
+- text: 그림판 동기갤콘
+  note: 2020-08-04 디시콘으로 처음 올라온 이름
+  src: https://namu.wiki/w/%EB%B0%94%EB%93%A4%EB%B0%94%EB%93%A4%20%EB%8F%99%EB%AC%BC%EC%BD%98
+  use: false
+- text: 안아줘요
+  note: 실베 댓글로 '안아줘요' 디시콘이 꾸준히 쓰이며 디시 전역으로 퍼진 대표 콘
+  src: https://namu.wiki/w/%EB%B0%94%EB%93%A4%EB%B0%94%EB%93%A4%20%EB%8F%99%EB%AC%BC%EC%BD%98
+  use: false

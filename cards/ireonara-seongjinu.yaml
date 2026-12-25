@@ -1,0 +1,110 @@
+id: ireonara-seongjinu
+name:
+  ko: 일어나라 (성진우)
+  en: Arise (Sung Jinwoo)
+aliases:
+- 성진우 일어나라
+- 성진우 Arise
+- 나혼렙 일어나라
+- 起きろ
+kind: scene
+origin:
+  region: kr
+  source: 웹툰·애니 〈나 혼자만 레벨업〉
+  year: null
+  who: 성진우
+  line: 일어나라
+  look: 성진우가 쓰러진 적 앞에서 손을 뻗거나 낮게 읊조리며 검은 그림자 병사를 일으켜 세우는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%84%B1%EC%A7%84%EC%9A%B0
+  src2: http://www.osen.co.kr/article/G1112297181
+fetch:
+  query:
+  - 나 혼자만 레벨업 성진우 일어나라
+  - Solo Leveling Arise
+  urls:
+  - url: https://www.youtube.com/watch?v=lSjl4jfra-Y
+    start: '0:01.0'
+    end: '0:03.0'
+    note: kakaopage 카카오페이지 — 〈나 혼자만 레벨업〉 공식 홍보 영상 속 성진우 '일어나라(Arise)' 장면
+  local: null
+meaning: 죽은 줄 알았던 대상이나 처진 분위기를 강제로 깨우기
+explain: 〈나 혼자만 레벨업〉에서 성진우가 그림자 병사를 일으킬 때 외치는 대사로, 성진우를 대표하는 말이다. 영어 'Arise', 일본어 '起きろ'로도 알려져 있다. 잠든 친구를 깨우거나 꺼진
+  기기, 망해 가는 과제를 억지로 살려 낼 때 과장해서 쓴다.
+meaning_en: Sung Jinwoo's iconic shadow-extraction command 'Arise' from Solo Leveling, reused to dramatically wake
+  someone up or revive a dead project or device.
+emotion:
+- 카리스마
+- 과장
+- 결의
+- 웃김
+use_when:
+- 아침 9시 수업 전에 알람 다섯 개를 끄고 자는 룸메이트를 깨울 때
+- 배터리 방전돼 꺼진 노트북 충전기를 꽂고 전원 버튼을 누를 때
+- 연휴 끝나고 침대에서 꼼짝도 못 하는 자기 자신에게 기합을 넣을 때
+- 게임에서 쓰러진 팀원을 힐러가 궁극기로 되살려 줄 때
+use_when_en:
+- When waking a roommate who slept through five alarms before a 9 a.m. class
+- When plugging in a dead laptop and dramatically pressing the power button
+- When hyping yourself up to get out of bed after a long holiday weekend
+- When a healer revives a wiped teammate with an ultimate ability
+avoid:
+- 실제 사망·추모 소식에 장난으로 붙이는 경우
+- 광고·공모전에 웹툰·애니메이션 원본 장면 그대로 쓰기
+avoid_en:
+- Using it as a joke under real death or memorial news
+- Using the webtoon or anime clip directly in ads or contests
+swap:
+  keep:
+  - 낮고 묵직한 한마디('일어나라')
+  - 그림자가 솟아오르는 어두운 연출
+  change:
+  - 되살리거나 깨우려는 대상
+edit:
+  layout: hero
+  sec: 2.0
+  audio: original
+  note: 꺼진 화면·잠든 모습 위에 저음으로 '일어나라'를 1.5~2초 붙이고, 직후 파란 빛이나 그림자 효과를 넣는다.
+  example:
+    situation: 중간고사 끝난 다음 날 침대에 파묻힌 친구에게
+    text: 일어나라
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 웹툰·애니메이션 공식 장면과 대사라 저작권은 원작사와 제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 성진우
+  works:
+  - 나 혼자만 레벨업
+  situations:
+  - 기상
+  - 부활
+  - 복구
+  - 각성
+  - 알람
+  see:
+  - 어두운 그림자
+  - 낮은 목소리
+  - 손 뻗는 자세
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 나 혼자만 레벨업
+  find:
+  - 성진우 어라이즈 밈
+  - 나혼렙 오키로
+  - 잠든 친구 깨우는 애니 대사
+  - 그림자 군주 명대사

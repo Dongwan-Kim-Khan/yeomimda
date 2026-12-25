@@ -1,0 +1,161 @@
+id: queen-never-cry
+name:
+  ko: Queen Never Cry
+  en: null
+aliases:
+- Queen never cry 챌린지
+- 퀸은 울지 않아
+- 퀸 네버 크라이
+- Queen never cry
+- 여왕은 울지 않는다
+- 기자매 34화
+- 기자매 밈
+kind: image
+origin:
+  region: kr
+  source: 범배 작가 네이버웹툰 '기자매' 34화(2024-11-22), 다음 날부터 해외에서 먼저 밈으로 퍼짐
+  note: 범배 작가의 '기자매' 34화에 나오며, 작가는 마음껏 써 달라는 뜻을 밝혔다.
+  year: 2024
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/81
+  src2: https://letter.wepick.kr/post/1478
+fetch:
+  query:
+  - Queen Never Cry
+  urls:
+  - url: https://www.youtube.com/watch?v=XPoxZChizQ8
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://m.comic.naver.com/webtoon/list?titleId=823285
+    start: null
+    end: null
+    note: 네이버웹툰 '기자매'(범배)(공식) — 이미지(웹툰 컷) 밈이라 영상 시각은 없음. 'The Ki Sisters(기자매)' 34화(2024-11-22 공개)에서 어머니가 갓난 Laura에게
+      'Queen never cry'라고 하자 아기가 울음을 멈추는 장면이 원본(Know Your Meme).
+  local: null
+template:
+  url: https://i.imgflip.com/9d7xeb.png
+  page: https://imgflip.com/memetemplate/566400467/Queen-never-cry
+  file: cache/_templates/queen-never-cry.png
+  size:
+  - 2048
+  - 1152
+  blank: true
+  animated: false
+  boxes:
+  - name: 단호한 한마디
+    x: 0.1
+    y: 0.72
+    w: 0.26
+    h: 0.25
+    style: dark
+    align: center
+    valign: middle
+  caption: null
+  note: imgflip 고화질 말풍선 빈 틀(2컷). 왼쪽 아래 흰 말풍선에 대사 입력
+meaning: '''여왕은 울지 않아'' 하며 의연하게 버티는 짤'
+explain: 네이버웹툰 '기자매'에서 갓난아기가 울자 어머니가 'Queen never cry'라고 타이르고, 아기가 곧장 팔짱을 끼고 정색하는 장면이다. 2024년 11월 해외에서 먼저 떴고 다음
+  달 국내로 돌아왔다. 울고 싶은 마음을 꾹 누르고 태연한 척할 때 쓴다.
+meaning_en: Keeping a straight face because queens never cry
+emotion:
+- 굳건
+- 담담
+use_when:
+- 시험을 망쳤지만 의연하게 다음 과목을 펼칠 때
+- 면접에서 떨어져도 담담히 일어설 때
+- 이별하고도 눈물을 참으며 당당하게 걸을 때
+- 아끼던 음식을 떨어뜨리고도 태연한 척할 때
+use_when_en:
+- Calmly opening the next subject after bombing an exam
+- Standing up with composure after a rejected interview
+- Holding back tears and walking tall after a breakup
+- Acting unbothered after dropping your favorite food
+avoid:
+- 웹툰 이미지를 크게 오래 쓰기(저작권)
+- 진짜 힘든 사람에게 억지로 참으라고 하는 용도
+- 문구를 바꿔 쓰기
+avoid_en:
+- Using the webtoon image large and long (copyright)
+- Using it to tell someone truly struggling to just hold it in
+- Rewording the phrase
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 울상이 된 컷에서 'Queen never cry' 자막을 띄우고, 바로 팔짱 낀 정색 표정으로 딱 끊어 넘긴다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2024-11
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이영지
+  - 라이즈 소희
+  - 범배(작가)
+  works:
+  - 웹툰 기자매
+  - 네이버웹툰 '기자매' 34화
+  situations:
+  - 눈물
+  - 당당
+  - 반전
+  - 표정
+  - 마음 다잡기
+  - 참기
+  - 평정심
+  - 울고 싶음
+  - 꿋꿋함
+  - 버티기
+  - 강한 척
+  - 역수입 밈
+  see:
+  - 웹툰
+  - 캐릭터
+  topic:
+  - 애니·만화
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 기자매
+  - 네이버웹툰
+  find:
+  - 울지 않는 여왕
+  - 퀸은 울지 않아
+  - 웹툰 대사 챌린지
+  - 눈물 참는 대사
+  - 웹툰 캡처
+  - 울고 싶을 때 쓰는 말
+  - 영어 대사 챌린지
+variants:
+- text: 라이즈 소희님이랑 퀸네버크라이 … 👑 이게 뭐야
+  note: X 글, 예능에서 아이돌이 밈 재현
+  text_en: RIIZE's Sohee and Queen never cry… 👑 what is this
+  note_en: X post on an idol acting out the meme on a show
+  src: https://x.com/i/status/1862860788224147510
+  best: true
+- text: 퀸 네버 크라이 챌린지 아이돌 모음
+  note: 쇼츠 제목, 아이돌들이 따라 한 영상 모음
+  text_en: Idols doing the Queen never cry challenge, compiled
+  note_en: Shorts title compiling idols doing the challenge
+  src: https://www.youtube.com/shorts/4PySlvYmp1I
+- text: 그때까지의 자유를 즐기자 퀸네버크라이
+  note: 디시 글 '상여자특 고소에 쫄지않는다' 본문 끝줄, 태연한 척하는 다짐
+  src: https://gall.dcinside.com/board/view/?id=m_entertainer_new1&no=23981706
+  text_en: Let's enjoy our freedom until then, 퀸네버크라이 (Queen Never Cry)
+  note_en: Last line of a DC post; a vow to act unbothered

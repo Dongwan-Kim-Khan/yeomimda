@@ -1,0 +1,107 @@
+id: wannaess
+name:
+  ko: 완내스
+  en: Wannaess (Totally my style)
+aliases:
+- 완전 내 스타일
+- 딱내스
+- 안내스
+kind: line
+origin:
+  region: kr
+  source: SNS·커뮤니티 줄임말
+  year: null
+  who: 불특정
+  line: 완내스
+  look: 텍스트 줄임말 표현
+  verified: web
+  src: https://www.edaily.co.kr/News/Read?newsId=03050406635543648&mediaCodeNo=257
+  src2: https://www.newsquest.co.kr/news/articleView.html?idxno=93712
+fetch:
+  query:
+  - 완내스
+  - 완전 내 스타일 줄임말
+  urls: []
+  local: null
+meaning: '''완전 내 스타일''을 줄여 취향을 밝히는 말'
+explain: '''완전 내 스타일''에서 앞 글자를 따 만든 말이다. 취향에 꼭 맞으면 ''딱내스'', 아니면 ''안내스''로 바꿔 쓰기도 한다. 옷이나 카페, 음식, 이상형처럼 눈이나 입맛을 사로잡는
+  대상을 발견했을 때 쓴다.'
+meaning_en: Short for 'totally my style,' used when something or someone hits your exact taste.
+emotion:
+- 만족
+- 호감
+- 감탄
+use_when:
+- 쇼핑몰에서 핏과 색감이 마음에 드는 아우터를 발견했을 때
+- 새로 가 본 동네 식당의 메뉴와 분위기가 딱 취향일 때
+- 친구가 추천해 준 플레이리스트 첫 곡부터 귀에 꽂힐 때
+- 소개팅에서 상대 말투나 스타일이 호감으로 다가올 때
+use_when_en:
+- When finding a jacket online whose fit and color feel spot-on
+- When a newly visited restaurant matches your taste and vibe
+- When the first track on a friend's playlist hooks you immediately
+- When a blind date's vibe feels right up your alley
+avoid:
+- 브랜드 품평이나 업무 보고서의 객관적 평가 항목
+- 호불호가 갈리는 외모 품평 자막
+avoid_en:
+- Objective evaluation items in formal work reports
+- Rating someone's appearance in a harsh way
+swap:
+  keep:
+  - 세 글자 축약 리듬
+  - 가볍고 들뜬 어투
+  change:
+  - '''완''을 ''딱''·''안''으로 바꿔 취향 정도 조절'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 옷·음식·공간 컷이 바뀌는 박자에 맞춰 자막으로 짧게 찍어 주면 깔끔하다.
+  example:
+    situation: 우연히 들어간 카페 인테리어와 커피가 딱 취향일 때
+    text: 여기 분위기 진짜 완내스다
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 간단한 줄임말 표현이라 저작권 걱정 없이 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 취향 저격
+  - 쇼핑
+  - 맛집 발견
+  - 호감 표현
+  see:
+  - 후기 자막
+  - 댓글 표현
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  - 패션·외모
+  - 음식
+  from:
+  - 인터넷 신조어
+  find:
+  - 완전 내 스타일 줄임말
+  - 취향 저격 줄임말
+  - 딱내스 안내스 뜻
+  - 태양 전참시 신조어
+variants:
+- text: 이 식당 진짜 완내스
+  note: MBC 〈전지적 참견 시점〉에서 빅뱅 태양이 한 말로 기사에 실림
+  src: https://www.edaily.co.kr/News/Read?newsId=03050406635543648&mediaCodeNo=257
+  text_en: This restaurant is totally wannaess
+  note_en: Quoted from BIGBANG's Taeyang on MBC's Omniscient Interfering View

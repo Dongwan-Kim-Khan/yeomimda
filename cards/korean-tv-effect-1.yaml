@@ -1,0 +1,94 @@
+id: korean-tv-effect-1
+name:
+  ko: Korean TV effect 1
+  en: Korean TV effect 1
+aliases: []
+kind: sound
+origin:
+  region: kr
+  source: 효과음 사이트에 '한국 예능 효과음'으로 올라온 소리
+  year: null
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.myinstants.com/en/search/?name=korean
+  doubt: null
+fetch:
+  query:
+  - Korean TV effect
+  urls:
+  - url: https://www.myinstants.com/en/instant/korean-tv-effect-1-43178/
+    start: null
+    end: null
+    note: 버튼 페이지 'Korean TV effect 1'. 이 소리가 한국 예능의 어느 프로그램·효과음 모음에서 왔는지는 문서로 확인하지 못함.
+  local: null
+meaning: '''한국 TV 효과음''이라며 퍼진 출처 모를 소리'
+explain: 효과음 사이트에 'Korean TV effect 1'이라는 이름으로 올라와 있는 소리다. 어느 방송에서 나온 것인지는 알려지지 않았다. 예능처럼 요란하게 한 장면을 짚어 주고 싶을 때
+  쓴다.
+meaning_en: A sound passed around as a 'Korean TV effect'; which show it came from is unknown.
+emotion:
+- 예능
+- 강조
+use_when:
+- 친구의 썰렁한 농담 뒤에 일부러 요란하게 반응할 때
+- 아빠가 밥 먹다가 뜬금없는 말을 던질 때
+- 조별 발표 자료에서 오타가 크게 잡힌 순간을 짚을 때
+- 요리하다 소금 대신 설탕을 넣은 걸 알아챌 때
+use_when_en:
+- When you overreact on purpose to a friend's flat joke
+- When Dad drops a random remark at dinner
+- When a huge typo shows up on the group slides
+- When you realize you added sugar instead of salt
+avoid:
+- 어떤 소리인지 확인하지 않고 쓰기
+- 출처 불명 효과음을 학교·공모전 제출에 쓰기
+- 볼륨을 크게 틀어 말소리를 덮기
+avoid_en:
+- Using it without checking which sound it is
+- Sound effects of unknown source in school or contest submissions
+- Playing it so loud it covers the speech
+swap:
+  keep:
+  - 들어 본 뒤 사용 결정
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 웃긴 말이 끝나는 순간에 1초만 넣는다. 먼저 들어 보고 장면에 맞는지 정한다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 출처가 분명하지 않은 소리라 직접 들어 보고 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 예능 효과음
+  - TV 효과음
+  - 자막 효과
+  - 강조
+  - 전환
+  - 웃음 포인트
+  topic:
+  - 효과음
+  - 예능
+  find:
+  - 예능 효과음
+  - TV 자막 효과음
+  - 방송 소리
+  - 한국 예능 소리
+  - 웃음 포인트 효과음
+  - 짧은 방송 효과음
+variants: []

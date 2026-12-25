@@ -1,0 +1,136 @@
+id: malitmot
+name:
+  ko: 말잇못 (유재석 파마머리)
+  en: Speechless
+aliases:
+- 말을 잇지 못하는...
+- 말잇못 유재석
+- 유재석 파마머리 말잇못
+kind: scene
+origin:
+  region: kr
+  source: 무한도전(MBC) 2007-10-06 유재석 짤 → 2011말~2012초 짤방 유행
+  note: 디시 케장의 '눈 감고 눈물 흘리는 만화'(2017-12)로 지금 형태가 굳음(나무위키).
+  year: 2007
+  who: 유재석
+  line: (대사 없음. 입을 틀어막고 경악)
+  look: 유재석이 파마머리가 되어가는 모습을 거울로 보며 입을 막는 짤
+  verified: checked
+  src: https://namu.wiki/w/%EB%A7%90%EC%9E%87%EB%AA%BB
+fetch:
+  query:
+  - 무한도전 유재석 파마 말을 잇지 못하는 2007
+  - 말잇못 유재석 짤
+  urls:
+  - url: https://www.youtube.com/watch?v=8aF5_f1RUec
+    start: '10:19.0'
+    end: '10:25.5'
+    note: 올끌 (All of MBClassic)(공식) — 무한도전 2007-10-06 가을 운동회 1편 미용실 파마 장면. 거울을 보며 두 손으로 입을 가리고 경악하고, 자막 '야~ 이게 뭐...'
+      → '말을 잇지 못하는...'이 뜸.
+  local: null
+meaning: 말을 잇지 못할 정도로 황당·경악
+explain: '''말을 잇지 못하다''를 줄인 말. 〈무한도전〉에서 유재석이 파마머리가 되어 가는 모습을 거울로 보며 입을 막는 2007년 짤에서 나왔다. 황당하고 충격적일 때 쓴다.'
+meaning_en: Short for 'can't finish my words' — so shocked or dumbfounded you're speechless (Yoo Jae-suk perm photo).
+emotion:
+- 경악
+- 황당
+- 어이없음
+use_when:
+- 어이없는 결과를 보는 리액션
+- 충격적인 장면 직후
+- 미용실에서 생각과 전혀 다른 머리가 나왔을 때
+- 성적표에 상상도 못한 학점이 찍혀 있을 때
+- 친구가 몇 년 전 흑역사 사진을 단톡방에 풀었을 때
+use_when_en:
+- Reaction to ridiculous results
+- Right after a shocking scene
+- When the salon gives you a totally unexpected haircut
+- When your report card shows a grade you never imagined
+- When a friend drops your old embarrassing photo in the group chat
+avoid:
+- 진짜 충격·참사 앞에서 쓰기
+- 어이없지 않은 평범한 결과에 쓰기
+- 실존 방송 장면을 길게 쓰기(저작권)
+avoid_en:
+- Real shocks or disasters
+- Ordinary results that aren't dumbfounding
+- Using a long piece of the real TV scene (copyright)
+swap:
+  keep:
+  - 입을 틀어막는 리액션
+  change:
+  - 자막 문구
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 입을 막는 리액션 컷 2.5초, hero 크기. 어이없는 결과가 뜬 직후 박에 맞추고 원음은 없이 써도 된다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 무한도전 장면이라 저작권은 방송사에 있어요. 이 장면이 말의 유일한 출처는 아니에요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 유재석
+  - 케장
+  works:
+  - 무한도전 2007-10-06 방영분
+  - 케장콘
+  situations:
+  - 어이없음
+  - 경악
+  - 황당
+  - 충격
+  - 감탄
+  - 할 말 잃음
+  - 드립 대체
+  see:
+  - 거울
+  - 파마머리
+  - 입 막은 손
+  topic:
+  - 예능
+  - 표정 짤
+  - 패션·외모
+  from:
+  - 무한도전
+  find:
+  - 파마머리 거울
+  - 입을 틀어막는 표정
+  - 말문이 막힐 때
+  - 경악하는 남자
+  - 머리 망한 사람
+  - 황당할 때
+  - 충격받은 얼굴
+  - 미용실 후 충격
+variants:
+- text: 자기 싸게 못샀다고 이런 문의 남기는사람 말잇못
+  note: '디시 갤 글 제목: 황당한 손님 문의에'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=billboard&no=4967706
+  best: true
+  text_en: People who leave complaints like this because they didn't get it cheap… 말잇못 (speechless)
+  note_en: DC Inside board title about an absurd customer inquiry
+- text: 말을 잇지 못하는...
+  note: 입을 틀어막은 짤방·케장 만화(눈물 콸콸)에 붙는 원형 문구, 이후 '말잇못'으로 정립
+  src: https://namu.wiki/w/%EB%A7%90%EC%9E%87%EB%AA%BB
+  use: false
+- text: UNDEFEATED 매장 번호 봐봐 말잇못
+  note: '디시 갤 글 제목: 어이없는 것을 보고'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=wangxiao&no=20870
+  text_en: Look at the UNDEFEATED store number, 말잇못 (speechless)
+  note_en: DC gallery title, on seeing something absurd
+- text: 꼭아가 ufc같아서 말잇못 ㅠㅠ
+  note: 디시 SOOP 롤 갤 글 제목
+  src: https://gall.dcinside.com/mini/board/view/?id=sooplol&no=4669228
+  text_en: 꼭아 is like UFC, so 말잇못 (I'm speechless) ㅠㅠ
+  note_en: DC SOOP LoL gallery post title

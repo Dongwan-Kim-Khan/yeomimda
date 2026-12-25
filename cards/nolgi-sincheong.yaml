@@ -1,0 +1,123 @@
+id: nolgi-sincheong
+name:
+  ko: 놀기 신청하러 온 거야?
+  en: null
+aliases:
+- 놀기 신청
+- 냄비 놀기 신청
+- 김냄비
+- 놀기 신청하러 왔구나
+kind: line
+origin:
+  region: kr
+  source: 인스타 @kimnaembee 고양이 '김냄비' 영상
+  year: 2025
+  who: null
+  line: 냄비! 놀기 신청하러 온 거야?
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ec%95%8c%eb%a0%a4-%eb%8b%ac%eb%9e%ac%ec%a7%80-2026%eb%85%84-1%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+fetch:
+  query:
+  - 놀기 신청하러 온 거야 김냄비
+  urls:
+  - url: https://www.instagram.com/reel/DNtuTifZgqe/
+    start: null
+    end: null
+    note: 문구 밈이라 시각 없음. 인스타 릴스 링크는 열어 보지 못해 미확인. 유튜브에는 김냄비 채널(CoqfFjfXUec 73초, '고화질의 김냄비')이 있으나 이 문구가 나오는지는 확인 안
+      해서 붙이지 않음.
+  local: null
+meaning: 귀여운 대상에게 애정으로 건네는 주접 멘트.
+explain: 인스타그램 고양이 '김냄비' 영상에서 나온 대사로, 다가오는 귀여운 동물에게 애정을 담아 건네는 말. 반려동물이나 조카가 다가올 때 쓴다.
+meaning_en: '''Did you come to ask me to play?'' — a gushing, affectionate line to something cute.'
+emotion:
+- 애정
+- 귀여움
+use_when:
+- 반려동물·캐릭터가 다가오는 장면
+- 강아지가 꼬리를 흔들며 내 앞으로 다가올 때
+- 길고양이가 갑자기 내 발치에 와서 앉을 때
+- 조카가 장난감을 들고 슬금슬금 다가올 때
+use_when_en:
+- A pet or character coming toward the camera
+- When a puppy trots up to you wagging its tail
+- When a stray cat suddenly sits at your feet
+- When your little nephew sneaks over holding a toy
+avoid:
+- 남의 동물 영상을 허락 없이 쓰기(계정주 저작권)
+- 유행이 지났는데 새 밈처럼 쓰기
+- 동물이 다가오는 장면이 없는 곳에 쓰기
+avoid_en:
+- Using someone's animal video without permission (account owner's copyright)
+- Using this dated phrase as if it were new
+- Using it where no animal is coming toward you
+swap:
+  keep:
+  - 놀기 신청하러 온 거야 어미
+  change:
+  - 부르는 대상 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 반려동물이 다가오는 컷 직후 박에 얹는다. 동물은 내 영상으로. 무음.
+  example:
+    situation: 자취방 고양이에게
+    text: 나비! 놀기 신청하러 온 거야?
+    situation_en: To the cat in my studio
+    text_en: Nabi! Did you come to ask me to play?
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2026-01
+risk:
+  level: mid
+  note: 고양이 원본 영상을 쓰면 계정 주인의 저작권이 걸려요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 김냄비(고양이)
+  - 냄비 누나(집사)
+  works:
+  - 인스타그램 @kimnaembee
+  - 청주시 청주동물원 홍보 사례
+  situations:
+  - 반가움
+  - 최애에게 말 걸기
+  - 반려동물
+  - 다정한 호출
+  - 주접 멘트
+  - 동물 영상
+  see:
+  - 고양이
+  - 동물
+  - 냄비
+  topic:
+  - 동물
+  - 말투·대사
+  find:
+  - 귀여운 고양이
+  - 놀아달라는 고양이
+  - 주접 멘트
+  - 집사 영상
+  - 다가오는 고양이
+  - 애정 표현
+  - 고양이 영상 대사
+  - 놀자고 다가옴
+variants:
+- text: 번호표 뽑았어? 주민등록증 챙겨왔어?
+  note: '고구마팜 2026-01-26: X에서 캐묻는 듯한 버전으로 최애 사진과 함께 상황극 형태로 퍼짐'
+  src: https://gogumafarm.kr/%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ec%95%8c%eb%a0%a4-%eb%8b%ac%eb%9e%ac%ec%a7%80-2026%eb%85%84-1%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+  best: true
+  text_en: Did you take a queue number? Did you bring your ID card?
+  note_en: 'Gogumafarm 2026-01-26: grilling version on X, with fave photos'
+- text: 냄비! 놀기 신청하러 온 거야? 왜 온 거야! 따지러 온 거야? 모하러 온 거야. 놀기 신청하러 왔구나~
+  note: 밈 전문(대사 전체)
+  src: https://gogumafarm.kr/%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ec%95%8c%eb%a0%a4-%eb%8b%ac%eb%9e%ac%ec%a7%80-2026%eb%85%84-1%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+  use: false

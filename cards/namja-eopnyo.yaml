@@ -1,0 +1,121 @@
+id: namja-eopnyo
+name:
+  ko: 남쟈 없냐 남쟈
+  en: null
+aliases:
+- 소개시켜줘야쥬
+- 남쟈 없냐 남쟈!!
+kind: line
+origin:
+  region: kr
+  source: 커뮤니티에 올라온 언니와의 대화 캡처가 X(트위터)에서 퍼짐
+  year: 2026
+  who: null
+  line: 남쟈 없냐 남쟈 / 공기업 남자 소개시켜줘야쥬
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%eb%aa%a8%ec%9d%8c-green-green-2026%eb%85%84-5%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+fetch:
+  query:
+  - 남쟈 없냐 남쟈 밈
+  urls: []
+  local: null
+meaning: 원하는 것을 졸라 소개해 달라는 말투. 대상만 바꿔 쓴다.
+explain: 2026년 커뮤니티에 올라온 언니와의 대화 캡처가 X에서 퍼진 말투로, 원하는 것을 졸라 소개해 달라는 투. '남쟈' 자리에 갖고 싶은 것을 바꿔 넣어 쓴다.
+meaning_en: '''Got a man for me?'' in a whiny tone — begging someone to hook you up; swap in anything you want.'
+emotion:
+- 장난
+- 애교
+use_when:
+- 갖고 싶은 것 자막
+- 갖고 싶은 물건을 졸라서 주변에 찾아 달라고 할 때
+- 중고 맥북 구한다고 단톡방에 졸라 댈 때
+- 맛집 알려 줄 사람 없냐고 단톡방에 외칠 때
+use_when_en:
+- Captions about things you want
+- When you beg everyone to find the thing you want
+- When you pester the chat for a used laptop
+- When you cry out in the chat for restaurant tips
+avoid:
+- 유행이 지났는데 새 밈처럼 쓰기
+- 대상을 실제 사람(소개팅 상대)으로 쓰기
+- '''~ 없냐 ~ / 소개시켜줘야쥬'' 구조를 깨고 쓰기'
+avoid_en:
+- Using this dated way of talking as if it were a new meme
+- Aiming it at a real person (like a blind-date match)
+- Breaking the 'got a ~ for me? / hook me up' structure
+swap:
+  keep:
+  - ~ 없냐 ~ / 소개시켜줘야쥬
+  change:
+  - 남쟈 자리 낱말
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 갖고 싶은 것 자막에서 대상만 바꿔 '~ 없냐 ~' 틀로 얹는다. 무음.
+  example:
+    situation: 과팅 잡아 달라고 조를 때
+    text: 과팅 없냐 과팅
+    situation_en: Begging someone to set up a group blind date
+    text_en: Got a group blind date for me? Huh? (과팅 없냐 과팅)
+tts:
+  ok: true
+  read: '**남쟈** 없냐 / 남쟈~ / 소개시켜**줘야쥬**~'
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-05
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-20'
+labels:
+  people: []
+  works:
+  - 아임미미(I'M MEME)
+  - MBC every1
+  - X(트위터)
+  situations:
+  - 소개팅·소개 요청
+  - 원하는 걸 졸라 달라고 함
+  - 공기업 남자
+  - 휴가·연차 갈망
+  - 징징대는 말투
+  - 브랜드 이벤트 홍보
+  see:
+  - 여자
+  topic:
+  - 연애
+  - 말투·대사
+  from:
+  - MBC에브리원
+  find:
+  - 소개팅 졸라
+  - 애교 부리며 부탁
+  - 남자 소개시켜줘
+  - 소개 요청 말투
+  - 공기업 남자
+  - 귀여운 부탁
+  - 혀 짧은 말투
+  - 커뮤니티 대화 캡처
+variants:
+- text: 연챠 없냐 연챠 유급연챠 소개시켜줘야쥬
+  note: '고구마팜 2026-05-18: 원하는 것을 바꿔 붙이는 형식의 예'
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%eb%aa%a8%ec%9d%8c-green-green-2026%eb%85%84-5%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+  best: true
+  text_en: Got any leave days? Leave days? Gotta set me up with some paid leave
+  note_en: 'Goguma Farm (2026-05-18): swap in what you want'
+- text: 코덕 쾌감 소리 소개시켜줘야쥬
+  note: 뷰티 브랜드 아임미미의 케이스 닫는 소리 콘텐츠 활용
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%eb%aa%a8%ec%9d%8c-green-green-2026%eb%85%84-5%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+  text_en: Gotta introduce you to a sound that thrills makeup lovers
+  note_en: A beauty brand's video of a case snapping shut
+- text: 밈 없냐 밈 소개시켜줘야쥬 ㅋㅅㅋ
+  note: 소개 글의 제목 문구
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%eb%aa%a8%ec%9d%8c-green-green-2026%eb%85%84-5%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+  text_en: Got a meme for me? Come on, hook me up with a meme, hehe
+  note_en: Title phrase of an article

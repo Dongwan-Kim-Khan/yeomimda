@@ -1,0 +1,138 @@
+id: galaxy-brain
+name:
+  ko: 은하 뇌 (뇌 확장 밈)
+  en: Galaxy Brain / Expanding Brain
+aliases:
+- 확장하는 뇌
+- Galaxy Brain
+- 님 지능 쩌는듯
+- 확장하는 뇌 밈
+- 뇌절 버전
+kind: format
+origin:
+  region: global
+  source: 인터넷 밈, Gotye·Playboi Carti 곡 리믹스 사용
+  year: 2021
+  who: null
+  line: null
+  look: 작은 어두운 뇌에서 점점 밝아져 우주 전체가 되는 단계 이미지
+  verified: checked
+  src: https://namu.moe/w/Galaxy%20Brain
+  korea_note: 나무위키 문서에 한국어 풀이만 있고 한국 사용 사례는 없음 → 근거 약함
+  src2: https://namu.wiki/w/Galaxy%20Brain
+fetch:
+  query:
+  - galaxy brain meme
+  - expanding brain
+  urls:
+  - url: https://www.youtube.com/watch?v=DmH6YPWhaDY
+    start: '0:00.0'
+    end: '0:33.0'
+    note: 영상 밈(Gotye 'Somebody That I Used To Know'×Playboi Carti 'wokeuplikethis*' 리믹스 + 뇌 줌아웃).
+  - url: https://media.giphy.com/media/XzBxwouf9fgGA9JYTU/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Expanding Brain Meme GIF'
+  local: null
+meaning: 멍청하고 기이한 행동에 비꼬는 칭찬('님 지능 쩌는듯')
+explain: 작고 어두운 뇌가 점점 밝아져 우주 전체가 되는 단계 이미지. 선택지가 단계별로 갈수록 이상해질 때, 멍청하고 기이한 행동에 '지능 쩐다'며 비꼴 때 쓴다.
+meaning_en: Sarcastic praise for dumb or bizarre behavior ('wow, big brain').
+emotion:
+- 비꼼
+- 황당
+use_when:
+- 단계별로 점점 이상해지는 선택지 나열
+- 돈 아끼는 방법이 점점 이상한 쪽으로 진화하는 단계
+- 시험공부를 안 하려고 점점 거창한 핑계를 개발하는 과정
+- 점심 메뉴 고르기가 점점 복잡해지는 단계
+use_when_en:
+- Listing options that get weirder step by step
+- Money-saving ideas evolving into increasingly strange tricks
+- Developing increasingly elaborate excuses to avoid studying
+- Lunch picking getting more and more complicated
+avoid:
+- 리믹스 곡의 저작권을 확인하지 않고 공모전·광고에 쓰기
+- 뇌 단계 이미지 없이 글로만 나열하기
+- 실제 지능·장애를 조롱하는 연출
+avoid_en:
+- Contest entries or ads without checking song copyright (if using a remix)
+- Listing the stages in text only, without the brain-level images
+- Staging that mocks real intelligence or disability
+swap:
+  keep:
+  - 뇌 단계 이미지
+  - 밝아지는 구조
+  change:
+  - 각 단계 문구
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 전체 화면 4초. 뇌가 점점 밝아지는 4단계를 한 박씩 올린다. 소리 없음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 리믹스에 쓰인 곡에는 저작권이 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 고티에(Gotye)
+  - 플레이보이 카티
+  works:
+  - Somebody That I Used to Know
+  - wokeuplikethis*
+  - 호머 심슨 뇌구조 버전
+  situations:
+  - 멍청한 행동 비꼼
+  - 지능 의심
+  - 상식 초월
+  - 역설적 칭찬
+  - 뇌절
+  - 범용 리액션
+  see:
+  - 뇌
+  - 우주
+  - 별
+  - 은하
+  topic:
+  - 표정 짤
+  - 비교·대결
+  - 영어권 밈
+  - 인터넷 문화
+  find:
+  - 뇌가 점점 커지는 그림
+  - 뇌 단계별 밝아지는 짤
+  - 갈수록 똑똑해지는 뇌
+  - 빛나는 뇌
+  - 엉뚱한 행동 칭찬
+  - 뇌 진화 단계
+  - 지능 레벨 비교
+  - 우주 뇌
+variants:
+- text: 갤럭시 브레인 카나데 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ
+  note: 디시 버튜버 갤러리 글 제목. 방송에서 기상천외한 수를 둔 버튜버를 두고
+  src: https://gall.dcinside.com/mgallery/board/view/?id=otonosekanade&no=201781
+  best: true
+  text_en: 갤럭시 브레인 (galaxy brain) Kanade lol
+  note_en: DC Inside VTuber board title; a VTuber's wild move on stream
+- text: 맨 위 뇌에 바보의 뇌를 넣고 아래로 갈수록 밝아지는 파생 버전
+  note: 아래로 갈수록 점점 밝아지다 인터넷 망처럼 뻗어나가는 사진까지 넣는 변형
+  src: https://namu.wiki/w/Galaxy%20Brain
+  use: false
+- text: 인간이 우주 그 자체가 되는 뇌절 버전
+  note: 아래로 갈수록 대중적이지 않은 괴짜가 되는 변형
+  src: https://namu.wiki/w/Galaxy%20Brain
+  use: false
+- text: PEOPLE THAT IGNORE MEMES → … → PEOPLE THAT TAKE 2 SECONDS TO UPVOTE AND MAKE SOMEONES DAY
+  note: imgflip 뇌 확장 짤 대표 예(칸마다 한 줄, 아래로 갈수록 뇌가 빛남)
+  src: https://imgflip.com/i/4iyi3q
+  note_en: 'imgflip top Expanding Brain: a line per panel, brain glows'

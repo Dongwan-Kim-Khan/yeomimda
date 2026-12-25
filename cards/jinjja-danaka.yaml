@@ -1,0 +1,108 @@
+id: jinjja-danaka
+name:
+  ko: 다나까 무한 재교육 (관등성명 지옥)
+  en: Infinite Danaka speech retraining (Real Men)
+aliases:
+- 진짜 사나이 다나까
+- 헨리 다나까
+- 질문할 때는 관등성명
+kind: scene
+origin:
+  source: MBC 일밤 - 진짜 사나이 45회 (2014-02-16)
+  year: 2014
+  who: 헨리, 백두산 신병교육대 조교
+  line: 조교한테 질문을 할 때는 관등성명을 댄 뒤에 "질문이 있습니다"라고 말한 뒤에 질문을 하면 되겠습니다.
+  look: 군대식 화법(~다/나/까)과 질문 절차를 모르는 신병에게 조교가 반복 교육하고 신병은 뇌 과부하가 걸리는 장면.
+  verified: checked
+  src: https://www.osen.co.kr/article/G1109618980
+fetch:
+  query:
+  - 진짜 사나이 헨리 다나까
+  - 다나까 무한 재교육
+  urls:
+  - url: https://www.youtube.com/watch?v=pDGtqvTfa44
+    start: '0:24.8'
+    end: '0:31.8'
+    note: subs / mid
+  local: null
+meaning: 까다로운 말투와 절차를 되풀이해 배우다 머리가 꼬이는 장면
+explain: 2014년 2월 MBC '진짜 사나이'에서 조교가 관등성명을 대고 '다·나·까'로 질문하는 법을 거듭 가르치지만 신병은 점점 헷갈린다. 지켜야 할 형식이 너무 많아 머리가 멈출 때 쓴다.
+meaning_en: Drilling stiff military speech on 'Real Men' (2014) until the recruit's brain overloads.
+emotion:
+- 당황
+- 혼란
+- 웃김
+- 긴장
+use_when:
+- 알바 첫날 주문받는 멘트를 순서대로 외우다 인사부터 까먹을 때
+- 교수님께 보낼 메일 형식을 고치느라 한 시간이 갔을 때
+- 장학금 신청서가 양식 문제로 세 번째 반려됐을 때
+- 처음 간 제사에서 절하는 순서를 계속 틀릴 때
+use_when_en:
+- When you forget the greeting while memorizing your work script
+- When formatting an email to a professor takes an hour
+- When your scholarship form bounces a third time
+- When you keep messing up the order of ceremonial bows
+avoid:
+- 외국인 한국어 발음 조롱
+avoid_en:
+- Mocking foreigners' Korean pronunciation
+swap:
+  keep:
+  - 다나까 말투
+  - 관등성명 → 질문 형식 강요
+  change:
+  - 신고하는 규칙·질문 내용
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 같은 지적을 세 번 점점 빠르게 이어 붙이고, 마지막 컷에서 멍한 얼굴을 1초 멈춘다.
+  example:
+    situation: 처음 이메일 쓸 때 인사말 규칙 5개 외우다 멍해진 새내기
+    text: 질문 있습니다! (뇌 과부하)
+    situation_en: Freshman dazed by 5 greeting rules for a first email
+    text_en: I have a question! (brain overload)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 헨리
+  works:
+  - 진짜 사나이
+  situations:
+  - 말투
+  - 규칙
+  - 버벅임
+  - 신입
+  - 훈련소
+  see:
+  - 군인
+  - 조교
+  - 신병
+  topic:
+  - 군대
+  - 예능
+  - 말투·대사
+  from:
+  - 진짜 사나이
+  find:
+  - 다나까 말투
+  - 관등성명
+  - 군대식 말투 교육
+  - 질문 절차 틀림
+  - 뇌 과부하
+  - 조교가 가르침
+  - 군대 예절 지옥

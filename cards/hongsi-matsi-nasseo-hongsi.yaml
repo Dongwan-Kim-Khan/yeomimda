@@ -1,0 +1,117 @@
+id: hongsi-matsi-nasseo-hongsi
+name:
+  ko: 홍시 맛이 나서 홍시라 생각한 것이온데
+  en: It tasted like persimmon, so I said persimmon
+aliases:
+- 홍시 맛이 나서 홍시라 하였는데
+- 홍시 대사
+- 장금이 홍시
+kind: line
+origin:
+  region: kr
+  source: 드라마 대장금 (MBC)
+  year: null
+  who: 장금
+  line: 고기를 씹을 때 홍시 맛이 났는데 어찌 홍시라 생각했느냐 하시면 그냥 홍시 맛이 나서 홍시라 생각한 것이온데 (게시글·기사 인용 표기가 조금씩 다름)
+  look: 사극 말투 자막. 정상궁이 '어찌 홍시라 생각했느냐' 묻는 장면에서 장금이 답한다.
+  verified: checked
+  src: https://www.educhang.co.kr/news/articleView.html?idxno=1646
+  src2: https://www.clien.net/service/board/park/5662611
+fetch:
+  query:
+  - 홍시 맛이 나서 홍시라 하였는데
+  - 대장금 홍시 명대사
+  urls:
+  - url: https://www.youtube.com/watch?v=mPsAQ8e1bmA
+    start: '13:38.0'
+    end: '14:00.0'
+    note: 옛드(공식) — '[대장금/Jewel in the palace] 5화(하) | 최고상궁이 된 정상궁, 절대미각 본능…'(1193초). 14:03~14:12에 홍시 관련 대사가 나옴.
+  local: null
+meaning: 그렇게 느껴서 그렇다고 답하는 동어반복 말투
+explain: 드라마 '대장금'에서 어찌 홍시라 생각했느냐는 정상궁의 물음에 어린 장금이 홍시 맛이 나서 그렇다고 답한 대사다. 당연한 것의 이유를 캐물어 달리 설명할 말이 없을 때 쓴다.
+meaning_en: '''It tasted like persimmon, so I said persimmon'' — answering ''why?'' with circular logic; the classic
+  tautology line.'
+emotion:
+- 당당
+- 순진
+- 웃김
+use_when:
+- 왜 또 마라탕이냐는 친구의 물음에 마라탕이 당겨서라고 할 때
+- 면접 연습에서 지원 이유를 묻자 지원하고 싶어서만 떠오를 때
+- 왜 그 사람이 좋냐는 질문에 좋으니까 좋다고 할 때
+- 왜 늦었냐는 사장님 말에 늦게 일어나서라고밖에 못 할 때
+use_when_en:
+- When asked why mala again and you just craved mala
+- When a mock interview asks why and you only have 'I wanted to'
+- When asked why you like them and you like them because you do
+- When your boss asks why you're late and you simply woke up late
+avoid: []
+swap:
+  keep:
+  - '''~해서 ~라 한 것인데(이온데)'' 동어반복 구조'
+  - 사극 말투
+  change:
+  - 홍시 자리(대상)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 추궁하는 질문 자막 뒤에 잠깐 멈췄다가 사극체 자막으로 '○○ 맛이 나서 ○○라 한 것이온데'를 천천히 띄운다.
+  example:
+    situation: 교수님이 왜 AI로 요약했냐 묻자
+    text: 요약이 필요해서 요약한 것이온데
+    situation_en: Prof asks why I used AI
+    text_en: I needed a summary, so…
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 드라마 장면에는 저작권이 있으니 문구만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 대장금
+  situations:
+  - 동어반복
+  - 추궁
+  - 변명
+  - 사극 말투
+  see:
+  - 홍시
+  - 궁중 복장
+  - 궁녀
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 대장금
+  find:
+  - 홍시 맛 나서 홍시
+  - 사극 말투
+  - 동어반복 답변
+  - 그냥 그래서 그런 건데
+  - 장금이 대사
+  - 왜 그랬냐고 물을 때
+  - 순환 논리 대답
+variants:
+- text: 홍시 맛이 나서 홍시라 하였는데, 어찌 홍시롤이라 하느냐 물으신다면…
+  note: 성심당 홍시롤 출시 인스타 글(여성시대에 퍼옴). 대사 말투로 신제품 이름을 소개
+  src: https://m.cafe.daum.net/subdued20club/ReHf/5773954
+  best: true
+  text_en: It tasted like persimmon so I called it persimmon; if you ask why it's called Persimmon Roll…
+  note_en: Sungsimdang's Instagram post launching its persimmon roll
+- text: 롤 모델이라서 롤 모델이라 한 것인데 어찌 그게 롤 모델이냐 물으면
+  note: 교사 칼럼이 학생의 동어반복 답변에 이 대사를 떠올린 예(교육언론 창)
+  src: https://www.educhang.co.kr/news/articleView.html?idxno=1646
+  text_en: I said role model because he's my role model — if you ask how that's a role model...
+  note_en: Teacher's column recalling the line at a student's circular answer

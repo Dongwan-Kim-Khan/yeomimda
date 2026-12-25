@@ -1,0 +1,134 @@
+id: pray-for-you
+name:
+  ko: 기도해 드릴게요
+  en: null
+aliases:
+- 기도 챌린지
+- 기도해드릴게요
+- 김성재 목사 기도
+kind: line
+origin:
+  region: kr
+  source: 모두의 교회 김성재 목사 인스타 @positiveseong
+  year: 2026
+  who: 김성재 목사
+  line: 기도해 드릴게요.
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%ec%95%8c-%ec%88%98-%ec%9e%88%eb%8f%84%eb%a1%9d-%ea%b8%b0%eb%8f%84%ed%95%b4-%eb%93%9c%eb%a6%b4%ea%b2%8c%ec%9a%94-2026%eb%85%84-3/
+fetch:
+  query:
+  - 기도해 드릴게요 모의고사 릴스
+  urls:
+  - url: https://www.instagram.com/reel/DWSBDsezk8p/
+    start: null
+    end: null
+    note: 문구 밈이라 시각 없음. 인스타 릴스 링크는 열어 보지 못해 미확인.
+  local: null
+meaning: 모의고사 같은 사소한 고민을 엄숙한 기도로 응원하는 유머.
+explain: 모두의 교회 김성재 목사의 인스타그램에서 나온 '기도해 드릴게요'로, 모의고사 같은 사소한 고민을 엄숙한 기도로 응원하는 유머. 시험이나 마감 앞의 사람에게 쓴다.
+meaning_en: '''I''ll pray for you'' — humor cheering on a trivial worry (like a mock exam) with a solemn prayer.'
+emotion:
+- 엄숙
+- 장난
+- 응원
+use_when:
+- 시험·마감 응원 자막
+- 친구의 기말고사 전날 엄숙하게 응원할 때
+- 면접 보러 가는 동기에게 진지하게 기도해 줄 때
+- 마감이 코앞인 팀원에게 장난스럽게 응원을 보낼 때
+use_when_en:
+- Exam or deadline good-luck captions
+- When you solemnly cheer on a friend the night before finals
+- When you earnestly wish a classmate luck before an interview
+- When you jokingly send support to a teammate with a deadline looming
+avoid:
+- 진짜 종교 행위·인물 영상을 쓰기
+- 진지한 환자·상실에 쓰기
+- 유행이 지났는데 새 밈처럼 소개하기
+avoid_en:
+- Using footage of real religious acts or figures
+- Using it for serious illness or loss
+- Presenting this dated meme as if it were new
+swap:
+  keep:
+  - 엄숙한 톤의 기도 문장
+  change:
+  - 기도 내용
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 모의고사·마감 컷 직후 엄숙한 톤으로 얹는다. 무음.
+  example:
+    situation: 친구가 퀴즈 걱정할 때
+    text: 기도해 드릴게요.
+    situation_en: When a friend worries about a quiz
+    text_en: I'll pray for you.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-03
+risk:
+  level: mid
+  note: 종교 인물의 원본 영상은 쓸 때 주의하세요. 문구는 안전해요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 김성재(모두의 교회 목사)
+  - 데이식스(변형 사례)
+  works:
+  - 인스타그램 @positiveseong
+  - 모두의 교회
+  situations:
+  - 걱정거리
+  - 염원
+  - 모의고사
+  - 중독
+  - 짝사랑
+  - 출근 싫음
+  - 진지한 말투로 웃김
+  - 기도 챌린지
+  see:
+  - 목사님
+  - 기도
+  topic:
+  - 종교
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 인스타그램
+  find:
+  - 기도해 주는 영상
+  - 목사님 응원
+  - 시험 기도
+  - 엄숙한 응원
+  - 기도하는 사람
+  - 사소한 고민 기도
+  - 두 손 모으기
+variants:
+- text: 출근하지 않게 기도해 드릴게요
+  note: '고구마팜 2026-03-30: 한 크리에이터의 패러디'
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%ec%95%8c-%ec%88%98-%ec%9e%88%eb%8f%84%eb%a1%9d-%ea%b8%b0%eb%8f%84%ed%95%b4-%eb%93%9c%eb%a6%b4%ea%b2%8c%ec%9a%94-2026%eb%85%84-3/
+  best: true
+  text_en: I'll pray that you don't have to go to work
+  note_en: 'Goguma Farm (2026-03-30): a creator''s parody'
+- text: 건들건들 걷지 않게 기도해 드릴게요
+  note: 밴드 데이식스가 공연 후 팬들의 리듬을 타서 변주
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%ec%95%8c-%ec%88%98-%ec%9e%88%eb%8f%84%eb%a1%9d-%ea%b8%b0%eb%8f%84%ed%95%b4-%eb%93%9c%eb%a6%b4%ea%b2%8c%ec%9a%94-2026%eb%85%84-3/
+  text_en: I'll pray that you don't walk with a swagger
+  note_en: The band DAY6 riffing on it with fans after a show
+- text: OO과 콜라보할 수 있게 기도해 드릴게요
+  note: 브랜드 활용 제안 예시(실제 사례 아님)
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%ec%95%8c-%ec%88%98-%ec%9e%88%eb%8f%84%eb%a1%9d-%ea%b8%b0%eb%8f%84%ed%95%b4-%eb%93%9c%eb%a6%b4%ea%b2%8c%ec%9a%94-2026%eb%85%84-3/
+  use: false
+- text: 3월 모의고사 기도 / 트위터 중독 기도
+  note: 목사님 계정의 기도 주제 예시(모의고사 망침·트위터 중독·짝사랑 고백)
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%ec%95%8c-%ec%88%98-%ec%9e%88%eb%8f%84%eb%a1%9d-%ea%b8%b0%eb%8f%84%ed%95%b4-%eb%93%9c%eb%a6%b4%ea%b2%8c%ec%9a%94-2026%eb%85%84-3/
+  use: false

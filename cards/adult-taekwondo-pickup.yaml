@@ -1,0 +1,118 @@
+id: adult-taekwondo-pickup
+name:
+  ko: 성인 태권도 픽업 (노란 차로 퇴근 픽업)
+  en: Adult taekwondo pickup (yellow van joke)
+aliases:
+- 퇴근 픽업 되나요
+- 성인 태권도
+- 노란 차 픽업
+- 어른이반
+- 하원도 해드림
+kind: format
+origin:
+  region: kr
+  source: 2026-12 스레드 수강 문의 문자 → 도장 관장 답글로 확산
+  year: 2026
+  who: SNS 직장인·태권도 관장들
+  line: 태권도를 배우면 우리 회사까지 데리러 왔다가 집까지 데려다주시냐?
+  look: 문자 캡처 + 도복 입은 성인반 사진·노란 차 사진. 도장들이 '어른이반 오픈, 차량 운행 갑니다' 식으로 받아침.
+  verified: web
+  src: https://www.memenews.kr/memes/144
+  src2: https://www.mt.co.kr/society/2026/12/04/2026120408102657705
+fetch:
+  query:
+  - 성인 태권도 퇴근 픽업
+  - 태권도 성인반 픽업 밈
+  urls: []
+  local: null
+meaning: 노란 태권도 차가 퇴근 픽업을 해 주면 다니겠다는 농담
+explain: 2026년 12월 초 한 직장인이 태권도장에 등록하면 퇴근길에 태워다 주냐고 물은 일이 화제가 되면서 퍼졌다. 여러 도장이 '떡볶이 파티도 해 준다'며 성인반 모집으로 맞받았다. 퇴근길이
+  고단해 누가 좀 태워다 줬으면 할 때 쓴다.
+meaning_en: A joke that you'd sign up for taekwondo if the yellow school van picked you up after work
+emotion:
+- 귀여움
+- 추억
+- 웃김
+use_when:
+- 야근하고 만원 지하철을 탈 생각에 막막할 때
+- 알바 마감 뒤 막차까지 놓쳐서 누가 태워다 줬으면 할 때
+- 회사 친구들과 어릴 때 다니던 학원 차 이야기를 할 때
+- 운동은 핑계고 사실은 집까지 편하게 가고 싶을 때
+use_when_en:
+- When the thought of a packed subway after overtime crushes you
+- When you miss the last bus after closing shift and wish someone would drive you
+- When coworkers start reminiscing about the academy vans from childhood
+- When exercise is the excuse and the ride home is the real goal
+avoid:
+- 실제 도장·사진 속 인물 얼굴 노출
+- 태권도를 비하하는 말투
+avoid_en:
+- Showing the real gym or the faces of people in the photo
+- A tone that looks down on taekwondo
+swap:
+  keep:
+  - 회사까지 데리러 오고 집까지 데려다준다는 요구
+  - 노란 차·떡볶이 파티 같은 어린 시절 소품
+  change:
+  - 픽업 받고 싶은 학원·모임 종류
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 지친 퇴근길 컷 뒤에 태권도를 배우면 데리러 오냐는 문의 글을 직접 만들어 띄우고, 도장 답장처럼 '차량 운행 갑니다'를 붙인다.
+  example:
+    situation: 오늘 야근 후 지하철 인파
+    text: 노란 차 불러줘요
+    situation_en: Subway crush after overtime
+    text_en: call me the yellow van
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2026-12
+risk:
+  level: low
+  note: 문구와 상황으로 즐기는 밈이라, 특정 도장이나 문자 캡처는 그대로 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 퇴근
+  - 픽업
+  - 어린 시절
+  - 동심
+  - 직장인
+  - 학원 추억
+  see:
+  - 도복
+  - 노란 차
+  - 어른
+  topic:
+  - 회사
+  - 인터넷 문화
+  - 건강·운동
+  find:
+  - 어른 태권도 학원
+  - 노란 차 픽업
+  - 퇴근길 데려다 주기
+  - 어른이도 다니고 싶다
+  - 도복 입은 직장인
+  - 학원 차 타고 퇴근
+variants:
+- text: 파자마 파티, 떡볶이 파티하나요?
+  note: '머니투데이: 누리꾼 반응 댓글'
+  src: https://www.mt.co.kr/society/2026/12/04/2026120408102657705
+  text_en: Do you have pajama parties and tteokbokki parties too?
+  note_en: 'Money Today: a netizen''s comment'
+- text: 성인반도 회사 앞으로 데리러 오시나요?
+  note: '밈뉴스: 도장 계정 사례 제목'
+  src: https://www.memenews.kr/memes/144
+  best: true
+  text_en: Does the adult class also get picked up in front of the office?
+  note_en: 'Meme News: title of a dojang account example'

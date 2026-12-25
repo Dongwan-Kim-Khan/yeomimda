@@ -1,0 +1,129 @@
+id: jaryeogo-nuwonneunde
+name:
+  ko: 자려고 누웠는데 양의지
+  en: null
+aliases:
+- 자려고 누웠는데 양의지😘 챌린지
+- 갑자기 양의지
+kind: sound
+origin:
+  region: kr
+  source: 아이오아이 '갑자기'(2026)를 두산 베어스 팬이 양의지 선수로 바꾼 리믹스
+  year: 2026
+  who: 양의지
+  line: null
+  look: null
+  verified: checked
+  src: https://www.harpersbazaar.co.kr/article/1905258
+  src2: https://namu.wiki/w/I.O.I%20%3A%20LOOP
+fetch:
+  query:
+  - 자려고 누웠는데 양의지
+  urls:
+  - url: https://www.youtube.com/watch?v=q5GEU3EQy-4
+    start: '0:01.8'
+    end: '0:07.5'
+    note: KBOPLAYLIST — 하퍼스 바자 기사(2026 상반기 케이팝 밈)에 임베드된 영상 중 하나 = KBOPLAYLIST '자려고 누웠는데 양의지 (Feat. I.O.I - 갑자기)'.
+  local: null
+meaning: '''갑자기''를 야구선수 양의지로 바꿔 부른 리믹스'
+explain: 2026년 아이오아이의 신곡 '갑자기'를 한 두산 베어스 팬이 양의지 선수 이름으로 바꾼 영상이다. 글자 수와 리듬이 딱 맞아 퍼졌고 본인도 챌린지를 찍었다. 누워서 뜬금없는 것이 자꾸
+  떠오를 때 쓴다.
+meaning_en: A Doosan fan's remix of I.O.I's 'Suddenly' swapping in catcher Yang Eui-ji's name.
+emotion:
+- 웃음
+- 중독
+use_when:
+- 야식 참기로 했는데 불 끄자 라면 생각이 날 때
+- 잠들기 직전 3년 전 말실수가 떠올라 이불을 찰 때
+- 눈을 감았는데 하루 종일 들은 응원가가 맴돌 때
+- 내일 아침까지인 과제가 누운 뒤에야 생각났을 때
+use_when_en:
+- When ramen creeps into your mind after lights out
+- When a three-year-old blunder makes you kick the blanket
+- When a cheer song loops the moment you close your eyes
+- When you remember a morning deadline after lying down
+avoid:
+- 선수 초상을 조롱하는 연출
+- 유행이 지났는데 요즘 밈처럼 쓰기
+- 팬이 아니면 알 수 없는 맥락 설명 없이 쓰기
+avoid_en:
+- Staging that mocks the player's image
+- Using it as if it were a current trend
+- Using it unexplained (only fans know the context)
+swap:
+  keep:
+  - 10글자 리듬 패러디
+  change:
+  - 대상
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 불 끄고 누운 컷에 리믹스 소리를 2초 넣고, 마지막 박에 떠오른 대상의 얼굴이나 사진을 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 음원과 선수 초상에 권리가 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 양의지(두산 베어스 포수)
+  - 전소미
+  - 청하
+  - 김소혜
+  - 임나영
+  works:
+  - '아이오아이 ''갑자기''(미니 3집 I.O.I : LOOP, 2026-05-19)'
+  - 두산 베어스(베어스TV)
+  - 2026 KBO 올스타전
+  situations:
+  - 야구 응원가
+  - 갑자기 생각남
+  - 잠들기 전
+  - 응원 챌린지
+  - 팬덤 콜라보
+  - 두산 베어스
+  see:
+  - 야구 선수
+  - 포수
+  topic:
+  - 야구
+  - 노래
+  - 틱톡 챌린지
+  from:
+  - 두산 베어스
+  - 아이오아이
+  find:
+  - 갑자기 양의지
+  - 야구 팬 리믹스
+  - 자려고 누웠는데
+  - 아이돌 노래 패러디
+  - 두산 팬 챌린지
+  - 포수 챌린지
+  - 갑자기 생각남
+variants:
+- text: 자려고 누웠는데 양의지 (발라드 Ver.)
+  note: 유튜브 편곡판 제목
+  src: https://www.youtube.com/watch?v=0kVqOZcfaW4
+  best: true
+  text_en: 자려고 누웠는데 양의지 (lay down to sleep and… Yang Eui-ji) (Ballad Ver.)
+  note_en: Title of a YouTube rearranged version
+- text: 자려고 누웠는데 양의지 챌린지
+  note: 2026-05-28 양의지가 직접 청하·전소미와 챌린지 촬영(베어스TV 비하인드 제목 '※아이오아이 본인 등판※ 자려고 누웠는데 양의지😘 챌린지 비하인드'), 6-03 김소혜·임나영이 잠실
+    두산 경기 시구·시타, 양의지 등장곡이 이 곡으로 바뀜
+  src: https://namu.wiki/w/I.O.I%20%3A%20LOOP
+  use: false
+- text: 🔥클럽 왜 가? 양의지가 있는데?🔥 자려고 누웠는데 양의지 EDM Remix
+  note: 유튜브 리믹스 제목
+  src: https://www.youtube.com/watch?v=NSI_vGiqFA0
+  text_en: 🔥Why go clubbing when there's Yang Eui-ji?🔥 'I lay down to sleep… Yang Eui-ji' EDM Remix
+  note_en: YouTube remix title

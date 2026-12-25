@@ -1,0 +1,127 @@
+id: where-banana
+name:
+  ko: 바나나는 어디에? (오랑우탄)
+  en: Where Banana
+aliases:
+- where monkey
+- 바나나 어디 짤
+- 오랑우탄 3마리
+kind: image
+origin:
+  region: global
+  source: BBC Breakfast 방송 장면 (Spy in the Wild 소개)
+  year: 2017
+  who: 스튜디오 테이블에 앉은 오랑우탄 세 마리
+  line: where banana
+  look: 테이블을 둘러싼 오랑우탄 세 마리가 진지하게 어딘가를 보며 오른쪽 녀석이 멍하게 묻는 가로형 합성 캡처.
+  verified: web
+  src: https://knowyourmeme.com/memes/where-banana
+  src2: https://imgflip.com/meme/316466202/where-monkey
+fetch:
+  query:
+  - Where Banana meme template
+  - 오랑우탄 바나나 어디 짤
+  urls:
+  - url: https://imgflip.com/meme/316466202/where-monkey
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/58eyvu.png
+  page: https://imgflip.com/meme/316466202/where-monkey
+  file: cache/_templates/where-banana.png
+  size:
+  - 1113
+  - 629
+  blank: true
+  animated: false
+  boxes:
+  - name: ~ 어디 감?
+    x: 0.06
+    y: 0.74
+    w: 0.88
+    h: 0.22
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: 고화질 빈 틀.
+meaning: 있어야 할 게 없어 멍하게 찾는 짤
+explain: 영국 BBC 아침 방송 장면에 오랑우탄을 합성한 캡처다. 한 녀석이 멍한 얼굴로 'where banana'라고 묻는다. 당연히 있을 줄 알았던 것이 안 보일 때 'where ~' 꼴로
+  짧게 찾으며 쓴다.
+meaning_en: Dazedly asking where the obvious thing went
+emotion:
+- 어리둥절
+- 황당
+- 허무
+- 웃김
+use_when:
+- 편의점에 다녀왔더니 방금 산 빨대가 안 보일 때
+- 업데이트 뒤에 다크 모드 버튼이 사라졌을 때
+- 월급이 분명 들어왔는데 잔액이 바닥일 때
+- 안경을 머리에 쓴 채 온 집을 뒤질 때
+use_when_en:
+- When the straw you just got vanishes
+- When the dark mode button disappears after an update
+- When payday came but the balance is empty
+- When you hunt for glasses that are on your head
+avoid: []
+swap:
+  keep:
+  - 테이블에 모인 오랑우탄 셋과 짧은 '어디 ~' 말투
+  change:
+  - 하단/오른쪽 대사('where X' / 'X 어디')
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 빈자리를 먼저 보여 주고 다음 컷에 짤과 'where 푸딩'처럼 두 단어만 단다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: BBC 방송 캡처라 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 'Me after 1 sit-up: where abs'
+  note: 'Know Your Meme 예시 갤러리: 오랑우탄 짤 아래 ''where ○○'''
+  src: https://knowyourmeme.com/memes/where-banana
+  best: true
+  note_en: 'Know Your Meme gallery: ''where ○○'' under the orangutan image'
+- text: 'everyone: "enjoy college, those will be the best years of your life" me in college: where enjoyment'
+  note: Know Your Meme 예시 갤러리
+  src: https://knowyourmeme.com/memes/where-banana
+  note_en: Know Your Meme example gallery
+- text: 'Me when my phone is literally in my hand: where phone'
+  note: imgflip 인기 짤 글자
+  src: https://imgflip.com/meme/316466202/where-monkey
+  note_en: imgflip top meme text
+labels:
+  see:
+  - 오랑우탄
+  - 원숭이
+  - 동물
+  - 바나나
+  - 테이블
+  topic:
+  - 동물
+  - 표정 짤
+  find:
+  - 오랑우탄 세 마리
+  - 바나나 어디 갔어
+  - 없어진 걸 찾음
+  - 멍한 원숭이
+  - 당연히 있던 게 사라짐
+  - 식탁 둘러앉은 원숭이
+  - 어디 갔냐고 물음
+  - 순진하게 찾는 말투

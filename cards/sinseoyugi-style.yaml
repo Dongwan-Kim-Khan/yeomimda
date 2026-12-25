@@ -1,0 +1,96 @@
+id: sinseoyugi-style
+name:
+  ko: 뫄뫄 하는 스타일
+  en: Mwamwa-style
+aliases: []
+kind: line
+origin:
+  region: kr
+  source: 신서유기 (tvN)
+  year: null
+  who: null
+  line: 뫄뫄 하는 스타일~
+  look: null
+  verified: web
+  src: https://www.instiz.net/name_enter/58944302
+  doubt: 누가 어느 회차에서 말했는지 확인하지 못함
+fetch:
+  query:
+  - 신서유기 뫄뫄 하는 스타일
+  urls: []
+  local: null
+meaning: 뫄뫄 자리에 아무 단어를 넣는 유행어
+explain: 〈신서유기〉(tvN)에서 나온 유행어로, 뫄뫄 자리에 아무 단어나 넣어 '○○ 하는 스타일~'이라고 말한다. 친구나 메뉴를 스타일로 놀리듯 소개할 때 쓴다.
+meaning_en: '''The type who does ○○'' — a catchphrase where you plug any word into the blank.'
+emotion:
+- 장난
+use_when:
+- 스타일 놀이
+- 친구 옷차림 스타일을 말 몇 마디로 놀리듯 설명할 때
+- 카페에서 시킨 메뉴를 취향 스타일로 소개할 때
+- 동아리 사람들을 별명 스타일로 한 줄씩 정리할 때
+use_when_en:
+- Playing with 'what style are you'
+- When you tease a friend's outfit style in a few words
+- When you describe your cafe order as a personal style
+- When you sum up club members with a catchy label for each
+avoid:
+- 옛날 말투인데 새 밈처럼 소개하기
+- '''뫄뫄'' 자리에 비하 낱말을 넣기'
+- 틀을 바꿔 쓰기
+avoid_en:
+- Presenting this dated phrase as if it were new
+- Putting an insulting word in the blank
+- Changing the pattern
+swap:
+  keep:
+  - 틀
+  change:
+  - 뫄뫄
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 컷 자막에서 '뫄뫄' 자리에 낱말을 바꿔 '~ 하는 스타일~'로 얹는다. 무음.
+  example:
+    situation: 밤새고 시험 보는 나
+    text: 벼락치기 하는 스타일~
+    situation_en: Me taking an exam after an all-nighter
+    text_en: The type who crams~
+tts:
+  ok: true
+  read: '**뫄뫄** 하는 스타일~'
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people: []
+  works:
+  - 신서유기
+  situations:
+  - 스타일
+  - 유행 따라가기
+  - 말투 흉내
+  - 예능 유행어
+  topic:
+  - 예능
+  - 말투·대사
+  from:
+  - 신서유기
+  find:
+  - 빈칸 채우는 유행어
+  - 아무 단어 넣기
+  - 스타일 유행어
+  - 뫄뫄
+  - 말 끝 늘이기
+  - 따라하는 말투
+  - 예능 유행어
+variants: []

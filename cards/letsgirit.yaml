@@ -1,0 +1,106 @@
+id: letsgirit
+name:
+  ko: 렛츠기릿
+  en: Let's Get It (Show Me the Money 6)
+aliases:
+- Let's get it
+- 레츠기릿
+- 기릿
+kind: line
+origin:
+  region: kr
+  source: Mnet 〈쇼미더머니 6〉
+  year: 2017
+  who: 박재범
+  line: 렛츠 기릿!
+  look: 비트가 나오기 전이나 무대를 시작할 때 흥을 돋우며 외치는 추임새
+  verified: web
+  src: https://biz.heraldcorp.com/view.php?ud=201707241531120813755_1
+  src2: https://www.edaily.co.kr/News/Read?newsId=01416966616155568&mediaCodeNo=258
+fetch:
+  query:
+  - 렛츠기릿 박재범
+  - 쇼미더머니6 렛츠기릿
+  urls: []
+  local: null
+meaning: 박재범이 〈쇼미더머니 6〉에서 유행시킨 '가보자!' 구호
+explain: 2017년 Mnet 〈쇼미더머니 6〉에서 프로듀서 박재범이 참가자 랩이 시작되기 전마다 특유의 발음으로 외치며 유행한 영어 추임새 'Let's get it'이다. 같은 시즌 출신 우디고차일드의
+  데뷔 싱글 제목으로도 쓰였다. 시험·여행·게임을 앞두고 기합을 넣거나 분위기를 끌어올릴 때 쓴다.
+meaning_en: Jay Park's hyped catchphrase 'Let's get it!' popularized as a producer on Show Me the Money 6 (2017),
+  used to kick things off with energy.
+emotion:
+- 신남
+- 의욕
+- 응원
+use_when:
+- 금요일 퇴근이나 종강 직전 기분을 끌어올릴 때
+- 친구와 게임 랭크전 시작 버튼을 누르기 직전
+- 야근이나 밤샘 과제를 앞두고 억지 의욕을 다질 때
+- 여행 출발 전 단체 사진 찍으면서 외칠 때
+use_when_en:
+- When hyping yourself up right before clocking out on Friday or ending finals
+- Right before hitting queue for a ranked game with friends
+- When forcing yourself to get pumped for an all-nighter
+- When shouting together before a group trip photo
+avoid:
+- 엄숙하거나 조용한 자리의 공식 멘트
+- 방송 오디오나 로고를 허락 없이 상업 영상에 쓰는 일
+avoid_en:
+- Official remarks at solemn or quiet occasions
+- Dropping the broadcast audio or logo into commercial videos without permission
+swap:
+  keep:
+  - 가볍고 빠른 억양
+  - 시작 직전 외치는 타이밍
+  change:
+  - 지금 막 시작하는 일
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 자막이 한 박자 만에 톡 튀어나오게 놓으면 시작 신호 같은 경쾌한 느낌이 살아난다.
+  example:
+    situation: 새벽 2시, 밀린 과제 폴더를 드디어 열었을 때
+    text: 밤샘 렛츠기릿
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2017-07
+risk:
+  level: low
+  note: 영어 추임새를 말로만 쓰면 괜찮지만, 방송 소리 클립은 저작권이 따로 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박재범
+  - 우디고차일드
+  works:
+  - 쇼미더머니 6
+  situations:
+  - 시작
+  - 기합
+  - 흥겨움
+  - 힙합
+  see:
+  - 무대
+  - 마이크
+  - 손짓
+  - 자막
+  topic:
+  - 예능
+  - 말투·대사
+  - 노래
+  - 친구
+  from:
+  - 쇼미더머니 6
+  find:
+  - 쇼미6 박재범 유행어
+  - 힙합 가보자 추임새
+  - Let's get it 한국 발음
+  - 우디고차일드 데뷔곡 제목

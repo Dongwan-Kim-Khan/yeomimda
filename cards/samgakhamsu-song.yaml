@@ -1,0 +1,121 @@
+id: samgakhamsu-song
+name:
+  ko: 삼각함수의 노래
+  en: null
+aliases:
+- K-발디
+- 삼각함수송
+- 삼각함수 플래시
+- r분의 y 사인
+kind: sound
+origin:
+  region: kr
+  source: 한 수학 교사가 만든 플래시 영상(2002년 제작, 2003년 게시)
+  year: 2003
+  who: 수학 교사(제작)
+  line: null
+  look: 어도비 플래시로 만든 기괴한 교육용 영상, 삼각함수 공식을 노래로 외우게 함
+  verified: checked
+  src: https://namu.wiki/w/%EC%82%BC%EA%B0%81%ED%95%A8%EC%88%98%EC%9D%98%20%EB%85%B8%EB%9E%98
+fetch:
+  query:
+  - 삼각함수의 노래 플래시
+  - 삼각함수의 노래 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=eTqSrw6OPPA
+    start: '0:07.5'
+    end: '0:24.5'
+    note: 채널 '수학송' '삼각함수송 원본'.
+  local: null
+meaning: 삼각함수 공식을 외우게 하는 괴상한 노래
+explain: 한 수학 교사가 학생들이 공식을 쉽게 외우도록 만든 플래시 영상으로, 2003년에 올렸다. 가락이 기괴한데 자꾸 맴돌아 2020년 말 알고리즘을 타고 크게 떴고, 공부하다 정신이 멍해질
+  때 쓴다.
+meaning_en: A bizarre, catchy song for memorizing trig formulas
+emotion:
+- 기괴함
+- 중독
+- 추억
+use_when:
+- 수학 시험지를 받았는데 노래 가락만 떠오를 때
+- 과외 학생이 공식을 자꾸 까먹어 특단의 방법을 쓸 때
+- 밤샘 공부 중에 친구가 혼자 흥얼거리기 시작할 때
+- 문과인 내가 공대 친구의 전공책을 펼쳐 봤을 때
+use_when_en:
+- When only the tune comes to mind on the math exam
+- When your tutoring student keeps forgetting the formula
+- When a friend starts humming during an all-nighter
+- When you, a humanities major, open an engineering textbook
+avoid:
+- 수학 개념을 진지하게 설명하는 장면에 BGM으로 깔기
+- 기괴한 원본 영상 화면을 그대로 쓰기
+- 곡을 길게 틀기(1~3초 샘플로 충분)
+avoid_en:
+- Background music for a scene that seriously explains math
+- Using the bizarre original video's picture as is
+- Playing the song long (a 1-3 second sample is enough)
+swap:
+  keep:
+  - 제목 '삼각함수의 노래'
+  change:
+  - 공부 과목
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 공부하다 멍해지는 컷 뒤에 시작점을 맞추고 과목 낱말만 자막으로 바꾼다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: ''
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 삼각함수의 노래
+  - 일차함수송·수열송·통계송(같은 제작자)
+  - 발디의 수학교실(비교 소재)
+  situations:
+  - 수학
+  - 시험 공부
+  - 암기
+  - 수능
+  - 기괴함
+  - 중독성
+  - 병맛
+  see:
+  - 플래시
+  - 수학
+  topic:
+  - 노래
+  - 학교
+  - 시험
+  from:
+  - 삼각함수
+  find:
+  - 삼각함수 외우는 노래
+  - 수학 암기송
+  - 옛날 플래시 영상
+  - 공식 외우는 노래
+  - 기괴한 교육 영상
+  - 수학 노래
+  - 중독성 암기
+variants:
+- text: 너는 정의를 소중히 하지 않았지
+  note: 유튜브 영상 댓글에서 노래 속 '정의를 정확하게 아는 것이…' 구절을 비틀어 쓴 반응(직쏘 목소리 같다는 평)
+  src: https://namu.wiki/w/%EC%82%BC%EA%B0%81%ED%95%A8%EC%88%98%EC%9D%98%20%EB%85%B8%EB%9E%98
+  best: true
+  text_en: You didn't cherish the definition, did you
+  note_en: YouTube comment twisting the song's 'know the definition' line
+- text: 여자 버전
+  note: 2002년 당시 제자 중 노래 잘하는 학생이 부른 버전이 따로 있음
+  src: https://namu.wiki/w/%EC%82%BC%EA%B0%81%ED%95%A8%EC%88%98%EC%9D%98%20%EB%85%B8%EB%9E%98
+  use: false

@@ -1,0 +1,114 @@
+id: bus-dumyeong
+name:
+  ko: 버스 두 명이요
+  en: Two fares, please (bus skit meme)
+aliases:
+- 기사 아저씨 두 명이요
+- 두 명이요 드립
+kind: format
+origin:
+  region: kr
+  source: 한국 인터넷 커뮤니티 유머 글 형식
+  year: null
+  who: 인터넷 글
+  line: 두 명이요
+  look: null
+  verified: web
+  src: https://bbs.ruliweb.com/community/board/300143/read/67831744
+  src2: https://arca.live/b/wutheringwaves/104251485
+fetch:
+  query:
+  - 버스 두 명이요 드립
+  urls: []
+  local: null
+meaning: 혼자 타며 내 마음속 최애 몫까지 두 명을 찍는다는 주접 글
+explain: 혼자 버스를 타며 '두 명이요' 하고 카드를 찍자 기사님이 왜 두 명이냐고 묻는 커뮤니티 글 형식이다. '마음속에 최애가 살고 있다'고 답하면 기사님이 그럴듯한 반응을 보이며 끝난다.
+  좋아하는 대상을 향한 팬심을 과장해서 자랑할 때 쓴다.
+meaning_en: A Korean copypasta format where a solo rider taps two bus fares because their fave lives in their heart.
+emotion:
+- 주접
+- 오글거림
+- 웃김
+- 애정
+use_when:
+- 새로 최애가 생긴 아이돌이나 게임 캐릭터를 과하게 칭찬할 때
+- 좋아하는 선수가 골을 넣고 난 뒤 댓글창에 주접을 떨 때
+- 연인과 썸 타는 친구를 놀리며 과몰입 대사를 칠 때
+- 반려동물 사진을 올리며 어디든 같이 다닌다고 자랑할 때
+use_when_en:
+- When over-the-top praising a new idol or game character fave
+- When leaving cheesy fan comments after a favorite player scores
+- When teasing a friend who is smitten with their crush
+- When posting a pet photo and pretending they go everywhere with you
+avoid:
+- 진짜 버스 기사님에게 혼란을 주도록 따라 하기
+- 특정인을 조롱하거나 비꼬는 이름으로 빈칸을 채우기
+avoid_en:
+- Actually confusing a real bus driver in public
+- Filling the blank with a target meant to mock or harass someone
+swap:
+  keep:
+  - 혼자 타서 두 명 요금을 찍는 도입
+  - 마음속에 대상이 있다는 대답과 기사님의 마무리
+  change:
+  - 마음속에 산다는 최애 이름
+  - 기사님이 무료로 태워 주는 이유(천사·꽃·영웅 등)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 대화체 자막 3~4줄을 한 박자씩 띄우거나 채팅방 캡처처럼 보여 주면 웃음이 잘 산다.
+  example:
+    situation: 최애 굿즈 키링을 가방에 달고 등교할 때
+    text: 기사님 두 명이요. 제 마음속엔 최애가 한 명 더 있거든요.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 커뮤니티에서 주고받는 말장난 글 형식이라 저작권 걱정은 낮아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 주접
+  - 덕질
+  - 과몰입
+  - 팬심
+  - 버스
+  see:
+  - 버스
+  - 교통카드
+  - 채팅 글
+  topic:
+  - 말투·대사
+  - 게임
+  - 덕질
+  from:
+  - 커뮤니티 유머 글
+  find:
+  - 혼자 버스 두명 요금 드립
+  - 내 가슴속에는 한 사람이 더
+  - 기사 아저씨 두 명이요
+  - 버스 카드 두 번 찍는 밈
+  - 오글거리는 주접 템플릿
+variants:
+- text: 제 마음 속엔 늘 사랑스러운 노아쨩이 살고 있거든요♡ / 우리 버스는 천사한테 요금을 안 받거든♡
+  note: 루리웹 유머 게시판에 올라온 캐릭터 버전 글
+  src: https://bbs.ruliweb.com/community/board/300143/read/67831744
+  text_en: Lovely Noa-chan always lives in my heart / Our bus doesn't charge angels
+  note_en: Character version posted on the Ruliweb humor board
+- text: 내 가슴속에는 음림이라는 한 사람이 더 있거든요..
+  note: 아카라이브 명조 채널에 올라온 게임 캐릭터 버전 글
+  src: https://arca.live/b/wutheringwaves/104251485
+  text_en: There is one more person named Yinlin inside my chest..
+  note_en: Game character version posted on an Arca.live Wuthering Waves board

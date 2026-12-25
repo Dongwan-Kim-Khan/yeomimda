@@ -1,0 +1,140 @@
+id: hold-my-beer
+name:
+  ko: 내 맥주 좀 들고 있어
+  en: Hold my beer
+aliases:
+- Hold my beer and watch this
+- 내 맥주나 들고 있어 봐
+- Hold my Soju
+- Hold my Kimchi
+kind: line
+origin:
+  region: global
+  source: 1990년대 미국 남부 속어 'hold my beer and watch this'
+  year: null
+  who: null
+  line: Hold my beer (and watch this)
+  look: 문구뿐
+  verified: web
+  src: https://namu.wiki/w/Hold%20my%20beer
+fetch:
+  query:
+  - hold my beer meme
+  urls:
+  - url: https://media.giphy.com/media/yNMu1n4ci9uLOn1D6E/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Say What Oh Hell No GIF by Robert E Blackmon'
+  - url: https://knowyourmeme.com/memes/hold-my-beer
+    start: null
+    end: null
+    note: Know Your Meme — 문구 밈이라 시각 없음(특정 영상 원본 없음).
+  local: null
+meaning: 내가 한 수 보여 주겠다며 나서는 허세 섞인 말
+explain: '''이거 들고 잘 보라''는 미국 남부 속어가 2000년대 인터넷 밈이 됐다. 무모한 일을 벌이기 직전이나 남의 자랑쯤은 별것 아니라고 받아칠 때, 또는 뻔히 실패할 허세를 놀릴 때
+  쓴다.'
+meaning_en: A cocky 'watch this' before showing off or topping someone
+emotion:
+- 무모함
+- 도전
+- 자랑
+use_when:
+- 친구가 젓가락질 묘기를 자랑하자 팔을 걷어붙일 때
+- 동생이 라면에 청양고추를 넣자 세 개를 더 썰어 넣을 때
+- 노래방에서 친구의 고음 다음에 더 높은 곡을 예약할 때
+- 선배의 밤샘 기록을 듣고 사흘 밤 샌 얘기를 꺼낼 때
+use_when_en:
+- When a friend shows off a chopstick trick and you roll up your sleeves
+- When your sibling adds one chili and you chop three more
+- When you queue an even higher song after your friend's high note
+- When you top a senior's all-nighter story with three nights
+avoid:
+- 진짜 위험한 행동(음주·운전·사고)을 부추기는 용도
+- 낮은 위험의 시시한 도전에 쓰기(무모함이 핵심)
+- 문구만 크게 넣고 상황 없이 쓰기
+avoid_en:
+- Using it to encourage truly dangerous acts (drinking, driving, accidents)
+- Using it for a low-risk, boring dare (recklessness is the point)
+- Just big text, with no situation shown
+swap:
+  keep:
+  - 문구
+  change:
+  - '대상(예: Hold my Soju)'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 남의 묘기 컷 뒤에 '내 맥주 좀 들고 있어'를 띄우고 음료를 건네는 손에서 끊어 도전 컷으로 넘긴다.
+  example:
+    situation: 친구가 밤샘 2일 자랑
+    text: Hold my 아메리카노
+    situation_en: A friend brags about 2 all-nighters
+    text_en: Hold my americano
+tts:
+  ok: true
+  read: '**내 맥주** / 좀 들고 있어~'
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 제프 폭스워디
+  - 관우
+  works:
+  - 삼국지연의
+  situations:
+  - 허세
+  - 무모한 도전
+  - 실패 예고
+  - 반박
+  - 자랑
+  - 그 정도는 별거 아니다
+  - 굇수 인정
+  see:
+  - 맥주
+  - 술
+  topic:
+  - 술
+  - 영어권 밈
+  - 말투·대사
+  find:
+  - 내 술 들고 있어
+  - 무모한 짓 하기 전
+  - 잔 들어봐
+  - 위험한 도전 직전
+  - 내 맥주 잡아줘
+  - 자랑 받아치기
+variants:
+- text: hold my beer가 아니라 hold my arm이 됐네 ㅋㅋㅋㅋㅋ
+  note: 디시 드래곤볼 게임 갤러리 글 본문. 팔이 떨어지는 장면을 보고 문구를 비튼 해외 댓글을 옮기며
+  src: https://gall.dcinside.com/mgallery/board/view/?id=dbz_dokkan_battle&no=1306646
+  best: true
+  text_en: It turned into 'hold my arm' instead of 'hold my beer' lololol
+  note_en: DC Dragon Ball game post relaying an overseas comment
+- text: Hold my Soju
+  note: 한국 관련 드립 변형
+  src: https://namu.wiki/w/Hold%20my%20beer
+  note_en: Korea-related joke variant
+- text: Hold my Kimchi
+  note: 맥주를 김치로 바꾼 변형
+  src: https://namu.wiki/w/Hold%20my%20beer
+  use: false
+- text: 이 술이 식기 전에 내 다녀오리다
+  note: 비슷한 뜻으로 꼽히는 삼국지연의의 관우 대사
+  src: https://namu.wiki/w/Hold%20my%20beer
+  use: false
+- text: '"Hold my beer" 하고 가서 진짜 피아노연주 한 번 보여주고 박수갈채 받는'
+  note: 디시 피아노 갤러리 글 본문. 서툰 연주자 뒤에 나서서 실력을 보여 주는 상상
+  src: https://gall.dcinside.com/mgallery/board/view/?id=grdpiano&no=135367
+  text_en: Says "Hold my beer", goes up, really plays the piano once and gets big applause
+  note_en: DC piano gallery post; imagining outplaying a clumsy player

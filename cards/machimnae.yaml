@@ -1,0 +1,113 @@
+id: machimnae
+name:
+  ko: 마침내
+  en: At last (Decision to Leave)
+aliases:
+- 우는구나 마침내
+- 헤어질 결심 마침내
+kind: scene
+origin:
+  region: kr
+  source: 헤어질 결심 (영화)
+  year: 2022
+  who: 송서래(탕웨이 분)·장해준(박해일 분)
+  line: 우는구나. 마침내.
+  look: 초록 스웨터를 입은 서래가 누워 화면을 바라보고, 아래에 '우는구나' '마침내' 자막이 차례로 뜨는 장면
+  verified: checked
+  src: https://namu.wiki/w/%ED%97%A4%EC%96%B4%EC%A7%88%20%EA%B2%B0%EC%8B%AC/%EB%AA%85%EB%8C%80%EC%82%AC
+  src2: https://www.newsis.com/view/NISX20220721_0001951527
+fetch:
+  query:
+  - 헤어질 결심 우는구나 마침내
+  urls:
+  - url: https://www.youtube.com/watch?v=OKrKS8rru_Y
+    start: '0:35.6'
+    end: '0:38.7'
+    note: 초록 스웨터를 입은 서래가 누워 화면을 보고, '우는구나' '마침내' 자막이 차례로 뜨는 장면
+  local: null
+meaning: 오래 기다리던 일이 드디어 벌어진 순간의 건조한 한마디
+explain: 영화 〈헤어질 결심〉(2022)의 '산에 가서 안 오면 걱정했어요, 마침내 죽을까 봐', '우는구나. 마침내.' 같은 낯선 문어체 대사에서 온 말이다. 각본집 예약 판매 댓글과 SNS에서
+  밈이 됐다. 오래 기다린 일이 드디어 벌어졌을 때 비장하고 건조하게 쓴다.
+meaning_en: The deadpan 'at last' from Decision to Leave (2022), tacked onto mundane sentences for mock-literary
+  drama.
+emotion:
+- 건조함
+- 비장함
+- 후련함
+use_when:
+- 며칠 기다린 택배가 드디어 도착했을 때
+- 금요일 퇴근 시간이 마침내 찾아왔을 때
+- 몇 시간 동안 안 풀리던 오류가 드디어 고쳐졌을 때
+- 버티던 친구가 결국 먼저 사과하거나 포기했을 때
+use_when_en:
+- When a delivery you waited days for finally arrives
+- When Friday clock-out time arrives at last
+- When a stubborn bug finally gets fixed after hours
+- When a holdout friend finally caves or apologizes
+avoid:
+- 부고·사고처럼 실제로 슬프거나 엄숙한 소식
+- 영화 원본 장면을 광고·상업 영상에 그대로 쓰는 일
+avoid_en:
+- Real obituaries, accidents, or genuinely solemn news
+- Using the movie clip as-is in ads or commercial videos
+swap:
+  keep:
+  - 문장 끝에 붙이는 '마침내'
+  - 나직하고 건조한 문어체
+  change:
+  - 앞에 붙는 행동('사는구나', '오는구나' 등)
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: 약 3.1초. 문장 앞뒤에 짧은 쉼을 두고 '마침내' 부분에서 자막을 살짝 키우면 느낌 산다.
+  example:
+    situation: 기다렸던 배달 음식이 문 앞에 도착했을 때
+    text: 오는구나, 마침내.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2022-07
+risk:
+  level: high
+  note: 영화 클립이라 저작권은 배급사·제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 탕웨이
+  - 박해일
+  - 송서래
+  - 장해준
+  works:
+  - 헤어질 결심
+  situations:
+  - 드디어
+  - 해소
+  - 문어체
+  - 기다림
+  see:
+  - 초록 스웨터 여자
+  - 누운 얼굴
+  - 클로즈업
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 헤어질 결심
+  find:
+  - 헤어질 결심 마침내
+  - 헤어질 결심 문어체 대사
+  - 우는구나 마침내
+  - 박찬욱 영화 밈
+variants:
+- text: 사는구나, 마침내
+  note: 온라인 서점 〈헤어질 결심〉 각본집 예약 판매 댓글(뉴시스 2022-07-22 보도)
+  src: https://www.newsis.com/view/NISX20220721_0001951527
+  text_en: Buying it, at last
+  note_en: Online bookstore comment on the screenplay preorder (Newsis, Jul 22, 2022)

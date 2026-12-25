@@ -1,0 +1,110 @@
+id: naneun-gwandaehada
+name:
+  ko: 나는 관대하다
+  en: I Am a Generous God (300 Xerxes)
+aliases:
+- 관대하
+- 크세르크세스 나는 관대하다
+- I am a generous god
+kind: scene
+origin:
+  region: global
+  source: 영화 〈300〉 크세르크세스 대사
+  year: 2007
+  who: 크세르크세스(호드리구 산토루 분)
+  line: 나는 관대하다
+  look: 황금 장신구를 두른 거대한 크세르크세스가 레오니다스 뒤에 서서 낮은 목소리로 회유하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%82%98%EB%8A%94%20%EA%B4%80%EB%8C%80%ED%95%98%EB%8B%A4
+  src2: https://www.donga.com/news/article/all/20240311/123924073/1
+fetch:
+  query:
+  - 300 나는 관대하다
+  - 300 I am a generous god
+  urls:
+  - url: https://www.youtube.com/watch?v=s1s43dx9y8Y
+    start: '2:13.5'
+    end: '2:18.1'
+    note: 영화 〈300〉에서 크세르크세스가 레오니다스 뒤에 서서 'generous god'이라고 말하는 장면
+  local: null
+meaning: 거만하게 용서해 주는 척할 때 쓰는 대사
+explain: 2007년 영화 〈300〉에서 페르시아 황제 크세르크세스가 레오니다스를 회유하며 한 대사 'But I am a generous god.'에서 나왔다. 잔혹한 폭군이 스스로 관대하다고 말하는
+  게 웃겨 퍼졌다. 사소한 잘못을 거드름 피우며 봐줄 때 쓴다.
+meaning_en: Xerxes's ironic boast from the film 300 ('But I am a generous god'), used when dramatically forgiving
+  a tiny mistake.
+emotion:
+- 거만
+- 허세
+- 아이러니
+- 웃김
+use_when:
+- 약속에 5분 늦은 친구에게 크게 인심 쓰는 척 봐줄 때
+- 실수로 내 과자를 한 개 더 먹은 동생을 용서해 줄 때
+- 팀원이 게임에서 트롤했지만 쿨한 척 한 번만 넘어가 줄 때
+- 알바 후배가 주문 실수를 했는데 선배 폼을 잡으며 덮어 줄 때
+use_when_en:
+- When dramatically forgiving a friend who showed up 5 minutes late
+- When letting a sibling slide after eating your last snack
+- When acting magnanimous after a teammate throws one round
+- When playing the chill senior after a rookie messes up an order
+avoid:
+- 진짜 피해가 큰 잘못이나 갑질 상황을 웃으며 넘기는 연출
+- 영화 원본 영상을 허락 없이 상업 홍보물에 그대로 넣기
+avoid_en:
+- Joking away serious harm or workplace power abuse
+- Inserting copyrighted 300 movie clips into commercial ads
+swap:
+  keep:
+  - 낮고 묵직한 목소리
+  - '''나는 관대하다'' 단호한 선언'
+  change:
+  - 용서해 주는 사소한 잘못
+edit:
+  layout: hero
+  sec: 4.5
+  audio: original
+  note: 사소한 실수를 1초 보여 준 뒤 저음 효과와 함께 이 장면을 3~4초 붙여 대사를 자막으로 크게 띄운다.
+  example:
+    situation: 친구가 빌려 간 충전기를 사흘 만에 돌려줬을 때
+    text: 사흘 늦었지만... 나는 관대하다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2007'
+risk:
+  level: high
+  note: 할리우드 영화 장면이라 저작권은 배급사와 제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 호드리구 산토루
+  - 크세르크세스
+  works:
+  - '300'
+  situations:
+  - 사소한 용서
+  - 허세
+  - 거만함
+  - 쿨한 척
+  see:
+  - 황금 피어싱 남자
+  - 어깨에 올린 손
+  - 어두운 영화 화면
+  topic:
+  - 영화
+  - 말투·대사
+  - 영어권 밈
+  from:
+  - '300'
+  find:
+  - 300 황금 대머리 황제 대사
+  - 거만하게 용서하는 짤
+  - generous god 영화 장면
+  - 관대하 밈

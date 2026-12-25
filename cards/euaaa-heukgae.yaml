@@ -1,0 +1,105 @@
+id: euaaa-heukgae
+name:
+  ko: 으아아아 (장수 비명)
+  en: Aaaaaargh! (The Legend)
+aliases:
+- 흑개 으아아아
+- 태왕사신기 으아아아
+- 태왕사신기 절규
+kind: scene
+origin:
+  region: kr
+  source: 태왕사신기 (MBC 드라마)
+  year: 2007
+  who: 흑개(장항선 분)
+  line: 으아아아아아
+  look: 갑옷을 입은 장수가 천막 앞 진영에서 고개를 들고 길게 절규하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%ED%83%9C%EC%99%95%EC%82%AC%EC%8B%A0%EA%B8%B0/%EB%93%B1%EC%9E%A5%EC%9D%B8%EB%AC%BC
+  src2: https://www.youtube.com/watch?v=fDmJJhebHu8
+fetch:
+  query:
+  - 태왕사신기 흑개 으아아아
+  urls:
+  - url: https://www.youtube.com/watch?v=fDmJJhebHu8
+    start: '0:00.8'
+    end: '0:04.8'
+    note: 흑개가 천막 앞 진영에서 으아아아 절규하는 장면
+  local: null
+meaning: 진지한 전쟁터에서 터지는 길고 큰 절규
+explain: MBC 드라마 〈태왕사신기〉의 장수 흑개가 길게 내지른 비명. 같은 인물의 '이 뭔 개소리야'와 함께 인터넷에서 크게 알려졌다. 감당하기 힘든 일을 만나 소리를 지르고 싶을 때 쓴다.
+meaning_en: A general's long, wild scream from a war drama, used when something is too much to handle.
+emotion:
+- 절규
+- 좌절
+- 과장
+use_when:
+- 제출 직전에 파일이 저장되지 않고 꺼졌을 때
+- 마감 하루 전인데 과제를 한 줄도 안 쓴 걸 깨달았을 때
+- 성적 발표에서 생각보다 낮은 학점을 봤을 때
+- 월급날 직전 통장 잔고를 확인했을 때
+use_when_en:
+- When the file closes without saving right before the deadline
+- When you realize you haven't written a line the day before it's due
+- When you see a lower grade than you expected
+- When you check your balance just before payday
+avoid:
+- 진짜 사고·사망 소식을 다루는 영상
+- 광고·공모전에 드라마 장면 그대로 쓰기
+avoid_en:
+- Videos about real accidents or deaths
+- Using the drama clip as-is in ads or contests
+swap:
+  keep:
+  - 길게 끄는 비명
+  change:
+  - 절규하는 이유
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 3~4초, 원래 소리 그대로. 앞에 좌절하는 상황을 1초 먼저 보여 준다.
+  example:
+    situation: 과제 파일이 저장 안 된 걸 제출 1분 전에 알았을 때
+    text: 으아아아아아
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 장항선
+  works:
+  - 태왕사신기
+  situations:
+  - 절규
+  - 좌절
+  - 멘붕
+  - 마감
+  see:
+  - 갑옷
+  - 천막
+  - 입 벌린 얼굴
+  - 남자
+  topic:
+  - 드라마
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 태왕사신기
+  find:
+  - 갑옷 입은 장수가 비명 지름
+  - 으아아악 하는 사극 짤
+  - 전쟁터에서 절규하는 남자
+  - 태왕사신기 흑개
+  - 길게 소리 지르는 짤

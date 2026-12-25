@@ -1,0 +1,120 @@
+id: kekekrong
+name:
+  ko: 케케크롱
+  en: Kekekrong (meaningless filler)
+aliases:
+- 케이크랑
+- 출근… 왜 하지… 케케크롱
+kind: line
+origin:
+  region: kr
+  source: 유튜버 '잠깐마뇽'이 친구와 '케이크랑~' 하다 말이 꼬였고, 친구가 '케케크롱이 뭐야?' 하고 되물어 밈이 됨
+  year: 2025
+  who: 잠깐마뇽(유튜버)
+  line: 출근… 왜 하지… 케케크롱 / 배고파… 케케크롱 / 나 오늘 헤어졌어… 케케크롱
+  look: null
+  verified: web
+  src: https://maily.so/trendaword/posts/x1zgnd3poqg
+  src2: https://letter.wepick.kr/post/82
+fetch:
+  query:
+  - 케케크롱 뜻
+  - 잠깐마뇽 케케크롱
+  urls: []
+  local: null
+meaning: 뜻 없이 문장 끝에 붙여 감정을 대충 때우는 추임새
+explain: 유튜버 '잠깐마뇽'이 친구와 말하다 '케이크랑~'이 꼬였고, 친구가 '케케크롱이 뭐야?' 하고 되물으면서 생겼다. 아무 뜻이 없어서 푸념이든 자랑이든 끝에 붙인다. 감정을 길게 설명하기
+  귀찮을 때 쓴다.
+meaning_en: A meaningless tag stuck on the end of a sentence so you don't have to explain how you feel.
+emotion:
+- 무기력
+- 능청
+- 귀여움
+use_when:
+- 1교시에 겨우 갔더니 휴강 공지가 떠 있을 때
+- 알바 마감 직전에 단체 손님이 들어올 때
+- 헤어진 이야기를 길게 풀기 싫어 한 줄로 넘길 때
+- 점심 메뉴가 돈가스라 괜히 신날 때
+use_when_en:
+- When you drag yourself to a 9 a.m. class and find it cancelled
+- When a big group walks in just before closing
+- When you'd rather not explain the breakup
+- When lunch is pork cutlet and you're oddly thrilled
+avoid:
+- 진지한 사과·위로 자리에 쓰기
+avoid_en:
+- Serious moments of apology or comfort
+swap:
+  keep:
+  - 문장 끝 '케케크롱'
+  change:
+  - 앞 문장
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 푸념 자막은 평소처럼 띄우고, 끝의 '케케크롱'만 반 박 늦게 붙인다.
+  example:
+    situation: 기말이 4개 남은 날
+    text: 케케크롱
+    situation_en: Four finals left
+    text_en: 케케크롱 (filler sound)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-08
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 잠깐마뇽
+  works: []
+  situations:
+  - 무기력
+  - 푸념
+  - 추임새
+  - 무의미
+  - 일상
+  topic:
+  - 줄임말·신조어
+  - 유튜버·스트리머
+  - 말투·대사
+  find:
+  - 뜻 없는 추임새
+  - 말 꼬인 유행어
+  - 할 말 없을 때
+  - 귀여운 말실수
+  - 문장 끝에 붙이는 말
+  - 대충 때우는 말
+  - 잠깐마뇽
+  - 케이크랑 말실수
+variants:
+- text: 저런 환상적인 팝업 못가는 사람들도 있구낭 케케크롱
+  note: '디시 SOOP 버추얼 갤 글 제목: 자랑 끝에 놀리듯 붙임'
+  src: https://gall.dcinside.com/mini/board/view/?id=soopvirtualstreamer&no=2524429
+  best: true
+  text_en: So some people can't go to such a fantastic pop-up, huh 케케크롱 (teasing giggle)
+  note_en: DC Inside virtual-streamer board title; a teasing brag
+- text: 어제 먹은 감자탕 맛있었는데.. 케케크롱
+  note: 위픽 2025-09-02 예시
+  src: https://letter.wepick.kr/post/82
+  text_en: The gamjatang I ate yesterday was tasty.. 케케크롱 (filler sound)
+  note_en: Wepick example, 2025-09-02
+- text: 오오 당첨되었다 아싸뵹 케케크롱이
+  note: '디시 SOOP 버추얼 갤 글 제목: 좋은 일 생겼을 때 신나서 붙임'
+  src: https://gall.dcinside.com/mini/board/view/?id=soopvirtualstreamer&no=2413480
+  text_en: Ooh, I won! Yay 케케크롱
+  note_en: DC SOOP virtual gallery title; added when excited
+- text: 케케크롱 우끼끼
+  note: '디시 이세돌 갤 글 제목: 단독으로 장난스러운 웃음처럼'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=leesedol&no=4537860
+  text_en: 케케크롱 우끼끼 (kekekrong, ook-ook)
+  note_en: 'DC Isegye Idol gallery title: used alone like a playful laugh'

@@ -1,0 +1,107 @@
+id: bulgeum
+name:
+  ko: 불금
+  en: Bulgeum (TGIF / burning Friday)
+aliases:
+- 불타는 금요일
+kind: line
+origin:
+  region: kr
+  source: 주5일제 이후 일상 유행어
+  year: 2004
+  who: 직장인·청년층
+  line: 불금
+  look: (말뿐인 신조어)
+  verified: web
+  src: https://namu.wiki/w/%EB%B6%88%EA%B8%88
+  src2: https://www.donga.com/news/Culture/article/all/20150320/70230317/2
+fetch:
+  query:
+  - 불금 뜻
+  - 불타는 금요일 주5일
+  urls: []
+  local: null
+meaning: '''불타는 금요일''을 줄여 주말 전날 밤을 반기는 말'
+explain: '''불타는 금요일''을 줄인 말이다. 2004년 주5일제가 시행되면서 퍼졌고 2011년부터는 언론에서도 쓰였다. 다음 날 쉬니까 금요일 밤을 신나게 보내자는 뜻으로, 주말을 앞둔 설렘이나
+  약속 이야기를 할 때 쓴다.'
+meaning_en: Short for 'burning Friday,' Korea's everyday equivalent of TGIF after the five-day workweek took hold.
+emotion:
+- 설렘
+- 해방감
+- 신남
+use_when:
+- 금요일 4교시 종 치자마자 동기들과 약속 장소로 뛰어나갈 때
+- 평일 내내 밀린 피로를 풀려고 금요일 밤 치킨과 맥주를 시킬 때
+- 금요일 퇴근 10분 전 슬랙에 다들 주말 인사만 남기는 순간
+- 토요일에도 알바가 있어 남들의 금요일 밤을 부러워할 때
+- 약속이 취소돼 이불 속에서 폰만 보며 오히려 편안한 금요일 저녁
+use_when_en:
+- Sprinting out to meet classmates the second your last Friday class ends
+- Ordering chicken and beer Friday night to shake off the workweek
+- Watching Slack fill with weekend goodbyes ten minutes before clock-out
+- Envying everyone's Friday night while scheduled for a Saturday shift
+- Feeling quietly relieved when plans cancel and Friday stays cozy in bed
+avoid:
+- 과음이나 무리한 밤샘을 부추기는 영상
+- 토요일 근무가 있는 사람 앞에서 눈치 없이 던지는 자랑
+avoid_en:
+- Edits that encourage heavy drinking or reckless all-nighters
+- Bragging carelessly to coworkers scheduled to work Saturday
+swap:
+  keep:
+  - 두 글자 '불금'
+  change:
+  - 금요일을 보내는 방식(회식·집콕·야근)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 퇴근·하교 카운트다운 직후 경쾌한 효과음과 함께 붉은색 강조 자막으로 띄운다.
+  example:
+    situation: 금요일 저녁 6시 정각에 노트북을 덮을 때
+    text: 오늘 불금 드디어 시작
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2011'
+risk:
+  level: low
+  note: 누구나 쓰는 일상 줄임말이라 저작권 제약이 전혀 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 주말
+  - 퇴근
+  - 약속
+  - 해방감
+  see:
+  - 자막
+  - 텍스트
+  topic:
+  - 줄임말·신조어
+  - 회사
+  - 술
+  - 친구
+  from:
+  - 일상 대화
+  find:
+  - 한국판 TGIF
+  - 금요일 밤 신나게 논다는 줄임말
+  - 불목 불토 원래 말
+  - 불타는 금요일
+variants:
+- text: 변화 바람부는 회식 문화, ‘불목’에서 ‘불금’으로
+  note: 2019년 전북도민일보 기사 제목
+  src: https://www.domin.co.kr/news/articleView.html?idxno=1255244
+  text_en: Changing dinner culture shifts from 'Bulmok' (Thursday) to 'Bulgeum' (Friday)
+  note_en: 2019 Jeonbuk Domin Ilbo article headline

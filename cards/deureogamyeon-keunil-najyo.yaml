@@ -1,0 +1,117 @@
+id: deureogamyeon-keunil-najyo
+name:
+  ko: 들어가면 큰일 나죠
+  en: '"If it gets in there, that''s trouble!" (StarCraft broadcast)'
+aliases:
+- 들어가면 큰일나죠 이거는
+- 들어갔어요 들어갔어요
+- 망했어요 원본 그림
+- 스타 해설 손그림 영상
+kind: scene
+origin:
+  region: kr
+  source: 스타크래프트 슈퍼파이트 중계 해설(2007) '망했어요' 장면을 손그림으로 옮긴 영상
+  year: 2007
+  who: 스타크래프트 해설진
+  line: 어, 들어가면 큰일나죠 이거는!
+  look: 흰 바탕에 검은 선으로 대충 그린 두 인물이 '스타 해설' 책상 앞에서 소리를 지르며 호들갑 떠는 영상
+  verified: checked
+  src: https://namu.wiki/w/%EB%A7%9D%ED%96%88%EC%96%B4%EC%9A%94
+  src2: https://www.youtube.com/watch?v=VIGbq4z-f5s
+fetch:
+  query:
+  - 들어가면 큰일나죠 이거는
+  urls:
+  - url: https://www.youtube.com/watch?v=VIGbq4z-f5s
+    start: '0:00.0'
+    end: '0:05.5'
+    note: 손그림 두 인물이 '들어가면 큰일나죠 이거는'을 외치는 장면
+  local: null
+meaning: 일이 터질 것 같아 호들갑 떠는 중계 말투
+explain: 2007년 스타크래프트 대회 〈슈퍼파이트〉 중계에서 해설자들이 상대 유닛이 진영에 들어오자 허둥대며 외친 말이다. 이 중계는 '망했어요'로 유명해졌고, 한 이용자가 소리에 맞춰 손그림으로
+  그려 올렸다. 작은 일이 큰일처럼 느껴질 때 쓴다.
+meaning_en: A commentator's panicked cry from a 2007 StarCraft broadcast, redrawn as a rough hand-drawn video, used
+  to overreact to something about to go wrong.
+emotion:
+- 호들갑
+- 긴박
+- 당황
+use_when:
+- 친구가 게임에서 상대 진영에 들어가기 직전일 때
+- 조별과제 마감 5분 전에 파일 업로드 창이 뜨지 않을 때
+- 축구를 보다가 상대 선수가 우리 골문 앞으로 달려올 때
+- 룸메이트가 새벽에 라면 물을 쏟기 직전일 때
+use_when_en:
+- When your friend is about to run into the enemy base in a game
+- When the upload page won't load five minutes before the deadline
+- When an opposing player runs toward your goal while watching soccer
+- When your roommate is about to spill instant-noodle water at dawn
+avoid:
+- 특정 선수나 해설자를 조롱하는 용도
+- 진짜 사고나 사건 상황 중계
+- 광고·공모전에 방송 음성 그대로 쓰기
+avoid_en:
+- Mocking a specific player or commentator
+- Narrating a real accident or incident
+- Using the broadcast audio as-is in ads or contests
+swap:
+  keep:
+  - 호들갑스러운 말투
+  - 손그림 연출
+  change:
+  - 일이 터지려는 상황
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 5초쯤, 원래 소리 그대로. 일이 터질 것 같은 화면을 먼저 보여 주고 첫 외침에 맞춘다.
+  example:
+    situation: 마감 5분 전에 업로드 창이 멈췄을 때
+    text: 어, 들어가면 큰일나죠 이거는!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 방송 음성이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people: []
+  works:
+  - 스타크래프트
+  situations:
+  - 호들갑
+  - 긴박
+  - 불안
+  - 게임 중계
+  see:
+  - 흰 배경
+  - 손그림 인물
+  - 책상
+  - 스타 해설 글자
+  topic:
+  - 게임
+  - 유튜버·스트리머
+  - 말투·대사
+  from:
+  - 스타크래프트
+  find:
+  - 손그림 스타 해설 영상
+  - 들어갔어요 들어갔어요
+  - 스타크래프트 해설 밈
+  - 망했어요 원본 그림
+  - 호들갑 해설 짤
+variants:
+- text: 망했어요
+  note: 같은 중계에서 나온 대사로, 이 장면보다 더 널리 퍼진 유행어
+  src: https://namu.wiki/w/%EB%A7%9D%ED%96%88%EC%96%B4%EC%9A%94
+  text_en: Mang-haess-eo-yo ("I'm doomed")
+  note_en: A line from the same broadcast that spread even more widely than this one.
+  use: false

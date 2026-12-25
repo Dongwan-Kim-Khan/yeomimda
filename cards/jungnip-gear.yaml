@@ -1,0 +1,104 @@
+id: jungnip-gear
+name:
+  ko: 중립기어 박는다
+  en: Put it in neutral gear
+aliases:
+- 중립기어
+- 중립기어 박자
+- 중립기어 박아라
+kind: line
+origin:
+  region: kr
+  source: 인터넷 커뮤니티 유행어
+  year: 2018
+  who: ''
+  line: 중립기어 박는다
+  look: 논란이나 폭로 기사 댓글에 판단을 유보하겠다는 뜻으로 적는 문구
+  verified: web
+  src: https://namu.wiki/w/%EC%A4%91%EB%A6%BD%EA%B8%B0%EC%96%B4(%EC%9D%B8%ED%84%B0%EB%84%B7%20%EC%9A%A9%EC%96%B4)
+  src2: https://www.mediaus.co.kr/news/articleView.html?idxno=170722
+fetch:
+  query:
+  - 중립기어 박는다
+  - 중립기어
+  urls: []
+  local: null
+meaning: 확실한 근거가 나오기 전까지 어느 편도 들지 않고 지켜보겠다는 뜻
+explain: 자동차 기어를 중립(N)에 두듯, 논란이나 폭로에서 사실관계가 충분히 드러나기 전까지 어느 편도 들지 않고 지켜보겠다는 인터넷 유행어다. 무분별한 여론 재판을 경계하는 맥락에서 생겼고,
+  양쪽 입장이 모두 나올 때까지 판단을 미룰 때 쓴다.
+meaning_en: Like shifting a car into neutral, it means holding off on taking sides or judging a controversy until
+  verified facts come out.
+emotion:
+- 신중
+- 관망
+- 유보
+- 차분
+use_when:
+- 단톡방에 친구 둘이 싸웠다는 소문이 한쪽 말만 들려올 때
+- 동아리나 학과 커뮤니티에 근거 없는 폭로 글이 먼저 올라왔을 때
+- 회사 점심 자리에서 확인 안 된 인사 소문에 대한 의견을 물을 때
+- 연예인이나 유튜버 논란 기사에 상대 측 해명이 아직 안 나왔을 때
+- 게임 패치 유출 루머가 돌지만 공식 공지가 아직 뜨지 않았을 때
+use_when_en:
+- When you only hear one side of a fight between two friends in the group chat
+- When an unverified rumor pops up on a campus or club board
+- When coworkers ask your opinion on unconfirmed office gossip over lunch
+- When controversy news breaks before the other party has responded
+- When game patch leaks circulate before any official announcement
+avoid:
+- 이미 명백한 사실과 증거가 밝혀진 사안에서 책임을 회피할 때
+- 특정 쪽을 옹호하려는 의도를 감추며 말만 중립인 척할 때
+avoid_en:
+- Using it to evade taking a stand when clear facts and evidence are already confirmed
+- Pretending to be neutral solely to shield one side
+swap:
+  keep:
+  - 자동차 중립기어 비유
+  - 판단 유보 태도
+  change:
+  - 지켜보려는 논란이나 사건
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 자동차 기어 변속 효과음과 함께 자막을 넣으면 직관적이다.
+  example:
+    situation: 친구가 '걔가 먼저 잘못했대'라며 소문을 전할 때
+    text: 일단 양쪽 말 다 나올 때까지 중립기어 박는다
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 일상에서 흔히 쓰는 인터넷 표현이라 저작권 부담은 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 논란
+  - 관망
+  - 판단 유보
+  - 루머
+  see:
+  - 댓글
+  - 자동차 기어 비유
+  topic:
+  - 말투·대사
+  - 뉴스
+  - 줄임말·신조어
+  - 인터넷 문화
+  from:
+  - 인터넷 커뮤니티
+  find:
+  - 아직 모른다 지켜보자
+  - 양쪽 말 다 듣고 판단
+  - 섣불리 편 안 든다

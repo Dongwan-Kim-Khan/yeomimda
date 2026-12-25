@@ -1,0 +1,134 @@
+id: eung-aniya
+name:
+  ko: 응 아니야
+  en: Yeah, no (Eung aniya)
+aliases:
+- ㅇㅇㄴㅇ
+- 응 안 사
+- 응~ 아니야~
+- 응 안돼
+kind: line
+origin:
+  region: kr
+  source: 인터넷 커뮤니티 급식체(디시·다음팟·아프리카TV에서 시작됐다는 여러 설이 있음)
+  year: 2015
+  who: 커뮤니티·방송 채팅 말투
+  line: 응~ 아니야~
+  look: 문구 밈. 말투가 핵심이라 자막으로 쓰고 '응~'을 길게 늘임. 짤방도 있음(블로그).
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%91%20%EC%95%84%EB%8B%88%EC%95%BC
+  src2: https://everymemes.tistory.com/315
+fetch:
+  query:
+  - 응 아니야 뜻
+  - 응 아니야 유래
+  urls: []
+  local: null
+meaning: 상대 말을 알겠지만 그건 아니라고 깐죽거리며 무시하는 말
+explain: 상대 말을 알아들었지만 그건 아니라고 깐죽대며 쳐 내는 말. 인터넷 커뮤니티 급식체에서 나왔고 '응~'을 길게 늘여 쓴다.
+meaning_en: '''Yeah, no'' — cheekily brushing off what someone said even though you get it.'
+emotion:
+- 깐죽
+- 무시
+- 능청
+use_when:
+- 남의 말을 가볍게 쳐 내는 컷
+- '''공부 안 한 거 맞지?'' 같은 물음에 뻔뻔하게 대답'
+- 친구끼리 장난 반박
+use_when_en:
+- Casually dismissing someone's point
+- Shameless answer to 'You didn't study, right?'
+- Playful comeback between friends
+avoid:
+- '윗사람·낯선 사람에게 쓰기(나무위키: 기분 나빠 할 수 있음)'
+- 진지한 사과·상담 장면
+avoid_en:
+- 'Saying it to elders or strangers (Namuwiki: it can offend)'
+- Serious apology or counseling scenes
+swap:
+  keep:
+  - '''응''을 길게 늘이는 억양'
+  - 뒤를 부정으로 뒤집는 구조
+  change:
+  - 부정하는 내용 낱말
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: null
+  example:
+    situation: '''이번엔 일찍 잘 거지?'''
+    text: 응 아니야
+    situation_en: '''Sleeping early this time?'''
+    text_en: 응 아니야 (yeah, no)
+tts:
+  ok: true
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: 2015년경 유행해서 지금은 일부 어린 층만 쓰는 낡은 말이에요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 감스트(설로 언급)
+  works:
+  - 다음팟TV
+  - 아프리카TV
+  situations:
+  - 반박
+  - 깐죽
+  - 무시
+  - 장난
+  - 부정
+  topic:
+  - 말투·대사
+  - 인터넷 문화
+  - 유튜버·스트리머
+  from:
+  - 아프리카TV
+  - 다음팟TV
+  find:
+  - 알겠지만 아니야
+  - 깐죽거리는 말투
+  - 거절하는 말
+  - 응 안 사
+  - 비웃으며 거절
+  - 능글맞은 거절
+  - 늘여 말하는 거절
+  - 알았어 근데 싫어
+variants:
+- text: 나 허리 라인 예술이지? 응 아니야ㅋㅋ
+  note: 유튜브 쇼츠 제목 — 자랑에 바로 아니라고 받아침
+  src: https://www.youtube.com/shorts/v-wv1eo0bPc
+  best: true
+  text_en: My waistline is a work of art, right? 응 아니야 (yeah, no) lol
+  note_en: 'YouTube Shorts title: a brag shot down right away'
+- text: 응 안 사
+  note: 원류로 추정되는 형태(다음팟 롤 중계 광고 때)
+  src: https://namu.wiki/w/%EC%9D%91%20%EC%95%84%EB%8B%88%EC%95%BC
+  use: false
+- text: ㅇㅇㄴㅇ
+  note: 초성 표기
+  src: https://namu.wiki/w/%EC%9D%91%20%EC%95%84%EB%8B%88%EC%95%BC
+  use: false
+- text: Yeah... no.
+  note: 영어권에서 가장 가까운 표현으로 소개
+  src: https://namu.wiki/w/%EC%9D%91%20%EC%95%84%EB%8B%88%EC%95%BC
+  use: false
+- text: 내릴꺼 같지? 응 아니야
+  note: 디시 미국주식 갤러리 '산타 랠리 주간이여~~~ 가즈아' 글 본문 — 하락 걱정을 깐죽대며 반박
+  src: https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=18888823
+  text_en: Think it'll drop? 응 아니야 (yeah, no)
+  note_en: DC Inside US stocks board post; cheekily dismissing drop fears
+- text: 응아니야 부롯이 내년에 먼저 새 롤코산뜯고지을거같든데
+  note: 디시 놀이공원 갤러리 글 제목 — 남의 예상을 반박하며 시작
+  src: https://gall.dcinside.com/board/view/?id=amusementpark&no=81121
+  text_en: 응아니야 (yeah, no), I think Busan Lotte will tear down and build a new coaster first next year
+  note_en: DC amusement park gallery title; rebutting a prediction

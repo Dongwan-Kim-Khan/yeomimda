@@ -1,0 +1,111 @@
+id: nangnanghage
+name:
+  ko: 낭낭하게
+  en: Nangnanghage (Generously / Plenty of)
+aliases:
+- 낭낭하다
+- 낭낭하게 주세요
+kind: line
+origin:
+  region: kr
+  source: 배달의민족 리뷰 게시물 (2014년 6월 14일)
+  year: 2014
+  who: 배달 앱 이용자(보통 사람)
+  line: 양좀 낭낭하게 달라고했는데ㅠㅠ
+  look: (대사 없음)
+  verified: web
+  src: https://namu.wiki/w/%EB%82%AD%EB%82%AD%ED%95%98%EB%8B%A4
+  src2: https://www.the-pr.co.kr/news/articleView.html?idxno=46667
+fetch:
+  query:
+  - 낭낭하게 뜻
+  - 낭낭하다 유래
+  urls: []
+  local: null
+meaning: '''넉넉하게''를 대신해 양이나 느낌을 푸짐하게 달라고 하거나 가득하다는 뜻의 말'
+explain: 2014년 6월 배달의민족 리뷰에 '양 좀 낭낭하게 달라고 했는데'라는 말이 적힌 글이 캡처로 돌면서 퍼졌다. 어감이 귀여워 '넉넉하게', '가득'을 대신하는 말로 굳었다. 음식 양을
+  많이 달라고 하거나 어떤 분위기가 가득할 때 쓴다.
+meaning_en: A playful slang twist on 'generously' or 'plenty,' originating from a viral 2014 food-delivery app review
+  and now used for generous portions or strong vibes.
+emotion:
+- 유쾌함
+- 풍족함
+- 익살
+use_when:
+- 마라탕이나 떡볶이 주문 메모에 소스를 넉넉히 넣어 달라고 적을 때
+- 여름휴가 연차를 길게 이어 써서 푹 쉴 계획을 말할 때
+- 카페 사진이나 플레이리스트에서 계절 분위기가 물씬 날 때
+- 용돈이나 성과급을 생각보다 두둑하게 받았을 때 자랑할 때
+use_when_en:
+- When asking for extra sauce in a tteokbokki delivery note
+- When planning a nice long stretch of vacation days
+- When a cafe photo or playlist gives off strong seasonal vibes
+- When bragging about receiving a generous allowance or bonus
+avoid:
+- 실제 자영업자나 특정 소비자를 비난하는 맥락
+- 정확한 수량을 적어야 하는 업무·계약 문서
+avoid_en:
+- Blaming real small-business owners or individual customers
+- Formal business or contract documents needing exact quantities
+swap:
+  keep:
+  - '''넉넉하게'' 대신 쓰는 둥근 어감의 ''낭낭하게'''
+  change:
+  - 많이 달라고 하는 대상이나 풍기는 분위기
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 음식에 소스를 붓는 장면이나 꽉 찬 장바구니 컷에 자막으로 붙이면 직관적이다.
+  example:
+    situation: 단골 분식집에서 튀김 소스를 듬뿍 찍어 달라고 부탁할 때
+    text: 이모님 소스 낭낭하게 부탁드려요
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2014-06
+risk:
+  level: low
+  note: 원래 리뷰 글쓴이를 특정하거나 캡처를 그대로 쓰지 않으면 말 자체는 문제없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 배달주문
+  - 요청
+  - 분위기표현
+  - 과장
+  see:
+  - 배달 앱 요청사항
+  - 푸짐한 음식 자막
+  topic:
+  - 줄임말·신조어
+  - 음식
+  - 쇼핑
+  - 말투·대사
+  from:
+  - 배달의민족
+  find:
+  - 넉넉하게 다른 말
+  - 배달 리뷰 유행어
+  - 소스 많이 주세요 밈
+  - 짜장면 양 유래
+variants:
+- text: 과즙미 낭낭하다
+  note: 더피알 기사(2021-04-05)에 소개된 활용 표현
+  src: https://www.the-pr.co.kr/news/articleView.html?idxno=46667
+  text_en: Bursting with fruity charm
+  note_en: Variant usage cited in a 2021 The PR article
+- text: 낭낭한 느낌의 니트
+  note: 더피알 기사(2021-04-05)에 소개된 패션 활용 표현
+  src: https://www.the-pr.co.kr/news/articleView.html?idxno=46667
+  text_en: A knit sweater with a loose, cozy fit
+  note_en: Fashion usage cited in a 2021 The PR article

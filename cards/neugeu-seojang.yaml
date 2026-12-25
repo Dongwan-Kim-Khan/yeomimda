@@ -1,0 +1,133 @@
+id: neugeu-seojang
+name:
+  ko: 느그 서장 남천동 살제?
+  en: Your chief lives in Namcheon-dong
+aliases:
+- 느그 서장
+- 범죄와의 전쟁
+- 느그 서장 남천동 살제
+- 남천동
+- 최익현 사우나 꼬장
+- 내가 임마 느그 서장이랑 임마
+kind: line
+origin:
+  region: kr
+  source: '영화 범죄와의 전쟁: 나쁜놈들 전성시대 (2012)'
+  year: 2012
+  who: 최익현(최민식)
+  line: 느그 서장 남천동 살제? (뒤로 '내가 임마 느그 서장이랑…' 인맥 과시)
+  look: 경찰서에서 큰소리치는 최민식
+  verified: checked
+  src: https://namu.wiki/w/%EB%8A%90%EA%B7%B8%20%EC%84%9C%EC%9E%A5%20%EB%82%A8%EC%B2%9C%EB%8F%99%20%EC%82%B4%EC%A0%9C
+fetch:
+  query:
+  - 범죄와의 전쟁 느그 서장 남천동
+  urls:
+  - url: https://www.youtube.com/watch?v=61-mqnCpf90
+    start: '2:17.5'
+    end: '2:28.2'
+    note: '쇼박스 SHOWBOX(공식) — 영화 범죄와의 전쟁(2012) 배급사 쇼박스 공식 클립. 경찰서에서 최익현(최민식)이 큰소리치는 장면. 실제 대사: "느그 서장 남천동 살제? 예!
+      내가 임마 느그 서장이랑 어저께도 같이 밥 먹고 사우나도 같이 가고 다 했어!"'
+  local: null
+meaning: 높은 사람을 안다고 인맥 과시
+explain: '영화 〈범죄와의 전쟁: 나쁜놈들 전성시대〉(2012)에서 최익현(최민식)이 경찰서에서 한 대사. 높은 사람을 안다며 인맥을 과시하고 큰소리칠 때 쓴다.'
+meaning_en: '''Your chief lives in Namcheon-dong, right?'' — showing off that you know powerful people.'
+emotion:
+- 허세
+- 인맥 과시
+use_when:
+- '''나 ○○ 아는 사람이야'' 허세'
+- 학과 사무실에서 교수님 잘 안다고 큰소리칠 때
+- 식당에서 사장님과 친하다며 서비스를 달라고 큰소리칠 때
+- 친구가 아는 형이 다 해결해 준다며 허세를 부릴 때
+use_when_en:
+- Bragging 'I know ○○'
+- When you boast at the department office that you know the professor well
+- When you brag to the owner about being close and ask for freebies
+- When a friend swaggers that their connection can fix everything
+avoid:
+- 실제 인맥 청탁·비리를 부추기는 쪽으로 쓰기
+- 영화 장면을 길게 쓰기(저작권)
+- 경상도 말투를 표준어로 바꿔 쓰기
+avoid_en:
+- Using it to encourage real favors through connections or corruption
+- Using the movie scene for long
+- Changing the Gyeongsang dialect to standard Korean
+swap:
+  keep:
+  - 경상도 말투
+  change:
+  - '''서장'' 자리 인물'
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: hero 3초. 인맥 자랑을 하는 컷에 대사를 원음으로 쓰고 자막 없이 말투만 살린다. 릴스 전용.
+  example:
+    situation: 학과 사무실 아는 척
+    text: 느그 조교님 학생회관 살제?
+    situation_en: Acting like I know the department office
+    text_en: Your TA lives in the student union, right?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+risk:
+  level: high
+  note: 청소년관람불가 영화라 대사 앞뒤에 욕설이 많아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 최익현(최민식)
+  - 최형배(하정우)
+  - 김판호
+  - 윤종빈(감독)
+  - 최민식
+  works:
+  - '범죄와의 전쟁: 나쁜놈들 전성시대(2012, 청소년관람불가)'
+  situations:
+  - 인맥 과시
+  - 허세
+  - 높은 사람 안다고 큰소리
+  - 경찰서
+  - 빽
+  - 꼬장
+  see:
+  - 아저씨
+  - 경찰서
+  - 경찰
+  topic:
+  - 영화
+  - 말투·대사
+  - 코미디
+  from:
+  - 범죄와의 전쟁
+  find:
+  - 인맥 자랑
+  - 높은 사람 안다고 큰소리
+  - 경찰서에서 소리침
+  - 부산 사투리 협박
+  - 서장 아는 사람
+  - 조폭 영화 대사
+  - 뒷배 자랑
+  - 내가 누구 아는지 알아
+variants:
+- text: 내가 임마 느그 서장이랑 임마! 어저께도! 같이 밥 묵고! 사우나도 같이 가고, 마 다 해써!
+  note: 같은 장면에서 이어지는 인맥 과시 대사(욕설 부분은 뺌)
+  src: https://namu.wiki/w/%EB%8A%90%EA%B7%B8%20%EC%84%9C%EC%9E%A5%20%EB%82%A8%EC%B2%9C%EB%8F%99%20%EC%82%B4%EC%A0%9C
+  use: false
+- text: 살아있네
+  note: '''느그 서장 남천동 살제''와 함께 영화의 아이콘이 된 또 다른 대사'
+  src: https://namu.wiki/w/%EB%8A%90%EA%B7%B8%20%EC%84%9C%EC%9E%A5%20%EB%82%A8%EC%B2%9C%EB%8F%99%20%EC%82%B4%EC%A0%9C
+  use: false
+- text: 남천동에 오대수씨 방문 하셨습니다
+  note: 다른 영화 인물(올드보이 오대수)을 섞은 패러디 영상 제목
+  src: https://www.youtube.com/watch?v=GmuYjy0aQ1U
+  text_en: Mr. Oh Dae-su has paid a visit to Namcheon-dong
+  note_en: Parody video title mixing in Oldboy's Oh Dae-su

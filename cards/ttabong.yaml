@@ -1,0 +1,140 @@
+id: ttabong
+name:
+  ko: 따봉
+  en: null
+aliases:
+- 엄지척
+- 엄지 척
+- thumbs up
+kind: line
+origin:
+  region: kr
+  source: 롯데칠성음료 광고에서 유행한 말(포르투갈어 tá bom에서)
+  year: null
+  who: null
+  line: 따봉
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EB%94%B0%EB%B4%89
+fetch:
+  query:
+  - 따봉 롯데칠성 광고
+  urls:
+  - url: https://www.youtube.com/watch?v=APbv8FQHqc8
+    start: '0:20.5'
+    end: '0:23.5'
+    note: 1989년 롯데칠성 델몬트 오렌지주스 광고에서 콧수염 남성이 카메라를 향해 웃으며 외치고 자막 '「따봉」은 "매우 좋다"는 브라질어'가 뜨는 대표 장면(20.5~21.5초 인물 클로즈업,
+      이후 단체 환호).
+  local: null
+meaning: 엄지를 올리며 좋다는 표시
+explain: 엄지를 올리며 좋다는 표시를 하는 말로, 롯데칠성음료 광고에서 유행했고 포르투갈어 'tá bom'에서 왔다. 괜찮다고 인정하거나 칭찬할 때 쓴다.
+meaning_en: '''Ttabong'' — a thumbs-up meaning ''great!'' (from Portuguese ''tá bom'').'
+emotion:
+- 칭찬
+- 익살
+use_when:
+- '"좋아요" 표시 자막'
+- 엄지 컷
+- 친구가 새 헤어스타일이 괜찮다고 인정해 줄 때
+- 발표 연습을 지켜본 친구가 합격점을 줄 때
+- 엄마가 만든 반찬이 오늘따라 최고라고 칭찬할 때
+use_when_en:
+- '''Like'' caption'
+- Thumbs-up shots
+- When a friend approves of your new haircut
+- When a friend gives your practice talk a pass
+- When you praise your mom's cooking as the best today
+avoid:
+- 진지한 평가·칭찬에 가볍게 쓰기
+- 광고 원본 영상을 가져오기
+- 옛날 말이라 최신 말투처럼 소개하기
+avoid_en:
+- Using it lightly for serious evaluation or praise
+- Taking the original ad footage
+- Introducing this old word as current slang
+swap:
+  keep:
+  - 엄지 제스처
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 엄지 컷에 한 줄로 올린다.
+  example:
+    situation: 친구 발표 끝
+    text: 따봉
+    situation_en: A friend's presentation ends
+    text_en: 따봉 (thumbs up, great!)
+tts:
+  ok: true
+  read: '**따봉**~'
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 광고 원본은 쓰지 마세요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 김종성(광고 내레이션 성우)
+  - 정종철
+  - 이수만
+  - 최진희
+  works:
+  - 델몬트 오렌지 주스 광고(1989, 롯데칠성음료, 대홍기획)
+  - KBS 유머 1번지
+  - KBS 개그콘서트
+  - 음료 따봉 CF
+  situations:
+  - 칭찬
+  - 최고
+  - 확인 OK
+  - 감사
+  - 좋다
+  - 응원
+  see:
+  - 엄지
+  - 엄지척
+  - 오렌지 주스
+  topic:
+  - 광고
+  - 말투·대사
+  - 음식
+  from:
+  - 델몬트
+  - 개그콘서트
+  - KBS 유머 1번지
+  find:
+  - 엄지 올리며 좋다
+  - 옛날 광고 유행어
+  - 주스 광고 말
+  - 최고라는 뜻
+  - 엄지척 말
+  - 좋다는 표시
+  - 90년대 유행어
+  - 따봉 외치기
+variants:
+- text: 거봉!
+  note: 2000년대 초중반 개그콘서트에서 정종철이 따봉 광고를 패러디하며 '따봉' 대신 '거봉'을 외침
+  src: https://namu.wiki/w/%EB%94%B0%EB%B4%89
+  best: true
+  text_en: Geobong (a big grape)!
+  note_en: Jung Jong-chul's Gag Concert parody of the ad
+- text: 대끼리
+  note: 광고와 비슷한 시기 KBS 유머 1번지가 대구사과로 바꿔 '대끼리'를 외침
+  src: https://namu.wiki/w/%EB%94%B0%EB%B4%89
+  text_en: 대끼리 ('awesome!' in dialect)
+  note_en: KBS comedy show's Daegu-apple version, same era as the ad
+- text: 맛있구마
+  note: 2003 롯데제과 고구마 아이스크림 CF가 따봉 광고를 패러디(인기 없어 단종)
+  src: https://namu.wiki/w/%EB%94%B0%EB%B4%89
+  text_en: 맛있구마 (It's tasty — with a sweet potato pun)
+  note_en: 2003 Lotte sweet-potato ice cream ad parodying the 따봉 ad

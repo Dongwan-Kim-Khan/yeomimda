@@ -1,0 +1,108 @@
+id: tto-meokgo-sipeun
+name:
+  ko: 또 먹고 싶은 말차
+  en: Matcha I Want to Eat Again
+aliases:
+- 또 먹고 싶은 탐닉입니다
+- OO원이지만 또 먹고 싶은
+- 공간 탐닉 말차
+- 동구리 말차
+kind: format
+origin:
+  region: kr
+  source: 공간 탐닉 Space Tamnik (유튜브 쇼츠)
+  year: null
+  who: 공간 탐닉
+  line: N원이지만 또 먹고 싶은 말차 ○○입니다
+  look: 짧은 음식 클로즈업 첫머리에 가격·만족도 멘트가 나오고 '동구리'로 불리는 배경음이 깔리는 쇼츠 형식
+  verified: checked
+  src: https://namu.wiki/w/%EA%B3%B5%EA%B0%84%20%ED%83%90%EB%8B%89%20Space%20Tamnik
+  src2: https://www.youtube.com/watch?v=wuXJIgvU9dM
+fetch:
+  query:
+  - 공간 탐닉 말차
+  - 또 먹고 싶은 탐닉입니다
+  urls:
+  - url: https://www.youtube.com/watch?v=wuXJIgvU9dM
+    start: '0:00.0'
+    end: '0:04.6'
+    note: '''6,500원이지만 또 먹고 싶어서 다시 찾아온 나고야 말차 푸딩입니다'' 도입부'
+  local: null
+meaning: 가격과 재방문 의사를 첫 문장에 박고 특유의 배경음과 묶어 패러디하는 후기 말투
+explain: 먹방·여행 쇼츠 유튜버 공간 탐닉의 첫 멘트 'n원이지만 또 먹고 싶은 ○○입니다'에서 나왔다. 말차를 좋아하는 채널이라 패러디도 말차 음식이 많고 게임 같은 것에도 붙는다. 값을 한
+  음식이나 경험을 짧게 평할 때 쓴다.
+meaning_en: A short review line from YouTuber Space Tamnik, 'It was ___ won, but I'd eat this ___ again', often
+  parodied with matcha foods.
+emotion:
+- 만족
+- 능청
+- 리뷰 감성
+use_when:
+- 조금 비쌌지만 돈값 제대로 한 학교 앞 맛집 후기를 올릴 때
+- 밤새 야근하고 먹은 편의점 야식이 뜻밖에 최고였을 때
+- 왕복 2시간 걸린 팝업스토어에서 굿즈를 건지고 뿌듯해할 때
+- 말차 맛 디저트나 음료를 볼 때마다 장난스럽게 영상 오프닝처럼 읊을 때
+use_when_en:
+- When posting a review of a pricey campus eatery that was worth every won
+- When a late-night convenience store meal hits unexpectedly hard after overtime
+- When you spent 2 hours traveling to a pop-up store and scored great merch
+- When jokingly narrating any matcha dessert like a viral food Short
+avoid:
+- 원곡 배경음이나 쇼츠 영상을 허락 없이 그대로 광고에 삽입하기
+- 실제로 불만족했던 협찬 제품에 억지로 쓰는 허위 후기
+avoid_en:
+- Dropping the original song or Shorts footage into ads without permission
+- Faking praise on a sponsored product you actually disliked
+swap:
+  keep:
+  - '''N원이지만 또 먹고 싶은 ○○입니다'' 첫 문장 구조'
+  change:
+  - 가격·소요 시간과 대상 음식·경험
+edit:
+  layout: full
+  sec: 4.5
+  audio: none
+  note: 음식 클로즈업 첫 4초에 차분한 목소리와 흰색 중앙 자막으로 가격·평가를 얹는다.
+  example:
+    situation: 지갑은 가벼워졌지만 만족스러운 저녁 밥상 앞에서
+    text: 18,000원이지만 또 먹고 싶은 제육 정식입니다
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 말투만 따라 쓰는 건 괜찮지만, 유튜버 영상이나 배경음 원곡은 각각 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 공간 탐닉
+  works: []
+  situations:
+  - 맛집 리뷰
+  - 말차
+  - 가성비
+  - 쇼츠 도입부
+  - 재방문
+  see:
+  - 디저트 클로즈업
+  - 말차 푸딩
+  - 자막
+  topic:
+  - 유튜버·스트리머
+  - 말투·대사
+  - 음식
+  from:
+  - 공간 탐닉
+  find:
+  - 얼마지만 또 먹고 싶은 말차
+  - 말차에 진심인 쇼츠 유튜버
+  - 동구리 브금 말차 쇼츠
+  - 디저트 리뷰 첫 멘트 패러디

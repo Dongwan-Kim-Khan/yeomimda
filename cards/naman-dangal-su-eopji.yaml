@@ -1,0 +1,116 @@
+id: naman-dangal-su-eopji
+name:
+  ko: 나만 당할 수 없지
+  en: I can't be the only one to suffer
+aliases:
+- 나만 당할 수 없다
+- 나만 볼 수 없지
+- 나만 당할 수(는) 없지
+kind: line
+origin:
+  region: kr
+  source: 인터넷 유행 문장 + 코믹 메이플스토리 만화 컷 짤방
+  year: null
+  who: null
+  line: 나만 당할 수 없지
+  look: 글자 한 줄 또는 만화 컷 짤방. 안 좋은 걸 봤을 때 다른 사람에게 보내며 쓴다.
+  verified: web
+  src: https://namu.wiki/w/%EB%82%98%EB%A7%8C%20%EB%8B%B9%ED%95%A0%20%EC%88%98%20%EC%97%86%EC%A7%80
+  src2: https://www.tenasia.co.kr/article/2020040569234
+fetch:
+  query:
+  - 나만 당할 수 없지 짤
+  - 나만 볼 수 없지
+  urls: []
+  local: null
+meaning: 겪은 괴로움에 남도 끌어들이겠다는 말
+explain: 안 좋은 일을 당하거나 못 볼 것을 봤을 때 혼자 당하긴 억울하다며 쓰는 말이다. 코믹 메이플스토리 만화 컷 짤로 많이 돌고 '나만 볼 수 없지'로도 바꾼다. 물귀신처럼 친구를 끌어들일
+  때 쓴다.
+meaning_en: '''I''m not suffering alone'' — dragging someone else into it.'
+emotion:
+- 물귀신
+- 장난
+- 억울함
+use_when:
+- 이상한 맛 신상 음료를 마시고 친구에게 한 입 권할 때
+- 머리에서 안 떠나는 광고 노래를 단톡방에 올릴 때
+- 공강 날 학교에 온 김에 친구까지 불러낼 때
+- 흉한 합성 사진을 보고 바로 누군가에게 보낼 때
+use_when_en:
+- When a weird new drink makes you offer a friend a sip
+- When you post the jingle stuck in your head
+- When you drag a friend to campus on a free day
+- When you forward a cursed edit right away
+avoid:
+- 실제 피해를 입힌 뒤 사과 대신 쓰기
+avoid_en:
+- Using it instead of an apology after causing real harm
+swap:
+  keep:
+  - '"나만 당할 수 없지/없다/없어" 문장'
+  - 다른 사람도 같이 겪게 한다는 의도
+  change:
+  - '"당할" 자리에 볼·먹을·들을'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 내가 당하는 컷 직후 공유 버튼 누르는 손을 보여 주고, 친구 알림이 뜨는 데서 끊는다.
+  example:
+    situation: 대외활동 팀플 단톡에 올린 마감 공지
+    text: 나만 당할 수 없지
+    situation_en: Deadline notice posted in the team group chat
+    text_en: I can't be the only one to suffer
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 짤 원본은 코믹 메이플스토리 컷이라 권리자가 있어요. 문구만 쓰면 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 코믹 메이플스토리
+  situations:
+  - 물귀신
+  - 같이 당하기
+  - 혐짤 공유
+  - 단톡방
+  - 팀플
+  see:
+  - 만화
+  topic:
+  - 게임
+  - 말투·대사
+  from:
+  - 메이플스토리
+  find:
+  - 나 혼자 당할 순 없어
+  - 같이 당하자
+  - 못 볼 것 봤을 때
+  - 끌어들이기
+  - 못 볼 걸 보냄
+  - 혐오 짤 공유
+  - 만화 컷
+  - 당하는 건 같이
+variants:
+- text: 나만 볼 수 없지
+  note: 이미지 관련으로 쓰는 변형
+  src: https://namu.wiki/w/%EB%82%98%EB%A7%8C%20%EB%8B%B9%ED%95%A0%20%EC%88%98%20%EC%97%86%EC%A7%80
+  best: true
+  text_en: I can't be the only one to see this
+  note_en: 'Namuwiki: variant used for images'
+- text: 런닝맨 유재석, 나만 당할 수 없지 "이광수·지석진 나가"
+  note: 텐아시아 2020-04-05 기사 제목(예능에서 같은 뜻으로 쓰임)
+  src: https://www.tenasia.co.kr/article/2020040569234
+  text_en: 'Running Man''s Yoo Jae-suk, 나만 당할 수 없지 (not suffering alone): "Lee Kwang-soo, Ji Suk-jin, out"'
+  note_en: TenAsia headline, 2020-04-05

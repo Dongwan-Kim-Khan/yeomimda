@@ -1,0 +1,137 @@
+id: kkinyeoogeora
+name:
+  ko: 낉여오거라
+  en: Kkinyeo-ogeora (boil it!)
+aliases:
+- 끓여오거라
+- 낉여오너라
+- 낉여오니라
+- 낋여오거라
+- 낉여오거라 강아지
+kind: line
+origin:
+  region: kr
+  source: NCT WISH 유우시 합성짤 (피자 타이쿤 게임 장면) / 강아지 버전
+  year: null
+  who: 유우시(합성짤 원본)
+  line: 낉여오거라
+  look: '''끓여오거라''를 변형한 명령체. 피자 게임 장면에 인물 얼굴을 합성한 짤, 이후 강아지 짤 버전이 대중적으로 퍼짐'
+  verified: web
+  src: https://namu.wiki/w/%EB%82%89%EC%97%AC%EC%98%A4%EA%B1%B0%EB%9D%BC
+fetch:
+  query:
+  - 낉여오거라 밈
+  - 낉여오거라 강아지
+  urls: []
+  local: null
+meaning: 무언가를 당장 대령하라는 장난 섞인 명령
+explain: '''끓여오거라''를 일부러 틀리게 쓴 말이다. NCT WISH 팬이 만든 유우시 합성짤에서 시작해 강아지 짤로 널리 퍼졌다. 라면뿐 아니라 플레이리스트처럼 무엇이든 내놓으라고 당당하게
+  요구할 때 쓴다.'
+meaning_en: A mock-royal way of demanding that something be brought to you right now
+emotion:
+- 요구
+- 당당함
+- 웃김
+use_when:
+- 야식이 당겨 동생에게 라면을 대령하라고 외칠 때
+- 시험 기간에 친구에게 족보를 내놓으라고 조를 때
+- 주말 드라이브에서 운전하는 친구에게 노래를 요구할 때
+- 오래 안 올라온 웹툰의 다음 화를 기다리다 지칠 때
+use_when_en:
+- When you order your sibling to bring ramen at midnight
+- When you demand past exams from a friend during finals
+- When you ask the driver for a playlist on a road trip
+- When you're tired of waiting for the next webtoon episode
+avoid:
+- 아이돌 합성짤을 그대로 쓰기
+- 불쾌감을 주는 요구에 쓰기
+- '''~을 낉여오거라'' 말투를 풀어 쓰기'
+avoid_en:
+- Using the composited idol image as is
+- Demands that make people uncomfortable
+- Rewording the '~을 낉여오거라' speech style into plain words
+swap:
+  keep:
+  - '''~을 낉여오거라'' 말투'
+  change:
+  - 요구 대상 낱말
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 먹고 싶은 컷에 한 줄 요구로 올린다.
+  example:
+    situation: 룸메한테
+    text: 라면을 낉여오거라
+    situation_en: To my roommate
+    text_en: Boil me some ramyeon! (낉여오거라, mock-royal order)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 아이돌 사진과 게임 캡처가 들어간 짤은 원본에 권리가 있어요. 문구만 쓰는 쪽이 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 유우시(NCT WISH, 합성짤 원본)
+  - 임정환(대성 마이맥 강사, 반응 영상)
+  works:
+  - NCT WISH
+  - 좋은 피자, 위대한 피자(피자 타이쿤 게임 장면)
+  - 햄부기 밈(유래 추정)
+  situations:
+  - 강하게 요구
+  - 명령
+  - 라면
+  - 음식 요구
+  - 플레이리스트
+  - 강아지 짤
+  - 요청
+  - 재촉
+  see:
+  - 강아지
+  - 동물
+  - 피자
+  - 게임 화면
+  - 라면
+  topic:
+  - 동물
+  - 음식
+  - 게임
+  - 말투·대사
+  from:
+  - NCT WISH
+  - 피자 타이쿤
+  find:
+  - 끓여오거라
+  - 명령하는 강아지
+  - 피자 게임 합성
+  - 시키는 말투
+  - 라면 끓여 오라고
+  - 불닭 끓여 와
+  - 거만한 강아지
+  - 명령체 유행어
+variants:
+- text: 불닭 볶음면을 낉여오거라
+  note: 나무위키에 실린 예
+  src: https://namu.wiki/w/%EB%82%89%EC%97%AC%EC%98%A4%EA%B1%B0%EB%9D%BC
+  best: true
+  text_en: Go and boil me some Buldak noodles (낉여오거라)
+  note_en: Example sentence
+- text: 느좋 플레이리스트를 낉여오거라
+  note: 나무위키에 실린 예
+  src: https://namu.wiki/w/%EB%82%89%EC%97%AC%EC%98%A4%EA%B1%B0%EB%9D%BC
+  text_en: Bring me a 느좋 (good-vibe) playlist, 낉여오거라 (I command you)
+  note_en: Example sentence
+- text: 낉여오너라 / 낉여오니라 / 낋여오거라
+  note: 어미 바리에이션
+  src: https://namu.wiki/w/%EB%82%89%EC%97%AC%EC%98%A4%EA%B1%B0%EB%9D%BC
+  use: false

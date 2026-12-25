@@ -1,0 +1,128 @@
+id: petal-chair-challenge
+name:
+  ko: 페탈 의자 챌린지
+  en: null
+aliases:
+- 페탈 챌린지
+- petal 챌린지
+- 의자 챌린지
+- 의자 안무 챌린지
+- petal 안무
+kind: format
+origin:
+  region: global
+  source: 아리아나 그란데 8집 «petal»(2026-07-31) 타이틀곡 뮤직비디오 안무
+  note: 원본에서는 종이를 손에 든 인물이 이 동작을 하며, 의자 대신 스툴이나 사무실 의자를 쓴 변형도 있다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/189
+fetch:
+  query:
+  - 페탈 의자 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=afSgBNwmZrQ
+    start: '1:57.5'
+    end: '2:05.0'
+    note: Ariana Grande(공식) — 공식 채널 'Ariana Grande - petal'(6분 51초). 줄지어 앉은 여자들이 종이를 들고 물결치듯 자리를 옮기는 컷(1:58~2:03)이
+      챌린지 안무로 보이지만 확신은 없음.
+  local: null
+meaning: 의자 사이를 옮겨 다니는 'petal' 안무 따라 하기
+explain: 아리아나 그란데가 2026년 7월에 낸 8집 'petal' 타이틀곡 뮤직비디오에서 나온 챌린지다. 나란히 놓은 의자를 차례로 옮겨 앉고 밟으며 동선을 따라 한다. 격한 춤 없이 소품만으로
+  분위기 있는 영상을 찍고 싶을 때 쓴다.
+meaning_en: Recreating the chair-to-chair choreography from Ariana Grande's 'petal'
+emotion:
+- 경쾌
+- 동선
+use_when:
+- 빈 강의실 의자를 옮겨 다니며 즉흥 안무를 할 때
+- 친구들과 의자 세 개로 자리 바꾸기 동선을 맞출 때
+- 사무실 의자로 점심시간 장난 영상을 찍을 때
+- 좁은 자취방에서 소품만으로 춤 영상을 만들 때
+use_when_en:
+- Improvising across chairs in an empty classroom
+- Timing seat switches with friends on three chairs
+- Filming a lunch break gag with office chairs
+- Making a dance video with a few props in a tiny room
+avoid:
+- 곡 원본을 길게 깔기(음원 저작권)
+- 의자 안무 구성 없이 발동작만 쓰기
+- 학교·공모전 제출 영상
+avoid_en:
+- Playing the original song for long (music copyright)
+- Doing only the footwork without the chair choreography
+- School or contest submission videos
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 의자 여러 개를 일렬로 놓고 정면에서 고정해 찍으며, 곡 박자마다 한 칸씩 옮겨 가도록 동작을 맞춘다.
+  example:
+    situation: 강의실 의자 사이로
+    text: petal 의자 챌린지
+    situation_en: Between classroom chairs
+    text_en: petal chair challenge
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-8
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 아리아나 그란데
+  works:
+  - petal(아리아나 그란데 8집 타이틀곡, 2026-07-31)
+  - petal 뮤직비디오
+  situations:
+  - 안무 챌린지
+  - GRWM
+  - 아웃핏 체크
+  - 몽환
+  - 좁은 방
+  - 직장인
+  - 팬 에딧
+  see:
+  - 의자
+  - 춤
+  - 여자
+  topic:
+  - 춤
+  - 노래
+  find:
+  - 의자 사이 이동
+  - 의자 안무
+  - 뮤직비디오 춤
+  - 여자 가수 안무
+  - 의자 위 춤
+  - 의자 옮겨 다니기
+  - 팝송 챌린지
+  - 의자 춤
+variants:
+- text: law roach and Ariana grande do the petal chair choreography
+  note: '유튜브 쇼츠 제목: 아리아나 그란데가 스타일리스트와 직접 의자 안무를 함'
+  src: https://www.youtube.com/watch?v=hjticL2JGs0
+  best: true
+  note_en: 'YouTube Shorts: Ariana Grande does chair dance with stylist'
+- text: 'Three chairs. Three realities. Did you catch both switches? 👀 #petal #ChairChoreo #DanceTrend'
+  note: '유튜브 쇼츠 제목: 의자 셋을 오가며 장면이 바뀌는 버전'
+  src: https://www.youtube.com/watch?v=TmtKX1XQOHc
+  note_en: 'YouTube Shorts title: scene changes across three chairs'
+- text: 'DTI에서 하는 아리아나 그란데 페탈 밈 #roblox #dresstoimpress #dti #shorts'
+  note: 유튜브 쇼츠 제목. 로블록스 Dress to Impress 캐릭터로 따라 한 영상
+  src: https://www.youtube.com/shorts/QDYmafH5nmw
+  text_en: 'Ariana Grande 페탈 (petal) meme done in DTI #roblox #dresstoimpress'
+  note_en: YouTube Shorts title; copied with Roblox characters

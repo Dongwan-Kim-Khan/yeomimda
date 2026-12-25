@@ -1,0 +1,126 @@
+id: then-iced-tea-4
+name:
+  ko: 그럼 아이스티 4개 주세요
+  en: null
+aliases:
+- Then Iced Tea's 4 Of Them
+- 아이스티 4개
+- 그럼 아이스티 4개
+kind: scene
+origin:
+  region: global
+  source: '애니 ''죠죠의 기묘한 모험: 스타더스트 크루세이더즈'' 장면 ''Then Iced Tea''s 4 Of Them'''
+  note: 영어 대사 'Then Iced Tea's 4 Of Them'은 문법이 어색해서 더 웃음을 산다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/293
+  src2: https://namu.wiki/w/Then%20Iced%20Tea%27s%204%20Of%20Them
+fetch:
+  query:
+  - 그럼 아이스티 4개 주세요
+  urls:
+  - url: https://www.youtube.com/watch?v=_F0rCIOvqsQ
+    start: '0:00.0'
+    end: '0:05.0'
+    note: JoJo 스타더스트 크루세이더즈 원본 장면 28초 클립 'JoJo - How To Order and Drink Iced Tea! [HD]'.
+  - url: https://www.youtube.com/watch?v=NPHCKuUvY7Y
+    start: null
+    end: null
+    note: '"Iced Teas Four Of Them 밈에 대해 알아보자" 228초 설명 영상. 원본 장면(한국 방송?) 미확인'
+  local: null
+meaning: 가게의 주문 요구를 태연히 받아치는 애니 장면
+explain: '''죠죠의 기묘한 모험: 스타더스트 크루세이더즈''에서 점장이 뭘 물으려면 음료부터 시키라고 하자 죠셉이 아이스티 4개를 주문하는 장면이다. 2026년 10월 어색한 영어 문장과 함께
+  퍼졌다. 조건을 거는 상대에게 능청스럽게 응할 때 쓴다.'
+meaning_en: '"Then, four iced teas please" — Joseph Joestar''s order in JoJo''s Bizarre Adventure: Stardust Crusaders
+  became a meme in October 2026.'
+emotion:
+- 엉뚱
+- 능청
+use_when:
+- 질문 하나 하려는데 주문부터 하라고 할 때
+- 와이파이 비밀번호를 물으니 영수증에 있다고 할 때
+- 길만 물으려다 가게에서 이것저것 사 들고 나올 때
+- 친구가 사 주면 알려 준다고 해서 바로 지갑을 열 때
+use_when_en:
+- When you must order before asking a question
+- When the Wi-Fi password turns out to be on the receipt
+- When you stop to ask directions and leave with snacks
+- When a friend says 'buy me one and I'll tell you' and you just pay
+avoid:
+- 애니 원본을 길게 쓰기(저작권)
+- 대사를 어색하게 바꿔 쓰기
+- 조건을 내건 상대가 없는 컷에 쓰기
+avoid_en:
+- Using long pieces of the original anime (copyright)
+- Awkwardly rewording the line
+- Shots where no one has set a condition
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 상대가 조건을 말하는 컷 뒤에 반 박자 쉬고, 무표정하게 '그럼 ○○ 4개 주세요' 자막을 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-10
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 죠셉 죠스타
+  - 쿠죠 죠타로
+  - 장 피에르 폴나레프
+  - 무함마드 압둘
+  works:
+  - '죠죠의 기묘한 모험: 스타더스트 크루세이더즈'
+  situations:
+  - 태연한 받아치기
+  - 조건 수락
+  - 엉뚱함
+  - 주문
+  - 진지한 분위기
+  - 단체 동조
+  - 애니 장면
+  see:
+  - 아이스티
+  - 잔
+  topic:
+  - 애니·만화
+  - 인터넷 문화
+  from:
+  - 죠죠의 기묘한 모험
+  - 죠죠
+  find:
+  - 음료 주문 장면
+  - 아이스티 주문
+  - 죠셉 주문
+  - 애니 주문 장면
+  - 네 잔 주세요
+  - 죠죠 밈
+  - 음료 시키는 장면
+  - 카페 주문 애니
+variants:
+- text: 질문하러 간 가게에서 갑자기 아이스티 4잔을 시킨 남자
+  note: 가게 상황극에 이 주문 장면을 끼워 넣은 쇼츠 제목
+  src: https://www.youtube.com/watch?v=QyOQwvW5Ejg
+  best: true
+  text_en: The man who went into a shop to ask a question and suddenly ordered four iced teas
+  note_en: 'Shorts title: the order scene put in a shop skit'
+- text: 모두 같은 박자·같은 표정으로 아이스티를 마시는 장면
+  note: 밈이 된 이유가 이 진지한 동조
+  src: https://namu.wiki/w/Then%20Iced%20Tea%27s%204%20Of%20Them
+  use: false

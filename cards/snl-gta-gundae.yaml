@@ -1,0 +1,117 @@
+id: snl-gta-gundae
+name:
+  ko: SNL GTA 군대 (연예병사는 폐지되었습니다)
+  en: SNL Korea GTA Army
+aliases:
+- GTA 군대
+- 연예병사는 폐지되었습니다
+- 김민교 이병
+- 관등성명 리듬게임
+kind: scene
+origin:
+  source: tvN SNL 코리아 시즌4 (2013-11-09)
+  year: 2013
+  who: 김민교, 지코(블락비)
+  line: 연예병사는 폐지되었습니다.
+  look: 게임 캐릭터 선택 화면에서 이등병·말년병장 옆 "연예병사"를 고르자마자 "폐지되었습니다" 경고와 함께 선택이 막히는 GTA 패러디 화면.
+  verified: checked
+  src: https://namu.wiki/w/GTA%20%EA%B5%B0%EB%8C%80
+  src2: https://www.donga.com/news/Entertainment/article/all/20131110/58794957/10
+fetch:
+  query:
+  - SNL GTA 군대
+  - 연예병사는 폐지되었습니다
+  urls:
+  - url: https://www.youtube.com/watch?v=M89JJHI4EvM
+    start: '1:20.9'
+    end: '1:26.6'
+    note: subs / mid
+  local: null
+meaning: 골라 놓은 쉬운 길이 이미 사라졌을 때 쓰는 장면
+explain: 2013년 11월 SNL 코리아의 게임 패러디 'GTA 군대'에서 김민교가 편해 보이는 연예병사를 골랐다가 폐지됐다는 안내를 듣는다. 믿었던 꼼수나 쉬운 선택지가 이미 막혀 있을 때 쓴다.
+meaning_en: A scene for when the easy option you picked turns out to be gone already.
+emotion:
+- 허탈
+- 풍자
+- 웃김
+- 당황
+use_when:
+- 학점 잘 준다던 교양이 이번 학기부터 상대평가로 바뀌었을 때
+- 족보만 믿고 있었는데 교수님이 올해부터 문제를 새로 냈을 때
+- 편하다던 알바 자리에 지원하려니 그 타임만 없어졌을 때
+- 회사 복지라던 재택근무가 입사한 주에 폐지됐을 때
+use_when_en:
+- When the easy-A class switches to curve grading this term
+- When you counted on old exams and the professor wrote all-new questions
+- When the cushy shift at a part-time job no longer exists
+- When the remote-work perk is cancelled the week you join
+avoid:
+- 특정 연예인 실명 저격
+avoid_en:
+- Calling out a specific celebrity by real name
+swap:
+  keep:
+  - 게임 선택 UI 느낌
+  - '"~는 폐지되었습니다" 자막'
+  change:
+  - 폐지·종료된 꿀 선택지(수강신청, 무료 티어 등)
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 꿀강의나 지름길을 고르는 컷 바로 뒤에 선택 화면을 붙이고, '폐지되었습니다' 음성까지만 살린다.
+  example:
+    situation: 무료 API 티어 쓰려고 들어갔는데 유료 전환됐을 때
+    text: 무료 플랜은 폐지되었습니다.
+    situation_en: Went for the free API tier; it had gone paid
+    text_en: The free plan has been abolished.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: SNL 코리아 방송 원본이라 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김민교
+  - 지코
+  works:
+  - SNL 코리아
+  situations:
+  - 폐강
+  - 선택실패
+  - 풍자
+  - 게임UI
+  - 군대
+  see:
+  - 군인
+  - 게임 화면
+  - 경고창
+  topic:
+  - 예능
+  - 군대
+  - 게임
+  from:
+  - SNL 코리아
+  - GTA
+  find:
+  - 연예병사 선택
+  - 게임 캐릭터 선택 화면
+  - 폐지되었습니다 경고
+  - 쉬운 선택지 막힘
+  - 꿀 빠는 보직
+  - 말년 병장
+  - 군대 게임 패러디
+variants:
+- text: 관등성명을 일정한 리듬으로 입력하세요
+  note: 같은 영상 2:18 구간 이병 관등성명 리듬게임 패러디
+  src: https://www.youtube.com/watch?v=M89JJHI4EvM
+  use: false

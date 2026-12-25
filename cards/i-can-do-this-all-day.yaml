@@ -1,0 +1,142 @@
+id: i-can-do-this-all-day
+name:
+  ko: 하루 종일 할 수 있어
+  en: I Can Do This All Day
+aliases:
+- I Can Do This All Day
+- I Could Do This All Day
+- 난 하루 종일 싸울 수 있어
+- 하루 종일 할 수도 있어
+kind: line
+origin:
+  region: kr
+  source: 마블 캡틴 아메리카
+  year: null
+  who: 스티브 로저스(캡틴 아메리카)
+  line: 'I can do this all day (더빙판: 난 하루 종일 싸울 수 있어)'
+  look: 두들겨 맞아도 일어나 주먹을 쥐는 장면
+  verified: checked
+  src: https://namu.wiki/w/I%20Can%20Do%20This%20All%20Day
+fetch:
+  query:
+  - I can do this all day captain america
+  urls:
+  - url: https://www.youtube.com/watch?v=IZnVoPw-fHw
+    start: '1:00.5'
+    end: '1:06.5'
+    note: '캡틴 아메리카: 퍼스트 어벤저(2011) 첫 싸움 장면(뒷골목, 스티브가 불량배에게 맞고도 일어남)을 올린 영화 클립 채널.'
+  - url: https://media.giphy.com/media/1lL0ENA9UiySk/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Captain America Quote GIF by Giphy QA'
+  local: null
+meaning: 끈질기게 버티는 의지 표현
+explain: 마블 〈캡틴 아메리카〉에서 스티브 로저스가 두들겨 맞고도 일어나 주먹을 쥐며 하는 대사 'I can do this all day'. 지치지 않고 끝까지 버티겠다는 의지를 보일 때 쓴다.
+meaning_en: Expressing stubborn will to keep going.
+emotion:
+- 끈기
+- 오기
+- 결의
+use_when:
+- 지치지 않고 버티는 상황 자막
+- 과제가 몇 개든 밤새 끝까지 해내겠다고 버틸 때
+- 헬스장에서 힘들어도 한 세트 더 하겠다고 오기 부릴 때
+- 협상에서 상대가 지칠 때까지 안 물러서는 장면
+use_when_en:
+- Captions for holding out without getting tired
+- When you refuse to quit no matter how many assignments pile up
+- When you push for one more set at the gym out of stubbornness
+- When you hold your ground in a negotiation until the other gives up
+avoid:
+- 마블 영화 장면을 그대로 길게 쓰기(저작권)
+- 진짜 폭력 상황에 얹기
+- 지치지 않는 의지 없이 단순 반복에 쓰기
+avoid_en:
+- Long use of the Marvel movie scene as is (copyright)
+- Real violent situations
+- Mere repetition, with no tireless will behind it
+swap:
+  keep:
+  - 대사
+  change:
+  - 하는 일
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 지치지 않고 버티는 컷에 대사 문구만 박에 맞춰. 소리 없음.
+  example:
+    situation: 교수님 질문에 계속 오답
+    text: I can do this all day
+    situation_en: Wrong answer after wrong answer to the professor
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 마블 영화 장면이라 저작권은 마블에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 스티브 로저스
+  - 토니 스타크
+  - 슈미트(레드 스컬)
+  - 버키 반즈
+  works:
+  - '캡틴 아메리카: 퍼스트 어벤져'
+  - '캡틴 아메리카: 시빌 워'
+  - '어벤져스: 엔드게임'
+  situations:
+  - 끈기
+  - 포기 안 함
+  - 버티기
+  - 맞고도 일어남
+  - 밀리지 않는 입담
+  - 불굴
+  - 반복 작업
+  see:
+  - 캡틴 아메리카
+  - 주먹
+  - 방패
+  topic:
+  - 영화
+  - 캐릭터
+  - 말투·대사
+  from:
+  - 마블
+  - 캡틴 아메리카
+  find:
+  - 하루 종일 할 수 있어
+  - 맞고도 일어나는 장면
+  - 끈질기게 버티기
+  - 주먹 쥐고 다시 일어남
+  - 포기 안 하는 사람
+  - 오기 부릴 때
+  - 두들겨 맞아도 일어남
+variants:
+- text: When class time is up; But the professor’s like
+  note: imgflip 짤 글자 — 수업 끝났는데 계속하는 교수
+  src: https://imgflip.com/i/7hmbpy
+  best: true
+  note_en: imgflip text — professor who keeps going after class ends
+- text: I Could Do This All Day
+  note: 과거형·경어체 변형. 시빌 워 자막 표기 '하루 종일 할 수도 있어'
+  src: https://namu.wiki/w/I%20Can%20Do%20This%20All%20Day
+  use: false
+- text: 난 하루 종일 싸울 수 있어
+  note: 한국어 더빙판 표기
+  src: https://namu.wiki/w/I%20Can%20Do%20This%20All%20Day
+  use: false
+- text: I CAN CREATE MEMES ALL DAY
+  note: imgflip 짤 글자 — 대사를 'OO 할 수 있어'로 바꿈
+  src: https://imgflip.com/i/3qb8ob
+  note_en: imgflip text — line changed to 'I can do OO'

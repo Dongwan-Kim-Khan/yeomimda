@@ -1,0 +1,110 @@
+id: sileumyeon-sijipga
+name:
+  ko: 싫으면 시집가
+  en: If you don't like it, get married
+aliases:
+- 싫으면 시집가서 시아버지 구두 닦아
+- 싫으면 시금치나 사와라
+kind: line
+origin:
+  region: kr
+  source: 한국 구전 말놀이 (언어유희)
+  year: null
+  who: 입에서 입으로 전해진 말장난
+  line: 싫으면 시집가
+  look: 상대가 '싫어'라고 하자 말의 첫소리를 맞춰 받아치는 말놀이
+  verified: web
+  src: https://namu.wiki/w/%EC%8B%AB%EC%9C%BC%EB%A9%B4%20%EC%8B%9C%EC%A7%91%20%EA%B0%80
+  src2: https://cine21.com/news/view/?mag_id=79308
+fetch:
+  query:
+  - 싫으면 시집가 말놀이
+  urls: []
+  local: null
+meaning: '''싫어''에 운율을 맞춰 얄밉게 받아치는 옛날 말장난'
+explain: 누가 '싫어!' 하면 첫소리를 맞춰 '싫으면 시집가!' 하고 받아치는 옛 말장난이다. 말 안 듣는 상대를 약 올릴 때 쓰던 유치한 언어유희다. 요즘은 일부러 썰렁하고 옛날 맛 나게 받아칠
+  때 쓴다.
+meaning_en: An old Korean rhyming retort to 'I don't want to!' that jokes about getting married, now used mostly
+  as a cheesy dad joke.
+emotion:
+- 장난
+- 썰렁함
+- 놀림
+- 추억
+use_when:
+- 방 청소하라는 말에 동생이 '싫어'라고 떼를 쓸 때
+- 친구가 식당 메뉴를 고르며 매번 싫다고만 할 때
+- 아재 개그 대결에서 일부러 썰렁한 받아치기를 던질 때
+- 옛날 어른들 잔소리 말투를 콩트로 흉내 낼 때
+use_when_en:
+- When a sibling says 'no!' to cleaning their room
+- When a friend vetoes every dinner option you suggest
+- When throwing out an intentionally cheesy line in a dad-joke battle
+- When impersonating old-school nagging in a comedy skit
+avoid:
+- 미혼인 직장 동료나 지인에게 결혼을 압박하는 실제 대화
+- 성별 고정관념이 불쾌하게 들릴 수 있는 공식 행사 멘트
+avoid_en:
+- Actually pressuring unmarried coworkers or friends about marriage
+- Official events where outdated gender phrasing can offend
+swap:
+  keep:
+  - '''싫어!'' 직후 ''시-'' 소리로 받아치는 호흡'
+  change:
+  - 앞에 거절하는 일상 행동
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 상대의 '싫어' 대사 바로 뒤에 0.2초 공백만 두고 썰렁한 효과음과 함께 띄운다.
+  example:
+    situation: 설거지 당번인 동생이 싫다며 소파에 드러누웠을 때
+    text: 싫으면 시집가!
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 저작권은 없는 옛 말놀이이지만, 성별이나 결혼을 건드리는 표현이라 가까운 사이가 아니면 조심해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 말장난
+  - 잔소리
+  - 거절
+  - 아재 개그
+  see:
+  - 말다툼
+  - 티키타카
+  - 가족 대화
+  topic:
+  - 말투·대사
+  - 가족
+  from:
+  - 구전 말놀이
+  find:
+  - 싫어 받아치는 말장난
+  - 아재 개그 싫으면
+  - 옛날 유치한 놀림
+  - 시집가 말놀이
+variants:
+- text: 싫으면 시집가서 시아버지 구두 닦아
+  note: 씨네21 일상어 사전 칼럼에 실린 이어 붙인 말
+  src: https://cine21.com/news/view/?mag_id=79308
+  text_en: If you don't like it, get married and shine your father-in-law's shoes
+  note_en: An extended version quoted in a Cine21 column on everyday phrases
+- text: 싫으면 시금치나 사와라
+  note: 나무위키 문서에 적힌 변형 말장난
+  src: https://namu.wiki/w/%EC%8B%AB%EC%9C%BC%EB%A9%B4%20%EC%8B%9C%EC%A7%91%20%EA%B0%80
+  text_en: If you don't like it, go buy some spinach
+  note_en: A variant wordplay

@@ -1,0 +1,133 @@
+id: unni-je-ki-gajyeogatjyo
+name:
+  ko: 언니가 제 키 가져갔죠?
+  en: null
+aliases:
+- 가져갔죠
+- 돌려줘요
+- 치요 가져갔죠
+kind: scene
+origin:
+  region: kr
+  source: 애니 〈아즈망가 대왕 THE ANIMATION〉 9화, 미하마 치요의 대사
+  year: null
+  who: 미하마 치요 (대 사카키)
+  line: 언니가 제 키 가져갔어요? ... 가져갔죠? ... 가져갔죠? ... 가져갔죠!! ... 돌려줘요!
+  look: 사카키를 계속 추궁하며 카메라가 기묘하게 확대되는 반복 구도 (치요가 사카키를 몰아붙이고 사카키가 동태눈이 됨)
+  verified: checked
+  src: https://namu.wiki/w/%EC%96%B8%EB%8B%88%EA%B0%80%20%EC%A0%9C%20%ED%82%A4%20%EA%B0%80%EC%A0%B8%EA%B0%94%EC%A3%A0%3F
+fetch:
+  query:
+  - 언니가 제 키 가져갔죠 아즈망가 대왕
+  - 가져갔죠 치요 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=4JvjjjGyRso
+    start: '0:15.5'
+    end: '0:41.0'
+    note: 아즈망가 대왕 9화 한국어 더빙 쇼츠(41초). 0:16~0:18에 '언니가 제 키 가져갔어요?'가 나오고 이후 '가져갔죠?'가 반복됨. 첫 대사만 쓰려면 0:15.5~0:22.
+  - url: https://www.youtube.com/watch?v=EQaTP58MHHY
+    start: null
+    end: null
+    note: 나무위키 문서에 박힌 영상, 원본인지 미확인
+  local: null
+meaning: 뭘 가져갔냐고 끈질기게 따지는 애니 장면
+explain: 애니 '아즈망가 대왕' 9화에서 치요가 사카키에게 키를 흡수당한다는 말을 믿고 '가져갔죠?'를 되풀이하는 장면이다. 2026년 국내 숏폼 챌린지로 다시 유행했다. 억지스러운 의심으로 상대를
+  몰아붙일 때 쓴다.
+meaning_en: Azumanga Daioh's Chiyo repeatedly demanding 'You took my height, right?', revived as a Korean template.
+emotion:
+- 억지
+- 집요함
+- 귀여움
+use_when:
+- 내 옆에서 자라던 후배만 학점이 올라 내 점수를 의심할 때
+- 언니가 다녀간 뒤 사라진 앞머리 고데기를 따져 물을 때
+- 룸메가 쓴 다음 내 충전 속도가 느려졌다고 우길 때
+- 같이 먹은 치킨에서 닭다리 두 개가 다 없어졌을 때
+use_when_en:
+- When only your junior's grade rises and you suspect theft
+- When your curling iron vanishes after your sister visits
+- When you insist your roommate drained your charging speed
+- When both drumsticks are gone from the shared chicken
+avoid:
+- 일본 애니 원본·대사를 길게 쓰기(저작권)
+- 실제 언니·가족을 추궁하는 조롱으로 쓰기
+- '''가져갔죠?'' 반복과 카메라 확대 구도 없이 쓰기'
+avoid_en:
+- Using the Japanese anime footage or lines at length (copyright)
+- Using it to mock by grilling a real sister or family member
+- Using it without the repeated '가져갔죠?' and the camera zoom-in
+swap:
+  keep:
+  - '''가져갔죠?'' 반복과 카메라 확대 구도'
+  change:
+  - '''제 키'' 자리의 물건(내 돈, 내 간식 등)'
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 억울하게 추궁하는 컷에 '가져갔죠?'를 박마다 반복하고 카메라가 천천히 확대되게 한다. 애니 원본은 쓰지 않고 직접 재현하거나 자막으로. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 일본 애니 원본 영상과 대사에 저작권이 있어요. 챌린지로 만든 연예인 영상도 많아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 미하마 치요
+  - 사카키
+  - 카스가 아유무(오사카)
+  - 타키노 토모
+  - 미즈하라 코요미
+  works:
+  - 아즈망가 대왕 THE ANIMATION 9화
+  situations:
+  - 추궁
+  - 반복 따지기
+  - 억울함
+  - 키
+  - 순진함
+  - 당황
+  - 숏폼 템플릿
+  - 챌린지
+  see:
+  - 여학생
+  - 확대 화면
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 캐릭터
+  from:
+  - 아즈망가 대왕
+  find:
+  - 키 가져갔죠
+  - 추궁하는 아이
+  - 반복해서 따짐
+  - 기묘한 확대
+  - 키 작은 아이
+  - 따지는 장면
+  - 동태눈 상대
+  - 집요하게 몰아붙임
+variants:
+- text: 수민언니가 제 키 가져갔죠
+  note: 유튜브 쇼츠 제목, 키 큰 언니 옆에서 대사를 따라 한 영상
+  src: https://www.youtube.com/shorts/Etb4_NtyFDY
+  best: true
+  text_en: Sumin took my height, didn't she
+  note_en: 'YouTube Shorts title: said next to a taller friend'
+- text: 돌려줘요!
+  note: 치요가 '가져갔죠!!' 뒤에 키를 돌려받으려 계속 외치는 마무리 대사
+  src: https://namu.wiki/w/%EC%96%B8%EB%8B%88%EA%B0%80%20%EC%A0%9C%20%ED%82%A4%20%EA%B0%80%EC%A0%B8%EA%B0%94%EC%A3%A0%3F
+  use: false
+- text: 치요가 사카키에게 흡수당하고 있다
+  note: 오사카의 사차원 발언. 이걸 치요가 그대로 믿고 추궁이 시작됨(원인 대사)
+  src: https://namu.wiki/w/%EC%96%B8%EB%8B%88%EA%B0%80%20%EC%A0%9C%20%ED%82%A4%20%EA%B0%80%EC%A0%B8%EA%B0%94%EC%A3%A0%3F
+  use: false

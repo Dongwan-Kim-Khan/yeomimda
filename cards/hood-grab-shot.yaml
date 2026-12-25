@@ -1,0 +1,123 @@
+id: hood-grab-shot
+name:
+  ko: 후드잡샷
+  en: null
+aliases:
+- 후드잡샷 챌린지
+- Not Cute Anymore Challenge
+- ILLIT hoodie trend
+kind: format
+origin:
+  region: global
+  source: '후드잡샷 챌린지: 높은 곳에서 후드·모자를 잡아 올려 키링처럼 매달린 듯한 착시를 연출하는 숏폼'
+  note: 빠르게 돌린 아일릿 'NOT CUTE ANYMORE'를 배경 음악으로 많이 쓴다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/73
+fetch:
+  query:
+  - 후드잡샷
+  urls:
+  - url: https://www.youtube.com/watch?v=Bd2aUhK0eus
+    start: '0:00.0'
+    end: '0:10.5'
+    note: 위에서 내려다보는 앵글로 한 사람이 비니·후드 윗부분을 잡고 있고, 그 아래 사람이 제자리에서 팔다리를 휘저으며 춤추는 11초 영상(후드 잡고 버둥대는 착시).
+  - url: https://www.youtube.com/watch?v=7Ds09QItUcQ
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 후드를 위에서 잡아 사람이 키링처럼 보이게 찍는 놀이
+explain: 한 사람이 높은 곳에서 후드를 위로 잡고, 아래 사람이 팔다리를 버둥거려 매달린 인형처럼 보이게 하는 착시 영상이다. 2025년 말 아일릿의 'NOT CUTE ANYMORE'를 타고 해외까지
+  번졌다. 친구를 작고 귀엽게 만들어 놀 때 쓴다.
+meaning_en: An optical-illusion challenge where you hold a hood from above so the person looks like a keychain,
+  trending worldwide with ILLIT's 'NOT CUTE ANYMORE'.
+emotion:
+- 착시
+- 귀여움
+use_when:
+- 후드티 입은 친구를 가방 장식처럼 만들고 싶을 때
+- 키 큰 친구를 손바닥만 하게 보이게 하고 싶을 때
+- 계단에서 친구들과 착시 영상을 찍을 때
+- 단체로 후드를 맞춰 입고 놀 때
+use_when_en:
+- When you want to turn a hoodie-wearing friend into a bag charm
+- When you want your tall friend to look palm-sized
+- When you shoot an illusion clip with friends on the stairs
+- When everyone shows up in matching hoodies
+avoid:
+- 위험한 높이에서 촬영하기
+- 상대 동의 없이 후드를 잡기
+- 음악 저작권을 확인하지 않고 공모전·광고에 쓰기
+avoid_en:
+- Filming from a dangerous height
+- Grabbing someone's hood without their consent
+- Contest entries or ads (music copyright)
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 의자에 올라 정수리가 보이게 위에서 찍고 2배속으로 돌린다. 끝에 찍는 모습을 비춘 컷을 붙여 원리를 보여 준다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-12
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 아일릿(ILLIT)
+  works:
+  - 아일릿 NOT CUTE ANYMORE(스피드업 음원)
+  situations:
+  - 키링 착시
+  - 인형
+  - 2배속 촬영
+  - 후드티
+  - 높은 곳에서 촬영
+  - 챌린지
+  - 귀여움
+  see:
+  - 후드티
+  - 키링
+  - 인형
+  topic:
+  - 틱톡 챌린지
+  - 아이돌
+  - 패션·외모
+  from:
+  - 아일릿
+  find:
+  - 후드 잡고 찍기
+  - 키링처럼 매달린 사진
+  - 착시 사진 챌린지
+  - 높은 곳에서 후드 잡기
+  - 인형처럼 매달리기
+  - 후드집업 사진
+  - 키링 챌린지
+variants:
+- text: 요즘 숏에 많이 뜨길레 해본 후드잡샷👀
+  note: 유튜브 쇼츠 제목, 직접 따라 찍은 영상
+  text_en: Kept seeing it on Shorts lately, so I tried the hood grab shot👀
+  note_en: YouTube Shorts title, their own attempt
+  src: https://www.youtube.com/watch?v=KWYkAeKihkI
+  best: true
+- text: '후드잡샷 챌린지 #imnotcuteanymore'
+  note: 유튜브 쇼츠 제목. 아일릿 음원 해시태그를 같이 붙임
+  src: https://www.youtube.com/shorts/5Kc7PUVWt34
+  text_en: '후드잡샷 (hood-grab shot) challenge #imnotcuteanymore'
+  note_en: YouTube Shorts title, with ILLIT's song hashtag

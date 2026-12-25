@@ -1,0 +1,109 @@
+id: sigeonbang-dance
+name:
+  ko: 시건방춤
+  en: Arrogant Dance (Abracadabra)
+aliases:
+- 골반춤
+- 아브라카다브라 춤
+kind: scene
+origin:
+  region: kr
+  source: 브라운 아이드 걸스 정규 3집 〈Sound-G〉 타이틀곡 〈Abracadabra〉
+  year: 2009
+  who: 브라운 아이드 걸스
+  line: null
+  look: 팔짱을 낀 채 무표정으로 골반을 좌우로 흔드는 안무
+  verified: checked
+  src: https://namu.wiki/w/Abracadabra(%EB%B8%8C%EB%9D%BC%EC%9A%B4%EC%95%84%EC%9D%B4%EB%93%9C%EA%B1%B8%EC%8A%A4)
+  src2: https://www.mk.co.kr/news/broadcasting-service/9734888
+fetch:
+  query:
+  - 브라운아이드걸스 Abracadabra 시건방춤
+  - 배윤정 시건방춤
+  urls:
+  - url: https://www.youtube.com/watch?v=ofwFr8o8p0Y
+    start: '0:48.0'
+    end: '0:53.5'
+    note: 흰 배경에서 팔짱을 끼고 골반을 좌우로 흔드는 시건방춤 장면
+  local: null
+meaning: 팔짱 끼고 도도하게 골반을 흔드는 안무
+explain: 2009년 7월 발매된 브라운 아이드 걸스 〈Abracadabra〉의 핵심 안무다. 전홍복과 배윤정(야마앤핫칙스)이 연습 전에 골반을 풀던 스트레칭에서 떠올려 짰다. 훗날 싸이의 〈GENTLEMAN〉
+  안무에도 다시 쓰였고, 거만하거나 능청스럽게 폼 잡는 장면에 쓴다.
+meaning_en: The iconic arms-crossed, deadpan hip-swaying move from Brown Eyed Girls' 2009 hit 'Abracadabra'.
+emotion:
+- 도도
+- 자신감
+- 웃김
+use_when:
+- 시험을 망쳤는데도 괜히 당당한 표정으로 걸어 나올 때
+- 친구한테 내기에서 이긴 뒤 말없이 약 올릴 때
+- 새로 산 옷이나 바꾼 머리를 거만하게 자랑할 때
+- 게임에서 운 좋게 1등 하고 뻔뻔하게 세리머니할 때
+use_when_en:
+- When walking out of a bombed exam pretending to be totally confident
+- When teasing a friend silently right after winning a bet
+- When smugly showing off new clothes or a new haircut
+- When pulling off a shameless victory dance after a lucky game win
+avoid:
+- 상업 영상에 원곡 음원·무대 영상 무단 삽입
+- 진지한 사과나 엄숙한 행사 장면
+avoid_en:
+- Using the song or broadcast clip in commercial videos without permission
+- Serious apologies or solemn events
+swap:
+  keep:
+  - 팔짱 낀 상체와 좌우 골반 흔들기
+  - 도도한 무표정
+  change:
+  - 거만함을 부리는 이유
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 팔짱 끼고 골반을 2~4번 흔드는 짧은 구간만 붙이면 표정 개그가 산다.
+  example:
+    situation: 팀플 발표 대본을 하나도 안 외웠는데 애드리브로 넘어간 직후
+    text: 일단 당당하게 시건방춤
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 음원과 안무·뮤직비디오에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 브라운 아이드 걸스
+  - 배윤정
+  - 전홍복
+  works:
+  - Abracadabra
+  situations:
+  - 거만함
+  - 약 올림
+  - 승리 세리머니
+  - 자신감
+  see:
+  - 팔짱
+  - 골반 흔들기
+  - 도도한 표정
+  - 검은 의상
+  topic:
+  - 노래
+  - 아이돌
+  - 춤
+  from:
+  - Abracadabra
+  find:
+  - 팔짱 끼고 골반 흔드는 걸그룹 춤
+  - 싸이 젠틀맨 원조 춤
+  - 배윤정 대표 안무
+  - 브아걸 골반춤

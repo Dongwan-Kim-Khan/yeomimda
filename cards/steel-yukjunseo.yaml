@@ -1,0 +1,108 @@
+id: steel-yukjunseo
+name:
+  ko: 강철부대 육준서 (UDT 기선제압)
+  en: Yook Jun-seo UDT (Steel Troops)
+aliases:
+- 육준서 참호격투
+- 육준서 UDT
+- 범상치 않다 육준서
+kind: scene
+origin:
+  source: 채널A·ENA 강철부대1 1화 (2021)
+  year: 2021
+  who: 육준서 (UDT). 대사는 지켜보던 모종혁·정해철
+  line: 아 범상치 않다… / 정신 차려야겠다
+  look: 각 부대가 기싸움을 벌이는 첫 회에서 진중한 눈빛과 조각 같은 외모의 UDT 육준서가 등장하자 타 부대원들이 긴장하며 경계하는 장면.
+  verified: checked
+  src: https://namu.wiki/w/%EC%9C%A1%EC%A4%80%EC%84%9C
+  src2: https://www.chosun.com/entertainments/entertain_photo/2021/03/24/FDIGCQKKG24BMMXJ5SSAYYRWXA/
+fetch:
+  query:
+  - 강철부대 육준서
+  - 강철부대 UDT 육준서 참호격투
+  urls:
+  - url: https://www.youtube.com/watch?v=b7igzcovSlg
+    start: '0:31.5'
+    end: '0:42.0'
+    note: ENA 이엔에이(공식) — 강철부대 1화. 상대 부대원들이 긴장하는 말(0:31~0:36) 뒤 0:39부터 육준서가 겉옷을 벗는 장면
+  local: null
+meaning: 조용한데 아우라로 모두를 긴장시키는 등장
+explain: 2021년 '강철부대' 1화에서 UDT 출신 육준서가 나타나자 다른 부대원들이 범상치 않다며 정신을 차려야겠다고 경계한 장면이다. 말 한마디 없이 눈빛과 분위기만으로 압도하는 고수가 나타났을
+  때 쓴다.
+meaning_en: A silent entrance whose aura puts everyone on edge
+emotion:
+- 압도
+- 긴장
+- 카리스마
+- 경계
+use_when:
+- 스터디 첫날 손때 묻은 원서를 든 사람이 말없이 앉을 때
+- 헬스장에 전완근이 남다른 사람이 손목 보호대를 감을 때
+- 피시방 옆자리 손님이 자기 키보드를 꺼내 연결할 때
+- 알바 첫날인데 앞치마 묶는 손놀림이 예사롭지 않은 사람을 볼 때
+use_when_en:
+- When someone silently sits at study group with a worn textbook
+- When a gym regular with huge forearms straps on wraps
+- When your neighbor at the PC cafe plugs in their own keyboard
+- When a new hire ties an apron like a veteran
+avoid:
+- 출연자 외모를 품평하거나 사생활 얘기로 쓰기
+avoid_en:
+- Rating a cast member's looks or dwelling on private-life controversies
+swap:
+  keep:
+  - 말없이 진중한 표정
+  - 주변 반응 자막
+  change:
+  - 등장하는 능력자 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 인물이 들어서는 컷을 느리게 늘리고 주변 반응 얼굴에 속마음 자막을 단다.
+  example:
+    situation: 시험 전날 조용히 전년도 족보 꺼내는 동기
+    text: 범상치 않다… 무조건 정신 차려야 한다
+    situation_en: 'Pre-exam night: classmate quietly pulls out past papers'
+    text_en: This is no ordinary one… gotta stay sharp no matter what
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: ENA·채널A 방송 클립이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 육준서
+  works:
+  - 강철부대
+  situations:
+  - 등장
+  - 고인물
+  - 아우라
+  - 긴장
+  - 군대
+  see:
+  - 군인
+  - 특수부대
+  topic:
+  - 예능
+  - 군대
+  from:
+  - 강철부대
+  find:
+  - 존재감 있는 사람
+  - 주변이 긴장함
+  - 조용한 아우라
+  - 진중한 눈빛
+  - 기싸움
+  - 첫 등장
+  - 경계하는 사람들

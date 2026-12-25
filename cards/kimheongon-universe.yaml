@@ -1,0 +1,134 @@
+id: kimheongon-universe
+name:
+  ko: 김헌곤 유니버스
+  en: Kim Heon-gon Universe
+aliases:
+- 곤 유니버스
+- 곤니버스
+- 곤스킨라빈스 30
+- 곤의 저주
+kind: format
+origin:
+  region: kr
+  source: KBO 삼성 김헌곤 2022 시즌(부진 선수 이름에 '곤'을 섞는 별명)
+  year: 2022
+  who: 야구 커뮤니티
+  line: null
+  look: 선수 이름 + '곤' 합성 별명
+  verified: web
+  src: https://namu.wiki/w/%EA%B9%80%ED%97%8C%EA%B3%A4%20%EC%9C%A0%EB%8B%88%EB%B2%84%EC%8A%A4
+fetch:
+  query:
+  - 김헌곤 유니버스
+  urls: []
+  local: null
+meaning: 부진한 선수 이름에 '곤'을 섞는 별명 놀이
+explain: 2022 시즌 KBO 삼성 김헌곤에서 나온, 부진한 선수 이름에 '곤'을 섞어 별명을 붙이는 야구 커뮤니티의 놀이. 친구 이름에 글자를 붙여 놀릴 때도 쓴다.
+meaning_en: Nickname game mixing 'gon' (from Kim Heon-gon) into the names of slumping players.
+emotion:
+- 조롱
+- 웃음
+use_when:
+- 야구 영상 부진 장면
+- 계속 헛스윙하는 친구에게 별명을 붙여 놀릴 때
+- 친구 이름에 글자를 붙여 별명 놀이를 할 때
+use_when_en:
+- Slumping-player moments in baseball videos
+- When you nickname a friend who keeps swinging and missing
+- When you play a nickname game by adding a syllable to a friend's name
+avoid:
+- 실존 선수(김헌곤)를 조롱하는 용도
+- 옛날 밈인데 요즘 유행처럼 쓰기
+- 야구 팬이 아니면 알 수 없는 맥락 설명 없이 쓰기
+avoid_en:
+- Using it to mock the real player (Kim Heon-gon)
+- Using it as if it were a current trend
+- Using it unexplained (only baseball fans get the context)
+swap:
+  keep:
+  - '''곤'' 합성'
+  change:
+  - 선수 이름
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 전체 화면 4초. 야구 영상 부진 장면에 이름 + '곤' 합성 별명을 박에 맞춰. 소리 없음. 낡은 밈이라 사용 전 알린다.
+  example:
+    situation: 부진한 우리 팀 선수 별명
+    text: ○○곤 유니버스
+    situation_en: Nickname for our team's slumping player
+    text_en: The ○○-gon universe
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 실존 선수를 조롱하는 것으로 보일 수 있어요. 야구 팬만 알아요.
+examples: []
+updated: '2026-12-15'
+labels:
+  people:
+  - 김헌곤(삼성 라이온즈 선수)
+  - 브라이언 오그레디
+  - 임찬규
+  - 오태곤
+  - 로버트 더거
+  - 톰 션
+  works:
+  - 삼성 라이온즈 갤러리 2022-06
+  - KBO 리그 2022 시즌
+  situations:
+  - 부진한 선수 놀리기
+  - 야구 별명
+  - 이름 말장난
+  - KBO
+  - 세계관 만들기
+  - 선수 조롱
+  see:
+  - 야구선수
+  - 야구
+  topic:
+  - 야구
+  - 줄임말·신조어
+  - 인터넷 문화
+  from:
+  - 삼성 라이온즈
+  - KBO
+  find:
+  - 선수 이름에 곤 붙이기
+  - 부진한 선수 별명
+  - 이름 합성 놀이
+  - 야구 갤러리 드립
+  - 삼성 야구 부진
+  - 곤스킨라빈스
+  - 곤의 저주
+  - 별명 짓기 놀이
+variants:
+- text: 눈먼곤 / 비싼곤 / 피곤 / 빈곤 / 쌍절곤
+  note: 이름·낱말에 '곤'을 섞은 별명 예시
+  src: https://namu.wiki/w/%EA%B9%80%ED%97%8C%EA%B3%A4%20%EC%9C%A0%EB%8B%88%EB%B2%84%EC%8A%A4
+  text_en: '눈먼곤 / 비싼곤 / 피곤 / 빈곤 / 쌍절곤 (nicknames ending in ''곤'': blind, pricey, tired, poor, nunchaku)'
+  note_en: Nickname examples mixing '곤' into names and words
+- text: 곤스킨라빈스 30
+  note: 2022-06-15 김헌곤이 31타석 연속 무안타를 기록하자 삼성 갤러리에서 배스킨라빈스 맛 이름을 곤으로 바꿔 부름
+  src: https://namu.wiki/w/%EA%B9%80%ED%97%8C%EA%B3%A4%20%EC%9C%A0%EB%8B%88%EB%B2%84%EC%8A%A4
+  best: true
+  text_en: 곤스킨라빈스 30 (Gon-skin Robbins 30)
+  note_en: Samsung board joke after Kim Heon-gon's 31 hitless at-bats
+- text: 오그레디 유니버스
+  note: 2023 브라이언 오그레디 부진 → 부진 선수에게 '~그레디' 붙이기
+  src: https://namu.wiki/w/%EA%B9%80%ED%97%8C%EA%B3%A4%20%EC%9C%A0%EB%8B%88%EB%B2%84%EC%8A%A4
+  text_en: O'Grady universe
+  note_en: Adding '~grady' to slumping players (2023)
+- text: 임찬규 유니버스
+  note: LG 갤러리에서 투수 이름에 찬규를 붙임
+  src: https://namu.wiki/w/%EA%B9%80%ED%97%8C%EA%B3%A4%20%EC%9C%A0%EB%8B%88%EB%B2%84%EC%8A%A4
+  text_en: 임찬규 유니버스 (Im Chan-kyu Universe)
+  note_en: LG gallery adding 'Chan-kyu' to pitchers' names

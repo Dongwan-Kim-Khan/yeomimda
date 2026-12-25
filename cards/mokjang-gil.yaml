@@ -1,0 +1,143 @@
+id: mokjang-gil
+name:
+  ko: 목장길 따라
+  en: Mokjang-gil ttara
+aliases:
+- 목장길따라
+- 스타도라 품바
+- 누룽지데이송2
+- 신서유기 화면조정 BGM
+- 스따라 뿜빠
+- 스딸라 붐빠
+- 사딸라 붐빠
+- 스텔라 뿡빵
+kind: sound
+origin:
+  region: kr
+  source: 김세환 1989년 앨범 곡 (신서유기 화면조정 BGM으로 유명)
+  year: 1989
+  who: 김세환
+  line: 스타도라 스타도라 스타도라품바 스타도라품바 스타도라품바 품품품
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EB%AA%A9%EC%9E%A5%EA%B8%B8%20%EB%94%B0%EB%9D%BC
+fetch:
+  query:
+  - 목장길 따라 신서유기 화면조정
+  urls:
+  - url: https://www.youtube.com/watch?v=lAI0tx4BPe8
+    start: '0:30.3'
+    end: '0:38.5'
+    note: 김세환 '목장길 따라' 음원 영상. 나무위키 '목장길 따라'(김세환 1989 앨범곡, 체코 민요 Stodola Pumpa 리메이크, '신서유기 화면조정 브금으로도 유명') 문서의 임베드
+      영상 중 하나.
+  local: null
+meaning: 화면조정 때 흐르는 음악으로 알려진 노래
+explain: 가수 김세환이 1989년 앨범에서 외국 민요를 다시 부른 곡이다. 예능 「신서유기」의 화면조정 배경음악으로 유명해졌고 후렴이 입에 착 붙는다. 방송 사고처럼 장면을 가리거나 뜬금없이 넘길
+  때 쓴다.
+meaning_en: A song famous as the 'technical difficulties' music on the show New Journey to the West
+emotion:
+- 익살
+- 엉뚱
+use_when:
+- 친구가 흑역사를 말하려는 순간 화면을 가려 버리고 싶을 때
+- 요리하다 냄비를 태워 그 장면을 건너뛰고 싶을 때
+- 게임 생방송 중 처참한 실수가 나왔을 때
+- 발표 영상이 멈춰 다 같이 멀뚱히 기다릴 때
+use_when_en:
+- When you want to cut off a friend about to tell your cringe story
+- When you burn the pot and want to skip that part
+- When a disastrous blunder happens on stream
+- When the presentation video freezes and everyone waits
+avoid:
+- 방송 화면조정 장면이 없는 곳에 길게 깔기
+- 학교·공모전 제출 영상(음원 저작권, Content ID)
+- 음량을 크게 하기
+avoid_en:
+- Playing it for long where there's no TV test-screen scene
+- School or contest submission videos (music copyright, Content ID)
+- Turning the volume up loud
+swap:
+  keep:
+  - 후렴 구간
+  change:
+  - 영상
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 후렴 '스타도라 품바' 구간만 빌려 화면조정풍 컷 전환 박에 맞춘다. 원음 -12~-6dB.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 노래에 저작권이 있어서 유튜브 자동 저작권 검사에 걸릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김세환
+  - 김용
+  - 김정열
+  works:
+  - 신서유기 화면조정 BGM
+  - 야심작 정열맨
+  - 버거킹 사딸라 패러디 광고
+  - 보헤미안 민요 원곡 리메이크
+  situations:
+  - 화면조정
+  - BGM
+  - 동요
+  - 후렴 몬더그린
+  - 예능 자막 화면
+  - 흥겨움
+  see:
+  - 목장
+  - 소
+  topic:
+  - 노래
+  - 예능
+  - 효과음
+  from:
+  - 신서유기
+  - 버거킹
+  find:
+  - 화면조정 음악
+  - 스타도라 품바
+  - 옛날 노래
+  - 예능 배경음
+  - 후렴 중독
+  - 화면 조정 시간
+  - 품품품
+  - 옛 가요 BGM
+variants:
+- text: 신서유기 화면조정같네 ㅋㅋㅋㅋㅋ
+  note: 디시 이세계아이돌 미니 갤러리 글 제목, 방송이 잠깐 끊기고 다른 화면이 나온 걸 이 BGM 장면에 빗댐
+  src: https://gall.dcinside.com/mini/board/view/?id=isekaidol&no=4819821
+  best: true
+  text_en: Looks like the 신서유기 (New Journey to the West) test screen lol
+  note_en: DC Isegye Idol mini gallery title, on a stream cut
+- text: 스따라 뿜빠 / 스딸라 붐빠 / 사딸라 붐빠 / 스텔라 뿡빵
+  note: 후렴 '스타도라품바'를 이렇게 듣는 경우가 많음
+  src: https://namu.wiki/w/%EB%AA%A9%EC%9E%A5%EA%B8%B8%20%EB%94%B0%EB%9D%BC
+  use: false
+- text: 송아지는 음메 고양이는 야옹 (후렴 개사)
+  note: 유치원·초등학교에서 후렴 부분을 개사해 부름
+  src: https://namu.wiki/w/%EB%AA%A9%EC%9E%A5%EA%B8%B8%20%EB%94%B0%EB%9D%BC
+  use: false
+- text: 가발 벗은 직후에 신서유기 화면조정처럼 다른 장면 붙여넣고 싶은데
+  note: 디시 로드컴플릿 갤러리 '디시콘 질문점' 글 본문, 민망한 순간에 화면조정 컷을 넣는 편집을 따라 하려 함
+  src: https://gall.dcinside.com/mgallery/board/view/?id=locomplete&no=1561839
+  text_en: Right after the wig comes off, I want to paste in another scene like the 신서유기 test screen
+  note_en: DC Road Complete gallery post body, an editing question
+- text: 목장길따라 한접시로 기강잡고 시작함
+  note: 디시 헤드폰 갤러리 글 본문, 노래방에 가면 첫 곡으로 이 노래를 부른다는 농담
+  src: https://gall.dcinside.com/mgallery/board/view/?id=newheadphone&no=968456
+  text_en: I start by setting the tone with a round of 목장길따라
+  note_en: DC headphone gallery post body, karaoke first-song joke

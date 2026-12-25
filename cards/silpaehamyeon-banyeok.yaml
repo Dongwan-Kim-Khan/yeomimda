@@ -1,0 +1,116 @@
+id: silpaehamyeon-banyeok
+name:
+  ko: 실패하면 반역, 성공하면 혁명
+  en: Treason if it fails, revolution if it succeeds
+aliases:
+- 실패하면 반역 성공하면 혁명 아닙니까
+- 성공하면 혁명 아닙니까
+- 실패하면 반역
+kind: scene
+origin:
+  region: kr
+  source: 서울의 봄 (영화)
+  year: 2023
+  who: 전두광 (황정민 분)
+  line: 실패하면 반역, 성공하면 혁명 아닙니까!
+  look: 전두광(황정민 분)이 정면을 바라보며 눈을 부릅뜨고 외치는 클로즈업 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%84%9C%EC%9A%B8%EC%9D%98%20%EB%B4%84(%EC%98%81%ED%99%94)/%EB%AA%85%EB%8C%80%EC%82%AC
+  src2: https://www.viva100.com/main/view.php?key=20240110010003233
+fetch:
+  query:
+  - 서울의 봄 실패하면 반역
+  - 황정민 성공하면 혁명 아닙니까
+  urls:
+  - url: https://www.youtube.com/watch?v=-AZ7cnwn2YI
+    start: '1:42.8'
+    end: '1:46.8'
+    note: 플러스엠 엔터테인먼트 — 전두광(황정민 분)이 정면을 보며 '실패하면 반역, 성공하면 혁명 아닙니까'라고 외치는 장면
+  local: null
+meaning: 결과만 좋으면 위험한 시도도 정당화된다는 뻔뻔한 논리
+explain: 2023년 영화 〈서울의 봄〉에서 전두광(황정민 분)이 머뭇거리는 반란 가담자들을 몰아붙이며 한 말이다. 결과만 좋으면 다 정당해진다는 뻔뻔한 논리다. '실패하면 빵점, 성공하면 에이쁠'처럼
+  바꿔 무모한 시도를 앞두고 장난칠 때 쓴다.
+meaning_en: 'A bold line from the 2023 film 12.12: The Day saying a good result justifies anything, parodied before
+  risky everyday gambles.'
+emotion:
+- 뻔뻔함
+- 비장함
+- 풍자
+use_when:
+- 시험 전날 벼락치기나 찍기 전략을 밀어붙이며 장난스럽게 합리화할 때
+- 요리 레시피를 무시하고 정체불명 재료를 과감하게 넣을 때
+- 회의에서 아무도 안 해 본 무모한 아이디어를 밀어붙일 때
+- 발표 직전에 대본을 버리고 즉흥으로 가겠다고 선언할 때
+use_when_en:
+- When jokingly justifying cramming or wild guessing before an exam
+- When throwing a bizarre extra ingredient into a dish off-recipe
+- When pitching a risky, untested idea at a work meeting
+- When ditching your script right before a presentation to improvise
+avoid:
+- 12·12 군사반란이나 실제 계엄 피해를 가볍게 미화하는 표현
+- 기업 공식 계정에서 정치색이 묻어나는 홍보물
+avoid_en:
+- Framing that glorifies the real 1979 coup or martial law victims
+- Politically charged ads from neutral corporate accounts
+swap:
+  keep:
+  - 실패하면 ○○, 성공하면 △△ 대칭 구조
+  - 아닙니까! 어미
+  change:
+  - 실패·성공 자리에 넣는 결과
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 4초쯤 원래 소리 그대로 두고, 다음 컷에 무모한 도전 결과를 바로 붙인다.
+  example:
+    situation: 요리에 평소 안 넣던 소스를 과감하게 부으려 할 때
+    text: 실패하면 배달, 성공하면 셰프 아닙니까!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면과 황정민 배우의 목소리는 배급사와 제작사에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 황정민
+  - 전두광
+  works:
+  - 서울의 봄
+  situations:
+  - 무모한 도전
+  - 시험
+  - 요리 실험
+  - 정치 풍자
+  see:
+  - 군복
+  - 정면 클로즈업
+  - 어두운 배경
+  topic:
+  - 영화
+  - 말투·대사
+  - 뉴스
+  from:
+  - 서울의 봄
+  find:
+  - 황정민 반역 혁명 대사
+  - 서울의 봄 예고편 명대사
+  - 실패하면 빵점 성공하면 에이쁠
+  - 군복 남자 정면 호통
+variants:
+- text: 실패하면 빵점, 성공하면 에이쁠(A+) 아닙니까!
+  note: 비바100 기사에 소개된 대학생 커뮤니티 에브리타임 패러디
+  src: https://www.viva100.com/main/view.php?key=20240110010003233
+  text_en: If it fails, it's a zero; if it succeeds, isn't it an A+?
+  note_en: College community parody on Everytime cited by Viva100

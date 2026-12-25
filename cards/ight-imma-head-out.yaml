@@ -1,0 +1,121 @@
+id: ight-imma-head-out
+name:
+  ko: 이만 가 볼게 (스폰지밥)
+  en: Ight Imma Head Out
+aliases:
+- Alright Bro I'm Boutta Head Out
+- aight bro im boutta head out
+- 스폰지밥 이만 가볼게
+kind: scene
+origin:
+  region: global
+  source: 네모바지 스폰지밥 'The Smoking Peanut'(2001) 장면
+  year: 2019
+  who: 스폰지밥
+  line: Ight imma head out
+  look: 스폰지밥이 빨간 의자에서 일어나 나감
+  verified: checked
+  src: https://knowyourmeme.com/memes/ight-imma-head-out
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=F3d4kDeo_2I
+    start: '0:04.5'
+    end: '0:17.5'
+    note: '밈 자막이 붙은 편집본 23초(원본 에피소드 영상 아님): 0:05 스폰지밥이 의자에 앉고 0:06~0:17 의자에 기대 눈 감는 샷, 0:19부터 ''IGHT IMMA HEAD OUT''
+      자막.'
+  - url: https://media.giphy.com/media/PkLPBuyozY7F31wCxF/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Spongebob Leaving GIF by MOODMAN'
+  local: null
+meaning: 불리하거나 귀찮아서 자리 뜨기
+explain: 〈네모바지 스폰지밥〉에서 스폰지밥이 빨간 의자에서 일어나 'Ight imma head out' 하고 나가는 장면. 상황이 불리하거나 귀찮을 때 슬쩍 자리를 뜨는 데 쓴다.
+meaning_en: SpongeBob leaving because things got bad or annoying.
+emotion:
+- 회피
+- 도망
+use_when:
+- 상황이 불리해지면 빠지는 장면
+- 회식에서 분위기가 이상해지자 조용히 빠질 때
+- 설거지 당번이 정해지려는 순간 자리를 뜰 때
+- 모임에서 내 얘기가 나올 것 같아 슬쩍 나갈 때
+use_when_en:
+- Bailing when things turn against you
+- When you quietly slip out as a dinner gets awkward
+- When you leave just as dish duty is about to be assigned
+- When you sneak out as the talk turns toward you
+avoid:
+- 캐릭터 저작권을 확인하지 않고 공모전·광고에 쓰기
+- 진짜 위기에서 도망치는 비겁함을 놀리는 용도
+- 의자에서 일어나는 동작 없이 글자만 쓰기
+avoid_en:
+- Contest entries or ads without checking the character's copyright
+- Using it to mock cowardice in fleeing a real crisis
+- Text only, without the getting-up-from-the-chair motion
+swap:
+  keep:
+  - 의자에서 일어나는 동작
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 불리해지는 순간 컷에서 일어나 나가는 동작을 박에 맞춘다. 원음 대신 문구만도 가능.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 캐릭터에 저작권이 있어요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 스폰지밥
+  works:
+  - 스폰지밥 네모바지 'The Smoking Peanut'(2001-03-08)
+  - X(트위터)
+  situations:
+  - 자리 뜨기
+  - 어색한 분위기
+  - 도망
+  - 퇴장
+  - 조용히 빠지기
+  - 상황 회피
+  - 리액션 이미지
+  see:
+  - 스폰지밥
+  - 의자
+  - 스폰지
+  topic:
+  - 애니·만화
+  - 영어권 밈
+  - 표정 짤
+  from:
+  - 스폰지밥
+  - 네모바지 스폰지밥
+  find:
+  - 이만 갈게
+  - 자리에서 일어나 나가기
+  - 불리하면 도망
+  - 귀찮아서 퇴장
+  - 의자에서 일어나는 스폰지
+  - 슬쩍 자리 뜨기
+  - 빨간 의자
+variants:
+- text: alright bro I'm boutta head out
+  note: 원형 표현. 2018년 트위터 글에 나온 말
+  src: https://knowyourmeme.com/memes/ight-imma-head-out
+  use: false
+- text: Whenever El Chapo gets bored in prison
+  note: 레딧에서 이미지에 붙인 캡션 예(11,000점)
+  src: https://knowyourmeme.com/memes/ight-imma-head-out
+  best: true
+  note_en: Reddit image caption example (11,000 points)

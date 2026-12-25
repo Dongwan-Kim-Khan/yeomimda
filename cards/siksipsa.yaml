@@ -1,0 +1,98 @@
+id: siksipsa
+name:
+  ko: 식집사
+  en: Plant butler / Plant parent (Siksipsa)
+aliases:
+- 식물 집사
+- 반려식물 집사
+kind: line
+origin:
+  region: kr
+  source: 반려식물 커뮤니티·유튜브·언론
+  year: null
+  who: null
+  line: 식집사
+  look: 화분을 살뜰히 돌보는 일상 영상이나 글에 붙이는 세 글자
+  verified: web
+  src: https://www.newspost.kr/news/articleView.html?idxno=100266
+  src2: https://www.joongang.co.kr/article/25152454
+fetch:
+  query:
+  - 식집사
+  urls: []
+  local: null
+meaning: 반려식물을 정성껏 기르는 사람
+explain: '''식물''과 반려동물 주인을 뜻하는 ''집사''를 합친 말이다. 화분을 인테리어 소품이 아니라 애정 어린 반려 대상으로 돌보는 사람을 가리킨다. 2022년 뉴스포스트는 10·20세대의
+  ''풀멍'' 열풍과 묶어 보도했고, 중앙일보도 반려식물 치료센터 이용객을 이렇게 불렀다. 집에서 새싹이나 화분을 애지중지 키울 때 쓴다.'
+meaning_en: A blend of 'plant' and 'butler' (borrowed from pet culture), referring to someone who lovingly cares
+  for houseplants.
+emotion:
+- 뿌듯함
+- 힐링
+- 다정함
+use_when:
+- 자취방 창가에 둔 다육식물에서 새 잎이 돋아났을 때
+- 주말마다 분갈이와 영양제 주기에 몇 시간을 쓸 때
+- 먹고 남은 수박씨나 대파를 컵에 심어 싹을 틔울 때
+- 긴 여행을 앞두고 화분 물 주기 메모를 친구에게 부탁할 때
+use_when_en:
+- When a succulent on your windowsill sprouts a new leaf
+- When spending weekend hours repotting and fertilizing plants
+- When planting leftover green onions or watermelon seeds in a cup
+- When leaving plant-watering notes for a friend before a trip
+avoid:
+- 식물을 방치하거나 훼손하는 장면에 장난으로 붙인 영상
+avoid_en:
+- Joking with the label while showing neglected or damaged plants
+swap:
+  keep:
+  - 식물을 가족처럼 돌보는 애정
+  change:
+  - 키우는 식물 종류나 일상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 새 잎이나 물방울 컷 위에 둥근 글꼴로 조용히 얹는다.
+  example:
+    situation: 비 오는 날 화분에 물 주며 새 순을 가까이 찍었을 때
+    text: 초보 식집사 일상
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 일상적인 신조어라 브이로그나 릴스 제목에 편하게 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 반려식물
+  - 자취
+  - 힐링
+  - 취미
+  see:
+  - 자막
+  - 화분
+  - 반려식물
+  topic:
+  - 줄임말·신조어
+  - 집·이사
+  from:
+  - 반려식물 커뮤니티
+  - 유튜브
+  find:
+  - 식물 집사 줄임말
+  - 화분 키우는 사람 신조어
+  - 반려식물 풀멍 비슷한 말
+  - 자취방 식물 키우기 브이로그 용어

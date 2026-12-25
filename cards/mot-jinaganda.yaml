@@ -1,0 +1,114 @@
+id: mot-jinaganda
+name:
+  ko: 못 지나가요 모찌 나가요
+  en: Can't Pass / Mochi Coming Through
+aliases:
+- 못 지나간다, 모찌 나간다
+- 모찌나가요
+- 여기 못 지나가요 모찌 나가요
+kind: line
+origin:
+  region: kr
+  source: SNS·아이돌 팬 문화 띄어쓰기 말장난
+  year: null
+  who: 특정 인물 없음
+  line: 못 지나가요 / 모찌 나가요
+  look: (차단하는 단호한 표정과 귀여운 애교 표정을 오가는 짧은 컷)
+  verified: web
+  src: https://www.sedaily.com/NewsView/2D57TL5TOB
+  src2: https://theqoo.net/jangdongyoon/3103272981
+fetch:
+  query:
+  - 못 지나가요 모찌 나가요
+  - 띄어쓰기 애교 챌린지
+  urls: []
+  local: null
+meaning: 띄어쓰기 하나로 거절을 애교로 바꾸는 말장난
+explain: '''못 지나가요''와 발음이 비슷한 ''모찌 나가요''를 붙여 띄어쓰기와 표정의 온도차를 보여 주는 밈이다. ''아, 가라구요 / 아가라구요''와 함께 2024년 초 SNS와 아이돌
+  팬 콘텐츠에서 퍼졌으며, 딱딱한 말 뒤에 반전 애교를 붙일 때 쓴다.'
+meaning_en: A Korean spacing wordplay contrasting a stern 'you can't pass' with the cute pun 'mochi coming through,'
+  popularized in SNS and K-pop idol shorts in early 2024.
+emotion:
+- 애교
+- 반전
+- 장난
+use_when:
+- 강아지나 고양이가 복도를 막다가 엉덩이를 씰룩이며 나올 때
+- 친구 장난으로 문 앞을 막아선 뒤 능청스럽게 비켜 줄 때
+- 아이돌·최애의 시크한 무대 컷과 귀여운 엔딩 컷을 이어 붙일 때
+- 연인에게 삐진 척하다가 바로 풀린 표정을 보여 줄 때
+use_when_en:
+- When your pet blocks the hallway and then waddles right past
+- When playfully blocking a doorway before stepping aside with a grin
+- When cutting from an idol's cool stage face to a cute ending pose
+- When pretending to sulk at a partner before instantly softening
+avoid:
+- 실제 통제 구역·안전 사고 안내 자막
+- 업무상 거절이나 진지한 경고를 전달하는 문구
+avoid_en:
+- Real safety warnings or restricted-area signage
+- Serious workplace refusals or official notices
+swap:
+  keep:
+  - 못 지나가요 vs 모찌 나가요 대비
+  - 차갑게 → 귀엽게 온도차
+  change:
+  - 장난치는 인물이나 반려동물
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 앞 1.5초는 무표정·경고 자막, 뒤 1.5초는 웃는 컷과 분홍 자막으로 대비를 준다.
+  example:
+    situation: 복도 막던 하얀 강아지가 갑자기 달려올 때
+    text: 못 지나가요 / 모찌 나가요~
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2024-02
+risk:
+  level: low
+  note: 말장난 자체는 자유롭게 쓸 수 있지만 아이돌·방송 클립을 붙이면 초상권과 저작권을 확인해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 애교
+  - 반전
+  - 반려동물
+  - 팬덤
+  - 장난
+  see:
+  - 단호한 표정
+  - 애교
+  - 두 컷 대비
+  topic:
+  - 말투·대사
+  - 표정 짤
+  - 덕질
+  from:
+  - SNS
+  - K팝 팬덤
+  find:
+  - 띄어쓰기 온도차 밈
+  - 아 가라구요 아가라구요 짝꿍
+  - 아이돌 애교 말장난
+  - 강아지 문 막을 때 쓰는 말
+variants:
+- text: 아, 가라구요 vs 아가라구요
+  note: 서울경제 기사에서 함께 소개한 띄어쓰기 말장난
+  src: https://www.sedaily.com/NewsView/2D57TL5TOB
+  text_en: Oh, go away vs I'm a baby
+  note_en: Companion spacing pun listed in the Seoul Economic Daily article
+- text: 회 사줄게 vs 회사 줄게
+  note: 서울경제 기사에서 함께 소개한 띄어쓰기 말장난
+  src: https://www.sedaily.com/NewsView/2D57TL5TOB
+  text_en: I'll buy you sashimi vs I'll give you the company
+  note_en: Companion spacing pun listed in the Seoul Economic Daily article

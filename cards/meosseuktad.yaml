@@ -1,0 +1,100 @@
+id: meosseuktad
+name:
+  ko: 머쓱타드
+  en: Meosseuk-tard (Awkward Mustard)
+aliases:
+- 머쓱 머쓱타드
+kind: line
+origin:
+  region: kr
+  source: 온라인 언어유희 신조어
+  year: null
+  who: 특정 인물 없음
+  line: 머쓱타드
+  look: (말장난 신조어, 고정 장면 없음)
+  verified: web
+  src: http://m.newspic.kr/view.html?nid=2018062918211390729
+  src2: https://www.yugacrew.com/yugawiki/%EB%A8%B8%EC%93%B1%ED%83%80%EB%93%9C
+fetch:
+  query:
+  - 머쓱타드 뜻
+  - 머쓱타드 유래
+  urls: []
+  local: null
+meaning: 머쓱하고 민망한 기분을 소스 이름에 빗댄 말장난
+explain: '''머쓱하다''와 소스 ''머스터드(mustard)''를 합친 신조어다. 2018년 신조어 기사에도 소개됐고, 뻘쭘하거나 어색한 순간을 가볍고 귀엽게 넘길 때 쓴다.'
+meaning_en: A Korean pun blending 'meosseukhada' (awkward/sheepish) with 'mustard,' used since around 2018 to laugh
+  off embarrassing moments.
+emotion:
+- 민망함
+- 어색함
+- 귀여움
+use_when:
+- 모르는 사람을 친구인 줄 알고 먼저 인사했다가 들켰을 때
+- 단톡방에 야심 차게 친 농담에 아무도 반응이 없을 때
+- 회의실 문을 힘차게 열었는데 빈방이거나 잘못 들어갔을 때
+- 이미 알고 있는 비밀을 친구가 비장하게 말해 줄 때
+use_when_en:
+- When you wave eagerly at a stranger thinking they were your friend
+- When nobody reacts to your joke in the group chat
+- When you burst into a meeting room and realize it's the wrong one
+- When a friend dramatically tells you a secret you already knew
+avoid:
+- 큰 실수에 대한 정식 사과문이나 고객 응대
+- 심각한 갈등을 수습해야 하는 회사 메일
+avoid_en:
+- Formal apologies for serious mistakes or customer support replies
+- Serious workplace emails resolving real conflict
+swap:
+  keep:
+  - 머쓱타드 어감
+  - 가볍게 웃어넘기는 태도
+  change:
+  - 민망해진 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 정적이 흐른 직후 노란색 소스 톤 자막과 함께 1초만 띄운다.
+  example:
+    situation: 단톡방에 던진 드립이 5분째 읽씹당했을 때
+    text: 아무도 안 웃네… 머쓱타드
+tts:
+  ok: true
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2018-06
+risk:
+  level: low
+  note: 흔한 말장난이라 저작권 문제는 없지만 2010년대 후반 말투라 옛날 느낌으로 쓰기 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 민망함
+  - 어색함
+  - 실수
+  - 아재개그
+  - 갑분싸
+  see:
+  - 자막
+  - 머스터드
+  - 이모티콘
+  topic:
+  - 말투·대사
+  - 표정 짤
+  - 줄임말·신조어
+  from:
+  - 온라인 커뮤니티
+  find:
+  - 머쓱하다 말장난
+  - 민망할 때 소스 이름
+  - 2018 신조어
+  - 뻘쭘할 때 귀엽게 하는 말

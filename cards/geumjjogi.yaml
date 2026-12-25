@@ -1,0 +1,117 @@
+id: geumjjogi
+name:
+  ko: 금쪽이
+  en: Geumjjogi (precious troublemaker)
+aliases:
+- 금쪽이 같다
+- 우리 팀 금쪽이
+- 큰 금쪽이
+kind: line
+origin:
+  region: kr
+  source: 채널A 〈요즘 육아 - 금쪽같은 내 새끼〉
+  year: 2020
+  who: 출연 아동을 부르던 애칭
+  line: 금쪽이
+  look: 고집을 부리거나 제멋대로 행동하는 대상을 가리키는 말
+  verified: web
+  src: https://namu.wiki/w/%EC%9A%94%EC%A6%98%20%EC%9C%A1%EC%95%84%20%EA%B8%88%EC%AA%BD%EA%B0%99%EC%9D%80%20%EB%82%B4%20%EC%83%88%EB%81%BC
+  src2: https://neokja.com/%EB%A7%90/%EA%B8%88%EC%AA%BD%EC%9D%B4/
+fetch:
+  query:
+  - 금쪽이 뜻
+  - 금쪽같은 내 새끼 금쪽이
+  urls: []
+  local: null
+meaning: 말 안 듣고 제멋대로 구는 사람을 놀리듯 부르는 별명
+explain: 2020년 시작한 채널A 육아 예능 〈요즘 육아 - 금쪽같은 내 새끼〉에서 오은영 박사의 상담을 받는 출연 아동을 부르던 애칭이다. 원래는 '금쪽같이 귀한 자식'이란 뜻인데, 일상과 인터넷에서는
+  나이 상관없이 말 안 듣거나 사고 치는 사람을 놀리듯 부르는 말로 번졌다. 친한 사이나 자기 자신을 장난스럽게 탓할 때 쓴다.
+meaning_en: A nickname from the parenting show My Golden Kids, originally meaning a precious child, now used playfully
+  for anyone acting stubborn or unruly.
+emotion:
+- 놀림
+- 황당
+- 자조
+- 장난
+use_when:
+- 친구가 다이어트한다면서 밤마다 야식을 시켜 먹을 때
+- 게임에서 팀원 말 안 듣고 혼자 들어가다 지는 친구를 놀릴 때
+- 집에서 키우는 강아지·고양이가 사고를 쳤을 때
+- 마감 직전에 연락이 안 되는 동료를 답답해할 때
+- 어린 시절 고집불통이었던 자기 이야기를 할 때
+use_when_en:
+- When a friend on a diet keeps ordering late-night snacks
+- Teasing a teammate who ignores the team and rushes in solo
+- When your pet dog or cat makes a mess at home
+- When a coworker goes unreachable right before a deadline
+- Telling stories about how stubborn you were as a kid
+avoid:
+- 실제 출연 아동의 이름·얼굴·사연 화면 쓰기
+- 장애·질병이나 실제 가정폭력 피해를 조롱하는 말
+avoid_en:
+- Showing names, faces, or clips of actual children from the show
+- Mocking disabilities, illnesses, or real abuse
+swap:
+  keep:
+  - 말썽쟁이에게 붙이는 애칭 톤
+  change:
+  - 앞에 붙는 꾸밈말(팀의·우리 집·어른)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 실제 방송 아이 장면 대신 본인·반려동물·캐릭터 화면 위에 자막만 얹는다.
+  example:
+    situation: 아르바이트 첫날부터 컵을 세 개나 깬 스스로를 자조할 때
+    text: 오늘의 금쪽이 나야 나
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2021
+risk:
+  level: low
+  note: 단어만 쓰는 건 괜찮지만 방송 속 실제 아이 얼굴·이름은 쓰지 않는 게 좋아요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 오은영
+  works:
+  - 요즘 육아 - 금쪽같은 내 새끼
+  situations:
+  - 말썽
+  - 고집
+  - 팀플
+  - 반려동물
+  - 자조
+  see:
+  - 자막
+  - 별명
+  topic:
+  - 예능
+  - 말투·대사
+  from:
+  - 요즘 육아 - 금쪽같은 내 새끼
+  find:
+  - 말썽꾸러기 별명
+  - 오은영 프로그램 유행어
+  - 제멋대로 구는 어른 밈
+  - 사고 치는 친구 부르는 말
+variants:
+- text: 엄마 말을 잘 안 듣는 금쪽이
+  note: 스포츠경향 기사에서 가수가 학창 시절 자신을 가리킨 말
+  src: https://neokja.com/%EB%A7%90/%EA%B8%88%EC%AA%BD%EC%9D%B4/
+  text_en: A Geumjjogi who never listened to mom
+  note_en: A singer's quote in a Sports Kyunghyang article describing their teen years
+- text: 팀의 금쪽이
+  note: 스포츠경향 기사에서 제멋대로 굴던 선수를 가리킨 말
+  src: https://neokja.com/%EB%A7%90/%EA%B8%88%EC%AA%BD%EC%9D%B4/
+  text_en: The team's Geumjjogi
+  note_en: Used in a sports article to describe an unruly player

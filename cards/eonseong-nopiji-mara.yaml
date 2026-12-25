@@ -1,0 +1,107 @@
+id: eonseong-nopiji-mara
+name:
+  ko: 언성을 높이지 마라
+  en: Do not raise your voice (Aizen, Bleach)
+aliases:
+- 그렇게 언성을 높이지 마라
+- 그렇게 언성을 높이지 말게
+- 아이젠 언성을 높이지 마라
+kind: scene
+origin:
+  region: kr
+  source: 블리치 (만화·애니) 아이젠 소스케
+  year: null
+  who: 아이젠 소스케
+  line: 그렇게 언성을 높이지 마라
+  look: 검지 손가락을 세운 채 여유롭게 상대를 바라보며 낮게 말리는 아이젠 소스케
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%84%EC%9D%B4%EC%A0%A0%20%EC%86%8C%EC%8A%A4%EC%BC%80/%EB%B0%88
+  src2: https://www.youtube.com/watch?v=afuyxmP3RoM
+fetch:
+  query:
+  - 블리치 아이젠 언성을 높이지 마라
+  - 그렇게 언성을 높이지 말게
+  urls:
+  - url: https://www.youtube.com/watch?v=afuyxmP3RoM
+    start: '0:04.4'
+    end: '0:08.5'
+    note: 이치고를 향해 검지를 세우며 '그렇게 언성을 높이지 말게'라고 말하는 장면
+  local: null
+meaning: 상대가 흥분해 소리칠 때 여유 있는 척 가라앉히는 번역체 대사
+explain: 만화·애니메이션 〈블리치〉에서 아이젠 소스케가 쿠로사키 이치고에게 한 말이다. 한국어판은 '목소리' 대신 잘 안 쓰는 '언성'을 써서 '언성을, 그렇게 언성을 높이지 마라'(애니 자막은
+  '그렇게 언성을 높이지 말게 쿠로사키 이치고')로 알려졌고, 누군가 흥분할 때 여유 있게 받아치는 짤로 쓴다.
+meaning_en: Sosuke Aizen's line from Bleach, memorable in Korean for using the stiff word 'eonseong' for voice.
+  Used to mockingly calm someone down.
+emotion:
+- 여유
+- 허세
+- 진지
+- 웃김
+use_when:
+- 게임에서 진 친구가 마이크에 대고 소리를 지를 때
+- 단톡방에서 사소한 메뉴 문제로 다투는 친구들을 말릴 때
+- 회의에서 먼저 흥분한 상대에게 차분한 척 한마디 건넬 때
+- 연인이 잔소리를 시작할 때 장난스럽게 진정시키는 척할 때
+use_when_en:
+- When a friend starts yelling into the mic after losing a game
+- When friends argue loudly in a group chat over what to eat
+- When pretending to stay calm toward someone heated in a meeting
+- When teasingly telling your partner to lower their voice
+avoid:
+- 실제 심각한 다툼이나 피해자가 화내는 상황
+- 광고·공모전에 애니메이션 장면을 허락 없이 그대로 쓰는 일
+avoid_en:
+- Real serious arguments or moments where a victim is expressing anger
+- Using the anime clip directly in ads or contests without permission
+swap:
+  keep:
+  - '''언성''이라는 무겁고 딱딱한 번역체'
+  change:
+  - 흥분한 상대와 부르는 이름
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 4초쯤, 원래 소리 그대로. 앞에 상대가 화내며 말하는 컷을 붙이면 대비가 잘 산다.
+  example:
+    situation: 팀 게임에서 역전패하고 소리를 지르는 친구 채팅에 답할 때
+    text: 언성을, 그렇게 언성을 높이지 마라
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션 장면과 대사 저작권은 원작사·제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 아이젠 소스케
+  works:
+  - 블리치
+  situations:
+  - 진정
+  - 허세
+  - 말투
+  - 논쟁
+  see:
+  - 검지 손가락
+  - 애니메이션
+  - 주황 머리
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 블리치
+  find:
+  - 아이젠 명대사
+  - 손가락 들고 진정시키는 애니 짤
+  - 쿠로사키 이치고 목소리 높이지 마라
+  - 블리치 번역체 밈

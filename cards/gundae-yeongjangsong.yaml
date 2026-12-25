@@ -1,0 +1,127 @@
+id: gundae-yeongjangsong
+name:
+  ko: 군대영장송 (입대와 전역 / 군대라니!)
+  en: Draft Notice Song (Enlistment and Discharge)
+aliases:
+- 입대와 전역
+- 군대라니
+- 군대영장송
+- 내일이면 내가 민간인이다
+kind: sound
+origin:
+  source: 'UCC 패러디 음원 "입대와 전역" (원곡: 지옥의 오르페 캉캉 리믹스)'
+  year: 2008
+  who: 씨저 (가창)
+  line: 군대라니 군대 군대라니! / 내일이면 내가 민간인이다!
+  look: 신나는 캉캉 리듬에 맞춰 입대의 절망과 전역 전날의 광기를 극단적으로 대비시킨 합성·애니메이션 밈.
+  verified: checked
+  src: https://namu.wiki/w/%EA%B5%B0%EB%8C%80%EC%98%81%EC%9E%A5%EC%86%A1
+  src2: https://www.youtube.com/watch?v=h8dlyrsHeJc
+fetch:
+  query:
+  - 군대영장송 입대와 전역
+  - 군대라니 노래
+  urls:
+  - url: https://www.youtube.com/watch?v=h8dlyrsHeJc
+    start: '0:28.4'
+    end: '0:34.2'
+    note: subs / mid
+  local: null
+meaning: 입대의 절망과 전역의 광기를 캉캉에 담은 노래
+explain: '''입대와 전역''이라는 패러디 노래로, 오펜바흐의 캉캉을 리믹스한 곡에 가사를 붙였다. 영장을 받은 절망과 전역 전날의 환희가 빠른 박자에 몰아친다. 피할 수 없는 일이 닥치거나 드디어
+  끝날 때 쓴다.'
+meaning_en: 'A can-can parody song: despair at the draft notice, then mania the night before discharge.'
+emotion:
+- 절망
+- 환희
+- 광기
+- 웃김
+use_when:
+- 예비군 훈련 통지가 문자로 날아왔을 때
+- 계약이 끝나는 알바의 마지막 근무를 할 때
+- 졸업 논문 제출 버튼을 막 누르고 났을 때
+- 명절 연휴가 끝나 출근 가방을 다시 쌀 때
+use_when_en:
+- When the reserve-training notice arrives by text
+- When it's the last shift of your contract job
+- When you've just hit submit on your thesis
+- When the holiday ends and you repack your work bag
+avoid:
+- 전체 음원 무단 재업로드
+avoid_en:
+- Re-uploading the full song without permission
+swap:
+  keep:
+  - 캉캉 리듬
+  - '"군대라니!" 절규와 "민간인이다!" 대비'
+  change:
+  - '"군대" 자리(개강, 월요일, 야근 등)'
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 통보 화면에서 캉캉 리듬을 터뜨려 우는 표정을 빠르게 자르고, 끝나는 날 컷은 같은 곡에 춤추는 모습으로 맞붙인다.
+  example:
+    situation: 월요일 오전 9시 수업 알림 떴을 때
+    text: 개강이라니 개강 개강이라니!
+    situation_en: When the Monday 9 a.m. class alert pops up
+    text_en: The semester's starting?! Starting, starting?!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 원곡(오펜바흐)은 저작권이 끝났지만, 리믹스와 패러디 음원은 만든 사람의 저작권을 확인해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 씨저
+  works:
+  - 입대와 전역
+  situations:
+  - 입대
+  - 전역
+  - 절망
+  - 환희
+  - 개강
+  see:
+  - 군인
+  - 캉캉 춤
+  - 군복
+  topic:
+  - 군대
+  - 노래
+  - 코미디
+  find:
+  - 입대 전역 대비 노래
+  - 내일이면 민간인
+  - 군대라니 노래
+  - 전역 전날 기쁨
+  - 입대 절망
+  - 캉캉 리듬 노래
+  - 개강 월요일 절망
+  - 끝나는 날 환희
+variants:
+- text: 군대영장 받은 강아지
+  note: 노래를 강아지 영상에 붙인 패러디 영상 제목
+  src: https://namu.wiki/w/%EA%B5%B0%EB%8C%80%EC%98%81%EC%9E%A5%EC%86%A1
+  best: true
+  text_en: A puppy that got its army draft notice
+  note_en: 'Parody video title: the song on a puppy video'
+- text: 학생들의 입대와 전역
+  note: 노래 형식을 학생 버전으로 바꾼 패러디 영상 제목
+  src: https://namu.wiki/w/%EA%B5%B0%EB%8C%80%EC%98%81%EC%9E%A5%EC%86%A1
+  text_en: Students' enlistment and discharge
+  note_en: 'Parody video title: the song redone as a student version'
+- text: 심영이 부르는 군대영장송
+  note: 야인시대 심영 목소리 합성 패러디 영상 제목
+  src: https://namu.wiki/w/%EA%B5%B0%EB%8C%80%EC%98%81%EC%9E%A5%EC%86%A1
+  text_en: 군대영장송 (the draft notice song) sung by Sim Yeong
+  note_en: title of a Yainsidae Sim Yeong voice-mashup parody

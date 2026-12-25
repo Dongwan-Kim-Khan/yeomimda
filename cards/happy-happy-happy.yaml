@@ -1,0 +1,145 @@
+id: happy-happy-happy
+name:
+  ko: 해피캣 밈
+  en: Happy Happy Happy
+aliases:
+- 해피해피해피
+- 해피 캣
+- Happy Happy Happy
+- Happy Cat 댄스
+- 바나나 고양이 밈
+- cat roadtrip
+- 바나나 고양이
+- 바나나캣
+- 우는 바나나 고양이
+- Banana Cat
+kind: scene
+origin:
+  region: global
+  source: 일본 펫숍 폐업일 고양이 영상(2015) 기반 TikTok 유행
+  year: 2023
+  who: Happy Cat / Banana Cat
+  line: null
+  look: 팔 흔드는 고양이가 춤 → 갑자기 불행한 상황 → 우는 바나나 캣, 상황 해결되면 평온한 BGM
+  verified: checked
+  src: https://namu.moe/w/Happy%20Happy%20Happy
+  korea_note: 2024년 중반부터 한국 유튜버 쇼츠 다수, 교통사고 영상에 '합의' 농담(문서 확인)
+  src2: https://namu.wiki/w/Happy%20Happy%20Happy
+fetch:
+  query:
+  - happy happy happy cat
+  - happy cat meme
+  - 해피캣 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=NSU2hJ5wT08
+    start: '0:00.0'
+    end: '0:07.0'
+    note: 해피캣(Happy Happy Happy Cat) 원조 일본 펫숍 고양이 춤추는 그린스크린 밈 소스(215만 뷰)
+  local: null
+meaning: 신나는 춤이 불운으로 급변하는 대비 개그
+explain: 팔을 흔들며 춤추던 고양이가 갑자기 불운을 겪고 우는 바나나 캣으로 바뀌는 대비 개그. 일본 펫숍 폐업일 고양이 영상을 바탕으로 2023년 틱톡에서 유행했다.
+meaning_en: 'Happy cat meme: a contrast gag where a joyful dance suddenly turns into bad luck.'
+emotion:
+- 반전
+- 블랙코미디
+- 웃김
+use_when:
+- 신나다가 사고 나는 장면
+- 상황 반전 컷
+- 신나게 놀러 가는 길에 갑자기 소나기가 쏟아질 때
+- 합격 소식에 신나서 춤추다 발등을 찧을 때
+- 점심으로 맛집 줄 서다 바로 앞에서 재료가 떨어질 때
+use_when_en:
+- Having fun, then an accident
+- Twist shots
+- When a sudden shower pours on your happy trip
+- When you dance for joy at an acceptance and stub your toe
+- When the restaurant runs out right before your turn
+avoid:
+- 고양이 원본이 폐업 펫숍 영상이라는 맥락을 모르고 쓰기
+- 실제 동물 학대·구조 상황에 장난으로 얹기
+- 신나는 노래에서 급반전 구조 없이 쓰기
+avoid_en:
+- Using it without knowing the cat clip came from a closed-down pet shop
+- Putting it as a joke over real animal abuse or rescue situations
+- Using it without the upbeat song → sudden twist structure
+swap:
+  keep:
+  - 신나는 노래 → 급반전 구조
+  change:
+  - 동물·상황
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 신나다가 사고 나는 컷에서 노래가 급반전하는 박을 사고 프레임에 맞춘다. 원음 그대로, 인스타 릴스에만.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2023-05
+risk:
+  level: high
+  note: 곡 저작권은 Super Simple과 Living Tombstone에 있어요. 원본 고양이가 폐점한 펫숍에서 도움을 청한 것이라는 해석이 있어 밝은 장면에만 쓰세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people: []
+  works:
+  - My happy song(Super Simple, 배경음악)
+  - My Ordinary Life(The Living Tombstone, 평화 장면 음악)
+  situations:
+  - 고양이
+  - 춤
+  - 갑자기 안 좋은 일
+  - 해피 엔딩
+  - 눈물
+  - 귀여움
+  - 범용 반응
+  see:
+  - 고양이
+  - 바나나 고양이
+  - 동물
+  - 팔
+  topic:
+  - 동물
+  - 영어권 밈
+  - 인터넷 문화
+  - 코미디
+  find:
+  - 팔 흔드는 고양이
+  - 춤추다 우는 고양이
+  - 신나다 불행해지는 영상
+  - 행복하다 갑자기 슬픔
+  - 바나나 입은 고양이
+  - 불운 후 평온한 음악
+  - 행복 불행 대비
+  - 해피 캣 영상
+variants:
+- text: 끝까지 해피캣 상태인 영상만 봤는데
+  note: 디시 위시리스트 갤 글 제목, 공연 내내 신나 있던 멤버 영상을 두고
+  src: https://gall.dcinside.com/mini/board/view/?id=wishlist&no=70171
+  best: true
+  text_en: I only saw videos where they stayed in happy-cat mode to the end
+  note_en: DC Wishlist gallery title; a member excited all through the show
+- text: 해피 캣 없이 바나나캣만 나오는 버전 / 배드 엔딩 버전
+  note: 기본형(춤→나쁜 일→해결)에서 바뀐 변형
+  src: https://namu.wiki/w/Happy%20Happy%20Happy
+  use: false
+- text: 사람이 직접 오프라인에서 해당 춤을 추는 영상
+  note: 최근 늘어남
+  src: https://namu.wiki/w/Happy%20Happy%20Happy
+  use: false
+- text: Apple cat이 바나나캣을 괴롭힌 쪽을 응징하는 패러디
+  note: 바나나캣의 보호자 역할 설정
+  src: https://namu.wiki/w/Happy%20Happy%20Happy
+  use: false
+- text: 설날에 쉬는건 아니고 대체로 쉬는구나 해피캣 할 수 있는거임??
+  note: 디시 콜센터 갤 글, 대체휴무 받으면 신나도 되냐는 뜻으로 '해피캣'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=callcenter&no=153687
+  text_en: So we don't get Lunar New Year off, but get a substitute day — can I do the 해피캣 (happy cat)?
+  note_en: DC Inside call-center board post; "can I be happy about it?"

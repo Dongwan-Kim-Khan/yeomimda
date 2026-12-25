@@ -1,0 +1,122 @@
+id: roblox-geunhwang
+name:
+  ko: 로블록스 근황
+  en: null
+aliases:
+- 요즘 로블록스 근황
+- 로블록스 먹방
+- 로블록스 ASMR
+- 어른들이 정복한 로블록스
+kind: format
+origin:
+  region: kr
+  source: 로블록스 속 현실 모방 공간(카페·식당·ASMR 스튜디오 등) 사진에 '로블록스 근황' 제목을 단 게시물, 2026-09경 국내 SNS 확산
+  note: 유저가 직접 맵을 만드는 로블록스의 특성상 이런 공간이 많음.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/251
+fetch:
+  query:
+  - 로블록스 근황
+  urls:
+  - url: https://www.youtube.com/watch?v=gUtQ9326OiY
+    start: '0:00.0'
+    end: '0:57.0'
+    note: '''으른이들이 정복해버린 로블록스 근황 ㅋㅋㅋㅋ''(57초, 2026-09-16). 로블록스 클럽 안 아바타들과 한국어 채팅창, 상단 자막 ''평균 나이 30세 치이카와즈ㅋㅋ''이
+      나오는 영상 전체가 대표 예시. 최초 유포본이라는 근거는 없음.'
+  - url: https://www.youtube.com/watch?v=1OyuR9rK3PQ
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 로블록스 속에서 일상을 진지하게 사는 모습 공유
+explain: 로블록스에는 이용자가 만든 카페, 식당, ASMR 방처럼 현실을 본뜬 곳이 많다. 2026년 9월 무렵 각진 캐릭터가 거기서 밥을 먹고 쉬는 화면에 '로블록스 근황'이라 적은 글이 퍼졌다.
+  게임에서 현실처럼 지내는 게 웃길 때나 스스로를 놀릴 때 쓴다.
+meaning_en: Sharing avatars seriously living everyday life inside Roblox
+emotion:
+- 기묘
+- 일상
+use_when:
+- 게임 속 캐릭터로 식당에서 밥 먹는 장면을 연출할 때
+- 친구들과 게임에서 학교 점심시간을 재현할 때
+- 약속이 없어 게임 속 카페에 혼자 앉아 있을 때
+- 어른들끼리 게임에서 조용히 쉬다 온 걸 자랑할 때
+use_when_en:
+- Staging a meal at a restaurant with your game avatar
+- Recreating school lunch with friends inside a game
+- Sitting alone in a game cafe because you have no plans
+- Showing off how you adults just chilled in a kids' game
+avoid:
+- 게임 화면 캡처를 상업적으로 크게 쓰기
+- 실제 아이를 겨냥해 놀리기
+- 진지한 척하는 낙차 없이 쓰기
+avoid_en:
+- Using game screenshots large for commercial purposes
+- Teasing a real child
+- Using it without the mock-serious contrast
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 식판을 들고 줄 선 캐릭터 화면을 말없이 몇 초 보여 주고, 위에 '요즘 로블록스 근황'만 뉴스 자막처럼 얹는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-9
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 로블록스
+  situations:
+  - 로블록스
+  - 먹방
+  - ASMR
+  - 자조
+  - 외로움
+  - 힐링
+  - 메타버스
+  - 식사
+  see:
+  - 아바타
+  - 음식
+  topic:
+  - 게임
+  - 인터넷 문화
+  from:
+  - 로블록스
+  find:
+  - 게임 속 먹방
+  - 게임 속 식당
+  - 게임 속 카페
+  - ASMR 게임
+  - 로블록스 일상
+  - 게임 캐릭터 밥 먹는 모습
+  - 현실 모방 게임
+variants:
+- text: 현실 클럽 다닐 필요가 없다. 로블록스에 다 있다
+  note: 한경 기사에 인용된 SNS 반응
+  text_en: No need to go to real clubs. Roblox has it all
+  note_en: Social media reaction quoted by Hankyung
+  src: https://www.hankyung.com/article/202610126062H
+  best: true
+- text: 골프를 로블록스에서 치는 아저씨들
+  note: 침착맨 플러스 유튜브 영상 제목
+  text_en: Middle-aged guys playing golf in Roblox
+  note_en: YouTube title from Chimchakman Plus
+  src: https://www.youtube.com/watch?v=gf_R5FoiopY

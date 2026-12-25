@@ -1,0 +1,97 @@
+id: romantic-seonggongjeok
+name:
+  ko: 로맨틱, 성공적
+  en: Romantic, Successful
+aliases:
+- 내 머릿속엔 내일 너 로맨틱 성공적
+kind: line
+origin:
+  region: kr
+  source: 2015년 언론에 보도된 문자 메시지에서 퍼진 유행어
+  year: 2015
+  who: null
+  line: 내 머릿속엔 내일, 너, 로맨틱, 성공적
+  look: 낱말을 쉼표로 짧게 끊어 나열하고 마지막에 '성공적'으로 끝내는 자막·문장
+  verified: web
+  src: https://namu.wiki/w/%EB%A1%9C%EB%A7%A8%ED%8B%B1%20%EC%84%B1%EA%B3%B5%EC%A0%81
+  src2: https://www.snujn.com/news/articleView.html?idxno=12060
+fetch:
+  query:
+  - 로맨틱 성공적 유래
+  - 내 머릿속엔 로맨틱 성공적
+  urls: []
+  local: null
+meaning: 하고 싶은 말이나 계획을 쉼표로 끊어 뻔뻔하고 코믹하게 요약하는 말투
+explain: 2015년 상반기 언론에 공개된 한 문자 메시지의 '로맨틱, 성공적'에서 퍼졌다. 낱말을 쉼표로 툭툭 끊고 '성공적'으로 맺는 말투가 화장품 색 이름에도 쓰일 만큼 화제였다. 데이트나
+  여행, 주말 계획을 일부러 거창하게 요약할 때 쓴다.
+meaning_en: A choppy, comma-separated phrase ending in 'successful', popularized in 2015 and used to comically summarize
+  grand plans or vibes.
+emotion:
+- 오글거림
+- 능청
+- 옛날 감성
+use_when:
+- 주말 계획을 '치킨, 침대, 성공적'처럼 거창하게 요약할 때
+- 소개팅 전날 과장되게 들뜬 친구를 놀릴 때
+- 발표 자료는 덜 만들었는데 표지만 멋있게 완성하고 뿌듯해할 때
+- 2010년대 중반 감성의 레트로 자막으로 웃음을 주고 싶을 때
+use_when_en:
+- When summing up weekend plans like 'chicken, bed, successful'
+- When teasing a friend getting overly hyped before a first date
+- When proudly admiring a sleek cover slide while the deck is half-empty
+- When adding mid-2010s retro flavor to a caption
+avoid:
+- 진지한 사과문·공식 공지 문구
+- 원래 보도된 사적 논란을 노골적으로 들추는 맥락
+avoid_en:
+- Serious apologies or formal announcements
+- Explicitly dragging up the private scandal behind the original message
+swap:
+  keep:
+  - 쉼표로 끊어 치는 3~4단어 리듬과 '성공적' 마무리
+  change:
+  - 앞의 명사 두세 개(대상·장소·계획)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 단어마다 0.5초 간격으로 하나씩 자막을 찍어 리듬감을 살린다.
+  example:
+    situation: 공강 날 오후 일정을 친구에게 보낼 때
+    text: 내 머릿속엔 아아, 소파, 성공적
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 말투 자체는 부담이 낮지만, 원래 사건의 인물이나 배경을 영상에 그대로 엮으면 명예훼손 논란이 생길 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 요약
+  - 허세
+  - 연애
+  - 레트로
+  - 자막 드립
+  see:
+  - 쉼표 나열
+  - 자막
+  topic:
+  - 말투·대사
+  from:
+  - 언론 보도 문자
+  find:
+  - 단어 끊어서 성공적으로 끝내는 말투
+  - 2015년 유행한 문자 유행어
+  - 내 머릿속엔 내일 너
+  - 오글거리는 요약 멘트

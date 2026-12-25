@@ -1,0 +1,110 @@
+id: manners-maketh-man
+name:
+  ko: 매너가 사람을 만든다
+  en: Manners, Maketh, Man. (Kingsman)
+aliases:
+- Manners maketh man
+- 킹스맨 매너가 사람을 만든다
+- 매너 메이크스 맨
+kind: scene
+origin:
+  region: global
+  source: '영화 〈킹스맨: 시크릿 에이전트〉'
+  year: 2015
+  who: 해리 하트(콜린 퍼스 분)
+  line: Manners, maketh, man.
+  look: 술집 문을 조용히 잠근 뒤 정장 차림의 해리가 묵직하게 읊조리는 장면
+  verified: checked
+  src: https://namu.wiki/w/Manners,%20Maketh,%20Man.
+  src2: https://news.tf.co.kr/read/entertain/1576983.htm
+fetch:
+  query:
+  - Kingsman Manners maketh man
+  - 킹스맨 매너가 사람을 만든다
+  urls:
+  - url: https://www.youtube.com/watch?v=Yl5wMXsSDbY
+    start: '0:41.8'
+    end: '0:49.4'
+    note: 술집 문을 잠그며 'Manners, maketh, man.'을 읊조리는 장면
+  local: null
+meaning: 예의 없는 상대에게 진지하게 한마디 던지며 분위기를 잡는 대사
+explain: '2015년 개봉한 영화 〈킹스맨: 시크릿 에이전트〉에서 해리 하트(콜린 퍼스)가 시비 거는 무리 앞에서 문을 잠그며 한 명대사다. 한국어 자막으로는 ''매너가, 사람을, 만든다.''로
+  퍼졌다. 무례한 행동에 진지한 톤으로 농담 섞어 훈계할 때 쓴다.'
+meaning_en: 'Colin Firth''s iconic line from Kingsman: The Secret Service (2015) spoken right after locking a pub
+  door, quoted mock-seriously when calling out bad manners.'
+emotion:
+- 비장함
+- 경고
+- 장난
+use_when:
+- 친구가 남의 감자튀김 마지막 하나를 말도 없이 집어 갈 때
+- 단톡방에서 약속 시간을 자꾸 미루는 멤버에게 장난칠 때
+- 엘리베이터 문이 닫히기 전에 쏙 타 놓고 고맙다고 안 할 때
+- 보드게임 중 반칙을 쓴 친구를 진지한 눈빛으로 쳐다볼 때
+use_when_en:
+- When a friend steals the last fry without asking
+- When jokingly warning a friend who keeps pushing back meetup times
+- When someone slips into the elevator without a quick thank-you
+- When staring dramatically at a friend caught cheating at a board game
+avoid:
+- 실제 폭력 상황을 미화하거나 정당화하는 맥락
+- 영화 원본 클립을 광고나 유료 콘텐츠에 그대로 넣기
+avoid_en:
+- Contexts glorifying or justifying real violence
+- Dropping the original movie clip into ads or paid content
+swap:
+  keep:
+  - 세 단어를 하나씩 끊어 말하는 느린 호흡
+  - 조용히 문을 잠그는 비장한 분위기
+  change:
+  - 대사 뒤에 이어지는 사소한 예절 위반 상황
+edit:
+  layout: hero
+  sec: 7.5
+  audio: original
+  note: 문 잠그는 효과음이나 1초 정적 뒤에 세 단어를 한 박자씩 띄어 자막으로 올린다.
+  example:
+    situation: 친구가 공용 과자 통에 마지막 부스러기만 남긴 걸 발견했을 때
+    text: 매너가, 사람을, 만든다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면과 대사 원본이라 저작권은 배급사·제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 콜린 퍼스
+  - 해리 하트
+  works:
+  - '킹스맨: 시크릿 에이전트'
+  situations:
+  - 예절
+  - 경고
+  - 장난
+  - 비장함
+  see:
+  - 정장 남자
+  - 펍
+  - 문 잠금
+  - 우산
+  topic:
+  - 영화
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - '킹스맨: 시크릿 에이전트'
+  find:
+  - 킹스맨 술집 문 잠그는 장면
+  - 콜린 퍼스 우산 액션 전 대사
+  - 예절 강조할 때 쓰는 영화 대사
+  - 매너가 사람을 만든다 영어 원문

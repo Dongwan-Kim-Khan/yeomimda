@@ -1,0 +1,139 @@
+id: mcmong-jukeul-mankeum
+name:
+  ko: MC몽 죽을 만큼 아파서 / 지옥에서 꺼내줘
+  en: null
+aliases:
+- 죽을 만큼 아파서 밈
+- MC몽 죽을만큼아파서
+- 지옥에서 꺼내줘 밈
+- 지옥 같은 여기서 밈
+kind: line
+origin:
+  region: kr
+  source: MC몽 '죽을 만큼 아파서'의 한 대목이 2026년 여름 숏폼에서 다시 유행
+  note: 2023~2025년에도 이 음원을 쓴 영상이 있었다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/257
+fetch:
+  query:
+  - MC몽 죽을 만큼 아파서 / 지옥에서 꺼내줘
+  urls:
+  - url: https://www.youtube.com/watch?v=uJUzAMEeYfM
+    start: '1:02.5'
+    end: '1:07.5'
+    note: MC몽(공식) — MC몽 공식 채널의 'Sick Enough to Die (Feat. Mellow)' = 죽을 만큼 아파서. 가사는 note에 옮기지 않음.
+  - url: https://www.youtube.com/watch?v=f9uMdclX9ew
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=TvPKxeadolI
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=aFh120czbaw
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 사소한 괴로움에 비장한 옛 발라드를 까는 것
+explain: MC몽의 '죽을 만큼 아파서' 가운데 지옥 같은 곳에서 꺼내 달라는 대목을 가져다 쓴다. 2026년 8~9월 숏폼에서 크게 번졌다. 긴 줄이나 지루한 회의처럼 별것 아닌 곤경을 큰 비극처럼
+  꾸밀 때 쓴다.
+meaning_en: A short-form trend putting heart-wrenching lyrics from MC Mong's song over small everyday hardships
+  for exaggeration.
+emotion:
+- 과장
+- 절규
+use_when:
+- 끝날 듯 안 끝나는 회의가 두 시간째일 때
+- 만원 지하철 문에 얼굴이 눌렸을 때
+- 게임에서 한 구간에 갇혀 계속 죽을 때
+- 목욕하기 싫은 강아지가 욕조에서 쳐다볼 때
+use_when_en:
+- When the meeting that keeps almost ending hits two hours
+- When your face is squished against the subway door
+- When you're stuck dying in the same game zone
+- When a dog stares up from the bathtub in despair
+avoid:
+- 실제 아픔·이별을 겪는 사람 앞에서 놀리듯 쓰기
+- 가사를 자막에 옮겨 적기
+- 학교·공모전 제출 영상(음원 저작권)
+avoid_en:
+- Using it teasingly in front of someone in real pain or a breakup
+- Copying the lyrics into captions
+- School or contest submission videos (music copyright)
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 멀쩡한 일상 컷에서 소리를 끊고 애원하는 대목을 크게 튼 채 지친 얼굴을 당긴다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-8
+risk:
+  level: high
+  note: 가수 본인의 논란이 계속 보도되고 있어요. 가수 얼굴과 이름은 빼고 음원만 짧게 쓰세요.
+  person_issue: true
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - MC몽
+  works:
+  - 죽을 만큼 아파서(노래)
+  - 로블록스 프리즌라이프
+  situations:
+  - 탈출하고 싶음
+  - 지루한 회의
+  - 만원 지하철
+  - 긴 대기 줄
+  - 출근길
+  - 학업 과제
+  - 과장 드립
+  see:
+  - 가수
+  topic:
+  - 노래
+  - 게임
+  - 인터넷 문화
+  from:
+  - 로블록스
+  - 프리즌라이프
+  find:
+  - 지옥에서 꺼내줘
+  - 소소한 고충 과장
+  - 애절한 노래 가사
+  - 힘든 상황에 노래 얹기
+  - 숏폼 유행 가사
+  - 과장된 괴로움
+  - 게임 속 감옥 영상
+  - 아파서 울부짖는 노래
+variants:
+- text: 팬텀 플라이 지옥에서 날 꺼내줘
+  note: '디시 갤 글 제목: 게임 속 고생에 빗댐'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=azurpromilia&no=98471
+  best: true
+  text_en: Phantom Fly, get me out of this hell
+  note_en: 'DC gallery title: likened to in-game suffering'
+- text: 제발 지옥같은 무릉에서 날꺼내줘~
+  note: '디시 엔드필드 갤 글 제목: ''여기서''를 게임 콘텐츠(무릉)로 바꿈'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=endfield&no=894409
+  text_en: Please get me out of this hellish Mureung~
+  note_en: DC Inside Endfield board title; "here" swapped for game content
+- text: 키) 제발 지옥같은 냉참에서 날 꺼내줘
+  note: '디시 갤 글 제목: 상황 이름을 바꿔 넣음'
+  src: https://gall.dcinside.com/mini/board/view/?id=kymakyma&no=149995
+  text_en: Key) Please get me out of this hellish cold war
+  note_en: 'DC gallery title: the situation''s name swapped in'

@@ -1,0 +1,122 @@
+id: modeun-nari-joatda
+name:
+  ko: 너와 함께한 모든 날이 좋았다 (날이 좋아서…)
+  en: Every day with you was good
+aliases:
+- 날이 좋아서 날이 좋지 않아서 날이 적당해서
+- 모든 날이 좋았다
+- 김신 명대사
+- 도깨비 명대사
+kind: line
+origin:
+  region: kr
+  source: 드라마 도깨비 (tvN)
+  year: null
+  who: 김신
+  line: 너와 함께한 시간 모두 눈부셨다. 날이 좋아서, 날이 좋지 않아서, 날이 적당해서… 모든 날이 좋았다.
+  look: 김신의 독백 대사. 날씨를 나열하다 '모든 날이 좋았다'로 맺는 문형을 자막으로 쓴다.
+  verified: checked
+  src: https://www.arenakorea.com/news/articleView.html?idxno=70066
+  src2: https://www.kmib.co.kr/article/view.asp?arcid=0011355152
+fetch:
+  query:
+  - 날이 좋아서 날이 좋지 않아서 도깨비
+  - 너와 함께한 모든 날이 좋았다
+  urls:
+  - url: https://www.youtube.com/watch?v=d4GaQ30slGI
+    start: '1:14.0'
+    end: '1:34.5'
+    note: tvN DRAMA(공식) — 공식 도깨비 EP.6 명장면 클립. 1:14 공유 클로즈업으로 시작하며 1:14~1:34에 '모든 날이 좋았다'로 끝나는 내레이션이 나옴.
+  local: null
+meaning: 이유를 늘어놓다 결국 다 좋았다고 맺는 고백
+explain: 드라마 '도깨비'에서 김신이 남긴 독백이다. 날이 좋아서, 좋지 않아서, 적당해서라며 조건을 늘어놓고 모든 날이 좋았다고 맺는다. 지난 시간이 통째로 소중했다고 전할 때나 이 말투를 패러디할
+  때 쓴다.
+meaning_en: '''Every day was good'' — listing reasons and ending that all of it was good.'
+emotion:
+- 애틋함
+- 여운
+- 감사
+use_when:
+- 교환학생을 마치고 짐을 다 싼 방을 찍을 때
+- 일 년 일한 가게의 마지막 근무를 마칠 때
+- 치킨을 양념이라서, 후라이드라서 다 좋아할 때
+- 졸업식 날 동아리 사람들에게 영상을 보낼 때
+use_when_en:
+- When you film the packed-up room after an exchange term
+- When you finish your last shift after a year
+- When you love chicken sauced, fried or any way
+- When you send your club a video on graduation day
+avoid:
+- 작품 속 죽음 장면 이미지 사용
+avoid_en:
+- Using images of the death scene from the drama
+swap:
+  keep:
+  - '''날이 좋아서, 날이 좋지 않아서, 날이 적당해서'' 세 박자 나열'
+  - '''모든 날이 좋았다'' 맺음'
+  change:
+  - '''날이'' 자리(학기·계절·장소)'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 이유 세 개를 사진 한 장씩에 나눠 띄우고, '모든 날이 좋았다'는 마지막 사진에 길게 둔다.
+  example:
+    situation: 교환학생 마지막 영상
+    text: 비가 와서, 해가 나서, 흐려서… 모든 날이 좋았다
+    situation_en: Last exchange video
+    text_en: rain, sun, clouds… every day was good
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 드라마 장면과 OST에는 따로 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김신
+  works:
+  - 도깨비
+  situations:
+  - 이별
+  - 졸업
+  - 종강
+  - 고백
+  - 여운
+  see:
+  - 날씨
+  topic:
+  - 드라마
+  - 말투·대사
+  - 명절·기념일
+  from:
+  - 도깨비
+  find:
+  - 날이 좋아서 날이 좋지 않아서
+  - 이별 고백
+  - 졸업 영상 자막
+  - 다 좋았다는 말
+  - 이유 나열 후 고백
+  - 종강 인사
+  - 감성 독백
+  - 함께한 시간
+variants:
+- text: 날이 좋아서,날이 좋지않아서,날이 적당해서,무엘이가
+  note: 디시 엄태웅(유튜버) 갤러리 '결론 하깨비' 글, 집 주소를 준 이유를 도깨비 대사 틀로 늘어놓음(뒤에 '귀여워서'가 이어짐)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=umhaeng&no=304847
+  best: true
+  text_en: Because the weather was good, because it was bad, because it was just right, Muel
+  note_en: DC YouTuber gallery post using the Goblin line's frame
+- text: 함께한 모든 시간이 눈부셨다 (택배 상자 메시지 패러디)
+  note: 쿠팡맨이 택배 상자에 도깨비 명장면·명대사 메시지를 남겨 화제(국민일보 2017-03-26)
+  src: https://www.kmib.co.kr/article/view.asp?arcid=0011355152
+  text_en: Every moment together was dazzling (parcel box message parody)
+  note_en: A Coupang courier's Goblin-quote box notes made news (2017)

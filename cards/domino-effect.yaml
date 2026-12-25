@@ -1,0 +1,134 @@
+id: domino-effect
+name:
+  ko: 도미노 효과 (스노우볼)
+  en: Domino Effect
+aliases:
+- Slippery Slope
+- 작은 도미노 큰 도미노
+- 나비효과 짤
+kind: image
+origin:
+  region: global
+  source: 토론토대 Stephen Morris 교수 YouTube 실험 영상 (2009) → 2018 Reddit 밈화
+  year: 2018
+  who: 점점 커지는 도미노를 미는 사람
+  line: null
+  look: 왼쪽에 사람 키만 한 거대 도미노, 오른쪽 아래에서 손가락이 아주 작은 도미노를 톡 건드리는 사진(작은 칸 → 큰 칸 순서로 커짐).
+  verified: web
+  src: https://knowyourmeme.com/memes/domino-effect
+  src2: https://imgflip.com/meme/162372564/Domino-Effect
+fetch:
+  query:
+  - Domino Effect meme template
+  - 작은 도미노 큰 도미노 짤
+  urls:
+  - url: https://imgflip.com/meme/162372564/Domino-Effect
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/2oo7h0.jpg
+  page: https://imgflip.com/meme/162372564/Domino-Effect
+  file: cache/_templates/domino-effect.jpg
+  size:
+  - 820
+  - 565
+  blank: true
+  animated: false
+  boxes:
+  - name: 사소한 시작 (작은 도미노)
+    x: 0.44
+    y: 0.68
+    w: 0.26
+    h: 0.2
+    style: outline
+    align: center
+    valign: middle
+  - name: 걷잡을 수 없는 큰 결과
+    x: 0.11
+    y: 0.1
+    w: 0.2
+    h: 0.34
+    style: dark
+    align: center
+    valign: middle
+  caption: null
+  note: 글자 없는 원본 빈 틀. 실제로는 왼쪽이 큰 도미노, 오른쪽 아래가 작은 도미노.
+meaning: 사소한 일 하나가 엄청난 결과로 번지는 도미노 짤
+explain: 한 물리학 교수가 2009년에 올린 실험 영상 속, 갈수록 커지는 도미노를 미는 장면이 2018년 레딧에서 짤이 됐다. 손끝의 작은 도미노에 시작한 일을, 맨 끝 큰 도미노에 결과를 적는다.
+  별것 아닌 행동이 일을 키웠을 때 쓴다.
+meaning_en: A tiny first action snowballing into a huge result.
+emotion:
+- 황당
+- 과장
+- 반전
+- 통찰
+use_when:
+- 머리 끝만 다듬으려다 결국 삭발 직전까지 갔을 때
+- 책상 정리를 시작했다가 새벽에 방 가구를 옮기고 있을 때
+- 알바 대타를 한 번 해 줬다가 주말 고정이 됐을 때
+- 게임 한 판만 하다가 다음 날 1교시를 날렸을 때
+use_when_en:
+- When trimming the ends ends in a near buzz cut
+- When tidying a desk has you moving furniture at dawn
+- When covering one shift makes you the weekend regular
+- When one game costs you the morning class
+avoid: []
+swap:
+  keep:
+  - 왼쪽 아주 작은 블록과 오른쪽 거대한 블록의 크기 대비
+  change:
+  - 작은 도미노 라벨(사소한 시작)
+  - 큰 도미노 라벨(엄청난 최종 결과)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 작은 도미노에 첫 행동을 적어 보여 준 뒤 큰 도미노로 화면을 밀어 결과 글자를 쾅 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 교육 영상 캡처라 그대로 쓰는 건 조심하세요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: Addiction; My mom; Touching a screen for 1 second
+  note: 'imgflip 짤: 화면 1초 만졌다고 ''중독''까지 가는 엄마'
+  src: https://imgflip.com/i/anfc80
+  best: true
+  note_en: 'imgflip: mom jumps from 1 sec of screen to ''addiction'''
+- text: The city banning pigeons; Me tossing one (1) french fry outside the subway
+  note: 'imgflip 짤: 작은 도미노=감자튀김 하나, 큰 도미노=비둘기 금지'
+  src: https://imgflip.com/i/ari0rg
+  note_en: 'imgflip: small domino=one fry, big domino=pigeon ban'
+- text: I'll study after the test; I'll study during the test; I'll study the day before the test; I'll study tomorrow
+  note: 'imgflip 짤: 공부 미루기가 커지는 도미노'
+  src: https://imgflip.com/i/az009m
+  note_en: 'imgflip: procrastination growing as dominoes'
+labels:
+  see:
+  - 도미노
+  - 손가락
+  topic:
+  - 표정 짤
+  - 인터넷 문화
+  - 영어권 밈
+  find:
+  - 작은 도미노가 큰 도미노 넘어뜨림
+  - 사소한 시작 큰 결과
+  - 나비효과
+  - 점점 커지는 도미노
+  - 작은 것부터 쓰러짐
+  - 연쇄 반응
+  - 인과관계 그림
+  - 손가락으로 톡 건드림

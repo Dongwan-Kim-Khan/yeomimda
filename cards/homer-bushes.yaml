@@ -1,0 +1,120 @@
+id: homer-bushes
+name:
+  ko: 호머 심슨 수풀로 사라짐
+  en: Homer Simpson Backs Into Bushes
+aliases:
+- 수풀 호머
+- 덤불 속으로 사라지는 호머
+- Homer Bush
+kind: scene
+origin:
+  region: global
+  source: 애니메이션 《심슨 가족》 'Homer Loves Flanders'
+  year: 1994
+  who: 호머 심슨 (Homer Simpson)
+  line: null
+  look: 호머 심슨이 무표정한 채 뒷걸음질 쳐서 초록색 덤불 속으로 스르륵 완전히 사라지는 GIF/클립.
+  verified: checked
+  src: https://knowyourmeme.com/memes/homer-simpson-backs-into-bushes
+  src2: https://supermeme.ai/meme/HOMER-BUSH-meme-template
+fetch:
+  query:
+  - homer simpson backs into bushes gif
+  - 호머 심슨 수풀 짤
+  urls:
+  - url: https://www.youtube.com/watch?v=3uAbbX2wc7s
+    start: '0:00.0'
+    end: '0:02.9'
+    note: 호머가 뒷걸음질로 덤불 속에 사라지는 장면
+  - url: https://knowyourmeme.com/memes/homer-simpson-backs-into-bushes
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 민망한 상황에서 조용히 사라지고 싶을 때 쓰는 호머 짤
+explain: 애니메이션 '심슨 가족'의 'Homer Loves Flanders' 편에서 호머가 무표정하게 뒷걸음질 쳐 덤불 속으로 사라지는 장면이다. 말없이 자리를 빠져나가거나 했던 말을 슬쩍 거두고
+  싶을 때 쓴다.
+meaning_en: 'Homer backing into a hedge: quietly disappearing from an awkward moment.'
+emotion:
+- 민망
+- 회피
+- 도망
+use_when:
+- 단톡방에 혼자만 다른 날짜를 말한 걸 알아챘을 때
+- 회의에서 '이거 누가 맡을까요' 소리가 나올 때
+- 아는 척 끼어든 대화가 전공 얘기로 깊어질 때
+- 친구 생일인 줄 알고 축하했는데 다음 달이었을 때
+use_when_en:
+- When you realize you posted the wrong date in the group chat
+- When the meeting asks who wants to take this one
+- When the topic you jumped into gets way too technical
+- When you wish a friend happy birthday a month early
+avoid:
+- 정면으로 싸우거나 해결하는 승부 장면엔 맞지 않음
+avoid_en:
+- It doesn't fit showdown scenes where you fight or solve it head-on
+swap:
+  keep:
+  - 뒷걸음질 치며 천천히 사라지는 리듬
+  change:
+  - 도망치고 싶은 이유만 자막으로 얹기
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: 난처한 질문이 나온 컷 바로 뒤에, 같은 사람이 덤불 사이로 뒷걸음치듯 천천히 사라지게 합성한다.
+  example:
+    situation: 전 애인 근황 궁금해서 보다가 실수로 좋아요 누름
+    text: 조용히 계정 비활성화하고 사라짐
+    situation_en: Checked on an ex and liked a post by mistake
+    text_en: Quietly deactivates account and vanishes
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 심슨 가족 원본 GIF와 클립에는 저작권이 있으니 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 호머 심슨
+  works:
+  - The Simpsons
+  situations:
+  - 민망
+  - 실수
+  - 도망
+  - 잠수
+  - 영업 회피
+  see:
+  - 호머 심슨
+  - 덤불
+  - 수풀
+  topic:
+  - 애니·만화
+  - 영어권 밈
+  - 표정 짤
+  from:
+  - 심슨
+  - 심슨 가족
+  find:
+  - 수풀로 사라지는 사람
+  - 덤불 뒷걸음질
+  - 조용히 도망
+  - 민망해서 사라지고 싶을 때
+  - 뒷걸음치는 만화 캐릭터
+  - 풀숲으로 숨는 짤
+  - 슬쩍 빠지기
+variants:
+- text: 'Even Homer uses that GIF. #TheSimpsons'
+  note: 2019-01-14 심슨 가족 공식 X 계정 — 시즌30 12화에서 호머가 리사에게 본인 수풀 GIF를 직접 보낸 메타 개그
+  src: https://knowyourmeme.com/memes/homer-simpson-backs-into-bushes
+  note_en: 'Know Your Meme: 2019-01-14 Simpsons X — Homer sends own bush GIF (S30E12)'

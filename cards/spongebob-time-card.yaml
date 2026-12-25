@@ -1,0 +1,123 @@
+id: spongebob-time-card
+name:
+  ko: 스폰지밥 '몇 시간 뒤' 화면 (타임 카드)
+  en: SpongeBob time card ("A few moments later")
+aliases:
+- 스폰지밥 타임 카드
+- 스폰지밥 잠시 후
+- A few moments later
+- 몇 시간 후 자막
+kind: scene
+origin:
+  region: global
+  source: 네모바지 스폰지밥 (애니메이션) 타임 카드
+  year: null
+  who: 내레이터
+  line: A few moments later... (잠시 후)
+  look: 검은 바탕에 글자 카드가 뜨고 내레이터가 시간이 흘렀다고 담담하게 읽는 화면
+  verified: checked
+  src: https://namu.wiki/w/%ED%83%80%EC%9E%84%20%EC%B9%B4%EB%93%9C
+  src2: https://namu.wiki/w/%EB%84%A4%EB%AA%A8%EB%B0%94%EC%A7%80%20%EC%8A%A4%ED%8F%B0%EC%A7%80%EB%B0%A5/%EB%B0%88
+fetch:
+  query:
+  - 스폰지밥 a few moments later
+  urls:
+  - url: https://www.youtube.com/watch?v=S3wsCRJVUyg
+    start: '0:00.0'
+    end: '0:02.0'
+    note: '''A few moments later'' 타임 카드 장면'
+  local: null
+meaning: 시간이 한참 흘렀다는 무미건조한 장면 전환
+explain: 애니메이션 〈네모바지 스폰지밥〉에서 시간이 넘어갈 때 글자 카드와 함께 무덤덤한 내레이션이 나오는 장면 전환이다. 그중 'A few moments later'가 가장 많이 쓰여 영상 구간을
+  건너뛸 때 널리 쓰인다. 시간이 지났음을 능청스럽게 알릴 때 쓴다.
+meaning_en: SpongeBob's deadpan narrated title card announcing that time has passed, used as a comic jump cut.
+emotion:
+- 능청
+- 무덤덤
+- 웃김
+use_when:
+- 주문한 택배가 3일 뒤에 도착했을 때
+- 과제를 미루다 마감 직전이 됐을 때를 보여 줄 때
+- 친구를 30분 기다린 장면 다음에
+- 시험 결과 발표를 기다리다 일주일이 지났을 때
+- 라면 물이 끓기를 기다리다 영상이 길어질 때
+use_when_en:
+- When your online order finally arrives three days later
+- To jump to the last-minute panic after procrastinating on homework
+- After a scene of waiting 30 minutes for a friend
+- When a week passes while waiting for exam results
+- When a video drags on waiting for ramen water to boil
+avoid:
+- 사망·사고 같은 실제 슬픈 사건 뒤에 붙이기
+- 광고·공모전에 만화 원본 카드 그대로 쓰기
+- 진지한 설명 영상에서 시간 순서를 헷갈리게 쓰기
+avoid_en:
+- Placing it after real tragedies like deaths or accidents
+- Using the original cartoon card as-is in ads or contests
+- Using it in serious explainers where it confuses the timeline
+swap:
+  keep:
+  - 무덤덤한 내레이션
+  - 검은 바탕의 글자 카드
+  change:
+  - 시간 표현 글자
+edit:
+  layout: hero
+  sec: 2.0
+  audio: original
+  note: 2초쯤, 원래 소리 그대로. 기다리는 장면 바로 뒤에 붙여서 건너뛴다.
+  example:
+    situation: 택배를 주문하고 3일이 지났을 때
+    text: A few moments later...
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 만화 원본이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 스폰지밥
+  works:
+  - 네모바지 스폰지밥
+  situations:
+  - 시간 경과
+  - 장면 전환
+  - 기다림
+  - 건너뛰기
+  see:
+  - 검은 화면
+  - 글자 카드
+  - 바다 배경
+  topic:
+  - 애니·만화
+  - 영어권 밈
+  - 효과음
+  from:
+  - 네모바지 스폰지밥
+  find:
+  - 스폰지밥 몇 시간 후 자막
+  - 시간이 지났다는 짤
+  - 장면 전환 스폰지밥
+  - 잠시 후 자막 효과
+  - 프랑스 억양 내레이션
+variants:
+- text: One Eternity Later (한 평생 후)
+  note: 아주 긴 시간을 건너뛸 때 쓰는 카드
+  src: https://namu.wiki/w/%ED%83%80%EC%9E%84%20%EC%B9%B4%EB%93%9C
+  text_en: One Eternity Later
+  note_en: The card used to jump an absurdly long time.
+- text: 12초 후
+  note: 아주 짧은 시간을 굳이 건너뛸 때 쓰는 카드
+  src: https://namu.wiki/w/%ED%83%80%EC%9E%84%20%EC%B9%B4%EB%93%9C
+  text_en: 12 seconds later
+  note_en: The card used to jump an absurdly short time.

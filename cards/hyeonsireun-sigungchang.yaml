@@ -1,0 +1,103 @@
+id: hyeonsireun-sigungchang
+name:
+  ko: 현실은 시궁창
+  en: Reality Is a Gutter (8 Mile)
+aliases:
+- 현시창
+- 꿈은 높은데 현실은 시궁창
+- 꿈높현시창
+kind: line
+origin:
+  region: kr
+  source: 영화 〈8 마일〉 (한국 극장 자막)
+  year: 2003
+  who: 지미 스미스 주니어(에미넴 분)
+  line: 꿈은 높은데 현실은 시궁창이야.
+  look: 영화 속 차 안에서 현실을 한탄하는 장면의 번역 자막
+  verified: web
+  src: https://namu.wiki/w/%ED%98%84%EC%8B%A4%EC%9D%80%20%EC%8B%9C%EA%B6%81%EC%B0%BD
+  src2: http://www.sisunnews.co.kr/news/articleView.html?idxno=149723
+fetch:
+  query:
+  - 현실은 시궁창
+  - 8마일 자막
+  urls: []
+  local: null
+meaning: 높은 목표와 초라한 현실 사이의 큰 격차
+explain: 2002년 미국 영화 〈8 마일〉이 2003년 한국 극장에 걸릴 때 붙은 자막이다. 원래 대사는 '언제 꿈속에서 그만 살고 현실로 내려와야 하냐'에 가까운데 크게 의역했다. 목표에 비해
+  실제 처지가 초라할 때 쓴다.
+meaning_en: A famous localized Korean subtitle from Eminem's film 8 Mile, used to sigh over the gap between big
+  dreams and harsh reality.
+emotion:
+- 체념
+- 자조
+- 씁쓸함
+use_when:
+- 방학 목표는 토익 만점인데 개강 직전까지 책을 못 폈을 때
+- SNS 인테리어처럼 꾸미려다 월세방 짐만 넘칠 때
+- 연봉 협상 뒤 통장에 찍힌 실수령액을 처음 확인했을 때
+- 운동 루틴을 짰는데 다음 날 근육통으로 결근할 뻔했을 때
+use_when_en:
+- Planning to ace the TOEIC over break and never opening the book
+- Copying aesthetic room photos but ending up buried in clutter
+- Seeing your actual take-home pay after a salary talk
+- Mapping out a workout plan then barely walking the next day
+avoid:
+- 타인의 가난이나 불행을 조롱하는 맥락
+- 상업 광고에 영화 장면 캡처를 무단으로 붙이는 일
+avoid_en:
+- Mocking someone else's poverty or real hardship
+- Using screenshots from the movie in commercial ads
+swap:
+  keep:
+  - 높은 꿈과 낮은 현실의 대비
+  change:
+  - 앞부분의 이상과 뒷부분의 현실 내용
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 원래 계획 화면을 먼저 보여 준 뒤 초라한 결과를 컷으로 전환하면 웃기다.
+  example:
+    situation: 여행 경비 300만 원 모으려다 잔고 12만 원 본 순간
+    text: 꿈은 높은데 현실은 시궁창
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 대사와 자막이 원본이라 캡처 화면을 쓰면 저작권에 걸릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 에미넴
+  works:
+  - 8 마일
+  situations:
+  - 현실 자각
+  - 좌절
+  - 자조
+  - 비교
+  see:
+  - 영화 캡처
+  - 번역 자막
+  - 차 안 대화
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 8 마일
+  find:
+  - 현시창 뜻
+  - 꿈은 높은데
+  - 에미넴 명대사 자막
+  - 이상과 현실 차이
+  - 초월 번역 영화

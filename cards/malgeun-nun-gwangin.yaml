@@ -1,0 +1,137 @@
+id: malgeun-nun-gwangin
+name:
+  ko: 맑은 눈의 광인
+  en: null
+aliases:
+- 맑눈광
+- 양파쿵야
+- 가짜 광기 vs 진짜 광기
+kind: line
+origin:
+  region: kr
+  source: 2020년경 트위터 사용자 조어
+  year: 2020
+  who: null
+  line: 맑은 눈의 광인
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EB%A7%91%EC%9D%80%20%EB%88%88%EC%9D%98%20%EA%B4%91%EC%9D%B8
+fetch:
+  query:
+  - 맑눈광 뜻
+  urls: []
+  local: null
+meaning: 눈은 맑은데 광기가 느껴지는 사람·캐릭터
+explain: 2020년경 트위터 사용자가 만든 말로, 눈은 맑고 순한데 광기가 느껴지는 사람이나 캐릭터. '맑눈광'으로 줄여 순한 얼굴로 이상한 짓을 하는 사람에게 쓴다.
+meaning_en: '''Clear-eyed madman'' — a person or character with innocent eyes but a sense of madness.'
+emotion:
+- 광기
+- 웃김
+use_when:
+- 순수한 얼굴로 이상한 짓을 하는 장면 자막
+- 해맑게 웃으며 밤새 과제를 하겠다고 선언하는 친구를 볼 때
+- 순한 얼굴의 친구가 갑자기 번지점프를 하러 가겠다고 할 때
+- 귀여운 후배가 공포 게임에 눈을 반짝이며 몰입할 때
+use_when_en:
+- Captions for doing weird things with an innocent face
+- When a friend cheerfully vows to pull an all-nighter
+- When a gentle-faced friend suddenly wants to bungee jump
+- When a sweet junior gets wide-eyed and hooked on a horror game
+avoid:
+- 실제 정신질환을 조롱하는 데 쓰기
+- 순수한 얼굴이 아닌 컷에 붙이기(맑은 눈이 대비)
+- 낱말을 바꿔 쓰기
+avoid_en:
+- Using it to mock real mental illness
+- Putting it on a shot without an innocent face (clear eyes are the contrast)
+- Changing the words
+swap:
+  keep:
+  - '"맑눈광" 자막'
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 순한 얼굴로 이상한 짓을 하는 컷에 올린다.
+  example:
+    situation: 새벽 4시에도 웃는 과탑
+    text: 맑은 눈의 광인
+    situation_en: The top student, still smiling at 4 a.m.
+    text_en: 맑은 눈의 광인 (clear-eyed madman)
+tts:
+  ok: true
+  read: 맑은 눈의 / **광인**~
+era:
+  status: classic
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 안유진
+  - 김아영
+  - 허영란(순풍산부인과)
+  - '매버릭·아이스맨(탑건: 매버릭 장면)'
+  - 윤가민
+  - 황민현
+  - EVAN(죽은 눈의 광인 대표로 언급)
+  works:
+  - '탑건: 매버릭(2022)'
+  - 지구오락실
+  - SNL 코리아 리부트 시즌3 MZ 오피스
+  - 순풍산부인과
+  - 새콤달콤 캐치! 티니핑(포실핑)
+  - 스터디그룹
+  - 먼작귀(우사기)
+  - 케이팝 데몬 헌터스(조이)
+  - 나의 히어로 아카데미아
+  situations:
+  - 광기
+  - 집념
+  - 무서운 사람
+  - 열혈
+  - 표정
+  - 캐릭터 평가
+  - 순수한 눈빛
+  see:
+  - 눈
+  - 웃는 얼굴
+  topic:
+  - 표정 짤
+  - 줄임말·신조어
+  - 인터넷 문화
+  from:
+  - '탑건: 매버릭'
+  - SNL 코리아
+  find:
+  - 맑은 눈에 광기
+  - 눈은 순한데 미친 사람
+  - 순수한 광기
+  - 눈빛이 이상한 사람
+  - 가짜 광기와 진짜 광기
+  - 정상인 척 이상한 사람
+  - 눈 맑은 미친 사람
+  - 맑눈광
+variants:
+- text: 가짜 광기 vs 진짜 광기
+  note: 탑건 아이스맨·매버릭 대치 장면 + 양파쿵야짤로 퍼진 글 제목
+  src: https://namu.wiki/w/%EB%A7%91%EC%9D%80%20%EB%88%88%EC%9D%98%20%EA%B4%91%EC%9D%B8
+  text_en: Fake madness vs real madness
+  note_en: Post title spread with Top Gun and Onion Kungya images
+- text: 죽은 눈의 광인
+  note: 맑눈광의 반대말
+  src: https://namu.wiki/w/%EB%A7%91%EC%9D%80%20%EB%88%88%EC%9D%98%20%EA%B4%91%EC%9D%B8
+  use: false
+- text: 맑은 눈의 포실핑이
+  note: 티니핑에서 가장 무서운 티니핑을 공식적으로 이렇게 부름
+  src: https://namu.wiki/w/%EB%A7%91%EC%9D%80%20%EB%88%88%EC%9D%98%20%EA%B4%91%EC%9D%B8
+  best: true
+  text_en: Clear-eyed Posilping
+  note_en: Official label for the scariest Teenieping

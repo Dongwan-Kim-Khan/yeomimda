@@ -1,0 +1,139 @@
+id: chipi-chipi-chapa-chapa
+name:
+  ko: 치피치피 차파차파
+  en: Chipi Chipi Chapa Chapa
+aliases:
+- 두비두비두
+- Dubidubidu 고양이
+- 치피치피
+- Chipi Chipi Chapa Chapa
+- 치피치피 챠파챠파
+- 도리도리 고양이
+- 머리 흔드는 고양이
+- 코코아 고양이
+- Dubidubidu
+kind: sound
+origin:
+  region: global
+  source: 틱톡 고양이 밈 (고양이 '코코아')
+  year: 2023
+  who: 고양이 코코아
+  line: null
+  look: 고양이가 고개를 좌우로 도리도리 흔드는 반복 영상, Dubidubidu BGM
+  verified: checked
+  src: https://namu.moe/w/Chipi%20Chipi%20Chapa%20Chapa
+  korea_note: 한국에서 동물 쇼츠 음악으로 인기, 월수·아크사인·제프프 등 국내 크리에이터가 패러디(문서 확인)
+fetch:
+  query:
+  - chipi chipi chapa chapa
+  - dubidubidu cat
+  - 치피치피 차파차파
+  urls:
+  - url: https://www.youtube.com/watch?v=_e9yMqmXWo0
+    start: '0:00.0'
+    end: '0:08.0'
+    note: 회색 고양이가 정면 클로즈업으로 고개를 좌우로 도리도리하는 13초 클립(재업로드, 2023-12-08). 틱톡 원본 계정은 못 찾음.
+  local: null
+meaning: 특별한 뜻 없는 귀여운 반복 영상, 동물 쇼츠 음악으로 쓰임
+explain: 고양이 '코코아'가 고개를 좌우로 도리도리 흔드는 틱톡 영상에 Dubidubidu 음악을 붙인 밈. 특별한 뜻은 없고 동물 쇼츠의 음악으로 쓰인다.
+meaning_en: A cute repetitive clip with no real meaning, used as music for animal shorts.
+emotion:
+- 귀여움
+- 엉뚱함
+use_when:
+- 동물 장면
+- 흥겹게 고개 흔드는 장면
+- 고양이가 고개를 도리도리 흔드는 영상을 올릴 때
+- 강아지가 신나서 몸을 흔들며 달려올 때
+- 햄스터가 해바라기씨를 먹으며 고개를 흔들 때
+use_when_en:
+- Animal scenes
+- Happily bobbing your head
+- When you post a clip of a cat shaking its head side to side
+- When a dog bounds over wiggling with joy
+- When a hamster bobs its head while eating a sunflower seed
+avoid:
+- 곡 저작권을 확인하지 않고 학교·공모전 제출 영상에 쓰기
+- 가사를 자막으로 옮기기
+- 동물이 아닌 장면에 아무 때나 깔기
+avoid_en:
+- School or contest submissions (song copyright)
+- Copying the lyrics into captions
+- Playing it at random over scenes without animals
+swap:
+  keep:
+  - 도리도리
+  - 후렴 BGM
+  change:
+  - 동물 영상으로 바꿔 쓰기 가능
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 소리만(audio_only) 후렴 2~3초. 고양이·동물 컷의 도리도리와 후렴 박을 맞춘다. 인스타 릴스에만, -12dB 안쪽.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 노래에 저작권이 있어요. 가사를 길게 옮겨 쓰지 마세요.
+examples: []
+updated: '2026-12-15'
+labels:
+  people:
+  - 코코아(고양이)
+  - 월수
+  - 제프프
+  works:
+  - Dubidubidu(노래)
+  - 틱톡
+  - 거침없이 하이킥 호박고구마 패러디
+  situations:
+  - 귀여움
+  - 동물 쇼츠
+  - 도리도리
+  - 동물 음악
+  - 흥에 겨움
+  - 연쇄 폭발
+  - 패러디
+  see:
+  - 고양이
+  - 동물
+  - 도리도리
+  topic:
+  - 동물
+  - 노래
+  - 인터넷 문화
+  - 틱톡 챌린지
+  from:
+  - 두비두비두
+  find:
+  - 고개 흔드는 고양이
+  - 도리도리 고양이
+  - 춤추는 고양이
+  - 중독성 있는 노래 고양이
+  - 귀여운 고양이 영상
+  - 좌우로 흔드는 고양이
+  - 고양이 반복 영상
+  - 두비두비 노래
+variants:
+- text: 듣자듣자 하니까 치피치피 챠파챠파...
+  note: '나무위키(namu.moe): 일본 X에서 ''듣자듣자 하니까 ○○'' 밈과 결합한 형식'
+  src: https://namu.moe/w/Chipi%20Chipi%20Chapa%20Chapa
+  best: true
+  text_en: I've been listening and listening, and 치피치피 챠파챠파...
+  note_en: 'Namuwiki: combined with Japan X''s ''I''ve been listening…'' meme'
+- text: 보이키서 합성 버전
+  note: 보이키서 합성이 먼저 퍼지고 도리도리 고양이가 파생
+  src: https://namu.moe/w/Chipi%20Chipi%20Chapa%20Chapa
+  use: false
+- text: 벽돌깨기 쇼츠 (공이 터질 때 도리도리 고양이)
+  note: 공이 벽돌 속에서 연쇄로 터질 때 고양이가 좌우로 얼굴을 흔드는 쇼츠
+  src: https://namu.moe/w/Chipi%20Chipi%20Chapa%20Chapa
+  use: false

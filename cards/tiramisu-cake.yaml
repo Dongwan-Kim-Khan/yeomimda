@@ -1,0 +1,151 @@
+id: tiramisu-cake
+name:
+  ko: 티라미수 케익 (곤 춤)
+  en: Tiramisu Cake challenge (Gon dancing)
+aliases:
+- 티라미수 케익 챌린지
+- 곤 프릭스 춤
+- Tiramisu Cake
+- Gon Dancing
+- 곤 춤
+- 小苹果 춤
+- 티라미수 케이크 곤
+kind: format
+origin:
+  region: global
+  source: 인디밴드 위아더나잇 곡(2015) + 헌터×헌터 곤 MMD 춤, TikTok 터헌터헌 영상(2024-05-28)
+  year: 2024
+  who: 터헌터헌(TikTok), 곤 프릭스(MMD 아바타)
+  line: Tiramisu Cake
+  look: 곤 프릭스 3D 캐릭터가 춤추는 영상, 아이돌·인플루언서가 같은 춤으로 챌린지
+  verified: web
+  src: https://namu.wiki/w/%ED%8B%B0%EB%9D%BC%EB%AF%B8%EC%88%98%20%EC%BC%80%EC%9D%B5
+fetch:
+  query:
+  - 티라미수 케익 챌린지
+  - Tiramisu cake Gon dance
+  urls:
+  - url: https://www.youtube.com/watch?v=3pb0tXvhBhs
+    start: '0:46.5'
+    end: '1:02.0'
+    note: WE ARE THE NIGHT(공식) — 원곡 공식 MV(위아더나잇 '티라미수케익 (Tiramisu Cake)' MV, 191초).
+  - url: https://www.youtube.com/watch?v=5Djtd-e42_s
+    start: null
+    end: null
+    note: 10CM 티라미수 케익 3:05 / 곤 춤 원본(오징어게임 아님, 위아더나잇 원곡) 클립은 미확인
+  local: null
+meaning: 뜬금없지만 중독성 있는 곤 춤 + 티라미수 케익 노래 챌린지
+explain: 인디밴드 위아더나잇의 곡(2015)에 〈헌터×헌터〉 곤이 춤추는 MMD 영상을 합친 챌린지. 2024년 5월 틱톡에서 퍼졌고, 뜬금없지만 중독성 있는 춤을 따라 출 때 쓴다.
+meaning_en: A random but addictive challenge pairing Gon dancing with a 'tiramisu cake' song.
+emotion:
+- 중독
+- 귀여움
+use_when:
+- 챌린지 춤 장면
+- 밝고 장난스러운 컷
+- 동아리 친구들과 갑자기 같은 춤을 추게 됐을 때
+- 카페에서 케이크를 시켜 놓고 신나서 몸을 들썩일 때
+- 시험 끝난 날 해방감에 괜히 춤추고 싶을 때
+use_when_en:
+- Challenge dance scenes
+- Bright, playful shots
+- When club friends suddenly all do the same dance
+- When you wiggle with joy over a cake at a cafe
+- When exam freedom makes you want to dance
+avoid:
+- 캐릭터·음악을 허락 없이 유료 광고에 쓰기
+- 원곡 가사를 자막으로 옮겨 적기(가사 저작권)
+- 진지한 장면에 쓰기
+avoid_en:
+- Using the character or music in paid ads without permission
+- Copying the original lyrics into captions (lyrics copyright)
+- Using it on a serious scene
+swap:
+  keep:
+  - 후렴 구간 춤
+  change:
+  - 춤추는 사람
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: full 4초, 무음. 쓴다면 직접 찍은 춤 컷으로 하고 후렴 구간만 박에 맞춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 음악과 헌터×헌터 캐릭터 모두 저작권이 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 위아더나잇
+  - 곤 프릭스
+  - 터헌터헌(TikTok)
+  - SwaggyCucumber(유튜버)
+  - 젓가락형제
+  - 김성철
+  - 10CM
+  works:
+  - 별, 불, 밤 이런 것들(2015 미니앨범)
+  - 헌터×헌터
+  - VRChat
+  - To. Jenny OST
+  - 영화 남은 인생 10년
+  situations:
+  - 귀여움
+  - 춤
+  - 썸
+  - 짝사랑
+  - 달콤
+  - 챌린지
+  - 애니 춤
+  see:
+  - 춤
+  - 캐릭터
+  - 케이크
+  topic:
+  - 춤
+  - 틱톡 챌린지
+  - 애니·만화
+  from:
+  - 헌터×헌터
+  - 헌터헌터
+  find:
+  - 곤 춤
+  - 티라미수 노래 춤
+  - 챌린지 춤
+  - 애니 캐릭터 춤
+  - 중독성 있는 노래
+  - 3D 캐릭터 춤
+  - 케이크 노래
+  - 뜬금없는 춤
+variants:
+- text: 다 티라미수케익 이딴 노래 때문이야
+  note: 네이트판 글 제목, 노래가 머리에서 안 떠난다는 푸념
+  src: https://pann.nate.com/talk/372846892
+  best: true
+  text_en: It's all because of that darn tiramisu cake song
+  note_en: 'Nate Pann title: the song won''t leave my head'
+- text: Gon Dancing 밈
+  note: 2021년 SwaggyCucumber 시리즈 속 곤 프릭스 아바타가 Like a G6에 맞춰 小苹果 춤을 추는 MMD가 해외에서 유명해짐
+  src: https://namu.wiki/w/%ED%8B%B0%EB%9D%BC%EB%AF%B8%EC%88%98%20%EC%BC%80%EC%9D%B5
+  use: false
+- text: 티라미수 케익 챌린지
+  note: 2024-05-28 TikTok 터헌터헌이 Gon Dancing MMD와 티라미수 케익을 결합한 영상에서 챌린지 열풍
+  src: https://namu.wiki/w/%ED%8B%B0%EB%9D%BC%EB%AF%B8%EC%88%98%20%EC%BC%80%EC%9D%B5
+  use: false
+- text: 김성철 커버(To. Jenny OST, 2018)
+  note: 2022년 '그 해 우리는' 출연 후 재조명, 가사가 드라마에 맞게 개사됨
+  src: https://namu.wiki/w/%ED%8B%B0%EB%9D%BC%EB%AF%B8%EC%88%98%20%EC%BC%80%EC%9D%B5
+  use: false
+- text: 10CM 커버(영화 남은 인생 10년 컬래버, 2024-04-05)
+  src: https://namu.wiki/w/%ED%8B%B0%EB%9D%BC%EB%AF%B8%EC%88%98%20%EC%BC%80%EC%9D%B5
+  use: false

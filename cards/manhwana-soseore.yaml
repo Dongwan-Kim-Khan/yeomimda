@@ -1,0 +1,101 @@
+id: manhwana-soseore
+name:
+  ko: 솔직히 만화나 소설에 인터넷 밈
+  en: Honestly I dislike internet memes in manga
+aliases:
+- 만화나 소설에 인터넷 밈 넣는 거
+- 솔직히 만화나 소설에 인터넷 밈 같은거 넣는거 별로 안 좋아함
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 장르소설 마이너 갤러리
+  year: 2026
+  who: ''
+  line: 솔직히 만화나 소설에 인터넷 밈 같은 거 넣는 거 별로 안 좋아함
+  look: 작품에 밈을 넣는 게 싫다는 제목 아래 블리치처럼 원작 대사 자체가 밈으로 도배된 만화를 붙인 글
+  verified: web
+  src: https://gall.dcinside.com/mgallery/board/view/?id=genrenovel&no=12516948
+  src2: https://bbs.ruliweb.com/community/board/300143/read/75830525
+fetch:
+  query:
+  - 솔직히 만화나 소설에 인터넷 밈
+  - 블리치 만화 전체가 밈으로 도배
+  urls: []
+  local: null
+meaning: 원작 대사가 하도 밈이 되어 버린 작품을 거꾸로 놀리는 글
+explain: 2026년 7월 디시인사이드 장르소설 마이너 갤러리에 올라온 글이다. 만화나 소설에 인터넷 밈을 넣는 게 싫다는 제목을 걸고, 본문에서는 〈블리치〉가 만화 전체가 밈으로 도배돼 있다고
+  적었다. 원작 대사가 밈이 된 작품을 놀릴 때 쓴다.
+meaning_en: A bait-and-switch post title claiming to hate internet memes in fiction, then complaining that Bleach
+  is 'full of memes' when Bleach itself created them.
+emotion:
+- 황당
+- 웃김
+- 반전
+use_when:
+- 유명 대사가 너무 많아 처음 보는데도 드립 모음처럼 읽히는 옛날 만화를 볼 때
+- 명대사 패러디가 넘치는 영화를 뒤늦게 정주행하다가 웃음이 터졌을 때
+- 게임 원작의 진지한 장면인데 이미 짤로 다 알아서 몰입이 깨질 때
+- 친구에게 명작 드라마를 추천했다가 '밈이 왜 이렇게 많냐'는 평을 들었을 때
+use_when_en:
+- When reading a classic manga so widely quoted that every page feels like a meme
+- When finally watching a famous movie and recognizing every parody line
+- When a serious game scene loses tension because you know it as a reaction image
+- When a friend watches a classic drama you recommended and thinks it is copying memes
+avoid:
+- 실제로 인터넷 밈을 무성의하게 남용한 작품을 진지하게 비평하는 글
+- 원작자를 악의적으로 깎아내리는 논쟁글
+avoid_en:
+- Serious literary critiques about lazy meme insertion in modern fiction
+- Hostile threads attacking an author's writing
+swap:
+  keep:
+  - 진지한 불호 제목
+  - 원작이 밈 원조라는 반전
+  change:
+  - 언급하는 작품 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 제목 자막을 진지하게 먼저 보여 주고 1초 뒤 원작 명대사 컷을 겹치면 반전이 산다.
+  example:
+    situation: 친구가 옛날 명작 드라마를 처음 보고 자꾸 유행어만 나온다고 할 때
+    text: 솔직히 드라마에 인터넷 밈 넣는 거 별로 안 좋아함
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 커뮤니티 글 문구라 글만 쓰는 데는 저작권 부담이 거의 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 블리치
+  situations:
+  - 만화 감상
+  - 정주행
+  - 원작 확인
+  - 반전 유머
+  see:
+  - 게시글 제목
+  - 만화 캡처
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 디시인사이드
+  - 블리치
+  find:
+  - 블리치 인터넷 밈 글
+  - 만화 전체가 밈으로 도배
+  - 명작 밈 역체감
+  - 장르소설 갤러리 블리치

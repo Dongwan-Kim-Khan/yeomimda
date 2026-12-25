@@ -1,0 +1,107 @@
+id: dead-inside-song
+name:
+  ko: Dead Inside (АДЛИН)
+  en: Dead Inside (Shoulder Meme)
+aliases:
+- 데드 인사이드
+- Dead Inside Shoulder Meme
+kind: sound
+origin:
+  region: global
+  source: АДЛИН 〈Dead Inside〉 (2021)
+  year: 2021
+  who: АДЛИН
+  line: Dead Inside
+  look: 어깨가 과장되게 커진 캐릭터들이 무표정으로 박자에 맞춰 어깨를 들썩이는 애니메이션
+  verified: checked
+  src: https://namu.wiki/w/Dead%20Inside(%D0%90%D0%94%D0%9B%D0%98%D0%9D)
+  src2: https://www.youtube.com/watch?v=HhQNzo2iTN4
+fetch:
+  query:
+  - ADLIN Dead Inside shoulder meme
+  - 데드 인사이드 어깨 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=HhQNzo2iTN4
+    start: '0:17.0'
+    end: '0:22.0'
+    note: 어깨가 과장되게 커진 캐릭터들이 박자에 맞춰 어깨를 들썩이는 공식 Shoulder Meme 모음 영상
+  local: null
+meaning: 무표정 캐릭터가 어깨를 들썩이는 밈 배경음악
+explain: 러시아 아티스트 АДЛИН이 2021년 10월 낸 곡이다. 이 노래에 맞춰 어깨를 크게 그린 여러 캐릭터가 들썩이는 'Shoulder Meme'이 유행하며 2026년에 다시 주목받았다.
+  영혼 없는 얼굴로 리듬만 타는 패러디를 만들 때 쓴다.
+meaning_en: A 2021 track by Russian artist АДЛИН popularized as the soundtrack to the 'Shoulder Meme,' where characters
+  rhythmically shrug oversized shoulders.
+emotion:
+- 무표정
+- 황당
+- 중독
+use_when:
+- 월요일 아침 기운 하나 없는데 몸은 자동으로 출근할 때
+- 밤샘 과제 직후 무표정으로 고개만 끄덕일 때
+- 최애 게임·애니 캐릭터를 어깨 들썩이는 짤로 만들 때
+- 기대 안 한 결과인데 일단 리듬부터 타고 싶을 때
+use_when_en:
+- Feeling completely drained on Monday morning yet still commuting automatically
+- Nodding blankly to music right after pulling an all-nighter
+- Animating favorite game or anime characters in the shoulder-shrug meme format
+- Vibing straight-faced after an underwhelming outcome
+avoid:
+- 실제 우울감이나 자해 위험을 가볍게 웃음거리로 삼는 콘텐츠
+- 음원 라이선스 없이 상업 영상에 삽입하기
+avoid_en:
+- Trivializing real depression or self-harm distress as a joke
+- Embedding the track in commercial ads without a license
+swap:
+  keep:
+  - 무표정한 얼굴과 묵직한 비트
+  - 어깨를 들썩이는 반복 동작
+  change:
+  - 어깨를 들썩이는 캐릭터
+edit:
+  layout: audio_only
+  sec: 5.0
+  audio: original
+  note: 비트마다 왼쪽·오른쪽 어깨를 번갈아 들썩이는 2프레임~4프레임 반복으로 붙인다.
+  example:
+    situation: 3시간 자고 1교시 수업에 앉아 있는 내 상태
+    text: Dead Inside
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 상업 음원이라 유튜브나 틱톡 공식 음원 라이브러리 외에 무단 사용하면 수익 창출이 제한될 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - АДЛИН
+  works:
+  - Dead Inside
+  situations:
+  - 영혼 탈출
+  - 무표정
+  - 캐릭터 댄스
+  - 팬 영상
+  see:
+  - 큰 어깨
+  - 어깨 들썩이기
+  - 무표정 캐릭터
+  topic:
+  - 노래
+  - 영어권 밈
+  - 캐릭터
+  - 춤
+  from:
+  - Dead Inside
+  find:
+  - 러시아 노래 어깨 들썩 밈
+  - Dead Inside shoulder meme compilation
+  - 캐릭터 어깨 춤추는 BGM
+  - 아들린 데드 인사이드

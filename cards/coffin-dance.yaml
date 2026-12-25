@@ -1,0 +1,145 @@
+id: coffin-dance
+name:
+  ko: 관짝춤
+  en: Coffin dance
+aliases:
+- 관짝
+- 아스트로노미아
+- 관짝 댄스
+- 관짝밈
+- 장례 댄스
+- 관벤져스
+- 관짝소년단
+- Dancing Pallbearers
+- Funeral Dance meme
+- 棺桶ダンス
+- 非洲棺材舞
+kind: scene
+origin:
+  region: global
+  source: 가나 운구 댄스팀 BBC 영상(2017-07) + Tony Igy 'Astronomia'(2010) Vicetone 리믹스(2014)
+  note: 2020-03~05 확산, 가장 이른 합성은 2020-02-26 틱톡.
+  year: 2020
+  who: null
+  line: null
+  look: 관을 메고 춤추는 정장 운구단
+  verified: checked
+  src2: null
+  src: https://namu.wiki/w/%EA%B4%80%EC%A7%9D%EC%B6%A4
+fetch:
+  query:
+  - coffin dance original
+  urls:
+  - url: https://media.giphy.com/media/j6ZlX8ghxNFRknObVk/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Paul Bearer Dance GIF'
+  - url: https://www.youtube.com/watch?v=j9V78UbdzWI
+    start: '0:31.5'
+    end: '0:39.0'
+    note: 관짝춤(Astronomia) 4.7억뷰 대표 뮤직비디오에서 0:32 드롭과 함께 정장·흰장갑 운구단이 관을 메고 춤추는 장면
+  local: null
+meaning: 망했다·끝났다(장례)
+explain: 관을 멘 정장 차림 운구단이 춤추는 영상으로, 가나 운구 댄스팀 영상에 〈Astronomia〉를 얹어 퍼졌다. 실패가 확정되어 망했다고 할 때 쓴다.
+meaning_en: It's over, you're doomed (a funeral dance).
+emotion:
+- 망함
+- 사망 선고
+use_when:
+- 실패가 확정된 순간 엔딩
+- 발표 직전에 PPT 파일이 날아간 걸 알았을 때
+- 기말 전날 한 과목을 통째로 안 들은 걸 깨달았을 때
+- 결정적인 슛이 골대를 맞고 나가 경기가 끝날 때
+use_when_en:
+- Ending at the moment failure is certain
+- When you realize your slides vanished right before the presentation
+- When you realize the night before finals that you skipped a whole subject
+- When the decisive shot hits the post and the match is over
+avoid:
+- 실제 사망·추모·재난 소식에 얹기
+- 음악 저작권(Content ID) 확인 없이 길게 쓰기
+- 가나 운구팀을 조롱하는 연출
+avoid_en:
+- Putting it over real death, memorial or disaster news
+- Using the music long without checking copyright (Content ID)
+- Staging it to mock the Ghanaian pallbearers
+swap:
+  keep:
+  - 음악 + 춤
+  change: []
+edit:
+  layout: full
+  sec: 3.0
+  audio: original
+  note: 전체 화면 3초. 실패가 확정된 직후 컷에 운구 춤을 음악 박에 맞춰 붙인다. 원음 그대로, 인스타 릴스에만.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+risk:
+  level: high
+  note: 음악에 저작권이 있어서 유튜브 자동 저작권 검사에 걸릴 수 있어요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 벤자민 에두(Benjamin Aidoo)
+  - Tony Igy
+  - Vicetone
+  - Stephan F
+  - 샘 오취리
+  works:
+  - Astronomia
+  - 나나 오타프리자 운구 서비스(가나)
+  - 비정상회담
+  - 세계테마기행
+  situations:
+  - 사고
+  - 아찔한 순간
+  - 실패
+  - 죽기 직전
+  - 코로나
+  - 경고
+  - 다윈상
+  see:
+  - 관
+  - 운구
+  - 정장
+  - 춤
+  topic:
+  - 춤
+  - 노래
+  - 인터넷 문화
+  - 영어권 밈
+  from:
+  - 아스트로노미아
+  - Astronomia
+  find:
+  - 관 메고 춤추는 사람들
+  - 장례식 춤
+  - 정장 입고 춤
+  - 가나 운구단
+  - 망했을 때 쓰는 영상
+  - 죽음 직전 영상 뒤 이어붙이기
+  - 관짝 든 아저씨들
+  - 사고 영상 뒤 붙는 춤
+variants:
+- text: STAY AT HOME OR DANCE WITH US (집에 있든가 우리랑 춤추든가)
+  note: 코로나19 시기 대표 문구, 리더 에두도 SNS에서 외출 자제 당부에 씀
+  src: https://namu.wiki/w/%EA%B4%80%EC%A7%9D%EC%B6%A4
+  best: true
+  text_en: STAY AT HOME OR DANCE WITH US
+  note_en: Signature COVID-era line; the troupe's leader used it too
+- text: 사고에서 살아남은 사람에게 관짝춤 대신 예수 분장 춤(지져스 밈)을 붙임
+  note: 반대 변형 '지져스 밈', 유튜버 Irish Jesus
+  src: https://namu.wiki/w/%EA%B4%80%EC%A7%9D%EC%B6%A4
+  use: false
+- text: 사고가 안 나면 화면이 회색으로 바뀌고 음악이 느려지는 버전 / 죽은 줄 알았던 사람이 살아나 운구꾼이 도망치는 버전
+  note: 편집 변형
+  src: https://namu.wiki/w/%EA%B4%80%EC%A7%9D%EC%B6%A4
+  use: false

@@ -1,0 +1,131 @@
+id: mogging
+name:
+  ko: 모깅 (Mogging)
+  en: null
+aliases:
+- mogging
+- mog
+- mogged
+- 모깅당함
+- AMOG
+kind: line
+origin:
+  region: global
+  source: AMOG에서 온 것으로 알려진 영어 인터넷 은어
+  note: 생김새로 줄을 세우던 게시판에서 온 말이라, 남을 헐뜯는 데 쓰면 상처를 줄 수 있다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/300
+fetch:
+  query:
+  - 모깅 (Mogging)
+  urls:
+  - url: https://www.youtube.com/watch?v=8-2a5HWLiq4
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=Uwdgjw6s55s
+    start: null
+    end: null
+    note: The Independent — 단어 밈이라 시각 없음.
+  local: null
+meaning: 외모나 실력으로 옆 사람을 압도하는 것
+explain: 우두머리 남성을 가리키는 약자 AMOG에서 나왔다고 알려졌다. 보디빌딩 게시판에서 2010년대 중반부터 쓰였고, 2026년에는 콜린스 사전의 올해 낱말이 됐다. 누가 혼자 돋보여 옆 사람이
+  초라해질 때 쓴다.
+meaning_en: English slang for outclassing someone in looks, presence or skill so they look small. Collins chose
+  it as 2026 Word of the Year.
+emotion:
+- 압도
+- 장난
+use_when:
+- 단체 사진에서 한 친구만 화보처럼 나왔을 때
+- 헬스장에서 몸 좋은 사람 옆 거울에 섰을 때
+- 새 폰 사진이 내 옛 폰 사진을 눌러 버릴 때
+- 게임 첫 판인 친구가 내 점수를 넘었을 때
+use_when_en:
+- When one friend looks like a magazine cover in the group photo
+- When you share the gym mirror with someone jacked
+- When a new phone's photos crush your old one's
+- When a first-timer beats your high score
+avoid:
+- 실존 인물의 외모를 깎아내리는 쪽으로 쓰기
+- 뜻 설명 없이 낱말만 띄우기(모르는 사람은 못 읽음)
+- '''올해의 단어''라는 말만 믿고 한국 시청자에게 익숙하다고 가정하기'
+avoid_en:
+- Using it to put down a real person's looks
+- Showing only the word with no explanation (people won't get it)
+- Assuming Korean viewers know it just because it's 'Word of the Year'
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 두 사람이 나란히 선 컷에서 잘난 쪽으로 천천히 당기고 '모깅' 자막을 박는다.
+  example:
+    situation: 단체 사진 옆자리 친구가 너무 잘생김
+    text: 모깅당함
+    situation_en: The friend next to me in the group photo is too handsome
+    text_en: Got mogged (모깅당함)
+tts:
+  ok: true
+  read: '**모깅** / 당했다~'
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - Collins Dictionary 올해의 단어 2026
+  situations:
+  - 압도
+  - 외모
+  - 단체 사진
+  - 올해의 단어
+  - Z세대 슬랭
+  - 실력 차이
+  - 셀프 디스
+  see:
+  - 근육
+  topic:
+  - 패션·외모
+  - 영어권 밈
+  - 인터넷 문화
+  from:
+  - 콜린스 사전
+  find:
+  - 외모로 압도
+  - 존재감 눌러 버리기
+  - 옆 사람 초라하게
+  - 영어 신조어
+  - 보디빌딩 슬랭
+  - 올해의 단어
+  - 잘생김으로 눌림
+  - 분위기 압도
+variants:
+- text: 모두에게 모깅당하는 스피드😂
+  note: 스트리머가 옆 사람들에게 외모로 밀리는 장면 쇼츠 제목
+  src: https://www.youtube.com/shorts/O9hS5u9mwkc
+  best: true
+  text_en: Speed getting 모깅 (mogged, outclassed) by everyone😂
+  note_en: 'Shorts title: a streamer outshone in looks by people nearby'
+- text: bro got walk mogged 😭
+  note: 걷는 모습으로 밀린 장면 쇼츠 제목(영어권)
+  src: https://www.youtube.com/shorts/jJEIk_J8U8s
+  note_en: 'Shorts title: outdone by someone''s walk (English)'
+- text: Jynxzi, you MOG me... 🤣
+  note: 스트리머 클립 제목(영어권)
+  src: https://www.youtube.com/shorts/GPP5k1Xzo3Y
+  note_en: Streamer clip title (English)

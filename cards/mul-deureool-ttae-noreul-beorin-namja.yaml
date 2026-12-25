@@ -1,0 +1,116 @@
+id: mul-deureool-ttae-noreul-beorin-namja
+name:
+  ko: 물 들어올 때 노를 버린 남자
+  en: The man who dropped the oar when the tide came in
+aliases:
+- 물 들어올 때 노 버리신 분
+- 노를 버린 남자
+- 최강록 폐업
+kind: line
+origin:
+  region: kr
+  source: 흑백요리사 시즌1 이후 최강록 행보 (SBS·머니투데이 기사)
+  year: 2025
+  who: 최강록 (셰프)
+  line: 물 들어올 때 노를 버린 남자
+  look: 텍스트 밈. 최강록 사진 + 문구.
+  verified: checked
+  src: https://news.sbs.co.kr/news/endPage.do?news_id=N1008395471
+  src2: https://www.mt.co.kr/entertainment/2025/12/17/2025121706030839607
+fetch:
+  query:
+  - 물 들어올 때 노를 버린 남자 최강록
+  urls:
+  - url: https://www.youtube.com/watch?v=YvIOw5mW-6U
+    start: '0:06.0'
+    end: '0:11.5'
+    note: JTBC Voyage(공식) — 냉장고를 부탁해(2025-03-23) 공식 클립. 0:00~0:11에 '노를 버리고 잠적했다?'로 이어지고 최강록 정면과 '그냥 노 던진 수준' 자막이
+      나옴.
+  local: null
+meaning: 한창 잘될 때 기회를 내려놓은 사람을 이르는 말
+explain: '''흑백요리사'' 시즌1로 화제가 된 뒤 가게를 넓히지 않고 문을 닫은 최강록 셰프를 두고 나온 말이다. ''물 들어올 때 노 저어라''를 뒤집었다. 다들 밀어붙일 때 혼자 손을 놓는
+  사람을 말할 때 쓴다.'
+meaning_en: '''The man who tossed the oar as the tide came in'' — walking away at peak success.'
+emotion:
+- 반전
+- 웃김
+- 감탄
+use_when:
+- 영상 하나가 터진 친구가 계정을 한 달 쉴 때
+- 줄 서는 붕어빵 가게가 여행 간다고 문을 닫을 때
+- 학점이 가장 잘 나온 다음 학기에 바로 휴학할 때
+- 연승 중인 친구가 갑자기 게임을 지울 때
+use_when_en:
+- When a friend goes viral and then takes a month off
+- When the snack stand with a queue closes for a trip
+- When you take leave right after your best semester
+- When a friend on a winning streak deletes the game
+avoid:
+- 출연자 외모·사생활 조롱
+- 방송 원본 영상 통째 사용
+avoid_en:
+- Mocking the cast member's looks or private life
+- Using the original TV footage whole
+swap:
+  keep:
+  - '''물 들어올 때 노를 버린'' 구절'
+  change:
+  - '''남자'' 자리(대상)'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 반응이 터진 화면을 보여 준 다음 '당분간 쉽니다' 안내문을 띄우고 이 문장을 자막으로 붙인다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2025-12
+risk:
+  level: mid
+  note: 방송 영상에는 저작권이 있어요. 대사를 자막으로 쓰거나 직접 따라 하는 건 괜찮아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 최강록
+  works:
+  - 흑백요리사
+  - 마스터셰프 코리아
+  situations:
+  - 반전
+  - 기회
+  - 역주행
+  - 폐업
+  - 속담 뒤집기
+  see:
+  - 요리사
+  - 노
+  - 가게
+  topic:
+  - 예능
+  - 음식
+  - 인터넷 문화
+  from:
+  - 흑백요리사
+  - 마스터셰프 코리아
+  find:
+  - 폐업한 셰프
+  - 기회 와도 안 잡기
+  - 속담 뒤집기
+  - 물 들어올 때 노 저어라
+  - 흥행 후 가게 닫음
+  - 요리사 별명
+  - 반대로 행동
+  - 셰프 근황
+variants:
+- text: 물 들어올 때 노 버리신 분
+  note: 머니투데이 기사 제목
+  src: https://www.mt.co.kr/entertainment/2025/12/17/2025121706030839607
+  best: true
+  text_en: The one who threw away the oar when the tide came in
+  note_en: Money Today article headline

@@ -1,0 +1,138 @@
+id: vine-boom
+name:
+  ko: 바인 붐
+  en: Vine boom
+aliases:
+- 쿵
+- Vine Boom Sound Effect
+- Vine Thud
+- Vine boom sound
+- Instagram boom
+- boom sound effect
+- social media boom sound
+kind: sound
+origin:
+  region: global
+  source: Bluezone Corporation 효과음 샘플 팩 영상(2012-11-07) 첫 효과음 → 2014-04 King Bach가 Vine에서 써 퍼짐(Know Your Meme)
+  note: 라이선스는 해당 팩 기준으로 확인 필요.
+  year: 2012
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src2: null
+  src: https://knowyourmeme.com/memes/vine-boom-sound-effect
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=Oc7Cin_87H4
+    start: '0:00.0'
+    end: '0:03.2'
+    note: '''쿵'' 효과음만 있는 영상'
+meaning: 쿵 — 방금 그 말·장면이 충격적
+explain: 2012년 효과음 샘플 영상의 첫 효과음인 '쿵' 소리로, King Bach가 바인에서 쓰며 퍼졌다. 방금 말이나 장면이 충격적일 때 반전 한 줄 뒤에 깐다.
+meaning_en: '*BOOM* — that line or scene was shocking.'
+emotion:
+- 충격
+- 강조
+use_when:
+- 반전 한 줄 직후
+- 황당한 숫자 등장
+- 월급이 알고 보니 반만 들어왔을 때
+- 친구가 나이를 말했는데 생각보다 훨씬 많았을 때
+- 카드 명세서 금액을 열자마자 충격받을 때
+use_when_en:
+- Right after a twist line
+- When an absurd number appears
+- When your paycheck turns out to be only half
+- When a friend reveals an age much higher than expected
+- When you open the card statement and get shocked
+avoid:
+- 진지하거나 슬픈 장면에 얹기
+- 음량을 키워 귀 아프게 쓰기
+- 한 영상에 여러 번 남발하기
+avoid_en:
+- Adding it to serious or sad scenes
+- Turning it up until it hurts the ears (above -6 dB)
+- Overusing it many times in one video
+swap:
+  keep:
+  - 원음
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 릴스 전용(공모전·학교 제출 영상 금지). 효과음 크기 -12~-6dB, 폰 대역에서 들리는지 확인.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - King Bach
+  - Bluezone Corporation(원 음원 팩)
+  works:
+  - Vine
+  - Among Us / Amogus 밈
+  - Rock's Eyebrow Raise
+  situations:
+  - 충격
+  - 놀람
+  - 강조
+  - 반전
+  - 폭로
+  - 아이러니 편집
+  - 쿵
+  - Among Us
+  see:
+  - 충격
+  topic:
+  - 효과음
+  - 영어권 밈
+  from:
+  - 바인
+  - 어몽어스
+  find:
+  - 쿵 소리
+  - 충격 효과음
+  - 저음 쿵
+  - 놀란 순간 소리
+  - 폭로 효과음
+  - 대사 뒤 쿵
+  - 충격적인 한마디
+  - 붐 소리
+variants:
+- text: 이제 바인 붐 소리만 들으면 웃음이나는병에걸림
+  note: 디시 글 제목. 효과음 영상 링크를 걸고
+  src: https://gall.dcinside.com/board/view/?id=fantasy_new2&no=8107713
+  best: true
+  text_en: I've caught a disease where I laugh whenever I hear the 바인 붐 (Vine boom) sound
+  note_en: DC Inside post title, with a sound-effect video link
+- text: Vine Boom + 드웨인 존슨 눈썹 올리기
+  note: 2021-03 변조된 Vine Boom이 Rock's Eyebrow Raise 영상에 붙어 이후 밈 정석이 됨
+  src: https://knowyourmeme.com/memes/vine-boom-sound-effect
+  use: false
+- text: loud = funny (21세기 유머)
+  note: 2020-05 cowdill 영상이 Vine Boom을 '큰 소리 = 웃김' 규칙의 예로 사용
+  src: https://knowyourmeme.com/memes/vine-boom-sound-effect
+  use: false
+- text: Tchaikovsky's 1812 Overture but cannons are replaced with the Vine Boom sound effect
+  note: 클래식 곡의 대포 소리를 바인 붐으로 바꾼 유튜브 영상 제목(해외)
+  src: https://www.youtube.com/watch?v=Xb0eyYzQ5W0
+  note_en: 'YouTube title: classical cannons → Vine Boom (overseas)'
+- text: 랄로 보는데 바인붐 이펙트가 자꾸 들려
+  note: 디시 스텔라이브 갤러리 글 제목. 스트리머가 책상 치는 소리가 이 효과음 같다고
+  src: https://gall.dcinside.com/mgallery/board/view/?id=stellive&no=5604557
+  text_en: Watching Ralo, I keep hearing the 바인붐 (Vine boom) effect
+  note_en: DC StelLive title; desk-slapping sounds like the effect

@@ -1,0 +1,131 @@
+id: beethoven-5
+name:
+  ko: 운명 교향곡(따다다단)
+  en: Beethoven Symphony 5
+aliases:
+- 운명
+- 운명 교향곡
+- 베토벤 5번
+- Fate Symphony
+- Schicksalssinfonie
+- Symphony No. 5
+- da-da-da-dum
+- Fate Motif
+- Victory Symphony
+kind: sound
+origin:
+  region: global
+  source: Beethoven
+  year: null
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://en.wikipedia.org/wiki/Symphony_No._5_(Beethoven)
+  src2: null
+fetch:
+  query:
+  - Beethoven 5th opening
+  urls:
+  - url: https://www.youtube.com/watch?v=I7AQeN-x_Xs
+    start: '0:00.0'
+    end: '0:06.0'
+    note: DW Classical Music(공식) — 베토벤 5번 1악장 전체(8:23). 운명 모티브(따다다단)가 0:00~0:06에 두 번 울림.
+  local: null
+meaning: 따다다단 4음 - 운명적 충격·다음 컷 충격
+explain: 베토벤 교향곡 5번 '운명'의 따다다단 네 음. 성적 공개 직전처럼 충격이 닥치기 전의 비장한 순간에 깔아 쓴다.
+meaning_en: The famous 'da-da-da-DUM' four notes — a sense of fate or shock before the next cut.
+emotion:
+- 충격
+- 비장
+use_when:
+- 비장한 컷의 도입
+- 시험 결과 공개
+- 성적 공개 버튼을 누르기 직전의 긴장된 순간일 때
+- 카드 명세서를 열어 보기 직전일 때
+- 엄마가 내 방문을 열기 직전 숨겨 둔 것이 생각날 때
+use_when_en:
+- Intro to a dramatic, serious shot
+- Revealing exam results
+- When you're about to press the button to reveal your grades
+- When you're about to open the credit card statement
+- When mom is about to open your door and you remember what you hid
+avoid:
+- 진지한 클래식 감상 영상처럼 길게 쓰기
+- 4음 도입 없이 중간부터 쓰기
+- 녹음원 저작권 확인 없이 쓰기
+avoid_en:
+- Playing it long like a serious classical music video
+- Starting from the middle, without the four-note opening
+- Using a recording without checking its copyright
+swap:
+  keep:
+  - 첫 4음
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 소리만(audio_only) 첫 4음을 결과 공개 컷 직전 박에 맞춰 깐다. 길이 2초, 볼륨 -12~-6dB.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 곡 자체는 저작권이 끝났지만 음반 녹음은 따로 저작권이 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 루트비히 판 베토벤
+  - 안톤 쉰들러
+  - 레너드 번스타인
+  works:
+  - 교향곡 5번 c단조 Op.67
+  situations:
+  - 운명적 충격
+  - 문 두드리는 소리
+  - 극적인 반전
+  - 충격 컷
+  - 시작
+  - 경악
+  - 비장함
+  see:
+  - 악보
+  - 오케스트라
+  topic:
+  - 악기·연주
+  - 효과음
+  - 영화
+  from:
+  - 베토벤
+  find:
+  - 따다다단
+  - 충격적인 소리
+  - 운명이 문을 두드림
+  - 클래식 충격 음
+  - 놀랄 때 나오는 음악
+  - 무거운 도입부
+variants:
+- text: 베토벤이 곡을 냈을때 차가 있었다면?
+  note: 유튜브 쇼츠 제목, 따다다단을 자동차 소리 상황극에 붙임
+  src: https://www.youtube.com/shorts/6c6q8hq4xaM
+  best: true
+  text_en: What if cars had existed when Beethoven released his piece?
+  note_en: YouTube Shorts title; da-da-da-DUM on a car-sound skit
+- text: 짧-짧-짧-긴 4음 모티프(da-da-da-dum)
+  note: 첫 4음 모티프를 가리키는 흔한 말
+  src: https://en.wikipedia.org/wiki/Symphony_No._5_(Beethoven)
+  use: false
+- text: Victory Symphony / V for Victory
+  note: 2차대전 뒤 연합군 'V for Victory' 캠페인과 겹쳐 '승리 교향곡'으로도 불림
+  src: https://en.wikipedia.org/wiki/Symphony_No._5_(Beethoven)
+  use: false

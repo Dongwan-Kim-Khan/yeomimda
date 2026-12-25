@@ -1,0 +1,115 @@
+id: giyeongi
+name:
+  ko: 기영이 바나나
+  en: Giyeong eating a banana
+aliases:
+- 부드럽고 말랑말랑하고
+- 하늘 땅만큼 맛있어
+- 검정 고무신 바나나
+- 기영이 바나나 먹방
+kind: scene
+origin:
+  region: kr
+  source: 검정 고무신 (KBS 애니) 〈바나나는 맛있어〉 편
+  year: null
+  who: 이기영(검정 고무신)
+  line: 부드럽고… 말랑말랑하고…
+  look: 볼이 빵빵해질 때까지 바나나를 베어 물고 눈물을 글썽이며 감탄하는 표정
+  verified: checked
+  src: https://namu.wiki/w/%EB%B0%94%EB%82%98%EB%82%98%EB%8A%94%20%EB%A7%9B%EC%9E%88%EC%96%B4
+  src2: https://www.youtube.com/watch?v=TAAtIEehT-M
+fetch:
+  query:
+  - 검정고무신 기영이 바나나
+  - 부드럽고 말랑말랑하고
+  urls:
+  - url: https://www.youtube.com/watch?v=TAAtIEehT-M
+    start: '0:15.0'
+    end: '0:19.3'
+    note: TVING 티빙 — 기영이가 바나나를 먹으며 '부드럽고 말랑말랑하고'라고 감탄하는 장면
+  local: null
+meaning: 처음 먹어 본 음식에 눈물 나게 감탄하는 반응
+explain: KBS 애니메이션 〈검정 고무신〉 〈바나나는 맛있어〉 편에서 기영이가 난생처음 바나나를 먹고 울며 맛을 표현한 장면이다. 뒤이어 '하늘~ 땅, 땅, 땅, 땅만큼 맛있어!'라고 외친다.
+  오래 기다린 음식이 기대 이상으로 맛있을 때 쓴다.
+meaning_en: A scene from Black Rubber Shoes where Giyeong cries in bliss tasting a banana for the first time, used
+  when food is absurdly good.
+emotion:
+- 감동
+- 행복
+- 과장
+use_when:
+- 다이어트 끝나고 처음 먹는 치킨이 눈물 나게 맛있을 때
+- 한 시간 줄 서서 산 디저트를 첫입 베어 물었을 때
+- 시험 끝나고 먹는 집밥이 평소보다 열 배 맛있게 느껴질 때
+- 친구한테 추천받은 카페 메뉴가 인생 메뉴였을 때
+use_when_en:
+- When your first fried chicken after a diet tastes heavenly
+- When you take the first bite of a dessert you lined up an hour for
+- When a home-cooked meal tastes ten times better after finals
+- When a cafe item a friend recommended becomes your new favorite
+avoid:
+- 굶주림이나 빈곤 피해자를 조롱하는 영상
+- 상업 광고나 공모전에 애니메이션 원본 장면 그대로 쓰기
+avoid_en:
+- Mocking real hunger or poverty
+- Using the original anime clip directly in commercial ads or contests
+swap:
+  keep:
+  - 눈물 글썽이는 표정과 과장된 맛 묘사 말투
+  change:
+  - 감탄하는 음식이나 대상
+edit:
+  layout: hero
+  sec: 4.5
+  audio: original
+  note: 4초쯤 클립을 음식 한입 먹는 컷 바로 뒤에 붙여 반전 감동으로 살린다.
+  example:
+    situation: 야근 후 새벽에 끓여 먹은 라면 첫입을 삼켰을 때
+    text: 부드럽고… 말랑말랑하고…
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션 영상과 음성이 들어 있어 저작권은 제작사와 방송사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 이우영
+  - 이영일
+  works:
+  - 검정 고무신
+  situations:
+  - 먹방
+  - 맛집
+  - 감동
+  - 첫입
+  see:
+  - 바나나
+  - 우는 얼굴
+  - 뾰족머리
+  - 소년
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 검정 고무신
+  find:
+  - 바나나 먹고 우는 애 짤
+  - 검정고무신 맛평가 짤
+  - 하늘 땅만큼 맛있어
+  - 아카시아 향기 바나나
+variants:
+- text: 하늘~ 땅, 땅, 땅, 땅만큼 맛있어!
+  note: 같은 장면 후반에 기영이가 외쳐 함께 퍼진 대사
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B8%B0%EC%98%81(%EA%B2%80%EC%A0%95%20%EA%B3%A0%EB%AC%B4%EC%8B%A0)
+  text_en: It's sky-to-ground-to-ground delicious!
+  note_en: Follow-up exclamation from the same scene often quoted together

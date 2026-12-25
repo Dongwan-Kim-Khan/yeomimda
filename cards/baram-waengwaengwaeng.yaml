@@ -1,0 +1,114 @@
+id: baram-waengwaengwaeng
+name:
+  ko: 바람은 왱왱왱 마음은 잉잉잉
+  en: Wind goes weng-weng, heart goes ing-ing (Gwansik's poem)
+aliases:
+- 관식이 시
+- 양관식 시
+- 왱왱왱 잉잉잉
+kind: line
+origin:
+  region: kr
+  source: 넷플릭스 '폭싹 속았수다' 양관식이 백일장에서 춘풍을 주제로 지은 시 구절
+  note: 박보검이 왼손으로 써서 서툰 글씨를 표현했다.
+  year: 2025
+  who: 양관식(박보검)
+  line: 바람은 왱왱왱 마음은 잉잉잉
+  look: null
+  verified: web
+  src: https://maily.so/trendaword/posts/2qzplmxxr4x
+  src2: https://gogumafarm.kr/%ec%9d%bc%eb%b3%b8-%ed%8b%b1%ed%86%a1-1%ec%9c%84-%ec%b0%8d%ec%9d%80-%eb%82%98%eb%8b%88%ea%b0%80%ec%8a%a4%ed%82%a4%eb%b6%80%ed%84%b0-%ec%83%88%eb%a1%9c%ec%9a%b4-%eb%a7%88%ec%9d%b8%ed%81%ac%eb%9e%98/
+fetch:
+  query:
+  - 바람은 왱왱왱 마음은 잉잉잉
+  - 폭싹 속았수다 관식 시
+  urls: []
+  local: null
+meaning: 뒤 낱말만 바꿔 쓰는 어설프고 귀여운 시 구절
+explain: 드라마 '폭싹 속았수다'에서 양관식이 백일장에 '춘풍'을 주제로 써낸 시 구절이다. 서툴지만 귀여워 화제가 됐고, '마음' 자리에 출근이나 다이어트를 넣어 바꿔 쓴다. 싫거나 심란한 일을
+  귀엽게 투덜댈 때 쓴다.
+meaning_en: A clumsy, cute poetic line where you swap the last word to grumble
+emotion:
+- 귀여움
+- 어설픔
+- 감성
+use_when:
+- 월요일 아침 지하철에서 회사 가기 싫다고 올릴 때
+- 벚꽃은 피는데 중간고사가 코앞일 때
+- 봄바람 부는 날 좋아하는 사람의 답장을 기다릴 때
+- 다이어트 중인데 창밖으로 떡볶이 냄새가 들어올 때
+use_when_en:
+- When you post on the Monday train that you don't want to go to work
+- When the blossoms are out and midterms are next week
+- When you wait for your crush to text back on a breezy day
+- When you're dieting and the smell of tteokbokki drifts in
+avoid:
+- 드라마 장면 길게 사용
+avoid_en:
+- Using a long piece of the drama scene
+swap:
+  keep:
+  - '''바람은 왱왱왱'' 앞 구절'
+  - 의성어 리듬
+  change:
+  - 뒤 문장 주어(출근, 다이어트)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 두 줄을 손글씨 글꼴로 한 줄씩 띄우고, 둘째 줄의 바꾼 낱말만 색을 다르게 한다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2025-03
+risk:
+  level: mid
+  note: 드라마 장면과 손글씨 이미지는 쓰지 말고 문구만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 양관식
+  - 박보검
+  works:
+  - 폭싹 속았수다(Netflix)
+  situations:
+  - 봄
+  - 바람
+  - 귀여움
+  - 시
+  - 말장난
+  - 감성
+  see:
+  - 바람
+  topic:
+  - 드라마
+  - 말투·대사
+  - 연애
+  from:
+  - 폭싹 속았수다
+  find:
+  - 뒤만 바꾸는 말장난
+  - 귀여운 시 한 줄
+  - 어설픈 감성 문장
+  - 왱왱왱 잉잉잉
+  - 순박한 시
+  - 일상 문장 끼워 넣기
+variants:
+- text: 바람은 왱왱왱 출근은 잉잉잉
+  note: 뉴스레터 트렌드어워드 387호에 실린 예
+  src: https://maily.so/trendaword/posts/2qzplmxxr4x
+  best: true
+  text_en: The wind goes weng-weng-weng, going to work goes ing-ing-ing (whine)
+  note_en: Usage example from newsletter Trend A Word no. 387
+- text: 바람은 왱왱왱 다이어트는 잉잉잉
+  note: 뉴스레터 트렌드어워드 387호에 실린 예
+  src: https://maily.so/trendaword/posts/2qzplmxxr4x
+  text_en: Wind goes weng-weng, my diet goes ing-ing (whine)
+  note_en: usage example from Trend A Word no. 387

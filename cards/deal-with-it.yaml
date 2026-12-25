@@ -1,0 +1,134 @@
+id: deal-with-it
+name:
+  ko: 딜 위드 잇
+  en: Deal With It
+aliases:
+- Deal With IT 짤
+- deal with it.gif
+kind: format
+origin:
+  region: global
+  source: Matt Furie 만화 / Something Awful 움짤
+  year: 2005
+  who: null
+  line: Deal with it
+  look: 도트로 그린 검은 선글라스가 위에서 내려와 얼굴에 씌워지고 DEAL WITH IT 글자가 뜨는 짧은 GIF
+  verified: web
+  src: https://namu.wiki/w/Deal%20With%20It
+fetch:
+  query:
+  - deal with it gif sunglasses
+  - deal with it meme
+  urls:
+  - url: https://media.giphy.com/media/ZIHPcum8vBonMjJSoM/giphy.mp4
+    start: null
+    end: null
+    note: GIPHY(slicedbread) — 시바견이 선글라스를 쓰는 GIPHY GIF. 짤 밈이라 시각은 없음. Know Your Meme에 따르면 2005년 중후반 Matt Furie가
+      MySpace에 같은 문구의 웹코믹을 올린 것이 시초.
+  local: null
+meaning: 받아들여라, 꼬우면 어쩔 건데 같은 쿨한 대꾸
+explain: 도트로 그린 검은 선글라스가 위에서 내려와 얼굴에 씌워지고 DEAL WITH IT 글자가 뜨는 짧은 GIF. '받아들여라, 어쩔 건데' 하고 쿨하게 대꾸할 때 쓴다.
+meaning_en: A cool comeback meaning 'accept it — what are you gonna do about it?'
+emotion:
+- 뻔뻔함
+- 쿨함
+- 도발
+use_when:
+- 상대 불평에 쿨하게 마무리하는 컷 끝
+- 팀원이 내 방식에 불평해도 쿨하게 밀어붙일 때
+- 친구가 이상하다고 놀려도 그 옷을 당당히 입고 나갈 때
+- 룸메이트의 지적에도 내 취향은 안 바꾼다고 할 때
+use_when_en:
+- Coolly ending a clip after someone complains
+- When you coolly push ahead despite a teammate complaining
+- Walking out proudly in the outfit your friend mocked
+- Refusing to change your taste despite your roommate's remarks
+avoid:
+- 진지한 사과·피해 상황에 쿨하게 넘기는 용도
+- 도트 선글라스 없이 글자만 쓰기
+- 긴 컷 한가운데에 넣기(끝에 마무리 컷으로)
+avoid_en:
+- Coolly brushing off a serious apology or real harm
+- Text only, without the pixel sunglasses
+- Placing it mid-way in a long shot (use it as the closing shot)
+swap:
+  keep:
+  - 픽셀 선글라스 내려오기+글자
+  change:
+  - 얼굴 대상
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 전체 화면 4초. 불평 컷 마지막에 픽셀 선글라스가 내려오고 DEAL WITH IT 글자가 뜨게 박에 맞춘다. 소리 없음.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2010'
+risk:
+  level: low
+  note: 도트 선글라스는 자유롭게 쓸 수 있는 소재예요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - Matt Furie
+  works:
+  - 페페 더 프로그
+  - Something Awful
+  - dumb.fm
+  - FEZ
+  situations:
+  - 쿨한 척
+  - 받아들여
+  - 약올리기
+  - 인정
+  - 꼬우면 꺼지든가
+  - 알빠노
+  - 선글라스
+  see:
+  - 선글라스
+  - 페페
+  - 개구리
+  topic:
+  - 표정 짤
+  - 인터넷 문화
+  - 영어권 밈
+  from:
+  - 페페
+  - Pepe
+  find:
+  - 선글라스 내려오는 짤
+  - 쿨한 대꾸
+  - 꼬우면 어쩔
+  - 도트 선글라스
+  - 멋있게 받아쳐
+  - 내려오는 안경
+  - 쿨한 개구리
+  - 까칠한 반응
+variants:
+- text: Calorie? Deal with it. 선글라스 힙하다
+  note: 루리웹 유머 게시판 댓글. 선글라스 쓴 캐릭터 그림에
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/71671304
+  best: true
+  text_en: Calorie? Deal with it. The sunglasses look hip
+  note_en: Ruliweb comment on a drawing of a character in sunglasses
+- text: all I know is, we won the game. Deal with it.
+  note: 2011 위스콘신대 농구 감독이 상대 팬 비난에 답한 말 → 오하이오주립대 학생들이 'DEAL WITH IT' 수건으로 응수
+  src: https://knowyourmeme.com/memes/deal-with-it
+  note_en: 2011 Wisconsin coach's reply; OSU 'DEAL WITH IT' towels
+- text: 도트 선글라스가 내려오며 'Deal With It' 문구가 뜨는 짤 합성
+  note: dumb.fm이 'deal with it.gif' 짤 만들기 대회를 열어 퍼진 형식
+  src: https://namu.wiki/w/Deal%20With%20It
+  use: false
+- text: I'm Atheist / deal with it
+  note: 2008-12 팩맨 그림에 얹힌 글자(밈 초기 짤)
+  src: https://knowyourmeme.com/memes/deal-with-it
+  note_en: Text on a 2008-12 Pac-Man drawing (early meme image)

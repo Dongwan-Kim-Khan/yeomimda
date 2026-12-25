@@ -1,0 +1,110 @@
+id: wangbiho
+name:
+  ko: 왕비호
+  en: Wangbiho (Gag Concert)
+aliases:
+- 왕비호 누구
+- 윤형빈 왕비호
+- 왕비호 독설
+kind: scene
+origin:
+  region: kr
+  source: KBS 개그콘서트 〈봉숭아 학당〉
+  year: 2008
+  who: 왕비호(윤형빈 분)
+  line: 어이~ ○○, 누구?
+  look: 짙은 아이라인과 빨간 하트 흰 티셔츠 차림으로 손을 들어 올리며 등장하는 왕비호
+  verified: checked
+  src: https://namu.wiki/w/%EC%99%95%EB%B9%84%ED%98%B8
+  src2: https://www.youtube.com/watch?v=7vJQPzf4e1Y
+fetch:
+  query:
+  - 개그콘서트 봉숭아학당 왕비호
+  - 윤형빈 왕비호 누구
+  urls:
+  - url: https://www.youtube.com/watch?v=7vJQPzf4e1Y
+    start: '0:35.7'
+    end: '0:41.2'
+    note: 'KBS COMEDY: 크큭티비 — 왕비호가 ''내 이름은 왕비호야''라고 정체를 밝히는 등장 장면'
+  local: null
+meaning: 유명인이나 친한 사람을 모르는 척 깎아내리는 독설 캐릭터
+explain: 2008년 4월부터 2011년 1월까지 KBS 〈개그콘서트〉 〈봉숭아 학당〉에 나온 윤형빈의 캐릭터다. '왕 비호감'에서 딴 이름으로, 인기 스타에게 손을 돌리다 '누구?' 하고 받아치는
+  독설로 화제가 됐다. 잘 아는 사람이나 대단한 대상을 일부러 모르는 척 놀릴 때 쓴다.
+meaning_en: Comedian Yoon Hyung-bin's deliberately unlikeable Gag Concert character (2008–2011), famous for acting
+  clueless about top stars with 'Who?'
+emotion:
+- 독설
+- 비꼼
+- 뻔뻔함
+use_when:
+- 잘 아는 친구가 잘난 척할 때 일부러 모르는 사람인 척 받아칠 때
+- 유행 지난 밈이나 옛날 스타를 두고 능청스럽게 모른 척할 때
+- 친한 사이에서 가벼운 로스트·디스 멘트를 넣기 직전 컷
+- 콘셉트 바꿔 등장하는 자기소개 영상에서 '예전 나는 죽었어'처럼 꾸밀 때
+use_when_en:
+- Pretending not to know a close friend when they're bragging
+- Playfully acting clueless about a dated trend or old celebrity
+- Setting up a light friendly roast in a group chat or video
+- Dramatically introducing a new persona or makeover
+avoid:
+- 실제로 악의적인 인신공격이나 비방을 담은 영상
+- 낯선 사람·연장자에게 무례하게 들릴 수 있는 공식 자리
+avoid_en:
+- Videos containing genuinely malicious insults or defamation
+- Formal settings with strangers or elders where it sounds rude
+swap:
+  keep:
+  - 진지한 아이라인 캐릭터
+  - 뜸 들인 뒤 던지는 '누구?'
+  change:
+  - 놀릴 대상 이름
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 캐릭터 선언 5초 컷으로 분위기를 바꾼 뒤 자막으로 '누구?'를 크게 띄운다.
+  example:
+    situation: 친구가 자격증 하나 따고 으스댈 때
+    text: 어이~ 대단한 친구… 누구?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 지상파 방송 장면이라 저작권은 KBS에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 윤형빈
+  - 정경미
+  works:
+  - 개그콘서트
+  - 봉숭아 학당
+  situations:
+  - 디스
+  - 장난
+  - 등장
+  - 모른척
+  see:
+  - 아이라인
+  - 빨간 하트 티셔츠
+  - 핫팬츠
+  - 개그 무대
+  topic:
+  - 코미디
+  - 말투·대사
+  from:
+  - 개그콘서트
+  - 봉숭아 학당
+  find:
+  - 아이라인 독설 개그맨
+  - 개콘 안티팬 캐릭터
+  - 어이 누구 개그콘서트
+  - 왕비호 등장

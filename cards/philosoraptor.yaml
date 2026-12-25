@@ -1,0 +1,171 @@
+id: philosoraptor
+name:
+  ko: 철학자 랩터
+  en: Philosoraptor
+aliases:
+- Philosoraptor
+- 철학 랩터
+- 필로서랩터
+kind: image
+origin:
+  region: global
+  source: Sam Smith의 'Lonely Dinosaur' 티셔츠 랩터 일러스트(2008-10-08) → 4chan 등 이미지 매크로(Know Your Meme)
+  year: 2008
+  who: 랩터 (그린 사람 Sam Smith)
+  line: null
+  look: 초록 배경에 앉아 턱을 괸 랩터 그림 + 흰 글씨로 그럴듯한 척하는 병맛 질문
+  verified: web
+  src: https://namu.wiki/w/Philosoraptor
+fetch:
+  query:
+  - Philosoraptor meme
+  urls:
+  - url: https://knowyourmeme.com/memes/philosoraptor
+    start: null
+    end: null
+    note: Know Your Meme (문서) — 이미지 매크로라 영상 없음(유튜브는 안 찾음, 대표 영상 불필요).
+  local: null
+template:
+  url: https://i.imgflip.com/1bgs.jpg
+  page: https://imgflip.com/memetemplate/Philosoraptor
+  file: cache/_templates/philosoraptor.jpg
+  size:
+  - 500
+  - 500
+  blank: true
+  animated: false
+  boxes:
+  - name: 위 문장 (전제)
+    x: 0.04
+    y: 0.02
+    w: 0.92
+    h: 0.22
+    style: outline
+    align: center
+    valign: top
+  - name: 아래 문장 (병맛 질문)
+    x: 0.04
+    y: 0.76
+    w: 0.92
+    h: 0.22
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: imgflip 공식 빈 틀. 위 전제 + 아래 병맛 철학 질문 2칸 매크로
+meaning: 조금만 비틀면 만들 수 있는 병맛 철학 질문 밈
+explain: 턱을 괸 랩터 그림 위에 그럴듯해 보이는 엉뚱한 철학 질문을 흰 글씨로 적는 이미지 밈. 라면 국물이 마시는 건지 먹는 건지 같은 쓸데없이 진지한 질문을 던질 때 쓴다.
+meaning_en: A meme of silly 'philosophical' questions made by twisting things slightly.
+emotion:
+- 엉뚱
+- 호기심
+use_when:
+- 쓸데없이 진지한 질문 한 줄 자막
+- 라면 국물이 남았는데 이게 마시는 건지 먹는 건지 고민할 때
+- 자려고 누웠다가 쓸데없이 깊은 질문이 떠오를 때
+- 샤워하다 갑자기 세상 엉뚱한 질문이 생각날 때
+use_when_en:
+- A pointlessly serious one-line question caption
+- When you wonder whether leftover ramen broth counts as drinking or eating
+- When a pointless deep question hits you as you lie down to sleep
+- When a ridiculous question pops into your head in the shower
+avoid:
+- 옛날 밈인데 새 밈처럼 소개하기
+- 진짜 철학·고민을 비웃는 용도
+- 질문이 길어서 한눈에 안 읽히기
+avoid_en:
+- Introducing this old meme as a new one
+- Laughing at real philosophy or real worries
+- A question too long to read at a glance
+swap:
+  keep:
+  - 초록 배경·랩터·흰 글씨 질문
+  change:
+  - 질문 문장
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2초. 쓸데없이 진지한 질문 한 줄 자막과 함께 초록 배경 랩터 이미지를 첫 박에 올린다. 무음.
+  example:
+    situation: 새벽 3시 생각
+    text: 학점이 낮으면 학점이 높은 것도 상대적인가?
+    situation_en: 3 a.m. thoughts
+    text_en: If a GPA is low, is a high GPA relative too?
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 쉘 실버스틴(비슷한 시를 쓴 시인, 문서 각주)
+  works:
+  - 쥬라기 공원(4chan 합성 소재)
+  - Advice Animals
+  - 4chan
+  situations:
+  - 엉뚱한 질문
+  - 말장난 역설
+  - 그럴싸한 헛소리
+  - 궁금한 척
+  - 삼단논법 패러디
+  - 철학적 의문
+  see:
+  - 공룡
+  - 랩터
+  - 동물
+  topic:
+  - 동물
+  from:
+  - 쥬라기 공원
+  find:
+  - 턱 괴는 공룡
+  - 철학 질문
+  - 엉뚱한 질문
+  - 생각하는 공룡
+  - 병맛 질문
+  - 초록 배경 공룡
+  - 그럴듯한 척
+  - 깊은 생각
+variants:
+- text: 시간이 금이라면, ATM은 타임머신인가?
+  note: 나무위키에 실린 예
+  src: https://namu.wiki/w/Philosoraptor
+  best: true
+  text_en: If time is gold, is an ATM a time machine?
+  note_en: Example sentence
+- text: 일찍 일어나는 새가 벌레를 잡는다면, 벌레는 잡아먹히려고 일찍 일어난 건가?
+  note: 쉘 실버스틴 시가 원조로 보인다고 함
+  src: https://namu.wiki/w/Philosoraptor
+  text_en: If the early bird catches the worm, did the worm get up early to be eaten?
+  note_en: Seems to come from a Shel Silverstein poem
+- text: 말보다 실천이 중요하다면, 어째서 펜이 칼보다 강한 거지?
+  note: 명언 둘을 맞붙이는 예시
+  src: https://namu.wiki/w/Philosoraptor
+  text_en: If actions matter more than words, why is the pen mightier than the sword?
+  note_en: Example pitting two sayings against each other
+- text: 지구가 태양의 세 번째 행성이라면, 모든 나라는 제3세계 국가인가?
+  note: 나무위키에 실린 예
+  src: https://namu.wiki/w/Philosoraptor
+  text_en: If Earth is the third planet from the Sun, is every country a third-world country?
+  note_en: Example sentence
+- text: 철이 Fe라면, Female은 아이언맨인가?
+  note: 나무위키에 실린 예
+  src: https://namu.wiki/w/Philosoraptor
+  text_en: If iron is Fe, is a Female an Iron Man?
+  note_en: Example sentence
+- text: 오늘이 내 인생에서 나이가 가장 많은 날이라면, 언젠가는 가장 어려지는 날도 있겠군.
+  note: 평서문으로 끝나는 드문 예시
+  src: https://namu.wiki/w/Philosoraptor
+  text_en: If today is the oldest I've ever been, then someday there'll be a day I'm the youngest.
+  note_en: A rare example ending as a statement

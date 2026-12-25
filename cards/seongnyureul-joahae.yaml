@@ -1,0 +1,114 @@
+id: seongnyureul-joahae
+name:
+  ko: 미녀는 석류를 좋아해
+  en: Pretty Women Love Pomegranate
+aliases:
+- 석류송
+- 이준기 석류 CF
+kind: scene
+origin:
+  region: kr
+  source: 롯데칠성음료 〈미녀는 석류를 좋아해〉 광고
+  year: 2006
+  who: 이준기
+  line: 미녀는 석류를 좋아해
+  look: 이준기가 여성들에게 둘러싸여 하얀 피아노를 치며 노래하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%AF%B8%EB%85%80%EB%8A%94%20%EC%84%9D%EB%A5%98%EB%A5%BC%20%EC%A2%8B%EC%95%84%ED%95%B4
+  src2: https://sports.khan.co.kr/article/200602232148453
+fetch:
+  query:
+  - 이준기 미녀는 석류를 좋아해 CF
+  - 미녀는 석류를 좋아해 광고
+  urls:
+  - url: https://www.youtube.com/watch?v=sHfhdTheC5g
+    start: '0:02.7'
+    end: '0:06.4'
+    note: 흰 정장 이준기가 피아노 앞에서 '미녀는 석류를 좋아해'를 부르는 장면
+  local: null
+meaning: 오글거리지만 중독성 강한 이준기의 2006년 음료 광고 CM송
+explain: 2006년 2월 나온 롯데칠성음료 〈미녀는 석류를 좋아해〉 TV 광고에서 이준기가 피아노를 치며 부른 CM송이다. 중독성 있는 노래로 유행했고, 다소 오글거리는 설정 때문에 이준기의 '흑역사'로도
+  불린다. 음료를 건네며 오글거리는 장난을 칠 때 쓴다.
+meaning_en: A famously cheesy yet catchy 2006 Korean pomegranate drink commercial starring Lee Joon-gi singing at
+  a white piano.
+emotion:
+- 오글
+- 웃김
+- 추억
+use_when:
+- 친구에게 석류 음료나 빨간 주스를 건네며 장난스럽게 놀릴 때
+- 2000년대 중반 감성의 오글거리는 옛날 광고를 패러디할 때
+- 자기 외모를 뻔뻔하게 칭찬하며 피아노 치는 시늉을 할 때
+- 연예인이나 친구의 과거 흑역사 영상을 소환해 웃길 때
+use_when_en:
+- When handing a friend a pomegranate drink as a cheesy joke
+- When parodying cringey mid-2000s Korean TV commercials
+- When dramatically pretending to play piano while praising yourself
+- When bringing up a friend's embarrassing throwback video
+avoid:
+- 외모로 특정 사람을 진짜로 조롱하거나 깎아내리는 글
+- TV 광고 영상과 CM송 음원을 허가 없이 상업 영상에 쓰기
+avoid_en:
+- Mocking someone's real appearance maliciously
+- Reusing the TV ad footage or jingle commercially without permission
+swap:
+  keep:
+  - 피아노 앞에서 콧소리로 길게 끄는 '미녀는 석류를 좋아해' 가락
+  change:
+  - '''미녀''와 ''석류'' 자리에 넣는 인물이나 좋아하는 것'
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 피아노 풀샷에서 노래가 시작되는 3.7초만 잘라 넣으면 군더더기 없이 오글거리는 포인트가 산다.
+  example:
+    situation: 친구가 빨간 석류 에이드를 마시며 예쁜 척할 때
+    text: 미녀는 석류를 좋아해
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2006-02
+risk:
+  level: high
+  note: TV 광고 원본 영상과 음원은 광고주와 출연 배우 권리가 있어 주의해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이준기
+  works:
+  - 미녀는 석류를 좋아해
+  situations:
+  - 오글
+  - 흑역사
+  - 음료
+  - 추억
+  see:
+  - 흰 정장
+  - 피아노
+  - 여자들
+  - 빨간 음료
+  topic:
+  - 광고
+  - 노래
+  - 말투·대사
+  from:
+  - 롯데칠성음료
+  - 미녀는 석류를 좋아해
+  find:
+  - 이준기 흰 정장 피아노 광고
+  - 2006년 석류 음료 CF
+  - 이준기 흑역사 광고
+  - 오글거리는 옛날 음료 광고
+variants:
+- text: 용규는 안타를 좋아해~
+  note: KIA 타이거즈에서 뛰던 이용규 응원가로 바꿔 부른 것
+  src: https://namu.wiki/w/%EB%AF%B8%EB%85%80%EB%8A%94%20%EC%84%9D%EB%A5%98%EB%A5%BC%20%EC%A2%8B%EC%95%84%ED%95%B4
+  text_en: Yong-kyu loves base hits!
+  note_en: Baseball cheer song parody for player Lee Yong-kyu

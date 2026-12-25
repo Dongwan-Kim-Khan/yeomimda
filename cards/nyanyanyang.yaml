@@ -1,0 +1,124 @@
+id: nyanyanyang
+name:
+  ko: 냐냐냥!!!을 입력하세요
+  en: null
+aliases:
+- 냐냐냥 밈
+- 냐냐냥을 입력하세요
+- 다음얘기가 궁금하다면 냐냐냥
+- 냐냐냥!!!
+kind: format
+origin:
+  region: kr
+  source: 다음 카페 썰(2023), 2026-03 X 재확산
+  year: 2023
+  who: null
+  line: 엄마가 언니 비밀 알게 됨. 이 다음얘기가 궁금하다면 냐냐냥!!!!을 입력하세요 :)
+  look: null
+  verified: web
+  src: https://letter.wepick.kr/post/24596
+fetch:
+  query:
+  - 냐냐냥을 입력하세요 밈
+  urls: []
+  local: null
+meaning: 뒷이야기를 미끼로 댓글을 받아 내는 형식
+explain: 2023년 다음 카페 글에서 나와 2026년 3월 X에서 다시 유행했다. 이야기를 중간까지만 보여 주고 다음이 궁금하면 '냐냐냥!!!'을 입력하라고 한다. 궁금증을 키워 귀여운 댓글을
+  유도할 때 쓴다.
+meaning_en: '''Type nyanyanyang!!!'': a comment-bait format that cuts a story off midway'
+emotion:
+- 궁금함
+- 장난
+- 기대
+use_when:
+- 친구 고백 결과를 말하려다 일부러 끊을 때
+- 알바하다 겪은 진상 손님 썰을 절정에서 멈출 때
+- 동아리 새 공연 정보를 반만 공개할 때
+- 몰래 산 택배를 엄마가 먼저 뜯었다는 말까지만 할 때
+use_when_en:
+- When you stop right before revealing how a friend's confession went
+- When you pause your rude-customer story at the peak
+- When you tease half of the club's next show
+- When you stop at 'Mom opened my secret package first'
+avoid:
+- 실제 댓글·DM을 낚는 용도로 남발하기
+- 이 다음 이야기를 실제로 안 주고 끊기만 하기
+- '''을 입력하세요 :)'' 문형을 깨고 쓰기'
+avoid_en:
+- Overusing it to bait real comments or DMs
+- Cutting off without actually giving the rest of the story
+- Breaking the 'Type ___ :)' sentence pattern
+swap:
+  keep:
+  - 다음 얘기가 궁금하다면 ~을 입력하세요 :)
+  change:
+  - 끊는 이야기
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초. 정보를 반쯤 보여 주고 문형 자막으로 끊는다. 뒷이야기는 고정 댓글로 바로 준다. 무음.
+  example:
+    situation: 반전 이야기 끊기
+    text: 다음 얘기가 궁금하다면 냐냐냥!!!!을 입력하세요 :)
+    situation_en: Cutting off a story before the twist
+    text_en: Curious what's next? Type 냐냐냥!!!! :)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-03
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 쇼챔피언(@showchampion1)
+  - 고고씽(@GOGOSING_SLL)
+  - 아이돌 인간극장(@idolhumandocu)
+  - TEO
+  works:
+  - 다음 카페 썰(2023, 언니 비밀 에피소드)
+  situations:
+  - 궁금증 유발
+  - 댓글 유도
+  - 고양이 소리
+  - 비밀
+  - 낚시 캡션
+  - 팬 계정
+  - 귀여움
+  see:
+  - 고양이
+  topic:
+  - 가족
+  - 말투·대사
+  find:
+  - 뒷이야기 궁금하면
+  - 댓글 유도
+  - 다음 얘기 궁금
+  - 썰 끊기
+  - 언니 비밀
+  - 엄마가 알게 됨
+  - 냐냐냥 입력
+  - 썰 푸는 말투
+variants:
+- text: 이 외의 답변은 거절로 인식됩니다
+  note: GPT향 말투를 섞어 쓰는 포인트로 위픽레터가 소개
+  src: https://letter.wepick.kr/post/24596
+  use: false
+- text: 왈왈왈 / 묭묭묭
+  note: 고양이 대신 강아지·토끼 소리로 룰을 깨는 '청개구리형' 댓글 예시
+  src: https://letter.wepick.kr/post/24596
+  text_en: Woof woof woof / Myong myong myong
+  note_en: '''contrarian'' comments using dog or rabbit sounds'
+- text: 다음 내용이 궁금하다면 냐냐냥!!! 을 입력하세요 :)
+  note: 캡션에 적는 기본 규칙 문구
+  src: https://letter.wepick.kr/post/24596
+  use: false

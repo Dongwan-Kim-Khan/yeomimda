@@ -1,0 +1,118 @@
+id: mambo-umamusume
+name:
+  ko: 맘보 (Mambo)
+  en: Mambo (Matikanetannhauser)
+aliases:
+- Mambo Oh Yeah
+- Dudi Dudi Dam Dam
+- 마치카네 탄호이저 맘보
+kind: scene
+origin:
+  region: global
+  source: 빌리빌리 게리 모드 2차 창작 영상 (2024)
+  year: 2024
+  who: 마치카네 탄호이저
+  line: Mambo~!
+  look: 멍한 표정의 우마무스메 SD 캐릭터가 닭들 사이에서 몸을 흔들며 '맘보'를 외치는 영상
+  verified: checked
+  src: https://namu.wiki/w/Mambo
+  src2: https://knowyourmeme.com/memes/mambo-oh-yeah-dudi-dudi-dam-dam
+fetch:
+  query:
+  - Mambo uma musume
+  - Dudi Dudi Dam Dam mambo
+  - 마치카네 탄호이저 맘보
+  urls:
+  - url: https://www.youtube.com/watch?v=ydd-Sz4iMjM
+    start: '0:04.0'
+    end: '0:10.0'
+    note: SD 마치카네 탄호이저가 닭들과 함께 춤추다 0:09.5 '曼波(맘보)' 자막까지 이어지는 구간
+  local: null
+meaning: 멍하고 귀여운 SD 캐릭터가 중독성 있는 소리로 춤추는 브레인롯 밈
+explain: 게임 〈우마무스메 프리티 더비〉의 마치카네 탄호이저 SD 모델링에 AI 음성을 얹어 중국 빌리빌리에서 만든 영상에서 퍼졌다. 2024년 8월 인도네시아 동요 〈Du Di Dam〉 리믹스에
+  맞춰 닭들과 춤추는 영상이 유튜브·틱톡으로 번지며 'Mambo' 별명이 굳었다. 2025년 6월에는 국내 스트리머 도네이션으로도 유입됐다. 머리를 비우고 싶거나 멍한 분위기를 웃기게 채울 때 쓴다.
+meaning_en: A brainrot meme born on Bilibili featuring a chibi model of Uma Musume's Matikanetannhauser dancing
+  weirdly and shouting 'Mambo!' to a remix of 'Du Di Dam.'
+emotion:
+- 멍함
+- 귀여움
+- 중독
+- 병맛
+use_when:
+- 시험·야근 뒤 머리가 하얘져서 아무 생각도 안 날 때
+- 단톡방에 맥락 없이 웃기고 귀여운 분위기 환기 짤을 던질 때
+- 게임이나 방송 도네이션으로 짧은 뇌절 리액션을 보낼 때
+- 별일 아닌 실수를 허무하고 가볍게 넘기고 싶을 때
+use_when_en:
+- When your brain is completely fried after exams or overtime
+- When dropping a goofy, cute clip to reset the mood in a group chat
+- When sending a short absurd reaction as a stream donation
+- When shrugging off a silly tiny mistake with blank energy
+avoid:
+- 진지한 공식 안내나 무거운 소식을 다루는 영상
+- 캐릭터 3D 모델과 동요 리믹스 음원을 상업 광고에 그대로 사용하기
+avoid_en:
+- Serious official announcements or somber news videos
+- Using the game character model and song remix in commercial ads
+swap:
+  keep:
+  - 멍한 SD 표정과 좌우 흔들기
+  - '''맘보~'' 하고 튀어나오는 추임새'
+  change:
+  - 배경 상황이나 합성할 배경음악
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 닭과 함께 등장하는 0:04.0부터 '맘보' 자막이 찍히는 0:10.0까지 6초쯤, 원래 소리 그대로.
+  example:
+    situation: 새벽 3시까지 리포트 쓰고 뇌 정지 왔을 때
+    text: Mambo~!
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2024-11
+risk:
+  level: high
+  note: 게임 캐릭터 모델링과 동요 리믹스 음원을 바탕으로 한 2차 창작이라 상업적 사용은 피하는 게 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 마치카네 탄호이저
+  works:
+  - 우마무스메 프리티 더비
+  situations:
+  - 뇌절
+  - 멍함
+  - 도네이션
+  - 기분 전환
+  see:
+  - SD 애니 캐릭터
+  - 춤추는 모습
+  - 닭
+  topic:
+  - 게임
+  - 일본 밈
+  - 영어권 밈
+  - 춤
+  from:
+  - 우마무스메 프리티 더비
+  - 빌리빌리
+  - 틱톡
+  find:
+  - 우마무스메 멍한 춤
+  - 말딸 맘보
+  - 두디담담 밈
+  - 치킨이랑 춤추는 캐릭터
+variants:
+- text: mambo oh yeah
+  note: 2025년 1월 틱톡 댓글창에 도배되며 굳어진 문구
+  src: https://knowyourmeme.com/memes/mambo-oh-yeah-dudi-dudi-dam-dam
+  text_en: mambo oh yeah
+  note_en: Catchphrase spammed in TikTok comments starting in January 2025

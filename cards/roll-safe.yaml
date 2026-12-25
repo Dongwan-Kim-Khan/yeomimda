@@ -1,0 +1,151 @@
+id: roll-safe
+name:
+  ko: 머리 톡톡 (생각해 봐)
+  en: Roll Safe
+aliases:
+- Think About It
+- 관자놀이 톡톡
+- Roll Safe
+- R.S.
+- Reece Simpson
+- Think About It Guy
+- 롤 세이프
+kind: image
+origin:
+  region: global
+  source: 'BBC Three 모큐멘터리 #HoodDocumentary (2016-06) 1화'
+  year: 2017
+  who: Roll Safe(극중 인물, 연기·창작 Kayode Ewumi)
+  line: null
+  look: 남자가 검지로 관자놀이를 가리키며 씩 웃음
+  verified: checked
+  src: https://www.dailydot.com/entertainment/meme-history-roll-safe/
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=ZFm-t58_E_E
+    start: '1:31.5'
+    end: '1:34.5'
+    note: 'BBC deepwatch — #HoodDocumentary ''Happy Belated''(2016-06-01, BBC Three). 1:33쯤 검지로 관자놀이를 가리키는 컷이 나옴.
+      BBC 계열 아카이브로 보이나 공식 여부는 확인하지 못함.'
+  - url: https://media.giphy.com/media/d3mlE7uhX8KFgEmY/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Think About It GIF by Identity'
+  local: null
+template:
+  url: https://i.imgflip.com/1h7in3.jpg
+  page: https://imgflip.com/memetemplate/89370399/Roll-Safe-Think-About-It
+  file: cache/_templates/roll-safe.jpg
+  size:
+  - 702
+  - 395
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: imgflip 인기 100 공식 빈 틀. 관자놀이 짚는 반응 짤
+meaning: 꼼수를 천재적 발상처럼 말함
+explain: BBC Three 모큐멘터리 〈#HoodDocumentary〉의 롤 세이프가 검지로 관자놀이를 가리키며 씩 웃는 짤. '시험 안 보면 낙제도 없다'처럼 꼼수를 천재적 발상인 양 말할 때
+  쓴다.
+meaning_en: Tapping your head as if a sneaky trick were a genius idea.
+emotion:
+- 잔머리
+- 능청
+use_when:
+- '''시험 안 보면 낙제도 없다'' 같은 궤변 자막'
+- 술 안 마시면 숙취도 없다는 식의 말을 꺼낼 때
+- 약속을 안 잡으면 바람맞을 일도 없다고 우길 때
+- 지갑을 안 들고 오면 돈을 쓸 일이 없다고 자신할 때
+use_when_en:
+- Twisted logic like 'skip the exam and you can't fail it'
+- When you argue that if you never drink you never get a hangover
+- When you insist that having no plans means no one can flake
+- When you smugly claim you can't spend money if you leave your wallet home
+avoid:
+- 옛날 밈인데 새 밈처럼 소개하기
+- 드라마 장면을 크게 오래 쓰기(저작권)
+- 궤변이 아닌 진짜 조언에 쓰기
+avoid_en:
+- Introducing this old meme as a new one
+- Showing the drama scene big and long (copyright)
+- Real advice rather than twisted logic
+swap:
+  keep:
+  - 관자놀이 가리키는 손
+  change:
+  - 궤변 문장
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2초. 궤변 자막과 함께 관자놀이를 가리키는 컷을 박에 맞춰 올린다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 드라마 장면이라 저작권이 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - Kayode Ewumi(배우·작가, 극중 인물 Roll Safe/Reece Simpson)
+  works:
+  - '#HoodDocumentary(BBC Three, 2016-06-01 공개, 1화 ''Happy Belated'')'
+  - Kayode Ewumi의 Vine 채널
+  situations:
+  - 꼼수 같은 똑똑함
+  - 엉뚱한 논리
+  - 머리 좋은 척
+  - tongue-in-cheek 선언
+  - 게임 시간 확보
+  - 반어적 자랑
+  see:
+  - 남자
+  - 관자놀이
+  - 웃는 얼굴
+  topic:
+  - 표정 짤
+  - 영어권 밈
+  - 드라마
+  from:
+  - BBC
+  find:
+  - 머리 가리키는 남자
+  - 관자놀이 톡톡
+  - 꼼수 천재
+  - 생각해 보면 되잖아
+  - 영리한 척
+  - 씩 웃는 남자
+  - 머리 쓰는 법
+variants:
+- text: (대충 관자놀이 톡톡 치는 짤)
+  note: 루리웹 유머 게시판 '요즘 양덕들이 삼성걸에 열광하는 이유' 글의 답댓글(2021-06-03). 짤 대신 글로 적어 반응
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/52393457
+  best: true
+  text_en: (insert guy tapping his temple meme)
+  note_en: Ruliweb reply (2021-06), meme described in words
+- text: BIRTH CERTIFICATES ARE / JUST BABY RECEIPTS
+  note: 'imgflip 짤: 출생증명서는 아기 영수증'
+  src: https://imgflip.com/i/7gqytk
+  note_en: 'imgflip: a birth certificate is a baby receipt'
+- text: When you piss her off on purpose, so she can say goodnight at 6pm and you can just play FIFA for the rest
+    of the day in peace.
+  note: 2016-11-15 트윗, 첫 롤세이프 밈으로 알려진 예(여자친구를 일부러 화나게 해 놓고 게임하는 상황)
+  src: https://www.dailydot.com/entertainment/meme-history-roll-safe/
+  note_en: 2016-11-15 tweet, the first known Roll Safe meme
+- text: THE LAST KID TO LEAVE THE SCHOOL BUS / KNOWS WHERE EVERYONE LIVES
+  note: 'imgflip 인기 짤: 꼼수 같은 깨달음'
+  src: https://imgflip.com/i/76frsr
+  note_en: 'imgflip top meme: a loophole-style realization'
+- text: 'How to sleep faster: / Decorate your bedroom to look like a classroom'
+  note: 'imgflip 짤: 빨리 잠드는 법 = 방을 교실처럼'
+  src: https://imgflip.com/i/az8whl
+  note_en: 'imgflip: fall asleep fast = make your room a classroom'

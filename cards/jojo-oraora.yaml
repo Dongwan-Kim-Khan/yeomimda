@@ -1,0 +1,122 @@
+id: jojo-oraora
+name:
+  ko: 오라오라 / 무다무다
+  en: ORA ORA vs MUDA MUDA (JoJo's Bizarre Adventure)
+aliases:
+- 오라오라 무다무다
+- 죠타로 DIO 러시 대결
+- 스타 플래티나 더 월드 러시
+- 오라오라오라
+kind: scene
+origin:
+  region: global
+  source: 죠죠의 기묘한 모험 스타더스트 크루세이더즈 (TV 애니메이션) 47화
+  year: 2015
+  who: 쿠죠 죠타로, DIO
+  line: 오라오라오라오라! / 무다무다무다무다!
+  look: 노란 스탠드와 파란 스탠드가 서로 수없이 주먹을 맞부딪치는 러시 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%98%A4%EB%9D%BC%EC%98%A4%EB%9D%BC
+  src2: https://namu.wiki/w/%EB%AC%B4%EB%8B%A4%EB%AC%B4%EB%8B%A4
+fetch:
+  query:
+  - 오라오라 무다무다 죠죠
+  urls:
+  - url: https://www.youtube.com/watch?v=B6qi8S2Cxfk
+    start: '0:00.0'
+    end: '0:04.8'
+    note: 죠죠 3부에서 두 스탠드가 주먹 러시를 맞부딪치는 장면, 자막 없음
+  local: null
+meaning: 한 치도 안 밀리고 연달아 주먹을 날리는 맞대결
+explain: 애니메이션 〈죠죠의 기묘한 모험〉 3부에서 죠타로의 스탠드가 '오라', DIO가 '무다'를 외치며 주먹을 퍼붓는 장면이다. 연타를 쏟아 내는 기합으로 굳어져 둘 다 대결 장면에 널리 쓰인다.
+  쉴 새 없이 해치우거나 맞붙을 때 쓴다.
+meaning_en: Jotaro and DIO punching back and forth with their battle cries, used for a flurry of non-stop action
+  or a head-to-head clash.
+emotion:
+- 박력
+- 연타
+- 승부
+use_when:
+- 미뤄 둔 과제를 새벽에 한꺼번에 해치울 때
+- 시험 3일 전 벼락치기로 단원을 연달아 풀 때
+- 쌓인 설거지를 한 번에 끝낼 때
+- 동아리방 청소를 친구와 속도 대결로 할 때
+- 수강신청 클릭을 광클할 때
+use_when_en:
+- When you blast through all the postponed homework at dawn
+- When you cram problem after problem three days before an exam
+- When you finish a pile of dishes in one go
+- When you race a friend cleaning the club room
+- When you spam-click during course registration
+avoid:
+- 진짜 폭력이나 싸움 영상에 붙여 가볍게 만들기
+- 광고·공모전에 애니메이션 원본 장면 쓰기
+- 누군가를 실제로 때리는 상황을 농담으로 쓰기
+avoid_en:
+- Making real violence or fights look light with it
+- Using the original anime clip in ads or contests
+- Joking about actually hitting someone
+swap:
+  keep:
+  - 연달아 외치는 기합 반복
+  - 주먹이 많이 보이는 연타
+  change:
+  - 연타하는 대상
+edit:
+  layout: hero
+  sec: 5.0
+  audio: original
+  note: 5초쯤, 원래 소리 그대로. 쌓인 일을 보여 주다 러시가 시작되는 순간 넣는다.
+  example:
+    situation: 벼락치기로 문제 풀이를 연달아 끝낼 때
+    text: 오라오라오라오라!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션 원본이라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 쿠죠 죠타로
+  - DIO
+  works:
+  - 죠죠의 기묘한 모험
+  situations:
+  - 연타
+  - 몰아치기
+  - 맞대결
+  - 광클
+  see:
+  - 노란 근육 캐릭터
+  - 파란 근육 캐릭터
+  - 주먹 러시
+  - 스탠드
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 효과음
+  from:
+  - 죠죠의 기묘한 모험
+  find:
+  - 주먹 수십 개 날리는 애니
+  - 오라오라 짤
+  - 무다무다 러시
+  - 죠죠 러시 대결
+  - 연타하는 스탠드
+variants:
+- text: 무다부자
+  note: 같은 '무다무다' 기합을 쓰는 DIO와 죠르노 조바나를 싸잡아 부르는 말
+  src: https://namu.wiki/w/%EB%AC%B4%EB%8B%A4%EB%AC%B4%EB%8B%A4
+  text_en: The Muda father and son
+  note_en: A nickname for DIO and Giorno Giovanna, who both use the 'muda muda' cry.
+  use: false

@@ -1,0 +1,109 @@
+id: naega-eopseojyeo-bolge
+name:
+  ko: 내가 없어져 볼게
+  en: '"I''ll make myself disappear" (Korean viral video)'
+aliases:
+- 내가 없어져볼게 하나 둘 셋 얍
+- 없어져볼게 얍
+- 하나 둘 셋 얍 사라지는 영상
+- 뿅 사라지는 짤
+kind: scene
+origin:
+  region: kr
+  source: 싸이월드 미니홈피에 올라온 개인 영상 (유튜브 2012년 업로드)
+  year: 2012
+  who: 영상 속 일반인 제작자
+  line: 안녕! 내가 없어.. 없어져 볼게. 하나, 둘, 셋, 얍!
+  look: 방 안 벽 앞에 서서 손짓을 하다가 편집으로 화면에서 사라지는 남자
+  verified: checked
+  src: https://namu.wiki/w/%EB%82%B4%EA%B0%80%20%EC%97%86%EC%96%B4%EC%A0%B8%EB%B3%BC%EA%B2%8C
+  src2: https://www.wikitree.co.kr/articles/231765
+fetch:
+  query:
+  - 내가 없어져 볼게 하나 둘 셋 얍
+  urls:
+  - url: https://www.youtube.com/watch?v=j98IpT1mAF4
+    start: '0:00.0'
+    end: '0:04.5'
+    note: 남자가 '내가 없어져 볼게, 하나 둘 셋 얍'을 외치고 화면에서 사라지는 장면
+  local: null
+meaning: 어정쩡하게 사라지는 척하는 어설픈 퇴장
+explain: 싸이월드 시절 미니홈피에 올라왔던 개인 영상이 유튜브에 퍼지며 밈이 됐다. 어색한 말투와 옛날 편집이 웃음을 줬고, 영상 주인이 2018년에 2탄을 직접 올리기도 했다. 그 자리를 빠져나가고
+  싶거나 어정쩡하게 사라질 때 쓴다.
+meaning_en: A clumsy 'watch me vanish' clip from an old Cyworld homepage video, used when you awkwardly slip out
+  of a situation.
+emotion:
+- 어색함
+- 웃김
+- 회피
+use_when:
+- 조별 회의에서 내 발표 순서가 다가올 때
+- 친구가 어색한 소개팅 이야기를 꺼내서 자리를 피하고 싶을 때
+- 단톡방에 실수로 보낸 메시지를 지우고 싶을 때
+- 과제 얘기가 나오자 슬쩍 자리를 뜨고 싶을 때
+use_when_en:
+- When your turn to present in a group meeting is coming up
+- When a friend starts an awkward blind-date story and you want out
+- When you want to disappear after sending a wrong message to the group chat
+- When homework comes up and you want to slip away
+avoid:
+- 영상 속 본인을 놀리거나 따라 하며 조롱하는 용도
+- 진짜 사라지거나 실종과 관련된 이야기
+- 광고·공모전에 원본 영상 그대로 쓰기
+avoid_en:
+- Mocking the person in the original video
+- Stories about a real disappearance or missing person
+- Using the original video as-is in ads or contests
+swap:
+  keep:
+  - '''하나, 둘, 셋, 얍!'' 구령'
+  - 어색한 손짓
+  change:
+  - 사라지고 싶은 상황
+edit:
+  layout: hero
+  sec: 4.5
+  audio: original
+  note: 4~5초, 원래 소리 그대로. 곤란한 장면을 먼저 보여 주고 구령에 맞춰 사라지는 컷으로 넘긴다.
+  example:
+    situation: 내 발표 순서가 다가오는 조별 회의에서
+    text: 내가 없어져 볼게. 하나, 둘, 셋, 얍!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 개인이 올린 영상이라 저작권은 영상 주인에게 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people: []
+  works:
+  - 내가 없어져 볼게
+  situations:
+  - 어색함
+  - 회피
+  - 사라지기
+  - 퇴장
+  see:
+  - 흰 벽
+  - 모자 쓴 남자
+  - 방 안
+  - 사라지는 사람
+  topic:
+  - 유튜버·스트리머
+  - 말투·대사
+  from:
+  - 싸이월드
+  find:
+  - 하나 둘 셋 얍 하고 사라지는 영상
+  - 없어져볼게 짤
+  - 어색한 마술 영상
+  - 옛날 싸이월드 영상 밈
+  - 벽 앞에서 사라지는 남자

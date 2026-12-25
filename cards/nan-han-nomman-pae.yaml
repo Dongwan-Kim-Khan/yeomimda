@@ -1,0 +1,106 @@
+id: nan-han-nomman-pae
+name:
+  ko: 난 한 놈만 패
+  en: I only beat up one guy
+aliases:
+- 난 한놈만 패
+- 주유소 습격사건 한 놈만 패
+kind: scene
+origin:
+  region: kr
+  source: 주유소 습격사건 (영화)
+  year: 1999
+  who: 무대포(유오성 분)
+  line: 난 한 놈만 패!
+  look: 난투극 속에서 험상궂은 표정으로 한 사람만 끝까지 겨냥해 외치는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EC%A3%BC%EC%9C%A0%EC%86%8C%20%EC%8A%B5%EA%B2%A9%EC%82%AC%EA%B1%B4
+  src2: https://www.segye.com/newsView/20261028517169
+fetch:
+  query:
+  - 주유소 습격사건 난 한 놈만 패
+  urls:
+  - url: https://www.youtube.com/watch?v=5xAKnkF86Oo
+    start: '0:07.2'
+    end: '0:09.6'
+    note: 주유소 습격사건 난투극 중 무대포(유오성)가 '난 한 놈만 패'를 외치는 장면
+  local: null
+meaning: 여럿 대신 하나에만 끝까지 집중하겠다는 선언
+explain: 1999년 영화 〈주유소 습격사건〉에서 무대포(유오성)가 수적 열세인 싸움에서도 '난 한 놈만 패'라고 외친 명대사다. 목표나 과제, 게임 상대를 여럿으로 나누지 않고 하나만 집요하게
+  물고 늘어질 때 쓴다.
+meaning_en: A classic line from Attack the Gas Station! meaning you'll ignore the crowd and focus relentlessly on
+  just one target.
+emotion:
+- 집념
+- 단호함
+- 웃김
+use_when:
+- 게임 팀전에서 제일 얄미운 상대 한 명만 끝까지 쫓아다닐 때
+- 시험 공부가 너무 밀려 한 과목만 파기로 결심했을 때
+- 헬스장에서 하체 운동만 고집하는 친구를 놀릴 때
+- 맛집 여러 곳 대신 단골 메뉴 하나만 계속 시킬 때
+use_when_en:
+- When targeting the most annoying enemy player all match
+- When giving up on cramming everything and studying only one subject
+- When teasing a friend who only ever does leg day
+- When ordering the exact same favorite dish every time
+avoid:
+- 실제 학교폭력·집단 괴롭힘을 미화하는 글
+- 특정 개인을 겨냥한 악성 좌표 글
+avoid_en:
+- Posts glorifying real bullying or harassment
+- Targeted dogpiling or doxxing against real people
+swap:
+  keep:
+  - 무대포의 단호한 외침
+  - 한 놈만 패 구도
+  change:
+  - 집중할 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 2초쯤 외치는 컷을 원음으로 붙이고, 한 가지에 매달리는 장면을 바로 이어 놓는다.
+  example:
+    situation: 조별과제에서 자료조사 빼고 PPT 디자인만 밤새 고칠 때
+    text: 난 한 놈만 패
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 1999
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 제작사와 배급사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 유오성
+  - 김상진
+  works:
+  - 주유소 습격사건
+  situations:
+  - 집중
+  - 올인
+  - 집착
+  - 타겟
+  see:
+  - 벙거지 모자
+  - 난투극
+  - 험상궂은 남자
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 주유소 습격사건
+  find:
+  - 유오성 한 놈만
+  - 주유소 영화 명대사
+  - 하나만 집중 짤
+  - 무대포 명대사

@@ -1,0 +1,117 @@
+id: doeneun-sangsangham
+name:
+  ko: 본인 방금 XX 되는 상상함
+  en: I just imagined becoming XX
+aliases:
+- 되는 상상함
+- 나 방금 XX 되는 상상함
+- 어림도 없지
+- 스파이더 인 미러 현실에서 쓰는 상상함
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 메이플스토리 갤러리 (2018, 스파이더 인 미러 글)
+  year: 2018
+  who: 디시인사이드 메갤·롤갤
+  line: 나(본인) 방금 XX되는 상상함 ㅋㅋㅋ
+  look: 제목·첫 줄에 '본인 방금 XX되는 상상함 ㅋㅋㅋ'을 쓰고 망상 전개를 늘어놓다가 '하지만 어림도 없지'로 꺾는 템플릿.
+  verified: web
+  src: https://namu.wiki/w/%EB%90%98%EB%8A%94%20%EC%83%81%EC%83%81%ED%95%A8
+  src2: https://gall.dcinside.com/board/view/?id=maplestory&no=5596407
+fetch:
+  query:
+  - 본인 방금 되는 상상함
+  - 스파이더 인 미러 상상함
+  urls: []
+  local: null
+meaning: 허황된 상상을 신나게 늘어놓는 자학 개그 틀
+explain: 2018년 디시인사이드 메이플스토리 갤러리의 기술 이름을 넣은 글에서 시작해 다른 게시판으로 번졌다. '본인 방금 ○○ 되는 상상함' 하고 망상을 펼치다 '어림도 없지'로 꺾기도 한다.
+  현실에선 못 할 일을 혼자 그려 볼 때 쓴다.
+meaning_en: '''Just imagined becoming XX'': a self-mocking over-the-top fantasy template.'
+emotion:
+- 자학
+- 중2병
+- 웃김
+- 현타
+use_when:
+- 진상 손님에게 멋지게 한마디 하는 장면을 퇴근길에 그릴 때
+- 발표를 끝내고 교수님의 기립박수를 받는 꿈을 꿀 때
+- 복권 한 장 사 놓고 사직서 문구부터 고를 때
+- 체육 시간 마지막 골을 내가 넣는 장면을 떠올릴 때
+use_when_en:
+- When you script the perfect comeback to a rude customer on the way home
+- When you picture a standing ovation from the professor
+- When you draft your resignation after buying one lotto ticket
+- When you imagine scoring the winning goal
+avoid: []
+swap:
+  keep:
+  - '''본인/나 방금 ~되는 상상함'' 서두'
+  - '''하지만 어림도 없지'' 반전 구절'
+  change:
+  - XX 자리(캐릭터, 능력, 직책 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 상상 장면은 화면을 뿌옇게 하고 자막을 빠르게 넘기다가, '어림도 없지'에서 소리를 끊는다.
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 원조 글의 학교 폭력·복수 묘사나 성적 패러디는 피하고, 가벼운 일상 망상으로 바꿔 쓰세요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 스파이더 인 미러 배운뒤로 현실에서 쓰는상상함ㅋㅋ
+  note: 2018년 메이플스토리 갤러리 최초 원본 게시글 제목.
+  src: https://gall.dcinside.com/board/view/?id=maplestory&no=5596407
+  use: false
+- text: 현실에서 키리토 되는 상상함 ㅋㅋㅋㅋ / 나 방금 진 되는 상상함 ㅋㅋ
+  note: 만갤·롤갤로 퍼지며 '하지만 어림도 없지' 구절을 정착시킨 초기 변형.
+  src: https://namu.wiki/w/%EB%90%98%EB%8A%94%20%EC%83%81%EC%83%81%ED%95%A8
+  text_en: Imagined becoming Kirito in real life lololol / I just imagined becoming Jin lol
+  note_en: early variants spread via manga and LoL galleries
+- text: 본인 방금 야스오 되는 상상함ㅋㅋㅋㅋㅋㅅㅌㅊ???ㅋㅋㅋㅋㅋ
+  note: 롤갤 대표 개념글 변형.
+  src: https://namu.wiki/w/%EB%90%98%EB%8A%94%20%EC%83%81%EC%83%81%ED%95%A8
+  text_en: I just imagined becoming Yasuo lololol pretty great, right??? lololol
+  note_en: Variant of a famous LoL gallery post
+- text: 본인 방금 보호막 두꺼워지는 상상함
+  note: 리그 오브 레전드 공식 페이스북 페이지 패러디.
+  src: https://namu.wiki/w/%EB%90%98%EB%8A%94%20%EC%83%81%EC%83%81%ED%95%A8
+  best: true
+  text_en: I just imagined my shield getting thicker
+  note_en: Parody by the official League of Legends Facebook page
+- text: 본인 방금 야채 되게 싱싱함 ㅋㅋㅋㅋㅋ / 하지만 얼음도 없지ㅋㅋ 바로 상해버리기!
+  note: 상상→싱싱으로 비튼 말장난 변형.
+  src: https://namu.wiki/w/%EB%90%98%EB%8A%94%20%EC%83%81%EC%83%81%ED%95%A8
+  text_en: I'm really fresh as a veggie right now lol / But there's no ice lol, so I spoil right away!
+  note_en: 'Pun variant: 상상 (imagine) twisted into 싱싱 (fresh)'
+- text: 본인 방금 고대 신의 하수인 되는 상상함! 하지만 어림도 없지
+  note: 월드 오브 워크래프트 공식 업적명 패러디.
+  src: https://namu.wiki/w/%EB%90%98%EB%8A%94%20%EC%83%81%EC%83%81%ED%95%A8
+  text_en: I just imagined becoming a minion of the Old Gods! But no chance
+  note_en: parody as an official World of Warcraft achievement name
+labels:
+  topic:
+  - 인터넷 문화
+  - 말투·대사
+  - 코미디
+  find:
+  - 망상 늘어놓기
+  - 어림도 없지
+  - 중2병 상상
+  - 혼자 상상하고 꺾기
+  - 자학 개그 글
+  - 댓글 템플릿
+  - 되는 상상 하는 글
+  - 현실 부정 개그

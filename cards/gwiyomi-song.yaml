@@ -1,0 +1,108 @@
+id: gwiyomi-song
+name:
+  ko: 귀요미송
+  en: Gwiyomi Song
+aliases:
+- 귀요미 플레이어
+- 1 더하기 1은 귀요미
+- Gwiyomi Song
+kind: sound
+origin:
+  region: kr
+  source: 하리(Hari) 싱글 〈귀요미송〉
+  year: 2013
+  who: 하리(Hari), 정일훈
+  line: 귀요미송
+  look: 손가락을 하나씩 접어 보이며 양 볼을 콕콕 찌르는 애교 율동과 음원
+  verified: checked
+  src: https://namu.wiki/w/%EA%B7%80%EC%9A%94%EB%AF%B8%EC%86%A1
+  src2: https://sports.donga.com/ent/article/all/20130227/53327657/2
+fetch:
+  query:
+  - 하리 귀요미송
+  - 귀요미 플레이어 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=J5JEhYm6s_s
+    start: '0:46.5'
+    end: '0:52.5'
+    note: DanalEntertainment — 하리 〈귀요미송〉 공식 음원 중 숫자 애교 파트 시작 구간
+  local: null
+meaning: 손가락 숫자를 세며 귀여움을 부리는 옛 애교 노래 챌린지
+explain: 2012년 7월 비투비 출신 정일훈이 방송에서 '1 더하기 1은 귀요미' 애교를 선보였고, 2013년 1월 가수 하리가 이를 노래로 낸 뒤 2월에 〈귀요미송〉으로 다시 발매하며 크게 퍼졌다.
+  손가락 애교를 벌칙으로 시키거나 그 시절 추억을 꺼낼 때 쓴다.
+meaning_en: A 2013 Korean pop single inspired by the viral 'Gwiyomi Player' finger-counting cute gesture challenge.
+emotion:
+- 귀여움
+- 오글
+- 추억
+use_when:
+- 게임이나 내기에서 져서 민망한 애교 벌칙을 시킬 때
+- 2010년대 초반 페이스북·싸이월드 시절 유행을 되짚을 때
+- 고양이나 강아지 앞발을 짚으며 장난스러운 율동을 흉내 낼 때
+- 어색한 선후배·친구에게 억지로 귀여운 척을 부탁할 때
+use_when_en:
+- When giving someone an embarrassing cute-pose forfeit after losing a game
+- When looking back at early-2010s Korean social media trends
+- When making a pet's paws act out a cheesy finger-counting routine
+- When joking around by demanding an overly cute reaction from a friend
+avoid:
+- 진지한 회의·발표·사과 영상
+- 허가 없이 원곡 음원을 광고나 수익 영상에 통째로 쓰기
+avoid_en:
+- Serious meetings, presentations, or apology videos
+- Using the copyrighted song track in ads or monetized content without permission
+swap:
+  keep:
+  - 숫자를 세듯 양손 손가락을 차례로 펴는 율동
+  change:
+  - 애교를 시키는 사람이나 벌칙 이유
+edit:
+  layout: audio_only
+  sec: 6.0
+  audio: original
+  note: 음원 5~6초 구간을 깔고 1~6 손동작에 맞춰 화면 자막 숫자를 하나씩 띄운다.
+  example:
+    situation: 보드게임 꼴찌에게 벌칙을 줄 때
+    text: 귀요미송 율동 5초만 해 줘
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2013-02
+risk:
+  level: high
+  note: 상업 음원이라 방송이나 수익 영상에 쓰려면 저작권 허락이 필요해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 하리
+  - 정일훈
+  works:
+  - 귀요미송
+  situations:
+  - 벌칙
+  - 애교
+  - 추억
+  - 오글
+  see:
+  - 손가락 숫자
+  - 볼 콕
+  - 하트 로고
+  - 율동
+  topic:
+  - 노래
+  - 춤
+  - 예능
+  from:
+  - 귀요미송
+  - 주간 아이돌
+  find:
+  - 옛날 손가락 애교 노래
+  - 2013년 애교 챌린지
+  - 하리 일 더하기 노래
+  - 민망한 벌칙 노래

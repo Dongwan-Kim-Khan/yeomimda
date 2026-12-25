@@ -1,0 +1,113 @@
+id: romgogopnun
+name:
+  ko: 롬곡옾눞
+  en: null
+aliases:
+- 폭풍눈물
+- 180도 회전 폭풍눈물
+- 뒤집어 쓴 폭풍눈물
+kind: line
+origin:
+  region: kr
+  source: 인터넷 신조어(문자 뒤집기)
+  year: null
+  who: null
+  line: 롬곡옾눞
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EB%A1%AC%EA%B3%A1%EC%98%BE%EB%88%9E
+fetch:
+  query:
+  - 롬곡옾눞 뜻
+  urls: []
+  local: null
+meaning: 폭풍눈물을 뒤집어 쓴 표기
+explain: '''폭풍눈물''을 180도 뒤집어 쓴 표기로, 슬프거나 눈물이 날 때 장난스럽게 쓴다. 슬픈 상황을 가볍게 표현하는 자막으로 붙인다.'
+meaning_en: '''Storm of tears'' (폭풍눈물) written upside down — a playful way to say you''re crying.'
+emotion:
+- 슬픔
+- 웃김
+use_when:
+- 슬픈 상황을 장난스럽게 표현하는 자막
+- 영화를 보다 슬픈 장면에서 눈물이 터졌을 때
+- 마지막 학기 성적표를 보고 눈물이 날 때
+- 좋아하던 가게가 문을 닫는다는 소식을 들었을 때
+use_when_en:
+- Captions showing sadness playfully
+- When a sad movie scene makes you burst into tears
+- When you tear up over your final-semester transcript
+- When you hear your favorite shop is closing for good
+avoid:
+- 진짜 슬픈 일·애도 상황에 쓰기
+- 읽기 쉽게 정상 철자로 바꿔 쓰기(뒤집은 글자가 핵심)
+- 긴 문장에 섞어 쓰기
+avoid_en:
+- Using it for truly sad events or mourning
+- Switching to normal spelling for easy reading (flipped letters are the point)
+- Mixing it into a long sentence
+swap:
+  keep:
+  - 뒤집은 글자
+  change:
+  - 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 슬픈 척하는 컷에 한 줄로 올린다.
+  example:
+    situation: 종강 파티 끝나고
+    text: 롬곡옾눞
+    situation_en: After the end-of-term party
+    text_en: 롬곡옾눞 (storm of tears, upside down)
+tts:
+  ok: true
+  read: '**롬곡옾눞**~'
+era:
+  status: classic
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people: []
+  works: []
+  situations:
+  - 슬픔
+  - 눈물
+  - 너무 슬플 때
+  - 눈물바다
+  - 야민정음
+  - 글자 뒤집기
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  find:
+  - 거꾸로 쓴 글자
+  - 뒤집은 글씨
+  - 180도 돌린 글
+  - 눈물 나는 상황
+  - 눈물 신조어
+  - 뒤집어 읽기
+  - 슬픔 표현
+variants:
+- text: 롬곡옾눞이 흐르는 감동의 도가니😭😭
+  note: 같은 영상 설명란 첫머리
+  src: https://www.youtube.com/watch?v=5wG-kBgLOZk
+  best: true
+  text_en: A deeply moving scene flowing with 롬곡옾눞 (a storm of tears)😭😭
+  note_en: Opening of the same video's description
+- text: 😭롬곡옾눞이 흐르는 특별한 사연은?
+  note: 남북하나재단 유튜브 사연 라디오 영상 제목, 감동 사연을 '폭풍눈물' 대신 뒤집은 표기로
+  src: https://www.youtube.com/watch?v=5wG-kBgLOZk
+  text_en: 😭 What's the special story that brings 롬곡옾눞 (a storm of tears, written upside down)?
+  note_en: Korea Hana Foundation YouTube radio title; a moving story
+- text: '[롬곡옾눞] EP 1.카페 알바 할때 흔히 만나는 진상손님 유형3'
+  note: 알바 진상 손님 상황극 유튜브 시리즈 머리말로 씀
+  src: https://www.youtube.com/watch?v=8RMkfO6v-cc
+  text_en: '[롬곡옾눞 (storm of tears)] EP 1. Three types of nightmare customers at a cafe part-time job'
+  note_en: heading of a YouTube skit series on rude customers

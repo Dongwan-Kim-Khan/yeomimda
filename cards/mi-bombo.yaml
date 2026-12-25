@@ -1,0 +1,116 @@
+id: mi-bombo
+name:
+  ko: Mi Bombo
+  en: Mi Bombo
+aliases:
+- 미 봄보
+- 듀오링고 Mi Bombo
+kind: sound
+origin:
+  region: global
+  source: 틱톡 영상(2023) + 듀오링고 스페인어 음성(2025)
+  year: 2023
+  who: 듀오링고 주황머리 소년 캐릭터
+  line: Mi bombo!
+  look: 듀오링고의 주황머리 소년 캐릭터가 나오는 말하기 문제 화면에서 'Mi bombo' 소리가 반복되는 영상
+  verified: checked
+  src: https://knowyourmeme.com/memes/mi-bombo
+  src2: https://knowyourmeme.com/editorials/what-is-the-mi-bombo-meme-the-meaning-of-mi-bombo-and-the-duolingo-character-memes-on-tiktok-explained
+fetch:
+  query:
+  - Mi bombo
+  - Mi bombo duolingo
+  - Mi bombo coconut original
+  urls:
+  - url: https://www.youtube.com/watch?v=80vAx36ym08
+    start: '0:01.5'
+    end: '0:05.0'
+    note: 듀오링고 스페인어 문제 화면의 주황머리 소년 캐릭터와 'Mi bombo' 음성이 반복되는 짧은 영상
+  local: null
+meaning: 끊긴 'Mi bombo' 외침을 실수 장면에 넣는 효과음 밈
+explain: 2023년 9월 코코넛 자르기에 실패한 틱톡에서 남성이 자메이카 욕설을 외치다 영상이 끊겨 'Mi bombo'로 들린 소리가 원조다. 2025년 6월 '내 큰북'이란 뜻의 스페인어를 읽는
+  듀오링고 화면과 합쳐져 다시 유행했다. 황당한 실수 장면에 효과음처럼 끼울 때 쓴다.
+meaning_en: A clipped scream from a 2023 coconut-chopping fail TikTok that cut off 'Mi bomboclaat!' into 'Mi bombo!',
+  revived in 2025 when paired with Duolingo's Spanish phrase meaning 'my bass drum.'
+emotion:
+- 당황
+- 황당
+- 폭소
+- 실수
+use_when:
+- 게임에서 결정적인 공격을 허공에 날리며 헛손질했을 때
+- 요리나 작업 중 사소한 실수로 물건을 엉뚱한 데 떨어뜨렸을 때
+- 갑자기 정적 흐르는 영상에 황당한 돌발 리액션을 터뜨릴 때
+- 예상 못 한 실패 장면을 짧고 강렬한 효과음으로 마무리할 때
+use_when_en:
+- When completely whiffing an easy shot or knife swing in a game
+- When clumsily missing or dropping something during cooking or chores
+- When interrupting a quiet clip with a sudden chaotic sound bite
+- When capping off an unexpected fail with a punchy sound effect
+avoid:
+- 공식 안내나 어린이 대상 교육 콘텐츠에 욕설 유래 음성 그대로 넣기
+- 실제 부상·사고 장면에 장난 효과음으로 덧붙이기
+avoid_en:
+- Using profanity-origin audio in official or children's educational videos
+- Adding it as a comedic sound effect over real injury or accident clips
+swap:
+  keep:
+  - 말끝이 뚝 끊기는 'Mi bombo!' 외침
+  - 실수 직후 바로 치고 들어오는 타이밍
+  change:
+  - 앞에 붙는 헛손질·실패 장면
+  - 듀오링고 캐릭터 합성 위치
+edit:
+  layout: audio_only
+  sec: 3.5
+  audio: original
+  note: 실수 직후에 0:01.5~0:05.0(3.5초쯤) 소리를 끊어 치면 황당한 리듬이 산다.
+  example:
+    situation: 발로란트에서 적 뒤를 잡았는데 총알이 벽에만 박혔을 때
+    text: Mi bombo!
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-06
+risk:
+  level: mid
+  note: 원본 외침은 자메이카 방언 욕설(bomboclaat)이 잘린 소리라 공식·아동용 영상엔 주의하고, 듀오링고 캐릭터 화면도 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 듀오링고
+  situations:
+  - 헛손질
+  - 실수
+  - 돌발
+  - 뇌절
+  see:
+  - 듀오링고 주황머리 소년
+  - 게임 실수 클립
+  - 코코넛
+  topic:
+  - 영어권 밈
+  - 효과음
+  - 게임
+  - 틱톡 챌린지
+  from:
+  - 틱톡
+  - 듀오링고
+  find:
+  - 듀오링고 스페인어 미 봄보
+  - 코코넛 자르다 비명
+  - 게임 헛손질 효과음
+  - 자메이카 비명 밈
+variants:
+- text: MiBOMBO!!!
+  note: 카운터 스트라이크2 칼 공격 실수 클립에 붙은 틱톡 제목(2025-07-24)
+  src: https://knowyourmeme.com/memes/mi-bombo
+  text_en: MiBOMBO!!!
+  note_en: TikTok caption used on a missed Counter-Strike 2 knife-kill clip in July 2025

@@ -1,0 +1,112 @@
+id: dallyeowatseumnida
+name:
+  ko: ~처럼 달려왔습니다
+  en: Ran here like ~
+aliases:
+- 달려왔습니다
+- ~속도로 달려왔습니다
+- ~하는 속도로 달려왔습니다
+- 뜨자마자 개처럼 달려왔다
+kind: line
+origin:
+  region: kr
+  source: 유튜브 댓글 문화 (2024년)
+  year: 2024
+  who: 유튜브 시청자 댓글
+  line: 뜨자마자 개처럼 달려왔다
+  look: 새 영상이 올라오자마자 달리는 과장된 비유 댓글
+  verified: web
+  src: https://www.openads.co.kr/content/contentDetail?contsId=13916
+  src2: https://arca.live/b/nikketgv/113438763
+fetch:
+  query:
+  - ~처럼 달려왔습니다 밈
+  - 속도로 달려왔습니다 뜻
+  urls: []
+  local: null
+meaning: 새 글이나 영상을 엄청 빨리 보러 왔다는 과장 댓글
+explain: 유튜브에서 영상을 제일 먼저 보러 왔다는 뜻으로 쓰던 댓글 '뜨자마자 개처럼 달려왔다'에서 시작됐다. 이후 인물이나 시사 이슈를 섞어 '~하는 속도로 달려왔습니다', '~처럼 날아왔습니다'
+  꼴로 번졌다. 새 영상이나 소식에 누구보다 빠르게 반응하고 싶을 때 쓴다.
+meaning_en: An exaggerated YouTube comment template meaning you rushed to watch something the moment it dropped,
+  filled in with witty speed metaphors.
+emotion:
+- 설렘
+- 재치
+- 과장
+use_when:
+- 기다리던 유튜버의 새 영상 알림이 뜬 지 1분 만에 댓글을 남길 때
+- 단톡방에 친구가 연애 썰을 푼다고 했을 때 바로 답장할 때
+- 학교 커뮤니티에 인기 강의 빈자리 공지가 떴을 때
+- 친구가 치킨을 쏜다는 말에 제일 먼저 답할 때
+use_when_en:
+- When you comment on a creator's new upload one minute after the notification
+- When you reply instantly to a friend teasing a dating story in the group chat
+- When a seat opens up in a popular college class and you rush to register
+- When you are the first to answer a friend offering to buy chicken
+avoid:
+- 특정 피해나 참사를 속도 비유 소재로 끌어다 쓰기
+- 당사자가 민감해하는 실패 이력을 악의적으로 놀릴 때
+avoid_en:
+- Using real disasters or tragedies as speed metaphors
+- Mocking someone's sensitive past failure in bad faith
+swap:
+  keep:
+  - ~속도로/처럼 달려왔습니다 문형
+  change:
+  - 앞에 붙는 비유 소재
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 영상 도입 자막이나 댓글 컷에 짧게 띄워 빠른 합류감을 강조할 때 잘 어울린다.
+  example:
+    situation: 친구가 떡볶이 쏜다고 단톡방에 올렸을 때
+    text: 공강 확정나는 속도로 달려왔습니다
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2024-08
+risk:
+  level: low
+  note: 문장 틀만 쓰는 말이라 저작권 걱정은 없지만, 비유 소재가 누군가를 상처 주지 않는지 살펴보세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 빠른 반응
+  - 첫 댓글
+  - 기대
+  - 비유
+  see:
+  - 댓글창
+  - 자막
+  topic:
+  - 유튜버·스트리머
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 유튜브
+  find:
+  - 첫댓 대신 쓰는 밈
+  - 달려왔다 댓글 드립
+  - 속도로 달려왔습니다 유래
+  - 유튜브 빠른 댓글
+variants:
+- text: 옾카페 문 닫는 속도로 달려왔습니다
+  note: 김풍이 나오는 유튜브 영상에 달린 댓글
+  src: https://www.openads.co.kr/content/contentDetail?contsId=13916
+  text_en: I ran here as fast as Oppa Cafe closed down
+  note_en: A comment left on a YouTube video featuring Kim Poong
+- text: 오물풍선처럼 날아왔습니다
+  note: 유튜브 댓글에서 시사 소재를 섞어 바꾼 표현
+  src: https://www.openads.co.kr/content/contentDetail?contsId=13916
+  text_en: I flew in like a trash balloon
+  note_en: A YouTube comment variation built on a news topic

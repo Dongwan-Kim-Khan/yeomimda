@@ -1,0 +1,104 @@
+id: mai-apa
+name:
+  ko: 마이 아파
+  en: It hurts a lot (Welcome to Dongmakgol)
+aliases:
+- 여기가 마이 아파
+- 뱀이가 물면 마이 아파
+kind: scene
+origin:
+  region: kr
+  source: 영화 〈웰컴 투 동막골〉 (2005)
+  year: 2005
+  who: 여일(강혜정 분)
+  line: 마이 아파
+  look: 순진한 얼굴로 천연덕스럽게 사투리로 아프다고 말하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%9B%B0%EC%BB%B4%20%ED%88%AC%20%EB%8F%99%EB%A7%89%EA%B3%A8
+  src2: http://www.osen.co.kr/article/G1111788216
+fetch:
+  query:
+  - 웰컴 투 동막골 마이 아파
+  - 강혜정 마이 아파
+  urls:
+  - url: https://www.youtube.com/watch?v=u3ku0YB55ew
+    start: '0:05.4'
+    end: '0:08.9'
+    note: 영화 〈웰컴 투 동막골〉에서 여일(강혜정 분)이 뱀이 깨물면 많이 아프다고 말하는 장면
+  local: null
+meaning: 많이 아프다는 말을 순진한 사투리로 바꿔 하는 유행 대사
+explain: 2005년 영화 〈웰컴 투 동막골〉에서 여일(강혜정 분)의 대사에서 나왔다. 여일은 '뱀이가 깨물면 마이 아파'라고 천연덕스럽게 말하고, 후반에는 '여기가 마이 아파'라고 한다. 아픈
+  곳을 귀엽거나 엉뚱하게 호소할 때 쓴다.
+meaning_en: A famous dialect line from the 2005 film Welcome to Dongmakgol meaning 'it hurts a lot,' delivered innocently
+  by Yeoil (Kang Hye-jung).
+emotion:
+- 아픔
+- 엉뚱함
+- 귀여움
+use_when:
+- 운동을 과하게 한 다음 날 근육통으로 계단 내려갈 때
+- 게임에서 예상 못 한 한 방에 체력이 크게 깎였을 때
+- 발가락을 문지방이나 책상 모서리에 세게 찧었을 때
+- 통장 잔액이나 청구서를 보고 마음이 아프다고 장난스럽게 말할 때
+use_when_en:
+- Limping down the stairs with sore muscles the day after a workout
+- Losing a huge chunk of HP to an unexpected hit in a game
+- Stubbing your toe hard against a table leg
+- Playfully saying your heart hurts when staring at a big bill
+avoid:
+- 실제 큰 부상·사고 피해자를 가볍게 다루는 장면
+- 상업 광고·공모전에 영화 원본 클립을 허가 없이 쓰기
+avoid_en:
+- Making light of real serious injuries or accident victims
+- Using the original film clip in commercial ads or contests without permission
+swap:
+  keep:
+  - '''많이''를 ''마이''로 뭉개는 순진한 말투'
+  change:
+  - 아픈 부위나 아픈 이유
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 3.5초쯤, 원래 대사 소리 그대로. 아픈 상황이 벌어진 직후에 끼워 넣는다.
+  example:
+    situation: 하체 운동 다음 날 침대에서 겨우 일어났을 때
+    text: 여기가 마이 아파…
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 원본 클립과 음성의 저작권은 배급사·제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 강혜정
+  works:
+  - 웰컴 투 동막골
+  situations:
+  - 아픔
+  - 근육통
+  - 타격
+  - 엄살
+  see:
+  - 영화 장면
+  - 여자 배우
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 웰컴 투 동막골
+  find:
+  - 뱀이 물면 많이 아파
+  - 강혜정 웰컴투동막골 대사
+  - 동막골 여일 말투
+  - 사투리로 아프다는 밈

@@ -1,0 +1,127 @@
+id: misaeng-bakkeun-jiok
+name:
+  ko: 회사가 전쟁터라고? 밖은 지옥이야
+  en: The company is a battlefield? Outside is hell.
+aliases:
+- 밖은 지옥이야
+- 밖은 지옥
+- 미생 명대사
+kind: line
+origin:
+  region: kr
+  source: 웹툰·드라마 미생 (윤태호, tvN 2014)
+  year: 2014
+  who: 김석만 상무(웹툰 80회 부근)
+  line: 회사가 전쟁터라구? 밖은 지옥이야.
+  look: 회사를 그만두고 사업하고 싶다는 후배에게 선배가 하는 충고 장면. 자막 문구로 쓴다.
+  verified: checked
+  src: https://namu.wiki/w/%EB%AF%B8%EC%83%9D(%EC%9B%B9%ED%88%B0)/%EC%8B%9C%EC%A6%8C1
+  src2: https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01610486606320160
+fetch:
+  query:
+  - 회사가 전쟁터라고 밖은 지옥이야 미생
+  - 미생 명대사 밖은 지옥
+  urls:
+  - url: https://www.youtube.com/watch?v=L03GgkhBXis
+    start: '0:08.0'
+    end: '0:14.0'
+    note: '''회사 안은 전쟁터, 밖은 지옥''(19초, 드라마 미생 실제 장면, 무자막). 0:08~0:11 검은 재킷 선배가 오 차장에게 조언하고 0:12~0:13 오 차장(이성민)의 반응이
+      나옴.'
+  - url: https://www.youtube.com/watch?v=bC0fx7kn4gk
+    start: null
+    end: null
+    note: 디글 클래식 :Diggle Classic — 드라마 미생 편집 'EP16-08 ※퇴사하고 싶은 사람 시청 필수※'(415초). 해당 대사인지는 확인하지 못했고, 웹툰 대사 밈이 출처라
+      영상 원본은 약함.
+  local: null
+meaning: 힘들어도 회사 밖은 더 험하다는 충고 대사
+explain: 웹툰과 드라마 '미생'에서 직장을 그만두고 사업하겠다는 후배에게 선배가 하는 말이다. 안에서 못 버티면 밖에서는 더 큰 벽을 만난다는 뜻이다. 그만두고 싶다는 사람을 말리거나 스스로 참을
+  때 쓴다.
+meaning_en: '''The office is a battlefield? Outside is hell.'''
+emotion:
+- 현실
+- 체념
+- 공감
+use_when:
+- 알바를 그만두려다 월세 날짜를 확인할 때
+- 휴학하고 쉬겠다는 친구에게 복학생 선배가 조언할 때
+- 퇴사 선언한 동기에게 먼저 나간 선배의 근황을 들려줄 때
+- 기숙사가 불편해 나가려다 자취방 시세를 볼 때
+use_when_en:
+- When you're about to quit your job and remember rent
+- When a returning student warns a friend who wants a gap term
+- When you tell a quitting coworker how the last one is doing
+- When you want out of the dorm until you see room prices
+avoid:
+- 퇴사·취업난을 비웃는 어조
+avoid_en:
+- A tone that sneers at quitting or the tough job market
+swap:
+  keep:
+  - '''회사가 전쟁터라고? 밖은 지옥이야'' 두 줄 구조'
+  change:
+  - '''회사'' 자리(학교·학점·조별과제)'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 사직서를 쓰는 컷에서 화면을 멈추고 이 대사를 자막으로만 천천히 띄운다.
+  example:
+    situation: null
+    text: 학교가 전쟁터라고? 졸업하면 지옥이야
+    situation_en: null
+    text_en: School is a battlefield? After graduation it's hell
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 드라마 장면에는 저작권이 있으니 문구만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 윤태호
+  works:
+  - 미생
+  situations:
+  - 퇴사
+  - 취준
+  - 직장
+  - 현실
+  - 반어
+  see:
+  - 회사원
+  - 사무실
+  topic:
+  - 회사
+  - 드라마
+  - 애니·만화
+  from:
+  - 미생
+  find:
+  - 퇴사 충고
+  - 회사 나가면 더 힘들다
+  - 사업하고 싶다는 후배
+  - 선배의 현실 조언
+  - 취준 현실
+  - 퇴사 말리기
+  - 드라마 명대사
+  - 나가면 지옥
+variants:
+- text: 회사가 전쟁터면 밖은 지옥임?
+  note: '디시 갤 글 제목: 대사를 질문으로 뒤집어 씀'
+  src: https://gall.dcinside.com/board/view/?id=jungsopd&no=1870936
+  best: true
+  text_en: If the company is a battlefield, is outside hell?
+  note_en: 'DC gallery title: the line flipped into a question'
+- text: 밀어낼 때까지 그만두지 마라
+  note: 나무위키 서술상 같은 대사의 뒷줄
+  src: https://namu.wiki/w/%EB%AF%B8%EC%83%9D(%EC%9B%B9%ED%88%B0)/%EC%8B%9C%EC%A6%8C1
+  use: false

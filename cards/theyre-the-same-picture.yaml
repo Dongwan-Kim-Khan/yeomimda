@@ -1,0 +1,144 @@
+id: theyre-the-same-picture
+name:
+  ko: 둘 다 같은 사진입니다
+  en: They're The Same Picture
+aliases:
+- They're the same picture
+- Pam same picture
+- 오피스 같은 사진
+- 다른 그림 찾기 팸
+kind: image
+origin:
+  region: global
+  source: 드라마 The Office 시즌 7 'Search Committee' (2011 방영, 2018 밈화)
+  year: 2018
+  who: Pam Beesly (The Office)
+  line: They're the same picture.
+  look: 위 칸엔 여자가 들고 있는 두 장의 종이(비교 사진/글자 칸), 아래 칸엔 팸이 정면을 보며 말하는 2단 세로형 이미지.
+  verified: web
+  src: https://knowyourmeme.com/memes/theyre-the-same-picture
+  src2: https://imgflip.com/meme/Theyre-The-Same-Picture
+fetch:
+  query:
+  - They're The Same Picture meme template
+  - 둘 다 같은 사진입니다 짤
+  urls:
+  - url: https://imgflip.com/meme/Theyre-The-Same-Picture
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/2za3u1.jpg
+  page: https://imgflip.com/meme/Theyre-The-Same-Picture
+  file: cache/_templates/theyre-the-same-picture.jpg
+  size:
+  - 1363
+  - 1524
+  blank: true
+  animated: false
+  boxes:
+  - name: 비교 대상 A
+    x: 0.12
+    y: 0.08
+    w: 0.3
+    h: 0.22
+    style: dark
+    align: center
+    valign: middle
+  - name: 비교 대상 B
+    x: 0.58
+    y: 0.13
+    w: 0.35
+    h: 0.23
+    style: dark
+    align: center
+    valign: middle
+  caption: null
+  note: 원본 영어 자막이 포함된 표준 빈 틀(두 흰 종이 칸이 비어 있음).
+meaning: 다르다는 둘이 사실 똑같다고 말하는 짤
+explain: 미국 드라마 오피스 시즌7에서 팸이 사진 두 장을 들고 같은 사진이라고 답하는 장면이다. 2018년 무렵부터 밈이 됐다. 이름만 다르고 알맹이는 같은 두 가지를 나란히 놓고 차이가 없다고
+  말할 때 쓴다.
+meaning_en: Saying two 'different' things are exactly the same
+emotion:
+- 냉소
+- 허무
+- 공감
+- 웃김
+use_when:
+- 통신사 새 요금제가 이름만 바뀌고 혜택이 그대로일 때
+- '''과제''가 ''프로젝트''로 이름만 바뀌어 나왔을 때'
+- 엄마의 '알아서 해'와 '마음대로 해'를 나란히 놓고 볼 때
+- 쌍둥이 친구의 셀카 두 장을 두고 구별해 보라고 할 때
+use_when_en:
+- When a new phone plan only changes its name
+- When an 'assignment' comes back renamed a 'project'
+- When mom's two ways of saying 'do what you want' are compared
+- When you're asked to tell twin friends' selfies apart
+avoid: []
+swap:
+  keep:
+  - 위 칸 두 장의 종이 배치
+  - 아래 칸 '같은 사진이다' 자막 위치
+  change:
+  - 위 왼쪽·오른쪽 종이 위 텍스트나 이미지
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 두 가지를 좌우에 한 번에 보여 준 다음 컷에서 정면 얼굴에 '둘 다 같은 사진입니다'를 자막으로 단다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 미국 드라마 The Office 캡처라 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 셋 다 같은 사진입니다.
+  note: 디시 젠레스 존 제로 갤러리 '세 번 보면 죽는짤' 글 본문. 똑같은 짤 세 장을 올리고 붙인 말
+  src: https://gall.dcinside.com/mgallery/board/view/?id=zenless_zone_zero&no=2188301
+  best: true
+  text_en: All three are the same picture.
+  note_en: DC game board post body with the same image three times
+- text: Fast food work / Psychological torture — They're the same picture.
+  note: 'Know Your Meme 예시 갤러리: 두 장에 ''패스트푸드 알바''와 ''정신적 고문''을 넣고 팸이 ''같은 사진''이라고 하는 짤'
+  src: https://knowyourmeme.com/memes/theyre-the-same-picture
+  note_en: 'Know Your Meme gallery: ''fast food job'' = ''mental torture'', same picture'
+- text: CURING MIND-CONTROLLED PARTY MEMBERS / MURDERING MIND-CONTROLLED PARTY MEMBERS
+  note: 'Know Your Meme 예시 갤러리: 게임 파티원 ''치료''와 ''처치''를 같은 사진 취급(아래 THE PARTY)'
+  src: https://knowyourmeme.com/memes/theyre-the-same-picture
+  note_en: 'Know Your Meme gallery: ''heal'' and ''kill'' the party as same picture'
+- text: 같은사진입니다
+  note: 디시 스텔라이브 갤러리 글 제목. 두 그림이 똑같다며 올린 글
+  src: https://gall.dcinside.com/mgallery/board/view/?id=stellive&no=6146690
+  text_en: It's the same picture
+  note_en: DC VTuber board post title comparing two drawings
+labels:
+  see:
+  - 여자
+  - 종이
+  - 두 장
+  topic:
+  - 드라마
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 오피스
+  find:
+  - 같은 거라고 말하는 짤
+  - 다른 듯 똑같다
+  - 비교 짤
+  - 팸 말하는 짤
+  - 똑같은 걸 비교
+  - 같은 사진 짤
+  - 미드 비교 짤
+  - 두 개가 똑같을 때

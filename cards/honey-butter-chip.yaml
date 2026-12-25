@@ -1,0 +1,107 @@
+id: honey-butter-chip
+name:
+  ko: 허니버터칩 대란
+  en: Honey Butter Chip Craze
+aliases:
+- 허니버터칩 품귀
+kind: format
+origin:
+  region: kr
+  source: 해태제과 허니버터칩 (2014년 출시·품귀)
+  year: 2014
+  who: 해태제과
+  line: null
+  look: 편의점·마트에서 과자 한 봉지를 겨우 구해 인증하거나 웃돈에 거래하던 풍경
+  verified: web
+  src: https://www.donga.com/news/Culture/article/all/20141119/67985006/2
+  src2: https://www.hani.co.kr/arti/society/society_general/667272.html
+fetch:
+  query:
+  - 허니버터칩 대란 2014
+  - 허니버터칩 품귀
+  urls: []
+  local: null
+meaning: 과자 하나가 너무 안 구해져 인증과 웃돈 거래가 이어진 현상
+explain: 2014년 해태제과가 내놓은 달고 짭짤한 감자칩이 입소문을 타며 편의점과 마트에서 동났다. 정가의 세 배 넘게 거래되고, 업체가 일부러 물량을 조절한다는 소문까지 돌았다. 신상품이나 한정판이
+  구하기 어려울 때 그 대란에 빗대어 쓴다.
+meaning_en: The 2014 South Korean snack craze where Honey Butter Chips sold out nationwide, sparking reseller markups
+  and proud 'I found one' posts.
+emotion:
+- 호기심
+- 부러움
+- 허탈함
+use_when:
+- 새로 뜬 디저트나 과자가 편의점마다 품절일 때
+- 한정판 굿즈에 웃돈이 붙은 중고 거래 글을 볼 때
+- 어쩌다 재고 하나를 발견해 친구들에게 자랑할 때
+- 유행 먹거리가 몇 달 뒤 흔해졌을 때 옛날을 떠올릴 때
+use_when_en:
+- When a trending snack or dessert is sold out at every convenience store
+- When seeing steep resale markups on limited-edition merch
+- When finding the very last item on a shelf and bragging to friends
+- When recalling past hype once a viral product becomes easy to buy
+avoid:
+- 특정 업체의 사재기나 불법 거래를 사실처럼 단정 짓는 글
+- 브랜드 포장이나 로고를 허락 없이 상업 홍보에 쓰는 일
+avoid_en:
+- Accusing specific stores or brands of hoarding without evidence
+- Using product packaging or logos commercially without permission
+swap:
+  keep:
+  - 없어서 못 구하는 희소성
+  - 구입 인증·비교 비유
+  change:
+  - 요즘 품절 난 먹거리나 굿즈 이름
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 텅 빈 편의점 진열대 사진과 '품절' 자막을 나란히 두면 2014년 느낌의 비유가 한눈에 읽힌다.
+  example:
+    situation: 신상 디저트를 구하려다 편의점 다섯 곳을 허탕 쳤을 때
+    text: 이게 무슨 2026년판 허니버터칩 대란이냐
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2014-11
+risk:
+  level: low
+  note: 사건 이름이나 비유로 쓰는 건 괜찮지만, 과자 포장 사진이나 상표는 권리를 확인해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 허니버터칩
+  situations:
+  - 품절
+  - 인증
+  - 중고 거래
+  - 추억
+  see:
+  - 과자 봉지
+  - 편의점
+  - 빈 진열대
+  topic:
+  - 음식
+  - 쇼핑
+  - 인터넷 문화
+  from:
+  - 허니버터칩
+  find:
+  - 2014년 편의점 과자 품절
+  - 해태 감자칩 웃돈 거래
+  - 단짠 감자칩 원조 대란
+  - 구하기 힘든 유행 과자
+variants:
+- text: 허니버터칩을 안 먹어본 사람은 있어도 한 번만 먹어본 사람은 없다
+  note: 2014년 품귀 당시 온라인에 퍼졌다고 동아일보 기사가 인용한 문구
+  src: https://www.donga.com/news/Culture/article/all/20141119/67985006/2
+  text_en: There are people who've never tried Honey Butter Chips, but no one who's only had them once
+  note_en: Popular online phrase from the 2014 shortage quoted by Dong-A Ilbo

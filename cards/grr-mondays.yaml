@@ -1,0 +1,130 @@
+id: grr-mondays
+name:
+  ko: 그르 먼데이
+  en: null
+aliases:
+- Grr Mondays
+- GrrMondays
+- Grrr Mondays
+- 으르릉 월요일
+- 월요병 인증
+kind: line
+origin:
+  region: kr
+  source: 영화 '19곰 테드 2'(2015) 장면
+  note: 원작 장면은 정자은행에서 사고를 당한 친구 존의 사진을 테드가 페이스북에 올리는 대목이다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/279
+fetch:
+  query:
+  - 그르 먼데이
+  urls:
+  - url: https://www.youtube.com/watch?v=vs9PlRwrs3w
+    start: '0:53.0'
+    end: '0:55.5'
+    note: 영화 테드 장면. 0:53에 테드(곰인형)가 스마트폰을 내려다보며 타이핑하고 영어 자막 'Hashtag "Grr, Mondays."'가 뜸.
+  local: null
+meaning: 망한 월요일 장면에 'Grr Mondays'를 붙이는 월요병 인증
+explain: 영화 '19곰 테드 2'(2015)에서 테드가 친구의 민망한 사진을 올리며 단 해시태그다. 2026년 9월 틱톡에서 이 장면이 다시 뜨며 놀이가 됐다. 으르렁대듯 월요일을 탓하는 말로,
+  월요일부터 일이 꼬였을 때 쓴다.
+meaning_en: Tagging a ruined-Monday photo or clip with 'Grr Mondays', from a scene in Ted 2, to show Monday blues.
+emotion:
+- 월요병
+- 짜증
+use_when:
+- 월요일 아침부터 우산이 뒤집혔을 때
+- 출근길 지하철을 놓치고 커피까지 쏟았을 때
+- 주말이 끝나고 월요일 1교시에 앉아 있을 때
+- 출근해 보니 메일이 수백 통 쌓여 있을 때
+use_when_en:
+- When your umbrella flips inside out on Monday morning
+- When you miss the train and then spill your coffee
+- When you sit in first period right after the weekend
+- When hundreds of emails are waiting at work
+avoid:
+- 영화 장면을 그대로 쓰기(저작권)
+- 원작의 성적·사고 맥락을 모르고 쓰기
+- 월요일이 아닌 날에 쓰기
+avoid_en:
+- Using the movie scene as is (copyright)
+- Using it without knowing the original's sexual and accident context
+- Using it on a day that isn't Monday
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 망가진 현장을 정지 화면 한 장으로 보여 주고 가운데에 '#GrrMondays'만 크게 붙여 2초 안에 끝낸다.
+  example:
+    situation: 월요일 1교시
+    text: Grr Mondays
+    situation_en: Monday first period
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-9
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 테드
+  - 존
+  works:
+  - 19곰 테드 2
+  situations:
+  - 월요병
+  - 월요일
+  - 출근
+  - 짜증
+  - 지연
+  - 메일
+  - 해시태그
+  see:
+  - 곰 인형
+  - 곰
+  topic:
+  - 영화
+  - 날씨·계절
+  - 영어권 밈
+  from:
+  - 19곰 테드
+  find:
+  - 월요일 짜증
+  - 망한 월요일
+  - 월요병 해시태그
+  - 으르릉 월요일
+  - 곰 인형 월요일
+  - 출근하기 싫은 월요일
+  - 월요일 투덜
+  - 테드 월요일
+variants:
+- text: '#GrrMondays 월요일 출근길 🚣'
+  note: 유튜브 쇼츠 제목, 월요일 출근길 영상
+  text_en: '#GrrMondays Monday commute 🚣'
+  note_en: YouTube Shorts title over a Monday commute
+  src: https://www.youtube.com/watch?v=q5uaWNzE-Tw
+  best: true
+- text: grr, mondays 😭✌️
+  note: 유튜브 영상 제목, 월요일 더빙 영상
+  text_en: grr, mondays 😭✌️
+  note_en: YouTube title of a voiceover clip
+  src: https://www.youtube.com/watch?v=h31KuUKDwr0
+- text: Bro did "Grr Mondays!" 🧸💀
+  note: 유튜브 영상 제목, 장면을 따라 한 영상
+  text_en: Bro did "Grr Mondays!" 🧸💀
+  note_en: YouTube title of a reenactment
+  src: https://www.youtube.com/watch?v=3L94dIn0Ssg

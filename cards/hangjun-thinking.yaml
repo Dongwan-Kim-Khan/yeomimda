@@ -1,0 +1,132 @@
+id: hangjun-thinking
+name:
+  ko: 항준적 사고
+  en: null
+aliases:
+- 장항준적 사고
+- OO적 사고
+kind: line
+origin:
+  region: kr
+  source: 장항준 감독의 예능·숏폼 속 화법, 2026년 'OO적 사고' 유행
+  year: 2026
+  who: 장항준
+  line: null
+  look: null
+  verified: web
+  src: https://letter.wepick.kr/post/24411
+fetch:
+  query:
+  - 항준적 사고
+  - 장항준 감독 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=fPfptpJD55c
+    start: '15:46.0'
+    end: '15:55.0'
+    note: '기아(Kia Korea)(공식) — ''항준적 사고 : 리더 장항준은 어떻게 웃으며 결정하는가''(1094초). 15:47에 ''항준적 사고''가 화제라는 말이 나오지만, 밈이 뜬
+      뒤 본인이 다룬 영상이라 최초 출처는 아님.'
+  local: null
+meaning: 남 눈치보다 내 행복을 먼저 챙기는 초긍정 사고방식
+explain: 장항준 감독의 예상 밖 대답들에서 따온 말로 2026년에 퍼졌다. '원영적 사고'처럼 이름에 '적 사고'를 붙인 것으로, 모자란 점은 선선히 인정하고 책임은 슬쩍 넘기며 내 기분을 지킬
+  때 쓴다.
+meaning_en: '''Hangjun-style thinking'': a cheerful my-way mindset that puts your own happiness before what others
+  think.'
+emotion:
+- 뻔뻔함
+- 긍정
+- 여유
+use_when:
+- 팀플 발표를 망치고도 연습을 덜 해서 다행이라고 할 때
+- 알바에서 혼난 일을 가게 문을 나서자마자 잊었을 때
+- 동기들이 다 인턴에 붙었는데 나는 늦잠이 좋다고 할 때
+- 게임에서 지고 팀 운 탓을 하며 당당히 다음 판을 누를 때
+use_when_en:
+- When you bomb a presentation and call it lucky you didn't rehearse more
+- When you forget a scolding the moment you leave your shift
+- When everyone lands internships and you say you love sleeping in
+- When you blame the team and happily queue the next match
+avoid:
+- 실존 인물(장항준 감독)을 조롱하는 용도
+- 유행이 지났는데 요즘 밈처럼 쓰기
+- '''○○적 사고'' 계보 틀 없이 한 줄로 끝내기'
+avoid_en:
+- Mocking the real person (director Jang Hang-jun)
+- Using it as if it were a current trend
+- Ending in one line without the '○○-style thinking' series frame
+swap:
+  keep:
+  - 상황 제시 + 뻔뻔한 반응(반격·인정·남 탓·잊기)
+  change:
+  - 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 지적받는 컷을 먼저 보여 주고, 다음 컷에 태연한 얼굴과 뻔뻔한 대답 한 줄을 2초씩 차례로 띄운다.
+  example:
+    situation: 시험 망쳤는데 맛집 감
+    text: '항준적 사고: 그래도 밥은 맛있다'
+    situation_en: Bombed the exam but went to a good restaurant
+    text_en: 'Hangjun-style thinking: the food''s still good'
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2026-03
+risk:
+  level: mid
+  note: 실존 인물의 이름이 쓰이니, 장항준 감독이 직접 한 말처럼 보이게 합성하지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 장항준(영화감독)
+  works:
+  - 무한도전(출연 장면 이미지)
+  - 왕과 사는 남자(왕사남)
+  situations:
+  - 초긍정
+  - 마이웨이
+  - 자존감
+  - 남 탓
+  - 현실 인정
+  - 뻔뻔함
+  - 멘탈 관리
+  see:
+  - 남자
+  - 감독
+  topic:
+  - 예능
+  - 영화
+  - 말투·대사
+  from:
+  - 무한도전
+  - 왕과 사는 남자
+  find:
+  - 초긍정 마이웨이
+  - 자존감 높은 사고
+  - 내 행복이 우선
+  - 자존심 낮고 자존감 높음
+  - 남 말 신경 안 쓰는 생각
+  - 긍정 회로
+  - 뻔뻔한 자신감
+  - ~적 사고 패턴
+variants:
+- text: 원영적사고 어려우면 항준적사고 하시긔
+  note: 디시 주식갤 글 제목, 악플 잊는 장항준 쇼츠를 붙이며 긍정 마인드 권함
+  src: https://gall.dcinside.com/board/view/?id=divination_new1&no=7730383
+  best: true
+  text_en: If Wonyoung-style thinking is hard, try 항준적 사고 (Hangjun-style thinking)
+  note_en: DC stock gallery title, with a Jang Hang-jun Shorts
+- text: 김연아적 사고 / 장원영적 사고(럭키비키) / 박정민적 사고 / 김동현적 사고
+  note: '위픽레터 2026-03-07: ''OO적 사고'' 계보로 소개된 앞선 유행(각각 별개 밈)'
+  src: https://letter.wepick.kr/post/24411
+  use: false
+- text: 반격하기 / 인정하기 / 남 탓하기 / 잊어버리기
+  note: 장항준 영상 4개의 답변 요지(도전 무시당할 때·현실이 뼈 때릴 때·책임감이 눌러올 때·싫어하는 사람이 있을 때)
+  src: https://letter.wepick.kr/post/24411
+  use: false

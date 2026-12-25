@@ -1,0 +1,111 @@
+id: daedanhamnida-donguihamnida
+name:
+  ko: 대단합니다 동의합니다
+  en: Impressive, I agree
+aliases:
+- 동의합니다 대단합니다
+- 대단하지 않습니다 동의하지 않습니다
+kind: line
+origin:
+  region: kr
+  source: 윤가놈 방송 (축구 중계 해설위원 말투)
+  year: null
+  who: 윤가놈
+  line: 대단합니다. 동의합니다.
+  look: 게임 화면 위로 윤가놈이 엄지를 치켜세운 사진과 '대단합니다 동의합니다' 문구가 함께 뜨는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%9C%A4%EA%B0%80%EB%86%88
+  src2: https://www.youtube.com/watch?v=zez7AcVqzCA
+fetch:
+  query:
+  - 윤가놈 대단합니다 동의합니다
+  urls:
+  - url: https://www.youtube.com/watch?v=zez7AcVqzCA
+    start: '0:03.2'
+    end: '0:05.3'
+    note: 엄지를 든 자기 사진과 '대단합니다 동의합니다' 문구를 띄우며 언급하는 장면
+  local: null
+meaning: 할 말이 없거나 민감할 때 영혼 없이 맞장구치는 말투
+explain: 스트리머 윤가놈이 축구 중계를 보다 한 해설위원이 '대단합니다', '동의합니다' 두 마디만 반복하는 걸 보고 따라 쓰면서 퍼졌다. 반대 표현 '대단하지 않습니다. 동의하지 않습니다.'로도
+  바꿔 쓴다. 황당해 대답할 말이 없거나 민감한 주제를 적당히 넘길 때 쓴다.
+meaning_en: Picked up by streamer Yunganom from a soccer commentator who only repeated those two lines; used as
+  a deadpan, safe reply when speechless or dodging a spicy topic.
+emotion:
+- 어이없음
+- 회피
+- 웃김
+use_when:
+- 단톡방에서 논쟁이 붙어 끼어들기 싫을 때 짧게 답하고 빠질 때
+- 친구가 말이 안 되는 자기합리화를 진지하게 늘어놓을 때
+- 회의 중 상사의 길어진 훈화 말씀에 영혼 없이 고개를 끄덕일 때
+- 연인이 엉뚱한 퀴즈를 내놓고 정답이라고 우길 때
+use_when_en:
+- When a debate breaks out in the group chat and you want to stay neutral
+- When a friend seriously explains an absurd piece of self-justification
+- When you nod blankly through a long meeting lecture from your boss
+- When your partner makes up a nonsense trivia answer and insists it's right
+avoid:
+- 진지한 사과나 중요한 업무 합의에 성의 없어 보이는 답변
+- 실제 피해 호소를 조롱하듯 받아치는 상황
+avoid_en:
+- Serious apologies or critical work sign-offs where sincerity matters
+- Brushing off someone sharing genuine harm or distress
+swap:
+  keep:
+  - 대단합니다 + 동의합니다 건조한 2연타 말투
+  change:
+  - 긍정 대신 '않습니다'를 붙인 반대 표현
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 0:03.5 부근 엄지 척 장면을 2초만 컷으로 넣고 무미건조한 톤으로 마무리한다.
+  example:
+    situation: 친구가 10만원짜리 굿즈를 '투자'라고 우길 때
+    text: 대단합니다. 동의합니다.
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 말투만 빌려 쓰면 부담이 적지만, 방송 영상 클립은 스트리머에게 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 윤가놈
+  works: []
+  situations:
+  - 할 말 없음
+  - 민감한 주제
+  - 영혼 없는 대답
+  - 반어
+  see:
+  - 엄지 척
+  - 안경 쓴 스트리머
+  - 팝업 창
+  topic:
+  - 유튜버·스트리머
+  - 게임
+  - 말투·대사
+  from:
+  - 윤가놈
+  - 치지직
+  find:
+  - 영혼 없는 동의 밈
+  - 해설위원 따라한 스트리머
+  - 민감한 주제 회피 드립
+  - 엄지 들고 동의합니다
+variants:
+- text: 대단하지 않습니다. 동의하지 않습니다.
+  note: 반대 변형 표현
+  src: https://namu.wiki/w/%EC%9C%A4%EA%B0%80%EB%86%88
+  text_en: Not impressive. I disagree.
+  note_en: Opposite variation

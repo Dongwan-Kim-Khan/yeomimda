@@ -1,0 +1,110 @@
+id: hanshin-33-4
+name:
+  ko: 33-4
+  en: 33-4 (Hanshin Tigers Japan Series)
+aliases:
+- 33대4
+- 33対4
+kind: line
+origin:
+  region: global
+  source: 2005년 일본시리즈 (치바 롯데 마린즈 vs 한신 타이거스)
+  year: 2005
+  who: (특정 인물 없음)
+  line: 33-4
+  look: 네 경기 합계 스코어 33대 4라는 숫자만 툭 던져 놓고 상대를 놀리는 텍스트 밈
+  verified: web
+  src: https://namu.wiki/w/33-4
+  src2: https://wikiwiki.jp/livejupiter/33-4
+fetch:
+  query:
+  - 33-4 한신
+  - 33-4 밈
+  - なんでや 阪神関係ないやろ
+  urls: []
+  local: null
+meaning: 압도적 참패를 놀리거나 숫자 334를 보면 엮어 드립치는 야구 밈
+explain: 2005년 일본시리즈에서 한신 타이거스가 치바 롯데 마린즈에 4연패하며 남긴 합계 점수 33대 4에서 나왔다. 2010년 일본시리즈 중계가 이 기록을 다시 꺼내면서 일본 커뮤니티에서 크게
+  퍼졌다. 대패를 놀리거나 숫자 33과 4를 억지로 엮을 때 쓴다.
+meaning_en: The lopsided 33-4 aggregate score from the 2005 Japan Series where Chiba Lotte swept Hanshin, used to
+  tease crushing defeats or whenever the numbers 33 and 4 appear.
+emotion:
+- 조롱
+- 황당함
+- 웃김
+- 추억
+use_when:
+- 야구나 게임 토너먼트에서 한 팀이 일방적으로 완패했을 때
+- 시간이 3시 34분이거나 타율·점수에 334가 보일 때 드립칠 때
+- 우승 후보라며 큰소리치던 친구가 내기에서 처참하게 졌을 때
+- 상관없는 대화에서 갑자기 옛날 흑역사를 끌고 와 놀릴 때
+use_when_en:
+- Teasing a completely one-sided sweep in baseball or gaming tournaments
+- Cracking a joke whenever the clock hits 3:34 or 334 appears in stats
+- Roasting a friend who boasted about winning and got crushed in a bet
+- Randomly dragging up an old embarrassing moment in an unrelated chat
+avoid:
+- 야구 팬끼리 실제로 감정이 상해 싸우는 상황
+- 경기 결과와 무관한 선수·관중 개인 비난
+avoid_en:
+- Heated real arguments between sports fans
+- Personal attacks against individual players or spectators
+swap:
+  keep:
+  - '''33-4''라는 숫자 표기'
+  - 전혀 상관없는 맥락에서 뜬금없이 소환하는 느낌
+  change:
+  - 엮어 놀릴 숫자 조합(3시 34분, 타율 0.334 등)
+  - 흑역사의 주인공
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 경기 점수판 그래픽이나 시계 숫자 3:34를 잠깐 비추며 효과음을 넣으면 야구 팬들이 바로 웃는다.
+  example:
+    situation: 시계가 3:34를 가리킬 때
+    text: 33-4
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2010-10
+risk:
+  level: low
+  note: 경기 합계 숫자만 쓰는 말뿐인 밈이라 저작권 부담이 적어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 2005년 일본시리즈
+  situations:
+  - 야구
+  - 완패
+  - 숫자 드립
+  - 흑역사
+  see:
+  - 스코어보드
+  - 33-4 숫자
+  topic:
+  - 스포츠
+  - 영어권 밈
+  - 말투·대사
+  - 일본 밈
+  from:
+  - 2005년 일본시리즈
+  find:
+  - 한신 타이거스 흑역사 점수
+  - 지바 롯데 한신 4연승 합계 점수
+  - 3시 34분 야구 드립
+  - 왜 한신 관계 없잖아
+variants:
+- text: なんでや！阪神関係ないやろ！
+  note: 일본 야구 커뮤니티에서 33-4 드립에 짝으로 다는 고정 댓글
+  src: https://wikiwiki.jp/livejupiter/33-4
+  text_en: Why? That has nothing to do with Hanshin!
+  note_en: The standard Japanese baseball forum reply paired with any 33-4 joke

@@ -1,0 +1,182 @@
+id: sixty-seven
+name:
+  ko: '67'
+  en: Six Seven
+aliases:
+- 식스 세븐
+- 67 Kid
+- 6-7
+- Six-Seven
+- 67 SONG
+kind: line
+origin:
+  region: global
+  source: Skrilla - Doot Doot (6 7) 가사 / 농구 영상 밈
+  year: 2025
+  who: Skrilla / 라멜로 볼 편집 / 67 Kid
+  line: null
+  look: 숫자 6과 7을 말하며 두 손바닥을 위아래로 번갈아 흔든다
+  verified: checked
+  src: https://namu.wiki/w/6-7
+fetch:
+  query:
+  - 67 meme
+  - six seven meme
+  - 67 kid
+  urls:
+  - url: https://www.youtube.com/watch?v=XEFZ30Cvdnc
+    start: '0:10.0'
+    end: '0:13.0'
+    note: 농구장 관중석에서 원본 '67 Kid'가 양손을 위아래로 흔들며 카메라를 향해 외치는 대표 장면(0:10 손동작, 0:12 클로즈업 확인. 0:19~0:21에도 반복).
+  local: null
+meaning: 맥락 없이 '식스 세븐'을 외치는 유행어
+explain: Skrilla의 곡 'Doot Doot (6 7)'이 농구 영상에 쓰이며 2025년에 퍼졌고, '67'을 외치는 소년 영상으로 더 커졌다. 뜻 없이 외치는 말이라 질려 하는 사람도 많다.
+  숫자 6과 7이 보이는 순간 장난칠 때 쓴다.
+meaning_en: '''Six seven'': a meaningless shout that spread from a Skrilla song, basketball edits and the ''67 Kid''.'
+emotion:
+- 뇌절
+- 장난
+- 의미없음
+use_when:
+- 교수님이 교재 67쪽을 펴라고 하자 뒷자리가 술렁일 때
+- 편의점 결제 금액이 딱 6,700원이 찍혔을 때
+- 과외 학생이 문제 번호 6번과 7번에서 손바닥을 흔들 때
+- 버스 도착 안내에 6분과 7분이 나란히 뜰 때
+use_when_en:
+- When the professor says page 67 and the back row stirs
+- When your total at the store is exactly 6,700 won
+- When your tutee waves their palms at questions 6 and 7
+- When the bus sign shows 6 and 7 minutes side by side
+avoid:
+- 아이를 놀리는 쪽으로 쓰기
+- 뇌절 밈이라 한 영상에서 반복해 남발하기
+- 맥락 있는 설명처럼 쓰기(맥락 없음이 핵심)
+avoid_en:
+- Using it to tease children
+- Repeating it over and over in one video (it gets old fast)
+- Using it as if it had a meaning (having no context is the point)
+swap:
+  keep:
+  - Six Seven라고 말하는 맥락 없음
+  change:
+  - 숫자가 나오는 자리
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 1.5초. 숫자 6·7이 나오는 순간 박에 한 번만 얹는다. 무음.
+  example:
+    situation: 점수가 67점
+    text: 6 7
+    situation_en: The score is 67
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-01
+risk:
+  level: mid
+  note: 곡과 농구 영상 원본에는 음원 권리가 있어요. 반감이 큰 밈이라 남발하면 욕먹을 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Skrilla
+  - 라멜로 볼
+  - Cam Wilder
+  - 67 Kid
+  - Lil Godd
+  - Blizzy Boi
+  - 앙투안 그리즈만
+  - 카세미루
+  - 레오 14세 교황
+  - 키어 스타머
+  works:
+  - Doot Doot (6 7)
+  - What Did 6 Say To 7? (팟캐스트)
+  - 브레인롯 훔치기
+  - 포트나이트(67 이모트)
+  - 클래시 로얄
+  - 브롤스타즈
+  - 사우스 파크 시즌 28
+  - '레고 스타워즈: 스카이워커 사가'
+  - Dictionary.com 올해의 단어
+  situations:
+  - 맥락 없는 외침
+  - 뇌절
+  - 어린이 유행어
+  - 농구
+  - 숫자 드립
+  - 교실
+  - 브레인롯
+  - 골 세리머니
+  see:
+  - 손
+  topic:
+  - 인터넷 문화
+  - 영어권 밈
+  - 줄임말·신조어
+  find:
+  - 식스 세븐
+  - 손바닥 흔드는 동작
+  - 의미 없는 유행어
+  - 어린이 유행어
+  - 농구 영상 밈
+  - 숫자 외치기
+  - 브레인롯
+variants:
+- text: 민주 식스세븐 왤캐 좋아해 ㅋㅋㅋㅋㅋ
+  note: 디시 걸그룹 갤러리 글 제목. 아이돌이 방송에서 계속 '식스 세븐'을 하는 걸 보고
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kpopgirlgroup&no=2411869
+  best: true
+  text_en: Why does Minju like 'six seven' so much lol
+  note_en: 'DC girl-group gallery title: an idol keeps saying it on a show'
+- text: Ronaldo x 67 Kid😂
+  note: 축구 선수 영상에 67 소년을 합친 쇼츠 제목
+  src: https://www.youtube.com/watch?v=q49LrsMG86A
+  note_en: 'Shorts title: 67 kid merged into a footballer clip'
+- text: 67 Kid ("AYYYY! SIX SEVEN!" 외치는 소년)
+  note: 2025-03 Cam Wilder 영상(AAU 팀) 13분 27초에 나온 중학생이 67을 외치며 폭발
+  src: https://namu.wiki/w/6-7
+  use: false
+- text: SCP-067
+  note: 틱톡에서 67 Kid를 아날로그 호러풍으로 왜곡한 영상을 이렇게 부름
+  src: https://namu.wiki/w/6-7
+  use: false
+- text: Mangos = 6글자, Mustard = 7글자 → 67이 보이면 영상이 폭주
+  note: Mangos·Mustard 브레인롯 밈과 67을 엮은 숏폼 전개
+  src: https://namu.wiki/w/6-7
+  use: false
+- text: 교사가 1 2 3 4 5를 외치면 학생들이 6 7을 외침
+  note: 산만한 학생 집중시키는 방법
+  src: https://namu.wiki/w/6-7
+  use: false
+- text: 인앤아웃 "Number 6 7" 호출
+  note: 경품 번호 67이 뽑히자 직원이 외쳐 아수라장이 됨
+  src: https://namu.wiki/w/6-7
+  use: false
+- text: 68 Kid / 69 Kid, '멍청한 숫자 사이에 정상인 68'
+  note: 67·69 사이에 낀 68 드립
+  src: https://namu.wiki/w/6-7
+  use: false
+- text: 6×7=42, 현재 2026년 + 41년 = 2067년
+  note: 41 밈과 엮은 숫자 드립
+  src: https://namu.wiki/w/6-7
+  use: false
+- text: How to say 67 in (언어) — 베트남어 '사우 바이'
+  note: Sybau 밈과 발음이 비슷해 인기
+  src: https://namu.wiki/w/6-7
+  use: false
+- text: Lisa always doing the viral 67 MEME 😅🔥
+  note: 아이돌 리사가 67 손동작 하는 쇼츠 제목
+  src: https://www.youtube.com/watch?v=qInjZqk90-M
+  note_en: 'Shorts title: idol Lisa doing the 67 hand gesture'
+- text: 학교 에서 67이 나오면 생기는 일 2
+  note: 유튜브 쇼츠 제목. 교실에서 67이 나오면 다 같이 외치는 상황극
+  src: https://www.youtube.com/shorts/wqGiwxvbeZU
+  text_en: What happens when 67 comes up at school 2
+  note_en: 'YouTube Shorts skit: the whole class shouts when 67 comes up'

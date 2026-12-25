@@ -1,0 +1,145 @@
+id: yarsong
+name:
+  ko: 야르송
+  en: null
+aliases:
+- 야르송 수능금지곡
+- 야르한 아침이다
+- 야르렁 일어나라
+- 알라미 리믹스
+- 야르송 커버 챌린지
+kind: sound
+origin:
+  region: kr
+  source: 유튜브 크리에이터 유괴된돌고래 '야르송 (수능금지곡)'(2026-04-19)
+  note: 틱톡커 오리의 음악노트가 로블록스 오리 캐릭터와 결합, 알라미(알람 앱) 공식 협업.
+  year: 2026
+  who: 유괴된돌고래
+  line: 야르한 발걸음과 야르한 아침이다 (알라미 편곡) / 야르렁 일어나라
+  look: 로블록스 오리가 풀밭을 달려가는 짧은 영상. 알람 앱 알라미의 영상 알람으로도 나옴
+  verified: web
+  src: https://namu.wiki/w/%EC%95%BC%EB%A5%B4%EC%86%A1
+fetch:
+  query:
+  - 야르송 수능금지곡 유괴된돌고래
+  - 야르송 알라미
+  urls:
+  - url: https://www.youtube.com/watch?v=DaApjwBlArY
+    start: '0:00.0'
+    end: null
+    note: 유괴된돌고래(공식) — 원곡 공식 영상 44초 전체. 알라미 편곡 c2AbasThk3A, 오리의 음악노트 0mjkcLNMluQ(2026-04-30).
+  - url: https://www.youtube.com/watch?v=0mjkcLNMluQ
+    start: null
+    end: null
+    note: 나무위키 문서에 박힌 영상, 원본인지 미확인
+  local: null
+meaning: '''야르''를 되풀이해 귀에 박히는 노래'
+explain: 2026년 4월 유튜버 '유괴된돌고래'가 올린 노래다. 빠르게 편집한 버전이 로블록스 오리 영상과 함께 퍼졌고 알람 앱 알라미와 협업도 했다. 아침에 깨우거나 신나는 하루를 시작하는 장면에
+  깔 때 쓴다.
+meaning_en: A catchy song repeating 'yareu', spread through sped-up edits and an alarm-app collaboration.
+emotion:
+- 중독
+- 신남
+- 병맛
+use_when:
+- 안 일어나는 룸메 귀 옆에서 알람으로 틀어 줄 때
+- 개강 첫날 무거운 몸을 억지로 일으키는 장면을 찍을 때
+- 월급날 아침 평소와 달리 벌떡 일어날 때
+- 강아지가 새벽부터 뛰어다니며 온 식구를 깨울 때
+use_when_en:
+- When you blast it beside a roommate who won't get up
+- When you film dragging yourself up on the first day of term
+- When you spring out of bed on payday
+- When the dog zooms around at dawn and wakes everyone
+avoid:
+- 상업 영상에 쓰기(원곡·편곡 저작권)
+- 가사를 자막에 옮겨 적기
+- 학교·공모전 제출 영상
+avoid_en:
+- Using it in commercial videos (song and arrangement copyright)
+- Copying the lyrics into captions
+- School or contest videos
+swap:
+  keep:
+  - '''야르'' 반복 멜로디'
+  change:
+  - 가사 변형(야르한 ○○이다)
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 아침 알람·등교 컷에 '야르' 반복 멜로디를 첫 박에 맞춘다. 원음 -12~-6dB. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-04
+risk:
+  level: mid
+  note: 유괴된돌고래의 원곡과 알라미 편곡에 저작권이 있어요. 상업 영상에 쓰기 전에 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 유괴된돌고래
+  - 오리의 음악노트(틱톡커)
+  works:
+  - 야르송 (수능금지곡)
+  - 알라미(알람 앱) 공식 협업
+  - 로블록스 오리 캐릭터 영상
+  situations:
+  - 아침
+  - 알람
+  - 기상
+  - 개학
+  - 수능
+  - 중독성
+  - 틱톡
+  - 로블록스
+  see:
+  - 오리
+  - 풀숲
+  - 로블록스 캐릭터
+  topic:
+  - 노래
+  - 틱톡 챌린지
+  - 게임
+  from:
+  - 로블록스
+  find:
+  - 야르 반복 노래
+  - 오리 캐릭터 영상
+  - 알람 노래
+  - 개학 노래
+  - 중독성 반복 노래
+  - 풀숲 뛰는 오리
+  - 2배속 노래
+  - 귀에 박히는 소리
+variants:
+- text: 야르렁 일어나라
+  note: 가사 변형. 알람·후기 영상에 쓰임
+  src: https://namu.wiki/w/%EC%95%BC%EB%A5%B4%EC%86%A1
+  best: true
+  text_en: 야르렁 (a 'yar' twist on 'quick'), wake up
+  note_en: Lyric variant, used in alarm and review videos
+- text: 야르한 아침이다
+  note: 가사 변형(알라미 편곡 관련)
+  src: https://namu.wiki/w/%EC%95%BC%EB%A5%B4%EC%86%A1
+  text_en: It's a 야르 (yay) morning
+  note_en: Lyric variant (related to the Alarmy arrangement)
+- text: 개학 버전
+  note: 2차 창작
+  src: https://namu.wiki/w/%EC%95%BC%EB%A5%B4%EC%86%A1
+  use: false
+- text: 2배속 버전
+  note: 2차 창작
+  src: https://namu.wiki/w/%EC%95%BC%EB%A5%B4%EC%86%A1
+  use: false
+- text: 알라미 야르송 커버 챌린지
+  note: 2026-06-26 알라미 공식 블로그가 시작
+  src: https://namu.wiki/w/%EC%95%BC%EB%A5%B4%EC%86%A1
+  use: false

@@ -1,0 +1,115 @@
+id: seonmandu
+name:
+  ko: 선만두
+  en: Sunmandu
+aliases:
+- 선만두 하면 어떡해
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC) PD 특공대 특집
+  year: null
+  who: 박명수
+  line: 내가 먼저 먹어야 될 거 아냐?! 아, 죄송합니다. … 선만(두) 하면 어떡해, 선만두?
+  look: 다 같이 냉면을 먹던 중 스태프가 먼저 만두를 먹자 호통, 식당 손님들도 웃음
+  verified: checked
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%20%EC%96%B4%EB%A1%9D
+fetch:
+  query:
+  - 박명수 선만두 PD특공대
+  urls:
+  - url: https://www.youtube.com/watch?v=c9I175HTDOs
+    start: '12:42.8'
+    end: '12:46.5'
+    note: 오분순삭(공식) — 무한도전 PD특공대(2008-10-04) 냉면집 만두 사건. 자막으로 '선만두, 버릇 나빠져. 선만두래.'가 나옴.
+  local: null
+meaning: 선(先)만(두) 말장난 호통
+explain: 〈무한도전〉에서 박명수가 냉면을 먹던 중 스태프가 먼저 만두를 먹자 '선만(두) 하면 어떡해, 선만두?' 하고 호통친 말장난. 먼저 먹은 사람에게 장난으로 호통칠 때 쓴다.
+meaning_en: 'Pun scolding someone who ate first: ''seon'' (first) + ''mandu'' (dumplings).'
+emotion:
+- 호통
+- 웃음
+use_when:
+- 먼저 먹은 사람에게 호통
+- 내 몫 케이크를 누가 먼저 잘라 먹었을 때
+- 치킨이 오자마자 친구가 다리부터 집어 갈 때
+- 생일 주인공이 아닌데 첫 조각을 가져간 사람을 볼 때
+use_when_en:
+- Scolding someone who started eating first
+- When someone cuts into your slice of cake before you
+- When a friend grabs the drumstick as soon as the chicken arrives
+- When someone who isn't the birthday person takes the first slice
+avoid:
+- 방송 원본을 길게 쓰기(MBC 저작권)
+- 진짜 식당·스태프를 겨냥한 호통으로 쓰기
+- '''선만두'' 말장난 낙차 없이 호통만 쓰기'
+avoid_en:
+- Using the original TV footage for long (MBC copyright)
+- Using it as a real scolding aimed at a restaurant or staff
+- Just shouting, without the 'seonmandu' pun twist
+swap:
+  keep:
+  - 호통 억양
+  change:
+  - 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 먼저 먹은 사람에게 호통치는 컷에 호통 억양을 원음으로 짧게 인용하고 말장난 대사를 박에 맞춘다. 방송 원본은 2.5초를 넘기지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 장면이라 저작권은 방송사와 제작사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 박명수
+  - 제영재 PD
+  works:
+  - 무한도전
+  - 무한도전 PD 특공대 특집
+  situations:
+  - 먹는 순서
+  - 선후배
+  - 호통
+  - 말장난
+  - 냉면
+  - 새치기
+  - 회식
+  see:
+  - 냉면
+  - 만두
+  - 아저씨
+  topic:
+  - 예능
+  - 음식
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 만두 먼저 먹었다고 호통
+  - 식당 호통
+  - 먼저 먹으면 안 돼
+  - 말장난 호통
+  - 냉면집
+  - 선 먹은 사람
+  - 스태프 혼내기
+variants:
+- text: 선만두도 아니고 선스냅은 뭐냐?
+  note: '디시 마블스냅 갤 글 제목(2022-12): 게임에서 먼저 스냅한 상황에 빗댐'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=marvelsnap&no=169876
+  best: true
+  text_en: Not even 선만두 (eating the dumplings first), what's a 'first snap'?
+  note_en: DC Marvel Snap title (2022-12), about snapping first

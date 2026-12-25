@@ -1,0 +1,103 @@
+id: manhwa-geojuk
+name:
+  ko: 만화거죽
+  en: Cartoon skin (VTuber avatar nickname)
+aliases:
+- 만화거죽
+- 맘카페 버튜버
+kind: line
+origin:
+  region: kr
+  source: 경기도 오산시 맘카페 오행공 '스텔라이브는 누굴까요?' 댓글 (2025-09-25)
+  year: 2025
+  who: 맘카페 댓글 작성자
+  line: 만화거죽
+  look: 비하 의도 없이 순수하게 직관적으로 표현한 4글자 단어. 버튜버·2D 아바타를 부르는 웃긴 별명으로 소비됨.
+  verified: web
+  src: https://namu.wiki/w/%EB%A7%8C%ED%99%94%EA%B1%B0%EC%A3%BD
+  src2: https://bbs.ruliweb.com/community/board/300143/read/72435322
+fetch:
+  query:
+  - 만화거죽 맘카페
+  - 스텔라이브 만화거죽
+  urls: []
+  local: null
+meaning: 버튜버의 아바타를 부르는 우스개 별명
+explain: 2025년 9월 오산의 한 맘카페에서 '스텔라이브는 누굴까요?'라는 글에 달린 설명 댓글에서 나왔다. 2D 아바타를 쓰고 방송한다는 것을 네 글자로 옮긴 표현이라 화제가 됐다. 버튜버를
+  어른 눈높이로 웃기게 설명할 때 쓴다.
+meaning_en: '''Cartoon skin'': a joking name for a VTuber''s avatar, born from a comment on a local moms'' forum.'
+emotion:
+- 웃김
+- 신박함
+- 황당
+use_when:
+- 명절에 할머니가 화면 속 캐릭터가 사람이냐고 물으실 때
+- 부모님께 동생이 보는 방송의 정체를 네 글자로 설명할 때
+- 친구가 캠 방송 대신 2D 아바타를 쓰고 나타났을 때
+- 화상 수업에 누가 캐릭터 필터를 켠 채로 들어왔을 때
+use_when_en:
+- When grandma asks if the character on screen is a person
+- When you explain your sibling's favorite stream to your parents
+- When a friend streams with a 2D avatar instead of a webcam
+- When someone joins online class with a character filter on
+avoid: []
+swap:
+  keep:
+  - '''만화거죽'' 4글자 그대로'
+  change:
+  - 지칭 대상(아바타, 캐릭터 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 아바타가 말하는 컷에 어른의 질문을 먼저 띄우고, 답으로 네 글자를 크게 박는다.
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2025-09
+risk:
+  level: low
+  note: 일부 버튜버 팬덤에서는 조롱으로 들릴 수 있으니 악의적으로 깎아내리는 맥락은 피하세요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 만화거죽
+  note: 2025-09-25 오산 맘카페 오행공 '스텔라이브는 누굴까요?' 댓글에서 탄생.
+  src: https://namu.wiki/w/%EB%A7%8C%ED%99%94%EA%B1%B0%EC%A3%BD
+  use: false
+- text: 버튜버 아바타 새로운 별명 생겼다 — 만화거죽
+  note: 루리웹 유머 게시판 확산 사례.
+  src: https://bbs.ruliweb.com/community/board/300143/read/72435322
+  best: true
+  text_en: 'VTuber avatars got a new nickname: 만화거죽 (cartoon skin)'
+  note_en: spread via the Ruliweb humor board
+- text: 맘카페에 올라온 버튜버.jpg — 만화거죽
+  note: 개드립 확산 사례.
+  src: https://www.dogdrip.net/660678455
+  text_en: 'A VTuber posted on a moms'' forum.jpg: 만화거죽 (cartoon skin)'
+  note_en: A case that spread on the site Gaedrip
+labels:
+  see:
+  - 아바타
+  - 캐릭터
+  topic:
+  - 유튜버·스트리머
+  - 인터넷 문화
+  - 줄임말·신조어
+  from:
+  - 스텔라이브
+  find:
+  - 버튜버 별명
+  - 2D 아바타 부르는 말
+  - 맘카페 댓글
+  - 가상 유튜버
+  - 만화 껍질 사람
+  - 웃긴 직관 표현
+  - 아바타 쓴 방송인
+  - 버튜버 놀림 아닌 별명

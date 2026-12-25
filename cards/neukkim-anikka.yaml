@@ -1,0 +1,120 @@
+id: neukkim-anikka
+name:
+  ko: 느낌 아니까
+  en: I know the vibe (Neukkim anikka)
+aliases:
+- 느낌 아니까~
+- 김지민 느낌 아니까
+- 뿜 엔터테인먼트 느낌 아니까
+- 제가 할게요 느낌 아니까
+kind: scene
+origin:
+  region: kr
+  source: 개그콘서트 (KBS) 코너 '뿜 엔터테인먼트'
+  year: 2013
+  who: 김지민(연기파 배우 역)
+  line: 느낌 아니까~
+  look: 호피 무늬 옷을 입은 김지민이 대본을 들고 고개를 살짝 기울이며 자신만만하게 미소 짓는 얼굴
+  verified: checked
+  src: https://namu.wiki/w/%EB%BF%9C%20%EC%97%94%ED%84%B0%ED%85%8C%EC%9D%B8%EB%A8%BC%ED%8A%B8
+  src2: https://news.jtbc.co.kr/article/NB10322972
+fetch:
+  query:
+  - 개그콘서트 뿜엔터테인먼트 김지민 느낌 아니까
+  - 제가 할게요 느낌 아니까
+  urls:
+  - url: https://www.youtube.com/watch?v=tY6GH0w45bY
+    start: '1:52.4'
+    end: '1:56.1'
+    note: 'KBS COMEDY: 크큭티비 — 대본을 든 김지민이 고개를 기울이며 ''느낌 아니까, 해 봐서 잘 살릴 수 있어요''라고 말하는 장면'
+  local: null
+meaning: 어설픈 경험이나 근거 없는 자신감으로 '척하면 안다'며 나설 때
+explain: 2013년 KBS 〈개그콘서트〉 코너 〈뿜 엔터테인먼트〉에서 허세 넘치는 배우 역 김지민이 황당한 장면을 자처하며 내뱉던 유행어다. '해 봐서 잘 살릴 수 있어요'와 이어지며 별것 아닌
+  경험에 전문가인 척하는 웃음을 만들었다. 은근한 셀프 디스나 능청스러운 자신감을 드러낼 때 쓴다.
+meaning_en: A smug 'I know the vibe' from Gag Concert's Ppoom Entertainment, used when sarcastically volunteering
+  or bragging about dubious life experience.
+emotion:
+- 자신감
+- 능청
+- 허세
+- 웃김
+use_when:
+- 야식 라면 물 맞추기나 배달 메뉴 고르기를 전담하겠다고 나설 때
+- 연애 실패 경험이 많은 친구가 오히려 연애 상담을 자처할 때
+- 시험 벼락치기 팁을 알려 주며 스스로 전문가인 척할 때
+- 사진 구도 잡아 주겠다며 친구 카메라를 뺏어 들 때
+use_when_en:
+- When taking charge of cooking instant ramen or picking delivery food
+- When a friend with bad dating luck volunteers as a relationship guru
+- When sharing last-minute cramming tips like a seasoned pro
+- When grabbing a friend's phone claiming you know the best photo angle
+avoid:
+- 전문 자격이나 실제 안전 책임이 필요한 설명
+- 상업 광고나 공모전에 방송 화면을 허락 없이 쓰기
+avoid_en:
+- Contexts requiring genuine expertise or safety credentials
+- Using the broadcast clip in ads or contests without permission
+swap:
+  keep:
+  - 가볍게 흘리며 끝을 낮추는 '느낌 아니까~' 톤
+  - 대본을 든 채 살짝 웃는 표정
+  change:
+  - 잘 안다고 우기는 분야나 행동
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 직전에 허술한 자신감을 보여 준 뒤 1.5~3.7초만 딱 붙인다. 앞의 '이건 제가 할게요'부터 쓰려면 1:49.0부터 길게 잡아도 좋다.
+  example:
+    situation: 야간 편의점 조합 레시피를 내가 짜겠다고 나설 때
+    text: 이건 제가 할게요. 느낌 아니까~
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2013'
+risk:
+  level: high
+  note: KBS 예능 방송 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 김지민
+  - 김원효
+  works:
+  - 개그콘서트
+  - 뿜 엔터테인먼트
+  situations:
+  - 능청스러운 자신감
+  - 셀프 디스
+  - 자원하기
+  - 허세
+  see:
+  - 호피 무늬
+  - 대본
+  - 여자
+  - 자신만만한 미소
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - 개그콘서트
+  find:
+  - 김지민 대본 유행어
+  - 느낌 아니까 원본
+  - 뿜엔터 김지민
+  - 자신감 셀프디스 짤
+  - 해봐서 잘 살릴 수 있어요
+variants:
+- text: 제가 할게요, 느낌 아니까~
+  note: 크큭티비 공식 업로드 제목에 쓰인 대표 문장
+  src: https://www.youtube.com/watch?v=tY6GH0w45bY
+  text_en: I'll take it, I know the vibe~
+  note_en: Official KBS Comedy upload title pairing the setup and catchphrase

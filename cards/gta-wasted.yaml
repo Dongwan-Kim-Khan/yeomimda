@@ -1,0 +1,136 @@
+id: gta-wasted
+name:
+  ko: WASTED
+  en: Wasted
+aliases:
+- GTA 사망 화면
+- 병원은 리스폰 장소가 아니다
+kind: scene
+origin:
+  region: global
+  source: Grand Theft Auto 시리즈 사망 화면
+  year: null
+  who: null
+  line: WASTED
+  look: 화면이 흑백으로 바뀌고 가운데 빨간 큼직한 WASTED 글자
+  verified: checked
+  src: https://namu.wiki/w/Wasted
+fetch:
+  query:
+  - GTA wasted screen meme
+  - GTA 5 wasted
+  urls:
+  - url: https://www.youtube.com/watch?v=fJ4EcOnGDA8
+    start: '0:15.5'
+    end: '0:21.0'
+    note: Rockstar 공식 영상은 아님. 'Grand Theft Auto V - Busted & Wasted & Mission Failed - Old & New'(44초, VivaVideo
+      워터마크, 저화질).
+  - url: https://media.giphy.com/media/RLi2oeVZiVkE8/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Wasted GIF'
+  local: null
+meaning: 플레이어가 죽었을 때 나오는 문구. 쓰러졌을 때 쓰는 밈
+explain: 게임 GTA 시리즈에서 플레이어가 죽으면 화면이 흑백이 되고 빨간 큰 글씨 'WASTED'가 뜬다. 큰 실수 직후나 쓰러지는 장면에 붙인다.
+meaning_en: GTA's 'WASTED' screen when the player dies — used when someone collapses or fails.
+emotion:
+- 망함
+- 사망
+- 쓰러짐
+use_when:
+- 큰 사고·실수 직후 컷
+- 피곤해 쓰러지는 장면
+- 밤새 놀다가 아침 수업에서 책상에 엎어졌을 때
+- 마지막 게임 라운드에서 허무하게 죽었을 때
+- 공들인 발표 자료를 저장 못 하고 날려 버렸을 때
+use_when_en:
+- Right after a big accident or mistake
+- Collapsing from exhaustion
+- When you collapse onto the desk in morning class after a night out
+- When you die pointlessly in the last round of a game
+- When you lose your carefully built slides before saving
+avoid:
+- 게임 UI 원본 화면을 그대로 쓰기(락스타)
+- 진짜 사망·사고 영상에 얹기
+- 흑백+빨간 글자 구도 없이 쓰기
+avoid_en:
+- Using the original game UI screen as is (Rockstar)
+- Putting it over real death or accident footage
+- Using it without the black-and-white + red text look
+swap:
+  keep:
+  - 흑백+빨간 WASTED 글자 구도
+  change:
+  - 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 큰 사고·실수 직후 컷을 흑백으로 바꾸고 빨간 WASTED 글자를 박에 맞춰. 직접 만든 모양 재현이 안전하다. 소리는 무음 또는 짧은 효과음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 게임 화면 UI라 저작권은 락스타에 있어요. 직접 만든 비슷한 모양은 비교적 안전해요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 갱행구
+  - 제이제이
+  works:
+  - Grand Theft Auto 시리즈
+  - Grand Theft Auto V
+  situations:
+  - 죽음
+  - 실패
+  - 넘어짐
+  - 게임 오버
+  - 망함
+  - 임무 실패
+  - 낙사
+  see:
+  - 빨간 글자
+  - 흑백 화면
+  topic:
+  - 게임
+  - 영어권 밈
+  - 표정 짤
+  from:
+  - GTA
+  find:
+  - 죽었을 때 나오는 문구
+  - 화면 흑백 되고 빨간 글씨
+  - 게임 사망 화면
+  - 쓰러졌을 때 짤
+  - 병원은 리스폰 장소 아님
+  - 빨간 WASTED 글자
+  - 게임 오버 자막
+  - 쓰러지는 순간
+variants:
+- text: 이런! 은 어디가고 wasted가 있냐
+  note: 클래시로얄 쇼츠 제목 — 다른 게임에서 진 장면에 WASTED를 붙임
+  src: https://www.youtube.com/watch?v=2D_NI8L8OD8
+  best: true
+  text_en: Where did 'Oops!' go, and why is there 'wasted'?
+  note_en: Clash Royale Shorts title; WASTED on a loss in another game
+- text: 병원은 리스폰 장소가 아니다
+  note: GTA에선 죽어도 병원에서 부활하지만 현실은 아니라는 파생 밈
+  src: https://namu.wiki/w/Wasted
+  use: false
+- text: 넘어지거나 임무에 실패한 영상에 GTA 5 사망 연출을 씌우는 용법
+  note: 유튜브 등에서 흔한 사용법
+  src: https://namu.wiki/w/Wasted
+  use: false
+- text: GTA V ☆ Snow Sledging Gone Wrong ☆ WASTED in Real Life
+  note: 쇼츠 제목 — 눈썰매 넘어지는 실사 영상 끝에 WASTED 화면
+  src: https://www.youtube.com/watch?v=G4AB5DDP3ic
+  note_en: Shorts title — real sledding fall ending in WASTED screen

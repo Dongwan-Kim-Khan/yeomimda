@@ -1,0 +1,110 @@
+id: seongdeok
+name:
+  ko: 성덕
+  en: Seongdeok (successful fan)
+aliases:
+- 성공한 덕후
+kind: line
+origin:
+  region: kr
+  source: 오타쿠·덕후 문화에서 퍼진 신조어
+  year: null
+  who: null
+  line: 성덕
+  look: 좋아하는 대상과 실제로 만나거나 관련 일로 성공했을 때 쓰는 축하·자랑 문구
+  verified: web
+  src: https://namu.wiki/w/%EB%8D%95%EC%97%85%EC%9D%BC%EC%B9%98
+  src2: https://www.yeongnam.com/web/view.php?key=20171020.010340831330001
+fetch:
+  query:
+  - 성덕 뜻
+  - 덕업일치 뜻
+  urls: []
+  local: null
+meaning: 좋아하던 분야에서 꿈을 이룬 성공한 팬
+explain: '''성공한 덕후''를 줄인 말이다. 좋아하던 연예인이나 작품의 주인공을 직접 만나거나, 관련된 일을 하게 된 팬을 부러움 섞어 부른다. 덕질이 아예 직업이 되면 ''덕업일치''라고도
+  한다. 팬으로서 꿈을 이뤘을 때 쓴다.'
+meaning_en: Short for 'successful fan' (otaku/deokhu), describing someone who ends up meeting, collaborating with,
+  or building a career around the thing they love.
+emotion:
+- 부러움
+- 뿌듯함
+- 감격
+- 응원
+use_when:
+- 오래 좋아하던 가수의 콘서트 스태프로 일하게 됐을 때
+- 최애 작가가 내 팬아트에 직접 댓글을 달아 줬을 때
+- 취미로 모으던 커피 원두 덕분에 카페 바리스타로 취업했을 때
+- 팬미팅에서 우연히 좋아하던 배우와 눈을 맞추고 사인을 받았을 때
+use_when_en:
+- When you land a crew job at your favorite singer's concert
+- When an artist you admire leaves a comment on your fan art
+- When your hobby with coffee beans leads to a barista job
+- When you get an autograph and a chat with an actor you've followed for years
+avoid:
+- 관심이 아니라 사생활 침해·스토킹을 미화하는 표현
+- 취미와 무관한 공식 실적 보고서
+avoid_en:
+- Glorifying privacy invasion or stalking as being a 'successful fan'
+- Unrelated formal corporate performance reports
+swap:
+  keep:
+  - 좋아하는 마음이 실제 성과나 만남으로 이어졌다는 뜻
+  change:
+  - 성덕이 된 분야·인물·작품
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 예전 팬 활동 사진과 현재 결과물(사원증·협업 화면)을 나란히 붙여 변화를 보여 주면 감동이 커진다.
+  example:
+    situation: 평생 좋아한 게임 회사의 신입으로 합격했을 때
+    text: 드디어 성덕 됐다, 덕업일치 시작
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 좋은 뜻의 팬 문화 말이라 편하게 써도 돼요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 꿈 실현
+  - 팬 만남
+  - 진로
+  - 취업
+  see:
+  - 사인
+  - 티켓
+  - 굿즈
+  - 무대 뒤
+  topic:
+  - 줄임말·신조어
+  - 덕질
+  - 아이돌
+  - 회사
+  from:
+  - 덕후·팬 문화
+  find:
+  - 성공한 덕후 줄임말
+  - 취미가 직업 된 말
+  - 최애랑 일하게 됐을 때
+  - 덕업일치 뜻
+  - 덕질로 성공
+variants:
+- text: 덕업일치
+  note: 좋아하는 덕질과 직업(業)이 일치한다는 한자성어식 신조어
+  src: https://namu.wiki/w/%EB%8D%95%EC%97%85%EC%9D%BC%EC%B9%98
+  text_en: Deogeopilchi (hobby matches career)
+  note_en: Four-syllable coinage meaning your fandom passion became your day job

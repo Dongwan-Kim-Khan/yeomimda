@@ -1,0 +1,109 @@
+id: hapsida-love
+name:
+  ko: 합시다, 러브
+  en: Let's do love (Mr. Sunshine)
+aliases:
+- 합시다 러브 나랑 같이
+- 미스터 션샤인 합시다 러브
+- 유진 초이 합시다 러브
+kind: scene
+origin:
+  region: kr
+  source: 미스터 션샤인 (tvN 드라마) 6화
+  year: 2018
+  who: 유진 초이(이병헌 분), 고애신(김태리 분)
+  line: 합시다, 러브. 나랑. 나랑 같이.
+  look: 나무다리 위에서 정장을 입은 유진 초이가 한복을 입은 고애신을 정면으로 바라보며 담담하게 고백하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%AF%B8%EC%8A%A4%ED%84%B0%20%EC%85%98%EC%83%A4%EC%9D%B8/%EB%AA%85%EB%8C%80%EC%82%AC
+  src2: https://blog.naver.com/beath001/224407328165
+fetch:
+  query:
+  - 미스터 션샤인 합시다 러브 tvN
+  urls:
+  - url: https://www.youtube.com/watch?v=kGj0374osLM
+    start: '1:13.0'
+    end: '1:21.4'
+    note: tvN DRAMA — 나무다리 위에서 유진 초이가 고애신에게 '합시다, 러브. 나랑. 나랑 같이'라고 말하는 장면
+  local: null
+meaning: 고전적 말투로 무언가를 함께 하자고 진지하게 제안하는 대사
+explain: tvN 드라마 〈미스터 션샤인〉(2018) 6화 끝에서 유진 초이(이병헌)가 고애신(김태리)에게 '합시다, 러브. 나랑. 나랑 같이.'라고 건넨 말이다. 짧고 독특한 말투라 패러디가 나왔다.
+  무언가를 같이 하자고 비장하게 제안할 때 쓴다.
+meaning_en: A solemn, old-fashioned proposal to do 'love'—or anything mundane—together, from Mr. Sunshine (2018).
+emotion:
+- 진지함
+- 설렘
+- 비장함
+use_when:
+- 친구에게 오늘 야식을 같이 시키자고 비장하게 말할 때
+- 시험 기간에 도서관에서 밤샘 공부를 함께 하자고 제안할 때
+- 게임 듀오 랭크를 돌리자며 팀원을 부를 때
+- 연인이나 썸 상대에게 진지하게 데이트를 신청할 때
+use_when_en:
+- Dramatically inviting a friend to split late-night delivery food
+- Proposing an all-night library study session during exams
+- Calling a teammate to queue up for duo ranked games
+- Making a dead-serious date invitation to a crush or partner
+avoid:
+- 구한말 시대극이나 실제 역사 사건을 가볍게 희화화하는 영상
+- 광고나 공모전에 드라마 원본 영상과 음성을 그대로 쓰는 일
+avoid_en:
+- Videos making light of real colonial-era history
+- Using the original drama clip and audio as-is in ads or contests
+swap:
+  keep:
+  - 하오체 말투
+  - '''합시다, OO. 나랑 같이'' 리듬'
+  change:
+  - '''러브'' 자리에 들어갈 행동이나 음식'
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 말 사이 정적이 길어 1.5배속으로 줄이거나 '합시다, 러브'만 3초 안쪽으로 잘라 자막을 크게 띄운다.
+  example:
+    situation: 야근 뒤 동기와 치맥을 먹자고 할 때
+    text: 합시다, 치맥. 나랑. 나랑 같이.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사와 제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이병헌
+  - 김태리
+  - 유진 초이
+  - 고애신
+  works:
+  - 미스터 션샤인
+  situations:
+  - 제안
+  - 고백
+  - 함께하기
+  - 패러디
+  see:
+  - 나무다리
+  - 정장 입은 남자
+  - 한복 입은 여자
+  topic:
+  - 드라마
+  - 말투·대사
+  - 연애
+  from:
+  - 미스터 션샤인
+  find:
+  - 다리 위에서 러브 하자고 하는 남자
+  - 이병헌 하오체 고백
+  - 합시다 나랑 같이
+  - 미스터션샤인 6화 엔딩

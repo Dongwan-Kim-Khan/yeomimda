@@ -1,0 +1,104 @@
+id: must-have-been-the-wind
+name:
+  ko: Must have been the wind
+  en: Must Have Been the Wind
+aliases:
+- Must've been the wind
+kind: line
+origin:
+  region: global
+  source: '엘더스크롤 4: 오블리비언'
+  year: 2006
+  who: 적 NPC
+  line: Must have been the wind.
+  look: 눈앞에서 이상한 일이 벌어졌는데도 경비병이나 적이 태연하게 넘기는 장면
+  verified: checked
+  src: https://knowyourmeme.com/memes/must-have-been-the-wind
+  src2: https://www.youtube.com/watch?v=b6s9sKBrwKQ
+fetch:
+  query:
+  - Oblivion must have been the wind
+  - 엘더스크롤 바람이었나
+  urls:
+  - url: https://www.youtube.com/watch?v=b6s9sKBrwKQ
+    start: '0:00.7'
+    end: '0:02.5'
+    note: 오블리비언 NPC 음성 모음에서 'Must have been the wind.' 첫 대사
+  local: null
+meaning: 분명한 이상 신호를 대놓고 모른 척 넘길 때 쓰는 대사
+explain: '2006년 게임 〈엘더스크롤 4: 오블리비언〉에서 적 NPC가 낌새를 채고도 플레이어를 못 찾으면 내뱉는 대사다. 공격을 당하고도 바람 탓을 하는 모습이 웃겨 밈이 됐고, 〈스카이림〉에도
+  비슷한 대사가 있다. 뻔히 이상한 일을 못 본 척 넘길 때 쓴다.'
+meaning_en: An Oblivion enemy line spoken after failing to spot the player, used when someone blatantly ignores
+  obvious signs or absurd events.
+emotion:
+- 시치미
+- 무심함
+- 황당
+- 웃김
+use_when:
+- 옆에서 친구가 물건을 떨어뜨려 놓고 모른 척할 때
+- 야식 봉지 흔적을 두고 동생이 아무 일 없었다고 우길 때
+- 잠입 게임에서 경비병이 바로 앞 동료를 못 보고 지나갈 때
+- 단톡방에서 실수한 메시지를 조용히 가리고 넘어갈 때
+use_when_en:
+- When a friend drops something loud and pretends nothing happened
+- When a sibling ignores empty snack wrappers right beside them
+- When a stealth-game guard walks straight past a clear clue
+- When quietly moving on after sending an awkward text in a group chat
+avoid:
+- 진짜 위험 징후나 안전 사고를 가볍게 넘기는 맥락
+- 타인의 명백한 잘못을 감싸는 심각한 이슈
+avoid_en:
+- Downplaying genuine safety hazards or emergencies
+- Excusing serious real-world wrongdoing
+swap:
+  keep:
+  - 태연하게 '바람 탓'으로 돌리는 말투
+  change:
+  - 대놓고 무시하는 이상한 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 이상한 일 직후 0.5초 정적을 두고 낮은 목소리나 영어 자막으로 짧게 붙인다.
+  example:
+    situation: 고양이가 책상 위 컵을 쳐서 떨어뜨려 놓고 뻔히 쳐다볼 때
+    text: Must have been the wind.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 게임 화면과 음성은 제작사에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - '엘더스크롤 4: 오블리비언'
+  situations:
+  - 시치미
+  - 모른 척
+  - 잠입 게임
+  - 눈치 없음
+  see:
+  - 경비병
+  - 화살 맞은 적
+  - 중세 갑옷
+  topic:
+  - 게임
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - '엘더스크롤 4: 오블리비언'
+  find:
+  - 바람 탓으로 넘기는 게임 NPC
+  - 화살 맞고도 모른 척하는 경비병
+  - 눈치 없는 NPC 대사
+  - 스카이림 경비병 바람 밈

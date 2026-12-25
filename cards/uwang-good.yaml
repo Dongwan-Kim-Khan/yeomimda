@@ -1,0 +1,103 @@
+id: uwang-good
+name:
+  ko: 우왕ㅋ굳ㅋ
+  en: Uwang Good (Woo-wang Good)
+aliases:
+- 우왕굳
+- 우왕크굳크
+- 우왕키굳키
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 카연갤 〈본격 미안해지는 만화〉
+  year: 2007
+  who: 지나가던 행인 캐릭터
+  line: 우왕ㅋ굳ㅋ
+  look: 땅에 머리를 파묻고 사과하는 둘을 보며 지나가는 사람이 내뱉는 컷
+  verified: web
+  src: https://namu.wiki/w/%EC%9A%B0%EC%99%95%E3%85%8B%EA%B5%B3%E3%85%8B
+  src2: https://www.koreadaily.com/article/502366
+fetch:
+  query:
+  - 우왕ㅋ굳ㅋ
+  - 우왕굳
+  - 본격 미안해지는 만화
+  urls: []
+  local: null
+meaning: '''아주 좋다''는 뜻으로 쓰인 2000년대 대표 감탄사'
+explain: 2007년 6월 디시인사이드 카연갤 만화 〈본격 미안해지는 만화〉에서 등장한 대사다. 단어 사이에 'ㅋ'를 넣는 표기가 유행했고, 그해 디시인사이드 설문에서 44.9% 득표로 인기 인터넷
+  신조어 1위에 올랐다. 지금 일부러 레트로 감성으로 감탄하거나 장난칠 때 쓴다.
+meaning_en: An iconic late-2000s Korean internet exclamation meaning 'awesome / super good,' notable for inserting
+  'ㅋ' between syllables.
+emotion:
+- 감탄
+- 병맛
+- 추억
+use_when:
+- 싸이월드·2000년대 추억 콘텐츠를 패러디할 때
+- 친구에게 일부러 옛날 인터넷 말투로 장난스럽게 칭찬할 때
+- 복고풍 자막이나 디자인으로 시대를 표현할 때
+- 어이없지만 묘하게 좋은 상황을 덤덤하게 받아칠 때
+use_when_en:
+- When parodying Cyworld or late-2000s Korean internet nostalgia
+- When playfully praising a friend in intentionally dated slang
+- When using retro captions to signal an earlier era
+- When reacting deadpan to an absurdly good outcome
+avoid:
+- 최신 트렌드를 노린 진지한 마케팅 카피
+- 이름이 비슷한 사람의 개인 SNS에 장난으로 도배하기
+avoid_en:
+- Serious modern marketing copy aiming to sound current
+- Spamming the personal page of someone with a similar-sounding name
+swap:
+  keep:
+  - 음절 사이에 'ㅋ'를 끼우는 옛날 표기
+  - '''굳''으로 끝나는 짧은 리듬'
+  change:
+  - 감탄하는 대상이나 장면
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 굴림체나 돋움체 자막으로 띄우면 2000년대 감성이 단번에 살아난다.
+  example:
+    situation: 서랍에서 2000년대 유선 이어폰과 mp3를 발견했을 때
+    text: 우왕ㅋ굳ㅋ
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 오래된 인터넷 유행어 자체는 저작권 걱정이 없지만, 원본 만화 그림을 그대로 쓸 때는 출처를 고려해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 본격 미안해지는 만화
+  situations:
+  - 감탄
+  - 레트로
+  - 칭찬
+  - 장난
+  see:
+  - 자음 ㅋ
+  - 옛날 댓글
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 줄임말·신조어
+  from:
+  - 디시인사이드
+  find:
+  - 2007년 신조어 1위
+  - 아주 좋다 옛날 인터넷 말
+  - 사이에 ㅋ 넣는 말투
+  - 우왕 굿

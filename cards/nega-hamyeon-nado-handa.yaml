@@ -1,0 +1,136 @@
+id: nega-hamyeon-nado-handa
+name:
+  ko: 네가 하면 나도 한다
+  en: If you do it, I do it
+aliases: []
+kind: line
+origin:
+  region: kr
+  source: 무한도전 (MBC) 하하 vs 홍철 특집·하와이 특집 등
+  year: null
+  who: 하하
+  line: 말해! 대답해! 네가 하면!! 나도 한다!!
+  look: 글라이더 탄 노홍철을 향해 절규하는 하하가 밈화
+  verified: checked
+  src: https://namu.wiki/w/%EB%84%A4%EA%B0%80%20%ED%95%98%EB%A9%B4%20%EB%82%98%EB%8F%84%20%ED%95%9C%EB%8B%A4
+fetch:
+  query:
+  - 무한도전 하하 홍철 네가 하면 나도 한다 하와이 글라이더
+  - 네가 하면 나도 한다 하하
+  urls:
+  - url: https://www.youtube.com/watch?v=Dkm7yE4iYhs
+    start: '4:08.5'
+    end: '4:22.5'
+    note: 'MBCentertainment(공식) — 무한도전 와이키키 브라더스(3) #05(2013-04-06) 하와이 글라이더 장면.'
+  local: null
+meaning: 라이벌이 하면 나도 질 수 없다는 경쟁심
+explain: 〈무한도전〉에서 하하가 글라이더를 탄 노홍철을 향해 '네가 하면!! 나도 한다!!' 하고 절규한 장면이 밈이 됐다. 라이벌이 하면 나도 질 수 없다는 경쟁심을 나타낸다.
+meaning_en: '"If you do it, I do it" — the rivalry of not letting a rival get ahead.'
+emotion:
+- 오기
+- 경쟁심
+- 절규
+use_when:
+- 라이벌이 먼저 한 일을 따라 할 때
+- 친구 따라하기 컷
+- 친구가 자격증을 딴다 하니 나도 질 수 없다며 접수할 때
+- 룸메가 헬스를 등록하자 괜히 따라 등록할 때
+- 동기가 인턴에 붙었다니 갑자기 이력서를 쓰기 시작할 때
+use_when_en:
+- Copying what a rival did first
+- Shots of copying a friend
+- When a friend goes for a certificate and you sign up too, refusing to lose
+- When your roommate joins a gym and you follow out of pride
+- When a classmate lands an internship and you suddenly start your résumé
+avoid:
+- 실제 경쟁·따돌림 상황에 쓰기
+- 절규 톤 없이 평범하게 읽기
+- MBC 방송 원본을 그대로 쓰기(저작권)
+avoid_en:
+- Real rivalry or bullying situations
+- Reading it plainly, without the screaming tone
+- Using the original MBC broadcast as is (copyright)
+swap:
+  keep:
+  - 절규하는 톤
+  change:
+  - 하는 일
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 라이벌이 먼저 한 컷 직후 '네가 하면!! 나도 한다!!'를 큼직하게 얹는다. 무음.
+  example:
+    situation: 친구가 도서관 간다고 함
+    text: 네가 하면!! 나도 한다!!
+    situation_en: A friend says they're going to the library
+    text_en: If you do it!! I do it too!!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 영상과 자막에는 저작권이 있어요. 문구만 쓰면 괜찮아요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 하하
+  - 노홍철
+  - 유재석
+  works:
+  - 무한도전
+  - 무한도전 하하 vs 홍철 특집
+  - 무한도전 HAWAII 특집
+  - 무한도전 술래잡기
+  situations:
+  - 라이벌
+  - 경쟁
+  - 질투
+  - 따라하기
+  - 자극받음
+  - 내로남불
+  - 추격전
+  see:
+  - 남자
+  - 글라이더
+  topic:
+  - 예능
+  - 친구
+  - 코미디
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 라이벌 경쟁
+  - 질 수 없다
+  - 절규하는 남자
+  - 따라하는 사람
+  - 글라이더 타는 사람
+  - 하와이 특집
+  - 경쟁심
+  - 소리 지르는 아저씨
+variants:
+- text: 네가 가면! 나도 간다!
+  note: 술래잡기 5라운드에서 유재석이 술래인 하하에게 한 역드립
+  src: https://namu.wiki/w/%EB%84%A4%EA%B0%80%20%ED%95%98%EB%A9%B4%20%EB%82%98%EB%8F%84%20%ED%95%9C%EB%8B%A4
+  best: true
+  text_en: If you go! I go too!
+  note_en: Yoo Jae-suk's comeback to tagger Haha in a game of tag
+- text: 너네 아빠가 밀수하면 우리 아빠도 밀수해. 네가 하면 나도 하니까!
+  note: 명수는 12살(2013)에서 하하가 노홍철에게
+  src: https://namu.wiki/w/%EB%84%A4%EA%B0%80%20%ED%95%98%EB%A9%B4%20%EB%82%98%EB%8F%84%20%ED%95%9C%EB%8B%A4
+  text_en: If your dad smuggles, my dad smuggles too. Because if you do it, I do it!
+  note_en: Haha to Noh Hong-chul in 'Myung-soo is 12' (2013)
+- text: 재가 하면 나도 해야 된단 말이에요
+  note: 관상 특집에서 하하가 관상가에게 애원
+  src: https://namu.wiki/w/%EB%84%A4%EA%B0%80%20%ED%95%98%EB%A9%B4%20%EB%82%98%EB%8F%84%20%ED%95%9C%EB%8B%A4
+  text_en: If that guy does it, I have to do it too!
+  note_en: Haha pleading with a face reader in a TV special

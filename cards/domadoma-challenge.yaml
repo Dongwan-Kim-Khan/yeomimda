@@ -1,0 +1,141 @@
+id: domadoma-challenge
+name:
+  ko: 도마도마 챌린지
+  en: null
+aliases:
+- 도마 챌린지
+- 도마도마
+- vai toma toma toma
+- MENTE MÁ 챌린지
+kind: format
+origin:
+  region: global
+  source: 브라질 펑크 곡 'MENTE MÁ'(2025)와 라이즈 원빈의 챌린지 영상
+  note: 후렴에서 되풀이되는 포르투갈어 'toma'(받아)가 '도마'로 들려 붙은 이름이다.
+  year: 2025
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/44
+  src2: https://namu.wiki/w/MENTE%20M%C3%81
+fetch:
+  query:
+  - 도마도마 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=PDqBDTGBwkY
+    start: '0:36.6'
+    end: '0:41.2'
+    note: Nakama(공식) — 원곡 MENTE MÁ(Nakama, Mc Staff)의 Nakama 공식 채널 Official Lyric Video.
+  - url: https://www.youtube.com/watch?v=BHUzBbm-m_A
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 브라질 펑크 곡에 맞춰 시크하게 추는 춤 챌린지
+explain: 브라질 곡 'MENTE MÁ'를 쓴다. 2025년 7월 라이즈 원빈의 영상이 중국 도우인에서 크게 뜬 뒤 거꾸로 한국에 들어왔고, 백현과 스테이씨 등도 췄다. 후렴에 맞춰 멋진 표정으로
+  춤 솜씨를 뽐낼 때 쓴다.
+meaning_en: A dance challenge to Brazilian funk 'MENTE MÁ', started by RIIZE's Wonbin, spread via China's Douyin
+  and back to Korea.
+emotion:
+- 경쾌
+- 댄스
+use_when:
+- 축제 무대를 앞두고 친구와 안무를 맞춰 볼 때
+- 엄마 앞에서 장난으로 유행 춤을 출 때
+- 점심시간에 동기들과 춤 영상을 찍을 때
+- 새 옷을 입은 김에 거울 앞에서 멋을 부리며 출 때
+use_when_en:
+- When you rehearse with a friend before a festival
+- When you jokingly do the trendy dance for mom
+- When you film a dance clip with classmates at lunch
+- When a new outfit has you posing and dancing at the mirror
+avoid:
+- 음악 저작권을 확인하지 않고 공모전·광고에 쓰기
+- 안무 없이 곡만 쓰기
+- 멋진 표정 없이 평범한 표정으로 따라 하기
+avoid_en:
+- Contest entries or ads (music copyright)
+- Using only the song without the dance
+- Copying it with a plain face instead of a cool expression
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 후렴 첫 박에 맞춰 무표정으로 춤을 시작하고, 마지막 동작은 느린 화면으로 늘린다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-7
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 라이즈 원빈
+  - 백현
+  - 스테이씨
+  - TXT
+  - NAKAMA
+  - Mc Staff
+  works:
+  - MENTE MÁ(NAKAMA, Mc Staff)
+  situations:
+  - 댄스 챌린지
+  - 아이돌 챌린지
+  - 슬로우 모션
+  - 시크한 표정
+  - 중독성 비트
+  - K팝
+  - 역수입
+  see:
+  - 춤
+  - 아이돌
+  topic:
+  - 춤
+  - 아이돌
+  - 틱톡 챌린지
+  - 노래
+  from:
+  - 라이즈
+  - RIIZE
+  find:
+  - 브라질 음악 춤
+  - 도마 도마 노래
+  - 역수입된 춤
+  - 빠른 박자 안무
+  - 중국에서 유행한 춤
+  - 아이돌 따라 추는 춤
+  - 펑크 노래 챌린지
+  - 발 빠른 댄스
+variants:
+- text: 도마 챌린지 중국 멤버vs한국 멤버
+  note: 한 그룹 안 중국·한국 멤버 도마 챌린지 비교 쇼츠 제목
+  src: https://www.youtube.com/shorts/Zy0GEVTiAFs
+  best: true
+  text_en: '도마 (Doma) challenge: Chinese members vs Korean members'
+  note_en: Shorts comparing one group's Chinese and Korean members
+- text: vai toma toma toma
+  note: 포르투갈어로 '어서, 받아 받아 받아'라는 뜻의 후렴. 한국에서는 '도마도마'로 들려 이름이 됨
+  src: https://namu.wiki/w/MENTE%20M%C3%81
+  use: false
+- text: 한 번 보면 자꾸 귀에서 맴도는 도마챌린지 ✨✨
+  note: 아이돌 도마 챌린지 모음 쇼츠 제목
+  src: https://www.youtube.com/shorts/rJRS1A3y0AY
+  text_en: The 도마 challenge that keeps ringing in your ears after one watch ✨✨
+  note_en: 'Shorts title: idol 도마 challenge compilation'
+- text: '2026 우린 몇 살? 여러분은? #서이브 #2026 #도마댄스 #도마챌린지'
+  note: 가족(나이 다른 아이들)이 함께 추는 도마 챌린지 쇼츠 제목
+  src: https://www.youtube.com/shorts/LgJ-RqUoPnk
+  text_en: '2026, how old are we? And you? #SeoEve #2026 #DomaDance #DomaChallenge'
+  note_en: 'Shorts title: family of different-aged kids dancing'

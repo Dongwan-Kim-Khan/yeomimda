@@ -1,0 +1,121 @@
+id: ya-neodu
+name:
+  ko: 야, 너두 할 수 있어
+  en: Hey, you can do it too (Yanadoo)
+aliases:
+- 야너두
+- 야 너두
+- 야, 너두 영어 할 수 있어
+- ㅇㄴㄷㅎㅅㅇㅇ
+kind: scene
+origin:
+  region: kr
+  source: 야나두 영어회화 광고
+  year: 2017
+  who: 조정석
+  line: 야, 너두 할 수 있어
+  look: 엘리베이터 문 앞에서 조정석이 손가락으로 가리키듯 다정하면서도 자신감 있게 말하는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%BC%EB%82%98%EB%91%90
+  src2: https://sports.khan.co.kr/article/201806221551003
+fetch:
+  query:
+  - 야나두 조정석 야 너두 할 수 있어 광고
+  urls:
+  - url: https://www.youtube.com/watch?v=axqSQyZS4Lw
+    start: '0:51.1'
+    end: '0:54.6'
+    note: 엘리베이터에서 조정석이 '야, 너두 영어 할 수 있어'라고 말하는 장면
+  local: null
+meaning: 할 수 있다고 가볍게 응원하거나 은근히 도전 욕구를 자극하는 말
+explain: 2017년 영어회화 플랫폼 〈야나두〉 광고에서 배우 조정석이 엘리베이터 안에서 던진 대사로, 실제 원문은 '야, 너두 영어 할 수 있어'다. '야, 너두 ○○ 할 수 있어'나 초성 'ㅇㄴㄷ'로
+  변형돼 널리 퍼졌다. 남을 유쾌하게 응원하거나 장난스레 부추길 때 쓴다.
+meaning_en: An upbeat line by Jo Jung-seok from a 2017 English-learning ad, often adapted as 'Hey, you can [do X]
+  too' to playfully encourage or tease someone.
+emotion:
+- 응원
+- 능청
+- 자신감
+- 웃김
+use_when:
+- 운동을 처음 시작한 친구에게 자신감을 불어넣을 때
+- 재수강·자격증 시험을 앞둔 동기를 놀리듯 응원할 때
+- 연애에 서툰 친구가 고백에 성공해 다른 친구를 격려할 때
+- 어려운 게임 보스를 깬 뒤 파티원들에게 팁을 전할 때
+use_when_en:
+- When encouraging a friend who just started working out
+- When teasingly cheering on a classmate retaking an exam or certification
+- When someone shy in dating finally succeeds and cheers on friends
+- When giving tips after finally clearing a tough game boss
+avoid:
+- 실패한 사람이나 슬픔을 겪는 사람을 조롱하는 맥락
+- 허위 수익·과장 성공을 보장하는 광고 영상
+avoid_en:
+- Mocking someone going through real failure or grief
+- Ads promising guaranteed profits or exaggerated success
+swap:
+  keep:
+  - '''야, 너두 ~ 할 수 있어'' 문장 틀'
+  - 엘리베이터 정면 응시 톤
+  change:
+  - '''영어'' 자리의 목표나 행동'
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 3.5초 클립의 '영어' 자리에 원하는 단어를 효과 자막으로 덮어 쓰면 응용이 쉽다.
+  example:
+    situation: 평생 운동 안 하던 친구가 첫 5km 러닝을 완주했을 때
+    text: 야, 너두 할 수 있어!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2017
+risk:
+  level: high
+  note: 상업 광고 영상이라 저작권과 배우 초상권이 걸려 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 조정석
+  works:
+  - 야나두
+  situations:
+  - 응원
+  - 격려
+  - 도전
+  - 부추기기
+  see:
+  - 엘리베이터
+  - 정장 남자
+  - 손짓
+  - 손글씨 자막
+  topic:
+  - 광고
+  - 말투·대사
+  from:
+  - 야나두
+  find:
+  - 조정석 엘리베이터 광고
+  - 야너두 원본
+  - ㅇㄴㄷㅎㅅㅇㅇ
+  - 야 너두 영어 할 수 있어
+variants:
+- text: 야 너두 결혼할 수 있어
+  note: 조정석의 결혼 소식에 방송인 장성규가 SNS에 남긴 축하 패러디
+  src: https://sports.khan.co.kr/article/201806221551003
+  text_en: Hey, you can get married too
+  note_en: Jang Sung-gyu's celebratory parody post on Jo Jung-seok's marriage news
+- text: 야너두? / ㅇㄴㄷㅎㅅㅇㅇ
+  note: 댓글에서 흔히 쓰이는 줄임말과 초성 변형
+  src: https://namu.wiki/w/%EC%95%BC%EB%82%98%EB%91%90
+  text_en: Yaneodu? / ㅇㄴㄷㅎㅅㅇㅇ
+  note_en: Common shorthand and Korean consonant abbreviation used in comments

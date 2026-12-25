@@ -1,0 +1,113 @@
+id: daneonkeondae
+name:
+  ko: 단언컨대
+  en: I assure you (VEGA Iron)
+aliases:
+- 단언컨대 메탈은
+- 단언컨대 이병헌
+- 베가 아이언 단언컨대
+kind: scene
+origin:
+  region: kr
+  source: 팬택 베가 아이언 광고
+  year: 2013
+  who: 이병헌
+  line: 단언컨대, 메탈은 가장 완벽한 물질입니다.
+  look: 다리 밑 어두운 조명 아래 이병헌이 여성을 끌어안은 화면 옆으로 문구가 떠오르는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%8B%A8%EC%96%B8%EC%BB%A8%EB%8C%80
+  src2: https://www.the-pr.co.kr/news/articleView.html?idxno=8877
+fetch:
+  query:
+  - 베가 아이언 이병헌 단언컨대 광고
+  urls:
+  - url: https://www.youtube.com/watch?v=tpLvWTWfabw
+    start: '0:20.5'
+    end: '0:24.7'
+    note: 베가 아이언 광고에서 이병헌이 '단언컨대, 메탈은 가장 완벽한 물질입니다'라고 말하는 장면
+  local: null
+meaning: 별것 아닌 대상을 진지하고 장엄한 말투로 치켜세울 때 쓰는 표현
+explain: 2013년 팬택 스마트폰 〈베가 아이언〉 광고에서 배우 이병헌이 낮은 목소리로 '단언컨대, 메탈은 가장 완벽한 물질입니다'라고 읊어 유행했다. 팔도 왕뚜껑 패러디 광고까지 더해지며 널리
+  퍼졌다. 사소한 음식이나 물건을 거창하게 찬양할 때 쓴다.
+meaning_en: A grand, deadpan line from a 2013 smartphone ad by Lee Byung-hun, used to solemnly praise ordinary things.
+emotion:
+- 진지
+- 장엄
+- 과장
+- 웃김
+use_when:
+- 새로 산 자취 아이템이나 문구류가 생각보다 훨씬 편할 때
+- 피곤한 날 마신 아이스 아메리카노 한 잔을 극찬할 때
+- 좋아하는 맛집 메뉴가 완벽하다는 리뷰를 남길 때
+- 과장된 톤으로 오늘의 최애 게임 장비를 소개할 때
+use_when_en:
+- When a cheap dorm item or piece of stationery turns out amazingly useful
+- When dramatically praising an iced coffee on an exhausting day
+- When declaring your favorite restaurant dish flawless
+- When solemnly introducing your favorite gaming gear
+avoid:
+- 사실 확인이 필요한 뉴스·정보 영상의 근거 문구
+- 경쟁 제품 비방 광고에 원본 영상 그대로 쓰기
+avoid_en:
+- Using as a factual claim in news or informational videos
+- Using the original ad clip in comparative competitor ads
+swap:
+  keep:
+  - '''단언컨대, ~은 가장 완벽한 ~입니다'' 틀'
+  - 낮고 묵직한 목소리
+  change:
+  - 찬양하는 대상과 분류명
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 4초 내레이션 그대로 깔고 대상 사진을 천천히 줌인하면 진지한 개그가 살아난다.
+  example:
+    situation: 야식으로 끓인 라면 국물이 딱 맞게 나왔을 때
+    text: 단언컨대, 라면은 가장 완벽한 음식입니다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2013
+risk:
+  level: high
+  note: 상업 광고 영상이라 저작권과 배우 초상권이 걸려 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 이병헌
+  works:
+  - 베가 아이언
+  situations:
+  - 극찬
+  - 과장된 진지함
+  - 리뷰
+  - 소개
+  see:
+  - 남자 배우
+  - 어두운 배경
+  - 흰 자막
+  - 스마트폰 광고
+  topic:
+  - 광고
+  - 말투·대사
+  from:
+  - 베가 아이언
+  find:
+  - 이병헌 메탈 완벽한 물질
+  - 왕뚜껑 패러디 원본 광고
+  - 단언컨데 맞춤법
+  - 베가 CF 내레이션
+variants:
+- text: 단언컨대, 뚜껑은 가장 완벽한 물체입니다.
+  note: 팔도 왕뚜껑이 팬택 허가를 받아 제작한 패러디 광고 대사
+  src: https://namu.wiki/w/%EB%8B%A8%EC%96%B8%EC%BB%A8%EB%8C%80
+  text_en: I assure you, the lid is the most perfect object.
+  note_en: Licensed parody ad copy for Paldo Wang-ttukkeong cup noodles

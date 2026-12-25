@@ -1,0 +1,117 @@
+id: yoajung
+name:
+  ko: 요아정 (요거트 아이스크림의 정석)
+  en: Yoajung (Yogurt Ice Cream Jeongseok)
+aliases:
+- 요거트 아이스크림의 정석
+- 요아정 꿀조합
+- 요아정 초코쉘 추가
+kind: line
+origin:
+  region: kr
+  source: 프랜차이즈 '요거트 아이스크림의 정석'을 줄인 이름 (2024년 여름 유행)
+  year: 2024
+  who: 인스타그램·틱톡 이용자들 / 프랜차이즈 운영사
+  line: 요아정
+  look: 토핑을 직접 고르고 쌓는 '나만의 꿀조합' 영상·사진, 배달 용기 컷.
+  verified: web
+  src: https://onmeme.com/yoajung
+  src2: https://www.newsis.com/view/NISX20240731_0002832432
+fetch:
+  query:
+  - 요아정 뜻
+  - 요아정 꿀조합
+  urls: []
+  local: null
+meaning: 요거트 아이스크림에 토핑을 골라 얹는 가게 이름이자 그 유행
+explain: 프랜차이즈 '요거트 아이스크림의 정석'을 세 글자로 줄인 이름이다. 벌집꿀이나 과일 같은 토핑을 내 마음대로 얹은 조합을 자랑하는 사진이 2024년 여름에 퍼졌다. 나만의 조합을 소개하거나
+  디저트로 나를 달랠 때 쓴다.
+meaning_en: Short for a yogurt ice cream shop's name — the trend of topping yogurt ice cream with fruit, chocolate,
+  honeycomb and more.
+emotion:
+- 달콤
+- 식욕
+- 유행
+use_when:
+- 시험 끝 보상 디저트 컷
+- 배달 야식·간식 장면
+- 꿀조합 소개 숏폼
+use_when_en:
+- Post-exam reward dessert
+- Late-night delivery snacks
+- Short-form intros of great topping combos
+avoid:
+- 브랜드 홍보처럼 보이는 구성
+avoid_en:
+- A setup that looks like brand promotion
+swap:
+  keep:
+  - '''요아정'' 줄임말'
+  change:
+  - 꿀조합(토핑) 내용
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: null
+  example:
+    situation: 기말 끝난 날 보상
+    text: 요아정 주문
+    situation_en: Reward on the day finals end
+    text_en: Ordering 요아정 (yogurt ice cream)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 실제 브랜드 이름이라 협찬처럼 보이거나 상표 문제가 생길 수 있어요. 설명하는 정도로만 언급하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 요거트 아이스크림의 정석
+  situations:
+  - 디저트
+  - 야식
+  - 배달
+  - 보상
+  - 유행
+  see:
+  - 요거트 아이스크림
+  - 토핑
+  - 과일
+  - 초콜릿
+  - 배달 용기
+  topic:
+  - 음식
+  - 쇼핑
+  - 줄임말·신조어
+  find:
+  - 아이스크림 토핑
+  - 꿀조합 디저트
+  - 요거트 가게
+  - 토핑 쌓기
+  - 배달 디저트
+  - 벌집꿀 아이스크림
+  - 요거트 유행
+  - 디저트 조합
+variants:
+- text: 요아정콜라보하면 로아정복귀함
+  note: 디시 로스트아크 갤러리 글 제목, 요아정과 게임 콜라보를 바라는 농담
+  src: https://gall.dcinside.com/board/view/?id=lostark&no=19318305
+  best: true
+  text_en: If there's a 요아정 (Yoajung yogurt ice cream) collab, I'm definitely returning to Lost Ark
+  note_en: DC Lost Ark gallery title; joke wishing for a collab
+- text: 요아정 먹었다(꿀집 진짜 달고 맛없어요)
+  note: 삼성 멤버스 커뮤니티 글 제목, 벌집꿀 토핑 후기
+  src: https://r1.community.samsung.com/t5/%EA%B0%A4%EB%9F%AC%EB%A6%AC/%EC%9A%94%EC%95%84%EC%A0%95-%EB%A8%B9%EC%97%88%EB%8B%A4-%EA%BF%80%EC%A7%91-%EC%A7%84%EC%A7%9C-%EB%8B%AC%EA%B3%A0-%EB%A7%9B%EC%97%86%EC%96%B4%EC%9A%94/m-p/30991271/highlight/true
+  text_en: Had 요아정 (yogurt ice cream) (the honeycomb is really sweet and not tasty)
+  note_en: Samsung Members post title; a honeycomb topping review

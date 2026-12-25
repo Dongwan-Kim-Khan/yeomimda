@@ -1,0 +1,124 @@
+id: thumbs-up-crying-cat
+name:
+  ko: 엄지척 우는 고양이
+  en: Thumbs Up Crying Cat
+aliases:
+- Sad Cat Thumbs Up
+- 눈물 엄지척 고양이
+kind: image
+origin:
+  region: global
+  source: 합성 Crying Cat 짤 + 엄지척 손 스톡 이미지 합성
+  year: 2019
+  who: null
+  line: null
+  look: 눈물이 그렁그렁 맺힌 억울한 고양이 얼굴 아래 사람 손이 엄지척을 하고 있는 합성 짤.
+  verified: web
+  src: https://knowyourmeme.com/memes/thumbs-up-cat
+  src2: https://en.meming.world/wiki/Thumbs_Up_Crying_Cat
+fetch:
+  query:
+  - thumbs up crying cat meme
+  - 엄지척 우는 고양이 짤
+  urls:
+  - url: https://knowyourmeme.com/memes/thumbs-up-cat
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/54o27s.png
+  page: https://imgflip.com/memesearch?q=Thumbs%20Up%20Crying%20Cat
+  file: cache/_templates/thumbs-up-crying-cat.png
+  size:
+  - 1050
+  - 591
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 눈물 맺힌 고양이+엄지척 합성 빈 틀(왼쪽 검정 여백 포함 고해상도본). imgflip 확인 완료.
+meaning: 속으로 울면서 괜찮다고 엄지 드는 짤
+explain: 눈물 그렁그렁한 고양이 사진에 엄지를 든 손을 합성한 짤이다. 2019년 레딧에 'sad thumbs up'이라는 말과 함께 올라왔다. 전혀 괜찮지 않지만 상황을 받아들이고 괜찮은 척해야
+  할 때 쓴다.
+meaning_en: Giving a thumbs up while crying inside
+emotion:
+- 웃픔
+- 억울
+- 체념
+use_when:
+- 퇴근 직전에 팀장이 이것만 해 달라고 해서 웃으며 네라고 할 때
+- 내가 아껴 둔 케이크를 동생이 먹고 맛있었다고 인사할 때
+- 약속 당일에 친구가 취소했는데 괜찮다고 답장할 때
+- 알바 대타를 또 부탁받고 차마 거절을 못 할 때
+use_when_en:
+- When your boss adds one more task at quitting time
+- When your sibling eats your cake and thanks you
+- When a friend cancels the same day and you say it's fine
+- When you can't refuse covering another shift
+avoid:
+- 진짜로 신나고 기쁜 축하 장면에 혼동해 쓰기
+avoid_en:
+- Mixing it up and using it on a truly happy celebration scene
+swap:
+  keep:
+  - 눈물 고인 눈 + 엄지척의 대비
+  change:
+  - 앞에 억지로 참는 상황 한 줄을 얹기
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 부탁이나 통보를 듣는 컷 바로 뒤에 짤을 띄우고 '넵 괜찮아요'만 작게 단다.
+  example:
+    situation: 퇴근 5분 전에 상사가 잠깐 시간 돼요 함
+    text: 네~ 당연히 시간 되죠(눈물 엄지척)
+    situation_en: Boss asks 'got a minute?' 5 minutes before I leave
+    text_en: Sure~ of course I have time (teary thumbs up)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 합성에 쓰인 이미지의 출처를 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 체념
+  - 야근
+  - 서류 탈락
+  - 억지 긍정
+  - 눈물
+  see:
+  - 고양이
+  - 동물
+  - 엄지척
+  - 눈물
+  topic:
+  - 동물
+  - 표정 짤
+  find:
+  - 우는 고양이 엄지
+  - 괜찮다며 우는 고양이
+  - 속으로 우는 짤
+  - 웃픈 체념
+  - 눈물 맺힌 고양이
+  - 억지 긍정
+  - 네 괜찮아요 짤
+  - 슬픈데 엄지
+variants:
+- text: sad thumbs up
+  note: 2019-06-17 Reddit r/sadcats에 우는 고양이 엄지척 합성 짤이 올라온 최초 캡션(1,700+ 업보트)
+  src: https://knowyourmeme.com/memes/thumbs-up-cat
+  best: true
+  note_en: 2019-06-17 r/sadcats first caption (1,700+)

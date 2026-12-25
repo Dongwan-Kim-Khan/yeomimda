@@ -1,0 +1,131 @@
+id: ne-gikkeoi
+name:
+  ko: 네 기꺼이
+  en: null
+aliases:
+- 하이 요로콘데
+- はいよろこんで
+- 기리기리 댄스
+- 네, 기꺼이
+kind: sound
+origin:
+  region: kr
+  source: 콧치노 켄토의 곡 'はいよろこんで'(2024년 5월)
+  note: 후렴에는 구조 신호 SOS의 모스부호가 숨어 있어 이를 잇는 놀이도 나왔다.
+  year: 2024
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/114
+fetch:
+  query:
+  - 네 기꺼이
+  urls:
+  - url: https://www.youtube.com/watch?v=jzi6RNVEOtA
+    start: '0:45.8'
+    end: '0:53.0'
+    note: こっちのけんと(공식) — 아티스트 공식 채널 MV(163초, 2024-05-27). 흰 화면에서 점·선이 늘어나는 SOS 모스 장면(46.2~47.6) 직후 47.7부터 '기리기리 댄스'
+      자막이 붙은 안무 장면(~52.8)이 밈 구간.
+  - url: https://www.youtube.com/watch?v=5BSSPF3i2Vk
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=gCyjdA3ulJM
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=oVteiU8zhKw
+    start: null
+    end: null
+    note: 어뮤즈 AMUSE(공식) — 콧치노 켄토 'はいよろこんで' MV(2:42). 제목 기준으로만 확인.
+  local: null
+meaning: 속으로 울며 웃는 낯으로 '네' 하는 일본곡 밈
+explain: 콧치노 켄토가 2024년 5월에 낸 'はいよろこんで'의 제목을 옮긴 말이다. 여름 숏폼에서 곡과 '기리기리 댄스'가 돌았다. 싫은 부탁을 억지웃음으로 받아들이는 처지를 보일 때 쓴다.
+meaning_en: '''Yes, gladly'' — Japanese song meme of a modern worker smiling and agreeing while crying inside.'
+emotion:
+- 체념
+- 속울음
+use_when:
+- 퇴근 직전에 떨어진 일을 웃으며 받을 때
+- 친구 이삿짐을 나르기로 해 버렸을 때
+- 시험 기간에 대타 근무를 부탁받았을 때
+- 쉬는 날 아침 엄마가 대청소하자고 할 때
+use_when_en:
+- When you smile and accept work dumped at closing time
+- When you've somehow agreed to help a friend move
+- When asked to cover a shift during exams
+- When mom announces deep cleaning on your day off
+avoid:
+- 곡 원본을 길게 깔기(음원 저작권)
+- 진짜 억지 부탁·갑질에 가볍게 쓰기
+- 웃으며 수락하는 낙차 없이 쓰기
+avoid_en:
+- Playing the original song for long (music copyright)
+- Using it lightly on real forced favors or power abuse
+- Using it without the gap between the smile and the 'yes'
+swap:
+  keep: []
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 부탁을 듣는 컷 뒤에 굳은 웃음을 크게 당기고, 후렴에 맞춰 춤으로 넘긴다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2024-9
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 콧치노 켄토
+  works:
+  - はいよろこんで (2024-05-27)
+  - THE FIRST TAKE 버전
+  - 딩고뮤직 한글 가사 영상
+  situations:
+  - 억지 수락
+  - 업무 요청
+  - 야근
+  - 사회생활
+  - 속으로 우는 웃음
+  - 부탁
+  - 자조
+  see:
+  - 춤
+  - 여자
+  topic:
+  - 노래
+  from:
+  - 하이요로콘데
+  find:
+  - 웃으면서 우는 사람
+  - 일본 노래 춤
+  - 속은 우는 직장인
+  - 기리기리 춤
+  - 일본 가수
+  - 네 기꺼이 하겠습니다
+  - 억지로 웃기
+  - 일본어 노래 챌린지
+variants:
+- text: 네 기꺼이 [はいよろこんで] 구운감자로 패러디
+  note: 유튜브 패러디 영상 제목
+  src: https://www.youtube.com/watch?v=GokqZsuLQZQ
+  best: true
+  text_en: 네 기꺼이 (Yes, gladly) [Hai Yorokonde] parodied with a baked potato
+  note_en: YouTube parody video title
+- text: 심영의 기리기리 댄스 (네, 기꺼이 / はいよろこんで)
+  note: '유튜브 패러디 영상 제목: 야인시대 심영 장면에 이 노래·춤을 입힘'
+  src: https://www.youtube.com/watch?v=WpQS8p7QZkk
+  text_en: Sim Yeong's girigiri dance (네, 기꺼이 / Yes, gladly)
+  note_en: 'YouTube parody: song and dance on a Yainsidae scene'

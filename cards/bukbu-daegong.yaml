@@ -1,0 +1,106 @@
+id: bukbu-daegong
+name:
+  ko: 북부대공
+  en: Duke of the North
+aliases:
+- 북부대공상
+- Duke of the North
+kind: line
+origin:
+  region: kr
+  source: 로맨스 판타지 웹소설 캐릭터 유형
+  year: 2014
+  who: 휴고 타란(소설 〈루시아〉 등)
+  line: 북부대공
+  look: 춥고 거친 북쪽 국경을 지키는 차갑고 강한 귀족 남자 주인공 유형
+  verified: web
+  src: https://namu.wiki/w/%EB%B6%81%EB%B6%80%EB%8C%80%EA%B3%B5
+  src2: https://ssully.joins.com/View/5563
+fetch:
+  query:
+  - 북부대공 뜻
+  - 북부대공 로판
+  urls: []
+  local: null
+meaning: 차갑고 무뚝뚝하지만 내 사람에게만 다정한 냉미남 캐릭터 유형
+explain: 서양풍 로맨스 판타지 웹소설에서 춥고 척박한 북부를 다스리는 남자 주인공 유형이다. 2014년 연재된 〈루시아〉의 휴고 타란이 원형으로 꼽힌다. 차갑고 무뚝뚝하지만 내 사람에게만 다정한
+  캐릭터나 그런 분위기의 연예인을 말할 때 쓴다.
+meaning_en: A popular Korean romance-fantasy trope describing an aloof, powerful northern noble—often cold to everyone
+  except his love interest—now used to describe real-life aesthetics and celebrities too.
+emotion:
+- 설렘
+- 시크
+- 퇴폐미
+- 과몰입
+use_when:
+- 겨울에 검은 롱코트를 입고 차갑게 나온 연예인 사진을 평할 때
+- 말수는 없지만 중요한 순간에 조용히 챙겨 주는 선배를 부를 때
+- AI 챗봇이나 게임 캐릭터 설정을 한 단어로 요약할 때
+- 날카로운 눈매의 무대 콘셉트를 칭찬하는 댓글을 달 때
+use_when_en:
+- Describing a celebrity wearing a black winter coat with an aloof vibe
+- Referring to a quiet senior who silently helps when it counts
+- Summarizing an AI chatbot or game character persona in one phrase
+- Complimenting a sharp, icy stage concept in comments
+avoid:
+- 가상 캐릭터 취향을 모르는 사람에게 과도한 설정 강요
+- 남의 외모나 표정을 차갑다며 깎아내리는 글
+avoid_en:
+- Forcing niche fantasy roleplay on people unfamiliar with the trope
+- Calling someone cold in a mocking or insulting way
+swap:
+  keep:
+  - 차가운 겉모습과 단단한 보호자 이미지
+  change:
+  - 방위 변형(남부·서부·북부대공녀 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 눈 내리는 슬로모션이나 검은 코트 컷에 세련된 명조체로 띄우면 콘셉트가 잘 산다.
+  example:
+    situation: 검은 코트를 입고 눈 오는 날 출근한 동기를 봤을 때
+    text: 오늘 완전 북부대공 재질인데?
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 캐릭터 유형을 부르는 일반화된 용어라 말 자체는 자유롭게 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 휴고 타란
+  works:
+  - 루시아
+  situations:
+  - 외모 칭찬
+  - 캐릭터 설정
+  - 겨울 분위기
+  - 덕질
+  see:
+  - 검은 코트
+  - 냉미남
+  - 겨울 배경
+  - 웹소설 표지
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 연애
+  - 패션·외모
+  - 인터넷 문화
+  from:
+  - 로맨스 판타지
+  find:
+  - 로판 차가운 남주 클리셰
+  - 검은 코트 냉미남 별명
+  - 북부 귀족 남자 주인공 유형
+  - AI 챗봇 철벽 캐릭터

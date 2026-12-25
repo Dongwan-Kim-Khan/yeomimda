@@ -1,0 +1,144 @@
+id: two-paths
+name:
+  ko: 두 갈래 길 선택 (극적인 갈림길)
+  en: Two Paths (Dramatic Crossroads)
+aliases:
+- Dramatic Crossroads
+- Two Roads
+- 극적인 갈림길 짤
+kind: image
+origin:
+  region: global
+  source: 애니메이션 유희왕 GX 카드 'Dramatic Crossroads' 일러스트 (2005) → 2020 Twitter 밈화
+  year: 2020
+  who: 갈림길 앞에 선 사람
+  line: null
+  look: 왼쪽은 밝은 성으로 향하는 길, 오른쪽은 먹구름·번개 치는 어두운 성으로 향하는 길 앞에서 고민하는 1컷 그림.
+  verified: web
+  src: https://knowyourmeme.com/memes/dramatic-crossroads
+  src2: https://imgflip.com/meme/309668311/Two-Paths
+fetch:
+  query:
+  - Two Paths Dramatic Crossroads template
+  - 두 갈래 길 짤
+  urls:
+  - url: https://imgflip.com/meme/309668311/Two-Paths
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/54d9lj.png
+  page: https://imgflip.com/meme/309668311/Two-Paths
+  file: cache/_templates/two-paths.png
+  size:
+  - 416
+  - 416
+  blank: true
+  animated: false
+  boxes:
+  - name: 좋은 선택 (왼쪽)
+    x: 0.02
+    y: 0.42
+    w: 0.38
+    h: 0.22
+    style: outline
+    align: center
+    valign: middle
+  - name: 망하는 선택 (오른쪽)
+    x: 0.6
+    y: 0.42
+    w: 0.38
+    h: 0.22
+    style: outline
+    align: center
+    valign: middle
+  - name: 나
+    x: 0.32
+    y: 0.78
+    w: 0.36
+    h: 0.18
+    style: outline
+    align: center
+    valign: middle
+  caption: null
+  note: 글자 없는 원본 빈 틀. 두 성을 가리지 않게 각 갈림길과 사람 위치에 라벨 배치.
+meaning: 좋은 길과 험한 길 앞에 선 선택 짤
+explain: 애니메이션 유희왕 GX의 카드 그림으로, 2020년 트위터에서 밈이 됐다. 한쪽에는 밝은 성, 다른 쪽에는 번개 치는 어두운 성이 있다. 결과가 뻔히 갈리는 두 선택지를 한눈에 보여 줄
+  때 쓴다.
+meaning_en: 'A bright road and a dark road: pick one'
+emotion:
+- 고민
+- 선택
+- 대비
+- 웃김
+use_when:
+- 퇴근하고 헬스장과 침대 사이에서 발이 멈췄을 때
+- 월급을 적금에 넣을지 새 게임기를 살지 고를 때
+- 마감 전날 과제를 켤지 영상 하나만 볼지 망설일 때
+- 헤어진 애인의 연락에 답할지 차단할지 고민할 때
+use_when_en:
+- When you freeze between the gym and your bed
+- When you choose between savings and a new console
+- When it's homework or just one video before the deadline
+- 'When an ex texts: reply or block'
+avoid: []
+swap:
+  keep:
+  - 왼쪽 밝은 성 / 오른쪽 어두운 성 대비
+  change:
+  - 아래(선택하는 주체)
+  - 왼쪽 길 라벨(좋은/평온한 선택)
+  - 오른쪽 길 라벨(어두운/파멸적 선택)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 두 길에 선택지를 적고, 잠깐 멈춘 뒤 어두운 길 쪽으로 화면을 확 당긴다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 유희왕 카드 일러스트에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: SCHOOL / HOME / YEAH I THINK YALL KNOW WHERE I'M GOING
+  note: imgflip 인기 짤 글자(갈림길 두 표지판)
+  src: https://imgflip.com/meme/309668311/Two-Paths
+  best: true
+  note_en: imgflip top meme text (two signs at a fork)
+- text: lift weights / use age as an excuse to get fat and depressed — life after 30
+  note: 'Know Your Meme 예시 갤러리: 서른 넘은 사람이 갈림길에 선 짤'
+  src: https://knowyourmeme.com/memes/dramatic-crossroads
+  note_en: 'Know Your Meme gallery: a thirty-something at the fork'
+- text: Help new players get items and complete quests / Bully newbies until they cry — Pro Players
+  note: 'Know Your Meme 예시 갤러리: 게임 고수의 선택'
+  src: https://knowyourmeme.com/memes/dramatic-crossroads
+  note_en: 'Know Your Meme gallery: a pro gamer''s choice'
+labels:
+  see:
+  - 길
+  - 성
+  - 번개
+  - 먹구름
+  topic:
+  - 비교·대결
+  - 표정 짤
+  find:
+  - 두 갈래 길
+  - 갈림길 고민
+  - 좋은 길 나쁜 길
+  - 밝은 성 어두운 성
+  - 인생 선택지
+  - 쉬운 길 어려운 길
+  - 번개 치는 성
+  - 선택의 순간

@@ -1,0 +1,123 @@
+id: king-of-the-world-titanic
+name:
+  ko: 나는 세상의 왕이다! (타이타닉 뱃머리)
+  en: I'm the king of the world!
+aliases:
+- I'm the king of the world
+- 세계의 왕
+- 잭 도슨 뱃머리
+- 타이타닉 포즈
+kind: scene
+origin:
+  region: global
+  source: 영화 타이타닉 (1997)
+  year: 1997
+  who: 잭 도슨 (레오나르도 디카프리오 분)
+  line: I'm the king of the world!
+  look: 배 앞머리에서 두 팔을 활짝 벌리고 바다를 향해 외치는 구도. 인물·동물 사진에 팔 벌린 포즈를 합성하는 형태로 번졌다.
+  verified: checked
+  src: https://meemes.fun/ko/memes/leonardo-dicaprio-king-of-the-world-titanic-meme-guide
+  src2: https://nofilmschool.com/titanic-im-king-of-the-world
+fetch:
+  query:
+  - I'm the king of the world 타이타닉
+  - 나는 세상의 왕이다 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=ItjXTieWKyI
+    start: '0:13.8'
+    end: '0:17.2'
+    note: 20th Century Studios UK — 잭이 뱃머리에서 두 팔을 벌리고 외치는 장면
+  local: null
+meaning: 뱃머리에서 두 팔 벌려 외치는 승리의 포즈
+explain: 영화 「타이타닉」(1997)에서 디카프리오가 연기한 잭이 뱃머리에 올라 두 팔을 벌리고 세상의 왕이라고 외친 장면이다. 행운과 자유에 취한 그 기분을 따라, 일이 풀려 세상을 다 가진
+  듯 들뜰 때 쓴다.
+meaning_en: Titanic's arms-wide pose on the bow, used when you feel you own the world
+emotion:
+- 환호
+- 해방감
+- 자신감
+use_when:
+- 마지막 시험지를 내고 강의실 문을 박차고 나올 때
+- 수강 신청에서 원하던 과목을 전부 잡았을 때
+- 퇴근길 지하철에서 혼자 자리에 앉았을 때
+- 가족이 다 나가고 거실 소파를 독차지했을 때
+use_when_en:
+- When you hand in your last exam and burst out of the room
+- When you land every class you wanted at registration
+- When you score a seat on the rush-hour train
+- When everyone's out and the whole sofa is yours
+avoid:
+- OST 원곡 깔기(Content ID)
+avoid_en:
+- Playing the original soundtrack (Content ID)
+swap:
+  keep:
+  - 두 팔을 활짝 벌린 포즈
+  - '''나는 세상의 왕이다'' 외침'
+  change:
+  - 외치는 장소·배경
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 성공 순간 바로 뒤에 두 팔 벌린 내 모습을 뒤에서 잡고, 대사를 큰 자막으로 올린다. 영화 음악은 빼는다.
+  example:
+    situation: 기말 마지막 시험 끝
+    text: 나는 세상의 왕이다!
+    situation_en: Last final is over
+    text_en: I'm the king of the world!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면과 음악(OST)에 저작권이 있어요. 직접 찍은 포즈 컷과 자막은 괜찮아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 레오나르도 디카프리오
+  - 제임스 카메론
+  works:
+  - 타이타닉
+  situations:
+  - 환호
+  - 승리
+  - 해방감
+  - 합격
+  - 여행
+  see:
+  - 배
+  - 바다
+  - 두 팔 벌린 사람
+  - 뱃머리
+  topic:
+  - 영화
+  - 영어권 밈
+  - 표정 짤
+  from:
+  - 타이타닉
+  find:
+  - 배 위에서 팔 벌리기
+  - 뱃머리 포즈
+  - 내가 세상의 왕
+  - 두 팔 벌려 환호
+  - 승리의 포즈
+  - 시험 끝난 기분
+  - 합격했을 때
+  - 바다 보며 소리치기
+variants:
+- text: 나는 세상의 왕이다! -황제펭귄
+  note: 루리웹 유머 게시판 댓글. 높은 데 올라선 펭귄 사진에 대사를 붙임
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/42783867
+  best: true
+  text_en: I'm the king of the world! - Emperor penguin
+  note_en: Ruliweb comment on a photo of a penguin up high

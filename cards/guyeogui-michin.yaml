@@ -1,0 +1,112 @@
+id: guyeogui-michin
+name:
+  ko: 이 구역의 미친X은 나야
+  en: I'm the crazy bitch around here (Gossip Girl)
+aliases:
+- 이 구역의 미친년은 나야
+- I'm the crazy bitch around here
+- 가십걸 블레어 대사
+kind: scene
+origin:
+  region: global
+  source: 가십걸 (미국 CW 드라마) 시즌 1
+  year: 2008
+  who: 블레어 월더프(레이튼 미스터 분)
+  line: 이 구역의 미친년은 나야.
+  look: 공원에서 머리띠를 한 블레어가 비웃는 표정으로 말하고 상대가 굳은 얼굴로 쳐다보는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%B8%94%EB%A0%88%EC%96%B4%20%EC%9B%94%EB%8D%94%ED%94%84
+  src2: https://hygall.com/368940127
+fetch:
+  query:
+  - gossip girl crazy bitch around here
+  urls:
+  - url: https://www.youtube.com/watch?v=oilDxpMA92w
+    start: '0:00.0'
+    end: '0:03.7'
+    note: 공원에서 블레어 월더프가 조지나에게 'I'm the crazy bitch around here'라고 말하는 장면
+  local: null
+meaning: 상대의 기세를 꺾으며 내가 여기서 가장 독하다는 선언
+explain: 미국 드라마 〈가십걸〉 시즌 1에서 블레어 월더프(레이튼 미스터)가 돌아온 조지나에게 던진 'I'm the crazy bitch around here.'의 한국어 자막이다. 'around
+  here'를 '이 구역'으로 옮긴 초월번역으로 꼽힌다. 기싸움에서 내가 제일 독하다고 내세울 때 쓴다.
+meaning_en: A famous Korean subtitle translation of Blair Waldorf's line in Gossip Girl season 1 ('I'm the crazy
+  bitch around here'), used to assert dominance.
+emotion:
+- 당당함
+- 기싸움
+- 독기
+use_when:
+- 팀플에서 아무도 나서지 않자 직접 마감 일정을 잡을 때
+- 단골 식당 매운맛 최상 단계에 거침없이 도전할 때
+- 친구와 게임에서 한 판 붙기 전 기선을 제압할 때
+- 시험 전날 카페에서 끝까지 남아 벼락치기하는 나를 표현할 때
+use_when_en:
+- Stepping up to enforce deadlines when no one leads a group project
+- Fearlessly ordering the spiciest level at a local restaurant
+- Trash-talking a friend right before a match
+- Describing yourself pulling the last all-nighter at the café before finals
+avoid:
+- 특정인을 향한 실제 모욕·비난으로 들리는 상황
+- 비속어가 그대로 노출되면 곤란한 공식 행사나 어린이 대상 영상
+avoid_en:
+- Directing it at a real person as genuine abuse
+- Official events or kids' videos where profanity is unsuitable
+swap:
+  keep:
+  - '''이 구역의 OO은 나야'' 문장 틀'
+  change:
+  - '''미친X'' 자리에 들어갈 성향·특기 말'
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 약 3.7초. 블레어가 말한 직후 상대가 굳은 컷(0:03.5)까지 살리면 기싸움 느낌이 산다. 자막은 X로 순화한다.
+  example:
+    situation: 새벽 4시까지 과제하느라 눈이 충혈됐을 때
+    text: 이 구역의 밤샘러는 나야
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 해외 드라마 장면이고 비속어가 들어 있어 순화해서 쓰는 편이 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 레이튼 미스터
+  - 블레어 월더프
+  works:
+  - 가십걸
+  situations:
+  - 기싸움
+  - 선언
+  - 자신감
+  - 초월번역
+  see:
+  - 머리띠 한 여자
+  - 공원
+  - 비웃는 표정
+  topic:
+  - 드라마
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 가십걸
+  find:
+  - 가십걸 초월번역
+  - 이 구역의 미친x
+  - 블레어 월더프 공원 장면
+  - crazy bitch around here
+variants:
+- text: 이 무림의 미친년은 나야
+  note: 패러디 예시
+  src: https://namu.wiki/w/%EB%B8%94%EB%A0%88%EC%96%B4%20%EC%9B%94%EB%8D%94%ED%94%84
+  text_en: I'm the crazy one in this martial-arts world
+  note_en: Parody example noted in the Blair Waldorf Namuwiki entry

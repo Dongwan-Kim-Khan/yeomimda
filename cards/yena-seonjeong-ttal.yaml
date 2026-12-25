@@ -1,0 +1,132 @@
+id: yena-seonjeong-ttal
+name:
+  ko: 예나... 선정이 딸이에요
+  en: Yena... is Seon-jeong's daughter
+aliases:
+- 주스 흘리기
+- 주스 뱉기
+- 예나 선정이 딸이에요
+- 박동빈 주스
+kind: scene
+origin:
+  region: kr
+  source: 사랑했나봐 120화 (MBC 드라마)
+  year: 2013
+  who: 한윤진(박시은) / 박도준(박동빈, 주스 흘리기는 애드리브)
+  line: '박도준: 지 딸도 아닌 예나를 왜 달고 가?! 한윤진: 예나... 선정이 딸이에요. 박도준: (충격으로 주스를 흘리며) 아니...'
+  look: 주스를 마시던 박도준이 충격으로 입에서 흘림
+  verified: checked
+  src: https://namu.wiki/w/%EC%98%88%EB%82%98%20%EC%84%A0%EC%A0%95%EC%9D%B4%20%EB%94%B8%EC%9D%B4%EC%97%90%EC%9A%94
+fetch:
+  query:
+  - 예나 선정이 딸이에요 사랑했나봐
+  - 박도준 주스
+  urls:
+  - url: https://www.youtube.com/watch?v=jxncMQ4zPiU
+    start: '0:03.8'
+    end: '0:14.0'
+    note: MBCdrama(공식) — "'예나 선정이 딸이에요...!' Feat. 오렌지 주스"(18초, 2018-09-27, '그때 그 짤방'). 한글 자막이 구워진 영상으로 0~7초에 '자기
+      딸도 아닌 예나를 왜 달고 가?' 대사가 나옴.
+  local: null
+meaning: 충격적인 사실을 알게 된 리액션 짤
+explain: MBC 드라마 〈사랑했나봐〉 120화에서 '예나... 선정이 딸이에요' 말을 듣고 박도준이 충격으로 주스를 흘리는 장면. 충격적인 사실을 알게 된 리액션 짤로 쓴다.
+meaning_en: '''Yena… is Seon-jeong''s daughter'' — reaction image for learning a shocking fact.'
+emotion:
+- 충격
+- 경악
+use_when:
+- 반전 정보를 듣는 리액션
+- 친구 연애 소식을 들었는데 상대가 뜻밖의 사람일 때
+- 모르던 가족 비밀을 이모에게서 갑자기 들었을 때
+- 알고 보니 둘이 사촌이었다는 말을 들었을 때
+use_when_en:
+- Reacting to twist information
+- When a friend's new partner turns out to be unexpected
+- When an aunt casually drops a family secret you never knew
+- When you learn two people are actually cousins
+avoid:
+- 방송 원본을 길게 쓰기(저작권)
+- 실제 가정사를 폭로하는 쪽으로 쓰기
+- 충격으로 흘리는 장면 없이 쓰기
+avoid_en:
+- Long use of the original broadcast (copyright)
+- Exposing real family matters
+- Using it without the shocked spill moment
+swap:
+  keep:
+  - 주스를 흘리는 충격
+  change:
+  - 문장 → 반전 정보
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 반전 정보를 듣는 컷에 주스를 흘리는 장면을 짧게 인용하고 대사를 박에 맞춘다. 원음, 방송 원본은 2.5초를 넘기지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 방송사 영상과 자막에 저작권이 있어요. 원본 장면은 짧게만 인용하고 출연 배우를 놀리는 데 쓰지 마세요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 박도준(박동빈)
+  - 한윤진(박시은)
+  - 최선정(김보경)
+  - 주예나(극중 아이)
+  works:
+  - 사랑했나봐(MBC 일일드라마) 120화(2013-04-01 방영)
+  - 모두 다 김치
+  - 위대한 조강지처
+  - 응답하라 1994
+  - 모범택시 2
+  situations:
+  - 충격
+  - 놀람
+  - 뜻밖의 사실
+  - 주스 뿜기
+  - 막장 드라마 리액션
+  - 반전
+  - 폭로
+  see:
+  - 주스
+  - 남자
+  topic:
+  - 드라마
+  - 표정 짤
+  - 말투·대사
+  from:
+  - 사랑했나봐
+  find:
+  - 주스 뿜는 남자
+  - 충격받은 리액션
+  - 입에서 흘림
+  - 일일드라마 장면
+  - 충격 사실
+  - 딸이라는 말
+  - 놀라서 흘림
+  - 막장 드라마 반응
+variants:
+- text: 지 곡도 아닌 예나를 왜 달고 가? 예나, 프리드리히 비트 곡이에요.
+  note: 패러디 모음에 적힌 문장
+  src: https://namu.wiki/w/%EC%98%88%EB%82%98%20%EC%84%A0%EC%A0%95%EC%9D%B4%20%EB%94%B8%EC%9D%B4%EC%97%90%EC%9A%94
+  text_en: Why drag along Jena when it's not even your piece? Jena is a piece by Friedrich Witt.
+  note_en: A sentence from a list of parodies
+- text: 포브스 선정이 딸이에요
+  note: '''포브스 선정''과 섞은 말장난'
+  src: https://namu.wiki/w/%EC%98%88%EB%82%98%20%EC%84%A0%EC%A0%95%EC%9D%B4%20%EB%94%B8%EC%9D%B4%EC%97%90%EC%9A%94
+  best: true
+  text_en: 'This is the daughter of ''Forbes 선정'' (pun: 선정 also means ''selected by'')'
+  note_en: Pun mixing it with 'selected by Forbes'
+- text: 동물 반응 영상(틱톡·쇼츠 2022)
+  note: 2022년 '예나... 선정이 딸이에요' 대사에 동물이 반응하는 영상이 유행. 대사 직후 음악은 Resolver
+  src: https://namu.wiki/w/%EC%98%88%EB%82%98%20%EC%84%A0%EC%A0%95%EC%9D%B4%20%EB%94%B8%EC%9D%B4%EC%97%90%EC%9A%94
+  use: false

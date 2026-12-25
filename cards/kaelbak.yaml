@@ -1,0 +1,99 @@
+id: kaelbak
+name:
+  ko: 캘박
+  en: Kaelbak (Save the date)
+aliases:
+- 캘린더 박제
+- 캘박하다
+kind: line
+origin:
+  region: kr
+  source: 온라인 메신저·SNS (줄임말 신조어)
+  year: null
+  who: null
+  line: 캘박할게
+  look: 스마트폰 달력 앱이나 다이어리에 중요한 날짜와 시간을 저장하는 행동
+  verified: web
+  src: https://www.joongang.co.kr/article/25144129
+  src2: https://www.koreajoongangdaily.com/korea/think-english-yojeumdaehwa-sajeon-ep3-kaelbag-kebake-sabasa-patbung/10620521
+fetch:
+  query:
+  - 캘박 캘린더 박제
+  urls: []
+  local: null
+meaning: '''캘린더 박제''의 줄임말로 일정을 달력에 확실히 저장함'
+explain: '''캘린더 박제''를 줄인 말이다. 캘린더에 적고 ''박제''처럼 지워지지 않게 단단히 챙겨 둔다는 느낌을 담았다. 말로만 나중에 보자고 넘기지 않고 날짜와 시간을 아예 달력 앱이나
+  다이어리에 적어 약속을 확정할 때 쓴다.'
+meaning_en: Short for 'calendar taxidermy' (kaellindeo bakje), meaning locking a date firmly into your calendar
+  or planner so you won't forget.
+emotion:
+- 확정
+- 기대
+- 철저함
+use_when:
+- 친구와 다음 주 금요일 저녁 약속을 잡고 바로 달력에 넣을 때
+- 좋아하는 가수 콘서트 티켓팅 날을 미리 알림으로 걸어 둘 때
+- 조별 과제 발표일이나 시험 날짜를 공유 달력에 적어 둘 때
+- 가족 여행 출발 날짜가 정해져 휴가 계획을 맞춰 둘 때
+use_when_en:
+- Locking a Friday dinner plan with a friend into your phone calendar right away
+- Setting an alarm for a concert ticket sale date
+- Adding a group presentation or exam day to a shared calendar
+- Fixing the start date of a family trip so everyone books leave
+avoid:
+- 상사가 있는 공식 회의 초대 메일이나 거래처 일정 안내
+- 아직 시간이 확정되지 않은 가벼운 안부 인사
+avoid_en:
+- Formal meeting invites or client schedule emails
+- Vague catch-up remarks where no date has been decided
+swap:
+  keep:
+  - '''캘박''이라는 두 글자 축약'
+  change:
+  - 어미(~할게, ~해 둬, ~완료)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 달력 앱에 일정이 저장되는 화면 녹화 옆에 짧은 말풍선으로 붙이면 딱 맞다.
+  example:
+    situation: 대학 동기들과 종강 모임 날짜를 잡았을 때
+    text: 오케이 바로 캘박할게
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 흔히 쓰는 줄임말이라 저작권 부담이 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 약속 확정
+  - 일정 관리
+  - 다이어리 꾸미기
+  - 티켓팅 준비
+  see:
+  - 달력 앱
+  - 다이어리
+  - 글자
+  topic:
+  - 줄임말·신조어
+  - 친구
+  - 스마트폰·메신저
+  from:
+  - SNS·메신저
+  find:
+  - 달력에 박아 두기
+  - 일정 확정 줄임말
+  - 약속 잊지 않게 저장
+  - 다꾸 날짜 표시 말

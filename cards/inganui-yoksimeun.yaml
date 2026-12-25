@@ -1,0 +1,105 @@
+id: inganui-yoksimeun
+name:
+  ko: 인간의 욕심은 끝이 없고
+  en: Human greed is endless (same mistakes)
+aliases:
+- 인간의 욕심은 끝이 없고 같은 실수를 반복한다
+- 인간은 같은 실수를 반복한다
+kind: image
+origin:
+  region: kr
+  source: 디시인사이드 확산성 밀리언 아서 갤러리 합성 짤
+  year: 2013
+  who: 커뮤니티 이용자
+  line: 인간의 욕심은 끝이 없고 같은 실수를 반복한다
+  look: 아래쪽이 위쪽 얼굴의 눈매를 크게 당겨 잡은 2단 흑백풍 사진에 진지한 흰 자막이 나뉜 짤
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%B8%EA%B0%84%EC%9D%98%20%EC%9A%95%EC%8B%AC%EC%9D%80%20%EB%81%9D%EC%9D%B4%20%EC%97%86%EA%B3%A0%20%EA%B0%99%EC%9D%80%20%EC%8B%A4%EC%88%98%EB%A5%BC%20%EB%B0%98%EB%B3%B5%ED%95%9C%EB%8B%A4
+  src2: https://www.dongascience.com/ko/news/8949
+fetch:
+  query:
+  - 인간의 욕심은 끝이 없고 같은 실수를 반복한다
+  - 인간극장 오해 짤
+  urls: []
+  local: null
+meaning: 알면서도 욕심 때문에 똑같은 실패를 되풀이할 때 하는 자조
+explain: 2013년 7월 디시인사이드 이용자의 블로그 대문 글귀를 다른 사진과 2단으로 합성하며 퍼졌다. 자막 느낌 때문에 〈인간극장〉 장면으로 오해하는 사람이 많지만 방송 캡처가 아니다. 반성하고도
+  또 야식·과소비·미루기 같은 똑같은 실수를 반복할 때 쓴다.
+meaning_en: A two-panel captioned meme pairing a dramatic zoom-in with 'Human greed is endless and repeats the same
+  mistakes,' often mistaken for a documentary.
+emotion:
+- 체념
+- 자조
+- 웃김
+- 진지함
+use_when:
+- 어제 늦게 자서 후회해 놓고 오늘도 새벽까지 폰을 볼 때
+- 배부르다며 디저트를 또 시켜 먹고 후회할 때
+- 세일할 때 충동구매해서 안 입는 옷을 또 장바구니에 담을 때
+- 게임 강화에 실패해 접겠다고 했다가 다시 지를 때
+- 시험 기간마다 미리 공부하자고 다짐하고 또 벼락치기할 때
+use_when_en:
+- Scrolling on your phone until 3 a.m. the night after swearing you'd sleep early
+- Ordering dessert again right after saying you're way too full
+- Adding another unworn-looking sale item to your cart
+- Quitting a game after a bad upgrade streak, then trying one more time
+- Cramming before finals after promising all semester to start early
+avoid:
+- 합성에 쓰인 일반인 얼굴 사진을 상업 광고·유료 콘텐츠에 그대로 넣기
+- 실제 큰 사고나 피해자를 조롱하는 영상
+avoid_en:
+- Using the original photo of a private individual in commercial ads
+- Mocking real disasters or actual victims
+swap:
+  keep:
+  - 상하 2단으로 쪼갠 자막 호흡
+  - 두 번째 컷의 확대 클로즈업
+  change:
+  - 앞이나 뒤에 붙는 반복 실수의 내용
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 원본 인물 사진 대신 본인이나 상황 사진을 쓰고, 위 컷 1초→확대 컷 1.2초로 자막을 반씩 나눠 띄우면 딱 맞는다.
+  example:
+    situation: 다이어트 1일 차에 또 야식 앱을 켰을 때
+    text: 인간의 욕심은 끝이 없고 / 같은 실수를 반복한다
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2013
+risk:
+  level: high
+  note: 실존 일반인의 얼굴이 합성된 짤이에요. 사진 대신 문구와 두 칸 구성만 빌려 쓰세요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people: []
+  works:
+  - 디시인사이드 확산성 밀리언 아서 갤러리 짤
+  situations:
+  - 후회
+  - 반복 실수
+  - 자조
+  - 과소비
+  - 미루기
+  see:
+  - 2단 사진
+  - 눈 클로즈업
+  - 다큐풍 자막
+  topic:
+  - 말투·대사
+  from:
+  - 디시인사이드
+  find:
+  - 인간극장 같은 같은 실수 반복 짤
+  - 중2병 명언 2단 합성
+  - 또 실수할 때 쓰는 짤
+  - 눈 확대 자막 밈

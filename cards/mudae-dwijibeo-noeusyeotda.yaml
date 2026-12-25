@@ -1,0 +1,118 @@
+id: mudae-dwijibeo-noeusyeotda
+name:
+  ko: 무대를 뒤집어 놓으셨다
+  en: '"You totally flipped the stage!" (I Am a Singer 2)'
+aliases:
+- 박미경 무대를 뒤집어 놓으셨다
+- 백수단 선배님
+- 박미경 국어책 리액션
+- 봇미경
+kind: scene
+origin:
+  region: kr
+  source: 나는 가수다 2 (MBC) 2012년 5월 6일 방송
+  year: 2012
+  who: 박미경
+  line: 와! 역시 백수단 선배님! 오! 완전 무대를 뒤집어 놓으셨다.
+  look: 대기실에서 한쪽 머리를 짧게 민 여자 가수가 주먹을 쥐고 영혼 없이 감탄하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%AC%B4%EB%8C%80%EB%A5%BC%20%EB%92%A4%EC%A7%91%EC%96%B4%20%EB%86%93%EC%9C%BC%EC%85%A8%EB%8B%A4
+  src2: https://www.sportsseoul.com/news/read/676585
+fetch:
+  query:
+  - 박미경 무대를 뒤집어 놓으셨다
+  urls:
+  - url: https://www.youtube.com/watch?v=MvM9gk8Hwbs
+    start: '0:02.4'
+    end: '0:09.0'
+    note: 나는 가수다 2 대기실에서 박미경이 백수단 선배님이라며 감탄하는 장면
+  local: null
+meaning: 영혼 없이 늘어놓는 어색한 감탄
+explain: MBC 〈나는 가수다 2〉 생방송 대기실에서 박미경이 앞 순서 무대를 보고 한 반응. 밴드 이름을 '백수단'으로 잘못 말하고 말투도 굳어 있어 국어책 읽기 같다며 화제가 됐다. 누군가를
+  어색하게 한껏 치켜세울 때 쓴다.
+meaning_en: A stiff, scripted-sounding burst of praise from a live singing show, used to cheer someone on with robotic
+  enthusiasm.
+emotion:
+- 감탄
+- 어색함
+- 웃김
+use_when:
+- 발표가 끝난 팀원에게 할 말이 떠오르지 않아 일단 칭찬할 때
+- 조별 과제 발표를 마치고 내려오는 조원을 맞이할 때
+- 친구가 노래방에서 고음을 겨우 넘겼을 때
+- 교수님 앞에서 선배의 시연을 칭찬해야 할 때
+use_when_en:
+- When you can't think of what to say and just start praising a teammate who finished presenting
+- When a group-project partner steps down from the stage
+- When a friend barely hits the high note at karaoke
+- When you have to compliment a senior's demo in front of a professor
+avoid:
+- 진짜로 감동한 사람에게 건네는 진심 어린 축하
+- 박미경 본인을 놀리는 글
+- 광고·공모전에 방송 장면 그대로 쓰기
+avoid_en:
+- A heartfelt congratulation to someone truly moved
+- Posts that mock the singer herself
+- Using the broadcast clip as is in ads or contests
+swap:
+  keep:
+  - 또박또박 끊어 읽는 말투
+  - '''~셨다''로 끝내기'
+  change:
+  - 칭찬받는 사람
+  - 뒤집어 놓은 것(무대 대신 다른 말)
+edit:
+  layout: hero
+  sec: 6.5
+  audio: original
+  note: 6초쯤, 원래 소리 그대로. 앞에 칭찬받을 사람이 등장하는 장면을 먼저 보여 준다.
+  example:
+    situation: 발표를 끝내고 내려오는 조원에게
+    text: 와! 역시 조장님! 오! 완전 발표를 뒤집어 놓으셨다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 방송 장면이라 저작권은 MBC에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 박미경
+  works:
+  - 나는 가수다 2
+  situations:
+  - 감탄
+  - 어색한 칭찬
+  - 영혼 없는 반응
+  - 응원
+  see:
+  - 대기실
+  - 짧게 민 머리
+  - 주먹 쥔 손
+  - 여자 가수
+  topic:
+  - 예능
+  - 말투·대사
+  from:
+  - 나는 가수다 2
+  find:
+  - 대기실에서 감탄하는 여자 가수
+  - 영혼 없는 리액션 짤
+  - 백수단 선배님
+  - 국어책 읽는 리액션
+  - 박미경 짤
+  - 로봇 리액션
+variants:
+- text: 와 OO선배님, OO를 뒤집어노으셔따 오오
+  note: 누군가를 치켜세울 때 문장 틀만 가져다 쓴다
+  src: https://namu.wiki/w/%EB%AC%B4%EB%8C%80%EB%A5%BC%20%EB%92%A4%EC%A7%91%EC%96%B4%20%EB%86%93%EC%9C%BC%EC%85%A8%EB%8B%A4
+  text_en: Wow, senior OO, you totally flipped OO!
+  note_en: A fill-in-the-blank form that keeps the sentence frame to praise anything.

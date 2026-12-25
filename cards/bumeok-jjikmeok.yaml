@@ -1,0 +1,139 @@
+id: bumeok-jjikmeok
+name:
+  ko: 부먹 vs 찍먹
+  en: Pour vs dip
+aliases:
+- 부먹
+- 찍먹
+- 부먹파 찍먹파
+- 탕수육 논쟁
+- 탕수육 소스 논쟁
+- 부먹 찍먹 논쟁
+kind: format
+origin:
+  region: kr
+  source: 탕수육 소스 부먹·찍먹 논쟁(1990년대 이후 배달 탕수육 분리 포장에서 생김)
+  note: '나무위키: 유명해진 계기는 2013년 무한도전 맞짱 특집(정준하 부먹 vs 유재석 찍먹)과 같은 해 무한상사 회식 장면. 2018년 MBC 100분 토론 예고는 이후 사례.'
+  year: 2013
+  who: 네티즌 / 무한도전(정준하·유재석)
+  line: null
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EB%B6%80%EB%A8%B9%20vs%20%EC%B0%8D%EB%A8%B9
+fetch:
+  query:
+  - 부먹 찍먹 논쟁
+  urls:
+  - url: https://www.youtube.com/watch?v=HNMizme7Cjk
+    start: '5:20.0'
+    end: '5:48.0'
+    note: 'MBCentertainment(공식) — 소재: MBC 공식 ''[무한도전] ((무한상사)) 이것들이💢 나도 화낼 수 있쒀!!! 회식하다 마침내 폭발해버린 정과장?!''.'
+  local: null
+meaning: 탕수육 소스를 부을지 찍을지 편 가르기
+explain: 탕수육 소스를 고기 위에 부어 먹을지(부먹) 찍어 먹을지(찍먹)로 편을 가르는 논쟁. 떡볶이나 냉면 같은 다른 음식의 취향 대결에도 가져다 쓴다.
+meaning_en: '''Pour vs. dip'' — taking sides on whether to pour sauce over sweet-and-sour pork or dip it.'
+emotion:
+- 논쟁
+- 취향
+use_when:
+- A/B 취향 대결 장면
+- 떡볶이 국물에 튀김을 찍을지 담글지로 갈릴 때
+- 냉면에 식초를 넣을지 말지로 편이 갈릴 때
+- 피자를 소스에 찍어 먹을지 위에 뿌려 먹을지로 다툴 때
+use_when_en:
+- A/B taste-battle scenes
+- When people split over dipping or soaking fried food in tteokbokki sauce
+- When opinions divide over whether to add vinegar to cold noodles
+- When people argue over dipping pizza or pouring sauce on top
+avoid:
+- 한쪽을 진짜 틀렸다고 비하하는 어조
+- 탕수육 말고 무관한 메뉴 논쟁에 틀만 가져와 설명 없이 쓰기
+- 정치·세대 갈등으로 확대하기
+avoid_en:
+- A tone that puts one side down as truly wrong
+- Borrowing the format for an unrelated food debate with no explanation
+- Blowing it up into a political or generational fight
+swap:
+  keep:
+  - 양자택일 틀
+  change:
+  - 음식 소재
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 전체 화면 4초. 양자택일 틀을 반 박씩 번갈아 보여 주고 마지막 박에 내 선택. 소리 없음.
+  example:
+    situation: 치킨 순살·뼈 논쟁
+    text: 순살 vs 뼈
+    situation_en: Boneless vs. bone-in chicken debate
+    text_en: Boneless vs. bone-in
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 무한도전 장면을 쓴다면 방송 원본이니 짧게만 쓰세요.
+examples: []
+updated: '2026-12-15'
+labels:
+  people:
+  - 김풍
+  - 샘 킴
+  - 이연복
+  works:
+  - 탕수육으로 본 조선붕당의 이해(2013)
+  - 부먹이냐 찍먹이냐 - 탕수육과 진리들(인문학적 개소리)
+  - 냉장고를 부탁해
+  - 개그콘서트 이거 실화냐?(2017-02-26)
+  - 워크래프트 드레노어의 전쟁군주 시네마틱 패러디
+  - 걸리버 여행기(엔디언)
+  situations:
+  - 취향 갈림
+  - 호불호
+  - 음식 논쟁
+  - 편 가르기
+  - 탕수육
+  - 소스
+  - 갈등
+  - 회식
+  see:
+  - 탕수육
+  - 소스
+  topic:
+  - 음식
+  - 비교·대결
+  - 인터넷 문화
+  from:
+  - 냉장고를 부탁해
+  find:
+  - 탕수육 소스 붓기 찍기
+  - 먹는 방식 편 가르기
+  - 부어 먹기 찍어 먹기
+  - 중국집 논쟁
+  - 취향 대결
+  - 소스 논쟁
+variants:
+- text: 탕수육으로 본 조선붕당의 이해
+  note: 2013년 화제가 된 게시물 제목, 이후 수많은 패러디
+  src: https://namu.wiki/w/%EB%B6%80%EB%A8%B9%20vs%20%EC%B0%8D%EB%A8%B9
+  text_en: Understanding Joseon's political factions through sweet-and-sour pork
+  note_en: 'Namuwiki: viral 2013 post title, much parodied since'
+- text: 부먹이냐 찍먹이냐 - 탕수육과 진리들
+  note: 카뮈 '시지프 신화' 문장을 패러디한 페이스북 '인문학적 개소리' 글
+  src: https://namu.wiki/w/%EB%B6%80%EB%A8%B9%20vs%20%EC%B0%8D%EB%A8%B9
+  text_en: 부먹 or 찍먹 (pour or dip) — sweet-and-sour pork and its truths
+  note_en: 'Namuwiki: Facebook post parodying Camus''s Myth of Sisyphus'
+- text: 부먹은 이단의 상징
+  note: 햄갤·블라갤에서 쓰는 표현
+  src: https://namu.wiki/w/%EB%B6%80%EB%A8%B9%20vs%20%EC%B0%8D%EB%A8%B9
+  best: true
+  text_en: 부먹 (pouring the sauce) is the mark of heresy
+  note_en: 'Namuwiki: expression used in Warhammer/Bloodborne galleries'

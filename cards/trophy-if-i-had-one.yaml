@@ -1,0 +1,140 @@
+id: trophy-if-i-had-one
+name:
+  ko: 있었으면 여기 뒀을 텐데 (빈 받침대)
+  en: This Is Where I'd Put My Trophy If I Had One
+aliases:
+- Dinkleberg Dad Trophy
+- 티미 아빠 트로피
+- 없어서 비워둔 자리
+kind: image
+origin:
+  region: global
+  source: 애니메이션 티미의 못말리는 수호천사 (The Fairly OddParents) 'Father Time'
+  year: 2001
+  who: Mr. Turner (티미 아빠)
+  line: And this is where I'd put my trophy... if I had one!
+  look: 위 칸엔 텅 빈 받침대를 흐뭇하게 가리키고, 아래 칸엔 갑자기 화내며 소리치는 2단 만화 캡처.
+  verified: web
+  src: https://knowyourmeme.com/memes/this-is-where-id-put-my-trophy-if-i-had-one
+  src2: https://imgflip.com/meme/This-Is-Where-Id-Put-My-Trophy-If-I-Had-One
+fetch:
+  query:
+  - This is where I'd put my trophy template
+  - 있었으면 여기 뒀을 텐데 짤
+  urls:
+  - url: https://imgflip.com/meme/This-Is-Where-Id-Put-My-Trophy-If-I-Had-One
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/2eto0c.jpg
+  page: https://imgflip.com/meme/This-Is-Where-Id-Put-My-Trophy-If-I-Had-One
+  file: cache/_templates/trophy-if-i-had-one.jpg
+  size:
+  - 600
+  - 836
+  blank: true
+  animated: false
+  boxes:
+  - name: 여기 내 ~ 놓는 자리임
+    x: 0.04
+    y: 0.36
+    w: 0.92
+    h: 0.13
+    style: outline
+    align: center
+    valign: bottom
+  - name: 있었으면 말이지!
+    x: 0.04
+    y: 0.85
+    w: 0.92
+    h: 0.13
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: 600x836 imgflip 빈 틀(2eto0c.jpg). 이전 사본(300x418)은 작아 교체.
+meaning: 자랑할 것을 놓을 자리만 있고 정작 없어 분통 터지는 짤
+explain: 애니메이션 《티미의 못말리는 수호천사》에서 티미의 아빠가 트로피 놓을 자리를 뿌듯하게 가리키다가, 트로피가 없다며 버럭하는 장면이다. 내세울 성과나 물건이 하나도 없어 억울할 때 쓴다.
+meaning_en: Fuming that you have a place for a trophy but no trophy.
+emotion:
+- 억울함
+- 분노
+- 자조
+- 웃김
+use_when:
+- 이력서 수상 경력 칸이 4학년까지 비어 있을 때
+- 애인 사진 넣으려고 산 액자에 견본 사진만 있을 때
+- 집들이에서 요리 실력을 보여 주겠다며 빈 냄비를 내놓을 때
+- 게임 업적 창을 열었는데 1등 기록이 하나도 없을 때
+use_when_en:
+- When the awards section of your résumé is still empty in senior year
+- When the frame bought for a partner's photo still holds the sample
+- When you promise to show off your cooking with an empty pot
+- When your achievement screen has zero first places
+avoid: []
+swap:
+  keep:
+  - 빈 받침대 가리키기(1컷) → 급발진 분노(2컷)
+  change:
+  - 위/아래 칸 중 '트로피' 자리에 없는 대상 이름
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 빈 선반을 천천히 보여 준 뒤 화내는 칸으로 툭 끊고, 마지막 말만 빨간 큰 글씨로 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 니켈로디언 애니메이션이라 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 여기가 트로피를 놓을 자리란다. 하지만 없어!!!
+  note: 루리웹 유머 게시판 '이 공간을 어떻게 사용하겠습니까?' 글의 댓글(2024-08-10). 빈 공간 사진에 대사를 우리말로 옮겨 답함
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/67186239
+  best: true
+  text_en: This is where I'd put my trophy. If I had one!!!
+  note_en: Ruliweb comment (2024-08) on an empty-space photo
+- text: This is where I would put my achievements! IF I HAD ONE!
+  note: 'Know Your Meme 예시 갤러리: 빈 받침대 짤 글자 바꾸기'
+  src: https://knowyourmeme.com/memes/this-is-where-id-put-my-trophy-if-i-had-one
+  note_en: 'Know Your Meme gallery: empty pedestal meme with swapped text'
+- text: THIS IS WHERE I'D PUT MY EVIDENCE, CONSPIRACY THEORISTS, IF I HAD ANY!
+  note: 'Know Your Meme 예시 갤러리: 음모론자 놀리는 버전'
+  src: https://knowyourmeme.com/memes/this-is-where-id-put-my-trophy-if-i-had-one
+  note_en: 'Know Your Meme gallery: version mocking conspiracy theorists'
+- text: This is where i'd put my first place trophies.. if i HAD ANY | Fall Guys PS4
+  note: Know Your Meme에 실린 유튜브 영상 제목(폴가이즈 1등 못 한 플레이 영상)
+  src: https://knowyourmeme.com/memes/this-is-where-id-put-my-trophy-if-i-had-one
+  note_en: YouTube title on Know Your Meme (Fall Guys run that missed 1st place)
+labels:
+  see:
+  - 받침대
+  - 트로피
+  - 분노
+  topic:
+  - 애니·만화
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 티미의 못말리는 수호천사
+  find:
+  - 텅 빈 받침대
+  - 상 없는 진열대
+  - 있었으면 여기 뒀다
+  - 억울해서 소리침
+  - 성과 없음 한탄
+  - 허탈하게 분통
+  - 2단 만화 소리침
+  - 없는 트로피

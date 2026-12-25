@@ -1,0 +1,132 @@
+id: tee-won
+name:
+  ko: 티~원
+  en: null
+aliases:
+- 티~~원
+- T1 네임콜
+- 티~~~~원!
+- 티~원 (랄로톤으로)
+- 랄~로
+kind: sound
+origin:
+  region: kr
+  source: 랄로가 유행시킨 T1 네임콜에서 유래. LCK 중계진의 억지 콜 '티~~~~원!'이 T1 부진 시즌(2026)에 조롱 용법으로 번짐
+  year: 2026
+  who: 랄로 / LCK 캐스터
+  line: 티~~~~원!
+  look: 특유의 길게 늘이는 톤의 네임콜 음성
+  verified: web
+  src: https://namu.wiki/w/%ED%8B%B0~%EC%9B%90
+fetch:
+  query:
+  - 티~원 밈 랄로
+  urls: []
+  local: null
+meaning: 애매한 걸 억지로 띄우며 길게 외치는 추임새
+explain: 스트리머 랄로가 특이한 톤으로 따라 한 T1 응원 콜에서 나왔다. T1이 애매하게 이겨도 중계진이 억지로 외치던 것을 비꼬며 퍼졌고, 방송에선 말 추임새로도 쓴다. 별것 아닌 성과를 반어적으로
+  띄울 때 쓴다.
+meaning_en: A long drawn-out 'Tee~won!' used to mock-praise something underwhelming or as a verbal filler.
+emotion:
+- 조롱
+- 추임새
+- 반어
+use_when:
+- 과제를 마감 1분 전에 간신히 내고 스스로 환호할 때
+- 친구가 달걀프라이를 안 터뜨렸다고 자랑할 때
+- 조별 회의에서 파일 이름 하나 정하고 박수 칠 때
+- 주차를 세 번 고쳐 겨우 넣은 친구를 띄워 줄 때
+use_when_en:
+- When you submit a minute before the deadline and cheer
+- When a friend brags about not breaking the yolk
+- When the team applauds itself for naming one file
+- When you hype a friend who parked on the third try
+avoid:
+- 특정 선수·스트리머를 조롱하는 쪽으로 쓰기
+- 성별 비하 맥락과 묶어 쓰기
+- 금지어가 있는 플랫폼에서 쓰기
+avoid_en:
+- Mocking a specific player or streamer
+- Tying it to gender-insulting contexts
+- Platforms where it is a banned word
+swap:
+  keep:
+  - 길게 늘이는 톤
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 애매한 성과를 반어적으로 띄워 줄 때 컷 첫 박에 길게 늘인 톤으로 맞춘다. 대상은 사물·내 자신으로만. 원음 -12~-6dB.
+  example:
+    situation: 팀플 발표 끝
+    text: 티~~~~원!
+    situation_en: End of the team presentation
+    text_en: 티~~~~원! (Tee-won chant)
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 일부 커뮤니티에서는 금지어이고 방송 플랫폼에 따라 제재될 수 있어요. 특정 선수를 놀리는 말로도 쓰이니 대상을 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 랄로
+  - LCK 캐스터·해설진
+  works:
+  - 리그 오브 레전드
+  - LCK
+  - T1
+  - 리그 오브 레전드 갤러리
+  situations:
+  - 조롱
+  - 반어
+  - 응원
+  - LoL
+  - T1
+  - 추임새
+  - 방송 멘트
+  - 애매한 승리
+  see:
+  - 응원
+  topic:
+  - e스포츠
+  - 게임
+  - 말투·대사
+  from:
+  - 리그오브레전드
+  - 롤
+  - LCK
+  find:
+  - 티원 외치는 소리
+  - 길게 늘인 이름 소리
+  - 랄로 목소리
+  - T1 응원 소리
+  - 롤 중계 소리
+  - 조롱 추임새
+  - 롤 팬 응원
+  - 이름 늘여 부르기
+variants:
+- text: 티~원 (랄로톤으로)
+  note: 랄로 특유의 톤을 붙인 파생. 'X~X (~하는 톤으로)' 형태로 쓰임
+  src: https://namu.wiki/w/%ED%8B%B0~%EC%9B%90
+  use: false
+- text: 랄~로
+  note: X~X 꼴 조롱 용법의 대표 사례로
+  src: https://namu.wiki/w/%ED%8B%B0~%EC%9B%90
+  text_en: 랄~로 (Ral~lo)
+  note_en: Cited in the article as a typical 'X~X' mocking use
+- text: 라~면 (맛있는 톤으로)
+  note: 의미 없이 단어를 성조 추임새로 부르는 예
+  src: https://namu.wiki/w/%ED%8B%B0~%EC%9B%90
+  best: true
+  text_en: 라~면 (ra~myeon, in a delicious tone)
+  note_en: 'Usage: chanting a word with a tone as meaningless filler'

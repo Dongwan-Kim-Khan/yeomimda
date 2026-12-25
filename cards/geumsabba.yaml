@@ -1,0 +1,112 @@
+id: geumsabba
+name:
+  ko: 금사빠
+  en: Falls in love fast
+aliases:
+- 금새 사랑에 빠지다
+- 쉽사빠
+kind: line
+origin:
+  region: kr
+  source: 2010년대 초반 신조어
+  year: null
+  who: null
+  line: 금방 사랑에 빠지다
+  look: 자막 한 줄. 쉽게 반하는 장면 위 "금사빠".
+  verified: web
+  src: https://namu.wiki/w/%EA%B8%88%EC%82%AC%EB%B9%A0
+  src2: https://slangdunk.com/ko/w/ko/%EA%B8%88%EC%82%AC%EB%B9%A0
+fetch:
+  query:
+  - 금사빠 뜻
+  - 금사빠 유래
+  urls: []
+  local: null
+meaning: 금방 사랑에 빠지는 사람·성향
+explain: '''금방 사랑에 빠지다''의 줄임말로 2010년대 초반 신조어. 쉽게 반하는 사람이나 그런 성향을 말한다.'
+meaning_en: A person who gets a crush at the drop of a hat
+emotion:
+- 설렘
+- 웃김
+- 공감
+use_when:
+- 쉽게 반하는 친구·나를 소개하는 자막
+- 연애 상황 숏폼
+- 짝꿍말 "금사식" 반전
+use_when_en:
+- Captions introducing a friend or me who crushes easily
+- Dating-situation shorts
+- Twist with its pair word 'geumsasik' (falls out fast)
+avoid:
+- 특정 개인의 연애 이력을 놀리기
+avoid_en:
+- Teasing a specific person's dating history
+swap:
+  keep:
+  - 줄임말 "금사빠"
+  change:
+  - 대상(사람·물건에 쉽게 반함)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: null
+  example:
+    situation: 학식 먹다 눈 마주친 사람에게 반한 나
+    text: 금사빠
+    situation_en: Me falling for someone I locked eyes with at lunch
+    text_en: 금사빠 (falls in love fast)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 연애
+  - 짝사랑
+  - 쉽게 반함
+  - 연애 성향
+  topic:
+  - 연애
+  - 줄임말·신조어
+  find:
+  - 쉽게 반하는 사람
+  - 금방 좋아하게 됨
+  - 첫눈에 반한 자막
+  - 사랑에 쉽게 빠짐
+  - 잘 반하는 성격
+  - 심쿵 자막
+  - 쉽게 설레는 사람
+variants:
+- text: 바로바로 카톡답하는 고돌주는 금사빠
+  note: 디시 마이너갤 글 제목, 답장 빠른 사람을 금방 사랑에 빠진다고 놀림
+  src: https://gall.dcinside.com/mgallery/board/view/?id=dow100&no=1571568
+  best: true
+  text_en: Go Dol-ju, who replies on KakaoTalk instantly, is a 금사빠 (falls in love fast)
+  note_en: DC minor gallery title teasing a fast replier
+- text: 금사식
+  note: '슬랭덩크: 금방 사랑이 식는 사람(짝꿍 표현)'
+  src: https://slangdunk.com/ko/w/ko/%EA%B8%88%EC%82%AC%EB%B9%A0
+  use: false
+- text: 늦사빠
+  note: '슬랭덩크가 나무위키 표현으로 소개: 늦게 빠지는 사람'
+  src: https://slangdunk.com/ko/w/ko/%EA%B8%88%EC%82%AC%EB%B9%A0
+  use: false
+- text: 탐정의 정실은 퍼소이며, 애슐리는 금사빠에 불과하다
+  note: 디시 게임 갤 글 제목, 게임 캐릭터 커플링 논쟁
+  src: https://gall.dcinside.com/mgallery/board/view/?id=silverpalace&no=81797
+  text_en: The detective's true partner is 퍼소; Ashley is just a 금사빠 (falls in love fast)
+  note_en: DC game gallery title; character shipping debate

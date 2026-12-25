@@ -1,0 +1,102 @@
+id: malhaneun-gamja
+name:
+  ko: 말하는 감자
+  en: Talking Potato
+aliases:
+- 말하는 감자입니다
+- 말하는 감자 수준
+- 감자 같은 나
+kind: line
+origin:
+  region: kr
+  source: 대학생 익명 커뮤니티 (에브리타임)
+  year: null
+  who: null
+  line: 나는 말하는 감자다
+  look: 별다른 스펙이나 지식 없이 자리만 지키고 있는 자신을 멍한 감자에 빗댄 자조적 표현
+  verified: web
+  src: https://news.knsu.ac.kr/news/articleView.html?idxno=795
+  src2: http://www.sisunnews.co.kr/news/articleView.html?idxno=229755
+fetch:
+  query:
+  - 말하는 감자 뜻
+  - 말하는 감자 유래
+  urls: []
+  local: null
+meaning: 아는 것도, 내세울 것도 부족하다고 느낄 때 자신을 낮춰 부르는 자조적 말
+explain: 대학생 커뮤니티 에브리타임에 고학년이 된 작성자가 '전공 지식도 부족하고 내세울 게 없다, 나는 말하는 감자다'라고 적은 글이 공감을 얻으며 퍼졌다. 수업·취업 준비·신입 시절 등 주변이
+  다 유능해 보여 위축될 때 스스로를 유머 있게 낮추며 쓴다.
+meaning_en: A self-deprecating Korean college slang term calling yourself a 'talking potato' when you feel clueless
+  or underqualified compared to everyone else.
+emotion:
+- 자조
+- 공감
+- 겸손
+use_when:
+- 전공 수업에서 교수님 질문을 받았는데 아무것도 떠오르지 않을 때
+- 대단한 스펙으로 꽉 찬 동기들의 자기소개서를 옆에서 봤을 때
+- 신입 알바·인턴 첫날 시키는 일만 겨우 따라가고 있을 때
+- 스터디 모임에서 다들 전문 용어를 쏟아내는데 나만 고개만 끄덕일 때
+use_when_en:
+- When the professor calls on you and your mind goes completely blank
+- When you glance at a classmate's stacked resume
+- When you're barely following basic instructions on your first day at work
+- When everyone in a study group uses jargon and you just nod
+avoid:
+- 다른 사람의 실력이나 노력을 깎아내리며 조롱하기
+- 진짜 자기소개서·면접 등 신뢰를 보여야 하는 공식 답변
+avoid_en:
+- Putting down someone else's skills or effort
+- Formal cover letters or interviews where you need to show confidence
+swap:
+  keep:
+  - 자신에게 붙이는 "말하는 감자" 비유
+  change:
+  - '앞에 붙는 신분·상황(예: 신입, 4학년, 취준생)'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 어리둥절한 표정 컷 위에 자막이나 조그만 감자 아이콘을 붙여 쓴다.
+  example:
+    situation: 첫 코딩 팀 회의에서 설명을 하나도 못 알아듣고
+    text: 오늘도 말하는 감자처럼 고개만 끄덕이다 왔다
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 일상에서 널리 쓰는 자조 표현이라 저작권 걱정은 없지만, 남에게 붙이면 무례하게 들릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 대학생
+  - 자조
+  - 신입
+  - 스터디
+  - 취업 준비
+  see:
+  - 감자
+  - 자막
+  - 글
+  topic:
+  - 말투·대사
+  - 표정 짤
+  - 학교
+  from:
+  - 에브리타임
+  find:
+  - 아는 거 없는 대학생 별명
+  - 스펙 부족 자조 표현
+  - 가만히 있는 감자 같다는 말
+  - 말만 할 줄 아는 감자

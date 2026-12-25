@@ -1,0 +1,15 @@
+# 필수 (검색·카드 읽기·짤 만들기·사이트)
+pyyaml>=6
+pillow>=10
+numpy>=1.26
+
+# MCP 서버 (scripts/mcp_server.py)
+mcp>=1.2            # 개발·시험은 mcp 2.4.0 (mcp 1.x 는 FastMCP 로 대체 동작)
+
+# 뜻으로 찾기 (선택 — 없으면 낱말 검색으로 동작). 모델은 `python scripts/embed.py get` 으로 따로 받는다(약 1.1GB).
+onnxruntime>=1.18
+tokenizers>=0.20,<1    # 1.0 은 API가 바뀌어(encode_batch·enable_truncation 없음) 아직 못 씀
+huggingface_hub>=0.25
+
+# 원본 영상 구간 받기 (선택, fetch 명령·fetch_meme_clip 도구) — 그리고 ffmpeg 가 PATH 에 있어야 함
+yt-dlp

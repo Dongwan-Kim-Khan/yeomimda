@@ -1,0 +1,135 @@
+id: nugunya
+name:
+  ko: 누구냐, 넌
+  en: Who are you?
+aliases:
+- 누구냐 넌
+- 누구냐 너
+- 올드보이 누구냐
+kind: line
+origin:
+  region: kr
+  source: 올드보이 (영화)
+  year: 2003
+  who: 오대수(최민식)
+  line: 누구냐, 넌
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EC%98%A4%EB%8C%80%EC%88%98
+  src2: https://www.wikitree.co.kr/articles/1003501
+fetch:
+  query:
+  - 올드보이 누구냐 넌
+  urls:
+  - url: https://www.youtube.com/watch?v=cWo6oUqiudU
+    start: '0:04.5'
+    end: '0:09.0'
+    note: 영화 올드보이(2003) 선글라스를 쓴 오대수(최민식)가 전화기를 들고 "누구냐, 넌?"이라고 묻는 장면(0:06~0:08 입모양 발화 확인)
+  local: null
+meaning: 정체 모를 상대 추궁
+explain: 영화 〈올드보이〉에서 오대수가 정체 모를 상대에게 던지는 대사. 모르는 사람이 갑자기 나타났을 때 추궁하듯 '누구냐, 넌' 하고 말할 때 쓴다.
+meaning_en: '''Who are you?'' (from Oldboy) — grilling someone of unknown identity.'
+emotion:
+- 의문
+- 분노
+use_when:
+- 낯선 사람·갑툭튀 등장
+- 밤에 모르는 사람이 갑자기 방문 앞에 서 있을 때
+- 내 자리에 처음 보는 사람이 앉아 있을 때
+- 단톡방에 모르는 프로필이 불쑥 들어왔을 때
+use_when_en:
+- A stranger or something popping up out of nowhere
+- When an unknown figure suddenly stands at your door at night
+- When a stranger is sitting in your seat
+- When an unfamiliar profile suddenly joins the group chat
+avoid:
+- 진짜 침입자·범죄 상황에 쓰기
+- 영화 장면을 길게 쓰기(저작권)
+- 대사를 바꿔 쓰기
+avoid_en:
+- Real intruder or crime situations
+- Using the film scene at length (copyright)
+- Changing the wording of the line
+swap:
+  keep:
+  - 대사
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 낯선 사람이 갑자기 나타나는 컷 첫 박에 얹는다. 무음.
+  example:
+    situation: 처음 보는 조원이 출석
+    text: 누구냐. 넌?
+    situation_en: A teammate I've never seen shows up
+    text_en: Who are you?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 오대수(최민식)
+  - 이우진(유지태)
+  - 박찬욱(감독)
+  works:
+  - 올드보이(2003)
+  situations:
+  - 정체 추궁
+  - 전화
+  - 복수
+  - 정체불명 상대
+  - 추궁
+  - 긴장
+  - 대치
+  see:
+  - 남자
+  - 어두운 방
+  topic:
+  - 영화
+  - 말투·대사
+  - 공포
+  from:
+  - 올드보이
+  find:
+  - 정체 묻기
+  - 누구냐고 추궁
+  - 낯선 사람에게 하는 말
+  - 영화 명대사
+  - 아저씨 대사
+  - 수상한 사람
+  - 갇힌 남자
+  - 정체 추궁
+variants:
+- text: 누구냐 넌!? ㅋ 거울보는 아기 허스키
+  note: 네이트판 글 제목. 거울 속 자기를 보고 놀라는 강아지 영상에 붙임
+  src: https://pann.nate.com/talk/117592312
+  best: true
+  text_en: 누구냐 넌!? (Who are you!?) lol Baby husky looking in the mirror
+  note_en: 'Nate Pann title: a puppy startled by its reflection'
+- text: 누구냐, 너
+  note: 흔히 '너'로 잘못 기억하는 만델라 효과 사례 — 원래 대사는 '누구냐, 넌'
+  src: https://namu.wiki/w/%EC%98%A4%EB%8C%80%EC%88%98
+  use: false
+- text: 누구냐 넌🐱
+  note: 더쿠 스퀘어 글 제목. 고양이 사진에 붙임
+  src: https://theqoo.net/square/3882936108
+  text_en: 누구냐 넌 (Who are you?) 🐱
+  note_en: TheQoo board post title, on a cat photo
+- text: 쌀집최씨의 건강한 다이어트 - 비만.. 누구냐 넌
+  note: 네이트판 글 제목. 비만의 정체를 파헤친다는 뜻으로 씀
+  src: https://pann.nate.com/talk/319448020
+  text_en: Rice-shop Choi's healthy diet - Obesity.. 누구냐 넌 (who are you)?
+  note_en: Nate Pann title; digging into what obesity really is

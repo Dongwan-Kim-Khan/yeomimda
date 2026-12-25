@@ -1,0 +1,138 @@
+id: evil-kermit
+name:
+  ko: 흑화 커밋 (내면의 악마)
+  en: Evil Kermit
+aliases:
+- 후드 커밋
+- 다크 커밋
+- 나 vs 내 안의 악마
+kind: image
+origin:
+  region: global
+  source: 영화 머펫 모스트 원티드 (Muppets Most Wanted, 2014) — 2016 Twitter 밈화
+  year: 2016
+  who: 커밋과 검은 후드를 쓴 악당 도플갱어 콘스탄틴
+  line: null
+  look: 왼쪽의 순진한 커밋과 오른쪽 검은 로브·후드를 뒤집어쓴 흑화 커밋이 마주 보는 가로 이미지. 글자는 사진 위에 얹는다.
+  verified: web
+  src: https://knowyourmeme.com/memes/evil-kermit
+  src2: https://imgflip.com/meme/Evil-Kermit
+fetch:
+  query:
+  - Evil Kermit meme template
+  - 흑화 커밋 짤
+  urls:
+  - url: https://imgflip.com/meme/Evil-Kermit
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/1e7ql7.jpg
+  page: https://imgflip.com/meme/Evil-Kermit
+  file: cache/_templates/evil-kermit.jpg
+  size:
+  - 700
+  - 325
+  blank: true
+  animated: false
+  boxes:
+  - name: 나 (이성적 다짐)
+    x: 0.04
+    y: 0.02
+    w: 0.92
+    h: 0.25
+    style: outline
+    align: center
+    valign: top
+  - name: 내 안의 나 (유혹)
+    x: 0.04
+    y: 0.72
+    w: 0.92
+    h: 0.26
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: imgflip 표준 빈 틀(상단 흰 여백 없는 원본 사진형). 글자는 사진 위·아래에 자막처럼 얹는 틀.
+meaning: 내 안의 게으른 악마가 유혹하는 속마음 짤
+explain: 영화 '머펫 모스트 원티드'(2014)의 개구리 커밋과 검은 로브를 쓴 닮은꼴이 마주 보는 장면이다. 2016년 트위터에서 '나'와 '내 안의 나'의 대화로 퍼졌다. 하면 안 되는 걸
+  알면서 속삭임에 넘어갈 때 쓴다.
+meaning_en: Your lazy inner devil tempting the sensible you.
+emotion:
+- 유혹
+- 게으름
+- 내적갈등
+- 자조
+use_when:
+- 도서관에 가려는데 5분만 눕자는 목소리가 들릴 때
+- 출근 알람을 끄면서 택시 타면 된다고 속삭일 때
+- 월말 잔고를 보고도 할부면 괜찮다고 꼬실 때
+- 룸메이트가 아껴 둔 과자를 하나쯤 모를 거라 생각할 때
+use_when_en:
+- When a voice says lie down for five minutes before the library
+- When you silence the alarm and promise yourself a taxi
+- When installments make an empty balance seem fine
+- When surely your roommate won't miss one snack
+avoid: []
+swap:
+  keep:
+  - 일반 커밋 vs 검은 후드 커밋 대비
+  change:
+  - 상단 '나:' / '내 안의 나:' 2줄 대화
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 평소의 나와 후드를 쓴 나를 번갈아 잘라 붙이고, 유혹하는 대사만 낮은 목소리로 넣는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 디즈니 영화 머펫 캐릭터에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 'me: sees a fluffy dog / me to me: steal him'
+  note: 2016-11 트위터 첫 글. 커밋=나, 흑화 커밋=내 속마음
+  src: https://knowyourmeme.com/memes/evil-kermit
+  best: true
+  note_en: 'First tweet, 2016-11: Kermit=me, evil Kermit=inner me'
+- text: 'kermit: who are you jungkook: i''m you but stronger.'
+  note: BTS 'Fake Love' 티저 정국 장면에 같은 구도를 붙인 트윗
+  src: https://knowyourmeme.com/memes/evil-kermit
+  note_en: 'Tweet: same framing on Jungkook in BTS ''Fake Love'' teaser'
+- text: WOULD YOU RATHER TELL THE TEACHER SHE FORGOT TO GIVE US HOMEWORK OR DEATH
+  note: imgflip 대표 짤. 숙제 안 낸 걸 선생님께 말하자는 친구를 흑화 커밋이 협박
+  src: https://imgflip.com/i/52y5q8
+  note_en: 'imgflip top: evil Kermit threatens the homework snitch'
+labels:
+  see:
+  - 개구리
+  - 후드
+  - 로브
+  - 마주 보는 두 캐릭터
+  topic:
+  - 표정 짤
+  - 영어권 밈
+  - 캐릭터
+  from:
+  - 머펫 쇼
+  - 세서미 스트리트
+  find:
+  - 내 안의 악마
+  - 검은 옷 개구리
+  - 나쁜 쪽 속삭임
+  - 충동 유혹
+  - 게으른 마음
+  - 두 개의 마음
+  - 유혹하는 개구리
+  - 착한 개구리 나쁜 개구리

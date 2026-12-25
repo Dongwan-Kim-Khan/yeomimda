@@ -1,0 +1,113 @@
+id: yosho-hai-yoiyoi
+name:
+  ko: 요쇼 하이 요이요이
+  en: Mochi Incident
+aliases:
+- 모찌 인시던트
+- 떡메치기
+- 유쇼 하이 요이요이
+- 요쇼 하이
+kind: scene
+origin:
+  region: global
+  source: 유튜브 もちもち mochimochi 채널 떡메치기 영상(2025-10 초 전 세계 유행)
+  year: 2025
+  who: もちもち mochimochi
+  line: 요쇼 하이 요이요이
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EC%9A%94%EC%87%BC%20%ED%95%98%EC%9D%B4%20%EC%9A%94%EC%9D%B4%EC%9A%94%EC%9D%B4
+fetch:
+  query:
+  - 요쇼 하이 요이요이 mochi
+  urls:
+  - url: https://www.youtube.com/watch?v=HKq6SUvsGhg
+    start: '0:00.0'
+    end: '0:10.0'
+    note: '''YUSHO OI OI OI … [ORIGINAL MEME]''(85초, 개인 업로드). 0~1:17은 교토 떡메치기 원본 화면(떡메 든 남자와 반죽 뒤집는 여자)이 반복되고 1:18부터
+      채널 엔드카드가 나옴.'
+  local: null
+meaning: 떡 치는 리듬 구호가 리믹스로 퍼짐
+explain: 유튜브 もちもち mochimochi 채널의 떡메치기 영상에서 나온 구호로, 2025년 10월 초 전 세계에 유행해 리믹스로 퍼졌다. 박자를 맞춘 반복 구호 장면에 쓴다.
+meaning_en: A rhythmic chant used when pounding mochi, spread through remixes.
+emotion:
+- 리듬
+- 웃김
+use_when:
+- 박자 컷 편집
+- 반복 구호 장면
+- 친구들과 반복되는 구호로 박자를 맞춰 일할 때
+- 이삿짐을 함께 나르며 구호를 외칠 때
+- 응원단이 박자에 맞춰 구호를 반복하는 장면
+use_when_en:
+- Beat-cut edits
+- Scenes with a repeated chant
+- When friends use a chant to keep rhythm while working
+- When you chant together while hauling boxes
+- A cheer squad repeating a chant on beat
+avoid:
+- 원본 영상·리믹스를 그대로 쓰기
+- 진지한 장면에 쓰기
+- 구호를 길게 반복해 지치게 하기
+avoid_en:
+- Using the original video or remixes in contest entries or ads
+- Using it on a serious scene
+- Repeating the chant so long it wears people out
+swap:
+  keep:
+  - 리듬 구호
+  change:
+  - 자막
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초, 원음. 박 자르기 편집 앞부분에 구호 리듬이 닿게 시작점을 맞춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  popular_since: 2025-10
+risk:
+  level: high
+  note: 원본 영상과 리믹스에 저작권이 있어요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - もちもち mochimochi(채널 출연 남녀 2인)
+  works:
+  - もちもち mochimochi 유튜브 채널 떡메치기 영상
+  situations:
+  - 리듬 구호
+  - 떡메치기
+  - 박자 맞추기
+  - 따라 하기
+  - 챌린지
+  - 리믹스
+  see:
+  - 떡
+  - 떡메
+  topic:
+  - 효과음
+  - 음식
+  - 일본 밈
+  from:
+  - 모치모치
+  find:
+  - 떡 치는 구호
+  - 일본 떡메치기
+  - 리믹스 구호
+  - 떡 만드는 영상
+  - 추임새 소리
+  - 일본 구호
+  - 떡방아
+  - 박자 맞춰 외침
+variants:
+- text: 요쇼 하이 요이요이 리믹스
+  note: 이 구호로 만든 리믹스가 나와 더 유행했고, 떡메치기 영상을 따라 하는 영상도 많이 올라옴
+  src: https://namu.wiki/w/%EC%9A%94%EC%87%BC%20%ED%95%98%EC%9D%B4%20%EC%9A%94%EC%9D%B4%EC%9A%94%EC%9D%B4
+  use: false

@@ -1,0 +1,137 @@
+id: chimdae-gwahak
+name:
+  ko: 침대는 과학입니다
+  en: A bed is science
+aliases:
+- 침대는 가구가 아닙니다
+- 침대는 과학
+- 에이스침대 광고
+- OO는 과학입니다
+- 침대=과학
+kind: line
+origin:
+  region: kr
+  source: 에이스침대 광고(1993, 박상원), 내레이션 성우 민응식
+  year: 1993
+  who: 박상원(광고), 민응식(내레이션)
+  line: 침대는 가구가 아닙니다. 침대는 과학입니다.
+  look: 중후한 내레이션과 침대 광고 영상, '○○는 ○○입니다' 응용 자막이 흔함
+  verified: checked
+  src: https://namu.wiki/w/%EC%B9%A8%EB%8C%80%EB%8A%94%20%EA%B3%BC%ED%95%99%EC%9E%85%EB%8B%88%EB%8B%A4
+fetch:
+  query:
+  - 침대는 과학입니다 광고 원본
+  - 에이스침대 침대는 가구가 아닙니다
+  urls:
+  - url: https://www.youtube.com/watch?v=MhWr9YLCZMs
+    start: '0:12.5'
+    end: '0:16.8'
+    note: ACE BED(공식) — 에이스침대 1993 혼수편 공식 광고. 박상원 옆 세로 자막 '침대는 가구가 아닙니다'(0:12.5) 뒤에 로고와 '침대는 과학입니다'(0:14.5)가 나옴.
+  local: null
+meaning: 아무것이나 과학이라며 근엄하게 단정하는 광고 말
+explain: 1993년 박상원이 출연한 에이스침대 광고의 '침대는 가구가 아닙니다, 침대는 과학입니다'에서 나왔다. 시험에서 침대를 틀리는 아이가 나왔다는 얘기가 돌 만큼 퍼졌다. 사소한 것을 진리처럼
+  단언할 때 쓴다.
+meaning_en: '''X is science'' — a solemn ad slogan stuck onto trivial things'
+emotion:
+- 단정
+- 웃김
+use_when:
+- 라면 물 양은 감이 아니라고 진지하게 가르칠 때
+- 낮잠 시간 이십 분의 중요성을 근거 없이 설파할 때
+- 에어컨 앞 명당자리를 고른 이유를 설명할 때
+- 치킨 반반 비율을 정하는 회의에서 목소리를 깔 때
+use_when_en:
+- When you gravely teach that ramen water is no guessing game
+- When you preach the twenty-minute nap with zero evidence
+- When you explain why you chose the best seat by the AC
+- When you lower your voice in the half-and-half chicken debate
+avoid:
+- 광고 내레이션 톤을 바꿔 쓰기(중후하고 단정하는 톤이 웃음)
+- 정말 과학적 사실을 설명하는 장면에 쓰기(비꼼이 안 읽힘)
+- 원본 광고 영상·성우 목소리를 그대로 가져오기
+avoid_en:
+- Changing the ad narration tone (the deep, firm voice is the joke)
+- Explaining real science (the sarcasm won't come across)
+- Using the original ad footage or the narrator's voice as is
+swap:
+  keep:
+  - 단정하는 내레이션 톤
+  change:
+  - ○○ 자리
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 낮은 목소리 톤의 두 줄 자막 'OO는 OO가 아닙니다 / 과학입니다'를 한 박 간격으로 띄운다.
+  example:
+    situation: 4시간 잔 다음 날 낮잠
+    text: 낮잠은 가구가 아닙니다. 낮잠은 과학입니다.
+    situation_en: A nap the day after 4 hours of sleep
+    text_en: A nap is not furniture. A nap is science.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 광고 원본 영상에는 저작권이 있고, 문구는 자유롭게 써도 돼요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박상원
+  - 민응식
+  - 조동원(카피라이터)
+  - 박보검
+  - 궤도
+  works:
+  - 에이스침대 광고(1993)
+  - DJ DOC 덩달이 시리즈
+  - 두시탈출 컬투쇼
+  situations:
+  - 광고 문구
+  - 아무 데나 붙이기
+  - 과학
+  - 가구 문제
+  - 이름 붙이기
+  - 유행어
+  - 정의 바꾸기
+  see:
+  - 침대
+  - 내레이션
+  topic:
+  - 광고
+  - 말투·대사
+  - 줄임말·신조어
+  from:
+  - 에이스침대
+  - 에이스침대 광고
+  find:
+  - 침대 광고
+  - 과학입니다 패러디
+  - 가구가 아닙니다
+  - 아무거나 과학이라고 하는 말
+  - 옛날 침대 광고 문구
+  - 중후한 목소리 광고
+  - 과학이라고 우기기
+variants:
+- text: 침대는 가구가 아니다. 침대는 에이스다
+  note: 이후 바뀐 광고 카피
+  src: https://namu.wiki/w/%EC%B9%A8%EB%8C%80%EB%8A%94%20%EA%B3%BC%ED%95%99%EC%9E%85%EB%8B%88%EB%8B%A4
+  use: false
+- text: 잠이 보약입니다
+  note: 과장광고 논란 뒤 에이스침대가 바꾼 마무리 멘트
+  src: https://namu.wiki/w/%EC%B9%A8%EB%8C%80%EB%8A%94%20%EA%B3%BC%ED%95%99%EC%9E%85%EB%8B%88%EB%8B%A4
+  use: false
+- text: 침대는 담합입니다
+  note: 에이스·시몬스·썰타 점유율을 비꼰 말
+  src: https://namu.wiki/w/%EC%B9%A8%EB%8C%80%EB%8A%94%20%EA%B3%BC%ED%95%99%EC%9E%85%EB%8B%88%EB%8B%A4
+  best: true
+  text_en: A bed is price-fixing
+  note_en: 'Namuwiki: jab at Ace, Simmons and Serta''s market share'

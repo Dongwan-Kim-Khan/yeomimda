@@ -1,0 +1,99 @@
+id: heorak-eopsi-nuneul
+name:
+  ko: 허락 없이 너의 눈을 쳐다봐서 미안해
+  en: Sorry for looking into your eyes without permission
+aliases:
+- 허눈미
+- 허락 없이 눈을 쳐다봐서 미안해
+kind: line
+origin:
+  region: kr
+  source: 인터넷 공포 괴담 및 숏폼 댓글 문화 (틱톡·유튜브 쇼츠)
+  year: 2024
+  who: null
+  line: 허락 없이 너의 눈을 쳐다봐서 미안해
+  look: 공포 영상이나 숏폼 댓글 창에 줄지어 달리는 텍스트 문구
+  verified: web
+  src: https://infoepic.com/entry/%ED%97%88%EB%88%88%EB%AF%B8-%EB%9C%BB-%ED%97%88%EB%9D%BD%EC%97%86%EC%9D%B4-%EB%84%88%EC%9D%98-%EB%88%88%EC%9D%84-%EC%B3%90%EB%8B%A4%EB%B4%90%EC%84%9C-%EB%AF%B8%EC%95%88%ED%95%B4-%EB%9C%BB
+  src2: https://m.ruliweb.com/community/board/300143/read/65686839
+fetch:
+  query:
+  - 허락 없이 너의 눈을 쳐다봐서 미안해
+  - 허눈미 뜻
+  urls: []
+  local: null
+meaning: 귀신과 눈 마주친 듯 사과하는 숏폼 댓글 밈
+explain: 귀신과 눈이 마주치면 해를 입는다는 괴담에서 나온 사과 문구로, 줄여서 '허눈미'라고 한다. 2024년 틱톡 같은 숏폼 댓글에서 퍼졌다. 무섭거나 기괴해서 차마 못 볼 것을 봤을 때 액막이하듯
+  적으며 쓴다.
+meaning_en: A creepy apology from online ghost lore—shortened to 'Heonunmi'—spammed in Korean Shorts and TikTok
+  comments whenever something stares at the camera.
+emotion:
+- 오싹함
+- 황당함
+- 장난
+use_when:
+- 공포 영상이나 갑툭튀 짤에서 정면을 노려보는 얼굴이 떴을 때
+- 집 고양이·강아지가 밤에 불 끈 방에서 빤히 쳐다볼 때
+- 친구가 이상한 각도로 찍은 엽사를 단톡방에 올렸을 때
+- 지하철이나 엘리베이터에서 모르는 사람과 어색하게 눈이 마주쳤을 때
+use_when_en:
+- When a face stares dead into the camera in a horror clip
+- When your cat or dog stares silently at you in a dark room
+- When a friend drops a cursed close-up photo in the group chat
+- When you make awkward eye contact with a stranger in an elevator
+avoid:
+- 추모·사과·사고 등 진지한 영상 댓글에 도배
+- 타인의 외모나 증명사진을 조롱하는 맥락
+avoid_en:
+- Spamming under memorials, apologies, or tragic news videos
+- Mocking someone's real appearance or ID photo
+swap:
+  keep:
+  - 정중하고 어색한 장문 사과 말투
+  change:
+  - 쳐다본 대상이나 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 줌인하며 정면 눈 맞춤이 걸리는 순간 작은 흰색 자막으로 1.5초 띄우면 분위기가 산다.
+  example:
+    situation: 새벽에 부엌 갔는데 고양이가 어둠 속에서 정면을 뚫어져라 볼 때
+    text: 허락 없이 너의 눈을 쳐다봐서 미안해
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: 괴담에서 퍼진 문구라 저작권 부담은 거의 없지만, 진지한 게시물이나 외모 조롱에 쓰면 반감이 커요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 아이컨택
+  - 공포 영상
+  - 무맥락 드립
+  - 반려동물 응시
+  see:
+  - 댓글 창
+  - 눈 마주침
+  - 귀신
+  topic:
+  - 말투·대사
+  - 유튜버·스트리머
+  from:
+  - 틱톡
+  - 유튜브 쇼츠
+  find:
+  - 허눈미 줄임말
+  - 귀신 눈 마주침 사과
+  - 틱톡 댓글 도배 문구
+  - 쇼츠 무맥락 사과 댓글

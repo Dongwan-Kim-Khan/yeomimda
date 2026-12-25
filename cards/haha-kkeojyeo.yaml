@@ -1,0 +1,106 @@
+id: haha-kkeojyeo
+name:
+  ko: 하하하, 꺼져!
+  en: Hahaha... get lost! (High Kick Through the Roof)
+aliases:
+- 해리 하하하하 꺼져
+- 지붕뚫고 하이킥 해리 꺼져
+- 하이킥 해리 웃다가 꺼져
+kind: scene
+origin:
+  region: kr
+  source: 지붕 뚫고 하이킥 (MBC 시트콤)
+  year: 2009
+  who: 정해리(진지희 분)
+  line: 하하하하하하하하하하하하 (그러고는) 꺼져!
+  look: 빨간 줄무늬 옷의 아이가 한참 깔깔 웃다가 갑자기 정색하며 팔을 휘두르는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%A0%95%ED%95%B4%EB%A6%AC
+  src2: https://www.youtube.com/watch?v=fgb78h47vUQ
+fetch:
+  query:
+  - 지붕뚫고 하이킥 해리 하하하하 꺼져
+  urls:
+  - url: https://www.youtube.com/watch?v=fgb78h47vUQ
+    start: '0:00.0'
+    end: '0:05.5'
+    note: 해리가 깔깔 웃다가 '꺼져'를 외치며 팔을 휘두르는 장면
+  local: null
+meaning: 실컷 웃다 갑자기 돌변하는 쫓아내기
+explain: MBC 시트콤 〈지붕 뚫고 하이킥〉에서 해리가 한참 깔깔 웃다가 갑자기 '꺼져!'를 외친 장면. 웃음에서 호통으로 바뀌는 낙차가 웃음을 준다. 웃던 사람이 갑자기 돌변하는 상황에 쓴다.
+meaning_en: A kid laughs loudly while teasing, then abruptly yells 'get lost!'; used when playful mockery suddenly
+  turns cold.
+emotion:
+- 약올림
+- 돌변
+- 웃김
+use_when:
+- 놀리던 친구가 내가 반응하자 갑자기 정색할 때
+- 동생이 내 과자를 먹고 웃다가 '엄마한테 이를 거야'라고 할 때
+- 룸메이트가 장난치다 내가 화내자 문을 쾅 닫을 때
+- 깔깔대던 팀원이 갑자기 '나 먼저 갈게'라고 말할 때
+use_when_en:
+- When a friend who was teasing you suddenly goes cold
+- When a sibling laughs after eating your snack, then says they'll tell mom
+- When a roommate slams the door once you get angry at their prank
+- When a teammate who was giggling suddenly says 'I'm leaving'
+avoid:
+- 실제 갈등이나 따돌림을 다루는 진지한 영상
+- 아이를 놀림감으로 삼는 글
+avoid_en:
+- Serious videos about real conflict or bullying
+- Posts that make a child the butt of the joke
+swap:
+  keep:
+  - 웃음에서 호통으로 급변하는 순서
+  change:
+  - 꺼지라고 하는 상대
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 5초, 원래 소리 그대로. 웃음 구간을 짧게 줄이지 말고 '꺼져'까지 이어서 쓴다.
+  example:
+    situation: 놀리던 룸메이트가 내가 화를 내자 정색할 때
+    text: 하하하하하하하하하 꺼져!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 방송사가 저작권을 가진 시트콤 장면이에요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 진지희
+  works:
+  - 지붕 뚫고 하이킥
+  situations:
+  - 약올림
+  - 돌변
+  - 쫓아냄
+  - 장난
+  see:
+  - 빨간 줄무늬
+  - 웃는 아이
+  - 거실
+  - 소녀
+  topic:
+  - 드라마
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 지붕 뚫고 하이킥
+  find:
+  - 웃다가 갑자기 꺼지라고 하는 아이
+  - 해리 빵꾸똥꾸 웃음
+  - 하이킥 해리 짤
+  - 줄무늬 옷 아이 깔깔 웃음
+  - 웃다가 정색 짤

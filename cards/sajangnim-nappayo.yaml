@@ -1,0 +1,110 @@
+id: sajangnim-nappayo
+name:
+  ko: 사장님 나빠요
+  en: Boss, You're Bad
+aliases:
+- 뭡니까 이게 사장님 나빠요
+- 블랑카 사장님 나빠요
+kind: scene
+origin:
+  region: kr
+  source: 폭소클럽 (KBS2) 〈블랑카의 뭡니까 이게〉
+  year: 2004
+  who: 블랑카(정철규 분)
+  line: 뭡니까 이게? 사장님 나빠요!
+  look: 체크무늬 양복에 빨간 넥타이를 맨 정철규가 스탠드 마이크 앞에서 억울한 표정으로 외치는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EC%A0%95%EC%B2%A0%EA%B7%9C
+  src2: https://www.mk.co.kr/news/culture/12026130
+fetch:
+  query:
+  - 폭소클럽 블랑카 사장님 나빠요
+  - 블랑카의 뭡니까 이게
+  urls:
+  - url: https://www.youtube.com/watch?v=KDizLkBbbjM
+    start: '2:54.3'
+    end: '2:57.6'
+    note: 'KBS COMEDY: 크큭티비 — 블랑카의 뭡니까 이게, 부도내고 도망간 사장을 말하며 ''뭡니까 이게 사장님 나빠요'' 하는 장면'
+  local: null
+meaning: 불공평하고 억울한 대우를 하소연하듯 따질 때 쓰는 말
+explain: KBS2 〈폭소클럽〉의 스탠드업 코너 〈블랑카의 뭡니까 이게〉에서 정철규가 외친 유행어다. 이주 노동자가 겪는 부조리한 처우를 토로하며 마지막에 '뭡니까 이게? 사장님 나빠요!'라고 외쳤다.
+  상사나 가게, 운영자의 치사한 결정을 가볍게 원망할 때 쓴다.
+meaning_en: A plaintive catchphrase for protesting unfair treatment by a boss or system.
+emotion:
+- 억울
+- 항의
+- 황당
+- 웃김
+use_when:
+- 알바 퇴근 5분 전에 갑자기 설거지 산더미를 떠맡았을 때
+- 회식 메뉴를 고르자면서 부장님이 이미 예약해 둔 걸 알았을 때
+- 게임 업데이트로 아끼던 캐릭터 성능이 갑자기 크게 내려갔을 때
+- 단골 식당이 가격은 올리고 반찬 수는 줄였을 때
+use_when_en:
+- When getting dumped with a sink full of dishes five minutes before clocking off
+- When your manager asks where to eat after already booking their pick
+- When a game patch suddenly nerfs your favorite character
+- When your go-to diner raises prices while cutting side dishes
+avoid:
+- 실제 외국인·이주민의 어눌한 한국어를 흉내 내며 놀리는 영상
+- 심각한 임금 체불·산업재해·인권 침해 사건을 희화화하는 콘텐츠
+avoid_en:
+- Videos mimicking or mocking how immigrants or foreigners speak Korean
+- Content making light of real wage theft, workplace accidents, or abuse
+swap:
+  keep:
+  - '''뭡니까 이게?''와 ''~ 나빠요!'' 짝꿍 어조'
+  - 억울하게 따지는 말투
+  change:
+  - '''사장님'' 자리의 원망 대상'
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 3초쯤, 억울한 사연 직후에 붙이고 외국어 억양 흉내 자막은 삼간다.
+  example:
+    situation: 팀장님이 금요일 오후 5시에 급한 자료 수정을 넘길 때
+    text: 뭡니까 이게? 팀장님 나빠요!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2004-02
+risk:
+  level: high
+  note: 방송 코너 장면이라 저작권은 방송사에 있고, 외국인 말투 흉내로 비하처럼 들리지 않게 주의해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 정철규
+  works:
+  - 폭소클럽
+  situations:
+  - 억울
+  - 부당함
+  - 직장
+  - 알바
+  - 항의
+  see:
+  - 체크 양복
+  - 빨간 넥타이
+  - 스탠드 마이크
+  - 파란 무대
+  topic:
+  - 코미디
+  - 예능
+  - 말투·대사
+  from:
+  - 폭소클럽
+  find:
+  - 블랑카 유행어
+  - 정철규 뭡니까 이게
+  - 사장님 나빠요 원본
+  - 체크 정장 개그맨 억울
+  - 폭소클럽 외국인 캐릭터

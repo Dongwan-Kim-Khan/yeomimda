@@ -1,0 +1,176 @@
+id: jjanggu-appa-sogeoninji
+name:
+  ko: 짱구야 아빠를 속인거니?
+  en: null
+aliases:
+- 꼭두각시 신형만
+- 아빠를 속인 거니
+- 미사에 문 좀 열어줘
+kind: image
+origin:
+  region: kr
+  source: 2022년 7월 일본 트위터의 짤과 유튜버 Kame의 더빙 쇼츠, 국내에는 꼭두각시 서커스로 유입
+  year: 2022
+  who: 노하라 히로시(짱구 아빠) 짤
+  line: 짱구야 XX 재밌다면서. 아빠를 속인거니? (한국 변형. 원본 영상 대사는 일본어)
+  look: 대충 그은 듯한 선으로 그려진 짱구 아빠(노하라 히로시)가 이쪽을 똑바로 쳐다보는 섬뜩한 그림
+  verified: web
+  src: https://namu.wiki/w/%EC%A7%B1%EA%B5%AC%EC%95%BC%20%EC%95%84%EB%B9%A0%EB%A5%BC%20%EC%86%8D%EC%9D%B8%EA%B1%B0%EB%8B%88%3F
+fetch:
+  query:
+  - 짱구야 아빠를 속인거니 밈
+  - 노하라 히로시 문 열어줘 미사에
+  urls:
+  - url: https://www.youtube.com/watch?v=SN6-pPxdhxw
+    start: null
+    end: null
+    note: '社畜系ニート飛龍kame (일본 유튜버 Kame, 원본 쇼츠 업로더)(공식) — 이미지 밈이라 시각 없음. 원본 유튜브 쇼츠 확인: ''みさえ、ドアを開けなさい。#Shorts'' — 노하라
+      히로시 그림에 성대모사로 더빙.'
+  local: null
+template:
+  url: https://i.ytimg.com/vi/SN6-pPxdhxw/maxresdefault.jpg
+  page: https://www.youtube.com/watch?v=SN6-pPxdhxw
+  file: cache/_templates/jjanggu-appa-sogeoninji.jpg
+  size:
+  - 1280
+  - 720
+  blank: true
+  animated: false
+  boxes:
+  - name: 위 대사(짱구야 XX 재밌다면서)
+    x: 0.05
+    y: 0.03
+    w: 0.9
+    h: 0.16
+    style: outline
+    align: center
+    valign: top
+  - name: 아래 대사(아빠를 속인거니?)
+    x: 0.05
+    y: 0.8
+    w: 0.9
+    h: 0.17
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: 원본 Kame 쇼츠 고해상도 썸네일(1280x720, 글자 없는 빈 틀). 위·아래 2줄 대사.
+meaning: 기대한 것과 다를 때 섬뜩하게 따지는 짤
+explain: 2022년 일본에서 퍼진 섬뜩한 짱구 아빠 그림과 더빙 영상이 국내로 들어온 밈이다. '짱구야 ○○ 재밌다면서' 뒤에 아빠를 속인 거냐고 붙여, 남의 말이나 광고를 믿었다가 실망해 따지고
+  싶을 때 쓴다.
+meaning_en: A creepy Shin-chan's-dad image for confronting someone when reality doesn't match what you were told
+emotion:
+- 섬뜩함
+- 추궁
+use_when:
+- 친구가 인생작이라던 드라마를 밤새 봤는데 결말이 엉망일 때
+- 교수님이 쉽게 낸다던 시험지를 받고 첫 문제부터 막힐 때
+- 선배가 꿀알바라고 소개한 곳에서 종일 박스만 나를 때
+- 할인한다던 게임기를 사러 갔는데 정가가 더 올라 있을 때
+use_when_en:
+- When the 'masterpiece' drama your friend pushed has a terrible ending
+- When the 'easy' exam stumps you on question one
+- When the 'cushy' part-time job is hauling boxes all day
+- When the console you came to buy on sale now costs more
+avoid:
+- 진짜 약속 어김·피해 상황에 섬뜩하게 쓰기
+- 짱구 캐릭터 IP를 유료 광고에 쓰기
+- 그림체를 깔끔하게 바꾸기(건성으로 휘갈긴 섬뜩함이 핵심)
+avoid_en:
+- Using it creepily on a real broken promise or real harm
+- Using the Shin-chan character IP in paid ads
+- Cleaning up the drawing (the careless, creepy scribble is the point)
+swap:
+  keep:
+  - 섬뜩한 그림체 짤
+  - '''짱구야 ○○ 재밌다면서 아빠를 속인거니?'' 틀'
+  change:
+  - ○○ 자리
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2.0초, 무음. 약속 어긴 컷 뒤에 짤을 붙이고 '○○ 재밌다면서' 자리만 바꾼 자막을 얹는다.
+  example:
+    situation: 쉽다던 교양 과목
+    text: 짱구야 교양 쉽다면서. 아빠를 속인거니?
+    situation_en: The gen-ed course they said was easy
+    text_en: Shin-chan, you said it was easy. Did you lie to Daddy?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2022-07
+risk:
+  level: mid
+  note: 짱구 캐릭터에 저작권이 있어요. 갑자기 놀라게 하는 영상도 있으니 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 노하라 히로시(한국명 신형만)
+  - 키리기리스재팬(트위터 투고자)
+  - Kame(성대모사 유튜버)
+  - DJ K-FORCE(2025 리믹스)
+  works:
+  - 짱구는 못말려
+  - 꼭두각시 서커스(국내 유입 계기)
+  - 만붕아 앉아봐라 시리즈
+  - 호랑이형님(패러디)
+  situations:
+  - 섬뜩함
+  - 따지기
+  - 낚시 글
+  - 추궁
+  - 실망
+  - 재미 없다
+  - 공포 밈
+  - 속임
+  see:
+  - 신형만
+  - 아빠
+  - 정면 응시
+  topic:
+  - 애니·만화
+  - 캐릭터
+  - 인터넷 문화
+  from:
+  - 짱구는 못말려
+  find:
+  - 아빠를 속인 거니
+  - 섬뜩한 아빠 얼굴
+  - 휘갈긴 그림체 아빠
+  - 정면 응시 아빠
+  - 꼭두각시 신형만
+  - 따지는 말투
+  - 짱구 아빠 짤
+variants:
+- text: 짱구야 호랑이형님 재밌다면서, 아빠를 속인 거니?
+  note: 2022-11-06 호랑이형님 마이너갤에서 본격 밈화된 형태
+  src: https://namu.wiki/w/%EC%A7%B1%EA%B5%AC%EC%95%BC%20%EC%95%84%EB%B9%A0%EB%A5%BC%20%EC%86%8D%EC%9D%B8%EA%B1%B0%EB%8B%88%3F
+  best: true
+  text_en: Shin-chan, you said 호랑이형님 (a webtoon) was fun. Did you lie to Daddy?
+  note_en: Form that took off in a DC minor gallery on 2022-11-06
+- text: 짱구야, 꼭서 참고 다 봤는데도 재미없잖아. 아빠를 속인거니?
+  note: 꼭두각시 서커스 논쟁에서 나온 신형만 버전
+  src: https://namu.wiki/w/%EC%A7%B1%EA%B5%AC%EC%95%BC%20%EC%95%84%EB%B9%A0%EB%A5%BC%20%EC%86%8D%EC%9D%B8%EA%B1%B0%EB%8B%88%3F
+  text_en: Shin-chan, I pushed through all of 꼭서 and it's still boring. Did you lie to Daddy?
+  note_en: Hiroshi version from the Karakuri Circus debate
+- text: 짱구야, 스위치2 50만원이라며, 70만원이잖아. 아빠를 속인거니?
+  note: Nintendo Switch 2 한국 발매가 드립
+  src: https://namu.wiki/w/%EC%A7%B1%EA%B5%AC%EC%95%BC%20%EC%95%84%EB%B9%A0%EB%A5%BC%20%EC%86%8D%EC%9D%B8%EA%B1%B0%EB%8B%88%3F
+  text_en: Shin-chan, you said the Switch 2 was 500,000 won — it's 700,000. Did you lie to Daddy?
+  note_en: 'Section 3: joke on Nintendo Switch 2''s Korean launch price'
+- text: 폼니야 날 속인 거니? / 프리렌 날 속인거니? / 오버워치2야 날 속인거니?
+  note: 관련 패러디 목록
+  src: https://namu.wiki/w/%EC%A7%B1%EA%B5%AC%EC%95%BC%20%EC%95%84%EB%B9%A0%EB%A5%BC%20%EC%86%8D%EC%9D%B8%EA%B1%B0%EB%8B%88%3F
+  text_en: Pomni, did you lie to me? / Frieren, did you lie to me? / Overwatch 2, did you lie to me?
+  note_en: Example sentence
+- text: 심영아 문 열어
+  note: 관련 패러디 목록
+  src: https://namu.wiki/w/%EC%A7%B1%EA%B5%AC%EC%95%BC%20%EC%95%84%EB%B9%A0%EB%A5%BC%20%EC%86%8D%EC%9D%B8%EA%B1%B0%EB%8B%88%3F
+  use: false

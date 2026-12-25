@@ -1,0 +1,138 @@
+id: laughing-leo
+name:
+  ko: 와인 들고 비웃는 디카프리오
+  en: Leonardo DiCaprio Laughing
+aliases:
+- Laughing Leo
+- Django Laughing
+- 디카프리오 쪼개기
+- 장고 디카프리오
+kind: image
+origin:
+  region: global
+  source: '영화 장고: 분노의 추적자 (Django Unchained, 2012) → 2017 Tumblr 밈화'
+  year: 2017
+  who: Calvin Candie (레오나르도 디카프리오 분)
+  line: null
+  look: 술잔을 들고 혀를 살짝 내밀며 얄밉고 통쾌하게 비웃는 디카프리오 클로즈업.
+  verified: web
+  src: https://knowyourmeme.com/memes/leonardo-dicaprio-laughing
+  src2: https://imgflip.com/meme/Laughing-Leo
+fetch:
+  query:
+  - Laughing Leo meme template
+  - 장고 디카프리오 웃는 짤
+  urls:
+  - url: https://imgflip.com/meme/Laughing-Leo
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/4acd7j.png
+  page: https://imgflip.com/meme/Laughing-Leo
+  file: cache/_templates/laughing-leo.png
+  size:
+  - 470
+  - 470
+  blank: true
+  animated: false
+  boxes:
+  - name: 비웃는 상황
+    x: 0.04
+    y: 0.02
+    w: 0.92
+    h: 0.2
+    style: outline
+    align: center
+    valign: top
+  - name: 한 마디 / 대상
+    x: 0.04
+    y: 0.74
+    w: 0.92
+    h: 0.24
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: imgflip 표준 빈 틀.
+meaning: 남의 실수나 허세를 보며 얄밉게 비웃는 짤
+explain: '영화 ''장고: 분노의 추적자''에서 디카프리오가 술잔을 들고 웃는 장면으로, 2017년 텀블러에서 밈이 됐다. 다 알고 지켜보는 듯한 표정이다. 상대의 착각이나 뻔한 결말을 고소해하며
+  구경할 때 쓴다.'
+meaning_en: DiCaprio laughing with a drink — smugly watching someone's mistake or big talk.
+emotion:
+- 비꼼
+- 고소함
+- 통쾌함
+- 능청
+use_when:
+- '''이번 학기는 미리 한다''던 친구가 시험 전날 연락할 때'
+- 내 말 안 듣고 우산을 두고 간 동생이 젖어서 들어올 때
+- 롤에서 도발하던 상대가 혼자 들어왔다 잡힐 때
+- 자신 있게 지름길이라던 친구가 막다른 골목에 설 때
+use_when_en:
+- When the friend who swore to start early texts the night before the exam
+- When your sibling skips the umbrella and comes home soaked
+- When the trash-talking opponent dives in alone and dies
+- When a friend's sure shortcut ends at a dead end
+avoid: []
+swap:
+  keep:
+  - 잔 든 손과 얄미운 미소 표정
+  change:
+  - 상단/하단 상황 문구
+  - 술잔 대신 아이콘·로고 합성 가능
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 상대가 자신 있게 말하는 컷 뒤에 이 짤을 1초 띄우고, 글자 없이 표정만 보여 준다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: '영화 <장고: 분노의 추적자> 장면이라 저작권이 있어요.'
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 'Mom: I deleted all your games in your PC'
+  note: r/dankmemes 글 — 사실은 바탕화면 아이콘만 지웠다는 내용으로 비웃는 짤(2020)
+  src: https://knowyourmeme.com/memes/leonardo-dicaprio-laughing
+  best: true
+  note_en: 'Know Your Meme: r/dankmemes post (2020) — only deleted desktop icons'
+- text: Dairy Queen employees be like
+  note: r/dairyqueen에 디카프리오가 블리자드를 거꾸로 든 합성으로 올린 글(2020)
+  src: https://knowyourmeme.com/memes/leonardo-dicaprio-laughing
+  note_en: 'Know Your Meme: r/dairyqueen edit, DiCaprio flips a Blizzard (2020)'
+- text: i went grocery shopping while hungry
+  note: imgflip Laughing Leo 게시물 제목
+  src: https://imgflip.com/meme/Laughing-Leo
+  note_en: imgflip Laughing Leo post title
+labels:
+  see:
+  - 와인잔
+  - 혀 내민 얼굴
+  - 비웃는 얼굴
+  topic:
+  - 영화
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - '장고: 분노의 추적자'
+  find:
+  - 와인 들고 웃는 남자
+  - 비웃는 얼굴
+  - 얄밉게 웃기
+  - 남의 실수 구경
+  - 속으로 웃기
+  - 고소해하는 표정
+  - 혀 낼름 웃음
+  - 술잔 든 비꼼

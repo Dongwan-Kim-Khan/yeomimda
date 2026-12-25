@@ -1,0 +1,105 @@
+id: eunbak-moja
+name:
+  ko: 은박 모자
+  en: Tin Foil Hat
+aliases:
+- 은박지 모자
+- 틴포일햇
+- Tin Foil Hat
+- 은박 모자 쓰다
+kind: image
+origin:
+  region: global
+  source: 줄리언 헉슬리 단편 〈조직 배양의 왕〉 및 영미권 음모론 스테레오타입
+  year: 1927
+  who: null
+  line: null
+  look: 알루미늄 호일로 삼각형이나 돔 모양 모자를 접어 머리에 쓴 모습
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%80%EB%B0%95%20%EB%AA%A8%EC%9E%90
+  src2: https://knowyourmeme.com/memes/tin-foil-hats
+fetch:
+  query:
+  - 은박 모자
+  - Tin Foil Hat meme
+  urls: []
+  local: null
+meaning: 터무니없는 음모론을 믿는 사람을 놀리는 상징
+explain: 1927년 줄리언 헉슬리 단편소설 〈조직 배양의 왕〉에서 금속 모자로 텔레파시를 막는 묘사가 나온 데서 알려진 상징이다. 전자파나 세뇌를 막는다는 음모론 이미지를 따와 영화·만화와 인터넷
+  밈에서 자주 등장한다. 억지 추측이나 지나친 망상을 농담 삼아 놀릴 때 쓴다.
+meaning_en: A tinfoil hat drawn on someone who believes wild conspiracy theories
+emotion:
+- 조롱
+- 황당
+- 과몰입
+use_when:
+- 친구가 드라마 결말을 두고 말도 안 되는 추측을 늘어놓을 때
+- 게임 패치 한 줄 보고 개발진의 숨은 의도를 과하게 분석할 때
+- 소개팅 상대가 답장을 10분 늦었다고 온갖 시나리오를 쓸 때
+- 알고리즘이 내 속마음을 읽었다고 진지하게 의심할 때
+use_when_en:
+- When a friend spins a wild theory about how a drama will end
+- When someone overanalyzes one patch note for hidden dev plots
+- When a friend writes ten scenarios over a 10-minute late text
+- When you joke that the algorithm is literally reading your mind
+avoid:
+- 정신건강 어려움을 겪는 사람을 조롱하는 맥락
+- 진지한 과학·의학 정보 영상에서 사실과 헷갈리게 쓰기
+avoid_en:
+- Mocking someone genuinely experiencing mental health distress
+- Blurring the joke inside serious science or medical videos
+swap:
+  keep:
+  - 은박지 모자 이미지나 '은박 모자 써라' 표현
+  change:
+  - 모자를 씌우는 대상과 황당한 가설
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 억지 추리를 시작하는 순간 머리 위에 은박지 삼각모자 스티커를 톡 얹는다.
+  example:
+    situation: 친구가 3시간째 짝사랑 상대의 좋아요 시간을 분석할 때
+    text: 너 지금 은박 모자 써야겠다
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 일상적인 소재라 표현 자체는 안전하지만 영화나 만화 속 장면을 가져다 쓰면 저작권에 걸려요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 줄리언 헉슬리
+  works:
+  - The Tissue-Culture King
+  situations:
+  - 음모론
+  - 과대해석
+  - 망상
+  - 억지 추측
+  see:
+  - 알루미늄 호일
+  - 모자
+  - 고양이 합성
+  topic:
+  - 영어권 밈
+  - 표정 짤
+  - 영화
+  from:
+  - 영미권 인터넷
+  - SF 소설
+  find:
+  - 알루미늄 호일 모자
+  - 전파 차단 모자
+  - 음모론자 클리셰
+  - 과대해석 짤

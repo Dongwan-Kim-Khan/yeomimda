@@ -1,0 +1,111 @@
+id: folk-valley
+name:
+  ko: Folk Valley (포크 밸리)
+  en: Folk Valley
+aliases:
+- Folk Valley
+- 포크 밸리
+- Folk Valley Cat
+kind: format
+origin:
+  region: global
+  source: 틱톡·인스타그램 위치 태그 밈 'Folk Valley'
+  year: 2026
+  who: 틱톡·인스타그램 숏폼 제작자
+  line: null
+  look: 반전 필터와 사이렌·새소리 오디오를 얹고 위치 태그 'Folk Valley'를 붙인 기괴한 영상 형식
+  verified: web
+  src: https://namu.wiki/w/Folk%20Valley
+  src2: https://www.independent.co.uk/tech/folk-valley-meme-explained-b3026670.html
+fetch:
+  query:
+  - Folk Valley meme
+  - 포크 밸리 밈
+  urls: []
+  local: null
+meaning: 상식이 안 통하는 기괴한 가상의 도시 콘셉트 밈
+explain: 2026년 봄 틱톡에서 퍼진 가상 지명 밈이다. 없는 동네 'Folk Valley' 위치 태그에 반전 필터, 새소리나 사이렌을 얹어 기괴한 장면을 그 동네의 흔한 일처럼 꾸민다. 머리를
+  합성한 고양이 'Folk Valley Cat', 반대 콘셉트 'Tuff Valley'로도 번졌다. 황당하고 묘한 장면을 과장할 때 쓴다.
+meaning_en: A 2026 TikTok and Instagram format tagging surreal, distorted clips with the fictional eerie town 'Folk
+  Valley,' often paired with bird chirps or alarm sounds.
+emotion:
+- 기괴
+- 황당
+- 웃김
+use_when:
+- 비 오는 날 동네 편의점 앞에서 기묘한 광경을 목격했을 때
+- 고양이 엽기 사진에 특이한 헤어스타일 합성을 얹어 올릴 때
+- 기숙사 복도나 지하철 막차의 으스스한 분위기를 농담으로 바꿀 때
+- 아슬아슬하게 안 다치고 성공한 운동 영상을 'Tuff Valley'로 비틀 때
+use_when_en:
+- When filming a bizarre scene outside a convenience store on a rainy night
+- When editing funny hairstyles onto a staring pet cat photo
+- When turning an eerie dorm hallway or late-night subway ride into a surreal joke
+- When flipping a near-miss sports save into a 'Tuff Valley' twist
+avoid:
+- 실제 부상·유혈이 담긴 사고 영상이나 고어 클립 합성
+- 미성년자에게 불쾌감이나 공포를 주는 자극적 AI 영상
+avoid_en:
+- Splicing real injury, gore, or violent accident footage into the format
+- Disturbing AI horror clips aimed at young viewers
+swap:
+  keep:
+  - 위치 태그 'Folk Valley' 표시
+  - 영상 분위기와 어긋나는 새소리·사이렌 오디오
+  change:
+  - 기묘하거나 황당한 배경 영상·사진
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 색 반전이나 낮은 화질 필터를 살짝 얹고, 영상과 안 어울리는 평온한 새소리나 경보음을 깐다.
+  example:
+    situation: 새벽 3시 학교 정문 앞 텅 빈 도로를 찍어 올릴 때
+    text: 📍 Folk Valley
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-05
+risk:
+  level: low
+  note: 가상 지명과 편집 형식 자체는 자유롭게 쓸 수 있지만, 7월 이후 섞여 도는 실제 사고·고어 영상은 피하는 게 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 기괴함
+  - 일상 목격
+  - 합성
+  - 반전
+  see:
+  - 반전 필터
+  - 위치 태그
+  - 회색 고양이
+  - 어두운 영상
+  topic:
+  - 영어권 밈
+  - 틱톡 챌린지
+  - 인터넷 문화
+  - 공포
+  - 동물
+  from:
+  - 틱톡
+  - 인스타그램
+  find:
+  - 틱톡 가상의 도시 밈
+  - 새소리 사이렌 기괴한 필터 밈
+  - 머리 합성한 회색 고양이 밈
+  - Tuff Valley 반대 밈
+variants:
+- text: i wanna visit Folk Valley so badly
+  note: 틱톡 Folk Valley 게시물 문구
+  src: https://knowyourmeme.com/memes/folk-valley-cat
+  text_en: i wanna visit Folk Valley so badly
+  note_en: TikTok caption featured

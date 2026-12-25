@@ -1,0 +1,144 @@
+id: bike-fall
+name:
+  ko: 자전거 바퀴에 막대기 끼우기
+  en: Bike Fall (Baton Roue)
+aliases:
+- Baton Roue
+- 자전거 막대기
+- 자업자득 자전거
+- 스스로 넘어짐
+kind: image
+origin:
+  region: global
+  source: 프랑스 작가 Corentin Penloup 웹툰 'Baton Roue'
+  year: 2011
+  who: 자전거 타다 넘어지는 남자
+  line: null
+  look: 1칸 멀쩡히 자전거 타기 → 2칸 앞바퀴에 직접 막대기 끼우기 → 3칸 넘어져 무릎 잡고 남 탓하는 3단 세로 만화.
+  verified: web
+  src: https://knowyourmeme.com/memes/baton-roue
+  src2: https://imgflip.com/meme/Bike-Fall
+fetch:
+  query:
+  - Bike Fall meme template
+  - Baton Roue
+  - 자전거 막대기 짤
+  urls:
+  - url: https://imgflip.com/meme/Bike-Fall
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/1b42wl.jpg
+  page: https://imgflip.com/meme/Bike-Fall
+  file: cache/_templates/bike-fall.jpg
+  size:
+  - 500
+  - 680
+  blank: true
+  animated: false
+  boxes:
+  - name: 나 / 시작
+    x: 0.49
+    y: 0.06
+    w: 0.43
+    h: 0.24
+    style: dark
+    align: center
+    valign: middle
+  - name: 자초한 실수
+    x: 0.08
+    y: 0.41
+    w: 0.36
+    h: 0.24
+    style: dark
+    align: center
+    valign: middle
+  - name: 남 탓 멘트
+    x: 0.46
+    y: 0.695
+    w: 0.46
+    h: 0.115
+    style: dark
+    align: center
+    valign: middle
+  caption: null
+  note: 3컷 세로 만화 빈 틀. 밝은 배경 위 검은 글씨 배치.
+meaning: 스스로 문제를 만들어 놓고 남 탓하는 만화 짤
+explain: 프랑스 작가 'Corentin Penloup'의 만화가 원본이다. 자전거를 타던 사람이 제 앞바퀴에 막대기를 끼우고 넘어진 뒤 무릎을 잡고 아파한다. 각 칸에 글자를 붙여, 자기가 자초한
+  일을 남이나 환경 탓으로 돌릴 때 쓴다.
+meaning_en: Causing your own crash and then blaming someone else
+emotion:
+- 어이없음
+- 자조
+- 풍자
+- 웃김
+use_when:
+- 과제를 미루다 밤새고 교수님이 너무하다고 할 때
+- 충전을 안 하고 나가서 배터리 탓을 할 때
+- 알람을 직접 꺼 놓고 지각하자 버스를 원망할 때
+- 야식을 시켜 먹고 체중계가 이상하다고 할 때
+use_when_en:
+- When you leave homework to the last night and blame the professor
+- When you skip charging and then curse the battery
+- When you turn off your own alarm and blame the bus
+- When you order midnight food and call the scale broken
+avoid: []
+swap:
+  keep:
+  - 타기→막대기 꽂기→남 탓하기 3컷 인과관계
+  change:
+  - 1칸(나)
+  - 2칸 막대기(내가 한 실수)
+  - 3칸 말풍선(남 탓 대사)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 세 칸을 위에서 아래로 한 박씩 보여 주고 마지막 칸에 남 탓하는 대사를 붙인다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 해외 개인 작가의 웹툰 이미지라 그대로 쓰는 건 조심하세요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 진짜 딱 그짤이네 자전거 바퀴에 막대기 넣고 남탓하는 짤
+  note: 디시 글 제목. 자기가 일 벌이고 남 탓하는 상황을 보고
+  src: https://gall.dcinside.com/mini/board/view/?id=isekaidol&no=5128882
+  best: true
+  text_en: 'That''s exactly that meme: stick in your own bike wheel, then blame others'
+  note_en: DC post title; on someone causing trouble and blaming others
+- text: (대충 자전거에 나무막대기 직접꽂고 화내는짤)
+  note: 디시 글 제목. 짤을 올리는 대신 글로 짤을 불러옴
+  src: https://gall.dcinside.com/mini/board/view/?id=ertv&no=1040129
+  text_en: '(Roughly: the meme of jamming a stick into your own bike and getting angry)'
+  note_en: DC title; describes the image in text instead of posting it
+labels:
+  see:
+  - 자전거
+  - 막대기
+  - 넘어짐
+  - 만화
+  topic:
+  - 교통
+  - 표정 짤
+  - 영어권 밈
+  find:
+  - 자전거 바퀴에 막대기
+  - 스스로 넘어지고 남 탓
+  - 자업자득 만화
+  - 내로남불 짤
+  - 직접 만든 문제
+  - 세 칸 만화

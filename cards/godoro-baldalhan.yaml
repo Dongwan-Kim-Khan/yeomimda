@@ -1,0 +1,110 @@
+id: godoro-baldalhan
+name:
+  ko: 고도로 발달한 ○○는 ○○와 구분할 수 없다
+  en: Sufficiently Advanced X Is Indistinguishable From Y
+aliases:
+- 충분히 발달한 과학은 마법과 구별할 수 없다
+- 고도로 발달한 과학은 마법과 구별할 수 없다
+- 클라크의 3법칙 패러디
+kind: format
+origin:
+  region: kr
+  source: 아서 C. 클라크 에세이집 〈Profiles of the Future〉
+  year: 1968
+  who: 아서 C. 클라크
+  line: 충분히 발달한 과학 기술은 마법과 구별할 수 없다.
+  look: 원래 명언의 두 명사를 바꿔 빗대는 문장 틀
+  verified: web
+  src: https://namu.wiki/w/%ED%81%B4%EB%9D%BC%ED%81%AC%EC%9D%98%203%EB%B2%95%EC%B9%99
+  src2: https://zdnet.co.kr/view/?no=20250705233447
+fetch:
+  query:
+  - 고도로 발달한 구분할 수 없다
+  - 클라크의 3법칙
+  urls: []
+  local: null
+meaning: 한 분야가 극단까지 가면 엉뚱한 것과 닮음
+explain: SF 작가 아서 C. 클라크의 제3법칙 '충분히 발달한 과학 기술은 마법과 구별할 수 없다'를 비튼 문장 틀이다. 인터넷에서는 '고도로 발달한 A는 B와 구분할 수 없다'처럼 낱말을 바꿔,
+  뜻밖의 닮은꼴을 빗댈 때 쓴다.
+meaning_en: A snowclone template parodying Arthur C. Clarke's Third Law, swapping in unexpected pairs to exaggerate
+  how similar two extremes look.
+emotion:
+- 재치
+- 황당
+- 풍자
+use_when:
+- 엑셀 수식 하나로 회사 업무를 몇 초 만에 끝냈을 때
+- 엄청 싼 자취 절약 팁이 친환경 생활과 똑같이 보일 때
+- 원인을 모른 채 잘 돌아가는 코드를 설명할 때
+- 너무 정교한 요리나 분장을 보고 신기해할 때
+use_when_en:
+- Automating a whole spreadsheet task with one clean formula
+- Realizing extreme broke habits look just like eco-minimalism
+- Looking at legacy code that works without anyone knowing why
+- Reacting to hyper-realistic food art or makeup
+avoid:
+- 특정 직업이나 계층을 조롱하기 위해 빈칸을 채우는 일
+avoid_en:
+- Filling the blanks to demean a specific job or social group
+swap:
+  keep:
+  - 고도로 발달한 ~는 ~와 구분할 수 없다 구조
+  change:
+  - 앞뒤 두 명사 자리
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 명언처럼 진지한 자막 글꼴을 써야 웃음 포인트가 살아난다.
+  example:
+    situation: AI 프롬프트 한 줄로 발표 자료 초안을 10초 만에 뽑았을 때
+    text: 고도로 발달한 프롬프트는 마법과 구분할 수 없다
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 문장 틀 패러디라 저작권 걱정 없이 자유롭게 바꿔 써도 돼요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 아서 C. 클라크
+  works:
+  - Profiles of the Future
+  situations:
+  - 풍자
+  - 비유
+  - 패러디
+  - 황당
+  see:
+  - 명언풍 자막
+  - 빈칸 채우기 문장
+  topic:
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - Profiles of the Future
+  find:
+  - 과학은 마법과 구별
+  - 아서 클라크 명언 패러디
+  - 구별할 수 없다 짤
+  - 문장 템플릿 드립
+  - 고도로 발달한 의학
+variants:
+- text: 고도로 발달한 의학은 마법과 구별할 수 없다
+  note: 일본 만화 제목 패러디
+  src: https://namu.wiki/w/%ED%81%B4%EB%9D%BC%ED%81%AC%EC%9D%98%203%EB%B2%95%EC%B9%99
+  text_en: Sufficiently advanced medicine is indistinguishable from magic
+  note_en: Title of a Japanese manga parodying the law
+- text: 고도로 발달한 근육은 마법과 구별되지 않는다
+  note: 라프텔에서 쓴 패러디 문구
+  src: https://namu.wiki/w/%ED%81%B4%EB%9D%BC%ED%81%AC%EC%9D%98%203%EB%B2%95%EC%B9%99
+  text_en: Sufficiently advanced muscles are indistinguishable from magic
+  note_en: Parody phrasing used on Laftel

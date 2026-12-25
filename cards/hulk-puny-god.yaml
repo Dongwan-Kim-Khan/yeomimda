@@ -1,0 +1,131 @@
+id: hulk-puny-god
+name:
+  ko: 헐크 스매시 (약해 빠진 신이군)
+  en: Hulk Puny God
+aliases:
+- 헐크 로키 패대기
+- Puny God
+- 헐크 분노 패대기
+kind: scene
+origin:
+  region: global
+  source: 어벤져스 (The Avengers, 2012 영화)
+  year: 2012
+  who: 헐크 (Hulk) / 로키 (Loki)
+  line: Puny god. (약해 빠진 신이군.)
+  look: 거대한 헐크가 말 많은 로키의 발목을 잡아 바닥에 좌우로 사정없이 패대기친 뒤 멍해진 로키를 내려다보며 돌아서는 장면.
+  verified: checked
+  src: https://namu.wiki/w/%ED%97%90%ED%81%AC(%EB%A7%88%EB%B8%94%20%EC%8B%9C%EB%84%A4%EB%A7%88%ED%8B%B1%20%EC%9C%A0%EB%8B%88%EB%B2%84%EC%8A%A4)
+  src2: https://www.youtube.com/watch?v=DtmY0hedXxY
+fetch:
+  query:
+  - Hulk smashing Loki Puny God
+  - 헐크 로키 패대기 어벤져스
+  urls:
+  - url: https://www.youtube.com/watch?v=DtmY0hedXxY
+    start: '0:08.5'
+    end: '0:15.5'
+    note: frames / high
+  local: null
+meaning: 말 많은 상대를 한 방에 제압하는 통쾌한 장면
+explain: 2012년 영화 '어벤져스'에서 헐크가 거들먹거리는 로키를 바닥에 여러 번 패대기친 뒤 'Puny god'이라며 돌아선다. 긴 말 필요 없이 실력이나 사실 하나로 상대를 끝내 버릴 때
+  쓴다.
+meaning_en: 'Hulk slamming Loki in ''The Avengers'' (2012): crushing an all-talk opponent in one move.'
+emotion:
+- 분노
+- 응징
+- 사이다
+- 웃김
+use_when:
+- 게임 실력을 자랑하던 친구를 첫 판에 완패시켰을 때
+- 자기 말이 맞다고 우기는 동생에게 영수증을 내밀었을 때
+- 한 시간 끈 논쟁이 검색 결과 한 줄로 끝났을 때
+- 허세 부리던 복학생이 팔씨름에서 1초 만에 넘어갔을 때
+use_when_en:
+- When you crush a bragging friend in the first round
+- When you show your stubborn sibling the receipt
+- When an hour-long argument ends with one search result
+- When the boastful senior loses arm wrestling in one second
+avoid:
+- 실제 폭행 영상처럼 진지한 맥락
+- 특정 실존 인물 혐오
+avoid_en:
+- Serious contexts, like real assault footage
+- Hate toward a specific real person
+swap:
+  keep:
+  - 발목 잡아 좌우로 패대기치는 빠른 리듬
+  - 끝난 뒤 멍한 표정 대비
+  change:
+  - 로키 자리에 '버그·에러·중간고사·무례한 말' 등
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 상대의 긴 자랑을 빠르게 감아 보여 주다가 패대기 장면으로 끊고, 돌아서는 순간 한마디만 자막으로 넣는다.
+  example:
+    situation: 말만 거창하던 버그를 로그 한 줄로 잡아냈을 때
+    text: (좌우로 패대기치는 장면)
+    situation_en: Caught a big-talking bug with one log line
+    text_en: (slamming it side to side)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 마블과 디즈니의 영화 원본 영상이라 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Hulk
+  - Loki
+  - 헐크
+  - 로키
+  works:
+  - 어벤져스
+  - The Avengers
+  situations:
+  - 참교육
+  - 사이다
+  - 허세제압
+  - 극대노
+  - 한방에끝냄
+  see:
+  - 헐크
+  - 로키
+  - 바닥
+  - 주먹
+  topic:
+  - 영화
+  - 캐릭터
+  - 표정 짤
+  from:
+  - 어벤져스
+  - 마블
+  find:
+  - 헐크가 패대기
+  - 약해 빠진 신
+  - 로키 바닥에 내리치기
+  - 초록 괴물이 때리는 장면
+  - 말 많은 사람 제압
+  - 헐크 분노
+  - 한 방에 끝
+variants:
+- text: Puny God이 Funny God이 되어 돌아왔군!
+  note: 루리웹 유머 게시판 댓글. 로키 이야기에 헐크 대사를 비틀어 씀
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/67026498
+  best: true
+  text_en: Puny God has come back as Funny God!
+  note_en: Ruliweb comment twisting Hulk's line about Loki
+- text: Marvels Avengers Hulk puny god mimic
+  note: 유튜브 쇼츠 제목. 게임 '마블 어벤져스'에서 로키 패대기 장면을 따라 함
+  src: https://www.youtube.com/shorts/kC2eBXvIVfI
+  note_en: 'YouTube Shorts title: Loki smash in game ''Marvel''s Avengers'''

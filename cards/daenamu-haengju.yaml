@@ -1,0 +1,114 @@
+id: daenamu-haengju
+name:
+  ko: 대나무행주
+  en: Bamboo dishcloth jingle
+aliases:
+- 대나무행주 대나무행주
+- 대나무행주 징글
+kind: sound
+origin:
+  region: kr
+  source: 평범한 제조업체 사장님이 자사 대나무행주를 홍보하려고 직접 찍은 쇼츠. 나른한 목소리의 반복 멜로디가 2025-06 릴스에서 퍼짐
+  year: 2025
+  who: 제조업체 사장님
+  line: 대나무행주대나무행주 기름이 묻지 않아요 / 흡수력이 좋아요 (제품 장점을 반복하는 징글)
+  look: null
+  verified: checked
+  src: https://letter.wepick.kr/post/1478
+  src2: https://letter.wepick.kr/post/500
+fetch:
+  query:
+  - 대나무행주 밈
+  - 대나무행주 노래 쇼츠
+  urls:
+  - url: https://www.youtube.com/watch?v=QkPBMpdpqYU
+    start: '0:01.8'
+    end: '0:08.0'
+    note: 상품컴퍼니 SANGPUM(공식) — 제조사 사장님이 파란 대나무행주 두 장을 들어 보이는 원본 홍보 영상 도입부.
+  local: null
+meaning: 행주 장점을 나른하게 되풀이하는 광고 노래
+explain: 한 제조업체 사장이 자사 대나무행주를 알리려고 직접 찍은 쇼츠에서 나왔다. 제품 이름과 장점을 느긋한 목소리로 계속 반복해 2025년 6월 릴스에서 퍼졌다. 무언가의 좋은 점을 B급 광고처럼
+  줄줄이 늘어놓고 싶을 때 쓴다.
+meaning_en: A lazy, looping ad jingle listing a bamboo dishcloth's merits.
+emotion:
+- 중독
+- 병맛
+- 웃김
+use_when:
+- 동아리 부원 모집을 장점만 읊는 영상으로 만들고 싶을 때
+- 자취방 양도 글 대신 방 자랑 영상을 찍을 때
+- 알바하는 가게 신메뉴를 사장님 대신 홍보할 때
+- 친구에게 내 최애 게임을 끈질기게 영업할 때
+use_when_en:
+- When you pitch your club by chanting its perks
+- When you film a brag video to hand over your studio
+- When you promote the new menu where you work
+- When you keep selling your favorite game to a friend
+avoid:
+- 원본 목소리·영상 사용
+avoid_en:
+- Using the original voice or video
+swap:
+  keep:
+  - '''○○○○ ○○○○ 장점 한 줄'' 반복 구조'
+  - 나른한 톤
+  change:
+  - 제품명·장점
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 장점을 한 줄씩 자막으로 바꾸고 줄마다 제품 이름을 새로 녹음한 나른한 목소리로 반복한다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-06
+risk:
+  level: mid
+  note: 원본은 개인 사업자의 영상과 목소리예요. 소리는 그대로 쓰지 말고 구조만 따라 새로 녹음하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 광고
+  - 징글
+  - 중독
+  - 제품
+  - 반복
+  - 홍보
+  see:
+  - 행주
+  - 주방
+  topic:
+  - 광고
+  - 노래
+  - 쇼핑
+  - 집·이사
+  find:
+  - 행주 광고 노래
+  - 나른한 반복 멜로디
+  - 기름이 묻지 않아요
+  - 흡수력 좋아요
+  - 중독성 있는 광고송
+  - 제품 장점 읊기
+  - 주방용품 광고
+  - 머리에 맴도는 광고
+variants:
+- text: 바베대나무숲 대나무행주
+  note: '디시 미니갤 글 제목: 갤 이름 ''대나무숲''에 대나무행주를 붙임'
+  src: https://gall.dcinside.com/mini/board/view/?id=babe&no=442933
+  best: true
+  text_en: Barbe bamboo forest, 대나무행주 (bamboo dishcloth)
+  note_en: DC Inside mini board title; pun on the board's name
+- text: 대나무행주 궁금한 사람들 당장 들어오세요!
+  note: 위픽레터 2025-06-30 글
+  src: https://letter.wepick.kr/post/500
+  text_en: Anyone curious about 대나무행주 (bamboo dishcloth), come in right now!
+  note_en: Wepick Letter post, 2025-06-30

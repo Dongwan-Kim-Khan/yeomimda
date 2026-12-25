@@ -1,0 +1,133 @@
+id: sin-gu-devils
+name:
+  ko: 신구데블스
+  en: Old & New Devils
+aliases:
+- 악마비난교
+- 사기꾼 콤비
+- 배신 브라더스
+- 늙은 러시아인
+- 늙은 외국인
+- 데블 매치
+- 젊은 악마 늙은 악마
+kind: format
+origin:
+  region: kr
+  source: 무한도전 (MBC) 여러 편
+  year: null
+  who: 박명수 & 노홍철
+  line: (서로 막말을 주고받는 콤비)
+  look: 박명수·노홍철이 입으로 물고 뜯다 공동 목표가 생기면 호흡 맞음
+  verified: checked
+  src: https://namu.wiki/w/%EC%8B%A0%EA%B5%AC%EB%8D%B0%EB%B8%94%EC%8A%A4
+fetch:
+  query:
+  - 무한도전 신구데블스 박명수 노홍철 말싸움
+  urls:
+  - url: https://www.youtube.com/watch?v=_0IkAQt97Zg
+    start: '1:42.5'
+    end: '1:51.5'
+    note: 오분순삭(공식) — 무한도전 공식 '신&구악마(신구데블스) 모음' 클립 중 박명수·노홍철이 서로 막말을 주고받다 사과를 요구하며 티격태격하는 대표 구간
+  local: null
+meaning: 험한 말에 더 험한 말로 맞서는 콤비
+explain: 〈무한도전〉에서 박명수와 노홍철이 서로 막말을 주고받는 콤비. 험한 말에 더 험한 말로 맞서는 둘이 말다툼하거나 티격태격할 때 쓴다.
+meaning_en: A duo that answers harsh words with even harsher words.
+emotion:
+- 티키타카
+- 다툼
+use_when:
+- 둘이 말싸움하는 장면
+- 룸메 둘이 방 청소를 두고 투닥대는 장면
+- 친구 둘이 게임에서 서로 탓하며 말싸움할 때
+- 남매가 리모컨을 두고 티격태격할 때
+use_when_en:
+- Two people trading verbal blows
+- When two roommates bicker over cleaning the room
+- When two friends trade blame during a game
+- When siblings squabble over the remote
+avoid:
+- 실제 사람 사이 막말을 부추기는 쪽으로 쓰기
+- 방송 원본을 그대로 쓰기(저작권)
+- 콤비 구도 없이 쓰기
+avoid_en:
+- Encouraging harsh words between real people
+- Using the original broadcast as is (copyright)
+- Using it without the duo setup
+swap:
+  keep:
+  - 콤비 구도
+  change:
+  - 두 사람
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초. 둘이 말싸움하는 컷을 콤비 구도로 보여 주고, 공동 목표가 생기면 호흡이 맞는 반전을 박에 맞춘다. 문구만 쓰고 원본은 쓰지 않는다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: MBC 방송 영상과 자막에는 저작권이 있어요. 문구만 쓰면 괜찮아요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 박명수(늙은 악마)
+  - 노홍철(젊은 악마)
+  works:
+  - 무한도전
+  - 돈가방을 갖고 튀어라(냉면집 데블 매치)
+  - ON AIR 특집 - 네가 한번 매니저 돼봐라
+  - 무한도전 의형제 특집
+  situations:
+  - 말싸움
+  - 서로 물고 뜯기
+  - 추격전
+  - 콤비
+  - 케미
+  - 막말 주고받기
+  - 데블 매치
+  see:
+  - 할아버지
+  - 아저씨
+  topic:
+  - 예능
+  - 코미디
+  - 친구
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 서로 막말하는 콤비
+  - 악마 콤비
+  - 배신하는 짝꿍
+  - 티격태격 두 사람
+  - 늙은 악마 젊은 악마
+  - 입으로 싸우는 사이
+  - 공동 목표 생기면 단합
+variants:
+- text: 나랑 생각이 다르다고 신구데블스급으로 비난
+  note: 디시 무한도전 갤러리 글 본문 일부(2025-08-29, 제목 '내가 생각하는 무도 핵심 멤버'). 심한 비난의 기준으로 씀
+  src: https://gall.dcinside.com/board/view/?id=muhan&no=2731657
+  best: true
+  text_en: Bashing me at 신구 Devils level just for thinking differently
+  note_en: DC Infinite Challenge board post (2025-08)
+- text: 냉면집 데블 매치
+  note: 돈가방을 갖고 튀어라에서 나온 명장면
+  src: https://namu.wiki/w/%EC%8B%A0%EA%B5%AC%EB%8D%B0%EB%B8%94%EC%8A%A4
+  use: false
+- text: 치명적 매력의 나쁜 후배
+  note: 박명수가 노홍철에게 붙인 자막 표현
+  src: https://namu.wiki/w/%EC%8B%A0%EA%B5%AC%EB%8D%B0%EB%B8%94%EC%8A%A4
+  use: false
+- text: 험한 말에는 더 험한 말로… 말싸움계의 일타강사 두 분
+  note: 영상 제목
+  src: https://namu.wiki/w/%EC%8B%A0%EA%B5%AC%EB%8D%B0%EB%B8%94%EC%8A%A4
+  use: false

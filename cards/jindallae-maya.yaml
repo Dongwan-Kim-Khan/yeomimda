@@ -1,0 +1,112 @@
+id: jindallae-maya
+name:
+  ko: 진달래꽃 (마야)
+  en: Azaleas (Maya) Square Dance Remix
+aliases:
+- 마야 진달래꽃
+- 진달래꽃 광장무
+- 진달래꽃 리믹스
+kind: sound
+origin:
+  region: global
+  source: 마야 〈진달래꽃〉 (2003) / 중국 광장무 리믹스
+  year: null
+  who: 마야
+  line: 진달래꽃
+  look: 빠르게 리믹스된 〈진달래꽃〉 비트에 맞춰 공원·광장에서 여럿이 단체 춤을 추는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EC%A7%84%EB%8B%AC%EB%9E%98%EA%BD%83(%EB%A7%88%EC%95%BC)
+  src2: https://www.youtube.com/shorts/HO65RxW-GDg
+fetch:
+  query:
+  - 진달래꽃 광장무
+  - 마야 진달래꽃 중국 춤
+  urls:
+  - url: https://www.youtube.com/shorts/HO65RxW-GDg
+    start: '0:00.0'
+    end: '0:04.2'
+    note: 리믹스된 〈진달래꽃〉 비트에 맞춰 중국 광장에서 단체 스텝 춤을 추는 쇼츠 장면
+  local: null
+meaning: 애절한 록 발라드가 중국 광장무 리믹스로 쓰이는 밈
+explain: 마야가 2003년 김소월의 시를 빌려 부른 록 발라드 〈진달래꽃〉이 원곡이다. 중국에서 공원·광장에 모여 추는 '광장무'에 이 노래를 틀고 춤추는 영상이 2026년 국내에서 밈이 됐다.
+  비장한 노래와 씩씩한 단체 춤이 어긋나는 웃음을 줄 때 쓴다.
+meaning_en: Maya's intense 2003 rock ballad remixed at high BPM for Chinese plaza group dancing, circulating as
+  an ironic contrast meme in Korea.
+emotion:
+- 웃김
+- 반전
+- 신남
+use_when:
+- 감성적인 이별 상황인데 배경음이 쓸데없이 신날 때
+- 동네 공원 어르신들 운동이나 모임 텐션에 놀랄 때
+- 친구들과 눈길이나 광장에서 엉성한 칼군무를 찍을 때
+- 해외에서 예상 못 한 한국 노래를 우연히 들었을 때
+use_when_en:
+- When an emotional breakup moment plays out over an absurdly upbeat beat
+- Being amazed by the energy of a neighborhood park group workout
+- Filming a goofy synchronized dance with friends in an open plaza
+- Hearing an unexpected Korean song while traveling abroad
+avoid:
+- 중국 어르신들이나 특정 나라 문화를 비하하는 연출
+- 원곡 음원 저작권 허가 없이 상업 영상에 쓰기
+avoid_en:
+- Belittling older dancers or specific cultures
+- Using the track commercially without clearing music rights
+swap:
+  keep:
+  - 원곡 감성과 빠른 리믹스 비트의 대비
+  - 단체 스텝을 맞추는 열정적 분위기
+  change:
+  - 춤을 추는 장소와 참가자
+edit:
+  layout: audio_only
+  sec: 4.0
+  audio: original
+  note: 느린 원곡 느낌에서 빠른 리믹스 비트로 전환하며 춤 장면을 붙인다.
+  example:
+    situation: 아침 공원 산책 나갔다가 뜻밖의 칼군무를 봤을 때
+    text: 갑자기 분위기 광장무 진달래꽃
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 실존 일반인이 춤추는 영상이라 얼굴이 보이는 장면은 그대로 쓰지 않는 게 좋아요. 노래에는 음원 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 마야
+  - 김소월
+  works:
+  - 진달래꽃
+  situations:
+  - 반전
+  - 광장무
+  - 단체 춤
+  - 해외 역수입
+  see:
+  - 광장 단체 춤
+  - 리믹스 비트
+  - 스텝 밟기
+  topic:
+  - 노래
+  - 영어권 밈
+  - 춤
+  - 인터넷 문화
+  from:
+  - 진달래꽃
+  - 중국 광장무
+  find:
+  - 중국 할머니 진달래꽃 춤
+  - 마야 진달래꽃 나이트코어
+  - 광장무 한국 노래 리믹스
+  - 진달래꽃 고속 리믹스

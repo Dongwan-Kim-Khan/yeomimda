@@ -1,0 +1,106 @@
+id: hokage-12si
+name:
+  ko: 12시 호카게실
+  en: Hokage's Office at 12 (Naruzedong)
+aliases:
+- 12시에 호카게실로 오라니깐
+- 12시까지 호카게실
+- 나루쩌둥
+kind: line
+origin:
+  region: kr
+  source: 만화 〈나루토〉·〈보루토〉 한국 커뮤니티 패러디
+  year: null
+  who: 우즈마키 나루토 (패러디)
+  line: 12시에 호카게실로 오라니깐?
+  look: 7대 호카게가 된 나루토 장면에 권위적인 호출 대사를 입힌 왜곡 자막 짤
+  verified: web
+  src: https://namu.wiki/w/%EC%9A%B0%EC%A6%88%EB%A7%88%ED%82%A4%20%EB%82%98%EB%A3%A8%ED%86%A0/%ED%8F%89%EA%B0%80
+  src2: https://m.ruliweb.com/community/board/300143/read/72157011
+fetch:
+  query:
+  - 나루토 12시 호카게실
+  - 나루쩌둥 12시 호카게실
+  urls: []
+  local: null
+meaning: 온화한 주인공을 권위적인 독재자처럼 부르는 패러디
+explain: 한국 나루토 팬덤의 왜곡 자막이다. 7대 호카게가 된 나루토를 독재자 '나루쩌둥'처럼 비틀어 '12시에 호카게실로 오라니깐?'이라는 말을 붙였다. 윗사람처럼 누군가를 따로 호출하는 상황을
+  놀릴 때 쓴다.
+meaning_en: A Korean fandom parody casting Naruto as an authoritarian boss who ominously summons people to the Hokage's
+  office at 12.
+emotion:
+- 풍자
+- 권위적
+- 웃김
+- 황당
+use_when:
+- 단톡방에서 팀장이 말없이 '잠깐 개인톡으로 와'라고 했을 때
+- 친구가 게임에서 트롤링하고 '끝나고 디코 남으라'고 할 때
+- 착하던 선배가 조장 맡자마자 말투가 단호해졌을 때
+- 알바 매니저가 마감 뒤에 따로 보자고 불렀을 때
+use_when_en:
+- When the team leader suddenly DMs 'let's talk privately' in the group chat
+- When a friend tells you to stay in voice chat after throwing a game
+- When a usually chill senior turns strict the moment they become team lead
+- When the shift manager asks to see you right after closing
+avoid:
+- 원작의 실제 대사처럼 소개하는 정보 콘텐츠
+- 나루토를 모르는 일반 시청자 대상 공식 홍보물
+avoid_en:
+- Presenting the parody line as real dialogue from Naruto
+- Official promos aimed at viewers unfamiliar with Naruto fandom jokes
+swap:
+  keep:
+  - 자정(12시)과 전용 공간 호출 구도
+  - 친근한 말끝(~라니깐)과 무거운 압박의 대비
+  change:
+  - 호카게실 대신 교무실·팀장실·디코방 같은 장소
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 짧은 호출 말풍선이나 왜곡 자막으로 넣고, 실제 대사와 섞이지 않게 패러디 맥락을 앞에 둔다.
+  example:
+    situation: 조별과제 발표 망치고 조장이 카톡 보냈을 때
+    text: 12시에 과방으로 오라니깐?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 애니 장면에 커뮤니티 왜곡 자막을 얹은 짤이라 원작 이미지 사용에는 주의가 필요해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 우즈마키 나루토
+  works:
+  - 나루토
+  - 보루토
+  situations:
+  - 호출
+  - 권위
+  - 군기
+  - 풍자
+  see:
+  - 자막 합성
+  - 만화 컷
+  - 나루토
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 나루토
+  - 보루토
+  find:
+  - 나루쩌둥 호카게실
+  - 12시에 호출하는 나루토
+  - 독재자 나루토 밈
+  - 나루토 왜곡 자막

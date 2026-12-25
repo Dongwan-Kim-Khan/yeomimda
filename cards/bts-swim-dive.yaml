@@ -1,0 +1,155 @@
+id: bts-swim-dive
+name:
+  ko: 스윔 (SWIM 챌린지·다이브)
+  en: BTS SWIM challenge / dive
+aliases:
+- SWIM 챌린지
+- 스윔 스윔
+- BTS 스윔 다이브
+- 랜선 수영대회
+- SWIM 다이브 챌린지
+- 스윔 다이브
+- 침대 다이브
+- 수영 챌린지
+- 틱톡어렵다 뷔
+kind: format
+origin:
+  region: kr
+  source: 'BTS 5집 <ARIRANG> 타이틀 ''SWIM''(2026-03-20) 챌린지: 코르티스 공식 영상 → 뷔 틱톡(3/26)'
+  year: 2026
+  who: BTS(뷔·정국), 코르티스
+  line: 스윔, 스윔
+  look: '① 가사를 직관적으로 푼 안무 + 물속을 헤엄치는 듯한 필터를 얹고 과장된 헤엄 동작. ② 뷔 버전: 방에서 "스윔, 스윔" 하며 셀카 → 의자 위에 올라 카메라를 향해 다이빙(침대·소파로
+    몸 던지는 ''SWIM 다이브 챌린지''로 확산)'
+  verified: checked
+  src: https://www.ledesk.co.kr/view.php?uid=15686
+  src2: https://www.starnewskorea.com/music/2026/04/01/2026040117014280052
+fetch:
+  query:
+  - BTS 스윔 챌린지
+  - 뷔 틱톡 스윔 다이브
+  - SWIM 챌린지 코르티스
+  urls:
+  - url: https://www.youtube.com/watch?v=SBcRDQHrs58
+    start: '0:04.0'
+    end: '0:12.0'
+    note: 'News1 EntertainmentTV — 뉴스1 ''BTS SWIM 챌린지 열풍 화제 영상 모음''. 공식 안무: BANGTANTV uYcNZLJ3KmU ''BTS SWIM Dance
+      Practice''.'
+  - url: https://www.youtube.com/watch?v=b4iVv91Z6lY
+    start: null
+    end: null
+    note: HYBE LABELS 공식 MV — 챌린지 장면 아님
+  local: null
+meaning: 헤엄치고 다이빙하는 시늉을 하는 BTS 노래 챌린지
+explain: 2026년 3월 BTS의 새 타이틀곡 'SWIM'과 함께 퍼진 챌린지다. 물속 필터를 얹고 과장되게 헤엄치거나, 뷔처럼 의자에서 카메라 쪽으로 몸을 던진다. 춤을 못 춰도 되며 신나게
+  풍덩 뛰어들고 싶을 때 쓴다.
+meaning_en: A challenge miming swimming and diving to BTS's 'SWIM'
+emotion:
+- 장난
+- 신남
+- 엉뚱함
+use_when:
+- 퇴근하고 돌아와 침대로 몸을 던질 때
+- 종강 날 소파에 다이빙하며 방학을 맞을 때
+- 여행 첫날 숙소 수영장에 뛰어들기 직전일 때
+- 장마에 물바다가 된 길에서 헤엄치는 척할 때
+use_when_en:
+- When you get home and launch yourself onto the bed
+- When you dive onto the sofa on the last day of term
+- Right before jumping into the hotel pool on day one
+- When you mime swimming down a flooded street
+avoid:
+- 안무 없이 곡만 쓰기
+- BTS 멤버 영상을 그대로 쓰기(직접 따라 찍기만)
+- Content ID 대상 음원 길게 쓰기
+avoid_en:
+- Using only the song with no choreography
+- Using BTS members' footage as is (only film your own version)
+- Playing the Content ID-registered song at length
+swap:
+  keep:
+  - '''스윔'' 구호와 헤엄·다이빙 동작'
+  - 엉뚱하고 과장된 표정
+  change:
+  - 다이빙하는 장소·대상
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 전체 화면 4초. 직접 따라 찍은 헤엄 동작을 후렴 박에 맞춰 컷. 음원 원음은 인스타 릴스에만, 길이는 짧게.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-03
+risk:
+  level: high
+  note: 노래·뮤직비디오·멤버 영상은 하이브 저작물이에요. 직접 따라 찍은 영상은 비교적 안전하지만 노래는 확인이 필요하고, 가사는 옮겨 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 뷔
+  - 정국
+  - 코르티스
+  - TIMT
+  works:
+  - BTS SWIM(정규 5집 ARIRANG 타이틀곡)
+  - 뷔 틱톡 @tete_kimv
+  situations:
+  - 수영하는 시늉
+  - 다이빙
+  - 침대로 점프
+  - 물속 필터
+  - 웃긴 안무
+  - 응원
+  - 못 춰도 되는 챌린지
+  see:
+  - 수영 동작
+  - 헤엄
+  - 다이빙
+  - 춤
+  topic:
+  - 아이돌
+  - 춤
+  - 틱톡 챌린지
+  - 노래
+  from:
+  - BTS
+  - 방탄소년단
+  find:
+  - 헤엄치는 시늉 춤
+  - 수영하는 안무
+  - 물속 필터 춤
+  - 과장된 헤엄 동작
+  - 의자에서 뛰어내리기
+  - 가사 그대로 따라하는 춤
+variants:
+- text: SWIM 챌린지 하고싶엇는데...
+  note: 일반인이 스윔 챌린지를 따라 하다 망한 쇼츠 제목
+  src: https://www.youtube.com/shorts/-MONiijyLLA
+  best: true
+  text_en: I wanted to do the SWIM challenge, but...
+  note_en: 'Shorts title: an ordinary person failing the SWIM challenge'
+- text: SWIM 다이브 챌린지
+  note: '스타뉴스: 뷔 틱톡(침대로 몸을 던짐)을 따라 팬들이 침대·소파·바닥으로 다이빙한 버전'
+  src: https://www.starnewskorea.com/music/2026/04/01/2026040117014280052
+  use: false
+- text: 수영 동호회에서 좋아할 것 같다 / 조롱 아니고 응원 맞는 거지
+  note: '르데스크: 챌린지를 본 SNS 반응 댓글'
+  src: https://www.ledesk.co.kr/view.php?uid=15686
+  use: false
+- text: '#틱톡어렵다..어려워'
+  note: '스타뉴스: 뷔가 틱톡에 올린 SWIM 영상에 붙인 한국어 해시태그'
+  src: https://www.starnewskorea.com/music/2026/04/01/2026040117014280052
+  use: false
+- text: 결과만 보면 쉬워보이는 BTS 스윔챌린지
+  note: 쉬워 보이지만 막상 따라 하면 어렵다는 쇼츠 제목
+  src: https://www.youtube.com/shorts/fh3vtEjde18
+  text_en: The BTS 스윔 (Swim) challenge that looks easy if you only see the result
+  note_en: 'Shorts title: looks easy but is hard to copy'

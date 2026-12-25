@@ -1,0 +1,126 @@
+id: mappagi
+name:
+  ko: 마빡이
+  en: Mappagi (Forehead Slapper)
+aliases:
+- 골목대장 마빡이
+- 내가 누군지 알아 골목대장 마빡이여
+- 이마 때리는 개그
+kind: scene
+origin:
+  region: kr
+  source: 개그콘서트 (KBS) 코너 '골목대장 마빡이'
+  year: 2006
+  who: 마빡이(정종철 분)
+  line: 내가 누군지 알아? 골목대장 마빡이여! 골목대장 마빡이를 뭘로 보고!
+  look: 이마가 벗겨진 가발과 멜빵 바지 차림으로 자기 이마를 손바닥으로 연신 내려치는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EA%B3%A8%EB%AA%A9%EB%8C%80%EC%9E%A5%20%EB%A7%88%EB%B9%A1%EC%9D%B4
+  src2: https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0000357556
+fetch:
+  query:
+  - 개그콘서트 골목대장 마빡이
+  - 정종철 골목대장 마빡이여
+  urls:
+  - url: https://www.youtube.com/watch?v=HGDNTTbKxTY
+    start: '0:27.3'
+    end: '0:34.3'
+    note: KBS Entertain — 반 대머리 가발을 쓴 정종철이 이마를 치며 '골목대장 마빡이여'라고 외치는 첫 회 장면
+  local: null
+meaning: 말없이 이마만 두들기는 허무하고 중독성 있는 몸개그
+explain: 2006년 KBS 〈개그콘서트〉 코너 〈골목대장 마빡이〉에서 정종철이 반 대머리 가발을 쓰고 자기 이마를 끊임없이 때리며 외친 유행어다. 별 내용 없이 이마만 치다가 지쳐 가는 몸개그로
+  전국에서 따라 했다. 어이없는 실수를 했을 때 스스로 이마를 치거나 멍한 자포자기 웃음을 표현할 때 쓴다.
+meaning_en: An absurd, hypnotic slapstick routine of relentlessly slapping one's own forehead, used for facepalm
+  moments and helpless self-roasting.
+emotion:
+- 허무함
+- 자폭
+- 황당
+- 웃김
+use_when:
+- 다 된 파일을 저장 안 하고 창을 닫아서 스스로 이마를 치고 싶을 때
+- 지하철 반대 방향을 타고 세 정거장이나 지난 걸 알았을 때
+- 게임에서 결정적인 순간에 아군 스킬을 헛방으로 날렸을 때
+- 방금 찾던 물건을 손에 들고서 5분째 뒤지고 있었을 때
+use_when_en:
+- When you close a finished file without saving and want to slap your forehead
+- When you realize you took the subway the wrong way for three stops
+- When you whiff an ultimate ability at the crucial moment in a game
+- When you spend five minutes looking for something you are literally holding
+avoid:
+- 실제 신체 자해나 폭력 관련 맥락
+- 상업 광고나 공모전에 방송 화면을 허락 없이 쓰기
+avoid_en:
+- Contexts involving real self-harm or violence
+- Using the broadcast clip in ads or contests without permission
+swap:
+  keep:
+  - 이마를 반복해서 내려치는 동작
+  - 골목대장식 능청스러운 말투
+  change:
+  - 자책하거나 어이없어하는 이유
+edit:
+  layout: hero
+  sec: 7.0
+  audio: original
+  note: 이마를 치는 '짝짝' 소리를 살려 2~5초만 짧게 넣는다. 직전에 바보 같은 실수 장면을 1초 먼저 보여 주면 리듬이 좋다.
+  example:
+    situation: 다 쓴 보고서를 저장 안 하고 꺼 버렸을 때
+    text: 내가 누군지 알아? 골목대장 마빡이여!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2006'
+risk:
+  level: high
+  note: KBS 예능 방송 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 정종철
+  - 김시덕
+  - 김대범
+  - 박준형
+  works:
+  - 개그콘서트
+  - 골목대장 마빡이
+  situations:
+  - 자책
+  - 실수
+  - 허무함
+  - 자포자기
+  see:
+  - 대머리 가발
+  - 멜빵 바지
+  - 이마 때리기
+  - 무대
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - 개그콘서트
+  find:
+  - 이마 때리는 개그맨
+  - 골목대장 마빡이
+  - 정종철 대머리 가발
+  - 마빡이 220타
+  - 셀프 이마 짝
+variants:
+- text: 마빡이, 미션을 수행하라
+  note: 한겨레21 2006년 코너 화제 기사 제목
+  src: https://h21.hani.co.kr/arti/culture/culture_general/17949.html
+  text_en: Mappagi, complete the mission
+  note_en: Title of a 2006 Hankyoreh 21 article on the hit sketch
+- text: '''마빡이''로 거듭났어요'
+  note: 스타뉴스 2007년 네 주인공 인터뷰 제목
+  src: https://www.starnewskorea.com/broadcast-drama/2007/02/16/2007021515131590909
+  text_en: Reborn as 'Mappagi'
+  note_en: Title of a 2007 StarNews interview with the four cast members

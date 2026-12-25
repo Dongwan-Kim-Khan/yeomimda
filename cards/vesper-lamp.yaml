@@ -1,0 +1,109 @@
+id: vesper-lamp
+name:
+  ko: 베스퍼
+  en: Vesper (Lotte World streetlamp gentleman)
+aliases:
+- 가로등 신사
+- 롯데월드 가로등
+- 롯데월드 조명남
+- 베스퍼 가로등
+kind: image
+origin:
+  region: kr
+  source: 롯데월드 어드벤처 퍼레이드 〈다크 판타지 페스티벌〉 (2026)
+  year: 2026
+  who: 베스퍼(롯데월드 자체 캐릭터)
+  line: null
+  look: 가스등 모양의 머리에 화려한 연미복을 입은 2m 장신 캐릭터가 퍼레이드 무대에서 관객에게 손을 내미는 모습
+  verified: web
+  src: https://www.etoday.co.kr/news/view/2664143
+  src2: https://www.joongang.co.kr/article/25468058
+fetch:
+  query:
+  - 롯데월드 베스퍼 가로등 신사 직캠
+  urls: []
+  local: null
+meaning: 얼굴 없는 가로등 머리 신사 캐릭터를 아이돌처럼 덕질하는 밈
+explain: 2026년 가을 롯데월드 야간 퍼레이드 〈다크 판타지 페스티벌〉에 나온 자체 캐릭터다. 눈코입 대신 가스등 머리를 쓰고 2m 키에 연미복 차림으로 관객에게 손하트를 하거나 하이파이브를
+  해 주며 '가로등 신사'로 불렸다. 아이돌처럼 앞자리를 잡아 '직캠'을 올리거나 얼굴 없는 사물 머리 캐릭터가 잘생겼다며 앓을 때 쓴다.
+meaning_en: A viral fandom meme around Vesper, a tall, tuxedo-wearing gaslamp-headed gentleman character from Lotte
+  World's 2026 Dark Fantasy Festival parade, filmed with idol-style fancams.
+emotion:
+- 설렘
+- 덕질
+- 웃김
+- 기묘함
+use_when:
+- 얼굴이 가려졌거나 사람 형태가 아닌 캐릭터가 의외로 멋지게 느껴질 때
+- 놀이공원·행사 퍼레이드에서 특정 캐릭터만 따라 찍은 '직캠'을 올릴 때
+- 비현실적인 키나 수트 핏을 보고 과장되게 설렌다는 반응을 적을 때
+- 촛불 머리 '캔드라' 같은 짝 캐릭터와 묶어 팬아트나 설정 놀이를 할 때
+use_when_en:
+- When finding an object-headed or faceless character unexpectedly handsome
+- When uploading an idol-style fancam focusing on one parade performer
+- When joking about falling for absurdly tall proportions or a sharp tuxedo
+- When sharing fan art pairing Vesper with candle-headed character Candra
+avoid:
+- 캐릭터를 연기한 사람의 얼굴이나 신상을 파헤치려 드는 게시물
+- 공연장 안전선을 넘거나 앞자리 관람객을 방해하며 촬영하는 행동
+- 롯데월드 공식 이미지·로고를 허락 없이 상업 홍보물에 그대로 쓰는 일
+avoid_en:
+- Trying to dig up or expose the real identity of the cast member inside the costume
+- Crossing parade safety lines or blocking other guests to get a closer fancam
+- Reusing official Lotte World photos or logos commercially without permission
+swap:
+  keep:
+  - 가로등 머리+연미복 조합과 아이돌식 '직캠·덕질' 어조
+  change:
+  - 비교하는 대상이나 가로등·조명에 붙이는 주접 문구
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 퍼레이드 현장 촬영본이나 팬아트와 함께 쓴다. 연기자 개인 신상을 추측하는 자막이나 댓글 캡처는 넣지 않는다.
+  example:
+    situation: 야간 퍼레이드 영상에서 베스퍼가 관객 쪽으로 손을 내미는 릴스 제목
+    text: 얼굴도 없는데 수트 핏으로 직캠 뚫은 가로등 신사
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-09
+risk:
+  level: mid
+  note: 롯데월드가 자체 만든 캐릭터라 상업적 이용이나 무단 굿즈 제작 전에는 권리를 확인해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 베스퍼
+  - 캔드라
+  works:
+  - 다크 판타지 페스티벌
+  situations:
+  - 덕질
+  - 직캠
+  - 놀이공원
+  - 설렘
+  see:
+  - 가로등
+  - 연미복
+  - 퍼레이드
+  - 무대
+  topic:
+  - 캐릭터
+  - 덕질
+  - 패션·외모
+  - 인터넷 문화
+  from:
+  - 롯데월드 어드벤처
+  find:
+  - 가로등 머리 신사 캐릭터
+  - 롯데월드 인외 캐릭터 직캠
+  - 얼굴 없는 조명남
+  - 다크 판타지 페스티벌 가로등

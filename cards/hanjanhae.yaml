@@ -1,0 +1,117 @@
+id: hanjanhae
+name:
+  ko: 한잔해
+  en: Have a drink (Xavi)
+aliases:
+- 아름다운 축구 했잖아
+- 사비 한잔해
+- 아름다운 축구 했잖아 한잔해
+kind: image
+origin:
+  region: kr
+  source: 사비 에르난데스의 2012-13 챔피언스 리그 패배 뒤 인터뷰를 비꼰 해외축구 갤러리 게시글
+  year: 2013
+  who: 사비 에르난데스
+  line: 한잔해. 아름다운 축구 했잖아.
+  look: 사비 에르난데스가 유리잔을 들어 건네는 사진과 한 줄 글
+  verified: web
+  src: https://namu.wiki/w/%EC%95%84%EB%A6%84%EB%8B%A4%EC%9A%B4%20%EC%B6%95%EA%B5%AC%20%ED%96%88%EC%9E%96%EC%95%84
+  src2: https://yulbin.com/%ED%95%9C%EC%9E%94%ED%95%B4-%EB%B0%88-%EC%9C%A0%EB%9E%98/
+fetch:
+  query:
+  - 아름다운 축구 했잖아 한잔해
+  urls: []
+  local: null
+meaning: 졌지만 잘 싸웠다며 비꼬듯 건네는 위로
+explain: 바르셀로나가 뮌헨에 합계 0-7로 진 뒤 사비가 점유율은 앞섰다고 말한 데서 나왔다. 해외축구 갤러리에서 잔을 든 사진에 붙여 퍼졌다. 처참하게 지고도 좋은 점 하나를 찾아 정신승리할
+  때 쓴다.
+meaning_en: A sarcastic toast for someone who lost badly but clings to one nice detail.
+emotion:
+- 위로
+- 비꼼
+- 씁쓸
+use_when:
+- 시험은 망쳤는데 글씨는 예뻤을 때
+- 면접에서 떨어졌지만 인사는 잘했다고 할 때
+- 게임은 졌는데 킬 수만 제일 많을 때
+- 소개팅은 실패했는데 밥은 맛있었을 때
+- 응원 팀이 대패했는데 첫 골은 넣었을 때
+use_when_en:
+- When you bombed the exam but your handwriting was neat
+- When you failed the interview but 'greeted them well'
+- When you lost the game but had the most kills
+- When the blind date failed but the food was great
+- When your team was crushed but scored first
+avoid:
+- 큰 손해나 실패로 정말 낙담한 사람에게 비꼬듯 건넬 때
+- 술을 억지로 권하는 자리
+avoid_en:
+- Sarcastically toasting someone truly devastated
+- Pressuring anyone to drink
+swap:
+  keep:
+  - '''~했잖아. 한잔해'' 말투'
+  change:
+  - 아름다운 ○○의 ○○
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 망한 결과를 보여 준 뒤 잔을 건네는 컷과 자막을 2초쯤 넣는다. 사진 대신 직접 잔을 들고 찍어도 된다.
+  example:
+    situation: 팀플 점수는 C인데 발표 자료만 예뻤을 때
+    text: 아름다운 PPT 했잖아. 한잔해
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 선수 사진은 저작권과 초상권이 있어 광고에는 쓰지 않는 게 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 사비 에르난데스
+  - 랄로
+  works:
+  - FC 바르셀로나
+  situations:
+  - 패배
+  - 정신승리
+  - 위로
+  - 실패
+  see:
+  - 술잔
+  - 축구선수
+  - 남자
+  topic:
+  - 축구
+  - 스포츠
+  - 표정 짤
+  - 술
+  - 인터넷 문화
+  from:
+  - 해외축구 갤러리
+  find:
+  - 사비 술잔 짤
+  - 졌지만 잘 싸웠다 짤
+  - 점유율은 이겼잖아
+  - 그래도 잘했어 한잔 해
+  - 축구 정신승리 짤
+variants:
+- text: 아름다운 ○○ 했잖아
+  note: 팀 이름 등을 넣는 패러디
+  src: https://namu.wiki/w/%EC%95%84%EB%A6%84%EB%8B%A4%EC%9A%B4%20%EC%B6%95%EA%B5%AC%20%ED%96%88%EC%9E%96%EC%95%84
+  text_en: You played beautiful __
+  note_en: Parody template for losing sides
+- text: 사비 막잔해
+  note: 2015년 사비가 팀을 떠날 때 나온 글
+  src: https://yulbin.com/%ED%95%9C%EC%9E%94%ED%95%B4-%EB%B0%88-%EC%9C%A0%EB%9E%98/
+  text_en: Xavi, one last drink
+  note_en: Posted when Xavi left the club in 2015

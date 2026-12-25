@@ -1,0 +1,126 @@
+id: igeot-mweyo
+name:
+  ko: 이것 뭐에요?
+  en: '"Igeot mweyo?" (What is this?)'
+aliases:
+- 이것 뭐에요~???
+- 쇼타로 밈
+kind: line
+origin:
+  region: kr
+  source: RIIZE 쇼타로의 위버스 댓글(팬이 개 짖는 소리로 주접을 떤 글에 단 답글)
+  year: null
+  who: RIIZE 쇼타로
+  line: 이것 뭐에요~???
+  look: 말풍선·댓글 한 줄. 순진무구하고 다정한데 의문이 가득한 말투가 포인트이고, 문장이 비문이라는 점이 웃음을 더한다(나무위키).
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B2%83%20%EB%AD%90%EC%97%90%EC%9A%94%3F
+  src2: https://www.esquirekorea.co.kr/article/1869354
+fetch:
+  query:
+  - 이것 뭐에요 쇼타로 밈
+  - 쇼타로 이것 뭐에요 위버스
+  urls: []
+  local: null
+meaning: 뜬금없는 주접이나 행동에 어리둥절해 되묻는 말
+explain: RIIZE 쇼타로가 위버스에서 한 팬의 개 짖는 주접 글에 단 답글에서 나왔다. 맞춤법에서 살짝 벗어난 순한 말투가 웃음 포인트다. 이해하기 힘든 행동을 보고 다정하게 되물을 때 쓴다.
+meaning_en: '"What is this?" — asked in bewilderment when someone acts weird or over-the-top.'
+emotion:
+- 어리둥절
+- 귀여움
+- 주접
+use_when:
+- 친구가 사진 한 장에 감탄사만 스무 줄을 보냈을 때
+- 룸메이트가 냉장고 앞에서 정체 모를 춤을 추고 있을 때
+- 동생이 양말을 귀에 걸고 진지하게 숙제를 할 때
+- 단톡방에 새벽 세 시의 감자 사진이 설명 없이 올라올 때
+use_when_en:
+- When a friend sends twenty lines of squealing over one photo
+- When your roommate does a mystery dance by the fridge
+- When your sibling does homework with socks on their ears
+- When a potato photo hits the chat at 3 a.m. unexplained
+avoid:
+- 실제 사고·재난 장면에 쓰기
+- 쇼타로 본인을 놀리는 용도
+avoid_en:
+- Using it on real accident or disaster scenes
+- Using it to tease Shotaro himself
+swap:
+  keep:
+  - '"이것 뭐에요" 비문 그대로(이게 뭐예요로 고치면 안 됨)'
+  - 순한 말투 느낌
+  change:
+  - 되묻는 대상(장면·행동)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 이상한 행동 컷에서 화면을 멈추고 댓글 말풍선 모양으로 '이것 뭐에요~???'를 띄운다.
+  example:
+    situation: 학식 줄에서 식판 두 개 드는 친구를 보고 "이것 뭐에요~???"
+    text: 이것 뭐에요~???
+    situation_en: Seeing a friend carry two trays in the cafeteria line
+    text_en: What is this~???
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 문구만 쓰면 괜찮지만, 쇼타로의 사진이나 캡처를 넣으면 초상권과 소속사 문제가 생겨요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 쇼타로(RIIZE)
+  works:
+  - 위버스(Weverse)
+  situations:
+  - 주접
+  - 팬덤
+  - 어리둥절
+  - 괴상한 행동
+  - 댓글
+  see:
+  - 말풍선
+  topic:
+  - 아이돌
+  - 덕질
+  - 말투·대사
+  from:
+  - 위버스
+  - 라이즈
+  find:
+  - 이게 뭐예요
+  - 어리둥절하게 되묻기
+  - 주접에 순진한 답글
+  - 다정한 의문
+  - 개 짖는 소리 댓글
+  - 팬 댓글 답장
+  - 순수한 말투
+variants:
+- text: '쇼따로 춤선 이것 뭐에요..?😍 #라이즈 #쇼타로'
+  note: 유튜브 쇼츠 제목. 놀라운 장면에 감탄으로 붙임
+  src: https://www.youtube.com/shorts/ZlkUT0Ynbf4
+  best: true
+  text_en: 'Shotaro''s dance lines, 이것 뭐에요 (what is this)..?😍 #RIIZE #Shotaro'
+  note_en: YouTube Shorts title; said in awe at an amazing scene
+- text: 쇼츠에 ‘이것 뭐에요?’라는 댓글이 달리고 아예 제목으로 쓰는 게시물이 늘었다
+  note: 에스콰이어 코리아 쇼타로 인터뷰 본인 언급(요약)
+  src: https://www.esquirekorea.co.kr/article/1869354
+  use: false
+- text: '[주우재] 이것 뭐에요?'
+  note: 놀면 뭐하니 클립 쇼츠 제목(근육 장면)
+  src: https://www.youtube.com/shorts/C7-_JGjCZ0Q
+  text_en: '[Joo Woo-jae] 이것 뭐에요? (What is this?)'
+  note_en: Variety-show clip Shorts title (a muscle scene)
+- text: 이것 뭐에요? (Ft. 갤럭시)
+  note: 유튜브 쇼츠 제목. 갤럭시 서클 투 서치로 사진 속 물건 찾기
+  src: https://www.youtube.com/shorts/VwWmyCXzQfM
+  text_en: 이것 뭐에요 (what is this)? (Ft. Galaxy)
+  note_en: Shorts title; finding an item with Galaxy Circle to Search

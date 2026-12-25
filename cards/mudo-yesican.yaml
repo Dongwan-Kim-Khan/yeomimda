@@ -1,0 +1,131 @@
+id: mudo-yesican
+name:
+  ko: 박명수 "필승! Yes I Can!" (238번 훈련병)
+  en: Park Myung-soo "Yes I Can!" (Infinite Challenge)
+aliases:
+- 예스아이캔
+- 박명수 Yes I Can
+- 238번 훈련병 박명수
+- 웃음지옥 박명수
+kind: scene
+origin:
+  source: MBC 무한도전 진짜 사나이 특집 (2017-07)
+  year: 2017
+  who: 박명수 (238번 훈련병)
+  line: '필승! 예스 아이 캔! (원래 구호: 필승! 아이 캔 두!)'
+  look: 30사단 신병교육대 점호·관등성명 시간에 238번 훈련병 박명수가 긴장해서 구호를 "Yes I Can!"으로 잘못 외치고 주변 멤버들이 웃음참기 지옥에 빠지는 장면.
+  verified: checked
+  src: https://ko.wikipedia.org/wiki/%EB%AC%B4%ED%95%9C%EB%8F%84%EC%A0%84
+  src2: https://www.joongang.co.kr/article/21816819
+fetch:
+  query:
+  - 무한도전 박명수 Yes I Can
+  - 238번 훈련병 박명수
+  urls:
+  - url: https://www.youtube.com/watch?v=aLSDhmTQ160
+    start: '6:36.4'
+    end: '6:44.6'
+    note: 오분순삭 — 무한도전 진짜 사나이, 박명수 '필승! Yes I Can' 점호
+  local: null
+meaning: 엄숙한 순간에 구호를 틀려 웃음 터지게 하는 장면
+explain: 2017년 MBC '무한도전' 진짜 사나이 특집에서 238번 훈련병 박명수가 '아이 캔 두'를 '예스 아이 캔'으로 잘못 외쳤다. 멤버들은 웃음을 참느라 애먹었다. 진지한 자리에서 말이
+  헛나올 때 쓴다.
+meaning_en: Park Myung-soo's botched 'Yes I Can!' — a slip at a solemn moment that cracks everyone up.
+emotion:
+- 폭소
+- 웃참
+- 당황
+- 허당
+use_when:
+- 면접에서 지원한 회사 이름을 다른 곳으로 말할 때
+- 알바 첫날 '어서 오세요'를 '안녕히 가세요'로 할 때
+- 예비군 점호에서 관등성명이 꼬일 때
+- 교수님을 '엄마'라고 부르고 강의실이 조용해질 때
+use_when_en:
+- When you name the wrong company in an interview
+- When you greet your first customer with 'goodbye'
+- When you botch your name at reserve-forces roll call
+- When you call the professor 'Mom' and the room goes quiet
+avoid:
+- 무한도전 다른 특집과 혼동
+avoid_en:
+- Confusing it with other Infinite Challenge specials
+swap:
+  keep:
+  - '"필승!"과 엉뚱한 대답 대비'
+  - 주변 웃참 리액션
+  change:
+  - 잘못 외친 구호·인사말
+edit:
+  layout: hero
+  sec: 8
+  audio: original
+  note: 틀린 말이 나오는 순간 그 말을 크게 띄우고, 옆 사람이 웃음 참는 얼굴을 1초 잡는다.
+  example:
+    situation: 영어 발표 인사를 자신 있게 잘못 외쳤을 때
+    text: 필승! Yes I Can! (뒤에서 웃음 터짐)
+    situation_en: Confidently botching my English presentation greeting
+    text_en: Victory! Yes I Can! (laughter erupts behind)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 원본이라 저작권에 주의하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박명수
+  works:
+  - 무한도전
+  situations:
+  - 말실수
+  - 웃참
+  - 훈련소
+  - 점호
+  - 관등성명
+  see:
+  - 군인
+  - 훈련병
+  - 웃는 사람들
+  topic:
+  - 군대
+  - 예능
+  - 코미디
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 구호 잘못 외침
+  - 웃음 참기
+  - 훈련소 점호
+  - 긴장해서 실수
+  - 영어로 외친 구호
+  - 군대 웃참
+  - 박명수 군대
+  - 엄숙한 순간 웃음
+variants:
+- text: 필승 예스아이캔 ㅋㅋㅋㅋㅋ
+  note: 인벤 피파온라인3 게시판 글 제목
+  src: http://www.inven.co.kr/board/fifaonline3/3146/3017676
+  best: true
+  text_en: 필승 예스아이캔 (Victory, Yes I Can) lololol
+  note_en: Inven FIFA Online 3 board post title
+- text: 238번 훈련병 박명수입니다 (여기는 광장시장)
+  note: 오분순삭 자막 속 연쇄 실수
+  src: https://www.youtube.com/watch?v=aLSDhmTQ160
+  use: false
+- text: 예스예스 아이캔 두
+  note: 인벤 블레이드앤소울 게시판 글 제목, 구호를 섞어 씀
+  src: http://www.inven.co.kr/board/bns/2622/354980
+  text_en: Yes yes I can do
+  note_en: Inven Blade & Soul board title; mixing in the chant

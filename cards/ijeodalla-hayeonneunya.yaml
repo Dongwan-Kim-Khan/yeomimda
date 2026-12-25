@@ -1,0 +1,113 @@
+id: ijeodalla-hayeonneunya
+name:
+  ko: 잊어 달라 하였느냐
+  en: Did you ask me to forget you? (Moon Embracing the Sun)
+aliases:
+- 잊어주길 바라느냐
+- 잊으려 하였으나 너를 잊지 못하였다
+- 여진구 잊어달라 하였느냐
+kind: scene
+origin:
+  region: kr
+  source: 해를 품은 달 (MBC 드라마) 6화
+  year: 2012
+  who: 어린 이훤(여진구 분)
+  line: 잊어 달라 하였느냐. 잊어주길 바라느냐. 미안하구나. 잊으려 하였으나 너를 잊지 못하였다.
+  look: 탈을 벗은 어린 이훤(여진구)이 연우(김유정)에게 마음을 고백하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%ED%95%B4%EB%A5%BC%20%ED%92%88%EC%9D%80%20%EB%8B%AC(%EB%93%9C%EB%9D%BC%EB%A7%88)
+  src2: https://enews.imbc.com/News/ViewAmp/191377
+fetch:
+  query:
+  - 해를 품은 달 잊어달라 하였느냐
+  - 여진구 잊어 달라 하였느냐
+  urls:
+  - url: https://www.youtube.com/watch?v=N6kFJ7dt1KM
+    start: '13:26.0'
+    end: '13:32.1'
+    note: 〈해를 품은 달〉 6회, 어린 훤이 '잊어 달라 하였느냐, 잊어주길 바라느냐' 하는 장면
+  local: null
+meaning: 잊으려 해도 자꾸 생각나는 대상을 향한 과장된 사극 고백
+explain: MBC 드라마 〈해를 품은 달〉에서 어린 이훤(여진구)이 연우(김유정)에게 "잊어 달라 하였느냐… 잊으려 하였으나 너를 잊지 못하였다"라고 고백한 대사다. 끊은 야식이나 단종된 과자처럼
+  도무지 못 잊는 것을 사극 말투로 말할 때 쓴다.
+meaning_en: An aching royal confession delivered by young Lee Hwon (Yeo Jin-goo) in Moon Embracing the Sun, now
+  quoted humorously when you fail to forget a snack, game, or discontinued menu item.
+emotion:
+- 애절함
+- 아쉬움
+- 과장
+- 웃김
+use_when:
+- 다이어트 중인데 밤 11시에 치킨이 자꾸 생각날 때
+- 단종된 과자나 음료수를 편의점에서 또 찾고 있을 때
+- 삭제한 모바일 게임을 하루 만에 다시 설치할 때
+- 전혀 안 맞는다고 헤어졌던 최애 캐릭터를 다시 뽑으러 갈 때
+- 여행에서 돌아온 뒤에도 그때 먹은 음식 사진만 보고 있을 때
+use_when_en:
+- When you're on a diet but can't stop thinking about fried chicken at 11 p.m.
+- When you keep scanning convenience stores for a discontinued snack
+- When you reinstall a mobile game one day after deleting it
+- When you end up pulling again for a game character you swore off
+- When you keep staring at food photos from a past trip
+avoid:
+- 실제로 큰 상실이나 아픔을 겪는 사람 앞
+- 상업 광고나 공모전에 방송 원본 영상 그대로 쓰기
+avoid_en:
+- In front of someone experiencing real grief or loss
+- Using the raw broadcast clip in commercial ads or contests
+swap:
+  keep:
+  - 사극풍 하오·하거라 어미
+  - 잊어 달라 → 잊지 못하였다 대칭 흐름
+  change:
+  - 못 잊은 대상(야식, 게임, 휴가, 커피 등)
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: MBC 옛드 채널에 6회 장면 영상이 있다. 자막만 띄우고 '잊으려 하였으나 ~을 잊지 못하였다'로 바꿔 써도 된다.
+  example:
+    situation: 끊었다고 선언한 야식을 결국 새벽 1시에 시켜 먹을 때
+    text: 미안하구나. 끊으려 하였으나 치킨을 잊지 못하였다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 대사·장면이라 영상·캡처 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 여진구
+  - 김유정
+  works:
+  - 해를 품은 달
+  situations:
+  - 미련
+  - 후회
+  - 유혹
+  - 야식
+  see:
+  - 사극 복장
+  - 남녀 대화
+  - 자막
+  topic:
+  - 드라마
+  - 말투·대사
+  - 연애
+  from:
+  - 해를 품은 달
+  find:
+  - 해품달 아역 명대사
+  - 여진구 김유정 6화
+  - 잊으려 하였으나 못 잊었다
+  - 사극 톤 미련 고백
+  - 단종된 음식 못 잊을 때 밈

@@ -1,0 +1,110 @@
+id: asibal-kkum
+name:
+  ko: 아시발꿈
+  en: Ah, It Was a Dream (Asibalkkum)
+aliases:
+- 아ㅅㅂ꿈
+- 아시발꿈 엔딩
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 카연갤 단편 만화 〈로또〉
+  year: 2007
+  who: 만화 주인공
+  line: 아시발꿈
+  look: 잠에서 깨 허탈한 표정으로 네 글자를 내뱉는 그림판 만화 컷
+  verified: web
+  src: https://namu.wiki/w/%EC%95%84%EC%8B%9C%EB%B0%9C%EA%BF%88
+  src2: https://m.ruliweb.com/community/board/300143/read/74575660
+fetch:
+  query:
+  - 아시발꿈
+  - 아시발꿈 만화
+  - 로또 아시발꿈
+  urls: []
+  local: null
+meaning: 알고 보니 꿈이었다는 허탈한 결말을 꼬집는 말
+explain: 2007년 6월 디시인사이드 카연갤 단편 만화 〈로또〉에서 나왔다. 꿈속 번호로 로또에 당첨됐지만 그 당첨마저 꿈이었다는 전개와 허탈한 표정이 화제가 됐다. 창작물의 허무한 '꿈 결말'을
+  비꼬거나 좋은 상상이 현실이 아님을 깨달았을 때 쓴다.
+meaning_en: A blunt Korean meme expression for the deflation of realizing good news—or an entire story—was just
+  a dream.
+emotion:
+- 허탈
+- 자조
+- 황당
+use_when:
+- 시험을 망치지 않고 만점 받는 꿈에서 알람 소리에 깼을 때
+- 드라마나 웹툰이 모든 갈등을 주인공의 꿈으로 대충 끝냈을 때
+- 주식이 크게 올라 환호했는데 눈 떠 보니 꿈이었을 때
+- 퇴근해서 누웠는데 알고 보니 출근길 버스에서 졸며 꾼 꿈일 때
+use_when_en:
+- When an alarm wakes you from a dream where you aced the exam
+- When a drama or webtoon wraps up every conflict as a dream
+- When you cheer over a soaring stock and then wake up
+- When you're finally home in bed, then wake up on the bus to work
+avoid:
+- 비속어를 쓰기 어려운 공식 행사나 업무 문서
+- 어린이나 전 연령 대상 교육 콘텐츠
+avoid_en:
+- Formal events or business documents where profanity is inappropriate
+- All-ages or children's educational content
+swap:
+  keep:
+  - 허탈한 짧은 외마디 감탄
+  - 기대가 순식간에 꺼지는 반전 흐름
+  change:
+  - 꿈이 깨기 전의 기쁜 상황
+  - 마주한 현실의 허무한 장면
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 꿈처럼 좋은 상황을 짧게 보여 준 뒤 알람 소리와 함께 자막으로 끊어 주면 리듬이 산다.
+  example:
+    situation: 공강인 날이라고 좋아하다가 눈을 떠 보니 1교시 시작 5분 전일 때
+    text: 아ㅅㅂ꿈
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 원문 표현에 욕설이 들어 있어 자막이나 제목에서는 순화하거나 초성으로 적는 게 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 로또
+  situations:
+  - 기상
+  - 결말
+  - 좌절
+  - 허무
+  see:
+  - 만화 컷
+  - 허탈한 표정
+  - 침대
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 디시인사이드
+  find:
+  - 로또 당첨이 꿈이었던 만화
+  - 알고 보니 꿈이었다 짤
+  - 허무한 꿈 결말 밈
+  - 아ㅅㅂㄲ
+variants:
+- text: 아시발꿈 엔딩
+  note: 루리웹 등 커뮤니티에서 창작물의 허무한 꿈 결말을 가리킬 때
+  src: https://m.ruliweb.com/community/board/300143/read/74575660
+  text_en: Asibalkkum ending
+  note_en: Used on Korean forums like Ruliweb for abrupt 'all a dream' endings

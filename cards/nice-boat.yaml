@@ -1,0 +1,110 @@
+id: nice-boat
+name:
+  ko: Nice boat.
+  en: Nice boat. (School Days)
+aliases:
+- 나이스 보트
+- 보트 엔딩
+- 보트를 탔다
+kind: scene
+origin:
+  region: global
+  source: 애니 〈School Days(스쿨데이즈)〉 최종화 방송 중단 (테레비 가나가와·4chan)
+  year: 2007
+  who: 4chan 익명 이용자
+  line: Nice boat.
+  look: 애니 최종화 대신 클래식 음악과 함께 물 위를 떠가는 배 실사 영상이 나온 장면
+  verified: checked
+  src: https://namu.wiki/w/Nice%20boat
+  src2: https://knowyourmeme.com/memes/nice-boat
+fetch:
+  query:
+  - School Days Nice boat
+  - 나이스 보트 스쿨데이즈
+  urls:
+  - url: https://www.youtube.com/watch?v=YwortdC_o14
+    start: '0:48.5'
+    end: '0:57.0'
+    note: 방송 변경 안내 자막 아래 평화롭게 강 위를 지나가는 배 대체 송출 장면
+  local: null
+meaning: 과격한 내용으로 결방·검열되거나 막장 결말이 날 때 비꼬는 말
+explain: 2007년 일본에서 실제 사건 여파로 애니 〈스쿨데이즈〉 최종화 방영이 긴급 중단되고, 테레비 가나가와가 클래식 음악과 함께 배 실사 영상을 내보냈다. 이를 본 4chan 이용자가 남긴
+  댓글에서 퍼졌다. 갑작스러운 결방·검열이나 엉뚱한 대체 장면을 비꼬아 놀릴 때 쓴다.
+meaning_en: Born when School Days' 2007 finale was replaced last-minute by peaceful ferry footage; used sarcastically
+  for sudden censorship or jarring tonal cutaways.
+emotion:
+- 황당
+- 풍자
+- 어이없음
+- 냉소
+use_when:
+- 방송이나 스트리밍에서 아슬아슬한 장면이 갑자기 풍경 화면으로 넘어갔을 때
+- 영상에 너무 과격한 장면이 나와 할 말을 잃었을 때
+- 분위기가 험악해지다가 아무 일 없던 것처럼 평화로운 컷으로 끊겼을 때
+- 드라마나 애니가 막장 삼각관계 끝에 파국으로 치달을 때
+use_when_en:
+- When a broadcast or stream abruptly cuts from chaos to serene scenery
+- When a video turns so violent that you're left speechless
+- When a tense moment freezes and jumps straight to peaceful stock footage
+- When a messy love-triangle story spirals toward a disastrous ending
+avoid:
+- 2007년 일본 실제 사건 피해자를 언급하거나 조롱하는 맥락
+- 방송사 대체 송출 영상을 광고·공모전에 그대로 쓰기
+avoid_en:
+- Mentioning or mocking victims of the real 2007 crime
+- Using the broadcast replacement footage in commercial ads or contests
+swap:
+  keep:
+  - 혼란 직후 평화로운 화면으로 툭 끊기는 대비
+  - 덤덤하고 짧은 영어 한마디 'Nice boat.'
+  change:
+  - 대체되는 평화로운 풍경 영상
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 황당한 컷 전환 뒤에 조용한 음악과 함께 짧게 'Nice boat.' 자막을 띄워 대비를 살린다.
+  example:
+    situation: 라이브 방송에서 말실수 직후 갑자기 대기 화면이 떴을 때
+    text: Nice boat.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 방송 송출 영상과 애니메이션 맥락이라 원작·방송 영상은 저작권 주의가 필요해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - School Days
+  - 스쿨데이즈
+  situations:
+  - 검열
+  - 결방
+  - 방송사고
+  - 반전
+  see:
+  - 배
+  - 강
+  - 실사 풍경
+  topic:
+  - 애니·만화
+  - 영어권 밈
+  - 말투·대사
+  - 일본 밈
+  from:
+  - School Days
+  - 4chan
+  find:
+  - 스쿨데이즈 최종화 대체 영상
+  - 방송 중단 배 영상 밈
+  - 막장 결말 유람선
+  - G선상의 아리아 배

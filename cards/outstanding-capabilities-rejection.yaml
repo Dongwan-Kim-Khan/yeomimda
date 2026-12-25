@@ -1,0 +1,117 @@
+id: outstanding-capabilities-rejection
+name:
+  ko: 귀하의 뛰어난 역량에도 불구하고
+  en: Despite Your Outstanding Capabilities (Rejection Letter)
+aliases:
+- 귀뛰역불
+- 귀뛰역
+- 불합격 메일 멘트
+kind: line
+origin:
+  source: 기업 채용·대외활동 불합격 통보 정형 문구
+  year: null
+  who: null
+  line: 귀하의 뛰어난 역량에도 불구하고
+  look: 이메일/문자 안내문 캡처 스타일로 '귀하의 뛰어난 역량에도 불구하고 제한된 인원으로...'가 첫머리에 뜨는 모습.
+  verified: web
+  src: https://www.jobplanet.co.kr/contents/news-2184/%EC%84%9C%EB%A5%98-%ED%83%88%EB%9D%BD-%ED%98%B9%EC%8B%9C-%ED%95%99%EB%B2%8C-%EB%95%8C%EB%AC%B8%EC%9D%B4%EC%95%BC
+  src2: https://magazine.hankyung.com/job-joy/article/202102189087d
+fetch:
+  query:
+  - 귀하의 뛰어난 역량에도 불구하고 밈
+  - 서류 탈락 문자 짤
+  urls: []
+  local: null
+meaning: 칭찬으로 시작하는 불합격 통보 문구
+explain: 기업이나 대외활동의 탈락 안내에 흔히 적히는 문장이다. 역량이 뛰어나다면서 결국 뽑지 않는 빈말을 비꼬거나 자조한다. 지원에서 떨어졌거나 무언가를 정중하게 거절할 때 쓴다.
+meaning_en: '''Despite your outstanding capabilities'': the polite rejection opener, used mockingly'
+emotion:
+- 허탈
+- 씁쓸
+- 분노
+use_when:
+- 인턴 결과 메일 첫 줄만 보고 창을 닫을 때
+- 친구의 소개팅 제안을 최대한 정중하게 거절할 때
+- 고양이가 내가 산 새 방석을 외면할 때
+- 동생의 설거지 대신 해 달라는 부탁을 반려할 때
+use_when_en:
+- When you close the internship email after the first line
+- When you turn down a friend's blind-date offer very politely
+- When your cat rejects the new cushion
+- When you formally decline your sibling's dish-duty request
+avoid:
+- 타인의 실제 탈락 결과를 조롱할 때
+- 실제 기업 공지 사칭으로 오인되게 올릴 때
+avoid_en:
+- Mocking someone else's real rejection
+- Posting it so it could be mistaken for a real company notice
+swap:
+  keep:
+  - 정중한 관용구와 탈락이라는 결말의 모순
+  change:
+  - 뒤에 오는 핑계(내부 사정, 인원 제한 등)를 상황에 맞게 바꿔 씀
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: null
+  example:
+    situation: 불합격 문자인데 귀하의 뛰어난 역량에도 불구하고
+    text: 뛰어나다더니 왜 또 떨어뜨림
+    situation_en: 'A rejection text: ''despite your outstanding capabilities'''
+    text_en: If I'm so outstanding, why reject me again
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 특정 기업의 이름과 로고가 그대로 드러나지 않게 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 서류 탈락
+  - 불합격
+  - 취준
+  - 대외활동
+  - 거절
+  see:
+  - 이메일
+  - 화면
+  topic:
+  - 회사
+  - 말투·대사
+  find:
+  - 불합격 통보
+  - 탈락 메일
+  - 서류 탈락
+  - 면접 불합격
+  - 형식적인 칭찬
+  - 영혼 없는 메일
+  - 취업 준비생
+  - 채용 거절
+variants:
+- text: 귀하의 뛰어난 역량에도 불구하고 아쉽게도 저와는 함께 하지 못하게 되었습니다
+  note: 루리웹 '소개팅 후 받은 문자.jpg' 글 댓글. 소개팅 거절 문자를 불합격 메일 말투로 바꿈
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/74343938
+  best: true
+  text_en: Despite your outstanding capabilities, regrettably you will not be joining me
+  note_en: Ruliweb comment; blind-date rejection as a job rejection
+- text: 저희 6학년 3반에 지원해 주신 점 감사드립니다 허나 귀하의 뛰어난 역량에도 불구하고
+  note: 루리웹 '초등학생 자기소개서' 글 베스트 댓글. 초등학생 자기소개서에 불합격 통보 말투로 답함
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/71525007
+  text_en: Thank you for applying to our Grade 6 Class 3. However, despite your outstanding capabilities…
+  note_en: Top Ruliweb comment on a grade-schooler's self-introduction
+- text: 귀하의 뛰어난 역량에도 불구하고 우리 마누라의 여우 판단 요건에는 미치지 못한 것으로 판단됩니다.
+  note: 루리웹 유머 글 베스트 댓글. 거절하는 말을 불합격 통보 말투로 함
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/77556411
+  text_en: Despite your outstanding capabilities, you are judged not to meet my wife's criteria for a fox.
+  note_en: 'Top comment on Ruliweb: a refusal in rejection-letter style'

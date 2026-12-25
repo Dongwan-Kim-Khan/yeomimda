@@ -1,0 +1,128 @@
+id: fubao-frequency
+name:
+  ko: 푸바오 돌아오는 주파수
+  en: null
+aliases:
+- 푸바오 주파수
+- 치유 주파수 밈
+- 푸바오 돌아오는 주파수
+kind: line
+origin:
+  region: kr
+  source: 유튜브·인스타그램에 쏟아진 '치유 주파수' 영상 패러디
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/176
+fetch:
+  query:
+  - 푸바오 돌아오는 주파수
+  urls:
+  - url: https://www.youtube.com/watch?v=nIVBYcz_PRI
+    start: '0:21.2'
+    end: '0:26.0'
+    note: 우주 배경에서 푸바오·얼룩말·상어가 겹쳐 날아가고 우측 상단 '푸바오가 늑구와 세로를 찾아 부캉이를 타고 돌아오는 주파수' 로고가 보이는 장면
+  local: null
+meaning: 아무 소리에나 '푸바오 돌아오는 주파수'라 붙이는 풍자
+explain: '''부자 되는 주파수'', ''병이 낫는 주파수'' 같은 영상을 비꼬며 나온 농담이다. 이뤄질 리 없는 소원인 중국으로 간 판다 푸바오의 귀환을 제목에 달아, 허황함을 놀리면서 그리움도
+  담는다. 가망 없는 소원을 간절히 빌 때 쓴다.'
+meaning_en: 'Satire of ''healing frequency'' content: a useless sound labeled ''the frequency that brings Fubao
+  (the panda) back''.'
+emotion:
+- 풍자
+- 치유
+use_when:
+- 빗소리만 들어도 월급이 오른다는 영상을 놀릴 때
+- 시험 직전에 점수 오르는 소리라며 아무거나 틀 때
+- 로또를 사 놓고 당첨을 빌 때
+- 결재 올린 연차가 제발 승인되길 바랄 때
+use_when_en:
+- When you mock videos claiming rain sounds raise your salary
+- When you play any random sound to boost your exam score
+- When you pray after buying a lottery ticket
+- When you hope your day-off request gets approved
+avoid:
+- 푸바오·사육사를 조롱하는 용도
+- 진짜 치유 주파수 효과가 있는 것처럼 말하기
+- 풍자임을 알 수 없게 소리만 붙이기
+avoid_en:
+- Using it to mock Fubao or her keepers
+- Talking as if healing frequencies really work
+- Adding only the sound so no one can tell it's satire
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 잔잔한 명상 영상처럼 꾸며 큼직한 제목으로 '○○ 돌아오는 주파수'를 띄우고, 소리는 엉뚱한 생활 소음을 깐다.
+  example:
+    situation: 의미 없는 잡음 영상에
+    text: 학점 오르는 주파수
+    situation_en: On a meaningless noise video
+    text_en: The frequency that raises your grades
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 푸바오
+  works:
+  - 유튜브·인스타 '치유 주파수' 콘텐츠
+  situations:
+  - 간절한 소원
+  - 가망 없음
+  - 그리움
+  - 풍자
+  - 월급
+  - 연차
+  - 로또
+  see:
+  - 판다
+  - 동물
+  topic:
+  - 동물
+  - 인터넷 문화
+  - 뉴스
+  from:
+  - 푸바오
+  find:
+  - 치유 주파수 패러디
+  - 효과 없는 소리
+  - 판다 돌아오라
+  - 힐링 소리 풍자
+  - 주파수 소리
+  - 판다 보고 싶어
+  - 동물원 판다
+  - 중국 간 판다
+variants:
+- text: 그래서 푸바오 아닌 팬더 돌아오는 주파수는 없나요
+  note: 루리웹 댓글, 주파수 밈 유래 글에 단 농담
+  text_en: So is there a frequency that brings back a panda who isn't Fubao?
+  note_en: Ruliweb comment joking under a post about the meme's origin
+  src: https://bbs.ruliweb.com/best/board/300143/read/73417109
+  best: true
+- text: 안긁히는 주파수도 효과가 없었나봐
+  note: 루리웹 댓글, 발끈한 사람을 놀릴 때
+  text_en: Guess the 'don't get triggered' frequency didn't work either
+  note_en: Ruliweb comment teasing someone who got worked up
+  src: https://bbs.ruliweb.com/best/board/300143/read/73416892
+- text: 온적이 없어서 돌아오는 주파수는 효과가 없대
+  note: 루리웹 댓글, 다른 판다를 불러 달라는 말에 답
+  text_en: They say a 'come back' frequency won't work on one that never came
+  note_en: Ruliweb reply to a request to summon a different panda
+  src: https://bbs.ruliweb.com/best/board/300143/read/73417109

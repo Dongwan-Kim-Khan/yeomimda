@@ -1,0 +1,165 @@
+id: fyah-park-myungsu
+name:
+  ko: 퐈이야 (박명수)
+  en: Fyah (Park Myungsu)
+aliases:
+- 박명수 파이어
+- Fyah
+- FYAH
+- 퐈이야
+kind: line
+origin:
+  region: kr
+  source: 무한도전 (MBC), 개그맨 박명수 추임새
+  year: null
+  who: 박명수
+  line: 어, 이거 내 건데, 퐈이야~
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/Fyah
+fetch:
+  query:
+  - 박명수 퐈이야
+  - 무한도전 파이야
+  urls:
+  - url: https://www.youtube.com/watch?v=j5y561Vbgno
+    start: '1:01.2'
+    end: '1:08.5'
+    note: MBCentertainment(공식) — 무한도전 200회 특집에서 박명수가 선글라스를 끼고 무대에서 'Fyah'를 부르는 장면. 두시의 데이트 원본은 유튜브에서 못 찾음.
+  - url: https://www.youtube.com/watch?v=nix0s60lf7E
+    start: null
+    end: null
+    note: '나무위키(직접 읽음): 박명수가 자주 쓰는 추임새, 2010-04-05 발매 싱글 4집 ''Fyah''(길 피처링), 무한도전 200회 특집 뮤비. 두시의 데이트에서 제이 션 ''파이어''를
+      소개하며 ''어, 이거 내 건데, 퐈이야~''.'
+  local: null
+meaning: 미션 시작할 때 외치는 박명수 추임새
+explain: 〈무한도전〉에서 박명수가 미션을 시작할 때 외친 추임새 '어, 이거 내 건데, 퐈이야~'. 도전이나 시험처럼 무언가를 시작하는 장면에 쓴다.
+meaning_en: '''Fyah!'' — the cheer Park Myung-soo shouts when starting a mission.'
+emotion:
+- 기합
+- 도전
+- 허세
+use_when:
+- 무엇인가 시작하는 장면
+- 도전·시험 시작
+- 시험지를 받아 들고 시작종이 울리기 직전
+- 운동 전 스트레칭을 끝내고 기합을 넣을 때
+- 이삿짐 정리를 시작하기 직전 팔을 걷어붙일 때
+use_when_en:
+- Starting something
+- Starting a challenge or exam
+- Right before the start bell as you hold the exam paper
+- Psyching yourself up after stretching before a workout
+- Rolling up your sleeves right before unpacking boxes
+avoid:
+- '''퐈이야'' 발음을 또박또박 평범하게 읽기(특유의 늘어지는 기합이 핵심)'
+- 박명수 본인을 깎아내리는 용도로 쓰기
+- 방송 원본 영상·소리를 공모전·광고 영상에 그대로 쓰기(저작권)
+avoid_en:
+- Reading 'fyah' plainly and clearly (the drawn-out shout is the point)
+- Using it to put down Park Myung-soo himself
+- Using the original broadcast video or sound in contest entries or ads
+swap:
+  keep:
+  - '''퐈이야'' 발음'
+  change:
+  - 도전 대상 자막
+edit:
+  layout: band
+  sec: 2.0
+  audio: original
+  note: band 2초. 무언가 시작하기 직전 컷에 '퐈이야~' 자막을 띠로 띄우고 컷 전환 박에 맞춘다. 소리는 쓰지 않고 자막으로만.
+  example:
+    situation: 기말 첫 과목 시작
+    text: 퐈이야~
+    situation_en: First finals exam begins
+    text_en: 퐈이야~ (Fyah!)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 방송(MBC)과 음원에 저작권이 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 박명수
+  - 신사동호랭이
+  - 길
+  - 전현무
+  - 현인
+  - 제이 션
+  works:
+  - 무한도전
+  - 두시의 데이트 박명수입니다
+  - 수요미식회
+  - FYAH(박명수 싱글 4집, 2010-04-05)
+  - 해피투게더
+  situations:
+  - 도전 시작
+  - 기합
+  - 신남
+  - 흥
+  - 불타오름
+  - 미션
+  - 추임새
+  topic:
+  - 예능
+  - 말투·대사
+  - 노래
+  from:
+  - 무한도전
+  - 무도
+  - 수요미식회
+  find:
+  - 미션 시작 외침
+  - 파이어 소리
+  - 박명수 추임새
+  - 신나게 외치는 소리
+  - 시작할 때 외침
+  - 불이야 하는 말
+  - 두시의 데이트
+  - 명수 어록
+variants:
+- text: 사무실 퐈이야ㅏㅏㅏㅏㅏㅏㅏㅏ🔥
+  note: 회사 일상 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/zuOO5kz3z8A
+  text_en: Office 퐈이야아아 (fire!) 🔥
+  note_en: Office-life YouTube Shorts title
+- text: 퐈이야~ (전현무가 수요미식회에서 음식 소개 때 붙이는 추임새)
+  note: 박명수 외에도 쓰이는 추임새
+  src: https://namu.wiki/w/Fyah
+  use: false
+- text: 퐈이야 (가수 현인의 추임새, 1988 KBS 가요무대)
+  note: 현인에게도 이미 있던 추임새
+  src: https://namu.wiki/w/Fyah
+  use: false
+- text: 앞으로 6개월 달려나갈 예정이기 때문입니다! 퐈이야~!
+  note: 디시 감정평가사 갤러리 '38회 합격열차 출발합니다...' 글 끝 — 시험 준비 각오에 기합으로 붙임
+  src: https://gall.dcinside.com/mini/board/view/?id=appraiser&no=512
+  text_en: Because I plan to run hard for the next 6 months! 퐈이야 (Fyah)~!
+  note_en: end of a DC appraiser-exam post; a cheer for studying
+- text: 타이거즈정신 퐈이야~~
+  note: 디시 기아 타이거즈 갤러리 글 본문 — 응원 추임새
+  src: https://gall.dcinside.com/board/view/?id=tigers_new2&no=3588792
+  text_en: Tigers spirit, 퐈이야 (fyah)~~
+  note_en: DC Kia Tigers gallery post; a cheer
+- text: 하나! 둘! 셋! 퐈이야~🔥
+  note: '시작 구호로 외치는 쇼츠 제목(뒤에 #shorts)'
+  src: https://www.youtube.com/shorts/sw4BzOakDDg
+  best: true
+  text_en: One! Two! Three! 퐈이야 (Fyah)~🔥
+  note_en: Shorts title shouting it as a starting cheer
+- text: 그래 이거지!! 퐈이야~~~ 🔥🔥🔥
+  note: 쇼츠 제목([BTS] 뒤)
+  src: https://www.youtube.com/shorts/vCKVs7RGlF0
+  text_en: Yes, this is it!! 퐈이야 (fire!)~~~ 🔥🔥🔥
+  note_en: Shorts title (after "[BTS]")

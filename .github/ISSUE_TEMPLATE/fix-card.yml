@@ -1,0 +1,51 @@
+name: 카드 고치기
+description: 카드에서 틀린 곳을 알려 주세요 — 원문, 시각, 링크, 뜻, 출처 (Report an error in a card)
+title: "[카드 고치기] "
+labels: ["card-fix"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        카드의 원문 대사·원본 시각·링크·뜻·출처가 틀렸거나, 링크가 죽었거나, 남의 문장이 그대로 옮겨져 있으면 알려 주세요.
+        직접 고칠 수 있으면 `cards/<id>.yaml`을 고쳐 PR을 올려 주셔도 됩니다.
+  - type: input
+    id: card-id
+    attributes:
+      label: 카드 id
+      description: 파일 이름에서 `.yaml`을 뺀 것. 사이트에서는 카드를 열면 보입니다.
+      placeholder: "예: muyaho"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: 틀린 곳
+      multiple: true
+      options:
+        - 원문 대사·생김새
+        - 원본 링크 (죽은 링크, 다른 영상)
+        - 시작·끝 시각
+        - 출처·연도·누가 한 말인지
+        - 뜻·쓸 상황·피할 상황
+        - 위험 표시 (저작권, 정치·사건 태그 등)
+        - 남의 문장을 그대로 옮긴 곳
+        - 그 밖
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 지금 내용 → 맞는 내용
+      placeholder: |
+        지금: start 4:10
+        맞는 것: start 4:30.5 (그 전은 다른 장면)
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 근거 URL
+      description: 맞는 내용을 확인할 수 있는 주소. 영상이면 몇 분 몇 초인지도 적어 주세요.
+      placeholder: "https://"
+    validations:
+      required: true

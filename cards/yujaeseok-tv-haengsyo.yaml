@@ -1,0 +1,128 @@
+id: yujaeseok-tv-haengsyo
+name:
+  ko: 유재석TV 행쇼
+  en: Yu Jaeseok TV Haengsyo
+aliases:
+- 행쇼
+- 유재석 TV 행쇼
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC, 2012-10-06, 298회)
+  year: 2012
+  who: 유재석 외
+  line: (행쇼)
+  look: 무한상사와 같은 세계관의 B급 콩트
+  verified: checked
+  src: https://namu.wiki/w/%EC%9C%A0%EC%9E%AC%EC%84%9DTV%20%ED%96%89%EC%87%BC
+fetch:
+  query:
+  - 무한도전 유재석TV 행쇼 298회
+  urls:
+  - url: https://www.youtube.com/watch?v=LISBo5vKRM0
+    start: '0:01.9'
+    end: '0:11.2'
+    note: 'MBCentertainment(공식) — 무한도전 유재석 TV 행쇼(1) #07 오프닝 공식 클립. 자막 대사: "행복을 드리는 쇼…  완전 짜는 쇼 행쇼!"'
+  local: null
+meaning: B급 정서 콩트
+explain: 〈무한도전〉 298회(2012년 10월 6일)에 나온 B급 콩트로, 무한상사와 같은 세계관이다. 모임이나 동아리 영상에서 B급 상황극을 할 때 쓴다.
+meaning_en: '''Yu Jae-suk TV Haengsyo'' — a B-grade comedy skit.'
+emotion:
+- 웃김
+use_when:
+- 콩트 컷
+- 회사 회식 자리에서 갑자기 콩트가 시작될 때
+- 동아리 영상에 B급 상황극을 찍어 넣을 때
+use_when_en:
+- Comedy skit shots
+- When a skit suddenly starts at the company dinner
+- When you shoot a goofy skit for a club video
+avoid:
+- MBC 방송 원본을 그대로 쓰기(저작권)
+- 콩트 느낌 없이 쓰기
+- 실존 인물을 조롱하는 쪽으로 쓰기
+avoid_en:
+- Using the original MBC broadcast as is (copyright)
+- Using it without the comedy-skit feel
+- Mocking the real people
+swap:
+  keep:
+  - B급 느낌
+  change:
+  - 없음
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. B급 콩트 컷에 문구와 원음을 짧게 인용한다. 방송 원본은 2.5초를 넘기지 않고 박 첫머리에 시작.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 영상과 자막에는 저작권이 있어요. 문구만 쓰면 괜찮아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 유재석
+  - 박명수
+  - 정준하
+  - 하하
+  - 정형돈
+  - 노홍철
+  - 길
+  works:
+  - 무한도전(MBC) 298회(2012-10-06)·333회(2013-06-08)
+  - TV전쟁 특집(유재석 TV의 전작)
+  - 무한상사
+  situations:
+  - B급 콩트
+  - 이상한 사람 검증
+  - 즉흥 개그
+  - 원조 무도 감성
+  - 제작진 급조 코너
+  - MC 하수구
+  see:
+  - 콩트
+  topic:
+  - 예능
+  - 코미디
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - B급 콩트
+  - TV 쇼 패러디
+  - 유재석 TV
+  - 무한상사 세계관
+  - 무도 콩트
+  - 옛날 예능 콩트
+  - 웃긴 방송 코너
+  - 무한도전 특집
+variants:
+- text: 모두들 행쇼
+  note: 네이트판 글 제목, 인사말로 씀
+  src: https://pann.nate.com/talk/340663000
+  best: true
+  text_en: Everyone, 행쇼 (be happy)
+  note_en: Nate Pann post title, used as a greeting
+- text: 아나바다 사행시(아 아버지 / 나 나를 낳으시고 / 바 바지 적삼 / 다 다 적시셨네)
+  note: 1회 하이브리드 샘이솟아 리오레이비 출연분에서 MC 수(박명수)가 한 n행시, 방영 당시부터 폭발적 반응
+  src: https://namu.wiki/w/%EC%9C%A0%EC%9E%AC%EC%84%9DTV%20%ED%96%89%EC%87%BC
+  use: false
+- text: 두 대 맞은 사나이
+  note: 2회 '빈틈없는 사나이'가 유재석에게 두 대 맞고 퇴장하며 별명이 바뀜
+  src: https://namu.wiki/w/%EC%9C%A0%EC%9E%AC%EC%84%9DTV%20%ED%96%89%EC%87%BC
+  use: false
+- text: 너가튼라이벌은첨이야 사귀자 행쇼
+  note: 네이트판 글 제목, 말끝에 붙임
+  src: https://pann.nate.com/talk/317651816
+  text_en: Never had a rival like you, let's date, 행쇼 (be happy)
+  note_en: Nate Pann title; tacked onto the end

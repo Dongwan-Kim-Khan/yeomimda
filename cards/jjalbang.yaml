@@ -1,0 +1,101 @@
+id: jjalbang
+name:
+  ko: 짤방
+  en: Jjalbang (Meme image)
+aliases:
+- 짤
+- 짤림방지
+kind: format
+origin:
+  region: kr
+  source: 디시인사이드 (2002년 9월)
+  year: 2002
+  who: ''
+  line: null
+  look: 게시글이나 댓글, 메신저에 분위기나 웃음을 더하려고 첨부하는 이미지·움직이는 그림
+  verified: web
+  src: https://namu.wiki/w/%EC%A7%A4%EB%B0%A9
+  src2: https://librewiki.net/wiki/%EC%A7%A4%EB%B0%A9
+fetch:
+  query:
+  - 짤방
+  - 짤방 유래
+  urls: []
+  local: null
+meaning: '''짤림 방지''에서 유래해 인터넷에 올리는 웃긴 이미지 전반을 부르는 말'
+explain: 2002년 9월 디지털 카메라 커뮤니티였던 디시인사이드에서 사진 없는 글이 삭제(잘림)되는 것을 막으려 아무 이미지나 함께 올리던 '짤림 방지'용 사진에서 나왔다. 이후 뜻이 넓어져 오늘날에는
+  인터넷에 쓰는 웃긴 사진과 밈 이미지 전반, 줄여서 '짤'을 가리킬 때 쓴다.
+meaning_en: Short for 'anti-deletion image' from early DC Inside (2002), now the standard Korean term for reaction
+  pictures, memes, and animated GIFs.
+emotion:
+- 유머
+- 공감
+- 익숙함
+use_when:
+- 단톡방에서 긴 설명 대신 상황에 딱 맞는 사진 한 장으로 반응할 때
+- 커뮤니티 글에 썰을 풀면서 시선을 끌 만한 웃긴 이미지를 붙일 때
+- PPT나 발표 자료에 긴장을 풀기 위한 리액션 이미지를 넣을 때
+- 친구와 댓글로 웃긴 사진이나 움짤을 주고받으며 장난칠 때
+use_when_en:
+- When replying with a single spot-on reaction image in a group chat instead of a long message
+- When attaching a funny image to catch attention on a forum story post
+- When slipping a lighthearted reaction pic into a slide deck
+- When trading GIFs and funny photos back and forth with friends in comments
+avoid:
+- 저작권이나 초상권 허락 없는 사진을 상업 홍보물이나 굿즈에 쓰기
+- 일반인의 얼굴이 동의 없이 담긴 사진을 웃음거리로 퍼뜨리는 일
+avoid_en:
+- Using copyrighted or portrait photos in commercial ads or merchandise without permission
+- Spreading unconsented photos of private individuals as jokes
+swap:
+  keep:
+  - '''짤''·''움짤''로 줄여 부르는 일상 인터넷 용어'
+  change:
+  - 첨부하는 이미지의 내용
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 개별 이미지의 출처와 초상권을 확인한 뒤 사용한다.
+  example:
+    situation: 친구가 '그 표정 사진 좀 보내 줘'라고 할 때
+    text: 아 그 레전드 짤방? 잠깐만
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2002-09
+risk:
+  level: low
+  note: 용어 자체는 자유롭게 쓰지만, 실제로 붙이는 사진의 저작권과 초상권은 따로 살펴봐야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 이미지 리액션
+  - 커뮤니티 글쓰기
+  - 단톡방 답장
+  see:
+  - 이미지 파일
+  - GIF
+  - 리액션 사진
+  topic:
+  - 표정 짤
+  - 말투·대사
+  - 줄임말·신조어
+  - 인터넷 문화
+  from:
+  - 디시인사이드
+  find:
+  - 짤이 무슨 뜻이야
+  - 짤림 방지 사진
+  - 인터넷 웃긴 사진 부르는 말
+  - 움짤 뜻

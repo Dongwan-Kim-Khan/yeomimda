@@ -1,0 +1,121 @@
+id: gorwae
+name:
+  ko: 고뤠~?
+  en: Oh, really? (Gorwae~?)
+aliases:
+- 고뤠
+- 고래애
+- 김준현 고뤠
+- 비상대책위원회 고뤠
+kind: scene
+origin:
+  region: kr
+  source: 개그콘서트 (KBS) 코너 '비상대책위원회'
+  year: 2011
+  who: 김준현(군인 소장 역)
+  line: 고뤠~?
+  look: 군복과 베레모를 쓴 김준현이 말도 안 되는 작전을 지적받고 고개를 돌려 능청스럽게 웃으며 되묻는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EB%B9%84%EC%83%81%EB%8C%80%EC%B1%85%EC%9C%84%EC%9B%90%ED%9A%8C(%EA%B0%9C%EA%B7%B8%EC%BD%98%EC%84%9C%ED%8A%B8)
+  src2: https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0001742513
+fetch:
+  query:
+  - 개그콘서트 비상대책위원회 김준현 고뤠
+  - 김준현 고뤠 2012
+  urls:
+  - url: https://www.youtube.com/watch?v=sAa3byBYy5U
+    start: '2:35.7'
+    end: '2:41.2'
+    note: KBS Entertain — 송병철의 지적을 듣고 김준현이 머쓱하게 웃으며 '고뤠~?' 하고 받아치는 장면
+  local: null
+meaning: 틀린 걸 들키고도 민망함 없이 '그래?' 하고 넘기는 반문
+explain: 2011년 KBS 〈개그콘서트〉 코너 〈비상대책위원회〉에서 김준현이 자신 있게 낸 엉터리 작전에 지적을 당하자 능청스럽게 되묻던 말이다. '그래?'를 길게 늘여 발음하는 억양이 중독성이
+  있어 2012년 상반기 최고 유행어로 뽑혔다. 자기 실수를 들키거나 뻔한 사실이 밝혀졌을 때 멋쩍음을 웃음으로 넘길 때 쓴다.
+meaning_en: A sheepish, stretched-out 'Oh, really?' said by Kim Joon-hyun after his clueless plan gets corrected,
+  used to laugh off getting caught wrong.
+emotion:
+- 머쓱함
+- 능청
+- 당황
+- 웃김
+use_when:
+- 호기롭게 훈수 뒀다가 내 말이 완전히 틀린 걸 들켰을 때
+- 알바 첫날 포스기 고장 났다고 했다가 전원 안 켠 걸 알았을 때
+- 친구한테 길 잘 안다고 큰소리치고 막다른 골목에 들어섰을 때
+- 마감일이 다음 주인 줄 알고 여유 부리다가 오늘인 걸 확인했을 때
+use_when_en:
+- When you give confident advice and immediately get proven completely wrong
+- When you report the register broken on day one and realize it was unplugged
+- When you brag you know a shortcut and walk into a dead end
+- When you relax thinking the deadline is next week and learn it is today
+avoid:
+- 진지하게 사과해야 하는 업무 실수 보고
+- 상업 광고나 공모전에 방송 화면을 허락 없이 쓰기
+avoid_en:
+- Serious work apologies where accountability is needed
+- Using the broadcast clip in ads or contests without permission
+swap:
+  keep:
+  - 끝을 올리며 길게 늘이는 '고뤠~?' 억양
+  - 민망한데 여유로운 표정
+  change:
+  - 지적받은 엉뚱한 주장이나 실수
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 상대의 지적 한 줄 직후에 2~3초만 툭 끼워 넣는다. '고뤠~?' 끝이 올라가는 음이 잘 들리게 배경음은 잠깐 줄인다.
+  example:
+    situation: 조별과제에서 내 파트가 틀린 걸 발표 직전에 알았을 때
+    text: 고뤠~?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2011'
+risk:
+  level: high
+  note: KBS 예능 방송 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 김준현
+  - 송병철
+  - 김원효
+  works:
+  - 개그콘서트
+  - 비상대책위원회
+  situations:
+  - 민망함
+  - 실수 들킴
+  - 머쓱한 인정
+  - 능청
+  see:
+  - 군복
+  - 베레모
+  - 남자
+  - 머쓱한 웃음
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - 개그콘서트
+  find:
+  - 김준현 군복 그래
+  - 비대위 고뤠
+  - 머쓱하게 그래 하는 짤
+  - 개콘 김준현 유행어
+  - 고뤠 그래
+variants:
+- text: 김준현 MC 섭외 고뤠 한마디로 객석을 여는 푸근한 진행
+  note: 섭외 안내 블로그에서 유행어를 말장난으로 쓴 제목
+  src: https://blog.naver.com/shipship0312/224493049367
+  text_en: Opening the audience with a single 'Gorwae' from host Kim Joon-hyun
+  note_en: Booking agency post reusing the catchphrase

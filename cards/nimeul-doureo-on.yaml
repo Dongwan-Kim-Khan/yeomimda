@@ -1,0 +1,114 @@
+id: nimeul-doureo-on
+name:
+  ko: 저는 님을 도우러 온 사람입니다
+  en: I am here to help you
+aliases:
+- 저는 님을 돕기 위해서 온 사람입니다
+- 저는 님을 도와주러 온 사람입니다
+- 저는 당신을 도우러 온 사람입니다
+- 저는 님을 XX하러 온 사람입니다
+kind: scene
+origin:
+  region: kr
+  source: 침착맨 방송의 메이플스토리 사기 썰 (유튜브 침착맨 플러스 편집본)
+  year: null
+  who: 침착맨
+  line: 저는 님을 도우러 온 사람입니다
+  look: '메이플스토리 그림 재연 화면에 ''사기꾼 : 보셨죠 저는 님을 돕기 위해 온 사람입니다'' 말풍선이 뜨는 장면'
+  verified: checked
+  src: https://namu.wiki/w/%EC%B9%A8%EC%B0%A9%EB%A7%A8/%EB%B0%88
+  src2: https://www.youtube.com/watch?v=yief3ZU-GoU
+fetch:
+  query:
+  - 침착맨 저는 님을 도우러 온 사람입니다
+  - 침착맨 저는 님을 돕기 위해서 온 사람입니다
+  urls:
+  - url: https://www.youtube.com/watch?v=yief3ZU-GoU
+    start: '0:00.0'
+    end: '0:03.0'
+    note: 메이플스토리 사기 썰 재연 장면에서 '보셨죠? 저는 님을 돕기 위해서 온 사람입니다'라고 말하는 도입부
+  local: null
+meaning: 도와주는 척 다가와 사기 치는 전형적인 멘트를 비꼬는 말
+explain: 침착맨이 〈메이플스토리〉에서 사기당한 썰을 풀며 나온 말이다. 실제 영상에서는 '보셨죠? 저는 님을 돕기 위해서 온 사람입니다'라고 말했고, 뻔한 속셈을 숨기고 다가올 때 '저는 님을
+  ○○하러 온 사람입니다'로 바꿔 쓴다.
+meaning_en: A meme mocking suspiciously friendly scammers, quoted from Chimchakman's story about getting scammed
+  in MapleStory.
+emotion:
+- 비꼼
+- 웃김
+- 의심
+use_when:
+- 안 친한 친구가 갑자기 밥 사준다며 진지하게 할 말 있다고 할 때
+- 게임에서 처음 본 유저가 공짜 아이템 준다고 거래 창을 열 때
+- 조별 과제 날 갑자기 연락 온 조원이 친절하게 커피를 돌릴 때
+- 길에서 모르는 사람이 '인상이 좋으시네요'라며 말을 걸어올 때
+use_when_en:
+- When an acquaintance suddenly offers to buy you dinner and says they have something to talk about
+- When a stranger in an online game offers free items and opens a trade window
+- When a quiet group-project teammate suddenly shows up with free coffee
+- When a stranger on the street starts with 'you have a nice vibe'
+avoid:
+- 실제 보이스피싱·사기 피해 신고나 진지한 법률 안내
+- 진짜 봉사·구호 활동을 폄하하는 문맥
+avoid_en:
+- Real scam or phishing reports and serious legal advice
+- Mocking genuine charity or relief efforts
+swap:
+  keep:
+  - '''저는 님을 ○○하러 온 사람입니다''라는 정중한 말투'
+  change:
+  - '''도우러'' 자리에 들어가는 속셈이나 행동'
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: 3초짜리 도입부를 그대로 붙이고, 수상한 제안 장면 뒤에 바로 이어 웃음을 만든다.
+  example:
+    situation: 오랜만에 연락 온 선배가 좋은 알바 있다고 카페에서 보자고 할 때
+    text: 보셨죠? 저는 님을 도우러 온 사람입니다
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 유튜버 방송 클립과 게임 화면이 들어 있어 원본 영상을 쓸 때는 출처·저작권을 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 침착맨
+  works:
+  - 메이플스토리
+  situations:
+  - 사기
+  - 의심
+  - 부탁
+  - 게임
+  see:
+  - 메이플스토리 캐릭터
+  - 말풍선
+  - 자막
+  topic:
+  - 유튜버·스트리머
+  - 게임
+  - 말투·대사
+  from:
+  - 침착맨
+  find:
+  - 침착맨 메이플 사기
+  - 돕기 위해 온 사람
+  - 사기꾼 멘트
+  - 보셨죠 밈
+variants:
+- text: 저는 님을 XX하러 온 사람입니다
+  note: 변형
+  src: https://namu.wiki/w/%EC%B9%A8%EC%B0%A9%EB%A7%A8/%EB%B0%88
+  text_en: I am here to [XX] you
+  note_en: Template variant

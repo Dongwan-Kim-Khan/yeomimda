@@ -1,0 +1,116 @@
+id: ddiyong
+name:
+  ko: 띠용
+  en: Ttiyong boing
+aliases: []
+kind: sound
+origin:
+  region: kr
+  source: 만화·예능 자막 효과음
+  year: null
+  who: null
+  line: null
+  look: null
+  verified: memory
+  src: null
+fetch:
+  query:
+  - 띠용 효과음
+  - boing sound effect
+  urls:
+  - url: https://www.youtube.com/watch?v=Ix3bAnSA8ys
+    start: '0:00.5'
+    end: '0:01.4'
+    note: '효과음천국 : 효과음 전문채널 — 2초짜리 ''띠용'' 효과음.'
+  local: null
+meaning: 눈이 튀어나올 듯 놀랄 때 붙이는 '띠용' 소리
+explain: 만화와 예능 자막에서 쓰던, 스프링이 튕기는 모양의 효과음이자 흉내말이다. 눈알이 튀어나올 것처럼 놀랐지만 심각하지는 않은 느낌을 준다. 생각지 못한 가격이나 장면을 보고 어리둥절할 때
+  쓴다.
+meaning_en: A springy 'boing' for eye-popping but harmless surprise.
+emotion:
+- 놀람
+- 황당
+use_when:
+- 학식 가격이 하루아침에 천 원 오른 걸 봤을 때
+- 무뚝뚝한 아빠가 분홍색 잠옷을 입고 나올 때
+- 기대 안 한 티켓팅에서 앞자리가 잡혔을 때
+- 소개팅 상대가 알고 보니 옆 조 조원일 때
+use_when_en:
+- When the cafeteria price jumps overnight
+- When your stern dad walks out in pink pajamas
+- When you somehow grab a front-row ticket
+- When your blind date turns out to be in the next project team
+avoid:
+- 진지한 놀람(사고·충격 소식)에 가볍게 쓰기
+- 소리를 들어 보지 않고 쓰기
+- 한 컷에 여러 번 반복하기
+avoid_en:
+- Using it lightly for serious shock (accidents, bad news)
+- Using it without hearing the sound first (not verified in the source)
+- Repeating it several times in one shot
+swap:
+  keep:
+  - 짧게 1회
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 가격표나 뜻밖의 얼굴이 나오는 컷 직후에 한 번만 1초 안쪽으로 넣고 눈 부분을 확대한다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 소리로 쓰는 밈이라 쓰기 전에 먼저 들어 보세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 깜짝 놀람
+  - 눈 튀어나옴
+  - 당황
+  - 충격
+  - 만화 연출
+  - 리액션
+  see:
+  - 눈
+  - 스프링
+  topic:
+  - 효과음
+  - 표정 짤
+  find:
+  - 눈 튀어나오는 소리
+  - 놀랐을 때 효과음
+  - 스프링 소리
+  - 깜짝 놀람
+  - 깜짝 효과음
+  - 눈알 튀어나옴
+  - 놀라는 소리
+  - 뜨악하는 순간
+variants:
+- text: 티켓팅창 들어가자마자 띠용 하고 떠서 잡았음
+  note: 디시 요네즈 켄시 갤러리, 취소표가 갑자기 떠서 놀란 순간
+  src: https://gall.dcinside.com/mgallery/board/view/?id=yonezkensi&no=157274
+  best: true
+  text_en: The moment I entered the ticketing page, one popped up 띠용 (boing!) and I grabbed it
+  note_en: DC Inside Kenshi Yonezu board; a canceled ticket appeared
+- text: 첫번째는 보고나서 띠용띠용 했어요 뭐지 뭐지 이런 느낌
+  note: 디시 영화 갤러리, 영화를 세 번 본 후기에서 첫 관람 때 어리둥절했다는 말
+  src: https://gall.dcinside.com/mgallery/board/view/?id=commercial_movie&no=2091093
+  text_en: After the first viewing I went 띠용띠용 (boing, huh?), like 'what was that?'
+  note_en: DC movie gallery review after three viewings
+- text: 2편유입 시키칸들은 좀 띠용 했을거같음
+  note: 디시 소녀전선2 갤러리, 행사에서 1편 내용이 나와 새로 온 사람들이 놀랐을 거라는 글
+  src: https://gall.dcinside.com/mgallery/board/view/?id=gf2&no=1331905
+  text_en: Players who joined from the 2nd game must have gone 띠용 (boing, shocked)
+  note_en: DC Girls' Frontline 2; game-1 content surprised newcomers

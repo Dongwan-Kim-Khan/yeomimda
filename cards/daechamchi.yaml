@@ -1,0 +1,112 @@
+id: daechamchi
+name:
+  ko: 이건 맛의 대참치
+  en: This is a grand tuna feast of flavor
+aliases:
+- 맛의 대참치
+- 동원참치 CM송
+- 참치 이건 맛의 대참치
+kind: sound
+origin:
+  region: kr
+  source: 동원참치 광고 (동원F&B)
+  year: 2019
+  who: 조정석, 손나은
+  line: 이건 맛의 대참치
+  look: 노란 배경에서 조정석과 손나은이 신나게 춤추고 참치 요리가 줄줄이 나오는 광고 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%8F%99%EC%9B%90%EC%B0%B8%EC%B9%98
+  src2: https://byline.network/2024/03/27-332/
+fetch:
+  query:
+  - 동원참치 이건 맛의 대참치
+  urls:
+  - url: https://www.youtube.com/watch?v=cPJiPphm8tg
+    start: '0:35.8'
+    end: '0:39.0'
+    note: 노란 배경에서 조정석·손나은이 춤추고 '이건 맛의 대참치' 글자가 뜨는 끝부분
+  local: null
+meaning: 참치 요리나 소박한 한 끼를 거창하게 띄우는 말장난
+explain: 2019년 7월 공개된 동원참치 광고에서 조정석과 손나은이 춤추며 부른 문구다. '대잔치' 자리에 '참치'를 넣은 말장난이고, 중독성 있는 노래로 화제가 돼 조회수 1,500만을 넘겼다.
+  참치 요리나 소박한 한 끼를 거창하게 띄울 때 쓴다.
+meaning_en: A playful pun on 'grand feast of flavor' from a catchy 2019 Dongwon Tuna commercial starring Jo Jung-suk
+  and Son Na-eun, used when hyping up tuna dishes or humble homemade meals.
+emotion:
+- 흥
+- 유쾌
+- 과장
+use_when:
+- 자취방에 참치캔 하나만 두고 김치찌개와 볶음밥을 연달아 만들었을 때
+- 편의점 삼각김밥 참치마요 맛을 두 개씩 쟁여 둘 때
+- 친구가 집밥 사진이라며 평범한 반찬을 잔뜩 올렸을 때
+- 말장난을 섞어 음식 후기를 가볍게 쓰고 싶을 때
+use_when_en:
+- When you turn a single can of tuna into both stew and fried rice in your studio
+- When stocking up on tuna-mayo triangle kimbap at the convenience store
+- When a friend posts a photo of an everyday spread like a banquet
+- When you want to throw a silly pun into a food review
+avoid:
+- 참치와 무관한 진지한 미식 평가 영상
+- 원본 광고 음원이나 영상을 수익화·광고 영상에 그대로 삽입하기
+avoid_en:
+- Serious culinary reviews unrelated to tuna or humor
+- Putting the original jingle or ad footage directly into monetized or sponsored videos
+swap:
+  keep:
+  - 대잔치를 대참치로 바꾼 말장난
+  - 힘차게 끊어 외치는 끝맺음
+  change:
+  - 참치 자리의 재료 이름
+  - 요리 종류
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 음식 완성 컷에 짧은 텍스트 도장처럼 띄워 포인트를 준다.
+  example:
+    situation: 냉장고에 남은 건 참치캔과 밥뿐일 때
+    text: 이건 맛의 대참치
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 상업 광고 음원과 영상이라 저작권이 동원F&B에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 조정석
+  - 손나은
+  works:
+  - 동원참치
+  situations:
+  - 요리
+  - 먹방
+  - 말장난
+  - 자취
+  see:
+  - 참치캔
+  - 춤
+  - 조정석
+  - 손나은
+  topic:
+  - 광고
+  - 노래
+  - 음식
+  - 말투·대사
+  from:
+  - 동원참치
+  find:
+  - 동원참치 광고
+  - 조정석 참치 노래
+  - 손나은 참치 광고
+  - 맛의 대잔치 패러디
+  - 참치 캔 CM송

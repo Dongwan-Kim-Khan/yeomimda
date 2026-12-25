@@ -1,0 +1,108 @@
+id: yeogiseo-ireosimyeon
+name:
+  ko: 여기서 이러시면 안 됩니다
+  en: You can't do this here (Life Discovery)
+aliases:
+- 손님 여기서 이러시면 안 됩니다
+- 여기서 이러시면 안 돼요
+kind: scene
+origin:
+  region: kr
+  source: KBS 개그콘서트 〈생활의 발견〉
+  year: 2011
+  who: 김기리
+  line: 손님, 여기서 이러시면 안 됩니다
+  look: 빨간 앞치마를 두른 종업원 김기리가 소란스러운 손님들 사이로 다가와 차분히 제지하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%83%9D%ED%99%9C%EC%9D%98%20%EB%B0%9C%EA%B2%AC(%EA%B0%9C%EA%B7%B8%EC%BD%98%EC%84%9C%ED%8A%B8)
+  src2: https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0001820556
+fetch:
+  query:
+  - 개그콘서트 생활의 발견 여기서 이러시면 안 됩니다
+  - 김기리 손님 여기서 이러시면
+  urls:
+  - url: https://www.youtube.com/watch?v=rEDydVxLM7o
+    start: '0:52.8'
+    end: '0:55.5'
+    note: 'KBS COMEDY: 크큭티비 — 빨간 앞치마 김기리가 ''여기서 이러시면 안 됩니다''라고 말리는 장면'
+  local: null
+meaning: 때와 장소에 안 맞는 행동을 차분하게 끊는 일침 대사
+explain: 2011년 4월부터 2013년 6월까지 방영한 KBS 〈개그콘서트〉 〈생활의 발견〉에서 종업원 역 김기리가 쓰던 유행어다. 민폐 손님이나 과한 행동을 단호하고 덤덤하게 제지해 웃음을 줬다.
+  눈치 없거나 선을 넘은 장면을 끊을 때 쓴다.
+meaning_en: Calm deadpan shutdown from Gag Concert's 'Discovery of Life' (2011–2013), spoken by waiter Kim Ki-ri
+  to stop guests acting out of place.
+emotion:
+- 황당
+- 단호
+- 제지
+use_when:
+- 도서관·카페 같은 조용한 곳에서 친구가 괜히 목소리를 높일 때
+- 단톡방에서 주제와 전혀 상관없는 드립이나 짤이 쏟아질 때
+- 알바 중 황당한 요구나 진상 행동을 떠올리며 썰을 풀 때
+- 영상 속 누군가 엉뚱한 행동을 시작할 때 찬물을 끼얹는 컷
+use_when_en:
+- When a friend gets too loud in a quiet library or cafe
+- Stopping off-topic jokes or spam in a group chat
+- Recounting wild customer stories from a part-time job
+- Cutting in to halt someone's absurd behavior in a skit
+avoid:
+- 실제 다툼이나 안전사고가 벌어지는 심각한 현장
+- 방송 영상을 광고·유료 콘텐츠에 허락 없이 쓰기
+avoid_en:
+- Real conflicts or serious safety incidents
+- Using the broadcast clip in ads or paid content without permission
+swap:
+  keep:
+  - 덤덤한 종업원 말투
+  - 장소 부적합 지적
+  change:
+  - 앞에 붙일 호칭(손님·선생님 등)
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 민폐나 엉뚱한 행동 직후 2.7초 컷으로 흐름을 딱 끊어 넣는다.
+  example:
+    situation: 스터디 단톡방에 갑자기 맛집 사진이 다섯 장 올라올 때
+    text: 손님, 여기서 이러시면 안 됩니다
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 지상파 방송 장면이라 저작권은 KBS에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김기리
+  - 송준근
+  - 신보라
+  works:
+  - 개그콘서트
+  situations:
+  - 제지
+  - 민폐
+  - 알바
+  - 단톡방
+  see:
+  - 빨간 앞치마
+  - 종업원
+  - 식당 세트
+  topic:
+  - 코미디
+  - 말투·대사
+  from:
+  - 개그콘서트
+  - 생활의 발견
+  find:
+  - 빨간 앞치마 종업원 제지 짤
+  - 손님 여기서 이러시면
+  - 눈치 없을 때 끊는 멘트
+  - 김기리 유행어

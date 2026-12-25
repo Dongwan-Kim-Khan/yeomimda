@@ -1,0 +1,117 @@
+id: raeulra
+name:
+  ko: 라을라~~~~
+  en: null
+aliases:
+- 라을라
+- 라을라~~
+kind: line
+origin:
+  region: kr
+  source: 직장인 커뮤니티 썰(하품하다 성악가 소리)
+  year: 2026
+  who: null
+  line: 라을라~~~~
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%eb%aa%a8%ec%9d%8c-green-green-2026%eb%85%84-5%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+fetch:
+  query:
+  - 라을라 밈 하품
+  urls: []
+  local: null
+meaning: 입을 크게 벌린 순간·지루한 상황에 붙이는 성악가식 소리.
+explain: 직장인 커뮤니티 썰에서 하품하다 성악가 같은 소리가 났다는 데서 나온 '라을라~~~~' 소리. 하품하거나 입을 크게 벌린 순간, 지루한 상황에 붙인다.
+meaning_en: An opera-singer-style 'Ra-eul-la~' sound added to wide-open-mouth or boring moments.
+emotion:
+- 과장
+- 웃음
+use_when:
+- 하품·입 벌린 순간 소리
+- 지루한 수업 중에 크게 하품할 때
+- 입을 쩍 벌리고 졸린 순간을 포착했을 때
+- 아이스크림을 한입에 넣으려고 입을 크게 벌릴 때
+use_when_en:
+- Sound for a yawn or open-mouth moment
+- When you yawn widely in a boring lecture
+- When you catch someone mid-yawn with a wide-open mouth
+- When you open wide to take a huge bite of ice cream
+avoid:
+- 유행이 지났는데 새 밈처럼 소개하기
+- 실제 가수·성악가를 조롱하기
+- 입 벌린 순간 없이 소리만 쓰기
+avoid_en:
+- Introducing this old meme as a new one
+- Mocking a real singer or opera singer
+- Sound only, with no open-mouth moment
+swap:
+  keep:
+  - 길게 늘인 오페라 발성
+  change:
+  - 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 하품·입 벌린 순간에 늘인 오페라 발성 자막을 얹고, TTS는 길게 늘여 읽는다. 무음 또는 TTS.
+  example:
+    situation: 9시 수업 하품
+    text: 라을라~~~~
+    situation_en: Yawning in a 9 a.m. class
+    text_en: 라을라~~~~ (opera-style 'la')
+tts:
+  ok: true
+  read: '**라을라**~~~~'
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-05
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people: []
+  works:
+  - X(트위터)
+  situations:
+  - 하품
+  - 지루함
+  - 입 쩍 벌어짐
+  - 깜짝 놀람
+  - 사무실
+  - 직장인
+  - 성악가 소리
+  see:
+  - 성악가
+  topic:
+  - 효과음
+  - 말투·대사
+  - 회사
+  find:
+  - 성악가 소리
+  - 하품 소리
+  - 입 크게 벌릴 때
+  - 오페라 소리
+  - 지루한 회의
+  - 하품하다 노래
+  - 직장인 하품
+variants:
+- text: 이몸의 라을라 신화는!!!!
+  note: 디시 갤 글 제목(2026-11)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=gaon&no=10298007
+  best: true
+  text_en: My 라을라 (ra-eul-la) legend is…!!!!
+  note_en: DC Inside board post title (2026-11)
+- text: 하품 나는 지루한 상황이나 입 크게 벌린 사진에 '라을라~~'를 붙임
+  note: '고구마팜 2026-05-18: 확산 방식 설명(원문 변형 문장은 없음)'
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%eb%aa%a8%ec%9d%8c-green-green-2026%eb%85%84-5%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+  use: false
+- text: '차: 차단하라!!! 라: 라을라~'
+  note: '디시 MBTI 갤 글 ''차라있음?''(2026-12) 본문: 두 글자 이행시로 받아침'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=mbti&no=509022
+  text_en: 'Cha: Block them!!! Ra: 라을라 (Ra-eul-la)~'
+  note_en: DC MBTI gallery post (2026-12); a two-syllable acrostic

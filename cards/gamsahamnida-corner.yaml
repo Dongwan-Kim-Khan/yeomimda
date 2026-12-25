@@ -1,0 +1,114 @@
+id: gamsahamnida-corner
+name:
+  ko: 감사합니다! (개그콘서트)
+  en: Thank You! (Gag Concert)
+aliases:
+- 감사합니다 개콘
+- 개콘 감사합니다
+kind: scene
+origin:
+  region: kr
+  source: 개그콘서트 (KBS2) 〈감사합니다〉
+  year: 2011
+  who: 정태호, 송병철, 이상훈
+  line: 감사합니다~ 감사합니다~
+  look: 흰 정장에 나비넥타이를 맨 정태호·송병철·이상훈 세 명이 리듬을 타며 '감사합니다'를 외치는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EA%B0%90%EC%82%AC%ED%95%A9%EB%8B%88%EB%8B%A4(%EA%B0%9C%EA%B7%B8%EC%BD%98%EC%84%9C%ED%8A%B8)
+  src2: https://www.starnewskorea.com/broadcast-drama/2011/11/24/2011112408223761912
+fetch:
+  query:
+  - 개그콘서트 감사합니다 정태호 송병철 이상훈
+  - 개콘 감사합니다 율동
+  urls:
+  - url: https://www.youtube.com/watch?v=ZSN2hbk8NKc
+    start: '2:27.0'
+    end: '2:31.8'
+    note: 개그콘서트 — 2024년 어린이날 특집 부활 무대, 흰 정장의 세 명이 '감사합니다' 율동을 하는 장면
+  local: null
+meaning: 어처구니없거나 난감한 상황도 억지로 긍정하며 춤추듯 넘길 때 쓰는 말
+explain: KBS2 〈개그콘서트〉 코너 〈감사합니다〉에서 정태호·송병철·이상훈이 흰 정장을 입고 율동과 함께 부르던 유행어다. 난처하거나 짜증 나는 일을 겪은 뒤 뜻밖의 위안을 찾으며 '감사합니다'를
+  외치는 구조다. 안 좋은 일 속에서 억지 긍정 포인트를 찾아 웃어넘길 때 쓴다.
+meaning_en: An upbeat chant-and-dance catchphrase from the 2011 Gag Concert sketch 'Thank You', sarcastically or
+  cheerfully finding a silver lining in awkward messes.
+emotion:
+- 긍정
+- 반전
+- 유쾌
+- 웃김
+use_when:
+- 휴강인 걸 모르고 등교했다가 덕분에 맛있는 아침을 먹었을 때
+- 지갑을 잃어버렸는데 안에 현금이 아예 없어서 다행일 때
+- 지각했는데 교수님이 더 늦게 오셨을 때
+- 우산을 안 챙겨 편의점에 들렀다가 원 플러스 원 우산을 건졌을 때
+use_when_en:
+- When showing up for a canceled class but getting a great breakfast out of it
+- When losing your wallet only to realize there was no cash inside
+- When you're late but the professor is even later
+- When forgetting your umbrella and catching a buy-one-get-one deal at the store
+avoid:
+- 진지한 감사 인사나 공식 사과·추모 영상
+- 피해자가 있는 사고를 억지 긍정으로 가볍게 넘기는 콘텐츠
+avoid_en:
+- Genuine thank-you messages, formal apologies, or memorials
+- Content brushing off accidents with real victims as silver linings
+swap:
+  keep:
+  - 두 번 반복하는 율동과 박자
+  - 난처한 사연 뒤 밝게 외치는 반전
+  change:
+  - 앞에 놓는 어처구니없는 감사 이유
+edit:
+  layout: hero
+  sec: 5.0
+  audio: original
+  note: 4~5초쯤, 황당한 안도 포인트를 먼저 보여 준 뒤 율동과 함께 붙인다.
+  example:
+    situation: 시험을 망쳤는데 범위 밖 문제라서 친구들도 다 틀렸을 때
+    text: 감사합니다~ 감사합니다~
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2011-08
+risk:
+  level: high
+  note: 방송 개그 코너 장면과 음원이라 저작권은 방송사 등에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 정태호
+  - 송병철
+  - 이상훈
+  works:
+  - 개그콘서트
+  situations:
+  - 억지 긍정
+  - 전화위복
+  - 황당
+  - 율동
+  - 반전
+  see:
+  - 흰 정장
+  - 나비넥타이
+  - 세 사람
+  - 양팔 율동
+  topic:
+  - 코미디
+  - 예능
+  - 말투·대사
+  - 춤
+  from:
+  - 개그콘서트
+  find:
+  - 흰 양복 세 명 감사합니다
+  - 나비넥타이 개그맨 감사합니다 춤
+  - 세상에는 감사할 일들이 참 많습니다
+  - 억지 긍정 감사 짤
+  - 개콘 감사합니다 율동

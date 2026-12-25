@@ -1,0 +1,139 @@
+id: eomeo-jeogeon-saya-hae
+name:
+  ko: 어머! 저건! 사야해~
+  en: Oh my! I have to buy that!
+aliases:
+- 어머 저건 사야해
+- 어머 이건 사야해
+- 지름신 짤
+- 충동구매 짤
+- 최엄지 짤
+kind: image
+origin:
+  region: kr
+  source: 만화 공포의 외인구단 (이현세) 1권 최엄지 장면 → 짤방
+  year: null
+  who: 최엄지(만화 속 인물, 원문 대사는 '아!!')
+  line: 어머! 저건! 사야해~
+  look: '만화 컷: 차창 밖을 보고 화들짝 놀라는 최엄지의 표정 클로즈업에 대사만 바뀐 짤방. 원래 대사는 감탄사 ''아!!''이고, 최의민 작가가 자기 쇼핑몰 메뉴에 쓰려고 대사를 바꿨다고 함'
+  verified: web
+  src: https://namu.wiki/w/%EC%96%B4%EB%A8%B8%21%20%EC%A0%80%EA%B1%B4%21%20%EC%82%AC%EC%95%BC%ED%95%B4~
+  src2: https://whitefaceone.tistory.com/2310
+fetch:
+  query:
+  - 어머 저건 사야해 짤
+  - 공포의 외인구단 최엄지 짤
+  urls: []
+  local: null
+template:
+  url: https://ohfun.net/contents/article/images/2016/0515/1463289453427081.jpg
+  page: https://namu.wiki/w/%EC%96%B4%EB%A8%B8%21%20%EC%A0%80%EA%B1%B4%21%20%EC%82%AC%EC%95%BC%ED%95%B4~
+  file: cache/_templates/eomeo-jeogeon-saya-hae.jpg
+  size:
+  - 640
+  - 312
+  blank: false
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 공포의 외인구단 최엄지 놀라는 표정 + '어머! 저건! 사야해~' 대사 짤. http→https 전환 시 hotlink_ok=true 확인.
+meaning: 물건을 보자마자 사고 싶어 놀라는 만화 짤
+explain: 이현세의 만화 〈공포의 외인구단〉 1권에서 최엄지가 차창 밖을 보고 놀라는 컷의 대사만 바꾼 짤이다. 원래는 감탄사였는데 쇼핑몰 메뉴용으로 바꾼 것이 퍼졌다. 지름신이 내려 당장 사고
+  싶을 때 쓴다.
+meaning_en: A startled manga face captioned 'Oh my! I have to buy that!' for sudden impulse buying.
+emotion:
+- 충동
+- 욕심
+- 신남
+use_when:
+- 편의점에서 좋아하는 캐릭터 빵이 새로 들어온 걸 봤을 때
+- 중고 거래 앱에 찾던 게임기가 반값에 올라왔을 때
+- 지나가던 가게 진열장에서 딱 내 취향 조명을 발견했을 때
+- 친구 책상 위의 신기한 마우스를 한번 써 봤을 때
+use_when_en:
+- When you spot a new character bread at the convenience store
+- When the console you wanted shows up half price on a resale app
+- When a shop window has the exact lamp you'd love
+- When you try the odd mouse on a friend's desk
+avoid:
+- 만화 원본 컷을 편집 없이 그대로 쓰기
+avoid_en:
+- Using the original comic panel as is, unedited
+swap:
+  keep:
+  - 놀란 최엄지 얼굴 컷과 이 문장
+  change:
+  - '''저건''(대상 낱말)'
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 물건을 비춘 컷 바로 뒤에 얼굴을 확 당겨 놀란 표정을 잡고 '어머! 저건! 사야해~'를 말풍선으로 넣는다.
+  example:
+    situation: 다이소 신상
+    text: 어머! 저건! 사야해~
+    situation_en: New Daiso item
+    text_en: Oh my! That! Must buy~
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 만화 컷은 작가와 출판사 저작물이라 그대로 쓰면 위험해요. 글자 패러디나 직접 그린 표정 컷이 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 최엄지
+  - 설까치
+  works:
+  - 공포의 외인구단
+  situations:
+  - 충동구매
+  - 쇼핑
+  - 세일
+  - 갖고 싶다
+  - 지름신
+  see:
+  - 여자
+  - 놀란 얼굴
+  - 창밖
+  - 만화
+  topic:
+  - 쇼핑
+  - 애니·만화
+  - 표정 짤
+  - 말투·대사
+  from:
+  - 공포의 외인구단
+  find:
+  - 충동구매 순간
+  - 지름신 짤
+  - 물건 보고 놀라는 표정
+  - 화들짝 놀란 여자
+  - 사고 싶을 때
+  - 소유욕 올라옴
+  - 차 안에서 놀란 표정
+  - 만화 속 놀람
+variants:
+- text: 어머! 이건 꼭 사야 돼! / 어머~ 저건 사야 돼!
+  note: 다른 만화에서 패러디된 형태(놓지마 정신줄, 판다독)
+  src: https://namu.wiki/w/%EC%96%B4%EB%A8%B8%21%20%EC%A0%80%EA%B1%B4%21%20%EC%82%AC%EC%95%BC%ED%95%B4~
+  best: true
+  text_en: Oh my! I have to buy this! / Oh my~ I have to buy that!
+  note_en: Parodied forms in other comics
+- text: ㅇㅇ는 못 참지
+  note: 2020년대에는 이 문형으로 대체되고 있다고 블로그가 서술
+  src: https://whitefaceone.tistory.com/2310
+  use: false
+- text: 어머! 저건! 사야해~
+  note: 공포의 외인구단 최엄지 합성 짤방 대사
+  src: https://namu.wiki/w/%EC%96%B4%EB%A8%B8%21%20%EC%A0%80%EA%B1%B4%21%20%EC%82%AC%EC%95%BC%ED%95%B4~
+  use: false

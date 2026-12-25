@@ -1,0 +1,133 @@
+id: ice-age-meme
+name:
+  ko: 빙하기 밈
+  en: null
+aliases:
+- 빙하기 찾아와
+- 다들 공원으로 나와
+- 이럴 때가 아니야 다들 공원으로 나와
+kind: line
+origin:
+  region: kr
+  source: 2026-09-07 한 X 이용자의 '이럴 때가 아니야 다들 공원으로 나와… 한두 달만 지나면 빙하기 찾아와' 게시글
+  note: '''공원'' 자리에 한강이나 야장, 축제를 넣고, 가게 가을 홍보 문구로도 바꿔 쓴다.'
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/231
+fetch:
+  query:
+  - 빙하기 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=nVMKmXsp2fY
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=GdPicDMi0_I
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=ooxRBt3OgxM
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 가을이 곧 끝나니 당장 밖에 나가자는 호들갑
+explain: 2026년 9월 초 X에 올라온, 한두 달만 지나면 빙하기가 오니 다들 공원으로 나오라는 글에서 시작됐다. 짧은 가을을 마지막 기회처럼 부풀리는 말이다. 날씨 좋을 때 놀러 가자고 조르거나
+  할 일을 미룰 핑계를 댈 때 쓴다.
+meaning_en: An internet meme fussing that the short autumn will end soon, so go outside right now.
+emotion:
+- 호들갑
+- 다급
+use_when:
+- 단풍 철이 짧다며 당장 나가자고 친구를 재촉할 때
+- 공부하자는 친구를 한강으로 꾀어낼 때
+- 오랜만에 선선한데 집에만 있는 가족을 끌어낼 때
+- 야외 자리 있는 가게에 지금 가야 한다고 우길 때
+use_when_en:
+- When you rush a friend out before the leaves are gone
+- When you lure your study buddy to the Han River
+- When you drag family outside on a rare cool day
+- When you insist you must hit that outdoor table right now
+avoid:
+- 이미 날씨가 안 좋은 날(진짜 한파)에 쓰기
+- 특정 장소 사람 몰림을 부추기는 안전 문제
+- 계절이 지난 시점에 쓰기
+avoid_en:
+- Using it on days when the weather is already bad (a real cold snap)
+- 'Safety issue: pushing crowds toward a specific place'
+- Using it after the season has passed
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 책상에 앉은 컷에 '지금 이럴 때가 아니야'를 띄운 뒤 곧바로 한강 잔디밭 컷으로 확 넘긴다.
+  example:
+    situation: 가을 날씨 이틀째
+    text: 곧 빙하기 온다 지금 당장 나가
+    situation_en: Second day of autumn weather
+    text_en: Ice age is coming soon — go outside right now
+tts:
+  ok: true
+  read: 이럴 때가 아니야~ / **다들 공원으로 나와~**
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-9
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 가을
+  - 선선한 날씨
+  - 한강
+  - 피크닉
+  - 핑계
+  - 조급함
+  - 공부
+  - 시즌 홍보
+  - 야장
+  see:
+  - 공원
+  - 단풍
+  topic:
+  - 날씨·계절
+  - 인터넷 문화
+  - 말투·대사
+  find:
+  - 빙하기 온다
+  - 다들 공원으로 나와
+  - 가을 금방 끝나
+  - 지금 나가야 해
+  - 호들갑 떠는 글
+  - 한두 달만 지나면
+  - 계절 놓치지 마
+variants:
+- text: 다들 빙하기 오기 전에 많이 즐기자구요 😌
+  note: 인스타 릴스, 피크닉 장소를 알려 준 글
+  text_en: Let's all enjoy it lots before the ice age hits 😌
+  note_en: Instagram reel sharing a picnic spot
+  src: https://www.instagram.com/p/DdOrxi-yOUj/
+  best: true
+- text: 🥶 빙하기 오기 전에 얼른 한강 피크닉 가자!
+  note: 인스타, 한강 피크닉 맛집을 모은 게시물
+  text_en: 🥶 Quick, Han River picnic before the ice age!
+  note_en: Instagram post listing picnic food spots
+  src: https://www.instagram.com/p/DdLtGlAn-WQ/
+- text: 가을옷 지금 개시 안하면 빙하기 온다
+  note: 인스타 릴스 캡션의 가을 할 일 목록
+  text_en: Wear your fall clothes now or the ice age comes
+  note_en: From a fall to-do list in a reel caption
+  src: https://www.instagram.com/p/DdVW4d1BXrQ/

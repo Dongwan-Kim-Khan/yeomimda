@@ -1,0 +1,135 @@
+id: joyneun-boy
+name:
+  ko: 조이는 보이
+  en: null
+aliases:
+- 조이보이
+- Joy Boy
+- 검은수염 조이는 보이
+- 드디어 나타났다네 조이는 보이가
+kind: line
+origin:
+  region: kr
+  source: '''원피스'' 검은수염 마샬 D. 티치가 두 손으로 가슴을 감싸쥐는 장면'
+  note: 원작의 '조이보이'는 전설 같은 인물이라 장엄함과 유치한 장난의 차이가 크다.
+  year: 2024
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/113
+  doubt: 2024년은 다시 유행한 해. 처음 유행한 때는 확인하지 못함
+fetch:
+  query:
+  - 조이는 보이
+  urls:
+  - url: https://www.youtube.com/watch?v=FhXX-UrIU9c
+    start: '0:17.5'
+    end: '0:26.5'
+    note: '''[원피스더빙] 제길... 불꽃창인가? 에이스의 공격에 당한 티치!''(27초, 2024-06-20) 팬 더빙 영상.'
+  local: null
+meaning: '''조이보이''를 ''조이는 보이''로 비튼 원피스 말장난'
+explain: 만화 '원피스'에서 검은수염 티치가 두 손으로 가슴을 감싸쥔 장면을 '조이는' 모습으로 읽은 농담이다. 2024년 더빙에 조이보이 명대사를 패러디해 얹은 영상이 크게 떴다. 무언가를 꽉
+  조이거나 거창하게 등장시킬 때 쓴다.
+meaning_en: A One Piece wordplay twisting 'Joy Boy' into 'joineun boy' (a boy who squeezes).
+emotion:
+- 말장난
+- 원피스
+use_when:
+- 꽉 끼는 옷을 입고 가슴을 부여잡을 때
+- 놀라서 두 손으로 가슴을 움켜쥔 친구를 봤을 때
+- 뒤늦게 온 친구를 전설처럼 맞이할 때
+- 이름을 비슷한 소리로 비틀어 놀릴 때
+use_when_en:
+- When you clutch your chest in a too-tight shirt
+- When a startled friend grabs their chest with both hands
+- When you greet a late friend like a legend
+- When you twist a name into a similar-sounding pun
+avoid:
+- 원피스 장면을 그대로 쓰기(저작권)
+- 실제 신체 비하로 읽히는 상황에 쓰기
+- 검은수염 등장·감싸쥐는 장면 맥락 없이 쓰기
+avoid_en:
+- Using One Piece scenes as is (copyright)
+- Situations where it reads as putting down a real person's body
+- Using it without the Blackbeard entrance / clutching scene context
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 가슴이나 배를 감싸쥔 컷을 천천히 확대하고 웅장한 음악 위에 '드디어 나타났다'와 이름을 띄운다.
+  example:
+    situation: 허리띠 졸라매는 월말
+    text: 조이는 보이
+    situation_en: Belt-tightening at month's end
+    text_en: 조이는 보이 (tightening boy, a Joy Boy pun)
+tts:
+  ok: true
+  read: '**조이는** / 보이~'
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2024-9
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 검은수염(마샬 D. 티치)
+  - 에이스
+  works:
+  - 원피스
+  situations:
+  - 언어유희
+  - 등장
+  - 웅장한 배경음
+  - 원피스
+  - 패러디
+  - 감싸쥠
+  see:
+  - 검은수염
+  - 가슴
+  - 양손
+  topic:
+  - 애니·만화
+  - 인터넷 문화
+  - 일본 밈
+  from:
+  - 원피스
+  find:
+  - 조이보이 말장난
+  - 검은수염 가슴 움켜쥠
+  - 원피스 언어유희
+  - 두 손으로 가슴 감싸기
+  - 조이는 보이
+  - 애니 말장난 밈
+  - 수염 아저씨
+variants:
+- text: 드디어 나타났군. 조이는 보이가!
+  note: 로아 인벤 글, 밈 출처를 물으며 따라 쓴 문장
+  text_en: At last he's here. The Squeezing Boy!
+  note_en: Lost Ark Inven post quoting the line while asking where the meme is from
+  src: https://www.inven.co.kr/board/lostark/6271/712378
+  best: true
+- text: 조이는 보이 ㄷㄷ
+  note: 아카라이브 댓글, 조이보이 설명 글 밑
+  text_en: Squeezing Boy, whoa
+  note_en: Arca Live comment under a post explaining Joy Boy
+  src: https://arca.live/b/namuhotnow/115762581
+- text: 원피스 조이는 보이 롤 패러디
+  note: 유튜브 영상 제목, 게임 '롤'로 옮긴 패러디
+  text_en: One Piece Squeezing Boy, League of Legends parody
+  note_en: YouTube title; the meme redone with League of Legends
+  src: https://www.youtube.com/watch?v=Q2bWje2Fsmo
+- text: 모나 550통수치고 조이는보이 550타야지
+  note: 디시 알뜰폰 마이너갤 글 제목, 요금제 이름 말장난
+  src: https://gall.dcinside.com/mgallery/board/view/?id=mvnogallery&no=491831
+  text_en: Ditching Mona 550 and moving to 조이는보이 (Joy Boy pun) 550
+  note_en: DC Inside budget-carrier board title; phone-plan name pun

@@ -1,0 +1,139 @@
+id: sleeping-shaq
+name:
+  ko: 잠자는 샤크 / 눈 번쩍 (I Sleep / Real Shit)
+  en: Sleeping Shaq
+aliases:
+- I Sleep Real Shit
+- 샤크 수면 짤
+- 무시 vs 급발진
+kind: image
+origin:
+  region: global
+  source: AdWeek 기사 사진(2009) 기반 합성 → 2016 Facebook 밈화
+  year: 2016
+  who: Shaquille O'Neal (전 NBA 선수)
+  line: I sleep / Real shit?
+  look: 위 칸엔 깊게 눈 감고 자는 샤크, 아래 칸엔 붉은 레이저 눈을 번쩍 뜬 샤크가 세로 2단으로 놓인 표.
+  verified: web
+  src: https://knowyourmeme.com/memes/sleeping-shaq
+  src2: https://imgflip.com/meme/Sleeping-Shaq
+fetch:
+  query:
+  - Sleeping Shaq meme template
+  - 샤크 눈 번쩍 짤
+  urls:
+  - url: https://imgflip.com/meme/Sleeping-Shaq
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/1nck6k.jpg
+  page: https://imgflip.com/meme/Sleeping-Shaq
+  file: cache/_templates/sleeping-shaq.jpg
+  size:
+  - 640
+  - 631
+  blank: true
+  animated: false
+  boxes:
+  - name: 무시하는 중요한 일
+    x: 0.02
+    y: 0.03
+    w: 0.46
+    h: 0.48
+    style: dark
+    align: center
+    valign: middle
+  - name: 눈 번쩍 뜨이는 유혹
+    x: 0.02
+    y: 0.55
+    w: 0.46
+    h: 0.42
+    style: dark
+    align: center
+    valign: middle
+  caption: null
+  note: 왼쪽 2칸 흰 여백이 비어 있는 imgflip 표준 빈 틀.
+meaning: 큰일엔 자고 사소한 것엔 눈 번쩍 뜨는 짤
+explain: 농구 선수 샤킬 오닐의 기사 사진을 합성해 2016년 페이스북에서 밈이 됐다. 위에는 'I sleep'과 잠든 얼굴, 아래에는 'Real shit?'과 빨갛게 빛나는 눈을 놓는다. 반응하는
+  것과 안 하는 것을 대비할 때 쓴다.
+meaning_en: Sleeping on big news, wide awake for trivial treats
+emotion:
+- 무관심
+- 흥분
+- 반전
+- 웃김
+use_when:
+- 과대 공지는 안 읽다가 간식 나눠 준다는 말에 바로 답할 때
+- 알람 다섯 개는 못 듣다가 택배 도착 문자에 벌떡 깰 때
+- 회의 내내 졸다가 일찍 퇴근하라는 말에 눈이 떠질 때
+- 부르는 소리엔 꿈쩍 않던 강아지가 봉지 소리에 달려올 때
+use_when_en:
+- When you ignore class notices until free snacks are mentioned
+- When five alarms fail but a delivery text wakes you
+- When you doze through a meeting until early leave is announced
+- When your dog ignores its name but runs at a wrapper
+avoid: []
+swap:
+  keep:
+  - 눈 감음(무관심) vs 레이저 눈 번쩍(폭발적 관심)
+  change:
+  - 위 왼쪽 칸(무시하는 일)
+  - 아래 왼쪽 칸(발작 버튼·꽂힌 일)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 잠든 얼굴에 시큰둥한 말을 1초 두고, 솔깃한 말에 맞춰 눈 뜬 얼굴로 확 바꾼다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 실존 유명인의 사진을 합성한 밈이에요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: Global Economic Crisis / Someone stole the KitKats
+  note: 'imgflip 짤: 세계 경제 위기엔 잠, 킷캣 도둑엔 눈 번쩍'
+  src: https://imgflip.com/i/app1kb
+  best: true
+  note_en: 'imgflip: asleep for world crisis, awake for KitKat thief'
+- text: '"Go to the party man, there''s gonna be girls." / "…there''s gonna be food."'
+  note: 'imgflip 올해 인기 짤: 여자 있다엔 잠, 음식 있다엔 눈 번쩍'
+  src: https://imgflip.com/i/akuwr7
+  note_en: 'imgflip top this year: asleep for girls, awake for food'
+- text: Trying to fall asleep / What I could have said in an argument
+  note: 'imgflip 인기 짤: 잠들려는데 말다툼 때 했어야 할 말이 떠오름'
+  src: https://imgflip.com/i/ahfy9b
+  note_en: 'imgflip top: comeback comes to mind as I fall asleep'
+- text: 남한의 sf 소설 = i sleep 북한의 sf 소설 = real shit
+  note: 디시 아이돌마스터 갤러리 글 본문(2023). 해외 책 포럼의 관심 차이를 I sleep / real shit 틀로 견줌
+  src: https://gall.dcinside.com/board/view/?id=idolmaster_new1&no=4571409
+  text_en: South Korean sci-fi = i sleep, North Korean sci-fi = real sh*t
+  note_en: DC board post (2023) comparing foreign readers' interest
+labels:
+  see:
+  - 농구선수
+  - 레이저 눈
+  - 눈
+  topic:
+  - 스포츠
+  - 표정 짤
+  - 영어권 밈
+  find:
+  - 자다가 눈 번쩍
+  - 중요한 건 무시
+  - 사소한 것에 반응
+  - 위아래 두 컷
+  - 눈에서 빨간 빛
+  - 급발진
+  - 잘 때와 깰 때

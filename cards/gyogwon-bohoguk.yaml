@@ -1,0 +1,148 @@
+id: gyogwon-bohoguk
+name:
+  ko: 교권보호국 (참교육)
+  en: Teacher Protection Bureau (True Education)
+aliases:
+- 교권보호국에서 나왔습니다
+- 나화진 감독관
+- 참교육 교권보호국
+- 교권국
+- 팀 교권국
+- 교육활동보호국
+kind: line
+origin:
+  region: kr
+  source: 넷플릭스 시리즈 <참교육>(2026-06-05 공개, 웹툰 원작)의 가상 정부 기관 '교권보호국'
+  year: 2026
+  who: 나화진(김무열), 교권보호국 감독관
+  line: 대한민국 교권보호국 감독관, 나화진입니다
+  look: 넷플릭스 공식 선공개 클립 제목의 자기소개 대사. 교육부 산하 특수기구, 특전사 출신 감독관이 학교에 직접 들어가 학폭 가해 학생·악성 민원 학부모를 제압하는 설정
+  verified: checked
+  src: https://namu.wiki/w/%EC%B0%B8%EA%B5%90%EC%9C%A1%28%EB%93%9C%EB%9D%BC%EB%A7%88%29
+  src2: https://www.newsis.com/view/NISX20260618_0003673937
+fetch:
+  query:
+  - 교권보호국에서 나온 나화진 감독관
+  - 참교육 교권보호국 넷플릭스
+  urls:
+  - url: https://www.youtube.com/watch?v=TN1NjGSVKxE
+    start: '0:02.5'
+    end: '0:07.6'
+    note: Netflix Korea 넷플릭스 코리아(공식) — 넷플릭스 코리아 공식 선공개 클립.
+  local: null
+meaning: 진상을 정리하러 나타나는 해결사 조직
+explain: 2026년 6월 공개된 넷플릭스 '참교육' 속 가상의 정부 기관이다. 주인공 나화진이 학교에 들어가 문제를 일으키는 사람을 제압한다. 무례한 상황에 해결사가 등판하는 척할 때 쓴다.
+meaning_en: The fictional 'Teachers' Rights Protection Bureau', a squad that shows up to deal with troublemakers
+emotion:
+- 통쾌함
+- 응징
+- 해결사 등장
+use_when:
+- 조별 과제 잠수 팀원 앞에 조장이 정색하고 나타날 때
+- 새벽 노래방 열창하는 옆방에 총무가 노크할 때
+- 공용 냉장고 음식 도둑을 잡겠다고 나설 때
+- 새치기하는 손님 앞에 선임 알바생이 등장할 때
+use_when_en:
+- When the team leader confronts the vanishing group member
+- When the dorm manager knocks on the 3 a.m. karaoke next door
+- When someone steps up to catch the shared-fridge thief
+- When the senior part-timer faces a line cutter
+avoid:
+- 실제 교사 사망·악성 민원 사건을 소재로 쓰기
+- 교권 정책 논쟁(정당·교육감)으로 확대하기
+- 드라마 화면·대사를 길게 쓰기(저작권)
+avoid_en:
+- Using real teacher deaths or abusive-complaint cases as material
+- Stretching it into the teacher-rights policy debate (parties, superintendents)
+- Long use of the drama's footage or lines (copyright)
+swap:
+  keep:
+  - '''~에서 나온 ○○ 감독관입니다'' 자기소개 틀'
+  change:
+  - 기관 이름·직함·상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 소란스러운 컷에서 문 여는 소리를 넣고, 신분증을 내미는 손 위에 '○○ 감독관'을 띄운다.
+  example:
+    situation: 무임승차 조원 정리하러 온 조장
+    text: 조별과제보호국에서 나온 조장입니다.
+    situation_en: Team leader arriving to deal with the free rider
+    text_en: I'm the leader from the Group Project Protection Bureau.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2026-06
+risk:
+  level: high
+  note: 넷플릭스 드라마의 화면과 대사가 원본이에요. 실제 교권 문제와 이어져서 학부모·교사·학생 편을 가르는 소재로는 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 나화진(김무열)
+  - 김무열
+  - 이성민
+  - 진기주
+  - 표지훈
+  - 임한림
+  - 최강석
+  - 봉근대
+  - 안민석
+  works:
+  - 참교육(넷플릭스 오리지널, 2026.6.5 공개)
+  - 참교육(네이버 웹툰 원작)
+  situations:
+  - 교권 보호
+  - 참교육
+  - 학폭
+  - 악성 민원
+  - 응징
+  - 학교 현장
+  - 특전사 출신 감독관
+  - 드라마 패러디
+  see:
+  - 교사
+  - 학교
+  - 학생
+  - 감독관
+  - 여자
+  topic:
+  - 학교
+  - 드라마
+  - 애니·만화
+  from:
+  - 참교육
+  - 넷플릭스
+  find:
+  - 학폭 가해자 제압
+  - 악성 학부모 해결사
+  - 교권 지키는 감독관
+  - 학교에 나타난 해결사
+  - 교육부 특수 조직
+  - 특전사 출신 선생님
+  - 진상 정리하는 사람
+  - 진상 한 방에 정리
+variants:
+- text: 안녕하세요. 교권보호국에서 왔..
+  note: 루리웹 유머 게시판 글 제목. 드라마 속 등장 인사를 흉내 낸 말
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/76318117
+  best: true
+  text_en: Hello. I'm from 교권보호국 (the Teacher Protection Bureau)..
+  note_en: Ruliweb humor title imitating the drama's entrance line
+- text: 교육활동보호국
+  note: 현실 도입 논의에서 쓰인 순화 명칭(안민석 경기교육감 당선인·민주연구원)
+  src: https://www.newsis.com/view/NISX20260618_0003673937
+  use: false
+- text: 교권보호국 등장ㄷㄷㄷ
+  note: 루리웹 유머 게시판 글 제목
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/76695474
+  text_en: 교권보호국 (Teacher Protection Bureau) has arrived, whoa
+  note_en: Ruliweb humor post title (context not confirmed)

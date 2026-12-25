@@ -1,0 +1,111 @@
+id: mureul-juseyo
+name:
+  ko: 무를 주세요
+  en: Give me a radish (Galgal-i Three Brothers)
+aliases:
+- 갈갈이 삼형제
+- 갈갈이 무를 주세요
+- 박준형 무를 주세요
+kind: scene
+origin:
+  region: kr
+  source: KBS 개그콘서트 〈갈갈이 삼형제〉
+  year: 2001
+  who: 샘(박준형 분)
+  line: 무를 주세요~!
+  look: 빨간 조끼 차림의 박준형이 진지한 표정으로 무를 달라고 외치는 무대 장면
+  verified: checked
+  src: https://namu.wiki/w/%EA%B0%88%EA%B0%88%EC%9D%B4%20%EC%82%BC%ED%98%95%EC%A0%9C
+  src2: https://www.youtube.com/watch?v=2gzrjRm5emg
+fetch:
+  query:
+  - 개그콘서트 갈갈이 삼형제 무를 주세요
+  - 박준형 무를 주세요
+  urls:
+  - url: https://www.youtube.com/watch?v=2gzrjRm5emg
+    start: '1:21.2'
+    end: '1:23.5'
+    note: 'KBS COMEDY: 크큭티비 — 박준형이 ''무를 주세요''라고 외치는 장면'
+  local: null
+meaning: 단단한 걸 앞니로 갈기 전에 외치는 대표 유행어
+explain: 2001년부터 방영한 KBS 〈개그콘서트〉 코너 〈갈갈이 삼형제〉에서 박준형이 무를 앞니로 갈아 무언가를 만들기 전에 외치던 대사다. 코너는 더빙된 외국 방송을 패러디하며 시작했고, 무를
+  가는 개그가 크게 터졌다. 뭔가를 단숨에 해치우겠다고 나설 때 쓴다.
+meaning_en: Catchphrase shouted by comedian Park Jun-hyung before grating a radish with his front teeth on Gag Concert's
+  'Galgal-i Three Brothers' (2001).
+emotion:
+- 과장
+- 유쾌함
+- 추억
+use_when:
+- 요리 브이로그나 자취 밥상 영상에서 무를 꺼내는 장면
+- 시험·과제를 눈앞에 두고 뭐든 다 갈아 넣겠다고 농담할 때
+- 믹서기·강판 같은 주방 도구를 쓰기 직전 호흡을 넣을 때
+- 2000년대 개그콘서트 추억을 떠올리며 장난칠 때
+use_when_en:
+- Pulling out a radish in a cooking vlog or home-meal clip
+- Joking that you're ready to grind through an exam or project
+- Right before firing up a blender or grater in a kitchen video
+- Callback joking about classic 2000s Gag Concert comedy
+avoid:
+- 실제로 앞니로 단단한 음식을 깨무는 위험한 따라 하기
+- 방송 화면을 광고·유료 콘텐츠에 허락 없이 쓰기
+avoid_en:
+- Dangerous stunts actually biting hard objects with front teeth
+- Using the broadcast clip in ads or paid content without permission
+swap:
+  keep:
+  - 진지한 더빙 말투
+  - 외마디 요청 리듬
+  change:
+  - 앞니로 갈아 버릴 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 2초 남짓 짧게 잘라 원래 소리 그대로 넣고, 바로 다음 컷에 무나 강판을 보여 준다.
+  example:
+    situation: 자취방에서 깍두기 담그려고 무를 꺼낼 때
+    text: 무를 주세요~!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 지상파 방송 장면이라 저작권은 KBS에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박준형
+  - 정종철
+  - 이승환
+  works:
+  - 개그콘서트
+  situations:
+  - 요리
+  - 요청
+  - 과장
+  - 추억
+  see:
+  - 빨간 조끼
+  - 개그 무대
+  - 남자 셋
+  topic:
+  - 코미디
+  - 말투·대사
+  - 음식
+  from:
+  - 개그콘서트
+  - 갈갈이 삼형제
+  find:
+  - 앞니로 무 가는 개그맨
+  - 갈갈이 유행어
+  - 무를 갈아주세요
+  - 개콘 빨간 조끼 무

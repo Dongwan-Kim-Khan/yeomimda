@@ -1,0 +1,113 @@
+id: tan-naemsae
+name:
+  ko: 어디서 타는 냄새 안 나요?
+  en: Don't you smell something burning? (Phoenix)
+aliases:
+- 뭐 타는 냄새 안 나요?
+- 내 마음이 지금 불타고 있잖아요
+kind: scene
+origin:
+  region: kr
+  source: 불새 (MBC 드라마)
+  year: 2004
+  who: 서정민(에릭 분)
+  line: 어디서 타는 냄새 안 나요? 내 마음이 지금 불타고 있잖아요.
+  look: 줄무늬 니트를 입은 서정민(에릭)이 타는 냄새를 묻자 이지은(이은주)이 킁킁거리고, 서정민이 웃으며 답하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%B6%88%EC%83%88(2004%EB%85%84%20%EB%93%9C%EB%9D%BC%EB%A7%88)
+  src2: https://www.entermedia.co.kr/news/articleView.html?idxno=22565
+fetch:
+  query:
+  - 불새 에릭 뭐 타는 냄새
+  - 어디서 타는 냄새 안 나요
+  urls:
+  - url: https://www.youtube.com/watch?v=fg1S9yK6CE8
+    start: '0:05.0'
+    end: '0:12.2'
+    note: MBCdrama — 서정민(에릭)이 이지은(이은주)에게 '뭐 타는 냄새 안 나요? 내 마음이 지금 불타고 있잖아요.'라고 말하는 장면
+  local: null
+meaning: 오글거리는 직진 고백 멘트의 대표 예시
+explain: MBC 드라마 〈불새〉에서 서정민(에릭)이 이지은(이은주)에게 한 대사다. 타는 냄새를 묻고는 "내 마음이 지금 불타고 있잖아요"라고 잇는다. '어디서 타는 냄새 안 나요?'로도 알려져
+  있다. 일부러 오글거리는 멘트를 던질 때 쓴다.
+meaning_en: A famously cheesy pickup line from the 2004 K-drama Phoenix ('My heart is burning right now'), used
+  ironically for cringey flirting or intense passion.
+emotion:
+- 느끼함
+- 오글거림
+- 장난
+- 설렘
+use_when:
+- 연인이나 썸남·썸녀에게 일부러 오글거리는 장난을 칠 때
+- 친구가 소개팅 멘트 연습을 해달라고 할 때
+- 에어프라이어나 가스레인지 옆에서 실제로 뭔가 탈 때 말장난으로
+- 마감이 코앞이라 열정적으로 밤샘 작업을 시작할 때
+- 친구들이 너무 뻔한 플러팅을 해서 놀리고 싶을 때
+use_when_en:
+- When playfully dropping a cheesy line to your partner or crush
+- When teasing a friend practicing pickup lines before a blind date
+- When making a pun while something is actually burning in the kitchen
+- When dramatically announcing an all-nighter before a deadline
+- When mocking a friend's painfully obvious flirting
+avoid:
+- 실제 화재 사고나 인명 피해가 있는 영상
+- 상업 광고나 공모전에 드라마 원본 영상 그대로 쓰기
+avoid_en:
+- Videos about real fires or casualties
+- Using the raw broadcast clip in commercial ads or contests
+swap:
+  keep:
+  - 킁킁대며 시선을 고정하는 흐름
+  - 타는 냄새 → 불타고 있잖아요 반전
+  change:
+  - 불타는 대상(마음 대신 통장, 과제, 의욕 등)
+edit:
+  layout: hero
+  sec: 7.0
+  audio: original
+  note: 7.2초쯤. 0:05~0:08의 질문과 0:09.8~0:12.2의 대답 사이 2초가 어색하면 붙여 4.5초로 줄인다.
+  example:
+    situation: 과제 제출 3시간 전 갑자기 의욕이 폭발했을 때
+    text: 어디서 타는 냄새 안 나요? 내 집중력이 지금 불타고 있잖아요.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 에릭
+  - 이은주
+  works:
+  - 불새
+  situations:
+  - 플러팅
+  - 장난
+  - 열정
+  - 오글거림
+  see:
+  - 줄무늬 니트
+  - 남녀 대화
+  - 실내
+  - 미소
+  topic:
+  - 드라마
+  - 말투·대사
+  - 연애
+  from:
+  - 불새
+  find:
+  - 에릭 오글거리는 명대사
+  - 내 마음이 불타고 있잖아요
+  - 느끼한 고백 멘트 드라마
+  - 뭐 타는 냄새 안 나요
+  - 불새에릭

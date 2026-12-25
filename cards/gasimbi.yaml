@@ -1,0 +1,109 @@
+id: gasimbi
+name:
+  ko: 가심비
+  en: Ga-sim-bi (Value for emotional satisfaction)
+aliases:
+- 가격 대비 마음의 만족
+- 가격 대비 심리적 만족
+kind: line
+origin:
+  region: kr
+  source: 2018년 소비 트렌드 신조어
+  year: 2018
+  who: null
+  line: 가심비
+  look: 숫자 성능 대신 내 마음이 만족하는지를 따지는 소비 기준
+  verified: web
+  src: https://namu.wiki/w/%EA%B0%80%EC%8B%AC%EB%B9%84
+  src2: https://digitalchosun.dizzo.com/site/data/html_dir/2019/04/01/2019040180182.html
+fetch:
+  query:
+  - 가심비 뜻
+  - 가심비 가성비 차이
+  urls: []
+  local: null
+meaning: 가격 대비 심리적 만족감을 따지는 소비 기준
+explain: 가격 대비 성능을 따지는 ‘가성비’의 ‘성’을 마음 심(心)으로 바꾼 신조어다. 2018년 무렵 주요 소비 키워드로 떠올랐다. 값이 조금 비싸거나 실용성이 낮아도 예쁜 소품, 취향에 맞는
+  경험처럼 내 기분이 확실히 좋아지는 선택을 설명할 때 쓴다.
+meaning_en: A twist on 'ga-seong-bi' (value for money) replacing performance with heart/mind, meaning spending for
+  emotional satisfaction even when it isn't the cheapest.
+emotion:
+- 만족
+- 취향
+- 합리화
+use_when:
+- 실용성은 없지만 책상에 놓으니 기분 좋은 캐릭터 굿즈를 샀을 때
+- 저렴한 숙소 대신 전망 좋은 방을 골라 하루를 잘 쉬었을 때
+- 조금 비싸도 디자인이 마음에 드는 텀블러를 고집했을 때
+- 수치 비교는 졌지만 쓰고 나서 스트레스가 풀린 소비를 변호할 때
+use_when_en:
+- When buying cute desk merch that isn't practical but makes you smile
+- When paying extra for a room with a great view to truly unwind
+- When picking a pricier tumbler purely because you love the design
+- When defending a purchase that loses on specs but lifts your mood
+avoid:
+- 감당 못 할 충동구매나 빚을 부추기는 광고 문구
+- 필수품 안전·성능 검증을 감성만으로 덮으려는 비교
+avoid_en:
+- Ads pushing reckless impulse spending or debt
+- Comparisons glossing over safety or basic specs with feelings alone
+swap:
+  keep:
+  - 가성비와의 대비 구조
+  change:
+  - 만족감을 준 구매 품목이나 경험
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 가성비와 나란히 두고 가격·만족도 별점을 띄워 주면 비교가 한눈에 들어온다.
+  example:
+    situation: 가격표 보고 망설이다가도 결국 마음에 든 컵을 사 온 뒤 변명할 때
+    text: 가성비는 별로지만 가심비는 100점이다
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 경제·쇼핑 분야에서 널리 쓰이는 말이라 리뷰나 안내 글에 자연스럽게 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 쇼핑
+  - 소비 합리화
+  - 취향
+  - 리뷰
+  see:
+  - 영수증
+  - 소품
+  - 비교 자막
+  topic:
+  - 줄임말·신조어
+  - 경제·주식
+  - 쇼핑
+  - 돈
+  - 비교·대결
+  from:
+  - 소비 트렌드
+  find:
+  - 가격 대비 마음 만족 신조어
+  - 가성비 대신 기분 따지는 소비 말
+  - 비싸도 내 만족이면 사는 용어
+  - 예쁜 쓰레기 살 때 붙이는 말
+  - 나심비의 바탕이 된 소비 키워드
+variants:
+- text: 나심비
+  note: 가심비에서 더 나아가, 내 만족을 위해서라면 비싼 것에도 돈을 아끼지 않는 소비
+  src: https://digitalchosun.dizzo.com/site/data/html_dir/2019/04/01/2019040180182.html
+  text_en: Na-sim-bi (my own emotional value)
+  note_en: 'Goes a step further than ga-sim-bi: spending freely, even on pricey items, for one''s own satisfaction'

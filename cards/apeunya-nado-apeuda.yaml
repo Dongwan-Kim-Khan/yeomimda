@@ -1,0 +1,115 @@
+id: apeunya-nado-apeuda
+name:
+  ko: 아프냐, 나도 아프다
+  en: Does it hurt? It hurts me too (Damo)
+aliases:
+- 너도 아프냐 나도 아프다
+- 다모 아프냐 나도 아프다
+kind: scene
+origin:
+  region: kr
+  source: 다모 (MBC 드라마) 1화
+  year: 2003
+  who: 황보윤(이서진 분)
+  line: 아프냐? 나도 아프다.
+  look: 밤에 매화꽃 아래서 상처 입은 채옥(하지원)을 보며 담담하게 말하는 황보윤(이서진)의 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%EB%8B%A4%EB%AA%A8(%EB%93%9C%EB%9D%BC%EB%A7%88)
+  src2: https://www.hani.co.kr/arti/culture/entertainment/1011336.html
+fetch:
+  query:
+  - 다모 아프냐 나도 아프다
+  - 아프냐 나도 아프다 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=wVkv2DaRp68
+    start: '0:15.5'
+    end: '0:24.4'
+    note: MBCdrama — 매화꽃 아래 다친 채옥(하지원)에게 황보윤(이서진)이 '아프냐? 나도 아프다.'라고 말하는 장면
+  local: null
+meaning: 남의 아픔에 함께 아파한다고 말하는 사극 명대사
+explain: MBC 드라마 〈다모〉 1화에서 황보윤(이서진)이 다친 채옥(하지원)을 걱정하며 담담하게 건넨 말이다. 원래는 진지한 장면이지만 지금은 주로 느끼하게 패러디한다. 남의 작은 불행에 과장되게
+  함께 아파하는 척할 때 쓴다.
+meaning_en: A line from the 2003 K-drama Damo, now often parodied to exaggerate shared pain over minor troubles.
+emotion:
+- 애틋함
+- 느끼함
+- 과장
+- 공감
+use_when:
+- 친구가 컵라면을 엎지르며 울상 지을 때
+- 동료가 야근 걸렸다고 한탄하는데 나도 같이 걸렸을 때
+- 연인이 떡볶이 먹고 매워서 괴로워할 때
+- 게임에서 팀원이 먼저 떨어지고 나도 바로 죽었을 때
+- 시험 망친 친구와 나란히 성적표를 확인했을 때
+use_when_en:
+- When a friend spills their instant noodles and looks devastated
+- When a coworker complains about overtime and you're stuck too
+- When your partner is struggling with overly spicy food
+- When a teammate gets knocked out right before you do
+- When you and a friend both bomb the same exam
+avoid:
+- 실제로 크게 다치거나 병에 걸린 사람 앞
+- 진짜 사고·추모 관련 영상
+- 상업 광고나 공모전에 드라마 원본 영상 그대로 쓰기
+avoid_en:
+- In front of someone who is seriously hurt or ill
+- Videos about real accidents or memorials
+- Using the raw broadcast clip in commercial ads or contests
+swap:
+  keep:
+  - 담담하고 낮은 목소리 톤
+  - 아프냐 / 나도 아프다 대칭 구조
+  change:
+  - 아픈 이유나 대상(통장, 지갑, 무릎 등)
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 9초쯤으로 중간 공백이 길다. 앞뒤 0:15.5~0:17.2와 0:22.8~0:24.4만 붙이면 3초 남짓으로 짧게 쓸 수 있다.
+  example:
+    situation: 친구와 함께 주식 계좌가 파랗게 변했을 때
+    text: 아프냐? 나도 아프다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이서진
+  - 하지원
+  works:
+  - 다모
+  situations:
+  - 위로
+  - 공감
+  - 과장
+  - 장난
+  see:
+  - 밤
+  - 한복
+  - 매화꽃
+  - 남녀 클로즈업
+  - 상처
+  topic:
+  - 드라마
+  - 말투·대사
+  - 연애
+  from:
+  - 다모
+  find:
+  - 이서진 사극 명대사
+  - 하지원 어깨 상처 사극
+  - 느끼한 위로 대사
+  - 다모 1화 매화나무
+  - 너도 아프냐 나도 아프다

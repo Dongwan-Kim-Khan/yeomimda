@@ -1,0 +1,127 @@
+id: sarang-byeon
+name:
+  ko: 어떻게 사랑이 변하니
+  en: How can love change?
+aliases:
+- 사랑이 변하니
+- 사랑이 어떻게 변하니
+- 봄날은 간다 유지태
+kind: line
+origin:
+  region: kr
+  source: 봄날은 간다 (영화)
+  year: 2001
+  who: 이상우(유지태)
+  line: 어떻게 사랑이 변하니?
+  look: 건물 앞 길가에서 연인이 마주 서 있다가 남자가 고개를 떨구며 되묻는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%B4%84%EB%82%A0%EC%9D%80%20%EA%B0%84%EB%8B%A4(%EC%98%81%ED%99%94)
+  src2: https://www.wikitree.co.kr/articles/1003501
+fetch:
+  query:
+  - 봄날은 간다 어떻게 사랑이 변하니
+  urls:
+  - url: https://www.youtube.com/watch?v=Xoe28q8Qrug
+    start: '0:00.5'
+    end: '0:04.5'
+    note: JTBC Entertainment(공식) — JTBC 방구석1열 9회 중 영화 '봄날은 간다'(2001) 원본 명장면 풀스크린 인용. 상우(유지태)가 은수(이영애)에게 말하며 자막 "어떻게
+      사랑이 변하니?"가 뜨는 장면
+  local: null
+meaning: 변심에 대한 원망
+explain: 영화 〈봄날은 간다〉에서 상우가 한 대사로, 변해 버린 마음에 대한 원망. 단골집 맛이나 친구 사이가 달라졌을 때 한탄하며 쓴다.
+meaning_en: '"How can love change?" — resentment at someone''s change of heart.'
+emotion:
+- 허탈
+- 서운
+use_when:
+- 변해버린 것에 한탄
+- 매일 가던 단골집이 갑자기 맛이 변했을 때
+- 좋아하던 가수의 스타일이 확 달라졌을 때
+- 가장 친했던 친구와 점점 연락이 뜸해질 때
+use_when_en:
+- Lamenting something that changed
+- When your regular spot's flavor changes suddenly
+- When your favorite singer's style changes completely
+- When you drift apart from your closest friend
+avoid:
+- 진짜 이별·배신 피해자를 놀리는 쪽으로 쓰기
+- 영화 장면을 길게 쓰기(저작권)
+- 대사를 바꿔 쓰기
+avoid_en:
+- Making fun of real victims of a breakup or betrayal
+- Using a long piece of the movie scene (copyright)
+- Changing the line
+swap:
+  keep:
+  - 대사
+  change:
+  - 사랑→대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 변해버린 것(메뉴·가격 등)을 한탄하는 컷에 대사 그대로 얹는다. 무음.
+  example:
+    situation: 단골 분식집 가격 인상
+    text: 어떻게 떡볶이가 변하니?
+    situation_en: My regular snack shop raised prices
+    text_en: How can tteokbokki change?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 이상우(유지태)
+  - 한은수(이영애)
+  works:
+  - 봄날은 간다(2001)
+  situations:
+  - 이별
+  - 변심
+  - 원망
+  - 연애
+  - 헤어짐
+  - 미련
+  - 배신감
+  - 사랑이 식음
+  see:
+  - 커플
+  topic:
+  - 영화
+  - 연애
+  - 말투·대사
+  from:
+  - 봄날은 간다
+  find:
+  - 이별 영화 대사
+  - 변심 원망
+  - 헤어진 연인
+  - 마음 변한 사람
+  - 사랑 끝났을 때
+  - 옛 연인에게 하는 말
+  - 영화 이별 장면
+  - 유지태 이별 장면
+  - 고개 숙이고 되묻는 남자
+  - 단골집 맛이 변했을 때
+variants:
+- text: 어떻게 사랑이 변하니...?
+  note: 표기(말줄임표). 이어 은수가 '헤어져'라고 답함
+  src: https://namu.wiki/w/%EB%B4%84%EB%82%A0%EC%9D%80%20%EA%B0%84%EB%8B%A4(%EC%98%81%ED%99%94)
+  use: false
+- text: (삼촌섭섭)어떻게 최애가 변하니...😂
+  note: '디시 TV조선 갤에 올라온 유튜브 영상 목차 제목(2026-12): ''사랑'' 자리를 ''최애''로 바꿈'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=tvchosun2&no=353629
+  text_en: (Uncle is hurt) How can your fave change...😂
+  note_en: YouTube chapter title posted on DC; 'love' → 'fave'

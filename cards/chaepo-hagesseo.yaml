@@ -1,0 +1,132 @@
+id: chaepo-hagesseo
+name:
+  ko: 체포하겠어
+  en: null
+aliases:
+- 취뽀하겠어
+- 최초합하겠어
+kind: format
+origin:
+  region: kr
+  source: 아일릿 신곡 '체포하겠어' 공식 인스타 응원 영상
+  year: 2026
+  who: 아일릿
+  line: 취뽀하겠어 / 최초합하겠어(공식 영상 변형)
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%eb%82%98-%ec%99%9c-%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c%ea%b0%80-%ec%98%81%ec%9b%90%ed%95%a0-%ea%b1%b0-%ea%b0%99%ec%a7%80-2026%eb%85%84-10%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8/
+fetch:
+  query:
+  - 아일릿 체포하겠어 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=V2V9-9VhYJo
+    start: '1:09.8'
+    end: '1:22.0'
+    note: HYBE LABELS(공식) — 하이브 공식 'ILLIT (아일릿) 체포하겠어 (You’re Under Arrest) Official MV'.
+  - url: https://youtu.be/V2V9-9VhYJo
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 바라는 일을 '~하겠어'로 줄줄이 다짐하는 말
+explain: 2026년 10월 아일릿이 신곡 '체포하겠어'를 내고 공식 계정에 '취뽀하겠어', '최초합하겠어'처럼 바꿔 응원하는 영상을 올리며 퍼졌다. 부정적인 말을 늘어놓는 변형도 있다. 시험이나
+  새해를 앞두고 포부를 외칠 때 쓴다.
+meaning_en: Chaining resolutions in the form 'I will ___!'
+emotion:
+- 다짐
+- 응원
+- 장난
+use_when:
+- 자기소개서를 내기 직전에 합격을 외칠 때
+- 운전면허 시험장에 들어가며 주먹을 쥘 때
+- 1월 1일에 올해 목표를 단톡방에 늘어놓을 때
+- 콘서트 예매 창이 열리기 1분 전에 손을 풀 때
+use_when_en:
+- When you shout 'hired' right before submitting an application
+- When you clench your fist walking into the driving test
+- When you list your yearly goals in the group chat on January 1
+- When you warm up your fingers a minute before ticketing opens
+avoid:
+- 부정적 다짐을 진지한 목표처럼 쓰기
+- 곡 가사를 자막으로 옮기기
+- '''~하겠어'' 문형 없이 일반 목표 나열'
+avoid_en:
+- Writing negative resolutions as if they were serious goals
+- Copying the song lyrics into captions
+- Listing ordinary goals without the 'I will ~' pattern
+swap:
+  keep:
+  - ~하겠어
+  change:
+  - 다짐 내용
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 전체 화면 4초. 새해·시험 다짐 자막을 '~하겠어' 문형으로 한 박에 한 줄씩. 곡 소리는 쓰지 않거나 인스타 앱 오디오만.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-10
+risk:
+  level: mid
+  note: 문구는 안전하지만 곡 소리는 음원이라 저작권이 있어요. 가사를 길게 옮겨 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 아일릿(ILLIT)
+  works:
+  - 체포하겠어(You're Under Arrest, 아일릿 신곡)
+  situations:
+  - 취업
+  - 입시
+  - 다짐
+  - 응원
+  - 긍정
+  - 성공
+  - 새해
+  - 합격
+  see:
+  - 경찰
+  - 수갑
+  topic:
+  - 아이돌
+  - 노래
+  - 시험
+  - 줄임말·신조어
+  from:
+  - 아일릿
+  find:
+  - 취업 하겠다는 다짐
+  - 긍정 다짐 나열
+  - 합격하겠어
+  - 하겠어 문구
+  - 취뽀 선언
+  - ~하겠어 유행
+variants:
+- text: 취뽀하겠어
+  note: 아일릿 공식 인스타그램 응원 영상의 말 바꿈
+  src: https://gogumafarm.kr/%eb%82%98-%ec%99%9c-%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c%ea%b0%80-%ec%98%81%ec%9b%90%ed%95%a0-%ea%b1%b0-%ea%b0%99%ec%a7%80-2026%eb%85%84-10%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8/
+  best: true
+  text_en: 취뽀하겠어 (I'm gonna land a job)
+  note_en: Wording swap from ILLIT's official Instagram cheer video
+- text: 최초합하겠어
+  note: 아일릿 공식 인스타그램 응원 영상의 말 바꿈
+  src: https://gogumafarm.kr/%eb%82%98-%ec%99%9c-%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c%ea%b0%80-%ec%98%81%ec%9b%90%ed%95%a0-%ea%b1%b0-%ea%b0%99%ec%a7%80-2026%eb%85%84-10%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8/
+  text_en: 최초합하겠어 (I'll get in on the first round)
+  note_en: Wording swap in ILLIT's official Instagram cheer video
+- text: 체포하겠어 취뽀하겠어 성공하겠어 대박나겠어 쟁취하겠어 행복하겠어
+  note: 긍정적 다짐을 줄줄이 나열한 X 게시글(1.7만 회 이상 공유); 반대로 부정적인 말을 나열한 버전도 있다고 함
+  src: https://gogumafarm.kr/%eb%82%98-%ec%99%9c-%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c%ea%b0%80-%ec%98%81%ec%9b%90%ed%95%a0-%ea%b1%b0-%ea%b0%99%ec%a7%80-2026%eb%85%84-10%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8/
+  text_en: I'll arrest it, I'll land a job, I'll succeed, I'll hit it big, I'll win it, I'll be happy
+  note_en: X post listing resolutions (17K+ shares); negative version too
+- text: 짜뽀하겟서
+  note: 위버스 ILLIT 커뮤니티 글(민주) 제목
+  src: https://weverse.io/illit/artist/3-243756420
+  use: false

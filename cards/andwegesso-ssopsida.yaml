@@ -1,0 +1,131 @@
+id: andwegesso-ssopsida
+name:
+  ko: 안 되겠소, 쏩시다!
+  en: No Choice, Let's Shoot!
+aliases:
+- 상하이 조 쏩시다
+- 안되겠소 쏩시다
+- 상하이 조 총격
+kind: scene
+origin:
+  source: 야인시대 (SBS) 제64화
+  year: 2003
+  who: 상하이 조 (조상기)
+  line: 안 되겠소, 쏩시다!
+  look: 중절모를 쓴 상하이 조가 급박한 표정으로 권총을 꺼내 겨누고 연속 발포하는 4:3 시대극 장면.
+  verified: checked
+  src: https://namu.wiki/w/%EC%83%81%ED%95%98%EC%9D%B4%20%EC%A1%B0(%EC%95%BC%EC%9D%B8%EC%8B%9C%EB%8C%80)
+  src2: https://www.youtube.com/watch?v=DVIXnqt_9co
+fetch:
+  query:
+  - 야인시대 상하이조 안되겠소 쏩시다
+  - 야인시대 Ep.64 상하이조
+  urls:
+  - url: https://www.youtube.com/watch?v=iS5UXEjFSOM
+    start: '0:00.5'
+    end: '0:09.5'
+    note: frames / high
+  local: null
+meaning: 말로 안 되겠다 싶어 바로 강수를 두는 대사
+explain: SBS 드라마 〈야인시대〉 64화에서 중절모를 쓴 상하이 조가 달아나는 심영을 보고 외치며 총을 쏘는 장면이다. 야인시대 합성물의 단골 소재가 됐다. 설득이고 뭐고 접어 두고 곧장 센
+  방법으로 넘어갈 때 장난스럽게 쓴다.
+meaning_en: '''This won''t do - let''s shoot!'' Giving up on talking and jumping to drastic action.'
+emotion:
+- 분노
+- 결단
+- 과격
+- 코믹
+use_when:
+- 알람을 다섯 번 끄는 룸메이트의 이불을 확 걷어 버릴 때
+- 메뉴를 30분째 못 정해서 그냥 아무거나 시켜 버릴 때
+- 안 읽씹 하는 조원에게 결국 전화를 걸 때
+- 벌레를 지켜보다가 참지 못하고 살충제를 통째로 뿌릴 때
+use_when_en:
+- When you yank the blanket off a roommate who snoozed five alarms
+- When nobody can pick a menu after 30 minutes and you just order
+- When you finally phone the teammate who ignores every message
+- When you stop watching the bug and empty the whole spray can
+avoid:
+- 실제 총기 사고·폭행 사건 관련 게시물
+- 플랫폼 폭력성 필터에 걸릴 수 있는 진지한 맥락
+avoid_en:
+- Posts about real shootings or assaults
+- Serious contexts that may trip a platform's violence filter
+swap:
+  keep:
+  - '''안 되겠소, 쏩시다!'' 원문 톤'
+  - 권총 겨누는 결연한 표정
+  change:
+  - 쏘는 대상을 코딩 버그·과제·구독료 등으로 치환
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 말로 설득하는 컷을 두 번 보여 준 뒤 이 대사를 원음으로 틀고 다음 컷에서 바로 결단을 보여 준다.
+  example:
+    situation: AI한테 같은 에러 5번 고쳐 달랬는데 또 터졌을 때
+    text: 안 되겠소, 쏩시다! (새 채팅 열기)
+    situation_en: AI 'fixed' the same error 5 times; it broke again
+    text_en: 안 되겠소, 쏩시다! (No use, let's shoot!) (opens a new chat)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: SBS 드라마 영상이라 저작권은 방송사에 있어요. 총기 장면은 유머 맥락에서만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 조상기
+  - 상하이 조
+  - 심영
+  works:
+  - 야인시대
+  - 심영물
+  situations:
+  - 인내심한계
+  - 극단적결단
+  - 참다폭발
+  - 말로안통함
+  - 즉각응징
+  see:
+  - 총
+  - 중절모
+  - 남자
+  topic:
+  - 드라마
+  - 말투·대사
+  - 코미디
+  from:
+  - 야인시대
+  find:
+  - 총 꺼내 쏘는 장면
+  - 참다가 폭발
+  - 극단적 결단
+  - 시대극 총격
+  - 말로 안 되면 쏘자
+  - 중절모 쓴 조폭
+variants:
+- text: '안되겠소, 쏩시다! #베이블레이드X'
+  note: '유튜브 쇼츠 제목: 팽이 대결 영상에 붙임'
+  src: https://www.youtube.com/shorts/utB0RrNdE24
+  best: true
+  text_en: '안되겠소, 쏩시다! (This won''t do, let''s shoot!) #BeybladeX'
+  note_en: YouTube Shorts title on a spinning-top battle video
+- text: 의사양반 안되겠소 쏩시다!
+  note: '유튜브 쇼츠 제목: 다른 야인시대 대사와 섞음'
+  src: https://www.youtube.com/shorts/yBDsshFSlOY
+  text_en: Doctor, 안되겠소 쏩시다 (this won't work, let's shoot)!
+  note_en: 'YouTube Shorts title: mixed with another Yainsidae line'
+- text: 안되겠소 쏩시다!)레식
+  note: '유튜브 쇼츠 제목: 레인보우 식스 게임 영상'
+  src: https://www.youtube.com/shorts/CQ5yBXNYrBc
+  text_en: 안되겠소 쏩시다 (This won't work, let's shoot)! — Rainbow Six Siege
+  note_en: 'YouTube Shorts title: Rainbow Six gameplay'

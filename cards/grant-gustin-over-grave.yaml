@@ -1,0 +1,141 @@
+id: grant-gustin-over-grave
+name:
+  ko: 무덤 앞 브이 인증샷
+  en: Grant Gustin Next To Oliver Queen's Grave
+aliases:
+- Grant Gustin over grave
+- 묘비 앞 브이 짤
+- 장례식장 셀카 밈
+kind: image
+origin:
+  region: global
+  source: Instagram 게시물 (Arrow 배우 Echo Kellum 업로드)
+  year: 2020
+  who: Grant Gustin (CW 드라마 플래시 배우)
+  line: null
+  look: 비석 옆에 쭈그려 앉아 해맑게 브이 포즈를 취하는 드라마 촬영 비하인드 사진.
+  verified: web
+  src: https://knowyourmeme.com/memes/grant-gustin-next-to-oliver-queens-grave
+  src2: https://imgflip.com/meme/221578498/Grant-Gustin-over-grave
+fetch:
+  query:
+  - Grant Gustin over grave template
+  - 무덤 앞 브이 짤
+  urls:
+  - url: https://imgflip.com/meme/221578498/Grant-Gustin-over-grave
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/3nx72a.png
+  page: https://imgflip.com/meme/221578498/Grant-Gustin-over-grave
+  file: cache/_templates/grant-gustin-over-grave.png
+  size:
+  - 500
+  - 475
+  blank: true
+  animated: false
+  boxes:
+  - name: 끝난·대체된 대상 (비석)
+    x: 0.14
+    y: 0.32
+    w: 0.23
+    h: 0.23
+    style: dark
+    align: center
+    valign: middle
+  - name: 옆에서 웃는 새 승자
+    x: 0.57
+    y: 0.56
+    w: 0.36
+    h: 0.24
+    style: outline
+    align: center
+    valign: middle
+  caption: null
+  note: 비석 글자가 지워진 imgflip 표준 빈 틀.
+meaning: 망하거나 끝난 것 옆에서 해맑게 브이하는 짤
+explain: 드라마 '애로우' 배우 에코 켈럼이 인스타그램에 올린 촬영 뒷사진이 원본으로, 한 배우가 소품 묘비 옆에 앉아 웃는다. 사라진 것 곁에서 얄밉게 승리를 뽐낼 때 쓴다.
+meaning_en: Smiling with a peace sign beside the grave of something that's over
+emotion:
+- 통쾌함
+- 블랙유머
+- 해맑음
+- 풍자
+use_when:
+- 종강 날 전공 교재 더미 옆에서 사진을 찍을 때
+- 퇴사한 알바의 악명 높은 유니폼을 반납할 때
+- 서비스가 끝난 옛 게임 옆에서 새 게임이 웃을 때
+- 해지한 헬스장 앞을 가벼운 마음으로 지날 때
+use_when_en:
+- When you pose by your textbooks on the last day of term
+- When you return the dreaded uniform of the job you quit
+- When a new game grins beside one that shut down
+- When you stroll past the gym you just cancelled
+avoid: []
+swap:
+  keep:
+  - 비석과 해맑은 브이 포즈의 아이러니한 대비
+  change:
+  - 비석 위(죽은/끝난 것)
+  - 사람 위(해맑게 승리·대체한 것)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 끝난 대상 이름을 묘비에 붙이고, 웃는 인물 옆에는 새로 온 쪽 이름을 붙여 2초 보여 준다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 배우가 촬영 비하인드로 올린 사진이고, 실제 묘가 아니라 드라마 소품 묘비예요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 무덤 앞에서 브이하는 짤 생각나
+  note: 디시 버튜버 갤 글 제목, 방송에서 캐릭터가 죽은 장면을 보고 이 짤을 떠올림
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kizunaai&no=10083564
+  best: true
+  text_en: Reminds me of the meme doing a V sign in front of a grave
+  note_en: DC VTuber gallery title; after a character died on stream
+- text: When the guy who stole your girl dies
+  note: r/memes 첫 바이럴 글 제목(3.9만 점)
+  src: https://knowyourmeme.com/memes/grant-gustin-next-to-oliver-queens-grave
+  note_en: r/memes first viral post title (39K points)
+- text: do any of y'all relate? — MY LIFE / ME
+  note: imgflip 대표 짤. 무덤=내 인생, 웃는 사람=나
+  src: https://imgflip.com/i/6j9449
+  note_en: 'imgflip top meme: grave=my life, smiling guy=me'
+- text: 대충 소전아이콘 무덤 앞에서 브이 하는 짤
+  note: 디시 소녀전선2 갤 글 제목, 서비스 종료한 게임들 무덤 앞에서 살아남은 게임이 브이 하는 합성
+  src: https://gall.dcinside.com/mgallery/board/view/?id=gfl2&no=6707447
+  text_en: 'Roughly: a pic of the Girls'' Frontline icon doing a V sign at a grave'
+  note_en: DC Inside game board title; survivor game at dead games' graves
+labels:
+  see:
+  - 남자
+  - 묘비
+  - 브이
+  - 무덤
+  topic:
+  - 드라마
+  - 영어권 밈
+  - 인터넷 문화
+  find:
+  - 무덤 앞에서 브이
+  - 묘비 옆 해맑은 남자
+  - 망한 걸 보며 웃기
+  - 블랙유머 사진
+  - 비석 옆 쭈그려 앉은
+  - 끝난 자리에서 승리
+  - 무덤 옆 인증샷
+  - 드라마 비하인드 사진

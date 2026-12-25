@@ -1,0 +1,126 @@
+id: eoreum-jeffp
+name:
+  ko: 얼음 (제프프)
+  en: Freeze (Jeffp)
+aliases:
+- 성기훈 얼음
+- 오징어 게임 뮤지컬 얼음
+- Hold (Seoung Gi-hun)
+- 제프프 얼음
+- 오징어 게임 얼음 노래
+kind: sound
+origin:
+  region: kr
+  source: 유튜버 제프프가 오징어 게임 시즌 2 성기훈 대사 '얼음'을 뮤지컬풍으로 리믹스(2025)
+  year: 2025
+  who: 제프프(유튜버)
+  line: 얼음
+  look: 오징어 게임 시즌2 장면에 뮤지컬·디즈니풍 연출을 입힌 영상
+  verified: checked
+  src: https://namu.wiki/w/%EC%96%BC%EC%9D%8C%28%EC%A0%9C%ED%94%84%ED%94%84%29
+fetch:
+  query:
+  - 성기훈 얼음 제프프
+  - 제프프 얼음 오징어 게임 뮤지컬
+  urls:
+  - url: https://www.youtube.com/watch?v=u_ziPVJyO1o
+    start: '0:04.0'
+    end: '0:07.5'
+    note: 제프프 [JFF](공식) — 제프프(원작자) 채널 '성기훈 - 얼음' 확인. 화면에 한글 자막이 구워져 있음(편집 시 자막 겹침 주의).
+  local: null
+meaning: 다 같이 멈춰야 하는 순간에 붙이는 리믹스 곡
+explain: 2025년 1월 유튜버 제프프가 〈오징어 게임〉 시즌2에서 성기훈이 외친 대사들에 곡을 붙여 뮤지컬풍으로 만든 노래다. 살벌한 장면과 신나는 분위기의 차이가 웃음을 준다. 모두가 그대로
+  굳어야 할 때 쓴다.
+meaning_en: A musical-style remix of Gi-hun shouting 'Freeze!' from Squid Game, used when everyone must stop dead.
+emotion:
+- 웃김
+- 긴장 반전
+use_when:
+- 조별 과제 뒷담을 하는데 그 조원이 강의실에 들어올 때
+- 사무실에서 춤추다 팀장 발소리가 들릴 때
+- 자는 고양이 옆을 지나다 마룻바닥이 삐걱거릴 때
+- 게임 중 방문 손잡이가 돌아가는 걸 봤을 때
+use_when_en:
+- When the teammate you're gossiping about walks in
+- When you hear the boss coming while dancing at your desk
+- When the floor creaks next to the sleeping cat
+- When the door handle turns mid-game
+avoid:
+- 실제 사고·재난·진짜 위험 상황에 붙이기(원작은 서바이벌 사망 장면)
+- 시즌2 스포일러를 설명하며 쓰기
+- 드라마 장면이나 유튜버 곡을 공모전·광고 영상에 그대로 쓰기(저작권)
+avoid_en:
+- Real accidents, disasters or danger (the source is a survival death scene)
+- Using it while explaining season 2 spoilers
+- Contest entries or paid ads (drama and YouTuber song copyright)
+swap:
+  keep:
+  - '''얼음'' 외침과 멜로디'
+  change:
+  - 멈추는 상황 자막
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 모두가 멈추는 컷에서 '얼음' 외침이 닿게 시작점을 맞추고, 화면은 얼어붙은 내 컷으로.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 오징어 게임 장면과 유튜버가 만든 곡에 저작권이 있고, 시즌 2 내용이 스포일러가 될 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 제프프
+  - 성기훈(이정재)
+  - 황동혁(작사)
+  works:
+  - 오징어 게임 시즌 2
+  - 무궁화 꽃이 피었습니다 장면
+  situations:
+  - 멈춰
+  - 움직이지 마
+  - 긴장 풀기
+  - 뮤지컬풍
+  - 신나는 반전
+  - 오징어 게임
+  see:
+  - 오징어게임
+  - 운동장
+  - 뮤지컬
+  topic:
+  - 드라마
+  - 노래
+  - 인터넷 문화
+  from:
+  - 오징어게임
+  - 오징어 게임
+  - 넷플릭스
+  find:
+  - 갑자기 멈춰
+  - 뮤지컬로 바꾼 장면
+  - 살벌한 장면 밝은 노래
+  - 정지하라는 노래
+  - 디즈니풍 리믹스
+  - 무궁화 꽃이 피었습니다
+  - 멈추라고 외치는 곡
+  - 희망찬 노래 오징어게임
+variants:
+- text: Seoung Gi-hun - Hold (English ver.)
+  note: 영어 더빙 영상으로 만든 파생작. 'Freeze'가 아니라 'Hold'로 번역됨
+  src: https://namu.wiki/w/%EC%96%BC%EC%9D%8C%28%EC%A0%9C%ED%94%84%ED%94%84%29
+  use: false
+- text: 한 곡 더! 한 곡 더!
+  note: 넷플릭스 코리아 유튜브 채널이 원곡 영상에 단 댓글
+  src: https://namu.wiki/w/%EC%96%BC%EC%9D%8C%28%EC%A0%9C%ED%94%84%ED%94%84%29
+  best: true
+  text_en: One more song! One more song!
+  note_en: Netflix Korea's comment on the original song video

@@ -1,0 +1,109 @@
+id: neodo-ttokgatdeorago
+name:
+  ko: 사실 너도 똑같더라고
+  en: Turns Out You Were the Same
+aliases:
+- 김철수 씨 이야기
+- 이모 필터
+- emo 필터
+- 허회경 김철수
+kind: format
+origin:
+  region: kr
+  source: 허회경 〈김철수 씨 이야기〉
+  year: 2021
+  who: 허회경
+  line: 사실 너도 똑같더라고
+  look: 멀끔하고 밝은 모습으로 시작하다가 어둡고 번진 눈화장 필터가 씌워지며 표정이 확 바뀌는 숏폼 연출
+  verified: checked
+  src: https://namu.wiki/w/%ED%97%88%ED%9A%8C%EA%B2%BD
+  src2: https://maily.so/trendaword/posts/1do1wq60rx6
+fetch:
+  query:
+  - 허회경 김철수 씨 이야기
+  - 사실 너도 똑같더라고 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=DYWlPGV328c
+    start: '1:37.0'
+    end: '1:40.4'
+    note: 〈김철수 씨 이야기〉 라이브 클립 해당 구절
+  local: null
+meaning: 멀쩡한 척하다 어두운 속마음으로 확 바뀌는 연출
+explain: 허회경의 노래 〈김철수 씨 이야기〉(2021)의 한 소절을 쓰는 숏폼 유행이다. 2025년에 멀끔하고 밝게 시작했다가 '사실 너도 똑같더라고'에 맞춰 emo 필터로 확 바뀌는 영상이 퍼졌다.
+  겉과 속이 다른 마음을 웃기게 드러낼 때 쓴다.
+meaning_en: A short-form trend using a line from Heo Hoy-kyung's 2021 song 'Kim Cheolsu Story,' cutting suddenly
+  from a calm look to a dark emo filter to reveal a relatable inner meltdown.
+emotion:
+- 반전
+- 현타
+- 자조
+use_when:
+- 공부 잘 되는 척 도서관에 앉아 있다가 속으로 딴생각하는 반전을 찍을 때
+- 헬스장 거울샷 뒤에 침대에 누워 야식 시키는 본모습을 붙일 때
+- 소개팅에서 점잔 빼다 집에 와서 이불킥하는 모습을 대비시킬 때
+- 회사에서 웃으며 네 알겠습니다 한 뒤 화장실에서 영혼이 나간 얼굴을 보여 줄 때
+use_when_en:
+- When contrasting looking focused at the library with spacing out inside your head
+- When cutting from a gym mirror selfie to ordering late-night food in bed
+- When comparing acting composed on a date to kicking your blanket back home
+- When switching from a polite smile at work to a soulless face in the hallway
+avoid:
+- 실제 우울증이나 자해를 가볍게 희화화하는 연출
+- 원곡 음원을 상업 광고에 무단으로 얹는 것
+avoid_en:
+- Making light of real depression or self-harm
+- Using the song commercially without licensing
+swap:
+  keep:
+  - 밝은 전반부와 어두운 후반부의 급반전
+  - 흑백·번진 화장 등 어두운 필터 전환 타이밍
+  change:
+  - 겉모습과 숨긴 본모습의 대비 상황
+edit:
+  layout: full
+  sec: 3.5
+  audio: none
+  note: 앞 2초는 밝고 멀쩡하게, 해당 구절 첫 박자에 맞춰 필터와 표정을 한 번에 바꾼다.
+  example:
+    situation: 아침엔 미라클모닝 다짐하고 밤엔 쇼츠만 본 하루를 올릴 때
+    text: 사실 너도 똑같더라고
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-08
+risk:
+  level: high
+  note: 대중가요 음원이라 저작권은 원곡 측에 있어 플랫폼 내 공식 음원만 써야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 허회경
+  works:
+  - 김철수 씨 이야기
+  situations:
+  - 겉과 속
+  - 흑화
+  - 현타
+  - 반전
+  see:
+  - 흑백 전환
+  - 짙은 눈화장 필터
+  - 무표정
+  - 반전 컷
+  topic:
+  - 노래
+  - 유튜버·스트리머
+  - 표정 짤
+  from:
+  - 김철수 씨 이야기
+  find:
+  - 갑자기 흑화하는 필터 릴스
+  - 번진 눈화장 반전 노래
+  - 인디 노래 흑백 변신 밈
+  - 이모 필터 챌린지

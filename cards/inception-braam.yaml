@@ -1,0 +1,118 @@
+id: inception-braam
+name:
+  ko: 인셉션 브람
+  en: Inception BRAAM
+aliases:
+- BRAAAM
+- Inception horn
+- Bwam
+- 인셉션 효과음
+- Inception 뿌우웅
+- Inception trailer sound
+kind: sound
+origin:
+  region: global
+  source: 영화 〈인셉션〉(2010) 예고편으로 유명해진 묵직한 금관 소리
+  year: 2010
+  who: null
+  line: null
+  look: null
+  verified: local
+  src2: null
+  src: https://faroutmagazine.co.uk/the-secret-behind-the-bwam-sound-effect-in-christopher-nolans-inception/
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=G2jUhnCU9iA
+    start: '0:00.0'
+    end: '0:04.0'
+    note: '''INCEPTION BWOOOOOOOONNNNG'' 문구가 뜬 정지화면 영상. 0:00에 브람 저음이 시작해 4초 무렵까지 점점 작아짐.'
+meaning: 뿌우웅 — 거창한 영화 예고편 느낌(과장)
+explain: 영화 〈인셉션〉(2010) 예고편으로 유명해진 '뿌우웅' 하는 묵직한 금관 소리. 별것 아닌 일을 거창한 예고편처럼 소개할 때 효과음으로 쓴다.
+meaning_en: The 'BRAAM' sound — an epic movie-trailer feel (exaggerated).
+emotion:
+- 거창
+- 비장
+use_when:
+- 별것 아닌 걸 거창하게 소개
+- 편의점 도시락 개봉을 거창한 예고편처럼 소개할 때
+- 월요일 아침 알람을 영화 같은 위기로 표현할 때
+- 별것 아닌 발표 시작을 대단한 사건처럼 알릴 때
+use_when_en:
+- Introducing something trivial grandly
+- When you present opening a convenience store lunch like a movie trailer
+- When you frame a Monday alarm as a cinematic crisis
+- When you announce a minor presentation like a big event
+avoid:
+- 별것 아닌 걸 거창하게 소개하지 않고 진짜 진지한 장면에 쓰기
+- 학교·공모전 제출 영상(영화 소리라 저작권이 있음)
+- 볼륨을 크게 틀어 음악·말소리를 덮기
+avoid_en:
+- A truly serious scene (it's for hyping up something trivial)
+- School or contest videos (copyrighted film sound)
+- Playing it so loud it covers the music or speech
+swap:
+  keep:
+  - 원음
+  change: []
+edit:
+  layout: audio_only
+  sec: 2.0
+  audio: original
+  note: 릴스 전용(공모전·학교 제출 영상 금지). 효과음 크기 -12~-6dB, 폰 대역에서 들리는지 확인.
+  example:
+    situation: 성적 공개 버튼 누르기 직전
+    text: (뿌우웅)
+    situation_en: Right before pressing the 'view grades' button
+    text_en: (BRAAAM)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+risk:
+  level: mid
+  note: 영화 인셉션에 나온 소리라 저작권이 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 한스 짐머
+  - 크리스토퍼 놀란
+  - Zack Hemsey
+  - Mike Zarin
+  works:
+  - 인셉션(2010)
+  - Non, je ne regrette rien(Édith Piaf, 샘플 출처로 알려진 곡)
+  situations:
+  - 예고편
+  - 웅장함
+  - 과장
+  - 극적 등장
+  - 액션 영화
+  - 반전
+  - 긴장 고조
+  topic:
+  - 효과음
+  - 영화
+  from:
+  - 인셉션
+  find:
+  - 뿌우웅 소리
+  - 거창한 효과음
+  - 영화 예고편 소리
+  - 웅장한 저음
+  - 긴장감 소리
+  - 빰 하는 소리
+  - 인셉션 소리
+variants:
+- text: 예고편에 나오는 빠아아아아암 내가 안썼다고!!!!!
+  note: 루리웹 유머 게시판 글. 예고편마다 깔리는 그 소리를 '빠아아아아암'으로 적음
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/69799281
+  best: true
+  text_en: That BRAAAAAM in trailers, I'm telling you I didn't write it!!!!!
+  note_en: Ruliweb humor post; spells out the trailer sound

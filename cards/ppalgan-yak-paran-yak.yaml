@@ -1,0 +1,122 @@
+id: ppalgan-yak-paran-yak
+name:
+  ko: 빨간약 vs 파란약 (빨간약은 딸기맛)
+  en: Red pill or blue pill (red pill is strawberry flavored)
+aliases:
+- 빨간약 파란약
+- 빨간약은 딸기맛
+- 매트릭스 약 선택
+kind: format
+origin:
+  region: global
+  source: 영화 매트릭스 (빨간 알약·파란 알약 장면)
+  year: null
+  who: 모피어스 → 네오
+  line: null
+  look: '한 손에 파란 약, 한 손에 빨간 약을 내미는 구도. 둘 중 하나만 고르는 선택지 자막(나무위키: 두 알약을 내밀며 반대 답 중 하나를 고르게 하면 이 영화의 패러디).'
+  verified: web
+  src: https://namu.wiki/w/%EB%B9%A8%EA%B0%84%EC%95%BD%EC%9D%80%20%EB%94%B8%EA%B8%B0%EB%A7%9B
+  src2: https://economychosun.com/site/data/html_dir/2020/11/23/2020112300021.html
+fetch:
+  query:
+  - 빨간약 파란약 밈
+  - 빨간약은 딸기맛
+  - 매트릭스 빨간 약 줄까 파란 약 줄까
+  urls:
+  - url: https://www.youtube.com/watch?v=zE7PKRjrid4
+    start: null
+    end: null
+    note: Movieclips(공식) — Movieclips 공식 zE7PKRjrid4 161초 'Blue Pill or Red Pill - The Matrix (2/9) Movie CLIP (1999)
+      HD' — 매트릭스 알약 장면.
+  local: null
+meaning: 두 알약 중 하나를 고르는 선택 놀이
+explain: 영화 '매트릭스'에서 빨간 약은 진실, 파란 약은 지금의 삶을 뜻한다. 이 구도로 반대되는 두 선택지를 내밀고, 빨간 약을 딸기맛이라고 눙치는 변형도 있다. 둘 중 하나를 골라야 할 때
+  쓴다.
+meaning_en: Choosing one of two pills from The Matrix; a gag calls the red one strawberry-flavored
+emotion:
+- 선택
+- 긴장
+- 웃김
+use_when:
+- 휴학과 복학 사이에서 단톡방에 의견을 물을 때
+- 치킨이냐 피자냐를 비장하게 내밀 때
+- 통장 잔액을 확인할지 모른 척 살지 고를 때
+- 친구에게 스포일러를 들을지 말지 고르게 할 때
+use_when_en:
+- When you ask the chat whether to take a leave or go back
+- When you solemnly offer chicken or pizza
+- When you choose between checking your balance or living in denial
+- When you let a friend pick whether to hear the spoiler
+avoid:
+- 성별·정치 담론의 '빨간약' 뜻으로 오해될 문맥
+avoid_en:
+- Contexts where it could be read as the gender or political 'red pill'
+swap:
+  keep:
+  - 두 손에 두 알약 구도
+  - '''빨간약/파란약'' 이분 선택'
+  change:
+  - 각 알약의 선택지 문구
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 양손을 따로 클로즈업해 선택지를 하나씩 적고, 고르는 손이 닿는 순간 정지시킨다.
+  example:
+    situation: 시험 전날 밤의 선택
+    text: '파란약: 야식 먹고 자기 / 빨간약: 내일 시험 범위 보기'
+    situation_en: A choice the night before an exam
+    text_en: 'Blue pill: snack and sleep / Red pill: check tomorrow''s scope'
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면에는 저작권이 있어요. 직접 그린 알약 그림이나 자막은 안전해요. '빨간약'이 특정 주장을 뜻하기도 하니 맥락에 주의하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 네오
+  - 모피어스
+  works:
+  - 매트릭스
+  - 마음의소리
+  situations:
+  - 양자택일
+  - 진실
+  - 선택
+  - 반전
+  - 진로
+  see:
+  - 알약
+  - 빨간약
+  - 파란약
+  - 손
+  topic:
+  - 영화
+  - 비교·대결
+  from:
+  - 매트릭스
+  find:
+  - 두 개 중 하나 고르기
+  - 양자택일 약
+  - 알약 내미는 손
+  - 선택지 두 개
+  - 진실 vs 거짓
+  - 둘 중 뭘 고를래
+variants:
+- text: 빨간약은 딸기맛
+  note: 빨간약을 딸기맛 약으로 바꾸는 드립. 짤방·트윗·마음의소리에서 쓰임
+  src: https://namu.wiki/w/%EB%B9%A8%EA%B0%84%EC%95%BD%EC%9D%80%20%EB%94%B8%EA%B8%B0%EB%A7%9B
+  best: true
+  text_en: The red pill is strawberry-flavored
+  note_en: Gag used in memes, tweets and a webtoon

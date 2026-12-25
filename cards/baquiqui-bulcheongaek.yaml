@@ -1,0 +1,141 @@
+id: baquiqui-bulcheongaek
+name:
+  ko: 방송 도중 나타난 불청객 (바퀴퀴님)
+  en: Kane and the cockroach
+aliases:
+- 바퀴퀴님
+- 신원파악킬러 렛츠고
+- 방송 도중 나타난 불청객
+- 반제곱 방어부스터
+- 신원파악킬러
+kind: scene
+origin:
+  region: kr
+  source: 스트리머 케인 철권 7 방송 클립
+  year: 2019
+  who: 케인
+  line: 신원파악킬러 렛츠고 반제곱 방어부스터
+  look: 철권 7 방송 중 바퀴벌레를 발견하고 기겁하는 풀캠 얼굴 클립
+  verified: checked
+  src: https://namu.wiki/w/%EB%B0%A9%EC%86%A1%20%EB%8F%84%EC%A4%91%20%EB%82%98%ED%83%80%EB%82%9C%20%EB%B6%88%EC%B2%AD%EA%B0%9D
+  src2: null
+fetch:
+  query:
+  - 케인 바퀴벌레 방송
+  - 신원파악킬러 렛츠고 반제곱 방어부스터
+  urls:
+  - url: https://www.youtube.com/watch?v=Ws5VJ1Ig1EY
+    start: '0:21.5'
+    end: '0:27.0'
+    note: 케인 TV(공식) — 케인 본인 채널 '방송 도중 나타난 불청객 190506'(208초). 22초쯤 카메라를 문 쪽으로 돌리며 의미불명의 소리를 내는 장면.
+  local: null
+meaning: 방송 중 나타난 바퀴벌레에 기겁하는 장면
+explain: 2019년 5월 인터넷 방송인 케인이 철권 7 방송을 하다 집 안의 바퀴벌레를 보고 사색이 된 영상이다. 웬만한 공포 게임에도 끄떡없던 터라 더 화제였고 채팅에서는 벌레를 '바퀴퀴님'이라
+  불렀다. 뜻밖의 것이 튀어나와 소스라칠 때 쓴다.
+meaning_en: Streamer Kane's terrified reaction to a cockroach mid-stream, for when something jumps out at you.
+emotion:
+- 공포
+- 놀람
+- 웃김
+use_when:
+- 자려고 불을 껐는데 귓가에서 벌레 날갯소리가 날 때
+- 화장실 문을 열었더니 벽에 바퀴벌레가 붙어 있을 때
+- 화상 수업 중에 어깨 위로 거미가 내려왔을 때
+- 혼자 야간 알바를 하는데 창고에서 뭔가 후다닥 지나갈 때
+use_when_en:
+- When you turn off the light and hear wings by your ear
+- When you open the bathroom door to a roach on the wall
+- When a spider drops onto your shoulder during a video class
+- When something scurries past in the storeroom on a solo night shift
+avoid:
+- 벌레 영상·사진을 진짜로 크게 보여 줘서 혐오감 주기
+- 실제 스트리머를 조롱하는 느낌으로 쓰기
+- 스트리머 원본 얼굴·소리를 공모전·광고 영상에 그대로 쓰기(저작권)
+avoid_en:
+- Showing a real bug big on screen and grossing people out
+- Using it in a way that feels like mocking the real streamer
+- Using the streamer's real face or voice in contest entries or ads
+swap:
+  keep:
+  - 놀라 소리치는 풀캠 느낌
+  - 의미불명 외침
+  change:
+  - 놀라는 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초, 원음. 갑툭튀가 나오는 컷 직후 풀캠 반응을 붙이고, 놀라는 대상은 자막 한 줄로만 바꾼다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 스트리머 방송 클립이라 원본의 권리가 스트리머에게 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 케인
+  - 히나
+  works:
+  - 철권 7
+  - 착살단
+  situations:
+  - 바퀴벌레
+  - 기겁
+  - 놀람
+  - 방송 사고
+  - 벌레
+  - 공포
+  - 가난
+  - 깜짝
+  see:
+  - 바퀴벌레
+  - 놀란 얼굴
+  - 스트리머
+  - 벌레
+  topic:
+  - 유튜버·스트리머
+  - 게임
+  - 표정 짤
+  - 공포
+  from:
+  - 철권
+  find:
+  - 벌레 보고 기겁
+  - 방송 중 벌레 등장
+  - 소스라치게 놀람
+  - 바퀴벌레 놀란 얼굴
+  - 갑자기 나타난 벌레
+  - 방송하다 놀라는 모습
+variants:
+- text: 모국에 나타난 바퀴퀴님
+  note: 바퀴벌레 나온 다른 영상 제목에 '바퀴퀴님' 호칭을 붙임
+  src: https://www.youtube.com/watch?v=Rqx29NdeX_k
+  best: true
+  text_en: 바퀴퀴님 (Mr. Cockroach) shows up in the home country
+  note_en: '''Mr. Cockroach'' name put on another roach video title'
+- text: 신원파악킬러 렛츠고 반제곱 방어부스터
+  note: 카메라를 문 쪽으로 돌리며 낸 의미불명 소리가 이렇게 들린다는 댓글에서 시작
+  src: https://namu.wiki/w/%EB%B0%A9%EC%86%A1%20%EB%8F%84%EC%A4%91%20%EB%82%98%ED%83%80%EB%82%9C%20%EB%B6%88%EC%B2%AD%EA%B0%9D
+  use: false
+- text: 바퀴퀴님
+  note: 방송에 바퀴벌레·가난한 상황이 언급되면 채팅에 올라오는 말
+  src: https://namu.wiki/w/%EB%B0%A9%EC%86%A1%20%EB%8F%84%EC%A4%91%20%EB%82%98%ED%83%80%EB%82%9C%20%EB%B6%88%EC%B2%AD%EA%B0%9D
+  use: false
+- text: 바퀴퀴님의 저주를 받은 히나님
+  note: 다른 스트리머가 바퀴벌레를 만난 클립 제목
+  src: https://www.youtube.com/watch?v=FKnxCQVuPMI
+  text_en: Hina, cursed by 바퀴퀴님 (Mr. Cockroach)
+  note_en: 'Clip title: another streamer meets a cockroach'
+- text: 릴카 바퀴퀴님 반응
+  note: 다른 스트리머(릴카)의 바퀴벌레 반응 클립 제목
+  src: https://www.youtube.com/watch?v=nPqp5OJk1G0
+  text_en: Lilka's reaction to 바퀴퀴님 (Mr. Cockroach)
+  note_en: 'Clip title: another streamer (Lilka) reacting to a roach'

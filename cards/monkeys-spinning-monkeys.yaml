@@ -1,0 +1,121 @@
+id: monkeys-spinning-monkeys
+name:
+  ko: Monkeys Spinning Monkeys
+  en: Monkeys Spinning Monkeys
+aliases: []
+kind: sound
+origin:
+  region: global
+  source: Kevin MacLeod (incompetech)
+  year: null
+  who: Kevin MacLeod
+  line: null
+  look: null
+  verified: memory
+  src: https://www.opb.org/article/2024/09/25/how-a-catchy-tune-became-the-soundtrack-to-tiktok-s-silliest-videos/
+fetch:
+  query:
+  - Monkeys Spinning Monkeys Kevin MacLeod
+  urls:
+  - url: https://www.youtube.com/watch?v=LrM_Y39Gmhk
+    start: '0:00.0'
+    end: null
+    note: Kevin MacLeod 곡 전체(2:11). BGM이라 장면 시각은 없음. 사용 시 Kevin MacLeod CC BY 표기가 필요함(알려진 조건, 문서로는 미확인).
+  local: null
+meaning: 가벼운 코미디 BGM
+explain: Kevin MacLeod가 만든 가벼운 코미디풍 배경음악. 가볍게 쉬어 가는 컷이나 정신없는 브이로그, 빨리감기 장면에 깐다.
+meaning_en: Light comedy background music.
+emotion:
+- 가벼움
+- 장난
+use_when:
+- 가볍게 쉬어가는 컷 BGM
+- 정신없는 브이로그 컷
+- 룸메이트와 청소하며 가볍게 영상을 찍는 장면
+- 자취 일상 브이로그에서 장 보고 요리하는 장면
+- 분주한 아침 준비를 빨리감기로 보여 줄 때
+use_when_en:
+- BGM for a light breather shot
+- Chaotic vlog clips
+- A scene of filming a light clip while cleaning with a roommate
+- A scene of grocery shopping and cooking in a home vlog
+- When you show a hectic morning routine in fast-forward
+avoid:
+- 오래된 곡인데 새 곡처럼 소개하기
+- CC BY 표기 확인 없이 쓰기(출처 표기 필요)
+- 음량을 키워 말소리를 덮기
+avoid_en:
+- Presenting this old track as something fresh
+- Using it without checking the CC BY credit (attribution required)
+- Turning it up so it covers the speech
+swap:
+  keep:
+  - 밝은 분위기
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안쪽. 쉬어가는 컷 전환 박에 맞춰 낮게 깔고, 말소리와 겹치면 -20dB까지 낮춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: Kevin MacLeod 곡이라 쓸 때 만든 사람 이름을 같이 적어 주세요(CC BY). 오래 쓰인 곡이라 낡은 느낌이 나요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - Kevin MacLeod
+  - Paula Harper(시카고대 음악학자, 해설)
+  - Bondy Kaye(리즈대 연구자, 해설)
+  works:
+  - TikTok
+  - YouTube
+  - Instagram
+  - incompetech
+  situations:
+  - 귀여운 동물
+  - 아기·유아
+  - 엉뚱한 일상
+  - 가벼운 코미디
+  - 집안 소동
+  - 웃긴 하이라이트
+  - 루프 BGM
+  topic:
+  - 효과음
+  - 노래
+  - 코미디
+  from:
+  - incompetech
+  find:
+  - 가벼운 코미디 음악
+  - 장난스러운 BGM
+  - 저작권 프리 음악
+  - 웃긴 배경 음악
+  - 경쾌한 곡
+  - 틱톡 BGM
+  - 우스운 장면 음악
+  - 빠른 코믹 곡
+variants:
+- text: 'Day 1: she hasn''t noticed yet.'
+  note: 미국 공영 라디오 기사에 실린 틱톡 캡션. 이 곡을 깔고 장난의 시작을 알리는 가족 브이로그
+  src: https://www.opb.org/article/2024/09/25/how-a-catchy-tune-became-the-soundtrack-to-tiktok-s-silliest-videos/
+  best: true
+  note_en: 'TikTok caption quoted by a US public radio story: a family prank vlog'
+- text: 'TikTok 사운드 표기: Monkeys Spinning Monkeys - Kevin MacLeod & Kevin The Monkey'
+  note: NPR 기사에 인용된 틱톡 영상들의 음원 표기(밈 변형 문장은 아님)
+  src: https://www.opb.org/article/2024/09/25/how-a-catchy-tune-became-the-soundtrack-to-tiktok-s-silliest-videos/
+  use: false
+- text: 엄마가 고기 꺼내 놓으랬는데… 이 브금 제목 아는 사람? 🐒
+  note: 유튜브 쇼츠 제목. 깜빡한 일상 상황극에 이 브금을 깐 영상
+  src: https://www.youtube.com/shorts/dJ0tDjIOzjk
+  text_en: Mom told me to take the meat out… anyone know this BGM's title? 🐒
+  note_en: Shorts title; the BGM on a 'forgot the chore' skit

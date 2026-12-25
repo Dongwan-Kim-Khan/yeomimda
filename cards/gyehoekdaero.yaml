@@ -1,0 +1,111 @@
+id: gyehoekdaero
+name:
+  ko: 계획대로
+  en: Just According to Plan (Death Note)
+aliases:
+- 이겼다 계획대로
+- 케이카쿠
+- Just According to Keikaku
+kind: line
+origin:
+  region: global
+  source: 데스노트 (만화 53화 '비명' / 애니 24화 '부활')
+  year: 2005
+  who: 야가미 라이토
+  line: 이겼다. 계획대로.
+  look: 비틀린 웃음(썩소)을 지으며 속으로 읊조리는 클로즈업
+  verified: web
+  src: https://namu.wiki/w/%EA%B3%84%ED%9A%8D%EB%8C%80%EB%A1%9C
+  src2: https://knowyourmeme.com/memes/just-according-to-keikaku
+fetch:
+  query:
+  - 데스노트 계획대로
+  - 야가미 라이토 계획대로
+  urls: []
+  local: null
+meaning: 일이 머릿속 그림대로 흘러갔을 때 내뱉는 승리 선언
+explain: 만화 〈데스노트〉 53화(애니 24화)에서 잃었던 기억을 되찾은 라이토가 썩소를 지으며 속으로 하는 말이다. 영어권에서는 '계획'을 일본어 '케이카쿠' 그대로 둔 팬자막도 밈이 됐다.
+  작은 꼼수가 먹혔거나 일이 예상대로 풀렸을 때 쓴다.
+meaning_en: A smug inner monologue from Death Note, used when a small scheme or guess works out exactly as hoped.
+emotion:
+- 자신감
+- 능청
+- 뿌듯함
+use_when:
+- 단톡방에서 떠본 말에 친구가 원하던 답을 바로 꺼냈을 때
+- 중간고사에서 찍은 문제들이 채점해 보니 다 맞았을 때
+- 배달 쿠폰과 카드 할인을 겹쳐 최저가로 주문했을 때
+- 조별 과제 발표 순서를 딱 원하는 차례로 뽑았을 때
+use_when_en:
+- When a friend walks right into a playful trap in the group chat
+- When every guess you made on a midterm turns out to be right
+- When stacked coupons and card discounts give you the lowest price
+- When your group draws the exact presentation slot you wanted
+avoid:
+- 남에게 실제 피해를 입힌 사건을 자랑하듯 다룰 때
+- 만화·애니 장면을 허락 없이 광고나 공모전에 넣을 때
+avoid_en:
+- Bragging about incidents that actually harmed someone
+- Using manga or anime panels in ads or contests without permission
+swap:
+  keep:
+  - 낮고 자신만만한 독백 톤
+  - 끝에 붙이는 짧은 '계획대로'
+  change:
+  - 계획이 성공한 대상이나 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 상황을 먼저 보여 준 뒤 짧은 정적과 함께 자막으로 띄운다.
+  example:
+    situation: 엄마가 좋아하는 반찬을 미리 말해 뒀더니 저녁에 그대로 나왔을 때
+    text: 이겼다. 계획대로.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 만화와 애니메이션의 그림·장면을 그대로 쓰면 저작권 문제가 생길 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 야가미 라이토
+  works:
+  - 데스노트
+  situations:
+  - 성공
+  - 예측
+  - 꼼수
+  - 승리
+  see:
+  - 비열한 미소
+  - 애니 남자 클로즈업
+  - 속마음
+  topic:
+  - 애니·만화
+  - 일본 밈
+  - 말투·대사
+  from:
+  - 데스노트
+  find:
+  - 이겼다 계획대로
+  - 썩소 지으며 계획대로
+  - 데스노트 라이토 웃음
+  - 계략 성공한 표정
+  - 케이카쿠 도오리
+variants:
+- text: Just according to keikaku
+  note: 영미권 팬자막의 번역 주석과 함께 퍼진 표현
+  src: https://knowyourmeme.com/memes/just-according-to-keikaku
+  text_en: Just according to keikaku
+  note_en: A fansub phrasing that spread alongside an unnecessary translator's note

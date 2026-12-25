@@ -1,0 +1,145 @@
+id: beom-naeryeoonda
+name:
+  ko: 범 내려온다
+  en: null
+aliases:
+- Tiger is Coming
+- 범 내려온다 이날치
+- 이날치 범 내려온다
+- 수궁가
+- 앰비규어스 범 내려온다
+- 범 내려온다 챌린지
+- Feel the rhythm of Korea
+kind: sound
+origin:
+  region: kr
+  source: 이날치 '수궁가' 앨범(2020-05) 타이틀 '범 내려온다'
+  year: 2020
+  who: 이날치
+  line: null
+  look: 판소리 수궁가에 현대 그루브를 입힌 곡(Tiger is Coming)
+  verified: checked
+  src: https://namu.wiki/w/%EC%88%98%EA%B6%81%EA%B0%80%28%EC%9D%B4%EB%82%A0%EC%B9%98%29
+  src2: null
+fetch:
+  query:
+  - 이날치 범 내려온다
+  - 범 내려온다 Tiger is Coming
+  urls:
+  - url: https://www.youtube.com/watch?v=vmIhY9k5KYM
+    start: '0:56.0'
+    end: '1:05.0'
+    note: LEENALCHI(공식) — 이날치 공식 'Tiger is Coming' 360 M/V(333초). 0:00~0:22 도입에서 '범 내려온다' 후렴 훅이 반복됨.
+  - url: https://www.youtube.com/watch?v=RcrwSWw3bH8
+    start: null
+    end: null
+    note: KBS Kpop / 공식 / title / mid / 스케치북 무대 영상(5:28), 검색 제목 기준
+  local: null
+meaning: '''수궁가''에 그루브를 입힌 이날치의 판소리 팝'
+explain: 이날치가 2020년 5월 낸 앨범 〈수궁가〉의 대표곡이다. 판소리에 베이스와 드럼을 얹어 흥겨운 리듬을 만들었고 한국 홍보 영상과 챌린지 음악으로 널리 쓰였다. 누군가 위풍당당하게 등장하거나
+  한국 분위기를 신나게 살릴 때 쓴다.
+meaning_en: '''Tiger Is Coming Down'' by LEENALCHI, a groovy pansori-pop track for grand entrances.'
+emotion:
+- 흥
+- 신남
+- 웅장
+use_when:
+- 동네 고양이가 계단을 어슬렁 내려오며 위세를 부릴 때
+- 발표 1번 타자가 어깨를 펴고 앞으로 걸어 나갈 때
+- 외국인 친구에게 서울 여행 영상을 만들어 보낼 때
+- 잠옷 차림의 아빠가 간식 냄새를 맡고 방에서 나올 때
+use_when_en:
+- When the neighbourhood cat struts down the stairs
+- When the first presenter strides to the front
+- When you edit a Seoul trip video for a friend abroad
+- When dad emerges in pyjamas after smelling snacks
+avoid:
+- 진지한 추모·사과 장면 배경으로 쓰기
+- 곡 제목을 자막으로만 쓰고 소리 없이 넘기기
+- 음악 저작권을 확인하지 않고 공모전·광고에 쓰기
+avoid_en:
+- Using it as background for serious memorial or apology scenes
+- Showing only the song title as a caption, with no sound
+- Contest entries or paid ads without permission to use the music
+swap:
+  keep:
+  - 곡 제목 '범 내려온다'
+  change:
+  - 상황 자막
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 등장 컷의 첫 박에 곡 시작점을 맞추고, 다음 컷은 박자에 맞춰 자른다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 노래 저작권이 있으니, 영상에 쓰려면 써도 되는지 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이날치
+  - 앰비규어스댄스컴퍼니
+  - 장영규
+  - 권송희
+  works:
+  - 수궁가(이날치 음반, 2020-05)
+  - 온 스테이지
+  - 한국관광공사 Feel the rhythm of KOREA
+  - 갤럭시 Z 플립 5G 광고
+  - 헤드윅
+  situations:
+  - 등장
+  - 위기 접근
+  - 웅장함
+  - 한국 전통
+  - 댄스
+  - 무서운 사람 등장
+  - 압박
+  - 수능
+  see:
+  - 호랑이
+  - 한복
+  - 판소리
+  - 춤
+  topic:
+  - 노래
+  - 춤
+  - 여행
+  - 효과음
+  from:
+  - 이날치
+  - 한국관광공사
+  find:
+  - 호랑이 내려온다 노래
+  - 한국 홍보 영상 노래
+  - 판소리 팝
+  - 전통 음악 현대식
+  - 그루브 있는 국악
+  - 한국 전통 챌린지
+variants:
+- text: 곰 내려온다
+  note: 뮤지컬 헤드윅 2021 공연에서 곰 젤리 장면에 쓴 패러디
+  src: https://namu.wiki/w/수궁가(이날치)
+  best: true
+  text_en: 곰 내려온다 (A bear is coming down)
+  note_en: Parody in a gummy-bear scene, Hedwig musical 2021
+- text: 범 내려온다 (광고 개사)
+  note: 삼성전자 갤럭시 Z 플립 5G 광고에서 개사해 사용, 이날치 모델 기용
+  src: https://namu.wiki/w/수궁가(이날치)
+  use: false
+- text: 범 내려온다 (지자체·부대·학교 댄스 패러디)
+  note: 양주·가평·부산 사하구 등 지자체, 육군, 고교 등이 올린 커버/패러디 목록
+  src: https://namu.wiki/w/수궁가(이날치)
+  use: false

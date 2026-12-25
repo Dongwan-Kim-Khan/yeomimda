@@ -1,0 +1,114 @@
+id: mwoya-yeoincheonha
+name:
+  ko: 뭬야!
+  en: What?! (Ladies of the Palace)
+aliases:
+- 뭬이야
+- 경빈 박씨 뭬야
+- 도지원 뭬야
+- 여인천하 뭬야
+kind: scene
+origin:
+  region: kr
+  source: 여인천하 (SBS 드라마)
+  year: 2001
+  who: 경빈 박씨(도지원 분)
+  line: 뭬야?
+  look: 가체를 올린 경빈 박씨(도지원)가 눈을 크게 뜨고 고개를 치켜들며 되묻는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%EC%97%AC%EC%9D%B8%EC%B2%9C%ED%95%98
+  src2: https://www.asiae.co.kr/article/2016021513173999139
+fetch:
+  query:
+  - 여인천하 뭬야
+  - 도지원 뭬야
+  urls:
+  - url: https://www.youtube.com/watch?v=2yWm7rrWEPY
+    start: '0:04.5'
+    end: '0:08.5'
+    note: tvN 방송에 자료화면으로 나온 〈여인천하〉 경빈 박씨(도지원)의 '뭬야' 표정 모음
+  local: null
+meaning: 어이없거나 충격적인 소식에 격하게 되묻는 사극 유행어
+explain: SBS 대하사극 〈여인천하〉에서 경빈 박씨(도지원)가 놀라거나 화낼 때 자주 하던 말이다. 예능에서 패러디될 만큼 인기를 끈 유행어다. 황당한 소식이나 말도 안 되는 부탁을 들었을 때
+  사극 말투로 크게 되받아칠 때 쓴다.
+meaning_en: An outraged 'What?!' made iconic by Lady Gyeongbin (Do Ji-won) in the 2001 historical K-drama Ladies
+  of the Palace.
+emotion:
+- 황당함
+- 분노
+- 과장
+- 웃김
+use_when:
+- 조별과제 발표 전날 팀원이 자료를 하나도 안 만들었다고 할 때
+- 알바 대타 부탁을 거절했더니 갑자기 일정이 또 바뀌었을 때
+- 친구에게 비밀 얘기를 했는데 알고 보니 이미 다 알고 있었을 때
+- 점심 메뉴로 어제 먹은 걸 또 먹자고 할 때
+- 게임 패치 노트를 보니 내 주력 캐릭터만 너프됐을 때
+use_when_en:
+- When a group member admits the night before a presentation that they did nothing
+- When your boss changes the schedule again right after you declined a shift
+- When a friend reveals everyone already knew your secret
+- When someone suggests eating the exact same lunch as yesterday
+- When patch notes nerf only your main character
+avoid:
+- 진짜 심각한 사고나 비보를 듣는 장면
+- 상업 광고나 공모전에 방송 캡처·영상 그대로 쓰기
+avoid_en:
+- Reactions to serious real-life tragedies or bad news
+- Using the raw broadcast clip in commercial ads or contests
+swap:
+  keep:
+  - 눈을 치켜뜨는 표정
+  - 끊어 올리는 사극 억양 '뭬야!'
+  change:
+  - 놀라거나 어이없어하는 이유
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 4초짜리 연속 편집본이다. 한 번만 쓸 때는 0:07.3~0:08.5(분노 버전)만 짧게 잘라 넣어도 된다.
+  example:
+    situation: 금요일 오후 5시 50분에 월요일 아침 회의 자료를 만들어 달라고 할 때
+    text: 뭬야?!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 도지원
+  works:
+  - 여인천하
+  situations:
+  - 황당함
+  - 분노
+  - 충격
+  - 되물음
+  see:
+  - 사극 복장
+  - 가체
+  - 여자 클로즈업
+  - 눈 크게 뜸
+  topic:
+  - 드라마
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 여인천하
+  find:
+  - 사극 여자 화난 얼굴
+  - 경빈 박씨 뭐야
+  - 도지원 유행어
+  - 어이없을 때 사극 짤
+  - 뭬이야

@@ -1,0 +1,141 @@
+id: ramjwi-thunder
+name:
+  ko: 람쥐썬더
+  en: Ramjwi Thunder (lightning squirrel)
+aliases:
+- 람쥐썬더!!!
+- 램쥐썬더
+- 람지썬더
+- 램지썬더
+- 람썬
+- 램썬
+- 수람썬
+kind: image
+origin:
+  region: kr
+  source: 2007년경 디시인사이드 던전앤파이터 갤러리 제목낚시
+  year: 2007
+  who: null
+  line: 람쥐썬더!!!
+  look: 번개를 합성한 다람쥐(또는 청설모) 사진. 글 제목은 "~다"로 끝내고 내용에 "람쥐썬더!!"만 쓰는 낚시 형식.
+  verified: web
+  src: https://namu.wiki/w/%EB%9E%8C%EC%A5%90%EC%8D%AC%EB%8D%94
+  src2: https://www.gamemeca.com/view.php?gid=1706043
+fetch:
+  query:
+  - 람쥐썬더
+  - 람쥐썬더 뜻
+  urls: []
+  local: null
+template:
+  url: https://i.namu.wiki/i/zK4BfZ0T2OEwQs3sqch_3C4n1PftaFYkcgXgB1JzOuLQxIEM6HCxvNte9nq6P7e_Rm2Rva0x28xs02Xi3ESRnde1pvq5WhkeJ0JxIMlMjtqdRZoOEezfzhdnVfYAKD17rCthecubMHsFlgQTy8XdZA.webp
+  page: https://namu.wiki/w/%EB%9E%8C%EC%A5%90%EC%8D%AC%EB%8D%94
+  file: cache/_templates/ramjwi-thunder.webp
+  size:
+  - 420
+  - 420
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 번개 맞는 다람쥐 원본 정사각 짤(기존 fmkorea 302 대신 i.namu.wiki 사용, 420x420, hotlink_ok=true).
+meaning: 아무 뜻 없이 뜬금없게 외치는 낚시 말
+explain: 2007년쯤 디시인사이드 던전앤파이터 갤러리의 제목 낚시에서 시작됐다. 번개를 합성한 다람쥐 사진과 함께 '람쥐썬더'만 적어 허탈하게 만들었고, 맥락 없이 아무 말이나 던지고 싶을 때
+  쓴다.
+meaning_en: A random clickbait shout with no meaning at all
+emotion:
+- 웃김
+- 뜬금없음
+- 귀여움
+use_when:
+- 발표 대본이 통째로 생각 안 나 아무 말이나 튀어나올 때
+- 단톡방 분위기가 너무 무거워 뜬금없이 끼어들 때
+- 중요한 얘기라며 친구를 불러 놓고 다람쥐 사진만 보낼 때
+- 게임에서 궁극기를 쓰며 이름 모를 기술명을 외칠 때
+use_when_en:
+- When you blank on your script and blurt nonsense
+- When you barge into a heavy group chat out of nowhere
+- When you promise big news and send a squirrel photo
+- When you yell a made-up move name while using your ult
+avoid:
+- 실제 중요한 안내에 낚시 제목처럼 쓰기
+avoid_en:
+- Using it like a clickbait title on truly important notices
+swap:
+  keep:
+  - 번개 합성 다람쥐 이미지
+  - 느낌표 여러 개
+  change:
+  - 제목낚시에 들어가는 낱말
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 진지한 말이 이어지다 끊기는 자리에 번개 다람쥐를 화면 가득 0.5초 넣고 천둥소리를 얹는다.
+  example:
+    situation: 레포트 제출 마감 1분 전 올린 파일
+    text: 람쥐썬더!!!
+    situation_en: A file uploaded 1 minute before the deadline
+    text_en: 람쥐썬더!!! (Squirrel Thunder)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 원본 출처가 여럿인 합성 사진이라 직접 합성한 이미지로 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 제목낚시
+  - 뜬금없음
+  - 귀여운 동물
+  - 인터넷 옛날 밈
+  see:
+  - 다람쥐
+  - 번개
+  - 청설모
+  - 동물
+  topic:
+  - 동물
+  - 인터넷 문화
+  - 게임
+  from:
+  - 던전앤파이터
+  - 던파
+  find:
+  - 번개 맞은 다람쥐
+  - 합성 다람쥐
+  - 뜬금없는 제목
+  - 제목 낚시
+  - 번개 치는 다람쥐
+  - 다람쥐 외치는 말
+  - 게시판 낚시글
+variants:
+- text: 아니 이게 람쥐썬더라고
+  note: 디시 블루아카이브 갤 글 제목, 다람쥐 캐릭터를 보고
+  src: https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20119699
+  best: true
+  text_en: Wait, so this is 람쥐썬더 (Squirrel Thunder)
+  note_en: DC Blue Archive title, on seeing a squirrel character
+- text: 얘들아 이거 빨리봐라 → 디오(라디오 사진)
+  note: 람쥐썬더 이전에 유행한 제목낚시 예
+  src: https://namu.wiki/w/%EB%9E%8C%EC%A5%90%EC%8D%AC%EB%8D%94
+  use: false
+- text: 고든램지썬더
+  note: 이름이 비슷해 함께 언급되는 말
+  src: https://namu.wiki/w/%EB%9E%8C%EC%A5%90%EC%8D%AC%EB%8D%94
+  use: false
+- text: 람쥐썬더에 합류하라
+  note: 디시 미국주식 갤 글 제목, 뜬금없이 외치는 제목
+  src: https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=18864299
+  text_en: Join 람쥐썬더 (Squirrel Thunder)
+  note_en: DC US-stocks gallery title; a random shout

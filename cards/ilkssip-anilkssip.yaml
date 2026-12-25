@@ -1,0 +1,120 @@
+id: ilkssip-anilkssip
+name:
+  ko: 읽씹 / 안읽씹
+  en: Left on Read / Ignored Unread
+aliases:
+- 읽씹
+- 안읽씹
+- 읽고 씹다
+- 안 읽고 씹다
+kind: line
+origin:
+  source: 모바일 메신저(카카오톡 등) 읽음 표시 대중화 이후 신조어
+  year: null
+  who: null
+  line: 읽씹 / 안읽씹
+  look: 단톡방 말풍선 옆 숫자 '1'이 그대로 남아 있거나 사라진 채 답장이 없는 캡처 연출.
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%BD%EC%94%B9
+  src2: https://health.chosun.com/site/data/html_dir/2023/09/13/2023091300917.html
+fetch:
+  query:
+  - 읽씹 안읽씹 밈
+  - 단톡방 숫자 1 안 사라짐 짤
+  urls: []
+  local: null
+meaning: 메시지를 읽고도, 또는 열지도 않고 답이 없는 것
+explain: 메신저에 읽음 표시가 생기며 나온 말이다. 읽씹은 읽고 답하지 않는 것, 안읽씹은 열어 보지도 않고 두는 것이다. 답을 기다리다 서운하거나 일부러 답을 미룰 때 쓴다.
+meaning_en: Reading a message and not replying (left on read), or leaving it unread entirely.
+emotion:
+- 민망
+- 서운
+- 정적
+use_when:
+- 고백 비슷한 말을 보냈는데 숫자 1만 사라지고 조용할 때
+- 사장님의 일요일 대타 문의를 미리보기로만 훔쳐볼 때
+- 약속 시간을 묻는 말에는 답 없는 친구가 프사를 바꿨을 때
+- 엄마가 방 치웠냐고 보낸 톡을 열지 않고 버틸 때
+use_when_en:
+- When your near-confession gets read and then silence
+- When you peek at your boss's Sunday shift text via preview
+- When a friend ignores 'what time?' but changes their profile pic
+- When you refuse to open mom's 'did you clean?' text
+avoid:
+- 타인 실명·연락처가 드러난 카톡 캡처를 그대로 노출하기
+avoid_en:
+- Showing chat screenshots with real names or contact details as is
+swap:
+  keep:
+  - 읽음/미읽음 숫자 연출과 정적
+  change:
+  - 상대(조원, 친구, 단톡방)만 교체
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 보낸 메시지의 숫자 1이 사라지는 화면을 크게 잡고 시계가 넘어가는 컷 두 개를 붙인 뒤 '읽씹'을 찍는다.
+  example:
+    situation: 단톡방에 내 얘기 올렸는데 아무도 안 읽음
+    text: 전원 안읽씹 중 (숫자 1 그대로)
+    situation_en: Posted my news in the group chat; nobody read it
+    text_en: Everyone's leaving it unread (the '1' still there)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 다른 사람의 카톡 캡처를 쓸 때는 프로필 사진과 이름을 꼭 모자이크하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 단톡방
+  - 정적
+  - 잠수
+  - 무시
+  - 민망
+  see:
+  - 카카오톡
+  - 단톡방
+  - 숫자 1
+  topic:
+  - 스마트폰·메신저
+  - 친구
+  - 연애
+  from:
+  - 카카오톡
+  find:
+  - 읽고 답장 안 함
+  - 안 읽고 방치
+  - 카톡 1 안 사라짐
+  - 답장 없는 카톡
+  - 읽음 표시
+  - 단톡방 무시
+  - 톡 씹힘
+variants:
+- text: 나 읽씹당했네
+  note: 답장이 오지 않을 때 흔히 쓰는 표현(이용 정지 등으로 못 답하는 상황 포함)
+  src: https://namu.wiki/w/%EC%9D%BD%EC%94%B9
+  best: true
+  text_en: I got 읽씹 (left on read)
+  note_en: 'Namuwiki: common phrase when no reply comes'
+- text: 읽씹=거절
+  note: '나무위키 ''읽씹'' 여담: 대학가에서 교수에게 메일·쪽지를 보냈을 때 끝까지 답이 없는 상황을 해석하는 말로 소개'
+  src: https://namu.wiki/w/%EC%9D%BD%EC%94%B9
+  text_en: 읽씹 (left on read) = rejection
+  note_en: 'Namuwiki: a professor never replying to a student''s email'
+- text: 읽씹백천만
+  note: '나무위키 ''읽씹'' 여담: 야카오톡 짤방에서 등장한 읽씹 말장난 예시'
+  src: https://namu.wiki/w/%EC%9D%BD%EC%94%B9
+  text_en: '읽씹백천만 (pun: 읽씹 ''left on read'' + the counting units 십백천만)'
+  note_en: 'Namuwiki trivia: pun from a ''Yakao Talk'' image'

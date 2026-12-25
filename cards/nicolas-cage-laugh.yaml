@@ -1,0 +1,115 @@
+id: nicolas-cage-laugh
+name:
+  ko: 니콜라스 케이지 웃음 (페이스 오프)
+  en: Nicolas Cage Laughing (Face/Off)
+aliases:
+- 니콜라스 케이지 웃음짤
+- 페이스오프 웃음
+- 케이지 광기 웃음
+- 케이지 폭소
+kind: scene
+origin:
+  region: global
+  source: 페이스 오프 (영화, 오우삼 감독)
+  year: 1997
+  who: 니콜라스 케이지
+  line: null
+  look: 어두운 방 의자에 앉은 케이지가 고개를 젖히고 입을 크게 벌려 터지듯 웃고, 옆에서 대머리 남자도 웃는 장면
+  verified: checked
+  src: https://m.ruliweb.com/community/board/300143/read/71234596
+  src2: https://dvdprime.com/g2/bbs/board.php?bo_table=movie&wr_id=2886989
+fetch:
+  query:
+  - 니콜라스 케이지 웃음
+  - 페이스 오프 케이지 폭소
+  urls:
+  - url: https://www.youtube.com/watch?v=IUB-wjXUREE
+    start: '0:16.8'
+    end: '0:24.9'
+    note: 케이지가 의자에 기대 고개를 젖히며 크게 웃는 장면
+  local: null
+meaning: 미친 듯이 터져 나오는 광기 어린 폭소
+explain: 영화 〈페이스 오프〉에서 니콜라스 케이지가 농담 같은 말을 던진 뒤 몸을 젖히며 크게 웃는 장면이다. 영어권에서 10년 넘게 이어진 케이지 밈 가운데 하나다. 말도 안 되는 일이 웃기거나
+  비웃고 싶을 때 쓴다.
+meaning_en: A wild, head-thrown-back burst of laughter, used when something is absurdly funny or worth mocking.
+emotion:
+- 폭소
+- 광기
+- 비웃음
+- 웃김
+use_when:
+- 친구가 '이번 학기는 학점 4.5 받을 거야'라고 말했을 때
+- 계획표를 짜 놓고 첫날 늦잠을 잔 나 자신이 웃길 때
+- 친구가 '내일부터 진짜 운동한다'고 한 열 번째 날
+- 카페 쿠폰이 오늘 만료인 걸 아는데 안 챙겨 온 걸 깨달았을 때
+- 밤새 쓴 과제를 저장 안 하고 닫았다고 고백받았을 때
+use_when_en:
+- When a friend says 'I'll get a 4.5 GPA this semester'
+- When you laugh at yourself for oversleeping on day one of a perfect schedule
+- On the tenth day your friend says 'I'm really starting to work out tomorrow'
+- When you realize the café coupon expires today and you left it at home
+- When someone admits they closed the all-nighter paper without saving
+avoid:
+- 실제로 아프거나 힘든 사람을 비웃는 영상
+- 진짜 사고·사건 소식 영상
+- 광고·공모전에 영화 장면 그대로 쓰기
+avoid_en:
+- Videos laughing at someone who is truly sick or struggling
+- Footage of real accidents or incidents
+- Using the movie clip as-is in ads or contests
+swap:
+  keep:
+  - 고개를 젖히는 큰 웃음
+  - 웃음소리 그대로
+  change:
+  - 웃는 이유가 되는 상황
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 8초쯤, 원래 소리 그대로. 웃음이 점점 커지는 흐름이라 중간에서 끊지 않는다.
+  example:
+    situation: 친구가 '내일부터 진짜 운동한다'고 한 열 번째 날
+    text: 하하하하하하
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 영화사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 니콜라스 케이지
+  - 오우삼
+  works:
+  - 페이스 오프
+  situations:
+  - 폭소
+  - 비웃음
+  - 말도 안 되는 일
+  - 광기
+  see:
+  - 웃는 얼굴
+  - 남자
+  - 어두운 방
+  topic:
+  - 영화
+  - 표정 짤
+  - 말투·대사
+  from:
+  - 페이스 오프
+  find:
+  - 고개 젖히고 웃는 니콜라스 케이지
+  - 케이지 미친 듯이 웃는 짤
+  - 페이스오프 웃음 짤
+  - 광기 폭소 움짤
+  - 남자가 소름 끼치게 웃음

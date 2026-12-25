@@ -1,0 +1,123 @@
+id: jjeori-jjang
+name:
+  ko: 쩌리짱
+  en: Jjeori-jjang
+aliases:
+- 겉절이 짱
+- 겉절이 반장님
+- 쩌리
+kind: line
+origin:
+  region: kr
+  source: 무한도전 (MBC) '무한도전 TV' 편 (173회 추석 특집, 2009-10-03)
+  year: 2009
+  who: 박명수
+  line: (정준하에게) 쩌리짱
+  look: 박명수가 정준하에게 붙인 별명
+  verified: checked
+  src: https://namu.wiki/w/%EC%A9%8C%EB%A6%AC%EC%A7%B1
+fetch:
+  query:
+  - 무한도전 쩌리짱 정준하 박명수 무한도전TV
+  urls:
+  - url: https://www.youtube.com/watch?v=725LFO9YpiU
+    start: '5:23.1'
+    end: '5:28.5'
+    note: 'MBCentertainment(공식) — 무한도전 TV(1) 추석 특집(2009-10-03) 정준하 별명 ''쩌리짱'' 장면 (자막: 그래요 형 저리 짱; 5:46.8-5:53.5에도
+      ''쩌리짱'' 반복 언급)'
+  local: null
+meaning: 별 볼 일 없는 인물 별명
+explain: 〈무한도전〉 '무한도전 TV' 편(2009)에서 박명수가 정준하에게 붙인 별명. 별 볼 일 없지만 친근한 인물을 장난스럽게 부를 때 쓴다.
+meaning_en: Nickname for a nobody — the king of the extras.
+emotion:
+- 놀림
+- 친근
+use_when:
+- 찌질하지만 친근한 인물
+- 능력은 없는데 어딜 가나 따라붙는 동네 친구를 부를 때
+- 모임에서 항상 심부름만 하는 후배를 장난스레 부를 때
+- 조연으로 엮여 있는 친구를 정답게 놀릴 때
+use_when_en:
+- A loser-ish but likable character
+- When you nickname a harmless but useless buddy who follows everywhere
+- When you playfully nickname the junior who always runs errands
+- When you affectionately tease a friend who's always the sidekick
+avoid:
+- 정준하를 실제로 조롱하는 연출
+- MBC 원본 영상을 길게 쓰기(저작권)
+- 특정 개인에게 별명으로 붙여 괴롭히기
+avoid_en:
+- Actually mocking Jeong Jun-ha
+- Long use of the original MBC footage (copyright)
+- Bullying a specific person by giving them this nickname
+swap:
+  keep:
+  - 별명
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 찌질하지만 친근한 인물 컷에 '쩌리짱' 별명을 박에 맞춰. 소리 없음.
+  example:
+    situation: 단체 사진에 가려진 나
+    text: 쩌리짱
+    situation_en: Me, blocked in the group photo
+    text_en: 쩌리짱 (king of the extras)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: MBC 방송 영상과 자막에는 저작권이 있어요. 문구만 쓰면 괜찮아요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 박명수
+  - 정준하
+  - 유재석
+  works:
+  - 무한도전 173회 추석 특집 무한도전 TV(2009-10-03)
+  - 무한도전 레슬링 특집 WM7
+  - 오 마이 텐트 특집(2010-03-20, 별명 자제)
+  situations:
+  - 별명
+  - 별 볼 일 없는 사람
+  - 조롱
+  - 겉절이
+  - 정준하
+  - 인정
+  - 무도 별명
+  see:
+  - 정준하
+  - 박명수
+  topic:
+  - 예능
+  - 말투·대사
+  - 친구
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 별 볼 일 없는 별명
+  - 쩌리 별명
+  - 겉절이 반장
+  - 놀리는 별명
+  - 무도 별명
+  - 박명수가 붙인 별명
+  - 하찮은 사람
+variants:
+- text: 쩌리야~
+  note: 유튜브 하와수 채널에서 박명수가 정준하를 부를 때 지금도 쓰는 말
+  src: https://namu.wiki/w/%EC%A9%8C%EB%A6%AC%EC%A7%B1
+  best: true
+  text_en: Hey, 쩌리 (nobody)~
+  note_en: Park Myung-soo still calls Jeong Jun-ha this on YouTube

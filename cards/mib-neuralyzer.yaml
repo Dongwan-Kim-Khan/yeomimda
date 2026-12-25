@@ -1,0 +1,121 @@
+id: mib-neuralyzer
+name:
+  ko: 맨 인 블랙 기억 삭제 (뉴럴라이저)
+  en: Men in Black Neuralyzer Flash
+aliases:
+- 맨인블랙 기억삭제
+- 맨인블랙 기억제거
+- 뉴럴라이저 짤
+- 맨인블랙 플래시
+kind: scene
+origin:
+  region: global
+  source: 맨 인 블랙 3 (영화)
+  year: 2012
+  who: J 요원(윌 스미스 분)
+  line: It's a mess. But hey, don't even worry about it.
+  look: 선글라스를 쓴 검은 양복 남자가 카메라를 보고 말하다 막대 모양 장치를 위로 들어 올리는 장면
+  verified: checked
+  src: https://www.ranker.com/list/men-in-black-3-movie-quotes/harper-brooks
+  src2: https://namu.wiki/w/%EB%89%B4%EB%9F%B4%EB%9D%BC%EC%9D%B4%EC%A0%80
+fetch:
+  query:
+  - 맨인블랙 기억삭제
+  - 맨 인 블랙 뉴럴라이저
+  urls:
+  - url: https://www.youtube.com/watch?v=Q3wrCMk_bw4
+    start: '0:00.0'
+    end: '0:07.4'
+    note: J 요원이 선글라스를 쓰고 뉴럴라이저를 들어 올리는 장면
+  local: null
+meaning: 방금 일을 모두 잊게 만드는 기억 삭제
+explain: 영화 〈맨 인 블랙 3〉에서 J 요원이 선글라스를 쓰고 뉴럴라이저를 들어 올리는 장면이다. 이 막대에서 빛을 쏘면 본 사람의 기억이 지워진다. 흑역사를 없었던 일로 하고 싶을 때 쓴다.
+meaning_en: An agent raises a memory-wiping device so everyone forgets what just happened.
+emotion:
+- 수습
+- 능청
+- 민망
+- 웃김
+use_when:
+- 단톡방에 말실수를 하고 읽음 표시가 뜬 직후
+- 발표 중 크게 말이 꼬여서 강의실이 조용해졌을 때
+- 술자리에서 한 흑역사 이야기를 다들 들은 뒤
+- 소개팅에서 이상한 농담을 던진 직후
+- 수업 중에 휴대폰 벨소리가 크게 울렸을 때
+use_when_en:
+- Right after a slip of the tongue gets 'Read' in the group chat
+- When you stumble badly in a presentation and the room goes silent
+- After you told your most embarrassing story at a drinking party
+- Right after a weird joke on a blind date
+- When your phone rings loudly in the middle of class
+avoid:
+- 실제 잘못이나 사고를 덮으려는 영상
+- 진짜 기억 문제를 겪는 사람을 놀리는 영상
+- 광고·공모전에 영화 장면 그대로 쓰기
+avoid_en:
+- Videos that try to cover up real wrongdoing or accidents
+- Videos mocking people with real memory problems
+- Using the movie clip as-is in ads or contests
+swap:
+  keep:
+  - 선글라스를 내려 쓰는 동작
+  - 막대를 들어 올리는 순간
+  change:
+  - 잊게 만들고 싶은 일
+edit:
+  layout: hero
+  sec: 7.5
+  audio: original
+  note: 7초쯤, 원래 소리 그대로. 앞에 민망한 순간을 보여 주고 막대를 드는 순간에서 끝낸다.
+  example:
+    situation: 단톡방에 말실수를 하고 읽음 표시가 뜬 직후
+    text: Don't even worry about it
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 영화사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 윌 스미스
+  works:
+  - 맨 인 블랙 3
+  situations:
+  - 기억 삭제
+  - 흑역사 수습
+  - 말실수
+  - 민망한 순간
+  see:
+  - 선글라스
+  - 검은 양복
+  - 막대 모양 장치
+  - 골목 벽
+  topic:
+  - 영화
+  - 표정 짤
+  - 말투·대사
+  from:
+  - 맨 인 블랙
+  find:
+  - 선글라스 쓴 남자가 기억 지우는 장면
+  - 윌 스미스 플래시 짤
+  - 맨인블랙 기억 삭제 짤
+  - 흑역사 지우기 짤
+  - 막대로 번쩍 빛 쏘는 요원
+variants:
+- text: 같은 기억 삭제 장면을 12번 반복해 붙인 영상
+  note: 기억 삭제를 계속 되풀이하는 편집
+  src: https://www.youtube.com/watch?v=7rRWC_lRbXk
+  text_en: The same memory-wipe scene repeated 12 times in a row
+  note_en: An edit that keeps repeating the memory wipe.
+  use: false

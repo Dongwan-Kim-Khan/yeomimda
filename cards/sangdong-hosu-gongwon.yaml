@@ -1,0 +1,105 @@
+id: sangdong-hosu-gongwon
+name:
+  ko: 어머니, 상동호수공원 어디로 가요?
+  en: Ma'am, which way to Sangdong Lake Park?
+aliases:
+- 상동호수공원
+- 오케이 감사드리고 달달달달
+- 감스트 상동호수공원
+kind: scene
+origin:
+  region: kr
+  source: 감스트 야외 방송
+  year: 2017
+  who: 감스트
+  line: 어머니, 상동호수공원 어디로 가요?
+  look: 야외 방송 중 행인에게 길을 묻고 스쿠터 소리를 입으로 내며 출발하는 장면
+  verified: web
+  src: https://namu.wiki/w/%EC%83%81%EB%8F%99%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90
+  src2: https://blog.naver.com/PostView.naver?blogId=chickpea2&logNo=224445655614
+fetch:
+  query:
+  - 감스트 상동호수공원 어디로 가요
+  urls: []
+  local: null
+meaning: 길을 묻고는 입으로 스쿠터 소리를 내며 휙 떠나는 장면
+explain: 인터넷 방송인 감스트가 2017년 야외 방송에서 시민에게 부천 상동호수공원 가는 길을 묻고 '오케이 감사드리고~ 달달달달달!' 하며 스쿠터로 떠난 장면이다. 2026년 10월 릴스·틱톡에서
+  다시 유행했다. 어딘가로 서둘러 움직이는 장면을 웃기게 마무리할 때 쓴다.
+meaning_en: Streamer Gamst's 2017 outdoor clip asking a passerby for directions and mimicking a scooter sound as
+  he zooms off.
+emotion:
+- 웃김
+- 황당
+- 신남
+use_when:
+- 지도 앱을 보는데도 길을 헤매다 누군가에게 물어볼 때
+- 약속 시간에 늦어 전동킥보드나 자전거를 타고 급히 출발할 때
+- 조별 과제나 회의에서 목표가 정해지자마자 냅다 실행으로 넘어갈 때
+- 아무 맥락 없이 장면을 전환하며 엉뚱한 웃음을 넣고 싶을 때
+use_when_en:
+- When you still have to ask for directions despite using a map app
+- When rushing off on a scooter because you're late
+- When immediately charging ahead right after a group sets a direction
+- When adding an absurd sound-effect transition between clips
+avoid:
+- 실제 교통사고나 위험 주행을 다룬 영상
+- 당사자 동의 없이 일반 시민 얼굴을 확대·놀리는 편집
+avoid_en:
+- Clips showing real traffic accidents or dangerous driving
+- Zooming in on or mocking passersby without consent
+swap:
+  keep:
+  - 어머니, ~ 어디로 가요? 질문
+  - 오케이 감사드리고~ 달달달달달 입효과음
+  change:
+  - 찾아가는 장소 이름
+  - 타고 가는 탈것
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 장소 이름만 바꿔 패러디하거나 마지막 '달달달달' 음원을 이동 컷에 맞춘다.
+  example:
+    situation: 도서관에서 전공책 위치만 묻고 바로 뛸 때
+    text: 어머니, 열람실 어디로 가요? 오케이 감사드리고~ 달달달달!
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-10
+risk:
+  level: high
+  note: 개인 방송 원본 영상과 시민이 함께 찍혀 있어 상업용으로 그대로 쓰지 않는 편이 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 감스트
+  works:
+  - 감스트 야외 방송
+  situations:
+  - 길 찾기
+  - 이동
+  - 출발
+  - 장면 전환
+  see:
+  - 길거리
+  - 야외 방송
+  - 남자
+  - 스쿠터
+  topic:
+  - 유튜버·스트리머
+  - 말투·대사
+  - 효과음
+  from:
+  - 아프리카TV(현 SOOP)
+  find:
+  - 오케이 감사드리고 달달달달
+  - 감스트 길 묻는 영상
+  - 부천 호수공원 밈
+  - 입으로 스쿠터 소리 내는 남자

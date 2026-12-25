@@ -1,0 +1,108 @@
+id: jangnan-simhan-geo
+name:
+  ko: 거, 중구 형 이거 장난이 너무 심한 거 아니오
+  en: Hey, Jung-gu hyung, isn't this prank a bit much? (New World)
+aliases:
+- 장난이 너무 심한 거 아니오
+- 신세계 이정재 장난 심한 거
+- 중구 형 장난 심한 거 아니오
+- 신세계 주차장 장난
+kind: scene
+origin:
+  region: kr
+  source: 신세계 (영화) 지하주차장 장면
+  year: 2013
+  who: 이자성(이정재 분)
+  line: 거, 중구 형 이거 장난이 너무 심한 거 아니오!
+  look: 어두운 지하주차장에서 차창 밖으로 웃는 사람에게 정장 입은 남자가 정색하고 따지는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%9D%B4%EC%9E%90%EC%84%B1(%EC%8B%A0%EC%84%B8%EA%B3%84)
+  src2: https://www.cineplay.co.kr/ko-kr/articles/8520
+fetch:
+  query:
+  - 신세계 장난이 너무 심한 거 아니오
+  urls:
+  - url: https://www.youtube.com/watch?v=DUINYFk-EOs
+    start: '0:20.3'
+    end: '0:23.0'
+    note: 지하주차장에서 이자성이 이중구에게 장난이 너무 심하다고 따지는 장면
+  local: null
+meaning: 선을 넘은 장난에 정색하고 따지는 항의
+explain: 영화 〈신세계〉(2013)에서 이중구가 지하주차장에서 정청 일행에게 차를 몰고 돌진하다 멈추는 장난을 치자, 이자성(이정재)이 화를 내며 한 말이다. 웃고 넘기기엔 지나친 장난에 정색하고
+  항의할 때 쓴다.
+meaning_en: A stern complaint when someone's joke has gone too far.
+emotion:
+- 정색
+- 항의
+- 어이없음
+use_when:
+- 조별과제 단톡방에서 누가 마감 날짜를 일부러 속여 놀렸을 때
+- 친구가 뒤에서 갑자기 놀라게 해서 심장이 떨어질 뻔했을 때
+- 룸메이트가 자는 사이 얼굴에 낙서를 해 놓았을 때
+- 선배가 거짓 공지를 올려 놓고 "뻥이야" 했을 때
+use_when_en:
+- When someone fakes the group project deadline as a joke
+- When a friend jump-scares you from behind
+- When your roommate doodles on your face while you sleep
+- When a senior posts a fake notice and says "just kidding"
+avoid:
+- 진짜 사고나 위협을 겪은 사람의 영상
+- 광고·공모전에 원본 장면 그대로 쓰기
+avoid_en:
+- Videos of people who went through a real accident or threat
+- Using the original movie scene as-is in ads or contests
+swap:
+  keep:
+  - '''거, ○○ 형''으로 시작하는 말투'
+  change:
+  - 장난친 사람 호칭
+  - 장난의 내용
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 3초쯤, 원래 소리 그대로. 앞에 장난을 당하는 장면을 1초 먼저 보여 준다.
+  example:
+    situation: 친구가 자는 내 얼굴에 낙서를 해 놓았을 때
+    text: 거, 철수 형 이거 장난이 너무 심한 거 아니오
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 이정재
+  - 박성웅
+  works:
+  - 신세계
+  situations:
+  - 장난
+  - 항의
+  - 정색
+  - 놀람
+  see:
+  - 지하주차장
+  - 검은 정장
+  - 자동차
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 신세계
+  find:
+  - 이정재 주차장 장면
+  - 정색하고 따지는 장면
+  - 장난이 너무 심한 거 아니오
+  - 신세계 이자성 명대사
+  - 차 돌진 장난

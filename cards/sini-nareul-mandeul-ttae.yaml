@@ -1,0 +1,105 @@
+id: sini-nareul-mandeul-ttae
+name:
+  ko: 신이 나를 만들 때
+  en: When God made me
+aliases:
+- 신이 ○○를 만들 때
+- 봉봉 신이 나를 만들 때
+- 신이 날 만들 때
+kind: format
+origin:
+  region: kr
+  source: 봉봉(vonvon) SNS 테스트
+  year: 2013
+  who: 봉봉(vonvon)
+  line: 신이 ○○를 만들 때
+  look: 신이 큰 그릇에 성격·능력 재료를 조금씩 넣다가 마지막에 엉뚱한 재료를 와르르 쏟는 3~5컷 만화
+  verified: web
+  src: https://namu.wiki/w/%EC%8B%A0%EC%9D%B4%20%E2%97%8B%E2%97%8B%EB%A5%BC%20%EB%A7%8C%EB%93%A4%20%EB%95%8C
+  src2: https://vonvon.me/ko/quiz/100790/
+fetch:
+  query:
+  - 신이 나를 만들 때
+  - 신이 나를 만들 때 짤
+  urls: []
+  local: null
+meaning: 성격과 단점을 재료 붓기 만화로 푸는 틀
+explain: 2013년 말 무렵 페이스북과 트위터에서 크게 유행한 짧은 만화 짤이자 봉봉(vonvon) 테스트 형식이다. 신이 재료를 조금씩 넣다 마지막에 엉뚱한 걸 쏟거나 좋은 걸 밖에 흘리는 반전이
+  웃음 포인트다. 친구나 캐릭터의 치우친 성격을 놀릴 때 쓴다.
+meaning_en: A viral 3-to-5 panel quiz meme where God carefully adds traits to a bowl and then accidentally dumps
+  in one flaw.
+emotion:
+- 유쾌함
+- 자조
+- 공감
+use_when:
+- 친구 단점 하나가 너무 도드라져 보일 때 놀리면서
+- 게임 캐릭터의 밸런스가 유독 한쪽으로 쏠려 있을 때
+- 시험 기간에 잠만 쏟아지는 스스로를 자조할 때
+- 자기소개나 아이돌 입덕 글에서 매력을 한 장으로 정리할 때
+use_when_en:
+- When teasing a friend about one overly strong flaw
+- When a game character has hilariously lopsided stats
+- When laughing at yourself for only getting sleepy during exams
+- When summarizing a celebrity's quirks in one image
+avoid:
+- 외모·장애·출신을 깎아내리는 조롱 글
+- 허락 없이 남의 사진으로 결과를 만들어 올리는 경우
+avoid_en:
+- Mocking someone's looks, disability, or background
+- Posting edited results with someone's photo without consent
+swap:
+  keep:
+  - 재료를 조금씩 넣다 마지막에 와르르 쏟는 흐름
+  change:
+  - 주인공 이름과 들어가는 재료 항목
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 3~4칸으로 끊어 앞 두 칸은 정상적인 장점, 마지막 칸은 반전 단점으로 터뜨린다.
+  example:
+    situation: 잠이 너무 많은 친구 생일 축하 짤을 만들 때
+    text: 성실함 한 스푼… 어이쿠 늦잠을 쏟았네!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2013
+risk:
+  level: mid
+  note: 틀 아이디어는 자유롭게 쓰되 봉봉 원본 그림이나 캡처를 그대로 가져다 쓰는 건 주의해야 해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people: []
+  works:
+  - 신이 나를 만들 때
+  situations:
+  - 성격
+  - 단점
+  - 자기소개
+  - 밸런스
+  see:
+  - 신
+  - 그릇
+  - 3컷 만화
+  topic:
+  - 애니·만화
+  from:
+  - 봉봉(vonvon)
+  find:
+  - 신이 재료 쏟는 만화 짤
+  - 한 스푼 넣고 쏟는 짤
+  - 페이스북 테스트 짤
+  - 어이쿠 손이 미끄러졌네 밈
+variants:
+- text: 신이 나를 만들때 블소 버전
+  note: 게임 커뮤니티 유저가 직업별 약점을 넣어 패러디한 글
+  src: https://bns.plaync.com/board/free/view?articleId=5c6d1ca0d11ae70001daf7c3&isNotice=false
+  text_en: When God made me (Blade & Soul version)
+  note_en: Forum parody plugging in game class flaws

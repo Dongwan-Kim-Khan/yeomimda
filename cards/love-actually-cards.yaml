@@ -1,0 +1,108 @@
+id: love-actually-cards
+name:
+  ko: 러브 액츄얼리 스케치북 고백
+  en: Love Actually cue card confession
+aliases:
+- 스케치북 고백
+- 스케치북 프러포즈
+- To me, you are perfect
+kind: scene
+origin:
+  region: global
+  source: 영화 〈러브 액츄얼리〉(2003)
+  year: 2003
+  who: 마크(앤드류 링컨 분)
+  line: 내게 당신은 너무 완벽해요
+  look: 문 앞에 선 남자가 글을 적은 큰 종이를 한 장씩 넘기는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EB%9F%AC%EB%B8%8C%20%EC%95%A1%EC%B8%84%EC%96%BC%EB%A6%AC
+  src2: https://news.nate.com/view/20261225n00361
+fetch:
+  query:
+  - 러브 액츄얼리 스케치북 고백
+  - Love Actually cue card scene
+  urls:
+  - url: https://www.youtube.com/watch?v=DFgGb_R_8x8
+    start: '0:58.0'
+    end: '1:06.0'
+    note: 문 앞에서 '내게 당신은 완벽해요'라는 뜻의 영어 카드를 넘겨 보이는 장면
+  local: null
+meaning: 말 대신 종이를 넘기며 하는 고백
+explain: 영화 〈러브 액츄얼리〉에서 마크가 줄리엣의 집 문 앞에서 말없이 스케치북을 넘기며 마음을 전하는 장면. 여러 작품과 방송이 따라 했다. 소리 내어 하기 힘든 말을 종이에 적어 한 장씩
+  보여 줄 때 쓴다.
+meaning_en: The doorstep scene where feelings are confessed silently with cue cards, widely parodied.
+emotion:
+- 설렘
+- 진심
+- 웃김
+use_when:
+- 크리스마스에 좋아하는 사람에게 고백을 준비할 때
+- 친구에게 말로 하기 쑥스러운 고마움을 전할 때
+- 부모님께 용돈 인상을 조심스럽게 건의할 때
+- 팀플 조장이 말없이 마감 시간을 한 장씩 보여 줄 때
+- 도서관에서 소리 없이 밥 먹으러 가자고 할 때
+use_when_en:
+- When you prepare a Christmas confession
+- When you're too shy to say thank you out loud
+- When you carefully ask your parents for a bigger allowance
+- When your team leader silently flips through the deadlines
+- When you silently invite a friend to lunch in the library
+avoid:
+- 원하지 않는 상대의 집 앞에 찾아가 하는 고백
+- 광고·공모전에 영화 장면 그대로 쓰기
+avoid_en:
+- Showing up at the door of someone who doesn't want it
+- Using the film clip in ads or contests
+swap:
+  keep:
+  - 종이를 한 장씩 넘기는 구성
+  change:
+  - 종이에 적는 말
+edit:
+  layout: hero
+  sec: 8
+  audio: original
+  note: 종이 넘기는 소리만 살리고 한 장에 한 문장씩, 마지막 장에서 웃음을 준다.
+  example:
+    situation: 조원에게 마감을 조용히 알려야 할 때
+    text: 크리스마스니까 말할게. 마감은 내일이야
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면은 저작권이 있으니 직접 따라 찍는 편이 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 앤드류 링컨
+  - 키이라 나이틀리
+  works:
+  - 러브 액츄얼리
+  situations:
+  - 크리스마스
+  - 연말
+  - 고백
+  see:
+  - 스케치북
+  - 문 앞
+  - 남자
+  topic:
+  - 영화
+  - 영어권 밈
+  - 연애
+  from:
+  - 러브 액츄얼리
+  find:
+  - 스케치북 넘기면서 고백
+  - 문 앞에서 종이 들고 있는 남자
+  - 크리스마스 고백 영화 장면
+  - 말없이 글씨 보여주기

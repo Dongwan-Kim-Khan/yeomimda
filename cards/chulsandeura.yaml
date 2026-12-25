@@ -1,0 +1,115 @@
+id: chulsandeura
+name:
+  ko: 출산드라
+  en: Chulsandeura (Away with the skinny!)
+aliases:
+- 날씬한 것들은 가라
+- 이 세상에 날씬한 것들은 가라
+- 뚱뚱교 교주
+kind: scene
+origin:
+  region: kr
+  source: 개그콘서트 (KBS2) '봉숭아 학당'
+  year: 2005
+  who: 출산드라(김현숙 분)
+  line: 이 세상에 날씬한 것들은 가라~! 이제 곧 뚱뚱한 자들의 시대가 오리니.
+  look: 폭탄 머리에 분홍 리본을 달고 흰 도포를 입은 김현숙이 두 팔을 크게 벌리며 비장하게 외치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%B6%9C%EC%82%B0%EB%93%9C%EB%9D%BC
+  src2: https://www.dispatch.co.kr/723199
+fetch:
+  query:
+  - 개그콘서트 봉숭아학당 출산드라 날씬한 것들은 가라
+  urls:
+  - url: https://www.youtube.com/watch?v=EIWZJ9XDBR4
+    start: '2:40.9'
+    end: '2:47.8'
+    note: 'KBS COMEDY: 크큭티비 — 출산드라 김현숙이 두 팔을 벌리고 ''이 세상의 날씬한 것들은 가라''를 외치는 장면'
+  local: null
+meaning: 다이어트를 접고 먹방이나 야식을 당당하게 선언할 때 쓰는 유쾌한 구호
+explain: 2005년 KBS 〈개그콘서트〉 '봉숭아 학당'에서 배우 겸 개그우먼 김현숙이 연기한 '뚱뚱교 교주' 캐릭터와 대표 대사다. 실제 방송 영상에서는 '이 세상의 날씬한 것들은 가라'라고
+  외친다. 다이어트를 포기하거나 푸짐하게 먹는 순간을 당당하게 합리화할 때 쓴다.
+meaning_en: A bold 2005 Gag Concert character played by Kim Hyun-sook proclaiming the era of eating well, used when
+  happily ditching a diet.
+emotion:
+- 당당
+- 비장
+- 과장
+- 웃김
+use_when:
+- 다이어트 선언 하루 만에 야식으로 치킨과 떡볶이를 시켰을 때
+- 뷔페에 가서 접시를 산처럼 쌓아 올릴 때
+- 겨울이 와서 운동 대신 이불 속에서 귤을 까먹을 때
+- 연휴 동안 살이 쪘지만 일단 맛있게 먹기로 결심했을 때
+use_when_en:
+- When ordering fried chicken and tteokbokki one day into a diet
+- When piling your plate sky-high at a buffet
+- When choosing tangerines under a blanket over winter workouts
+- When gaining holiday weight and deciding to just enjoy the food
+avoid:
+- 타인의 체형이나 외모를 조롱·비하하는 영상
+- 특정 종교나 임산부를 폄하하는 맥락의 콘텐츠
+avoid_en:
+- Videos mocking or shaming anyone's body or appearance
+- Content disparaging religions or pregnant people
+swap:
+  keep:
+  - 설교하듯 웅장한 외침
+  - 두 팔을 벌린 구도
+  change:
+  - '''날씬한 것들''과 ''뚱뚱한 자들'' 자리의 대상'
+edit:
+  layout: hero
+  sec: 7.0
+  audio: original
+  note: 약 7초 클립을 쓰거나 앞 문장 3초만 잘라 야식 주문 버튼 컷 뒤에 붙인다.
+  example:
+    situation: 점심에 샐러드 먹어 놓고 밤 11시에 라면 물 올릴 때
+    text: 이 세상에 날씬한 것들은 가라~!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2005
+risk:
+  level: high
+  note: KBS 개그콘서트 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 김현숙
+  works:
+  - 개그콘서트
+  situations:
+  - 다이어트 포기
+  - 야식
+  - 폭식
+  - 합리화
+  see:
+  - 폭탄 머리
+  - 분홍 리본
+  - 흰 의상
+  - 양팔 벌림
+  topic:
+  - 코미디
+  - 예능
+  - 말투·대사
+  from:
+  - 개그콘서트
+  find:
+  - 개콘 폭탄머리 흰옷 여자
+  - 먹어라 네 시작은
+  - 뚱뚱한 자들의 시대
+  - 김현숙 개콘 캐릭터
+variants:
+- text: 이 세상의 S라인은 가라~! 이제 곧 D라인의 시대가 오리니..
+  note: 2009년 개그콘서트 10주년 특집에서 김지선이 선보인 '번식드라' 패러디
+  src: https://namu.wiki/w/%EC%B6%9C%EC%82%B0%EB%93%9C%EB%9D%BC
+  text_en: Away with S-lines! The era of D-lines is coming!
+  note_en: A 2009 Gag Concert 10th-anniversary parody by Kim Ji-sun

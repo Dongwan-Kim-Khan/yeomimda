@@ -1,0 +1,103 @@
+id: tteoksang
+name:
+  ko: 떡상·떡락
+  en: Tteoksang & Tteokrak (Skyrocket / Crash)
+aliases:
+- 떡상
+- 떡락
+- 떡상하다
+- 떡락하다
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 비트코인 갤러리
+  year: null
+  who: null
+  line: 떡상 / 떡락
+  look: 그래프나 수치가 수직으로 치솟거나 뚝 떨어지는 상황을 가리키는 대조 표현
+  verified: web
+  src: https://namu.wiki/w/%EB%96%A1%EC%83%81
+  src2: https://www.yugacrew.com/yugawiki/%EB%96%A1%EC%83%81
+fetch:
+  query:
+  - 떡상 떡락 비트코인 갤러리
+  urls: []
+  local: null
+meaning: 가격이나 수치가 갑자기 크게 오름(떡상)과 크게 떨어짐(떡락)
+explain: 과도함을 강조하는 속어 접두사 '떡-'에 '상(상승)'과 '락(하락)'을 붙였다. 디시인사이드 비트코인 갤러리에서 쓰기 시작해 2018년 국립국어원 신어 자료집에도 실렸다. 주식·코인
+  시세는 물론 조회수·음원 순위·게임 등급이 갑자기 오르내릴 때 쓴다.
+meaning_en: Community slang pairing the emphatic prefix 'tteok-' with rise (sang) and fall (rak) to mean skyrocketing
+  or crashing.
+emotion:
+- 환호
+- 충격
+- 희비
+use_when:
+- 관심 종목이나 보유 코인 그래프가 하루 만에 크게 출렁일 때
+- 평소 조회수 백 회 나오던 영상이 갑자기 수만 회를 찍었을 때
+- 연습하던 게임 캐릭터 등급이나 승률이 순식간에 떨어졌을 때
+- 별 기대 없이 올린 중고 물건에 문의가 몰릴 때
+use_when_en:
+- When a stock or crypto chart swings sharply in a single day
+- When a video that usually gets 100 views suddenly hits tens of thousands
+- When your game rank or win rate plummets overnight
+- When a casual secondhand listing suddenly gets flooded with messages
+avoid:
+- 정식 경제 리포트나 공적 보도 자료
+- 어르신이나 거래처에 보내는 투자 안내
+avoid_en:
+- Formal economic reports or official press releases
+- Investment memos for clients or older audiences
+swap:
+  keep:
+  - '''떡-'' 접두사가 주는 과장감'
+  change:
+  - 대상(주가·조회수·인기·티어)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 빨간 상승 화살표나 파란 하락 화살표 효과와 묶으면 직관적으로 읽힌다.
+  example:
+    situation: 올린 쇼츠 조회수가 밤사이 급증했을 때
+    text: 자고 일어났더니 조회수 떡상함
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 커뮤니티에서 온 말이지만 비속어 수준은 아니고 권리 문제도 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 급등
+  - 폭락
+  - 조회수 폭발
+  - 반전
+  see:
+  - 그래프
+  - 화살표
+  - 글자
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 경제·주식
+  - 돈
+  from:
+  - 디시인사이드 비트코인 갤러리
+  find:
+  - 주식 폭등 폭락 은어
+  - 코인 급등 급락 말
+  - 조회수 갑자기 터짐
+  - 가즈아 같이 쓰는 말

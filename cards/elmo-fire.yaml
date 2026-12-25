@@ -1,0 +1,140 @@
+id: elmo-fire
+name:
+  ko: 불타는 엘모
+  en: Elmo Rise
+aliases:
+- Elmo fire
+- Elmo Rise
+- Hellmo
+- 엘모 라이즈
+kind: image
+origin:
+  region: global
+  source: 엘모 케이크 사진(2012-11 CakeWrecks)을 불 배경에 합성한 GIF(2014-02, Know Your Meme)
+  year: 2014
+  who: 엘모
+  line: null
+  look: 엘모가 두 팔 들고 뒤에 불길
+  verified: web
+  src: https://knowyourmeme.com/memes/elmo-rise
+fetch:
+  query: []
+  urls:
+  - url: https://media.giphy.com/media/11qCjC856PSmnm/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: S Reactions Genius GIF'
+  - url: https://www.youtube.com/watch?v=eEYWjsxTKP4
+    start: null
+    end: null
+    note: The Daily Dot — 원본 영상 없음. 설명 영상 Daily Dot 3:51
+  - url: https://www.cakewrecks.com/home/2012/11/1/and-who-are-you-supposed-to-be.html
+    start: null
+    end: null
+    note: '이미지 밈이라 영상 시각 없음. 최초 게시: CakeWrecks.com 2012-11-01 글 ''And Who Are YOU Supposed To Be?''(엘모 모양 케이크 사진,
+      페이지 열어 확인).'
+  local: null
+template:
+  url: https://i.imgflip.com/29s5ao.jpg
+  page: https://imgflip.com/meme/137362128/elmo-fire
+  file: cache/_templates/elmo-fire.jpg
+  size:
+  - 1280
+  - 720
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: 불타는 엘모 고해상도 정지 틀(1280x720).
+meaning: 다 불태워 버리는 혼돈
+explain: 엘모 케이크 사진을 불길 배경에 합성한 GIF로, 엘모가 두 팔을 들고 서 있다. 다 망해 가는데 오히려 신나거나 분노가 폭발해 모든 걸 불태우고 싶을 때 쓴다.
+meaning_en: Chaos that burns everything down.
+emotion:
+- 혼돈
+- 광기
+use_when:
+- 다 망해 가는데 신난 나
+- 분노 폭발
+- 마감 하루 전 모든 걸 포기하고 야식을 시킬 때
+- 발표 전날 다 망했는데 오히려 웃음이 날 때
+- 통장이 마이너스인데 월급날 전날 쇼핑을 할 때
+use_when_en:
+- Me, excited while everything falls apart
+- An explosion of anger
+- Giving up the day before the deadline and ordering a midnight snack
+- When everything has fallen apart before the presentation and you just laugh
+- Shopping the day before payday with a negative balance
+avoid:
+- 엘모 캐릭터 이미지를 그대로 상업 영상에 쓰기(캐릭터 저작권)
+- 실제 화재·재난 소식에 얹기
+- 두 팔 + 불길 구도 없이 글자만 쓰기
+avoid_en:
+- Using the Elmo image as is in a commercial video (character copyright)
+- Adding it to real fire or disaster news
+- Using only text without the raised arms + flames layout
+swap:
+  keep:
+  - 두 팔 + 불
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 주인공 칸에 2초. 다 망해 가는데 신난 컷에 두 팔 든 엘모 합성을 박에 맞춰 올린다. 소리 없음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 캐릭터에 저작권이 있어요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people: []
+  works:
+  - 세서미 스트리트
+  - CakeWrecks.com
+  situations:
+  - 혼돈
+  - 분노
+  - 재앙
+  - 다 태워버림
+  - 불
+  - 지옥
+  - 악마 소환
+  see:
+  - 인형
+  - 불
+  - 캐릭터
+  - 두 팔
+  topic:
+  - 캐릭터
+  - 인터넷 문화
+  - 영어권 밈
+  from:
+  - 세서미 스트리트
+  find:
+  - 불타는 빨간 인형
+  - 두 팔 든 엘모
+  - 뒤에 불길
+  - 혼돈의 상태
+  - 다 태워 버리고 싶을 때
+  - 지옥 같은 상황
+  - 분노의 인형
+  - 지옥 엘모
+variants:
+- text: rise
+  note: 2013-06-28 Tumblr에서 CakeWrecks 이미지를 리블로그하며 단 말
+  src: https://knowyourmeme.com/memes/elmo-rise
+  note_en: 2013-06-28 Tumblr reblog of a cake photo
+- text: All hail Hellmo, our dark lord of the internet
+  note: 2014-02-14 Gnarville에 불 배경 GIF와 함께 올라온 캡션
+  src: https://knowyourmeme.com/memes/elmo-rise
+  best: true
+  note_en: 'Know Your Meme: 2014-02-14 Gnarville caption with fire-background GIF'

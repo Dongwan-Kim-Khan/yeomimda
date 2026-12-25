@@ -1,0 +1,119 @@
+id: jeotgarak-walking
+name:
+  ko: 젓가락워킹 챌린지
+  en: null
+aliases:
+- 젓가락 워킹
+- 젓가락 워킹 챌린지
+- 런꾸(런웨이 꾸미기)
+kind: format
+origin:
+  region: kr
+  source: 인스타그램 크리에이터가 올린 젓가락 영상 (2026년 2월)
+  year: 2026
+  who: null
+  line: null
+  look: 젓가락 두 개가 또각 소리 비트에 맞춰 걷다가 글자 카드를 걷어참
+  verified: web
+  src: https://letter.wepick.kr/post/24343
+fetch:
+  query:
+  - 젓가락워킹 챌린지
+  - 젓가락인데 왜시크해
+  urls:
+  - url: https://www.instagram.com/p/DVP0pGCkhbt/
+    start: null
+    end: null
+    note: 젓가락 두 개를 '롱다리 모델'처럼 걷게 연출한 영상으로 시작된 챌린지(위픽 2026-02-28). 원본은 인스타 릴스라 유튜브에서 못 찾았고 로그인이 필요해 열어 보지 못함.
+  local: null
+meaning: 젓가락을 모델처럼 걷게 해 걱정을 차 버리는 챌린지
+explain: 2026년 2월 한 창작자가 올린 영상에서 퍼졌다. 또각 소리에 맞춰 젓가락 두 개가 걷다가 '걱정', '스트레스' 같은 글자를 걷어찬다. 고민을 시크하게 날려 버리고 싶을 때 쓴다.
+meaning_en: Two chopsticks strut like runway models and kick away a worry written on paper.
+emotion:
+- 시크
+- 후련함
+- 장난
+use_when:
+- 월요일 아침 쌓인 업무 목록을 보고 한숨이 나올 때
+- 학식을 기다리며 젓가락으로 학점 걱정을 걷어찰 때
+- 월세 나가는 날 통장 잔고를 보고 태연한 척할 때
+- 전 애인 생각이 날 때 종이에 이름 대신 '미련'을 적을 때
+use_when_en:
+- When the Monday to-do list makes you sigh
+- When you kick GPA worries away while waiting for lunch
+- When you act unfazed on rent day
+- When you write 'lingering feelings' on paper to kick it away
+avoid:
+- 음악 저작권을 확인하지 않고 공모전·광고에 쓰기
+- 젓가락을 입에 넣을 물건과 섞어 위생을 해치기
+avoid_en:
+- Contest entries or ads without checking the song
+- Unhygienic mixing of the chopsticks with things that go in your mouth
+swap:
+  keep:
+  - 비트 맞춘 또각 워킹
+  - 걷어차기
+  change:
+  - 걷어찰 걱정 낱말
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 종이에 걱정거리를 적어 세우고, 또각 소리 박마다 젓가락을 한 걸음씩 옮기다 마지막 박에 차 넘긴다.
+  example:
+    situation: 시험 걱정을 걷어찰 때
+    text: 젓가락 워킹
+    situation_en: Kicking away exam worries
+    text_en: 젓가락 워킹 (chopstick walking)
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-02
+risk:
+  level: mid
+  note: 사용한 음원을 확인하고 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 인스타그램 @sa.ram470 크리에이터
+  situations:
+  - 걱정 걷어차기
+  - 스트레스 날리기
+  - 비트 챌린지
+  - 책상 위 런웨이
+  - 브랜드 홍보
+  - 노출 없는 챌린지
+  see:
+  - 젓가락
+  - 런웨이
+  - 글자 카드
+  topic:
+  - 틱톡 챌린지
+  - 효과음
+  - 인터넷 문화
+  find:
+  - 젓가락이 걷는 영상
+  - 젓가락 런웨이
+  - 비트에 맞춰 걷기
+  - 걱정을 걷어차기
+  - 또각또각 소리
+  - 소품이 걷는 챌린지
+  - 인스타 비트 챌린지
+variants:
+- text: '#젓가락인데 #왜시크해 #내걱정도 #하찮아지는느낌'
+  note: '위픽레터 2026-02-28: 챌린지 해시태그'
+  src: https://letter.wepick.kr/post/24343
+  best: true
+  text_en: '#TheyreJustChopsticks #WhySoChic #EvenMyWorries #FeelTrivial'
+  note_en: 'Wepick Letter 2026-02-28: challenge hashtags'
+- text: '여행 업계: ''환전 안 했을 때''·''숙소 예약 누락''·''언어 장벽''을 걷어차기'
+  note: 브랜드가 활용한 예(걷어차는 글자를 바꿔 씀)
+  src: https://letter.wepick.kr/post/24343
+  use: false

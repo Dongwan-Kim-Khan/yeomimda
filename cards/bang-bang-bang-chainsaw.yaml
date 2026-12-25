@@ -1,0 +1,154 @@
+id: bang-bang-bang-chainsaw
+name:
+  ko: BANG BANG BANG (체인소맨 팬곡)
+  en: BANG BANG BANG
+aliases:
+- 뱅뱅뱅 체인소맨
+- 덴지 vs 요루 노래
+- 중2 BANG BANG BANG
+- BANG BANG BANG 체인소맨
+- 체인소맨 덴지 요루 노래
+- bbpanzu BANG BANG BANG
+- 덴지 패배 노래
+- 요루 춤
+kind: sound
+origin:
+  region: global
+  source: FNF 모드로 유명한 bbpanzu의 체인소 맨 팬메이드 영상·곡(2부, 덴지가 허무하게 패한 뒤)
+  year: 2026
+  who: bbpanzu
+  line: null
+  look: 쓰러진 덴지 옆에서 요루가 춤추는 장면 편집, 독자를 티배깅하는 것 같다는 반응에서 밈
+  verified: checked
+  src: https://namu.wiki/w/BANG%20BANG%20BANG
+fetch:
+  query:
+  - BANG BANG BANG bbpanzu Chainsaw Man
+  - BANG BANG BANG 체인소맨 밈
+  - 뱅뱅뱅 체인소맨 노래
+  urls:
+  - url: https://www.youtube.com/watch?v=bIiIrXM7BUA
+    start: '0:16.0'
+    end: '0:28.0'
+    note: bb-panzu(공식) — 'BANG BANG BANG - Chainsaw Man Song'(181초, 2026-03-23). 0:18~0:27 흑백 만화 화면에 'BANG BANG'
+      큰 글자가 뜨는 첫 후렴이 대표 구간.
+  local: null
+meaning: 허무하게 진 상대 옆에서 춤추며 놀리는 노래
+explain: bbpanzu가 만든 '체인소 맨' 팬 영상과 곡이다. 덴지가 허무하게 진 뒤 쓰러진 옆에서 요루가 춤추는 장면이 약 올리는 것 같다는 반응과 함께 밈이 됐다. 누가 어이없게 졌을 때
+  승리를 뽐내며 놀릴 때 쓴다.
+meaning_en: A Chainsaw Man fan song for dancing beside someone who lost pathetically
+emotion:
+- 허무
+- 조롱
+- 중2병
+use_when:
+- 호언장담하던 친구가 게임에서 10초 만에 졌을 때
+- 가위바위보에 져서 설거지하는 룸메이트 옆에 섰을 때
+- 마지막 치킨 조각을 내가 먼저 집어 갔을 때
+- 내기 볼링에서 역전승하고 계산서를 넘길 때
+use_when_en:
+- When a boastful friend loses a match in ten seconds
+- When your roommate loses rock-paper-scissors and has to wash up
+- When you snatch the last piece of chicken first
+- When you win the bowling bet on the last frame and hand over the bill
+avoid:
+- 체인소맨 2부 스포일러가 담긴 장면과 함께 쓰기
+- 진짜 패배·상실로 슬퍼하는 사람을 놀리는 용도
+- 음원을 길게 틀기(저작권)
+avoid_en:
+- Pairing it with scenes that spoil Chainsaw Man Part 2
+- Teasing someone who is truly sad over a real loss or defeat
+- Playing the track for a long time (copyright)
+swap:
+  keep:
+  - 곡 도입·춤 타이밍
+  change:
+  - 붙이는 상황·인물
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 진 컷 바로 뒤에 곡 앞부분을 3초 안쪽으로 깔고, 이긴 사람이 옆에서 춤추는 컷을 붙인다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 노래와 만화 원작에 저작권이 있고, 체인소맨 2부 내용이 스포일러가 될 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - bbpanzu
+  - 덴지
+  - 요루
+  - 우에다 레이나
+  - 해리 S. 트루먼
+  - 셜리 배시
+  works:
+  - 체인소 맨 2부 전쟁의 악마 결전
+  - Friday Night Funkin' 모드
+  - 007 다이아몬드는 영원히 (Diamonds Are Forever 샘플링)
+  - IRIS OUT
+  situations:
+  - 허무한 패배
+  - 승자가 춤춤
+  - 조롱
+  - 허탈
+  - 결전 끝
+  - 체인소맨 팬곡
+  see:
+  - 춤
+  - 쓰러진 사람
+  - 애니 캐릭터
+  topic:
+  - 애니·만화
+  - 노래
+  - 게임
+  - 효과음
+  from:
+  - 체인소맨
+  find:
+  - 쓰러진 상대 옆에서 춤
+  - 승자가 춤추는 장면
+  - 허무하게 진 상대
+  - 조롱 춤
+  - 애니 팬송
+  - 승리 후 춤
+variants:
+- text: 리믹스 버전
+  note: 나무위키 패러디 목록
+  src: https://namu.wiki/w/BANG%20BANG%20BANG
+  use: false
+- text: 발디 버전
+  note: 나무위키 패러디 목록
+  src: https://namu.wiki/w/BANG%20BANG%20BANG
+  use: false
+- text: 주술회전 버전
+  note: 나무위키 패러디 목록
+  src: https://namu.wiki/w/BANG%20BANG%20BANG
+  use: false
+- text: 주술회전 버전 2
+  note: 나무위키 패러디 목록
+  src: https://namu.wiki/w/BANG%20BANG%20BANG
+  use: false
+- text: BANG BANG BANG meme | UNDERTALE
+  note: '유튜브 쇼츠 제목: 언더테일 캐릭터 애니메이션에 붙임'
+  src: https://www.youtube.com/shorts/H2w0BwWva54
+  note_en: 'YouTube Shorts title: on an Undertale character animation'
+- text: 'BANG BANG BANG  ib:bbpanzu #squidgame3 #오징어게임3 #animation'
+  note: '유튜브 쇼츠 제목: 오징어게임3 애니메이션에 붙임'
+  src: https://www.youtube.com/shorts/X_unGfcwnac
+  text_en: 'BANG BANG BANG ib:bbpanzu #squidgame3 #animation'
+  note_en: YouTube Shorts title on a Squid Game 3 animation
+- text: '[2015년작] 안되겠소 쏩시다 BANG BANG BANG'
+  note: '유튜브 쇼츠 제목: 야인시대 ''안되겠소 쏩시다'' 장면과 섞음'
+  src: https://www.youtube.com/shorts/dZyiB6vlACo
+  text_en: '[2015] This won''t work, let''s shoot BANG BANG BANG'
+  note_en: 'Shorts title: mixed with the Yainsidae ''let''s shoot'' scene'

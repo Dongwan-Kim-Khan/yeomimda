@@ -1,0 +1,109 @@
+id: umai
+name:
+  ko: 우마이!
+  en: Umai! / Tasty! (Demon Slayer)
+aliases:
+- 렌고쿠 우마이
+- 맛있다 렌고쿠
+kind: scene
+origin:
+  region: global
+  source: '극장판 귀멸의 칼날: 무한열차편 / 무한열차 TV판 1화'
+  year: 2020
+  who: 렌고쿠 쿄쥬로
+  line: 우마이!
+  look: 눈을 크게 뜬 채 도시락을 먹으며 우렁차게 외치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%9A%B0%EB%A7%88%EC%9D%B4
+  src2: https://namu.wiki/w/%EB%A0%8C%EA%B3%A0%EC%BF%A0%20%EC%BF%84%EC%A5%AC%EB%A1%9C
+fetch:
+  query:
+  - 렌고쿠 우마이
+  - 귀멸의 칼날 도시락 맛있다
+  urls:
+  - url: https://www.youtube.com/watch?v=7j31oE2Ctmg
+    start: '0:03.1'
+    end: '0:05.0'
+    note: 열차 안에서 렌고쿠가 눈을 크게 뜨고 '우마이!'를 외치는 장면
+  local: null
+meaning: 음식이 맛있을 때 진지하고 우렁차게 과장해 외치는 감탄사
+explain: '〈극장판 귀멸의 칼날: 무한열차편〉과 TV판 1화에서 염주 렌고쿠 쿄쥬로가 도시락을 먹으며 ''우마이!''(맛있다)를 거듭 외치는 장면이다. 극장판에서 17번이나 외쳐 유명해졌고 더빙판은
+  ''맛있다''로 나온다. 평범한 식사에도 진지하고 큰 목소리로 감탄할 때 쓴다.'
+meaning_en: 'Rengoku''s booming ''Tasty!'' from Demon Slayer: Mugen Train, used to exaggerate reactions to good
+  food.'
+emotion:
+- 감탄
+- 기쁨
+- 과장
+use_when:
+- 야근 뒤 시킨 국밥 첫 숟갈을 입에 넣었을 때
+- 배고플 때 먹는 편의점 삼각김밥이 예상보다 맛있을 때
+- 친구가 직접 해 준 요리가 의외로 괜찮았을 때
+- 시험 끝나고 먹는 첫 치킨을 한입 베어 물었을 때
+use_when_en:
+- Taking the first spoonful of hot soup after working late
+- When a convenience-store onigiri hits harder than expected
+- When your friend's home cooking turns out surprisingly good
+- Taking the first bite of fried chicken right after exams
+avoid:
+- 엄숙하거나 조용한 자리의 식사 리뷰
+- 극장판·TV판 장면을 허가 없이 광고 콘텐츠에 넣을 때
+avoid_en:
+- Solemn or quiet dining reviews
+- Using movie or anime clips in commercial ads without rights
+swap:
+  keep:
+  - 눈을 부릅뜬 표정과 힘찬 '우마이!' 외침
+  - 짧게 반복되는 먹방 리듬
+  change:
+  - 감탄하는 음식 종류
+edit:
+  layout: hero
+  sec: 2.0
+  audio: original
+  note: 한입 베어 무는 순간 1~2초짜리 외침을 겹친다.
+  example:
+    situation: 공강 시간에 처음 먹어본 학식 돈까스가 생각보다 바삭할 때
+    text: 우마이!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 극장판·애니메이션 장면과 음성이라 그대로 쓰면 저작권 문제가 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 렌고쿠 쿄쥬로
+  works:
+  - '귀멸의 칼날: 무한열차편'
+  situations:
+  - 먹방
+  - 감탄
+  - 맛집
+  - 식사
+  see:
+  - 도시락 먹는 남자
+  - 눈 크게 뜬 얼굴
+  - 열차 안
+  topic:
+  - 애니·만화
+  - 영화
+  - 일본 밈
+  - 말투·대사
+  - 음식
+  from:
+  - 귀멸의 칼날
+  find:
+  - 기차에서 도시락 먹으며 맛있다
+  - 렌고쿠 도시락 짤
+  - 귀멸의 칼날 우마이
+  - 과장된 먹방 리액션

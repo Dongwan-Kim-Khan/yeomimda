@@ -1,0 +1,116 @@
+id: munhui-podo
+name:
+  ko: 문희는 포도가 먹고 싶은데
+  en: Mun-hee wants to eat grapes (High Kick!)
+aliases:
+- 문희는 포도가 먹구 싶은뎅
+- 애교 문희
+- 문희는 포도가 먹고찌뿐뒈
+kind: scene
+origin:
+  region: kr
+  source: 거침없이 하이킥 (MBC 시트콤) 66회
+  year: 2007
+  who: 나문희(나문희 분)
+  line: 문희는 포도가 먹고 싶은데
+  look: 안경을 쓴 할머니가 식탁에 앉아 입술을 내밀며 자기 이름을 넣어 애교를 부리는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%EB%82%98%EB%AC%B8%ED%9D%AC(%EA%B1%B0%EC%B9%A8%EC%97%86%EC%9D%B4%20%ED%95%98%EC%9D%B4%ED%82%A5)
+  src2: https://www.stardailynews.co.kr/news/articleView.html?idxno=278260
+fetch:
+  query:
+  - 거침없이 하이킥 문희는 포도가 먹고 싶은데 MBC
+  urls:
+  - url: https://www.youtube.com/watch?v=2H7JVhIWVUk
+    start: '3:35.8'
+    end: '3:41.8'
+    note: MBCentertainment — 식탁에서 나문희가 포도를 보며 애교를 부리고 '아앙' 하는 장면
+  local: null
+meaning: 자기 이름을 3인칭으로 넣는 과장된 애교 말투
+explain: MBC 시트콤 〈거침없이 하이킥〉 66회에서 나문희가 남편 이순재의 마음을 돌려 보려 부린 애교 대사다. 방송에서는 '여봉, 문희도 먹고 싶어요', '문희는 포도...'처럼 이어졌고,
+  이후 '문희는 포도가 먹고 싶은데'로 굳어 퍼졌다. 원하는 걸 능청스럽게 조를 때 쓴다.
+meaning_en: An overly cute third-person plea by Grandma Mun-hee in High Kick!, used jokingly whenever someone asks
+  for a favor or snack in an exaggerated cutesy voice.
+emotion:
+- 애교
+- 뻔뻔
+- 귀여움
+- 웃김
+use_when:
+- 친구에게 오늘 저녁 메뉴로 내가 먹고 싶은 걸 슬쩍 밀 때
+- 주말에 소파에 누워 동생에게 물이나 과자를 가져다 달라고 조를 때
+- 회의 끝나고 카페에서 디저트도 시켜 달라고 장난스럽게 말할 때
+- 연인이나 친구에게 뜬금없이 3인칭으로 선물을 조를 때
+use_when_en:
+- When you jokingly hint to friends which dinner menu you want tonight
+- When you lounging on the couch ask a sibling to grab you a snack
+- When you playfully lobby teammates to add dessert to the cafe order
+- When you tease a friend or partner with exaggerated third-person baby talk
+avoid:
+- 진지한 사과·업무 보고 자리
+- 상대가 불쾌해하는데도 혀 짧은 소리로 밀어붙이는 상황
+avoid_en:
+- Serious apologies or formal work reports
+- Pushing baby talk when the other person is clearly uncomfortable
+swap:
+  keep:
+  - 자기 이름을 넣은 3인칭 '~는 ○○가 먹고 싶은데' 틀
+  change:
+  - 이름과 원하는 것(포도→치킨·퇴근 등)
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 6초(아앙 포함) 또는 2.2초(대사만), 원음 그대로. 무표정한 상대 리액션을 붙이면 재미가 배가된다.
+  example:
+    situation: 야식으로 족발 먹고 싶은데 친구들이 샐러드 얘기할 때
+    text: 민수는 족발이 먹고 싶은데
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2007
+risk:
+  level: high
+  note: MBC 방송 장면이라 저작권은 방송사에 있고 배우 초상권도 주의해야 해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 나문희
+  - 이순재
+  works:
+  - 거침없이 하이킥
+  situations:
+  - 조르기
+  - 애교
+  - 간식
+  - 능청
+  see:
+  - 식탁
+  - 안경
+  - 할머니
+  - 아앙 표정
+  topic:
+  - 드라마
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 거침없이 하이킥
+  find:
+  - 할머니 애교 포도
+  - 나문희 3인칭 애교
+  - 하이킥 문희 여봉
+  - 포도가 먹고찌뿐뒈
+  - 원하는 거 조르는 짤
+variants:
+- text: 문희는 포도가 먹고찌뿐뒈
+  note: 영화 '오! 문희' 제작보고회 보도 기사 제목에서 발음을 살려 인용
+  src: https://www.stardailynews.co.kr/news/articleView.html?idxno=278260
+  text_en: Mun-hee wants to eat gwapes!
+  note_en: Cutesy spelling used in a Star Daily News headline for the film Oh! My Gran

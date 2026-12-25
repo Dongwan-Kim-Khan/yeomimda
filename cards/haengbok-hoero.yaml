@@ -1,0 +1,104 @@
+id: haengbok-hoero
+name:
+  ko: 행복회로
+  en: Happy Circuit (Wishful Thinking)
+aliases:
+- 희망회로
+- 행복회로 돌리다
+- 행복회로 풀가동
+kind: line
+origin:
+  region: kr
+  source: 실장석 2차 창작 설정
+  year: 2016
+  who: 인터넷 커뮤니티
+  line: 행복회로
+  look: 머릿속 회로를 돌리는 비유로 쓰는 말
+  verified: web
+  src: https://namu.wiki/w/%ED%96%89%EB%B3%B5%ED%9A%8C%EB%A1%9C
+  src2: https://www.sedaily.com/article/12531662
+fetch:
+  query:
+  - 행복회로
+  - 행복회로 풀가동
+  urls: []
+  local: null
+meaning: 불안한 현실에서 좋은 결말만 억지로 상상함
+explain: 2차 창작 캐릭터 '실장석'이 괴로울 때 행복한 망상에 빠지는 '행복회로' 설정에서 온 말로, 2016년쯤부터 쓰였고 2018년에는 일상에서도 흔해졌다. 가망이 적은 일을 두고 좋은 결말만
+  상상하며 버틸 때 쓴다.
+meaning_en: Forcing yourself to picture the best-case outcome in a bleak or uncertain situation, similar to inhaling
+  copium.
+emotion:
+- 자조
+- 기대
+- 웃김
+use_when:
+- 중간고사를 망치고 나서 기말 만점 시뮬레이션을 돌릴 때
+- 응원 팀이 꼴찌인데 가을야구 경우의 수를 따질 때
+- 소개팅 상대의 답장이 늦는데 바빠서 그런 거라며 위로할 때
+- 로또 1등 당첨되면 무엇부터 살지 밤새 계획할 때
+use_when_en:
+- Calculating how you can still get an A after bombing the midterm
+- Checking wild playoff odds when your team is in last place
+- Convincing yourself a late reply just means your crush is busy
+- Planning what to buy before the lottery numbers are even drawn
+avoid:
+- 건강이나 재난처럼 진지한 위험을 가볍게 넘기는 안내
+- 실제 피해자에게 근거 없는 낙관을 강요하는 말
+avoid_en:
+- Downplaying serious health or safety warnings
+- Telling someone facing real harm to just stay optimistic
+swap:
+  keep:
+  - 행복·희망 뒤의 회로 비유
+  - 현실과 기대의 큰 차이
+  change:
+  - 상상하는 분야(성적·스포츠·연애·코인)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 기대하는 표정이나 계산 화면 옆에 짧은 자막으로 얹기 좋다.
+  example:
+    situation: 면접에서 말 절고 나왔는데 압박 질문이었다며 위안 삼을 때
+    text: 행복회로 풀가동 중
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 일상에서 굳어진 말이라 영상이나 글에 편하게 써도 돼요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 정신승리
+  - 자조
+  - 기대
+  - 위로
+  see:
+  - 행복회로 글자
+  - 기대하는 표정
+  - 경우의 수 표
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 스포츠
+  - 말투·대사
+  from:
+  - 실장석 2차 창작
+  find:
+  - 희망회로 돌린다
+  - 억지 긍정 상상
+  - 정신승리 신조어
+  - 경우의 수 망상
+  - 코피움 한국어

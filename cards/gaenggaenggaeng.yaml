@@ -1,0 +1,104 @@
+id: gaenggaenggaeng
+name:
+  ko: 갱갱갱
+  en: Gang Gang Gang (Fleeky Bang)
+aliases:
+- 플리키뱅 갱갱갱
+kind: sound
+origin:
+  region: kr
+  source: Mnet 〈쇼미더머니11〉 플리키뱅 무대
+  year: 2022
+  who: 플리키뱅
+  line: 갱갱갱
+  look: 마이크를 잡고 드릴 비트 위에서 특유의 추임새 '갱갱갱'을 터뜨리는 래퍼
+  verified: checked
+  src: https://namu.wiki/w/%EA%B0%B1%EA%B0%B1%EA%B0%B1
+  src2: https://www.spotvnews.co.kr/news/articleView.html?idxno=564932
+fetch:
+  query:
+  - 플리키뱅 갱갱갱
+  - 쇼미더머니11 갱갱갱
+  urls:
+  - url: https://www.youtube.com/watch?v=2ZahTQm7A_g
+    start: '1:17.4'
+    end: '1:19.3'
+    note: Mnet TV — 〈쇼미더머니11〉 60초 심사 무대에서 플리키뱅이 '갱갱갱'을 외치는 장면
+  local: null
+meaning: 강한 리듬감으로 분위기를 확 띄울 때 외치는 힙합 추임새
+explain: 2022년 Mnet 〈쇼미더머니11〉에서 래퍼 플리키뱅이 드릴 비트에 맞춰 반복한 추임새에서 퍼졌다. 방송 직후 초·중학생 사이에서 따라 부르는 유행어가 됐고, 친구끼리 장난스럽게 텐션을
+  올리거나 리듬을 탈 때 쓴다.
+meaning_en: A punchy hip-hop ad-lib popularized by rapper Fleeky Bang on Show Me the Money 11 in 2022, shouted playfully
+  to hype up a moment or beat.
+emotion:
+- 신남
+- 텐션
+- 장난
+use_when:
+- 친구들이 모여 출발 직전 장난스럽게 기합을 넣을 때
+- 게임에서 연승을 이어 가며 들뜬 리액션을 찍을 때
+- 헬스장에서 마지막 세트를 시작하기 전 텐션을 끌어올릴 때
+- 평범한 등굣길 영상에 과장된 힙합 분위기를 얹을 때
+use_when_en:
+- When hyping up friends right before heading out
+- When reacting excitedly to a winning streak in a game
+- When pumping yourself up before the final set at the gym
+- When adding exaggerated hip-hop swagger to an ordinary commute clip
+avoid:
+- 조용해야 하는 시험장·도서관·장례식 같은 자리
+- 특정 집단이나 상대를 위협하는 듯한 연출
+avoid_en:
+- Quiet or solemn settings like libraries, exams, or funerals
+- Clips framed to intimidate or threaten someone
+swap:
+  keep:
+  - 짧고 강하게 끊어 치는 세 박자 추임새
+  - 자신감 넘치는 리듬감
+  change:
+  - 앞뒤에 붙이는 일상 상황이나 동작
+edit:
+  layout: audio_only
+  sec: 2.0
+  audio: original
+  note: 박자에 맞춰 1~2초만 짧게 끊어 넣고 자막을 세 번 튕기듯 띄운다.
+  example:
+    situation: 과제 마감 직전 커피를 원샷하고 키보드를 두드릴 때
+    text: 오늘 밤샘 간다 갱갱갱
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 방송 무대와 음원 구간이 원본이라 저작권은 방송사와 음원 권리자에게 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 플리키뱅
+  works:
+  - 쇼미더머니11
+  situations:
+  - 텐션
+  - 장난
+  - 리듬
+  - 응원
+  see:
+  - 래퍼
+  - 마이크
+  - 무대
+  topic:
+  - 예능
+  - 노래
+  - 말투·대사
+  from:
+  - 쇼미더머니
+  find:
+  - 쇼미11 래퍼 추임새
+  - 복도에서 따라 하는 힙합 말
+  - 플리키뱅 유행어

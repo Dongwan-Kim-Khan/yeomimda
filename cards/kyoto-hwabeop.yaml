@@ -1,0 +1,114 @@
+id: kyoto-hwabeop
+name:
+  ko: 교토식 화법
+  en: Kyoto-Style Speech (Passive-Aggressive Politeness)
+aliases:
+- 교토 화법
+kind: format
+origin:
+  region: global
+  source: 일본 교토 지역 완곡어법 고정관념·SNS 유머
+  year: null
+  who: null
+  line: 멋진 시계를 차고 계시네요
+  look: 겉으로는 정중하게 칭찬하지만 아래 괄호나 자막으로 반대 속뜻을 번역해 붙이는 구성
+  verified: web
+  src: https://namu.wiki/w/%EA%B5%90%ED%86%A0%EC%8B%9D%20%ED%99%94%EB%B2%95
+  src2: https://www.asiae.co.kr/article/2026081317482013542
+fetch:
+  query:
+  - 교토식 화법 예시
+  - 교토 화법 부부즈케
+  urls: []
+  local: null
+meaning: 겉말은 정중한 칭찬인데 속뜻은 거절·불만인 고도의 돌려 말하기
+explain: 일본 옛 수도 교토 사람들의 완곡한 말투에서 나온 밈이다. 손님에게 "멋진 시계를 차고 계시네요"라고 하면 이제 돌아가라는 뜻이고, 피아노 소리가 활기차다고 하면 시끄럽다는 뜻으로 해석한다.
+  한국에서는 충청도식 화법과 비교하며, 대놓고 화내기 애매할 때 웃으며 돌려 까는 글·영상으로 쓴다.
+meaning_en: A meme about overly polite Kyoto-style remarks where a glowing compliment secretly means a complaint
+  or dismissal.
+emotion:
+- 비꼼
+- 웃김
+- 당황
+- 눈치
+use_when:
+- 밤늦게까지 안 가는 손님이나 룸메이트에게 은근히 눈치를 줄 때
+- 조별 과제에서 이상한 아이디어를 낸 팀원 말을 웃으며 번역할 때
+- SNS에 '겉말 vs 속뜻' 비교 숏폼·카드뉴스를 만들 때
+- 윗집·옆방 소음을 유머러스하게 빗대어 투덜거릴 때
+use_when_en:
+- When hinting that a guest who stayed too late should head home
+- When translating a terrible group-project idea into polite praise
+- When making 'what they said vs. what they meant' comedy skits
+- When venting about noisy neighbors in a sarcastic tone
+avoid:
+- 실제 교토 출신 개인을 만나자마자 고정관념으로 몰아붙이기
+- 급하게 사과하거나 바로 거절해야 하는 계약·업무 메일에 쓰기
+avoid_en:
+- Stereotyping real people from Kyoto to their face
+- Using it in urgent contracts or business emails that need clear refusals
+swap:
+  keep:
+  - 지극히 정중한 칭찬 말투
+  - 실제 속뜻을 따로 밝혀 주는 반전
+  change:
+  - 상대가 한 행동
+  - 칭찬 소재
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 흰 자막으로 정중한 칭찬을 띄우고 1초 뒤 빨간 글씨나 작은 괄호 자막으로 속뜻을 붙이면 리듬이 잘 산다.
+  example:
+    situation: 새벽 2시에 과제 초안을 보낸 팀원에게 답장할 때
+    text: '밤늦게까지 열정이 대단하시네요 (속뜻: 내일 아침 발표인데 이제야 보내냐)'
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 지역 말투 유머라 표현 자체는 자유롭게 써도 되지만 특정 지역민 비하로 흐르지 않게 주의하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 돌려 까기
+  - 눈치
+  - 거절
+  - 겉과 속
+  see:
+  - 칭찬 자막
+  - 괄호 속뜻 번역
+  - 미소 짓는 표정
+  topic:
+  - 말투·대사
+  - 영어권 밈
+  - 일본 밈
+  from:
+  - 교토
+  - 일본 SNS
+  find:
+  - 겉말 속뜻 다른 일본 말투
+  - 칭찬인데 욕인 화법
+  - 집에 가라는 돌려 말하기
+  - 피아노 소리 활기차다 밈
+variants:
+- text: 따님의 피아노 소리가 활기차서 좋아요
+  note: 아시아경제 기사에서 SNS 대표 예시로 소개된 이웃 소음 표현
+  src: https://www.asiae.co.kr/article/2026081317482013542
+  text_en: Your daughter plays the piano with such lively energy!
+  note_en: Cited in Asia Economy as a classic SNS example meaning 'she is too loud.'
+- text: 부부즈케라도 드시겠어요?
+  note: 아시아경제 기사에서 교토를 상징하는 대표 완곡 표현으로 소개
+  src: https://www.asiae.co.kr/article/2026081317482013542
+  text_en: Would you care for some bubuzuke (rice in tea)?
+  note_en: Cited as the classic Kyoto stereotype hinting that a guest should leave.

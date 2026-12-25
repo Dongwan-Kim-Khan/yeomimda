@@ -1,0 +1,101 @@
+id: heundeureo-juseyo
+name:
+  ko: 흔들어 주세요
+  en: Please shake it (Sunny10)
+aliases:
+- 써니텐 흔들어 주세요
+- 써니텐 광고 문구
+kind: line
+origin:
+  region: kr
+  source: 해태음료 〈써니텐〉 광고 캠페인
+  year: 1976
+  who: 써니텐 광고
+  line: 흔들어 주세요
+  look: 과즙 탄산음료 병을 흔드는 옛날 TV 광고
+  verified: web
+  src: https://namu.wiki/w/%EC%8D%A8%EB%8B%88%ED%85%90
+  src2: https://www.mk.co.kr/news/etc/11897229
+fetch:
+  query:
+  - 써니텐 흔들어 주세요 광고
+  urls: []
+  local: null
+meaning: 불만 요소를 매력으로 바꾼 음료 광고 유행어
+explain: 1970년대 해태음료 〈써니텐〉의 광고 문구다. 천연과즙이 바닥에 가라앉자 이물질로 오해하는 불만이 나와, 흔들어 마시라는 말을 앞세워 매력으로 바꿨다. 가라앉은 음료를 건네거나 신나게
+  흔들자고 장난칠 때 쓴다.
+meaning_en: A classic 1976 Sunny10 soda slogan created to address natural pulp sediment, now quoted playfully whenever
+  shaking things up.
+emotion:
+- 흥겨움
+- 장난
+- 추억
+- 유쾌
+use_when:
+- 밑에 가루가 가라앉은 두유나 쉐이크를 마시기 전 건넬 때
+- 노래방에서 조용하던 친구에게 탬버린을 쥐여 줄 때
+- 복권이나 뽑기 통을 열기 전에 운을 빌며 흔들 때
+- 콘서트나 축제 영상에서 응원봉을 흔드는 장면에 자막을 달 때
+use_when_en:
+- When reminding someone to shake a settled soy milk or protein bottle
+- When handing a tambourine to a quiet friend at karaoke
+- When shaking a raffle box or lottery ticket for luck
+- When captioning fans waving light sticks at a concert
+avoid:
+- 실제 탄산음료나 캔을 세게 흔들어 터지게 하는 위험한 따라 하기
+- 해태음료의 옛 광고 영상을 허락 없이 상업 콘텐츠에 삽입하기
+avoid_en:
+- Actually shaking carbonated cans hard enough to burst
+- Reusing the original beverage commercial footage without permission
+swap:
+  keep:
+  - 밝게 부탁하는 '흔들어 주세요' 말투
+  change:
+  - 흔드는 물건이나 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 물건이나 손이 리듬감 있게 흔들리는 컷에 옛 광고 톤의 굵은 자막으로 넣는다.
+  example:
+    situation: 프로틴 쉐이크 가루가 뭉쳐 있는데 그냥 마시려는 헬스 친구에게
+    text: 흔들어 주세요
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 탄산음료 광고 문구라 원본 영상·CM송은 저작권 주의가 필요하고, 실제 탄산음료는 흔들면 터져 위험해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 써니텐
+  situations:
+  - 흥
+  - 장난
+  - 음료
+  - 추억
+  see:
+  - 탄산음료 병
+  - 춤
+  - 응원봉
+  topic:
+  - 광고
+  - 말투·대사
+  - 음식
+  from:
+  - 써니텐
+  find:
+  - 과즙 침전물 광고
+  - 1976 음료 광고
+  - 써니텐 옛날 광고
+  - 해태음료 문구

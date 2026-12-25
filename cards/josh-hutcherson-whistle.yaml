@@ -1,0 +1,114 @@
+id: josh-hutcherson-whistle
+name:
+  ko: 조시 허처슨 휘파람
+  en: Josh Hutcherson 'Whistle' Edit
+aliases:
+- 조쉬 허처슨 휘파람
+- 조시 허처슨 휘슬
+- Josh Hutcherson Whistle
+kind: scene
+origin:
+  region: global
+  source: 유튜브 팬 편집 영상 (2014)
+  year: 2014
+  who: 조시 허처슨
+  line: null
+  look: 분홍빛·과다 노출 색감으로 보정한 조시 허처슨 사진들이 휘파람 전주에 맞춰 넘어가는 영상
+  verified: checked
+  src: https://knowyourmeme.com/memes/josh-hutcherson-whistle-edit
+  src2: https://www.polygon.com/23984032/josh-hutcherson-whistle-edit-meme-trend-explained
+fetch:
+  query:
+  - Josh Hutcherson whistle edit
+  - 조시 허처슨 휘파람
+  - 조쉬 허처슨 휘슬
+  urls:
+  - url: https://www.youtube.com/watch?v=BbeeuzU5Qc8
+    start: '0:00.4'
+    end: '0:08.4'
+    note: 분홍빛으로 보정한 조시 허처슨 사진들이 휘파람 전주에 맞춰 넘어가는 2014년 원본 팬 편집 도입부
+  local: null
+meaning: 평범한 영상 중간에 휘파람 소리와 조시 허처슨 사진을 갑툭튀시키는 낚시 밈
+explain: 2014년 유튜브에 올라온 배우 조시 허처슨 팬 편집 영상이 원본이다. 조엘 메리가 커버한 플로 라이다의 〈Whistle〉 위에 배우 사진을 얹었다. 2023년 11월 〈프레디의 피자가게〉
+  개봉 뒤 틱톡에서 다시 발굴돼, 평범한 영상이나 사물 속에 이 장면을 숨겼다가 불쑥 띄우는 릭롤링식 낚시 밈으로 쓰였다. 한국에서도 2023년 12월부터 릴스에 퍼졌다.
+meaning_en: A 2014 fan photo-edit of actor Josh Hutcherson set to Joel Merry's cover of 'Whistle,' revived on TikTok
+  in late 2023 as a Rickroll-style bait-and-switch meme.
+emotion:
+- 황당
+- 낚임
+- 웃김
+- 추억
+use_when:
+- 평범한 일상 브이로그나 음식 사진인 척하다가 친구를 낚을 때
+- 중요한 정보나 반전 결과를 기다리게 만든 뒤 허탈하게 끝낼 때
+- 댓글·대댓글에서 뻔한 스포일러 대신 뜬금없는 짤로 받아칠 때
+- 오래된 2010년대 팬 편집 감성으로 장난스런 패러디를 만들 때
+use_when_en:
+- When baiting friends inside a seemingly normal vlog or food clip
+- When cutting a serious buildup into an anticlimactic reveal
+- When replying unexpectedly in comments like a Rickroll
+- When parodying earnest early-2010s fan edit aesthetics
+avoid:
+- 무관한 진지한 게시물 댓글창에 도배하기
+- 원본 음원이나 배우 사진을 상업 광고에 그대로 쓰기
+avoid_en:
+- Spamming unrelated serious posts in the comments
+- Using the cover song or actor photos directly in commercial ads
+swap:
+  keep:
+  - 휘파람 전주가 시작되는 타이밍
+  - 부담스럽게 밝고 분홍빛인 사진 전환
+  change:
+  - 앞부분 미끼 영상·장면
+  - 갑툭튀를 숨겨 두는 화면(냉장고·폰·사물)
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 휘파람 전주가 시작되는 0:00.4부터 'WHISTLE' 사진 전환까지 8초쯤. 평범한 화면 뒤에 갑자기 끊어 붙이면 낚시 느낌이 산다.
+  example:
+    situation: 기말고사 정답 공개한다고 적어 두고 3초 뒤 이 영상을 틀 때
+    text: (휘파람 전주 + 조시 허처슨 사진)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2023-11
+risk:
+  level: high
+  note: 배우 사진과 커버 음원(〈Whistle〉)이 함께 들어 있어 영상에 그대로 쓰면 저작권·초상권에 주의해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 조시 허처슨
+  - 플로 라이다
+  works:
+  - 헝거 게임
+  - 프레디의 피자가게
+  situations:
+  - 낚시
+  - 갑툭튀
+  - 반전
+  - 장난
+  see:
+  - 웃는 남자 사진
+  - 분홍빛 필터
+  - 슬라이드쇼
+  topic:
+  - 영어권 밈
+  - 유튜버·스트리머
+  - 노래
+  - 틱톡 챌린지
+  from:
+  - 유튜브
+  - 틱톡
+  find:
+  - 휘파람 남자 갑툭튀
+  - 릭롤링 닮은 배우 짤
+  - 2014 팬영상 낚시
+  - 헝거게임 피타 휘파람

@@ -1,0 +1,109 @@
+id: ogenki-desuka
+name:
+  ko: 오겡끼데스까
+  en: Ogenki desu ka (Love Letter)
+aliases:
+- 오겡키데스카
+- お元気ですか
+- 오겡끼데스까 와타시와 겡끼데스
+- 러브레터 눈밭
+kind: scene
+origin:
+  region: global
+  source: 일본 영화 〈러브레터〉(1995)
+  year: 1995
+  who: 와타나베 히로코(나카야마 미호 분)
+  line: 오겡키데스카, 와타시와 겡키데스!
+  look: 흰 눈밭에서 먼 산을 향해 두 손을 모아 외치는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EB%9F%AC%EB%B8%8C%EB%A0%88%ED%84%B0(1995)
+  src2: https://www.etoday.co.kr/news/view/1086453
+fetch:
+  query:
+  - 러브레터 오겡끼데스까
+  - お元気ですか 私は元気です ラブレター
+  urls:
+  - url: https://www.youtube.com/watch?v=L9y9aJ13oCI
+    start: '1:31.8'
+    end: '1:39.6'
+    note: 〈러브레터〉 재개봉 예고편의 설원에서 안부를 외치는 장면
+  local: null
+meaning: 눈밭에서 외치는 '잘 지내나요'
+explain: 영화 〈러브레터〉에서 히로코가 눈 덮인 산을 향해 '잘 지내나요, 저는 잘 지내요'라고 외치는 장면. 한국에서 패러디가 아주 많았다. 눈이 쌓였을 때나 멀어진 사람의 안부를 과장해서 물을
+  때 쓴다.
+meaning_en: The snowfield shout 'How are you? I am fine!', heavily parodied in Korea.
+emotion:
+- 그리움
+- 아련
+- 웃김
+use_when:
+- 눈 쌓인 운동장을 보자마자 외치고 싶을 때
+- 새해에 연락 끊긴 동창에게 안부를 보낼 때
+- 방학 동안 한 번도 못 본 과 친구를 개강 날 만났을 때
+- 보낸 안부에 답이 없어 혼잣말로 대답까지 할 때
+- 홋카이도 여행에서 설원 인증 영상을 찍을 때
+use_when_en:
+- When you see a snow-covered field and have to shout it
+- When you send a New Year message to a lost classmate
+- When you meet a classmate you haven't seen all break
+- When nobody replies and you answer your own question
+- When you film yourself on a snowfield in Hokkaido
+avoid:
+- 세상을 떠난 사람을 놀리는 데 붙이기
+- 광고·공모전에 영화 장면 그대로 쓰기
+avoid_en:
+- Using it to mock someone who has died
+- Using the film clip in ads or contests
+swap:
+  keep:
+  - 두 손 모아 길게 외치는 말투
+  change:
+  - 외치는 장소와 대답
+edit:
+  layout: hero
+  sec: 8
+  audio: original
+  note: 메아리 효과를 넣어 두 번 울리게 하고, 배경은 눈 화면.
+  example:
+    situation: 첫눈 온 캠퍼스에서 졸업한 선배가 떠오를 때
+    text: 오겡끼데스까
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면은 저작권이 있으니 직접 따라 하는 영상이 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 나카야마 미호
+  works:
+  - 러브레터
+  situations:
+  - 새해
+  - 연말
+  - 안부
+  - 눈 온 날
+  see:
+  - 눈밭
+  - 외치는 여자
+  - 산
+  topic:
+  - 영화
+  - 일본 밈
+  - 말투·대사
+  from:
+  - 러브레터
+  find:
+  - 눈밭에서 소리치는 여자
+  - 잘 지내나요 일본어
+  - 일본 영화 설원 장면
+  - 오겡끼 패러디

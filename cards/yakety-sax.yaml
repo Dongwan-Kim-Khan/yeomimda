@@ -1,0 +1,135 @@
+id: yakety-sax
+name:
+  ko: Yakety Sax(베니 힐 쫓기는 브금)
+  en: Yakety Sax
+aliases:
+- 베니 힐 쇼 테마곡
+- Benny Hill theme
+- 베니 힐 추격 음악
+kind: sound
+origin:
+  region: global
+  source: Boots Randolph 1963 / 베니 힐 쇼
+  year: null
+  who: Boots Randolph
+  line: null
+  look: null
+  verified: checked
+  src: https://en.wikipedia.org/wiki/Yakety_Sax
+  src2: null
+fetch:
+  query:
+  - Yakety Sax
+  urls:
+  - url: https://www.youtube.com/watch?v=8iDgMuLFyHQ
+    start: '0:00.0'
+    end: '0:12.0'
+    note: Boots Randolph - Topic(공식) — Boots Randolph 공식 Topic 채널 '"Yakety Sax"- Theme from the "Benny Hill Show"'.
+      음원이라 장면 없음.
+  - url: https://www.myinstants.com/en/instant/benny-hill/
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 색소폰 빠른 곡 - 코믹하게 쫓고 쫓기는 장면
+explain: Boots Randolph의 1963년 곡으로 〈베니 힐 쇼〉 테마로 유명한 빠른 색소폰 곡. 지각해 뛰거나 쫓고 쫓기는 장면을 코믹하게 만들 때 깐다.
+meaning_en: A fast saxophone tune (Benny Hill chase music) for comic chase scenes.
+emotion:
+- 허둥지둥
+- 코믹
+use_when:
+- 허둥지둥 달리는 컷·지각 컷
+- 빨리감기 속도에 맞춰 깔기
+- 지각해서 버스를 쫓아 뛰어갈 때
+- 강아지가 신발을 물고 도망가서 쫓을 때
+- 마감 5분 전에 서류를 들고 복도를 달릴 때
+use_when_en:
+- Frantic running or being late
+- Laid under sped-up footage
+- When you chase a bus because you are late
+- When you chase a dog that ran off with your shoe
+- When you run down the hall with documents five minutes before closing
+avoid:
+- 곡 원본을 길게 깔기(Content ID 흔함)
+- 쫓기는 컷 없이 쓰기
+- 학교·공모전 제출 영상
+avoid_en:
+- Playing the original song long (Content ID claims are common)
+- Using it without a chase shot
+- Videos submitted to schools or contests
+swap:
+  keep:
+  - 빠른 속도 + 쫓기는 컷
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 허둥지둥 달리는 컷을 빨리감기 속도로 맞추고 첫 박에 깐다. 원음 -12~-6dB. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 음원에 저작권이 있고 유튜브 자동 저작권 검사에 자주 걸려요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - Boots Randolph
+  - James Q. 'Spider' Rich(공동 작곡)
+  - 베니 힐
+  works:
+  - The Benny Hill Show(베니 힐 쇼)
+  - Yakety Sax(1963)
+  situations:
+  - 추격전
+  - 쫓고 쫓김
+  - 도망
+  - 코믹한 소동
+  - 어이없는 상황
+  - 빠르게 돌려보기
+  - 급한 상황
+  see:
+  - 색소폰
+  topic:
+  - 효과음
+  - 코미디
+  - 예능
+  from:
+  - 베니 힐 쇼
+  find:
+  - 쫓고 쫓기는 음악
+  - 코믹한 추격 음악
+  - 빠른 색소폰
+  - 도망치는 장면 소리
+  - 베니 힐 노래
+  - 우스운 추격
+  - 경쾌한 브금
+  - 코미디 쇼 음악
+variants:
+- text: 브금 때문에 보는내내 베니 힐 쇼 생각나더라
+  note: 디시 글 본문(제목 '요번에 아르마 브금뺴면 편집 잘한거같은데'). 게임 편집 영상에 깔린 이 곡 이야기
+  src: https://gall.dcinside.com/mgallery/board/view/?id=wackgood&no=1192736
+  best: true
+  text_en: The BGM kept reminding me of The Benny Hill Show the whole time
+  note_en: DC post body about a game edit video
+- text: Canadian Robbery w Music
+  note: 'Know Your Meme에 올라온 영상 제목: 캐나다 강도 CCTV 영상에 이 곡을 깔아 코믹 추격으로 만듦'
+  src: https://knowyourmeme.com/memes/yakety-sax-the-benny-hill-theme
+  note_en: 'Know Your Meme video title: Canadian robbery CCTV as comic chase'
+- text: Hamster in a Wok
+  note: 'Know Your Meme에 올라온 영상 제목: 웍 안에서 허둥대는 햄스터 영상에 이 곡을 붙임'
+  src: https://knowyourmeme.com/memes/yakety-sax-the-benny-hill-theme
+  note_en: 'Know Your Meme video title: song on a hamster flailing in a wok'
+- text: Yakety Max
+  note: 영화 매드맥스 분노의 도로 추격 장면을 메탈판 Yakety Sax에 맞춰 다시 편집한 영상 제목(Camden Remington)
+  src: https://avclub.com/thanks-internet-for-mad-max-recut-to-a-metal-version-1798282290
+  note_en: 'Video title: Mad Max Fury Road chase to metal Yakety Sax'

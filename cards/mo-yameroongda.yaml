@@ -1,0 +1,119 @@
+id: mo-yameroongda
+name:
+  ko: 모 야메룽다!
+  en: Mo Yameroongda (Stop This Fighting!)
+aliases:
+- 야메로 모 야메룽다
+- 이런 싸움은 모 야메룽다
+- 야메로! 이런 싸움은 모 야메룽다!
+kind: line
+origin:
+  region: global
+  source: 애니 〈기동전사 건담 SEED〉 최종화 (아스란 자라 대사)
+  year: 2003
+  who: 아스란 자라(성우 이시다 아키라)
+  line: 야메로! 모 야메룽다, 콘나타타카이!
+  look: 조종석에서 절박한 표정으로 외치는 아스란 자라 장면에 일본어 발음을 그대로 적은 자막
+  verified: web
+  src: https://namu.wiki/w/%EB%AA%A8%20%EC%95%BC%EB%A9%94%EB%A3%BD%EB%8B%A4
+  src2: https://bbs.ruliweb.com/community/board/300075/read/16283072
+fetch:
+  query:
+  - 모 야메룽다 원본
+  - 야메로 이런 싸움은 모 야메룽다
+  urls: []
+  local: null
+meaning: 쓸데없는 다툼이나 괴로운 상황을 제발 멈추라고 외치는 병맛 자막 밈
+explain: 2003년 종영한 애니 〈기동전사 건담 SEED〉 최종화에서 아스란 자라가 외친 대사를 일본어 발음 그대로 옮긴 병맛 자막에서 퍼졌다. 원 대사 뜻은 '그만해! 이제 그만하라고, 이런
+  싸움은!'이다. 끝없는 댓글 싸움이나 말리고 싶은 소모전이 벌어졌을 때 과장스럽게 말리며 쓴다.
+meaning_en: A fan-sub meme quoting Athrun Zala's desperate Gundam SEED line in raw Japanese phonetics to tell people
+  to stop a pointless fight.
+emotion:
+- 절박
+- 만류
+- 병맛
+- 웃김
+use_when:
+- 단톡방에서 민초·부먹찍먹 같은 쓸데없는 논쟁이 길어질 때
+- 야근·밤샘 과제가 끝없이 이어져 스스로를 말리고 싶을 때
+- 친구 둘이 게임에서 진 걸로 티격태격할 때 끼어들면서
+- 충동구매 버튼을 누르려는 자신을 말릴 때
+use_when_en:
+- When a group chat spirals into a pointless food debate
+- When pulling yet another all-nighter and begging yourself to stop
+- When breaking up two friends arguing over a lost match
+- When stopping yourself right before hitting buy on an impulse order
+avoid:
+- 실제 폭력이나 심각한 갈등 상황을 가볍게 희화화하기
+- 원작 애니 화면을 허락 없이 상업 광고에 그대로 쓰기
+avoid_en:
+- Trivializing real violence or serious disputes
+- Using unlicensed Gundam anime footage in commercial ads
+swap:
+  keep:
+  - '''야메로!'' 도입'
+  - '''모 야메룽다'' 일본어 발음 어감'
+  change:
+  - 그만두라고 말리는 싸움·행동(이런 소비는, 이런 야근은 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 두 사람이 티격태격하는 컷 사이에 1.5초쯤 번쩍 끼워 넣고 굵은 흰 자막으로 대사를 강조한다.
+  example:
+    situation: 단톡방에서 탕수육 부먹·찍먹 싸움이 1시간째 이어질 때
+    text: 야메로! 이런 부먹·찍먹 싸움은 모 야메룽다!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 애니 장면과 음원이라 저작권은 제작사에 있고, 대사 패러디만 쓰는 게 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 아스란 자라
+  - 이시다 아키라
+  works:
+  - 기동전사 건담 SEED
+  - 기동전사 건담 SEED DESTINY
+  situations:
+  - 논쟁 중재
+  - 소모전
+  - 과몰입 만류
+  - 자제
+  see:
+  - 애니 조종석
+  - 외치는 남자
+  - 노란 자막
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 영어권 밈
+  - 인터넷 문화
+  from:
+  - 기동전사 건담 SEED
+  - 루리웹
+  find:
+  - 건담 그만둬 일본어 밈
+  - 자막 테러 대사 짤
+  - 아스란 싸움 말리는 밈
+  - 야메룽다 원본
+variants:
+- text: 이런대우는 모야메룽다!
+  note: 2013년 루리웹 게시글에서 캐릭터 대우를 한탄하며 바꿔 쓴 표현
+  src: https://bbs.ruliweb.com/community/board/300075/read/16283072
+  text_en: Stop this kind of treatment, mo yameroongda!
+  note_en: A 2013 Ruliweb forum post adapting the line to complain about character treatment.
+- text: 인연의 실 따위 모 야메룽다!
+  note: 웹툰 〈마조앤새디〉 패러디 문구
+  src: https://namu.wiki/w/%EB%AA%A8%20%EC%95%BC%EB%A9%94%EB%A3%BD%EB%8B%A4
+  text_en: Stop this red thread of fate, mo yameroongda!
+  note_en: Parody line from the webtoon Majo & Sady.

@@ -1,0 +1,167 @@
+id: this-is-fine
+name:
+  ko: this is fine 개
+  en: This is fine
+aliases:
+- 불타는 방 개
+- 괜찮아
+- The Pills Are Working
+- On Fire
+- 'Gunshow #648'
+- 불타는 방 강아지
+kind: image
+origin:
+  region: global
+  source: KC Green 웹툰 Gunshow (2013)
+  year: 2013
+  who: null
+  line: This is fine.
+  look: 불타는 방에서 커피 마시며 웃는 개
+  verified: web
+  src: https://knowyourmeme.com/memes/this-is-fine
+fetch:
+  query:
+  - this is fine dog
+  urls:
+  - url: https://media.giphy.com/media/Z1BTGhofioRxK/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Loop This Is Fine Meme GIF'
+  - url: https://www.youtube.com/watch?v=bWCSs0sTwx0
+    start: null
+    end: null
+    note: 'KC GREEN(공식) — 웹툰 이미지라 장면 없음. url은 작가 채널의 게임 ''This is Fine: Maximum Cope'' 홍보 영상.'
+  - url: https://gunshowcomic.com/648
+    start: null
+    end: null
+    note: 'KC Green (Gunshow)(공식) — 이미지(웹툰 컷) 밈이라 영상 시각 없음. 원본 웹툰 페이지 열어 확인: gunshowcomic.com/648 페이지 제목 ''Gunshow
+      - On Fire''(Gunshow #648, 2013-01-09, KYM).'
+  local: null
+template:
+  url: https://i.imgflip.com/wxica.jpg
+  page: https://imgflip.com/memetemplate/55311130/This-Is-Fine
+  file: cache/_templates/this-is-fine.jpg
+  size:
+  - 580
+  - 282
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: imgflip 인기 100 공식 틀. 원작 말풍선 'THIS IS FINE.' 포함 2컷, 위에 상황 띠 글자
+meaning: 다 망하는 중인데 괜찮은 척
+explain: KC Green의 웹툰 〈Gunshow〉(2013)에서 불타는 방 안에서 커피를 마시며 'This is fine.' 하고 웃는 개. 다 망하는 중인데 괜찮은 척할 때 쓴다.
+meaning_en: Pretending everything's fine while it all falls apart.
+emotion:
+- 현실부정
+- 체념
+use_when:
+- 시험기간·마감 직전
+- 시장 폭락
+- 기말고사 전날 밤인데 노래 들으며 아무 일 없는 척할 때
+- 월급은 통장을 스치는데 괜찮다고 스스로 달랠 때
+- 팀 단톡방이 불난 와중에 나만 침착한 척할 때
+use_when_en:
+- Exam season or right before a deadline
+- Market crash
+- When you act calm the night before finals
+- When your paycheck vanishes and you tell yourself it is fine
+- When the group chat is on fire and you pretend to be calm
+avoid:
+- 진짜 위기·재난을 가볍게 넘기는 용도
+- 원작자 표시 없이 쓰기
+- 불타는 방+개 구도를 바꿔 쓰기
+avoid_en:
+- Using it to brush off a real crisis or disaster
+- Using it without crediting the original artist
+- Changing the burning room + dog layout
+swap:
+  keep:
+  - 불타는 방 + 태연한 개
+  change:
+  - 말풍선 한국어로 가능
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2초. 시험기간·마감 컷에 불타는 방+개 짤을 박 첫머리에 올린다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+risk:
+  level: mid
+  note: 작가에게 저작권이 있으니 원작자를 같이 적어 주세요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - K.C. Green
+  works:
+  - 'Gunshow 웹코믹 #648 ''The Pills Are Working'' / ''On Fire''(2013-01-09)'
+  situations:
+  - 자기부정
+  - 괜찮은 척
+  - 재난
+  - 시험기간
+  - 대학 스트레스
+  - 현실 부정
+  - 절망
+  - 체념
+  see:
+  - 강아지
+  - 개
+  - 동물
+  - 불
+  - 커피
+  - 방
+  topic:
+  - 동물
+  - 캐릭터
+  - 표정 짤
+  from:
+  - 건쇼
+  find:
+  - 불난 방 개
+  - 불타는데 괜찮아
+  - 커피 마시는 개
+  - 괜찮은 척
+  - 다 망했는데 웃음
+  - 불 속 강아지
+  - 현실 부정
+  - 태연한 개
+variants:
+- text: 디스 이즈 파인ㅋㅋㅋ
+  note: 루리웹 유머 게시판 댓글
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/70624813
+  text_en: 디스 이즈 파인 (This is fine) lol
+  note_en: Ruliweb humor board comment
+- text: Accurate representation of me dealing with university stress
+  note: 2014-01-10 Reddit /r/funny 게시물 제목
+  src: https://knowyourmeme.com/memes/this-is-fine
+  note_en: 2014-01-10 Reddit /r/funny post title
+- text: hey so my workplace is on fire i was kinda mad at first but on second though very anticapitalist avantgarde
+    actually
+  note: 텀블러 글에 This is fine 개를 붙임(직장이 불타는 상황)
+  src: https://knowyourmeme.com/memes/this-is-fine
+  note_en: 'Know Your Meme example: Tumblr post + This is fine dog (job on fire)'
+- text: 수리못함 "This is fine"
+  note: 게임에서 배에 불나고 고장났는데 고칠 재료가 없는 상황을 적고 끝에 붙임(디시 워프레임 갤, 제목 '이짤 … 레일잭 같네')
+  src: https://gall.dcinside.com/board/view/?id=warframe&no=732437
+  best: true
+  text_en: Can't repair. "This is fine"
+  note_en: 'DC Warframe gallery: ship on fire with no repair materials'
+- text: 신캐가 This is fine 하는거 그려줘
+  note: 새 캐릭터로 이 짤을 그려 달라는 글 본문(디시)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=rollthechess&no=1557447
+  text_en: Draw the new character doing "This is fine"
+  note_en: DC Inside post body asking for the meme with a new character
+- text: 트릭컬) This is fine.
+  note: 루리웹 유머 게시판 글 제목, 게임 상황에 붙임
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/77128503
+  text_en: Trickcal) This is fine.
+  note_en: Ruliweb humor title, applied to a game situation

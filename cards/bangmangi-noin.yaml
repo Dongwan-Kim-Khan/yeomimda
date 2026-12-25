@@ -1,0 +1,130 @@
+id: bangmangi-noin
+name:
+  ko: 방망이 깎던 노인
+  en: The Old Man Carving a Bat (parody template)
+aliases:
+- 깎던 노인
+- 방망이 깎는 노인
+kind: format
+origin:
+  region: kr
+  source: 윤오영 수필 〈방망이 깎던 노인〉 (1974)
+  year: 1974
+  who: 노인 (윤오영 수필)
+  line: ○○ 깎던 노인
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EB%B0%A9%EB%A7%9D%EC%9D%B4%20%EA%B9%8E%EB%8D%98%20%EB%85%B8%EC%9D%B8
+  src2: https://www.youtube.com/watch?v=CdH6AnPPAQU
+fetch:
+  query:
+  - 방망이 깎던 노인 패러디
+  urls: []
+  local: null
+meaning: 무언가에 유난히 공들이며 느긋하게 고집을 부리는 장인 패러디
+explain: 1974년 발표된 윤오영의 수필 〈방망이 깎던 노인〉에서 나온 패러디 틀이다. 재촉하는 손님과 끝까지 자기 속도로 공들이는 노인의 대립 구조가 뚜렷해, '○○ 깎던 노인'으로 바꿔 게임·직장·개발에서
+  유난히 오래 공들이는 사람을 놀리거나 칭찬할 때 쓴다.
+meaning_en: A parody template from Yun O-young's 1974 essay about a stubborn craftsman, used for anyone obsessively
+  polishing something at their own pace.
+emotion:
+- 장인정신
+- 고집
+- 패러디
+- 웃김
+- 인정
+use_when:
+- PPT 글꼴 간격만 한 시간째 맞추는 팀원을 볼 때
+- 알바 마감 직전까지 재료 손질 각을 잡는 베테랑을 볼 때
+- 게임 캐릭터 커스터마이징만 세 시간째 공들이는 친구를 놀릴 때
+- AI 프롬프트 단어 하나씩 고치며 결과물을 뽑는 모습을 담을 때
+- 개발 코드 한 줄을 완벽하게 다듬느라 출시가 늦어질 때
+use_when_en:
+- When a teammate spends an hour tweaking font spacing on a slide
+- When a veteran coworker insists on perfecting prep right before closing
+- When teasing a friend who spends three hours on character customization
+- When filming yourself tuning an AI prompt word by word
+- When a release slips because someone is polishing one line of code
+avoid:
+- 나이나 외모로 실제 어르신을 비하하는 장면
+- 단순한 실수나 게으름을 억지로 덮으려는 변명
+avoid_en:
+- Mocking real elderly people based on age or appearance
+- Using it to excuse carelessness or procrastination
+swap:
+  keep:
+  - '''○○ 깎던 노인'' 제목 구조'
+  - 재촉하는 쪽과 느긋한 장인의 대비
+  change:
+  - 공들이는 대상과 '깎던·굽던·다듬던' 동사
+  - 노인 자리에 들어가는 역할(행보관·남자 등)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 느긋하게 반복 작업하는 모습을 타임랩스로 보여 주고 제목 카드처럼 '○○ 깎던 노인'을 띄운다.
+  example:
+    situation: 제출 직전까지 자막 1픽셀만 움직이며 고치고 있을 때
+    text: 자막 깎던 노인
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 제목과 패러디 구조만 빌려 쓰면 저작권 부담이 낮지만, 수필 원문 전체를 그대로 올리지는 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 윤오영
+  works:
+  - 방망이 깎던 노인
+  situations:
+  - 장인정신
+  - 완벽주의
+  - 고집
+  - 느긋함
+  - 디테일
+  see:
+  - 수필
+  - 제목 카드
+  - 글
+  topic:
+  - 말투·대사
+  - 게임
+  from:
+  - 방망이 깎던 노인
+  - 윤오영
+  find:
+  - 교과서 수필 패러디 밈
+  - 장인정신 완벽주의 드립
+  - 프롬프트 깎던 노인
+  - 마우스 깎던 노인
+  - 전역증 깎는 행보관
+variants:
+- text: 마우스 깎던 노인
+  note: 커뮤니티 패러디 제목
+  src: https://namu.wiki/w/%EB%B0%A9%EB%A7%9D%EC%9D%B4%20%EA%B9%8E%EB%8D%98%20%EB%85%B8%EC%9D%B8
+  text_en: The Old Man Carving a Mouse
+  note_en: Community parody title
+- text: 전역증 깎는 행보관
+  note: 군대 버전 패러디 제목
+  src: https://namu.wiki/w/%EB%B0%A9%EB%A7%9D%EC%9D%B4%20%EA%B9%8E%EB%8D%98%20%EB%85%B8%EC%9D%B8
+  text_en: The First Sergeant Carving a Discharge Paper
+  note_en: Military parody title
+- text: 프롬프트 깎던 노인
+  note: AI 그림 커뮤니티 패러디
+  src: https://namu.wiki/w/%EB%B0%A9%EB%A7%9D%EC%9D%B4%20%EA%B9%8E%EB%8D%98%20%EB%85%B8%EC%9D%B8
+  text_en: The Old Man Carving Prompts
+  note_en: AI art community parody
+- text: 휴대폰 요금 깎던 남자
+  note: 대도서관TV 유튜브 패러디 영상 제목
+  src: https://www.youtube.com/watch?v=CdH6AnPPAQU
+  text_en: The Man Shaving Down Phone Bills
+  note_en: YouTube parody video title by Great Library (Buzzbean11)

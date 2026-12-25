@@ -1,0 +1,140 @@
+id: oppanppan-challenge
+name:
+  ko: 오빤빤 챌린지
+  en: null
+aliases:
+- 오빤 오빤 오빤빤
+- 강남스타일 챌린지
+- 말춤 챌린지
+- 오빤 챌린지
+kind: format
+origin:
+  region: kr
+  source: 2026 하반기 틱톡·릴스에서 '강남스타일' 말춤을 추거나 새로 해석한 영상
+  note: 국내에서는 위너의 이승훈·강승윤·김진우와 제너스 같은 가수도 참여했다고 보도됐다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/313
+  src2: http://www.celuvmedia.com/article.php?aid=1795500207531448007
+fetch:
+  query:
+  - 오빤빤 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=9bZkp7q19f0
+    start: '2:51.5'
+    end: '2:55.0'
+    note: officialpsy(공식) — 싸이 '강남스타일' 공식 MV(2012-07-15, 252초, officialpsy).
+  - url: https://www.youtube.com/watch?v=sjHkEVqLWwQ
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=7WSoZ2UvsjU
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: '''강남스타일'' 박자마다 한 명씩 튀어나오는 단체 춤'
+explain: 싸이의 '강남스타일'이 2026년 가을 무렵 외국 영상들에서 되살아나면서 나온 챌린지다. 한 줄로 선 사람들이 '오빤' 소리에 맞춰 차례로 앞에 튀어나와 춤을 이어 간다. 동아리나 학과,
+  가족이 여럿 모여 단체 영상을 남기고 싶을 때 찍는다.
+meaning_en: A group dance where people pop out one at a time on each beat of 'Gangnam Style'
+emotion:
+- 신남
+- 단체
+use_when:
+- 동아리 홍보 영상에서 부원을 한 명씩 소개할 때
+- 친구들이 박자마다 한 명씩 화면에 튀어나올 때
+- 학과 행사 마지막에 다 같이 영상을 남길 때
+- 명절에 모인 가족이 차례로 춤을 이어 갈 때
+use_when_en:
+- Introducing club members one by one in a promo video
+- Friends popping into frame one beat at a time
+- Filming everyone together at the end of a department event
+- Family at a holiday gathering taking turns to dance
+avoid:
+- 곡 원본을 길게 깔기(음원 저작권)
+- 한 명씩 튀어나오는 박자 구조 없이 찍기
+- 학교·공모전 제출 영상
+avoid_en:
+- Playing the original song long (music copyright)
+- Filming without the one-person-pops-out-per-beat structure
+- Videos submitted to schools or contests
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 카메라를 고정하고 줄을 세운 뒤 '오빤' 박자 하나에 한 명씩 등장시키고, 마지막 박자에는 모두가 렌즈 앞으로 달려온다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 싸이
+  - 위너 이승훈·강승윤·김진우
+  - 제너스
+  works:
+  - 강남스타일(2012)
+  situations:
+  - 단체
+  - 동아리
+  - 가족
+  - 학교
+  - 말춤
+  - 역주행
+  - 한 명씩 등장
+  - 숏폼
+  see:
+  - 춤
+  - 말춤
+  topic:
+  - 춤
+  - 노래
+  from:
+  - 강남스타일
+  find:
+  - 말춤
+  - 말 타는 춤
+  - 단체 댄스
+  - 강남스타일 다시
+  - 싸이 춤
+  - 옛날 노래 챌린지
+  - 오빤 강남스타일
+  - 해외 숏폼 춤
+variants:
+- text: 오빤 오빤 오빤빤 오빤 사나이~!
+  note: X에서 해외 챌린지를 소개하며 따라 적은 말
+  text_en: Oppan oppan oppan-ppan, oppan sanai~!
+  note_en: X post introducing the challenge abroad
+  src: https://x.com/i/status/2124187768691859789
+- text: 해외에서 다시 유행하는 강남스타일 댄스 챌린지?! 오빤 오빤 오빤빤 ㅋㅋㅋ
+  note: 단체 춤을 보여 주는 쇼츠 제목
+  text_en: Gangnam Style dance challenge trending again abroad?! Oppan oppan oppan-ppan lol
+  note_en: Title of a short showing the group dance
+  src: https://www.youtube.com/shorts/ikQs1Dxz0cQ
+- text: 오빤오빤오빤빤 오빤 사나이 챌린지
+  note: 챌린지를 직접 찍은 쇼츠 제목
+  text_en: Oppanoppanoppanppan oppan sanai challenge
+  note_en: Title of a short doing the challenge
+  src: https://www.youtube.com/shorts/-KzufxCZ60E
+  best: true
+- text: '멤버 참치캔과 함께🖍️ #뛰어넘기(?) #오빤오빤오빤빤'
+  note: 유튜브 쇼츠 제목, 참치캔을 멤버 삼아 오빤빤 춤을 춤
+  src: https://www.youtube.com/watch?v=JyM4ODfzCpQ
+  text_en: 'With member Tuna Can🖍️ #JumpingOver(?) #OppanOppanOppanppan'
+  note_en: Shorts title; dancing with a tuna can as a 'member'

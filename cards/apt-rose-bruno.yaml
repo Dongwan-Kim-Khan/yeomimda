@@ -1,0 +1,152 @@
+id: apt-rose-bruno
+name:
+  ko: 아파트 (APT.)
+  en: APT.
+aliases:
+- 아파트 게임
+- 로제 아파트
+- APT.
+- 로제 APT
+- 재건축 아파트
+- 구축아파트 신축아파트
+- 로제 아파트 윤수일 아파트
+kind: sound
+origin:
+  region: kr
+  source: 로제(BLACKPINK)×브루노 마스 싱글, 한국 '아파트 게임'에서 착안한 곡
+  year: 2024
+  who: ROSÉ, Bruno Mars
+  line: null
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/APT.
+fetch:
+  query:
+  - APT 로제 브루노 마스
+  - 아파트 아파트 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=ekr2nIex040
+    start: '0:06.0'
+    end: '0:16.5'
+    note: ROSÉ(공식) — 'ROSÉ & Bruno Mars - APT. (Official Music Video)'(173초, 2024-10-18). 7~12초 검은 재킷의 두 사람이 구호를
+      외치는 인트로.
+  local: null
+meaning: 술자리 '아파트 게임'에서 착안한 노래
+explain: 블랙핑크 로제와 브루노 마스가 함께 부른 곡이다. 로제가 스튜디오 스태프에게 아파트 게임을 알려 준 것이 작업의 출발이었고, 후렴은 챌린지와 떼창 구호가 됐다. 여럿이 모여 신나게 게임을
+  시작하거나 구호를 맞춰 외칠 때 쓴다.
+meaning_en: A song by ROSÉ and Bruno Mars inspired by the Korean drinking game 'Apateu'; its chorus is a chant and
+  challenge staple.
+emotion:
+- 신남
+- 흥
+- 파티
+use_when:
+- MT에서 첫 술게임을 시작하며 다 같이 손을 내밀 때
+- 노래방에서 분위기가 처져 다 같이 부를 곡을 고를 때
+- 친구네 아파트 동 호수를 찾아 헤매다 겨우 도착했을 때
+- 동아리 뒤풀이에서 어색한 신입들을 게임에 끌어들일 때
+use_when_en:
+- When the first drinking game starts at a school trip
+- When karaoke goes flat and you need a song everyone can shout
+- When you finally find your friend's apartment after wandering
+- When you pull shy new members into a game at the after-party
+avoid:
+- 원곡을 길게 깔기(저작권 검사에 걸릴 수 있음)
+- 음악 저작권을 확인하지 않고 학교·공모전 영상에 쓰기
+- 후렴 박자·구호 타이밍과 컷이 어긋나게 쓰기
+avoid_en:
+- Playing the original song long (it can get flagged for copyright)
+- Using it in school or contest entries
+- Cuts that don't match the chorus beat and chant timing
+swap:
+  keep:
+  - 후렴 박자와 구호
+  change:
+  - 자막 속 대상·장소
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only, 후렴 구호가 나오는 1~2초만 쓴다. 구호 박에 맞춰 컷을 바꾸고 원음 그대로, 번역 자막은 달지 않는다. 앱 '오디오 사용'으로 소리만 빌리고 화면은 내 것.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 노래 저작권은 레이블에 있고, 짧게 써도 유튜브 자동 저작권 검사에 걸릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 로제(ROSÉ)
+  - 브루노 마스
+  - 윤수일
+  - Amy Allen
+  - Cirkut
+  works:
+  - rosie(로제 정규 1집)
+  - 아파트 게임
+  - 윤수일 아파트(1982)
+  - 2024 KBS 가요대축제
+  - KIA 타이거즈 응원
+  situations:
+  - 술게임
+  - 파티
+  - 응원가
+  - 챌린지
+  - 신나는 노래
+  - 후크송
+  - 아파트
+  - K-pop
+  see:
+  - 술잔
+  - 손뼉
+  topic:
+  - 노래
+  - 술
+  - 아이돌
+  - 영어권 밈
+  from:
+  - 로제
+  - 브루노 마스
+  find:
+  - 술자리 게임 노래
+  - 아파트 아파트 후렴
+  - 떼창 노래
+  - 술게임 구호
+  - 핫한 후렴 노래
+  - 아파트 게임 BGM
+variants:
+- text: 재건축 APT.
+  note: 윤수일의 아파트와 섞은 매시업·리믹스 제목들(AMAN, DJ처리 등)
+  src: https://namu.wiki/w/APT.
+  best: true
+  text_en: Redeveloped APT.
+  note_en: Titles of mashups/remixes with Yoon Soo-il's 'Apartment'
+- text: 로제 PPAPT (PPAP × APT.)
+  note: iPianoDude의 매시업
+  src: https://namu.wiki/w/APT.
+  text_en: Rosé PPAPT (PPAP × APT.)
+  note_en: Mashup by iPianoDude
+- text: 상한 로제파스타 × 주르노 마스
+  note: KIA 타이거즈 팬 페스타에서 전상현·이준영이 로제·브루노 마스 역을 맡은 패러디
+  src: https://namu.wiki/w/APT.
+  text_en: Spoiled rosé pasta × Jurno Mars (pun on Rosé × Bruno Mars)
+  note_en: KIA Tigers fan-fest parody by two players (source 10)
+- text: 브루노마초 × 로제 마카롱
+  note: 감스트·김민재 패러디
+  src: https://namu.wiki/w/APT.
+  text_en: Bruno Macho × Rosé Macaron
+  note_en: Parody by Gamst and Kim Min-jae
+- text: 대치 은마아파트보다 윤수일 아파트가 먼저 재건축되었다
+  note: 드립 댓글로 화제
+  src: https://namu.wiki/w/APT.
+  text_en: Yoon Soo-il's 'Apartment' got redeveloped before Daechi's Eunma Apartments did
+  note_en: A joke comment that got attention

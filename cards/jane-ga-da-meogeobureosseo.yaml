@@ -1,0 +1,123 @@
+id: jane-ga-da-meogeobureosseo
+name:
+  ko: 자네가 다 먹어부렀어?
+  en: null
+aliases:
+- 자네가 다 묵어부렀어
+- 짤방은 자네가 다 먹어부렀어
+kind: line
+origin:
+  region: kr
+  source: 한국일보 2008-02-15 기사(청와대 요리장 증언) 속 김대중 대통령 일화
+  year: 2008
+  who: 김대중(일화 속 발언)
+  line: 왜 머리밖에 없어? 몸통은 자네가 다 먹어부렀어?
+  look: 글자 위주. 사투리 변형 '자네가 다 묵어부렀어?'
+  verified: web
+  src: https://namu.wiki/w/%EC%9E%90%EB%84%A4%EA%B0%80%20%EB%8B%A4%20%EB%A8%B9%EC%96%B4%EB%B6%80%EB%A0%80%EC%96%B4%3F
+fetch:
+  query:
+  - 자네가 다 먹어부렀어 김대중 민어탕
+  urls: []
+  local: null
+meaning: 정작 중요한 것이 빠졌을 때 따지는 사투리 말
+explain: 2008년 신문 기사에 실린 청와대 민어탕 일화에서 나왔다. 국에 머리만 있자 몸통은 어디 갔냐고 물은 말이다. 사진 없는 글처럼 꼭 있어야 할 것이 빠졌을 때 쓴다.
+meaning_en: '''Did you eat all of it yourself?'' in dialect: calling out that the key part is missing.'
+emotion:
+- 타박
+- 장난
+use_when:
+- 여행 후기라더니 사진이 한 장도 없을 때
+- 김밥을 샀는데 햄이 빠져 있을 때
+- 팀원이 보낸 메일에 첨부 파일이 없을 때
+- 생일 케이크 상자를 열었는데 딸기가 다 사라져 있을 때
+use_when_en:
+- When a travel review has not a single photo
+- When your gimbap is missing the ham
+- When a teammate's email has no attachment
+- When every strawberry is gone from the birthday cake
+avoid:
+- 실존 인물(전직 대통령)을 직접 드러내는 맥락에 쓰기
+- 진짜 도난·분실에 쓰기
+- '''○○은 자네가 다 먹어부렀어?'' 틀을 풀어 쓰기'
+avoid_en:
+- Contexts that directly point to the real person (a former president)
+- Using it for real theft or loss
+- Breaking up the 'Did you eat all the ○○?' frame
+swap:
+  keep:
+  - '''○○은 자네가 다 먹어부렀어?'' 틀'
+  change:
+  - ○○ 자리
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 빠진 것을 찾는 컷에 한 줄로 올린다.
+  example:
+    situation: 족보 받았는데 정답이 없음
+    text: 왜 문제밖에 없어? 정답은 자네가 다 먹어부렀어?
+    situation_en: Got the past exam but no answers
+    text_en: Why only questions? Did you eat all the answers?
+tts:
+  ok: true
+  read: ○○은 / **자네가** / 다 먹어부렀어~?
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 실존 인물의 일화에서 나온 말이라 인물을 드러내지 말고 문구만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김대중
+  - 김영삼(같은 기사 속 생선 머리 일화)
+  - 이근배(청와대 요리장, 증언자)
+  works:
+  - 한국일보 2008-02-15 기사(전직 청와대 요리사들의 대통령 식성 비화)
+  situations:
+  - 빠진 것
+  - 없는 사진
+  - 핵심 누락
+  - 머리만 있음
+  - 질책
+  - 사투리 드립
+  - 빈 글
+  see:
+  - 생선
+  - 생선 머리
+  topic:
+  - 음식
+  - 말투·대사
+  - 정치
+  from:
+  - 청와대
+  find:
+  - 몸통은 다 먹었냐
+  - 빠진 것 따지기
+  - 생선 머리만 있을 때
+  - 사투리 말투
+  - 없는 걸 다 먹었냐
+  - 짤방은 어디 갔어
+  - 생선 머리 일화
+variants:
+- text: 자네가 다 묵어부렀어?
+  note: 전라도 사투리를 더 살린 표기
+  src: https://namu.wiki/w/%EC%9E%90%EB%84%A4%EA%B0%80%20%EB%8B%A4%20%EB%A8%B9%EC%96%B4%EB%B6%80%EB%A0%80%EC%96%B4%3F
+  use: false
+- text: 짤방은 자네가 다 먹어부렀어?
+  note: 짤방 없는 디시 글에 다는 댓글
+  src: https://namu.wiki/w/%EC%9E%90%EB%84%A4%EA%B0%80%20%EB%8B%A4%20%EB%A8%B9%EC%96%B4%EB%B6%80%EB%A0%80%EC%96%B4%3F
+  best: true
+  text_en: Did you eat up all the pics?
+  note_en: Comment on a DC post with no image
+- text: 약을 자네가 다 먹어부렀어?
+  note: 약 빤 것 같은 글에 다는 찬양글
+  src: https://namu.wiki/w/%EC%9E%90%EB%84%A4%EA%B0%80%20%EB%8B%A4%20%EB%A8%B9%EC%96%B4%EB%B6%80%EB%A0%80%EC%96%B4%3F
+  text_en: Did you take all the meds yourself?
+  note_en: Praise comment on a wildly weird post

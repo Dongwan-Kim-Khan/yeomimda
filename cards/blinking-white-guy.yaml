@@ -1,0 +1,128 @@
+id: blinking-white-guy
+name:
+  ko: 눈 깜빡이는 남자
+  en: Blinking White Guy
+aliases:
+- Drew Scanlon 깜빡
+- Blinking White Guy
+- Drew Scanlon Reaction
+- 눈 깜빡이는 남자
+- 믿기지 않는 눈 깜빡 짤
+- First Guy To
+kind: scene
+origin:
+  region: global
+  source: Giant Bomb 라이브 방송(2013-12, 스타바운드 플레이) 속 Drew Scanlon, 밈 확산 2017
+  year: 2017
+  who: 드루 스캔런
+  line: null
+  look: 남자가 화면 쪽으로 고개 돌리며 믿기지 않는 듯 눈을 깜빡임
+  verified: checked
+  src: https://knowyourmeme.com/memes/blinking-white-guy
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=F5KCfzAPYaI
+    start: '0:00.0'
+    end: '0:03.0'
+    note: 드루 스캔런이 눈을 깜빡이는 3초짜리 원본 GIF 영상. 설명 영상으로는 BuzzFeed의 영상이 있음.
+  - url: https://media.giphy.com/media/RILsqUte1MME7TzQJ9/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Excuse Me What GIF'
+  local: null
+meaning: 어이없는 말을 듣고 믿기지 않음
+explain: Giant Bomb 라이브 방송에서 한 남자가 화면 쪽으로 고개를 돌리며 믿기지 않는 듯 눈을 깜빡이는 짤. 상대가 황당한 말을 했을 때의 리액션으로 쓴다.
+meaning_en: Disbelief after hearing something ridiculous.
+emotion:
+- 어이없음
+- 당황
+use_when:
+- 상대가 황당한 말 했을 때 리액션 컷
+- 교수님이 시험 범위가 갑자기 바뀌었다고 했을 때
+- 상대가 내 잘못이라고 황당하게 우길 때
+- 집주인이 월세를 올리는 게 합리적이라고 말할 때
+use_when_en:
+- Reaction when someone says something absurd
+- When the professor says the exam scope just changed
+- When someone absurdly insists it's your fault
+- When the landlord calls a rent hike reasonable
+avoid:
+- 영상 속 실존 인물(Drew Scanlon)을 조롱하는 자막
+- 황당한 말을 들은 맥락 없이 쓰기
+- 1~2초를 넘겨 길게 끌기
+avoid_en:
+- Captions mocking the real person in the clip (Drew Scanlon)
+- Using it without the context of hearing something absurd
+- Dragging it out beyond 1–2 seconds
+swap:
+  keep:
+  - 깜빡임 1~2초
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 1~2초. 황당한 말 직후 컷에 눈 깜빡이는 장면을 박에 맞춰 붙인다. 소리는 원음 또는 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 방송 영상이 원본이라 그대로 쓰는 건 조심하세요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 드루 스캔런(Drew Scanlon)
+  - Jeff Gerstmann
+  works:
+  - Giant Bomb Unprofessional Fridays(2013-12-06 방영)
+  - Starbound
+  situations:
+  - 어이없음
+  - 믿기지 않음
+  - 경악
+  - double take
+  - 리액션
+  - 황당한 말 듣고
+  see:
+  - 남자
+  - 눈 깜빡임
+  - 어이없는 표정
+  topic:
+  - 표정 짤
+  - 게임
+  - 영어권 밈
+  find:
+  - 믿기지 않아 눈 깜빡
+  - 어이없는 표정 남자
+  - 화면 보며 깜빡깜빡
+  - 황당한 말 들었을 때
+  - 멍하니 눈 깜빡
+  - 반응 짤
+variants:
+- text: 그 눈깜빡이는 백인남 짤
+  note: 루리웹 댓글, 어이없는 글을 보고 '내가 무슨 짤을 본 거지' 하며 이 짤을 말로 불러옴
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/58466097
+  best: true
+  text_en: That image of the blinking white guy
+  note_en: Ruliweb comment naming the image after an absurd post
+- text: 'THEM: MAYBE YOU ARE THE UNREASONABLE ONE; ME'
+  note: imgflip 눈 깜빡이는 남자 짤
+  src: https://imgflip.com/i/2nd1iu
+  note_en: imgflip Blinking Guy meme
+- text: First Guy To
+  note: 2019-08 이 GIF를 바탕으로 짧은 시간의 흐름을 보여 주는 다컷 포맷(Surprised Joji 밈과 비슷)
+  src: https://knowyourmeme.com/memes/blinking-white-guy
+  use: false
+- text: 'me: ill take a biology class, im smart enough for this…'
+  note: 2017-02 트윗(리트윗 약 5만). 끝에 눈 깜빡이는 GIF를 붙임
+  src: https://knowyourmeme.com/memes/blinking-white-guy
+  note_en: 2017-02 tweet (~50K RTs) with the blinking GIF

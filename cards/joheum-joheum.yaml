@@ -1,0 +1,116 @@
+id: joheum-joheum
+name:
+  ko: 좋음 좋음 좋음
+  en: Good good good (Rocky speak)
+aliases:
+- 로키 말투
+- 로키체
+- 프로젝트 헤일메리 좋음 좋음
+kind: line
+origin:
+  region: kr
+  source: 영화 〈프로젝트 헤일메리〉 (2026)
+  year: 2026
+  who: 로키(외계 생명체)
+  line: 좋음 좋음 좋음
+  look: (대사·말투 위주 밈. 긍정적인 말 끝에 엄지를 내리는 👎 이모지를 함께 붙이는 댓글·게시물)
+  verified: web
+  src: https://www.careet.net/1880
+  src2: https://www.cineplay.co.kr/ko-kr/articles/26885
+fetch:
+  query:
+  - 프로젝트 헤일메리 로키 좋음 좋음 좋음
+  urls: []
+  local: null
+meaning: 말을 세 번 되풀이하고 👎를 붙이는 귀여운 긍정 말투
+explain: 2026년 3월 개봉한 영화 〈프로젝트 헤일메리〉에서 외계 생명체 로키가 지구인 소통법을 배우며 쓴 말투다. 같은 말을 세 번 반복하고, 엄지를 올리는 뜻과 내리는 뜻을 헷갈려 거꾸로
+  표현한 장면에서 나왔다. 기분 좋은 일이나 마음에 드는 대상을 보고 '~함 ~함 ~함'과 👎를 붙여 반전 있는 긍정을 드러낼 때 쓴다.
+meaning_en: A cute way of praising things by repeating words three times with a thumbs-down emoji, mimicking the
+  alien Rocky from Project Hail Mary (2026).
+emotion:
+- 귀여움
+- 긍정
+- 유쾌함
+use_when:
+- 오늘 수업이 휴강이거나 공강이 생겼다고 단톡방에 알릴 때
+- 새로 나온 맛집이나 영화가 생각보다 괜찮았다고 후기를 남길 때
+- 친구가 보내 준 사진이나 반려동물이 유난히 귀여울 때
+- 월급날이나 주말 계획을 짧고 장난스럽게 올릴 때
+use_when_en:
+- When telling a group chat that your class got canceled
+- When leaving a cheerful short review for a restaurant or movie
+- When reacting to a really cute photo of a friend's pet
+- When posting payday or weekend plans in a playful tone
+avoid:
+- 영화를 아직 안 본 사람 앞에서 결말이나 큰 반전을 함께 적는 후기
+- 맥락을 모르는 사람에게 👎만 보내 정말 싫어하는 뜻으로 오해를 부르는 상황
+- 진지한 사과나 불만 접수 메시지에 장난스럽게 섞어 쓰는 일
+avoid_en:
+- Pairing the quote with major movie spoilers for people who haven't watched it
+- Sending only the thumbs-down emoji to someone who won't recognize the joke
+- Using it jokingly inside a serious apology or formal complaint
+swap:
+  keep:
+  - 같은 낱말 3회 반복, '~음/~함' 체, 👎 이모지
+  change:
+  - 칭찬하거나 반가워하는 대상과 앞 문장
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 말과 👎 이모지를 같이 띄워야 반전 뜻이 살아난다. 모르는 시청자를 위해 괄호로 로키 말투임을 짧게 적어 줘도 좋다.
+  example:
+    situation: 점심 메뉴로 좋아하는 돈가스가 나왔을 때 친구에게 보내는 카톡
+    text: 오늘 학식 돈가스 나옴. 좋음 좋음 좋음 👎👎👎
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-03
+risk:
+  level: low
+  note: 말투만 따라 쓰는 건 괜찮지만 영화 장면이나 공식 이미지는 배급사 저작권을 확인해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 로키
+  works:
+  - 프로젝트 헤일메리
+  situations:
+  - 칭찬
+  - 만족
+  - 일상 공유
+  - 후기
+  see:
+  - 엄지 내림
+  - 이모지
+  - 평서문
+  topic:
+  - 영화
+  - 말투·대사
+  - 인터넷 문화
+  - 캐릭터
+  from:
+  - 프로젝트 헤일메리
+  find:
+  - 외계인 로키 말투
+  - 좋음 3번 👎
+  - 붐따 이모지 칭찬
+  - 프로젝트 헤일메리 엄지 내림
+variants:
+- text: 로키 너무 귀여움 귀여움 귀여움 👎
+  note: 캐릿 밈 정리 글에 소개된 실제 용례
+  src: https://www.careet.net/1880
+  text_en: Rocky is so cute cute cute 👎
+  note_en: Usage example cited in a Careet trend article
+- text: 오늘 공강 좋음 좋음 좋음 👎
+  note: 캐릿 밈 정리 글에 소개된 실제 용례
+  src: https://www.careet.net/1880
+  text_en: No class today good good good 👎
+  note_en: Usage example cited in a Careet trend article

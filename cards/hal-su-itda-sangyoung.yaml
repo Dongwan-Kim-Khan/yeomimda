@@ -1,0 +1,109 @@
+id: hal-su-itda-sangyoung
+name:
+  ko: 할 수 있다 (박상영)
+  en: I can do it (Park Sang-young)
+aliases:
+- 박상영 할 수 있다
+- 리우 올림픽 할 수 있다
+kind: scene
+origin:
+  region: kr
+  source: 2016 리우데자네이루 올림픽 펜싱 남자 에페 결승
+  year: 2016
+  who: 박상영
+  line: 할 수 있다
+  look: 경기 중 쉬는 시간에 앉아 '할 수 있다'를 혼잣말로 되뇌는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%B0%95%EC%83%81%EC%98%81(%ED%8E%9C%EC%8B%B1%20%EC%84%A0%EC%88%98)
+  src2: https://www.ktv.go.kr/ktvnews/press/view?pageIndex=10&board_num=197997
+fetch:
+  query:
+  - 박상영 할 수 있다 리우 올림픽
+  urls:
+  - url: https://www.youtube.com/watch?v=gM5OtNbFRNE
+    start: '13:43.0'
+    end: '13:48.0'
+    note: JTBC News — 결승 2회전 뒤 쉬는 시간에 박상영이 혼잣말을 되뇌는 얼굴 클로즈업
+  local: null
+meaning: 벼랑 끝에서 스스로 마음을 다잡는 자기암시
+explain: 2016년 리우 올림픽 펜싱 남자 에페 결승에서 나왔다. 휴식 시간에 '할 수 있다'를 되뇌던 박상영 선수가 헝가리의 게저 임레에게 10대 14로 몰리고도 5점을 연달아 따 금메달을 땄다.
+  거의 진 것 같은 순간 스스로를 다잡을 때 쓴다.
+meaning_en: Fencer Park Sang-young's self-pep talk down 10-14 before scoring five straight touches for gold at Rio
+  2016, used to rally from the brink.
+emotion:
+- 감동
+- 결의
+- 긴장
+- 응원
+use_when:
+- 마감 한 시간 전 빈 문서를 보며 타이핑을 시작할 때
+- 게임에서 패배 직전에 역전 한타를 노릴 때
+- 면접 대기실에서 떨리는 손을 진정시키며 숨을 고를 때
+- 막차 시간 3분 전 지하철 계단을 뛰어가기 직전
+use_when_en:
+- When starting to type a blank document an hour before the deadline
+- When setting up a comeback fight on the brink of losing a game
+- When steadying shaking hands in an interview waiting room
+- When about to sprint down the subway stairs three minutes before the last train
+avoid:
+- 불법 행위나 위험한 도전을 부추기는 영상
+- 올림픽 공식 중계 영상을 허락 없이 상업 광고에 쓰기
+avoid_en:
+- Encouraging illegal or physically dangerous stunts
+- Using official Olympic broadcast footage in commercial ads without clearance
+swap:
+  keep:
+  - 차분하게 여러 번 되뇌는 어조
+  change:
+  - 앞에 놓인 위기 상황
+edit:
+  layout: hero
+  sec: 5.0
+  audio: original
+  note: 점수판이나 남은 시간 카운트다운을 먼저 보여 준 뒤 짧은 독백 자막으로 넣는다.
+  example:
+    situation: 오전 11시 마감 과제를 10시 15분에 처음 열었을 때
+    text: 할 수 있다, 할 수 있다
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2016-08
+risk:
+  level: high
+  note: 올림픽 공식 중계 화면과 해설 음성은 저작권이 엄격해 영상 원본을 그대로 쓰면 차단될 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박상영
+  works:
+  - 2016 리우데자네이루 올림픽
+  situations:
+  - 역전
+  - 결의
+  - 마감
+  - 긴장
+  see:
+  - 펜싱 경기장
+  - 마스크
+  - 벤치 휴식
+  - 10대 14 점수판
+  topic:
+  - 스포츠
+  - 말투·대사
+  - 시험
+  - 회사
+  from:
+  - 2016 리우 올림픽
+  find:
+  - 박상영 역전승
+  - 펜싱 에페 10대 14
+  - 리우 올림픽 자기암시
+  - 경기장 벤치 혼잣말

@@ -1,0 +1,131 @@
+id: ill-be-back
+name:
+  ko: I'll be back (아이 윌 비 백)
+  en: I'll be back
+aliases:
+- 아이 윌 비 백
+- 곧 돌아오겠다
+- 터미네이터 대사
+kind: line
+origin:
+  region: global
+  source: 영화 터미네이터 (1984) 외 아놀드 슈워제네거 영화들
+  year: 1984
+  who: T-800 (아놀드 슈워제네거)
+  line: 'I''ll be back. (자막: 곧 돌아오겠다)'
+  look: 경찰서에서 T-800이 기다리라는 말에 두리번거리다 하는 첫 등장 장면. 이후 아놀드 영화 곳곳에서 변형된다.
+  verified: web
+  src: https://namu.wiki/w/I'll%20be%20back
+  src2: https://www.etoday.co.kr/news/view/2172959
+fetch:
+  query:
+  - I'll be back 터미네이터
+  - 아이 윌 비 백 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=tYc2jQaM8gM
+    start: null
+    end: null
+    note: '''I''ll be back (Police station assault) | The Terminator [Open Matte, Remastered]''(290초). 터미네이터 경찰서
+      장면이며 대사 시각은 못 잡음. 공식 클립은 못 찾음.'''
+  local: null
+meaning: 곧 다시 오겠다고 폼 잡고 알리는 말
+explain: 1984년 영화 '터미네이터'에서 T-800이 경찰서를 나서며 남긴 대사로, 아놀드 슈워제네거의 여러 영화에서 되풀이됐다. 잠깐 자리를 뜨거나 다시 도전하겠다고 비장하게 예고할 때 쓴다.
+meaning_en: '''I''ll be back'' from ''The Terminator'' (1984): a dramatic notice that you''ll return.'
+emotion:
+- 예고
+- 허세
+- 웃김
+use_when:
+- 수업 중에 화장실에 다녀오겠다며 비장하게 일어설 때
+- 면접에서 떨어진 회사에 다음 공채 때 또 넣겠다고 다짐할 때
+- 게임에서 첫 판에 죽고 관전 화면으로 넘어갈 때
+- 다이어트를 선언한 날 뷔페 사장님께 작별 인사를 할 때
+use_when_en:
+- When you rise solemnly for a restroom break
+- When you vow to reapply to the company that rejected you
+- When you die early and switch to spectating
+- When you bid the buffet farewell on diet day one
+avoid:
+- '터미네이터 엔딩에서 이 대사를 했다고 단정(tvN 다빈치노트: 엔딩 대사는 ''Good Bye'', 만델라 효과 사례)'
+avoid_en:
+- 'Claiming the line is said at the Terminator ending (tvN: it''s ''Good Bye'')'
+swap:
+  keep:
+  - '''I''ll be back'' 짧은 한 줄'
+  change:
+  - 뒤에 붙는 상황 한 줄
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 문을 나서는 뒷모습 직전에 선글라스를 씌우고 'I'll be back.'을 낮은 기계 음성과 함께 넣는다.
+  example:
+    situation: 카페 가는 길
+    text: I'll be back
+    situation_en: Heading to the café
+    text_en: I'll be back
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 음성에는 저작권이 있어요. 자막과 기계 음성은 괜찮지만, 아놀드 목소리 흉내는 인물 모사에 주의하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 아놀드 슈워제네거
+  - 제임스 카메론
+  works:
+  - 터미네이터
+  situations:
+  - 복귀
+  - 예고
+  - 잠깐 퇴장
+  - 컴백
+  - 재도전
+  see:
+  - 터미네이터
+  - 로봇
+  - 경찰서
+  topic:
+  - 영화
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 터미네이터
+  find:
+  - 다시 돌아올게
+  - 곧 돌아오겠다
+  - 터미네이터 대사
+  - 잠깐 자리 비울 때
+  - 복귀 예고
+  - 아놀드 대사
+  - 재도전 선언
+variants:
+- text: 아윌비백.
+  note: 디시 애니 갤러리 글 제목·본문. 떠나면서 남기는 한마디로
+  src: https://gall.dcinside.com/board/view/?id=ani1_new2&no=1948366
+  best: true
+  text_en: 아윌비백 (I'll be back).
+  note_en: DC Inside anime board title and body; a parting line
+- text: ILL BE BACK; ONCE SEGA RELEASES A DECENT SONIC GAME
+  note: imgflip 사용자 짤. '돌아오는 조건'을 붙인 판
+  src: https://imgflip.com/i/13fhm6
+  note_en: 'imgflip user meme: with a ''condition for returning'''
+- text: I'LL BE BACK; AFTER THIS SHORT COMMERCIAL BREAK
+  note: imgflip 사용자 짤. 광고 뒤 돌아온다는 예고
+  src: https://imgflip.com/i/14fu9j
+  note_en: 'imgflip user meme: ''back after the ads'' notice'
+- text: TERMINATOR IN HIS 40'S; "OH MY BACK."
+  note: imgflip 사용자 짤. back 말장난
+  src: https://imgflip.com/i/7gq3pk
+  note_en: 'imgflip user meme: ''back'' pun'

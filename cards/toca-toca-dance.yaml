@@ -1,0 +1,139 @@
+id: toca-toca-dance
+name:
+  ko: 토카토카 댄스
+  en: Toca Toca Dance
+aliases:
+- Toca Toca Dance
+- Toca Toca Toca
+- 토카토카
+- 애니 캐릭터 토카토카 춤
+kind: format
+origin:
+  region: global
+  source: Fly Project 'Toca Toca' + 여러 애니메이션 캐릭터 합성 춤 영상
+  year: 2023
+  who: null
+  line: null
+  look: Toca Toca 앞부분만 잘라 여러 애니·영화 캐릭터가 차례로 춤추는 짧은 영상
+  verified: checked
+  src: https://namu.wiki/w/%ED%86%A0%EC%B9%B4%ED%86%A0%EC%B9%B4%20%EB%8C%84%EC%8A%A4
+fetch:
+  query:
+  - Toca Toca dance shorts
+  - 토카토카 댄스
+  urls:
+  - url: https://www.youtube.com/watch?v=2DFKIllyMOY
+    start: '0:00.0'
+    end: '0:17.0'
+    note: 밈 원형 합성 영상 그 자체(17초, 2023-04-22, 'Toca Toca Anime Tiktok dance Trend'). 표트르 다리 → 프리저 군단 → 제로투 → … → 니노
+      순으로 이어지며 전체 0~17초가 밈 구간.
+  - url: https://www.youtube.com/watch?v=L5GwTfI_PD8
+    start: null
+    end: null
+    note: Fly Project / 공식 / title / high / 공식 MV 2:50. 쇼츠 합성 원본은 아님
+  local: null
+meaning: 여러 캐릭터가 번갈아 'Toca Toca'에 춤추는 영상
+explain: Fly Project의 노래 'Toca Toca' 앞부분만 잘라 애니메이션 캐릭터의 춤 영상과 합성한 짧은 영상에서 나왔다. 2023년부터 여러 작품 캐릭터 버전이 만들어졌다. 여러 대상을
+  춤추듯 줄줄이 소개할 때 쓴다.
+meaning_en: A shorts format where characters take turns dancing to 'Toca Toca'.
+emotion:
+- 흥
+- 웃김
+use_when:
+- 과 MT 영상에서 조원이 한 명씩 튀어나오게 할 때
+- 룸메이트 인형들을 차례로 춤추게 편집할 때
+- 팀 새 멤버를 소개 영상에 줄줄이 등장시킬 때
+- 친구들 졸업사진에 춤추는 몸을 합성해 돌릴 때
+use_when_en:
+- When group members pop out one by one in a trip video
+- When you edit your roommate's plushies to dance in turn
+- When new teammates appear one after another in an intro
+- When you paste dancing bodies onto graduation photos
+avoid:
+- 음악이나 캐릭터를 허락 없이 공모전·광고에 쓰기(저작권)
+- 가사를 자막으로 옮겨 적기(가사 저작권)
+- 앞부분 컷 구조 없이 길게 틀기
+avoid_en:
+- The song or characters in contest entries or paid ads without permission
+- Copying the lyrics into captions (lyric copyright)
+- Playing it long without the opening cut structure
+swap:
+  keep:
+  - 앞부분 컷
+  - 리듬
+  change:
+  - 등장 캐릭터
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: full 4초, 무음. 쓴다면 직접 찍은 컷이 차례로 등장하는 인트로로만 쓰고 박에 맞춰 넘긴다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: '2023'
+risk:
+  level: high
+  note: 음원과 캐릭터 모두 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Fly Project(원곡 가수)
+  works:
+  - Toca Toca(Fly Project)
+  - 캐롤과 튜즈데이
+  - 드래곤볼
+  - 달링 인 더 프랑키스
+  - 히나코 노트
+  - 스즈미야 하루히의 우울
+  - 페어리 테일
+  - 세토의 신부
+  - 체인소 맨
+  - 5등분의 신부
+  situations:
+  - 춤
+  - 애니 캐릭터 합성
+  - 쇼츠
+  - 귀여움
+  - 단체 춤
+  - 챌린지
+  - 합성 댄스
+  see:
+  - 춤
+  - 캐릭터
+  topic:
+  - 춤
+  - 애니·만화
+  - 틱톡 챌린지
+  from:
+  - 드래곤볼
+  find:
+  - 애니 캐릭터 춤
+  - 번갈아 춤추는 영상
+  - 캐릭터 합성 춤
+  - 스페인어 노래
+  - 차례로 춤
+  - 애니 쇼츠 춤
+  - 캐릭터 군무
+variants:
+- text: 토카토카 댄스 패러디 (제작자별 캐릭터 치환)
+  note: 브롤스타즈·마인크래프트·웬즈데이·어몽어스·바이오하자드 RE:4·블루 아카이브 버전 등 제작자 목록(채널별)
+  src: https://namu.wiki/w/%ED%86%A0%EC%B9%B4%ED%86%A0%EC%B9%B4%20%EB%8C%84%EC%8A%A4
+  use: false
+- text: Flow Music 국악 버전 / Wall Su 토카토카 댄su
+  src: https://namu.wiki/w/%ED%86%A0%EC%B9%B4%ED%86%A0%EC%B9%B4%20%EB%8C%84%EC%8A%A4
+  use: false
+- text: KIA 타이거즈 - 김도영
+  src: https://namu.wiki/w/%ED%86%A0%EC%B9%B4%ED%86%A0%EC%B9%B4%20%EB%8C%84%EC%8A%A4
+  use: false
+- text: 뭐든지 따라 하는 아기의 토카토카 댄스 (짤툰)
+  src: https://namu.wiki/w/%ED%86%A0%EC%B9%B4%ED%86%A0%EC%B9%B4%20%EB%8C%84%EC%8A%A4
+  best: true
+  text_en: The 토카토카 (Toca Toca) dance of a baby who copies everything (Jjaltoon)
+  note_en: Example sentence

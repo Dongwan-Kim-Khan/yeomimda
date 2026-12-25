@@ -1,0 +1,138 @@
+id: cortisol-spike
+name:
+  ko: 코르티솔 급증 (Cortisol Spike)
+  en: Cortisol Spike / Cortisol Level
+aliases:
+- Cortisol Level
+- High Cortisol Meme
+- Low Cortisol
+- 코르티솔 밈
+kind: image
+origin:
+  region: global
+  source: 2025년 X(트위터)의 "cortisol spike" 반응 트윗 → 2026-02 반응 GIF 유행
+  year: 2025
+  who: null
+  line: Cortisol spike
+  look: '"낮음(Low)"에서 "높음(High)"까지 표시된 코르티솔 측정기 그림에서 바늘이 끝을 가리키는 반응 이미지·GIF.'
+  verified: web
+  src: https://namu.wiki/w/Cortisol%20Spike
+  src2: https://knowyourmeme.com/memes/cortisol-level-cortisol-spike
+fetch:
+  query:
+  - cortisol spike meme
+  - 코르티솔 밈
+  urls: []
+  local: null
+template:
+  url: https://i.kym-cdn.com/entries/icons/original/000/056/206/Cortisol_level_spike_meme.jpg
+  page: https://knowyourmeme.com/memes/cortisol-level-cortisol-spike
+  file: cache/_templates/cortisol-spike.jpg
+  size:
+  - 1280
+  - 720
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: KYM 고해상도(1280x720) 코르티솔 측정기 HIGH(빨간 칸) 원본 정지 틀.
+meaning: 놀라거나 민망해 스트레스가 치솟는 순간의 반응 짤
+explain: 스트레스 호르몬인 코르티솔의 측정기 바늘이 '높음' 끝까지 가 있는 그림이다. 2025년 X의 반응 글에서 시작해 2026년 2월 GIF로 유행했다. 심장이 철렁하거나 남 대신 민망해서
+  못 보겠는 장면을 만났을 때 쓴다.
+meaning_en: A meter reaction for a sudden shock or secondhand embarrassment.
+emotion:
+- 스트레스
+- 민망
+- 놀람
+use_when:
+- 단톡방에 보낼 교수님 뒷말을 교수님께 보냈을 때
+- 저장 안 한 과제 창이 갑자기 꺼졌을 때
+- 친구가 식당에서 생일 노래를 크게 시키려고 손을 들 때
+- 퇴근 직전에 팀장에게서 '잠깐 시간 돼요?'가 왔을 때
+use_when_en:
+- When gossip about the professor goes to the professor
+- When your unsaved assignment window suddenly closes
+- When a friend raises a hand to order a loud birthday song
+- When your boss asks 'got a minute?' right before you leave
+avoid:
+- 실제 질병·건강 조언처럼 쓰기
+- 외모 평가 커뮤니티 밈과 섞기(Know Your Meme이 연관 서브컬처를 언급)
+avoid_en:
+- Using it like real medical or health advice
+- Mixing it with looks-rating community memes
+swap:
+  keep:
+  - Low~High 눈금 바늘 이미지
+  - 측정기가 상황에 맞게 한쪽 끝을 가리키는 구성
+  change:
+  - 바늘이 가리키는 쪽(낮음/높음/중간)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 놀라는 순간 화면 구석에 직접 그린 측정기를 띄우고 바늘이 낮음에서 높음으로 확 꺾이게 한다.
+  example:
+    situation: 성적 공개 직전의 나 (바늘 High)
+    text: cortisol spike
+    situation_en: Me right before grades come out (needle on High)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-02
+risk:
+  level: low
+  note: 측정기 이미지는 직접 그려 쓰고, 여기서 갈라져 나온 외모 지상주의 커뮤니티 밈은 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 스트레스
+  - 민망
+  - 대리 수치심
+  - 공포
+  - 시험 결과
+  see:
+  - 측정기
+  - 바늘
+  - 수치
+  topic:
+  - 건강·운동
+  - 표정 짤
+  - 인터넷 문화
+  - 영어권 밈
+  find:
+  - 스트레스 수치 치솟음
+  - 바늘이 끝까지 올라감
+  - 스트레스 측정기
+  - 호르몬 게이지
+  - 대리 수치
+  - 민망할 때 쓰는 짤
+  - 높음 낮음 표시
+  - 화들짝 놀랄 때
+variants:
+- text: 초대형 bt들이랑 싸울 생각에 코르티솔 스파이크 올 것 같다
+  note: 디시 데스 스트랜딩 갤러리 글 본문. 어려운 보스전을 앞둔 스트레스를 표현
+  src: https://gall.dcinside.com/mgallery/board/view/?id=deathstranding&no=32218
+  best: true
+  text_en: Thinking about fighting the giant BTs, I feel a 코르티솔 스파이크 (cortisol spike) coming
+  note_en: DC Death Stranding gallery post; stress before a boss fight
+- text: Holy Cortisol Spike
+  note: 흔한 캡션 예
+  src: https://knowyourmeme.com/memes/cortisol-level-cortisol-spike
+  note_en: 'Know Your Meme: a common caption example'
+- text: Cortisol spike while watching this
+  note: 흔한 캡션 예
+  src: https://knowyourmeme.com/memes/cortisol-level-cortisol-spike
+  note_en: 'Know Your Meme: a common caption example'
+- text: 코르티솔 수치 올라가는 REDRED
+  note: 유튜브 쇼츠 제목. 보는 사람 스트레스가 치솟는 장면이라는 뜻으로
+  src: https://www.youtube.com/shorts/26O9-syolAM
+  text_en: REDRED that raises your cortisol level
+  note_en: YouTube Shorts title; a scene that spikes viewers' stress

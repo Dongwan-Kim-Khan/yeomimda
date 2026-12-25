@@ -1,0 +1,131 @@
+id: jejakjin-masitge
+name:
+  ko: 촬영 후 남은 OO은 제작진이 맛있게 먹었습니다
+  en: null
+aliases:
+- 제작진이 맛있게 먹었습니다
+- 촬영 후 남은 제작진은 OO가 맛있게 먹었습니다
+kind: line
+origin:
+  region: kr
+  source: 한국 방송 자막 관용구
+  year: null
+  who: null
+  line: 촬영 후 남은 OO은 제작진이 맛있게 먹었습니다
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EC%B4%AC%EC%98%81%20%ED%9B%84%20%EB%82%A8%EC%9D%80%20OO%EC%9D%80%20%EC%A0%9C%EC%9E%91%EC%A7%84%EC%9D%B4%20%EB%A7%9B%EC%9E%88%EA%B2%8C%20%EB%A8%B9%EC%97%88%EC%8A%B5%EB%8B%88%EB%8B%A4
+fetch:
+  query:
+  - 촬영 후 남은 음식은 제작진이 맛있게 먹었습니다
+  urls: []
+  local: null
+meaning: 음식을 소품으로 쓴 뒤 달던 안내 자막
+explain: 음식을 소품으로 쓴 방송 끝에 '촬영 후 남은 ○○은 제작진이 맛있게 먹었습니다'라고 넣던 자막. 음식을 버렸다는 사실을 웃음으로 넘기거나 망친 것을 마무리할 때 쓴다.
+meaning_en: '''The leftover ○○ was deliciously eaten by the crew after filming'' — a notice caption shown after
+  food is used as a prop.'
+emotion:
+- 익살
+- 안심
+use_when:
+- 음식을 버렸다는 걸 개그로 가릴 때
+- 영상 끝 자막
+- 실습 중 망친 요리를 먹었다는 말로 넘길 때
+- 영상 소품으로 쓴 과일 처리를 조용히 밝힐 때
+- 사고 쳐서 못 쓰게 된 걸 웃으며 마무리할 때
+use_when_en:
+- Joking away concerns about wasting food
+- End-of-video caption
+- When you pass off a ruined dish as being eaten after
+- When you quietly note what happened to props used on camera
+- When you wrap up a mishap with a joking note
+avoid:
+- 진짜 음식물 쓰레기·낭비 문제를 비꼬는 용도
+- 영상 끝이 아닌 중간에 쓰기(끝 자막 관용구)
+- OO 자리를 안 바꾸고 원문 그대로 쓰기
+avoid_en:
+- Using it to be sarcastic about real food waste problems
+- Using it mid-video, not at the end (it's a closing caption)
+- Leaving the ○○ slot unchanged, exactly as in the original
+swap:
+  keep:
+  - 방송 자막 문장
+  change:
+  - OO 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 영상 마지막 컷 밑에 작은 방송 자막 톤으로 올린다.
+  example:
+    situation: 먹방 릴스 끝 자막
+    text: 촬영 후 남은 치킨은 제작진이 맛있게 먹었습니다
+    situation_en: End caption of a mukbang reel
+    text_en: The leftover chicken was happily eaten by the crew after filming
+tts:
+  ok: true
+  read: 촬영 후 남은 / **OO은** / 제작진이 / 맛있게 먹었습니다~
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-22'
+labels:
+  people: []
+  works:
+  - 한국 방송 자막 관용구
+  situations:
+  - 음식 낭비 아님
+  - 먹방 뒷이야기
+  - 소품 음식
+  - 자막 드립
+  - 쓰고 남은 것
+  - 방송 뒤
+  see:
+  - 음식
+  - 자막
+  topic:
+  - 예능
+  - 음식
+  - 말투·대사
+  find:
+  - 방송 끝 자막
+  - 촬영 후 남은 음식
+  - 제작진이 먹었어요
+  - 예능 자막 관용구
+  - 소품 음식 안내
+  - 먹방 후 자막
+  - 음식 쓰고 남은 것
+variants:
+- text: 남은 깡통들은 제작진이 맛있게 먹었습니다
+  note: 디시 원신 프로젝트 갤러리 글 제목, 게임 속 적(깡통)을 잡고 난 뒤 자막 흉내
+  src: https://gall.dcinside.com/mgallery/board/view/?id=onshinproject&no=16134232
+  best: true
+  text_en: The leftover tin cans were deliciously eaten by the crew
+  note_en: DC Genshin gallery title; after beating 'tin can' enemies
+- text: 촬영 후 남은 제작진은 OO가 맛있게 먹었습니다
+  note: 위치가 바뀐 변형 표기
+  src: https://namu.wiki/w/%EC%B4%AC%EC%98%81%20%ED%9B%84%20%EB%82%A8%EC%9D%80%20OO%EC%9D%80%20%EC%A0%9C%EC%9E%91%EC%A7%84%EC%9D%B4%20%EB%A7%9B%EC%9E%88%EA%B2%8C%20%EB%A8%B9%EC%97%88%EC%8A%B5%EB%8B%88%EB%8B%A4
+  use: false
+- text: 촬영 후 남은 닭들은 제작진이 맛있게 먹었습니다
+  note: 루리웹 유머 게시판 댓글, 닭이 나오는 글에 방송 자막 흉내로 단 말
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/75614146
+  text_en: The chickens left after filming were deliciously eaten by the crew
+  note_en: Ruliweb comment mimicking a TV caption on a chicken post
+- text: 알을 낳은 페이스 허거는 제작진이 맛있게 먹었습니다
+  note: 루리웹 유머 게시판 댓글, 에일리언 페이스 허거 글에 자막 흉내로 단 농담
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/76949923
+  text_en: The facehugger that laid its egg was deliciously eaten by the crew
+  note_en: Ruliweb humor board comment mimicking a TV caption (Alien)
+- text: 김치는 사용 후 제작진이 맛있게 먹었습니다.
+  note: 루리웹 유머 게시판 댓글, 김치를 소품처럼 쓴 글에 단 말
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/75835558
+  text_en: After use, the kimchi was deliciously eaten by the crew.
+  note_en: Ruliweb humor comment on a post using kimchi as a prop

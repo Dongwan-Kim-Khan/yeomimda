@@ -1,0 +1,112 @@
+id: hanboneo
+name:
+  ko: 한본어
+  en: Hanboneo (Korean-Japanese mixed slang)
+aliases:
+- 일한믹스어
+- 한일어
+- 한본어 말투
+kind: line
+origin:
+  region: global
+  source: 온라인 서브컬처 번역 밈 · 한일 Z세대 SNS
+  year: null
+  who: ''
+  line: 진짜 소레나
+  look: 한국어 문장 사이에 일본어 단어나 어미를, 또는 반대로 섞어 적는 말투.
+  verified: web
+  src: https://namu.wiki/w/%ED%95%9C%EB%B3%B8%EC%96%B4
+  src2: https://www.sedaily.com/article/20070059
+fetch:
+  query:
+  - 한본어
+  - 한본어 뜻
+  - 한본어 드립
+  urls: []
+  local: null
+meaning: 한국어와 일본어 어휘·어미를 섞어 쓰는 말투
+explain: 한국어(韓)와 일본어(本)를 합친 말로, 두 언어의 어휘와 어미를 한 문장에 섞어 쓰는 표현이다. 한국에서는 2010년대 초반 번역·자막 밈('모 야메룽다' 등)에서 시작했고, 일본에서는
+  K팝 팬덤과 Z세대를 중심으로 '진짜 소레나', '야바인데' 같은 일한믹스어로 퍼졌다. 두 나라 감성을 장난스럽게 흉내 낼 때 쓴다.
+meaning_en: A playful mix of Korean and Japanese words and endings in a single sentence—sparked in Korea by early-2010s
+  subtitle memes and echoed in Japan by Gen Z K-pop fans.
+emotion:
+- 장난
+- 덕질
+- 유머
+- 친근함
+use_when:
+- 일본 여행 가서 짧은 한국어와 아는 일본어 단어를 뒤섞어 말할 때
+- 친구랑 애니 명대사 느낌으로 장난스러운 어미를 붙여 대화할 때
+- 해외 팬 댓글에서 한국어·일본어 섞인 응원을 발견했을 때
+- 인터넷 방송 채팅에서 귀엽거나 오글거리는 말투로 웃길 때
+use_when_en:
+- When mixing Korean with the few Japanese words you know while traveling in Japan
+- When playfully tacking anime-style endings onto sentences while joking with friends
+- When spotting mixed Korean-Japanese fan comments under a K-pop video
+- When teasing viewers in livestream chat with a cheeky mixed-language tone
+avoid:
+- 상대가 불편해하거나 일본어 뉘앙스를 모르는 공식 자리
+- 실제 재일교포의 말투나 특정 국적 사람을 놀리는 용도
+avoid_en:
+- Formal settings or listeners unfamiliar with Japanese expressions
+- Mocking Zainichi Koreans or any nationality's actual speech
+swap:
+  keep:
+  - 한국어 어순에 일본어 어휘·어미를 섞는 구조(또는 그 반대)
+  change:
+  - 섞어 넣는 쉬운 단어(야바이·소레나·데스네·켄차나 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 섞어 쓴 일본어 낱말만 다른 색 자막으로 띄워 강조하면 의미와 재미가 한눈에 보인다.
+  example:
+    situation: 일본 편의점에서 맛있는 디저트를 발견했을 때
+    text: 이거 완전 야바인데
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 가벼운 말투만 쓰면 저작권 부담은 없고, 특정 작품 명대사를 그대로 따라 할 때만 출처를 신경 쓰면 돼요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 여행
+  - 덕질
+  - 장난
+  - 해외 팬
+  - 말장난
+  see:
+  - 혼합 자막
+  - 번역투
+  topic:
+  - 일본 밈
+  - 말투·대사
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 아이돌
+  from:
+  - 온라인 커뮤니티
+  find:
+  - 한국어 일본어 섞어 쓰는 말
+  - 모 야메룽다 말투
+  - 켄차나 진짜 소레나
+  - 일한믹스어 유행어
+  - 서브컬처 번역투 드립
+variants:
+- text: 거제, 야호~
+  note: 서울경제 기사(2026-07-21)가 소개한 한국 내 한본어 유행 사례
+  src: https://www.sedaily.com/article/20070059
+  text_en: Geoje, yahoo~
+  note_en: Korean mixed-language greeting trend cited by Seoul Economic Daily (2026-07-21)

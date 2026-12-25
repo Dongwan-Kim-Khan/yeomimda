@@ -1,0 +1,110 @@
+id: fake-da
+name:
+  ko: 페이크다
+  en: It's a fake! (runaway twist meme)
+aliases:
+- 훼이크다
+kind: scene
+origin:
+  region: kr
+  source: 패러디 영상 〈매너방위대 FS맨〉 4편
+  year: null
+  who: 1호기
+  line: 페이크다 이 ○○들아
+  look: 흑백 화면에서 폭발을 등지고 전력으로 도망치는 특촬물 장면
+  verified: checked
+  src: https://namu.wiki/w/%ED%8E%98%EC%9D%B4%ED%81%AC%EB%8B%A4%20%EC%9D%B4%20%EB%B3%91%EC%8B%A0%EB%93%A4%EC%95%84
+  src2: https://librewiki.net/wiki/%ED%9B%BC%EC%9D%B4%ED%81%AC%EB%8B%A4_%EC%9D%B4_%EB%B3%91%EC%8B%A0%EB%93%A4%EC%95%84
+fetch:
+  query:
+  - 페이크다 이 병신들아
+  - 매너방위대 페이크다
+  urls:
+  - url: https://www.youtube.com/watch?v=gMcUxZHUePg
+    start: '0:07.2'
+    end: '0:09.5'
+    note: 흑백 화면에서 폭발을 등지고 '페이크다!' 외치며 도망치는 장면
+  local: null
+meaning: 진짜인 척 속였다가 반전으로 뒤통수 치는 대사
+explain: 〈초신성 플래시맨〉을 패러디한 〈매너방위대 FS맨〉 4편에서 나온 대사다. 허세 부리다 밀린 1호기가 변신하는 척하더니 갑자기 〈살인의 추억〉 배경음악 속에서 도망치며 외친다. 다 끝난
+  줄 알았는데 아니었거나, 상대를 속이고 잽싸게 빠지는 반전 상황에 쓴다.
+meaning_en: A twist punchline from a Korean Flashman parody video where a bluffing hero pretends to transform, then
+  bolts in slow motion shouting that it was all a fake.
+emotion:
+- 반전
+- 도망
+- 배신
+- 웃김
+use_when:
+- 시험이 끝난 줄 알았는데 다음 주에 레포트가 하나 더 있을 때
+- 다 끝낸 줄 알았던 조별 과제에 수정 요청이 또 날아올 때
+- 게임에서 지는 척하며 뒤로 빠져 오브젝트를 빼앗을 때
+- 친구를 놀래려고 가짜 선물 상자를 건넸을 때
+- 할인 끝난 줄 알았던 메뉴가 다시 앱 쿠폰으로 떴을 때
+use_when_en:
+- When you think finals are over and remember one more paper is due next week
+- When a group project you thought was done comes back with more revisions
+- When you fake a retreat in a game just to steal an objective
+- When you hand a friend a decoy gift box as a prank
+- When a deal you thought ended pops back up with an app coupon
+avoid:
+- 전체 연령대나 어린이 대상 공식 채널 영상
+- 욕설을 쓰면 안 되는 기업·학교 홍보물
+avoid_en:
+- Kid-friendly or all-ages official channel videos
+- Corporate or school promos where profanity is not allowed
+swap:
+  keep:
+  - '''페이크다''로 반전을 꺾는 타이밍과 도망치는 연출'
+  change:
+  - 속였던 내용이나 반전 상황
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 2.3초짜리 반전 컷이다. 앞의 평온한 장면을 1~2초 보여 준 뒤 흑백 전환과 함께 뚝 끊어서 끼운다.
+  example:
+    situation: 전역한 기쁨도 잠시, 예비군 훈련 통지를 받았을 때
+    text: 페이크다
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 원본 대사에 욕설이 들어 있고 원작 특촬물 영상이 겹쳐 있어, 방송·광고에 쓸 때는 묵음 처리와 저작권을 확인해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 초신성 플래시맨
+  - 매너방위대 FS맨
+  situations:
+  - 반전
+  - 속임수
+  - 도망
+  - 허세
+  - 뒤통수
+  see:
+  - 특촬물
+  - 흑백 화면
+  - 폭발
+  - 달려 도망침
+  topic:
+  - 유튜버·스트리머
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 매너방위대 FS맨
+  - 초신성 플래시맨
+  find:
+  - 변신하는 척 도망치는 장면
+  - 후뢰시맨 패러디 훼이크
+  - 흑백 슬로우모션 도주
+  - 속았지 반전 클립

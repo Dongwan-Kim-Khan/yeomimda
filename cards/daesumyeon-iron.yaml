@@ -1,0 +1,100 @@
+id: daesumyeon-iron
+name:
+  ko: 대수면 이론
+  en: Big Sleep Theory
+aliases:
+- Big Sleep Theory
+- 大睡理论
+- AI 대수면 이론
+kind: line
+origin:
+  region: global
+  source: 중국 SNS의 AI 밈 (大睡理论)
+  year: 2026
+  who: 중국 네티즌
+  line: 대수면 이론
+  look: 평범한 말에 거창하게 '대수면 이론'이라는 이름을 붙인 글
+  verified: web
+  src: https://namu.wiki/w/%EB%8C%80%EC%88%98%EB%A9%B4%20%EC%9D%B4%EB%A1%A0
+  src2: https://news.nate.com/view/20261223n07865
+fetch:
+  query:
+  - 대수면 이론 AI
+  urls: []
+  local: null
+meaning: AI 공부보다 푹 자고 더 좋은 AI를 쓰자
+explain: '원래 ''푹 자자''는 뜻이던 중국 밈이다. 2026년 12월 게임 〈검은 신화: 오공〉 프로듀서 펑지의 AI 글을 계기로, 밤새 AI 사용법을 익혀도 다음 모델이 알아서 해 주니 차라리
+  자자는 말로 퍼졌다. 새 기술 공부를 미루고 싶을 때 농담처럼 쓴다.'
+meaning_en: 'A half-joking idea from China: skip studying AI, sleep well, and use the smarter model that arrives
+  later.'
+emotion:
+- 여유
+- 체념
+- 웃김
+use_when:
+- 프롬프트 강의를 결제할까 하다가 다음 모델이 나온다는 소식을 봤을 때
+- 과제용 자동화 설정과 새벽까지 씨름하는 친구에게
+- 회사에서 새 AI 도구 교육 자료를 또 만들라고 할 때
+- 코드를 고치다 막혀서 일단 눕고 싶을 때
+use_when_en:
+- When you're about to buy a prompt course and hear a new model is coming
+- To a friend up all night setting up automation for an assignment
+- When work asks for yet another training deck on a new AI tool
+- When you're stuck on code and just want to lie down
+avoid:
+- AI를 당장 써야 하는 업무 지시에 대한 대답
+- 불면이나 건강 문제로 힘들어하는 사람에게
+avoid_en:
+- Replying to an urgent work request that needs AI now
+- Saying it to someone struggling with insomnia or health
+swap:
+  keep:
+  - '''이론''이라는 거창한 이름'
+  change:
+  - 미루고 싶은 공부
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 자는 장면 위에 이름을 크게 띄운다. 1~2초면 충분하다.
+  example:
+    situation: 새 AI 강의를 결제하려다 말았을 때
+    text: 대수면 이론에 따라 취침
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2026-12
+risk:
+  level: low
+  note: 반론도 나온 농담이라 진지한 조언처럼 쓰면 오해를 살 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - '검은 신화: 오공'
+  situations:
+  - 공부 미루기
+  - AI
+  - 잠
+  see:
+  - 잠
+  - 침대
+  - AI
+  topic:
+  - AI·기술
+  - 중국 밈
+  - 인터넷 문화
+  - 줄임말·신조어
+  from:
+  - 중국
+  find:
+  - AI 공부하지 말고 잠이나 자라
+  - AI 기다리며 자기 밈
+  - 중국 AI 밈
+  - 빅 슬립 띠어리

@@ -1,0 +1,102 @@
+id: creeper-hatch
+name:
+  ko: 크리퍼가 알에서 깨어날 때
+  en: When a Creeper Hatches from an Egg
+aliases:
+- 크리퍼의 일생
+kind: line
+origin:
+  region: kr
+  source: 마인크래프트 커뮤니티 장문 밈 (크리퍼의 일생)
+  year: 2025
+  who: 크리퍼
+  line: 크리퍼가 알에서 깨어날 때 그의 부모는 출산을 축하하기 위해 무작위로 플레이어 한 명을 폭발을 시켜 죽입니다.
+  look: 크리퍼의 황당한 일생을 문단 나눔 없이 길게 늘어놓은 댓글·글
+  verified: web
+  src: https://namu.wiki/w/%ED%81%AC%EB%A6%AC%ED%8D%BC(%EB%A7%88%EC%9D%B8%ED%81%AC%EB%9E%98%ED%94%84%ED%8A%B8)
+  src2: https://www.youtube.com/watch?v=bCH-hfrPdKY
+fetch:
+  query:
+  - 크리퍼가 알에서 깨어날 때
+  - 크리퍼의 일생 밈
+  urls: []
+  local: null
+meaning: 크리퍼의 엉터리 비극 일생을 길게 늘어놓는 장문 밈
+explain: 2025년부터 〈마인크래프트〉 몬스터 크리퍼의 엉터리 생태를 진지하게 풀어낸 장문 밈이다. 알에서 깨어나면 부모가 출산 축하로 플레이어를 폭발시켜 고아가 되고, 팔이 없어 사냥도 힘들다는
+  내용이 이어진다. 뜬금없이 길게 붙여 장난칠 때 쓴다.
+meaning_en: An absurd Korean Minecraft copypasta about a fictional tragic life story of a Creeper, pasted as a giant
+  wall of text in comments.
+emotion:
+- 황당
+- 뇌절
+- 허무
+- 웃김
+use_when:
+- 친구 단톡방이나 댓글에 뜬금없는 장문 도배 장난을 칠 때
+- 마인크래프트 하다가 크리퍼에게 집이 터졌을 때
+- 과장된 설정의 가짜 다큐멘터리 말투로 웃기고 싶을 때
+- 진지하게 질문한 글에 엉뚱한 이야기로 흐름을 끊을 때
+use_when_en:
+- When dropping a sudden wall-of-text joke in a group chat or comments
+- When a Creeper blows up your house in Minecraft
+- When parodying overly dramatic nature-documentary narration
+- When derailing a serious question with an absurd backstory
+avoid:
+- 실제 공지·질문 게시판에서 안내를 가리는 장문 도배
+- 고아·장애를 실제 사람에게 빗대어 놀리는 맥락
+avoid_en:
+- Flooding real notice boards or help threads with walls of text
+- Directing jokes about orphans or missing limbs at real people
+swap:
+  keep:
+  - '''크리퍼가 알에서 깨어날 때''로 시작하는 진지한 어조'
+  - 엉터리 생태 설명
+  change:
+  - 대상이 되는 게임 캐릭터
+  - 붙여 넣는 길이
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 차분한 다큐멘터리 톤 내레이션으로 읽어 주면서 화면에 글자가 빠르게 지나가게 편집한다.
+  example:
+    situation: 친구가 마크 하다가 또 집 날려 먹고 한숨 쉴 때
+    text: 크리퍼가 알에서 깨어날 때 그의 부모는 출산을 축하하기 위해...
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: 커뮤니티에서 도는 장문 글이라 문구 자체는 부담 없이 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 크리퍼
+  works:
+  - 마인크래프트
+  situations:
+  - 장문 도배
+  - 가짜 다큐
+  - 뇌절
+  - 게임 썰
+  see:
+  - 초록색 크리퍼
+  - 긴 댓글
+  - 마인크래프트 화면
+  topic:
+  - 게임
+  - 말투·대사
+  from:
+  - 마인크래프트
+  find:
+  - 크리퍼 고아 장문 밈
+  - 그 긴거 마인크래프트
+  - 출산을 축하하기 위해 폭발
+  - 크리퍼 가짜 생태 썰

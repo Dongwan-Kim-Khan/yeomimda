@@ -1,0 +1,122 @@
+id: mandela-effect
+name:
+  ko: 만델라 효과
+  en: Mandela effect
+aliases:
+- Mandela effect
+- 집단적 오기억
+- collective false memory
+kind: line
+origin:
+  region: global
+  source: 2010년 블로거 피오나 브룸(Fiona Broome)이 드래곤콘에서 공론화
+  year: 2010
+  who: null
+  line: 내가 알던 사실이 아니라고?
+  look: '"기억 속 모습 vs 실제 모습" 비교 화면(로고·캐릭터 등)과 물음표.'
+  verified: web
+  src: https://namu.wiki/w/%EB%A7%8C%EB%8D%B8%EB%9D%BC%20%ED%9A%A8%EA%B3%BC
+  src2: https://joho123.tistory.com/entry/%EB%82%B4%EA%B0%80-%EC%95%8C%EB%8D%98-%EC%82%AC%EC%8B%A4%EC%9D%B4-%EC%95%84%EB%8B%88%EB%9D%BC%EA%B3%A0-%EB%A7%8C%EB%8D%B8%EB%9D%BC-%ED%9A%A8%EA%B3%BCMandela-Effect%EC%9D%98-%EB%AF%B8%EC%8A%A4%ED%84%B0%EB%A6%AC%EC%98%88%EC%8B%9C-%EC%9B%90%EC%9D%B8-%EB%9C%BB-%EC%82%AC%EB%A1%80
+fetch:
+  query:
+  - 만델라 효과 예시
+  - Mandela effect
+  urls: []
+  local: null
+meaning: 여러 사람이 똑같이 잘못 기억하는 현상
+explain: 넬슨 만델라가 감옥에서 죽었다고 기억하는 사람이 많았던 데서 붙은 이름이다. 2010년 블로거 피오나 브룸이 알렸다. 로고나 캐릭터 생김새처럼 다들 확신했던 기억이 실제와 다를 때 쓴다.
+meaning_en: Lots of people sharing the same false memory.
+emotion:
+- 놀람
+- 소름
+- 혼란
+use_when:
+- 친구들 모두 피카츄 꼬리 끝이 검다고 우길 때
+- 가족이 함께 기억하는 옛날 여행지가 사진과 다를 때
+- 분명 들었다고 생각한 시험 범위가 공지에는 없을 때
+- 다들 있다고 믿던 노래 속 한 소절이 원곡에 없을 때
+use_when_en:
+- When all your friends insist Pikachu's tail has a black tip
+- When photos disprove the family's memory of an old trip
+- When the exam range everyone heard isn't in the notice
+- When a line everyone remembers isn't in the song
+avoid:
+- 실제 사건·재난을 "만델라 효과"라며 지어내기
+- 사실 확인 없이 오기억 사례를 단정하기
+avoid_en:
+- Making up a real event or disaster and calling it a 'Mandela effect'
+- Stating false-memory cases as certain without fact-checking
+swap:
+  keep:
+  - '"많은 사람이 같은 오기억을 공유한다"는 점'
+  change:
+  - 예시 소재(로고·캐릭터·대사)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 기억 속 모습을 먼저 보여 주고 고르게 한 뒤, 실제 모습을 나란히 띄워 뒤집는다.
+  example:
+    situation: 시험 범위가 이거였다고 다 같이 기억하는데 공지엔 아니었다
+    text: 만델라 효과
+    situation_en: We all recall the exam scope; the notice says otherwise
+    text_en: The Mandela effect
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 예시로 쓰는 로고와 캐릭터는 각각 권리자가 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 넬슨 만델라
+  works: []
+  situations:
+  - 오기억
+  - 반전
+  - 착각
+  - 로고
+  - 캐릭터
+  - 소름
+  topic:
+  - 인터넷 문화
+  - 과학
+  - 영어권 밈
+  find:
+  - 다들 잘못 기억
+  - 기억과 다른 로고
+  - 집단 오기억
+  - 실제와 다른 기억
+  - 물음표 비교
+  - 내가 알던 게 아니야
+  - 같은 착각
+  - 기억 오류 현상
+variants:
+- text: 분명 svd 들고았었는데 뭐지 만델라효과인가
+  note: 디시 갤러리 그림 글 본문 — 게임 표지 그림을 다르게 기억함
+  src: https://gall.dcinside.com/mgallery/board/view/?id=military_anime&no=627152
+  best: true
+  text_en: I'm sure they were holding an SVD — what, is it the 만델라효과 (Mandela effect)?
+  note_en: DC Inside fan-art post; misremembered a game cover
+- text: Berenstein Bears(실제 철자는 Berenstain Bears)
+  note: 2012년 블로그 글이 계기가 된 대표 사례
+  src: https://namu.wiki/w/%EB%A7%8C%EB%8D%B8%EB%9D%BC%20%ED%9A%A8%EA%B3%BC
+  use: false
+- text: 미키마우스 멜빵바지, 피카츄 꼬리의 검은 줄무늬
+  note: 블로그(2025-07)가 든 흔한 오기억 사례
+  src: https://joho123.tistory.com/entry/%EB%82%B4%EA%B0%80-%EC%95%8C%EB%8D%98-%EC%82%AC%EC%8B%A4%EC%9D%B4-%EC%95%84%EB%8B%88%EB%9D%BC%EA%B3%A0-%EB%A7%8C%EB%8D%B8%EB%9D%BC-%ED%9A%A8%EA%B3%BCMandela-Effect%EC%9D%98-%EB%AF%B8%EC%8A%A4%ED%84%B0%EB%A6%AC%EC%98%88%EC%8B%9C-%EC%9B%90%EC%9D%B8-%EB%9C%BB-%EC%82%AC%EB%A1%80
+  use: false
+- text: 스티브 관련해서 만델라 효과 비슷한게있네
+  note: 디시 영화 갤러리 글 제목 — 영화 장면을 많은 사람이 잘못 기억
+  src: https://gall.dcinside.com/mgallery/board/view/?id=commercial_movie&no=2085020
+  text_en: There's something like the 만델라 효과 (Mandela effect) about Steve
+  note_en: DC movie gallery title; a scene many misremember

@@ -1,0 +1,131 @@
+id: random-partner-intro-challenge
+name:
+  ko: 랜덤 연인 소개하기 챌린지 (애인 소개하기 챌린지)
+  en: Random partner introduction challenge
+aliases:
+- 랜덤 연인 챌린지
+- 애인 소개하기 챌린지
+- 랜덤으로 나오는 연인 소개하기
+kind: format
+origin:
+  region: kr
+  source: 인스타그램 릴스(2026-11 국내 사례 소개)
+  year: 2026
+  who: 릴스 크리에이터
+  line: null
+  look: 화면에 Gender·Age·Height 같은 항목이 하나씩 뽑혀 나오고, 찍는 사람이 엄마에게 애인을 소개하듯 즉석에서 말을 이어 감. 말이 안 되는 조합이 나올수록 웃음.
+  verified: web
+  src: https://www.memenews.kr/memes/128
+  src2: https://luckyvicky.moamoang.co.kr/trends/random-partner-filter-challenge/
+fetch:
+  query:
+  - 랜덤 연인 소개하기 릴스
+  - 애인 소개하기 챌린지
+  urls: []
+  local: null
+meaning: 무작위 조건의 가상 애인을 소개하는 챌린지
+explain: 2026년 11월 릴스에서 퍼진 연기 놀이다. 필터가 성별·나이·키를 뽑으면 그 조건의 애인이 있는 척 부모님께 태연히 소개한다. 말이 안 되는 조합일수록 웃겨서, 즉흥 연기로 당황하는
+  모습을 보고 싶을 때 쓴다.
+meaning_en: 'An acting game: introduce an imaginary partner whose gender, age and height are picked at random.'
+emotion:
+- 당황
+- 능청
+- 웃김
+use_when:
+- 명절에 모인 사촌들과 엄마 앞 소개 연기를 겨룰 때
+- 엠티에서 벌칙으로 뽑힌 친구가 애인 자랑을 지어낼 때
+- 아빠에게 여든 살 애인이 나왔다고 진지하게 설명할 때
+- 회식 자리에서 막내가 필터 결과대로 연애담을 풀 때
+use_when_en:
+- When cousins compete at introducing partners to Mom
+- When a friend invents a partner as a trip penalty
+- When you calmly tell Dad your partner is eighty
+- When the newest hire spins a love story from a filter
+avoid:
+- 외모·성별·키를 조롱하는 쪽으로 몰아가기
+- 실제 지인을 웃음거리로 만들기
+avoid_en:
+- Steering it toward mocking looks, gender or height
+- Making a real acquaintance the butt of the joke
+swap:
+  keep:
+  - 무작위 조건 3항목이 하나씩 공개
+  - 조건이 나오면 즉석에서 말을 이어 가는 연기
+  change:
+  - 조건 항목·소개 상대(엄마→친구·교수)
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 조건이 뽑히는 화면을 먼저 크게 보여 주고, 당황한 표정 뒤에 소개를 끊지 않고 잇는다.
+  example:
+    situation: 조건이 '나이 200살'로 뽑혔을 때
+    text: 부모님께 태연하게 소개하기
+    situation_en: Drew 'age 200'
+    text_en: Calmly introducing them to my parents
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: low
+  note: 원본 릴스 화면은 쓰지 말고 직접 찍으세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 콩트
+  - 즉흥 연기
+  - 연애
+  - 부모님
+  - 랜덤
+  - 상황극
+  see:
+  - 커플
+  - 엄마
+  topic:
+  - 틱톡 챌린지
+  - 연애
+  - 인터넷 문화
+  from:
+  - 인스타그램 릴스
+  find:
+  - 가상 애인 소개
+  - 나이 키 랜덤
+  - 애인 소개 연기
+  - 엄마한테 애인 소개
+  - 무작위 조합 챌린지
+  - 즉석 연기
+  - 성별 나이 키
+variants:
+- text: 엄빠한테 애인 랜덤으로 소개하기ㅋㅋ
+  note: 부모님 앞에서 랜덤 애인을 소개한 쇼츠 제목
+  src: https://www.youtube.com/watch?v=1y8Wiznengc
+  best: true
+  text_en: Introducing a random partner to mom and dad lol
+  note_en: 'Shorts title: random partner introduced to parents'
+- text: 랜덤 연인 소개하기
+  note: '모아모앙: 제작자 캡션'
+  src: https://luckyvicky.moamoang.co.kr/trends/random-partner-filter-challenge/
+  use: false
+- text: 소개팅 자리로 바꾼 영상
+  note: '밈뉴스: 합석·소개팅으로 바꿔 찍은 변주'
+  src: https://www.memenews.kr/memes/128
+  use: false
+- text: 애인소개 챌린지 하겠습니다. 다시 생각해보니 안 하겠습니다.
+  note: 챌린지를 시작했다가 포기하는 쇼츠 제목
+  src: https://www.youtube.com/watch?v=wd9LksNf9IY
+  text_en: I'll do the partner-intro challenge. On second thought, I won't.
+  note_en: 'Shorts title: starting the challenge and giving up'
+- text: 선생님의 애인 소개 챌린지
+  note: 교사가 학생들 앞에서 한 쇼츠 제목
+  src: https://www.youtube.com/watch?v=jIRrtKI3I4I
+  text_en: Teacher's 'introduce your partner' challenge
+  note_en: 'Start of a Shorts title: a teacher doing it for students'

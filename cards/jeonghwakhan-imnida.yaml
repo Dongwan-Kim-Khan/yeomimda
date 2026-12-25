@@ -1,0 +1,110 @@
+id: jeonghwakhan-imnida
+name:
+  ko: 정 확 한 입니다
+  en: Accurate Is (Hondons Meme)
+aliases:
+- 혼돈즈 정확한입니다
+kind: line
+origin:
+  region: kr
+  source: 유튜브 팟캐스트 채널 〈혼돈즈〉(혼돈쇼)
+  year: 2025
+  who: 태성시인, 교주
+  line: 정 확 한 입니다
+  look: 두 진행자가 엉뚱한 이야기에도 진지하게 맞장구치는 팟캐스트 말투
+  verified: web
+  src: https://namu.wiki/w/%ED%98%BC%EB%8F%88%EC%A6%88
+  src2: https://m.blog.naver.com/gudrbs5067/224442417977
+fetch:
+  query:
+  - 혼돈즈 정확한입니다
+  - 정 확 한 입니다 밈
+  urls: []
+  local: null
+meaning: '''정확한데요''를 줄이려다 ''입니다''가 붙어 길어진 맞장구 말'
+explain: 인터넷 방송인 태성시인과 교주가 진행하는 팟캐스트 〈혼돈쇼〉(채널 혼돈즈)에서 나온 말버릇이다. '정확한데요'를 줄여 '정확한'이라고 하려다 뒤에 '입니다'가 붙어, 오히려 한 글자 늘어난
+  표현이다. 상대 말에 뻔뻔하고 과장되게 맞장구칠 때 쓴다.
+meaning_en: 'A catchphrase from the Korean podcast ''Hondons'': trying to shorten ''that''s accurate'' ended up
+  one syllable longer; used to deadpan agree.'
+emotion:
+- 맞장구
+- 능청
+- 웃김
+use_when:
+- 친구가 엉뚱하지만 묘하게 맞는 소리를 했을 때
+- 게임 전략이나 메뉴 추천이 기가 막히게 적중했을 때
+- 단톡방에서 남의 의견에 괜히 진지한 척 동의할 때
+- 별거 아닌 추리가 맞아떨어져 거들먹거리며 반응할 때
+- 리뷰나 댓글에서 공감 표현을 색다르게 비틀고 싶을 때
+use_when_en:
+- When backing up a friend's weirdly accurate hot take
+- When a game call or food recommendation turns out dead-on
+- When deadpan-agreeing in a group chat
+- When smugly celebrating a lucky guess
+- When twisting a simple 'exactly' comment into something funnier
+avoid:
+- 학교 레포트나 공식 문서·업무 보고서
+- 맞춤법이 민감한 면접·발표 자리
+- 진지한 뉴스 팩트체크나 법률·의료 안내
+avoid_en:
+- School reports, official documents, or workplace memos
+- Formal interviews or presentations where grammar matters
+- Serious fact-checking, legal, or medical advice
+swap:
+  keep:
+  - '''정 확 한 입니다''처럼 글자를 띄어 쓰기'
+  - '''정확한'' 뒤에 ''입니다''를 붙인 어미'
+  change:
+  - 맞장구치는 대상이나 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 글자 사이를 띄어 한 글자씩 화면에 띄우고 진지한 목소리로 말한다.
+  example:
+    situation: 친구가 오늘 점심 메뉴로 김치찌개를 정확히 맞혔을 때
+    text: 정 확 한 입니다
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 말투만 따라 쓰는 밈이라 저작권 부담은 적고, 원본 방송 클립을 쓸 때만 허락을 받으세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 태성시인
+  - 교주
+  works:
+  - 혼돈즈
+  - 혼돈쇼
+  situations:
+  - 맞장구
+  - 동의
+  - 토론
+  - 추리
+  - 능청
+  see:
+  - 팟캐스트
+  - 두 남자
+  - 토크쇼
+  topic:
+  - 유튜버·스트리머
+  - 말투·대사
+  from:
+  - 혼돈즈
+  - 혼돈쇼
+  find:
+  - 혼돈쇼 맞장구 유행어
+  - 정확한데요 줄임말 실수
+  - 정 확 한 입니다 뜻
+  - 태성시인 교주 유행어
+  - 문법 파괴 동의 밈

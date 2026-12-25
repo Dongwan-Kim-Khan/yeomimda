@@ -1,0 +1,141 @@
+id: saehayake-burtae
+name:
+  ko: 새하얗게 불태워 버렸어
+  en: Burned out, pure white
+aliases:
+- 하얗게 불태웠어
+- 새하얀 재
+- 내일의 죠 마지막 장면
+- 燃え尽きた 真っ白に
+kind: line
+origin:
+  region: kr
+  source: 내일의 죠 (일본 만화) — 잡지 연재분엔 없고 단행본에서 추가된 대사, TV판은 최종 라운드 종료 직후 속으로 하는 말(의자 장면 아님)
+  year: null
+  who: 야부키 죠
+  line: 燃えたよ… 燃え尽きた… 真っ白にな… / 불태웠어... 불태워 버렸어... 새하얗게...
+  look: 호세 멘도사와의 시합 뒤 녹초가 된 마지막 장면의 짤
+  verified: checked
+  src: https://namu.wiki/w/%EC%83%88%ED%95%98%EC%96%97%EA%B2%8C%20%EB%B6%88%ED%83%9C%EC%9B%8C%20%EB%B2%84%EB%A0%B8%EC%96%B4
+fetch:
+  query:
+  - 새하얗게 불태웠어 내일의 죠
+  urls:
+  - url: https://www.youtube.com/watch?v=wjw-UWIuTsY
+    start: '5:05.0'
+    end: '5:09.0'
+    note: 내일의 죠 2(1981) 호세 멘도사전 종료 후 코너 의자에서 하얗게 탈진한 흑백 명장면(5:05.0 단일 ; 배경음악 팬 편집 영상). 대사('真っ白な灰だけが残る') 원본은 별도 클립
+      ynuSaDmDXGg 0:13.0~0:24.5에서도 확인.
+  local: null
+meaning: 전력을 다해 모든 걸 쏟아낸 뒤의 탈진
+explain: 만화 〈내일의 죠〉에서 야부키 죠가 시합 뒤 '불태웠어… 새하얗게…' 하는 마지막 장면의 짤. 전력을 다하고 탈진했을 때, 밤샘 작업이나 시험이 끝났을 때 쓴다.
+meaning_en: '''I burned myself out, pure white'' — total exhaustion after giving everything.'
+emotion:
+- 탈진
+- 성취감
+use_when:
+- 밤샘 작업·시험·편집 끝났을 때
+- 마감 하루 전 팀플 발표 자료를 밤새 끝냈을 때
+- 마라톤 완주 후 결승선에서 주저앉았을 때
+- 대청소를 하루 종일 하고 침대에 쓰러졌을 때
+use_when_en:
+- Finishing an all-nighter, exam or edit
+- When you finish the group presentation overnight before the deadline
+- When you collapse at the finish line after a marathon
+- When you flop onto the bed after cleaning all day
+avoid:
+- 진짜 번아웃·우울을 가볍게 다루기
+- 애니 원본을 길게 쓰기(저작권)
+- 밤샘·마감 후가 아닌 평범한 컷에 쓰기
+avoid_en:
+- Making light of real burnout or depression
+- Using the original anime at length (copyright)
+- An ordinary shot, not after an all-nighter or a deadline
+swap:
+  keep:
+  - 힘이 다 빠져 앉은 모습
+  change:
+  - 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 밤샘·편집 끝난 컷에 힘 빠져 앉은 모습과 함께 '새하얗게 불태워 버렸어'를 얹는다. 무음.
+  example:
+    situation: 기말 마지막 시험 끝난 뒤
+    text: 불태웠어... 불태워 버렸어... 새하얗게...
+    situation_en: After the last final
+    text_en: Burned out... burned it all... pure white...
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 만화와 애니메이션 원본에는 저작권이 있어요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 야부키 죠
+  - 호세 멘도사
+  - 하야시 노리코
+  - 치바 테츠야(작가)
+  - 데자키 오사무(애니 감독)
+  - 이규화(한국 더빙 죠)
+  works:
+  - 내일의 죠
+  - 허리케인 죠(MBC 더빙판)
+  - 무한도전 265회(박챔프 산화하다)
+  - 다마고치! 52화
+  situations:
+  - 탈진
+  - 번아웃
+  - 시험 끝
+  - 전력을 다함
+  - 현자타임
+  - 후회 없음
+  - 마지막 장면
+  see:
+  - 권투
+  - 링
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 스포츠
+  from:
+  - 내일의 죠
+  - 허리케인 죠
+  find:
+  - 다 쏟아부은 뒤
+  - 탈진한 복서
+  - 하얗게 재가 됨
+  - 경기 끝나고 지침
+  - 의자에 앉은 선수
+  - 불태웠다
+  - 모든 걸 쏟아낸 후
+variants:
+- text: 하얗게 불태웠어…
+  note: 다마고치! 52화(한국판 해피하모니 다마고치 3화) 한국 방영분에서 그대로 나온 대사
+  src: https://namu.wiki/w/%EC%83%88%ED%95%98%EC%96%97%EA%B2%8C%20%EB%B6%88%ED%83%9C%EC%9B%8C%20%EB%B2%84%EB%A0%B8%EC%96%B4
+  use: false
+- text: 후후후... 새하얗게 불태워버렸어.
+  note: 러브 인 러브 2권, 센터시험 망친 우라시마 케이타로 장면 패러디
+  src: https://namu.wiki/w/%EC%83%88%ED%95%98%EC%96%97%EA%B2%8C%20%EB%B6%88%ED%83%9C%EC%9B%8C%20%EB%B2%84%EB%A0%B8%EC%96%B4
+  best: true
+  text_en: Heh heh heh... I burned myself out, pure white.
+  note_en: Love Hina vol. 2 parody after a failed exam
+- text: 박챔프 산화하다
+  note: 무한도전 265회 소지섭 리턴즈 특집 플라잉 체어 게임에서 박명수가 탈진한 연출
+  src: https://namu.wiki/w/%EC%83%88%ED%95%98%EC%96%97%EA%B2%8C%20%EB%B6%88%ED%83%9C%EC%9B%8C%20%EB%B2%84%EB%A0%B8%EC%96%B4
+  use: false
+- text: 이말년씨리즈 이니셜 M 마지막화 패러디
+  note: 기관사가 급똥을 참다 지린 모습
+  src: https://namu.wiki/w/%EC%83%88%ED%95%98%EC%96%97%EA%B2%8C%20%EB%B6%88%ED%83%9C%EC%9B%8C%20%EB%B2%84%EB%A0%B8%EC%96%B4
+  use: false

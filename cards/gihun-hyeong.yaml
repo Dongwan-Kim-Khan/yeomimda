@@ -1,0 +1,129 @@
+id: gihun-hyeong
+name:
+  ko: 아... 기훈이형!
+  en: null
+aliases:
+- 조상우 기훈이형
+- 기훈이형
+- Ha, Come on! Ki-hoon!
+- ギフン兄貴
+kind: scene
+origin:
+  region: kr
+  source: 넷플릭스 오징어 게임(2021) 조상우(박해수) 유리다리 장면 대사
+  year: 2021
+  who: 조상우(박해수)
+  line: 하, 씨발, 아... 기훈이형!
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%ED%95%98%2C%20%EC%94%A8%EB%B0%9C%2C%20%EC%95%84...%20%EA%B8%B0%ED%9B%88%EC%9D%B4%ED%98%95%21
+fetch:
+  query:
+  - 오징어게임 기훈이형 조상우
+  urls:
+  - url: https://www.youtube.com/watch?v=7AEv2ZGT47k
+    start: '1:40.2'
+    end: '1:44.8'
+    note: '''[4K] 하...X발 기훈이 형! | 오징어 게임 시즌1 8화''(3분). 클립 채널 영상이며 넷플릭스 공식은 아님. 1:40~1:44에 상우가 ''기훈이 형''을 부르는 대사가
+      나옴.'
+  local: null
+meaning: 배신이 들통난 뒤 허탈하게 부르는 말
+explain: 〈오징어 게임〉 유리다리 장면에서 조상우가 배신이 들통난 뒤 허탈하게 부른 '아... 기훈이형!'. 믿던 사람에게 뒤통수를 맞고 허탈할 때 쓴다.
+meaning_en: '''Ah… Gi-hun, hyung!'' — the deflated way someone calls out after their betrayal is exposed.'
+emotion:
+- 허탈
+- 분노
+use_when:
+- 형이 상황 설명 없이 말릴 때
+- 허탈 컷
+- 믿던 선배가 팀플을 이렇게 버릴 줄 몰랐을 때
+- 친한 형이 내 비밀을 다 말하고 다녔다는 걸 알았을 때
+- 끝까지 믿어 준 사람에게 뒤통수를 맞고 허탈할 때
+use_when_en:
+- When an older friend stops you with no explanation
+- Deflated shots
+- When the senior you trusted bails on the team project
+- When you learn a buddy told everyone your secret
+- When the person you trusted to the end backstabs you
+avoid:
+- 원문 욕설을 소리·자막으로 그대로 쓰기(순화 필요)
+- 진짜 배신·피해 상황에 쓰기
+- 넷플릭스 원본 컷을 그대로 쓰기
+avoid_en:
+- Using the original swear word as is in sound or captions (soften it)
+- Using it for real betrayal or harm
+- Using original Netflix shots in contest entries or ads
+swap:
+  keep:
+  - 대사 톤
+  change:
+  - 자막
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초, 원음. 형에게 말려드는 허탈한 컷 뒤에 대사 톤이 닿게 시작점을 맞추고, 욕설 부분은 소리·자막 모두 순화한다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 넷플릭스 드라마 원본이에요. 욕설이 들어 있어서 소리와 자막은 순화해서 써도 돼요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 조상우(박해수)
+  - 성기훈(이정재)
+  - 도정수
+  - 신동엽
+  - 해리 케인
+  - 손흥민
+  works:
+  - 오징어 게임 시즌1 8화(징검다리 건너기 직후)
+  - SNL 코리아 리부트 시즌3
+  situations:
+  - 폭발
+  - 갈등
+  - 억울함
+  - 형 호칭
+  - 답답함
+  - 언쟁
+  - 배신
+  see:
+  - 남자
+  - 징검다리
+  - 초록 운동복
+  - 허탈한 얼굴
+  topic:
+  - 드라마
+  - 말투·대사
+  - 코미디
+  from:
+  - 오징어게임
+  - SNL 코리아
+  find:
+  - 배신당하고 허탈하게 부르는 말
+  - 징검다리 건너고 나서
+  - 형을 부르는 절규
+  - 배신 들통난 장면
+  - 오징어게임 징검다리
+  - 허탈한 외침
+  - 믿었던 사람한테 당함
+variants:
+- text: 흥민이형! (해리 케인이 손흥민에게)
+  note: 대표적인 패러디
+  src: https://namu.wiki/w/%ED%95%98%2C%20%EC%94%A8%EB%B0%9C%2C%20%EC%95%84...%20%EA%B8%B0%ED%9B%88%EC%9D%B4%ED%98%95%21
+  best: true
+  text_en: 흥민이형! (Heung-min, hyung! — Harry Kane to Son Heung-min)
+  note_en: A well-known parody, named
+- text: 박해수가 SNL 코리아 리부트 시즌3 호스트로 나와 신동엽에게 직접 시전
+  note: 본인 출연 패러디
+  src: https://namu.wiki/w/%ED%95%98%2C%20%EC%94%A8%EB%B0%9C%2C%20%EC%95%84...%20%EA%B8%B0%ED%9B%88%EC%9D%B4%ED%98%95%21
+  use: false

@@ -1,0 +1,139 @@
+id: nyan-cat
+name:
+  ko: 냥캣
+  en: Nyan Cat
+aliases:
+- 냔캣
+- 팝타르트 고양이
+- Nyan Cat
+- 팝타르트 캣
+- POP TART CAT
+- 냥냥냥냥냥냥냥
+- Tac Nayn(숙적 와플 고양이)
+kind: scene
+origin:
+  region: global
+  source: PRguitarman 'POP TART CAT' + saraj00n 유튜브 GIF
+  year: 2011
+  who: Nyan Cat
+  line: null
+  look: 팝타르트 몸통의 회색 고양이가 우주를 날며 무지개 꼬리를 남기는 GIF, 8비트풍 반복 BGM(daniwellP)
+  verified: checked
+  src: https://namu.wiki/w/Nyan%20Cat
+  korea_note: 2015 고양국제꽃박람회 홍보가 패러디(문서 확인). 그 외 한국 사용 근거는 약함
+  src2: null
+fetch:
+  query:
+  - nyan cat
+  - 냥캣
+  urls:
+  - url: https://media.giphy.com/media/BSx6mzbW1ew7K/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Stars Rainbows GIF'
+  - url: https://www.youtube.com/watch?v=2yJgwwDcgV8
+    start: '0:03.5'
+    end: '0:11.5'
+    note: NyanCat(공식) — Nyan Cat 공식 원본 영상. 0:00~0:03 검은 화면 인트로 직후 0:04부터 팝타르트 고양이가 무지개 꼬리를 남기며 우주를 날아가는 반복 루프 장면
+  local: null
+meaning: 특별한 뜻 없는 귀여운 반복 영상
+explain: 팝타르트 몸통의 회색 고양이가 우주를 날며 무지개 꼬리를 남기는 2011년 GIF 영상. 8비트풍 음악이 반복되며, 특별한 뜻 없는 귀여운 반복 영상으로 쓰인다.
+meaning_en: A cute looping video with no particular meaning.
+emotion:
+- 귀여움
+- 엉뚱함
+use_when:
+- 달리기·이동 장면에 무지개 꼬리
+- 가벼운 BGM 장면
+- 신나서 달리는 친구 뒤에 무지개 효과를 얹고 싶을 때
+- 이유 없이 엉뚱하게 반복되는 귀여운 영상을 만들 때
+- 고양이가 우다다 달리는 장면을 가볍게 꾸밀 때
+use_when_en:
+- Rainbow trail on running or moving scenes
+- Light BGM moments
+- When you want to add a rainbow trail behind a friend running happily
+- When you make a pointless, cute, endlessly looping clip
+- When you jazz up your cat zooming around the house
+avoid:
+- 빠르게 반복되는 BGM을 길게 깔기(귀 아픔)
+- 캐릭터·BGM 저작권 확인 없이 쓰기
+- 옛날 밈인데 새 밈처럼 소개하기
+avoid_en:
+- Playing the fast looping BGM for long (hard on the ears)
+- Using it without checking character and BGM copyright
+- Introducing this dated meme as a new one
+swap:
+  keep:
+  - 고양이+무지개 꼬리
+  - 반복 BGM
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 달리기·이동 장면에 고양이+무지개 꼬리를 박에 맞춰 올리고 8비트 BGM은 1초 안쪽만. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 캐릭터 그림은 PRguitarman에게, 음악은 daniwellP에게 저작권이 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - PRguitarman(이미지 저작자)
+  - saraj00n(노래와 그림을 합친 영상을 만든 사람)
+  - daniwellP(원곡 작자)
+  - 모모네 모모(후지모토 모모코, UTAU 보컬)
+  works:
+  - PRguitarman LOL COMICS POP TART CAT(2011-04)
+  - 유튜브 Nyan Cat 영상(2011-04-05)
+  - Nyanyanyanyanyanyanya!(daniwellP)
+  - MEMZ.EXE 재부팅 화면
+  - 'Nyan Cat: Lost In Space(게임)'
+  situations:
+  - 무한 반복
+  - 무지개
+  - 귀여운 의미 없음
+  - 우주
+  - 고양이
+  - 중독성 BGM
+  see:
+  - 고양이
+  - 무지개
+  - 팝타르트
+  - 우주
+  topic:
+  - 동물
+  - 노래
+  find:
+  - 무지개 고양이
+  - 우주 날아가는 고양이
+  - 팝타르트 고양이
+  - 8비트 고양이
+  - 중독성 반복
+  - 무지개 꼬리
+  - 날아가는 고양이
+  - 옛날 인터넷 영상
+variants:
+- text: '[bgm]이니파밍엔 냥캣 브금 첨부하라니깐'
+  note: 인벤 블레이드앤소울 게시판 글 제목, 반복 작업에 냥캣 노래를 깔라는 말
+  src: http://www.inven.co.kr/board/bns/2608/198649
+  best: true
+  text_en: '[bgm] I told you to attach the Nyan Cat BGM for 이니 farming'
+  note_en: 'Inven Blade & Soul title: play the Nyan Cat song while grinding'
+- text: Tac Nayn
+  note: Nyan Cat의 숙적(몸이 와플인 고양이), 정면 충돌 영상·모에화 소재
+  src: https://namu.wiki/w/Nyan%20Cat
+  use: false
+- text: 10시간·24시간·100시간짜리 Nyan Cat
+  note: 반복 재생 영상들(10시간을 쉬지 않고 본 사람까지 있음)
+  src: https://namu.wiki/w/Nyan%20Cat
+  use: false

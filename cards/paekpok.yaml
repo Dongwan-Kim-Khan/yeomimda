@@ -1,0 +1,113 @@
+id: paekpok
+name:
+  ko: 팩폭
+  en: Paekpok (fact violence / brutal truth)
+aliases:
+- 팩트폭력
+- 팩트폭행
+- 팩폭러
+- 팩력배
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 등 커뮤니티의 인터넷 속어 '팩트폭력'
+  year: null
+  who: null
+  line: 팩폭
+  look: 반박하기 힘든 냉정한 사실을 댓글이나 말풍선으로 던지는 표현
+  verified: web
+  src: https://namu.wiki/w/%ED%8C%A9%ED%8A%B8%ED%8F%AD%EB%A0%A5
+  src2: https://www.joongang.co.kr/article/25372583
+fetch:
+  query:
+  - 팩폭 뜻
+  - 팩트폭력 유래
+  urls: []
+  local: null
+meaning: 틀린 데가 없어서 더 아픈 직설적인 말
+explain: '''팩트(사실)''와 ''폭력''을 합친 ''팩트폭력''의 줄임말로, 디시인사이드 등 커뮤니티에서 퍼졌다. 변명할 수 없는 사실이나 기록을 들이밀어 상대가 말문을 닫게 만드는 상황을
+  가리킨다. 억지 주장을 꺾어 통쾌할 때도, 위로 대신 현실만 말해 서운할 때도 쓴다.'
+meaning_en: Short for 'fact violence', a Korean slang term for shutting down excuses or hurting feelings with undeniable,
+  blunt facts.
+emotion:
+- 따끔함
+- 통쾌함
+- 당황
+- 찔림
+use_when:
+- 공부 안 했다고 투정하는 친구에게 앱 화면 시간 통계를 보여 줄 때
+- 다이어트 중이라면서 야식 결제 내역을 스스로 확인했을 때
+- 허풍이 심한 사람의 주장을 날짜와 숫자로 조용히 바로잡을 때
+- 동생이 내 옷차림을 두고 지나치게 솔직한 평가를 남겼을 때
+use_when_en:
+- When you show your screen-time report to a friend blaming bad grades on luck
+- When your bank history exposes your late-night snacks during a diet
+- When you calmly refute a wild boast with exact numbers and dates
+- When a younger sibling delivers a painfully honest comment on your outfit
+avoid:
+- 위로가 필요한 사람에게 상처 주는 말을 '사실'이라며 합리화하는 상황
+- 타인의 외모나 아픔을 들춰 모욕하는 댓글
+avoid_en:
+- Excusing cruel remarks toward someone who needs comfort as 'just facts'
+- Attacking someone's appearance or personal trauma
+swap:
+  keep:
+  - 반박 못 할 근거라서 더 따끔한 느낌
+  change:
+  - 지적하는 사실과 맞는 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 상대 변명 뒤에 짧은 정적을 두고 숫자·캡처 화면을 '쾅' 소리와 함께 띄우면 타격감이 산다.
+  example:
+    situation: '''다음 주부터 운동 진짜 함''이라는 친구에게 지난달 헬스장 출석표를 내밀며'
+    text: 팩폭 들어갑니다. 지난달 출석 0번
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 가볍게 웃고 넘기는 농담에 어울리지만, 진짜 민감한 사실을 공개적으로 쓰면 무례하거나 법적 다툼이 생길 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 일침
+  - 논쟁
+  - 찔림
+  - 직설
+  see:
+  - 통계 화면
+  - 댓글
+  - 반박
+  - 말풍선
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 말투·대사
+  - 비교·대결
+  from:
+  - 디시인사이드
+  find:
+  - 맞는 말이라 아픈 신조어
+  - 팩트 폭력 줄임말
+  - 뼈 때린다 비슷한 옛말
+  - 논리로 말문 막는 말
+  - 팩력배 뜻
+variants:
+- text: 팩트 폭격기
+  note: 사실을 연달아 지적하는 사람을 빗댄 말
+  src: https://namu.wiki/w/%ED%8C%A9%ED%8A%B8%ED%8F%AD%EB%A0%A5
+  text_en: Fact bomber
+  note_en: Nickname for someone who delivers blunt truths nonstop

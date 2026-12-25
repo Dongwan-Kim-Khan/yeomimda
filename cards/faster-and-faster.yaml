@@ -1,0 +1,116 @@
+id: faster-and-faster
+name:
+  ko: 점점 빨라지는 노래
+  en: World's Smallest Violin (Speeding-Up Song)
+aliases:
+- World's Smallest Violin
+- WSV
+- 세작바
+- 세상에서 가장 작은 바이올린
+kind: sound
+origin:
+  region: global
+  source: AJR 〈World's Smallest Violin〉 (2021)
+  year: 2021
+  who: AJR
+  line: null
+  look: 후반부 박자가 빨라지며 컷 전환이나 성장 과정이 몰아치는 음악 연출
+  verified: checked
+  src: https://namu.wiki/w/World's%20Smallest%20Violin
+  src2: https://knowyourmeme.com/memes/worlds-smallest-violin-song
+fetch:
+  query:
+  - AJR World's Smallest Violin
+  - 점점 빨라지는 노래
+  urls:
+  - url: https://www.youtube.com/watch?v=PEnJbjBuxnw
+    start: '2:36.0'
+    end: '2:58.8'
+    note: 공식 뮤직비디오 후반부, 90 BPM에서 160 BPM으로 점점 빨라지는 구간
+  local: null
+meaning: 박자가 점점 빨라지는 후반부로 변천사나 난장판을 몰아치는 음악 밈
+explain: 미국 밴드 AJR이 2021년에 낸 〈World's Smallest Violin〉의 후반부다. 90 BPM에서 160 BPM까지 점점 빨라지며 2022년 틱톡과 쇼츠에서 유행했다. 그림
+  실력 변화처럼 장면을 점점 빠르게 넘기는 영상을 만들 때 쓴다.
+meaning_en: An accelerating outro from AJR's 2021 song used in short-form videos to score art progression montages
+  or frantic escalating chaos.
+emotion:
+- 고조
+- 박진감
+- 분주함
+- 쾌감
+use_when:
+- 몇 년 동안 그림 실력이 좋아진 과정을 한 컷씩 빠르게 넘겨 보여 줄 때
+- 마감 시간이 다가올수록 과제 문서가 급하게 채워지는 타임랩스를 찍을 때
+- 방 청소를 시작해서 점점 엉망진창이 되거나 깔끔해지는 과정을 이어 붙일 때
+- 게임에서 실수나 명장면이 연속으로 터지는 하이라이트 릴스를 만들 때
+- 한 학기 동안 쌓인 알바 실수담 사진을 박자에 맞춰 빠르게 띄울 때
+use_when_en:
+- When flipping rapidly through years of drawing progress photos on beat
+- When filming a frantic timelapse of a paper filling up right before the deadline
+- When cutting together a room cleaning timelapse that speeds up to the finish
+- When editing rapid-fire gaming fails or clutch highlights into a Reel
+- When flashing through a semester's worth of part-time job photos to the beat
+avoid:
+- 수익화 영상이나 기업 광고에 원곡 음원을 허락 없이 통째로 쓰기
+- 느린 감성이나 차분한 추모 분위기의 영상
+avoid_en:
+- Using the full copyrighted track without permission in commercial ads or monetized clips
+- Slow, somber, or memorial videos
+swap:
+  keep:
+  - 90에서 160 BPM으로 빨라지는 리듬
+  - 박자에 맞춘 빠른 화면 전환
+  change:
+  - 전환되는 사진·장면의 주제
+edit:
+  layout: audio_only
+  sec: 8.0
+  audio: original
+  note: 후반부 템포가 오르는 지점부터 컷 길이를 점점 줄여 박자에 정확히 맞춘다.
+  example:
+    situation: 신입생 1학년 때와 졸업반 때 과제물 비교 릴스를 만들 때
+    text: (박자에 맞춰 해마다 컷 전환)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 해외 인디 팝 음원이라 배경음악으로 쓰면 저작권 제한이나 수익 분배가 걸릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - AJR
+  works:
+  - OK ORCHESTRA
+  - World's Smallest Violin
+  situations:
+  - 성장 과정
+  - 변천사
+  - 타임랩스
+  - 빠른 편집
+  see:
+  - 밴드
+  - 아파트 방
+  - 종이 흩날림
+  topic:
+  - 노래
+  - 영어권 밈
+  - 유튜버·스트리머
+  - 효과음
+  from:
+  - AJR
+  - 틱톡
+  - 유튜브 쇼츠
+  find:
+  - 뒤로 갈수록 빨라지는 팝송
+  - 그림 발전 과정 노래
+  - 세상에서 가장 작은 바이올린
+  - BPM 빨라지는 쇼츠 음악

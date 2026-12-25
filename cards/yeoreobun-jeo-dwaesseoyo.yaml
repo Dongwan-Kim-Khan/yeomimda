@@ -1,0 +1,139 @@
+id: yeoreobun-jeo-dwaesseoyo
+name:
+  ko: 여러분 저 됐어요
+  en: null
+aliases:
+- 저 됐어요
+- 쪼르디 됐어요
+kind: sound
+origin:
+  region: kr
+  source: CapCut(바이트댄스) TTS 'Adam' 목소리를 쓴 숏폼 밈. 2025년 이탈리안 브레인롯과 같은 TTS. 주로 샤갈 이미지와 함께
+  year: 2026
+  who: CapCut TTS (Adam)
+  line: 여러분 저 됐어요 ○ 됐어요!
+  look: 샤갈 그림·만화 등 위에 TTS가 '저 ○○ 됐어요!' 하고 외침
+  verified: web
+  src: https://namu.wiki/w/%EC%97%AC%EB%9F%AC%EB%B6%84%20%EC%A0%80%20%EB%90%90%EC%96%B4%EC%9A%94
+fetch:
+  query:
+  - 여러분 저 됐어요 샤갈
+  - 저 됐어요 밈 TTS
+  urls:
+  - url: https://www.youtube.com/watch?v=5_9T7AEDgPY
+    start: '0:44.0'
+    end: '0:48.5'
+    note: 원조 영상은 못 찾음. 쪼르디 홍보 쇼츠(0:00~0:04)가 밈을 쓴 광고 변형.
+  - url: https://www.youtube.com/watch?v=Anb1m4Z1iPs
+    start: null
+    end: null
+    note: 나무위키 문서에 박힌 영상, 원본인지 미확인
+  local: null
+meaning: TTS 목소리로 뭔가 됐다고 외치는 말 틀
+explain: CapCut의 TTS 목소리를 쓴 숏폼에서 퍼진 말이다. '여러분 저 됐어요' 뒤에 무엇이 됐는지 덧붙이며, 주로 샤갈 그림과 함께 나온다. 합격 같은 자랑이나 나이 먹은 것 같은 웃픈
+  변화를 알릴 때 쓴다.
+meaning_en: '''Everyone, I became ○○!'': a TTS shout used to announce good or painfully funny changes.'
+emotion:
+- 자랑
+- 병맛
+- 뜬금
+use_when:
+- 자정이 지나 원치 않던 스물다섯 살이 됐을 때
+- 운전면허를 따고 가족 단톡방에 크게 알릴 때
+- 동아리에서 아무도 안 하려던 회장이 덜컥 됐을 때
+- 감기가 옮아 목소리가 완전히 갈라졌을 때
+use_when_en:
+- When midnight makes you twenty-five against your will
+- When you announce your driver's license to the family
+- When you end up president of a club nobody wanted to lead
+- When a cold turns your voice into a croak
+avoid:
+- TTS 목소리를 사람 음성처럼 속이기
+- '''저 ○○ 됐어요!'' 문형 없이 쓰기'
+- 원본 TTS 목소리를 확인 없이 쓰기
+avoid_en:
+- Passing the TTS voice off as a human voice
+- Using it without the 'I became ○○!' pattern
+- Using the original TTS voice without checking it
+swap:
+  keep:
+  - CapCut TTS Adam 목소리
+  - '''저 ○○ 됐어요!'' 문형'
+  change:
+  - '''○'' 자리 낱말'
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 합격·성공 컷에 '저 ○○ 됐어요!' 문형 TTS를 박 첫머리에 맞춘다. 문형은 그대로, 낱말만 바꾼다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 벨리곰
+  - 트리플에스
+  works:
+  - CapCut TTS(Adam)
+  - 이탈리안 브레인롯(같은 TTS)
+  - 샤갈 이미지
+  - 라바 시즌2 26화
+  - 동아일보 트렌디깅 기사
+  situations:
+  - 됐어요 선언
+  - 기쁨 과장
+  - 합격
+  - 성공
+  - 숏폼 문형
+  - TTS
+  - 샤갈
+  see:
+  - 그림
+  - 만화
+  topic:
+  - 효과음
+  - 틱톡 챌린지
+  - 인터넷 문화
+  from:
+  - 이탈리안 브레인롯
+  find:
+  - 저 됐어요 목소리
+  - TTS 목소리
+  - 쇼츠 켜면 들리는 소리
+  - 기계 목소리
+  - 됐어요 외침
+  - 샤갈 그림 영상
+  - 저 ○○ 됐어요
+  - 합성 음성
+variants:
+- text: 여러분 저 됐어요! 서른 됐어요! 이런 샤갈..
+  note: 서른 살 된 날 브이로그 제목에 문형을 그대로 씀
+  src: https://www.youtube.com/watch?v=OZSXovvQET8
+  best: true
+  text_en: 여러분 저 됐어요 (Everyone, I made it)! I turned thirty! Oh, darn..
+  note_en: Vlog title on turning thirty, using the pattern as is
+- text: 쪼르디 됐어요
+  note: 벨리곰이 카카오 홈쇼핑(트리플에스 출연 편)에서 바꿔 쓴 것
+  src: https://namu.wiki/w/%EC%97%AC%EB%9F%AC%EB%B6%84%20%EC%A0%80%20%EB%90%90%EC%96%B4%EC%9A%94
+  text_en: I became Jjordi! (쪼르디 됐어요)
+  note_en: Bellygom's version on Kakao home shopping
+- text: 라바 시즌2 26화 버전
+  note: 패러디 제목
+  src: https://namu.wiki/w/%EC%97%AC%EB%9F%AC%EB%B6%84%20%EC%A0%80%20%EB%90%90%EC%96%B4%EC%9A%94
+  use: false
+- text: '여러분 저 됐어요 샤갈 : 독타입 하트골드'
+  note: 포켓몬 게임 공략 영상 제목
+  src: https://www.youtube.com/watch?v=WHW1ruQIPHY
+  text_en: '여러분 저 됐어요 (Everyone, I did it), dang: Poison-type HeartGold'
+  note_en: Title of a Pokémon game walkthrough video

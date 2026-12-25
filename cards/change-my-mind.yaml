@@ -1,0 +1,143 @@
+id: change-my-mind
+name:
+  ko: 체인지 마이 마인드
+  en: Change My Mind
+aliases:
+- 반박 시 니 말이 맞음 책상
+- Steven Crowder's Change My Mind Campus Sign
+- '#ChangeMyMind'
+- Change My Mind 테이블
+kind: image
+origin:
+  region: global
+  source: 스티븐 크라우더가 2018-02-16 트윗으로 올린 TCU 캠퍼스 사진 → 2018-02-18부터 합성 (Know Your Meme)
+  year: 2018
+  who: 스티븐 크라우더
+  line: Change My Mind
+  look: 남자가 야외 책상에 컵 들고 앉아 있고 책상 앞 종이에 주장 + CHANGE MY MIND
+  verified: checked
+  src: https://knowyourmeme.com/memes/steven-crowders-change-my-mind-campus-sign
+  src2: null
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=E7fXAYcMIhQ
+    start: '0:26.5'
+    end: '0:32.0'
+    note: StevenCrowder(공식) — 0:27~0:31 'MALE PRIVILEGE IS A MYTH / CHANGE MY MIND' 팻말 앞 탁자에 크라우더가 앉아 있는 밈 원본 샷(0:38·0:51에도
+      반복).
+  - url: https://media.giphy.com/media/IepriDYu8gcidIVZPB/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Change My Mind Template GIF'
+  local: null
+template:
+  url: https://i.imgflip.com/25m9rg.jpg
+  page: https://imgflip.com/meme/130369516/Change-my-mind-Crowder
+  file: cache/_templates/change-my-mind.jpg
+  size:
+  - 768
+  - 568
+  blank: true
+  animated: false
+  boxes:
+  - name: 주장
+    x: 0.45
+    y: 0.48
+    w: 0.36
+    h: 0.16
+    style: dark
+    align: center
+    valign: middle
+  caption: null
+  note: imgflip 고해상도(768x568) 빈 표지판 틀. CHANGE MY MIND 위 흰 공간에 주장 입력.
+meaning: 논쟁적 주장을 내걸고 반박해 보라
+explain: 스티븐 크라우더가 대학 캠퍼스 야외 책상에 주장과 'CHANGE MY MIND'가 적힌 종이를 붙이고 앉은 사진. 논쟁적이거나 가벼운 취향 주장을 내걸고 반박해 보라고 할 때 쓴다.
+meaning_en: Post a controversial claim and dare people to prove you wrong.
+emotion:
+- 도발
+- 주장
+use_when:
+- 사소한 취향 주장(민초는 맛있다)
+- 라면은 물을 적게 넣어야 맛있다고 주장할 때
+- 여름보다 겨울이 훨씬 낫다고 주장할 때
+- 치킨은 후라이드가 정답이라고 내걸 때
+use_when_en:
+- Small taste claims (mint chocolate is delicious)
+- When you claim ramen tastes best with less water
+- When you argue winter beats summer
+- When you proclaim plain fried chicken is the only right answer
+avoid:
+- 정치 성향이 강한 실존 인물 얼굴을 그대로 쓰기
+- 정말 논쟁적인 정치·혐오 주장을 종이에 적기
+- 옛날 밈인데 요즘 유행처럼 쓰기
+avoid_en:
+- Using the face of a real, strongly political figure as is
+- Writing truly divisive political or hateful claims on the sign
+- Using it as if it were a current trend
+swap:
+  keep:
+  - 책상 종이에 주장
+  change:
+  - 주장 문장
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 주인공 칸에 2초. 책상 앞 종이에 사소한 취향 주장을 적은 틀을 재현한다(원본 사진은 쓰지 않고 틀만). 소리 없음.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 정치 성향이 강한 실존 인물이고 보수 성향 진행자를 간접 홍보하는 셈이라 꺼리는 사람이 있어요. 쓰지 않는 게 낫고, 쓴다면 간판 문구는 무해한 주제로 하세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 스티븐 크라우더(Steven Crowder)
+  works:
+  - Steven Crowder 팟캐스트/유튜브 캠퍼스 토론 코너
+  - 텍사스 크리스천 대학(TCU) 캠퍼스(2018-02)
+  situations:
+  - 논쟁 도발
+  - 내 주장 선언
+  - 반박해 봐
+  - 의견 내걸기
+  - 템플릿 합성
+  see:
+  - 책상
+  - 컵
+  - 남자
+  - 종이 표지판
+  topic:
+  - 인터넷 문화
+  - 정치
+  - 영어권 밈
+  find:
+  - 반박해 보라는 책상
+  - 주장 적힌 종이
+  - 논쟁 거는 남자
+  - 야외 책상 토론
+  - 내 생각 바꿔 보세요
+  - 캠퍼스 토론
+variants:
+- text: imgflip isn't about upvotes it's about having fun and making other people laugh
+  note: imgflip 사용자가 Change My Mind 판에 얹은 글(맨 위 줄 'its not about the upvotes')
+  src: https://imgflip.com/meme/Change-My-Mind
+  best: true
+  note_en: 'imgflip Change My Mind text (top: ''its not about the upvotes'')'
+- text: Male privilege is a myth / Change my mind
+  note: 원본 사진 간판 문구(2018-02-16 크라우더 트윗)
+  src: https://knowyourmeme.com/memes/steven-crowders-change-my-mind-campus-sign
+  use: false
+- text: KIDS ARE STUP!D, CHANGE MY MIND 11
+  note: 유튜브 시리즈 영상 제목에 이 틀을 씀
+  src: https://www.youtube.com/watch?v=3_l4eD1xb2w
+  note_en: YouTube series video title using this format

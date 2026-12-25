@@ -1,0 +1,134 @@
+id: cmon-do-something
+name:
+  ko: 나뭇가지로 찌르며 뭐 좀 해 봐
+  en: C'mon, Do Something
+aliases:
+- White Ninja poking stick
+- 막대기로 찌르는 짤
+- 왜 안 움직여
+kind: image
+origin:
+  region: global
+  source: 웹코믹 White Ninja 굿즈 일러스트
+  year: 2003
+  who: 하얀 닌자 캐릭터
+  line: C'mon, do something.
+  look: 하얀 단순 캐릭터가 축 늘어진 채 긴 나뭇가지로 바닥에 놓인 대상(합성 자리)을 툭툭 찌르는 그림.
+  verified: web
+  src: https://knowyourmeme.com/memes/cmon-do-something
+  src2: https://imgflip.com/meme/20007896/cmon-do-something
+fetch:
+  query:
+  - C'mon do something stick meme template
+  - 나뭇가지 찌르기 짤
+  urls:
+  - url: https://imgflip.com/meme/20007896/cmon-do-something
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/bwu6w.jpg
+  page: https://imgflip.com/meme/20007896/cmon-do-something
+  file: cache/_templates/cmon-do-something.jpg
+  size:
+  - 448
+  - 519
+  blank: true
+  animated: false
+  boxes:
+  - name: 반응 없는 대상
+    x: 0.44
+    y: 0.62
+    w: 0.52
+    h: 0.24
+    style: dark
+    align: center
+    valign: middle
+  - name: 어서 뭐 좀 해 봐
+    x: 0.26
+    y: 0.05
+    w: 0.7
+    h: 0.24
+    style: dark
+    align: center
+    valign: middle
+  caption: null
+  note: 흰 바탕 빈 틀.
+meaning: 꼼짝 않는 것을 막대기로 찌르며 재촉하는 짤
+explain: 웹코믹 White Ninja의 굿즈 그림에서 하얀 캐릭터가 긴 나뭇가지로 바닥의 무언가를 쿡쿡 찌른다. 찔리는 자리에 원하는 것을 합성해 쓴다. 로딩이나 주가, 답장처럼 아무리 기다려도
+  반응이 없어 답답할 때 쓴다.
+meaning_en: 'A character poking something with a stick: react already!'
+emotion:
+- 답답함
+- 지루함
+- 재촉
+- 웃김
+use_when:
+- 수강신청 화면이 멈춰 새로고침만 누르고 있을 때
+- 고백 문자를 보냈는데 읽고 한 시간째 답이 없을 때
+- 월급날인데 오후까지 입금 알림이 안 올 때
+- 키우는 거북이가 하루 종일 같은 자세일 때
+use_when_en:
+- When course registration freezes and you keep refreshing
+- When your confession has been on read for an hour
+- When it's payday and no deposit has arrived by afternoon
+- When your pet turtle holds the same pose all day
+avoid: []
+swap:
+  keep:
+  - 나뭇가지로 찌르는 자세와 무심한 '뭐 좀 해 봐' 문구
+  change:
+  - 나뭇가지 끝 대상(멈춰 있는 앱/그래프/단톡방)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 찔리는 자리에 멈춘 화면을 합성하고 막대기가 닿을 때마다 '톡' 소리를 넣는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 웹코믹 원작 이미지라 그대로 쓰는 건 조심하세요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: C'MON DO SOMETHING.. MY MEMES THAT DON'T GET VIEWS/UPVOTES
+  note: 'imgflip 짤: 조회수 안 나오는 내 밈을 나뭇가지로 찌름'
+  src: https://imgflip.com/i/ahlrt7
+  best: true
+  note_en: 'imgflip: poking my low-view meme with a stick'
+- text: Me after watching toy stories; Come on do something; Ima toy
+  note: 'imgflip 짤: 토이 스토리 보고 장난감을 찌르는 나'
+  src: https://imgflip.com/i/autwyw
+  note_en: 'imgflip: me poking toys after watching Toy Story'
+- text: Me trying to find funny and new memes; the same old memes from 2 years
+  note: 'imgflip 짤: 새 밈 찾다 옛날 밈만 찌르는 상황'
+  src: https://imgflip.com/i/as7mjz
+  note_en: 'imgflip: hunting new memes, poking only old ones'
+labels:
+  see:
+  - 막대기
+  - 나뭇가지
+  - 하얀 캐릭터
+  topic:
+  - 표정 짤
+  - 인터넷 문화
+  - 영어권 밈
+  find:
+  - 막대기로 찌르는 캐릭터
+  - 툭툭 건드리는 그림
+  - 움직이길 재촉
+  - 답답해서 쑤심
+  - 왜 안 움직여
+  - 로딩 안 될 때
+  - 나뭇가지로 찔러보기
+  - 뭐라도 해봐

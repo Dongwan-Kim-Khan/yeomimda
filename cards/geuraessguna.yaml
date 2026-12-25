@@ -1,0 +1,126 @@
+id: geuraessguna
+name:
+  ko: 그랬구나...
+  en: I See...
+aliases: []
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC) 무한상사 '그랬구나' 게임 (자기야 패러디 '동료야' 코너)
+  year: null
+  who: 박명수(박 차장)
+  line: 그랬구나……
+  look: '속마음을 드러내고 서로 "그랬구나"로 공감하는 콩트. 하하: "두 명만 있어도 무한도전이야"'
+  verified: checked
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98/%ED%8A%B9%EC%A7%95
+  src2: null
+fetch:
+  query:
+  - 무한상사 그랬구나 게임
+  - 박명수 정준하 그랬구나
+  urls:
+  - url: https://www.youtube.com/watch?v=1M5ICsgTPTc
+    start: '1:27.0'
+    end: '1:40.5'
+    note: 'MBCentertainment(공식) — 무한도전 무한상사 ''그랬구나'' 게임 박명수·정준하 편 (자막: 그랬구나 속이 안 좋았구나 참을 수 없었구나 그랬구나 더러운 거 먹었구나
+      그랬구나)'
+  local: null
+meaning: 상대 말을 건조하게 받아주는 공감
+explain: 〈무한도전〉 무한상사의 '그랬구나' 게임에서 박명수가 한 말. 속마음을 털어놓은 사람에게 건조하게 공감하듯 받아 줄 때 쓴다.
+meaning_en: '"I see..." — dry, flat empathy in response to what someone says.'
+emotion:
+- 공감
+- 어이없음
+- 웃음
+use_when:
+- 하소연을 건조하게 받을 때
+- 억지 공감
+- 친구의 길고 긴 연애 푸념을 건성으로 들어 줄 때
+- 엄마의 직장 상사 뒷담화를 밥 먹으며 들을 때
+- 속마음을 털어놓았는데 상대 반응이 너무 담백할 때
+use_when_en:
+- Dryly responding to someone venting
+- Forced empathy
+- When you half-listen to a friend's endless dating complaints
+- When you listen to mom's rant about her boss over dinner
+- When you pour your heart out and the reply is bone dry
+avoid:
+- MBC 원본 영상을 길게 쓰기(저작권)
+- 진지한 하소연·고민을 건조하게 놀리는 용도
+- 억지 공감 어조 없이 따뜻하게 쓰기
+avoid_en:
+- Long use of the original MBC footage (copyright)
+- Dryly mocking someone's serious venting or worries
+- Saying it warmly, without the forced-empathy tone
+swap:
+  keep:
+  - 건조한 어투
+  change:
+  - 하소연 내용
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 하소연 컷 직후 '그랬구나……'를 건조하게 박에 맞춘다. 원음 대신 문구만도 가능.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 장면이라 저작권은 방송사와 제작사에 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 박명수
+  - 정준하
+  works:
+  - 무한도전
+  - 무한상사
+  - 동료야
+  situations:
+  - 공감 없는 반응
+  - 어이없음
+  - 체념
+  - 건성 대답
+  - 직장 상사
+  - 무관심
+  see:
+  - 사람들
+  - 사무실
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  - 무한상사
+  find:
+  - 건조하게 공감하는 말
+  - 그랬구나 받아주기
+  - 콩트 속 공감
+  - 속마음 털어놓는 장면
+  - 서로 위로하는 장면
+  - 무한상사 장면
+  - 공감 리액션
+  - 두 명만 있어도 무한도전
+variants:
+- text: 태윤 보면 무한도전 그랬구나 생각나네
+  note: 디시 DN SOOPers 갤 글 제목. 본문에 '그래 라인전을 잘했구나.. 그랬구나..'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=afreecs&no=314853
+  best: true
+  text_en: Taeyoon reminds me of Infinite Challenge's 그랬구나 (I see...)
+  note_en: 'DC DN SOOPers title; body: ''so you laned well.. I see..'''
+- text: <스트레스를 부르는 그 이름 직장상사> 그랬구나~무한상사와 닮은꼴이었구나~
+  note: 네이트판 글 제목. 말투를 그대로 따라 씀
+  src: https://pann.nate.com/talk/313198919
+  text_en: <Bosses, the name that brings stress> 그랬구나~ (I see~) so it was just like Muhan Company~
+  note_en: Nate Pann post title copying the speech style

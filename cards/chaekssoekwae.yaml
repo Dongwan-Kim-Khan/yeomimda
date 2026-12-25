@@ -1,0 +1,114 @@
+id: chaekssoekwae
+name:
+  ko: 책없쾌 (책임 없는 쾌락)
+  en: null
+aliases:
+- 책임 없는 쾌락
+- 책없쾌
+- 책임없는쾌락
+- 조카 놀아주기
+kind: line
+origin:
+  region: kr
+  source: 2026년 봄 야구팬 커뮤니티
+  note: 2026년 여름 캐릿이 신조어로 다뤘고, 주간경향도 이 말을 제목에 단 칼럼을 냈다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/169
+fetch:
+  query:
+  - 책없쾌 (책임 없는 쾌락)
+  urls: []
+  local: null
+meaning: 책임질 일 없이 재미만 챙기는 즐거움
+explain: '''책임 없는 쾌락''을 줄인 말이다. 2026년 봄 야구팬들이 응원 팀이 아닌 경기는 져도 속상할 일 없이 즐길 수 있다며 쓰기 시작했다. 조카와 놀고 돌려보내는 것처럼 뒷일은 남이
+  맡고 즐거움만 누릴 때 쓴다.'
+meaning_en: Short for 'pleasure without responsibility' — Gen Z slang for enjoying the fun with nothing to answer
+  for.
+emotion:
+- 가벼움
+- 해방
+use_when:
+- 친구네 강아지와 실컷 놀고 주인에게 돌려보낼 때
+- 내 팀이 안 나오는 야구 경기를 팝콘 들고 볼 때
+- 친구가 일정을 다 짜 줘서 따라만 다니는 여행일 때
+- 조카를 한 시간 안아 주고 집에 갈 때
+use_when_en:
+- When you play with a friend's dog and hand it back
+- When you watch a game without your team, popcorn in hand
+- When your friend plans the whole trip and you just follow
+- When you cuddle your nephew for an hour and head home
+avoid:
+- 본인이 책임질 일이 있는 상황을 회피하는 용도
+- 팀 응원·스포츠 상대 팀을 비하하는 어조
+avoid_en:
+- Dodging something you are actually responsible for
+- A tone that puts down the rival sports team
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 신나게 놀고 손 흔들며 돌아서는 컷에 '책없쾌'를 크게 띄우고, 남겨진 사람 얼굴을 잇는다.
+  example:
+    situation: 조카랑 놀아 주기만 하는 삼촌
+    text: 책없쾌
+    situation_en: An uncle who only plays with his nephew
+    text_en: 책없쾌 (pleasure without responsibility)
+tts:
+  ok: true
+  read: '**책임** 없는 / 쾌락~ / **책없쾌**'
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-8
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 캐릿 신조어 특집(2026-07)
+  - 주간경향 '책없쾌의 시대' 칼럼(2026-08)
+  situations:
+  - 야구 직관
+  - 남의 팀 경기
+  - 조카
+  - 육아
+  - 구경
+  - 거리두기
+  - Z세대
+  - 팝콘
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 연애
+  find:
+  - 책임 없는 쾌락
+  - 책임 안 지고 재미만
+  - Z세대 신조어
+  - 즐기기만 하는 상황
+  - 부담 없는 놀이
+  - 책임질 일 없는 재미
+variants:
+- text: 전 어쩌다보니 책없쾌 하게 생김..
+  note: 스레드 글, 남의 팀 팬들과 야구장에 가게 된 날
+  text_en: Looks like I ended up getting some fun with zero stakes..
+  note_en: Threads post; going to a ballgame with fans of other teams (seen in search results)
+  src: https://www.threads.com/t/DYOglviGMCR
+  best: true
+- text: 가을야구와 점점 멀어지는 우리 팀을 볼 때마다 나도 책없쾌 정신을 배워야 하나 싶어진다.
+  note: 주간경향 칼럼, 응원팀이 가을야구에서 멀어질 때
+  text_en: Watching my team drift out of the playoffs, I wonder if I should learn to enjoy games with nothing at
+    stake.
+  note_en: Weekly magazine column, as the writer's team falls out of playoff contention
+  src: https://weekly.khan.co.kr/article/202608010600021

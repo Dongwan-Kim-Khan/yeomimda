@@ -1,0 +1,105 @@
+id: geureon-geo-eopda
+name:
+  ko: 그런 거 없다
+  en: There Is No Such Thing
+aliases:
+- 그없
+- 17부 그런 거 없다
+- 그딴 거 없다
+- 그런 건 없다
+kind: image
+origin:
+  region: kr
+  source: 드라마 〈내 이름은 김삼순〉 종영 후 합성 짤방
+  year: 2005
+  who: null
+  line: 그런 거 없다
+  look: 드라마 다음 화 예고 타이틀 카드 자리에 '17부 그런 거 없다'라고 합성해 띄운 이미지
+  verified: web
+  src: https://namu.wiki/w/%EA%B7%B8%EB%9F%B0%20%EA%B1%B0%20%EC%97%86%EB%8B%A4
+  src2: https://ko.wikipedia.org/wiki/%EA%B7%B8%EB%9F%B0_%EA%B1%B0_%EC%97%86%EB%8B%A4
+fetch:
+  query:
+  - 그런 거 없다 김삼순
+  - 17부 그런 거 없다
+  urls: []
+  local: null
+meaning: 있을 것 같던 기대나 다음 이야기를 단칼에 없애 버리는 허무한 부정
+explain: 2005년 16부작으로 끝난 MBC 드라마 〈내 이름은 김삼순〉의 종영을 아쉬워한 누리꾼이 '17부 그런 거 없다'라고 합성한 짤에서 유래했다. 헛된 기대를 꺾거나 자조할 때 '승리?
+  그런 거 없다'처럼 쓰고, 줄여서 '그없'으로도 부른다. 지금은 옛날 감성으로 허탈한 반전을 줄 때 쓴다.
+meaning_en: 'A classic 2005 Korean meme born from a fake ''Episode 17: No Such Thing'' title card after My Lovely
+  Sam Soon ended.'
+emotion:
+- 허무
+- 단호
+- 자조
+- 반전
+use_when:
+- 열심히 발표 준비하고 교수님 칭찬을 기다렸는데 피드백만 쏟아질 때
+- 월급날 통장에 돈이 쌓일 거라 믿었지만 고정 지출로 0원 됐을 때
+- 시험 끝나면 쉴 줄 알았더니 다음 날 바로 과제 마감이 있을 때
+- 반전 결말이나 후속편을 기대하게 해 놓고 아무것도 없음을 밝힐 때
+use_when_en:
+- When you expect praise after a presentation and get only harsh notes
+- When payday disappears instantly into rent and bills
+- When you think exams mean rest, only to hit another deadline
+- When teasing a big payoff or sequel that doesn't exist
+avoid:
+- 상대의 말을 무시하는 것처럼 들릴 수 있는 진지한 대화
+- 진지한 뉴스나 안내문에서 실제 공지사항을 가리는 낚시
+avoid_en:
+- Serious talks where it would sound like you're brushing the other person off
+- Using it as deceptive clickbait over serious notices or news
+swap:
+  keep:
+  - 기대하는 질문 던지기
+  - '''그런 거 없다'' 단호한 컷오프'
+  change:
+  - 없다고 끊어 버릴 대상
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 기대감을 1초쯤 띄운 뒤 마침표 없이 뚝 끊기는 검은 화면과 흰 글씨로 '그런 거 없다'만 남긴다.
+  example:
+    situation: 종강 다음 날 바로 계절학기 시작할 때
+    text: 내 여름방학? 그런 거 없다
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2005'
+risk:
+  level: low
+  note: 관용구 문구 자체는 자유롭게 써도 되지만 드라마 원본 캡처는 저작권에 주의하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 내 이름은 김삼순
+  situations:
+  - 기대 붕괴
+  - 허무함
+  - 낚시
+  - 자조
+  see:
+  - 타이틀 카드
+  - 단문 자막
+  - 검은 화면
+  topic:
+  - 드라마
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 내 이름은 김삼순
+  find:
+  - 그없 줄임말 원본
+  - 김삼순 17부 낚시 짤
+  - 단칼에 부정하는 옛날 밈
+  - 마침표 없는 허무한 짤

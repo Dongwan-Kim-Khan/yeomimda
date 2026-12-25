@@ -1,0 +1,105 @@
+id: geunmwonsip
+name:
+  ko: 그뭔씹 (그게 뭔데 씹덕아)
+  en: What even is that, weeb?
+aliases:
+- 그뭔씹
+- ㄱㅁㅆ
+- 그게 뭔데 씹덕아
+- OOO이 뭔데 씹덕아
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 고전게임 갤러리 (2016, 자이언티 글 댓글)
+  year: 2016
+  who: 디시인사이드 고갤
+  line: 그게 뭔데 씹덕아
+  look: 맥락 없이 마이너한 이야기나 TMI가 나올 때 다는 3글자 초단답 댓글('그뭔씹').
+  verified: web
+  src: https://namu.wiki/w/%EA%B7%B8%EB%AD%94%EC%94%B9
+  src2: https://bbs.ruliweb.com/community/board/300143/read/56455461
+fetch:
+  query:
+  - 그뭔씹 유래
+  - 그게 뭔데 씹덕아
+  urls: []
+  local: null
+meaning: 혼자만 아는 얘기에 '그게 뭔데'라고 면박하는 말
+explain: 2016년 디시인사이드 고전게임 갤러리에서 시작한 말의 줄임말이다. 대화와 상관없는 덕후 얘기가 튀어나올 때 무관심을 드러내고, 때로는 잘 아는 주제를 모르는 척 놀릴 때 쓴다.
+meaning_en: '''What the heck is that, nerd'' — brushing off niche talk, or teasingly pretending not to know it'
+emotion:
+- 어이없음
+- 무관심
+- 장난
+- 자학
+use_when:
+- 친구가 밥 먹다 말고 게임 패치 내용을 십 분째 떠들 때
+- 단톡방에 처음 보는 캐릭터 뽑기 결과가 올라올 때
+- 후배가 동아리 뒤풀이에서 키보드 축 얘기를 꺼낼 때
+- 엄마에게 최애 세계관을 설명하다 돌아온 표정을 볼 때
+use_when_en:
+- When a friend rambles about patch notes over dinner
+- When a gacha pull of an unknown character hits the group chat
+- When a junior brings up keyboard switches at the after-party
+- When you explain your fave's lore to mom and see her face
+avoid: []
+swap:
+  keep:
+  - '''~이/가 뭔데 씹덕아'' 문장 틀'
+  change:
+  - 대상 명사(친구, 여친, 남친 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 한 사람이 빠르게 설명하는 컷을 2초 끌다가 듣는 쪽 얼굴에 '그뭔씹' 세 글자만 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: '''씹덕''은 비하하는 비속어라 모르는 사람에게는 쓰지 마세요. 순하게 쓰려면 ''그게 뭔데''만 쓰세요.'
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 그게 뭔데 씹덕아
+  note: 2016년 고전게임 갤러리 자이언티 관련 글 댓글에서 출발한 원형.
+  src: https://namu.wiki/w/%EA%B7%B8%EB%AD%94%EC%94%B9
+  use: false
+- text: 그뭔씹 / ㄱㅁㅆ
+  note: 줄임말 및 초성체 댓글 표기.
+  src: https://namu.wiki/w/%EA%B7%B8%EB%AD%94%EC%94%B9
+  use: false
+- text: 친구/여친/남친이 뭔데 씹덕아
+  note: 대상 명사를 바꿔 자학 개그로 쓰는 대표 변형.
+  src: https://namu.wiki/w/%EA%B7%B8%EB%AD%94%EC%94%B9
+  best: true
+  text_en: What's a friend/girlfriend/boyfriend, 씹덕아 (you nerd)?
+  note_en: 'Namuwiki: typical self-deprecating variant'
+- text: 정신을 베는 법을 터득한 씹덕.
+  note: 루리웹 유머 게시판 등에서 '씹덕' 말투·드립과 섞어 쓴 예
+  src: https://bbs.ruliweb.com/community/board/300143/read/56455461
+  use: false
+labels:
+  see:
+  - 댓글
+  topic:
+  - 인터넷 문화
+  - 줄임말·신조어
+  - 덕질
+  find:
+  - 뜬금없는 이야기 면박
+  - 마이너한 얘기 반응
+  - 관심 없다는 댓글
+  - TMI 나올 때 댓글
+  - 그게 뭔데
+  - 덕후 놀리는 댓글
+  - 초단답 댓글
+  - 모르는 얘기에 반응

@@ -1,0 +1,151 @@
+id: gangnam-style
+name:
+  ko: 강남스타일 '오빤 강남스타일'
+  en: Gangnam Style
+aliases:
+- Gangnam Style
+- 강남스타일 말춤
+- 말춤
+- 오빤 강남스타일
+kind: sound
+origin:
+  region: kr
+  source: PSY 2012
+  year: 2012
+  who: PSY
+  line: null
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EA%B0%95%EB%82%A8%EC%8A%A4%ED%83%80%EC%9D%BC
+fetch:
+  query:
+  - Gangnam Style
+  urls:
+  - url: https://www.youtube.com/watch?v=9bZkp7q19f0
+    start: '1:09.4'
+    end: '1:12.0'
+    note: officialpsy(공식) — 'PSY - GANGNAM STYLE(강남스타일) M/V'(252초, 2012-07-15). 1:09 근처에서 첫 후렴이 시작되고 후렴 전체는 1:09~1:40.
+  - url: https://www.myinstants.com/en/instant/psy-gangnam-style-17715/
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 싸이 곡 후렴
+explain: 싸이의 2012년 곡 후렴 '오빤 강남스타일'과 말춤. 춤추는 장면이나 다 같이 신나게 막춤 출 때 쓴다.
+meaning_en: The chorus of PSY's 'Gangnam Style'.
+emotion:
+- 신남
+- B급
+use_when:
+- 춤 컷
+- '''강남'' 장면'
+- 회식 자리에서 누가 갑자기 말춤을 추기 시작할 때
+- 친구들끼리 놀러 가서 다 같이 막춤 출 때
+- 강남 한복판에서 신나게 걸어 다니는 장면
+use_when_en:
+- Dance shots
+- Gangnam scenes
+- When someone suddenly breaks into a silly dance at the company dinner
+- When the whole friend group goes wild dancing on a trip
+- Strutting confidently through a fancy district
+avoid:
+- 원곡 가사를 자막으로 옮기기
+- 노래 저작권을 확인하지 않고 공모전 등에 내기
+- 후렴 훅 없이 도입만 쓰기
+avoid_en:
+- Copying the original lyrics into captions
+- Contest entries or ads (copyright)
+- Using only the intro without the chorus hook
+swap:
+  keep:
+  - 후렴 훅
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 소리만(audio_only) 후렴 훅 2~3초. 춤 컷의 박과 후렴을 맞춘다. 인스타 릴스에만, -12dB 안쪽.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 노래에 저작권이 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 싸이(PSY)
+  - 이하늘
+  - 유건형
+  - 조수현(뮤직비디오)
+  - MC 해머
+  works:
+  - 싸이6甲 Part 1
+  - 무한도전 뉴욕스타일
+  - 강남 옵 헤이(패러디)
+  - 브리짓 존스의 베이비(말춤 장면)
+  - 저스트 댄스
+  situations:
+  - 말춤
+  - K-POP
+  - 해외 유행
+  - 파티
+  - 신남
+  - '2012'
+  - 오빠
+  see:
+  - 말춤
+  - 춤
+  - 가수
+  - 선글라스
+  - 말
+  topic:
+  - 노래
+  - 춤
+  - 예능
+  from:
+  - 강남스타일
+  - 무한도전
+  find:
+  - 말 타는 춤
+  - 오빤 강남스타일
+  - 싸이 말춤
+  - 강남스타일 후렴
+  - 세계적인 K팝 춤
+  - 말춤 따라하기
+  - 싸이 뮤직비디오
+  - 말 타는 포즈
+variants:
+- text: 강남스타일로 엄마 열받게 하기
+  note: 엄마 앞에서 강남스타일을 틀고 장난치는 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/ERuj-r_cEfY
+  best: true
+  text_en: Annoying my mom with Gangnam Style
+  note_en: 'Shorts title: playing Gangnam Style to prank mom'
+- text: 강남 옵 헤이
+  note: 널리 알려진 패러디
+  src: https://namu.wiki/w/%EA%B0%95%EB%82%A8%EC%8A%A4%ED%83%80%EC%9D%BC
+  use: false
+- text: 뉴욕스타일
+  note: 무한도전 특집(유재석·노홍철·하하·MC 해머) 패러디
+  src: https://namu.wiki/w/%EA%B0%95%EB%82%A8%EC%8A%A4%ED%83%80%EC%9D%BC
+  use: false
+- text: 공원에서 갑자기 강남스타일 추는 고양이 시루 ㅋㅋㅋ
+  note: 고양이 움직임에 강남스타일 소리를 붙인 쇼츠 제목
+  src: https://www.youtube.com/shorts/3hLJoVEoOms
+  text_en: Siru the cat suddenly dancing Gangnam Style in the park lol
+  note_en: 'Shorts title: Gangnam Style audio on a cat''s moves'
+- text: 어쩌다가 백룸까지 강남스타일이
+  note: 공포 게임 '백룸' 영상에 강남스타일을 붙인 쇼츠 제목
+  src: https://www.youtube.com/shorts/wx3QWNfdCVI
+  text_en: How did Gangnam Style end up even in the Backrooms
+  note_en: 'Shorts title: Gangnam Style on a ''Backrooms'' horror game video'

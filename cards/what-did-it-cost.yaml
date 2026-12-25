@@ -1,0 +1,132 @@
+id: what-did-it-cost
+name:
+  ko: 그 대가로 무엇을 잃었나 (Everything)
+  en: What Did It Cost? Everything
+aliases:
+- What did it cost
+- 타노스 Everything
+- 모든 것
+kind: scene
+origin:
+  region: global
+  source: '영화 《어벤져스: 인피니티 워》'
+  year: 2018
+  who: 타노스, 어린 가모라
+  line: What did it cost? / Everything.
+  look: 위 칸 어린 가모라 질문, 아래 칸 지친 얼굴의 타노스가 'Everything.' 하고 답하는 2칸 짤.
+  verified: checked
+  src: https://knowyourmeme.com/memes/what-did-it-cost-everything
+  src2: https://supermeme.ai/meme/thanos-what-did-it-cost-meme-template
+fetch:
+  query:
+  - what did it cost everything thanos meme
+  - 타노스 모든 것 짤
+  urls:
+  - url: https://www.youtube.com/watch?v=bW2fjU55kqY
+    start: '0:52.6'
+    end: '0:59.2'
+    note: 어린 가모라가 무엇을 치렀냐고 묻고 타노스가 답하는 장면
+  - url: https://knowyourmeme.com/memes/what-did-it-cost-everything
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 겨우 해냈지만 모든 걸 갈아 넣었다는 자조 짤
+explain: '영화 《어벤져스: 인피니티 워》에서 어린 가모라가 대가로 무엇을 잃었냐고 묻자 타노스가 ''전부''라고 답하는 장면이다. 목표는 이뤘는데 시간, 돈, 잠, 정신력을 몽땅 써 버렸을 때
+  쓴다.'
+meaning_en: A self-mocking meme for winning at the cost of everything.
+emotion:
+- 지침
+- 허탈
+- 과장
+use_when:
+- 과제는 냈지만 사흘 밤을 새워 다음 수업에 못 일어날 때
+- 콘서트 티켓팅에 성공하고 통장 잔고를 확인했을 때
+- 보스를 깨고 시계를 보니 해가 떠 있을 때
+- 알바비 모아 여행을 다녀온 뒤 라면만 먹을 때
+use_when_en:
+- When you submit the paper after three all-nighters and sleep through class
+- When you win the concert tickets and check your balance
+- When you beat the boss and the sun is up
+- When the trip you saved for leaves you living on instant noodles
+avoid:
+- 대가 없이 가볍게 얻은 행운 장면에 쓰기
+avoid_en:
+- Scenes of easy luck that cost nothing
+swap:
+  keep:
+  - 질문과 '전부(Everything)' 한 마디의 묵직한 대비
+  change:
+  - 위에 성취한 아주 사소한 결과물을 적기
+edit:
+  layout: hero
+  sec: 6.5
+  audio: original
+  note: 성공한 결과 화면을 먼저 보여 준 뒤 질문 칸과 답 칸을 한 박씩 끊고, 'Everything' 앞에서 소리를 비운다.
+  example:
+    situation: 코딩 에러 하나 잡으려고 5시간 씀
+    text: 고쳤냐? / 응 / 대가는? / 내 밤이랑 멘탈 전부
+    situation_en: Spent 5 hours catching one coding error
+    text_en: Fixed it? / Yeah / The cost? / My whole night and my sanity
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 마블 영화 스틸컷과 대사에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 타노스
+  - 가모라
+  works:
+  - '어벤져스: 인피니티 워'
+  situations:
+  - 대가
+  - 밤샘
+  - 과소비
+  - 시간 순삭
+  - 탈진
+  see:
+  - 타노스
+  - 아이
+  - 여자아이
+  topic:
+  - 영화
+  - 표정 짤
+  - 캐릭터
+  from:
+  - 어벤져스
+  - 인피니티 워
+  find:
+  - 다 갈아넣음
+  - 대가로 모든 걸
+  - 지친 악당 표정
+  - 에브리씽 대답
+  - 잠 돈 멘탈 소모
+  - 타노스 대답
+  - 겨우 해냈지만
+  - 전부 잃었다
+variants:
+- text: 타노스짤들고와서 lpl얻고 뭘 잃었냐니까 everything(lck) 거림
+  note: 디시 롤 갤 '외국애들 lck중단되는거 생각보다 슬퍼하던데' 글 본문, 해외 팬이 이 짤을 쓴 걸 한국어로 옮겨 전함(2020)
+  src: https://gall.dcinside.com/board/view/?id=leagueoflegends3&no=5062385
+  best: true
+  text_en: 'They brought the Thanos image: gained LPL, lost what? ''Everything (LCK)'''
+  note_en: DC LoL gallery post body (2020), overseas fans' meme
+- text: SO WHAT DID IT COST WHEN YOU CONFESSED TO YOUR CRUSH
+  note: imgflip 사용자 짤, 짝사랑 고백에 든 대가를 묻는 칸(이미지 alt)
+  src: https://imgflip.com/i/5w7rk5
+  note_en: 'imgflip user: panel asking the cost of a crush confession'
+- text: OK, WHAT ARE YOU TRYING TO LOG INTO? EVERYTHING.
+  note: imgflip 사용자 짤, IT 상담에서 '어디 로그인이 안 돼요?' → '전부요'(이미지 alt)
+  src: https://imgflip.com/i/3cbbov
+  note_en: 'imgflip user meme: IT support ''Which login fails?'' → ''All'''

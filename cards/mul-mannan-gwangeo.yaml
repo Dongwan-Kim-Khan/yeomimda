@@ -1,0 +1,106 @@
+id: mul-mannan-gwangeo
+name:
+  ko: 물 만난 광어
+  en: Mul-mannan Gwangeo (Flounder Dance Meme)
+aliases:
+- 광어춤
+- 물만난광어춤
+kind: sound
+origin:
+  region: kr
+  source: 한국광어양식연합회자조금관리위원회 홍보 영상 〈물만난 광어〉
+  year: 2019
+  who: 특정 인물 없음
+  line: 물 만난 광어
+  look: 흑백 줄무늬 복면 출연자가 춤추는 공식 영상 및 바닥에 엎드려 파닥이는 챌린지 동작
+  verified: checked
+  src: https://www.tpick.co.kr/post/12245
+  src2: https://m.blog.naver.com/ppongmangchi/224473573149
+fetch:
+  query:
+  - 물만난 광어 한국광어양식연합회
+  - 물만난 광어 춤
+  urls:
+  - url: https://www.youtube.com/watch?v=1raHTJnw9Co
+    start: '0:07.5'
+    end: '0:13.0'
+    note: 한국광어양식연합회자조금관리위원회 — 흑백 줄무늬 복면 출연자들이 '물 만난 광어'를 외치며 춤추는 공식 홍보 영상
+  local: null
+meaning: 신이 나서 바닥에서 파닥거리는 광어춤 밈
+explain: 2019년 한국광어양식연합회자조금관리위원회가 올린 홍보 영상 〈물만난 광어〉의 엉뚱한 설정과 중독성 있는 노래가 다시 화제가 됐다. 인터넷 방송과 숏폼에서 바닥에 엎드려 파닥이는 광어춤
+  챌린지와 함께 번져, 주체할 수 없이 신날 때나 챌린지 영상에 쓴다.
+meaning_en: A flopping flatfish dance for when you're too hyped to sit still, revived from a 2019 promo song.
+emotion:
+- 웃김
+- 병맛
+- 흥
+use_when:
+- 시험이 끝나자마자 방바닥을 뒹굴며 해방감을 표현할 때
+- 친구들 모임에서 이상한 텐션으로 릴스 챌린지를 찍을 때
+- 게임에서 대역전승을 거두고 흥분을 주체 못 할 때
+- 금요일 퇴근 직전 사무실 의자에서 신이 날 때
+use_when_en:
+- When rolling on the floor in pure relief right after finals end
+- When filming a goofy dance challenge with friends at a hangout
+- When unable to contain your hype after a comeback win in a game
+- When feeling ridiculously excited five minutes before Friday clock-out
+avoid:
+- 어른 방송의 후원 리액션을 미성년자에게 따라 시키는 영상
+- 허락 없이 공식 홍보 영상을 다시 쓰는 상업 광고
+avoid_en:
+- Copying adult livestream donation reactions in videos with minors
+- Reusing the official promo video in commercial ads without permission
+swap:
+  keep:
+  - 엎드려 파닥이는 광어 동작
+  - 엉뚱하고 과장된 흥
+  change:
+  - 춤추는 사람과 장소
+edit:
+  layout: audio_only
+  sec: 5.5
+  audio: original
+  note: 원본 비트나 1.35배속 템포에 맞춰 동작 3~5초를 반복 컷으로 잇는다.
+  example:
+    situation: 종강하고 기숙사 침대에 쓰러지며
+    text: 물 만난 광어 모드 ON
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-10
+risk:
+  level: high
+  note: 협회가 만든 홍보 영상과 노래라 저작권이 있으니 짧게 인용하거나 출처를 밝혀 주세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 물만난 광어
+  situations:
+  - 춤 챌린지
+  - 해방감
+  - 흥
+  - 병맛
+  - 리액션
+  see:
+  - 바닥에 엎드림
+  - 파닥이는 동작
+  - 춤
+  topic:
+  - 광고
+  - 노래
+  - 춤
+  - 틱톡 챌린지
+  from:
+  - 한국광어양식연합회자조금관리위원회
+  - SOOP
+  find:
+  - 바닥에 엎드려 파닥이는 춤
+  - 광어 홍보 영상 밈
+  - 엑셀방송 파닥거리는 리액션

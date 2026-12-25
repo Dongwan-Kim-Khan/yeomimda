@@ -1,0 +1,125 @@
+id: du-yu-no
+name:
+  ko: 두 유 노?
+  en: Do you know ~? (Do You Know Club)
+aliases:
+- 두유노
+- 두 유 노 클럽
+- 두유노 김치
+- Do you know kimchi
+kind: line
+origin:
+  region: kr
+  source: 해외 스타 인터뷰 관행을 비꼰 한국 인터넷 밈
+  year: 2010
+  who: 인터넷 이용자
+  line: 두 유 노 김치?
+  look: 고정 영상 없이 외국인 인터뷰 질문이나 해외에서 뜬 한국 인물·문화 사진에 문구로 붙이는 표현
+  verified: web
+  src: https://namu.wiki/w/%EB%91%90%20%EC%9C%A0%20%EB%85%B8%20%ED%81%B4%EB%9F%BD
+  src2: https://www.fnnews.com/news/201802261336073790
+fetch:
+  query:
+  - 두유노 김치 유래
+  - 두유노 클럽 뜻
+  urls: []
+  local: null
+meaning: 외국인에게 한국을 아냐고 묻는 관행과 해외 인지도 드립
+explain: 내한한 해외 스타에게 '두 유 노 김치?'·'박지성'·'싸이'를 반복해 묻던 인터뷰 관행을 비꼬며 퍼졌다. 2018년 평창올림픽을 거치며 해외에 알려진 한국 스타·문화를 모은 가상 명예의
+  전당 '두 유 노 클럽'으로 발전했다. 한국 콘텐츠의 해외 인기를 장난스럽게 언급할 때 쓴다.
+meaning_en: A Korean meme teasing the habit of asking foreigners 'Do you know Kimchi?' that evolved into the playful
+  'Do You Know Club' hall of fame.
+emotion:
+- 자조
+- 자부심
+- 유쾌함
+- 풍자
+use_when:
+- 해외 친구가 의외의 한국 음식이나 드라마를 이미 알고 있을 때
+- 한국 선수나 가수가 해외 차트·경기에서 큰 성과를 냈을 때
+- 해외 여행 가서 한국 브랜드 간판을 반갑게 마주쳤을 때
+- 지나친 애국심 강조 콘텐츠를 가볍게 빗댈 때
+use_when_en:
+- When a foreign friend already knows a niche Korean dish or drama
+- When a Korean athlete or artist hits a big milestone overseas
+- When you spot a familiar Korean brand while traveling abroad
+- When playfully poking fun at overly hyped national-pride posts
+avoid:
+- 특정 국적·외국인 출연자를 무례하게 몰아붙이거나 조롱하는 장면
+- 타인의 문화나 성취를 깎아내리는 비교 영상
+avoid_en:
+- Putting foreign guests on the spot or mocking specific nationalities
+- Content belittling other cultures or achievements
+swap:
+  keep:
+  - '''두 유 노 + 한국 소재'' 질문형'
+  - '''두유노 클럽 가입'' 표현'
+  change:
+  - 뒤에 붙이는 음식·선수·작품 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 자막으로 '두 유 노 ○○?'를 띄우거나, 해외 화제 장면 끝에 '두유노 클럽 가입!' 도장 효과를 붙이면 잘 어울린다.
+  example:
+    situation: 해외에서 온 교환학생이 순대국밥 맛집을 나보다 잘 알 때
+    text: 두 유 노 클럽 가입 확정
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2010
+risk:
+  level: low
+  note: 관용구처럼 쓰이는 말이라 저작권 걱정은 없지만 외국인 대상 영상에선 뉘앙스를 조심해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 박지성
+  - 싸이
+  - 윤성빈
+  - 손흥민
+  works:
+  - 평창 동계올림픽
+  situations:
+  - 해외 반응
+  - 자부심
+  - 인터뷰 풍자
+  - 명예의 전당
+  see:
+  - 텍스트 한 줄
+  - 한국 유명인 모음 짤
+  topic:
+  - 말투·대사
+  - 스포츠
+  - 뉴스
+  from:
+  - 국내 해외스타 인터뷰 관행
+  find:
+  - 외국인한테 김치 아냐고 묻는 밈
+  - 두유노 클럽 가입
+  - 국뽕 풍자 표현
+  - Do you know PSY
+variants:
+- text: 축하 윤성빈 두유노클럽 가입!
+  note: 2018 평창올림픽 금메달 당시 네티즌 반응
+  src: https://www.fnnews.com/news/201802261336073790
+  text_en: Congrats, Yun Sung-bin joins the Do You Know Club!
+  note_en: Netizen reaction after his 2018 PyeongChang gold medal
+- text: 두유노김치? 아이노김치!
+  note: 미 캘리포니아주 '김치의 날' 제정 기사 제목
+  src: https://www.kmib.co.kr/article/20210825500048
+  text_en: Do you know kimchi? I know kimchi!
+  note_en: Headline about California's Kimchi Day resolution
+- text: 두유노 클럽 가즈아~
+  note: 평창올림픽 당시 커뮤니티 응원 댓글
+  src: https://www.fnnews.com/news/201802261336073790
+  text_en: Let's go, Do You Know Club!
+  note_en: Cheerful comment template used during the 2018 Olympics

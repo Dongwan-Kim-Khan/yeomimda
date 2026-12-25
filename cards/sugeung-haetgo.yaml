@@ -1,0 +1,131 @@
+id: sugeung-haetgo
+name:
+  ko: 수긍했고 (휴가 잘린 말년병장)
+  en: I accepted it (Soldier whose leave was canceled)
+aliases:
+- 수긍했고
+- 휴가 짤린 말년병장
+- 휴가 통제 병장
+kind: image
+origin:
+  source: SBS 8뉴스 (2009년 11월 신종플루 군 장병 휴가 통제 인터뷰)
+  year: 2009
+  who: 말년 병장
+  line: 갑작스러운 휴가 통제 소식에 당황스럽고 속상하기도 한데, 정부가 신속한 대응책을 내놓은 것 같아서 수긍했고…
+  look: 군복을 입고 굳은 표정으로 인터뷰하는 병장 사진에 노란/흰 뉴스 자막 "수긍했고"가 박힌 전설의 짤.
+  verified: web
+  src: https://news.sbs.co.kr/news/endPage.do?news_id=N1000666599
+  src2: https://namu.wiki/w/%EA%B9%80%EC%A0%95%ED%9B%88%28%EA%B5%B0%EC%9D%B8%29
+fetch:
+  query:
+  - 수긍했고 짤
+  - 휴가 짤린 말년병장 SBS
+  urls: []
+  local: null
+meaning: 억울한 통보를 꾹 참고 받아들일 때의 말
+explain: 2009년 신종플루로 군 휴가가 통제되자 SBS 8뉴스에서 한 병장이 인터뷰한 장면이다. 휴가를 하루 앞두고 굳은 얼굴로 속상하지만 수긍했다고 말했다. 화가 나도 어쩔 수 없어 체념할
+  때 쓴다.
+meaning_en: Grimly accepting unfair news
+emotion:
+- 체념
+- 억울함
+- 분노억제
+- 해탈
+use_when:
+- 공연 전날 취소 문자를 받고 괜찮다고 답할 때
+- 종강 직전 교수님이 보강을 잡았다고 공지할 때
+- 휴가 첫날 급한 일이라며 회사에서 전화가 올 때
+- 아껴 둔 푸딩을 가족이 먹었다고 당당히 말할 때
+use_when_en:
+- When a show is canceled the day before and you say it is fine
+- When a makeup class appears right before the break
+- When work calls on the first day of your vacation
+- When family cheerfully admits eating your saved pudding
+avoid:
+- 특정 개인 외모·신상 비하
+- 실제 질병 피해 희화화
+avoid_en:
+- Putting down a specific person's looks or personal details
+- Making a joke of real harm from illness
+swap:
+  keep:
+  - 굳은 표정
+  - '"수긍했고" 자막·말투'
+  change:
+  - 수긍하게 된 억울한 사유
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 나쁜 통보 화면 뒤에 굳은 표정의 나를 2초 잡고 '수긍했고'만 뉴스 자막처럼 단다.
+  example:
+    situation: 시험 전날 범위가 한 챕터 더 추가됐을 때
+    text: 공지 뜬 거 보고... 수긍했고...
+    situation_en: A chapter added to the scope the night before the exam
+    text_en: Saw the notice... and accepted it...
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 실존 일반인이 나온 뉴스 화면이라 얼굴은 쓰지 않는 쪽이 안전해요. 깎아내리는 데 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - SBS 8뉴스
+  situations:
+  - 체념
+  - 취소
+  - 통보
+  - 억울함
+  - 군대
+  see:
+  - 군인
+  - 병장
+  - 군복
+  - 뉴스 자막
+  topic:
+  - 군대
+  - 뉴스
+  - 말투·대사
+  from:
+  - SBS 8뉴스
+  find:
+  - 휴가 잘린 군인
+  - 체념하는 병장
+  - 어쩔 수 없지 짤
+  - 휴가 취소
+  - 군인 인터뷰
+  - 받아들일 때
+  - 말년병장 짤
+  - 굳은 표정 군인
+variants:
+- text: 휴가 짤린 말년병장 같은 얼굴이네
+  note: 루리웹 유머 게시판 댓글, 억울하고 체념한 표정을 이 짤에 빗댐
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/55946274
+  best: true
+  text_en: That's the face of a soon-to-discharge sergeant whose leave got canceled
+  note_en: Ruliweb humor board comment
+- text: 수긍했고...
+  note: 코로나19 등 전염병 휴가 통제 때마다 재소환되는 대표 문구
+  src: https://namu.wiki/w/%EA%B9%80%EC%A0%95%ED%9B%88%28%EA%B5%B0%EC%9D%B8%29
+  use: false
+- text: 세상에 휴가짤린 말년병장보다 무서운존재는...
+  note: 루리웹 유머 게시판 글 제목, 졸업이 밀린 대학원생을 말년병장 짤에 견줌
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/60170312
+  text_en: Something scarier than a near-discharge sergeant whose leave got canceled...
+  note_en: Ruliweb post title, about a delayed grad student
+- text: 휴가짤린 말년병장표정?
+  note: 루리웹 유머 게시판 '메이플) 저분 표정 그건데?' 글 본문, 방송에 나온 사람 표정을 짤에 빗댐
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/63907881
+  text_en: The face of a near-discharge sergeant whose leave got canceled?
+  note_en: Ruliweb post body (MapleStory), on someone's face

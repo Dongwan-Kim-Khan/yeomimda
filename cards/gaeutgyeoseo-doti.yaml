@@ -1,0 +1,181 @@
+id: gaeutgyeoseo-doti
+name:
+  ko: 개웃겨서 도티낳음
+  en: Laughed so hard I gave birth to Doti
+aliases:
+- 개웃겨서 도티 낳음
+- 호잇짜
+- 도티됐어요
+- 호잇짜!(도티 나오는 소리)
+- '!짜잇호'
+- 개웃겨서 원식이 착상함
+kind: format
+origin:
+  region: kr
+  source: '''개웃겨서 입덧함'' 오타 + 틱톡 임신 광고 결합 → ''호잇짜!/!짜잇호'' 댓글 놀이'
+  year: 2025
+  who: 인스타 릴스 댓글
+  line: 개웃겨서 도티낳음
+  look: '''호잇짜!''(나옴)·''!짜잇호''(들어감) 소리 놀이'
+  verified: checked
+  src: https://namu.wiki/w/%EA%B0%9C%EC%9B%83%EA%B2%A8%EC%84%9C%20%EB%8F%84%ED%8B%B0%EB%82%B3%EC%9D%8C
+fetch:
+  query:
+  - 개웃겨서 도티낳음 유래
+  urls:
+  - url: https://www.youtube.com/watch?v=Wni0hS8HqYo
+    start: '0:17.5'
+    end: '1:15.0'
+    note: 띠또 (도티 본인 채널)(공식) — '개웃겨서 도티 낳음 밈 알아보다 도티 낳음'(575초, 2025-09-13). 도티가 직접 밈을 설명하고 반응하는 구간이 0:17.5~1:15.
+  local: null
+meaning: 웃길 때 쓰는 변형 밈. 도티 본인도 알고 리뷰
+explain: '''개웃겨서 입덧함'' 오타에 틱톡 임신 광고가 합쳐져 ''호잇짜!'' 댓글 놀이로 퍼진 말. 너무 웃겨서 유튜버 도티를 낳았다는 식으로, 웃긴 영상에 반응할 때 쓴다.'
+meaning_en: '''Laughed so hard I gave birth to Doti'' (a Korean YouTuber) — a twist on ''so funny''; Doti himself
+  knows it.'
+emotion:
+- 웃음
+- 뜬금
+use_when:
+- 웃긴 영상 반응 자막
+- 친구가 보낸 영상이 너무 웃겨서 몸을 못 가눌 때
+- 수업 중 터진 웃음을 억지로 참다가 결국 터질 때
+- 단톡방에 올라온 짤에 다 같이 빵 터질 때
+use_when_en:
+- Reaction caption for funny videos
+- When a friend's video is so funny you can't hold yourself together
+- When you hold back laughter in class and finally burst
+- When everyone in the group chat cracks up at one meme
+avoid:
+- 실존 유튜버 도티를 조롱하는 용도
+- '''호잇짜!'' 소리 놀이 없이 문구만 쓰기'
+- 임신·출산을 가볍게 다루는 맥락
+avoid_en:
+- Using it to mock the real YouTuber Doti
+- The phrase alone, without the '호잇짜!' sound gag
+- Contexts that make light of pregnancy or childbirth
+swap:
+  keep:
+  - 문장 틀 'XX낳음'
+  change:
+  - XX 자리
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 전체 화면 4초. 웃긴 영상 반응 자막에 문장 틀 'XX낳음'을 박에 맞춰 올린다. 소리 없음.
+  example:
+    situation: 친구 개그가 너무 웃김
+    text: 개웃겨서 도티낳음
+    situation_en: A friend's joke is too funny
+    text_en: 개웃겨서 도티낳음 (so funny I gave birth to Doti)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 실존 유튜버 이름이 들어가요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 도티
+  - 도티(나희선)
+  - 김원식(보따)
+  works:
+  - 띠또 채널(도티 유튜브)
+  - 카카오 프렌즈 '도태됐어요' 짤
+  - 개웃겨서 도티 낳음 공모전(2025-09)
+  - 도티 유튜브
+  - 보따(BODDA)
+  - 아틀레티코 마드리드 공식 인스타그램
+  - 프린세스 캐치! 티니핑
+  situations:
+  - 너무 웃김
+  - 출산 드립
+  - 댓글 놀이
+  - 레트로 유튜버
+  - 추억
+  - 도티
+  - 폭소
+  - 어이없는 유머
+  - 초등학생 밈
+  - 릴스 댓글
+  - 말장난
+  - 1세대 유튜버 추억
+  see:
+  - 웃음
+  topic:
+  - 유튜버·스트리머
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 띠또
+  - 도티
+  find:
+  - 너무 웃길 때
+  - 웃겨서 뭘 낳음
+  - 호잇짜 소리
+  - 소리 거꾸로 돌림
+  - 웃음 표현 말장난
+  - 개웃겨 변형
+  - 거꾸로 재생 소리
+  - 웃겨서 터짐
+variants:
+- text: 호잇짜! (도티 나오는/낳는 소리) / !짜잇호 (도티 들어가는 소리)
+  note: 도티 감탄사를 거꾸로 쓰는 댓글 놀이
+  src: https://namu.wiki/w/%EA%B0%9C%EC%9B%83%EA%B2%A8%EC%84%9C%20%EB%8F%84%ED%8B%B0%EB%82%B3%EC%9D%8C
+  use: false
+- text: 호잇짜잇호! (나왔다가 들어가는 소리) / !짜잇호잇짜 (들어갔다가 나오는 소리)
+  note: 2차 변형
+  src: https://namu.wiki/w/%EA%B0%9C%EC%9B%83%EA%B2%A8%EC%84%9C%20%EB%8F%84%ED%8B%B0%EB%82%B3%EC%9D%8C
+  use: false
+- text: 호잇짜짜!! (도티 쌍둥이 낳는 소리)
+  note: 도티가 TNT 피할 때 한 '호잇짜짜!'에서 나온 말
+  src: https://namu.wiki/w/%EA%B0%9C%EC%9B%83%EA%B2%A8%EC%84%9C%20%EB%8F%84%ED%8B%B0%EB%82%B3%EC%9D%8C
+  use: false
+- text: 개웃겨서 입덕함 → 입덧함 → 임신함 → 애낳음 → 도티낳음
+  note: 변형 경로
+  src: https://namu.wiki/w/%EA%B0%9C%EC%9B%83%EA%B2%A8%EC%84%9C%20%EB%8F%84%ED%8B%B0%EB%82%B3%EC%9D%8C
+  use: false
+- text: 개웃겨서 입덧함 → 개웃겨서 임신함 → 개웃겨서 애낳음
+  note: 유래 계보. 입덕함→입덧함 오타와 이상한 광고 문구가 결합되며 변형된 중간 단계.
+  src: https://namu.wiki/w/%EA%B0%9C%EC%9B%83%EA%B2%A8%EC%84%9C%20%EB%8F%84%ED%8B%B0%EB%82%B3%EC%9D%8C
+  use: false
+- text: 호잇짜!(도티 나오는 소리)
+  note: 도티가 점프할 때 쓰던 감탄사를 낳는 소리로 해석해 퍼진 댓글 변형.
+  src: https://namu.wiki/w/%EA%B0%9C%EC%9B%83%EA%B2%A8%EC%84%9C%20%EB%8F%84%ED%8B%B0%EB%82%B3%EC%9D%8C
+  use: false
+- text: '!짜잇호(도티 들어가는 소리)'
+  note: 호잇짜!를 거꾸로 써서 만든 댓글 말장난 파생.
+  src: https://namu.wiki/w/%EA%B0%9C%EC%9B%83%EA%B2%A8%EC%84%9C%20%EB%8F%84%ED%8B%B0%EB%82%B3%EC%9D%8C
+  use: false
+- text: 호잇짜잇호(도티 나왔다가 들어가는 소리) / !짜잇호잇짜(들어갔다가 나오는 소리)
+  note: 청기백기 게임 등으로도 발전한 2차 변형 댓글.
+  src: https://namu.wiki/w/%EA%B0%9C%EC%9B%83%EA%B2%A8%EC%84%9C%20%EB%8F%84%ED%8B%B0%EB%82%B3%EC%9D%8C
+  use: false
+- text: 호잇짜짜!!(도티 쌍둥이 낳는 소리)
+  note: 도티 과거 방송에서 TNT 피하며 한 발언에서 따온 파생.
+  src: https://namu.wiki/w/%EA%B0%9C%EC%9B%83%EA%B2%A8%EC%84%9C%20%EB%8F%84%ED%8B%B0%EB%82%B3%EC%9D%8C
+  use: false
+- text: 도티됐어요
+  note: X에서 유행한 카카오 프렌즈 도태됐어요 짤에 도티 얼굴을 합성한 변형.
+  src: https://namu.wiki/w/%EA%B0%9C%EC%9B%83%EA%B2%A8%EC%84%9C%20%EB%8F%84%ED%8B%B0%EB%82%B3%EC%9D%8C
+  text_en: 도티됐어요 (pun on '도태됐어요', I got left behind)
+  note_en: 'Variant on X: Doti''s face on the Kakao Friends ''도태됐어요'' image'
+- text: 개웃겨서 도티 낳음 밈 알아보다 도티 낳음
+  note: 문장 안에 자기 문장을 다시 넣은 변형
+  src: https://namu.wiki/w/%EA%B0%9C%EC%9B%83%EA%B2%A8%EC%84%9C%20%EB%8F%84%ED%8B%B0%EB%82%B3%EC%9D%8C
+  best: true
+  text_en: Looked up the "개웃겨서 도티 낳음" meme and laughed so hard I gave birth to Doti
+  note_en: Recursive variant in a Namuwiki overview caption
+- text: 개웃겨서 도티 리믹스함 / 개웃겨도 도티 못 낳음
+  note: 도티 사비 500만 원 공모전 수상작(4위 EM, 2위 조만국) 제목.
+  src: https://namu.wiki/w/%EA%B0%9C%EC%9B%83%EA%B2%A8%EC%84%9C%20%EB%8F%84%ED%8B%B0%EB%82%B3%EC%9D%8C
+  text_en: So funny I remixed Doti / However funny, I can't give birth to Doti
+  note_en: titles of winners in Doti's own 5M-won contest

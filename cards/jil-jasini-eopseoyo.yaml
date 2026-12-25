@@ -1,0 +1,120 @@
+id: jil-jasini-eopseoyo
+name:
+  ko: 자신이 없어요, 질 자신이
+  en: I have no confidence—in losing (Lee Sedol)
+aliases:
+- 질 자신이 없어요
+- 자신이 없어요 질 자신이요
+- 이세돌 어록
+kind: scene
+origin:
+  region: kr
+  source: 이세돌 어록 및 MBC 〈라디오스타〉 668회
+  year: 2016
+  who: 이세돌(전 프로바둑기사)
+  line: 자신이 없어요, 질 자신이
+  look: 〈라디오스타〉에서 이세돌의 어록 보드를 들고 진행자들이 '자신이 없어요, 질 자신이요'를 읽어 주자 이세돌이 웃는 장면
+  verified: checked
+  src: https://www.starnewskorea.com/star/2019/12/18/2019121813140212271
+  src2: https://namu.wiki/w/%EC%9D%B4%EC%84%B8%EB%8F%8C
+fetch:
+  query:
+  - 이세돌 자신이 없어요 질 자신이
+  - 라디오스타 이세돌 어록
+  urls:
+  - url: https://www.youtube.com/watch?v=ebnIUn90ZsM
+    start: '0:05.0'
+    end: '0:08.8'
+    note: MBCentertainment (라디오스타) — 이세돌 어록 보드를 들고 '자신 없어요, 질 자신이요'를 소개하는 장면
+  local: null
+meaning: 겸손한 척하다가 마지막에 강한 자신감을 드러내는 반전 화법
+explain: 프로바둑기사 이세돌의 대표 어록으로 알려진 말이다. 2016년 JTBC 인터뷰와 이후 예능 〈라디오스타〉 등에서 본인이 직접 언급하며, 공식 인터뷰가 아니라 사석에서 농담처럼 한 말이
+  퍼진 것이라고 밝혔다. 압도적인 자신감을 유쾌하게 과시하거나 뻔뻔하게 장난칠 때 쓴다.
+meaning_en: A famous deadpan brag attributed to Go grandmaster Lee Sedol—he later explained it started as a private
+  joke that went viral. Used to boast playfully about unbeatable confidence.
+emotion:
+- 자신감
+- 웃김
+- 허세
+- 당당함
+use_when:
+- 친구와 내기 게임하기 전에 기선 제압할 때
+- 가장 잘 아는 과목 시험을 치러 들어가기 직전일 때
+- 모임에서 노래방 애창곡을 예약하며 너스레 떨 때
+- 다이어트 대신 야식 먹기 대결을 제안받았을 때
+use_when_en:
+- When trash-talking a friend before a friendly game bet
+- When walking into an exam on your absolute strongest subject
+- When queuing up your signature karaoke song
+- When someone challenges you to a late-night eating contest
+avoid:
+- 승부가 끝난 뒤 진 상대를 비하하는 조롱
+- 실력이 아닌 중요한 검증 자리에서 근거 없이 큰소리치는 글
+avoid_en:
+- Mocking an opponent after they already lost
+- Making baseless boasts in serious professional evaluations
+swap:
+  keep:
+  - 앞부분만 듣고 약하게 보이다가 뒤집는 반전
+  - 담담한 말투
+  change:
+  - '''질'' 자리에 넣을 동사(먹을·늦을 등)'
+  - 자신 있는 대상
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: '''자신이 없어요...'' 뒤에 0.5초 정적을 두고 ''질 자신이요'' 자막을 크게 터뜨린다.'
+  example:
+    situation: 친구가 '너 매운 라면 완뽕 자신 있어?'라고 물을 때
+    text: 자신이 없어요. 질 자신이요.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2016
+risk:
+  level: high
+  note: 예능 방송 화면은 저작권이 있어 문장만 바꿔 쓰는 게 안전해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 이세돌
+  works:
+  - 라디오스타
+  situations:
+  - 자신감
+  - 내기
+  - 반전
+  - 유머
+  - 대결
+  see:
+  - 예능 스튜디오
+  - 어록 보드
+  - 웃는 남자
+  topic:
+  - 스포츠
+  - 예능
+  - 말투·대사
+  from:
+  - 이세돌
+  - 라디오스타
+  find:
+  - 바둑기사 자신감 명언
+  - 질 자신이 없다 짤
+  - 이세돌 돌직구 어록
+  - 자신이 없어요 먹을 자신이요
+  - 반전 자신감 드립
+variants:
+- text: 자신이 없어요. 먹을 자신이요.
+  note: 유튜브 예능 채널 '킅킅킅' 이세돌 출연 영상 제목으로 응용
+  src: https://www.youtube.com/watch?v=gf3pcFckMUY
+  text_en: I have no confidence—in eating.
+  note_en: Parody title used on a YouTube food show episode featuring Lee Sedol

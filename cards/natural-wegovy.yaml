@@ -1,0 +1,129 @@
+id: natural-wegovy
+name:
+  ko: 천연 위고비
+  en: null
+aliases:
+- 천연 위고비 레시피
+kind: line
+origin:
+  region: kr
+  source: 우창윤 내과 의사 식단 영상
+  year: 2026
+  who: 우창윤
+  line: 위고비는 안 주고 고비만 준다(농담)
+  look: null
+  verified: checked
+  src: https://gogumafarm.kr/%eb%94%94%ec%98%a4-%ec%a3%bc%ea%b0%84-%eb%8b%88%ea%b0%80-%ec%a2%8b%ec%95%84-%ec%a7%80%ea%b8%88-%eb%8b%b9%ec%9e%a5-%ec%8d%a8%ec%95%bc%ed%95%98%eb%8a%94-%ec%b5%9c%ec%8b%a0-%ec%9c%a0%ed%96%89-%eb%b0%88/
+fetch:
+  query:
+  - 천연 위고비 계란 올리브오일
+  urls:
+  - url: https://www.youtube.com/watch?v=j05nsdqK-D4&t=1429s
+    start: '23:48'
+    end: '23:58'
+    note: '''누구나 실천할 수 있는 건강하게 살 빠지는 식사법''(1649초). 23:49에 올리브오일 같은 걸 먹으면 ''사실 위고비거든요''라는 말이 나옴. 말하는 사람이 우창윤 본인인지는
+      확인하지 못함.'
+  - url: https://youtu.be/j05nsdqK-D4?t=1432
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 맛있는 음식이나 내 레시피에 붙이는 농담 이름
+explain: 내과 의사 우창윤이 소개한 계란·올리브오일·후추 식단이 '천연 위고비'로 불린 데서 나왔다. 점차 치킨이나 디저트까지 아무 음식에나 붙는 말이 돼, 내가 만든 요리를 장난스럽게 소개할
+  때 쓴다.
+meaning_en: '''Natural Wegovy'' — a joke label for any tasty dish or your own recipe'
+emotion:
+- 장난
+- 뿌듯
+use_when:
+- 자취방 냉장고를 털어 만든 계란 요리를 자랑할 때
+- 새벽에 치즈 듬뿍 올린 빵을 식단이라고 우길 때
+- 친구에게 내가 개발한 편의점 조합을 권할 때
+- 다이어트 선언 첫날 튀김 사진을 올릴 때
+use_when_en:
+- When you show off eggs made from fridge leftovers
+- When you call late-night cheese toast a diet meal
+- When you pitch your own convenience-store combo
+- When you post fried food on day one of your diet
+avoid:
+- 건강·다이어트 효능을 단정하는 쪽으로 쓰기
+- 실제 약물(위고비)을 가볍게 다루기
+- 유행이 지났는데 새 밈처럼 소개하기
+avoid_en:
+- Using it as if health or diet effects were proven
+- Treating the real drug (Wegovy) lightly
+- Presenting this dated phrase as a new meme
+swap:
+  keep:
+  - 천연 위고비 명칭
+  change:
+  - 음식
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 음식·레시피 컷에 이름만 얹고 효능 설명은 넣지 않는다. 패러디로만. 무음.
+  example:
+    situation: 자취 계란 요리
+    text: 천연 위고비
+    situation_en: Egg dish, living-alone cooking
+    text_en: Natural Wegovy (천연 위고비)
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-06
+risk:
+  level: mid
+  note: 건강 효능이 있다고 단정하지 말고 패러디로만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 우창윤(내과 의사)
+  works:
+  - 인스타그램
+  - 니뽕내뽕(중식당 홍보 사례)
+  situations:
+  - 다이어트
+  - 식단
+  - 맛있는 음식
+  - 고칼로리
+  - 요리 콘텐츠
+  - 레시피 소개
+  - 포만감
+  see:
+  - 계란
+  - 올리브유
+  - 후추
+  topic:
+  - 음식
+  - 건강·운동
+  find:
+  - 다이어트 식단
+  - 계란 올리브오일
+  - 살 빠지는 음식
+  - 맛있으면 다이어트
+  - 살빼는 레시피
+  - 의사 식단
+  - 위고비 농담
+  - 다이어트 약 드립
+variants:
+- text: 위고비는 안 주고 고비만 준다
+  note: '고구마팜 2026-06-23: 아무 음식에나 붙이는 유행어가 되며 나온 농담'
+  src: https://gogumafarm.kr/%eb%94%94%ec%98%a4-%ec%a3%bc%ea%b0%84-%eb%8b%88%ea%b0%80-%ec%a2%8b%ec%95%84-%ec%a7%80%ea%b8%88-%eb%8b%b9%ec%9e%a5-%ec%8d%a8%ec%95%bc%ed%95%98%eb%8a%94-%ec%b5%9c%ec%8b%a0-%ec%9c%a0%ed%96%89-%eb%b0%88/
+  best: true
+  text_en: They don't give me Wegovy, just 고비 (hard times)
+  note_en: 'Gogumafarm 2026-06-23: a joke as the term spread to any food'
+- text: 천연 위고비 + 치즈·빵·치킨·피자·디저트
+  note: 원래 식단(계란+올리브오일+후추)에서 벗어나 맛있어 보이는 음식·자기 레시피에 붙이는 이름이 됨
+  src: https://gogumafarm.kr/%eb%94%94%ec%98%a4-%ec%a3%bc%ea%b0%84-%eb%8b%88%ea%b0%80-%ec%a2%8b%ec%95%84-%ec%a7%80%ea%b8%88-%eb%8b%b9%ec%9e%a5-%ec%8d%a8%ec%95%bc%ed%95%98%eb%8a%94-%ec%b5%9c%ec%8b%a0-%ec%9c%a0%ed%96%89-%eb%b0%88/
+  use: false
+- text: 삶은 계란 넣은 짬뽕 = 천연 위고비
+  note: 중식당 니뽕내뽕이 홍보 문구로 사용
+  src: https://gogumafarm.kr/%eb%94%94%ec%98%a4-%ec%a3%bc%ea%b0%84-%eb%8b%88%ea%b0%80-%ec%a2%8b%ec%95%84-%ec%a7%80%ea%b8%88-%eb%8b%b9%ec%9e%a5-%ec%8d%a8%ec%95%bc%ed%95%98%eb%8a%94-%ec%b5%9c%ec%8b%a0-%ec%9c%a0%ed%96%89-%eb%b0%88/
+  use: false

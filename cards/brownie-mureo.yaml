@@ -1,0 +1,111 @@
+id: brownie-mureo
+name:
+  ko: 브라우니, 물어!
+  en: Brownie, bite!
+aliases:
+- 브라우니 물어
+- 정여사 브라우니
+kind: scene
+origin:
+  region: kr
+  source: 개그콘서트 (KBS2) '정여사'
+  year: 2012
+  who: 정여사(정태호 분)
+  line: 브라우니, 물어!
+  look: 모자를 쓴 정여사가 점원을 가리키며 바닥에 있는 시베리안 허스키 인형에게 소리치지만 인형은 꼼짝도 하지 않는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%A0%95%EC%97%AC%EC%82%AC
+  src2: https://www.joongang.co.kr/article/9443174
+fetch:
+  query:
+  - 개그콘서트 정여사 브라우니 물어
+  urls:
+  - url: https://www.youtube.com/watch?v=eQrWDzYosaA
+    start: '3:57.3'
+    end: '4:03.4'
+    note: 'KBS COMEDY: 크큭티비 — 정여사가 허스키 인형 줄을 잡고 ''브라우니, 물어!''를 외치지만 인형이 가만히 있는 장면'
+  local: null
+meaning: 억지를 부리며 가만히 있는 편에게 헛된 공격 명령을 내리는 장면
+explain: KBS 〈개그콘서트〉 코너 '정여사'에서 정태호가 억지 환불을 거절당하면 시베리안 허스키 인형 브라우니에게 외치던 대사다. 인형이라 아무 반응이 없는 게 웃음 포인트다. 화는 나는데 마땅히
+  대응할 힘이 없거나 옆 사람에게 장난으로 편들어 달라고 할 때 쓴다.
+meaning_en: A catchphrase shouted at a completely still stuffed husky prop in a 2012 comedy sketch, used when playfully
+  telling someone to attack on your behalf.
+emotion:
+- 억지
+- 황당
+- 장난
+use_when:
+- 게임에서 팀원 대신 소환수나 펫에게 공격하라고 외칠 때
+- 친구가 나를 놀릴 때 옆에 있는 인형이나 반려동물에게 이르는 척할 때
+- 배달이 잘못 와서 장난스럽게 씩씩거릴 때
+- 연애하다가 투정 부리며 강아지 인형을 가리킬 때
+use_when_en:
+- When joking with your pet or summon in a game to attack an opponent
+- When a friend teases you and you jokingly tell a plushie or pet to get them
+- When dramatically grumbling over a wrong food delivery order
+- When playfully sulking in a couple vlog with a dog plush nearby
+avoid:
+- 실제 동물 학대나 개 물림 사고 영상
+- 심각한 고객 응대 분쟁이나 실제 위협 장면
+avoid_en:
+- Real animal abuse or dog-bite accident footage
+- Serious customer disputes or actual threats
+swap:
+  keep:
+  - '''○○, 물어!'' 호출 구조'
+  - 상대가 반응 없는 정적
+  change:
+  - 부르는 대상 이름
+  - 가리키는 상대
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 외치는 3초를 넣고 직후 움직임 없는 인형이나 반려동물 컷을 1초 붙이면 효과가 좋다.
+  example:
+    situation: 친구가 자꾸 내 간식을 뺏어 먹을 때
+    text: 브라우니, 물어!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2012
+risk:
+  level: high
+  note: KBS 개그콘서트 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 정태호
+  - 송병철
+  - 김대성
+  works:
+  - 개그콘서트
+  situations:
+  - 억지
+  - 화풀이
+  - 장난
+  - 반격 실패
+  see:
+  - 강아지 인형
+  - 허스키 인형
+  - 챙 모자
+  - 개그 무대
+  topic:
+  - 코미디
+  - 예능
+  - 동물
+  - 말투·대사
+  from:
+  - 개그콘서트
+  find:
+  - 개콘 강아지 인형
+  - 허스키 인형 물어
+  - 정여사 바꿔줘
+  - 꼼짝 안 하는 개 인형

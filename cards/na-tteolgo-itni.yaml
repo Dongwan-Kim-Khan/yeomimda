@@ -1,0 +1,107 @@
+id: na-tteolgo-itni
+name:
+  ko: 나 떨고 있니
+  en: Am I trembling? (Sandglass)
+aliases:
+- 모래시계 최민수 나 떨고 있냐
+- 박태수 나 떨고 있냐
+- 나 지금 떨고 있냐
+- 최민수 명대사
+kind: scene
+origin:
+  region: kr
+  source: 모래시계 (SBS 드라마) 24회
+  year: 1995
+  who: 박태수(최민수 분)
+  line: 나 떨고 있냐?
+  look: 어두운 곳에서 두 남자가 얼굴을 가까이 맞대고 선 옆모습 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%AA%A8%EB%9E%98%EC%8B%9C%EA%B3%84(%EB%93%9C%EB%9D%BC%EB%A7%88)
+  src2: https://namu.wiki/w/%EB%B0%95%ED%83%9C%EC%88%98(%EB%AA%A8%EB%9E%98%EC%8B%9C%EA%B3%84)
+fetch:
+  query:
+  - 모래시계 나 떨고 있냐
+  urls:
+  - url: https://www.youtube.com/watch?v=9d1n65VZl84
+    start: '19:23.0'
+    end: '19:26.0'
+    note: BBACKDRA - SBS OLD DRAMA — 24회에서 박태수가 '나 떨고 있냐?'라고 묻는 장면
+  local: null
+meaning: 떨림을 숨기려는 비장한 한마디
+explain: SBS 드라마 〈모래시계〉 24회에서 박태수(최민수)가 강우석(박상원)에게 남긴 마지막 대사. 이 장면에서 순간 시청률 74.4%가 나왔다고 하며 오래도록 패러디됐다. 무서운 일 앞에서
+  센 척하며 물을 때 쓴다.
+meaning_en: A tense last line asking 'Am I trembling?', used when you pretend to be brave before something scary.
+emotion:
+- 비장함
+- 긴장
+- 센 척
+use_when:
+- 발표 순서가 바로 다음인데 손이 떨릴 때
+- 성적 발표 시간에 새로고침 버튼을 누르기 직전
+- 롤러코스터 맨 앞자리에 앉았을 때
+- 면접장 문 앞에서 친구에게 확인받을 때
+use_when_en:
+- When you present next and your hands are shaking
+- Just before you refresh the grade page
+- When you sit in the front seat of a roller coaster
+- When you ask a friend for reassurance outside an interview room
+avoid:
+- 실제로 두려워하는 사람을 놀리는 자리
+- 광고·공모전에 드라마 장면 그대로 쓰기
+avoid_en:
+- Teasing someone who is genuinely frightened
+- Using the drama clip as-is in ads or contests
+swap:
+  keep:
+  - 낮고 느린 목소리
+  - 얼굴을 가까이 마주하는 구도
+  change:
+  - 떨리는 이유
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: 3초쯤, 원래 소리 그대로. 앞에 긴장되는 상황을 1초 먼저 보여 준다.
+  example:
+    situation: 발표 순서가 바로 다음인데 손이 떨릴 때
+    text: 나 떨고 있냐?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 최민수
+  - 박상원
+  works:
+  - 모래시계
+  situations:
+  - 긴장
+  - 두려움
+  - 비장함
+  - 센 척
+  see:
+  - 어두운 배경
+  - 남자 옆얼굴
+  - 가까운 얼굴
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 모래시계
+  find:
+  - 나 떨고 있냐 짤
+  - 최민수 명대사
+  - 어두운 곳에서 두 남자가 마주 보는 장면
+  - 옛날 드라마 비장한 대사
+  - 모래시계 마지막 대사

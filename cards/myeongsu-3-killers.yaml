@@ -1,0 +1,140 @@
+id: myeongsu-3-killers
+name:
+  ko: 박명수 3대 킬러 (유재석 어린이)
+  en: Park Myeong-su's 3 killers
+aliases:
+- 박명수 3대 킬러
+- 3대 킬러
+- 3대 무시
+- 유재석 어린이
+- 이승철 선수
+- 김동은 선수
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC) 100회 특집 (2008-04-19)
+  year: 2008
+  who: 박명수
+  line: null
+  look: 박명수가 게스트 인터뷰에 끼어들어 같은 질문을 되묻는 장면(이승철 선수·유재석 어린이·김동은 선수 3대 에피소드)
+  verified: checked
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%203%EB%8C%80%20%ED%82%AC%EB%9F%AC
+fetch:
+  query:
+  - 무한도전 박명수 3대 킬러 유재석 어린이 100회 특집
+  urls:
+  - url: https://www.youtube.com/watch?v=H3kfvOkRP6M
+    start: '2:45.0'
+    end: '2:51.5'
+    note: 오분순삭(공식) — 무한도전 100회 특집 유재석 어린이 장면. 박명수가 '메뚜기 아저씨 흉내낼 줄 알아요?'라고 끼어들자 어린이가 '아 왜요??'로 철벽을 치고 '인터뷰 사절...'
+      자막이 뜸.
+  local: null
+meaning: 박명수의 뜬금없는 질문이 무시당하는 장면 모음
+explain: MBC 「무한도전」에서 박명수가 게스트에게 불쑥 말을 걸었다가 시큰둥한 반응에 도리어 당황한 세 장면을 묶어 부르는 말이다. '유재석 어린이'가 대표적이며, 던진 말이 가볍게 씹혀 머쓱할
+  때 쓴다.
+meaning_en: Clips where a comedian's random questions get brushed off, leaving him flustered
+emotion:
+- 답답
+- 웃김
+use_when:
+- 회의에서 던진 농담에 아무도 반응하지 않을 때
+- 후배에게 친한 척 별명을 물었다가 '네?'만 돌아올 때
+- 옆자리 대화에 끼어들었다가 조용해졌을 때
+- 가족 저녁 자리에서 유행어를 했는데 다들 밥만 먹을 때
+use_when_en:
+- When nobody reacts to your meeting joke
+- When you ask a junior their nickname and get a blank 'huh?'
+- When you butt into a chat and it goes silent
+- When you try a catchphrase at dinner and everyone just eats
+avoid:
+- 어린이 얼굴을 그대로 쓰기
+- 방송 원본을 길게 쓰기(저작권)
+- 말 안 듣는 사람을 실제로 무시하는 쪽으로 쓰기
+avoid_en:
+- Showing the child's face as is
+- Using a long original broadcast clip (copyright)
+- Using it to really ignore someone who won't listen
+swap:
+  keep:
+  - 되묻는 반응
+  change:
+  - 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 되묻는 반응 부분만 짧게 인용하고 어린이 얼굴은 가린다. 원음.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 어린이가 출연한 장면이라 얼굴 사용에 주의하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박명수
+  - 이승철(레슬링 선수)
+  - 김동은(레이싱 선수)
+  - 정형돈
+  - 노홍철
+  - 김성원 작가
+  - 이숭용 선수
+  works:
+  - 무한도전 베이징 올림픽 선전기원 특집(2008-03-15)
+  - 무한도전 100회 특집(2008-04-19)
+  - 무한도전 스피드 레이서 특집(2014-03-22)
+  situations:
+  - 흘려듣기
+  - 무시
+  - 뜬금없는 말
+  - 당황
+  - 동명이인
+  - 역공
+  - 질문 안 들음
+  see:
+  - 인터뷰
+  - 어린이
+  - 선수
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 인터뷰에 끼어들기
+  - 무시당하는 박명수
+  - 질문 되묻기
+  - 당황한 박명수
+  - 3대 무시 모음
+  - 어린이한테 무시
+  - 게스트에게 말 걸기
+  - 올림픽 선수 인터뷰
+variants:
+- text: 유재석 어린이~ㅋㅋㅋ
+  note: 네이트판 글 제목
+  src: https://pann.nate.com/talk/116219656
+  best: true
+  text_en: Little kid Yoo Jae-suk~ lol
+  note_en: Nate Pann post title
+- text: 예?
+  note: 박명수가 뜬금없이 노래 가사를 부르자 이승철 선수가 당황해 되물은 반응
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%203%EB%8C%80%20%ED%82%AC%EB%9F%AC
+  use: false
+- text: 아 왜요?
+  note: 유재석 어린이가 메뚜기 아저씨 흉내 요청에 웃으며 반격(해골을 먹임)
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%203%EB%8C%80%20%ED%82%AC%EB%9F%AC
+  use: false
+- text: 처음 듣는데요...?
+  note: 박명수가 휘성 닮았다고 하자 김동은 선수가 정색하며 한 대답
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%203%EB%8C%80%20%ED%82%AC%EB%9F%AC
+  use: false

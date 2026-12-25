@@ -1,0 +1,135 @@
+id: ssangdi-mohajaya
+name:
+  ko: 쌍디 무하자야~
+  en: null
+aliases:
+- 은찬이형인데 쌍디 무하자야
+- 팔리형인데 이거 쌍디 무하자야
+- 나 ○○년생 ○○이 형인데
+- 쌍디 무하자
+- 쌍디스크 무하자
+kind: line
+origin:
+  region: kr
+  source: 자픽팸 은찬이형이 만든 인스타그램·TikTok 밈 (픽시 자전거 쌍디스크 무하자). 팔리아치 영상으로도 확산
+  year: 2026
+  who: 은찬이형 (자픽팸)
+  line: 나 ○○년생 ○○이 형/누나/오빠/언니인데 쌍디 무하자야~ 은찬이형인데 쌍디 무하자야~ 꺼어억
+  look: '''나 ○○년생인데 쌍디 무하자야~'' 하며 꺼어억 하는 숏폼 자기소개 형식'
+  verified: web
+  src: https://namu.wiki/w/%EC%8C%8D%EB%94%94%20%EB%AC%B4%ED%95%98%EC%9E%90%EC%95%BC
+fetch:
+  query:
+  - 쌍디 무하자야 은찬이형
+  - 팔리아치 쌍디 무하자야
+  urls:
+  - url: https://www.youtube.com/watch?v=kZLLtLFnpoY
+    start: '0:00.0'
+    end: '0:06.0'
+    note: 원본은 인스타/TikTok이라 못 받음. 이 url은 따라 만든 14초 쇼츠(첫 1초 '쌍디 무하자야~' 글자)이고 은찬이형 본인 영상은 아님. 은찬이형 채널 모음 NYGk4BhfnVc(자판지킴이
+      3분)도 있음.
+  local: null
+meaning: 자전거 매물 말투를 흉내 낸 자기소개 밈
+explain: 자픽팸의 '은찬이형'이 만든 밈으로 2026년 상반기에 퍼졌다. '쌍디'는 자전거 앞뒤의 디스크휠, '무하자'는 하자가 없다는 뜻이다. 나이와 호칭을 대고 능청스럽게 이 말을 붙여 자신만만하게
+  자기를 소개할 때 쓴다.
+meaning_en: A self-introduction mimicking a used-bike listing
+emotion:
+- 자신만만
+- 병맛
+- 뻔뻔
+use_when:
+- 중고 거래에 낡은 전공 책을 새것처럼 자신 있게 올릴 때
+- 복학생이 신입생 앞에서 학번을 대며 넉살 좋게 인사할 때
+- 건강검진에서 아무 이상 없다는 결과를 받고 자랑할 때
+- 수리 맡긴 노트북이 멀쩡해져 돌아와 소개할 때
+use_when_en:
+- When you list a worn textbook as if it were brand new
+- When a returning student greets freshmen with swagger
+- When you brag about a clean health check
+- When your laptop comes back from repair good as new
+avoid:
+- 선거·정치 홍보에 쓰기
+- '''꺼어억'' 끝맺음 없이 쓰기'
+- 실제 중고 거래 사기를 가볍게 다루기
+avoid_en:
+- Election or political promotion
+- Using it without the '꺼어억' ending
+- Treating real second-hand sale scams lightly
+swap:
+  keep:
+  - '''쌍디 무하자야~'' 끝맺음 + 꺼어억'
+  change:
+  - ○○년생·이름·대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. '나 ○○인데 ○○ 무하자야~' 문형으로 자기소개 컷 끝에 박에 맞춰 얹는다. 무음.
+  example:
+    situation: 중고 노트북 판매글
+    text: 나 05년생 민수 형인데 노트북 무하자야~
+    situation_en: Used laptop listing
+    text_en: It's me, Minsu, born '05 — this laptop's 무하자 (no defects)~
+tts:
+  ok: true
+  read: 나 ○○인데 / **쌍디** / 무하자야~ 꺼어억
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 원 영상은 개인 크리에이터의 것이니 문구 위주로 쓰세요.
+examples:
+- where: 나무위키 예시
+  url: https://namu.wiki/w/%EC%8C%8D%EB%94%94%20%EB%AC%B4%ED%95%98%EC%9E%90%EC%95%BC
+  note: 나 ○○년생 ○○이 형/누나/오빠/언니인데 쌍디 무하자야~
+updated: '2026-12-25'
+labels:
+  people:
+  - 은찬이형
+  works:
+  - 자픽팸
+  - 인스타그램 릴스
+  - TikTok
+  situations:
+  - 중고거래
+  - 자전거
+  - 픽시
+  - 말투 따라하기
+  - 선거 홍보
+  - 매물 소개
+  - 자랑
+  see:
+  - 자전거
+  - 오빠
+  - 형
+  topic:
+  - 유튜버·스트리머
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 자픽팸
+  - 인스타그램 릴스
+  find:
+  - 중고 자전거 말투
+  - 나 몇 년생인데
+  - 자기소개 숏폼
+  - 픽시 자전거
+  - 꺼억 하는 말투
+  - 자전거 파는 말투
+  - 하자 없음
+variants:
+- text: 나 1000년생 천사인데 쌍디~ 무하자야~~~
+  note: '디시 코스프레 갤 글(2026-08): 나이·이름 자리를 바꿔 끼운 버전'
+  src: https://gall.dcinside.com/mini/board/view/?id=cosplaysuni&no=111062
+  best: true
+  text_en: I'm an angel born in the year 1000 — 쌍디~ 무하자야~ (dual discs, no defects~)
+  note_en: 'DC cosplay gallery post (2026-08): age/name slots swapped'
+- text: 어 97대장 민우형이야~~ 쌍디 무하자야~~~~!!
+  note: 디시 힙합 갤 글 '속보) 97대장출신 래퍼'(2026-05) 본문
+  src: https://gall.dcinside.com/board/view/?id=hiphop_new1&no=3995804
+  text_en: Yo, it's Minwoo, boss of the '97-born~~ 쌍디 무하자야 (dual discs, flawless)~~~~!!
+  note_en: DC Inside hip-hop board post body (2026-05)

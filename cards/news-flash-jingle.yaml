@@ -1,0 +1,100 @@
+id: news-flash-jingle
+name:
+  ko: 뉴스 속보 효과음
+  en: Breaking news jingle
+aliases: []
+kind: sound
+origin:
+  region: kr
+  source: 방송 뉴스 속보 알림
+  year: null
+  who: null
+  line: null
+  look: null
+  verified: memory
+  src: null
+fetch:
+  query:
+  - 뉴스 속보 효과음
+  - 속보 효과음
+  urls:
+  - url: https://www.youtube.com/watch?v=B0SwhpW5YMU
+    start: '0:00.0'
+    end: null
+    note: (채널명 미확인) — '뉴스효과음' 15초 클립. 방송사 공식 속보음은 못 찾음, 영어 'Breaking News Sound Effect' 0n4QHx1X9ug(23초)도 있음. 문서
+      없음(일반 효과음).
+  local: null
+meaning: 뉴스 속보를 알리는 짧은 신호음
+explain: 방송 뉴스가 급한 소식을 전할 때 먼저 울리는 알림음이다. 영상에서는 별것 아닌 일 앞에 붙여 대단한 사건처럼 부풀린다. 사소한 소식을 속보처럼 과장해 알릴 때 쓴다.
+meaning_en: The short alert tone played before breaking news
+emotion:
+- 긴급
+- 호들갑
+use_when:
+- 편의점에 품절이던 과자가 다시 들어왔을 때
+- 교수님이 갑자기 오늘 수업을 일찍 끝냈을 때
+- 다이어트한다던 친구가 야식을 시켰을 때
+- 아빠가 처음으로 혼자 세탁기를 돌렸을 때
+use_when_en:
+- When the sold-out snack is back at the store
+- When the professor suddenly ends class early
+- When your dieting friend orders late-night food
+- When your dad runs the washing machine on his own for the first time
+avoid:
+- 실제 재난·속보에 쓰기
+- 방송 시그널을 그대로 길게 쓰기(저작권)
+- '''속보'' 빨간 띠 없이 소리만 쓰기'
+avoid_en:
+- Real disasters or breaking news
+- Using a broadcaster's signal tone as is, at length (copyright)
+- Sound only, without a red 'breaking news' caption bar
+swap:
+  keep:
+  - 빨간 '속보' 띠와 같이
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. '속보' 빨간 띠가 뜨는 프레임에 소리를 맞춘다. 원음 -12~-6dB. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 방송사 시그널에는 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 속보
+  - 긴급
+  - 뉴스
+  - 과장된 발표
+  - 패러디
+  - 충격 소식
+  - 개그 속보
+  see:
+  - 뉴스
+  topic:
+  - 효과음
+  - 뉴스
+  find:
+  - 뉴스 알림음
+  - 속보 소리
+  - 긴급 속보
+  - 뉴스 시작 소리
+  - 띠링 뉴스
+  - 방송 알림
+  - 긴급 상황 효과음
+  - 속보 뜰 때
+variants: []

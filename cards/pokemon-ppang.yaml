@@ -1,0 +1,109 @@
+id: pokemon-ppang
+name:
+  ko: 포켓몬빵
+  en: Pokemon Bread (Tibu-seal craze)
+aliases:
+- 띠부씰
+- 띠부띠부씰
+- 돌아온 포켓몬빵
+kind: format
+origin:
+  region: kr
+  source: SPC삼립 포켓몬빵 (2022년 2월 재출시)
+  year: 2022
+  who: ''
+  line: null
+  look: 빵 봉지를 더듬어 보고 뜯은 뒤, 안에 든 띠부씰 스티커를 카메라에 비추는 구도.
+  verified: web
+  src: https://namu.wiki/w/%ED%8F%AC%EC%BC%93%EB%AA%AC%EB%B9%B5/2022%EB%85%84
+  src2: https://m.wowtv.co.kr/NewsCenter/AMP/Read?articleId=A202202230075
+fetch:
+  query:
+  - 포켓몬빵 띠부씰
+  - 포켓몬빵 뜯기
+  urls: []
+  local: null
+meaning: 빵보다 안에 든 랜덤 스티커(띠부씰)를 뽑는 유행
+explain: 1990년대 후반 첫 출시 뒤 2022년 2월 SPC삼립이 재출시하면서 띠부씰 159종 수집 열풍이 터졌다. '떼었다 붙였다 하는 씰'을 뽑으려고 편의점을 돌며 봉지를 뜯어 인증하는 영상과
+  글이 쏟아졌다. 내용물보다 랜덤 굿즈나 경품을 뽑는 두근거림을 과장해 보여 줄 때 쓴다.
+meaning_en: SPC Samlip's Pokémon bread relaunched in February 2022, sparking a craze for unboxing the random 'tibu-seal'
+  sticker tucked inside each pack rather than the bread itself.
+emotion:
+- 기대
+- 수집
+- 추억
+- 아쉬움
+use_when:
+- 주변 편의점 세 곳을 돌다 겨우 구한 랜덤 과자 봉지를 뜯을 때
+- 원하는 굿즈 대신 중복 아이템만 세 번 연속 나왔을 때
+- 어린 시절 모으던 카드나 스티커를 어른이 되어 다시 살 때
+- 주인공보다 덤으로 들어 있는 사은품 때문에 주문했을 때
+use_when_en:
+- When finally tearing open a hard-to-find snack bag after visiting three convenience stores
+- When pulling the exact same duplicate bonus item three times in a row
+- When buying childhood collectible stickers or cards again as an adult
+- When ordering something purely for the freebie inside
+avoid:
+- 음식을 버리고 스티커만 챙기는 장면을 웃음거리로 삼는 영상
+- 포켓몬 캐릭터 이미지를 무단으로 넣은 상업 홍보
+avoid_en:
+- Clips making a joke out of tossing the food just for the sticker
+- Commercial promos using Pokémon artwork without permission
+swap:
+  keep:
+  - 봉지를 뜯어 랜덤 스티커를 확인하는 개봉 리듬
+  change:
+  - 뜯는 대상(랜덤 키링·포토카드·과자 부록 등)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 봉지를 조용히 뜯다 스티커를 뒤집는 순간 1초 멈춤과 드럼 효과음을 넣으면 기대감이 산다.
+  example:
+    situation: 새로 나온 카페 굿즈 랜덤 키링을 세 개째 뜯을 때
+    text: 제발 중복만 아니게…
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2022-02
+risk:
+  level: high
+  note: 포켓몬 캐릭터와 패키지 디자인은 저작권·상표권 보호 대상이라 포장지 클로즈업을 상업 영상에 쓰지 않도록 주의해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 포켓몬스터
+  situations:
+  - 뽑기
+  - 수집
+  - 추억
+  - 오픈런
+  - 품절
+  see:
+  - 빵 봉지
+  - 스티커
+  - 손으로 개봉
+  - 중복
+  topic:
+  - 음식
+  - 쇼핑
+  - 덕질
+  - 캐릭터
+  - 유튜버·스트리머
+  from:
+  - 포켓몬스터
+  - SPC삼립
+  find:
+  - 빵 안에 든 스티커 뽑기
+  - 편의점 오픈런 빵
+  - 떼었다 붙였다 스티커
+  - 고오스 초코케익 씰
+  - 랜덤 스티커 개봉

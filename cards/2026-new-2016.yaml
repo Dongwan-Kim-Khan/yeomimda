@@ -1,0 +1,117 @@
+id: 2026-new-2016
+name:
+  ko: 2026 is the new 2016
+  en: null
+aliases:
+- 킹 카일리 감성
+- 2016 감성
+- King Kylie
+- 2026isthenew2016
+kind: format
+origin:
+  region: global
+  source: 영어권 SNS의 "2026 is the new 2016" 게시물, 던킨이 카일리 제너와 손잡은 2026년 7월에 재점화
+  note: 던킨 협업에서 카일리 제너는 10년 전 별명인 '킹 카일리' 모습을 다시 선보였다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/118
+fetch:
+  query:
+  - 2026 is the new 2016
+  urls:
+  - url: https://www.youtube.com/watch?v=BBvzfjwMfFA
+    start: '0:06.0'
+    end: '0:10.0'
+    note: ABC News(공식) — 카일리 제너의 2016년식 셀카 사진과 하단 자막 '2016 NOSTALGIA TAKES OVER SOCIAL MEDIA'이 나오는 뉴스 해설 클립.
+  local: null
+meaning: 2016년 인스타그램 감성을 2026년에 되살려 올리는 유행
+explain: '''2026년은 새로운 2016년''이라는 영어 문구를 달고 10년 전 분위기를 다시 내는 게시물에서 나왔다. 진한 필터, 그때의 눈썹과 립 화장, 화질 낮은 셀카가 단골이다. 옛 사진을
+  꺼내거나 그 시절 모습을 그대로 흉내 내 올릴 때 쓴다.'
+meaning_en: 'A global retro trend recreating the 2016 look in 2026: old filters, heavy makeup and low-quality selfies.'
+emotion:
+- 레트로
+- 감성
+use_when:
+- 휴대폰 앨범에서 10년 전 필터 셀카를 발견했을 때
+- 2016년식 진한 눈화장을 하고 셀카를 다시 찍을 때
+- 옛날에 찍은 필터 사진을 친구들과 돌려 보며 추억에 잠길 때
+- 2016년에 듣던 노래를 틀어 놓고 그 시절 이야기를 할 때
+use_when_en:
+- When you find a 10-year-old filtered selfie in your camera roll
+- When you redo heavy 2016 eye makeup for a new selfie
+- When you pass old filtered photos around with friends and get nostalgic
+- When you put on a 2016 playlist and talk about those days
+avoid:
+- 2016년 감성이 아닌 현재 일상 사진에 문구만 얹기
+- 사진 필터 없이 자막만 쓰기
+avoid_en:
+- Just adding the phrase to a normal present-day photo with no 2016 look
+- Using only the caption with no photo filter
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 지금 모습 컷 다음에 진한 필터를 씌운 컷을 바로 붙이고 '2016년으로 돌아온 줄'을 얹는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-7
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 카일리 제너
+  works:
+  - 던킨 King Kylie 캠페인
+  situations:
+  - 레트로
+  - 노스탤지어
+  - 셀카
+  - 메이크업
+  - 전후 비교
+  - 변신
+  - 필터
+  see:
+  - 셀카
+  - 진한 화장
+  topic:
+  - 패션·외모
+  - 인터넷 문화
+  - 광고
+  from:
+  - 던킨
+  find:
+  - 2016년 감성
+  - 옛날 셀카 필터
+  - 저화질 셀카
+  - 레트로 감성
+  - 진한 메이크업 유행
+  - 10년 전 유행 부활
+variants:
+- text: 2026 is the new 2016 (lowers cortisol)
+  note: 2016년 노래 모음 플레이리스트 제목
+  src: https://www.youtube.com/watch?v=YRoQXx4lZY0
+  best: true
+  note_en: Title of a 2016 songs playlist
+- text: Turning into KING KYLIE *2026 is the new 2016*
+  note: '유튜브 영상 제목: 2016년 킹 카일리 화장으로 변신'
+  src: https://www.youtube.com/watch?v=4D7RPcgVWk4
+  note_en: 'YouTube video title: 2016 King Kylie makeup makeover'
+- text: My Dad Took "2026 Is the New 2016" WAY Too Seriously
+  note: 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/WtlLyXNDOzM
+  note_en: YouTube Shorts title

@@ -1,0 +1,130 @@
+id: spiderman-ceiling-challenge
+name:
+  ko: 스파이더맨 천장 챌린지
+  en: null
+aliases:
+- 스파이더맨 천장 착시 챌린지
+- Sunflower 립싱크 챌린지
+kind: format
+origin:
+  region: kr
+  source: '영화 ''스파이더맨: 브랜드 뉴 데이''(2026-07-29 개봉) 프로모션 물결 속 유행'
+  note: '음원은 ''스파이더맨: 뉴 유니버스''(2018) OST였던 Post Malone·Swae Lee ''Sunflower''를 다시 씀.'
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/167
+fetch:
+  query:
+  - 스파이더맨 천장 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=ApXoWvfEYVU
+    start: '1:11.5'
+    end: '1:25.0'
+    note: 'Post Malone(공식) — 소리 챌린지라 귀로 확인 필요. 공식 채널 ''Post Malone, Swae Lee - Sunflower (Spider-Man: Into the Spider-Verse)''(2분42초).'
+  local: null
+meaning: 천장에 붙은 척 찍고 'Sunflower' 부르는 챌린지
+explain: '2026년 7월 영화 ''스파이더맨: 브랜드 뉴 데이'' 개봉 무렵 유행했다. 낮은 각도로 착시를 만들고 ''Sunflower'' 후렴에 입을 맞춘다. 몸을 그대로 스파이더맨 자세로
+  만드는 방식도 있으며, 새 영화를 기념하거나 착시 놀이를 할 때 찍는다.'
+meaning_en: Faking being stuck to the ceiling while lip-syncing 'Sunflower'
+emotion:
+- 착시
+- 재미
+use_when:
+- 바닥에 누워 찍고 화면을 돌려 천장을 기는 척할 때
+- 친구 방에서 카메라를 돌려 벽 타는 착시를 만들 때
+- 영화를 보고 나와 거미 자세를 따라 해 볼 때
+- 요가 실력을 뽐내며 거꾸로 버티는 자세를 찍을 때
+use_when_en:
+- Faking a ceiling crawl by filming on the floor and rotating it
+- Turning the camera to fake wall climbing in a friend's room
+- Copying the spider pose after watching the movie
+- Showing off yoga skills in an upside-down hold
+avoid:
+- 곡 원본을 길게 깔기(음원 저작권)
+- 실제 높은 곳에서 위험하게 촬영하기
+- 착시 앵글 없이 쓰기
+avoid_en:
+- Playing the original song for long (music copyright)
+- Filming dangerously in a really high place
+- Doing it without the illusion camera angle
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 소파 등받이에 엎드린 몸을 아래에서 올려다보게 찍고 화면을 살짝 기울여, 바닥과 받침이 프레임에 안 들어오게 자른다.
+  example:
+    situation: 자취방 천장 착시 샷
+    text: Sunflower 천장 챌린지
+    situation_en: Illusion shot of my studio ceiling
+    text_en: Sunflower ceiling challenge
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-7
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Post Malone
+  - Swae Lee
+  works:
+  - '스파이더맨: 브랜드 뉴 데이'
+  - '스파이더맨: 뉴 유니버스'
+  - Sunflower
+  situations:
+  - 챌린지
+  - 착시
+  - 립싱크
+  - 영화 개봉
+  - 천장
+  - 스파이더맨
+  - 유연성
+  - 숏폼
+  see:
+  - 천장
+  - 스파이더맨
+  topic:
+  - 틱톡 챌린지
+  - 영화
+  - 노래
+  from:
+  - 스파이더맨
+  find:
+  - 천장에 붙은 척
+  - 거꾸로 찍은 영상
+  - 착시 영상
+  - 천장 걷기
+  - 립싱크 챌린지
+  - 카메라 돌려서 찍기
+  - 거미줄 타는 척
+variants:
+- text: 요즘 아이돌들 천장에 붙어 있는 이유?!
+  note: 유튜브 쇼츠 제목, 아이돌 챌린지 영상 모음
+  text_en: Why are idols stuck to the ceiling these days?!
+  note_en: YouTube Short title; a compilation of idols doing it
+  src: https://www.youtube.com/shorts/qrIHixahr5s
+  best: true
+- text: 최근에 스파이더맨 보고왔는데... 스파이더맨 챌린지 코어운동 한번더하자
+  note: 유튜브 쇼츠 제목, 영화 본 뒤 운동 삼아 도전
+  text_en: Just saw Spider-Man... let's do the Spider-Man challenge one more time as a core workout
+  note_en: YouTube Short title; trying it as exercise after the movie
+  src: https://www.youtube.com/shorts/3y3z70ge7pQ
+- text: 유행이라는 아이돌들 스파이더맨 챌린지.mpv
+  note: 루리웹 게시글 제목, 영상을 모아 올림
+  text_en: That trendy idol Spider-Man challenge.mpv
+  note_en: Ruliweb post title sharing the clips
+  src: https://bbs.ruliweb.com/av/board/300231/read/30556463

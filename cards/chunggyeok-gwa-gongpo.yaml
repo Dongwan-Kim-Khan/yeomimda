@@ -1,0 +1,118 @@
+id: chunggyeok-gwa-gongpo
+name:
+  ko: 충격과 공포다 그지 깽깽이들아
+  en: Shock and awe, losers! (The Simpsons)
+aliases:
+- 충공깽
+- 충공그깽
+- 심슨 충격과 공포
+- 그지 깽깽이들아
+kind: scene
+origin:
+  region: kr
+  source: 미국 애니메이션 〈심슨 가족〉 시즌 17 8화 'The Italian Bob' (비공식 자막)
+  year: 2005
+  who: 호머 심슨 (캐릭터)
+  line: 충격과 공포다 그지 깽깽이들아!
+  look: 공항 짐 더미 위에 올라 성조기를 흔들며 호탕하게 소리치는 호머 심슨
+  verified: checked
+  src: https://namu.wiki/w/%EC%B6%A9%EA%B2%A9%EA%B3%BC%20%EA%B3%B5%ED%8F%AC%EB%8B%A4%20%EA%B7%B8%EC%A7%80%20%EA%B9%BD%EA%B9%BD%EC%9D%B4%EB%93%A4%EC%95%84
+  src2: https://www.anewsa.com/detail.php?number=2092510
+fetch:
+  query:
+  - 심슨 충격과 공포다 그지 깽깽이들아
+  - The Simpsons Shock and awe losers
+  urls:
+  - url: https://www.youtube.com/watch?v=qq4bYqXT77w
+    start: '0:02.7'
+    end: '0:05.2'
+    note: 호머 심슨이 성조기를 흔들며 'Shock and awe, losers!'를 외치는 무자막 장면
+  local: null
+meaning: 말도 안 되게 충격적이거나 어이없는 일을 과장되게 외침
+explain: 2005년 방영된 〈심슨 가족〉 시즌 17 8화에서 호머 심슨이 외친 'Shock and awe, losers!'의 비공식 한글 자막에서 나왔다. 디즈니+ 공식 자막은 '충격과 공포다,
+  패배자들아!'다. 줄임말 '충공깽'으로도 유명하며, 정말 어이없거나 황당한 반전을 만났을 때 쓴다.
+meaning_en: An exaggerated Korean fan-sub of Homer Simpson shouting 'Shock and awe, losers!' (2005), often shortened
+  to 'chung-gong-kkaeng' for shocking or absurd news.
+emotion:
+- 충격
+- 황당
+- 과장
+use_when:
+- 시험 예상 문제가 한 개도 안 나와 멘붕이 왔을 때
+- 게임 대형 업데이트 결과가 예상과 너무 달라 커뮤니티가 뒤집어졌을 때
+- 친구가 믿기 힘든 흑역사나 깜짝 소식을 갑자기 꺼냈을 때
+- 회사 공지나 학사 일정이 전날 밤 갑작스럽게 바뀌었을 때
+use_when_en:
+- When zero predicted questions show up on the exam
+- When a huge game patch shocks the entire community
+- When a friend casually drops a wild story or surprising announcement
+- When a work notice or school schedule changes overnight
+avoid:
+- 실제 전쟁·테러·재해 피해 뉴스나 추모 영상
+- 애니메이션 원본 영상·음원을 상업 광고에 무단 삽입하기
+avoid_en:
+- Real war, terror, disaster news, or memorial videos
+- Using the copyrighted cartoon clip commercially without permission
+swap:
+  keep:
+  - 충격과 공포다
+  - ~ 깽깽이들아 / 충공깽
+  change:
+  - 그지 대신 놀릴 대상의 특징
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 성조기 흔드는 2.5초 구간을 컷으로 넣고 큰 노란색 자막을 얹으면 한눈에 들어온다.
+  example:
+    situation: 시험 범위가 시험 전날 밤에 바뀌었을 때
+    text: 충격과 공포다 그지 깽깽이들아!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 해외 애니메이션 원본 장면이라 저작권은 제작사에 있고, 다소 거친 표현이 섞여 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 호머 심슨
+  works:
+  - 심슨 가족
+  situations:
+  - 충격 소식
+  - 반전
+  - 어이없음
+  - 혼란
+  see:
+  - 노란 만화 캐릭터
+  - 성조기
+  - 공항 짐 더미
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 심슨 가족
+  find:
+  - 충공깽 뜻
+  - 심슨 성조기 흔드는 짤
+  - 충격과 공포 심슨
+  - 어이없는 소식 리액션 짤
+variants:
+- text: 충공깽
+  note: tvN 〈놀라운 토요일〉 퀴즈에도 출제된 줄임말
+  src: https://www.anewsa.com/detail.php?number=2092510
+  text_en: Chung-gong-kkaeng
+  note_en: Popular abbreviation featured even on tvN's Amazing Saturday
+- text: 충격탄과 공허 포격기다, 저그 깽깽이들아!
+  note: 〈스타크래프트 2〉 유닛 조합 패러디 문구
+  src: https://namu.wiki/w/%EC%B6%A9%EA%B2%A9%EA%B3%BC%20%EA%B3%B5%ED%8F%AC%EB%8B%A4%20%EA%B7%B8%EC%A7%80%20%EA%B9%BD%EA%B9%BD%EC%9D%B4%EB%93%A4%EC%95%84
+  text_en: Concussive Shells and Void Rays, you Zerg losers!
+  note_en: StarCraft II unit-combo parody

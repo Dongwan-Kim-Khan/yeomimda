@@ -1,0 +1,132 @@
+id: jazz-meaning
+name:
+  ko: 재즈를 뭐라고 생각하세요?
+  en: null
+aliases:
+- 재즈 스캣
+- 재즈가 뭐라고 생각하세요
+- 재즈 쇼츠
+- 주펄 재즈
+kind: scene
+origin:
+  region: kr
+  source: 웹툰 작가 주호민의 개인방송 중 재즈 스캣 흉내(원본은 1976 그래미 엘라 피츠제럴드 즉흥)
+  year: 2022
+  who: 침착맨 방송 게스트 주호민 (2022 Sofa4844 피아노 커버 쇼츠와 함께 퍼짐)
+  line: 재즈는 말이죵~ 모르세요? 재즈가 뭐라고 생각하세요?
+  look: 개인방송 클립. 질문 후 '샵빱뚜비두바' 스캣으로 답함
+  verified: checked
+  src: https://namu.wiki/w/%EC%9E%AC%EC%A6%88%EB%A5%BC%20%EB%AD%90%EB%9D%BC%EA%B3%A0%20%EC%83%9D%EA%B0%81%ED%95%98%EC%84%B8%EC%9A%94%3F
+fetch:
+  query:
+  - 주호민 재즈는 말이죵
+  - 재즈가 뭐라고 생각하세요 침착맨
+  urls:
+  - url: https://www.youtube.com/watch?v=WOfUuYgvCNM
+    start: '0:00.0'
+    end: '0:12.5'
+    note: 침착맨 방송 게스트 주호민의 재즈 스캣 장면을 올린 26초 쇼츠. 원본은 침착맨 개인방송(2022-04) 다시보기.
+  local: null
+meaning: 재즈가 뭐냐고 묻고는 스캣으로 답하는 장면
+explain: 웹툰 작가 주호민이 개인방송에서 엘라 피츠제럴드의 1976년 그래미 즉흥 답변을 코믹하게 따라 한 것으로, 2022년에 유행했다. 말로 설명하기 어려운 것을 흥얼거림으로 때울 때 쓴다.
+meaning_en: '''What do you think jazz is?'' answered with comic scat singing by webtoon artist Joo Ho-min.'
+emotion:
+- 엉뚱함
+- 웃김
+use_when:
+- 후배가 전공이 뭘 배우는 과냐고 진지하게 물을 때
+- 면접에서 말문이 막혀 아무 소리나 흘러나올 때
+- 할머니가 내가 하는 일을 설명해 보라고 하실 때
+- 춤 동아리에서 안무를 말 대신 입소리로 알려 줄 때
+use_when_en:
+- When a junior earnestly asks what your major even studies
+- When your mind blanks in an interview and noise comes out
+- When grandma asks you to explain your job
+- When you teach dance moves with mouth sounds
+avoid:
+- 개인방송 원본·1976 방송 영상을 그대로 쓰기
+- 출연자 이슈를 확인하지 않고 쓰기
+- 진지한 질문에 장난으로 답하는 장면에 쓰기
+avoid_en:
+- Using the original stream or the 1976 broadcast in contest entries or ads
+- Using it without checking issues around the people in it
+- Scenes that answer a serious question with a joke
+swap:
+  keep:
+  - 질문 형식+스캣 대답
+  change:
+  - 질문 주제
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초, 원음. 질문 컷 직후 스캣으로 답하는 구간만 짧게 쓰고 질문 주제는 자막으로 바꾼다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 개인방송 클립과 1976년 방송 원본에 저작권이 있어요. 출연자 관련 이슈가 있었으니 쓰는 시점에 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 주호민
+  - 침착맨
+  - 엘라 피츠제럴드
+  - 멜 토메
+  - Sofa4844(피아노 커버 제작자)
+  - 선우정아
+  - 검정치마
+  works:
+  - 1976 그래미 어워드 즉흥 스캣
+  - 침착맨 개인방송
+  - BTS 개인방송(스캣 따라 함)
+  situations:
+  - 스캣
+  - 애드립
+  - 뻔뻔함
+  - 질문에 노래로 대답
+  - 즉흥 개인기
+  - 엉뚱한 대답
+  - 재즈
+  see:
+  - 재즈
+  - 마이크
+  topic:
+  - 유튜버·스트리머
+  - 노래
+  - 코미디
+  from:
+  - 침착맨
+  - 주호민
+  find:
+  - 재즈를 뭐라고 생각해
+  - 스캣으로 대답
+  - 샵빱뚜비두바
+  - 재즈 흉내
+  - 즉흥 스캣
+  - 방송 클립 스캣
+  - 질문에 노래로 답
+variants:
+- text: 재즈가 뭐라고 생각하세요, 침착맨님?
+  note: 유튜브 쇼츠 제목. 침착맨 방송 장면에 붙인 판
+  src: https://www.youtube.com/shorts/wJm0bS0LcGw
+  best: true
+  text_en: What do you think jazz is, Chimchakman?
+  note_en: YouTube Shorts title; version on a Chimchakman stream scene
+- text: 이거야
+  note: 스캣 직후 주호민이 뻔뻔하게 붙이는 마무리 대사
+  src: https://namu.wiki/w/%EC%9E%AC%EC%A6%88%EB%A5%BC%20%EB%AD%90%EB%9D%BC%EA%B3%A0%20%EC%83%9D%EA%B0%81%ED%95%98%EC%84%B8%EC%9A%94%3F
+  use: false
+- text: '[심영물]재즈가 뭐라고 생각하세요?'
+  note: 유튜브 제목. 심영물(야인시대 합성)로 만든 판
+  src: https://www.youtube.com/watch?v=mAPLtEd8IDw
+  text_en: '[Sim Yeong edit] What do you think jazz is?'
+  note_en: YouTube title; a Yainsidae Sim Yeong mashup version

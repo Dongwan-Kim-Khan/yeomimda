@@ -1,0 +1,136 @@
+id: jayeon-jeoneung
+name:
+  ko: 자연저능
+  en: Natural Stupidity
+aliases:
+- 순수 자연저능
+- 순수 자연저능으로 풀었습니다
+- 인공지능 반대말
+- 순수 인간 지능
+- 자연지능
+- 자연저능 인증
+kind: line
+origin:
+  region: kr
+  source: AI 부정행위 이슈·'딸깍' 밈과 함께 퍼진 말장난(인공지능의 반대말)
+  year: 2026
+  who: null
+  line: 순수 자연저능으로 풀었습니다
+  look: null
+  verified: web
+  src: https://www.chosun.com/economy/tech_it/2026/11/24/OY4VF2IKUZFGNHEUWJVGZ7YVXU/
+fetch:
+  query:
+  - 자연저능 밈
+  - 순수 자연저능
+  urls:
+  - url: https://www.youtube.com/shorts/FquJgn3cg0A
+    start: '0:00.0'
+    end: '0:16.0'
+    note: 문구 밈이라 원본 장면은 없고 최초 게시글도 못 찾음. 조선일보 2026-11-24 기사가 '자연저능'·'딸깍' 같은 AI 시대 유행어를 다룸.
+  - url: https://www.youtube.com/shorts/1tWZcr3pT90
+    start: null
+    end: null
+    note: 인공지능 vs 자연저능 쇼츠(짧고, 굵게, 2026-12-03)
+  - url: https://www.youtube.com/watch?v=FquJgn3cg0A
+    start: null
+    end: null
+    note: 숏츠 16초 '요즘 숏폼 도배 중인 순수 자연저능 정체ㅋㅋ (AI 없이 내 머리로)'(2026-11-24). 밈을 설명하는 영상이지 원본 장면은 아님. 다른 후보 1tWZcr3pT90(1:07).
+  local: null
+meaning: AI 없이 내 머리로만 했다는 자조 섞인 말
+explain: AI 부정행위 논란과 버튼 한 번이면 끝난다는 '딸깍' 밈이 돌던 2026년에 '인공지능'을 뒤집어 만든 말이다. 남의 도움 없이 풀었는데 결과가 처참하다는 뜻이 깔려 있다. 내 실수나
+  엉뚱한 답을 스스로 놀릴 때 쓴다.
+meaning_en: '''Natural stupidity'' (vs. artificial intelligence) — self-mockery for doing it with your own brain,
+  no AI (hence the result); also for dumb human mistakes.'
+emotion:
+- 자조
+- 현타
+- 웃김
+use_when:
+- AI 없이 직접 해서 망한 결과를 보여 줄 때
+- 내 실수·멍청한 판단을 셀프 디스할 때
+- AI가 한 것 vs 내가 한 것 비교 장면
+use_when_en:
+- Showing a failed result done without AI
+- Roasting my own mistake or bad call
+- AI's work vs my work
+avoid:
+- AI를 썼는데 안 쓴 척하는 용도
+- 정말 어려운 문제를 놓친 사람을 놀리는 용도
+avoid_en:
+- Using it to pretend you didn't use AI when you did
+- Using it to tease someone who missed a truly hard problem
+swap:
+  keep:
+  - 자연저능 낱말
+  change:
+  - 앞뒤 상황 문장
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. AI 없이 직접 해서 망한 결과 컷에 문구만 박에 맞춰. 소리 없음. AI 결과 컷과 대비하면 더 산다.
+  example:
+    situation: AI 없이 푼 과제 점수
+    text: 순수 자연저능으로 풀었습니다
+    situation_en: Score on homework done without AI
+    text_en: Solved with pure 자연저능 (natural stupidity)
+tts:
+  ok: true
+  read: 순수 / **자연저능**으로 / 풀었습니다~
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-11
+risk:
+  level: low
+  note: null
+examples:
+- where: 조선일보 2026-11-24
+  url: https://www.chosun.com/economy/tech_it/2026/11/24/OY4VF2IKUZFGNHEUWJVGZ7YVXU/
+  note: “순수 자연저능으로 풀었습니다”… 밈이 된 ‘딸깍’까지
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 조선일보 기사 '순수 자연저능으로 풀었습니다… 밈이 된 딸깍까지'
+  - 조선일보 2026-11-24 기사
+  - 딸깍 밈
+  - 2026년 시험 AI 부정행위 사태
+  situations:
+  - AI 부정행위
+  - 수능
+  - 시험
+  - 직접 풀기
+  - 딸깍
+  - AI 시대
+  - 자조
+  - 과제
+  see:
+  - 머리
+  topic:
+  - AI·기술
+  - 학교
+  - 줄임말·신조어
+  find:
+  - 인공지능 반대말
+  - AI 안 쓰고 직접 함
+  - 내 머리로 풀었다
+  - 딸깍 반대
+  - AI 없이 한 결과
+  - 멍청한 실수 자조
+  - 순수 내 실력
+variants:
+- text: 순수 자연저능으로 풀었습니다
+  note: 조선일보 기사 제목. AI 도움 없이 스스로 푼 것을 자조적으로 이르는 말
+  src: https://www.chosun.com/economy/tech_it/2026/11/24/OY4VF2IKUZFGNHEUWJVGZ7YVXU/
+  best: true
+  text_en: Solved it with pure 자연저능 (natural stupidity)
+  note_en: Chosun Ilbo headline; solving it yourself without AI
+- text: 인공지능 vs 자연저능 (자조 비교 문형)
+  note: '유튜브 쇼츠 1분 도파민 해설(2026-11-24): AI가 척척 답을 내놓는 시대에 한참 끙끙대며 내 머리로 답을 고르는 사람을 두고 부르는 표현.'
+  src: https://www.youtube.com/shorts/FquJgn3cg0A
+  use: false

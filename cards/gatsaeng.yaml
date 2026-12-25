@@ -1,0 +1,130 @@
+id: gatsaeng
+name:
+  ko: 갓생
+  en: Gatsaeng
+aliases: []
+kind: line
+origin:
+  region: kr
+  source: 신조어(God + 生), 네이트 판 '하루라도 갓생 사는 법 알려줄게' 글이 유명
+  year: null
+  who: 네티즌
+  line: 하루라도 갓생 사는 법 알려줄게
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EA%B0%93%EC%83%9D
+fetch:
+  query:
+  - 갓생 뜻 유래
+  urls: []
+  local: null
+meaning: 계획적이고 부지런하게 사는 이상적 삶
+explain: '''God''과 ''生''을 합친 신조어로, 계획적이고 부지런하게 사는 이상적인 삶. 아침 루틴·공부·운동 몽타주나 ''오늘부터 갓생'' 다짐 장면에 쓴다.'
+meaning_en: Living a planned, diligent, 'god-tier' life (god + 生, life).
+emotion:
+- 의욕
+- 부지런
+use_when:
+- 아침 루틴·공부·운동 몽타주
+- '''오늘부터 갓생'' 다짐 장면'
+- 새벽에 일어나 운동하고 공부까지 끝낸 하루를 보여 줄 때
+- 월요일부터 다이어리를 새로 사서 계획을 짤 때
+- 시험 기간에 도서관 개장 시간에 맞춰 자리 잡는 장면
+use_when_en:
+- Morning routine, study or workout montages
+- '''Gatsaeng starts today'' resolution'
+- Showing a day where you wake early, work out and finish studying
+- When you buy a new planner and map out the week from Monday
+- Grabbing a library seat right when it opens during exams
+avoid:
+- 다짐만 하고 실제 노력이 없는 사람을 비꼬는 어조
+avoid_en:
+- A tone mocking people who only make resolutions and put in no effort
+swap:
+  keep:
+  - 단어
+  change:
+  - 루틴 내용
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 아침 루틴·운동 몽타주 컷에 문구만. 소리 없음.
+  example:
+    situation: 6시 기상 3일째
+    text: 하루라도 갓생 사는 법 알려줄게
+    situation_en: Day 3 of waking at 6
+    text_en: I'll show you how to live 갓생 (god-tier life) for even a day
+tts:
+  ok: true
+  read: 오늘부터 / **갓생**~
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-22'
+labels:
+  people: []
+  works:
+  - 네이트 판
+  situations:
+  - 자기계발
+  - 루틴
+  - 아침형 인간
+  - 공부
+  - 새벽 기상
+  - 미라클 모닝
+  - 자기착취 비판
+  topic:
+  - 줄임말·신조어
+  - 건강·운동
+  from:
+  - 네이트 판
+  find:
+  - 부지런하게 사는 삶
+  - 계획적인 하루
+  - 아침 일찍 일어나기
+  - 자기계발 열풍
+  - 열심히 사는 사람
+  - 루틴 지키기
+  - 하루 계획표
+  - 이상적인 삶
+variants:
+- text: 고딩 갓생vlog 📙 고3 학교 등교 브이로그
+  note: 고3 학생 등교 브이로그 제목
+  src: https://www.youtube.com/watch?v=iisFqc_US5g
+  text_en: High schooler 갓생 (diligent life) vlog 📙 a senior's going-to-school vlog
+  note_en: Title of a high-school senior's school vlog
+- text: 하루라도 갓생 사는 법 알려줄게
+  note: 가장 유명한 글(네이트 판). 6~7시 기상·산책·공부 중심 하루 루틴
+  src: https://namu.wiki/w/%EA%B0%93%EC%83%9D
+  text_en: I'll tell you how to live 갓생 (a diligent, god-tier life), even for one day
+  note_en: 'Most famous post (Nate Pann): 6–7 am wake-up, walk, study routine'
+- text: 5시 기상, 갓생 사는 직장인의 알찬 일상 브이로그
+  note: 직장인 아침 루틴 브이로그 제목
+  src: https://www.youtube.com/watch?v=_YGYNMD_bqo
+  best: true
+  text_en: 'Up at 5 a.m.: a full-day vlog of an office worker living that 갓생 (god-tier life)'
+  note_en: Office worker's morning-routine vlog title
+- text: 내일부터 진심 갓생산다
+  note: 다짐 글 제목(디시)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=hanmath&no=12275554
+  text_en: From tomorrow I'm seriously living a 갓생 (diligent 'god-tier' life)
+  note_en: title of a resolution post (DC)
+- text: 아침에 분명 컨디션 좋아서 오늘 갓생 산다 했는데
+  note: 계획대로 못 살았다는 글 제목(디시)
+  src: https://gall.dcinside.com/board/view/?id=comic_new6&no=7454036
+  text_en: I felt great this morning and said I'd live 갓생 (a productive life) today, but…
+  note_en: DC post title about failing to live as planned
+- text: 12월부턴 갓생산다
+  note: 다짐 글 제목(디시)
+  src: https://gall.dcinside.com/mini/board/view/?id=spv&no=951005
+  text_en: Starting December, I'm living 갓생 (a diligent life)
+  note_en: Resolution post title (DC)

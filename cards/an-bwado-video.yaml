@@ -1,0 +1,113 @@
+id: an-bwado-video
+name:
+  ko: 안 봐도 비디오
+  en: Obvious without watching (An bwado video)
+aliases:
+- 안 봐도 비디오, 안 들어도 오디오
+- 안 봐도 블루레이
+- 안 봐도 유튜브
+kind: line
+origin:
+  region: kr
+  source: 개그맨 박세민 유행어 (1980년대)
+  year: null
+  who: 박세민(개그맨)
+  line: 안 봐도 비디오, 안 들어도 오디오
+  look: (말뿐인 관용 유행어. 결과를 직접 확인하지 않아도 뻔할 때 쓰는 표현)
+  verified: web
+  src: https://namu.wiki/w/%EC%95%88%20%EB%B4%90%EB%8F%84%20%EB%B9%84%EB%94%94%EC%98%A4
+  src2: https://topclass.chosun.com/news/articleView.html?idxno=10400
+fetch:
+  query:
+  - 안 봐도 비디오 박세민
+  urls: []
+  local: null
+meaning: 직접 보지 않아도 결말이나 상황이 뻔하다는 뜻의 유행어
+explain: 1980년대 MBC 개그맨 박세민이 유행시킨 '안 봐도 비디오, 안 들어도 오디오'에서 왔다. 비디오는 원하는 장면을 다시 돌려 볼 수 있어, 이미 본 것처럼 뻔하다는 비유가 됐다. 결과를
+  확인하지 않아도 어떻게 될지 훤할 때 쓴다.
+meaning_en: A classic Korean catchphrase meaning 'I don't even need to watch to know how it ends,' popularized in
+  the 1980s by comedian Park Se-min.
+emotion:
+- 체념
+- 확신
+- 뻔함
+- 익숙함
+use_when:
+- 늘 지각하는 친구가 '방금 출발했다'고 보냈을 때
+- 다이어트 선언한 지 이틀 만에 야식 메뉴를 고르는 걸 볼 때
+- 밤새워 공부하겠다던 친구가 결국 잠들 게 뻔할 때
+- 주인공이 늘 이기는 뻔한 전개의 드라마를 보며 반응할 때
+use_when_en:
+- When a chronically late friend texts 'I just left'
+- When someone who started a diet two days ago opens a late-night food app
+- When a friend vows to pull an all-nighter and you already know they'll fall asleep
+- When reacting to a drama plot whose ending everyone saw coming
+avoid:
+- 실제 결과가 아직 확인되지 않은 뉴스나 사건을 단정 지을 때
+- 타인의 노력을 미리 깎아내리며 냉소적으로 비꼬는 자리
+- 비디오를 잘 모르는 어린 시청자에게 설명 없이 옛날 비유만 던질 때
+avoid_en:
+- Jumping to conclusions about unverified news or real-life incidents
+- Dismissing someone's effort cynically before giving them a chance
+- Using the VHS reference with younger viewers without quick context
+swap:
+  keep:
+  - '''안 봐도 ○○'' 틀과 체념 섞인 확신 어조'
+  change:
+  - 비디오 자리에 넣는 최신 매체(블루레이, 유튜브, 넷플릭스 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 말풍선이나 자막으로 짧게 띄우고, 바로 뒤에 뻔한 결말 컷을 붙여 리듬을 맞춘다.
+  example:
+    situation: 늦잠 자서 택시 탈 게 뻔한 친구의 카톡에 다는 답장
+    text: 이건 안 봐도 비디오다
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 일상 관용구라 자유롭게 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박세민
+  works: []
+  situations:
+  - 예상
+  - 뻔함
+  - 체념
+  - 익숙한 실수
+  see:
+  - 비디오테이프
+  - 옛 유행어
+  topic:
+  - 코미디
+  - 말투·대사
+  from:
+  - 박세민 유행어
+  find:
+  - 안 들어도 오디오 유행어
+  - 뻔하다는 뜻의 옛 유행어
+  - 안 봐도 블루레이 원조
+  - 결과가 눈에 선할 때 쓰는 말
+variants:
+- text: 안 봐도 블루레이
+  note: 매체가 VHS에서 블루레이로 바뀌며 생긴 파생 표현
+  src: https://namu.wiki/w/%EC%95%88%20%EB%B4%90%EB%8F%84%20%EB%B9%84%EB%94%94%EC%98%A4
+  text_en: Obvious even without watching — Blu-ray
+  note_en: Updated media variant
+- text: 안 봐도 유튜브
+  note: 톱클래스 칼럼에서 세대 차이를 설명하며 언급한 파생 표현
+  src: https://topclass.chosun.com/news/articleView.html?idxno=10400
+  text_en: Obvious even without watching — YouTube
+  note_en: Modernized variant noted in a Topclass Chosun column

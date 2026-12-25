@@ -1,0 +1,104 @@
+id: simsimhan-sagwa
+name:
+  ko: 심심한 사과
+  en: Deepest Apology (Misunderstood as 'Boring Apology')
+aliases:
+- 심심한 사과 논란
+- 심심한 사과 말씀 드립니다
+- 심심하다 문해력
+kind: line
+origin:
+  region: kr
+  source: 모펀카페 사인회 예약 오류 공지 및 온라인 논쟁
+  year: 2022
+  who: 모펀카페 공지문
+  line: 심심한 사과 말씀 드립니다
+  look: 웹툰 작가 사인회 예약 오류 사과문 속 한자어 '심심(甚深)한'이 동음이의어 오해를 산 캡처 화면
+  verified: web
+  src: https://namu.wiki/w/%EC%8B%AC%EC%8B%AC%ED%95%9C%20%EC%82%AC%EA%B3%BC
+  src2: https://www.hani.co.kr/arti/culture/book/1055884.html
+fetch:
+  query:
+  - 심심한 사과 논란
+  - 심심한 사과 문해력
+  urls: []
+  local: null
+meaning: 깊은 사과를 '지루한 사과'로 오해한 문해력 논란에서 나온 말
+explain: 2022년 8월 웹툰 작가 사인회 예약 오류 공지문에 쓰인 '심심한 사과'를 일부 이용자가 '지루하다'는 뜻으로 오해해 반발하며 화제가 됐다. '심심(甚深)하다'는 마음의 표현이 매우
+  깊고 간절하다는 뜻이다. 문해력이나 동음이의어 말장난을 꺼낼 때 쓴다.
+meaning_en: A formal Korean apology meaning 'deepest apology' that went viral in 2022 after some readers misread
+  'simsim' as 'boring'.
+emotion:
+- 당황
+- 말장난
+- 풍자
+use_when:
+- 조별 과제 공지문을 올렸는데 팀원이 기본 단어를 딴뜻으로 알아들었을 때
+- 친구에게 진지하게 사과하면서도 분위기만 살짝 풀고 싶을 때
+- 알바 매장 안내문을 읽고 손님이 엉뚱하게 되물었을 때
+- 맛이 싱거운 사과나 지루한 해명을 보고 말장난치고 싶을 때
+use_when_en:
+- When a teammate misreads a basic word in your group project notice
+- When you want to apologize to a friend while lightly teasing the wording
+- When a customer asks a funny question after misreading a shop sign
+- When making a pun about a bland apple or a dull explanation
+avoid:
+- 특정 세대 전체를 비하하며 조롱하는 글
+- 진지한 피해 보상이나 공식 사과문이 필요한 상황
+- 온라인에 떠돈 일반 댓글 작성자를 특정해 공격하는 영상
+avoid_en:
+- Posts mocking an entire generation over literacy
+- Situations needing a sincere official apology or compensation
+- Videos singling out anonymous commenters from the incident
+swap:
+  keep:
+  - '''심심한 사과''라는 한자어 표현'
+  change:
+  - 사과하는 상황과 동음이의어 말장난
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 공지문 글자처럼 자막을 크게 띄우고 1.5~2초 멈춰 읽히게 둔다.
+  example:
+    situation: 약속 시간에 10분 늦어 친구에게 장난스럽게 메시지를 보낼 때
+    text: 늦어서 심심한 사과 말씀 드립니다
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2022-08
+risk:
+  level: low
+  note: 사전에도 실린 일반 표현이라 그대로 써도 문제없지만, 특정 사람을 겨냥해 조롱하는 맥락은 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 문해력
+  - 사과
+  - 오해
+  - 말장난
+  see:
+  - 공지문 캡처
+  - 트위터
+  - 자막
+  topic:
+  - 뉴스
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 모펀카페 공지
+  find:
+  - 심심한 사과 난 하나도 안 심심해
+  - 문해력 논란 사과
+  - 사흘 금일 문해력
+  - 깊은 사과 동음이의어

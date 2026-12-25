@@ -1,0 +1,122 @@
+id: sachuk
+name:
+  ko: 사축
+  en: Shachiku (company livestock)
+aliases:
+- 社畜
+- 샤치쿠
+- company livestock
+kind: line
+origin:
+  region: kr
+  source: 일본어 社畜(샤치쿠)에서 들어온 말
+  year: null
+  who: null
+  line: 사축
+  look: 자막 한 줄. 야근·마감 중 지친 모습 위 "사축".
+  verified: web
+  src: https://namu.wiki/w/%EC%82%AC%EC%B6%95
+  src2: https://slangdunk.com/ko/w/ko/%EC%82%AC%EC%B6%95
+fetch:
+  query:
+  - 사축 뜻
+  - 社畜
+  urls: []
+  local: null
+meaning: 회사에 매여 사는 직장인이 스스로를 가축에 빗댄 말
+explain: 회사의 가축이라는 뜻인 일본어 '샤치쿠(社畜)'를 우리 한자음으로 읽은 말이다. 퇴근도 주말도 없이 회사 일에 끌려다니는 처지를 스스로 놀린다. 야근하거나 쉬는 날에도 일 연락을 받을
+  때 쓴다.
+meaning_en: Office workers comparing themselves to farm animals the company owns, from Japanese 'shachiku'
+emotion:
+- 자조
+- 피곤
+- 공감
+use_when:
+- 야근·인턴·마감 장면 자막
+- 직장인 브이로그 자조
+- '"나도 사축 될까봐" 대학생 미리 걱정'
+use_when_en:
+- Captions for overtime, internships or deadlines
+- Self-mockery in office-worker vlogs
+- Students worrying 'Will I become company livestock too?'
+avoid:
+- 남을 사축이라 부르며 놀리기
+- 특정 회사 저격
+avoid_en:
+- Teasing others by calling them this (the term is tagged as derogatory)
+- Calling out a specific company
+swap:
+  keep:
+  - '"사축"이라는 낱말'
+  - 자조하는 톤
+  change:
+  - 일하는 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: null
+  example:
+    situation: 인턴 3일차 퇴근 후의 나
+    text: 사축
+    situation_en: Me after work on day 3 of my internship
+    text_en: 사축 (company livestock)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 특정 회사나 상사를 저격하는 데는 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 야근
+  - 인턴
+  - 마감
+  - 직장인
+  - 자조
+  see:
+  - 회사원
+  topic:
+  - 회사
+  - 줄임말·신조어
+  - 일본 밈
+  find:
+  - 야근하는 직장인
+  - 회사에 길들여진 사람
+  - 마감 중 지침
+  - 직장인 자조
+  - 회사 노예
+  - 일만 하는 사람
+  - 피곤한 직장인
+variants:
+- text: 사축이 이세계로 넘어갔다 싶었는데 화이트기업이었다
+  note: 웹소설/만화 제목으로 쓰인 사례
+  src: https://namu.wiki/w/%EC%82%AC%EC%B6%95
+  best: true
+  text_en: A 사축 (corporate drone) thought he'd crossed into another world, but it was a good company
+  note_en: 'Namuwiki: used as a web novel/comic title'
+- text: 사축인간이 될 수 있냐
+  note: 한국벤처캐피탈협회 면접에서 실제 논란이 된 질문 문구
+  src: https://namu.wiki/w/%EC%82%AC%EC%B6%95
+  text_en: Can you become a 사축 (company-livestock) person?
+  note_en: 'Namuwiki: a controversial real interview question'
+- text: 살아남아라! 사축짱
+  note: 만화 제목으로 쓰인 사례
+  src: https://namu.wiki/w/%EC%82%AC%EC%B6%95
+  text_en: Survive! 사축짱 (Company-Livestock-chan)
+  note_en: 'Namuwiki: a manga title using the term'
+- text: 사축 씨는 꼬마 유령에게 치유받고 싶어.
+  note: 만화·애니 제목으로 쓰인 사례
+  src: https://namu.wiki/w/%EC%82%AC%EC%B6%95
+  text_en: Ms. 사축 (corporate drone) wants to be healed by a little ghost.
+  note_en: 'Namuwiki: used as a manga/anime title'

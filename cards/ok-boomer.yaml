@@ -1,0 +1,129 @@
+id: ok-boomer
+name:
+  ko: 오케이 부머
+  en: OK Boomer
+aliases:
+- OK Zoomer
+- K.O. boomer
+- 네다꼰
+- 네다틀
+kind: line
+origin:
+  region: kr
+  source: 미국 Z세대
+  year: 2019
+  who: null
+  line: OK Boomer
+  look: 문구뿐
+  verified: checked
+  src: https://namu.wiki/w/OK%20Boomer
+fetch:
+  query:
+  - OK boomer meme
+  urls:
+  - url: https://www.youtube.com/watch?v=OxJsPXrEqCI
+    start: '0:17.5'
+    end: '0:24.0'
+    note: 'Guardian News(공식) — ''OK boomer'': millennial MP responds to heckler in New Zealand parliament(58초).'
+  - url: https://media.giphy.com/media/PnggNmuamz7kbgfUTL/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: The Office Boomer GIF by MOODMAN'
+  local: null
+meaning: 꼰대 같은 훈계를 한마디로 끊어 버리는 말
+explain: 2019년 미국에서 젊은 세대가 베이비붐 세대의 낡은 생각과 꼰대 태도를 비꼬며 퍼진 말이다. 한국의 '네다꼰'처럼 길게 반박하지 않고, 설교를 시큰둥하게 흘려 넘길 때 쓴다.
+meaning_en: A dismissive reply that cuts off preachy old-fashioned talk
+emotion:
+- 무시
+- 답답함
+- 꼰대
+use_when:
+- 삼촌이 요즘 애들은 고생을 안 해 봤다고 할 때
+- 선배가 자기 때는 밤새우는 게 기본이었다고 할 때
+- 사장님이 열정이 있으면 시급은 상관없지 않냐고 할 때
+- 어른이 키오스크 쓰는 가게는 정이 없다며 화낼 때
+use_when_en:
+- When an uncle says kids today never had it hard
+- When a senior says all-nighters were normal in their day
+- When your boss says passion matters more than your wage
+- When an elder rants that kiosk shops have no heart
+avoid:
+- 세대 갈등을 조롱하는 쪽으로 쓰기
+- 실제 어른의 걱정·조언을 비꼬기
+- 옛날 밈인데 새 밈처럼 소개하기
+avoid_en:
+- Using it to mock generational conflict
+- Sneering at an elder's real worry or advice
+- Introducing this old meme as a new one
+swap:
+  keep:
+  - 문구
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 꼰대 발언 직후 박에 얹는다. 무음.
+  example:
+    situation: 선배의 '우리 때는…'
+    text: OK Boomer
+    situation_en: A senior's 'Back in our day…'
+tts:
+  ok: true
+  read: '**오케이** / 부머~'
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 세대 갈등으로 읽힐 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 클로이 스와브릭(뉴질랜드 녹색당 국회의원)
+  works:
+  - 어반 딕셔너리
+  - CNBC 밀레니얼·부머 연봉 보도
+  situations:
+  - 꼰대
+  - 나 때는 말이야
+  - 세대 갈등
+  - 훈계 차단
+  - 기후변화
+  - 잔소리
+  topic:
+  - 말투·대사
+  - 줄임말·신조어
+  find:
+  - 꼰대 대처
+  - 네 알겠어요
+  - 잔소리 끊기
+  - 세대 갈등
+  - 꼰대 발언
+  - 알겠으니까 그만
+  - MZ 반응
+  - 어른 훈계 무시
+variants:
+- text: 미국도 오케이 부머 하는 거 보면 사람 사는 거 다 똑같음 ㅋㅋ
+  note: 루리웹 유머 게시판 댓글
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/76247689#cmt
+  best: true
+  text_en: Seeing the US also says 오케이 부머 (OK boomer), people are the same everywhere lol
+  note_en: Ruliweb humor comment (seen in search results only)
+- text: OK Zoomer
+  note: Z세대가 윗세대를 존중하지 않을 때 쓰이는 반대 밈
+  src: https://namu.wiki/w/OK%20Boomer
+  use: false
+- text: K.O. boomer
+  note: OK boomer를 비튼 마이너 변형
+  src: https://namu.wiki/w/OK%20Boomer
+  use: false
+- text: 부머는 세대가 아니라 마음가짐(mindset)
+  note: 젊은 나이에도 같은 언행을 보이면 boomer라 불림
+  src: https://namu.wiki/w/OK%20Boomer
+  use: false

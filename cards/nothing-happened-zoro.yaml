@@ -1,0 +1,122 @@
+id: nothing-happened-zoro
+name:
+  ko: 아무 일도 없었다 (조로)
+  en: '"Nothing happened" (Zoro)'
+aliases:
+- 나니모 나캇타
+- …아무 일도! 없었다…!!
+- 조로 아무 일도 없었다
+kind: scene
+origin:
+  region: kr
+  source: 원피스 스릴러 바크 편 — 쿠마가 루피의 고통을 조로에게 옮긴 뒤 조로가 상디에게 하는 대답(만화 485화·애니 377화)
+  year: null
+  who: 롤로노아 조로
+  line: …아무 일도! 없었다…!!
+  look: 온몸이 피투성이로 서 있는 조로에게 상디가 어떻게 된 거냐고 묻자 뜸을 들이며 대답하는 장면. 앞뒤로 말줄임(…)을 두고 끊어 말하는 게 포인트(일본어 원문 なにも なかった, 나무위키).
+    한국 정발 단행본은 "아무일! 없었다."로 번역.
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%84%EB%AC%B4%20%EC%9D%BC%EB%8F%84%20%EC%97%86%EC%97%88%EB%8B%A4
+  src2: https://m.blog.naver.com/anyomy/223851792483
+fetch:
+  query:
+  - 조로 아무 일도 없었다
+  - 나니모 나캇타
+  - 원피스 485화
+  urls:
+  - url: https://www.youtube.com/watch?v=O5R0SH6DR3Y
+    start: '1:01.8'
+    end: '1:07.4'
+    note: 〈원피스〉 피투성이 조로의 '아무 일도 없었다'(일본어 음성, 한글 자막)
+  local: null
+meaning: 큰일을 겪고도 태연한 척 버티는 대사
+explain: 만화 '원피스' 스릴러 바크 편에서 조로가 루피 대신 고통을 떠안고 피투성이로 서서, 무슨 일이냐는 상디에게 한 대답이다. 힘든 티를 내지 않는 비장한 의리를 뜻한다. 고생하고도 아닌
+  척할 때 쓴다.
+meaning_en: 'Zoro''s ''nothing happened'': acting as if nothing happened after enduring something huge'
+emotion:
+- 비장함
+- 의리
+- 허세
+use_when:
+- 밤새 팀 과제를 혼자 고치고 아침에 멀쩡한 척할 때
+- 친구 몫까지 마감 청소를 하고 먼저 갔다고 말할 때
+- 계단에서 크게 넘어지고 바로 일어나 걸어갈 때
+- 매운 떡볶이를 다 먹고 눈물을 참으며 괜찮다고 할 때
+use_when_en:
+- When you fix the group project all night and act fine in the morning
+- When you close up alone for a friend and say it was nothing
+- When you take a big fall on the stairs and walk right on
+- When you finish fiery tteokbokki and hold back tears
+avoid:
+- 실제 사고·폭력 피해 경험을 가볍게 넘기는 용도
+avoid_en:
+- Brushing off real experiences of accidents or violence
+swap:
+  keep:
+  - 말줄임표를 낀 끊어 읽기 "…아무 일도! 없었다…!!"
+  - 비장한 톤
+  change:
+  - 상황 설명 자막(앞 장면)
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 엉망이 된 모습을 먼저 보여 주고 '무슨 일 있었어?' 뒤에 2초쯤 뜸을 들인 다음 '…아무 일도! 없었다' 자막을 띄운다.
+  example:
+    situation: 밤새 팀플 혼자 다 한 다음 날 "…아무 일도! 없었다…!!"
+    text: …아무 일도! 없었다…!!
+    situation_en: Day after doing the team project alone all night
+    text_en: …Nothing! Happened…!!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 원피스 만화와 애니 장면이라 이미지나 영상을 직접 쓰면 저작권 위험이 커요. 문구만 쓰면 부담이 적어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 롤로노아 조로
+  - 상디
+  - 바솔로뮤 쿠마
+  works:
+  - 원피스
+  situations:
+  - 버팀
+  - 희생
+  - 허세
+  - 의리
+  - 아침에 아무 일 없는 척
+  see:
+  - 남자
+  - 피
+  - 칼
+  - 검사
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 원피스
+  find:
+  - 피투성이 검사
+  - 아무 일 없었다고 허세
+  - 상처 숨기는 사람
+  - 의리 있는 대사
+  - 버티는 장면
+  - 비장한 허세
+  - 끊어 말하는 대사
+  - 만화 명장면
+variants:
+- text: 나 너무 많은 일이 잇엇어 힘들다진짜
+  note: 2021년 이후 유행한 정반대 의미의 왜곡짤 대사(일부러 틀린 맞춤법·띄어쓰기가 포인트)
+  src: https://namu.wiki/w/%EC%95%84%EB%AC%B4%20%EC%9D%BC%EB%8F%84%20%EC%97%86%EC%97%88%EB%8B%A4
+  best: true
+  text_en: So many things happend to me, it's really hard
+  note_en: Opposite-meaning edit with deliberate typos, popular since 2021

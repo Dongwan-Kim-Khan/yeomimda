@@ -1,0 +1,111 @@
+id: niconiconi
+name:
+  ko: 니코니코니
+  en: Nico Nico Nii
+aliases:
+- 야자와 니코 니코니코니
+- にっこにっこにー
+- Nico Nico Nii
+kind: scene
+origin:
+  region: global
+  source: 러브 라이브! 〈Snow halation〉 드라마 파트(2010) · TV 애니 1기 5화(2013)
+  year: 2010
+  who: 야자와 니코
+  line: 니코니코니~
+  look: 양갈래 머리 여학생이 두 손을 머리 옆에 대고 윙크하며 애교 있게 인사하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%8B%88%EC%BD%94%EB%8B%88%EC%BD%94%EB%8B%88
+  src2: https://www.youtube.com/watch?v=QSB5gOu4R3U
+fetch:
+  query:
+  - 니코니코니
+  - 러브라이브 니코니코니
+  urls:
+  - url: https://www.youtube.com/watch?v=QSB5gOu4R3U
+    start: '0:02.0'
+    end: '0:06.9'
+    note: 야자와 니코가 손동작과 함께 '니코니코니'를 외치는 장면
+  local: null
+meaning: 과한 애교로 인사와 자기소개를 하는 아이돌 밈
+explain: 〈러브 라이브!〉의 야자와 니코가 손동작과 함께 하는 인사말이다. 2010년 싱글 〈Snow halation〉 드라마 파트에서 처음 나왔고 2013년 TV 애니 1기 5화에도 등장했다.
+  생글생글 웃는 소리 '니코'와 이름을 엮은 말장난이다. 과한 애교를 부리거나 오글거리는 장난을 칠 때 쓴다.
+meaning_en: An overly cute idol catchphrase and hand pose from Love Live!, used jokingly for exaggerated charm or
+  playful teasing.
+emotion:
+- 애교
+- 오글거림
+- 장난
+use_when:
+- 친구한테 부탁할 일이 있어 일부러 과한 애교를 부릴 때
+- 단체방에서 분위기 띄우려고 철판 깔고 인사할 때
+- 연인과 장난치며 귀여운 척할 때
+- 흑역사 같은 과거 사진·영상을 스스로 놀릴 때
+use_when_en:
+- When putting on exaggerated cuteness to ask a friend a favor
+- When shamelessly greeting a group chat to lift the mood
+- When playfully acting cute with a partner
+- When poking fun at your own cringey old photos
+avoid:
+- 직장 공식 발표나 격식 있는 소개 자리
+- 진지한 사과·해명 영상
+avoid_en:
+- Formal workplace presentations or introductions
+- Serious apologies or statement videos
+swap:
+  keep:
+  - 두 손을 머리 옆에 대는 포즈
+  - 리듬감 있게 늘려 부르는 억양
+  change:
+  - 앞뒤 인사 대상
+  - 표정
+edit:
+  layout: hero
+  sec: 5.0
+  audio: original
+  note: 앞 2초 기본 인사만 끊어 쓰거나 5초짜리 전체 동작을 효과음처럼 넣는다.
+  example:
+    situation: 친구한테 커피 한 잔 사달라고 조를 때
+    text: 니코니코니~
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션 장면과 음성이라 저작권은 제작 위원회에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 야자와 니코
+  works:
+  - 러브 라이브!
+  situations:
+  - 애교
+  - 자기소개
+  - 장난
+  - 부탁
+  see:
+  - 양갈래
+  - 교복
+  - 윙크
+  - 양손 브이
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 영어권 밈
+  - 일본 밈
+  from:
+  - 러브 라이브!
+  find:
+  - 양갈래 애니 캐릭터 애교
+  - 머리 옆에 손 대는 애교 인사
+  - 당신의 하트에 니코니코니
+  - 러브라이브 유행어

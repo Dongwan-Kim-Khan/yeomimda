@@ -1,0 +1,133 @@
+id: saxophones-getting-louder
+name:
+  ko: 점점 커지는 색소폰
+  en: null
+aliases:
+- 색소폰이 커지고 있다
+- Saxophones Getting Louder
+- 색소폰 소리가 커지고 있다
+- 색소폰 밈
+- Boyz N The Hood 색소폰
+kind: sound
+origin:
+  region: global
+  source: 영화 '보이즈 앤 후드'(1991) 위기 장면의 색소폰 배경음이 시초, 2025-12 틱톡 영상으로 화제 → 2026 여름~9월 유행
+  note: 90년대 영화 속 색소폰이 커질 때의 위험성을 짚는 영상이 일상의 아이러니를 담은 밈으로 번짐.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/263
+fetch:
+  query:
+  - 점점 커지는 색소폰
+  urls:
+  - url: https://www.youtube.com/watch?v=olc4RzxlwXI
+    start: '0:00.0'
+    end: '0:23.5'
+    note: '''Saxophone Getting Louder (Original TikTok/Instagram Sound) - Boyz N The Hood''(26초, 2026-05-30, 비공식
+      업로드). 0~11초 조용하게 시작해 12초부터 점점 커져 약 21초에 정점을 찍는 크레센도가 0:00~0:23.5. 1991년 영화 ''보이즈 앤 후드''의 색소폰 BGM이 시초(instablank
+      2026-09-26).'
+  - url: https://www.youtube.com/watch?v=txJlE3K7eus
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=AJzEbPXHzc4
+    start: null
+    end: null
+    note: '''점점 커지는 색소폰 밈의 유래''(140초). 제목으로만 확인함.'
+  local: null
+meaning: 큰일 날 듯 색소폰이 점점 커지는 소리 밈
+explain: 1991년 영화 '보이즈 앤 후드'의 위기 장면에 깔린 색소폰에서 나왔다. 2025년 말 틱톡에서 90년대 영화의 색소폰이 커지면 위험하다는 영상이 뜬 뒤 2026년에 유행했다. 별일
+  없는 일상에 불길한 긴장감을 씌울 때 쓴다.
+meaning_en: A rising saxophone that makes a calm moment feel like trouble is coming
+emotion:
+- 불안
+- 긴장
+use_when:
+- 조용한 새벽 집 어딘가에서 이상한 소리가 날 때
+- 상사가 갑자기 잠깐 보자고 부를 때
+- 성적 발표 화면이 천천히 로딩될 때
+- 냉장고를 열었는데 아껴 둔 음식 통이 가벼울 때
+use_when_en:
+- When there's a strange noise at home at dawn
+- When your boss suddenly asks for a word
+- While the grade page loads slowly
+- When the container you were saving feels suspiciously light
+avoid:
+- 곡 원본을 길게 깔기(음원 저작권)
+- 진짜 위협·사고 영상에 쓰기
+- 불길해지는 낙차 없이 쓰기
+avoid_en:
+- Playing the original track at length (song copyright)
+- Footage of real threats or accidents
+- Using it with no ominous turn
+swap:
+  keep: []
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 평범한 장면을 길게 두고 소리를 서서히 키우다가, 가장 큰 순간에 뚝 끊고 아무 일도 없는 결과를 보여 준다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-9
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Stanley Clarke(원곡 영상 제목 표기)
+  works:
+  - 보이즈 앤 후드(1991)
+  situations:
+  - 불길한 예감
+  - 긴장감
+  - 일상의 아이러니
+  - 허무
+  - 상사 호출
+  - 재앙 전조
+  - 반전 없음
+  see:
+  - 색소폰
+  topic:
+  - 효과음
+  - 영화
+  - 영어권 밈
+  from:
+  - 보이즈 앤 후드
+  find:
+  - 불안해지는 소리
+  - 큰일 날 것 같은 소리
+  - 점점 커지는 소리
+  - 위기 직전 음악
+  - 긴장되는 BGM
+  - 평범한 장면 불안
+  - 색소폰 소리
+variants:
+- text: 색소폰이 커질수록 망해가는 상황들
+  note: 색소폰과 함께 일이 꼬이는 장면 모음 영상 제목
+  text_en: Situations going downhill as the sax gets louder
+  note_en: 'Video title: things going wrong as the sax rises'
+  src: https://www.youtube.com/watch?v=fPTAVCykYcg
+  best: true
+- text: The saxophones are definitely getting louder
+  note: 게임 월드 오브 탱크 공식 채널의 쇼츠 제목
+  text_en: The saxophones are definitely getting louder
+  note_en: Short title on the official World of Tanks channel
+  src: https://www.youtube.com/shorts/c2fvpxw8XTI
+- text: The saxophones kept getting louder. 🤣
+  note: 병원 계정이 따라 만든 쇼츠 제목
+  text_en: The saxophones kept getting louder. 🤣
+  note_en: Short title by a clinic's account
+  src: https://www.youtube.com/shorts/_XvZMClFgE4

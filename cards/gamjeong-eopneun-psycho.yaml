@@ -1,0 +1,130 @@
+id: gamjeong-eopneun-psycho
+name:
+  ko: 나는 감정없는 싸이코라그런가 이런거보면 미동도안함
+  en: I'm a psychopath with no emotions, I don't flinch at gore
+aliases:
+- 감정없는 사이코
+- 고어 부심 보이스 리플
+- 난 감정 없는 싸이코라 그런가…
+- 나는 감정 없는 사이코라 그런가
+- 고어 부심
+kind: sound
+origin:
+  region: kr
+  source: 디시인사이드 싱글벙글 지구촌 마이너 갤러리 댓글(2023), 보이스 리플 더빙
+  year: 2023
+  who: 익명 댓글 작성자, 이후 보이스 리플 더빙 유저
+  line: 나는 감정없는 싸이코라그런가 이런거보면 미동도안함. 오히려 웃음이나온달까?이정도는 껌이지ㅋ 나는 모자이크없는 고어영상들 수백수천개를 본 싸이코패슨데ㅋㅋ 그런영상을보면서 나는 웃음을 짓지
+    후훗
+  look: 디시 댓글 캡처 위에 보이스 리플(더빙 음성)을 얹는 형식. 릴스에서는 무서운 영상에 달린 댓글 캡처+음성
+  verified: checked
+  src: https://namu.wiki/w/%EB%82%98%EB%8A%94%20%EA%B0%90%EC%A0%95%EC%97%86%EB%8A%94%20%EC%8B%B8%EC%9D%B4%EC%BD%94%EB%9D%BC%EA%B7%B8%EB%9F%B0%EA%B0%80%20%EC%9D%B4%EB%9F%B0%EA%B1%B0%EB%B3%B4%EB%A9%B4%20%EB%AF%B8%EB%8F%99%EB%8F%84%EC%95%88%ED%95%A8.%20%EC%98%A4%ED%9E%88%EB%A0%A4%20%EC%9B%83%EC%9D%8C%EC%9D%B4%EB%82%98%EC%98%A8%EB%8B%AC%EA%B9%8C%3F%EC%9D%B4%EC%A0%95%EB%8F%84%EB%8A%94%20%EA%BB%8C%EC%9D%B4%EC%A7%80%E3%85%8B%20%EB%82%98%EB%8A%94%20%EB%AA%A8%EC%9E%90%EC%9D%B4%ED%81%AC%EC%97%86%EB%8A%94%20%EA%B3%A0%EC%96%B4%EC%98%81%EC%83%81%EB%93%A4%20%EC%88%98%EB%B0%B1%EC%88%98%EC%B2%9C%EA%B0%9C%EB%A5%BC%20%EB%B3%B8%20%EC%8B%B8%EC%9D%B4%EC%BD%94%ED%8C%A8%EC%8A%A8%EB%8D%B0%E3%85%8B%E3%85%8B%20%EA%B7%B8%EB%9F%B0%EC%98%81%EC%83%81%EC%9D%84%EB%B3%B4%EB%A9%B4%EC%84%9C%20%EB%82%98%EB%8A%94%20%EC%9B%83%EC%9D%8C%EC%9D%84%20%EC%A7%93%EC%A7%80%20%ED%9B%84%ED%9B%97
+  src2: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%eb%aa%a8%ec%9d%8c-green-green-2026%eb%85%84-5%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+fetch:
+  query:
+  - 감정없는 싸이코라그런가 보이스리플
+  - 미동도안함 싸이코 밈
+  - 난 감정 없는 싸이코라 그런가
+  urls:
+  - url: https://www.youtube.com/watch?v=18v0HyCSXjg
+    start: '0:00.0'
+    end: '0:20.7'
+    note: 어두운 화면에 디시 댓글 캡처를 띄우고 보이스 리플 더빙을 읽어 주는 영상.
+  - url: https://www.instagram.com/reel/DWydobTyLPH/
+    start: null
+    end: null
+    note: 인스타 릴스 사용 예(고구마팜 2026-05 유행 밈 모음) · 시각 미확인
+  local: null
+meaning: 고어 부심·센 척하는 댓글을 조리돌림할 때 쓰는 말투 밈
+explain: 디시 댓글 '나는 감정없는 싸이코라그런가 이런거보면 미동도안함'에 보이스 리플 더빙을 얹은 밈. 고어 부심을 부리며 센 척하는 말투를 놀릴 때 쓴다.
+meaning_en: Mocking the tone of edgy comments bragging 'I'm an emotionless psycho, gore doesn't affect me'.
+emotion:
+- 비웃음
+- 허세 조롱
+use_when:
+- 센 척하는 장면(무서운 영상 보고 안 무서운 척)
+- 허세 부리는 말투를 놀릴 때
+- 감동·덕질 장면 앞에서 태연한 척하는 컷(글자로 띄울 때)
+use_when_en:
+- Acting tough while watching scary videos
+- Teasing a show-off tone
+- Pretending to be unmoved by touching or fandom moments
+avoid:
+- 고어·사고 영상을 그대로 보여 주기
+- 특정 개인의 댓글을 겨냥해 조리돌림하기
+- 유행이 식었는데 새 밈처럼 소개하기
+- 진짜 정신건강 문제를 놀리는 쪽으로 쓰기
+avoid_en:
+- Showing gore or accident footage as is
+- Targeting one person's comment for public shaming
+- Presenting it as new after the trend cools (it's being overused)
+- Using it to make fun of real mental health problems
+swap:
+  keep:
+  - 더빙 음성 톤
+  - 댓글 원문 철자
+  change:
+  - '댓글 내용을 상황에 맞게 변형(예: ''미동함 / 오줌이 나온달까'')'
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 센 척하는 컷에 더빙 톤으로 얹고 댓글 내용은 상황에 맞게 바꾼다. 글자로만 쓸 땐 위 띠 2초(무음).
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025 후반
+risk:
+  level: mid
+  note: 2025년 후반에 다시 유행해서 남용되는 중이에요. 특정 개인을 조롱하는 데 쓰면 위험하고, 원본의 잔혹한 영상은 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 쪽팔려게임(네이버 웹툰 홍보 쇼츠)
+  situations:
+  - 허세
+  - 고어
+  - 조리돌림
+  - 덕질 과시
+  - 의연한 척
+  - 댓글
+  - 보이스 리플
+  see:
+  - 댓글
+  - 캡처
+  - 목소리
+  topic:
+  - 인터넷 문화
+  - 공포
+  - 말투·대사
+  from:
+  - 디시인사이드
+  find:
+  - 나는 무서운거 안 무서워
+  - 센 척하는 댓글
+  - 고어 잘 본다는 댓글
+  - 미동도 안 한다
+  - 감정 없는 사이코
+  - 무서운 영상 댓글 더빙
+  - 센 척 조리돌림
+  - 이정도는 껌이지
+  - 오히려 웃음 나온다
+variants:
+- text: 나는 감정있는 싸이코라그런가 이런거보면 미동함. 오히려 오줌이 나온달까?
+  note: 무서운 쇼츠·릴스 댓글에 원문을 비틀어 다는 형태
+  src: https://namu.wiki/w/%EB%82%98%EB%8A%94%20%EA%B0%90%EC%A0%95%EC%97%86%EB%8A%94%20%EC%8B%B8%EC%9D%B4%EC%BD%94%EB%9D%BC%EA%B7%B8%EB%9F%B0%EA%B0%80
+  best: true
+  text_en: Maybe because I'm a psycho WITH feelings, I do flinch at this. I might even wet myself?
+  note_en: the original twisted in scary Shorts/Reels comments
+- text: 나는 모자이크 없는 ㅇㅇ이 영상들 수백수천 개를 본 사이코패슨데
+  note: 아이돌 팬들이 덕질 내공을 과시하는 방식
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%eb%aa%a8%ec%9d%8c-green-green-2026%eb%85%84-5%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+  text_en: I'm a psychopath who has watched hundreds, thousands of unblurred videos of (my idol)
+  note_en: How idol fans show off their fan experience (Gogumafarm)

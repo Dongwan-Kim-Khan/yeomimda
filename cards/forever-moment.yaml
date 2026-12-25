@@ -1,0 +1,121 @@
+id: forever-moment
+name:
+  ko: 나 왜 이 순간이 영원할 거 같지?
+  en: null
+aliases:
+- 나 왜 이 순간이 영원할 거 같지
+- 나 왜 ~이 영원할 것 같지
+- 영원할 건가 보다
+kind: scene
+origin:
+  region: kr
+  source: 드라마 <스물다섯 스물하나> 명장면 + 리도어 곡 위에 얹은 크리에이터 영상
+  year: 2022
+  who: null
+  line: 나 왜 이 순간이 영원할 거 같지? / 영원할 건가 보다.
+  look: null
+  verified: checked
+  src: https://gogumafarm.kr/%eb%82%98-%ec%99%9c-%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c%ea%b0%80-%ec%98%81%ec%9b%90%ed%95%a0-%ea%b1%b0-%ea%b0%99%ec%a7%80-2026%eb%85%84-10%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8/
+fetch:
+  query:
+  - 나 왜 이 순간이 영원할 거 같지 스물다섯 스물하나
+  urls:
+  - url: https://www.youtube.com/watch?v=j7uAo_AYgl8
+    start: '1:31.5'
+    end: '1:41.0'
+    note: tvN DRAMA(공식) — 드라마 스물다섯 스물하나 EP.10 해변 장면, 나희도(김태리) '나 왜 이 순간이 영원할 거 같지?' / 백이진(남주혁) '영원할 건가 보다.'
+  - url: https://youtu.be/j7uAo_AYgl8
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 이 순간이 끝나지 않을 것 같다는 드라마 대사
+explain: 드라마 '스물다섯 스물하나'에서 여주인공이 묻고 남주인공이 그럴 것 같다고 답하는 장면이다. 리도어의 '영원은 그렇듯'을 얹은 영상이 퍼진 뒤 반어로도 쓰인다. 아련한 추억이나 도무지
+  안 끝나는 고역의 시간을 그릴 때 쓴다.
+meaning_en: '''Why does this moment feel like it''ll last forever?'', wistful or ironic'
+emotion:
+- 아련함
+- 체념
+- 웃픔
+use_when:
+- 여행 마지막 밤 옥상에 누워 친구들과 별을 볼 때
+- 세 시간짜리 연강에서 시계가 2분밖에 안 갔을 때
+- 퇴근 10분 전에 팀장님이 회의를 시작할 때
+- 김장 돕다가 배추가 아직 한 상자 남은 걸 봤을 때
+use_when_en:
+- When you lie on a rooftop watching the stars on the last night of a trip
+- When the clock has moved two minutes in a three-hour lecture
+- When the boss starts a meeting ten minutes before quitting time
+- When there's still a whole box of cabbage left to make kimchi
+avoid:
+- 드라마 장면·음원을 길게 쓰기(저작권)
+- 가사를 자막으로 옮기기
+- 진짜 이별·상실을 반어로 놀리는 용도
+avoid_en:
+- Long use of the drama scene or track (copyright)
+- Putting the lyrics in captions
+- Ironically teasing a real breakup or loss
+swap:
+  keep:
+  - 대사 + 아련한 배경음 구도
+  change:
+  - 순간 상황
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 아련한 컷(또는 시험·출근 지옥 컷 반어)에 대사를 박에 맞춰. 배경음 원음은 낮게, 가사는 옮기지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2026-10
+risk:
+  level: high
+  note: 드라마와 노래에 저작권이 있으니 가사를 길게 옮겨 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 리도어(배경음악)
+  works:
+  - 스물다섯 스물하나
+  - 영원은 그렇듯
+  situations:
+  - 시험 기간
+  - 출근길 지하철
+  - 끝나지 않는 일
+  - 추억
+  - 불꽃놀이
+  - 웃픈 현실
+  - 대비 효과
+  topic:
+  - 드라마
+  - 노래
+  - 말투·대사
+  from:
+  - 스물다섯 스물하나
+  find:
+  - 이 순간이 영원했으면
+  - 아련한 순간
+  - 끝나지 않을 것 같은 때
+  - 반어로 쓰는 말
+  - 시험 때 영원할 듯
+  - 출근하기 싫을 때
+  - 청춘 드라마 대사
+  - 오래 갈 것 같은 느낌
+variants:
+- text: 나 왜 이 추위가 영원할 거 같지?
+  note: 투썸플레이스가 핫음료 쿠폰 이벤트에 사용
+  src: https://gogumafarm.kr/%eb%82%98-%ec%99%9c-%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c%ea%b0%80-%ec%98%81%ec%9b%90%ed%95%a0-%ea%b1%b0-%ea%b0%99%ec%a7%80-2026%eb%85%84-10%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8/
+  best: true
+  text_en: Why does it feel like this cold will last forever?
+  note_en: Used by A Twosome Place for a hot-drink coupon event
+- text: 나 왜 ~이 영원할 것 같지? 영원할 건가 보다
+  note: 고구마팜 소제목 형식(시험 기간·출근길 지하철·근무 시간 등 끝나지 않는 순간)
+  src: https://gogumafarm.kr/%eb%82%98-%ec%99%9c-%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c%ea%b0%80-%ec%98%81%ec%9b%90%ed%95%a0-%ea%b1%b0-%ea%b0%99%ec%a7%80-2026%eb%85%84-10%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8/
+  use: false

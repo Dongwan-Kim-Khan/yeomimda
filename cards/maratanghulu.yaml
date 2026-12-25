@@ -1,0 +1,114 @@
+id: maratanghulu
+name:
+  ko: 마라탕후루
+  en: Mala tanghulu
+aliases: []
+kind: line
+origin:
+  region: kr
+  source: 마라탕+탕후루 합성어
+  year: 2023
+  who: 초등학생 위주
+  line: 마라탕후루
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EB%A7%88%EB%9D%BC%ED%83%95%ED%9B%84%EB%A3%A8
+fetch:
+  query:
+  - 마라탕후루 유행
+  urls: []
+  local: null
+meaning: 마라탕 먹고 탕후루 디저트로 먹는 유행 조합
+explain: '''마라탕''과 ''탕후루''를 합친 말로, 마라탕을 먹고 디저트로 탕후루를 먹는 유행 조합. 2023년 초등학생들 사이에서 유행했다.'
+meaning_en: The trendy combo of malatang followed by tanghulu for dessert.
+emotion:
+- 유행
+- 신남
+use_when:
+- 어린이 유행 먹거리 장면
+- 하교길 아이들이 줄 서서 간식을 사 먹는 장면
+- 매운 마라탕을 먹고 입가심으로 단 걸 찾을 때
+- 친구들과 학교 앞 간식 가게를 순례할 때
+use_when_en:
+- Scenes of kids' trendy foods
+- A scene of kids lining up for snacks after school
+- When you crave something sweet after spicy mala soup
+- When you tour the snack shops near school with friends
+avoid:
+- 이미 지난 유행(탕후루)인데 새 밈처럼 쓰기
+- 아이 유행을 비웃는 말투로 쓰기
+- 글자만 쓰고 음식 장면 없이 쓰기
+avoid_en:
+- Using it as a new meme when the trend (tanghulu) has already faded
+- Using it in a tone that sneers at a kids' trend
+- Using only the text with no food scene
+swap:
+  keep:
+  - 단어
+  change:
+  - 메뉴
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 마라탕과 탕후루 두 장면을 번갈아 보여 주며 글자를 얹는다.
+  example:
+    situation: 시험 끝난 날 코스
+    text: 마라탕후루
+    situation_en: The course for the day exams end
+    text_en: 마라탕후루 (malatang, then tanghulu)
+tts:
+  ok: true
+  read: 마라탕후루 — 가볍게, 한 호흡으로
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 탕후루 유행이 2024년에 지나서 지금은 낡은 말이에요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people: []
+  works: []
+  situations:
+  - 짠단 조합
+  - 디저트
+  - 초등학생 유행
+  - 학교 끝나고
+  - 당 충전
+  - 마라탕 먹은 뒤
+  - 잊힌 유행
+  see:
+  - 마라탕
+  - 탕후루
+  - 디저트
+  topic:
+  - 음식
+  - 줄임말·신조어
+  - 인터넷 문화
+  find:
+  - 마라탕 먹고 탕후루
+  - 매운 음식 후 단 간식
+  - 유행 음식 조합
+  - 마라탕 코스
+  - 탕후루 디저트
+  - 젊은이 인기 음식
+  - 단짠 조합
+  - 후식 탕후루
+variants:
+- text: 선배 혹시 탕후루도 같이…?
+  note: 다모앙 '마라탕은 취향이 아니에요' 글 댓글, 마라탕 다음 탕후루까지 조르는 농담
+  src: https://damoang.net/free/1062876
+  best: true
+  text_en: Senior, maybe tanghulu too…?
+  note_en: Damoang comment; joke asking for tanghulu after malatang
+- text: 감히 선배한테 탕후루를 사달라 그래?
+  note: 댓글에 달린 답글, 마라탕후루 조합 장난을 받아침
+  src: https://damoang.net/free/1062876
+  text_en: You dare ask your senior to buy you tanghulu?
+  note_en: A reply playing along with the joke

@@ -1,0 +1,146 @@
+id: friendship-ended-with-mudasir
+name:
+  ko: 우정 끝, 새 친구 (Friendship Ended)
+  en: Friendship Ended With Mudasir
+aliases:
+- Friendship ended with
+- 절교 선언 짤
+- 갈아타기 인증샷
+kind: image
+origin:
+  region: global
+  source: 파키스탄 이용자의 페이스북 게시물
+  year: 2015
+  who: 사진 속 두 친구(새 친구가 Salman)
+  line: Friendship ended with Mudasir. Now Salman is my best friend.
+  look: 조잡하게 합성한 꽃무늬 배경 위로 두 남자가 악수하고 구석에 X표시된 옛 친구 사진이 붙은 촌스러운 이미지.
+  verified: web
+  src: https://knowyourmeme.com/memes/friendship-ended-with-mudasir
+  src2: https://imgflip.com/meme/137501417/Friendship-ended
+fetch:
+  query:
+  - Friendship ended with Mudasir template
+  - 우정 끝 새 친구 짤
+  urls:
+  - url: https://imgflip.com/meme/137501417/Friendship-ended
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/58c0dh.png
+  page: https://imgflip.com/meme/137501417/Friendship-ended
+  file: cache/_templates/friendship-ended-with-mudasir.png
+  size:
+  - 500
+  - 372
+  blank: true
+  animated: false
+  boxes:
+  - name: 손절한 옛 대상
+    x: 0.66
+    y: 0.01
+    w: 0.33
+    h: 0.16
+    style: outline
+    align: center
+    valign: middle
+  - name: 갈아탄 새 대상
+    x: 0.36
+    y: 0.24
+    w: 0.26
+    h: 0.18
+    style: outline
+    align: center
+    valign: middle
+  caption: null
+  note: 이름 칸이 비워진 imgflip 빈 틀(58c0dh.png). 이전 사본엔 MUDASIR·SALMAN 글자가 박혀 있어 교체.
+meaning: 옛것과 절교하고 새것을 베프로 선언하는 짤
+explain: 파키스탄의 한 이용자가 페이스북에 올린 게시물에서 나왔다. 조잡한 합성 배경에 X표를 친 옛 친구와 악수하는 새 친구를 담은 촌스러움이 웃음을 준다. 쓰던 것을 버리고 갈아탔다고 요란하게
+  알릴 때 쓴다.
+meaning_en: A tacky collage announcing that one friendship is over and someone else is now the best friend.
+emotion:
+- 배신
+- 갈아타기
+- B급감성
+- 웃김
+use_when:
+- 십 년 먹던 민트초코를 끊고 다른 맛에 정착했을 때
+- 늘 타던 버스를 버리고 새로 생긴 지하철 노선으로 출근할 때
+- 밤샘마다 함께한 커피를 끊고 보리차로 바꿨을 때
+- 쓰던 메모 앱을 지우고 종이 수첩으로 돌아섰을 때
+use_when_en:
+- When you quit your go-to ice cream flavor for another
+- When you ditch your usual bus for the new subway line
+- When you swap all-nighter coffee for barley tea
+- When you delete your notes app for a paper notebook
+avoid: []
+swap:
+  keep:
+  - '''X와 절교, 이제 Y가 베프'' 공식과 조잡한 합성 감성'
+  change:
+  - 옛 친구 자리(X표시 대상)
+  - 새 베프 자리(새로 갈아탄 대상)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 버린 것 사진에 빨간 X를 치고, 새것과 손잡는 컷을 가운데 크게 놓은 뒤 촌스러운 글꼴로 선언 문구를 단다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 실존 일반인의 페이스북 사진에서 나온 밈이라 얼굴을 바꾸거나 쓰지 않는 쪽이 안전해요. 놀림감으로 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 실크송과의 우정은 끝났다. 이제 나인솔즈가 내 베프
+  note: 디시 중세게임 갤러리 글이 옮겨 적은 유튜브 댓글. 기다리던 게임 대신 다른 게임으로 갈아탔다는 농담
+  src: https://gall.dcinside.com/mgallery/board/view/?id=aoegame&no=25900444
+  best: true
+  text_en: My friendship with Silksong is over. Nine Sols is my best friend now
+  note_en: YouTube comment quoted in a DC game board post
+- text: Friendship ended with Hanzo / Now Zenyatta is my best friend
+  note: 오버워치 캐릭터로 바꾼 예
+  src: https://knowyourmeme.com/memes/friendship-ended-with-mudasir
+  note_en: Example swapped to Overwatch characters
+- text: Friendship ended with Ben / Now Jeb is my best friend
+  note: Know Your Meme 퍼진 예. 원문 문형에 이름만 바꿈
+  src: https://knowyourmeme.com/memes/friendship-ended-with-mudasir
+  note_en: 'Know Your Meme spread example: original phrasing, name swapped'
+- text: 피오라와의 우정은 끝났다
+  note: 디시 레전드 오브 룬테라 갤러리 글 제목. 본문은 '이제부터 자르반이 내 절친' — 쓰던 챔피언을 갈아탔다는 선언
+  src: https://gall.dcinside.com/mgallery/board/view/?id=legendsofruneterra&no=432385
+  text_en: My friendship with Fiora is over
+  note_en: DC Legends of Runeterra board post title
+- text: 수호이와의 우정은 끝났다
+  note: 디시 군사 갤러리 글 제목. 쓰던 전투기 대신 다른 쪽으로 갈아탄다는 농담
+  src: https://gall.dcinside.com/mgallery/board/view/?id=war&no=3876009
+  text_en: My friendship with the Sukhoi is over
+  note_en: DC military board post title (fighter jets)
+labels:
+  see:
+  - 남자
+  - 악수
+  - 꽃 배경
+  topic:
+  - 친구
+  - 표정 짤
+  - 영어권 밈
+  find:
+  - 절교 선언
+  - 새 친구로 갈아탐
+  - 옛날 것 버리고 새것
+  - 손절 인증
+  - 촌스러운 합성
+  - 악수하는 두 남자
+  - 갈아탄 걸 알림
+  - X 표시된 옛 친구

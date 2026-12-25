@@ -1,0 +1,126 @@
+id: neo-inseong-munje
+name:
+  ko: 너 인성 문제 있어?
+  en: Do you have a character problem? (Fake Soldiers drill instructor)
+aliases:
+- 너인문
+- 인성 문제 있어
+- 이 X끼 뭐야 너 인성 문제 있어
+kind: line
+origin:
+  region: kr
+  source: 유튜브 웹예능 '가짜사나이' 1기 (피지컬갤러리, 2020-07)
+  year: 2020
+  who: 이근(교육 대장)
+  line: 너 인성 문제 있어?
+  look: 군대 교관이 훈련생을 다그치는 말투. 영상은 훈련 장면. 자막으로 쓰면 큼직한 한 줄.
+  verified: checked
+  src: https://www.memenews.kr/memes/42
+  src2: https://www.etoday.co.kr/news/view/1939455
+fetch:
+  query:
+  - 가짜사나이 너 인성 문제 있어
+  - 너인문 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=aBaSvpSW7I8
+    start: '0:18.0'
+    end: '0:22.0'
+    note: 훈련생들 앞에 선 이근 교관이 다가서며 '이 X끼 뭐야. 너 인성 문제있어?' 화상 자막이 뜸. 0:43~0:45에도 '인성 문제있어?' 클로즈업 반복.
+  local: null
+meaning: 얄미운 행동을 교관 말투로 타박하는 말
+explain: 2020년 인기를 끈 「가짜사나이」 첫 시즌에서 교관 이근이 훈련생에게 호통치며 던진 말이다. 뉴스 댓글과 일상 대화로 퍼졌고, 친구나 연인이 얄밉게 굴 때 장난으로 다그치고 싶을 때
+  쓴다.
+meaning_en: '''Got an attitude problem?'' — a playful drill-instructor scolding'
+emotion:
+- 타박
+- 과장
+- 웃김
+use_when:
+- 친구가 내 감자튀김을 말없이 다 집어 먹었을 때
+- 동생이 리모컨을 깔고 앉아 모른 척할 때
+- 같은 편이 아이템을 혼자 쓸어 갔을 때
+- 룸메이트가 마지막 휴지를 쓰고 그냥 나왔을 때
+use_when_en:
+- When a friend silently finishes your fries
+- When your sibling sits on the remote and plays dumb
+- When a teammate grabs all the loot
+- When your roommate uses the last tissue and walks off
+avoid:
+- 진짜 폭언·괴롭힘 맥락
+- 말한 사람을 홍보하는 쓰임
+avoid_en:
+- Contexts of real verbal abuse or bullying
+- Using it in a way that promotes the person who said it
+swap:
+  keep:
+  - 교관식 호통 말투
+  - '''인성 문제''라는 말'
+  change:
+  - 타박하는 상대
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 얄미운 행동을 보여 준 뒤 화면을 멈추고 큰 글자 한 줄만 쾅 박는다. 원본 영상과 얼굴은 쓰지 않는다.
+  example:
+    situation: 약속 시간 10분 전에 읽씹하는 친구
+    text: 너 인성 문제 있어?
+    situation_en: Left on read 10 min before meeting
+    text_en: character problem?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 원본 영상은 유튜브 저작물이고, 말한 사람이 논란에 오른 적이 있어요. 영상과 얼굴은 쓰지 말고 문구만 쓰세요.
+  person_issue: true
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이근
+  - 김계란
+  works:
+  - 가짜사나이
+  - 피지컬갤러리
+  situations:
+  - 타박
+  - 군대
+  - 장난
+  - 호통
+  - 팀플
+  see:
+  - 군인
+  - 교관
+  topic:
+  - 군대
+  - 유튜버·스트리머
+  - 말투·대사
+  from:
+  - 가짜사나이
+  find:
+  - 교관이 혼내는 말
+  - 군대식 호통
+  - 얄미울 때
+  - 장난스러운 타박
+  - 훈련소
+  - 호통치는 교관
+  - 너 문제 있어
+  - 훈련병 다그침
+variants:
+- text: 너 인성에 문제 있어?
+  note: '밈뉴스: 기사에서는 이렇게도 인용된다고 소개'
+  src: https://www.memenews.kr/memes/42
+  use: false
+- text: 인성문제 없음
+  note: '밈뉴스: 뒤집어 쓴 해시태그 사례'
+  src: https://www.memenews.kr/memes/42
+  best: true
+  text_en: No character problem
+  note_en: 'Meme News: hashtag flipping the line'

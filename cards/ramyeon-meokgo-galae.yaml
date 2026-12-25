@@ -1,0 +1,141 @@
+id: ramyeon-meokgo-galae
+name:
+  ko: 라면 먹고 갈래?
+  en: Wanna have ramyeon before you go
+aliases:
+- 라면 먹을래요?
+- 라면먹고갈래
+- 라면 먹고 갈래
+kind: line
+origin:
+  region: kr
+  source: 봄날은 간다 (영화)
+  year: 2001
+  who: 이영애(은수)
+  line: 라면 먹을래요? (정확한 대사. 흔히 '라면 먹고 갈래?'로 인용)
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EB%9D%BC%EB%A9%B4%20%EB%A8%B9%EA%B3%A0%20%EA%B0%88%EB%9E%98%3F
+fetch:
+  query:
+  - 라면 먹고 갈래 봄날은 간다
+  - 라면 먹을래요 이영애
+  urls:
+  - url: https://www.youtube.com/watch?v=OFmsy2sHRD8
+    start: '0:39.5'
+    end: '0:43.0'
+    note: 차에서 내렸던 은수(이영애)가 0:39에 차창으로 얼굴을 다시 내밀고 0:40~0:42.5 실제 대사 '라면 먹을래요?'를 말하는 순간.
+  local: null
+meaning: 집에 같이 가자는 은근한 권유를 하는 말
+explain: 영화 〈봄날은 간다〉에서 은수가 한 '라면 먹을래요?'가 '라면 먹고 갈래?'로 인용되는 말. 집에 같이 가자는 은근한 권유로, 헤어지기 아쉬울 때 붙잡는 말로 쓴다.
+meaning_en: '''Wanna come in for some ramyeon?'' — a subtle invitation to come home together.'
+emotion:
+- 설렘
+- 장난
+use_when:
+- 은근하게 떠보는 자막
+- 라면 장면 위
+- 헤어지기 아쉬운 저녁에 라면이라도 먹고 가라고 붙잡을 때
+- 비 오는 밤 친구에게 뜨끈한 거 먹고 가라고 붙잡을 때
+use_when_en:
+- Captions subtly testing the waters
+- Over ramyeon scenes
+- When you hate to part and urge a friend to at least have ramen before leaving
+- When you keep a friend over on a rainy night with a hot meal
+avoid:
+- 원문('라면 먹을래요?')과 다른 말을 원문이라고 소개하기
+- 실제 연애 압박·성적 암시로 읽히게 쓰기
+- 영화 장면을 길게 쓰기(저작권)
+avoid_en:
+- Presenting a wording other than the film's ('라면 먹을래요?') as the original
+- Using it so it reads as real dating pressure or sexual innuendo
+- Using the film scene at length (copyright)
+swap:
+  keep:
+  - 은근한 권유 말투
+  change:
+  - 라면 → 다른 음식
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 라면 장면 컷 위에 은근한 말투로 얹는다. 원문과 흔히 인용하는 말 중 하나를 고르고 섞지 않는다. 무음.
+  example:
+    situation: 시험 끝나고 친구에게
+    text: 마라탕 먹고 갈래?
+    situation_en: To a friend after exams
+    text_en: Wanna grab malatang before you go?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 원래 대사는 '라면 먹을래요?'예요. 연애를 암시하는 말이라 상황에 주의하세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 이영애(은수)
+  - 유지태(상우)
+  - 도복순(아프리카TV BJ)
+  - 안영미(SNL 코리아)
+  works:
+  - 봄날은 간다
+  - SNL 코리아
+  - 방구석1열
+  situations:
+  - 썸
+  - 플러팅
+  - 밤
+  - 집에 초대
+  - 이성 관계
+  - 라면
+  - 눈치게임
+  see:
+  - 라면
+  - 커플
+  topic:
+  - 영화
+  - 연애
+  - 음식
+  from:
+  - 봄날은 간다
+  find:
+  - 집에 가서 라면
+  - 은근한 고백
+  - 영화 명대사
+  - 라면 먹을래요
+  - 연애 영화 대사
+  - 같이 있자는 말
+  - 여자가 하는 말
+variants:
+- text: 라면먹고갈래? 조선왕에게 물었더니
+  note: 사극(철인왕후) 쇼츠 제목 — 조선 왕에게 이 대사를 던지는 장면
+  src: https://www.youtube.com/watch?v=PSKQs8p1k0E
+  best: true
+  text_en: 라면먹고갈래? (Wanna come in for ramyeon?) — asked to a Joseon king
+  note_en: Period drama (Mr. Queen) Shorts title
+- text: 우리 집(에) 고양이 보고 갈래?
+  note: 2021년 기점으로 나온 새 파생어, 젊은 층에서는 '라면 먹고 갈래?'보다 더 자주 쓰인다고 함
+  src: https://namu.wiki/w/%EB%9D%BC%EB%A9%B4%20%EB%A8%B9%EA%B3%A0%20%EA%B0%88%EB%9E%98%3F
+  use: false
+- text: 커피 한 잔 하고 갈래? / 텔레비전 보러 갈래?
+  note: 20세기 같은 용도의 표현(이를 대체)
+  src: https://namu.wiki/w/%EB%9D%BC%EB%A9%B4%20%EB%A8%B9%EA%B3%A0%20%EA%B0%88%EB%9E%98%3F
+  use: false
+- text: Wanna come up to see my etchings? (내 판화 보고 갈래?)
+  note: 1950~70년대 미국 영어 문구, 19세기 불어 'Veux-tu monter voir mes estampes japonaises?'
+  src: https://namu.wiki/w/%EB%9D%BC%EB%A9%B4%20%EB%A8%B9%EA%B3%A0%20%EA%B0%88%EB%9E%98%3F
+  use: false
+- text: 라면 먹고 갈래가 1도 안 통하는 송혜교 공유 남매
+  note: 쇼츠 제목 — 남매 사이엔 안 통하는 권유로 비틀어 씀
+  src: https://www.youtube.com/watch?v=JHSf9qoBgHs
+  text_en: Siblings Song Hye-kyo and Gong Yoo, on whom 라면 먹고 갈래 (wanna come in for ramyeon?) doesn't work at all
+  note_en: Shorts title; an invitation that fails between siblings

@@ -1,0 +1,145 @@
+id: muhan-egoism
+name:
+  ko: 무한이기주의
+  en: Infinite Egoism
+aliases:
+- 무한 이기주의
+- 극심한 이기주의
+- 남 잘 되는 건 죽어도 못 보는 무한도전
+kind: format
+origin:
+  region: kr
+  source: 무한도전 (MBC), 초기부터
+  year: null
+  who: 멤버 전체
+  line: 버려요. 진이 버려. / 진이는 버릴 수 있어! 하지만 신화를 사랑하는 팬 분들 버릴 수 있어?
+  look: 멤버들이 서로 양보 없이 이기적인 구도
+  verified: checked
+  src: https://namu.wiki/w/%EB%AC%B4%ED%95%9C%EC%9D%B4%EA%B8%B0%EC%A3%BC%EC%9D%98
+fetch:
+  query:
+  - 무한도전 무한이기주의 모음
+  - 무한도전 버려요 진이 버려
+  urls:
+  - url: https://www.youtube.com/watch?v=9Cizr2buCzc
+    start: '3:49.7'
+    end: '3:59.2'
+    note: MBCentertainment(공식) — 무한도전 돈 가방을 들고 튀어라(2)(2008-06-28) 중 무한이기주의 '버려!' 장면.
+  local: null
+meaning: 남 잘 되는 건 못 보는 이기주의 콘셉트
+explain: 〈무한도전〉 초기부터 이어진 콘셉트로, 멤버들이 서로 양보 없이 자기 몫만 챙기고 남 잘되는 건 못 보는 이기주의. 일을 서로 떠넘기거나 내 몫만 챙길 때 쓴다.
+meaning_en: '''Infinite Egoism'' — a concept of selfishness that can''t stand seeing others do well.'
+emotion:
+- 이기심
+- 웃김
+use_when:
+- 내 몫만 챙기는 장면
+- 팀 안에서 서로 떠넘기기
+- 회식 메뉴로 각자 자기 입맛만 주장할 때
+- 조별 발표자를 서로 떠넘길 때
+- 배달 음식을 나눌 때 각자 맛있는 부분만 챙길 때
+use_when_en:
+- Only looking out for your own share
+- Teammates pushing work onto each other
+- When everyone insists on their own taste for the team dinner
+- When teammates pass the presenter job back and forth
+- When everyone grabs only the best parts of shared delivery
+avoid:
+- 친구·팀원을 진짜로 비난하는 쪽으로 쓰기
+- MBC 원본 영상·자막을 그대로 쓰기(저작권)
+- 이기적 구도 없이 문구만 쓰기
+avoid_en:
+- Using it to truly blame a friend or teammate
+- Using the original MBC footage or captions as is (copyright)
+- Text only, without a selfish setup
+swap:
+  keep:
+  - 이기적 구도
+  change:
+  - 대상
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초. 서로 양보하지 않는 구도를 문구(자막)와 함께 쓰고 방송 원본은 쓰지 않는다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: MBC 방송 영상과 자막에는 저작권이 있어요. 문구만 쓰면 괜찮아요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 정형돈
+  - 유재석
+  - 전진
+  - 차태현
+  - 조인성
+  - 박명수
+  - 김태호 PD
+  works:
+  - 무한도전 돈가방을 갖고 튀어라 특집
+  - 무한도전 하와이 특집(글라이더 지폐세기)
+  - 무한도전 끝까지 간다 특집(2015)
+  - 무한도전 무도 공개수배 특집
+  - 무한도전 알래스카 특집(2007)
+  - 무한도전 좀비 특집
+  situations:
+  - 이기심
+  - 떠넘기기
+  - 남 잘되는 거 못 봄
+  - 상금·혜택 분배
+  - 배신
+  - 서로 미룸
+  - 공포 체험
+  see:
+  - 남자들
+  - 멤버들
+  topic:
+  - 예능
+  - 친구
+  - 코미디
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 이기적인 멤버들
+  - 양보 없는 구도
+  - 남 잘되는 건 못 봄
+  - 서로 버리기
+  - 무도 기믹
+  - 극심한 이기심
+  - 팬 버리기 대사
+  - 치사한 개그
+variants:
+- text: 지금은 각자도생 무한이기주의시댄데
+  note: 디시 해외주식 마이너갤 글 제목, 애국심 안 팔리는 시대라며
+  src: https://gall.dcinside.com/mgallery/board/view/?id=globalant&no=46970
+  best: true
+  text_en: These days it's every man for himself, an age of 무한이기주의 (infinite egoism)
+  note_en: DC Inside overseas-stocks board title; patriotism doesn't sell
+- text: 남 잘 되는 건 죽어도 못 보는 무한도전
+  note: 한 명만 성공하고 나머지가 탈락할 때 깔리는 자막
+  src: https://namu.wiki/w/%EB%AC%B4%ED%95%9C%EC%9D%B4%EA%B8%B0%EC%A3%BC%EC%9D%98
+  use: false
+- text: 형님, 제가 살고 봐야죠.
+  note: 조인성이 베이징 올림픽 특집 레슬링편 팔씨름에서 박명수를 밀치고 들어가며 한 말(무한이기주의에 적응한 게스트)
+  src: https://namu.wiki/w/%EB%AC%B4%ED%95%9C%EC%9D%B4%EA%B8%B0%EC%A3%BC%EC%9D%98
+  use: false
+- text: 극심한 이기주의
+  note: '''무한이기주의''라는 단어가 생기기 전 표현(2006 뉴질랜드 특집 자막)'
+  src: https://namu.wiki/w/%EB%AC%B4%ED%95%9C%EC%9D%B4%EA%B8%B0%EC%A3%BC%EC%9D%98
+  use: false
+- text: 싱글벙글 무한이기주의 레전드
+  note: 디시 싱글벙글 마이너갤 글 제목, 핵폭탄 터지게 생겼는데 자기들만 대피한 이야기에
+  src: https://gall.dcinside.com/mgallery/board/view/?id=singlebungle1472&no=2727480
+  text_en: Cheerful 무한이기주의 (infinite egoism) legend
+  note_en: DC title; people evacuating only themselves from a bomb

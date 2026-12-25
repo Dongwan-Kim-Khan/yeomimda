@@ -1,0 +1,130 @@
+id: ganbare-challenge
+name:
+  ko: 간바레 챌린지
+  en: null
+aliases:
+- 간바레 하잇
+- 간밧떼 챌린지
+- 頑張りたい人へ 챌린지
+kind: format
+origin:
+  region: global
+  source: 일본 유튜버 @odamayonaise '頑張りたい人へ'
+  year: 2026
+  who: null
+  line: null
+  look: 화면 3분할, 한 명이 칸마다 나타나 포즈
+  verified: checked
+  src: https://letter.wepick.kr/post/24475
+fetch:
+  query:
+  - 간바레 챌린지 3분할
+  - 頑張りたい人へ 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=mRlvkUaCoVQ
+    start: '0:21.0'
+    end: '0:27.0'
+    note: おだまよ(공식) — 원곡 공식 쇼츠에서 캐릭터가 화면에 나란히 등장하며 박자 자막이 뜨는 대표 구간.
+  - url: https://www.youtube.com/@odamayonaise
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 3분할 화면 곳곳에서 튀어나오며 응원하는 챌린지
+explain: odamayonaise라는 일본 창작자의 노래 '頑張りたい人へ'에 맞춰 추는 숏폼으로, 일본에서 2026년 3월 무렵 한국으로 넘어왔다. 한 사람이 세 칸 여기저기에 나타나 '간바레'를
+  외친다. 새 출발을 하는 사람을 응원할 때 쓴다.
+meaning_en: A short-form challenge where one person pops up across a three-way split screen cheering 'ganbare'.
+emotion:
+- 응원
+- 힘냄
+use_when:
+- 첫 출근하는 친구에게 응원 영상을 보내 줄 때
+- 시험 전날 도서관에서 졸린 동기를 깨울 때
+- 마라톤 신청해 놓고 첫 연습을 나가기 싫을 때
+- 알바 마감까지 설거지가 산더미일 때
+use_when_en:
+- When you send a cheer video to a friend starting a job
+- When you wake a dozing classmate the night before an exam
+- When you dread your first marathon training run
+- When a mountain of dishes stands between you and closing time
+avoid:
+- 3분할 구도 없이 한 칸으로 쓰기
+- 가사를 자막으로 옮기기
+avoid_en:
+- One panel instead of the three-way split screen
+- Putting the lyrics into captions
+swap:
+  keep:
+  - 3분할 구도
+  change:
+  - 응원 대상 상황
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 전체 화면 4초. 3분할 칸마다 한 박씩 포즈를 취하는 모습을 보여 준다. 소리는 음원을 쓰지 않으면 무음. 낡은 밈이라 사용 전 알린다.
+  example:
+    situation: 시험 기간 친구 응원 (3분할)
+    text: 간바레!
+    situation_en: Cheering a friend during exams (3-way split)
+    text_en: 간바레 (go for it)!
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-03
+risk:
+  level: high
+  note: 원곡 음원에 저작권이 있어요. 가사를 길게 옮겨 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 오다마요네즈(odamayonaise, 일본 음악 유튜버·원곡 제작)
+  - 도훈(TWS)
+  - 린·마유(tripleS)
+  works:
+  - 頑張りたい人へ(응원하고 싶은 사람에게)
+  situations:
+  - 응원
+  - 개강
+  - 출근
+  - 야근
+  - 갓생
+  - 3분할 화면
+  - 리듬 맞춰 등장
+  see:
+  - 춤
+  - 포즈
+  - 3분할 화면
+  - 사람
+  topic:
+  - 틱톡 챌린지
+  - 일본 밈
+  - 춤
+  from:
+  - 간바레
+  find:
+  - 화면 세 칸 나뉘는 영상
+  - 한 사람이 세 군데 나타나는
+  - 응원 포즈 영상
+  - 일본어 응원 챌린지
+  - 간바레 따라하기
+  - 삼분할 숏폼
+  - 힘내라고 하는 영상
+  - 응원하고 싶은 사람에게
+variants:
+- text: 간바레 챌린지 탑승!
+  note: 유튜브 쇼츠 제목. 챌린지를 따라 찍어 올리며 붙인 말
+  src: https://www.youtube.com/watch?v=1yduo6vUgcs
+  best: true
+  text_en: Hopping on the 간바레 (ganbare) challenge!
+  note_en: YouTube Shorts title; posted with their own take
+- text: '○○ 간바레(상황 낱말을 붙이는 변형: 개강·출근·야근·다이어트 등)'
+  note: '위픽레터 2026-03-13 기사: ''간바레''는 어떤 상황 낱말에도 붙어 변형하기 쉬움'
+  src: https://letter.wepick.kr/post/24475
+  use: false

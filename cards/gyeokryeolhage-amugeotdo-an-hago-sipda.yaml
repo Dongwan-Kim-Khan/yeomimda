@@ -1,0 +1,122 @@
+id: gyeokryeolhage-amugeotdo-an-hago-sipda
+name:
+  ko: 아무것도 안 하고 싶다. 이미 아무것도 안 하고 있지만 더 격렬하게 아무것도 안 하고 싶다
+  en: I want to do nothing — more fiercely than the nothing I'm already doing
+aliases:
+- 격렬하게 아무것도 안 하고 싶다
+- 격렬하게 아무것도 안하기
+- 아무것도 안하고 싶다
+- 격아안
+kind: line
+origin:
+  region: kr
+  source: 삼성카드 TV 광고 (2015, 배우 유해진)
+  year: 2015
+  who: 광고 속 모델
+  line: 아무것도 안 하고 싶다. 이미 아무것도 안 하고 있지만 더 격렬하게 아무것도 안 하고 싶다.
+  look: 게으른 표정의 사람 사진 아래에 이 문구를 얹는 짤방 형식. 광고에서는 계산대에서 포인트·카드 질문을 속사포로 받는 순간 표정이 비장해지는 장면.
+  verified: web
+  src: https://namu.wiki/w/%EC%95%84%EB%AC%B4%EA%B2%83%EB%8F%84%20%EC%95%88%ED%95%98%EA%B3%A0%20%EC%8B%B6%EB%8B%A4
+  src2: https://m.seoul.co.kr/news/2015/07/13/20150713500273
+fetch:
+  query:
+  - 격렬하게 아무것도 하고 싶지 않다 삼성카드
+  - 아무것도 안하고 싶다 짤
+  urls: []
+  local: null
+meaning: 격하게 아무것도 하기 싫은 마음을 강조한 말
+explain: 2015년 삼성카드 TV 광고에서 배우 유해진의 비장한 표정과 함께 유명해진 문구다. 쉬는 중인데도 더 세게 쉬고 싶다는 모순이 웃겨서, 게으름이나 번아웃을 털어놓을 때 쓴다.
+meaning_en: '''I want to do nothing, even more intensely than the nothing I''m already doing'''
+emotion:
+- 무기력
+- 귀찮음
+- 웃김
+use_when:
+- 일요일 내내 누워 있었는데 저녁이 되자 더 눕고 싶을 때
+- 과제 창을 켜 둔 채 천장 무늬를 세고 있을 때
+- 퇴근해서 신발도 안 벗고 현관에 주저앉았을 때
+- 씻어야 하는 걸 알면서 소파에 녹아 있을 때
+use_when_en:
+- When you've lain all Sunday and want to lie down harder
+- When the assignment is open and you're studying the ceiling
+- When you get home and slump by the door with shoes on
+- When you know you should shower but melt into the sofa
+avoid:
+- 광고 영상·모델 얼굴을 그대로 쓰기
+- 진짜 우울·무기력 상황을 놀리는 용도
+avoid_en:
+- Using the ad footage or the model's face as is
+- Mocking real depression or lethargy
+swap:
+  keep:
+  - '''이미 ~하고 있지만 더 격렬하게 ~'' 구조'
+  - 게으른 표정과 진지한 말투의 대비
+  change:
+  - '''아무것도 안 하고 싶다'' 자리에 바꿔 넣는 행동(예: 공부 안 하기)'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 누워 있는 컷에서 얼굴로 천천히 다가가며 문구를 두 번에 나눠 띄우고 '격렬하게'만 키운다.
+  example:
+    situation: 기말 끝난 날
+    text: 아무것도 안 하고 싶다. 이미 아무것도 안 하고 있지만 더 격렬하게 아무것도 안 하고 싶다.
+    situation_en: After finals
+    text_en: I want to do nothing, even more fiercely
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 광고 영상과 모델 사진은 광고주와 모델에게 권리가 있으니 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 유해진
+  - 이나영
+  works:
+  - 삼성카드 광고
+  situations:
+  - 귀찮음
+  - 휴식
+  - 번아웃
+  - 방학
+  - 시험 끝
+  see:
+  - 게으른 사람
+  - 누워있는 사람
+  - 카드
+  topic:
+  - 잠
+  - 건강·운동
+  - 광고
+  - 말투·대사
+  from:
+  - 삼성카드
+  find:
+  - 아무것도 하기 싫을 때
+  - 쉬고 싶은 마음 강조
+  - 번아웃 말
+  - 게으름 표현
+  - 귀찮을 때 쓰는 말
+  - 더 격렬하게 쉬고 싶다
+  - 누워서 아무것도 안 하기
+  - 삼성카드 광고 대사
+variants:
+- text: 나는 내가 아무것도 모른다는 것을 안다. / 나는 지금 아무 생각이 없다. 왜냐하면 아무 생각이 없기 때문이다.
+  note: 나무위키가 소개한 응용편
+  src: https://namu.wiki/w/%EC%95%84%EB%AC%B4%EA%B2%83%EB%8F%84%20%EC%95%88%ED%95%98%EA%B3%A0%20%EC%8B%B6%EB%8B%A4
+  text_en: I know that I know nothing. / I have no thoughts right now, because I have no thoughts.
+  note_en: Applied versions introduced on Namuwiki
+- text: '[살롱] 격렬하게 아무것도 안 하겠다는 권리에 대해'
+  note: 경남신문 칼럼 제목(광고 문구를 '하겠다는 권리'로 비틀어 씀)
+  src: https://knnews.co.kr/news/articleView.php?idxno=1222860
+  text_en: '[Salon] On the right to fiercely do nothing'
+  note_en: Gyeongnam Shinmun column title, twisting the ad line

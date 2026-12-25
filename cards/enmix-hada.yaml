@@ -1,0 +1,122 @@
+id: enmix-hada
+name:
+  ko: 엔믹스하다
+  en: null
+aliases:
+- 엔믹스했다
+- 엔믹스해버렸다
+- 통영 엔믹스
+- NMIXX change up
+- MIXX POP
+kind: line
+origin:
+  region: kr
+  source: 엔믹스의 'MIXX POP'식 급전환, 2026년 6월 말~7월에 동사처럼 쓰는 밈으로 확산
+  note: 곡이 넘어가기 직전에 외치는 'NMIXX, change up!'이 신호처럼 쓰인다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/144
+fetch:
+  query:
+  - 엔믹스하다
+  urls:
+  - url: https://www.youtube.com/watch?v=q-9h4HTkVbc
+    start: '0:17.0'
+    end: '0:21.5'
+    note: 여의도 육퇴클럽(공식) — KBS 도시여자대피소 쇼츠. 김민경이 친구 결혼식 축가를 '1절 2절 엔믹스를 해가지고(=발라드 부르다 댄스곡으로 믹스)' 불렀다는 이야기를 하는 장면. 화면
+      하단 자막은 '엔믹스(?)'로 표기.
+  - url: https://www.youtube.com/watch?v=hiG_hkjptb0
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 분위기가 갑자기 딴판으로 바뀌는 일
+explain: 그룹 엔믹스의 곡이 중간에 장르를 확 바꾸는 데서 나온 말이다. 전환 구호와 '통영 엔믹스' 편집 영상이 겹치며 2026년 6월 말부터 퍼졌다. 날씨, 기분, 대화의 흐름이 순식간에 뒤집힐
+  때 '엔믹스했다'고 쓴다.
+meaning_en: '2026 slang (from girl group NMIXX''s name): a chat or situation suddenly turning in an unexpected direction.'
+emotion:
+- 급변
+- 당황
+use_when:
+- 맑던 하늘에서 갑자기 소나기가 쏟아질 때
+- 화기애애하던 식사 자리가 계산 이야기에 얼어붙을 때
+- 칭찬으로 시작한 대화가 잔소리로 바뀔 때
+- 수업 중 교수님이 갑자기 퀴즈를 내겠다고 할 때
+use_when_en:
+- When a sunny sky suddenly pours
+- When a cozy dinner freezes over at the mention of the bill
+- When praise turns into nagging
+- When the professor springs a pop quiz
+avoid:
+- 가수·그룹을 비하하는 어조
+- 급반전이 없는 평범한 대화에 쓰기
+- '''엔믹스했다'' 문형 없이 설명만 하기'
+avoid_en:
+- A tone that puts down the singers or the group
+- An ordinary chat with no sudden twist
+- Only explaining it, without the phrase '엔믹스했다'
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 평온한 컷 끝에 전환 구호를 끼우고, 곧바로 색과 음악이 전혀 다른 컷으로 넘어간다.
+  example:
+    situation: 회의가 갑자기 회식 얘기로
+    text: 대화가 엔믹스했다
+    situation_en: Meeting suddenly turns to talk of a team dinner
+    text_en: The conversation 엔믹스했다 (took a sudden turn)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-6
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - NMIXX
+  - 김민경
+  works:
+  - MIXX POP
+  - 통영 엔믹스 편집 영상
+  situations:
+  - 급변
+  - 태세 전환
+  - 날씨 변화
+  - 이별 통보
+  - 분위기 반전
+  - 잔소리
+  - 장르 전환
+  see:
+  - 아이돌
+  topic:
+  - 아이돌
+  - 줄임말·신조어
+  - 노래
+  - 덕질
+  from:
+  - 엔믹스
+  - NMIXX
+  find:
+  - 분위기 급변
+  - 갑자기 바뀜
+  - 대화가 갑자기 변함
+  - 곡 중간 변조
+  - 반전되는 상황
+  - 확 바뀌는 분위기
+  - 노래가 갑자기 바뀜
+  - 엔믹스 신조어
+variants: []

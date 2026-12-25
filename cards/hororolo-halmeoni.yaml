@@ -1,0 +1,122 @@
+id: hororolo-halmeoni
+name:
+  ko: 호롤롤로 (하루살이 할머니)
+  en: Hororollo (the mayfly grandma interview)
+aliases:
+- 호롤롤로
+- 호롤롤로 할머니
+- 홀롤롤롤
+- 하루살이 할머니
+- 암사역 할머니
+kind: scene
+origin:
+  region: kr
+  source: YTN 뉴스 (2006-05-19) 암사역 하루살이 취재 인터뷰
+  year: 2006
+  who: 인터뷰에 응한 노점상 할머니(일반인)
+  line: (인터뷰 중 하루살이가 날아오르는 모양을 흉내 낸 의성어) 호롤롤로
+  look: '뉴스 인터뷰 화면: 할머니가 옷을 털며 벌레가 날아오르는 모습을 억양을 올려 가며 재현. 합성 소스·패러디에 많이 쓰임.'
+  verified: web
+  src: https://namu.wiki/w/%ED%98%B8%EB%A1%A4%EB%A1%A4%EB%A1%9C
+  src2: https://whitefaceone.tistory.com/2307
+fetch:
+  query:
+  - 호롤롤로 할머니
+  - 호롤롤로 하루살이 YTN
+  urls:
+  - url: https://www.youtube.com/watch?v=iVXZbzbKvLg
+    start: null
+    end: null
+    note: 2006년 인터뷰 장면을 자른 14초 클립(제목으로만 확인). 비슷한 13초 클립 nO7DhLHVzAI도 있음.
+  local: null
+meaning: 하루살이 떼가 몰려드는 모양을 흉내 낸 말
+explain: 2006년 5월 YTN 뉴스에서 암사역 하루살이를 취재할 때 한 할머니가 옷을 터는 시늉과 함께 낸 소리다. 따라 하기 어려운 억양 덕에 합성 소재가 됐다. 무언가가 한꺼번에 우르르 몰려올
+  때 쓴다.
+meaning_en: A sound an interviewee made to mimic a swarm of mayflies; used when things come rushing in all at once.
+emotion:
+- 웃김
+- 생동감
+- 과장
+use_when:
+- 휴가에서 돌아와 안 읽은 메일이 수백 통 쏟아질 때
+- 여름밤 편의점 불빛에 날벌레가 새까맣게 달려들 때
+- 수강신청 시작과 동시에 대기 인원이 폭증할 때
+- 치킨 상자를 열자 안 온다던 친구들까지 모여들 때
+use_when_en:
+- When hundreds of unread emails hit after vacation
+- When bugs swarm the convenience store lights on a summer night
+- When the registration queue explodes the second it opens
+- When friends who weren't coming swarm the chicken box
+avoid:
+- 할머니 얼굴·인터뷰 영상 그대로 쓰기
+- 인물 조롱 구도
+avoid_en:
+- Using the grandma's face or interview footage as is
+- A setup that mocks the person
+swap:
+  keep:
+  - '''호롤롤로'' 억양 올리는 소리'
+  change:
+  - 몰려오는 대상 자막
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 무언가 쏟아지는 컷에 '호롤롤로'를 글자가 위로 흩날리듯 띄우고, 소리는 직접 녹음해 넣는다.
+  example:
+    situation: 알림이 한꺼번에 울릴 때
+    text: 호롤롤로
+    situation_en: When alerts all ring at once
+    text_en: 호롤롤로 (everything rushing in)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 실존 일반인이 나온 뉴스 영상이라 영상과 목소리는 쓰지 않는 게 좋아요. 글자로 쓰거나 직접 소리를 내세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - YTN 뉴스
+  situations:
+  - 몰려듦
+  - 벌레
+  - 과장
+  - 옛 밈
+  see:
+  - 할머니
+  - 벌레
+  - 하루살이
+  topic:
+  - 뉴스
+  - 효과음
+  - 인터넷 문화
+  from:
+  - YTN
+  find:
+  - 하루살이 할머니
+  - 벌레 날아오르는 소리
+  - 뉴스 인터뷰 할머니
+  - 옷 털며 설명
+  - 호롤롤로 소리
+  - 벌레 떼 몰려옴
+  - 옛날 뉴스 짤
+variants:
+- text: 휴마스탑 CF 패러디 등 상업광고 활용
+  note: 광고에서 패러디한 예
+  src: https://whitefaceone.tistory.com/2307
+  use: false
+- text: 호롤롤로풍류가
+  note: 유튜브 리믹스 제목. 할머니 인터뷰 목소리를 국악풍 곡에 얹음
+  src: https://www.youtube.com/watch?v=xROdB9a9HnA
+  text_en: 호롤롤로 풍류가 (Hororollo folk-style song)
+  note_en: YouTube remix title; grandma's voice over a gugak-style tune

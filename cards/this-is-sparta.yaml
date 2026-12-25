@@ -1,0 +1,144 @@
+id: this-is-sparta
+name:
+  ko: 디스 이즈 스파르타
+  en: This is Sparta!
+aliases:
+- This is Sparta
+- Sparta Remix
+- 스파르타 리믹스
+- 스파르타 킥
+- THIS IS SPARTAAA
+kind: scene
+origin:
+  region: global
+  source: 영화 300(2007) 레오니다스
+  year: 2007
+  who: 레오니다스(제라드 버틀러)
+  line: THIS, IS, SPARTAAAAAAAAAAAAAAA!!
+  look: 레오니다스가 소리치며 페르시아 사신을 우물로 걷어차는 장면(영화 9분 지점)
+  verified: checked
+  src: https://namu.wiki/w/This%20is%20Sparta%21
+fetch:
+  query:
+  - This is Sparta meme
+  - 300 this is sparta
+  urls:
+  - url: https://www.youtube.com/watch?v=5yvX3G-b78g
+    start: '2:06.5'
+    end: '2:13.8'
+    note: Movieclips(공식) — '300 (2006) 4K - This is Sparta! Scene'(145초). 2:06~2:08 레오니다스의 정면 발언, 2:09~2:10 입을 크게
+      벌려 외침, 2:11~2:13 사절을 걷어차 우물로 떨어뜨리는 와이드 컷.
+  - url: https://media.giphy.com/media/3o7TKGMslz2YfhkuwU/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Gerard Butler This Is Sparta GIF by Legendary Entertainment'
+  local: null
+meaning: 강하게 밀어내는 순간 또는 과장된 분노
+explain: 영화 〈300〉에서 레오니다스 왕이 'THIS IS SPARTA!' 하고 외치며 페르시아 사신을 발로 차 우물에 빠뜨리는 장면이다. 무언가를 확 걷어차 내보내거나 과장되게 분노할 때 쓴다.
+meaning_en: '''This is Sparta!'' — a forceful kick away, or exaggerated rage.'
+emotion:
+- 분노
+- 호통
+- 통쾌
+use_when:
+- 확 걷어차 버리는 컷
+- 민폐 손님을 가게 밖으로 단호하게 내보낼 때
+- 선 넘는 장난에 친구를 문밖으로 걷어낼 때
+- 마지막 한 방으로 상황을 정리하고 시원하게 끝낼 때
+use_when_en:
+- Kicking something away
+- When you firmly show a rude customer the door
+- When you kick a friend out for crossing the line
+- When one last decisive move settles the whole thing
+avoid:
+- 영화 장면을 길게 쓰기(워너 저작권)
+- 진짜 폭력을 연상시키게 쓰기
+- 걷어차는 구도 없이 외침만 쓰기
+avoid_en:
+- Using a long piece of the movie scene (Warner copyright)
+- Use that calls real violence to mind
+- Just the shout, without the kicking layout
+swap:
+  keep:
+  - 외침 장면 구도
+  change:
+  - 걷어차이는 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 확 걷어차 버리는 컷에 외침을 원음으로 짧게 인용하고 걷어차는 순간을 박에 맞춘다. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 워너에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 레오니다스(제라드 버틀러)
+  - 고르고
+  - 크세르크세스
+  - 하하(무한도전 유행어로 사용)
+  works:
+  - 300(2007)
+  - 미트 더 스파르탄(2008)
+  - Rock of Ages
+  - 오인용의 신 연예인 지옥 6편
+  - '어쌔신 크리드: 오디세이(트로피 이름)'
+  situations:
+  - 걷어차기
+  - 단호한 선언
+  - 분위기 압도
+  - 군대
+  - 도발에 대한 응수
+  - 각오
+  - 장엄함
+  see:
+  - 군인
+  - 우물
+  - 발차기
+  topic:
+  - 영화
+  - 역사
+  - 말투·대사
+  from:
+  - '300'
+  find:
+  - 우물에 발로 차기
+  - 스파르타 대사
+  - 걷어차는 장면
+  - 왕이 소리치는 장면
+  - 영화 300 장면
+  - 고함 지르며 발차기
+  - 밀어낼 때 대사
+  - 사절 걷어차기
+variants:
+- text: This! is! 군대다!
+  note: 오인용의 신 연예인 지옥 6편 패러디(정지혁이 신병에게 같은 방식으로 발길질)
+  src: https://namu.wiki/w/This%20is%20Sparta%21
+  best: true
+  text_en: This! is! the army!
+  note_en: 'Parody in a web animation: kicking a new recruit the same way'
+- text: Sparta Remix / Sparta Duel
+  note: This is Sparta!만으로 합성한 리믹스 장르, 제작자끼리 대결하는 Sparta Duel
+  src: https://namu.wiki/w/This%20is%20Sparta%21
+  use: false
+- text: 스파르타 번지점프
+  note: 남이 밀어주는 번지점프
+  src: https://namu.wiki/w/This%20is%20Sparta%21
+  use: false
+- text: 무한도전 하하의 스파르타 유행어
+  note: 하하가 2007~2008년에 '스파르타'만 떼어 유행어로 밀었음
+  src: https://namu.wiki/w/This%20is%20Sparta%21
+  use: false

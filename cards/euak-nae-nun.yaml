@@ -1,0 +1,114 @@
+id: euak-nae-nun
+name:
+  ko: 으악, 내 눈!
+  en: Ah, my eyes! (Crysis soldier)
+aliases:
+- 아 내 눈
+- 으악 내눈
+- 크라이시스 북한군 내 눈
+- 아 내 눈 효과음
+kind: sound
+origin:
+  region: kr
+  source: 크라이시스 (게임) 한국어판 북한군 병사 대사
+  year: 2007
+  who: 북한군 병사
+  line: 아~ 내 눈~
+  look: 화면 없이 병사가 눈을 감싸 쥐고 거듭 외치는 목소리만 나오는 소리
+  verified: checked
+  src: https://namu.wiki/w/%ED%81%AC%EB%9D%BC%EC%9D%B4%EC%8B%9C%EC%8A%A4(%EA%B2%8C%EC%9E%84)/%EB%B6%81%ED%95%9C%EA%B5%B0%20%EB%8C%80%EC%82%AC
+  src2: https://namu.wiki/w/OME
+fetch:
+  query:
+  - 크라이시스 북한군 아 내 눈
+  urls:
+  - url: https://www.youtube.com/watch?v=Ufz4I5chBwQ
+    start: '0:00.0'
+    end: '0:04.3'
+    note: 효과음 플레이리스트 — 크라이시스 북한군이 '아, 내 눈'을 세 번 외치는 효과음
+  local: null
+meaning: 못 볼 걸 봤을 때 터져 나오는 비명
+explain: 게임 〈크라이시스〉 한국어판에서 북한군 병사가 섬광탄에 맞았을 때 내는 대사다. 인터넷에서는 못 볼 것을 봤을 때 쓰는 'OME(Oh, My Eyes)' 표현과 함께 퍼졌다. 눈이 아플
+  만큼 민망하거나 끔찍한 걸 봤을 때 쓴다.
+meaning_en: A soldier's yell after a flashbang in the Korean dub of Crysis, used when you see something you can't
+  unsee.
+emotion:
+- 경악
+- 민망
+- 과장
+use_when:
+- 단톡방에 옛날 흑역사 사진이 올라왔을 때
+- 친구가 내 연애 문자를 소리 내서 읽을 때
+- 과제 폴더에서 몇 년 전에 쓴 글을 열었을 때
+- 밤에 방 불을 켰는데 룸메이트가 이상한 포즈로 있을 때
+use_when_en:
+- When an embarrassing old photo shows up in the group chat
+- When a friend reads your romantic texts out loud
+- When you open a paper you wrote years ago
+- When the lights come on and your roommate is in a weird pose
+avoid:
+- 다른 사람의 외모나 몸을 두고 쓰기
+- 실제 사고나 부상을 다룬 영상
+- 광고·공모전에 게임 음원 그대로 쓰기
+avoid_en:
+- Aimed at someone's looks or body
+- Videos about real accidents or injuries
+- Using the game audio as-is in ads or contests
+swap:
+  keep:
+  - 연달아 외치는 반복
+  - 짧게 끊기는 리듬
+  change:
+  - 못 볼 걸 본 이유
+edit:
+  layout: audio_only
+  sec: 4.5
+  audio: original
+  note: 3~4초, 원래 소리 그대로. 못 볼 장면이 뜬 바로 그 프레임에서 시작한다.
+  example:
+    situation: 단톡방에 내 고등학교 졸업사진이 올라왔을 때
+    text: 아~ 내 눈~
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 게임 음성이라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people: []
+  works:
+  - 크라이시스
+  situations:
+  - 못 볼 것을 봄
+  - 민망함
+  - 경악
+  - 흑역사
+  see:
+  - 검은 화면
+  - 소리만
+  topic:
+  - 게임
+  - 효과음
+  from:
+  - 크라이시스
+  find:
+  - 아 내 눈 효과음
+  - 북한군 목소리 밈
+  - 못 볼 걸 봤을 때 소리
+  - 섬광탄 맞고 외치는 소리
+  - OME 짤
+variants:
+- text: OME (Oh, My Eyes)
+  note: 못 볼 것을 봤을 때 쓰는 줄임말로, 이 대사와 함께 퍼졌다
+  src: https://namu.wiki/w/OME
+  text_en: OME (Oh, My Eyes)
+  note_en: A shorthand for seeing something you can't unsee; it spread together with this line.

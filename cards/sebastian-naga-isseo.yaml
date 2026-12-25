@@ -1,0 +1,124 @@
+id: sebastian-naga-isseo
+name:
+  ko: 세바스찬, 나가 있어
+  en: Sebastian, Step Outside!
+aliases:
+- 나가 있어
+- 임혁필 세바스찬
+- 루이 윌리암스 세바스찬 주니어 3세
+kind: scene
+origin:
+  region: kr
+  source: 개그콘서트 (KBS2) 〈봉숭아 학당〉
+  year: 2003
+  who: 루이 윌리암스 세바스찬 주니어 3세(임혁필 분)
+  line: 나가 있어!
+  look: 황금색 가발을 쓰고 귀족 옷을 입은 임혁필이 고개를 휙 돌려 눈을 치켜뜨며 내쫓듯 외치는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EB%A3%A8%EC%9D%B4%20%EC%9C%8C%EB%A6%AC%EC%95%94%EC%8A%A4%20%EC%84%B8%EB%B0%94%EC%8A%A4%EC%B0%AC%20%EC%A3%BC%EB%8B%88%EC%96%B4%203%EC%84%B8
+  src2: https://www.khan.co.kr/article/200303111601161
+fetch:
+  query:
+  - 개그콘서트 봉숭아학당 임혁필 세바스찬 나가있어
+  - 임혁필 세바스찬 나가 있어
+  urls:
+  - url: https://www.youtube.com/watch?v=ljc2Kqq5ZgE
+    start: '9:23.8'
+    end: '9:26.6'
+    note: 'KBS COMEDY: 크큭티비 — 봉숭아 학당에서 세바스찬의 ''나가 있어'''
+  local: null
+meaning: 거만하고 도도한 척 상대를 장난스럽게 내쫓거나 무시할 때 쓰는 말
+explain: KBS2 〈개그콘서트〉 〈봉숭아 학당〉에서 임혁필이 연기한 영국 귀족 캐릭터 '세바스찬'의 유행어로, 2003년에 큰 인기를 끌었다. 하인 알프레도(김인석 분) 등에게 '나가 있어!'라고
+  쏘아붙였다. 썰렁하거나 눈치 없는 말을 한 친구를 장난스레 내쫓을 때 쓴다.
+meaning_en: Lim Hyuk-pil's snooty aristocrat character 'Sebastian' from 2003 Gag Concert's 'Bongsunga School', imperiously
+  dismissing anyone who annoys him.
+emotion:
+- 거만
+- 도도
+- 까칠
+- 웃김
+use_when:
+- 단톡방에서 친구가 너무 썰렁한 아재개그를 던졌을 때
+- 게임 팀원이 다 이긴 판에서 혼자 무리하다 망쳤을 때
+- 다이어트 얘기하는 옆에서 친구가 야식 사진을 올렸을 때
+- 진지한 회의 중에 혼자 엉뚱한 농담을 끼얹는 동기를 놀릴 때
+use_when_en:
+- When a friend drops a painfully corny dad joke in the group chat
+- When a teammate throws a won game by diving in alone
+- When someone posts late-night food pics while you're dieting
+- When a coworker cracks an off-topic joke during a serious meeting
+avoid:
+- 실제로 상처를 주거나 따돌림을 조장하는 영상
+- 아랫사람이나 서비스직을 진짜로 하대하는 맥락
+avoid_en:
+- Videos encouraging genuine exclusion or bullying
+- Contexts genuinely looking down on subordinates or service workers
+swap:
+  keep:
+  - 고개를 돌리며 쏘아붙이는 도도한 톤
+  - 귀족 말투로 '나가 있어!' 명령
+  change:
+  - '''세바스찬'' 자리의 친구 이름이나 별명'
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: 2초쯤, 썰렁한 드립 직후 정적 없이 바로 끼워 넣는다.
+  example:
+    situation: 단톡방에서 친구가 썰렁한 언어유희를 3연타로 날릴 때
+    text: 세바스찬, 나가 있어!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2003-03
+risk:
+  level: high
+  note: 방송 개그 코너 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 임혁필
+  - 김인석
+  works:
+  - 개그콘서트
+  situations:
+  - 아재개그
+  - 내쫓기
+  - 썰렁함
+  - 무시
+  - 장난
+  see:
+  - 금발 단발 가발
+  - 귀족 복장
+  - 도도한 표정
+  - 남자
+  topic:
+  - 코미디
+  - 예능
+  - 말투·대사
+  from:
+  - 개그콘서트
+  find:
+  - 임혁필 귀족 캐릭터
+  - 알프레도 나가 있어
+  - 금발 가발 개그맨 천한 것들
+  - 봉숭아학당 세바스찬
+  - 썰렁할 때 내쫓는 짤
+variants:
+- text: 내 개그 재미없으면 "나가 있어"
+  note: 경향신문 2003년 임혁필 인터뷰 기사 제목
+  src: https://www.khan.co.kr/article/200303111601161
+  text_en: If my jokes aren't funny, 'step outside'
+  note_en: 2003 Kyunghyang Shinmun interview headline with Lim Hyuk-pil
+- text: 이나영 세바스찬 나가있어!
+  note: 한국일보 — 배우 이나영의 〈봉숭아 학당〉 특별출연 기사 제목
+  src: https://www.koreatimes.com/article/147566
+  text_en: Lee Na-young tells Sebastian to step outside!
+  note_en: Korea Times headline on Lee Na-young's Gag Concert cameo

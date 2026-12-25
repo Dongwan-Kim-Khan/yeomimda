@@ -1,0 +1,127 @@
+id: just-do-it-shia
+name:
+  ko: JUST DO IT! (샤이아 라보프)
+  en: Shia LaBeouf "Just Do It"
+aliases:
+- 샤이아 라보프 저스트 두 잇
+- 샤이아 라보프 동기부여 스피치
+- 그냥 해버려 샤이아
+- 두잇 밈
+- JUST DO IT 그린스크린
+kind: scene
+origin:
+  region: global
+  source: 샤이아 라보프 '동기부여 스피치' 영상 (런던 예술대학 학생 프로젝트)
+  year: 2015
+  who: 샤이아 라보프
+  line: Just do it!
+  look: 초록 배경 앞에서 검은 티셔츠를 입은 남자가 팔을 휘두르며 카메라에 소리치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%83%A4%EC%9D%B4%EC%95%84%20%EB%9D%BC%EB%B3%B4%ED%94%84
+  src2: https://www.tenasia.co.kr/article/2015060716014
+fetch:
+  query:
+  - 샤이아 라보프 just do it
+  - just do it 샤이아 라보프 동기부여
+  urls:
+  - url: https://www.youtube.com/watch?v=ZXsQAXx_ao0
+    start: '0:05.7'
+    end: '0:07.8'
+    note: 초록 배경 앞에서 'Just do it'을 외치는 장면
+  local: null
+meaning: 망설이는 사람에게 '일단 해'라고 몰아붙이는 과장된 응원
+explain: 배우 샤이아 라보프가 런던 예술대학 학생들의 프로젝트로 찍은 동기부여 연설 영상에서 나온 말. 초록 배경이라 합성하기 쉬워 온갖 패러디가 쏟아졌다. 미루던 일을 억지로라도 시작하게 하거나
+  망설이는 친구를 부추길 때 쓴다.
+meaning_en: An over-the-top pep talk from a green-screen speech by Shia LaBeouf, used to push someone to stop hesitating
+  and just act.
+emotion:
+- 응원
+- 재촉
+- 과장
+- 웃김
+use_when:
+- 미뤄 둔 과제를 오늘 밤에 시작하기로 마음먹었을 때
+- 고백할지 말지 한 달째 고민하는 친구에게
+- 헬스장 등록만 하고 한 번도 안 갔을 때
+- 동아리 면접 신청 버튼 앞에서 망설일 때
+use_when_en:
+- When you finally decide to start the assignment you've been putting off
+- To a friend who has been wondering for a month whether to confess
+- When you signed up for the gym but never went
+- When you hover over the club interview sign-up button
+avoid:
+- 진짜 위험한 일을 부추기는 글
+- 우울하거나 힘들어하는 사람을 향한 진지한 위로 자리
+- 광고·공모전에 원본 영상 그대로 쓰기
+avoid_en:
+- Posts egging someone on to do something truly dangerous
+- Serious comfort for someone who is struggling
+- Using the original clip as is in ads or contests
+swap:
+  keep:
+  - 카메라를 향해 몰아붙이는 몸짓
+  - 두 번 끊어 치는 'Just do it'
+  change:
+  - 부추기는 일
+edit:
+  layout: hero
+  sec: 2.0
+  audio: original
+  note: 2초쯤, 원래 소리 그대로. 앞에 망설이는 장면을 1~2초 먼저 보여 준다.
+  example:
+    situation: 내일부터 하려던 과제를 아직도 안 열었을 때
+    text: JUST DO IT!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 원본 영상은 제작자들에게 권리가 있어서 광고에 쓰면 문제가 될 수 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 샤이아 라보프
+  works:
+  - 샤이아 라보프 동기부여 스피치
+  situations:
+  - 재촉
+  - 응원
+  - 미루기
+  - 결심
+  see:
+  - 초록 배경
+  - 검은 티셔츠
+  - 남자
+  - 팔 벌림
+  topic:
+  - 유튜버·스트리머
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 샤이아 라보프
+  find:
+  - 초록 배경 남자 저스트 두잇
+  - 동기부여 외치는 남자
+  - 그냥 해버려 짤
+  - 샤이아 라보프 팔 벌리는 영상
+  - 망설일 때 쓰는 짤
+variants:
+- text: '배트맨: 두잇 / 스타워즈: 두잇'
+  note: 영화 장면에 샤이아를 합성한 패러디 (2015년 텐아시아 기사)
+  src: https://www.tenasia.co.kr/article/2015060716014
+  text_en: 'Batman: Do It / Star Wars: Do It'
+  note_en: Parodies that composite him into movie scenes (2015 news article)
+  use: false
+- text: 굽네치킨 광고 패러디
+  note: 2017년 광고에서 이 영상을 패러디
+  src: https://namu.wiki/w/%EC%83%A4%EC%9D%B4%EC%95%84%20%EB%9D%BC%EB%B3%B4%ED%94%84
+  text_en: Goobne Chicken ad parody
+  note_en: A 2017 Korean ad parodied the video
+  use: false

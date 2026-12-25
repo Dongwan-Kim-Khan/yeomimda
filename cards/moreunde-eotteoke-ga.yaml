@@ -1,0 +1,142 @@
+id: moreunde-eotteoke-ga
+name:
+  ko: 모르는데 어떻게 가요... (프로불참러)
+  en: I don't even know them, how can I go
+aliases:
+- 프로불참러
+- 프로참석러
+- 조세호 불참 드립
+- 안재욱 결혼식 불참
+kind: scene
+origin:
+  region: kr
+  source: 세바퀴 (MBC)
+  year: 2015
+  who: 조세호 / 김흥국
+  line: '김흥국: 너 이번에... 너 그 안재욱 결혼 때 왜 안 왔어? 조세호: 누구요? ... 모르는데 어떻게 가요...'
+  look: 조세호의 억울하고 어이없는 표정. 2016년 재조명
+  verified: checked
+  src: https://namu.wiki/w/%ED%94%84%EB%A1%9C%EB%B6%88%EC%B0%B8%EB%9F%AC
+fetch:
+  query:
+  - 프로불참러 조세호
+  - 모르는데 어떻게 가요 세바퀴
+  urls:
+  - url: https://www.youtube.com/watch?v=2-Oy54YO0-Q
+    start: 0.3
+    end: 11.0
+    note: '47초 클립(세바퀴/무한도전 조세호). 자막: 0.3s "너 안재욱 결혼 때", 4.4~9s "모르는데 어떻게 가"'
+  local: null
+meaning: 모르는 일로 추궁받을 때의 억울한 대꾸
+explain: 2015년 MBC 「세바퀴」에서 김흥국이 안재욱 결혼식에 왜 안 왔냐고 다짜고짜 묻자 조세호가 억울해하며 한 말이다. '프로불참러'라는 별명도 여기서 나왔다. 들은 적 없는 일로 타박받을
+  때 쓴다.
+meaning_en: '''I didn''t know, how could I go?'' — a wronged comeback to a baffling accusation'
+emotion:
+- 억울
+- 어이없음
+use_when:
+- 초대받은 적 없는 모임에 왜 안 왔냐고 물을 때
+- 공지를 못 받았는데 결석했다고 혼날 때
+- 들은 적 없는 마감을 왜 어겼냐고 따질 때
+- 단톡방에 나만 빠진 줄 모르고 다들 서운해할 때
+use_when_en:
+- When asked why you skipped a party you weren't invited to
+- When scolded for missing a class notice you never got
+- When blamed for a deadline nobody told you about
+- When friends are hurt but you weren't even in the chat
+avoid:
+- 실제 억울한 일을 겪는 사람을 놀리는 쪽으로 쓰기
+- 방송 영상을 길게 쓰기(저작권)
+- 실존 연예인 조롱처럼 보이게 쓰기
+avoid_en:
+- Using it to tease someone who is really being treated unfairly
+- Using the broadcast footage at length (copyright)
+- Using it so it looks like mocking the real celebrity
+swap:
+  keep:
+  - 억울해서 되묻는 말투와 표정
+  change:
+  - 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 황당한 지적 컷 직후 억울한 표정과 '모르는데 어떻게 가요' 대사를 원음으로 짧게 인용한다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 방송 영상과 자막의 저작권은 방송사에 있어요. 쓰더라도 짧게만 인용하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 조세호
+  - 김흥국
+  - 안재욱
+  - 최현주
+  - 유재석
+  - 최보필 PD
+  - 이말년
+  - 임요환
+  - 김가연
+  works:
+  - 세바퀴(2015-06 방영)
+  - 런닝맨(프로참석러 자막)
+  - 냄비받침(2017-07 세 사람 만남)
+  - 월드 오브 워크래프트 업적 '독 들었는데 어떻게 더 먹어요'
+  situations:
+  - 억울함
+  - 불참
+  - 경조사
+  - 뜬금없는 지적
+  - 모르는 사람 일
+  - 선배 타박
+  - 초대 못 받음
+  see:
+  - 억울한 얼굴
+  - 결혼식
+  topic:
+  - 예능
+  - 표정 짤
+  - 코미디
+  from:
+  - 세바퀴
+  - 런닝맨
+  find:
+  - 억울한 표정
+  - 결혼식 불참
+  - 어이없는 지적
+  - 누구요 하는 표정
+  - 뜬금없는 추궁
+  - 불참러
+  - 모르는 일인데
+  - 예능 억울 짤
+variants:
+- text: 조세호 우리 언니 결혼식도 안 왔다
+  note: 존재조차 모를 상황에 '조세호가 안 와준다'고 드립치는 유행
+  src: https://namu.wiki/w/%ED%94%84%EB%A1%9C%EB%B6%88%EC%B0%B8%EB%9F%AC
+  best: true
+  text_en: Jo Se-ho didn't come to my sister's wedding either
+  note_en: Trend of joking 'Jo Se-ho didn't come' about anything
+- text: 골드 승격전인데 안 오더라 / 우리 학교 점심 메뉴도 모르더라 / 자기 부모님 결혼식도 안 갔다더라
+  note: 같은 때 돌던 변형들
+  src: https://namu.wiki/w/%ED%94%84%EB%A1%9C%EB%B6%88%EC%B0%B8%EB%9F%AC
+  text_en: Didn't come to my Gold promo match / doesn't know our school lunch menu / skipped his own parents' wedding
+  note_en: Variants of the same trend
+- text: 오히려 제가 가면 실례가 아닌가요?
+  note: 방송 직후 조세호가 덧붙인 대사
+  src: https://namu.wiki/w/%ED%94%84%EB%A1%9C%EB%B6%88%EC%B0%B8%EB%9F%AC
+  use: false
+- text: 섭외가 안 왔는데 어떻게 가요? / 아는데 어떻게 안 가요
+  note: 런닝맨 2022-08-07 자막, 팀 K리그 vs 토트넘 경기 하프타임 '프로참석러' 장면 변형
+  src: https://namu.wiki/w/%ED%94%84%EB%A1%9C%EB%B6%88%EC%B0%B8%EB%9F%AC
+  text_en: I wasn't invited, how can I go? / I know them, how can I not go
+  note_en: Running Man caption, 'pro attendee' variant

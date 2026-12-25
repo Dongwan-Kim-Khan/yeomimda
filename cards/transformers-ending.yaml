@@ -1,0 +1,117 @@
+id: transformers-ending
+name:
+  ko: 트랜스포머 엔딩
+  en: Transformers Ending (What I've Done)
+aliases:
+- But it came out in 2007
+- 트랜스포머 What I've Done
+- 2007년 영화 엔딩
+kind: scene
+origin:
+  region: global
+  source: 트랜스포머 (영화) · 린킨 파크 〈What I've Done〉
+  year: 2007
+  who: 옵티머스 프라임 · 린킨 파크
+  line: null
+  look: 마지막 장면 직후 피아노 전주가 터지며 2007년식 영화 엔딩 크레딧으로 넘어가는 연출
+  verified: web
+  src: https://namu.wiki/w/What%20I've%20Done
+  src2: https://knowyourmeme.com/memes/but-it-came-out-in-2007-directed-by-michael-bay
+fetch:
+  query:
+  - Transformers 2007 ending What I've Done
+  - 트랜스포머 엔딩 린킨파크
+  urls: []
+  local: null
+meaning: 어떤 결말이든 2007년 블록버스터처럼 웅장하게 끊는 엔딩
+explain: 2007년 영화 〈트랜스포머〉 결말에서 옵티머스 프라임의 내레이션이 끝난 직후 린킨 파크의 〈What I've Done〉이 흐르며 엔딩 크레딧으로 이어진다. 2022년 8월 트위터 등지에서
+  다른 영화 결말에 이 곡을 붙여 '2007년에 나왔다면' 식으로 올리는 영상이 유행했다. 별것 아닌 사건을 대작 결말처럼 거창하게 닫을 때 쓴다.
+meaning_en: Based on the 2007 Transformers ending with Linkin Park's 'What I've Done', popularized in August 2022
+  via 'X but it came out in 2007' credit parodies.
+emotion:
+- 웅장함
+- 과장
+- 추억
+use_when:
+- 조별과제 발표가 어쨌든 끝났을 때 거창한 영화 엔딩처럼 끊을 때
+- 게임에서 팀이 아슬아슬하게 이긴 마지막 1초를 마무리할 때
+- 아침에 늦잠 자서 지각 확정된 순간을 대참사 엔딩처럼 편집할 때
+- 옛날 감성 2000년대 액션 영화 분위기를 장난으로 흉내 낼 때
+use_when_en:
+- When capping off a barely-finished group presentation like a blockbuster finale
+- When ending a clutch last-second game victory clip
+- When cutting abruptly right as you realize you overslept
+- When jokingly recreating 2000s action-movie ending vibes
+avoid:
+- 실제 재난이나 사고 피해가 담긴 영상
+- 상업 콘텐츠에 원곡 음원이나 영화 엔딩 화면을 허가 없이 쓰기
+avoid_en:
+- Clips depicting real disasters or victims
+- Using the song or film credits in commercial content without licensing
+swap:
+  keep:
+  - 결정적 순간 직후 바로 암전
+  - 박자에 맞춰 뜨는 타이틀·크레딧
+  change:
+  - 엔딩 앞에 붙는 영상과 작품명
+  - 2007년식 과장된 자막 문구
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 클라이맥스 직전 2~3초에 피아노 전주를 먼저 깔고, 암전 타이밍을 보컬 첫 소절에 맞춘다.
+  example:
+    situation: 시험지 마지막 장을 뒤집어 보니 뒤에도 문제가 4개 더 있었을 때
+    text: (암전 후 What I've Done 전주 + 크레딧)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2022-08
+risk:
+  level: high
+  note: 영화 장면과 린킨 파크 음원이 들어가 있어 저작권은 배급사와 음반사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 옵티머스 프라임
+  - 린킨 파크
+  - 마이클 베이
+  works:
+  - 트랜스포머
+  - What I've Done
+  situations:
+  - 엔딩
+  - 대참사
+  - 과장
+  - 추억
+  see:
+  - 로봇
+  - 엔딩 크레딧
+  - 검은 화면
+  - 노을
+  topic:
+  - 영화
+  - 노래
+  - 영어권 밈
+  - 효과음
+  from:
+  - 트랜스포머
+  - What I've Done
+  find:
+  - 2007년 영화 엔딩 패러디
+  - 옵티머스 프라임 연설 뒤 노래
+  - 린킨 파크 엔딩 크레딧 밈
+  - What I've Done 엔딩 편집
+variants:
+- text: X but it came out in 2007
+  note: 2022년 트위터 등에서 퍼진 영화 엔딩 패러디 제목 틀
+  src: https://knowyourmeme.com/memes/but-it-came-out-in-2007-directed-by-michael-bay
+  text_en: X but it came out in 2007
+  note_en: Title template used for 2022 movie-ending parody edits on Twitter

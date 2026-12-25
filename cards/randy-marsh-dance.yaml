@@ -1,0 +1,112 @@
+id: randy-marsh-dance
+name:
+  ko: 랜디 마쉬 댄스
+  en: Randy Marsh Dance
+aliases:
+- Randy Marsh Dance
+- Randy Dance
+- 랜디 댄스
+- 사우스 파크 랜디 춤
+kind: scene
+origin:
+  region: global
+  source: 사우스 파크 시즌 10 1화 〈The Return of Chef〉 (2006)
+  year: 2006
+  who: 랜디 마쉬
+  line: null
+  look: 술집 문을 나서며 혼자 우스꽝스러운 스텝으로 춤추며 이동하는 랜디 마쉬
+  verified: checked
+  src: https://namu.wiki/w/%EB%9E%9C%EB%94%94%20%EB%A7%88%EC%89%AC
+  src2: https://knowyourmeme.com/memes/randy-marsh-dance
+fetch:
+  query:
+  - Randy Marsh Dance
+  - SumiiTheSomething Randy Dance
+  - 사우스 파크 랜디 마쉬 댄스
+  urls:
+  - url: https://www.youtube.com/watch?v=2mfDf195lq4
+    start: '0:00.0'
+    end: '0:06.0'
+    note: 술집 문 앞에서 랜디가 우스꽝스러운 스텝으로 춤추는 반복 편집(유행을 일으킨 영상)
+  local: null
+meaning: 신난 듯 어설픈 스텝을 중독적인 비트에 맞춰 반복하는 댄스 밈
+explain: 미국 애니 〈사우스 파크〉 시즌 10 1화에서 셰프가 돌아왔다는 말에 바 밖으로 나가며 랜디 마쉬가 춘 짧은 춤이다. 2026년 11월 유튜버 SumiiTheSomething이 자작 음악과
+  함께 반복 편집을 올려 유행했고, Joyful 리믹스와 다른 캐릭터로 바꿔 그린 영상이 이어졌다. 별일 없는데 기분 좋게 자리를 뜨거나 신난 발걸음을 과장할 때 쓴다.
+meaning_en: A looping clip of Randy Marsh doing a goofy dance out of a bar in South Park, revived in late 2026 with
+  a custom beat and character-swap animations.
+emotion:
+- 신남
+- 엉뚱
+- 중독
+use_when:
+- 수업이나 회의가 예정보다 20분 일찍 끝나 문을 나설 때
+- 퇴근 버튼 누르자마자 가벼운 발걸음으로 지하철역을 향할 때
+- 좋아하는 게임 캐릭터나 자캐로 똑같은 춤 패러디를 만들 때
+- 주말 전날 밤 아무 이유 없이 텐션이 올라갈 때
+use_when_en:
+- When a class or meeting ends 20 minutes early and you walk right out
+- When you clock out and glide happily toward the subway
+- When animating a favorite game character or OC doing the exact steps
+- When Friday-night energy hits for no particular reason
+avoid:
+- 방송·음원 저작권이 민감한 상업 광고
+- 심각하거나 무거운 사과·공지 영상
+avoid_en:
+- Commercial ads with strict TV and music licensing rules
+- Serious apologies or somber announcements
+swap:
+  keep:
+  - 어설프고 흥겨운 옆걸음 스텝 반복
+  change:
+  - 춤추는 캐릭터나 신난 이유
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 반복되는 2초 안팎의 춤 동작을 비트에 맞춰 2~3번 루프하고 위에 상황 한 줄을 얹는다.
+  example:
+    situation: 팀플 발표가 생각보다 무난히 끝난 뒤 강의실을 나갈 때
+    text: 지금 내 발걸음
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: high
+  note: 애니메이션 장면과 개인 제작 음악·리믹스가 합쳐진 밈이라 그대로 쓰면 저작권에 걸릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 랜디 마쉬
+  - SumiiTheSomething
+  - Joyful
+  works:
+  - 사우스 파크
+  situations:
+  - 퇴근
+  - 신남
+  - 캐릭터 패러디
+  - 루프 댄스
+  see:
+  - 콧수염 남자
+  - 술집 문
+  - 옆걸음 춤
+  topic:
+  - 애니·만화
+  - 영어권 밈
+  - 춤
+  - 캐릭터
+  from:
+  - 사우스 파크
+  - 유튜브
+  find:
+  - 랜디 춤 반복 영상
+  - 사우스 파크 술집 나가는 춤
+  - 2026년 연말 댄스 밈
+  - Randy Dance FULL

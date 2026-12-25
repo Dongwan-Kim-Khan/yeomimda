@@ -1,0 +1,111 @@
+id: noraebang-100
+name:
+  ko: 노래방 100점 멘트
+  en: Karaoke 100 points
+aliases:
+- 100점
+- 아주 칭찬해
+- 가수 하셔야겠는데요
+kind: line
+origin:
+  region: kr
+  source: 노래방 기계(TJ) 100점 화면
+  year: null
+  who: 노래방 기계
+  line: 환상적인 노래실력 / 아~주 칭찬해
+  look: 노래방 점수 화면 + 기계 목소리
+  verified: checked
+fetch:
+  query:
+  - TJ 노래방 100점
+  urls: []
+  local: null
+meaning: 뭘 해도 기계가 과하게 칭찬해 주는 순간
+explain: 노래방 기계(TJ)의 100점 화면에서 나오는 '환상적인 노래실력', '아~주 칭찬해' 같은 칭찬 멘트. 별것 아닌 일에 과하게 칭찬받을 때 쓴다.
+meaning_en: The karaoke machine's '100 points' fanfare — over-the-top praise no matter what you did.
+emotion:
+- 뿌듯
+- 과한 칭찬
+use_when:
+- 뭔가 해냈을 때 결과 화면
+- 시험·공부를 노래방에 빗댈 때
+- 별것 아닌 일을 해냈는데 과하게 칭찬받을 때
+- 설거지만 했는데 가족이 대단하다고 호들갑일 때
+- 알람 맞춰 일어난 날 스스로에게 만점을 줄 때
+use_when_en:
+- Result screen when you pull something off
+- Comparing studying or exams to karaoke
+- When you get over-praised for something trivial
+- When you just washed dishes and family praises you lavishly
+- When you give yourself full marks for waking up to the alarm
+avoid:
+- 실제 점수가 낮은 결과를 비꼬는 뜻이 아닌데 낙차 없이 쓰기
+avoid_en:
+- Using it with no contrast when you don't mean to tease a low score
+swap:
+  keep:
+  - '''와우!'' + 칭찬 말투'
+  change:
+  - 칭찬 대상 낱말 하나
+edit:
+  layout: full
+  sec: 2.5
+  audio: tts_ok
+  note: 사람들이 기억하는 말이 기준(국민적 공감대). 원문 확인은 생김새·순서용.
+  example:
+    situation: 설거지 끝낸 룸메
+    text: 환상적인 설거지 실력
+    situation_en: A roommate who finished the dishes
+    text_en: Fantastic dishwashing skills
+tts:
+  ok: true
+  read: 와우! (쉼) 교수 하셔야겠는데요? — 기계처럼 밝고 또박또박
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people: []
+  works:
+  - TJ미디어 노래방 기계
+  situations:
+  - 노래방
+  - 100점
+  - 칭찬
+  - 점수
+  - 자랑
+  - 회식
+  - 애창곡
+  see:
+  - 노래방
+  - 마이크
+  - 점수 화면
+  topic:
+  - 노래
+  - 효과음
+  from:
+  - TJ미디어
+  find:
+  - 노래방 점수
+  - 100점 나왔을 때
+  - 기계가 칭찬
+  - 노래 잘 부름
+  - 가수 하세요
+  - 노래방 기계 목소리
+  - 점수 화면
+  - 과한 칭찬
+variants:
+- text: “환상적인 노래 실력, 아주 칭찬해!”
+  note: '아카라이브 트릭컬 RE:VIVE 채널 창작글: 노래방 100점 멘트로 그대로 쓴 커뮤니티 글'
+  src: https://arca.live/b/trickcal/175236708
+  best: true
+  text_en: '"Fantastic singing skills, very well done!"'
+  note_en: Arca Live game channel fan post quoting the 100-point line

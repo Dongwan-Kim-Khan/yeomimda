@@ -1,0 +1,124 @@
+id: nopnop-andwaen
+name:
+  ko: 놉놉. 안됀는것은안돼는것.
+  en: Nope nope, no means no (glasses cat)
+aliases:
+- 놉놉 고양이
+- 안됀는것은안돼는것
+kind: image
+origin:
+  region: kr
+  source: 커뮤니티·SNS에서 퍼진 안경 쓴 고양이에 손가락을 합성한 짤(중국 SNS에도 비슷한 안경 고양이+손 모양 합성이 있음)
+  year: 2025
+  who: 고양이(처음 올린 사람은 알려지지 않음)
+  line: 놉놉. 안됀는것은안돼는것.
+  look: 귀여운 고양이(또는 최애) 사진에 안경과 검지손가락을 합성하고, 일부러 맞춤법을 틀려 쓴 단호한 훈계. '(네 눈앞에 검지손가락을 가져다 대며)' 같은 괄호 지문도 붙는다.
+  verified: web
+  src: https://maily.so/trendaword/posts/1gz276wdr3q
+  src2: https://gogumafarm.kr/%ea%b7%80%ed%95%98%ea%b2%8c-%ec%9e%90%eb%9e%80-%eb%82%b4%ea%b0%80-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88%ec%9d%80-%ec%95%8c%ec%95%84%ec%95%bc-%ed%95%98%ec%a7%80-%ec%95%8a%ec%9d%84%ea%b9%8c-202/
+fetch:
+  query:
+  - 놉놉 안됀는것은안돼는것
+  - 놉놉 고양이 짤
+  urls: []
+  local: null
+template:
+  url: https://i.pinimg.com/originals/54/fd/c6/54fdc6126806ae2e9e8b6585e3e6fb30.jpg
+  page: https://maily.so/trendaword/posts/1gz276wdr3q
+  file: cache/_templates/nopnop-andwaen.jpg
+  size:
+  - 810
+  - 797
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 안경+노란 검지손가락 합성된 핑크 고양이 원본 짤(글자 없음). 확인 완료.
+meaning: 안 된다고 귀엽고 단호하게 말리는 짤
+explain: 안경 쓴 고양이에 검지손가락을 합성하고 일부러 맞춤법을 틀려 적은 짤로 2025년 9월 무렵 퍼졌다. 초등학생처럼 따박따박 훈계하는 말투가 핵심이다. 하면 안 되는 일을 귀엽게 막을 때
+  쓴다.
+meaning_en: '''Nope nope, no means no'' (misspelled on purpose): a glasses-cat meme that firmly but cutely says
+  no'
+emotion:
+- 단호
+- 귀여움
+- 거절
+use_when:
+- 친구가 시험 전날 게임 한 판만 하자고 할 때
+- 자정에 라면 물을 올리는 동생을 말릴 때
+- 퇴근 직전에 새 일을 들고 오는 동료를 막을 때
+- 월급 전날 장바구니 결제 버튼에 손이 갈 때
+use_when_en:
+- When a friend suggests one quick game before the exam
+- When you stop your sibling boiling noodle water at midnight
+- When a coworker brings new work right before you leave
+- When your finger drifts to the checkout button before payday
+avoid: []
+swap:
+  keep:
+  - 틀린 맞춤법 '안됀는것은안돼는것'
+  - 안경+손가락 합성
+  change:
+  - 앞 질문('퇴근?', '자체휴강?')
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: null
+  example:
+    situation: 퇴근하려는데 붙잡혔을 때
+    text: 퇴근? 놉놉. 안됀는것은안돼는것.
+    situation_en: Stopped on the way out of work
+    text_en: Leaving work? Nope nope. No means no. (misspelled on purpose)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-09
+risk:
+  level: mid
+  note: 원본 고양이 사진의 출처가 분명하지 않아요. 내 반려동물이나 직접 그린 캐릭터로 만드세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 거절
+  - 금지
+  - 단호
+  - 귀여움
+  - 훈계
+  see:
+  - 고양이
+  - 안경
+  - 손가락
+  - 동물
+  topic:
+  - 동물
+  - 말투·대사
+  find:
+  - 안경 쓴 고양이
+  - 손가락 흔드는 고양이
+  - 단호한 거절
+  - 안 된다고 말하는 고양이
+  - 맞춤법 틀린 글
+  - 훈계하는 고양이
+  - 귀여운 거절
+  - 초등학생 말투
+variants:
+- text: 놉놉. 제보안한는것은안돼는것.
+  note: '뉴스레터 트렌드어워드: 짤 원본을 제보해 달라며 에디터가 이 짤 말투로 바꿔 씀'
+  src: https://maily.so/trendaword/posts/1gz276wdr3q
+  best: true
+  text_en: Nope nope. Not sending in tips is not okay. (misspelled on purpose)
+  note_en: Trend A Word editor asking readers for the original image
+- text: 음주운전? 놉놉 안됀는것은안돼는것
+  note: 공공 메시지 활용 사례
+  src: https://gogumafarm.kr/%ea%b7%80%ed%95%98%ea%b2%8c-%ec%9e%90%eb%9e%80-%eb%82%b4%ea%b0%80-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88%ec%9d%80-%ec%95%8c%ec%95%84%ec%95%bc-%ed%95%98%ec%a7%80-%ec%95%8a%ec%9d%84%ea%b9%8c-202/
+  text_en: Drunk driving? 놉놉 안됀는것은안돼는것 (nope nope, no means no)
+  note_en: Used in a public-service message

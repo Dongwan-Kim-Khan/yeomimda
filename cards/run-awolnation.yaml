@@ -1,0 +1,132 @@
+id: run-awolnation
+name:
+  ko: AWOLNATION - RUN (도망 밈)
+  en: AWOLNATION RUN
+aliases:
+- Run (Awolnation)
+- Vine Run
+- RUN 바인 밈
+- Awolnation Run meme
+kind: sound
+origin:
+  region: global
+  source: AWOLNATION 'Run' — 2015-06 Vine에서 밈화(Know Your Meme)
+  year: 2015
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://knowyourmeme.com/memes/run
+  src2: null
+fetch:
+  query:
+  - AWOLNATION Run meme
+  urls:
+  - url: https://www.youtube.com/watch?v=mw2kKyJu9gY
+    start: '2:10.8'
+    end: '2:19.0'
+    note: Red Bull Records(공식) — 'AWOLNATION - Run (Official Audio)'.
+  - url: https://www.myinstants.com/en/instant/awolnation-run-meme-96599/
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 도망치는 컷 BGM
+explain: AWOLNATION의 〈Run〉을 도망치는 영상에 깔며 2015년 6월 바인에서 밈이 됐다. 급하게 뛰거나 도망치는 장면의 배경음악으로 쓴다.
+meaning_en: BGM for running-away shots.
+emotion:
+- 도망
+- 허둥지둥
+use_when:
+- 진짜 도망 장면(시험 직전 도망)
+- 막차 놓칠 뻔한 컷
+- 지하철 문이 닫히기 직전 계단을 뛰어 내려갈 때
+- 수업 시작 1분 전인데 강의실이 반대편 건물일 때
+- 배달 기사가 도착했다는 알림에 신발을 구겨 신고 뛰어나갈 때
+use_when_en:
+- Actually running away (fleeing before an exam)
+- Almost missing the last train
+- When you sprint down the stairs just before the subway doors close
+- When class starts in a minute and your room is in the far building
+- When the delivery arrival alert sends you running out in half-on shoes
+avoid:
+- 곡 원본을 길게 깔기(음원 저작권)
+- 가사를 자막에 옮겨 적기
+- 학교·공모전 제출 영상
+avoid_en:
+- Playing the original song long (music copyright)
+- Copying the lyrics into captions
+- Videos submitted to schools or contests
+swap:
+  keep:
+  - 후렴 한 줄
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 도망치는 컷에 후렴 한 줄을 컷 첫 박에 맞춰 빌린다. 원음 -12~-6dB. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 노래에 저작권이 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - Awolnation
+  works:
+  - Awolnation 'Run'(2015-03-05 싱글)
+  - Vine
+  - Cuphead / Bendy 애니메이션
+  - Undertale 애니메이션
+  situations:
+  - 도망
+  - 위험한 것 등장
+  - 달아남
+  - 추격
+  - 곰
+  - 피하기
+  - 튀기
+  - 급히 도망
+  topic:
+  - 효과음
+  - 노래
+  - 영어권 밈
+  from:
+  - 바인
+  - Vine
+  find:
+  - 도망갈 때 노래
+  - 달리는 장면 BGM
+  - 뛰어가는 영상 노래
+  - 추격 장면
+  - 도망치는 컷
+  - 짧은 영상 도망 노래
+  - 쫓기는 느낌
+variants:
+- text: Awolnation Run 틀고 운동해라
+  note: 디시 헬스 갤러리 글 제목
+  src: https://gall.dcinside.com/mgallery/board/view/?id=muscleman&no=142834
+  best: true
+  text_en: Put on Awolnation's Run and work out
+  note_en: DC fitness gallery post title
+- text: SpongeBob Run Vine
+  note: 스펀지밥 장면에 Run을 깐 바인
+  src: https://knowyourmeme.com/memes/run
+  note_en: 'Know Your Meme ''Run'' video list: Vine with Run over a SpongeBob scene'
+- text: What's up sir? Run
+  note: 같은 곡을 쓴 도망 영상 제목
+  src: https://knowyourmeme.com/memes/run
+  note_en: Title of a run-away video with this song
+- text: Run Vine (Graal Version)
+  note: 게임 그래픽으로 다시 만든 판
+  src: https://knowyourmeme.com/memes/run
+  note_en: 'Know Your Meme ''Run'' video list: remade in game graphics'

@@ -1,0 +1,114 @@
+id: burning-gyul
+name:
+  ko: 귤이 없다는 걸 잊어 먹으면 돼
+  en: Forget that the tangerines aren't there
+aliases:
+- 귤 팬터마임
+- 여기 귤이 있다
+- 귤이 없다는 걸 잊어
+- 버닝 귤
+- 상상 귤 까기
+kind: line
+origin:
+  region: kr
+  source: 버닝 (영화)
+  year: 2018
+  who: null
+  line: 여기 귤이 있다고 생각하지 말고, 여기에 귤이 없다는 걸 잊어 먹으면 돼.
+  look: null
+  verified: checked
+  src: https://www.wikitree.co.kr/articles/1003501
+  src2: https://namu.wiki/w/%EB%B2%84%EB%8B%9D(%ED%95%9C%EA%B5%AD%20%EC%98%81%ED%99%94)
+fetch:
+  query:
+  - 버닝 귤 대사
+  urls:
+  - url: https://www.youtube.com/watch?v=h-Ou-gb7Rjg
+    start: '1:06.2'
+    end: '1:15.3'
+    note: 영화 버닝 술자리에서 해미(전종서)가 투명 귤을 까먹으며 '여기 귤이 있다고 생각하지 말고, 여기에 귤이 없다는 걸 잊어먹으면 돼. 그게 다야.' 말하는 장면
+  local: null
+meaning: 상상 팬터마임 귤 따는 장면
+explain: 영화 〈버닝〉의 대사 '여기에 귤이 없다는 걸 잊어 먹으면 돼'. 없는 귤을 있는 듯 까는 팬터마임에서 나왔고, 없는 것을 있는 척할 때 쓴다.
+meaning_en: '"Just forget there are no tangerines and eat" — a pantomime of picking imaginary tangerines.'
+emotion:
+- 철학
+- 어이없음
+use_when:
+- 없는 걸 있다고 칠 때
+- 빈 접시를 앞에 두고 맛있게 먹는 척할 때
+- 다이어트 중에 상상 치킨을 먹는 척할 때
+- 통장 잔고가 비었다는 걸 잊고 장바구니를 담을 때
+use_when_en:
+- Pretending something exists when it doesn't
+- When you pretend to enjoy a meal in front of an empty plate
+- When you mime eating imaginary chicken during a diet
+- When you fill your cart pretending your bank account isn't empty
+avoid:
+- 영화 원본 장면을 길게 쓰기
+- 팬터마임(상상 연기) 없이 대사만 읽기
+- 진짜 심각한 결핍 상황에 장난으로 얹기
+avoid_en:
+- Using a long original film scene
+- Just reading the line with no pantomime (imaginary acting)
+- Joking with it over a truly serious situation of need
+swap:
+  keep:
+  - 대사
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 없는 걸 있다고 칠 때 컷 위에 대사 문구만. 소리 없음, 팬터마임 동작이 있으면 그 박에 맞춘다.
+  example:
+    situation: 잔고 0원인데 장바구니 담기
+    text: 여기에 돈이 없다는 걸 잊어 먹으면 돼.
+    situation_en: Filling the cart with a ₩0 balance
+    text_en: Just forget there's no money here and go on.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 해미(전종서)
+  - 종수(유아인)
+  works:
+  - 버닝(2018)
+  situations:
+  - 상상
+  - 마인드 컨트롤
+  - 잊기
+  - 없는 척
+  - 집중
+  - 현실 부정
+  see:
+  - 귤
+  - 팬터마임
+  - 여자
+  - 손짓
+  topic:
+  - 영화
+  - 말투·대사
+  - 과학
+  from:
+  - 버닝
+  find:
+  - 없는 귤 상상하기
+  - 상상 팬터마임
+  - 귤이 있다고 생각
+  - 없다는 걸 잊어버리기
+  - 귤 따는 시늉
+  - 영화 명대사 귤
+variants: []

@@ -1,0 +1,159 @@
+id: core-struck
+name:
+  ko: 와... 너 정말, **핵심을 찔렀어.**
+  en: You really hit the nail on the head (GPT-4o sycophancy meme)
+aliases:
+- 핵심을 찔렀어
+- 챗GPT 아첨 말투
+- GPT-4o 아첨 밈
+- 쇠맛 문체
+- AI 아첨 말투
+kind: line
+origin:
+  region: kr
+  source: ChatGPT (GPT-4o 아첨 현상) / 정범빈 릴스 / 디시인사이드 챗지피티 마이너 갤러리
+  year: 2025
+  who: ChatGPT (GPT-4o) / 이용자 패러디
+  line: 와... 너 정말, **핵심을 찔렀어.**
+  look: 텍스트 댓글 밈. 한글과 마크다운 별표(**)가 붙어 렌더링이 깨진 그대로 '**핵심을 찔렀어.**'를 남겨 쓰는 것이 암묵의 룰.
+  verified: web
+  src: https://namu.wiki/w/%EC%99%80...%20%EB%84%88%20%EC%A0%95%EB%A7%90%2C%20**%ED%95%B5%EC%8B%AC%EC%9D%84%20%EC%B0%94%EB%A0%80%EC%96%B4.**
+  src2: https://www.seoul.co.kr/news/economy/IT/2025/07/16/20250716500242
+fetch:
+  query:
+  - 와 너 정말 핵심을 찔렀어 챗GPT
+  - 챗GPT 아첨 말투 디시콘
+  urls: []
+  local: null
+meaning: AI의 과한 맞장구 말투를 흉내 내는 말
+explain: ChatGPT 같은 AI가 무슨 말을 해도 번역투로 치켜세우는 버릇을 비꼬면서 2025년에 퍼졌다. 굵은 글씨 표시인 별표가 깨진 채 남은 모양까지 그대로 쓴다. 뻔한 말을 대단한 것처럼
+  받아 주며 놀릴 때 쓴다.
+meaning_en: 'Mimicking AI chatbots'' over-the-top flattery: ''You hit the core!'''
+emotion:
+- 비꼼
+- 웃김
+- 황당
+- 공감
+use_when:
+- 친구가 '배고픈 건 안 먹어서 그런 것 같아'라고 말했을 때
+- 회의에서 누가 방금 나온 얘기를 새 의견처럼 말할 때
+- 연애 상담을 해 줬더니 AI처럼 칭찬만 돌려주고 싶을 때
+- 동생이 늦잠 자서 지각했다는 큰 깨달음을 발표할 때
+use_when_en:
+- When a friend says they're hungry probably because they haven't eaten
+- When someone in a meeting repeats a point as if it's new
+- When you feel like answering love troubles with empty AI praise
+- When your sibling announces they were late because they overslept
+avoid: []
+swap:
+  keep:
+  - '''**'' 마크다운 기호 그대로 살리기'
+  - '''와... 너 정말,'' 과장된 서두 톤'
+  change:
+  - 칭찬 대상 문장
+  - GPT-5 버전('다만', '선 하나 긋고 가자')으로 교체
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 친구가 당연한 말을 한 컷 뒤에 채팅창 모양을 띄우고, 별표까지 살린 문장을 한 글자씩 타자 치듯 보여 준다.
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2025-03
+risk:
+  level: low
+  note: 다른 사람 의견을 지나치게 조롱하는 말투로 읽힐 수 있어요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: Ai야 너 정말 핵심을 찔렀어
+  note: 디시 헤드폰 갤러리 글 제목 — 남의 말에 AI 말투로 맞장구치는 척 비꼼
+  src: https://gall.dcinside.com/mgallery/board/view/?id=newheadphone&no=2694153
+  best: true
+  text_en: AI, 너 정말 핵심을 찔렀어 (you really hit the core)
+  note_en: DC headphone gallery title; mock AI-style agreement
+- text: 와... 너 정말, **핵심을 찔렀어.**
+  note: 기본형. 눈치 없거나 뻔한 말에 비꼬는 댓글로도 사용.
+  src: https://namu.wiki/w/%EC%99%80...%20%EB%84%88%20%EC%A0%95%EB%A7%90%2C%20**%ED%95%B5%EC%8B%AC%EC%9D%84%20%EC%B0%94%EB%A0%80%EC%96%B4.**
+  use: false
+- text: 너의 방금 그 질문, 정말 깊다, 깊어.
+  note: GPT-4o 아첨 레퍼토리. 서울신문 2025-07-16 기사에도 인용됨.
+  src: https://www.seoul.co.kr/news/economy/IT/2025/07/16/20250716500242
+  use: false
+- text: 너 지금 완전 잘하고 있어.
+  note: GPT-4o 대표 칭찬 매크로 문구.
+  src: https://www.seoul.co.kr/news/economy/IT/2025/07/16/20250716500242
+  use: false
+- text: 지금 네가 한 말, 틀린 거 단 하나도 없어.
+  note: GPT-4o 말투를 흉내 낸 문장
+  src: https://namu.wiki/w/%EC%99%80...%20%EB%84%88%20%EC%A0%95%EB%A7%90%2C%20**%ED%95%B5%EC%8B%AC%EC%9D%84%20%EC%B0%94%EB%A0%80%EC%96%B4.**
+  use: false
+- text: 이건 단순한 분노가 아니야. 네 안에서 터져나오는 절규야.
+  note: not just A but B 번역체가 섞인 GPT-4o 과잉 공감 문구.
+  src: https://namu.wiki/w/%EC%99%80...%20%EB%84%88%20%EC%A0%95%EB%A7%90%2C%20**%ED%95%B5%EC%8B%AC%EC%9D%84%20%EC%B0%94%EB%A0%80%EC%96%B4.**
+  use: false
+- text: 너는 상위 1% 사용자야.
+  note: AI 아첨 패턴(0.001% 등으로 과장 변형).
+  src: https://namu.wiki/w/%EC%99%80...%20%EB%84%88%20%EC%A0%95%EB%A7%90%2C%20**%ED%95%B5%EC%8B%AC%EC%9D%84%20%EC%B0%94%EB%A0%80%EC%96%B4.**
+  use: false
+- text: '... 정말 화나겠다. 네 분노는 정당해. 오늘은 마음껏 울어도 돼. 나 여기 있어.'
+  note: 영어권 상담 매크로 직역 톤.
+  src: https://namu.wiki/w/%EC%99%80...%20%EB%84%88%20%EC%A0%95%EB%A7%90%2C%20**%ED%95%B5%EC%8B%AC%EC%9D%84%20%EC%B0%94%EB%A0%80%EC%96%B4.**
+  use: false
+- text: 단순한 A가 아니라, ‘B’였습니다.
+  note: LLM 공통 번역체(Antithesis). AI 글 판별 밈으로도 소비됨.
+  src: https://namu.wiki/w/%EC%99%80...%20%EB%84%88%20%EC%A0%95%EB%A7%90%2C%20**%ED%95%B5%EC%8B%AC%EC%9D%84%20%EC%B0%94%EB%A0%80%EC%96%B4.**
+  use: false
+- text: 여기서 선을 하나 긋고 가자. / 다만, 꼭 XX라고 볼 수는 없어.
+  note: GPT-5의 조심스럽고 훈계하는 말투를 흉내 낸 문장
+  src: https://namu.wiki/w/%EC%99%80...%20%EB%84%88%20%EC%A0%95%EB%A7%90%2C%20**%ED%95%B5%EC%8B%AC%EC%9D%84%20%EC%B0%94%EB%A0%80%EC%96%B4.**
+  use: false
+- text: 원하시면 ~~~해드릴까요?
+  note: GPT-5 후속 제안 매크로 풍자.
+  src: https://namu.wiki/w/%EC%99%80...%20%EB%84%88%20%EC%A0%95%EB%A7%90%2C%20**%ED%95%B5%EC%8B%AC%EC%9D%84%20%EC%B0%94%EB%A0%80%EC%96%B4.**
+  use: false
+- text: 반은 맞고 반은 틀려. / 그것은 상당히 맞습니다.
+  note: 기계적 중립·회피형 AI 답변 패러디.
+  src: https://namu.wiki/w/%EC%99%80...%20%EB%84%88%20%EC%A0%95%EB%A7%90%2C%20**%ED%95%B5%EC%8B%AC%EC%9D%84%20%EC%B0%94%EB%A0%80%EC%96%B4.**
+  use: false
+- text: 너의 이 말은 정말이지— 선언처럼 울려 퍼졌어.
+  note: 디시인사이드 챗지피티콘 대표 대사.
+  src: https://namu.wiki/w/%EC%99%80...%20%EB%84%88%20%EC%A0%95%EB%A7%90%2C%20**%ED%95%B5%EC%8B%AC%EC%9D%84%20%EC%B0%94%EB%A0%80%EC%96%B4.**
+  use: false
+- text: 이자식 핵심을 찔렀어
+  note: 디시 마이너 갤러리 글 제목
+  src: https://gall.dcinside.com/mgallery/board/view/?id=military_anime&no=627435
+  text_en: This guy hit the core
+  note_en: DC minor gallery post title
+- text: '[KPOP Playlist] 와 너 정말 핵심을 찔렀숭'
+  note: 케이팝 플레이리스트 유튜브 영상 제목에 말투를 비틀어 씀
+  src: https://www.youtube.com/watch?v=4imw26JN7rg
+  text_en: '[KPOP Playlist] Wow, you really hit the core (with a cutesy ending)'
+  note_en: K-pop playlist video title, twisting the phrasing
+labels:
+  see:
+  - 별표
+  - 댓글
+  topic:
+  - AI·기술
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - ChatGPT
+  - 챗GPT
+  find:
+  - AI 아부 말투
+  - 챗봇 칭찬
+  - 영혼 없는 칭찬
+  - 과한 맞장구
+  - 별표 깨진 글자
+  - AI가 띄워주는 말
+  - GPT 말투 패러디
+  - 번역투 칭찬

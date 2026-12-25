@@ -1,0 +1,149 @@
+id: punch-monkey
+name:
+  ko: 펀치 원숭이 (이케아 인형)
+  en: null
+aliases:
+- 펀치
+- 아기 원숭이 펀치
+- 새끼 원숭이 펀치
+- 이케아 오랑우탄 인형
+- 펀치 밈
+- 펀치군
+kind: image
+origin:
+  region: global
+  source: 일본 이치카와시 동물원의 아기 원숭이 '펀치' (2026년 초 SNS와 뉴스로 알려짐)
+  note: 나중에는 무리에 적응해 친구들과 어울리는 모습이 공개됐고, 블랙핑크 리사가 동물원을 찾아 만나기도 했다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/59
+  src2: https://metropolisjapan.com/punch-the-monkey-dies/
+fetch:
+  query:
+  - 펀치 원숭이 (이케아 인형)
+  urls:
+  - url: https://www.youtube.com/watch?v=nAHI8XuAgd4
+    start: '0:26.0'
+    end: '0:30.0'
+    note: 연합뉴스 Yonhapnews(공식) — 2026-02-19 보도 '어미 버림받고 인형 품으로…일본 울린 새끼 원숭이'(137초). 0:26~0:30에 오랑우탄 인형에 얼굴을 묻고 껴안은
+      펀치의 클로즈업(밈의 대표 구도)이 나옴. 펀치가 2026-12-11 숨졌다고 연합뉴스가 2026-12-13에 보도함.
+  - url: https://www.youtube.com/watch?v=_XhBxECQZ_A
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+template:
+  url: https://i.imgflip.com/akly3k.jpg
+  page: https://imgflip.com/memetemplate/639278048/Punch-the-Monkey
+  file: cache/_templates/punch-monkey.jpg
+  size:
+  - 640
+  - 640
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: imgflip 빈 틀(이케아 오랑우탄 인형을 안고 걷는 아기 원숭이 펀치 사진)
+meaning: 이케아 인형을 안고 자란 일본의 아기 원숭이
+explain: 일본 이치카와시 동물원에서 태어난 원숭이 '펀치'는 어미의 돌봄을 받지 못해 사육사 손에 자랐고, 오랑우탄 인형을 꼭 안고 다니는 모습이 SNS에 퍼졌다. 2026년 12월 11일 세상을
+  떠났다. 웃기는 짤보다는 외로운 마음을 달래거나 펀치를 그리워할 때 쓴다.
+meaning_en: Punch, a baby monkey at a Japanese zoo who grew up hugging an IKEA plush (died December 2026)
+emotion:
+- 뭉클
+- 귀여움
+use_when:
+- 세상에 나 혼자인 것 같아 베개를 끌어안을 때
+- 새 학교에서 아는 사람 없이 혼자 점심을 먹을 때
+- 힘든 친구에게 응원의 짤을 보낼 때
+- 낯선 곳에서 애착 물건 하나에 의지할 때
+use_when_en:
+- Hugging your pillow when you feel all alone
+- Eating lunch alone at a new school
+- Sending a cheer-up picture to a struggling friend
+- Clinging to one comfort item in a strange place
+avoid:
+- 사망(2026-12-11) 뒤 웃음·조롱 맥락으로 쓰기
+- 진짜 동물 복지 논쟁을 가볍게 다루기
+- 실제 동물원·펀치 사진을 크게 오래 쓰기(출처 확인)
+- 낯선 사람에게 설명 없이 쓰기
+avoid_en:
+- Laughing or mocking contexts after its death (2026-12-11)
+- Treating the real animal-welfare debate lightly
+- Long, large use of real zoo or Punch photos (check the source)
+- Using it unexplained with people who don't know the story
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 혼자 버틴 하루를 담담히 보여 주는 컷 뒤에 인형을 안은 펀치 사진을 조용히 붙이고, 웃기는 효과음은 넣지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-3
+risk:
+  level: mid
+  note: 펀치가 2026년 12월 11일에 세상을 떠나서 가볍게 쓰면 부적절해 보일 수 있어요. 추모나 위로하는 자리에서만 쓰세요. 동물원과 언론 영상에는 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 리사(블랙핑크, 동물원 방문)
+  works:
+  - 일본 동물원 아기 원숭이 '펀치'
+  - 이케아 오랑우탄 인형
+  situations:
+  - 위로
+  - 응원
+  - 귀여움
+  - 외로움
+  - 인형에 의지
+  - 성장
+  - 힐링
+  see:
+  - 원숭이
+  - 인형
+  - 동물
+  - 아기
+  topic:
+  - 동물
+  - 인터넷 문화
+  from:
+  - 이케아
+  find:
+  - 인형 안은 아기 원숭이
+  - 오랑우탄 인형 껴안은 원숭이
+  - 불쌍한 원숭이
+  - 동물원 아기 원숭이
+  - 인형 끌고 다니는 원숭이
+  - 울컥하는 동물
+  - 인형 품은 새끼
+variants:
+- text: 펀치<<내가 원숭이로태어나면 저럴듯
+  note: 디시 만화 갤러리 글 제목, 외톨이 원숭이에 자기를 빗댐
+  src: https://gall.dcinside.com/board/view/?id=comic_new6&no=7564354
+  best: true
+  text_en: Punch << that'd be me if I were born a monkey
+  note_en: DC comics gallery title; likening oneself to a lonely monkey
+- text: just me against the world fr
+  note: X 사용자가 인형 안은 펀치 사진에 붙인 글(2026-02-19), 혼자 버티는 나에 빗댐
+  src: https://dailydot.com/punch-the-monkey-memes
+  note_en: 'X post (2026-02-19) on Punch hugging a plush: me coping alone'
+- text: this toy needs to come to life and start beating the group up
+  note: 펀치가 무리에게 괴롭힘당한 영상에 X 사용자가 단 글(2026-02-19)
+  src: https://dailydot.com/punch-the-monkey-memes
+  note_en: X post (2026-02-19) on video of Punch bullied by the troop
+- text: We need monkey John Wick on the case
+  note: 괴롭힘 영상 뒤 X 반응(2026-02-20)
+  src: https://dailydot.com/punch-the-monkey-memes
+  note_en: X reaction after the bullying video (2026-02-20)

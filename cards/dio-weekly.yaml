@@ -1,0 +1,134 @@
+id: dio-weekly
+name:
+  ko: 디오 주간(6월 15~21일)
+  en: null
+aliases:
+- 디오주간
+- 디오주간 버티기 챌린지
+- 디오 주간 일기
+kind: format
+origin:
+  region: kr
+  source: 엑소 4집 'THE WAR'(2017)에 실린 디오의 주간 일기
+  year: 2017
+  who: 도경수(디오)
+  line: 6월 15일 고된 하루 / 16일 정신적 스트레스 / 17일 긴 하루
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%eb%94%94%ec%98%a4-%ec%a3%bc%ea%b0%84-%eb%8b%88%ea%b0%80-%ec%a2%8b%ec%95%84-%ec%a7%80%ea%b8%88-%eb%8b%b9%ec%9e%a5-%ec%8d%a8%ec%95%bc%ed%95%98%eb%8a%94-%ec%b5%9c%ec%8b%a0-%ec%9c%a0%ed%96%89-%eb%b0%88/
+fetch:
+  query:
+  - 디오 주간 6월 15일 고된 하루
+  urls:
+  - url: https://maily.so/trendaword/posts/x1zg5pgvoqg
+    start: null
+    end: null
+    note: 엑소 4집 'THE WAR' 속지 인터뷰의 날짜별 주간 일기를 '디오 주간'이라 부른다고 소개한 뉴스레터. 이미지·문구 밈이라 영상은 없음.
+  local: null
+meaning: 6월 15~21일마다 힘든 한 주를 함께 버티는 밈
+explain: 엑소의 2017년 앨범에 실린 디오의 주간 일기에서 나왔다. 6월 15일 '고된 하루', 16일 '정신적 스트레스'처럼 짧게 적힌 날들이 내 일상 같아서 해마다 다시 돈다. 그 주에 지친
+  하루를 일기처럼 공감하며 올릴 때 쓴다.
+meaning_en: A yearly June 15-21 meme for getting through a rough week together.
+emotion:
+- 고됨
+- 공감
+use_when:
+- 기말고사와 팀플 마감이 6월 셋째 주에 몰렸을 때
+- 월요일부터 진상 손님을 만나고 이번 주가 그 주간인 걸 알았을 때
+- 장마 첫날 우산 없이 출근해 젖은 양말로 앉아 있을 때
+- 친구와 매일 '오늘의 고생'을 한 줄씩 주고받을 때
+use_when_en:
+- When finals and project deadlines pile into the third week of June
+- When a rude customer on Monday reminds you what week it is
+- When you sit in wet socks on the first rainy day
+- When you and a friend trade one line of daily misery
+avoid:
+- 날짜(6월 15~21일) 밖에서 쓰기
+- 진짜 힘든 일이 있는 사람에게 장난으로 쓰기
+- 한 줄 일기 형식 없이 한 문장으로 끝내기
+avoid_en:
+- Using it outside the dates (June 15-21)
+- Joking with it to someone who is truly having a hard time
+- Ending in one sentence without the one-line diary format
+swap:
+  keep:
+  - 날짜별 한 줄 일기
+  change:
+  - 내용(상황)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 전체 화면 4초. 날짜별 한 줄 일기를 박에 맞춰 한 줄씩 올린다. 소리 없음. 6월 둘째·셋째 주에만.
+  example:
+    situation: 기말 주간 일기
+    text: 6월 15일 고된 하루 / 16일 정신적 스트레스
+    situation_en: Finals-week diary
+    text_en: 'Dec 15: a hard day / Dec 16: mental stress'
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  popular_since: 2026-06
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 도경수(디오)
+  works:
+  - 엑소 4집 THE WAR(2017)
+  situations:
+  - 6월
+  - 힘든 한 주
+  - 직장인
+  - 대학생
+  - 시험기간
+  - 피곤함
+  - 공감
+  see:
+  - 일기
+  - 달력
+  topic:
+  - 아이돌
+  - 덕질
+  - 인터넷 문화
+  from:
+  - 엑소
+  - EXO
+  find:
+  - 힘든 한 주 일기
+  - 6월 셋째 주
+  - 고된 하루 연속
+  - 일주일 버티기
+  - 정신적 스트레스 일기
+  - 매년 돌아오는 밈
+  - 월요일부터 일요일 일기
+  - 엑소 멤버 일기
+variants:
+- text: 디오주간 버티기 챌린지
+  note: 6월이면 올라오는 연례 게시물 제목
+  src: https://gogumafarm.kr/%eb%94%94%ec%98%a4-%ec%a3%bc%ea%b0%84-%eb%8b%88%ea%b0%80-%ec%a2%8b%ec%95%84-%ec%a7%80%ea%b8%88-%eb%8b%b9%ec%9e%a5-%ec%8d%a8%ec%95%bc%ed%95%98%eb%8a%94-%ec%b5%9c%ec%8b%a0-%ec%9c%a0%ed%96%89-%eb%b0%88/
+  text_en: Surviving 디오 주간 (Dio week) challenge
+  note_en: Title of posts that appear every June
+- text: 디오주간 시작하자마자 하루가 힘들다
+  note: 고구마팜 인용 게시물 문장
+  src: https://gogumafarm.kr/%eb%94%94%ec%98%a4-%ec%a3%bc%ea%b0%84-%eb%8b%88%ea%b0%80-%ec%a2%8b%ec%95%84-%ec%a7%80%ea%b8%88-%eb%8b%b9%ec%9e%a5-%ec%8d%a8%ec%95%bc%ed%95%98%eb%8a%94-%ec%b5%9c%ec%8b%a0-%ec%9c%a0%ed%96%89-%eb%b0%88/
+  best: true
+  text_en: 디오주간 (D.O. week) just started and the day is already hard
+  note_en: Post quoted by Goguma Farm
+- text: 디오주간 시작과 함께 여름 시작!
+  note: 뉴스레터 트렌드어워드 565호에 실린 예
+  src: https://maily.so/trendaword/posts/10z39wyjzlw
+  text_en: Summer starts as 디오주간 (Dio week) starts!
+  note_en: 'usage from Trend A Word #565'
+- text: 디오주간대로 6월 고난 주간 시작
+  note: 뉴스레터 트렌드어워드 565호에 실린 예
+  src: https://maily.so/trendaword/posts/10z39wyjzlw
+  text_en: As 디오주간 (Dio Week) goes, June's week of hardship begins
+  note_en: 'Usage example from Trend A Word #565'

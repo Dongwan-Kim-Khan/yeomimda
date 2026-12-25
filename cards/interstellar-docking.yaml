@@ -1,0 +1,115 @@
+id: interstellar-docking
+name:
+  ko: 인터스텔라 도킹 브금 (No Time for Caution)
+  en: Interstellar docking music (No Time for Caution)
+aliases:
+- 인터스텔라 도킹 장면
+- 도킹 브금
+- 한스 짐머 도킹
+- 회전 도킹 BGM
+- 인터스텔라 파이프오르간 브금
+kind: sound
+origin:
+  region: global
+  source: 인터스텔라 (영화) 도킹 장면 삽입곡 〈No Time for Caution〉
+  year: 2014
+  who: 한스 짐머(작곡)
+  line: null
+  look: 빙글빙글 도는 우주선에 매달려 한 사람이 도킹을 시도하는 긴박한 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%9D%B8%ED%84%B0%EC%8A%A4%ED%85%94%EB%9D%BC
+  src2: https://routenote.com/radar/what-is-the-interstellar-docking-song-no-time-for-caution-explained/
+fetch:
+  query:
+  - 인터스텔라 도킹 브금 밈
+  - no time for caution 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=v2H1s9gj5DA
+    start: '2:19.6'
+    end: '2:28.0'
+    note: Paramount Movies — 인터스텔라 도킹 장면, 'No, it's necessary' 뒤 회전하는 우주선에 접근하는 구간
+  local: null
+meaning: 무언가 빙글빙글 돌며 긴박하게 몰아치는 순간의 웅장한 음악
+explain: 영화 〈인터스텔라〉의 도킹 장면에 깔리는 한스 짐머의 곡이다. 파이프오르간이 몰아치는 이 음악은 해외에서 무언가가 말도 안 되게 빙글빙글 도는 영상에 자주 붙는다. 별것 아닌 일을 대단한
+  도전처럼 보여 줄 때 쓴다.
+meaning_en: Hans Zimmer's pounding organ piece from the docking scene, dropped over spinning or hectic moments to
+  make them feel epic.
+emotion:
+- 긴박함
+- 웅장함
+- 과장
+- 웃김
+use_when:
+- 회전문에 가방끈이 끼어 빙빙 돌면서 겨우 빠져나왔을 때
+- 이어폰 줄이 엉켜 풀어 보려고 몇 분째 돌리고 있을 때
+- 빨래 건조대를 한 손으로 펴 보려고 씨름할 때
+- 마감 1분 전에 파일을 업로드 칸에 겨우 끌어다 놓을 때
+use_when_en:
+- When you barely escape a revolving door with your bag strap caught
+- When you've been untangling earphones for minutes
+- When you wrestle open a drying rack with one hand
+- When you drag a file into the upload box one minute before the deadline
+avoid:
+- 실제 사고·재난 영상
+- 진지한 다큐나 추모 영상
+- 광고·공모전에 영화 장면과 음악을 그대로 쓰기
+avoid_en:
+- Real accident or disaster footage
+- Serious documentaries or memorial videos
+- Using the film scene and music as is in ads or contests
+swap:
+  keep:
+  - 오르간이 몰아치는 반복 구간
+  - 빙글빙글 도는 화면
+  change:
+  - 회전하는 대상
+edit:
+  layout: audio_only
+  sec: 8.0
+  audio: original
+  note: 6~8초, 원래 소리 그대로. 빙글 도는 장면에 맞춰 오르간이 몰아치는 부분을 깐다.
+  example:
+    situation: 이어폰 줄 엉킨 걸 풀려고 몇 분째 돌릴 때
+    text: 도킹 시작
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면과 음악 모두 저작권이 걸려 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 한스 짐머
+  works:
+  - 인터스텔라
+  situations:
+  - 긴박함
+  - 회전
+  - 도전
+  - 과장
+  see:
+  - 회전하는 우주선
+  - 우주
+  - 도킹
+  - 헬멧 쓴 사람
+  topic:
+  - 영화
+  - 노래
+  - 영어권 밈
+  - 효과음
+  from:
+  - 인터스텔라
+  find:
+  - 빙글빙글 도는 장면 브금
+  - 우주선 도킹 장면 음악
+  - 오르간 웅장한 브금
+  - 회전할 때 나오는 노래
+  - 인터스텔라 노래 밈

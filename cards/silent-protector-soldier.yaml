@@ -1,0 +1,166 @@
+id: silent-protector-soldier
+name:
+  ko: 침묵의 수호자 (막아주는 군인짤)
+  en: Silent Protector
+aliases:
+- Soldier Protecting Sleeping Child
+- 지켜주는 군인짤
+- Silent Protector
+- 막아주는 군인짤
+- 군인짤
+- 잠자는 아이를 지키는 군인
+kind: image
+origin:
+  region: global
+  source: 인도 일러스트레이터 Utkal Gaurab의 만화 이미지 (2016, 페이스북)
+  year: 2016
+  who: Utkal Gaurab
+  line: null
+  look: 무릎 꿇은 군인이 두 팔을 벌려 칼·총알·수류탄을 등으로 대신 맞고, 오른쪽 침대에서는 아이가 곤히 자는 만화 그림
+  verified: web
+  src: https://namu.wiki/w/%EC%B9%A8%EB%AC%B5%EC%9D%98%20%EC%88%98%ED%98%B8%EC%9E%90
+fetch:
+  query:
+  - Silent Protector soldier meme
+  - 막아주는 군인짤
+  urls:
+  - url: https://knowyourmeme.com/memes/the-silent-protector
+    start: null
+    end: null
+    note: Know Your Meme (문서) — 이미지 밈이라 영상 없음(KYM 'Recent Videos' 없음).
+  local: null
+template:
+  url: https://i.imgflip.com/2tzo2k.jpg
+  page: https://imgflip.com/memetemplate/171305372/Soldier-protecting-sleeping-child
+  file: cache/_templates/silent-protector-soldier.jpg
+  size:
+  - 540
+  - 440
+  blank: true
+  animated: false
+  boxes:
+  - name: 날아오는 공격
+    x: 0.02
+    y: 0.25
+    w: 0.25
+    h: 0.38
+    style: outline
+    align: center
+    valign: middle
+  - name: 막아주는 존재
+    x: 0.28
+    y: 0.42
+    w: 0.2
+    h: 0.26
+    style: outline
+    align: center
+    valign: middle
+  - name: 지켜지는 대상
+    x: 0.5
+    y: 0.72
+    w: 0.45
+    h: 0.22
+    style: outline
+    align: center
+    valign: middle
+  caption: null
+  note: imgflip 인기 100 공식 빈 틀. 공격·군인·잠든 아이 3칸 라벨형
+meaning: 누군가를 말없이 온몸으로 막아 주는 짤
+explain: 인도 일러스트레이터 Utkal Gaurab이 2016년에 올린 그림으로, 군인이 아이가 깨지 않게 소리 없이 온갖 공격을 막아선다. 지켜 주는 존재와 위협에 이름을 붙여 고마움을 말할
+  때 쓴다.
+meaning_en: Someone silently shielding another from every attack
+emotion:
+- 든든함
+- 웃김
+use_when:
+- 선배가 교수님 질문을 혼자 받아 내 후배들을 감쌀 때
+- 암막 커튼이 주말 아침 햇빛을 막아 줄 때
+- 언니가 내 외박을 부모님께 대신 둘러대 줄 때
+- 알바 선배가 진상 손님 앞을 조용히 막아설 때
+use_when_en:
+- When a senior takes all the professor's questions for you
+- When blackout curtains hold off the weekend sun
+- When your sister covers for your night out
+- When a coworker quietly steps in front of a rude customer
+avoid:
+- 원작 일러스트를 그대로 쓰기(작가 저작권)
+- 방치하는 변형 버전을 일부러 상처 주는 맥락에 쓰기
+- 실존 군인·실제 피해 아동을 떠올리게 하기
+avoid_en:
+- Using the original illustration as is (artist's copyright)
+- Using the 'leaving them be' variant in contexts meant to hurt someone
+- Calling to mind real soldiers or real child victims
+swap:
+  keep:
+  - 군인+잠든 아이 구도
+  change:
+  - 지키는 쪽/공격 요소
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2.0초, 무음. 쓴다면 같은 구도를 직접 그리거나 사진으로 재현하고 지키는 쪽·위협 자막만 바꾼다.
+  example:
+    situation: 시험 기간 나를 지켜 주는 커피
+    text: (막아 주는 군인 짤)
+    situation_en: The coffee that guards me in exam season
+    text_en: (soldier-shielding image)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 원작 일러스트의 저작권은 작가 Utkal Gaurab에게 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Utkal Gaurab(우트칼 가우라브)
+  works: []
+  situations:
+  - 희생
+  - 지켜줌
+  - 보호
+  - 참음
+  - 뒤에서 감싸줌
+  - 부모·군인
+  - 묵묵히 막아냄
+  see:
+  - 군인
+  - 아이
+  - 잠든 아이
+  - 만화
+  topic:
+  - 군대
+  - 인터넷 문화
+  - 영어권 밈
+  find:
+  - 아이를 지키는 군인
+  - 몸으로 막아 주는 사람
+  - 지켜 주는 구도
+  - 잠든 아이 보호
+  - 공격 막는 군인
+  - 든든한 보호자
+  - 방패 되어 주기
+variants:
+- text: WINDOWS FIREWALL; CYBER ATTACKS; MY PC
+  note: imgflip 짤, 군인=윈도우 방화벽·공격=사이버 공격·아이=내 PC (제목 'Windows firewall is made of cardboard')
+  src: https://imgflip.com/i/83prz5
+  best: true
+  note_en: 'imgflip: soldier=Windows firewall, attack=cyberattack, kid=PC'
+- text: 군인이 아이를 지키지 않고 방치하거나 오히려 아이를 공격하게 만든 변형 짤
+  note: 일부 유저가 원 의미를 뒤집은 변형
+  src: https://namu.wiki/w/%EC%B9%A8%EB%AC%B5%EC%9D%98%20%EC%88%98%ED%98%B8%EC%9E%90
+  use: false
+- text: 아이가 군인을 향해 공격하는 역전 변형
+  src: https://namu.wiki/w/%EC%B9%A8%EB%AC%B5%EC%9D%98%20%EC%88%98%ED%98%B8%EC%9E%90
+  use: false
+- text: PROJECTS,SCHOOLWORKS HOMEWORK; GAMES; ME
+  note: imgflip 짤, 과제가 게임을 막아서는 군인 자리
+  src: https://imgflip.com/i/3lemc2
+  note_en: 'imgflip: homework as the soldier blocking gaming'

@@ -1,0 +1,151 @@
+id: bonk-horny-jail
+name:
+  ko: 봉크 (시바견 방망이)
+  en: Bonk (Go to Horny Jail)
+aliases:
+- Bonk Cheems
+- 음란마귀 교도소
+- 시바견 딱콩
+- Go to Horny Jail
+kind: image
+origin:
+  region: global
+  source: Twitter/iFunny 시바견(Doge·Cheems) 합성 짤
+  year: 2020
+  who: 도지(Doge) / 쳼스(Cheems)
+  line: BONK! Go to horny jail.
+  look: 시바견 한 마리가 야구방망이를 들고 다른 시바견(쳼스) 머리를 'BONK!' 소리와 함께 퍽 내려치는 단순하고 웃긴 합성 짤.
+  verified: web
+  src: https://knowyourmeme.com/memes/go-to-horny-jail
+  src2: https://meme.com/memes/go-to-horny-jail
+fetch:
+  query:
+  - Bonk go to horny jail meme
+  - 시바견 봉크 짤
+  urls:
+  - url: https://knowyourmeme.com/memes/go-to-horny-jail
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.kym-cdn.com/entries/icons/original/000/033/758/Screen_Shot_2020-04-28_at_12.21.48_PM.png
+  page: https://knowyourmeme.com/memes/go-to-horny-jail
+  file: cache/_templates/bonk-horny-jail.png
+  size:
+  - 1414
+  - 760
+  blank: false
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 쳼스 두 마리와 야구방망이 'BONK / Go to horny jail' 원본 짤. KYM 확인 완료.
+meaning: 선 넘는 말을 한 상대를 방망이로 콩 때리는 짤
+explain: 시바견이 다른 시바견 머리를 방망이로 'BONK' 내려치며 야한 생각 감옥에 가라고 하는 합성 짤이다. 2020년부터 댓글에 달며 퍼졌다. 누가 음흉한 소리나 지나친 주접을 늘어놓아 장난스럽게
+  말릴 때 쓴다.
+meaning_en: Comically bonking someone to stop horny or out-of-line talk
+emotion:
+- 응징
+- 코믹
+- 황당
+- 웃김
+use_when:
+- 친구가 새벽에 단톡방에 수상한 상상을 늘어놓을 때
+- 최애 사진 한 장에 주접 댓글이 선을 넘을 때
+- 술 마신 동기가 전 애인에게 연락하겠다고 할 때
+- 룸메이트가 월세 낼 돈으로 피규어를 사자고 할 때
+use_when_en:
+- When a friend shares a shady fantasy in the chat at 3 a.m.
+- When fangirl comments under one photo go too far
+- When a tipsy classmate wants to text their ex
+- When your roommate suggests spending rent money on a figurine
+avoid:
+- 실제 아동·동물 학대 오해 유발
+- 진지한 성범죄·폭력 뉴스
+avoid_en:
+- Anything that could look like real child or animal abuse
+- Serious news about sex crimes or violence
+swap:
+  keep:
+  - 방망이 내려치는 'BONK!' 의성어
+  - 맞고 찌그러진 시바견 쳼스
+  change:
+  - '''horny jail'' 자리를 ''자퇴/현실/공부 감옥'' 등으로 교체'
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 이상한 말이 끝나자마자 짤을 띄우고 '콩' 효과음에 맞춰 화면을 한 번 흔든다.
+  example:
+    situation: 시험 전날 갑자기 방 정리하려는 나 자신에게
+    text: BONK! 공부하러 가
+    situation_en: To myself, tidying my room the night before the exam
+    text_en: BONK! Go study
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 시바견 원작 사진에 초상권이 있으니 상업적으로 남용하지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Doge
+  - Cheems
+  - Balltze
+  works:
+  - iFunny
+  - Twitter
+  situations:
+  - 코믹응징
+  - 헛소리제지
+  - 주접방지
+  - 뚝배기
+  - 선넘음
+  see:
+  - 강아지
+  - 시바견
+  - 야구방망이
+  - 동물
+  topic:
+  - 동물
+  - 표정 짤
+  - 영어권 밈
+  find:
+  - 방망이로 때리는 강아지
+  - 머리 콩 때리기
+  - 선 넘는 사람 제압
+  - 시바견 폭행 짤
+  - 헛소리하면 맞는다
+  - 개가 개를 때림
+variants:
+- text: Bonk! Go to Battlefield Jail!
+  note: 배틀필드6 게임 쇼츠 제목 — 게임 속 상황에 봉크를 갖다 씀
+  src: https://www.youtube.com/watch?v=CkzO-b8pMcw
+  note_en: Battlefield 6 Shorts title — bonk used on an in-game moment
+- text: BONK! Go to [OO] jail
+  note: 상황에 맞게 감옥 이름 교체
+  src: https://knowyourmeme.com/memes/go-to-horny-jail
+  use: false
+- text: Go to horny jail / BONK
+  note: 원본 합성 짤 문구
+  src: https://knowyourmeme.com/memes/go-to-horny-jail
+  use: false
+- text: Bonk go to Halo jail.
+  note: 헤일로 게임 쇼츠 제목
+  src: https://www.youtube.com/watch?v=kqjcT177mXU
+  note_en: Halo game Shorts title
+- text: 이자를 horny jail로
+  note: 루리웹 유머 게시판 댓글. 선 넘는 사람을 가리키며
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/52949992
+  text_en: This one goes to horny jail
+  note_en: Ruliweb comment pointing at someone crossing the line
+  best: true

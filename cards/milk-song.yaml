@@ -1,0 +1,107 @@
+id: milk-song
+name:
+  ko: 우유 좋아, 우유 좋아
+  en: I like milk (Milk Song)
+aliases:
+- 우유송
+- 낙농진흥회 우유송
+kind: sound
+origin:
+  region: kr
+  source: 김문선 〈우유송〉 (낙농진흥회)
+  year: 2003
+  who: 김문선
+  line: 우유 좋아, 우유 좋아
+  look: 귀여운 플래시 애니메이션과 함께 밝고 반복적인 후렴이 흘러나오는 홍보송
+  verified: checked
+  src: https://namu.wiki/w/%EC%9A%B0%EC%9C%A0%EC%86%A1
+  src2: https://www.hani.co.kr/arti/culture/culture_general/5249.html
+fetch:
+  query:
+  - 우유송
+  - 낙농진흥회 우유송
+  - 우유 좋아
+  urls:
+  - url: https://www.youtube.com/watch?v=X9rlnwAkdek
+    start: '0:50.8'
+    end: '0:57.8'
+    note: 우유송 플래시 애니메이션, '우유 좋아' 첫 후렴
+  local: null
+meaning: 우유 홍보곡이 플래시 애니로 유행한 노래
+explain: 낙농진흥회가 우유 홍보를 위해 만든 노래로 김문선이 불렀다. 2000년대 초 이 노래로 만든 플래시 애니메이션이 인터넷에서 유행하면서 '엽기 테마송'으로 널리 알려졌다. 우유나 무언가가
+  유독 좋다고 외칠 때 흥얼거리며 쓴다.
+meaning_en: A milk-promotion song that caught on through a Flash animation.
+emotion:
+- 신남
+- 귀여움
+- 추억
+use_when:
+- 카페에서 라떼나 흰 우유 한 잔을 마시며 행복해하는 브이로그 컷
+- 유독 좋아하는 음식이나 취미를 과하게 찬양하며 농담할 때
+- 2000년대 플래시 애니메이션 추억을 소환하는 영상
+- 아기나 반려동물이 간식을 기다리며 신나는 장면에 배경으로 깔 때
+use_when_en:
+- A vlog shot enjoying a latte or cold glass of milk
+- Playfully over-hyping a favorite food or hobby
+- Evoking 2000s Korean Flash animation nostalgia
+- Backing a cheerful clip of a kid or pet excited for a treat
+avoid:
+- 원본 음원을 허락 없이 광고나 수익 영상 배경음악으로 쓰기
+- 유당불내증·알레르기가 있는 사람에게 억지로 권하는 장난
+avoid_en:
+- Using the original track as background music in ads or monetized videos without permission
+- Joking about forcing milk on someone who is lactose intolerant or allergic
+swap:
+  keep:
+  - 발랄한 반복 멜로디
+  - '''좋아''를 두 번 겹치는 리듬'
+  change:
+  - 좋아한다고 외칠 대상
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 원본 음원 대신 '좋아, 좋아' 리듬만 자막과 효과음으로 살려 2초쯤 띄운다.
+  example:
+    situation: 시험 끝나고 편의점에서 흰우유 사 들고 기분 좋을 때
+    text: 우유 좋아, 우유 좋아
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 홍보 음원 저작권이 제작 측에 있어 원본 그대로 쓰는 건 주의가 필요해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김문선
+  works:
+  - 우유송
+  situations:
+  - 추억
+  - 음식
+  - 신남
+  - 좋아함
+  see:
+  - 우유
+  - 플래시 애니메이션
+  topic:
+  - 노래
+  - 광고
+  - 음식
+  from:
+  - 우유송
+  - 낙농진흥회
+  find:
+  - 옛날 플래시 엽기송
+  - 흰 우유 홍보곡
+  - 2000년대 동요 광고곡
+  - 우유 좋아 반복 멜로디

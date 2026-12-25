@@ -1,0 +1,103 @@
+id: halmanhaan
+name:
+  ko: 할많하않
+  en: Much to say, but won't (Halmanhaan)
+aliases:
+- 할말하않
+- 할 말은 많지만 하지 않겠다
+kind: line
+origin:
+  region: kr
+  source: 온라인 신조어 (커뮤니티·SNS)
+  year: 2015
+  who: null
+  line: 할 말은 많지만 하지 않겠다
+  look: 황당하거나 답답한 글·장면 뒤에 붙이는 네 글자 자막
+  verified: web
+  src: https://namu.wiki/w/%ED%95%A0%EB%A7%8E%ED%95%98%EC%95%8A
+  src2: https://www.huffingtonpost.kr/article/75337
+fetch:
+  query:
+  - 할많하않
+  urls: []
+  local: null
+meaning: 하고 싶은 말은 많지만 참고 넘긴다는 표현
+explain: '''할 말은 많지만 하지 않겠다''를 줄인 말로 2015년 하반기에 생겨났다. 상대와 말이 통하지 않거나 길게 따지기 싫을 때 쓰이며, 스포일러를 피하려 말을 아낄 때도 붙인다. MBC
+  〈독수공방〉에서 박찬호가 ''할 말만 하라''는 뜻으로 오해해 웃음을 줬다. 어이없지만 입을 닫고 넘길 때 쓴다.'
+meaning_en: Short for 'I have a lot to say, but I won't say it,' used when biting your tongue in frustration or
+  disbelief.
+emotion:
+- 답답함
+- 어이없음
+- 인내
+use_when:
+- 팀플 회의에서 엉뚱한 주장이 통과됐지만 더 싸우기 싫을 때
+- 영화 결말을 묻는 친구에게 스포일러 없이 한마디만 남길 때
+- 상사가 방금 자신이 시킨 일을 왜 했냐고 되물을 때
+- 연인이 뻔한 변명을 길게 늘어놓을 때
+use_when_en:
+- When a bizarre idea passes in a group meeting and you refuse to argue further
+- When a friend asks about a movie ending and you hold back spoilers
+- When your boss asks why you did the exact task they just assigned
+- When a partner gives an obviously flimsy excuse
+avoid:
+- 피해자를 향한 암시나 근거 없는 저격 글
+- 오해가 생기면 안 되는 공식 업무 안내
+avoid_en:
+- Vague accusations or snipes aimed at victims
+- Official work notices where ambiguity causes confusion
+swap:
+  keep:
+  - 할 말이 쌓였지만 삼키는 분위기
+  change:
+  - 입을 다물게 만든 상대나 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 상대의 황당한 말이 끝난 직후 0.5초 정적 뒤에 네 글자를 띄운다.
+  example:
+    situation: 알바 교대 30분 늦은 동료가 커피 사 왔다며 웃을 때
+    text: 할많하않…
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 누구나 쓰는 줄임말이지만 사람을 겨냥해 쓰면 오해를 부를 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박찬호
+  works:
+  - 독수공방
+  situations:
+  - 답답함
+  - 어이없음
+  - 스포일러 방지
+  - 대화 중단
+  see:
+  - 자막
+  - 네 글자
+  - 줄임말
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  - 회사
+  - 친구
+  from:
+  - 온라인 커뮤니티
+  find:
+  - 할 말은 많지만 하지 않겠다 줄임말
+  - 할말하않 맞춤법
+  - 박찬호 독수공방 신조어
+  - 입 닫고 넘길 때 네 글자

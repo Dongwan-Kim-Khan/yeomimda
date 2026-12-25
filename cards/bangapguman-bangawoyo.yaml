@@ -1,0 +1,144 @@
+id: bangapguman-bangawoyo
+name:
+  ko: 반갑구만 반가워요
+  en: null
+aliases:
+- 반갑구만 반가워요
+- 북청물장수
+- 반갑구만 반가워요 응팔
+- 유머 1번지 북청물장수
+kind: line
+origin:
+  region: kr
+  source: KBS 유머 1번지 '북청물장수' 코너(1987), 이봉원이 처음 쓴 것으로 전해짐(조금산이 만들었다는 말도 있음). 응답하라 1988에서 다시 알려짐
+  year: 1987
+  who: 이봉원 (조금산이 만든 말이라는 기록도 있음)
+  line: 반갑구만 반가워요
+  look: 개그 코너 대사. 응답하라 1988에서 김성균이 따라 함
+  verified: checked
+  src: https://namu.wiki/w/%EB%B0%98%EA%B0%91%EA%B5%AC%EB%A7%8C%20%EB%B0%98%EA%B0%80%EC%9B%8C%EC%9A%94
+  src2: null
+fetch:
+  query:
+  - 반갑구만 반가워요 응답하라 1988
+  - 유머1번지 북청물장수 이봉원
+  urls:
+  - url: https://www.youtube.com/watch?v=CoWln7tBq6s
+    start: '0:29.5'
+    end: '0:37.0'
+    note: KBS Entertain(공식) — 드림팀의 조금산 성대모사 편(117초). 0:18.9와 0:30~0:36에 '반갑구만 반가워요' 말투가 나옴.
+  local: null
+meaning: 반가운 사람을 만났을 때 하는 옛날 개그 인사
+explain: 1987년 KBS 〈유머 1번지〉의 '북청물장수' 코너에서 나온 말로 알려져 있다. 30년 가까이 지나 드라마 〈응답하라 1988〉에서 김성균이 따라 하며 다시 알려졌다. 오랜만에 본
+  사람을 구수하고 과장되게 반길 때 쓴다.
+meaning_en: An old-school gag greeting for someone you're glad to see, revived by the drama Reply 1988.
+emotion:
+- 반가움
+- 흥겨움
+use_when:
+- 개강 첫날 방학 내내 못 본 동기를 마주쳤을 때
+- 군대 간 친구가 첫 휴가를 나와 눈앞에 섰을 때
+- 길에서 초등학교 동창을 10년 만에 알아봤을 때
+- 월급날이 돌아와 입금 알림을 다시 볼 때
+use_when_en:
+- When you run into a classmate after the whole break
+- When a friend on first military leave shows up
+- When you spot an elementary school classmate after ten years
+- When payday finally brings that deposit alert back
+avoid:
+- 반갑지 않은 상대나 어색한 재회에 쓰기
+- 옛날 개그 말투를 현대 말투로 바꿔 쓰기
+- 방송 원본 영상 화면을 그대로 넣기(문구만 쓴다)
+avoid_en:
+- Using it for someone you're not glad to see or an awkward reunion
+- Changing the old-school gag tone into modern speech
+- Inserting the original TV footage as is (use the phrase only)
+swap:
+  keep:
+  - '''반갑구만 반가워요'''
+  change:
+  - 상대
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 오랜만에 만난 친구 얼굴이 뜨는 순간 자막으로 한 줄 올린다.
+  example:
+    situation: 개강 첫날 동기 만남
+    text: 반갑구만 반가워요
+    situation_en: Meeting classmates on the first day of term
+    text_en: 반갑구만 반가워요 (nice to see ya!)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 방송 원본 영상에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이봉원
+  - 장두석(코너 상대)
+  - 조금산(창시자설)
+  - 김성균
+  - 혜리(성덕선)
+  works:
+  - 유머 1번지(KBS) 북청물장수
+  - 응답하라 1988
+  situations:
+  - 인사
+  - 반가움
+  - 옛날 개그
+  - 재회
+  - 응팔
+  - 유행어
+  - 만남
+  - 복고
+  see:
+  - 아저씨
+  - 인사
+  topic:
+  - 코미디
+  - 예능
+  - 드라마
+  - 말투·대사
+  from:
+  - 유머 1번지
+  - 응답하라 1988
+  - 응팔
+  find:
+  - 옛날 개그 인사
+  - 반가운 사람 만났을 때
+  - 옛날 코미디 인사
+  - 반갑다고 반복
+  - 추억의 개그
+  - 만나서 반가워요 옛날 말투
+variants:
+- text: 혜리 정말 반갑구만 반가워요~
+  note: 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/N74s4k2sal4
+  best: true
+  text_en: Hyeri, 반갑구만 반가워요 (so nice to see ya)~
+  note_en: YouTube Shorts title
+- text: 아이고 엠사장, 아이고 플사장
+  note: 이름만 바꾼 패러디
+  src: https://namu.wiki/w/%EB%B0%98%EA%B0%91%EA%B5%AC%EB%A7%8C%20%EB%B0%98%EA%B0%80%EC%9B%8C%EC%9A%94
+  use: false
+- text: 반갑구만 반가워요~ [엔믹스]
+  note: '유튜브 쇼츠 제목: 아이돌이 인사로 씀'
+  src: https://www.youtube.com/shorts/5NnP0egwQtE
+  text_en: 반갑구만 반가워요 (nice to see ya)~ [NMIXX]
+  note_en: 'YouTube Shorts title: an idol uses it as a greeting'
+- text: (응팔아빠즈) 반갑구만 반가워요 시전하는 김성균과 일단 안고 보는 성동일ㅋㅋ
+  note: '유튜브 쇼츠 제목: 예능에서 다시 만난 응팔 배우들'
+  src: https://www.youtube.com/shorts/dOY1_WFSIQ4
+  text_en: (Reply 1988 dads) Kim Sung-kyun does 반갑구만 반가워요 (nice to see ya); Sung Dong-il just hugs him lol
+  note_en: 'YouTube Shorts title: Reply 1988 actors reunite on TV'

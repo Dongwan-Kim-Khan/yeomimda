@@ -1,0 +1,139 @@
+id: naporitan-boryu
+name:
+  ko: 나폴리 맛피자님 보류하겠습니다
+  en: Napoli Mat-pizza-nim, on hold
+aliases:
+- 맛피자
+- 나폴리 맛피자
+- 맛피자님 보류
+- 나폴리 맛피아 보류
+kind: line
+origin:
+  region: kr
+  source: '흑백요리사: 요리 계급 전쟁 시즌 1 (넷플릭스)'
+  year: 2024
+  who: 안성재(심사위원)
+  line: 나폴리 맛피자님 보류하겠습니다.
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EC%95%88%EC%84%B1%EC%9E%AC
+fetch:
+  query:
+  - 나폴리 맛피자님 보류하겠습니다
+  urls:
+  - url: https://www.youtube.com/watch?v=g3hVg98AMlI
+    start: null
+    end: null
+    note: Netflix Korea 넷플릭스 코리아(공식) — '백종원 & 안성재 함박웃음 짓게 만든 나폴리 맛피자…'(254초). 같은 출연자 관련 클립이나 '보류하겠습니다' 장면인지는 확인하지
+      못함.
+  local: null
+meaning: 참가자 나폴리 맛피아의 이름을 잘못 불러 생긴 해프닝
+explain: 〈흑백요리사〉 시즌 1에서 심사위원 안성재가 참가자 나폴리 맛피아를 '나폴리 맛피자님'이라 잘못 부르며 보류를 통보한 일. 이름을 잘못 부르거나 대기 통보를 받을 때 쓴다.
+meaning_en: A mix-up where a judge called contestant 'Napoli Matfia' by the wrong name ('Napoli Mat-pizza') while
+  putting him on hold.
+emotion:
+- 웃김
+- 당황
+use_when:
+- 이름을 잘못 부르는 개그
+- 보류·대기 상황 자막
+- 교수님이 내 이름을 다른 학생 이름으로 부르셨을 때
+- 친구 이름을 잘못 불러서 순간 다들 조용해졌을 때
+- 합격도 불합격도 아닌 대기 통보를 받았을 때
+use_when_en:
+- Jokes about calling someone by the wrong name
+- Captions for on-hold or waiting situations
+- When the professor calls you by another student's name
+- When you get a friend's name wrong and everyone goes quiet
+- When you're put on hold, neither accepted nor rejected
+avoid:
+- 실제 참가자를 조롱하는 쪽으로 쓰기
+- 이름을 틀리게 부르는 어색함 없이 쓰기
+- 넷플릭스 원본을 길게 쓰기(저작권)
+avoid_en:
+- Using it to mock the real contestant
+- Using it without the awkwardness of the wrong name
+- Using the original Netflix footage for long (copyright)
+swap:
+  keep:
+  - 이름을 어색하게 틀리게 부름
+  change:
+  - 이름·대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 이름을 어색하게 틀리게 부르는 장면 위에 문장 그대로 얹는다. 무음.
+  example:
+    situation: 조별 발표 리허설 피드백
+    text: 3조님 보류하겠습니다.
+    situation_en: Feedback at the group presentation rehearsal
+    text_en: Team 3, I'll put you on hold.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 넷플릭스 예능 원본이라 저작권은 넷플릭스에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 안성재
+  - 권성준(나폴리 맛피아)
+  works:
+  - '흑백요리사: 요리 계급 전쟁 시즌 1'
+  situations:
+  - 이름 틀림
+  - 심사
+  - 보류
+  - 오글거림
+  - 요리 대결
+  - 잘못 부른 이름
+  - 해프닝
+  see:
+  - 요리사
+  - 피자
+  topic:
+  - 음식
+  - 예능
+  - 말투·대사
+  from:
+  - 흑백요리사
+  - 넷플릭스
+  find:
+  - 요리 서바이벌
+  - 이름 잘못 부름
+  - 심사위원 판정
+  - 보류하겠습니다
+  - 요리사 심사
+  - 피자 요리사
+  - 이름 헷갈림
+  - 요리 경연
+variants:
+- text: 근데 맛피자 버거는 무슨 9000원 하냐
+  note: 디시 갤러리 글 '롯데리아 오랜만에 먹었는데 개맛있네' 본문, 협업 버거를 '맛피자 버거'로 부름
+  src: https://gall.dcinside.com/board/view/?id=comic_new6&no=7607173
+  best: true
+  text_en: But why does the 맛피자 burger cost 9,000 won
+  note_en: 'DC post body: a collab burger called the ''맛피자 burger'''
+- text: 잠시 보류하겠습니다
+  note: 같은 심사 말투의 다른 심사평(철가방 요리사 편)
+  src: https://namu.wiki/w/%EC%95%88%EC%84%B1%EC%9E%AC
+  use: false
+- text: 아이유님 맛피자말고 냉부 쉐프들 식당 가신적있나
+  note: 디시 아이유 갤러리 글 제목, 잘못 부른 '맛피자'가 셰프 별명으로 굳은 예
+  src: https://gall.dcinside.com/board/view/?id=iu_new&no=8677333
+  text_en: Has IU been to the other show's chefs' restaurants, not just 맛피자 (Matpizza)'s?
+  note_en: DC Inside IU board title; the misnamed "Matpizza" stuck
+- text: 맛피자의 정지선 셰프 티엔미미 첫 방문
+  note: 유튜브 영상 제목, 셰프를 '맛피자'로 부름
+  src: https://www.youtube.com/watch?v=YWExqab4YVM
+  text_en: Mat-pizza's first visit to chef Jung Ji-sun's Tian Mimi
+  note_en: YouTube title, calling the chef 'Mat-pizza'

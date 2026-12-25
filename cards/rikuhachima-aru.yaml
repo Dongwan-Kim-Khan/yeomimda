@@ -1,0 +1,113 @@
+id: rikuhachima-aru
+name:
+  ko: 죽여 주마, 리쿠하치마 아루
+  en: I'll Kill You, Rikuhachima Aru
+aliases:
+- 죽여주마 아루
+- 아루 탓
+- 아루 때문
+- 죽여주마 젤라티노 패러디
+kind: line
+origin:
+  region: kr
+  source: 블루 아카이브 2차 창작 만화 (무적코털 보보보 패러디)
+  year: null
+  who: 리쿠하치마 아루
+  line: 죽여 주마, 리쿠하치마 아루.
+  look: 허브티를 마시던 리쿠하치마 아루가 영문도 모른 채 '죽여 주마' 소리를 듣고 차를 쏟는 2차 창작 만화
+  verified: web
+  src: https://namu.wiki/w/%EB%A6%AC%EC%BF%A0%ED%95%98%EC%B9%98%EB%A7%88%20%EC%95%84%EB%A3%A8
+  src2: https://arca.live/b/bluearchive/79253687
+fetch:
+  query:
+  - 죽여주마 리쿠하치마 아루
+  - 리쿠하치마 아루 밈
+  - 죽여주마 젤라티노
+  urls: []
+  local: null
+meaning: 아무 잘못 없는 사람에게 엉뚱한 탓을 돌리며 놀리는 문장
+explain: 게임 〈블루 아카이브〉의 허당 캐릭터 리쿠하치마 아루를 〈무적코털 보보보〉의 '죽여주마 젤라티노' 장면에 빗댄 2차 창작 만화에서 퍼졌다. 영문도 모르고 원한을 사는 모습이 캐릭터와 딱
+  맞았다. 억울한 일을 누군가의 탓으로 장난스럽게 돌릴 때 쓴다.
+meaning_en: A playful mock-blame catchphrase derived from a Blue Archive fan parody of Bobobo-bo Bo-bobo, used when
+  pinning random disasters on an innocent scapegoat.
+emotion:
+- 억울함
+- 황당함
+- 웃김
+- 장난
+use_when:
+- 게임에서 가챠를 망치고 아무 상관 없는 친구 탓으로 몰 때
+- 팀플에서 별문제 없던 조원에게 장난스럽게 모든 책임을 떠넘길 때
+- 회사에서 서버나 와이파이가 끊기자 옆자리 동기 이름을 부르며 농담할 때
+- 요리를 태워 놓고 옆에 있던 가족이나 캐릭터 인형 탓을 할 때
+- 실제 게임 이슈가 터졌을 때 팬덤에서 허당 캐릭터 음해 드립을 칠 때
+use_when_en:
+- Joking that a totally unrelated friend ruined your gacha pull
+- Playfully blaming the most innocent group-project member for everything
+- Jokingly shouting a coworker's name when office Wi-Fi drops
+- Blaming a family member or plushie standing nearby for burnt food
+- Making running-gag scapegoat jokes in a gaming community
+avoid:
+- 정말 다툼 중이거나 상대가 진심으로 불쾌해하는 상황
+- 직장이나 학교에서 실제 괴롭힘·왕따처럼 들릴 수 있는 지목
+- 실제 범죄나 피해 사건을 다루는 글
+avoid_en:
+- Actual arguments or when the other person feels genuinely targeted
+- Workplace or school situations that could sound like real bullying
+- Posts about real crimes or victims
+swap:
+  keep:
+  - '''죽여 주마,'' 뒤에 풀네임을 그대로 붙이는 톤'
+  change:
+  - 대상이 되는 캐릭터·친구 이름
+  - 엉뚱한 원인
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 거친 말투 때문에 자막으로만 짧게 쓰거나, '음해' 콘셉트임을 아는 커뮤니티 맥락에서 쓴다.
+  example:
+    situation: 수업 끝나고 갑자기 비가 쏟아질 때
+    text: 죽여 주마, 리쿠하치마 아루.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2022-06
+risk:
+  level: mid
+  note: 게임 캐릭터를 패러디한 2차 창작 밈이고, '죽여 주마'라는 표현이 거칠어 상대와의 친분을 봐야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 리쿠하치마 아루
+  works:
+  - 블루 아카이브
+  - 무적코털 보보보
+  situations:
+  - 억까
+  - 장난 탓하기
+  - 게임 커뮤니티
+  - 허당 캐릭터
+  see:
+  - 차 뿜는 장면
+  - 만화 컷
+  - 빨간 머리 캐릭터
+  topic:
+  - 게임
+  - 애니·만화
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 블루 아카이브
+  find:
+  - 아무것도 안 했는데 원한 사는 캐릭터
+  - 블루아카 아루 차 뿜는 짤
+  - 젤라티노 패러디 만화
+  - 엉뚱하게 범인으로 몰리는 드립

@@ -1,0 +1,140 @@
+id: nomajin-underline
+name:
+  ko: 밑줄 쫙! 별표 하나! 돼지꼬리 땡땡!!
+  en: Underline! One star! Pig's tail dots!
+aliases:
+- 노마진
+- 지하철 2호선의 외로운 벤처 사업가 노마진입니다
+- ○○에게 ○○를 파는 남자
+- 하지만 ~이라는 거!
+kind: line
+origin:
+  region: kr
+  source: 개그콘서트 (KBS)
+  year: 2005
+  who: 장동혁(노마진)
+  line: 밑줄 쫙! 별표 하나! 돼지꼬리 땡땡!!
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EB%B4%89%EC%88%AD%EC%95%84%20%ED%95%99%EB%8B%B9%201%EA%B8%B0
+  src2: null
+fetch:
+  query:
+  - 밑줄 쫙 별표 하나 돼지꼬리 땡땡 노마진
+  urls:
+  - url: https://www.youtube.com/watch?v=9YzQsI_Sbqg
+    start: null
+    end: null
+    note: 'KBS COMEDY: 크큭티비(공식) — ''봉숭아학당 : 318회 밑줄 쫙! 별표 하나! 돼지꼬리…''(1037초). 제목에 문구가 있는 회차이며 대사 시각은 확정하지 못함.'
+  local: null
+meaning: 중요한 내용을 강조하라고 외치는 말
+explain: 〈개그콘서트〉 노마진 캐릭터의 대사로, 중요한 내용을 강조하라고 외치는 말. 시험 범위나 놓치면 안 되는 조항처럼 핵심을 짚을 때 쓴다.
+meaning_en: '"Underline it! One star! Pig''s-tail dots!" — shouting to mark something as important.'
+emotion:
+- 강조
+- 익살
+use_when:
+- 핵심 강조 자막
+- 시험 공부 강조 컷
+- 교수님이 시험에 꼭 나온다며 한 줄을 강조하실 때
+- 엄마가 이것만은 꼭 기억하라고 당부하실 때
+- 계약서에서 절대 놓치면 안 되는 조항을 짚을 때
+use_when_en:
+- Captions stressing the key point
+- Emphasis shots in exam study
+- When the professor stresses a line that will surely be on the exam
+- When mom tells you this one thing you must remember
+- When you point out the one clause in the contract you can't miss
+avoid:
+- 방송 원본을 길게 쓰기(저작권)
+- 강조할 핵심이 없는 컷에 쓰기
+- 밑줄·별표 그래픽 없이 문장만 쓰기
+avoid_en:
+- Long use of the original broadcast (copyright)
+- Shots with no key point to emphasize
+- Just the sentence, without underline and star graphics
+swap:
+  keep:
+  - 밑줄·별표 그래픽
+  change:
+  - 강조 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 핵심 낱말 아래 밑줄·별표 그래픽을 박에 맞춰 차례로 그린다. 무음.
+  example:
+    situation: 시험에 나온다는 부분
+    text: 밑줄 쫙! 별표 하나! 돼지꼬리 땡땡!!
+    situation_en: The part that'll be on the exam
+    text_en: Underline it! One star! Pig's-tail dots!!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 방송사 영상과 자막에 저작권이 있어요. 원본 장면은 짧게만 인용하세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 장동혁(노마진)
+  works:
+  - 개그콘서트 봉숭아 학당 1기(노마진 2005-12-04~2006-12-17)
+  situations:
+  - 중요한 내용 강조
+  - 시험 범위
+  - 핵심 정리
+  - 필기
+  - 잔소리
+  - 약장수 말투
+  see:
+  - 아저씨
+  - 칠판
+  - 선생님
+  topic:
+  - 코미디
+  - 학교
+  - 말투·대사
+  from:
+  - 개그콘서트
+  - 봉숭아 학당
+  find:
+  - 밑줄 긋기
+  - 중요한 부분
+  - 시험에 나온다
+  - 선생님 강조
+  - 별표 하나
+  - 지하철 상인
+  - 돼지꼬리 땡땡
+  - 핵심 강조
+variants:
+- text: '"나오자마자"여기가 중요함 밑줄 쫙 긋고 별표 처야함'
+  note: 디시 걸그룹 갤 글, 핵심 대목 강조
+  src: https://gall.dcinside.com/mini/board/view/?id=girlgroupwebp&no=104910
+  best: true
+  text_en: '"As soon as it''s out" — that''s the key part; underline it and put a star on it'
+  note_en: DC Inside girl-group board post stressing the key part
+- text: 지하철 2호선의 외로운 벤처 사업가 (땡전한푼) 노마진입니다.
+  note: 자기소개 유행어
+  src: https://namu.wiki/w/%EB%B4%89%EC%88%AD%EC%95%84%20%ED%95%99%EB%8B%B9%201%EA%B8%B0
+  use: false
+- text: ○○에게 ○○를 파는 남자
+  note: '노마진의 대표 유행어 틀(예: 가수에게 헤어젤을 판다는 식)'
+  src: https://namu.wiki/w/%EB%B4%89%EC%88%AD%EC%95%84%20%ED%95%99%EB%8B%B9%201%EA%B8%B0
+  use: false
+- text: ○○○! (○○○?) 그렇죠! ○○○라는 거죠~ / 하지만 ~이라는 거!
+  note: 노마진의 말투 틀
+  src: https://namu.wiki/w/%EB%B4%89%EC%88%AD%EC%95%84%20%ED%95%99%EB%8B%B9%201%EA%B8%B0
+  use: false
+- text: 별표다섯개밑줄쫙
+  note: 디시 아이마스 갤 글('부야의 ㅂ는 밸런스') 본문, 강조
+  src: https://gall.dcinside.com/board/view/?id=idolmaster_new1&no=10019362
+  text_en: Five stars and underline it!
+  note_en: DC iDOLM@STER gallery post body, for emphasis

@@ -1,0 +1,136 @@
+id: ancient-aliens
+name:
+  ko: 외계인 아저씨 (어쨌든 ~임)
+  en: Ancient Aliens
+aliases:
+- Giorgio Tsoukalos
+- Aliens
+- 고대 외계인 짤
+- 어쨌든 외계인
+kind: image
+origin:
+  region: global
+  source: History 채널 다큐멘터리 Ancient Aliens (2010 4chan 밈화)
+  year: 2010
+  who: Giorgio A. Tsoukalos
+  line: Aliens.
+  look: 뻗친 머리에 양손을 벌리고 진지한 표정으로 설명하는 남자 캡처, 아래 한 단어 펀치라인 자리.
+  verified: web
+  src: https://knowyourmeme.com/memes/ancient-aliens
+  src2: https://imgflip.com/meme/Ancient-Aliens
+fetch:
+  query:
+  - Ancient Aliens meme template
+  - 외계인 아저씨 짤
+  urls:
+  - url: https://imgflip.com/meme/Ancient-Aliens
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/26am.jpg
+  page: https://imgflip.com/meme/Ancient-Aliens
+  file: cache/_templates/ancient-aliens.jpg
+  size:
+  - 500
+  - 436
+  blank: true
+  animated: false
+  boxes:
+  - name: 원인 모를 상황
+    x: 0.04
+    y: 0.02
+    w: 0.92
+    h: 0.22
+    style: outline
+    align: center
+    valign: top
+  - name: 한 단어 결론
+    x: 0.04
+    y: 0.74
+    w: 0.92
+    h: 0.24
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: imgflip 표준 빈 틀.
+meaning: 설명 안 되는 일을 전부 '외계인' 탓으로 돌리는 짤
+explain: History 채널 다큐 〈Ancient Aliens〉에서 조르조 추칼로스가 두 손을 벌리고 설명하는 장면이다. 수수께끼마다 외계인을 끌어오는 태도를 부풀려 아래에 'Aliens' 한
+  마디를 적는다. 원인을 모르거나 설명하기 귀찮은 일을 황당한 답 하나로 퉁칠 때 쓴다.
+meaning_en: 'A classic image for blaming anything unexplained on one absurd answer: aliens.'
+emotion:
+- 황당
+- 단정
+- 음모론
+- 웃김
+use_when:
+- 빨래만 하면 양말이 한 짝씩 사라질 때
+- 어제까지 안 돌던 코드가 손도 안 댔는데 돌아갈 때
+- 냉장고에 넣어 둔 푸딩이 없어졌는데 다들 모른다고 할 때
+- 아무도 안 건드린 공유기가 시험 접수 시간에만 먹통일 때
+use_when_en:
+- When one sock vanishes every time you do laundry
+- When broken code starts working though you touched nothing
+- When your pudding is gone and nobody in the house knows anything
+- When the untouched router dies exactly at registration time
+avoid: []
+swap:
+  keep:
+  - 양손 벌린 제스처와 아래 한 단어 결론
+  change:
+  - 위 칸(현상·질문)
+  - 아래 칸(한 단어 억지 결론)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 원인을 묻는 자막 컷 바로 뒤에 짤을 띄우고 아래에 '외계인' 한 마디만 크게 적는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 방송 장면이라 저작권은 방송사에 있고, 실제 인물의 초상권도 걸려요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: There are people watching this from a screen; Aliens
+  note: imgflip 외계인 아저씨 짤
+  src: https://imgflip.com/i/b2jciq
+  best: true
+  note_en: imgflip Ancient Aliens guy meme
+- text: WHEN MY CAT STARES AT A BLANK WALL FOR 10 MINUTES
+  note: imgflip 외계인 아저씨 짤
+  src: https://imgflip.com/i/azhaos
+  note_en: imgflip Ancient Aliens guy meme
+- text: What if there aren't aliens but; Lizard people
+  note: imgflip 외계인 아저씨 짤
+  src: https://imgflip.com/i/b2g55k
+  note_en: imgflip Ancient Aliens guy meme
+labels:
+  see:
+  - 외계인
+  - 머리 뻗친 남자
+  - 양손
+  topic:
+  - 과학
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 히스토리 채널
+  find:
+  - 외계인 때문이라고 설명
+  - 머리 뻗친 아저씨
+  - 한 단어로 퉁치기
+  - 설명 귀찮을 때
+  - 양손 벌린 남자
+  - 원인 불명 외계인 탓

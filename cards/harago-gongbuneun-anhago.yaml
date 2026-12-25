@@ -1,0 +1,171 @@
+id: harago-gongbuneun-anhago
+name:
+  ko: 하라는 공부는 안하고
+  en: null
+aliases:
+- 하라는 ○○은 안 하고
+kind: image
+origin:
+  region: kr
+  source: 만화 '거인의 별' 호시 휴마가 아버지 잇테츠에게 싸대기 맞는 장면 짤방(원래 대사는 '거짓말쟁이 놈!!')
+  year: null
+  who: 호시 잇테츠(아버지)
+  line: 하라는 공부는 안하고!
+  look: 아버지가 아들을 때리고, 뒤 밥상이 엎어지려는 만화 컷
+  verified: web
+  src: https://namu.wiki/w/%ED%95%98%EB%9D%BC%EB%8A%94%20%EA%B3%B5%EB%B6%80%EB%8A%94%20%EC%95%88%ED%95%98%EA%B3%A0
+fetch:
+  query:
+  - 하라는 공부는 안하고 거인의 별 짤
+  urls: []
+  local: null
+template:
+  url: https://lh3.googleusercontent.com/-CsZZ5pwTVuk/Wo6gfQ6TBpI/AAAAAAABU7A/JDylv0lqw8QT93Phkw0wGXtClD_3LNUVACHMYCw/s0/b936bbcacfc1b56a728123590bdba34731322f17.gif
+  page: https://namu.wiki/w/%ED%95%98%EB%9D%BC%EB%8A%94%20%EA%B3%B5%EB%B6%80%EB%8A%94%20%EC%95%88%ED%95%98%EA%B3%A0
+  file: cache/_templates/harago-gongbuneun-anhago.gif
+  size:
+  - 360
+  - 285
+  blank: false
+  animated: true
+  boxes: []
+  caption: bottom
+  note: 거인의 별 밥상 뒤집히는 싸대기 움직이는 GIF('하라는 공부는 안하고!!' 포함). 세로 285px로 300px 미만이나 원본 GIF 유지(hotlink_ok=true).
+meaning: 해야 할 일은 안 하고 딴짓하는 것을 꾸짖거나 자조하는 짤
+explain: 만화 『거인의 별』에서 아버지가 아들 호시 휴마의 뺨을 때리는 장면이다. 원래 대사는 다르지만 국내에서는 이 문구가 붙어 퍼졌다. '하라는 ○○은 안 하고'로 바꿔, 본업을 제쳐 두고
+  딴짓할 때 쓴다.
+meaning_en: '''Instead of studying like you''re told'': a manga slap image for scolding or mocking yourself for
+  slacking off.'
+emotion:
+- 꾸중
+- 자조
+use_when:
+- 과제를 켜 놓고 책상 서랍 정리를 두 시간째 하고 있을 때
+- 좋아하는 작가가 연재는 쉬면서 SNS만 열심히 올릴 때
+- 길드원이 레벨은 안 올리고 캐릭터 옷만 갈아입힐 때
+- 근무 시간에 점심 메뉴 투표를 만들다가 상사와 눈이 마주쳤을 때
+use_when_en:
+- When you've spent two hours tidying a drawer instead of the assignment
+- When your favorite author posts nonstop but never updates the series
+- When a guildmate changes outfits instead of leveling up
+- When your boss catches you making a lunch poll at work
+avoid:
+- 진짜 폭력을 웃음으로 소비하는 장면에 쓰기
+- 만화 컷을 공모전·광고 영상에 그대로 쓰기(저작권)
+- '''하라는 ○○는 안하고'' 틀을 바꾸기'
+avoid_en:
+- Scenes that treat real violence as a laugh
+- Using comic panels in contest entries or ads (copyright)
+- Changing the 'instead of the ○○ you're told to do' pattern
+swap:
+  keep:
+  - 아버지의 호통+뺨 컷
+  - '''하라는 ○○는 안하고'' 틀'
+  change:
+  - ○○ 자리
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2.0초, 무음. 놀다 걸린 컷 직후에 짤을 붙이고 ○○ 자리만 바꾼다.
+  example:
+    situation: 시험 전날 방 청소
+    text: 하라는 공부는 안하고!
+    situation_en: Cleaning my room the night before the exam
+    text_en: Instead of studying like you're told!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 만화 컷에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 호시 휴마(맞는 아들)
+  - 호시 잇테츠(때리는 아버지)
+  - 호시 아키코(누나, 뒤 인물)
+  works:
+  - 거인의 별
+  - 신약 거인의 별 하나가타
+  - 은혼 271화(패러디)
+  - 이말년씨리즈(패러디)
+  - 주유소 습격사건
+  - 말죽거리 잔혹사
+  situations:
+  - 공부 안 함
+  - 딴짓
+  - 자조
+  - 잉여
+  - 꾸중
+  - 게임
+  - 시험
+  - 과제
+  see:
+  - 아버지
+  - 아들
+  - 밥상
+  - 만화
+  - 주먹
+  topic:
+  - 가족
+  - 학교
+  - 애니·만화
+  from:
+  - 거인의 별
+  - 이말년씨리즈
+  find:
+  - 밥상 엎는 아빠
+  - 아들 때리는 아버지 만화
+  - 공부 안 하고 딴짓
+  - 아버지에게 혼나는 아들
+  - 하라는 건 안 하고
+  - 딴짓하는 사람 놀림
+  - 일본 만화 아버지
+  - 온라인만 하는 사람
+variants:
+- text: 하라는 렙업은 안 하고
+  note: 채팅만 하는 온라인 게이머에게
+  src: https://namu.wiki/w/%ED%95%98%EB%9D%BC%EB%8A%94%20%EA%B3%B5%EB%B6%80%EB%8A%94%20%EC%95%88%ED%95%98%EA%B3%A0
+  text_en: Instead of leveling up like you're told
+  note_en: Said to gamers who only chat
+- text: 하라는 연재는 안 하고
+  note: 연재 중단한 작가에게
+  src: https://namu.wiki/w/%ED%95%98%EB%9D%BC%EB%8A%94%20%EA%B3%B5%EB%B6%80%EB%8A%94%20%EC%95%88%ED%95%98%EA%B3%A0
+  text_en: Instead of writing the series like you're told…
+  note_en: Said to an author who paused a series
+- text: 하라는 일은 안하고!
+  note: 아들과 아버지 얼굴을 바꾼 반대 버전
+  src: https://namu.wiki/w/%ED%95%98%EB%9D%BC%EB%8A%94%20%EA%B3%B5%EB%B6%80%EB%8A%94%20%EC%95%88%ED%95%98%EA%B3%A0
+  use: false
+- text: 먹으라는 밥은 안 먹고!
+  note: 누나가 좌우 싸대기 날리는 버전
+  src: https://namu.wiki/w/%ED%95%98%EB%9D%BC%EB%8A%94%20%EA%B3%B5%EB%B6%80%EB%8A%94%20%EC%95%88%ED%95%98%EA%B3%A0
+  use: false
+- text: 오르라는 월급은 안 오르고
+  note: 내꿈은 정규직의 알바왕
+  src: https://namu.wiki/w/%ED%95%98%EB%9D%BC%EB%8A%94%20%EA%B3%B5%EB%B6%80%EB%8A%94%20%EC%95%88%ED%95%98%EA%B3%A0
+  best: true
+  text_en: The salary that's supposed to go up isn't going up
+  note_en: The 'Part-time King' of '내꿈은 정규직'
+- text: 자라는 잠은 안 자고
+  note: 공감.jpg 95화
+  src: https://namu.wiki/w/%ED%95%98%EB%9D%BC%EB%8A%94%20%EA%B3%B5%EB%B6%80%EB%8A%94%20%EC%95%88%ED%95%98%EA%B3%A0
+  text_en: Instead of sleeping like you're told
+  note_en: 'Parody in the write-up: webtoon Gonggam.jpg ep. 95'
+- text: 사라는 <라이언 일병 구하기> 피규어는 안 사고!
+  note: 마린블루스 시즌 2.5
+  src: https://namu.wiki/w/%ED%95%98%EB%9D%BC%EB%8A%94%20%EA%B3%B5%EB%B6%80%EB%8A%94%20%EC%95%88%ED%95%98%EA%B3%A0
+  text_en: Instead of buying the Saving Private Ryan figure like you're told!
+  note_en: Marine Blues season 2.5
+- text: 하라는 공부는 안하고!!
+  note: 거인의 별 아버지가 아들 때리는 짤방 대사
+  src: https://namu.wiki/w/%ED%95%98%EB%9D%BC%EB%8A%94%20%EA%B3%B5%EB%B6%80%EB%8A%94%20%EC%95%88%ED%95%98%EA%B3%A0
+  use: false

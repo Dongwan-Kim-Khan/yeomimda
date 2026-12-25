@@ -1,0 +1,123 @@
+id: let-him-cook
+name:
+  ko: Let him cook
+  en: Let him cook
+aliases:
+- Let that boy cook
+- 렛힘쿡
+- 잠깐, 그가 요리하게 두세요
+- Who let him cook
+kind: line
+origin:
+  region: global
+  source: Lil B 유튜브 영상·곡 (2010)
+  year: 2010
+  who: Lil B
+  line: Let him cook
+  look: 누군가 엉뚱하거나 대단한 일을 시작하려 할 때 말리지 말고 두자는 글·짤
+  verified: web
+  src: https://knowyourmeme.com/memes/let-him-cook-let-that-boy-cook
+  src2: https://www.dailydot.com/unclick/let-him-cook-meme/
+fetch:
+  query:
+  - Let him cook
+  - Who let him cook
+  - Let Russ cook
+  urls: []
+  local: null
+meaning: 방해하지 말고 실력을 발휘하게 일단 지켜보자는 말
+explain: 미국 래퍼 릴 비(Lil B)가 2010년에 퍼뜨린 'Let that boy cook'에서 왔다. 여기서 'cook'은 자기만의 솜씨로 멋진 결과를 만든다는 속어다. 지금은 누군가의 아이디어·플레이·플러팅이
+  처음엔 이상해 보여도 막지 말고 끝까지 보자는 뜻으로, 반대로 망했을 땐 'Who let him cook?'으로 비꼰다.
+meaning_en: Slang popularized by rapper Lil B in 2010 meaning to stop interrupting someone and let them execute
+  their idea or show their skill, often used earnestly or sarcastically.
+emotion:
+- 기대
+- 흥미
+- 놀람
+- 비꼼
+use_when:
+- 팀플에서 조용하던 팀원이 갑자기 기발한 발표 아이디어를 꺼냈을 때
+- 게임에서 아군이 이상한 템트리를 가는데 한타를 연달아 이길 때
+- 친구가 엉뚱한 고백 멘트를 짜 와서 일단 보내 보라고 부추길 때
+- 요리나 디자인 초안이 난해하지만 결과물이 나올 때까지 기다려 줄 때
+- 스포츠 경기에서 교체 투입된 선수가 연속 득점을 시작했을 때
+use_when_en:
+- When a quiet teammate suddenly pitches a wild presentation idea
+- When a teammate builds weird items in a game and starts winning fights
+- When a friend drafts an awkward confession text and you tell them to send it
+- When a rough design or recipe looks chaotic before it comes together
+- When a substitute player enters a match and starts scoring nonstop
+avoid:
+- 진짜 화재나 주방 사고를 다룬 안전 뉴스
+- 실제로 해로운 행동을 말려야 하는 심각한 상황
+avoid_en:
+- Safety news about real kitchen fires or accidents
+- Serious situations where harmful behavior needs to be stopped
+swap:
+  keep:
+  - 일단 막지 말고 지켜보자는 말투
+  - cook(요리) 비유
+  change:
+  - 대명사(him·her·them·선수 이름)
+  - 감탄 또는 비꼼 어조
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 말풍선이나 화면 자막으로 1~2초 띄워 두고, 직후에 성공 또는 실패 결과를 붙이면 웃기다.
+  example:
+    situation: 친구가 이상한 PPT 구상을 들고 왔는데 막지 말라고 할 때
+    text: 일단 Let him cook
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 흔한 영어 속어 문구라 따로 저작권 부담은 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Lil B
+  works: []
+  situations:
+  - 관망
+  - 응원
+  - 반전
+  - 조롱
+  see:
+  - 글자
+  - 토이 스토리 우디 짤
+  topic:
+  - 영어권 밈
+  - 말투·대사
+  - 줄임말·신조어
+  - 게임
+  from:
+  - Lil B
+  - X(트위터)
+  - 틱톡
+  find:
+  - 그가 요리하게 둬
+  - 요리하게 내버려 둬
+  - 일단 지켜보자 영어
+  - 누가 요리하라고 했냐
+  - let her cook
+variants:
+- text: Who let him cook?
+  note: 형편없는 의견이나 결과를 보고 비꼴 때 쓰는 말
+  src: https://www.dictionary.com/e/slang/let-him-cook/
+  text_en: Who let him cook?
+  note_en: Sarcastic twist used when someone posts a terrible take or fails badly
+- text: Let Russ cook
+  note: NFL 쿼터백 러셀 윌슨을 두고 퍼진 변형 표현
+  src: https://www.dailydot.com/unclick/let-him-cook-meme/
+  text_en: Let Russ cook
+  note_en: Sports variant used for NFL quarterback Russell Wilson

@@ -1,0 +1,136 @@
+id: bravo-six-going-dark
+name:
+  ko: Bravo Six, Going Dark (잠수·집중 모드)
+  en: Bravo Six, Going Dark
+aliases:
+- 브라보 식스 고잉 다크
+- Bravo Six Going Dark
+- 프라이스 대위 야간투시경
+kind: scene
+origin:
+  region: global
+  source: '게임 콜 오브 듀티: 모던 워페어 (2019) 트레일러'
+  year: 2019
+  who: 존 프라이스 대위
+  line: Bravo Six, going dark.
+  look: 비장한 표정의 프라이스 대위가 야간투시경을 눈앞으로 내리며 시야가 초록빛/어둠으로 바뀌는 클로즈업 샷.
+  verified: checked
+  src: https://knowyourmeme.com/memes/bravo-six-going-dark
+  src2: https://en.wikipedia.org/wiki/Call_of_Duty:_Modern_Warfare_(2019_video_game)
+fetch:
+  query:
+  - Bravo Six going dark meme
+  - 브라보 식스 고잉 다크
+  urls:
+  - url: https://www.youtube.com/watch?v=AD35vjDNcyk
+    start: '0:31.8'
+    end: '0:35.8'
+    note: subs / mid
+  local: null
+meaning: 연락을 끊고 잠수하겠다고 비장하게 알리는 말
+explain: '게임 ''콜 오브 듀티: 모던 워페어''(2019) 공개 영상에서 프라이스 대위가 야간투시경을 내리며 하는 대사다. 작전상 불을 끄고 움직인다는 뜻인데, 갑자기 꺼지거나 잠수하는 상황에
+  붙인다. 뭔가에 몰두하러 사라질 때 쓴다.'
+meaning_en: 'A dramatic ''going dark'': cutting contact to focus or disappear'
+emotion:
+- 비장
+- 집중
+- 쿨함
+- 웃김
+use_when:
+- 시험 일주일 전에 SNS 앱을 지우겠다고 선언할 때
+- 배터리가 1퍼센트 남아 폰이 곧 꺼질 때
+- 새벽에 방 불을 끄고 게임을 시작할 때
+- 주말 내내 아무 연락도 안 받고 잠만 자겠다고 할 때
+use_when_en:
+- When you announce you're deleting social apps before exams
+- When your phone hits 1% and is about to die
+- When you switch off the lights and start gaming at dawn
+- When you vow to ignore everyone and sleep all weekend
+avoid:
+- 실제 위험·잠적 암시
+avoid_en:
+- Hinting at real danger or a real disappearance
+swap:
+  keep:
+  - 야간투시경 내리는 동작
+  - '"Bravo Six, going dark"'
+  change:
+  - 잠수/집중하는 사유 자막
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 대사와 함께 폰을 뒤집거나 불을 끄는 컷을 붙이고 곧바로 화면을 초록빛으로 바꾼다.
+  example:
+    situation: 시험 D-3 단톡방 알림 끄고 도서관 입장
+    text: Bravo Six, going dark.
+    situation_en: 'Exam D-3: mute the group chat, enter the library'
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 게임 트레일러 원본의 권리는 Activision에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Captain Price
+  works:
+  - 'Call of Duty: Modern Warfare (2019)'
+  situations:
+  - 잠수
+  - 집중
+  - 새벽
+  - 시험
+  - 다크모드
+  see:
+  - 군인
+  - 야간투시경
+  - 초록 화면
+  - 어둠
+  topic:
+  - 게임
+  - 군대
+  - 효과음
+  from:
+  - 콜 오브 듀티
+  find:
+  - 야간투시경 내리는 장면
+  - 잠수 탈 때
+  - 연락 끊고 몰입
+  - 비장한 선언
+  - 불 끄고 집중
+  - 지금부터 조용히 한다
+variants:
+- text: '"브라보 식스, 모기 다운"'
+  note: 루리웹 댓글, 모기 잡는 상황에 대사 변형
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/75242385
+  best: true
+  text_en: '"Bravo Six, mosquito down"'
+  note_en: Ruliweb comment; line tweaked for killing a mosquito
+- text: WHEN YOU TURN ON INCOGNITO MODE IN GOOGLE
+  note: imgflip Bravo Six 짤
+  src: https://imgflip.com/i/881dpc
+  note_en: imgflip Bravo Six meme
+- text: 'MY PHONE BATTERY AT 1%; MY PHONE:'
+  note: imgflip Bravo Six 짤
+  src: https://imgflip.com/i/8irj7c
+  note_en: imgflip Bravo Six meme
+- text: 고려거란) 브라보 식스 고잉 다크
+  note: 루리웹 유머 게시판 글 제목, 사극 야간 장면에 대사를 붙임
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/64434816
+  text_en: Goryeo-Khitan War) 브라보 식스 고잉 다크 (Bravo Six, going dark)
+  note_en: Ruliweb humor board title; line on a period-drama night scene
+- text: 유게이 6, Going Dark.
+  note: 루리웹 댓글, '브라보' 자리에 자기들(유게이)을 넣어 변형
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/76660200
+  text_en: Yugei (Ruliweb humor users) 6, Going Dark.
+  note_en: Ruliweb comment; 'Bravo' swapped for themselves

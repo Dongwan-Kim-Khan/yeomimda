@@ -1,0 +1,141 @@
+id: miwo-challenge
+name:
+  ko: 미워 챌린지
+  en: null
+aliases:
+- Crush 미워 챌린지
+- 미워 챌린지 황세훈
+- Ego 챌린지
+- Crush 미워
+- wonderego
+kind: format
+origin:
+  region: kr
+  source: 황세훈 안무 — Crush 〈미워 (Ego)〉(곡 2023) 하이라이트 구간 챌린지(2026)
+  year: 2026
+  who: 황세훈(안무가)
+  line: null
+  look: Crush 〈미워 (Ego)〉 하이라이트에 맞춘 안무. 아이돌 2인(또는 1인)이 같은 구간을 추는 숏폼
+  verified: checked
+  src: https://namu.wiki/w/%EB%AF%B8%EC%9B%8C%20%EC%B1%8C%EB%A6%B0%EC%A7%80
+fetch:
+  query:
+  - 미워 챌린지 황세훈
+  - Crush 미워 Ego challenge
+  urls:
+  - url: https://www.youtube.com/watch?v=sSZ7WOZVggc
+    start: '0:00.0'
+    end: '0:14.3'
+    note: 미워 챌린지 숏츠(2026-02-02, 14초).
+  local: null
+meaning: Crush의 '미워' 후렴에 맞춰 추는 춤 챌린지
+explain: 황세훈이 2023년에 나온 Crush의 '미워 (Ego)' 하이라이트 구간에 안무를 붙인 챌린지다. 2026년에 여러 아이돌이 따라 추면서 곡이 다시 올라왔다. 친구와 같은 안무를 맞춰
+  찍고 놀 때 쓴다.
+meaning_en: A dance challenge to Crush's 'Miwo (Ego)' that pushed the song back up.
+emotion:
+- 설렘
+- 귀여움
+use_when:
+- 시험 끝난 날 동기와 빈 강의실에서 안무를 맞출 때
+- 알바 마감 뒤 동료와 거울 앞에서 한 번 춰 볼 때
+- 삐친 친구를 풀어 주려고 앞에서 춤출 때
+- 축제 무대 전에 짧은 홍보 영상을 둘이 찍을 때
+use_when_en:
+- When you and a classmate run the moves in an empty room after exams
+- When coworkers try it by the mirror after closing
+- When you dance to cheer up a sulking friend
+- When two of you film a teaser before a festival stage
+avoid:
+- 곡·안무 원본을 그대로 길게 깔기(음원·안무 저작권)
+- 상업·광고 영상에 쓰기
+- 안무 하이라이트 구간이 아닌 곳에서 시작하기
+avoid_en:
+- Playing the original song and dance as is, at length (copyright)
+- Commercial or ad videos
+- Starting anywhere other than the choreography highlight
+swap:
+  keep:
+  - 〈미워 (Ego)〉 하이라이트 구간 + 안무
+  change:
+  - 참여자
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 두 사람을 정면 한 화면에 담아 하이라이트 구간만 4초 찍고, 첫 동작을 박자에 맞춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 노래(Crush)와 안무 모두 저작권이 있어요. 상업이나 광고 영상에는 곡 사용 여부를 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 황세훈(안무가)
+  - Crush
+  - 케이주
+  - 동현(KickFlip)
+  - 영재·경민(TWS)
+  - 시온·재희(NCT WISH)
+  - 리즈(IVE)
+  - 가을·레이(IVE)
+  - 채령(ITZY)
+  - 디노(세븐틴)
+  - 슈화(i-dle)
+  - 사나·쯔위·채영(TWICE)
+  - 하민(PLAVE)
+  works:
+  - 미워 (Ego)(Crush, 2023)
+  situations:
+  - 아이돌 챌린지
+  - 댄스 챌린지
+  - 역주행
+  - 하이라이트 구간
+  - 커플 안무
+  - 숏폼
+  see:
+  - 춤
+  - 아이돌
+  - 두 사람
+  topic:
+  - 틱톡 챌린지
+  - 춤
+  - 아이돌
+  from:
+  - Crush
+  - TWS
+  - KickFlip
+  find:
+  - 아이돌 안무 챌린지
+  - 하이라이트 춤
+  - 역주행한 노래 춤
+  - 둘이 추는 춤
+  - 숏폼 안무
+  - Crush 노래 챌린지
+  - 같은 구간 따라 추기
+  - 남자 아이돌 안무
+variants:
+- text: 갤주 때문에 귀여운 미워 챌린지
+  note: '디시 갤 글 제목: 갤 주인공(연예인)의 챌린지 영상'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=beo&no=8049
+  best: true
+  text_en: The 미워 (Miwo) challenge, cute because of our gallery's star
+  note_en: 'DC gallery title: the celebrity''s challenge video'
+- text: 텔냥이 미워 챌린지 보고 릴렉스 하자리
+  note: '디시 걸그룹 갤 글 제목: 아이돌이 올린 미워 챌린지 영상 공유'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kpopgirlgroup&no=1842684
+  text_en: Let's relax watching 텔냥이's 미워 challenge
+  note_en: DC girl-group gallery title sharing an idol's challenge video
+- text: 챌린지 미워 해줬으면 좋겠노
+  note: '디시 펫캠 갤 글 제목: 반려동물 영상으로도 해 보길 바람'
+  src: https://gall.dcinside.com/mini/board/view/?id=petcam&no=1146
+  text_en: I wish they'd do the 미워 challenge
+  note_en: 'DC pet-cam gallery title: hoping for a pet video version'

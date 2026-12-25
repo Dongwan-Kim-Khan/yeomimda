@@ -1,0 +1,125 @@
+id: injeong
+name:
+  ko: 인정? 어 인정
+  en: Agreed? Yeah, Agreed (Injeong)
+aliases:
+- ㅇㅈ? ㅇㅇㅈ
+- ㅇㅈ
+- 동의? 어 보감
+kind: line
+origin:
+  region: kr
+  source: 인터넷 방송 채팅·2010년대 급식체
+  year: null
+  who: 인터넷 방송·10대 온라인 커뮤니티
+  line: 인정? 어 인정
+  look: 질문과 대답을 혼자 주고받으며 동의를 강조하는 자문자답 말투
+  verified: web
+  src: https://namu.wiki/w/%E3%85%87%E3%85%88
+  src2: https://www.busan.com/view/busan/view.php?code=20171114000331
+fetch:
+  query:
+  - 인정 어 인정
+  - ㅇㅈ ㅇㅇㅈ
+  - 동의 어 보감
+  urls: []
+  local: null
+meaning: 혼자 묻고 답하며 상대의 공감을 재촉하는 유행어
+explain: 인터넷 방송 채팅의 'ㅇㅈ(인정)'에서 퍼진 10대 급식체 말투다. '인정? 어 인정'처럼 혼자 묻고 답하며, 2017년에는 '동의? 어 보감' 같은 말장난 변형도 나왔다. 상대 대답을
+  기다리지 않고 유쾌하게 공감을 몰아갈 때 쓴다.
+meaning_en: A self-answered call-and-response catchphrase from 2010s Korean teen slang ('geupsikche'), asking for
+  and immediately granting agreement.
+emotion:
+- 공감
+- 장난
+- 추억
+use_when:
+- 친구와 탕수육 부먹·찍먹 같은 소소한 논쟁에 동의받고 싶을 때
+- 2010년대 중후반 급식체 콘셉트로 추억 토크를 할 때
+- 당연한 사실을 일부러 거창하게 강조하며 웃기고 싶을 때
+- 상대 대답을 기다리지도 않고 혼자 결론 내는 장난을 칠 때
+use_when_en:
+- When pushing a friend to agree on a trivial debate like sauce dipping
+- When doing a nostalgic throwback to 2010s Korean teen slang
+- When humorously hyping up an obvious fact
+- When playfully answering your own question before anyone else can
+avoid:
+- 진지한 토론이나 갈등 상황에서 상대를 무시하는 태도
+- 공식 발표문이나 격식이 필요한 자리
+avoid_en:
+- Dismissing someone during a serious debate or conflict
+- Official announcements or formal settings
+swap:
+  keep:
+  - 묻고 바로 스스로 답하는 리듬
+  - 짧고 경쾌한 두 박자 끊어 말하기
+  change:
+  - 동의를 구할 대상이나 상황
+  - 비슷한 발음의 말장난 짝
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 질문('인정?')과 대답('어 인정')을 화면 좌우나 위아래로 시간차 띄우면 자문자답 리듬이 산다.
+  example:
+    situation: 금요일 오후 수업이 휴강 됐을 때 친구에게
+    text: 오늘 저녁 치킨 인정? 어 인정
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 흔한 유행어라 말로 쓰는 데는 저작권 부담이 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 공감
+  - 장난
+  - 논쟁
+  - 급식체
+  see:
+  - 초성 ㅇㅈ
+  - 자막
+  topic:
+  - 말투·대사
+  - 예능
+  - 줄임말·신조어
+  from:
+  - 아프리카TV
+  - 급식체
+  find:
+  - 혼자 묻고 답하는 급식체
+  - 2017년 급식체 유행어
+  - 동의보감 말장난 유래
+  - 노인정 ㄴㅇㅈ
+variants:
+- text: 동의? 어 보감
+  note: 부산일보 2017년 기사에 소개된 동의보감 말장난 변형
+  src: https://www.busan.com/view/busan/view.php?code=20171114000331
+  text_en: Agree? Uh, Bogam
+  note_en: A pun playing on the medical text Dongui Bogam, cited in a 2017 Busan Ilbo article
+- text: 린정? 어 린정
+  note: 부산일보 2017년 기사에 소개된 초성 발음 변형
+  src: https://www.busan.com/view/busan/view.php?code=20171114000331
+  text_en: Linjeong? Uh, linjeong
+  note_en: A consonant-swap variation cited in a 2017 Busan Ilbo article
+- text: 이동휘? 박보검
+  note: 부산일보 2017년 기사에 소개된 배우 이름 말장난 변형
+  src: https://www.busan.com/view/busan/view.php?code=20171114000331
+  text_en: Lee Dong-hwi? Park Bo-gum
+  note_en: A celebrity-name wordplay spin-off cited in a 2017 Busan Ilbo article
+- text: 용비? 어 천가
+  note: 부산일보 2017년 기사에 소개된 고전 제목 말장난 변형
+  src: https://www.busan.com/view/busan/view.php?code=20171114000331
+  text_en: Yongbi? Uh, cheonga
+  note_en: A wordplay spin-off on the classic text Yongbieocheonga, cited in a 2017 Busan Ilbo article

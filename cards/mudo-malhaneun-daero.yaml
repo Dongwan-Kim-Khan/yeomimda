@@ -1,0 +1,126 @@
+id: mudo-malhaneun-daero
+name:
+  ko: 말하는 대로 (서해안 고속도로 가요제)
+  en: As I Say (West Coast Highway Gayoje)
+aliases:
+- 처진 달팽이
+- 말하는 대로 무도
+- 서해안 가요제 말하는 대로
+- 무도 가요제 유재석 이적
+kind: sound
+origin:
+  region: kr
+  source: 무한도전 (MBC) 서해안 고속도로 가요제 (유재석·이적)
+  year: 2011
+  who: 유재석·이적 (처진 달팽이)
+  line: null
+  look: 무대 연출로 회자된 곡. 가요제 다시 보고 싶은 무대 1위
+  verified: checked
+  src: https://namu.wiki/w/%EB%AC%B4%ED%95%9C%EB%8F%84%EC%A0%84%20%EA%B0%80%EC%9A%94%EC%A0%9C
+fetch:
+  query:
+  - 무한도전 말하는 대로 서해안 고속도로 가요제
+  urls:
+  - url: https://www.youtube.com/watch?v=t_kGWR2RD1Y
+    start: '0:46.8'
+    end: '0:51.8'
+    note: 'TV-People(공식) — 나무위키 가요제 문서: 2011 서해안 고속도로 가요제 이적(처진 달팽이)+유재석 ''말하는 대로'', 울림 있는 가사·여운 남는 연출로 회자, 2015
+      ''다시 보고 싶은 가요제 무대 1위''로 특별 무대.'
+  local: null
+meaning: 울림 있는 응원송
+explain: 〈무한도전〉 서해안 고속도로 가요제(2011)에서 유재석·이적이 처진 달팽이로 부른 곡. 무대로 회자되는 응원송이라 위로·응원·배웅 장면의 엔딩에 쓴다.
+meaning_en: '''As I Say'', a moving song from Infinite Challenge''s highway song festival — an anthem of encouragement.'
+emotion:
+- 감동
+- 위로
+use_when:
+- 응원·위로 장면의 엔딩
+- 시험 끝난 친구에게 수고했다고 응원할 때
+- 졸업식 날 서로를 응원하며 걸어 나갈 때
+- 새로운 도전을 앞둔 친구를 배웅하는 장면
+use_when_en:
+- Ending for cheering or comforting scenes
+- When you cheer a friend on after their exam
+- When classmates walk out of graduation cheering each other
+- A scene of seeing off a friend facing a new challenge
+avoid:
+- 가사를 자막에 옮겨 적기
+- 진심 위로가 아닌 비꼬기에 쓰기
+- 학교·공모전 제출 영상(음원 저작권)
+avoid_en:
+- Copying the lyrics into captions
+- Using it for sarcasm instead of sincere comfort
+- School or contest videos (music copyright)
+swap:
+  keep:
+  - 곡 분위기
+  change:
+  - 없음
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안쪽. 응원·위로 엔딩 컷에서 곡이 시작되는 순간을 마지막 장면 박에 맞춘다. 원음 -12~-6dB.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 노래에 가수와 방송사의 저작권이 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 유재석
+  - 이적
+  - 처진 달팽이(유재석·이적 팀명)
+  works:
+  - 무한도전 서해안 고속도로 가요제(2011-06-09, 행담도휴게소)
+  - 말하는 대로
+  situations:
+  - 위로
+  - 도전
+  - 꿈
+  - 응원
+  - 감동
+  - 무도 명장면
+  - 용기
+  see:
+  - 가수
+  - 무대
+  - 고속도로
+  topic:
+  - 예능
+  - 노래
+  from:
+  - 무한도전
+  - 무도
+  - 서해안 고속도로 가요제
+  find:
+  - 가요제 명곡
+  - 울림 있는 응원송
+  - 무대 연출
+  - 유재석 이적 노래
+  - 고속도로 휴게소 무대
+  - 응원해 주는 노래
+  - 잔잔한 노래
+  - 다시 보고 싶은 무대
+variants:
+- text: 포기하기 직전 들어야 할  노래 | 말하는대로 | 유재석 | 이적
+  note: '유튜브 영상 제목: 지쳤을 때 힘내라는 노래로 올림'
+  src: https://www.youtube.com/watch?v=mH5vx4G7ArY
+  best: true
+  text_en: A song to hear right before giving up | As I Say | Yoo Jae-suk | Lee Juck
+  note_en: YouTube title; posted as a cheer-up song when worn out
+- text: '[2025 수능 D-50 응원송♫] 말하는 대로 – 노승욱 강사 (full ver.)'
+  note: '유튜브 영상 제목: 학원 강사가 수험생 응원송으로 부름'
+  src: https://www.youtube.com/watch?v=cEBDkbXiYS8
+  text_en: '[2025 CSAT D-50 cheer song♫] 말하는 대로 (As I Say) – instructor Noh Seung-wook (full ver.)'
+  note_en: 'YouTube title: a cram-school teacher sings for test-takers'

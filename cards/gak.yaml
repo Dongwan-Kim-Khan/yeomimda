@@ -1,0 +1,135 @@
+id: gak
+name:
+  ko: 각 (유행어)
+  en: Gak
+aliases:
+- -각
+- 팜각
+- 킬각
+- 치킨각
+- 고소각
+- 쇼츠각
+- 진입각
+- 샷각
+- 포각
+kind: line
+origin:
+  region: kr
+  source: 당구 '각도'에서 → 2000년대 초 포트리스2 '포각'·카오스 '팜각' → 2010년대 리그 오브 레전드(김동수 입버릇)로 퍼짐 (나무위키)
+  year: null
+  who: null
+  line: 무엇인가를 하기 적절하거나 벌어질 것 같은 상황·시기. 팜각, 포각 등
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EA%B0%81(%EC%9C%A0%ED%96%89%EC%96%B4)
+fetch:
+  query:
+  - 각 유행어 뜻
+  urls: []
+  local: null
+meaning: 조짐이 보인다는 뜻. 2023년 표준국어대사전에 수록
+explain: '''팜각'', ''치킨각''처럼 무언가를 하기 알맞은 상황이나 조짐이 보인다는 뜻. 당구 ''각도''에서 왔고 2023년 표준국어대사전에 올랐다.'
+meaning_en: '''Gak'' = it looks like something is about to happen (''it''s ___ time''); added to the standard dictionary
+  in 2023.'
+emotion:
+- 기대
+- 예감
+use_when:
+- '''OO각'' 자막'
+- 하늘을 보니 비 올 각이 나올 때
+- 오늘은 치킨을 시킬 각이 나왔을 때
+- 지금 라면 먹을 각이 딱 잡힐 때
+use_when_en:
+- '''___ gak'' captions'
+- When the sky tells you rain is coming
+- When tonight is clearly a chicken-delivery kind of night
+- When the moment is perfect for instant noodles
+avoid:
+- '''OO각'' 틀 없이 단어만 쓰기'
+- 진지한 판단(의학·법률)에 쓰기
+avoid_en:
+- The word alone, without the 'OO각' frame
+- Serious judgments (medical, legal)
+swap:
+  keep:
+  - '''OO각'' 틀'
+  change:
+  - 앞 낱말
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 조짐이 보이는 컷에 'OO각' 문구를 박에 맞춰. 소리 없음.
+  example:
+    situation: 벌써 해가 짐
+    text: 오늘 밤샘각
+    situation_en: The sun's already down
+    text_en: Tonight's an all-nighter 각 (looks like it's coming)
+tts:
+  ok: true
+  read: '**각**~ / 나왔다~'
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 김동수
+  - 보겸
+  - 철구
+  - 로이조
+  works:
+  - 카오스
+  - 리그 오브 레전드
+  - 포트리스2
+  - 하스스톤
+  - 배틀그라운드
+  situations:
+  - 조짐
+  - 타이밍
+  - 기회
+  - 게임
+  - 치킨
+  - 예감
+  - 상황 판단
+  topic:
+  - 줄임말·신조어
+  - 게임
+  - 인터넷 문화
+  from:
+  - 리그오브레전드
+  - 롤
+  - 배틀그라운드
+  find:
+  - 할 때가 된 것 같다
+  - 뒤에 각 붙이는 말
+  - 조짐이 보일 때
+  - 치킨 먹을 타이밍
+  - 될 것 같은 분위기
+  - ~할 각 보인다
+  - 상황 판단하는 말
+  - 게이머 은어
+variants:
+- text: 이거 치킨 각 아니냐?
+  note: 지금 치킨을 먹기 좋은 때, 또는 배틀그라운드에서 1등 할 상황이라는 뜻
+  src: https://namu.wiki/w/%EA%B0%81(%EC%9C%A0%ED%96%89%EC%96%B4)
+  best: true
+  text_en: Isn't this 치킨 각 (chicken time)?
+  note_en: 'Namuwiki: time for chicken, or about to win in PUBG'
+- text: 각도기는 알아서 들고 다녀라
+  note: '''고소각''을 잘 재라는 뜻으로 쓰는 말, 행동을 절제 못 해 고소 여지를 만들면 ''각도기를 깨다''라고도 함'
+  src: https://namu.wiki/w/%EA%B0%81(%EC%9C%A0%ED%96%89%EC%96%B4)
+  text_en: Carry your own 각도기 (protractor) around
+  note_en: 'Namuwiki: ''measure the lawsuit angle'' — watch your behavior'
+- text: 쇼츠각
+  note: 2020년대 숏폼이 유행하며 생긴 말, 방송 중 쇼츠로 올릴 만한 장면이 나올 때
+  src: https://namu.wiki/w/%EA%B0%81(%EC%9C%A0%ED%96%89%EC%96%B4)
+  use: false

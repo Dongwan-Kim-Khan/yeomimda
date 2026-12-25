@@ -1,0 +1,133 @@
+id: gogi-even
+name:
+  ko: 고기가 이븐하게 익지 않았어요
+  en: The meat isn't cooked evenly
+aliases:
+- 이븐하게
+- 이븐하게 익지 않았어요
+- 고기가 이븐하지 않아요
+kind: scene
+origin:
+  region: kr
+  source: '흑백요리사: 요리 계급 전쟁 시즌 1 (넷플릭스)'
+  year: 2024
+  who: 안성재(심사위원)
+  line: 이 보섭살은.. 어.. 제 기준에는 잘 못 구워졌어요. 고기가 이븐(Even)하게 익지 않았어요. 고기가 고루 익지 않았어요.
+  look: 심사위원 앞 접시 평가 장면, 참가자가 탈락하는 순간. 이어서 '음식은 무궁무진해요. 조금 더 생각을 여세요.'라는 말이 나옴.
+  verified: checked
+  src: https://namu.wiki/w/%EA%B3%A0%EA%B8%B0%EA%B0%80%20%EC%9D%B4%EB%B8%90%ED%95%98%EA%B2%8C%20%EC%9D%B5%EC%A7%80%20%EC%95%8A%EC%95%98%EC%96%B4%EC%9A%94
+fetch:
+  query:
+  - 고기가 이븐하게 익지 않았어요 안성재
+  - 흑백요리사 평가절하 탈락
+  urls:
+  - url: https://www.youtube.com/watch?v=QsvmMHj2EPQ
+    start: '0:00.0'
+    end: '0:08.5'
+    note: 방송 장면이 아니라 팬아트(드로잉) 9초 영상이지만 원본 심사 음성이 그대로 들어 있음. 넷플릭스 흑백요리사 원본 장면 영상은 유튜브에서 못 찾음.
+  local: null
+meaning: 고르게 안 됐다며 차분히 탈락시키는 평가 말
+explain: 넷플릭스 '흑백요리사' 시즌 1에서 심사위원 안성재가 보섭살 요리를 평가하며 한 말이다. '이븐하게'는 고르게라는 뜻이라, 결과물이 기준에 못 미칠 때 담담하고 단호하게 지적하며 쓴다.
+meaning_en: '''The meat isn''t evenly cooked'' — a calm, firm verdict that something falls short'
+emotion:
+- 단호
+- 냉정
+- 웃김
+use_when:
+- 룸메이트가 끓인 라면의 면이 반만 풀렸을 때
+- 염색을 했는데 뒷머리만 색이 안 먹었을 때
+- 팀원이 보낸 발표 자료의 글꼴이 장마다 다를 때
+- 선크림을 대충 발라 얼굴이 얼룩덜룩 탔을 때
+use_when_en:
+- When your roommate's ramen noodles are only half loosened
+- When the dye skipped the back of your head
+- When every slide from a teammate has a different font
+- When patchy sunscreen leaves a patchy tan
+avoid:
+- 넷플릭스 예능 원본을 길게 쓰기(저작권)
+- 실제 요리사·심사위원을 조롱하는 연출
+- 차분한 평가 말투 없이 호통치듯 쓰기
+avoid_en:
+- Long use of the original Netflix show footage (copyright)
+- Mocking the real chefs or judges
+- Shouting it instead of using the calm judging tone
+swap:
+  keep:
+  - 차분한 평가 말투
+  - '''~가 이븐하게 ~하지 않았어요'''
+  change:
+  - 이븐하게 익지 않은 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 결과물을 가까이 잡고 2초 침묵한 뒤, '○○가 이븐하게 안 됐어요'를 작고 차분하게 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 넷플릭스 예능 원본이라 장면보다 문구만 쓰는 쪽이 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 안성재
+  - 박정현(평가절하)
+  - 히든천재
+  - 백종원
+  - 최유강
+  - 손종원
+  works:
+  - '흑백요리사: 요리 계급 전쟁 시즌1'
+  - 흑백요리사 시즌2
+  situations:
+  - 탈락
+  - 혹평
+  - 요리
+  - 심사
+  - 평가
+  - 냉정한 평가
+  - 결과 발표
+  - 레스팅
+  see:
+  - 고기
+  - 접시
+  - 요리사
+  - 심사위원
+  topic:
+  - 음식
+  - 예능
+  - 말투·대사
+  from:
+  - 흑백요리사
+  find:
+  - 고기가 고르게 안 익었다
+  - 차분한 탈락 평가
+  - 요리 심사 냉정 평가
+  - 심사위원 혹평
+  - 요리 서바이벌 탈락
+  - 기준에 못 미칠 때
+  - 단호한 심사 평가
+  - 보섭살 평가
+variants:
+- text: 음식은 무궁무진해요. 조금 더 생각을 여세요.
+  note: 같은 장면 탈락 직후 안성재 발언(어록)
+  src: https://namu.wiki/w/%EA%B3%A0%EA%B8%B0%EA%B0%80%20%EC%9D%B4%EB%B8%90%ED%95%98%EA%B2%8C%20%EC%9D%B5%EC%A7%80%20%EC%95%8A%EC%95%98%EC%96%B4%EC%9A%94
+  use: false
+- text: (백종원에게 생존한 흑수저에게) 안성재가 고기가 이븐하게 익지 않았다며 탈락시키는 합성·편집
+  note: 시즌2 이후 누리꾼의 악마의 편집 밈. 고기 없는 요리에도 적용
+  src: https://namu.wiki/w/%EA%B3%A0%EA%B8%B0%EA%B0%80%20%EC%9D%B4%EB%B8%90%ED%95%98%EA%B2%8C%20%EC%9D%B5%EC%A7%80%20%EC%95%8A%EC%95%98%EC%96%B4%EC%9A%94
+  use: false
+- text: 이븐하게 익지 못했던 고기
+  note: 시즌2에서 최유강이 보섭살 재료 선정 때 이 장면을 언급
+  src: https://namu.wiki/w/%EA%B3%A0%EA%B8%B0%EA%B0%80%20%EC%9D%B4%EB%B8%90%ED%95%98%EA%B2%8C%20%EC%9D%B5%EC%A7%80%20%EC%95%8A%EC%95%98%EC%96%B4%EC%9A%94
+  best: true
+  text_en: The meat that couldn't cook 이븐하게 (evenly)
+  note_en: Choi Yu-gang cites the scene in season 2

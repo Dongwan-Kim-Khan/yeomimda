@@ -1,0 +1,105 @@
+id: mwon-gaesoriya
+name:
+  ko: 이 뭔 개소리야
+  en: What kind of nonsense is this?! (The Legend)
+aliases:
+- 태왕사신기 흑개 개소리
+- 흑개 이 뭔 개소리야
+- 이 뭔 개소리야 사극
+kind: scene
+origin:
+  region: kr
+  source: 태왕사신기 (MBC 드라마)
+  year: 2007
+  who: 흑개(장항선 분)
+  line: 이 뭔 개소리야?!
+  look: 갑옷을 입은 수염 난 장수가 천막 앞에서 눈을 부릅뜨고 소리치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%ED%83%9C%EC%99%95%EC%82%AC%EC%8B%A0%EA%B8%B0/%EB%93%B1%EC%9E%A5%EC%9D%B8%EB%AC%BC
+  src2: https://maily.so/seokeok/posts/2x1zgmdkzqg
+fetch:
+  query:
+  - 태왕사신기 흑개 이 뭔 개소리야
+  urls:
+  - url: https://www.youtube.com/watch?v=DGANAv-1uzw
+    start: '0:00.0'
+    end: '0:02.0'
+    note: 흑개가 갑옷 차림으로 '이 뭔 개소리야'를 외치는 장면
+  local: null
+meaning: 말도 안 되는 소리에 터져 나오는 분노
+explain: MBC 드라마 〈태왕사신기〉에서 장수 흑개가 외친 대사. 큰 목소리와 억울한 표정이 같이 퍼져 유명해졌다. 어이없는 말을 들었을 때나 황당한 소식에 크게 반응할 때 쓴다.
+meaning_en: A general's furious shout at something absurd, used to react to nonsense with full outrage.
+emotion:
+- 분노
+- 황당
+- 과장
+use_when:
+- 조별과제 팀원이 '다 했어'라며 빈 파일을 보냈을 때
+- 시험 범위가 갑자기 두 배로 늘었다는 공지를 봤을 때
+- 친구가 '내일 시험 안 봐도 돼'라고 확신하며 말했을 때
+- 배달앱에서 최소 주문 금액이 또 올랐을 때
+use_when_en:
+- When a teammate says 'it's done' and sends an empty file
+- When the exam range suddenly doubles
+- When a friend confidently says you can skip tomorrow's exam
+- When the delivery app raises its minimum order again
+avoid:
+- 진짜로 억울한 일을 당한 사람의 영상
+- 광고·공모전에 드라마 장면 그대로 쓰기
+avoid_en:
+- Videos of someone who was truly wronged
+- Using the drama clip as-is in ads or contests
+swap:
+  keep:
+  - 터져 나오는 큰 목소리
+  change:
+  - 어이없는 말의 내용
+edit:
+  layout: hero
+  sec: 2.0
+  audio: original
+  note: 2초 안팎, 원래 소리 그대로. 앞에 황당한 말을 자막으로 1초 먼저 보여 준다.
+  example:
+    situation: 친구가 '이번 학기 공부 안 해도 A래'라고 말했을 때
+    text: 이 뭔 개소리야
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 장항선
+  works:
+  - 태왕사신기
+  situations:
+  - 황당
+  - 분노
+  - 어이없음
+  - 반박
+  see:
+  - 갑옷
+  - 수염
+  - 천막
+  - 남자
+  topic:
+  - 드라마
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 태왕사신기
+  find:
+  - 갑옷 입은 장수가 소리침
+  - 개소리라고 외치는 사극 짤
+  - 수염 난 장군 분노
+  - 태왕사신기 짤
+  - 황당할 때 쓰는 사극 대사

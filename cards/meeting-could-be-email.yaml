@@ -1,0 +1,122 @@
+id: meeting-could-be-email
+name:
+  ko: 이 회의는 이메일로 끝낼 수 있었다
+  en: This Meeting Could Have Been an Email
+aliases:
+- 회의 이메일로
+- This meeting could have been an email
+kind: line
+origin:
+  region: global
+  source: 직장인·개발자 인터넷 유행어 및 오피스 밈
+  year: null
+  who: null
+  line: This meeting could have been an email.
+  look: 회의실 테이블에 지친 얼굴로 앉아 있거나 시바견이 회의에서 짖는 짤 위에 붙이는 문구.
+  verified: web
+  src: https://codeculture.store/blogs/developer-culture/this-meeting-could-have-been-an-email-the-developer-meme-explained
+  src2: https://knowyourmeme.com/memes/shiba-inu-barking-in-an-office-meeting
+fetch:
+  query:
+  - this meeting could have been an email meme
+  - 이 회의는 카톡으로 끝낼 수 있었다
+  urls:
+  - url: https://knowyourmeme.com/memes/shiba-inu-barking-in-an-office-meeting
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 메일 한 통이면 될 회의였다는 허탈한 말
+explain: 직장인과 개발자 사이에서 퍼진 'This meeting could have been an email'이라는 말이다. 결론도 없거나 한 줄로 전할 수 있는 내용인데 다 같이 모였다는 불평이다.
+  헛된 모임을 마치고 나올 때 쓴다.
+meaning_en: '''This meeting could have been an email.'''
+emotion:
+- 짜증
+- 허탈
+- 피로
+use_when:
+- 팀플 회의 두 시간 끝에 다음 회의 날짜만 정했을 때
+- 알바 교육에 불려 갔는데 유니폼 색 얘기가 전부일 때
+- 동아리 총회가 회비 계좌 하나 알려 주고 끝날 때
+- 주말 아침 조기축구 단장이 모자 주문 때문에 소집할 때
+use_when_en:
+- When a two-hour group meeting only sets the next meeting
+- When the mandatory shift briefing is about uniform color
+- When the club assembly only announces a bank account
+- When your weekend team calls a meeting about ordering caps
+avoid:
+- 브레인스토밍·의사결정이 실제로 이뤄진 회의에 남발하기
+avoid_en:
+- Overusing it on meetings where real brainstorming or decisions happened
+swap:
+  keep:
+  - 시간 낭비에 대한 직설적이고 담담한 풍자
+  change:
+  - '''이메일'' 자리에 ''카톡 1줄'', ''슬랙 1줄'' 등으로 변형'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 긴 회의 장면을 빠르게 넘긴 뒤, 결정된 한 줄을 보여 주고 이 문장을 붙인다.
+  example:
+    situation: 회의 끝나고 요약했더니 결론이 아무것도 없음
+    text: 이 회의, 카톡 한 줄이면 끝났는데
+    situation_en: Summed up the meeting; there was no conclusion
+    text_en: This meeting could've been one KakaoTalk message
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 특정 짤을 쓸 때는 이미지 출처를 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 회의
+  - 시간 낭비
+  - 인턴
+  - 직장
+  - 결론 없음
+  see:
+  - 회의실
+  - 시바견
+  - 피곤한 얼굴
+  topic:
+  - 회사
+  - 영어권 밈
+  - 컴퓨터·개발
+  find:
+  - 회의 허탈함
+  - 쓸데없는 회의
+  - 메일로 보내면 되는데
+  - 결론 없는 회의
+  - 피곤한 직장인
+  - 회의실 앉은 사람
+  - 굳이 모이는 회사
+  - 시간 낭비 회의
+variants:
+- text: 이메일 한 통이면 끝날 회의
+  note: 유튜브 쇼츠 제목 속 한국어 줄(This Meeting Could've Been an Email 😂 | … | Office Cat EP.04). 회사 고양이 상황극
+  src: https://www.youtube.com/shorts/CKCQCEXPDVI
+  best: true
+  text_en: A meeting that one email could have ended
+  note_en: Korean line in a Shorts title; an office-cat skit
+- text: Me halfway through any conference call.
+  note: 2019-02-15 인스타그램, 회의하는 시바견 짤 캡션(좋아요 4.2만+)
+  src: https://knowyourmeme.com/memes/shiba-inu-barking-in-an-office-meeting
+  note_en: 2019-02-15 Instagram caption on a Shiba-in-a-meeting image (42K+ likes)
+- text: 메일로 해 | 이 회의 메일이면 됐잖아, 직장인 공감 노래
+  note: 유튜브 영상 제목 앞부분. 이 말을 제목으로 삼은 직장인 공감 노래
+  src: https://www.youtube.com/watch?v=_05yKmAnQjs
+  text_en: Do it by email | This meeting could've been an email — a song office workers relate to
+  note_en: 'Start of a YouTube title: a song named after the phrase'

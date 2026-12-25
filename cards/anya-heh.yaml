@@ -1,0 +1,146 @@
+id: anya-heh
+name:
+  ko: 아냐 헤-
+  en: Anya Heh
+aliases:
+- 아냐 웃음
+- 스파이 패밀리 아냐
+- 그 표정
+- 아냐 표정
+- 아냐 포저 짤
+- 아냐 포저 밈
+- anya forger heh
+- anya forger face
+- 아냐 훗
+kind: image
+origin:
+  region: global
+  source: 스파이 패밀리 애니메이션
+  year: 2022
+  who: 아냐 포저
+  line: 헤-
+  look: 분홍 머리 아이가 눈을 가늘게 뜨고 능글맞게 웃음
+  verified: checked
+  src: https://knowyourmeme.com/memes/anya-forger-heh
+  src2: https://namu.wiki/w/%EC%95%84%EB%83%90%20%ED%8F%AC%EC%A0%80
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=objApJDalg0
+    start: '0:18.5'
+    end: '0:22.5'
+    note: Crunchyroll Dubs(공식) — 영어 더빙 클립(36초). 0:19~0:22에 아냐가 고개를 숙였다가 능글맞게 웃는 'Heh' 표정이 나옴.
+  - url: https://media.giphy.com/media/FWAcpJsFT9mvrv0e7a/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Grin Smile GIF by iQiyi'
+  local: null
+template:
+  url: https://i.imgflip.com/6g6qzh.png
+  page: https://imgflip.com/meme/389985821/Anya-Smug
+  file: cache/_templates/anya-heh.png
+  size:
+  - 1542
+  - 1080
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: 스파이 패밀리 아냐 능글미소 고해상도(1542x1080) 글자 없는 원본.
+meaning: 다 알고 있다는 능글맞은 웃음
+explain: 애니메이션 〈스파이 패밀리〉의 아냐 포저가 눈을 가늘게 뜨고 능글맞게 '헤-' 하고 웃는 표정. 계획이 통했을 때처럼 다 알고 있다는 듯 속으로 웃을 때 쓴다.
+meaning_en: Anya's smug 'heh' — a sly grin that says 'I know exactly what's going on.'
+emotion:
+- 능글
+- 음흉
+use_when:
+- 계획이 통했을 때 속으로 웃는 나
+- 조원들이 알아서 일하도록 유도한 계획이 통했을 때
+- 친구가 생일 서프라이즈를 전혀 눈치 못 챘을 때
+- 수강신청 새로고침 끝에 원하는 반을 잡았을 때
+use_when_en:
+- Me grinning inside when my plan worked
+- When your plan to get teammates to work on their own succeeds
+- When your friend has no idea about the surprise birthday party
+- When you finally grab the class you wanted after refreshing registration
+avoid:
+- 애니 캡처를 학교·공모전 제출용으로 쓰기
+- 진지한 계획 실패 장면에 쓰기(뜻이 정반대)
+- 캐릭터 생김새를 직접 그려 재현하기(남의 캐릭터)
+avoid_en:
+- Anime screenshots in videos for school or contests
+- A plan seriously failing (the meaning is the opposite)
+- Redrawing the character yourself (it's someone else's character)
+swap:
+  keep:
+  - 능글 웃는 얼굴
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 주인공 칸에 2초 안쪽. 계획이 통한 직후 컷에 얼굴 짤을 박에 맞춰 올리고 소리는 없음. 원본 이미지가 없으면 쓰지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 애니메이션에 저작권이 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 아냐 포저
+  - 다미안
+  - 요르
+  works:
+  - 스파이 패밀리
+  situations:
+  - 능글맞음
+  - 의기양양
+  - 다 안다
+  - 시험 기간
+  - 상대 조롱처럼 보임
+  - 오해
+  - 득의양양
+  see:
+  - 소녀
+  - 분홍 머리
+  - 능글맞은 웃음
+  topic:
+  - 애니·만화
+  - 표정 짤
+  - 캐릭터
+  from:
+  - 스파이 패밀리
+  find:
+  - 능글맞게 웃는 아이
+  - 다 안다는 표정
+  - 분홍 머리 소녀
+  - 음흉한 웃음
+  - 눈 가늘게 뜬 웃음
+  - 으쓱한 표정
+variants:
+- text: YOU FORGOT TO SAVE; YOUR COPY OF POKEMON SUN
+  note: imgflip 'Anya Heh' 짤 글자 — 게임 저장 안 한 상대를 비웃는 얼굴
+  src: https://imgflip.com/i/7k3dx2
+  best: true
+  note_en: imgflip 'Anya Heh' text — smirking at an unsaved game
+- text: 훗.
+  note: '나무위키 아냐 포저: ''그 표정''에 같이 붙는 짧은 한마디'
+  src: https://namu.wiki/w/%EC%95%84%EB%83%90%20%ED%8F%AC%EC%A0%80
+  use: false
+- text: 아냐, 공부 안 해도 시험 볼 수 있는걸!
+  note: '''아냐 공부법'' 밈에서 시험 기간 가장 많이 쓰는 대사 장면. A+·재수강 등으로 이미지를 고쳐 올림'
+  src: https://namu.wiki/w/%EC%95%84%EB%83%90%20%ED%8F%AC%EC%A0%80
+  use: false
+- text: 'PARENTS: REMEMBER TO ALWAYS GIVE YOUR 100%! ME DONATING BLOOD:'
+  note: imgflip 'Smug Anya' 짤 글자 — 말을 엉뚱하게 받아들인 능글맞은 표정
+  src: https://imgflip.com/i/8fssjf
+  note_en: imgflip 'Smug Anya' text — smug face, words taken oddly

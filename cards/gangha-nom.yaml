@@ -1,0 +1,124 @@
+id: gangha-nom
+name:
+  ko: 강한 놈이 오래가는 게 아니라 오래 가는 놈이 강한 거
+  en: Not the strong last, the lasting are strong
+aliases:
+- 오래 가는 놈이 강한 거
+- 짝패 명대사
+kind: line
+origin:
+  region: kr
+  source: 짝패 (영화)
+  year: 2006
+  who: null
+  line: 강한 놈이 오래가는 게 아니라, 오래 가는 놈이 강한 거더라.
+  look: null
+  verified: checked
+  src: https://www.wikitree.co.kr/articles/1003501
+fetch:
+  query:
+  - 짝패 오래 가는 놈이 강한 거더라
+  urls:
+  - url: https://www.youtube.com/watch?v=22rIt2X2jbs
+    start: '1:10.7'
+    end: '1:16.5'
+    note: 영화 짝패에서 필호(이범수)가 '강한 놈이 오래가는 게 아니라, 오래가는 놈이 강한 거더라'라고 말하는 장면.
+  local: null
+meaning: 버티는 자가 결국 강하다
+explain: 영화 〈짝패〉의 대사 '강한 놈이 오래가는 게 아니라, 오래 가는 놈이 강한 거더라'. 꾸준히 버티는 사람이 결국 강하다는 뜻으로 쓴다.
+meaning_en: '''It''s not the strong who last — those who last are strong.'' Endurance wins.'
+emotion:
+- 위로
+- 각오
+use_when:
+- 버티기·꾸준함
+- 매일 한 줄씩 쓰는 일기가 100일째를 맞았을 때
+- 몇 달째 운동을 꾸준히 이어 오는 사람을 볼 때
+- 오래된 자취방 가전이 아직도 멀쩡히 돌아갈 때
+use_when_en:
+- Hanging in there, consistency
+- When your one-line daily diary hits day 100
+- Watching someone who has stuck with working out for months
+- When the old appliance in your studio still runs fine
+avoid:
+- 영화 원본 장면을 길게 쓰기
+- 진짜 포기하려는 사람에게 가볍게 쓰기
+- 대사 순서를 바꿔 쓰기
+avoid_en:
+- Using the original movie scene for long
+- Using it lightly on someone who is really about to give up
+- Changing the order of the line
+swap:
+  keep:
+  - 대사
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초씩 두 줄. 버티기·꾸준함 컷에 문구를 박에 맞춰. 소리 없음.
+  example:
+    situation: 4년째 휴학 안 한 나
+    text: 강한 놈이 오래가는 게 아니라, 오래 가는 놈이 강한 거더라.
+    situation_en: Me, 4 years without a leave of absence
+    text_en: It's not the strong who last; those who last are strong.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 류승완
+  works:
+  - 짝패(2006)
+  situations:
+  - 버팀
+  - 끈기
+  - 장기전
+  - 취업 준비
+  - 시험
+  - 꾸준함
+  - 생존
+  see:
+  - 남자
+  - 주먹
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 짝패
+  find:
+  - 버티는 놈이 이긴다
+  - 오래 가는 놈이 강하다
+  - 명대사 영화
+  - 강하다는 게 아니라 오래 간다
+  - 끝까지 버텨야 한다
+  - 끈기 응원 말
+  - 액션 영화 명대사
+variants:
+- text: 오래가는놈이 강한거더라 달리기 대회(개쉬움)
+  note: 게임 속 달리기 대회 영상 제목
+  src: https://www.youtube.com/watch?v=fH0K4k24jxs
+  best: true
+  text_en: 'Turns out the one who lasts is the strong one: running race (super easy)'
+  note_en: title of an in-game running race video
+- text: 요요맨과 한잔! 강한 놈이 오래 마시는 게 아니라 오래 마시는 놈이 강한 거더라?
+  note: 술자리 영상 제목에 '오래 가는'을 '오래 마시는'으로 바꿔 씀
+  src: https://www.youtube.com/watch?v=N_YizZyJwuo
+  text_en: A drink with Yoyo Man! It's not the strong who drink long; those who drink long are strong?
+  note_en: Drinking video title; 'last long' changed to 'drink long'
+- text: '"강한 놈이 오래가는 게 아니라, 오래가는 놈이 강한 거더라" feat. 항상 상처 달고 다니는 길고양이 넘버2'
+  note: 늘 다쳐 있지만 살아남는 길고양이 영상 제목
+  src: https://www.youtube.com/watch?v=txcjXZiJhwA
+  text_en: '"It''s not the strong who last, it''s those who last who are strong" feat. stray cat No.2, always wounded'
+  note_en: 'Video title: a stray cat always hurt but surviving'

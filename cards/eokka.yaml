@@ -1,0 +1,106 @@
+id: eokka
+name:
+  ko: 억까 (억빠)
+  en: Forced hate / forced praise
+aliases:
+- 억까
+- 억빠
+- 억까당하다
+- 억까 패턴
+- 억까방패
+kind: line
+origin:
+  region: kr
+  source: 게임 커뮤니티(로스트아크 등) → 스포츠·정치·일상 전반
+  year: 2020
+  who: 게임 커뮤니티
+  line: 억까 멈춰라 / 억까 패턴
+  look: 2글자 줄임말. '억까하다', '억까당하다' 동사형으로 자주 쓰인다.
+  verified: web
+  src: https://namu.wiki/w/%EC%96%B5%EA%B9%8C
+  src2: https://www.mk.co.kr/news/politics/9907184
+fetch:
+  query:
+  - 억까 뜻 유래
+  - 억까 억빠 차이
+  urls: []
+  local: null
+meaning: 억지로 까기, 또는 억울하게 당하는 불운
+explain: '''억지로 까다''의 줄임말로, 말이 안 되는 트집을 뜻한다. 게임에서 피할 수 없는 패턴에 당하듯 ''억울하게 까이다''는 뜻으로도 쓰며, 반대말은 ''억빠''다. 터무니없는 비난을
+  받거나 운이 지독하게 안 따를 때 쓴다.'
+meaning_en: Forced nitpicking, or being hit by absurdly unfair bad luck.
+emotion:
+- 억울함
+- 짜증
+- 반박
+- 황당
+use_when:
+- 공부한 곳만 쏙 빼고 시험 문제가 나왔을 때
+- 세차한 날 바로 새똥과 소나기를 맞았을 때
+- 친구가 숨 쉬는 방식까지 트집 잡을 때
+- 확률 높은 강화가 연달아 다섯 번 실패했을 때
+use_when_en:
+- When the exam skips exactly what you studied
+- When birds and rain hit right after a car wash
+- When a friend nitpicks even how you breathe
+- When a high-odds upgrade fails five times in a row
+avoid: []
+swap:
+  keep:
+  - '''억까''/''억빠'' 2글자'
+  change:
+  - 어미(~하지 마라, ~당함, ~멈춰라)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 불운한 컷 세 개를 빠르게 잇고 '억까 멈춰'를 손바닥 내미는 동작에 맞춰 띄운다.
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 정치나 논쟁 상황에서 정당한 비판까지 '억까'로 몰아가는 쓰임은 피하세요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 억까 멈춰라
+  note: '2021년 매일경제 보도: 이준석 후보가 토론회에서 사용해 대중화.'
+  src: https://www.mk.co.kr/news/politics/9907184
+  best: true
+  text_en: 억까 멈춰라 (Stop the unfair hate)
+  note_en: 'Maeil Business 2021: popularized by Lee Jun-seok in a debate'
+- text: 억까당하다 / 억까 패턴
+  note: 로스트아크 같은 레이드 게임의 불합리한 패턴에도 쓰면서 넓어진 뜻
+  src: https://www.inven.co.kr/board/lostark/4811/5239175
+  use: false
+- text: '억빠 (반대말: 억지로 빠는 것)'
+  note: 근거 없이 올려치기·실드 치는 행위를 가리키는 짝 단어.
+  src: https://namu.wiki/w/%EC%96%B5%EB%B9%A0
+  use: false
+- text: 억까충 / 억까방패
+  note: 정당한 비판 요구를 역으로 '억까'로 몰아 회피하는 현상까지 포함.
+  src: https://namu.wiki/w/%EC%96%B5%EA%B9%8C
+  use: false
+labels:
+  topic:
+  - 줄임말·신조어
+  - 게임
+  - 인터넷 문화
+  find:
+  - 억지로 비난함
+  - 불합리한 운
+  - 불운 패턴
+  - 억울하게 당함
+  - 까는 사람
+  - 트집 잡기
+  - 억울한 상황
+  - 운이 안 따라줌

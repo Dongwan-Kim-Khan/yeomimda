@@ -1,0 +1,115 @@
+id: hakgyoga-naraga
+name:
+  ko: 학교가 날아가 버렸으면 좋겠어
+  en: I Wish School Would Fly Away
+aliases:
+- 학교 날아가는 짤
+- 학교가 날아갔으면 좋겠어
+kind: image
+origin:
+  region: kr
+  source: 에벨리네 하슬러 동화 〈학교가 날아가 버렸으면 좋겠어〉 (반딧불이, 2005)
+  year: 2005
+  who: 에벨리네 하슬러(원작)
+  line: 학교가 날아가 버렸으면 좋겠어
+  look: 동화책 표지의 제목과 학교 건물 그림에 자기 학교 사진을 합성한 짤
+  verified: web
+  src: https://www.careet.net/Newsletter/Detail?id=3311
+  src2: https://www.yes24.com/Product/Goods/93014686
+fetch:
+  query:
+  - 학교가 날아가 버렸으면 좋겠어
+  - 학교가 날아가 버렸으면 좋겠어 짤
+  urls: []
+  local: null
+meaning: 공부·출근이 너무 싫어 현실을 피하고 싶은 마음
+explain: 2005년 국내 출간된 동화 〈학교가 날아가 버렸으면 좋겠어〉의 제목과 표지가 밈이 됐다. 개강·시험 기간마다 자기 학교 건물을 합성하거나 단어를 바꿔 올린다. 학교나 회사가 통째로 사라졌으면
+  싶을 만큼 막막할 때 쓴다.
+meaning_en: A children's book cover turned meme, used when school or work feels so overwhelming you wish it would
+  float away.
+emotion:
+- 현실 도피
+- 공감
+- 지침
+use_when:
+- 중간고사 범위가 예상보다 두 배 많을 때
+- 종강 직전에 조별 과제 발표가 하나 더 잡혔을 때
+- 월요일 아침 출근길 지하철에서 발걸음이 안 떨어질 때
+- 개강 첫날 시간표에 1교시 연강이 떠 있을 때
+use_when_en:
+- When the midterm covers twice as many chapters as expected
+- When one more group presentation gets added right before break
+- When Monday-morning commuting feels impossible
+- When your new semester schedule opens with back-to-back 9 AM classes
+avoid:
+- 실제 학교 폭파·사고 협박처럼 읽힐 수 있는 상황
+- 출판사 책 표지 이미지를 상업 광고에 그대로 쓰기
+avoid_en:
+- Contexts where it could read like a real threat or disaster
+- Using the published book cover directly in commercial ads
+swap:
+  keep:
+  - '''○○가 날아가 버렸으면 좋겠어'' 문장 틀'
+  - 동화책 표지 구도
+  change:
+  - 앞의 장소·대상(학교→회사·교수님 등)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 책 표지 원본 대신 직접 그린 일러스트나 본인 캠퍼스 사진 위에 제목 글씨 틀만 얹으면 저작권 부담이 줄어든다.
+  example:
+    situation: 내일까지 낼 과제가 세 개라는 걸 알았을 때
+    text: 학교가 날아가 버렸으면 좋겠어
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 실제 출판된 동화책 표지라 원본 그림을 그대로 쓸 때는 저작권에 유의해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 에벨리네 하슬러
+  works:
+  - 학교가 날아가 버렸으면 좋겠어
+  situations:
+  - 시험 기간
+  - 개강
+  - 출근
+  - 현실 도피
+  see:
+  - 동화책 표지
+  - 학교 건물
+  - 합성 짤
+  topic:
+  - 표정 짤
+  - 말투·대사
+  - 학교
+  - 시험
+  from:
+  - 동화책
+  find:
+  - 동화책 학교 날아가는 짤
+  - 개강 싫다 책 표지
+  - 회사가 날아가 버렸으면 좋겠어
+  - 학교 합성 짤
+variants:
+- text: 교수님이 날아가 버렸으면 좋겠어
+  note: 캐릿 뉴스레터에 소개된 개강·시험 기간 대학생 변형
+  src: https://www.careet.net/Newsletter/Detail?id=3311
+  text_en: I wish my professor would fly away
+  note_en: College-student variant cited by Careet during exam and semester-start seasons
+- text: 회사가 날아가 버렸으면 좋겠어
+  note: 캐릿 뉴스레터에 소개된 직장인 변형
+  src: https://www.careet.net/Newsletter/Detail?id=3311
+  text_en: I wish my company would fly away
+  note_en: Office-worker variant cited by Careet

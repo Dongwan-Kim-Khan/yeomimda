@@ -1,0 +1,106 @@
+id: gwaenchanayo-mani-nollatjyo
+name:
+  ko: 괜찮아요? 많이 놀랐죠?
+  en: Are you okay? You must've been startled, right? (Love and War 2)
+aliases:
+- 장수원 괜찮아요 많이 놀랐죠
+- 사랑과 전쟁 장수원
+- 장수원 로봇 연기
+kind: scene
+origin:
+  region: kr
+  source: 사랑과 전쟁 (KBS2 드라마)
+  year: 2013
+  who: 장수원 역(장수원 분)
+  line: 괜찮아요? 많이 놀랬죠? 미안해요.
+  look: 밤거리 보케 불빛 앞에서 하얀 셔츠 차림의 남자가 무표정하게 말을 거는 장면
+  verified: checked
+  src: https://www.hani.co.kr/arti/culture/entertainment/696580.html
+  src2: http://www.newsworker.co.kr/news/articleView.html?idxno=348896
+fetch:
+  query:
+  - 장수원 괜찮아요 많이 놀랐죠 사랑과 전쟁
+  urls:
+  - url: https://www.youtube.com/watch?v=4f1v3q_CrDA
+    start: '0:00.3'
+    end: '0:04.3'
+    note: 밤거리에서 장수원이 '괜찮아요? 많이 놀랐죠? 미안해요'를 말하는 장면
+  local: null
+meaning: 감정 없는 말투로 건네는 사과와 걱정
+explain: KBS2 〈사랑과 전쟁〉 2013년 편에서 가수 장수원이 급정거한 차에서 내려 건넨 말. 감정이 담기지 않은 말투와 어색한 연기가 놀림 소재가 되어 유명해졌다. 영혼 없는 사과나 걱정을
+  표현할 때 쓴다.
+meaning_en: A flat, emotionless apology from a TV drama; used for insincere concern or a robotic apology.
+emotion:
+- 무미건조
+- 영혼 없음
+- 웃김
+use_when:
+- 조별과제를 안 한 팀원이 '미안해요'라고만 보낼 때
+- 내 발을 밟은 사람이 기계처럼 사과할 때
+- 친구가 약속을 또 깨고 '괜찮지?'라고 물을 때
+- 콜센터 안내가 같은 말만 되풀이할 때
+use_when_en:
+- When a teammate who skipped the project just texts 'sorry'
+- When someone who stepped on your foot apologizes like a robot
+- When a friend cancels again and asks 'you're okay, right?'
+- When a call-center script keeps repeating the same line
+avoid:
+- 진짜 사고를 당한 사람에게 하는 위로
+- 출연 배우의 연기를 깎아내리려는 글
+avoid_en:
+- Real comfort for someone who was in an actual accident
+- Posts meant to put down the actor's performance
+swap:
+  keep:
+  - 감정 없는 일정한 톤
+  change:
+  - 걱정하는 상황
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 4초 안팎, 원래 소리 그대로. 앞에 사고나 실수 장면을 1초 먼저 보여 준다.
+  example:
+    situation: 발을 밟은 사람이 영혼 없이 사과할 때
+    text: 괜찮아요? 많이 놀랬죠? 미안해요
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 방송사가 저작권을 가진 드라마 장면이에요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 장수원
+  works:
+  - 사랑과 전쟁
+  situations:
+  - 사과
+  - 걱정
+  - 영혼 없음
+  - 무표정
+  see:
+  - 밤
+  - 하얀 셔츠
+  - 보케 조명
+  - 남자
+  topic:
+  - 드라마
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 사랑과 전쟁
+  find:
+  - 하얀 셔츠 남자가 무표정하게 사과
+  - 장수원 로봇 연기
+  - 괜찮아요 많이 놀랐죠 짤
+  - 사랑과 전쟁 짤
+  - 영혼 없는 사과

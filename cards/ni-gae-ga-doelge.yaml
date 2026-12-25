@@ -1,0 +1,111 @@
+id: ni-gae-ga-doelge
+name:
+  ko: 내가 니 개가 될게
+  en: I'll be your dog. (Oldboy)
+aliases:
+- 내가 이제부터 이우진의 개야
+- 올드보이 최민식 개
+- 오대수 왈왈
+- 니가 개가 되라면 내 개가 된다
+kind: scene
+origin:
+  region: kr
+  source: 올드보이 (영화)
+  year: 2003
+  who: 오대수(최민식 분)
+  line: 네가 개가 되라면 내 개가 된다. 내가 이제부터 이우진의 개야.
+  look: 코피를 흘리는 남자가 바닥에 주저앉아 두 손을 내저으며 위를 올려다보고 매달리는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%98%AC%EB%93%9C%EB%B3%B4%EC%9D%B4(2003)/%EB%AA%85%EC%9E%A5%EB%A9%B4
+  src2: https://www.youtube.com/watch?v=SHf7DAyh73k
+fetch:
+  query:
+  - 올드보이 최민식 이우진의 개야
+  urls:
+  - url: https://www.youtube.com/watch?v=SHf7DAyh73k
+    start: '2:07.4'
+    end: '2:16.5'
+    note: 오대수가 이우진에게 '내 개가 된다, 이제부터 이우진의 개야'라고 매달리는 장면
+  local: null
+meaning: 굴복하며 매달리는 과장된 간청
+explain: 영화 〈올드보이〉에서 오대수(최민식)가 이우진 앞에 무너져 '네가 개가 되라면 내 개가 된다, 내가 이제부터 이우진의 개야'라고 매달리는 장면. 광기 어린 연기로 유명한 명장면이다. 윗사람에게
+  과장되게 비굴하게 빌 때 쓴다.
+meaning_en: An over-the-top plea in which a broken man promises to do anything.
+emotion:
+- 간청
+- 굴복
+- 과장
+use_when:
+- 교수님께 학점 정정을 빌며 메일을 쓸 때
+- 조장에게 마감을 하루만 미뤄 달라고 사정할 때
+- 룸메이트에게 청소 당번을 한 번만 바꿔 달라고 할 때
+- 친구에게 밥 한 끼 살 테니 알바 대타를 부탁할 때
+use_when_en:
+- When you write an email begging a professor to fix your grade
+- When you plead with the team leader for one more day on the deadline
+- When you beg your roommate to swap cleaning duty just once
+- When you promise a friend a meal if they cover your shift
+avoid:
+- 실제 폭력·학대 피해자 이야기
+- 진지한 사과·반성 영상
+- 광고·공모전에 영화 장면 그대로 쓰기
+avoid_en:
+- Stories of real violence or abuse victims
+- Serious apology or reflection videos
+- Using the movie clip as-is in ads or contests
+swap:
+  keep:
+  - 바닥에서 올려다보는 간청
+  change:
+  - 매달리는 이유
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 6~9초, 원래 소리 그대로. 자막은 대사 하나만 크게 쓰고 앞에 비는 이유를 한 컷 보여 준다.
+  example:
+    situation: 조장에게 마감을 하루만 미뤄 달라고 사정할 때
+    text: 내가 니 개가 될게
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 배급사에 있어요. 욕과 폭력의 흔적이 보이는 장면이에요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 최민식
+  works:
+  - 올드보이
+  situations:
+  - 간청
+  - 굴복
+  - 사정
+  - 과장
+  see:
+  - 코피
+  - 바닥
+  - 두 손
+  - 우는 얼굴
+  - 남자
+  topic:
+  - 영화
+  - 표정 짤
+  - 말투·대사
+  from:
+  - 올드보이
+  find:
+  - 최민식 코피 흘리며 비는 장면
+  - 바닥에서 매달리는 남자
+  - 개처럼 빌겠다는 대사
+  - 올드보이 명장면
+  - 왈왈 짖는 최민식

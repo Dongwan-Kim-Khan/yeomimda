@@ -1,0 +1,132 @@
+id: hey-mama-nicki
+name:
+  ko: 헤이 마마 (Hey Mama)
+  en: Hey Mama
+aliases:
+- 헤이마마
+kind: sound
+origin:
+  region: global
+  source: 데이비드 게타 feat. 니키 미나즈·비비 렉사
+  year: 2015
+  who: David Guetta
+  line: null
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/Hey%20Mama
+fetch:
+  query:
+  - Hey Mama 스우파 노제
+  - 헤이마마 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=CjicesR-5S4
+    start: '0:44.5'
+    end: '0:52.5'
+    note: 'Mnet TV(공식) — 나무위키(여담): 2021 스우파 no:ze 안무가 SNS에서 히트하며 재조명.'
+  - url: https://www.youtube.com/watch?v=kv6ZytUy-kQ
+    start: null
+    end: null
+    note: Mnet TV(공식) — 스우파 Hey Mama 풀캠(119초). 원곡 MV는 검색되지 않음.
+  local: null
+meaning: 노제의 안무로 다시 뜬 신나는 댄스곡
+explain: 데이비드 게타가 니키 미나즈, 비비 렉사와 낸 2015년 싱글이다. 2021년 '스트릿 우먼 파이터'에서 노제가 짠 안무가 SNS에 크게 퍼지며 다시 떴다. 춤판을 벌이거나 기세를 한껏
+  올리고 싶을 때 쓴다.
+meaning_en: A 2015 dance track that blew up again with no:ze's choreography on Street Woman Fighter (2021).
+emotion:
+- 신남
+- 자신감
+use_when:
+- 학교 운동회에서 사촌 누나가 갑자기 댄스 배틀에 뛰어들 때
+- 마지막 시험지를 내고 강의실을 나서며 몸이 들썩일 때
+- 노래방에서 얌전하던 동기가 헤이마마 안무를 정확히 출 때
+- 면접 가기 전 거울 앞에서 어깨를 펴며 기세를 올릴 때
+use_when_en:
+- When your cousin jumps into a dance battle at sports day
+- When you bounce out of the classroom after the last exam
+- When your quiet classmate nails the Hey Mama choreo at karaoke
+- When you psych yourself up in the mirror before an interview
+avoid:
+- 원곡을 길게 깔기
+- 음악 저작권을 확인하지 않고 학교·공모전 영상에 쓰기
+- 박 맞는 안무가 없는 평범한 장면에 파워 BGM으로만 깔기
+avoid_en:
+- Playing the original song for long
+- Using it in school or contest entries
+- Using it only as power BGM on a plain scene with no on-beat dance
+swap:
+  keep:
+  - 후렴 박자
+  change:
+  - 자막
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only. 후렴 시작 박에 컷을 맞추고 1~2초만 쓴다. 댄스·파워 장면 컷에 원음으로 얹되 번역 자막은 달지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 노래에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 데이비드 게타
+  - 니키 미나즈
+  - 비비 렉사
+  - Afrojack
+  - no:ze(스트릿 우먼 파이터 안무가)
+  - NMIXX(커버)
+  works:
+  - Listen(데이비드 게타 6집, 10번 트랙)
+  - 스트릿 우먼 파이터(2021)
+  situations:
+  - 춤 챌린지
+  - 틱톡
+  - 릴스
+  - 섹시 댄스
+  - 트랩 비트
+  - 역주행
+  see:
+  - 춤
+  - 댄서
+  topic:
+  - 노래
+  - 춤
+  - 틱톡 챌린지
+  from:
+  - 스트릿 우먼 파이터
+  - 스우파
+  find:
+  - 스우파 안무 노래
+  - 여자 댄서 춤 노래
+  - 2015 팝송 재유행
+  - 안무가 SNS 노래
+  - 강렬한 힙합 춤곡
+  - 춤 영상 BGM
+  - 데이비드 게타 노래
+  - 니키 미나즈 곡
+variants:
+- text: Hey mama 시험 끝났어요~!!!
+  note: 유튜브 쇼츠 제목, 시험 끝난 날 노제 안무 헤이마마 챌린지를 춘 영상
+  src: https://www.youtube.com/shorts/eej8vftqYrI
+  best: true
+  text_en: Hey mama, exams are over~!!!
+  note_en: Shorts title; dancing the challenge on the last exam day
+- text: 김연경 헤이마마 챌린지
+  note: 유튜브 쇼츠 제목, 배구선수가 이 곡 안무를 춘 영상
+  src: https://www.youtube.com/shorts/t-IV7qg1r1w
+  text_en: Kim Yeon-koung's Hey Mama challenge
+  note_en: 'YouTube Shorts title: the volleyball player dancing to it'
+- text: 사촌누나의 운동회 댄스배틀 찢기 헤이마마 나와서 끼좀 부렸어요
+  note: 유튜브 쇼츠 제목, 운동회 댄스배틀에서 헤이마마가 나오자 춘 영상
+  src: https://www.youtube.com/shorts/mucvjD5Jk64
+  text_en: Killing my cousin's sports-day dance battle — 헤이마마 (Hey Mama) came on, so I showed off
+  note_en: YouTube Shorts title; dancing at a sports-day dance battle

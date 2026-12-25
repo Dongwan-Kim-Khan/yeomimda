@@ -1,0 +1,146 @@
+id: crab-rave
+name:
+  ko: 크랩 레이브
+  en: Crab Rave
+aliases:
+- OBAMA IS GONE
+kind: sound
+origin:
+  region: global
+  source: Noisestorm 'Crab Rave'(Monstercat, 2018-04-01), 'OBAMA IS GONE' 밈(2018-07 후반)
+  note: 트위터에서 레딧으로 퍼짐.
+  year: 2018
+  who: Noisestorm
+  line: null
+  look: 게들이 춤추는 3D 뮤직비디오(언리얼 엔진 4). 'OBAMA IS GONE!!' 글자를 얹는 형식
+  verified: checked
+  src: https://namu.wiki/w/Crab%20Rave
+fetch:
+  query:
+  - Crab Rave Obama is gone
+  - Noisestorm Crab Rave
+  urls:
+  - url: https://www.youtube.com/watch?v=cE0wfjsybIQ
+    start: '0:44.0'
+    end: '0:58.0'
+    note: Noisestorm(공식) — Noisestorm 공식 'Crab Rave (Official Music Video)' 확인.
+  local: null
+meaning: 뜬금없는 상황의 종료를 알리는 신나는 BGM 밈
+explain: Noisestorm의 곡으로 게들이 춤추는 3D 뮤직비디오가 유명하다. 'OBAMA IS GONE' 글자를 얹어 무언가 끝나거나 사라졌을 때 신나는 음악을 깐다.
+meaning_en: Upbeat music meme announcing that something has ended or disappeared, often randomly.
+emotion:
+- 신남
+- 종료
+- 허탈
+use_when:
+- 대상이 사라지는 반전·퇴장 컷
+- 끝난 뒤 흥겨운 음악 얹기
+- 회의 중 지루한 말씀만 하던 상사가 갑자기 자리를 뜰 때
+- 교수님이 휴강을 알리고 신나게 나가시는 장면
+- 과제 마감이 연장됐다는 공지가 올라왔을 때
+use_when_en:
+- Twist or exit shots where something vanishes
+- Adding party music after it's over
+- When the boss who was droning on suddenly leaves the meeting
+- When the professor announces a canceled class and walks out
+- When the deadline extension notice gets posted
+avoid:
+- 진짜 사망·실종 같은 사건에 퇴장 밈으로 쓰기
+- 후렴 비트 없이 도입부만 쓰기
+- 정치인 이름을 넣어 쓰기(원 밈 변형)
+avoid_en:
+- Using it as an 'exit' meme for real deaths or disappearances
+- Using only the intro without the chorus beat
+- Putting in a politician's name (a variant of the original meme)
+swap:
+  keep:
+  - 후렴 비트+춤추는 게
+  change:
+  - GONE 자리 글자
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 소리만(audio_only) 후렴 2~3초. 뜬금없이 끝나는 반전 컷에 깔고 화면은 내 컷. 박 정렬 후 인스타 릴스에만 쓴다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 노래 저작권은 Monstercat에 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - Noisestorm
+  - 퓨디파이
+  - 닌자
+  works:
+  - Monstercat
+  - Crab Champions
+  - 배틀필드 V(웨이크 아일랜드 이스터에그)
+  - '승리의 여신: 니케(Holy Crab BGM 오마주)'
+  situations:
+  - 불행
+  - 해고
+  - 이별
+  - 반전
+  - 파티
+  - 춤
+  - 슬픈 일을 신나게
+  see:
+  - 게
+  - 춤
+  - 3D
+  topic:
+  - 노래
+  - 춤
+  - 인터넷 문화
+  - 영어권 밈
+  from:
+  - Monstercat
+  - 몬스터캣
+  find:
+  - 춤추는 게
+  - 게 뮤직비디오
+  - 신나는 전자음악
+  - 끝났을 때 나오는 노래
+  - 엔딩 BGM
+  - 게들이 파티
+  - 뜬금없는 종료 노래
+  - 오바마 사라짐 자막
+variants:
+- text: 주문허신 크랩 레이브
+  note: 디시 글 제목. 크랩 레이브 춤 영상을 올리며
+  src: https://gall.dcinside.com/board/view/?id=mabi_heroes2&no=22939
+  best: true
+  text_en: The 크랩 레이브 (Crab Rave) you ordered
+  note_en: DC Inside post title, with a Crab Rave dance video
+- text: 2018 IS GONE | CRAB RAVE
+  note: 한 해가 끝난 걸 'IS GONE' 자막 + 게 춤 영상으로 축하
+  src: https://www.youtube.com/watch?v=bibjFVMwYKY
+  note_en: 'Celebrating the year''s end: ''IS GONE'' text + crab dance'
+- text: OBAMA IS GONE!! 자막을 게 춤 장면(영상 1분 15초~)에 얹음
+  note: 2018년 7월 후반 트위터 → 레딧에서 퍼진 원형 문구
+  src: https://namu.wiki/w/Crab%20Rave
+  use: false
+- text: 제 아내가 저를 버렸어요 / 나 오늘 해고당했다
+  note: 영상 분위기와 안 어울리는 불행 문구를 얹는 패러디 방식의 예
+  src: https://namu.wiki/w/Crab%20Rave
+  use: false
+- text: The Wise Old Man Started a Crab Rave 🦀
+  note: 다른 캐릭터·장면에 크랩 레이브 음악을 붙인 쇼츠
+  src: https://www.youtube.com/shorts/momh2fNH7UQ
+  note_en: Short with Crab Rave music on other characters/scenes
+- text: 워든 상호작용으로 크랩레이브 추는거 나만 지금 알았음?
+  note: 디시 클래시 오브 클랜 갤러리 글 제목. 게임 캐릭터가 게 춤을 추는 걸 보고
+  src: https://gall.dcinside.com/board/view/?id=clashofclans&no=597372
+  text_en: Am I the only one who just learned the Warden does 크랩레이브 (Crab Rave) on interaction?
+  note_en: DC Clash of Clans gallery title; a character crab-dances

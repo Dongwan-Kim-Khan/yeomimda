@@ -1,0 +1,121 @@
+id: tirori
+name:
+  ko: 띠로리 리믹스
+  en: null
+aliases:
+- 띠로리리
+- 바흐 대신 베토벤이 나섰다면
+kind: format
+origin:
+  region: kr
+  source: 미야오 '띠로리', 크리에이터 @working_gs
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%eb%94%94%ec%98%a4-%ec%a3%bc%ea%b0%84-%eb%8b%88%ea%b0%80-%ec%a2%8b%ec%95%84-%ec%a7%80%ea%b8%88-%eb%8b%b9%ec%9e%a5-%ec%8d%a8%ec%95%bc%ed%95%98%eb%8a%94-%ec%b5%9c%ec%8b%a0-%ec%9c%a0%ed%96%89-%eb%b0%88/
+fetch:
+  query:
+  - 띠로리 클래식 리믹스
+  urls:
+  - url: https://youtu.be/QRSSyK8CgU0
+    start: '0:00.0'
+    end: '0:16.0'
+    note: MEOVV(공식) — MEOVV(미야오) 'DDI RO RI(띠로리)' 공식 PERFORMANCE VIDEO(2026-06-04, 203초). 원곡은 바흐 곡을 샘플링했고, 크리에이터
+      @working_gs가 '바흐 대신 베토벤이 나섰다면?' 자막으로 올린 영상이 밈의 계기(gogumafarm).
+  local: null
+meaning: 미야오 '띠로리'를 다른 곡으로 바꿔 부르는 리믹스
+explain: 아이돌 그룹 미야오의 '띠로리'는 바흐의 곡을 샘플링한 노래다. 바흐 자리에 베토벤이 나선다면 어떨지 묻는 자막과 함께 여러 클래식을 끼워 넣은 영상이 인기를 끌었다. 익숙한 곡을 엉뚱하게
+  갈아 끼워 웃길 때 쓴다.
+meaning_en: Remixes that swap other music into MEOVV's 'Tirori'.
+emotion:
+- 황당
+- 웃음
+use_when:
+- 음악 전공 친구가 작곡가만 바꿔 가며 장난칠 때
+- 동아리 공연 영상의 배경 곡을 매번 다르게 깔아 볼 때
+- 아침 알람을 같은 가사의 다른 버전으로 돌려 들을 때
+- 같은 출근길 영상에 분위기가 다른 곡을 차례로 붙일 때
+use_when_en:
+- When a music-major friend keeps swapping the composer for fun
+- When you try a different backing track on each club performance clip
+- When you rotate versions of the same song as your alarm
+- When you put contrasting tracks on the same commute footage
+avoid:
+- 원곡 음원을 길게 깔기
+- 유행이 지났는데 새 밈처럼 소개하기
+- 같은 곡을 다른 장르로 바꾸는 낙차 없이 쓰기
+avoid_en:
+- Playing the original song for long
+- Presenting this dated format as if it were new
+- Without the contrast of the same song in a different genre
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: full 4초. 같은 곡이 장르가 바뀌며 이어지는 컷을 박에 맞춰 편집한다. 원곡은 쓰지 않거나 1초 안쪽. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-06
+risk:
+  level: high
+  note: 원곡 음원에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 미야오(아이돌 그룹)
+  - 바흐
+  - 베토벤
+  - 모차르트
+  - 비발디
+  works:
+  - 띠로리(미야오 노래)
+  - 인스타그램 @working_gs
+  situations:
+  - 클래식 리믹스
+  - 익숙한 음악 재해석
+  - 웃음
+  - BGM 바꾸기
+  - 협업 제안
+  - 샘플링
+  see:
+  - 클래식
+  topic:
+  - 노래
+  - 틱톡 챌린지
+  from:
+  - 미야오
+  find:
+  - 띠로리 노래
+  - 클래식 리믹스
+  - 바흐 리믹스
+  - 피아노 멜로디 리믹스
+  - 리믹스 모음
+  - 클래식 샘플 곡
+  - 다른 곡으로 바꾸기
+variants:
+- text: 바흐 대신 베토벤이 나섰다면?
+  note: '고구마팜 2026-06-23: 크리에이터가 단 자막, 원곡을 베토벤·모차르트·비발디 등 클래식으로 바꿔 리믹스'
+  src: https://gogumafarm.kr/%eb%94%94%ec%98%a4-%ec%a3%bc%ea%b0%84-%eb%8b%88%ea%b0%80-%ec%a2%8b%ec%95%84-%ec%a7%80%ea%b8%88-%eb%8b%b9%ec%9e%a5-%ec%8d%a8%ec%95%bc%ed%95%98%eb%8a%94-%ec%b5%9c%ec%8b%a0-%ec%9c%a0%ed%96%89-%eb%b0%88/
+  best: true
+  text_en: What if Beethoven had stepped in instead of Bach?
+  note_en: 'Goguma Farm (2026-06-23): creator''s caption on a remix'
+- text: 띠로리 대신 띠로리리~
+  note: 기사 항목 제목
+  src: https://gogumafarm.kr/%eb%94%94%ec%98%a4-%ec%a3%bc%ea%b0%84-%eb%8b%88%ea%b0%80-%ec%a2%8b%ec%95%84-%ec%a7%80%ea%b8%88-%eb%8b%b9%ec%9e%a5-%ec%8d%a8%ec%95%bc%ed%95%98%eb%8a%94-%ec%b5%9c%ec%8b%a0-%ec%9c%a0%ed%96%89-%eb%b0%88/
+  use: false
+- text: 모든 노래를 싸이의 강남스타일로 리믹스
+  note: 지난달 유행한 비슷한 음악 리믹스 콘텐츠(별개 밈)
+  src: https://gogumafarm.kr/%eb%94%94%ec%98%a4-%ec%a3%bc%ea%b0%84-%eb%8b%88%ea%b0%80-%ec%a2%8b%ec%95%84-%ec%a7%80%ea%b8%88-%eb%8b%b9%ec%9e%a5-%ec%8d%a8%ec%95%bc%ed%95%98%eb%8a%94-%ec%b5%9c%ec%8b%a0-%ec%9c%a0%ed%96%89-%eb%b0%88/
+  use: false

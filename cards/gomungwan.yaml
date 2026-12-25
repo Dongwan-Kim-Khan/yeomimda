@@ -1,0 +1,110 @@
+id: gomungwan
+name:
+  ko: 고문관 (군대·조직 내 어리버리)
+  en: Gomungwan (Clueless rookie)
+aliases:
+- 고문관
+- 폐급
+- 어리버리
+kind: line
+origin:
+  source: 대한민국 군대 은어 (6·25 전쟁 미군사고문단 유래설)
+  year: null
+  who: null
+  line: 완전 고문관이네.
+  look: 군생활·단체생활에서 눈치 없이 사고 치고 주변 사람을 지치게 만드는 캐릭터를 가리키는 대표 별명.
+  verified: web
+  src: https://namu.wiki/w/%EA%B3%A0%EB%AC%B8%EA%B4%80
+  src2: https://ko.wikipedia.org/wiki/%EA%B3%A0%EB%AC%B8%EA%B4%80
+fetch:
+  query:
+  - 군대 고문관 뜻
+  - 고문관 유래
+  urls: []
+  local: null
+meaning: 눈치와 일머리가 없어 주변을 힘들게 하는 사람
+explain: 군대에서 적응을 못 하는 병사를 부르던 은어로, 6·25 무렵 우리말에 서툴렀던 미군 고문단에서 왔다는 설이 있다. 악의는 없는데 자꾸 사고를 쳐서 다 같이 고생할 때 쓴다.
+meaning_en: Korean military slang for a clueless, clumsy person who makes things hard for everyone
+emotion:
+- 답답
+- 황당
+- 웃김
+use_when:
+- 단체 여행에서 혼자 다른 날짜 기차표를 끊어 왔을 때
+- 설거지를 돕겠다더니 세제를 통째로 들이부었을 때
+- 발표 당일 파일 대신 바로가기 아이콘만 가져왔을 때
+- 내가 알바 첫날 진동벨을 손님 대신 주방에 줬을 때
+use_when_en:
+- When someone books train tickets for the wrong date on a group trip
+- When a helper dumps the whole bottle of dish soap
+- When you bring only a shortcut icon on presentation day
+- When you hand the pager to the kitchen on your first shift
+avoid:
+- 특정인 실명 낙인·집단 따돌림 맥락
+avoid_en:
+- Branding someone by real name, or group-bullying contexts
+swap:
+  keep:
+  - 군대식 별명 뉘앙스
+  change:
+  - 앞에 붙는 수식어(알바 고문관, 코딩 고문관 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 다들 한 방향으로 움직이는 컷에서 혼자 반대로 가는 사람을 동그라미 치고 세 글자를 붙인다.
+  example:
+    situation: 처음 알바 가서 아이스 아메리카노 샷 빼고 나간 나
+    text: 알바 첫날 완벽한 고문관
+    situation_en: Me serving an iced americano with no shot on day one
+    text_en: A perfect 고문관 (clueless newbie) on day one
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 특정인을 인신공격하거나 괴롭히는 데는 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 초보
+  - 실수
+  - 신입
+  - 답답
+  - 군대
+  see:
+  - 군인
+  - 군복
+  topic:
+  - 군대
+  - 말투·대사
+  find:
+  - 눈치 없이 사고 치는 사람
+  - 어리버리한 군인
+  - 일머리 없는 후임
+  - 주변 힘들게 하는 사람
+  - 군대 사고뭉치
+  - 단체생활 민폐
+  - 어리바리한 신병
+  - 폐급
+variants:
+- text: 군대썰) 우리부대 고문관 썰
+  note: '루리웹 유머 게시판 게시물 제목: 군 복무 중 적응 못 하는 병사를 가리키는 대표 썰 제목'
+  src: https://m.ruliweb.com/community/board/300143/read/48244819
+  text_en: Army story) The 고문관 (clueless soldier) in our unit
+  note_en: 'Ruliweb humor board title: typical story about a misfit soldier'
+- text: '"저 녀석은 맨날 혼나는 걸 보니 고문관인 게 분명하군."'
+  note: 찍힌 병사를 두고 부대원들이 낙인찍는 상황 예시 대사
+  src: https://namu.wiki/w/%EA%B3%A0%EB%AC%B8%EA%B4%80
+  text_en: '"That guy gets scolded every day, so he must be a 고문관 (hopeless klutz)."'
+  note_en: 'Namuwiki sample line: a unit labeling a soldier'

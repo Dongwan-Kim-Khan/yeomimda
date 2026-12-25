@@ -1,0 +1,138 @@
+id: jalsaenggyeoseo-an-joeun-jeom
+name:
+  ko: 잘생겨서 안 좋은 점
+  en: Downsides of being handsome
+aliases:
+- 잘생겨서 나쁠 게
+- 아니 없어요 그냥(반대 상황 밈)
+- 정우성 없어요
+- 없어요
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC) 신들의 전쟁 편 (2016)
+  year: 2016
+  who: 박명수
+  line: '잘생겨서 안 좋은 점 (정우성: 없다고 답함)'
+  look: 정우성이 시크하게 '없다'고 답함
+  verified: checked
+  src: https://namu.wiki/w/%EC%9E%98%EC%83%9D%EA%B2%A8%EC%84%9C%20%EC%95%88%20%EC%A2%8B%EC%9D%80%20%EC%A0%90
+fetch:
+  query:
+  - 무한도전 신들의 전쟁 박명수 정우성 잘생겨서 안 좋은 점
+  urls:
+  - url: https://www.youtube.com/watch?v=EvPlLFAJM8Y
+    start: '1:11.6'
+    end: '1:22.0'
+    note: MBCentertainment(공식) — 무한도전 신들의 전쟁(2016-09-24) 박명수가 정우성에게 '잘생겨서도 좀 안 좋은 점이 있을 거 아니야?' 묻자 정우성이 시크하게 '없어요'
+      답하는 장면
+  local: null
+meaning: 잘생김 자랑 질문과 쿨한 대답
+explain: 〈무한도전〉 신들의 전쟁 편(2016)에서 박명수가 '잘생겨서 안 좋은 점'을 묻자 정우성이 시크하게 '없다'고 답한 장면. 외모 자랑 질문을 쿨하게 받아칠 때 쓴다.
+meaning_en: A brag question 'downsides of being handsome?' with a cool answer.
+emotion:
+- 쿨함
+- 웃김
+use_when:
+- 외모 자랑 질문 답변
+- 외모 자랑하는 질문에 쿨하게 없다고 받아칠 때
+- 예쁘다고 불편한 점 없냐는 말에 시크하게 답할 때
+- 장점만 있는 걸 묻는 질문에 당당히 없다고 할 때
+use_when_en:
+- Answering questions that brag about looks
+- When you coolly answer a vanity question with none
+- When you answer smoothly if looking good has any downsides
+- When you proudly say there's no downside to a loaded question
+avoid:
+- 실존 배우(정우성) 영상을 조롱하는 연출
+- MBC 원본 영상을 길게 쓰기(저작권)
+- 외모 자랑 질문 없이 대답만 쓰기
+avoid_en:
+- Staging it to mock the real actor's (Jung Woo-sung) clip
+- Using the original MBC clip for long (copyright)
+- Using only the answer, without the looks-bragging question
+swap:
+  keep:
+  - 시크한 대답
+  change:
+  - 대상 인물
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 질문 자막 후 한 박 쉬고 '없다' 답변 컷. 소리 없음, 시크한 표정이 핵심.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 실제 배우가 나오는 방송이라 초상권도 주의하세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 박명수
+  - 정우성
+  - 유재석
+  - 정준하
+  - 곽도원
+  - 김원해
+  works:
+  - 무한도전 신들의 전쟁 편(2016)
+  situations:
+  - 외모
+  - 잘생김
+  - 자신감
+  - 시크함
+  - 겸손 없음
+  - 질문
+  - 열등감
+  see:
+  - 잘생긴 남자
+  - 배우
+  - 유재석
+  topic:
+  - 예능
+  - 말투·대사
+  - 패션·외모
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 잘생겨서 안 좋은 점
+  - 없어요라고 답함
+  - 쿨한 대답
+  - 잘생김 질문
+  - 시크한 대답
+  - 미남 배우 답변
+  - 박명수 질문
+variants:
+- text: '잘 생겨서 안 좋은 점 🤔 #탄이씨 #강아지'
+  note: 반려견 쇼츠 제목에 붙임
+  src: https://www.youtube.com/shorts/a1NbSs4pw1g
+  best: true
+  text_en: 'Downsides of being handsome 🤔 #Tani #dog'
+  note_en: Added to a pet dog Shorts title
+- text: 아니 없어요 그냥
+  note: 정우성의 '없어요'와 비슷한 의미지만 정반대 상황에 쓰이는 별도 밈
+  src: https://namu.wiki/w/%EC%9E%98%EC%83%9D%EA%B2%A8%EC%84%9C%20%EC%95%88%20%EC%A2%8B%EC%9D%80%20%EC%A0%90
+  use: false
+- text: 잘생기면 안 좋은 점(흔한남매 영상)
+  note: 흔한남매가 같은 주제로 영상을 만든 적 있음
+  src: https://namu.wiki/w/%EC%9E%98%EC%83%9D%EA%B2%A8%EC%84%9C%20%EC%95%88%20%EC%A2%8B%EC%9D%80%20%EC%A0%90
+  use: false
+- text: 차은수(박명수 부캐, 차은우 패러디)
+  note: 할명수 런칭 이후 박명수가 만든 부캐
+  src: https://namu.wiki/w/%EC%9E%98%EC%83%9D%EA%B2%A8%EC%84%9C%20%EC%95%88%20%EC%A2%8B%EC%9D%80%20%EC%A0%90
+  use: false
+- text: '[TXT 범규] 잘생긴 애가 말하는 잘생겨서 안 좋은 점'
+  note: 아이돌 멤버 클립 제목
+  src: https://www.youtube.com/shorts/B-2iK1Jjkz0
+  text_en: '[TXT Beomgyu] A handsome guy on 잘생겨서 안 좋은 점 (downsides of being handsome)'
+  note_en: Idol member clip title

@@ -1,0 +1,143 @@
+id: epic-sax-guy
+name:
+  ko: 에픽 색스 가이
+  en: Epic Sax Guy
+aliases:
+- 에픽 색소폰 가이
+- Epic Sax Guy 2017
+kind: sound
+origin:
+  region: global
+  source: 유로비전 2010 준결승 몰도바 SunStroke Project 'Run Away'
+  year: 2010
+  who: Sergei Stepanov
+  line: null
+  look: 선글라스 낀 덩치 큰 남자가 허리를 흔들며 색소폰 연주
+  verified: checked
+  src: https://namu.wiki/w/Epic%20Sax%20Guy
+  korea_note: 막이래쇼 어린이 흉내, 한화 최인호 응원가, 김근육 시리즈 패러디
+  src2: null
+fetch:
+  query:
+  - epic sax guy
+  - Run Away SunStroke Project 에픽 색스 가이
+  urls:
+  - url: https://www.youtube.com/watch?v=pHXDMe6QV-U
+    start: '0:50.5'
+    end: '1:01.0'
+    note: Eurovision Song Contest(공식) — 'Sunstroke Project & Olia Tira - Run Away | Moldova (Epic Sax Guy) | Grand
+      Final | Eurovision 2010'(196초). 0:51부터 선글라스에 흰 조끼 차림의 남자가 색소폰을 불며 허리를 흔드는 클로즈업.
+  local: null
+meaning: 특별한 뜻 없음. 신나고 뻔뻔한 장면에 얹는 색소폰
+explain: 유로비전 2010 몰도바 SunStroke Project의 〈Run Away〉에서 선글라스 낀 덩치 큰 남자가 허리를 흔들며 색소폰을 부는 장면. 특별한 뜻 없이 신나고 뻔뻔한 장면에
+  얹는다.
+meaning_en: No special meaning — a saxophone riff added to upbeat, shameless moments.
+emotion:
+- 신남
+- 웃김
+- 뻔뻔함
+use_when:
+- 흥 올라가는 반전 장면
+- 과하게 신난 상황 BGM
+- 지각하다가 막판에 버스가 딱 맞춰 도착한 반전
+- 회식에서 부장님이 갑자기 노래방 마이크를 잡을 때
+- 막판 역전골이 터져 응원석이 폭발할 때
+use_when_en:
+- A hype-building twist scene
+- BGM for overly excited moments
+- The twist when the bus arrives just in time as you're running late
+- When the boss suddenly grabs the karaoke mic at the company dinner
+- When a last-minute comeback goal makes the stands explode
+avoid:
+- 후렴 없이 도입 20초 이상 길게 쓰기
+- 실제 아티스트를 조롱하는 연출
+- 진지한 장면에 얹기
+avoid_en:
+- Playing the intro for 20+ seconds without the chorus
+- Staging it to mock the real artist
+- Putting it over serious scenes
+swap:
+  keep:
+  - 색소폰 멜로디(앞 약 20초)
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 소리만(audio_only) 앞 약 20초 중 멜로디 구간 2~3초. 흥 오르는 반전 컷에 박에 맞춰 깔고 화면은 내 컷. 인앱 오디오가 있으면 그것 사용.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 곡 저작권은 SunStroke Project에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 세르게이 스테파노프(Sergei Stepanov)
+  - Olia Tira
+  - 안톤 라고자(Anton Ragoza, Epic Violin Guy)
+  works:
+  - SunStroke Project
+  - Run Away(2010)
+  - Hey Mamma!(2017)
+  - 유로비전 송 콘테스트 2010
+  - 유로비전 송 콘테스트 2017
+  situations:
+  - 신나는 반복
+  - 허리 튕김
+  - 색소폰 솔로
+  - 반복 재생
+  - 웃긴 춤
+  - 유로비전
+  - BGM 깔기
+  see:
+  - 남자
+  - 색소폰
+  - 선글라스
+  - 춤
+  topic:
+  - 악기·연주
+  - 노래
+  - 인터넷 문화
+  - 영어권 밈
+  from:
+  - SunStroke Project
+  find:
+  - 색소폰 부는 아저씨
+  - 신나는 색소폰 소리
+  - 허리 흔드는 남자
+  - 선글라스 낀 연주자
+  - 뻔뻔한 춤
+  - 중독성 색소폰
+  - 루마니아 춤 영상
+  - 민망하게 춤추는 남자
+variants:
+- text: Epic Sax Guy 2017 (Hey Mamma!, 그림자 분신 CG 추가판)
+  note: 2017 유로비전 준결승 영상을 밈에 맞게 쓴 버전
+  src: https://namu.wiki/w/Epic%20Sax%20Guy
+  use: false
+- text: 10시간 버전 / 10분 버전
+  note: 유로비전 측이 공식으로 올린 10시간 버전 등
+  src: https://namu.wiki/w/Epic%20Sax%20Guy
+  use: false
+- text: 2020 격리(Quarantine) 버전
+  note: 코로나19 때 그룹 계정에 올라온 영상
+  src: https://namu.wiki/w/Epic%20Sax%20Guy
+  use: false
+- text: RICK / SAX ROLL'D
+  note: 릭롤링과 합성한 버전 영상 제목('인터넷의 최종 보스'라는 평)
+  src: https://namu.wiki/w/Epic%20Sax%20Guy
+  note_en: Rickroll mashup title ('final boss of the internet')
+- text: 에픽 잭스 가이
+  note: 모탈 컴뱃 11 캐릭터 잭스에 색소폰 장면을 입힌 패러디 영상 이름
+  src: https://namu.wiki/w/Epic%20Sax%20Guy
+  text_en: Epic Jax Guy
+  note_en: Name of a parody putting the sax scene on MK11's Jax

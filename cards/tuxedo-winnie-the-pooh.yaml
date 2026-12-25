@@ -1,0 +1,140 @@
+id: tuxedo-winnie-the-pooh
+name:
+  ko: 턱시도 곰돌이 푸
+  en: Tuxedo Winnie the Pooh
+aliases:
+- A Fellow Man of Culture
+- 신사 푸
+- 턱시도 푸
+- 고급스러운 푸
+kind: image
+origin:
+  region: global
+  source: 디즈니 애니메이션 Winnie the Pooh and Tigger Too (1974 원작, 2013 4chan 합성·2019 유행)
+  year: 2013
+  who: 곰돌이 푸 (Winnie the Pooh)
+  line: null
+  look: 왼쪽 열에 일반 푸(위)와 턱시도+콧수염 신사 푸(아래), 오른쪽 열에 흰 텍스트 칸 두 개가 붙은 2단 가로형 표.
+  verified: web
+  src: https://knowyourmeme.com/memes/tuxedo-winnie-the-pooh
+  src2: https://imgflip.com/meme/Tuxedo-Winnie-The-Pooh
+fetch:
+  query:
+  - Tuxedo Winnie the Pooh template
+  - 턱시도 푸 짤
+  urls:
+  - url: https://imgflip.com/meme/Tuxedo-Winnie-The-Pooh
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/2ybua0.png
+  page: https://imgflip.com/meme/Tuxedo-Winnie-The-Pooh
+  file: cache/_templates/tuxedo-winnie-the-pooh.png
+  size:
+  - 800
+  - 582
+  blank: true
+  animated: false
+  boxes:
+  - name: 평범한 표현
+    x: 0.445
+    y: 0.02
+    w: 0.535
+    h: 0.47
+    style: dark
+    align: center
+    valign: middle
+  - name: 고급진 표현
+    x: 0.445
+    y: 0.52
+    w: 0.535
+    h: 0.46
+    style: dark
+    align: center
+    valign: middle
+  caption: null
+  note: 오른쪽 두 흰 칸이 비어 있는 표준 빈 틀.
+meaning: 평범한 말과 있어 보이는 말을 비교하는 짤
+explain: 곰돌이 푸 애니메이션 장면에 턱시도 입은 푸를 합성한 짤이다. 2019년 무렵 유행했다. 위에는 평범한 말, 아래에는 같은 뜻을 고급스럽게 바꾼 말을 적어 그럴듯한 포장을 놀릴 때 쓴다.
+meaning_en: A plain phrase versus its fancy twin
+emotion:
+- 허세
+- 우아함
+- 유머
+- 공감
+use_when:
+- '''늦잠 잤다''를 ''수면 연장을 실시했다''고 말할 때'
+- 알바 '설거지'를 이력서에 '위생 관리'라고 적을 때
+- '''야식 먹었다''를 ''야간 미식 활동''이라고 둘러댈 때'
+- '''그냥 놀았다''를 보고서에 ''팀 결속 행사''라고 쓸 때'
+use_when_en:
+- When 'overslept' becomes 'extended my rest'
+- When dishwashing becomes 'hygiene management' on a resume
+- When a midnight snack becomes 'nocturnal gastronomy'
+- When goofing off becomes 'team bonding' in a report
+avoid: []
+swap:
+  keep:
+  - 위 평범한 푸 / 아래 턱시도 푸 표정 대비
+  change:
+  - 위 오른쪽 칸(평범한 표현)
+  - 아래 오른쪽 칸(고급·그럴싸한 표현)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 평범한 말 컷을 먼저 보여 주고, 다음 컷에서 턱시도 푸와 함께 바꾼 말을 명조체로 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 디즈니 캐릭터 곰돌이 푸라 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: Steal / Borrow permanently
+  note: imgflip 인기 짤 글자
+  src: https://imgflip.com/meme/Tuxedo-Winnie-The-Pooh
+  best: true
+  note_en: imgflip top meme text
+- text: I can't afford it / It doesn't align with my current financial strategy
+  note: 'Know Your Meme 예시 갤러리: 평범한 푸=그냥 말, 턱시도 푸=고급스럽게 돌려 말하기'
+  src: https://knowyourmeme.com/memes/tuxedo-winnie-the-pooh
+  note_en: 'Know Your Meme gallery: plain Pooh=plain words, tuxedo Pooh=fancy wording'
+- text: Pre-order a game / Buy the game when it releases / Wait almost a decade so you can get it for free
+  note: 'Know Your Meme 예시 갤러리: 3단 확장판(마지막이 가장 고상한 푸)'
+  src: https://knowyourmeme.com/memes/tuxedo-winnie-the-pooh
+  note_en: 'Know Your Meme gallery: 3-tier version (last Pooh is fanciest)'
+labels:
+  see:
+  - 곰돌이
+  - 푸
+  - 동물
+  - 턱시도
+  - 콧수염
+  - 신사
+  topic:
+  - 캐릭터
+  - 비교·대결
+  - 애니·만화
+  from:
+  - 곰돌이 푸
+  find:
+  - 고급지게 말하기
+  - 있어 보이게 표현
+  - 평범한 표현과 고급 표현
+  - 턱시도 곰
+  - 신사 푸
+  - 같은 말 다르게
+  - 품격 있게 바꿔 말하기
+  - 푸 비교 짤

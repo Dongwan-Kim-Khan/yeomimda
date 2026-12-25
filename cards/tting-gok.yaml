@@ -1,0 +1,102 @@
+id: tting-gok
+name:
+  ko: 띵곡·띵작
+  en: Tting-gok & Tting-jak (Masterpiece song/work)
+aliases:
+- 띵곡
+- 띵작
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 국내야구 갤러리 야민정음
+  year: 2014
+  who: null
+  line: 띵곡 / 띵작
+  look: 글자 '명'을 모양이 비슷한 '띵'으로 바꿔 적은 표기
+  verified: web
+  src: https://namu.wiki/w/%EC%95%BC%EB%AF%BC%EC%A0%95%EC%9D%8C
+  src2: https://www.newspim.com/news/view/20230829000751
+fetch:
+  query:
+  - 띵곡 뜻
+  - 띵작 야민정음
+  urls: []
+  local: null
+meaning: 명곡과 명작을 글자 모양 놀이로 바꿔 부르는 말
+explain: 2014년 무렵 국내야구 갤러리에서 유행한 ‘야민정음’ 표기법에서 나왔다. 한글 자모 모양이 닮았다는 점을 이용해 ‘명곡·명작’을 ‘띵곡·띵작’으로 바꿔 적는다. 좋아하는 노래나 영화,
+  웹툰, 게임을 가볍고 친근하게 치켜세울 때 쓴다.
+meaning_en: Visual wordplay swapping the syllable 'myeong' for the similar-looking 'tting' to praise a great song
+  (myeong-gok) or masterpiece (myeong-jak).
+emotion:
+- 감탄
+- 추천
+- 친근함
+use_when:
+- 알고리즘에 뜬 옛날 노래를 듣고 바로 저장 목록에 담을 때
+- 주말 내내 몰아본 드라마가 끝난 뒤 친구에게 추천할 때
+- 비 오는 날 출근길 플레이리스트 제목을 정할 때
+- 오랜만에 다시 켜 본 고전 게임이 여전히 재미있을 때
+use_when_en:
+- When an old track pops up in your feed and goes straight into favorites
+- When recommending a drama you binge-watched all weekend
+- When naming a rainy-morning commute playlist
+- When replaying a classic game and realizing it still holds up
+avoid:
+- 공식 기사나 보고서처럼 맞춤법이 중요한 문서
+- 한국어 번역기나 외국인 대상 자막에 풀이 없이 쓰기
+avoid_en:
+- Official articles or reports that require standard spelling
+- Subtitles for non-Korean audiences or machine translation without a gloss
+swap:
+  keep:
+  - '''명''을 ''띵''으로 바꾼 모양 놀이'
+  change:
+  - 뒤 낱말(곡, 작, 조 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 플레이리스트나 리뷰 썸네일 제목에 쓰면 표준어 '명곡·명작'보다 가벼운 분위기를 준다.
+  example:
+    situation: 밤늦게 작업하며 틀어 둔 옛날 발라드를 친구에게 보낼 때
+    text: 이거 진짜 숨은 띵곡이야 한 번만 들어 봐
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 이 두 낱말은 가볍게 쓰이지만, 다른 야민정음 표현 중에는 비하에서 나온 말이 섞여 있어 구분해서 써야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 노래 추천
+  - 작품 평가
+  - 플레이리스트
+  - 리뷰
+  see:
+  - 변형된 한글 글자
+  - 추천 제목
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 노래
+  - 영화
+  from:
+  - 디시인사이드 국내야구 갤러리
+  - 야민정음
+  find:
+  - 명곡을 다르게 쓰는 인터넷 말
+  - 명작 비슷하게 생긴 글자 신조어
+  - 댕댕이 커여워 같은 글자 놀이
+  - 야민정음으로 쓴 노래 추천 말
+  - 숨은 좋은 노래 부르는 표현

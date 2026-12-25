@@ -1,0 +1,109 @@
+id: boombastic-dance
+name:
+  ko: 붐바스틱 춤
+  en: The Bombastic dance (A Violent Prosecutor)
+aliases:
+- 검사외전 붐바스틱
+- 강동원 붐바스틱
+- 선거운동 막춤
+- 강동원 선거 춤
+kind: scene
+origin:
+  region: kr
+  source: 검사외전 (영화)
+  year: 2016
+  who: 한치원(강동원 분)
+  line: null
+  look: 파란 티셔츠에 흰 장갑을 낀 남자가 유세 현장에서 사람들 사이를 누비며 신나게 춤추는 장면
+  verified: checked
+  src: https://www.insight.co.kr/news/49950
+  src2: https://namu.wiki/w/%EA%B2%80%EC%82%AC%EC%99%B8%EC%A0%84
+fetch:
+  query:
+  - 검사외전 붐바스틱 강동원 춤
+  urls:
+  - url: https://www.youtube.com/watch?v=PmaRQARcGAI
+    start: '0:55.2'
+    end: '1:00.8'
+    note: 쇼박스 — 선거 유세 현장에서 파란 티셔츠 차림의 강동원이 춤추는 장면
+  local: null
+meaning: 신나서 몸이 먼저 움직이는 막춤
+explain: 영화 〈검사외전〉에서 선거 운동 아르바이트생으로 나선 한치원(강동원)이 유세 현장에서 노래에 맞춰 추는 춤. 2012년 총선 때 화제가 된 선거운동 영상을 흉내 낸 것으로 알려졌고, 영화의
+  명장면으로 꼽혔다. 좋은 일이 생겨 몸이 먼저 들썩일 때 쓴다.
+meaning_en: A burst of joyful, uncontrolled dancing from the campaign scene in A Violent Prosecutor.
+emotion:
+- 신남
+- 흥
+- 웃김
+use_when:
+- 수강신청에 성공해 책상 앞에서 어깨가 들썩일 때
+- 장학금 합격 문자를 받은 날
+- 마지막 시험이 끝나고 캠퍼스를 걸어 나올 때
+- 기다리던 콘서트 티켓팅에 성공했을 때
+use_when_en:
+- When you win a course slot and your shoulders start bouncing at your desk
+- On the day you get the scholarship acceptance text
+- When you walk out of campus after your last exam
+- When you finally land the concert tickets
+avoid:
+- 실제 선거 유세·정당 홍보 영상에 얹기
+- 추모·재난 소식 영상
+- 광고·공모전에 영화 장면과 음악 그대로 쓰기
+avoid_en:
+- Overlaying real campaign or party promotion footage
+- Memorials or disaster footage
+- Using the movie scene and its music as-is in ads or contests
+swap:
+  keep:
+  - 온몸으로 흔드는 막춤
+  change:
+  - 신나는 이유
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 5~6초, 원래 소리 그대로. 앞에 기쁜 소식 자막을 1초 먼저 띄운다.
+  example:
+    situation: 수강신청에 성공한 순간 책상 앞에서
+    text: (붐바스틱 춤)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면과 깔린 음악 모두 저작권이 따로 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 강동원
+  works:
+  - 검사외전
+  situations:
+  - 신남
+  - 기쁨
+  - 축하
+  - 춤
+  see:
+  - 파란 티셔츠
+  - 흰 장갑
+  - 유세
+  - 군중
+  - 남자
+  topic:
+  - 영화
+  - 춤
+  from:
+  - 검사외전
+  find:
+  - 파란 옷 입고 춤추는 강동원
+  - 선거운동 막춤
+  - 흰 장갑 춤
+  - 신나서 춤추는 남자 짤
+  - 붐바스틱

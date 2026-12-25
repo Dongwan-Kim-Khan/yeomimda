@@ -1,0 +1,112 @@
+id: geuchiman
+name:
+  ko: 그치만… 이런 행동이 아니면
+  en: But... If I Don't Do This (Plot-Twist Copypasta)
+aliases:
+- 그치만 드립
+- 오니쨩 드립
+- 그치만… 이런 행동이 아니면 오니쨩
+kind: format
+origin:
+  region: global
+  source: 웃긴대학 게시글 (2018년 3월 27일)
+  year: 2018
+  who: 글쓴이(커뮤니티 게시물)
+  line: '...그치만... 이런 행동이 아니면... 오니짱... 내게 관심도 없는걸!'
+  look: (대사 없음)
+  verified: web
+  src: https://namu.wiki/w/%EA%B7%B8%EC%B9%98%EB%A7%8C%20%EB%93%9C%EB%A6%BD
+  src2: https://orbi.kr/00019279016
+fetch:
+  query:
+  - 그치만 드립
+  - 그치만 이런 행동이 아니면 오니쨩
+  urls: []
+  local: null
+meaning: 진지한 사연인 척하다가 오글거리는 일본 애니 말투로 급반전하는 낚시 글
+explain: 2018년 웃긴대학에 올라온 한 낚시 글에서 시작된 형식. 심각한 고민처럼 평범한 말투로 이어가다가 '그치만...'을 기점으로 일본 서브컬처식 대사와 한본어가 쏟아지며 끝난다. 진지하게
+  읽던 사람에게 허탈한 반전 웃음을 줄 때 쓴다.
+meaning_en: A bait-and-switch post format that starts like a serious complaint and abruptly turns into cringey anime
+  sibling dialogue.
+emotion:
+- 황당함
+- 웃김
+- 낚시
+- 오글거림
+use_when:
+- 팀플 연락이 안 되는 조원에 대한 성토 글인 척 장난칠 때
+- 동생과 크게 싸운 고민 상담처럼 써 놓고 반전으로 마무리할 때
+- 게임 속 캐릭터의 이상한 행동을 억지 설정으로 포장할 때
+- 친구가 긴 진지한 글을 보냈는데 끝까지 읽고 낚였을 때
+use_when_en:
+- When joking about an unresponsive group project member as a dramatic twist
+- When framing a sibling argument post as a sudden anime-style confession
+- When writing a silly backstory for a game character's weird behavior
+- When reading a friend's long serious text only to get baited at the end
+avoid:
+- 진짜 가정 갈등이나 괴롭힘을 호소하는 게시물 댓글
+- 일본어·서브컬처 뉘앙스를 전혀 모르는 공식 안내문
+avoid_en:
+- Replies to genuine family conflict or bullying posts
+- Official notices read by people unfamiliar with anime tropes
+swap:
+  keep:
+  - 앞부분의 진지한 빌드업
+  - '''그치만...'' 이후 급격히 바뀌는 번역투 대사'
+  change:
+  - 앞부분의 심각한 사연 소재
+  - 등장인물 관계
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 초반 10초는 심각한 배경음으로 읽다가 '그치만...' 시점에 브금을 끊고 번역투 목소리로 바꾸면 살린다.
+  example:
+    situation: 친구가 자꾸 내 카톡을 읽씹해서 심각하게 따졌다는 썰
+    text: '...그치만... 이러지 않으면 내게 관심도 없는걸!'
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 커뮤니티 글 형식이라 저작권 걱정은 적지만, 원문 속 혐오 관련 소재는 빼고 쓰는 게 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 웃긴대학
+  situations:
+  - 낚시글
+  - 반전
+  - 오덕체
+  - 커뮤니티놀이
+  see:
+  - 게시글
+  - 대화 자막
+  - 번역투 문구
+  topic:
+  - 인터넷 문화
+  - 일본 밈
+  - 말투·대사
+  - 가족
+  from:
+  - 웃긴대학
+  find:
+  - 진지한 글 오덕체 반전
+  - 손나 바카나 드립
+  - 도내 최상위 랭크
+  - 여동생 관심 낚시글
+variants:
+- text: 그치만 챌린지
+  note: 유튜브 채널 보물섬에서 한 따라 하기 콘텐츠
+  src: https://namu.wiki/w/%EA%B7%B8%EC%B9%98%EB%A7%8C%20%EB%93%9C%EB%A6%BD
+  text_en: Geuchiman challenge
+  note_en: A parody challenge done by the YouTube channel Bomulseom

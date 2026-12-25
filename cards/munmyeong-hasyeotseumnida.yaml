@@ -1,0 +1,107 @@
+id: munmyeong-hasyeotseumnida
+name:
+  ko: 문명하셨습니다
+  en: They got Civilized (Civ time sink)
+aliases:
+- 문명하셨습니다
+- 문명하다
+- 악마의 게임 문명
+kind: line
+origin:
+  region: kr
+  source: 게임 〈시드 마이어의 문명〉 시리즈
+  year: 2010
+  who: 커뮤니티 이용자
+  line: 문명하셨습니다
+  look: 의사가 보호자에게 비보를 전하는 말투로 게임에 빠져 연락이 두절된 사람을 가리키는 문구
+  verified: web
+  src: https://namu.wiki/w/%EB%AC%B8%EB%AA%85%ED%95%98%EC%85%A8%EC%8A%B5%EB%8B%88%EB%8B%A4
+  src2: http://www.gametoc.co.kr/news/articleView.html?idxno=45050
+fetch:
+  query:
+  - 문명하셨습니다 유래
+  - 시드 마이어의 문명 문명하셨습니다
+  urls: []
+  local: null
+meaning: 게임 〈문명〉에 빠져 시간 감각과 연락이 완전히 끊김
+explain: 전략 게임 〈시드 마이어의 문명〉 시리즈를 시작하면 '한 턴만 더' 하다 밤을 새우고 외부와 단절되는 현상을 '운명하셨습니다'에 빗댄 말이다. 〈문명 5〉가 나온 2010년 무렵 '우리
+  애는 어떻게 된 거예요 / 문명하셨습니다' 콩트로 크게 유행했다. 무엇인가에 지나치게 빠져 시간 가는 줄 모를 때 쓴다.
+meaning_en: A pun on '운명하셨습니다' (passed away) describing someone who vanishes from real life after getting sucked
+  into Sid Meier's Civilization.
+emotion:
+- 웃김
+- 공감
+- 과몰입
+- 체념
+use_when:
+- 주말에 새 게임 켰다가 눈 떠 보니 일요일 밤이 됐을 때
+- 시험기간에 쇼츠 하나만 보려다 세 시간을 날렸을 때
+- 친구가 며칠째 단톡방에 안 보이더니 새벽에야 깨어났을 때
+- 드라마 1화만 본다더니 시즌 전체를 몰아 보고 출근했을 때
+use_when_en:
+- When you boot up a new game on Friday and suddenly it's Sunday night
+- When you open one short video during finals and lose three hours
+- When a friend goes dark in the group chat for days playing a game
+- When you say 'just one episode' and finish the whole season before work
+avoid:
+- 실제 부고나 중병 소식에 빗대는 농담
+- 심각한 게임 중독이나 피해 사례를 가볍게 다루는 글
+avoid_en:
+- Using the pun around real deaths or serious illnesses
+- Making light of severe gaming addiction cases
+swap:
+  keep:
+  - '''운명하셨습니다''를 비튼 엄숙한 말투'
+  - 시간 순삭 대비
+  change:
+  - 빠져 버린 대상(~하셨습니다)
+  - 사라진 시간
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 모니터 앞에서 시계 바늘이 빠르게 돌아가는 타임랩스와 차분한 흰 자막을 붙인다.
+  example:
+    situation: 오후 2시에 깔았는데 시계를 보니 새벽 4시일 때
+    text: 의사 선생님... 문명하셨습니다
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2010
+risk:
+  level: low
+  note: 게임 커뮤니티에서 나온 말이라 저작권 걱정은 없지만 실제 부고 맥락에는 쓰면 안 돼요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people: []
+  works:
+  - 시드 마이어의 문명
+  - 문명 5
+  situations:
+  - 과몰입
+  - 시간 순삭
+  - 밤샘
+  - 게임
+  - 연락 두절
+  see:
+  - 어두운 방
+  - 모니터 불빛
+  - 해 뜨는 창밖
+  topic:
+  - 게임
+  - 말투·대사
+  from:
+  - 시드 마이어의 문명
+  find:
+  - 게임하다 연락 두절 드립
+  - 한 턴만 더 밈
+  - 운명하셨습니다 패러디
+  - 문명5 간디 유행어
+  - 타임머신 게임 드립

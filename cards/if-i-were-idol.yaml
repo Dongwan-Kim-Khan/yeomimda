@@ -1,0 +1,117 @@
+id: if-i-were-idol
+name:
+  ko: 내가 아이돌이었으면 이 파트는 꼭 하고 싶음 (직접 부름)
+  en: null
+aliases:
+- 내가 배우였으면 이 대사는 꼭 하고 싶음
+- 내가 ○○였으면 이 파트는 꼭 하고 싶음
+- 직접 부름
+kind: format
+origin:
+  region: kr
+  source: X(트위터) 이용자가 아이돌 노래 파트를 이어 붙여 직접 부른 녹음
+  year: 2026
+  who: null
+  line: 내가 아이돌이었으면 이 파트는 꼭 하고 싶음 (직접 부름) / 내가 배우였으면 이 대사는 꼭 하고 싶음 (서현진이 직접 함)
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%eb%82%b4%ea%b0%80-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b4%ec%97%88%ec%9c%bc%eb%a9%b4-%ec%9d%b4-%eb%b0%88%ec%9d%80-%ea%bc%ad-%ec%86%8c%ea%b0%9c%ed%95%98%ea%b3%a0-%ec%8b%b6%ec%9d%8c-2026/
+fetch:
+  query:
+  - 내가 아이돌이었으면 이 파트는 꼭 하고 싶음
+  urls: []
+  local: null
+meaning: 내가 꼭 맡고 싶은 파트를 직접 해 보이는 놀이
+explain: 2026년 9월 무렵 X의 한 이용자가 아이돌 무대에서 원하는 파트만 이어 붙여 직접 부른 녹음이 시작이다. 배우 대사 등으로도 번졌다. 좋아하는 대상의 가장 멋진 순간을 골라 애정을
+  자랑할 때 쓴다.
+meaning_en: '''If I were an idol, I''d want this part'' — a format showing your love by picking your favorite killing
+  part and singing it yourself.'
+emotion:
+- 애정
+- 장난
+use_when:
+- 샤워하다가 최애 그룹의 엔딩 소절을 혼자 완창할 때
+- 드라마 고백 대사를 거울 앞에서 감정 실어 따라 할 때
+- 뮤지컬을 보고 온 날 주인공의 마지막 한 마디를 재연할 때
+- 만화 주인공의 필살기 대사를 성우처럼 녹음해 볼 때
+use_when_en:
+- When you belt your fave group's ending line in the shower
+- When you act out a drama confession in the mirror
+- When you replay the lead's last line after a musical
+- When you record an anime attack line like a voice actor
+avoid:
+- 실제 아이돌 영상·음원을 그대로 쓰기
+- 노래를 못 부르는 사람을 조롱하는 연출
+- '''내가 ○○였으면'' 구조 없이 따라 부르기만'
+avoid_en:
+- Using the real idol's footage or song as is
+- Staging that mocks someone who can't sing well
+- Just singing along without the 'If I were ○○' frame
+swap:
+  keep:
+  - 내가 ○○였으면 ~ 꼭 하고 싶음 (직접 ~)
+  change:
+  - 직업·파트
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 원하는 파트를 고른 자막을 1초 띄우고, 바로 직접 부르거나 연기하는 얼굴 컷을 끊김 없이 붙인다.
+  example:
+    situation: 노래방 최애 파트
+    text: 내가 아이돌이었으면 이 파트는 꼭 하고 싶음 (직접 부름)
+    situation_en: My favorite part at karaoke
+    text_en: If I were an idol, I'd want this part (sings it myself)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-09
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 서현진
+  works:
+  - X(트위터)
+  situations:
+  - 최애 주접
+  - 킬링파트
+  - 팬덤
+  - 직접 부름
+  - 덕질
+  - 좋아하는 대사
+  - 노래 파트
+  see:
+  - 마이크
+  - 노래방
+  topic:
+  - 아이돌
+  - 덕질
+  - 노래
+  find:
+  - 최애 파트 따라 부르기
+  - 내가 아이돌이면
+  - 킬링파트 직접 부름
+  - 좋아하는 대사 직접 하기
+  - 최애 주접 영상
+  - 혼자 방에서 노래
+  - 파트 이어 붙이기
+variants:
+- text: 내가 배우였으면 이 대사는 꼭 하고 싶음 (서현진이 직접 함)
+  note: 배우 서현진 팬이 드라마 장면 영상에 붙인 예
+  src: https://gogumafarm.kr/%eb%82%b4%ea%b0%80-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b4%ec%97%88%ec%9c%bc%eb%a9%b4-%ec%9d%b4-%eb%b0%88%ec%9d%80-%ea%bc%ad-%ec%86%8c%ea%b0%9c%ed%95%98%ea%b3%a0-%ec%8b%b6%ec%9d%8c-2026/
+  best: true
+  text_en: If I were an actor, I'd want to say this line (Seo Hyun-jin says it herself)
+  note_en: a Seo Hyun-jin fan's example on a drama scene clip
+- text: 내가 아이돌이었으면 이 파트는 꼭 하고 싶음 (직접 부름)
+  note: 여러 여자 아이돌 무대에서 원하는 파트만 이어 붙여 직접 불러 녹음한 영상. 지금은 배우·성우·뮤지컬 배우·캐릭터로 확장
+  src: https://gogumafarm.kr/%eb%82%b4%ea%b0%80-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b4%ec%97%88%ec%9c%bc%eb%a9%b4-%ec%9d%b4-%eb%b0%88%ec%9d%80-%ea%bc%ad-%ec%86%8c%ea%b0%9c%ed%95%98%ea%b3%a0-%ec%8b%b6%ec%9d%8c-2026/
+  use: false

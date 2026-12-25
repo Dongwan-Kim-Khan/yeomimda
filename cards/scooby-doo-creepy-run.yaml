@@ -1,0 +1,124 @@
+id: scooby-doo-creepy-run
+name:
+  ko: 스쿠비 두 크리피 런
+  en: Scooby Doo Creepy Run
+aliases:
+- Scooby-Doo! Creepy Run
+- Usher Scooby Doo Party Break
+kind: sound
+origin:
+  region: global
+  source: 2013년 플래시 게임(123Chase 제작) + 2005년 리믹스곡이 2026-04~05 스트리머 영상으로 재발굴
+  year: 2026
+  who: 게임 속 섀기(Shaggy)
+  line: (게임 속 섀기의 단말마 + 반복되는 "Scooby Doo!" 구간)
+  look: '촌스러운 플래시 게임 화면: 섀기가 묘지에서 해골을 피해 뛰다 잡혀 바닥에 내동댕이쳐진다.'
+  verified: checked
+  src: https://namu.wiki/w/Scooby-Doo%21%20Creepy%20Run
+  src2: https://knowyourmeme.com/memes/subcultures/scooby-doo-creepy-run
+fetch:
+  query:
+  - Scooby Doo Creepy Run
+  - 스쿠비 두 크리피 런 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=7K7sRd1DkPs
+    start: '0:09.5'
+    end: '0:15.5'
+    note: '플래시 게임 ''Scooby-Doo!: Creepy Run'' 묘지 배경에서 섀기가 뛰어가며 호박(해골 장애물)을 만나는 플레이 화면(0:10 달리는 전신 포즈 확인).'
+  local: null
+meaning: 허술한 옛 플래시 게임 속 섀기의 도망 장면과 음악
+explain: 2013년에 나온 플래시 게임으로, 섀기가 묘지에서 장애물을 피해 달아난다. 2026년 4월 말 한 방송인이 숨은 명작이라며 플레이한 영상이 퍼지면서 촌스러운 화면과 리믹스곡이 유행했다.
+  허둥지둥 도망치는 상황에 붙일 때 쓴다.
+meaning_en: A clumsy old Flash game chase with its remix track
+emotion:
+- 웃김
+- 다급함
+- 레트로
+use_when:
+- 1교시 출석을 부르기 직전에 강의실로 전력 질주할 때
+- 단톡방에서 총무 할 사람을 찾자 슬쩍 빠져나갈 때
+- 알바 가게에 단체 손님이 들어와 주방으로 뛰어갈 때
+- 바퀴벌레가 날아올라 온 가족이 거실을 뛰어다닐 때
+use_when_en:
+- When you sprint to class right before roll call
+- When the group chat asks for a treasurer and you slip away
+- When a big group walks in and you dash to the kitchen
+- When a flying cockroach sends the whole family running
+avoid:
+- 게임 화면·음원 원본을 길게 그대로 쓰기
+- 추격 장면에 실제 위협을 연상시키는 내용 섞기
+avoid_en:
+- Using the original game screen or music long and as is
+- Mixing content that suggests a real threat into the chase scene
+swap:
+  keep:
+  - 해골을 피해 달리는 섀기 구도
+  - 배경음악 반복 구간
+  change:
+  - 도망가는 상황(마감·막차·교수님)
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 누군가를 피해 뛰기 시작하는 순간 음악을 깔고 붙잡히는 컷에서 뚝 끊는다.
+  example:
+    situation: 제출 마감 1분 전 달리는 학생
+    text: (섀기 단말마)
+    situation_en: A student sprinting 1 minute before the deadline
+    text_en: (Shaggy's dying scream)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-04
+risk:
+  level: high
+  note: 게임과 캐릭터는 워너 브라더스에, 리믹스 음원은 권리자에게 저작권이 있어요. 소리는 직접 따라 하거나 짧게만 인용하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 섀기
+  - 스쿠비 두
+  works:
+  - Scooby Doo Creepy Run (플래시 게임)
+  situations:
+  - 도망
+  - 추격
+  - 마감
+  - 레트로 게임
+  - 게임 오버
+  see:
+  - 개
+  - 해골
+  - 묘지
+  - 게임 캐릭터
+  topic:
+  - 게임
+  - 효과음
+  - 애니·만화
+  from:
+  - 스쿠비 두
+  - 플래시 게임
+  find:
+  - 묘지에서 도망
+  - 해골 피해 달리기
+  - 옛날 플래시 게임
+  - 쫓기는 장면 노래
+  - 촌스러운 게임
+  - 도망 BGM
+  - 추격 장면 음악
+variants:
+- text: 'scooby-doo creepy run be like #gta5 #gta #gta5mods #scoobydoo'
+  note: GTA5 모드로 쫓기는 장면을 만들고 크리피 런 음악을 붙인 영상 제목
+  src: https://www.youtube.com/watch?v=bceojowUMpg
+  best: true
+  note_en: 'Video title: GTA5 mod chase with Creepy Run music'
+- text: 'Scooby-doo creepy run | #robloxanimation #animation #roblox #robloxshorts'
+  note: 로블록스 애니메이션으로 도망 장면을 재연한 영상 제목
+  src: https://www.youtube.com/watch?v=sRLyRYW7ksY
+  note_en: 'Video title: the chase re-enacted as Roblox animation'

@@ -1,0 +1,144 @@
+id: miku-world-cup-custody
+name:
+  ko: 하츠네 미쿠 월드컵 양육권
+  en: null
+aliases:
+- 미쿠 양육권
+- 미쿠 월드컵 양육권 배틀
+- 브라질 미쿠
+kind: image
+origin:
+  region: global
+  source: 2026 월드컵 때 X에서 나온 '이기는 쪽이 미쿠를 가진다'는 농담
+  note: 브라질 팬들이 미쿠를 자기 나라 캐릭터처럼 그리던 '브라질 미쿠' 놀이에서 이어졌다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/179
+fetch:
+  query:
+  - 하츠네 미쿠 월드컵 양육권
+  urls:
+  - url: https://www.youtube.com/watch?v=9l_kJmOs5P8
+    start: null
+    end: null
+    note: 이미지(팬아트) 밈이라 영상 시각 없음. 원 트윗(X) 링크는 못 열어 못 찾음.
+  local: null
+template:
+  url: https://s.yimg.com/lo/mysterio/api/f86d94188188ad0a815c83a0c2dda4992e3385d3b04c724610f8bb94292e22b4/lightyear_networkapi/resizefill_w960;quality_80;format_webp/https://media.zenfs.com/en/know_your_meme_909/3a28d0781091ad0b437755d0573b0a6a
+  page: https://www.yahoo.com/entertainment/articles/where-did-hatsune-miku-world-182556682.html
+  file: cache/_templates/miku-world-cup-custody.jpg
+  size:
+  - 960
+  - 1192
+  blank: false
+  animated: false
+  boxes: []
+  caption: top
+  note: KYM/Yahoo 기사에 실린 2026 월드컵 미쿠 양육권·2-1 저주 대표 팬아트(고정 빈 틀 없는 팬아트 밈, 영어 대사 포함)
+meaning: 이긴 나라가 하츠네 미쿠를 데려간다는 놀이
+explain: 2026 월드컵을 두고 이긴 쪽이 미쿠의 '양육권'을 갖는다고 한 X의 농담에서 나왔다. 팬들은 승리국 옷을 입은 미쿠를 그렸고, 결승에서 이긴 스페인이 마지막 주인이 됐다. 경기 결과를
+  팬아트로 즐길 때 쓴다.
+meaning_en: Fan-art meme treating 2026 World Cup matches as a 'custody battle' over Hatsune Miku, drawing her in
+  the winning country's style.
+emotion:
+- 팬아트
+- 경쟁
+use_when:
+- 응원한 나라가 이겨 미쿠 그림을 새로 그릴 때
+- 친구와 내기한 팀이 져서 최애를 넘겨주는 척할 때
+- 올림픽 결승을 캐릭터 쟁탈전이라며 지켜볼 때
+- 우승국 전통 의상을 캐릭터에게 입혀 볼 때
+use_when_en:
+- When your team wins and you draw a new Miku
+- When you lose a bet and pretend to hand over your fave
+- When you watch a final as a custody battle
+- When you dress a character in the champion's traditional outfit
+avoid:
+- 경기 결과가 없는 시기에 쓰기
+- 실제 선수·팬을 조롱하는 팬아트로 쓰기
+- 남의 팬아트를 허락 없이 크게 쓰기
+avoid_en:
+- Using it when there are no match results yet
+- Using it as fan art that mocks real players or fans
+- Using someone else's fan art large without permission
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 경기 종료 컷 뒤에 '양육권 이전' 자막을 띄우고 이긴 나라 옷의 미쿠 그림을 보여 준다.
+  example:
+    situation: 월드컵 결과 그림 놀이
+    text: 미쿠 양육권은 우리 차지
+    situation_en: Fan-art game with World Cup results
+    text_en: Miku's custody is ours
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-6
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 하츠네 미쿠
+  works:
+  - 2026 월드컵
+  - 보컬로이드
+  situations:
+  - 월드컵
+  - 팬아트
+  - 서브컬처
+  - 국가 대항전
+  - 소유권 쟁탈
+  - 보컬로이드 팬덤
+  see:
+  - 소녀
+  - 국기
+  - 축구
+  - 팬아트
+  topic:
+  - 축구
+  - 애니·만화
+  - 일본 밈
+  from:
+  - 2026 월드컵
+  - 보컬로이드
+  find:
+  - 이기면 미쿠 가짐
+  - 월드컵 팬아트
+  - 양육권 싸움
+  - 일본 대 브라질
+  - 국가별 캐릭터 그림
+  - 보컬로이드 소녀
+  - 축구 경기 놀이
+  - 승자 스타일 그림
+variants:
+- text: 긍까 이제 미쿠 양육권을두고 스페인이랑 잉글이 싸움?
+  note: 디시 갤 글 제목, 경기 대진을 미쿠 양육권 싸움으로
+  src: https://gall.dcinside.com/board/view/?id=fantasy_new2&no=9676782
+  best: true
+  text_en: So now Spain and England are fighting over custody of Miku?
+  note_en: 'DC gallery title: the match-up as a Miku custody fight'
+- text: 오늘 미쿠컵은 스페인 미쿠가 이겨버렸어
+  note: 디시 갤 글 제목, 경기 결과를 '미쿠컵'으로 부름
+  src: https://gall.dcinside.com/board/view/?id=toy&no=7878017
+  text_en: Spain Miku ended up winning today's Miku Cup
+  note_en: DC Inside board title calling the match the "Miku Cup"
+- text: 이번 올림픽 개뜬금 미쿠 양육권매치된거 왜이리 웃기지
+  note: 디시 하츠네 미쿠 갤 글 제목, 올림픽 경기에도 같은 드립을 붙임
+  src: https://gall.dcinside.com/mgallery/board/view/?id=mikuhatsune&no=785257
+  text_en: Why is it so funny that this Olympics randomly became a 미쿠 (Miku) custody match?
+  note_en: DC Hatsune Miku title; same joke on Olympic matches

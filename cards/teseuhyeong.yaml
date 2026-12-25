@@ -1,0 +1,148 @@
+id: teseuhyeong
+name:
+  ko: 테스형!
+  en: null
+aliases:
+- 테스형
+- 소크라테스형
+- XX형 YY가 왜 이래
+- 테스형도 모른다고 하네요
+- 테스형의 징글벨 콘서트
+kind: sound
+origin:
+  region: kr
+  source: 나훈아 정규 9집 《아홉 이야기》 타이틀곡 '테스형!'(2020-08-20)
+  year: 2020
+  who: 나훈아
+  line: null
+  look: 한가위 방송(대한민국 어게인 나훈아) 후 역주행, 커버 영상 다수
+  verified: checked
+  src: https://namu.wiki/w/%ED%85%8C%EC%8A%A4%ED%98%95%21
+fetch:
+  query:
+  - 나훈아 테스형
+  - 테스형 소크라테스형 한탄
+  urls:
+  - url: https://www.youtube.com/watch?v=MRrXRlVd0P0
+    start: '1:10.0'
+    end: '1:24.0'
+    note: DanalEntertainment(공식) — '나훈아 2020 대한민국 어게인 테스형!'(295초, 2020-11-16). 한가위 방송 '대한민국 어게인 나훈아' 무대 라이브 영상.
+  - url: https://www.youtube.com/watch?v=8cNz9awcVqg
+    start: null
+    end: null
+    note: DanalEntertainment(공식) — 나훈아 2020 대한민국 어게인 라이브 4분55초(원곡 MV는 MRrXRlVd0P0)
+  local: null
+meaning: 소크라테스를 형이라 부르며 신세를 한탄하는 노래
+explain: 나훈아가 2020년 8월에 낸 곡으로, 돌아가신 아버지를 생각하며 쓰되 소크라테스를 '테스형'이라 불렀다. 그해 추석 방송 뒤 크게 인기를 끌고 패러디가 쏟아졌다. 답 없는 일을 누군가에게
+  하소연할 때 쓴다.
+meaning_en: A song calling Socrates 'bro' to vent about how hard life is.
+emotion:
+- 한탄
+- 푸념
+use_when:
+- 밤새 외운 데서 시험 문제가 하나도 안 나왔을 때
+- 월급이 들어오자마자 카드값으로 빠져나갔을 때
+- 세 번 고친 보고서를 처음 버전으로 되돌리라고 할 때
+- 연애 고민을 아무에게 물어봐도 답이 안 나올 때
+use_when_en:
+- When nothing you crammed all night is on the exam
+- When your paycheck vanishes into the card bill on arrival
+- When after three revisions you're told to restore the first draft
+- When nobody can answer your love-life question
+avoid:
+- 가사를 자막으로 옮겨 적기(가사 저작권)
+- 음악 저작권을 확인하지 않고 공모전·광고에 쓰기
+- 실제 권위자에게 하는 투덜거림을 진지하게 올리기
+avoid_en:
+- Copying the lyrics into captions (lyrics copyright)
+- Contest entries or paid ads (it's a commercial track)
+- Posting a grumble at a real authority figure in earnest
+swap:
+  keep:
+  - 호칭 '테스형'
+  change:
+  - 상황 자막
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 푸념하는 컷의 첫 박에 곡이 시작되게 맞추고 자막은 '테스형' 한 줄만.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 음원에 저작권이 있어요. 가사를 길게 옮겨 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 나훈아
+  - 소크라테스
+  - 김호중
+  - 펭수
+  - 영탁
+  - 송창식
+  works:
+  - 테스형!(2020-08-20, 정규 9집 아홉 이야기)
+  - 2020 한가위 대기획 대한민국 어게인 나훈아
+  - Top Esports(TES)
+  - 하스스톤 테스 그레이메인
+  situations:
+  - 세상이 왜 이래
+  - 힘듦
+  - 푸념
+  - 형 부르기
+  - 아버지
+  - 국정감사 인용
+  - 질문형 탄식
+  see:
+  - 가수
+  topic:
+  - 노래
+  - 명절·기념일
+  - 말투·대사
+  from:
+  - 나훈아
+  - 한가위
+  find:
+  - 소크라테스형 노래
+  - 세상이 왜 이래
+  - 역주행 트로트
+  - 나훈아 노래
+  - 형 불러서 한탄
+  - 한탄하는 노래
+  - 테스형 커버
+  - 추석 방송 노래
+variants:
+- text: 아! 테스형 ○○가 왜 이래
+  note: '''XX형'' 또는 ''아 XX형 YY가 왜 이래'' 형태로 아무 대상이나 넣는 범용 패러디'
+  src: https://namu.wiki/w/%ED%85%8C%EC%8A%A4%ED%98%95%21
+  use: false
+- text: 테스형도 모른다고 하네요
+  note: 이 자막이 깔린 캡처본 짤방
+  src: https://namu.wiki/w/%ED%85%8C%EC%8A%A4%ED%98%95%21
+  best: true
+  text_en: Even 테스형 (bro Socrates) says he doesn't know
+  note_en: A screenshot meme with this caption
+- text: Top Esports를 '테스형'이라 부름
+  note: LoL 프로게임단 TES 별명(2020 롤드컵 때), 한국어권에서 TES를 '테스'로 부르는 게 일반화
+  src: https://namu.wiki/w/%ED%85%8C%EC%8A%A4%ED%98%95%21
+  use: false
+- text: 아! 테스누나!
+  note: 하스스톤 테스 그레이메인 1등 업적 이름
+  src: https://namu.wiki/w/%ED%85%8C%EC%8A%A4%ED%98%95%21
+  text_en: 아! 테스누나! (Ah! Tess, big sis!)
+  note_en: Hearthstone Tess Greymane achievement name
+- text: 데스형(페르난데스) / 타스형(프레이타스)
+  note: 외국인 타자 별명
+  src: https://namu.wiki/w/%ED%85%8C%EC%8A%A4%ED%98%95%21
+  use: false

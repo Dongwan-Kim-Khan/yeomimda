@@ -1,0 +1,143 @@
+id: dalgona-game
+name:
+  ko: 두 번째 게임은 '설탕 뽑기'입니다
+  en: The second game is Sugar Honeycomb
+aliases:
+- 달고나 게임
+- 설탕 뽑기
+- 달고나 뽑기
+- 악몽 달고나
+kind: scene
+origin:
+  region: kr
+  source: 오징어 게임 시즌 1 (넷플릭스)
+  year: 2021
+  who: 안내 음성
+  line: 두 번째 게임은 '설탕 뽑기'입니다. 선택하신 모양은 여러분이 뽑아야 할 모양입니다. 제한 시간은 10분입니다. 10분 안에 주어진 모양을 깨끗이 잘라내면 통과입니다. 그럼 시작합니다.
+  look: 동그라미·정삼각형·별·우산 모양 달고나. OST '바늘과 달고나'
+  verified: checked
+  src: https://namu.wiki/w/%EC%84%A4%ED%83%95%20%EB%BD%91%EA%B8%B0(%EC%98%A4%EC%A7%95%EC%96%B4%20%EA%B2%8C%EC%9E%84)
+fetch:
+  query:
+  - 오징어 게임 설탕 뽑기 안내 음성
+  - 오징어 게임 달고나 OST 바늘과 달고나
+  urls:
+  - url: https://www.youtube.com/watch?v=-SneJ_7SRQk
+    start: '0:00.0'
+    end: '0:26.0'
+    note: Still Watching Netflix(공식) — 넷플릭스 공식 클립 채널의 'Dalgona Challenge Scene'(155초). 0:00부터 '2번째 게임은 설탕 뽑기입니다'
+      안내 방송이 나옴.
+  local: null
+meaning: 달고나를 모양대로 뽑는 게임. 깨끗이 못 하면 탈락
+explain: 넷플릭스 〈오징어 게임〉 시즌 1의 두 번째 게임으로, 달고나를 주어진 모양대로 깨끗이 잘라내야 통과한다. 한 번에 성공해야 하는 섬세한 작업이나 압박 장면에 쓴다.
+meaning_en: '"The second game is Sugar Honeycomb" (Squid Game) — cut the shape out of dalgona cleanly or you''re
+  out.'
+emotion:
+- 긴장
+- 도전
+use_when:
+- 마감·시험 같은 압박 장면
+- 섬세한 작업 컷
+- 젠가 마지막 블록을 숨죽이고 조심스레 뺄 때
+- 한 번에 성공해야 하는 아이라인을 손 떨며 그릴 때
+- 손이 흔들릴까 봐 작은 부품을 조심조심 끼울 때
+use_when_en:
+- High-pressure scenes like deadlines or exams
+- Shots of delicate work
+- Holding your breath as you slide out the last Jenga block
+- Drawing a one-shot eyeliner line with a shaky hand
+- Carefully fitting a tiny part in, afraid your hand will slip
+avoid:
+- 탈락을 실제 사망처럼 묘사하는 연출
+- 10분 제한 같은 압박 없이 평범한 작업에 쓰기
+- 원본 장면을 길게 쓰기
+avoid_en:
+- Staging elimination as if it were a real death
+- An ordinary task with no pressure like the 10-minute limit
+- Using the original scene at length
+swap:
+  keep:
+  - 안내 음성 말투
+  - 10분 제한
+  change:
+  - 게임 이름
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 마감·시험 압박 컷에 안내 음성 톤으로 '10분' 제한을 알리는 장면. 원음 낮게, 박에 맞춰 시작.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 넷플릭스 드라마의 장면과 OST에 저작권이 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 성기훈
+  - 조상우
+  - 강새벽
+  - 오일남
+  - 한미녀
+  - 장덕수
+  - 알리 압둘
+  - 안내 음성
+  works:
+  - 오징어 게임 시즌 1
+  - 오징어 게임 시즌 2
+  situations:
+  - 제한 시간
+  - 시험
+  - 마감
+  - 정교한 작업
+  - 긴장
+  - 탈락
+  - 운
+  see:
+  - 달고나
+  - 설탕
+  - 우산
+  - 별 모양
+  topic:
+  - 드라마
+  - 음식
+  - 영화
+  from:
+  - 오징어게임
+  - 오징어 게임
+  - 넷플릭스
+  find:
+  - 달고나 뽑기
+  - 모양 따라 뽑기
+  - 바늘로 설탕 긁기
+  - 살벌한 게임
+  - 빨간 옷 가면 쓴 사람
+  - 탈락하면 총
+  - 설탕 모양 깨면 탈락
+  - 한국 서바이벌
+variants:
+- text: 두 번째 게임, 당신은 이걸 가질 수 있다
+  note: 레이싱팀 렙솔 혼다가 달고나에 팀 로고를 찍어 공식 SNS에 올린 글(기사에 인용)
+  src: https://weekly.hankooki.com/news/articleView.html?idxno=6995926
+  best: true
+  text_en: 'The second game: you can have this'
+  note_en: Repsol Honda's social post with its logo stamped on dalgona
+- text: 스타벅스 로고 등 복잡한 그림을 넣은 달고나
+  note: 해외에서 유행한 복잡한 그림 달고나 밈
+  src: https://namu.wiki/w/%EC%84%A4%ED%83%95%20%EB%BD%91%EA%B8%B0(%EC%98%A4%EC%A7%95%EC%96%B4%20%EA%B2%8C%EC%9E%84)
+  use: false
+- text: 두 번째 게임은 집값 올리기입니다. 버티지 못하는 무주택자는 탈락입니다.
+  note: 2021-09 부동산 정책을 오징어 게임 안내 말투로 비튼 온라인 패러디 글(기사에 인용)
+  src: https://www.chosun.com/national/national_general/2021/09/28/F7L37O6O4FFLNPKJ2MMMEZMG5M/
+  text_en: The second game is Raise the House Prices. Non-homeowners who can't hold out are eliminated.
+  note_en: 2021-09 online parody of housing policy (quoted in news)

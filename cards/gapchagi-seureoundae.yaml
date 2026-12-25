@@ -1,0 +1,116 @@
+id: gapchagi-seureoundae
+name:
+  ko: 갑차기스러운데
+  en: null
+aliases:
+- 갑작스러운데
+- 갑작스러운데 취소해도 돼
+kind: line
+origin:
+  region: kr
+  source: 한 X 이용자가 올린 일본인 썸남의 메시지(2025년 10월)
+  note: '''갑작''을 ''갑차기''로 잘못 쓴 것과 고백을 도로 물린다는 내용이 겹쳐 웃음이 됐다.'
+  year: 2025
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/45
+fetch:
+  query:
+  - 갑차기스러운데
+  urls: []
+  local: null
+meaning: 뜬금없는 말이나 취소를 꺼내기 전에 붙이는 말
+explain: 한 X 이용자가 일본인 썸남에게서 받은 '갑차기스러운데… 고백 취소해도 돼?'라는 메시지가 퍼지며 유행했다. 서툰 맞춤법 덕에 황당한 통보도 귀엽게 들린다. 깜짝 소식을 꺼내거나 약속을
+  능청스럽게 물릴 때 '갑차기스러운데 ~해도 돼?' 꼴로 쓴다.
+meaning_en: A cute misspelling of 'this is sudden, but', used to open a surprise announcement or wriggle out of
+  something.
+emotion:
+- 귀여운 오타
+- 취소
+use_when:
+- 잡아 놓은 약속에 나가기 싫어졌을 때
+- 아무도 안 물어본 자랑을 단톡방에 꺼낼 때
+- 깜짝 여행 계획을 친구들에게 처음 알릴 때
+- 큰소리친 다이어트를 하루 만에 접고 싶을 때
+use_when_en:
+- When you no longer want to go to the plan you made
+- When you drop a brag in the group chat that nobody asked for
+- When you first tell friends about a surprise trip
+- When you quit your loud diet promise after one day
+avoid:
+- 진지한 고백·사과를 취소하는 데 쓰기
+- 상대에게 무례한 통보로 쓰기
+- 오타 맛 없이 '갑작스러운'으로 정정해 쓰기
+avoid_en:
+- Using it to cancel a serious confession or apology
+- Using it as a rude notice to someone
+- Correcting it to the proper spelling (the typo is the charm)
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 약속이나 다짐을 말한 컷 다음에 메시지 입력창처럼 '갑차기스러운데 취소해도 돼?'를 한 글자씩 친다.
+  example:
+    situation: 약속 당일 취소할 때
+    text: 갑차기스러운데 오늘 못 갈 듯
+    situation_en: Canceling on the day of the plan
+    text_en: 갑차기스러운데 (kinda sudden, but) can't make it today
+tts:
+  ok: true
+  read: '**갑차기**스러운데~ / 취소해도 돼?'
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-10
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - X(트위터)
+  situations:
+  - 취소
+  - 약속 취소
+  - 고백
+  - 거절
+  - 회피
+  - 능청
+  - 오타
+  - 갑작스러운 부탁
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 트위터
+  find:
+  - 갑작스러운데 취소
+  - 귀여운 오타
+  - 갑작스러운 약속 취소
+  - 능청스럽게 취소할 때
+  - 오타에서 나온 유행어
+  - 약속 못 간다고 할 때
+  - 갑차기
+  - 변명 만능 표현
+variants:
+- text: 갑차기스러운데 키오프 비밀 폭로해도 돼?🤫
+  note: 유튜브 예능 '집대성' 영상 제목
+  text_en: This is kinda saddun, but can I spill KIOF's secrets?🤫
+  note_en: Title of a YouTube talk show episode
+  src: https://www.youtube.com/watch?v=Wo5BXU20Rkk
+  best: true
+- text: 갑차기스러운데 나 공주님 맞잖아?👸🏻
+  note: 잡지 코스모폴리탄 인터뷰 영상 제목
+  text_en: This is kinda saddun, but I am a princess, right?👸🏻
+  note_en: Title of a Cosmopolitan Korea interview video
+  src: https://www.youtube.com/watch?v=QXXzTpWvRxs

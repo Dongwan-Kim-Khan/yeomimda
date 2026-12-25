@@ -1,0 +1,113 @@
+id: sigye-tokki
+name:
+  ko: 시계 토끼
+  en: White Rabbit Pointing at a Clock
+aliases:
+- 토끼 시계
+- 시계 든 토끼
+- 시계 들고 있는 토끼
+- White Rabbit Pointing at a Clock
+- All Roads Lead to Rome
+- 모든 길은 로마로 통한다 토끼
+kind: image
+origin:
+  region: global
+  source: Luz Tapia의 〈이상한 나라의 앨리스〉 흰 토끼 팬아트(2012) · 틱톡 밈(2025)
+  year: 2012
+  who: 흰 토끼
+  line: All roads lead to Rome
+  look: 회중시계를 든 흰 토끼가 무표정하고 의미심장한 눈빛으로 시계를 가리키는 그림
+  verified: checked
+  src: https://knowyourmeme.com/memes/white-rabbit-pointing-at-a-clock
+  src2: https://namu.wiki/w/%ED%9D%B0%20%ED%86%A0%EB%81%BC
+fetch:
+  query:
+  - All roads lead to Rome white rabbit meme
+  - White Rabbit Pointing at a Clock
+  urls:
+  - url: https://www.youtube.com/watch?v=M4Q5Ru-tt4Q
+    start: '0:00.0'
+    end: '0:05.0'
+    note: 시계를 가리키는 흰 토끼 그림과 음산한 배경음 구간
+  local: null
+meaning: 시간이 다 됐거나 결말이 정해져 있다는 압박
+explain: 2012년 Luz Tapia가 그린 〈이상한 나라의 앨리스〉 흰 토끼 팬아트다. 2025년 틱톡의 'All roads lead to Rome' 유행을 타고, 시간이 얼마 안 남았다는 문구를
+  붙인 짤로 퍼졌다. 마감이나 뻔한 결말을 피할 수 없다고 압박할 때 쓴다.
+meaning_en: A 2012 Alice in Wonderland fan art of the White Rabbit pointing at his pocket watch, revived in 2025
+  to signal running out of time or an inevitable ending.
+emotion:
+- 압박
+- 체념
+- 불길
+- 풍자
+use_when:
+- 과제 마감 몇 시간 남지 않았는데 아직 첫 줄도 못 썼을 때
+- 생일이 지나 '이제 그럴 나이는 아니지 않냐'는 말을 들을 때
+- 어떤 다이어트 계획을 세워도 결국 야식으로 돌아오는 패턴을 놀릴 때
+- 주말이 끝나가고 일요일 밤 11시가 다가올 때
+use_when_en:
+- When a deadline is hours away and you still have a blank page
+- When a birthday passes and someone says you're getting too old for that
+- When every diet plan somehow ends back at late-night snacks
+- When Sunday night hits 11 PM and Monday becomes unavoidable
+avoid:
+- 원작자 그림을 출처 없이 굿즈·상업 디자인에 그대로 사용
+- 진짜 시한부·불행한 사건 소식에 가볍게 붙이기
+avoid_en:
+- Using the artist's illustration commercially on merch or ads without permission
+- Attaching it flippantly to real-world tragedies or serious illness news
+swap:
+  keep:
+  - 시계를 가리키며 정면을 응시하는 흰 토끼 구도
+  - 음산하거나 재촉하는 짧은 배경음
+  change:
+  - 도망칠 수 없는 마감·습관·결과 문구
+edit:
+  layout: hero
+  sec: 5.0
+  audio: none
+  note: 낙관적인 장면 직후 흰 토끼 그림을 서서히 띄우며 음산한 소리 2~4초와 마감 문구를 얹는다.
+  example:
+    situation: 수강신청 실패하고 '계절학기 들으면 되지'라고 버티는 친구에게
+    text: 모든 길은 계절학기로 통한다
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-10
+risk:
+  level: mid
+  note: 개인 작가가 그린 팬아트 밈이라 수익형·상업용으로 크게 쓸 때는 저작권을 먼저 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Luz Tapia
+  works:
+  - 이상한 나라의 앨리스
+  situations:
+  - 마감 압박
+  - 시간 부족
+  - 운명론
+  - 반복되는 실수
+  see:
+  - 흰 토끼
+  - 회중시계
+  - 손가락 가리키기
+  topic:
+  - 표정 짤
+  - 영어권 밈
+  - 효과음
+  from:
+  - 틱톡
+  - DeviantArt
+  find:
+  - 회중시계 가리키는 토끼
+  - 모든 길은 로마로 통한다
+  - 시간 없다는 토끼 짤
+  - 이상한 나라의 앨리스 토끼 밈
+  - rabbit clock meme

@@ -1,0 +1,105 @@
+id: ppangppangi
+name:
+  ko: 빵빵이
+  en: Bbangbbang (Bbangbbang's Diary)
+aliases:
+- 빵빵이의 일상
+- 빵빵아 옥지얌
+- 김빵빵
+kind: line
+origin:
+  region: kr
+  source: 빵빵이의 일상 (유튜브 웹 애니메이션, 이주용)
+  year: 2022
+  who: 빵빵이·옥지 (목소리 이주용)
+  line: 빵빵아! 옥지얌!
+  look: 둥근 얼굴에 초록 상의를 입은 빵빵이와 연인 옥지가 서로 부르며 티격태격하는 그림
+  verified: web
+  src: https://namu.wiki/w/%EB%B9%B5%EB%B9%B5%EC%9D%B4%EC%9D%98%20%EC%9D%BC%EC%83%81
+  src2: https://www.hani.co.kr/arti/specialsection/esc_section/1105759.html
+fetch:
+  query:
+  - 빵빵이의 일상 빵빵아 옥지얌
+  urls: []
+  local: null
+meaning: 옥지가 빵빵이를 부르며 자기를 알리는 애니 유행어
+explain: 이주용 작가의 〈빵빵이의 일상〉은 2016년 페이스북 웹툰으로 시작해 2022년 유튜브 애니메이션이 됐다. '빵빵아! 옥지얌!'은 빵빵이의 여자친구 옥지의 말로, 애니화 뒤 가장 먼저
+  떠오르는 유행어가 됐다. 연인이나 친구를 장난스럽게 부를 때 쓴다.
+meaning_en: Okji's sing-song call to her boyfriend Bbangbbang, a signature line from the YouTube comedy animation
+  Bbangbbang's Diary.
+emotion:
+- 병맛
+- 장난
+- 티격태격
+use_when:
+- 연인이나 친한 친구 이름을 일부러 익살스럽게 부를 때
+- 별일 아닌 일로 둘이 티격태격하는 상황을 찍을 때
+- 친구한테 황당한 부탁을 꺼내기 전에 분위기를 띄울 때
+- 집안일이나 데이트 코스로 옥신각신하는 커플 쇼츠를 만들 때
+use_when_en:
+- Playfully calling out a partner or close friend in an exaggerated voice
+- Filming two people bickering over something trivial
+- Setting a goofy mood right before making an absurd request to a friend
+- Making a couple short about squabbling over chores or date plans
+avoid:
+- 진지한 사과나 갈등 해명이 필요한 자리
+- 상업 영상에 캐릭터 그림과 음성을 허가 없이 넣기
+avoid_en:
+- Serious apologies or resolving real arguments
+- Using the character art or audio in commercial videos without permission
+swap:
+  keep:
+  - '''○○아! △△얌!'' 하고 부르는 말투'
+  change:
+  - 부르는 이름과 뒤에 붙는 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 말풍선이나 짧은 자막으로 톡 던지듯 넣는다. 과한 성대모사 대신 원래 호칭 리듬만 살린다.
+  example:
+    situation: 남자친구가 설거지 미루고 누워 있을 때
+    text: 빵빵아! 옥지얌!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 유튜브 애니메이션 캐릭터와 음성이 원본이라 저작권은 제작 측에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이주용
+  - 빵빵이
+  - 옥지
+  works:
+  - 빵빵이의 일상
+  situations:
+  - 커플 장난
+  - 상황극
+  - 병맛 개그
+  - 티격태격
+  see:
+  - 둥근 얼굴
+  - 애니 캐릭터
+  - 커플
+  topic:
+  - 유튜버·스트리머
+  - 애니·만화
+  - 캐릭터
+  - 말투·대사
+  - 연애
+  from:
+  - 빵빵이의 일상
+  find:
+  - 빵빵아 옥지얌
+  - 끼꼬 인형 나오는 애니
+  - 이주용 유튜브 만화
+  - 커플 병맛 애니

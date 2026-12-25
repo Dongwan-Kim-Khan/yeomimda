@@ -1,0 +1,125 @@
+id: google-emoji-back
+name:
+  ko: 구글 이모지 뒷모습
+  en: null
+aliases:
+- Noto 3D 이모지
+kind: image
+origin:
+  region: global
+  source: 구글 'Noto 3D' 오픈소스 이모지(구글 스페인어 계정 게시)
+  year: 2026
+  who: null
+  line: null
+  look: 노랗고 둥근 3D 이모지의 뒷모습
+  verified: web
+  src: https://gogumafarm.kr/%eb%82%98-%ec%99%9c-%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c%ea%b0%80-%ec%98%81%ec%9b%90%ed%95%a0-%ea%b1%b0-%ea%b0%99%ec%a7%80-2026%eb%85%84-10%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8/
+fetch:
+  query:
+  - 구글 이모지 뒷모습 Noto 3D
+  urls:
+  - url: https://x.com/googleespanol/status/2108271216616145112
+    start: null
+    end: null
+    note: Google en español (X)(공식) — 2026-10-08 올라온 트윗의 사진 1장(Noto 3D 이모지). 영상이 아니라 이미지.
+  local: null
+template:
+  url: https://pbs.twimg.com/media/HUIVf38XsAEMTAN.jpg?name=orig
+  page: https://gogumafarm.kr/%eb%82%98-%ec%99%9c-%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c%ea%b0%80-%ec%98%81%ec%9b%90%ed%95%a0-%ea%b1%b0-%ea%b0%99%ec%a7%80-2026%eb%85%84-10%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8/
+  file: cache/_templates/google-emoji-back.jpg
+  size:
+  - 3840
+  - 1830
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: 구글 Noto 3D 노란 이모지 정면·측면·뒷모습(엉덩이 반전) 고해상도 원본 확인 완료.
+meaning: 구글 3D 이모지의 뒤태가 드러난 반전
+explain: 구글이 입체로 새로 만든 'Noto 3D' 이모지의 뒷모습을 공식 계정에서 공개하자, 탱글한 엉덩이가 나타나 화제가 됐다. 비슷한 둥근 캐릭터로 따라 하기도 한다. 앞만 보던 것의 뜻밖의
+  뒷면을 보여 주며 웃길 때 쓴다.
+meaning_en: The surprise 3D backsides of Google's emoji
+emotion:
+- 황당
+- 웃음
+use_when:
+- 화상 회의에서 윗옷만 갖춰 입은 동료가 일어섰을 때
+- 앞머리만 손질하고 나간 친구의 까치집 뒤통수를 봤을 때
+- 강아지가 돌아섰는데 미용한 엉덩이가 동그랄 때
+- 앞은 깔끔한 케이크 상자 뒤쪽이 다 뭉개져 있을 때
+use_when_en:
+- When a coworker dressed only from the waist up stands on a video call
+- When you see the bedhead behind a friend's styled bangs
+- When your freshly groomed dog turns to show a perfectly round butt
+- When the back of a neat-looking cake is completely smashed
+avoid:
+- 구글 이모지 사용 조건을 확인하지 않고 공모전·광고에 쓰기
+- 엉덩이 반전을 성적으로 소비하는 연출
+avoid_en:
+- Ads or contest entries without checking Google's asset license
+- Treating the butt reveal in a sexual way
+swap:
+  keep:
+  - 뒷모습 반전
+  change:
+  - 대상
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 둥근 인형이나 캐릭터의 앞모습을 1초 보여 주고, 박자에 맞춰 휙 돌려 뒷모습을 크게 확대한다.
+  example:
+    situation: 반전 있는 물건 리뷰
+    text: 뒷모습은 이렇습니다
+    situation_en: Reviewing an item with a twist
+    text_en: Here's what the back looks like
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-10
+risk:
+  level: mid
+  note: 구글 에셋이라 라이선스 조건을 확인해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - Noto 3D
+  - '@googleespanol(구글 스페인어 계정)'
+  situations:
+  - 이모지
+  - 뒷모습
+  - 반전
+  - 3D
+  - 브랜드 마케팅
+  - 엉덩이
+  see:
+  - 이모지
+  - 노란 얼굴
+  - 엉덩이
+  topic:
+  - 인터넷 문화
+  - 스마트폰·메신저
+  - 표정 짤
+  from:
+  - 구글
+  find:
+  - 이모티콘 뒷모습
+  - 노란 3D 얼굴 뒤통수
+  - 이모지 엉덩이
+  - 구글 이모티콘 입체
+  - 뒤돌아본 이모지
+  - 3D 이모지 반전
+  - 이모지 뒤통수
+  - 둥근 노란 이모지
+variants:
+- text: 이모지처럼 둥글고 입체감 있는 제품·캐릭터의 뒷모습 따라 하기
+  note: 스크럽대디·뚝딱감자가 자사 캐릭터에 적용한 사례
+  src: https://gogumafarm.kr/%eb%82%98-%ec%99%9c-%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c%ea%b0%80-%ec%98%81%ec%9b%90%ed%95%a0-%ea%b1%b0-%ea%b0%99%ec%a7%80-2026%eb%85%84-10%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8/
+  use: false

@@ -1,0 +1,103 @@
+id: blue-gigabart
+name:
+  ko: 블루 기가바트
+  en: Blue Gigabart
+aliases:
+- Blue Gigabart
+- 파란 기가바트
+- Gigabart
+kind: format
+origin:
+  region: global
+  source: TikTok·X의 AI 영상 밈 (바트 심슨 + 기가차드 합성)
+  year: 2026
+  who: 블루 기가바트 (합성 캐릭터)
+  line: Hey, dude, that was a pretty funny joke you just told me.
+  look: 파란 피부에 뾰족한 머리, 각진 턱의 바트 심슨 합성 캐릭터가 카메라를 보고 말하는 모습
+  verified: web
+  src: https://namu.wiki/w/Blue%20Gigabart
+  src2: https://www.youtube.com/watch?v=QLXLbKvjH1Q
+fetch:
+  query:
+  - Blue Gigabart meme
+  - 블루 기가바트
+  urls: []
+  local: null
+meaning: 속마음과 의도까지 예의 바르게 다 말하는 말투
+explain: 바트 심슨을 파랗게 칠하고 기가차드의 각진 턱을 합친 캐릭터 밈이다. 2026년 12월 중순부터 퍼졌다. 상황, 내 기분, 앞으로 할 행동, 상대에게 어떻게 보이고 싶은지까지 정중하게
+  다 설명한다. 사소한 말을 어색할 만큼 자세히 할 때 쓴다.
+meaning_en: A blue Bart-and-GigaChad hybrid who politely explains every feeling and intention out loud.
+emotion:
+- 어색
+- 정중
+- 웃김
+use_when:
+- 읽씹한 친구에게 답장을 재촉할 때
+- 단톡방 대화에 슬쩍 끼고 싶을 때
+- 조별과제 팀원에게 회의 시간을 조심스럽게 물을 때
+- 친구가 먹는 걸 한 입만 달라고 할 때
+use_when_en:
+- When nudging a friend who left you on read
+- When you want to join a group chat conversation
+- When carefully asking a group project teammate about meeting time
+- When asking for one bite of a friend's food
+avoid:
+- 말이 서툰 사람이나 자폐 특성이 있는 사람을 흉내 내 놀리는 데
+- 급한 업무 연락
+avoid_en:
+- Mocking people who struggle socially or are neurodivergent
+- Urgent work messages
+swap:
+  keep:
+  - 긴 존댓말 설명
+  - 마지막에 좋게 봐 달라는 말
+  change:
+  - 상황과 부탁
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 캐릭터 얼굴을 띄우고 긴 문장을 또박또박 읽는 목소리를 붙인다.
+  example:
+    situation: 친구가 메시지를 읽고 답이 없을 때
+    text: 자네가 내 메시지를 읽은 것을 확인했네. 답장을 주면 기쁠 것 같아.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-12
+risk:
+  level: mid
+  note: 심슨 캐릭터를 합성한 그림이라 광고에는 쓰지 않는 게 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 바트 심슨
+  works:
+  - 심슨 가족
+  situations:
+  - 부탁
+  - 어색함
+  - 대화 끼기
+  see:
+  - 파란 얼굴
+  - 턱
+  - 바트
+  topic:
+  - 영어권 밈
+  - 캐릭터
+  - 말투·대사
+  - AI·기술
+  - 인터넷 문화
+  from:
+  - 심슨 가족
+  find:
+  - 파란 바트 심슨 밈
+  - 턱 각진 파란 캐릭터
+  - 너무 정중하게 말하는 밈
+  - 파란 기가차드

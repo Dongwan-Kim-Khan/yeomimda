@@ -1,0 +1,138 @@
+id: big-guy-challenge
+name:
+  ko: BIG GUY 챌린지
+  en: null
+aliases:
+- 빅가이 챌린지
+- Big Guy 챌린지
+- 빅빅 가이
+- 거대 팔근육 착시
+- 팔근육 착시 챌린지
+kind: format
+origin:
+  region: global
+  source: '영화 ''스펀지밥 무비: 네모바지를 찾아서''(2026-01-01 개봉)에 실린 Ice Spice의 ''Big Guy'' 안무'
+  note: Hearts2Hearts도 챌린지 영상을 올렸다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/60
+fetch:
+  query:
+  - BIG GUY 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=mFfjkiP8UXM
+    start: '0:00.0'
+    end: '0:15.0'
+    note: Hearts2Hearts(공식) — 공식 'big guy'(15초, 2026-01-22). 한 사람이 팔을 올려 근육 포즈를 하고 다른 사람이 앞에서 상체를 가려, 한 몸에 커다란 팔이
+      달린 듯한 착시를 줌.
+  - url: https://www.youtube.com/watch?v=7yaU0qXlgbo
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=rhpRUJgUOZQ
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 둘이 겹쳐 서서 거대한 팔 근육을 만드는 춤
+explain: 2026년 영화 '스펀지밥 무비'에 실린 아이스 스파이스의 'Big Guy'에 맞춘 챌린지다. 한 사람 뒤에 다른 사람이 숨어 팔만 내밀면 앞사람 팔이 우람해 보인다. TWS 등 아이돌도
+  췄고, 친구와 힘센 척하며 놀 때 쓴다.
+meaning_en: Dance challenge to 'Big Guy' from the 2026 SpongeBob movie, where two people create a giant-arm-muscle
+  illusion.
+emotion:
+- 근육
+- 착시
+use_when:
+- 친구 뒤에 숨어 팔만 내밀어 근육남을 만들 때
+- 운동 한 번 안 한 둘이 힘센 척 영상을 찍을 때
+- 수영장에서 마른 친구를 순식간에 몸짱으로 바꿀 때
+- 장기자랑에서 둘이 한 몸처럼 근육 자랑을 할 때
+use_when_en:
+- When you hide behind a friend and lend them your arms
+- When two people who never work out act buff
+- When you turn a skinny friend into a bodybuilder at the pool
+- When two of you flex as one body at a talent show
+avoid:
+- 두 사람 없이 혼자 찍어 착시가 안 되는 컷
+- 영화·음악 저작권을 확인하지 않고 학교·공모전 영상에 쓰기
+- 팔 근육을 실제 신체 조롱처럼 쓰기
+avoid_en:
+- Filming alone, so the two-person illusion doesn't work
+- School or contest videos (film and song copyright)
+- Using the arm muscles to mock real bodies
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 정면에서 고정해 찍고, 곡에서 'Big Guy'가 몰아치는 대목에 근육 자세를 딱 맞춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-3
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Ice Spice
+  works:
+  - '스펀지밥 무비: 네모바지를 찾아서(2026)'
+  - Big Guy(Ice Spice)
+  - TWS
+  - Hearts2Hearts
+  situations:
+  - 근육 착시
+  - 두 사람 챌린지
+  - 아이돌 챌린지
+  - 파워
+  - 웃음
+  - 커플
+  - 친구
+  see:
+  - 팔 근육
+  - 두 사람
+  - 춤
+  topic:
+  - 춤
+  - 틱톡 챌린지
+  - 노래
+  - 영화
+  from:
+  - 스폰지밥
+  find:
+  - 팔 커지는 착시 춤
+  - 근육 팔 챌린지
+  - 둘이 하는 팔 춤
+  - 팔뚝 거대해 보이기
+  - 착시 안무
+  - 영화 OST 챌린지
+variants:
+- text: 진짜 Big Guy(살찐)오빠와 함께..🐽
+  note: '유튜브 쇼츠 제목: 근육 대신 체격으로 바꿈'
+  src: https://www.youtube.com/shorts/EmHkiCXEpCQ
+  best: true
+  text_en: With a real Big Guy (chubby) older brother..🐽
+  note_en: 'YouTube Shorts title: body size instead of muscles'
+- text: 'big guy 🤓🟨👖#Hearts2Hearts #하츠투하츠'
+  note: 하츠투하츠 공식 쇼츠 제목
+  src: https://www.youtube.com/shorts/mFfjkiP8UXM
+  text_en: 'big guy 🤓🟨👖 #Hearts2Hearts'
+  note_en: official Hearts2Hearts Shorts title
+- text: 'Big guy💪 #TWS #신유 #영재'
+  note: TWS 공식 쇼츠 제목
+  src: https://www.youtube.com/shorts/rhpRUJgUOZQ
+  text_en: 'Big guy💪 #TWS #Shinyu #Youngjae'
+  note_en: TWS official Shorts title

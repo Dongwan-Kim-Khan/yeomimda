@@ -1,0 +1,111 @@
+id: jjajeung-jidaeroda
+name:
+  ko: 짜증 지대로다
+  en: I'm Seriously Annoyed
+aliases:
+- 정말 짜증 지대로다
+- 짜증 지대로
+- 봉써니 짜증 지대로다
+kind: scene
+origin:
+  region: kr
+  source: 개그콘서트 (KBS2) 〈봉숭아 학당〉
+  year: 2005
+  who: 봉써니(신봉선 분)
+  line: 정말 짜증 지대로다~!
+  look: 초록색 의상에 분홍 머리띠를 한 신봉선이 교실 세트에서 일어나 과장되게 외치는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EC%8B%A0%EB%B4%89%EC%84%A0
+  src2: https://woman.donga.com/Print?cid=135563
+fetch:
+  query:
+  - 개그콘서트 봉숭아학당 신봉선 봉써니 짜증 지대로다
+  - 신봉선 짜증 지대로다
+  urls:
+  - url: https://www.youtube.com/watch?v=HDy3PusqoDY
+    start: '6:21.0'
+    end: '6:23.8'
+    note: 'KBS COMEDY: 크큭티비 — 봉숭아학당 봉써니 모음, 신봉선이 자리에서 일어나 "어머 정말 짜증 지대로다" 외치는 장면'
+  local: null
+meaning: 일이 뜻대로 안 풀릴 때 과장되고 유쾌하게 짜증을 터뜨리는 말
+explain: KBS2 〈개그콘서트〉 〈봉숭아 학당〉에서 '봉써니' 역 신봉선이 밀던 대표 유행어다. '살짝 기분 나쁠 뻔했어'와 함께 인기를 끌었다. 사소한 일에 화가 치밀지만 웃음을 섞어 투덜거릴
+  때 쓴다.
+meaning_en: Shin Bong-sun's exaggerated 'Bong Sunny' catchphrase from 2005 Gag Concert's 'Bongsunga School', venting
+  playful annoyance when things go wrong.
+emotion:
+- 짜증
+- 투덜
+- 과장
+- 웃김
+use_when:
+- 버스 정류장에 뛰어가 도착한 순간 문이 닫히고 떠나 버릴 때
+- 이어폰 한쪽이 자꾸 끊겨서 양쪽 소리가 안 맞을 때
+- 오랜만에 휴가 잡았는데 일주일 내내 비 예보가 떴을 때
+- 머리 말리다 갑자기 드라이기가 꺼져 버렸을 때
+use_when_en:
+- When you sprint to the bus stop just as the doors shut and it pulls away
+- When one earbud keeps cutting out mid-song
+- When rain is forecast for every single day of your long-awaited vacation
+- When the hair dryer dies halfway through drying your hair
+avoid:
+- 진짜 폭언·분노 조절이 문제 되는 심각한 갈등 상황
+- 상대에게 실제 모욕감을 주려는 비난 영상
+avoid_en:
+- Real conflicts involving verbal abuse or severe anger
+- Videos meant to genuinely insult or demean someone
+swap:
+  keep:
+  - '''지대로다'' 구수한 강조 어미'
+  - 능청스럽게 길게 끄는 끝소리
+  change:
+  - 앞에 붙는 소소한 짜증 이유
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: 2초쯤, 억울한 불운 컷 바로 뒤에 짧게 붙인다.
+  example:
+    situation: 엘리베이터 잡으려고 뛰었는데 코앞에서 닫혔을 때
+    text: 정말 짜증 지대로다~!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2006-07
+risk:
+  level: high
+  note: 방송 개그 코너 대사라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 신봉선
+  works:
+  - 개그콘서트
+  situations:
+  - 짜증
+  - 불운
+  - 투덜
+  - 일상 실수
+  see:
+  - 찡그린 표정
+  - 여자 개그맨
+  - 교실 세트
+  - 개그 무대
+  topic:
+  - 코미디
+  - 예능
+  - 말투·대사
+  from:
+  - 개그콘서트
+  find:
+  - 신봉선 봉써니 유행어
+  - 살짝 기분 나쁠 뻔했어
+  - 짜증 제대로다 원본
+  - 봉숭아학당 신봉선
+  - 사소한 일에 투덜거리는 짤

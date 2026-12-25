@@ -1,0 +1,129 @@
+id: taken-i-will-find-you
+name:
+  ko: 테이큰 "I will find you"
+  en: 'Taken: "I will find you"'
+aliases:
+- 리암 니슨 전화 협박
+- 테이큰 명대사
+- 아주 특별한 기술
+- I will find you and I will kill you
+- 테이큰 전화 장면
+kind: scene
+origin:
+  region: global
+  source: 테이큰 (영화) 브라이언 밀스와 납치범의 전화 장면
+  year: 2008
+  who: 브라이언 밀스(리암 니슨 분)
+  line: I will find you. And I will kill you.
+  look: 어두운 방에서 휴대전화를 귀에 댄 중년 남자가 낮고 침착한 목소리로 말하는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%ED%85%8C%EC%9D%B4%ED%81%B0/%EB%AA%85%EB%8C%80%EC%82%AC
+  src2: https://news.jtbc.co.kr/article/NB12325146
+fetch:
+  query:
+  - 테이큰 I will find you
+  - 리암 니슨 협박 전화
+  urls:
+  - url: https://www.youtube.com/watch?v=jZOywn1qArI
+    start: '0:37.9'
+    end: '0:42.6'
+    note: 어두운 방에서 전화로 'I will find you'라고 말하는 장면
+  local: null
+meaning: 침착하게 건네는 섬뜩한 경고
+explain: 영화 〈테이큰〉에서 전직 요원 브라이언 밀스가 딸을 납치한 범인에게 전화로 한 경고다. 낮고 차분한 말투가 오히려 무서워서 유명해졌고, 한국에서도 짤로 퍼졌다. 누가 선을 넘는 짓을 했을
+  때 과장된 협박으로 받아칠 때 쓴다.
+meaning_en: A calm, chilling threat from a phone call in the film Taken, used to answer someone who crossed a line
+  with a mock threat.
+emotion:
+- 경고
+- 분노
+- 비장함
+- 웃김
+use_when:
+- 내가 아껴 둔 치킨 마지막 조각을 룸메이트가 먹었을 때
+- 조별 과제에서 마감 하루 전에 연락이 끊긴 조원에게
+- 내 자리에 앉아 있던 사람이 내 노트를 치우고 갔을 때
+- 친구가 내 폰으로 어색한 사진을 올려 놓고 도망갔을 때
+use_when_en:
+- When your roommate ate the last piece of the chicken you'd saved
+- To a teammate who vanished a day before the group project deadline
+- When someone sat in your seat and moved your notes
+- When a friend posted an awkward photo from your phone and ran away
+avoid:
+- 실제 사람을 겁주려는 협박 메시지
+- 폭력이나 납치 사건 소식에 붙이기
+- 광고·공모전에 영화 장면 그대로 쓰기
+avoid_en:
+- Threat messages meant to scare a real person
+- Attaching it to news of violence or kidnapping
+- Using the film clip as is in ads or contests
+swap:
+  keep:
+  - 낮고 차분한 목소리
+  - '''find''와 ''kill''을 끊어 말하는 박자'
+  change:
+  - 찾아낼 대상
+  - 마지막 협박 내용
+edit:
+  layout: hero
+  sec: 4.5
+  audio: original
+  note: 4~5초, 원래 소리 그대로. 앞에 '범인'이 될 사람의 행동을 1초 먼저 보여 준다.
+  example:
+    situation: 룸메이트가 내 치킨 마지막 조각을 먹었을 때
+    text: I will find you.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 제작사에 있고, 장난으로도 실제 사람에게 쓰면 협박으로 보일 수 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 리암 니슨
+  works:
+  - 테이큰
+  situations:
+  - 경고
+  - 분노
+  - 복수
+  - 장난 협박
+  see:
+  - 전화 통화
+  - 어두운 방
+  - 중년 남자
+  - 클로즈업
+  topic:
+  - 영화
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 테이큰
+  find:
+  - 리암 니슨 전화하는 짤
+  - 어두운 방에서 협박하는 남자
+  - 납치범에게 경고하는 영화 장면
+  - 특별한 기술을 가진 아버지
+  - 찾아내서 죽이겠다 영화
+variants:
+- text: 조정석 야나두 광고
+  note: 2019년 조정석이 야나두 광고에서 이 대사를 흉내 냄
+  src: https://namu.wiki/w/%ED%85%8C%EC%9D%B4%ED%81%B0/%EB%AA%85%EB%8C%80%EC%82%AC
+  text_en: Cho Jung-seok's Yanadoo ad
+  note_en: In 2019 the actor imitated the line in an English-learning ad
+  use: false
+- text: 이경영·조정석 SBS 연기대상
+  note: 2020 SBS 연기대상에서 시상자 이경영이 첫마디로 씀
+  src: https://namu.wiki/w/%ED%85%8C%EC%9D%B4%ED%81%B0/%EB%AA%85%EB%8C%80%EC%82%AC
+  text_en: Lee Kyung-young at the SBS Drama Awards
+  note_en: A presenter used it as his opening line at the 2020 SBS Drama Awards
+  use: false

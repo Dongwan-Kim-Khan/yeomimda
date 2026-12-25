@@ -1,0 +1,122 @@
+id: sonminsu
+name:
+  ko: 손민수 (손민수하다·손민수템)
+  en: Son Min-su (copycat of someone's style)
+aliases:
+- 손민수하다
+- 손민수템
+- 손민수 같다
+kind: line
+origin:
+  region: kr
+  source: 네이버 웹툰 《치즈인더트랩》(순끼, 2010~) 등장인물 이름에서 생긴 말
+  year: 2014
+  who: 웹툰 캐릭터 손민수
+  line: 저 옷 손민수했다 / 손민수템으로 하나 샀다
+  look: 문구·낱말. 영상에서는 따라 산 템 비교 컷에 자막.
+  verified: web
+  src: https://www.memenews.kr/memes/68
+  src2: https://sinjoeo.kr/dict/%EC%86%90%EB%AF%BC%EC%88%98
+fetch:
+  query:
+  - 손민수 뜻
+  - 손민수템
+  urls: []
+  local: null
+meaning: 좋아하는 사람의 옷이나 물건을 따라 하는 것
+explain: 순끼의 웹툰 '치즈인더트랩'에는 주인공의 겉모습을 슬금슬금 베끼는 손민수가 나오는데, 이 이름이 말이 됐다. 지금은 가볍게 '손민수하다', 따라 산 건 '손민수템'이라고 한다. 남의 스타일이
+  예뻐서 따라 할 때 쓴다.
+meaning_en: Copying the style or items of someone you like
+emotion:
+- 따라쟁이
+- 귀여운 팬심
+- 웃김
+use_when:
+- 동기가 쓰는 필기 앱과 펜까지 그대로 따라 샀을 때
+- 최애가 방송에서 들고 나온 컵을 주문했을 때
+- 옆자리 동료의 키보드가 탐나 같은 걸 책상에 올렸을 때
+- 친구와 같은 신발을 신고 나타나 서로 눈이 마주쳤을 때
+use_when_en:
+- When you buy the same note app and pen as a classmate
+- When you order the cup your favorite star used
+- When you get your coworker's keyboard for your own desk
+- When you and a friend show up in the same shoes
+avoid:
+- 실제 스토킹처럼 집착하는 맥락
+- 특정인을 몰아세우는 쓰임
+avoid_en:
+- Contexts of obsession, like real stalking
+- Using it to corner a specific person
+swap:
+  keep:
+  - '''손민수(하다/템)''라는 낱말'
+  change:
+  - 따라 한 대상·물건
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 원래 주인의 컷과 따라 한 내 컷을 같은 구도로 나란히 놓고 '손민수'를 단다.
+  example:
+    situation: 선배 가방을 보고 똑같은 걸 샀을 때
+    text: 손민수한 사람 나야
+    situation_en: Bought the same bag as a senior
+    text_en: The one who 손민수'd (copied) it? Me
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 웹툰 캐릭터 그림은 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 홍설(웹툰 주인공)
+  works:
+  - 치즈인더트랩
+  situations:
+  - 따라 하기
+  - 패션
+  - 소품
+  - 덕질
+  - 쇼핑
+  see:
+  - 옷
+  - 쇼핑백
+  topic:
+  - 패션·외모
+  - 줄임말·신조어
+  - 쇼핑
+  from:
+  - 치즈인더트랩
+  find:
+  - 따라 산 옷
+  - 똑같은 템
+  - 연예인 템 따라하기
+  - 스타일 따라하기
+  - 커플 아닌 같은 옷
+  - 친구 따라 구매
+  - 웹툰 주인공
+variants:
+- text: 나도 이옵처럼 연예인 정해서 손민수해볼까
+  note: 디시 마이너갤 글 제목, 연예인 옷차림을 따라 해 볼까 고민
+  src: https://gall.dcinside.com/mgallery/board/view/?id=billboard&no=4938827
+  best: true
+  text_en: Should I pick a celebrity and 손민수 (copy their style) like 이옵 does?
+  note_en: DC minor gallery title; thinking of copying a celeb's outfits
+- text: 손민수템
+  note: '밈뉴스: 따라 산 물건을 부르는 말'
+  src: https://www.memenews.kr/memes/68
+  use: false
+- text: 손민수하다
+  note: '밈뉴스·신조어사전: 동사형'
+  src: https://sinjoeo.kr/dict/%EC%86%90%EB%AF%BC%EC%88%98
+  use: false

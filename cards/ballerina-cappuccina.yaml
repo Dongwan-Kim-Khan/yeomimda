@@ -1,0 +1,131 @@
+id: ballerina-cappuccina
+name:
+  ko: 발레리나 카푸치나
+  en: Ballerina Cappuccina
+aliases:
+- Ballerina Cappuccino
+- 발레리나 카푸치노
+kind: image
+origin:
+  region: global
+  source: AI로 만든 이탈리안 브레인롯 캐릭터. 머리가 커피잔(카푸치노)인 발레리나. 2025-03-19 틱톡 영상에서 유행
+  year: 2025
+  who: AI 캐릭터
+  line: Ballerina Cappuccina, mi mi mi miiii.
+  look: 분홍 치마를 입은 발레리나에 머리가 커피 머그잔. 이탈리아어 AI 음성 낭독과 함께 나온다. 카푸치노 아사시노의 아내로 그려지는 2차 창작이 많다.
+  verified: web
+  src: https://knowyourmeme.com/memes/ballerina-cappuccina-italian-brainrot
+  src2: https://namu.wiki/w/%EB%B0%9C%EB%A0%88%EB%A6%AC%EB%82%98%20%EC%B9%B4%ED%91%B8%EC%B9%98%EB%82%98
+fetch:
+  query:
+  - Ballerina Cappuccina
+  - 발레리나 카푸치나 밈
+  - 이탈리안 브레인롯
+  urls: []
+  local: null
+template:
+  url: https://i.imgflip.com/a0011p.png
+  page: https://imgflip.com/meme/604663117/Ballerina-cappuccina
+  file: cache/_templates/ballerina-cappuccina.png
+  size:
+  - 617
+  - 962
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 발레리나 카푸치나 전신 투명 PNG 빈 틀.
+meaning: 머리가 커피잔인 발레리나 AI 캐릭터
+explain: 2025년 3월 틱톡에서 퍼진 이탈리안 브레인롯 캐릭터다. 카푸치노 머그잔 머리에 분홍 치마를 입었고, 암살자 캐릭터 카푸치노 아사시노의 아내로 그려진다. 말도 안 되는 캐릭터를 진지하게
+  소개하며 뜬금없이 웃길 때 쓴다.
+meaning_en: An AI-made ballerina with a cappuccino cup for a head
+emotion:
+- 엉뚱함
+- 웃김
+- 브레인롯
+use_when:
+- 카페 알바 중에 컵을 머리에 대고 빙글 돌며 장난칠 때
+- 커피를 너무 마셔서 손발이 춤추듯 떨릴 때
+- 어린 사촌이 브레인롯 캐릭터 이름을 아느냐고 물어볼 때
+- 발레 학원 다니던 친구가 아메리카노를 들고 포즈를 잡을 때
+use_when_en:
+- When you twirl with a cup on your head during a cafe shift
+- When too much coffee has your hands and feet dancing
+- When a little cousin quizzes you on brainrot characters
+- When an ex-ballet friend strikes a pose holding an Americano
+avoid:
+- AI 캐릭터를 실제 인물 얼굴과 합성
+- 정치·전쟁 소재 캐릭터와 엮기
+avoid_en:
+- Merging the AI character with a real person's face
+- Linking it with politics- or war-themed characters
+swap:
+  keep:
+  - 이름 외치기 "발레리나 카푸치나"
+  - AI 캐릭터 소개 말투
+  change:
+  - 소개할 대상
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 커피를 든 컷 뒤에 컵을 머리처럼 보이게 들고 한 바퀴 돌며 'Ballerina Cappuccina' 글자를 띄운다.
+  example:
+    situation: 카페 알바 첫날 내 모습 "발레리나 카푸치나"
+    text: Ballerina Cappuccina, mi mi mi miiii.
+    situation_en: 'Me on day one of my café job: ''Ballerina Cappuccina'''
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-03
+risk:
+  level: mid
+  note: AI로 만든 캐릭터라 원작자가 분명하지 않아요. 영상을 그대로 가져오기보다 이름이나 말투만 쓰는 쪽이 안전해요. 원래 영상의 말에는 욕설이나 선정적인 표현이 섞인 것도 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 카푸치노 아사시노(남편 설정)
+  works:
+  - Italian Brainrot
+  situations:
+  - 카페
+  - 브레인롯
+  - 캐릭터 소개
+  - AI 영상
+  see:
+  - 발레리나
+  - 커피잔
+  - 분홍 치마
+  - 머리가 커피잔
+  topic:
+  - 캐릭터
+  - 영어권 밈
+  - 인터넷 문화
+  - AI·기술
+  from:
+  - 이탈리안 브레인롯
+  find:
+  - 머리가 커피잔인 발레리나
+  - 이탈리아어 AI 캐릭터
+  - 이상한 AI 캐릭터
+  - 커피 머그 머리
+  - 분홍 치마 캐릭터
+  - 미미미 하는 음성
+variants:
+- text: 카푸치나발레리나는 내 아내야
+  note: 루리웹 유머 게시판 댓글, 이탈리안 브레인롯 캐릭터 놀이에 맞장구
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/70646741
+  best: true
+  text_en: Cappuccina Ballerina is my wife
+  note_en: Ruliweb humor comment playing along with brainrot characters
+- text: 카푸치나 발레리나 흑화해서 에스프레소나 시뇨라 됐더라
+  note: 루리웹 댓글, 브레인롯 캐릭터 설정 놀이
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/70518488
+  text_en: Ballerina Cappuccina turned dark and became Espressona Signora
+  note_en: Ruliweb comment; brainrot character lore play

@@ -1,0 +1,130 @@
+id: goldeniyeora
+name:
+  ko: 골든이여라~
+  en: null
+aliases:
+- 골든이여라
+- 골든이여라~
+- 굿모닝이여라
+kind: line
+origin:
+  region: kr
+  source: 송가인 라디오, KPop Demon Hunters OST 'Golden' 변주
+  year: 2026
+  who: 송가인
+  line: 골든이여라~
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%eb%aa%a8%ec%9d%8c-green-green-2026%eb%85%84-5%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+fetch:
+  query:
+  - 골든이여라 송가인
+  urls:
+  - url: https://www.youtube.com/shorts/KrwSf3OGlEI
+    start: '0:19.5'
+    end: '0:39.0'
+    note: 송가인이 라디오 스튜디오에서 케이팝 데몬 헌터스 'Golden'을 트로트 창법으로 부르는 쇼츠(39초, 2025-08-29). 0:19쯤부터 노래가 시작되며 시각은 자동자막 기준 추정.
+      방송사 공식 라디오 클립인지는 확인하지 못함.
+  local: null
+meaning: 기분 좋은 순간에 '○○이여라' 하고 외치는 말
+explain: 트로트 가수 송가인이 라디오에서 〈케이팝 데몬 헌터스〉의 'Golden'을 부르며 자기 인사말 '가인이여라'처럼 바꿔 부른 것이 2026년 5월 무렵 퍼졌다. 낱말만 바꿔 신나는 기분을
+  흥겹게 터뜨릴 때 쓴다.
+meaning_en: '''It''s golden-iyeora~'' — a trot-singer twist on ''Golden'' for bursts of good mood.'
+emotion:
+- 신남
+- 기쁨
+use_when:
+- 통장에 장학금이 들어온 알림을 봤을 때
+- 만원 지하철에서 내 앞자리가 딱 비었을 때
+- 아침에 눈떴는데 오늘이 공휴일인 걸 깨달았을 때
+- 뽑기에서 갖고 싶던 키링이 한 번에 나왔을 때
+use_when_en:
+- When the scholarship deposit alert arrives
+- When the seat in front of you opens on a packed train
+- When you wake up and realize it's a holiday
+- When the capsule machine gives the keyring on the first try
+avoid:
+- 유행이 지났는데 요즘 밈처럼 쓰기
+- 어미 '~이여라~' 없이 단어만 쓰기
+- 원곡 가사를 자막으로 옮기기
+avoid_en:
+- Using it as if it were a current trend
+- Using only the word, without the '~iyeora~' ending
+- Copying the original song lyrics into captions
+swap:
+  keep:
+  - ~이여라~ 어미
+  change:
+  - 앞 낱말(굿모닝, 신상 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 기분 좋은 순간 컷에 '○○이여라~' 문구를 박에 맞춰. 소리 없음. 낡은 말투라 사용 전 알린다.
+  example:
+    situation: 월급날 아침
+    text: 월급이여라~
+    situation_en: Payday morning
+    text_en: 월급이여라~ (It's payday~!)
+tts:
+  ok: true
+  read: '**골든**이여라~'
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2026-05
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 송가인
+  works:
+  - KPop Demon Hunters OST 'Golden'(곡 제목만)
+  - 송가인 라디오 방송
+  situations:
+  - 기분 좋은 순간
+  - 환호
+  - 트로트풍 외침
+  - 카페 알바
+  - 프로모션 소식
+  - 주접
+  see:
+  - 노래
+  - 여성 가수
+  topic:
+  - 노래
+  - 말투·대사
+  - 애니·만화
+  from:
+  - 케이팝 데몬 헌터스
+  - 송가인
+  find:
+  - 기분 좋을 때 ~이여라
+  - 송가인 시그니처 멘트
+  - ~이여라 외치기
+  - 굿모닝이여라
+  - 골든 노래 말장난
+  - ~여라 말투
+  - 트로트 가수 멘트
+  - 기분 좋은 인사
+variants:
+- text: 굿모닝이여라~
+  note: '고구마팜 2026-05 기사: 자기 상황에 맞는 단어로 바꿔 씀'
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%eb%aa%a8%ec%9d%8c-green-green-2026%eb%85%84-5%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+  best: true
+  text_en: It's a good morning~ (굿모닝이여라)
+  note_en: 'Goguma Farm 2026-05: swap in a word for your situation'
+- text: 신상이여라~ / 세일이여라~
+  note: 브랜드 소식용 변형 제안
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%eb%aa%a8%ec%9d%8c-green-green-2026%eb%85%84-5%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+  use: false
+- text: 골든(햄스터)이여라
+  note: 좋아하는 가수를 향한 주접 변형
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%eb%aa%a8%ec%9d%8c-green-green-2026%eb%85%84-5%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+  use: false

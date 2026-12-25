@@ -1,0 +1,108 @@
+id: malbeol-ajeossi
+name:
+  ko: 말벌 아저씨
+  en: Wasp Man (Natural Person)
+aliases:
+- 말벌아저씨가 되
+- 말벌 아저씨처럼
+kind: scene
+origin:
+  region: kr
+  source: 나는 자연인이다 (MBN 시사교양) 57회
+  year: 2013
+  who: null
+  line: null
+  look: 윤택과 이야기하던 출연자가 말벌을 발견하자마자 잠자리채를 들고 벌통 쪽으로 전력 질주하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%82%98%EB%8A%94%20%EC%9E%90%EC%97%B0%EC%9D%B8%EC%9D%B4%EB%8B%A4
+  src2: https://gogumafarm.kr/%ED%8A%B8%EB%A0%8C%EB%93%9C%EA%B0%80-%EB%B0%94%EB%80%8C%EC%96%B4%EB%8F%84-%EC%82%B4%EC%95%84%EB%82%A8%EC%9D%80-%EA%B3%A0%EC%A0%84-%EC%9D%B8%EA%B8%B0-%EB%B0%88-%EC%B4%9D%EC%A0%95%EB%A6%AC-%EC%9D%B4/
+fetch:
+  query:
+  - 말벌 아저씨 나는 자연인이다
+  - 윤택 말벌아저씨
+  urls:
+  - url: https://www.youtube.com/watch?v=JYbybEKfchc
+    start: '0:15.5'
+    end: '0:21.5'
+    note: MBN Entertainment — 윤택과 대화하던 출연자가 말벌을 보고 잠자리채를 든 채 급히 달려가는 장면
+  local: null
+meaning: 무언가에 꽂혀 대화도 끊고 쏜살같이 달려가는 과몰입의 비유
+explain: 2013년 MBN 〈나는 자연인이다〉 57회에서 양봉을 하던 출연자가 윤택의 질문에도 말벌을 보자마자 냅다 뛰어간 장면에서 유래했다. 한 가지 목표에만 온 신경을 쏟는 과몰입이나, 어떤
+  소식에 곧장 달려가는 상황을 유쾌하게 빗댈 때 쓴다.
+meaning_en: A viral clip from MBN's 'I Am a Natural Person' where an interviewee abruptly bolts mid-chat to chase
+  a hornet, symbolizing hyper-focused rushing.
+emotion:
+- 급발진
+- 과몰입
+- 웃김
+use_when:
+- 수업 끝나자마자 학식 인기 메뉴를 먹으러 전력 질주할 때
+- 친구가 대화하다 말고 할인 마감 알림을 보고 곧장 앱을 켤 때
+- 회의 중 간식 도착 소식에 눈빛부터 바뀌어 복도로 나갈 때
+- 게임에서 한정 아이템 뜨는 순간 팀원 얘기를 못 들은 척 달릴 때
+use_when_en:
+- When you sprint to the cafeteria the second class ends for a popular menu item
+- When a friend drops a conversation to open a flash-sale notification
+- When someone lights up and leaves a meeting the moment snacks arrive
+- When a gamer ignores teammates to dash for a limited-time drop
+avoid:
+- 출연자 개인 신상이나 연락처를 제목·자막에 넣는 편집
+- 실제 벌 쏘임 사고나 위험한 추격 상황 영상
+avoid_en:
+- Putting the interviewee's private details or contact info in titles or captions
+- Videos of real sting injuries or dangerous chases
+swap:
+  keep:
+  - 대화 중 말없이 전력 질주하는 동작 리듬
+  change:
+  - 달려가게 만든 대상(할인, 메뉴, 알림 등)
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 상대가 진지하게 말하는 1초 뒤에 빠른 컷 전환으로 뛰어가는 장면을 4~6초 붙인다.
+  example:
+    situation: 점심시간 땡 치자마자 단골 떡볶이집으로 뛰어가며
+    text: 말벌 아저씨 모드 ON
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 실존 일반인 출연자가 나오는 방송 장면이에요. 얼굴이 보이는 화면 대신 말하다 말고 달려가는 상황만 빌려 쓰는 편이 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 윤택
+  works:
+  - 나는 자연인이다
+  situations:
+  - 급발진
+  - 전력 질주
+  - 과몰입
+  - 무시하고 뛰기
+  - 집착
+  see:
+  - 산속
+  - 잠자리채
+  - 달리는 남자
+  - 윤택
+  topic:
+  - 예능
+  - 표정 짤
+  from:
+  - 나는 자연인이다
+  find:
+  - 말하다 말고 뛰어가서 벌 잡는 장면
+  - 자연인 말벌 쫓아감
+  - 대화 끊고 달려가는 아저씨
+  - 과몰입 급발진 짤

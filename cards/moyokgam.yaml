@@ -1,0 +1,126 @@
+id: moyokgam
+name:
+  ko: 넌 나에게 모욕감을 줬어
+  en: You humiliated me
+aliases:
+- 모욕감
+- 강 사장 모욕감
+- 선우 강 사장 엘리베이터
+kind: line
+origin:
+  region: kr
+  source: 달콤한 인생 (영화)
+  year: 2005
+  who: 강 사장(김영철)이 선우(이병헌)에게
+  line: 넌 나에게 모욕감을 줬어.
+  look: null
+  verified: checked
+  src: https://www.wikitree.co.kr/articles/1003501
+  src2: https://namu.wiki/w/%EB%8B%AC%EC%BD%A4%ED%95%9C%20%EC%9D%B8%EC%83%9D%28%EC%98%81%ED%99%94%29
+fetch:
+  query:
+  - 달콤한 인생 모욕감을 줬어
+  urls:
+  - url: https://www.youtube.com/watch?v=cAbaVkQof7M
+    start: '0:05.5'
+    end: '0:09.0'
+    note: 영화 달콤한 인생(2005)에서 강사장(김영철)이 '말해봐요 저한테 왜 그랬어요', '넌 나에게 모욕감을 줬어'라고 말하는 장면.
+  local: null
+meaning: 사소한 일에 폭발
+explain: 영화 〈달콤한 인생〉(2005)에서 강 사장이 선우에게 한 대사 '넌 나에게 모욕감을 줬어'. 사소한 일에 크게 화를 낼 때 쓴다.
+meaning_en: '"You humiliated me" — blowing up over something trivial.'
+emotion:
+- 분노
+- 진지
+use_when:
+- 사소한 일에 크게 화낼 때
+- 내 치킨 다리를 친구가 먼저 집었을 때
+- 내 이름 적어 둔 요거트를 룸메이트가 먹었을 때
+- 게임에서 팀원이 내 아이템을 먼저 주워 갔을 때
+use_when_en:
+- Getting really angry over small things
+- When a friend grabs the chicken leg you wanted
+- When your roommate eats the yogurt with your name on it
+- When a teammate loots the item you were eyeing
+avoid:
+- 실제 갈등·학폭 상황에 쓰기
+- 영화 장면을 길게 쓰기(저작권)
+- 별것 아닌 일이 아닌 곳에 쓰기(낙차가 없음)
+avoid_en:
+- Real conflicts or school bullying situations
+- Using a long piece of the movie scene (copyright)
+- Things that aren't trivial (then there's no contrast)
+swap:
+  keep:
+  - 대사
+  change:
+  - 모욕감 준 이유
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 사소한 일에 폭발하는 컷 첫 박에 대사 그대로 얹는다. 무음.
+  example:
+    situation: 친구가 내 최애 라면에 물 많이 넣음
+    text: 넌 나에게 모욕감을 줬어.
+    situation_en: A friend put too much water in my favorite ramyeon
+    text_en: You humiliated me.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 강 사장(김영철)
+  - 선우(이병헌)
+  - 김영철
+  works:
+  - 달콤한 인생
+  situations:
+  - 이유 없는 보복
+  - 억울함
+  - 자존심
+  - 상사의 분노
+  - 배신
+  - 갑질
+  - 굴욕
+  see:
+  - 엘리베이터
+  - 정장
+  topic:
+  - 영화
+  - 말투·대사
+  - 코미디
+  from:
+  - 달콤한 인생
+  find:
+  - 엘리베이터 장면
+  - 사소한 일에 폭발
+  - 모욕당했다는 말
+  - 조폭 영화 대사
+  - 정장 입은 남자 분노
+  - 한마디에 폭발
+  - 사장님 분노
+  - 영화 명대사
+variants:
+- text: 넌 내게 모욕감을 줬어..
+  note: '디시 QWER 갤 글 제목: 서운한 일에 대사를 빌려 투정'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=qwer_fan&no=2182413
+  best: true
+  text_en: 넌 내게 모욕감을 줬어 (You humiliated me)..
+  note_en: DC Inside QWER board title; sulking with the movie line
+- text: 만돌이, 넌 나에게 모욕감을 줬어.
+  note: '디시 만화갤 글 제목: 캐릭터 이름을 앞에 붙여 그대로 인용'
+  src: https://gall.dcinside.com/board/view/?id=comic_new6&no=7022941
+  text_en: Mandol, 넌 나에게 모욕감을 줬어 (you humiliated me).
+  note_en: DC manga gallery title; quoted with a character's name

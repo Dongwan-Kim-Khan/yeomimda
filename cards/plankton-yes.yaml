@@ -1,0 +1,112 @@
+id: plankton-yes
+name:
+  ko: 예스 예스 예스 (플랑크톤)
+  en: Plankton's "Yes, yes, yes!" (SpongeBob)
+aliases:
+- 플랑크톤 예스
+- 플랑크톤 yes yes yes
+- 플랑크톤 침 흘리는 짤
+- come to poppa 플랑크톤
+kind: scene
+origin:
+  region: global
+  source: 네모바지 스폰지밥 1기 3화 '플랭크톤의 음모'(Plankton!)
+  year: 1999
+  who: 플랑크톤
+  line: Yes… yes… yes!! Come to poppa!
+  look: 철봉 같은 막대를 붙잡은 플랑크톤이 혀를 내밀고 침을 흘리다 환하게 웃으며 소리치는 클로즈업
+  verified: checked
+  src: http://members.outpost10f.com/~lindax/spongebob/transcripts/spongebob%20transcript%20season%201/spongebob%20transcript%20Plankton.html
+  src2: https://namu.wiki/w/%ED%94%8C%EB%9E%91%ED%81%AC%ED%86%A4(%EB%84%A4%EB%AA%A8%EB%B0%94%EC%A7%80%20%EC%8A%A4%ED%8F%B0%EC%A7%80%EB%B0%A5)
+fetch:
+  query:
+  - 플랑크톤 yes yes yes
+  urls:
+  - url: https://www.youtube.com/watch?v=aeZsKHDOwfg
+    start: '0:00.0'
+    end: '0:03.3'
+    note: 플랑크톤이 침을 흘리며 'Yes, yes, yes'를 외치는 장면
+  local: null
+meaning: 탐나는 걸 눈앞에 두고 신나서 하는 환호
+explain: 애니메이션 〈네모바지 스폰지밥〉 1기에서 플랑크톤이 게살버거의 비법 재료를 듣고 침을 흘리며 외치는 장면이다. 'Yes'를 세 번 반복하며 점점 흥분한다. 갖고 싶던 것이 눈앞에 나타났을
+  때 쓴다.
+meaning_en: Plankton drooling over a Krabby Patty and chanting 'yes' three times, used when you finally get your
+  hands on something you've wanted.
+emotion:
+- 탐욕
+- 설렘
+- 흥분
+use_when:
+- 장바구니에 담아 둔 신발이 반값 세일에 들어갔을 때
+- 수강신청 창에서 듣고 싶던 과목이 마지막 자리로 남아 있을 때
+- 콘서트 티켓팅에서 좌석이 딱 한 자리 남았을 때
+- 택배 알림이 와서 기다리던 물건이 도착했을 때
+use_when_en:
+- When the shoes in your cart go half off
+- When the class you wanted has exactly one seat left
+- When there's one last seat available during concert ticketing
+- When you get the notification that your long-awaited package arrived
+avoid:
+- 진짜 위험한 일이나 남의 불행을 기뻐하는 장면
+- 광고·공모전에 애니메이션 원본 장면 쓰기
+- 누군가의 소중한 것을 빼앗는 상황을 가볍게 다루는 영상
+avoid_en:
+- Cheering for something truly dangerous or someone else's misfortune
+- Using the original cartoon clip in ads or contests
+- Videos that treat taking someone's treasured thing lightly
+swap:
+  keep:
+  - 세 번 이어지는 'Yes'
+  - 침 흘리는 표정
+  change:
+  - 탐내는 대상
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 3초쯤, 원래 소리 그대로. 탐나는 물건을 먼저 보여 주고 'Yes' 시작에 맞춘다.
+  example:
+    situation: 듣고 싶던 수업이 마지막 한 자리 남았을 때
+    text: Yes… yes… yes!!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 만화 원본이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 플랑크톤
+  works:
+  - 네모바지 스폰지밥
+  situations:
+  - 탐남
+  - 환호
+  - 득템
+  - 설렘
+  see:
+  - 초록 눈알 캐릭터
+  - 혀를 내민 얼굴
+  - 빨간 눈
+  - 침
+  topic:
+  - 애니·만화
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 네모바지 스폰지밥
+  find:
+  - 침 흘리는 외눈 캐릭터
+  - 스폰지밥 플랑크톤 yes
+  - come to papa
+  - 탐나서 좋아하는 짤
+  - 플랑크톤 좋아서 소리침

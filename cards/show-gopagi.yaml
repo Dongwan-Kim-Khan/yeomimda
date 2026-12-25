@@ -1,0 +1,118 @@
+id: show-gopagi
+name:
+  ko: 쇼 곱하기 쇼는 쇼
+  en: Show times Show equals Show (KTF)
+aliases:
+- 쇼곱하기 쇼
+- 쇼를 하라 쇼
+- KTF 쇼 광고
+kind: scene
+origin:
+  region: kr
+  source: KTF 3G 이동통신 SHOW TV 광고
+  year: 2007
+  who: 쇼군 캐릭터(내레이션 김서영)
+  line: 쇼 곱하기 쇼는 쇼!
+  look: 캐릭터 쇼군이 점점 늘어나며 화면과 지구를 채우는 애니메이션 광고
+  verified: checked
+  src: https://namu.wiki/w/SHOW
+  src2: https://busan.fnnews.com/news/200708091645264337
+fetch:
+  query:
+  - KTF SHOW 쇼 곱하기 쇼는 쇼
+  urls:
+  - url: https://www.youtube.com/watch?v=JXxMsQ-2uOA
+    start: '0:07.5'
+    end: '0:15.5'
+    note: 2007년 KTF SHOW 광고에서 쇼군이 1, 2, 4, 여럿으로 곱해지며 노래하는 부분
+  local: null
+meaning: 같은 말을 곱셈처럼 반복하며 불어나는 중독성 광고 문구
+explain: 2007년 KTF의 3G 브랜드 〈SHOW〉가 가입자 100만 명 돌파를 알린 TV 광고에서 나왔다. 캐릭터 쇼군이 점점 늘어나는 화면과 함께 같은 말을 점점 길게 이어 붙인다. 똑같은
+  게 자꾸 겹치고 불어날 때 장난스럽게 쓴다.
+meaning_en: A rapid-fire 2007 Korean telecom ad chant repeating 'Show times Show is Show' as animated mascots multiply
+  across the screen.
+emotion:
+- 중독성
+- 과장
+- 웃김
+- 추억
+use_when:
+- 팀플 회의에서 같은 아이디어만 계속 겹쳐 나올 때
+- 주말 내내 누워 있다가 또 낮잠을 잘 때
+- 야근 위에 수정 요청이 한 번 더 얹혔을 때
+- 술자리 2차·3차가 똑같은 안주 집으로 이어질 때
+- 게임 연패 뒤에 복구하겠다고 같은 조합을 또 고를 때
+use_when_en:
+- When a group project meeting keeps repeating the exact same idea
+- When you nap again right after lying in bed all weekend
+- When extra revision requests pile right on top of overtime
+- When rounds two and three of a night out hit the same pub menu
+- When you queue the same losing game comp again to recover
+avoid:
+- 배경음과 광고 영상을 허락 없이 상업 광고에 쓰기
+- 진짜 수학 계산 설명이 필요한 교육 자료
+avoid_en:
+- Using the commercial clip or music in paid ads without clearance
+- Materials that need an actual math explanation
+swap:
+  keep:
+  - 점점 길어지는 곱하기 반복 리듬
+  change:
+  - 곱해서 반복하는 낱말
+edit:
+  layout: hero
+  sec: 8
+  audio: original
+  note: 곱셈 구절이 점점 길어지는 구간만 3~5초 짧게 잘라 앞에 반복 장면을 붙여 쓴다.
+  example:
+    situation: 시험 끝나고 종강까지 과제만 세 개 더 생긴 상황
+    text: 과제 곱하기 과제는 과제!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 통신사 TV 광고 영상과 삽입 음악이 들어가 있어 저작권에 주의해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 쇼군
+  - 김서영
+  works:
+  - SHOW
+  situations:
+  - 반복
+  - 과장
+  - 추억
+  - 도배
+  see:
+  - 애니메이션 캐릭터
+  - 송전탑
+  - 지구
+  - 떼로 증식
+  topic:
+  - 광고
+  - 말투·대사
+  - 캐릭터
+  from:
+  - KTF SHOW
+  find:
+  - 쇼 곱하기
+  - KTF 쇼 광고
+  - 쇼군 춤 광고
+  - 쇼를 하라 쇼
+  - 2007년 통신사 광고
+variants:
+- text: 똥 곱하기 똥은 똥
+  note: 유튜브에 올라온 KTF 쇼 광고 패러디 영상 제목
+  src: https://www.youtube.com/watch?v=p6KzVrJFgcQ
+  text_en: Poop times poop is poop
+  note_en: Title of a YouTube parody of the KTF SHOW commercial

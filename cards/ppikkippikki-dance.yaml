@@ -1,0 +1,135 @@
+id: ppikkippikki-dance
+name:
+  ko: 삐끼삐끼 춤
+  en: null
+aliases:
+- 삐끼삐끼
+- 삐끼삐끼 챌린지
+- KIA 아웃송
+- 이주은 삐끼삐끼
+- My Lecon 리믹스
+kind: sound
+origin:
+  region: kr
+  source: KIA 타이거즈 응원단이 상대 타자 삼진 때 트는 '아웃송'에 맞춘 치어리더 율동, 2024-06경 이주은
+  year: 2024
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/116
+  note: 곡은 JTL의 'My Lecon'(2001)을 빠른 클럽풍으로 리믹스한 것이며, 소리가 '삐끼삐끼'처럼 들려 별명이 붙었다.
+fetch:
+  query:
+  - 삐끼삐끼 춤
+  urls:
+  - url: https://www.youtube.com/watch?v=Z309T23PG1I
+    start: '5:30.5'
+    end: '5:40.0'
+    note: '내맘찍영(공식) — 나무위키(삐끼삐끼 춤): 밈이 터진 영상은 2024-06-22 내맘찍영 업로드 ''화장수정중 삐끼삐끼 이주은(Lee Ju-Eun)치어리더''(2024-06-21
+      한화-KIA 경기 직캠, 화장 고치다 아웃송이 나오자 쿠션을 급히 넣고 춤춤).'
+  - url: https://www.youtube.com/watch?v=WLIM-64FBXQ
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=f55fDnMl3u0
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=Aj8IY4mQQGo
+    start: null
+    end: null
+    note: 문학 KIA 원정 아웃카운트송 14초 직캠. 뉴스 클립 f55fDnMl3u0(YTN 96초)
+  local: null
+meaning: KIA 삼진 응원곡에 맞춰 추는 율동
+explain: 야구팀 KIA의 '아웃송'에 붙은 율동으로, 상대편이 삼진으로 물러날 때 나온다. 2024년 6월 화장을 손보던 치어리더 이주은이 곡이 나오자 벌떡 일어나 흔드는 직캠이 퍼지며 유행했다.
+  상대의 실패를 신나게 놀리거나 다 같이 동작을 맞출 때 쓴다.
+meaning_en: A baseball cheer dance and chant that went hugely viral through a fancam of cheerleader Lee Ju-eun.
+emotion:
+- 응원
+- 신남
+use_when:
+- 응원하는 팀 투수가 삼진을 잡았을 때
+- 게임에서 친구가 허무하게 탈락했을 때
+- 화장을 고치다가 좋아하는 노래에 벌떡 일어날 때
+- 동아리 응원 연습에서 다 함께 동작을 맞출 때
+use_when_en:
+- When your team's pitcher strikes someone out
+- When a friend gets knocked out of a game pathetically
+- Jumping up mid-makeup when your song comes on
+- Syncing moves at a club cheering practice
+avoid:
+- 곡 원본을 길게 깔기(음원 저작권)
+- 실존 치어리더를 외모로 조롱하기
+- 학교·공모전 제출 영상
+avoid_en:
+- Playing the original song at length (song copyright)
+- Mocking the real cheerleader's looks
+- School or contest videos
+swap:
+  keep: []
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 무심히 딴일 하는 컷에서 시작해 곡이 나오자마자 벌떡 일어나는 순간으로 끊고, 손동작은 상반신이 다 보이게 잡는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2024-6
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이주은(KIA 치어리더)
+  works:
+  - KIA 타이거즈 응원 아웃송
+  - JTL 'My Lecon' 리믹스(원곡 2001)
+  situations:
+  - 야구장
+  - 응원
+  - 치어리더
+  - 직캠
+  - 따라하기
+  - 챌린지
+  - 삼진
+  see:
+  - 치어리더
+  - 춤
+  - 응원
+  topic:
+  - 야구
+  - 춤
+  - 노래
+  from:
+  - KIA 타이거즈
+  - 기아 타이거즈
+  find:
+  - 야구장 응원 춤
+  - 치어리더 춤
+  - 삼진 때 나오는 노래
+  - 야구 응원 챌린지
+  - 손 흔드는 춤
+  - 직캠 춤
+  - 후렴 따라하는 춤
+variants:
+- text: 고일이의 삐끼삐끼 챌린지!
+  note: 다른 사람이 춤을 따라 추는 챌린지 영상 제목
+  src: https://www.youtube.com/watch?v=6f4YMwfitzY
+  best: true
+  text_en: Goil's 삐끼삐끼 (ppikki-ppikki) challenge!
+  note_en: Title of a challenge video copying the dance
+- text: 이주은 치어리더가 선택한 진선규 배우의 삐끼삐끼 챌린지
+  note: 2024 SBS 연예대상 무대에서 배우가 춤을 따라 한 영상 제목
+  src: https://www.youtube.com/watch?v=azOj8bpzrHA
+  text_en: Actor Jin Seon-kyu's 삐끼삐끼 (Ppikki Ppikki) challenge, picked by cheerleader Lee Ju-eun
+  note_en: 'video title: an actor''s dance at the 2024 SBS awards'

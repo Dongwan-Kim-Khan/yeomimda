@@ -1,0 +1,143 @@
+id: neujoh
+name:
+  ko: 느좋 (느낌 좋은)
+  en: Neujoh
+aliases:
+- 느좋남
+- 느좋녀
+- 느좋카페
+- 느좋 코디
+- 느좋쉐프
+- 좋느
+- 핀터레스트 감성
+kind: line
+origin:
+  region: kr
+  source: 인터넷 유행어
+  year: null
+  who: null
+  line: '''느낌 좋은''의 약칭. 느좋남, 느좋녀, 느좋카페, 느좋 코디'
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EB%8A%90%EC%A2%8B
+fetch:
+  query:
+  - 느좋 뜻
+  urls:
+  - url: https://www.youtube.com/watch?v=3LYhaC2ozVU
+    start: '0:05.0'
+    end: '0:09.5'
+    note: 유행어 설명 영상. 화상 자막 '느좋은 느낌이 좋다는 뜻의 줄임말이야' → '느낌좋은까페를 느좋까페'. KBS 1박2일의 해당 장면은 다운로드가 차단돼 확인하지 못함.
+  local: null
+meaning: '''느낌 좋은''을 줄인 분위기 칭찬'
+explain: '''느낌 좋은''의 약칭으로 ''느좋남'', ''느좋카페'', ''느좋 코디''처럼 뒤에 대상을 붙인다. 빼어난 외모보다는 개성 있는 분위기나 핀터레스트 감성을 가리킨다. 분위기가 마음에
+  드는 것을 칭찬할 때 쓴다.'
+meaning_en: 'Short for ''good vibe'': praise for a distinctive, Pinterest-like mood'
+emotion:
+- 감성
+- 칭찬
+use_when:
+- 골목에서 우연히 들어간 카페의 조명이 마음에 들 때
+- 친구가 헐렁한 셔츠 하나 걸쳤는데 분위기가 살 때
+- 자취방 책상을 정리하고 작은 스탠드를 켰을 때
+- 퇴근길에 찍은 필름 느낌 사진이 잘 나왔을 때
+use_when_en:
+- When the lighting in a cafe you stumbled into feels just right
+- When a friend throws on a loose shirt and suddenly has a vibe
+- When your tidy desk glows under a small lamp
+- When a film-style photo from the walk home turns out great
+avoid:
+- 발음 거부감이 있는 사람에게 설명 없이 쓰기
+- '''느좋 + 대상'' 형태를 깨고 쓰기'
+- 느낌 좋지 않은 컷에 비꼬듯 붙이기
+avoid_en:
+- Using it unexplained with people who dislike how the word sounds
+- Breaking the form '느좋 + thing'
+- Sticking it sarcastically on a shot that doesn't feel nice
+swap:
+  keep:
+  - '''느좋 + 대상'' 형태'
+  change:
+  - 대상 낱말
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 1.5초. 감성 컷 첫 박에 '느좋 + 대상' 한 줄로 얹는다. 무음.
+  example:
+    situation: 학교 앞 새 카페
+    text: 느좋카페
+    situation_en: New café near school
+    text_en: 느좋카페 (good-vibe café)
+tts:
+  ok: true
+  read: '**느좋**~ / 카페'
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: 말소리가 거슬린다는 사람도 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 손종원
+  - 김지영(배성재의 TEN)
+  works:
+  - 배성재의 TEN
+  - 냉장고를 부탁해 시즌 2
+  - 흑백요리사 2
+  - 런닝맨
+  - GQ '느좋남' 기사
+  situations:
+  - 분위기 좋음
+  - 패션 코디
+  - 카페
+  - 인플루언서
+  - 핀터레스트
+  - 힙스터
+  - 첫인상
+  topic:
+  - 줄임말·신조어
+  - 패션·외모
+  find:
+  - 분위기 좋은
+  - 핀터레스트 감성
+  - 느낌 좋은 카페
+  - 잘 어울리는 느낌
+  - 감성 있는 사람
+  - 분위기 있는 남자
+  - 느낌 좋다는 칭찬
+  - 느낌 애매
+variants:
+- text: 느좋이고 싶었던 주말브이로그
+  note: 학생 브이로그 쇼츠 제목
+  src: https://www.youtube.com/watch?v=iFVe6rRH8KE
+  best: true
+  text_en: A weekend vlog that wanted to be 느좋 (good vibes)
+  note_en: Student vlog Shorts title
+- text: 느좋남 / 느좋녀 / 느좋카페 / 느좋 코디
+  note: '''느좋''에 대상을 붙이는 쓰임'
+  src: https://namu.wiki/w/%EB%8A%90%EC%A2%8B
+  use: false
+- text: 느좋쉐프
+  note: 손종원 셰프의 별명 — 냉장고를 부탁해 시즌 2 출연 뒤 흑백요리사 2에서 언급되며 굳음
+  src: https://namu.wiki/w/%EB%8A%90%EC%A2%8B
+  use: false
+- text: 느앰 (느낌 애매하다)
+  note: 반의어로 소개된 파생어
+  src: https://namu.wiki/w/%EB%8A%90%EC%A2%8B
+  use: false
+- text: 좋느 (좋은 느낌)
+  note: 원래 유행하던 앞뒤 뒤집은 형태. 되돌리자는 의견이 있음
+  src: https://namu.wiki/w/%EB%8A%90%EC%A2%8B
+  use: false
+- text: 16년생 수요일 일상 느좋로그
+  note: 학생 브이로그 쇼츠 제목 — '느좋+브이로그'
+  src: https://www.youtube.com/watch?v=CSsdg5hxK2o
+  text_en: A 2016-born kid's Wednesday 느좋로그 (good-vibe vlog)
+  note_en: 'Student vlog Shorts title: ''느좋'' + vlog'

@@ -1,0 +1,100 @@
+id: quiz-buzzer
+name:
+  ko: 정답·오답 버저
+  en: Right / wrong buzzer
+aliases: []
+kind: sound
+origin:
+  region: global
+  source: 퀴즈 프로그램에서 쓰는 정답·오답 소리
+  year: null
+  who: null
+  line: null
+  look: null
+  verified: local
+fetch:
+  query: []
+  urls: []
+meaning: 땡! / 딩동댕 — 맞다·틀렸다 판정
+explain: 퀴즈 프로그램에서 정답이면 '딩동댕', 오답이면 '땡!' 하고 울리는 판정 소리. 틀린 상식을 바로잡거나 OX 퀴즈처럼 맞고 틀림을 바로 가릴 때 쓴다.
+meaning_en: 'Game-show buzzers: ''ding-dong-dang'' for right, ''ddaeng!'' for wrong.'
+emotion:
+- 판정
+- 퀴즈
+use_when:
+- O/X, 틀린 상식 바로잡기
+- 틀린 상식을 자신 있게 말하는 친구를 바로잡을 때
+- OX 퀴즈 정답을 맞혔는지 바로 판정할 때
+- 예능 퀴즈쇼처럼 친구들과 정답을 맞히며 놀 때
+use_when_en:
+- True/false, correcting wrong common knowledge
+- When you correct a friend who confidently states a wrong fact
+- When you give instant right/wrong verdicts on a quiz
+- When you and friends play a quiz-show style guessing game
+avoid:
+- 소리를 길게 틀기
+- 정답·오답 구분 없이 같은 소리를 반복하기
+- 진지한 시험 결과를 놀리는 용도
+avoid_en:
+- Playing it long
+- Repeating the same sound without telling right from wrong
+- Making fun of serious exam results
+swap:
+  keep:
+  - 원음
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 정답 소리는 viewcci_Right__correct.mp3. 릴스 전용.
+  example:
+    situation: 시험 답 맞혀 볼 때
+    text: (딩동댕 / 땡!)
+    situation_en: Checking exam answers
+    text_en: (ding-dong-dang / bzzt!)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-22'
+labels:
+  people: []
+  works: []
+  situations:
+  - 퀴즈
+  - 정답
+  - 오답
+  - 판정
+  - 땡
+  - 딩동댕
+  - 퀴즈쇼
+  topic:
+  - 효과음
+  - 예능
+  from:
+  - 퀴즈쇼
+  find:
+  - 땡 소리
+  - 딩동댕 소리
+  - 퀴즈 정답 소리
+  - 오답 소리
+  - 정답 효과음
+  - 틀렸을 때 소리
+  - 맞았을 때 소리
+variants:
+- text: 이거 정답 딩동댕
+  note: 네이트판 글 제목. 맞다는 판정을 소리 흉내로 씀
+  src: https://pann.nate.com/talk/313358129
+  best: true
+  text_en: This is correct, 딩동댕 (ding-dong-dang)
+  note_en: 'Nate Pann title: a ''correct'' verdict as a sound effect'

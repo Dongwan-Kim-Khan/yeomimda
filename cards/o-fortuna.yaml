@@ -1,0 +1,132 @@
+id: o-fortuna
+name:
+  ko: 오 포르투나(카르미나 부라나)
+  en: O Fortuna
+aliases:
+- O Fortuna
+- 카르미나 부라나
+- 운명의 여신이여
+- Carmina Burana
+kind: sound
+origin:
+  region: global
+  source: Carl Orff 카르미나 부라나 (1937 초연)
+  year: 1937
+  who: null
+  line: null
+  look: null
+  verified: memory
+  src: https://namu.wiki/w/%EC%B9%B4%EB%A5%B4%EB%AF%B8%EB%82%98%20%EB%B6%80%EB%9D%BC%EB%82%98
+  src2: null
+fetch:
+  query:
+  - O Fortuna sound effect
+  urls:
+  - url: https://www.youtube.com/watch?v=Yaz-bFtNRAU
+    start: '0:00.0'
+    end: null
+    note: Collegium Musicum Berlin — 오르프 카르미나 부라나 'O Fortuna' 연주(4:56). 제목 기준으로만 확인함.
+  local: null
+meaning: 합창 웅장곡 - 거창한 입장·비장
+explain: 칼 오르프의 〈카르미나 부라나〉에 나오는 웅장한 합창곡. 라면 끓이기처럼 별것 아닌 일을 거창하고 비장하게 시작할 때 배경에 깐다.
+meaning_en: Carmina Burana's epic choir piece — for grand, dramatic entrances.
+emotion:
+- 웅장
+- 비장
+- 과장
+use_when:
+- 별것 아닌 일을 거창하게(라면 끓이기)
+- 결전 컷
+- 라면 하나 끓이러 부엌에 비장하게 들어갈 때
+- 기말 마지막 시험장으로 결전하듯 걸어갈 때
+- 별것 아닌 택배 개봉을 거창하게 시작할 때
+use_when_en:
+- Making something trivial epic (cooking ramen)
+- Final showdown shots
+- When you march into the kitchen solemnly to boil one ramen
+- When you walk to the final exam hall like going into battle
+- When you begin unboxing a small parcel with grand ceremony
+avoid:
+- 음반 녹음을 허락 없이 쓰기(곡은 저작권 소멸, 녹음은 별도)
+- 진짜 위기 장면에 가볍게 깔기
+- 도입 합창 2마디보다 길게 틀기
+avoid_en:
+- A recording used without permission (the piece is free, recordings are not)
+- Playing it lightly under a real crisis
+- Playing more than the opening two bars of the choir
+swap:
+  keep:
+  - 도입 합창 2마디
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 별것 아닌 일을 거창하게 하는 컷에 도입 합창 2마디만 깔고 첫 박에 맞춘다. 원음 -12~-6dB.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 곡 자체는 저작권이 끝났지만 음반 녹음은 따로 확인하세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 카를 오르프
+  - 존 부어먼(엑스칼리버 감독)
+  works:
+  - 카르미나 부라나(1937 초연, 세속 칸타타)
+  - 엑스칼리버(1981)
+  - 댁의 남편은 어떠십니까 OST
+  - 냥코 대전쟁 BGM
+  - 동화약품 '활원' 광고(유동근 '피곤하니까!')
+  - Phigros Distorted Fate
+  situations:
+  - 장엄
+  - 비장
+  - 운명
+  - 웅장한 등장
+  - 보스전
+  - 과장
+  - 패러디
+  see:
+  - 합창
+  topic:
+  - 노래
+  - 효과음
+  - 악기·연주
+  from:
+  - 카르미나 부라나
+  - 엑스칼리버
+  find:
+  - 웅장한 합창
+  - 비장한 음악
+  - 거창한 입장
+  - 운명의 노래
+  - 대단한 등장
+  - 클래식 합창곡
+  - 보스 등장 음악
+  - 장엄한 배경음악
+variants:
+- text: 보스전 깨기 전에 무조건 들어라 | Carl Orff - O Fortuna (1937)
+  note: 게임 보스전 앞 비장한 분위기에 붙인 쇼츠 제목
+  src: https://www.youtube.com/shorts/XJVjz15t3Mo
+  best: true
+  text_en: Always listen before a boss fight | Carl Orff - O Fortuna (1937)
+  note_en: Shorts title for a solemn pre-boss-fight mood
+- text: mecum omnes plangite (om을 길게 끄는 끝부분)
+  note: 곡의 끝 구절, 마지막 합창
+  src: https://namu.wiki/w/%EC%B9%B4%EB%A5%B4%EB%AF%B8%EB%82%98%20%EB%B6%80%EB%9D%BC%EB%82%98
+  use: false
+- text: Carmina Burana - O Fortuna. But it's with cursed cats images
+  note: 이상한 고양이 사진들에 O Fortuna를 깔아 웅장하게 만든 영상 제목
+  src: https://www.youtube.com/watch?v=DldZk_mbGys
+  note_en: 'Video title: odd cat photos made epic with O Fortuna'

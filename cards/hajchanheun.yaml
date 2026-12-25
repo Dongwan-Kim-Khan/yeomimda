@@ -1,0 +1,146 @@
+id: hajchanheun
+name:
+  ko: 하찮은
+  en: Hajchaneun (Humble One)
+aliases:
+- 찮은
+- 면봉 하찮은
+- 하찮은 9단
+- 빛보다 빠른 하찮은 러시
+- 쿨찮은
+- 귀찮은(별명)
+- 시원찮은(별명)
+kind: line
+origin:
+  region: kr
+  source: 무한도전 (MBC) 김연아 특집 1탄
+  year: null
+  who: 노홍철 (박명수에게)
+  line: 귀하신 몸인데 하찮은 형님이
+  look: 박명수가 김연아 쪽으로 넘어지자 나온 멘트. 자막 폰트로 '하찮은 XXX'
+  verified: checked
+  src: https://namu.wiki/w/%ED%95%98%EC%B0%AE%EC%9D%80
+fetch:
+  query:
+  - 하찮은 박명수 김연아 특집
+  - 귀하신 몸인데 하찮은 형님이
+  urls:
+  - url: https://www.youtube.com/watch?v=u5VGhw0wWo0
+    start: '1:52.5'
+    end: '2:08.0'
+    note: 오분순삭(공식) — 무한도전 박명수 별명 탄생기(김연아 특집) 박명수가 김연아 쪽으로 넘어지자 '세계적인 몸 >>> 하찮은 몸' 자막이 탄생하는 장면 (2:03.5-2:08.0이 하찮은
+      자막 핵심)
+  local: null
+meaning: '''하찮은''을 붙여 놀리는 별명 틀'
+explain: '''무한도전'' 김연아 특집에서 박명수가 김연아 쪽으로 넘어지며 나온 말이 박명수의 별명이 됐다. 아무 낱말에나 ''하찮은'', ''찮은''을 붙여 허술한 대상을 귀엽게 놀릴 때 쓴다.'
+meaning_en: Adding 'puny' in front of a word to make a teasing nickname, from Park Myung-soo
+emotion:
+- 놀림
+- 귀여움
+- 허술함
+use_when:
+- 손바닥만 한 화분에 새싹 하나가 겨우 올라왔을 때
+- 야심 차게 만든 김밥이 젓가락에서 다 터졌을 때
+- 한 달 모은 저금통에서 동전 몇 개만 나왔을 때
+- 근육 자랑하던 친구가 생수병 뚜껑을 못 딸 때
+use_when_en:
+- When one tiny sprout barely appears in a tiny pot
+- When your ambitious gimbap falls apart on the chopsticks
+- When a month of savings is a few coins
+- When the friend flexing muscles can't open a water bottle
+avoid:
+- 박명수 본인을 조롱하는 느낌으로 쓰기
+- 특정 개인(외모·약점)에게 별명으로 붙여 괴롭히기
+- MBC 원본 화면 길게 쓰기(저작권)
+avoid_en:
+- Using it in a way that feels like mocking Park Myung-soo himself
+- Bullying a specific person with it as a nickname (looks, weak points)
+- Using long original MBC footage (copyright)
+swap:
+  keep:
+  - '''하찮은'' 접두'
+  - 대비 구도
+  change:
+  - 붙일 대상(사람·사물)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 귀한 것과 허술한 것을 나란히 잡고, 허술한 쪽 위에만 작은 글씨로 '하찮은 ○○'을 붙인다.
+  example:
+    situation: 내 통장 잔고 별명
+    text: 하찮은 잔고
+    situation_en: Nickname for my bank balance
+    text_en: 하찮은 (trifling) balance
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 별명 문구는 괜찮지만 원본 화면의 저작권은 MBC에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박명수
+  - 노홍철
+  - 김연아
+  works:
+  - 무한도전 김연아 특집 1탄
+  - 무한도전 흑과 백 특집(2013)
+  - 돈가방을 갖고 튀어라2
+  situations:
+  - 귀여운 것
+  - 작은 것
+  - 허점
+  - 호통 후 망신
+  - 별명
+  - 새끼 동물
+  - SD 캐릭터
+  see:
+  - 남자
+  - 자막
+  - 넘어지는 사람
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 하찮은 별명 붙이기
+  - 박명수 놀리는 별명
+  - 면봉 하찮은
+  - 귀하신 몸인데 하찮은
+  - 찮은 붙이기
+  - 넘어지며 한 말
+  - 예능 자막 별명
+  - 빛보다 빠른 하찮은
+variants:
+- text: 귀하신 몸인데 하찮은 형님이
+  note: 처음 나온 말. 김연아 쪽으로 넘어진 박명수를 보고 노홍철이 함
+  src: https://namu.wiki/w/%ED%95%98%EC%B0%AE%EC%9D%80
+  use: false
+- text: (박명수 관련 단어 앞뒤에 '하찮은'/'찮은'을 붙이는 별명 놀이) 면봉 하찮은, 쿨찮은, 귀찮은, 편찮은, 시원찮은
+  note: 파생 별명
+  src: https://namu.wiki/w/%ED%95%98%EC%B0%AE%EC%9D%80
+  use: false
+- text: 빛보다 빠른 하찮은 러시
+  note: 2013 돈가방을 갖고 튀어라2 자막(마지막 방송 사용)
+  src: https://namu.wiki/w/%ED%95%98%EC%B0%AE%EC%9D%80
+  text_en: A 하찮은 (trifling) rush faster than light
+  note_en: Caption in 2013 'Run with the Money Bag 2' (last on-air use)
+- text: 하찮고 귀여워
+  note: 2010년대 후반부터 작고 대충 그려진 SD 캐릭터·아기 동물에 쓰는 용법
+  src: https://namu.wiki/w/%ED%95%98%EC%B0%AE%EC%9D%80
+  best: true
+  text_en: 하찮고 귀여워 (so trifling and cute)
+  note_en: 'Since the late 2010s: for tiny, roughly drawn characters and baby animals'

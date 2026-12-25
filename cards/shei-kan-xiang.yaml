@@ -1,0 +1,121 @@
+id: shei-kan-xiang
+name:
+  ko: 쉐이칸샹 (谁敢想)
+  en: Shei kan xiang / Bu zeng xiang (Chinese TikTok meme)
+aliases:
+- 쉐이칸샹 부승샹
+- 谁敢想
+- 不曾想
+- 알고리즘에 나타나기로 마음먹음
+kind: sound
+origin:
+  region: global
+  source: 중국 틱톡에서 시작된 병맛 애니 + '쉐이칸샹(누가 감히 상상하겠어?)·부승샹(전혀 생각도 못했어)' 반복 음원이 한국에 빠르게 확산
+  year: 2025
+  who: 중국 틱톡 영상에서 시작 / 한국 변형은 차시아 등
+  line: 쉐이칸샹 쉐이칸샹 / 그래서 알고리즘에 나타나기로 마음먹음
+  look: 자극적이고 앞뒤가 맞지 않는 황당 전개의 짧은 병맛 애니. 멜로디에 맞춰 춤추며 '알고리즘에 나타나기로 마음먹음'을 외치는 한국판 변형도 있다.
+  verified: checked
+  src: https://maily.so/trendaword/posts/10z36nklzlw
+  src2: https://gogumafarm.kr/2025%eb%85%84%ec%97%94-%ec%95%84%ec%a3%bc-%eb%a7%8e%ec%9d%80-%eb%b0%88%ec%9d%b4-%ec%9e%87%ec%97%87%ec%8a%a8-%ec%98%ac%ed%95%b4%eb%a5%bc-%eb%92%a4%ed%9d%94%eb%93%a0-%eb%b0%88-%ec%b4%9d/
+fetch:
+  query:
+  - 쉐이칸샹 밈
+  - 谁敢想 不曾想 틱톡
+  - 알고리즘에 나타나기로 마음먹음
+  urls:
+  - url: https://www.youtube.com/watch?v=rOevK4hH2lA
+    start: '0:14.0'
+    end: '0:20.0'
+    note: 중국 병맛 애니 원작 영상. 0:14.0 화상 자막 '谁敢想谁敢想'와 함께 반복 음원('쉐이칸샹 쉐이칸샹…  부승샹 부승샹')이 시작됨.
+  local: null
+meaning: 황당한 전개에 반복해 붙는 중국발 소리
+explain: 중국 틱톡의 병맛 애니에서 '누가 감히 상상하겠어'라는 뜻의 말을 되풀이하는 소리로, 2025년 7월 국내에 퍼졌다. '알고리즘에 나타나기로 마음먹음'이라며 사정을 내세워 나를 알릴 때
+  쓴다.
+meaning_en: A repeated Chinese sound for absurd twists, used in self-promo
+emotion:
+- 황당
+- 중독
+- 뇌 녹음
+use_when:
+- 공연 표가 안 팔려 밴드 동아리가 직접 춤추며 알릴 때
+- 설문 응답이 모자란 졸업 논문 학생이 사정할 때
+- 새로 연 분식집에 점심에도 손님이 한 명일 때
+- 정성껏 그린 만화를 아무도 안 봐 줄 때
+use_when_en:
+- When your band can't sell tickets and dances to promote
+- When your thesis survey is short on responses
+- When a new snack bar has one customer at lunch
+- When nobody reads the comic you worked so hard on
+avoid:
+- 원본 음원 무단 사용
+- 뇌 녹는 자극 영상 길게
+avoid_en:
+- Using the original track without permission
+- Long stretches of brain-melting, overstimulating video
+swap:
+  keep:
+  - '''쉐이칸샹'' 반복 음원'
+  - '''~해서 알고리즘에 나타나기로 마음먹음'' 문장'
+  change:
+  - 앞 사정(매장이 한산해서, 최애가 몰라줘서)
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: '''○○해서 알고리즘에 나타나기로 마음먹음''을 첫 화면에 크게 띄우고, 다음 박부터 춤추는 컷을 붙인다.'
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-07
+risk:
+  level: high
+  note: 음원과 원본 영상은 중국 틱톡 저작물이에요. 소리는 그대로 쓰지 말고 문장 구조만 따라 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 차시아(유튜버)
+  works:
+  - 중국 틱톡 병맛 애니
+  situations:
+  - 황당
+  - 반전
+  - 병맛
+  - 알고리즘
+  - 홍보
+  - 간절
+  see:
+  - 애니 캐릭터
+  - 춤
+  topic:
+  - 중국 밈
+  - 노래
+  - 애니·만화
+  from:
+  - 틱톡
+  find:
+  - 중국 병맛 애니
+  - 알고리즘에 뜨고 싶음
+  - 황당 전개 노래
+  - 중독성 음원
+  - 춤추며 외치는 영상
+  - 누가 감히 상상
+  - 관심 받고 싶을 때
+variants:
+- text: 우리 매장이 너무 한산해서 알고리즘에 나타나기로 마음먹음
+  note: '고구마팜 2025 총결산: 사정 앞에 붙이는 변형'
+  src: https://gogumafarm.kr/2025%eb%85%84%ec%97%94-%ec%95%84%ec%a3%bc-%eb%a7%8e%ec%9d%80-%eb%b0%88%ec%9d%b4-%ec%9e%87%ec%97%87%ec%8a%a8-%ec%98%ac%ed%95%b4%eb%a5%bc-%eb%92%a4%ed%9d%94%eb%93%a0-%eb%b0%88-%ec%b4%9d/
+  text_en: Our store was so empty we decided to show up in the algorithm
+  note_en: 'Gogumafarm 2025 wrap-up: variant putting your reason first'
+- text: 쉐이칸샹 쉐이칸샹 이 미모가 말이 돼?
+  note: 뉴스레터 트렌드어워드 416호에 실린 예
+  src: https://maily.so/trendaword/posts/10z36nklzlw
+  best: true
+  text_en: 쉐이칸샹 쉐이칸샹 (who'd have thought) — how is this beauty even real?
+  note_en: Usage example from newsletter Trend A Word no. 416

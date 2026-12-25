@@ -1,0 +1,11 @@
+# Cloudflare Pages 설정. 사이트에서 받은 '넣어 달라고 하기'와 찾은 말(functions/)을 이 D1 데이터베이스에 남긴다. 표는 functions/schema.sql
+# 다른 곳에 따로 올리려면 name 과 database_id 를 자기 것으로 바꾸거나 이 파일을 지운다(그러면 부탁 단추가 깃허브로 이어진다).
+name = "yeomimda"
+pages_build_output_dir = "site"
+compatibility_date = "2026-12-20"
+
+[env.production]
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "yeomimda"
+database_id = "2099b48f-cc1f-4ccd-85d2-6c4299909483"

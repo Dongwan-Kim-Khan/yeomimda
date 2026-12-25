@@ -1,0 +1,121 @@
+id: cowabunga
+name:
+  ko: 코와붕가 (Cowabunga)
+  en: Cowabunga!
+aliases:
+- Cowabunga
+- 카와붕가
+kind: line
+origin:
+  region: global
+  source: 1950년대 미국 어린이 TV 프로그램 하우디 두디(Howdy Doody)에서 퍼진 감탄사 → 닌자 거북이(마이키)가 대표 캐릭터
+  year: 1950
+  who: 닌자 거북이 마이키 등
+  line: Cowabunga
+  look: 외침 한 마디. 피자 먹거나 기합 넣는 장면, 파도타기 장면에 어울린다.
+  verified: web
+  src: https://namu.wiki/w/%EC%BD%94%EC%99%80%EB%B6%95%EA%B0%80
+  src2: https://m.blog.naver.com/1726sy/220105889350
+fetch:
+  query:
+  - 코와붕가 뜻
+  - Cowabunga 닌자 거북이
+  urls: []
+  local: null
+meaning: 신나거나 놀라운 순간에 외치는 감탄사
+explain: 1950년대 미국 어린이 TV 프로그램 〈하우디 두디〉에서 퍼진 말이다. 서퍼들이 파도를 타며 외쳤고 〈닌자 거북이〉의 마이키가 즐겨 써 더 유명해졌다. 우리말 '앗싸'처럼 흥이 터지거나
+  기합을 넣고 뛰어들 때 쓴다.
+meaning_en: A shout of excitement popularised by Howdy Doody, surfers and the Ninja Turtles.
+emotion:
+- 신남
+- 환호
+- 흥분
+use_when:
+- 마지막 시험지를 내고 강의실 문을 박차고 나올 때
+- 워터파크에서 제일 높은 미끄럼틀을 타고 내려갈 때
+- 갓 배달 온 피자 상자를 열 때
+- 합격 문자를 확인하고 침대로 몸을 날릴 때
+use_when_en:
+- When you burst out after handing in your last exam
+- When you launch down the tallest water slide
+- When you open the freshly delivered pizza box
+- When you see you passed and dive onto the bed
+avoid:
+- 욕설 섞인 AVGN 변형 사용
+avoid_en:
+- Using the AVGN version that includes swearing
+swap:
+  keep:
+  - '"Cowabunga / 코와붕가"라는 외침'
+  - 신나는 톤
+  change:
+  - 외치는 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 뛰어들거나 문을 여는 동작 직전에 멈췄다가 외침 글자를 크게 띄우며 다음 컷으로 넘긴다.
+  example:
+    situation: 종강 첫날 아침 창문 열고
+    text: 코와붕가!
+    situation_en: Opening the window on the first morning of break
+    text_en: Cowabunga!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 닌자 거북이 캐릭터와 애니메이션 장면은 권리자가 따로 있어요. 말소리만 쓰는 건 비교적 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 마이키
+  works:
+  - 닌자 거북이
+  - 하우디 두디
+  situations:
+  - 신남
+  - 파도타기
+  - 피자
+  - 환호
+  - 기합
+  see:
+  - 거북이
+  - 피자
+  - 파도
+  - 서핑
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 영어권 밈
+  from:
+  - 닌자 거북이
+  - 닌자터틀
+  find:
+  - 신나서 외치는 소리
+  - 닌자 거북이 외침
+  - 파도 탈 때 소리
+  - 피자 먹는 거북이
+  - 서퍼 외침
+  - 신나는 감탄사
+  - 만화 주인공 기합
+  - 카와붕가
+variants:
+- text: 코와붕가!
+  note: '디시 S&P500 미니갤 글 제목: 신나서 외치는 말'
+  src: https://gall.dcinside.com/mini/board/view/?id=snp500&no=1705150
+  best: true
+  text_en: 코와붕가! (Cowabunga!)
+  note_en: 'DC S&P500 mini gallery title: shouted in excitement'
+- text: 코와붕가? 코와 …(욕설 개그)
+  note: AVGN이 닌자거북이 리뷰마다 하던 말(욕설이 섞여 있음)
+  src: https://namu.wiki/w/%EC%BD%94%EC%99%80%EB%B6%95%EA%B0%80
+  use: false

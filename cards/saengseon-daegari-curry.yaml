@@ -1,0 +1,114 @@
+id: saengseon-daegari-curry
+name:
+  ko: 생선 대가리 카레
+  en: Fish head curry (Lee Seung-yoon's legendary stare)
+aliases:
+- 전설의 눈빛
+- 이승윤 전설의 눈빛
+- 나는 자연인이다 생선 대가리 카레
+- 생선대가리 카레 짤
+kind: scene
+origin:
+  region: kr
+  source: MBN 〈나는 자연인이다〉 1회
+  year: 2012
+  who: 이승윤
+  line: 맛이 오묘하네요
+  look: 산속에서 생선 머리를 넣은 카레를 한 입 먹은 이승윤이 굳은 표정으로 카메라를 싸늘하게 쳐다보는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%83%9D%EC%84%A0%20%EB%8C%80%EA%B0%80%EB%A6%AC%20%EC%B9%B4%EB%A0%88
+  src2: https://m.news.nate.com/view/20260326n17686
+fetch:
+  query:
+  - 생선 대가리 카레
+  - 이승윤 전설의 눈빛
+  urls:
+  - url: https://www.youtube.com/watch?v=xKAolLDkSV0
+    start: '6:05.0'
+    end: '6:12.5'
+    note: 〈나는 자연인이다〉 1회에서 이승윤이 생선 대가리 카레를 먹고 '전설의 눈빛'을 짓는 장면
+  local: null
+meaning: 말로 표현할 수 없는 최악의 맛이나 충격을 참고 넘기는 영혼 가출 눈빛
+explain: 2012년 8월 MBN 〈나는 자연인이다〉 1회 첫 촬영에서 출연자가 대접한 생선 대가리 카레를 맛본 개그맨 이승윤이 멍하고 싸늘한 눈빛으로 카메라를 바라본 장면이다. 훗날 방송에서 하차까지
+  고민했다고 밝히며 '전설의 눈빛' 짤로 유명해졌다. 끔찍한 맛이나 황당한 상황을 애써 참을 때 쓴다.
+meaning_en: Comedian Lee Seung-yoon's hollow, thousand-yard stare after tasting fish head curry on episode 1 of
+  I Am a Natural Person; used when silently enduring something awful.
+emotion:
+- 충격
+- 체념
+- 싸늘
+- 웃픔
+use_when:
+- 기대하고 시킨 신메뉴나 야식이 상상도 못 할 맛일 때
+- 친구가 직접 해 준 요리를 차마 뱉지 못하고 억지로 삼킬 때
+- 회의에서 황당한 업무를 추가 배정받고 말문이 막혔을 때
+- 시험지를 받아 들었는데 아는 문제가 하나도 없을 때
+- 다이어트 중이라며 밍밍한 식단을 한 숟갈 먹고 현타가 올 때
+use_when_en:
+- Tasting a hyped new menu item that turns out to be terrible
+- Forcing down a friend's homemade dish because you can't spit it out
+- Being handed an absurd extra task in a meeting and losing all words
+- Flipping open an exam sheet and recognizing zero questions
+- Taking one bite of a bland diet meal and feeling reality hit
+avoid:
+- 일반인 출연자의 이름·사생활을 언급하거나 조롱하는 영상
+- 상업 광고나 공모전에 방송 장면 그대로 쓰기
+avoid_en:
+- Naming or mocking the non-celebrity guest from the episode
+- Using the broadcast footage directly in commercial ads or contests
+swap:
+  keep:
+  - 한 입 먹은 직후 정면을 싸늘하게 응시하는 정적과 눈빛
+  change:
+  - 먹고 난 음식이나 방금 겪은 충격적인 일
+edit:
+  layout: hero
+  sec: 7.5
+  audio: original
+  note: 한 입 먹는 컷(3초)과 정면 응시(2.5초)를 붙이고, 응시 순간에 배경음을 뚝 끊어 정적을 준다.
+  example:
+    situation: 처음 만들어 본 자취 찌개를 한 숟갈 먹고 말이 없어졌을 때
+    text: 맛이… 오묘하네요
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2012
+risk:
+  level: high
+  note: 방송 장면이라 저작권은 방송사에, 초상권은 출연자에게 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 이승윤
+  works:
+  - 나는 자연인이다
+  situations:
+  - 괴식
+  - 충격
+  - 인내
+  - 현타
+  - 무표정
+  see:
+  - 남자
+  - 그릇
+  - 숟가락
+  - 산속
+  - 굳은 표정
+  topic:
+  - 예능
+  - 표정 짤
+  from:
+  - 나는 자연인이다
+  find:
+  - 이승윤 멍한 눈빛 짤
+  - 카레 먹고 표정 굳는 남자
+  - 괴식 참고 먹는 밈
+  - 자연인 1회 레전드 표정
+  - 영혼 나간 눈빛

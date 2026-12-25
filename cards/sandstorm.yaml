@@ -1,0 +1,142 @@
+id: sandstorm
+name:
+  ko: 샌드스톰
+  en: Sandstorm
+aliases:
+- Darude Sandstorm
+- 다루드 샌드스톰
+- Darude-Sandstorm 댓글
+- 이 노래 이름이 뭐임
+- What song is this
+kind: sound
+origin:
+  region: global
+  source: DJ Darude - Sandstorm (1999)
+  year: 1999
+  who: Darude
+  line: null
+  look: 초록 선글라스의 Darude 뮤직비디오
+  verified: checked
+  src: https://namu.wiki/w/Sandstorm
+fetch:
+  query:
+  - Darude Sandstorm meme
+  urls:
+  - url: https://www.youtube.com/watch?v=y6120QOlsfU
+    start: '0:23.0'
+    end: '0:37.0'
+    note: 'Darude(공식) — Darude 공식 채널 ''Darude - Sandstorm''. 같은 영상의 다른 공식 업로드: erb4n8PW2qw Robbins Entertainment
+      ''Darude - Sandstorm (Official Video)''.'
+  local: null
+meaning: 도입 전자음이 그대로 강렬한 질주·등장 연출 배경
+explain: DJ Darude의 1999년 곡 〈Sandstorm〉으로, 도입 전자음이 강렬해서 질주하거나 등장하는 연출의 배경에 쓴다. 마감 직전 제출 버튼으로 달려갈 때 같은 순간에 붙인다.
+meaning_en: Its electronic intro is perfect for intense racing or dramatic entrances.
+emotion:
+- 흥분
+- 질주
+- 폭주
+use_when:
+- 속도감 있는 질주·막판 몰아치는 컷
+- 마감 10분 전 제출 버튼을 향해 질주할 때
+- 세일 마지막 날 매장에서 빠르게 쓸어 담을 때
+- 게임 마지막 라운드에서 연속 콤보로 몰아칠 때
+use_when_en:
+- Fast-paced dashes or last-minute rushes
+- When you rush to the submit button ten minutes before deadline
+- When you grab things at breakneck speed on the last sale day
+- When you chain combos in the last round of a game
+avoid:
+- 곡 원본을 길게 깔기(음원 권리)
+- 질주·몰아치는 속도감이 없는 컷에 쓰기
+- 학교·공모전 제출 영상
+avoid_en:
+- Playing the original song long (music rights)
+- Using it on a shot with no rush or driving speed
+- Videos submitted to schools or contests
+swap:
+  keep:
+  - 도입 신스 리프
+  change:
+  - 컷 대상
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 도입 신스 리프를 질주 컷의 첫 박에 맞춘다. 원음 -12~-6dB. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 노래에 저작권이 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - Darude(빌레 비르타넨)
+  - TheOddOne(LoL 프로게이머)
+  works:
+  - Sandstorm(1999)
+  - 리그 오브 레전드
+  - 한여름 밤의 음몽(사이클롭스 선배 편)
+  situations:
+  - 이 노래 뭐야
+  - 트롤링
+  - BGM
+  - 쿼드라킬
+  - 게임 하이라이트
+  - 상승 비트
+  - 드랍
+  see:
+  - 선글라스
+  - 전자음
+  topic:
+  - 노래
+  - 게임
+  - 영어권 밈
+  from:
+  - 리그오브레전드
+  - 롤
+  find:
+  - 빠른 전자음 노래
+  - 질주 장면 노래
+  - 등장할 때 노래
+  - 초록 선글라스
+  - 달려오는 BGM
+  - 90년대 전자음악
+  - 멋있게 등장
+variants:
+- text: Darude - Sandstorm과 힙합 싱크로율은 훌륭했다
+  note: 루리웹 유머 게시판 올림픽 중계 글 댓글, 경기 영상에 이 곡이 깔린 걸 두고 한 말
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/67008405
+  best: true
+  text_en: Darude - Sandstorm synced great with the hip-hop
+  note_en: Ruliweb comment on an Olympic broadcast post
+- text: Darude-Sandstorm (유튜브 'BGM 이름이 뭐냐' 질문에 무조건 답글)
+  note: 2014년 유튜브 댓글란을 점령한 트롤링
+  src: https://namu.wiki/w/Sandstorm
+  use: false
+- text: Sandrude - Dastorm / Snooprude - Weedstorm
+  note: Darude-Sandstorm을 변형한 이름들
+  src: https://namu.wiki/w/Sandstorm
+  use: false
+- text: Auto-Darude (2015 유튜브 만우절)
+  note: 모든 동영상 BGM을 Sandstorm으로 바꾸는 기능
+  src: https://namu.wiki/w/Sandstorm
+  use: false
+- text: Never Gonna Give You Up과의 매쉬업
+  note: 밈
+  src: https://namu.wiki/w/Sandstorm
+  use: false
+- text: what does the fox say 영상 제목에 Sandstorm을 일부러 다른 곡 이름으로 표기
+  note: 반대로 실제 Sandstorm이 나오는 영상에 다른 곡 이름을 적는 장난
+  src: https://namu.wiki/w/Sandstorm
+  use: false

@@ -1,0 +1,98 @@
+id: ojeo-chigo
+name:
+  ko: 오저치고
+  en: Ojeochigo (Chicken tonight?)
+aliases:
+- 오늘 저녁 치킨 고
+kind: line
+origin:
+  region: kr
+  source: 온라인 신조어 (〈전지적 참견 시점〉 퀴즈 등)
+  year: null
+  who: 불특정
+  line: 오저치고
+  look: 텍스트 줄임말 표현
+  verified: web
+  src: https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0500&key=20190512.99099004618
+  src2: https://www.joongang.co.kr/article/24100743
+fetch:
+  query:
+  - 오저치고
+  - 오늘 저녁 치킨 고
+  urls: []
+  local: null
+meaning: '''오늘 저녁 치킨 고?''를 줄여 묻는 말'
+explain: '''오늘 저녁 치킨 고(Go)?''의 앞 글자를 모은 줄임말이다. 2019년 〈전지적 참견 시점〉 방송에서 강민경이 카더가든에게 낸 신조어 퀴즈로 나왔고, ''당모치'' 같은 치킨 표현들과
+  함께 기사에도 올랐다. 친구나 동료에게 저녁 메뉴로 치킨을 제안할 때 쓴다.'
+meaning_en: Short for 'Shall we get chicken for dinner tonight?' used as a quick meal suggestion.
+emotion:
+- 반가움
+- 설렘
+- 유쾌
+use_when:
+- 금요일 오후 단톡방에 저녁 메뉴를 넌지시 던질 때
+- 시험이 끝난 직후 동기들에게 뒤풀이 치킨을 제안할 때
+- 자취하는 룸메이트에게 배달 같이 시키자고 말할 때
+- 야근이 끝날 즈음 친한 동료에게 치킨 먹고 가자고 할 때
+use_when_en:
+- When tossing out a dinner idea in a Friday group chat
+- When suggesting post-exam chicken to classmates
+- When asking a roommate to split a delivery order
+- When asking a close coworker to grab chicken after working late
+avoid:
+- 상사에게 공식 회식을 건의하는 메신저
+- 채식이나 식단 조절 중인 사람에게 억지로 권할 때
+avoid_en:
+- Suggesting a formal team dinner to a boss
+- Pushing fried chicken on someone avoiding meat or dieting
+swap:
+  keep:
+  - 네 글자 제안 억양
+  - 물음표로 끝나는 뉘앙스
+  change:
+  - 치킨 자리에 다른 음식 메뉴 넣기
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 치킨 사진이나 배달 앱 화면 위에 짧게 얹고 답장 효과음으로 받으면 리듬이 산다.
+  example:
+    situation: 시험 끝나고 단톡방에 치킨 먹자고 톡 보낼 때
+    text: 드디어 종강인데 오저치고?
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 일상에서 쓰는 줄임말이라 따로 저작권 문제가 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 저녁 제안
+  - 배달 주문
+  - 약속 잡기
+  - 메뉴 고민
+  see:
+  - 카톡 화면
+  - 메뉴 자막
+  topic:
+  - 줄임말·신조어
+  - 음식
+  - 친구
+  from:
+  - 인터넷 신조어
+  find:
+  - 오늘 저녁 치킨 줄임말
+  - 치킨 먹자 줄임말
+  - 전참시 강민경 신조어 퀴즈
+  - 당모치 오저치고

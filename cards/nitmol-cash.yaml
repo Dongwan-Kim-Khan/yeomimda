@@ -1,0 +1,134 @@
+id: nitmol-cash
+name:
+  ko: 닛몰캐쉬 (중국 감성 틱톡 패러디)
+  en: null
+aliases:
+- ~하면 안 되는 이유;;
+- 디엠보이
+- 닛몰캐쉬가 사람 여럿 망쳤다
+- 중국 감성 틱톡
+- 중국 감성 패러디
+- 영웅의 조건
+- 닛몰캐쉬 중국 감성
+kind: format
+origin:
+  region: kr
+  source: 유튜버 닛몰캐쉬의 중국 감성 틱톡 패러디 시리즈(제목 '~하면 안 되는 이유;;')
+  note: 2026-09-28 데이트 폭력 폭로·언행 논란 뒤 콘텐츠 삭제·잠적.
+  year: 2026
+  who: 닛몰캐쉬
+  line: ~하면 안 되는 이유;;
+  look: '촬영지는 동작아트갤러리·보라매공원으로 보임. 갑자기 독수리가 나오는 웃음 포인트. 배경음악: 향천재차오백년, Vô Tư, Bad Liar'
+  verified: checked
+  src: https://namu.wiki/w/%EB%8B%9B%EB%AA%B0%EC%BA%90%EC%89%AC
+fetch:
+  query:
+  - 닛몰캐쉬 중국 감성 틱톡
+  urls:
+  - url: https://www.youtube.com/watch?v=g_qOPErogNU
+    start: '0:16.0'
+    end: '0:20.5'
+    note: 파란 정장 인물이 길거리에서 과장된 포즈를 취하는 원작(중국 도우인) 패러디 대표 장면. 닛몰캐쉬 본인 채널 삭제로 원작 모음에서 확인. (8aULpVPdr9o는 BGM Vô Tư 음원)
+  - url: https://www.youtube.com/watch?v=8aULpVPdr9o
+    start: null
+    end: null
+    note: 나무위키 문서에 박힌 영상, 원본인지 미확인
+  local: null
+meaning: 오글거리는 중국 감성 영상을 흉내 낸 패러디
+explain: 유튜버 닛몰캐쉬가 '~하면 안 되는 이유;;'라는 제목으로 올린 상황극 시리즈다. 중국 틱톡 특유의 비장한 감성을 우스꽝스럽게 과장했고 프로게이머 구마유시도 따라 했다. 일부러 오글거리게
+  굴 때 쓴다.
+meaning_en: A parody of cheesy Chinese-style TikTok drama by YouTuber Nitmol Cash
+emotion:
+- 오글
+- 병맛
+use_when:
+- 비 오는 날 우산 없이 천천히 걸으며 비련의 주인공인 척할 때
+- 친구가 마지막 치킨 조각을 먹자 아련하게 돌아설 때
+- 공원에서 코트 자락을 날리며 괜히 먼 곳을 볼 때
+- 알바 마지막 날 앞치마를 비장하게 벗어 놓을 때
+use_when_en:
+- When you walk slowly in the rain like a tragic lead
+- When a friend eats the last chicken piece and you turn away wistfully
+- When you let your coat flap and gaze into the distance at the park
+- When you solemnly take off your apron on your last shift
+avoid:
+- 원 영상·실존 인물(논란 인물)의 이름·얼굴을 쓰기
+- 원 영상의 배경음악을 그대로 쓰기
+- 오글거림 없이 진지하게 패러디하기
+avoid_en:
+- Using the name or face of the original video's real (controversial) person
+- Using the original video's background music as is
+- Parodying it seriously with no cringe
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초. 본인이 직접 찍은 오글거리는 상황극으로 패러디만 한다(원 영상은 쓰지 않는다). 갑자기 반전이 나오는 구조를 박에 맞춘다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 본인 문제로 콘텐츠를 모두 지운 실제 인물이라 공개 영상에는 쓰지 않는 쪽이 안전해요.
+  person_issue: true
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 닛몰캐쉬
+  - 皮小浪(실제 모델이 된 틱톡 중국 본진 인물)
+  - 구마유시(LCK에서 따라 함)
+  works:
+  - 닛몰캐쉬 유튜브 중국 감성 틱톡 패러디 시리즈
+  - 영웅의 조건 시리즈
+  - 브레드 이발소·슈퍼잭 공식 채널의 패러디
+  situations:
+  - 중국 감성
+  - 오글거림
+  - 상황극
+  - 댓글 드립
+  - 따라하기
+  - 디엠
+  - 어색한 번역체
+  see:
+  - 남자
+  - 독수리
+  - 공원
+  topic:
+  - 유튜버·스트리머
+  - 코미디
+  from:
+  - 닛몰캐쉬
+  find:
+  - 중국 감성 영상
+  - 오글거리는 영상
+  - 중국 틱톡 패러디
+  - 갑자기 독수리
+  - 하면 안 되는 이유
+  - 중국 느낌 영상
+  - 세레머니 따라함
+  - 디엠보이
+variants:
+- text: 닛몰캐쉬가 인스타에 독을 풀었다
+  note: 같은 배경음악을 쓴 다른 패러디 영상 댓글에 쓰는 형식 드립
+  src: https://namu.wiki/w/%EB%8B%9B%EB%AA%B0%EC%BA%90%EC%89%AC
+  best: true
+  text_en: 닛몰캐쉬 has poisoned Instagram
+  note_en: Stock joke in comments on other parodies using the same BGM
+- text: 닛몰캐쉬는 전 국민에게 사과해야 한다
+  note: 같은 형식 댓글 드립
+  src: https://namu.wiki/w/%EB%8B%9B%EB%AA%B0%EC%BA%90%EC%89%AC
+  text_en: 닛몰캐쉬 (Nitmol Cash) must apologize to the whole nation
+  note_en: A comment joke in the same format
+- text: 친절을 무시하면 안 되는 이유;; / 섣불리 판단하면 안 되는 이유;; / 남의 일에 참견하면 안 되는 이유;;
+  note: 원본 영상 제목들 — '~하면 안 되는 이유;;' 형식
+  src: https://namu.wiki/w/%EB%8B%9B%EB%AA%B0%EC%BA%90%EC%89%AC
+  use: false

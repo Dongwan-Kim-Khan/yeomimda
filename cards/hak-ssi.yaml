@@ -1,0 +1,127 @@
+id: hak-ssi
+name:
+  ko: 학씨 (학씨 아저씨)
+  en: Hak-ssi uncle (Buh Sang-gil)
+aliases:
+- 학씨
+- 학씨 아저씨
+- 학씨단
+- 학며들다
+kind: scene
+origin:
+  region: kr
+  source: 넷플릭스 드라마 '폭싹 속았수다' 속 부상길(배우 최대훈)의 말버릇
+  year: 2025
+  who: 부상길 (최대훈)
+  line: 학씨!
+  look: 뜻대로 안 풀릴 때 상대를 위협하듯 제스처를 취하며 '학씨!'. 하나도 안 무섭고 오히려 초라해 보이는 것이 포인트.
+  verified: checked
+  src: https://letter.wepick.kr/post/1054
+  src2: https://www.wikitree.co.kr/articles/1035502
+fetch:
+  query:
+  - 학씨 아저씨 밈
+  - 폭싹 속았수다 학씨 부상길
+  - 학씨 리믹스
+  urls:
+  - url: https://www.youtube.com/watch?v=IpYHus9KOZo
+    start: '0:04.0'
+    end: '0:06.5'
+    note: 리믹스 영상이지만 0:04.0에 초록색 멜빵 셔츠 차림의 부상길(최대훈)이 외치는 장면 + 하단 자막 'hagssi, hagssi, hagssi, hagssi'.
+  - url: https://www.youtube.com/watch?v=3QcZ_TZWeY4
+    start: null
+    end: null
+    note: 드라마 '폭싹 속았수다' 부상길(최대훈) 장면 밈의 팬 편집 영상(886초). 넷플릭스 공식 클립은 못 찾음.
+  local: null
+meaning: 뜻대로 안 될 때 위협하듯 뱉는 '학씨!'
+explain: 드라마 '폭싹 속았수다'에서 배우 최대훈이 연기한 심술궂은 부상길의 말버릇이다. 겁을 주는 몸짓인데 하나도 안 무섭고 초라해 보여 오히려 인기를 끌었다. 짜증은 나는데 실제로는 아무것도
+  못 할 때 쓴다.
+meaning_en: A grumpy, harmless mock threat from a drama villain
+emotion:
+- 짜증
+- 웃김
+- 허세
+use_when:
+- 동생이 리모컨을 안 넘겨줘서 겁만 줄 때
+- 인형 뽑기 기계가 돈만 먹어 주먹을 들었다가 내릴 때
+- 게임에서 진 뒤 친구에게 괜히 으름장을 놓을 때
+- 고양이가 컵을 밀어 떨어뜨리려 해서 겁주는 척할 때
+use_when_en:
+- When you only bluff at a sibling hogging the remote
+- When you raise a fist at a claw machine that ate your money, then lower it
+- When you act tough with a friend after losing a game
+- When you fake a threat at a cat nudging your cup off the table
+avoid:
+- 배우 비하
+- 드라마 영상 길게 사용
+avoid_en:
+- Putting down the actor
+- Long use of the drama footage
+swap:
+  keep:
+  - '''학씨!'' 추임새'
+  - 위협 제스처
+  change:
+  - 상황
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 손을 번쩍 들며 '학씨!'를 직접 외치고, 상대가 쳐다보자 슬그머니 손을 내리는 데까지 한 컷으로 잇는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2025-03
+risk:
+  level: high
+  note: 넷플릭스 드라마의 영상과 음성이 원본이에요. '학씨' 자막만 쓰거나 직접 연기하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 최대훈
+  - 부상길(배역)
+  works:
+  - 폭싹 속았수다(Netflix)
+  situations:
+  - 짜증
+  - 허세
+  - 위협
+  - 악역
+  - 약올림
+  see:
+  - 아저씨
+  - 화난 얼굴
+  - 위협하는 손짓
+  topic:
+  - 드라마
+  - 말투·대사
+  - 코미디
+  from:
+  - 폭싹 속았수다
+  find:
+  - 뜻대로 안 되면 학씨
+  - 하나도 안 무서운 악역
+  - 심술궂은 아저씨
+  - 초라해 보이는 위협
+  - 위협하는 척 하는 사람
+  - 제주 드라마 악역
+  - 학씨단
+  - 쭈글거리는 악역
+variants:
+- text: 학씨 | 전방 회사를 향해 외칩니드
+  note: 회사에 대한 불만을 '학씨'로 외치는 쇼츠 제목
+  src: https://www.youtube.com/watch?v=Ly9zKgKVn-g
+  best: true
+  text_en: 학씨 (hmph!) | Shouting it toward my company
+  note_en: 'Shorts title: venting at one''s company with "hak-ssi"'
+- text: 학씨단 / 학며들다
+  note: '위픽 2025-03-24: 초라한 학씨에 학며들게 된다'
+  src: https://letter.wepick.kr/post/1054
+  use: false

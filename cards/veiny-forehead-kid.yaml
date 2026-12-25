@@ -1,0 +1,126 @@
+id: veiny-forehead-kid
+name:
+  ko: 분노 참는 학생 짤 (이마 핏줄)
+  en: Veiny Forehead Kid
+aliases:
+- Trying to Hold a Fart Next to a Cute Girl in Class
+- 핏줄 터지는 학생
+- 방귀 참는 학생
+kind: image
+origin:
+  region: global
+  source: 미국 고등학교 교실 사진 → Reddit r/funny 확산
+  year: 2013
+  who: 사진 속 학생
+  line: null
+  look: 교실 책상에 앉은 남학생이 얼굴이 시뻘게지고 이마·목의 핏줄이 잔뜩 불거지도록 이를 악문 표정.
+  verified: web
+  src: https://knowyourmeme.com/sensitive/memes/trying-to-hold-a-fart-next-to-a-cute-girl-in-class
+  src2: https://meme.com/memes/trying-to-hold-a-fart-next-to-a-cute-girl-in-class
+fetch:
+  query:
+  - veiny forehead kid meme
+  - trying to hold a fart meme
+  urls:
+  - url: https://knowyourmeme.com/sensitive/memes/trying-to-hold-a-fart-next-to-a-cute-girl-in-class
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 핏줄이 터질 만큼 뭔가를 참는 모습
+explain: 미국 고등학교 교실에서 한 학생이 장난으로 얼굴이 빨개지게 힘준 사진이 레딧에서 퍼졌다. 처음엔 방귀를 참는다는 설명이 붙었다. 화든 웃음이든 하고 싶은 말이든 겨우 참고 있을 때 쓴다.
+meaning_en: Straining to the limit to hold something in
+emotion:
+- 참는중
+- 분노
+- 압박
+- 민망
+use_when:
+- 조용한 시험장에서 배에서 꼬르륵 소리가 나려 할 때
+- 장례식장처럼 엄숙한 자리에서 웃긴 생각이 났을 때
+- 손님이 반말로 따지는데 끝까지 웃어야 할 때
+- 친구가 스포일러를 하고 싶어 입이 근질근질할 때
+use_when_en:
+- When your stomach is about to growl in a silent exam
+- When a funny thought hits at a solemn event
+- When a rude customer talks down and you must smile
+- When a friend is dying to spoil the ending
+avoid:
+- 본인 건강·외모 비하
+- 실제 심각한 폭력 협박
+avoid_en:
+- Putting down the person's own health or looks
+- Real, serious threats of violence
+swap:
+  keep:
+  - 이마·목 핏줄 선 시뻘건 표정
+  change:
+  - 참고 있는 것 텍스트(화·팩트폭격·잔소리·웃음)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 참아야 하는 상황 컷 뒤에 사진을 천천히 키우고 떨리는 효과음을 짧게 깐다.
+  example:
+    situation: 교수님 앞에서 '그거 AI로 5분이면 되는데요' 참을 때
+    text: 참아... 내 안의 이마 핏줄...
+    situation_en: Not telling the prof 'AI does that in 5 minutes'
+    text_en: Hold it in... the vein on my forehead...
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 실존 일반인이 어릴 때 장난으로 찍은 사진이라 얼굴을 바꾸거나 쓰지 않는 쪽이 안전해요. 놀림감으로 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - Reddit r/funny
+  situations:
+  - 참는중
+  - 혈압상승
+  - 분노억제
+  - 극한인내
+  - 한마디참고있음
+  see:
+  - 학생
+  - 교실
+  - 핏줄
+  - 빨간 얼굴
+  topic:
+  - 학교
+  - 표정 짤
+  - 영어권 밈
+  find:
+  - 이마 핏줄
+  - 화 참는 학생
+  - 빨개진 얼굴
+  - 웃음 참는 학생
+  - 교실에서 참기
+  - 이 악문 표정
+  - 터질 것 같은 얼굴
+  - 혈압 오른 얼굴
+variants:
+- text: 수업 중 귀여운 옆자리 애 앞에서 방귀 참기
+  note: 해외 원본 레딧 캡션 번역
+  src: https://knowyourmeme.com/sensitive/memes/trying-to-hold-a-fart-next-to-a-cute-girl-in-class
+  best: true
+  text_en: Holding in a fart in class in front of the cute kid next to me
+  note_en: Translation of the original Reddit caption
+- text: Me resisting the urge to check my bank account balance after every single purchase
+  note: 'Know Your Meme 예시 갤러리: 이마 핏줄 학생 짤 위 글'
+  src: https://knowyourmeme.com/sensitive/memes/trying-to-hold-a-fart-next-to-a-cute-girl-in-class
+  note_en: 'Know Your Meme gallery: text over the forehead-vein student'
+- text: When you're a Cliff Racer and haven't annoyed anyone for 2 seconds
+  note: 'Know Your Meme 예시 갤러리: 게임(모로윈드) 몬스터 입장 버전'
+  src: https://knowyourmeme.com/sensitive/memes/trying-to-hold-a-fart-next-to-a-cute-girl-in-class
+  note_en: 'Know Your Meme gallery: from a game (Morrowind) monster''s view'

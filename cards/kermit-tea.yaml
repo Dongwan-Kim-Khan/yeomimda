@@ -1,0 +1,159 @@
+id: kermit-tea
+name:
+  ko: 차 마시는 커밋
+  en: But That's None of My Business
+aliases:
+- 커밋 홍차
+- Kermit Sipping Tea
+- Kermit Drinking Tea
+- But That's None of My Business
+- Kermit the Snitch
+kind: image
+origin:
+  region: global
+  source: 커밋 개구리 사진 + 밈 캡션(광고 대사 아님)
+  year: 2014
+  who: 커밋 개구리
+  line: But that's none of my business
+  look: 개구리 인형 커밋이 창가에서 홍차를 홀짝
+  verified: checked
+  src: https://knowyourmeme.com/memes/kermit-sipping-tea-but-thats-none-of-my-business
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=MpgRfxoce9k
+    start: '0:02.8'
+    end: '0:05.3'
+    note: Framestore — Lipton 'Be More Tea' 31초 광고(머펫 모스트 원티드 홍보, 2014)를 Framestore(CG 제작사) 채널이 올린 것(Lipton 공식 채널
+      아님).
+  - url: https://media.giphy.com/media/AVpE6BqnOvbzi/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Kermit The Frog Tea GIF'
+  local: null
+template:
+  url: https://i.imgflip.com/9sw43.jpg
+  page: https://imgflip.com/memetemplate/16464531/But-Thats-None-Of-My-Business
+  file: cache/_templates/kermit-tea.jpg
+  size:
+  - 600
+  - 600
+  blank: true
+  animated: false
+  boxes:
+  - name: 위 한마디
+    x: 0.04
+    y: 0.02
+    w: 0.92
+    h: 0.2
+    style: outline
+    align: center
+    valign: top
+  - name: 아래 내 알 바 아니지만
+    x: 0.04
+    y: 0.78
+    w: 0.92
+    h: 0.2
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: imgflip 인기 틀. 위·아래 2줄 캡션형.
+meaning: 할 말은 다 해 놓고 '내 알 바 아니지만'
+explain: 개구리 인형 커밋이 창가에서 홍차를 홀짝이는 사진에 'But that's none of my business'라는 캡션을 붙인 밈. 뼈 있는 말을 다 해 놓고 내 알 바 아닌 척 빠질
+  때 쓴다.
+meaning_en: Saying everything you wanted to, then adding 'but that's none of my business'.
+emotion:
+- 돌려까기
+- 능청
+use_when:
+- 뼈 있는 말을 슬쩍 던지고 빠질 때
+- 단톡방에서 뼈 있는 한마디를 던지고 모른 척할 때
+- 친구의 연애를 지켜보며 내 알 바는 아니라고 할 때
+- 팀 회의에서 날카로운 지적을 하고 조용히 커피를 마실 때
+use_when_en:
+- Dropping a pointed remark and slipping away
+- When you drop a pointed remark in the group chat and play innocent
+- When you watch a friend's love life and say it's not your business
+- When you make a sharp point in a meeting and quietly sip coffee
+avoid:
+- 옛날 밈인데 요즘 유행처럼 쓰기
+- 실제 험담을 슬쩍 던지는 용도
+- 홍차 홀짝 이미지 없이 문구만 쓰기
+avoid_en:
+- Using it as if it were a current trend
+- Using it to slip in real gossip about someone
+- Using only the phrase without the tea-sipping image
+swap:
+  keep:
+  - 홍차 홀짝
+  change:
+  - 앞 문장
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 주인공 칸에 2초. 뼈 있는 말을 슬쩍 던지는 컷 직후 홍차 홀짝 이미지를 박에 맞춰 붙인다. 소리 없음. 낡은 밈이라 사용 전 알린다.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 캐릭터에 저작권이 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 커밋 개구리(Kermit the Frog, 머펫)
+  works:
+  - The Muppets
+  - '@thatsnoneofmybusinesstho 인스타 계정(2014-06-20)'
+  situations:
+  - 할 말 다 하고 모른 척
+  - 저격
+  - 뒷담 후 발뺌
+  - 남 일 구경
+  - 비꼼
+  - 차 마시기
+  see:
+  - 개구리
+  - 동물
+  - 차
+  - 인형
+  - 창가
+  topic:
+  - 동물
+  - 캐릭터
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 머펫쇼
+  - 세서미 스트리트
+  find:
+  - 차 마시는 개구리
+  - 홍차 마시는 인형
+  - 내 알 바 아니지만
+  - 할 말 다 하고 차 마시기
+  - 모른 척 차 홀짝
+  - 남 일 구경하는 개구리
+  - 초록 개구리 인형
+  - 팩폭 후 여유
+variants:
+- text: YOU CAN'T REMEMBER YOUR EMAIL PASSWORD, BUT YOU EXPECT ME TO REMEMBER YOUR BIRTHDAY
+  note: imgflip But That's None Of My Business 인기 짤 글자
+  src: https://imgflip.com/meme/But-Thats-None-Of-My-Business
+  best: true
+  note_en: imgflip But That's None Of My Business top meme text
+- text: …but that's none of my business
+  note: 모욕이나 무례한 말 뒤에 붙이는 끝말이 원형. 2014-06-17 인스타 게시물이 가장 이른 예
+  src: https://knowyourmeme.com/memes/kermit-sipping-tea-but-thats-none-of-my-business
+  use: false
+- text: I drink the spooky memes
+  note: imgflip 게시물 제목(핼러윈 시즌)
+  src: https://imgflip.com/meme/But-Thats-None-Of-My-Business
+  note_en: imgflip post title (Halloween season)

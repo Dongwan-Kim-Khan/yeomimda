@@ -1,0 +1,107 @@
+id: sul-hanjan
+name:
+  ko: 술 한잔 마셨습니다
+  en: I had a drink... (Um Bok Dong post)
+aliases:
+- 엄복동 취중진담
+- 영화가 잘 안 되도 좋습니다
+- 엄복동 하나만 기억해주세요
+kind: line
+origin:
+  region: kr
+  source: 배우 비(정지훈) 인스타그램 게시물 (영화 〈자전차왕 엄복동〉 개봉 전)
+  year: 2019
+  who: 비(정지훈)
+  line: 술 한잔 마셨습니다... 영화가 잘 안 되도 좋습니다. 하지만 엄복동 하나만 기억해주세요.
+  look: 영화 포스터와 함께 진지하게 올라왔다가 곧 수정된 취중 심경 SNS 글 캡처
+  verified: web
+  src: https://namu.wiki/w/%EC%9E%90%EC%A0%84%EC%B0%A8%EC%99%95%20%EC%97%84%EB%B3%B5%EB%8F%99
+  src2: https://www.wikitree.co.kr/articles/406478
+fetch:
+  query:
+  - 술 한잔 마셨습니다 엄복동
+  - 비 엄복동 인스타 원문
+  urls: []
+  local: null
+meaning: 결과가 별로일 걸 직감하면서도 진심만 알아 달라는 호소
+explain: 2019년 2월 25일 영화 〈자전차왕 엄복동〉 개봉을 이틀 앞두고 주연 배우 비(정지훈)가 인스타그램에 올린 취중 글이다. 곧 술 언급 등을 빼고 수정했지만 이미 퍼졌다. 결과는 아쉬워도
+  최선을 다했으니 하나만 기억해 달라고 너스레 섞어 호소할 때 쓴다.
+meaning_en: 'A deleted-and-edited tipsy Instagram plea posted by Rain before Race to Freedom: Um Bok Dong opened,
+  used to humbly ask for credit despite rough results.'
+emotion:
+- 진심
+- 민망함
+- 웃김
+- 처절함
+use_when:
+- 결과물이 썩 좋지 않은 과제를 내며 밤샌 노력만 알아 달라고 할 때
+- 요리를 망쳤는데 정성만큼은 봐 달라고 친구에게 말할 때
+- 게임에서 졌지만 자기 플레이 하나만은 기억해 달라고 어필할 때
+- 발표가 어설펐지만 열심히 준비했다는 말로 웃으며 마무리할 때
+use_when_en:
+- Turning in a shaky assignment while pleading for credit on pulling an all-nighter
+- Serving a botched dish and begging friends to appreciate the effort
+- Losing a match but asking everyone to remember one cool play you made
+- Wrapping up a clumsy presentation by humorously emphasizing your hard work
+avoid:
+- 음주 운전·알코올 의존 등 실제 술 문제를 가볍게 포장하는 영상
+- 작품·배우를 향한 근거 없는 인신공격이나 악성 조롱
+avoid_en:
+- Trivializing drunk driving or real alcohol abuse
+- Unfounded personal attacks or vicious harassment aimed at the actor
+swap:
+  keep:
+  - '''술 한잔 마셨습니다...''로 여는 취중 고백 톤'
+  - '''~은 별로일 수 있습니다. 하지만 ○○ 하나만 기억해주세요'''
+  change:
+  - 영화·엄복동 자리에 내 결과물과 포인트
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 잔잔한 피아노 음악 위에 느리게 한 줄씩 자막을 띄우면 특유의 진지한 취중진담 분위기가 살아난다.
+  example:
+    situation: 밤새 만든 PPT가 다소 어설픈데 팀원들한테 보낼 때
+    text: 술 한잔 마셨습니다... 발표 자료가 별로일 수 있습니다. 하지만 디자인 하나만 기억해주세요.
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2019
+risk:
+  level: low
+  note: 문구 패러디는 흔히 쓰이지만 배우 SNS 캡처 화면 그대로의 상업 사용은 피해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 비
+  - 엄복동
+  works:
+  - 자전차왕 엄복동
+  situations:
+  - 취중진담
+  - 결과물 변명
+  - 열심히 했다
+  - 진심 호소
+  - 패러디
+  see:
+  - SNS 캡처
+  - 영화 포스터
+  - 말줄임표 글
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 비 인스타그램
+  find:
+  - 비 취중 인스타 글
+  - 영화가 별로일 수 있습니다 밈
+  - 진심이 느껴지길 바랍니다 엄복동
+  - 열심히 했는데 망했을 때 쓰는 글

@@ -1,0 +1,146 @@
+id: old-man-yells-at-cloud
+name:
+  ko: 구름에 소리치는 노인
+  en: Old Man Yells at Cloud
+aliases:
+- Old Man Yells at Cloud
+- Grampa Simpson Cloud
+- 에이브 심슨 구름
+- 심슨 할아버지 신문
+kind: image
+origin:
+  region: global
+  source: 심슨 가족 신문 장면
+  year: 2002
+  who: 에이브 심슨
+  line: Old Man Yells at Cloud
+  look: 신문 기사 사진 속 노인이 하늘에 주먹질
+  verified: checked
+  src: https://knowyourmeme.com/editorials/whats-the-old-man-yells-at-cloud-meme-how-the-simpsons-scene-became-a-viral-meme-explained
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=tJ-LivK4-78
+    start: '0:03.5'
+    end: '0:06.0'
+    note: 심슨 S13E13 'The Old Man and the Key'(2002-03-10). 3.5~6초에 에이브 영감이 'OLD MAN YELLS AT CLOUD' 신문 기사 사진을 들고
+      있는 컷이 나옴.
+  - url: https://media.giphy.com/media/lSDFetrqeeY0rCi3Ss/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Baby Boomer Boomers GIF by MOODMAN'
+  local: null
+template:
+  url: https://i.imgflip.com/7d0abu.png
+  page: https://imgflip.com/memetemplate/445111626/Old-man-yells-at-cloud
+  file: cache/_templates/old-man-yells-at-cloud.png
+  size:
+  - 1433
+  - 1079
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: imgflip 고화질 빈 틀(원작 신문 헤드라인 OLD MAN YELLS AT CLOUD 포함)
+meaning: 혼자 세상 변화에 화내는 사람
+explain: 〈심슨 가족〉의 에이브 심슨이 신문 기사 사진 속에서 하늘에 주먹질하는 장면. 변해 가는 세상에 혼자 화내는 사람을 가리키며, 새 앱 화면에 투덜댈 때 쓴다.
+meaning_en: Someone angrily ranting alone at how the world is changing.
+emotion:
+- 꼰대
+- 분노
+use_when:
+- 요즘 것들 탓하는 나
+- 새 기술에 화내는 어른
+- 요즘 애들은 폰만 본다며 투덜대는 나를 발견했을 때
+- 새로 바뀐 앱 화면에 괜히 화가 날 때
+- 예전 버전이 낫다며 업데이트에 분통을 터뜨릴 때
+use_when_en:
+- Me blaming 'kids these days'
+- Adults raging at new tech
+- When you catch yourself grumbling that kids only look at phones
+- When you get irrationally mad at an app's redesign
+- When you rage that the old version was better after an update
+avoid:
+- 실제 노인을 조롱하는 쪽으로 쓰기
+- 신문 기사 구도(사진+헤드라인) 없이 쓰기
+- 요즘 것들 탓하는 맥락 없이 쓰기
+avoid_en:
+- Using it to mock real elderly people
+- Without the newspaper layout (photo + headline)
+- Without the 'kids these days' blame context
+swap:
+  keep:
+  - 신문 기사 구도
+  change:
+  - 제목 문구
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2초. 새 기술에 투덜대는 컷 옆에 신문 기사 구도 이미지를 박에 맞춰 올린다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 캐릭터에 저작권이 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 에이브 심슨(Abe Simpson, 호머의 아버지)
+  - Cloud Strife(FF7, 합성 변형)
+  - Shawn Handyside(합성 변형 제작자)
+  works:
+  - 심슨 가족 시즌13 13화 The Old Man and the Key(2002-03)
+  - The Tracey Ullman Show 단편(에이브 첫 등장)
+  situations:
+  - 세상 변화에 화냄
+  - 꼰대
+  - 혼자 화냄
+  - 인터넷 시대 한탄
+  - 신문 헤드라인
+  - 불평
+  see:
+  - 할아버지
+  - 구름
+  - 주먹
+  - 하늘
+  topic:
+  - 애니·만화
+  from:
+  - 심슨 가족
+  - 심슨
+  find:
+  - 하늘에 주먹질
+  - 혼자 화내는 노인
+  - 구름한테 화냄
+  - 세상 변화에 불평
+  - 투덜대는 할아버지
+  - 신문 기사 짤
+  - 세월 한탄
+  - 시대에 뒤처진 사람
+variants:
+- text: PAYROLL YELLS ABOUT TIMESHEETS
+  note: imgflip 사용자 짤, 할아버지 심슨 자리에 급여 담당자를 넣음
+  src: https://imgflip.com/i/8vtyxa
+  best: true
+  note_en: 'imgflip user: payroll clerk in Grampa Simpson''s place'
+- text: who's laughing now?
+  note: 'Know Your Meme 해설: 면허증을 받고 에이브가 창가에서 구름에 외친 대사(신문 헤드라인 sight gag의 원 장면)'
+  src: https://knowyourmeme.com/editorials/whats-the-old-man-yells-at-cloud-meme-how-the-simpsons-scene-became-a-viral-meme-explained
+  use: false
+- text: Cloud Strife 합성(구름 대신 FF7 클라우드)
+  note: 'Know Your Meme 해설: 2009-11-11 Shawn Handyside·deviantART Badonk가 만든 신문 헤드라인 합성 패러디(구름→Cloud)'
+  src: https://knowyourmeme.com/editorials/whats-the-old-man-yells-at-cloud-meme-how-the-simpsons-scene-became-a-viral-meme-explained
+  use: false
+- text: CANNONBALL JENKINS YELLS AT CLOUD
+  note: imgflip 사용자 짤, 다른 캐릭터로 바꿔 같은 문장 틀을 씀
+  src: https://imgflip.com/i/2iwkpv
+  note_en: 'imgflip user meme: same line with another character'

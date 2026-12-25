@@ -1,0 +1,127 @@
+id: gta-cj-korea-ai
+name:
+  ko: GTA 한국판 (CJ의 한국 생활 AI 이미지)
+  en: GTA CJ in Korea (AI image meme)
+aliases:
+- 한국에 이민 온 CJ
+- My life in Korea be like
+- CJ 한국 생활
+- GTA CJ 일상 밈
+- MISSION PASSED 자막
+kind: format
+origin:
+  region: kr
+  source: 2026-11 GTA 6 출시 무렵 GTA 산 안드레아스 CJ를 일상에 세운 AI 이미지(한국은 스레드 'My life in Korea be like…')
+  year: 2026
+  who: AI 이미지 제작자·스레드/커뮤니티 이용자
+  line: My life in Korea be like…
+  look: 산 안드레아스풍 로우폴리 3D 느낌으로 흰 민소매·청바지 CJ가 편의점·버스·독서실 같은 한국 일상에 서 있는 AI 이미지. 게임식 'MISSION PASSED' 문구를 붙이기도 함.
+  verified: web
+  src: https://www.memenews.kr/memes/25
+  src2: https://bbs.ruliweb.com/community/board/300143/read/77725208
+fetch:
+  query:
+  - GTA CJ 한국 AI 밈
+  - My life in Korea be like CJ
+  urls: []
+  local: null
+meaning: GTA 주인공이 한국에 사는 모습을 그린 AI 놀이
+explain: GTA 6가 나올 즈음인 2026년 11월, 산 안드레아스의 주인공 CJ를 편의점이나 코인노래방에 세운 AI 이미지가 퍼졌다. 게임의 미션 성공 문구를 붙이기도 한다. 흔한 한국 일상을
+  게임 임무처럼 보여 줄 때 쓴다.
+meaning_en: AI images of GTA's CJ living everyday life in Korea
+emotion:
+- 공감
+- 웃김
+- 향수
+use_when:
+- 교환학생 친구가 처음으로 분리수거에 성공했을 때
+- 점심시간 줄을 뚫고 마지막 붕어빵을 샀을 때
+- 알바 첫 출근에 바코드 찍기를 무사히 끝냈을 때
+- 독서실에서 하루 열 시간 공부를 채우고 나올 때
+use_when_en:
+- When an exchange student nails recycling sorting for the first time
+- When you fight the lunch line and get the last bungeoppang
+- When you survive scanning barcodes on your first shift
+- When you walk out after ten hours in the study cafe
+avoid:
+- 공식 게임 영상·캡처 그대로 사용
+- 특정 외국인·집단을 비하하는 연출
+avoid_en:
+- Using official game footage or screenshots as is
+- Staging that puts down specific foreigners or groups
+swap:
+  keep:
+  - CJ를 낯선 일상에 세우는 구도
+  - '''My life in Korea be like…'' 도입 문장'
+  change:
+  - 일상 장면(시험 공부·출퇴근 등)
+  - 미션 문구
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 편의점이나 버스에서 찍은 내 컷을 옛 게임처럼 각지게 보정하고, 일을 마치는 순간 'MISSION PASSED'를 크게 띄운다.
+  example:
+    situation: 도서관에서 밤새운 CJ
+    text: 'MISSION PASSED: 중간고사'
+    situation_en: CJ pulls a library all-nighter
+    text_en: 'MISSION PASSED: midterms'
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-11
+risk:
+  level: high
+  note: GTA와 CJ 캐릭터의 저작권은 락스타 게임즈에 있어요. 게임 공식 화면은 쓰지 말고 닮은 느낌의 이미지를 직접 만드세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - CJ(칼 존슨)
+  works:
+  - GTA 산 안드레아스
+  - GTA 6
+  situations:
+  - AI 이미지
+  - 게임 패러디
+  - 한국 생활
+  - 일상
+  - 미션
+  see:
+  - 게임 캐릭터
+  - 편의점
+  - 버스
+  - 민소매
+  topic:
+  - 게임
+  - AI·기술
+  - 인터넷 문화
+  from:
+  - GTA
+  - GTA 산 안드레아스
+  find:
+  - 한국에 온 게임 캐릭터
+  - 미션 성공 화면
+  - 한국 생활 공감 이미지
+  - 게임 주인공 한국 일상
+  - 로우폴리 3D 이미지
+  - 편의점 서 있는 캐릭터
+  - 한국 생활 AI 이미지
+  - 독서실 게임 캐릭터
+variants:
+- text: MISSION PASSED
+  note: '밈뉴스: 게임 문구를 붙이는 쓰임'
+  src: https://www.memenews.kr/memes/25
+  note_en: 'Meme News: used by adding game phrases'
+- text: GTA) 한국에 이민 온 CJ (AI)
+  note: 루리웹 유머 게시판 게시글 제목
+  src: https://bbs.ruliweb.com/community/board/300143/read/77725208
+  best: true
+  text_en: GTA) CJ, who immigrated to Korea (AI)
+  note_en: Ruliweb humor board post title

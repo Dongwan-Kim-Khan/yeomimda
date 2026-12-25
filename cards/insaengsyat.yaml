@@ -1,0 +1,119 @@
+id: insaengsyat
+name:
+  ko: 인생샷
+  en: Once-in-a-lifetime shot
+aliases:
+- 인생 숏
+- 인생 샷
+kind: line
+origin:
+  region: kr
+  source: 2010년대 중후반 SNS 확산과 함께 유행한 말
+  year: null
+  who: null
+  line: 인생샷
+  look: 자막 한 줄 + 잘 나온 사진 한 장. 사진을 보여 주며 "인생샷 건졌다".
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%B8%EC%83%9D%EC%83%B7
+  src2: https://slangdunk.com/ko/w/ko/%EC%9D%B8%EC%83%9D%EC%83%B7
+fetch:
+  query:
+  - 인생샷 뜻
+  - 인생샷 건졌다
+  urls: []
+  local: null
+meaning: 인생에서 가장 잘 나온 것처럼 마음에 드는 사진
+explain: 살면서 가장 잘 나온 것처럼 마음에 드는 사진을 가리키는 말. 2010년대 중후반 SNS가 퍼지며 유행했고, 여행·친구 사진을 고르거나 '건졌다'며 사진을 자랑할 때 쓴다.
+meaning_en: '''Life shot'' — a photo you love as if it''s the best of your life.'
+emotion:
+- 뿌듯함
+- 자랑
+- 설렘
+use_when:
+- 여행·친구 사진을 고르는 컷
+- 사진 한 장을 크게 보여 주는 포인트
+- '"인생샷 스폿" 소개 영상'
+use_when_en:
+- Choosing travel or friend photos
+- Highlighting one photo full-screen
+- Videos introducing 'life shot spots'
+avoid:
+- '위험한 곳에서 찍는 사진 권장(슬랭덩크: 인생샷 촬영 중 사고 사례)'
+avoid_en:
+- Encouraging photos in dangerous places (accidents have happened)
+swap:
+  keep:
+  - '"인생샷"이라는 낱말'
+  - 잘 나온 사진 한 장
+  change:
+  - 사진 속 장소·상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: null
+  example:
+    situation: 교환 학기 마지막 날 노을 사진
+    text: 인생샷 건졌다
+    situation_en: Sunset photo on the last day of my exchange term
+    text_en: Got my 인생샷 (photo of a lifetime)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 사진 속 다른 사람 얼굴은 가리세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people: []
+  works: []
+  situations:
+  - 여행
+  - 사진
+  - SNS
+  - 포토스팟
+  - 카페
+  see:
+  - 사진
+  - 카메라
+  topic:
+  - 줄임말·신조어
+  - 여행
+  - 패션·외모
+  find:
+  - 잘 나온 사진
+  - 인생 사진
+  - 사진 건졌다
+  - 마음에 드는 사진
+  - SNS 사진 자랑
+  - 여행 사진
+  - 완벽한 사진
+variants:
+- text: 나는 걔 인생샷 찍어주는데 아무도 나처럼 나를 찍어주는 사람이 없긔
+  note: 디시 갤러리, 친구 사진만 잘 찍어 주는 찍사의 하소연
+  src: https://gall.dcinside.com/mini/board/view/?id=yeobtteog1eomma&no=427366
+  best: true
+  text_en: I take her 인생샷 (best-ever photos), but nobody takes photos of me like I do
+  note_en: DC gallery; lament of the friend who takes the photos
+- text: 인생샷 스폿
+  note: '슬랭덩크: 2019 아주경제가 호텔업계의 포토 스팟 조성을 이렇게 불러 보도했다고 정리'
+  src: https://slangdunk.com/ko/w/ko/%EC%9D%B8%EC%83%9D%EC%83%B7
+  use: false
+- text: 인생샷 건져서 올리려고 진짜 카톡인스타 다 안하고 있었는데
+  note: 디시 이별 갤러리, 헤어진 뒤 잘 나온 사진으로 프사를 바꾸려던 글
+  src: https://gall.dcinside.com/mgallery/board/view/?id=farewell&no=1014677
+  text_en: I'd stayed off KakaoTalk and Instagram to get an 인생샷 (best-ever photo) to post, but…
+  note_en: DC breakup gallery; new profile photo after a breakup
+- text: 원래 누구나 인생샷 고점 뜨면 준 연예인급 포스가 난단 말이야
+  note: 디시 갤러리 글 제목
+  src: https://gall.dcinside.com/mini/board/view/?id=vtubersnipe&no=16798487
+  text_en: Anyone at their 인생샷 (best-ever photo) peak gives off a near-celebrity aura
+  note_en: DC gallery post title

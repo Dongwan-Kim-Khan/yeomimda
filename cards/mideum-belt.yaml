@@ -1,0 +1,124 @@
+id: mideum-belt
+name:
+  ko: 믿음의 벨트
+  en: Belt of trust
+aliases:
+- 믿음의 벨트 시퀀스
+- The Belt of Faith
+- 믿는 사람 소개로 연결 연결
+kind: line
+origin:
+  region: kr
+  source: 기생충 (영화)
+  year: 2019
+  who: 연교(조여정)
+  line: 믿는 사람 소개로 연결 연결, 이게 베스트인 것 같아요. 일종의 뭐랄까... 믿음의 벨트?
+  look: null
+  verified: checked
+  src: https://www.wikitree.co.kr/articles/1003501
+  src2: https://namu.wiki/w/%EA%B8%B0%EC%83%9D%EC%B6%A9%28%EC%98%81%ED%99%94%29
+fetch:
+  query:
+  - 기생충 믿음의 벨트
+  urls:
+  - url: https://www.youtube.com/watch?v=vaPUaKj1RBg
+    start: '0:30.4'
+    end: '0:38.2'
+    note: 영화 기생충(2019)에서 연교(조여정)가 소개로 연결되는 신뢰를 말하며 '믿음의 벨트?'라고 하는 장면.
+  local: null
+meaning: 지인 소개 연결 풍자
+explain: 영화 〈기생충〉(2019)에서 연교(조여정)가 한 말 '믿는 사람 소개로 연결 연결... 믿음의 벨트?'. 지인 소개로 줄줄이 이어지는 인맥을 풍자할 때 쓴다.
+meaning_en: '''Belt of trust'' — satire of chains of acquaintances recommending each other.'
+emotion:
+- 풍자
+- 웃음
+use_when:
+- 지인 추천·인맥 장면
+- 선배 소개로 일자리가 줄줄이 연결될 때
+- 지인의 지인을 거쳐 중고 거래가 이어질 때
+- 동네 형 소개로 알바 자리를 구했을 때
+use_when_en:
+- Friend referrals or connections
+- When a senior's referral opens a chain of job leads
+- When a secondhand deal comes through a friend of a friend
+- When you land a part-time gig through a neighborhood older brother
+avoid:
+- 실제 인맥 청탁·비리를 비꼬는 쪽으로 쓰기
+- 영화 원본 장면을 길게 쓰기(저작권)
+- 말투(어조)를 바꿔 쓰기
+avoid_en:
+- Using it to jab at real favoritism or corruption among connections
+- Using the original film scene at length (copyright)
+- Changing the tone of voice
+swap:
+  keep:
+  - 어조
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 지인 추천·인맥 장면 위에 대사 그대로 얹는다. 무음.
+  example:
+    situation: 알바 자리 지인 소개로 구함
+    text: 일종의 뭐랄까... 믿음의 벨트?
+    situation_en: Got a part-time job through an acquaintance
+    text_en: Sort of, how to put it... a belt of trust?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 연교(조여정)
+  - 기정(박소담)
+  - 봉준호(감독)
+  - 정재일(음악감독)
+  works:
+  - 기생충
+  situations:
+  - 소개·인맥
+  - 신뢰
+  - 취업 추천
+  - 사기당함
+  - 믿는 사람
+  - 채용
+  - 연결
+  see:
+  - 벨트
+  topic:
+  - 영화
+  - 회사
+  - 말투·대사
+  from:
+  - 기생충
+  find:
+  - 믿는 사람 소개
+  - 소개로 연결
+  - 지인 추천 풍자
+  - 인맥 이야기
+  - 영화 대사
+  - 연결 연결
+  - 추천받은 사람
+  - 인맥 채용
+variants:
+- text: 바오는 믿음의 벨트같은 거임
+  note: '디시 블루아카이브 갤 글 제목: 게임 속 관계를 믿음의 벨트에 빗댐'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=projectmx&no=20118854
+  best: true
+  text_en: Bao is like a 믿음의 벨트 (belt of trust)
+  note_en: DC Blue Archive title; in-game ties as a belt of trust
+- text: 아임 데들리 시리어스. 믿는 사람 소개로 연결 연결. 그게 베스트인 것 같아요.
+  note: 믿음의 벨트 앞 연교 대사
+  src: https://namu.wiki/w/%EA%B8%B0%EC%83%9D%EC%B6%A9%28%EC%98%81%ED%99%94%29
+  use: false

@@ -1,0 +1,131 @@
+id: daemeori-kkakkara
+name:
+  ko: 대머리 깎아라~
+  en: null
+aliases: []
+kind: sound
+origin:
+  region: kr
+  source: 2000년대 초중고생 사이 구전 놀림 동요(원래 '군대 가면 건빵 준단다'로 이어짐)
+  year: null
+  who: null
+  line: 대머리 깎아라~ (이름 두 번 반복 + 솔라솔 미레도)
+  look: 별 화면 없음. 이름을 두 번 부르고 '대머리 깎아라~'로 끝내는 가락(동요 '산할아버지' 음)
+  verified: checked
+  src: https://namu.wiki/w/%EB%8C%80%EB%A8%B8%EB%A6%AC%20%EA%B9%8E%EC%95%84%EB%9D%BC
+fetch:
+  query:
+  - 대머리 깎아라 용궁반점 장난전화
+  - 대머리 깎아라 솔라솔 미레도
+  urls:
+  - url: https://www.youtube.com/watch?v=OgsLIaM1YyE
+    start: '3:57.0'
+    end: '4:00.5'
+    note: '''대머리깍아라~(장난전화)'' 확인. 영상 전체가 용궁반점 계열 장난전화 녹음(통화 내내 욕설이 많음 — 밈 구간만 쓸 것). 다른 길이가 필요하면 마지막 3초(3:57.5~4:00.5)가
+      밈 구간.'
+  local: null
+meaning: 친구 이름을 가락에 붙여 놀리는 어린 시절 노래
+explain: 아이들 사이에서 입으로 전해진 놀림 노래로, 이름을 부른 뒤 '대머리 깎아라~'로 끝맺는다. 동요 '산할아버지' 가락을 타며 용궁반점 장난전화 끝부분으로도 유명하다. 친한 사람을 유치하게
+  약 올리고 도망갈 때 쓴다.
+meaning_en: A childhood teasing chant sung after a friend's name.
+emotion:
+- 장난
+- 추억
+use_when:
+- 동생이 내 이름을 길게 부르고 방으로 달아날 때
+- 동창회에서 초등학교 별명이 다시 튀어나왔을 때
+- 게임에서 이기고 진 친구를 약 올릴 때
+- 부르면 꼭 대답하는 친구를 일부러 불러 놓고 장난칠 때
+use_when_en:
+- When your sibling sings your name and bolts
+- When your elementary school nickname resurfaces at a reunion
+- When you rub a win in your friend's face
+- When you call a friend just to make them answer and tease them
+avoid:
+- 실제 탈모인·외모 콤플렉스가 있는 사람에게 쓰기(놀림 노래)
+- 가락 없이 글자로만 쓰기(소리 밈)
+- 이름을 한 번만 부르기(이름 두 번 반복이 틀)
+avoid_en:
+- Using it on people with real hair loss or looks worries (it's a teasing song)
+- Text only, without the tune (it's a sound meme)
+- Saying the name only once (the pattern repeats the name twice)
+swap:
+  keep:
+  - 이름 두 번 + '대머리 깎아라~' 가락
+  change:
+  - 이름
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 이름 부르는 두 박 뒤에 끝 가락이 닿게 시작점을 맞춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 대머리를 놀리는 말이라 실제 탈모가 있는 사람에게는 쓰지 마세요. 가락만 쓰면 저작권 문제는 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박명수
+  works:
+  - 용궁반점 장난전화
+  - 무한도전 Korean Dol+i
+  situations:
+  - 놀리기
+  - 장난
+  - 낚시
+  - 도망
+  - 유치한 개그
+  - 초딩 시절
+  - 도발
+  topic:
+  - 친구
+  - 노래
+  - 말투·대사
+  - 예능
+  from:
+  - 무한도전
+  - 무도
+  - 용궁반점
+  find:
+  - 이름 부르며 놀리는 노래
+  - 어린 시절 놀림
+  - 장난전화
+  - 친구 놀리기
+  - 동요 개사
+  - 박명수 장난전화
+  - 머리 놀리는 노래
+  - 두 번 부르는 이름
+variants:
+- text: 달팽이 대머리 깎아라
+  note: 디시 달팽이갤 글 제목, 키우는 달팽이 머리가 귀엽다며 놀림
+  src: https://gall.dcinside.com/mgallery/board/view/?id=snail&no=47764
+  best: true
+  text_en: Snail, 대머리 깎아라 (shave your head bald)
+  note_en: DC Inside snail board title; teasing a pet snail's cute head
+- text: 대머리 깎아라~ 군대 가면 건빵 준단다
+  note: 원본 구전 동요(6.25 시기부터 전해진 놀림 노래), 뒷소절이 소실돼 앞만 남음
+  src: https://namu.wiki/w/%EB%8C%80%EB%A8%B8%EB%A6%AC%20%EA%B9%8E%EC%95%84%EB%9D%BC
+  use: false
+- text: xx아~ 노올자~ 대머리 깎아라~ xx님이 깎아주신대
+  note: '지역별 변형: 친구를 불러내 낚고 외치는 1990년대 전주 꼬꼬마 버전'
+  src: https://namu.wiki/w/%EB%8C%80%EB%A8%B8%EB%A6%AC%20%EA%B9%8E%EC%95%84%EB%9D%BC
+  use: false
+- text: 대머리 깎아라~ 깎는 김에 빡빡 깎아라~
+  note: 뒤에 붙는 확장 소절
+  src: https://namu.wiki/w/%EB%8C%80%EB%A8%B8%EB%A6%AC%20%EA%B9%8E%EC%95%84%EB%9D%BC
+  use: false
+- text: 파딱들 대머리 깎아라
+  note: 디시 미국주식갤 글 제목, 파란 딱지(매니저)들 놀리는 말
+  src: https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=17825303
+  text_en: Blue badges, 대머리 깎아라 (go shave your heads bald)
+  note_en: DC US stocks gallery title teasing the managers

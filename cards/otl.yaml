@@ -1,0 +1,121 @@
+id: otl
+name:
+  ko: OTL
+  en: OTL (orz kneeling despair emoticon)
+aliases:
+- orz
+- OTZ
+- 좌절 이모티콘
+kind: line
+origin:
+  region: global
+  source: 일본 인터넷 게시판(Techside·2ch)의 특수문자 이모티콘
+  year: 2002
+  who: null
+  line: OTL
+  look: O는 머리, T는 팔과 상체, L은 꿇은 다리로 보이는 엎드린 사람 모양
+  verified: web
+  src: https://namu.wiki/w/OTL
+  src2: https://knowyourmeme.com/memes/orz
+fetch:
+  query:
+  - OTL 뜻
+  - orz 유래
+  urls: []
+  local: null
+meaning: 무릎 꿇고 엎드려 좌절하는 사람 모양 글자 그림
+explain: 2002년 일본 웹사이트 Techside 게시판에서 케이블 덮개 그림 '＿|￣|○'가 엎드린 사람 같다는 반응으로 시작해 2ch 등으로 퍼졌다. 이후 입력이 쉬운 알파벳 orz, OTL이
+  나왔고 2003년 무렵 디시인사이드와 개인 블로그를 거쳐 한국에서도 크게 유행했다. 작은 실패나 허탈한 실수 끝에 붙인다.
+meaning_en: A text emoticon depicting a person kneeling face-down in defeat (O = head, T = arms/torso, L = bent
+  legs), born in Japan in 2002 and popularized in Korea soon after.
+emotion:
+- 좌절
+- 허탈함
+- 민망함
+- 웃픔
+use_when:
+- 지하철 개찰구를 뛰었는데 문이 눈앞에서 닫혔을 때
+- 과제 파일을 저장 안 하고 컴퓨터를 꺼 버렸을 때
+- 지갑을 집에 두고 계산대 줄 끝에 서 있을 때
+- 한 글자 오타 때문에 검색 결과가 하나도 안 나올 때
+use_when_en:
+- When the subway doors shut right in front of you after sprinting
+- When you shut down your PC without saving your assignment
+- When you realize your wallet is at home while standing at the register
+- When a single typo returns zero search results
+avoid:
+- 실제 큰 사고나 부고처럼 무거운 소식
+- 영문 약자로 오해할 수 있는 공식 영어 문서
+avoid_en:
+- Serious tragedies, accidents, or condolences
+- Formal English documents where 'OTL' can be misread as an acronym
+swap:
+  keep:
+  - 옆에서 본 엎드린 사람 모양 그대로
+  change:
+  - 좌절하게 만든 일상 속 실수 한 줄
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 옛날 감성을 살릴 때는 큼직한 고딕체로 문장 끝에 'OTL'만 붙이거나 살짝 고개 숙이는 효과음과 짝지으면 좋다.
+  example:
+    situation: 다 쓴 보고서 창을 저장 없이 닫아 버렸을 때
+    text: 방금 컨트롤 S 안 눌렀다 OTL
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 알파벳 세 글자라 자유롭게 쓸 수 있지만, 영어권에선 다른 뜻(Out To Lunch)으로 읽힐 때가 있어 문맥을 같이 두면 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 좌절
+  - 실수
+  - 허탈
+  - 옛 인터넷
+  see:
+  - 엎드린 사람
+  - 무릎 꿇음
+  - 텍스트 그림
+  - 글자 이모티콘
+  topic:
+  - 일본 밈
+  - 인터넷 문화
+  - 스마트폰·메신저
+  from:
+  - 2ch
+  - 디시인사이드
+  find:
+  - 엎드린 사람 알파벳 이모티콘
+  - orz OTL 차이
+  - 좌절할 때 쓰는 세 글자
+  - 옛날 블로그 좌절 표시
+  - OTZ 뜻
+variants:
+- text: orz
+  note: 일본과 영어권에서 더 흔히 쓰이는 소문자 표기
+  src: https://knowyourmeme.com/memes/orz
+  text_en: orz
+  note_en: Lowercase form more common in Japan and English-speaking forums
+- text: OTZ
+  note: 굽힌 다리 모양을 Z로 바꾼 변형 표기
+  src: https://namu.wiki/w/OTL
+  text_en: OTZ
+  note_en: Variant using Z for the bent legs
+- text: 좌절금지
+  note: 디시인사이드에서 엎드린 이미지와 함께 퍼진 문구
+  src: https://knowyourmeme.com/memes/orz
+  text_en: No Despair (Jwajeolgeumji)
+  note_en: Caption paired with kneeling image macros on DC Inside

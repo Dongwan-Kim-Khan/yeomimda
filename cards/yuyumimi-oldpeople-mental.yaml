@@ -1,0 +1,131 @@
+id: yuyumimi-oldpeople-mental
+name:
+  ko: 옛날 사람들은 완전히 멘탈이 나가버렸습니다
+  en: null
+aliases:
+- 유유미미
+- ~ 사람들은 완전히 멘탈이 나가버렸습니다
+- 그래서 똑똑한 장인들이 기발한 생각을 했는데요
+- 옛날 사람들은 멘탈이 나가버렸습니다
+- ~는 멘탈이 완전히 나가버렸습니다
+- 멘탈 나가버렸습니다 밈
+- 유유미미 포맷
+kind: format
+origin:
+  region: kr
+  source: 애니메이션으로 기술·발명·건축사를 소개하는 숏폼 유튜버 유유미미 (타입캐스트 TTS 필재). 돛의 원리 쇼츠에서 시작
+  year: 2026
+  who: 유유미미
+  line: 옛날 사람들은 완전히 멘탈이 나가버렸습니다.
+  look: '타입캐스트 TTS ''필재'' 목소리 + 애니메이션 영상. 구조: ''○○ 사람들은 완전히 멘탈이 나가버렸습니다'' → 당시 기술적 한계 설명 → ''~했죠'' → ''그래서 똑똑한 장인들이
+    기발한 생각을 했는데요'' → ''그런데 진짜 문제는 여기서부터였습니다''.'
+  verified: checked
+  src: https://namu.wiki/w/%EC%9C%A0%EC%9C%A0%EB%AF%B8%EB%AF%B8
+  src2: null
+fetch:
+  query:
+  - 옛날 사람들은 완전히 멘탈이 나가버렸습니다 유유미미
+  urls:
+  - url: https://www.youtube.com/watch?v=1RQh71s5-6c
+    start: '0:00.1'
+    end: '0:03.9'
+    note: 유유미미(공식) — 본인 채널 쇼츠 '바닷물로 소금을 만드는 충격적인 방법'(2025-12-25). 0:00~0:04에 자막 '옛날 사람들은 완전히 멘탈이 나가 버렸습니다.'가 뜸.
+  local: null
+meaning: 쇼츠 해설 말투와 전개를 흉내 내는 놀이
+explain: 기술의 역사를 소개하는 유튜버 유유미미는 영상마다 '○○ 사람들은 완전히 멘탈이 나가버렸습니다'로 시작한다. 2026년 초 댓글에서 밈이 됐다. 사소한 일을 거창한 역사 해설처럼 포장할
+  때 쓴다.
+meaning_en: Mimicking a shorts narrator's epic story format
+emotion:
+- 호들갑
+- 어그로
+- 병맛
+use_when:
+- 세탁기 돌리는 법을 인류의 위대한 도전처럼 설명할 때
+- 학식 줄 서는 요령을 다큐처럼 읊어 줄 때
+- 친구 이별 얘기를 고대 문명 해설처럼 정리할 때
+- 충전기 선 꼬임을 푼 일을 발명사처럼 자랑할 때
+use_when_en:
+- When you narrate laundry as humanity's great challenge
+- When cafeteria queue tips become a documentary
+- When a friend's breakup is told like ancient history
+- When untangling a cable is told as a great invention
+avoid:
+- 원본 채널 영상을 그대로 쓰기
+- 거짓 정보를 사실처럼 해설하기
+- 첫 문장+문제→기발한 생각→진짜 문제 구조를 건너뛰기
+avoid_en:
+- Using the original channel's videos as is (theft/false-content warning)
+- Narrating false information as if it were fact
+- 'Skipping the structure: opener + problem → clever idea → real problem'
+swap:
+  keep:
+  - 첫 문장 + 문제→기발한 생각→진짜 문제 구조
+  - TTS 해설 톤
+  change:
+  - '''○○ 사람들''과 소재'
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초. 첫 문장을 먼저 띄운 뒤 '기발한 생각 → 진짜 문제' 순서로 박에 맞춰 컷을 넘기는 패러디. 구조·말투만 쓰고 원 영상은 쓰지 않는다. TTS 해설 톤.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 구조와 말투만 패러디하고 영상은 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 유유미미(유튜버)
+  works:
+  - 유유미미 쇼츠
+  - 타입캐스트 TTS 필재
+  situations:
+  - 옛날
+  - 기술 발전
+  - 쇼츠 댓글
+  - TTS 나레이션
+  - 포맷 패러디
+  - 발명
+  - 역사
+  - 답글 릴레이
+  see:
+  - 애니메이션
+  topic:
+  - 유튜버·스트리머
+  - 역사
+  - 인터넷 문화
+  from:
+  - 유튜브 쇼츠
+  find:
+  - 옛날 사람들 멘탈
+  - 쇼츠 도입 멘트
+  - 어그로 문장
+  - 합성 음성 해설
+  - 애니 쇼츠 말투
+  - 완전히 멘탈 나감
+  - 정해진 전개
+  - 쇼츠 밈 문장
+variants:
+- text: OO는 멘탈이 완전히 나가버렸습니다.
+  note: 다른 숏폼 댓글에 영상 속 대상으로 OO를 바꿔 달고, 대댓글로 이어 받는 릴레이 패러디
+  src: https://namu.wiki/w/유유미미
+  use: false
+- text: 완전히 나가버린 멘탈은 옛날에는 사람이었습니다.
+  note: 유유미미 채널 댓글에 올라온 변형
+  src: https://namu.wiki/w/유유미미
+  best: true
+  text_en: The mind that was completely lost used to be a person back in the day.
+  note_en: Variant from the Yuyumimi channel's comments
+- text: 그런데 진짜 문제는 여기서부터였습니다. / 바로 그 순간 또 다른 장인이 천재적인 아이디어를 냈습니다.
+  note: 영상 대본 틀에서 반복되는 전개 문장
+  src: https://namu.wiki/w/유유미미
+  use: false

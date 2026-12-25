@@ -1,0 +1,122 @@
+id: wowo-woo
+name:
+  ko: 우 투 더 영 투 더 우 (우영우 인사법)
+  en: Woo Young-woo hello
+aliases:
+- 우투더영투더우
+- 동투더그투더라미
+- 우 to the 영 to the 우
+- 우영우 인사법
+- 우영우 인사
+- 동 to the 그 to the 라미
+- 기러기 토마토 스위스 인도인 별똥별 우영우
+- 역삼역
+kind: format
+origin:
+  region: kr
+  source: 이상한 변호사 우영우 (ENA)
+  year: 2022
+  who: 동그라미(주현영)가 먼저, 우영우(박은빈)가 받아침
+  line: 우 투 더 영 투 더 우~! / 동 투 더 그 투 더 라미~!
+  look: 우영우·동그라미가 마주 보고 손동작을 맞춰 하는 인사, 마지막 '핫~!'
+  verified: checked
+  src: https://namu.wiki/w/%EC%9A%B0%EC%98%81%EC%9A%B0
+  src2: https://www.seoul.co.kr/news/newsView.php?id=20220812013018
+fetch:
+  query:
+  - 우영우 인사 짤
+  urls:
+  - url: https://www.youtube.com/watch?v=W0gMnMm7ULM
+    start: '0:10.5'
+    end: '0:16.5'
+    note: 드라마 이상한 변호사 우영우(ENA, 2022)에서 우영우(박은빈)와 동그라미(주현영)가 시그니처 인사를 나누는 장면. 자막 '우투더영투더우~!' → '동투더그투더라미~!' → '핫~!'.
+  local: null
+meaning: '''우 투 더 영 투 더 우''로 주고받는 장난 인사'
+explain: 2022년 ENA 드라마 《이상한 변호사 우영우》에서 동그라미가 영우의 이름을 늘여 부르면 영우가 동그라미 이름으로 받아친 뒤 함께 댑 동작을 한다. 연예인 챌린지로도 퍼졌으며, 친한
+  사이끼리 장난스럽게 인사할 때 쓴다.
+meaning_en: A playful call-and-response name greeting from Extraordinary Attorney Woo.
+emotion:
+- 귀여움
+use_when:
+- 강의실 앞에서 단짝과 마주쳐 이름을 늘여 부를 때
+- 알바 교대하는 동료와 둘만의 신호를 주고받을 때
+- 조카가 이름으로 인사 놀이를 하자고 조를 때
+- 회식에서 사원 둘이 이름을 바꿔 가며 건배사를 할 때
+use_when_en:
+- When you stretch out your best friend's name outside class
+- When trading a private signal with a coworker at shift change
+- When a young relative insists on a name-greeting game
+- When two coworkers turn their names into a toast
+avoid:
+- 드라마 장면 원본을 쓰기
+- 인사 동작 없이 쓰기
+- 실제 장애를 흉내 내는 쪽으로 쓰기
+avoid_en:
+- Using the original drama scene
+- Using it without the greeting moves
+- Using it to imitate a real disability
+swap:
+  keep:
+  - 동작
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 두 사람을 좌우에 놓고 이름 글자를 박마다 하나씩 띄운 뒤, 마지막 박에 함께 댑 동작으로 멈춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 드라마 장면 원본이라 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 우영우(박은빈)
+  - 동그라미(주현영)
+  - 김선태(충주시 홍보맨, 우병우 변형)
+  works:
+  - 이상한 변호사 우영우(ENA)
+  - 'PUBG: BATTLEGROUNDS ''이상한 인사'' 이모트'
+  situations:
+  - 친구 인사
+  - 장난스러운 인사
+  - 댑 포즈
+  - 진정시키기(워워)
+  - 틱톡 챌린지
+  - 둘이 맞춰 하는 인사
+  see:
+  - 손동작
+  - 인사
+  topic:
+  - 드라마
+  - 춤
+  - 말투·대사
+  from:
+  - 이상한 변호사 우영우
+  - 우영우
+  - 배틀그라운드
+  find:
+  - 우영우 인사
+  - 손동작 인사
+  - 마주 보고 인사
+  - 친구끼리 인사
+  - 핫 하는 인사
+  - 우투더영투더우
+  - 변호사 드라마 인사
+  - 장난스러운 인사
+variants:
+- text: 우 to the 병 to the 우
+  note: 충주시 홍보맨 김선태 주무관이 라이브 중 '우 to the 영 to the 우'를 해달라는 시청자 요청에 이렇게 외침
+  src: https://namu.wiki/w/%EC%9A%B0%EC%98%81%EC%9A%B0
+  best: true
+  text_en: Woo to the Byeong to the Woo
+  note_en: Shouted by Chungju city's PR officer Kim Seon-tae on a live

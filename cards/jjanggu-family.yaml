@@ -1,0 +1,117 @@
+id: jjanggu-family
+name:
+  ko: 흰둥이는 우리 가족이야
+  en: Shiro is our family
+aliases:
+- 흰둥이는 우리 가족
+- 짱구 가족이야
+- 흰둥이 가족
+kind: line
+origin:
+  region: kr
+  source: 짱구는 못말려 극장판 '폭풍을 부르는 노래하는 엉덩이 폭탄' (2009, 더빙)
+  year: 2009
+  who: 신짱구
+  line: 내가 있고, 아빠가 있고, 엄마가 있고, 짱아가 있고, 흰둥이가 있어야, 짱구 가족이야! 흰둥이는 우리 가족이라고!
+  look: null
+  verified: checked
+  src: https://www.wikitree.co.kr/articles/247129
+fetch:
+  query:
+  - 짱구 흰둥이는 우리 가족이라고
+  urls:
+  - url: https://www.youtube.com/watch?v=mYwGLbBj86A
+    start: '1:21.0'
+    end: '1:32.0'
+    note: 짱구는 못말려 극장판 '노래하는 엉덩이 폭탄' 짱구 대사 장면. 가족이 다 있어야 한다며 흰둥이도 우리 가족이라고 말함.
+  local: null
+meaning: 반려동물을 가족으로 선언
+explain: 〈짱구는 못말려〉 극장판(2009, 더빙)에서 짱구가 가족을 하나씩 꼽은 뒤 '흰둥이는 우리 가족이라고!' 하고 외치는 대사. 반려동물도 가족이라고 선언할 때 쓴다.
+meaning_en: '''Shiro is our family'' — declaring a pet part of the family.'
+emotion:
+- 감동
+use_when:
+- 반려동물 영상
+- 반려견 사진을 가족사진 맨 앞에 넣을 때
+- 집고양이가 식구 자리에 당연히 끼어 앉아 있을 때
+- 강아지 때문에 여행을 포기하며 우리 식구라고 말할 때
+use_when_en:
+- Pet videos
+- When you put your dog front and center in the family photo
+- When your cat sits among the family like it belongs
+- When you skip a trip because your dog is family
+avoid:
+- 애니 원본 장면을 길게 쓰기(저작권)
+- 반려동물을 잃은 사람 앞에서 장난으로 쓰기
+- 대사를 줄여 원형을 바꾸기
+avoid_en:
+- Using the original anime scene at length (copyright)
+- Joking with it in front of someone who lost a pet
+- Shortening the line and changing its original form
+swap:
+  keep:
+  - 대사
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 반려동물 영상에 대사를 박에 맞춰. 소리 없음.
+  example:
+    situation: 자취방 고양이 소개
+    text: 나비는 우리 가족이라고!
+    situation_en: Introducing the cat in my studio
+    text_en: Nabi is our family!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 애니메이션 장면이라 저작권이 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 신짱구
+  - 신형만(짱구 아빠, 말림 장면)
+  works:
+  - '짱구는 못말려 극장판: 폭풍을 부르는 노래하는 엉덩이 폭탄(2009)'
+  situations:
+  - 반려동물
+  - 가족
+  - 흰둥이
+  - 눈물
+  - 반려견
+  - 가족 선언
+  see:
+  - 흰둥이
+  - 강아지
+  - 짱구
+  - 가족
+  topic:
+  - 애니·만화
+  - 가족
+  - 동물
+  from:
+  - 짱구는 못말려
+  find:
+  - 흰둥이는 가족
+  - 반려견은 가족
+  - 강아지도 가족이야
+  - 가족 선언
+  - 짱구 가족 대사
+  - 감동 대사
+  - 반려동물 가족
+variants:
+- text: 흰둥이도 우리 가족이야.
+  note: 디시 롤 대회 갤러리 글 제목(짤 글)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=loleague1&no=1974553
+  best: true
+  text_en: Shiro is our family too.
+  note_en: DC LoL tournament gallery title (image post)

@@ -1,0 +1,109 @@
+id: whos-on-first
+name:
+  ko: 1루수가 누구야
+  en: Who's on First? (Korean dub)
+aliases:
+- Who's on First?
+- 후즈 온 퍼스트
+- 흥해라흥 1루수
+kind: scene
+origin:
+  region: global
+  source: 흥해라흥 픽쳐스 애니메이션(원작 애벗과 코스텔로 만담)
+  year: 2012
+  who: 흥해라흥 픽쳐스
+  line: 1루수가 누구야
+  look: 야구 선수 명단을 두고 두 사람이 똑같은 말만 되풀이하며 점점 답답해지는 애니메이션 대화
+  verified: checked
+  src: https://namu.wiki/w/1%EB%A3%A8%EC%88%98%EA%B0%80%20%EB%88%84%EA%B5%AC%EC%95%BC
+  src2: https://www.mk.co.kr/news/entertain/5159181
+fetch:
+  query:
+  - 흥해라흥 1루수가 누구야
+  - Who's on First 한국어
+  urls:
+  - url: https://www.youtube.com/watch?v=3DNaj8R4HJg
+    start: '0:44.4'
+    end: '0:48.4'
+    note: 1루수는 누구, 2루수는 뭐, 3루수는 몰라라고 처음 소개하는 장면
+  local: null
+meaning: 말이 자꾸 엇갈려 대화가 끝없이 쳇바퀴를 도는 상황
+explain: 1938년 미국 코미디 듀오 애벗과 코스텔로의 만담을 흥해라흥 픽쳐스가 2012년 한국어 애니메이션으로 옮기며 유명해졌다. 1루수 이름이 '누구', 2루수가 '뭐'인 식으로 끝없이 엇갈리는
+  대화다. 서로 동문서답하며 의사소통이 꼬일 때 쓴다.
+meaning_en: A classic comedy routine where baseball players' names sound like questions, looping endlessly in miscommunication.
+  Popularized in Korea via a 2012 animated dub.
+emotion:
+- 답답함
+- 어이없음
+- 웃김
+use_when:
+- 단톡방에서 같은 질문을 세 번째 주고받아도 결론이 안 날 때
+- 약속 장소를 설명하는데 서로 다른 출구를 말하고 있을 때
+- 파일 이름과 폴더 이름이 비슷해서 팀원과 계속 헛갈릴 때
+- 친구에게 별명을 알려 줬는데 진짜 질문으로 되물을 때
+use_when_en:
+- When a group chat repeats the same question three times with zero progress
+- When giving directions and both people are talking about different exits
+- When similar file and folder names keep confusing everyone on a team
+- When explaining a quirky nickname and the listener thinks it's a question
+avoid:
+- 긴급 안내나 정확한 전달이 필요한 공식 설명 영상
+- 원본 애니메이션 영상을 허락 없이 광고에 길게 삽입하기
+avoid_en:
+- Urgent announcements or formal instructions requiring clarity
+- Inserting long segments of the original animation into ads without permission
+swap:
+  keep:
+  - 이름과 질문이 겹쳐 도는 리듬
+  - 점점 격앙되는 티키타카
+  change:
+  - 야구 포지션 자리에 넣는 헷갈리는 대상이나 메뉴 이름
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 실제 대화가 꼬이는 구간을 2~3초 보여 준 뒤 핵심 질문 대사만 짧게 잘라 이어 붙인다.
+  example:
+    situation: 친구랑 카페 메뉴 이름 때문에 5분째 헛소리만 주고받을 때
+    text: 1루수가 누구야 수준으로 대화 꼬임
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 유튜브 애니메이션 원본 영상이라 저작권은 제작사 쪽에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 1루수가 누구야
+  situations:
+  - 동문서답
+  - 말장난
+  - 답답함
+  - 혼란
+  see:
+  - 애니메이션
+  - 야구
+  - 대화
+  topic:
+  - 코미디
+  - 영어권 밈
+  - 스포츠
+  - 말투·대사
+  - 유튜버·스트리머
+  from:
+  - 흥해라흥 픽쳐스
+  find:
+  - 야구 선수 이름 말장난 만담
+  - 2루수가 뭐 3루수가 몰라
+  - 계속 동문서답하는 애니 영상
+  - 미국 야구 만담 한국어판

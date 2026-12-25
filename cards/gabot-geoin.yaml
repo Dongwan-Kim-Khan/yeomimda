@@ -1,0 +1,116 @@
+id: gabot-geoin
+name:
+  ko: 내가 갑옷 거인이고 얘가 초대형 거인이야
+  en: I'm the Armored Titan and He's the Colossal Titan
+aliases:
+- 거밍아웃
+- 내갑얘초
+- 라이너 거밍아웃
+kind: scene
+origin:
+  region: kr
+  source: 애니 〈진격의 거인〉 2기 6화
+  year: 2017
+  who: 라이너 브라운 (성우 호소야 요시마사)
+  line: 내가 갑옷 거인이고, 이 녀석이 초대형 거인이야.
+  look: 성벽 위에 선 사람들을 멀리서 잡은 화면에 지나가듯 흘려 말하는 대사가 깔리는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%9D%BC%EC%9D%B4%EB%84%88%20%EB%B8%8C%EB%9D%BC%EC%9A%B4
+  src2: https://namu.wiki/w/%EB%82%B4%EA%B0%91%EC%96%98%EC%B4%88
+fetch:
+  query:
+  - 진격의 거인 거밍아웃
+  - 내가 갑옷 거인이고 초대형 거인
+  urls:
+  - url: https://www.youtube.com/watch?v=yGMk3j13vgk
+    start: '1:46.9'
+    end: '1:50.3'
+    note: AniplusTV — 성벽 위를 멀리서 잡은 화면에서 라이너가 담담하게 정체를 털어놓는 장면
+  local: null
+meaning: 엄청난 비밀을 별일 아닌 듯 툭 던지는 갑작스러운 고백
+explain: 애니 〈진격의 거인〉 2기 6화에서 라이너가 엘런에게 자신의 정체를 담담히 밝히는 장면이다. 국내 방영 자막은 '이 녀석이'이고 흔히 '얘가'로도 퍼졌다. 큰 반전이나 민감한 사실을 뜬금없이
+  털어놓는 '거밍아웃' 상황에서 쓴다.
+meaning_en: Reiner's shockingly casual reveal in Attack on Titan S2E6, used when someone drops a huge secret like
+  small talk.
+emotion:
+- 당황
+- 충격
+- 어이없음
+- 웃김
+use_when:
+- 친구들과 밥 먹다가 갑자기 '나 사실 퇴사했어'라고 말했을 때
+- 게임 팀 채팅에서 '사실 나 지금 부캐야' 하고 툭 던질 때
+- 연애 중인 줄 몰랐던 친구가 '우리 다음 달에 결혼해'라고 할 때
+- 조별과제 마감 전날에 아무렇지 않게 '나 아직 한 줄도 안 썼어'라고 할 때
+use_when_en:
+- When someone casually says 'oh, I actually quit my job' over dinner
+- When a teammate casually drops in chat that they're on a smurf account
+- When a friend you thought was single mentions getting married next month
+- When a groupmate calmly admits the night before the deadline they wrote nothing
+avoid:
+- 〈진격의 거인〉 스포일러를 피해야 하는 입문 추천 영상
+- 방송·광고에 애니메이션 원본 장면을 그대로 쓰기
+avoid_en:
+- Spoiler-free recommendations for Attack on Titan newcomers
+- Using the raw anime clip in commercial ads or contests
+swap:
+  keep:
+  - 지나가듯 무심하게 툭 던지는 말투
+  - '''내가 A고 얘가 B야'' 구조'
+  change:
+  - 갑옷 거인·초대형 거인 대신 털어놓는 비밀이나 역할
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 4초쯤, 원거리 구도와 덤덤한 목소리가 핵심이라 과한 효과음 없이 뚝 잘라 붙인다.
+  example:
+    situation: 수업 끝나고 나오는데 조원이 갑자기 무표정으로 던질 때
+    text: 내가 자료 조사 안 했고, 이 녀석이 PPT 안 만들었어.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션 방송 장면이라 저작권은 제작사·배급사에 있고, 큰 스포일러도 담겨 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 라이너 브라운
+  - 베르톨트 후버
+  - 엘런 예거
+  works:
+  - 진격의 거인
+  situations:
+  - 고백
+  - 반전
+  - 스포일러
+  - 폭탄선언
+  see:
+  - 성벽 위
+  - 원거리 뒷모습
+  - 붉은 깃발
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 진격의 거인
+  find:
+  - 진격거 2기 6화 정체 공개
+  - 라이너 베르톨트 뜬금없는 고백
+  - 성벽 위 반전 대사
+  - 내갑얘초
+variants:
+- text: 내갑얘초
+  note: 대사 첫 글자를 딴 줄임말
+  src: https://namu.wiki/w/%EB%82%B4%EA%B0%91%EC%96%98%EC%B4%88
+  text_en: Nae-gap-yae-cho
+  note_en: Four-syllable acronym of the Korean line

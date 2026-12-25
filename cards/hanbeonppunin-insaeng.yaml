@@ -1,0 +1,121 @@
+id: hanbeonppunin-insaeng
+name:
+  ko: 왜 한 번뿐인 인생에 뭐가 그렇게 대단해서
+  en: Why act like one life is such a big deal?
+aliases:
+- 스틸로 한 번뿐인 인생
+- 조강현 한 번뿐인 인생
+kind: scene
+origin:
+  region: kr
+  source: 조강현(스틸로) 인터넷 방송
+  year: 2026
+  who: 조강현(스틸로)
+  line: 왜 한 번뿐인 인생에 뭐가 그렇게 대단해서 뭐가 그렇게 두려워서 왜 남 눈치를 보는데
+  look: 웹캠 앞에서 스트리머 조강현이 시청자를 향해 감정 실은 말투로 밀어붙이듯 말하는 방송 화면
+  verified: checked
+  src: https://m.inven.co.kr/board/maple/5974/6499880
+  src2: https://www.fmkorea.com/10566453183
+fetch:
+  query:
+  - 왜 한 번뿐인 인생에 뭐가 그렇게 대단해서 스틸로
+  - 조강현 왜 한번뿐인 인생에
+  urls:
+  - url: https://www.youtube.com/watch?v=m2bg0isfjiA
+    start: '0:02.7'
+    end: '0:08.2'
+    note: '''왜 한 번뿐인 인생에 뭐가 그렇게 대단해서'' 클립(앞부분 욕설 없는 구간)'
+  local: null
+meaning: 남 눈치 보지 말고 하고 싶은 걸 하라며 다그치는 말
+explain: 인터넷 방송인 조강현(스틸로)의 방송 클립에서 나온 말이다. 남 눈치를 보지 말라고 진지하게 다그치다가 머리 염색, 유희왕, 게임 같은 하고 싶은 일 목록으로 이어지는 반전이 웃음을 준다.
+  망설이는 친구를 부추기거나 내 지름을 합리화할 때 쓴다.
+meaning_en: Streamer Jo Kang-hyun (Stylo) passionately telling viewers to stop worrying about others and do what
+  they want — then ending with goofy hobbies.
+emotion:
+- 열정
+- 위로
+- 과장
+- 웃김
+use_when:
+- 과감한 염색이나 새 옷을 살지 말지 한 시간째 고민하는 친구를 밀어줄 때
+- 게임에서 망설이지 말고 싸움을 걸자고 팀원을 부추길 때
+- 덕질 굿즈나 취미 장비를 지르고 스스로를 정당화할 때
+- 소개팅이나 발표 앞에서 눈치 보며 긴장하는 사람에게 기운을 줄 때
+use_when_en:
+- Pushing a friend who has debated a bold haircut or outfit for an hour
+- Egging your teammate on to take a risky fight in a game
+- Justifying buying fandom merch or hobby gear you definitely didn't need
+- Hyping up someone nervous about a presentation or a first date
+avoid:
+- 음주 운전·도박·사기 같은 진짜 위험한 행동을 부추길 때
+- 진지한 고민 상담 자리에서 무턱대고 밀어붙이기
+avoid_en:
+- Encouraging actually dangerous or reckless choices like drunk driving or gambling
+- Shrugging off a serious heart-to-heart with pushy jokes
+swap:
+  keep:
+  - 숨 쉴 틈 없이 몰아치는 다그침
+  - 거창한 시작과 소소한 취향의 반전
+  change:
+  - 뒤에 나열하는 '하고 싶은 것'(게임·취미·소비 등)
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 진지한 피아노 BGM을 깔았다가 마지막 취미·지름 항목에서 뚝 끊으면 반전이 산다.
+  example:
+    situation: 친구에게 10만 원짜리 한정판 피규어 살지 고민된다고 톡 보냈을 때
+    text: 왜 한 번뿐인 인생에 뭐가 그렇게 대단해서 그냥 사
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-04
+risk:
+  level: high
+  note: 개인 방송 영상이라 원본 클립과 음성은 방송인에게 권리가 있어요. 뒷부분 원문에는 욕설이 섞여 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 조강현
+  works: []
+  situations:
+  - 고민
+  - 눈치
+  - 동기부여
+  - 지름
+  - 합리화
+  see:
+  - 스트리머
+  - 웹캠
+  - 열변
+  topic:
+  - 유튜버·스트리머
+  - 게임
+  - 말투·대사
+  from:
+  - 조강현
+  - 스틸로
+  find:
+  - 스틸로 조강현 인생 조언 밈
+  - 남 눈치 보지 말고 하고 싶은 걸 해 짤
+  - 진지하게 시작해서 게임 하라는 명언
+  - 뭐가 그렇게 두려워서 왜 남 눈치를 보는데
+  - 충동구매 합리화 밈
+variants:
+- text: 그냥 싸워, 왜 한 번뿐인 인생에 뭐가 그렇게 대단해서
+  note: 에펨코리아 롤 게시판 글 제목
+  src: https://www.fmkorea.com/10566453183
+  text_en: Just take the fight, why act like one life is such a big deal
+  note_en: Title of an FMKorea League of Legends post
+- text: 왜 한 번뿐인 인생에 뭐가 그렇게 대단해서… (다른 게임·캐릭터 이름으로 바꿔 적기)
+  note: 디시인사이드 니케 갤러리 패러디 글
+  src: https://gall.dcinside.com/board/view/?id=projectnike&no=6354820
+  text_en: Why act like one life is such a big deal... (swapping in another game or character)
+  note_en: Parody post on a DCInside game gallery

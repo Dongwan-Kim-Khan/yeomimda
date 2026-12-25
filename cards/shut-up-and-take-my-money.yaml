@@ -1,0 +1,148 @@
+id: shut-up-and-take-my-money
+name:
+  ko: 닥치고 내 돈 가져가 (프라이)
+  en: Shut Up And Take My Money!
+aliases:
+- Take My Money
+- 내 돈 가져가
+- 프라이 지폐 짤
+kind: image
+origin:
+  region: global
+  source: 애니메이션 퓨처라마 (Futurama) 시즌 6 'Attack of the Killer App'
+  year: 2010
+  who: Philip J. Fry
+  line: Shut up and take my money!
+  look: 다급한 표정으로 손에 든 지폐 뭉치를 앞쪽으로 내미는 프라이 클로즈업.
+  verified: web
+  src: https://knowyourmeme.com/memes/shut-up-and-take-my-money
+  src2: https://imgflip.com/meme/Shut-Up-And-Take-My-Money-Fry
+fetch:
+  query:
+  - Shut up and take my money template
+  - 닥치고 내 돈 가져가 짤
+  urls:
+  - url: https://imgflip.com/meme/Shut-Up-And-Take-My-Money-Fry
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/3si4.jpg
+  page: https://imgflip.com/meme/Shut-Up-And-Take-My-Money-Fry
+  file: cache/_templates/shut-up-and-take-my-money.jpg
+  size:
+  - 500
+  - 281
+  blank: true
+  animated: false
+  boxes:
+  - name: 갖고 싶은 것
+    x: 0.04
+    y: 0.02
+    w: 0.92
+    h: 0.24
+    style: outline
+    align: center
+    valign: top
+  - name: 닥치고 내 돈 가져가
+    x: 0.04
+    y: 0.72
+    w: 0.92
+    h: 0.26
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: imgflip 표준 빈 틀.
+meaning: 당장 사겠다며 돈을 내미는 짤
+explain: 애니메이션 '퓨처라마' 2010년 방영분에서 프라이가 새 휴대폰을 사려고 지폐를 내밀며 외치는 장면이다. 설명을 더 들을 것도 없이 마음에 드는 물건이나 아이디어를 봤을 때 쓴다.
+meaning_en: Loving something so much you throw money at it
+emotion:
+- 열광
+- 구매욕
+- 감탄
+- 웃김
+use_when:
+- 양말을 알아서 짝지어 개 주는 기계 광고를 봤을 때
+- 학교 앞에 새벽까지 여는 국밥집이 생긴다는 말을 들을 때
+- 친구가 팀플 대신해 주는 서비스를 만들겠다고 할 때
+- 우리 집 고양이 얼굴 그대로 만든 쿠션을 봤을 때
+use_when_en:
+- When you see a machine that pairs your socks
+- When a late-night soup place is opening by campus
+- When a friend pitches a service that does group projects
+- When you see a cushion with your cat's exact face
+avoid: []
+swap:
+  keep:
+  - 지폐 뭉치 내미는 손과 다급한 표정
+  change:
+  - 위 칸(원하는 제품·기능 설명)
+  - 아래 칸(고정 문구 또는 한국어 변형)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 설명하는 컷이 끝나기 전에 끼어들 듯 지폐 내미는 컷을 붙이고, 글자를 화면 가득 키운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: TV 애니메이션 장면이라 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 바나나! 닥치고 내 돈을 가져가!
+  note: 디시 글 제목, 새 AI 이미지 모델에 결제하게 됐다는 글
+  src: https://gall.dcinside.com/mgallery/board/view/?id=vr&no=5228741
+  best: true
+  text_en: Banana! Shut up and take my money!
+  note_en: DC post title; ended up paying for a new AI image model
+- text: GTA 6!! SHUT UP AND TAKE MY MONEY
+  note: 'imgflip 짤: 신작 게임 발매 소식에 바로 지갑 여는 용법'
+  src: https://imgflip.com/i/akuy9x
+  note_en: 'imgflip: wallet out at once for a new game release'
+- text: here, take my money! I don't want Duolingo ads!
+  note: 'imgflip 짤: 광고 없애는 유료 결제에 바로 돈 내는 상황'
+  src: https://imgflip.com/i/b5jooz
+  note_en: 'imgflip: instantly paying to remove ads'
+- text: WHEN A NEW CUBE COMES OUT
+  note: 'imgflip 짤: 새 큐브 나오면 바로 산다는 용법'
+  src: https://imgflip.com/i/amb19h
+  note_en: 'imgflip: buying every new cube right away'
+- text: 22일? 끼얏호오오오 닥치고 어서 내돈 가져가 앤트로픽아
+  note: 디시 특이점 갤 글 제목, 새 모델 출시일 소식에 바로 결제하겠다는 반응
+  src: https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=550730
+  text_en: The 22nd? Woohoo, shut up and take my money, Anthropic
+  note_en: 'DC Singularity gallery title: reaction to a model release date'
+labels:
+  see:
+  - 지폐
+  - 돈
+  - 남자
+  - 만화 캐릭터
+  topic:
+  - 돈
+  - 쇼핑
+  - 애니·만화
+  - 영어권 밈
+  from:
+  - 퓨처라마
+  find:
+  - 돈 내미는 사람
+  - 지갑 열고 싶을 때
+  - 너무 갖고 싶다
+  - 돈 뭉치 내밀기
+  - 사고 싶은 마음
+  - 열렬한 구매 의사
+  - 다급하게 돈 줌

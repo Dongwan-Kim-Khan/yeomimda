@@ -1,0 +1,129 @@
+id: captain-picard-facepalm
+name:
+  ko: 피카드 선장 이마 짚기 (페이스팜)
+  en: Captain Picard Facepalm
+aliases:
+- Facepalm
+- 피카드 페이스팜
+- 이마 짚는 선장
+kind: image
+origin:
+  region: global
+  source: '드라마 스타트렉: 넥스트 제너레이션 시즌 3 ''Déjà Q'' (1990 방영, 2007 용어 확산)'
+  year: 2007
+  who: 장 뤽 피카드 함장 (패트릭 스튜어트 분)
+  line: null
+  look: 함장석에 앉아 한 손으로 얼굴을 완전히 가리며 깊은 한숨을 내쉬는 캡처.
+  verified: web
+  src: https://knowyourmeme.com/memes/facepalm
+  src2: https://imgflip.com/meme/Captain-Picard-Facepalm
+fetch:
+  query:
+  - Captain Picard Facepalm template
+  - 피카드 페이스팜 짤
+  urls:
+  - url: https://imgflip.com/meme/Captain-Picard-Facepalm
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/wczz.jpg
+  page: https://imgflip.com/meme/Captain-Picard-Facepalm
+  file: cache/_templates/captain-picard-facepalm.jpg
+  size:
+  - 500
+  - 324
+  blank: true
+  animated: false
+  boxes:
+  - name: 황당한 상황
+    x: 0.04
+    y: 0.02
+    w: 0.92
+    h: 0.24
+    style: outline
+    align: center
+    valign: top
+  - name: 한숨 나오는 결론
+    x: 0.04
+    y: 0.72
+    w: 0.92
+    h: 0.26
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: imgflip 표준 빈 틀.
+meaning: 어이없는 실수를 보고 얼굴을 감싸 쥐는 짤
+explain: '드라마 〈스타트렉: 넥스트 제너레이션〉 시즌 3 ''Déjà Q''(1990)에서 피카드 선장이 한 손으로 얼굴을 덮는 장면이다. 페이스팜 짤의 대표로 꼽힌다. 너무 한심하거나 황당해서
+  설명할 기운조차 없는 실수를 봤을 때 쓴다.'
+meaning_en: The classic Picard facepalm for mistakes too dumb to comment on.
+emotion:
+- 한심
+- 체념
+- 황당
+- 피곤
+use_when:
+- 세미콜론 하나 때문에 한 시간을 날린 걸 알았을 때
+- 교수님 욕을 수업 단톡방에 잘못 보낸 동기를 볼 때
+- 안경을 쓴 채 안경을 찾아 온 집을 뒤졌을 때
+- 팀원이 발표 파일 대신 게임 스크린샷을 띄웠을 때
+use_when_en:
+- When one semicolon turns out to have cost you an hour
+- When a classmate posts a rant about the professor to the class chat
+- When you searched the house for the glasses on your face
+- When a teammate projects a game screenshot instead of slides
+avoid: []
+swap:
+  keep:
+  - 손바닥으로 얼굴 덮은 정석 페이스팜 자세
+  change:
+  - 상단/하단 한 줄 한숨 문구
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 실수가 드러나는 컷 직후에 짤을 1.5초 붙이고 자막 없이 낮은 한숨 소리만 깐다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 스타트렉 TV 드라마 캡처라 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 대충 페이스팜
+  note: 루리웹 유머 게시판 '일본의 꽃미남 카페' 글의 답댓글(2020-03-07). 어이없는 사연에 이마 짚는 짤 대신 글로 반응(피카드 짤이라고 밝히지는 않음)
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/46238546
+  best: true
+  text_en: '*facepalm*'
+  note_en: Ruliweb reply (2020-03), facepalm described in words
+labels:
+  see:
+  - 대머리 아저씨
+  - 이마 짚기
+  - 우주선
+  - 한숨
+  topic:
+  - 영화
+  - 드라마
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 스타트렉
+  find:
+  - 얼굴 가리는 선장
+  - 한심해서 한숨
+  - 이마에 손 얹기
+  - 어이없는 실수 봤을 때
+  - 페이스 팜
+  - 말문이 막힐 때

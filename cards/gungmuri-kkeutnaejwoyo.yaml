@@ -1,0 +1,101 @@
+id: gungmuri-kkeutnaejwoyo
+name:
+  ko: 국물이 끝내줘요
+  en: The broth is amazing!
+aliases:
+- 생생우동 국물이 끝내줘요
+- 김현주 국물이 끝내줘요
+kind: line
+origin:
+  region: kr
+  source: 농심 생생우동 광고
+  year: 1997
+  who: 김현주
+  line: 국물이 끝내줘요
+  look: 배우 김현주가 우동 국물이 끝내준다고 감탄하는 생생우동 광고
+  verified: web
+  src: https://namu.wiki/w/%EA%B9%80%ED%98%84%EC%A3%BC
+  src2: https://www.spotvnews.co.kr/news/articleView.html?idxno=709316
+fetch:
+  query:
+  - 생생우동 김현주 국물이 끝내줘요
+  urls: []
+  local: null
+meaning: 국물이 정말 시원하고 맛있다고 크게 칭찬하는 말
+explain: 1997년 신인 배우 김현주가 출연한 농심 〈생생우동〉 광고에서 남긴 대사다. 국물을 맛보고 감탄하는 말투가 입에 잘 붙어 김현주를 단번에 알린 계기가 됐고, 훗날 본인도 예능에서 그
+  시절 기억을 꺼냈다. 추운 날 뜨거운 우동·국밥을 먹을 때나 속이 풀리는 기분을 과장해서 전할 때 쓴다.
+meaning_en: A big compliment for a broth that tastes amazingly good.
+emotion:
+- 감탄
+- 만족
+- 추억
+use_when:
+- 겨울밤 포장마차에서 어묵 국물 한 컵을 처음 마셨을 때
+- 전날 술 마신 뒤 해장국 첫 숟가락을 떴을 때
+- 비 오는 날 친구와 라면을 끓여 국물을 맛봤을 때
+- 기대 안 한 식당 국물이 생각보다 훨씬 진할 때
+use_when_en:
+- When you take the first sip of hot fish-cake broth at a winter street stall
+- When you taste the first spoonful of hangover soup the morning after drinking
+- When you cook ramen with a friend on a rainy day
+- When a random diner serves surprisingly rich broth
+avoid:
+- 국물과 전혀 상관없는 차가운 디저트 후기
+- 김현주가 나오는 옛 광고 영상을 허가 없이 브랜드 홍보에 쓰기
+avoid_en:
+- Cold dessert reviews where the broth joke falls flat
+- Reusing the old commercial clip in branded promos without permission
+swap:
+  keep:
+  - 끝내줘요라는 시원한 감탄 종결
+  - 감탄하는 억양
+  change:
+  - 국물 자리의 칭찬 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 김이 모락모락 나는 국물 클로즈업과 첫 모금 표정 직후에 자막을 크게 띄운다.
+  example:
+    situation: 밤늦게 끓인 우동 국물을 한 숟갈 떠먹고 눈을 크게 뜰 때
+    text: 국물이 끝내줘요~
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 옛 광고 장면은 농심과 광고 제작사에 권리가 있고, 글로만 쓰면 부담이 적어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김현주
+  works:
+  - 생생우동
+  situations:
+  - 먹방
+  - 식사
+  - 칭찬
+  - 겨울
+  see:
+  - 우동 그릇
+  - 웃는 얼굴
+  - 김현주
+  topic:
+  - 광고
+  - 음식
+  - 말투·대사
+  from:
+  - 생생우동
+  find:
+  - 우동 광고 유행어
+  - 김현주 우동 CF
+  - 뜨거운 국물 칭찬 밈
+  - 옛날 라면 광고 대사

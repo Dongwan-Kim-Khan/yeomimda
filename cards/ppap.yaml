@@ -1,0 +1,112 @@
+id: ppap
+name:
+  ko: PPAP
+  en: PPAP (Pen-Pineapple-Apple-Pen)
+aliases:
+- 피피에이피
+- 펜 파인애플 애플 펜
+- Pen-Pineapple-Apple-Pen
+- 피코타로 펜 춤
+kind: scene
+origin:
+  region: global
+  source: 피코타로 〈Pen-Pineapple-Apple-Pen〉 유튜브 영상
+  year: 2016
+  who: 피코타로(고사카 다이마오)
+  line: Pen-Pineapple-Apple-Pen
+  look: 노란 호피 무늬 옷과 선글라스를 쓴 남자가 흰 배경 앞에서 펜과 과일을 쥐는 시늉을 하며 춤추는 모습
+  verified: checked
+  src: https://namu.wiki/w/PPAP
+  src2: https://knowyourmeme.com/memes/pen-pineapple-apple-pen
+fetch:
+  query:
+  - PIKOTARO PPAP
+  - 피코타로 펜 파인애플 애플 펜
+  urls:
+  - url: https://www.youtube.com/watch?v=0E00Zuayv9Q
+    start: '0:25.4'
+    end: '0:32.4'
+    note: 흰 배경에서 펜과 사과를 합치는 시늉을 하는 장면
+  local: null
+meaning: 두 물건을 억지로 합쳐 새 이름으로 부르는 짧은 춤 영상
+explain: 2016년 8월 일본 코미디언 고사카 다이마오가 부캐 피코타로로 올린 1분 남짓 유튜브 영상에서 나왔다. 흰 배경에서 펜과 사과, 파인애플을 합치는 흉내를 비트에 맞춘다. 저스틴 비버가
+  SNS에 올린 뒤 해외로 번졌고, 별것 아닌 둘을 억지로 합친 조합을 웃기게 소개할 때 쓴다.
+meaning_en: A short viral Japanese dance video that mashes up two unrelated objects (pen, apple, pineapple) to deadpan
+  synth beats.
+emotion:
+- 황당
+- 중독
+- 웃김
+use_when:
+- 밥이랑 전혀 안 어울리는 반찬 둘을 섞어 비벼 먹을 때
+- 조별과제에서 서로 다른 아이디어 둘을 급히 합쳤을 때
+- 친구 두 명이 각자 쓰던 짤이나 별명을 하나로 합쳤을 때
+- 패치 뒤 이상한 아이템 조합이 갑자기 유행할 때
+- 회의에서 기존 기능 둘을 묶어 새 기획이라고 낼 때
+use_when_en:
+- When mixing two unrelated side dishes into one bowl
+- When hastily smashing two different ideas together in a group project
+- When blending two friends' nicknames or inside jokes into one
+- When a bizarre item combo suddenly dominates after a game patch
+- When pitching two existing features combined as a brand-new idea
+avoid:
+- 수익을 내는 광고나 행사 영상에 원곡·원본 장면 그대로 쓰기
+- 진지한 발표나 추모 영상
+avoid_en:
+- Using the original music or clip directly in monetized ads or event videos
+- Serious presentations or memorial videos
+swap:
+  keep:
+  - 두 손에 하나씩 쥔 시늉을 하다가 합치는 동작
+  - 짧은 리듬 끊기
+  change:
+  - 합치는 두 사물이나 개념
+edit:
+  layout: hero
+  sec: 7.0
+  audio: original
+  note: 3~5초쯤 합치는 박자에 맞춰 컷을 자르면 리듬감이 산다.
+  example:
+    situation: 야식 시켰다가 치킨이랑 마라탕을 한 그릇에 넣었을 때
+    text: 치킨 + 마라탕 = PPAP
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2016-09
+risk:
+  level: high
+  note: 음원과 영상 저작권이 원작자와 음반사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 피코타로
+  - 고사카 다이마오
+  works:
+  - Pen-Pineapple-Apple-Pen
+  situations:
+  - 조합
+  - 억지 합체
+  - 중독
+  - 과거 유행
+  see:
+  - 호피 무늬
+  - 선글라스
+  - 흰 배경
+  - 춤
+  topic:
+  - 노래
+  - 춤
+  - 일본 밈
+  from:
+  - PPAP
+  find:
+  - 호피 아저씨 펜 사과 파인애플
+  - 피코타로 춤
+  - 펜과 과일 합치는 짤
+  - 흰 배경에서 선글라스 끼고 춤추는 일본인

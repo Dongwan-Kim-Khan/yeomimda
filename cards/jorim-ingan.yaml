@@ -1,0 +1,142 @@
+id: jorim-ingan
+name:
+  ko: 너는 조려야 돼 (조림인간)
+  en: Jorim-ingan
+aliases:
+- 조림인간
+- 조림의 왕
+- 너는 조려야 돼
+- 조려야 돼
+kind: line
+origin:
+  region: kr
+  source: '흑백요리사: 요리 계급 전쟁 시즌 2 (넷플릭스)'
+  year: null
+  who: 최강록
+  line: 그냥 조림으로 자꾸 가는 거 같아요, 그쪽으로. 내 자아가 '다른 거 하지 마. 너는 조려야 돼. 너는 조려야 돼. 이번에도 조려라' 그래서 조렸죠. 그게 승부수예요.
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%ED%9D%91%EB%B0%B1%EC%9A%94%EB%A6%AC%EC%82%AC:%20%EC%9A%94%EB%A6%AC%20%EA%B3%84%EA%B8%89%20%EC%A0%84%EC%9F%81(%EC%8B%9C%EC%A6%8C%202)/%EC%96%B4%EB%A1%9D
+fetch:
+  query:
+  - 최강록 조림인간 어록
+  - 너는 조려야 돼 흑백요리사
+  urls:
+  - url: https://www.youtube.com/watch?v=1bUSJeIBhBs
+    start: null
+    end: null
+    note: Netflix Korea 넷플릭스 코리아(공식) — Netflix Korea 공식 1bUSJeIBhBs(206초 '모든 걸 조리기 위해 태어난 남자, 최강록 | 흑백요리사')는 제목으로
+      최강록 조림 캐릭터 소개 영상임을 확인(자막 없음).
+  local: null
+meaning: 뭘 해도 결국 자기 방식으로 가는 사람의 말
+explain: 넷플릭스 '흑백요리사' 시즌 2에서 최강록 셰프가 내 자아가 또 조리라고 했다고 털어놓은 말에서 나왔다. 그의 별명은 '조림인간'이다. 다른 걸 해 보려다 결국 늘 하던 것으로 돌아갈
+  때 쓴다.
+meaning_en: '''You have to braise it'': what you say when you always end up doing things your usual way.'
+emotion:
+- 담담
+- 웃김
+use_when:
+- 점심에 새 메뉴를 먹겠다더니 또 제육덮밥을 시킬 때
+- 발표 디자인을 바꾸겠다고 해 놓고 늘 쓰던 남색 틀을 열 때
+- 게임에서 새 캐릭터를 고르려다 결국 주캐로 돌아갈 때
+- 옷을 새로 사러 가서 또 검은 후드티를 들고 나올 때
+use_when_en:
+- When you promise a new lunch and order the same pork rice bowl
+- When you plan a new slide design and open the same navy template
+- When you try a new character and go back to your main
+- When you go shopping and come out with another black hoodie
+avoid:
+- 넷플릭스 예능 원본을 길게 쓰기(저작권)
+- 최강록을 조롱하는 연출
+- 담담한 말투 없이 호통치듯 쓰기
+avoid_en:
+- Long use of the original Netflix show footage (copyright)
+- Mocking Choi Kang-rok
+- Shouting it instead of using the calm tone
+swap:
+  keep:
+  - 담담하게 읊는 말투
+  change:
+  - 조려 → 내 고정 행동
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초씩 두 줄. 자기 고정 패턴을 인정하는 컷에 '너는 OO해야 돼'를 담담하게 박에 맞춰. 소리 없음.
+  example:
+    situation: 무슨 과제든 결국 엑셀로 감
+    text: 너는 엑셀이어야 돼. 너는 엑셀이어야 돼.
+    situation_en: Every assignment ends up in Excel
+    text_en: You've got to be Excel. You've got to be Excel.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 넷플릭스 예능 원본이라 장면보다 문구만 쓰는 쪽이 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 최강록
+  - 안성재
+  - 레이먼 킴
+  works:
+  - '흑백요리사: 요리 계급 전쟁 시즌 2(2화)'
+  situations:
+  - 자아
+  - 고집
+  - 한 가지만
+  - 조림
+  - 승부수
+  - 요리
+  - 루틴
+  - 정체성
+  see:
+  - 요리사
+  - 조림
+  - 냄비
+  topic:
+  - 예능
+  - 음식
+  - 말투·대사
+  from:
+  - 흑백요리사
+  find:
+  - 뭘 해도 조림
+  - 조림으로 가는 사람
+  - 자아가 말함
+  - 조림 요리사
+  - 결국 자기 방식
+  - 요리 서바이벌
+  - 조려야 돼
+variants:
+- text: '넌 조려야 돼(?) #파스타 #shorts'
+  note: 파스타 소스를 졸이는 요리 쇼츠 제목에 대사를 붙임
+  src: https://www.youtube.com/shorts/3omU5l-qzp8
+  best: true
+  text_en: '넌 조려야 돼 (You have to braise it)(?) #pasta #shorts'
+  note_en: 'Cooking Shorts title: reducing pasta sauce'
+- text: 너는 조려야 돼. 이번에도 조려라
+  note: 최강록이 '내 자아가 다른 거 하지 마' 뒤에 이어 말한 부분(2화 어록)
+  src: https://namu.wiki/w/%ED%9D%91%EB%B0%B1%EC%9A%94%EB%A6%AC%EC%82%AC:%20%EC%9A%94%EB%A6%AC%20%EA%B3%84%EA%B8%89%20%EC%A0%84%EC%9F%81(%EC%8B%9C%EC%A6%8C%202)/%EC%96%B4%EB%A1%9D
+  use: false
+- text: 거 봐, 조리기 잘했지
+  note: '2화 어록: 최강록의 말(조림 요리 뒤)'
+  src: https://namu.wiki/w/%ED%9D%91%EB%B0%B1%EC%9A%94%EB%A6%AC%EC%82%AC:%20%EC%9A%94%EB%A6%AC%20%EA%B3%84%EA%B8%89%20%EC%A0%84%EC%9F%81(%EC%8B%9C%EC%A6%8C%202)/%EC%96%B4%EB%A1%9D
+  use: false
+- text: 역시 조림의 왕이구나
+  note: '2화 어록: 안성재의 평'
+  src: https://namu.wiki/w/%ED%9D%91%EB%B0%B1%EC%9A%94%EB%A6%AC%EC%82%AC:%20%EC%9A%94%EB%A6%AC%20%EA%B3%84%EA%B8%89%20%EC%A0%84%EC%9F%81(%EC%8B%9C%EC%A6%8C%202)/%EC%96%B4%EB%A1%9D
+  use: false
+- text: 신나게 조려보자.
+  note: 댄스 팀이 최강록 밈 음원에 맞춰 춤추는 쇼츠 제목
+  src: https://www.youtube.com/shorts/eHHvUZKkYbg
+  text_en: Let's 조려보자 (braise it) with gusto.
+  note_en: 'Shorts title: a dance team dances to the chef-meme audio'

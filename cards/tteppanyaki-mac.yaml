@@ -1,0 +1,106 @@
+id: tteppanyaki-mac
+name:
+  ko: 테판야끼 on my Mac
+  en: Teppanyaki on my Mac (CORTIS lyric meme)
+aliases:
+- 코르티스 테판야끼
+- 테판야끼 온 마이 맥
+kind: line
+origin:
+  region: kr
+  source: 코르티스(CORTIS) 미니 2집 〈GREENGREEN〉 수록곡 〈YOUNGCREATORCREW〉 첫 줄
+  year: 2026
+  who: 코르티스(CORTIS)
+  line: 테판야끼 on my Mac
+  look: 뜨겁게 달아오른 노트북이나 밤샘 작업 컷에 얹는 짧은 문구
+  verified: web
+  src: https://www.harpersbazaar.co.kr/article/1905258
+  src2: https://news.sbs.co.kr/news/endPage.do?news_id=N1008629528&plink=ORI&cooper=NAVER
+fetch:
+  query:
+  - 테판야끼 on my Mac
+  - 코르티스 테판야끼
+  - YOUNGCREATORCREW 테판야끼
+  urls: []
+  local: null
+meaning: 과열된 맥북으로 작업하는 열정을 철판구이에 빗댄 말
+explain: 그룹 코르티스의 곡 〈YOUNGCREATORCREW〉 첫 줄이다. 멤버들은 맥북이 철판 같고 작업을 'cooking(요리)'이라고 부르는 데서 철판요리를 떠올렸다고 설명했다. 노트북이
+  뜨거워질 만큼 작업에 푹 빠져 있거나 밤샘할 때 쓴다.
+meaning_en: An opening line from CORTIS's 'YOUNGCREATORCREW' likening passionate work on an overheating MacBook
+  to sizzling teppanyaki.
+emotion:
+- 열정
+- 과몰입
+- 웃김
+use_when:
+- 영상 렌더링이나 빌드 돌리다 노트북 팬이 비행기 소리 낼 때
+- 마감 전날 밤새 노트북을 붙잡고 과제를 갈아 넣을 때
+- 무릎 위 맥북이 뜨거워져 손이 데일 것 같을 때
+- 곡 작업이나 코딩에 지나치게 집중한 친구를 놀릴 때
+use_when_en:
+- When your laptop fan roars like a jet engine during rendering or builds
+- When you pull an all-nighter grinding out an assignment before the deadline
+- When the MacBook on your lap gets hot enough to sear your hands
+- When teasing a friend who is way too locked into producing or coding
+avoid:
+- 원곡 음원을 길게 배경으로 깔기
+- 노트북 발열을 실제 화재·고장 안내와 섞어 쓰기
+avoid_en:
+- Playing long stretches of the original song as background audio
+- Mixing the joke into real hardware-fire or safety warnings
+swap:
+  keep:
+  - 과열된 노트북 + 요리 비유
+  change:
+  - 하는 작업(편집·코딩·과제 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 팬 소음 효과음과 함께 뜨거운 노트북 컷 위에 자막으로 짧게 띄운다.
+  example:
+    situation: 새벽 3시 편집 중 노트북 바닥이 불판처럼 뜨거워졌을 때
+    text: 테판야끼 on my Mac
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 문구는 짧게 쓰기 좋지만 원곡 음원에는 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 코르티스
+  - 건호
+  - 마틴
+  works:
+  - YOUNGCREATORCREW
+  - GREENGREEN
+  situations:
+  - 밤샘 작업
+  - 맥북 발열
+  - 영상 편집
+  - 코딩
+  see:
+  - 뜨거운 노트북
+  - 철판구이
+  topic:
+  - 노래
+  - 아이돌
+  - 말투·대사
+  - 컴퓨터·개발
+  from:
+  - 코르티스
+  - YOUNGCREATORCREW
+  find:
+  - 과열된 맥북 비유 노래 가사
+  - 코르티스 철판요리 가사
+  - 밤샘 노트북 밈
+  - 맥북 뜨거울 때 쓰는 말

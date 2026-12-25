@@ -1,0 +1,123 @@
+id: sarange-ppajinge-joe
+name:
+  ko: 사랑에 빠진 게 죄는 아니잖아!
+  en: Falling in love isn't a crime! (The World of the Married)
+aliases:
+- 사빠죄아
+- 이태오 사랑에 빠진 게 죄는 아니잖아
+- 부부의 세계 박해준 명대사
+kind: scene
+origin:
+  region: kr
+  source: 부부의 세계 (JTBC 드라마) 5화
+  year: 2020
+  who: 이태오(박해준 분)
+  line: 사랑에 빠진 게 죄는 아니잖아!
+  look: 어두운 실내에서 흰 셔츠를 입은 이태오(박해준)가 팔을 뻗으며 억울하게 소리치고, 지선우(김희애)가 바라보는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%B6%80%EB%B6%80%EC%9D%98%20%EC%84%B8%EA%B3%84
+  src2: https://enews.imbc.com/News/RetrieveNewsInfo/457406
+fetch:
+  query:
+  - 부부의 세계 사랑에 빠진 게 죄는 아니잖아
+  - 사빠죄아 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=sycCLllS9qs
+    start: '1:52.7'
+    end: '1:58.0'
+    note: 5화에서 이태오(박해준)가 '사랑에 빠진 게 죄는 아니잖아!'라고 외치고 지선우(김희애)가 바라보는 장면
+  local: null
+meaning: 분명히 잘못해 놓고 뻔뻔하게 변명할 때 쓰는 적반하장 명대사
+explain: JTBC 드라마 〈부부의 세계〉 5화에서 불륜이 들통난 이태오(박해준)가 아내 지선우(김희애)에게 소리친 대사다. 줄임말 '사빠죄아'로도 불리는 유행어가 됐다. 잘못이 뻔한데도 당당하게
+  억지를 부리는 상황을 비틀어 웃길 때 쓴다.
+meaning_en: An infamous shameless excuse shouted by the cheating husband in The World of the Married, now parodied
+  as 'Sappajoea' whenever someone acts innocent while clearly at fault.
+emotion:
+- 뻔뻔함
+- 적반하장
+- 황당함
+- 웃김
+use_when:
+- 다이어트 중에 야식을 시켜 먹고 억울한 척 변명할 때
+- 월급날 하루 만에 카드값이 터져 놓고 합리화할 때
+- 친구가 30분 늦어 놓고 당당하게 자기 탓이 아니라고 할 때
+- 게임하다가 팀원 몫의 아이템을 실수로 먹고 당당히 외칠 때
+- 공부 대신 밤새 드라마 정주행한 다음 날 자기 변명을 늘어놓을 때
+use_when_en:
+- When ordering late-night food on a diet and acting like you had no choice
+- When justifying blowing your paycheck the day after getting paid
+- When a friend shows up 30 minutes late and acts like it wasn't their fault
+- When accidentally looting your teammate's gear and acting innocent
+- When making excuses after binge-watching a drama instead of studying
+avoid:
+- 실제 불륜·가정폭력 등 심각한 피해자가 있는 사연
+- 잘못을 정당화하는 듯 오해받을 수 있는 진지한 사과 자리
+- 상업 광고나 공모전에 방송 원본 영상 그대로 쓰기
+avoid_en:
+- Real stories of infidelity, abuse, or serious harm
+- Sincere apology contexts where it sounds like excusing your fault
+- Using the raw broadcast clip in commercial ads or contests
+swap:
+  keep:
+  - 억울하게 소리치는 표정과 손짓
+  - ~한 게 죄는 아니잖아! 구조
+  change:
+  - 사랑에 빠진 대신 변명하려는 행동(과소비, 야식, 늦잠 등)
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 5.3초쯤. 이태오의 외침만 끊어 쓰려면 1:52.7~1:55.0, 지선우의 반응까지 살리려면 1:58.0까지 쓴다.
+  example:
+    situation: 월급 들어온 날 한정판 피규어를 세 개나 결제해 버렸을 때
+    text: 덕질에 빠진 게 죄는 아니잖아!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박해준
+  - 김희애
+  works:
+  - 부부의 세계
+  situations:
+  - 변명
+  - 적반하장
+  - 과소비
+  - 장난
+  see:
+  - 밤
+  - 흰 셔츠
+  - 남자 고함
+  - 여자 헛웃음
+  topic:
+  - 드라마
+  - 말투·대사
+  - 연애
+  from:
+  - 부부의 세계
+  find:
+  - 사빠죄아 뜻
+  - 박해준 적반하장 짤
+  - 김희애 헛웃음
+  - 뻔뻔한 변명 드라마 대사
+  - 이태오 명대사
+variants:
+- text: 사빠죄아
+  note: JTBC 예능 〈장르만 코미디〉 예고 제목 등에 쓰인 줄임말
+  src: https://www.youtube.com/watch?v=-p_rIty6RME
+  text_en: Sappajoea
+  note_en: Widely used Korean abbreviation for the line, featured in JTBC variety clip titles

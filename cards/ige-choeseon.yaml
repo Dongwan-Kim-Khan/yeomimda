@@ -1,0 +1,126 @@
+id: ige-choeseon
+name:
+  ko: 이게 최선입니까? 확실해요?
+  en: Is this the best? Are you sure?
+aliases:
+- 이게 최선입니까
+- 이게 최Sun입니까? 확siri해요?
+kind: line
+origin:
+  region: kr
+  source: 시크릿 가든 (SBS 드라마)
+  year: 2011
+  who: 김주원(현빈)
+  line: 이게 최선입니까? 확실해요?
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B2%8C%20%EC%B5%9C%EC%84%A0%EC%9E%85%EB%8B%88%EA%B9%8C%3F%20%ED%99%95%EC%8B%A4%ED%95%B4%EC%9A%94%3F
+fetch:
+  query:
+  - 이게 최선입니까 확실해요 시크릿 가든
+  urls:
+  - url: https://www.youtube.com/watch?v=N6f1l2elDvU
+    start: '0:04.5'
+    end: '0:22.0'
+    note: '''Learning Korean: Is this best? Are you sure? 이게 최선입니까? 확실해요?''(27초). 한국어 학습용으로 이 대사를 반복해 들려주는 영상이라
+      시크릿 가든 방송 원본은 아님.'
+  local: null
+meaning: 굳이 호통칠 필요 없는 상황에 쓰는 호통. 부조리한 느낌
+explain: 드라마 〈시크릿 가든〉(2011)에서 김주원(현빈)이 한 대사 '이게 최선입니까? 확실해요?'. 굳이 호통칠 필요 없는 상황에서 따져 묻는 부조리한 느낌으로 쓴다.
+meaning_en: '''Is this your best? Are you sure?'' — a scolding line used where no scolding is needed; feels absurd.'
+emotion:
+- 호통
+- 압박
+use_when:
+- 결과물 점검 자막
+- 검수 장면
+- 제출 직전 팀원 보고서를 한 번 더 따져 물을 때
+- 인테리어 끝난 방 앞에서 정말 이게 맞냐고 확인할 때
+- 친구가 고른 메뉴가 의심스러워서 다시 물어볼 때
+use_when_en:
+- Caption for checking results
+- Review/inspection scenes
+- When you grill a teammate's report right before submission
+- When you ask if this is really right in a finished room
+- When you doubt a friend's menu pick and ask again
+avoid:
+- 방송 원본 장면을 길게 쓰기(저작권)
+- 실제 직장 상사의 호통을 정당화하는 용도
+- 2016년 정치 풍자로 읽히는 맥락에서 쓰기
+avoid_en:
+- Using the original TV scene for long (copyright)
+- Using it to justify a real boss yelling at staff
+- Using it where it reads as 2016 political satire
+swap:
+  keep:
+  - 호통 톤
+  change:
+  - 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 결과물 점검·검수 컷에 호통 톤 문구를 박에 맞춰. 소리 없음.
+  example:
+    situation: 친구가 고른 조별과제 주제
+    text: 이게 최선입니까? 확실해요?
+    situation_en: The group-project topic my friend picked
+    text_en: Is this your best? Are you sure?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 방송사 영상과 자막에 저작권이 있으니 원본 장면은 짧게만 인용하세요. 정치 풍자로 쓰인 적이 있어서 맥락에 주의하세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 김주원(극중, 배우 현빈)
+  - 길라임(극중 인물, 가명 사건 연결)
+  - 박근혜(2016 길라임 가명 사건)
+  works:
+  - 시크릿 가든(SBS, 2010~2011)
+  - 박근혜-최순실 게이트(2016-11-15 가명 '길라임')
+  situations:
+  - 호통
+  - 닦달
+  - 부조리
+  - 잔소리
+  - 재벌 캐릭터
+  - 확인 요구
+  - 결과물 퇴짜
+  see:
+  - 재벌
+  - 호통
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 시크릿 가든
+  find:
+  - 이게 최선이야
+  - 확실하냐고 따지기
+  - 호통치는 재벌
+  - 결과물 퇴짜
+  - 검수할 때 압박
+  - 닦달하는 상사
+  - 시크릿 가든 대사
+variants:
+- text: 주차, 이게 최선입니까? 확실해요?
+  note: '''시크릿 가든 보는 경비 아저씨''라는 제목으로 퍼진 장애인 주차구역 경고문(경향신문 2011)'
+  src: https://www.khan.co.kr/article/201101151800581
+  best: true
+  text_en: Parking like this — 이게 최선입니까? 확실해요? (Is this your best? Are you sure?)
+  note_en: Disabled-parking warning sign that went viral (2011 news)
+- text: 이게 최Sun입니까? 확siri해요?
+  note: 2016-11-15 성형외과 시술 기록이 가명 '길라임'으로 적힌 것이 알려지며 다시 쓰인 유행어(2017년 이후 쓰임 감소)
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B2%8C%20%EC%B5%9C%EC%84%A0%EC%9E%85%EB%8B%88%EA%B9%8C%3F%20%ED%99%95%EC%8B%A4%ED%95%B4%EC%9A%94%3F
+  text_en: Is this your be-Sun? Are you siri-ous?
+  note_en: Catchphrase reused after a 2016-11-15 news story

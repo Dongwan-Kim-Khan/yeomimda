@@ -1,0 +1,110 @@
+id: dugu-dugu
+name:
+  ko: 두구두구두구
+  en: Drum roll
+aliases: []
+kind: sound
+origin:
+  region: kr
+  source: 예능 결과 발표 효과음
+  year: null
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: null
+fetch:
+  query:
+  - drum roll sound effect
+  - 두구두구 효과음
+  urls:
+  - url: https://www.youtube.com/watch?v=XYNxKw-8MXw
+    start: '0:00.0'
+    end: '0:04.5'
+    note: '효과음 모음 — ''드럼 두구두구두구(결과 발표 전 기대감)'' 5초 효과음, 소리 크기로 0~4.5초 연속 확인. 더 긴 판: PDVFJGtCAzE(10초). 영어 drum roll
+      대안 Ek56AgxwybI'
+  local: null
+meaning: 작은북 연타 - 발표 직전 긴장 쌓기
+explain: 작은북을 연타하는 드럼 롤 효과음. 예능에서 결과 발표 직전의 긴장을 쌓을 때 쓰며, 우승이나 가격 공개 직전 1~2초 깔고 심벌로 끝맺는다.
+meaning_en: Drum roll — building tension right before a reveal.
+emotion:
+- 긴장
+- 기대
+use_when:
+- 우승·결과·가격 공개 직전 1~2초 깔기
+- 숫자나 결과를 공개하기 직전
+- 끝나는 지점 = 심벌/두둥탁으로 이어붙이기
+use_when_en:
+- 1–2 seconds before revealing a winner, result or price
+- Right before revealing a number or result
+- End it with a cymbal or ba-dum-tss
+avoid:
+- 터뜨리는 소리 없이 연타만 끝내기
+- 1~2초를 넘겨 길게 끌기
+- 결과가 시시한데 과장 연출하는 경우(의도 아닐 때)
+avoid_en:
+- Ending on the roll alone, with no final hit
+- Dragging it past 1-2 seconds
+- Over-hyping a dull result (unless that is the joke)
+swap:
+  keep:
+  - 연타 후 반드시 터뜨리기(두둥탁·짠)
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 소리만(audio_only) 1~2초. 공개 컷 직전에 깔고 끝나는 박에 두둥탁이나 짠으로 터뜨린다. -12~-6dB.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 일반 드럼롤은 Pixabay 같은 곳에 무료 소리가 많아요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people: []
+  works: []
+  situations:
+  - 발표 직전
+  - 긴장감
+  - 결과 공개
+  - 발표
+  - 수상
+  - 추첨
+  - 드럼롤
+  see:
+  - 북
+  topic:
+  - 효과음
+  - 악기·연주
+  find:
+  - 발표 직전 북소리
+  - 작은북 연타
+  - 긴장감 쌓는 소리
+  - 결과 발표 전
+  - 두근두근 효과음
+  - 드럼 롤
+  - 뜸 들이기
+  - 공개 직전 소리
+variants:
+- text: 자자 브부이 오늘의 점심은 두구두구두구
+  note: 디시 VRChat 갤러리 글 제목, 본문에 메뉴(소머리국밥)를 공개
+  src: https://gall.dcinside.com/mgallery/board/view/?id=vr&no=6181127
+  best: true
+  text_en: Alright everyone, today's lunch is... 두구두구두구 (drum roll)
+  note_en: DC VRChat gallery title; menu (ox-head soup) revealed in the post
+- text: 반전이 일어날것인가! 두구두구!
+  note: 디시 한국 주식 갤러리, 주가 폭등 다음 날 결과를 기다리며
+  src: https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4124023
+  text_en: Will there be a twist! 두구두구 (drum roll)!
+  note_en: DC Inside Korean stocks board; awaiting next-day results

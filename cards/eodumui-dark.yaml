@@ -1,0 +1,106 @@
+id: eodumui-dark
+name:
+  ko: 어둠의 다크에서 죽음의 데스를 느끼며
+  en: Feeling the death of death in the dark of dark
+aliases:
+- 어둠에다크에서 죽음의데스를 느끼며
+- 혼돈의 카오스
+- 운명의 데스티니
+- 죽음의 데스
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 이외수 갤러리 게시물
+  year: 2008
+  who: 이외수 갤러리 이용자
+  line: 어둠의 다크에서 죽음의 데스를 느끼며
+  look: (글·자막 밈)
+  verified: web
+  src: https://namu.wiki/w/%EC%96%B4%EB%91%A0%EC%97%90%EB%8B%A4%ED%81%AC%EC%97%90%EC%84%9C%20%EC%A3%BD%EC%9D%8C%EC%9D%98%EB%8D%B0%EC%8A%A4%EB%A5%BC%20%EB%8A%90%EB%81%BC%EB%A9%B0
+  src2: https://mlbpark.donga.com/mlbpark/b.php?b=bullpen2&id=327632
+fetch:
+  query:
+  - 어둠의 다크에서 죽음의 데스를 느끼며
+  - 어둠에다크 이외수
+  urls: []
+  local: null
+meaning: 같은 뜻의 영어 낱말을 겹쳐 써 오글거리는 허세 문장을 비꼬는 밈
+explain: 2008년 디시인사이드 이외수 갤러리에 올라온 시에서 나온 말이다. 실제 원문은 '어둠에다크에서 죽음의데스를 느끼며'로, '바람의윈드', '운명의데스티니'처럼 같은 뜻의 말을 겹쳐 쌓았다.
+  과하게 멋 부린 중2병 글이나 외래어를 남발하는 말투를 놀릴 때 쓴다.
+meaning_en: A classic Korean internet parody poem that doubles up Korean and English synonyms ('dark of dark', 'death
+  of death'), used to tease edgy writing or redundant buzzwords.
+emotion:
+- 오글거림
+- 웃김
+- 패러디
+- 허세
+use_when:
+- 자기소개서나 발표 자료에 뜻이 겹치는 영어 표현을 잔뜩 써 놓은 걸 봤을 때
+- 친구가 새벽 감성에 젖어 시 같은 카톡 상태메시지를 올렸을 때
+- 중학생 때 공책에 적어 둔 판타지 소설 노트를 우연히 발견했을 때
+- 게임 캐릭터 이름이나 길드명이 지나치게 거창할 때
+use_when_en:
+- When seeing a resume or slide deck stuffed with redundant English buzzwords
+- When a friend posts overly dramatic 3 a.m. poetry as their status message
+- When stumbling upon an edgy fantasy story you wrote in middle school
+- When a game guild or character name tries way too hard to sound epic
+avoid:
+- 실제 우울감이나 극단적 선택을 호소하는 글에 장난으로 붙이기
+- 고인이 된 작가를 조롱하는 방향으로 맥락 없이 소비하기
+avoid_en:
+- Joking about posts expressing genuine distress or self-harm thoughts
+- Mocking the late novelist outside the original meme context
+swap:
+  keep:
+  - 한국어와 같은 뜻 영어를 '○○의 △△'로 겹쳐 쓰는 말투
+  change:
+  - 과장해서 놀릴 상황이나 명사
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 진지한 궁서체 자막으로 한 줄씩 띄우면 겹말 특유의 웃음이 살아난다.
+  example:
+    situation: 새벽에 비 오는 창밖을 찍어 올린 친구 인스타 스토리에
+    text: 어둠의 다크에서 비의 레인을 맞으며…
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 오래된 커뮤니티 유행어 문구라 저작권 부담은 없어요. 이외수의 답으로 알려진 말에 욕설이 섞여 있어, 인용할 때는 순화해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이외수
+  works:
+  - 디시인사이드 이외수 갤러리
+  situations:
+  - 중2병
+  - 오글거림
+  - 겹말
+  - 외래어 남발
+  - 흑역사
+  see:
+  - 게시글 텍스트
+  - 진지한 시
+  - 댓글 캡처
+  topic:
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 디시인사이드 이외수 갤러리
+  find:
+  - 운명의 데스티니 혼돈의 카오스 원본
+  - 한국어 영어 겹말 중2병 시
+  - 오글거리는 시 놀리는 밈
+  - 이외수 할 말을 잊었습니다
+  - 전설의 레전드 겹말 드립

@@ -1,0 +1,125 @@
+id: heogyeongyeong-eopsseo
+name:
+  ko: 그런 거는 우리한테는 있을 수가 없어
+  en: null
+aliases:
+- 허경영 PD수첩
+- 허경영 그런 거는 없어
+- 퀭한 허경영
+kind: scene
+origin:
+  region: kr
+  source: MBC PD수첩(2008-01-15) 허경영 해명 발언
+  year: 2008
+  who: 허경영
+  line: 그런 거는 우리한테는 있을 수가 없어
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EA%B7%B8%EB%9F%B0%20%EA%B1%B0%EB%8A%94%20%EC%9A%B0%EB%A6%AC%ED%95%9C%ED%85%8C%EB%8A%94%20%EC%9E%88%EC%9D%84%20%EC%88%98%EA%B0%80%20%EC%97%86%EC%96%B4
+fetch:
+  query:
+  - 허경영 PD수첩 그런 거는 우리한테는 있을 수가 없어
+  urls:
+  - url: https://www.youtube.com/watch?v=z66MKLGh3uA
+    start: '11:32.0'
+    end: '11:37.0'
+    note: MBC PD수첩(공식) — 2008년 1월 15일 방송(2972초). 11:33쯤 허경영 경제공화당 총재 인터뷰에서 '…우리한테는 있을 수가 없어요' 발언이 나옴.
+  local: null
+meaning: 원래 해명이었는데 퀭한 표정 때문에 울적한 밈으로 쓰임
+explain: MBC 〈PD수첩〉에서 허경영이 해명하며 한 말 '그런 거는 우리한테는 있을 수가 없어'. 퀭한 표정 탓에 체념하는 밈이 됐고, 나한테는 해당 없다고 포기할 때 쓴다.
+meaning_en: '''That kind of thing can''t happen to us'' — originally an explanation, but a hollow-eyed face turned
+  it into a gloomy meme.'
+emotion:
+- 체념
+- 울적
+use_when:
+- '"있을 리 없다"며 체념하는 장면'
+- 기대했던 미팅이 나한테는 올 일 없다고 체념할 때
+- 친구들 연애하는 얘기를 들으며 나는 해당 사항 없다고 말할 때
+- 장학금 공고를 보고 나한테는 해당 안 된다고 포기할 때
+use_when_en:
+- Resigning yourself with 'that could never happen'
+- When you resign yourself that good luck never happens to you
+- When you say romance doesn't apply to you as friends date
+- When you give up on a scholarship notice thinking it isn't for you
+avoid:
+- 실존 인물을 조롱하는 용도로 쓰기
+- MBC 방송 원본을 공모전·광고 영상에 그대로 쓰기(저작권)
+- 진짜 해명 상황에 비꼬듯 쓰기
+avoid_en:
+- Using it to mock a real person
+- The original MBC broadcast in contest entries or paid ads
+- Using it sarcastically when someone is sincerely explaining themselves
+swap:
+  keep:
+  - 표정·대사
+  change:
+  - 자막
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초, 원음. 체념하는 컷에 대사가 닿게 시작점을 맞춘다. 인물 얼굴 대신 자막·소리만 쓰는 쪽이 안전하다.
+  example:
+    situation: 주말에 쉬는 거 물어봄
+    text: 그런 거는 우리한테는 있을 수가 없어
+    situation_en: Asked about resting on weekends
+    text_en: That kind of thing can't happen to us
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송이고 실존 정치인의 얼굴이 나와요. 상업 영상에는 조심하세요.
+  person_issue: true
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 허경영
+  - 빵상 아주머니(함께 쓰이는 사진)
+  works:
+  - MBC PD수첩(2008-01-15)
+  - 역전! 야매요리 21화(패러디)
+  - 이말년씨리즈 85화(패러디)
+  - 이런 영웅은 싫어 프롤로그(패러디)
+  situations:
+  - 연애 못함
+  - 자학
+  - 소망 일축
+  - 기대 꺾기
+  - 없음
+  - 체념
+  - 솔로
+  see:
+  - 남자
+  - 퀭한 얼굴
+  - TV 인터뷰
+  topic:
+  - 뉴스
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - PD수첩
+  find:
+  - 퀭한 표정 아저씨
+  - 그런 건 없다고 해명
+  - 울적한 밈
+  - 해명하는 아저씨
+  - 우리한테는 있을 수 없다
+  - 피곤한 눈빛 아저씨
+  - 방송 인터뷰 해명
+  - 풀 죽은 말투
+variants:
+- text: 공시생 브이로그_연휴, 그런 거는 우리한테는 있을 수가 없어
+  note: 유튜브 공시생 브이로그 제목, 수험생에게 연휴는 없다는 자학
+  src: https://www.youtube.com/watch?v=TkDuokUd8sc
+  best: true
+  text_en: Civil-service exam vlog_Holidays? That kind of thing can't exist for us
+  note_en: 'YouTube exam-taker vlog title: no holidays for examinees'

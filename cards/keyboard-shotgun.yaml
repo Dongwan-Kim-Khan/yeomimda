@@ -1,0 +1,138 @@
+id: keyboard-shotgun
+name:
+  ko: 키보드 샷건 (샷건 치기)
+  en: Keyboard Smash (Shotgun)
+aliases:
+- 샷건
+- 샷건 마렵다
+- 책상 샷건
+- Computer Rage
+kind: image
+origin:
+  source: 게임 커뮤니티 · 인터넷 방송 신조어(나무위키 샷건)
+  year: null
+  who: 게이머·직장인·학생
+  line: 샷건 마렵다
+  look: 게임·작업 중 분노를 이기지 못하고 주먹·손바닥으로 키보드나 책상을 쾅 내리치거나 키캡이 튕겨 나간 부서진 키보드 사진.
+  verified: web
+  src: https://namu.wiki/w/%EC%83%B7%EA%B1%B4(%EC%8B%A0%EC%A1%B0%EC%96%B4)
+  src2: https://www.memish.app/dictionary/angry-german-kid
+fetch:
+  query:
+  - 키보드 샷건 짤
+  - 부서진 키보드 샷건
+  urls:
+  - url: https://namu.wiki/w/%EC%83%B7%EA%B1%B4(%EC%8B%A0%EC%A1%B0%EC%96%B4)
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.namu.wiki/i/nJnMo_EvSR5LP2I6CDyGfQPztxbk0NPMNbJ4r-BBtCvfzaCkxGuA-nQ0hWuuIVty-7EgSzWp5ur8qDlxvk1v0lIsr298yK_J4NJ6zrjYDtWOGIxJVjsGBBq7BDsp0hMYw6jnr91EA8SD1dPt3uY0Cg.webp
+  page: https://namu.wiki/w/%EC%83%B7%EA%B1%B4(%EC%8B%A0%EC%A1%B0%EC%96%B4)
+  file: cache/_templates/keyboard-shotgun.webp
+  size:
+  - 492
+  - 328
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 주먹으로 키보드를 내리쳐 키캡이 튀어 오르는 대표 샷건 짤(워터마크 없음, 492x328, hotlink_ok=true).
+meaning: 화를 못 참고 키보드나 책상을 내리치는 행동
+explain: 게임하는 사람이나 방송인이 크게 화날 때 키보드·책상 같은 것을 내리치는 걸 '샷건'이라고 한다. 쾅 하는 소리가 총소리 같아서 붙었다는 설이 있다. '샷건 마렵다'는 진짜 치기 직전만큼
+  열받을 때 쓴다.
+meaning_en: '''Shotgun'' — slamming the keyboard or desk in a fit of rage.'
+emotion:
+- 분노
+- 빡침
+- 폭발
+- 억울
+use_when:
+- 게임에서 다 이긴 판을 팀원이 던졌을 때
+- 한 시간 쓴 과제가 저장 안 된 채 꺼졌을 때
+- 수강신청 버튼을 눌렀는데 화면이 하얗게 멈췄을 때
+- 엑셀 수식이 열 번째 오류를 뱉을 때
+use_when_en:
+- When a teammate throws a game you had already won
+- When an hour of homework vanishes unsaved
+- When the course signup page freezes white
+- When your spreadsheet throws the tenth error
+avoid:
+- 실제 폭력·기물 파손 조장
+- 무서운 협박 문구
+avoid_en:
+- Encouraging real violence or breaking things
+- Scary, threatening wording
+swap:
+  keep:
+  - 내리쳐서 키캡이 튄/부서진 이미지 대비
+  change:
+  - 샷건 친 이유 텍스트
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 열받는 화면을 보여 준 직후 쾅 소리에 맞춰 화면을 한 번 흔들고 '샷건 마렵다'를 띄운다.
+  example:
+    situation: 3시간 동안 쓴 코드가 git reset으로 날아갔을 때
+    text: 샷건 마렵다...
+    situation_en: 3 hours of code wiped by git reset
+    text_en: I feel a 샷건 (desk slam) coming on...
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 특정 스트리머의 얼굴이나 방송 클립을 쓸 때는 초상권을 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 게임 커뮤니티
+  - 인터넷 방송
+  situations:
+  - 게임분노
+  - 키보드파괴
+  - 코딩에러
+  - 억울함
+  - 폭발직전
+  see:
+  - 키보드
+  - 책상
+  - 주먹
+  - 화난 얼굴
+  - 부서진 키보드
+  topic:
+  - 게임
+  - 컴퓨터·개발
+  - 인터넷 문화
+  find:
+  - 키보드 내리치기
+  - 책상 쾅 치는 분노
+  - 게임하다 열받을 때
+  - 키캡 튕겨 나간 키보드
+  - 화나서 키보드 부수기
+  - 폭발 직전 감정
+  - 억울할 때 책상 치기
+  - 게이머 분노
+variants:
+- text: 1분 그라데이션 샷건
+  note: 스트리머 보물창고의 대표 샷건 영상 제목
+  src: https://namu.wiki/w/%EC%83%B7%EA%B1%B4(%EC%8B%A0%EC%A1%B0%EC%96%B4)
+  best: true
+  text_en: 1-minute gradient 샷건 (desk slam)
+  note_en: Title of a well-known shotgun video
+- text: 보창이의 샷건워치
+  note: 스트리머 보물창고가 샷건 장면만 모아 유튜브에 올린 콘텐츠 이름
+  src: https://namu.wiki/w/%EC%83%B7%EA%B1%B4(%EC%8B%A0%EC%A1%B0%EC%96%B4)
+  text_en: Bochang's 샷건워치 (desk-slam watch)
+  note_en: Streamer Bomulchanggo's YouTube series of rage-slam clips

@@ -1,0 +1,148 @@
+id: only-in-ohio
+name:
+  ko: 오하이오 밈
+  en: Only in Ohio
+aliases:
+- 오하이오의 일상
+- Can't even in Ohio
+- It's only in Ohio
+- Most normal ○○○ in Ohio
+- Average ○○○ in Ohio
+- Normal day in Ohio
+- Made in Ohio
+- 오하이오산
+- Ohio final boss
+- 오늘도 평화로운 오하이오
+- SWAG LIKE OHIO
+kind: format
+origin:
+  region: global
+  source: 인터넷 밈 (Lil B 'Swag Like Ohio' 오디오, 마인크래프트 유튜버 영상 클립)
+  year: 2022
+  who: null
+  line: Only in Ohio / Can't even ○○○ in Ohio
+  look: 빠르게 돌린 영상에 해골 이모지 💀 댓글
+  verified: web
+  src: https://namu.wiki/w/Only%20in%20Ohio
+  korea_note: 한국어 기사 https://www.etoday.co.kr/news/view/2394770 가 '스키비디 오하이오 리즈'를 알파세대 신조어로 소개
+  src2: null
+fetch:
+  query:
+  - only in ohio
+  - 오하이오 밈
+  - 스키비디 오하이오 리즈
+  urls:
+  - url: https://www.youtube.com/watch?v=RlOFPTyI4nM
+    start: '0:32.0'
+    end: '0:47.0'
+    note: 소리 밈이라 귀로 확인 필요.
+  local: null
+meaning: 오하이오에선 이상한 일만 일어난다는 반어 개그
+explain: 이상한 일은 다 오하이오에서만 벌어진다는 반어 개그. 황당한 장면 뒤에 'Only in Ohio' 자막이나 해골 이모지 💀 댓글을 붙인다.
+meaning_en: An ironic joke that only weird things happen in Ohio.
+emotion:
+- 황당
+- 비웃음
+use_when:
+- 이상한 상황 뒤에 '오하이오에선 일상' 자막
+- 마트에서 해괴한 일이 벌어졌는데 다들 태연할 때
+- 기숙사 복도에서 말도 안 되는 일이 일상처럼 일어날 때
+- 지하철에서 상식 밖의 장면을 목격했을 때
+use_when_en:
+- '''Just a normal day in Ohio'' caption after something weird'
+- When something bizarre happens at the grocery store and everyone acts normal
+- When absurd stuff happens in the dorm hall like it's routine
+- When you witness something totally off-the-wall on the subway
+avoid:
+- 이미 유행이 끝났는데 새 밈처럼 쓰기
+- 실제 오하이오 사람을 비하하는 쪽으로 쓰기
+- 이상한 상황 없이 자막만 쓰기
+avoid_en:
+- Using it as a new meme when it's already dead
+- Using it to put down real people from Ohio
+- Using only the caption with no weird situation
+swap:
+  keep:
+  - Only in Ohio 문구
+  change:
+  - 앞에 붙는 상황
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초. 이상한 상황 컷을 빠르게 돌린 뒤 '오하이오에선 일상' 자막과 💀를 박에 맞춰 얹는다. 무음.
+  example:
+    situation: 학교 이상한 일 모음
+    text: Only in 우리 학교
+    situation_en: Compilation of weird things at school
+    text_en: Only in our school
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: 2023년 1월 이후 한물간 밈이었다가 브레인롯에서 다시 쓰이고 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - Lil B
+  - 트리피 레드
+  - JD 밴스(문서의 2024년 선거 언급)
+  works:
+  - Swag Like Ohio(Lil B)
+  - Brainrot
+  - Skibidi Toilet(오하이오 패러디가 시초)
+  - 등굣길(게임 Way to school in Ohio)
+  situations:
+  - 이상한 일
+  - 괴상한 영상
+  - 지역드립
+  - 도시괴담
+  - 브레인롯
+  - 억지 밈
+  - 오늘도 평화로운 중고나라 같은 느낌
+  see:
+  - 해골
+  topic:
+  - 게임
+  from:
+  - 마인크래프트
+  find:
+  - 이상한 일만 일어남
+  - 미국 오하이오
+  - 해골 이모지
+  - 빠르게 돌린 영상
+  - 외국 인터넷 개그
+  - 브레인롯
+  - 오하이오에서만
+  - 기괴한 상황
+variants:
+- text: 오하이오에서는 강에도 불이 납니다
+  note: 디시 판타지 갤 글 제목, 본문은 'only in ohio' 한 줄
+  src: https://gall.dcinside.com/board/view/?id=fantasy_new2&no=6913932
+  best: true
+  text_en: In 오하이오 (Ohio), even rivers catch fire
+  note_en: DC Inside fantasy board title; body just says "only in ohio"
+- text: Can't even ○○○ in Ohio 💀
+  note: 낮잠·워터슬라이드 같은 일상 낱말을 넣고 해골 이모지(스컬 리액션)를 붙임. 못한다기보다 맘 놓고 못한다는 뜻
+  src: https://namu.wiki/w/Only%20in%20Ohio
+  use: false
+- text: Most normal ○○○ in Ohio / Average ○○○ in Ohio
+  note: 괴상한 사진·영상에 다는 댓글
+  src: https://namu.wiki/w/Only%20in%20Ohio
+  use: false
+- text: Only in Oklahoma
+  note: 오클라호마판 파생 밈(2023-01 잠깐 주목)
+  src: https://namu.wiki/w/Only%20in%20Ohio
+  use: false
+- text: normal rain in Florida
+  note: 플로리다는 자연재해 드립(Florida Man은 별개 밈)
+  src: https://namu.wiki/w/Only%20in%20Ohio
+  note_en: Florida natural-disaster joke (not Florida Man)

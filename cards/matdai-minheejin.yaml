@@ -1,0 +1,153 @@
+id: matdai-minheejin
+name:
+  ko: 맞다이로 들어와
+  en: Come at me head-on
+aliases:
+- 맞다이
+- 개저씨
+- 민희진 기자회견
+- 민희진 맞다이
+kind: line
+origin:
+  region: kr
+  source: 민희진 전 어도어 대표 하이브 분쟁 기자회견(2024)
+  year: 2024
+  who: 민희진
+  line: 들어올 거면 맞다이로 들어와
+  look: 스트라이프 티·볼캡 차림 회견
+  verified: checked
+  src: https://namu.wiki/w/%EB%A7%9E%EB%8B%A4%EC%9D%B4%EB%A1%9C%20%EB%93%A4%EC%96%B4%EC%99%80
+  src2: null
+fetch:
+  query:
+  - 민희진 기자회견 맞다이
+  urls:
+  - url: https://www.youtube.com/watch?v=vTZuZfm9E4k
+    start: '4:06.5'
+    end: '4:13.5'
+    note: MBCNEWS(공식) — 초록 줄무늬 티·파란 볼캡 차림 민희진 회견 하이라이트. 화면 자막 '그냥 그러니까 들어올 거면 나한테 맞XX로 들어와. 이렇게 비겁하게 어쩌고 저쩌고 뒤에서
+      XX 떨지 말고'(완료)
+  - url: https://www.youtube.com/watch?v=2rdXynh23Ug
+    start: null
+    end: null
+    note: 채널A News(공식) — '[몰아보기] 민희진 1차 맞다이 복습 기자회견 명대사 모음'(1563초). 제목으로만 확인했고 '맞다이로 들어와' 시각은 못 잡음. 실존 인물 기자회견이라
+      카드엔 사용법·출처만 쓸 것.
+  local: null
+meaning: 정면 승부하라는 도발
+explain: 민희진 전 어도어 대표가 2024년 하이브 분쟁 기자회견에서 한 말 '들어올 거면 맞다이로 들어와'. 정면으로 승부하자고 도발할 때 쓴다.
+meaning_en: '"Come at me head-on" — a taunt demanding a direct, one-on-one showdown.'
+emotion:
+- 도발
+- 당당
+use_when:
+- 정면 대결 선언 컷
+- 보드게임에서 친구에게 정정당당 승부를 걸 때
+- 탁구대 앞에서 내기를 선언할 때
+- 라이벌 학과와 풋살 경기를 앞두고 기세 좋게 도발할 때
+use_when_en:
+- Declaring a head-on showdown
+- When you challenge a friend to a fair fight in a board game
+- When you declare a bet at the ping-pong table
+- When you talk big before a futsal match with a rival department
+avoid:
+- 실존 인물 발언이라 회견 영상을 길게 쓰기
+- 실제 갈등·싸움 상황에 도발로 쓰기
+- 학교·공모전 제출 영상
+avoid_en:
+- Long use of the press conference video (a real person's words)
+- Using it as a taunt in real conflicts or fights
+- School or contest submission videos
+swap:
+  keep:
+  - 문장
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 정면 승부를 선언하는 컷에 문장 그대로 얹는다. 무음.
+  example:
+    situation: 단톡방 뒷담 대신
+    text: 들어올 거면 맞다이로 들어와
+    situation_en: Instead of gossiping in the group chat
+    text_en: If you're coming at me, come 맞다이 (head-on)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 실제 인물의 발언이에요. 기자회견 영상을 쓰면 방송사 저작권이 걸려요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 민희진
+  - 방시혁
+  - 김아영(SNL 코리아 패러디)
+  - 박찬호(LA 다저스 모자 밈 연결)
+  - 윈터(에스파)
+  works:
+  - 민희진 1차 기자회견(2024-04-25)
+  - 민희진-HYBE 간 ADOR 경영권 분쟁
+  - SNL 코리아 리부트 시즌5 10회(민희진 패러디)
+  - NewJeans
+  - 에스파 Supernova
+  situations:
+  - 정면 승부
+  - 도발
+  - 싸우자
+  - 현피 전
+  - 한판 붙자
+  - 기자회견
+  - 직접 와라
+  see:
+  - 기자회견
+  - 여자
+  - 볼캡
+  topic:
+  - 뉴스
+  - 말투·대사
+  - 회사
+  from:
+  - 하이브
+  - 어도어
+  find:
+  - 정면 승부 도발
+  - 기자회견 장면
+  - 모자 쓴 대표
+  - 붙어 보자는 말
+  - 싸움 거는 말투
+  - 한판 붙자
+  - 회견장 명장면
+  - 당당하게 맞서기
+variants:
+- text: 돼지바 맞다이로 들어와
+  note: 디시 걸그룹 갤러리 글 제목, 아이스크림에 맞다이를 신청
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kpopgirlgroup&no=2259395
+  best: true
+  text_en: 돼지바, 맞다이로 들어와 (Dwaeji Bar, come at me head-on)
+  note_en: 'DC girl-group gallery title: challenging an ice cream bar'
+- text: 에스파 밟으실 수 있죠?ㅎ
+  note: 방시혁이 민희진과 나눈 카톡 내용이 밈이 됨('방밟즈' 등으로 변형)
+  src: https://namu.wiki/w/%EB%A7%9E%EB%8B%A4%EC%9D%B4%EB%A1%9C%20%EB%93%A4%EC%96%B4%EC%99%80
+  use: false
+- text: 즐거우세요?
+  note: NewJeans Ditto 빌보드 진입 때 방시혁이 했던 말이 밈으로 쓰임
+  src: https://namu.wiki/w/%EB%A7%9E%EB%8B%A4%EC%9D%B4%EB%A1%9C%20%EB%93%A4%EC%96%B4%EC%99%80
+  use: false
+- text: 방밟즈
+  note: 민지·카리나 홍보물 사건과 에스파·뉴진스 콜라보 챌린지에서 생긴 말
+  src: https://namu.wiki/w/%EB%A7%9E%EB%8B%A4%EC%9D%B4%EB%A1%9C%20%EB%93%A4%EC%96%B4%EC%99%80
+  use: false
+- text: 토마토야숨지말고맞다이로들어와
+  note: 디시 갤러리 글 제목
+  src: https://gall.dcinside.com/board/view/?id=loan_new1&no=17114870
+  text_en: Tomato, don't hide — 맞다이로 들어와 (come at me head-on)
+  note_en: DC Inside board post title

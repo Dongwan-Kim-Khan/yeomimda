@@ -1,0 +1,133 @@
+id: brain-before-sleep
+name:
+  ko: 자기 전 말 거는 뇌
+  en: Brain Before Sleep (Are You Going to Sleep?)
+aliases:
+- Are You Going To Sleep?
+- 잘 때 생각나는 뇌
+- 이불킥 뇌
+kind: image
+origin:
+  region: global
+  source: Buzzfeed 웹툰 (Hannah Hillam)
+  year: 2017
+  who: 잠들려는 사람과 분홍 뇌 캐릭터
+  line: Are you going to sleep?
+  look: '뇌: ''잘 거야?'' → 사람: ''응 조용히 해'' → 뇌: ''(쓸데없는 흑역사·불안)'' → 다음 컷 눈 번쩍 뜬 4컷 만화.'
+  verified: web
+  src: https://knowyourmeme.com/memes/are-you-going-to-sleep
+  src2: https://imgflip.com/meme/189601074/Brain-Before-Sleep
+fetch:
+  query:
+  - Brain before sleep meme template
+  - 자기 전 뇌 짤
+  urls:
+  - url: https://imgflip.com/meme/189601074/Brain-Before-Sleep
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/2f69jc.jpg
+  page: https://imgflip.com/meme/189601074/Brain-Before-Sleep
+  file: cache/_templates/brain-before-sleep.jpg
+  size:
+  - 512
+  - 512
+  blank: true
+  animated: false
+  boxes:
+  - name: 1칸 뇌 (잘 거야?)
+    x: 0.1
+    y: 0.04
+    w: 0.37
+    h: 0.15
+    style: dark
+    align: center
+    valign: middle
+  - name: 2칸 사람 (응 조용히 해)
+    x: 0.515
+    y: 0.04
+    w: 0.22
+    h: 0.165
+    style: dark
+    align: center
+    valign: middle
+  - name: 3칸 뇌 (잠 깨우는 말)
+    x: 0.04
+    y: 0.51
+    w: 0.44
+    h: 0.15
+    style: dark
+    align: center
+    valign: middle
+  caption: null
+  note: 말풍선 3개가 모두 빈 512x512 imgflip 빈 틀(2f69jc.jpg). 이전 사본(318x320)은 너무 작아 교체.
+meaning: 자려는 순간 뇌가 말을 걸어 잠을 깨우는 만화 짤
+explain: 웹툰 작가 Hannah Hillam의 만화다. 뇌가 '자려고?' 하고 묻고, 조용히 하라는데도 걱정거리를 꺼내자 눈이 번쩍 뜨인다. 누운 뒤에 쓸데없는 생각이나 옛 흑역사가 떠올라 잠이
+  달아날 때 쓴다.
+meaning_en: Your brain starts chatting just as you try to fall asleep
+emotion:
+- 불면
+- 현타
+- 공감
+- 자조
+use_when:
+- 눕자마자 아까 낸 과제 파일이 맞는지 걱정될 때
+- 삼 년 전 발표에서 말을 더듬은 기억이 떠오를 때
+- 불을 껐는데 가스 밸브를 잠갔는지 헷갈릴 때
+- 내일 첫 출근인데 갑자기 인사말을 연습하게 될 때
+use_when_en:
+- When you lie down and wonder if you uploaded the right file
+- When a stumble from a talk three years ago resurfaces
+- When the lights are off and you can't recall closing the gas valve
+- When you start rehearsing greetings the night before a new job
+avoid: []
+swap:
+  keep:
+  - 질문 → 대답 → 뇌의 결정타 → 눈 번쩍 4컷 리듬
+  change:
+  - 3번째 칸 뇌의 잠 깨우는 한 마디
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 불 끈 방을 찍고 뇌의 질문을 작게 띄운 뒤, 눈이 번쩍 뜨이는 컷에서 확대한다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: Buzzfeed 웹툰 작가(Hannah Hillam)의 저작물이에요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: Yes, I know I did; Did you set your alarm bro; AM or PM?
+  note: imgflip 짤
+  src: https://imgflip.com/i/ai0joy
+  best: true
+  note_en: imgflip meme
+labels:
+  see:
+  - 뇌
+  - 침대
+  - 눈 번쩍 뜬 사람
+  - 만화
+  topic:
+  - 잠
+  - 건강·운동
+  - 표정 짤
+  find:
+  - 자기 전에 생각나는 일
+  - 이불킥 하게 되는 기억
+  - 잘 때 흑역사 떠오름
+  - 잠 안 올 때
+  - 뇌가 말을 걸어옴
+  - 새벽에 쓸데없는 걱정

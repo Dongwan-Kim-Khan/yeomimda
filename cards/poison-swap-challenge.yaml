@@ -1,0 +1,112 @@
+id: poison-swap-challenge
+name:
+  ko: 독살 챌린지
+  en: Poisoned-cup swap challenge
+aliases:
+- 독 탄 컵 바꿔치기
+- 음료 바꿔치기 챌린지
+- 바지사장의 최후
+kind: format
+origin:
+  region: global
+  source: 인스타그램 릴스 상황극 챌린지(2026 하반기)
+  year: 2026
+  who: 릴스 크리에이터
+  line: null
+  look: 두 사람이 마주 앉아 음료를 마신다. 한 명이 상대 잔에 몰래 독을 타고, 눈치챈 상대가 잔을 바꿔 독 탄 쪽이 쓰러진다. 대사 없이 표정·손동작만.
+  verified: web
+  src: https://www.memenews.kr/memes/127
+  src2: https://mktpla.net/2026/12/01/%EC%9C%A0%ED%96%89-%EC%9D%B4%EC%A0%9C-%EA%B3%B6%EA%B0%90-%EC%A7%80%EB%82%98%EA%B0%80%EA%B8%B0-%EC%A0%84%EC%97%90-%ED%83%91%EC%8A%B9%ED%95%B4%EC%95%BC-%ED%95%A0-%EC%9D%B8%EA%B8%B0-%EB%A6%B4%EC%8A%A4/
+fetch:
+  query:
+  - 독살 챌린지 릴스
+  - 독 탄 음료 바꿔치기 릴스
+  urls: []
+  local: null
+meaning: 잔이 바뀌어 독 탄 사람이 당하는 상황극
+explain: 2026년 하반기 인스타그램 릴스에서 퍼진 챌린지다. 마주 앉아 음료를 마시다 한 명이 몰래 독을 타지만, 눈치챈 상대가 잔을 바꿔 도로 당한다. 말 한마디 없이 눈빛과 손짓으로 이어
+  간다. 꾀부리다 당한 상황을 보여 줄 때 쓴다.
+meaning_en: A wordless drink-swap skit where the person who slips in 'poison' ends up drinking it.
+emotion:
+- 반전
+- 긴장
+- 웃김
+use_when:
+- 동생에게 벌칙 음료를 먹이려다 내가 마시게 됐을 때
+- 팀플에서 발표를 떠넘기려다 내가 발표자로 뽑혔을 때
+- 친구 몰래 매운 소스를 넣은 만두를 내가 집었을 때
+- 당번을 바꿔 달라던 동료에게 도리어 주말 근무를 받았을 때
+use_when_en:
+- When your penalty drink for your sibling ends up in your cup
+- When you try to dump the presentation and get picked
+- When you grab the dumpling you secretly filled with hot sauce
+- When a shift swap leaves you with the weekend
+avoid:
+- 실제 위험한 물질을 흉내 낸 촬영
+- 특정 인물을 해치는 듯한 맥락
+avoid_en:
+- Filming that imitates a really dangerous substance
+- Contexts that look like harming a specific person
+swap:
+  keep:
+  - 잔 바꿔치기 → 독 탄 쪽 쓰러짐 구조
+  - 대사 없이 표정·손동작
+  change:
+  - 두 사람의 관계·자막 상황
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 가짜 소품으로 타는 손을 가까이 보여 주고, 잔이 바뀐 뒤에는 표정 컷을 길게 둔다.
+  example:
+    situation: 팀플에 무임승차한 조원을 보며
+    text: 잔이 바뀐 줄도 모르고…
+    situation_en: Watching the free-rider on my team
+    text_en: Didn't even notice the cups were swapped…
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: low
+  note: 실제 독극물처럼 보이게 하거나 음료를 마시는 위험한 연출은 피하고 소품이나 가짜를 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 반전
+  - 음료
+  - 상황극
+  - 복수
+  - 직장 동료
+  - 눈치
+  see:
+  - 음료
+  - 컵
+  - 독
+  topic:
+  - 친구
+  - 코미디
+  find:
+  - 컵 바꿔치기
+  - 몰래 독 타기
+  - 음료 반전
+  - 눈치채고 바꿈
+  - 쓰러지는 사람
+  - 상황극 반전
+  - 마주 앉아 마심
+  - 당한 쪽이 쓰러짐
+variants:
+- text: 바지사장의 최후
+  note: '밈뉴스: 자막에 상황을 붙이는 예'
+  src: https://www.memenews.kr/memes/127
+  best: true
+  text_en: The end of a figurehead boss
+  note_en: 'Meme News: example of adding a situation in the caption'

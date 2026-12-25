@@ -1,0 +1,105 @@
+id: gabojago
+name:
+  ko: 가보자고
+  en: Gabojago (Let's go for it)
+aliases: []
+kind: line
+origin:
+  region: kr
+  source: 트위터 케이팝 팬덤 해시태그 / 최고심 일러스트
+  year: 2020
+  who: 최고심 (대중화 일러스트 작가)
+  line: 가보자고
+  look: 해시태그나 귀여운 응원 일러스트와 함께 외치는 다짐 문구
+  verified: web
+  src: https://mobile.newsis.com/view/NISX20221230_0002142595
+  src2: https://www.joongang.co.kr/article/25059788
+fetch:
+  query:
+  - 가보자고 해시태그 최고심
+  urls: []
+  local: null
+meaning: 망설이거나 긴장될 때 일단 도전해 보자는 응원 말
+explain: 2020년 3월 더보이즈 팬이 쓰던 '#가자고' 해시태그가 같은 해 5~6월 투모로우바이투게더 팬들을 거치며 '#가보자고'로 바뀌어 케이팝 팬덤에 퍼졌다. 이후 일러스트레이터 최고심의
+  이모티콘·그림과 함께 2021년 말~2022년 대중적으로 크게 쓰였다. 새로운 일 앞에 마음을 다잡을 때 쓴다.
+meaning_en: A pep-talk hashtag that started in K-pop Twitter fandoms in 2020 and went mainstream via Choigosim's
+  cute illustrations.
+emotion:
+- 의지
+- 설렘
+- 응원
+use_when:
+- 면접이나 발표 직전에 떨리는 마음을 다잡으며 속으로 외칠 때
+- 운동 등록 첫날 헬스장 문 앞에서 발걸음을 뗄 때
+- 망설이던 자취 요리나 시험 공부를 마침내 시작할 때
+- 친구가 이직이나 여행을 고민할 때 등 떠밀어 응원할 때
+use_when_en:
+- Steadying your nerves right before an interview or presentation
+- Stepping into the gym on your very first day after signing up
+- Finally starting a tricky recipe or study session you put off
+- Cheering on a friend debating a job switch or solo trip
+avoid:
+- 안전 점검이 빠진 위험한 도전이나 무리한 투자를 부추기는 맥락
+- 진지한 추모나 무거운 사회적 사건 보도
+avoid_en:
+- Pushing risky stunts without safety checks or reckless investments
+- Solemn memorials or serious tragedy reporting
+swap:
+  keep:
+  - 가볍게 힘 주는 '가보자고' 말투
+  change:
+  - 앞에 붙는 목표(시험·운동·출근)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 브이로그나 도전 영상 시작 컷에 큼직한 텍스트로 띄우면 경쾌하게 출발한다.
+  example:
+    situation: 밤새우기로 마음먹고 전공 책을 펼칠 때
+    text: 일단 가보자고
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 말투 자체는 누구나 쓸 수 있지만, 특정 작가의 일러스트나 이모티콘을 그대로 쓰면 저작권에 걸려요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 최고심
+  works: []
+  situations:
+  - 도전
+  - 파이팅
+  - 출발
+  - 자기 응원
+  see:
+  - 해시태그
+  - 응원 문구
+  - 글자
+  topic:
+  - 아이돌
+  - 덕질
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 트위터 케이팝 팬덤
+  find:
+  - 최고심 응원 문구
+  - 오히려 좋아 같이 쓰는 말
+  - 일단 도전 파이팅
+  - 아이돌 팬 해시태그
+variants:
+- text: '#가자고'
+  note: 2020년 3월 더보이즈 팬이 먼저 쓰던 해시태그 형태(뉴시스)
+  src: https://mobile.newsis.com/view/NISX20221230_0002142595
+  text_en: '#Gajago'
+  note_en: 'Earlier hashtag form used by The Boyz fans in March 2020 before evolving into #gabojago.'

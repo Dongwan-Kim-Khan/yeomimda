@@ -1,0 +1,164 @@
+id: jungkkeokma
+name:
+  ko: 중꺾마
+  en: What matters is an unbroken heart
+aliases:
+- 중요한 건 꺾이지 않는 마음
+- 중요한 것은 꺾이지 않는 마음
+- 중꺾그마
+- 중요한 것은 꺾였는데도 그냥 하는 마음
+- 중요한 건 꺾여도 그냥 하는 마음
+kind: line
+origin:
+  region: kr
+  source: 2022 LoL 월드 챔피언십 DRX 데프트 인터뷰 영상 제목
+  year: 2022
+  who: 데프트 인터뷰 영상 제목(쿠키뉴스 문대찬 기자가 요약해 붙임) — 데프트 본인 말은 '저희끼리만 안 무너지면 충분히 이길 수 있을 것 같아요'
+  line: 중요한 건 꺾이지 않는 마음
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EC%A4%91%EA%BA%BE%EB%A7%88
+  src2: https://namu.wiki/w/%EC%A4%91%EC%9A%94%ED%95%9C%20%EA%B2%83%EC%9D%80%20%EA%BA%BE%EC%9D%B4%EC%A7%80%20%EC%95%8A%EB%8A%94%20%EB%A7%88%EC%9D%8C
+fetch:
+  query:
+  - 중꺾마 데프트 인터뷰
+  urls:
+  - url: https://www.youtube.com/watch?v=g_QZWd8rmIA
+    start: '1:57.5'
+    end: '2:05.0'
+    note: tvN Joy(공식) — 프리한19 클립(2:25). 0:04~0:10에 '중꺾마'를 설명하고 1:58~2:04에 데프트 인터뷰 인용('…꺾이지 않는 마음입니다')이 자막으로 나옴.
+      원본 인터뷰 풀영상은 못 찾음.
+  local: null
+meaning: 져도 포기하지 않는 마음
+explain: '''중요한 건 꺾이지 않는 마음''의 줄임말. 2022 LoL 월드 챔피언십 DRX 데프트 인터뷰 영상 제목에서 나왔다. 져도 포기하지 않고 다시 도전할 때 쓴다.'
+meaning_en: Short for 'What matters is an unbroken heart' — not giving up even when you lose.
+emotion:
+- 다짐
+- 버티기
+use_when:
+- 재도전·탈락 뒤 다시 하기
+- 시험에 떨어졌지만 다음 학기에 다시 도전하기로 할 때
+- 오디션에서 탈락하고도 다시 연습실로 향할 때
+- 서류 탈락 메일을 받고도 다음 공고를 찾아볼 때
+use_when_en:
+- Trying again after failing or being rejected
+- When you fail an exam but decide to retry next semester
+- When you fail an audition but head back to practice
+- When you get a rejection email and still look for the next opening
+avoid:
+- 선수·대회 영상을 길게 쓰기(저작권)
+- 옛날 밈인데 요즘 유행처럼 쓰기
+- 진짜 포기해야 할 상황에서 강요하기
+avoid_en:
+- Using long player or tournament footage (copyright)
+- Using it as if it were a current trend
+- Pushing it on someone in a situation where they really should give up
+swap:
+  keep:
+  - 원문
+  change:
+  - '''마음'' 자리를 바꾼 변형(중꺾○)'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 재도전·탈락 뒤 다시 하는 컷에 원문 그대로 박에 맞춰. 소리 없음.
+  example:
+    situation: 재수강 등록
+    text: 중요한 건 꺾이지 않는 마음
+    situation_en: Signing up to retake a course
+    text_en: What matters is an unbroken heart (중꺾마)
+tts:
+  ok: true
+  read: 중요한 건, 꺾이지 않는 마음 — 담담하게
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+risk:
+  level: low
+  note: 문구는 괜찮지만 영상 장면에는 저작권이 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 데프트(김혁규)
+  - 문대찬 기자(쿠키뉴스, 영상 제목 작성)
+  - 박명수(중꺾그마 바리에이션 명언)
+  - 전여빈(청룡영화상 수상소감)
+  - 무릎(DRX 철권, 변형 드립)
+  works:
+  - 2022 리그 오브 레전드 월드 챔피언십 DRX 우승
+  - 쿠키뉴스 인터뷰 영상
+  - 우마무스메(꺾이지 않는 마음 스킬)
+  - 에버소울
+  situations:
+  - 포기 안 함
+  - 역전
+  - 패배 후 위로
+  - 응원
+  - e스포츠
+  - 수험생
+  - 스포츠
+  - 끝까지
+  see:
+  - 게임 선수
+  - 트로피
+  topic:
+  - 게임
+  - e스포츠
+  - 말투·대사
+  from:
+  - 리그오브레전드
+  - 롤
+  find:
+  - 꺾이지 않는 마음
+  - 져도 포기 안 함
+  - 롤 월드 챔피언십
+  - 우승 소감
+  - 끝까지 해보자
+  - 응원 문구
+  - 멘탈 지키기
+variants:
+- text: 중요한 것은 꺾였는데도 그냥 하는 마음(중꺾그마)
+  note: 2023-03부터 박명수 명언으로 쓰인 바리에이션
+  src: https://namu.wiki/w/%EC%A4%91%EC%9A%94%ED%95%9C%20%EA%B2%83%EC%9D%80%20%EA%BA%BE%EC%9D%B4%EC%A7%80%20%EC%95%8A%EB%8A%94%20%EB%A7%88%EC%9D%8C
+  text_en: What matters is a heart that's broken but just does it anyway (중꺾그마)
+  note_en: Variation used as a Park Myung-soo quote
+- text: 중요한 것은 다 꺾어버리는 마음
+  note: DRX 철권 선수 무릎의 변형 드립
+  src: https://namu.wiki/w/%EC%A4%91%EC%9A%94%ED%95%9C%20%EA%B2%83%EC%9D%80%20%EA%BA%BE%EC%9D%B4%EC%A7%80%20%EC%95%8A%EB%8A%94%20%EB%A7%88%EC%9D%8C
+  text_en: What matters is a heart that breaks everything
+  note_en: Variant joke by DRX Tekken player Knee
+- text: 중요한 것은 꺾이지 않은 척 / 중요한 것은 꺾였다가 다시 펴는 마음
+  note: 데프트가 월즈 결승 5세트 때 마음이 꺾였었다고 밝힌 뒤 팬 반응
+  src: https://namu.wiki/w/%EC%A4%91%EC%9A%94%ED%95%9C%20%EA%B2%83%EC%9D%80%20%EA%BA%BE%EC%9D%B4%EC%A7%80%20%EC%95%8A%EB%8A%94%20%EB%A7%88%EC%9D%8C
+  text_en: What matters is pretending to be unbroken / What matters is a heart that broke and straightens again
+  note_en: Fan reactions after Deft said his heart broke in game 5
+- text: 중요한 것은 XXX.
+  note: 이적시장·정치판에서 이해 안 가는 일에 쓰는 조롱 변형 틀
+  src: https://namu.wiki/w/%EC%A4%91%EC%9A%94%ED%95%9C%20%EA%B2%83%EC%9D%80%20%EA%BA%BE%EC%9D%B4%EC%A7%80%20%EC%95%8A%EB%8A%94%20%EB%A7%88%EC%9D%8C
+  use: false
+- text: 중요한 건 깎이지 않는 머리(중깎머)
+  note: 조상현의 가발 회사 '위캔두잇' 사례
+  src: https://namu.wiki/w/%EC%A4%91%EC%9A%94%ED%95%9C%20%EA%B2%83%EC%9D%80%20%EA%BA%BE%EC%9D%B4%EC%A7%80%20%EC%95%8A%EB%8A%94%20%EB%A7%88%EC%9D%8C
+  text_en: 'What matters is hair that doesn''t get cut (short: 중깎머)'
+  note_en: A comedian's wig company "We Can Do It"
+- text: 연대생의 수능 중꺾마 6수만에 결국
+  note: 6수 끝에 붙은 사람 이야기 쇼츠 제목
+  src: https://www.youtube.com/shorts/9FcRiqDUU8M
+  best: true
+  text_en: 'A Yonsei student''s CSAT 중꺾마 (unbroken spirit): finally, on the 6th try'
+  note_en: Shorts title about someone who passed on the 6th try
+- text: 내 케이스 중꺾마.... 취켓팅 화이팅해본다
+  note: 표를 못 구했지만 취소표를 노려 보겠다는 글 제목(디시)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=rescene1&no=1186478
+  text_en: My case is 중꺾마 (never give up).... I'll try for canceled tickets
+  note_en: DC post title; no ticket, aiming for cancellations
+- text: 진정한 중꺾마네 ㄷㄷ
+  note: 포기 안 하는 출연자를 보고 쓴 글 제목(디시 나는솔로 갤)
+  src: https://gall.dcinside.com/board/view/?id=iamsolo&no=6754182
+  text_en: Now that's true 중꺾마 (never giving up), wow
+  note_en: 'DC I Am Solo gallery title: a cast member who won''t give up'

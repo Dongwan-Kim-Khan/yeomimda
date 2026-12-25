@@ -1,0 +1,110 @@
+id: baby-yoda
+name:
+  ko: 베이비 요다
+  en: Baby Yoda Drinking Soup
+aliases:
+- 그로구
+- Baby Yoda
+- Baby Yoda Drinking Soup
+- Baby Yoda Sipping Soup
+kind: image
+origin:
+  region: global
+  source: 디즈니+ 드라마 〈더 만달로리안〉 시즌 1 4화 (2019)
+  year: 2019
+  who: 그로구 (캐릭터)
+  line: null
+  look: 두 손으로 작은 그릇을 감싸 들고 큰 눈으로 앞을 보며 수프를 홀짝이는 초록색 아기 외계인
+  verified: web
+  src: https://knowyourmeme.com/memes/baby-yoda-drinking-soup
+  src2: https://namu.wiki/w/%EA%B7%B8%EB%A1%9C%EA%B5%AC
+fetch:
+  query:
+  - Baby Yoda drinking soup meme
+  - 베이비 요다 수프 짤
+  urls: []
+  local: null
+meaning: 남의 소동을 태연히 지켜보며 한 모금 마시는 표정
+explain: 2019년 11월 공개된 디즈니+ 〈더 만달로리안〉 시즌 1 4화에서 딘 자린과 카라 듄이 다투는 동안 그로구가 두 손으로 컵을 잡고 국물을 마시는 장면이다. 방영 당일 GIF가 올라오며
+  커밋 차 마시는 밈의 계보를 이었다. 엉망진창인 상황이나 남의 다툼을 조용히 관전할 때 쓴다.
+meaning_en: A reaction image of Grogu from The Mandalorian calmly sipping soup with both hands, used like the Kermit
+  sipping tea meme to watch chaos or drama unfold.
+emotion:
+- 관전
+- 태연함
+- 귀여움
+- 평온
+use_when:
+- 단체 톡방에서 두 사람이 논쟁하는 걸 조용히 눈팅할 때
+- 회사 회의실에서 다른 팀끼리 책임 공방을 벌일 때
+- 옆자리 조원 둘이 역할 분담으로 다투는데 나는 음료만 홀짝일 때
+- 친구 연애 싸움 썰을 카페에서 음료 마시며 들을 때
+use_when_en:
+- When lurking silently while two people argue in a group chat
+- When other teams blame each other in a meeting
+- When two teammates argue over who does what and you just sip your drink
+- When listening to a friend's relationship drama over coffee
+avoid:
+- 실제 피해자가 발생한 다툼이나 재난 소식
+- 상업 홍보물에 드라마 캡처 이미지를 무단으로 쓰기
+avoid_en:
+- Real conflicts or disasters involving victims
+- Using the copyrighted Disney+ still in commercial ads without permission
+swap:
+  keep:
+  - 두 손으로 컵을 들고 홀짝이는 태연한 태도
+  - 앞의 소동과 대비되는 평온한 눈빛
+  change:
+  - 지켜보고 있는 혼란스러운 상황
+  - 자막으로 얹는 속마음
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 정지 사진이나 짧은 2초 GIF로 소동 자막 아래에 조용히 띄우고, 소리 없이 슬쩍 밀어 넣으면 관전 느낌이 산다.
+  example:
+    situation: 단톡방에서 친구 둘이 탕수육 부먹 찍먹으로 싸울 때
+    text: 조용히 국물 마시며 구경하는 나
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2019-11
+risk:
+  level: high
+  note: 드라마 장면 캡처라 저작권은 디즈니·루카스필름에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 그로구
+  works:
+  - 더 만달로리안
+  situations:
+  - 관전
+  - 눈팅
+  - 체념
+  - 남의 싸움 구경
+  - 태연함
+  see:
+  - 초록 아기 외계인
+  - 큰 귀
+  - 두 손으로 든 그릇
+  - 망토
+  topic:
+  - 드라마
+  - 영어권 밈
+  - 캐릭터
+  - 표정 짤
+  from:
+  - 더 만달로리안
+  find:
+  - 수프 마시는 베이비 요다
+  - 컵 들고 구경하는 아기 요다
+  - 만달로리안 국물 마시는 짤
+  - 싸움 구경하며 차 마시는 짤
+  - 그로구 컵 짤

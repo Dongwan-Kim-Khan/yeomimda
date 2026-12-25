@@ -1,0 +1,128 @@
+id: wo-xing-shi
+name:
+  ko: 워싱스 (我姓石)
+  en: Wo Xing Shi
+aliases:
+- 워싱스
+- 워싱시
+- 워씽시
+- 워싱싱
+- 워씽시 챌린지
+- Wo Xing Shi
+- 난 석씨
+kind: sound
+origin:
+  region: global
+  source: 중화권 가수 구시(顾夕) 곡
+  year: 2022
+  who: 구시(顾夕)
+  line: 我姓石
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%E6%88%91%E5%A7%93%E7%9F%B3
+fetch:
+  query:
+  - 我姓石 틱톡 한국
+  - 워싱스 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=WYM_YJnUrjc
+    start: '0:00.5'
+    end: '0:14.5'
+    note: GUXI顾夕 - Topic(공식) — 아티스트 공식 Topic 채널의 음원 '我姓石 (Wo Xing Shi)'. 같은 채널의 원곡 판 l0u-Idk1jPM('我姓石（原唱）' 31초,
+      2025-11-04)도 있음(안 들어봄).
+  local: null
+meaning: 성씨별로 자기 자랑을 늘어놓는 신나는 중국 노래
+explain: 중화권 가수 구시가 2022년에 낸 곡으로, 절마다 성이 다른 인물이 자기를 뽐낸다. 2023년 하반기 국내 틱톡과 유튜브에서 유행했고 가운데 사람이 외치면 양옆이 춤추는 챌린지로도 퍼졌다.
+  자기소개로 허세를 부릴 때 쓴다.
+meaning_en: An upbeat Chinese song where each verse brags about a surname.
+emotion:
+- 신남
+- 자랑
+- 웃음
+use_when:
+- 신입생 환영회에서 성씨를 걸고 자기 자랑을 할 때
+- 동아리 부원을 한 명씩 거창하게 소개할 때
+- 삼 남매가 서로 자기가 제일 낫다고 우길 때
+- 팀원 셋이 번갈아 앞에 나와 춤을 출 때
+use_when_en:
+- When freshmen boast about themselves starting with their surname
+- When you introduce club members one by one with fanfare
+- When three siblings each claim to be the best
+- When three teammates take turns dancing up front
+avoid:
+- 외국어(중국어) 가사를 번역·옮겨 적어 자막으로 쓰기
+- 원곡을 길게 깔기
+- 음악 저작권을 확인하지 않고 학교·공모전 영상에 쓰기
+avoid_en:
+- Translating or copying the Chinese lyrics into captions
+- Playing the original song for long
+- School or contest entries
+swap:
+  keep:
+  - '''워싱스'' 반복 후렴'
+  change:
+  - 성씨·자기소개 자막
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1~2초. 자기소개 콩트 컷에 반복 후렴이 시작되는 박을 맞추고 원음으로 얹는다. 성씨·자기소개는 한국어 자막 한 줄만(가사 번역 없음).
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 노래에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 구시(顾夕)
+  works:
+  - 我姓石(2022-06-23 발표, 레이블 幻乐星球)
+  - 百家姓大全(明星版) 리믹스
+  situations:
+  - 자기자랑
+  - 허세
+  - 성씨 소개
+  - 챌린지
+  - 신나는 곡
+  - 틱톡
+  see:
+  - 성씨
+  topic:
+  - 노래
+  - 중국 밈
+  - 틱톡 챌린지
+  from:
+  - 틱톡
+  find:
+  - 성씨 자랑 노래
+  - 성이 뭐냐고
+  - 중국어 노래
+  - 절마다 성씨
+  - 중국 성 노래
+  - 신나는 중국 곡
+  - 자기자랑 노래
+  - 성씨 소개
+variants:
+- text: 안씻은 첫째와 깨끗한 셋째
+  note: '''씻''·''시'' 말장난으로 워싱시 음악을 깐 쇼츠 제목(뒤에 #我姓石)'
+  src: https://www.youtube.com/watch?v=sHt_sbUFajM
+  best: true
+  text_en: The unwashed firstborn and the clean third child
+  note_en: Shorts title punning on 'ssit/shi' over the song
+- text: 워씽시 챌린지
+  note: 가운데 사람이 '워씽시'를 외치면 뒤에 선 사람들이 자리를 바꿔 가며 제로투 춤을 추는 형식
+  src: https://namu.wiki/w/%E6%88%91%E5%A7%93%E7%9F%B3
+  use: false
+- text: 百家姓大全(明星版)
+  note: 6분 길이 리믹스, 중국 연예인 100명을 성씨별로 나눈 버전(원곡 약 50초~1:10보다 길고 느림)
+  src: https://namu.wiki/w/%E6%88%91%E5%A7%93%E7%9F%B3
+  use: false

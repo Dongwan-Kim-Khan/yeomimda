@@ -1,0 +1,126 @@
+id: joh-da-hand
+name:
+  ko: 좋~다 (손동작)
+  en: null
+aliases:
+- 좋🤙다👍
+- 좋다 손동작
+- 엄지 새끼손가락 손동작
+- 낭만부부 좋다
+kind: scene
+origin:
+  region: kr
+  source: 김해준 유튜브 '낭만부부' 성남 모란시장 편에 나온 시민의 손동작
+  year: 2026
+  who: 식당 회장님(모란시장)
+  line: 좋~다!
+  look: 리듬감 있는 손동작과 함께 길게 뽑는 '좋~다'
+  verified: checked
+  src: https://gogumafarm.kr/%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ec%95%8c%eb%a0%a4-%eb%8b%ac%eb%9e%ac%ec%a7%80-2026%eb%85%84-1%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+fetch:
+  query:
+  - 좋다 대한머릿고기협회 회장님
+  - 낭만부부 모란시장 좋다
+  urls:
+  - url: https://www.youtube.com/watch?v=zwAm2RisBwg
+    start: '25:53.5'
+    end: '25:59.5'
+    note: 김해준(공식) — 김해준 공식 낭만부부 모란시장 편 대한머릿고기협회 회장님이 리듬감 있게 두 손을 올리며 '좋~다!' 시전하는 첫 장면 (26:30.5-26:34.5에도 동일 손동작
+      재등장)
+  - url: https://youtu.be/zwAm2RisBwg
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: '''좋~다''를 늘이며 엄지와 새끼를 흔드는 동작'
+explain: 김해준 유튜브 '낭만부부' 성남 모란시장 편에서 우연히 인터뷰한 중년 시민의 손동작이 2026년 1월 무렵 퍼졌다. 엄지만 드는 대신 새끼손가락과 번갈아 흔든다. 흡족할 때 쓴다.
+meaning_en: A drawn-out 'so good' with thumb and pinky wiggling in turn
+emotion:
+- 만족
+- 흥겨움
+- 여유
+use_when:
+- 시장에서 갓 부친 전을 한 입 베어 물었을 때
+- 퇴근하고 뜨거운 탕에 몸을 푹 담갔을 때
+- 친구가 소개팅 잘됐다는 소식을 들려줄 때
+- 밀린 빨래가 볕에 바짝 말라 개어져 있을 때
+use_when_en:
+- When you bite into a freshly fried pancake at the market
+- When you sink into a hot bath after work
+- When a friend says the blind date went well
+- When the laundry backlog is sun-dried and folded
+avoid:
+- 일반인 출연자 영상을 그대로 쓰기
+- 손동작·길게 늘이는 억양 없이 글자만 쓰기
+- 상대를 비꼬는 어조로 쓰기
+avoid_en:
+- Using footage of the ordinary person who appeared, as is
+- Text only, without the hand move and the drawn-out intonation
+- Using it in a sarcastic tone toward someone
+swap:
+  keep:
+  - 길게 늘인 억양
+  - 손동작
+  change:
+  - 좋은 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 만족 리액션 컷에 길게 늘인 '좋~다'와 손동작을 박에 맞춘다. 원본 클립은 쓰지 않고 직접 재현한다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2026-01
+risk:
+  level: high
+  note: 실존 일반인이 나온 영상이라 원본 클립은 그대로 쓰지 않는 게 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김해준(낭만부부 채널)
+  works:
+  - 유튜브 김해준 '낭만부부'
+  situations:
+  - 칭찬
+  - 좋음
+  - 엄지
+  - 손동작
+  - 맛있음
+  - 기쁜 소식
+  - 브랜드 홍보
+  see:
+  - 손
+  - 엄지
+  - 새끼손가락
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 낭만부부
+  find:
+  - 좋다 손동작
+  - 엄지 새끼손가락 번갈아
+  - 길게 늘여 좋다
+  - 리듬 손동작
+  - 시장 인터뷰
+  - 기분 좋을 때
+  - 좋~다 춤
+variants:
+- text: 신상품·콘텐츠·케미 등 '좋다' 표현 어디에나 붙임
+  note: 브랜드 게시글에서도 사용. 댓글에선 손동작 이모지와 함께 언급
+  src: https://gogumafarm.kr/%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ec%95%8c%eb%a0%a4-%eb%8b%ac%eb%9e%ac%ec%a7%80-2026%eb%85%84-1%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+  use: false
+- text: 오늘 우리 브랜드에 좋은 소식이 있다면 지금 당장 사용해도 좋🤙다👍~
+  note: 고구마팜(마케팅 매체) 기사 문장 — 손동작을 🤙👍 이모지로 글자 사이에 넣어 씀
+  src: https://gogumafarm.kr/%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9c%a4%ec%a0%95%ec%95%84-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ec%95%8c%eb%a0%a4-%eb%8b%ac%eb%9e%ac%ec%a7%80-2026%eb%85%84-1%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+  text_en: 'If our brand has good news today, you can use this right now: 좋🤙다👍 (so good)~'
+  note_en: Gogumafarm article sentence with 🤙👍 for the hand motion

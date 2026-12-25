@@ -1,0 +1,149 @@
+id: hongcheol-eomneun-hongcheol-team
+name:
+  ko: 홍철 없는 홍철팀
+  en: Hongcheol-less Team Hongcheol
+aliases:
+- 홍철이 없는 홍철팀
+- 명수팀 vs 홍철없는 홍철팀
+- XX 없는 XX팀
+- 이름과 실제가 다른 것
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC) 빙고 특집(217회)
+  year: 2010
+  who: '박명수·유재석·정준하·정형돈 (당한 사람: 노홍철)'
+  line: '홍철팀 / 자막: 명수팀 vs 홍철없는 홍철팀 (유재석: "우린 ''홍철팀'' 이름 계속 쓸게요.")'
+  look: 가위바위보로 팀을 뽑는 장면. 박명수가 이겨 가위 손모양 그대로 "너."라며 노홍철을 지명, 마지막엔 "나~!"로 자기도 명수팀. 주저앉은 노홍철 + 자막
+  verified: checked
+  src: https://namu.wiki/w/%ED%99%8D%EC%B2%A0%20%EC%97%86%EB%8A%94%20%ED%99%8D%EC%B2%A0%ED%8C%80
+fetch:
+  query:
+  - 무한도전 빙고 홍철 없는 홍철팀
+  - 홍철팀 가위바위보 박명수 너
+  urls:
+  - url: https://www.youtube.com/watch?v=Ex_-fcwDyWk
+    start: '7:55.0'
+    end: '8:09.0'
+    note: MBCentertainment(공식) — 무한도전 서울 한바퀴 빙고(2010-09-25) 유재석 '홍철팀으로 쓸게요' 직후 '홍철이 없는 홍철팀 탄생', '명수팀 VS 홍철없는 홍철팀'
+      자막 장면 (박명수 '나~' 지명은 7:47.5)
+  local: null
+meaning: 'XX 없는 XX팀: 이름의 핵심이 빠진 채 이름만 남은 것'
+explain: 〈무한도전〉 빙고 특집에서 가위바위보로 팀을 뽑다 노홍철만 빠진 채 '홍철팀'이라는 이름만 남은 일. 이름만 남고 핵심이 빠진 팀이나 모임을 가리킬 때 쓴다.
+meaning_en: '''Team Hongcheol without Hongcheol'' — something that keeps its name but has lost its core.'
+emotion:
+- 어이없음
+- 허탈
+- 억울
+use_when:
+- 이름은 있는데 핵심이 빠진 걸 보여 줄 때(팀장 없는 팀, 주인공 없는 모임)
+- 룰의 허점을 파고들어 이긴 장면
+- 누가 다 뺏어 가고 껍데기만 남은 상황
+use_when_en:
+- Something missing its core (a team without its leader)
+- Winning by exploiting a loophole in the rules
+- When someone took everything and only the shell is left
+avoid:
+- MBC 원본 영상을 길게 쓰기(저작권)
+- 노홍철을 조롱하는 연출
+- 핵심이 빠진 구도 없이 평범한 팀 이름으로 쓰기
+avoid_en:
+- Long use of the original MBC footage (copyright)
+- Mocking Noh Hong-chul
+- Using it as an ordinary team name, with no 'core is missing' setup
+swap:
+  keep:
+  - '''XX 없는 XX팀'' 틀'
+  - 빠진 사람이 허탈하게 앉는 리액션
+  change:
+  - XX 자리(주인공·핵심 대상)
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 이름만 남고 핵심이 빠진 컷에 'XX 없는 XX팀' 틀을 박에 맞춘다. 허탈한 리액션 컷이 있으면 이어 붙인다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 장면이라 저작권은 방송사와 제작사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 노홍철
+  - 박명수
+  - 유재석
+  - 정준하
+  - 정형돈
+  - 하하
+  - 길
+  - 홍철(K리그 선수)
+  works:
+  - 무한도전 빙고 특집(217회, 2010-09-25)
+  - 오늘의유머 무한도전 게시판
+  - K리그
+  situations:
+  - 팀 짜기
+  - 가위바위보
+  - 이름뿐인 것
+  - 억지 룰
+  - 주도권 뺏김
+  - 없는 사람
+  - 조별과제 팀짜기
+  see:
+  - 가위바위보
+  - 가위
+  - 자막
+  topic:
+  - 예능
+  - 말투·대사
+  - 친구
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 팀 이름만 남음
+  - 가위바위보로 팀 뽑기
+  - 주저앉은 사람
+  - 핵심이 빠진 팀
+  - 조별과제 팀짜기
+  - 주도권 뺏김
+  - 팀장 없는 팀
+variants:
+- text: 내년부터 브이리그 홍철없는 홍철팀 되는거네 ㅋㅋㅋ
+  note: 디시 여자배구 갤 글 제목, 용병이 반 넘게 뛰는 리그를 두고
+  src: https://gall.dcinside.com/mgallery/board/view/?id=womanvolleyball&no=6319513
+  best: true
+  text_en: From next year the V-League becomes 홍철없는 홍철팀 (Team Hongcheol without Hongcheol) lol
+  note_en: DC Inside women's volleyball title; imports play over half
+- text: XX 없는 XX팀
+  note: 이름의 유래 요소가 빠진 상황에 쓰는 일반형
+  src: https://namu.wiki/w/%ED%99%8D%EC%B2%A0%20%EC%97%86%EB%8A%94%20%ED%99%8D%EC%B2%A0%ED%8C%80
+  use: false
+- text: 홍철 없는 홍철팀(K리그 선수 홍철이 교체·결장·이적한 팀)
+  note: 2020 시즌 홍철의 수원→울산 이적 때 언론도 인용
+  src: https://namu.wiki/w/%ED%99%8D%EC%B2%A0%20%EC%97%86%EB%8A%94%20%ED%99%8D%EC%B2%A0%ED%8C%80
+  use: false
+- text: 과즙 없는 게토레이(이름과 실제가 다른 예)
+  note: 예시 문장
+  src: https://namu.wiki/w/%ED%99%8D%EC%B2%A0%20%EC%97%86%EB%8A%94%20%ED%99%8D%EC%B2%A0%ED%8C%80
+  use: false
+- text: 아이네가 없는 이세돌 = 홍철없는 홍철팀
+  note: 디시 버튜버 갤 글 제목, 핵심 멤버가 빠진 그룹을 두고
+  src: https://gall.dcinside.com/mini/board/view/?id=vtubersnipe&no=16732240
+  text_en: Isegye Idol without Ine = 홍철없는 홍철팀 (Team Hongcheol without Hongcheol)
+  note_en: DC VTuber gallery title; a group missing its key member
+- text: 엄지 없는 화진덱으로 8장 사영 깨려는 사람 없겠지? 홍철 없는 홍철팀인데
+  note: 디시 림버스컴퍼니 갤 글, 핵심 카드 빠진 덱을 두고
+  src: https://gall.dcinside.com/mgallery/board/view/?id=limbuscompany&no=620206
+  text_en: Nobody would try chapter 8 with a 화진 deck missing 엄지, right? That's 홍철 없는 홍철팀 (a team without its core)
+  note_en: DC Limbus Company gallery post; a deck missing its key card

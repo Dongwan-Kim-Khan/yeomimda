@@ -1,0 +1,122 @@
+id: heeojijago-neon-nugunde
+name:
+  ko: 헤어지자고? 너 누군데?
+  en: Break up? Who are you?
+aliases:
+- 헤어지자고? 나 지금
+kind: format
+origin:
+  region: kr
+  source: 보이그룹 RIIZE 팬이 남긴 밈에서 유래(2024)
+  year: 2024
+  who: RIIZE 팬(원 게시자)
+  line: 헤어지자고? 너 누군데?
+  look: 틱톡·쇼츠·릴스 영상에 자막으로 쓰는 형식
+  verified: checked
+  src: https://namu.wiki/w/%ED%97%A4%EC%96%B4%EC%A7%80%EC%9E%90%EA%B3%A0%3F
+fetch:
+  query:
+  - 헤어지자고 너 누군데 밈
+  - 헤어지자고? 나 지금 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=4dh_TLat73E
+    start: '0:20.0'
+    end: '0:25.0'
+    note: 화면 하단에 'Talk 19 - "헤어지자고? 너 누군데?" 밈' 문구가 고정돼 있고 0:21~0:25에 당황한 고양이 물음표(????) 스티커와 함께 패러디 반응이 나옴.
+  local: null
+meaning: 헤어지자는 말에 '너 누군데' 하고 받아치는 코믹 반응
+explain: '''헤어지자고? 너 누군데?''로 이별 통보를 모르는 사람 말처럼 받아치는 코믹 반응. 2024년 RIIZE 팬이 남긴 밈에서 나왔고 영상 자막으로 쓴다.'
+meaning_en: 'Comic comeback to a breakup: ''Break up? Who are you?'''
+emotion:
+- 능청
+- 웃김
+use_when:
+- 갑자기 이별 통보 받은 상황극
+- '''너 누군데'' 모른 척 반응'
+- 헤어진 전 애인에게서 연락이 왔는데 모른 척할 때
+- 수업에 안 나온 팀원이 나타나 같은 팀이라고 할 때
+- 밥값 낸 적 없던 친구가 이제 와 친한 척할 때
+use_when_en:
+- Skit about a sudden breakup
+- Pretending not to know them
+- When an ex texts you and you pretend not to know them
+- When a no-show teammate says they're on your team
+- When a friend who never pays suddenly acts close
+avoid:
+- 진짜 이별 통보나 연인 간 상처를 놀리는 데 쓰기
+- 상황극 없이 글자만 올리기(상대 모른 척 연기가 필요)
+- 특정 아이돌 팬덤을 조롱하는 느낌으로 쓰기
+avoid_en:
+- Using it to tease a real breakup or a couple's real hurt
+- Posting just the text with no skit (act like you don't know the person)
+- Using it in a way that feels like mocking an idol fandom
+swap:
+  keep:
+  - '''헤어지자고? 너 누군데?'' 문형'
+  change:
+  - 상황
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초, 무음. 이별 통보 컷과 모른 척하는 컷을 한 박씩 붙이고 자막 한 줄만 넣는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - RIIZE 팬
+  works:
+  - RIIZE(보이그룹)
+  situations:
+  - 이별
+  - 연애
+  - 틱톡
+  - 숏폼 영상
+  - 받아치기
+  - 능청
+  see:
+  - 연인
+  - 커플
+  topic:
+  - 연애
+  - 말투·대사
+  - 아이돌
+  from:
+  - 라이즈
+  find:
+  - 이별 통보에 받아침
+  - 헤어지자는데 누구냐고
+  - 쿨하게 거절
+  - 이별 반응 영상
+  - 너 누군데 반응
+  - 숏폼 연애 대사
+  - 헤어지는 상황 개그
+  - 모른 척 받아치기
+variants:
+- text: 헤어지자고..? 너 누군데?✨ 비긴어게인 고막 남친 플레이리스트
+  note: JTBC 공식 채널이 이별 노래 플레이리스트 제목에 붙임
+  src: https://www.youtube.com/watch?v=CRTpdIrftAM
+  best: true
+  text_en: Break up..? 너 누군데 (who are you)?✨ Begin Again sweet-voiced boyfriend playlist
+  note_en: JTBC official channel's breakup-song playlist title
+- text: 헤어지자고? 나 지금
+  note: 앞뒤를 바꾼 변형
+  src: https://namu.wiki/w/%ED%97%A4%EC%96%B4%EC%A7%80%EC%9E%90%EA%B3%A0%3F
+  use: false
+- text: 헤어지자고? 너 누군데🤭 없던 소식도 그리워지는 김수아,정세빈의 ‘니소식’
+  note: 이별 노래 커버 무대 영상 제목 앞머리에 붙임
+  src: https://www.youtube.com/watch?v=Y_U3z7s0EZI
+  text_en: Break up? Who are you?🤭 Kim Su-a and Jung Se-bin's 'Your News' makes you miss news that never was
+  note_en: put at the start of a breakup-song cover video title

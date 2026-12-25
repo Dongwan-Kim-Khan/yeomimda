@@ -1,0 +1,112 @@
+id: cheeseball-song
+name:
+  ko: 오늘 나는 찌그러진 치즈볼이 될 거야
+  en: null
+aliases:
+- 찌그러진 치즈볼
+kind: sound
+origin:
+  region: kr
+  source: 유튜버 행복한피자빵이 타입캐스트 TTS로 만든 음악 〈오늘 나는 찌그러진 치즈볼이 될 거야〉 (냉장고에서 눅눅해진 치즈볼에서 영감)
+  year: 2026
+  who: 행복한피자빵
+  line: 오늘 나는 찌그러진 치즈볼이 될 거야
+  look: TTS 목소리로 부르는 노래(영상)
+  verified: checked
+  src: https://namu.wiki/w/%EC%98%A4%EB%8A%98%20%EB%82%98%EB%8A%94%20%EC%B0%8C%EA%B7%B8%EB%9F%AC%EC%A7%84%20%EC%B9%98%EC%A6%88%EB%B3%BC%EC%9D%B4%20%EB%90%A0%20%EA%B1%B0%EC%95%BC
+fetch:
+  query:
+  - 오늘 나는 찌그러진 치즈볼이 될 거야 행복한피자빵
+  urls:
+  - url: https://www.youtube.com/watch?v=RsudFRR72J4
+    start: '0:00.0'
+    end: '0:06.0'
+    note: '행복한피자빵 HappyPizzaBread(공식) — 작곡자 본인 채널 14초 쇼츠(2026-05-03). 자막: 0:00 ''오늘 나는 치즈볼이 될 거야'' 반복, 후렴 0:08·0:12
+      반복.'
+  local: null
+meaning: 눅눅해진 치즈볼 신세를 노래하는 TTS 곡
+explain: 유튜버 행복한피자빵이 AI 음성 서비스 타입캐스트로 만든 노래다. 먹다 남긴 치즈볼이 냉장고에서 눅눅해진 모습을 보고 만들었다. 제목의 낱말을 바꿔 가며 의욕 없이 축 늘어지겠다고 선언할
+  때 쓴다.
+meaning_en: A TTS song about turning into a soggy, squashed cheese ball
+emotion:
+- 무기력
+- 귀찮음
+- 병맛
+use_when:
+- 시험이 끝난 다음 날 이불에서 한 발짝도 안 나갈 때
+- 비에 쫄딱 젖은 채 자취방에 돌아와 바닥에 뻗을 때
+- 야근 다음 날 소파와 한 몸이 되어 있을 때
+- 약속이 취소되자마자 잠옷으로 갈아입고 흐물거릴 때
+use_when_en:
+- When you don't leave the blanket the day after exams
+- When you come home drenched and collapse on the floor
+- When you fuse with the sofa the day after overtime
+- When plans get cancelled and you instantly melt into pajamas
+avoid:
+- 진짜 우울·무기력을 가볍게 놀리는 용도
+- TTS 곡 길게 틀기(개인 크리에이터 음원)
+- '''오늘 나는 ○○이 될 거야'' 문형 없이 곡만 쓰기'
+avoid_en:
+- Making light of real depression or lethargy
+- Playing the TTS song for long (an individual creator's track)
+- Using the song without the 'Today I'll be a ○○' pattern
+swap:
+  keep:
+  - '''오늘 나는 찌그러진 치즈볼이 될 거야'' 첫 줄'
+  change:
+  - 치즈볼 → 다른 낱말
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 축 늘어진 내 모습 컷에 노래 첫 소절 2~3초를 낮게 깔고, 제목 문형의 낱말만 바꿔 자막으로 쓴다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 개인 크리에이터가 만든 음원과 영상이라 그대로 쓰는 건 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 행복한피자빵
+  works:
+  - 타입캐스트(TTS 서비스)
+  situations:
+  - 눅눅함
+  - 찌그러짐
+  - TTS 노래
+  - 치킨
+  - 치즈볼
+  - 냉장고
+  - 수익창출 정지
+  - 우울
+  see:
+  - 치즈볼
+  - 냉장고
+  topic:
+  - 음식
+  - 노래
+  - AI·기술
+  - 효과음
+  find:
+  - 눅눅해지는 치즈볼
+  - 로봇 목소리 노래
+  - 냉장고 속 음식 노래
+  - TTS 목소리 노래
+  - 찌그러진 과자
+  - 음식 의인화 노래
+variants:
+- text: 오늘나는식어터진치즈볼이될거야
+  note: '디시 케이팝콘텐츠갤 글 제목: ''찌그러진''을 ''식어터진''으로 바꿔 씀'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kpopcontent&no=247857
+  best: true
+  text_en: Today I'm going to be a stone-cold cheese ball
+  note_en: 'DC Inside K-pop board title: "squashed" swapped for "cold"'

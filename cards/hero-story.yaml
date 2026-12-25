@@ -1,0 +1,128 @@
+id: hero-story
+name:
+  ko: 이것은 내가 최고의 히어로가 되기까지의 이야기다
+  en: null
+aliases:
+- 이것은 내가 ~가 되기까지의 이야기다
+kind: line
+origin:
+  region: kr
+  source: 애니메이션 <나의 히어로 아카데미아> 1화 끝(올마이트 장면 뒤) 주인공 독백. 2026-09 무렵 다시 유행
+  year: 2026
+  who: null
+  line: 말하는 것을 깜빡 잊었다. 이것은 내가 최고의 히어로가 되기까지의 이야기다.
+  look: null
+  verified: checked
+  src: https://gogumafarm.kr/%eb%82%b4%ea%b0%80-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b4%ec%97%88%ec%9c%bc%eb%a9%b4-%ec%9d%b4-%eb%b0%88%ec%9d%80-%ea%bc%ad-%ec%86%8c%ea%b0%9c%ed%95%98%ea%b3%a0-%ec%8b%b6%ec%9d%8c-2026/
+fetch:
+  query:
+  - 이것은 내가 최고의 히어로가 되기까지의 이야기다
+  urls:
+  - url: https://www.youtube.com/watch?v=bE7nAi5xA4U
+    start: '3:29.5'
+    end: '3:39.5'
+    note: 나의 히어로 아카데미아 1화 올마이트 연설 장면 팬 업로드(영어 더빙 HD, 3분 40초, 2019-10-03, 공식 아님). 3:12~3:29에 'you too can become
+      a hero', 'Dreams can become reality' 대사가 나옴.
+  - url: https://youtu.be/PuDA9k-d8jo
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 영상 전체를 한 문장으로 암시하는 나레이션 문구.
+explain: 애니메이션 〈나의 히어로 아카데미아〉 1화 끝의 주인공 독백 '이것은 내가 최고의 히어로가 되기까지의 이야기다'. 영상 전체를 한 문장으로 암시하는 첫머리 나레이션으로 쓴다.
+meaning_en: '"This is the story of how I became the greatest hero" — a narration line that hints at the whole video
+  in one sentence.'
+emotion:
+- 비장함
+- 웃음
+use_when:
+- 영상 시작 나레이션 자막
+- 새 학기 브이로그 첫 장면에서 각오를 밝힐 때
+- 백수에서 창업자가 되는 이야기를 시작할 때
+- 평범한 대학생이 갑자기 사건에 휘말리기 직전일 때
+use_when_en:
+- Opening narration caption
+- When you open a new-semester vlog with a bold declaration
+- When you start the tale of going from jobless to founder
+- When an ordinary student is about to be pulled into something big
+avoid:
+- 원작 만화 장면을 그대로 쓰기(저작권)
+- 영상 전체와 안 맞는 영웅 서사로 쓰기
+- 문장을 바꿔 원형(이것은 내가 ~ 이야기다)을 잃기
+avoid_en:
+- Using the original manga scenes as is (copyright)
+- Using it as a hero story that doesn't fit the whole video
+- Rewording it so the original 'This is the story of how I ~' form is lost
+swap:
+  keep:
+  - 이것은 내가 ~ 이야기다
+  change:
+  - ~ 자리
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 3초. 영상 시작 컷에 '이것은 내가 ~ 이야기다' 문구를 박에 맞춰. 소리 없음.
+  example:
+    situation: F 받은 과목 재수강 첫날
+    text: 이것은 내가 A+를 받기까지의 이야기다.
+    situation_en: First day retaking the class I failed
+    text_en: This is the story of how I got an A+.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  popular_since: 2026-09
+risk:
+  level: mid
+  note: 문구는 괜찮지만 원작 장면에는 저작권이 있어요.
+examples: []
+updated: '2026-12-15'
+labels:
+  people:
+  - 진돌
+  - 통닭천사
+  works:
+  - 나의 히어로 아카데미아
+  situations:
+  - 한 문장 요약
+  - 성장 서사
+  - 영상 제목
+  - 독백
+  - 복선
+  - 도전 과정
+  - 다이어트
+  see:
+  - 애니 캐릭터
+  - 주인공
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 일본 밈
+  from:
+  - 나의 히어로 아카데미아
+  - 히로아카
+  find:
+  - 내가 ~가 되기까지의 이야기
+  - 영상 시작 나레이션
+  - 말하는 걸 깜빡했다
+  - 이야기 시작 멘트
+  - 주인공 독백
+  - 결말 암시 문장
+  - 히어로 만화 나레이션
+  - 최고가 되기까지
+variants:
+- text: 이것은 내가 어떻게 용서받는가에 대한 이야기다
+  note: 유튜버 진돌이 비싼 카메라 구매 후 부인을 설득하는 영상에 붙인 제목
+  src: https://gogumafarm.kr/%eb%82%b4%ea%b0%80-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b4%ec%97%88%ec%9c%bc%eb%a9%b4-%ec%9d%b4-%eb%b0%88%ec%9d%80-%ea%bc%ad-%ec%86%8c%ea%b0%9c%ed%95%98%ea%b3%a0-%ec%8b%b6%ec%9d%8c-2026/
+  best: true
+  text_en: This is the story of how I get forgiven
+  note_en: YouTuber Jindol's video after buying a pricey camera
+- text: 이것은 내가 78kg가 되고 나서의 이야기다
+  note: 유튜버 통닭천사가 다이어트 과정 콘텐츠에 붙인 제목
+  src: https://gogumafarm.kr/%eb%82%b4%ea%b0%80-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b4%ec%97%88%ec%9c%bc%eb%a9%b4-%ec%9d%b4-%eb%b0%88%ec%9d%80-%ea%bc%ad-%ec%86%8c%ea%b0%9c%ed%95%98%ea%b3%a0-%ec%8b%b6%ec%9d%8c-2026/
+  text_en: This is the story of what happened after I became 78 kg
+  note_en: title YouTuber Tongdak Cheonsa gave his diet content

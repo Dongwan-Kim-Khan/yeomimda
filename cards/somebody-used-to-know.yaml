@@ -1,0 +1,116 @@
+id: somebody-used-to-know
+name:
+  ko: Somebody Used to Know
+  en: Somebody That I Used to Know (Lore Meme)
+aliases:
+- Somebody That I Used to Know
+- 고티에
+- Lore vs Lore
+- Gotye Wokeuplikethis
+kind: sound
+origin:
+  region: global
+  source: Gotye (feat. Kimbra) — 〈Somebody That I Used to Know〉 (2011)
+  year: 2011
+  who: 고티에(Gotye), 킴브라(Kimbra)
+  line: Somebody That I Used to Know
+  look: 고티에 노래와 카티 비트를 섞은 리믹스를 깔고 두 작품의 설정을 비교하는 짤
+  verified: checked
+  src: https://knowyourmeme.com/memes/gotye-wokeuplikethis-hyperborea
+  src2: https://meme.com/memes/somebody-that-i-used-to-know
+fetch:
+  query:
+  - Somebody That I Used to Know lore
+  - Gotye wokeuplikethis
+  - 고티에 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=8UVNT4wvIGY
+    start: '1:58.9'
+    end: '2:02.9'
+    note: 공식 뮤직비디오 후렴의 제목 구절
+  local: null
+meaning: 작품 세계관을 비교하거나 남남이 된 옛 인연을 말할 때 트는 노래
+explain: 2011년 고티에와 킴브라가 낸 이별 노래다. 2019년 BLACCMASS가 플레이보이 카티 곡과 섞은 매시업이 2020년 10월 무렵부터 두 작품의 설정을 비교하는 'Lore vs.
+  Lore' 짤에 쓰이며 퍼졌다. 제목처럼 이제 남남이 된 사이를 떠올릴 때도 쓴다.
+meaning_en: Gotye and Kimbra's 2011 hit, widely reused in a 2019 mashup with Playboi Carti's 'wokeuplikethis*' for
+  fast-paced 'Lore vs. Lore' comparison edits and breakup jokes.
+emotion:
+- 비장
+- 허무
+- 아련
+- 과장
+use_when:
+- 게임의 단순한 실제 플레이와 방대한 세계관 설정을 대비할 때
+- 시리즈물·애니메이션의 초기와 후반 서사를 빠르게 비교할 때
+- 전 애인이나 연락 끊긴 친구가 완전 남남이 된 상황을 짚을 때
+- 두 게임 가운데 어느 쪽 뒷이야기가 더 무거운지 겨룰 때
+use_when_en:
+- When contrasting simple gameplay with a game's wildly complex lore
+- When rapidly comparing how a story or series escalated over time
+- When joking about an ex or old friend becoming a total stranger
+- When arguing which of two games has the heavier backstory
+avoid:
+- 음모론·혐오 성향 이미지가 섞인 해외 원본 짤 그대로 재사용하기
+- 원곡·리믹스 음원을 상업 광고에 허락 없이 넣기
+avoid_en:
+- Reusing conspiracy or offensive imagery from certain overseas edits
+- Using the song or remix in commercial ads without licensing
+swap:
+  keep:
+  - 비트가 터지며 장면이 고속 전환되는 리듬
+  - 서사(Lore)의 규모를 대비하는 구성
+  change:
+  - 비교하는 두 대상(게임·작품·일상)
+  - 과거와 현재의 사진·클립
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 비트가 터지는 리믹스 구간에 두 작품이나 과거·현재 컷을 빠르게 교차 편집하면 느낌이 산다.
+  example:
+    situation: 신입 때 나 vs 3년 차 야근러 나를 비교하는 영상
+    text: 내 일상 Lore
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2020-10
+risk:
+  level: high
+  note: 원곡과 매시업 모두 상업 음원이라 영상에 그대로 넣으면 저작권 제한이 걸릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Gotye
+  - Kimbra
+  - Playboi Carti
+  works: []
+  situations:
+  - 세계관 비교
+  - 과거 회상
+  - 옛 인연
+  - 반전
+  see:
+  - 빠른 화면 전환
+  - 세계관 비교 글자
+  - 바디 페인팅 뮤비
+  topic:
+  - 노래
+  - 영어권 밈
+  - 비교·대결
+  - 게임
+  from:
+  - 유튜브
+  - iFunny
+  - 틱톡
+  find:
+  - 세계관 비교 브금
+  - 고티에 리믹스
+  - 게임 설정 vs 플레이 노래
+  - 이제는 남남 노래

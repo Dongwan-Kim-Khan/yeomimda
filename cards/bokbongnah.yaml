@@ -1,0 +1,140 @@
+id: bokbongnah
+name:
+  ko: 복복낳
+  en: Revenge begets revenge
+aliases:
+- 복수는 복수를 낳는다
+- 복수는 복수를 낳는 법
+- 복복낳 판파니
+kind: line
+origin:
+  region: kr
+  source: 유튜버 판파니 층간소음 복수 영상 시리즈(2018)
+  year: 2018
+  who: 판파니(말을 한 건 윗집 아줌마)
+  line: 복수는 복수를 낳는 법이에요
+  look: 판파니 영상 자막·합성
+  verified: checked
+  src: https://namu.wiki/w/%EB%B3%B5%EB%B3%B5%EB%82%B3
+  src2: null
+fetch:
+  query:
+  - 복복낳 판파니
+  - 복수는 복수를 낳는다 판파니
+  urls:
+  - url: https://www.youtube.com/watch?v=xxVkQD3k4B0
+    start: '0:59.5'
+    end: '1:03.0'
+    note: 판파니 얼굴 위 큰 글자 '복복낳~~~ / 혹시 복복낳이라고 아세요?'가 뜨는 장면
+  local: null
+meaning: 앙갚음에 또 앙갚음할 때 쓰는 줄임말
+explain: '''복수는 복수를 낳는다''의 줄임말. 유튜버 판파니의 층간소음 복수 영상에서 윗집 아줌마가 한 말이 퍼졌고, 장난이나 앙갚음을 서로 되갚는 상황에서 쓴다.'
+meaning_en: Short for 'revenge begets revenge' — getting back at someone who got back at you.
+emotion:
+- 복수
+- 웃김
+use_when:
+- 서로 장난을 되갚는 장면
+- 룸메이트 장난에 베개를 던져 되갚을 때
+- 친구가 내 사진을 몰래 올려서 나도 그 친구 사진을 올릴 때
+- 동생이 내 과자를 먹어서 나도 동생 간식을 먹을 때
+use_when_en:
+- Two people pranking each other back
+- When you throw a pillow back at your roommate's prank
+- When a friend posts your photo so you post theirs back
+- When your sibling eats your snack so you eat theirs
+avoid:
+- 가벼운 장난이 아니라 진짜 보복·괴롭힘 상황에 쓰기
+- '''복복낳'' 약칭을 길게 풀어 쓰기(줄임말이 핵심)'
+- 2018년에 유행한 말인데 지금 10대에게 새 밈처럼 소개하기
+avoid_en:
+- Using it for real revenge or bullying, not light pranks
+- Spelling out the short form (the abbreviation is the point)
+- Presenting it as new to today's teens (it was a 2018 school trend)
+swap:
+  keep:
+  - 약칭 '복복낳'
+  change:
+  - 상황 자막
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 서로 장난을 되갚는 두 번째 컷에 올린다.
+  example:
+    situation: 내 아이스크림 먹은 친구 것 나도 먹음
+    text: 복복낳
+    situation_en: Ate the ice cream of the friend who ate mine
+    text_en: 복복낳 (revenge begets revenge)
+tts:
+  ok: true
+  read: '**복복**낳~'
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: 2018년에 초중등 학생 중심으로 유행해서 20대에게는 추억의 말이에요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 판파니
+  - 최케빈(사용한 유튜버)
+  - 핫소스
+  - 더블비
+  works:
+  - 판파니 층간소음 복수 영상
+  - 네이버 어학사전 등재
+  situations:
+  - 앙갚음
+  - 복수
+  - 층간소음
+  - 맞대응
+  - 보복
+  - 악순환
+  - 싸움
+  - 신조어
+  see:
+  - 글자 자막
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 집·이사
+  from:
+  - 판파니
+  find:
+  - 복수의 복수
+  - 앙갚음에 또 앙갚음
+  - 층간소음 복수
+  - 보복 반복
+  - 끝없는 복수
+  - 복수 줄임말
+variants:
+- text: 나도 사람인지라 복복낳 하게되네
+  note: 디시 마이너갤 글 제목, 당한 만큼 갚아 주게 된다며
+  src: https://gall.dcinside.com/mgallery/board/view/?id=qmfzh&no=764833
+  best: true
+  text_en: I'm only human, so I end up doing 복복낳 (revenge for revenge)
+  note_en: DC minor gallery title; paying back what you got
+- text: 복수는 복수를 낳는 법이에요, 다음부터 찾아오지 마세요!
+  note: 윗집 아줌마의 원 대사. 복복낳은 이를 판파니가 줄인 말
+  src: https://namu.wiki/w/복복낳
+  use: false
+- text: 복수는 복수를 낳는 법
+  note: 줄임 전 문형
+  src: https://namu.wiki/w/복복낳
+  use: false
+- text: '이 드라마의 교훈: 폭폭낳 복복낳ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ'
+  note: 디시 모범택시 갤 글 제목, 복수극 드라마 감상
+  src: https://gall.dcinside.com/board/view/?id=deluxetaxi&no=6257
+  text_en: 'Lesson of this drama: violence begets violence, 복복낳 (revenge begets revenge) lol'
+  note_en: DC Taxi Driver gallery title; revenge drama review
+- text: 복복낳!!!하지만 또복수!!
+  note: 디시 모범택시 갤 글 제목, 복수가 끝없이 이어지는 전개에
+  src: https://gall.dcinside.com/board/view/?id=deluxetaxi&no=8280
+  text_en: 복복낳 (revenge begets revenge)!!! But revenge again!!
+  note_en: DC Inside Taxi Driver board title; on endless revenge plot

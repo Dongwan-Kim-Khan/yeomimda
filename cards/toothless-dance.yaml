@@ -1,0 +1,122 @@
+id: toothless-dance
+name:
+  ko: 투슬리스 댄스
+  en: Dancing Toothless
+aliases:
+- Toothless Dance
+- 물풍경시티 투슬리스
+- 춤추는 투슬리스
+kind: scene
+origin:
+  region: global
+  source: Cas van de Pol 〈드래곤 길들이기〉 요약 애니 (2023)
+  year: 2023
+  who: 투슬리스 (캐릭터)
+  line: null
+  look: 2D로 둥글고 엉뚱하게 그린 검은 용 투슬리스가 두 발로 서서 통통 뛰며 흔드는 춤
+  verified: checked
+  src: https://namu.wiki/w/%ED%88%AC%EC%8A%AC%EB%A6%AC%EC%8A%A4
+  src2: https://knowyourmeme.com/memes/dancing-toothless
+fetch:
+  query:
+  - 투슬리스 댄스 원본
+  - Dancing Toothless Driftveil City
+  urls:
+  - url: https://www.youtube.com/watch?v=4dDUWRWqcIo
+    start: '1:35.2'
+    end: '1:43.2'
+    note: 요약 애니 속 투슬리스가 춤을 추는 장면
+  local: null
+meaning: 신나는 게임 음악에 맞춰 어설프게 흔드는 용의 춤
+explain: 유튜버 Cas van de Pol이 2023년 12월 올린 〈드래곤 길들이기〉 요약 애니에서 투슬리스가 〈포켓몬스터 블랙·화이트〉의 물풍경시티 음악에 맞춰 춤추는 장면이다. 동작은 2018년
+  춤추는 도마뱀 밈에서 따왔다. 뜬금없이 신나는 분위기나 그린스크린 합성으로 웃음을 줄 때 쓴다.
+meaning_en: A goofy 2D animation of Toothless from How to Train Your Dragon bouncing and dancing to Pokémon's Driftveil
+  City theme, widely edited onto green screens.
+emotion:
+- 신남
+- 엉뚱함
+- 중독성
+- 귀여움
+use_when:
+- 금요일 마지막 수업이 휴강 뜬 걸 확인했을 때
+- 막내 알바생이 드디어 마감 정산을 혼자 끝냈을 때
+- 게임에서 연패하다 드디어 한 판 이겨서 들떴을 때
+- 진지한 회의 끝자락에 별것 아닌 농담이 터졌을 때
+- 방 청소를 겨우 끝내고 혼자 뿌듯하게 서 있을 때
+use_when_en:
+- When you find out Friday's last class is canceled
+- When a new part-timer finishes closing the register solo
+- When you finally win one match after a losing streak
+- When a silly joke lands at the end of a serious meeting
+- When you finish cleaning your room and celebrate alone
+avoid:
+- 슬프거나 엄숙한 추모·사과 영상
+- 상업 광고에 요약 애니 화면과 게임 BGM을 허락 없이 넣기
+avoid_en:
+- Sad, somber memorials or apology videos
+- Commercial ads using the fan animation and game track without permission
+swap:
+  keep:
+  - 엉뚱하고 탄력 있는 춤 동작
+  - 흥겨운 리듬과의 조합
+  change:
+  - 합성할 배경 장소
+  - 춤추는 캐릭터나 대상
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 4~8초, 원음 그대로 얹고 그린스크린 버전을 배경 위에 띄운다. 앞 장면의 기쁨이나 어이없는 정적 직후 바로 붙인다.
+  example:
+    situation: 팀플 발표가 끝나고 교수님 반응이 좋았을 때
+    text: (신나는 음악과 함께 투슬리스 댄스 클립 재생)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2023-12
+risk:
+  level: high
+  note: 애니메이션은 유튜버 창작물이고 캐릭터와 배경음악 저작권은 각각 드림웍스와 포켓몬 쪽에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 투슬리스
+  - 히컵
+  - Cas van de Pol
+  works:
+  - 드래곤 길들이기
+  - 포켓몬스터 블랙·화이트
+  situations:
+  - 춤
+  - 신남
+  - 축하
+  - 합성
+  - 반전 분위기
+  see:
+  - 검은 용
+  - 두 발로 춤
+  - 2D 애니메이션
+  - 그린스크린
+  topic:
+  - 유튜버·스트리머
+  - 애니·만화
+  - 게임
+  - 영어권 밈
+  - 캐릭터
+  - 춤
+  from:
+  - 드래곤 길들이기
+  - 포켓몬스터 블랙·화이트
+  find:
+  - 춤추는 검은 용
+  - 용이 두 발로 흔드는 짤
+  - 드래곤 길들이기 춤 밈
+  - 물풍경시티 브금 춤
+  - 도마뱀 춤 패러디 용
+  - 투슬리스 그린스크린

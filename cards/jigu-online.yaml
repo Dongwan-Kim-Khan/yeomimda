@@ -1,0 +1,110 @@
+id: jigu-online
+name:
+  ko: 지구 온라인
+  en: Earth Online
+aliases:
+- Earth Online
+kind: format
+origin:
+  region: kr
+  source: 인터넷 커뮤니티 밈
+  year: null
+  who: ''
+  line: null
+  look: 현실의 날씨·사회 사건을 온라인 게임 서버, 운영진, 패치노트 문체로 바꿔 적는 글
+  verified: web
+  src: https://namu.wiki/w/%EC%A7%80%EA%B5%AC%20%EC%98%A8%EB%9D%BC%EC%9D%B8
+  src2: https://m.ruliweb.com/community/board/300143/read/75904656
+fetch:
+  query:
+  - 지구 온라인
+  - 지구 온라인 패치노트
+  urls: []
+  local: null
+meaning: 현실 세계를 온라인 게임에 빗대어 부조리와 일상을 풍자하는 틀
+explain: 디시인사이드, 에펨코리아, 루리웹, 아카라이브 등 여러 커뮤니티에서 쓰는 틀이다. 나라를 서버(한국섭·미국섭), 사건이나 이상기후를 업데이트나 버그로 부르며, '운영진이 일 안 한다'는
+  식으로 현실의 불합리함을 게임 패치노트처럼 비틀어 말할 때 쓴다.
+meaning_en: A satire format treating real life like an MMORPG—nations as servers, weather or disasters as patches
+  or bugs, and fate as careless developers.
+emotion:
+- 풍자
+- 자조
+- 체념
+- 웃김
+use_when:
+- 여름 폭염이나 겨울 한파가 갑자기 심해져 날씨를 패치 오류처럼 놀릴 때
+- 월세나 물가가 계속 오르는 상황을 게임 난이도 상향으로 비유할 때
+- 봄과 가을이 짧아진 걸 계절 시스템 밸런스 실패로 표현할 때
+- 예상치 못한 사건사고 뉴스가 연이어 터져 '스토리 작가'를 찾을 때
+- 알바 시급보다 야근 업무가 버겁게 느껴져 '밸런스 패치'를 외칠 때
+use_when_en:
+- When joking about extreme summer heat or winter cold as a faulty weather patch
+- When comparing rising rent and grocery prices to an unfair difficulty spike
+- When calling shorter spring and fall a broken seasonal balance update
+- When reacting to bizarre consecutive news stories by blaming the 'writers'
+- When part-time work feels way harder than the pay, begging for a balance patch
+avoid:
+- 실제 인명 피해가 큰 재난이나 사고를 게임 이벤트로 가볍게 놀리는 글
+- 자살이나 자해를 암시하는 '로그아웃·탈퇴' 농담
+avoid_en:
+- Joking about fatal disasters or tragedies as game events
+- Self-harm or suicide jokes disguised as 'logging out' or 'quitting'
+swap:
+  keep:
+  - 현실을 온라인 게임 용어(서버·패치·버그·운영진)로 치환
+  change:
+  - 비유할 날씨·사건·현실 문제
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 게임 공지창 모양의 자막 창에 진지한 공지 문체로 적으면 웃음 포인트가 산다.
+  example:
+    situation: 7월 장마 끝나자마자 폭염특보가 연달아 떴을 때
+    text: '[패치노트] 한국섭 여름 온도 버그가 정상화되었습니다.'
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 형식만 빌려 쓰는 글감이라 저작권 걱정 없이 활용할 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 날씨 불평
+  - 사회 풍자
+  - 자조
+  - 패치노트 패러디
+  see:
+  - 패치노트
+  - 게임 UI 패러디
+  topic:
+  - 게임
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 디시인사이드
+  - 루리웹
+  - 에펨코리아
+  find:
+  - 현실을 게임처럼 말하는 밈
+  - 한국섭 패치노트
+  - 운영진 일 안 하네 현실
+  - 인생 게임 비유
+variants:
+- text: 패치노트ㅡ 안녕하세요. 지구온라인 유저여러분.
+  note: 2026년 7월 루리웹 유머 게시판에서 한국 여름 폭염을 기후 동기화 오류 수정과 '이중 열돔' 패치로 비튼 글 제목
+  src: https://m.ruliweb.com/community/board/300143/read/75904656
+  text_en: Patch Notes — Hello, Earth Online players.
+  note_en: A July 2026 Ruliweb post satirizing Korea's summer heat wave as a climate sync bug fix and a new double
+    heat dome patch

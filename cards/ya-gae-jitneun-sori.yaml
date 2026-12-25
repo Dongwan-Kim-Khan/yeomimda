@@ -1,0 +1,146 @@
+id: ya-gae-jitneun-sori
+name:
+  ko: 야 개 짖는 소리 좀 안 나게 하라
+  en: Hey, stop the dog barking
+aliases:
+- 아저씨의 외침
+- 분노의 사자후
+- 개 짖는 소리 좀 안 나게 하라
+- 야!! 개 짖는 소리
+- 시청각교실 생활의 소리
+- 한국의 빌헬름 비명
+kind: sound
+origin:
+  region: kr
+  source: 두시탈출 컬투쇼 '시청각교실 생활의 소리' (사연 '아저씨의 외침')
+  year: 2011
+  who: 아파트 주민 남성
+  line: 야~!! 개 짖는 소리 좀 안 나게 하라!
+  look: 아파트에서 개가 짖자 주민이 소리치는 음성. 맨 앞 '야!'는 방송에서도 효과음처럼 쓰임('한국의 빌헬름의 비명')
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%BC%20%EA%B0%9C%20%EC%A7%96%EB%8A%94%20%EC%86%8C%EB%A6%AC%20%EC%A2%80%20%EC%95%88%20%EB%82%98%EA%B2%8C%20%ED%95%98%EB%9D%BC
+  src2: null
+fetch:
+  query:
+  - 야 개 짖는 소리 좀 안 나게 하라
+  - 아저씨의 외침 컬투쇼
+  urls:
+  - url: https://www.youtube.com/watch?v=qwKiYuGp29k
+    start: '0:01.0'
+    end: '0:10.5'
+    note: '''개짖는 소리에 열받은 아저씨 (개짖는 소리 좀 안나게해라!)'' 31초.'
+  local: null
+meaning: 갑자기 터지는 고함 효과음. 짜증·층간소음·분노 포인트
+explain: 〈두시탈출 컬투쇼〉 '시청각교실 생활의 소리'에서 아파트 주민이 개 짖는 소리에 외친 말. 맨 앞 '야!'가 고함 효과음으로 쓰이며 참다 폭발할 때 쓴다.
+meaning_en: '''Hey, keep that dog from barking!'' — a sudden yelling sound effect for annoyance, noisy neighbors
+  or anger.'
+emotion:
+- 분노
+- 짜증
+- 웃김
+use_when:
+- 참다 폭발하는 장면 앞 '야!' 효과음
+- 소음 때문에 짜증나는 컷
+- 윗집 쿵쿵 소리에 참다 참다 폭발할 때
+- 스터디 중인데 옆자리에서 계속 떠들 때
+- 새벽에 룸메가 시끄럽게 영상을 틀어 놓았을 때
+use_when_en:
+- A 'Hey!' sound before someone finally snaps
+- Being annoyed by noise
+- When you finally snap at the noise upstairs
+- When you cannot focus because the next table keeps chatting
+- When a roommate blasts a video in the middle of the night
+avoid:
+- 뒤쪽 욕설 대사를 쓰기(앞 '야!'만 쓴다)
+- 라디오 방송 음원을 공모전·광고 영상에 그대로 쓰기(저작권)
+- 진짜 소음 갈등이나 층간소음 피해를 놀리는 맥락에 쓰기
+avoid_en:
+- Using the swearing in the later part (use only the opening 'Hey!')
+- Using the radio broadcast audio in contest entries or ads
+- Teasing people in real noise disputes or with noisy-neighbor trouble
+swap:
+  keep:
+  - 첫 '야!' 타이밍
+  - 고함 질감
+  change:
+  - 없음(음성 그대로)
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 참다 폭발하는 컷 바로 앞에 '야!' 한 박만 터뜨리고 컷을 전환한다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 뒤쪽 대사에 욕설이 있고 라디오 방송 음원이에요. 앞의 '야!'만 쓰면 무난해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 컬투
+  works:
+  - 두시탈출 컬투쇼
+  - 시청각교실 생활의 소리
+  - 송산팰리스아파트(의정부)
+  - 강식당
+  - 비투비
+  - 창모
+  - 에픽하이 비켜
+  situations:
+  - 고함
+  - 층간소음
+  - 짜증
+  - 분노
+  - 시끄러움
+  - 이웃
+  - 아파트
+  - 폭발
+  see:
+  - 개
+  - 아파트
+  - 주민
+  topic:
+  - 효과음
+  - 동물
+  - 예능
+  from:
+  - 두시탈출 컬투쇼
+  - 강식당
+  find:
+  - 개 짖어서 고함
+  - 층간소음 화냄
+  - 아파트 주민 고함
+  - 야 소리치는 효과음
+  - 짜증 소리
+  - 소리 지르는 아저씨
+  - 개소리 항의
+  - 갑자기 고함
+variants:
+- text: 야! 래퍼들 짖는 소리 좀 안 나게 하라!
+  note: 창모가 "외나무다리의 호루라기" 피처링에서 패러디
+  src: https://namu.wiki/w/%EC%95%BC%20%EA%B0%9C%20%EC%A7%96%EB%8A%94%20%EC%86%8C%EB%A6%AC%20%EC%A2%80%20%EC%95%88%20%EB%82%98%EA%B2%8C%20%ED%95%98%EB%9D%BC
+  best: true
+  text_en: Hey! Keep those rappers from barking!
+  note_en: Changmo's parody in a song feature
+- text: 개 짖는 소리 좀 안 나게 해라
+  note: '월드 오브 워크래프트: 군단 아르거스 전역 퀘스트 이름(원문은 Who let the dogs out?)'
+  src: https://namu.wiki/w/%EC%95%BC%20%EA%B0%9C%20%EC%A7%96%EB%8A%94%20%EC%86%8C%EB%A6%AC%20%EC%A2%80%20%EC%95%88%20%EB%82%98%EA%B2%8C%20%ED%95%98%EB%9D%BC
+  text_en: Keep that dog from barking
+  note_en: 'World of Warcraft: Legion quest name (orig. ''Who let the dogs out?'')'
+- text: 호동이는 조용히 살고 싶다
+  note: '강식당 1화 자막: 강호동 심정을 대변하는 편집에 이 아파트 사진 사용'
+  src: https://namu.wiki/w/%EC%95%BC%20%EA%B0%9C%20%EC%A7%96%EB%8A%94%20%EC%86%8C%EB%A6%AC%20%EC%A2%80%20%EC%95%88%20%EB%82%98%EA%B2%8C%20%ED%95%98%EB%9D%BC
+  text_en: Ho-dong just wants a quiet life
+  note_en: Kang's Kitchen ep. 1 caption, with this apartment photo
+- text: 야!
+  note: 맨 앞 "야!" 부분만 방송계에 효과음으로 널리 쓰임
+  src: https://namu.wiki/w/%EC%95%BC%20%EA%B0%9C%20%EC%A7%96%EB%8A%94%20%EC%86%8C%EB%A6%AC%20%EC%A2%80%20%EC%95%88%20%EB%82%98%EA%B2%8C%20%ED%95%98%EB%9D%BC
+  use: false

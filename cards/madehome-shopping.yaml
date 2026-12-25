@@ -1,0 +1,128 @@
+id: madehome-shopping
+name:
+  ko: 빠~져 봅시다
+  en: Let's fall into it (Made Home Shopping)
+aliases:
+- 빠져봅시다
+- 한번 빠져봅시다
+- 마데 홈쇼핑
+- 안어벙 빠져봅시다
+- 마데전자
+kind: scene
+origin:
+  region: kr
+  source: 개그콘서트 (KBS) 코너 '깜빡 홈쇼핑'·'마데 홈쇼핑'
+  year: 2004
+  who: 안어벙(안상태 분)
+  line: 자 그럼 한번 빠져 봅시다!
+  look: 2대8 가르마에 꽉 끼는 양복을 입은 안상태가 정면을 응시하며 능청스럽게 매력을 뽐내는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EA%B9%9C%EB%B9%A1%20%ED%99%88%EC%87%BC%ED%95%91
+  src2: https://lady.khan.co.kr/entertainment/article/5779
+fetch:
+  query:
+  - 개그콘서트 깜빡 홈쇼핑 빠져 봅시다
+  - 마데 홈쇼핑 안상태
+  urls:
+  - url: https://www.youtube.com/watch?v=0KGLfRiO2UI
+    start: '4:10.4'
+    end: '4:13.6'
+    note: 'KBS COMEDY: 크큭티비 — 안상태가 가창력을 뽐내기 직전 정면을 보며 ''한번 빠져''라고 외치는 장면'
+  local: null
+meaning: 어수룩한 사람이 갑자기 치명적인 척 유혹하는 웃긴 말투
+explain: 2004~2005년 KBS 〈개그콘서트〉 코너 〈깜빡 홈쇼핑〉(후기 〈마데 홈쇼핑〉)에서 쇼호스트 안어벙 역의 안상태가 물건을 설명하다 말고 갑자기 자기 매력에 빠져 보라며 건넨 유행어다.
+  'Made in'을 '마데 인'으로 읽던 개그와 함께 크게 퍼졌다. 엉뚱한 것에 푹 빠져들자고 분위기를 잡을 때 쓴다.
+meaning_en: An awkward home-shopping host suddenly putting on a suave voice to say 'Let's fall into it,' used when
+  humorously inviting people to obsess over something.
+emotion:
+- 능청
+- 어수룩함
+- 자아도취
+- 웃김
+use_when:
+- 친구한테 내가 새로 꽂힌 취미나 덕질을 영업할 때
+- 금요일 퇴근 직후 주말 휴식 모드로 들어갈 때
+- 야식 리뷰 영상에서 본격 먹방이 시작되기 직전에
+- 어설프게 꾸미고 나온 날 거울 앞에서 혼자 자신감 채울 때
+use_when_en:
+- When pitching a niche hobby or fandom obsession to a friend
+- When officially entering weekend rest mode right after work on Friday
+- Right before the main eating scene in a late-night snack review video
+- When hyping yourself up in the mirror on an awkwardly styled day
+avoid:
+- 진짜 투자·다단계·사기 권유처럼 보일 수 있는 안내
+- 상업 광고나 공모전에 방송 화면을 허락 없이 쓰기
+avoid_en:
+- Financial or MLM pitches where it sounds deceptive
+- Using the broadcast clip in ads or contests without permission
+swap:
+  keep:
+  - 차분하고 어눌한 목소리로 힘 빼고 늘이는 '빠~져 봅시다'
+  - 정면을 응시하는 진지한 표정
+  change:
+  - 빠져들 대상(취미·음식·휴식·매력)
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: 3초 안팎으로 잘라 본편이나 먹방 직전 전환 컷으로 넣으면 깔끔하다. 바로 뒤에 엉뚱한 결과물을 붙이면 웃음이 배가 된다.
+  example:
+    situation: 신상 디저트 개봉기 영상을 시작할 때
+    text: 자 그럼 한번 단맛에 빠져~ 봅시다!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2004'
+risk:
+  level: high
+  note: KBS 예능 방송 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 안상태
+  - 김진철
+  - 강주희
+  works:
+  - 개그콘서트
+  - 깜빡 홈쇼핑
+  - 마데 홈쇼핑
+  situations:
+  - 영업
+  - 몰입
+  - 자아도취
+  - 시작 신호
+  see:
+  - 양복
+  - 2대8 가르마
+  - 홈쇼핑 세트
+  - 남자
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - 개그콘서트
+  find:
+  - 안어벙 빠져봅시다
+  - 마데전자 개콘
+  - 2대8 가르마 홈쇼핑
+  - 안상태 유행어
+  - 자 이제 빠져듭니다
+variants:
+- text: 개그콘서트 안어벙 "휴식에 빠져봅시다"
+  note: 헤럴드경제 2005년 안상태 코너 하차·휴식 기사 제목
+  src: https://m.entertain.naver.com/article/016/0000174604
+  text_en: 'Gag Concert''s An Eo-beong: ''Let''s fall into a break'''
+  note_en: 2005 Herald Business headline on An Sang-tae taking a break
+- text: 자, 이제 저의 눈빛 속으로 한번 빠져봅시다!
+  note: 레이디경향 2005년 인터뷰 속 응용 문구
+  src: https://lady.khan.co.kr/entertainment/article/5779
+  text_en: Now, let's fall into my gaze once!
+  note_en: Playful variation in a 2005 Lady Kyunghyang interview

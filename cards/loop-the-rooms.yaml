@@ -1,0 +1,110 @@
+id: loop-the-rooms
+name:
+  ko: 루프 더 룸
+  en: Looping the Rooms
+aliases:
+- Looping the Rooms
+- ループザルーム
+kind: sound
+origin:
+  region: global
+  source: 루시노(rusino) 오리지널 곡 〈루프 더 룸〉 (feat. 하츠네 미쿠)
+  year: 2025
+  who: 하츠네 미쿠
+  line: 루프 더 룸
+  look: 노란 백룸 복도와 사무실 같은 텅 빈 공간이 빠르게 바뀌는 가운데 검은 머리 캐릭터가 앉아 있는 MV
+  verified: checked
+  src: https://namu.wiki/w/%EB%A3%A8%ED%94%84%20%EB%8D%94%20%EB%A3%B8
+  src2: https://www.youtube.com/watch?v=icBDYkfxpMs
+fetch:
+  query:
+  - 루시노 루프 더 룸
+  - Looping the Rooms Hatsune Miku
+  urls:
+  - url: https://www.youtube.com/watch?v=icBDYkfxpMs
+    start: '0:03.0'
+    end: '0:07.8'
+    note: 노란 백룸과 여러 리미널 스페이스 배경이 빠르게 전환되는 공식 MV 도입부
+  local: null
+meaning: 백룸 같은 무한 반복 공간을 다룬 하츠네 미쿠 곡
+explain: 일본 보카로 프로듀서 루시노가 작사·작곡하고 요츠기 메이가 영상을 맡아 2025년 12월 18일 공개한 하츠네 미쿠 곡이다. 반복되는 방과 미로 연출 덕분에 백룸 느낌의 노래로 주목받았고,
+  원작자는 X에서 SCP-1065-JP가 구체적 모티브라고 밝혔다. 유튜브 9,000만 조회수를 넘겼으며 빠져나갈 수 없는 반복 일상을 빗댈 때 쓴다.
+meaning_en: A December 2025 Hatsune Miku song by rusino depicting an endless looping maze reminiscent of the Backrooms.
+emotion:
+- 불안
+- 중독
+- 허탈
+use_when:
+- 도서관에서 매일 똑같은 자리에 앉아 시험공부만 반복할 때
+- 야근이 끝나지 않고 월요일로 되돌아간 기분일 때
+- 백룸이나 기묘한 복도 사진을 찍어 영상에 쓸 때
+- 알고리즘에 갇혀 똑같은 쇼츠만 계속 볼 때
+use_when_en:
+- Sitting at the exact same library desk studying for days on end
+- Feeling stuck in an endless Monday loop of overtime work
+- Posting photos of eerie, repetitive hallways or Backrooms-like spaces
+- Getting trapped in a short-form feed showing the same clip type
+avoid:
+- 실제 감금·실종 사건을 다루는 영상에 배경음으로 붙이기
+- 허가 없이 원곡 음원을 광고나 상업 콘텐츠에 넣기
+avoid_en:
+- Using it as background music for real confinement or missing-person cases
+- Inserting the song into ads or commercial content without permission
+swap:
+  keep:
+  - 반복되는 후렴 리듬
+  - 출구 없는 공간 연출
+  change:
+  - 갇혀 버린 장소나 상황(학교, 회사, 게임)
+edit:
+  layout: audio_only
+  sec: 5.0
+  audio: original
+  note: 같은 컷을 살짝 확대하거나 색감만 바꿔 이어 붙여 루프 느낌을 살린다.
+  example:
+    situation: 분명 3시간 잤는데 다시 아침 알람이 울릴 때
+    text: 현실판 루프 더 룸
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-01
+risk:
+  level: high
+  note: 작곡가와 영상 제작자에게 저작권이 있어 상업적 이용이나 무단 재업로드는 피해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 루시노
+  - 요츠기 메이
+  - 하츠네 미쿠
+  works:
+  - 루프 더 룸
+  situations:
+  - 무한 반복
+  - 백룸
+  - 기묘한 공간
+  - 탈출 불가
+  see:
+  - 백룸 복도
+  - 리미널 스페이스
+  - 검은 옷 캐릭터
+  - 끝없는 복도
+  topic:
+  - 노래
+  - 캐릭터
+  - 일본 밈
+  - 공포
+  from:
+  - 루프 더 룸
+  - 하츠네 미쿠
+  find:
+  - 하츠네 미쿠 백룸 노래
+  - rusino Looping the Rooms
+  - 무한 반복 보카로 신곡
+  - SCP-1065-JP 모티브 곡

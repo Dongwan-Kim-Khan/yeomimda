@@ -1,0 +1,130 @@
+id: hood-survival
+name:
+  ko: 후드에서 살아남기 제N장
+  en: '"How to survive in the hood, Chapter N"'
+aliases:
+- 후드 밈
+- 후드밈
+- 힙플밈
+- 후드 바인즈
+kind: format
+origin:
+  region: kr
+  source: 유튜브 채널 힙플밈의 영상 시리즈(2022-06~). 힙합 BGM 영상에 격언식 자막을 단다
+  year: 2022
+  who: 힙플밈(유튜브 채널)
+  line: '후드에서 살아남기 제1장: 예측 불가능하게 움직여라'
+  look: 힙합 BGM 위에 짧은 상황 영상, 아래 자막에 법 조항 같은 격언 한 줄. 욕은 @로 가리는 자막 습관이 있다. 댓글에선 따옴표로 "예측 불가능하게 움직여라"만 인용한다.
+  verified: checked
+  src: https://namu.wiki/w/%ED%9B%84%EB%93%9C%20%EB%B0%88
+  src2: https://everymemes.tistory.com/592
+fetch:
+  query:
+  - 후드에서 살아남기
+  - 후드 밈 힙플밈
+  urls:
+  - url: https://www.youtube.com/watch?v=WQ1OFd4oudY
+    start: '0:13.0'
+    end: '0:16.5'
+    note: 힙플밈(공식) — 원 제작 채널(힙플밈) 클립 '은행 무장강도'. 0:13.0 총을 든 은행 강도와 하단 자막 '내가 돈 때문에 이 지@을 하는 것 같냐고?!'(@로 욕설 가림 특징
+      확인; '제1장' 문구 자체는 화면에 없음)
+  local: null
+meaning: 황당한 상황에 'N장'을 붙여 생존 수칙처럼 읽는 형식
+explain: 유튜브 채널 힙플밈이 2022년 6월부터 힙합 음악이 깔린 영상에 법 조항 같은 자막을 달며 퍼졌다. 댓글에서는 따옴표로 조항만 인용하기도 한다. 뜻밖의 임기응변을 보고 교훈처럼 정리할
+  때 쓴다.
+meaning_en: '''Surviving in the hood, Chapter N'': narrating an absurd moment as if it were a solemn survival rule.'
+emotion:
+- 비장함
+- 웃김
+- 능청
+use_when:
+- 술래잡기에서 친구가 갑자기 엉뚱한 방향으로 굴러 빠져나갈 때
+- 체구 작은 신입이 팔씨름에서 선배를 이겼을 때
+- 과제를 안 한 사실이 들키자 1초 만에 인정할 때
+- 동생이 마지막 치킨 다리를 말 거는 척하며 가져갈 때
+use_when_en:
+- When your friend rolls off in a random direction to escape tag
+- When the tiny new hire beats a senior at arm wrestling
+- When you're caught without homework and admit it instantly
+- When your sibling snatches the last drumstick while chatting
+avoid:
+- 흑인·특정 인종을 희화화하는 영상 소재로 쓰기(자막 틀만 쓴다)
+- 실제 범죄·총기 장면에 쓰기
+avoid_en:
+- Videos that caricature Black people or any race (use the caption frame only)
+- Real crime or gun scenes
+swap:
+  keep:
+  - '"후드에서 살아남기 제N장" 틀'
+  - 격언처럼 짧고 단정한 한 줄
+  change:
+  - 장 번호
+  - 격언 내용
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: '돌발 행동이 끝난 순간 화면을 멈추고 아래에 ''제N장: 수칙'' 자막을 법 조항처럼 한 줄 띄운다.'
+  example:
+    situation: 팀플 마감 5분 전에 파일이 날아갔을 때
+    text: '후드에서 살아남기 제14장: 0.1초의 차이로도 생사가 결정된다'
+    situation_en: The file vanishes 5 minutes before the deadline
+    text_en: 'How to survive in the hood, Ch. 14: 0.1 seconds decides life or death'
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 원본은 남의 영상(후드 바인즈)을 편집한 것이라, 영상은 쓰지 말고 자막 틀만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 힙플밈 채널
+  situations:
+  - 돌발 상황
+  - 도망
+  - 눈치
+  - 생존
+  - 격언
+  see:
+  - 힙합
+  - 자막
+  topic:
+  - 인터넷 문화
+  - 말투·대사
+  - 코미디
+  from:
+  - 힙플밈
+  find:
+  - 비장한 생존 수칙
+  - 제N장 자막
+  - 격언식 자막
+  - 힙합 배경음 영상
+  - 힙합 비트 자막
+  - 예측 불가능하게 움직여라
+  - 생존 수칙 밈
+variants:
+- text: '제2장: 겉모습으로 적을 판단하지 말 것'
+  note: 나무위키 조항 목록
+  src: https://namu.wiki/w/%ED%9B%84%EB%93%9C%20%EB%B0%88
+  best: true
+  text_en: 'Chapter 2: Do not judge an enemy by appearance'
+  note_en: Namuwiki list of rules
+- text: '제9장: 말 한마디도 곧 폭력이 될 수 있다'
+  note: 나무위키 조항 목록
+  src: https://namu.wiki/w/%ED%9B%84%EB%93%9C%20%EB%B0%88
+  text_en: 'Chapter 9: Even a single word can become violence'
+  note_en: Namuwiki list of "chapters"
+- text: '제18장: 나만 아니면 돼'
+  note: 나무위키 조항 목록
+  src: https://namu.wiki/w/%ED%9B%84%EB%93%9C%20%EB%B0%88
+  text_en: 'Chapter 18: As long as it''s not me'
+  note_en: Namuwiki list of chapters

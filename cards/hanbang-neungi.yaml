@@ -1,0 +1,106 @@
+id: hanbang-neungi
+name:
+  ko: 한방 능이백숙
+  en: Herbal Neungi Chicken Soup (Age-gap date meme)
+aliases:
+- 계곡 한방 능이백숙
+- 계곡 능이백숙
+- 능이백숙
+kind: line
+origin:
+  region: kr
+  source: 온라인 커뮤니티 고민 글 댓글 ('24살인데 38살 아재가 눈에 들어온다')
+  year: null
+  who: null
+  line: 너 주위 친구들 남친이랑 워터파크 가서 생맥주 마시며 놀 때 넌 계곡 끌려가서 한방 능이백숙 먹을 것
+  look: 텍스트 댓글 캡처로 퍼짐
+  verified: web
+  src: https://www.slist.kr/news/articleView.html?idxno=286963
+  src2: https://www.humoruniv.com/board/humor/read.html?table=pds&number=1412542
+fetch:
+  query:
+  - 한방 능이백숙 밈
+  - 38살 아재 24살 능이백숙
+  urls: []
+  local: null
+meaning: 나이 차 큰 연애의 세대 차이를 짚는 보양식 비유
+explain: '''24살인데 38살 아저씨가 자꾸 눈에 들어온다''는 커뮤니티 글에 달린 댓글에서 나왔다. 친구들이 남자친구와 워터파크에서 놀 때 너는 계곡에 끌려가 한방 능이백숙을 먹게 될 거라는
+  말이다. 나이 차가 큰 연애나 아저씨 같은 취향을 놀릴 때 쓴다.'
+meaning_en: A joke contrasting trendy young-couple dates with being dragged to a mountain stream for herbal chicken
+  soup in a big age-gap relationship.
+emotion:
+- 풍자
+- 현타
+- 웃김
+use_when:
+- 나이 차 많이 나는 연인과 데이트 코스가 엇갈렸을 때
+- 친구들이 핫플 카페 갈 때 나만 뜨끈한 보양식이 당길 때
+- 대학교 MT 장소를 고르는데 복학생 선배가 계곡 백숙집을 밀 때
+- 회사 회식 메뉴로 치킨 대신 백숙을 고르는 동기들을 놀릴 때
+use_when_en:
+- When date-course tastes clash in a big age-gap relationship
+- When friends go to trendy cafes while you crave hearty herbal soup
+- When an older returning student pushes a valley chicken-soup spot for a club trip
+- When teasing coworkers who pick boiled chicken soup over fried chicken for a team dinner
+avoid:
+- 특정 나이대나 사람을 비하하는 진지한 공격
+- 실제 가게나 메뉴에 대한 근거 없는 비방
+avoid_en:
+- Serious personal attacks mocking someone's age
+- Baseless disparagement of a real restaurant or dish
+swap:
+  keep:
+  - 워터파크 대 계곡 한방 능이백숙의 대비
+  change:
+  - 친구들이 가는 곳과 끌려가는 메뉴
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 말풍선이나 댓글 캡처 느낌으로 띄우고, 젊은 데이트 코스와 계곡 평상 사진을 나란히 대비하면 잘 산다.
+  example:
+    situation: 또래는 다 워터파크 가는데 연상 애인이 계곡 백숙집을 예약했을 때
+    text: 친구들 워터파크 갈 때 나는 계곡에서 한방 능이백숙
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 커뮤니티 댓글에서 나온 말이라 특별한 저작권 제한은 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 세대 차이
+  - 연애 고민
+  - 입맛 변화
+  - 회식 메뉴
+  see:
+  - 댓글 캡처
+  - 백숙
+  topic:
+  - 말투·대사
+  - 표정 짤
+  - 연애
+  - 음식
+  from:
+  - 커뮤니티
+  find:
+  - 24살 38살 계곡 백숙
+  - 워터파크 대신 계곡 백숙
+  - 나이차 연애 보양식 드립
+  - 능이백숙 댓글 짤
+variants:
+- text: 저는 남자없이 계곡에서 한방 능이백숙 하고싶은데요
+  note: 커뮤니티 글에서 메뉴 자체는 좋다며 비틀어 쓴 표현
+  src: https://hygall.com/664401688
+  text_en: I just want herbal neungi chicken soup at a valley without a boyfriend.
+  note_en: Community twist praising the soup itself without dating.

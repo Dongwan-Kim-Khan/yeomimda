@@ -1,0 +1,120 @@
+id: lapwing
+name:
+  ko: Lapwing (랩윙)
+  en: Lapwing / Gosling (VRChat Avatar)
+aliases:
+- Lapwing
+- 랩윙
+- Gosling VRChat
+kind: scene
+origin:
+  region: global
+  source: VRChat 아바타 Lapwing의 페이스트래킹 시연 영상 (Hash, 2025년 4월)
+  year: 2025
+  who: Hash, Lapwing(캐릭터)
+  line: null
+  look: 흰 머리와 연한 파란 눈을 가진 VRChat 미소녀 아바타가 볼을 부풀리거나 혀를 내미는 등 미세한 표정을 짓는 모습
+  verified: checked
+  src: https://knowyourmeme.com/memes/lapwing-gosling-vrchat-avatar
+  src2: https://kujishift.booth.pm/items/4993931
+fetch:
+  query:
+  - Lapwing Face Tracking Add on
+  - Lapwing Gosling VRChat
+  urls:
+  - url: https://www.youtube.com/watch?v=oOIztBXox60
+    start: '0:09.5'
+    end: '0:14.2'
+    note: VRChat 아바타 Lapwing이 윙크와 미소, 손짓 등 섬세한 페이스트래킹 표정을 보여 주는 장면
+  local: null
+meaning: 표정이 섬세한 VRChat 아바타와 엮인 아련한 감성 밈
+explain: kuji(Long)가 2023년 8월 BOOTH에 낸 VRChat 아바타다. 2025년 4월 Hash의 페이스트래킹 시연 영상이 화제가 됐고, 〈블레이드 러너 2049〉를 떠올린 '라이언
+  고슬링 짤로도 이 기분을 다 못 담는다'는 댓글에서 'Gosling' 별명이 붙었다. 아바타의 표정에 감탄하거나 가상 캐릭터에게 아련해질 때 쓴다.
+meaning_en: A VRChat avatar by kuji that went viral in April 2025 through Hash's face-tracking demo, earning the
+  nickname 'Gosling' from a Blade Runner 2049 comment.
+emotion:
+- 아련
+- 귀여움
+- 허무
+use_when:
+- 버추얼 아바타나 모션 캡처 기술의 섬세한 표정 연기에 감탄할 때
+- 혼자 밤늦게 게임 속 아바타를 바라보며 괜히 센치해질 때
+- 서브컬처 친구와 현실에 없는 캐릭터 이야기로 농담을 주고받을 때
+- 블레이드 러너식 외로움 짤을 귀엽게 비틀어 올릴 때
+use_when_en:
+- When admiring ultra-fluid facial tracking on a virtual avatar or mocap demo
+- When feeling wistful staring at a virtual character late at night
+- When joking with fandom friends about wishing a fictional character were real
+- When putting a cute spin on lonely Blade Runner meme edits
+avoid:
+- 아바타 제작자나 애드온 개발자의 허가 없는 상업적 재판매·도용
+- 실제 고독감이나 우울 증상을 조롱하는 문맥
+avoid_en:
+- Unauthorized commercial reuse or redistribution of the avatar or add-on
+- Mocking genuine loneliness or depression
+swap:
+  keep:
+  - 자연스럽게 변하는 눈·입·볼 표정 연기
+  - 조용하고 쓸쓸한 배경 분위기
+  change:
+  - 함께 엮는 '외로움' 반응 짤이나 문구
+edit:
+  layout: hero
+  sec: 4.5
+  audio: original
+  note: 잔잔한 배경음악 위에 미세한 표정 변화 컷을 천천히 이어 붙이고, 필요하면 마지막에 짧은 리액션 짤을 붙인다.
+  example:
+    situation: 야근 후 VRChat 신상 표정 애드온 영상을 멍하니 볼 때
+    text: 이 감정을 담을 라이언 고슬링 짤이 없다
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-04
+risk:
+  level: mid
+  note: 3D 아바타와 시연 영상의 저작권은 원 제작자 kuji와 Hash에게 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - kuji
+  - Hash
+  - 라이언 고슬링
+  works:
+  - VRChat
+  - 블레이드 러너 2049
+  situations:
+  - VR
+  - 덕질
+  - 감탄
+  - 외로움
+  see:
+  - 흰 머리
+  - 아바타
+  - 볼 부풀림
+  - 표정 트래킹
+  topic:
+  - 영어권 밈
+  - 게임
+  - 캐릭터
+  - 표정 짤
+  - 덕질
+  from:
+  - VRChat
+  - BOOTH
+  find:
+  - VRChat 흰 머리 아바타 표정 영상
+  - 라이언 고슬링 VRChat 짤
+  - 랩윙 페이스트래킹
+  - Gosling 아바타
+variants:
+- text: There is no Ryan Gosling reaction image that can fully convey the feels rn
+  note: 시연 영상 아래 달려 별명 'Gosling'의 계기가 된 유튜브 댓글
+  src: https://knowyourmeme.com/memes/lapwing-gosling-vrchat-avatar
+  text_en: There is no Ryan Gosling reaction image that can fully convey the feels rn
+  note_en: Viral YouTube comment that coined the 'Gosling' nickname

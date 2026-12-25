@@ -1,0 +1,156 @@
+id: two-buttons
+name:
+  ko: 두 버튼 (땀 흘리는 남자)
+  en: Two Buttons
+aliases:
+- Daily Struggle
+- Two Buttons
+- Sweating Towel Guy 영감
+kind: image
+origin:
+  region: global
+  source: 제이크 클라크 웹코믹(2014-10-25). 밈으로 유행한 건 2015-02
+  year: 2014
+  who: null
+  line: null
+  look: 위 칸 빨간 버튼 두 개 앞 손가락, 아래 칸 땀 닦는 남자
+  verified: web
+  src: https://knowyourmeme.com/memes/daily-struggle-two-buttons
+fetch:
+  query: []
+  urls:
+  - url: https://media.giphy.com/media/5xp44NLt9gVBXjoDLC/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Ohno Pushbutton GIF'
+  - url: https://jake-clark.tumblr.com/post/100946716432
+    start: null
+    end: null
+    note: 이미지(웹코믹) 밈이라 영상 시각 없음.
+  local: null
+template:
+  url: https://i.imgflip.com/1g8my4.jpg
+  page: https://imgflip.com/memetemplate/87743020/Two-Buttons
+  file: cache/_templates/two-buttons.jpg
+  size:
+  - 600
+  - 908
+  blank: true
+  animated: false
+  boxes:
+  - name: 선택지 1
+    x: 0.11
+    y: 0.1
+    w: 0.28
+    h: 0.095
+    style: dark
+    align: center
+    valign: middle
+  - name: 선택지 2
+    x: 0.46
+    y: 0.07
+    w: 0.24
+    h: 0.085
+    style: dark
+    align: center
+    valign: middle
+  - name: 고민하는 사람
+    x: 0.18
+    y: 0.84
+    w: 0.64
+    h: 0.1
+    style: outline
+    align: center
+    valign: middle
+  caption: null
+  note: imgflip 인기 100 공식 빈 틀. 위 두 버튼 흰 판 위 + 아래 땀 흘리는 사람 라벨
+meaning: 둘 다 포기 못 해 고민
+explain: 제이크 클라크의 웹코믹(2014)으로, 빨간 버튼 두 개 앞에서 손가락이 망설이고 아래 칸에서 남자가 땀을 닦는다. 둘 다 포기 못 해 고민할 때 쓴다.
+meaning_en: Agonizing because you can't give up either option.
+emotion:
+- 갈등
+- 고민
+use_when:
+- 둘 중 하나 골라야 하는 상황(잠 vs 공부)
+- 친구 약속과 과제 사이에서 땀 흘리며 고민할 때
+- 치킨과 다이어트 두 버튼 앞에서 갈등할 때
+- 연애와 공부 중 하나만 고를 수 있을 것 같을 때
+use_when_en:
+- Having to pick one (sleep vs. study)
+- When you sweat over a friend meet-up versus an assignment
+- When you agonize between chicken and your diet
+- When it feels like you can only pick romance or studying
+avoid:
+- 진짜 위기 선택에 가볍게 쓰기
+- 웹코믹 그림을 크게 오래 쓰기(저작권)
+- 두 칸 구성을 깨고 쓰기
+avoid_en:
+- Using it lightly on a real crisis decision
+- Using the webcomic drawing large and for long (copyright)
+- Breaking the two-panel layout
+swap:
+  keep:
+  - 두 칸 구성
+  change:
+  - 버튼 라벨
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2초. 두 선택지(잠 vs 공부)를 위 칸 버튼 두 개에 글자로 적고 아래 칸 땀 닦는 남자를 박 첫머리에 보인다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2015-2
+risk:
+  level: mid
+  note: 웹코믹 그림에 저작권이 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - Jake Clark
+  works:
+  - Jake Clark Tumblr 웹코믹(2014-10-25)
+  situations:
+  - 뭐 고를지 고민
+  - 딜레마
+  - 둘 다 포기 못 함
+  - 땀 흘림
+  - 고민
+  - 양자택일
+  - 모순
+  - 결정 못함
+  see:
+  - 버튼
+  - 땀
+  - 남자
+  - 손
+  topic:
+  - 비교·대결
+  - 표정 짤
+  - 영어권 밈
+  find:
+  - 버튼 두 개 고민
+  - 선택 못 하는 남자
+  - 땀 닦는 남자
+  - 둘 다 포기 못해
+  - 양자택일 고민
+  - 빨간 버튼 둘
+  - 뭐 고를지 고민
+  - 어느 걸 누를까
+variants:
+- text: BE A DICK / DON'T BE A DICK
+  note: 원본 코믹의 두 버튼 문구
+  src: https://knowyourmeme.com/memes/daily-struggle-two-buttons
+  use: false
+- text: Tumblr's dilemma
+  note: 2015-03-29 버튼 문구를 바꿔 /r/funny에 올라온 변형 제목
+  src: https://knowyourmeme.com/memes/daily-struggle-two-buttons
+  best: true
+  note_en: 2015-03-29 /r/funny variant title with changed button text

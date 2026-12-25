@@ -1,0 +1,133 @@
+id: ddukbaegi-ssalguksu
+name:
+  ko: 둥지쌀국수 뚝배기 ("한 뚝배기 하실래예?")
+  en: Dungji Ssalguksu Ttukbaegi ad ("Han ttukbaegi hasillaeye?")
+aliases:
+- 한 뚝배기 하실래예?
+- 면발이 억수로 부드럽네
+- 쌀국수 뚝배기
+kind: scene
+origin:
+  region: kr
+  source: 농심 둥지쌀국수 뚝배기 TV 광고(2009-10 방영). 로버트 할리 출연
+  year: 2009
+  who: 로버트 할리(하일)
+  line: 쌀국수 뚝배기! 면발이 억수로 부드럽네~ 국물도 얼큰하네~ 뚝배기보다 장맛이네~ 한 뚝배기 하실래예?
+  look: 15초 광고. 서양인 모델이 구수한 경상도 사투리로 국수를 먹고 국물을 마시며 감탄한 뒤 "한 뚝배기 하실래예?"로 끝낸다. 자막이 없던 초기 방영본은 발음이 다르게 들린다는 몬더그린 농담이
+    붙었다.
+  verified: checked
+  src: https://namu.wiki/w/%EB%91%A5%EC%A7%80%EC%8C%80%EA%B5%AD%EC%88%98%20%EB%9A%9D%EB%B0%B0%EA%B8%B0/CF
+  src2: https://dh.aks.ac.kr/Edu/wiki/index.php/%EB%91%A5%EC%A7%80%EC%8C%80%EA%B5%AD%EC%88%98_%EB%9A%9D%EB%B0%B0%EA%B8%B0
+fetch:
+  query:
+  - 둥지쌀국수 뚝배기 광고
+  - 한 뚝배기 하실래예
+  - 면발이 억수로 부드럽네
+  urls:
+  - url: https://www.youtube.com/watch?v=iFNARGg-zwM
+    start: '0:14.5'
+    end: '0:19.2'
+    note: Nongshim USA(공식) — 로버트 할리가 뚝배기를 들고 감탄한 뒤 제품 컷(0:16.5)을 거쳐 권유하는 엔딩('한 뚝배기 하실래예?', 0:00~0:03.5는 검은 슬레이트)
+  local: null
+meaning: 사투리로 국물을 감탄하며 권하는 옛 광고 밈
+explain: 2009년 농심 둥지쌀국수 뚝배기 광고에서 로버트 할리가 구수한 경상도 사투리로 국수를 먹고 한 뚝배기 하겠냐고 권한다. 제품보다 광고가 더 유명해졌다. 뜨끈한 국물에 감탄하거나 남에게
+  먹어 보라고 권할 때 쓴다.
+meaning_en: A 2009 rice-noodle ad in which Robert Holley praises the broth in a thick southern dialect and offers
+  you a bowl.
+emotion:
+- 감탄
+- 능청
+- 웃김
+use_when:
+- 해장국 첫 숟갈에 속이 확 풀릴 때
+- 야근하는 동료에게 컵라면을 슬쩍 내밀 때
+- 자취방에 놀러 온 친구에게 처음 끓인 찌개를 자랑할 때
+- 스키 타고 내려와 어묵 국물을 들이켤 때
+use_when_en:
+- When the first spoon of hangover soup revives you
+- When you slide a cup ramen to a coworker working late
+- When you show off your first homemade stew to a visiting friend
+- When you gulp fish-cake broth after skiing
+avoid:
+- 외국인의 한국어 억양을 놀리는 용도로 쓰기
+avoid_en:
+- Using it to make fun of a foreigner's Korean accent
+swap:
+  keep:
+  - 사투리 말투와 "한 뚝배기 하실래예?" 끝줄
+  change:
+  - 먹는 음식 낱말
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 국물을 들이켜는 컷 뒤에 '한 뚝배기 하실래예?'를 한 줄로 띄우고 그릇을 카메라 쪽으로 내민다.
+  example:
+    situation: 학식 순두부찌개 첫 숟갈 "면발이 억수로 부드럽네" 대신 "국물이 억수로 얼큰하네"
+    text: 한 뚝배기 하실래예?
+    situation_en: 'First spoon of cafeteria tofu stew: ''so spicy!'''
+    text_en: 한 뚝배기 하실래예? (Care for a bowl?)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 광고 영상과 음성은 농심에 권리가 있어요. 문구만 쓰면 위험이 낮아요.
+  person_issue: true
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 로버트 할리
+  works:
+  - 농심 둥지쌀국수 뚝배기 CF
+  situations:
+  - 국물
+  - 먹방
+  - 감탄
+  - 사투리
+  - 옛날 광고
+  see:
+  - 쌀국수
+  - 뚝배기
+  - 외국인
+  - 국물
+  topic:
+  - 광고
+  - 음식
+  - 말투·대사
+  from:
+  - 농심
+  - 둥지쌀국수
+  find:
+  - 국물 먹고 감탄
+  - 사투리 쓰는 외국인
+  - 경상도 사투리 광고
+  - 면발이 부드럽네
+  - 국물 얼큰하네
+  - 옛날 라면 광고
+  - 한 뚝배기 하실래예
+  - 서양인 사투리
+variants:
+- text: 인삼주 때려넣은 삼계탕 한뚝배기 하실래예
+  note: '디시 갤러리 글 제목: 다른 뚝배기 음식 사진에 붙임'
+  src: https://gall.dcinside.com/board/view/?id=divination_new1&no=12245876
+  best: true
+  text_en: Care for a 뚝배기 (hot stone bowl) of samgyetang loaded with ginseng liquor?
+  note_en: 'DC gallery title: put on a photo of another hot-pot dish'
+- text: '"쌀국수 뚝배기"를 거꾸로 틀면 다른 말로 들린다는 역재생 농담(다이나믹 로동 등)'
+  note: ''
+  src: https://namu.wiki/w/%EB%91%A5%EC%A7%80%EC%8C%80%EA%B5%AD%EC%88%98%20%EB%9A%9D%EB%B0%B0%EA%B8%B0/CF
+  use: false
+- text: 띵군풍속도) 한 뚝배기 하실래예? 外
+  note: '디시 대체역사갤 글 제목: 그림 연재 제목에 씀'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=alternative_history&no=1301803
+  text_en: Alt-history sketches) 한 뚝배기 하실래예? (Care for a hot bowl?) and more
+  note_en: DC Inside alt-history board title for an art series

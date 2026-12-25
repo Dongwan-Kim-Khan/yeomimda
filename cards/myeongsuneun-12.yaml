@@ -1,0 +1,124 @@
+id: myeongsuneun-12
+name:
+  ko: 명수는 12살
+  en: Myeongsu is 12
+aliases:
+- 무한도전 명수는 12살
+- 5학년 2반
+- 에로재석
+- 케빈은 12살(제목 모티브)
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC) 명수는 12살 — 1·2부 2011-12-03·12-10(278·279회), 3부 2013-04-20(326회)
+  year: 2011
+  who: 박명수
+  line: null
+  look: 박명수가 중심인 특집. 같은 편에 하하의 '너네 아빠가 밀수하면 우리 아빠도 밀수해' 장면도 있다
+  verified: checked
+  src: https://namu.wiki/w/%EB%AA%85%EC%88%98%EB%8A%94%2012%EC%82%B4
+  src2: null
+fetch:
+  query:
+  - 무한도전 명수는 12살 멘탈붕괴 짤 박명수
+  urls:
+  - url: https://www.youtube.com/watch?v=03QFhsIgkkw
+    start: '1:30.0'
+    end: '1:36.0'
+    note: 'MBCentertainment(공식) — 무한도전 명수는 12살(2013-04-20) #01. 장난감 자랑 중 ''아버님은 뭐 하시니?'' → ''밀수야 밀수!''로 이어지는 장면.'
+  local: null
+meaning: 멘탈붕괴 짤
+explain: 〈무한도전〉 '명수는 12살' 특집(2011년 첫 방송)에서 나온 짤로, 박명수가 중심인 편이다. 멘탈이 나간 장면을 나타내며 정신이 나갔을 때 쓴다.
+meaning_en: '''Myung-soo is 12'' — an image of a total mental breakdown.'
+emotion:
+- 충격
+- 좌절
+use_when:
+- 멘탈 나간 장면
+- 시험 날짜를 잘못 알았다는 걸 알고 정신이 나갈 때
+- 기차를 놓친 걸 깨닫고 얼이 빠질 때
+- 백업 없이 폰을 초기화해 버렸을 때
+use_when_en:
+- Scenes where you lose your mind
+- When you learn you had the wrong exam date and freeze
+- When you realize you missed the train and go blank
+- When you factory-reset your phone without a backup
+avoid:
+- 표정만 보이고 설명 없는 방송 원본을 길게 쓰기(저작권)
+- 실제 정신 건강 문제를 놀리는 쪽으로 쓰기
+avoid_en:
+- Long original TV clips that show only the face, no context (copyright)
+- Using it to make fun of real mental health problems
+- Presenting the source as certain when only checked via a search summary
+swap:
+  keep:
+  - 표정
+  change:
+  - 없음
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 멘탈이 나간 컷에 표정만 짧게 인용한다. 원음, 박 첫머리에 시작.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 영상과 자막에는 저작권이 있어요. 문구만 쓰면 괜찮아요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 박명수
+  - 유재석
+  - 정준하
+  - 하동훈(하하)
+  - 노홍철
+  - 정형돈
+  - 길
+  - 김광규(선생님 역)
+  works:
+  - 무한도전 명수는 12살(278회 2011-12-03, 279회 2011-12-10, 326회 2013-04-20)
+  - 오징어 게임(재방송 영향)
+  situations:
+  - 멘탈붕괴
+  - 억울함
+  - 어린 시절 놀이
+  - 지우개 따먹기
+  - 딱지치기
+  - 추억
+  - 레전드 특집
+  see:
+  - 어린이
+  - 학생
+  - 교실
+  - 지우개
+  topic:
+  - 예능
+  - 학교
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 어린이 된 박명수
+  - 초등학생 예능
+  - 멘붕한 아저씨
+  - 정신 나간 표정
+  - 딱지치기
+  - 교실 예능
+  - 어린 시절 놀이
+  - 충격 받은 얼굴
+variants:
+- text: 숙이는 열일곱
+  note: 무한걸스 3기가 이 특집을 패러디한 편 제목(김숙이 17살이던 1991년 문화)
+  src: https://namu.wiki/w/%EB%AA%85%EC%88%98%EB%8A%94%2012%EC%82%B4
+  best: true
+  text_en: Sook is seventeen
+  note_en: Episode title of Infinite Girls S3 parodying this special

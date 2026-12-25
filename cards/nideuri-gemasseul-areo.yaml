@@ -1,0 +1,134 @@
+id: nideuri-gemasseul-areo
+name:
+  ko: 니들이 게맛을 알어
+  en: You guys know what crab tastes like?
+aliases:
+- 게맛
+- 롯데리아 크랩버거 광고
+- 신구 필수요소
+- 니들이 XX을 알어
+kind: scene
+origin:
+  region: kr
+  source: 롯데리아 크랩버거 광고(2002)
+  year: 2002
+  who: 신구
+  line: 니들이 게맛을 알어?
+  look: 노인이 큰 대게를 잡아 지친 표정으로 배에서 돌아오는 장면(노인과 바다 패러디)
+  verified: checked
+  src: https://namu.wiki/w/%EB%8B%88%EB%93%A4%EC%9D%B4%20%EA%B2%8C%EB%A7%9B%EC%9D%84%20%EC%95%8C%EC%96%B4
+fetch:
+  query:
+  - 니들이 게맛을 알어 롯데리아 크랩버거 신구
+  urls:
+  - url: https://www.youtube.com/watch?v=vBd9k5ZNwvc
+    start: 14.72
+    end: 16.6
+    note: 롯데리아 2002 TVCF 21초.
+  local: null
+meaning: 너희가 이 맛을 아느냐고 큰소리치는 말
+explain: 2002년 롯데리아 크랩버거 광고에서 배우 신구가 대게를 잡고 돌아오며 한 말이다. '게맛' 자리를 바꿔 끝없이 패러디됐다. 남은 모를 것이라며 자기 경험이나 취향을 으스댈 때 쓴다.
+meaning_en: '''What do you know about the taste of crab?'' — bragging about what others haven''t experienced'
+emotion:
+- 허세
+- 호통
+- 자부심
+use_when:
+- 자취 삼 년 차가 라면 물 조절을 설교할 때
+- 학교 앞 맛집을 신입생에게 으스대며 소개할 때
+- 민트초코를 싫어하는 친구들에게 그 맛을 옹호할 때
+- 새벽 첫차 타 본 적 없는 친구에게 통학의 고단함을 말할 때
+use_when_en:
+- When a veteran of solo living lectures on ramen water
+- When you show freshmen your secret restaurant
+- When you defend mint chocolate against haters
+- When you explain your dawn commute to someone who never took it
+avoid:
+- 광고 원본 영상·음성을 공모전·광고 영상에 그대로 쓰기(저작권)
+- 호통을 약하게 하면 웃음이 줄어듦
+- '''게맛'' 자리를 안 바꾸고 원문 그대로 쓰기'
+avoid_en:
+- Using the original ad video or voice in contest entries or paid ads
+- Softening the shout (it gets less funny)
+- Leaving 'crab taste' unchanged, exactly as in the original
+swap:
+  keep:
+  - '''니들이 ~을 알어?'' 말투와 호통 톤'
+  change:
+  - 게맛 자리를 소재로 교체(라면맛, 시험맛 등)
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초, 원음. 쓴다면 직접 녹음한 호통 톤으로 하고 '○○맛' 자리만 상황 낱말로 바꾼다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 광고 원본 영상과 음성에 저작권이 있어요. 문구 패러디나 직접 녹음은 부담이 적어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 신구
+  - 유강진(내레이션)
+  - 이수근(성대모사)
+  works:
+  - 롯데리아 크랩버거 광고(2002)
+  - 롯데리아 40주년 오징어버거 리메이크 광고(2019)
+  - 노인과 바다(패러디 원작)
+  - 일밤 참 잘했어요
+  - 매일엄마
+  - 아이부라보 에그네 하숙집
+  situations:
+  - 잘 모르면서 큰소리
+  - 전문가 행세
+  - 자부심
+  - 광고 명대사
+  - 음식 자랑
+  - 노인과 바다
+  see:
+  - 할아버지
+  - 대게
+  - 배
+  - 바다
+  topic:
+  - 광고
+  - 음식
+  - 말투·대사
+  from:
+  - 롯데리아
+  - 노인과 바다
+  find:
+  - 대게 잡은 할아버지
+  - 지친 노인 광고
+  - 버거 광고
+  - 큰소리 치는 말
+  - 니들이 알아
+  - 바다에서 돌아온 노인
+  - 옛날 광고
+  - 햄버거 광고
+variants:
+- text: 니들이 오징어맛을 알어?
+  note: 롯데리아 40주년 오징어버거 광고, 신구 재출연
+  src: https://namu.wiki/w/%EB%8B%88%EB%93%A4%EC%9D%B4%20%EA%B2%8C%EB%A7%9B%EC%9D%84%20%EC%95%8C%EC%96%B4
+  best: true
+  text_en: You guys know what squid tastes like?
+  note_en: '2019 remake: Lotteria squid burger ad with Shin Goo'
+- text: 니들이 XX을/를 알어
+  note: 지금도 이 형식으로 패러디되는 틀
+  src: https://namu.wiki/w/%EB%8B%88%EB%93%A4%EC%9D%B4%20%EA%B2%8C%EB%A7%9B%EC%9D%84%20%EC%95%8C%EC%96%B4
+  use: false
+- text: 니가 땅콩을 알아?
+  note: 아이부라보 에그네 하숙집 마동산 대사
+  src: https://namu.wiki/w/%EB%8B%88%EB%93%A4%EC%9D%B4%20%EA%B2%8C%EB%A7%9B%EC%9D%84%20%EC%95%8C%EC%96%B4
+  text_en: 니가 땅콩을 알아? (Do you even know peanuts?)
+  note_en: A line by the character Ma Dong-san

@@ -1,0 +1,111 @@
+id: grimace-shake
+name:
+  ko: 그리메이스 셰이크
+  en: Grimace Shake Trend
+aliases:
+- 그리머스 쉐이크
+- Grimace Shake
+- 그리메이스 챌린지
+kind: format
+origin:
+  region: global
+  source: 미국 맥도날드 한정 셰이크 · 틱톡 (2023)
+  year: 2023
+  who: 그리머스 (맥도날드 마스코트)
+  line: Happy birthday, Grimace!
+  look: 보라색 셰이크를 밝게 마시고 축하한 직후 컷이 넘어가며 보라색 액체를 흘린 채 바닥에 쓰러진 연출
+  verified: web
+  src: https://namu.wiki/w/%EA%B7%B8%EB%A6%AC%EB%A8%B8%EC%8A%A4%20%EC%89%90%EC%9D%B4%ED%81%AC
+  src2: https://knowyourmeme.com/memes/grimace-shake-trend
+fetch:
+  query:
+  - 그리메이스 셰이크 밈
+  - Grimace Shake TikTok trend
+  urls: []
+  local: null
+meaning: 보라색 셰이크를 마시고 쓰러진 척하는 공포 개그
+explain: 2023년 6월 미국 맥도날드가 마스코트 그리머스의 생일 기념으로 낸 보라색 셰이크에서 시작됐다. 틱톡 이용자들이 밝게 맛을 보다가 갑자기 바닥에 쓰러진 채 보라색 액체를 묻혀 두는 짧은
+  공포 콩트를 이어 올렸다. 평범한 음료나 음식을 일부러 위험한 물건처럼 과장해 웃길 때 쓴다.
+meaning_en: A June 2023 TikTok horror-comedy format where someone cheerfully tries McDonald's purple Grimace Shake,
+  then smash-cuts to lying incapacitated with purple liquid spilled everywhere.
+emotion:
+- 황당함
+- 반전
+- B급 공포
+- 웃김
+use_when:
+- 친구가 야심 차게 만든 괴상한 자취 요리를 한입 먹었을 때
+- 편의점 신상 음료를 큰 기대 없이 마셔 보는 리뷰를 찍을 때
+- 카페에서 설탕 폭탄 시즌 메뉴를 시켜 먹고 당황했을 때
+- 운동 끝나고 보충제 셰이크 맛이 너무 끔찍할 때
+use_when_en:
+- When tasting a friend's bizarre homemade dish
+- When filming a review of a strange new convenience-store drink
+- When shocked by an overly sweet seasonal café beverage
+- When reacting to a terrible-tasting post-workout protein shake
+avoid:
+- 실제 식중독이나 응급 사고가 일어난 영상
+- 어린이가 진짜 독극물로 오해할 만한 연출
+- 실제 음식 안전 문제로 브랜드에 피해를 주는 단정 표현
+avoid_en:
+- Real food poisoning or medical emergency footage
+- Staging that young viewers could mistake for actual poisoning
+- Claims implying the real menu item is unsafe
+swap:
+  keep:
+  - 밝게 인사·시음 → 컷 전환 후 쓰러진 연출
+  - 입가나 바닥의 보라색 음료 흔적
+  change:
+  - 마시는 음료나 음식
+  - 쓰러져 있는 엉뚱한 장소
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 시음 인사 2~3초 뒤 소리 없이 컷을 뚝 끊어 정지된 쓰러짐 장면을 1.5초 보여 주면 대비가 살아난다.
+  example:
+    situation: 동기들이랑 민트초코 신메뉴를 시켜서 한 모금 마신 순간
+    text: 생일 축하해 그리머스… (화면 전환 후 바닥에 엎어진 컷)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2023-06
+risk:
+  level: mid
+  note: 맥도날드 상표와 캐릭터가 얽혀 있고 쓰러진 연출이 과하면 놀라거나 불쾌할 수 있으니 가벼운 장난임이 보이게 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 그리머스
+  works:
+  - 맥도날드 그리머스 쉐이크
+  situations:
+  - 먹방
+  - 반전
+  - 공포 패러디
+  - 과장된 리액션
+  see:
+  - 보라색 셰이크
+  - 쓰러진 사람
+  - 컵
+  - 급전환 컷
+  topic:
+  - 영어권 밈
+  - 음식
+  - 틱톡 챌린지
+  - 공포
+  - 캐릭터
+  from:
+  - 맥도날드
+  find:
+  - 보라색 음료 먹고 쓰러지는 밈
+  - 맥도날드 보라색 셰이크
+  - 그리머스 생일 챌린지
+  - 먹고 기절하는 틱톡 밈
+  - 저주의 보라 셰이크

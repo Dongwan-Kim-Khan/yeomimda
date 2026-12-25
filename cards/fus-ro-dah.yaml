@@ -1,0 +1,155 @@
+id: fus-ro-dah
+name:
+  ko: 푸스 로 다
+  en: FUS RO DAH!
+aliases:
+- 거침없는 힘
+- Unrelenting Force
+- Dragonborn
+- 푸스로다
+kind: sound
+origin:
+  region: global
+  source: '엘더스크롤 5: 스카이림(2011) 포효(Unrelenting Force)'
+  year: null
+  who: 드래곤본(플레이어)
+  line: Fus Ro Dah!
+  look: 강한 포효와 함께 대상이 크게 넉백돼 날아감
+  verified: checked
+  src: https://namu.wiki/w/FUS%20RO%20DAH%21
+fetch:
+  query:
+  - Skyrim Fus Ro Dah
+  - 푸스로다 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=0yv4BFfWoro
+    start: '0:10.8'
+    end: '0:13.6'
+    note: 스카이림 게임 플레이 녹화 'Skyrim - First ever FUS RO DAH'(19초, 2011-11-12, 비공식). 외침을 맞은 NPC가 눈 덮인 산비탈 밖으로 날아가며,
+      외침 소리는 0:11.9 전후.
+  local: null
+meaning: 어떤 대상을 확 날려 버릴 때 쓰는 포효 밈
+explain: '게임 〈엘더스크롤 5: 스카이림〉에서 드래곤본이 외치는 포효(Unrelenting Force)로, 맞은 대상이 크게 넉백돼 날아간다. 무언가를 확 날려 버릴 때 쓴다.'
+meaning_en: A roaring shout used for blasting something away.
+emotion:
+- 힘
+- 날려버림
+- 웃김
+use_when:
+- 뭔가를 날려버리는 컷
+- 문 열 때·밀 때 짧게
+- 어질러진 책상 위 물건을 팔로 쓸어 한 번에 치울 때
+- 친구의 장난에 쿠션으로 날려 버리듯 맞받아칠 때
+- 눈 쌓인 차를 한 번에 털어 낼 때
+use_when_en:
+- Blasting something away
+- Short, when opening or pushing a door
+- Sweeping everything off a messy desk with one arm
+- Blasting back at a friend's prank with a cushion
+- Clearing a snow-covered car in one big sweep
+avoid:
+- 게임 음성의 저작권을 확인하지 않고 공모전·광고에 쓰기
+- 실제 폭력을 연상시키는 영상에 쓰기
+- 포효 없이 자막만 쓰기
+avoid_en:
+- Contest entries or ads without checking the game audio copyright (Bethesda)
+- Using it on footage that suggests real violence
+- Captions only, without the roar
+swap:
+  keep:
+  - Fus Ro Dah 발성
+  change:
+  - 날려버리는 대상
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 소리만(audio_only) 1초. 문이나 물건을 확 밀어 날리는 컷의 박에 맞춰 외친다. 직접 외쳐도 인식된다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 게임 음성은 Bethesda에 저작권이 있어요. 직접 외쳐도 인식돼요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 드래곤본
+  - 그레이비어즈
+  works:
+  - '엘더스크롤 5: 스카이림'
+  - 엘더스크롤 온라인
+  - '월드 오브 워크래프트: 판다리아의 안개(용의 포효)'
+  situations:
+  - 밀어버리기
+  - 절벽
+  - 넉백
+  - 힘
+  - 강한 한 방
+  - 드래곤
+  - 날려버림
+  see:
+  - 용
+  - 전사
+  - 마법
+  topic:
+  - 게임
+  - 효과음
+  - 영어권 밈
+  from:
+  - 스카이림
+  - 엘더스크롤
+  - Skyrim
+  find:
+  - 포효로 날려버리기
+  - 용 외침
+  - 크게 소리쳐서 날림
+  - 넉백 효과
+  - 밀쳐내는 소리
+  - 용의 힘
+  - 게임 속 외침
+  - 바람처럼 날아감
+variants:
+- text: 푸스로다!!! [유로트럭2]
+  note: 유튜브 쇼츠 제목. 유로트럭2에서 차가 튕겨 날아가는 장면
+  src: https://www.youtube.com/shorts/lseZ-RUsVoo
+  best: true
+  text_en: 푸스로다 (Fus Ro Dah)!!! [Euro Truck 2]
+  note_en: YouTube Shorts title; a car flung away in Euro Truck 2
+- text: Always “Fus Ro Dah” my way outta everything 😂
+  note: 곤란한 상황마다 푸스로다로 빠져나가는 코미디 쇼츠 제목
+  src: https://www.youtube.com/watch?v=hQU5S1K0o28
+  note_en: 'Comedy Shorts title: Fus Ro Dah out of every jam'
+- text: 뿌쓰·롯·따아!!! (예고편 발음) vs 푸우스… 로다아! (게임 내 발음)
+  note: 예고편과 실제 게임 음성이 달라 예고편 음성으로 대체하는 모드까지 나옴
+  src: https://namu.wiki/w/FUS%20RO%20DAH%21
+  use: false
+- text: MUST-ARD JAR!
+  note: 해외 포럼 일부에서 이렇게 들린다는 청음 밈
+  src: https://namu.wiki/w/FUS%20RO%20DAH%21
+  use: false
+- text: Bus Ro Dah
+  note: 버스를 소리치며 날려 보내는 말장난 영상 제목
+  src: https://www.youtube.com/watch?v=b1NF-pZ0NVE
+  note_en: 'Pun video title: shouting a bus away'
+- text: Fus Ro Rocket Jump!
+  note: 푸스로다로 로켓 점프하는 애니메이션 제목
+  src: https://www.youtube.com/watch?v=nrq3fPw2Mco
+  note_en: 'Animation title: rocket-jumping with Fus Ro Dah'
+- text: '호그와트 레거시) 푸스로다!!!!  #shorts'
+  note: 유튜브 쇼츠 제목. 다른 게임에서 적을 날려 버리는 장면에 붙임
+  src: https://www.youtube.com/shorts/kT0_1TSbcYs
+  text_en: 'Hogwarts Legacy) 푸스로다 (Fus Ro Dah)!!!! #shorts'
+  note_en: Shorts title; blasting enemies away in another game
+- text: '[리썰 컴퍼니] 푸스로다'
+  note: 유튜브 쇼츠 제목. 리썰 컴퍼니 플레이 중 날아가는 장면
+  src: https://www.youtube.com/shorts/xXorb5HzmxU
+  text_en: '[Lethal Company] 푸스로다 (Fus Ro Dah)'
+  note_en: YouTube Shorts title; getting blasted away in Lethal Company

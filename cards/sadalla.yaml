@@ -1,0 +1,137 @@
+id: sadalla
+name:
+  ko: 사딸라
+  en: Four dollars
+aliases:
+- 4달라
+- 김두한
+- 4달러
+- 사딸라 협상
+- 김두한식 협상
+- 오케이 땡큐 오케이 사딸라
+- 일딸라는 너무 적소
+kind: line
+origin:
+  region: kr
+  source: SBS 드라마 야인시대 (2002)
+  year: 2002
+  who: 김두한(김영철)
+  line: 사딸라
+  look: 김두한이 손가락 네 개를 펴고 협상
+  verified: checked
+  src: https://namu.wiki/w/%EC%82%AC%EB%94%B8%EB%9D%BC
+fetch:
+  query:
+  - 야인시대 사딸라
+  urls:
+  - url: https://www.youtube.com/watch?v=mJSzsecTAfc
+    start: '0:53.3'
+    end: '0:57.5'
+    note: SBS 옛날 드라마 - 빽드(공식) — SBS 야인시대 84회(2002). 김두한(김영철)이 미군과 임금 협상을 하며 '사딸라, 사딸라, 일급 사딸라로 합시다'라고 말하는 장면.
+  local: null
+meaning: 협상에서 터무니없이 싼(혹은 고정된) 값을 밀어붙임
+explain: SBS 드라마 〈야인시대〉에서 김두한이 손가락 네 개를 펴고 '사딸라'를 외치는 협상 장면. 터무니없이 싸거나 고정된 값을 끝까지 밀어붙일 때 쓴다.
+meaning_en: '"Four dollars" — pushing an absurdly low (or fixed) price in a negotiation.'
+emotion:
+- 배짱
+- 흥정
+use_when:
+- 가격·연봉·용돈 협상 이야기
+- 친구가 비싼 중고 물건을 말도 안 되게 깎아 달라고 할 때
+- 아르바이트 시급을 올려 달라는데 사장님이 요지부동일 때
+- 용돈 협상에서 부모님이 정한 금액을 안 바꿀 때
+use_when_en:
+- Talk about negotiating price, salary or allowance
+- When a friend haggles an absurdly low price for a used item
+- When you ask for a raise and your boss won't budge
+- When your parents won't change the allowance number in negotiations
+avoid:
+- 진짜 협상·월급 갈등에 가볍게 쓰기
+- 방송 원본을 길게 쓰기(저작권)
+- 말투를 바꿔 쓰기
+avoid_en:
+- Using it lightly in real negotiations or pay disputes
+- Long use of the original broadcast (copyright)
+- Changing the way the line is spoken
+swap:
+  keep:
+  - '''~딸라'' 말투'
+  change:
+  - 숫자
+edit:
+  layout: hero
+  sec: 1.5
+  audio: original
+  note: hero 1.5초. 가격·용돈 협상 컷에서 손가락 네 개와 함께 원음을 박 첫머리에 쓴다. 릴스 전용.
+  example:
+    situation: 중고 거래 가격 흥정
+    text: 사딸라
+    situation_en: Haggling over a secondhand price
+    text_en: 사딸라 (four dollars)
+tts:
+  ok: true
+  read: 사.딸.라 — 끊어서 단호하게
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+risk:
+  level: high
+  note: 방송 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 김두한(김영철)
+  - 김종원
+  - 미군 군수사령관 준장
+  works:
+  - 야인시대(SBS, 84화·2003-05-13)
+  - 버거킹 사딸라 광고
+  - 브롤스타즈 광고
+  situations:
+  - 돈
+  - 협상
+  - 가격 흥정
+  - 월급
+  - 지름신
+  - 임금 인상
+  - 쇼핑
+  see:
+  - 손가락
+  - 군인
+  topic:
+  - 드라마
+  - 말투·대사
+  - 광고
+  from:
+  - 야인시대
+  find:
+  - 손가락 네 개
+  - 4달러
+  - 협상하는 장면
+  - 값 부르는 장면
+  - 깎아 주는 척
+  - 미군 장교 협상
+  - 네 개 펴는 손
+variants:
+- text: 4딸라 할 거야, 안 할 거야?!
+  note: 4딸라와 야인시대의 다른 명장면 '공산당 할 거야, 안 할 거야?!'를 짜깁기한 바리에이션
+  src: https://namu.wiki/w/%EC%82%AC%EB%94%B8%EB%9D%BC
+  best: true
+  text_en: Will you do it for 4딸라 (four dollars) or not?!
+  note_en: Mash-up with a line from the "I'm a eunuch?!" scene
+- text: 1딸라 / 2딸라 / 3딸라 / 5딸라 / 4천만 딸라 / 4억 딸라
+  note: 앞 금액만 바꿔 쓰는 변형
+  src: https://namu.wiki/w/%EC%82%AC%EB%94%B8%EB%9D%BC
+  use: false
+- text: 미치겠구만… 좋다. 4달러!
+  note: 이 부분만 자른 짤방을 지름신 강림 때 씀
+  src: https://namu.wiki/w/%EC%82%AC%EB%94%B8%EB%9D%BC
+  use: false
+- text: 사딸라 붐빠
+  note: 버거킹 광고(원곡 슬로바키아 민요 'Stodola Pumpa'), 개그콘서트 잠깐만 홈쇼핑 3달러 패러디도 있음
+  src: https://namu.wiki/w/%EC%82%AC%EB%94%B8%EB%9D%BC
+  use: false

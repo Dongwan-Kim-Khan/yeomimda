@@ -1,0 +1,125 @@
+id: kkeodeureok
+name:
+  ko: 꺼드럭
+  en: null
+aliases:
+- 꺼드럭대다
+- 꺼드럭댄다
+- 개꺼드럭대네
+- 꺼드럭 콘
+- 꺼드럭 좀 떨었다
+kind: line
+origin:
+  region: kr
+  source: 표준어 '꺼드럭대다'를 2025년 말 인터넷 방송에서 놀림말로 쓰기 시작
+  note: 침착맨 방송에서도 언급됐고 '꺼드럭 콘'이라는 채팅 이모티콘이 생겼다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/6
+fetch:
+  query:
+  - 꺼드럭
+  urls: []
+  local: null
+meaning: 잘난 체하며 으스대는 사람을 놀리는 말
+explain: '''거드럭대다''를 세게 말한 표준어 ''꺼드럭대다''에서 왔다. 2025년 말 트위치·SOOP·유튜브 방송 채팅에서 놀림말로 다시 떴다. 남이 자랑을 늘어놓거나 내가 슬쩍 우쭐댄 걸
+  스스로 놀릴 때 쓴다.'
+meaning_en: A standard word for 'swaggering' reborn on internet streams as slang to tease show-offs.
+emotion:
+- 잘난 체
+- 놀림
+use_when:
+- 시험 한 번 잘 본 친구가 공부법을 강의할 때
+- 산 지 하루 된 차 열쇠를 자꾸 돌릴 때
+- 헬스 한 달 한 형이 자세를 지적할 때
+- 주식이 조금 오르자 밥을 사겠다며 뻐길 때
+use_when_en:
+- When a friend who aced one test lectures you on studying
+- When someone keeps twirling the keys to a day-old car
+- When a guy one month into the gym corrects your form
+- When a tiny stock gain has them strutting and buying lunch
+avoid:
+- 진짜 거만한 특정인을 지목해 모욕하기
+- 방송인을 조롱하는 연출
+- '''꺼드럭대다'' 뜻풀이를 설명 없이 쓰기'
+avoid_en:
+- Singling out and insulting a specific person who really is arrogant
+- Staging that mocks the streamer
+- Using the word without explaining what it means
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 턱을 치켜든 표정에 화면을 확 당기고 '꺼드럭' 세 글자를 크게 박는다.
+  example:
+    situation: 시험 잘 봤다고 자랑하는 친구
+    text: 꺼드럭
+    situation_en: A friend bragging about acing the exam
+    text_en: 꺼드럭 (show-off)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-12
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 침착맨
+  works:
+  - 트위치
+  - SOOP
+  situations:
+  - 잘난 척
+  - 허세
+  - 자랑
+  - 인터넷 방송
+  - 놀림
+  - 방송 채팅
+  - 겸손한 척
+  topic:
+  - 줄임말·신조어
+  - 유튜버·스트리머
+  - 인터넷 문화
+  from:
+  - 트위치
+  - SOOP
+  find:
+  - 잘난 척 놀리기
+  - 거만하게 구는 사람
+  - 방송 유행어
+  - 거드럭대다
+  - 으스대는 사람 놀림
+  - 허세 부릴 때
+  - 방송 채팅 놀림말
+  - 우쭐댈 때
+variants:
+- text: 꺼드럭 원탑인 ABC마트 직원 특
+  note: 상황극 쇼츠 제목
+  src: https://www.youtube.com/watch?v=iIIqyiRL2wI
+  best: true
+  text_en: Typical ABC-Mart employee, number one at 꺼드럭 (swagger)
+  note_en: Skit Shorts title
+- text: '현대차 떡상 후 우정잉 근황 #현대차 #주식 #꺼드럭'
+  note: 주식이 오른 뒤 자랑하는 스트리머 클립 제목
+  src: https://www.youtube.com/watch?v=5b5V68pflIY
+  text_en: 'Streamer Woojungying after Hyundai Motor stock soared #HyundaiMotor #stocks #꺼드럭 (swagger)'
+  note_en: 'Clip title: a streamer bragging after a stock rose'
+- text: 요즘 인스타로 꺼드럭대는 젊은 사장 빙의한 신성록
+  note: 예능 클립 제목
+  src: https://www.youtube.com/watch?v=epC22qOMYgY
+  text_en: Shin Sung-rok channeling a young boss who 꺼드럭 (shows off) on Instagram these days
+  note_en: variety show clip title

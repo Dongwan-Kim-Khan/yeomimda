@@ -1,0 +1,121 @@
+id: naman-animyeon-dwae
+name:
+  ko: 나만 아니면 돼
+  en: As long as it's not me
+aliases:
+- 나만 아니면 돼~
+- 복불복이여 영원하라
+- 1박 2일 나만 아니면 돼
+kind: scene
+origin:
+  region: kr
+  source: KBS 〈해피선데이 - 1박 2일〉 시즌1
+  year: 2007
+  who: 노홍철·강호동
+  line: 나만 아니면 돼
+  look: 복불복 벌칙을 피한 강호동이 양팔을 벌리고 과장된 표정으로 소리치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%82%98%EB%A7%8C%20%EC%95%84%EB%8B%88%EB%A9%B4%20%EB%8F%BC
+  src2: https://www.youtube.com/watch?v=bYAP2Asrclg
+fetch:
+  query:
+  - 1박2일 나만 아니면 돼
+  - 강호동 나만 아니면 돼 대이작도
+  urls:
+  - url: https://www.youtube.com/watch?v=bYAP2Asrclg
+    start: '1:13.5'
+    end: '1:19.5'
+    note: 'KBS Entertain: 깔깔티비 — 대이작도 편에서 복불복에서 살아남은 강호동이 ''신이시여 나만 아니면 돼''를 외치는 장면'
+  local: null
+meaning: 남이 손해나 벌칙을 보더라도 나만 피하면 된다는 유쾌한 이기심
+explain: KBS 〈1박 2일〉 시즌1에서 복불복을 이겨 방 안에서 자게 된 노홍철이 먼저 외쳤고, 그가 하차한 뒤에는 강호동이 벌칙 걸린 멤버를 약 올리며 과장된 표정으로 외쳤다. 살아남은 자축뿐
+  아니라, 남의 불행에서 자신만 멀쩡할 때 짓궂게 놀릴 때 쓴다.
+meaning_en: Originally shouted by lucky winners dodging penalties on 1 Night 2 Days; now a classic meme for cheerful
+  selfishness when someone else gets hit with bad luck.
+emotion:
+- 안도
+- 환호
+- 이기심
+- 약올림
+use_when:
+- 내기 게임이나 사다리 타기에서 나만 벌칙을 피했을 때
+- 조별 과제 발표자 뽑기에서 다른 조원이 걸렸을 때
+- 회사 점심값 내기나 회식 정리 당번에서 빠졌을 때
+- 친구들끼리 카드 결제를 걸고 가위바위보에서 이겼을 때
+- 야근 당번이 내 옆 자리 동료로 정해졌을 때
+use_when_en:
+- Dodging the penalty in a ladder game or group bet
+- Watching another group member get picked to present
+- Escaping cleanup or coffee-run duty at work
+- Winning rock-paper-scissors to avoid paying the lunch bill
+- When the coworker next to you gets assigned overtime instead of you
+avoid:
+- 실제 재난·범죄 피해자를 조롱하는 영상
+- 상업 광고나 공모전에 방송 장면 그대로 넣기
+avoid_en:
+- Mocking victims of real disasters or crimes
+- Using the broadcast clip directly in commercial ads or contests
+swap:
+  keep:
+  - 길게 늘여 외치는 억양(~돼애애~)과 두 팔 벌린 동작
+  change:
+  - 나만 피한 상황이나 대상
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 6초쯤 쓰거나 마지막 클로즈업 2~3초만 잘라 붙인다. 벌칙 당첨자의 표정 컷 직후에 놓으면 웃음이 산다.
+  example:
+    situation: 조별 과제 발표자 뽑는 사다리에서 내 이름만 빗겨 나갔을 때
+    text: 나만 아니면 돼~!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2008
+risk:
+  level: high
+  note: 지상파 예능 장면이라 저작권은 방송사에, 초상권은 출연자에게 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 강호동
+  - 노홍철
+  works:
+  - 해피선데이 - 1박 2일
+  situations:
+  - 복불복
+  - 안도
+  - 생존
+  - 벌칙
+  - 내기
+  see:
+  - 남자
+  - 바닷가
+  - 두 팔 벌림
+  - 크게 벌린 입
+  - 자막
+  topic:
+  - 예능
+  - 표정 짤
+  - 말투·대사
+  from:
+  - 1박 2일
+  find:
+  - 강호동 팔 벌리고 소리치는 짤
+  - 복불복 살아남았을 때
+  - 남의 불행은 나의 행복 짤
+  - 1박2일 구호 밈
+  - 벌칙 피했을 때
+variants:
+- text: 복불복이여 영원하라!
+  note: 〈1박 2일〉에서 '나만 아니면 돼'와 짝지어 외치던 구호
+  src: https://namu.wiki/w/%EB%82%98%EB%A7%8C%20%EC%95%84%EB%8B%88%EB%A9%B4%20%EB%8F%BC
+  text_en: Long live the game of chance!
+  note_en: Paired chant shouted right before 'As long as it's not me' on 1 Night 2 Days

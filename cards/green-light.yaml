@@ -1,0 +1,105 @@
+id: green-light
+name:
+  ko: 그린라이트
+  en: Green Light (Dating Signal)
+aliases:
+- 그린라이트를 켜줘
+- 이거 그린라이트인가요
+- 썸 신호
+kind: line
+origin:
+  region: kr
+  source: JTBC 예능 〈마녀사냥〉 코너 '그린라이트를 켜 줘'
+  year: 2013
+  who: 출연진(신동엽, 성시경, 허지웅 등)
+  line: 이거 그린라이트인가요?
+  look: (대사 없음)
+  verified: web
+  src: https://namu.wiki/w/%EA%B7%B8%EB%A6%B0%EB%9D%BC%EC%9D%B4%ED%8A%B8
+  src2: https://www.mydaily.co.kr/page/view/2015121900505401118
+fetch:
+  query:
+  - 마녀사냥 그린라이트
+  - 이거 그린라이트인가요
+  urls: []
+  local: null
+meaning: 상대가 나에게 호감이 있다는 긍정적인 신호
+explain: 2013년 JTBC 예능 〈마녀사냥〉의 '그린라이트를 켜 줘' 코너에서 유명해진 말. 원래 신호등의 초록불이나 야구 용어였으나, 시청자 사연을 듣고 호감 신호면 초록 불을 켜는 방식 덕분에
+  썸을 뜻하는 말이 됐다. 상대의 행동이 호감인지 친구에게 물어볼 때 쓴다.
+meaning_en: A positive sign that someone likes you romantically, popularized by the 2013 Korean TV show Witch Hunt.
+emotion:
+- 설렘
+- 궁금함
+- 공감
+use_when:
+- 동기에게서 밤늦게 별일 아닌 안부 연락이 올 때
+- 소개팅 상대가 다음 주 주말 일정을 먼저 물어볼 때
+- 카페 알바생이 서비스로 쿠키를 줘서 괜히 착각했을 때
+- 친구의 썸 썰을 듣다가 고백해도 되겠다는 확신이 들 때
+use_when_en:
+- When a classmate texts you late at night just to check in
+- When a blind date asks about your schedule for next weekend first
+- When you jokingly wonder if a barista giving a free cookie means something
+- When you hear a friend's dating story and think they should confess
+avoid:
+- 업무상 친절한 서비스 직원을 연애 신호로 몰아가는 상황
+- 단순한 업무 협조를 이성적 호감으로 해석하는 직장 내 맥락
+avoid_en:
+- Treating polite customer service as romantic interest
+- Reading basic workplace cooperation as flirting
+swap:
+  keep:
+  - 신호등에 빗대어 호감 여부를 묻는 표현
+  change:
+  - 그린라이트인지 묻는 상대의 구체적인 행동
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 호감 여부를 저울질하는 대화 장면 아래에 신호등 이모지나 자막으로 얹으면 잘 맞는다.
+  example:
+    situation: 친절하게 설명해 준 약사에게 괜히 설렌 친구를 놀릴 때
+    text: 약사가 웃어 주던데 이거 그린라이트인가요?
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 흔한 외래어에서 굳어진 말이라 방송 장면만 안 쓰면 부담 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 신동엽
+  - 성시경
+  - 허지웅
+  works:
+  - 마녀사냥
+  situations:
+  - 썸
+  - 연애상담
+  - 착각
+  - 고백고민
+  see:
+  - 초록 불
+  - 신호등
+  - 대화 자막
+  topic:
+  - 예능
+  - 말투·대사
+  - 연애
+  - 줄임말·신조어
+  from:
+  - 마녀사냥
+  find:
+  - 썸인지 물어볼 때
+  - 좋아하는 신호
+  - 초록불 연애
+  - 마녀사냥 연애 코너

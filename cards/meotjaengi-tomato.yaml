@@ -1,0 +1,109 @@
+id: meotjaengi-tomato
+name:
+  ko: 멋쟁이 토마토
+  en: Cool Tomato (Children's Song)
+aliases:
+- 멋쟁이 토마토 율동
+- 멋쟁이 토마토 챌린지
+kind: sound
+origin:
+  region: kr
+  source: 동요 〈멋쟁이 토마토〉 (작사·작곡 김영광)
+  year: null
+  who: 김영광(작사·작곡)
+  line: 멋쟁이 토마토
+  look: (동요 음원에 맞춘 율동, 고정 장면 없음)
+  verified: checked
+  src: https://namu.wiki/w/%EB%A9%8B%EC%9F%81%EC%9D%B4%20%ED%86%A0%EB%A7%88%ED%86%A0
+  src2: https://www.marieclairekorea.com/celebrity/2026/09/boysgroup/
+fetch:
+  query:
+  - 멋쟁이 토마토 동요
+  - 멋쟁이 토마토 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=5i-GDvqldc8
+    start: '0:30.3'
+    end: '0:33.7'
+    note: 핑크퐁이 만든 율동 영상이에요. 처음 나온 음원은 아니에요.
+  local: null
+meaning: 밝은 동요에 맞춰 귀엽게 추는 반전 율동
+explain: 김영광이 작사·작곡한 동요(음원 발매 2007년)로, 춤을 좋아하던 아들을 토마토에 빗댔다고 한다. 2026년에는 남자 아이돌이 이 노래에 맞춰 귀여운 안무를 선보여 좋은 반응을 얻었다.
+  평소 모습과 다른 귀여운 반전을 보여 줄 때 쓴다.
+meaning_en: A Korean children's song (digital release 2007) that male idols danced to in 2026, used for a cute against-type
+  moment.
+emotion:
+- 귀여움
+- 추억
+- 유쾌
+use_when:
+- 평소 시크한 친구나 동료가 귀척·애교 벌칙을 수행할 때
+- 어릴 적 운동회·유치원 추억 영상을 편집할 때
+- 빨간 옷이나 토마토 소품을 맞춰 입고 인증샷을 찍을 때
+- 진지한 분위기 뒤에 뜬금없는 반전 귀요미 컷을 넣을 때
+use_when_en:
+- When a usually serious friend does a cute dance forfeit
+- When editing nostalgic kindergarten or childhood video clips
+- When wearing red outfits or tomato-themed props for a photo
+- When inserting an unexpected cute twist after a serious moment
+avoid:
+- 수익형 영상이나 광고에 동요 음원을 허락 없이 통째로 까는 일
+- 원작 작곡가를 다른 동명이인과 혼동해 적는 소개 글
+avoid_en:
+- Dropping the full copyrighted song into ads or monetized videos without a license
+- Confusing the composer with a different songwriter of the same name
+swap:
+  keep:
+  - 동요 특유의 밝은 박자와 율동
+  - 무심하게 따라 추는 반전 표정
+  change:
+  - 추는 사람과 복장·상황
+edit:
+  layout: audio_only
+  sec: 3.5
+  audio: original
+  note: 플랫폼 공식 음원 스티커를 써서 율동 포인트 5~8초만 맞춘다.
+  example:
+    situation: 내기 진 무뚝뚝한 형이 빨간 후드 입고 율동할 때
+    text: '오늘 벌칙곡: 멋쟁이 토마토'
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 동요 음원과 작사·작곡 저작권이 있으니 올리기 전에 플랫폼 음원 사용 가능 여부를 꼭 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김영광
+  works:
+  - 멋쟁이 토마토
+  situations:
+  - 애교
+  - 챌린지
+  - 벌칙
+  - 추억
+  - 반전
+  see:
+  - 율동
+  - 빨간 옷
+  - 아이돌
+  topic:
+  - 노래
+  - 춤
+  - 표정 짤
+  - 틱톡 챌린지
+  from:
+  - 한국 동요
+  find:
+  - 추억의 토마토 동요
+  - 아이돌 애교 율동 챌린지
+  - 유치원 토마토 노래 밈
+  - 동요 반전 댄스 챌린지

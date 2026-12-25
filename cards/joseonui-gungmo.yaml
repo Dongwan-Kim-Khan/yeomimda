@@ -1,0 +1,115 @@
+id: joseonui-gungmo
+name:
+  ko: 내가 조선의 국모다
+  en: I am the Mother of Joseon (Empress Myeongseong)
+aliases:
+- 내가 조선의 국모니라
+- 내가 조선에 국모다
+- 명성황후 내가 조선의 국모다
+kind: scene
+origin:
+  region: kr
+  source: 명성황후 (KBS2 드라마)
+  year: 2002
+  who: 명성황후(최명길 분)
+  line: 내가 조선의 국모다
+  look: 명성황후가 일본 자객들 앞에서 꼿꼿하게 꾸짖는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%AA%85%EC%84%B1%ED%99%A9%ED%9B%84(%EB%93%9C%EB%9D%BC%EB%A7%88)
+  src2: https://namu.wiki/w/%EC%9C%A0%EC%96%B8/%ED%95%9C%EA%B5%AD%20%EC%B0%BD%EC%9E%91%EB%AC%BC/%EB%93%9C%EB%9D%BC%EB%A7%88
+fetch:
+  query:
+  - 명성황후 내가 조선의 국모니라
+  - 내가 조선의 국모다 최명길
+  urls:
+  - url: https://www.youtube.com/watch?v=FUhyzm8TBsM
+    start: '14:15.8'
+    end: '14:25.3'
+    note: KBS 교양 — 〈명성황후〉 명장면 모음에서 황후가 자객들에게 '내가 조선의 국모니라' 하는 대목
+  local: null
+meaning: 위기 앞에서도 꺾이지 않는 과장된 기세나 권위 선언
+explain: KBS2 드라마 〈명성황후〉에서 명성황후(최명길)가 죽음을 맞으며 "내 얼굴을 똑똑히 봐두어라. 내가 조선의 국모니라"라고 한 대사다. 초중반을 맡은 이미연의 대사로 알려지기도 했다.
+  괜히 위엄을 세우며 장난칠 때 쓴다.
+meaning_en: A defiant declaration from the K-drama Empress Myeongseong (spoken by Choi Myung-gil's queen, often
+  linked to Lee Mi-yeon), used playfully to assert authority.
+emotion:
+- 비장함
+- 위엄
+- 당당함
+- 과장
+use_when:
+- 집에서 막내에게 밀려 리모컨 주도권을 되찾고 싶을 때
+- 친구들이 내 추천 맛집을 무시하다가 결국 맛있다고 할 때
+- 회사나 동아리에서 내 담당 구역을 남이 마음대로 건드렸을 때
+- 가족 여행 계획을 다 짠 사람이 아무도 협조 안 해줄 때
+- 게임에서 팀을 혼자 캐리했는데 아무도 알아주지 않을 때
+use_when_en:
+- When reclaiming control of the TV remote from your younger sibling
+- When friends doubt your restaurant pick until it turns out great
+- When someone messes with your area of responsibility at work or in a club
+- When you planned the whole family trip and nobody is cooperating
+- When you hard-carry your team in a game and nobody notices
+avoid:
+- 실제 역사 비극이나 추모 행사를 가볍게 웃음거리로 만드는 영상
+- 특정 국적·민족을 비하하거나 공격하는 맥락
+- 상업 광고나 공모전에 방송 캡처·영상 그대로 쓰기
+avoid_en:
+- Videos making light of real historical tragedies or memorials
+- Contexts mocking or attacking a nationality or ethnic group
+- Using the raw broadcast clip in commercial ads or contests
+swap:
+  keep:
+  - 비장한 사극 발성
+  - 내가 조선의 ○○다 선언 구조
+  change:
+  - 국모 대신 자신의 역할이나 별명(총무, 막내, 팀장 등)
+edit:
+  layout: hero
+  sec: 8
+  audio: original
+  note: 사극풍 자막과 진지한 배경음을 깔고 선언하는 순간에 줌인을 주면 잘 맞는다.
+  example:
+    situation: 자취방 냉장고에 이름 써 둔 푸딩을 룸메이트가 먹었을 때
+    text: 내 얼굴을 똑똑히 봐두어라. 내가 이 집 세대주니라.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 최명길
+  - 이미연
+  works:
+  - 명성황후
+  situations:
+  - 권위
+  - 당당함
+  - 억울함
+  - 장난
+  see:
+  - 사극 복장
+  - 붉은 한복
+  - 왕비
+  - 궁궐
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 명성황후
+  find:
+  - 명성황후 마지막 화 명대사
+  - 이미연 최명길 국모
+  - 내 얼굴을 똑똑히 봐두어라
+  - 비장한 사극 선언 대사
+  - 조선의 국모 짤

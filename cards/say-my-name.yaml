@@ -1,0 +1,111 @@
+id: say-my-name
+name:
+  ko: Say my name
+  en: Say My Name (Breaking Bad)
+aliases:
+- 내 이름을 말해 봐
+- You're goddamn right
+- 하이젠버그 Say my name
+kind: scene
+origin:
+  region: global
+  source: 브레이킹 배드 (AMC 드라마) 시즌 5 7화 〈Say My Name〉
+  year: 2012
+  who: 월터 화이트(브라이언 크랜스턴 분)
+  line: Say my name.
+  look: 사막에서 안경을 쓴 민머리 남자가 상대방에게 다가가 나지막이 말하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%9B%94%ED%84%B0%20%ED%99%94%EC%9D%B4%ED%8A%B8
+  src2: https://www.studiobinder.com/blog/say-my-name-breaking-bad/
+fetch:
+  query:
+  - Breaking Bad Say my name
+  - 브레이킹 배드 Say my name
+  urls:
+  - url: https://www.youtube.com/watch?v=dy_DASt7hDs
+    start: '0:00.0'
+    end: '0:03.9'
+    note: 사막에서 월터 화이트가 거래 상대에게 'Now, say my name.'이라고 말하는 장면
+  local: null
+meaning: 자신의 별명이나 위상을 상대 입으로 확인받으려는 강렬한 허세
+explain: 2012년 방영된 미국 드라마 〈브레이킹 배드〉 시즌 5 7화에서 월터 화이트(브라이언 크랜스턴)가 거래 상대 데클란에게 한 대사다. 데클란이 '당신이 하이젠버그였군'이라고 답하자 월터가
+  'You're goddamn right.'라고 받아친다. 별명이나 성과를 상대에게 굳이 확인받을 때 쓴다.
+meaning_en: Walter White's iconic demand to a rival in Breaking Bad season 5 episode 7 (2012), used humorously when
+  insisting someone recognize your nickname or small victory.
+emotion:
+- 비장함
+- 허세
+- 위압감
+use_when:
+- 게임에서 캐리하고 친구에게 '내가 누구라고?' 하며 장난칠 때
+- 조별과제 PPT를 혼자 다 만든 뒤 발표 직전에 어깨 으쓱할 때
+- 요리가 의외로 맛있게 나와서 가족에게 칭찬을 유도할 때
+- 내기에서 이기고 진 친구에게 별명을 불러 달라고 놀릴 때
+use_when_en:
+- When carrying a match and jokingly asking friends to say your gamertag
+- When flexing playfully after doing most of a group project's slides
+- When fishing for praise after your cooking turns out surprisingly good
+- When winning a bet and teasing your friend to use your nickname
+avoid:
+- 실제 괴롭힘이나 위협을 가하는 상황 영상
+- 마약이나 불법 행위를 미화하는 맥락
+avoid_en:
+- Videos showing real bullying or intimidation
+- Contexts glamorizing drugs or illegal activity
+swap:
+  keep:
+  - 낮고 진지하게 되묻는 말투
+  - 상대가 이름을 말한 뒤의 확신에 찬 답
+  change:
+  - 상대가 불러야 할 별명이나 칭호
+  - 자랑하는 사소한 성과
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 상대의 멍한 표정 1초 뒤에 클로즈업으로 붙이고, 'Say my name'에서 잠시 뜸을 들인다.
+  example:
+    situation: 단톡방 맛집 추천이 대성공해서 친구들 반응이 좋을 때
+    text: 'Say my name. / (친구: 맛집 대통령)'
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 제작사에 있고, 이어지는 대사에는 거친 표현이 들어 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 브라이언 크랜스턴
+  - 월터 화이트
+  - 하이젠버그
+  works:
+  - 브레이킹 배드
+  situations:
+  - 자랑
+  - 칭찬 유도
+  - 별명
+  - 허세
+  see:
+  - 사막
+  - 안경
+  - 민머리 남자
+  - 클로즈업
+  topic:
+  - 드라마
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 브레이킹 배드
+  find:
+  - 사막에서 내 이름 말하라는 드라마 짤
+  - 하이젠버그 모자 선글라스 장면
+  - You're goddamn right 원본
+  - 브레이킹 배드 명대사

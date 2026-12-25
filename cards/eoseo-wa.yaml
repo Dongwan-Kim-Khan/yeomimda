@@ -1,0 +1,152 @@
+id: eoseo-wa
+name:
+  ko: 어서 와
+  en: Eoseo wa
+aliases:
+- 어서와
+- 어서와 ~는 처음이지
+- 이승철 어서 와
+- 이승철 어서와 짤
+kind: line
+origin:
+  region: kr
+  source: 슈퍼스타K4 8화 (Mnet)
+  year: 2012
+  who: 이승철 / 홍대광
+  line: 어서 와
+  look: 악마의 편집 버전. 조명에 영롱한 눈빛, 멍하고 야릇한 표정, 오른쪽 위 모서리가 잘린 자막
+  verified: checked
+  src: https://namu.wiki/w/%EC%96%B4%EC%84%9C%20%EC%99%80
+fetch:
+  query:
+  - 어서 와 이승철 홍대광
+  - 슈스케4 어서와
+  urls:
+  - url: https://www.youtube.com/watch?v=Lev6QTAaKJ8
+    start: '0:30.8'
+    end: '0:34.0'
+    note: 슈퍼스타K4 연규성 편 영상. 이승철이 눈을 풀고 '응~ 어서 와'라고 말하는 악마의 편집 클로즈업. Mnet 공식 영상 0:08.5에도 홍대광 인터뷰 인서트로 나옴.
+  - url: https://www.youtube.com/watch?v=F7yyfzRj52E
+    start: null
+    end: null
+    note: 30초 '슈스케4 악마의 편집'.
+  local: null
+meaning: 어서 오라는 느끼한 환영 짤
+explain: 〈슈퍼스타K4〉 8화에서 심사위원 이승철이 '어서 와'라고 한 장면을 악마의 편집으로 느끼하게 만든 짤. 손님이나 친구를 느끼하게 맞이할 때 쓴다.
+meaning_en: '"Come on in" — a cheesy, greasy welcome image.'
+emotion:
+- 느끼함
+- 웃김
+use_when:
+- 손님·친구 맞이
+- 느끼한 환영
+- 집에 놀러 온 친구를 과하게 느끼한 표정으로 맞이할 때
+- 배달 온 치킨을 문 앞에서 느끼하게 맞이할 때
+- 늦게 온 조원을 장난으로 느끼하게 환영할 때
+use_when_en:
+- Welcoming guests or friends
+- A cheesy welcome
+- Greeting a visiting friend with an over-the-top smooth look
+- Greeting the delivered chicken at the door all smoothly
+- Jokingly welcoming a late teammate with a cheesy look
+avoid:
+- 방송 원본 영상·자막을 길게 쓰기(저작권)
+- 출연자를 조롱하는 연출
+- 느끼한 표정 없이 평범한 환영 인사
+avoid_en:
+- Using the original broadcast footage or captions at length (copyright)
+- Staging it to mock the cast member
+- A plain welcome without the greasy face
+swap:
+  keep:
+  - 느끼한 표정과 짧은 자막
+  change:
+  - 상황 영상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 손님·친구를 맞는 컷에 '어서 와' 문구만, 짧게 박에 맞춰. 소리 없음.
+  example:
+    situation: 새내기 동아리 홍보
+    text: 어서 와
+    situation_en: Club promo for freshmen
+    text_en: 어서 와 (come on in)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 방송 영상과 자막의 저작권은 방송사에 있어요. 쓰더라도 짧게만 인용하세요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 이승철
+  - 홍대광
+  - 안장혁(녹스 성우)
+  - 노홍철
+  - 서장훈
+  works:
+  - 슈퍼스타K4
+  - 슈퍼스타K5
+  - 1박 2일
+  - '더 지니어스: 룰 브레이커'
+  - 아빠! 어디가?
+  - 런닝맨
+  - 녹스(게임)
+  - ASTRO, OK! 준비 완료
+  situations:
+  - 환영
+  - 처음이지
+  - 첫 경험
+  - 신입
+  - 초대
+  - 느끼한 표정
+  - 자막
+  see:
+  - 남자
+  - 눈빛
+  - 조명
+  topic:
+  - 표정 짤
+  - 예능
+  - 노래
+  from:
+  - 슈퍼스타K
+  - 1박 2일
+  find:
+  - 느끼한 환영
+  - 영롱한 눈빛
+  - 멍한 표정
+  - 어서 오라는 남자
+  - 악마의 편집
+  - 야릇한 표정
+  - 환영 인사 짤
+  - 멍하게 쳐다봄
+variants:
+- text: 어서 와, 저지방은 처음이지?
+  note: 슈퍼스타K5 TOP9의 우유 광고 문구
+  src: https://namu.wiki/w/%EC%96%B4%EC%84%9C%20%EC%99%80
+  best: true
+  text_en: 어서 와 (come on in), first time with low-fat?
+  note_en: milk ad copy with Superstar K5's TOP9
+- text: 어서 와, 1박 2일은 처음이지? / 더 지니어스는 처음이지? / 파란지붕 집은 처음이지? / 쫄쫄이는 처음이지?
+  note: 방송 자막으로 쓰인 '어서 와, ~는 처음이지?' 틀(1박 2일·더 지니어스·아빠! 어디가?·무한도전)
+  src: https://namu.wiki/w/%EC%96%B4%EC%84%9C%20%EC%99%80
+  text_en: Come on in, first time on 2 Days & 1 Night? / on The Genius? / at the blue-roofed house? / in tights?
+  note_en: TV caption template 'Come on in, first time at ~?'
+- text: 어서 와. 이곳은 처음이지? 돈만 있다면 상관없어.
+  note: 글자만 보면 게임 녹스의 상인 대사가 먼저(성우 안장혁)
+  src: https://namu.wiki/w/%EC%96%B4%EC%84%9C%20%EC%99%80
+  use: false
+- text: 어서 오세요~
+  note: 이승철이 슈퍼스타K5 지역예선에서 한 새 변형
+  src: https://namu.wiki/w/%EC%96%B4%EC%84%9C%20%EC%99%80
+  use: false

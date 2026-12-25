@@ -1,0 +1,110 @@
+id: teletubbies
+name:
+  ko: 텔레토비
+  en: Teletubbies
+aliases:
+- 꼬꼬마 텔레토비
+- 텔레토비 동산
+- Teletubbies
+- 보라돌이 뚜비 나나 뽀
+kind: image
+origin:
+  region: global
+  source: BBC Two 유아 프로그램 〈Teletubbies〉 (1997)
+  year: 1997
+  who: 보라돌이, 뚜비, 나나, 뽀
+  line: null
+  look: 푸른 언덕 위 아기 얼굴이 담긴 해님과 배에 텔레비전을 단 알록달록한 캐릭터 넷
+  verified: web
+  src: https://namu.wiki/w/%ED%85%94%EB%A0%88%ED%86%A0%EB%B9%84
+  src2: https://knowyourmeme.com/memes/teletubbies
+fetch:
+  query:
+  - 텔레토비 동산 해님
+  - 꼬꼬마 텔레토비
+  urls: []
+  local: null
+meaning: 해맑은 유아 방송인데 묘하게 기묘해 패러디로 쓰이는 캐릭터·배경
+explain: 1997년 영국 BBC Two에서 시작해 1998년 한국 KBS 2TV에서도 방영된 유아 프로그램이다. 배에 TV를 단 보라돌이·뚜비·나나·뽀와 아기 얼굴 해님이 상징이다. 해맑은데 어딘가
+  기묘한 화면이라, 패러디를 만들거나 어릴 적 TV를 떠올릴 때 쓴다.
+meaning_en: A 1997 BBC preschool show featuring four antennaed characters and a laughing baby sun, often memed for
+  nostalgia or surreal vibes.
+emotion:
+- 추억
+- 기묘
+- 평온
+use_when:
+- 어릴 적 TV 앞에 앉아 보던 1990~2000년대 추억을 나눌 때
+- 파란 하늘 아래 잔디 언덕을 보고 텔레토비 동산 같다고 할 때
+- 다들 지나치게 해맑게 굴어서 오히려 좀 이상할 때
+- 알록달록한 옷을 맞춰 입은 친구 네 명을 놀릴 때
+use_when_en:
+- When sharing 1990s-2000s childhood TV memories
+- When a grassy hill under a blue sky looks just like Teletubbyland
+- When everyone is so cheerful that it gets a little weird
+- When teasing four friends who accidentally wore bright matching colors
+avoid:
+- 방송 캡처나 캐릭터 이미지를 상업 굿즈·광고에 무단 사용
+- 어린 아기 배우 얼굴을 악의적으로 합성하거나 조롱하는 글
+avoid_en:
+- Using show screenshots or character art for commercial merch or ads without rights
+- Malicious edits or mockery targeting the infant actor's face
+swap:
+  keep:
+  - 푸른 동산과 네 캐릭터 색깔
+  - 해맑은 유아 프로 감성
+  change:
+  - 비유하는 네 사람이나 멍한 상황
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 푸른 언덕 배경 이미지 위에 멍한 얼굴 사진만 얹어도 분위기가 산다.
+  example:
+    situation: 조별과제에서 팀원 넷이 원색 후드티를 입고 모였을 때
+    text: 오늘의 텔레토비 동산
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 캐릭터와 방송 화면에 저작권이 있어 상업적 활용은 주의가 필요해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 보라돌이
+  - 뚜비
+  - 나나
+  - 뽀
+  works:
+  - 꼬꼬마 텔레토비
+  - Teletubbies
+  situations:
+  - 추억
+  - 기묘함
+  - 멍함
+  - 4인 조합
+  see:
+  - 아기 얼굴 해님
+  - 푸른 언덕
+  - 안테나
+  - 배에 달린 TV
+  topic:
+  - 영어권 밈
+  - 캐릭터
+  - 표정 짤
+  from:
+  - Teletubbies
+  find:
+  - 아기 얼굴 태양 동산
+  - 배에 텔레비전 달린 네 친구
+  - 보라 초록 노랑 빨강 인형탈
+  - 1998년 KBS 유아 프로

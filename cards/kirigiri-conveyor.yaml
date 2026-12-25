@@ -1,0 +1,140 @@
+id: kirigiri-conveyor
+name:
+  ko: 키리기리 쿄코 처형 밈 (프레스기)
+  en: Kirigiri Execution Meme
+aliases:
+- Thick Of It 토마스 ver
+- 키리기리 컨베이어
+- Kirigiri Execution Meme
+- Thick of it Thomas ver.
+- Thick Of It 토마스 리믹스
+- 쿄코 프레스기
+- 쿄코 컨베이어 벨트
+- The Larping Tombstone 리믹스
+kind: scene
+origin:
+  region: global
+  source: '''단간론파 -희망의 학원과 절망의 고교생-'' 페이크 처형 장면 + KSI 〈Thick Of It〉의 토마스와 친구들 ''Engine Roll Call'' 리믹스'
+  year: 2010
+  who: 키리기리 쿄코 (캐릭터)
+  line: 이름은... 키리기리 쿄코.
+  look: 벨트에 실려 프레스기로 조금씩 끌려가는 쿄코의 불안한 얼굴. 쿵쿵 내리찍는 소리가 음악 박자와 맞고, 피할 수 없는 상황을 자막으로 적음
+  verified: checked
+  src: https://namu.wiki/w/%ED%82%A4%EB%A6%AC%EA%B8%B0%EB%A6%AC%20%EC%BF%84%EC%BD%94
+fetch:
+  query:
+  - 키리기리 쿄코 Thick Of It 밈
+  - Kirigiri Execution Meme
+  urls:
+  - url: https://www.youtube.com/watch?v=gEBxKPhf5TE
+    start: '0:00.0'
+    end: '1:24.0'
+    note: '''Kyoko Kirigiri Danganronpa Execution - Thick of it (Full Scene)''(1:24). 쿄코 얼굴 → 모노쿠마 TV → 프레스기 → 책상
+      앞 쿄코 순으로 이어지는 처형 장면 영상.'
+  - url: https://www.youtube.com/watch?v=-arkKErUdLs
+    start: null
+    end: null
+    note: 나무위키 문서에 박힌 영상, 원본인지 미확인
+  local: null
+meaning: 피할 수 없이 다가오는 일을 처형 장면에 빗댄 밈
+explain: 게임 '단간론파'에서 키리기리 쿄코가 컨베이어 벨트에 실려 프레스기로 다가가는 가짜 처형 장면이다. 2026년 1월 KSI 노래를 토마스 만화 테마곡풍으로 섞은 영상과 함께 퍼졌다. 피하고
+  싶은 일이 코앞일 때 쓴다.
+meaning_en: 'Kirigiri riding the conveyor toward the press: something unavoidable closing in.'
+emotion:
+- 불안
+- 체념
+- 공포
+use_when:
+- 발표 순서가 내 바로 앞까지 왔을 때
+- 월세 빠지는 날이 내일인데 통장이 비어 있을 때
+- 일요일 밤 열한 시에 월요일이 떠오를 때
+- 미뤄 둔 치과 예약이 한 시간 앞으로 왔을 때
+use_when_en:
+- When the presenter right before you is wrapping up
+- When rent is due tomorrow and your account is empty
+- When Monday hits you at 11 p.m. on Sunday
+- When the dentist appointment you dodged is an hour away
+avoid:
+- 게임 원본 화면·KSI 곡 리믹스를 길게 쓰기(저작권)
+- 원작 처형 장면의 폭력을 실제 위협처럼 쓰기
+- 영미권 밈이라 20대 이하 아니면 맥락 설명 없이 쓰기
+avoid_en:
+- Long use of the game footage or the KSI song remix (copyright)
+- Using the execution scene's violence like a real threat
+- No context for viewers past their 20s (it's an English-speaking web meme)
+swap:
+  keep:
+  - 컨베이어 → 프레스기 구도와 프레스 소리-박자 싱크
+  change:
+  - 자막(곧 닥칠 일)
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 다가오는 일을 위에 적고 컨베이어 장면을 깐 뒤, 프레스가 내리치는 소리를 박자에 맞춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-01
+risk:
+  level: high
+  note: 게임 원본 화면과 KSI 곡 리믹스가 쓰였어요. 영미권 밈이라 한국에서는 20대 이하가 주로 알아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 키리기리 쿄코
+  - 나에기 마코토
+  - KSI
+  - The Larping Tombstone
+  works:
+  - 단간론파 -희망의 학원과 절망의 고교생-
+  - Thick Of It (KSI)
+  - Engine Roll Call(토마스와 친구들 테마곡)
+  situations:
+  - 피할 수 없는 일
+  - 시험
+  - 마감
+  - 불안
+  - 개강
+  - 개학
+  - 곧 닥칠 일
+  see:
+  - 컨베이어 벨트
+  - 프레스기
+  - 불안한 얼굴
+  - 소녀
+  topic:
+  - 애니·만화
+  - 게임
+  - 영어권 밈
+  from:
+  - 단간론파
+  - 토마스와 친구들
+  find:
+  - 컨베이어 벨트 위 불안한 표정
+  - 프레스기로 다가가기
+  - 피할 수 없는 상황
+  - 시험 다가올 때
+  - 마감 앞둔 기분
+  - 프레스기 처형 장면
+  - 다가오는 종말 소리
+  - 박자 맞는 프레스 소리
+variants:
+- text: When Life is Going Too Well
+  note: 유튜브 쇼츠 제목, 일이 너무 잘 풀릴 때 불안해지는 상황에 키리기리 프레스기 장면을 붙임
+  src: https://www.youtube.com/watch?v=JBL_wS7m1aI
+  best: true
+  note_en: 'YouTube Shorts: Kirigiri press scene for ''going too well'''
+- text: 다른 인물의 처형 장면을 넣은 변형
+  note: '이 밈이 유행하자 늘어난 변형. 주의: 만화적 처형 장면'
+  src: https://namu.wiki/w/%ED%82%A4%EB%A6%AC%EA%B8%B0%EB%A6%AC%20%EC%BF%84%EC%BD%94
+  use: false
+- text: The Larping Tombstone의 Living Tombstone 스타일 비트 리믹스 버전
+  src: https://namu.wiki/w/%ED%82%A4%EB%A6%AC%EA%B8%B0%EB%A6%AC%20%EC%BF%84%EC%BD%94
+  use: false

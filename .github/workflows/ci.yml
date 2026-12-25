@@ -1,0 +1,23 @@
+# PR·push 마다 카드 형식 검사 (CONTRIBUTING.md 의 `python scripts/meme.py check`).
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml pillow numpy
+      - run: python scripts/meme.py check
+      - name: Site builds (public mode)
+        run: python scripts/site.py build --public

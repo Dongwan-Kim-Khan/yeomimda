@@ -1,0 +1,110 @@
+id: daehwahaja
+name:
+  ko: 대화하자 (2005 한일 공동캠페인)
+  en: '"Let''s Talk" — the 2005 Korea-Japan public service ad'
+aliases:
+- 힘내 더 힘내 공익광고
+- 부모와 자식 대화하자 공익광고
+- 링 한일공동캠페인
+- 공부하는 아이 응원하는 부모 광고
+kind: scene
+origin:
+  region: kr
+  source: 공익광고 '한일공동캠페인 - 대화하자(일본)' (공익광고협의회·일본 공공광고기구)
+  year: 2005
+  who: 부모와 아이(일본 광고 출연자)
+  line: 힘내! 더 힘내! 물러서지 마, 힘내!
+  look: 어두운 배경에서 부모가 번갈아 얼굴을 들이밀며 외치고, 링 위 책상에 앉은 아이가 머리를 감싸 쥐는 장면
+  verified: checked
+  src: https://www.kobaco.co.kr/site/main/archive/advertising/5/522
+  src2: https://namu.wiki/w/%EA%B3%B5%EC%9D%B5%EA%B4%91%EA%B3%A0%ED%98%91%EC%9D%98%ED%9A%8C/%EC%9E%91%ED%92%88
+fetch:
+  query:
+  - 힘내 더 힘내 공익광고
+  urls:
+  - url: https://www.youtube.com/watch?v=BdXJCUb5454
+    start: '0:00.4'
+    end: '0:08.4'
+    note: 부모가 아이에게 '힘내 더 힘내'를 외치고 링 위 아이가 괴로워하는 광고
+  local: null
+meaning: 응원이라는 이름의 끝없는 닦달
+explain: 공익광고협의회가 2005년 일본 공공광고기구와 함께 만든 '부모와 자식 간의 대화' 캠페인 광고. 부모가 링 가장자리에서 '힘내'를 쏟아내고 아이는 책상에서 무너진다. 응원이라는 말로
+  상대를 몰아붙이는 장면을 보여 줄 때 쓴다.
+meaning_en: A public service ad where parents keep shouting 'try harder!' at a child, used for pressure disguised
+  as encouragement.
+emotion:
+- 압박
+- 부담
+- 웃김
+use_when:
+- 시험 전날 부모님이 '지금이 중요하다'며 한마디 더 얹을 때
+- 팀플에서 조장이 '조금만 더 하자'를 열 번째 말할 때
+- 마감 직전에 선배가 '다른 사람들은 다 했다'고 할 때
+- 취업 준비를 하는데 친척들이 번갈아 안부를 물을 때
+use_when_en:
+- When your parents add one more 'this is the crucial moment' the night before an exam
+- When the team leader says 'just a bit more' for the tenth time
+- When a senior says 'everyone else is done' right before a deadline
+- When relatives take turns asking about your job search
+avoid:
+- 실제로 힘든 상황에 있는 사람에게 보내는 위로
+- 특정 가족의 사정을 비꼬는 글
+- 광고·공모전에 공익광고 장면 그대로 쓰기
+avoid_en:
+- Comfort sent to someone who is actually struggling
+- Posts that sneer at a particular family's situation
+- Using the ad clip as is in ads or contests
+swap:
+  keep:
+  - 연달아 쏟아내는 응원 말투
+  change:
+  - 닦달하는 사람
+  - 닦달받는 일
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 6~8초, 원래 소리 그대로. 아이가 머리를 감싸는 장면까지 보여 주면 뜻이 살아난다.
+  example:
+    situation: 기말고사 전날 부모님 전화를 받았을 때
+    text: 힘내! 더 힘내! 지금이 중요해!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 공익광고라 저작권은 공익광고협의회와 일본 광고 제작 쪽에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people: []
+  works:
+  - 한일공동캠페인 대화하자
+  situations:
+  - 압박
+  - 응원이라는 닦달
+  - 시험 스트레스
+  - 부모와 자식
+  see:
+  - 어두운 배경
+  - 부모
+  - 링
+  - 책상에 앉은 아이
+  - 머리를 감싸 쥠
+  topic:
+  - 광고
+  - 말투·대사
+  from:
+  - 공익광고협의회
+  find:
+  - 힘내 더 힘내 하는 부모
+  - 공부하는 아이를 응원하는 광고
+  - 링에서 공부하는 아이
+  - 부모가 소리치는 공익광고
+  - 한일 공동 캠페인 광고

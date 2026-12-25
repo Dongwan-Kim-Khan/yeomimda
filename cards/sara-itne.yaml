@@ -1,0 +1,112 @@
+id: sara-itne
+name:
+  ko: 살아있네
+  en: Still got it / Alive! (Nameless Gangster)
+aliases:
+- 범죄와의 전쟁 살아있네
+kind: scene
+origin:
+  region: kr
+  source: '범죄와의 전쟁: 나쁜놈들 전성시대 (영화, 윤종빈)'
+  year: 2012
+  who: 최익현(최민식 분)·최형배(하정우 분)
+  line: 살아있네
+  look: 목욕탕 가운 차림의 최익현이 유리컵 음료를 한 모금 들이킨 뒤 표정을 풀며 능글맞게 감탄하는 장면
+  verified: checked
+  src: https://www.mydaily.co.kr/page/view/2012021609205301125
+  src2: https://www.hani.co.kr/arti/culture/movie/516470.html
+fetch:
+  query:
+  - 범죄와의 전쟁 살아있네
+  urls:
+  - url: https://www.youtube.com/watch?v=IPmazTWInbI
+    start: '0:08.7'
+    end: '0:12.5'
+    note: 목욕탕 가운을 입은 최익현(최민식 분)이 음료를 마시고 '캬~ 이 살아있네' 하는 장면
+  local: null
+meaning: 멋지거나 끝내주고 기분 좋을 때 내뱉는 사투리 감탄사
+explain: '2012년 영화 〈범죄와의 전쟁: 나쁜놈들 전성시대〉의 대사다. 부산 출신 윤종빈 감독이 학창 시절 친구들과 쓰던 말에서 가져왔고, 하정우와 최민식이 맡은 인물들이 능청스럽게 내뱉으며
+  유행어가 됐다. 폼이 나거나 기막히게 만족스러울 때 쓴다.'
+meaning_en: A charismatic Busan-dialect exclamation from the 2012 film Nameless Gangster, used when something looks
+  awesome, tastes great, or hits just right.
+emotion:
+- 감탄
+- 만족
+- 능청
+use_when:
+- 더운 여름날 집에서 얼음 가득 탄 식혜나 음료를 첫 모금 마셨을 때
+- 오랜만에 꾸미고 나온 친구의 옷차림이나 헤어스타일이 멋질 때
+- 야근 끝에 시킨 국밥이나 치킨 한 입이 유난히 맛있을 때
+- 오랫동안 안 하던 게임이나 운동 실력이 그대로 살아 있을 때
+use_when_en:
+- Taking the first icy sip of a cold drink on a hot summer day
+- Complimenting a friend who dressed up sharply for the first time in a while
+- When late-night comfort food after overtime hits the spot
+- Showing you still have your touch in a game or sport after a break
+avoid:
+- 재난이나 사고 보도 등 생존을 문자 그대로 다루는 영상
+- 배급사 허락 없이 광고나 유료 콘텐츠에 영화 장면을 끼워 넣기
+avoid_en:
+- News or disaster clips dealing literally with life or survival
+- Inserting movie footage into ads or paid content without permission
+swap:
+  keep:
+  - 부산 사투리 억양과 능글맞은 쉼
+  change:
+  - 감탄하는 대상(음식·옷·실력)
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 3~4초로 끊어 원래 대사 그대로 넣는다. 첫 모금이나 만족스러운 순간 직후에 붙이면 잘 살아난다.
+  example:
+    situation: 찜질방에서 살얼음 식혜를 한 모금 마셨을 때
+    text: 캬~ 살아있네
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면과 음성이라 저작권은 제작사와 배급사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 최민식
+  - 하정우
+  - 윤종빈
+  works:
+  - '범죄와의 전쟁: 나쁜놈들 전성시대'
+  situations:
+  - 감탄
+  - 맛있음
+  - 멋짐
+  - 만족
+  see:
+  - 흰 가운
+  - 유리컵 마시기
+  - 중년 남자
+  - 능글맞은 표정
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - '범죄와의 전쟁: 나쁜놈들 전성시대'
+  find:
+  - 최민식 음료 마시고 감탄
+  - 하정우 부산 사투리 명대사
+  - 범죄와의 전쟁 사투리
+  - 폼 난다 영화 대사
+variants:
+- text: 살아있네 (박진영 신곡·티저)
+  note: 2016년 박진영이 영화 식당 장면을 패러디하고 하정우 음성을 삽입해 발표한 곡
+  src: https://amp.seoul.co.kr/news/entertainment/musicN/2016/04/06/20160406500336?cp=go
+  text_en: Still Alive (Park Jin-young teaser)
+  note_en: A 2016 music teaser parodying the film's restaurant scene with Ha Jung-woo's voice line.

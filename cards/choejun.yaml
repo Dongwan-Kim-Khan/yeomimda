@@ -1,0 +1,127 @@
+id: choejun
+name:
+  ko: 최준 (니곡내곡)
+  en: Choi Jun (Your Song Is My Song)
+aliases:
+- 최준의 니곡내곡
+- 니곡내곡
+- 카페 사장 최준
+- 최준 카페 사장
+- 준며들다
+- 준며들었니
+- 준며들어버렸다
+- 준독된다
+- B대면데이트 최준
+kind: format
+origin:
+  region: kr
+  source: 피식대학 〈B대면데이트〉 · 〈최준의 니곡내곡〉
+  year: 2021
+  who: 최준(김해준 분)
+  line: null
+  look: 원곡 가수와 나란히 앉아 짙은 비음과 능글맞은 눈빛으로 노래를 같이 부르고 옆 가수는 웃음을 참는 구도
+  verified: web
+  src: https://namu.wiki/w/%ED%94%BC%EC%8B%9D%EB%8C%80%ED%95%99/B%EB%8C%80%EB%A9%B4%EB%8D%B0%EC%9D%B4%ED%8A%B8
+  src2: https://www.hankookilbo.com/news/article/A2021042308140005469
+fetch:
+  query:
+  - 최준 니곡내곡
+  - 최준의 니곡내곡 적재 폴킴
+  urls: []
+  local: null
+meaning: 원곡 가수 옆에서 느끼하게 노래를 빼앗아 부르는 콘셉트
+explain: 피식대학 〈B대면데이트〉에서 개그맨 김해준이 연기한 카페 사장 최준이 비음 섞인 말투로 노래를 불러 원곡을 자기 것처럼 만든다는 반응을 얻자 2021년 2월 시작된 듀엣 코너다. 적재·폴킴·악뮤
+  이수현 같은 가수와 나란히 앉아 느끼한 창법으로 웃음을 참게 만든다. 누군가 남의 노래나 장기를 자기 색깔로 과하게 바꿔 버릴 때 쓴다.
+meaning_en: A duet comedy format where greasy cafe-owner persona Choi Jun sings next to original artists in a heavy
+  nasal style while they try not to laugh.
+emotion:
+- 느끼함
+- 웃참
+- 중독
+- 당황
+use_when:
+- 노래방에서 친구가 원곡 느낌 없이 자기 버릇대로 열창할 때
+- 원곡보다 커버나 패러디 버전이 자꾸 머리에 맴돌 때
+- 능글맞은 애드리브로 상대방 웃음보를 터뜨리는 순간
+- 발표 연습 중 한 명이 너무 진지하게 감정을 잡아 웃음 참을 때
+use_when_en:
+- When a friend belts out a karaoke song in their own exaggerated style
+- When a parody cover gets stuck in your head instead of the original
+- When someone makes others hold back laughter with cheesy ad-libs
+- When a teammate takes a presentation rehearsal way too dramatically
+avoid:
+- 상대방이 진지하게 준비한 노래·공연 무대를 비하하는 자리
+- 가수 원곡 음원과 영상을 허락 없이 상업 콘텐츠에 쓰는 것
+avoid_en:
+- Mocking someone's earnest vocal or stage performance
+- Using original songs or duet clips commercially without clearance
+swap:
+  keep:
+  - 옆사람과 나란히 앉은 구도와 과한 비음 감정 연기
+  change:
+  - 함께 부르는 노래나 웃음을 참는 상대 역할
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 노래를 부르는 사람과 옆에서 웃음을 참는 사람을 반씩 분할해 보여 주면 포맷이 바로 살아난다.
+  example:
+    situation: 친구가 노래방에서 발라드를 너무 느끼하게 부를 때
+    text: 오늘부로 이 노래 주인은 너다 (니곡내곡)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 유튜브 원본 영상뿐 아니라 듀엣으로 부른 가요 음원까지 저작권이 걸려 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김해준
+  - 최준
+  - 적재
+  - 폴킴
+  - 이수현
+  - 김준수
+  - 권정열
+  works:
+  - 피식대학
+  - B대면데이트
+  - 최준의 니곡내곡
+  situations:
+  - 노래방
+  - 웃참
+  - 패러디
+  - 느끼함
+  see:
+  - 두 사람이 나란히 앉음
+  - 노래 부르는 남자
+  - 웃음 참는 가수
+  topic:
+  - 유튜버·스트리머
+  - 코미디
+  - 노래
+  - 말투·대사
+  - 연애
+  from:
+  - 피식대학
+  find:
+  - 카페 사장 최준 노래
+  - 가수 옆에서 느끼하게 듀엣
+  - 준며들었다 밈
+  - 원곡 뺏는 개그맨
+  - 웃참 듀엣 유튜브
+variants:
+- text: 준며들었다
+  note: 최준 캐릭터에 스며든다는 뜻으로 기사 제목과 댓글에 널리 쓰인 표현
+  src: https://www.hankookilbo.com/news/article/A2021042308140005469
+  text_en: Jun-meodeulda (getting sucked into Choi Jun)
+  note_en: Wordplay combining Choi Jun's name with 'seeping in,' used in headlines and comments

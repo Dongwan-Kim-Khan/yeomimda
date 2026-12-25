@@ -1,0 +1,115 @@
+id: triggered
+name:
+  ko: 트리거드
+  en: Triggered
+aliases: []
+kind: format
+origin:
+  region: global
+  source: 영미권 인터넷
+  year: null
+  who: null
+  line: TRIGGERED
+  look: '''TRIGGERED'' 글자와 함께 화면이 떨린다'
+  verified: checked
+  src: https://namu.wiki/w/Triggered
+fetch:
+  query:
+  - triggered meme gif
+  urls:
+  - url: https://www.youtube.com/watch?v=LJPCjqL4eA0
+    start: '0:00.0'
+    end: '0:10.0'
+    note: 나무위키 Triggered 문서가 '이 크로마키 영상'으로 링크한 영상(10초, 2016-10-01). 초록 크로마키 배경 아래쪽 주황 띠 속 'TRIGGERED' 글자가 좌우로 흔들리며
+      흐르고, 전체 0~10초가 소재.
+  - url: https://media.giphy.com/media/ZdrUuSEC0LygaFXtNT/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Trigger Triggered Meme GIF by MOODMAN'
+  local: null
+meaning: 특정 얘기에 혼자 발끈해 폭발하는 상태
+explain: 방아쇠를 뜻하는 영어 'trigger'에서 나온 영미권 밈이다. 남들은 아무렇지 않은 주제인데 혼자 예민하게 반응해 난리 치는 모습을 비꼬며, 우리말로는 발작 버튼이나 급발진에 가깝다.
+  누가 갑자기 발끈할 때 쓴다.
+meaning_en: Blowing up over a sensitive topic that bothers only you.
+emotion:
+- 분노
+- 발작
+- 과민
+use_when:
+- 민트초코를 치약 맛이라고 하자 친구가 정색할 때
+- 게임 주 캐릭터를 쓰레기라고 해서 언성이 높아질 때
+- 전공을 듣고 취업 걱정부터 하는 친척에게 발끈할 때
+- 회의에서 '간단하죠?'라는 말에 개발자가 폭발할 때
+use_when_en:
+- When a friend turns serious after you call mint chocolate toothpaste
+- When someone calls your main character trash
+- When a relative hears your major and worries about jobs
+- When a developer erupts at 'that's simple, right?'
+avoid:
+- 실제 예민한 사람·소수자를 조롱하는 쪽으로 쓰기
+- 옛날 밈인데 새 밈처럼 소개하기
+avoid_en:
+- Using it to mock real sensitive people or minorities
+- Presenting this dated meme as a new one
+- Making up how the effect looks (its look is unconfirmed in the notes)
+swap:
+  keep:
+  - 글자+흔들림
+  change:
+  - 대상
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초. 예민한 주제에 열받는 컷에 TRIGGERED 글자와 떨림을 박에 맞춰 쓴다. 효과는 직접 만들어 가볍게. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 도널드 트럼프 주니어
+  works: []
+  situations:
+  - 발작버튼
+  - 급발진
+  - 빡침
+  - 프로불편러 풍자
+  - 멘탈 나감
+  - 혐오 대상 조우
+  see:
+  - 떨리는 화면
+  - 글자
+  topic:
+  - 인터넷 문화
+  - 영어권 밈
+  find:
+  - 발작 버튼
+  - 급발진
+  - 예민하게 반응
+  - 화면 떨리는 효과
+  - 흥분해서 화냄
+  - 민감한 주제
+  - TRIGGERED 글자
+  - 혼자 폭발
+variants:
+- text: 왜 히오스는 챔이라고하면 트리거드됨?
+  note: 루리웹 게시판 글 "롤에서는 영웅이라고써도 이상하게 생각하는 사람 없지않음?" 본문. 낱말 하나에 발끈한다는 뜻
+  src: https://bbs.ruliweb.com/etcs/board/300779/read/40000110
+  best: true
+  text_en: Why do HotS fans get 트리거드 (triggered) if you say 'champ'?
+  note_en: Ruliweb post body, on LoL vs HotS terms
+- text: Deactivated
+  note: 반대로 그 사람이 반길 만한 것을 보여 주는 변형. 원래 것보다 덜 쓰임. 비슷한 우리말은 발작버튼·피꺼솟·급발진
+  src: https://namu.wiki/w/Triggered
+  use: false

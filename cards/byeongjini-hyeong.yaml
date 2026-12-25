@@ -1,0 +1,112 @@
+id: byeongjini-hyeong
+name:
+  ko: 병진이 형, 나가
+  en: Brother Byeong-jin, step out (Sunflower)
+aliases:
+- 병진이 형은 나가 있어
+- 나가 뒤지기 싫으면
+kind: scene
+origin:
+  region: kr
+  source: 해바라기 (영화)
+  year: 2006
+  who: 오태식(김래원 분)
+  line: 병진이 형, 형 나가… 나가, 뒤지기 싫으면
+  look: 어두운 나이트클럽에서 검은 재킷 차림의 오태식이 한 남자에게 나가라고 말하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%ED%95%B4%EB%B0%94%EB%9D%BC%EA%B8%B0(%EC%98%81%ED%99%94)
+  src2: https://www.youtube.com/watch?v=wxx46FHbF3E
+fetch:
+  query:
+  - 해바라기 병진이 형은 나가
+  - 병진이 형 나가 뒤지기 싫으면
+  urls:
+  - url: https://www.youtube.com/watch?v=wxx46FHbF3E
+    start: '0:00.2'
+    end: '0:06.5'
+    note: 오태식이 병진에게 '병진이 형, 형 나가, 나가 뒤지기 싫으면'이라고 말하는 장면
+  local: null
+meaning: 험악한 일을 시작하기 전 딱 한 사람만 챙겨서 먼저 보내 주는 의리 말투
+explain: 영화 〈해바라기〉(2006) 후반, 오태식(김래원)이 조판수 일당이 모인 오라클 나이트클럽에 쳐들어가 병진(지대한)에게 한 말이다. 병진은 마을에서 유일하게 태식을 걱정해 준 사람이라
+  먼저 내보낸다. 실제 대사는 '병진이 형, 형 나가… 나가, 뒤지기 싫으면'이다. 큰일을 벌이기 전에 한 사람만 먼저 빼낼 때 장난스럽게 쓴다.
+meaning_en: A dramatic line from the 2006 film Sunflower. Before a showdown, Tae-sik tells the one man who ever
+  looked out for him to get out first. Used jokingly to spare one friend before things get ugly.
+emotion:
+- 의리
+- 비장함
+- 웃김
+- 배려
+use_when:
+- 팀플 회의에서 빡센 지적을 시작하기 전 할 일 다 한 팀원 한 명만 쉴 수 있게 해 줄 때
+- 친구들끼리 보드게임 내기 복수를 시작하기 전 초보 한 명만 빠지게 할 때
+- 부엌 대청소에 들어가기 전 먼저 설거지 끝낸 룸메이트를 거실로 보낼 때
+- 조별 과제 총대 메고 교수님께 메일 쓰기 전 조원들을 단톡방에서 말릴 때
+use_when_en:
+- When starting tough feedback in a team meeting after excusing the one teammate who finished early
+- When telling a beginner friend to step back before getting revenge in a board game
+- When sending the roommate who already did the dishes out of the kitchen before deep cleaning
+- When telling teammates to stay quiet before you confront a strict task on your own
+avoid:
+- 실제 폭력이나 집단 따돌림을 부추기는 영상
+- 광고나 공모전에 영화 장면을 그대로 쓰기
+avoid_en:
+- Videos encouraging real violence or bullying
+- Using the movie clip as-is in ads or contests
+swap:
+  keep:
+  - 차분하고 낮은 목소리로 한 사람만 빼 주는 말투
+  change:
+  - 먼저 내보내는 대상과 곧 벌어질 일
+edit:
+  layout: hero
+  sec: 6.5
+  audio: original
+  note: 약 6.3초, 원래 소리 그대로. 비장한 상황 자막 뒤에 얹고 상대가 자리 비키는 컷으로 이어 붙인다.
+  example:
+    situation: 오늘 조모임에서 자료 안 해 온 사람들한테 말 꺼내기 전 유일하게 다 해 온 친구에게
+    text: 민수야, 넌 나가 있어
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 배급사에 있어요. 원래 대사 끝에는 거친 표현이 붙어 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김래원
+  - 오태식
+  - 지대한
+  - 김병진
+  works:
+  - 해바라기
+  situations:
+  - 의리
+  - 한 명만 빼 주기
+  - 비장함
+  - 복수 예고
+  - 총대
+  see:
+  - 검은 정장
+  - 어두운 실내
+  - 술집
+  - 두 남자
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 해바라기
+  find:
+  - 김래원 형은 나가 있어
+  - 해바라기 나이트클럽 장면
+  - 혼내기 전 한 명 빼 주는 짤
+  - 나가 뒤지기 싫으면 원본
+  - 영화 해바라기 의리 대사

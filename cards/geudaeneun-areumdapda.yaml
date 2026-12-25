@@ -1,0 +1,109 @@
+id: geudaeneun-areumdapda
+name:
+  ko: 살아라, 그대는 아름답다
+  en: Live. You Are Beautiful. (Princess Mononoke)
+aliases:
+- 죽지 마 넌 아름다워
+- 이키로 소나타와 우츠쿠시이
+kind: scene
+origin:
+  region: kr
+  source: 애니 영화 〈원령공주(모노노케 히메)〉 (1997)
+  year: 1997
+  who: 아시타카
+  line: 살아라. 그대는 아름답다.
+  look: 칼날이 목에 닿은 채 누워 있는 아시타카가 산을 올려다보며 조용히 말하고 산이 깜짝 놀라 물러나는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%84%EC%8B%9C%ED%83%80%EC%B9%B4
+  src2: https://www.artinsight.co.kr/news/view.php?no=77064
+fetch:
+  query:
+  - 원령공주 살아라 그대는 아름답다
+  - 모노노케 히메 살아라
+  urls:
+  - url: https://www.youtube.com/watch?v=OoEU8GnGlcU
+    start: '1:06.1'
+    end: '1:14.5'
+    note: Netflix Anime (영어 음성판) — 칼을 겨눈 산에게 아시타카가 말하고 산이 놀라는 장면
+  local: null
+meaning: 지친 상대를 비장하게 위로하고 북돋우는 말
+explain: 1997년 스튜디오 지브리 영화 〈원령공주〉에서 아시타카가 산에게 건넨 말이다. 원문은 '살아라. 그대는 아름답다.'이고 국내 더빙판은 '죽지 마… 넌 아름다워'다. 지친 사람에게 일부러
+  거창하고 비장하게 응원을 건넬 때 쓴다.
+meaning_en: Ashitaka's iconic line to San in Princess Mononoke (1997), used for dramatically sincere comfort.
+emotion:
+- 감동
+- 비장
+- 위로
+- 웃김
+use_when:
+- 시험이나 취업 준비로 지친 친구에게 과장되게 진지한 위로를 보낼 때
+- 야근·밤샘 뒤 거울 보며 스스로에게 비장하게 말을 걸 때
+- 자기가 못났다고 투덜대는 친구를 거창하게 치켜세울 때
+- 반려동물이나 최애 사진 위에 포스터 같은 큰 글씨를 얹을 때
+use_when_en:
+- When giving dramatically sincere encouragement to a friend worn out by exams or job hunting
+- When dramatically hyping yourself up in the mirror after an all-nighter
+- When grandly reassuring a friend who keeps putting themselves down
+- When slapping movie-poster typography onto a pet or idol photo
+avoid:
+- 극장판 애니메이션 원본 화면·음원을 광고나 공모전에 그대로 쓰기
+- 진짜 우울하거나 위태로운 사람에게 장난으로 보내기
+avoid_en:
+- Using the original film footage or audio in ads or contests
+- Sending it as a joke to someone actually in crisis
+swap:
+  keep:
+  - '''살아라,''로 끊기는 비장한 첫마디'
+  - 고풍스러운 문어체 '~그대는 ~다'
+  change:
+  - 위로를 받는 대상이나 상황
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 8초쯤(산이 놀라 물러나는 반응까지). 마지막 대사만 느리게 자막으로 띄운다.
+  example:
+    situation: 밤샘 과제 끝나고 멍해진 동기에게 사진과 함께 보낼 때
+    text: 살아라. 그대는 아름답다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 극장판 애니메이션 장면과 음원이라 저작권은 스튜디오 지브리에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 아시타카
+  - 산
+  works:
+  - 원령공주
+  - 모노노케 히메
+  situations:
+  - 위로
+  - 응원
+  - 패러디
+  - 반전
+  see:
+  - 칼날
+  - 들개
+  - 밤
+  - 얼굴 무늬
+  topic:
+  - 영화
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 원령공주
+  find:
+  - 지브리 아시타카 명대사
+  - 칼 겨눈 소녀에게 고백
+  - 모노노케 히메 포스터 문구

@@ -1,0 +1,125 @@
+id: neona-jalhaseyo
+name:
+  ko: 너나 잘하세요
+  en: Mind your own business
+aliases: []
+kind: line
+origin:
+  region: kr
+  source: 친절한 금자씨 (영화)
+  year: 2005
+  who: 이금자(이영애)
+  line: 너나 잘하세요.
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EC%B9%9C%EC%A0%88%ED%95%9C%20%EA%B8%88%EC%9E%90%EC%94%A8
+  src2: https://www.wikitree.co.kr/articles/1003501
+fetch:
+  query:
+  - 친절한 금자씨 너나 잘하세요
+  urls:
+  - url: https://www.youtube.com/watch?v=-FJ6SmTuEsg
+    start: '0:21.5'
+    end: '0:28.5'
+    note: 영화 친절한 금자씨(2005) 두부를 쳐낸 뒤 클로즈업된 금자(이영애)가 "너나 잘하세요"라고 말하고 선글라스를 쓰는 장면(0:07~0:12 두부 치기 장면 포함)
+  local: null
+meaning: 참견 말라는 한마디
+explain: 영화 〈친절한 금자씨〉(2005)에서 이금자(이영애)가 한 대사 '너나 잘하세요'. 참견하고 훈수 두는 사람에게 쏘아붙일 때 쓴다.
+meaning_en: '''Mind your own business'' — a one-liner telling someone to stop meddling.'
+emotion:
+- 쏘아붙임
+- 차가움
+use_when:
+- 훈수에 응수
+- 시험 망친 친구가 내 공부법에 훈수를 둘 때
+- 맨날 지각하는 사람이 내 시간 약속을 잔소리할 때
+- 운동 안 하는 사람이 내 식단에 참견할 때
+use_when_en:
+- Talking back to unwanted advice
+- When a friend who bombed the exam lectures you on study methods
+- When a chronically late person nags you about punctuality
+- When someone who never exercises critiques your diet
+avoid:
+- 진짜 갈등에서 상대를 깎아내리기
+- 영화 장면을 길게 쓰기(저작권)
+- 훈수가 나온 직후가 아닌 곳에 쓰기
+avoid_en:
+- Putting someone down in a real conflict
+- Using the movie scene for long (copyright)
+- Using it anywhere but right after unwanted advice
+swap:
+  keep:
+  - 대사
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 훈수를 던지는 컷 직후 박에 대사 그대로 얹는다. 무음.
+  example:
+    situation: 공부하라는 친구가 게임 중
+    text: 너나 잘하세요.
+    situation_en: The friend telling me to study is gaming
+    text_en: Mind your own business.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 이금자(이영애)
+  - 박찬욱(감독)
+  - 백 선생(최민식)
+  works:
+  - 친절한 금자씨(2005)
+  situations:
+  - 받아치기
+  - 참견 거절
+  - 충고에 반격
+  - 냉정한 한마디
+  - 훈계 사절
+  - 출소
+  - 복수
+  see:
+  - 여자
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 친절한 금자씨
+  find:
+  - 참견하지 마
+  - 냉정한 한마디
+  - 차갑게 쏘아붙임
+  - 복수 영화 대사
+  - 너부터 잘해
+  - 남 걱정 말고
+  - 쌀쌀한 여자
+  - 싸늘한 대답
+variants:
+- text: 방금 식당에서 본 너나 잘하세요 상황
+  note: 루리웹 유머 게시판 글 제목, 식당에서 본 참견 장면을 이 대사로 요약
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/69711752
+  best: true
+  text_en: A 너나 잘하세요 (mind your own business) moment I just saw at a restaurant
+  note_en: Ruliweb humor title summing up a meddling scene
+- text: 친절해 보일까 봐.
+  note: 같은 영화에서 함께 꼽히는 대표 대사
+  src: https://namu.wiki/w/%EC%B9%9C%EC%A0%88%ED%95%9C%20%EA%B8%88%EC%9E%90%EC%94%A8
+  use: false
+- text: 저럴 때 하는 말이 있지. "너나 잘하세요."
+  note: 루리웹 유머 게시판 댓글, 남 일에 훈수 두는 사람 글에 단 말
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/77643938
+  text_en: There's a line for times like that. "너나 잘하세요 (Mind your own business)."
+  note_en: Ruliweb comment on a post about a meddler

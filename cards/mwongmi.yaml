@@ -1,0 +1,129 @@
+id: mwongmi
+name:
+  ko: 뭥미
+  en: Mwongmi
+aliases:
+- 뭐임 오타체
+kind: line
+origin:
+  region: kr
+  source: '''뭐임'' 오타체, 2000년대 중후반'
+  year: 2006
+  who: 커뮤니티
+  line: 뭥미
+  look: ''
+  verified: web
+  src: https://namu.wiki/w/%EB%AD%A5%EB%AF%B8
+fetch:
+  query:
+  - 뭥미 유래
+  urls: []
+  local: null
+meaning: 뭐냐 / 어이없음
+explain: '''뭐임''을 오타 내듯 쓴 말로 뭐냐는 뜻. 2000년대 중후반에 쓰였고, 황당하거나 어이없을 때 쓴다.'
+meaning_en: '''What the…?'' — a playful typo of ''what is this'', for disbelief.'
+emotion:
+- 어이없음
+- 당황
+use_when:
+- 황당한 장면
+- 택배를 열었더니 엉뚱한 물건이 들어 있을 때
+- 단톡방에 모르는 사람이 갑자기 들어왔을 때
+- 자판기에서 누른 것과 다른 음료가 나왔을 때
+use_when_en:
+- Absurd scenes
+- When you open a parcel and find the wrong item
+- When a stranger suddenly joins the group chat
+- When the vending machine gives a different drink than you pressed
+avoid:
+- 2000년대 말투인데 새 밈처럼 쓰기
+- 진짜 피해·사고 장면에 쓰기
+- 글자만 쓰고 황당한 장면 없이 쓰기
+avoid_en:
+- Using this dated 2000s slang as if it were a new meme
+- Scenes of real harm or accidents
+- Text only, with no absurd scene
+swap:
+  keep:
+  - 단어
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 황당한 장면 직후 박에 얹는다. 무음.
+  example:
+    situation: '교수님 공지 ''시험 범위: 전부'''
+    text: 뭥미
+    situation_en: 'Professor''s notice: ''Exam scope: everything'''
+    text_en: 뭥미 (what the…?)
+tts:
+  ok: true
+  read: '**뭥미**~ / 이거'
+era:
+  status: stale
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 2000년대 말투라 아재 느낌이 나요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 더 콰이엇
+  - Dok2
+  - 제리케이
+  works:
+  - 무한도전(벼농사 특집·식객 특집·의형제 특집)
+  - Back On The Beats(더 콰이엇 믹스테잎)
+  situations:
+  - 어이없음
+  - 뭐냐
+  - 황당
+  - 당황
+  - 2000년대 감성
+  - 오타체
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 무한도전
+  find:
+  - 뭐임 오타
+  - 어이없을 때
+  - 뭐냐는 반응
+  - 오타 유행어
+  - 황당한 질문
+  - 옛날 인터넷 말
+  - 뭐야 이게
+  - 2000년대 유행어
+variants:
+- text: 쌀 이름이 어떻게 뭥미?
+  note: 예능 장면 쇼츠 제목(어이없는 쌀 이름)
+  src: https://www.youtube.com/watch?v=0EH8iE2-i1Y
+  best: true
+  text_en: How is a rice brand named 뭥미 (what the…)?
+  note_en: Shorts title of a variety-show scene (absurd rice name)
+- text: 뭥 米(뭥미)
+  note: 무한도전 벼농사 특집 때 생산한 쌀 이름, 이후 라이스 칩으로 판매(현재 단종)
+  src: https://namu.wiki/w/%EB%AD%A5%EB%AF%B8
+  use: false
+- text: ㅇ벗어
+  note: '''없어''가 같은 식(ㅁ·ㅇ 순서 바뀜)의 오타체로 퍼진 비슷한 예'
+  src: https://namu.wiki/w/%EB%AD%A5%EB%AF%B8
+  use: false
+- text: 딸랑이 공사줬더니ㅋㅋㅋ뭥미?!?!?
+  note: 강아지 공놀이 쇼츠 제목
+  src: https://www.youtube.com/watch?v=ivXs_882Jn4
+  text_en: Gave the dog a rattle ball lol 뭥미 (what the…)?!?!?
+  note_en: Shorts title of a dog playing with a ball
+- text: '이러고 주무시는 이유가 #뭥미 ㅋㅋ'
+  note: 벌러덩 자는 고양이 쇼츠 제목
+  src: https://www.youtube.com/watch?v=RUis0RN77Ko
+  text_en: 'The reason they sleep like this is #뭥미 (what the…?) lol'
+  note_en: Shorts title of a cat sleeping belly-up

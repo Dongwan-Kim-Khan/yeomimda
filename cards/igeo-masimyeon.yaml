@@ -1,0 +1,111 @@
+id: igeo-masimyeon
+name:
+  ko: 이거 마시면 우리 사귀는 거다
+  en: If you drink this, we're together. (A Moment to Remember)
+aliases:
+- 이거 마시면 나랑 사귀는 거다
+- 내 머리 속의 지우개 소주
+- 정우성 손예진 포장마차
+- 안 마시면 볼일 없는 거지
+kind: scene
+origin:
+  region: kr
+  source: 내 머리 속의 지우개 (영화)
+  year: 2004
+  who: 철수(정우성 분)
+  line: 이거 마시면 우리 사귀는 거다. / 안 마시면? / 볼일 없는 거지.
+  look: 포장마차에서 남자가 소주잔을 두고 말을 걸고, 여자가 눈을 질끈 감고 잔을 비우는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%82%B4%20%EB%A8%B8%EB%A6%AC%20%EC%86%8D%EC%9D%98%20%EC%A7%80%EC%9A%B0%EA%B0%9C
+  src2: https://www.youtube.com/watch?v=iOb70ENUMmY
+fetch:
+  query:
+  - 내 머리 속의 지우개 이거 마시면 우리 사귀는 거다
+  urls:
+  - url: https://www.youtube.com/watch?v=FjvuTmglcs8
+    start: '0:20.8'
+    end: '0:31.8'
+    note: 포장마차에서 철수가 '이거 마시면 우리 사귀는 거다'라고 하고 수진이 '안 마시면?' 하고 묻는 장면
+  local: null
+meaning: 술 한 잔으로 사귀자며 몰아붙이는 고백
+explain: 영화 〈내 머리 속의 지우개〉의 포장마차 장면. 철수(정우성)가 '이거 마시면 우리 사귀는 거다'라고 하자 수진(손예진)이 '안 마시면?' 하고 되묻고 '볼일 없는 거지'라는 답을 듣는다.
+  앞에 놓인 음식이나 잔을 두고 장난으로 내기를 걸 때 쓴다.
+meaning_en: A pushy 'drink this and we're a couple' proposal over a shot of soju.
+emotion:
+- 고백
+- 설렘
+- 장난
+use_when:
+- 마지막 남은 치킨 한 조각을 두고 설거지 내기를 걸 때
+- 엠티 게임에서 진 사람 앞에 벌칙 음료를 내밀 때
+- 룸메이트가 라면 국물을 내밀며 야식 값 내기를 걸 때
+- 동기가 스터디 카페 커피를 내밀며 다음 시험 내기를 할 때
+use_when_en:
+- When you bet over the last piece of fried chicken on who does the dishes
+- When you push a penalty drink at the loser of a game at a retreat
+- When a roommate holds out the ramen broth and bets who pays for late-night food
+- When a classmate hands you a coffee and bets on the next exam
+avoid:
+- 실제 고백이나 연애 상대에게 술을 강요하는 상황
+- 치매·투병 가족 이야기를 다루는 진지한 글
+- 광고·공모전에 영화 장면 그대로 쓰기
+avoid_en:
+- Pressuring a real crush or partner to drink
+- Serious posts about family members with dementia or illness
+- Using the movie clip as-is in ads or contests
+swap:
+  keep:
+  - 술잔을 내밀며 하는 내기 말투
+  change:
+  - 내기의 대상
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: '''이거 마시면 우리 사귀는 거다''만 2~3초 쓰거나, 여자가 잔을 비우는 장면(39초쯤부터)까지 붙인다. 원래 소리 그대로.'
+  example:
+    situation: 마지막 남은 치킨 한 조각을 앞에 두고 설거지 내기를 걸 때
+    text: 이거 먹으면 오늘 설거지는 네가 하는 거다
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 정우성
+  - 손예진
+  works:
+  - 내 머리 속의 지우개
+  situations:
+  - 고백
+  - 내기
+  - 술자리
+  - 장난
+  see:
+  - 포장마차
+  - 소주잔
+  - 남자
+  - 여자
+  - 빨간 천막
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 내 머리 속의 지우개
+  find:
+  - 정우성 손예진 소주 마시는 장면
+  - 포장마차 고백
+  - 술 마시면 사귀는 거다
+  - 소주잔 들이켜는 여자
+  - 안 마시면 볼일 없는 거지

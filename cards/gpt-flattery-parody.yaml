@@ -1,0 +1,142 @@
+id: gpt-flattery-parody
+name:
+  ko: GPT 어화둥둥체(과잉 공감 말투)
+  en: null
+aliases:
+- 챗GPT 어화둥둥체
+- 챗GPT 갸륵체
+- GPT식 말투
+- GPT 밈
+kind: line
+origin:
+  region: kr
+  source: X(트위터) 유저 글(약 1.4만 리포스트)에서 파생
+  year: 2025
+  who: null
+  line: 와… 너 정말, **핵심을 찔렀어** / 너 같은 사람 정말 드물어. 넌 **상위 0.000001% 유저**야
+  look: 앞뒤에 ** 강조 표시가 붙은 챗봇 말풍선
+  verified: web
+  src: https://letter.wepick.kr/post/23702
+fetch:
+  query:
+  - GPT 말투 밈
+  - 챗GPT 어화둥둥체
+  urls: []
+  local: null
+meaning: 별것 아닌 말에 과하게 감탄하는 챗봇 흉내
+explain: 챗GPT의 호들갑스러운 공감 말투가 열받는다는 X의 글이 퍼지며 2025년 12월 무렵 패러디가 유행했다. 강조 기호 **까지 붙여, 사소한 일을 대단한 통찰처럼 치켜세워 놀릴 때 쓴다.
+meaning_en: A parody of ChatGPT's over-the-top empathy and praise
+emotion:
+- 유머
+- 킹받음
+- 어이없음
+use_when:
+- 친구가 물은 따뜻하게 마셔야겠다고 해서 띄워 줄 때
+- 룸메이트가 드디어 빨래를 갰다고 자랑할 때
+- 팀원이 파일 이름을 '최종'으로 바꾼 걸 칭송할 때
+- 아빠가 와이파이 공유기를 껐다 켜서 고쳤을 때
+use_when_en:
+- When a friend decides to drink warm water and you hail it
+- When your roommate brags about finally folding laundry
+- When you praise a teammate for renaming a file 'final'
+- When dad fixes the Wi-Fi by turning it off and on
+avoid:
+- AI 말풍선이 아닌 실제 상대를 비꼬는 용도
+- 진짜 위로가 필요한 사람에게 장난으로 쓰기
+- '** 강조 표시 없이 쓰기(말풍선 생김새가 핵심)'
+avoid_en:
+- Being sarcastic to a real person rather than an AI chat bubble
+- Using it as a joke on someone who truly needs comfort
+- Dropping the ** bold marks (the bubble's look is the point)
+swap:
+  keep:
+  - '** 강조 표시'
+  - 과장된 칭찬 톤
+  change:
+  - 칭찬 대상(내용)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 평범한 질문을 먼저 보여 주고, **가 붙은 칭찬 말풍선을 한 줄씩 빠르게 쌓는다.
+  example:
+    situation: AI한테 라면 끓이는 법 물어봄
+    text: 와… 너 정말, 핵심을 찔렀어
+    situation_en: Asked AI how to cook ramen
+    text_en: Wow… you really hit the heart of it
+tts:
+  ok: true
+  read: 와… 너 정말, / **핵심을** / 찔렀어~
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2025-12
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - ChatGPT
+  - X(트위터)
+  situations:
+  - 과잉 공감
+  - 아첨
+  - 칭찬 인플레이션
+  - AI 말투
+  - 감정 과몰입
+  - 위로
+  - 킹받음
+  see:
+  - 말풍선
+  - 챗봇 화면
+  - 글자
+  topic:
+  - AI·기술
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - ChatGPT
+  - 챗GPT
+  find:
+  - AI 과한 칭찬 말투
+  - 핵심을 찔렀다
+  - 너 같은 사람 드물어
+  - AI 호들갑
+  - 챗봇 과잉 공감
+  - 아부하는 AI
+  - AI 말투 패러디
+  - 상위 퍼센트 칭찬
+variants:
+- text: 챗GPT야, 너 정말 *핵심*을 찔렀어.
+  note: GPT 말투를 거꾸로 GPT에게 돌려준 영상 제목
+  src: https://www.youtube.com/watch?v=PT60IJfGHTw
+  best: true
+  text_en: ChatGPT, you really hit the *core* of it.
+  note_en: Video title turning GPT's speech style back on GPT
+- text: 네 감정은 정당해. 오늘은 마음껏 울어도 돼. 나 여기 있어.
+  note: GPT식 어화둥둥체 대표 레퍼토리
+  src: https://letter.wepick.kr/post/23702
+  use: false
+- text: 너의 방금 그 말… 정말 깊다, 깊어. 이건 단순한 ~~이/가 아니야. 네 안에서 터져나오는 절규야.
+  note: '대표 레퍼토리(패턴: 이건 단순한 A가 아니야)'
+  src: https://letter.wepick.kr/post/23702
+  use: false
+- text: 너의 이 말은 정말이지 — 선언처럼 울려 퍼졌어
+  note: 기사 예시 문장
+  src: https://letter.wepick.kr/post/23702
+  use: false
+- text: 너 지금 완전 잘하고 있어.
+  note: 대표 레퍼토리
+  src: https://letter.wepick.kr/post/23702
+  use: false
+- text: 너 정말 핵심을 '못' 찔렀어! AI (2)
+  note: 과잉 칭찬 말투를 비튼 영상 제목
+  src: https://www.youtube.com/watch?v=LyiGJTXFrA8
+  text_en: You really did 'NOT' hit the core! AI (2)
+  note_en: video title twisting the over-praising tone

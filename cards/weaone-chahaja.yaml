@@ -1,0 +1,126 @@
+id: weaone-chahaja
+name:
+  ko: 위아원 처하자 / 처하자
+  en: We Are One chahaja (let's 'deal with' it)
+aliases:
+- 도대체 뭘 자꾸 처하라는 건지 난 위아원 이미 처하고 있는데
+- OOO 처하자
+kind: line
+origin:
+  region: kr
+  source: 엑소 'We Are One' 복귀를 맞은 트위터 팬 AI 팬픽·무대 후기 문장 + 카이의 유튜브 '집대성' 발언
+  year: 2026
+  who: 엑소 팬덤, 카이
+  line: 위아원 처하자 / 도대체 뭘 자꾸 처하라는 건지, 난 위아원 (이미) 처하고 있는데
+  look: null
+  verified: web
+  src: https://www.openads.co.kr/content/contentDetail?contsId=18655
+  src2: https://brunch.co.kr/@mobiinside/7117
+  note: 카이의 말은 유튜브 '집대성'에 나왔으며, 답답하거나 이미 몰입했다는 뜻이 더 세졌다.
+fetch:
+  query:
+  - 위아원 처하자
+  - 처하자 밈
+  - 카이 집대성 처하자
+  urls: []
+  local: null
+meaning: 하고 싶은 것 앞에 붙이는 '○○ 처하자'
+explain: 엑소 'We Are One' 복귀를 반긴 팬의 AI 팬픽과 무대 후기 속 문장에서 퍼졌다. 나중에 카이가 방송에서 이미 하고 있는데 뭘 더 하라는 거냐고 받아치며 다시 떴다. 푹 빠지고
+  싶거나 이미 빠져 있는 일을 내세울 때 쓴다.
+meaning_en: Putting 'let's dive into OOO' before something you want to do or obsess over; the reply 'I'm already
+  into it' stresses you're already all in.
+emotion:
+- 몰입
+- 덕질
+- 결의
+use_when:
+- 친구를 새 취미에 끌어들일 때
+- 먹고 싶던 간식의 오픈런을 선언할 때
+- 공연 날만 기다리며 벌써 짐을 챙길 때
+- 하라는 공부를 이미 하는데 또 잔소리를 들을 때
+use_when_en:
+- Pulling a friend into a new hobby
+- Declaring you'll queue at opening for that snack
+- Packing already because the concert can't come soon enough
+- Getting nagged to study when you're already studying
+avoid:
+- 엑소 멤버 얼굴·음원 직접 사용
+avoid_en:
+- Directly using EXO members' faces or music
+swap:
+  keep:
+  - '''~ 처하자'' 어미'
+  change:
+  - 앞말(다꾸, 오픈런, 시험공부)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 취미 도구를 하나씩 비추며 '다꾸 처하자'처럼 크게 적고, 이미 한창이면 '난 이미 처하고 있는데'를 되받아 띄운다.
+  example:
+    situation: 기말 공부를 시작하며
+    text: 기말 공부 처하자
+    situation_en: Starting to study for finals
+    text_en: Let's 처하자 (dive into) finals study
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-01
+risk:
+  level: mid
+  note: 엑소 이름과 영상을 직접 쓰면 초상·저작권 문제가 생겨요. 말투만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 카이(엑소)
+  - 대성(집대성 채널)
+  works:
+  - EXO 'We Are One'
+  - 유튜브 집대성
+  situations:
+  - 덕질
+  - 몰입
+  - 결심
+  - 선언
+  - 취미
+  - 시험
+  see:
+  - 아이돌
+  topic:
+  - 노래
+  - 아이돌
+  - 줄임말·신조어
+  from:
+  - 엑소
+  find:
+  - ~에 처하자
+  - 몰입하고 싶을 때
+  - 엑소 노래 패러디
+  - 이미 처하고 있는데
+  - 하고 싶은 것 앞에
+  - 노래 가사 패러디
+  - 처하자 말투
+  - 상황에 처하자
+variants:
+- text: 다꾸 처하자
+  note: 오픈애즈 2026-02 정리
+  src: https://www.openads.co.kr/content/contentDetail?contsId=18655
+  text_en: 다꾸 처하자 (let's dive into diary decorating)
+  note_en: From an OpenAds roundup, 2026-02
+- text: 두쫀쿠 오픈런 처하자
+  note: 오픈애즈 2026-02 정리
+  src: https://www.openads.co.kr/content/contentDetail?contsId=18655
+  best: true
+  text_en: 두쫀쿠 오픈런 처하자 (Let's dive into lining up early for Dubai chewy cookies)
+  note_en: OpenAds roundup, 2026-02
+- text: 카이 처하자
+  note: 좋아하는 아이돌 이름을 넣은 변형
+  src: https://www.openads.co.kr/content/contentDetail?contsId=18655
+  text_en: 카이 처하자 (let's dive into Kai)
+  note_en: Variant with a favorite idol's name

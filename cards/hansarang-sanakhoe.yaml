@@ -1,0 +1,123 @@
+id: hansarang-sanakhoe
+name:
+  ko: 한사랑산악회 '열정! 열정!'
+  en: Hansarang Mountaineering Club ('Passion! Passion!')
+aliases:
+- 한사랑산악회
+- 열정 열정 열정
+- 열쩡 열쩡
+- 김영남 회장
+kind: line
+origin:
+  region: kr
+  source: 피식대학 〈한사랑산악회〉 (유튜브 웹 시트콤)
+  year: 2020
+  who: 김영남(김민수 분)·이택조(이창호 분)·배용길(이용주 분)·정광용(정재형 분)
+  line: 열정! 열정! 열정!
+  look: 두건과 선글라스, 등산복 차림의 중년 아저씨들이 산행 전에 주먹을 불끈 쥐고 기합을 넣는 모습
+  verified: web
+  src: https://namu.wiki/w/%ED%94%BC%EC%8B%9D%EB%8C%80%ED%95%99/%ED%95%9C%EC%82%AC%EB%9E%91%EC%82%B0%EC%95%85%ED%9A%8C
+  src2: https://plus.hankyung.com/apps/newsinside.view?aid=202109195432Y&category=&sns=y
+fetch:
+  query:
+  - 한사랑산악회 열정
+  - 김영남 열정 열정 열정
+  urls: []
+  local: null
+meaning: 산악회장 특유의 과한 의욕을 외치는 응원 구호
+explain: 2020년 피식대학이 시작한 중년 산악회 콩트 〈한사랑산악회〉에서 회장 김영남(김민수)이 외치는 구호다. 산에 오르기 전 동남 사투리로 세 번 외치는 과한 긍정 에너지가 웃음 포인트다.
+  시험·운동·마감 앞에서 억지로라도 기운을 끌어올릴 때 쓴다.
+meaning_en: An over-the-top motivational chant ('Passion! Passion! Passion!') shouted before hikes by the middle-aged
+  club president on Psick Univ.
+emotion:
+- 열정
+- 과장
+- 응원
+- 웃김
+use_when:
+- 밤샘 과제나 시험 기간 시작하며 친구들과 억지 파이팅을 외칠 때
+- 아침 러닝이나 헬스장 가기 싫은 마음을 겨우 다잡을 때
+- 출근길이나 알바 오픈 전에 스스로 기운을 끌어올릴 때
+- 등산·여행 일정이 빡빡할 때 중년 아재 말투로 분위기 띄울 때
+use_when_en:
+- When hyping up friends before an all-night study session
+- When dragging yourself to a morning run or the gym
+- When forcing a burst of energy before work or an opening shift
+- When playfully cheering up a tired hiking or travel crew
+avoid:
+- 힘들어 지친 사람에게 무리한 노력이나 야근을 강요하는 말
+- 〈한사랑산악회〉 영상과 목소리를 허락 없이 회사 캠페인에 쓰는 것
+avoid_en:
+- Pressuring someone who is genuinely burned out or overworked
+- Using the show's footage or voice in corporate ads without consent
+swap:
+  keep:
+  - 주먹을 쥐고 세 번 외치는 ‘열정’ 리듬
+  change:
+  - 파이팅이 필요한 힘겨운 일상 일정
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 자막을 세 번에 나눠 점점 크게 띄우면 힘찬 구호 리듬이 글만으로도 전해진다.
+  example:
+    situation: 기말고사 벼락치기 시작할 때 단톡방에 올리는 한마디
+    text: 오늘도 열정! 열정! 열정!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 구호 말투만 쓰는 건 괜찮지만 원본 영상이나 목소리는 제작진에게 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김민수
+  - 이용주
+  - 정재형
+  - 이창호
+  - 김영남
+  - 이택조
+  - 배용길
+  - 정광용
+  works:
+  - 피식대학
+  - 한사랑산악회
+  situations:
+  - 응원
+  - 등산
+  - 시험기간
+  - 운동
+  see:
+  - 등산복
+  - 두건
+  - 선글라스
+  - 쥔 주먹
+  topic:
+  - 유튜버·스트리머
+  - 코미디
+  - 말투·대사
+  - 건강·운동
+  from:
+  - 피식대학
+  find:
+  - 등산 아저씨 열정 구호
+  - 열쩡 열쩡 열쩡 밈
+  - 피식대학 산악회장
+  - 김영남 선글라스 두건
+  - 아재 응원 멘트
+variants:
+- text: 열쩡 열쩡!
+  note: 특유의 강한 발음을 살려 뉴스1 기사 제목에 쓰인 표기
+  src: https://www.news1.kr/entertain/broadcast-tv/4224356
+  text_en: Yeoljjeong! Yeoljjeong!
+  note_en: Emphatic spelling used in a News1 headline capturing the shout's punchy delivery

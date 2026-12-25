@@ -1,0 +1,111 @@
+id: sseudeopseun-sori
+name:
+  ko: 쓸데없는 소리 하지 말고 먹어!
+  en: Don't talk nonsense and eat it
+aliases:
+- 쓸데없는 소리 하지 말고 먹어
+- Don't talk nonsense and eat it
+kind: line
+origin:
+  region: kr
+  source: 오징어 게임 시즌 1 (넷플릭스)
+  year: 2021
+  who: 조상우(박해수)
+  line: '성기훈: 우리 초등학교 교실에 조개탄 난로 있었잖아. 조상우: 쓸데없는 소리 하지 말고 먹어!'
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EC%93%B8%EB%8D%B0%EC%97%86%EB%8A%94%20%EC%86%8C%EB%A6%AC%20%ED%95%98%EC%A7%80%20%EB%A7%90%EA%B3%A0%20%EB%A8%B9%EC%96%B4!
+fetch:
+  query:
+  - 쓸데없는 소리 하지 말고 먹어 오징어게임
+  urls: []
+  local: null
+meaning: 옛날 이야기를 꺼내는 사람에게 현실을 일깨우는 말
+explain: 〈오징어 게임〉 시즌 1에서 성기훈이 옛 교실 이야기를 꺼내자 조상우가 한 대사. 옛날 이야기를 하는 사람에게 현실을 일깨워 말을 끊을 때 쓴다.
+meaning_en: '''Stop talking nonsense and eat!'' — snapping someone back to reality when they bring up old stories.'
+emotion:
+- 핀잔
+- 단호
+use_when:
+- 수다 떠는 사람 말 끊기
+- 친구가 옛날 얘기를 한참 하는데 배고파서 먹으라고 할 때
+- 술자리에서 후배가 옛 연애 얘기를 꺼낼 때
+- 시험 직전에 친구가 쓸데없는 걱정을 늘어놓을 때
+use_when_en:
+- Cutting off someone rambling
+- When a friend reminisces forever and you tell them to eat instead
+- When a junior brings up an old romance at a drinking party
+- When a friend rambles about pointless worries right before an exam
+avoid:
+- 드라마 원본을 길게 쓰기(저작권)
+- 진짜 대화·상담을 끊어 버리는 쪽으로 쓰기
+- 단호한 핀잔 없이 문장만 쓰기
+avoid_en:
+- Using a long original drama clip (copyright)
+- Using it to shut down a real conversation or counseling
+- Using only the sentence without the firm scolding tone
+swap:
+  keep:
+  - 단호한 핀잔
+  change:
+  - 먹어 → 다른 행동
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 수다 떠는 컷 직후 박에 대사를 얹는다. 무음.
+  example:
+    situation: 옛날 학식 얘기하는 선배
+    text: 쓸데없는 소리 하지 말고 먹어!
+    situation_en: A senior going on about the old cafeteria
+    text_en: Stop talking nonsense and eat!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권이 있어요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 조상우
+  - 성기훈
+  - 박해수
+  works:
+  - 오징어 게임 시즌 1
+  situations:
+  - 옛날 얘기
+  - 현실 직시
+  - 밥 먹기
+  - 잡담 끊기
+  - 추억팔이
+  - 정신 차려
+  - 게임 중
+  see:
+  - 남자
+  - 음식
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 오징어게임
+  find:
+  - 옛날 얘기 끊기
+  - 현실 일깨우는 말
+  - 추억팔이 말림
+  - 먹으라고 재촉
+  - 그만 떠들고 먹어
+  - 게임장 대화
+  - 어릴 적 교실 얘기
+variants:
+- text: 정신 차려!!!
+  note: 이 장면 바로 뒤 조상우가 성기훈에게 하는 대사(같은 장면 이어지는 대사)
+  src: https://namu.wiki/w/%EC%93%B8%EB%8D%B0%EC%97%86%EB%8A%94%20%EC%86%8C%EB%A6%AC%20%ED%95%98%EC%A7%80%20%EB%A7%90%EA%B3%A0%20%EB%A8%B9%EC%96%B4!
+  use: false

@@ -1,0 +1,103 @@
+id: jotdaet-gual
+name:
+  ko: 좋댓구알
+  en: Jotdaetgual (Like, comment, subscribe, notify)
+aliases:
+- 좋댓구
+- 좋구댓알
+- 좋아요 댓글 구독 알림 설정
+kind: line
+origin:
+  region: kr
+  source: 유튜브 〈김성회의 G식백과〉 클로징 멘트
+  year: null
+  who: 김성회
+  line: 좋댓구알
+  look: 유튜브 영상 끝인사 자막
+  verified: web
+  src: https://namu.wiki/w/%EC%A2%8B%EB%8C%93%EA%B5%AC%EC%95%8C
+  src2: https://www.mknews.kr/?mid=view&no=35626
+fetch:
+  query:
+  - 좋댓구알
+  - 좋댓구
+  - 김성회 좋댓구
+  urls: []
+  local: null
+meaning: '''좋아요·댓글·구독·알림 설정''을 네 글자로 줄인 말'
+explain: ‘좋아요, 댓글, 구독, 알림 설정’의 앞 글자를 딴 유튜브 끝인사다. 유튜버 김성회가 〈G식백과〉 영상 끝에 ‘좋댓구’를 넣었고, ‘알’까지 붙여 쓰기도 한다. 비속어와 비슷하게 들리는
+  말장난이기도 하다. 영상 끝에서 시청자 반응을 가볍게 부탁할 때 쓴다.
+meaning_en: Short for 'like, comment, subscribe, and turn on notifications,' popularized as a cheeky YouTube outro.
+emotion:
+- 유쾌
+- 당당
+- 장난
+use_when:
+- 유튜브 숏폼이나 브이로그 끝에서 구독을 재치 있게 부탁할 때
+- 친구가 올린 SNS 게시물에 응원 댓글을 남겨 달라고 놀릴 때
+- 동아리 홍보 영상 마지막 장면에 유튜버 패러디로 넣을 때
+- 과제 발표 끝인사를 딱딱하지 않게 웃으며 마무리할 때
+use_when_en:
+- When asking viewers for engagement at the end of a vlog or short
+- When teasing friends to engage with a post you just uploaded
+- When parodying YouTubers at the end of a club promo video
+- When closing a casual class presentation with a smile
+avoid:
+- 공공기관 안내나 어린이 대상 영상에서 비속어 연상이 거슬릴 때
+- 거래처 제안서나 공식 발표 마무리
+avoid_en:
+- Public notices or kids' content where the sound-alike pun may bother viewers
+- Formal business proposals or official presentations
+swap:
+  keep:
+  - 네 글자 순서와 빠른 리듬
+  change:
+  - '''알''을 빼고 ''좋댓구''로 줄이거나 끝말 변형'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 좋아요·댓글·구독·종 아이콘이 차례로 팝업되는 박자에 맞춰 한 글자씩 띄운다.
+  example:
+    situation: 브이로그 마지막에 구독 버튼 애니메이션을 띄울 때
+    text: 재밌게 보셨다면 좋댓구알!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 유튜브에서 흔히 쓰는 줄임말이지만 발음이 비속어와 닮았으니 대상 시청자를 살펴 주세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김성회
+  works:
+  - 김성회의 G식백과
+  situations:
+  - 영상 마무리
+  - 구독 부탁
+  - 유튜버 패러디
+  - SNS 홍보
+  see:
+  - 구독 버튼 그래픽
+  - 영상 아웃트로
+  topic:
+  - 줄임말·신조어
+  - 유튜버·스트리머
+  - 인터넷 문화
+  from:
+  - 김성회의 G식백과
+  - 유튜브
+  find:
+  - 좋아요 댓글 구독 알림 줄임말
+  - 유튜브 끝인사 네 글자
+  - 지식백과 김성회 유행어
+  - 좋구댓 좋댓구

@@ -1,0 +1,138 @@
+id: nuga-gichim-sorireul
+name:
+  ko: 누가 기침 소리를 내었어?
+  en: Who Made That Coughing Sound?
+aliases:
+- 누가 기침 소리를 내었는가
+- 궁예 기침
+- 누구인가 지금 누가 기침 소리를 내었어
+kind: scene
+origin:
+  source: 태조 왕건 (KBS1) 제80화
+  year: 2001
+  who: 궁예 (김영철)
+  line: 누구인가? 지금 누가 기침 소리를 내었어?
+  look: 황금 안대를 쓴 궁예가 감았던 눈을 번쩍 뜨며 노려보고 신하들이 공포에 떨며 고개를 숙이는 클로즈업 장면.
+  verified: checked
+  src: https://namu.wiki/w/%EB%88%84%EA%B0%80%20%EA%B8%B0%EC%B9%A8%20%EC%86%8C%EB%A6%AC%EB%A5%BC%20%EB%82%B4%EC%97%88%EB%8A%94%EA%B0%80
+  src2: https://www.youtube.com/watch?v=8nZg_J_PeOw
+fetch:
+  query:
+  - 태조 왕건 누가 기침 소리를 내었어 KBS Drama Classic
+  - Gung Ye Who Coughed
+  urls:
+  - url: https://www.youtube.com/watch?v=8nZg_J_PeOw
+    start: '1:04.5'
+    end: '1:10.5'
+    note: KBS Drama Classic / 공식 / frames / high
+  local: null
+meaning: 작은 소리나 실수를 살벌하게 추궁하는 말
+explain: KBS 드라마 '태조 왕건'에서 궁예가 관심법을 쓰던 중 신하의 기침 소리를 듣고 따지는 대사다. '기침' 자리에 다른 말을 넣어, 거슬리는 짓을 한 범인을 과장되게 몰아붙일 때 쓴다.
+meaning_en: A line for fiercely interrogating someone over a tiny noise or slip
+emotion:
+- 분노
+- 호통
+- 위압
+- 긴장
+use_when:
+- 도서관 열람실에서 누가 과자 봉지를 바스락거릴 때
+- 온라인 회의에서 누군가 마이크를 켜고 라면을 먹을 때
+- 새벽에 룸메이트 알람이 혼자 계속 울릴 때
+- 보드게임 중에 누가 몰래 남의 패를 훔쳐본 소리가 날 때
+use_when_en:
+- When someone rustles a snack bag in the reading room
+- When someone slurps noodles with their mic on in a meeting
+- When your roommate's alarm keeps ringing at dawn
+- When you catch someone peeking at your cards mid-game
+avoid:
+- 실제 아픈 사람·기침 환자를 놀리는 상황
+- 심각한 직장 갑질 미화
+avoid_en:
+- Situations that tease people who are really sick or coughing
+- Glorifying serious workplace bullying
+swap:
+  keep:
+  - 황금 안대 궁예가 눈 뜨는 정적
+  - 원문 '누구인가? 지금 누가…' 말투
+  change:
+  - '''기침'' 자리를 다른 행동·소리로 교체'
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 소리가 난 컷 뒤에 눈을 번쩍 뜨는 얼굴을 당겨 붙이고, '기침'을 바꾼 자막을 크게 띄운다.
+  example:
+    situation: 도서관에서 노트북 팬이 굉음을 낼 때
+    text: 누구인가? 지금 누가 팬 소리를 내었어?
+    situation_en: My laptop fan roars in the library
+    text_en: Who is it? Who just made that fan noise?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: KBS 드라마 영상이고 배우의 초상권도 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김영철
+  - 궁예
+  works:
+  - 태조 왕건
+  - KBS 대하드라마
+  situations:
+  - 범인추궁
+  - 사소한실수
+  - 살벌한정적
+  - 호통
+  - 분노폭발
+  - 마구니
+  see:
+  - 왕
+  - 안대
+  - 신하
+  - 남자
+  topic:
+  - 드라마
+  - 역사
+  - 말투·대사
+  from:
+  - 태조 왕건
+  find:
+  - 눈 번쩍 뜨는 왕
+  - 황금 안대
+  - 왕이 노려봄
+  - 신하들 벌벌
+  - 기침한 사람 찾기
+  - 분노한 왕
+  - 공포 분위기
+  - 사극 명장면
+variants:
+- text: 누가 전차 엔진 소리를 내었는가?
+  note: 게임 '월드 오브 탱크' 광고 대사로 패러디
+  src: https://namu.wiki/w/%EB%88%84%EA%B0%80%20%EA%B8%B0%EC%B9%A8%20%EC%86%8C%EB%A6%AC%EB%A5%BC%20%EB%82%B4%EC%97%88%EB%8A%94%EA%B0%80
+  best: true
+  text_en: Who made that tank engine sound?
+  note_en: Parodied as a World of Tanks ad line
+- text: 누가 [OO] 소리를 내었어?
+  note: 나무위키·커뮤니티 대표 응용 문형
+  src: https://namu.wiki/w/%EB%88%84%EA%B0%80%20%EA%B8%B0%EC%B9%A8%20%EC%86%8C%EB%A6%AC%EB%A5%BC%20%EB%82%B4%EC%97%88%EB%8A%94%EA%B0%80
+  use: false
+- text: 누가 개소리를 내었는가?
+  note: 야인시대 심영 연설 장면에 김두한 대사 대신 궁예가 이렇게 말하도록 합성한 개그
+  src: https://namu.wiki/w/%EB%88%84%EA%B0%80%20%EA%B8%B0%EC%B9%A8%20%EC%86%8C%EB%A6%AC%EB%A5%BC%20%EB%82%B4%EC%97%88%EB%8A%94%EA%B0%80
+  text_en: Who spoke that nonsense?
+  note_en: Edit where Gungye says this in a Yainsidae scene
+- text: 누가 하이드라 소리를 내었는가?
+  note: 커뮤니티에서 글 자체를 이 형식으로 써서 패러디한 예로 나무위키에 실림
+  src: https://namu.wiki/w/%EB%88%84%EA%B0%80%20%EA%B8%B0%EC%B9%A8%20%EC%86%8C%EB%A6%AC%EB%A5%BC%20%EB%82%B4%EC%97%88%EB%8A%94%EA%B0%80
+  text_en: Who made that Hydra sound?
+  note_en: 'Namuwiki: a community post written entirely in this format'

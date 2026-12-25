@@ -1,0 +1,145 @@
+id: gojarani
+name:
+  ko: 내가 고자라니
+  en: I'm a eunuch?!
+aliases:
+- 심영
+- 고자라니
+- 내가 고자라니
+- 김고자
+- 심영물
+- 야인시대 합성물
+kind: line
+origin:
+  region: kr
+  source: SBS 드라마 야인시대 64화 (2003-03-04, 중앙극장 습격 사건)
+  year: 2003
+  who: 심영(김영인)
+  line: 내가 고자라니
+  look: 병상에서 절규하는 심영
+  verified: checked
+  src2: null
+  src: https://namu.wiki/w/%EB%82%B4%EA%B0%80%20%EA%B3%A0%EC%9E%90%EB%9D%BC%EB%8B%88
+fetch:
+  query:
+  - 야인시대 심영 고자라니
+  urls:
+  - url: https://www.youtube.com/watch?v=9H_SuFiC85k
+    start: '1:47.5'
+    end: '1:56.0'
+    note: BBACKDRA - SBS OLD DRAMA(공식) — SBS 야인시대 64회. 병상의 심영이 '내가 고자라니!'라고 절규하는 장면.
+  local: null
+meaning: 믿기 싫은 결과를 듣고 절규
+explain: SBS 드라마 〈야인시대〉 64화에서 심영이 병상에서 절규한 '내가 고자라니'. 믿기 싫은 결과를 듣고 부정하며 절규할 때 쓴다.
+meaning_en: '''I''m a eunuch?!'' — a despairing scream at a result you refuse to accept.'
+emotion:
+- 절망
+- 부정
+use_when:
+- 받아들이기 싫은 결과(점수·잔고)
+- 기다리던 성적 발표에서 믿기지 않는 점수를 봤을 때
+- 통장 잔고를 확인하고 이럴 리 없다고 부정할 때
+- 건강검진 결과를 받고 충격에서 못 벗어날 때
+use_when_en:
+- Results you don't want to accept (scores, bank balance)
+- When you see an unbelievable score on the grade release
+- When you check your balance and deny it can be that low
+- When you get your health check results and can't accept them
+avoid:
+- 방송사 원본 장면을 길게 쓰기(저작권)
+- 신체 비하로 읽히는 상황에 쓰기
+- 실제 신체적 문제를 놀리는 연출
+avoid_en:
+- Using the broadcaster's original scene at length (copyright)
+- Situations where it reads as body shaming
+- Staging that makes fun of a real physical condition
+swap:
+  keep:
+  - 절규 원음
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: original
+  note: 주인공 칸에 2초. 받아들이기 싫은 결과(점수·잔고) 컷에 원음 절규를 쓰되 박에 맞춰 짧게. 성적 뉘앙스가 있어 인스타 릴스에만.
+  example:
+    situation: 성적표 열어 봄
+    text: 내가 F라니
+    situation_en: Opening my report card
+    text_en: Me, an F?!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+risk:
+  level: high
+  note: 방송사 저작물이고 성적인 뉘앙스가 있어서 학교나 공모전에는 쓰지 마세요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 심영(배우 김영인)
+  - 김두한
+  - 상하이 조
+  - 안재모
+  - 김영철
+  works:
+  - 야인시대 64화(2003-03-04 방영)
+  - 푸른거탑 36화
+  - 일밤의 뜨거운 형제들
+  - 코미디빅리그 기막힌 서커스
+  - 메이플스토리
+  - 심영의 모험(합필갤)
+  situations:
+  - 급소
+  - 고통
+  - 충격
+  - 절규
+  - 다윈상
+  - 믿을 수 없음
+  - 야인시대 합성
+  see:
+  - 남자
+  - 병원 침대
+  - 절규
+  topic:
+  - 드라마
+  - 코미디
+  - 말투·대사
+  from:
+  - 야인시대
+  - 푸른거탑
+  find:
+  - 병상에서 울부짖는 남자
+  - 믿기 싫은 결과에 절규
+  - 심영 대사
+  - 침대에서 소리 지르는
+  - 충격받고 외치는 말
+  - 야인시대 짤
+  - 믿을 수 없다고 외칠 때
+variants:
+- text: 내가 여자라니! 여자라니! 내가 애엄마라니!
+  note: 일밤 뜨거운 형제들 패러디(성우 김기현)
+  src: https://namu.wiki/w/%EB%82%B4%EA%B0%80%20%EA%B3%A0%EC%9E%90%EB%9D%BC%EB%8B%88
+  text_en: I'm a woman?! A woman?! I'm a mom?!
+  note_en: Parody on the TV show Hot Brothers (voice actor Kim Ki-hyun)
+- text: 고자라니 (고라니 + 자라 사이 동물)
+  note: 2013 설특집 코미디빅리그 옹달 팀 '기막힌 서커스'
+  src: https://namu.wiki/w/%EB%82%B4%EA%B0%80%20%EA%B3%A0%EC%9E%90%EB%9D%BC%EB%8B%88
+  use: false
+- text: 안 돼, 내가 말년에 고자라니!
+  note: 푸른거탑 36화 심대령 역 김영인
+  src: https://namu.wiki/w/%EB%82%B4%EA%B0%80%20%EA%B3%A0%EC%9E%90%EB%9D%BC%EB%8B%88
+  best: true
+  text_en: No — 내가 고자라니 (me, a eunuch), right at the end of my service?!
+  note_en: Blue Tower ep. 36, Kim Young-in as Colonel Sim
+- text: 내가 나무라니 / 내가 신용불량자라니
+  note: '''심영과 닮은'' 나무 사진, 요금 고지서 캐릭터 등 같은 틀 패러디'
+  src: https://namu.wiki/w/%EB%82%B4%EA%B0%80%20%EA%B3%A0%EC%9E%90%EB%9D%BC%EB%8B%88
+  text_en: I'm a tree?! / I'm a credit defaulter?!
+  note_en: 'Same-template parodies: a tree photo, a bill mascot'

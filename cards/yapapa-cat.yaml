@@ -1,0 +1,127 @@
+id: yapapa-cat
+name:
+  ko: 야빠빠 우웅 야빠빠하메
+  en: Yapapa cat (Yao Bao Bao)
+aliases:
+- 야빠빠 고양이
+- 자기야 나 추워 안아줘 고양이
+- Yapapa Cat
+- Yao Bao Bao Cat
+- 要抱抱 고양이
+- 푸구이 밈
+kind: sound
+origin:
+  region: global
+  source: 중국 고양이 '푸구이' 사진에 중국어 '要抱抱' 음성을 입힌 밈
+  year: 2025
+  who: null
+  line: '야빠빠~ 우웅~ 야빠빠~ 야빠빠하메~ (원문 中: 要抱抱，嗯，要抱抱，要抱抱好吗)'
+  look: 고양이 사진에 입 모양을 편집해 말하는 듯 보이게 함
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%BC%EB%B9%A0%EB%B9%A0%20%EC%9A%B0%EC%9B%85%20%EC%95%BC%EB%B9%A0%EB%B9%A0%ED%95%98%EB%A9%94
+fetch:
+  query:
+  - 야빠빠 고양이 밈
+  - Yapapa cat
+  urls:
+  - url: https://www.youtube.com/watch?v=QyJzjsLzTXI
+    start: '0:02.0'
+    end: '0:09.0'
+    note: '''Yapapa cat meme: Original cat vs original audio + translation''(39초, 2026-08-09, 비공식 설명 영상). 밈 원본(샤오홍슈
+      고양이+아이 목소리)은 유튜브에 없음.'
+  local: null
+meaning: '''안아줘''를 졸라대는 귀여운 소리'
+explain: 중국 고양이 '푸구이' 사진에 '안아 줘'라는 뜻의 중국어 '要抱抱' 음성을 입힌 2025년 밈. '야빠빠' 하고 졸라대는 귀여운 소리로, 안아 달라고 보챌 때 쓴다.
+meaning_en: A cute cat sound ('yapapa') begging to be hugged.
+emotion:
+- 애교
+- 귀여움
+- 보챔
+use_when:
+- 안아달라거나 보채는 장면에 고양이 짤 + 음성
+- 고양이 쇼츠 서사 영상
+- 고양이가 간식 달라고 다리에 매달려 보챌 때
+- 남자친구가 안아 달라며 어리광 피울 때
+- 동생이 자기 전에 놀아 달라고 졸라 댈 때
+use_when_en:
+- Cat image plus audio for begging for hugs or whining
+- Story-style cat shorts
+- When a cat clings to your leg begging for a treat
+- When a partner acts clingy and asks for a hug
+- When a younger sibling begs you to play before bed
+avoid:
+- 원본 고양이 사진·편집을 출처 없이 가져오기
+- 누가 만든 음원인지 모른 채 유료 광고에 쓰기
+- 무서운 상황에 귀엽게 쓰기
+avoid_en:
+- Taking the original cat photo or edit without credit
+- Using the audio in paid ads while its source is unclear
+- Using it cutely in scary situations
+swap:
+  keep:
+  - 음성 '야빠빠 우웅 야빠빠하메'
+  change:
+  - 자막 해석을 상황에 맞게(안아줘 대신 월급줘 등)
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 보채는 컷에서 소리 시작을 박에 맞추고 자막 해석만 상황에 맞게 바꾼다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-01
+risk:
+  level: mid
+  note: 고양이 주인의 사진과 편집 원본에 저작권이 있고, 음원 출처도 분명하지 않아요.
+examples: []
+updated: '2026-12-15'
+labels:
+  people:
+  - 푸구이(富贵, 중국 고양이)
+  works:
+  - 샤오홍슈 '파이파이 더 푸구이(派派的富贵)' 계정
+  - 이웃집 고영희씨(유튜브)
+  situations:
+  - 안아줘
+  - 애교
+  - 추움
+  - 졸라댐
+  - 귀여움
+  - 고양이 쇼츠
+  - 커플
+  see:
+  - 고양이
+  - 동물
+  - 입 모양
+  topic:
+  - 동물
+  - 효과음
+  - 중국 밈
+  from:
+  - 샤오홍슈
+  find:
+  - 말하는 고양이
+  - 안아달라는 소리
+  - 고양이 입 편집
+  - 졸라대는 고양이
+  - 귀여운 고양이 소리
+  - 야빠빠 소리
+  - 고양이가 노래
+  - 안아줘 고양이
+variants:
+- text: 자기야, 나 추웡~ 안아줭~
+  note: 이웃집 고영희씨가 2025-11-06 쇼츠에서 밈에 붙인 대사
+  src: https://namu.wiki/w/%EC%95%BC%EB%B9%A0%EB%B9%A0%20%EC%9A%B0%EC%9B%85%20%EC%95%BC%EB%B9%A0%EB%B9%A0%ED%95%98%EB%A9%94
+  best: true
+  text_en: Honey, I'm cold~ hug me~
+  note_en: Line a cat channel added to the meme in a 2025-11-06 Shorts
+- text: ○○아(야) 나 추웡~ 안아줭~
+  note: 이후 밈이 나오는 영상에 달리는 댓글 형식(○○에 직업·사물이 들어감, 꼬북칩이 가장 자주 쓰임)
+  src: https://namu.wiki/w/%EC%95%BC%EB%B9%A0%EB%B9%A0%20%EC%9A%B0%EC%9B%85%20%EC%95%BC%EB%B9%A0%EB%B9%A0%ED%95%98%EB%A9%94
+  use: false

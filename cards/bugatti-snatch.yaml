@@ -1,0 +1,137 @@
+id: bugatti-snatch
+name:
+  ko: 새 부가티에서 깨어나는 춤
+  en: null
+aliases:
+- 부가티 챌린지
+- Bugatti 챌린지
+- 새 부가티에서 깨어났어
+- I woke up in a new Bugatti
+- 커플 챌린지
+- 다리 잡아 끌기
+kind: format
+origin:
+  region: global
+  source: 2013년 노래 'Bugatti'(Ace Hood) 후렴, 2025년 7월 미국 틱톡에서 유행
+  note: 한국에도 2025년 7~8월에 들어와 주로 커플들이 찍었다.
+  year: 2025
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/84
+fetch:
+  query:
+  - 새 부가티에서 깨어나는 춤
+  urls:
+  - url: https://www.youtube.com/watch?v=djE-BLrdDDc
+    start: '0:38.5'
+    end: '0:46.0'
+    note: Ace Hood(공식) — 가수 본인 채널 'Ace Hood - Bugatti (Official Music Video) ft. Future, Rick Ross'(305초). 챌린지가
+      쓰는 훅 첫 두 줄을 38.5~46.0초로 잡음.
+  local: null
+meaning: 앉은 사람을 화면 밖으로 확 끌어내는 챌린지
+explain: Ace Hood의 2013년 곡 'Bugatti'를 쓰는 놀이로 2025년 7월 미국 틱톡에서 시작됐다. 한 명이 앉아 운전하는 시늉을 하면 후렴에서 다른 한 명이 다리를 잡아채 슈퍼카처럼
+  사라지게 한다. 연인이나 친구끼리 장난칠 때 쓴다.
+meaning_en: A dance challenge to Ace Hood's 'Bugatti' where one person snatches another out of the frame.
+emotion:
+- 낚아채기
+- 장난
+use_when:
+- 얌전히 앉아 있는 친구를 순식간에 끌고 가고 싶을 때
+- 연인과 둘이 장난 영상을 찍을 때
+- 덩치 큰 친구를 끌어 보다가 꿈쩍도 안 할 때
+- 학교 복도에서 둘이 장난치며 영상을 남길 때
+use_when_en:
+- When you want to whisk a sitting friend away in a flash
+- When you shoot a prank clip with your partner
+- When you pull your big friend and they don't budge
+- When two of you goof around in the school hallway
+avoid:
+- 두 사람 없이 혼자 찍어 낚아채기가 안 되는 컷
+- 음악 저작권을 확인하지 않고 공모전·광고에 쓰기
+- 실제 사람을 위험하게 끌어당기는 촬영
+avoid_en:
+- Filming alone, so the 'snatch' can't happen (needs two people)
+- Contest entries or ads (music copyright)
+- Filming that pulls a real person in a dangerous way
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 카메라를 고정하고 후렴이 터지는 순간에 끌어내며, 안 끌려가고 버티는 판을 뒤에 붙인다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-7
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Ace Hood
+  - Future
+  - Rick Ross
+  works:
+  - Ace Hood Bugatti(2013)
+  - TikTok 챌린지(2025-07)
+  situations:
+  - 커플 챌린지
+  - 친구
+  - 화면 밖으로 끌려감
+  - 스포츠카
+  - 운전 시늉
+  - 버티기
+  see:
+  - 두 사람
+  - 춤
+  - 침대
+  topic:
+  - 춤
+  - 틱톡 챌린지
+  - 노래
+  - 영어권 밈
+  from:
+  - 틱톡
+  find:
+  - 화면 밖으로 끌려가기
+  - 낚아채는 춤
+  - 친구를 끌고 가는 챌린지
+  - 자다 깨어나는 영상
+  - 새 차에서 깨어났어
+  - 낚아채는 틱톡
+variants:
+- text: 요즘 고등학생들의 부가티 챌린지
+  note: 루리웹 유머 게시판 글 제목, 학생들이 찍은 챌린지 영상을 올림
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/72603231
+  best: true
+  text_en: High schoolers' Bugatti challenge these days
+  note_en: Ruliweb humor post title sharing students' challenge video
+- text: I Tried the Bugatti Trend… Underwater 🚗🌊
+  note: '유튜브 쇼츠 제목: 물속에서'
+  src: https://www.youtube.com/shorts/TTL-h3khHDk
+  note_en: 'YouTube Shorts title: underwater'
+- text: 'Bugatti Challenge Gone Wrong #granny'
+  note: '유튜브 쇼츠 제목: 할머니와 챌린지'
+  src: https://www.youtube.com/shorts/DqKfkIHIg-Y
+  note_en: 'YouTube Shorts title: challenge with grandma'
+- text: 슈프보러 날아가는 부가티 챌린지
+  note: 디시 갤러리 글 제목, 낚아채여 날아가는 장면에 자기 상황을 붙임
+  src: https://gall.dcinside.com/mgallery/board/view/?id=omgvlive&no=108382
+  text_en: 'Bugatti challenge: flying off to see 슈프'
+  note_en: DC gallery title; own situation put on the snatch scene
+- text: 챠니 부가티 챌린지 시동걸기전에 가버려 ㅋㅋㅋㅋ
+  note: 디시 갤러리 글 제목, 스트리머가 찍은 챌린지 반응
+  src: https://gall.dcinside.com/mini/board/view/?id=soopvirtualstreamer&no=1561187
+  text_en: Chani's 부가티 (Bugatti) challenge — gone before the engine even starts lol
+  note_en: DC Inside board title; reaction to a streamer's challenge

@@ -1,0 +1,131 @@
+id: noepisyeol
+name:
+  ko: 뇌피셜
+  en: Noepisyeol
+aliases:
+- 뇌내 망상
+- 뻥피셜
+- 지인피셜
+- 본인피셜
+- 옷피셜
+- headcanon
+kind: line
+origin:
+  region: kr
+  source: 뇌 + 오피셜
+  year: null
+  who: 커뮤니티
+  line: 뇌피셜
+  look: ''
+  verified: web
+  src: https://namu.wiki/w/%EB%87%8C%ED%94%BC%EC%85%9C
+fetch:
+  query:
+  - 뇌피셜 뜻
+  urls: []
+  local: null
+meaning: 근거 없이 자기 생각을 사실처럼 주장
+explain: '''뇌''와 ''오피셜''을 합친 말로, 공식 근거 없이 자기 생각을 사실처럼 주장하는 것을 뜻한다. 출처 없이 추측을 정설처럼 말하는 사람을 놀릴 때 쓴다.'
+meaning_en: '''Brain-official'' — stating your own guess as fact with no evidence.'
+emotion:
+- 의심
+- 핀잔
+use_when:
+- 근거 없는 주장 장면
+- 근거도 없이 이 영화 결말은 이럴 거라고 단정하는 친구를 볼 때
+- 출처 없이 이번 시험은 쉽게 나온다고 우길 때
+- 자기 생각을 마치 정설처럼 말하는 사람을 만났을 때
+use_when_en:
+- Baseless claims
+- When a friend confidently declares how a movie ends with zero basis
+- When someone insists the exam will be easy without any source
+- When someone states their own guess as established fact
+avoid:
+- 진짜 근거 있는 주장을 비꼬는 용도
+- 근거 없는 주장 장면 없이 낱말만 쓰기
+- 실존 인물의 발언을 이 말로 단정하기
+avoid_en:
+- Using it to be sarcastic about a claim that has real evidence
+- Using only the word with no scene of a baseless claim
+- Flatly labeling a real person's statement with this word
+swap:
+  keep:
+  - 단어
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 근거 없이 단정하는 컷 직후 박에 얹는다. 무음.
+  example:
+    situation: 친구의 시험 범위 추측
+    text: 뇌피셜
+    situation_en: A friend's guess at the exam scope
+    text_en: 뇌피셜 (just a guess, no evidence)
+tts:
+  ok: true
+  read: 그건 / **뇌피셜**~ / 이잖아
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people: []
+  works:
+  - 나무위키(뇌피셜 문제 사례)
+  situations:
+  - 근거 없는 주장
+  - 추측
+  - 썰
+  - 인터넷 토론
+  - 출처 없음
+  - 나무위키
+  - 헛소문
+  topic:
+  - 줄임말·신조어
+  find:
+  - 근거 없는 주장
+  - 내 생각일 뿐
+  - 사실인 척
+  - 공식 아닌 의견
+  - 망상
+  - 추측인데 확신
+  - 출처 없는 말
+  - 오피셜 아님
+variants:
+- text: 469화를 통해 내 뇌피셜이 더더욱 굳건해짐
+  note: 디시 만화 마이너갤 글 제목, 혼자 세운 전개 추측이 맞아 간다며
+  src: https://gall.dcinside.com/mgallery/board/view/?id=irumakun&no=25625
+  best: true
+  text_en: Episode 469 made my 뇌피셜 (own unproven theory) even firmer
+  note_en: DC manga gallery title; own plot guess coming true
+- text: 지인피셜
+  note: 지인의 말을 듣고 주장하는 것(뇌피셜에서 파생)
+  src: https://namu.wiki/w/%EB%87%8C%ED%94%BC%EC%85%9C
+  use: false
+- text: 본인피셜
+  note: 본인이 직접 주장·인증하는 것
+  src: https://namu.wiki/w/%EB%87%8C%ED%94%BC%EC%85%9C
+  use: false
+- text: 뻥피셜
+  note: 공식 발표인데 거짓인 경우
+  src: https://namu.wiki/w/%EB%87%8C%ED%94%BC%EC%85%9C
+  use: false
+- text: 옷피셜
+  note: '유럽 축구 이적 시장 용어: 입단 완료 후 등번호 유니폼을 들고 인증샷을 찍은 것'
+  src: https://namu.wiki/w/%EB%87%8C%ED%94%BC%EC%85%9C
+  use: false
+- text: 2027 자연계 학교별 유형 예상 (뇌피셜) - 한양대
+  note: 디시 입시 마이너갤 글 제목, 근거 없는 개인 예상이라는 표시로
+  src: https://gall.dcinside.com/mgallery/board/view/?id=jeongbyeongkwon&no=1004055
+  text_en: 2027 predicted exam types by school, science track (뇌피셜, just my guess) - Hanyang Univ.
+  note_en: DC admissions gallery title; flags a baseless guess

@@ -1,0 +1,114 @@
+id: let-it-go
+name:
+  ko: 렛잇고
+  en: Let It Go (Frozen)
+aliases:
+- Let It Go
+- 다 잊어
+kind: sound
+origin:
+  region: global
+  source: 이디나 멘젤 — 〈Let It Go〉 (영화 〈겨울왕국〉, 2013)
+  year: 2013
+  who: 엘사(이디나 멘젤 분)
+  line: Let it go
+  look: 눈보라 치는 산 위에서 엘사가 망토를 벗어던지고 얼음 마법으로 눈송이를 빚는 장면
+  verified: checked
+  src: https://namu.wiki/w/Let%20It%20Go(%EA%B2%A8%EC%9A%B8%EC%99%95%EA%B5%AD)
+  src2: https://knowyourmeme.com/memes/let-it-go
+fetch:
+  query:
+  - 겨울왕국 렛잇고
+  - Frozen Let It Go official
+  urls:
+  - url: https://www.youtube.com/watch?v=moSFlvxnbgk
+    start: '0:59.8'
+    end: '1:03.0'
+    note: Walt Disney Animation Studios — 엘사가 손바닥에 눈송이를 만들며 후렴을 부르는 장면
+  local: null
+meaning: 억눌린 상황을 털어내고 다 내려놓을 때 트는 해방의 노래
+explain: 2013년 디즈니 영화 〈겨울왕국〉의 주제가로, 로버트 로페즈·크리스틴 앤더슨-로페즈가 만들고 이디나 멘젤이 엘사 역으로 불렀다. 얼음 능력을 숨기던 엘사가 왕국을 떠나 자신을 드러내며
+  부르는 곡이다. 유튜브 공개 뒤 커버와 패러디가 잇따랐고, 스트레스나 계획을 포기하고 다 내려놓는 장면에 붙일 때 쓴다.
+meaning_en: Elsa's power ballad from Disney's Frozen (2013), used whenever someone finally gives up stressing and
+  lets everything go.
+emotion:
+- 해방감
+- 포기
+- 후련함
+- 과장
+use_when:
+- 시험 전날 밤까지 공부하다가 새벽 3시에 책을 덮고 누울 때
+- 다이어트 3일 차에 결국 야식을 주문 버튼 누를 때
+- 정리하던 책상이 더 어지러워져서 그냥 문 닫고 나올 때
+- 연락을 기다리다 지쳐 알림을 끄고 폰을 엎어 둘 때
+- 월말 보고서를 다 고치다 원본 파일이 더 낫다고 느낄 때
+use_when_en:
+- Closing the textbook at 3 a.m. the night before an exam
+- Giving in and ordering late-night delivery on day three of a diet
+- Closing the door on a room that got messier while cleaning
+- Turning off notifications and flipping your phone face down after waiting for a text
+- Realizing the first draft of your report was better after editing it for hours
+avoid:
+- 진지한 추모·사과 영상
+- 상업 광고·유료 콘텐츠에 음원을 허락 없이 넣기
+avoid_en:
+- Serious memorials or apology videos
+- Putting the copyrighted song in commercial ads without a license
+swap:
+  keep:
+  - 후렴의 시원하게 뻗는 고음
+  - 손짓과 함께 터지는 해방감
+  change:
+  - 내려놓는 대상과 앞선 고민 상황
+edit:
+  layout: audio_only
+  sec: 3.0
+  audio: original
+  note: 후렴 3초만 짧게 깔고 바로 정적으로 끊어 주면 포기하는 웃음이 산다. 저작권 문제로 짧은 패러디 자막만 쓰기도 한다.
+  example:
+    situation: 전공 시험 3시간 전, 벼락치기를 접고 베개를 베며
+    text: 렛잇고…
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2013-12
+risk:
+  level: high
+  note: 디즈니 영화 장면과 음원 저작권이 엄격해 영상에 그대로 쓰면 수익 창출이나 게시가 제한될 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이디나 멘젤
+  - 엘사
+  works:
+  - 겨울왕국
+  situations:
+  - 포기
+  - 해탈
+  - 스트레스
+  - 해방감
+  see:
+  - 눈보라
+  - 파란 드레스
+  - 얼음 마법
+  - 금발 여성
+  topic:
+  - 노래
+  - 애니·만화
+  - 영화
+  - 영어권 밈
+  from:
+  - 겨울왕국
+  find:
+  - 겨울왕국 엘사 노래
+  - 다 내려놓을 때 브금
+  - 눈산에서 부르는 노래
+  - 다 잊어버리는 짤

@@ -1,0 +1,112 @@
+id: pengsoo
+name:
+  ko: 펭수
+  en: Pengsoo (giant EBS trainee penguin)
+aliases:
+- 자이언트 펭수
+kind: image
+origin:
+  region: kr
+  source: EBS 〈자이언트 펭TV〉
+  year: 2019
+  who: 펭수
+  line: 펭-하!
+  look: 커다란 황제펭귄 인형탈 캐릭터의 무표정한 정면·클로즈업 사진이나 인사 짤.
+  verified: web
+  src: https://namu.wiki/w/%ED%8E%AD%EC%88%98
+  src2: https://enews.imbc.com/News/RetrieveNewsInfo/268598
+fetch:
+  query:
+  - 펭수
+  - 펭수 펭하
+  - 자이언트 펭TV
+  urls: []
+  local: null
+meaning: 할 말 다 하는 거대 EBS 연습생 펭귄 캐릭터
+explain: 2019년 EBS 〈자이언트 펭TV〉에 등장한 10살 남극 출신 펭귄 캐릭터다. 선배 뽀로로를 견제하고 EBS 사장 이름을 직함 없이 부르는 거침없는 입담으로 어른들까지 사로잡았다. 윗사람
+  눈치 보지 않는 속 시원한 한마디나 덤덤한 리액션이 필요할 때 쓴다.
+meaning_en: A giant 10-year-old penguin mascot launched by EBS in 2019, loved by adults for boldly calling the EBS
+  president by name and delivering blunt, relatable reactions.
+emotion:
+- 사이다
+- 당당함
+- 귀여움
+- 공감
+use_when:
+- 회사 단톡방에서 눈치 안 보고 칼퇴 선언을 하고 싶을 때
+- 늦잠 자고 일어나 덤덤하게 인사할 때
+- 친구의 뻔한 변명에 무표정으로 '눈치 챙겨' 같은 반응을 보낼 때
+- 선배나 상사 앞에서도 기죽지 않고 솔직한 의견을 내고 싶을 때
+- 기분이 별로인데 억지 웃음을 짓기 싫은 월요일 아침
+use_when_en:
+- When announcing you're clocking out on time in the office group chat
+- When casually saying hi after oversleeping past noon
+- When sending a deadpan reaction to a friend's obvious excuse
+- When speaking honestly without shrinking in front of seniors or bosses
+- On a Monday morning when you refuse to fake a cheerful smile
+avoid:
+- 공식 굿즈·브랜드 모델처럼 오인될 수 있는 상업 이미지
+- 캐릭터를 정치적 주장이나 특정 집단 비하에 끌어다 쓰기
+avoid_en:
+- Commercial visuals implying official endorsement or merch
+- Using the character for partisan politics or mocking groups
+swap:
+  keep:
+  - '''펭하'' 인사말이나 덤덤한 펭귄 리액션 톤'
+  change:
+  - 인사하거나 받아치는 상황
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 캡처 짤을 그대로 쓰기 어려우면 인사말 자막과 짧은 컷 전환만으로 가볍게 재치 있게 살린다.
+  example:
+    situation: 점심시간 1분 전 팀 채팅에 남길 때
+    text: 펭-하! 밥 먹으러 갑니다
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2019-09
+risk:
+  level: high
+  note: EBS 방송 캐릭터라 캡처 짤이나 인형탈 이미지를 상업 영상에 그대로 쓰면 저작권·상표권 문제가 생길 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 펭수
+  works:
+  - 자이언트 펭TV
+  situations:
+  - 인사
+  - 사이다
+  - 직장 공감
+  - 당당함
+  - 무표정
+  see:
+  - 거대 펭귄
+  - 노란 부리
+  - 인형탈
+  - 헤드셋
+  topic:
+  - 유튜버·스트리머
+  - 예능
+  - 캐릭터
+  - 회사
+  - 표정 짤
+  from:
+  - 자이언트 펭TV
+  - EBS
+  find:
+  - 거대 펭귄 캐릭터
+  - EBS 연습생 펭귄
+  - 사장 이름 부르는 펭귄
+  - 남극에서 온 유튜버
+  - 펭귄 이모티콘 짤

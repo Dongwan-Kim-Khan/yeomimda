@@ -1,0 +1,125 @@
+id: dinosaur-sized-heart
+name:
+  ko: 널 좋아하는 마음이 커졌어 막 공룡만 해
+  en: null
+aliases:
+- 막 공룡만 해
+- 공룡만 해
+kind: line
+origin:
+  region: kr
+  source: 해외 밈 번역 인스타 릴스 @review_roe(2025)
+  year: 2025
+  who: null
+  line: 널 좋아하는 마음이 커졌어 막 공룡만 해
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%ec%95%8c-%ec%88%98-%ec%9e%88%eb%8f%84%eb%a1%9d-%ea%b8%b0%eb%8f%84%ed%95%b4-%eb%93%9c%eb%a6%b4%ea%b2%8c%ec%9a%94-2026%eb%85%84-3/
+fetch:
+  query:
+  - 막 공룡만 해 밈
+  urls:
+  - url: https://www.instagram.com/reels/DIRRhGryrWX/
+    start: null
+    end: null
+    note: 해외 밈을 번역해 올린 2025년 릴스에서 나온 문구 밈이라 장면 시각은 없음. 이 릴스가 그 원본인지는 확인하지 못함.
+  local: null
+meaning: 좋아하는 마음이 크다는 걸 공룡 크기에 빗댐.
+explain: '''널 좋아하는 마음이 커졌어 막 공룡만 해''라는 말로, 좋아하는 마음의 크기를 공룡에 빗댔다. 해외 밈을 번역하는 인스타 릴스에서 퍼졌고, 좋아하는 대상을 소개할 때 쓴다.'
+meaning_en: '''My feelings for you grew — they''re as big as a dinosaur'' — comparing big affection to dinosaur
+  size.'
+emotion:
+- 애정
+- 귀여움
+use_when:
+- 좋아하는 대상 소개 자막
+- 새로 입양한 고양이 사진을 친구에게 자랑하며 애정을 표현할 때
+- 최애 가수 무대를 보며 마음이 벅차오를 때
+- 짝사랑하는 마음이 날마다 커져 가는 걸 느낄 때
+use_when_en:
+- Captions introducing someone or something you love
+- Showing a friend photos of your new cat and gushing
+- When your heart swells watching your favorite singer perform
+- When you feel your crush growing bigger every day
+avoid:
+- 진짜 고백 상대를 놀리는 용도
+- 마음 크기 비유 없이 공룡만 말하기
+avoid_en:
+- Teasing someone you are really confessing to
+- Mentioning only the dinosaur without the 'size of my feelings' comparison
+swap:
+  keep:
+  - 마음 크기 비유 구조
+  change:
+  - 공룡 자리 낱말
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 좋아하는 대상을 소개하는 컷에 마음 크기 비유 문구를 박에 맞춰 띄운다. 소리 없음.
+  example:
+    situation: 치킨을 보며
+    text: 널 좋아하는 마음이 커졌어 막 중앙도서관만 해
+    situation_en: Looking at fried chicken
+    text_en: My feelings for you grew — as big as the main library
+tts:
+  ok: true
+  read: 널 좋아하는 마음이 / 커졌어 / 막 **공룡만** 해~
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-03
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - '@review_roe 해외 밈 번역 릴스'
+  situations:
+  - 좋아함
+  - 애정 표현
+  - 고백
+  - 팬심
+  - 귀여움
+  - 덕질
+  see:
+  - 공룡
+  topic:
+  - 연애
+  - 말투·대사
+  - 인터넷 문화
+  find:
+  - 좋아하는 마음 크기
+  - 마음이 엄청 커
+  - 공룡만큼 커
+  - 짝사랑 표현
+  - 사랑 고백 멘트
+  - 번역한 해외 밈
+  - 귀여운 고백
+  - 크기로 비유한 사랑
+variants:
+- text: 널 좋아하는 맘이 커졌어 진짜 막 지구만 해
+  note: 더 큰 걸로 바꾼 변형(#막지구만해)
+  src: https://maily.so/trendaword/posts/2nznqqvezp5
+  best: true
+  text_en: My feelings for you grew — seriously, they're as big as the Earth
+  note_en: Variant with something bigger
+- text: 브라키오사우르스만큼? / 아르젠티노사우루스만큼
+  note: '고구마팜 3월 밈 모음: X에서 이 문장에 구체적인 공룡 종류로 되묻고 답하는 식으로 이어짐'
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%ec%95%8c-%ec%88%98-%ec%9e%88%eb%8f%84%eb%a1%9d-%ea%b8%b0%eb%8f%84%ed%95%b4-%eb%93%9c%eb%a6%b4%ea%b2%8c%ec%9a%94-2026%eb%85%84-3/
+  text_en: As big as a Brachiosaurus? / As big as an Argentinosaurus
+  note_en: 'Goguma Farm March roundup: X replies naming dinosaurs'
+- text: '''공룡'' 자리에 큰 물체나 좋아하는 대상 이름을 넣는 변형'
+  note: 투썸플레이스가 자기네 로얄 밀크티 쉐이크로 바꿔 올린 것
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%ec%95%8c-%ec%88%98-%ec%9e%88%eb%8f%84%eb%a1%9d-%ea%b8%b0%eb%8f%84%ed%95%b4-%eb%93%9c%eb%a6%b4%ea%b2%8c%ec%9a%94-2026%eb%85%84-3/
+  use: false
+- text: 널 좋아하는 맘이 커졌어 진짜 막 티라노만 해
+  note: '트렌드 뉴스레터가 모은 변형: 공룡 자리에 티라노'
+  src: https://maily.so/trendaword/posts/2nznqqvezp5
+  text_en: My feelings for you got bigger, like, really as big as a T. rex
+  note_en: 'Variant from a trend newsletter: T. rex instead of dinosaur'

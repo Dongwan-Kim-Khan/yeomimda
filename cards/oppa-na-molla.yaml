@@ -1,0 +1,122 @@
+id: oppa-na-molla
+name:
+  ko: 오빠, 나 몰라?
+  en: Oppa, don't you know me?
+aliases:
+- 오빠 저 몰라요
+- 오빠 나 몰라
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC) 깜짝카메라 등
+  year: null
+  who: 맹승지
+  line: 오빠, 나 몰라?
+  look: 맹승지가 귀신 등 역할로 살갑게 접근
+  verified: checked
+  src: https://namu.wiki/w/%EC%98%A4%EB%B9%A0%2C%20%EB%82%98%20%EB%AA%B0%EB%9D%BC%3F
+fetch:
+  query:
+  - 무한도전 맹승지 오빠 나 몰라
+  urls:
+  - url: https://www.youtube.com/watch?v=KWmp9yroYEc
+    start: '0:07.5'
+    end: '0:15.0'
+    note: 'MBCentertainment(공식) — 무한도전 여름 예능 캠프(2) #28(2013-08-10). 귀신 분장 맹승지가 "오빠 나 몰라? 나 몰라?"라고 말하며 지난주 게스트 떡밥("나
+      몰라?")과 이어지는 장면(자막+)'
+  local: null
+meaning: 오버스럽게 친한 척하는 말
+explain: 〈무한도전〉 깜짝카메라 등에서 맹승지가 살갑게 접근하며 한 대사. 별로 안 친한 사람이 갑자기 아는 척하며 친한 척 다가올 때 쓴다.
+meaning_en: '''Oppa, don''t you know me?'' — acting overly familiar with someone.'
+emotion:
+- 친근
+- 당황
+use_when:
+- 갑자기 친한 척 다가오는 장면
+- 별로 안 친한 사람이 갑자기 아는 척 다가올 때
+- 동창회에서 이름도 기억 안 나는 사람이 반갑게 부를 때
+- 길에서 모르는 사람이 오래된 친구처럼 말을 걸 때
+use_when_en:
+- Someone suddenly acting all friendly
+- When someone you barely know suddenly acts all friendly
+- When a name-forgotten acquaintance greets you warmly at a reunion
+- When a stranger on the street talks to you like an old friend
+avoid:
+- 진짜 스토킹·집착 상황을 가볍게 쓰기
+- MBC 방송 원본을 그대로 쓰기(저작권)
+- 갑자기 친한 척하는 맥락 없이 쓰기
+avoid_en:
+- Treating real stalking or obsession lightly
+- Using the original MBC broadcast as is (copyright)
+- Using it without a context of suddenly acting close
+swap:
+  keep:
+  - 대사
+  change:
+  - 없음
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 갑자기 친한 척 다가오는 컷에 대사를 원음 또는 자막으로 짧게. 박 첫머리에.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: MBC 방송 영상과 자막에는 저작권이 있어요. 문구만 쓰면 괜찮아요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 맹승지
+  - 유재석
+  - 박명수
+  - 정형돈
+  - 빡빡이
+  works:
+  - 무한도전 깜짝카메라(귀신 분장)
+  - 무한도전 여름예능캠프 편
+  - 돈가방을 갖고 튀어라2 100빡빡이의 습격 편(코드명)
+  - 진짜 사나이(리얼입대 프로젝트, 이후 이미지 하락)
+  situations:
+  - 갑자기 친한 척
+  - 귀신 분장
+  - 깜짝 카메라
+  - 과한 친화력
+  - 공포
+  see:
+  - 여자
+  - 귀신
+  - 분장
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 친한 척 접근
+  - 귀신 분장
+  - 깜짝카메라
+  - 나 모르냐고 묻는 여자
+  - 오버하는 리액션
+  - 살갑게 다가옴
+  - 낯선 여자
+  - 애교 부리며 접근
+variants:
+- text: 오빠, 저 몰라요?
+  note: 귀신 분장 맹승지가 쓰러진 유재석을 부축하며 다시 건넨 말
+  src: https://namu.wiki/w/%EC%98%A4%EB%B9%A0%2C%20%EB%82%98%20%EB%AA%B0%EB%9D%BC%3F
+  use: false
+- text: 오빠, 나 몰라? (돈가방 열쇠 코드명)
+  note: 돈가방을 갖고 튀어라2에서 제작진이 문자로 알려준 코드명
+  src: https://namu.wiki/w/%EC%98%A4%EB%B9%A0%2C%20%EB%82%98%20%EB%AA%B0%EB%9D%BC%3F
+  use: false

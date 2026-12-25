@@ -1,0 +1,135 @@
+id: ohaasa
+name:
+  ko: 오하아사 순위
+  en: Ohaasa horoscope ranking
+aliases:
+- 오하아사
+- 오하아사 1위
+- 오하아사 꼴등
+- 팀 해물탕
+kind: format
+origin:
+  region: kr
+  source: 일본 아침 방송 '오하요 아사히데스'의 별자리 운세 코너를 번역해 올리는 X 계정들
+  year: 2025
+  who: X 오하아사 번역 계정(팔로워 30만 넘김)
+  line: 오늘 오하아사 꼴등인 듯 / 오하아사는 과학이다
+  look: null
+  verified: web
+  src: https://maily.so/trendaword/posts/32z8w874zn4
+  src2: https://letter.wepick.kr/post/23385
+fetch:
+  query:
+  - 오하아사 뜻
+  - 오하아사 순위 번역
+  - 오하요 아사히데스 별자리
+  urls: []
+  local: null
+meaning: 아침마다 확인하는 별자리 운세 순위
+explain: 일본 아침 방송 '오하요 아사히데스'의 별자리 운세를 X에서 번역해 올리면서 2025년에 유행했다. 열두 별자리의 순위와 행운 아이템을 보며 하루를 점친다. 일이 풀리거나 꼬인 까닭을
+  순위 탓으로 돌릴 때 쓴다.
+meaning_en: The daily zodiac ranking from a Japanese morning show that people follow for luck
+emotion:
+- 운세
+- 일상
+- 과몰입
+use_when:
+- 버스를 눈앞에서 놓치고 오늘 순위를 찾아볼 때
+- 찍은 문제가 다 맞아 1위라서 그렇다고 할 때
+- 12위인 날 발표를 미루고 싶어질 때
+- 행운 아이템이라며 안 매던 손수건을 챙길 때
+use_when_en:
+- When you miss the bus and check today's ranking
+- When your guesses are all right and you credit first place
+- When you're ranked 12th and want to postpone your presentation
+- When you pack a handkerchief because it's your lucky item
+avoid:
+- 운세 결과를 실제 판단 근거처럼 쓰기
+avoid_en:
+- Using fortune results as a basis for real decisions
+swap:
+  keep:
+  - 1~12위 순위표 형식
+  - 행운의 아이템/미션 칸
+  change:
+  - 별자리 칸에 시청자·팬덤·브랜드 이름
+  - '행운 미션(예: 숨쉬기)'
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 일이 꼬이는 컷을 보여 준 뒤 직접 만든 순위표를 띄우고, 내 별자리가 12위인 줄을 확대한다.
+  example:
+    situation: 오늘 오하아사 11위
+    text: 버스 놓침
+    situation_en: 'Today''s 오하아사: 11th place'
+    text_en: missed the bus
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2025-07
+risk:
+  level: mid
+  note: 방송 화면과 번역 계정 캡처는 원본 저작물이에요. 순위표는 직접 만들어 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이영지(버블에서 변주)
+  - 라이즈 원빈(오하아사 중독 언급)
+  works:
+  - 오하요 아사히데스(일본 아침 방송, 1979~)
+  situations:
+  - 운세
+  - 아침
+  - 순위
+  - 행운
+  - 일진
+  - 별자리
+  - 루틴
+  see:
+  - 별자리
+  topic:
+  - 줄임말·신조어
+  from:
+  - 오하요 아사히데스
+  find:
+  - 별자리 운세
+  - 오늘의 운세
+  - 12별자리 순위
+  - 행운의 아이템
+  - 아침 운세
+  - 운세 꼴등
+  - 1위 별자리
+  - 일본 아침 방송 운세
+variants:
+- text: 오하아사 1위는 실존한다!!!!
+  note: 디시 아이돌 갤러리 글 제목
+  src: https://gall.dcinside.com/mgallery/board/view/?id=cutiestreet&no=255139
+  best: true
+  text_en: 오하아사 (morning horoscope ranking) 1st place really exists!!!!
+  note_en: DC Inside idol board post title
+- text: 팀 해물탕(전갈·물고기·게자리)
+  note: '뉴스레터 트렌드어워드 422호: 순위가 붙어 다니는 별자리 묶음 별칭'
+  src: https://maily.so/trendaword/posts/32z8w874zn4
+  use: false
+- text: 1위 별자리 자리에 '이 글을 본 모두'
+  note: 고구마팜 2025-08
+  src: https://gogumafarm.kr/%ea%b0%88%ed%85%8c%ec%95%bc-%ea%b0%88%ed%85%8c%ec%95%bc-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%eb%b3%b4%eb%9f%ac-%ea%b0%88%ed%85%8c%ec%95%bc-2025%eb%85%84-8%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+  use: false
+- text: 박지훈때문에 오하아사 믿기로 함
+  note: 디시 드라마 갤러리 글 제목, 운세가 들어맞자
+  src: https://gall.dcinside.com/board/view/?id=drama_new3&no=25129345
+  text_en: I've decided to believe in 오하아사 (the morning horoscope ranking) because of Park Ji-hoon
+  note_en: DC drama gallery title, after the fortune came true
+- text: 헉 나도 어제 오하아사 1등이었는데 이거 완전 운명이쟈나ㅏㅏ
+  note: 디시 아이돌 갤러리 글 제목
+  src: https://gall.dcinside.com/mgallery/board/view/?id=fromis&no=3129111
+  text_en: 'Whoa, I was #1 in 오하아사 (the morning horoscope ranking) yesterday too, this is totally fate'
+  note_en: DC idol gallery post title

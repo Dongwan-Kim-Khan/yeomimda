@@ -1,0 +1,116 @@
+id: jjambap-vibe
+name:
+  ko: 짬에서 나오는 바이브
+  en: Vibe that comes from experience
+aliases:
+- 짬바
+- 원썬 짬에서 나오는 바이브
+kind: scene
+origin:
+  region: kr
+  source: Mnet 〈쇼미더머니 5〉 2차 예선 (2016)
+  year: 2016
+  who: 원썬
+  line: 짬에서 나오는 바이브
+  look: NY 모자를 쓴 래퍼 원썬이 '짬에서 나오는 바이브가 있을 거예요'라고 말하는 방송 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%A7%AC%EC%97%90%EC%84%9C%20%EB%82%98%EC%98%A4%EB%8A%94%20%EB%B0%94%EC%9D%B4%EB%B8%8C
+  src2: https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0500&key=20170910.99099004017
+fetch:
+  query:
+  - 원썬 짬에서 나오는 바이브
+  - 쇼미더머니5 원썬 2차예선
+  urls:
+  - url: https://www.youtube.com/watch?v=NOhDdZMQumg
+    start: '0:57.8'
+    end: '1:01.0'
+    note: Mnet TV — 쇼미더머니 6 1회 중 시즌 5 '짬에서 나오는 바이브가 있을 거예요' 회상 장면
+  local: null
+meaning: 오랜 경력과 내공에서 자연스럽게 묻어나는 여유나 솜씨
+explain: 2016년 Mnet 〈쇼미더머니 5〉 2차 예선에서 래퍼 원썬이 "PASS하면 ALL PASS예요. 왜냐면은 짬에서 나오는 그.. Vibe가 있을 거예요"라고 말한 데서 나왔다. 이후
+  연차가 쌓인 사람의 여유나 허세 섞인 자신감을 장난스럽게 치켜세울 때 쓴다.
+meaning_en: Born from veteran rapper Onesun's confident 2016 Show Me the Money 5 line, used playfully to hype experience-earned
+  poise or cheeky bravado.
+emotion:
+- 자신감
+- 여유
+- 허세
+- 유쾌
+use_when:
+- 카페 알바 3년 차가 눈 감고도 주문을 착착 쳐낼 때
+- 대학교 복학생 선배가 시험 족보를 꺼내 들며 여유롭게 웃을 때
+- 회사 경력직 동료가 막힌 보고서를 5분 만에 깔끔하게 정리해 줄 때
+- 자취 5년 차가 냉장고 자투리 재료로 그럴듯한 요리를 뚝딱 만들 때
+- 오래 한 게임에서 고인물처럼 침착하게 한 판을 뒤집었을 때
+use_when_en:
+- When a three-year cafe veteran nails complex drink orders without breaking a sweat
+- When a returning senior casually pulls out past exams with a confident grin
+- When a seasoned coworker fixes a stuck report in five minutes flat
+- When someone living alone for five years whips up a great meal from random leftovers
+- When a longtime gamer calmly clutches a match like a true veteran
+avoid:
+- 실력이나 결과를 깎아내리려는 악의적 조롱
+- 방송 화면이나 광고 패러디 영상을 상업 홍보에 무단 사용하기
+avoid_en:
+- Mean-spirited mockery aimed at tearing down someone's work
+- Unauthorized commercial use of the TV clip
+swap:
+  keep:
+  - '''짬에서 나오는'' + ''바이브'' 말투'
+  change:
+  - 경력을 뽐내는 분야나 상황
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: 능숙하게 처리하는 컷 뒤에 여유로운 표정과 자막을 2~3초 붙인다.
+  example:
+    situation: 3년째 같은 카페에서 일하는 친구가 샷 내리며 웃을 때
+    text: 역시 짬에서 나오는 바이브가 있네
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 방송 장면이라 원본 클립의 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 원썬
+  works:
+  - 쇼미더머니 5
+  - 쇼미더머니 6
+  situations:
+  - 경력직 포스
+  - 여유
+  - 허세
+  - 연차
+  see:
+  - 래퍼
+  - 무대
+  - 인터뷰
+  topic:
+  - 예능
+  - 말투·대사
+  - 노래
+  - 회사
+  from:
+  - 쇼미더머니 5
+  find:
+  - 쇼미더머니 원썬 명대사
+  - 경력에서 나오는 여유 밈
+  - 1일 1원썬
+  - 짬바 뜻
+variants:
+- text: 아리따움이 세일하면 올 세일이에요. 왜냐하면 짬에서 나오는 바이브가 있을거에요.
+  note: 2017년 원썬이 직접 출연한 아리따움 광고에서 자신의 대사를 패러디한 문구
+  src: https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0500&key=20170910.99099004017
+  text_en: When Aritaum has a sale, it's an all-sale. Because there's a vibe that comes from experience.
+  note_en: Onesun's self-parody line in a 2017 Aritaum commercial

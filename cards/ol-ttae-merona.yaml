@@ -1,0 +1,120 @@
+id: ol-ttae-merona
+name:
+  ko: 올 때 메로나
+  en: Grab a Melona on your way back
+aliases:
+- 올때메로나
+- 올 때 OO
+kind: line
+origin:
+  region: kr
+  source: 다음 카페 게시글(2006년 이전)·웹툰 〈마음의 소리〉 확산
+  year: 2006
+  who: 커뮤니티 이용자
+  line: 올 때 메로나
+  look: 별도 고정 이미지 없이 메신저나 댓글에 짧게 적는 한 줄 부탁 문구
+  verified: web
+  src: https://namu.wiki/w/%EB%A9%94%EB%A1%9C%EB%82%98
+  src2: https://www.ntoday.co.kr/news/articleView.html?idxno=92028
+fetch:
+  query:
+  - 올 때 메로나 유래
+  - 올 때 메로나 빙그레
+  urls: []
+  local: null
+meaning: 돌아오는 길에 간식이나 소소한 걸 사 오라는 부탁
+explain: 동생이나 언니에게 보내려던 문자를 택배 기사에게 잘못 보냈는데 기사가 정말 메로나를 사 왔다는 커뮤니티 일화에서 퍼졌다. 웹툰 〈마음의 소리〉 등을 거치며 더 유명해졌다. 외출하는 가족이나
+  친구에게 들어오는 길에 간식 좀 사 달라고 가볍게 던질 때 쓴다.
+meaning_en: A playful phrase asking someone to pick up a snack on their way back, born from a viral misdirected
+  text message story.
+emotion:
+- 친근함
+- 유쾌함
+- 장난
+use_when:
+- 룸메이트가 편의점에 나간다고 할 때 간식을 부탁할 때
+- 연인이 잠깐 집 근처에 나갔다가 들어온다고 연락했을 때
+- 알바 교대하러 오는 동료에게 마실 걸 슬쩍 요청할 때
+- 친구 단체 채팅방에서 늦게 오는 사람에게 장난스럽게 말할 때
+- 가족이 장을 보러 나가는 길에 아이스크림을 떠올리게 할 때
+use_when_en:
+- Asking a roommate heading to a convenience store to grab a snack
+- Texting a partner who stepped out nearby before coming back
+- Playfully asking a coworker coming for the next shift to bring a drink
+- Teasing a friend running late in a group chat
+- Reminding family going grocery shopping to pick up ice cream
+avoid:
+- 처음 만나는 거래처나 직장 상사에게 업무 연락할 때
+- 무거운 사과나 긴급한 사고 소식을 주고받는 대화
+avoid_en:
+- Work messages to a new client or senior manager
+- Serious apologies or urgent emergency updates
+swap:
+  keep:
+  - '''올 때 + 물건 이름''의 짧은 부탁 말투'
+  change:
+  - 메로나 자리에 원하는 간식·물건 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 메신저 말풍선이나 짧은 자막 팝업으로 1초쯤 띄우면 깔끔하다. 뒤의 '메로나'만 상황에 맞는 메뉴로 바꿔도 좋다.
+  example:
+    situation: 같이 사는 친구가 편의점 다녀오겠다고 톡 보냈을 때
+    text: 올 때 메로나
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2006
+risk:
+  level: low
+  note: 일상에서 흔히 쓰이는 말이라 저작권 걱정은 거의 없어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 조석
+  works:
+  - 마음의 소리
+  situations:
+  - 부탁
+  - 간식
+  - 귀가
+  - 장난
+  - 메신저
+  see:
+  - 텍스트 한 줄
+  - 메로나 아이스크림
+  topic:
+  - 말투·대사
+  from:
+  - 다음 카페
+  - 마음의 소리
+  find:
+  - 들어올 때 아이스크림 사 오라는 말
+  - 택배 기사 메로나 문자
+  - 편의점 심부름 밈
+  - 올 때 새우깡 원조
+variants:
+- text: 올 때 새우깡
+  note: 메로나 자리에 다른 과자를 넣은 말
+  src: https://namu.wiki/w/%EB%A9%94%EB%A1%9C%EB%82%98
+  text_en: Grab Saeukkang on your way back
+  note_en: Swaps the ice cream for another snack.
+- text: All that Melona
+  note: 빙그레가 마케팅에 등록·출시한 말장난 표기
+  src: https://www.ntoday.co.kr/news/articleView.html?idxno=92028
+  text_en: All that Melona
+  note_en: Binggrae's punny marketing slogan referencing the meme
+- text: 옹떼 메로나 부르쟝
+  note: 빙그레 세계관 메로나 의인화 캐릭터 이름
+  src: https://www.fnnews.com/news/202209071807559636
+  text_en: Ongtte Melona Bourjean
+  note_en: Character name from Binggrae's official mascot universe

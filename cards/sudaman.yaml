@@ -1,0 +1,107 @@
+id: sudaman
+name:
+  ko: 도와줘요 수다맨
+  en: Help me, Sudaman! (Gag Concert)
+aliases:
+- 수다맨
+- 강성범 수다맨
+kind: scene
+origin:
+  region: kr
+  source: KBS 개그콘서트 〈수다맨〉
+  year: 2001
+  who: 수다맨(강성범 분)·김지혜
+  line: 도와줘요 수다맨~!
+  look: 입술 무늬가 그려진 슈퍼맨 복장과 빨간 망토 차림의 강성범이 무대로 뛰어드는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%88%98%EB%8B%A4%EB%A7%A8
+  src2: https://www.youtube.com/watch?v=0eJ39ZBADeI
+fetch:
+  query:
+  - 개그콘서트 수다맨 도와줘요
+  - 강성범 수다맨 78회
+  urls:
+  - url: https://www.youtube.com/watch?v=0eJ39ZBADeI
+    start: '0:56.5'
+    end: '1:02.0'
+    note: 'KBS COMEDY: 크큭티비 — 78회 첫 방송에서 수다맨 강성범이 망토를 휘날리며 등장하는 장면'
+  local: null
+meaning: 곤란한 순간에 부르면 엄청난 속도로 상식을 읊어 주는 캐릭터
+explain: 2001년 4월부터 2002년 9월까지 방영한 KBS 〈개그콘서트〉 코너다. 고민이 생긴 사람이 부르면 강성범이 입술 무늬 슈퍼맨 복장으로 나타나 지하철 노선 같은 정보를 숨 쉴 틈 없이
+  읊었다. 긴 설명이나 정보가 급하게 필요해 도움을 청할 때 쓴다.
+meaning_en: Classic Gag Concert hero (2001–2002) played by Kang Seong-beom, who flies in wearing a red cape and
+  lip-logo suit to rapid-fire encyclopedic trivia.
+emotion:
+- 다급함
+- 속사포
+- 추억
+use_when:
+- 복잡한 규칙이나 길찾기를 한 번에 빠르게 정리해서 들려줄 때
+- 친구에게 모르는 정보를 급하게 물어보며 SOS를 칠 때
+- 영상에서 빠른 배속 설명 타임이 시작되기 직전 예고 컷으로
+- 과제나 시험 직전 암기할 게 산더미처럼 쏟아지는 상황
+use_when_en:
+- Rapid-firing complicated rules or directions all at once
+- Calling a knowledgeable friend for an urgent SOS
+- Cueing a fast-paced explainer segment in a video
+- Cramming a mountain of trivia right before an exam
+avoid:
+- 실제 응급 상황이나 긴급 신고가 필요한 장면
+- 방송 영상을 광고·유료 콘텐츠에 허락 없이 쓰기
+avoid_en:
+- Real medical or safety emergencies
+- Using the broadcast clip in ads or paid content without permission
+swap:
+  keep:
+  - 도움을 청하는 외침
+  - 속사포 설명 등장
+  change:
+  - 도움이 필요한 곤란한 상황
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 도움 요청 직후 5초 등장 컷을 붙이고 바로 배속 설명 자막으로 넘긴다.
+  example:
+    situation: 전공 과제 설명을 10초 만에 속성으로 해 달라고 친구를 부를 때
+    text: 도와줘요 수다맨~!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 지상파 방송 장면이라 저작권은 KBS에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 강성범
+  - 김지혜
+  works:
+  - 개그콘서트
+  situations:
+  - 도움요청
+  - 설명
+  - 정보
+  - 추억
+  see:
+  - 빨간 망토
+  - 파란 슈트
+  - 입술 마크
+  topic:
+  - 코미디
+  - 말투·대사
+  from:
+  - 개그콘서트
+  - 수다맨
+  find:
+  - 속사포 지하철 노선 개그맨
+  - 입술 슈퍼맨 복장
+  - 누가 좀 도와줘요 개콘
+  - 강성범 빨간 망토

@@ -1,0 +1,139 @@
+id: i-made-this
+name:
+  ko: 내가 만들었어 (I Made This)
+  en: I Made This
+aliases:
+- You Made This? I Made This
+- 네가 만들었어? 내가 만들었어
+- Nedroid I Made This
+kind: image
+origin:
+  region: global
+  source: 웹툰 블로그 Nedroid (Anthony Clark) 'The Internet'
+  year: 2013
+  who: Anthony Clark (Nedroid)
+  line: You made this? ... I made this.
+  look: 단순한 선 그림 만화 컷. 한 사람이 창작물을 건네자 상대가 받아 들고 표정 변화 없이 'I made this'라고 자기 것이라 주장함.
+  verified: web
+  src: https://knowyourmeme.com/memes/i-made-this
+  src2: https://supermeme.ai/meme/You-made-thisI-made-this-meme-template
+fetch:
+  query:
+  - you made this i made this meme
+  - nedroid i made this comic
+  urls:
+  - url: https://knowyourmeme.com/memes/i-made-this
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/1xvnfi.jpg
+  page: https://imgflip.com/memesearch?q=I%20Made%20This
+  file: cache/_templates/i-made-this.jpg
+  size:
+  - 440
+  - 959
+  blank: false
+  animated: false
+  boxes: []
+  caption: bottom
+  note: Nedroid 원본 3컷 선그림 만화('I made this / You made this? / I made this' 대사 포함).
+meaning: 남이 만든 것을 제 것처럼 가로채는 것을 비꼬는 짤
+explain: Anthony Clark의 웹툰 블로그 Nedroid에 실린 'The Internet'이라는 만화다. 한 캐릭터가 남이 만든 것을 건네받고는 자기가 만들었다고 말한다. 남의 결과물이나
+  아이디어를 슬쩍 자기 공으로 돌릴 때 쓴다.
+meaning_en: 'A Nedroid comic: someone takes another''s creation and calmly says ''I made this''.'
+emotion:
+- 억울
+- 분노
+- 어이없음
+use_when:
+- 밤새 만든 발표 자료를 조장이 자기가 했다고 소개할 때
+- 내가 한 농담을 친구가 더 크게 말해 웃음을 가져갈 때
+- 퍼 온 짤을 자기 계정에 워터마크까지 박아 올릴 때
+- 동생이 내가 끓인 찌개를 부모님께 자기 솜씨라고 내놓을 때
+use_when_en:
+- When the group leader presents your all-nighter slides as theirs
+- When a friend repeats your joke louder and gets the laugh
+- When a reposter slaps their watermark on a borrowed meme
+- When your sibling serves your stew as their own cooking
+avoid:
+- 정당한 오픈소스 인용이나 협업에 억지로 붙이기
+avoid_en:
+- Don't force it onto fair open-source credit or real teamwork
+swap:
+  keep:
+  - 건네고 → 받아서 → '내가 만들었어' 흐름
+  - 무표정한 뻔뻔함
+  change:
+  - 두 캐릭터 이름표와 들고 있는 물건·아이디어 문구만 교체
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 만든 사람이 물건을 건네는 컷, 받은 사람이 뻔뻔하게 말하는 컷 두 장을 쓰고 이름표를 붙인다.
+  example:
+    situation: 친구가 내 아이디어 베껴서 대박 남
+    text: '나: 이거 내가 만들었어 / 친구: 네가? ... 내가 만들었어'
+    situation_en: A friend copied my idea and hit it big
+    text_en: 'Me: I made this / Friend: You? ... I made this'
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 웹툰 Nedroid 원본에 저작권이 있어요. 텍스트로 패러디하거나 출처를 적는 걸 권해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Anthony Clark
+  works:
+  - Nedroid
+  situations:
+  - 아이디어 도용
+  - 표절
+  - 가로채기
+  - 억울함
+  - 무임승차
+  see:
+  - 만화
+  - 선 그림
+  topic:
+  - 인터넷 문화
+  - 영어권 밈
+  - 표정 짤
+  from:
+  - Nedroid
+  find:
+  - 내가 만들었어
+  - 아이디어 가로채기
+  - 남의 결과물 훔치기
+  - 뻔뻔하게 자기 거라 우김
+  - 표절 비꼬기
+  - 숟가락 얹기
+  - 선으로 그린 만화
+variants:
+- text: I made this / You made this? ... I made this
+  note: 원본 Nedroid 만화 대사(imgflip 업로드본)
+  src: https://imgflip.com/memesearch?q=I%20Made%20This
+  use: false
+- text: REPOSTERS; A GOOD MEME; REPOSTERS
+  note: imgflip 짤 칸마다 얹힌 글자(남의 밈을 퍼 가는 사람)
+  src: https://imgflip.com/i/4wm2vu
+  note_en: imgflip per-panel text (someone reposting others' memes)
+- text: BRITAIN; TEA; CHINA; BRITAIN; TEA; BRITAIN; TEA
+  note: imgflip 짤 글자(차를 자기 것처럼 여기는 영국)
+  src: https://imgflip.com/i/8sksr1
+  note_en: imgflip text (Britain treating tea as its own)
+- text: AI "ARTIST"; AI IMAGE; AI; AI "ARTIST"; AI IMAGE; AI "ARTIST"; AI IMAGE
+  note: imgflip 짤 글자(AI 그림을 자기 작품이라 하는 사람)
+  src: https://imgflip.com/i/9rfod7
+  note_en: imgflip text (someone calling AI art their own work)

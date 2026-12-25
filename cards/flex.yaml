@@ -1,0 +1,106 @@
+id: flex
+name:
+  ko: 플렉스
+  en: Flex (showing off a big purchase)
+aliases:
+- FLEX
+- 플렉스 해버렸지 뭐야
+- 플렉스하다
+kind: line
+origin:
+  region: kr
+  source: 미국 힙합 속어 / Mnet 쇼미더머니8
+  year: 2019
+  who: 염따
+  line: 플렉스 해버렸지 뭐야
+  look: 비싼 물건이나 영수증을 보여 주며 장난스럽게 자랑하는 자막·말투
+  verified: web
+  src: https://namu.wiki/w/FLEX
+  src2: https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0500&key=20191216.99099007917
+fetch:
+  query:
+  - 플렉스 해버렸지 뭐야 염따
+  urls: []
+  local: null
+meaning: 큰돈을 시원하게 쓰고 재치 있게 뽐내는 표현
+explain: 근육을 구부려 뽐내는 모습에서 온 영어 flex가 미국 힙합에서 부를 과시한다는 속어가 됐다. 국내에선 래퍼 염따가 2019년 〈쇼미더머니8〉에서 '플렉스 해버렸지 뭐야'라고 하며 유행했다.
+  큰마음 먹고 비싼 것을 지른 걸 자랑할 때 쓴다.
+meaning_en: Borrowed from US hip-hop slang for showing off wealth, popularized in Korea in 2019 by rapper Yumdda
+  as a playful phrase for splurging on something pricey.
+emotion:
+- 뿌듯함
+- 장난
+- 과시
+- 시원함
+use_when:
+- 첫 월급을 받고 오래 벼르던 헤드폰을 샀을 때
+- 시험이 끝난 날 배달 음식에 사이드 메뉴까지 꽉 채워 시켰을 때
+- 친구 생일 선물로 평소보다 비싼 케이크를 결제했을 때
+- 여행지에서 기념품을 장바구니 가득 담고 인증샷을 올릴 때
+use_when_en:
+- When you buy the headphones you waited for with your first paycheck
+- When you finish exams and order delivery with every side dish
+- When you splurge on an upscale cake for a friend's birthday
+- When you post a photo of a bag full of trip souvenirs
+avoid:
+- 진짜 경제적 어려움이나 빚 고민이 담긴 상담 글
+- 공식 재무·가계부 안내에서 소비를 권하는 표현
+avoid_en:
+- Serious conversations about debt or financial hardship
+- Official financial advice that encourages overspending
+swap:
+  keep:
+  - 가볍게 과시하는 '해버렸지 뭐야' 말투
+  change:
+  - 돈을 쓴 대상과 금액
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 구매 영수증이나 물건을 꺼내는 컷 위에 큰 글자로 짧게 얹고, 과한 가격이면 농담 톤으로 받친다.
+  example:
+    situation: 장학금 타고 새 노트북을 결제한 뒤 인증할 때
+    text: 오늘 나 제대로 플렉스 해버렸지 뭐야
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 일상에서 쓰는 유행어라 말 자체는 자유롭게 쓸 수 있지만, 방송 장면이나 음원을 그대로 붙이면 저작권 확인이 필요해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 염따
+  works:
+  - 쇼미더머니8
+  situations:
+  - 큰 소비
+  - 자랑
+  - 언박싱
+  - 월급날
+  see:
+  - 영수증
+  - 명품
+  - 쇼핑백
+  - 언박싱
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  - 돈
+  - 쇼핑
+  from:
+  - 쇼미더머니8
+  find:
+  - 플렉스 해버렸다
+  - 큰돈 쓰고 자랑하는 말
+  - 염따 유행어
+  - 질러버렸을 때 쓰는 말
+  - FLEX 뜻

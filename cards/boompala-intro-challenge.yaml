@@ -1,0 +1,137 @@
+id: boompala-intro-challenge
+name:
+  ko: 붐팔라 인트로 챌린지
+  en: null
+aliases:
+- 붐팔라 챌린지
+- BOOMPALA 챌린지
+- 붐팔라 명상 챌린지
+- 붐팔라 인트로
+- 오늘은 누가 명상 깰까
+- 올해의 인트로
+kind: format
+origin:
+  region: kr
+  source: 르세라핌이 2026년 6월에 낸 'BOOMPALA'의 앞부분 춤
+  note: 에스파 윈터, 아일릿 원희 등이 참여하며 누가 명상을 깨느냐가 볼거리가 됐다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/166
+fetch:
+  query:
+  - 붐팔라 인트로 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=Gnn4GRSzRXI
+    start: '0:00.0'
+    end: '0:12.0'
+    note: HYBE LABELS and LE SSERAFIM(공식) — 'BOOMPALA' OFFICIAL PERFORMANCE FILM(178초) 도입부. 0~8초 유리 벽 스튜디오에서 멤버들이
+      가부좌로 명상하듯 앉아 있다가 한 명이 몰래 움직이기 시작하고, 11~12초에 일제히 일어나 안무로 넘어감.
+  local: null
+meaning: 명상하는 틈에 한 명만 몰래 리듬 타는 춤
+explain: 2026년 6월 나온 르세라핌 'BOOMPALA'의 도입부 안무에서 시작됐다. 가만히 앉아 있다가 눈치를 보며 혼자 몸을 흔들고, 놀란 듯 두 손을 모은다. 아이돌들이 이어 췄고, 조용해야
+  하는 곳에서 흥을 못 참을 때 쓴다.
+meaning_en: 'A challenge copying the intro dance of LE SSERAFIM''s ''BOOMPALA'': among people sitting as if meditating,
+  one person secretly grooves.'
+emotion:
+- 몰래
+- 리듬
+use_when:
+- 도서관에서 이어폰을 끼고 몰래 박자를 탈 때
+- 조용한 강의실에서 혼자만 어깨가 들썩일 때
+- 명상 수업에서 흥을 못 참고 혼자 움직일 때
+- 시험 감독 눈치를 보며 머릿속 노래에 고개를 까딱일 때
+use_when_en:
+- When you secretly groove with earphones in the library
+- When only your shoulders are bouncing in a silent lecture
+- When you can't sit still in meditation class
+- When a song in your head has you nodding during an exam
+avoid:
+- 모든 사람이 조용히 앉은 구성 없이 혼자 춤추기
+- 음원 저작권이 있는데 학교·공모전 제출
+- 안무 없이 곡만 쓰기
+avoid_en:
+- Dancing alone without the group sitting quietly around you
+- School or contest submissions (song copyright)
+- Using only the song with no choreography
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 여럿이 눈 감고 앉은 정면 샷을 고정하고, 한 명만 들썩이다 눈이 마주치면 딱 멈춘다.
+  example:
+    situation: 열람실 버전 챌린지
+    text: 다들 공부 중… 한 명만 BOOMPALA
+    situation_en: Reading-room version of the challenge
+    text_en: Everyone's studying… only one does BOOMPALA
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-6
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 윈터(에스파)
+  - 원희(아일릿)
+  - 주훈(코르티스)
+  - 미나미(리센느)
+  works:
+  - 르세라핌 BOOMPALA
+  - 투모로우바이투게더
+  situations:
+  - 명상
+  - 조용한 곳에서 몰래
+  - 교실
+  - 사무실
+  - 콩트
+  - 표정 연기
+  - 몰래 리듬 탐
+  see:
+  - 명상하는 사람들
+  - 앉은 사람
+  - 춤
+  topic:
+  - 아이돌
+  - 춤
+  - 틱톡 챌린지
+  - 노래
+  from:
+  - 르세라핌
+  find:
+  - 명상하다 몰래 춤
+  - 앉아서 리듬 타기
+  - 도입부 안무
+  - 여럿 중 한 명만 춤
+  - 고요한 척 춤추기
+  - 몰래 박자 타는 사람
+variants:
+- text: '자 명상 시작할게ㅇ #붐팔라챌린지'
+  note: '유튜브 쇼츠 제목: 명상 콩트형 챌린지'
+  src: https://www.youtube.com/shorts/0qBwzDi1Eoo
+  best: true
+  text_en: 'Okay, let''s start meditating #BoompalaChallenge'
+  note_en: 'YouTube Shorts title: meditation-skit challenge'
+- text: '#shorts 과연 붐팔라 명상 챌린지 원탑은?'
+  note: 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/VdKzaRdrJj4
+  text_en: '#shorts So who''s the best at the Boompala meditation challenge?'
+  note_en: YouTube Shorts title
+- text: 붐팔라 명상 파트 김채원 VS 사쿠라
+  note: 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/D_xU4BqjsxA
+  text_en: 'BOOMPALA meditation part: Kim Chaewon VS Sakura'
+  note_en: YouTube Shorts title

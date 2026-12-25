@@ -1,0 +1,114 @@
+id: mireoseo-jamgeumhaeje
+name:
+  ko: 밀어서 잠금해제
+  en: Slide to unlock
+aliases:
+- slide to unlock
+kind: format
+origin:
+  region: kr
+  source: Apple iOS 잠금 화면 (iPhone)
+  year: 2007
+  who: Apple
+  line: 밀어서 잠금해제
+  look: 스마트폰 잠금 화면 하단에 오른쪽 화살표 슬라이더와 문구가 놓인 화면
+  verified: web
+  src: https://namu.wiki/w/%EB%B0%80%EC%96%B4%EC%84%9C%20%EC%9E%A0%EA%B8%88%ED%95%B4%EC%A0%9C
+  src2: https://www.donga.com/news/article/all/20120622/47217816/1
+fetch:
+  query:
+  - 밀어서 잠금해제 패러디
+  - 밀어서 잠금해제 화장실
+  urls: []
+  local: null
+meaning: 아이폰 옛 잠금 화면 문구를 따서 밀어 여는 상황을 웃기게 부르는 말
+explain: 2007년 출시된 아이폰 초기 iOS 잠금 화면의 문구 '밀어서 잠금해제(Slide to unlock)'에서 왔다. 배경화면 속 인물이나 공중화장실 걸쇠 옆에 붙여 밀어내는 장난으로 퍼졌다.
+  iOS 10부터 옆으로 밀기 방식이 사라진 뒤에도 무언가를 밀어 열거나 푸는 상황을 웃기게 가리킬 때 쓴다.
+meaning_en: A parody of the classic iPhone 'slide to unlock' bar, used jokingly whenever something has to be slid
+  open or pushed aside.
+emotion:
+- 웃김
+- 패러디
+- 추억
+use_when:
+- 공중화장실이나 기숙사 미닫이문 걸쇠에 안내 낙서가 붙어 있을 때
+- 카드를 옆으로 긁거나 밀어 넣어야 열리는 낡은 출입문을 통과할 때
+- 사진 속 인물이 옆으로 밀려나는 것처럼 폰 배경화면을 꾸밀 때
+- 꽉 낀 서랍이나 지퍼를 힘으로 밀어 열면서 친구에게 장난칠 때
+use_when_en:
+- When a public restroom sliding latch has a hand-drawn arrow next to it
+- When swiping a card through an old office or dorm door reader
+- When arranging a lock screen wallpaper so a person looks pushed aside
+- When shoving open a stuck drawer or zipper as a joke
+avoid:
+- 초기 아이폰의 실제 잠금 해제 오류나 설정법을 안내하는 글
+- 애플 공식 잠금 화면 UI 캡처를 상업 광고에 그대로 쓰기
+avoid_en:
+- Real troubleshooting guides for older iPhone lock screens
+- Copying official Apple lock screen UI screenshots directly into ads
+swap:
+  keep:
+  - 오른쪽 화살표와 '밀어서 ○○해제' 틀
+  change:
+  - 밀어 여는 대상이나 '잠금' 자리의 말
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 문을 밀어 여는 1초 장면에 오른쪽 화살표 바 자막을 얹고 효과음 없이 끊어 보여 주면 깔끔하다.
+  example:
+    situation: 오래된 동아리방 미닫이문 걸쇠를 밀어 열 때
+    text: 밀어서 잠금해제
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 문구 자체는 자유롭게 써도 되지만 애플 화면 이미지를 그대로 상업적으로 쓰면 주의해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - iPhone
+  - iOS
+  situations:
+  - 문 열기
+  - 패러디
+  - 아재개그
+  - 추억
+  see:
+  - 화살표
+  - 잠금화면
+  - 슬라이더
+  - 걸쇠
+  topic:
+  - 말투·대사
+  - 표정 짤
+  - 스마트폰·메신저
+  from:
+  - iPhone
+  - iOS
+  find:
+  - 아이폰 옛날 잠금화면
+  - 슬라이더 패러디
+  - 화장실 문 걸쇠 낙서
+  - 밀어서 해제하는 드립
+variants:
+- text: 어? 밀어서 잠금해제!
+  note: KBS 〈개그콘서트〉 '감수성' 코너에서 미닫이 비밀 문을 열 때 나온 대사
+  src: https://namu.wiki/w/%EB%B0%80%EC%96%B4%EC%84%9C%20%EC%9E%A0%EA%B8%88%ED%95%B4%EC%A0%9C
+  text_en: Oh, slide to unlock!
+  note_en: Line from the Gag Concert sketch 'Gamsuseong' when opening a hidden sliding door
+- text: 밀어서 봉인해제
+  note: 커뮤니티에서 봉인을 푸는 장면과 섞어 쓰는 변형 표현
+  src: https://namu.wiki/w/%EB%B0%80%EC%96%B4%EC%84%9C%20%EC%9E%A0%EA%B8%88%ED%95%B4%EC%A0%9C
+  text_en: Slide to unseal
+  note_en: A playful community variation swapping 'unlock' for 'unseal'

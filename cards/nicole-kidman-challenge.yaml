@@ -1,0 +1,150 @@
+id: nicole-kidman-challenge
+name:
+  ko: 니콜 키드먼 챌린지
+  en: null
+aliases:
+- Nicole Kidman 챌린지
+- 아델라 챌린지
+- Nicole Kidman 댄스
+kind: format
+origin:
+  region: kr
+  source: 아델라 1집 'PRIMA' 수록곡 'Nicole Kidman'(2026년 9월)
+  note: 원곡 가사에는 성적인 표현이 있어 어린 이용자는 알고 써야 한다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/312
+  src2: https://www.marieclairekorea.com/culture/music/2026/12/adela-nicole-kidman
+fetch:
+  query:
+  - 니콜 키드먼 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=3sB4Iv_tM7U
+    start: '0:28.0'
+    end: '0:47.0'
+    note: ADÉLA(공식) — 아델라(ADÉLA) 'Nicole Kidman' 공식 MV — 챌린지 원곡. 문서는 챌린지가 곡의 '후렴'에 맞춘 포인트 안무라고만 적음. 그래서 첫 훅 0:28~0:47을
+      후보로 둠.
+  - url: https://www.youtube.com/watch?v=DPu5RyE1BKQ
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=PvjXvevmrMw
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=6YYnjPZmmyw
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=4rdhWQ82vio
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=ZYUjGE1c35g
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=D1B2PYWPqXA
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=jVPDKLV2UJA
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 아델라 곡 'Nicole Kidman'에 추는 포인트 춤
+explain: 슬로바키아 출신 가수 아델라가 2026년 9월에 낸 1집 수록곡이다. 10월 초 트와이스 지효가 에펠탑 앞에서 춘 영상으로 주목받았고, 배우 니콜 키드먼 본인까지 영상에 나왔다. 한껏
+  꾸민 날의 자신감을 뽐낼 때 쓴다.
+meaning_en: Dance challenge with a short point move to Slovak singer ADÉLA's song 'Nicole Kidman'.
+emotion:
+- 경쾌
+- 포인트 안무
+use_when:
+- 새 옷 입고 거울 앞에서 자신감이 차오를 때
+- 화장이 유난히 잘 먹은 출근길에
+- 여행지 랜드마크 앞에서 주인공처럼 굴 때
+- 친구와 나란히 서서 안무를 맞출 때
+use_when_en:
+- When a new outfit fills you with confidence at the mirror
+- When your makeup lands perfectly on the way to work
+- When you act like the lead in front of a landmark
+- When you and a friend sync the moves side by side
+avoid:
+- 곡 원본을 길게 깔기(음원 저작권)
+- 당당한 표정 없이 쓰기
+- 실존 배우 이름을 조롱하는 쪽으로 쓰기
+avoid_en:
+- Playing the original song for long (music copyright)
+- Doing it without a confident expression
+- Using the real actress's name in a mocking way
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 평범한 차림 컷에서 후렴 첫 박에 꾸민 모습으로 바꾸고 눈빛은 렌즈에 둔다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-10
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 아델라(ADÉLA)
+  - 트와이스 지효
+  - 하츠투하츠 주은
+  - 채령
+  - 브라운아이드걸스
+  - 니콜 키드먼
+  works:
+  - ADÉLA 정규 1집 'PRIMA'
+  - Nicole Kidman(곡명, 가사 옮기지 않음)
+  situations:
+  - 댄스
+  - 출근룩
+  - 자신감
+  - 포인트 안무
+  - 아이돌
+  - 숏폼
+  - 꾸민 날
+  see:
+  - 춤
+  topic:
+  - 춤
+  - 노래
+  find:
+  - 포인트 안무
+  - 슬로바키아 가수
+  - 아델라
+  - 따라하기 쉬운 춤
+  - 짧은 댄스
+  - 영어 노래 챌린지
+  - 여자 가수 춤
+  - 숏폼 춤
+variants:
+- text: 산저씨 니콜키드먼 챌린지 해줬으면 좋겠귀
+  note: '디시 남자연예인 갤러리 글 제목: 좋아하는 연예인에게 챌린지를 바람'
+  src: https://gall.dcinside.com/board/view/?id=m_entertainer_new1&no=25850577
+  best: true
+  text_en: I wish 산저씨 would do the Nicole Kidman challenge
+  note_en: 'DC male celebrity gallery title: wishing a fave does it'
+- text: 물냐언니 이렇게된거 니콜키드먼 챌린지 춰주시긔
+  note: 디시 남자연예인 갤러리 글 제목
+  src: https://gall.dcinside.com/board/view/?id=m_entertainer_new1&no=25412889
+  text_en: Mulnya unnie, since it's come to this, please do the Nicole Kidman challenge
+  note_en: DC male celebrity gallery post title

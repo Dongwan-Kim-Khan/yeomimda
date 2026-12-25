@@ -1,0 +1,116 @@
+id: eonamryu
+name:
+  ko: 어남류
+  en: Eonamryu (Anyway, the husband is Ryu Jun-yeol)
+aliases:
+- 어차피 남편은 류준열
+- 결남류
+- 그남류
+kind: line
+origin:
+  region: kr
+  source: 응답하라 1988 (tvN 드라마) 시청자 반응
+  year: 2015
+  who: 응답하라 1988 시청자
+  line: 어남류
+  look: 별도 정해진 장면 없이 자막이나 커뮤니티 글에서 줄임말로 쓰인다
+  verified: web
+  src: https://namu.wiki/w/%EC%96%B4%EC%B0%A8%ED%94%BC%20%EC%9A%B0%EC%8A%B9%EC%9D%80%20%EC%86%A1%EB%AF%BC%ED%98%B8
+  src2: http://www.sisunnews.co.kr/news/articleView.html?idxno=31793
+fetch:
+  query:
+  - 어남류 뜻
+  - 어남류 어남택 응답하라 1988
+  urls: []
+  local: null
+meaning: '''어차피 남편은 류준열''의 줄임말'
+explain: tvN 드라마 〈응답하라 1988〉 방영 당시 여주인공 성덕선(혜리)의 남편 후보인 김정환(류준열)을 가리켜 시청자들이 만든 줄임말이다. 〈쇼미더머니 4〉에서 퍼진 '어차피 우승은 ○○'
+  말투가 드라마 남편 찾기에 옮겨 붙은 표현으로, 맞은편에서는 최택(박보검)을 미는 '어남택'과 맞섰다. 결말이 뻔해 보이는 구도에서 한쪽을 단정해 말할 때 쓴다.
+meaning_en: Short for 'Anyway, the husband is Ryu Jun-yeol,' coined by viewers of the 2015 K-drama Reply 1988 while
+  debating the heroine's future husband.
+emotion:
+- 확신
+- 체념
+- 응원
+- 재미
+use_when:
+- 로맨스 드라마나 예능에서 최종 커플이 초반부터 뻔해 보일 때
+- 스포츠나 오디션에서 압도적 우승 후보를 단정하며 말할 때
+- 친구들끼리 누가 결국 조장이나 총무를 맡게 될지 미리 점칠 때
+- 추측 싸움으로 댓글 창이 두 편으로 갈렸을 때
+- 게임 대회 결승 대진을 보고 우승자를 장난처럼 예고할 때
+use_when_en:
+- When a romance drama's endgame couple seems obvious early on
+- When calling an overwhelming favorite to win a show or tournament
+- When friends bet on who will inevitably end up as group leader
+- When a comment section splits into two rival prediction camps
+- When jokingly predicting the champion of a gaming tournament
+avoid:
+- 실제 사람 사생활이나 열애·결혼을 단정하며 놀릴 때
+- 스포일러를 원하지 않는 사람 앞에서 결말을 밝힐 때
+avoid_en:
+- Speculating about or teasing real people's dating lives
+- Spoiling endings for people who haven't finished watching
+swap:
+  keep:
+  - 어남○ 세 글자 줄임말 리듬
+  change:
+  - 끝 글자에 예상되는 인물이나 대상 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 클립 없이 화면 한쪽에 '어남류 vs 어남택' 같은 대결 자막으로 쓰기 좋다.
+  example:
+    situation: 연애 예능 초반부터 한 출연자에게만 표가 몰릴 때
+    text: 이건 빼박 어남류 느낌인데?
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 시청자들이 만든 줄임말이라 글로 쓰면 부담이 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 류준열
+  - 박보검
+  - 혜리
+  works:
+  - 응답하라 1988
+  situations:
+  - 예상
+  - 응원
+  - 논쟁
+  - 스포일러
+  see:
+  - 줄임말
+  - 커뮤니티 글
+  - 자막
+  topic:
+  - 드라마
+  - 말투·대사
+  - 줄임말·신조어
+  - 연애
+  from:
+  - 응답하라 1988
+  find:
+  - 응팔 남편 찾기 신조어
+  - 어차피 남편은 류준열
+  - 어남택 어남류
+  - 결말 뻔할 때 줄임말
+  - 세컨드 남주 응원 밈
+variants:
+- text: 어남택
+  note: 응답하라 1988 시청자들이 최택(박보검)을 두고 맞대어 쓴 줄임말
+  src: http://www.sisunnews.co.kr/news/articleView.html?idxno=31793
+  text_en: Eonamtaek
+  note_en: Rival coinage used by Reply 1988 viewers supporting Choi Taek (Park Bo-gum)

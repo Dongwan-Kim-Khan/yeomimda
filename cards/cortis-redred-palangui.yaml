@@ -1,0 +1,145 @@
+id: cortis-redred-palangui
+name:
+  ko: 코르티스 레드레드 '팔랑귀 춤'
+  en: CORTIS REDRED flapping-ear dance
+aliases:
+- 팔랑귀 춤
+- REDRED 챌린지
+- 레드레드 안무
+- 플래핑 이어 댄스
+- REDRED
+- 레드레드
+- 레드레드 퍼포먼스 필름
+- 팔랑귀 팔랑귀
+- 코르티스 팔랑귀
+kind: format
+origin:
+  region: kr
+  source: 코르티스(CORTIS) 미니 2집 타이틀곡 'REDRED'(2026-04-20) 안무 — 컨셉추얼 퍼포먼스 필름(4/21)
+  year: 2026
+  who: 코르티스(마틴·제임스·주훈·성현·건호)
+  line: 팔랑귀 팔랑귀
+  look: 귀 옆에서 두 손을 팔랑팔랑 흔들다가 두 팔을 엇갈려 X자를 만드는 쉬운 춤. 안무는 멤버 다섯 명이 함께 짰다.
+  verified: checked
+  src: https://sports.khan.co.kr/article/202604221044003
+  src2: https://www.starnewskorea.com/music/2026/04/22/2026042210012961933
+fetch:
+  query:
+  - 코르티스 팔랑귀 춤
+  - REDRED 챌린지
+  - CORTIS REDRED Conceptual Performance Film
+  urls:
+  - url: https://www.youtube.com/watch?v=a1vHjBy85TU
+    start: '0:39.0'
+    end: '0:43.6'
+    note: HYBE LABELS(공식) — 공식 REDRED Conceptual Performance Film(2:48, 2026-04-21). 0:39.6~0:43.4에 멤버 5명이 별 무늬
+      바닥 위에서 군무를 추는, 위에서 내려다본 샷.
+  local: null
+meaning: 귀 옆에서 손을 팔랑이고 X자를 만드는 챌린지 춤
+explain: 보이그룹 코르티스가 2026년 4월 내놓은 타이틀곡 'REDRED'의 안무다. 귀 팔랑이는 손짓은 남의 말에 잘 휘둘리는 모습을, 두 팔로 만드는 X자는 거부를 뜻한다. 쉬운 동작이라
+  귀가 얇은 나를 놀리거나 싫은 걸 딱 거절할 때 쓴다.
+meaning_en: 'A challenge dance: flapping ears for being easily swayed, crossed arms for ''no''.'
+emotion:
+- 장난
+- 귀여움
+- 경고
+use_when:
+- 점원 말 한마디에 살 생각 없던 옷까지 계산했을 때
+- 친구가 좋다는 수업을 따라 신청했다가 시간표가 꼬였을 때
+- 다단계 같은 부업 제안을 받고 몸으로 거절하고 싶을 때
+- 장기자랑에서 다 같이 금방 따라 할 춤이 필요할 때
+use_when_en:
+- When one line from a clerk makes you buy clothes you didn't plan to
+- When you copy a friend's class pick and wreck your timetable
+- When you want to refuse a shady side gig with your whole body
+- When the group needs a dance everyone can learn fast
+avoid:
+- 안무 없이 곡만 쓰기
+- 멤버를 조롱하는 연출
+- '''팔랑귀''를 진짜 약점으로 놀리기'
+avoid_en:
+- Using only the song without the choreography
+- Staging that mocks the members
+- Teasing 'easily swayed' as someone's real weakness
+swap:
+  keep:
+  - 귀 옆에서 손 흔들기 + 팔 X자
+  change:
+  - 상황·대상
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 전체 화면 4초. 직접 따라 찍은 귀 팔랑 동작을 박에 맞춰 컷, 거부는 X자 팔로 마무리. 음원은 인스타 릴스에만.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-04
+risk:
+  level: high
+  note: 노래와 퍼포먼스 필름 원본은 하이브 저작물이에요. 가사를 길게 옮겨 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 마틴
+  - 제임스
+  - 주훈
+  - 성현
+  - 건호
+  - 코르티스
+  works:
+  - CORTIS 미니 2집 GREENGREEN 타이틀곡 REDRED(2026-04-20 공개)
+  - REDRED 콘셉추얼 퍼포먼스 필름(4/21 하이브 레이블즈 유튜브)
+  situations:
+  - 귀가 얇음
+  - 경고
+  - 거부
+  - 따라 하기 쉬운 안무
+  - 숏폼 챌린지
+  - 쇼핑센터 퍼포먼스
+  see:
+  - 춤
+  - 귀
+  - 아이돌
+  - 팔
+  - 손
+  topic:
+  - 춤
+  - 아이돌
+  - 틱톡 챌린지
+  - 노래
+  from:
+  - 코르티스
+  - CORTIS
+  find:
+  - 귀 팔랑거리는 춤
+  - 손 귀 옆에서 흔들기
+  - 엑스자 팔 안무
+  - 쉬운 아이돌 안무
+  - 귀가 얇다 춤
+  - 따라하기 쉬운 춤
+  - 양팔 엑스 만들기
+  - 남자 아이돌 챌린지
+variants:
+- text: 저 지금 레드레드 춤추구잇내유
+  note: 디시 갤러리 글 제목
+  src: https://gall.dcinside.com/board/view/?id=cs_new1&no=8752665
+  best: true
+  text_en: I'm doing the 레드레드 (RedRed) dance right now
+  note_en: DC Inside board post title
+- text: 양손을 귀 주변에서 흔들기 + 양팔 X자
+  note: '스포츠경향·스타뉴스: 가사 ''팔랑귀 팔랑귀''와 ''that''s red-red'' 대목에 맞춘 안무 설명'
+  src: https://sports.khan.co.kr/article/202604221044003
+  use: false
+- text: 웅이 콘에서 코.르티스 팔랑귀춤 췄다니깐 그팬들 찾아본다고
+  note: '디시 미스터트롯갤 글 제목: 다른 가수가 콘서트에서 팔랑귀 춤을 춤'
+  src: https://gall.dcinside.com/board/view/?id=mistertrot&no=8884800
+  text_en: Woong did the CORTIS 팔랑귀춤 (flappy-ears dance) at his concert, so I'm looking up those fans
+  note_en: DC Mr. Trot gallery title; a singer did the dance live

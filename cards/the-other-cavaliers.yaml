@@ -1,0 +1,118 @@
+id: the-other-cavaliers
+name:
+  ko: The Other Cavaliers
+  en: null
+aliases:
+- The Other Cavaliers 밈
+- 나머지 캐벌리어스
+- 나머지들 밈
+kind: scene
+origin:
+  region: global
+  source: SNL 미방영 스킷 'The Other Cavaliers'(2018-05 공개, 도널드 글로버 출연)
+  note: 도널드 글로버가 출연했으며, 8년 만인 2026년 7월 게임 'Marvel Rivals' 영상에 쓰이면서 되살아났다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/183
+fetch:
+  query:
+  - The Other Cavaliers
+  urls:
+  - url: https://www.youtube.com/watch?v=d9HGjZd_Fm8
+    start: '0:19.0'
+    end: '0:27.0'
+    note: 'Saturday Night Live(공식) — SNL 공식 ''Cut for Time: Cleveland Cavs Promo''(113초, 2018-05-06). 설명에 ''Cavaliers
+      not named LeBron James''로 도널드 글로버·케넌 톰슨·피트 데이비슨 등이 출연한다고 적혀 있음.'
+  local: null
+meaning: 한 명 빼고 다 쓸모없는 팀을 놀리는 밈
+explain: 2018년 SNL의 미방영 콩트로, 르브론 제임스 혼자 끌고 가던 클리블랜드의 나머지 선수들을 놀린다. 2026년 여름 게임 팀원 흉보기에 다시 쓰이며 퍼졌다. 조별과제처럼 나만 일하고
+  남들은 구경할 때 쓴다.
+meaning_en: Mocking the useless teammates around one star player
+emotion:
+- 자조
+- 팀플
+use_when:
+- 조별과제에서 한 명만 일하고 나머지는 구경할 때
+- 팀 게임에서 에이스 혼자 버틸 때
+- 스터디원 모두가 한 사람 필기만 믿을 때
+- 이사 날 나만 짐을 나르고 다들 앉아 있을 때
+use_when_en:
+- When one person does the whole group project
+- When the ace carries the team game alone
+- When the study group relies on one person's notes
+- When you haul boxes while everyone else sits
+avoid:
+- 실제 팀원을 조롱하는 쪽으로 쓰기
+- SNL 스킷을 길게 쓰기(저작권)
+- 잘하는 한 명 표시(빨간 동그라미) 없이 쓰기
+avoid_en:
+- Using it to mock real teammates
+- Using the SNL sketch for long (copyright)
+- Without marking the one good player (red circle)
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 팀 사진에서 일하는 한 명만 남기고 나머지에 빨간 동그라미를 친 뒤, 그 위에 콩트 장면을 겹쳐 재생한다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-8
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 르브론 제임스
+  - 도널드 글로버
+  works:
+  - SNL
+  - Marvel Rivals
+  situations:
+  - 팀플
+  - 조별과제
+  - 하드캐리
+  - 쓸모없는 팀원
+  - 게임
+  - 직장
+  - 나만 일함
+  see:
+  - 농구
+  topic:
+  - 코미디
+  - 게임
+  - 예능
+  from:
+  - SNL
+  find:
+  - 나머지 팀원
+  - 팀원 쓸모없음
+  - 나만 일함
+  - 팀 캐리
+  - 에이스 빼고 잉여
+  - 농구 스킷
+  - 팀원 탓 짤
+  - 혼자 캐리
+variants:
+- text: Most countries are just side characters atp
+  note: 나라들을 '나머지'로 놀린 틱톡 캡션
+  src: https://knowyourmeme.com/memes/the-other-cavaliers
+  best: true
+  note_en: TikTok caption teasing countries as 'the rest'
+- text: the other (12) angry men
+  note: 영화 '12인의 성난 사람들'에 스킷을 얹은 틱톡 캡션
+  src: https://knowyourmeme.com/memes/the-other-cavaliers
+  note_en: 'TikTok caption: skit over the film ''12 Angry Men'''

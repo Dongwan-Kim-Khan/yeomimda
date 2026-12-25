@@ -1,0 +1,110 @@
+id: onigiri-dance
+name:
+  ko: 오니기리 댄스
+  en: Onigiri Dance (VIVINOS)
+aliases:
+- 오니기리기리댄스
+- 비비노스 오니기리 댄스
+- Onigiri Dance
+kind: sound
+origin:
+  region: kr
+  source: VIVINOS 유튜브 애니메이션 〈Onigiri Dance〉 (2021)
+  year: 2021
+  who: VIVINOS
+  line: null
+  look: 두 캐릭터가 중독성 있는 일본어 말장난 노래에 맞춰 리듬을 타다 기묘한 분위기로 바뀌는 애니메이션
+  verified: checked
+  src: https://namu.wiki/w/%EC%98%A4%EB%8B%88%EA%B8%B0%EB%A6%AC%20%EB%8C%84%EC%8A%A4
+  src2: https://idpaper.co.kr/counsel/item/item_view.html?cnslSeq=821957
+fetch:
+  query:
+  - 오니기리 댄스
+  - VIVINOS Onigiri Dance
+  urls:
+  - url: https://www.youtube.com/watch?v=4QsmR2mb8_U
+    start: '0:12.0'
+    end: '0:20.0'
+    note: 〈Onigiri Dance〉 춤이 밝은 분홍에서 붉은 분위기로 바뀌는 구간
+  local: null
+meaning: 발음 말장난 노래에 맞춘 서브컬처 2차 창작 댄스 밈
+explain: 2021년 10월 한국 애니메이션 팀 비비노스(VIVINOS)가 유튜브에 올린 영상에서 시작됐다. ko.yo가 작곡하고 핸즈(HanZ)·u32가 부른 곡으로, 비슷한 발음의 일본어 낱말을
+  이어 붙인 말장난과 오싹하게 바뀌는 연출이 특징이다. 원신·귀멸의 칼날 등 여러 작품 캐릭터로 다시 그린 패러디에 쓴다.
+meaning_en: A viral 2021 animation meme by Korean studio VIVINOS built around catchy Japanese wordplay and an eerie
+  mood shift.
+emotion:
+- 중독
+- 기묘함
+- 신남
+use_when:
+- 좋아하는 게임·애니 캐릭터를 리듬 짤로 2차 창작할 때
+- 평범하고 귀여운 장면에서 갑자기 분위기 반전을 줄 때
+- 가볍고 중독적인 배경음으로 10초짜리 쇼츠를 만들 때
+- 친구와 비슷한 발음으로 말장난 숏폼을 찍을 때
+use_when_en:
+- When making a fan animation meme with game or anime characters
+- When flipping a cute scene into a suddenly eerie mood
+- When backing a 10-second loop short with a catchy rhythm
+- When filming a playful wordplay clip with a friend
+avoid:
+- 원작을 모르는 일반 대중 대상의 진지한 정보 영상
+- 음원이나 원작 애니메이션을 상업 광고에 무단으로 쓰는 일
+avoid_en:
+- Serious explainer videos aimed at audiences unfamiliar with fandom memes
+- Using the original audio or animation in commercial ads without permission
+swap:
+  keep:
+  - 반복되는 빠른 리듬
+  - 갑자기 어두워지는 반전 분위기
+  change:
+  - 패러디하는 캐릭터
+  - 반전 시점의 표정
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 밝은 도입 4초 뒤에 화면 색감을 어둡게 틀면 원래 영상의 반전 맛이 난다.
+  example:
+    situation: 평화롭던 조별과제 방이 마감 전날 밤 분위기로 바뀔 때
+    text: (오니기리 댄스 반전 연출)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 창작 애니메이션과 오리지널 음원이라 상업적으로 쓸 땐 제작자 허락이 필요해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - VIVINOS
+  - ko.yo
+  works:
+  - Onigiri Dance
+  situations:
+  - 패러디
+  - 반전
+  - 2차 창작
+  - 리듬
+  see:
+  - 2D 애니메이션
+  - 말장난 노래
+  - 기묘한 표정
+  topic:
+  - 애니·만화
+  - 노래
+  - 춤
+  - 유튜버·스트리머
+  from:
+  - VIVINOS
+  find:
+  - 비비노스 오니기리 밈
+  - 일본어 말장난 댄스 밈
+  - 귀칼 오니기리 패러디
+  - 반전 애니메이션 댄스

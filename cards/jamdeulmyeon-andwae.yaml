@@ -1,0 +1,111 @@
+id: jamdeulmyeon-andwae
+name:
+  ko: 잠들면 안 돼, 진실게임하자
+  en: Don't fall asleep, let's play truth game
+aliases:
+- 잠들면 안대 진실게임하자
+- 좋아하는 OO 있어?
+kind: format
+origin:
+  region: global
+  source: X(구 트위터) 강아지 몽룡이 게시물
+  year: 2024
+  who: 반려견 몽룡이
+  line: 잠들면 안 돼, 진실게임하자
+  look: 잠들락 말락 하는 말랑말랑한 강아지 몽룡이 사진
+  verified: web
+  src: https://www.ad.co.kr/journal/column/show.do?ukey=569219
+  src2: https://theqoo.net/square/3437446273
+fetch:
+  query:
+  - 잠들면 안 돼 진실게임하자 밈
+  urls: []
+  local: null
+meaning: 상대를 깨워 놓고 슬쩍 호감을 떠보는 귀여운 말투
+explain: 2024년 초 X의 강아지 몽룡이 계정에 사진과 함께 올라온 '누나 잠들면 안대.. 진실게임하자' 글에서 퍼졌다. 잠들락 말락 하면서 좋아하는 게 뭔지 슬쩍 떠보는 말로, 최애 사진에도
+  붙여 쓴다. 졸린 사람을 붙잡고 장난스레 속마음을 물을 때 쓴다.
+meaning_en: A playful X meme template that wakes someone up for a 'truth game' to slyly fish for their favorite
+  person or thing.
+emotion:
+- 장난
+- 귀여움
+- 주접
+use_when:
+- 새벽에 자려는 친구를 붙잡고 시답잖은 연애 이야기를 꺼낼 때
+- 졸린 표정의 반려동물 사진에 귀여운 대사를 입힐 때
+- 최애 아이돌이나 캐릭터 사진으로 팬덤 주접 게시물을 올릴 때
+- 게임 파티원이 졸고 있을 때 한 판만 더 하자고 붙잡을 때
+use_when_en:
+- When keeping a sleepy friend awake to start silly dating talk
+- When captioning a drowsy pet photo with a cute line
+- When making a fangirl or fanboy post with an idol or character photo
+- When stopping a tired gaming teammate from logging off
+avoid:
+- 잠을 꼭 자야 하는 수험생·환자에게 실제 밤샘 연락
+- 사생활을 캐묻는 진지한 추궁 자리
+avoid_en:
+- Actually keeping exhausted students or patients awake late at night
+- Serious conversations prying into someone's private life
+swap:
+  keep:
+  - 잠들면 안 돼로 붙잡는 도입
+  - 좋아하는 OO 있어?로 끝나는 유도 질문
+  change:
+  - 상대 호칭
+  - OO에 들어갈 대상
+  - 사진 속 인물·동물
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 졸리거나 아련한 정면 사진 위에 자막을 두 줄로 나눠 천천히 띄운다.
+  example:
+    situation: 야근 중인 동기에게 장난으로 카톡 보낼 때
+    text: 잠들면 안 돼… 진실게임하자. 제일 좋아하는 야식 있어?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2024-02
+risk:
+  level: low
+  note: 말투만 빌리고 사진은 직접 찍은 것을 쓰면 괜찮아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 샤이니 민호
+  works:
+  - X(트위터) 몽룡이 게시물
+  situations:
+  - 새벽 연락
+  - 장난
+  - 덕질
+  - 반려동물
+  see:
+  - 강아지
+  - 졸린 눈
+  - 정면 사진
+  topic:
+  - 영어권 밈
+  - 말투·대사
+  - 동물
+  - 표정 짤
+  - 연애
+  from:
+  - X(트위터)
+  find:
+  - 졸린 강아지 진실게임 짤
+  - 누나 잠들면 안대
+  - 좋아하는 OO 있어 밈
+  - 샤이니 민호 진실게임 답변
+variants:
+- text: Q. 잠들면 안 돼 진실게임 하자 / A. 그래. 졸지 말고 이겨내자, 우리. 화이팅!
+  note: 더쿠에 올라온 샤이니 민호의 정직한 답변(X 캡처)
+  src: https://theqoo.net/square/3437446273
+  text_en: Q. Don't fall asleep, let's play truth game / A. Okay. Let's stay awake and push through. Fighting!
+  note_en: SHINee Minho's earnest reply shared on Theqoo

@@ -1,0 +1,107 @@
+id: gukhip-wontop
+name:
+  ko: 국힙원탑
+  en: 'Korea''s #1 Hip-Hop Artist (Ironic Meme)'
+aliases:
+- 국내 힙합 원탑
+- 힙합 원탑
+kind: line
+origin:
+  region: kr
+  source: 힙합 커뮤니티 논쟁·인터넷 밈
+  year: null
+  who: 인터넷 커뮤니티
+  line: 국힙원탑
+  look: 힙합과 무관한 인물을 최고 래퍼라고 치켜세우는 말
+  verified: web
+  src: https://namu.wiki/w/%EA%B5%AD%ED%9E%99%EC%9B%90%ED%83%91
+  src2: https://m.blog.naver.com/sungjin972/224338270671
+fetch:
+  query:
+  - 국힙원탑
+  - 국힙원탑 뜻
+  urls: []
+  local: null
+meaning: 진짜 최고 래퍼, 혹은 힙한 화제성 인물을 띄우는 별명
+explain: 2010년대 초 힙합 커뮤니티에서 최고 래퍼를 가리는 논쟁으로 쓰이던 말이다. 기준이 제각각이라 논쟁이 식은 뒤에는 아이유·이찬혁·민희진처럼 힙합과 거리가 먼데도 작은 인연이나 거침없는
+  말투를 보인 인물을 장난으로 치켜세울 때 쓴다.
+meaning_en: Short for 'top of Korean hip-hop.' Once a serious forum debate, now an ironic crown given to non-rappers
+  who drop blunt remarks or iconic moments.
+emotion:
+- 장난
+- 칭송
+- 유머
+use_when:
+- 평소 얌전한 친구가 발표에서 사이다 한마디를 거침없이 날릴 때
+- 비힙합 가수가 랩 같은 리듬의 가사로 화제를 모았을 때
+- 래퍼도 못 해낸 해외 뮤지션과의 인연을 다른 가수가 만들었을 때
+- 회사 회의에서 누가 군말 없이 시원한 팩트 폭격을 했을 때
+use_when_en:
+- When the quiet friend drops an unfiltered comeback in a presentation
+- When a non-rapper goes viral for rhythmic, talk-sung lyrics
+- When a pop singer lands a connection even rappers didn't pull off
+- When someone delivers brutally honest bars during a work meeting
+avoid:
+- 욕설·비속어를 그대로 부각해 특정인의 이미지를 해치는 편집
+- 가수 팬덤 간 순위 싸움을 부추기는 영상
+avoid_en:
+- Weaponizing harsh profanity clips to damage someone's reputation
+- Baiting toxic ranking fights between music fandoms
+swap:
+  keep:
+  - 힙합과 먼 인물을 원탑으로 띄우는 반전
+  change:
+  - 국힙원탑 자리에 놓는 인물
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 사이다 발언 순간에 비트나 효과음을 짧게 깔면 밈 느낌이 산다.
+  example:
+    situation: 교수님 무리한 요구에 조장이 차분하고 정확한 말로 반박했을 때
+    text: 오늘의 국힙원탑
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 커뮤니티 별명이라 편하게 써도 되지만 특정인에 대한 악플처럼 보이지 않게 주의해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 칭송
+  - 반전
+  - 거침없는 말
+  - 장난
+  see:
+  - 국힙원탑 자막
+  - 마이크 앞 발언 장면
+  topic:
+  - 노래
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 힙합 커뮤니티
+  find:
+  - 한국 힙합 최고 래퍼
+  - 힙합 아닌데 래퍼 취급
+  - 아이유 민희진 별명
+  - 이찬혁 힙합 안 멋져
+  - 거침없는 발언 밈
+variants:
+- text: 우리는 국힙원탑! 국힙의 역사를 바꾼 민희진의 시대에 살고 있다
+  note: KBS 유튜브 공식 썸네일을 캡처한 루리웹 게시글 본문
+  src: https://bbs.ruliweb.com/community/board/300143/read/65813041
+  text_en: We live in the era of Min Hee-jin, the true top of Korean hip-hop!
+  note_en: From a Ruliweb post sharing a KBS YouTube thumbnail

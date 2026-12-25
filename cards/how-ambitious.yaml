@@ -1,0 +1,134 @@
+id: how-ambitious
+name:
+  ko: 얼마나 성공하고 싶은지 감도 안 온다
+  en: null
+aliases:
+- 이준 캐치캐치
+- 숏폼 대통령 이준
+kind: line
+origin:
+  region: kr
+  source: 배우 이준의 '워크맨' 치어리더 체험 영상 댓글, 2026년 상반기 유행
+  year: 2026
+  who: 이준
+  line: 얼마나 성공하고 싶은지 감도 안 온다
+  look: null
+  verified: web
+  src: https://www.harpersbazaar.co.kr/article/1905258
+fetch:
+  query:
+  - 이준 캐치캐치 워크맨
+  - 얼마나 성공하고 싶은지 감도 안 온다
+  urls:
+  - url: https://www.youtube.com/watch?v=_W5EOZT-Idc
+    start: null
+    end: null
+    note: JTBC Voyage(공식) — '캐치캐치로 떡상 시키면 다 한다… 얼마나 성공하고 싶은지…'(1156초). 제목에 이 문장이 있어 관련 영상으로 둠. 이준 발언인지는 확인하지 못함.
+  local: null
+meaning: 뭐든 지나치게 열심인 사람을 과장해서 치켜세우는 말
+explain: 배우 이준이 '워크맨'에서 치어리더 체험을 하며 야구장 관중 앞에서 예나의 '캐치캐치'를 온 힘을 다해 춘 영상에 달린 댓글이다. 2026년 상반기에 유행했다. 누가 작은 일에도 모든
+  걸 쏟아부을 때 쓴다.
+meaning_en: '''I can''t even imagine how badly you want to succeed'': teasing praise for someone going all out.'
+emotion:
+- 감탄
+- 장난
+use_when:
+- 1분짜리 조별 발표에 정장을 입고 대본까지 외워 온 팀원을 볼 때
+- 알바 첫 주에 메뉴판을 통째로 외운 신입을 볼 때
+- 동네 축제 행사에서 누군가 혼자 전력으로 춤을 출 때
+- 친구가 가위바위보 한 판을 이기려고 통계를 조사해 올 때
+use_when_en:
+- When a teammate wears a suit for a one-minute presentation
+- When a first-week part-timer has memorized the whole menu
+- When someone dances full power at a tiny local festival
+- When a friend researches statistics for rock-paper-scissors
+avoid:
+- 유행이 지났는데 요즘 밈처럼 쓰기
+- 실제 열심히 하는 사람을 비꼬는 용도
+- 원본 영상·안무 음원을 그대로 쓰기
+avoid_en:
+- Using it as if it were a current trend
+- Using it to be sarcastic about someone who really works hard
+- Using the original video or dance music as is
+swap:
+  keep:
+  - 전문
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 전력을 다하는 동작을 먼저 2초 보여 주고, 화면 아래에 이 한 줄을 댓글창 모양으로 띄운다.
+  example:
+    situation: 새벽 5시 도서관 오픈런 친구
+    text: 얼마나 성공하고 싶은지 감도 안 온다
+    situation_en: A friend at the library doors at 5 a.m.
+    text_en: I can't even imagine how badly you want to succeed
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 원본 영상과 안무 음원에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이준(배우)
+  - 최예나(캐치캐치 원곡 가수)
+  works:
+  - 워크맨(야구장 치어리더 체험, 2026-04-22 응원단상)
+  - 유 퀴즈 온 더 블럭(이준 출연)
+  - 1박 2일 시즌4(2026-05-10 방송에서 언급)
+  situations:
+  - 과하게 열심인 사람 칭찬
+  - 열정 과장
+  - 성공 욕망
+  - 댓글 반응
+  - 치어리더
+  - 전력을 다함
+  see:
+  - 치어리더
+  - 응원
+  topic:
+  - 예능
+  - 말투·대사
+  - 아이돌
+  from:
+  - 워크맨
+  find:
+  - 과하게 열심인 사람
+  - 열정 칭찬 댓글
+  - 치어리더 체험
+  - 캐치캐치 안무
+  - 열정이 넘치는 사람
+  - 야구장 응원
+  - 성공하고 싶은지 감도 안 온다
+variants:
+- text: 풍기 인삼축제 얼마나 성공하고싶은지 감도 안 옴
+  note: 루리웹 유머 게시판 글 제목. 간부 공무원들이 축제 홍보 영상에 직접 나선 것을 과장 칭찬
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/76859733
+  best: true
+  text_en: I can't even imagine how badly the Punggi Ginseng Festival wants to succeed
+  note_en: Ruliweb humor title; officials starring in a promo video
+- text: 얼마나 성공하고 싶은지 감도 안오는 여행유튜버
+  note: 루리웹 유머 게시판 글 제목. 과하게 몸 던지는 유튜버를 두고 씀
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/75685030
+  text_en: 'A travel YouTuber: can''t even imagine how badly they want to succeed'
+  note_en: Ruliweb humor title; about a YouTuber going all out
+- text: 박은영쉪 얼마나 성공하고 싶은지 감도 안 온다 ㄹㅇ
+  note: 네이트판 글. 방송 전 대기실에서 춤까지 연습해 온 셰프를 두고 씀
+  src: https://pann.nate.com/talk/375175650
+  text_en: Chef Park Eun-young — can't even imagine how badly she wants to succeed, for real
+  note_en: 'Nate Pann post: a chef who practiced a dance before the show'
+- text: 얼마나 성공하고 싶은지 감도 안오는 피프티피프티 키나
+  note: 루리웹 유머 게시판 글 제목. 몸 사리지 않는 아이돌 영상에 붙임
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/76651320
+  text_en: FIFTY FIFTY's Keena — can't even imagine how badly she wants to succeed
+  note_en: Ruliweb humor board title; on an idol going all out

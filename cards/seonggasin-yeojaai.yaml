@@ -1,0 +1,108 @@
+id: seonggasin-yeojaai
+name:
+  ko: 성가신 여자아이
+  en: Annoying Girl (Mukei Yuukei)
+aliases:
+- 무형유형
+- 無形有形
+- 타무라 메이미 무형유형
+kind: sound
+origin:
+  region: global
+  source: 타무라 메이미 〈無形有形(무형유형)〉
+  year: 2019
+  who: 타무라 메이미
+  line: null
+  look: 제멋대로이고 까탈스럽지만 미워할 수 없는 캐릭터를 음악에 맞춰 편집한 숏폼 영상
+  verified: checked
+  src: https://m.blog.naver.com/mhw1758/223794964591
+  src2: https://m.blog.naver.com/magini120/223965767593
+fetch:
+  query:
+  - 田村芽実 無形有形
+  - 타무라 메이미 무형유형
+  urls:
+  - url: https://www.youtube.com/watch?v=FylU_UgEdpc
+    start: '0:31.0'
+    end: '0:37.0'
+    note: 공식 뮤직비디오 1절 도입부 장면
+  local: null
+meaning: 까탈스럽고 변덕스러운 캐릭터 분위기를 살리는 배경 음악
+explain: 일본 가수 타무라 메이미가 2019년에 낸 곡 〈無形有形〉에서 온 숏폼 음악 밈이다. 곡 속 화자의 까탈스럽고 투정 부리는 분위기 때문에 한국에서는 곡 제목보다 '성가신 여자아이'로 더
+  자주 불리며, 틱톡이나 쇼츠에서 캐릭터나 연인의 앙탈을 보여 줄 때 쓴다.
+meaning_en: A J-pop track by Meimi Tamura nicknamed 'Annoying Girl' in Korea, used on TikTok and Shorts to depict
+  fussy yet endearing characters.
+emotion:
+- 앙탈
+- 도도함
+- 귀여움
+use_when:
+- 만화나 게임 속 제멋대로인 캐릭터의 팬아트 쇼츠를 만들 때
+- 연인이 사소한 투정을 부리는 일상을 장난스럽게 편집할 때
+- 배고프다면서 메뉴를 하나씩 다 거절하는 친구와의 대화를 올릴 때
+- 집사가 따라오라고 부르는데도 버티며 떼쓰는 반려동물 영상에 붙일 때
+use_when_en:
+- When editing fan art Shorts of a willful anime or game character
+- When playfully showing a partner making fussy little demands
+- When joking about a friend who says they are hungry then rejects every menu option
+- When captioning a stubborn pet refusing to cooperate
+avoid:
+- 특정 사람의 성격을 실제로 깎아내리는 저격 영상
+- 성별을 싸잡아 까탈스럽다고 몰아가는 콘텐츠
+avoid_en:
+- Call-out videos genuinely mocking a real person's personality
+- Content stereotyping an entire gender as difficult
+swap:
+  keep:
+  - 곡 도입부와 2절 전환 리듬
+  - 캐릭터 표정 변화 편집
+  change:
+  - 주인공 캐릭터나 투정 상황
+edit:
+  layout: audio_only
+  sec: 6.0
+  audio: original
+  note: 유튜브·틱톡·릴스에서는 플랫폼 내 공식 음원으로 붙이는 쪽이 안전하다.
+  example:
+    situation: 점심 메뉴 뭐 먹을지 묻자 다 싫다고만 하는 친구 영상
+    text: 성가신 여자아이 (배경음악)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 상업 음원이라 플랫폼 공식 음원 기능 밖에서는 저작권 제한이 걸릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 타무라 메이미
+  works:
+  - 無形有形
+  situations:
+  - 투정
+  - 캐릭터 편집
+  - 일상 브이로그
+  - 연애
+  see:
+  - 일러스트
+  - 숏폼 편집
+  - 표정 컷
+  topic:
+  - 노래
+  - 영어권 밈
+  - 애니·만화
+  from:
+  - 無形有形
+  - 틱톡
+  find:
+  - 일본 틱톡 앙탈 노래
+  - 타무라 메이미 노래
+  - 캐릭터 투정 브금
+  - 유형무형 숏폼

@@ -1,0 +1,108 @@
+id: hwaga-meorikkeut
+name:
+  ko: 화가 머리끝까지 나네
+  en: 'I''m mad up to the top of my head (Height: 160)'
+aliases:
+- '화: 160'
+- '화: 120cm'
+kind: line
+origin:
+  region: kr
+  source: X(옛 트위터) 게시물과 답글 대화
+  year: 2025
+  who: null
+  line: '화가 머리끝까지 나네 / 화 : 160'
+  look: '화난 문장 아래 ''화 : 숫자(cm)''를 덧붙인 텍스트 드립'
+  verified: web
+  src: https://maily.so/trendaword/posts/d5ryjlw4r1w
+  src2: https://www.careet.net/1751
+fetch:
+  query:
+  - 화가 머리끝까지 나네 화 160
+  - 화가 머리끝까지 나네 화 120cm
+  urls: []
+  local: null
+meaning: '''머리끝까지''를 키 수치로 받아쳐 웃음을 주는 말장난'
+explain: 'X에서 ''머리 끝까지 화가 나''라는 글에 ''화 : 120cm''라고 답한 대화에서 퍼졌다. 분노의 높이를 발끝부터 머리끝까지의 키로 바꿔 버린 말장난이다. 화가 난 상황을 가볍게
+  넘기거나, 친구 키를 놀리고 최애의 큰 키를 자랑할 때 쓴다.'
+meaning_en: 'A Korean X pun replying to ''I''m mad up to my head'' with ''Madness: 120cm,'' turning anger into a
+  joke about someone''s height.'
+emotion:
+- 황당함
+- 짜증
+- 장난
+use_when:
+- 친구가 시답잖은 일로 씩씩대며 화를 낼 때
+- 키가 작은 친구나 캐릭터가 귀여운 표정으로 성질을 부릴 때
+- 알바 중에 진상 손님 얘기를 단톡방에 털어놓다 분위기 풀 때
+- 좋아하는 배우나 아이돌의 큰 키가 돋보이는 사진을 올릴 때
+use_when_en:
+- When a friend is fuming over something trivial
+- When a short friend or cute character acts furious
+- When lightening the mood while venting about a rough shift
+- When posting a photo showing off a tall idol or actor
+avoid:
+- 외모나 키 콤플렉스가 심한 사람에게 반복해 놀리는 말
+- 실제로 큰 피해를 입어 심각한 분노를 전하는 글
+avoid_en:
+- Repeatedly teasing someone genuinely insecure about their height
+- Posts expressing serious anger over real harm
+swap:
+  keep:
+  - '''화가 머리끝까지 나네''와 ''화 : (숫자)''의 짝 구성'
+  change:
+  - 숫자(실제 키·아주 작은 수·과장된 큰 수)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 화면 한쪽에 키 재는 눈금선 그래픽을 살짝 넣고 숫자만 톡 띄워 주면 말장난이 바로 읽힌다.
+  example:
+    situation: 야식 배달이 20분 지연돼서 귀여운 분노를 남길 때
+    text: '화가 머리끝까지 나네 / 화 : 162'
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-05
+risk:
+  level: low
+  note: 관용어를 비튼 말장난이라 저작권 걱정은 없지만, 친하지 않은 사람 키를 놀리면 기분 상할 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 장난스러운 짜증
+  - 키 놀림
+  - 최애 자랑
+  - 분위기 전환
+  see:
+  - X 캡처
+  - 키 숫자 표기
+  topic:
+  - 말투·대사
+  - 표정 짤
+  from:
+  - X
+  find:
+  - 화 120cm 드립
+  - 분노를 키로 표현
+  - 화 9cm 귀여운 캐릭터
+  - 머리끝까지 화남 숫자
+variants:
+- text: '화가 머리 끝까지 나네 화: 175'
+  note: '트렌드어워드 #442에 실린 용례'
+  src: https://maily.so/trendaword/posts/d5ryjlw4r1w
+  text_en: 'I''m mad to the top of my head. Anger: 175.'
+  note_en: 'Usage example cited in Trend A Word #442.'
+- text: '화 : 120cm'
+  note: 캐릿에서 소개한 초기 답글 형식
+  src: https://www.careet.net/1751
+  text_en: 'Anger: 120cm'
+  note_en: Original reply format introduced by Careet.

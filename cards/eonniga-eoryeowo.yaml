@@ -1,0 +1,113 @@
+id: eonniga-eoryeowo
+name:
+  ko: 언니가 어려워, 언니가 불편해
+  en: Is unni intimidating? Are you uncomfortable around me?
+aliases:
+- 언니가 불편해
+- 언니가 어려워 언니가 불편해 언니가 잘할게
+- 형이 어려워 형이 불편해
+- 리노 형이 어려워
+kind: scene
+origin:
+  region: kr
+  source: 스트레이 키즈 공식 유튜브 숏폼(리노·아이엔)
+  year: null
+  who: 리노(스트레이 키즈), 아이엔(스트레이 키즈)
+  line: 형이 어려워? 형이 불편해?
+  look: 사탕을 문 리노가 진지한 표정으로 아이엔에게 다가와 묻는 장면
+  verified: checked
+  src: https://fannstar.tf.co.kr/fnnews/read/257751
+  src2: https://theqoo.net/square/4311448734
+fetch:
+  query:
+  - 형이 어려워 형이 불편해 리노
+  - 언니가 어려워 언니가 불편해 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=8PFgRuj43FE
+    start: '0:02.3'
+    end: '0:04.7'
+    note: Stray Kids — 리노가 원조 대사 '형이 어려워? 형이 불편해?'를 2025년 12월에 다시 한 공식 숏폼
+  local: null
+meaning: 능청스럽고 진지한 말투로 친근함을 강요하며 놀리는 상황극
+explain: 스트레이 키즈 리노가 막내 아이엔에게 '형이 어려워? 형이 불편해?'라고 장난스럽게 따져 물은 말이 원조다. 영상통화 팬사인회 멘트로 돌다가 2025년 말 챌린지가 되며 '언니가 어려워,
+  언니가 불편해'로도 퍼졌다. 서먹하게 구는 후배나 친구를 장난으로 몰아세울 때 쓴다.
+meaning_en: A playful interrogation meme originating from Stray Kids' Lee Know asking I.N 'Am I intimidating? Are
+  you uncomfortable?' later adapted into an 'unni' challenge.
+emotion:
+- 장난
+- 능청
+- 귀여움
+use_when:
+- 신입 후배나 조원이 말수가 적을 때 장난으로 분위기를 풀 때
+- 오랜만에 만난 친구가 어색하게 존댓말을 쓸 때
+- 반려견이나 고양이가 눈을 피하고 도망갈 때 상황극으로
+- 동생이 방문을 닫고 나오지 않을 때 문 앞에서 농담으로
+use_when_en:
+- When teasing a quiet new junior to break the ice
+- When a friend you haven't seen in a while acts awkwardly polite
+- When joking with a pet that keeps avoiding eye contact
+- When knocking on your sibling's door in a playful mock-interrogation
+avoid:
+- 실제 직장·학교에서 위계 압박으로 느껴질 수 있는 자리
+- 상대가 진짜로 거리를 두고 싶어 하는 관계
+avoid_en:
+- Real workplace or school hierarchies where it feels like pressure
+- Relationships where the other person genuinely wants space
+swap:
+  keep:
+  - 어려워? 불편해? 연달아 묻는 진지한 톤
+  change:
+  - 호칭(형이/언니가/누나가/오빠가)
+  - 상대 반응
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 질문 2.5초쯤을 그대로 쓰고 바로 뒤에 상대가 눈을 피하거나 웃는 컷을 붙인다.
+  example:
+    situation: 고양이가 간식만 받고 바로 침대 밑으로 들어갔을 때
+    text: 언니가 어려워? 언니가 불편해?
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-12
+risk:
+  level: high
+  note: 아이돌 공식 영상이라 원본 클립은 저작권 주의가 필요하고 말투만 패러디하는 게 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 리노
+  - 아이엔
+  works:
+  - 스트레이 키즈 공식 유튜브
+  situations:
+  - 장난
+  - 상황극
+  - 챌린지
+  - 어색함
+  see:
+  - 흰 무대의상
+  - 사탕
+  - 진지한 표정
+  - 남자 아이돌
+  topic:
+  - 유튜버·스트리머
+  - 말투·대사
+  - 춤
+  - 틱톡 챌린지
+  - 아이돌
+  from:
+  - 스트레이 키즈
+  - 틱톡
+  find:
+  - 스키즈 리노 아이엔 밈
+  - 내가 불편해 챌린지
+  - 형이 어려워 원조
+  - 언니가 잘할게 밈

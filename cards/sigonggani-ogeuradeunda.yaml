@@ -1,0 +1,118 @@
+id: sigonggani-ogeuradeunda
+name:
+  ko: 시공간이 오그라든다!
+  en: Space and time are crumpling up (cringe)
+aliases:
+- 으아 오그라든다
+- 시공간이 오그라들고 있어
+- 오글거린다 이말년
+kind: line
+origin:
+  region: kr
+  source: 웹툰 이말년씨리즈 38화 (이말년)
+  year: null
+  who: 이말년씨리즈 속 등장인물
+  line: 으아 오그라든다!!! / 시공간이 오그라들고 있어!!!
+  look: '웹툰 컷: 놀란 얼굴 클로즈업에 큰 글씨 대사가 뜨는 형식. 이말년 특유의 거친 선화.'
+  verified: web
+  src: https://namu.wiki/w/%EC%8B%9C%EA%B3%B5%EA%B0%84%EC%9D%B4%20%EC%98%A4%EA%B7%B8%EB%9D%BC%EB%93%A0%EB%8B%A4%21
+  src2: https://theqoo.net/square/2121412520
+fetch:
+  query:
+  - 시공간이 오그라든다 이말년
+  - 이말년씨리즈 38화 오그라든다
+  urls: []
+  local: null
+meaning: 시공간까지 오그라들 만큼 오글거린다는 말
+explain: 웹툰 '이말년씨리즈' 38화에 나온 장면에서 나왔다. 손발이 오그라드는 걸로 모자라 시간과 공간마저 쪼그라든다고 과장한 표현이다. 느끼하거나 겉멋 든 말을 듣고 견디기 힘들 때 쓴다.
+meaning_en: So cringey that space and time curl up
+emotion:
+- 오글거림
+- 민망
+- 웃김
+use_when:
+- 중학교 때 쓴 다이어리를 이삿짐에서 발견해 읽을 때
+- 친구가 연인에게 보낼 시를 소리 내어 읽어 줄 때
+- 회식에서 팀장이 우리는 가족이라며 건배사를 길게 할 때
+- 내가 새벽에 올린 감성 글을 아침에 다시 봤을 때
+use_when_en:
+- When you find your middle school diary while moving
+- When a friend reads aloud the poem for their partner
+- When your boss gives a long 'we are family' toast
+- When you reread your own late-night post in the morning
+avoid:
+- 웹툰 원본 컷을 그대로 쓰기
+avoid_en:
+- Using the original webtoon panel as is
+swap:
+  keep:
+  - '''시공간이 오그라든다'' 과장 표현'
+  change:
+  - 오글거리는 대상(앞 자막)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 오글거리는 대사가 끝나자마자 화면을 가운데로 구기듯 줄이며 대사를 크게 띄운다.
+  example:
+    situation: 일기장 읽는 영상
+    text: 시공간이 오그라든다!
+    situation_en: A diary-reading video
+    text_en: space-time is crumpling!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 웹툰 컷은 작가의 저작물이라 글자 패러디로 쓰는 게 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이말년
+  works:
+  - 이말년씨리즈
+  situations:
+  - 오글거림
+  - 민망
+  - 흑역사
+  - 낯간지러움
+  see:
+  - 웹툰
+  - 놀란 얼굴
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 이말년씨리즈
+  - 이말년
+  find:
+  - 오글거릴 때
+  - 손발 오그라듦
+  - 민망한 상황
+  - 공간이 접히는 느낌
+  - 닭살 돋을 때
+  - 웹툰 컷
+  - 크린지
+variants:
+- text: 갤평가 좀 그만해 시공간이 오그라든다
+  note: 디시 갤 글 제목(2024-09)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=travelyoutuber2022&no=82734
+  best: true
+  text_en: Stop rating the gallery, 시공간이 오그라든다 (so cringey space-time shrinks)
+  note_en: DC gallery post title (2024-09)
+- text: 이렇게 된 이상 청와대로 간다 / 하하 개판이네 / 마음을 비우게 큰일이다
+  note: 이말년 시리즈에서 유행한 밈 목록(더쿠 글)
+  src: https://theqoo.net/square/2121412520
+  use: false
+- text: 어떤 거짓말쟁이라도 달은 속일수없어 / 시공간이 오그라든다ㄷㄷ
+  note: '디시 갤 글(2026-07): 오글거리는 문구를 인용하고 반응'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=uspolitics&no=3344348
+  text_en: '"No liar can ever fool the moon" / 시공간이 오그라든다 (space-time is cringing), yikes'
+  note_en: DC Inside post (2026-07) reacting to a cringey quote

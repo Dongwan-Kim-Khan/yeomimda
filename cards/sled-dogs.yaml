@@ -1,0 +1,104 @@
+id: sled-dogs
+name:
+  ko: 썰매개
+  en: Sled dogs (one dragged)
+aliases:
+- 끌려가는 개
+- 썰매 끄는 개
+kind: format
+origin:
+  region: kr
+  source: 인스타 릴스 onlyshadabansari 계정의 영상
+  year: null
+  who: null
+  line: null
+  src: https://www.instagram.com/reel/Dgh89YhCok9/
+  look: 개 여러 마리가 썰매를 끌고 한 마리만 질질 끌려감
+  verified: local
+fetch:
+  query: []
+  urls: []
+  local: null
+meaning: 다들 열심히 하는데 나만 끌려가는 상황(팀플·AI 도구들)
+explain: 개 여러 마리가 썰매를 끄는데 한 마리만 질질 끌려가는 인스타그램 릴스 영상. 다들 열심히 하는데 나만 끌려가는 상황을 가리키며, 조별과제 등에서 쓴다.
+meaning_en: Sled dogs pulling while one gets dragged — everyone works hard while I'm just dragged along (group projects,
+  AI tools).
+emotion:
+- 무임승차
+- 자조
+use_when:
+- 여럿이 일하고 나는 끌려가는 구도
+- 도구 여러 개를 쓰는 나
+- 조별과제에서 다들 열심히 하는데 나만 따라가기 바쁠 때
+- 가족 여행에서 모두 짐 옮기는데 나는 지쳐 끌려갈 때
+- 스터디 그룹에서 다들 앞서 나가는데 나만 뒤처질 때
+use_when_en:
+- Others working while I'm dragged along
+- Me using several tools at once
+- When everyone else works hard in the group project and you barely keep up
+- When the whole family hauls luggage and you're dragged along exhausted
+- When your study group races ahead and you lag behind
+avoid:
+- 원본 영상을 그대로 다시 올리기(재업로드 노출 감소·신고 위험)
+- '''기대'' 장면 없이 끌려가는 장면만 쓰기'
+avoid_en:
+- Re-uploading the original video as is (lower reach, report risk)
+- Using only the dragged scene without the 'expectation' scene
+swap:
+  keep:
+  - 끌려가는 한 마리 = 나
+  change:
+  - 개 머리 위 라벨(로고·이름)
+edit:
+  layout: full
+  sec: 6
+  audio: none
+  note: 라벨+대사는 한 상자로 붙인다(따로 두면 로고를 가림). 앞에 '기대' 장면을 붙이면 0초에 웃음 구조가 선다.
+  example:
+    situation: 팀플 썰매
+    text: '(끌고 가는 개: 조원들 / 끌려가는 개: 나)'
+    situation_en: Group project sled
+    text_en: '(dogs pulling: teammates / dog being dragged: me)'
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+risk:
+  level: high
+  note: 원본 영상을 그대로 다시 올리면 노출이 줄거나 신고당할 수 있어요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people: []
+  works: []
+  situations:
+  - 팀플
+  - 혼자 끌려감
+  - 남들은 열심히
+  - AI 도구
+  - 무임승차 반대
+  - 나만 뒤처짐
+  see:
+  - 개
+  - 강아지
+  - 썰매
+  - 동물
+  topic:
+  - 동물
+  - 인터넷 문화
+  - 학교
+  from:
+  - 인스타 릴스
+  find:
+  - 끌려가는 개
+  - 질질 끌려가는 강아지
+  - 썰매 끄는 개들
+  - 나만 뒤처짐
+  - 팀플 무임승차
+  - 열심히 하는 사이 끌려감
+  - 한 마리만 늘어짐
+variants: []

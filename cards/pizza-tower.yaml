@@ -1,0 +1,110 @@
+id: pizza-tower
+name:
+  ko: 피자타워 스크리밍 밈
+  en: Hey Italian Man / Peppino Scream
+aliases:
+- Hey Italian Man
+- Peppino Scream
+- 페피노 비명
+kind: scene
+origin:
+  region: global
+  source: 'Pizza Tower: Boo(B) or Boo? (LYON S.P.D)'
+  year: 2023
+  who: 페피노 스파게티
+  line: (비명) — Hey, Italian man! Huh?
+  look: 3D 캐릭터들이 화면을 하나씩 들여다보고 연쇄적으로 비명을 지르는 장면
+  verified: checked
+  src: https://namu.wiki/w/Pizza%20Tower%20Screaming%20meme
+  src2: https://knowyourmeme.com/memes/hey-italian-man-peppino-scream
+fetch:
+  query:
+  - Pizza Tower Boo or Boo screaming meme
+  - Hey Italian Man Peppino scream
+  urls:
+  - url: https://www.youtube.com/watch?v=PwHS3nrMlbE
+    start: '0:22.8'
+    end: '0:30.5'
+    note: 페피노가 비명 지르자 노이즈·페퍼맨이 차례로 다가와 같이 비명 지르는 장면
+  local: null
+meaning: 한 명이 보고 비명 지르자 다들 달려와 같이 놀라는 리액션
+explain: 게임 〈피자 타워〉 캐릭터로 만든 유튜버 LYON S.P.D의 2023년 4월 3D 게리 모드 영상에서 시작됐다. 페피노가 버튼을 눌러 화면 글자가 바뀌는 걸 보고 비명을 지르자 노이즈·페퍼맨·피자페이스
+  등이 차례대로 와서 똑같이 소리를 지른다. 충격적인 화면을 돌려 보며 같이 경악할 때 쓴다.
+meaning_en: A 2023 Garry's Mod Pizza Tower clip where characters arrive one by one to check why Peppino is screaming,
+  only to join in.
+emotion:
+- 경악
+- 비명
+- 혼란
+- 웃김
+use_when:
+- 단체방에 뜬 충격적인 성적표나 공지를 다 같이 열어 볼 때
+- 친구들이 한 명씩 폰을 넘겨보다가 똑같이 굳어 버릴 때
+- 코드나 문서가 통째로 깨진 화면을 팀원들과 같이 볼 때
+- 황당한 실수를 뒤늦게 차례대로 알아챌 때
+use_when_en:
+- When everyone in a group chat opens a shocking grade or notice one by one
+- When friends pass a phone around and each freezes in horror
+- When teammates check a broken document or code base together
+- When everyone realizes a silly mistake in a chain reaction
+avoid:
+- 실제 공포·범죄·사고 현장 반응으로 쓰기
+- 자극적인 원본 버튼 글자 장면을 아동 대상 영상에 그대로 넣기
+avoid_en:
+- Using as a reaction to real crimes, tragedies, or accidents
+- Leaving the original suggestive button gag in kid-friendly videos
+swap:
+  keep:
+  - 한 명씩 다가와 화면 보고 비명 지르는 연쇄 구도
+  - 거친 비명 사운드
+  change:
+  - 화면에 띄우는 충격적인 대상이나 글자
+edit:
+  layout: hero
+  sec: 7.5
+  audio: original
+  note: 화면이 비명 지르는 대상을 앞에 1초 띄우고, 연쇄 비명 소리는 음량을 조금 줄여 맞춘다.
+  example:
+    situation: 팀플 파일 최종본을 열어 봤는데 글꼴이 다 깨져 있을 때
+    text: (다 같이 연쇄 비명)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2023-04
+risk:
+  level: high
+  note: 팬 3D 영상이라도 원작 캐릭터와 음원 저작권은 원작자에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 페피노 스파게티
+  - LYON S.P.D
+  works:
+  - 피자 타워
+  situations:
+  - 연쇄 경악
+  - 단체 충격
+  - 비명
+  - 과장 리액션
+  see:
+  - 3D 피자 캐릭터
+  - 화면 들여다봄
+  - 비명 지르는 표정
+  topic:
+  - 게임
+  - 유튜버·스트리머
+  - 영어권 밈
+  - 효과음
+  from:
+  - 피자 타워
+  find:
+  - 캐릭터들이 줄줄이 비명 지르는 짤
+  - 이탈리아 아저씨 비명 영상
+  - 게리모드 피자 캐릭터
+  - 화면 보고 다 같이 소리 지름

@@ -1,0 +1,127 @@
+id: i-bet-hes-thinking-about-other-women
+name:
+  ko: 다른 여자 생각하겠지
+  en: I Bet He's Thinking About Other Women
+aliases:
+- He's Probably Thinking About Other Girls
+- 침대 딴생각
+- 딴 생각 하는 남자
+kind: image
+origin:
+  region: global
+  source: 2016년 말 스페인어권 인터넷에서 돌기 시작한 침대 사진 밈
+  year: 2016
+  who: 침대에 나란히 누운 커플
+  line: I bet he's thinking about other women.
+  look: 왼쪽엔 노려보는 여자, 오른쪽엔 천장 보고 멍때리는 남자가 나란히 침대에 누운 가로형 사진.
+  verified: web
+  src: https://knowyourmeme.com/memes/i-bet-hes-thinking-about-other-women
+  src2: https://imgflip.com/meme/I-Bet-Hes-Thinking-About-Other-Women
+fetch:
+  query:
+  - I Bet He's Thinking About Other Women template
+  - 다른 여자 생각하겠지 짤
+  urls:
+  - url: https://imgflip.com/meme/I-Bet-Hes-Thinking-About-Other-Women
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/1tl71a.jpg
+  page: https://imgflip.com/meme/I-Bet-Hes-Thinking-About-Other-Women
+  file: cache/_templates/i-bet-hes-thinking-about-other-women.jpg
+  size:
+  - 1654
+  - 930
+  blank: true
+  animated: false
+  boxes:
+  - name: 여자 속마음(착각)
+    x: 0.02
+    y: 0.66
+    w: 0.43
+    h: 0.3
+    style: outline
+    align: center
+    valign: bottom
+  - name: 남자 실제 잡생각
+    x: 0.48
+    y: 0.66
+    w: 0.5
+    h: 0.3
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: 글자 없는 고화질 원본 빈 틀.
+meaning: 심각한 의심과 달리 엉뚱한 생각 중인 반전 짤
+explain: 2016년 말 스페인어권에서 돌기 시작한 침대 사진 밈이다. 한 사람은 상대가 딴사람을 생각한다고 의심하는데, 정작 상대는 말도 안 되는 잡생각에 빠져 있다. 속사정이 허무할 만큼 다를
+  때 쓴다.
+meaning_en: 'Twist image: one person suspects something serious, but the other is actually thinking about something
+  totally pointless.'
+emotion:
+- 반전
+- 엉뚱함
+- 웃김
+- 공감
+use_when:
+- 말없이 창밖만 보는 친구가 사실 붕어빵 가게를 떠올릴 때
+- 데이트 중 조용한 애인이 가스 불을 껐나 되짚고 있을 때
+- 회의에서 미간을 찌푸린 동료가 주차비를 계산 중일 때
+- 누워서 천장만 보는 룸메이트가 공룡 팔 길이를 고민할 때
+use_when_en:
+- When a silent friend staring outside is picturing fish-shaped bread
+- When your quiet date is wondering if the stove is off
+- When a frowning coworker is just adding up parking fees
+- When your roommate on the bed is pondering dinosaur arm length
+avoid: []
+swap:
+  keep:
+  - 왼쪽 노려보는 표정과 오른쪽 멍한 시선의 대비
+  change:
+  - 여자 말풍선(심각한 오해)
+  - 남자 말풍선(실제 엉뚱한 생각)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 두 사람이 말없이 있는 컷에 의심하는 속마음 자막을 먼저, 엉뚱한 속마음 자막을 뒤에 따로 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 실존 일반인 모델이 나온 스톡 사진이라 얼굴을 바꾸거나 쓰지 않는 쪽이 안전해요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: He's probably thinking about some other women; RACECAR spelled backwards is RACECAR
+  note: imgflip 사용자 짤. 아래 칸 남자는 쓸데없는 생각 중
+  src: https://imgflip.com/i/4jtfae
+  best: true
+  note_en: 'imgflip user: guy in bottom panel thinking nonsense'
+labels:
+  see:
+  - 침대
+  - 남자
+  - 여자
+  topic:
+  - 연애
+  - 영어권 밈
+  - 표정 짤
+  find:
+  - 침대에 누운 커플
+  - 멍때리는 남자
+  - 천장 보는 남자
+  - 노려보는 여자
+  - 딴생각하는 남자
+  - 엉뚱한 생각 반전
+  - 누워서 딴생각

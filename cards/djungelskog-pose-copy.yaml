@@ -1,0 +1,114 @@
+id: djungelskog-pose-copy
+name:
+  ko: 융엘스코그 카피 챌린지
+  en: Djungelskog pose-copy challenge
+aliases:
+- 융엘스코그 챌린지
+- 오랑우탄 인형 포즈 따라하기
+- 인형 던져 따라하기
+kind: format
+origin:
+  region: global
+  source: 인스타그램 릴스 챌린지(IKEA 융엘스코그 오랑우탄 봉제인형, 2026)
+  year: 2026
+  who: 릴스 크리에이터·기관 계정
+  line: null
+  look: 봉제 오랑우탄 인형을 바닥에 던지고 떨어진 모양을 그대로 따라 하는 영상. 여럿이 하면 군무처럼 보임.
+  verified: web
+  src: https://www.memenews.kr/memes/129
+  src2: https://mktpla.net/2026/12/01/%EC%9C%A0%ED%96%89-%EC%9D%B4%EC%A0%9C-%EA%B3%B6%EA%B0%90-%EC%A7%80%EB%82%98%EA%B0%80%EA%B8%B0-%EC%A0%84%EC%97%90-%ED%83%91%EC%8A%B9%ED%95%B4%EC%95%BC-%ED%95%A0-%EC%9D%B8%EA%B8%B0-%EB%A6%B4%EC%8A%A4/
+fetch:
+  query:
+  - 융엘스코그 챌린지
+  - 오랑우탄 인형 포즈 따라하기 릴스
+  urls: []
+  local: null
+meaning: 던진 인형의 자세를 똑같이 따라 하는 놀이
+explain: '''융엘스코그''라는 이케아 봉제 오랑우탄을 바닥에 던진 뒤, 떨어진 모양대로 몸을 만들어 누가 더 비슷한지 겨루는 챌린지다. 2026년 11월 릴스에서 유행했고 다른 인형으로도 한다.
+  여럿이 몸으로 웃길 거리를 찾을 때 쓴다.'
+meaning_en: Toss a plush toy and copy the pose it lands in
+emotion:
+- 웃김
+- 귀여움
+- 경쟁
+use_when:
+- 엠티 숙소에서 벌칙 게임이 다 떨어졌을 때
+- 동아리 마스코트 인형으로 신입 모집 영상을 찍을 때
+- 집에서 심심해하는 조카들과 몸으로 놀아 줄 때
+- 팀 회식 내기로 누가 인형처럼 더 잘 널브러지나 겨룰 때
+use_when_en:
+- When the retreat runs out of penalty games
+- When you film a recruiting video with the club mascot plush
+- When you need to entertain bored nieces and nephews
+- When coworkers bet on who can flop most like the plushie
+avoid:
+- 다치기 쉬운 자세 따라 하기
+- 제품 광고처럼 보이는 상표 노출
+avoid_en:
+- Copying poses that could easily cause injury
+- Showing the brand so it looks like a product ad
+swap:
+  keep:
+  - 던진 인형 모양을 몸으로 복사
+  - 누가 더 비슷한지 견주기
+  change:
+  - 인형 종류(없으면 집 인형)·참여 인원
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 인형이 떨어지는 순간을 위에서 찍고, 같은 각도에서 따라 누운 사람을 바로 이어 붙여 둘을 번갈아 보여 준다.
+  example:
+    situation: 동아리방 인형 던져 놓고 포즈 따라 하기
+    text: 조원 5명이 인형 포즈 군무
+    situation_en: Tossing a plush in the club room and copying its pose
+    text_en: Five teammates doing the plush pose in sync
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: mid
+  note: IKEA 제품과 이름이 나오는 형식이라 로고와 상품 페이지는 쓰지 마세요. 다른 인형으로도 할 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - IKEA 융엘스코그
+  situations:
+  - 따라하기
+  - 인형
+  - 단체 영상
+  - 몸개그
+  - 동아리 홍보
+  see:
+  - 인형
+  - 오랑우탄
+  - 춤
+  topic:
+  - 틱톡 챌린지
+  - 동물
+  - 인터넷 문화
+  from:
+  - 이케아
+  - IKEA
+  find:
+  - 인형 던져서 자세 따라하기
+  - 봉제 인형 포즈
+  - 바닥에 떨어진 인형 모양
+  - 인형처럼 눕기
+  - 누가 더 비슷한지
+  - 군무처럼 보이는 영상
+  - 이케아 오랑우탄
+  - 인형 자세 모방
+variants:
+- text: 직원이 원숭이 인형 포즈를 따라 하는 챌린지
+  note: '마케팅플래닛: 경기도국민안전체험관 사례'
+  src: https://mktpla.net/2026/12/01/%EC%9C%A0%ED%96%89-%EC%9D%B4%EC%A0%9C-%EA%B3%B6%EA%B0%90-%EC%A7%80%EB%82%98%EA%B0%80%EA%B8%B0-%EC%A0%84%EC%97%90-%ED%83%91%EC%8A%B9%ED%95%B4%EC%95%BC-%ED%95%A0-%EC%9D%B8%EA%B8%B0-%EB%A6%B4%EC%8A%A4/
+  use: false

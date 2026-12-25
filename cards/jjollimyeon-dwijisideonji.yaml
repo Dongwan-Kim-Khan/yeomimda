@@ -1,0 +1,108 @@
+id: jjollimyeon-dwijisideonji
+name:
+  ko: 쫄리면 뒈지시든지
+  en: 'If you''re scared, go die, then. (Tazza: The High Rollers)'
+aliases:
+- 쫄리면 뒈지시든가
+- 타짜 쫄리면
+- 고니 쫄리면 뒈지시든지
+- 타짜 조승우 도발
+kind: scene
+origin:
+  region: kr
+  source: 타짜 (영화) 고니와 아귀의 마지막 판
+  year: 2006
+  who: 고니(조승우 분)
+  line: 쫄리면 뒈지시든지.
+  look: 어두운 방에서 젊은 남자가 상대를 노려보며 낮게 깔고 말하는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%ED%83%80%EC%A7%9C(%EC%98%81%ED%99%94)/%EB%AA%85%EB%8C%80%EC%82%AC
+  src2: https://blog.naver.com/writer_stopped/224431805781
+fetch:
+  query:
+  - 타짜 쫄리면 뒈지시든지
+  urls:
+  - url: https://www.youtube.com/watch?v=XtqIpsPf5Mg
+    start: '1:07.5'
+    end: '1:09.8'
+    note: 고니가 아귀에게 '쫄리면 뒈지시든지'라고 도발하는 장면
+  local: null
+meaning: 겁나면 물러서라고 상대를 도발하는 승부수
+explain: 영화 〈타짜〉(2006) 마지막 판에서 고니(조승우)가 아귀에게 "내 돈 모두하고 내 손모가지 건다"고 한 뒤 이어서 내뱉은 말이다. 자신 있게 판돈을 걸며 겁나면 빠지라고 도발하는 말로,
+  큰 승부를 걸 때 쓴다.
+meaning_en: 'A taunt thrown after going all in: if you''re scared, back out.'
+emotion:
+- 도발
+- 자신감
+- 배짱
+use_when:
+- 조별 발표에서 자기 아이디어에 전부 걸겠다고 선언할 때
+- 팀 게임 마지막 판에서 올인하며 상대를 도발할 때
+- 친구와 치킨 내기에서 이길 자신이 있을 때
+- 동아리 회장 선거에서 공약을 끝까지 밀어붙이겠다고 할 때
+use_when_en:
+- When you bet everything on your idea in a group presentation
+- When you go all in on the last round of a team game and taunt the other side
+- When you're sure you'll win a chicken bet with a friend
+- When you vow to push your campaign promise all the way in a club election
+avoid:
+- 실제 도박·내기를 부추기는 영상
+- 광고·공모전에 원본 장면 그대로 쓰기
+avoid_en:
+- Videos that encourage real gambling or betting
+- Using the original movie scene as-is in ads or contests
+swap:
+  keep:
+  - 낮게 깔고 노려보는 도발 톤
+  change:
+  - 걸어 놓은 것
+  - 도발하는 상대
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 2초쯤, 원래 소리 그대로. 걸어 놓은 것을 보여 주는 장면 뒤에 붙인다.
+  example:
+    situation: 팀플에서 내 아이디어에 전부 걸겠다고 말할 때
+    text: 쫄리면 뒈지시든지
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 조승우
+  works:
+  - 타짜
+  situations:
+  - 도발
+  - 승부
+  - 올인
+  - 배짱
+  see:
+  - 어두운 방
+  - 화투판
+  - 젊은 남자
+  - 노려봄
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 타짜
+  find:
+  - 조승우 도발 장면
+  - 타짜 마지막 판
+  - 쫄리면 뒈지시든가
+  - 고니 아귀 대결
+  - 손모가지 건다

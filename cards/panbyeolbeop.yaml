@@ -1,0 +1,119 @@
+id: panbyeolbeop
+name:
+  ko: 판별법 밈
+  en: null
+aliases:
+- 판별법 알려드리겠습니다
+- 아니구욤
+- 흔히들 예상하는 게
+- 메탈슬러그 판별법
+- onecoinmetalslug
+kind: format
+origin:
+  region: kr
+  source: 인스타에 올라온 메탈슬러그 판별법 영상
+  note: 늘어지는 발음과 '여기서 봐야 하는 것은' 같은 이음말을 흉내 내는 것이 핵심이다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/148
+fetch:
+  query:
+  - 판별법 밈
+  urls: []
+  local: null
+meaning: 진지한 말투로 뻔한 판별 기준을 늘어놓는 밈
+explain: 인스타의 한 메탈슬러그 판별 영상에서 나온 말투다. 사람들이 예상하는 답은 아니라며 말을 길게 끌다가, 마지막에 누구나 아는 사실을 대단한 공식처럼 내놓는다. 음식, 스포츠, 팬 활동
+  등에서 무언가를 가려내는 척하며 웃길 때 쓴다.
+meaning_en: A mock-serious explanation that ends in a painfully obvious rule
+emotion:
+- 진지
+- 엉뚱
+use_when:
+- 라면 고수를 알아보는 엉뚱한 기준을 설명할 때
+- 진지한 말투로 학식 맛집 고르는 법을 말할 때
+- 룸메가 잠든 척하는지 가려내는 법을 알려 줄 때
+- 누구나 아는 사실을 대단한 발견처럼 발표할 때
+use_when_en:
+- Explaining a ridiculous test for spotting a ramen expert
+- Seriously describing how to pick the best cafeteria menu
+- Teaching how to tell if your roommate is fake sleeping
+- Presenting an obvious fact as a great discovery
+avoid:
+- 실존 인물·집단을 비하하는 기준으로 쓰기
+- '''흔히들 예상하는 게~'' 서두 없이 쓰기'
+- 진지한 말투를 빼고 쓰기(진지함이 핵심)
+avoid_en:
+- Using it as a standard to put down real people or groups
+- Without the opener 'Most people would expect…'
+- Dropping the serious tone (seriousness is the point)
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: '''흔히들 예상하는 게~'', ''아니구욤''을 늘어지게 읽고 잠깐 뜸을 들인 뒤 ''많이 먹는다? 대식가입니다'' 같은 결론을 크게 띄운다.'
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-6
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - onecoinmetalslug(인스타그램 계정)
+  works:
+  - 메탈슬러그 판별법 영상
+  situations:
+  - 판별
+  - 말투 밈
+  - 과한 해설
+  - 대식가
+  - 팬덤
+  - 맛집
+  - 스포츠
+  see:
+  - 게임 화면
+  topic:
+  - 게임
+  - 말투·대사
+  from:
+  - 메탈슬러그
+  find:
+  - 판별법 알려드립니다
+  - 엉뚱한 기준
+  - 진지한 설명
+  - 흔히들 예상하는
+  - 이상한 구별법
+  - 인스타 설명 영상
+  - 아니구욤
+  - 진지하게 헛소리
+variants:
+- text: 2026 발롱도르 판별법 알려드리겠습니다
+  note: 유튜브 영상 제목, 축구 수상자를 따질 때
+  text_en: Here's how to tell who wins the 2026 Ballon d'Or
+  note_en: YouTube title; judging who should win the football award
+  src: https://www.youtube.com/watch?v=-smj94_o4FQ
+  best: true
+- text: 자 찐 모아 판별법 알려드리겠습니다
+  note: 스포티파이 코리아 X 글, 팬 감상회 홍보
+  text_en: Okay, here's how to spot a real MOA (TXT fan)
+  note_en: Spotify Korea post on X promoting a listening party (seen in search results)
+  src: https://x.com/i/status/2076592470230495422
+- text: 자‼️진짜 맛있는 여름 말차 판별법 알려드리겠습니다 🌿
+  note: 투썸플레이스 X 글, 신메뉴 홍보
+  text_en: Okay‼️ Here's how to tell a truly tasty summer matcha 🌿
+  note_en: A Twosome Place (cafe chain) post on X for a new drink (seen in search results)
+  src: https://x.com/i/status/2072235916429762981

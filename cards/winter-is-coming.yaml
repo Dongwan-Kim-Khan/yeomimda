@@ -1,0 +1,104 @@
+id: winter-is-coming
+name:
+  ko: 겨울이 오고 있다
+  en: Brace Yourselves, Winter is Coming
+aliases:
+- Winter is coming
+- Brace yourselves
+- 윈터 이즈 커밍
+- 네드 스타크 짤
+kind: image
+origin:
+  region: global
+  source: 드라마 〈왕좌의 게임〉 네드 스타크 짤
+  year: 2011
+  who: 네드 스타크(숀 빈 분)
+  line: Brace yourselves, winter is coming
+  look: 털옷을 입은 네드 스타크가 심각한 얼굴로 칼을 잡고 고개 숙인 구도
+  verified: web
+  src: https://www.dailydot.com/entertainment/meme-history-winter-is-coming/
+  src2: https://knowyourmeme.com/memes/brace-yourselves-winter-is-coming
+fetch:
+  query:
+  - Brace yourselves winter is coming meme
+  - 네드 스타크 겨울이 오고 있다 짤
+  urls: []
+  local: null
+meaning: 곧 닥칠 일에 대비하라는 경고
+explain: '''Winter is coming''은 〈왕좌의 게임〉 스타크 가문의 가언. 2011년 네드 스타크 사진에 ''Brace yourselves''를 붙인 짤이 퍼지며 ''X is coming''
+  틀이 됐다. 뻔히 다가오는 일을 비장하게 예고할 때 쓴다.'
+meaning_en: A Game of Thrones image macro warning that something inevitable is coming.
+emotion:
+- 비장
+- 경고
+- 각오
+use_when:
+- 기말고사 시간표가 공지됐을 때
+- 난방비 고지서가 올 계절이 시작됐을 때
+- 연말 송년회 일정이 줄줄이 잡힐 때
+- 설 연휴 친척들의 질문 공세가 다가올 때
+- 게임 대규모 패치 전날 랭커들이 긴장할 때
+use_when_en:
+- When the finals timetable is posted
+- When heating-bill season begins
+- When year-end parties start stacking up
+- When relatives' New Year questions are approaching
+- The night before a huge game patch
+avoid:
+- 실제 재난·한파 피해 속보
+- 드라마 사진을 광고에 그대로 쓰기
+avoid_en:
+- Breaking news about real disasters or cold-wave damage
+- Using the show's still in ads
+swap:
+  keep:
+  - '''Brace yourselves, ○○ is coming'' 틀'
+  change:
+  - 다가오는 것
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 사진 위아래에 흰 글씨 두 줄, 2초. 낮은 북소리를 한 번 넣는다.
+  example:
+    situation: 기말 일주일 전 공지를 봤을 때
+    text: 마음의 준비를 해라, 기말이 오고 있다
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2011-08
+risk:
+  level: mid
+  note: 드라마 홍보 사진이라 상업용으로는 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 숀 빈
+  works:
+  - 왕좌의 게임
+  situations:
+  - 연말
+  - 겨울 시작
+  - 시험 직전
+  - 경고
+  see:
+  - 칼
+  - 털옷
+  - 남자
+  topic:
+  - 드라마
+  - 영어권 밈
+  - 표정 짤
+  from:
+  - 왕좌의 게임
+  find:
+  - 칼 든 남자 경고 짤
+  - 곧 뭐가 온다 밈
+  - 왕좌의 게임 겨울 짤
+  - 마음의 준비 해라 짤

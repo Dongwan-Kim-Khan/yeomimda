@@ -1,0 +1,114 @@
+id: jumo
+name:
+  ko: 주모~!
+  en: Jumo! (Pour me a bowl of national pride!)
+aliases:
+- 주모 드립
+- 주모 여기 국뽕 한 사발
+- 주모 샷따 내려
+kind: line
+origin:
+  region: kr
+  source: 온라인 커뮤니티 (2013년 MLB 류현진 시범경기 반응)
+  year: 2013
+  who: null
+  line: 주모! 여기 국뽕 한 사발 더!
+  look: (글·자막 밈)
+  verified: web
+  src: https://namu.wiki/w/%EC%A3%BC%EB%AA%A8%EB%93%9C%EB%A6%BD
+  src2: https://www.cineplay.co.kr/ko-kr/articles/9744
+fetch:
+  query:
+  - 주모 여기 국뽕 한 사발
+  - 주모 드립 유래
+  urls: []
+  local: null
+meaning: 한국이나 내가 응원하는 쪽이 대단한 성과를 냈을 때 신나게 취하고 싶다는 표현
+explain: 2013년 3월 메이저리그 시범경기에서 류현진이 4이닝을 완벽히 막아내자 커뮤니티에서 사극 주막 말투로 '국뽕'을 한 사발 주문하는 농담이 나온 데서 시작됐다. 처음엔 지나친 자국 찬양을
+  비꼬았지만 지금은 기쁜 소식을 유쾌하게 축하하거나 '주모~! 샷따 내려'처럼 흥을 띄울 때 쓴다.
+meaning_en: A playful tavern-call meme started in 2013 after Ryu Hyun-jin's MLB spring training outing, jokingly
+  ordering another bowl of national pride whenever Korea or a favorite team shines.
+emotion:
+- 환호
+- 자부심
+- 유쾌함
+- 과장
+use_when:
+- 한국 선수가 해외 리그나 올림픽에서 결승골·금메달을 땄을 때
+- 한국 영화나 드라마가 해외 시상식에서 큰 상을 휩쓸었을 때
+- 해외 여행 중 현지 식당에서 한국 노래나 한글 안내문을 반갑게 발견했을 때
+- 내가 응원하는 팀이나 가수가 기적 같은 역전승을 거뒀을 때
+use_when_en:
+- When a Korean athlete scores a winning goal or takes gold overseas
+- When a Korean movie or show sweeps major international awards
+- When spotting Korean signage or K-pop unexpectedly while traveling abroad
+- When a team or artist you cheer for pulls off a huge comeback
+avoid:
+- 다른 나라나 선수를 깎아내리는 배타적 민족주의 영상
+- 확인되지 않은 가짜 해외 반응으로 억지 자부심을 부풀리는 영상
+avoid_en:
+- Xenophobic videos belittling other countries or rival athletes
+- Exaggerating pride using fake or unverified foreign reactions
+swap:
+  keep:
+  - 사극 주막에서 외치는 '주모~!' 호칭
+  - '''국뽕 한 사발 더!'' 말투'
+  change:
+  - 축하하는 성과나 주문하는 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 기쁜 기록이나 해외 반응 화면 직후에 효과음과 함께 '주모~!' 자막을 크게 얹어 흥을 올린다.
+  example:
+    situation: 해외 인기 유튜버가 한국 편의점 음식을 극찬하는 클립을 봤을 때
+    text: 주모~! 여기 국뽕 한 사발 더 말아 줘!
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2013-03
+risk:
+  level: low
+  note: 일상 유행어라 저작권 부담은 없어요. 사극 장면이나 스포츠 중계 화면을 붙일 때만 확인해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 류현진
+  works:
+  - MLB 시범경기
+  situations:
+  - 축하
+  - 자부심
+  - 해외 성과
+  - 국위선양
+  - 역전승
+  see:
+  - 주막
+  - 막걸리 사발
+  - 트로피
+  - 경기 장면
+  topic:
+  - 스포츠
+  - 말투·대사
+  from:
+  - 온라인 커뮤니티
+  find:
+  - 주모 여기 국뽕 한 사발 더
+  - 한국인이 해외에서 상 탔을 때 밈
+  - 주모 샷따 내려 뜻
+  - 극한직업 주모 드립
+  - 스포츠 역전승 축하 댓글
+variants:
+- text: 주모, 국뽕 한 사발 더요!
+  note: 씨네플레이 기사 제목 — 봉준호 〈기생충〉 오스카 4관왕 보도
+  src: https://www.cineplay.co.kr/ko-kr/articles/9744
+  text_en: Jumo, one more bowl of national pride, please!
+  note_en: Cineplay article headline celebrating Parasite's four Oscar wins

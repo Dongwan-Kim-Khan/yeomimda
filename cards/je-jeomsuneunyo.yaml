@@ -1,0 +1,103 @@
+id: je-jeomsuneunyo
+name:
+  ko: 제 점수는요
+  en: My Score Is...
+aliases:
+- 이승철 제 점수는요
+- 슈스케 제 점수는요
+kind: line
+origin:
+  region: kr
+  source: Mnet 〈슈퍼스타K〉
+  year: 2009
+  who: 이승철
+  line: 제 점수는요
+  look: 심사위원이 심사평을 마친 뒤 잠시 뜸을 들이며 점수를 말하기 직전의 긴장되는 장면
+  verified: web
+  src: https://www.mk.co.kr/news/culture/4825348
+  src2: https://www.donga.com/news/article/all/20101025/32095371/1
+fetch:
+  query:
+  - 슈퍼스타K 이승철 제 점수는요
+  - 제 점수는요 유행어
+  urls: []
+  local: null
+meaning: 어떤 결과를 매기거나 평가하기 직전 뜸을 들이는 유행어
+explain: Mnet 오디션 프로그램 〈슈퍼스타K〉에서 심사위원 이승철 등이 점수를 말하기 전에 던진 말이다. 2010년 시즌2가 큰 인기를 끌면서 유행어가 됐다. 친구의 요리나 옷차림, 어떤 결과를
+  장난스럽게 채점할 때 쓴다.
+meaning_en: Judge Lee Seung-chul's suspenseful lead-in before revealing scores on the audition show Superstar K,
+  used when jokingly rating anything.
+emotion:
+- 긴장
+- 평가
+- 장난
+use_when:
+- 친구가 처음 끓여 준 라면이나 요리를 맛보고 점수 매길 때
+- 소개팅 상대나 코디를 두고 단톡방에서 농담 삼아 품평할 때
+- 동료가 낸 아이디어 발표를 듣고 장난스럽게 심사평을 낼 때
+- 가게 리뷰나 맛집 후기를 별점과 함께 남기며 시작할 때
+use_when_en:
+- When tasting a friend's first attempt at cooking and playfully grading it
+- When jokingly scoring an outfit in a group chat
+- When giving a dramatic mock verdict after a coworker's pitch
+- When opening a restaurant review right before giving a star rating
+avoid:
+- 진짜 입사 면접이나 공식 성적 발표 등 무거운 평가 자리
+- 외모나 인격을 점수화해 상처를 주는 발언
+avoid_en:
+- Serious official evaluations like job interviews or formal grading
+- Rating someone's appearance or character hurtfully
+swap:
+  keep:
+  - 말 뒤에 잠깐 뜸을 들이는 호흡
+  - 심사위원 같은 진지한 표정과 톤
+  change:
+  - 뒤에 붙이는 숫자와 코멘트
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 점수 공개 직전에 1초쯤 정적과 확대 효과를 넣으면 오디션 느낌이 산다.
+  example:
+    situation: 친구가 야심 차게 만든 볶음밥을 한 숟가락 먹었을 때
+    text: 간은 조금 싱겁지만 정성이 좋았어요. 제 점수는요... 85점!
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2010-10
+risk:
+  level: low
+  note: 문구 자체는 편하게 쓸 수 있지만 〈슈퍼스타K〉 방송 장면이나 오디션 로고·음향을 그대로 넣으면 저작권이 걸려요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이승철
+  works:
+  - 슈퍼스타K
+  situations:
+  - 평가
+  - 채점
+  - 긴장감
+  - 심사
+  see:
+  - 심사위원석
+  - 진지한 표정
+  topic:
+  - 예능
+  - 말투·대사
+  - 비교·대결
+  - 학교
+  - 회사
+  from:
+  - 슈퍼스타K
+  find:
+  - 오디션 심사위원 점수 발표 말투
+  - 슈스케 유행어
+  - 이승철 심사평 대사

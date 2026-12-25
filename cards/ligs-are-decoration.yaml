@@ -1,0 +1,132 @@
+id: ligs-are-decoration
+name:
+  ko: 다리 따위는 장식입니다
+  en: '"The legs are just decoration"'
+aliases:
+- 다리는 장식입니다
+- 그딴 건 장식입니다
+- 높으신 분들은 그걸 몰라요
+kind: scene
+origin:
+  region: kr
+  source: 기동전사 건담 42화 "우주요새 아 바오아 쿠"(지옹 첫 등장 장면)
+  year: null
+  who: 지온 공국군 정비병 (샤아에게)
+  line: 그딴 건 장식입니다. 높으신 분들은 그걸 모른단 말입니다.
+  look: '애니메이션 장면: 미완성 기체 지옹의 격납고, 샤아가 "다리는 안 달려 있군"이라고 하자 정비병이 대꾸. 널리 알려진 줄임형은 "다리 따위는 장식입니다".'
+  verified: web
+  src: https://namu.wiki/w/%EB%8B%A4%EB%A6%AC%20%EB%94%B0%EC%9C%84%EB%8A%94%20%EC%9E%A5%EC%8B%9D%EC%9E%85%EB%8B%88%EB%8B%A4
+  src2: https://door-of-tabris.tistory.com/entry/%EC%A7%80%EC%98%B9-%EB%8B%A4%EB%A6%AC%EB%8A%94-%EC%9E%A5%EC%8B%9D%EC%9E%85%EB%8B%88%EB%8B%A4-%EB%86%92%EC%9C%BC%EC%8B%A0-%EB%B6%84%EB%93%A4%EC%9D%80-%EA%B7%B8%EA%B1%B8-%EB%AA%B0%EB%9D%BC%EC%9A%94
+fetch:
+  query:
+  - 다리 따위는 장식입니다 건담
+  - 지옹 다리는 장식입니다
+  urls: []
+  local: null
+meaning: 남들이 필수라는 것을 장식일 뿐이라 잘라 말하기
+explain: 「기동전사 건담」에서 다리 없는 기체 지옹을 본 샤아에게 정비병이 다리는 장식이고 높은 분들은 모른다고 한 대사다. 꼭 있어야 한다는 것이 사실 필요 없다고 우기거나 윗사람을 비꼴 때
+  쓴다.
+meaning_en: '''Legs are just decoration'' — brushing off something others call essential'
+emotion:
+- 당당함
+- 풍자
+- 능청
+use_when:
+- 노트 없이 태블릿도 안 들고 빈손으로 수업에 갈 때
+- 이어폰 한쪽이 고장 났는데 잘만 쓰고 있을 때
+- 설명서는 버려 두고 가구를 감으로 조립할 때
+- 현장을 모르는 팀장이 쓸데없는 양식을 고집할 때
+use_when_en:
+- When you show up to class with no notebook or tablet
+- When one earbud is dead and you're fine with it
+- When you toss the manual and build furniture by feel
+- When an out-of-touch boss insists on a pointless form
+avoid:
+- 건담을 모르는 시청자에게 설명 없이 장면만 쓰기
+- 외형·장애를 가진 사람에게 쓰기
+avoid_en:
+- Using only the scene, unexplained, for viewers who don't know Gundam
+- Using it about people with a different appearance or a disability
+swap:
+  keep:
+  - '"다리 따위는 장식입니다"/"높으신 분들은 그걸 모른단 말입니다" 두 문장 틀'
+  change:
+  - '"다리" 자리의 대상 낱말'
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 빠진 부분을 화면에 동그라미로 표시한 다음 '○○ 따위는 장식입니다' 자막을 진지하게 띄운다.
+  example:
+    situation: 학점 4.5인데 "토익은 장식입니다"
+    text: 다리 따위는 장식입니다
+    situation_en: A 4.5 GPA, yet 'TOEIC is just decoration'
+    text_en: The legs are just decoration
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 건담(선라이즈) 작품의 대사와 장면이에요. 문구만 쓰면 부담이 적지만 장면 영상은 저작권 위험이 커요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 샤아 아즈나블
+  - 지옹 정비병
+  works:
+  - 기동전사 건담
+  situations:
+  - 장식
+  - 스펙
+  - 필수 아님
+  - 윗사람
+  - 건담
+  see:
+  - 로봇
+  - 격납고
+  - 군인
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 회사
+  from:
+  - 기동전사 건담
+  - 건담
+  find:
+  - 다리는 장식
+  - 높은 분들은 몰라
+  - 필요 없다고 잘라 말하기
+  - 현장 모르는 윗사람
+  - 미완성 기체
+  - 정비병 대사
+  - 상사 풍자
+  - 건담 명대사
+variants:
+- text: 아직 다리밖에 못 만들었지만, 상반신은 장식입니다
+  note: 신만이 아는 세계, 모빌워커를 만든 기술부 대사
+  src: https://namu.wiki/w/%EB%8B%A4%EB%A6%AC%20%EB%94%B0%EC%9C%84%EB%8A%94%20%EC%9E%A5%EC%8B%9D%EC%9E%85%EB%8B%88%EB%8B%A4
+  best: true
+  text_en: I've only built the legs so far, but the upper body is just decoration
+  note_en: 'Namuwiki parody: a line in The World God Only Knows'
+- text: (농담) 사실 지옹은 머리 말고는 다 장식품
+  note: 나무위키 해설
+  src: https://namu.wiki/w/%EB%8B%A4%EB%A6%AC%20%EB%94%B0%EC%9C%84%EB%8A%94%20%EC%9E%A5%EC%8B%9D%EC%9E%85%EB%8B%88%EB%8B%A4
+  use: false
+- text: 胸なんて飾りです、偉い人にはそれが分からないんです。(가슴 따윈 장식입니다, 높으신 분들은 그걸 몰라요.)
+  note: THE iDOLM@STER에서 후타미 아미가 치하야 성대모사로
+  src: https://namu.wiki/w/%EB%8B%A4%EB%A6%AC%20%EB%94%B0%EC%9C%84%EB%8A%94%20%EC%9E%A5%EC%8B%9D%EC%9E%85%EB%8B%88%EB%8B%A4
+  text_en: Breasts are just decoration; the higher-ups don't get that. (Japanese line with Korean translation)
+  note_en: 'Namuwiki ''Parody'': Ami imitating Chihaya in THE iDOLM@STER'
+- text: 내 팔과 다리는 장식이다찡!
+  note: 침략! 오징어 소녀 주인공 대사
+  src: https://namu.wiki/w/%EB%8B%A4%EB%A6%AC%20%EB%94%B0%EC%9C%84%EB%8A%94%20%EC%9E%A5%EC%8B%9D%EC%9E%85%EB%8B%88%EB%8B%A4
+  text_en: My arms and legs are just decoration!
+  note_en: 'Namuwiki parody: line from the anime Squid Girl'

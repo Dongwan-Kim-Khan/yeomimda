@@ -1,0 +1,146 @@
+id: harumanl-gidarimyeon
+name:
+  ko: 하루만 기다리면 ○○가 나와요!
+  en: Wait just one day and ○○ will come out!
+aliases:
+- 머리를 내리쳐요
+- 놀란 도자기 짤
+kind: line
+origin:
+  region: kr
+  source: 디시 등 커뮤니티 글(2024-06 유행), 엘든 링·프롬소프트웨어 밈과 결합
+  year: 2024
+  who: null
+  line: 하루만 기다리면 ○○이/가 나와요!
+  look: 제목은 희망찬 문장이지만 본문이 정반대인 낚시형 게시글 캡처 형식
+  verified: web
+  src: https://namu.wiki/w/%ED%95%98%EB%A3%A8%EB%A7%8C%20%EA%B8%B0%EB%8B%A4%EB%A6%AC%EB%A9%B4%20%E2%97%8B%E2%97%8B%EA%B0%80%20%EB%82%98%EC%99%80%EC%9A%94%21
+fetch:
+  query:
+  - 하루만 기다리면 나와요 밈
+  - 머리를 내리쳐요 밈
+  urls: []
+  local: null
+meaning: 희망찬 제목 뒤에 황당하고 섬뜩한 본문을 붙이는 드립
+explain: 2024년 6월 디시인사이드 등에서 유행했다. 하루만 기다리면 원하는 것이 나온다더니, 본문은 하루마다 머리를 쳐 기억을 지우겠다는 내용이다. 까마득히 남은 출시나 일정을 기다리다 지칠
+  때 쓴다.
+meaning_en: 'A gag: a hopeful ''just wait one day for ○○!'' title followed by an absurdly grim body about wiping
+  your memory.'
+emotion:
+- 광기
+- 웃김
+use_when:
+- 기다리던 게임 신작 발매가 아직 일 년 남았을 때
+- 월급날이 3주나 남았는데 통장이 비었을 때
+- 좋아하는 드라마의 다음 시즌 소식이 몇 년째 없을 때
+- 개강 첫 주에 종강까지 남은 날을 세어 볼 때
+use_when_en:
+- When the game you want is still a year away
+- When payday is three weeks off and your account is empty
+- When there's been no word on the next season for years
+- In the first week of a semester with three months to go
+avoid:
+- 원본의 섬뜩한 본문까지 따라 쓰기(제목 문형만 쓴다)
+- 진짜 기다림·불안을 겪는 사람 대상으로 쓰기
+- 희망찬 제목과 반전 본문 순서를 바꾸기
+avoid_en:
+- Copying the creepy body text too (use only the title pattern)
+- Aiming it at people going through real waiting or anxiety
+- Swapping the order of the hopeful title and the twist body
+swap:
+  keep:
+  - '''하루만 기다리면 ○○가 나와요!'' 제목 문형'
+  change:
+  - ○○ 자리
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: '''하루만 기다리면 ○○이 나와요!'' 제목을 밝게 2초 띄운 뒤, 한 박 쉬고 멍한 얼굴 컷으로 뒤집는다.'
+  example:
+    situation: 성적 공개 하루 전
+    text: 하루만 기다리면 성적이 나와요!
+    situation_en: A day before grades come out
+    text_en: Wait just one day and your grades come out!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 원본 글 본문은 머리를 때려 기억을 지우는 섬뜩한 내용이라 제목 문형만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 백수묵시록(더빙)
+  - 늑찡(더빙)
+  works:
+  - '엘든 링: 황금 나무의 그림자'
+  - '데스티니 가디언즈: 최후의 형체'
+  - 로보토미 코퍼레이션
+  - 아머드 코어 6
+  - 프롬 소프트웨어
+  situations:
+  - 기다림
+  - 신작 출시 대기
+  - DLC
+  - 업데이트 대기
+  - 정신붕괴
+  - 시험 결과
+  - 멘붕
+  - 게임
+  see:
+  - 도자기
+  - 게시글
+  - 머리
+  - 망치
+  topic:
+  - 게임
+  - 인터넷 문화
+  - 공포
+  from:
+  - 엘든링
+  - 프롬소프트웨어
+  find:
+  - 하루만 기다리면 나와요
+  - 희망 제목 섬뜩한 본문
+  - 낚시 게시글
+  - 기다리면 나온다
+  - 게임 신작 기다림
+  - 정반대 내용 드립
+  - 놀란 도자기
+  - 머리 내리치는 게임
+variants:
+- text: 하루만 기다리면 카리아가 나와요!
+  note: 디시 아틀리에 시리즈 갤 글 제목, 새 캐릭터 공개 전날
+  src: https://gall.dcinside.com/mgallery/board/view/?id=atelierseries&no=126637
+  best: true
+  text_en: Wait just one day and Karia comes out!
+  note_en: DC Atelier series title, the day before a character reveal
+- text: 대가리, 깨지지 않아도 괜찮아
+  note: 원본 글 작성자가 DLC 출시 전날 원본글에 남긴 댓글이 밈에 합류
+  src: https://namu.wiki/w/%ED%95%98%EB%A3%A8%EB%A7%8C%20%EA%B8%B0%EB%8B%A4%EB%A6%AC%EB%A9%B4%20%E2%97%8B%E2%97%8B%EA%B0%80%20%EB%82%98%EC%99%80%EC%9A%94%21
+  use: false
+- text: '○○ tomorrow (예: Silksong tomorrow)'
+  note: 영미권의 비슷한 템플릿
+  src: https://namu.wiki/w/%ED%95%98%EB%A3%A8%EB%A7%8C%20%EA%B8%B0%EB%8B%A4%EB%A6%AC%EB%A9%B4%20%E2%97%8B%E2%97%8B%EA%B0%80%20%EB%82%98%EC%99%80%EC%9A%94%21
+  use: false
+- text: '정말로 하루가 남았을 때: 머리 치는 것을 그만두고 진심으로 축하하는 글'
+  note: 변형 흐름
+  src: https://namu.wiki/w/%ED%95%98%EB%A3%A8%EB%A7%8C%20%EA%B8%B0%EB%8B%A4%EB%A6%AC%EB%A9%B4%20%E2%97%8B%E2%97%8B%EA%B0%80%20%EB%82%98%EC%99%80%EC%9A%94%21
+  use: false
+- text: 하루만 기다리면 신연방이 와요
+  note: 디시 명조 갤 글 제목, 다음 날 업데이트를 기다리며
+  src: https://gall.dcinside.com/mgallery/board/view/?id=wutheringwaves&no=3106041
+  text_en: Wait just one day and 신연방 arrives
+  note_en: DC Wuthering Waves gallery title; awaiting tomorrow's update
+- text: 3달만 기다리면 펜리르가 풀려요!
+  note: 디시 유희왕 마이너갤 글 제목, 기간만 바꿔 씀
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kashtira&no=1500
+  text_en: Wait just 3 months and Fenrir gets released!
+  note_en: DC Yu-Gi-Oh minor gallery title; only the period changed

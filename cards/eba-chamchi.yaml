@@ -1,0 +1,108 @@
+id: eba-chamchi
+name:
+  ko: 에바참치
+  en: Eba chamchi
+aliases:
+- 에바
+kind: line
+origin:
+  region: kr
+  source: 오버→오바→에바 + 참치(2010년대 청소년)
+  year: 2015
+  who: 청소년
+  line: 에바참치
+  look: ''
+  verified: web
+  src: https://namu.wiki/w/%EC%97%90%EB%B0%94%EC%B0%B8%EC%B9%98
+fetch:
+  query:
+  - 에바참치 유래
+  urls: []
+  local: null
+meaning: 오버하지 말라 / 과하다
+explain: '''오버''가 ''오바'', ''에바''로 바뀌고 뒤에 참치를 붙인 2010년대 청소년 말. 너무 과하니 오버하지 말라고 할 때 쓴다.'
+meaning_en: Playful slang for 'that's too much, don't overdo it' (rhymes with 'tuna').
+emotion:
+- 핀잔
+- 과함
+use_when:
+- 너무 과한 행동
+- 친구가 생일 선물로 지나치게 큰 이벤트를 준비했을 때
+- 사소한 일에 소송까지 가겠다고 하는 친구를 말릴 때
+- 아침부터 목이 터져라 응원가를 부르는 사람을 볼 때
+use_when_en:
+- Over-the-top behavior
+- When a friend throws an over-the-top birthday event
+- Reining in a friend who threatens to sue over something tiny
+- Watching someone belt out cheer songs at the top of their lungs in the morning
+avoid:
+- 옛날 10대 말투인데 요즘 유행처럼 쓰기
+- 어른·공식 자리에서 설명 없이 쓰기
+- 실제 과한 행동을 진지하게 비난하는 용도
+avoid_en:
+- Using it as if it were a current trend
+- Using it unexplained with elders or in formal settings
+- Seriously criticizing truly excessive behavior
+swap:
+  keep:
+  - 단어
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 과한 행동 컷에 문구만 박에 맞춰 띄운다. 소리 없음. 낡은 말투라 사용 전 알린다.
+  example:
+    situation: 교수님 과제 분량 30장
+    text: 에바참치
+    situation_en: 'Professor''s assignment: 30 pages'
+    text_en: 에바참치 (that's way too much)
+tts:
+  ok: true
+  read: '**에바** / 참치~'
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 청소년층
+  - 튜나(유튜버, 구독자 애칭이 '에바')
+  works:
+  - Podravka 에바참치(크로아티아 통조림 브랜드, 우연히 이름 같음)
+  situations:
+  - 오버하지 마
+  - 과함
+  - 급식체
+  - 맥락 없는 낱말 붙이기
+  - 어이없음
+  see:
+  - 참치
+  topic:
+  - 음식
+  - 줄임말·신조어
+  - 말투·대사
+  find:
+  - 오버하지 마
+  - 과하다는 말
+  - 에바야 말장난
+  - 참치 캔
+  - 청소년 유행어
+  - 너무했다는 말
+  - 선 넘었다
+  - 에바 드립
+variants:
+- text: 에바참치... 3분기에도 저러면 안 되는데
+  note: 인스티즈 연예 게시판 댓글, 1분기 시상 흐지부지된 걸 두고 '과하다'는 뜻으로
+  src: https://www.instiz.net/name_enter/52023892
+  best: true
+  text_en: 에바참치 (that's too much)... they shouldn't do that in Q3 too
+  note_en: Instiz entertainment board comment on a fizzled award

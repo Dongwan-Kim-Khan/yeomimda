@@ -1,0 +1,141 @@
+id: maxxing
+name:
+  ko: 맥싱 (-maxxing)
+  en: -maxxing (Dictionary.com Word of the Year 2026)
+aliases:
+- 맥싱
+- maxxing
+- 룩스맥싱
+- looksmaxxing
+- 토큰맥싱
+- tokenmaxxing
+- 슬립맥싱
+- 짐맥싱
+- 코지맥싱
+- 노멀맥싱
+- 낫싱맥싱
+- 럭키맥싱
+- Lucky-maxxing
+kind: line
+origin:
+  region: global
+  source: 영어권 인터넷 접미사(게임 min-maxing에서 유래, 레딧 등 → SNS). Dictionary.com 2026 올해의 단어
+  year: 2026
+  who: Z세대·알파세대 인터넷
+  line: I'm maxxing everything I can
+  look: '문구 밈. 명사 뒤에 ''맥싱''을 붙여 쓴다(예: 슬립맥싱). 자막으로 쓰기 좋음.'
+  verified: checked
+  src: https://jejuno.tistory.com/341
+  src2: https://www.radioseoul1650.com/archives/160994
+fetch:
+  query:
+  - 맥싱 뜻
+  - maxxing 올해의 단어
+  - tokenmaxxing 뜻
+  urls:
+  - url: https://www.youtube.com/watch?v=C4RuYLPgAEU
+    start: '0:48.0'
+    end: '0:51.0'
+    note: 연합뉴스TV(공식) — 영어권 접미사 밈('-maxxing')의 국내 뉴스 사례. 0:48.0~0:50.5 '럭키맥싱(Lucky Maxing)이라는 신조어까지 등장' 화면
+  local: null
+meaning: 어떤 것을 끝까지 끌어올린다는 뜻의 접미사
+explain: 강점에 능력치를 몰아주는 게임 용어 min-maxing이 뿌리인 영어 표현이다. 사전 사이트 딕셔너리닷컴이 2026년 올해의 말로 뽑았다. 잠은 '슬립맥싱'처럼 아무 명사 뒤에나 붙인다.
+  한 가지를 작정하고 최대한 파고들 때 쓴다.
+meaning_en: A suffix meaning to push something to the maximum, as in sleepmaxxing or gymmaxxing.
+emotion:
+- 열정
+- 자조
+- 과몰입 웃김
+use_when:
+- 시험 끝난 주말에 알람을 다 끄고 열네 시간을 잘 때
+- 학식에서 반찬 리필까지 받아 단백질을 채울 때
+- 과제 하나에 AI 도구 세 개를 동시에 돌릴 때
+- 공강 시간에 아무것도 안 하기를 전력으로 실천할 때
+use_when_en:
+- When you kill every alarm and sleep fourteen hours after exams
+- When you max out protein with cafeteria refills
+- When you run three AI tools on one assignment
+- When you commit fully to doing nothing between classes
+avoid:
+- 외모 순위 매기기 맥락(looksmaxxing)
+- 타인의 외모·체격 비교
+avoid_en:
+- Contexts that rank people's looks (looksmaxxing)
+- Comparing other people's looks or build
+swap:
+  keep:
+  - 명사 뒤에 maxxing을 붙이는 구조
+  change:
+  - 붙는 명사(수면·공부·단백질 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 생활 컷마다 '○○맥싱' 자막을 붙이고, 뒤로 갈수록 강도가 센 장면을 놓는다.
+  example:
+    situation: 기말 D-3
+    text: 슬립맥싱도 포기하고 카페인맥싱 중
+    situation_en: Finals D-3
+    text_en: Gave up sleepmaxxing, now caffeinemaxxing
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-10
+risk:
+  level: low
+  note: looksmaxxing은 외모 서열화를 하는 남초 커뮤니티에서 시작됐다는 기사 지적이 있으니 외모를 비교하는 맥락은 피하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 스티브 존슨(딕셔너리닷컴 사전 편찬 책임자)
+  works:
+  - Dictionary.com
+  situations:
+  - 최적화
+  - 자기계발
+  - 갓생
+  - AI 활용
+  - 수면
+  - 운동
+  - 과몰입
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 영어권 밈
+  from:
+  - Dictionary.com
+  find:
+  - 끝까지 최대한
+  - 최적화하기
+  - 뭐든 극대화
+  - 명사 뒤에 붙이는 말
+  - 수면 극대화
+  - 영어 접미사
+  - 끌어올리기 유행
+  - 자막용 신조어
+variants:
+- text: 근데 이런모델을 벤치맥싱 시키는것도 능력임
+  note: 디시 특이점 마이너갤 글 제목, AI 모델이 벤치마크 점수만 극한으로 올린 것을 두고
+  src: https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1476349
+  best: true
+  text_en: Still, getting a model like this to 벤치맥싱 (max out benchmarks) is a skill too
+  note_en: DC Singularity title; a model maxing benchmark scores
+- text: 토큰맥싱(tokenmaxxing)
+  note: '블로그·라디오서울 기사: 회사에서 AI를 최대한 쓰는 것'
+  src: https://www.radioseoul1650.com/archives/160994
+  use: false
+- text: 노멀맥싱 / 낫싱맥싱
+  note: '하퍼스 바자 기사: 반대로 평범하게 살기·아무것도 안 하기를 가리키는 말'
+  src: https://www.harpersbazaar.co.kr/article/1913205
+  use: false
+- text: qwen4 펠리컨맥싱 체크한 테스트
+  note: 디시 AI활용 마이너갤 글 제목, 자전거 탄 펠리컨 그림 시험만 잘하게 맞췄는지 확인
+  src: https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=227815
+  text_en: A test checking qwen4 for 펠리컨맥싱 (pelican-maxxing)
+  note_en: DC AI gallery title; tuned only for the pelican drawing test?

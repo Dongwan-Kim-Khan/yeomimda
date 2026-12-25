@@ -1,0 +1,135 @@
+id: jonbeo
+name:
+  ko: 존버
+  en: Jonbeo
+aliases:
+- 존버 탄다
+- HODL
+- 존중하며 버티기
+- 존엄하게 버티다
+- 존 리말대로 버티기
+- 존나 버티기
+- 존나 버로우
+kind: line
+origin:
+  region: kr
+  source: 스타크래프트 은어 '존나 버로우' → 2012 이외수 발언 → 2017~18 암호화폐 투자
+  year: 2017
+  who: 커뮤니티
+  line: null
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EC%A1%B4%EB%B2%84
+fetch:
+  query:
+  - 존버 유래
+  urls: []
+  local: null
+meaning: 끈질기게 버틴다는 뜻의 은어(존나 버티기)
+explain: '''존나 버티기''를 줄인 은어. 스타크래프트 은어 ''존나 버로우''에서 나와 2017~18년 암호화폐 투자에서 널리 쓰였다. 손실이나 어려움을 참고 끈질기게 버틸 때 쓴다.'
+meaning_en: Slang for holding on stubbornly no matter what (crude 'f***ing endure').
+emotion:
+- 버팀
+- 인내
+use_when:
+- 손실을 참고 버티는 장면
+- 오래 기다리는 장면
+- 취업 준비가 길어져도 포기하지 않고 버티는 때
+- 한 학기 내내 같은 강의를 졸음 참으며 버틸 때
+- 원하는 물건이 풀릴 때까지 몇 달을 기다릴 때
+use_when_en:
+- Holding on through losses
+- Waiting a long time
+- When you keep enduring a long job hunt without giving up
+- When you tough out a whole semester of the same lecture
+- When you wait months for the item you want to restock
+avoid:
+- 투자 권유로 읽히게 쓰기(손실 참고 버티자)
+- '''존나'' 어원이라 공식·어린이 자리에 쓰기'
+- 진짜 손실을 본 사람을 놀리기
+avoid_en:
+- Making it read as investment advice ('let's hold through the losses')
+- Formal or kids' settings (it comes from a swear word)
+- Teasing someone who really lost money
+swap:
+  keep:
+  - 단어
+  change:
+  - 버티는 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 손실을 참고 버티거나 오래 기다리는 컷에 문구만. 소리 없음.
+  example:
+    situation: 주식 -30%
+    text: 존버
+    situation_en: Stocks at -30%
+    text_en: 존버 (holding on no matter what)
+tts:
+  ok: true
+  read: '**존버**~'
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: '''존나''에서 나온 말이라 비속어 느낌이 있지만 자막에는 쓸 수 있어요.'
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 이외수
+  - 혜민(저서 『멈추면 비로소 보이는 것들』)
+  - 똘똘똘이(주식 방송)
+  works:
+  - 스타크래프트(버로우)
+  - 멈추면 비로소 보이는 것들(2012)
+  - 암호화폐 커뮤니티
+  - 런닝맨 런닝 투자 대회(2021)
+  situations:
+  - 버티기
+  - 투자
+  - 주식
+  - 코인
+  - 기다림
+  - 인내
+  - 구매 보류
+  - 하락장
+  topic:
+  - 경제·주식
+  - 줄임말·신조어
+  - 게임
+  from:
+  - 스타크래프트
+  find:
+  - 끈질기게 버티기
+  - 존나 버티기
+  - 장기 보유
+  - 암호화폐 버티기
+  - 버로우 은어
+  - 손실 중 버티기
+  - 주식 존버
+variants:
+- text: 존버 탄다
+  note: 스타크래프트 유저 은어. '버로우 탄다'에서 나온 표현
+  src: https://namu.wiki/w/%EC%A1%B4%EB%B2%84
+  use: false
+- text: 존중하며 버티기 / 존엄하게 버티다 / 존재감있게 버티다 / 존경받는 그날까지 버티다
+  note: 공식 자리·방송용으로 순화한 뜻풀이
+  src: https://namu.wiki/w/%EC%A1%B4%EB%B2%84
+  use: false
+- text: 존 리말대로 버티기
+  note: 2021 SBS 런닝맨 런닝 투자 대회 편
+  src: https://namu.wiki/w/%EC%A1%B4%EB%B2%84
+  best: true
+  text_en: Holding on, just like John Lee says
+  note_en: 'Namuwiki: 2021 Running Man investment contest episode'
+- text: 숨 참는다
+  note: '이뤄지기 어려운 바람을 말할 때 비슷하게 씀. 예: 나 여친 생길 때까지 숨참음'
+  src: https://namu.wiki/w/%EC%A1%B4%EB%B2%84
+  use: false

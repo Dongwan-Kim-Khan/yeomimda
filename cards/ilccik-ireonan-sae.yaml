@@ -1,0 +1,126 @@
+id: ilccik-ireonan-sae
+name:
+  ko: 일찍 일어난 새가 피곤하다
+  en: The Early Bird Is Tired
+aliases:
+- early bird가 very tired
+- 일찍 일어난 벌레는 잡아먹힙니다
+kind: line
+origin:
+  region: kr
+  source: 박명수 어록
+  year: null
+  who: 박명수
+  line: early bird가 very tired 하다 / 일찍 일어난 새가 피곤하다
+  look: ''
+  verified: checked
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98/%ED%8A%B9%EC%A7%95
+fetch:
+  query:
+  - 박명수 일찍 일어난 새가 피곤하다
+  urls:
+  - url: https://www.youtube.com/watch?v=fhbkI3kw6Ec
+    start: '8:17.5'
+    end: '8:26.0'
+    note: 올끌 (All of MBClassic)(공식) — 무한도전 2015 가요제 스피드 퀴즈에서 박명수가 아이유에게 '일찍 일어나는 새가 피곤하다'를 '얼리버드 베리 타이어드'로 설명하는
+      장면.
+  local: null
+meaning: '''일찍 일어난 새가 벌레를 잡는다''를 비튼 말'
+explain: 박명수 어록으로, '일찍 일어난 새가 벌레를 잡는다'를 비틀어 'early bird가 very tired 하다'고 한 말. 일찍 움직였다가 오히려 지치고 손해 본 느낌일 때 쓴다.
+meaning_en: '''The early bird is tired'' — a twist on ''the early bird catches the worm''.'
+emotion:
+- 피곤
+- 냉소
+use_when:
+- 이른 아침 출근·등교 장면
+- 아침 일찍 일어났더니 하루 종일 졸리기만 할 때
+- 새벽 운동을 갔는데 오히려 컨디션이 망가졌을 때
+- 1교시에 맞춰 나왔는데 정작 수업이 휴강일 때
+use_when_en:
+- Early morning commute or school
+- When waking up early just makes you sleepy all day
+- When a dawn workout actually wrecks your condition
+- When you make it to first period and class is canceled
+avoid:
+- 박명수 어록으로 단정하기(인터넷 창작 가능)
+- 진짜 힘든 새벽 노동을 조롱하는 용도
+avoid_en:
+- Stating it's a Park Myung-soo quote (may be an internet creation)
+- Using it to mock truly hard early-morning labor
+swap:
+  keep:
+  - 속담 비틂
+  change:
+  - 없음
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 이른 아침 출근·등교 컷에 문구만. 소리 없음.
+  example:
+    situation: 9시 수업 가는 길
+    text: 일찍 일어난 새가 피곤하다
+    situation_en: On the way to a 9 a.m. class
+    text_en: The early bird is tired
+tts:
+  ok: true
+  read: 일찍 일어난 새가 / **피곤하다**~
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  - 10s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 박명수
+  works:
+  - 무한도전
+  - 박명수 어록
+  situations:
+  - 아침형 인간 반박
+  - 출근
+  - 새벽 기상
+  - 피곤
+  - 속담 뒤집기
+  - 일찍 일어남
+  - 명언
+  see:
+  - 새
+  topic:
+  - 말투·대사
+  - 잠
+  - 회사
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 일찍 일어나는 새
+  - 아침형 인간 반박
+  - 일찍 일어나면 피곤
+  - 얼리버드
+  - 박명수 명언
+  - 새벽에 일어나기 싫을 때
+  - 속담 비틀기
+variants:
+- text: 일찍 일어나는 새가 피곤하다 그래서 난 일어난 지 얼마 안 됨
+  note: 디시 갤 '명언봇' 글, 늦잠 변명
+  src: https://gall.dcinside.com/mgallery/board/view/?id=girlsong&no=1518859
+  best: true
+  text_en: The early bird is tired, so I just got up a moment ago
+  note_en: DC Inside "quote bot" post; an excuse for sleeping in
+- text: 일찍 일어난 벌레는 잡아먹힙니다
+  note: 짝을 이루는 반대쪽 말
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%20%EC%96%B4%EB%A1%9D
+  use: false
+- text: 빨리 달궈진 쇠가 매우 뜨겁다
+  note: 박명수의 비슷한 말장난
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%20%EC%96%B4%EB%A1%9D
+  use: false

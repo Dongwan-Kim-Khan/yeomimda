@@ -1,0 +1,102 @@
+id: beotkkot-yeongeum
+name:
+  ko: 벚꽃 연금
+  en: Cherry Blossom Pension
+aliases:
+- 벚꽃 좀비
+kind: line
+origin:
+  region: kr
+  source: 버스커 버스커 정규 1집 타이틀곡 〈벚꽃 엔딩〉 (2012)
+  year: 2012
+  who: 장범준(버스커 버스커)
+  line: null
+  look: 봄마다 음원 차트 상위권에 다시 올라오는 〈벚꽃 엔딩〉 순위 화면
+  verified: web
+  src: https://namu.wiki/w/%EB%B2%9A%EA%BD%83%20%EC%97%94%EB%94%A9
+  src2: https://www.hani.co.kr/arti/culture/culture_general/888970.html
+fetch:
+  query:
+  - 벚꽃 연금 뜻
+  - 버스커버스커 벚꽃 엔딩 역주행
+  urls: []
+  local: null
+meaning: 봄마다 저작권료가 연금처럼 돌아오는 현상을 빗댄 별명
+explain: 2012년 3월 발매된 버스커 버스커 〈벚꽃 엔딩〉이 봄마다 음원 차트에 다시 오르며 붙은 말이다. 작사·작곡한 장범준에게 저작권료가 연금처럼 꼬박꼬박 들어온다는 뜻이다. 해마다 같은
+  철에 꾸준히 돈이나 성과를 내는 것을 가리킬 때 쓴다.
+meaning_en: A playful nickname for Busker Busker's 2012 hit 'Cherry Blossom Ending', which re-enters Korean charts
+  every spring like a steady pension.
+emotion:
+- 부러움
+- 감탄
+- 웃김
+use_when:
+- 3월 말 카페나 거리에서 또 같은 봄 노래가 흘러나올 때
+- 예전에 만들어 둔 자료나 영상이 해마다 꾸준히 조회수를 벌 때
+- 계절마다 어김없이 매출이 오르는 가게 메뉴를 설명할 때
+- 재테크나 배당금 이야기가 나올 때 부러움을 농담으로 표현할 때
+use_when_en:
+- When the exact same spring hit plays at every cafe in late March
+- When an old post or video keeps racking up views year after year
+- When describing a seasonal menu item that reliably prints money every year
+- When joking about wanting passive income during dividend or investing talk
+avoid:
+- 실제 저작권료 액수를 단정 지어 사실처럼 적기
+- 음원 자체를 무단으로 배경음악에 쓰기
+avoid_en:
+- Stating rumored royalty amounts as confirmed fact
+- Using the song itself as background music without a license
+swap:
+  keep:
+  - 계절마다 어김없이 돌아오는 주기
+  - 꾸준한 수익 비유
+  change:
+  - '''벚꽃'' 자리에 들어가는 계절이나 업종'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 음원을 직접 넣기보다 봄날 자막과 차트 그래픽으로 표현하면 저작권 걱정이 없다.
+  example:
+    situation: 작년 기말에 정리한 요약본이 매 학기 조회수를 찍고 있을 때
+    text: 내 학과 벚꽃 연금
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 말 자체는 자유롭게 써도 되지만 〈벚꽃 엔딩〉 음원에는 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 장범준
+  - 버스커 버스커
+  works:
+  - 벚꽃 엔딩
+  situations:
+  - 봄
+  - 역주행
+  - 수익
+  - 계절 반복
+  see:
+  - 음원 차트
+  - 벚꽃 거리
+  topic:
+  - 노래
+  - 줄임말·신조어
+  - 돈
+  from:
+  - 벚꽃 엔딩
+  find:
+  - 봄마다 차트에 오르는 장범준 노래 별명
+  - 매년 저작권료 받는 노래 표현
+  - 벚꽃 좀비 다른 말
+  - 버스커버스커 봄 노래 신조어

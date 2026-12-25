@@ -1,0 +1,106 @@
+id: namuwiki-kkeora
+name:
+  ko: 나무위키 꺼라
+  en: Close Namuwiki (Calling Out Shallow Knowledge)
+aliases:
+- 꺼무위키
+- 꺼라위키
+kind: line
+origin:
+  region: kr
+  source: 트위터 게시물 (2016년 4월 16일)
+  year: 2016
+  who: SNS 이용자
+  line: 나무위키 꺼라
+  look: (대사 없음)
+  verified: web
+  src: https://namu.wiki/w/%EB%82%98%EB%AC%B4%EC%9C%84%ED%82%A4%20%EA%BA%BC%EB%9D%BC
+  src2: https://librewiki.net/wiki/%EB%82%98%EB%AC%B4%EC%9C%84%ED%82%A4_%EA%BA%BC%EB%9D%BC
+fetch:
+  query:
+  - 나무위키 꺼라
+  - 꺼무위키 유래
+  urls: []
+  local: null
+meaning: 위키만 잠깐 찾아보고 전문가인 척하는 사람을 비꼬는 말
+explain: 2016년 4월 일본 구마모토 지진 때 트위터에서 비전문가들이 지진 지식을 장황하게 늘어놓자 한 이용자가 '나무위키 꺼라'라고 일침을 놓은 글에서 시작됐다. 이후 '꺼무위키', '꺼라위키'
+  같은 별명과 'OO 꺼라' 형식으로 번졌다. 근거가 얄팍한 아는 척을 지적할 때 쓴다.
+meaning_en: A sharp retort from a 2016 tweet telling armchair experts to stop pretending to know everything after
+  skimming Namuwiki.
+emotion:
+- 비꼼
+- 지적
+- 짜증
+use_when:
+- 인터넷 검색 한 번으로 본 지식을 전공자처럼 읊는 친구를 놀릴 때
+- 커뮤니티 댓글에 출처가 뻔히 보이는 위키식 설명이 길게 달렸을 때
+- 게임 설정이나 영화 해석을 과하게 장황하게 설명하는 대화를 끊을 때
+- 반대로 기초 사실도 틀린 사람에게 '나무위키라도 읽고 와라'라고 할 때
+use_when_en:
+- When teasing a friend who acts like an expert after one quick web search
+- When a comment section gets a wall of copy-pasted wiki-style trivia
+- When cutting off an overly long lore or movie explanation
+- When flipping the line to tell someone missing basic facts to at least check Namuwiki
+avoid:
+- 실제 논문이나 공식 자료를 인용한 설명을 무조건 무시하는 상황
+- 재난 피해나 안전 정보를 다루는 진지한 안내 글
+avoid_en:
+- Dismissing genuinely cited research or official sources out of habit
+- Serious disaster safety notices
+swap:
+  keep:
+  - '''~ 꺼라'' 명령조의 짧은 일침'
+  change:
+  - '''나무위키'' 자리에 넣을 다른 사이트 이름'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 장황한 설명이 이어진 직후 화면을 멈추고 큰 자막 한 줄로 쳐 내면 리듬이 좋다.
+  example:
+    situation: 전날 검색해 본 상식으로 밤새 훈수 두는 동기에게 한마디 할 때
+    text: 야 나무위키 꺼라
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2016-04
+risk:
+  level: low
+  note: 짧은 인터넷 관용구라 저작권 부담은 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 아는척
+  - 지적
+  - 댓글놀이
+  - 허세
+  see:
+  - 댓글 창
+  - 위키 화면
+  - 일침 자막
+  topic:
+  - 인터넷 문화
+  - 말투·대사
+  - 줄임말·신조어
+  from:
+  - 트위터
+  find:
+  - 위키 보고 아는 척
+  - 꺼무위키 뜻
+  - 전문가 흉내 저격
+  - 구마모토 지진 트윗
+variants:
+- text: 꺼무위키:대문
+  note: 2019년 만우절 당시 나무위키 대문 표기
+  src: https://namu.wiki/w/%EB%82%98%EB%AC%B4%EC%9C%84%ED%82%A4%20%EA%BA%BC%EB%9D%BC
+  text_en: Kkeomuwiki:Main Page
+  note_en: Namuwiki's self-parody main page title on April Fools' Day 2019

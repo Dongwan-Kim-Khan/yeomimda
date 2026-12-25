@@ -1,0 +1,152 @@
+id: iwaejin
+name:
+  ko: 이왜진
+  en: Why is this real? (이게 왜 진짜임)
+aliases:
+- 이게 왜 진짜임
+- 이게 왜 진짜야
+- ㅇㅇㅈ
+- 진짜네
+- ㅈㅉㄴ
+- 오리너구리 이왜진
+- 이왜힛
+- 이왜념
+- 이왜실
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 발 인터넷 유행어
+  year: null
+  who: 커뮤니티 이용자들
+  line: 이왜진 ('이게 왜 진짜임?'의 줄임말)
+  look: 짤·영상에 '이왜진' 글자를 얹거나, 가짜 같은 제목의 글·사진 뒤에 반응으로 다는 형식. 서양에는 '○○ isn't real. It can't hurt you.' 식 비슷한 밈이 있다고
+    나무위키가 소개.
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%B4%EC%99%9C%EC%A7%84
+  src2: https://sinjoeo.kr/dict/%EC%9D%B4%EC%99%9C%EC%A7%84
+fetch:
+  query:
+  - 이왜진 뜻
+  - 이게 왜 진짜임 밈
+  urls: []
+  local: null
+meaning: 가짜 같던 것이 진짜일 때 놀라며 하는 말
+explain: '''이게 왜 진짜임?''을 줄인 말로 디시인사이드에서 처음 쓰였다. 주작이나 낚시 같던 제목이 알고 보니 사실일 때 놀람과 어이없음을 담는다. 믿기 힘든 실화를 마주쳤을 때 쓴다.'
+meaning_en: Short for 'why is this real?' — when something that looked fake turns out to be true; shock and disbelief
+  at once.
+emotion:
+- 어이없음
+- 놀람
+- 신기함
+use_when:
+- 오리너구리가 알을 낳는 포유류라는 걸 처음 알았을 때
+- 장난인 줄 안 '내일 휴강' 공지가 학교 누리집에 떴을 때
+- 친구가 길에서 최애를 봤다더니 사인까지 꺼낼 때
+- 합성 같던 치킨 반값 행사가 앱에서 결제될 때
+use_when_en:
+- When you learn the platypus is a mammal that lays eggs
+- When the 'class cancelled' rumor shows up on the school site
+- When a friend who claims they met your fave pulls out an autograph
+- When the fake-looking half-price chicken deal actually goes through
+avoid:
+- 실제 피해 사건·사고에 가볍게 붙이기
+avoid_en:
+- Attaching it lightly to real incidents or accidents with victims
+swap:
+  keep:
+  - '''이왜진'' 석 자 또는 초성 ㅇㅇㅈ'
+  change:
+  - 앞에 붙는 놀라운 사실 자막
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 의심스러운 제목을 먼저 보여 주고 실제 증거 화면으로 넘긴 순간 '이왜진' 세 글자를 크게 올린다.
+  example:
+    situation: AI가 과제 전부 해결한 컷
+    text: 이왜진
+    situation_en: AI solving the whole assignment
+    text_en: 이왜진 (why is this real?)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 디시인사이드
+  - 아카라이브 이왜줌 채널
+  situations:
+  - 놀람
+  - 어이없음
+  - 실화
+  - 주작 의심
+  - 신기한 사실
+  - 실화 놀람
+  - 반전
+  - 뉴스 댓글
+  - 황당 사건
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 디시인사이드
+  find:
+  - 이게 왜 진짜야
+  - 가짜 같은데 진짜
+  - 믿기 힘든 실화
+  - 주작 같은 실화
+  - 어이없는 진짜
+  - 놀라운 사실
+  - 이게 진짜라고
+variants:
+- text: 입장문 이왜진
+  note: 디시 글 제목 — 믿기 힘든 공식 입장문이 진짜였을 때
+  src: https://gall.dcinside.com/mgallery/board/view/?id=fkdlsdjq&no=929517
+  best: true
+  text_en: The official statement, 이왜진 (why is this real?)
+  note_en: DC post title; an unbelievable statement was real
+- text: 진짜네 / ㅈㅉㄴ
+  note: 나무위키가 소개한 파생형
+  src: https://namu.wiki/w/%EC%9D%B4%EC%99%9C%EC%A7%84
+  use: false
+- text: 왜 뿔 달린 말은 없냐
+  note: 오리너구리 사례에서 이 단어 대신 자주 보인다고 나무위키가 서술
+  src: https://namu.wiki/w/%EC%9D%B4%EC%99%9C%EC%A7%84
+  use: false
+- text: 이왜진 (이게 왜 진짜임?)
+  note: 기본형. 주작·어그로 같던 글이 실제로 사실일 때 다는 댓글.
+  src: https://namu.wiki/w/%EC%9D%B4%EC%99%9C%EC%A7%84
+  use: false
+- text: ㅇㅇㅈ
+  note: 이왜진의 초성체 줄임 댓글.
+  src: https://namu.wiki/w/%EC%9D%B4%EC%99%9C%EC%A7%84
+  use: false
+- text: 이왜힛 (이게 왜 힛갤?)
+  note: 디시인사이드 힛갤에 왜 올라왔는지 모를 때 쓰는 변형.
+  src: https://namu.wiki/w/%EC%9D%B4%EC%99%9C%EC%A7%84
+  use: false
+- text: 이왜념 (이게 왜 개념글?)
+  note: 개념글 등극에 의문을 표하는 변형 댓글.
+  src: https://namu.wiki/w/%EC%9D%B4%EC%99%9C%EC%A7%84
+  use: false
+- text: 이왜실 (이게 왜 실화)
+  note: 이거 실화냐?와 유사하게 바뀐 변형.
+  src: https://namu.wiki/w/%EC%9D%B4%EC%99%9C%EC%A7%84
+  use: false
+- text: 이왜줌
+  note: 아카라이브 채널명 등으로 파생된 변형.
+  src: https://namu.wiki/w/%EC%9D%B4%EC%99%9C%EC%A7%84
+  use: false

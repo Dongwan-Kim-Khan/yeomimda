@@ -1,0 +1,113 @@
+id: kombucha-girl
+name:
+  ko: 콤부차 걸
+  en: Kombucha Girl
+aliases:
+- Trying Kombucha for the First Time
+- Woman Drinking Kombucha
+kind: scene
+origin:
+  region: global
+  source: 틱톡 'Me trying Kombucha for the first time' (2019-08-06)
+  year: 2019
+  who: Brittany Tomlinson(틱톡 @brittanyt445)
+  line: null
+  look: 여자가 처음 마셔 보는 콤부차에 찡그렸다가 애매하게 괜찮은 표정으로 바뀜
+  verified: checked
+  src: https://knowyourmeme.com/memes/kombucha-girl
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=d9Ac0w5PccU
+    start: '0:00.0'
+    end: '0:08.0'
+    note: Brittany Broski의 콤부차 틱톡 전체(23.6초) 비공식 재업로드. 0:03~0:05에 손으로 입을 막고 표정을 찌푸리는 밈 얼굴이 나옴.
+  - url: https://media.giphy.com/media/fXJyMfUdqVCMPAnPJM/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Kombucha Funny Meme GIF'
+  local: null
+meaning: 싫은데 좋은 것 같기도 한 애매한 반응
+explain: 2019년 틱톡 영상에서 콤부차를 처음 마신 여성이 찡그렸다가 애매하게 괜찮은 표정으로 바뀌는 장면. 싫은데 끌리는 듯한 애매한 반응을 보일 때 쓴다.
+meaning_en: 'A mixed reaction: disgusted but maybe kind of into it.'
+emotion:
+- 애매
+- 반전
+use_when:
+- 처음엔 싫다가 끌리는 것
+- 친구가 권한 낯선 음료를 한 모금 마시고 표정이 애매해질 때
+- 처음엔 별로였던 음식이 두 번째 입부터 맛있어질 때
+- 낯선 장르의 노래가 듣다 보니 나도 모르게 좋아질 때
+use_when_en:
+- Something you hated at first but grows on you
+- When you sip a friend's strange drink and your face goes unsure
+- When a food you disliked tastes good from the second bite
+- When a weird genre song slowly grows on you
+avoid:
+- 실존 인물 영상을 그대로 쓰기
+- 옛날 밈인데 요즘 유행처럼 쓰기
+- 찡그림 → 애매한 미소 전환 없이 한 표정만 쓰기
+avoid_en:
+- Using the real person's video as is
+- Using it as if it were a current trend
+- Using one expression only, without the frown-to-unsure-smile switch
+swap:
+  keep:
+  - 찡그림 → 애매한 미소 전환
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 처음엔 싫다가 끌리는 컷에 찡그림에서 애매한 미소로 전환하는 박을 맞춘다. 직접 재현 권장. 낡은 밈이라 사용 전 알린다.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 실제 사람이 나온 영상이에요. 놀림감으로 쓰지 않게 조심하세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - Brittany Tomlinson(@brittanyt445)
+  works:
+  - TikTok
+  situations:
+  - 첫 경험
+  - 첫 맛
+  - 애매한 반응
+  - 좋은지 싫은지 모름
+  - 갈팡질팡
+  - 리액션
+  see:
+  - 여자
+  - 음료
+  - 찡그린 얼굴
+  - 병
+  topic:
+  - 음식
+  - 표정 짤
+  - 틱톡 챌린지
+  from:
+  - 틱톡
+  find:
+  - 처음 마셔보는 음료 표정
+  - 찡그렸다 풀리는 표정
+  - 애매한 맛 반응
+  - 싫은데 괜찮은 느낌
+  - 음료 마시고 인상 쓰기
+  - 맛 평가 얼굴
+  - 콤부차 첫 경험
+  - 묘한 표정 변화
+variants:
+- text: the first time i stole from self checkout
+  note: 2019-08-11 트위터에서 같은 영상에 붙인 캡션(48시간 안에 100만 회 넘게 조회)
+  src: https://knowyourmeme.com/memes/kombucha-girl
+  best: true
+  note_en: 2019-08-11 tweet caption (1M+ views in 48h)

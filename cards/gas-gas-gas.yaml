@@ -1,0 +1,142 @@
+id: gas-gas-gas
+name:
+  ko: 가스 가스 가스
+  en: Gas Gas Gas
+aliases:
+- Initial D 그 노래
+- 이니셜D Gas Gas Gas
+- 유로비트 Gas Gas Gas
+kind: sound
+origin:
+  region: global
+  source: Manuel 유로비트 곡 (SUPER EUROBEAT Vol.181 수록)
+  year: 2007
+  who: Manuel
+  line: null
+  look: 레이싱 영상에 얹는 곡. 급발진·질주 장면
+  verified: checked
+  src: https://namu.moe/w/Gas%20Gas%20Gas
+  korea_note: 한국 스트리머가 질주 상황에 사용(문서 확인)
+  src2: https://namu.wiki/w/Gas%20Gas%20Gas
+fetch:
+  query:
+  - Gas Gas Gas Manuel
+  - 가스 가스 가스 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=ljwUlY9WW1I
+    start: '1:17.8'
+    end: '1:21.7'
+    note: avex(공식) — 'MANUEL / GAS GAS GAS [Official Lyric Video]'(197초, 2019-06-12). 마누엘의 유로비트 곡으로 이니셜D 5기 삽입곡이고
+      화면은 글자 영상. 첫 후렴은 1:18 부근.
+  local: null
+meaning: 질주·급발진·가속 장면 BGM
+explain: 유로비트 가수 Manuel의 곡으로, 레이싱 영상에 얹는 곡이다. 갑자기 달리거나 서두르는 질주·급발진 장면에 BGM으로 쓴다.
+meaning_en: Eurobeat track used as BGM for speeding, racing and sudden acceleration.
+emotion:
+- 질주
+- 신남
+- 급박
+use_when:
+- 갑자기 달리거나 서두르는 장면
+- 택시·자전거 질주
+- 수업 시작 1분 전에 강의실로 전력 질주할 때
+- 배달 음식이 식기 전에 서둘러 집으로 갈 때
+- 마감 직전에 제출 버튼 향해 달려가는 장면
+use_when_en:
+- Suddenly running or rushing
+- Taxi or bike speeding
+- When you sprint to class one minute before it starts
+- When you rush home before the delivery food gets cold
+- Racing toward the submit button just before the deadline
+avoid:
+- 곡 저작권을 확인하지 않고 학교·공모전 제출 영상에 쓰기
+- 실제 과속·위험 운전 영상에 얹기
+- 도입 부분 없이 중간부터 쓰기
+avoid_en:
+- School or contest submissions (song copyright)
+- Putting it over real speeding or dangerous driving footage
+- Starting from the middle, without the intro
+swap:
+  keep:
+  - 곡 도입 부분
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 소리만(audio_only) 도입 2~3초. 갑자기 달리거나 서두르는 컷의 시작 박에 곡 도입을 맞춘다. 인스타 릴스에만, -12dB 안쪽.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 노래에 저작권이 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 마누엘 카라모리(Manuel)
+  - Dave Rodgers
+  - 알레산드라 미르카 가티(DOMINO)
+  works:
+  - 이니셜D 아케이드 스테이지 5
+  - 이니셜D Fifth Stage 1화
+  - SUPER EUROBEAT Vol.181
+  - 니드 포 스피드(영화)
+  - '분노의 질주: 더 익스트림'
+  situations:
+  - 질주
+  - 급발진
+  - 레이스
+  - 가속
+  - 운전
+  - 드리프트
+  - 스피드
+  - 이니셜D 드립
+  see:
+  - 자동차
+  - 레이싱
+  - 도로
+  - 드리프트
+  topic:
+  - 노래
+  - 게임
+  - 일본 밈
+  - 교통
+  from:
+  - 이니셜D
+  find:
+  - 레이싱 영상 노래
+  - 급발진 BGM
+  - 질주 장면 음악
+  - 드리프트 노래
+  - 이니셜D 노래
+  - 빠르게 달리는 자동차
+  - 유로비트
+  - 속도 내는 장면
+variants:
+- text: 가스가스가스할거같은 캐릭
+  note: 루리웹 유머 게시판 게임 캐릭터 글의 베스트 댓글. 질주할 것 같은 캐릭터라는 뜻
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/77742361
+  best: true
+  text_en: A character who looks like they'd go Gas Gas Gas
+  note_en: Ruliweb best comment on a game-character post
+- text: Azumanga Daioh GAS GAS GAS
+  note: 애니 장면에 곡을 붙인 영상 제목
+  src: https://knowyourmeme.com/memes/gas-gas-gas
+  note_en: 'Video title: song over an anime scene'
+- text: Dave Rodgers 리메이크 버전
+  note: Deja Vu를 부른 Dave Rodgers가 리메이크
+  src: https://namu.wiki/w/Gas%20Gas%20Gas
+  use: false
+- text: 나 였으면 가스가스가스 외치면서 양팔 휘두르면서 뛰쳐나갔다
+  note: 루리웹 유머 게시판 '방금 전에 진짜 잠입 게임 하고옴' 글 댓글. 숨어 있던 상황에서 냅다 달려 나가는 걸 이 노래로 표현
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/77665122
+  text_en: If it were me, I'd have run out yelling Gas Gas Gas, arms flailing
+  note_en: Ruliweb comment on a stealth-game story

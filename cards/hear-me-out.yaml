@@ -1,0 +1,106 @@
+id: hear-me-out
+name:
+  ko: Hear me out
+  en: Hear Me Out (Cake Trend)
+aliases:
+- 히얼 미 아웃
+- Hear me out cake
+kind: format
+origin:
+  region: global
+  source: 틱톡 'Hear Me Out Cake' 챌린지 (2024)
+  year: 2024
+  who: 틱톡 이용자들
+  line: Hear me out
+  look: 작은 케이크 위에 특이한 캐릭터·인물 사진을 이쑤시개에 붙여 차례로 꽂으며 이유를 설명하는 모습
+  verified: web
+  src: https://knowyourmeme.com/memes/hear-me-out-cake-trend
+  src2: https://namu.wiki/w/%EA%B0%80%EB%8A%A5%EC%B6%A9
+fetch:
+  query:
+  - Hear me out cake
+  - Hear me out
+  - 가능충 케이크
+  urls: []
+  local: null
+meaning: 남들이 의아해할 특이한 이상형·최애를 케이크에 꽂아 밝히는 놀이
+explain: 원래 '내 말 좀 끝까지 들어 봐'라는 영어 표현이다. 2024년 9월 틱톡에서, 남들이 의아해할 특이한 최애 캐릭터나 유명인 사진을 막대에 붙여 케이크에 꽂고 이유를 변호하는 놀이로
+  유행했다. 친구들과 뜻밖의 취향을 털어놓고 놀 때 쓴다.
+meaning_en: A 2024 TikTok party trend stemming from the phrase 'Hear me out,' where friends stick printed photos
+  of unconventional fictional or celebrity crushes onto a cake and defend their picks.
+emotion:
+- 황당
+- 웃김
+- 당당
+- 경악
+use_when:
+- 친구들끼리 모여서 각자 의외의 이상형이나 최애 캐릭터를 공개할 때
+- 동아리·모임 파티에서 케이크 하나 놓고 아이스브레이킹 놀이를 할 때
+- 만화 속 악역이나 마스코트를 좋아한다고 고백하기 전에 밑밥을 깔 때
+- 단체방에서 엉뚱한 음식 조합이나 취향을 설득하기 전에 말을 꺼낼 때
+use_when_en:
+- When friends gather to reveal unexpectedly niche crushes or favorite characters
+- When running an icebreaker party game with a cake at a hangout
+- When prefacing a confession that you like a cartoon villain or mascot
+- When bracing a group chat before pitching a bizarre food combo or taste
+avoid:
+- 당사자가 불쾌해할 일반 지인이나 동료 사진을 허락 없이 꽂기
+- 미성년자 캐릭터나 부적절한 대상을 대상으로 삼기
+avoid_en:
+- Putting up photos of real acquaintances or coworkers without consent
+- Targeting inappropriate subjects or underage characters
+swap:
+  keep:
+  - 케이크에 사진 막대를 하나씩 꽂는 구도
+  - '''일단 들어봐''라며 이유를 발표하는 순서'
+  change:
+  - 꽂는 캐릭터·인물 사진
+  - 친구들의 리액션 방식
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 케이크에 사진을 꽂는 순간에 효과음을 넣고, 친구들이 멈칫하거나 웃는 리액션 컷을 붙여 주면 리듬이 산다.
+  example:
+    situation: 친구가 디즈니 악역 사진을 케이크에 꽂으며 열변을 토할 때
+    text: Hear me out…
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2024-09
+risk:
+  level: low
+  note: 놀이 형식 자체는 자유롭지만, 케이크에 꽂는 캐릭터·연예인 사진은 초상권과 저작권을 조심해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 취향 고백
+  - 파티 게임
+  - 친구 모임
+  - 덕질
+  see:
+  - 케이크
+  - 이쑤시개 사진
+  - 둘러앉은 친구들
+  topic:
+  - 영어권 밈
+  - 틱톡 챌린지
+  - 친구
+  - 음식
+  from:
+  - 틱톡
+  - X(트위터)
+  find:
+  - 케이크에 사진 꽂기
+  - 특이취향 케이크
+  - 내 말 좀 들어봐 영어
+  - 스매시 케이크 챌린지
+  - 최애 꽂기 케이크

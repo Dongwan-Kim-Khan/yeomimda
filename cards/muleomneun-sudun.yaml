@@ -1,0 +1,100 @@
+id: muleomneun-sudun
+name:
+  ko: 물이 없는 곳에서 이 정도의 수둔을
+  en: That Level of Water Style With No Water Around
+aliases:
+- 물이 없는 곳에서 저 정도의 수둔을
+- 수둔 수진벽
+kind: scene
+origin:
+  region: kr
+  source: 애니 〈나루토〉 1부
+  year: null
+  who: 싸움을 지켜보던 닌자
+  line: 물이 없는 곳에서 이 정도의 수둔을!
+  look: 물이 없는 곳에서 거대한 물벽이 솟고 지켜보던 사람이 놀라는 장면
+  verified: web
+  src: https://namu.wiki/w/%EC%88%98%EC%A7%84%EB%B2%BD
+  src2: https://m.ruliweb.com/etcs/board/300781/read/55787524
+fetch:
+  query:
+  - 물이 없는 곳에서 이 정도의 수둔을
+  - 토비라마 수둔 수진벽
+  urls: []
+  local: null
+meaning: 없는 환경에서 엉뚱하거나 과하게 큰 결과를 내는 걸 과장해 놀리는 말
+explain: 애니 〈나루토〉 1부에서 토비라마의 수둔 수진벽을 보고 지켜보던 닌자가 감탄한 대사다. 2부에서 누구나 아무 데서나 물을 쓰게 되면서 웃음거리가 됐다. 될 리 없는 조건에서 뭔가를 잔뜩
+  만들어 냈을 때 쓴다.
+meaning_en: An awed Naruto bystander line after Tobirama summons huge water waves on dry ground; later mocked for
+  power creep and used whenever water or skill appears out of nowhere.
+emotion:
+- 감탄
+- 조롱
+- 과장
+- 웃김
+use_when:
+- 돈 없다던 친구가 갑자기 비싼 선물을 사 왔을 때
+- 재료가 거의 없는 자취방 냉장고로 그럴듯한 요리를 해냈을 때
+- 게임 캐릭터나 현실에서 뜬금없이 물이 콸콸 쏟아지는 장면을 볼 때
+- 시험 공부를 하나도 안 했다던 친구가 높은 점수를 받아 왔을 때
+use_when_en:
+- When a broke friend somehow shows up with an expensive purchase
+- When you cook an impressive meal out of a nearly empty fridge
+- When a game or clip suddenly produces tons of water on completely dry ground
+- When a friend who swore they didn't study scores ridiculously high
+avoid:
+- 누수·침수 같은 실제 피해 영상에 농담으로 붙이기
+- 애니 원본 장면을 광고나 공모전에 그대로 쓰기
+avoid_en:
+- Joking about real flooding or water-damage footage
+- Using the original anime scene in ads or contests
+swap:
+  keep:
+  - '''물이 없는 곳에서 이 정도의 ~을'' 감탄 구조'
+  change:
+  - 수둔 자리에 결과물·실력·물건 이름
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 예상 밖의 결과물을 보여 준 직후 감탄조 자막으로 붙인다.
+  example:
+    situation: 자취생이 양배추랑 계란만으로 식당 같은 볶음밥을 만들었을 때
+    text: 물이 없는 곳에서 이 정도의 수둔을…!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션 방송 장면이라 저작권은 제작사·배급사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 센쥬 토비라마
+  works:
+  - 나루토
+  situations:
+  - 감탄
+  - 과장
+  - 황당
+  - 조롱
+  see:
+  - 물의 벽
+  - 불길
+  - 지붕 위
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 나루토
+  find:
+  - 토비라마 물벽 감탄
+  - 비열님 수둔 밈
+  - 아무것도 없는데 물이 나옴

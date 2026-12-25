@@ -1,0 +1,137 @@
+id: scooby-doo-mask-reveal
+name:
+  ko: 스쿠비두 가면 벗기기
+  en: Scooby-Doo Mask Reveal
+aliases:
+- Let's See Who This Really Is
+- 가면 벗기는 스쿠비두
+- 정체 공개 짤
+kind: image
+origin:
+  region: global
+  source: 애니메이션 Scooby-Doo, Where Are You! 'Hassle in the Castle' (1969)
+  year: null
+  who: Fred Jones와 가면을 쓴 빌런
+  line: Let's see who this really is!
+  look: 프레드가 잡힌 유령의 가면을 벗겨 진짜 정체를 드러내는 2~4칸 만화형 캡처.
+  verified: web
+  src: https://knowyourmeme.com/memes/lets-see-who-this-really-is
+  src2: https://imgflip.com/meme/145139900/Scooby-doo-mask-reveal
+fetch:
+  query:
+  - Scooby Doo mask reveal template
+  - 스쿠비두 가면 벗기기 짤
+  urls:
+  - url: https://imgflip.com/meme/145139900/Scooby-doo-mask-reveal
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/2eeunw.jpg
+  page: https://imgflip.com/meme/145139900/Scooby-doo-mask-reveal
+  file: cache/_templates/scooby-doo-mask-reveal.jpg
+  size:
+  - 720
+  - 960
+  blank: true
+  animated: false
+  boxes:
+  - name: 그럴싸한 겉포장
+    x: 0.02
+    y: 0.3
+    w: 0.36
+    h: 0.18
+    style: outline
+    align: center
+    valign: middle
+  - name: 알고 보니 뻔한 본질
+    x: 0.02
+    y: 0.78
+    w: 0.36
+    h: 0.19
+    style: outline
+    align: center
+    valign: middle
+  caption: null
+  note: 2단 세로 빈 틀. 얼굴을 가리지 않게 묶인 몸통 쪽에 라벨 배치.
+meaning: 가면을 벗기니 익숙한 정체가 나오는 반전 짤
+explain: 애니메이션 '스쿠비두'의 1969년 방영분에서 유령 가면을 벗겨 진짜 정체를 밝히는 장면이다. 가면 속을 바꿔 합성해, 달라 보이던 두 가지가 사실 같은 것이라고 꼬집을 때 쓴다.
+meaning_en: Unmasking something to reveal a familiar truth underneath
+emotion:
+- 반전
+- 폭로
+- 허탈
+- 웃김
+use_when:
+- '''특강''을 신청했는데 학과장님 훈화였을 때'
+- '''가족 같은 분위기''라는 알바가 그냥 무급 잔업이었을 때'
+- 냉장고를 뒤진 범인을 잡고 보니 몽유병인 나였을 때
+- '''신상 디저트''를 뜯었더니 늘 먹던 빵에 크림만 얹었을 때'
+use_when_en:
+- When the 'special lecture' is just the dean's pep talk
+- When the 'family-like' job is just unpaid overtime
+- When the fridge raider turns out to be you, sleepwalking
+- When the 'new dessert' is your usual bread with cream
+avoid: []
+swap:
+  keep:
+  - 가면 쓴 겉모습 → 벗겼을 때 나오는 진짜 본질
+  change:
+  - 위(가면 겉포장)
+  - 아래(벗겼더니 드러난 진짜 정체)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 가면 위에 겉으로 내세운 이름을 붙이고, 벗기는 순간 진짜 이름 자막으로 바꾸며 효과음을 한 번 친다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: TV 애니메이션이라 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: (대충 스쿠비두 악당 가면 벗기는 짤)
+  note: 루리웹 유머 게시판 댓글, 짤 대신 글로 적어 '정체가 뻔하다'는 뜻으로 씀
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/69785093
+  best: true
+  text_en: (Imagine the Scooby-Doo villain unmasking image)
+  note_en: Ruliweb comment meaning 'the culprit is obvious'
+- text: PHYSICS / MATH
+  note: 'imgflip 인기 짤: 물리 가면을 벗기니 수학'
+  src: https://imgflip.com/i/ahch64
+  note_en: 'imgflip top meme: unmask physics, it''s math'
+- text: 2026 / 2025+1
+  note: 'imgflip 인기 짤: 새해 2026의 가면을 벗기니 2025+1'
+  src: https://imgflip.com/i/ag9bl0
+  note_en: 'imgflip top meme: unmask New Year 2026, it''s 2025+1'
+labels:
+  see:
+  - 유령
+  - 가면
+  - 만화 캐릭터
+  topic:
+  - 애니·만화
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 스쿠비 두
+  find:
+  - 유령 가면 벗기기
+  - 정체 공개
+  - 가면 벗겨 보니
+  - 뻔한 정체
+  - 포장 벗기면
+  - 반전 정체
+  - 유령의 진짜 얼굴

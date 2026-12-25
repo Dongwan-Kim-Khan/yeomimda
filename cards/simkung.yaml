@@ -1,0 +1,109 @@
+id: simkung
+name:
+  ko: 심쿵
+  en: Heart-thump (swoon)
+aliases:
+- 심쿵해
+- 심폭
+- 심장공격
+kind: line
+origin:
+  region: kr
+  source: 2010년 무렵 "손벌심쿵"으로 존재 → 2014년 중반 급속 유행
+  year: 2014
+  who: null
+  line: 심쿵
+  look: 자막 한 줄. 귀여운 동물·설레는 장면 위 "심쿵" + 심장 쿵 효과.
+  verified: web
+  src: https://namu.wiki/w/%EC%8B%AC%EC%BF%B5
+  src2: https://slangdunk.com/ko/w/ko/%EC%8B%AC%EC%BF%B5
+fetch:
+  query:
+  - 심쿵 뜻
+  - 심쿵 유래
+  urls: []
+  local: null
+meaning: 심장이 쿵 할 정도로 설레거나 놀라는 것
+explain: '''심장이 쿵'' 할 만큼 설레거나 놀랐다는 뜻으로, 2014년 중반 급속히 유행했다. 귀여운 동물이나 좋아하는 사람이 나타난 순간에 자막으로 붙인다.'
+meaning_en: '''Heart-thump'' — so thrilled or startled your heart skips a beat.'
+emotion:
+- 설렘
+- 귀여움
+- 놀람
+use_when:
+- 귀여운 동물 영상
+- 좋아하는 사람이 나타난 순간
+- 깜짝 놀란 컷
+use_when_en:
+- Cute animal videos
+- The moment someone you like appears
+- Startled shots
+avoid:
+- 가수 곡 가사 인용
+avoid_en:
+- Quoting the singer's song lyrics
+swap:
+  keep:
+  - '"심쿵"이라는 2글자 낱말'
+  - 심장 효과음
+  change:
+  - 심쿵한 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: null
+  example:
+    situation: 강아지가 내 무릎에 고개를 올렸다
+    text: 심쿵
+    situation_en: A puppy rested its head on my lap
+    text_en: 심쿵 (my heart skipped)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people: []
+  works: []
+  situations:
+  - 설렘
+  - 귀여움
+  - 연애
+  - 깜짝 놀람
+  see:
+  - 하트
+  - 심장
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  find:
+  - 설렐 때 하는 말
+  - 심장 뛰는 소리
+  - 귀여운 것 보고
+  - 두근거림
+  - 설레는 장면
+  - 심장 효과
+  - 놀랄 때 자막
+variants:
+- text: 제목:심쿵주의 내가 정말 사랑했던 그 고양이
+  note: '디시 갤러리 글 제목: ''심쿵주의''로 귀여운 고양이 글에 붙임'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=nenekomashiro&no=574095
+  best: true
+  text_en: 'Title: 심쿵 (heart-flutter) warning — the cat I truly loved'
+  note_en: DC Inside board title on a cute cat post
+- text: 심쿵해
+  note: '슬랭덩크: 2015-06 걸그룹 곡 제목으로 1위(뉴데일리)'
+  src: https://slangdunk.com/ko/w/ko/%EC%8B%AC%EC%BF%B5
+  text_en: 심쿵해 (my heart skipped a beat)
+  note_en: 'Slang Dunk: a girl-group song title that hit No. 1 (2015-06)'

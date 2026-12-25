@@ -1,0 +1,148 @@
+id: sans-megalovania
+name:
+  ko: 와! 샌즈 아시는구나!
+  en: Megalovania Sans
+aliases:
+- 와 샌즈
+- 와 샌즈 언더테일 아시는구나
+- 언더테일 아시는구나
+- WA!
+- 샌즈 아시는구나
+- 언폭도
+- 뼈박이
+kind: sound
+origin:
+  region: global
+  source: 언더테일(Toby Fox) 샌즈 + '와 샌즈'(몰카 움짤, 2017년경) + '언더테일 아시는구나!'(이말년 서유기 126화 댓글)
+  note: 소리는 MEGALOVANIA와 함께 외치는 '와!'.
+  year: null
+  who: null
+  line: null
+  look: null
+  verified: memory
+  src: https://namu.wiki/w/%EC%99%80%20%EC%83%8C%EC%A6%88%21%20%EC%96%B8%EB%8D%94%ED%85%8C%EC%9D%BC%20%EC%95%84%EC%8B%9C%EB%8A%94%EA%B5%AC%EB%82%98%21
+fetch:
+  query:
+  - Megalovania 샌즈 밈
+  - 와 샌즈
+  urls:
+  - url: https://www.youtube.com/watch?v=0FCvzsVlXpQ
+    start: '0:00.0'
+    end: null
+    note: Toby Fox(공식) — Toby Fox 공식 MEGALOVANIA(2:36). 한국 밈 '와! 샌즈 아시는구나!'는 xId_JM1BnjA('와샌즈 아시는구나 풀버전')·i3Io9yQ8d-c(유래
+      설명)가 있음, 시각은 안 찾음.
+  local: null
+meaning: 게임 보스 샌즈 밈
+explain: 게임 〈언더테일〉의 보스 샌즈에서 나온 밈으로, 몰카 움짤 '와 샌즈'와 이말년 서유기 댓글 '언더테일 아시는구나!'가 합쳐졌다. 같은 게임 이야기가 통해 반가울 때 쓴다.
+meaning_en: '"Wow! You know Sans!" — a meme about Sans, the boss from the game Undertale.'
+emotion:
+- 신남
+- 게임
+use_when:
+- 언더테일 밈 끝에 던지는 컷
+- 친구와 같은 게임 이야기가 통해서 반가울 때
+- 어려운 게임 보스를 마침내 깨고 소리 지를 때
+- 아는 사람만 아는 농담을 던지고 눈빛이 마주칠 때
+use_when_en:
+- A shot thrown in at the end of Undertale memes
+- When you click with a friend over the same game
+- When you finally beat a brutal boss and cheer
+- When you drop an inside joke and someone catches the reference
+avoid:
+- 게임 음악을 길게 깔기(Undertale 저작권)
+- 언더테일을 모르는 시청자에게 설명 없이 쓰기
+- 학교·공모전 제출 영상
+avoid_en:
+- Playing the game music for long (Undertale copyright)
+- Using it unexplained on viewers who don't know Undertale
+- School or contest submission videos
+swap:
+  keep:
+  - 메가로바니아 도입
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 언더테일 밈 끝에 메가로바니아 도입을 컷 첫 박에 맞춘다. 원음 -12~-6dB. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 언더테일 게임 음악에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 샌즈
+  - 파피루스
+  - Toby Fox
+  works:
+  - 언더테일
+  - MEGALOVANIA(몰살 루트 샌즈 전투곡)
+  - 이말년 서유기 126화
+  situations:
+  - 해골
+  - 스포일러
+  - 팬덤 조롱
+  - 채팅 도배
+  - 게임 스트리밍
+  - 아는 척
+  - 이집트 파피루스
+  see:
+  - 해골
+  - 캐릭터
+  - 게임 캐릭터
+  topic:
+  - 게임
+  - 효과음
+  - 애니·만화
+  from:
+  - 언더테일
+  find:
+  - 해골 캐릭터
+  - 게임 보스 노래
+  - 샌즈 아시는구나
+  - 몰카 움짤
+  - 보스전 BGM
+  - 언더테일 모르는 사람
+  - 해골 파란 후드
+variants:
+- text: 아 팀포트리스2 아시는구나!!!
+  note: 디시 데드락 마이너갤 글 제목, 다른 게임 얘기가 나오자 샌즈 말투로
+  src: https://gall.dcinside.com/mgallery/board/view/?id=deadlock&no=197974
+  best: true
+  text_en: Oh, you know Team Fortress 2!!!
+  note_en: 'DC Deadlock gallery title: said in the Sans-meme tone'
+- text: ○○○ 아시는구나!
+  note: 2016년 하반기부터 이 식의 바리에이션으로 유행
+  src: https://namu.wiki/w/%EC%99%80%20%EC%83%8C%EC%A6%88%21%20%EC%96%B8%EB%8D%94%ED%85%8C%EC%9D%BC%20%EC%95%84%EC%8B%9C%EB%8A%94%EA%B5%AC%EB%82%98%21
+  use: false
+- text: 와! 샌즈! 와! 파피루스!
+  note: '''와!''는 개꿀잼 몰카 움짤의 티비플 구름 ''와 샌즈! 파피루스!''에서 유래'
+  src: https://namu.wiki/w/%EC%99%80%20%EC%83%8C%EC%A6%88%21%20%EC%96%B8%EB%8D%94%ED%85%8C%EC%9D%BC%20%EC%95%84%EC%8B%9C%EB%8A%94%EA%B5%AC%EB%82%98%21
+  use: false
+- text: 큰 거 온다 / 대기대기 / 지금이야 지금?
+  note: 스트리머가 언더테일을 할 때 샌즈 등장 전부터 채팅이 설레발치는 패턴
+  src: https://namu.wiki/w/%EC%99%80%20%EC%83%8C%EC%A6%88%21%20%EC%96%B8%EB%8D%94%ED%85%8C%EC%9D%BC%20%EC%95%84%EC%8B%9C%EB%8A%94%EA%B5%AC%EB%82%98%21
+  use: false
+- text: 혹시 샌즈세요?
+  note: 이말년 서유기 126화 사오정 대사 → 문제의 댓글 계기
+  src: https://namu.wiki/w/%EC%99%80%20%EC%83%8C%EC%A6%88%21%20%EC%96%B8%EB%8D%94%ED%85%8C%EC%9D%BC%20%EC%95%84%EC%8B%9C%EB%8A%94%EA%B5%AC%EB%82%98%21
+  use: false
+- text: 해골만 나와도 샌즈라고 부름
+  note: 샌즈가 해골을 대표하는 보통명사처럼 쓰임
+  src: https://namu.wiki/w/%EC%99%80%20%EC%83%8C%EC%A6%88%21%20%EC%96%B8%EB%8D%94%ED%85%8C%EC%9D%BC%20%EC%95%84%EC%8B%9C%EB%8A%94%EA%B5%AC%EB%82%98%21
+  use: false
+- text: 와 쉔즈 아시는구나! 겁.나.어.렵.습.니.다
+  note: 디시 쿠키런 마이너갤 글 제목, 쿠키런 보스를 샌즈 소개 문구로 설명
+  src: https://gall.dcinside.com/mgallery/board/view/?id=espressocookie&no=1044454
+  text_en: 와 쉔즈 아시는구나 (Wow, you know "Shens")! It's. Really. Hard.
+  note_en: DC Inside Cookie Run board title; a boss described Sans-style

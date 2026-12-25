@@ -1,0 +1,112 @@
+id: third-option-theory
+name:
+  ko: 제3의 선택지 이론 (Third Option Theory)
+  en: Third Option Theory
+aliases:
+- Third Option Theory
+- 제3의 선택지
+- Trian(트라이언)
+- Pord
+- Sicnorp
+kind: format
+origin:
+  region: kr
+  source: 2026년 8월 X에서 처음 등장한 가짜 개념(Trian) → 2026-11 후반 TikTok·유튜브로 확산
+  year: 2026
+  who: null
+  line: 하루의 시간 구분에는 낮, 밤, 그리고 트라이언(Trian)이 있다.
+  look: 두 선택지(낮/밤, 뜨겁다/차갑다) 사이에 가짜 제3 선택지를 만든 도표·캡처. 이름은 영어 알파벳으로 지어낸 낱말.
+  verified: web
+  src: https://namu.wiki/w/Third%20Option%20Theory
+  src2: https://thirdoptiontheory.wiki/
+fetch:
+  query:
+  - third option theory
+  - trian 낮 밤
+  urls: []
+  local: null
+meaning: 둘뿐인 줄 알았던 선택에 셋째가 있다는 말장난
+explain: 2026년 X에서 지어낸 '트라이언'이 시작으로, 낮과 밤 말고 셋째 시간대가 있다고 우긴다. 11월 말부터 틱톡과 유튜브로 번지며 온도나 숫자에도 가짜 낱말이 붙었다. 뻔한 양자택일을
+  엉뚱하게 비틀 때 쓴다.
+meaning_en: A joke format insisting a familiar either-or pair always had a made-up third option.
+emotion:
+- 어이없음
+- 웃김
+- 기발함
+use_when:
+- 짜장이냐 짬뽕이냐 묻는데 세상에 없는 메뉴를 댈 때
+- 출석도 결석도 아닌 상태가 있다고 조교에게 우길 때
+- 자는 것도 깬 것도 아닌 아침 7시의 나를 이름 붙일 때
+- 친구가 좋아 싫어를 묻자 지어낸 단어로 빠져나갈 때
+use_when_en:
+- When asked black bean or spicy noodles and you invent a dish
+- When you claim a state that is neither present nor absent
+- When you name your half-asleep 7 a.m. self
+- When you dodge 'yes or no' with a made-up word
+avoid:
+- 진짜 정보를 제3 선택지처럼 속이는 용도
+avoid_en:
+- Using it to pass off real information deceptively as a 'third option'
+swap:
+  keep:
+  - 익숙한 두 선택지 + 지어낸 이름의 제3 선택지 구조
+  - 마치 원래부터 있던 것처럼 말하는 말투
+  change:
+  - 어떤 쌍(낮/밤, 뜨겁다/차갑다)과 제3 선택지의 이름
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 익숙한 두 칸을 먼저 보여 주고, 셋째 칸이 지어낸 낱말과 함께 뒤늦게 튀어나오게 한다.
+  example:
+    situation: '"붙었다/떨어졌다" 말고 세 번째 상태가 있다'
+    text: 제3의 선택지 이론
+    situation_en: Not 'passed' or 'failed' — there's a third state
+    text_en: Third Option Theory
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: low
+  note: 특정 게시물 이미지는 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 이분법
+  - 말장난
+  - 가짜 개념
+  - 시간대
+  - 선택지
+  see:
+  - 도표
+  - 캡처
+  topic:
+  - 인터넷 문화
+  - 말투·대사
+  find:
+  - 숨은 선택지
+  - A 아니면 B
+  - 가짜 이론
+  - 말장난 도표
+  - 새로운 선택지
+  - 사실은 세 번째
+  - 우기는 말장난
+variants:
+- text: Hot or cold? It's Pord.
+  note: thirdoptiontheory.wiki 예시(뜨겁다/차갑다 사이의 지어낸 온도)
+  src: https://thirdoptiontheory.wiki/
+  best: true
+  note_en: thirdoptiontheory.wiki example (made-up temp, hot vs cold)
+- text: Accept / Decline 사이 Sicnorp
+  note: 'thirdoptiontheory.wiki: 전화 받기/끊기 사이의 가짜 보라색 버튼'
+  src: https://thirdoptiontheory.wiki/
+  use: false

@@ -1,0 +1,131 @@
+id: assa
+name:
+  ko: 아싸 (선택적 아싸·자발적 아싸)
+  en: Assa (outsider)
+aliases:
+- 아웃사이더
+- 자발적 아싸
+- 선택적 아싸
+- 개아싸
+- 찐아싸
+- 과싸
+kind: line
+origin:
+  region: kr
+  source: 대학가 신조어(영어 outsider 줄임). 2017~2018년 인싸·아싸 구분이 대중화
+  year: 2017
+  who: 대학생·SNS 이용자
+  line: 난 자발적 아싸야
+  look: 낱말·자막. 혼자 있는 컷(도서관·혼밥)에 붙이면 잘 맞음.
+  verified: web
+  src: https://sinjoeo.kr/dict/%EC%95%84%EC%8B%B8
+  src2: https://slangdunk.com/ko/blog/%EC%95%84%EC%8B%B8-%EB%9C%BB-%EC%9C%A0%EB%9E%98
+fetch:
+  query:
+  - 아싸 뜻
+  - 자발적 아싸
+  urls: []
+  local: null
+meaning: 무리에 끼지 않고 혼자 지내는 사람
+explain: 영어 '아웃사이더'를 줄인 말로, 두루 잘 어울리는 '인싸'의 반대다. 처음엔 겉도는 사람을 가리켰지만 요즘은 '자발적 아싸'처럼 혼자가 편해서 고른 쪽에도 쓴다. 혼밥이나 혼자 노는
+  날을 담담하게 말할 때 쓴다.
+meaning_en: A loner, from 'outsider'. Many people now claim it proudly because they like being alone
+emotion:
+- 자조
+- 담담함
+- 당당함
+use_when:
+- 혼자 도서관·혼밥하는 장면
+- MT·술자리를 빠지는 이야기
+- '''인싸 vs 아싸'' 비교 컷'
+use_when_en:
+- Studying in the library or eating alone
+- Skipping club retreats or drinking parties
+- '''Insider vs. outsider'' comparison shots'
+avoid:
+- 따돌림 피해자를 놀리는 쓰임
+- '''아싸''를 낙인으로 쓰기'
+avoid_en:
+- Using it to tease victims of bullying
+- Using 'assa' as a label to stigmatize someone
+swap:
+  keep:
+  - '''아싸'' 낱말'
+  - 인싸와 짝을 이루는 대비
+  change:
+  - 수식어(자발적·개·찐)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: null
+  example:
+    situation: 동기 MT 권유에
+    text: 난 자발적 아싸야
+    situation_en: Invited to the class trip
+    text_en: I'm an 아싸 (outsider) by choice
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 실제 따돌림 피해 상황에는 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 혼자
+  - 대학 생활
+  - MT
+  - 혼밥
+  - 인싸
+  - 사회성
+  see:
+  - 혼자 있는 사람
+  - 도서관
+  - 혼밥
+  topic:
+  - 친구
+  - 학교
+  - 줄임말·신조어
+  find:
+  - 혼자 다니는 사람
+  - 무리에 못 끼는 사람
+  - 혼자 밥 먹기
+  - 친구 없는 학교생활
+  - 혼자가 편함
+  - 자발적으로 혼자
+variants:
+- text: 자발적 아싸를 칭하려면 잘생겨야됨
+  note: 디시 만화 갤러리 글 제목
+  src: https://gall.dcinside.com/board/view/?id=comic_new6&no=7610490
+  best: true
+  text_en: To call yourself a voluntary 아싸 (loner), you have to be good-looking
+  note_en: DC comics gallery post title
+- text: 자발적 아싸
+  note: '슬랭덩크 풀이: 스스로 혼자를 택한 경우. 2020년 조사에서 20~30대 열에 여섯(61.8%)이 그렇게 산다고 답했다고 소개'
+  src: https://slangdunk.com/ko/blog/%EC%95%84%EC%8B%B8-%EB%9C%BB-%EC%9C%A0%EB%9E%98
+  use: false
+- text: 선택적 아싸
+  note: '신조어사전 풀이: 함께할 수 있어도 스스로 혼자 지내는 쪽을 고르는 사람'
+  src: https://sinjoeo.kr/dict/%EC%95%84%EC%8B%B8
+  use: false
+- text: 솔까말 자발적 아싸면 도둑맞은 아싸에 긁히지 않음
+  note: 디시 마이너 갤러리 글 제목 — 스스로 혼자를 택한 사람은 아싸 놀림에 신경 안 쓴다는 말
+  src: https://gall.dcinside.com/mini/board/view/?id=todagtodag&no=171092
+  text_en: Honestly, a real 자발적 아싸 (loner by choice) isn't bothered by the 'stolen 아싸' talk
+  note_en: 'DC minor gallery title: loners by choice ignore the teasing'
+- text: 그냥 한두명이랑만 친하게지내고 아싸하고싶은데
+  note: 디시 입시 갤러리 '새터 참여안하면 도태확정임?' 글 본문 — 새내기가 새터 안 가고 혼자 지내고 싶다며
+  src: https://gall.dcinside.com/mgallery/board/view/?id=sdijn&no=3391320
+  text_en: I just want to be close with one or two people and be an 아싸 (loner)
+  note_en: DC Inside admissions board post; freshman skipping orientation

@@ -1,0 +1,107 @@
+id: homludens
+name:
+  ko: 홈루덴스
+  en: Home Ludens (Homebody leisure lover)
+aliases: []
+kind: line
+origin:
+  region: kr
+  source: 《트렌드 코리아 2018》
+  year: 2018
+  who: null
+  line: 홈루덴스
+  look: 밖으로 나가지 않고 꾸며 둔 집 안에서 취미·식사·휴식을 즐기는 라이프스타일
+  verified: web
+  src: https://woman.chosun.com/news/articleView.html?idxno=60876
+  src2: https://www.kosinnews.com/news/articleView.html?idxno=20478
+fetch:
+  query:
+  - 홈루덴스 뜻
+  - 홈루덴스족 트렌드 코리아
+  urls: []
+  local: null
+meaning: 밖보다 집 안에서 놀이와 여가를 즐기는 사람
+explain: 집을 뜻하는 ‘홈’에 놀이하는 인간을 뜻하는 학술 개념 ‘호모 루덴스’의 뒤쪽을 붙인 신조어다. 책 〈트렌드 코리아 2018〉에서 소비 키워드로 소개되며 알려졌다. 북적이는 곳 대신 자기
+  집에서 영화, 운동, 커피, 요리 같은 소소한 여가를 챙기는 모습을 말할 때 쓴다.
+meaning_en: A blend of 'home' and 'Homo Ludens' (playing human), popularized by Trend Korea 2018 to describe people
+  who treat home as their main playground.
+emotion:
+- 편안함
+- 만족
+- 휴식
+use_when:
+- 주말 약속 대신 방을 꾸미고 빔프로젝터로 영화를 볼 때
+- 카페에 나가지 않고 집에서 직접 커피와 디저트를 차려 마실 때
+- 헬스장 대신 거실 매트에서 홈트레이닝으로 하루를 마무리할 때
+- 배달 음식과 밀키트를 멋지게 플레이팅해 혼자 파티 기분을 낼 때
+use_when_en:
+- When staying in on the weekend with a projector movie night
+- When brewing coffee and plating dessert at home instead of going out
+- When wrapping up the day with a living-room mat workout
+- When plating meal kits neatly for a cozy solo night in
+avoid:
+- 사회적 고립으로 어려움을 겪는 상황을 가볍게 소비하는 글
+- 청결이나 건강 관리를 포기한 상태를 미화하는 문맥
+avoid_en:
+- Treating painful social isolation as a cute lifestyle quirk
+- Romanticizing neglecting basic hygiene or health
+swap:
+  keep:
+  - 집을 즐거운 놀이 공간으로 보는 시선
+  change:
+  - 집 안 취미(홈카페, 홈트, 영화 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 홈카페·빔프로젝터·조명 컷과 함께 브이로그 자막으로 쓰면 잘 어울린다.
+  example:
+    situation: 휴일 내내 집 밖을 한 걸음도 안 나가고 푹 쉬었다고 자랑할 때
+    text: 이번 주말은 완벽한 홈루덴스 모드
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 일반 소비·생활 용어라 홍보물이나 브이로그 제목에 부담 없이 쓰기 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 트렌드 코리아 2018
+  situations:
+  - 집콕
+  - 휴식
+  - 인테리어
+  - 취미
+  see:
+  - 꾸민 방
+  - 빔프로젝터
+  - 홈카페
+  topic:
+  - 줄임말·신조어
+  - 경제·주식
+  - 쇼핑
+  - 음식
+  from:
+  - 트렌드 코리아 2018
+  find:
+  - 집에서 노는 사람 신조어
+  - 집돌이 집순이 비슷한 트렌드 말
+  - 호모 루덴스에서 온 집콕 용어
+  - 트렌드 코리아 집 여가 키워드
+  - 홈카페 홈트 즐기는 사람 부르는 말
+variants:
+- text: 홈루덴스족
+  note: 여성조선 기사 등 언론에서 그런 사람들을 묶어 부르는 표현
+  src: https://woman.chosun.com/news/articleView.html?idxno=60876
+  text_en: Home Ludens crowd (-jok)
+  note_en: Common media phrasing grouping people who follow this lifestyle

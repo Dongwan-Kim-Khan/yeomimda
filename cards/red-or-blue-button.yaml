@@ -1,0 +1,117 @@
+id: red-or-blue-button
+name:
+  ko: 빨간 버튼 파란 버튼 (Red or Blue Button)
+  en: Red Button or Blue Button question
+aliases:
+- Red Button or Blue Button Question
+- 빨간 버튼 파란 버튼
+- Red vs Blue Button
+kind: format
+origin:
+  region: global
+  source: 2023년 레딧 /r/polls 등에 올라온 사고 실험 → 2026년 4월 Tim Urban(X) 게시물로 대유행
+  year: 2023
+  who: null
+  line: 지구상의 모든 사람이 빨간색 또는 파란색 버튼을 눌러 비밀 투표를 합니다. 50% 이상이 파란색을 누르면 모두 생존하고, 50% 미만이면 빨간색을 누른 사람만 생존합니다.
+  look: 빨간 버튼·파란 버튼 두 개를 나란히 놓은 투표 화면. "당신은 어떤 버튼을 누르시겠습니까?" 질문 + 댓글·투표 반응.
+  verified: web
+  src: https://namu.wiki/w/Red%20or%20Blue%20Button
+  src2: https://knowyourmeme.com/memes/red-button-or-blue-button-question
+fetch:
+  query:
+  - 빨간 버튼 파란 버튼
+  - red or blue button
+  urls: []
+  local: null
+meaning: 투표 결과로 생존이 갈리는 버튼 딜레마
+explain: 2023년 레딧의 사고 실험이 2026년 다시 크게 퍼졌다. 파란 버튼이 절반을 넘으면 모두 살고, 못 넘으면 빨간 버튼을 누른 사람만 산다. 내 안전과 모두의 생존 중 무엇을 고를지
+  친구들과 따져 볼 때 쓴다.
+meaning_en: 'A dilemma: if over half press blue everyone lives; otherwise only those who pressed red survive.'
+emotion:
+- 토론
+- 딜레마
+- 궁금
+use_when:
+- 술자리에서 친구들이 각자 어느 버튼인지 두 시간을 싸울 때
+- 팀플 점수를 함께 올릴지 내 몫만 챙길지 고민할 때
+- 연인에게 당연히 파란색 누를 거냐고 떠볼 때
+- 단톡방 투표를 올렸는데 빨간색이 몰려 서운할 때
+use_when_en:
+- When friends argue for two hours about which button
+- When you weigh the team grade against your own share
+- When you test whether your partner would press blue
+- When your group poll fills up with red and it stings
+avoid:
+- 죽음·생존을 가볍게 농담거리로 삼기
+- 정답이 있는 것처럼 상대 선택을 비난하기
+avoid_en:
+- Treating death and survival as a light joke
+- Blaming others for their choice as if there were a right answer
+swap:
+  keep:
+  - 빨강/파랑 두 버튼과 과반 조건이라는 구조
+  - '"당신은 어떤 버튼을 누르시겠습니까?" 질문'
+  change:
+  - 버튼 색이 구하는 대상(문서마다 조건이 조금씩 다름)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 두 버튼을 좌우에 크게 놓고 규칙을 두 줄로 띄운 뒤, 고르기 직전에 잠깐 멈춘다.
+  example:
+    situation: '우리 과 단톡에 던져 본 질문: 너는 어느 버튼?'
+    text: 빨간 버튼 / 파란 버튼
+    situation_en: 'Asked our department chat: which button are you?'
+    text_en: Red button / Blue button
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-04
+risk:
+  level: low
+  note: 특정 게시물 화면은 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 딜레마
+  - 투표
+  - 게임이론
+  - 선택 질문
+  - 토론
+  see:
+  - 버튼
+  - 빨간색
+  - 파란색
+  topic:
+  - 인터넷 문화
+  - 비교·대결
+  - 영어권 밈
+  from:
+  - 레딧
+  find:
+  - 어떤 버튼 누를래
+  - 두 개 버튼 투표
+  - 생존 투표
+  - 도덕적 딜레마
+  - 다 같이 투표
+  - 둘 중 하나 누르기
+  - 50퍼센트 투표
+variants:
+- text: 파란 알약/빨간 알약 투표 버전
+  note: 2023-08 X 사용자가 버튼을 알약으로 바꿔 올린 비슷한 질문
+  src: https://knowyourmeme.com/memes/red-button-or-blue-button-question
+  use: false
+- text: 최근에 빨간버튼 파란버튼 논란 보고 이해했어 ㅇㅇ “빨간버튼 안누르는건 지능 문제다”
+  note: '디시 삼체 갤 글(2026-12) 본문: 버튼 논쟁의 한쪽 주장을 인용'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=threebody&no=4680
+  text_en: 'I got it after the recent red/blue button debate: "Not pressing the red button is an intelligence problem"'
+  note_en: DC Three-Body gallery post (2026-12) quoting one side

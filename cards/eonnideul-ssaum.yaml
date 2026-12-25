@@ -1,0 +1,126 @@
+id: eonnideul-ssaum
+name:
+  ko: 잘 봐, 언니들 싸움이다
+  en: Watch closely, this is a battle of the older sisters
+aliases:
+- 언니들 싸움이다
+- 스우파 언니들 싸움이다
+- 허니제이 언니들 싸움이다
+kind: scene
+origin:
+  region: kr
+  source: Mnet 〈스트릿 우먼 파이터〉 3회
+  year: 2021
+  who: 허니제이
+  line: 잘 봐, 언니들 싸움이다
+  look: 모자를 쓴 허니제이가 모니카와의 배틀 직전 무대 위에서 여유롭게 외치는 장면
+  verified: checked
+  src: https://news.sbs.co.kr/news/endPage.do?news_id=N1006516024
+  src2: https://namu.wiki/w/%ED%97%88%EB%8B%88%EC%A0%9C%EC%9D%B4
+fetch:
+  query:
+  - 잘 봐 언니들 싸움이다
+  - 스우파 허니제이 모니카 배틀
+  urls:
+  - url: https://www.youtube.com/watch?v=LVjJurDnLS8
+    start: '0:24.0'
+    end: '0:26.8'
+    note: Mnet TV — 모니카와의 배틀 직전 허니제이가 '잘 봐 언니들 싸움이다'라고 외치는 장면
+  local: null
+meaning: 실력자 둘이 맞붙기 전에 던지는 여유롭고 당당한 선전포고
+explain: 2021년 9월 7일 방송된 Mnet 〈스트릿 우먼 파이터〉 3회 리더 계급 워스트 지목 배틀에서 홀리뱅 리더 허니제이가 프라우드먼 리더 모니카와 맞붙기 직전에 한 말이다. 침체된 분위기를
+  풀며 즐기자는 뜻으로 던졌는데, 카리스마 넘치는 명대사로 퍼졌다. 고수끼리 겨루거나 자신감 있게 나설 때 쓴다.
+meaning_en: Spoken by dancer Honey J before battling Monika on Street Woman Fighter; used when seasoned pros face
+  off or someone steps up with cool confidence.
+emotion:
+- 자신감
+- 카리스마
+- 멋짐
+- 기대
+use_when:
+- 동아리 에이스 둘이 발표나 대회에서 맞붙게 됐을 때
+- 롤·발로란트에서 팀 내 최고 티어 둘이 상대 팀으로 만났을 때
+- 연말 회사 체육대회에서 선배들끼리 자존심 대결을 할 때
+- 친한 친구와 보드게임·탁구 결승전에 올라갔을 때
+- 후배들 앞에서 본업 실력을 제대로 보여 줄 때
+use_when_en:
+- When the two club aces finally face off in a contest
+- When the two highest-ranked friends land on opposing game teams
+- When senior coworkers battle for pride at the company sports day
+- Before a tense board game or ping-pong final against a close friend
+- Right before showing off real skill in front of juniors
+avoid:
+- 실제 폭력이나 악의적 다툼·비하 영상
+- 상업 광고·공모전에 방송 영상 그대로 쓰기
+avoid_en:
+- Real violence, hostile fights, or harassment clips
+- Using the broadcast footage directly in commercial ads or contests
+swap:
+  keep:
+  - 잘 봐, ○○들 ○○이다 리듬과 당당한 톤
+  change:
+  - 언니들 자리에 우리·형들, 싸움 자리에 우정·무대 같은 말
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: 2.8초쯤, 원래 소리 그대로. 대결 상대가 등장하는 컷 직전에 붙여 텐션을 끌어올린다.
+  example:
+    situation: 팀플 발표 직전 제일 준비 잘한 친구 둘이 나란히 무대로 나갈 때
+    text: 잘 봐, 조장들 발표다
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2021
+risk:
+  level: high
+  note: 예능 방송 장면이라 저작권은 방송사에, 초상권은 출연자에게 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 허니제이
+  - 모니카
+  works:
+  - 스트릿 우먼 파이터
+  situations:
+  - 대결
+  - 자신감
+  - 승부
+  - 고수
+  - 카리스마
+  see:
+  - 무대
+  - 모자 쓴 여자
+  - 댄서
+  - 자막
+  - 환호
+  topic:
+  - 예능
+  - 춤
+  - 말투·대사
+  from:
+  - 스트릿 우먼 파이터
+  find:
+  - 스우파 명대사
+  - 허니제이 모자 쓰고 말하는 짤
+  - 고수들 대결 시작 밈
+  - 기싸움 명대사
+  - 잘봐 언니들
+variants:
+- text: 잘 봐 언니들 우정이다
+  note: 가수 효린 유튜브 콘텐츠 제목에 쓰인 변형
+  src: https://namu.wiki/w/%ED%97%88%EB%8B%88%EC%A0%9C%EC%9D%B4
+  text_en: Watch closely, this is older sisters' friendship
+  note_en: Variant title used on singer Hyolyn's YouTube video featuring Honey J
+- text: 잘봐 언니들 차 바꾼다
+  note: tvN D ENT 〈뛰뛰뱅뱅〉 영상 제목에 쓰인 변형
+  src: https://namu.wiki/w/%ED%97%88%EB%8B%88%EC%A0%9C%EC%9D%B4
+  text_en: Watch closely, the older sisters are switching cars
+  note_en: Variant title used on a tvN D ENT YouTube video

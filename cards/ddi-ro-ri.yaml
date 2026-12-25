@@ -1,0 +1,136 @@
+id: ddi-ro-ri
+name:
+  ko: 띠로리
+  en: Ddi-ro-ri jingle
+aliases:
+- 띠로로리
+- 띠리리
+- 띠로리 제거 버전
+- 토카타와 푸가
+kind: sound
+origin:
+  region: kr
+  source: 바흐 '토카타와 푸가 라단조 BWV 565' 도입부를 입으로 부르는 표현
+  year: null
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://maily.so/trendaword/posts/10z39wyjzlw
+  doubt: 예능 자막 효과음으로 알려졌지만 처음 나온 방송은 찾지 못함
+  src2: https://namu.wiki/w/%EB%9D%A0%EB%A1%9C%EB%A6%AC
+fetch:
+  query:
+  - 띠로리 효과음
+  - 예능 띠로리 소리
+  urls:
+  - url: https://www.youtube.com/watch?v=XPzHRx8-K0A
+    start: '0:00.2'
+    end: '0:05.1'
+    note: 효과음 — '띠로리' 6초 효과음 영상. 같은 이름의 소리가 두 가지(예능 자막 효과음, 2026-06 걸그룹 곡 밈)라 구분해서 써야 함.
+  local: null
+meaning: 망했을 때 입으로 내는 '띠로리' 효과음
+explain: 바흐의 '토카타와 푸가 라단조' 첫 부분 가락을 입으로 흉내 낸 소리다. 오래전부터 방송과 일상에서 좌절을 표현하는 데 쓰였고, 2026년에는 걸그룹 미야오의 같은 제목 노래도 나왔다.
+  일이 크게 틀어진 걸 알아차린 순간에 쓴다.
+meaning_en: A sung 'ddi-ro-ri' falling tune for moments when things go badly wrong.
+emotion:
+- 망함
+- 좌절
+- 허탈
+use_when:
+- 알람을 끄고 눈 떴더니 시험 시작 10분 전일 때
+- 택배 주소를 이사 전 집으로 보낸 걸 알았을 때
+- 게임에서 이긴 줄 알고 춤추다가 역전패했을 때
+- 요리에 설탕 대신 소금을 한 숟갈 넣었을 때
+use_when_en:
+- When you wake up ten minutes before the exam
+- When you realize the parcel went to your old address
+- When you celebrate early and lose the match
+- When you add a spoon of salt instead of sugar
+avoid:
+- 원 방송 효과음을 그대로 길게 쓰기
+- 허탈한 순간이 아닌 진지한 장면에 얹기
+- 같은 이름의 MEOVV 노래를 이 효과음으로 잘못 깔기
+avoid_en:
+- Using the original broadcast sound effect long and as is
+- Adding it to a serious scene, not a deflated 'oh no' moment
+- Using the MEOVV song of the same name by mistake
+swap:
+  keep:
+  - 길이 1초 안팎
+  - 말 끝난 뒤 바로
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 결과가 드러나는 말이 끝나자마자 하강음을 1초 안팎으로 깔고 얼굴을 멈춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 원작 방송 효과음이에요. '띠로리'로 검색하면 같은 이름의 MEOVV 노래가 나오니 '띠로리 효과음'으로 찾으세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 바흐
+  - MEOVV(미야오)
+  works:
+  - 토카타와 푸가 라단조 BWV 565
+  - 미야오 '띠로리'(BITE NOW)
+  - 모두의 골프
+  situations:
+  - 망함
+  - 큰일남
+  - 좌절
+  - 실수
+  - 트리플 보기
+  - 시험 망함
+  - 썰렁
+  see:
+  - 오르간
+  topic:
+  - 노래
+  - 효과음
+  - 악기·연주
+  from:
+  - 토카타와 푸가
+  - 미야오
+  find:
+  - 망했을 때 나는 소리
+  - 큰일 났다 효과음
+  - 바흐 곡 도입부
+  - 좌절 배경음
+  - 오르간 소리
+  - 하강하는 멜로디
+  - 충격 받을 때 음악
+  - 으악 배경 음악
+variants:
+- text: 김별붕 띠로리 해버렸나?
+  note: '디시 마이너갤 글 제목: ''띠로리 해버렸나'' = 일이 틀어졌나'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=staraiload&no=6422742
+  best: true
+  text_en: Did Kim Byeolbung just 띠로리 (mess it all up)?
+  note_en: 'DC minor gallery title: ''did things go wrong?'''
+- text: 띠로리 제거 버전
+  note: 미야오 '띠로리'에서 띠로리 부분만 뺀 버전이 바이럴됨(뉴스레터 트렌드어워드 566호)
+  src: https://maily.so/trendaword/posts/10z39wyjzlw
+  use: false
+- text: 띠로리 베토벤 버전 / 모차르트가 만든 띠로리
+  note: '바흐 대신 베토벤·모차르트·비발디가 만든 띠로리라는 변형(뉴스레터 트렌드어워드에 실린 예: ''내 최애는 띠로리 베토벤 버전임'')'
+  src: https://maily.so/trendaword/posts/10z39wyjzlw
+  use: false
+- text: 띠로리 추천주 알지노믹스 물량 투척 ㄷㄷㄷㄷㄷ
+  note: '디시 투자갤 글 제목: 추천주가 떨어지는 상황'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=invest&no=143845
+  text_en: 띠로리 (dun dun dun~) the recommended stock Rznomics is getting dumped, yikes
+  note_en: 'DC investing gallery title: a tipped stock falling'

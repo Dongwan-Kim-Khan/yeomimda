@@ -1,0 +1,99 @@
+id: isaengmang
+name:
+  ko: 이생망
+  en: This life is ruined (Isaengmang)
+aliases:
+- 이번 생은 망했다
+kind: line
+origin:
+  region: kr
+  source: 온라인 커뮤니티·청년 SNS
+  year: null
+  who: null
+  line: 이번 생은 망했다
+  look: 일이 크게 틀어졌을 때 허탈하게 얹는 세 글자
+  verified: web
+  src: https://www.donga.com/news/Society/article/all/20170331/83617465/1
+  src2: https://namu.wiki/w/%EC%9D%B4%EC%83%9D%EB%A7%9D
+fetch:
+  query:
+  - 이생망
+  urls: []
+  local: null
+meaning: 이번 생은 틀렸다는 청년층의 자조적 탄식
+explain: '''이번 생은 망했다''를 세 글자로 줄인 말이다. 2017년 동아일보는 저성장과 취업난 속에서 청년들이 SNS에 쓰는 말로 소개했다. 반대말은 ''이생흥(이번 생은 흥했다)''이다.
+  시험이나 진로가 꼬였을 때 자조하며 쓴다.'
+meaning_en: Short for 'this life is ruined,' a self-deprecating Korean phrase for sighing over setbacks or tough
+  reality.
+emotion:
+- 허무함
+- 자조
+- 좌절
+use_when:
+- 전공 필수 과목 시험 범위를 착각하고 시험장에 들어갔을 때
+- 야심 차게 지원한 서류가 줄줄이 탈락 메일로 돌아올 때
+- 다이어트 결심한 첫날 야식 치킨을 시켜 버렸을 때
+- 복권 1등 번호를 한 자리씩만 비껴갔을 때
+use_when_en:
+- When walking into a required-course exam realizing you studied the wrong chapters
+- When rejection emails stack up from jobs you cared about
+- When you order late-night fried chicken on day one of a diet
+- When every lottery number you picked is off by just one digit
+avoid:
+- 실제로 극심한 우울이나 위험 신호를 보이는 사람의 글
+- 자살·자해를 가볍게 연상시키는 문맥
+avoid_en:
+- Posts from someone showing genuine distress or crisis signs
+- Contexts that lightly evoke self-harm or suicide
+swap:
+  keep:
+  - 허탈함을 웃음으로 털어내는 자조
+  change:
+  - 망했다고 느끼는 사건
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 화면이 흑백으로 변하는 연출과 함께 낮게 깔리는 글꼴로 넣는다.
+  example:
+    situation: 발표 자료 저장 안 누르고 노트북이 꺼졌을 때
+    text: 완전 이생망…
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 일상 농담으로 자주 쓰이지만 실제 위기 상황이나 자해 연상 문맥에선 꼭 피해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 실패
+  - 시험
+  - 취업
+  - 자조
+  see:
+  - 자막
+  - 세 글자
+  - 줄임말
+  topic:
+  - 줄임말·신조어
+  - 학교
+  - 시험
+  - 회사
+  from:
+  - 온라인 커뮤니티
+  find:
+  - 이번 생은 망했다 줄임말
+  - 이생흥 반대말
+  - 청년 자조 세 글자
+  - 시험 망했을 때 탄식

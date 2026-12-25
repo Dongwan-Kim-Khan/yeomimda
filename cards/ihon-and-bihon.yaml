@@ -1,0 +1,131 @@
+id: ihon-and-bihon
+name:
+  ko: 이혼앤비혼
+  en: null
+aliases:
+- 미혼앤비혼
+- Neon and Beyond
+kind: sound
+origin:
+  region: kr
+  source: A2O LITE 데뷔곡 'NEON'(2026-10-13)의 "Neon and Beyond"가 '이혼앤비혼'처럼 들린다는 X 반응
+  note: 이 곡은 발매하고 29시간 만에 멜론 차트 정상을 밟았고, '미혼앤비혼'으로 들린다는 말도 있었다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/284
+fetch:
+  query:
+  - 이혼앤비혼
+  urls:
+  - url: https://www.youtube.com/watch?v=93j1fDGi_-8
+    start: '1:16.8'
+    end: '1:21.5'
+    note: M2(공식) — '[최초공개] A2O LITE - NEON (4K)'(243초, 2026-10-13). A2O LITE 데뷔곡 'NEON'의 'We are neon and beyond'
+      소절이 '이혼앤비혼'으로 들리는 몬더그린 밈의 대표 원본.
+  - url: https://www.youtube.com/watch?v=Uz_jKWKmGO4
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=8Uusv6cKf5k
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: '''Neon and Beyond''가 ''이혼앤비혼''으로 들리는 몬더그린'
+explain: A2O LITE의 데뷔곡 'NEON'(2026년 10월)의 한 대목이 우리말 '이혼앤비혼'처럼 들린다는 X 반응에서 시작됐다. 한번 그렇게 들으면 원래 발음이 안 들리는 게 재미다. 그
+  소리가 입에 붙어 자꾸 흥얼거리게 될 때 쓴다.
+meaning_en: 'Mishearing meme: A2O LITE''s chorus in ''NEON'' sounds like ''divorce and staying single'' in Korean.'
+emotion:
+- 착각
+- 웃김
+use_when:
+- 노래 가사가 전혀 다른 우리말로 들려 웃길 때
+- 친구가 잘못 들은 가사를 진지하게 우길 때
+- 공부하는데 후렴 한 대목이 머릿속을 맴돌 때
+- 외국 노래를 자막 없이 따라 부를 때
+use_when_en:
+- When a lyric sounds like completely different Korean words
+- When a friend insists on a misheard lyric
+- When one hook loops in your head while studying
+- When you sing along to a foreign song without subtitles
+avoid:
+- 결혼·이혼·비혼 같은 사적 선택을 비하하는 연출
+- 음악 저작권을 확인하지 않고 공모전·광고에 쓰기
+- 가사를 자막으로 옮기기
+avoid_en:
+- Putting down private choices like marriage, divorce or staying single
+- Contest entries or ads without checking music copyright
+- Putting the lyrics in captions
+swap:
+  keep: []
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 후렴이 나오는 2~3초 구간에 '이혼앤비혼'을 노래방 자막처럼 채우고 고개를 갸웃하는 컷을 붙인다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-10
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - A2O LITE
+  - 이수만(수박상 영상)
+  works:
+  - NEON(A2O LITE 데뷔곡)
+  situations:
+  - 몬더그린
+  - 귀벌레
+  - 노래 맴돌기
+  - 댄스 브레이크
+  - 신인
+  - 차트 1위
+  - 이혼
+  - 비혼
+  see:
+  - 아이돌
+  topic:
+  - 노래
+  - 아이돌
+  - 인터넷 문화
+  from:
+  - NEON
+  find:
+  - 이혼 비혼 노래
+  - 노래가 다르게 들림
+  - 후렴 空耳
+  - 후렴이 이혼으로 들려
+  - 영어 가사 한국어로 들림
+  - 몬더그린
+  - 신인 노래 밈
+variants:
+- text: 이혼앤비혼.. 이면 안 되는데..?
+  note: 유튜브 영상 제목, 그렇게 들려서 당황
+  text_en: It can't be 'divorce and never-marry'.. right..?
+  note_en: YouTube title, puzzled by what they hear
+  src: https://www.youtube.com/watch?v=X4rMat51mGA
+  best: true
+- text: 나 이혼앤비혼 제대로 첨들어보는데 지린다
+  note: 디시 갤러리 글 제목, 노래를 처음 들은 날
+  text_en: First time properly hearing 'ihon and bihon' and wow
+  note_en: DCInside post title after first hearing the song
+  src: https://gall.dcinside.com/mini/board/view/?id=soopvirtualstreamer&no=3008200
+- text: 이혼앤비혼앤 이혼앤비혼 요!
+  note: 디시 만화 갤러리 글 제목, 흥얼거리기
+  text_en: Ihon and bihon and ihon and bihon yo!
+  note_en: DCInside post title, humming it
+  src: https://gall.dcinside.com/board/view/?id=comic_new6&no=7636508

@@ -1,0 +1,109 @@
+id: sogi-huryeonhaetnya
+name:
+  ko: 꼭 그렇게 다 가져가야만 속이 후련했냐
+  en: Did you have to take everything just to feel better? (Sunflower)
+aliases:
+- 해바라기 김래원 속이 후련했냐
+- 속이 후련했냐
+- 김래원 절규
+- 오태식 명대사
+kind: scene
+origin:
+  region: kr
+  source: 해바라기 (영화)
+  year: 2006
+  who: 오태식(김래원 분)
+  line: 꼭 그렇게... 다 가져가야만... 속이 후련했냐!!
+  look: 어두운 조명을 뒤에 두고 검은 정장 차림 남자가 처음엔 담담하게 말하다 얼굴을 일그러뜨리며 외치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%98%A4%ED%83%9C%EC%8B%9D
+  src2: https://www.youtube.com/watch?v=QfAixBR6LaE
+fetch:
+  query:
+  - 해바라기 꼭 그렇게 다 가져가야만 속이 후련했냐
+  urls:
+  - url: https://www.youtube.com/watch?v=imrUFiYeh50
+    start: '0:23.1'
+    end: '0:29.4'
+    note: 오태식이 '꼭 그렇게 다 가져가야만 속이 후련했냐'를 외치는 장면
+  local: null
+meaning: 소중한 걸 다 빼앗긴 사람의 분노
+explain: 영화 〈해바라기〉 후반에서 오태식(김래원)이 10년 동안 후회하고 다짐하며 지켜 온 소박한 삶을 짓밟은 상대에게 터뜨리는 절규. 처음엔 낮게 말하다가 마지막 줄에서 폭발한다. 억울하고
+  분한 마음을 한꺼번에 쏟을 때 쓴다.
+meaning_en: The furious cry of a man who has lost everything he tried to protect.
+emotion:
+- 분노
+- 억울함
+- 절규
+use_when:
+- 밤새 쓴 과제 파일이 저장도 안 된 채 꺼졌을 때
+- 아껴 둔 마지막 배달 쿠폰을 동생이 써 버렸을 때
+- 딱 한 조각 남겨 둔 치킨을 룸메이트가 몰래 먹었을 때
+- 스터디 카페에서 맡아 둔 내 자리에 누가 짐을 치우고 앉았을 때
+use_when_en:
+- When your all-nighter file shuts down unsaved
+- When your sibling uses the last delivery coupon you were saving
+- When your roommate secretly eats the one piece of chicken you saved
+- When someone clears your things off your reserved study-cafe seat and sits down
+avoid:
+- 실제 폭력·범죄 피해 사연
+- 추모·사고 소식 영상
+- 광고·공모전에 영화 장면 그대로 쓰기
+avoid_en:
+- Stories of real violence or crime victims
+- Memorials or accident footage
+- Using the movie clip as-is in ads or contests
+swap:
+  keep:
+  - 낮게 시작해 마지막에 터지는 말투
+  change:
+  - 빼앗긴 것
+edit:
+  layout: hero
+  sec: 6.5
+  audio: original
+  note: 5~6초, 원래 소리 그대로. 앞에 빼앗기는 순간을 한 컷 보여 주고 마지막 줄에서 자막을 크게 띄운다.
+  example:
+    situation: 밤새 쓴 과제 파일이 저장도 안 된 채 꺼졌을 때
+    text: 꼭 그렇게 다 가져가야만 속이 후련했냐
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 배급사에 있어요. 원래 대사 끝에는 욕이 붙어 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 김래원
+  works:
+  - 해바라기
+  situations:
+  - 분노
+  - 억울함
+  - 절규
+  - 빼앗김
+  see:
+  - 검은 정장
+  - 어두운 조명
+  - 남자
+  - 우는 얼굴
+  topic:
+  - 영화
+  - 표정 짤
+  - 말투·대사
+  from:
+  - 해바라기
+  find:
+  - 김래원 절규하는 장면
+  - 정장 입은 남자 소리치는 영화
+  - 해바라기 명대사
+  - 속이 후련했냐
+  - 다 빼앗겨서 화내는 짤

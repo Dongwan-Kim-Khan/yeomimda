@@ -1,0 +1,112 @@
+id: pokpung-jeogeu
+name:
+  ko: 폭풍저그 홍진호가 간다
+  en: Storm Zerg Hong Jin-ho Is Coming
+aliases:
+- 야 세르게이
+- 작은 고추의 매운 맛을 보여주마
+- 홍진호가 간다
+kind: sound
+origin:
+  region: kr
+  source: 온게임넷 〈라이벌 리벤지〉 (2001~2002)
+  year: 2001
+  who: 홍진호(성우 김광국 더빙)
+  line: 폭풍저그 홍진호가 간다
+  look: 진지한 표정의 홍진호 사진 위로 성우가 과장되게 더빙한 출사표 음성
+  verified: checked
+  src: https://namu.wiki/w/%EB%9D%BC%EC%9D%B4%EB%B2%8C%20%EB%A6%AC%EB%B2%A4%EC%A7%80
+  src2: https://www.youtube.com/watch?v=8S0BE7DLRQk
+fetch:
+  query:
+  - 폭풍저그 홍진호가 간다
+  - 라이벌 리벤지 홍진호 더빙
+  urls:
+  - url: https://www.youtube.com/watch?v=8S0BE7DLRQk
+    start: '0:42.2'
+    end: '0:46.6'
+    note: OGN 〈라이벌 리벤지〉에서 성우 김광국이 더빙한 홍진호 인터뷰 음성 대목
+  local: null
+meaning: 성우의 비장한 더빙으로 유명한 홍진호의 과장된 출사표 대사
+explain: 2001년 말부터 온게임넷에서 방영한 이벤트 매치 예능 〈라이벌 리벤지〉에서 세르게이 삼소노프와의 재대결을 앞두고 나온 대사다. 한국인 선수 인터뷰까지 성우 김광국이 진지하게 더빙해 큰
+  웃음을 남겼다. 별것 아닌 일에 비장한 각오를 외치며 등장할 때 쓴다.
+meaning_en: An over-the-top pre-match vow voiced dramatically by a Korean voice actor for pro gamer Hong Jin-ho
+  on OGN's Rival Revenge (2001), used to make trivial entrances sound epic.
+emotion:
+- 비장함
+- 과장
+- 웃김
+use_when:
+- 동네 친구들과의 보드게임이나 내기를 앞두고 괜히 폼 잡을 때
+- 팀플 발표 순서를 기다리며 혼자 비장하게 각오할 때
+- 게임에서 진 상대에게 재대결을 신청하며 놀릴 때
+- 지각할 것 같아 전력 질주로 뛰어가는 장면을 과장할 때
+use_when_en:
+- When acting overly dramatic before a casual board game with friends
+- When psyching yourself up before a class presentation
+- When playfully demanding a rematch after losing a game
+- When dramatizing a mad dash to class so you are not late
+avoid:
+- 실제 다툼이나 악성 비방에 상대 이름을 넣어 쓰는 일
+- 방송 더빙 음원을 허락 없이 상업 콘텐츠에 삽입하는 일
+avoid_en:
+- Putting real people's names in hostile arguments or harassment
+- Dropping the broadcast dub audio into commercial content without permission
+swap:
+  keep:
+  - 성우식 과장된 톤
+  - '''○○ ○○가 간다'' 출사표 구조'
+  change:
+  - 상대 이름과 자기 별명
+edit:
+  layout: audio_only
+  sec: 4.5
+  audio: original
+  note: 배경 음악을 잠깐 줄이고 4초 음성만 또렷하게 넣으면 비장한 대비가 확 산다.
+  example:
+    situation: 점심 메뉴 내기 가위바위보 결승에 올라갔을 때
+    text: 폭풍가위, 내가 간다
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 방송에서 더빙한 음원이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 홍진호
+  - 김광국
+  works:
+  - 라이벌 리벤지
+  - 스타크래프트
+  situations:
+  - 출사표
+  - 재대결
+  - 등장
+  - 과장
+  see:
+  - 인터뷰 화면
+  - 자막
+  - 정지 사진
+  topic:
+  - 게임
+  - 스포츠
+  - 예능
+  - 말투·대사
+  from:
+  - 라이벌 리벤지
+  - 스타크래프트
+  find:
+  - 야 세르게이 작은 고추
+  - 홍진호 성우 더빙 인터뷰
+  - 온게임넷 옛날 출사표
+  - 재대결 각오 밈

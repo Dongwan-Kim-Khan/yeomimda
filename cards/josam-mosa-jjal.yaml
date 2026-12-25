@@ -1,0 +1,114 @@
+id: josam-mosa-jjal
+name:
+  ko: 조삼모사 패러디
+  en: Morning Three, Evening Four parody comic
+aliases:
+- 조삼모사 짤
+- 고병규 조삼모사
+- 예전부터 꼭 그렇게 먹어보고 싶었습니다
+kind: image
+origin:
+  region: kr
+  source: 만화가 고병규의 두 컷 만화
+  year: 2006
+  who: 만화가 고병규 (원작), 저공·원숭이
+  line: 싫으면 그냥 굶든가. / 예전부터 꼭 그렇게 먹어보고 싶었습니다.
+  look: 첫 컷에서 화내던 원숭이들이, 두 번째 컷에서 돌아서는 저공의 옷자락을 붙잡고 굽신거리는 두 컷 만화
+  verified: web
+  src: https://namu.wiki/w/%EC%A1%B0%EC%82%BC%EB%AA%A8%EC%82%AC
+  src2: https://www.khan.co.kr/article/200606081440421
+fetch:
+  query:
+  - 조삼모사 패러디 고병규
+  - 싫으면 그냥 굶든가 원숭이 만화
+  urls: []
+  local: null
+meaning: 더 나쁜 조건 앞에서 순식간에 태도를 바꾸는 비굴한 수긍
+explain: 2006년 1월 만화가 고병규가 고사성어 조삼모사를 비틀어 올린 두 컷 만화다. 불만을 터뜨리던 원숭이들이 저공이 '싫으면 그냥 굶든가' 하자 곧장 비굴하게 찬성하는 반전으로 크게 유행했다.
+  직장·학교·군대 등에서 울며 겨자 먹기로 수긍할 때 쓴다.
+meaning_en: A two-panel 2006 Korean comic parodying 'Morning Three, Evening Four,' showing instant groveling when
+  a worse option is offered.
+emotion:
+- 비굴함
+- 씁쓸함
+- 자조
+- 웃김
+use_when:
+- 야근 싫다고 투덜대다 주말 출근 얘기에 바로 저녁 시키자고 할 때
+- 과제 분량이 많다고 불평하다 조별 과제 대신 개인 시험을 들었을 때
+- 식당 메뉴 투정 부리다 '그냥 굶자' 말에 바로 아무거나 좋다고 할 때
+- 게임 버프가 아쉽다고 하다가 너프안을 보고 감사히 받아들일 때
+use_when_en:
+- Complaining about overtime until weekend work is floated, then gladly ordering dinner
+- Grumbling about a long paper until told the alternative is a harder exam
+- Being picky about dinner until someone says fine, we'll skip eating
+- Criticizing a small game buff until seeing a nerf proposal instead
+avoid:
+- 실제 직장 내 괴롭힘·폭행·협박 피해를 가볍게 다루는 영상
+- 저작자 허락 없이 두 컷 원화를 상업 상품·유료 광고에 넣기
+avoid_en:
+- Content trivializing real workplace abuse, threats, or coercion
+- Commercial products or paid ads using the original comic panels without permission
+swap:
+  keep:
+  - 1컷의 항의에서 2컷의 급속한 수긍으로 뒤집히는 2단 구성
+  - 원숭이들의 비굴한 반전 대사
+  change:
+  - 제안하는 조건 A와 더 나쁜 조건 B
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 두 컷 구조를 그대로 살려 첫 컷 1.5초, 둘째 컷 1.5초로 끊어 보여 주면 말풍선만 봐도 웃음이 터진다.
+  example:
+    situation: 팀장이 오늘 야근하자고 했다가 반발이 나오자 주말 출근을 꺼냈을 때
+    text: 저녁 시킬까요?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2006
+risk:
+  level: mid
+  note: 만화 원작 그림에 저작권이 있어 글자 구조만 빌리거나 출처를 밝혀 인용해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 고병규
+  - 저공
+  works:
+  - 조삼모사 두 컷 만화
+  situations:
+  - 태세 전환
+  - 울며 겨자 먹기
+  - 협상 실패
+  - 직장 풍자
+  - 자조
+  see:
+  - 두 컷 만화
+  - 화난 원숭이
+  - 등 돌린 남자
+  - 옷자락 잡는 원숭이
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 고병규 미니홈피
+  - 장자 제물론
+  find:
+  - 원숭이 비굴 두 컷 만화
+  - 그럼 주말에 나오든가 패러디
+  - 태세 전환 옛날 짤방
+  - 도토리 3개 4개 만화
+variants:
+- text: 그럼 주말에 나오든가. / 저녁시킬까요?
+  note: 2006년 직장인 야근 버전 패러디 (경향신문 보도)
+  src: https://www.khan.co.kr/article/200606081440421
+  text_en: Then come in on the weekend. / Should we order dinner?
+  note_en: Classic office-overtime parody cited in Kyunghyang Shinmun (2006)

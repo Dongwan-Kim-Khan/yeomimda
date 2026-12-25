@@ -1,0 +1,135 @@
+id: batman-slapping-robin
+name:
+  ko: 배트맨 뺨 때리기
+  en: Batman Slapping Robin
+aliases:
+- My Parents Are Dead
+- 배트맨 로빈 싸대기
+- 배트맨 뺨 짤
+kind: image
+origin:
+  region: global
+  source: 'DC 코믹스 World''s Finest #153 (1965, 2008 밈화)'
+  year: 2008
+  who: 배트맨과 로빈
+  line: My parents are dead!
+  look: 왼쪽에서 로빈이 말풍선을 꺼내다 오른쪽 배트맨에게 찰싹 뺨 맞는 빈티지 미국 만화 1컷.
+  verified: web
+  src: https://knowyourmeme.com/memes/my-parents-are-dead-batman-slapping-robin
+  src2: https://imgflip.com/meme/Batman-Slapping-Robin
+fetch:
+  query:
+  - Batman Slapping Robin meme template
+  - 배트맨 뺨 때리기 짤
+  urls:
+  - url: https://imgflip.com/meme/Batman-Slapping-Robin
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/9ehk.jpg
+  page: https://imgflip.com/meme/Batman-Slapping-Robin
+  file: cache/_templates/batman-slapping-robin.jpg
+  size:
+  - 400
+  - 387
+  blank: true
+  animated: false
+  boxes:
+  - name: 로빈 헛소리
+    x: 0.04
+    y: 0.015
+    w: 0.45
+    h: 0.18
+    style: dark
+    align: center
+    valign: middle
+  - name: 배트맨 팩폭
+    x: 0.54
+    y: 0.015
+    w: 0.43
+    h: 0.18
+    style: dark
+    align: center
+    valign: middle
+  caption: null
+  note: 두 말풍선이 비어 있는 imgflip 표준 빈 틀.
+meaning: 헛소리를 하는 순간 뺨을 때려 말을 끊는 짤
+explain: 1965년 DC 코믹스 만화에서 배트맨이 말하던 로빈의 뺨을 때리는 한 칸이다. 2008년 무렵부터 두 말풍선을 바꿔 쓰는 패러디가 퍼졌다. 말도 안 되는 소리나 눈치 없는 말을 끝까지
+  듣지 않고 한마디로 끊어 버릴 때 쓴다.
+meaning_en: A comic panel of Batman slapping Robin mid-sentence, used to shut down nonsense.
+emotion:
+- 분노
+- 팩폭
+- 사이다
+- 웃김
+use_when:
+- 방학이니까 과제는 나중에 하자는 친구 말을 자를 때
+- 시험 당일 새벽 세 시에 아직 안 늦었다고 우길 때
+- 야식으로 먹는 치킨은 0칼로리라는 주장을 들었을 때
+- 마지막 한 판만 더 하자는 말이 다섯 번째 나왔을 때
+use_when_en:
+- When you cut off a friend saying the assignment can wait
+- When someone insists at 3 a.m. on exam day there's still time
+- When someone claims late-night chicken has zero calories
+- When 'just one more game' comes up for the fifth time
+avoid: []
+swap:
+  keep:
+  - 로빈 발언 → 배트맨 단칼에 뺨 때리며 반박 구조
+  change:
+  - 왼쪽 말풍선(로빈의 헛소리)
+  - 오른쪽 말풍선(배트맨의 단칼 반박)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 로빈 말풍선에 헛소리를, 배트맨 말풍선에 끊는 말을 적고 뺨 맞는 소리를 한 번만 넣는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: DC 코믹스 원작에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: Merry chr—!!! Why can't you just wait?!
+  note: 'imgflip 짤: 로빈이 크리스마스 얘기 꺼내자 배트맨이 때림'
+  src: https://imgflip.com/i/b5jkxj
+  best: true
+  note_en: 'imgflip: Robin brings up Christmas, Batman slaps him'
+- text: 67! 67! Don't say 67! It's just a Stupid Number!
+  note: imgflip 짤 ('67' 밈 그만하라는 뺨)
+  src: https://imgflip.com/i/b64x7l
+  note_en: imgflip meme (a slap to stop the '67' meme)
+labels:
+  see:
+  - 배트맨
+  - 로빈
+  - 뺨 때리기
+  - 말풍선
+  - 만화
+  topic:
+  - 영화
+  - 애니·만화
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 배트맨
+  find:
+  - 뺨 맞는 로빈
+  - 헛소리 끊는 장면
+  - 팩트 폭격
+  - 눈치 없는 말 차단
+  - 만화 속 따귀
+  - 현실 직시시키기

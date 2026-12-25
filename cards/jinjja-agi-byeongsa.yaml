@@ -1,0 +1,109 @@
+id: jinjja-agi-byeongsa
+name:
+  ko: 아기병사 박형식 (맛다시 유레카)
+  en: Baby Soldier Park Hyung-sik (Real Men)
+aliases:
+- 아기병사
+- 박형식 맛다시
+- 박형식 진짜 사나이
+kind: scene
+origin:
+  source: MBC 일밤 - 진짜 사나이 11회 (2013-06-23)
+  year: 2013
+  who: 박형식
+  line: 예. 웃음이 멈추지 않습니다. 진짜 맛있죠?
+  look: 군대리아·맛다시를 처음 먹은 박형식이 순진무구한 눈빛과 미소로 감격하는 장면.
+  verified: checked
+  src: https://namu.wiki/w/%EC%A7%84%EC%A7%9C%20%EC%82%AC%EB%82%98%EC%9D%B4
+  src2: https://www.osen.co.kr/article/G1109618980
+fetch:
+  query:
+  - 진짜 사나이 아기병사 박형식
+  - 박형식 맛다시 유레카
+  urls:
+  - url: https://www.youtube.com/watch?v=w80UQi0arYM
+    start: '0:25.0'
+    end: '0:39.0'
+    note: subs / mid
+  local: null
+meaning: 별것 아닌 맛에 세상 다 얻은 듯 감격하는 장면
+explain: 2013년 6월 MBC '진짜 사나이'에서 박형식이 군대리아와 맛다시를 처음 먹고 환하게 웃으며 감탄한 장면이다. 평범한 음식이나 물건을 처음 겪고 눈이 번쩍 뜨일 때 쓴다.
+meaning_en: Park Hyung-sik on 'Real Men' (2013), overjoyed at his first taste of plain army food.
+emotion:
+- 감격
+- 순수
+- 행복
+- 웃김
+use_when:
+- 밤샘 뒤 편의점 삼각김밥이 인생 음식처럼 느껴질 때
+- 자취 첫 달에 에어프라이어로 만두를 처음 구워 먹을 때
+- 알바 직원 할인으로 받은 음료가 유난히 맛있을 때
+- 부모님이 단축키 하나를 처음 배우고 감탄하실 때
+use_when_en:
+- When a convenience store rice ball tastes life-changing after an all-nighter
+- When you first air-fry dumplings in your own place
+- When your staff-discount drink tastes extra good
+- When your parents discover their first keyboard shortcut
+avoid:
+- 연예인 외모 조롱
+avoid_en:
+- Mocking the celebrity's looks
+swap:
+  keep:
+  - 순진하고 해맑은 표정
+  - 예상 밖의 과한 감탄
+  change:
+  - 감탄하는 대상(AI 툴, 편의점 꿀조합 등)
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 한 입 먹는 컷에서 천천히 확대하고, 눈이 커지는 순간 반짝임 소리와 감탄 자막을 넣는다.
+  example:
+    situation: 처음 써 본 자동 요약 AI에 감격한 대학생
+    text: 웃음이 멈추지 않습니다…
+    situation_en: A student moved by their first auto-summary AI
+    text_en: I can't stop smiling…
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박형식
+  works:
+  - 진짜 사나이
+  situations:
+  - 먹방
+  - 감탄
+  - 입문자
+  - 신세계
+  - 군대
+  see:
+  - 군인
+  - 햄버거
+  - 병사
+  topic:
+  - 군대
+  - 예능
+  - 음식
+  from:
+  - 진짜 사나이
+  find:
+  - 처음 먹고 감격
+  - 아기 병사
+  - 군대 음식 감동
+  - 순진한 눈빛
+  - 맛다시
+  - 별것 아닌 걸 처음 본 듯
+  - 웃음이 멈추지 않는다

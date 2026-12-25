@@ -1,0 +1,114 @@
+id: saeppping
+name:
+  ko: 새삥
+  en: New Thing (Saeppping Challenge)
+aliases:
+- 새삥 챌린지
+- 스맨파 새삥
+- 바타 새삥
+kind: scene
+origin:
+  region: kr
+  source: 지코 〈새삥 (Prod. ZICO) (Feat. 호미들)〉 · Mnet 〈스트릿 맨 파이터〉 (2022)
+  year: 2022
+  who: 바타·지코
+  line: 새삥
+  look: 초록 재킷을 입은 바타가 리더 댄서들 앞에서 힙합 군무와 바운스 안무를 추는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%83%88%EC%82%A5
+  src2: https://www.tenasia.co.kr/article/2022091527714
+fetch:
+  query:
+  - 새삥 챌린지
+  - 스맨파 새삥
+  urls:
+  - url: https://www.youtube.com/watch?v=BRSARx8wEVk
+    start: '0:34.5'
+    end: '0:38.5'
+    note: 바타와 리더들이 〈새삥〉 후렴 안무를 추는 장면
+  local: null
+meaning: 새것처럼 힙하고 신선한 태도를 뽐내는 댄스 챌린지
+explain: 2022년 9월 Mnet 〈스트릿 맨 파이터〉 리더 계급 미션곡 〈새삥〉에 맞춰 댄서 바타가 만든 안무다. '새삥'은 새 물건을 뜻하는 속어로, 강렬한 비트와 직관적인 동작 덕분에 연예인과
+  일반인 사이에서 챌린지 열풍이 불었다. 새 옷·새 기기를 자랑하거나 폼 잡는 장면에 쓴다.
+meaning_en: A viral 2022 hip-hop dance challenge choreographed by Vata for ZICO's 'New Thing' on Street Man Fighter,
+  used to flex something brand new.
+emotion:
+- 자신감
+- 힙함
+- 신남
+use_when:
+- 새 옷·새 신발·새 노트북을 개시하고 기분 좋을 때
+- 친구들과 거울 앞에서 힙합 챌린지 영상을 찍을 때
+- 미용실이나 쇼핑 다녀온 뒤 이미지 변신을 자랑할 때
+- 별것 아닌 새 물건에 과장되게 폼을 잡을 때
+use_when_en:
+- When breaking in new shoes, clothes, or a brand-new laptop
+- When filming a hip-hop dance challenge in front of a mirror with friends
+- When showing off a fresh haircut or makeover
+- When overly hyping up a mundane new purchase
+avoid:
+- 차분하거나 애도하는 분위기의 영상
+- 음원이나 방송 클립을 허락 없이 상업 홍보물에 넣는 일
+avoid_en:
+- Calm, somber, or memorial videos
+- Using the song or broadcast clip in commercial promos without permission
+swap:
+  keep:
+  - 거만한 듯 자신감 있는 표정
+  - 강한 비트에 맞춘 군무 박자
+  change:
+  - 자랑하는 새 물건
+  - 챌린지 촬영 장소
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 4초 후렴 군무 구간에 새 물건 언박싱 컷을 이어 붙이면 깔끔하다.
+  example:
+    situation: 알바비 모아서 새 패딩 처음 입고 등교할 때
+    text: 오늘부터 새삥
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2022-09
+risk:
+  level: high
+  note: 방송 화면과 음원 모두 저작권이 방송사·음반사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 지코
+  - 호미들
+  - 바타
+  works:
+  - 스트릿 맨 파이터
+  - 새삥
+  situations:
+  - 자랑
+  - 챌린지
+  - 언박싱
+  - 변신
+  see:
+  - 초록 재킷
+  - 군무
+  - 컨테이너 배경
+  - 야간 촬영
+  topic:
+  - 춤
+  - 노래
+  - 예능
+  - 틱톡 챌린지
+  from:
+  - 스트릿 맨 파이터
+  find:
+  - 스맨파 초록 재킷 댄서 춤
+  - 오토바이 시동 춤
+  - 지코 힙합 챌린지
+  - 위댐보이즈 리더 미션

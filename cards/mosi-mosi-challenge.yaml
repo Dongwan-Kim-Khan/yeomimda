@@ -1,0 +1,132 @@
+id: mosi-mosi-challenge
+name:
+  ko: 모시모시 챌린지
+  en: null
+aliases:
+- mosi mosi
+- mosimosi
+- 모시모시?
+- 모시모시 챌린지(사사네)
+kind: sound
+origin:
+  region: global
+  source: 사사네의 곡 'mosi mosi?'(2026년 4월 22일 발매)
+  note: NICE73이 가사를 옮긴 한국어판도 나왔다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/26
+fetch:
+  query:
+  - 모시모시 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=OmLdvsZAqq4
+    start: '0:39.5'
+    end: '0:48.0'
+    note: 楽音(공식) — 楽音(사사네) 본인 채널 'mosi mosi?'. 같은 채널에 같은 곡의 다른 공식 판(Korean ver. 등)도 있음.
+  - url: https://www.youtube.com/watch?v=J3wibUBB3tw
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=TsxDVIuGoTQ
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 전화 받는 손짓으로 'mosi mosi?'에 추는 춤
+explain: 일본 싱어송라이터 사사네가 2026년 4월에 낸 곡으로, 제목은 일본어 '여보세요'다. 발매 전부터 틱톡과 릴스에서 손 전화 모양 춤이 퍼졌다. 전화 거는 시늉을 하며 귀엽게 놀 때 쓴다.
+meaning_en: Challenge to Japanese singer-songwriter Sasane's April 2026 J-pop song 'mosi mosi?'.
+emotion:
+- 경쾌
+- 율동
+use_when:
+- 영상통화가 걸려 와 귀여운 척 받을 때
+- 친구 둘이 손 전화로 마주 보고 춤출 때
+- 일본어 배우기 첫날 인사말을 자랑할 때
+- 답 없는 친구에게 전화하라는 신호를 보낼 때
+use_when_en:
+- When you answer a video call acting cute
+- When two friends dance face to face with hand phones
+- When you show off your first Japanese greeting
+- When you signal a silent friend to call you
+avoid:
+- 곡 원본을 길게 깔기(음원 저작권)
+- 전화 손동작 없이 곡만 쓰기
+- 학교·공모전 제출 영상
+avoid_en:
+- Playing the original song long (music copyright)
+- Using just the song, without the phone hand gesture
+- Videos submitted to schools or contests
+swap:
+  keep: []
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 벨 소리 컷에서 손을 귀에 대는 동작으로 넘기고, 노래의 첫 '모시모시'에 맞춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-4
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 사사네(楽音)
+  - NICE73
+  works:
+  - mosi mosi?(사사네)
+  situations:
+  - 전화 받기
+  - 보고 싶음
+  - J-POP
+  - 챌린지
+  - 숏폼
+  - 중독성
+  - 여보세요
+  see:
+  - 여자
+  - 가수
+  topic:
+  - 노래
+  - 일본 밈
+  - 틱톡 챌린지
+  from:
+  - 사사네
+  find:
+  - 일본 노래 챌린지
+  - 전화 받는 노래
+  - 일본어 곡 유행
+  - J-POP 챌린지
+  - 여가수 싱글
+  - 따라 부르기
+  - 숏폼 일본 노래
+  - 여보세요 노래
+variants:
+- text: 요즘 일본은 귀여운 모시모시 챌린지 🩷
+  note: 쇼츠 제목, 전화 손짓 춤 소개
+  text_en: In Japan right now, the cute mosi mosi challenge 🩷
+  note_en: Shorts title showing the phone-gesture dance
+  src: https://www.youtube.com/shorts/U6ZA4OVDPY0
+  best: true
+- text: 모시모시 챌린지에 도전한 몽실냥유이와 유모찌 누가 더 춤을 잘 출까?
+  note: 쇼츠 제목, 캐릭터 둘이 같은 춤
+  text_en: 'Mongsil-nyang Yui and Yumochi try the mosi mosi challenge: who dances better?'
+  note_en: Shorts title with two characters doing the dance
+  src: https://www.youtube.com/shorts/udHwjI6HGaQ
+- text: 유노짱이랑 같이 모시모시!!📞💕
+  note: 원곡 가수 쇼츠 제목, 둘이 함께 춤
+  text_en: Mosi mosi with Yuno-chan!!📞💕
+  note_en: Original artist's Shorts title, a duet dance
+  src: https://www.youtube.com/shorts/sgpHW1kr8Ws

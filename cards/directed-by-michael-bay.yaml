@@ -1,0 +1,109 @@
+id: directed-by-michael-bay
+name:
+  ko: Directed by Michael Bay
+  en: Directed by Michael Bay
+aliases:
+- 마이클 베이 감독
+- 마이클 베이 폭발 편집
+kind: format
+origin:
+  region: global
+  source: 마이클 베이 감독 연출 패러디 · 〈트랜스포머〉 (2007) 엔딩 크레딧
+  year: 2013
+  who: 마이클 베이
+  line: Directed by Michael Bay
+  look: 일상 영상 끝에 뜬금없는 거대 폭발이 터지거나 검은 화면에 감독 이름 크레딧이 뜨는 연출
+  verified: web
+  src: https://knowyourmeme.com/memes/people/michael-bay
+  src2: https://namu.wiki/w/%EB%A7%88%EC%9D%B4%ED%81%B4%20%EB%B2%A0%EC%9D%B4
+fetch:
+  query:
+  - Directed by Michael Bay meme
+  - 마이클 베이 폭발 편집
+  urls: []
+  local: null
+meaning: 평범한 장면에 뜬금없이 폭발과 감독 자막을 넣는 편집
+explain: 폭발 장면이 많기로 유명한 영화감독 마이클 베이의 스타일을 패러디한 편집 방식이다. 2013년 레딧에서 일상 GIF에 큰 폭발을 합성해 감독 이름을 붙였고, 2007년 영화 〈트랜스포머〉처럼
+  노래와 감독 크레딧으로 끊는 영상도 있다. 사소한 실수나 평범한 사건을 거창하게 마무리할 때 쓴다.
+meaning_en: An editing parody that adds absurd explosions or a 'Directed by Michael Bay' title card to mundane clips,
+  mocking the director's signature blockbuster style.
+emotion:
+- 과장
+- 황당함
+- 웃김
+use_when:
+- 요리하다가 냄비에서 물이 살짝 넘친 짧은 영상을 올릴 때
+- 친구가 자전거를 타다 턱에 걸려 조용히 넘어진 장면을 편집할 때
+- 고양이가 장난감을 톡 건드려 컵을 떨어뜨린 순간을 과장할 때
+- 게임에서 별것 아닌 수류탄에 혼자 날아간 클립을 마무리할 때
+use_when_en:
+- When ending a short clip of a pot barely boiling over in the kitchen
+- When editing a video of a friend slowly tipping off a bike at a curb
+- When exaggerating the moment a cat taps a cup off the table
+- When capping off a gaming clip where you accidentally blow yourself up
+avoid:
+- 실제 화재나 폭발 사고 현장 영상
+- 가해자나 피해자가 있는 사건 뉴스 영상
+avoid_en:
+- Real fire or explosion accident footage
+- News clips involving real victims or crimes
+swap:
+  keep:
+  - 마지막 순간 폭발이나 급정지 컷
+  - 검은 화면의 엔딩 크레딧 자막
+  change:
+  - 앞부분 일상 영상
+  - 자막 속 감독 이름
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 사건이 벌어지는 찰나에 폭발 효과를 넣고 1~2초 뒤 검은 화면 크레딧으로 바로 끊는다.
+  example:
+    situation: 전자레인지에 데우던 컵라면 뚜껑이 툭 열렸을 때
+    text: Directed by Michael Bay
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 폭발 효과음이나 영화 엔딩 음원을 함께 쓰면 저작권과 음원 사용 범위를 확인해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 마이클 베이
+  works:
+  - 트랜스포머
+  situations:
+  - 작은 실수
+  - 과장된 편집
+  - 황당한 결말
+  see:
+  - 폭발
+  - 검은 화면
+  - 엔딩 크레딧
+  topic:
+  - 영화
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 마이클 베이
+  - 트랜스포머
+  find:
+  - 영상 끝에 폭발하는 편집
+  - 폭발하고 감독 이름 뜨는 밈
+  - 마이클 베이 감독 자막
+  - Directed by meme
+variants:
+- text: 'Skateboarding: directed by Michael Bay'
+  note: 2013년 레딧 /r/funny에 올라온 폭발 합성 GIF 제목
+  src: https://knowyourmeme.com/memes/people/michael-bay
+  text_en: 'Skateboarding: directed by Michael Bay'
+  note_en: Title of a 2013 explosion-edit GIF posted on Reddit's /r/funny

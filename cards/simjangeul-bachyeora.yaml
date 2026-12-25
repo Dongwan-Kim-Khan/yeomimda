@@ -1,0 +1,105 @@
+id: simjangeul-bachyeora
+name:
+  ko: 심장을 바쳐라
+  en: Dedicate Your Heart (Attack on Titan)
+aliases:
+- 신조오 사사게요
+- 사사게요
+- 진격의 거인 경례
+- 조사병단 경례
+kind: line
+origin:
+  region: global
+  source: 진격의 거인 (조사병단 경례 구호 / 2기 오프닝 곡명)
+  year: null
+  who: '조사병단 (노래: 링크드 호라이즌)'
+  line: 심장을 바쳐라!
+  look: 오른손 주먹을 왼쪽 가슴에 올려 경례하는 자세
+  verified: web
+  src: https://namu.wiki/w/%EC%8B%AC%EC%9E%A5%EC%9D%84%20%EB%B0%94%EC%B3%90%EB%9D%BC!
+  src2: https://en.wikipedia.org/wiki/Shinzo_wo_Sasageyo!
+fetch:
+  query:
+  - 진격의 거인 심장을 바쳐라
+  - 신조오 사사게요
+  urls: []
+  local: null
+meaning: 엄청난 충성과 각오를 과장되게 외칠 때 쓰는 구호
+explain: 〈진격의 거인〉 속 병사들이 오른손 주먹을 가슴에 대며 외치는 경례 구호이자, 링크드 호라이즌이 부른 2기 오프닝 곡 제목이다(2017년). '사사게요'를 반복하는 후렴도 밈이 됐다.
+  팀·동아리 일이나 힘든 일정에 과장된 각오를 불어넣을 때 쓴다.
+meaning_en: The Attack on Titan salute and season 2 OP title, used to vow over-the-top dedication to ordinary tasks.
+emotion:
+- 각오
+- 충성
+- 비장함
+use_when:
+- 시험 기간 팀플 밤샘 전에 조원끼리 결의를 다질 때
+- 연말 마감 주간에 팀원들에게 의지를 보일 때
+- 군 복귀 전날 친구들이 장난으로 경례하며 배웅할 때
+- 좋아하는 팀의 중요 경기를 앞두고 응원 글을 쓸 때
+use_when_en:
+- Rallying group members before an all-nighter during finals
+- Hyping up teammates ahead of a year-end deadline crunch
+- Playfully saluting a friend heading back to military base
+- Cheering wildly before a big match for your favorite team
+avoid:
+- 실제 희생·참사나 진지한 추모가 담긴 글
+- 오프닝 음원 파일을 그대로 배경 음악으로 깔 때
+avoid_en:
+- Posts about real sacrifices, tragedies, or memorials
+- Using the official opening track directly as background audio
+swap:
+  keep:
+  - 주먹을 왼쪽 가슴에 올리는 경례 포즈
+  - 우렁찬 외침 톤
+  change:
+  - 바치려는 대상이나 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 경례 자세만 짧게 넣고 음원은 저작권 없는 행진곡풍으로 대체하는 편이 안전하다.
+  example:
+    situation: 월요일 아침 첫 회의에 들어가기 전 동기끼리
+    text: 심장을 바쳐라!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션과 오프닝 음원이 원작이라 영상·노래를 그대로 쓰면 저작권 문제가 생겨요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 링크드 호라이즌
+  works:
+  - 진격의 거인
+  situations:
+  - 각오
+  - 경례
+  - 응원
+  - 팀플
+  see:
+  - 가슴에 올린 주먹
+  - 군복 망토
+  - 경례 포즈
+  topic:
+  - 애니·만화
+  - 노래
+  - 일본 밈
+  - 말투·대사
+  from:
+  - 진격의 거인
+  find:
+  - 진격거 경례
+  - 가슴에 주먹 올리는 포즈
+  - 조사병단 구호
+  - 신조 사사게요

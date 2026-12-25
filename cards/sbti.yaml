@@ -1,0 +1,122 @@
+id: sbti
+name:
+  ko: SBTI (바보 MBTI)
+  en: SBTI (silly personality test)
+aliases:
+- 바보 MBTI
+- Self-Bonding Type Indicator
+- MBTI 패러디
+kind: format
+origin:
+  region: kr
+  source: 중국 빌리빌리 크리에이터가 술 끊지 못하는 친구를 설득하려 만든 가짜 성격 유형 테스트(2026-04-09 공개)
+  note: 첫날 위챗 검색 4,085만 건.
+  year: 2026
+  who: (빌리빌리 창작자)
+  line: MBTI는 한물갔다, SBTI가 왔다.
+  look: 알파벳 4글자 대신 "만취자", "죽은 자", "순수 바보" 같은 해학적인 유형 이름이 결과로 나오는 테스트 화면 캡처. 결과 화면을 캡처해 공유하는 게 확산 방식.
+  verified: web
+  src: https://www.mt.co.kr/world/2026/04/19/2026041616152380018
+  src2: https://namu.wiki/w/SBTI
+fetch:
+  query:
+  - SBTI 테스트
+  - 바보 MBTI
+  - SBTI 뜻
+  urls: []
+  local: null
+meaning: MBTI를 비튼 자조 섞인 가짜 성격 검사
+explain: 중국의 한 빌리빌리 창작자가 술 못 끊는 친구를 타이르려고 만들어 2026년 4월에 공개한 검사다. '만취자' 같은 웃긴 유형이 나오며, 지치고 어수룩한 내 상태를 스스로 놀릴 때 쓴다.
+meaning_en: A self-mocking fake personality test spoofing MBTI
+emotion:
+- 자조
+- 공감
+- 웃김
+use_when:
+- 누가 MBTI를 또 물어봐서 다른 답을 하고 싶을 때
+- 하루 종일 누워 있다가 내 상태를 한마디로 말할 때
+- 새로 만난 모임에서 결과를 돌려 보며 서로 놀릴 때
+- 지갑을 두고 와 버스에서 내린 날 나를 탓할 때
+use_when_en:
+- When someone asks your MBTI yet again
+- When you sum yourself up after a whole day in bed
+- When a new group compares results and teases each other
+- When you get off the bus because you forgot your wallet
+avoid:
+- 특정 직군·사람을 바보라고 지목하는 용도
+- '"진짜 정신건강 진단"처럼 소개하기'
+avoid_en:
+- Using it to call a specific job group or person stupid
+- Presenting it as a "real mental health diagnosis"
+swap:
+  keep:
+  - '"MBTI 말고 SBTI" 대비 틀'
+  - 결과를 자조 유형 이름으로 보여 주기
+  change:
+  - 결과 유형 이름
+  - 내 상황
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 결과 화면 캡처를 가운데 띄우고 유형 이름만 확대한 뒤, 그 유형다운 내 일상 컷을 바로 붙인다.
+  example:
+    situation: '기말 기간 내 SBTI 결과: 죽은 자'
+    text: MBTI는 한물갔다, SBTI가 왔다.
+    situation_en: 'My SBTI result in finals season: the dead'
+    text_en: MBTI is over, SBTI is here.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-04
+risk:
+  level: low
+  note: 테스트 사이트 화면 캡처는 괜찮지만, 상표 출원 얘기가 있어서 상품으로 파는 영상에는 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 빌리빌리
+  - 샤오홍슈
+  situations:
+  - 성격 테스트
+  - 자조
+  - 번아웃
+  - MBTI 피로
+  - 결과 캡처
+  topic:
+  - 인터넷 문화
+  - 중국 밈
+  - 줄임말·신조어
+  from:
+  - 빌리빌리
+  - 샤오홍슈
+  find:
+  - 성격 테스트 결과
+  - MBTI 패러디
+  - 바보 유형
+  - 테스트 결과 캡처
+  - 만취자 유형
+  - 가짜 성격검사
+  - 유형 이름 공유
+variants:
+- text: sbti 결과보고 상처받음
+  note: 디시 VR 갤 글 제목, 바보 유형 결과를 받고
+  src: https://gall.dcinside.com/mgallery/board/view/?id=vr&no=5670553
+  text_en: Got hurt seeing my SBTI result
+  note_en: DC VR gallery title, after getting a 'fool type' result
+- text: 만취자 / 죽은 자 / 순수 바보 / 미인(예쁜 바보) 유형
+  note: 머니투데이 기사에 소개된 결과 유형 이름
+  src: https://www.mt.co.kr/world/2026/04/19/2026041616152380018
+  use: false
+- text: sbti 해보니 난 술 담배 안하길 잘한듯
+  note: 디시 INFP 갤 글 제목, 테스트 결과로 자기 상태를 자조
+  src: https://gall.dcinside.com/mgallery/board/view/?id=infp&no=555885
+  text_en: After trying SBTI, I think I was right not to drink or smoke
+  note_en: DC INFP gallery title; self-mockery from the test result

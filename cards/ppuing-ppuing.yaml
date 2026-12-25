@@ -1,0 +1,107 @@
+id: ppuing-ppuing
+name:
+  ko: 뿌잉뿌잉
+  en: Bbuing Bbuing
+aliases:
+- 하이킥 뿌잉뿌잉
+- 뿌잉뿌잉뿌잉
+kind: scene
+origin:
+  region: kr
+  source: MBC 시트콤 〈하이킥! 짧은 다리의 역습〉 (2011년 10월 13일 방송)
+  year: 2011
+  who: 안수정(크리스탈 분), 안종석(이종석 분)
+  line: 뿌잉뿌잉
+  look: 노란 후드티를 입은 크리스탈이 양 주먹을 볼 옆에 대고 흔들며 애교를 연습하고 이종석이 지켜보는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%BF%8C%EC%9E%89%EB%BF%8C%EC%9E%89
+  src2: https://www.newscj.com/news/articleView.html?idxno=99749
+fetch:
+  query:
+  - 하이킥 뿌잉뿌잉 원본
+  - 이종석 크리스탈 뿌잉뿌잉
+  urls:
+  - url: https://www.youtube.com/watch?v=OVXheeOaBR0
+    start: '3:51.5'
+    end: '3:58.9'
+    note: 오분순삭 — 〈하이킥! 짧은 다리의 역습〉에서 크리스탈이 노트북을 얻으려 '뿌잉뿌잉'을 연습하는 장면
+  local: null
+meaning: 양 주먹을 볼에 대고 어설프게 애교를 부리는 고전 유행어
+explain: 이전부터 온라인에 쓰이던 말이지만, 2011년 10월 MBC 〈하이킥! 짧은 다리의 역습〉에서 크리스탈과 이종석이 삼촌 노트북을 얻으려 양 주먹을 볼에 대고 '뿌잉뿌잉'을 외치며 크게
+  퍼졌다. 무뚝뚝하던 이종석이 수치심을 참고 따라 한 반전 장면이 특히 화제가 됐다. 무언가를 얻으려 억지 애교를 부릴 때 쓴다.
+meaning_en: 'An awkward cute plea popularized by a 2011 MBC sitcom scene in High Kick: Revenge of the Short Legged,
+  putting both fists to your cheeks.'
+emotion:
+- 애교
+- 오글
+- 추억
+use_when:
+- 룸메이트나 형제에게 배달비를 나눠 내자며 억지 애교를 부릴 때
+- 평소 무뚝뚝한 친구에게 과제 자료나 필기를 빌려 달라고 조를 때
+- 반려동물이 간식을 더 얻으려고 눈치를 보며 조를 때
+- 내기에서 진 친구에게 민망한 애교 벌칙을 시킬 때
+use_when_en:
+- When begging a roommate or sibling to split delivery fees
+- When a blunt friend awkwardly asks to borrow lecture notes
+- When a pet stares pleadingly for an extra treat
+- When daring a friend to do a cheesy cute pose as a forfeit
+avoid:
+- 진지한 사과·업무 협상·공식 회의 자리
+- 방송 클립 원본을 허가 없이 상업 광고에 그대로 쓰기
+avoid_en:
+- Serious apologies, business negotiations, or formal meetings
+- Reusing the broadcast sitcom clip commercially without permission
+swap:
+  keep:
+  - 양 주먹을 볼에 대고 좌우로 흔드는 동작과 '뿌잉뿌잉' 소리
+  change:
+  - 얻어 내려는 물건이나 부탁 내용
+edit:
+  layout: hero
+  sec: 7.5
+  audio: original
+  note: 7초 클로즈업 구간을 잘라 무언가 부탁하는 장면 앞에 끼우면 자연스럽다.
+  example:
+    situation: 조별 과제 발표 순서를 바꿔 달라고 조원에게 조를 때
+    text: 뿌잉뿌잉, 첫 번째 순서만 바꿔 주면 안 돼?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2011-10
+risk:
+  level: high
+  note: TV 시트콤 방송 장면이라 영상과 음성 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이종석
+  - 크리스탈
+  works:
+  - 하이킥! 짧은 다리의 역습
+  situations:
+  - 애교
+  - 부탁
+  - 벌칙
+  - 추억
+  see:
+  - 양 주먹
+  - 볼 애교
+  - 노란 후드티
+  - 소파
+  topic:
+  - 드라마
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 하이킥! 짧은 다리의 역습
+  find:
+  - 하이킥3 노트북 애교 장면
+  - 이종석 볼에 주먹 애교
+  - 어설픈 애교 부탁 짤
+  - 크리스탈 뿌잉뿌잉

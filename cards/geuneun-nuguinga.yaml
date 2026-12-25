@@ -1,0 +1,113 @@
+id: geuneun-nuguinga
+name:
+  ko: 그는 누구인가
+  en: Who Is He?
+aliases:
+- 그는 누구
+- 문현빈 그는 누구인가
+kind: line
+origin:
+  region: kr
+  source: 야구 커뮤니티 선수 찬양 문구 (한화 이글스 문현빈 플래카드 등)
+  year: 2025
+  who: 문현빈
+  line: OOO, 그는 누구인가
+  look: 출신지·학력·커리어를 띄어쓰기 없이 한 줄로 길게 이어 적은 응원 문구
+  verified: web
+  src: https://namu.wiki/w/%EB%AC%B8%ED%98%84%EB%B9%88
+  src2: https://gogumafarm.kr/%EB%B6%88%EB%AF%B8%EC%8A%A4%EB%9F%AC%EC%9A%B4-%EC%9D%BC%EC%9D%B4-%EC%9D%BC%EC%96%B4%EB%82%AC%EC%96%B4%EC%9A%94-%EC%9D%B8%EA%B8%B0-%EB%B0%88%EC%9D%B4-%EB%84%88%EB%AC%B4-%EB%A7%8E%EC%95%84%EC%9A%94/
+fetch:
+  query:
+  - 그는 누구인가 밈 원본
+  - 문현빈 그는 누구인가
+  urls: []
+  local: null
+meaning: 이력을 띄어쓰기 없이 줄줄이 읊으며 거창하게 치켜세우는 글
+explain: 야구 커뮤니티에서 후지나미 신타로, 콜튼 카우저 같은 선수를 치켜세우던 긴 글이 있었다. 2025년 한화 이글스 문현빈 선수 버전이 플래카드로 걸리고 〈비야인드〉에서 본인이 직접 읽으면서
+  크게 퍼졌다. 출신지·학교·경력을 띄어쓰기 없이 이어 적는다. 좋아하는 사람을 거창하게 소개할 때 쓴다.
+meaning_en: An over-the-top hype copy-pasta listing someone's hometown, schools, and achievements with no spaces
+  to jokingly glorify them.
+emotion:
+- 찬양
+- 웃김
+- 과장
+use_when:
+- 좋아하는 스포츠 선수가 결승타를 치거나 맹활약했을 때
+- 최애 아이돌의 입덕 포인트와 경력을 숨 가쁘게 홍보할 때
+- 친구 생일에 어릴 때 일화부터 현재까지 거창하게 축사를 쓸 때
+- 팀 프로젝트에서 캐리한 팀원을 단톡방에서 치켜세울 때
+- 알바 신기록을 세우거나 눈치 빠른 동료를 장난스럽게 소개할 때
+use_when_en:
+- When your favorite athlete delivers a clutch game-winning play
+- When passionately hyping up your bias idol's career in one breath
+- When writing an exaggerated birthday intro for a close friend
+- When praising the teammate who carried your group project
+- When jokingly introducing a coworker who nailed a tough shift
+avoid:
+- 실제로 싫어하는 사람을 조롱·신상털이하는 용도로 이력 나열하기
+- 일반인의 개인정보(학교·출신지 등)를 동의 없이 공개하기
+- 공식 기사·보도자료처럼 엄숙한 인물 소개 문구
+avoid_en:
+- Listing real personal details to mock or dox someone you dislike
+- Posting an ordinary person's schools or hometown without consent
+- Using it in serious formal bios or news reports
+swap:
+  keep:
+  - '''그는 누구인가''로 시작하기'
+  - 띄어쓰기 없이 이력 줄줄이 잇기
+  change:
+  - 인물 이름
+  - 출신·경력·별명 목록
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 화면에 빽빽하게 띄어쓰기 없이 쌓아 올리고 TTS나 내레이션으로 숨도 안 쉬고 빠르게 읽으면 맛있다.
+  example:
+    situation: 조별과제 PPT를 혼자 밤새 다 만들어 온 팀원을 소개할 때
+    text: 팀원그는누구인가우리조의희망이자강의실맨앞줄성골출신으로…
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 누구나 따라 쓰는 말투 형식이라 저작권 부담은 적지만, 일반인 개인정보는 넣지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 문현빈
+  - 디노
+  - 건일
+  works:
+  - 한화 이글스
+  - KBO 리그
+  situations:
+  - 칭찬
+  - 주접
+  - 자기소개
+  - 응원
+  - 과장
+  see:
+  - 플래카드
+  - 긴 자막
+  - 야구장
+  topic:
+  - 스포츠
+  - 말투·대사
+  from:
+  - 야구 커뮤니티
+  - 한화 이글스
+  find:
+  - 띄어쓰기 없이 선수 소개하는 밈
+  - 야구 주접 문구
+  - 문현빈 플래카드 글
+  - 이력 줄줄이 나열 밈
+  - 과장된 인물 소개 멘트

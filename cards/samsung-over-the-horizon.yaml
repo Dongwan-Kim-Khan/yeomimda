@@ -1,0 +1,132 @@
+id: samsung-over-the-horizon
+name:
+  ko: 삼성 Over the Horizon 벨소리
+  en: Samsung Over the Horizon
+aliases:
+- 오버 더 호라이즌
+- 삼성 튠
+- Beyond the Horizon
+- 갤럭시 벨소리
+kind: sound
+origin:
+  region: kr
+  source: 삼성 갤럭시
+  year: null
+  who: null
+  line: null
+  look: null
+  verified: memory
+  src: https://namu.wiki/w/Over%20the%20Horizon
+  src2: null
+fetch:
+  query:
+  - Samsung Over the Horizon ringtone
+  urls:
+  - url: https://www.youtube.com/watch?v=mjiTFSf95Ok
+    start: '0:00.0'
+    end: null
+    note: 삼성전자 뉴스룸 [Samsung Newsroom](공식) — 삼성 뉴스룸 공식 'Over the Horizon 2026'(4:35). 역대 모음은 허니4322 T_VgrF9B0Ho 등.
+      소리·시각 직접 확인 안 함.
+  local: null
+meaning: 갤럭시 기본 벨소리
+explain: 삼성 갤럭시의 기본 벨소리 〈Over the Horizon〉. 전화가 오는 장면이나 수업 중에 누군가의 폰이 울리는 순간에 쓴다.
+meaning_en: '''Over the Horizon'', the default Samsung Galaxy ringtone.'
+emotion:
+- 일상
+- 전화
+use_when:
+- 전화 오는 컷 프레임에
+- 기본 벨소리 알람 컷
+- 수업 중 누군가의 폰이 갑자기 울려 모두 쳐다볼 때
+- 엄마한테서 전화가 왔는데 받을지 말지 고민할 때
+- 알람이 울려 아침이 왔다는 걸 알게 될 때
+use_when_en:
+- Incoming phone call shots
+- Default-ringtone alarm shots
+- When a phone rings in class and everyone looks
+- When mom calls and you hesitate to pick up
+- When your ringtone alarm tells you morning has arrived
+avoid:
+- 삼성 음원을 길게 깔기(저작권)
+- 전화 오는 컷이 없는 곳에 쓰기
+- 학교·공모전 제출 영상
+avoid_en:
+- Playing the Samsung track for long (copyright)
+- Using it where there's no shot of a phone ringing
+- School or contest videos
+swap:
+  keep:
+  - 멜로디 초반 2초
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 전화 오는 컷 프레임에 멜로디 초반을 맞춘다. 원음 -12~-6dB. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 삼성 음원이라 저작권은 삼성에 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 윤중삼(사운드 디자이너)
+  - 지성욱(사운드 디자이너)
+  - SUGA(BTS)
+  works:
+  - 삼성 갤럭시 S II
+  - 삼성 갤럭시 언팩
+  - 삼성전자 브랜드 사운드
+  situations:
+  - 벨소리
+  - 전화 알림
+  - 갤럭시
+  - 기본 벨소리
+  - 삼성
+  - 알람
+  - 휴대폰
+  - 기본음
+  see:
+  - 휴대폰
+  - 갤럭시
+  topic:
+  - 효과음
+  - 스마트폰·메신저
+  - 광고
+  from:
+  - 삼성
+  - 갤럭시
+  find:
+  - 기본 벨소리
+  - 휴대폰 벨소리
+  - 핸드폰 울리는 소리
+  - 전화 오는 소리
+  - 갤럭시 벨소리
+  - 폰 알림 음악
+  - 전화벨
+variants:
+- text: 와 오버더호라이즌 기본벨소리에 있었네ㅋㅋㅋ
+  note: 더쿠 방탄소년단 게시판 글 제목. 어르신 폰에서 들은 벨소리가 갤럭시 기본 벨소리였다는 걸 알고 쓴 글
+  src: https://theqoo.net/bts/2781406370
+  best: true
+  text_en: Wow, Over the Horizon was in the default ringtones lol
+  note_en: TheQoo BTS board title; a ringtone heard on an elder's phone
+- text: Over the Horizon 2022 (produced by SUGA of BTS)
+  note: 연도별 버전 이름. 1년에 한 번 새 버전이 나옴
+  src: https://namu.wiki/w/Over%20the%20Horizon
+  use: false
+- text: Beyond the Horizon
+  note: 멜로디를 변형해 다른 삼성 제품에 쓰이는 이름
+  src: https://namu.wiki/w/Over%20the%20Horizon
+  use: false

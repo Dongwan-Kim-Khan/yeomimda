@@ -1,0 +1,143 @@
+id: montagem-hikari
+name:
+  ko: MONTAGEM HIKARI
+  en: MONTAGEM HIKARI
+aliases:
+- 몬타젬 히카리
+- 일본어 펑크
+- BellyJay Hikari
+- HIKARI
+- Montagem Hikari
+- 일본어 브라질리언 펑크
+kind: sound
+origin:
+  region: global
+  source: BellyJay의 브라질리언 펑크 곡 — 일본어 가사로 만든 Montagem
+  year: 2026
+  who: BellyJay
+  line: null
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/MONTAGEM%20HIKARI
+fetch:
+  query:
+  - MONTAGEM HIKARI BellyJay
+  - 몬타젬 히카리 펑크
+  - MONTAGEM HIKARI 한국어 가사 해석
+  urls:
+  - url: https://www.youtube.com/watch?v=GsjyO3KMr84
+    start: '0:12.3'
+    end: '0:26.5'
+    note: BellyJay(공식) — 'MONTAGEM HIKARI'(90초, 2026-01-13). 나무위키 문서가 임베드한 원본 영상.
+  - url: https://www.youtube.com/watch?v=cNll-48AD7U
+    start: null
+    end: null
+    note: title / mid / BellyJay - MONTAGEM HIKARI(1:31), 제목 기준
+  local: null
+meaning: 일본어 가사가 흐르는 브라질리언 펑크 곡
+explain: BellyJay가 2026년 1월에 낸 곡으로, 보기 드물게 일본어로 된 '몽타젱'이다. 일본 대중음악의 감성과 펑크 비트를 섞어 '일본어 펑크'로 불린다. 야경이나 이동 장면을 애니메이션
+  오프닝처럼 꾸밀 때 쓴다.
+meaning_en: A Brazilian funk track by BellyJay with Japanese lyrics, often called 'Japanese funk'.
+emotion:
+- 몽환
+- 텐션
+- 멋
+use_when:
+- 막차 창밖 야경을 애니 주인공처럼 찍어 올릴 때
+- 밤 편의점 가는 길을 친구들과 뮤직비디오처럼 걸을 때
+- 게임에서 연속 점프에 성공한 장면만 모아 붙일 때
+- 여행 첫날 낯선 역에서 캐리어를 끌고 나설 때
+use_when_en:
+- When you film the last-train view like an anime hero
+- When a late store run turns into a music video with friends
+- When you stitch together your best jump chains in a game
+- When you roll your suitcase out of a new station on day one
+avoid:
+- 가사를 자막에 옮겨 적기
+- 학교·공모전 제출 영상(음원 저작권)
+- 드롭 타이밍을 컷과 어긋나게 두기
+avoid_en:
+- Copying the lyrics into captions
+- School or contest videos (song copyright)
+- Letting the drop land off the cut
+swap:
+  keep:
+  - 곡 분위기·드롭 타이밍
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 드롭 직전에서 시작해 드롭을 컷 전환 첫 박에 맞춘다. 원음 -12~-6dB. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 노래에 저작권이 있어요. 가사를 길게 옮겨 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - BellyJay
+  - Vlxdimir
+  - DJ RIO FUNK
+  - KPHK
+  - Eluvo
+  works:
+  - 젠레스 존 제로(앨범 캐릭터 앨리스 타임필드)
+  - HIKARI FUNK!
+  - MONTAGEM HANABI
+  - MONTAGEM KUDASAI
+  situations:
+  - 일본어
+  - 브라질리언 펑크
+  - 다국적 곡
+  - 에딧 BGM
+  - 애니 에딧
+  - 가사 해석
+  see:
+  - 펑크
+  topic:
+  - 노래
+  - 일본 밈
+  - 게임
+  from:
+  - 젠레스 존 제로
+  - HIKARI FUNK
+  find:
+  - 일본어 펑크
+  - 브라질 펑크
+  - 일본어 가사 곡
+  - 중독성 노래
+  - 가사 해석 영상
+  - 일본 느낌 비트
+  - 펑크 음악
+  - 인기 일본어 곡
+variants:
+- text: 마인크래프트 가마솥 (Montagem Hikari)
+  note: '디시 마인크래프트 갤 글 제목: 마크 영상에 이 곡을 깔아 올림'
+  src: https://gall.dcinside.com/board/view/?id=minecraft&no=199231
+  best: true
+  text_en: Minecraft cauldron (Montagem Hikari)
+  note_en: DC Minecraft gallery title; the track on a Minecraft video
+- text: AI로 만든 북한 버전
+  note: 5월 중반부터 일본에서 유행했다고 함
+  src: https://namu.wiki/w/MONTAGEM%20HIKARI
+  use: false
+- text: Montagem Hikari 점프스타일
+  note: '디시 갤 글 제목: 점프스타일 춤 영상에 붙인 버전'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=newheadphone&no=2068622
+  text_en: Montagem Hikari jumpstyle
+  note_en: 'DC gallery title: version on a jumpstyle dance video'
+- text: 앨리스 타임필드 EP「MONTAGEM HIKARI」
+  note: '디시 젠레스 존 제로 갤 글 제목: 게임 캐릭터 영상에 이 곡을 붙인 팬 편집'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=zenless_zone_zero&no=2454732
+  text_en: Alice Thymefield EP "MONTAGEM HIKARI"
+  note_en: DC Inside Zenless Zone Zero board title; a fan edit with the song

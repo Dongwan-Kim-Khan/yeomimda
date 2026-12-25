@@ -1,0 +1,155 @@
+id: alppano
+name:
+  ko: 알빠노
+  en: null
+aliases:
+- 알 바 아니다
+- 알빠노 서폿
+- 알빠노?
+- 알빠임?
+- 알빠냐
+- 알빠No
+- 그것은 내 알빠노
+kind: scene
+origin:
+  region: kr
+  source: 리그 오브 레전드 트위치 스트리머 PAKA 방송, 같은 팀 아지르 서폿 유저의 "알빠노"
+  year: 2022
+  who: 같은 팀 아지르 서폿 유저
+  line: 알빠노
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%8C%EB%B9%A0%EB%85%B8
+  src2: null
+fetch:
+  query:
+  - 알빠노 PAKA 원본
+  - 알빠노 롤 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=4FwzWJZxw4k
+    start: '15:22.0'
+    end: '15:28.0'
+    note: PAKA(공식) — PAKA 본인 채널 '놀라운 아지르 서포터'(2022-06-13, 23:32)에서 채팅창에 '알빠노' 줄이 뜨는 장면(15:20 근처).
+  local: null
+meaning: 알 바 아니다 — 무책임하게 내뱉는 말
+explain: '''알 바 아니다''라는 뜻으로, 리그 오브 레전드 스트리머 PAKA 방송에서 같은 팀 유저가 한 말에서 퍼졌다. 남의 사정을 모른 척하며 책임을 피할 때 쓴다.'
+meaning_en: '"Not my problem" — an irresponsible, couldn''t-care-less brush-off.'
+emotion:
+- 뻔뻔함
+- 무책임
+- 황당
+use_when:
+- 남의 사정 모른 척하는 장면
+- 자막 한 줄 + 짧은 소리로 책임 회피 표현
+- 조별과제에서 내 파트가 아니라며 선을 그을 때
+- 치킨 마지막 조각을 먹고도 누구 거였냐고 되물을 때
+- 스포했다고 화내는 친구에게 뻔뻔하게 대꾸할 때
+use_when_en:
+- Scenes of ignoring someone else's situation
+- One caption + a short sound to show dodging responsibility
+- When you draw a line in group work by saying it's not your part
+- When you ate the last piece of chicken and ask whose it was
+- When a friend is mad about a spoiler and you shrug it off shamelessly
+avoid:
+- 진짜 도움을 청한 사람에게 쓰는 장면(실제 책임 회피로 읽혀 비호감)
+- 자막만 쓰고 소리 없이 넘기기(말투가 웃음 절반)
+- 스트리머 원본 소리·얼굴을 공모전·광고 영상에 그대로 쓰기(저작권)
+avoid_en:
+- Saying it to someone who really asked for help (reads as dodging blame)
+- Caption only with no sound (the tone is half the joke)
+- The streamer's original voice or face in contest or ad videos
+swap:
+  keep:
+  - 말 그대로 "알빠노"
+  change:
+  - 누가 무엇에 알빠노인지 자막 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초, 원음. 상대 사정을 모른 척하는 컷 바로 뒤에 소리를 얹고, 자막 한 줄로 '누가 무엇에 알빠노인지'만 적는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: '''~노'' 말끝은 일베 말투라는 논란이 있어서 ''알빠임?'', ''알빠냐''로 쓰는 쪽이 안전해요. 방송 소리는 그대로 쓰지 마세요.'
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - PAKA
+  - 도파
+  - PAKA(스트리머)
+  - 도파(정상길)
+  works:
+  - 리그 오브 레전드
+  - 트위치
+  - 도파 유튜브(편집 영상)
+  - 트위치 코리아
+  - 복두출판사 오디세이아(AI 번역 논란)
+  situations:
+  - 무책임
+  - 책임 회피
+  - 내 알 바 아님
+  - 귀찮음
+  - 게임
+  - 팀플
+  - 남 탓
+  - 냉소
+  - 무관심
+  - 회피
+  - 게임 트롤
+  - 논쟁 차단
+  - 댓글 싸움
+  topic:
+  - 게임
+  - 말투·대사
+  - 유튜버·스트리머
+  from:
+  - 리그오브레전드
+  - 롤
+  find:
+  - 알 바 아니다
+  - 무책임한 말
+  - 내 알 바 아님
+  - 서폿 말투
+  - 상관없다는 태도
+  - 방관하는 말
+variants:
+- text: 애초에 스토리 스킵때릴건데 스포 알빠노?
+  note: 디시 게임 갤러리 글 제목, 스포일러 신경 안 씀
+  src: https://gall.dcinside.com/board/view/?id=projectnike&no=6674366
+  best: true
+  text_en: I'm skipping the story anyway, so spoilers? 알빠노 (not my problem)
+  note_en: DC game gallery post title; doesn't care about spoilers
+- text: ~인 건 인정하지만 그래서 알빠노?
+  note: 할 말 다 하고 반박은 안 받겠다는 식으로 왜곡된 용법 예시
+  src: https://namu.wiki/w/알빠노
+  use: false
+- text: 알빠노
+  note: 2022년 PAKA 방송에서 같은 팀 아지르 서폿 유저가 초반 처형 실수 후 원딜 지적에 채팅으로 남긴 원문.
+  src: https://namu.wiki/w/%EC%95%8C%EB%B9%A0%EB%85%B8
+  use: false
+- text: 그것은 내 알빠노 / ~이/가 내 알빠노?
+  note: 평서문·의문문 문장 틀로 확장된 형태.
+  src: https://namu.wiki/w/%EC%95%8C%EB%B9%A0%EB%85%B8
+  use: false
+- text: 알빠임? / 알빠냐
+  note: 일베 노체 논란을 피하기 위해 순화·치환해 쓰는 변형.
+  src: https://namu.wiki/w/%EC%95%8C%EB%B9%A0%EB%85%B8
+  use: false
+- text: 알빠No
+  note: 부정어 No 합성설에 기댄 표기 변형(노체 회피 논쟁과 얽힘).
+  src: https://namu.wiki/w/%EC%95%8C%EB%B9%A0%EB%85%B8
+  use: false
+- text: 난 뉴비 때 타워랑 공략전 알빠노 하고 스토리만 밀었음
+  note: 디시 게임 갤러리 글 제목, '알빠노 하다'로 동사처럼 씀
+  src: https://gall.dcinside.com/mgallery/board/view/?id=sdggeneeternal&no=324053
+  text_en: As a newbie I went 알빠노 (not my problem) on towers and raids and only did the story
+  note_en: DC game gallery title; used like a verb

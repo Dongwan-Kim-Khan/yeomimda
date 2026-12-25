@@ -1,0 +1,111 @@
+id: ngannou
+name:
+  ko: 빠따 든 오타니 vs 은가누
+  en: Ohtani with a bat vs Ngannou
+aliases:
+- 오타니 vs 은가누
+- 오타니 은가누
+- 은가누 vs 빠따 든 오타니
+kind: line
+origin:
+  region: kr
+  source: 메이저리그 2021시즌 중 은가누가 오타니를 만난 사진
+  year: 2021
+  who: null
+  line: 빠따 든 오타니 vs 은가누, 누가 이김?
+  look: 야구 방망이를 든 야구 선수와 맨손 격투기 선수를 나란히 세운 그림
+  verified: web
+  src: https://namu.wiki/w/%EC%98%A4%ED%83%80%EB%8B%88%20vs%20%EC%9D%80%EA%B0%80%EB%88%84
+  src2: https://m.blog.naver.com/sunbi4477/224280867978
+fetch:
+  query:
+  - 오타니 vs 은가누
+  - 빠따 든 은가누
+  urls: []
+  local: null
+meaning: 답 없는 '누가 이기냐' 말싸움
+explain: 알루미늄 배트를 든 야구 선수 오타니와 맨손의 격투기 선수 은가누가 싸우면 누가 이기는지 따지는 떡밥이다. 2021년 두 사람이 함께 찍은 사진이 퍼지며 시작됐고 사람만 바꾼 변형도 나왔다.
+  쓸데없지만 진지하게 승부를 따질 때 쓴다.
+meaning_en: 'A Korean internet debate over who would win: Shohei Ohtani with a bat or a bare-handed Francis Ngannou.'
+emotion:
+- 진지
+- 논쟁
+- 웃김
+use_when:
+- 점심 먹고 친구들끼리 쓸데없는 가정으로 열을 올릴 때
+- 회식 자리에서 누가 이기는지 편이 갈렸을 때
+- 우리 과 교수님 둘 중 누가 더 무서운지 토론할 때
+- 고양이 열 마리와 사자 한 마리를 두고 따질 때
+use_when_en:
+- When friends get heated over a silly hypothetical after lunch
+- When a work dinner splits over who would win
+- When students debate which of two professors is scarier
+- When arguing ten cats versus one lion
+avoid:
+- 실제 폭행 사건을 승부 놀이로 만들기
+- 선수 사진으로 진짜 경기가 열리는 것처럼 꾸미기
+avoid_en:
+- Turning a real assault into a matchup game
+- Faking that a real match is scheduled with the athletes' photos
+swap:
+  keep:
+  - '''○○ 든 A vs B'' 구도'
+  change:
+  - 대결하는 사람과 무기
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 2~3초. 두 쪽을 좌우에 놓고 가운데 vs를 띄운다.
+  example:
+    situation: 시험 직전 친구와 엉뚱한 승부를 따질 때
+    text: 빠따 든 오타니 vs 은가누, 누가 이김?
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 실존 선수 이름을 쓰는 가정 놀이라 다치게 하는 묘사는 빼는 게 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 오타니 쇼헤이
+  - 프란시스 은가누
+  works: []
+  situations:
+  - 논쟁
+  - 대결
+  - 가정
+  see:
+  - 야구
+  - 방망이
+  - 격투기 선수
+  topic:
+  - 스포츠
+  - 인터넷 문화
+  - 비교·대결
+  from:
+  - 국내 커뮤니티
+  find:
+  - 야구방망이 든 사람이랑 격투기 선수 누가 이겨
+  - 오타니 빠따 떡밥
+  - 은가누 밸런스 게임
+  - 누가 이기냐 논쟁
+variants:
+- text: 빠따 든 은가누 vs 오타니
+  note: 변형
+  src: https://namu.wiki/w/%EC%98%A4%ED%83%80%EB%8B%88%20vs%20%EC%9D%80%EA%B0%80%EB%88%84
+  text_en: Ngannou with a bat vs Ohtani
+  note_en: A variation
+- text: 오타니 든 은가누 vs 빠따
+  note: 변형
+  src: https://namu.wiki/w/%EC%98%A4%ED%83%80%EB%8B%88%20vs%20%EC%9D%80%EA%B0%80%EB%88%84
+  text_en: Ngannou wielding Ohtani vs a bat
+  note_en: A variation

@@ -1,0 +1,125 @@
+id: steel-yojeum-aedeul
+name:
+  ko: 요즘 애들은 마이 약합니다 (강청명)
+  en: Kids these days are so weak (Steel Troops 2)
+aliases:
+- 요즘 애들 마이 약합니다
+- 강청명 명대사
+- 싸저씨
+kind: scene
+origin:
+  source: 채널A·ENA 강철부대2 (2022)
+  year: 2022
+  who: 강청명 (SART 공군 특수탐색구조대대)
+  line: 요즘 애들은 마이 약합니다.
+  look: 특수부대 대원 강청명이 묵직한 사투리 억양으로 담담하게 타 부대를 평가하며 기선제압하는 인터뷰 장면.
+  verified: checked
+  src: https://namu.wiki/w/%EA%B0%95%EC%B2%A0%EB%B6%80%EB%8C%802
+  src2: https://www.mk.co.kr/news/hot-issues/10282500
+fetch:
+  query:
+  - 강철부대2 요즘 애들은 마이 약합니다
+  - 강청명 요즘 애들
+  urls:
+  - url: https://www.youtube.com/watch?v=mm_BHEHgcls
+    start: '0:56.7'
+    end: '1:02.0'
+    note: subs / mid
+  local: null
+meaning: 후배나 경쟁자를 은근히 도발하는 말
+explain: 2022년 '강철부대2'에서 특수부대 출신 강청명이 사투리 억양으로 담담하게 던진 말이다. 요즘 젊은 사람은 약하다며 기를 누르는 투다. 별것 아닌 걸 힘들어하는 상대를 놀리거나, 큰소리치다
+  곧 무너지는 자신을 비꼴 때 쓴다.
+meaning_en: A sly 'kids these days are weak' jab
+emotion:
+- 자신감
+- 도발
+- 웃김
+- 허세
+use_when:
+- 하루 밤새운 후배 앞에서 선배가 사흘도 버텼다고 할 때
+- 매운 음식을 못 먹는 동생 앞에서 여유를 부리다 물을 찾을 때
+- 계단 두 층에 헐떡이는 신입을 보고 혀를 찰 때
+- 등산에서 큰소리친 내가 입구에서 먼저 주저앉았을 때
+use_when_en:
+- When a senior tops a junior's one all-nighter
+- When you boast about spice and then grab water
+- When you tut at a new hire panting after two flights
+- When you brag about hiking and sit down at the entrance
+avoid:
+- 특정 세대·약자 진짜 비하용 사용
+avoid_en:
+- Really putting down a generation or vulnerable people
+swap:
+  keep:
+  - '"마이" 사투리 억양'
+  - 무표정 담담한 톤
+  change:
+  - '"요즘 애들은" 자리(대상)'
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: null
+  example:
+    situation: 밤샘 과제 2시간 만에 끝낸 복학생
+    text: 요즘 애들은 마이 약합니다.
+    situation_en: Returning student done with an all-nighter task in 2 hours
+    text_en: Kids these days are so weak.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 채널A 방송 클립이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 강청명
+  works:
+  - 강철부대2
+  situations:
+  - 도발
+  - 자신감
+  - 세대
+  - 라떼
+  - 기싸움
+  see:
+  - 군인
+  - 특수부대
+  topic:
+  - 예능
+  - 군대
+  - 말투·대사
+  from:
+  - 강철부대
+  find:
+  - 요즘 애들 약하다
+  - 사투리 도발
+  - 기선제압
+  - 담담한 인터뷰
+  - 특수부대 평가
+  - 후배 도발
+  - 묵직한 사투리
+variants:
+- text: 요즘 애들 많이 약합니다. 라떼는 말이야...
+  note: 토크 유튜브 영상 제목, 세대 얘기에 대사를 붙임
+  src: https://www.youtube.com/watch?v=RDbn4x6K06s
+  best: true
+  text_en: Kids these days are very weak. Back in my day...
+  note_en: talk YouTube video title; the line on a generation topic
+- text: 특히 요즘 애들은 많이 약합니다
+  note: 전우회 2회 성대모사 클립 5:58 구간
+  src: https://www.youtube.com/watch?v=mm_BHEHgcls
+  use: false
+- text: 요즘 애들은 약하다고? NO.. 요즘 애들은 편견을 찢어..😨
+  note: 강철부대2 공식 채널이 SART 활약 클립 제목에 대사를 뒤집어 씀
+  src: https://www.youtube.com/watch?v=UFHtg1TGI-o
+  text_en: Kids these days are weak? NO.. kids these days tear up prejudice..😨
+  note_en: Official show channel flips the line in a clip title

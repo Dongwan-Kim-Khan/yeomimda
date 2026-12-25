@@ -1,0 +1,166 @@
+id: magaenggi-jipjung
+name:
+  ko: 마 갱기에 집중 안하나
+  en: Focus on the game
+aliases:
+- 마갱집
+- 갱집이햄
+- 마 갱기
+- 아갱집
+- 섭아손
+kind: image
+origin:
+  region: kr
+  source: 2022-05 이후 야구 커뮤니티 손아섭 사진 낚시글에서 시작
+  note: '나무위키: 손아섭이 2023-03 NC 시즌권 광고에서 비슷한 말·동작을 직접 했고, 2026 올스타전 홍보영상에서 ''마 투표에 집중해라''로 응용.'
+  year: 2022
+  who: 손아섭(사진)
+  line: 마 갱기에 집중 안하나?
+  look: 손아섭 사진(목동 야구장 배경) 붙은 글
+  verified: checked
+  src: https://namu.wiki/w/%EB%A7%88%20%EA%B0%B1%EA%B8%B0%EC%97%90%20%EC%A7%91%EC%A4%91%20%EC%95%88%ED%95%98%EB%82%98
+fetch:
+  query:
+  - 마 갱기에 집중 안하나 손아섭
+  urls:
+  - url: https://www.youtube.com/watch?v=v3wjY6LSwCs
+    start: '0:13.0'
+    end: '0:15.5'
+    note: NC 다이노스 (구단 공식, 22초 쇼츠, 2023-03-10)(공식) — 밈 원본은 이미지(손아섭 2011년경 인터뷰 기사 사진, 목동 야구장 배경)라 시각이 필수는 아님.
+  local: null
+template:
+  url: https://image.fmkorea.com/files/attach/new2/20221001/14339012/3518499000/5066158585/02eea95e8bf1f5f81f5e12531c2a0108.jpg
+  page: https://www.fmkorea.com/5066158585
+  file: cache/_templates/magaenggi-jipjung.jpg
+  size:
+  - 550
+  - 408
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 목동 야구장 배경 롯데 31번 손아섭 배트 든 원본 사진(밈 글자 없음, 스포츠조선 원 로고만 있음)
+meaning: 딴짓하는 사람에게 경기에 집중하라는 훈계 짤
+explain: 2022년 5월 이후 야구 커뮤니티의 손아섭 사진 낚시글에서 시작된 부산 사투리 대사로, 경기에 집중하라는 뜻. 딴짓하는 사람을 훈계할 때 쓴다.
+meaning_en: '''Hey, focus on the game!'' (Busan dialect) — scolding someone who''s distracted.'
+emotion:
+- 훈계
+- 웃음
+use_when:
+- 딴짓 장면 뒤 집중 훈계
+- '''마'' 한 글자로도 통함'
+- 시험 기간에 유튜브를 켜는 룸메이트에게 한소리 할 때
+- 회의 중 몰래 쇼핑하는 동료를 지적할 때
+- 게임 중 폰만 보는 팀원에게 소리칠 때
+use_when_en:
+- Telling someone to focus after goofing off
+- Works with just 'Ma!'
+- When you scold a roommate who opens YouTube during exam week
+- When you call out a coworker shopping online during a meeting
+- When you yell at a teammate staring at their phone mid-game
+avoid:
+- 실존 선수 사진을 조롱하는 쪽으로 쓰기
+- 딴짓 장면 없이 문장만 띄우기
+- 사진을 작게 쓰기(얼굴·문장이 안 읽힘)
+avoid_en:
+- Using the real player's photo in a mocking way
+- Showing only the sentence, with no distracted scene
+- Using the photo small (the face and text can't be read)
+swap:
+  keep:
+  - 사진과 문장
+  change:
+  - 문장 앞 어그로 제목
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 딴짓하는 컷 직후 2초, 사진+문장을 hero로 통째로. 소리 없이 컷 박에 맞춰 툭 등장.
+  example:
+    situation: 시험 기간 릴스 보는 나에게
+    text: 마 공부에 집중 안하나?
+    situation_en: To me, watching reels in exam season
+    text_en: Hey, focus on studying, will ya? (Busan dialect)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 실제 선수의 사진이 쓰이는 밈이니 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 손아섭
+  - 노진혁
+  - 이재원
+  - 닉 에반스
+  - 한동희
+  - 전준우
+  - 김소혜
+  - 오재원
+  - 오승환
+  works: []
+  situations:
+  - 낚시글
+  - 야구
+  - 집중하라
+  - 훈계
+  - 어그로
+  - 스포츠 커뮤니티
+  - 딴짓
+  see:
+  - 야구선수
+  - 야구장
+  topic:
+  - 야구
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - KBO
+  find:
+  - 경기에 집중하라
+  - 딴짓하는 사람 훈계
+  - 야구 선수 낚시글
+  - 사투리 훈계
+  - 집중 안 한다고 혼내기
+  - 야구 커뮤니티 짤
+  - 손아섭 사진
+  - 집중하라는 말
+variants:
+- text: 마, 갱기에 집중해라
+  note: 어그로성 제목 뒤 본문에 적는 형태
+  src: https://namu.wiki/w/%EB%A7%88%20%EA%B0%B1%EA%B8%B0%EC%97%90%20%EC%A7%91%EC%A4%91%20%EC%95%88%ED%95%98%EB%82%98
+  text_en: Hey, focus on the game
+  note_en: Written in the body after a clickbait title
+- text: 아따 경기에 집중하랑께
+  note: 노진혁 사진에 붙인 전라도 사투리 변형, 노진혁을 '아갱집'이라 부름
+  src: https://namu.wiki/w/%EB%A7%88%20%EA%B0%B1%EA%B8%B0%EC%97%90%20%EC%A7%91%EC%A4%91%20%EC%95%88%ED%95%98%EB%82%98
+  text_en: Hey now, focus on the game (in Jeolla dialect)
+  note_en: Jeolla-dialect variant on a Noh Jin-hyuk photo
+- text: 헤이 켱키에 칩충 안하나
+  note: 2016~17 두산 닉 에반스의 비슷한 사진 변형
+  src: https://namu.wiki/w/%EB%A7%88%20%EA%B0%B1%EA%B8%B0%EC%97%90%20%EC%A7%91%EC%A4%91%20%EC%95%88%ED%95%98%EB%82%98
+  text_en: 헤이 켱키에 칩충 안하나 (foreigner-accent "Hey, focus on the game!")
+  note_en: Variant with a similar photo of Doosan's Nick Evans (2016-17)
+- text: 마 갱기에 집중 안하나. 안 된다고? 알았다.
+  note: 2025-07-31 손아섭 한화 트레이드 때 나온 기출변형
+  src: https://namu.wiki/w/%EB%A7%88%20%EA%B0%B1%EA%B8%B0%EC%97%90%20%EC%A7%91%EC%A4%91%20%EC%95%88%ED%95%98%EB%82%98
+  text_en: Hey, focus on the game. You can't? Okay.
+  note_en: variant from Son Ah-seop's trade to Hanwha (2025-07-31)
+- text: 마 투표에 집중해라
+  note: 2026 KBO 올스타전 홍보영상에서 손아섭 본인이 응용
+  src: https://namu.wiki/w/%EB%A7%88%20%EA%B0%B1%EA%B8%B0%EC%97%90%20%EC%A7%91%EC%A4%91%20%EC%95%88%ED%95%98%EB%82%98
+  best: true
+  text_en: Hey, focus on the vote
+  note_en: Son Ah-seop himself in a 2026 KBO All-Star promo
+- text: 내 정말 딴 팀 간데이?
+  note: 2021시즌 롯데 갤러리에서 다른 손아섭 사진으로 어그로 끌 때 쓴 말(마갱집과 다른 짤)
+  src: https://namu.wiki/w/%EB%A7%88%20%EA%B0%B1%EA%B8%B0%EC%97%90%20%EC%A7%91%EC%A4%91%20%EC%95%88%ED%95%98%EB%82%98
+  use: false

@@ -1,0 +1,143 @@
+id: hasu
+name:
+  ko: 하와수 (하와 수)
+  en: Ha-wa-su
+aliases:
+- 하&수
+- 하와수
+- 주간 시트콤 준하와 명수
+- 피터와 조나단
+- 칠성이와 삼식이
+- 유쾌해와 유쾌한
+- 정재수와 역겹이
+- 춘삼이와 영길이
+- 하수구
+- 정 총무와 박 장군
+- 정 과장과 박 차장
+kind: format
+origin:
+  region: kr
+  source: 무한도전 (MBC)의 정준하·박명수 콤비
+  year: null
+  who: 정준하·박명수
+  line: 두 명만 있어도 무한도전이야. (무한상사 <그랬구나> 게임 중 하하)
+  look: 정준하·박명수의 말싸움 시트콤 구도. 자막은 '하&수'로 나오기도 함
+  verified: checked
+  src: https://namu.wiki/w/%ED%95%98%EC%99%80%20%EC%88%98
+fetch:
+  query:
+  - 무한도전 하와수 정준하 박명수 시트콤
+  urls:
+  - url: https://www.youtube.com/watch?v=1M5ICsgTPTc
+    start: '1:06.1'
+    end: '1:09.7'
+    note: MBCentertainment(공식) — 무한도전 무한상사 '그랬구나' 게임 중 하하가 박명수·정준하(하와 수)에게 '두 명만 있어도 무한도전이야'라고 말하는 장면.
+  local: null
+meaning: 티격태격 콤비
+explain: 〈무한도전〉의 정준하·박명수 콤비를 부르는 말로, 말싸움 시트콤 구도다. 자막에 '하&수'로도 나오며, 둘이 투닥거릴 때 쓴다.
+meaning_en: Ha-wa-su — a bickering duo.
+emotion:
+- 티키타카
+- 다툼
+use_when:
+- 둘이 투닥투닥하는 장면
+- 룸메이트 둘이 사소한 걸로 계속 투닥거릴 때
+- 친구 커플이 리모컨 하나로 끊임없이 티격태격할 때
+- 동기 둘이 만나기만 하면 말싸움하는 장면
+use_when_en:
+- Two people bickering
+- When two roommates keep bickering over small stuff
+- When a couple friend keeps quarreling over a remote
+- When two classmates argue whenever they meet
+avoid:
+- MBC 원본 영상을 길게 쓰기(저작권)
+- 두 사람의 실제 갈등을 소재로 삼기
+- 이름 뒷글자 조합 없이 일반 투닥 영상으로 쓰기
+avoid_en:
+- Long use of the original MBC footage (copyright)
+- Using a real conflict between the two as material
+- Generic bickering clips without the name-syllable combo
+swap:
+  keep:
+  - 이름 뒷글자 조합
+  change:
+  - 두 사람
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 전체 화면 4초. 둘이 투닥하는 컷에 '하&수'처럼 이름 뒷글자 조합 자막을 박에 맞춘다. 소리 없음.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: MBC 방송 영상과 자막에는 저작권이 있어요. 문구만 쓰면 괜찮아요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 정준하
+  - 박명수
+  - 유재석
+  - 하하
+  - 정형돈
+  - 노홍철
+  works:
+  - 무한도전
+  - 무한도전 짝꿍(피터와 조나단)
+  - 무한상사 편(<그랬구나> 게임)
+  - 토토가2 젝스키스
+  - 무한도전 한글 특집
+  - 할명수 84화(2022)
+  situations:
+  - 티격태격
+  - 유치한 싸움
+  - 콤비
+  - 케미
+  - 말다툼
+  - 화해
+  - 중재
+  see:
+  - 남자 두 명
+  - 자막
+  - 예능 출연자
+  topic:
+  - 예능
+  - 코미디
+  - 친구
+  from:
+  - 무한도전
+  - 무도
+  - 무한상사
+  find:
+  - 티격태격 콤비
+  - 말싸움하는 두 사람
+  - 정준하 박명수 싸움
+  - 시트콤 구도
+  - 투닥거리는 예능
+  - 두 명만 있어도 무한도전
+  - 짝꿍 개그
+  - 싸우는 친구
+variants:
+- text: 하와수 클라스 어디 안간다 ㅋㅋㅋ
+  note: 루리웹 글 제목. 박명수·정준하 콤비를 부르는 말
+  src: https://bbs.ruliweb.com/etcs/board/300148/read/38763201
+  best: true
+  text_en: 하와수 (the Ha-and-Su duo) never lose their touch lol
+  note_en: Ruliweb title on the Park Myung-soo/Jung Jun-ha duo
+- text: 우리 아버지는 XX야! / 우리 엄마는 너 싫어해! / 우리 할머니가 너 보고 욕하는 거 내가 간신히 말렸어!
+  note: 하와수 말싸움에서 나오는 유치한 외침
+  src: https://namu.wiki/w/%ED%95%98%EC%99%80%20%EC%88%98
+  use: false
+- text: 유재석 자리에 하와수 데려다 놓는다고 똑같이 하겠니
+  note: 루리웹 글 제목
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/77375734
+  text_en: You think 하와수 (the Ha-and-Su duo) would do the same in Yoo Jae-suk's seat?
+  note_en: Ruliweb post title (seen in search results only)

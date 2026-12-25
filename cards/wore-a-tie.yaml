@@ -1,0 +1,106 @@
+id: wore-a-tie
+name:
+  ko: Uh, I Wore A Tie
+  en: Uh, I Wore a Tie
+aliases:
+- 어 저 넥타이 맸어요
+- 넥타이 그린치
+- I wore a tie
+kind: scene
+origin:
+  region: global
+  source: 그린치 (2018 애니메이션 영화)
+  year: 2018
+  who: 그린치
+  line: Uh, I wore a tie.
+  look: 초록색 그린치가 문 앞에서 빨강·흰색 줄무늬 넥타이를 가리키며 어색하게 웃음
+  verified: checked
+  src: https://knowyourmeme.com/memes/uh-i-wore-a-tie
+  src2: https://www.youtube.com/watch?v=MAXWS5pQFJA
+fetch:
+  query:
+  - Uh I wore a tie Grinch
+  urls:
+  - url: https://www.youtube.com/watch?v=l1lSfoIuShA
+    start: '0:12.6'
+    end: '0:14.9'
+    note: 문 앞에서 그린치가 넥타이를 맸다고 말하는 장면
+  local: null
+meaning: 최소한의 성의를 뿌듯해하며 내밀 때
+explain: 영화 〈그린치〉에서 크리스마스 저녁에 초대받은 그린치가 문 앞에서 넥타이를 맸다고 말하는 장면이다. 2018년에 올라온 편집 영상이 2026년 늦가을 틱톡에서 되살아나 온갖 변형이 나왔다.
+  아주 작은 준비를 해 놓고 알아봐 주길 바랄 때 쓴다.
+meaning_en: 'The Grinch shyly shows off his tie at Christmas dinner: tiny effort, proudly presented.'
+emotion:
+- 어색
+- 뿌듯
+- 귀여움
+use_when:
+- 과제는 못 했는데 이름과 학번은 정확히 썼을 때
+- 약속에 늦었지만 머리는 감고 나왔을 때
+- 대청소를 한다더니 책상 위만 닦았을 때
+- 소개팅에 평소 후드 대신 셔츠를 입고 나갔을 때
+use_when_en:
+- When you didn't finish the homework but wrote your name neatly
+- When you're late but at least washed your hair
+- When you promised a deep clean and only wiped the desk
+- When you wore a shirt instead of your usual hoodie to a blind date
+avoid:
+- 상대가 크게 실망한 사과 자리
+- 영화 장면을 그대로 광고에 쓰기
+avoid_en:
+- Apologies where someone is really hurt
+- Using the movie clip in ads
+swap:
+  keep:
+  - '''어,'' 하고 머뭇거리는 톤'
+  change:
+  - 내세우는 작은 성의
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 2초쯤, 원래 소리 그대로. 앞에 기대하는 상대를 먼저 보여 준다.
+  example:
+    situation: 발표 준비는 못 했지만 셔츠는 다려 입었을 때
+    text: Uh, I wore a tie.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 그린치
+  works:
+  - 그린치
+  situations:
+  - 성의
+  - 초대
+  - 어색함
+  see:
+  - 넥타이
+  - 초록
+  - 크리스마스
+  topic:
+  - 영화
+  - 영어권 밈
+  - 캐릭터
+  - 말투·대사
+  - 명절·기념일
+  - 패션·외모
+  from:
+  - 그린치
+  find:
+  - 넥타이 맨 그린치
+  - 그린치 문 앞 밈
+  - 어 아이 워 어 타이
+  - 크리스마스 그린치 편집

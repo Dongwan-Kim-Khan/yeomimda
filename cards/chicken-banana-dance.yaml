@@ -1,0 +1,123 @@
+id: chicken-banana-dance
+name:
+  ko: 치킨 바나나 (챌린지)
+  en: CHICKEN BANANA
+aliases:
+- 치킨바나나
+kind: format
+origin:
+  region: global
+  source: Crazy Music Channel 곡 + 한국·해외 챌린지
+  year: 2025
+  who: Crazy Music Channel
+  line: null
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/CHICKEN%20BANANA
+fetch:
+  query:
+  - CHICKEN BANANA 챌린지
+  - 치킨 바나나 챌린지 티니핑
+  urls:
+  - url: https://www.youtube.com/watch?v=ig7EKb6BrQk
+    start: '0:08.0'
+    end: '0:23.0'
+    note: Crazy Music Channel(공식) — 곡 원작 공식 채널 'CHICKEN BANANA'(132초, 2025-02-07). 8.0초에 소리가 급등(드롭)하는 곳부터가 챌린지 안무가
+      붙는 본곡.
+  local: null
+meaning: '''치킨 바나나'' 노래에 맞춰 추는 춤 챌린지'
+explain: Crazy Music Channel이 2025년 2월에 낸 'CHICKEN BANANA'라는 댄스곡에서 나왔다. 유명인과 유튜버가 따라 췄고 국내에서는 티니핑·잔망루피·코코비 같은 캐릭터
+  영상이 많았다. 생각 없이 귀엽고 신나게 몸을 흔드는 장면에 쓴다.
+meaning_en: A dance challenge to 'Chicken Banana', popular with Korean kids' characters.
+emotion:
+- 신남
+- 귀여움
+use_when:
+- 조카가 틀어 달라는 노래에 온 가족이 춤추게 됐을 때
+- 치킨을 시키고 배달을 기다리며 들썩일 때
+- 캐릭터 인형 탈을 쓰고 행사 알바를 뛸 때
+- 과제를 끝낸 새벽에 혼자 이상한 춤이 나올 때
+use_when_en:
+- When your niece's song gets the whole family dancing
+- When you bounce around waiting for chicken delivery
+- When you work an event in a mascot costume
+- When a silly dance slips out after finishing homework at dawn
+avoid:
+- 곡 박자와 어긋난 동작으로 쓰기(챌린지는 박 맞춤이 전부)
+- 음원을 길게 깔기
+- 음악 저작권을 확인하지 않고 학교·공모전 영상에 쓰기
+avoid_en:
+- Moves that are off the beat (the challenge is all about timing)
+- Playing the track for long
+- School or contest entries
+swap:
+  keep:
+  - 곡 박자·후렴 동작
+  change:
+  - 춤추는 대상
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 후렴 박에 맞춘 동작 한 바퀴를 4초 안팎으로 끊지 않고 보여 준다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 노래에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Crazy Music Channel
+  works:
+  - 캐치! 티니핑
+  - 잔망루피
+  - 코코비
+  situations:
+  - 춤 챌린지
+  - 틱톡
+  - 귀여움
+  - 중독성
+  - 캐릭터 댄스
+  see:
+  - 닭
+  - 바나나
+  - 춤
+  topic:
+  - 춤
+  - 틱톡 챌린지
+  - 음식
+  - 노래
+  from:
+  - 티니핑
+  - 잔망루피
+  find:
+  - 닭 바나나 춤
+  - 어린이 챌린지
+  - 캐릭터 챌린지 춤
+  - 귀여운 율동
+  - 닭이랑 바나나 노래
+  - 따라하는 율동
+variants:
+- text: 치킨 바나나를 이을 춤
+  note: 루리웹 유머 게시판 글 제목, 다른 가수 춤을 보고 치킨바나나가 생각난다는 글
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/70838971
+  best: true
+  text_en: The dance that will succeed 치킨 바나나 (Chicken Banana)
+  note_en: Ruliweb humor board post title
+- text: When you're a cat but your soul says chicken banana!
+  note: 고양이 쇼츠 제목 — 고양이 영상에 곡을 붙임
+  src: https://www.youtube.com/watch?v=V2OSKIkFqFs
+  note_en: Cat Shorts title — the song added to a cat video
+- text: 고양이 리믹스 / 맥시코 리믹스 / 우주 리믹스 / 크리스마스 리믹스
+  note: 소리 변형, 문장 변형 아님
+  src: https://namu.wiki/w/CHICKEN%20BANANA
+  use: false

@@ -1,0 +1,129 @@
+id: jinsilui-bangeuro
+name:
+  ko: 진실의 방으로
+  en: To the room of truth
+aliases:
+- 가자, 진실의 방으로
+- 야 병식아 진실의 방으로
+- 진실의 방
+kind: line
+origin:
+  region: kr
+  source: 영화 범죄도시
+  year: null
+  who: 마석도 (마동석 분)
+  line: '야, 병식아. 진실의 방으로~. (박병식: 진실의 방으로~) / 기사 표기: 가자, 진실의 방으로'
+  look: 형사 마석도가 취조를 앞두고 동료를 부르며 외치는 장면. 이후 주먹으로 때리는 장면이 이어진다.
+  verified: checked
+  src: https://namu.wiki/w/%EB%B2%94%EC%A3%84%EB%8F%84%EC%8B%9C/%EB%AA%85%EB%8C%80%EC%82%AC%3Fuuid=b21c53ab-4e0b-4945-ba41-4afa8d149a33
+  src2: https://www.insight.co.kr/news/122906
+fetch:
+  query:
+  - 진실의 방으로 범죄도시
+  - 마석도 진실의 방 짤
+  urls:
+  - url: https://www.youtube.com/watch?v=yykmobXNqQM
+    start: '0:22.0'
+    end: '0:25.5'
+    note: 0:20.0 '야, 병식아 / 네' 이후 0:22.0 마석도(마동석)가 겉옷을 벗어 던지며 '진실의 방으로', 0:24.0 검은 반팔 차림으로 '진실의 방으로~'
+  local: null
+meaning: 조용히 따져 보자며 상대를 데려가는 농담
+explain: 영화 '범죄도시'에서 형사 마석도가 입을 열지 않는 상대를 몰아붙이기 전에 외치는 말이다. 원작은 폭력 장면이지만 밈에서는 솔직히 털어놓게 하겠다는 으름장 흉내로 쓴다.
+meaning_en: '"To the room of truth" — joking about dragging someone off to ''talk it out''; mock interrogation or
+  laying down the law.'
+emotion:
+- 허세
+- 웃김
+- 압박
+use_when:
+- 내 과자를 누가 먹었는지 동생 입가에 가루가 묻어 있을 때
+- 친구가 몰래 연애를 시작한 낌새를 보였을 때
+- 더치페이를 세 번째 미루는 친구를 붙잡았을 때
+- 후배가 동아리방 열쇠의 행방을 얼버무릴 때
+use_when_en:
+- When your sibling has crumbs on their mouth and your snack is gone
+- When a friend shows signs of secretly dating
+- When you corner a friend dodging their share for the third time
+- When a junior gets vague about the clubroom key
+avoid:
+- 실제 폭력 암시를 가볍게 소비
+- 원본 폭행 장면 사용
+avoid_en:
+- Treating hints of real violence lightly
+- Using the original assault scene
+swap:
+  keep:
+  - '''진실의 방으로~'' 늘어지는 말투'
+  change:
+  - '''진실'' 자리(대상 방 이름)'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 상대가 말을 돌리는 컷 뒤에 '진실의 방으로' 자막을 띄우고 문이 닫히는 컷에서 끊는다. 때리는 연출은 넣지 않는다.
+  example:
+    situation: 조별과제 무임승차 팀원
+    text: 가자, 진실의 방으로
+    situation_en: Free-riding teammate
+    text_en: come on, to the room of truth
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 원본은 폭행 장면이 있어요. 대사를 자막이나 기계 음성으로만 쓰고 장면은 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 마동석
+  - 마석도
+  works:
+  - 범죄도시
+  situations:
+  - 취조
+  - 추궁
+  - 기강
+  - 허세
+  - 패러디
+  see:
+  - 형사
+  - 취조실
+  - 주먹
+  topic:
+  - 영화
+  - 말투·대사
+  - 코미디
+  from:
+  - 범죄도시
+  find:
+  - 진실의 방으로
+  - 취조 끌고 가기
+  - 말 안 들으면 주먹
+  - 마석도 대사
+  - 형사 대사
+  - 잔소리하러 가자
+  - 기강 잡기
+variants:
+- text: 드디어 태권히어로강희!! 진실의 방으로!!!!!
+  note: 태권도 관련 쇼츠에서 상대를 '진실의 방'으로 부르는 제목
+  src: https://www.youtube.com/shorts/bzWpjaLElvU
+  best: true
+  text_en: At last, Taekwon Hero Kanghee!! 진실의 방으로 (to the room of truth)!!!!!
+  note_en: Taekwondo Shorts title calling out an opponent
+- text: 반장님, 진실의 방으로.
+  note: 범죄도시 2에서 전일만이 하는 변형
+  src: https://namu.wiki/w/%EB%B2%94%EC%A3%84%EB%8F%84%EC%8B%9C/%EB%AA%85%EB%8C%80%EC%82%AC%3Fuuid=b21c53ab-4e0b-4945-ba41-4afa8d149a33
+  use: false
+- text: 실제 강력계 형사가 진실의 방을 시작하게 된 이유
+  note: 영화 밖 실제 형사 이야기에 '진실의 방'을 붙인 쇼츠 제목
+  src: https://www.youtube.com/shorts/qixgyodd3ZY
+  text_en: Why a real violent-crimes detective started the 진실의 방 (room of truth)
+  note_en: Shorts title on a real detective's story

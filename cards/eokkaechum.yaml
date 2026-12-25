@@ -1,0 +1,108 @@
+id: eokkaechum
+name:
+  ko: 언제까지 어깨춤을 추게 할 거야
+  en: How long are you going to make me dance my shoulders?
+aliases:
+- 내 어깨를 봐 탈골됐잖아
+- 내어탈
+- 어깨춤을 추게 할 거야
+kind: line
+origin:
+  region: kr
+  source: 술자리 구호 / tvN·채널 십오야 〈언제까지 어깨춤을 추게 할 거야〉
+  year: 2020
+  who: 규현, 은지원
+  line: 언제까지 어깨춤을 추게 할 거야
+  look: 흥에 겨워 어깨를 들썩이며 외치는 술 게임 구호
+  verified: web
+  src: https://namu.wiki/w/%EB%82%B4%20%EC%96%B4%EA%B9%A8%EB%A5%BC%20%EB%B4%90%20%ED%83%88%EA%B3%A8%EB%90%90%EC%9E%96%EC%95%84
+  src2: https://isplus.com/article/view/isp202208160065
+fetch:
+  query:
+  - 언제까지 어깨춤을 추게 할 거야
+  - 내 어깨를 봐 탈골됐잖아
+  urls: []
+  local: null
+meaning: 술자리 흥을 돋우는 구호이자 예능 제목으로 굳은 말
+explain: 술 게임 구호에서 따온 말이다. 2020년 규현이 나온 tvN 예능 〈언제까지 어깨춤을 추게 할 거야〉와 2022년 은지원·규현의 〈내 어깨를 봐 탈골됐잖아〉 제목으로 쓰였다. 신나는
+  자리에서 흥을 띄우거나 끝없이 놀자는 사람에게 장난으로 받아칠 때 쓴다.
+meaning_en: A Korean drinking-game chant turned popular web variety title, used to hype up a party or joke about
+  being tired of nonstop excitement.
+emotion:
+- 흥겨움
+- 장난
+- 지침
+use_when:
+- 친구들이 2차, 3차까지 계속 달리자고 부추길 때
+- 회식에서 노래가 끝도 없이 이어져 몸이 지쳤을 때
+- 동아리 MT 밤새기 게임에서 어깨가 뻐근해졌을 때
+- 단체 톡방에서 누군가 과하게 텐션을 끌어올릴 때
+use_when_en:
+- When friends keep pushing for a second or third round of drinks
+- When karaoke at a team dinner never ends and you are wiped out
+- When your shoulders ache during an all-night club retreat game
+- When someone goes way overboard hyping up the group chat
+avoid:
+- 음주를 권하기 부담스러운 공식 행사
+- 실제 관절 부상이나 사고를 다루는 영상
+avoid_en:
+- Formal events where drinking references feel inappropriate
+- Videos covering real joint injuries or accidents
+swap:
+  keep:
+  - 술자리 구호 리듬
+  - 탈골됐잖아 받아치기
+  change:
+  - 흥이나 피곤함이 생기는 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 영상 클립 없이 자막과 추임새만으로 살리면 자연스럽다. '탈골됐잖아'를 한 박자 늦게 띄우면 리듬이 산다.
+  example:
+    situation: 조별과제 발표 뒤풀이에서 새벽까지 노래방에 붙잡혔을 때
+    text: 언제까지 어깨춤을 추게 할 거야 내 어깨를 봐 탈골됐잖아
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2020-10
+risk:
+  level: low
+  note: 흔한 술자리 구호 문구라 말 자체는 편하게 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 규현
+  - 은지원
+  works:
+  - 언제까지 어깨춤을 추게 할 거야
+  - 내 어깨를 봐 탈골됐잖아
+  situations:
+  - 술자리
+  - 텐션
+  - 피곤
+  - 장난
+  see:
+  - 술자리
+  - 어깨춤
+  - 건배
+  - 웃는 얼굴
+  topic:
+  - 예능
+  - 말투·대사
+  - 술
+  - 친구
+  from:
+  - 언제까지 어깨춤을 추게 할 거야
+  - 내 어깨를 봐 탈골됐잖아
+  find:
+  - 내 어깨를 봐 탈골됐잖아
+  - 술자리 구호 어깨춤
+  - 규현 은지원 술 예능
+  - 계속 놀자고 할 때 쓰는 말

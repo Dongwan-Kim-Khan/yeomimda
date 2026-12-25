@@ -1,0 +1,106 @@
+id: tteukkeunhan-gukbap
+name:
+  ko: 그 돈이면 국밥
+  en: For that money you could eat gukbap
+aliases:
+- 그 돈이면 뜨끈한 국밥
+- 국밥 빌런
+kind: line
+origin:
+  region: kr
+  source: 온라인 커뮤니티 가성비 훈수 풍자 유행어
+  year: 2016
+  who: null
+  line: 그 돈이면 뜨끈~한 국밥 든든~하게 먹고 말지.
+  look: (글·자막 밈)
+  verified: web
+  src: https://namu.wiki/w/%EA%B5%AD%EB%B0%A5%EC%B6%A9
+  src2: https://www.thescoop.co.kr/news/articleView.html?idxno=38032
+fetch:
+  query:
+  - 그 돈이면 뜨끈한 국밥 밈
+  - 뜨끈한 국밥 한 그릇
+  urls: []
+  local: null
+meaning: 남의 소비에 '그 돈이면 국밥'이라며 훈수 두는 말투를 놀리는 밈
+explain: 2016년 온라인 커뮤니티에서 '그 돈이면 뜨끈~한 국밥 든든~하게 먹고 말지'라며 남의 식사에 가성비를 따져 끼어드는 사람을 놀리면서 퍼졌다. 가격을 '국밥 몇 그릇'으로 바꿔 말하는
+  농담으로도 쓰인다. 남의 소비에 훈수 두는 사람을 흉내 내거나 비싼 물건의 값을 농담으로 따질 때 쓴다.
+meaning_en: A satirical Korean meme from 2016 that pokes fun at people who butt into other people's meals with 'for
+  that money you could eat a steaming bowl of gukbap', and the joke of converting any price into bowls of gukbap.
+emotion:
+- 풍자
+- 웃김
+- 현실감
+- 잔소리
+use_when:
+- 친구가 8천 원짜리 카페 디저트를 샀을 때 장난으로 가성비를 따질 때
+- 새 전자기기나 명품 가격을 '국밥 몇 그릇'으로 환산해 농담할 때
+- 배달비까지 합쳐 3만 원 넘은 밥값을 보고 머릿속으로 국밥을 떠올릴 때
+- 여행이나 취미 소비에 과하게 훈수 두는 친구를 패러디할 때
+use_when_en:
+- When teasing a friend who just spent 8,000 won on a tiny cafe dessert
+- When jokingly converting the price of a new gadget or luxury bag into bowls of gukbap
+- When a delivery order tops 30,000 won with fees and you mentally compare it to hearty soup
+- When parodying a friend who lectures everyone on value-for-money
+avoid:
+- 특정 음식 취향이나 실제 소비자를 진짜로 조롱·비하하는 영상
+- 이름이나 제목에 '국밥충' 같은 비하 표현 쓰기
+avoid_en:
+- Seriously mocking or shaming someone's real food choices or spending
+- Using derogatory slurs in titles or captions
+swap:
+  keep:
+  - '''그 돈이면 뜨끈~한 국밥 든든~하게'' 특유의 늘이는 억양'
+  change:
+  - 비교 대상 음식이나 물건과 그릇 수
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 영수증이나 메뉴 가격 옆에 '국밥 ○그릇' 환산 자막을 크게 띄워 주면 웃음이 바로 산다.
+  example:
+    situation: 친구가 1만 5천 원짜리 브런치 사진을 올렸을 때
+    text: 그 돈이면 뜨끈~한 국밥이 두 그릇이네.
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 일상 유행어 문구라 저작권 걱정은 없어요. 비하 말투는 피해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 온라인 커뮤니티
+  situations:
+  - 가성비
+  - 가격 비교
+  - 오지랖 풍자
+  - 식사 메뉴
+  - 과소비 농담
+  see:
+  - 국밥
+  - 가격표
+  - 계산기
+  topic:
+  - 말투·대사
+  - 표정 짤
+  - 음식
+  - 돈
+  - 쇼핑
+  from:
+  - 온라인 커뮤니티
+  find:
+  - 그 돈이면 국밥 사먹지
+  - 가성비 따지는 훈수 밈
+  - 가격을 국밥 그릇으로 환산
+  - 든든한 국밥 드립
+  - 파스타 먹을 돈이면 국밥

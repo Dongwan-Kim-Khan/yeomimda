@@ -1,0 +1,105 @@
+id: sichega-mareul-hane
+name:
+  ko: 시체가 말을 하네
+  en: A corpse is talking (Chainsaw Man)
+aliases:
+- 하하하, 시체가 말을 하네
+- 哈哈哈 尸体在说话
+- 체인소 맨 시체가 말을 하네
+kind: line
+origin:
+  region: kr
+  source: 체인소 맨 (만화)
+  year: null
+  who: 핀츠이, 마키마
+  line: 하하하, 시체가 말을 하네
+  look: 목이 잘린 걸 뒤늦게 알아차린 데블 헌터를 보며 마인 핀츠이가 중국어로 비웃는 만화 장면
+  verified: web
+  src: https://namu.wiki/w/%ED%95%80%EC%B8%A0%EC%9D%B4
+  src2: https://m.ruliweb.com/etcs/board/300781/read/56147454
+fetch:
+  query:
+  - 체인소 맨 시체가 말을 하네
+  - 尸体在说话
+  urls: []
+  local: null
+meaning: 이미 끝난 상대가 뒤늦게 변명하거나 따질 때 비웃는 말
+explain: 만화 〈체인소 맨〉에서 콴시에게 순식간에 목이 잘리고도 죽은 걸 모른 채 말하던 데블 헌터를 보고 핀츠이가 중국어로 '哈哈哈 尸体在说话(하하하, 시체가 말을 하네)'라고 비웃은 대사다.
+  정식 번역본에서도 중국어 원문 그대로 실렸으며, 이후 마키마가 똑같이 되돌려준다. 이미 승부가 끝난 상대가 헛소리를 할 때 쓴다.
+meaning_en: A chilling line from Chainsaw Man originally printed in untranslated Chinese ('A corpse is talking'),
+  used when mocking someone who doesn't realize they've already lost.
+emotion:
+- 냉혹함
+- 비웃음
+- 압도
+use_when:
+- 이미 논쟁에서 진 상대가 뒤늦게 말꼬리를 잡으며 우길 때
+- 게임에서 체력이 바닥난 적이 도발 메시지를 보낼 때
+- 시험을 완전히 망쳐 놓고도 부분 점수 계산을 진지하게 하고 있을 때
+- 마감이 이미 지난 과제를 두고 폰트 크기를 고민하는 친구를 볼 때
+use_when_en:
+- When someone who already lost an argument keeps nitpicking
+- When an opponent at 1 HP sends a trash-talk message in a game
+- When you bombed an exam and still calculate imaginary partial credit
+- When a friend worries about font size on an assignment past the deadline
+avoid:
+- 실제 사망 사건이나 사고를 다루는 뉴스·추모 글
+- 잔인한 표현이 불편한 전 연령 안내 영상
+avoid_en:
+- News or memorials involving real deaths or tragedies
+- Family-friendly notices where morbid phrasing feels harsh
+swap:
+  keep:
+  - 차가운 비웃음 톤
+  - 이미 끝났음을 지적하는 타이밍
+  change:
+  - 시체 취급받는 패배 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 중국어 원문을 살짝 얹은 뒤 한국어 뜻을 바로 붙이면 원작 느낌이 살아난다.
+  example:
+    situation: 마감 지난 과제를 보며 표지 색을 고르고 있을 때
+    text: 하하하, 시체가 말을 하네
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 원작 만화 컷을 그대로 쓰면 출판사와 작가 저작권이 걸릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 핀츠이
+  - 마키마
+  - 콴시
+  works:
+  - 체인소 맨
+  situations:
+  - 논쟁
+  - 팩폭
+  - 게임 패배
+  - 마감 실패
+  see:
+  - 중국어 말풍선
+  - 만화 컷
+  - 비웃음
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 체인소 맨
+  find:
+  - 체인소맨 중국어 대사
+  - 마키마 콴시 대사
+  - 이미 죽은 사람 비웃기
+  - 정발 미번역 대사

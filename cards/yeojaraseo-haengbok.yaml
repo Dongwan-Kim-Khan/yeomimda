@@ -1,0 +1,104 @@
+id: yeojaraseo-haengbok
+name:
+  ko: 여자라서 행복해요
+  en: I'm happy to be a woman
+aliases:
+- 여자라서 너무 행복해요
+- 디오스 심은하 광고
+- LG 디오스 여자라서 행복해요
+kind: line
+origin:
+  region: kr
+  source: LG전자 디오스 냉장고 광고
+  year: 2001
+  who: 심은하
+  line: 여자라서 행복해요
+  look: 고급스러운 부엌과 욕조에서 심은하가 여유를 즐기며 말하는 2001년 냉장고 광고
+  verified: web
+  src: https://www.joongang.co.kr/article/24049844
+  src2: https://namu.wiki/w/%EC%8B%AC%EC%9D%80%ED%95%98
+fetch:
+  query:
+  - LG 디오스 심은하 여자라서 행복해요
+  urls: []
+  local: null
+meaning: 낡은 성 역할 광고를 비꼬거나 회상할 때 쓰는 말
+explain: 배우 심은하가 나온 2001년 LG전자 〈디오스〉 냉장고 광고의 '여자라서 (너무) 행복해요'다. 당시 크게 히트했지만 지금은 낡은 성 역할을 떠올리게 하는 문구로 꼽힌다. 옛 광고를
+  돌아보거나 가전 선물·집안일을 반어로 비꼴 때 쓴다.
+meaning_en: A famous 2001 LG Dios refrigerator ad line spoken by Shim Eun-ha. While styled as glamorous lifestyle
+  copy at the time, today it is mostly cited to critique or joke about outdated gender-role assumptions linking
+  women to household appliances.
+emotion:
+- 비꼼
+- 회상
+- 어색함
+use_when:
+- 옛날 광고나 드라마 속 낡은 성 역할 장면을 소개할 때
+- 기념일 선물로 가전제품만 받았다는 썰을 자조적으로 풀 때
+- 예전 유행어 변천사나 2000년대 초반 감성을 이야기할 때
+- 집안일 분담 이야기가 나왔을 때 반어로 웃고 넘길 때
+use_when_en:
+- When reviewing outdated gender-role scenes in vintage ads or dramas
+- When jokingly venting about getting a home appliance as a romantic gift
+- When discussing how early-2000s ad copy aged over time
+- When dropping dry irony during a talk about splitting chores
+avoid:
+- 특정 성별을 가사·요리에 고정시키는 진지한 홍보 문구
+- 누군가를 비하하거나 성 역할 편견을 강화하는 맥락
+avoid_en:
+- Straight-faced marketing copy tying one gender to housework
+- Contexts that demean people or reinforce gender stereotypes
+swap:
+  keep:
+  - 과장되게 우아한 광고 말투
+  - 시대 변화를 떠올리게 하는 반어
+  change:
+  - 행복한 이유(주로 엉뚱한 가전·집안일)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 옛 광고를 설명하는 정보 영상에서 인용 자막으로 띄우고, 지금 시각에서 달라진 점을 바로 붙여 준다.
+  example:
+    situation: 생일 선물로 음식물 처리기를 받았을 때
+    text: 여자라서 행복해요
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 옛 광고 영상은 권리 문제가 있고, 요즘 그대로 쓰면 성 역할 고정관념 지적을 받을 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 심은하
+  works:
+  - LG 디오스
+  situations:
+  - 성 역할
+  - 회상
+  - 선물
+  - 반어
+  see:
+  - 고급 부엌
+  - 욕조
+  - 냉장고
+  - 심은하
+  topic:
+  - 광고
+  - 말투·대사
+  from:
+  - LG 디오스
+  find:
+  - 심은하 냉장고 광고
+  - LG 디오스 옛날 광고
+  - 시대 지난 광고 카피
+  - 여자라서 너무 행복해요

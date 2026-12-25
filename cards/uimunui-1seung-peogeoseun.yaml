@@ -1,0 +1,129 @@
+id: uimunui-1seung-peogeoseun
+name:
+  ko: 의문의 1승 (퍼거슨 1승 추가)
+  en: Mysterious one win (Ferguson wins again)
+aliases:
+- 의문의 1승
+- 의문의 1패
+- 퍼거슨 1승 추가
+- 퍼거슨 의문의 1승
+- 트인낭
+- SNS는 인생의 낭비다
+- 퍼거슨 감독 연승 행진
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 발 인터넷 용어 + 알렉스 퍼거슨 2011년 기자회견 발언
+  year: 2011
+  who: 커뮤니티 이용자들 / 알렉스 퍼거슨(맨유 감독, 발언 당사자)
+  line: ○○○ 의문의 1승 / 퍼거슨 1승 추가
+  look: 누가 SNS에서 실언해 곤욕을 치르는 기사 캡처 밑에 '퍼거슨 의문의 1승' 한 줄을 다는 식. 점수판 'A 1, B 0'처럼 쓰는 것도 같은 맥락.
+  verified: checked
+  src: https://namu.wiki/w/%EC%9D%98%EB%AC%B8%EC%9D%98%201%EC%8A%B9
+  src2: https://www.hani.co.kr/arti/opinion/column/1222500.html
+fetch:
+  query:
+  - 퍼거슨 1승 추가
+  - 의문의 1승 뜻
+  - SNS는 인생의 낭비다 퍼거슨
+  urls:
+  - url: https://www.youtube.com/watch?v=724lscXyR3A
+    start: '0:31.5'
+    end: '0:35.0'
+    note: 2011년 퍼거슨 감독 기자회견 원본 영상. 0:32 실제 발언 'Seriously. It's a waste of time.'(앞 0:25 '도서관 가서 책이나 읽어라').
+  local: null
+meaning: 누군가의 말이 뜻밖에 맞았다는 농담
+explain: 디시인사이드에서 나온 말이다. 누가 한 말에 딱 맞는 일이 벌어지면 가만히 있던 그 사람이 1승을 챙겼다고 한다. SNS를 인생의 낭비라고 한 퍼거슨 감독처럼, 옛말이 또 들어맞을 때
+  쓴다.
+meaning_en: Someone scores a win because events proved their words
+emotion:
+- 통쾌함
+- 비꼼
+- 웃김
+use_when:
+- SNS에 올린 글 때문에 친구가 사과문을 쓰게 됐을 때
+- 우산 챙기라던 엄마 말대로 퇴근길에 비가 쏟아질 때
+- 내가 안 될 거라던 조합이 진짜로 망했을 때
+- 미리 저장하라던 선배 말 직후에 노트북이 꺼질 때
+use_when_en:
+- When a friend's post ends in a public apology
+- When it pours just as mom warned
+- When the combo you doubted really fails
+- When the laptop dies right after a senior said to save
+avoid:
+- 퍼거슨 본인 영상·사진을 그대로 쓰기
+- 실제 피해자가 있는 사건에 붙이기
+avoid_en:
+- Using Ferguson's own video or photo as is
+- Attaching it to incidents with real victims
+swap:
+  keep:
+  - '''의문의 1승'' 문형(○○○ + 의문의 1승)'
+  change:
+  - ○○○ 자리(발언한 사람)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 사고 장면을 보여 준 뒤 화면 구석 점수판 숫자가 1 올라가게 하고 '의문의 1승'을 단다.
+  example:
+    situation: AI 안 써도 된다던 교수님이 AI로 퀴즈 출제
+    text: 교수님 의문의 1패
+    situation_en: Prof who said no AI needed writes a quiz with AI
+    text_en: 1 loss
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 퍼거슨 기자회견 영상은 중계사에 권리가 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 알렉스 퍼거슨
+  - 웨인 루니
+  works:
+  - 디시인사이드
+  situations:
+  - 우연의 일치
+  - 실언
+  - 예언
+  - 통쾌
+  - SNS 논란
+  see:
+  - 점수판
+  - 기사 캡처
+  topic:
+  - 축구
+  - 인터넷 문화
+  - 뉴스
+  from:
+  - 디시인사이드
+  - 맨유
+  find:
+  - 어쩌다 맞춘 사람
+  - 한 줄 승점
+  - 실언 기사 아래
+  - 의문의 승리
+  - 우연히 맞아떨어짐
+  - 점수 올리는 농담
+  - 말이 맞았을 때
+  - 점수판 짤
+variants:
+- text: ○○○ 의문의 1패
+  note: 발언과 반대로 사실이 아닐 때
+  src: https://namu.wiki/w/%EC%9D%98%EB%AC%B8%EC%9D%98%201%EC%8A%B9
+  use: false
+- text: “퍼거슨 1승 추가”
+  note: '한겨레 칼럼 제목(2025-10-09): 14년째 승승장구'
+  src: https://www.hani.co.kr/arti/opinion/column/1222500.html
+  best: true
+  text_en: '"퍼거슨 1승 추가 (One more win for Ferguson)"'
+  note_en: 'Hankyoreh column title (2025-10-09): winning for 14 years'

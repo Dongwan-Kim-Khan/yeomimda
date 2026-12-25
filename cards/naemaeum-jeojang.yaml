@@ -1,0 +1,144 @@
+id: naemaeum-jeojang
+name:
+  ko: 내 마음 속에 저장!
+  en: Saved in my heart
+aliases:
+- 내 마음속에 저장
+- 마음속에 저장
+- 박지훈 저장
+- 저-장
+- 찰칵 세레머니(유사 동작)
+kind: line
+origin:
+  region: kr
+  source: 프로듀스 101 시즌2 (Mnet)
+  year: 2017
+  who: 박지훈
+  line: 내 마음 속에 저장!
+  look: 손가락 동작을 곁들인 애교. 비주얼 센터로 뽑힌 1차 순위 발표식
+  verified: web
+  src: https://namu.wiki/w/%EB%82%B4%20%EB%A7%88%EC%9D%8C%20%EC%86%8D%EC%97%90%20%EC%A0%80%EC%9E%A5
+fetch:
+  query:
+  - 내 마음 속에 저장 박지훈
+  urls:
+  - url: https://www.youtube.com/watch?v=i-fYmbqktRA
+    start: null
+    end: null
+    note: 프로듀스101 시즌2 박지훈 '내 마음 속에 저장!'.
+  local: null
+meaning: 귀엽게 마음에 쏙 들었다고 하는 애교 동작
+explain: 〈프로듀스 101 시즌2〉에서 박지훈이 손가락 동작을 곁들여 한 애교 '내 마음 속에 저장!'. 마음에 쏙 든 물건이나 장면을 귀엽게 담아 둔다고 말할 때 쓴다.
+meaning_en: '''Saved in my heart!'' — a cute gesture for something you really like.'
+emotion:
+- 귀여움
+- 애교
+use_when:
+- 마음에 든 물건·사람 컷
+- 저장 아이콘 자막
+- 카페에서 본 예쁜 컵을 마음에 담아 둘 때
+- 여행지 풍경에 반해 눈으로 저장할 때
+- 친구네 강아지 사진을 보고 홀딱 반했을 때
+use_when_en:
+- Things or people you love
+- Caption with a save icon
+- When you tuck away a pretty cup you saw at a cafe
+- When you fall for a view and save it with your eyes
+- When a friend's puppy photo wins you over
+avoid:
+- 실존 연습생·참가자를 조롱하는 쪽으로 쓰기
+- 손동작 없이 글자만 쓰기
+- 방송 장면 동작을 그대로 베끼기
+avoid_en:
+- Using it to mock real trainees or contestants
+- Text only, without the hand gesture
+- Copying the gesture exactly as in the broadcast scene
+swap:
+  keep:
+  - 손동작과 함께 '저장!'
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 마음에 든 물건 컷 직후 손동작과 함께 '저장!'을 띄우고, 저장 아이콘 자막은 박에 맞춘다. 무음.
+  example:
+    situation: 학교 앞 새 카페
+    text: 내 마음 속에 저장!
+    situation_en: New café near school
+    text_en: Saved in my heart!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 방송 장면의 동작과 문구를 따라 하는 밈이에요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 박지훈(Wanna One)
+  - 유규선(유병재 매니저)
+  - 도안 리쓰
+  - 손흥민
+  - 하정우
+  - 문가영
+  - 임종석
+  - 추미애
+  - 우원식
+  works:
+  - 프로듀스 101 시즌2(2017-04 1차 순위 발표식)
+  - SNL 코리아 Wanna One 호스트 편 '3분 남자친구'
+  - 여신강림 3화
+  - 병무청 페이스북 패러디
+  - BEARS TV(두산 베어스)
+  - 제7회 전국동시지방선거 SBS 센터 선발전
+  situations:
+  - 애교
+  - 마음에 듦
+  - 귀엽다
+  - 저장
+  - 센터 선발
+  - 정치인 이미지 패러디
+  - 찰칵
+  see:
+  - 손가락
+  - 남자
+  topic:
+  - 아이돌
+  - 예능
+  from:
+  - 프로듀스101
+  - 워너원
+  find:
+  - 손가락 애교
+  - 귀여운 포즈
+  - 마음에 저장
+  - 남자 아이돌 애교
+  - 오디션 프로그램
+  - 찰칵 포즈
+  - 귀엽게 저장
+  - 순위 발표식
+variants:
+- text: 내 머리 속에 편집
+  note: 유병재의 매니저 유규선이 만든 파생 버전
+  src: https://namu.wiki/w/%EB%82%B4%20%EB%A7%88%EC%9D%8C%20%EC%86%8D%EC%97%90%20%EC%A0%80%EC%9E%A5
+  best: true
+  text_en: Edited in my head
+  note_en: Spin-off by Yoo Byung-jae's manager Yoo Gyu-seon
+- text: 갓 스무살이 된 남성 마음 속에 법적 강제 저장
+  note: 병무청 페이스북 계정
+  src: https://namu.wiki/w/%EB%82%B4%20%EB%A7%88%EC%9D%8C%20%EC%86%8D%EC%97%90%20%EC%A0%80%EC%9E%A5
+  text_en: Legally and forcibly saved in the hearts of men who just turned twenty
+  note_en: The military draft agency's Facebook account
+- text: 찰칵 세레머니
+  note: 도안 리쓰의 비슷한 골 세레머니, 2020년대부터 손흥민이 즐겨 사용(다른 동작·별개 유래)
+  src: https://namu.wiki/w/%EB%82%B4%20%EB%A7%88%EC%9D%8C%20%EC%86%8D%EC%97%90%20%EC%A0%80%EC%9E%A5
+  use: false

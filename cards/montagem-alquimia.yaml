@@ -1,0 +1,130 @@
+id: montagem-alquimia
+name:
+  ko: MONTAGEM ALQUIMIA
+  en: MONTAGEM ALQUIMIA
+aliases:
+- 몬타젬 알키미아
+- 8비트 느낌 펑크
+- MONTAGEM ALQUIMIA (ULTRA SLOWED)
+- Alquimia 슬로우드
+- 브라질리언 펑크
+kind: sound
+origin:
+  region: global
+  source: h6itam·n7san7os·Mc Menor Do Alvorada의 브라질리언 펑크 곡(Black 17 Media)
+  note: 인스타 슈퍼히어로 밈 영상에서 유행한 음악. 커버 아트는 엘든 링 보스 말레니아.
+  year: 2026
+  who: h6itam, n7san7os, Mc Menor Do Alvorada
+  line: null
+  look: null
+  verified: web
+  src: https://namu.wiki/w/Montagem%20Alquimia
+fetch:
+  query:
+  - MONTAGEM ALQUIMIA h6itam
+  - 몬타젬 알키미아
+  - MONTAGEM ALQUIMIA 한국어 가사 해석
+  urls:
+  - url: https://www.youtube.com/watch?v=zHm8GFK0m-E
+    start: '0:25.5'
+    end: '0:38.5'
+    note: h6itam(공식) — h6itam 공식 'MONTAGEM ALQUIMIA - (Official Music Video)'.
+  local: null
+meaning: 느린 버전이 밈 배경음악으로 쓰이는 펑크 곡
+explain: h6itam, n7san7os, Mc Menor Do Alvorada가 만든 브라질리언 펑크 곡이다. 그중 아주 느리게 늘인 ULTRA SLOWED 버전이 Ronaldo Pasta 밈의
+  배경음악으로 알려졌다. 묵직하고 몽롱한 분위기의 편집 영상을 만들 때 쓴다.
+meaning_en: A Brazilian funk track whose ultra-slowed version backs the Ronaldo Pasta meme.
+emotion:
+- 텐션
+- 중독성
+- 멋
+use_when:
+- 새벽 헬스장에서 마지막 세트를 느린 화면으로 남길 때
+- 밤샘 과제 후 멍하게 파스타를 먹는 내 모습을 찍을 때
+- 친구가 별것 아닌 요리를 비장하게 완성하는 순간을 담을 때
+- 밤늦은 퇴근길 버스 창밖을 몽롱하게 편집할 때
+use_when_en:
+- When you film your last set in slow motion at a dawn gym
+- When you film yourself blankly eating pasta after an all-nighter
+- When a friend finishes a simple dish like an epic
+- When you edit a hazy view from the late bus home
+avoid:
+- 학교·공모전 제출 영상(음원 저작권)
+- 가사를 자막에 옮겨 적기
+- 노래 전체를 길게 깔기
+avoid_en:
+- School or contest submission videos (music copyright)
+- Copying the lyrics into captions
+- Playing the whole song for long
+swap:
+  keep:
+  - 곡 분위기
+  change:
+  - SLOWED 변주 선택
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 펑크 컷 편집에서 ULTRA SLOWED 구간을 컷 박에 맞춰 짧게 빌린다. 원음 -12~-6dB. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 노래에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - h6itam
+  - n7san7os
+  - Mc Menor Do Alvorada
+  - tanggjq
+  works:
+  - 엘든 링(커버 아트 말레니아)
+  - Ronaldo Pasta 밈(BGM)
+  situations:
+  - 슈퍼히어로 밈
+  - 에딧 BGM
+  - 슬로우드
+  - 브라질리언 펑크
+  - 브레인롯
+  - 인스타 영상
+  see:
+  - 펑크
+  - 캐릭터
+  topic:
+  - 노래
+  - 게임
+  - 영어권 밈
+  from:
+  - 엘든 링
+  - Ronaldo Pasta
+  find:
+  - 8비트 느낌 노래
+  - 브라질 펑크
+  - 느리게 만든 곡
+  - 가사 해석 영상
+  - 중독성 펑크
+  - 슬로우드 버전
+  - 밈 배경음
+  - 게임 커버 아트 노래
+variants:
+- text: MONTAGEM ALQUIMIA (SLOWED)
+  note: 곡 버전. Spotify에서 SLOWED 버전이 1.07억 회 재생
+  src: https://namu.wiki/w/Montagem%20Alquimia
+  use: false
+- text: MONTAGEM ALQUIMIA (ULTRA SLOWED)
+  note: Ronaldo Pasta 밈의 BGM으로 쓰이는 버전
+  src: https://namu.wiki/w/Montagem%20Alquimia
+  use: false
+- text: MONTAGEM ALQUIMIA (SPED UP) / (SUPER SPED UP)
+  note: 빠르게 한 곡 버전
+  src: https://namu.wiki/w/Montagem%20Alquimia
+  use: false

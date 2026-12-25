@@ -1,0 +1,100 @@
+id: niga-mwol-hal-su
+name:
+  ko: 네가 뭘 할 수 있는데
+  en: What are you even gonna do about it?
+aliases:
+- 근데 어쩔건데
+- 너가 뭘 할 수 있는데
+- 사실 어그로 맞음
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 한석원 마이너 갤러리 꾸준글·낚시글
+  year: 2022
+  who: null
+  line: 사실 어그로 맞음 근데 어쩔건데? 너가 뭘 할 수 있는데
+  look: 얄밉게 웃는 페페 짤과 함께 적반하장으로 도발하는 게시글 형식
+  verified: web
+  src: https://namu.wiki/w/%EA%B7%BC%EB%8D%B0%20%EC%96%B4%EC%A9%94%EA%B1%B4%EB%8D%B0%3F
+  src2: https://fairycor.blogspot.com/2023/03/noyou.html
+fetch:
+  query:
+  - 근데 어쩔건데 너가 뭘 할 수 있는데
+  - 네가 뭘 할 수 있는데 원본
+  urls: []
+  local: null
+meaning: 뻔뻔하게 잘못을 인정하며 상대 무력감을 건드리는 말
+explain: 2022년 12월 디시인사이드 한석원 마이너 갤러리의 낚시글에서 나왔다. 제목에 혹해 들어온 사람에게 '어그로 맞는데 네가 뭘 할 수 있느냐'며 욕을 퍼붓는 글이다. 욕은 빼고, 잘못을
+  뻔뻔하게 인정하며 배짱을 부릴 때 쓴다.
+meaning_en: From a December 2022 DC Inside bait post paired with a smug Pepe—bluntly admitting the troll and daring
+  angry readers to do anything about it.
+emotion:
+- 뻔뻔함
+- 도발
+- 황당함
+use_when:
+- 게임에서 상대가 꼼수로 이겨 놓고 얄밉게 웃으며 버틸 때
+- 집 고양이가 컵을 밀어 깨뜨린 뒤 눈치도 안 보고 뻔뻔하게 앉아 있을 때
+- 월요일 아침 알람이나 마감 시간이 어쩔 수 없이 다가올 때
+- 친구가 장난으로 스포일러를 살짝 흘린 뒤 당당하게 버틸 때
+use_when_en:
+- When an opponent wins with a cheap tactic and emotes smugly
+- When your cat knocks a cup off the table and stares shamelessly
+- When Monday's alarm or a deadline hits and you have zero recourse
+- When a friend drops a teasing spoiler and refuses to apologize
+avoid:
+- 원문에 붙은 심한 욕설이 그대로 드러난 영상·공개 글
+- 실제 분쟁·피해 상대에게 적반하장으로 던지는 말
+avoid_en:
+- Including the harsh profanity from the original post verbatim
+- Aiming it at someone dealing with real harm or a genuine dispute
+swap:
+  keep:
+  - '''근데 어쩔건데?''에서 ''네가 뭘 할 수 있는데''로 넘어가는 뻔뻔한 흐름'
+  change:
+  - 앞에 인정하는 작은 얄미운 행동
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 욕설 부분은 빼고 얄미운 표정 컷 위에 두 줄로 끊어 띄우면 수위를 지키면서도 뉘앙스가 산다.
+  example:
+    situation: 고양이가 소파를 긁어 놓고 당당히 엎드려 있을 때
+    text: 응 내가 긁었어 근데 어쩔건데 네가 뭘 할 수 있는데
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2022-12
+risk:
+  level: mid
+  note: 원문 게시글에 심한 욕설이 핵심으로 붙어 있고 페페 짤방과 함께 쓰이므로, 방송·영상에서는 욕설을 순화해서 쓰는 편이 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 적반하장
+  - 장난스러운 도발
+  - 낚시글
+  - 무력감
+  see:
+  - 페페 짤
+  - 게시글 캡처
+  topic:
+  - 말투·대사
+  - 표정 짤
+  - 인터넷 문화
+  from:
+  - 디시인사이드
+  find:
+  - 어그로 맞음 근데 어쩔건데
+  - 얄미운 적반하장 낚시글
+  - 페페 짤방 도발 문구
+  - 그래서 니가 뭘 할 수 있는데

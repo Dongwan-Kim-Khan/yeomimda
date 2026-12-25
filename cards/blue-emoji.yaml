@@ -1,0 +1,107 @@
+id: blue-emoji
+name:
+  ko: 파란 이모티콘
+  en: Blue Emoji (Bluemoji)
+aliases:
+- 파란 임티
+- 파란 이모지
+- Bluemoji
+- 블루이모지
+kind: image
+origin:
+  region: global
+  source: Tanya Mau 〈Very Emotional Emoticons〉 (DeviantArt)
+  year: 2009
+  who: Tanya Mau(lazymau)
+  line: null
+  look: 입체적이고 과장된 표정을 짓는 파란색 둥근 얼굴 스티커 묶음
+  verified: web
+  src: https://knowyourmeme.com/memes/blue-emoji
+  src2: https://bluemoji.io/about
+fetch:
+  query:
+  - 파란 이모티콘 밈
+  - Blue Emoji meme
+  - Bluemoji
+  urls: []
+  local: null
+meaning: 웃음을 참거나 능청스러운 표정의 파란 얼굴 리액션 짤
+explain: 디자이너 Tanya Mau(lazymau)가 2009년 11월 DeviantArt에 올린 〈Very Emotional Emoticons〉에서 시작된 짤이다. 2016년 파란색으로 바꾼
+  판이 페이스북용으로 올라왔고, 2021년 초부터 쿠키 먹는 얼굴과 입을 가리고 웃음 참는 얼굴이 리액션 짤로 퍼졌다. 능청스럽게 농담하거나 웃음을 참을 때 쓴다.
+meaning_en: A viral pack of hyper-expressive blue smiley stickers originally drawn by artist Tanya Mau in 2009,
+  widely used as reaction memes for stifling a laugh or acting smug.
+emotion:
+- 능청
+- 웃참
+- 어이없음
+use_when:
+- 단톡방에서 친구가 들킬 만한 변명을 할 때 웃참 표정으로 답장할 때
+- 장난으로 말도 안 되는 농담을 진지하게 던진 직후 짤을 붙일 때
+- 남의 황당한 썰을 구경하며 과자 먹는 듯한 반응을 보낼 때
+- 기본 노란 이모지로는 표현이 약할 만큼 얄미운 기분을 드러낼 때
+use_when_en:
+- When replying with a laugh-holding face to a friend's obvious excuse in a group chat
+- When dropping a clearly fake joke right after acting serious
+- When reacting like a bystander munching a snack during someone's absurd story
+- When standard yellow emojis feel too mild for a cheeky reaction
+avoid:
+- 사과나 해명이 필요한 진지한 공지
+- 상업용 앱이나 상품에 원작자 허가 없이 그대로 싣기
+avoid_en:
+- Serious apologies or formal announcements
+- Putting the stickers in commercial apps or merch without the creator's permission
+swap:
+  keep:
+  - 파란색 얼굴과 과장된 표정
+  - 표정 하나로 상황을 비꼬는 톤
+  change:
+  - 함께 붙이는 한 줄 문장
+  - 상황에 맞는 표정 종류
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 대사 끝에 1초쯤 크게 띄우거나 채팅 말풍선 옆 리액션 스티커처럼 배치한다.
+  example:
+    situation: 과제 다 했다는 친구가 사실 지금 막 한글 파일을 켰을 때
+    text: (입 가리고 웃음 참는 파란 이모티콘)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 개인 작가가 만든 그림이라 출처를 밝히고 상업적 사용은 허락을 확인해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - Very Emotional Emoticons
+  situations:
+  - 웃음 참기
+  - 능청
+  - 메신저 리액션
+  - 구경
+  see:
+  - 파란 얼굴
+  - 이모티콘
+  - 입 가리고 웃음
+  - 쿠키
+  topic:
+  - 영어권 밈
+  - 표정 짤
+  - 스마트폰·메신저
+  from:
+  - DeviantArt
+  - Bluemoji
+  find:
+  - 파란색 웃참 이모티콘
+  - 쿠키 먹는 파란 얼굴 짤
+  - 입 가리고 웃는 파란 이모지
+  - bluemoji 웃는 표정

@@ -1,0 +1,147 @@
+id: frieren-looking-up
+name:
+  ko: 프리렌 로우앵글 (Frieren Looking Up)
+  en: Upward Angle Frieren / Frieren Looking Up
+aliases:
+- Frieren Looking Up
+- Upward Angle Frieren
+- Friangle
+kind: image
+origin:
+  region: global
+  source: 레딧 /r/Frieren에 올라온 팬 일러스트(2025-11-12)
+  year: 2025
+  who: 레딧 유저(그림 작성자)
+  line: I practiced drawing faces in a different angle, but it looks kinda weird lol.
+  look: 위를 올려다보는 프리렌. 턱이 뾰족하고 아래가 평평하게 일그러진 서툰 로우앵글 얼굴 그림.
+  verified: web
+  src: https://namu.wiki/w/%ED%94%84%EB%A6%AC%EB%A0%8C%20%EB%A1%9C%EC%9A%B0%EC%95%B5%EA%B8%80
+  src2: https://knowyourmeme.com/memes/upward-angle-frieren-drawing-frieren-looking-up
+fetch:
+  query:
+  - Frieren Looking Up
+  - 프리렌 로우앵글 밈
+  urls: []
+  local: null
+template:
+  url: https://i.imgflip.com/acp1cd.png
+  page: https://imgflip.com/meme/625985293/Frieren-looking-up
+  file: cache/_templates/frieren-looking-up.png
+  size:
+  - 887
+  - 720
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: 레딧 원본 프리렌 로우앵글 팬아트 빈 틀(887x720).
+meaning: 어설프게 그린 올려다보는 얼굴을 따라 그리는 밈
+explain: 2025년 11월 한 레딧 이용자가 각도 연습을 했다며 올린 '장송의 프리렌' 팬아트에서 나왔다. 일그러진 얼굴이 웃겨 따라 그리고 합성하는 그림이 이어졌다. 의욕은 넘쳤는데 결과가 이상하게
+  나온 그림이나 각도를 놀릴 때 쓴다.
+meaning_en: Redrawing a comically botched low-angle anime face.
+emotion:
+- 웃김
+- 공감
+- 어색
+use_when:
+- 폰을 떨어뜨린 채 켜진 전면 카메라에 내 턱이 보일 때
+- 미술 과제에서 새 각도에 도전했다가 얼굴이 무너졌을 때
+- 친구가 아래에서 찍어 준 인생 최악의 사진을 받았을 때
+- 굿즈를 손그림으로 만들겠다던 동아리원의 시안을 볼 때
+use_when_en:
+- When the front camera catches your chin from below
+- When a bold new angle wrecks your art assignment
+- When a friend sends the worst low-angle shot of you
+- When you see a clubmate's hand-drawn merch draft
+avoid:
+- 원작자 그림을 출처 없이 쓰기
+- 그림 그린 사람을 조롱
+avoid_en:
+- Using the original artist's drawing without credit
+- Mocking the person who drew it
+swap:
+  keep:
+  - 위를 올려다보는 각도
+  - 일부러 어설프게 일그러뜨린 턱
+  change:
+  - 그려 넣는 캐릭터(프리렌 외에도 변형)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 멀쩡한 정면 사진 뒤에 직접 그린 일그러진 올려다보기 얼굴을 갑자기 붙이고 소리를 끊는다.
+  example:
+    situation: 발표자료 표지를 직접 그려 봤다
+    text: 내 그림 로우앵글 수준
+    situation_en: Drew my own presentation cover
+    text_en: My drawing is low-angle level
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-11
+risk:
+  level: mid
+  note: 캐릭터 팬아트라 권리자가 있어요. 원본 그림은 그대로 쓰지 말고 직접 그린 패러디를 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 프리렌
+  works:
+  - 장송의 프리렌
+  situations:
+  - 그림 실력
+  - 로우앵글
+  - 연습작
+  - 팬아트
+  - 웃긴 그림
+  see:
+  - 엘프
+  - 소녀
+  - 올려다본 얼굴
+  topic:
+  - 애니·만화
+  - 일본 밈
+  - 표정 짤
+  from:
+  - 장송의 프리렌
+  - 프리렌
+  find:
+  - 턱 뾰족한 그림
+  - 올려다본 얼굴
+  - 서툰 로우앵글 그림
+  - 웃긴 그림체
+  - 일그러진 얼굴 그림
+  - 아래서 본 캐릭터
+  - 못 그린 얼굴 따라그리기
+  - 턱이 큰 캐릭터
+variants:
+- text: 프리렌 로우(?)앵글
+  note: 디시 그림 갤러리 글 제목, 이 구도를 직접 따라 그려 올림
+  src: https://gall.dcinside.com/mgallery/board/view/?id=drawing&no=603858
+  best: true
+  text_en: Frieren low(?) angle
+  note_en: DC drawing gallery title; redrew this angle themselves
+- text: How do you guys able to draw at different angles
+  note: 'Know Your Meme·나무위키: 재업로드 글 제목(r/animation)'
+  src: https://knowyourmeme.com/memes/upward-angle-frieren-drawing-frieren-looking-up
+  note_en: 'Know Your Meme/Namuwiki: repost title (r/animation)'
+- text: I tried, but I just can’t do it
+  note: X에서 같은 각도로 따라 그린 그림에 붙인 말(좋아요 2.9만)
+  src: https://knowyourmeme.com/memes/upward-angle-frieren-drawing-frieren-looking-up
+  note_en: Caption on a same-angle redraw on X (29K likes)
+- text: 루실라 PV 프리렌 밈 오마쥬 ㅋㅋㅋㅋ
+  note: 디시 니케 갤러리 글 제목, 게임 PV에 올려다보는 프리렌 구도가 나왔다고 반응
+  src: https://gall.dcinside.com/board/view/?id=projectnike&no=4823469
+  text_en: The Lucilla PV pays homage to the Frieren meme lol
+  note_en: DC NIKKE gallery title; the game PV used the looking-up angle
+- text: 예전에 프리렌 로우앵글 유행했었는데
+  note: 디시 갤러리 글 제목, 다른 캐릭터로 같은 구도를 떠올리며
+  src: https://gall.dcinside.com/mgallery/board/view/?id=lobotomycorporation&no=5847398
+  text_en: The 프리렌 로우앵글 (Frieren low-angle) thing was a trend a while back
+  note_en: DC Inside board title; same angle with another character

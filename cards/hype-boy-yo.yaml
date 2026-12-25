@@ -1,0 +1,130 @@
+id: hype-boy-yo
+name:
+  ko: 뉴진스의 하입보이요
+  en: NewJeans' Hype Boy
+aliases:
+- 뉴진스의 하입보이
+- 뉴진스의 하... 입대요
+- 지금 무슨 노래 듣고 계세요 밈
+- OOO의 OOO이요
+kind: format
+origin:
+  region: kr
+  source: 유튜브 쇼츠 '지금 무슨 노래 듣고 계세요?' 파생(2022 말~2023 초)
+  year: 2022
+  who: 인스타 릴스
+  line: 뉴진스의 하입보이요
+  look: 질문에 엉뚱하게 'OOO의 OOO이요' 대답 + 후렴 + 춤
+  verified: checked
+  src: https://namu.wiki/w/%EB%89%B4%EC%A7%84%EC%8A%A4%EC%9D%98%20%ED%95%98%EC%9E%85%EB%B3%B4%EC%9D%B4%EC%9A%94
+fetch:
+  query:
+  - 뉴진스의 하입보이요 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=OKjvdwUa1P0
+    start: '0:34.0'
+    end: '0:41.5'
+    note: 아는형님 Knowingbros(공식) — 원본(인스타 릴스 최초 영상)은 나무위키상 삭제됨.
+  local: null
+meaning: 어떤 질문에도 같은 노래 제목으로 답하는 형식
+explain: 유튜브 쇼츠 '지금 무슨 노래 듣고 계세요?'에서 갈라져 나온 유행으로, 무슨 질문에든 '뉴진스의 하입보이요'처럼 'OOO의 OOO이요'라고 엉뚱하게 답하는 형식.
+meaning_en: 'A format where every question is answered with the same song title: ''NewJeans'' Hype Boy''.'
+emotion:
+- 장난
+- 뜬금
+use_when:
+- 질문에 엉뚱한 대답 컷
+- 뭘 물어봐도 같은 대답만 반복하는 친구를 놀릴 때
+- 조별과제 질문에 다들 딴소리로 답하는 장면
+- 저녁 뭐 먹을지 물었더니 엉뚱한 답이 돌아오는 장면
+use_when_en:
+- Absurd answers to a question
+- When a friend gives the same answer no matter what you ask
+- When everyone answers a group project question with something unrelated
+- When you ask what's for dinner and get a random answer
+avoid:
+- 음악 저작권을 확인하지 않고 공모전·광고에 쓰기
+- 옛날 밈인데 요즘 유행처럼 쓰기
+- 질문 없이 노래 제목만 외치기
+avoid_en:
+- Contest entries or ads (song copyright)
+- Using it as if it were a current trend
+- Shouting only the song title with no question first
+swap:
+  keep:
+  - 답변 형식
+  change:
+  - 노래 제목
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 전체 화면 4초. 질문 한 박 뒤 'OOO의 OOO이요' 대답과 춤으로 이어 박에 맞춘다. 소리는 음원을 쓰지 않거나 인스타 앱 오디오만. 낡은 밈이라 사용 전 알린다.
+  example:
+    situation: 무슨 질문을 해도
+    text: 뉴진스의 하입보이요
+    situation_en: Whatever the question is
+    text_en: NewJeans' Hype Boy
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 노래 음원에 저작권이 있어요.
+examples: []
+updated: '2026-12-15'
+labels:
+  people:
+  - NewJeans
+  - 와쏭(원조 '지금 무슨 노래 듣고 계세요?' 영상 채널)
+  works:
+  - NewJeans 'Hype Boy'(곡 제목만)
+  - 유튜브 쇼츠 '지금 무슨 노래 듣고 계세요?'
+  - NewJeans 1st Fan Meeting 'Bunnies Camp'(2023-07 공연 중 사용)
+  - 홍익대 대동제(2023-09-15)
+  situations:
+  - 엉뚱한 대답
+  - 질문과 상관없는 답
+  - 노래 제목으로 답
+  - 춤 추기
+  - 후렴 타이밍
+  - 군 입대 직전
+  see:
+  - 춤
+  - 노래
+  topic:
+  - 아이돌
+  - 노래
+  - 틱톡 챌린지
+  from:
+  - 뉴진스
+  - NewJeans
+  find:
+  - 뭘 물어봐도 같은 대답
+  - 노래 제목으로 대답
+  - 질문에 엉뚱한 답
+  - 하입보이 춤
+  - 지금 무슨 노래 들어요
+  - 후렴 부르며 답하기
+  - 쇼츠 질문 답변
+variants:
+- text: 뉴진스의 하... 입대요
+  note: 군 입대 직전에만 찍을 수 있는 밈
+  src: https://namu.wiki/w/%EB%89%B4%EC%A7%84%EC%8A%A4%EC%9D%98%20%ED%95%98%EC%9E%85%EB%B3%B4%EC%9D%B4%EC%9A%94
+  best: true
+  text_en: NewJeans' Hy... 입대요 (I'm enlisting)
+  note_en: Only filmable right before enlistment
+- text: Darude - Sandstorm 답글
+  note: 10년 이상 전 해외 원조 — 음악 이름을 묻는 댓글에 무엇이든 'Darude - Sandstorm'으로 답하던 유튜브 밈
+  src: https://namu.wiki/w/%EB%89%B4%EC%A7%84%EC%8A%A4%EC%9D%98%20%ED%95%98%EC%9E%85%EB%B3%B4%EC%9D%B4%EC%9A%94
+  use: false
+- text: OOO의 OOO이요(질문과 상관없이 노래 제목으로 답함)
+  note: 어떤 질문에도 노래 제목으로 대답하는 형식; 비슷한 한국 선례로 Roly-Poly(2011)·으르렁(2013)·TT(2016)·롤린(2021)이 언급됨
+  src: https://namu.wiki/w/%EB%89%B4%EC%A7%84%EC%8A%A4%EC%9D%98%20%ED%95%98%EC%9E%85%EB%B3%B4%EC%9D%B4%EC%9A%94
+  use: false

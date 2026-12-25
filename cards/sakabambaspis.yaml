@@ -1,0 +1,113 @@
+id: sakabambaspis
+name:
+  ko: 사카밤바스피스
+  en: Sacabambaspis
+aliases:
+- 사카사카밤밤바스피스피스
+- 고대 물고기 밈
+- ◉▼◉
+kind: image
+origin:
+  region: global
+  source: 핀란드 헬싱키 자연사박물관 고대 어류 복원 모형 사진
+  year: 2023
+  who: 사카밤바스피스 (고대 무악어류 복원 모형)
+  line: null
+  look: 정면에 툭 박힌 동그란 두 눈과 작은 역삼각형 입으로 멍하게 정면을 보는 고대 물고기 모형
+  verified: web
+  src: https://namu.wiki/w/%EC%82%AC%EC%B9%B4%EB%B0%A4%EB%B0%94%EC%8A%A4%ED%94%BC%EC%8A%A4
+  src2: https://knowyourmeme.com/memes/sacabambaspis
+fetch:
+  query:
+  - 사카밤바스피스 헬싱키 박물관
+  - Sacabambaspis meme
+  urls: []
+  local: null
+meaning: 아무 생각 없어 보이는 멍하고 귀여운 표정
+explain: 오르도비스기에 살았던 고대 물고기 사카밤바스피스의 복원 모형이다. 2022년 8월 헬싱키 자연사박물관 관람객이 올린 사진이 2023년 6월 일본 트위터에서 멍하고 허술한 표정(◉▼◉)으로
+  폭발적 인기를 얻어 전 세계로 퍼졌다. 머리가 멍해지거나 아무 생각이 없을 때 쓴다.
+meaning_en: A prehistoric jawless fish whose goofy museum model in Helsinki went viral in 2023 (◉▼◉), used to express
+  a blank, head-empty mood.
+emotion:
+- 멍함
+- 귀여움
+- 황당
+use_when:
+- 전공 수업에서 어려운 공식이 나오며 머리가 하얗게 비었을 때
+- 회의나 알바 중 집중력이 떨어져 영혼이 나간 표정을 표현할 때
+- 밤샘 후 거울을 봤더니 초점 없는 얼굴로 멍하니 서 있을 때
+- 친구 말의 맥락을 전혀 못 알아듣고 고개만 끄덕일 때
+use_when_en:
+- When a dense lecture formula instantly empties your brain
+- When zoning out mid-meeting or halfway through a part-time shift
+- When catching your unfocused, sleepless stare in the mirror
+- When nodding blankly without understanding a word your friend said
+avoid:
+- 심각한 뉴스·사고·질병 환자의 표정을 비유해 조롱하는 영상
+- 박물관 전시 사진 원본을 상업 굿즈나 유료 광고에 무단 복제하기
+avoid_en:
+- Mocking real victims, illnesses, or serious news footage
+- Selling merch or running paid ads with the museum photo without permission
+swap:
+  keep:
+  - 정면을 멍하게 보는 눈
+  - 작은 ▽·▼ 입 모양
+  - 이름의 리듬감
+  change:
+  - 상황 자막이나 배경
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 정면 얼굴을 서서히 줌인하며 정적이나 띠용 효과음을 1.5초 깔면 멍한 느낌이 잘 산다.
+  example:
+    situation: 교수님이 '여기까지 이해됐죠?' 하고 물었을 때 내 표정
+    text: ◉▼◉ (사카밤바스피스)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2023
+risk:
+  level: mid
+  note: 원본 모형 사진은 촬영자·박물관 권리가 있어 직접 그린 그림이나 이모티콘으로 쓰는 편이 안전해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people: []
+  works:
+  - 헬싱키 자연사박물관
+  situations:
+  - 뇌정지
+  - 멍때리기
+  - 이해 불가
+  - 귀여운 짤
+  see:
+  - 회색 물고기 모형
+  - 동그란 두 눈
+  - 작은 세모 입
+  - 박물관 전시
+  topic:
+  - 영어권 밈
+  - 동물
+  - 표정 짤
+  from:
+  - 트위터(X)
+  - 헬싱키 자연사박물관
+  find:
+  - 멍청한 고대 물고기 짤
+  - 눈 두 개 정면 물고기
+  - 헬싱키 박물관 물고기
+  - 뇌정지 물고기 밈
+  - 사카사카 물고기
+variants:
+- text: サカサカバンバンバスピスピス (사카사카밤밤바스피스피스)
+  note: 유튜브 등에서 유행한 A.I.VOICE 파생 노래 제목
+  src: https://namu.wiki/w/%EC%82%AC%EC%B9%B4%EB%B0%A4%EB%B0%94%EC%8A%A4%ED%94%BC%EC%8A%A4
+  text_en: Sakasakabanbanbasupisupisu
+  note_en: Title of the viral derivative A.I.VOICE song

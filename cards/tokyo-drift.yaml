@@ -1,0 +1,112 @@
+id: tokyo-drift
+name:
+  ko: 도쿄 드리프트
+  en: Tokyo Drift (Fast & Furious)
+aliases:
+- Teriyaki Boyz Tokyo Drift
+- 분노의 질주 도쿄 드리프트
+kind: sound
+origin:
+  region: global
+  source: Teriyaki Boyz 〈Tokyo Drift (Fast & Furious)〉 (2006)
+  year: 2006
+  who: Teriyaki Boyz
+  line: null
+  look: 마룻바닥이나 코너를 미끄러지듯 돌아가는 장면에 강한 인트로 비트가 깔리는 영상
+  verified: checked
+  src: https://namu.wiki/w/Teriyaki%20Boyz
+  src2: https://time.com/5767436/tokyo-drift-videos/
+fetch:
+  query:
+  - Teriyaki Boyz Tokyo Drift official
+  - 도쿄 드리프트 브금
+  urls:
+  - url: https://www.youtube.com/watch?v=iuJDhFRDx9M
+    start: '0:04.0'
+    end: '0:11.0'
+    note: 주차장 드리프트 장면과 함께 〈Tokyo Drift〉 전자음 인트로가 흐르는 구간
+  local: null
+meaning: 무언가가 빠른 속도로 미끄러지거나 질주할 때 까는 브금
+explain: '일본 힙합 그룹 Teriyaki Boyz가 2006년 발표한 영화 〈분노의 질주: 도쿄 드리프트〉의 주제곡이다. 2020년 1월 틱톡에서 이 곡에 맞춰 마룻바닥이나 코너를 미끄러지는
+  영상이 유행했다. 자동차가 아니어도 사람·카트·반려동물이 코너를 돌 때 쓴다.'
+meaning_en: 'The 2006 theme song by Teriyaki Boyz for Fast & Furious: Tokyo Drift, used as BGM whenever people,
+  pets, or objects slide dramatically around corners.'
+emotion:
+- 질주감
+- 신남
+- 과장
+use_when:
+- 양말을 신고 거실 마룻바닥 코너를 휙 돌아갈 때
+- 마트에서 카트나 공항 캐리어를 옆으로 밀며 급커브할 때
+- 강아지나 고양이가 간식 소리를 듣고 미끄러지며 달려올 때
+- 레이싱 게임이나 자전거 코너링 영상을 편집할 때
+use_when_en:
+- When sliding around a hardwood-floor corner in your socks
+- When swinging a shopping cart or suitcase sideways around a tight turn
+- When a pet skids across the floor racing toward a treat
+- When editing racing-game clips or sharp bike turns
+avoid:
+- 실제 교통사고나 위험한 난폭 운전 영상
+- 음원 허가 없이 상업 광고 배경음악으로 쓰기
+avoid_en:
+- Real car crash footage or reckless driving videos
+- Using the track in commercial ads without licensing
+swap:
+  keep:
+  - 독특한 전자음 인트로 비트
+  - 코너를 미끄러지는 타이밍 맞추기
+  change:
+  - 미끄러지는 대상(차·카트·반려동물)
+  - 촬영 장소
+edit:
+  layout: audio_only
+  sec: 7.0
+  audio: original
+  note: 인트로 첫 음에 코너로 진입하는 프레임을 맞춘다. 3~6초만 써도 분위기가 즉시 산다.
+  example:
+    situation: 지하철 막차 놓칠 뻔해서 양손에 짐 들고 개찰구 코너를 돌 때
+    text: (Tokyo Drift 인트로 비트 삽입)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2020-01
+risk:
+  level: high
+  note: 상업 음원이라 유튜브나 릴스에서 수익화 제한이나 저작권 신고가 생길 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Teriyaki Boyz
+  works:
+  - '분노의 질주: 도쿄 드리프트'
+  - Tokyo Drift (Fast & Furious)
+  situations:
+  - 미끄러짐
+  - 코너링
+  - 질주
+  - 드라이브
+  see:
+  - 자동차
+  - 코너
+  - 미끄러지는 바닥
+  - 바퀴
+  topic:
+  - 영화
+  - 노래
+  - 영어권 밈
+  - 틱톡 챌린지
+  from:
+  - 분노의 질주
+  - Teriyaki Boyz
+  find:
+  - 코너 돌 때 나오는 노래
+  - 바닥 미끄러지는 틱톡 브금
+  - 분노의 질주 주제가 밈
+  - 빠른 자동차 릴스 배경음악

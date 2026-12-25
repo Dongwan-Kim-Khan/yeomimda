@@ -1,0 +1,144 @@
+id: hold-x-to-pay-respects
+name:
+  ko: 엑스 버튼을 눌러 조의를 표하라
+  en: Hold X to Pay Respects
+aliases:
+- F를 눌러 조의를
+- Press F to Pay Respects
+- F를 눌러 조의를 표하십시오
+- ⓧ 버튼을 눌러 조의를 표하십시오
+- F
+- Press F
+kind: scene
+origin:
+  region: global
+  source: '콜 오브 듀티: 어드밴스드 워페어 장례식 장면의 버튼 안내'
+  year: null
+  who: 잭 미첼
+  line: Hold ⓧ to Pay Respects
+  look: 장례식장 관 앞에서 버튼을 눌러 조의를 표하라는 화면 안내
+  verified: checked
+  src: https://namu.wiki/w/Hold%20%E2%93%A7%20to%20Pay%20Respects
+fetch:
+  query:
+  - Press F to pay respects
+  - Hold X to pay respects
+  urls:
+  - url: https://www.youtube.com/watch?v=VXK3gw-f1Io
+    start: '0:03.0'
+    end: '0:12.0'
+    note: '콜 오브 듀티: 어드밴스드 워페어 장례 장면 18초 플레이 영상(2014-11-03, 비공식 개인 업로드). 4~6초에 화면 아래 ''Hold ⓧ to Pay Respects'' 안내가
+      뜨고 7~12초에 1인칭으로 흰 장갑 손을 관 위에 올림. 공식 클립은 못 찾음.'
+  - url: https://media.giphy.com/media/YqfDhuvQnJAUbnEw0n/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Funeral Scene F To Pay GIF'
+  local: null
+meaning: 누군가 사라지거나 끝났을 때 조의를 표하는 장난
+explain: '게임 〈콜 오브 듀티: 어드밴스드 워페어〉의 장례식 장면에서 버튼을 눌러 조의를 표하라고 알려 주는 안내 문구. 망가지거나 끝난 것 앞에서 장난으로 애도할 때 쓴다.'
+meaning_en: A joke way of paying respects when someone or something is gone or over.
+emotion:
+- 애도
+- 장난
+- 체념
+use_when:
+- 망한 물건·친구 조의 컷
+- 액정이 박살 난 친구 폰 앞에서 묵념할 때
+- 냉장고에서 곰팡이 핀 빵을 버리며 작별 인사할 때
+- 시험에서 전사한 과목을 애도할 때
+use_when_en:
+- Mourning a broken item or a 'fallen' friend
+- When you hold a moment of silence over a friend's shattered phone
+- When you say goodbye to a moldy bread as you toss it
+- When you mourn a subject that died on the exam
+avoid:
+- 진짜 사망·장례 상황에 장난으로 얹기
+- 게임 UI 문구 없이 글자만 쓰기
+- 친구를 진짜로 애도하는 척하며 조롱하기
+avoid_en:
+- Adding it as a joke to real deaths or funerals
+- Text only, without the game UI prompt
+- Mocking a friend while pretending to mourn them for real
+swap:
+  keep:
+  - 버튼 안내 UI 문구
+  change:
+  - 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 망한 물건·친구 컷에 버튼 안내 UI를 박에 맞춰 올린다. 소리 없음. 장난 범위를 넘는 장례 맥락은 쓰지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 게임 화면 UI예요. 장례가 소재라 장난 범위에 주의하세요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 잭 미첼(극중)
+  - 윌 아이언스(극중 고인)
+  - 코난 오브라이언(밈 계기 방송)
+  works:
+  - '콜 오브 듀티: 어드밴스드 워페어'
+  - 슬레지해머 게임즈
+  - '콜 오브 듀티: 모던 워페어 III(''"F"를 누르시오'' 스킨)'
+  - This War of Mine(비교 대상)
+  situations:
+  - 죽음
+  - 망함
+  - 추모
+  - 조롱
+  - 끝났을 때
+  - 퇴장
+  - 폐업
+  - 서비스 종료
+  see:
+  - 관
+  - 장례식
+  - 버튼
+  topic:
+  - 게임
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 콜오브듀티
+  - 어드밴스드 워페어
+  find:
+  - F 눌러 애도
+  - 조의를 표하라
+  - 장례식 게임 장면
+  - 관 앞에서 버튼
+  - F 누르기
+  - 추모 버튼
+  - 묵념 드립
+variants:
+- text: X키를 눌러 Joy를 표하십시오
+  note: 한국에서 쓰이는 조의→Joy 발음 변형
+  src: https://namu.wiki/w/Hold%20%E2%93%A7%20to%20Pay%20Respects
+  best: true
+  text_en: Press X to express Joy
+  note_en: 'Korean variant: 조의 (condolences) swapped for "Joy"'
+- text: J키를 3초간 꾹 눌러 J의를 표하십시오
+  note: 워 썬더 자폭 키 변형
+  src: https://namu.wiki/w/Hold%20%E2%93%A7%20to%20Pay%20Respects
+  text_en: Hold the J key for 3 seconds to pay your J-spects
+  note_en: War Thunder self-destruct key variant
+- text: X를 눌러 총알을 피하십시오
+  note: GTA V 숙이기 키 X 드립
+  src: https://namu.wiki/w/Hold%20%E2%93%A7%20to%20Pay%20Respects
+  text_en: Press X to dodge bullets
+  note_en: Joke on GTA V's crouch key, X
+- text: Z를 눌러 탈것에 탑승하십시오
+  note: 히어로즈 오브 더 스톰 팬덤 표현
+  src: https://namu.wiki/w/Hold%20%E2%93%A7%20to%20Pay%20Respects
+  use: false

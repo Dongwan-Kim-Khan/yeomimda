@@ -1,0 +1,112 @@
+id: daebeolle
+name:
+  ko: 대벌레
+  en: Get Stick Bugged Lol
+aliases:
+- Get Stick Bugged Lol
+- Get Stick Bugged
+- 스틱 버그
+kind: scene
+origin:
+  region: global
+  source: 트위터 대벌레 영상 + 로블록스 〈Bee Swarm Simulator〉 배경음악
+  year: 2020
+  who: 대벌레
+  line: GET STICK BUGGED LOL
+  look: 초록색 대벌레가 경쾌한 음악에 맞춰 몸을 좌우로 흔들고 위에 'GET STICK BUGGED LOL' 글자가 뜬 장면
+  verified: checked
+  src: https://knowyourmeme.com/memes/get-stick-bugged-lol
+  src2: https://namu.wiki/w/Get%20stick%20bugged%20lol
+fetch:
+  query:
+  - Get Stick Bugged lol
+  - 대벌레 밈 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=fC7oUOUEEi4
+    start: '0:00.0'
+    end: '0:05.5'
+    note: '''GET STICK BUGGED LOL'' 자막과 함께 대벌레가 좌우로 흔들리는 대표 영상'
+  local: null
+meaning: 다른 영상인 척하다 대벌레로 낚는 장난
+explain: 2018년 트위터에 올라온 좌우로 흔들리는 대벌레 영상에 2020년 로블록스 게임 〈Bee Swarm Simulator〉의 스틱 버그 음악과 'GET STICK BUGGED LOL' 자막을
+  붙이며 퍼진 밈이다. 진지한 영상이나 사진 속 선들이 갑자기 대벌레로 변하며 보는 사람을 낚을 때 쓴다.
+meaning_en: A bait-and-switch prank meme that abruptly cuts to a swaying green stick bug set to Roblox music with
+  the caption 'GET STICK BUGGED LOL.'
+emotion:
+- 낚시
+- 얄미움
+- 황당
+- 웃김
+use_when:
+- 친구가 유용한 공부 요약이나 꿀팁 링크인 줄 알고 눌렀을 때
+- 게임 하이라이트 영상이 결정적 순간에 엉뚱한 장면으로 끊길 때
+- 시험·발표 자료 사진 속 선들이 묘하게 벌레 다리처럼 보일 때
+- 단톡방에서 중요한 공지처럼 뜸 들이다가 장난 짤을 보낼 때
+use_when_en:
+- When a friend clicks what looks like helpful study notes or a serious link
+- When a game highlight cuts away right before the climax
+- When stray lines in a slide or photo morph into a stick bug
+- When you build suspense in a group chat only to drop a prank
+avoid:
+- 긴급 공지·안전 안내·과제 제출 링크 장난
+- 곤충을 무서워하는 사람에게 경고 없이 보내기
+avoid_en:
+- Disguising emergency notices, safety info, or assignment links as a prank
+- Sending it without warning to people who dislike insects
+swap:
+  keep:
+  - 좌우로 흔들리는 대벌레 동작
+  - 갑자기 바뀌는 낚시 타이밍과 특유의 경쾌한 음악
+  change:
+  - 대벌레가 튀어나오기 전의 미끼 영상·사진
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 기대감을 주는 평범한 화면을 3초 보여 준 뒤 끊김 없이 대벌레 장면과 음악으로 꺾는다. 4~5초면 충분하다.
+  example:
+    situation: 조별 과제 발표 마지막 장에 '진짜 핵심 결론'이라고 적어 두고 넘겼을 때
+    text: GET STICK BUGGED LOL
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2020-07
+risk:
+  level: mid
+  note: 인터넷 낚시 영상과 게임 배경음악이 섞인 밈이라 상업 영상에 음악을 그대로 넣을 때는 주의하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - Bee Swarm Simulator
+  situations:
+  - 낚시
+  - 전환
+  - 티배깅
+  - 어그로
+  - 장난
+  see:
+  - 초록색 벌레
+  - 몸 흔들기
+  - 영어 자막
+  topic:
+  - 동물
+  - 영어권 밈
+  - 게임
+  - 효과음
+  from:
+  - 트위터
+  - 로블록스
+  find:
+  - 릭롤링 벌레 버전
+  - 춤추는 나뭇가지 벌레
+  - get stick bugged
+  - 약 올리는 초록 벌레
+  - 선 이어서 벌레 만들기

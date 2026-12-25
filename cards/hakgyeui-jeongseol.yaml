@@ -1,0 +1,111 @@
+id: hakgyeui-jeongseol
+name:
+  ko: 학계의 정설
+  en: It's the accepted academic theory
+aliases:
+- ~라는 것이 학계의 정설
+- 학계의 정설 드립
+kind: line
+origin:
+  region: kr
+  source: 커뮤니티 유행어 (이말년씨리즈 2018 삼국지 여포전 8편 이후 유행)
+  year: 2018
+  who: ''
+  line: ~라는 것이 학계의 정설
+  look: (말 밈) 헛소리 끝에 근엄하게 덧붙이는 권위 있는 말투
+  verified: web
+  src: https://namu.wiki/w/%ED%95%99%EA%B3%84%EC%9D%98%20%EC%A0%95%EC%84%A4
+  src2: https://www.a-ha.io/questions/430f6b23197be3a287c2995f8b05eedc
+fetch:
+  query:
+  - 학계의 정설 드립
+  urls: []
+  local: null
+meaning: 헛소리를 권위 있게 포장하는 말
+explain: 교양 방송에서 쓰던 설명 말투가 드립이 된 것. 그럴듯하게 말하다가 말도 안 되는 주장을 하고 '~라는 것이 학계의 정설'이라고 붙인다. 근거 없는 내 생각을 진지한 척 우길 때 쓴다.
+meaning_en: Tacked onto nonsense to make it sound like established scholarship.
+emotion:
+- 근엄
+- 뻔뻔
+- 웃김
+use_when:
+- 야식은 시험 기간에 먹으면 살이 안 찐다고 우길 때
+- 월요일 아침 수업은 자체 휴강이 맞다고 주장할 때
+- 친구의 연애 실패 원인을 혼자 분석해 줄 때
+- 설거지는 먼저 배고픈 사람 몫이라고 룸메이트를 설득할 때
+- 단톡방에서 정체 모를 사람의 신원을 추리할 때
+use_when_en:
+- When insisting late-night food has no calories during exams
+- When arguing Monday morning class is made for skipping
+- When 'analyzing' why a friend's date failed
+- When convincing a roommate the hungrier one washes dishes
+- When guessing a mystery person's identity in a group chat
+avoid:
+- 진짜 학술 내용이나 건강 정보처럼 믿을 수 있는 말에 섞을 때
+- 특정인에 대한 헛소문을 붙일 때
+avoid_en:
+- Mixing it into real health or research claims
+- Attaching it to rumors about a specific person
+swap:
+  keep:
+  - '''~라는 것이 학계의 정설'' 끝말'
+  change:
+  - 앞의 주장
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 다큐멘터리처럼 차분한 내레이션 목소리로 읽고 마지막에 자막을 궁서체로 띄운다.
+  example:
+    situation: 다이어트 중에 치킨을 시키며
+    text: 치킨은 단백질이라 살이 안 찐다는 것이 학계의 정설
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 말만 쓰는 밈이에요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 이말년씨리즈
+  situations:
+  - 우기기
+  - 헛소리
+  - 추리
+  - 변명
+  see:
+  - 자막
+  - 설명
+  - 진지
+  topic:
+  - 말투·대사
+  - 인터넷 문화
+  - 애니·만화
+  from:
+  - 웃긴대학
+  - 이말년씨리즈
+  find:
+  - 헛소리 뒤에 붙이는 말
+  - 다큐 말투 드립
+  - 학자들이 인정한 척
+  - 정설 드립
+variants:
+- text: 학계의 두루미
+  note: 정설 드립을 비꼰 말장난
+  src: https://namu.wiki/w/%ED%95%99%EA%B3%84%EC%9D%98%20%EC%A0%95%EC%84%A4
+  text_en: The crane of academia
+  note_en: A pun mocking the phrase
+- text: 정계의 학설
+  note: 앞뒤 말을 뒤섞은 변형
+  src: https://namu.wiki/w/%ED%95%99%EA%B3%84%EC%9D%98%20%EC%A0%95%EC%84%A4
+  text_en: The theory of the political world
+  note_en: A syllable-swapped variant

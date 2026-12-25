@@ -1,0 +1,108 @@
+id: kamehameha
+name:
+  ko: 에네르기파 (카메하메하)
+  en: Kamehameha (Dragon Ball)
+aliases:
+- 에네르기파
+- 카메하메하
+- 에너지파
+- 드래곤볼 장풍
+kind: format
+origin:
+  region: global
+  source: 드래곤볼 (원작 만화)
+  year: 1985
+  who: 무천도사, 손오공
+  line: 에...네...르...기...파!
+  look: 양손을 옆으로 모아 기를 쌓은 뒤 앞으로 쭉 뻗는 포즈
+  verified: web
+  src: https://namu.wiki/w/%EC%97%90%EB%84%A4%EB%A5%B4%EA%B8%B0%ED%8C%8C
+  src2: https://knowyourmeme.com/memes/makankosappo-hadokening
+fetch:
+  query:
+  - 드래곤볼 에네르기파
+  - 카메하메하 뜻
+  - 마칸코삿포 사진
+  urls: []
+  local: null
+meaning: 기를 모아 쏘는 동작을 흉내 내거나 장풍 사진을 찍는 놀이
+explain: 만화 〈드래곤볼〉에서 무천도사와 손오공이 쓰는 기술 '카메하메하'로, 한국 단행본은 '에네르기파', 방송 더빙은 '에너지파'로 옮겼다. 2013년에는 장풍에 맞아 날아가는 듯한 사진 놀이가
+  세계로 퍼졌다. 기 모으는 포즈로 장난칠 때 쓴다.
+meaning_en: Dragon Ball's iconic energy-wave pose, imitated in photos and pop-culture parodies worldwide.
+emotion:
+- 유쾌함
+- 추억
+- 장난
+use_when:
+- 수학여행이나 MT 단체 사진에서 한 명이 쏘고 나머지가 날아갈 때
+- 강풍이나 선풍기 바람을 맞으며 장난스럽게 손을 뻗을 때
+- 후배나 친구와 만화 포즈를 따라 하며 릴스를 찍을 때
+- 게임에서 직선 에너지 공격이 멋지게 적중했을 때
+use_when_en:
+- Taking a group trip photo where everyone pretends to get blasted away
+- Throwing your hands out dramatically into a strong gust of wind
+- Recreating classic anime poses with friends for a short video
+- Landing a huge beam attack in a video game
+avoid:
+- 위험한 높은 곳이나 도로 위에서 점프하며 촬영하는 것
+- 드래곤볼 원작 그림·영상을 허가 없이 상품에 쓸 때
+avoid_en:
+- Jumping for the photo on roads or high, unsafe spots
+- Putting Dragon Ball artwork or clips on merchandise without rights
+swap:
+  keep:
+  - 양손을 옆구리로 모았다가 앞으로 뻗는 동작
+  - 음절을 끊어 외치는 리듬
+  change:
+  - 쏘는 사람과 맞는 사람들의 표정·배경
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 기 모으는 동작은 느리게, 발사 순간은 짧은 효과음과 줌으로 강조한다.
+  example:
+    situation: 제주도 바람이 너무 세서 단체 사진을 찍다가 장난칠 때
+    text: 에...네...르...기...파!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 만화·애니메이션 원작 기술과 연출이라 원본 화면이나 효과음은 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 손오공
+  - 무천도사
+  works:
+  - 드래곤볼
+  situations:
+  - 단체사진
+  - 포즈
+  - 장풍
+  - 게임
+  see:
+  - 양손 모은 자세
+  - 장풍 포즈
+  - 단체 점프 사진
+  topic:
+  - 애니·만화
+  - 일본 밈
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 드래곤볼
+  find:
+  - 드래곤볼 장풍 포즈
+  - 손오공 에너지파
+  - 여고생 장풍 사진
+  - 마관광살포 짤

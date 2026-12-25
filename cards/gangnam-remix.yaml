@@ -1,0 +1,123 @@
+id: gangnam-remix
+name:
+  ko: 강남스타일 리믹스 (작곡괴물, 한로로 0+0)
+  en: null
+aliases:
+- 0+0 강남스타일 리믹스
+- 옵옵 강남스타일
+- 작곡괴물
+- 작곡 괴물
+- 모든 노래 강남스타일로 리믹스
+kind: sound
+origin:
+  region: kr
+  source: 인스타 크리에이터 '작곡 괴물'
+  year: 2026
+  who: 작곡 괴물
+  line: null
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%eb%aa%a8%ec%9d%8c-green-green-2026%eb%85%84-5%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+fetch:
+  query:
+  - 강남스타일 리믹스 작곡 괴물
+  urls:
+  - url: https://www.youtube.com/watch?v=9DeJJIJ_S2Y
+    start: '0:44.4'
+    end: '1:00.5'
+    note: 작곡괴물(공식) — 작곡괴물 본인 채널 '한로로 - 0+0 강남스타일 리믹스 풀버전'.
+  - url: https://www.instagram.com/p/DWFip86CQ9k/
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 아무 노래나 강남스타일 추임새를 섞는 리믹스
+explain: 2026년 5월 무렵 크리에이터 작곡괴물이 발라드며 동요까지 싸이의 〈강남스타일〉 풍으로 바꾼 숏폼에서 퍼졌다. 원곡 사이에 '옵', '여자' 같은 추임새를 끼우는 게 핵심이다. 진지한
+  분위기를 확 깨고 싶을 때 쓴다.
+meaning_en: Turning any song into a 'Gangnam Style' remix by jamming its ad-libs into it.
+emotion:
+- 웃음
+- 황당
+use_when:
+- 졸업식 영상의 잔잔한 배경음이 너무 뻔하게 느껴질 때
+- 친구가 이별 노래를 틀고 창밖만 보고 있을 때
+- 자장가를 불러 주다 흥이 올라 버렸을 때
+- 회사 송년회 감동 영상 끝에 반전을 넣고 싶을 때
+use_when_en:
+- When the gentle graduation-video music feels too predictable
+- When a friend plays breakup songs and stares out the window
+- When your lullaby gets too hype
+- When you want a twist at the end of the office tribute video
+avoid:
+- 싸이 원곡 가사를 자막으로 옮기기
+- 유행이 지났는데 요즘 밈처럼 쓰기
+- 진지한 곡이 아닌 곡에 억지로 얹기
+avoid_en:
+- Putting PSY's original lyrics into captions
+- Using it as if it were a current trend
+- Forcing it onto a song that isn't a serious one
+swap:
+  keep:
+  - 강남스타일 추임새
+  change:
+  - 리믹스 대상 곡
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 소리만(audio_only) 2~3초. 진지한 곡 장면에 강남스타일 추임새를 박에 맞춰 얹는다. 낡은 밈이라 사용 전 알린다.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-05
+risk:
+  level: high
+  note: 싸이 원곡 음원과 가사에 저작권이 있으니 가사를 길게 옮겨 쓰지 마세요. 만든 사람이 미성년자라서 개인 정보와 얼굴은 언급하지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 작곡 괴물
+  - 싸이(원곡 가수 — 곡 이름만)
+  works:
+  - 강남스타일 리믹스 숏폼
+  situations:
+  - 노래 리믹스
+  - 발라드 변주
+  - 동요 패러디
+  - 웃음 음악
+  - 테크노풍
+  see:
+  - 춤
+  - 숏폼
+  topic:
+  - 노래
+  - 틱톡 챌린지
+  - 춤
+  from:
+  - 강남스타일
+  find:
+  - 강남스타일 리믹스
+  - 옵옵 노래 숏폼
+  - 한로로 노래 리믹스
+  - 작곡 리믹스 영상
+  - 말춤 노래 편곡
+  - 숏폼 BGM 리믹스
+  - 빠른 강남스타일
+  - 노래 섞은 영상
+variants:
+- text: 윗층에서 한로로강남스타일리믹스버전틀고 춤추고있는거같음
+  note: 디시 VRChat 갤러리 글 제목, 윗집에서 이 리믹스를 틀고 춤추는 것 같다는 일상 글
+  src: https://gall.dcinside.com/mgallery/board/view/?id=vr&no=6068349
+  best: true
+  text_en: Feels like upstairs is blasting the Hanroro 강남스타일 (Gangnam Style) remix and dancing
+  note_en: DC VRChat gallery post title
+- text: 발라드·동요를 강남스타일 추임새('옵', '여자', '사나이')로 재탄생
+  note: '고구마팜 2026-05 기사: 가사의 추임새를 활용한 리믹스'
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%eb%aa%a8%ec%9d%8c-green-green-2026%eb%85%84-5%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+  use: false

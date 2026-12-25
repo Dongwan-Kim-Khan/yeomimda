@@ -1,0 +1,102 @@
+id: tsundere
+name:
+  ko: 츤데레
+  en: Tsundere
+aliases: []
+kind: line
+origin:
+  region: global
+  source: 일본 2ch / 〈그대가 바라는 영원〉(다이쿠지 아유)
+  year: 2002
+  who: 다이쿠지 아유 (〈그대가 바라는 영원〉)
+  line: 츤데레
+  look: 겉으론 퉁명스럽고 쌀쌀맞게 굴지만 속으로는 은근히 다정하게 챙겨 주는 태도
+  verified: web
+  src: https://namu.wiki/w/%EC%B8%A4%EB%8D%B0%EB%A0%88
+  src2: https://www.hani.co.kr/arti/society/society_general/776248.html
+fetch:
+  query:
+  - 츤데레 유래 뜻
+  urls: []
+  local: null
+meaning: 겉은 쌀쌀맞고 속은 다정하게 챙겨 주는 반전 성격
+explain: 새침하게 튕기는 일본어 '츤츤'과 살갑게 구는 '데레데레'를 합친 말이다. 2002년 일본 커뮤니티에서 게임·애니 〈그대가 바라는 영원〉의 캐릭터를 가리키며 퍼졌다. 한국에서는 2016년
+  네이버 모바일 국어사전의 신조어 검색 1위에 올랐다. 무뚝뚝해도 속정이 깊은 사람을 말할 때 쓴다.
+meaning_en: A Japanese loanword combining 'tsuntsun' (aloof) and 'deredere' (lovestruck) for someone prickly outside
+  yet secretly caring inside.
+emotion:
+- 반전
+- 부끄러움
+- 애정
+use_when:
+- 투덜거리면서도 결국 야식이나 우산을 슬쩍 챙겨 주는 친구를 놀릴 때
+- 무표정하게 혼내다가 나중에 조용히 도와준 직장 선배를 표현할 때
+- 손님을 귀찮아하는 척하다가 간식을 더 주는 고양이 영상을 찍을 때
+- 연인이 쑥스러워서 말은 퉁명스럽게 하지만 행동은 다정할 때
+use_when_en:
+- Teasing a friend who grumbles while quietly sharing snacks or an umbrella
+- Describing a stern coworker who secretly helps you finish later
+- Captioning a cat acting aloof before nudging close for treats
+- Talking about a partner who sounds blunt out of shyness yet acts sweet
+avoid:
+- 실제로 상처를 주는 무례한 말이나 폭력적인 행동을 귀엽게 포장하는 상황
+- 지속적인 냉대나 무시를 성격 매력으로 미화하는 내용
+avoid_en:
+- Passing off genuinely hurtful or abusive behavior as cute
+- Romanticizing ongoing coldness or disrespect as a charming quirk
+swap:
+  keep:
+  - 겉과 속이 다른 반전 태도
+  change:
+  - 대상(친구·선배·연인·반려동물)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 퉁명스러운 말 뒤로 슬쩍 건네는 행동 장면을 붙이고 짧게 표시한다.
+  example:
+    situation: 친구가 귀찮다며 투덜거리곤 커피를 책상에 툭 두고 갔을 때
+    text: 완전 츤데레네
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 사전에도 실린 흔한 외래 유래 말이라 자유롭게 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 다이쿠지 아유
+  works:
+  - 그대가 바라는 영원
+  situations:
+  - 겉바속촉 성격
+  - 반전 매력
+  - 무뚝뚝한 친절
+  - 캐릭터 속성
+  see:
+  - 글자
+  - 표정 대비
+  - 말풍선
+  topic:
+  - 일본 밈
+  - 애니·만화
+  - 게임
+  - 줄임말·신조어
+  - 연애
+  from:
+  - 그대가 바라는 영원
+  find:
+  - 겉은 차갑고 속은 따뜻
+  - 무뚝뚝한데 잘 챙겨 줌
+  - 새침부끄 일본어
+  - 츤츤 데레데레

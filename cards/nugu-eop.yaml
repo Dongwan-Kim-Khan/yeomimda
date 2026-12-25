@@ -1,0 +1,96 @@
+id: nugu-eop
+name:
+  ko: 누구업
+  en: ○○ up! (donation-stream chant)
+aliases:
+- 누구업 누구업
+- 엑셀방송 업
+kind: line
+origin:
+  region: kr
+  source: 인터넷 '엑셀 방송'의 호응 구호
+  year: null
+  who: 인터넷 방송 진행자
+  line: 누구업! 누구업!
+  look: 한 사람 이름을 넣어 '○○업'을 연달아 외치며 분위기를 띄운다
+  verified: web
+  src: https://m.news.nate.com/view/20260926n05461
+  src2: https://www.instiz.net/name_enter/94439489
+fetch:
+  query:
+  - 누구업 밈
+  urls: []
+  local: null
+meaning: 이름을 넣어 '○○업'이라 외치는 호응 구호
+explain: 후원 순위를 겨루는 인터넷 '엑셀 방송'에서 별풍선을 받고 리액션하며 '○○업'을 외치던 말이다. 방송 밖에서도 따라 하며 밈이 됐다. 누군가를 과하게 띄워 주거나 반응을 더 내놓으라고
+  부추길 때 쓴다.
+meaning_en: A hype chant from Korean donation livestreams ('name + up!'), now mimicked to mock or boost someone.
+emotion:
+- 신남
+- 비꼼
+- 호응
+use_when:
+- 친구가 밥값을 냈을 때 이름을 외치며 띄워 줄 때
+- 주식이 올라서 종목 이름을 외치고 싶을 때
+- 조별 과제에서 자료 다 만든 팀원을 영혼 없이 칭찬할 때
+- 단톡방에 반응이 없어 호응을 구걸할 때
+use_when_en:
+- When a friend pays and you chant their name
+- When your stock goes up
+- When you flatly praise the teammate who made all the slides
+- When begging the group chat to react
+avoid:
+- 어린이·청소년이 춤까지 따라 하는 영상
+- 학교·회사 공식 행사
+avoid_en:
+- Videos of children copying the dance
+- Official school or company events
+swap:
+  keep:
+  - '''업''을 두 번 이상 연달아 외치기'
+  change:
+  - 앞에 붙는 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 이름을 넣어 두세 번. 일부러 표정 없이 외치면 비꼬는 맛이 난다.
+  example:
+    situation: 친구가 커피를 돌렸을 때
+    text: 총무업! 총무업!
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: 성인 인터넷 방송에서 온 말이라 아이들이 따라 하는 것을 두고 비판 기사가 나왔어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 띄워 주기
+  - 응원
+  - 리액션
+  - 아부
+  see:
+  - 인터넷 방송
+  - 별풍선
+  topic:
+  - 인터넷 문화
+  - 말투·대사
+  - 줄임말·신조어
+  from:
+  - 엑셀 방송
+  find:
+  - 이름 뒤에 업 붙이는 말
+  - 업 업 외치는 밈
+  - 엑셀방송 유행어
+  - 업 무슨 뜻

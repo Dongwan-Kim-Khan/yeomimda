@@ -1,0 +1,113 @@
+id: mucheok-joahanda
+name:
+  ko: 나는 이 이야기를 무척 좋아한다
+  en: I Really Like This Story (Twist Parody Quote)
+aliases:
+- 마중 나온다는 이야기가 있다
+- 나는 이 이야기를 무척 싫어한다
+- 스노우캣 옹동스 마중
+kind: line
+origin:
+  region: kr
+  source: 스노우캣 웹툰 〈옹동스〉 11화 (2014년 6월 19일)
+  year: 2014
+  who: 스노우캣(웹툰 작가)
+  line: 사람이 죽으면 먼저 가 있던 반려동물이 마중 나온다는 얘기가 있다. 나는 이 이야기를 무척 좋아한다.
+  look: (대사 없음)
+  verified: web
+  src: https://namu.wiki/w/%EB%82%98%EB%8A%94%20%EC%9D%B4%20%EC%9D%B4%EC%95%BC%EA%B8%B0%EB%A5%BC%20%EB%AC%B4%EC%B2%99%20%EC%A2%8B%EC%95%84%ED%95%9C%EB%8B%A4
+  src2: https://m.comicgallery.co.kr/product/%EC%98%B9%EB%8F%99%EC%8A%A4-01/15385/
+fetch:
+  query:
+  - 나는 이 이야기를 무척 좋아한다
+  - 옹동스 나는 이 이야기를 무척 좋아한다
+  urls: []
+  local: null
+meaning: 원래 따뜻한 문장에 다른 대상이나 얄미운 결말을 끼워 넣어 놀리는 말투
+explain: 2014년 작가 스노우캣의 웹툰 〈옹동스〉 11화에 나온 반려동물 구절에서 비롯됐다. 따뜻한 문장이지만 '사람'과 '반려동물' 자리에 다른 말이나 원수를 넣는 패러디가 퍼졌고 K리그 강등
+  드립으로도 쓰였다. 얄미운 상대의 불운을 고소해할 때 쓴다.
+meaning_en: A parody quote adapted from a touching 2014 Snowcat webtoon line about pets greeting owners in the afterlife,
+  twisted to joke about rivals or relegation.
+emotion:
+- 고소함
+- 익살
+- 따뜻함
+- 놀림
+use_when:
+- 응원하지 않는 스포츠 팀이 하위 리그로 떨어질 위기에 처했을 때
+- 게임에서 까다롭던 경쟁 상대가 같은 구간으로 미끄러졌을 때
+- 나를 놀리던 친구가 똑같은 실수를 했다는 소식을 들었을 때
+- 원래 뜻대로 반려동물과의 따뜻한 기억을 떠올리며 적을 때
+use_when_en:
+- When a rival sports team faces relegation to the lower division
+- When a tough competitor drops back into your rank in a game
+- When a friend who teased you makes the exact same mistake
+- When genuinely sharing a warm memory about a beloved pet
+avoid:
+- 실제로 반려동물이나 가족을 잃은 지인에게 장난으로 비트는 행위
+- 누군가의 진짜 사고나 불행을 조롱하는 게시글
+avoid_en:
+- Twisting the line jokingly toward someone who actually lost a pet or loved one
+- Mocking real accidents or genuine misfortune
+swap:
+  keep:
+  - '''~라는 얘기가 있다. 나는 이 이야기를 무척 좋아한다.'' 문장 틀'
+  change:
+  - '''사람''과 ''반려동물'' 자리에 넣을 대상과 장소'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 잔잔한 배경음과 차분한 말투로 읽어 반전을 강조하면 웃음이 커진다.
+  example:
+    situation: 나를 놀리던 친구도 재수강을 하게 됐을 때
+    text: 너도 재수강한다는 얘기가 있다. 나는 이 이야기를 무척 좋아한다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 웹툰 원문 문장과 장면을 그대로 옮겨 쓰면 저작권 이슈가 생길 수 있어 문장 틀만 패러디하는 게 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 스노우캣
+  works:
+  - 옹동스
+  situations:
+  - 강등
+  - 놀리기
+  - 반전
+  - 스포츠드립
+  see:
+  - 웹툰 문구
+  - 반려동물 짤
+  - 패러디 자막
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 스포츠
+  - 축구
+  - 동물
+  - 인터넷 문화
+  from:
+  - 옹동스
+  find:
+  - 먼저 간 반려동물 마중
+  - K리그 강등 드립
+  - 스노우캣 명대사 패러디
+  - 2부 리그 마중 밈
+variants:
+- text: 수원이 K리그2로 간다는 이야기가 있다. 나는 이 이야기를 무척 좋아한다
+  note: 2023년 K리그 강등 밈 사례
+  src: https://namu.wiki/w/%EB%82%98%EB%8A%94%20%EC%9D%B4%20%EC%9D%B4%EC%95%BC%EA%B8%B0%EB%A5%BC%20%EB%AC%B4%EC%B2%99%20%EC%A2%8B%EC%95%84%ED%95%9C%EB%8B%A4
+  text_en: There is a story that Suwon is heading to K League 2. I really like this story.
+  note_en: 2023 K League relegation parody

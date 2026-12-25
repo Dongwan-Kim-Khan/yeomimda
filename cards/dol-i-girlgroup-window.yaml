@@ -1,0 +1,121 @@
+id: dol-i-girlgroup-window
+name:
+  ko: 돌아이 (피아노 엔터 신입 걸그룹)
+  en: DOL-I (dol-ai girl group)
+aliases:
+- 돌아이 아이돌 밈
+- DOL-I
+- 피아노 엔터테인먼트 신입 걸그룹
+kind: scene
+origin:
+  region: kr
+  source: 틱톡 영상 '피아노 엔터테인먼트 신입 걸그룹 돌아이' 자기소개 콘셉트
+  year: null
+  who: 자기소개 영상 속 멤버들
+  line: '멤버 전원: 안녕하세요!! 저희는! 피아노 엔터테인먼트의 / 미친년: 신입 그룹~!? 아이돌? / 파친년: 아~니구요! 아이 둘?? / 전원: 아~니구요! 돌.아.이?? 맞아요!!'
+  look: 자기소개 중 한 멤버가 창문에 손을 대자 창문이 와장창 깨지는 장면, 틱톡 세로 영상
+  verified: checked
+  src: https://namu.wiki/w/DOL-I
+  doubt: 찾은 영상이 재업로드본이고 창문이 깨지기 직전에 끊겨 원본은 확인하지 못함
+fetch:
+  query:
+  - 돌아이 걸그룹 피아노 엔터
+  - 미친년 파친년 틱톡
+  urls:
+  - url: https://www.youtube.com/watch?v=bw6xYJjMn_I
+    start: '0:00.0'
+    end: '0:25.5'
+    note: '''신인그룹 돌아이'' 37초 비공식 재업로드(틱톡 세로 영상 그대로). 신입 그룹 인사로 시작해 ''돌아이 맞아요''라고 소개하는 장면. 틱톡 원본은 못 찾음.'
+  local: null
+meaning: 신입 걸그룹 소개 중에 창문이 깨진 영상
+explain: 2020년 틱톡에 올라온 영상으로, 두 학생이 '돌아이'라는 신인 걸그룹 콘셉트로 자기소개를 하다가 한 명이 창문에 손을 대자 유리가 와장창 깨졌다. 이름값을 했다는 반응이 붙었다. 시작하자마자
+  대형 사고를 친 순간을 빗댈 때 쓴다.
+meaning_en: A self-introduction skit as a rookie girl group that ends with a shattered window
+emotion:
+- 황당
+- 웃음
+- 민망
+use_when:
+- 알바 첫날 인사하자마자 컵을 와르르 쏟았을 때
+- 발표를 시작하며 인사하다가 노트북 선을 걷어찼을 때
+- 새 자취방 집들이에서 자랑하던 선반이 무너졌을 때
+- 친구와 브이로그 첫 인사를 찍다가 화분을 넘어뜨렸을 때
+use_when_en:
+- When you spill a stack of cups right after saying hello on your first shift
+- When you kick the laptop cable during your opening greeting
+- When the shelf you were showing off collapses at the housewarming
+- When you knock over a plant while filming your first vlog intro
+avoid:
+- 실존 인물(미성년 가능) 얼굴·목소리를 조롱하듯 쓰기
+- 창문 깨지는 타이밍이 맞지 않게 편집하기
+- '''아이돌→아이 둘→돌아이'' 말장난을 건드려 설명 자막으로 풀어 쓰기'
+avoid_en:
+- Mocking the real people's (possibly minors) faces or voices
+- Editing so the window-breaking timing is off
+- Spelling out the 'idol → two kids → dol-ai' pun in an explanatory caption
+swap:
+  keep:
+  - '''아이돌→아이 둘→돌아이'' 말장난'
+  - 창문 깨지는 타이밍
+  change:
+  - 소속·그룹 이름 자막
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 둘이 말을 주고받는 자기소개를 직접 연기해 끊지 않고 가다가, 뭔가 떨어지는 순간 소리를 크게 키우고 화면을 멈춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 실존 일반인(미성년자)이 나온 영상이라 얼굴과 소리를 그대로 쓰면 초상권 문제가 생길 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - TikTok 영상
+  - 스위트걸(비교 대상)
+  situations:
+  - 자기소개
+  - 창문 깨짐
+  - 돌발상황
+  - 걸그룹
+  - 사고
+  - 데뷔 첫날
+  - 틱톡
+  - 와장창
+  see:
+  - 걸그룹
+  - 창문
+  - 깨진 유리
+  topic:
+  - 아이돌
+  - 인터넷 문화
+  - 코미디
+  - 틱톡 챌린지
+  from:
+  - 틱톡
+  find:
+  - 창문 깨는 걸그룹
+  - 신입 아이돌 소개
+  - 자기소개하다 유리 깨짐
+  - 미친 아이돌 영상
+  - 기획사 신인
+  - 엉뚱한 걸그룹
+  - 창문 와장창
+  - 이름값 하는 아이돌
+variants:
+- text: 신입 걸그룹 ‘돌아이’ 데뷔
+  note: 에펨코리아 유머 게시판 글 제목(2021-12), 원본 영상 링크를 올리며 진짜 데뷔 소식처럼 씀
+  src: https://www.fmkorea.com/4181131338
+  best: true
+  text_en: New girl group '돌아이 (DOL-I, crazy one)' debuts
+  note_en: FM Korea humor title (2021-12), posted as real debut news

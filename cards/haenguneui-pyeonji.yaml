@@ -1,0 +1,103 @@
+id: haenguneui-pyeonji
+name:
+  ko: 행운의 편지
+  en: Chain letter of luck
+aliases:
+- 영국에서 시작된 편지
+- 행운의 문자
+kind: format
+origin:
+  region: kr
+  source: 베껴 보내라고 시키는 연쇄 편지
+  year: null
+  who: ''
+  line: 이 편지는 영국에서 최초로 시작되어
+  look: 손글씨나 문자로 온 긴 글, 끝에 몇 통을 보내라는 요구
+  verified: web
+  src: https://namu.wiki/w/%ED%96%89%EC%9A%B4%EC%9D%98%20%ED%8E%B8%EC%A7%80
+  src2: http://www.financialreview.co.kr/news/articleView.html?idxno=33835
+fetch:
+  query:
+  - 행운의 편지 영국에서 최초로
+  - 행운의 편지 패러디
+  urls: []
+  local: null
+meaning: 안 보내면 불행해진다며 퍼뜨리게 하는 글
+explain: '''이 편지는 영국에서 최초로 시작되어''로 시작해 정해진 수만큼 베껴 보내라고 시키는 연쇄 편지. 국내에서는 1922년 신문에도 기록이 있다. 전달을 강요하는 글을 패러디할 때 쓴다.'
+meaning_en: A chain letter that promises luck if you copy it on and misfortune if you don't; parodied whenever something
+  demands to be forwarded.
+emotion:
+- 황당
+- 협박
+- 추억
+use_when:
+- 단톡방에 '10명에게 전달하면 이뤄진다'는 글이 올라왔을 때
+- 친구가 앱 초대 링크를 다섯 명에게 보내 달라고 조를 때
+- '''새해 복 받으려면 지금 전달하라''는 메시지를 패러디할 때'
+- 이벤트 참여하려면 친구 셋을 태그하라고 할 때
+use_when_en:
+- When a group chat gets a 'forward to 10 people and your wish comes true' post
+- When a friend begs you to send an app invite link to five people
+- When you parody a 'forward this now for New Year luck' message
+- When a giveaway makes you tag three friends
+avoid:
+- 겁이 많은 아이에게 진짜처럼 보내기
+- 돈을 보내라는 내용을 섞은 글 돌리기
+avoid_en:
+- Sending it to a child who may believe it
+- Passing around versions that ask for money
+swap:
+  keep:
+  - '''영국에서 최초로 시작되어'' 첫 문장'
+  - 보내야 할 통수
+  change:
+  - 편지 내용
+  - 기한과 벌
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 편지지나 문자 화면에 타자치듯 띄운다. 끝 줄의 '몇 명에게'에서 잠깐 멈춘다.
+  example:
+    situation: 과제 족보를 받은 뒤 후배에게 넘기며
+    text: 이 족보는 선배에게서 최초로 시작되어 7명에게 보내야 합니다
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 협박조 문장이나 송금 요구를 그대로 옮기면 사기처럼 보일 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 전달 강요
+  - 미신
+  - 스팸
+  - 부탁
+  see:
+  - 편지
+  - 문자
+  - 단톡방
+  - 전달
+  topic:
+  - 인터넷 문화
+  - 친구
+  - 스마트폰·메신저
+  - 역사
+  from:
+  - 연쇄 편지
+  find:
+  - 이 편지는 영국에서
+  - 7명에게 안 보내면 불행
+  - 전달 안 하면 저주 편지
+  - 옛날 체인 편지

@@ -1,0 +1,137 @@
+id: deurwa
+name:
+  ko: 드루와
+  en: Come on in
+aliases:
+- 드루와 드루와
+- 일루 드루와
+kind: line
+origin:
+  region: kr
+  source: 신세계 (영화)
+  year: 2013
+  who: 황정민(정청), 엘리베이터 난투극 장면
+  line: 드루와, 드루와!
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EC%A0%95%EC%B2%AD
+  src2: https://namu.wiki/w/%EC%8B%A0%EC%84%B8%EA%B3%84(%EC%98%81%ED%99%94)
+fetch:
+  query:
+  - 신세계 드루와 드루와
+  urls:
+  - url: https://www.youtube.com/watch?v=cQAbYTo1EeM
+    start: '7:10.5'
+    end: '7:17.0'
+    note: 'It''sNEW 잇츠뉴(공식) — 배급사 NEW 공식 신세계 명대사 클립, 엘리베이터에서 정청(황정민)이 손짓하며 외치는 장면 (실제 대사/자막: 일루 드루와, 드루와 이 X발럼들아,
+      드루와)'
+  local: null
+meaning: 덤빌 테면 덤비라는 도발
+explain: 영화 〈신세계〉 엘리베이터 난투 장면에서 황정민이 외친 '드루와, 드루와!'. 덤빌 테면 덤비라고 도발할 때 쓴다.
+meaning_en: '"Come at me" — a taunt daring someone to try.'
+emotion:
+- 도발
+- 호쾌
+use_when:
+- 상대를 부를 때
+- 덤벼 보라는 장면
+- 게임 방에서 상대 팀에게 한판 붙자고 도발할 때
+- 어려운 시험 문제 앞에서 펜을 쥐고 덤벼 보라고 할 때
+- 오락실 대결에서 자신만만하게 상대를 부를 때
+use_when_en:
+- Calling someone over
+- Daring someone to fight
+- When you taunt the opposing team to bring it in a match
+- Gripping your pen and daring the hard exam question to come at you
+- Confidently calling out a rival at the arcade
+avoid:
+- 영화 원본 장면을 길게 쓰기(저작권)
+- 진짜 위협·폭력을 부추기는 용도
+- 외치는 말투 없이 평범하게 쓰기
+avoid_en:
+- Using the original film scene at length (copyright)
+- Encouraging real threats or violence
+- Saying it plainly, without the shouting tone
+swap:
+  keep:
+  - 외치는 말투
+  change:
+  - 상대
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 덤벼 보라는 컷에 문구만 박에 맞춰. 소리 없음.
+  example:
+    situation: 기말 시험장 들어가며
+    text: 드루와, 드루와!
+    situation_en: Walking into the finals exam room
+    text_en: 드루와, 드루와! (Come at me!)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 정청
+  - 황정민
+  - 이중구(재범파)
+  works:
+  - 신세계
+  situations:
+  - 도발
+  - 덤벼
+  - 싸움
+  - 맞짱
+  - 업무 폭탄
+  - 시험 앞
+  - 각오
+  see:
+  - 조폭
+  - 정장
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 신세계
+  find:
+  - 덤벼 보라는 말
+  - 도발하는 아저씨
+  - 한판 붙자
+  - 조폭 영화 장면
+  - 덤벼라
+  - 싸움 거는 대사
+  - 건달 도발
+  - 들어와 보라는 말
+variants:
+- text: 다음주 몇 세트까지 가는지 궁금하면 드루와
+  note: '디시 마이너갤 글 제목: 궁금하면 들어오라는 낚시 제목'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=thewondercoach&no=23992
+  best: true
+  text_en: If you're curious how many sets it goes next week, 드루와 (come on in)
+  note_en: 'DC Inside minor board title: clickbait "come in" title'
+- text: 일루 들어와, 드루와!!!
+  note: 엘리베이터 난투극에서 정청이 외친 대사 중 일부로, 일명 '드루와 드루와'로 줄여 광범위하게 패러디된다고 함
+  src: https://namu.wiki/w/%EC%A0%95%EC%B2%AD
+  use: false
+- text: 늦덕들 드루와봐2
+  note: '디시 마이너갤 글 제목: 새 팬 모으는 글'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=jihyeon&no=77488
+  text_en: Late fans, 드루와 (come on in) 2
+  note_en: 'DC minor gallery title: gathering new fans'
+- text: 2차부기쿠지 드루와!!!
+  note: 디시 포켓몬카드갤 글 제목
+  src: https://gall.dcinside.com/mgallery/board/view/?id=pokemontcgpocket&no=929752
+  text_en: Round-2 부기쿠지 (prize lottery), 드루와 (bring it on)!!!
+  note_en: DC Pokémon card gallery post title

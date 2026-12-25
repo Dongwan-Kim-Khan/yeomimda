@@ -1,0 +1,130 @@
+id: eolmakkaji-alabogo-osyeosseoyo
+name:
+  ko: 얼마까지 알아보고 오셨어요?
+  en: How low have you looked it up? (seller's price-probing line)
+aliases:
+- 얼마까지 알아보고 오셨어요
+- (선)제시
+- 폰팔이 멘트
+- 용팔이 멘트
+- 호갱 테스트
+kind: line
+origin:
+  region: kr
+  source: 용산 전자상가·동대문·휴대폰 매장 등 오프라인 판매자들의 흔한 멘트(인터넷 밈)
+  year: null
+  who: 판매자 (용팔이·동팔이·폰팔이 등)
+  line: 얼마까지 알아보고 오셨어요?
+  look: 말풍선·자막으로 쓰는 문구형 밈. 가격을 먼저 대 보라고 떠보는 판매자 말투. 영상에서는 상인이 능글맞게 묻는 컷에 얹는다.
+  verified: web
+  src: https://namu.wiki/w/%EC%96%BC%EB%A7%88%EA%B9%8C%EC%A7%80%20%EC%95%8C%EC%95%84%EB%B3%B4%EA%B3%A0%20%EC%98%A4%EC%85%A8%EC%96%B4%EC%9A%94%3F
+  src2: https://www.hani.co.kr/arti/opinion/column/1019892.html
+fetch:
+  query:
+  - 얼마까지 알아보고 오셨어요 폰팔이
+  - 얼마까지 알아보고 오셨어요 용산
+  urls: []
+  local: null
+meaning: 손님이 아는 가격을 떠보는 판매자의 질문
+explain: 용산 전자상가나 휴대폰 매장에서 상인이 가격을 부르기 전에 묻던 말이다. 손님이 잘 모르면 비싸게 팔려는 속셈이 담겨 있어 인터넷에서 밈이 됐다. 정보를 안 알려 주고 상대 패부터 보려
+  할 때 쓴다.
+meaning_en: A seller fishing for what price you know before quoting.
+emotion:
+- 경계
+- 불쾌
+- 현실 자각
+use_when:
+- 가격표 없는 헬스장에 상담하러 갔을 때
+- 사장님이 희망 시급을 먼저 말해 보라고 할 때
+- 중고 거래에서 상대가 얼마 생각하시냐고 되물을 때
+- 용돈을 달라니 엄마가 얼마가 필요한지부터 캐물을 때
+use_when_en:
+- When a gym with no price list sits you down
+- When your boss asks you to name your wage first
+- When a seller asks what price you had in mind
+- When mom probes how much allowance you want
+avoid:
+- 특정 업체를 지목해 비난하는 용도
+avoid_en:
+- Singling out a specific business to attack it
+swap:
+  keep:
+  - '''얼마까지 알아보고 오셨어요?'' 문장'
+  change:
+  - 대상 상품(자막 속 물건)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 계산기를 쓱 내미는 손을 가까이 잡고 능글맞은 목소리 뒤에 잠깐 정적을 둔다.
+  example:
+    situation: 노트북 사러 간 대학생
+    text: 얼마까지 알아보고 오셨어요?
+    situation_en: Student buying a laptop
+    text_en: what price have you seen?
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 실제 가게나 상인의 얼굴이 나오는 영상은 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 용산 전자상가
+  situations:
+  - 가격 흥정
+  - 호갱
+  - 정보 비대칭
+  - 최저가
+  - 중고 구매
+  - 폰 구매
+  see:
+  - 상인
+  - 가게
+  - 휴대폰
+  topic:
+  - 쇼핑
+  - 돈
+  - 말투·대사
+  from:
+  - 용산
+  find:
+  - 가격 떠보는 상인
+  - 얼마에 알아봤어요
+  - 전자상가 판매원
+  - 호갱 되는 질문
+  - 휴대폰 가게 멘트
+  - 능글맞게 묻는 사장님
+  - 가격 먼저 말하라는
+  - 바가지 쓸 때
+variants:
+- text: 에스파 어디까지 알아보고 오셨어요?
+  note: '''얼마'' 대신 ''어디''로 바꿔 아이돌 덕질 깊이를 묻는 쇼츠 제목'
+  src: https://www.youtube.com/shorts/5KtlQDyCvl0
+  best: true
+  text_en: How far did you look into aespa before coming?
+  note_en: Shorts title asking how deep an idol fan you are
+- text: (선)제시
+  note: 게임·거래에서 줄여 쓴다고 나무위키 서술
+  src: https://namu.wiki/w/%EC%96%BC%EB%A7%88%EA%B9%8C%EC%A7%80%20%EC%95%8C%EC%95%84%EB%B3%B4%EA%B3%A0%20%EC%98%A4%EC%85%A8%EC%96%B4%EC%9A%94%3F
+  use: false
+- text: 얼마까지 알아보고 오셨어요..?👀 가장 저렴한 ETF 찾으신다면 여기 주목!
+  note: ETF 비교 쇼츠 제목에 판매자 멘트를 그대로 붙임
+  src: https://www.youtube.com/shorts/iKNfeSBNz18
+  text_en: How much did you look it up for..?👀 Looking for the cheapest ETF? Look here!
+  note_en: ETF comparison Shorts title using the seller's line
+- text: '#요아정 얼마까지 알아보고 오셨어요 가위바위보 진 친구돈같이먹💁🏻‍♀️'
+  note: 요아정(요거트 아이스크림) 토핑 값 내기 쇼츠 제목
+  src: https://www.youtube.com/shorts/BPuOi_3g92g
+  text_en: '#Yoajung 얼마까지 알아보고 오셨어요 (what price did you find?) Loser of rock-paper-scissors pays 💁🏻‍♀️'
+  note_en: 'Shorts title: betting on frozen-yogurt topping costs'

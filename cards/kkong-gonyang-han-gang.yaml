@@ -1,0 +1,151 @@
+id: kkong-gonyang-han-gang
+name:
+  ko: 꽁꽁 얼어붙은 한강 위로 고양이가 걸어다닙니다
+  en: Cat walking on the frozen Han River
+aliases:
+- 꽁냥이
+- 꽁꽁 고양이
+- 한강 고양이
+kind: scene
+origin:
+  region: kr
+  source: MBN 뉴스7 '지하철역 동파사고 물벼락' 중 한강 고양이 장면(2021-12-27)을 2024년 틱톡·릴스에서 챌린지화
+  year: 2024
+  who: MBN 이시열 기자 리포트(앵커 김주하)
+  line: 꽁꽁 얼어붙은 한강 위로 고양이가 걸어다닙니다.
+  look: 뚝섬한강공원 얼음 위 얼룩무늬 고양이 + 뉴스 나레이션
+  verified: checked
+  src: https://namu.wiki/w/%EA%BD%81%EA%BD%81%20%EC%96%BC%EC%96%B4%EB%B6%99%EC%9D%80%20%ED%95%9C%EA%B0%95%20%EC%9C%84%EB%A1%9C%20%EA%B3%A0%EC%96%91%EC%9D%B4%EA%B0%80%20%EA%B1%B8%EC%96%B4%EB%8B%A4%EB%8B%99%EB%8B%88%EB%8B%A4
+fetch:
+  query:
+  - 꽁꽁 얼어붙은 한강 위로 고양이가 걸어다닙니다 밈
+  - 꽁냥이
+  urls:
+  - url: https://www.youtube.com/watch?v=VSyvHrpakKA
+    start: '0:47.9'
+    end: '0:52.4'
+    note: 'MBN News(공식) — MBN 종합뉴스(2021-12-27) 원본 보도 중 얼어붙은 한강 위 고양이 장면. 자막 대사: "꽁꽁 얼어붙은 한강 위로 고양이가 걸어 다닙니다"'
+  local: null
+meaning: 리듬감 있는 나레이션과 귀여운 장면의 중독성 밈
+explain: 2021년 12월 MBN 〈뉴스7〉 지하철역 동파 보도 중 나온 나레이션으로, 2024년 틱톡·릴스에서 챌린지가 됐다. 귀여운 장면을 뉴스 기자처럼 담담히 읊을 때 쓴다.
+meaning_en: '''A cat is walking on the frozen Han River'' — addictive meme of a rhythmic news narration over a cute
+  scene.'
+emotion:
+- 귀여움
+- 평온
+use_when:
+- 귀여운 동물 컷
+- 단조로운 상황 서술 장면
+- 눈 오는 날 강아지가 마당을 천천히 걸어갈 때
+- 뉴스 기자처럼 하찮은 일상을 담담히 읊을 때
+- 창밖에서 고양이가 느긋하게 지붕을 걸어갈 때
+use_when_en:
+- Cute animal shots
+- Plainly narrating a dull scene
+- When a puppy slowly walks across the yard on a snowy day
+- When you narrate a trivial scene like a news anchor
+- When a cat strolls leisurely along the roof outside the window
+avoid:
+- MBN 뉴스 원본을 그대로 쓰기(저작권)
+- 나레이션 리듬 없이 문장만 평서문으로 쓰기
+- 실제 동파 사고·재난 소식에 장난으로 얹기
+avoid_en:
+- Using the original MBN news clip as is (copyright)
+- Writing it as a flat sentence, without the narration rhythm
+- Putting it as a joke over real cold-snap accidents or disaster news
+swap:
+  keep:
+  - 나레이션 문장·리듬
+  change:
+  - 고양이 자리 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 귀여운 동물 컷에 나레이션 리듬(원음)을 박에 맞춘다. 원본 대신 직접 찍은 컷이면 안전. 인스타 릴스에만.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: MBN 뉴스 원본이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 이시열 기자(MBN, 해당 문장 리포트)
+  - 김주하 앵커
+  - 산고(틱톡 챌린지 창시자)
+  works:
+  - MBN 뉴스7 '지하철역 동파사고 물벼락'(2021-12-27)
+  - 뚝섬한강공원
+  - 트릭컬 리바이브
+  situations:
+  - 겨울
+  - 한파
+  - 귀여움
+  - 리듬감 있는 나레이션
+  - 중독성
+  - 챌린지
+  - 고양이
+  - 뉴스 패러디
+  see:
+  - 고양이
+  - 얼음
+  - 강
+  - 동물
+  - 뉴스
+  topic:
+  - 동물
+  - 뉴스
+  - 틱톡 챌린지
+  from:
+  - MBN 뉴스7
+  find:
+  - 얼음 위 걷는 고양이
+  - 한강 고양이
+  - 뉴스 아나운서 말투
+  - 얼어붙은 강 위 고양이
+  - 귀여운 뉴스 영상
+  - 나레이션 챌린지
+  - 리듬감 있는 뉴스
+  - 겨울 한강 동물
+variants:
+- text: 꽁꽁 얼어붙은 한강 위로 시라소니가 걸어다닙니다
+  note: 야인시대 합성물
+  src: https://namu.wiki/w/%EA%BD%81%EA%BD%81%20%EC%96%BC%EC%96%B4%EB%B6%99%EC%9D%80%20%ED%95%9C%EA%B0%95%20%EC%9C%84%EB%A1%9C%20%EA%B3%A0%EC%96%91%EC%9D%B4%EA%B0%80%20%EA%B1%B8%EC%96%B4%EB%8B%A4%EB%8B%99%EB%8B%88%EB%8B%A4
+  text_en: Sirasoni is walking across the frozen-solid Han River
+  note_en: 'Parody in the article: a Yainsidae edit'
+- text: 꽁꽁 얼어붙은 한강 위로 치피치피차파차파가 걸어다닙니다
+  note: 밈 변형 영상
+  src: https://namu.wiki/w/%EA%BD%81%EA%BD%81%20%EC%96%BC%EC%96%B4%EB%B6%99%EC%9D%80%20%ED%95%9C%EA%B0%95%20%EC%9C%84%EB%A1%9C%20%EA%B3%A0%EC%96%91%EC%9D%B4%EA%B0%80%20%EA%B1%B8%EC%96%B4%EB%8B%A4%EB%8B%99%EB%8B%88%EB%8B%A4
+  text_en: 치피치피차파차파 is walking on the frozen-solid Han River
+  note_en: A video variation
+- text: 꽁꽁 얼어붙은 한강 위로 푸바오가 걸어다닙니다
+  note: 홀로스토리 푸바오 팬필름
+  src: https://namu.wiki/w/%EA%BD%81%EA%BD%81%20%EC%96%BC%EC%96%B4%EB%B6%99%EC%9D%80%20%ED%95%9C%EA%B0%95%20%EC%9C%84%EB%A1%9C%20%EA%B3%A0%EC%96%91%EC%9D%B4%EA%B0%80%20%EA%B1%B8%EC%96%B4%EB%8B%A4%EB%8B%99%EB%8B%88%EB%8B%A4
+  best: true
+  text_en: Fu Bao is walking on the frozen-solid Han River
+  note_en: 'Section 3 parody: a Fu Bao fan film'
+- text: 꽁꽁 얼어붙은 한강 위로 지하철 3호선 화정역 천장이 걸어다닙니다
+  note: 패러디
+  src: https://namu.wiki/w/%EA%BD%81%EA%BD%81%20%EC%96%BC%EC%96%B4%EB%B6%99%EC%9D%80%20%ED%95%9C%EA%B0%95%20%EC%9C%84%EB%A1%9C%20%EA%B3%A0%EC%96%91%EC%9D%B4%EA%B0%80%20%EA%B1%B8%EC%96%B4%EB%8B%A4%EB%8B%99%EB%8B%88%EB%8B%A4
+  text_en: The ceiling of Hwajeong Station on Line 3 is walking on the frozen Han River
+  note_en: Example sentence
+- text: 꽁꽁 얼어붙은 고척돔 위로 구자욱이 기어다닙니다
+  note: 야구 선수 구자욱을 넣은 변형
+  src: https://namu.wiki/w/%EA%BD%81%EA%BD%81%20%EC%96%BC%EC%96%B4%EB%B6%99%EC%9D%80%20%ED%95%9C%EA%B0%95%20%EC%9C%84%EB%A1%9C%20%EA%B3%A0%EC%96%91%EC%9D%B4%EA%B0%80%20%EA%B1%B8%EC%96%B4%EB%8B%A4%EB%8B%99%EB%8B%88%EB%8B%A4
+  text_en: Koo Ja-wook is crawling across the frozen-solid Gocheok Dome
+  note_en: Variation with baseball player Koo Ja-wook
+- text: 꽁꽁 얼어붙은 한강 위로 고양이가 떨어집니다
+  note: 패러디
+  src: https://namu.wiki/w/%EA%BD%81%EA%BD%81%20%EC%96%BC%EC%96%B4%EB%B6%99%EC%9D%80%20%ED%95%9C%EA%B0%95%20%EC%9C%84%EB%A1%9C%20%EA%B3%A0%EC%96%91%EC%9D%B4%EA%B0%80%20%EA%B1%B8%EC%96%B4%EB%8B%A4%EB%8B%99%EB%8B%88%EB%8B%A4
+  text_en: A cat falls onto the frozen-solid Han River
+  note_en: Example sentence

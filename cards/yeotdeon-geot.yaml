@@ -1,0 +1,109 @@
+id: yeotdeon-geot
+name:
+  ko: ~였던 것
+  en: What used to be X (Past-tense meme)
+aliases:
+- 이었던 것
+- 였던 것 드립
+- 과거형 드립
+kind: line
+origin:
+  region: kr
+  source: 커뮤니티 댓글·게임 캡처 놀이
+  year: 2013
+  who: 온라인 커뮤니티 이용자
+  line: ○○(였던 것)
+  look: ''
+  verified: web
+  src: https://namu.wiki/w/%EC%98%80%EB%8D%98%20%EA%B2%83%20%EB%93%9C%EB%A6%BD
+  src2: https://bbs.ruliweb.com/community/board/300779/read/46177370
+fetch:
+  query:
+  - 였던 것 드립
+  - 이었던 것
+  - 과거형 드립
+  urls: []
+  local: null
+meaning: 원형을 잃고 망가진 대상을 과거형으로 건조하게 부르는 표현
+explain: '2013년 5월 〈에반게리온: Q〉 관련 댓글 놀이에서 출발해 2018년 초 게임 커뮤니티의 〈심즈〉 캡처 글 등을 계기로 퍼졌다. 완전히 부서지거나 타 버리거나 본래 모습을 잃은 물건·상태
+  뒤에 괄호로 붙여 허무한 웃음을 줄 때 쓴다.'
+meaning_en: A dry Korean meme suffix attached in parentheses to something ruined, burnt, or completely altered,
+  describing it as what it used to be.
+emotion:
+- 허무함
+- 자조
+- 웃김
+use_when:
+- 오븐에 너무 오래 돌려 숯처럼 굳은 쿠키 사진을 올릴 때
+- 반려견이 물어뜯어 솜만 남은 인형 잔해를 찍었을 때
+- 아무것도 못 하고 일요일 밤을 맞은 주말 계획을 적을 때
+- 업데이트 뒤 완전히 다른 모양이 된 발표 파일을 열었을 때
+use_when_en:
+- When posting a photo of cookies burnt solid black in the oven
+- When snapping a plush toy shredded into stuffing by your pet
+- When looking at your weekend plans on Sunday night after doing nothing
+- When opening a slide deck completely wrecked by a formatting glitch
+avoid:
+- 실제 사고나 재난으로 망가진 타인의 물건이나 피해 사진에 쓰기
+- 사망 소식이나 추모 글에 가벼운 농담처럼 붙이기
+avoid_en:
+- Using it on real accident or disaster damage photos involving victims
+- Adding it jokingly to obituaries or memorial posts
+swap:
+  keep:
+  - 원래 이름 뒤에 붙이는 괄호와 과거형 표현
+  - 감정을 빼고 건조하게 짚는 말투
+  change:
+  - 앞에 놓는 원래 멀쩡했던 대상 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 망가지기 전 사진을 1초 먼저 보여 준 뒤 망가진 사진에 괄호 자막을 작고 담담하게 띄운다.
+  example:
+    situation: 프라이팬에 까맣게 눌어붙은 계란말이 사진 아래 붙일 때
+    text: 계란말이(였던 것)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2018-01
+risk:
+  level: low
+  note: 커뮤니티에서 쓰이는 짧은 말투라 저작권 부담은 없지만, 실제 피해 장면에 쓰면 불쾌하게 들릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - '에반게리온: Q'
+  - 심즈
+  situations:
+  - 실패
+  - 요리
+  - 파손
+  - 허무함
+  see:
+  - 괄호
+  - 자막
+  topic:
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 인터넷 커뮤니티
+  find:
+  - 망가진 물건 뒤에 과거형 붙이는 말
+  - 괄호 안에 이었던 것 쓰는 드립
+  - 타버린 요리 캡처 말투
+  - 원형 잃은 대상 표현하는 밈
+variants:
+- text: (과거형)
+  note: '''였던 것'' 대신 괄호에 ''과거형''이라고 붙이는 변형'
+  src: https://namu.wiki/w/%EC%98%80%EB%8D%98%20%EA%B2%83%20%EB%93%9C%EB%A6%BD
+  text_en: (past tense)
+  note_en: A variant that puts 'past tense' in the parentheses instead of 'what used to be'

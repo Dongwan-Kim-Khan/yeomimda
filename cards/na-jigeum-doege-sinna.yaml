@@ -1,0 +1,111 @@
+id: na-jigeum-doege-sinna
+name:
+  ko: 나 지금 되게 신나
+  en: I'm really excited right now
+aliases:
+- 연진아 나 지금 되게 신나
+- 나 지금 되게 신나 연진아
+kind: scene
+origin:
+  region: kr
+  source: 더 글로리 (넷플릭스) 5화
+  year: 2022
+  who: 문동은(송혜교 분)
+  line: 나 지금 되게 신나.
+  look: 차분한 얼굴로 옅은 미소를 띤 채 정면을 똑바로 바라보는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%8D%94%20%EA%B8%80%EB%A1%9C%EB%A6%AC
+  src2: https://m.news.nate.com/view/20230430n03435
+fetch:
+  query:
+  - 더 글로리 나 지금 되게 신나
+  urls:
+  - url: https://www.youtube.com/watch?v=YV5wTCGn4Qw
+    start: '0:24.5'
+    end: '0:26.5'
+    note: 더 글로리 5화에서 문동은(송혜교)이 담담하게 '나 지금 되게 신나'라고 말하는 장면
+  local: null
+meaning: 차분한 말투에 숨긴 서늘하거나 과장된 기쁨
+explain: 넷플릭스 드라마 〈더 글로리〉 5화에서 문동은(송혜교)이 박연진에게 '우리 같이 천천히 말라 죽어 보자, 연진아. 나 지금 되게 신나'라고 말한 대사다. 겉으로는 담담한데 속으로 큰 기대나
+  복수심, 과장된 들뜸을 드러낼 때 쓴다.
+meaning_en: From The Glory, spoken calmly before a revenge reveal. Used to show quiet, slightly unhinged excitement
+  or anticipation.
+emotion:
+- 기쁨
+- 서늘함
+- 기대
+use_when:
+- 드디어 시험이 끝나고 집 가는 길에 택배가 도착했을 때
+- 게임에서 상대가 내 함정에 걸려드는 걸 봤을 때
+- 오랜만에 휴가를 내고 공항으로 출발할 때
+- 미운 상사 실수가 회의 중에 들통났을 때
+use_when_en:
+- When exams end and your package arrives on the way home
+- When an opponent walks straight into your trap in a game
+- When heading to the airport on a long-awaited vacation
+- When a difficult boss's mistake gets exposed in a meeting
+avoid:
+- 학교폭력 피해자를 조롱하는 글
+- 현실의 괴롭힘·보복을 부추기는 내용
+avoid_en:
+- Mocking real bullying victims
+- Encouraging real-life harassment or revenge
+swap:
+  keep:
+  - 낮고 담담한 톤
+  - 나 지금 되게 신나 문구
+  change:
+  - 신난 이유
+edit:
+  layout: hero
+  sec: 2.0
+  audio: original
+  note: 2초쯤 낮은 목소리 원음 그대로 넣고, 직전에 신난 이유를 한 줄 자막으로 띄워 대비를 준다.
+  example:
+    situation: 기말고사 끝나는 날 저녁에 치킨 시켜 둘 때
+    text: 종강했어 연진아 나 지금 되게 신나
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2023
+risk:
+  level: high
+  note: 넷플릭스 드라마 장면이라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 송혜교
+  works:
+  - 더 글로리
+  situations:
+  - 기쁨
+  - 기대
+  - 반전
+  - 성공
+  see:
+  - 무표정한 여자
+  - 단발머리
+  - 차분한 미소
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 더 글로리
+  find:
+  - 송혜교 되게 신나
+  - 문동은 신나 짤
+  - 더 글로리 명대사 신나
+  - 담담하게 신난 표정
+variants:
+- text: 나 상 받았어, 연진아. 나 지금 되게 신나
+  note: 송혜교 제59회 백상예술대상 수상 소감
+  src: https://m.news.nate.com/view/20230430n03435
+  text_en: I won an award, Yeon-jin. I'm really excited right now
+  note_en: Song Hye-kyo's 59th Baeksang Arts Awards acceptance speech

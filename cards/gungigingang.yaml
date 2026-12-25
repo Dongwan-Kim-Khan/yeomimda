@@ -1,0 +1,150 @@
+id: gungigingang
+name:
+  ko: 꽁기깅강
+  en: Gunga Ginga
+aliases:
+- 꽁기깅강
+- 꽁기깅깅깅공강강꽁기깅깅꽁기깅강
+- 레지스틸 꽁기깅강
+- 한국판 레지록
+- Regicries
+- 레지 울음소리
+kind: sound
+origin:
+  region: kr
+  source: 영미권 인터넷 밈(Elpresador 영상) + 한국 유튜브의 레지기가스 '꽁기깅강' 울음소리 영상
+  year: 2021
+  who: Elpresador(해외 원형) / 레지스틸(포켓몬 DP 126화)
+  line: 꽁기깅강꽁기깅깅강꽁기깅강공강뿌와앙 (고정 댓글)
+  look: null
+  verified: web
+  src: https://namu.wiki/w/Gunga%20Ginga
+fetch:
+  query:
+  - 꽁기깅강 레지기가스 영상
+  - Gunga Ginga 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=6p5zobvKET0
+    start: '0:00.7'
+    end: '0:05.0'
+    note: 한국판 포켓몬 레지시리즈 울음소리 '꽁기깅강'과 영미권 'Gunga Ginga' 두 갈래가 있는 밈. 나무위키가 든 대표 영상(2021-05-31 레지스틸 3~4초 영상)은 지금 비공개·삭제
+      상태라 쓸 수 없음.
+  local: null
+meaning: 외계어처럼 중얼대는 '꽁기깅강' 괴성 밈
+explain: 영미권 남성이 외계어를 하며 돌아다니는 영상의 소리에서 나왔다. 한국에서는 2021년 포켓몬 레지 시리즈가 이 소리를 내는 짧은 영상으로 다시 알려졌다. 정신이 나간 듯한 상태나 뜬금없는
+  괴성을 표현할 때 쓴다.
+meaning_en: A nonsense alien mumble, revived in Korea as the cry of the Pokémon Regi series.
+emotion:
+- 웃음
+- 어이없음
+- 중독
+use_when:
+- 마감 직전 사흘째 밤샘에 말이 꼬여 나올 때
+- 세탁기가 처음 듣는 소리를 내며 덜컹거릴 때
+- 잠꼬대하는 친구의 말을 녹음해 들려줄 때
+- 마이크를 켠 친구에게서 정체불명의 잡음만 들릴 때
+use_when_en:
+- When you babble on your third all-nighter before a deadline
+- When the washing machine makes a brand-new noise
+- When you play back a friend's sleep talk
+- When a friend's mic gives only mystery noise
+avoid:
+- 진지한 장면에 외계어 소리를 얹어 분위기를 깨기만 하기(의도된 허무 웃음 아닐 때)
+- 소리 없이 자막 '꽁기깅강'만 쓰기(소리가 웃음 포인트)
+- 유튜브 영상 원본을 길게 그대로 쓰기
+avoid_en:
+- Dropping the mumble on a serious scene just to break the mood (unless intended)
+- Using only the caption with no sound (the sound is the joke)
+- 'Using a long piece of the original YouTube video as is (risk: mid)'
+swap:
+  keep:
+  - 꽁기깅강 소리
+  change:
+  - 자막
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 괴상한 소리 장면 직후 '꽁기깅강' 소리만 짧게 얹고 화면은 내 것. 소리 크기는 음악보다 5~6dB 크게.
+  example:
+    situation: 외계어 같은 교양 수업
+    text: 꽁기깅강꽁기깅깅강
+    situation_en: A gen-ed class that sounds like alien speech
+    text_en: 꽁기깅강꽁기깅깅강 (alien-sounding mumble)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 유튜브 영상 원본과 소리에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Elpresador
+  - 레지스틸
+  - 레지기가스
+  - 레지락
+  - 레지아이스
+  works:
+  - 포켓몬스터 DP 126화(2009-05-21 방영)
+  - '포켓몬스터 극장판 후파: 광륜의 초마신'
+  - 포켓몬스터 극장판 뮤와 파동의 용사 루카리오
+  - Gunga Ginga(영미권 밈)
+  situations:
+  - 외계어
+  - 울음소리
+  - 중독
+  - 뜬금없음
+  - 합성
+  - 포켓몬
+  - 짧은 영상
+  see:
+  - 포켓몬
+  - 애니 캐릭터
+  topic:
+  - 애니·만화
+  - 효과음
+  - 일본 밈
+  from:
+  - 포켓몬스터
+  - 포켓몬
+  find:
+  - 외계어 중얼거리는 소리
+  - 레지기가스 울음소리
+  - 포켓몬 울음소리
+  - 중독성 있는 소리
+  - 꽁기깅강 리믹스
+  - 이상한 울음소리
+  - 애니 외계어
+  - 웅얼거리는 소리
+variants:
+- text: 생긴건 꽁기깅강 할거같이 생겼네
+  note: 루리웹 유머 게시판 글. 캐릭터 생김새를 보고 저 소리를 낼 것 같다고
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/74381465
+  best: true
+  text_en: It looks like it would go 꽁기깅강
+  note_en: Ruliweb humor post; a character looks like it'd make that sound
+- text: 꽁기깅깅깅공강강꽁기깅깅꽁기깅강 (레지스틸 버전, 2021-05-31 업로드)
+  note: 한국 유튜브 영상 제목; 레지스틸이 괴상한 울음소리 후 러스터캐논을 쏘고 끝남
+  src: https://namu.wiki/w/Gunga%20Ginga
+  use: false
+- text: 레지락 / 레지아이스 / 레지기가스 / 레지드래고·레지에레키 버전
+  note: 다른 레지시리즈 울음소리 영상(레지락·레지아이스가 먼저 올라옴)
+  src: https://namu.wiki/w/Gunga%20Ginga
+  use: false
+- text: 꽁기깅강 스피릿 / 꽁기깅강연맹 / 꽁기깅강이 되어버린 심영 / 쇼미더머니 60초 심사에 나간 꽁기깅강
+  note: 패러디 영상 제목들
+  src: https://namu.wiki/w/Gunga%20Ginga
+  use: false
+- text: 아 씨 왜 자꾸 꽁기깅강 생각나지 젠장
+  note: 루리웹 유머 게시판 글. 소리가 머리에서 안 떠난다는 말
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/73200612
+  text_en: Ugh, why do I keep thinking of 꽁기깅강, damn
+  note_en: 'Ruliweb humor board post: the sound won''t leave my head'

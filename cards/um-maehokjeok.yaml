@@ -1,0 +1,124 @@
+id: um-maehokjeok
+name:
+  ko: 음 매혹적
+  en: null
+aliases:
+- 음 매혹적 밈
+kind: line
+origin:
+  region: kr
+  source: 영화 '시크릿 에이전트' 클레베르 멘돈사 필류 감독의 한국 관객용 홍보 영상(2026-07)의 기계 번역 같은 한국어 자막
+  note: 짧고 어색하지만 귀에 익는 표현이 X와 영화 커뮤니티에서 확산.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/150
+fetch:
+  query:
+  - 음 매혹적
+  urls:
+  - url: https://www.youtube.com/watch?v=HY5_RZF0yeE
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=CE6ilQRqXag
+    start: null
+    end: null
+    note: 'instablank 문서: 영화 ''시크릿 에이전트'' 클레베르 멘돈사 필류 감독의 한국 관객 인사 영상의 번역투 자막 ''음 매혹적''에서 유래(2026-07).'
+  local: null
+meaning: 마음을 뺏기고도 덤덤하게 뱉는 감탄
+explain: 영화 '시크릿 에이전트'를 만든 클레베르 멘돈사 필류가 2026년 7월 한국에 보낸 인사 영상의 번역기 같은 자막에서 나왔다. 평소에 잘 안 쓰는 딱딱한 말투가 웃음을 줬다. 음식이나
+  취향에 꼭 맞는 것을 보고 점잔 빼며 반할 때 쓴다.
+meaning_en: A deadpan 'hm, captivating'
+emotion:
+- 감탄
+- 어색
+use_when:
+- 친구의 별난 취미 얘기에 슬쩍 흥미가 생길 때
+- 마라탕이 끓는 걸 보며 점잖게 감탄할 때
+- 마음에 쏙 드는 옷을 발견했을 때
+- 뜻밖의 정보를 듣고 고개를 끄덕일 때
+use_when_en:
+- When a friend's odd hobby suddenly intrigues you
+- Calmly admiring a bubbling pot of malatang
+- When you find a piece of clothing that's just right
+- Nodding at an unexpected bit of information
+avoid:
+- 번역 오류를 조롱하는 쪽으로 쓰기
+- 영화 감독 영상 원본을 길게 쓰기
+- 낱말 맥락 없이 쓰기(대상 컷과 함께)
+avoid_en:
+- Mocking the translation error
+- Long use of the director's original video
+- Using the word with no context (pair it with a shot of the subject)
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 탐나는 대상을 천천히 확대하고 영화 자막 모양의 작은 글씨로 '음 매혹적' 한 줄만 띄운 채 잠깐 멈춘다.
+  example:
+    situation: 새로 산 키보드 소리
+    text: 음 매혹적
+    situation_en: The sound of my new keyboard
+    text_en: Hmm, fascinating
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-7
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 클레베르 멘돈사 필류
+  works:
+  - 시크릿 에이전트
+  situations:
+  - 감탄
+  - 음식
+  - 취향 저격
+  - 번역기 말투
+  - 건조한 감탄
+  - 마음에 듦
+  - 영화 홍보
+  see:
+  - 자막
+  topic:
+  - 영화
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 시크릿 에이전트
+  find:
+  - 어색한 번역 자막
+  - 음 매혹적
+  - 감독 한국 팬 영상
+  - 번역 이상한 자막
+  - 감탄 자막
+  - 감독 인사 영상
+  - 엉뚱한 번역
+  - 한국 팬 감사
+variants:
+- text: 오늘 먹은 마라탕 음 매혹적
+  note: 뉴스레터 트렌드어워드에 실린 독자 제보 예(음식 사진에 붙임)
+  src: https://maily.so/trendaword/posts/g1o4dw46ove
+  best: true
+  text_en: The malatang I had today, 음 매혹적 (hmm, fascinating)
+  note_en: reader example in the Trend A Word newsletter (food photo)
+- text: 최애 오늘 주사위6 음 매혹적
+  note: 뉴스레터에 독자가 보낸 예(좋아하는 연예인 사진에 붙임)
+  src: https://maily.so/trendaword/posts/g1o4dw46ove
+  text_en: My fave is a dice-roll 6 today, 음 매혹적 (hmm, fascinating)
+  note_en: Reader example in a newsletter (on a favorite star's photo)

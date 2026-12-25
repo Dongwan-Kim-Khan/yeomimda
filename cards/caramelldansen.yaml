@@ -1,0 +1,136 @@
+id: caramelldansen
+name:
+  ko: 캐러멜댄스
+  en: Caramelldansen
+aliases:
+- 우마우마
+- U-U-Uma Uma
+- 우마 우마
+- Speedcake Remix
+- Caramelldansen
+- 캐러멜댄스 우마우마
+- Caramell
+- Caramella Girls
+kind: sound
+origin:
+  region: global
+  source: 스웨덴 Caramella Girls(前 Caramell) 곡
+  year: null
+  who: Caramella Girls
+  line: null
+  look: 3D 캐릭터들이 두 손을 머리 위에 올려 흔드는 춤 루프(공식 영상 프레임으로 확인). 밈으로 쓰이는 건 2008 Speedcake 빠른 리믹스
+  verified: checked
+  src: https://namu.wiki/w/Caramelldansen
+fetch:
+  query:
+  - Caramelldansen
+  - 캐러멜댄스
+  urls:
+  - url: https://www.youtube.com/watch?v=6-8E4Nirh9s
+    start: '0:29.8'
+    end: '0:36.8'
+    note: Caramella Girls(공식) — 3D 캐릭터들이 두 손을 머리 위에 올려 흔드는 공식 MV의 대표 구간. 후렴 시각은 확인하지 못함.
+  local: null
+meaning: 중독성 있는 BGM과 따라 하는 춤
+explain: 스웨덴 Caramella Girls의 곡. 3D 캐릭터들이 두 손을 머리 위로 올려 흔드는 춤 영상으로 퍼졌고, 밈으로는 2008년 Speedcake 빠른 리믹스가 쓰인다. 귀여운 춤
+  장면에 깐다.
+meaning_en: Catchy Swedish song with an easy, copyable dance.
+emotion:
+- 신남
+- 귀여움
+use_when:
+- 귀여운 춤 컷
+- 방학 첫날 아침에 기분이 좋아 두 손을 올려 흔들 때
+- 청소하다가 이유 없이 신나서 몸을 흔들 때
+- 귀여운 캐릭터가 춤추는 반복 영상을 만들 때
+use_when_en:
+- Cute dance shots
+- When you wiggle with hands up on the first morning of vacation
+- When you start dancing for no reason in the middle of cleaning
+- When you make a looping clip of a cute character dancing
+avoid:
+- 음원 저작권이 있는데 학교·공모전 제출
+- 곡을 길게 틀기
+- 후렴 없이 도입만 쓰기(박 맞춤이 핵심)
+avoid_en:
+- School or contest submissions (music copyright)
+- Playing the song for long
+- Using only the intro without the chorus (matching the beat is the point)
+swap:
+  keep:
+  - 곡 후렴
+  change:
+  - 춤추는 대상
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 소리만(audio_only) 후렴 구간 2~3초. 귀여운 춤 컷의 박과 후렴 박을 맞춘다. 인스타 릴스에만, -12dB 안쪽.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 노래에 저작권이 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - Caramella Girls(前 Caramell)
+  works:
+  - Supergott(2001 Caramell)
+  - Supergott (Speedy Mixes)(2008)
+  - 우마우마 동영상(Uma Uma)
+  situations:
+  - 춤
+  - 중독성
+  - 애니 밈
+  - 엉덩이 흔들기
+  - 귀여운 춤
+  - 2000년대 밈
+  - 하이텐션
+  - 따라 하기
+  see:
+  - 캐릭터
+  - 손 흔들기
+  - 춤
+  - 머리 위 손
+  topic:
+  - 춤
+  - 노래
+  - 애니·만화
+  - 효과음
+  from:
+  - 카라멜
+  find:
+  - 머리 위에 손 올리고 흔드는 춤
+  - 중독성 있는 춤 노래
+  - 우마우마 춤
+  - 귀여운 캐릭터 춤
+  - 빠른 리믹스 춤
+  - 엉덩이 흔드는 춤
+variants:
+- text: U-U-Uma Uma (Speedcake Remix)
+  note: 밈으로 널리 퍼진 속도 올린 리믹스 버전 제목
+  src: https://namu.wiki/w/Caramelldansen
+  use: false
+- text: 카와이 버전 / 영스터 버전 / 부기밤 댄스 버전
+  note: 우마우마 영상에 나오는 Caramella Girls 공식 캐릭터 모델링 종류
+  src: https://namu.wiki/w/Caramelldansen
+  use: false
+- text: 이 춤 알면 최소 고인물 🐰 캐러멜 댄스 블록 버전ㅋㅋ
+  note: '유튜브 쇼츠 제목: 로블록스 캐릭터로 춤'
+  src: https://www.youtube.com/shorts/UE50Bfp9P-8
+  text_en: Know this dance and you're at least a veteran 🐰 Caramelldansen block version lol
+  note_en: 'YouTube Shorts title: danced by Roblox characters'
+- text: '[트릭컬] 버터 코미로 우마우마 (카라멜단센_Caramelldansen)'
+  note: '유튜브 쇼츠 제목: 게임 캐릭터 애니메이션'
+  src: https://www.youtube.com/shorts/KjPvpSDjWSw
+  text_en: '[Trickcal] Uma-uma dance with Butter and Komi (Caramelldansen)'
+  note_en: 'YouTube Shorts title: game character animation'

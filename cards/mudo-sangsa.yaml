@@ -1,0 +1,151 @@
+id: mudo-sangsa
+name:
+  ko: 무한상사
+  en: Muhan Company
+aliases:
+- 무한상사 야유회
+- 뮤지컬 무한상사
+- 유 부장
+- 무도 회사 콩트
+kind: format
+origin:
+  region: kr
+  source: 무한도전 (MBC) 무한상사
+  year: 2011
+  who: 유재석(유 부장)·박명수(박 차장)·정준하(정 과장) 외
+  line: 콩트인데 왜 초를 치고 그래
+  look: 무한도전과 무관한 회사원이라는 콩트. 직원이 "무한도전 그 사람이 나잖아" 하며 설정을 붕괴시키기도 함
+  verified: checked
+  src: https://namu.wiki/w/%EB%AC%B4%ED%95%9C%EC%83%81%EC%82%AC
+fetch:
+  query:
+  - 무한상사 레전드
+  - 무한상사 야유회
+  urls:
+  - url: https://www.youtube.com/watch?v=cX1BWMlegmk
+    start: '0:16.0'
+    end: '0:22.5'
+    note: MBCentertainment(공식) — 무한도전 무한상사 야유회(2011-05-21). 0:16에 '(주)무한상사' 승합차에서 등산복 차림 멤버들이 내리며 콩트가 시작되고, 0:22에
+      빨간 재킷의 유 부장이 나옴.
+  local: null
+meaning: 회사원 상황극 형식
+explain: 〈무한도전〉의 회사원 콩트로, 유재석이 유 부장, 박명수가 박 차장, 정준하가 정 과장을 맡는다. 직급을 정해 놓고 회사 놀이를 하는 상황극에 쓴다.
+meaning_en: '''Muhan Company'' — an office-worker skit format.'
+emotion:
+- 직장
+- 웃음
+- 풍자
+use_when:
+- 직장 콩트
+- 직급 놀이
+- 동아리 신입에게 부장님 연기로 장난칠 때
+- 회사 점심 메뉴를 정하는 상황극을 찍을 때
+- 친구들끼리 직급을 정해 놓고 회사 놀이를 할 때
+use_when_en:
+- Office comedy skits
+- Playing with job ranks
+- When you play the boss to prank a new club member
+- When you film a skit about picking a company lunch
+- When friends assign job ranks and play office
+avoid:
+- 실제 직장 갈등·갑질을 소재로 쓰기
+- MBC 방송 원본을 그대로 쓰기(저작권)
+- 설정을 깨는 낙차 없이 상황극만 길게 하기
+avoid_en:
+- Using real workplace conflict or abuse of power as material
+- Using the original MBC footage as is (copyright)
+- Dragging out the skit with no twist that breaks the setup
+swap:
+  keep:
+  - 직급+개인 인터뷰 연출
+  change:
+  - 회사 설정
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초. 직급 자막과 개인 인터뷰 컷을 번갈아 박에 맞춰 보여 주고, 마지막에 설정이 깨지는 한 줄을 넣는다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 장면이라 저작권은 방송사와 제작사에 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 유재석(유 부장)
+  - 박명수(박 차장)
+  - 정준하(정 과장)
+  - 정형돈(정 대리)
+  - 길(길 인턴)
+  - 하하(하 사원)
+  - 노홍철(노 사원)
+  - 김태호 PD
+  works:
+  - 무한도전
+  - 무한상사 야유회(2011)
+  - 뮤지컬 무한상사
+  - 더 오피스(패러디 대상)
+  situations:
+  - 직장
+  - 회사 콩트
+  - 상사와 부하
+  - 애드립
+  - 설정 붕괴
+  - 정리해고
+  - 야유회
+  see:
+  - 회사원
+  - 사무실
+  - 양복
+  topic:
+  - 예능
+  - 회사
+  - 코미디
+  from:
+  - 무한도전
+  - 무도
+  - 무한상사
+  find:
+  - 회사 콩트
+  - 직원 상황극
+  - 유 부장
+  - 부장님 콩트
+  - 사무실 개그
+  - 회사원 코미디
+  - 설정 붕괴 콩트
+  - 야유회 콩트
+variants:
+- text: 쓸대없이 열정적인 아부장과 퇴근 눈치 보는 신입들 무한상사 아니냐고
+  note: 디시 스트리머 갤러리 '이거 걍 그거 아니냐' 글 본문 — 방송 속 회사 상황극을 무한상사에 빗댐
+  src: https://gall.dcinside.com/mini/board/view/?id=charonuniversew&no=341913
+  text_en: A needlessly passionate boss and newbies afraid to leave on time — isn't this 무한상사 (Muhan Company)?
+  note_en: 'DC streamer gallery post: an office skit on stream compared to it'
+- text: 무한도전에 나오는 그 사람이 바로 나잖아
+  note: 설정을 스스로 붕괴시키는 대사
+  src: https://namu.wiki/w/%EB%AC%B4%ED%95%9C%EC%83%81%EC%82%AC
+  use: false
+- text: 내가 다른 건 다 받아줘도 이건 아니야!
+  note: 멤버가 무리수를 던질 때 현실로 돌아와 하는 말
+  src: https://namu.wiki/w/%EB%AC%B4%ED%95%9C%EC%83%81%EC%82%AC
+  use: false
+- text: 무한상사 보는거 같냐 ㅋㅋㅋㅋ
+  note: 야구팀 상황을 회사 콩트에 빗댄 글 제목(디시 야구 갤)
+  src: https://gall.dcinside.com/board/view/?id=skwyverns_new1&no=7447001
+  best: true
+  text_en: Feels like watching 무한상사 (the Muhan Company office skit), huh lol
+  note_en: DC Inside baseball board title; a team likened to the skit
+- text: 무한상사 아니고 리센느상사ㅋㅋ 더현대 팝업 기획하랬더니 예능 찍는 중
+  note: 아이돌이 회사원 상황극을 하는 쇼츠 제목
+  src: https://www.youtube.com/shorts/3H5bPp-iXjY
+  text_en: Not 무한상사 (Muhan Company) but RESCENE Company lol; told to plan a pop-up, they shoot a variety show
+  note_en: 'Shorts title: idols doing an office-worker skit'

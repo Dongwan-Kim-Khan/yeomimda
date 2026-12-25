@@ -1,0 +1,142 @@
+id: bernie-mittens
+name:
+  ko: 장갑 낀 버니 샌더스
+  en: Bernie Mittens
+aliases:
+- Bernie Sitting
+- Bernie Sanders Wearing Mittens Sitting in a Chair
+- Bernie in a Chair
+- Bernie Sanders in a Chair
+- 버니 샌더스 장갑
+kind: image
+origin:
+  region: global
+  source: 2021 미국 대통령 취임식 사진
+  year: 2021
+  who: 버니 샌더스
+  line: null
+  look: 털장갑 낀 노인이 의자에 다리 꼬고 팔짱 끼고 앉음
+  verified: checked
+  src: https://knowyourmeme.com/memes/bernie-sanders-wearing-mittens-sitting-in-a-chair
+  src2: null
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=4p5mvRDtOOg
+    start: '0:04.5'
+    end: '0:12.0'
+    note: Bernie Sanders(공식) — 공식 채널 1:35 영상(레이트 나이트 인터뷰 편집). 0:05~0:09에 취임식 장갑 낀 버니가 의자에 앉은 밈 사진 장면이 나옴.
+  - url: https://media.giphy.com/media/RltP5Wp1eKkuemOcLX/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Joe Biden Lol GIF by NowThis'
+  local: null
+template:
+  url: https://i.imgflip.com/4ulob7.jpg
+  page: https://imgflip.com/meme/293264467/Bernie-sitting
+  file: cache/_templates/bernie-mittens.jpg
+  size:
+  - 680
+  - 464
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: 2021 취임식 장갑 낀 버니 샌더스 원본 사진.
+meaning: 아무 데나 합성해 무심히 앉아 있음
+explain: 2021년 미국 대통령 취임식에서 털장갑을 끼고 의자에 팔짱 끼고 앉은 버니 샌더스 사진. 이 모습을 풍경이나 영상 어디에든 합성해 무심히 앉아 있게 만든다.
+meaning_en: Bernie Sanders in mittens, photoshopped anywhere, sitting there unbothered.
+emotion:
+- 무심
+- 웃김
+use_when:
+- 어디에나 끼어 있는 사람 합성
+- 풍경 사진 한구석에 무심하게 앉은 사람을 합성해 넣을 때
+- 회의 영상에 팔짱 끼고 지켜보는 사람을 합성할 때
+- 이삿짐 사이에 무심히 앉아 있는 모습을 합성할 때
+use_when_en:
+- Edits of someone showing up everywhere
+- When you edit a nonchalant seated figure into a corner of a landscape photo
+- When you composite someone watching a meeting with arms crossed
+- When you place a calm seated figure among moving boxes
+avoid:
+- 정치인(실존 인물)이 조롱거리가 되는 맥락의 합성
+- 정치 편 가르기 글자와 함께 쓰기
+- 옛날 밈인데 요즘 감성 장면에 섞기
+avoid_en:
+- Edits that make a real politician the butt of the joke
+- Using it with partisan political text
+- Mixing this old meme into trendy edits (only for a deliberate retro feel)
+swap:
+  keep:
+  - 앉은 자세
+  change:
+  - 배경
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 주인공 칸에 2초. 앉은 자세 사진을 컷 가장자리나 배경 위에 무심하게 얹는다. 소리 없음. 정치인이 나오지만 뜻은 무관하다는 점만 주의, 낡은 밈이라 사용 전 알린다.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 실존 정치인 얼굴이라 정치색이 묻을 수 있어요. 쓰지 않는 게 좋고, 쓴다면 정치 풍자로 오해받지 않게 무심하게 앉아 있는 상황에만 쓰세요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 버니 샌더스
+  - Brendan Smialowski(Getty 사진가)
+  works:
+  - 조 바이든 대통령 취임식(2021-01-20)
+  situations:
+  - 무심히 앉아 있음
+  - 실용적
+  - 추위
+  - 합성 밈
+  - 어디에나 끼어듦
+  - 투머치 없는 태도
+  see:
+  - 털장갑
+  - 노인
+  - 의자
+  - 팔짱
+  - 할아버지
+  topic:
+  - 정치
+  - 표정 짤
+  - 영어권 밈
+  find:
+  - 장갑 낀 할아버지
+  - 의자에 앉은 노인
+  - 다리 꼬고 앉은 할아버지
+  - 어디에나 합성된 짤
+  - 무심하게 앉아 있음
+  - 팔짱 끼고 앉은 노인
+variants:
+- text: '[유머] 버니 샌더스 흔들 흔들 짤~~ ㅎㅎ'
+  note: 네이버 블로그 글 제목. 앉아 있는 샌더스를 흔들리게 만든 움짤을 올린 글
+  src: https://m.blog.naver.com/14mm3/222217681828
+  best: true
+  text_en: '[Humor] Bernie Sanders wobbling GIF~~ haha'
+  note_en: Naver blog post title, with a wobbling seated-Sanders GIF
+- text: THIS COULD'VE BEEN AN EMAIL
+  note: imgflip 'Bernie sitting' 짤, 쓸데없는 회의
+  src: https://imgflip.com/i/4uof2d
+  note_en: 'imgflip ''Bernie sitting'' meme: a pointless meeting'
+- text: ME WATCHING MY KIDS DESTROY THE HOUSE I JUST CLEANED
+  note: imgflip 'Bernie sitting' 짤 (장갑 버니 앉은 사진)
+  src: https://imgflip.com/i/4up0ub
+  note_en: imgflip 'Bernie sitting' meme (mittens Bernie seated)
+- text: 'POV: You''ve Finished The Exam 1 Hour Early:'
+  note: imgflip 'Bernie sitting' 짤
+  src: https://imgflip.com/i/53njlm
+  note_en: imgflip 'Bernie sitting' meme

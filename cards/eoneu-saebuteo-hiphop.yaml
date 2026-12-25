@@ -1,0 +1,144 @@
+id: eoneu-saebuteo-hiphop
+name:
+  ko: 어느 새부터 힙합은 안 멋져
+  en: null
+aliases:
+- 어느 새부터 힙합은 안 멋져
+- 불협화음
+- 이찬혁 힙합 벌스
+- GD병이 사실이었다
+kind: line
+origin:
+  region: kr
+  source: Mudd the student '불협화음' — 쇼미더머니10 세미파이널 무대 (나무위키 '2021년 인터넷 밈' 분류)
+  year: 2021
+  who: 이찬혁(벌스)
+  line: null
+  look: 무대 영상 속 이찬혁 등장 장면 합성·가사 바꾸기 밈
+  verified: web
+  src: https://namu.wiki/w/%EB%B6%88%ED%98%91%ED%99%94%EC%9D%8C%28Mudd%20the%20student%29
+fetch:
+  query:
+  - 불협화음 Mudd the student 이찬혁 힙합은 안 멋져
+  urls:
+  - url: https://www.youtube.com/watch?v=n30-nDqriys
+    start: '2:55.0'
+    end: '3:03.0'
+    note: Mnet TV(공식) — 'SMTM10 풀버전/9회 불협화음(Feat. AKMU) - 머드 더 스튜던트 세미파이널'(297초). 자막이 거의 없어 2:57~3:00 근처로만 추정하고
+      소리는 확인하지 못함.
+  local: null
+meaning: 한때 멋지던 것이 식었다고 말하는 문구
+explain: 2021년 〈쇼미더머니10〉 무대의 '불협화음'에서 이찬혁이 맡은 부분이 화제가 되며 합성과 가사 바꾸기로 퍼졌다. 힙합 자리에 다른 낱말을 넣어 쓴다. 한때 열광하던 것이 시들해졌다고
+  느낄 때 쓴다.
+meaning_en: '''Since when did hip-hop stop being cool'' — swap in anything whose shine has worn off.'
+emotion:
+- 비꼼
+- 허세
+use_when:
+- 새벽까지 하던 게임을 켜 봤는데 친구 목록이 텅 비었을 때
+- 줄 서서 먹던 디저트 가게에 손님이 하나도 없을 때
+- 작년에 다 같이 맞춘 유행 신발을 신발장에서 발견했을 때
+- 야심 차게 산 필름 카메라에 먼지가 쌓여 있을 때
+use_when_en:
+- When you open your old favorite game and no friends are online
+- When the dessert shop you queued for is empty
+- When you find last year's trendy sneakers in the closet
+- When your film camera is gathering dust
+avoid:
+- 무대 영상·음원을 직접 가져와 쓰기(저작권)
+- 가사 전체를 옮겨 적기(가사 저작권)
+- '''어느 새부터 ○○은 안 멋져'' 틀을 깨기'
+avoid_en:
+- Taking the stage video or the song directly (copyright)
+- Copying out the full lyrics (lyric copyright)
+- Breaking the frame 'Since when did ○○ stop being cool'
+swap:
+  keep:
+  - '''어느 새부터 ○○은 안 멋져'' 틀'
+  change:
+  - ○○ 자리 낱말
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 유행이 식은 걸 말하는 컷에 한 줄로 올린다. ○○ 자리에 낱말만 바꾼다.
+  example:
+    situation: 요즘 내 플레이리스트
+    text: 어느 새부터 힙합은 안 멋져
+    situation_en: My playlist these days
+    text_en: Since when did hip-hop stop being cool
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 노래와 방송 무대 영상에 저작권이 있으니, 가사 전체는 옮기지 말고 문구 틀만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이찬혁(AKMU)
+  - Mudd the student
+  - GRAY(프로듀서)
+  - 쿤타
+  - 코드 쿤스트
+  - Basick
+  - GD
+  works:
+  - 쇼미더머니10
+  - 불협화음(Mudd the student, Feat. AKMU)
+  - '더플레이어: 연주로 즐기는 음악'
+  situations:
+  - 세태 비판
+  - 옛날이 좋았다
+  - 꼰대 느낌
+  - 유행 지남
+  - 멋 없음
+  - 힙합
+  - 재평가
+  see:
+  - 가수
+  - 무대
+  - 마이크
+  topic:
+  - 노래
+  - 예능
+  - 인터넷 문화
+  - 아이돌
+  from:
+  - 쇼미더머니
+  - 쇼미더머니10
+  - 쇼미
+  find:
+  - 힙합 가사 바꾸기
+  - 랩 벌스 합성
+  - 띄어쓰기 틀린 가사
+  - 무대 영상 합성
+  - 카톡 띄어쓰기 개그
+  - 랩 오디션 무대
+  - 멋 없어졌다는 가사
+  - 가사 놀리기
+variants:
+- text: 인정할게 요새 힙합은 안멋져
+  note: 디시 힙합 갤 글 제목 — 밈 문장을 자기 의견처럼 받아 씀
+  src: https://gall.dcinside.com/board/view/?id=hiphop_new1&no=4361645
+  best: true
+  text_en: I'll admit it, hip-hop isn't cool these days
+  note_en: DC hip-hop gallery title; the meme line as own opinion
+- text: 이찬혁 등장 파트를 합성하거나 가사를 바꾸는 영상
+  note: 유튜브에서 유행한 변형. 이찬혁 파트가 바뀌어 나올 때 머드의 짜증난 표정이 끼는 편집
+  src: https://namu.wiki/w/%EB%B6%88%ED%98%91%ED%99%94%EC%9D%8C%28Mudd%20the%20student%29
+  use: false
+- text: GD가 MAMA에서 MAMA를 디스한 것과 비슷하다는 'GD병이 사실이었다' / 'GD가 또 한번 엠넷을 디스했다'
+  note: 이 벌스의 다음 줄을 두고 퍼진 말
+  src: https://namu.wiki/w/%EB%B6%88%ED%98%91%ED%99%94%EC%9D%8C%28Mudd%20the%20student%29
+  use: false
+- text: '카카오톡 #검색으로 입력하면 ''어 느새 부터 힙 합은 안멋져''로 자동 띄어쓰기'
+  note: 카톡 자동 띄어쓰기 현상
+  src: https://namu.wiki/w/%EB%B6%88%ED%98%91%ED%99%94%EC%9D%8C%28Mudd%20the%20student%29
+  use: false

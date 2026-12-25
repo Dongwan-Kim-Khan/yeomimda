@@ -1,0 +1,117 @@
+id: young-forty
+name:
+  ko: 영포티 (Young-Forty)
+  en: Young-Forty
+aliases:
+- 영포티
+- 영피프티
+- 스윗영포티
+- 서윗영포티
+- 틀포티
+- 좌포티
+- 중포티
+- 여자 영포티
+kind: line
+origin:
+  region: kr
+  source: 김용섭 '라이프 트렌드 2016' (2015) → 2020년대 커뮤니티 멸칭·밈 재발굴
+  year: 2025
+  who: 마케팅 용어 → 2030 온라인 커뮤니티
+  line: 영포티
+  look: 텍스트 댓글·세대 풍자 자막. 주로 40~50대의 젊은 척·소프트 꼰대·패션/감성 차이를 비꼴 때 쓰임.
+  verified: web
+  src: https://namu.wiki/w/%EC%98%81%ED%8F%AC%ED%8B%B0
+  src2: https://sinjoeo.kr/dict/%EC%98%81%ED%8F%AC%ED%8B%B0
+fetch:
+  query:
+  - 영포티 뜻 유래
+  - 영포티 밈 2025 2026
+  urls: []
+  local: null
+meaning: 젊은 척하는 중년을 놀리는 세대 말
+explain: 2015년 무렵에는 젊게 사는 40대를 띄우는 마케팅 용어였다. 2025년 무렵부터 유행이나 패션을 어색하게 따라 하는 중년을 비꼬는 말로 뜻이 바뀌어 퍼졌다. 나이에 안 맞게 젊은 척하는
+  모습을 놀릴 때 쓴다.
+meaning_en: Once an ad phrase for stylish people in their forties; since 2025 it teases middle-aged people who try
+  too hard to look young
+emotion:
+- 조롱
+- 풍자
+- 어이없음
+- 세대 공감
+use_when:
+- 스무 살 후배 말투를 따라 했다가 나 스스로 민망할 때
+- 삼촌이 조카에게 요즘 유행하는 춤을 배워 뽐낼 때
+- 복학생이 새내기 유행어를 한 박자 늦게 꺼낼 때
+- 아빠가 최신 폰과 운동화를 맞추고 어떠냐고 물을 때
+use_when_en:
+- When you copy a freshman's slang and cringe at yourself
+- When your uncle shows off a trendy dance from your niece
+- When a returning student drops freshman slang too late
+- When Dad asks how his new phone and sneakers look
+avoid: []
+swap:
+  keep:
+  - '''영포티'' 3글자 호칭'
+  change:
+  - 패러디 대상(패션, 말투, 신조어 사용)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 최신 유행을 따라 하는 뒷모습을 보여 준 뒤, 정지 화면에 '영포티' 세 글자를 박는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2025'
+risk:
+  level: mid
+  note: 세대나 정치 성향을 묶어 깎아내리는 말로도 쓰여요. 실제 사람이나 특정 나이대를 겨냥하지 마세요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 왜 난 영포티 비쥬얼인데 영포티 패션 못하는데
+  note: 디시 마이너갤 글 제목, 외모는 영포티인데 비싼 옷은 못 산다며 자조
+  src: https://gall.dcinside.com/mini/board/view/?id=kyungpook&no=27166
+  best: true
+  text_en: Why do I have the 영포티 (young-forty) look but can't do young-forty fashion?
+  note_en: DC minor gallery title; has the look, can't afford the clothes
+- text: 영포티 (Young-Forty)
+  note: 기본형. 본래 2015년 마케팅 용어였으나 2025년 SNS·유튜브·뉴스에서 풍자·멸칭으로 재확산.
+  src: https://sinjoeo.kr/dict/%EC%98%81%ED%8F%AC%ED%8B%B0
+  use: false
+- text: 영피프티 (Young-Fifty)
+  note: '나무위키 개요: 2015년의 영포티가 10년 뒤 50대가 되며 함께 묶여 쓰이는 확장형.'
+  src: https://namu.wiki/w/%EC%98%81%ED%8F%AC%ED%8B%B0
+  use: false
+- text: 여자 영포티
+  note: 중년 여성을 비슷한 뜻으로 가리킬 때 앞에 '여자'를 붙인 변형
+  src: https://namu.wiki/w/%EC%98%81%ED%8F%AC%ED%8B%B0
+  use: false
+- text: 20대 여알바한테 호감느끼는게 영포티 다됬네
+  note: 디시 마이너갤 글 제목, 놀리던 자기가 영포티가 됐다며 자조
+  src: https://gall.dcinside.com/mgallery/board/view/?id=moshua911&no=62445
+  text_en: Feeling attracted to a part-timer in her 20s — I've become a full 영포티 (young-forty)
+  note_en: 'DC minor gallery title: mocking himself for becoming one'
+labels:
+  see:
+  - 아저씨
+  topic:
+  - 패션·외모
+  - 줄임말·신조어
+  - 인터넷 문화
+  find:
+  - 젊은 척하는 40대
+  - 세대 풍자
+  - 소프트 꼰대
+  - 젊게 사는 40대
+  - 중년 비꼬기
+  - 철없는 어른
+  - 40대 패션
+  - 젊은 척

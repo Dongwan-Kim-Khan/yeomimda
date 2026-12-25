@@ -1,0 +1,114 @@
+id: neukdae-geobugi
+name:
+  ko: 늑대 거북이
+  en: Snapping Turtle (Korean hip-hop diss meme)
+aliases:
+- 메세나폴리스 늑대거북이
+kind: sound
+origin:
+  region: kr
+  source: GGM Soulja & GGM Kimbo 〈OTL...〉 · 김상민그는감히전설이라고할수있다 〈Naughty Talk + VANCOUVER FLOW (Feat. GGM Kimbo, Rich
+    Iggy)〉(2026)
+  year: null
+  who: GGM Kimbo
+  line: 늑대거북이
+  look: 공식 리릭 비디오에서 늑대거북이를 빅나티 집 앞으로 옮긴다는 대목이 지나가는 화면
+  verified: checked
+  src: https://namu.wiki/w/%EB%8A%91%EB%8C%80%EA%B1%B0%EB%B6%81
+  src2: https://www.wikitree.co.kr/articles/1137869
+fetch:
+  query:
+  - 김감전 GGM Kimbo Rich Iggy 늑대거북이
+  - Naughty Talk VANCOUVER FLOW
+  urls:
+  - url: https://www.youtube.com/watch?v=qJzRsQ_6i6k
+    start: '2:55.8'
+    end: '3:01.0'
+    note: 공식 리릭 비디오에서 늑대거북이 구절이 나오는 구간
+  local: null
+meaning: 상대 집 앞에 늑대거북이를 둔다는 엉뚱한 디스 드립
+explain: 〈OTL...〉에서 스윙스 집 앞에 늑대거북이를 놓는다는 엉뚱한 가사로 처음 나왔고, 2026년 4월 빅나티 디스곡이 그 거북이를 빅나티 집 앞으로 옮긴다고 받으며 크게 퍼졌다. 뜬금없고
+  유치한 협박을 장난으로 던질 때 쓴다.
+meaning_en: A viral Korean hip-hop diss meme about absurdly leaving a snapping turtle in front of a rival rapper's
+  apartment door.
+emotion:
+- 황당
+- 웃김
+- 조롱
+- 드립
+use_when:
+- 친구에게 진지하게 따지려다 엉뚱하고 유치한 협박 농담으로 틀 때
+- 힙합 디스전이나 유쾌한 티격태격이 밈 놀이터가 됐을 때
+- 대학교 축제나 행사 공지문에 장난스러운 반입 금지 항목을 끼워 넣을 때
+- 거북이·파충류 사진이나 사물 이동 상황이 나와 드립을 얹을 때
+use_when_en:
+- When turning a mock argument with a friend into an absurdly silly threat
+- When a friendly hip-hop diss or rivalry turns into a meme festival
+- When slipping a joke item into a campus event prohibited-items list
+- When reacting to turtle clips or hauling something unexpectedly from place to place
+avoid:
+- 음원 그대로 수익형·광고·공모전 영상에 삽입
+- 실제 야생동물 학대나 무단 방류를 가볍게 다루는 맥락
+avoid_en:
+- Using the copyrighted track directly in ads, sponsored videos, or contests
+- Making light of real animal mistreatment or illegal invasive-species release
+swap:
+  keep:
+  - 거창한 분위기 뒤에 뜬금없이 튀어나오는 '늑대거북이' 소재
+  change:
+  - 거북이를 옮겨 놓을 대상이나 엉뚱한 반입 금지 물건
+edit:
+  layout: audio_only
+  sec: 5.0
+  audio: original
+  note: 진지한 디스·대치 분위기를 잡은 뒤 엉뚱한 반전 컷에 거북이 그림과 자막만 짧게 올린다.
+  example:
+    situation: 친구가 약속에 세 번 연속 늦어 놓고 장난으로 사과할 때
+    text: 오늘 밤 너네 집 앞에 늑대거북이 둔다
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-04
+risk:
+  level: high
+  note: 정식 발매된 힙합 음원이라 저작권은 권리자에게 있어요. 공개 영상에서는 말로만 패러디하는 편이 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김상민그는감히전설이라고할수있다
+  - GGM Kimbo
+  - GGM Soulja
+  - Rich Iggy
+  - 스윙스
+  - 빅나티
+  - 릴보이
+  works:
+  - OTL...
+  - Naughty Talk + VANCOUVER FLOW
+  situations:
+  - 힙합 디스전
+  - 엉뚱한 드립
+  - 축제 공지
+  - 황당한 위협
+  see:
+  - 리릭 비디오
+  - 가사 자막
+  - 붉은 배경
+  topic:
+  - 노래
+  - 말투·대사
+  from:
+  - 한국 힙합
+  find:
+  - 메세나폴리스 늑대거북
+  - 김감전 빅나티 디스곡
+  - 부산대 축제 늑대거북
+  - 스윙스 늑대거북이
+  - 릴보이 늑대거북이

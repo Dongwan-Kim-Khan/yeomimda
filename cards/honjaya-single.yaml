@@ -1,0 +1,108 @@
+id: honjaya-single
+name:
+  ko: 혼자야? 어, 아직 싱글이야
+  en: '"Alone?" "Yeah. Still single." (The Outlaws)'
+aliases:
+- 아직 싱글이야
+- 혼자야 싱글이야
+- 마동석 화장실 싱글
+- 범죄도시 혼자야
+- 혼자니?
+kind: scene
+origin:
+  region: kr
+  source: 범죄도시 (영화) 김포공항 화장실 장면
+  year: 2017
+  who: 마석도(마동석 분), 장첸(윤계상 분)
+  line: 혼자야? / 어. 아직 싱글이야.
+  look: 공항 화장실에서 장첸이 묻고 마석도가 능청스럽게 되받는, 두 사람을 번갈아 비추는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%9E%A5%EC%B2%B8
+  src2: https://blog.naver.com/elodiewinter/224515441567
+fetch:
+  query:
+  - 범죄도시 아직 싱글이야
+  urls:
+  - url: https://www.youtube.com/watch?v=ofTR3_DBfPU
+    start: '1:07.4'
+    end: '1:10.3'
+    note: tvN Joy — 공항 화장실에서 장첸이 '혼자야?' 묻고 마석도가 '아직 싱글이야'라고 답하는 장면
+  local: null
+meaning: '''혼자 왔냐''는 물음을 연애 얘기로 받아넘기는 능청'
+explain: 영화 〈범죄도시〉(2017)의 공항 화장실 장면에서 장첸이 "혼자야?"라고 묻자 형사 마석도가 "어. 아직 싱글이야."라고 답한다. 동행이 있느냐는 물음을 연애 상태 이야기처럼 받아넘긴
+  말이다. 질문을 일부러 딴 뜻으로 돌려 능청 떨 때 쓴다.
+meaning_en: A deadpan reply that answers "Are you alone?" as if it were a question about your love life.
+emotion:
+- 능청
+- 여유
+- 웃김
+use_when:
+- 학식 줄에서 친구가 "혼자 왔어?" 하고 물을 때
+- 모임에서 "애인 없어?" 하는 질문을 쿨하게 받아칠 때
+- 영화관 매표소에서 "혼자세요?" 하고 물어볼 때
+- 과 동기가 "너 아직 혼자야?" 하고 놀릴 때
+use_when_en:
+- When a friend asks "Are you here alone?" in the cafeteria line
+- When you brush off "Don't you have a partner?" with a cool shrug
+- When the ticket booth staff asks "Just one?"
+- When a classmate teases "Still on your own?"
+avoid:
+- 진짜 외로움을 털어놓는 진지한 고민 상담 영상
+- 광고·공모전에 원본 장면 그대로 쓰기
+avoid_en:
+- Videos where someone is seriously sharing real loneliness
+- Using the original movie scene as-is in ads or contests
+swap:
+  keep:
+  - 묻는 말에 딴 뜻으로 답하는 능청
+  change:
+  - 묻는 상황
+  - '''싱글'' 자리에 들어갈 말'
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: 3초 안쪽, 원래 소리 그대로. 질문 뒤에 한 박 쉬고 대답이 나오게 한다.
+  example:
+    situation: 학식 앞에서 친구가 "혼자야?" 하고 물었을 때
+    text: 어, 아직 싱글이야
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 마동석
+  - 윤계상
+  works:
+  - 범죄도시
+  situations:
+  - 능청
+  - 받아치기
+  - 혼자
+  - 연애
+  see:
+  - 공항 화장실
+  - 남자 두 명
+  - 거울 앞
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 범죄도시
+  find:
+  - 마동석 화장실 장면
+  - 혼자냐고 묻는 장면
+  - 아직 싱글이야
+  - 장첸 화장실 대사
+  - 범죄도시 화장실 대결

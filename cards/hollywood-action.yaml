@@ -1,0 +1,114 @@
+id: hollywood-action
+name:
+  ko: 헐리우드 액션
+  en: Hollywood Action (Apolo Ohno dive)
+aliases:
+- 할리우드 액션
+- 안톤 오노 헐리우드 액션
+- 오노 액션
+- 두 손 번쩍
+kind: scene
+origin:
+  region: kr
+  source: 2002 솔트레이크시티 동계올림픽 쇼트트랙 남자 1500m 결승
+  year: 2002
+  who: 아폴로 안톤 오노(미국 쇼트트랙 국가대표)
+  line: 헐리우드 액션
+  look: 김동성 뒤를 달리던 안톤 오노가 깜짝 놀란 듯 두 손을 번쩍 들어 올리며 반칙을 어필하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%ED%95%A0%EB%A6%AC%EC%9A%B0%EB%93%9C%20%EC%95%A1%EC%85%98
+  src2: https://www.youtube.com/watch?v=lxtZafQsUEA
+fetch:
+  query:
+  - 2002 솔트레이크 안톤 오노 김동성 할리우드 액션
+  - 안톤 오노 두 손
+  urls:
+  - url: https://www.youtube.com/watch?v=lxtZafQsUEA
+    start: '6:15.5'
+    end: '6:21.5'
+    note: SBS 뉴스 — 2002 솔트레이크 올림픽 남자 1500m에서 안톤 오노가 김동성 뒤에서 두 손을 번쩍 드는 장면
+  local: null
+meaning: 살짝 스친 것뿐인데 크게 당한 것처럼 과장하는 연기
+explain: 2002 솔트레이크시티 동계올림픽 쇼트트랙 남자 1500m 결승에서 미국의 아폴로 안톤 오노가 김동성 뒤에서 두 손을 번쩍 들며 반칙을 어필해 김동성이 실격당한 사건에서 널리 퍼진 말이다.
+  이후 스포츠뿐 아니라 일상에서 별것 아닌 일에 억울한 척 오버할 때 쓴다.
+meaning_en: Korean slang popularized after American skater Apolo Ohno dramatically threw his hands up behind Kim
+  Dong-sung in the 2002 Olympics; used for faking or exaggerating an injury or foul.
+emotion:
+- 억울함
+- 황당
+- 분노
+- 웃김
+use_when:
+- 동생이 어깨만 살짝 쳤는데 크게 다친 척 누워 있을 때
+- 게임에서 살짝 빗맞았는데 반칙이라고 우길 때
+- 친구와 장난치다가 실수한 척 과장되게 쓰러질 때
+- 스포츠 경기에서 선수가 스치자마자 크게 구르는 장면을 봤을 때
+use_when_en:
+- When a younger sibling barely gets brushed and acts badly hurt
+- When someone claims foul after barely losing a fair game play
+- When you dramatically flop to the ground during a joke with friends
+- When an athlete dives and rolls after minimal contact
+avoid:
+- 실제 부상이나 사고로 쓰러진 사람을 조롱하는 영상
+- 특정 국적이나 인종을 비하하는 댓글·편집
+avoid_en:
+- Mocking someone who is genuinely injured
+- Edits or comments attacking a nationality or race
+swap:
+  keep:
+  - 두 손을 번쩍 드는 과장된 몸짓
+  - 과장된 억울함 표정
+  change:
+  - 과장하는 상황
+  - 상대방 반응
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 두 손을 올리는 찰나를 느리게 재생하고 '오스카상 감' 같은 짧은 자막을 얹는다.
+  example:
+    situation: 친구가 어깨 톡 건드렸을 뿐인데 쓰러지며 엄살 피울 때
+    text: 지금 헐리우드 액션 들어갔죠
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2002
+risk:
+  level: high
+  note: 올림픽 중계 화면은 저작권이 있어 두 손을 드는 동작만 직접 따라 하는 게 안전해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 아폴로 안톤 오노
+  - 김동성
+  works:
+  - 2002 솔트레이크시티 동계올림픽
+  situations:
+  - 과장
+  - 연기
+  - 반칙
+  - 억울함
+  - 스포츠 경기
+  see:
+  - 빙판
+  - 두 손 번쩍
+  - 노란 헬멧
+  - 쇼트트랙
+  topic:
+  - 스포츠
+  - 말투·대사
+  from:
+  - 2002 솔트레이크시티 동계올림픽
+  find:
+  - 안톤 오노 두 손 드는 짤
+  - 김동성 실격 장면
+  - 솔트레이크 쇼트트랙 오노
+  - 다이빙 반칙 유도
+  - 할리우드 액션 뜻

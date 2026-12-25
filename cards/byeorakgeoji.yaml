@@ -1,0 +1,104 @@
+id: byeorakgeoji
+name:
+  ko: 벼락거지
+  en: Sudden relative poor (Byeorakgeoji)
+aliases:
+- 벼락빚거지
+kind: line
+origin:
+  region: kr
+  source: 부동산 커뮤니티·경제 언론
+  year: 2020
+  who: null
+  line: 벼락거지
+  look: 집값·주가 그래프를 보며 허탈해할 때 쓰는 네 글자
+  verified: web
+  src: https://news.einfomax.co.kr/news/articleView.html?idxno=4121466
+  src2: https://www.mk.co.kr/news/realestate/9619755
+fetch:
+  query:
+  - 벼락거지
+  urls: []
+  local: null
+meaning: 자산 폭등으로 상대적으로 가난해진 무주택자 자조
+explain: '''벼락부자''를 뒤집어 만든 말이다. 내 월급은 그대로인데 집값이나 주식이 갑자기 올라 상대적으로 가난해진 느낌을 가리킨다. 2020년 11월 매일경제, 12월 연합인포맥스 시사용어에
+  실렸다. 오르는 자산을 구경만 한 처지를 스스로 웃을 때 쓴다.'
+meaning_en: A spin on 'sudden billionaire,' coined during Korea's 2020 asset surge to describe feeling suddenly
+  poor after missing out on soaring housing and stock prices.
+emotion:
+- 박탈감
+- 자조
+- 허탈함
+use_when:
+- 몇 달 전 고민하다 안 산 동네 아파트 가격이 크게 뛰었을 때
+- 적금만 꼬박꼬박 들었는데 주변 친구들이 수익 인증을 올릴 때
+- 관심 종목이 내가 판 다음 날부터 연달아 오를 때
+- 청약 가점 계산기를 돌려 보고 현실 벽을 느낄 때
+use_when_en:
+- When an apartment neighborhood you skipped jumps sharply in price
+- When friends post stock gains while you only kept savings accounts
+- When a stock rallies every day right after you sell it
+- When a housing lottery score calculator crushes your hopes
+avoid:
+- 실제로 생계 어려움을 겪는 취약계층을 놀리는 농담
+- 불안 심리를 자극해 무리한 투자를 권하는 홍보
+avoid_en:
+- Jokes punching down at people in real poverty
+- Fear-mongering promotions pushing reckless investments
+swap:
+  keep:
+  - 상대적 박탈감에 대한 자조
+  change:
+  - 놓쳐서 아까운 자산이나 기회
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 치솟는 그래프를 보여 준 뒤 빈 지갑 자막을 대비시켜 웃픈 느낌을 살린다.
+  example:
+    situation: 작년에 망설이다 넘긴 주식 차트를 다시 열어 봤을 때
+    text: 축 벼락거지 등극
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2020-11
+risk:
+  level: low
+  note: 자조적 유행어이지만 실제 빈곤이나 특정 계층을 비하하는 말투는 피하는 게 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 부동산
+  - 주식
+  - 박탈감
+  - 상실감
+  see:
+  - 자막
+  - 그래프
+  - 네 글자
+  topic:
+  - 줄임말·신조어
+  - 경제·주식
+  - 돈
+  from:
+  - 부동산 커뮤니티
+  find:
+  - 벼락부자 반대 신조어
+  - 집값 올라서 상대적으로 가난
+  - 포모 부동산 용어 네 글자
+  - 월급 그대로인데 나만 가난해짐
+variants:
+- text: 벼락빚거지
+  note: 거꾸로 무리하게 빚내서 산 사람을 비꼬는 말
+  src: https://namu.wiki/w/%EB%B2%BC%EB%9D%BD%EA%B1%B0%EC%A7%80
+  text_en: Byeorak-bit-geoji (sudden debt beggar)
+  note_en: A counter-jab at people who borrowed too much to buy

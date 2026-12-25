@@ -1,0 +1,107 @@
+id: kevin-christmas
+name:
+  ko: 크리스마스는 케빈과 함께
+  en: Christmas with Kevin (Home Alone)
+aliases:
+- 케빈과 함께
+kind: scene
+origin:
+  region: global
+  source: 영화 〈나 홀로 집에〉 시리즈
+  year: 1990
+  who: 케빈(맥컬리 컬킨 분)
+  line: 크리스마스는 케빈과 함께
+  look: 집에 혼자 남은 아이 케빈이 도둑들에게 맞서는 영화 장면
+  verified: checked
+  src: https://news.nate.com/view/20261224n00435
+  src2: https://news.nate.com/view/20261225n00361
+fetch:
+  query:
+  - 나 홀로 집에 케빈 크리스마스
+  - Home Alone Merry Christmas ya filthy animal
+  urls:
+  - url: https://www.youtube.com/watch?v=_qu4ZBCU6Fc
+    start: '0:53.2'
+    end: '0:57.8'
+    note: Movieclips — 케빈이 욕실 거울 앞에서 두 볼에 손을 대고 비명을 지르는 장면
+  local: null
+meaning: 크리스마스엔 올해도 〈나 홀로 집에〉
+explain: 해마다 성탄절이면 영화 〈나 홀로 집에〉를 다시 보는 데서 나온 말이다. 빈집에 혼자 남은 여덟 살 케빈이 도둑에 맞서는 이야기다. 약속 없이 집에서 크리스마스를 보낸다고 할 때 쓴다.
+meaning_en: Said when spending Christmas at home rewatching Home Alone, a yearly holiday habit.
+emotion:
+- 포근함
+- 자조
+- 추억
+use_when:
+- 크리스마스이브에 약속이 없어 TV 편성표를 찾아볼 때
+- 이불 속에서 귤 까먹으며 성탄절을 보낼 때
+- 가족이 다 외출하고 집에 혼자 남았을 때
+- 친구가 25일에 뭐 하냐고 물었는데 할 말이 없을 때
+- 기말 끝나고 올해 크리스마스는 집콕하기로 정했을 때
+use_when_en:
+- When you have no Christmas Eve plans and check the TV listings
+- When you spend Christmas under a blanket peeling tangerines
+- When your family goes out and you have the house to yourself
+- When a friend asks about the 25th and you have nothing to report
+- When finals end and you decide to stay in for Christmas
+avoid:
+- 광고·공모전에 영화 장면 그대로 쓰기
+- 약속 없는 친구를 콕 집어 놀리기
+avoid_en:
+- Using the film clips in ads or contests
+- Mocking a friend for having no plans
+swap:
+  keep:
+  - '''케빈과 함께'''
+  change:
+  - 함께 보내는 대상
+edit:
+  layout: hero
+  sec: 4.5
+  audio: original
+  note: 1~2초 컷. 트리나 TV 화면 뒤에 자막으로 붙이면 장면 없이도 통한다.
+  example:
+    situation: 크리스마스이브, 약속 없이 귤 한 봉지를 뜯었을 때
+    text: 올해도 크리스마스는 케빈과 함께
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 맥컬리 컬킨
+  works:
+  - 나 홀로 집에
+  - 나 홀로 집에 2
+  situations:
+  - 크리스마스
+  - 연말
+  - 집콕
+  - 솔로
+  see:
+  - 아이
+  - 집
+  - 크리스마스 트리
+  topic:
+  - 영화
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 나 홀로 집에
+  find:
+  - 크리스마스에 보는 영화
+  - 올해도 케빈
+  - 집에 혼자 남은 아이 영화
+  - 나 홀로 집에 크리스마스

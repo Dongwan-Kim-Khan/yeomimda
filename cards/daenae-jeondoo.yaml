@@ -1,0 +1,119 @@
+id: daenae-jeondoo
+name:
+  ko: 대뇌의 전두엽
+  en: Frontal lobe of the cerebrum (Blue Tower)
+aliases:
+- 대뇌의 전두엽까지
+- 대뇌의 전두엽을 다칠 수 있으니까
+kind: scene
+origin:
+  source: tvN 푸른거탑 제로
+  year: 2013
+  who: 최종훈
+  line: 떨어지면 대뇌의 전두엽을 다칠 수 있으니까… 대뇌의 전두엽, 아주 중요한 부위지.
+  look: 군복을 입은 최종훈이 그럴싸한 의학 용어를 동원해 진지하게 겁을 주거나 꾀병을 정당화하는 표정·대사 컷.
+  verified: checked
+  src: https://namu.wiki/w/%ED%91%B8%EB%A5%B8%EA%B1%B0%ED%83%91
+  src2: https://www.chosun.com/site/data/html_dir/2013/01/11/2013011101429.html
+fetch:
+  query:
+  - 푸른거탑 대뇌의 전두엽
+  - Blue Tower frontal lobe
+  urls:
+  - url: https://www.youtube.com/watch?v=TVh2oLvOTBc
+    start: '1:47.1'
+    end: '1:58.5'
+    note: tvN Joy 공식 클립 "떨어지면 대뇌의 전두엽을 다칠 수 있으니까 / 대뇌의 전두엽 아주 중요한 부위지".
+  local: null
+meaning: 별것 아닌 일을 의학 용어로 거창하게 부풀리는 말투
+explain: tvN 〈푸른거탑〉에서 최종훈이 자주 쓰던 말로, 7화 '꾀병의 추억'에서 처음 나왔다. 작은 위험이나 핑계를 뇌를 다칠 큰일처럼 진지하게 부풀리는 게 웃음 포인트다. 하기 싫은 일을
+  그럴듯하게 빼려고 할 때 쓴다.
+meaning_en: A mock-medical way of blowing a trivial thing up into a serious threat to your frontal lobe.
+emotion:
+- 과장
+- 능청
+- 웃김
+use_when:
+- 이불 밖으로 나가면 머리가 언다며 1교시를 빠지려 할 때
+- 설거지를 하면 손 신경이 상한다며 룸메이트에게 떠넘길 때
+- 회식에서 한 잔 더 권하자 뇌 건강을 들먹이며 버틸 때
+- 머리에 지우개를 맞은 친구가 뇌를 다쳤다며 드러누울 때
+use_when_en:
+- When you try to skip a 9 a.m. class because the cold might freeze your head
+- When you dump the dishes on your roommate to protect your hand nerves
+- When you cite brain health to refuse one more drink at a work dinner
+- When a friend hit by an eraser lies down claiming brain damage
+avoid:
+- 실제 뇌질환·부상 환자 앞에서 농담
+avoid_en:
+- Joking in front of people with real brain disease or injury
+swap:
+  keep:
+  - 진지한 톤
+  - '"대뇌의 전두엽"이라는 과장된 전문 용어'
+  change:
+  - 다치거나 자극받는 상황
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 진지하게 핑계를 대는 컷에서 '대뇌의 전두엽'만 굵은 자막으로 띄우고 손가락으로 이마를 짚는다.
+  example:
+    situation: 밤샘 과제 2시간 하고 현타 왔을 때
+    text: 피로가 대뇌의 전두엽까지 전해진다…
+    situation_en: Burnout 2 hours into an all-nighter assignment
+    text_en: The fatigue reaches the frontal lobe of my cerebrum…
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: tvN Joy 공식 클립이라 영상을 그대로 쓰면 저작권 문제가 생겨요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 최종훈
+  works:
+  - 푸른거탑
+  - 푸른거탑 제로
+  situations:
+  - 꾀병
+  - 핑계
+  - 과장
+  - 웃김
+  - 군대
+  see:
+  - 군복
+  - 군인
+  topic:
+  - 군대
+  - 말투·대사
+  - 예능
+  - 건강·운동
+  from:
+  - 푸른거탑
+  - 푸른거탑 제로
+  find:
+  - 의학 용어로 겁주기
+  - 꾀병 핑계
+  - 군인 진지한 설명
+  - 전두엽 다친다
+  - 그럴싸한 거짓말
+  - 군대 꾀병
+  - 엄청 심각한 척
+  - 의사인 척 말하기
+variants:
+- text: 대뇌의 전두엽까지 전해지는군
+  note: '디시 만화갤 글 제목: 광고 대사를 바꿔 씀'
+  src: https://gall.dcinside.com/board/view/?id=comic_new6&no=7568465
+  best: true
+  text_en: It reaches all the way to the frontal lobe of my cerebrum
+  note_en: 'DC comics gallery post title: a reworded ad line'

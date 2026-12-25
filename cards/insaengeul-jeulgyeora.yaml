@@ -1,0 +1,119 @@
+id: insaengeul-jeulgyeora
+name:
+  ko: 아버지는 말하셨지, 인생을 즐겨라
+  en: Father said, enjoy life
+aliases:
+- 아버지는 말하셨지
+- 현대카드 W송
+- W송
+kind: sound
+origin:
+  region: kr
+  source: 현대카드W 광고 CM송 (W송)
+  year: 2005
+  who: 방대식(노래)
+  line: 아버지는 말하셨지, 인생을 즐겨라
+  look: 경쾌한 폴카 리듬에 맞춰 '아버지는 말하셨지, 인생을 즐겨라'가 흐르는 2005년 카드 광고
+  verified: checked
+  src: https://www.donga.com/news/amp/all/20051001/8233757/1
+  src2: https://www.hani.co.kr/arti/economy/marketing/77092.html
+fetch:
+  query:
+  - 현대카드 W송 아버지는 말하셨지 인생을 즐겨라
+  urls:
+  - url: https://www.youtube.com/watch?v=MXbwF15fJzs
+    start: '0:01.1'
+    end: '0:05.1'
+    note: 2005년 현대카드W '아버지는 말하셨지' 편 첫 소절
+  local: null
+meaning: 그냥 즐기자며 지름이나 휴식을 합리화하는 말
+explain: 2005년 현대카드W 광고에 나온 'W송'의 첫 구절이다. 경쾌한 폴카 리듬에 엄숙한 아버지가 즐기며 살라고 한다는 역설로 큰 인기를 끌었다. 계획에 없던 소비나 휴식을 합리화하거나 텅
+  빈 지갑을 웃어넘길 때 쓴다.
+meaning_en: 'A cheerful excuse for splurging or taking a break: just enjoy life.'
+emotion:
+- 흥
+- 해방감
+- 자조
+use_when:
+- 월급날 퇴근길에 계획에 없던 큰 지름을 합리화할 때
+- 시험 끝나고 알바까지 미루며 하루 종일 놀기로 마음먹었을 때
+- 카드 청구서를 보고 허탈하게 웃을 때
+- 열심히 살라는 잔소리에 맞서 오늘 하루만 쉬자고 다짐할 때
+use_when_en:
+- When rationalizing an unplanned payday splurge on the way home
+- When deciding to ditch work shifts for a full day of fun right after exams
+- When laughing helplessly at your credit card statement
+- When pushing back against hustle-culture lectures with a rest day
+avoid:
+- 실제 빚이나 금융 피해로 힘든 사람을 가볍게 놀리기
+- 원본 W송 음원을 허가 없이 수익화 영상에 통째로 쓰기
+avoid_en:
+- Mocking someone facing real debt or financial distress
+- Dropping the full original W Song audio into monetized videos without licensing
+swap:
+  keep:
+  - 아버지는 말하셨지라는 도입
+  - 경쾌한 폴카 리듬
+  change:
+  - 인생을 즐겨라 자리에 넣는 상황별 말
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 결제 완료 화면이나 영수증이 뜰 때 경쾌한 반전 배경음처럼 깔아 주면 대비가 살아난다.
+  example:
+    situation: 적금 넣으려다 여행 비행기 표를 결제해 버렸을 때
+    text: 아버지는 말하셨지, 인생을 즐겨라
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 광고 음악이라 원곡을 영상에 깔면 저작권에 걸릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 방대식
+  works:
+  - 현대카드W
+  situations:
+  - 소비
+  - 휴식
+  - 카드값
+  - 합리화
+  see:
+  - 카드 광고
+  - 신나는 분위기
+  - CM송
+  topic:
+  - 광고
+  - 노래
+  - 돈
+  - 말투·대사
+  from:
+  - 현대카드W
+  find:
+  - 현대카드 옛날 노래
+  - 방대식 CM송
+  - 아버지는 말하셨지 1시간
+  - 카드 쓰고 즐기는 노래
+  - 2005년 카드 광고
+variants:
+- text: 아버지는 망하셨지~ 인생을 즐기다~
+  note: 한겨레 기사에 실린 누리꾼 패러디 제목
+  src: https://www.hani.co.kr/arti/economy/marketing/77092.html
+  text_en: Father went broke~ from enjoying life~
+  note_en: Netizen parody quoted in a 2005 Hankyoreh article
+- text: 아버지는 카드 쓰다 망하셨지
+  note: 한겨레 기사 본문에 소개된 패러디 문구
+  src: https://www.hani.co.kr/arti/economy/marketing/77092.html
+  text_en: Father went broke swiping his card
+  note_en: Parody phrase cited in the Hankyoreh article

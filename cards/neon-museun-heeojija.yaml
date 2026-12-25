@@ -1,0 +1,148 @@
+id: neon-museun-heeojija
+name:
+  ko: 넌 무슨 헤어지자는 말을
+  en: Why would you say breakup at a time like this
+aliases:
+- 헤어지자는 말을 짤
+- 칸타 밈
+- 헤어지자는 말을
+- 넌 왜 하필 그런 얘기를 하니
+kind: image
+origin:
+  region: kr
+  source: 개그콘서트 '생활의 발견' 대사 + 일본 유튜브 미즈타마리 본드 영상 속 사진(칸타)
+  year: 2020
+  who: 칸타 (미즈타마리 본드 영상 속 인물)
+  line: 넌 무슨 헤어지자는 말을 …
+  look: 인물 한 컷 사진 위에 '넌 무슨 헤어지자는 말을 ○○에서/○○할 때 하니' 식 자막. 이후 문구 없는 합성으로도 쓰임
+  verified: web
+  src: https://namu.wiki/w/%EB%84%8C%20%EB%AC%B4%EC%8A%A8%20%ED%97%A4%EC%96%B4%EC%A7%80%EC%9E%90%EB%8A%94%20%EB%A7%90%EC%9D%84
+fetch:
+  query:
+  - 넌 무슨 헤어지자는 말을 짤
+  - 헤어지자는 말을 칸타
+  urls:
+  - url: https://www.youtube.com/watch?v=B0wUNqespvE
+    start: '1:08.0'
+    end: '1:25.0'
+    note: 水溜りボンド(미즈타마리 본드 공식 채널) — '本気でチャーハン作るドッキリ'(6분 6초, 2019-01-19). 나무위키가 '밈 사진 출처'로 링크한 영상으로, 1:08~1:25쯤 칸타가
+      고개를 기울이고 지친 표정으로 카메라에 말하는 장면이 나옴.
+  local: null
+template:
+  url: https://i.ytimg.com/vi/B0wUNqespvE/maxresdefault.jpg
+  page: https://www.youtube.com/watch?v=B0wUNqespvE
+  file: cache/_templates/neon-museun-heeojija.jpg
+  size:
+  - 1280
+  - 720
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: 미즈타마리 본드 칸타 대형 볶음밥 원본 영상 고화질 스틸(1280x720, 글자 없는 빈 틀)
+meaning: 타이밍 안 맞는 말에 어이없어하는 반응 짤
+explain: 〈개그콘서트〉 '생활의 발견' 대사에 일본 유튜브 영상 속 인물 사진을 붙인 반응 짤. 엉뚱한 때에 엉뚱한 말을 한 상대에게 어이없어할 때 쓴다.
+meaning_en: '''Why would you say breakup now?'' — reaction to someone saying something at the worst timing.'
+emotion:
+- 어이없음
+- 황당
+use_when:
+- 상대가 엉뚱한 때에 엉뚱한 말을 했을 때 리액션 컷
+- 친구가 발표 직전에 갑자기 진지한 고민을 털어놓을 때
+- 밥 먹는 중에 입맛 떨어지는 얘기를 꺼낼 때
+- 롤러코스터 타는 중에 중요한 얘기를 시작할 때
+use_when_en:
+- Reacting when someone says something off at the wrong time
+- When a friend suddenly shares a heavy worry right before a presentation
+- When someone brings up something appetite-killing mid-meal
+- When someone starts an important talk in the middle of a roller coaster
+avoid:
+- 실존 인물 사진을 허락 없이 합성에 쓰기
+- 진짜 이별 장면에 쓰기
+- '''~할 때 하니'' 문형을 깨기'
+avoid_en:
+- Using a real person's photo in edits without permission
+- Using it on a real breakup scene
+- Breaking the 'why would you say ~ at a time like this' pattern
+swap:
+  keep:
+  - 표정이 담긴 사진
+  - '''~할 때 하니'' 문형'
+  change:
+  - ○○ 자리 상황
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2.0초, 무음. 엉뚱한 타이밍의 컷에 인물 한 컷을 붙이고 '○○할 때' 자리만 바꾼 자막을 얹는다.
+  example:
+    situation: 시험 전날 놀자는 친구
+    text: 넌 무슨 놀자는 말을…
+    situation_en: A friend who wants to hang out the night before an exam
+    text_en: Why would you say 'let's hang out' now…
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 실제 인물(칸타)의 사진이라 얼굴을 합성하면 초상 문제가 생길 수 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 칸타(미즈타마리 본드 영상 속 인물)
+  works:
+  - 개그콘서트 생활의 발견
+  - 일본 유튜브 채널 미즈타마리 본드(水溜りボンド)
+  situations:
+  - 타이밍 안 맞는 말
+  - 어이없음
+  - 반응 짤
+  - 합성 짤
+  - 이별 드립
+  - 해외 합성 밈
+  see:
+  - 남자
+  - 사진
+  topic:
+  - 코미디
+  - 연애
+  from:
+  - 개그콘서트
+  - 생활의 발견
+  find:
+  - 어이없어하는 사람
+  - 타이밍 안 맞음
+  - 엉뚱한 말에 반응
+  - 헤어지자는 말
+  - 자막 붙이는 사진
+  - 일본 유튜버 사진
+  - 황당한 상황
+  - 분위기 파악 못함
+variants:
+- text: 넌 무슨 헤어지자는 말을 떡볶이 먹을 때 하니
+  note: 음식 쇼츠 제목
+  src: https://www.youtube.com/shorts/5KrjgGwaDDw
+  best: true
+  text_en: Why would you say 'let's break up' while we're eating tteokbokki?
+  note_en: Food Shorts title
+- text: 넌 왜 하필 그런 얘기를 ...에서/...할 때 하니
+  note: 생활의 발견 코너에서 헤어지자는 말을 받아치는 대사 형식
+  src: https://namu.wiki/w/%EB%84%8C%20%EB%AC%B4%EC%8A%A8%20%ED%97%A4%EC%96%B4%EC%A7%80%EC%9E%90%EB%8A%94%20%EB%A7%90%EC%9D%84
+  use: false
+- text: 넌 무슨 헤어지자는 말을 워터파크 와서 하니
+  note: 워터파크 영상 제목에 장소만 바꿔 씀
+  src: https://www.youtube.com/shorts/r1PSvN2ARh8
+  text_en: Why would you say let's break up at a water park
+  note_en: Water park video title; only the place changed
+- text: '[TWS] 넌 무슨 헤어지자는 말을 나 라방 할 때 하니?'
+  note: 아이돌 라이브 방송 클립 제목
+  src: https://www.youtube.com/shorts/5UWoziv1z8g
+  text_en: '[TWS] Why would you bring up breaking up while I''m on a livestream?'
+  note_en: Idol livestream clip title

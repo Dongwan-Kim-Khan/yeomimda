@@ -1,0 +1,127 @@
+id: young-handae-mz
+name:
+  ko: Young한데? 완전 MZ인데요?
+  en: null
+aliases:
+- Young한데
+- 완전 MZ인데요
+kind: line
+origin:
+  region: kr
+  source: MBN 아바타싱어 2화 판정단 립제이 발언
+  year: 2022
+  who: 립제이
+  line: Young한데? 완전 MZ인데요?
+  look: 방송 캡처·자막 형태로 많이 돎(아바타 싱어 '클라우디' 등장 장면)
+  verified: web
+  src: https://namu.wiki/w/Young%ED%95%9C%EB%8D%B0%3F%20%EC%99%84%EC%A0%84%20MZ%EC%9D%B8%EB%8D%B0%EC%9A%94%3F
+fetch:
+  query:
+  - 아바타싱어 립제이 Young한데 완전 MZ인데요
+  urls:
+  - url: https://www.youtube.com/watch?v=lBPXDN4voJE
+    start: '0:11.5'
+    end: '0:17.0'
+    note: '''영한데요? 완전 MZ''(18초). 아바타싱어 장면 편집 클립이며 제목으로만 확인함. 방송사 공식 원본은 못 찾음.'
+  local: null
+meaning: 기성세대·방송이 억지로 쓰는 MZ 유행어를 비꼬는 말
+explain: MBN 〈아바타싱어〉 2화 판정단 립제이가 한 'Young한데? 완전 MZ인데요?'. 기성세대나 방송이 억지로 쓰는 MZ 유행어를 비꼴 때 쓴다.
+meaning_en: '''So young! Totally MZ!'' — mocking older people and TV forcing Gen MZ slang.'
+emotion:
+- 비꼼
+- 민망함
+use_when:
+- 어른들이 억지로 젊은 말투 쓰는 상황을 놀리는 자막
+- 회사·방송의 MZ 마케팅 비꼴 때
+- 임원이 회의에서 억지로 요즘 말투를 쓸 때
+- 학교 홍보물이 억지로 유행어를 넣어 어색할 때
+- 광고 문구가 젊은 척하려 애써서 민망할 때
+use_when_en:
+- Teasing adults forcing a young way of talking
+- Mocking companies' or TV's MZ marketing
+- When an executive forces trendy slang in a meeting
+- When school promo material awkwardly forces slang
+- When an ad desperately tries to sound young
+avoid:
+- 진짜 젊은 세대를 비하하는 용도로 쓰기
+- 방송 원본 영상을 가져오기
+- 문장을 바꿔 쓰기(원 문장 그대로)
+avoid_en:
+- Using it to put down actual young people
+- Bringing in the original broadcast video
+- Rewording it (keep the original sentence)
+swap:
+  keep:
+  - '''Young한데? 완전 MZ인데요?'' 문장 그대로'
+  - 억지 신조어 느낌
+  change:
+  - MZ 자리에 다른 유행어
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 어른이 억지로 젊은 말을 쓰는 컷에 자막 한 줄로 올린다.
+  example:
+    situation: 어른이 '킹받네' 쓸 때
+    text: Young한데? 완전 MZ인데요?
+    situation_en: When a grown-up says '킹받네'
+    text_en: So young! Totally MZ, aren't you?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 방송 원본 영상은 MBN 저작물이에요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 립제이
+  - 클라우디(아바타 싱어 참가자)
+  works:
+  - 아바타싱어(MBN)
+  - 피식쇼
+  - 체인소 맨 1화 하이라이트(애니맥스 플러스 유튜브 제목으로 사용)
+  situations:
+  - 억지 유행어
+  - MZ 비꼼
+  - 꼰대 방송
+  - 어색한 대본
+  - 언론 밈 몰이
+  - 세대 지칭
+  see:
+  - 가수
+  - 무대
+  topic:
+  - 예능
+  - 줄임말·신조어
+  - 말투·대사
+  from:
+  - 아바타싱어
+  - 피식쇼
+  find:
+  - 억지 MZ 말투
+  - 기성세대 유행어
+  - MZ인데요
+  - 젊은 척 방송
+  - 방송 유행어 비꼼
+  - MZ 세대 말투
+  - 어색한 유행어
+  - Young한데
+variants:
+- text: '[Trend A Word #167] 휴일 끝나고 삭신이 쑤시는 나 Young한데? 완전 MZ인데요?'
+  note: 2022-10 트렌드 뉴스레터 글 제목(자조)
+  src: https://maily.so/trendaword/posts/e9o04klqr8w
+  best: true
+  text_en: '[Trend A Word #167] Me, aching all over after the holidays — Young한데? 완전 MZ인데요? (So young! Totally MZ!)'
+  note_en: Trend newsletter post title (2022-10), self-mocking
+- text: 체인소 맨 1화 하이라이트 제목에 사용
+  note: 애니맥스 플러스 공식 유튜브 채널 영상 제목으로 쓰임(문장 변형은 아님)
+  src: https://namu.wiki/w/Young%ED%95%9C%EB%8D%B0%3F%20%EC%99%84%EC%A0%84%20MZ%EC%9D%B8%EB%8D%B0%EC%9A%94%3F
+  use: false

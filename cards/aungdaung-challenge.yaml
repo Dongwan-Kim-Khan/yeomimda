@@ -1,0 +1,129 @@
+id: aungdaung-challenge
+name:
+  ko: 아웅다웅 챌린지
+  en: null
+aliases:
+- Yyeon 아웅다웅 챌린지
+- 아웅다웅 안무
+- 황세훈 아웅다웅
+- Yyeon 아웅다웅
+kind: format
+origin:
+  region: kr
+  source: 황세훈 안무 — Yyeon 〈아웅다웅〉 하이라이트 챌린지 (2026-01-07 음반 발매 후 시작)
+  year: 2026
+  who: 황세훈(안무가)
+  line: null
+  look: Yyeon 〈아웅다웅〉 하이라이트에 맞춘 2인 안무. 아이돌 다수(ALPHA DRIVE ONE, BOYNEXTDOOR, ILLIT, IVE, NCT, TWICE 등) 참여
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%84%EC%9B%85%EB%8B%A4%EC%9B%85%20%EC%B1%8C%EB%A6%B0%EC%A7%80
+fetch:
+  query:
+  - 아웅다웅 챌린지 Yyeon
+  - 황세훈 아웅다웅
+  urls:
+  - url: https://www.youtube.com/watch?v=zABmAzMcg9U
+    start: '0:00.0'
+    end: '0:13.7'
+    note: 챌린지 숏츠(13.7초, 2026-01-12). 황세훈 안무 챌린지 영상으로 보이나 채널이 본인인지는 확인하지 못함.
+  local: null
+meaning: 2026년 1월 곡 발매 직후 시작된 투샷 안무 챌린지
+explain: 안무가 황세훈이 Yyeon의 〈아웅다웅〉 하이라이트에 맞춰 짠 2인 안무 챌린지. 2026년 1월 곡 발매 직후 시작돼 아이돌 여럿이 참여했고, 친구·연인과 투샷 영상을 찍을 때 쓴다.
+meaning_en: A two-person dance challenge that started right after the song's release in January 2026.
+emotion:
+- 귀여움
+- 티키타카
+use_when:
+- 친구·연인·동료 둘이 하는 챌린지 장면
+- 룸메이트와 둘이 투샷 춤 영상을 찍을 때
+- 연인과 같이 챌린지 영상을 찍을 때
+- 친한 친구와 티격태격하는 투샷 영상을 만들 때
+use_when_en:
+- Challenge scenes with two friends, a couple or coworkers
+- When you film a two-person dance clip with your roommate
+- When you film a challenge video with your partner
+- When you make a bickering two-shot video with a close friend
+avoid:
+- 안무 없이 곡만 쓰기
+- 상업 광고에 음원 그대로 쓰기(저작권)
+- 둘이 아닌 혼자 찍은 컷에 쓰기(2인 안무)
+avoid_en:
+- Using only the song without the dance
+- Using the track as is in commercial ads (copyright)
+- 'Solo shots: it''s a two-person dance'
+swap:
+  keep:
+  - 〈아웅다웅〉 하이라이트 구간 + 안무
+  change:
+  - 참여자
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 전체 화면 4초. 하이라이트 구간에 2인 안무 컷을 맞춘다. 음원 원음이며 인스타 릴스에만 쓴다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-01
+risk:
+  level: high
+  note: 노래(Yyeon)와 안무 모두 저작권이 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 황세훈
+  - Yyeon
+  - 건우&안신(ALPHA DRIVE ONE)
+  - 성호&운학(BOYNEXTDOOR)
+  - 예원&하나(FIFTY FIFTY)
+  works:
+  - 아웅다웅(Yyeon)
+  - Love Story(Yyeon)
+  situations:
+  - 투샷 안무
+  - 커플 안무
+  - 친구와 함께
+  - 케미
+  - 아이돌 챌린지
+  - 하이라이트 구간
+  see:
+  - 춤
+  - 두 사람
+  - 아이돌
+  topic:
+  - 아이돌
+  - 춤
+  - 틱톡 챌린지
+  - 노래
+  from:
+  - Yyeon
+  find:
+  - 둘이 추는 안무
+  - 투샷 챌린지
+  - 아이돌 커플 안무
+  - 친구랑 추는 춤
+  - 하이라이트 안무
+  - 짝지어 추는 춤
+variants:
+- text: 나랑 아웅다웅 싸울 사람 손들어 😣
+  note: 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/zABmAzMcg9U
+  best: true
+  text_en: Hands up if you'll 아웅다웅 (bicker) with me 😣
+  note_en: YouTube Shorts title
+- text: '아웅다웅… 그거 우리얘기잖아 #Hearts2Hearts'
+  note: '유튜브 쇼츠 제목: 아이돌 둘이 챌린지'
+  src: https://www.youtube.com/shorts/pDwmnzv0inU
+  text_en: '아웅다웅 (bickering)… that''s literally us #Hearts2Hearts'
+  note_en: 'YouTube Shorts title: two idols doing the challenge'
+- text: 서이브 친구들이랑 아웅다웅 이제 개학이네!
+  note: '유튜브 쇼츠 제목: 친구들과 챌린지'
+  src: https://www.youtube.com/shorts/_zdRIsI-P6M
+  text_en: Seo Eve and friends do 아웅다웅 — school's starting again!
+  note_en: 'YouTube Shorts title: challenge with friends'

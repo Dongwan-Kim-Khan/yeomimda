@@ -1,0 +1,122 @@
+id: 3dae-manghim
+name:
+  ko: 3대 망함 밈
+  en: null
+aliases:
+- 3대 망함
+- 세대별 자조
+kind: image
+origin:
+  region: kr
+  source: 2026-11 중순 수능 직전 온라인 커뮤니티·SNS에 퍼진 세 장짜리 사진 게시물
+  note: AI 부정행위 우려와 정부 대책이 화제였던 시기. 스마트안경 너머 수학 시험지 '1020=수능 망함', 부동산 시세 '2030=집값 망함', 코스피 하락 시세판 '4050=주식 망함'.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/315
+  src2: https://www.mk.co.kr/news/society/12212983
+fetch:
+  query:
+  - 3대 망함 밈
+  urls:
+  - url: https://www.hankyung.com/article/202611184565v
+    start: null
+    end: null
+    note: 한국경제 — 영상 원본 없이 사진 3장으로 도는 밈이라 기사로 대신함. '수능·집값·주식 3대 폭망 대환장 밈…웃픈 현실에 씁쓸'(2026-11-18).
+  local: null
+template:
+  url: https://img.hankyung.com/photo/202611/01.46465694.1.jpg
+  page: https://www.instablank.com/meme/315
+  file: cache/_templates/3dae-manghim.jpg
+  size:
+  - 640
+  - 740
+  blank: false
+  animated: false
+  boxes: []
+  caption: top
+  note: 수능·집값(아파트 가격표)·코스피 3단 구성에 문구가 박힌 한경 보도 이미지 확인 완료.
+meaning: 수능·집값·주식으로 세대마다 망했다고 묶는 자조 짤
+explain: 2026년 11월 수능을 앞두고 퍼진 세 칸 사진에서 나왔다. 시험지, 부동산 시세표, 주가 전광판 사진에 차례로 젊은 층은 수능, 그 위는 집값, 중년은 주식이 망했다고 적었다. 온
+  가족이 저마다 걱정을 안고 있다고 웃어넘길 때 쓴다.
+meaning_en: 'A satirical post putting three captions on three photos: teens-20s = failed the CSAT, 20s-30s = housing
+  prices, 40s-50s = stocks.'
+emotion:
+- 자조
+- 풍자
+use_when:
+- 저녁 밥상에서 식구들이 차례로 한숨을 쉴 때
+- 취업, 월세, 학자금이 한꺼번에 막막할 때
+- 중간고사, 팀플, 알바가 동시에 터진 한 학기를 돌아볼 때
+- 우리 집 세 식구의 안 풀린 사연을 세 칸으로 풀 때
+use_when_en:
+- When everyone at the dinner table takes turns sighing
+- When job hunting, rent and student loans all hit at once
+- When you look back on a semester of midterms, group projects and part-time work
+- When you lay out three family members' bad luck in three panels
+avoid:
+- 특정 세대를 진짜로 비하하는 어조로 쓰기
+- 세 칸 대비(1020·2030·4050)가 아닌 한 칸짜리 불평에 쓰기
+- 가족 중 실제 피해자가 있는 시기(수능 직후 당사자 앞 등)에 놀리는 용도
+avoid_en:
+- Using it in a tone that truly puts down a generation
+- Using it for a single complaint instead of the three-group contrast
+- Teasing real victims at a bad time (e.g. a test-taker right after the CSAT)
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 화면을 세 칸으로 나눠 식구마다 걱정거리 사진을 넣고, 한 칸씩 '망함' 글자를 찍는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 수능
+  - 집값
+  - 주식
+  - 세대 갈등
+  - 가족
+  - 자조
+  - 부동산
+  - 시험
+  see:
+  - 사진 세 장
+  - 글자
+  topic:
+  - 시험
+  - 돈
+  - 경제·주식
+  - 인터넷 문화
+  find:
+  - 세대별 망한 것
+  - 수능 집값 주식
+  - 세대별 자조
+  - 10대 20대 30대 망함
+  - 수능 망함
+  - 집값 망함 주식 망함
+variants:
+- text: 수능·집값·주식 '3대 망함'...세대 대통합 이룬 사진 한 장
+  note: 더쿠에 올라온 기사 제목, 세 악재가 겹친 때
+  text_en: 'CSAT, home prices, stocks: the ''triple doom'' — one picture that united every generation'
+  note_en: News headline shared on Theqoo when three crises hit at once
+  src: https://theqoo.net/square/4411733629
+  best: true

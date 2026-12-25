@@ -1,0 +1,135 @@
+id: gao
+name:
+  ko: 우리가 돈이 없지 가오가 없어
+  en: We lack money, not pride
+aliases:
+- 가오
+- 베테랑 가오
+- 돈이 없지 가오가 없냐
+kind: line
+origin:
+  region: kr
+  source: 베테랑 (영화)
+  year: 2015
+  who: 황정민(서도철). 원래 배우 강수연이 하던 말을 류승완 감독이 대사로 옮김
+  line: 우리가 돈이 없지 가오가 없어?
+  look: null
+  verified: checked
+  src: https://www.wikitree.co.kr/articles/1003501
+  src2: https://namu.wiki/w/%EC%84%9C%EB%8F%84%EC%B2%A0
+fetch:
+  query:
+  - 베테랑 우리가 돈이 없지 가오가 없지
+  urls:
+  - url: https://www.youtube.com/watch?v=ZR1Idhl7yXM
+    start: '0:00.0'
+    end: '0:03.7'
+    note: 영화 베테랑 서도철(황정민)의 대사 클립. 실제 자막은 '야, 우리가 돈이 없지, 가오가 없어?'.
+  local: null
+meaning: 가난해도 자존심은 지킨다
+explain: 영화 〈베테랑〉에서 서도철이 한 대사 '우리가 돈이 없지 가오가 없어?'. 가난해도 체면과 자존심은 지킨다는 뜻으로, 돈 없지만 버틸 때 쓴다.
+meaning_en: '''We may lack money, but not pride'' — keeping your dignity even when you''re broke.'
+emotion:
+- 자존심
+- 결기
+use_when:
+- 돈 없지만 버틸 때
+- 월급날 전이라 잔고는 바닥인데 체면은 지키고 싶을 때
+- 친구들 앞에서 돈 없다고 티 내기는 싫을 때
+- 자취방 반찬은 김치뿐이어도 당당하게 사는 장면
+use_when_en:
+- Hanging in there with no money
+- When your account is empty before payday but you refuse to lose face
+- When you don't want friends to see you're broke
+- Living proudly on nothing but kimchi in your tiny room
+avoid:
+- 영화 원본 장면을 길게 쓰기(저작권)
+- 진짜 가난한 사람을 놀리는 용도
+- 허세 없이 돈 없다는 푸념으로만 쓰기
+avoid_en:
+- Using a long piece of the original movie scene (copyright)
+- Teasing people who are really poor
+- Using it as a plain complaint about being broke, with no bravado
+swap:
+  keep:
+  - 대사
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 돈 없어도 버티는 컷에 대사 문구만 박에 맞춰. 소리 없음.
+  example:
+    situation: 통장 잔고 3천 원인데 택시 안 탐
+    text: 우리가 돈이 없지 가오가 없어?
+    situation_en: ₩3,000 in the bank, and I don't take a taxi
+    text_en: We may lack money, but do we lack 가오 (pride)?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 서도철
+  - 황정민
+  - 강수연
+  - 류승완
+  - 조태오
+  works:
+  - 베테랑(2015)
+  situations:
+  - 돈 없음
+  - 자존심
+  - 체면
+  - 허세
+  - 월급날
+  - 가난
+  - 동료에게 화남
+  see:
+  - 남자
+  - 정장
+  topic:
+  - 영화
+  - 돈
+  - 말투·대사
+  from:
+  - 베테랑
+  find:
+  - 돈은 없어도 자존심
+  - 가난해도 체면
+  - 돈이 없지 가오가 없냐
+  - 영화 베테랑 명대사
+  - 자존심 지키는 말
+  - 자존심 센 사람
+  - 체면 차리는 대사
+  - 베테랑 황정민
+variants:
+- text: 리센느 원이 오빠가 돈이 없지 가오가 없냐?
+  note: 아이돌 멤버 클립 제목에 대사 틀을 바꿔 붙임
+  src: https://www.youtube.com/shorts/qnKRvYSzsbg
+  best: true
+  text_en: Does RESCENE's Won lack 가오 (pride) just because she lacks money?
+  note_en: idol member clip title with the line's frame adapted
+- text: 우리 영화인이 돈이 없지 가오가 없냐?
+  note: '나무위키 서도철: 원 발언자 강수연이 뒤풀이 때 자주 하던 말, 류승완 감독이 영화에 쓴 것'
+  src: https://namu.wiki/w/%EC%84%9C%EB%8F%84%EC%B2%A0
+  use: false
+- text: 야, 우리가 술이 없지 간이 없냐?
+  note: 강수연의 다른 어록으로 함께 소개
+  src: https://namu.wiki/w/%EC%84%9C%EB%8F%84%EC%B2%A0
+  use: false
+- text: 수갑 차고 다니면서 가오 떨어질 짓 하지 말자.
+  note: '나무위키 어록: 같은 장면에서 이어지는 서도철의 대사'
+  src: https://namu.wiki/w/%EC%84%9C%EB%8F%84%EC%B2%A0
+  use: false

@@ -1,0 +1,113 @@
+id: ball-knower
+name:
+  ko: Ball knower
+  en: Ball knower / I know ball
+aliases:
+- you know ball
+- I know ball
+- 유노볼
+kind: line
+origin:
+  region: global
+  source: 스포츠 은어 'know ball'과 2025년 틱톡 유행
+  year: null
+  who: 영어권 스포츠 팬
+  line: I know ball
+  look: 평범해 보이던 사람이 다음 컷에서 진짜 실력을 보여 주는 영상
+  verified: web
+  src: https://www.nbcnewyork.com/entertainment/entertainment-news/what-does-i-know-ball-mean-about-trending-slang-term/6409705/
+  src2: https://knowyourmeme.com/memes/elite-ball-knowledge
+fetch:
+  query:
+  - I know ball trend
+  - ball knower meaning
+  urls: []
+  local: null
+meaning: 그 분야를 제대로 아는 사람
+explain: '''ball(공놀이)을 안다''는 스포츠 말이 ''그 분야를 꿰고 있다''는 뜻이 됐다. 2025년 틱톡에서 ''내가 모를 줄 알 때''라며 반전 실력을 보여 주는 영상이 유행했다.
+  누가 뜻밖의 내공을 드러낼 때 쓴다.'
+meaning_en: Slang for someone who really knows their stuff, born from sports talk and popularized on TikTok in 2025.
+emotion:
+- 자신감
+- 칭찬
+- 뿌듯
+use_when:
+- 친구가 아무도 모르는 무명 밴드를 먼저 알아봤을 때
+- 편의점 꿀조합을 완벽하게 알려 주는 알바생을 만났을 때
+- 패션에 관심 없는 줄 알았던 동기가 신발 시리즈를 줄줄 읊을 때
+- 게임 신캐를 보자마자 숨은 콤보를 짚을 때
+- 화장 안 한다고 무시당하다 풀메이크업으로 나타날 때
+use_when_en:
+- When a friend spotted an unknown band first
+- When a clerk knows the perfect convenience store combo
+- When a quiet classmate can list every sneaker series
+- When someone spots a hidden combo on a new game character
+- When they think you can't do makeup and you show up fully glammed
+avoid:
+- 아는 척하며 남을 무시하는 댓글
+- 공식 발표처럼 진지한 자리
+avoid_en:
+- Using it to look down on others
+- Formal announcements
+swap:
+  keep:
+  - '''ball''을 아는지 따지는 말투'
+  change:
+  - 아는 분야
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 3~4초. 무시당하는 문구를 먼저, 다음 컷에서 반전 실력.
+  example:
+    situation: 동기가 시험에 나올 문제를 정확히 찍었을 때
+    text: 너 ball 좀 아는구나
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-10
+risk:
+  level: low
+  note: 말뿐인 은어라 저작권 부담은 적어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 아는 척
+  - 칭찬
+  - 반전 실력
+  see:
+  - 스포츠
+  - 반전
+  - 글자
+  topic:
+  - 영어권 밈
+  - 줄임말·신조어
+  - 틱톡 챌린지
+  - 인터넷 문화
+  from:
+  - TikTok
+  find:
+  - 볼 좀 아는 사람
+  - know ball 뜻
+  - ball knowledge 뜻
+  - 유 노 볼
+  - 고수 알아보는 영어
+variants:
+- text: Elite ball knowledge
+  note: 2024년 12월 ESPN College GameDay 계정 글에서 퍼진 표현
+  src: https://knowyourmeme.com/memes/elite-ball-knowledge
+  text_en: Elite ball knowledge
+  note_en: Spread from a December 2024 College GameDay post
+- text: Baby I know ball
+  note: 틱톡 영상에 쓰인 문구(NBC 소개)
+  src: https://www.nbcnewyork.com/entertainment/entertainment-news/what-does-i-know-ball-mean-about-trending-slang-term/6409705/
+  text_en: Baby I know ball
+  note_en: A TikTok caption reported by NBC

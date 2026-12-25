@@ -1,0 +1,113 @@
+id: pagliacci
+name:
+  ko: 제가 팔리아치입니다
+  en: But Doctor, I Am Pagliacci
+aliases:
+- But Doctor, I Am Pagliacci
+- 팔리아치 농담
+- 슬픈 광대 농담
+kind: line
+origin:
+  region: global
+  source: 왓치맨 (DC 코믹스 만화, 1986)
+  year: 1986
+  who: 로어셰크
+  line: But doctor…I am Pagliacci.
+  look: 우울한 환자에게 광대 공연을 추천하자 환자가 울며 정체를 밝히는 대사
+  verified: web
+  src: https://knowyourmeme.com/memes/but-doctor-i-am-pagliacci
+  src2: https://tvtropes.org/pmwiki/pmwiki.php/Main/SadClown
+fetch:
+  query:
+  - But doctor I am Pagliacci
+  - 하지만 의사 선생님 제가 팔리아치입니다
+  - 왓치맨 로어셰크 광대
+  urls: []
+  local: null
+meaning: 남을 웃기는 사람이 정작 자신이 가장 우울하다는 자조적 농담
+explain: 1986년 만화 〈왓치맨〉에서 로어셰크가 들려주는 농담의 마지막 대사다. 우울한 환자에게 의사가 유명한 광대 팔리아치를 보러 가라고 권하자, 환자가 울며 자신이 바로 팔리아치라고 답한다.
+  남을 웃기는 내가 정작 제일 힘들거나, 추천받은 해결책이 바로 나일 때 쓴다.
+meaning_en: The punchline of Rorschach's sad-clown joke in the 1986 comic Watchmen, used when the person seeking
+  help turns out to be the very source or supposed cure of the problem.
+emotion:
+- 자조
+- 허탈
+- 우울
+- 반전
+use_when:
+- 모임에서 분위기 띄우던 사람이 집으로 돌아와 번아웃을 겪을 때
+- 친구가 조언해 주려고 내 유튜브 채널이나 블로그 글을 추천할 때
+- 개발 버그를 욕하며 고치려다 커밋 기록에서 내 이름을 봤을 때
+- 과제 족보 만든 사람을 칭찬하길래 사실 내가 썼다고 털어놓을 때
+- 남들 연애 상담은 다 해 주면서 정작 내 연애는 막혔을 때
+use_when_en:
+- When the person keeping the group laughing feels burned out alone
+- When a friend recommends your own post or channel to cheer you up
+- When you curse whoever wrote a bug and git blame shows your name
+- When everyone praises the mystery note-taker who is actually you
+- When you fix everyone's dating issues while struggling with your own
+avoid:
+- 실제로 심한 우울감·위기 신호를 보내는 사람의 고민 글
+- 실제 환자·정신과 치료 경험을 가볍게 비웃는 맥락
+avoid_en:
+- Genuine posts expressing serious depression or crisis
+- Mocking real patients or mental health treatment
+swap:
+  keep:
+  - '''하지만 의사 선생님''으로 이어지는 반전 구조'
+  - 사실 내가 당사자라는 결말
+  change:
+  - 의사에게 들은 처방
+  - 팔리아치 자리에 들어갈 내 역할
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 앞에 '추천받은 해결책'을 진지하게 적고, 마지막 한 줄만 정체를 밝히는 자막으로 끊어 주면 반전이 산다.
+  example:
+    situation: 친구가 이 짤 만든 천재 좀 보라며 위로할 때
+    text: 하지만 의사 선생님… 제가 그 짤 만든 사람입니다
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 〈왓치맨〉 만화·영화 대사라 원본 컷이나 영상 장면을 그대로 쓰면 저작권에 걸릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 로어셰크
+  works:
+  - 왓치맨
+  situations:
+  - 자조
+  - 반전
+  - 번아웃
+  - 아이러니
+  see:
+  - 글자
+  - 광대
+  - 의사와 환자
+  topic:
+  - 애니·만화
+  - 영어권 밈
+  - 말투·대사
+  - 회사
+  from:
+  - 왓치맨
+  - 레딧
+  - X(트위터)
+  find:
+  - 슬픈 광대 의사 농담
+  - 로어셰크 광대
+  - 원인을 찾아보니 나
+  - 남 웃기는데 나만 우울
+  - 오페라 광대 왓치맨

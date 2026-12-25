@@ -1,0 +1,127 @@
+id: leeyoungji-myeongui
+name:
+  ko: 이영지 명의
+  en: null
+aliases:
+- 이영지 명의
+- 일하는 중에 갑자기 몸이 안 좋아졌어요
+- 명의 밈
+- Lifeline 밈
+- 응급실 밈
+kind: format
+origin:
+  region: kr
+  source: 이영지 콘서트를 다녀온 해외 팬의 후기 릴스(2026년 3월)
+  note: 배경음악으로는 심장박동기 소리가 나는 'Lifeline'을 주로 깐다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/62
+fetch:
+  query:
+  - 이영지 명의
+  urls:
+  - url: https://www.youtube.com/watch?v=SFoPEtawbMw
+    start: '0:00.0'
+    end: '0:06.5'
+    note: 대표 파생 숏폼. '일하는 중에 갑자기 몸이 안 좋아졌어요' → 병원 가는 길 → 0:04 고양이 의사 등장으로 이어지는 구조. 원본 인스타 릴스는 유튜브에 없음.
+  - url: https://www.youtube.com/watch?v=SgAtqDlXUdg
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=65Jh9Sno-ME
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 아프다더니 최애를 '명의'로 밝히는 반전 릴스
+explain: 2026년 3월 한 해외 팬이 '일하는 중에 갑자기 몸이 안 좋아졌어요'로 시작해 이영지 콘서트장에 닿는 후기를 올린 데서 나왔다. 이영지가 댓글을 달며 '명의'로 불렸고, 나를 살리는
+  취미나 최애를 자랑할 때 쓴다.
+meaning_en: A twist Reels meme comparing the trip to meet your idol to a rush to the ER.
+emotion:
+- 반전
+- 설렘
+use_when:
+- 시험이 끝나자마자 직관하러 야구장에 갈 때
+- 우울하다던 친구가 빵집 앞에서 살아날 때
+- 취업 준비에 지쳐 바다행 기차를 탔을 때
+- 퇴근길에 팬미팅 표를 쥐고 뛰어갈 때
+use_when_en:
+- When you head to the ballpark right after exams
+- When your gloomy friend revives outside a bakery
+- When job hunting wears you out and you board a train to the sea
+- When you sprint from work clutching fan meeting tickets
+avoid:
+- 진짜 병원·응급 상황을 소재로 쓰기
+- 마지막 반전(좋아하는 대상 공개) 없이 자막만 길게 늘이기
+- 잔잔한 심전도 음악 없이 시작하기(톤 낙차가 핵심)
+avoid_en:
+- Using real hospital or emergency situations as material
+- Long captions without the final twist (revealing who you love)
+- Starting without the calm heart-monitor music (the tone drop is key)
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 심각한 자막과 심장박동 소리로 열고, 공연장 도착 컷에서 음악을 확 키운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-3
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이영지
+  - 츰고
+  - 스포티파이 코리아
+  works:
+  - Lifeline(심장박동 효과음 배경음악)
+  situations:
+  - 덕질
+  - 콘서트
+  - 직관
+  - 여행
+  - 반전
+  - 응급실
+  - 최애
+  - 먹방
+  see:
+  - 콘서트
+  - 응급실
+  - 심장박동
+  topic:
+  - 덕질
+  - 아이돌
+  - 틱톡 챌린지
+  from:
+  - Lifeline
+  find:
+  - 콘서트 가는 길 응급실
+  - 심장박동 효과음
+  - 최애 만나러 가기
+  - 일하다 갑자기 몸이 안 좋아
+  - 병원 가는 척
+  - 반전 릴스
+  - 팬 후기 릴스
+  - 병원행 반전
+variants:
+- text: 일하는 중에 갑자기 몸이 안 좋아졌어요 하지만 명의 넥스지 선생님의 치료로 금방 괜찮아졌어요💖
+  note: 올리브영 X 글, 모델 아이돌 홍보
+  text_en: I suddenly felt sick at work, but Doctor NEXZ, a master physician, cured me right away 💖
+  note_en: Olive Young X post promoting its idol models
+  src: https://x.com/oliveyoung/status/2047495744798785897
+  best: true

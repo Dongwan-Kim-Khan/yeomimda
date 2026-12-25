@@ -1,0 +1,117 @@
+id: hyeongirang-naegi
+name:
+  ko: 형이랑 내기할래?
+  en: null
+aliases:
+- 형이랑 내기
+- 형은 OO에 걸었어
+kind: line
+origin:
+  region: kr
+  source: 삼성 라이온즈 투수 오승환을 두고 팬들이 하던 드립에서 나온 야구 밈
+  year: 2024
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/109
+fetch:
+  query:
+  - 형이랑 내기할래?
+  urls:
+  - url: https://www.youtube.com/watch?v=Xhnr3nGZy5I
+    start: '2:17.0'
+    end: '3:05.0'
+    note: LionsTV(공식) — 나무위키 '형이랑 내기할래?'가 가리키는 원본 영상 '[라이온즈tv] 낰낰낰! 일단 문 좀 열어봐!!!!'.
+  local: null
+meaning: 툭하면 내기를 걸자고 드는 말투를 흉내 내는 야구 밈
+explain: 삼성 라이온즈 투수 오승환을 두고 팬들이 하던 농담에서 나왔다. '형은 ○○에 걸었어' 하며 판돈을 거는 시늉까지 하는 능글맞은 말투가 틀이고, 2023년부터 다시 퍼졌다. 결과를 모르는
+  일에 괜히 확신을 보일 때 쓴다.
+meaning_en: '''Wanna bet with me?'' — a baseball-born meme teasing a character who turns everything into a bet.'
+emotion:
+- 도발
+- 장난
+use_when:
+- 친구가 사소한 일마다 내기를 걸려고 할 때
+- 저 사람이 아이돌인지 아닌지 의견이 갈릴 때
+- 시험 평균이 몇 점일지 서로 우길 때
+- 경기 마지막 공 하나를 앞두고 큰소리칠 때
+use_when_en:
+- When a friend wants to bet on every little thing
+- When you disagree on whether that person is an idol
+- When you argue over what the exam average will be
+- When you talk big before the last pitch of a game
+avoid:
+- 실존 선수(오승환)를 조롱하는 용도
+- 진짜 도박을 부추기는 맥락
+- 야구 팬이 아니면 알 수 없는 맥락 설명 없이 쓰기
+avoid_en:
+- Using it to mock the real player (Oh Seung-hwan)
+- Contexts that encourage real gambling
+- Using it without the context that only baseball fans would know
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 결과가 나오기 직전 컷을 멈추고 얼굴을 확대하며 '형이랑 내기할래?'를 띄운 뒤 결과를 공개한다.
+  example:
+    situation: 뭐든 내기하자는 친구
+    text: 형이랑 내기할래?
+    situation_en: A friend who bets on everything
+    text_en: Wanna bet with me?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2023-1
+risk:
+  level: mid
+  note: 오승환 선수의 과거 도박 사건과 엮인 야구 팬 드립에서 나온 말이라, 실존 인물을 조롱하는 것처럼 보일 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 오승환
+  works:
+  - 삼성 라이온즈
+  - KBO
+  situations:
+  - 내기
+  - 도박
+  - 예측
+  - 승부
+  - 확률
+  - 야구
+  - 능글맞음
+  see:
+  - 야구 선수
+  - 투수
+  topic:
+  - 야구
+  - 말투·대사
+  - 친구
+  from:
+  - 삼성 라이온즈
+  - KBO
+  find:
+  - 내기 걸자
+  - 형이랑 내기하자
+  - 능글맞은 내기 제안
+  - 야구 팬 드립
+  - 결과 예측 내기
+  - 점심 내기
+  - 형은 이쪽에 걸었어
+variants:
+- text: 형은 자욱이가 이적한다에 걸었어
+  note: 디시 야구 갤러리 글 제목, 선수 이적 예상
+  text_en: Big bro's money is on Ja-wook transferring
+  note_en: DC Inside baseball post title guessing a player's move
+  src: https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19327695
+  best: true

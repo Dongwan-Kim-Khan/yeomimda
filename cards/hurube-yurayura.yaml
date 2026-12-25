@@ -1,0 +1,112 @@
+id: hurube-yurayura
+name:
+  ko: 후루베 유라유라
+  en: Furube Yurayura (With This Treasure I Summon)
+aliases:
+- 布瑠部 由良由良
+- 마허라 소환
+- With This Treasure I Summon
+kind: scene
+origin:
+  region: global
+  source: 애니 〈주술회전〉 2기(시부야 사변 편)
+  year: 2023
+  who: 후시구로 메구미
+  line: 후루베 유라유라
+  look: 궁지에 몰린 후시구로 메구미가 양 주먹을 맞대는 자세를 취하며 마허라를 부르는 주문을 외우는 장면
+  verified: checked
+  src: https://namu.wiki/w/%ED%8C%94%EC%95%85%EA%B2%80%20%EC%9D%B4%EA%B3%84%EC%8B%A0%EC%9E%A5%20%EB%A7%88%ED%97%88%EB%9D%BC
+  src2: https://bbs.ruliweb.com/community/board/300143/read/77101537
+fetch:
+  query:
+  - 주술회전 후시구로 메구미 후루베 유라유라 마허라
+  - 후루베 유라유라
+  urls:
+  - url: https://www.youtube.com/watch?v=W1lUXGK6WCA
+    start: '0:00.0'
+    end: '0:07.8'
+    note: '''후루베 유라유라 팔악검 이계신장 마허라'' 음성과 수인·한자 자막 연출 클립'
+  local: null
+meaning: 조금만 불리해도 최후의 자폭 카드부터 꺼내는 과잉 대응
+explain: 애니 〈주술회전〉에서 후시구로 메구미가 마허라를 부를 때 외우는 주문 '후루베 유라유라'다. 마허라는 통제하기 힘든 최강 식신이라 '자폭기'의 상징이 됐고, 메구미가 여러 번 꺼내려 한
+  것도 놀림거리다. 사소한 위기에 바로 자폭급 수단을 꺼낼 때 쓴다.
+meaning_en: Megumi Fushiguro's summoning incantation for Mahoraga in Jujutsu Kaisen, memed as immediately pulling
+  the nuclear self-destruct option over minor inconveniences.
+emotion:
+- 과잉 대응
+- 자폭
+- 웃김
+- 절박
+use_when:
+- 친구와 가벼운 말싸움하다가 갑자기 3년 전 흑역사를 꺼낼 때
+- 게임에서 라인전 조금 밀렸다고 바로 서렌 투표부터 올릴 때
+- 컴퓨터 프로그램 하나 안 닫힌다고 곧장 본체 전원 버튼을 꾹 누를 때
+- 모기 한 마리 잡겠다고 거실에 살충제 반 통을 뿌릴 때
+use_when_en:
+- When a minor argument with a friend escalates straight to bringing up a 3-year-old secret
+- When a teammate calls a surrender vote after losing a single early exchange in a game
+- When you hold the PC power button just because one app froze
+- When you empty half a can of bug spray on a single mosquito
+avoid:
+- 실제 자해나 극단적 선택을 연상시키는 영상
+- 광고·공모전에 애니메이션 원본 장면 그대로 쓰기
+avoid_en:
+- Content referencing real self-harm or dangerous behavior
+- Using the original anime scene directly in ads or contests
+swap:
+  keep:
+  - 양 주먹을 모으는 소환 자세
+  - '''후루베 유라유라'' 주문 말투'
+  change:
+  - 소환하게 만든 사소한 문제
+  - 대신 소환되는 과한 존재
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 작은 실수나 짜증을 1초 보여 준 뒤 주문을 외우는 클립 2~3초를 컷 연결하고 거대한 효과음을 깐다.
+  example:
+    situation: 엑셀이 응답 없음 뜬 지 3초 만에 전원 버튼 누를 때
+    text: 후루베 유라유라
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션 장면과 음성이라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 후시구로 메구미
+  - 마허라
+  works:
+  - 주술회전
+  situations:
+  - 과잉 대응
+  - 자폭
+  - 궁지
+  - 게임
+  - 드립
+  see:
+  - 두 주먹 맞대는 손
+  - 그림자 연출
+  - 결연한 얼굴
+  topic:
+  - 애니·만화
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 주술회전
+  find:
+  - 메구미 마허라 소환 주문
+  - 자폭기 밈
+  - 모기 잡으려 핵 쏘는 애니 짤
+  - With this treasure I summon

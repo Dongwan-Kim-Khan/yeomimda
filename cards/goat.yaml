@@ -1,0 +1,136 @@
+id: goat
+name:
+  ko: 고트(GOAT)
+  en: GOAT (Greatest Of All Time)
+aliases:
+- 그저 고트
+- 고트하다
+- 영 고트(Young GOAT)
+- 🐐
+- JOAT(비하 변형)
+kind: line
+origin:
+  region: kr
+  source: 스포츠 '역대 최고' 별칭 → SNS 일상 칭찬 밈
+  year: null
+  who: 무하마드 알리·마이클 조던·메시 등 스포츠 레전드 → 일반 칭찬어
+  line: 그저 고트 / 넌 진짜 고트해 / 여기 고트다 / That's why he's the GOAT
+  look: 글자 GOAT 또는 염소 이모지(🐐)를 이름 옆에 붙임. 염소(goat)와 철자가 같아서 생긴 관습
+  verified: web
+  src: https://aboda.kr/?p=2593
+  src2: https://www.yugacrew.com/yugawiki/GOAT
+fetch:
+  query:
+  - 그저 고트 뜻
+  - GOAT 뜻 밈
+  - That's why he's the GOAT
+  urls: []
+  local: null
+meaning: 역대 최고라는 뜻의 최상급 칭찬
+explain: '''Greatest Of All Time''의 머리글자로, 스포츠에서 역대 최고 선수를 부르던 말이 SNS 칭찬으로 번졌다. 철자가 염소와 같아 🐐를 붙이기도 하며, 큰일이든 작은 일이든
+  최고라고 치켜세울 때 쓴다.'
+meaning_en: Greatest Of All Time — top-level praise, now used for small wins too
+emotion:
+- 감탄
+- 칭찬
+- 인정
+use_when:
+- 룸메이트가 말없이 밀린 설거지를 다 해 놓았을 때
+- 팀플에서 한 명이 발표 자료를 하룻밤에 완성했을 때
+- 처음 간 국밥집이 인생 맛집일 때
+- 친구가 마지막 판을 혼자 뒤집어 이겼을 때
+use_when_en:
+- When your roommate silently clears the whole dish pile
+- When a teammate finishes the slides overnight
+- When a random soup place turns out to be the best ever
+- When a friend wins the last round single-handedly
+avoid:
+- JOAT(역대 최악)로 바꿔 특정인 조롱
+- 실제 스포츠 선수 얼굴·경기 영상을 허락 없이 쓰기
+avoid_en:
+- Changing it to JOAT (worst of all time) to mock a specific person
+- Using real athletes' faces or game footage without permission
+swap:
+  keep:
+  - GOAT 또는 🐐 표기
+  - 칭찬 방향(최상급)
+  change:
+  - 고트 앞의 대상
+  - '''영 고트'' 같은 앞말'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 잘해낸 순간을 느리게 다시 보여 주고, 머리 옆에 염소 이모지와 '그저 고트'를 붙인다.
+  example:
+    situation: 이번 학기 시험 범위 요약해 준 친구
+    text: 그저 고트
+    situation_en: Friend who summarized the exam range
+    text_en: simply GOAT
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: '''JOAT''는 G를 비속어로 바꾼 조롱 표현이라 쓰지 마세요.'
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 무하마드 알리
+  - 마이클 조던
+  - 리오넬 메시
+  - 크리스티아누 호날두
+  - 페이커
+  - 안세영
+  works:
+  - NBA
+  - 해외축구
+  - LoL
+  situations:
+  - 칭찬
+  - 역대급
+  - 최고
+  - 논쟁
+  - 메호대전
+  - 맛집
+  - 친구가 잘함
+  see:
+  - 염소
+  - 염소 이모지
+  - 동물
+  topic:
+  - 스포츠
+  - 줄임말·신조어
+  - 영어권 밈
+  - 동물
+  from:
+  - NBA
+  - 롤
+  find:
+  - 역대 최고라고 칭찬
+  - 염소 이모지 붙이기
+  - 최고라는 말
+  - 고트 같은 선수
+  - 엄지척 칭찬
+  - 최고의 선수
+  - 그냥 최고다
+  - GOAT 칭호
+variants:
+- text: 그저 고트
+  note: '''그냥 역대 최고''라는 감탄·칭찬. 스포츠피플타임즈 기사(2026-07-12)에 나온 예'
+  use: false
+- text: 고트하다 / 넌 진짜 고트해
+  note: GOAT의 한국어 동사형. 스포츠피플타임즈 기사(2026-07-12)에 나온 예
+  use: false
+- text: JOAT (역대 최악)
+  note: GOAT의 G를 J로 바꿔 '역대 최악'이라고 놀리는 말
+  src: https://aboda.kr/?p=2593
+  use: false

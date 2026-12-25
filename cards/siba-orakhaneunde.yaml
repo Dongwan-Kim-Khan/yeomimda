@@ -1,0 +1,108 @@
+id: siba-orakhaneunde
+name:
+  ko: 오락하는 데 이유가 어딨어
+  en: Why do you need a reason to play games?
+aliases:
+- 시바, 오락하는 데 이유가 어딨어
+- 게임하는데 이유가 어딨어
+kind: image
+origin:
+  region: kr
+  source: 디스이즈게임 〈[TIG 카툰] 호드 50〉 (원사운드, 2009-02-09)
+  year: 2009
+  who: 웹툰 작가 원사운드
+  line: 시바... 오락하는 데 이유가 어딨어! 그냥 하는 거지!!
+  look: 게임 캐릭터가 총을 난사하며 울분을 터뜨리는 만화 컷
+  verified: web
+  src: https://namu.wiki/w/%EC%9B%90%EC%82%AC%EC%9A%B4%EB%93%9C
+  src2: https://www.thisisgame.com/articles/46723
+fetch:
+  query:
+  - 원사운드 호드 50
+  - 오락하는 데 이유가 어딨어
+  urls: []
+  local: null
+meaning: 쓸데없는 취미에 이유를 따질 때 내뱉는 속 시원한 일갈
+explain: 2009년 웹툰 작가 원사운드가 디스이즈게임에 연재한 〈호드 50〉편(〈기어즈 오브 워 2〉 소재)에 나온 대사다. 왜 그렇게 힘든 모드를 하냐는 핀잔 끝에 끝내 클리어하며 외친 한마디가
+  게이머들의 공감을 얻었다. 게임뿐 아니라 순수하게 좋아하는 취미를 설명하기 귀찮을 때 쓴다.
+meaning_en: 'A cathartic line from a 2009 webtoon defending gamers: you don''t need a practical reason to enjoy
+  a hobby—you just do it.'
+emotion:
+- 울분
+- 해방감
+- 공감
+use_when:
+- 돈도 안 되는 개인 프로젝트에 밤새우는 걸 보고 누가 왜 하냐고 물을 때
+- 어려운 게임 업적을 굳이 깨려는 이유를 친구가 따져 물을 때
+- 주말 내내 멍때리며 보드게임이나 취미에 몰두한 걸 변호할 때
+- 굳이 먼 동네 맛집까지 왕복 3시간 걸려 다녀오는 걸 놀림받을 때
+- 효율만 따지는 분위기에서 순수하게 재밌어서 한다고 선언할 때
+use_when_en:
+- When someone asks why you stay up all night on an unpaid passion project
+- When a friend questions why you insist on beating a brutal game achievement
+- When defending spending the whole weekend absorbed in a hobby
+- When teased for traveling three hours round-trip just for a favorite restaurant
+- When declaring you're doing something purely for fun amid efficiency talk
+avoid:
+- 첫 단어 비속어를 그대로 써야 하는 공식·어린이 대상 콘텐츠
+- 타인에게 실제 피해를 주는 행동을 정당화하는 장면
+avoid_en:
+- Formal or kids' content where the opening mild swear isn't suitable
+- Justifying behavior that genuinely harms others
+swap:
+  keep:
+  - '''~하는 데 이유가 어딨어! 그냥 하는 거지!'' 문장 틀'
+  change:
+  - '''오락'' 자리에 넣는 취미·행동'
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 원작 그림 대신 비속어를 뺀 자막으로만 써도 맥락이 잘 전달된다.
+  example:
+    situation: 이미 클리어한 게임을 최고 난이도로 또 도전한다니까 친구가 말릴 때
+    text: 오락하는 데 이유가 어딨어! 그냥 하는 거지!!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 웹툰 원작 컷에는 작가와 매체의 저작권이 있고 대사 앞부분에 약한 비속어가 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 원사운드
+  works:
+  - TIG 카툰
+  - 기어스 오브 워 2
+  situations:
+  - 취미
+  - 게임
+  - 열정
+  - 변호
+  - 덕질
+  see:
+  - 웹툰 컷
+  - 게임 캐릭터
+  - 총
+  topic:
+  - 애니·만화
+  - 게임
+  - 말투·대사
+  from:
+  - 디스이즈게임
+  - 원사운드
+  find:
+  - 그냥 하는 거지 만화
+  - 게임하는 이유 명대사
+  - 호드 50 카툰
+  - 기어즈 오브 워 웹툰
+  - 취미에 이유 묻는 사람

@@ -1,0 +1,156 @@
+id: kkumkkudeon-eoreun
+name:
+  ko: 꿈꾸던 어른이 되었나요?
+  en: null
+aliases: []
+kind: line
+origin:
+  region: kr
+  source: AI 음악 프로젝트 머무르의 록 발라드 '꿈꾸던 어른이 되었나요?'(2026년 6월)
+  note: 만든 팀 글로리웨이브는 주제와 가사는 사람이 쓰고 곡과 목소리는 Suno로 만들었다고 밝혔다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/304
+  src2: https://www.yna.co.kr/view/AKR20261113157000005
+fetch:
+  query:
+  - 꿈꾸던 어른이 되었나요?
+  urls:
+  - url: https://www.youtube.com/watch?v=GxChUrrY4bc
+    start: '0:40.0'
+    end: '0:46.5'
+    note: MEOMURU(공식) — 머무르 공식 채널 원곡 영상. 가사는 옮기지 않음.
+  - url: https://www.youtube.com/watch?v=viUTxuxy0I8
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=cKBjfaLBHEY
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=C5pluzGZZic
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=c2f5cpH6FAk
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=ne9dATP3iXo
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=SVwFZDygak0
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=3veGCRdLIRg
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=9Hl_WfkRq7Q
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 어릴 적 꿈과 다른 지금을 비추는 자조 질문
+explain: 머무르라는 AI 음악 프로젝트가 2026년 여름에 내놓은 록 발라드의 제목이다. 릴스 배경음악으로 돌다가 11월에는 멜론 톱100 꼭대기까지 갔다. 제목을 질문 삼아 평범하거나 짠한 지금
+  모습을 보여 줄 때 쓴다.
+meaning_en: '''Did you become the adult you dreamed of?'' — self-mocking meme showing how you turned out vs. your
+  childhood dreams (from an AI music song title).'
+emotion:
+- 자조
+- 현타
+use_when:
+- 야근 뒤 편의점에서 컵라면 물을 붓고 있을 때
+- 초등학교 장래희망 칸을 다시 발견했을 때
+- 세금 고지서를 받고 뭔지 몰라 엄마에게 전화할 때
+- 주말 내내 누워만 있다가 해가 졌을 때
+use_when_en:
+- When you're pouring cup noodle water after overtime
+- When you find your childhood dream-job worksheet
+- When a tax bill arrives and you have to call mom
+- When the sun sets on a weekend spent lying down
+avoid:
+- 진짜 힘든 처지의 사람을 자조로 비교하기
+- AI 음악 프로젝트 곡 가사를 자막으로 옮기기
+- 어릴 적 vs 지금 비교 없이 질문만 쓰기
+avoid_en:
+- Comparing in self-mockery with people in truly hard situations
+- Copying the AI music project's song lyrics into captions
+- Using only the question, with no childhood vs. now comparison
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 첫 컷에 질문만 띄우고, 한 박 쉰 뒤 초라한 현재 모습을 컷으로 뚝 잘라 보여 준다.
+  example:
+    situation: 스무 살 다이어리 다시 봄
+    text: 꿈꾸던 어른이 되었나요?
+    situation_en: Rereading my diary from age twenty
+    text_en: Did you become the adult you dreamed of?
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 머무르(MEOMURU)
+  - 글로리웨이브(이용석·최성혁)
+  works:
+  - 머무르 「꿈꾸던 어른이 되었나요?」
+  - Suno
+  - SBS 인기가요
+  - 멜론 톱100
+  situations:
+  - 직장
+  - 출근
+  - 육아
+  - 시험 준비
+  - 자조
+  - 청춘
+  - 어른
+  topic:
+  - 노래
+  - 인터넷 문화
+  - AI·기술
+  from:
+  - 머무르
+  - 수노
+  find:
+  - 꿈꾸던 어른이 되었나요
+  - 어릴 적 꿈과 다른 나
+  - AI가 만든 노래
+  - 록발라드 제목
+  - 자조하는 질문
+  - 어른이 된 나
+  - 현실과 다른 어린 시절 상상
+  - AI 음악 밈
+variants:
+- text: 지수도 이제 꿈꾸던 어른이 되었네..
+  note: '디시 SOOP 갤 글 제목: 방송인이 어른이 된 모습에'
+  src: https://gall.dcinside.com/mini/board/view/?id=soopstreamer&no=148586
+  best: true
+  text_en: Jisoo has now become the adult she dreamed of..
+  note_en: DC SOOP gallery title; a streamer all grown up
+- text: 꿈꾸던 어른이 되엇나여~
+  note: '디시 SOOP 버추얼 갤 글 제목: 말투를 늘려 그대로 물음'
+  src: https://gall.dcinside.com/mini/board/view/?id=soopvirtualstreamer&no=3022836
+  text_en: Did you become the adult you dreamed of~ (cutesy spelling)
+  note_en: 'DC SOOP virtual gallery title: asked as is, in a drawn-out tone'

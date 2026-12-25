@@ -1,0 +1,114 @@
+id: gonggi-ban-sori-ban
+name:
+  ko: 공기 반 소리 반
+  en: Half air, half sound (JYP vocal critique)
+aliases:
+- 공기반 소리반
+- 박진영 공기 반 소리 반
+- K팝스타 공기반 소리반
+kind: scene
+origin:
+  region: kr
+  source: SBS 〈K팝 스타〉 시즌1
+  year: 2012
+  who: 박진영
+  line: 공기 반 소리 반
+  look: 가수 박진영이 뉴스 인터뷰에서 '소위 공기반 소리반…대체 뭔가?' 자막 아래 직접 뜻을 설명하는 장면
+  verified: checked
+  src: https://www.joynews24.com/view/670415
+  src2: https://www.youtube.com/watch?v=wfVas6bdZbA
+fetch:
+  query:
+  - 박진영 공기반 소리반
+  - K팝스타 공기 반 소리 반
+  urls:
+  - url: https://www.youtube.com/watch?v=wfVas6bdZbA
+    start: '1:09.6'
+    end: '1:12.8'
+    note: JTBC News — 박진영이 손석희 앵커에게 '공기반 소리반은 말할 때 목소리'라고 설명하는 장면
+  local: null
+meaning: 멋있게 들리지만 막상 따라 하려면 알쏭달쏭한 '반반 섞기' 조언
+explain: 2012년 SBS 오디션 〈K팝 스타〉 시즌1 심사에서 박진영이 숨소리와 성대 울림의 비율을 강조하며 한 말이다. 본인은 보컬 선생님께 배운 말을 옮겼다고 밝혔지만, 말맛이 특이해 노래
+  밖에서도 'OO 반 OO 반'으로 패러디됐다. 그럴싸하지만 애매한 피드백을 흉내 내거나 비율이 딱 맞는 걸 칭찬할 때 쓴다.
+meaning_en: Producer Park Jin-young's famously specific yet cryptic vocal critique from K-pop Star ('half air, half
+  sound'); parodied for sounding profound while mixing any two things 50/50.
+emotion:
+- 훈수
+- 웃김
+- 패러디
+- 감탄
+use_when:
+- 노래방에서 친구가 목에 힘만 주고 고음을 지를 때 심사위원처럼 놀릴 때
+- 레시피에서 정확한 계량 대신 대충 반반 넣으라고 설명할 때
+- 회사·교수님 피드백이 그럴싸한데 막상 뭘 고치라는지 알쏭달쏭할 때
+- 카페에서 아메리카노에 시럽과 물을 반반 섞어 달라고 장난칠 때
+- 결과물이 노력 반 운 반으로 딱 떨어지게 나왔을 때
+use_when_en:
+- Teasing a friend like a strict judge when they strain their voice at karaoke
+- Giving a vague recipe instruction to mix two ingredients roughly half-and-half
+- Joking about boss or professor feedback that sounds profound but feels vague
+- Playfully asking for a half-and-half mix at a cafe
+- Admitting a project turned out great with half effort and half luck
+avoid:
+- 음악·발성 전문 강의를 비하하는 맥락
+- 상업 광고나 공모전에 방송 장면 그대로 넣기
+avoid_en:
+- Belittling genuine vocal coaches or music lessons
+- Using the broadcast clip directly in commercial ads or contests
+swap:
+  keep:
+  - 진지하게 설명하는 심사위원 말투와 'OO 반 OO 반' 구조
+  change:
+  - 공기와 소리 자리에 땀·운·치즈·소스 같은 두 낱말
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: 3초쯤, 원래 소리 그대로. 노래방·요리·피드백 장면 뒤에 진지한 자막 '○○ 반 ○○ 반'을 붙인다.
+  example:
+    situation: 친구와 함께 만든 떡볶이 국물의 물과 고추장 비율이 애매할 때
+    text: 요리는 물 반 고추장 반이야
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2012
+risk:
+  level: high
+  note: 방송 인터뷰 장면이라 저작권은 방송사에, 초상권은 출연자에게 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 박진영
+  - 손석희
+  works:
+  - K팝 스타
+  situations:
+  - 심사
+  - 노래방
+  - 피드백
+  - 비율
+  - 레시피
+  see:
+  - 남자
+  - 뉴스 스튜디오
+  - 자막
+  - 인터뷰
+  topic:
+  - 예능
+  - 노래
+  - 말투·대사
+  from:
+  - K팝 스타
+  find:
+  - 박진영 심사평 유행어
+  - 노래 숨소리 비율 밈
+  - K팝스타 심사 짤
+  - 알쏭달쏭한 피드백
+  - 반반 섞으라는 말

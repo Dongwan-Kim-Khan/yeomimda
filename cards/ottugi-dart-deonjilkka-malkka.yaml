@@ -1,0 +1,138 @@
+id: ottugi-dart-deonjilkka-malkka
+name:
+  ko: 오뚝이 다트
+  en: Throw or not (Weeble Dart song)
+aliases:
+- 던질까 말까
+- 찌리찌리
+- 트니트니 오뚝이 다트
+- 던질까 말까 3시간
+kind: sound
+origin:
+  region: kr
+  source: 트니트니 동요 '오뚝이 다트'(2015) 중 '던질까 말까' 부분
+  year: 2015
+  who: null
+  line: 던질까 말까
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EC%98%A4%EB%9A%9D%EC%9D%B4%20%EB%8B%A4%ED%8A%B8
+fetch:
+  query:
+  - 오뚝이 다트 던질까 말까
+  urls:
+  - url: https://www.youtube.com/watch?v=jLcXZpYdJkk
+    start: '0:16.4'
+    end: '0:24.0'
+    note: 트니트니 Tuni&Friends(공식) — 트니트니 공식 채널 '[트니트니] 던질까 말까!? 찌리찌리 원곡! l 유튜브 핫 동영상! 오뚝이 다트'.
+  local: null
+meaning: 게임을 던질지 말지 비꼬는 동요 한 소절
+explain: 2015년 트니트니 동요 '오뚝이 다트'의 '던질까 말까' 부분이다. 2018년 8월부터 리그 오브 레전드에서 트롤이 게임을 던질 때 이 영상 링크를 걸며 퍼졌다. 일부러 망치려는 낌새나
+  아슬아슬한 선택 앞에서 쓴다.
+meaning_en: A kids' song line used to mock throwing a game or a risky choice
+emotion:
+- 고민
+- 트롤
+- 능청
+use_when:
+- 같은 편이 채팅으로 게임 그만하고 싶다고 말하기 시작할 때
+- 사직서를 가방에 넣고 팀장 자리 앞을 서성일 때
+- 전 애인에게 보낼 문자를 써 놓고 전송 버튼을 노려볼 때
+- 마감 한 시간 전에 과제를 버릴지 붙잡을지 고민할 때
+use_when_en:
+- When a teammate starts typing that they want to quit
+- When you pace by your boss's desk with a resignation letter
+- When you stare at the send button on a text to your ex
+- When you debate giving up an assignment an hour before the deadline
+avoid:
+- 동요 가사를 자막으로 옮겨 적기(가사 저작권)
+- 진짜 도박·자해 같은 위험 상황에 쓰기
+- 2018~2019년 유행인데 새 밈처럼 소개하기
+avoid_en:
+- Copying the kids' song lyrics into captions (lyrics copyright)
+- Using it on truly dangerous situations like gambling or self-harm
+- Presenting it as a new meme (it trended in 2018 to 2019)
+swap:
+  keep:
+  - 동요 '던질까 말까' 구간
+  change:
+  - 자막으로 망설이는 대상 표시
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 망설이는 컷의 박에 맞춰 시작점을 잡는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2018-08
+risk:
+  level: mid
+  note: 동요 음원에 저작권이 있어요. 유행은 2018~2019년 LoL 커뮤니티에서 했어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 트니트니(교구·동요 업체)
+  - 그레그레(3시간 반복 영상 제작자)
+  - 최동균(찌리찌리 목소리, 2대 짜잔형)
+  - 최성원(LoL 선수, 2019 유행 계기로 언급)
+  works:
+  - 오뚝이 다트(2015 동요)
+  - 개그콘서트 던질까 말까(코너)
+  - 리그 오브 레전드 트롤 링크
+  - 응가송(같은 업체의 2015 동요)
+  situations:
+  - 게임 던지기(트롤)
+  - 고민
+  - 아슬아슬한 선택
+  - 중독성
+  - 동요
+  - 반복
+  see:
+  - 다트
+  - 아기
+  topic:
+  - 노래
+  - 게임
+  - 육아
+  from:
+  - 트니트니
+  find:
+  - 동요 소리
+  - 던질까 말까
+  - 아슬아슬한 선택
+  - 고민되는 순간
+  - 트롤 행위
+  - 아이 노래
+  - 다트 던지기
+  - 망설이는 소리
+variants:
+- text: 기철이의 던질까 말까 놀릴까 말까
+  note: 유튜브 영상 제목, 오뚝이 다트 노래를 다른 캐릭터 장면에 개사해 붙임
+  src: https://www.youtube.com/watch?v=RoN3U4qQEgI
+  best: true
+  text_en: Gi-cheol's 'throw it or not, tease or not'
+  note_en: YouTube title; the song's lyrics rewritten for another character
+- text: 찌리찌리
+  note: 3시간 반복 영상 끝 부분이 컬트적 인기를 얻어 따로 유행
+  src: https://namu.wiki/w/%EC%98%A4%EB%9A%9D%EC%9D%B4%20%EB%8B%A4%ED%8A%B8
+  use: false
+- text: 두리두리 반복 영상
+  note: '''두리두리'' 부분 반복 영상도 있으나 찌리찌리만큼 인기는 없었음'
+  src: https://namu.wiki/w/%EC%98%A4%EB%9A%9D%EC%9D%B4%20%EB%8B%A4%ED%8A%B8
+  use: false
+- text: 던질까 말까 챌린지
+  note: 사람이 몇 시간씩 쉬지 않고 따라 하는 챌린지
+  src: https://namu.wiki/w/%EC%98%A4%EB%9A%9D%EC%9D%B4%20%EB%8B%A4%ED%8A%B8
+  use: false
+- text: 던질까 말까 지하철 리믹스 [feat. 상일동행 vs 마천행]
+  note: 유튜브 영상 제목, 5호선 갈림길 행선지 고민을 '던질까 말까'에 얹음
+  src: https://www.youtube.com/watch?v=oUGbIFluICE
+  text_en: '''던질까 말까'' (throw it or not) subway remix [feat. Sangil-dong-bound vs Macheon-bound]'
+  note_en: 'YouTube title: Line 5 branch dilemma set to the song'

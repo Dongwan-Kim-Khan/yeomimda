@@ -1,0 +1,140 @@
+id: aura-monster-subaru
+name:
+  ko: 아우라 몬스터 (스바루 계단)
+  en: Aura Monster / Subaru Walking Up Stairs
+aliases:
+- Subaru Stairs
+- Re:Zero Stairs
+- Subaru Walking Up Stairs
+- 스바루 계단 밈
+kind: scene
+origin:
+  region: global
+  source: '''Re:제로'' 6장 플레이아데스 감시탑 스바루 계단 장면 팬 애니(2024-11), 2025~2026 밈화'
+  year: 2025
+  who: 나츠키 스바루
+  line: null
+  look: 스바루가 계단을 오르는 짧은 클립에 phonk·슬로우드·베이스 부스트 음악을 얹은 편집. 계단·검은 실루엣·불길한 표정이 나오면 "Subaru"/"Aura Monster"라고 반응하는 식으로
+    쓴다.
+  verified: checked
+  src: https://knowyourmeme.com/memes/aura-monster-subaru-walking-up-stairs
+  src2: https://namu.wiki/w/Aura%20Monster
+fetch:
+  query:
+  - Aura Monster
+  - Subaru walking up stairs
+  - 스바루 계단 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=rVAfuDar-lg
+    start: '0:08.0'
+    end: '0:14.0'
+    note: 어두운 보라빛 아우라 속에 서 있는 스바루 실루엣(0:08)에서 계단 컷(0:12)으로 넘어가는 팬 MMV 대표 장면 (0:04에는 불길한 미소 클로즈업)
+  local: null
+meaning: 계단만 올라도 최종 보스처럼 꾸미는 밈
+explain: 애니메이션 'Re:제로'의 주인공 스바루가 계단을 오르는 팬 애니메이션에 묵직한 음악을 얹은 편집에서 퍼졌다. 원래의 심각한 사연은 빼고 뿜어 나오는 분위기만 과장한다. 별것 아닌 걸음걸이를
+  무시무시하게 띄울 때 쓴다.
+meaning_en: Making someone climbing stairs look like a final boss with massive aura
+emotion:
+- 과장
+- 웃김
+- 압도
+use_when:
+- 시험을 망친 친구가 말없이 도서관 계단을 오를 때
+- 치킨값 내기에서 진 팀원이 비장하게 계산하러 갈 때
+- 월요일 아침 팀장님이 굳은 얼굴로 사무실 계단을 올라올 때
+- 동생이 자기 간식을 먹은 범인을 찾으러 2층으로 올라올 때
+use_when_en:
+- When a friend who bombed the exam silently climbs the library stairs
+- When the loser of the chicken bet solemnly goes to pay
+- When the boss comes up the office stairs stone-faced on Monday
+- When your sibling marches upstairs to find who ate their snack
+avoid:
+- 원작 6장의 살인 선언 장면을 모르는 사람에게 진지하게 소개하기
+avoid_en:
+- Seriously explaining it to people who don't know the original murder-vow scene
+swap:
+  keep:
+  - 계단+느린 걸음+저음 BGM
+  - 원작 맥락 없이 아우라만 과장
+  change:
+  - 계단 올라가는 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 계단을 오르는 뒷모습을 아래에서 느리게 찍고, 낮게 깔리는 베이스 음악과 'Aura Monster' 글자를 얹는다.
+  example:
+    situation: 도서관 계단 올라가는 시험 전날의 나 (아우라 BGM)
+    text: Aura Monster
+    situation_en: Me climbing the library stairs before the exam (aura BGM)
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-08
+risk:
+  level: high
+  note: 애니메이션과 팬 애니메이션 원본이라 클립을 직접 쓰면 저작권 위험이 커요. 계단 영상과 음악 조합만 흉내 내면 위험이 낮아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 나츠키 스바루
+  works:
+  - Re:제로부터 시작하는 이세계 생활
+  situations:
+  - 계단
+  - 아우라
+  - 입장
+  - 압도
+  - 브레인롯
+  see:
+  - 계단
+  - 검은 실루엣
+  - 남자
+  - 애니 캐릭터
+  topic:
+  - 애니·만화
+  - 인터넷 문화
+  - 효과음
+  from:
+  - 리제로
+  find:
+  - 계단 올라가는 장면
+  - 압도적인 아우라
+  - 최종 보스 등장
+  - 불길한 걷기
+  - 베이스 음악 영상
+  - 걷기만 해도 멋짐
+variants:
+- text: 아우라 몬스터? ㄴㄴ 걷기 몬스터 ㅋㅋ
+  note: 디시 리제로 갤 글 제목, 본문 '아우라 몬스터의 시대가 지나고 이제 walking monster다'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=rezero&no=491897
+  best: true
+  text_en: 아우라 몬스터 (aura monster)? Nope, walking monster lol
+  note_en: DC Inside Re:Zero board title; "now it's walking monster"
+- text: Subaru everytime he sees stairs..
+  note: '유튜브 쇼츠 제목 (#meme #relatable)'
+  src: https://www.youtube.com/shorts/cVD8p4neMMs
+  note_en: 'YouTube Shorts title (#meme #relatable)'
+- text: HAPPY BIRTHDAY DANIEL (AI 스바루의 비장한 생일 축하 영상, 2026-05 틱톡)
+  note: 나무위키 파생 밈
+  src: https://namu.wiki/w/Aura%20Monster
+  use: false
+- text: Subaru stairs - Bro didn't stand a chance
+  note: 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/nKEfSxMOqQ8
+  note_en: YouTube Shorts title
+- text: subaru climbing stairs 85.67% accuracy
+  note: 'Know Your Meme ''Various Examples''에 실린 틱톡 캡션: 계단 장면을 따라 함'
+  src: https://knowyourmeme.com/memes/aura-monster-subaru-walking-up-stairs
+  note_en: 'Know Your Meme ''Various Examples'' TikTok caption: copies stairs scene'
+- text: 헬스장 새로 끓은 아우라 몬스터와 에밀리아
+  note: 디시 리제로 갤 글 제목, 계단 오르는 스바루를 헬스장 등록한 사람으로 그린 팬아트를 올림
+  src: https://gall.dcinside.com/mgallery/board/view/?id=rezero&no=499422
+  text_en: The 아우라 몬스터 (aura monster) who just joined the gym, and Emilia
+  note_en: DC Re:Zero gallery title; fan art of Subaru as a gym newbie

@@ -1,0 +1,112 @@
+id: yeoreobun-jeo-sang-badasseoyo
+name:
+  ko: 여러분 저 상 받았어요 (…제거대상)
+  en: Everyone, I won an award! (…the 'removal target' award)
+aliases:
+- 여러분저상받았어요
+- 제거대상
+- 처리대상
+- 그냥 상도 아니고 대상
+kind: format
+origin:
+  region: kr
+  source: X(트위터) 글 밈 (2026-06 확산)
+  year: 2026
+  who: X 이용자들
+  line: 여러분 저 상 받았어요. 그냥 상도 아니고 대상이래요. (제거대상)
+  look: 수상 소식처럼 기대를 한껏 올린 뒤 마지막에 '제거대상·처리대상' 같은 '대상' 단어였다고 밝히는 짧은 글 반전.
+  verified: web
+  src: https://onmeme.com/yeoreobun-jeo-sang-badasseoyo
+  src2: https://maily.so/trendaword/posts/2nznq3n6zp5
+fetch:
+  query:
+  - 여러분 저 상 받았어요 제거대상
+  - 여러분저상받았어요 밈
+  urls: []
+  local: null
+meaning: 상 받은 척하다 '제거대상'이라는 말장난
+explain: 2026년 6월 X에서 퍼진 글 형식이다. '그냥 상도 아니고 대상'이라고 잔뜩 기대를 올린 뒤 '제거대상'이었다고 밝힌다. 안 좋은 소식을 자랑거리처럼 꺼내며 스스로를 놀릴 때 쓴다.
+meaning_en: Announcing trouble as if it were a grand prize
+emotion:
+- 반전
+- 자조
+- 웃김
+use_when:
+- 다이어트를 미루다 건강검진에서 관리 대상이 됐을 때
+- 지각이 쌓여 팀장 면담 대상에 올랐을 때
+- 과제를 안 내서 교수님 상담 대상이 됐을 때
+- 약속에 늘 늦어 친구들 벌금 대상 1호가 됐을 때
+use_when_en:
+- When a checkup makes you a case to monitor
+- When lateness puts you on the boss's meeting list
+- When missed homework earns you a professor's talk
+- When you're first in line for the late fine
+avoid:
+- 진짜 징계·해고를 당한 사람에게 쓰기
+avoid_en:
+- Using it on someone who was really disciplined or fired
+swap:
+  keep:
+  - '''그냥 상도 아니고 대상'' 기대 높이기'
+  - 끝의 '대상' 반전
+  change:
+  - '''제거대상'' 자리의 대상 단어'
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 축하 효과음과 함께 '대상'까지 띄운 다음 소리를 끊고 앞에 '제거'를 붙인다.
+  example:
+    situation: 학사경고 안내 메일
+    text: 여러분 저 상 받았어요. 그냥 상도 아니고 학사경고 '대상'
+    situation_en: Academic warning email
+    text_en: I won a prize! A '대상' (target)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  popular_since: 2026-06
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - X(트위터)
+  situations:
+  - 반전
+  - 수상
+  - 자조
+  - 탈락
+  - 말장난
+  see:
+  - 트로피
+  topic:
+  - 인터넷 문화
+  - 말투·대사
+  find:
+  - 수상 소식 반전
+  - 상 받았다 낚시
+  - 대상 말장난
+  - 제거대상
+  - 수상 소감 포장
+  - 탈락 위기
+  - 기대 올리고 반전
+  - 곤란한 처지 포장
+variants:
+- text: 발등튀김 매번 튀기다가 처리대상 받아버림
+  note: 뉴스레터 트렌드어워드에 실린 예
+  src: https://maily.so/trendaword/posts/2nznq3n6zp5
+  text_en: After always leaving things to the last minute (발등튀김), I won the 처리대상 ('to be dealt with' award)
+  note_en: Usage example described by Trend A Word
+- text: 다이어트 미루던 나, 드디어 제거대상이란 상을 받음
+  note: 뉴스레터 트렌드어워드에 실린 예
+  src: https://maily.so/trendaword/posts/2nznq3n6zp5
+  best: true
+  text_en: Me, who kept putting off my diet, finally won the "target for removal" award
+  note_en: Trend A Word usage example

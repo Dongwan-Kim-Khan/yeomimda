@@ -1,0 +1,118 @@
+id: sarami-animunida
+name:
+  ko: 사람이 아니무니다
+  en: I Am Not Human
+aliases:
+- 갸루상 사람이 아니무니다
+- 사람이 아니므니다
+- 아니무니다
+kind: scene
+origin:
+  region: kr
+  source: 개그콘서트 (KBS2) 〈멘붕스쿨〉
+  year: 2012
+  who: 갸루상(박성호 분)
+  line: 사람이 아니무니다
+  look: 금발 가발과 짙은 눈화장을 하고 세일러복 차림으로 앉은 박성호가 진지하게 '사람이 아니무니다'라고 말하는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EB%A9%98%EB%B6%95%EC%8A%A4%EC%BF%A8
+  src2: https://www.hani.co.kr/arti/culture/entertainment/547946.html
+fetch:
+  query:
+  - 개그콘서트 멘붕스쿨 갸루상 사람이 아니무니다
+  - 박성호 갸루상 사람이 아니무니다
+  urls:
+  - url: https://www.youtube.com/watch?v=dqYbN7suDXk
+    start: '1:27.0'
+    end: '1:31.1'
+    note: KBS Entertain — 2020년 특집 출연분, 박성호가 갸루상 분장으로 '사람이 아니무니다'라고 두 번 말하는 장면
+  local: null
+meaning: 상식 밖의 행동이나 터무니없는 상태를 뻔뻔하고 해맑게 부정할 때 쓰는 말
+explain: KBS2 〈개그콘서트〉 코너 〈멘붕스쿨〉에서 일본 유학생 '갸루상'으로 나온 박성호가 유행시킨 대사다. 국적을 묻자 일본인도 한국인도 아니고 '사람이 아니무니다'라고 답해 웃음을 줬다.
+  도저히 이해 못 할 실수나 엉뚱한 기행을 장난스레 넘길 때 쓴다.
+meaning_en: An absurd catchphrase by Park Sung-ho's 'Gyaru-san' character on 2012 Gag Concert's 'Menbung School',
+  cheerfully denying even being human.
+emotion:
+- 황당
+- 엉뚱
+- 해맑음
+- 웃김
+use_when:
+- 밤새 벼락치기하다가 아침에 좀비처럼 등교한 내 꼴을 볼 때
+- 친구가 추운 한겨울에 반바지 입고 아이스 아메리카노를 마실 때
+- 게임에서 인간이라고 믿기 힘든 실수로 자폭해 버렸을 때
+- 배달 음식을 혼자 3인분 시켜 놓고 다 먹어 치웠을 때
+use_when_en:
+- When seeing yourself shuffle into class like a zombie after an all-nighter
+- When a friend wears shorts and drinks iced coffee in freezing winter
+- When pulling off a game blunder so wild it defies human logic
+- When finishing a three-person delivery order all by yourself
+avoid:
+- 특정 국적이나 일본 문화를 비하·조롱하는 맥락
+- 외모나 장애를 비인간화해 놀리는 영상
+avoid_en:
+- Contexts mocking or stereotyping Japanese people or culture
+- Videos dehumanizing someone for their appearance or disability
+swap:
+  keep:
+  - '''~이 아니무니다'' 어미'
+  - 해맑고 진지한 표정으로 선 긋는 톤
+  change:
+  - '''사람'' 자리의 부정할 정체나 상태'
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 4초쯤, 말도 안 되는 행동 직후 잘라 넣는다. 국적 비하 자막은 쓰지 않는다.
+  example:
+    situation: 과제 마감 당일 새벽 4시까지 카페인만 4잔째 마실 때
+    text: 사람이 아니무니다
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2012-07
+risk:
+  level: high
+  note: 방송 개그 코너 장면이라 저작권은 방송사에 있고, 특정 국적 희화화로 들리지 않게 써야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박성호
+  works:
+  - 개그콘서트
+  situations:
+  - 기행
+  - 황당
+  - 자기비하
+  - 밤샘
+  - 부정
+  see:
+  - 금발 가발
+  - 짙은 눈화장
+  - 세일러복
+  - 여장
+  topic:
+  - 코미디
+  - 예능
+  - 말투·대사
+  from:
+  - 개그콘서트
+  find:
+  - 갸루상 유행어
+  - 박성호 여장 화장
+  - 사람이 아니므니다
+  - 멘붕스쿨 일본 유학생
+  - 제정신 아닐 때 쓰는 짤
+variants:
+- text: 이거슨 인터뷰가 아니무니다
+  note: 스타뉴스 박성호 인터뷰 기사 제목
+  src: https://www.starnewskorea.com/broadcast-show/2012/08/10/2012080918460964075
+  text_en: This is not an interview
+  note_en: StarNews interview headline featuring Park Sung-ho

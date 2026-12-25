@@ -1,0 +1,107 @@
+id: nunsaram-gija
+name:
+  ko: 눈사람 기자
+  en: Snowman Reporter (KBS 2010)
+aliases:
+- 폭설 기자
+- KBS 눈사람 기자
+- 2010 폭설 눈사람
+kind: scene
+origin:
+  region: kr
+  source: KBS 뉴스 폭설 현장 생방송 (2010)
+  year: 2010
+  who: null
+  line: null
+  look: 폭설이 쏟아지는 야외에서 시간대마다 머리와 어깨에 눈이 수북이 쌓여 가는 리포터
+  verified: checked
+  src: https://sports.donga.com/ent/article/all/20100104/25193810/2
+  src2: https://www.mediatoday.co.kr/news/articleView.html?idxno=85223
+fetch:
+  query:
+  - KBS 2010 폭설 눈사람 기자
+  urls:
+  - url: https://www.youtube.com/watch?v=7mYPIds26Js
+    start: '0:37.9'
+    end: '0:43.5'
+    note: KBS 한국방송 — 2010년 1월 4일 폭설 중계에서 머리와 어깨에 눈이 쌓인 기자
+  local: null
+meaning: 온몸으로 악천후를 견디며 일하는 모습을 빗댄 장면
+explain: 2010년 1월 4일 서울에 폭설이 내린 아침, KBS 뉴스 야외 중계를 하던 기자가 눈을 그대로 맞아 머리와 어깨가 하얗게 덮인 장면이다. 6시·7시·8시 화면을 나란히 놓은 캡처가
+  화제가 됐다. 궂은 날씨에도 자리를 못 뜨고 버틸 때 쓴다.
+meaning_en: A 2010 KBS News morning broadcast scene where a field reporter got progressively buried in snow during
+  a record Seoul storm, used for enduring brutal weather or duty.
+emotion:
+- 짠함
+- 웃김
+- 성실
+- 공감
+use_when:
+- 갑작스러운 폭설에 우산 없이 정류장에서 버스를 기다릴 때
+- 야외 근무나 조교 일을 하느라 한파에 꼼짝 못 하고 서 있을 때
+- 겨울 캠핑이나 군대 제설 작업 뒤 몸이 온통 눈으로 덮였을 때
+- 시간이 지날수록 상황이 점점 가혹해지는 과정을 비교할 때
+use_when_en:
+- When waiting for a bus in sudden heavy snow with no umbrella
+- When stuck standing outdoors in freezing wind for work or event staff duty
+- When covered head to toe in snow after camping or winter shoveling
+- When comparing hour-by-hour photos of a situation getting worse
+avoid:
+- 실제 재난 피해자나 부상자를 웃음거리로 삼는 영상
+- 방송사 뉴스 화면을 허락 없이 상업 콘텐츠에 쓰기
+avoid_en:
+- Mocking real disaster victims or injured people
+- Using news broadcast clips inside commercial content without permission
+swap:
+  keep:
+  - 시간대별로 눈이 더 쌓여 가는 대비 구도
+  change:
+  - 쌓이거나 늘어나는 대상
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 시각 자막과 함께 3컷으로 이어 붙여 변화가 한눈에 보이게 연출한다.
+  example:
+    situation: 한 시간마다 책상 위 서류가 점점 쌓여 갈 때
+    text: 6시, 7시, 8시… 눈사람 기자 되는 중
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2010-01
+risk:
+  level: high
+  note: KBS 뉴스 방송 장면이라 영상·캡처 원본을 그대로 쓰면 저작권과 초상권 문제가 생길 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - KBS 뉴스
+  situations:
+  - 폭설
+  - 출근길
+  - 고생
+  - 야외 근무
+  see:
+  - 눈 쌓인 어깨
+  - 마이크
+  - 야외 생방송
+  - 시간대별 비교
+  topic:
+  - 뉴스
+  - 표정 짤
+  - 회사
+  from:
+  - KBS 뉴스
+  find:
+  - 2010년 서울 폭설 기자
+  - 6시 7시 8시 눈사람
+  - 눈 맞으며 생방송
+  - 겨울 한파 출근길 짤

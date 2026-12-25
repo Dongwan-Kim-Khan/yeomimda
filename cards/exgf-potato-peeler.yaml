@@ -1,0 +1,139 @@
+id: exgf-potato-peeler
+name:
+  ko: 전여친 감자칼
+  en: null
+aliases:
+- 전남친 감자칼
+- 전여친 감자칼
+- 이별템
+- 감자칼 품절 대란
+kind: line
+origin:
+  region: kr
+  source: 2026년 10월, 옛 여자친구가 감자칼만은 돌려받고 싶어 했다는 스레드 사연
+  note: 2018년의 '전남친 토스트'처럼 옛 연인과 얽힌 물건 이야기로 함께 거론된다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/289
+fetch:
+  query:
+  - 전여친 감자칼
+  urls:
+  - url: https://www.youtube.com/watch?v=La46pnJPArk
+    start: '0:36.3'
+    end: '0:41.0'
+    note: 화제의 빨간 양면 감자칼을 카메라에 들어 보이며 '1,100원' 비교 리뷰하는 장면 (0:01.3 '요즘 전여친 감자칼이 난리 났잖아'; 스레드 원글은 영상 없음)
+  - url: https://www.youtube.com/watch?v=aLF3YHUvm7E
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=L7cq1Gx7MVE
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=2TftzygKIz0
+    start: null
+    end: null
+    note: 2026-10-26에 올라온 소규모 후기 쇼츠(35초) '요즘 난리난 전 남친 감자칼 사용 후기'. 원글은 2026-10 스레드의 '헤어진 여자친구가 연락해 감자칼을 돌려달라고 했다'는
+      글인데 주소는 못 찾음. 문구 밈이라 시각은 없음.
+  local: null
+meaning: 헤어진 뒤에도 돌려 달랄 만큼 좋다는 감자칼
+explain: 헤어진 연인이 굳이 연락해 감자칼만은 보내 달라더라는 2026년 10월의 스레드 글이 시작이다. 얼마나 좋길래 그러냐며 구매 인증이 이어졌다. 이별해도 놓치기 싫을 만큼 탐나는 물건을
+  말할 때 쓴다.
+meaning_en: 'From a viral Threads post: an ex left everything behind but insisted on getting her potato peeler back
+  — now a breakup-item meme.'
+emotion:
+- 황당
+- 웃픔
+use_when:
+- 이사 나가는 룸메이트가 다른 건 두고 칼만 챙길 때
+- 헤어진 친구가 보조배터리만은 돌려 달라고 할 때
+- 짐을 정리하며 주방용품 하나는 절대 못 준다고 할 때
+- 써 본 물건이 너무 좋아 누구에게도 넘기기 싫을 때
+use_when_en:
+- When your moving roommate leaves everything but takes the knife
+- When an ex-friend wants only the power bank back
+- When you refuse to give up one kitchen tool while splitting stuff
+- When something works so well you won't part with it
+avoid:
+- 실제 전 연인을 조롱하는 용도
+- 스레드 원글을 출처 없이 인용하기
+- 이별을 실제 피해로 겪은 사람 앞에서 쓰기
+avoid_en:
+- Mocking a real ex-partner
+- Quoting the original Threads post without credit
+- Using it in front of someone truly hurt by a breakup
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: '''다른 건 다 가져''라는 대화창 뒤에 감자칼을 눈부신 효과와 함께 크게 비춘다.'
+  example:
+    situation: 자취방 이사하며 짐 정리
+    text: 다 두고 가도 감자칼은 챙긴다
+    situation_en: Packing up to move out of my studio
+    text_en: Leave everything else, but take the potato peeler
+tts:
+  ok: true
+  read: 전여친도 / 잊지 못한 / **감자칼**~
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-10
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 뿅뿅 지구오락실3
+  - 침착맨(영상)
+  situations:
+  - 이별
+  - 미련
+  - 품절 대란
+  - 구매 인증
+  - 이별템
+  - 스레드
+  - 공동구매
+  see:
+  - 감자칼
+  - 칼
+  topic:
+  - 연애
+  - 쇼핑
+  - 음식
+  - 인터넷 문화
+  from:
+  - 침착맨
+  find:
+  - 이별 후 돌려받을 물건
+  - 헤어진 커플 물건
+  - 감자 깎는 칼
+  - 품절 대란
+  - 스레드 화제 글
+  - 전 애인 요구
+  - 주방용품 유행
+  - 이별 이야기
+variants:
+- text: 오늘만 300명 넘게 구매했다는 전여친 감자칼
+  note: 더쿠 글 제목, 감자칼이 갑자기 잘 팔린 날
+  text_en: The ex-girlfriend potato peeler that 300+ people bought today alone
+  note_en: Theqoo post title, the day the peeler suddenly sold out fast
+  src: https://theqoo.net/square/4386179111
+  best: true
+- text: SNS 난리난 전여친 감자칼 솔직히 말씀 드립니다
+  note: 유튜브 제목, 직접 깎아 보는 리뷰
+  text_en: My honest take on the ex-girlfriend peeler all over social media
+  note_en: YouTube title, a hands-on review
+  src: https://www.youtube.com/watch?v=La46pnJPArk

@@ -1,0 +1,145 @@
+id: mongga-haengbokhaji-anatji
+name:
+  ko: 덴지는 뭔가 행복하지 않았지?
+  en: null
+aliases:
+- 포치타 유언
+- 체인소 맨 결말 밈
+- 뭔가 행복하지 않았지
+- 체인소맨 231화 유언
+- 포치타 덴지 유언 패러디
+- 행복하지 않았지 패러디
+kind: line
+origin:
+  region: kr
+  source: 체인소 맨 (후지모토 타츠키) 231화, 포치타가 덴지에게 한 말. 결말(급전개·세계 초기화) 비판·조롱 속에 밈화
+  year: null
+  who: 포치타
+  line: …덴지에게 소중한 가족이 생겼을 때, 가고 싶었던 학교에 갈 수 있었을 때, 그리고… 아사와 서로 이해했을 때, 덴지는 뭔가 행복하지 않았지?
+  look: 포치타와 덴지가 심상세계에서 마주 보는 만화 컷 / 덴지의 표정이 가라앉는 장면
+  verified: web
+  src: https://namu.wiki/w/%EB%AD%94%EA%B0%80%20%ED%96%89%EB%B3%B5%ED%95%98%EC%A7%80%20%EC%95%8A%EC%95%98%EC%A7%80%3F
+fetch:
+  query:
+  - 체인소맨 포치타 덴지 행복하지 않았지
+  - 뭔가 행복하지 않았지 밈
+  urls: []
+  local: null
+meaning: 행복해 보이는 순간에 정말 행복했냐고 묻는 말
+explain: 만화 '체인소 맨' 231화에서 포치타가 덴지에게 건넨 말이다. 급한 결말을 놀리는 분위기 속에서 밈이 됐다. 좋은 일을 줄줄이 말한 뒤 '그런데 뭔가 행복하지 않았지?'라고 찬물을 끼얹을
+  때 쓴다.
+meaning_en: '''You weren''t really happy, were you?'' — sarcastically puncturing a happy moment.'
+emotion:
+- 허무
+- 깨달음
+- 비꼼
+use_when:
+- 방학을 손꼽았는데 사흘 만에 할 일이 없어 멍할 때
+- 원하던 회사에 붙고 첫 주에 학교가 그리워질 때
+- 게임 최고 등급을 찍고 나서 접속하기 싫어질 때
+- 비싼 새 휴대폰을 사고 하루 만에 시들해질 때
+use_when_en:
+- When the vacation you craved leaves you blank by day three
+- When you miss school in your first week at the dream job
+- When you hit the top rank and stop wanting to log in
+- When the new phone loses its shine in a day
+avoid:
+- 스포일러(결말부)를 모르는 시청자에게 설명 없이 쓰기
+- '''~했을 때'' 문형을 깨고 문장을 바꿔 쓰기'
+- 진짜 우울·상실을 겪는 사람을 놀리는 쪽으로 쓰기
+avoid_en:
+- Using it unexplained on viewers who don't know the spoiler (the ending)
+- Breaking the 'when ~' pattern and rewording the sentence
+- Making fun of people going through real depression or loss
+swap:
+  keep:
+  - '''~했을 때 ... 뭔가 행복하지 않았지?'' 문형'
+  change:
+  - 앞의 좋았던 일 나열
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 좋은 일 세 가지를 차례로 띄운 뒤, 소리를 끊고 이름을 바꾼 질문 한 줄을 남긴다.
+  example:
+    situation: 좋은 일 나열 후 반전
+    text: 장학금 받고, 알바 붙고, 종강했을 때… 나는 뭔가 행복하지 않았지?
+    situation_en: A twist after listing good things
+    text_en: Got a scholarship, a job, term ended… I wasn't really happy, was I?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 일본 만화 체인소 맨의 장면과 대사예요. 결말 스포일러가 있으니 주의하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 포치타
+  - 덴지
+  - 아사
+  - 후지모토 타츠키
+  - 야가미 라이토
+  works:
+  - 체인소 맨
+  - 데스노트
+  situations:
+  - 추억 미화
+  - 과거 회귀
+  - 그때가 행복했음
+  - 결말 비판
+  - 불행한 과거
+  - 고생이 더 좋았던 시절
+  - 회귀물
+  see:
+  - 만화 캐릭터
+  - 소년
+  - 악마
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 체인소 맨
+  - 데스노트
+  find:
+  - 사실 행복하지 않았지
+  - 결말 조롱
+  - 만화 마지막 장면
+  - 행복한 척 비꼬기
+  - 급전개
+  - 가라앉은 표정
+  - 심상세계 대화
+  - 결말 비판 밈
+variants:
+- text: '"페라리에서 베텔은 뭔가 행복하지 않았지?"'
+  note: '디시 F1 갤 글 제목: 실제 선수의 팀 시절에 대입'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=formula1&no=1730443
+  best: true
+  text_en: '"Vettel wasn''t really happy at Ferrari, was he?"'
+  note_en: DC F1 gallery title; applied to a real driver's team years
+- text: (데스노트 야가미 라이토 버전)
+  note: 결말 비판 중 '다른 만화에 적용하면 명장면'이라며 라이토를 대입한 버전이 크게 공감받아 변주 유행이 시작
+  src: https://namu.wiki/w/%EB%AD%94%EA%B0%80%20%ED%96%89%EB%B3%B5%ED%95%98%EC%A7%80%20%EC%95%8A%EC%95%98%EC%A7%80%3F
+  use: false
+- text: (주인공 불행의 원흉이 이 대사를 말하는 구도)
+  note: 원흉 격 인물이 말하도록 왜곡한 변형, 반대로 현재가 불행한 주인공을 위로하는 훈훈한 변형도 있음
+  src: https://namu.wiki/w/%EB%AD%94%EA%B0%80%20%ED%96%89%EB%B3%B5%ED%95%98%EC%A7%80%20%EC%95%8A%EC%95%98%EC%A7%80%3F
+  use: false
+- text: '???: 샹치는 뭔가 행복하지 않았지?'
+  note: '디시 MCU 갤 글 제목: 영화 캐릭터에 대입'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=mceu&no=18949
+  text_en: '???: Shang-Chi wasn''t really happy, was he?'
+  note_en: 'DC MCU gallery title: applied to a film character'
+- text: 간붕쿤은.. 뭔가 행복하지 않았지?
+  note: '디시 간호사 갤 글 제목: 갤 이용자(간붕이)를 넣어 자조'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=registerednurse&no=181181
+  text_en: Ganbung-kun.. you weren't really happy, were you?
+  note_en: DC Inside nurse board title; self-mocking with the user nickname

@@ -1,0 +1,123 @@
+id: moreumyeon-majayajyo
+name:
+  ko: 모르면 맞아야죠
+  en: If you don't know it, you take the hit (Tekken Crash)
+aliases:
+- 모르나요 모르면 맞아야죠
+- 십단 콤보 모르면 맞아야죠
+- 철권 명언
+kind: scene
+origin:
+  region: kr
+  source: MBC GAME 〈TEKKEN CRASH〉 시즌 2 (8강 B조 최종전)
+  year: 2009
+  who: 해설자 Nin (TEKKEN CRASH 중계)
+  line: 모르면 맞아야죠
+  look: 철권 대회에서 쿠마가 10단 콤보로 상대를 구석에 몰아 KO시키고 해설이 격정적으로 외치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%AA%A8%EB%A5%B4%EB%A9%B4%20%EB%A7%9E%EC%95%84%EC%95%BC%EC%A3%A0
+  src2: https://www.gameple.co.kr/news/articleView.html?idxno=208455
+fetch:
+  query:
+  - 모르면 맞아야죠 원본
+  - 테켄 크래쉬 한쿠마 모르면 맞아야죠
+  urls:
+  - url: https://www.youtube.com/watch?v=EY21pu_Co9Y
+    start: '0:06.0'
+    end: '0:12.0'
+    note: 2009 TEKKEN CRASH 시즌 2에서 한쿠마의 쿠마가 10단 콤보를 넣자 해설이 '모르면 맞아야죠'를 외치는 장면
+  local: null
+meaning: 미리 알고 대비하지 못했으니 그대로 당할 수밖에 없다는 자조
+explain: 2009년 격투게임 대회 〈TEKKEN CRASH〉 시즌 2에서 한쿠마의 쿠마가 RaN의 크리스티에게 10단 콤보를 넣는 장면에서 해설자 Nin이 '모르나요! 모르나요! 모르면 맞아야죠!'라고
+  외친 말이다. 이후 게임뿐 아니라 규칙·정보를 몰라 손해 보는 상황을 웃프게 표현할 때 쓴다.
+meaning_en: A legendary Tekken Crash season 2 commentary call shouted as Kuma landed a rare 10-hit combo; used whenever
+  you suffer the consequences of not knowing a rule or trick.
+emotion:
+- 웃김
+- 당황
+- 체념
+- 격정
+use_when:
+- 수강신청 공지를 안 읽고 필수 교양을 놓쳤을 때
+- 시험 범위가 바뀐 줄 모르고 예전 자료만 공부했을 때
+- 할인 쿠폰 조건을 안 보고 정가로 결제했을 때
+- 게임 보스 패턴을 처음 봐서 그대로 전멸했을 때
+use_when_en:
+- When you miss a required class because you skipped the registration notice
+- When you study old notes unaware the exam scope changed
+- When you pay full price after missing a coupon's fine print
+- When a game boss wipes your party with a move you've never seen
+avoid:
+- 실제 폭행이나 체벌을 정당화하는 맥락
+- 초보자나 신입을 악의적으로 비웃고 따돌리는 글
+avoid_en:
+- Justifying real violence or physical punishment
+- Cruelly mocking beginners or new hires
+swap:
+  keep:
+  - '''모르나요?'' 연타 뒤 ''모르면 맞아야죠'' 폭발'
+  - 다급한 해설 톤
+  change:
+  - 몰랐던 정보·규칙
+  - 당하게 된 불이익
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 원본 중계의 '모르나요' 세 번과 '모르면 맞아야죠' 6초를 실수 직후에 바로 붙인다.
+  example:
+    situation: 약관 안 읽고 눌렀다가 자동결제 문자 왔을 때
+    text: 모르나요? 모르나요? 모르면 맞아야죠!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2009
+risk:
+  level: high
+  note: 게임 대회 방송 화면과 게임 그래픽이라 해설 말투만 따 쓰는 게 안전해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - Nin
+  - 한쿠마
+  - RaN
+  works:
+  - TEKKEN CRASH
+  - 철권
+  situations:
+  - 정보 부족
+  - 실수
+  - 당황
+  - 게임
+  - 격투게임
+  see:
+  - 격투게임 화면
+  - 곰 캐릭터
+  - KO 글자
+  - 대회 중계
+  topic:
+  - 게임
+  - 스포츠
+  - 말투·대사
+  from:
+  - 철권
+  - TEKKEN CRASH
+  find:
+  - 철권 해설 명대사
+  - 10단 콤보 모르나요
+  - 곰 캐릭터 구석 콤보
+  - 격겜 불문율 밈
+  - 모르면 맞는 게임
+variants:
+- text: 모르면 맞아야 한다
+  note: 격투게임 기사·리뷰에서 장르 특성을 가리킬 때 자주 쓰이는 변형
+  src: https://www.gameple.co.kr/news/articleView.html?idxno=208455
+  text_en: If you don't know it, you have to take the hit
+  note_en: Common phrasing in gaming articles describing fighting-game knowledge checks

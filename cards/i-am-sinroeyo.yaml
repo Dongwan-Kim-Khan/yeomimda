@@ -1,0 +1,138 @@
+id: i-am-sinroeyo
+name:
+  ko: I am신뢰에요~
+  en: null
+aliases:
+- I am신뢰
+- I am ~에요
+- 맑은청조체
+- 휴먼청조체
+kind: line
+origin:
+  region: kr
+  source: 전청조 카카오톡 대화(로알남 공개, JTBC) — 전청조 혼인빙자 사기 사건
+  year: 2023
+  who: 전청조
+  line: But your friend랑 같이 있으면 I am신뢰에요~
+  look: 카카오톡 채팅 캡처 원문. 한국어·영어를 섞은 어설픈 말투가 포인트
+  verified: checked
+  src: https://namu.wiki/w/I%20am%EC%8B%A0%EB%A2%B0%EC%97%90%EC%9A%94~
+fetch:
+  query:
+  - I am신뢰에요 전청조 카톡 원본
+  - I am 신뢰에요 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=gSz4sKeX3CU
+    start: '0:08.5'
+    end: '0:12.0'
+    note: 뉴스TVCHOSUN(공식) — 전청조 카카오톡 캡처 원문이 뉴스 화면에 그대로 나오는 장면(0:26~0:29에 확대 재등장).
+  local: null
+meaning: 어설프게 영어를 섞어 말하는 말투를 흉내 내는 말
+explain: 2023년 화제가 된 사기 사건에서 공개된 카카오톡 대화 속 문장이다. 쉬운 말은 영어로, 어려운 말은 한국어로 쓰는 어색함이 웃음거리가 됐다. 영어를 섞어 있어 보이려는 말투를 흉내
+  낼 때 쓴다.
+meaning_en: '''I am trust-yo'': mimicking clumsy, showy mixing of English into Korean.'
+emotion:
+- 비웃음
+- 어이없음
+use_when:
+- 교환학생 한 달 다녀온 친구가 문장마다 영어를 섞을 때
+- 팀장이 회의에서 쉬운 말을 전부 영어 단어로 바꿔 말할 때
+- 카페 신메뉴 설명이 조사 빼고 죄다 영어일 때
+- 친구에게 돈 빌려 달라며 괜히 영어를 섞어 믿음을 강조할 때
+use_when_en:
+- When a friend back from a month abroad sprinkles English everywhere
+- When your manager swaps every plain word for English
+- When a new menu description is all English but the particles
+- When you stress your trustworthiness in mixed English to borrow money
+avoid:
+- 사건·인물을 직접 떠올리게 하는 맥락에 쓰기(사기 피해자가 있는 사건 출신)
+- 실존 인물을 조롱하는 느낌으로 쓰기
+- 사건 카톡 캡처 원문을 그대로 쓰기(말투 틀만 쓴다)
+avoid_en:
+- Contexts that directly recall the case or person (it has fraud victims)
+- Using it in a way that feels like mocking a real person
+- Using the original chat screenshots as is (use only the speech style)
+swap:
+  keep:
+  - 한국어+영어 단어를 섞은 어색한 문장 형태
+  - '''I am신뢰에요~'''
+  change:
+  - 대상·상황 낱말만 바꾼 한영 혼용 문장
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 쓴다면 한영 혼용 허세 말투 한 줄을 새로 지어 올리고 사건·인물은 드러내지 않는다.
+  example:
+    situation: 팀플 조장 소개
+    text: But 조장이랑 같이 있으면 I am신뢰에요~
+    situation_en: Introducing the team leader
+    text_en: But with the team leader, I am신뢰에요~ (I am trust)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 실제 사기 사건에서 나온 말이라 피해자가 있어요. 사건과 인물을 드러내지 말고 말투 패러디로만 쓰세요. 피해자 비하로 비칠 수 있다는 지적도 있어요.
+  tags:
+  - real-incident
+  person_issue: true
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 전청조
+  - 로알남(카톡 공개 유튜버)
+  - 카라큘라
+  works:
+  - 전청조 혼인빙자 사기 사건(2023)
+  - JTBC 보도
+  - IVE I AM(차트 여파)
+  situations:
+  - 한영 혼용
+  - 어설픈 영어
+  - 허세
+  - 민망
+  - 말투 비웃기
+  - 사기
+  - 콩글리시
+  see:
+  - 카카오톡
+  - 채팅
+  topic:
+  - 말투·대사
+  - 인터넷 문화
+  - 뉴스
+  find:
+  - 한영 혼용 말투
+  - 어설픈 영어 섞기
+  - 콩글리시 카톡
+  - 영어 섞어 허세
+  - 카톡 대화 캡처
+  - 엉성한 영어 문장
+  - 허세 말투 놀리기
+variants:
+- text: 존슨왕 회장 I am 신뢰에요
+  note: 디시 주식 마이너갤 글 제목, 회사 대표 말을 믿는다며 비꼼
+  src: https://gall.dcinside.com/mgallery/board/view/?id=tenbagger&no=8572953
+  best: true
+  text_en: Chairman Johnson Wang, I am 신뢰에요 (I am trust)
+  note_en: DC Inside stocks board title; sarcastic "I trust the CEO"
+- text: I am ~에요.
+  note: 핵심 뒷부분만 활용하는 기본 틀
+  src: https://namu.wiki/w/I%20am%EC%8B%A0%EB%A2%B0%EC%97%90%EC%9A%94~
+  use: false
+- text: Next time에
+  note: 앞 문장에서 은근히 자주 쓰이는 부분
+  src: https://namu.wiki/w/I%20am%EC%8B%A0%EB%A2%B0%EC%97%90%EC%9A%94~
+  use: false
+- text: But ~면, I am ~에요.
+  note: 조건문까지 붙이는 긴 변형(드묾)
+  src: https://namu.wiki/w/I%20am%EC%8B%A0%EB%A2%B0%EC%97%90%EC%9A%94~
+  use: false

@@ -1,0 +1,144 @@
+id: exo-first-snow-challenge
+name:
+  ko: 엑소 첫눈 챌린지
+  en: null
+aliases:
+- 첫눈 챌린지
+- 첫 눈 챌린지
+- 첫 눈 연금
+kind: format
+origin:
+  region: kr
+  source: 엑소 '첫 눈'(2013-12 '12월의 기적' 수록곡), 2023-11-27 틱톡커 황세훈 영상에서 챌린지 시작
+  note: 해마다 겨울이면 다시 돌며, 2025년 12월 첫눈 날에는 엑소도 직접 영상을 올렸다.
+  year: 2023
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/306
+  src2: https://namu.wiki/w/%EC%B2%AB%20%EB%88%88(EXO)
+fetch:
+  query:
+  - 엑소 첫눈 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=fcAwQ_9nWhQ
+    start: '0:32.0'
+    end: '0:42.0'
+    note: EXO(공식) — 챌린지 안무를 멤버들이 연습실에서 배우는 비하인드 영상. 0~28초에 안무를 설명하고 0:32~0:42에 멤버 전원이 줄을 맞춰 스텝을 밟음.
+  - url: https://www.youtube.com/watch?v=9XPkgayydrE
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=DksdGGXeGIY
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=Hv6ej6fAGUU
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=N7gg_P0khqY
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=0G2kjL6i6kI
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 빠르게 돌린 엑소 '첫 눈'에 맞춰 추는 겨울 춤
+explain: 2023년 11월 한 틱톡 이용자가 엑소의 2013년 수록곡을 빠르게 돌려 쉬운 춤을 붙인 데서 시작됐다. 아이돌과 엑소까지 따라 추며 곡이 10년 만에 멜론 1위에 올랐다. 첫눈이 오거나
+  겨울 분위기를 낼 때 쓴다.
+meaning_en: A short-form dance challenge to a sped-up version of EXO's 2013 song 'First Snow', with side steps and
+  falling-snow hand moves.
+emotion:
+- 겨울
+- 경쾌
+use_when:
+- 첫눈이 온다는 알림에 친구를 밖으로 불러낼 때
+- 첫눈 오는 날 카페 창가에서 영상을 찍을 때
+- 겨울 방학 직전 동기들과 스텝을 맞춰 출 때
+- 눈 덮인 캠퍼스에서 손동작 영상을 남길 때
+use_when_en:
+- When a first snow alert has you calling friends outside
+- When you film by a cafe window on the first snowy day
+- When classmates match steps right before winter break
+- When you record the hand moves on a snowy campus
+avoid:
+- 음원 저작권을 확인하지 않고 쓰기
+- 첫눈·겨울이 아닌 시기에 쓰기
+- 안무 없이 곡만 쓰기
+avoid_en:
+- Contest entries or ads (music copyright)
+- Using it when it isn't first snow or winter
+- Using only the song without the choreography
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 눈 오는 바깥에서 둘 이상이 나란히 서고, 눈 내리는 손동작에서 얼굴 가까이 당겨 잡는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 엑소
+  works:
+  - 첫 눈(엑소 '12월의 기적' 수록곡)
+  - 12월의 기적
+  situations:
+  - 첫눈
+  - 겨울
+  - 댄스 챌린지
+  - 스페드업
+  - 역주행
+  - 친구와 함께
+  - 차트
+  see:
+  - 춤
+  - 눈
+  - 손동작
+  topic:
+  - 춤
+  - 아이돌
+  - 틱톡 챌린지
+  - 노래
+  from:
+  - 엑소
+  - EXO
+  find:
+  - 눈 내리는 손동작
+  - 좌우 스텝
+  - 빠르게 돌린 노래
+  - 겨울 노래 춤
+  - 첫눈 오는 날 춤
+  - 옛날 아이돌 노래
+  - 따라하기 쉬운 춤
+  - 스페드업 음원
+variants:
+- text: '이번 겨울 꼭 찍어야하는🤳 #첫눈챌린지❄️'
+  note: 김포시 유튜브의 춤 쇼츠 제목
+  text_en: 'The one you have to film this winter 🤳 #FirstSnowChallenge❄️'
+  note_en: Title of a dance short on Gimpo City's channel
+  src: https://www.youtube.com/shorts/9rPwmIMoX2s
+  best: true
+- text: '2025 12월 찐 #첫눈챌린지 - EXO(엑소)'
+  note: 12월에 올린 챌린지 춤 쇼츠 제목
+  text_en: 'December 2025, the real #FirstSnowChallenge - EXO'
+  note_en: Title of a challenge short posted in December
+  src: https://www.youtube.com/shorts/6hWHHR4lobI

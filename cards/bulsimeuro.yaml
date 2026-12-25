@@ -1,0 +1,105 @@
+id: bulsimeuro
+name:
+  ko: 불심으로 대동단결
+  en: Unite with Buddha's Mind
+aliases:
+- 김길수 포스터
+- 국태민안호국당 포스터
+- 김길수 대선 벽보
+kind: image
+origin:
+  region: kr
+  source: 제16대 대통령 선거 국태민안호국당 벽보
+  year: 2002
+  who: 김길수
+  line: 불심으로! 대동단결!
+  look: 황금색 법복을 걸친 후보 얼굴과 앞뒤에 느낌표가 붙은 구호가 크게 들어간 선거 벽보
+  verified: web
+  src: https://namu.wiki/w/%EB%B6%88%EC%8B%AC%EC%9C%BC%EB%A1%9C%20%EB%8C%80%EB%8F%99%EB%8B%A8%EA%B2%B0
+  src2: https://www.joongang.co.kr/article/21488966
+fetch:
+  query:
+  - 불심으로 대동단결
+  - 김길수 대선 포스터
+  urls: []
+  local: null
+meaning: 쓸데없는 일에 거창한 종교 구호처럼 뭉치자고 외치는 짤
+explain: 2002년 제16대 대통령 선거에 국태민안호국당 후보로 나온 김길수의 벽보 구호다. 법복 차림이 얼마 전 끝난 인기 드라마 〈태조 왕건〉의 궁예를 떠올리게 해 합성물이 쏟아졌고 유행어가
+  됐다. 장난스러운 목표를 두고 다 함께 비장하게 뭉치자고 할 때 쓴다.
+meaning_en: A 2002 minor presidential candidate's poster slogan used ironically to rally people together over trivial
+  or absurd goals.
+emotion:
+- 비장
+- 엉뚱
+- 웃김
+use_when:
+- 새벽에 야식 시킬 사람을 단톡방에서 모을 때
+- 팀플을 하루 앞두고 조원들을 급하게 결집시킬 때
+- 게임 레이드 전에 길드원들끼리 쓸데없이 비장해질 때
+- 술자리 끝까지 남을 친구들을 찾을 때
+use_when_en:
+- Rallying friends in a group chat for late-night food
+- Calling teammates together the day before a deadline
+- Getting overly dramatic before a game raid
+- Rounding up whoever is still willing to stay out drinking
+avoid:
+- 진짜 종교 행사나 추모 게시물
+- 특정 정당을 지지하거나 비판하는 정치 홍보물
+avoid_en:
+- Serious religious events or memorials
+- Real political campaign ads supporting or attacking a party
+swap:
+  keep:
+  - 느낌표가 앞뒤로 붙은 구호 호흡
+  - 거창한 비장함
+  change:
+  - '뭉치는 이유와 앞말(예: ○○심으로)'
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 이미지 카드라 벽보 원본 대신 구호 글꼴과 황금색 배경만 빌려 패러디해도 충분히 뜻이 통한다.
+  example:
+    situation: 시험 전날 새벽 스터디 인원을 모을 때
+    text: 카페인심으로! 대동단결!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 실존 인물의 선거 벽보 사진이라 광고나 상업 콘텐츠에 그대로 쓰기는 조심해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김길수
+  works: []
+  situations:
+  - 단합
+  - 모집
+  - 과장된 비장함
+  - 장난
+  see:
+  - 선거 벽보
+  - 법복
+  - 느낌표 구호
+  - 정면 얼굴
+  topic:
+  - 정치
+  - 표정 짤
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 제16대 대통령 선거
+  find:
+  - 불심 포스터
+  - 스님 대선 후보 벽보
+  - 궁예 닮은 선거 포스터
+  - 느낌표 두 개 대동단결

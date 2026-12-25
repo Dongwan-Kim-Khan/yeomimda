@@ -1,0 +1,114 @@
+id: saju-hue-boepgetseumnida
+name:
+  ko: 4주 후에 뵙겠습니다
+  en: I'll see you in four weeks (Love and War)
+aliases:
+- 사주 후에 뵙겠습니다
+- 4주 후에 뵙도록 하겠습니다
+- 사랑과 전쟁 신구
+kind: scene
+origin:
+  region: kr
+  source: 부부클리닉 사랑과 전쟁 (KBS2)
+  year: 1999
+  who: 조정위원장(신구 분)
+  line: 4주 후에 뵙겠습니다
+  look: 고층 창가가 보이는 조정실 책상에 앉은 안경 쓴 중년 남성이 담담하게 선고하는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EB%B6%80%EB%B6%80%ED%81%B4%EB%A6%AC%EB%8B%89%20%EC%82%AC%EB%9E%91%EA%B3%BC%20%EC%A0%84%EC%9F%81
+  src2: https://www.newsinside.kr/news/articleView.html?idxno=263100
+fetch:
+  query:
+  - 사랑과 전쟁 시즌1 신구 4주 후에 뵙도록 하겠습니다 KBS
+  urls:
+  - url: https://www.youtube.com/watch?v=ktfZoNnSyjs
+    start: '3:01.4'
+    end: '3:04.0'
+    note: KBS Drama — 사랑과 전쟁 조정실에서 신구가 '4주 후에 뵙도록 하겠습니다'로 마무리하는 장면
+  local: null
+meaning: 지금 결론 못 내리니 시간을 두고 다시 보자는 말
+explain: KBS2 〈부부클리닉 사랑과 전쟁〉 시즌1에서 조정위원장 신구가 이혼 위기 부부에게 숙려 기간을 주며 남긴 마무리 멘트다. 실제 방송에서는 '4주 후에 뵙도록 하겠습니다'처럼 말하기도
+  했다. 갈등이 이어질 때나 잠시 떨어져 다시 만날 일을 예고할 때 쓴다.
+meaning_en: A calm courtroom-style closing line from Love and War granting a four-week cooling-off period, used
+  playfully when pausing a conflict or announcing a temporary break.
+emotion:
+- 담담
+- 엄숙
+- 웃김
+use_when:
+- 팀원끼리 의견이 안 좁혀져 다음 회의 때 다시 정하기로 했을 때
+- 군대 훈련소나 시험 준비로 친구와 한 달쯤 못 볼 때
+- 단짝과 사소하게 다툰 뒤 서로 식힐 시간을 두기로 했을 때
+- 다이어트나 헬스를 시작하고 결과는 한 달 뒤에 보자고 선언할 때
+use_when_en:
+- When teammates can't agree and table the decision until the next meeting
+- When you won't see a friend for a month due to training or exam prep
+- When close friends take a short break after a minor argument
+- When you start a diet and announce you'll check results in a month
+avoid:
+- 실제 이혼이나 법적 분쟁으로 힘든 사람을 놀리는 글
+- 심각한 가정폭력·학대 사건에 가벼운 밈으로 붙이기
+avoid_en:
+- Mocking someone going through a real divorce or legal dispute
+- Attaching a lighthearted meme to serious domestic abuse cases
+swap:
+  keep:
+  - 차분하고 무게감 있는 마무리 톤
+  - '''4주 후'' 기간 표현'
+  change:
+  - 기간(4주→1주·내일 등)이나 다시 만날 이유
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 2.6초 안팎, 원음 그대로. 영상 맨 끝 아웃트로나 '잠시 휴식' 컷에 붙이면 잘 맞는다.
+  example:
+    situation: 친구가 다음 달 월급날에 만나서 밥 사겠다고 할 때
+    text: 4주 후에 뵙겠습니다
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2000
+risk:
+  level: high
+  note: KBS 방송 장면이라 저작권은 방송사에 있고 배우 초상권도 조심해야 해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 신구
+  works:
+  - 부부클리닉 사랑과 전쟁
+  situations:
+  - 보류
+  - 재회 예고
+  - 화해 유예
+  - 마무리
+  see:
+  - 조정실
+  - 정장
+  - 안경
+  - 어르신
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 부부클리닉 사랑과 전쟁
+  find:
+  - 사랑과 전쟁 할아버지 멘트
+  - 신구 조정위원장
+  - 숙려기간 4주 대사
+  - 사주 후에 뵙겠습니다
+  - 재판처럼 마무리하는 짤
+variants:
+- text: 4주 후에…못 뵙겠습니다
+  note: 시즌1 종영을 다룬 아시아투데이 기사 제목 패러디
+  src: https://www.asiatoday.co.kr/kn/view.php?key=234199
+  text_en: I won't be seeing you in four weeks.
+  note_en: Parodied in an Asia Today headline covering the show's season 1 finale

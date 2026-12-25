@@ -1,0 +1,102 @@
+id: sallyeoman-dao
+name:
+  ko: 살려만 다오
+  en: Just Spare My Life (Constantine XI Meme)
+aliases:
+- 살려만다오스
+- 살려만다오스 11세
+- 살려다오 로마도 황제 직위도
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 패러독스 인터랙티브 마이너 갤러리
+  year: null
+  who: 콘스탄티노스 11세(동로마 제국 마지막 황제)
+  line: 살려다오! 로마도 황제 직위도 모두 주겠다! 살려만 다오!
+  look: (역사 왜곡 유언 템플릿·디시콘)
+  verified: web
+  src: https://namu.wiki/w/%EC%BD%98%EC%8A%A4%ED%83%84%ED%8B%B0%EB%85%B8%EC%8A%A4%2011%EC%84%B8
+  src2: https://www.youtube.com/watch?v=SpQTUkyHbCI
+fetch:
+  query:
+  - 살려만다오스
+  - 콘스탄티노스 11세 살려만 다오
+  urls: []
+  local: null
+meaning: 최후까지 싸운 황제가 비굴하게 목숨을 빌었다고 지어낸 역덕 밈
+explain: 1453년 끝까지 싸우다 전사한 동로마 황제 콘스탄티노스 11세가 실은 살려 달라고 빌었다고 지어낸 농담이다. 역사 게임 커뮤니티에서 동로마를 지나치게 떠받드는 사람들을 놀리려고 퍼졌고
+  '살려만다오스'라고도 부른다. 체면을 버리고 싹싹 빌 때 쓴다.
+meaning_en: A Korean history-gamer meme jokingly rewriting Byzantine Emperor Constantine XI's heroic last stand
+  into a cowardly plea to spare his life, nicknaming him 'Sall-yeo-man-daos.'
+emotion:
+- 풍자
+- 비굴함
+- 조롱
+use_when:
+- 전략 게임에서 수도 하나만 남았는데도 항복 대신 싹싹 빌 때
+- 시험 기간에 교수님께 C만 달라며 마음속으로 구걸할 때
+- 친구와 내기에서 다 진 뒤 판돈을 깎아 달라고 매달릴 때
+- 역사 덕후 친구 앞에서 일부러 틀린 고증으로 장난칠 때
+use_when_en:
+- When you have one city left in a strategy game and beg for mercy
+- When silently begging a professor for at least a passing grade
+- When pleading to lower the stakes after already losing a bet with friends
+- When playfully baiting a history-buff friend with wildly fake lore
+avoid:
+- 실제 역사 정보·교양 영상에서 사실처럼 인용하기
+- 실제 전쟁 피해자나 희생자를 빗대는 표현
+avoid_en:
+- Presenting the fake quote as real history in educational videos
+- Comparing real war victims or tragedies to the meme
+swap:
+  keep:
+  - 모든 걸 내주겠다며 목숨만 구걸하는 과장된 문구
+  - 그럴듯한 가짜 유언 형식
+  change:
+  - 내주겠다는 대상
+  - 구걸하는 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 가짜 명언 카드처럼 진지한 궁서체 자막으로 띄운 뒤 바로 깬다는 느낌을 주면 웃기다.
+  example:
+    situation: 팀플 발표 직전 PPT가 날아가 조원들에게 빌 때
+    text: 간식도 조장 자리도 모두 주겠다! 살려만 다오!
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 커뮤니티에서 만든 역사 농담이지만 실제 기록과 정반대라 허위 사실로 오해받지 않게 맥락을 밝혀야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 비굴한 구걸
+  - 역사 드립
+  - 게임 패배
+  - 억지 왜곡
+  see:
+  - 가짜 유언 자막
+  - 황제 초상
+  - 디시콘
+  topic:
+  - 게임
+  - 말투·대사
+  - 역사
+  from:
+  - 패러독스 인터랙티브 마이너 갤러리
+  find:
+  - 로마도 황제 직위도 다 주겠다
+  - 동로마 마지막 황제 가짜 유언
+  - 비잔틴 황제 음해 밈
+  - 역덕 살려만다오

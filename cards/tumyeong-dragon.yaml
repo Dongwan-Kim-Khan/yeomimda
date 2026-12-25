@@ -1,0 +1,104 @@
+id: tumyeong-dragon
+name:
+  ko: 투명드래곤
+  en: Transparent Dragon
+aliases:
+- 투명드래곤이 울부짖었다
+- 졸라짱쎄서
+- 뒤치닥
+kind: line
+origin:
+  region: kr
+  source: 조아라 연재 인터넷 소설 〈투명드래곤〉
+  year: 2002
+  who: 뒤치닥(작가)
+  line: '"크아아아아" 드래곤중에서도 최강의 투명드래곤이 울부짓었다'
+  look: 맞춤법이 엉망인 글자로 거창한 최강 설정을 늘어놓는 텍스트 화면
+  verified: web
+  src: https://namu.wiki/w/%ED%88%AC%EB%AA%85%EB%93%9C%EB%9E%98%EA%B3%A4
+  src2: https://librewiki.net/wiki/%ED%88%AC%EB%AA%85%EB%93%9C%EB%9E%98%EA%B3%A4
+fetch:
+  query:
+  - 투명드래곤 울부짖었다
+  - 투명드래곤 뒤치닥 조아라
+  urls: []
+  local: null
+meaning: 개연성 없이 최강 설정만 밀어붙이는 황당한 글
+explain: 2002년 작가 뒤치닥이 소설 사이트 유조아(현 조아라)에 올린 판타지 소설 〈투명드래곤〉 첫 줄에서 나왔다. 엉성한 맞춤법과 무조건 이기는 허술한 전개가 오히려 웃음을 자아내 전설이
+  됐다. 말도 안 되는 억지 설정이나 과장된 무용담을 놀릴 때 쓴다.
+meaning_en: A legendary 2002 Korean amateur fantasy novel famous for broken spelling and absurdly overpowered writing,
+  used to tease shameless power fantasies.
+emotion:
+- 황당
+- 웃김
+- 과장
+use_when:
+- 어릴 때 공책에 쓴 허술한 설정 이야기를 친구들과 들추며 웃을 때
+- 게임이나 웹소설 주인공이 아무 이유 없이 무조건 다 이길 때
+- 조별 과제 발표에서 근거 없이 '우리가 최고'라고 우길 때
+- 술자리에서 과장이 심한 무용담을 장난으로 받아칠 때
+use_when_en:
+- When laughing at embarrassing, overpowered stories you wrote in a childhood notebook
+- When a game or web novel hero wins every fight with zero logic
+- When a group project slides claim 'we are the best' with no evidence
+- When playfully mocking a friend's wildly exaggerated brag
+avoid:
+- 실제로 글을 배우는 어린이나 학생의 작문을 진지하게 비웃는 영상
+- 본문 전체를 그대로 복제해 낭독하거나 출판물에 싣기
+avoid_en:
+- Seriously mocking a child's or beginner's writing
+- Reproducing or narrating the entire novel text verbatim
+swap:
+  keep:
+  - 최강의 ~
+  - 울부짖었다(또는 울부짓었다)
+  - 아무튼 다 이겼다 느낌
+  change:
+  - 투명드래곤 대신 대상 이름
+  - 배경 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 오래된 텍스트 파일 느낌의 흰 바탕 검은 글씨로 2초 띄우면 분위기가 산다.
+  example:
+    situation: 게임에서 말도 안 되게 강한 신규 캐릭터가 나왔을 때
+    text: 크아아아아 신캐 중에서도 최강의 투명드래곤이 울부짓었다
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 짧은 도입부나 패러디 문구만 쓰는 편이 안전하고, 본문 길게 옮기면 저작권 문제가 생길 수 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 뒤치닥
+  works:
+  - 투명드래곤
+  situations:
+  - 억지 설정
+  - 먼치킨
+  - 과장된 자랑
+  - 맞춤법 파괴
+  see:
+  - 텍스트 화면
+  - 웹소설 페이지
+  topic:
+  - 말투·대사
+  from:
+  - 투명드래곤
+  find:
+  - 드래곤중에서도 최강의
+  - 투명드래곤 울부짓었다
+  - 한국 최강 판타지 밈
+  - 졸라짱쎄서 소설
+  - 뒤치닥 소설

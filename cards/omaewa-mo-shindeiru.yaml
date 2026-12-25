@@ -1,0 +1,138 @@
+id: omaewa-mo-shindeiru
+name:
+  ko: 넌 이미 죽어 있다 (오마에와 모 신데이루)
+  en: Omae Wa Mou Shindeiru (You Are Already Dead)
+aliases:
+- 오마에와 모 신데이루
+- 나니
+- 너는 이미 죽어 있다
+- Nani?!
+kind: scene
+origin:
+  region: global
+  source: 북두의 권 (Fist of the North Star) TV 애니메이션
+  year: 1984
+  who: 켄시로
+  line: お前はもう死んでいる (넌 이미 죽어 있다) / なに?! (뭐라고?!)
+  look: 근육질 주인공이 등을 돌린 채 차갑게 선고하자 거구의 악당이 놀라며 'Nani?!' 외치고 붉은 실루엣으로 폭발하는 장면.
+  verified: checked
+  src: https://namu.wiki/w/%EB%84%8C%20%EC%9D%B4%EB%AF%B8%20%EC%A3%BD%EC%96%B4%20%EC%9E%88%EB%8B%A4
+  src2: https://knowyourmeme.com/memes/you-are-already-dead-omae-wa-mou-shindeiru
+fetch:
+  query:
+  - Omae wa mou shindeiru original
+  - 넌 이미 죽어 있다 나니 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=dNQs_Bef_V8
+    start: '0:03.5'
+    end: '0:09.5'
+    note: frames / high
+  local: null
+meaning: 이미 끝난 줄 상대만 모른다는 선고
+explain: '''북두의 권'' 주인공 켄시로의 대사 ''너는 이미 죽어 있다''다. 급소를 찌른 뒤 시간이 지나 쓰러지기 때문에 나온 말이고, 상대의 ''나니?!''와 짝을 이룬다. 승부가 벌써
+  갈렸다고 통쾌하게 알릴 때 쓴다.'
+meaning_en: '''You are already dead'': declaring it''s over before the other side realizes'
+emotion:
+- 응징
+- 자신감
+- 충격
+- 사이다
+use_when:
+- 내가 이미 마지막 만두를 먹은 줄 친구가 모를 때
+- 마감이 어제였다는 걸 이제야 알았을 때
+- 장기에서 다음 수면 끝인데 상대가 여유를 부릴 때
+- 한 입만 먹는다던 사람이 광고에 걸려 치킨 앱을 켰을 때
+use_when_en:
+- When your friend doesn't know you already ate the last dumpling
+- When you only now learn the deadline was yesterday
+- When your opponent relaxes one move before checkmate
+- When an ad has already made you open the chicken app
+avoid:
+- 실제 사망·사고 소식에 사용
+- 과도하게 잔인한 맥락
+avoid_en:
+- Real news of deaths or accidents
+- Overly cruel contexts
+swap:
+  keep:
+  - '''넌 이미 죽어 있다'' → ''나니?!'' 호응'
+  - 붉은 실루엣 폭발 효과
+  change:
+  - 상대 대상(지갑·학점·코드·상대팀)
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 상대가 여유 부리는 컷에 일본어 대사를 낮게 깔고, '나니?!'에 맞춰 얼굴을 크게 잡으며 화면을 붉게 바꾼다.
+  example:
+    situation: 월급 들어온 날 카드값 결제 예정 알림을 볼 때
+    text: 네 월급은 이미 죽어 있다 / 나니?!
+    situation_en: Payday, then a card-bill alert
+    text_en: Your paycheck is already dead / Nani?!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 일본 애니메이션 원본 영상과 음원에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 켄시로
+  - Kenshiro
+  works:
+  - 북두의 권
+  - Fist of the North Star
+  situations:
+  - 역전응징
+  - 이미끝남
+  - 과장타격
+  - 반전
+  - 충격선고
+  see:
+  - 근육질 남자
+  - 악당
+  - 폭발
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 북두의 권
+  find:
+  - 넌 이미 죽었다
+  - 등 돌린 채 선고
+  - 이미 졌다고 선언
+  - 터지는 악당
+  - 근육 주인공
+  - 놀란 악당
+  - 일본 만화 명장면
+  - 한 방 먹었을 때
+variants:
+- text: 너는 이미 댓글을 달고 있다!
+  note: 웹툰 '마음의소리' 로고 문구로 패러디
+  src: https://namu.wiki/w/%EB%84%8C%20%EC%9D%B4%EB%AF%B8%20%EC%A3%BD%EC%96%B4%20%EC%9E%88%EB%8B%A4
+  best: true
+  text_en: You are already commenting!
+  note_en: Parodied as the logo line of webtoon 'The Sound of Your Heart'
+- text: You are already dead. / Nani?!
+  note: 해외·국내 공통 2단 문답 포맷
+  src: https://knowyourmeme.com/memes/you-are-already-dead-omae-wa-mou-shindeiru
+  use: false
+- text: 당신은 이미 앱을 설치하고 있다!
+  note: 티스토리 앱 광고 문구로 패러디
+  src: https://namu.wiki/w/%EB%84%8C%20%EC%9D%B4%EB%AF%B8%20%EC%A3%BD%EC%96%B4%20%EC%9E%88%EB%8B%A4
+  text_en: You are already installing the app!
+  note_en: Parodied as Tistory app ad copy
+- text: 넌 이미 멈춰있다냥
+  note: 요괴워치 한국어 더빙판에서 지바냥이 외치는 패러디 대사
+  src: https://namu.wiki/w/%EB%84%8C%20%EC%9D%B4%EB%AF%B8%20%EC%A3%BD%EC%96%B4%20%EC%9E%88%EB%8B%A4
+  text_en: You have already stopped, meow
+  note_en: Jibanyan's parody line in the Korean dub of Yo-kai Watch

@@ -1,0 +1,118 @@
+id: heung-kkaejyeo
+name:
+  ko: 너 때문에 흥이 다 깨져버렸으니까 책임져
+  en: You ruined the vibe, so make up for it (Olympus Guardian)
+aliases:
+- 흥이 다 깨져버렸으니까 책임져
+- 디오니소스 책임져
+- 올림포스 가디언 책임져
+- 오르페우스 책임져
+kind: scene
+origin:
+  region: kr
+  source: 올림포스 가디언 (애니메이션) 21화
+  year: 2003
+  who: 디오니소스
+  line: 음? 너 때문에 흥이 다 깨져 버렸으니까, 책임져.
+  look: 은발의 디오니소스가 연회장에서 고개를 돌려 상대에게 책임지라고 말하는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%EB%84%88%20%EB%95%8C%EB%AC%B8%EC%97%90%20%ED%9D%A5%EC%9D%B4%20%EB%8B%A4%20%EA%B9%A8%EC%A0%B8%EB%B2%84%EB%A0%B8%EC%9C%BC%EB%8B%88%EA%B9%8C%20%EC%B1%85%EC%9E%84%EC%A0%B8
+  src2: https://www.khan.co.kr/article/202001291727001
+fetch:
+  query:
+  - 올림포스 가디언 흥이 다 깨져버렸으니까 책임져
+  urls:
+  - url: https://www.youtube.com/watch?v=50ULLEoh3sk
+    start: '0:14.4'
+    end: '0:19.9'
+    note: 디오니소스가 '책임져'라고 말하고 오르페우스가 '네, 알겠습니다'라고 답하는 장면
+  local: null
+meaning: 분위기를 깬 사람에게 던지는 느긋한 책임 요구
+explain: 애니메이션 〈올림포스 가디언〉 21화에서 술의 신 디오니소스가 늦게 온 오르페우스에게 한 말이다. 오르페우스가 '네, 알겠습니다' 하고 리라를 켜자 잔치가 춤판이 되는 장면이 이어진다.
+  분위기를 깬 사람에게 일을 떠넘길 때 쓴다.
+meaning_en: Dionysus telling a latecomer to make up for spoiling the party, used when you hand someone a job for
+  killing the mood.
+emotion:
+- 능청
+- 책임 전가
+- 웃김
+use_when:
+- 약속에 30분 늦게 온 친구에게 노래방 첫 곡을 시킬 때
+- MT에서 분위기를 깬 친구에게 장기자랑을 시킬 때
+- 팀플 회의에 늦게 온 팀원에게 발표를 맡길 때
+- 잠잠한 단톡방에 뜬금없는 말을 던진 친구에게 책임을 물을 때
+use_when_en:
+- When a friend arrives 30 minutes late and you make them pick the first karaoke song
+- When someone kills the mood at a retreat and you make them do a talent show
+- When a late teammate gets stuck with the presentation
+- When someone drops a weird message in a quiet group chat and you blame them
+avoid:
+- 진짜로 화가 난 사람이나 실제 피해를 본 사람에게 쓰기
+- 광고·공모전에 애니메이션 원본 장면 쓰기
+- 진지한 사과를 받는 자리
+avoid_en:
+- Using it on someone genuinely angry or actually harmed
+- Using the original anime clip in ads or contests
+- A moment when someone is making a serious apology
+swap:
+  keep:
+  - 느긋하게 책임을 묻는 말투
+  - '''네, 알겠습니다'' 하는 대답'
+  change:
+  - 분위기를 깬 이유와 시킬 일
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 5초쯤, 원래 소리 그대로. 분위기가 식는 장면을 먼저 보여 주고 대사에 맞춰 넣는다.
+  example:
+    situation: 30분 늦게 온 친구에게 첫 곡을 맡길 때
+    text: 너 때문에 흥이 다 깨져버렸으니까 책임져
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2016
+risk:
+  level: high
+  note: 애니메이션 원본이라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 디오니소스
+  - 오르페우스
+  works:
+  - 올림포스 가디언
+  situations:
+  - 책임 전가
+  - 지각
+  - 분위기 깨짐
+  - 벌칙
+  see:
+  - 은발 남자
+  - 연회장
+  - 리라
+  - 그리스 신화
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 올림포스 가디언
+  find:
+  - 은색 긴 머리 애니 남자 책임져
+  - 리라 연주하는 그리스 신화 애니
+  - 디오니소스 책임져
+  - 흥 깨졌으니 책임져 짤
+  - 오르페우스 네 알겠습니다
+variants:
+- text: 디오니죄송
+  note: 이 대사를 소재로 만든 합성·편집 영상(매드 무비)에 붙은 이름 가운데 하나
+  src: https://namu.wiki/w/%EB%84%88%20%EB%95%8C%EB%AC%B8%EC%97%90%20%ED%9D%A5%EC%9D%B4%20%EB%8B%A4%20%EA%B9%A8%EC%A0%B8%EB%B2%84%EB%A0%B8%EC%9C%BC%EB%8B%88%EA%B9%8C%20%EC%B1%85%EC%9E%84%EC%A0%B8
+  text_en: Dionijoesong
+  note_en: One of the names given to fan edits built on this scene.
+  use: false

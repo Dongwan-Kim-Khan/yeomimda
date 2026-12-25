@@ -1,0 +1,99 @@
+id: jahyu
+name:
+  ko: 자휴
+  en: Self-declared class cancellation (skipping class)
+aliases:
+- 자체휴강
+- 자체공강
+kind: line
+origin:
+  region: kr
+  source: 한국 대학가 은어 (자체 휴강 줄임말)
+  year: null
+  who: null
+  line: 자휴
+  look: 시간표 앱이나 친구 카톡에서 수업에 빠진다는 말로 쓰이는 줄임말
+  verified: web
+  src: https://namu.wiki/w/%EC%9E%90%EC%B2%B4%ED%9C%B4%EA%B0%95
+  src2: http://www.gongblertv.com/146039
+fetch:
+  query:
+  - 자휴 뜻
+  - 자체휴강 뜻
+  urls: []
+  local: null
+meaning: 교수 휴강이 아니라 학생 스스로 수업을 빠지는 일
+explain: 자체 휴강의 줄임말로, 대학생이 늦잠이나 피곤함 등 개인 사유로 알아서 수업을 빠지는 행동을 말한다. 공식 휴강인 것처럼 장난스럽게 포장한 대학가 은어다. 출결 점수가 괜찮은 선에서 1교시
+  등을 건너뛸지 고민하거나 실행할 때 쓴다.
+meaning_en: Korean college slang short for 'self-declared class cancellation,' jokingly calling a personal decision
+  to skip a lecture an official cancellation.
+emotion:
+- 해방감
+- 귀찮음
+- 후회
+use_when:
+- 1교시 알람을 끄고 다시 이불 속으로 들어갈 때
+- 비나 폭설을 핑계로 친구에게 오늘 수업 째자고 카톡 보낼 때
+- 시험 끝나고 남은 교양 수업을 하루 건너뛸지 계산할 때
+- 한 번 맛 들였다가 기말에 출결 점수 보고 후회할 때
+use_when_en:
+- Turning off your 9 AM class alarm and diving back under the covers
+- Texting a friend to skip class together using the weather as an excuse
+- Calculating whether you can spare one absence after midterms
+- Regretting your skipped lectures once attendance grades drop at finals
+avoid:
+- 초중고 학생에게 무단결석을 권하는 내용
+- 출결 규정을 어겨도 된다고 안내하는 학교 공식 홍보물
+avoid_en:
+- Encouraging truancy among K-12 students
+- Official school guides implying attendance rules do not matter
+swap:
+  keep:
+  - 스스로 휴강을 선언한다는 뻔뻔한 말장난
+  change:
+  - 빠지는 이유나 과목
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 오전 알람 끄는 손 클로즈업 뒤에 자막 한 줄을 띄우면 대학생 공감을 바로 부른다.
+  example:
+    situation: 오전 8시 50분, 창밖의 비를 보고 이불을 다시 덮었을 때
+    text: 오늘 1교시 자휴 선언합니다
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 일상에서 흔히 쓰는 대학생 말이라 가볍게 쓰기 좋지만 무단결석을 부추기지는 않게 주의해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 결석
+  - 늦잠
+  - 1교시
+  - 대학생활
+  see:
+  - 침대
+  - 시간표
+  - 알람
+  topic:
+  - 줄임말·신조어
+  - 학교
+  from:
+  - 한국 대학가
+  find:
+  - 수업 스스로 빠지는 대학생 말
+  - 자체 휴강 줄임말
+  - 대학생 1교시 결석 은어
+  - 공강 만들기 드립

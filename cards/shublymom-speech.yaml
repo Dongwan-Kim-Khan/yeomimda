@@ -1,0 +1,127 @@
+id: shublymom-speech
+name:
+  ko: 슈블리맘 말투 (쑥떡이들)
+  en: Shubly-mom influencer group-buy speech
+aliases:
+- 슈블리맘
+- 쑥떡이들
+- 공구 라방 말투
+- 빼빼수
+kind: format
+origin:
+  region: kr
+  source: 유튜브 '핫이슈지' 이수지 부캐 슈블리맘 (2025-01-14 첫 등장, 2월 화제)
+  year: 2025
+  who: 이수지(슈블리맘)
+  line: 오늘은 공구 라방 아니고. 나 오늘 그냥 쑥떡이들 보고 싶은 날, 그런 날 있잖아.
+  look: SNS 공동구매 인플루언서가 라이브로 제품을 과장 홍보하고 구독자를 '쑥떡이들'이라 부르는 연기. 자막으로 쓸 때 말끝을 끌며 친근하게.
+  verified: web
+  src: https://www.memenews.kr/memes/79
+  src2: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8185369
+fetch:
+  query:
+  - 슈블리맘 말투
+  - 쑥떡이들
+  urls: []
+  local: null
+meaning: 공동구매 라이브를 하는 인플루언서를 흉내 낸 과장 말투
+explain: 이수지가 유튜브 '핫이슈지'에서 연기한 공동구매 인플루언서 '슈블리맘'의 말투다. 구독자를 '쑥떡이들'이라 부르며 다정하게 굴다가 물건을 잔뜩 부풀려 권한다. 내 물건을 요란하게 추천하거나
+  뻔뻔하게 둘러댈 때 쓴다.
+meaning_en: 'Parody of an influencer''s group-buy livestream style: hard-selling, over-hyping or shamelessly making
+  excuses.'
+emotion:
+- 풍자
+- 능청
+- 웃김
+use_when:
+- 내 물건·동아리·강의를 과장해 홍보하는 장면
+- 뻔뻔한 변명 컷
+- 공구 라이브 흉내 영상
+use_when_en:
+- Over-hyping your stuff, club or class
+- Shameless excuse shots
+- Imitating group-buy livestreams
+avoid:
+- 실제 인플루언서·판매자 조롱
+- 원본 대사 그대로 연기
+avoid_en:
+- Mocking a real influencer or seller
+- Acting out the original lines word for word
+swap:
+  keep:
+  - 친근한 호명('쑥떡이들')
+  - 과장 홍보·뻔뻔한 변명 구조
+  change:
+  - 홍보하는 대상(내 자취방 음식 등)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: null
+  example:
+    situation: 학식 쿠폰을 알리며
+    text: 오늘은 공구 아니고 그냥 쑥떡이들 보고 싶은 날
+    situation_en: Sharing a cafeteria coupon
+    text_en: No group buy today, I just missed you guys
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2025-02
+risk:
+  level: high
+  note: 원본 영상은 핫이슈지 콘텐츠예요. 특정 직업군을 조롱한다는 지적도 있으니 말투만 가볍게 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이수지
+  works:
+  - 핫이슈지
+  situations:
+  - 홍보
+  - 공구
+  - 인플루언서
+  - 변명
+  - 풍자
+  see:
+  - 인플루언서
+  - 여자
+  topic:
+  - 유튜버·스트리머
+  - 쇼핑
+  - 코미디
+  from:
+  - 핫이슈지
+  find:
+  - 공구 라이브 말투
+  - 과장해서 홍보
+  - 인플루언서 흉내
+  - 끝 늘이는 말투
+  - 추천하는 말투
+  - 구독자 호칭
+  - 공동구매
+variants:
+- text: 슈블리맘 공구 아니고 면도날이랑 면도젤은 여기꺼 써봐라
+  note: 디시 두산 베어스 갤러리 글 제목, 물건을 추천하면서 광고가 아니라는 말을 공구 라방 말투로
+  src: https://gall.dcinside.com/board/view/?id=doosanbears_new1&no=11076077
+  best: true
+  text_en: Not a 슈블리맘 group buy, but try this brand's razor blades and shaving gel
+  note_en: DC Doosan Bears gallery title, 'not an ad' joke
+- text: 쑥떡이들
+  note: '밈뉴스: 구독자를 부르는 호칭'
+  src: https://www.memenews.kr/memes/79
+  use: false
+- text: 슈블리맘 CS센터
+  note: KBS 뉴스 인용 대사에 나온 표현
+  src: https://news.kbs.co.kr/news/pc/view/view.do?ncd=8185369
+  use: false
+- text: 나도 집 구급상자에 슈블리맘 카레찰떡만 있는거 말모 ㅠ
+  note: 디시 빌보드 갤러리 글 제목, 슈블리맘 사과 영상 얘기에 공구 구매자 흉내로 받음
+  src: https://gall.dcinside.com/mgallery/board/view/?id=billboard&no=4602873
+  text_en: Me too, my first-aid kit at home only has 슈블리맘's curry rice cakes, need I say more
+  note_en: DC Billboard gallery title, playing a group-buy buyer

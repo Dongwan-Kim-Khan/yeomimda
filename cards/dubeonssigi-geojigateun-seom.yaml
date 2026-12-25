@@ -1,0 +1,143 @@
+id: dubeonssigi-geojigateun-seom
+name:
+  ko: 두번씩이나 이 거지같은 섬에 버려지다니
+  en: Left on This Dump of an Island Twice
+aliases:
+- 두 번씩이나 이 거지같은 섬에 버려지다니
+- 휴먼광희체
+- 산돌광희체
+- 광희 폰트
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC) 주말의 명화 편
+  year: null
+  who: 황광희 (잭 스패로우 더빙)
+  line: 두번씩이나 이 거지같은 섬에 버려지다니
+  look: 잭 스패로우 장면에 황광희가 더빙한 발연기. 본인은 진지한 표정, 휴먼광희체 자막
+  verified: checked
+  src: https://namu.wiki/w/%ED%9C%B4%EB%A8%BC%EA%B4%91%ED%9D%AC%EC%B2%B4
+fetch:
+  query:
+  - 황광희 잭 스패로우 더빙
+  - 두번씩이나 이 거지같은 섬에
+  urls:
+  - url: https://www.youtube.com/watch?v=8xPFwWb-8F8
+    start: '0:04.5'
+    end: '0:10.5'
+    note: 'TV-People(공식) — 무한도전 주말의 명화 황광희 잭 스패로우 더빙 장면 (화면 자막: 두 번씩이나 이 거지 같은 섬에 / 버려지다니이)'
+  local: null
+meaning: 진지한데 발연기라서 웃긴 분노 대사
+explain: 〈무한도전〉 주말의 명화 편에서 황광희가 잭 스패로우를 더빙하며 한 대사. 진지한 표정과 발연기가 웃기고, 억울하게 같은 일을 또 당했을 때 쓴다.
+meaning_en: '"Abandoned on this lousy island twice" — an angry line that''s funny because it''s dead serious but
+  badly acted.'
+emotion:
+- 분노
+- 발연기
+- 웃음
+use_when:
+- 억울하거나 버려진 상황
+- 진지한 척 과장하는 장면
+- 같은 팀플에서 또 혼자 발표를 맡게 됐을 때
+- 같은 식당에서 또 내가 계산하게 됐을 때
+- 버스를 두 번 연속 놓치고 외진 정류장에 혼자 남았을 때
+use_when_en:
+- Feeling wronged or abandoned
+- Overacting as if serious
+- When you get stuck presenting alone in the same group project again
+- When you end up paying at the same restaurant again
+- When you miss two buses in a row and are left alone at a remote stop
+avoid:
+- MBC·디즈니 원본 영상을 길게 쓰기(저작권)
+- 황광희를 조롱하는 연출
+- 발연기 톤을 살리지 않고 평범하게 읽기
+avoid_en:
+- Using the original MBC/Disney clip for long (copyright)
+- Staging it to mock Hwang Kwang-hee
+- Reading it plainly, without the bad-acting tone
+swap:
+  keep:
+  - 진지한 표정
+  - 휴먼광희체 자막
+  change:
+  - 상황 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 억울하거나 버려진 컷에 진지한 표정과 자막을 박에 맞춘다. 원음 낮게 또는 문구만.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 원본이 MBC 방송과 디즈니 영화라 저작권이 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 황광희
+  - 안지환
+  - 김태호
+  - 잭 스패로우
+  works:
+  - 무한도전 주말의 명화 편
+  - 놀면 뭐하니?
+  situations:
+  - 발연기
+  - 진지한 분노
+  - 억울함
+  - 버려짐
+  - 무한도전
+  - 폰트
+  - 과장
+  see:
+  - 섬
+  - 남자
+  - 해적
+  - 자막
+  topic:
+  - 예능
+  - 영화
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  - 캐리비안의 해적
+  find:
+  - 발연기 더빙
+  - 진지한 분노
+  - 섬에 버려짐
+  - 해적 더빙
+  - 화난 척 하는 연기
+  - 어색한 연기
+  - 폰트 유명한 영상
+  - 무도 영화 패러디
+variants:
+- text: 두 번씩이나 이 거지 같은 회사에 버려지다니
+  note: 게임(디스패치) 방송 다시보기 유튜브 영상 제목, 섬을 회사로 바꿈
+  src: https://www.youtube.com/watch?v=1yIKLlx2qXw
+  best: true
+  text_en: Abandoned at this lousy company twice
+  note_en: game stream replay title on YouTube; island → company
+- text: 야 얘 진짜 완전 귀엽지 않냐 / 난리났다 난리났어 / 이게 무슨 일이냐 이게 너무 대박이다 증말
+  note: 휴먼광희체가 폰트로 알려지기 전 '광희 특유의 과장된 말투' 따라 하기로 쓰이던 문장들
+  src: https://namu.wiki/w/%ED%9C%B4%EB%A8%BC%EA%B4%91%ED%9D%AC%EC%B2%B4
+  use: false
+- text: 두 번씩이나 이 거지같은 알로알로 섬에 버려지다니
+  note: 파이널판타지14 플레이 영상 제목, 게임 속 섬 이름을 넣음
+  src: https://www.youtube.com/watch?v=Y7T4xh2L9w4
+  text_en: To be abandoned twice on this lousy Aloalo Island
+  note_en: FF14 gameplay video title, with an in-game island's name
+- text: 이 거지같은 광산섬에 버려지다니
+  note: 버튜버 방송 다시보기 영상 제목
+  src: https://www.youtube.com/watch?v=HaU3dyl1ORY
+  text_en: To be abandoned on this lousy mining island
+  note_en: VTuber stream replay video title

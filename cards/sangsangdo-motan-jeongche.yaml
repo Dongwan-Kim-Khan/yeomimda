@@ -1,0 +1,116 @@
+id: sangsangdo-motan-jeongche
+name:
+  ko: 상상도 못한 정체 ㄴㅇㄱ
+  en: '"Unimaginable identity!" — the ㄴㅇㄱ reaction (Masked Singer)'
+aliases:
+- 신봉선 상상도 못한 정체
+- ㄴㅇㄱ
+- 복면가왕 신봉선 놀람
+- 양팔 올리고 놀라는 짤
+kind: scene
+origin:
+  region: kr
+  source: 복면가왕 (MBC) 125회
+  year: 2017
+  who: 신봉선
+  line: 상상도 못한 정체
+  look: 붉은 옷을 입은 여자가 입을 크게 벌리고 두 팔을 위아래로 갈라 올리며 경악하는 클로즈업, 아래에 노란 자막
+  verified: checked
+  src: https://namu.wiki/w/%EC%83%81%EC%83%81%EB%8F%84%20%EB%AA%BB%ED%95%9C%20%EC%A0%95%EC%B2%B4
+  src2: https://www.youtube.com/watch?v=u2m8Bps_apA
+fetch:
+  query:
+  - 상상도 못한 정체 신봉선
+  urls:
+  - url: https://www.youtube.com/watch?v=Kl-gqgWBtYk
+    start: '0:02.4'
+    end: '0:04.6'
+    note: 복면가왕에서 신봉선이 정체 공개에 두 팔을 올리며 놀라는 장면
+  local: null
+meaning: 전혀 예상 못한 반전에 크게 놀람
+explain: 2017년 8월 20일 MBC 〈복면가왕〉 125회에서 가면을 쓴 출연자의 정체가 공개되자 신봉선이 두 팔을 위아래로 나눠 올리며 놀란 반응. 자막과 표정이 어우러져 짤이 됐다. 자음만
+  써서 'ㄴㅇㄱ'이라고도 쓴다. 뜻밖의 사실이나 반전을 알게 됐을 때 쓴다.
+meaning_en: A shocked reaction from a singing-show reveal, with both arms thrown up, used for a total plot twist.
+emotion:
+- 경악
+- 놀람
+- 웃김
+use_when:
+- 조용하던 같은 과 선배가 알고 보니 학교 대표 가수였을 때
+- 조별 과제에서 연락 한 번 없던 조원이 혼자 자료를 다 만들어 왔을 때
+- 항상 무뚝뚝하던 친구가 연애 중이라는 걸 알았을 때
+- 지난 학기 최하위 과목이 이번에 A+로 나왔을 때
+use_when_en:
+- When a quiet senior from your department turns out to be the school's star singer
+- When a silent teammate shows up with the whole project done
+- When your stone-faced friend turns out to be dating someone
+- When last term's worst subject suddenly gets an A+
+avoid:
+- 실제 사고·사건 소식을 보고 놀라는 장면에 쓰기
+- 특정인의 사생활 폭로 글에 붙이기
+- 광고·공모전에 방송 장면 그대로 쓰기
+avoid_en:
+- Reacting to real accidents or incidents
+- Attaching it to posts exposing a person's private life
+- Using the broadcast clip as is in ads or contests
+swap:
+  keep:
+  - 양팔을 갈라 올린 자세
+  - '''상상도 못한 정체'' 자막'
+  change:
+  - 놀라게 한 대상
+edit:
+  layout: hero
+  sec: 2.0
+  audio: original
+  note: 2초쯤, 원래 소리 그대로. 반전이 드러나는 순간에 맞춘다.
+  example:
+    situation: 조용하던 조원이 발표 자료를 혼자 다 만들어 왔을 때
+    text: 상상도 못한 정체
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: '2017'
+risk:
+  level: high
+  note: 방송 장면이라 저작권은 MBC에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 신봉선
+  works:
+  - 복면가왕
+  situations:
+  - 반전
+  - 경악
+  - 정체 공개
+  - 예상 밖의 사실
+  see:
+  - 빨간 옷
+  - 입 벌린 얼굴
+  - 두 팔 올림
+  - 노란 자막
+  - 방송 세트
+  topic:
+  - 예능
+  - 표정 짤
+  from:
+  - 복면가왕
+  find:
+  - 빨간 옷 여자 놀라는 짤
+  - 팔 올리고 경악하는 표정
+  - 정체 공개 리액션
+  - ㄴㅇㄱ 짤
+  - 복면가왕 놀람
+variants:
+- text: 상상했던 정체
+  note: 신봉선 본인이 만든 반대 버전
+  src: https://namu.wiki/w/%EC%83%81%EC%83%81%EB%8F%84%20%EB%AA%BB%ED%95%9C%20%EC%A0%95%EC%B2%B4
+  text_en: The identity I had imagined
+  note_en: A reversed version made by the same performer.

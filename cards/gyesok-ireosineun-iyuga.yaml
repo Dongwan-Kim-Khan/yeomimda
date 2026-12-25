@@ -1,0 +1,102 @@
+id: gyesok-ireosineun-iyuga
+name:
+  ko: 계속 이러시는 이유가 있을 거 아니에요...
+  en: There must be a reason you keep doing this...
+aliases:
+- 계속 이러시는 이유가 있을 거 아니에요
+- 이러시는 이유가 있을 거 아니에요
+kind: line
+origin:
+  region: kr
+  source: 2020년 커뮤니티·유튜브 댓글에서 퍼진 말
+  year: 2020
+  who: 커뮤니티 댓글 말투
+  line: 계속 이러시는 이유가 있을 거 아니에요...
+  look: 거친 커뮤니티에서 갑자기 지나치게 정중한 존댓말+'...'을 써서 극심한 당혹감을 드러내는 댓글.
+  verified: web
+  src: https://namu.wiki/w/%EA%B3%84%EC%86%8D%20%EC%9D%B4%EB%9F%AC%EC%8B%9C%EB%8A%94%20%EC%9D%B4%EC%9C%A0%EA%B0%80%20%EC%9E%88%EC%9D%84%20%EA%B1%B0%20%EC%95%84%EB%8B%88%EC%97%90%EC%9A%94...
+  src2: https://memeislife.tistory.com/48
+fetch:
+  query:
+  - 계속 이러시는 이유가 있을 거 아니에요 원본
+  - 이러시는 이유가 있을 거 아니에요
+  urls: []
+  local: null
+meaning: 황당한 짓에 공손하게 이유를 묻는 댓글
+explain: 2020년 상반기 커뮤니티와 유튜브 댓글에서 유행한 말이다. 거친 곳일수록 갑자기 튀어나온 존댓말이 당황한 정도를 드러낸다. 설명 없는 기행이 반복될 때 조심스레 따지며 쓴다.
+meaning_en: '''There must be a reason you keep doing this...'' — politely phrased bewilderment'
+emotion:
+- 당혹
+- 어이없음
+- 경외(기행)
+- 웃김
+use_when:
+- 친구가 매번 약속 장소를 반대편 출구로 잡을 때
+- 룸메이트가 새벽 세 시마다 믹서기를 돌릴 때
+- 선배가 단톡방에 아무 설명 없이 셀카를 연달아 올릴 때
+- 동생이 내 충전기만 골라 숨겨 놓을 때
+use_when_en:
+- When a friend always picks the wrong-side subway exit
+- When your roommate runs the blender at 3 a.m. again
+- When a senior spams selfies in the group chat with no word
+- When your sibling keeps hiding only your charger
+avoid: []
+swap:
+  keep:
+  - 정중한 존댓말과 말줄임표(...)
+  change:
+  - 앞뒤 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 기행 장면을 두세 번 반복해 보여 준 뒤 정지하고, 작은 흰 글씨로 말끝을 흐리며 띄운다.
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 크얼론 안무 새로 만들 정도로 쇼츠를 찍어내는 이유가 있으실 거 아니에요...
+  note: 디시 트리플에스 갤 글('이러시는 이유가 있을 거 아니에요...'), 쇼츠를 계속 찍는 소속사를 두고
+  src: https://gall.dcinside.com/mgallery/board/view/?id=triplescosmos&no=164879
+  best: true
+  text_en: There must be a reason you crank out Shorts so hard you made new choreography...
+  note_en: DC Inside tripleS board post about the agency's Shorts
+- text: 계속 이러시는 이유가 있을 거 아니에요...
+  note: 기본형. 디시콘(쏘쏘 작가 아찐콘 등)으로도 제작돼 기행 글 아래 달림.
+  src: https://namu.wiki/w/%EA%B3%84%EC%86%8D%20%EC%9D%B4%EB%9F%AC%EC%8B%9C%EB%8A%94%20%EC%9D%B4%EC%9C%A0%EA%B0%80%20%EC%9E%88%EC%9D%84%20%EA%B1%B0%20%EC%95%84%EB%8B%88%EC%97%90%EC%9A%94...
+  use: false
+- text: 이러시는 이유가 있을 거 아니에요
+  note: 티스토리 밈 해설 글에서 다룬 단축형 표기.
+  src: https://memeislife.tistory.com/48
+  use: false
+- text: 이러시는 이유가 있을거 아니에요 신피디 미친놈아
+  note: 디시 그랑블루 갤 글('돈지르게 해달라고'), 과금 유도 운영을 두고
+  src: https://gall.dcinside.com/mgallery/board/view/?id=grancypher&no=370494
+  text_en: There must be a reason you're doing this, PD Shin, you madman
+  note_en: DC Granblue gallery post on pay-to-win management
+labels:
+  see:
+  - 댓글
+  topic:
+  - 인터넷 문화
+  - 말투·대사
+  find:
+  - 정중하게 어이없음 표현
+  - 공손한 말투 당황
+  - 황당한 사진 올라왔을 때
+  - 기행에 대한 반응
+  - 존댓말로 따지기
+  - 이유를 묻는 댓글
+  - 설명도 없이 올린 사진
+  - 거친 커뮤니티 존댓말

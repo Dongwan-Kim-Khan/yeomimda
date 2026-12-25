@@ -1,0 +1,116 @@
+id: tangjinjaem
+name:
+  ko: 탕진잼
+  en: Fun in Blowing Money (Tangjinjaem)
+aliases:
+- 탕진 잼
+kind: line
+origin:
+  source: 웹툰 《즐거우리 우리네 인생》 제78화
+  year: 2014
+  who: null
+  line: 탕진잼
+  look: 다이소·편의점·앱 구독 장바구니를 가득 채운 결제 화면 자막.
+  verified: web
+  src: https://ko.wikipedia.org/wiki/%ED%83%95%EC%A7%84%EC%9E%BC
+  src2: https://www.mk.co.kr/news/economy/7775197
+fetch:
+  query:
+  - 탕진잼 뜻
+  - 탕진잼 짤
+  urls: []
+  local: null
+meaning: 적은 돈을 마구 써 버리며 느끼는 재미
+explain: 있는 돈을 다 써 버린다는 '탕진'에 재미를 뜻하는 '잼'을 붙인 말로, 한 웹툰에 지나가듯 나온 뒤 퍼졌다. 다이소나 화장품 가게의 몇천 원짜리를 잔뜩 사며 스트레스를 풀 때 쓴다.
+meaning_en: The fun of blowing small sums to shake off stress.
+emotion:
+- 신남
+- 자조
+- 후회
+use_when:
+- 시험 마지막 날 인형뽑기에 만 원을 다 넣었을 때
+- 문구점에서 쓰지도 않을 스티커를 색깔별로 집을 때
+- 알바비 받은 날 올리브영에서 마스크팩을 쟁일 때
+- 게임 세일 때 안 할 게임을 천 원씩 다섯 개 살 때
+use_when_en:
+- When you feed your last ten thousand won to a claw machine after finals
+- When you grab every color of stickers you won't use
+- When you stock up on face masks on payday
+- When you buy five cheap games you'll never play in a sale
+avoid:
+- 심각한 채무·도박 중독 상황에 가볍게 쓰기
+avoid_en:
+- Using it lightly about serious debt or gambling addiction
+swap:
+  keep:
+  - 가볍게 쓰다 보니 잔고가 사라진다는 웃픈 톤
+  change:
+  - 앞에 소비 대상(배달, 구독료 등) 붙이기
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 계산대에 물건이 하나씩 쌓이는 컷을 박마다 끊고, 마지막 영수증 위에 '탕진잼'을 크게 띄운다.
+  example:
+    situation: 구독 중인 앱 정리하려고 봤더니 숨만 쉬어도 10만 원
+    text: 소소한 탕진잼이 모여서 월세 됨
+    situation_en: 'Checked my subscriptions: 100,000 won just for breathing'
+    text_en: Little 탕진잼 (fun splurges) add up to a month's rent
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 즐거우리 우리네 인생
+  situations:
+  - 과소비
+  - 소확행
+  - 구독료
+  - 배달
+  - 자취
+  see:
+  - 장바구니
+  - 결제 화면
+  topic:
+  - 쇼핑
+  - 돈
+  - 줄임말·신조어
+  from:
+  - 즐거우리 우리네 인생
+  find:
+  - 소소한 낭비
+  - 다이소 쇼핑
+  - 소소하게 지르기
+  - 스트레스 풀 때 쇼핑
+  - 적은 돈 쓰는 재미
+  - 돈 쓰는 맛
+  - 결제 화면 자막
+variants:
+- text: 개미지옥 다이소 입성
+  note: '매일경제(2017-04-06): SNS에서 소액 쇼핑 탕진잼 게시물에 쓰인 문구'
+  src: https://www.mk.co.kr/news/economy/7775197
+  best: true
+  text_en: Entering Daiso, the ant-lion pit you can't climb out of
+  note_en: 'Maeil Business (2017-04-06): phrase on small-spending posts'
+- text: 오늘의 가산탕진
+  note: '매일경제(2017-04-06): 다이소·올리브영 등에서 2000~3000원대 소액 상품을 산 뒤 SNS 인증글에 붙이는 문구'
+  src: https://www.mk.co.kr/news/economy/7775197
+  text_en: Today's 가산탕진 (blowing my fortune)
+  note_en: 'Maeil Business (2017): caption for small-purchase SNS posts'
+- text: 다이소 털이범
+  note: '매일경제(2017-04-06): SNS와 네이버 밴드 등에서 가성비 탕진잼 인증글에 자주 쓰인 표현'
+  src: https://www.mk.co.kr/news/economy/7775197
+  text_en: Daiso raider
+  note_en: 'Maeil Business (2017-04-06): common in budget-splurge posts'

@@ -1,0 +1,116 @@
+id: crazy-pigeon
+name:
+  ko: 정신 나간 비둘기 (비둘기야 먹자)
+  en: The crazy pigeon ("Pigeon, let's eat")
+aliases:
+- 비둘기야 먹자
+- 안 웃을 수 없는 정신나간 비둘기
+- 미친 비둘기
+- 마시쩡
+kind: scene
+origin:
+  region: kr
+  source: 대학생들이 찍어 올린 UCC '정신나간 비둘기' (2008년 연말부터 유행)
+  year: 2008
+  who: 영상 속 대학생들(일반인)
+  line: 구우~ 비둘기야 먹자~ 마이쩡? 마시쩡!
+  look: 우산 손잡이로 만든 비둘기 머리가 바닥의 라면 부스러기를 딱딱 쪼아 먹는 영상
+  verified: checked
+  src: https://namu.wiki/w/%EB%B9%84%EB%91%98%EA%B8%B0%EC%95%BC%20%EB%A8%B9%EC%9E%90
+  src2: https://www.youtube.com/watch?v=EWzkmRV_Jgs
+fetch:
+  query:
+  - 비둘기야 먹자 마시쩡
+  urls:
+  - url: https://www.youtube.com/watch?v=EWzkmRV_Jgs
+    start: '0:01.4'
+    end: '0:11.7'
+    note: 우산 손잡이 비둘기가 라면 부스러기를 쪼아 먹는 장면
+  local: null
+meaning: 뭘 먹을 때 붙이는 엉뚱한 비둘기 먹방
+explain: 2008년 말부터 인터넷에 퍼진 UCC로, 우산 손잡이를 비둘기 머리처럼 놀려 라면 부스러기를 쪼아 먹는 장면이다. '구구구'와 '마시쩡!' 같은 엉뚱한 소리가 합성 영상에 두루 쓰인다.
+  뭘 먹는 장면에 웃음을 더할 때 쓴다.
+meaning_en: A 2008 amateur clip of an umbrella handle 'pigeon' pecking at ramen crumbs, with silly coos, used for
+  goofy eating scenes.
+emotion:
+- 병맛
+- 엉뚱함
+- 웃김
+use_when:
+- 친구가 과자 부스러기를 바닥에서 주워 먹으려 할 때
+- 시험 끝나고 허겁지겁 편의점 삼각김밥을 먹을 때
+- 룸메이트가 새벽에 라면 국물까지 다 마실 때
+- 학식에서 밥을 허겁지겁 먹는 친구를 찍을 때
+use_when_en:
+- When a friend tries to pick crumbs off the floor
+- When you wolf down a convenience-store rice ball after exams
+- When your roommate drinks every last drop of ramen broth at dawn
+- When filming a friend inhaling lunch at the cafeteria
+avoid:
+- 실제 비둘기나 동물을 괴롭히는 영상
+- 영상 속 인물을 알아보고 조롱하는 용도
+- 광고·공모전에 원본 영상 그대로 쓰기
+avoid_en:
+- Videos of real pigeons or animals being harassed
+- Mocking the people in the original video
+- Using the original video as-is in ads or contests
+swap:
+  keep:
+  - 딱딱 쪼는 소리
+  - '''마시쩡'' 말투'
+  change:
+  - 먹는 음식과 먹는 사람
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 10초쯤, 원래 소리 그대로. 뭔가 먹는 장면과 번갈아 붙이거나 그 위에 입히는 식으로 쓴다.
+  example:
+    situation: 시험 끝나고 허겁지겁 삼각김밥 먹을 때
+    text: 구우~ 비둘기야 먹자~
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 개인이 올린 영상이라 저작권은 영상 주인에게 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people: []
+  works:
+  - 정신나간 비둘기
+  situations:
+  - 먹방
+  - 병맛
+  - 엉뚱함
+  - 허겁지겁
+  see:
+  - 비둘기 머리 우산
+  - 라면
+  - 나무 바닥
+  - 손
+  topic:
+  - 유튜버·스트리머
+  - 동물
+  - 말투·대사
+  from:
+  - 디시인사이드
+  find:
+  - 우산 비둘기 라면 먹는 영상
+  - 구구구 마시쩡
+  - 비둘기 먹방 짤
+  - 병맛 UCC 옛날
+  - 딱딱 쪼는 소리
+variants:
+- text: 마이쩡? 마시쩡!
+  note: 영상 속 대사로, 뭔가 먹는 장면에 붙여 쓰는 말
+  src: https://namu.wiki/w/%EB%B9%84%EB%91%98%EA%B8%B0%EC%95%BC%20%EB%A8%B9%EC%9E%90
+  text_en: Mai-jjeong? Ma-si-jjeong!
+  note_en: A line from the clip that people attach to scenes of eating.

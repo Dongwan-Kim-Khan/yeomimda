@@ -1,0 +1,104 @@
+id: anseup
+name:
+  ko: 안습
+  en: Anseup (teary-eyed pity)
+aliases:
+- 안구에 습기
+- 안구에 습기 차다
+- 캐안습
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드·예능 방송 (지상렬 유행어)
+  year: null
+  who: 지상렬 (대중화)
+  line: 안습
+  look: (말뿐인 신조어)
+  verified: web
+  src: https://namu.wiki/w/%EC%95%88%EC%8A%B5
+  src2: https://www.sisajournal.com/news/articleView.html?idxno=114270
+fetch:
+  query:
+  - 안습 뜻
+  - 안구에 습기 지상렬
+  urls: []
+  local: null
+meaning: '''안구에 습기 차다''를 줄여 안타까움을 드러내는 말'
+explain: '''안구에 습기 차다''를 두 글자로 줄인 말이다. 개그맨 지상렬이 방송에서 눈물이 맺힌다는 뜻으로 ''안구에 습기 차다''를 자주 썼고, 네티즌들이 이를 ''안습''으로 줄여 쓰며
+  퍼졌다. 초라한 성적이나 딱한 근황에 놀림 섞인 연민을 덧붙일 때 쓴다.'
+meaning_en: Short for 'moisture forming on the eyeballs,' used with light pity for sad or embarrassing situations.
+emotion:
+- 안타까움
+- 자조
+- 황당
+use_when:
+- 열심히 준비한 팀플 발표에 질문이 하나도 안 나왔을 때
+- 주말 알바 대타를 뛰었는데 손님이 한 명도 없어 매출이 초라할 때
+- 소개팅 상대가 30분 만에 급한 약속이 생겼다며 자리를 떴을 때
+- 랭크전 연패 끝에 티어가 강등된 전적표를 확인할 때
+- 월급날 다음 날 카드값 빠져나가고 남은 통장 잔고를 볼 때
+use_when_en:
+- When zero questions come up after a group presentation you slaved over
+- When you cover a weekend shift and the store barely makes a sale
+- When a blind date leaves after 30 minutes claiming an urgent errand
+- When a losing streak drops your ranked tier on screen
+- When your balance collapses the day after payday
+avoid:
+- 실제 사고나 큰 피해자를 두고 놀리는 자막
+- 진심으로 위로가 필요한 지인에게 가볍게 던지는 답장
+avoid_en:
+- Captioning real accidents or serious victims mockingly
+- Replying casually to a friend who needs genuine comfort
+swap:
+  keep:
+  - 짧은 두 글자 '안습'
+  change:
+  - 안타까워 보이는 대상이나 기록
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 초라한 결과 화면에 1초쯤 조용히 얹고 콧물·물방울 효과음을 약하게 붙인다.
+  example:
+    situation: 야심 차게 만든 탕후루가 엿처럼 굳어 버렸을 때
+    text: 비주얼 진짜 안습이다
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2006'
+risk:
+  level: low
+  note: 말로만 된 유행어라 저작권 문제 없이 자유롭게 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 지상렬
+  works: []
+  situations:
+  - 안타까움
+  - 실패
+  - 좌절
+  - 자조
+  see:
+  - 자막
+  - 댓글
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 예능
+  - 코미디
+  from:
+  - 인터넷 커뮤니티
+  - 예능
+  find:
+  - 안구에 습기 줄임말
+  - 지상렬 유행어 두 글자
+  - 보기 딱하고 안타까울 때 옛 신조어
+  - 캐안습 원형

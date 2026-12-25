@@ -1,0 +1,143 @@
+id: kk-house
+name:
+  ko: K.K.하우스(나비보벳따우)
+  en: K.K. House
+aliases:
+- 나비보벳따우
+- T.K.하우스
+- K.K. House
+- 나비브베따우
+kind: sound
+origin:
+  region: global
+  source: 동물의 숲 시리즈 (닌텐도) 수록곡
+  year: 2020
+  who: K.K.
+  line: 나비보벳따우
+  look: 동물의 숲 클럽/카페 장면, 도트·게임 화면에 K.K. 라이브 영상이 붙는 형태가 흔함
+  verified: web
+  src: https://namu.wiki/w/K.K.%ED%95%98%EC%9A%B0%EC%8A%A4
+fetch:
+  query:
+  - K.K.하우스
+  - 나비보벳따우
+  - K.K. House 동물의 숲
+  urls:
+  - url: https://www.youtube.com/watch?v=0E1yOijtIaM
+    start: '0:21.5'
+    end: '0:27.0'
+    note: '''K.K. House (ACNH)'' = 모여봐요 동물의 숲 수록 곡. 닌텐도 공식 업로드는 못 찾음.'
+  local: null
+meaning: 동물의 숲 K.K.의 노래를 부르는 별명
+explain: 「동물의 숲」 시리즈의 곡 'K.K.하우스' 첫 소절이 들리는 대로 '나비보벳따우'라 적히며 유행한 밈이다. 뜻 없는 소리라 K.K.의 노래를 통틀어 이렇게 부르기도 한다. 아무 생각
+  없이 흥얼거리거나 헛소리를 하고 싶을 때 쓴다.
+meaning_en: A nickname for K.K. Slider's songs from Animal Crossing, taken from how one opening line sounds
+emotion:
+- 신남
+- 중독
+- 귀여움
+use_when:
+- 시험공부를 하다 머리가 멈춰 이상한 소리를 흥얼거릴 때
+- 설거지하면서 뜻도 모르는 멜로디가 입에서 새어 나올 때
+- 회의가 길어져 머릿속에서 게임 음악만 돌 때
+- 친구 톡에 대꾸할 말이 없어 아무 글자나 보낼 때
+use_when_en:
+- When your brain stalls while studying and you hum nonsense
+- When a meaningless tune slips out while washing dishes
+- When game music loops in your head during a long meeting
+- When you text a friend random syllables with nothing to say
+avoid:
+- 게임 음악을 유료 광고에 쓰기
+- 진지한 장면에 BGM으로 깔기
+- 곡을 길게 틀기(1~3초 샘플로 충분)
+avoid_en:
+- Using the game music in contest entries or paid ads
+- As background music for serious scenes
+- Playing the song for long (a 1–3 s sample is enough)
+swap:
+  keep:
+  - K.K.하우스 음악 자체
+  change:
+  - 자막 낱말
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 쉬는 컷에 곡 시작을 맞추고 자막 낱말만 바꾼다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 닌텐도 게임 음악이라 저작권은 닌텐도에 있어요. 동물의 숲 유저들 사이에서 유행한 소리예요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - K.K.(캐릭터)
+  - 후지이 시호(작곡가)
+  - 썬샷(유행 시초 영상 유튜버)
+  - worker워커(라이브 버전 업로드)
+  works:
+  - 타운으로 놀러가요 동물의 숲
+  - 튀어나와요 동물의 숲
+  - 모여봐요 동물의 숲(2020-03-20)
+  situations:
+  - 동물의 숲
+  - 게임 음악
+  - 트위치 도배
+  - 뻘소리
+  - 첫 소절 외침
+  - K.K.
+  - 콘서트
+  see:
+  - 동물
+  - 고양이
+  - 기타
+  - 게임 화면
+  topic:
+  - 노래
+  - 게임
+  - 일본 밈
+  from:
+  - 동물의 숲
+  - 닌텐도
+  find:
+  - 동물의 숲 노래
+  - 나비보벳따우 노래
+  - 게임 속 가수
+  - 기타 치는 강아지
+  - 동물의 숲 카페
+  - 느긋한 게임 음악
+  - 닌텐도 노래
+  - 게임 속 라이브
+variants:
+- text: 나비보벳따우?ㅋ ㄴㄴ 나비보벳냠
+  note: 네이트판 글 제목. 아이돌이 다르게 부른 것을 두고
+  src: https://pann.nate.com/talk/350791461
+  best: true
+  text_en: 나비보벳따우? lol no no, 나비보벳냠
+  note_en: Nate Pann post title; about an idol singing it differently
+- text: 나비보벳따우
+  note: K.K.의 음성을 들리는 대로 적은 표기. 이 첫 소절 때문에 K.K.의 곡 전체를 나비보벳따우라 부르기도 함(공식 가사 아님)
+  src: https://namu.wiki/w/K.K.%ED%95%98%EC%9A%B0%EC%8A%A4
+  use: false
+- text: 나비보벳따우 계산기 버전
+  note: 중국산 계산기로 연주한 영상 패러디
+  src: https://namu.wiki/w/K.K.%ED%95%98%EC%9A%B0%EC%8A%A4
+  use: false
+- text: 마비보벳따우
+  note: 팀샐러드 팬무비 마인크래프트 패러디
+  src: https://namu.wiki/w/K.K.%ED%95%98%EC%9A%B0%EC%8A%A4
+  use: false
+- text: 미치갰어 나비보벳따우 봉보벳띠 나비벱뽀;;;;
+  note: 네이트판 '나비보벳따우 아는사람' 글 본문. 노래가 입에 붙어 흥얼거림
+  src: https://pann.nate.com/talk/348984589
+  text_en: I'm going crazy, 나비보벳따우 봉보벳띠 나비벱뽀;;;; (humming the song)
+  note_en: 'Nate Pann post body: the song is stuck in my head'

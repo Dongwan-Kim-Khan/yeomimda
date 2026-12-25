@@ -1,0 +1,101 @@
+id: neo-mwo-dwae
+name:
+  ko: 너 뭐 돼?
+  en: Who do you think you are?
+aliases:
+- 너 혹시 뭐 돼
+- 뭐 돼?
+kind: line
+origin:
+  region: kr
+  source: 유튜버 레오제이의 일상 브이로그 상황극
+  year: 2021
+  who: 레오제이
+  line: 너 혹시… 뭐 돼?
+  look: 식사 중이라는 친구의 말에, 턱 밑에 두 손을 모으고 올려다보며 '너 혹시… 뭐 돼?' 하고 되묻는다
+  verified: checked
+  src: https://www.careet.net/669
+  src2: https://maily.so/trendaword/posts/e10e7b95
+fetch:
+  query:
+  - 레오제이 너 뭐 돼
+  urls:
+  - url: https://www.youtube.com/watch?v=I7I1LScjNsw
+    start: '15:06.8'
+    end: '15:12.0'
+    note: 식사 중이라는 친구에게 '너 혹시 뭐 돼?' 하고 되묻는 장면
+  local: null
+meaning: 뭐라도 되는 것처럼 구는 상대를 비꼬는 말
+explain: 2021년 12월 메이크업 유튜버 레오제이가 자기 채널의 친구들 브이로그 상황극에서 던진 말이다. 2022년 봄 유행어로 번지며 파생 짤이 많이 생겼다. 별것 아닌 일에 대단한 사람처럼
+  굴거나 이유 없이 당당한 상대에게 쓴다.
+meaning_en: A teasing question to someone acting as if they were somebody important.
+emotion:
+- 비꼼
+- 어이없음
+- 장난
+use_when:
+- 친구가 약속 시간을 자기 기준으로만 정할 때
+- 신입 부원이 첫날부터 회장처럼 지시할 때
+- 동생이 리모컨을 쥐고 채널 결정권을 선언할 때
+- 요플레 뚜껑을 안 핥고 버리는 친구를 봤을 때
+use_when_en:
+- When a friend sets plans only around themselves
+- When a new club member bosses people on day one
+- When your sibling claims the remote
+- When a friend throws away the yogurt lid unlicked
+avoid:
+- 손님·상사에게 직접 말하기
+- 싸움이 이미 커진 자리
+avoid_en:
+- Saying it straight to a customer or boss
+- In a fight that has already escalated
+swap:
+  keep:
+  - '''너 혹시'' 뒤에 살짝 뜸 들이기'
+  change:
+  - 상대의 유난스러운 행동
+edit:
+  layout: band
+  sec: 5.0
+  audio: none
+  note: '''너 혹시'' 뒤에 0.5초 쉬고 ''뭐 돼?''. 상대 얼굴을 바로 붙인다.'
+  example:
+    situation: 팀원이 회의 시간을 혼자 바꿨을 때
+    text: 너 혹시… 뭐 돼?
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2022-03
+risk:
+  level: low
+  note: 진지한 말투로 하면 시비처럼 들려요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 레오제이
+  works: []
+  situations:
+  - 허세
+  - 갑질
+  - 유난
+  - 당당함
+  see:
+  - 친구
+  - 상황극
+  topic:
+  - 유튜버·스트리머
+  - 말투·대사
+  from:
+  - 레오제이 브이로그
+  find:
+  - 너 뭐라도 돼 하는 말
+  - 너가 뭔데 밈
+  - 레오제이 유행어
+  - 혹시 뭐 되세요

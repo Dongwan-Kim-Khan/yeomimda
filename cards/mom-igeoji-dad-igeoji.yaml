@@ -1,0 +1,114 @@
+id: mom-igeoji-dad-igeoji
+name:
+  ko: '엄마: 이거지, 아빠: 이거지 …'
+  en: 'Mom: this is it, Dad: this is it … (family unanimous approval)'
+aliases:
+- 이거지
+- 엄마 이거지 아빠 이거지
+- '나: 이거지'
+- 가족 만장일치 주접
+kind: format
+origin:
+  region: kr
+  source: X 게시물(가장 이른 것 2026-05-26) → 2026-11 중순 방송·아이돌 공식 채널 제목에 쓰이며 확산
+  year: 2026
+  who: 팬덤·SNS 이용자
+  line: '엄마: 이거지 / 아빠: 이거지 / 이모: 이거지 / 나: 이거지'
+  look: 마음에 드는 사진·영상 위나 글에 가족 호칭을 한 줄씩 쌓고 모두 '이거지'를 붙인 텍스트 목록. 줄이 길수록 웃김.
+  verified: web
+  src: https://www.memenews.kr/memes/24
+  src2: https://creatrend.tistory.com/106
+fetch:
+  query:
+  - 엄마 이거지 아빠 이거지
+  - 이거지 만장일치 밈
+  urls: []
+  local: null
+meaning: 온 가족이 '이거지'를 외치는 과장 감탄 놀이
+explain: X에 올라온 글에서 퍼져 2026년 11월 중순부터 방송과 아이돌 채널 제목에도 쓰였다. 가족 호칭을 한 줄씩 쌓고 모두 '이거지'를 붙이며, 끝에 엉뚱한 이름을 넣기도 한다. 누가 봐도
+  좋은 것을 만났을 때 쓴다.
+meaning_en: '''Mom: this is it, Dad: this is it…'': the whole family agreeing something is perfect.'
+emotion:
+- 만족
+- 주접
+- 과장
+use_when:
+- 첫눈 오는 날 갓 나온 붕어빵을 한 입 물었을 때
+- 월급이 들어온 날 나와 통장이 함께 감격할 때
+- 종강 다음 날 따뜻한 이불 속 사진을 올릴 때
+- 기다리던 콘서트 날짜가 떠서 응원봉부터 꺼낼 때
+use_when_en:
+- When you bite into fresh fish-shaped bread on the first snow
+- When payday comes and you and your bank account rejoice
+- When you post your warm blanket the day after finals
+- When the concert date drops and you grab your light stick
+avoid:
+- 특정 개인 외모 품평에 이어 붙이기
+avoid_en:
+- Attaching it to comments rating a specific person's looks
+swap:
+  keep:
+  - '''이름: 이거지'' 줄을 쌓는 목록 구조'
+  - '마지막에 ''나: 이거지'''
+  change:
+  - 가족·엉뚱한 이름 칸(통장·연차·마스코트 등)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 좋은 사진 위에 호칭 줄을 박마다 하나씩 쌓고, 마지막 줄에 엉뚱한 이름을 넣는다.
+  example:
+    situation: 기말 끝난 날 학식 돈까스
+    text: '엄마: 이거지 / 아빠: 이거지 / 내 위장: 이거지'
+    situation_en: Pork cutlet after the last final
+    text_en: 'Mom: this is it / Dad: this is it / My stomach: this is it'
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 감탄
+  - 주접
+  - 만장일치
+  - 최애
+  - 만족
+  see:
+  - 가족
+  topic:
+  - 가족
+  - 덕질
+  - 인터넷 문화
+  find:
+  - 온 가족 인정
+  - 가족 호칭 나열
+  - 마음에 쏙 드는 것
+  - 줄줄이 이거지
+  - 모두 만장일치
+  - 이름 칸만 바꾸기
+  - 과장 감탄
+  - 가족 총출동
+variants:
+- text: '내 통장: 이거지 / 내 연차: 이거지 / 응원봉: 이거지'
+  note: '크리에이트렌드: 콘서트 날짜 공개 때 예시'
+  src: https://creatrend.tistory.com/106
+  text_en: 'My bank account: this is it / My leave days: this is it / Lightstick: this is it'
+  note_en: 'Trend newsletter: example for a concert date announcement'
+- text: '붕어빵 사장님: 이거지'
+  note: '크리에이트렌드: 첫눈 오는 날 붕어빵 사진 예시'
+  src: https://creatrend.tistory.com/106
+  best: true
+  text_en: 'Fish-bread stall owner: 이거지 (this is it)'
+  note_en: 'Createtrend: fish-bread photo on a first-snow day'

@@ -1,0 +1,130 @@
+id: before-work-me
+name:
+  ko: 일하기 전 제 모습이고요
+  en: null
+aliases:
+- 일하기 전 일한 후
+- 업무 전후 비교 릴스
+kind: format
+origin:
+  region: kr
+  source: 2026년 인스타 릴스의 전후 대비 형식
+  year: 2026
+  who: null
+  line: 일하기 전 제 모습이고요
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%eb%8c%80%eb%b0%95%ec%82%90-%ec%82%90%eb%b0%94%ec%82%90-%eb%b0%88%ec%9e%98%ec%95%8c%ec%82%90-%eb%a7%8c%eb%93%a4%ec%96%b4-%ec%a3%bc%eb%8a%94-2026%eb%85%84-8%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88/
+fetch:
+  query:
+  - 일하기 전 제 모습이고요
+  urls:
+  - url: https://www.instagram.com/reel/DbkodgshAoI/
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 시작 전 웃는 얼굴과 끝난 뒤 지친 얼굴의 대비 릴스
+explain: 2026년에 돈 인스타 릴스 형식으로, 일 시작 시각을 띄우고 "일하기 전 제 모습이고요" 하며 웃다가 끝나는 시각에 녹초가 된 모습을 보여 준다. 지금은 유행이 지났다. 어떤 일을 겪기
+  전과 후가 확 달라졌을 때 쓴다.
+meaning_en: '''This is me before work'' - a before-and-after reel, cheerful at the start and wrecked at the end.'
+emotion:
+- 공감
+- 지침
+use_when:
+- 아침 오픈 알바를 시작할 때와 마감 때를 나란히 놓을 때
+- 놀이공원 입장할 때 사진과 막차에서 사진을 비교할 때
+- 기말고사 첫 과목 전과 마지막 과목 뒤를 보여 줄 때
+- 조카를 한나절 봐 주기 전과 후를 찍을 때
+use_when_en:
+- When you put your opening-shift self next to your closing self
+- When you compare the park entrance photo with the last-train one
+- When you show before the first final and after the last
+- When you film yourself before and after babysitting all afternoon
+avoid:
+- 유행이 지났는데 요즘 감성 장면에 섞기
+- 전후 표정 대비 없이 한 컷만 쓰기
+- 실제 일하는 사람을 조롱하는 용도
+avoid_en:
+- Mixing this dated meme into trendy shots
+- Using one shot only, with no before/after face contrast
+- Mocking people who are really at work
+swap:
+  keep:
+  - 전/후 표정 반전
+  change:
+  - 일·상황
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 시작 시각의 웃는 얼굴에서 끝 시각의 지친 얼굴로 반 박씩 넘기며 4초 안에 끝낸다. 소리는 없다.
+  example:
+    situation: 알바 출근 전과 마감 후 비교
+    text: 알바 가기 전 제 모습이고요
+    situation_en: Before and after a part-time shift
+    text_en: This is me before my part-time shift
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2026-08
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 인스타그램 @jeju_oganewat 릴스
+  - 기아 조직문화 계정 '퍼펭'(@kia.people)
+  - 틴더 팝업 홍보(X @TinderKorea)
+  situations:
+  - 출근 전후
+  - 야근
+  - 비포 애프터
+  - 직장인 공감
+  - 업무 보고
+  - 웃음→지침 반전
+  see:
+  - 웃는 얼굴
+  - 지친 얼굴
+  - 시계
+  topic:
+  - 회사
+  - 인터넷 문화
+  - 표정 짤
+  from:
+  - 퍼펭
+  find:
+  - 출근 전 퇴근 후
+  - 업무 전후 비교
+  - 웃다가 지친 얼굴
+  - 일하기 전 모습
+  - 시작할 땐 멀쩡
+  - 직장인 전후 비교
+variants:
+- text: 일하기 전 제 손목이고요
+  note: 갤럭시워치 스트랩 쇼츠 제목 — 밈 틀을 손목(시계줄) 전후 비교에 갖다 씀
+  src: https://www.youtube.com/watch?v=Udy5JiMMBHc
+  best: true
+  text_en: This is my wrist before work
+  note_en: Galaxy Watch strap Shorts title; before/after of a wrist
+- text: 출근했을 때와 지친 모습으로 야근하는 모습을 대조
+  note: '고구마팜 2026-08 기사: 기아 조직문화 계정 ''퍼펭'' 활용'
+  src: https://gogumafarm.kr/%eb%8c%80%eb%b0%95%ec%82%90-%ec%82%90%eb%b0%94%ec%82%90-%eb%b0%88%ec%9e%98%ec%95%8c%ec%82%90-%eb%a7%8c%eb%93%a4%ec%96%b4-%ec%a3%bc%eb%8a%94-2026%eb%85%84-8%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88/
+  use: false
+- text: 팝업 방문 전·후(행복해진 모습)
+  note: 틴더가 지치는 결말을 긍정으로 뒤집어 쓴 예
+  src: https://gogumafarm.kr/%eb%8c%80%eb%b0%95%ec%82%90-%ec%82%90%eb%b0%94%ec%82%90-%eb%b0%88%ec%9e%98%ec%95%8c%ec%82%90-%eb%a7%8c%eb%93%a4%ec%96%b4-%ec%a3%bc%eb%8a%94-2026%eb%85%84-8%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88/
+  use: false
+- text: 일하기 전 제 모습이고요... ✨일 끝난 뒤 제 모습입니다
+  note: 반려견 쇼츠 제목 — 개의 일 전·후 모습에 틀을 씌움
+  src: https://www.youtube.com/watch?v=inU_Qp40MpQ
+  text_en: This is me before work... ✨and this is me after work
+  note_en: pet dog Shorts title; the format on a dog before/after

@@ -1,0 +1,133 @@
+id: kkum-eopgoyo-nolgo-sipseumnida
+name:
+  ko: 꿈은 없고요 그냥 놀고 싶습니다
+  en: I Have No Dreams, I Just Want to Play
+aliases:
+- 꿈은 없고 놀고 싶다
+- 꿈은 없고요
+- 박명수 어록 꿈은 없고요
+kind: line
+origin:
+  region: kr
+  source: 박명수 어록 (무한도전)
+  year: null
+  who: 박명수
+  line: 꿈은 없고요 그냥 놀고 싶습니다
+  look: ''
+  verified: checked
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98/%ED%8A%B9%EC%A7%95
+  src2: null
+fetch:
+  query:
+  - 꿈은 없고요 그냥 놀고 싶습니다
+  urls:
+  - url: https://www.youtube.com/watch?v=PjhoPEUcrmI
+    start: '0:31.2'
+    end: '0:34.7'
+    note: 'MBCentertainment(공식) — 자막 대사: "저도 꿈 없고요 그냥 놀고 싶습니다"'
+  local: null
+meaning: 꿈 대신 휴식을 말하는 자조 어록
+explain: 박명수 어록으로, 꿈이 뭐냐는 물음에 '꿈은 없고요 그냥 놀고 싶습니다'라고 답하는 말. 포부 대신 쉬고 싶은 속마음을 자조적으로 드러낼 때 쓴다.
+meaning_en: '''I have no dreams, I just want to play'' — a self-mocking quote choosing rest over ambition.'
+emotion:
+- 솔직
+- 귀찮음
+use_when:
+- 꿈·포부를 묻는 장면의 반전 답
+- 방학·퇴근 직전
+- 친구가 장래희망이 뭐냐고 장난스레 물을 때
+- 새해 목표 칸이 텅 비어 아무것도 못 쓸 때
+- 개강한 지 사흘 만에 다음 방학만 그리워질 때
+use_when_en:
+- Twist answer when asked about dreams or goals
+- Right before vacation or leaving work
+- When a friend jokingly asks what you want to be
+- When your new year goals list is totally blank
+- When you already miss the next break three days into the semester
+avoid:
+- 실제 인터뷰 출연자를 조롱하는 연출
+- 몇 회에 나온 말인지 단정해서 소개하기
+- 진지한 진로 상담 자리에 쓰기
+avoid_en:
+- Staging that mocks the person in the real interview
+- Stating the source show as fact (the source is not confirmed)
+- Using it in a serious career-counseling setting
+swap:
+  keep:
+  - 덤덤한 어투
+  change:
+  - 없음
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 꿈·포부를 묻는 컷 뒤 덤덤한 어투로 반전 답을 박에 맞춰. 소리 없음.
+  example:
+    situation: 진로 상담 시간
+    text: 꿈은 없고요 그냥 놀고 싶습니다
+    situation_en: Career counseling session
+    text_en: I have no dreams, I just want to play
+tts:
+  ok: true
+  read: 꿈은 없고요~ / **그냥** / 놀고 싶습니다~
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  - 10s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 박명수
+  works:
+  - 무한도전
+  situations:
+  - 자조
+  - 번아웃
+  - 놀고 싶음
+  - 현실
+  - 꿈 없음
+  - 취업
+  - 휴식
+  topic:
+  - 예능
+  - 말투·대사
+  - 회사
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 꿈 없고 놀고 싶다
+  - 박명수 어록
+  - 놀고 싶은 직장인
+  - 꿈이 뭐냐는 질문에
+  - 휴식 원할 때
+  - 자조적인 대답
+  - 일하기 싫을 때
+  - 어록 자막
+variants:
+- text: “돈은 없고요 그냥 놀고 싶습니다” 도합 28년차 직장인들이
+  note: '''꿈''을 ''돈''으로 바꿔 쓴 직장인 토크 영상 제목'
+  src: https://www.youtube.com/watch?v=R6HI6URGxio
+  best: true
+  text_en: '"I have no money, I just want to play" — office workers with 28 years between them'
+  note_en: Start of an office-worker talk video; "dream" became "money"
+- text: 잠을 자도 피로가 안 풀리냐?
+  note: 같은 결(힘든 현실, 벗어나고 싶은 바람)의 자조적인 말
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98/%ED%8A%B9%EC%A7%95
+  use: false
+- text: 열심히 일해서 그걸로 먹고 살란 말이야
+  note: 이어서 자주 붙는 말
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98/%ED%8A%B9%EC%A7%95
+  use: false
+- text: early bird가 very tired 하다 / 일찍 일어난 벌레는 잡아먹힙니다
+  note: 속담을 비튼 비슷한 말
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98/%ED%8A%B9%EC%A7%95
+  use: false

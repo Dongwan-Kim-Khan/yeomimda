@@ -1,0 +1,132 @@
+id: jeonup-jaenyeo
+name:
+  ko: 전업자녀
+  en: null
+aliases:
+- 캥(유료캥, 블루투스캥)
+- 전업자녀 브이로그
+- 전업자녀야 밥찷여
+kind: format
+origin:
+  region: global
+  source: 중국 신조어, 인스타 '전업자녀야 밥찷여' 영상 300만 조회
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.careet.net/2017
+fetch:
+  query:
+  - 전업자녀 브이로그
+  urls:
+  - url: https://www.youtube.com/watch?v=_-x5fb9pjUw
+    start: null
+    end: null
+    note: 동아일보 — '"저는 전업자녀입니다" 취업 대신 집안일 택한 청년들 [이슈플러스]'(6분, 2026-09-04). 형식 밈이라 시각은 없고, 최초로 퍼뜨린 인스타 계정은 '전업자녀야
+      밥찷여'인데 원본 주소는 못 찾음.
+  local: null
+meaning: 부모님 집에서 집안일을 도맡는 무직 자녀
+explain: 중국에서 먼저 나온 신조어로, 취업난이 이어지며 한국에도 퍼졌다. 부모님과 살며 청소와 식사 준비를 맡는 자녀를 뜻하고, 그 하루를 담은 브이로그가 많이 올라온다. 취업 전 집에서 보내는
+  시간을 웃으며 소개할 때 쓴다.
+meaning_en: '''Full-time child'': an unemployed adult child who takes on the housework at their parents'' home.'
+emotion:
+- 자조
+- 일상
+use_when:
+- 졸업하고 첫 출근이 없는 월요일에 설거지부터 시작할 때
+- 퇴근한 엄마에게 저녁상을 차려 놓고 평가를 기다릴 때
+- 친구가 요즘 뭐 하냐고 물어서 우리 집에 취직했다고 답할 때
+- 빨래를 완벽하게 개고 아빠한테 용돈 인상을 요청할 때
+use_when_en:
+- When it's Monday after graduation and your first task is dishes
+- When you set dinner for your mom and wait for her review
+- When a friend asks what you do and you say your family hired you
+- When you fold laundry perfectly and ask your dad for a raise
+avoid:
+- 진짜 취준·구직으로 힘든 사람을 놀리는 용도
+- 부모님을 깎아내리는 연출
+avoid_en:
+- Making fun of people truly struggling with job hunting
+- Putting down your parents
+swap:
+  keep:
+  - 집안일 브이로그
+  change:
+  - 가사 내용
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 전체 화면 4초. 집안일하는 브이로그 컷을 박에 맞춰 이어 붙인다. 소리는 생활음 또는 BGM.
+  example:
+    situation: 방학 동안 집에서 설거지 담당
+    text: 전업자녀 브이로그
+    situation_en: On dish duty at home all vacation
+    text_en: 전업자녀 (full-time child) vlog
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 20s
+  popular_since: 2026-10
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 전업자녀야 밥찷여(인스타 계정)
+  situations:
+  - 취업난
+  - 무직
+  - 집안일
+  - 효능감
+  - 부모님
+  - Z세대
+  - 청년 고용
+  - 브이로그
+  see:
+  - 부모님 집
+  - 밥
+  topic:
+  - 가족
+  - 줄임말·신조어
+  - 인터넷 문화
+  find:
+  - 부모님 집 사는 백수
+  - 집에서 가사 돕는 자녀
+  - 무직 자녀 브이로그
+  - 쉬었음 청년
+  - 중국 신조어
+  - 백수 자식
+  - 캥거루족
+variants:
+- text: 10분안에 아빠 밥차리는 전업자녀 vlog
+  note: 부모 밥 차리는 브이로그 제목
+  src: https://www.youtube.com/watch?v=O5ORbnAstuE
+  best: true
+  text_en: Vlog of a 전업자녀 (full-time child) making Dad's meal in 10 minutes
+  note_en: Title of a vlog about cooking for a parent
+- text: 놀았음 청년 / 먹었음 청년
+  note: '''쉬었음 청년''에서 파생된 ''OO했음 청년'' 형태'
+  src: https://www.careet.net/2017
+  use: false
+- text: 유료캥 / 블루투스캥
+  note: '캥(캥거루족) 응용: 생활비를 내며 함께 살면 유료캥, 따로 살지만 지원받으면 블루투스캥'
+  src: https://www.careet.net/2017
+  use: false
+- text: '전업자녀가 차리는 감자계란국 #전업자녀 #밥찷여'
+  note: 집에서 요리하는 브이로그 쇼츠 제목
+  src: https://www.youtube.com/watch?v=IiyOyUAbRVk
+  text_en: 'Potato egg soup made by a 전업자녀 (full-time stay-at-home child) #전업자녀'
+  note_en: Shorts title of a home-cooking vlog
+- text: 30살 전업자녀 퇴근하신 부모님 저녁 차려드리기-꼬마김밥
+  note: 자기를 전업자녀라 부른 요리 영상 제목
+  src: https://www.youtube.com/watch?v=g1--opB4ga0
+  text_en: 'A 30-year-old 전업자녀 (full-time child) makes dinner for parents back from work: mini gimbap'
+  note_en: Cooking video title; calls themself a full-time child

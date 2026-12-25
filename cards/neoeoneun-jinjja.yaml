@@ -1,0 +1,126 @@
+id: neoeoneun-jinjja
+name:
+  ko: 너어는 진짜…
+  en: null
+aliases:
+- 너어는 진짜 쓰레기다
+- 너어는 진짜
+- 사탄드립 반응
+- 안팽이콘
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 유행(2017경), 디시콘 '안팽이콘'의 '너어는 진짜 쓰레기다.'
+  year: 2017
+  who: 디시콘 후타바 안즈(안팽이콘)
+  line: 너어는 진짜 쓰레기다.
+  look: 디시콘 짤(후타바 안즈), 한심하다는 표정
+  verified: web
+  src: https://namu.wiki/w/%EB%84%88%EC%96%B4%EB%8A%94%20%EC%A7%84%EC%A7%9C
+fetch:
+  query:
+  - 너어는 진짜 안팽이콘
+  - 너어는 진짜 쓰레기다 디시콘
+  urls: []
+  local: null
+meaning: 상대가 수준 낮은 드립을 쳤을 때 한심해하며 던지는 말
+explain: 디시콘 '안팽이콘'의 대사 '너어는 진짜 쓰레기다.'에서 나와 2017년경 디시인사이드에서 유행한 말. 상대가 수준 낮은 드립을 쳤을 때 한심해하며 쓴다.
+meaning_en: '"You... really..." — said in exasperation at a lame joke.'
+emotion:
+- 한심함
+- 어이없음
+use_when:
+- 친구가 노잼 드립을 쳤을 때 자막
+- '''너어는 진짜…'' 말줄임'
+- 친구가 아재개그를 날리고 혼자 웃을 때
+- 동기가 발표 중에 썰렁한 말장난을 칠 때
+- 룸메가 라면을 끓이며 노잼 드립을 칠 때
+use_when_en:
+- Caption when a friend makes an unfunny joke
+- 'Trailing off: ''You... really...'''
+- When a friend drops a dad joke and laughs alone
+- When a classmate makes a lame pun mid-presentation
+- When your roommate cracks an unfunny joke while boiling ramen
+avoid:
+- 탈모·외모 비하 맥락에 쓰기
+- 뒷말을 길게 풀어 쓰기
+- 진짜 화난 말싸움에 쓰기
+avoid_en:
+- Contexts that mock hair loss or looks
+- Spelling out the rest of the sentence at length
+- Real, angry arguments
+swap:
+  keep:
+  - '''너어는 진짜…'' 늘여 쓰기'
+  change:
+  - 뒷말 생략 가능
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 노잼 드립 직후에 말줄임으로 올린다.
+  example:
+    situation: 친구 아재개그 3연속
+    text: 너어는 진짜…
+    situation_en: A friend's third dad joke in a row
+    text_en: You... really… (너어는 진짜…)
+tts:
+  ok: true
+  read: 너어는~ / **진짜**…
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: 원래 탈모 놀림에 주로 쓰인 말이라 외모를 비하하는 맥락에는 쓰지 마세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 후타바 안즈(디시콘 캐릭터)
+  works:
+  - 디시콘 안팽이콘(2017-02-06)
+  - EBS 엄마 없이 살아보기(2013-07-30, 유래 추정)
+  - 피지컬갤러리·주호민 영상 댓글
+  situations:
+  - 한심함
+  - 썰렁한 드립
+  - 사탄드립 뒤
+  - 탈모 놀림
+  - 말넘심 대신 말해줌
+  - 장난스러운 비난
+  see:
+  - 여자 캐릭터
+  - 애니 캐릭터
+  topic:
+  - 애니·만화
+  from:
+  - 디시콘
+  find:
+  - 한심한 표정
+  - 썰렁한 드립 반응
+  - 쓰레기라고 말함
+  - 실망한 표정
+  - 어이없는 반응
+  - 디시 이모티콘
+  - 드립 수준 낮을 때
+  - 경멸하는 눈빛
+variants:
+- text: 오테라면 사족을 못쓰는데 AWX7000 너어는 진짜
+  note: 디시 헤드폰 마이너갤 글 제목, 마음에 안 드는 신제품에 서운함
+  src: https://gall.dcinside.com/mgallery/board/view/?id=newheadphone&no=2657623
+  best: true
+  text_en: I can't resist anything Audio-Technica, but AWX7000, 너어는 진짜 (you, really…)
+  note_en: DC Inside headphone board title; let down by a new product
+- text: 사탄이 실업자되겠다
+  note: 사탄드립 앞에서 쓰이는 비슷한 반응 리플(분위기상 용납되는 경우)
+  src: https://namu.wiki/w/%EB%84%88%EC%96%B4%EB%8A%94%20%EC%A7%84%EC%A7%9C
+  use: false
+- text: ㅋㅋ 삼전 레전드 'ㅅ' (너어는 진짜)
+  note: 디시 국내주식 마이너갤 글 제목, 횡보하는 주식에
+  src: https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=3444598
+  text_en: lol Samsung Electronics legend 'ㅅ' (너어는 진짜, you... really)
+  note_en: DC Korean stocks title, about a flat-lining stock

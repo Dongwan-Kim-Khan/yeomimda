@@ -1,0 +1,114 @@
+id: no-roots
+name:
+  ko: 내가 이룬 것들 (No Roots)
+  en: Things I've achieved (No Roots)
+aliases:
+- No Roots
+- OO가 되고 이룬 것들
+- 노 루츠
+kind: format
+origin:
+  region: kr
+  source: Alice Merton — No Roots 를 깐 릴스
+  year: 2025
+  who: Alice Merton(곡)
+  line: 내가 ○○살에 이룬 것
+  look: 자랑할 일처럼 장면을 보여 주다가 흑백 정지 화면으로 멈추기를 반복하는 영상
+  verified: checked
+  src: https://m.blog.naver.com/kd_sh195/223957916907
+  src2: https://www.a-ha.io/questions/43d00c70e1a4823983adf6e889bd9a4e
+fetch:
+  query:
+  - 내가 이룬 것들 No Roots 릴스
+  - No Roots meme
+  urls:
+  - url: https://www.youtube.com/watch?v=PUdyuKaGQd4
+    start: '1:04.7'
+    end: '1:09.4'
+    note: 공식 뮤직비디오의 후렴
+  local: null
+meaning: 하찮은 성과를 대단한 업적처럼 소개하는 영상
+explain: Alice Merton의 노래 No Roots를 깔고 '내가 이룬 것들'을 하나씩 소개하는 2025년 릴스·틱톡 형식이다. 갓생 자랑처럼 시작하지만 알고 보면 별것 아닌 일이 이어지고,
+  장면이 흑백으로 멈춘다. 소소하거나 민망한 근황을 당당히 자랑할 때 쓴다.
+meaning_en: A 2025 Reels format that presents trivial achievements like grand milestones over Alice Merton's song
+  No Roots.
+emotion:
+- 당당
+- 자조
+- 웃김
+use_when:
+- 대학 3년 동안 이룬 게 학식 단골 쿠폰뿐일 때
+- 입사 1년 차에 복사기 고치는 법을 깨우쳤을 때
+- 자취하며 라면 물 맞추기에 성공했을 때
+- 게임 500시간 끝에 칭호 하나를 땄을 때
+- 올해 결산을 올리려는데 적을 게 없을 때
+use_when_en:
+- When your three college years produced only a cafeteria loyalty stamp card
+- When a year at work taught you to fix the copier
+- When living alone taught you the perfect ramen water
+- When 500 hours of gaming earned one title
+- When you post a year-end recap with nothing to list
+avoid:
+- 남의 진짜 노력을 깎아내리는 편집
+- 광고에 원곡을 허락 없이 깔기
+avoid_en:
+- Editing to belittle someone's real effort
+- Using the song in ads without permission
+swap:
+  keep:
+  - 대단한 척 소개하고 멈추는 구성
+  change:
+  - 이룬 것 목록
+edit:
+  layout: full
+  sec: 4.5
+  audio: none
+  note: 7~10초. 항목마다 1~2초 보여 주고 흑백 정지로 끊는다.
+  example:
+    situation: 휴학 한 학기를 돌아볼 때
+    text: 휴학하면서 내가 이룬 것
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2025-08
+risk:
+  level: high
+  note: 발매된 음원이라 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 자랑
+  - 근황
+  - 결산
+  see:
+  - 흑백 정지 화면
+  - 업적 자막
+  - 사람
+  topic:
+  - 노래
+  - 틱톡 챌린지
+  - 인터넷 문화
+  from:
+  - TikTok
+  - 인스타그램 릴스
+  find:
+  - 내가 이룬 것들 노래
+  - 흑백으로 멈추는 자랑 릴스
+  - 갓생 패러디 영상
+  - no roots 가사 릴스
+  - 업적 소개 밈
+variants:
+- text: ~~하면서 내가 이룬 것
+  note: 편집법을 묻는 글에 적힌 형태
+  src: https://www.a-ha.io/questions/43d00c70e1a4823983adf6e889bd9a4e
+  text_en: Things I achieved while doing ~
+  note_en: Form quoted in a how-to-edit question

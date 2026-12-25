@@ -1,0 +1,98 @@
+id: bungsegwon
+name:
+  ko: 붕세권
+  en: Bungeoppang zone
+aliases:
+- 붕어빵 역세권
+kind: line
+origin:
+  region: kr
+  source: 붕어빵과 역세권을 합친 신조어
+  year: null
+  who: ''
+  line: 붕세권
+  look: 집 앞 붕어빵 노점과 김이 나는 봉지
+  verified: web
+  src: https://namu.wiki/w/%EB%B6%95%EC%84%B8%EA%B6%8C
+  src2: https://bravo.etoday.co.kr/view/atc_view/20367
+fetch:
+  query:
+  - 붕세권 뜻
+  - ○세권 신조어
+  urls: []
+  local: null
+meaning: 붕어빵 가게가 가까운 동네
+explain: '''붕어빵''과 ''역세권''을 합친 말로, 붕어빵 파는 곳이 가까운 동네를 뜻한다. 붕어빵 파는 곳이 예전보다 줄면서 생겼다. 집 근처에 붕어빵 가게가 있다고 자랑할 때 쓴다.'
+meaning_en: A neighborhood within easy reach of a bungeoppang stall, a pun on 'station area'.
+emotion:
+- 자랑
+- 행복
+- 부러움
+use_when:
+- 집 앞 골목에 붕어빵 노점이 새로 생겼을 때
+- 자취방을 고르는데 친구가 역보다 먹을 게 중요하다고 할 때
+- 회사 정문 앞 붕어빵 때문에 퇴근길에 현금을 챙길 때
+- 애인이 붕어빵 봉지를 들고 나타났을 때
+- 믿었던 노점이 올겨울엔 안 나왔을 때
+use_when_en:
+- When a bungeoppang stall opens in your alley
+- When your friend says food matters more than the station for a room
+- When you carry cash for the stall outside work
+- When your partner shows up with a bag of bungeoppang
+- When your trusted stall doesn't come back this winter
+avoid:
+- 부동산 광고에서 실제로 없는 가게를 있는 것처럼 쓰기
+- 남의 동네를 깎아내리는 비교
+avoid_en:
+- Claiming a stall that isn't there in a property ad
+- Using it to look down on someone's neighborhood
+swap:
+  keep:
+  - '''○세권'' 꼴'
+  change:
+  - 앞에 붙이는 가게나 물건
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 지도에 핀을 콕 찍는 연출 뒤 붕어빵 컷.
+  example:
+    situation: 자취방 1분 거리에 노점이 생겼을 때
+    text: 우리 집 이제 붕세권
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 말뿐이라 자유롭게 써도 돼요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 연말
+  - 겨울 간식
+  - 자취
+  see:
+  - 붕어빵
+  - 노점
+  - 겨울
+  topic:
+  - 줄임말·신조어
+  - 음식
+  from:
+  - 인터넷 신조어
+  find:
+  - 붕어빵 파는 곳 근처
+  - 역세권 말장난
+  - 겨울 간식 신조어
+  - 집 앞 붕어빵

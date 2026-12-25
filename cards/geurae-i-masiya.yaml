@@ -1,0 +1,116 @@
+id: geurae-i-masiya
+name:
+  ko: 그래, 이 맛이야
+  en: Yes, this is the taste! (Dashida)
+aliases:
+- 그래 이 맛이야
+- 김혜자 그래 이 맛이야
+- 다시다 그래 이 맛이야
+kind: scene
+origin:
+  region: kr
+  source: 제일제당 다시다 TV 광고
+  year: 1975
+  who: 김혜자
+  line: 그래, 이 맛이야.
+  look: 앞치마를 두른 김혜자가 숟가락으로 국물을 한 입 맛본 뒤 환하게 웃으며 고개를 끄덕이는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%8B%A4%EC%8B%9C%EB%8B%A4
+  src2: https://www.sidae.com/article/2026111914270576875
+fetch:
+  query:
+  - 다시다 김혜자 그래 이 맛이야 광고
+  urls:
+  - url: https://www.youtube.com/watch?v=Ek0sxpnQ4so
+    start: '0:21.3'
+    end: '0:24.1'
+    note: 다시다 가을편 광고에서 김혜자가 국물을 맛보고 웃으며 '그래, 이 맛이야'라고 말하는 장면
+  local: null
+meaning: 기다렸던 익숙한 맛이나 딱 원하는 만족감을 느꼈을 때 쓰는 감탄사
+explain: 1975년부터 2002년까지 27년간 배우 김혜자가 출연한 제일제당 〈다시다〉 광고에서 나온 대표 카피다. 숟가락으로 국물을 떠 맛본 뒤 '그래, 이 맛이야'라며 미소 짓는 장면으로 유명하다.
+  맛있는 음식은 물론, 기대했던 재미나 익숙한 쾌감을 되찾았을 때도 쓴다.
+meaning_en: Actress Kim Hye-ja's iconic line from decades of Dashida seasoning commercials, used whenever tasting
+  or experiencing that unmistakable, satisfying feeling.
+emotion:
+- 만족
+- 감탄
+- 푸근함
+- 익숙함
+use_when:
+- 해외여행을 다녀와 오랜만에 집밥이나 된장찌개를 먹을 때
+- 자취 요리에 양념을 추가했더니 딱 원하던 맛이 났을 때
+- 오랜만에 본 예능이나 시리즈가 예전 재미 그대로일 때
+- 패치 뒤 원래 쓰던 게임 빌드가 다시 잘 통할 때
+use_when_en:
+- When finally eating homemade soup after returning from a trip abroad
+- When adding a pinch of seasoning finally nails the flavor
+- When an old favorite variety show or series hits just like it used to
+- When a classic game strategy starts working smoothly again
+avoid:
+- 경쟁 조미료·식품 브랜드의 광고 영상에 원본 클립 사용
+- 불쾌하거나 위험한 행동에 긍정적인 감탄사로 붙이는 영상
+avoid_en:
+- Using the original clip in ads for competing food brands
+- Pairing the approving line with harmful or unpleasant acts
+swap:
+  keep:
+  - 숟가락으로 떠먹고 끄덕이는 동작
+  - 따뜻하고 확신 찬 미소
+  change:
+  - 만족한 음식이나 상황
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: 2.8초 클립을 첫 입 삼키는 컷 바로 뒤에 붙이면 따뜻하고 익숙한 웃음이 난다.
+  example:
+    situation: 야밤에 라면 물 조절에 완벽히 성공해 첫 국물을 마셨을 때
+    text: 그래, 이 맛이야.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 1975
+risk:
+  level: high
+  note: 상업 광고 영상이라 저작권과 배우 초상권이 걸려 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 김혜자
+  works:
+  - 다시다
+  situations:
+  - 만족
+  - 맛집
+  - 익숙한 재미
+  - 성공
+  see:
+  - 숟가락
+  - 앞치마
+  - 환한 미소
+  - 국물 요리
+  topic:
+  - 광고
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 다시다
+  find:
+  - 김혜자 조미료 광고
+  - 국물 맛보고 웃는 엄마 광고
+  - 고향의 맛 광고 대사
+  - 그래 이맛이야 원본
+variants:
+- text: 첫방 ‘SNL6’, 사회 풍자에 패러디까지..그래 이맛이야
+  note: OSEN 기사 제목에서 방송의 재미를 표현할 때 쓴 문구
+  src: http://www.osen.co.kr/article/G1110078915
+  text_en: SNL6 premiere delivers satire and parody... yep, this is the flavor
+  note_en: An OSEN news headline borrowing the slogan to praise a comedy show premiere

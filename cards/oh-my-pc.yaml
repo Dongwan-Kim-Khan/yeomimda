@@ -1,0 +1,111 @@
+id: oh-my-pc
+name:
+  ko: Oh my PC
+  en: OOOOH MY PC!
+aliases:
+- OOOOH MY PC
+- OHHHH MY PCCCCCC
+- 오 마이 피씨
+kind: sound
+origin:
+  region: global
+  source: LookOut3D 유튜브 시리즈 〈Minecraft Meme〉
+  year: 2024
+  who: LookOut3D
+  line: OOOOH MY PC!
+  look: 마인크래프트 화면에 과부하가 걸려 심하게 렉이 터지고 깨질 때 내지르는 비명
+  verified: checked
+  src: https://namu.wiki/w/Minecraft%20Meme
+  src2: https://www.urbandictionary.com/define.php?term=oh%20my%20pc
+fetch:
+  query:
+  - LookOut3D OOOOH MY PC
+  - Oh my pc sound effect
+  urls:
+  - url: https://www.youtube.com/watch?v=Rz4oH4lMXBk
+    start: '0:17.8'
+    end: '0:20.6'
+    note: 마인크래프트 몹이 한꺼번에 쏟아져 렉이 걸리자 'Oh my PC'를 외치는 장면
+  local: null
+meaning: 게임이나 컴퓨터가 렉으로 터질 듯할 때의 비명
+explain: 2024년 5월 시작한 LookOut3D의 유튜브 애니메이션 〈Minecraft Meme〉에서 렉이 걸리면 'OH MY PC'를 외치며 에피소드가 끝난다. 컴퓨터가 심하게 버벅거릴 때
+  내뱉는 영어권 밈 표현이 됐다. 프레임이 뚝 떨어지거나 작업 중인 PC가 뻗으려 할 때 쓴다.
+meaning_en: A panicked scream popularized by Minecraft creator LookOut3D whenever a game or PC lags out and crashes
+  under overload.
+emotion:
+- 당황
+- 과장
+- 웃김
+use_when:
+- 영상 편집 프로그램을 렌더링하다가 화면이 하얗게 멈췄을 때
+- 마인크래프트에서 TNT를 너무 많이 터뜨려 프레임이 한 자릿수로 떨어졌을 때
+- 대학 과제 보고서를 저장하기 직전에 노트북 팬이 굉음을 낼 때
+- 수강 신청 정각에 브라우저 창을 열 개쯤 띄워 PC가 버벅거릴 때
+use_when_en:
+- When your video editor freezes on a white screen mid-render
+- When setting off too much TNT in Minecraft drops your framerate to single digits
+- When your laptop fan roars right before you hit save on a term paper
+- When ten browser tabs stall your PC right at course registration hour
+avoid:
+- 실제 화재나 기기 폭발 사고 영상
+- 아동 대상 콘텐츠에 원작의 자극적인 쇼츠 장면을 그대로 삽입하는 경우
+avoid_en:
+- Real fire or exploding-device accident footage
+- Dropping graphic clips from the original shorts directly into kid-oriented content
+swap:
+  keep:
+  - 길게 찢어지며 늘어지는 비명 톤
+  - 직전의 화면 렉·프레임 끊김
+  change:
+  - 과부하가 걸린 작업이나 게임 장면
+edit:
+  layout: audio_only
+  sec: 3.0
+  audio: original
+  note: 화면이 뚝뚝 끊기기 시작하는 순간에 맞춰 소리 크기를 살짝 눌러 넣으면 귀가 덜 아프다.
+  example:
+    situation: 크롬 탭 60개 띄운 채 포토샵 실행했을 때
+    text: OOOOH MY PC!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 유튜버 LookOut3D의 영상·음성 원본이라 저작권은 제작자 채널에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - LookOut3D
+  works:
+  - Minecraft Meme
+  - 마인크래프트
+  situations:
+  - 렉
+  - 컴퓨터 멈춤
+  - 과부하
+  - 게임 오류
+  see:
+  - 마인크래프트
+  - 화면 멈춤
+  - 폭발
+  topic:
+  - 영어권 밈
+  - 유튜버·스트리머
+  - 게임
+  - 효과음
+  - 컴퓨터·개발
+  from:
+  - LookOut3D
+  - 마인크래프트
+  find:
+  - 컴퓨터 렉 걸릴 때 비명 효과음
+  - 마크 TNT 폭발 소리 밈
+  - 오 마이 피씨 외치는 유튜버
+  - LookOut3D 비명

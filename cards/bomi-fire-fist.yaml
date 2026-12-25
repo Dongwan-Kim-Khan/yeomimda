@@ -1,0 +1,147 @@
+id: bomi-fire-fist
+name:
+  ko: 봉미선 주먹돌리기 (우메보시)
+  en: Misae Nohara Knuckle Grind (Umeboshi)
+aliases:
+- 우메보시
+- 공포의 주먹돌리기
+- 구리구리
+- 짱구 엄마 주먹
+- 짱구 엄마 꿀밤
+kind: image
+origin:
+  source: 짱구는 못말려 (크레용 신짱)
+  year: 1992
+  who: 봉미선 (노하라 미사에)
+  line: null
+  look: 화난 짱구 엄마 봉미선이 양 주먹 관절을 상대 관자놀이에 대고 빙글빙글 돌리며 혼내는 코믹 애니메이션 장면.
+  verified: web
+  src: https://namu.wiki/w/%EC%9A%B0%EB%A9%94%EB%B3%B4%EC%8B%9C(%EC%B2%B4%EB%B2%8C)
+  src2: https://www.typemoon.net/qna/29829
+fetch:
+  query:
+  - 짱구 엄마 주먹 돌리기 우메보시
+  - 봉미선 꿀밤 짤
+  urls:
+  - url: https://namu.wiki/w/%EC%9A%B0%EB%A9%94%EB%B3%B4%EC%8B%9C(%EC%B2%B4%EB%B2%8C)
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.namu.wiki/i/Ey8M7kZTf-jB_XCQU_CtJTCAA_9IANtcAvlH9mXu1567RmTIl6y2GY9X9VeKfZSrbqawRJ0sooWj1tOUuMdCiZiXdyN8bcfXSB1hxACQsXWI7P7KrlaLEnt0oO5VqnPPD7a3ytMXn8fXJSCOTyBJcQ.webp
+  page: https://namu.wiki/w/%EC%9A%B0%EB%A9%94%EB%B3%B4%EC%8B%9C(%EC%B2%B4%EB%B2%8C)
+  file: cache/_templates/bomi-fire-fist.webp
+  size:
+  - 460
+  - 306
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 봉미선이 화난 표정으로 짱구 관자놀이에 양 주먹을 대고 돌리는 원본 애니 장면(460x306, hotlink_ok=true).
+meaning: 참다 터진 엄마가 관자놀이를 주먹으로 돌리는 벌
+explain: 〈짱구는 못말려〉에서 엄마 봉미선이 두 주먹의 튀어나온 마디를 짱구 관자놀이에 대고 빙글빙글 돌리는 장면이다. 더빙판에서는 '공포의 주먹돌리기'라고 불렀다. 눈치 없이 까불거나 한마디
+  더 보태다 결국 혼쭐나는 순간에 만화처럼 쓴다.
+meaning_en: Misae's temple knuckle-grind from Crayon Shin-chan, for when someone pushes one word too far.
+emotion:
+- 분노
+- 응징
+- 코믹
+- 짜증
+use_when:
+- 엄마 잔소리에 끝까지 말대꾸하다가 눈빛이 바뀌었을 때
+- 친구의 흑역사를 눈치 없이 한 번 더 꺼냈을 때
+- 동생이 내 푸딩을 먹고 맛있었다고 자랑할 때
+- 다 끝난 회의에 질문 있다며 손 드는 동기를 볼 때
+use_when_en:
+- When you keep talking back and mom's eyes change
+- When you bring up a friend's cringe story one time too many
+- When your sibling eats your pudding and brags about it
+- When a colleague raises a hand just as the meeting ends
+avoid:
+- 실제 아동학대 관련 맥락
+- 진지한 폭력 옹호
+avoid_en:
+- Contexts about real child abuse
+- Seriously defending violence
+swap:
+  keep:
+  - 주먹 관절을 관자놀이에 비비는 상징적 동작
+  change:
+  - 혼나는 이유 문구
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 눈치 없는 한마디가 끝나는 순간 주먹돌리기 장면으로 넘기고 비명은 원음 그대로 2초만 쓴다.
+  example:
+    situation: 다 틀린 코드 보여주며 '이거 왜 안 돼요?' 물을 때
+    text: 공포의 주먹돌리기 마렵다
+    situation_en: Showing all-wrong code and asking 'why won't it work?'
+    text_en: Itching to do the dreaded knuckle grind
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션 원본 캐릭터에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 봉미선
+  - 노하라 미사에
+  - 짱구
+  works:
+  - 짱구는 못말려
+  - 크레용 신짱
+  situations:
+  - 참교육
+  - 눈치없음
+  - 말대꾸응징
+  - 만화적분노
+  - 뚜껑열림
+  see:
+  - 엄마
+  - 주먹
+  - 관자놀이
+  - 화난 얼굴
+  - 만화
+  topic:
+  - 애니·만화
+  - 가족
+  - 캐릭터
+  from:
+  - 짱구는 못말려
+  - 짱구
+  find:
+  - 주먹으로 관자놀이 돌리기
+  - 화난 엄마 혼내기
+  - 말대꾸하다 혼남
+  - 머리 지끈 벌주기
+  - 엄마의 응징
+  - 꿀밤 벌
+variants:
+- text: 봉미선 공식 필살기 주먹돌리기에 소멸된 세계관 최강자 ㄷㄷ
+  note: '유튜브 쇼츠 제목: 짱구 극장판 장면'
+  src: https://www.youtube.com/shorts/1fSoGLfX2KU
+  best: true
+  text_en: The universe's strongest wiped out by Misae's official finisher, the knuckle grind, whoa
+  note_en: 'YouTube Shorts title: Shin-chan movie scene'
+- text: 공포의 주먹돌리기 / 구리구리
+  note: 한국 더빙·팬 별칭
+  src: https://namu.wiki/w/%EC%9A%B0%EB%A9%94%EB%B3%B4%EC%8B%9C(%EC%B2%B4%EB%B2%8C)
+  use: false
+- text: 주먹돌리기 3연타 맞은 짱구, 짱구를 대신해 각성한 짱아
+  note: 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/60sb2tLnQ9k
+  text_en: Shin-chan takes 3 knuckle grinds in a row; his little sister awakens in his place
+  note_en: YouTube Shorts title

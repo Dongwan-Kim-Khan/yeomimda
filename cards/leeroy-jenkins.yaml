@@ -1,0 +1,155 @@
+id: leeroy-jenkins
+name:
+  ko: 리로이 젠킨스
+  en: Leeroy Jenkins
+aliases:
+- 리로오오오이 젠킨스
+- 젠킨스 리로이
+- 치킨용사(대만)
+- 그래도 치킨은 건졌네요
+- Pals For Life
+kind: sound
+origin:
+  region: global
+  source: 월드 오브 워크래프트 유명 영상(벤 슐츠)
+  year: null
+  who: 벤 슐츠(Ben Schulz) / 리로이
+  line: LEEROOOOOOYY JEEEEENKINNSSS!!!!!
+  look: 파티가 작전을 짜던 중 갑자기 돌격하며 이름을 외치는 영상
+  verified: checked
+  src: https://namu.wiki/w/%EB%A6%AC%EB%A1%9C%EC%9D%B4%20%EC%A0%A0%ED%82%A8%EC%8A%A4
+fetch:
+  query:
+  - Leeroy Jenkins video
+  - 리로이 젠킨스
+  urls:
+  - url: https://www.youtube.com/watch?v=mLyOj_QD4a4
+    start: '1:25.3'
+    end: '1:31.5'
+    note: '''Leeroy Jenkins HD 1080p'' — 원작 영상(2005 PALADINS 길드, 벤 슐츠)의 화질 좋은 재업로드, 채널 ''J Jonah Jameson''은 공식 아님.'
+  local: null
+meaning: 계획 없이 돌진하는 무모함. 작전 중 혼자 뛰어드는 사람
+explain: 〈월드 오브 워크래프트〉 유명 영상에서 파티가 작전을 짜던 중 한 명이 'LEEROOOOOY JEEEEENKINS!'를 외치며 돌격하는 장면. 계획을 무시하고 혼자 뛰어드는 사람에게 쓴다.
+meaning_en: Reckless charging in with no plan — the one person who rushes in alone mid-operation.
+emotion:
+- 돌격
+- 무모함
+- 망함
+use_when:
+- 계획 무시하고 돌진하는 컷
+- 조원들이 역할을 나누는 사이 혼자 과제부터 시작해 버릴 때
+- 치킨 메뉴를 토론하는 중에 혼자 주문 버튼을 눌러 버릴 때
+- 신중하게 고민하던 친구가 갑자기 고백하러 뛰어갈 때
+use_when_en:
+- Shots of ignoring the plan and charging in
+- When you start the assignment alone while the team is still planning
+- When you hit order while everyone is still debating the chicken
+- When a friend who was overthinking suddenly runs off to confess
+avoid:
+- 계획이 아예 없는 장면에 쓰기(계획을 짜던 중 혼자 뛰어드는 낙차가 웃음)
+- 슬픈·진지한 장면 뒤에 얹기
+- 소리 없이 자막 '리로이 젠킨스'만 쓰기
+avoid_en:
+- A scene with no plan at all (the joke is one person charging in mid-planning)
+- Putting it after a sad or serious scene
+- Only the caption 'Leeroy Jenkins', with no sound
+swap:
+  keep:
+  - 이름 외치는 돌격 장면
+  change:
+  - 돌진 대상
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 소리만 1초 안쪽으로 빌리고 화면은 내 것. 외침이 시작되는 순간을 돌진 컷 첫 프레임에 맞춘다(원음, -12~-6dB).
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 블리자드 게임 영상이라 저작권이 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 벤 슐츠(Ben Schulz, 리로이 캐릭터 플레이어)
+  - 론다 로우지
+  - 정영웅(한국 성우)
+  works:
+  - 월드 오브 워크래프트(검은바위 첨탑 상층 영상)
+  - 하스스톤
+  - 시티 오브 히어로
+  - 듀크 뉴켐 포에버
+  - 워크래프트 영화 프리미어(2016)
+  - WoW 15주년 기념 영상
+  situations:
+  - 무모한 돌진
+  - 계획 무시
+  - 혼자 앞서감
+  - 작전 망침
+  - 돌발행동
+  - 게임 공략
+  - 치킨
+  see:
+  - 게임 화면
+  - 전사
+  - 닭
+  topic:
+  - 게임
+  - 영어권 밈
+  - 효과음
+  from:
+  - 월드 오브 워크래프트
+  - 와우
+  find:
+  - 혼자 돌격하는 사람
+  - 계획 없이 뛰어들기
+  - 이름 외치며 돌진
+  - 작전 무시
+  - 무모한 돌진
+  - 게임 파티 망한 장면
+  - 치킨 이야기
+  - 레이드 사고
+variants:
+- text: 나 리로이 젠킨스 해봄
+  note: 디시 와우 갤러리 글 제목. 게임에서 혼자 무작정 돌진했다는 뜻으로
+  src: https://gall.dcinside.com/mgallery/board/view/?id=wowforever&no=178545
+  best: true
+  text_en: I tried doing a 리로이 젠킨스 (Leeroy Jenkins)
+  note_en: DC WoW gallery title; charged in alone in the game
+- text: Leeroy Jenkins existed in 16th-century Japan - Yuki Masakatsu and his chaotic retainers
+  note: 혼자 돌격한 역사 인물을 리로이 젠킨스에 빗댄 영상 제목
+  src: https://www.youtube.com/watch?v=kcXO0PozVto
+  note_en: 'Video title: solo-charging historical figure as Leeroy'
+- text: 그래도 치킨은 건졌네요. (At least I have chicken.)
+  note: 공대 전멸 후 리로이의 마지막 중얼거림, 대표 명대사
+  src: https://namu.wiki/w/%EB%A6%AC%EB%A1%9C%EC%9D%B4%20%EC%A0%A0%ED%82%A8%EC%8A%A4
+  use: false
+- text: 좋네요, 시간 됐죠!? 가 봅시다! (Aight, time's up. Let's do this!)
+  note: 돌진 직전 대사(원본 영상), 하스스톤 공격 음성 '시간 없어, 가자고!'
+  src: https://namu.wiki/w/%EB%A6%AC%EB%A1%9C%EC%9D%B4%20%EC%A0%A0%ED%82%A8%EC%8A%A4
+  use: false
+- text: 제 잘못 아니에요! (It's not my fault!)
+  note: 파티가 욕할 때 리로이의 대사
+  src: https://namu.wiki/w/%EB%A6%AC%EB%A1%9C%EC%9D%B4%20%EC%A0%A0%ED%82%A8%EC%8A%A4
+  use: false
+- text: 리로이, 이 망할 자식!
+  note: WoW 15주년 영상에서 리로이 돌진 직후 론다 로우지가 욕하는 대사
+  src: https://namu.wiki/w/%EB%A6%AC%EB%A1%9C%EC%9D%B4%20%EC%A0%A0%ED%82%A8%EC%8A%A4
+  use: false
+- text: 'The Legend of Leeroy Jenkins Lives On!! 🤣💀 #fortnite #leeroyjenkins #meme'
+  note: 포트나이트에서 혼자 돌격하는 장면 쇼츠 제목
+  src: https://www.youtube.com/watch?v=NMgUKa7OCco
+  note_en: 'Shorts title: charging in alone in Fortnite'
+- text: ai슬롭이 리로이 젠킨스마냥 누구보다 빠르게 아이디어를 도용해 출시한다고 해서
+  note: 디시 인디게임 갤러리 글 본문. 앞뒤 안 보고 서둘러 내놓는 것을 빗대어
+  src: https://gall.dcinside.com/mgallery/board/view/?id=indiegame&no=549989
+  text_en: They say AI slop steals ideas and ships faster than anyone, like Leeroy Jenkins
+  note_en: 'DC indie game gallery post: about rushing out recklessly'

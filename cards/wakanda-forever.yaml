@@ -1,0 +1,112 @@
+id: wakanda-forever
+name:
+  ko: 와칸다 포에버
+  en: Wakanda Forever
+aliases:
+- Wakanda Forever
+- 와칸다여 영원하라
+kind: scene
+origin:
+  region: global
+  source: '영화 〈블랙 팬서〉·〈어벤져스: 인피니티 워〉'
+  year: 2018
+  who: 트찰라(채드윅 보즈먼 분), 오코예(다나이 구리라 분)
+  line: Wakanda Forever!
+  look: 두 팔을 가슴 앞에 X자로 교차하며 구호를 외치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%B8%94%EB%9E%99%20%ED%8C%AC%EC%84%9C(%EC%98%81%ED%99%94)
+  src2: https://knowyourmeme.com/memes/wakanda-forever
+fetch:
+  query:
+  - Wakanda Forever
+  - 와칸다 포에버
+  - 블랙 팬서 경례
+  urls:
+  - url: https://www.youtube.com/watch?v=huR4p8zEz5E
+    start: '0:30.2'
+    end: '0:32.9'
+    note: '〈어벤져스: 인피니티 워〉에서 트찰라가 군대 앞에서 구호를 외치는 장면'
+  local: null
+meaning: 두 팔을 X자로 교차하며 외치는 결의·유대 구호
+explain: 2018년 영화 〈블랙 팬서〉에 나오는 가상의 나라 와칸다의 구호이자 인사다. 두 팔을 가슴에 X자로 교차하는 동작과 함께 퍼졌다. 여럿이 결의를 다지거나 유쾌하게 충성·단결을 흉내 낼
+  때 쓴다.
+meaning_en: The signature battle cry and cross-arm salute from Black Panther (2018), used to express solidarity,
+  resolve, or playful loyalty.
+emotion:
+- 결의
+- 웅장
+- 유머
+use_when:
+- 단체 사진 찍을 때 친구들과 유쾌한 시그니처 포즈를 맞추고 싶을 때
+- 어려운 시험이나 마감 직전 팀원들과 전의를 불태울 때
+- 좋아하는 팀·동아리에 대한 과몰입 애정을 드러낼 때
+- 별일 아닌 결심에 웅장한 연출을 덧씌워 웃기고 싶을 때
+use_when_en:
+- When striking a matching group photo pose with friends
+- When hyping up teammates right before an exam or deadline
+- When playfully showing intense loyalty to a club or team
+- When adding epic flair to a totally ordinary resolution
+avoid:
+- 인종이나 특정 문화를 조롱하는 패러디
+- 상업 광고나 영상에 영화 클립을 허락 없이 쓰는 경우
+avoid_en:
+- Parodies mocking race or specific cultures
+- Using the movie clip in commercial ads without a license
+swap:
+  keep:
+  - 두 팔을 가슴 앞에 X자로 교차하는 동작
+  - 웅장하게 내뱉는 짧은 구호
+  change:
+  - '''와칸다'' 자리에 넣을 학교·동아리·팀 이름'
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 구호를 외치는 0:30.2~0:31.8이 핵심이다. 이 영상에는 X자 동작이 또렷하지 않으므로 자막이나 직접 찍은 포즈를 곁들인다.
+  example:
+    situation: 야근을 앞둔 팀원끼리 비장하게 손을 모을 때
+    text: 와칸다 포에버!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 마블 영화 장면과 대사라 저작권은 디즈니·마블 스튜디오에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 채드윅 보즈먼
+  - 트찰라
+  - 오코예
+  works:
+  - 블랙 팬서
+  - '어벤져스: 인피니티 워'
+  situations:
+  - 단체 포즈
+  - 결의
+  - 응원
+  - 단결
+  see:
+  - 팔 X자
+  - 전투 장면
+  - 영웅
+  topic:
+  - 영화
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 블랙 팬서
+  - 마블
+  find:
+  - 팔 가슴에 X자 교차 포즈
+  - 블랙 팬서 경례 구호
+  - 영원하라 외치는 마블 영화
+  - Wakanda salute

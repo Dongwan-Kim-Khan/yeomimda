@@ -1,0 +1,100 @@
+id: mureun-dabeul
+name:
+  ko: 물은 답을 알고 있다
+  en: Water Knows the Answer
+aliases: []
+kind: line
+origin:
+  region: kr
+  source: 도서 〈물은 답을 알고 있다〉 (에모토 마사루)
+  year: 2001
+  who: 에모토 마사루
+  line: 물은 답을 알고 있다
+  look: (책 제목 문구, 고정 장면 없음)
+  verified: web
+  src: https://namu.wiki/w/%EB%AC%BC%EC%9D%80%20%EB%8B%B5%EC%9D%84%20%EC%95%8C%EA%B3%A0%20%EC%9E%88%EB%8B%A4
+  src2: https://www.wikitree.co.kr/articles/350077
+fetch:
+  query:
+  - 물은 답을 알고 있다
+  - 물은 답을 알고 있다 밈
+  urls: []
+  local: null
+meaning: '''○○은 답을 알고 있다''로 바꿔 쓰는 책 제목 패러디'
+explain: 일본인 에모토 마사루가 2001년(한국어판 2002년) 낸 책 제목에서 왔다. 좋은 말을 들은 물은 결정이 예쁘다는 유사과학 주장으로 유명해졌다. 지금은 물 자리에 다른 말을 넣어, 그
+  대상만 있으면 답이 나온다고 너스레를 떨 때 쓴다.
+meaning_en: A parody of a pseudoscience book title, used as '[X] knows the answer'.
+emotion:
+- 황당
+- 비꼼
+- 유머
+use_when:
+- 과학적 근거는 없지만 기분 탓으로 결과가 갈린 듯할 때
+- 게임에서 특정 사기 아이템만 집으면 무조건 이길 때
+- 화분이나 반려식물에 응원 말을 건네며 장난칠 때
+- 유사과학 드립을 가볍게 패러디하는 자막이 필요할 때
+use_when_en:
+- When something with zero scientific basis still feels weirdly true
+- When one overpowered game item always carries the match
+- When jokingly talking encouragingly to a houseplant
+- When parodying pseudoscience claims in a lighthearted caption
+avoid:
+- 책의 주장을 검증된 과학처럼 가르치는 교육 자료
+- 건강이나 치료 효과가 있다고 내세우는 광고
+avoid_en:
+- Educational material presenting the book's claims as proven science
+- Ads claiming health or healing effects
+swap:
+  keep:
+  - ○○은 답을 알고 있다 문장 틀
+  - 진지하게 말해서 더 웃긴 톤
+  change:
+  - 앞의 주어(물 → 치킨, 커피, 아이템 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 사진 대신 책 문구 패턴만 진지한 명조체 자막으로 1.5초 띄우는 편이 깔끔하다.
+  example:
+    situation: 과제 전에 아이스 아메리카노를 마시며
+    text: 커피는 답을 알고 있다
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 책 제목을 빌린 말장난이라 부담은 적지만, 책의 주장이 사실인 것처럼 쓰지는 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 에모토 마사루
+  works:
+  - 물은 답을 알고 있다
+  - 물고문(조습)
+  situations:
+  - 유사과학
+  - 드립
+  - 과장
+  - 패러디
+  - 게임
+  see:
+  - 책 표지
+  - 얼음 결정
+  - 목욕탕 사진
+  topic:
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 물은 답을 알고 있다
+  find:
+  - 물 결정 좋은 말 유사과학 책
+  - 좋은 말 나쁜 말 물 실험
+  - 답을 알고 있다 패러디

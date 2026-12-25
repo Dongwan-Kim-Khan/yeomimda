@@ -1,0 +1,118 @@
+id: 05-ijeuback
+name:
+  ko: 05학번이즈백
+  en: Class of '05 Is Back (Psick Univ)
+aliases:
+- 피식대학 05학번
+- 배용남 정재혁
+- 05학번 시리즈
+kind: format
+origin:
+  region: kr
+  source: 피식대학 〈05학번이즈백〉 (유튜브 웹 코미디)
+  year: 2020
+  who: 김민수·배용남(이용주 분)·정재혁(정재형 분)·쿨제이(김해준 분)·길은지(이은지 분)
+  line: null
+  look: 비니에 빨간 폴로 카라티, 부츠컷 청바지 차림으로 폴더폰을 든 2000년대 중반의 형들을 민수가 영상으로 찍는 구도
+  verified: web
+  src: https://namu.wiki/w/05%ED%95%99%EB%B2%88%EC%9D%B4%EC%A6%88%EB%B0%B1
+  src2: https://www.munhwa.com/article/11320403
+fetch:
+  query:
+  - 05학번이즈백 피식대학
+  - 배용남 정재혁 쿨제이
+  urls: []
+  local: null
+meaning: 2000년대 중반 대학가·번화가 감성을 살린 코미디
+explain: 유튜브 채널 피식대학의 대표 상황극 시리즈다. 김민수가 카메라를 들고 2000년대 중반에 멈춰 버린 배용남·정재혁 등 형과 누나들을 찍는다는 설정으로, 유튜브를 UCC라 부르거나 당시
+  옷차림과 유행을 세밀하게 되살렸다. 예전 싸이월드 시절 추억이나 촌스러운 옛 유행을 유쾌하게 꺼낼 때 쓴다.
+meaning_en: A mock-documentary comedy series on YouTube channel Psick Univ recreating mid-2000s Korean college-town
+  fashion and slang.
+emotion:
+- 추억
+- 웃김
+- 공감
+use_when:
+- 싸이월드나 폴더폰 시절 사진첩을 친구들과 다시 꺼내 볼 때
+- 옛날 유행하던 카라티나 비니 차림을 보고 장난칠 때
+- 복학한 선배가 예전 동아리방 분위기를 무용담처럼 풀 때
+- 2000년대 노래방 애창곡 플레이리스트를 튼 날
+use_when_en:
+- When looking back at old Cyworld or flip-phone photos with friends
+- When teasing someone's popped-collar polo or beanie throwback outfit
+- When a returning senior tells stories about old club rooms
+- When queuing up a 2000s karaoke throwback playlist
+avoid:
+- 특정 세대나 촌스러운 외모를 악의적으로 깎아내리는 글
+- 허락 없이 원본 영상이나 배경음악을 그대로 넣는 광고
+avoid_en:
+- Mean-spirited mockery of an age group or someone's looks
+- Ads that reuse the original clip or soundtrack without permission
+swap:
+  keep:
+  - 2000년대 중반 옷차림과 1인칭 촬영 시점
+  change:
+  - 그 시절에 빗대고 싶은 요즘 상황이나 인물
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 옛날 감성 사진이나 자막과 함께 1인칭 캠코더 틀을 얹어 패러디하면 분위기가 잘 맞는다.
+  example:
+    situation: 친구가 옛날 사진처럼 깃 세운 셔츠를 입고 모임에 왔을 때
+    text: 완전 05학번이즈백 재질이네
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 유튜브 제작진의 창작 시리즈라 영상이나 인물 장면을 그대로 쓰면 저작권·초상권 문제가 생길 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이용주
+  - 정재형
+  - 김민수
+  - 김해준
+  - 박세미
+  - 이은지
+  - 배용남
+  - 정재혁
+  - 쿨제이
+  - 길은지
+  works:
+  - 피식대학
+  - 05학번이즈백
+  situations:
+  - 추억
+  - 패션
+  - 복고
+  - 선후배
+  see:
+  - 카라티
+  - 비니
+  - 페도라
+  - 폴더폰
+  - 캠코더
+  topic:
+  - 유튜버·스트리머
+  - 코미디
+  - 학교
+  - 패션·외모
+  - 친구
+  from:
+  - 피식대학
+  find:
+  - 피식대학 2000년대 형들
+  - UCC 찍는 복학생 콩트
+  - 배용남 빨간 카라티
+  - 05학번 추억팔이 유튜브
+  - 김민수 카메라 시점

@@ -1,0 +1,129 @@
+id: pari-anjatseumnida
+name:
+  ko: 나라의 경제를 이야기하고 있는데 파리가 앉았습니다
+  en: null
+aliases:
+- 파리 방송사고
+- 파리의 남자
+- 파리 앉았습니다
+kind: scene
+origin:
+  region: kr
+  source: 한국경제TV '심층분석 내일의 투자전략' 방송사고(2001) — 강기수 앵커·대신증권 나민호 팀장
+  year: 2001
+  who: 강기수 앵커·나민호 투자분석팀장
+  line: 나라의 경제를 이야기하고 있는데... 파리가 앉았습니다
+  look: 방송 화면, 눈 밑에 파리가 앉은 출연자·웃음을 참는 진행자
+  verified: checked
+  src: https://namu.wiki/w/%EB%82%98%EB%9D%BC%EC%9D%98%20%EA%B2%BD%EC%A0%9C%EB%A5%BC%20%EC%9D%B4%EC%95%BC%EA%B8%B0%ED%95%98%EA%B3%A0%20%EC%9E%88%EB%8A%94%EB%8D%B0%20%ED%8C%8C%EB%A6%AC%EA%B0%80%20%EC%95%89%EC%95%98%EC%8A%B5%EB%8B%88%EB%8B%A4
+fetch:
+  query:
+  - 한국경제TV 파리가 앉았습니다 방송사고
+  - 나라의 경제를 이야기하고 있는데 파리가 앉았습니다
+  urls:
+  - url: https://www.youtube.com/watch?v=POy5J2_fQ6c
+    start: 61.0
+    end: 69.6
+    note: 비공식 업로드(164초). 자막상 1:01 '나라의 경제를 얘기하고 있는데…'부터 1:09 '앉았습니다'까지가 해당 구간이고, 앞 54.8~59.2초에도 사과 멘트가 있음(자동자막이라
+      ±1초).
+  local: null
+meaning: 진지한 순간에 사소한 일이 끼어들어 웃음이 터질 때
+explain: 2001년 한국경제TV 방송에서 경제를 논하던 중 출연자 눈 밑에 파리가 앉아 진행자가 웃음을 참던 방송사고 장면. 진지한 순간에 사소한 일이 끼어들어 웃음이 터질 때 쓴다.
+meaning_en: '"We''re discussing the nation''s economy and a fly landed" — when something trivial interrupts a serious
+  moment and laughter breaks out.'
+emotion:
+- 웃음 참기
+- 어이없음
+use_when:
+- 진지한 얘기 중 사소한 방해가 들어온 장면에 자막
+- 웃음 참는 장면
+- 엄숙한 면접 중에 갑자기 배에서 꼬르륵 소리가 날 때
+- 진지한 발표 중에 뒤에서 핸드폰 알림이 크게 울릴 때
+- 비장한 졸업식 연설 도중 비둘기가 날아와 앉을 때
+use_when_en:
+- Captions when a small interruption hits a serious talk
+- Holding back laughter
+- When your stomach growls loudly in the middle of a solemn interview
+- When a phone rings loudly during a serious presentation
+- When a pigeon lands during a solemn graduation speech
+avoid:
+- 방송 출연자 얼굴을 직접 쓰기(저작권)
+- 진짜 방송 사고를 놀리는 맥락에 쓰기
+- 경제 뉴스를 풍자하는 척하며 투자 조언처럼 보이게 쓰기
+avoid_en:
+- Using the TV cast's faces directly (copyright)
+- Using it to make fun of a real broadcast accident
+- Posing as economic news satire but looking like investment advice
+swap:
+  keep:
+  - '''파리가 앉았습니다'' 문장'
+  change:
+  - 앞 문장 주제
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초, 원음. 쓴다면 진지한 얘기 컷에 '파리가 앉았습니다' 한 줄 자막만 올리고 원본 화면은 쓰지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 방송 사고 원본 영상이라 출연자 얼굴이 나오니 저작권을 확인하세요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 강기수
+  - 나민호
+  - 정성훈
+  works:
+  - 심층분석 내일의 투자전략
+  - 한국경제TV
+  situations:
+  - 방송사고
+  - 웃참 실패
+  - 진지한 상황
+  - 파리
+  - 생방송
+  - 갑자기 웃음
+  - 경제
+  see:
+  - 파리
+  - 앵커
+  - 남자
+  - 방송
+  topic:
+  - 경제·주식
+  - 뉴스
+  - 코미디
+  from:
+  - 한국경제TV
+  find:
+  - 방송사고
+  - 웃음 못 참는 앵커
+  - 진지한 순간 웃김
+  - 파리 한 마리
+  - 경제 방송
+  - 사소한 일에 웃음
+  - 앵커 웃음
+  - 생방송 해프닝
+variants:
+- text: 나라의 아이폰 5c를 얘기하는데 파리가 날아들어...
+  note: 스마트기기 리뷰 채널 UNDERkg(리뷰어 F717)의 iPhone 5c 리뷰 중 파리가 날아들자 한 드립. 갤럭시 S10 5G 개봉기에서는 '나라의 경제를 얘기하는데...'
+  src: https://namu.wiki/w/%EB%82%98%EB%9D%BC%EC%9D%98%20%EA%B2%BD%EC%A0%9C%EB%A5%BC%20%EC%9D%B4%EC%95%BC%EA%B8%B0%ED%95%98%EA%B3%A0%20%EC%9E%88%EB%8A%94%EB%8D%B0%20%ED%8C%8C%EB%A6%AC%EA%B0%80%20%EC%95%89%EC%95%98%EC%8A%B5%EB%8B%88%EB%8B%A4
+  text_en: We're discussing the nation's iPhone 5c and a fly flew in...
+  note_en: A joke by review channel UNDERkg during an iPhone 5c review
+- text: 골목의 경제를 얘기하고 있는데 파리가 앉았습니다
+  note: 백종원의 골목식당 성내동 편, 관찰 카메라에 파리가 앉자 붙은 자막
+  src: https://namu.wiki/w/%EB%82%98%EB%9D%BC%EC%9D%98%20%EA%B2%BD%EC%A0%9C%EB%A5%BC%20%EC%9D%B4%EC%95%BC%EA%B8%B0%ED%95%98%EA%B3%A0%20%EC%9E%88%EB%8A%94%EB%8D%B0%20%ED%8C%8C%EB%A6%AC%EA%B0%80%20%EC%95%89%EC%95%98%EC%8A%B5%EB%8B%88%EB%8B%A4
+  best: true
+  text_en: We're discussing the alley's economy and a fly landed
+  note_en: Caption on Baek Jong-won's Alley Restaurant

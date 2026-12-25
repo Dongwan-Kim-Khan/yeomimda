@@ -1,0 +1,99 @@
+id: mot-ireo
+name:
+  ko: 나는 ○○ 못 잃어
+  en: I Can't Lose X
+aliases:
+- 여시 못 잃어 민주주의 못 잃어 나는 대한민국 못 잃어
+- 대한민국 못 잃어
+- 여시 못 잃어
+kind: format
+origin:
+  region: kr
+  source: 온라인 커뮤니티 여성시대 댓글
+  year: 2015
+  who: null
+  line: 여시 못 잃어 민주주의 못 잃어 나는 대한민국 못 잃어
+  look: 사소한 대상부터 거창한 가치까지 '못 잃어'로 이어 붙이는 삼단 문장
+  verified: web
+  src: https://namu.wiki/w/%EC%97%AC%EC%8B%9C%20%EB%AA%BB%20%EC%9E%83%EC%96%B4
+  src2: https://femiwiki.com/w/%EB%AA%BB%EC%9E%83%EC%96%B4
+fetch:
+  query:
+  - 나는 대한민국 못 잃어
+  - 못 잃어 밈
+  urls: []
+  local: null
+meaning: 절대 놓을 수 없다며 비장하게 매달리는 말
+explain: 2015년 5월 다음 카페 여성시대 내부 논란 당시 올라온 '여시 못 잃어 민주주의 못 잃어 나는 대한민국 못 잃어'라는 댓글에서 비롯됐다. 서로 상관없는 대상을 점층적으로 엮어 비장하게
+  외친 점이 화제가 됐다. 어떤 것에 대한 과한 애착을 놀리거나 장난스레 결의를 다질 때 쓴다.
+meaning_en: A mock-solemn line for clinging to something you refuse to give up.
+emotion:
+- 과몰입
+- 풍자
+- 집착
+- 웃김
+use_when:
+- 좋아하던 야식 메뉴가 단종된다는 소식에 결사 반대할 때
+- 앱 개편으로 없어진다는 기능을 붙잡고 투정 부릴 때
+- 게임 패치로 약해진 최애 캐릭터를 그래도 못 놓겠다고 할 때
+- 작은 불편을 대단한 사명감으로 부풀려 농담할 때
+use_when_en:
+- Protesting hard when your favorite late-night dish gets discontinued
+- Whining about a feature that an app update is removing
+- Refusing to drop your favorite game character even after a nerf
+- Blowing a tiny inconvenience up into a grand mission
+avoid:
+- 특정 성별·커뮤니티를 공격하거나 갈등을 부추기는 글
+- 실제 상실이나 재난 피해에 대한 농담
+avoid_en:
+- Posts attacking specific genders or online communities
+- Jokes about real grief, loss, or disasters
+swap:
+  keep:
+  - 세 단위를 점점 키우는 '못 잃어' 반복
+  change:
+  - 놓기 싫은 대상 세 가지
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 자막으로 쓸 때 세 줄을 하나씩 크게 띄워 점점 스케일이 커지게 연출하면 웃음 포인트가 산다.
+  example:
+    situation: 점심 메뉴로 김치찌개만큼은 절대 양보 못 하겠다고 우길 때
+    text: 김치찌개 못 잃어 제육 못 잃어 나는 백반 못 잃어
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2015-05
+risk:
+  level: mid
+  note: 말뿐이라 부담은 적지만 원래 댓글이 커뮤니티 논란에서 나왔다는 점은 알고 쓰는 게 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 과몰입
+  - 고집
+  - 풍자
+  - 농담
+  see:
+  - 삼단 나열
+  - 댓글 패러디
+  - 비장한 문체
+  topic:
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 여성시대
+  find:
+  - 민주주의 못 잃어 원본
+  - 커뮤니티 점층법 댓글 밈
+  - 과몰입 삼단 비약 유행어
+  - 여못잃 민못잃 대못잃

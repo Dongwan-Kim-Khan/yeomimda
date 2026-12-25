@@ -1,0 +1,121 @@
+id: yuksipcho-hu-gonggae
+name:
+  ko: 60초 후에 공개됩니다
+  en: Revealed in 60 seconds
+aliases:
+- 60초 후에 공개합니다
+- 60초의 사나이
+- 슈스케 60초
+- 60초 후에 만나보시죠
+kind: scene
+origin:
+  region: kr
+  source: Mnet 〈슈퍼스타K〉 생방송
+  year: 2009
+  who: 김성주
+  line: 60초 후에 공개됩니다
+  look: 결과 발표 직전 긴장한 후보 둘 화면 뒤에 MC 김성주가 마이크를 들고 뜸을 들이는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EA%B9%80%EC%84%B1%EC%A3%BC
+  src2: https://www.newsen.com/news_view.php?uid=201110071053261001
+fetch:
+  query:
+  - 60초 후에 공개됩니다
+  - 슈퍼스타K 김성주 60초
+  urls:
+  - url: https://www.youtube.com/watch?v=4BKuhNhsO40
+    start: '0:07.2'
+    end: '0:10.2'
+    note: Mnet TV — 〈슈퍼스타K2〉 결승전 허각·존박 발표 직전 김성주가 '60초 후에 공개해 드리겠습니다'라고 말하는 장면
+  local: null
+meaning: 제일 궁금한 순간에 일부러 뜸을 들이며 결과 발표를 미루는 말
+explain: Mnet 오디션 프로그램 〈슈퍼스타K〉 생방송에서 MC 김성주가 합격자·우승자 발표 직전에 광고로 넘어가며 쓰던 유행어다. 실제 방송에선 '공개합니다', '공개해 드리겠습니다' 등으로
+  변주했고, 광고 때문에 실제로는 70초쯤 걸렸다고 보도됐다. 결론을 바로 말하지 않고 애태우거나 다음 편으로 넘길 때 쓴다.
+meaning_en: Host Kim Sung-joo's suspenseful catchphrase on Superstar K right before cutting to commercials ahead
+  of the elimination result; used to playfully stall a reveal.
+emotion:
+- 긴장
+- 초조
+- 답답
+- 장난
+use_when:
+- 여행 경비 정산 결과나 가위바위보 벌칙자를 발표하기 직전
+- 시험 점수 확인 버튼을 누르기 전에 뜸을 들일 때
+- 유튜브·릴스 영상에서 결론을 다음 컷이나 2편으로 넘길 때
+- 친구에게 소개팅 후기나 썰의 핵심을 말하기 직전
+- 선물 상자나 택배 언박싱 결과를 일부러 늦게 보여 줄 때
+use_when_en:
+- Right before announcing the loser of a bill-split game
+- Stalling before hitting reveal on an exam score page
+- Teasing a short-form video payoff right before cutting to the next scene
+- Holding back the punchline of a juicy blind-date story
+- Delaying the reveal during a gift or parcel unboxing
+avoid:
+- 실제 응급·재난·사고 결과를 전하는 진지한 영상
+- 상업 광고·공모전에 방송 장면 그대로 쓰기
+avoid_en:
+- Serious updates about emergencies, disasters, or accidents
+- Using the broadcast footage directly in commercial ads or contests
+swap:
+  keep:
+  - 무겁고 또박또박한 아나운서 톤과 숫자 60초
+  change:
+  - 60초 자리에 3초·5분·내일 같은 시간
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: 3초쯤, 원래 소리 그대로. 결과 직전에 넣고 1초 정도 암전하거나 광고 같은 화면 전환을 주면 맛있다.
+  example:
+    situation: 친구들 단톡방에 내일 학점 공개를 앞두고 놀릴 때
+    text: 최종 학점은... 60초 후에 공개됩니다
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2010
+risk:
+  level: high
+  note: 방송 장면이라 저작권은 방송사에, 초상권은 출연자에게 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 김성주
+  - 허각
+  - 존박
+  works:
+  - 슈퍼스타K
+  situations:
+  - 발표
+  - 긴장
+  - 뜸들이기
+  - 광고
+  - 기다림
+  see:
+  - 마이크
+  - 안경 쓴 남자
+  - 분할 화면
+  - 무대
+  - 자막
+  topic:
+  - 예능
+  - 말투·대사
+  from:
+  - 슈퍼스타K
+  find:
+  - 오디션 결과 미루는 멘트
+  - 김성주 유행어
+  - 슈스케 발표 뜸 들이기
+  - 잠시 후 공개 밈
+variants:
+- text: 약 70초 후에 공개됩니다
+  note: 뉴스엔 기사에서 실제 광고 시간을 재어 비튼 표현
+  src: https://www.newsen.com/news_view.php?uid=201110071053261001
+  text_en: Revealed in about 70 seconds
+  note_en: A Newsen article joke pointing out the actual commercial break length

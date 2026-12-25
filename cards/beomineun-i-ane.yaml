@@ -1,0 +1,119 @@
+id: beomineun-i-ane
+name:
+  ko: 범인은 이 안에 있어
+  en: The culprit is among us
+aliases:
+- 범인은 이 안에 있다
+- 범인은 이 안에 있어!
+- 김전일 명대사
+kind: scene
+origin:
+  region: kr
+  source: 소년탐정 김전일 (만화·애니)
+  year: 1992
+  who: 김전일
+  line: 범인은 이 안에 있어!
+  look: 모인 용의자들을 둘러보며 비장하게 손가락을 뻗거나 시선을 던지는 추리 클라이맥스 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%86%8C%EB%85%84%ED%83%90%EC%A0%95%20%EA%B9%80%EC%A0%84%EC%9D%BC/%ED%8A%B9%EC%A7%95
+  src2: https://www.mediapen.com/news/view/112512
+fetch:
+  query:
+  - 소년탐정 김전일 범인은 이 안에 있어
+  - 범인은 이 안에 있어 짤
+  urls:
+  - url: https://www.youtube.com/watch?v=oVf3PwO7fiI
+    start: '1:39.0'
+    end: '1:42.5'
+    note: Disney Plus Korea — 2022 드라마 공식 예고편에서 김전일이 '방과 후의 마술사는 이 안에 있어'라고 말하는 장면(일본어 음성·한글 자막)
+  local: null
+meaning: 문제를 일으킨 사람이 지금 여기 있다는 선언
+explain: 1992년 연재를 시작한 추리 만화 〈소년탐정 김전일〉의 대표 명대사다. 고립된 공간에서 모인 인물들 가운데 진범을 가리킬 때 외치는 말로 널리 패러디됐다. 누가 사고를 쳤는지 모르는
+  모임에서 진지한 척 범인을 찾을 때 쓴다.
+meaning_en: A classic mystery catchphrase from The Files of Young Kindaichi, used jokingly to point fingers inside
+  a group for a petty mishap.
+emotion:
+- 추리
+- 비장
+- 장난
+use_when:
+- 사무실 탕비실에 둔 내 간식이 감쪽같이 사라졌을 때
+- 단체 대화방에서 아무도 자기가 실수했다고 말하지 않을 때
+- 마피아 게임이나 보드게임에서 본격적으로 추리를 시작할 때
+- 가족 중에 누가 보일러를 틀어 놓고 나갔는지 찾을 때
+use_when_en:
+- When your snack mysteriously vanishes from the office pantry
+- When no one in the group chat admits to making the mistake
+- When kicking off accusations in a game of Mafia or Werewolf
+- When figuring out who left the heater on at home
+avoid:
+- 근거 없이 실제 사람을 범죄자로 몰아가는 글
+- 실제 수사·사건 뉴스에 장난처럼 합성하기
+avoid_en:
+- Baselessly accusing real people of crimes
+- Overlaying it jokingly onto real crime or investigation news
+swap:
+  keep:
+  - 모인 사람 가운데 범인이 있다는 단호한 톤
+  change:
+  - 찾으려는 사소한 사건이나 대상
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 사라진 물건을 보여 준 뒤 화면을 흑백이나 줌인으로 바꾸고 3초쯤 짧게 넣는다.
+  example:
+    situation: 냉장고에 적어 둔 내 케이크가 사라진 걸 봤을 때
+    text: 범인은 이 안에 있어!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션·드라마 영상이라 저작권은 제작사와 배급사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 아마기 세이마루
+  - 사토 후미야
+  works:
+  - 소년탐정 김전일
+  situations:
+  - 추리
+  - 의심
+  - 범인 찾기
+  - 간식 도둑
+  see:
+  - 어두운 방
+  - 진지한 표정
+  - 모인 사람들
+  topic:
+  - 애니·만화
+  - 드라마
+  - 말투·대사
+  from:
+  - 소년탐정 김전일
+  find:
+  - 탐정 만화 명대사
+  - 간식 사라졌을 때 짤
+  - 수수께끼는 모두 풀렸어
+  - 이 안에 범인이 있다
+variants:
+- text: 수수께끼는 모두 풀렸어! 범인은 이 안에 있어!
+  note: 네이버 시리즈 작품 소개에서 함께 묶어 쓰는 대표 문구
+  src: https://series.naver.com/comic/detail.series?productNo=2789105
+  text_en: All the mysteries are solved! The culprit is among us!
+  note_en: Combined tagline used in the official comic listing
+- text: 범인은 우리 안에
+  note: 추리 소설 칼럼 제목에 쓰인 변형(미디어펜, 2016)
+  src: https://www.mediapen.com/news/view/112512
+  text_en: The culprit is among us
+  note_en: Headline adaptation in a mystery literature column (2016)

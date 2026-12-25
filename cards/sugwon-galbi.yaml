@@ -1,0 +1,130 @@
+id: sugwon-galbi
+name:
+  ko: 이것은 갈비인가 통닭인가
+  en: Is this galbi or chicken?
+aliases:
+- 수원왕갈비통닭
+- 갈비인가 통닭인가
+- 지금까지 이런 맛은 없었다
+kind: line
+origin:
+  region: kr
+  source: 극한직업 (영화)
+  year: 2019
+  who: 고상기 반장(류승룡)
+  line: 지금까지 이런 맛은 없었다. 이것은 갈비인가 통닭인가.
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EA%B7%B9%ED%95%9C%EC%A7%81%EC%97%85(%EC%98%81%ED%99%94)/%EB%AA%85%EB%8C%80%EC%82%AC
+  src2: https://ytn.co.kr/_ln/0103_201902160800075661
+fetch:
+  query:
+  - 극한직업 수원왕갈비통닭 대사
+  urls:
+  - url: https://www.youtube.com/watch?v=fQUB-cfz1_k
+    start: '0:32.5'
+    end: '0:38.8'
+    note: '영화 극한직업(2019) 고 반장(류승룡) 전화 응대 명대사 장면. 자막 대사: "지금까지 이런 맛은 없었다. 이것은 갈비인가 통닭인가. 예, 수원왕갈비통닭입니다."'
+  local: null
+meaning: 맛 감탄
+explain: 영화 〈극한직업〉에서 고상기 반장이 수원 왕갈비통닭을 먹고 한 대사. 지금까지 이런 맛은 없었다며 처음 먹는 맛에 감탄할 때 쓴다.
+meaning_en: '''Is this galbi or fried chicken?'' — praising how delicious food is.'
+emotion:
+- 감탄
+- 웃음
+use_when:
+- 음식 먹방
+- 맛 칭찬
+- 처음 먹어 본 음식이 상상과 전혀 다른 맛이라 놀랄 때
+- 두 가지 음식이 섞여서 새로운 맛이 나는 걸 느낄 때
+- 편의점 신상 샌드위치를 먹다 감탄할 때
+use_when_en:
+- Mukbang
+- Praising the taste
+- When a dish you try for the first time tastes nothing like you imagined
+- When two foods blend into a surprising new flavor
+- When a new convenience-store sandwich amazes you
+avoid:
+- 영화 장면을 길게 쓰기(저작권)
+- 실제 음식점을 비하하는 쪽으로 쓰기
+- 맛 감탄이 없는 컷에 쓰기
+avoid_en:
+- Using the movie scene for long (copyright)
+- Using it to put down a real restaurant
+- Using it on a shot with no delight at the taste
+swap:
+  keep:
+  - 대사
+  change:
+  - 음식
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 음식을 먹는 컷 직후 박에 대사를 그대로 얹는다. 무음.
+  example:
+    situation: 처음 먹어 본 학교 앞 신메뉴
+    text: 이것은 떡볶이인가 마라탕인가.
+    situation_en: A new menu item near school, tried for the first time
+    text_en: Is this tteokbokki or malatang?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 고상기 반장
+  - 마봉팔
+  - 장연수
+  works:
+  - 극한직업(2019)
+  situations:
+  - 맛 감탄
+  - 치킨
+  - 음식 광고
+  - 홍보 멘트
+  - 새로운 맛
+  - 양념
+  - 통닭
+  - 식당
+  see:
+  - 갈비
+  - 치킨
+  - 통닭
+  - 음식
+  topic:
+  - 음식
+  - 영화
+  - 말투·대사
+  from:
+  - 극한직업
+  find:
+  - 맛있을 때 대사
+  - 갈비 통닭
+  - 치킨 영화 대사
+  - 맛 감탄
+  - 왕갈비통닭
+  - 영화 맛집 대사
+  - 처음 먹는 맛
+variants:
+- text: “통닭인가 갈비인가” ‘극한직업’ 수원 왕갈비 통닭 vs 원조 가마솥 ...
+  note: '2026-10 세계일보 기사 제목: 대사 앞뒤를 바꿔 음식 비교 기사에 씀'
+  src: https://www.segye.com/newsView/20261015515423?OutUrl=naver
+  best: true
+  text_en: '"Is it chicken or galbi?" ''Extreme Job'' Suwon king-galbi chicken vs. the original cauldron ...'
+  note_en: Segye Ilbo headline (2026-10); the line's order flipped
+- text: 예~ 수원왕갈비통닭입니다
+  note: 고상기가 주문 전화를 받을 때 이어서 하는 말(업소 홍보용 멘트)
+  src: https://namu.wiki/w/%EA%B7%B9%ED%95%9C%EC%A7%81%EC%97%85(%EC%98%81%ED%99%94)/%EB%AA%85%EB%8C%80%EC%82%AC
+  use: false

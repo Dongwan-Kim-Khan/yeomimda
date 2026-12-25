@@ -1,0 +1,139 @@
+id: gwiyeoun-geon-nado-ara
+name:
+  ko: 귀여운 건 나도 알아!!
+  en: I know I'm cute!!
+aliases:
+- 요술공주 명수
+- 귀요미 명수
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC) 웃겨야 산다 특집
+  year: null
+  who: 박명수
+  line: 빨리 진행이나 해!! 귀여운 건 나도 알아!! / 네 인기에 더 이상 이용당하긴 싫어! 빨리 해!
+  look: 핑크 레이스 수영복 차림의 피곤한 박명수가 귀요미 포즈 후 유재석에게 니킥
+  verified: checked
+  src: https://namu.wiki/w/%EA%B7%80%EC%97%AC%EC%9A%B4%20%EA%B1%B4%20%EB%82%98%EB%8F%84%20%EC%95%8C%EC%95%84
+fetch:
+  query:
+  - 무한도전 웃겨야 산다 귀여운 건 나도 알아 박명수 핑크 수영복
+  urls:
+  - url: https://www.youtube.com/watch?v=klOPZhjd2IM
+    start: '5:14.0'
+    end: '5:19.0'
+    note: 오분순삭(공식) — 무한도전 웃겨야 산다 특집 수영장 핑크 레이스 수영복 박명수 '빨리 진행이나 해 / 귀여운 건 나도 알아' 장면 (5:29 핑크 공주 귀요미 포즈, 5:43 '내
+      인기에 더 이상 이용당하긴 싫어' 이어짐)
+  local: null
+meaning: 귀엽다고 놀리는 데 짜증내는 척 받아치는 말
+explain: 〈무한도전〉 웃겨야 산다 특집에서 박명수가 한 말 '귀여운 건 나도 알아!!'. 귀엽다고 놀리는 데 짜증 난 척 받아칠 때 쓴다.
+meaning_en: '''I know I''m cute!!'' — a comeback pretending to be annoyed when teased for being cute.'
+emotion:
+- 짜증
+- 귀여움
+- 츤데레
+use_when:
+- 귀엽다는 칭찬을 받는 장면
+- 팬 덕질 영상 자막
+- 친구가 귀엽다고 놀리는데 짜증 난 척 대꾸할 때
+- 고양이 사진을 찍어 올리고 귀여운 건 나도 안다고 말할 때
+- 동기들이 막내라고 귀엽다고 놀려서 발끈할 때
+use_when_en:
+- Being complimented as cute
+- Captions for fan videos
+- When a friend teases you as cute and you snap back
+- When you post your cat and say you know it's cute
+- When classmates tease you for being the youngest and you flare up
+avoid:
+- MBC 원본 영상을 길게 쓰기(저작권)
+- 박명수를 조롱하는 연출
+- 귀엽다는 칭찬 맥락이 없는 컷
+avoid_en:
+- Using the original MBC clip for long (copyright)
+- Staging it to mock Park Myung-soo
+- A shot with no 'you're cute' compliment before it
+swap:
+  keep:
+  - 박명수 표정·대사
+  - 자막 타이밍
+  change:
+  - 대상 인물 바꿔 덕질 밈으로
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 귀엽다고 칭찬받는 컷에 자막 타이밍을 맞춰 문구만 띄우거나 원음을 짧게. 소리가 없으면 문구만.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 영상과 자막에는 저작권이 있어요. 문구만 쓰면 괜찮아요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 박명수
+  - 유재석
+  - 하하
+  - 노홍철
+  - 서장훈
+  works:
+  - 무한도전
+  - 웃겨야 산다 특집
+  situations:
+  - 귀엽다는 말
+  - 짜증
+  - 피곤
+  - 덕질
+  - 연예인 밈
+  - 핑크
+  - 츤데레
+  - 새벽 촬영
+  see:
+  - 남자
+  - 수영복
+  - 분홍 레이스
+  - 니킥
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 귀엽다고 놀려서 짜증
+  - 귀요미 포즈 후 짜증
+  - 분홍 수영복 남자
+  - 빨리 진행이나 해
+  - 인기에 이용당하기 싫어
+  - 요술공주 박명수
+  - 귀여운 척 하다 화냄
+  - 예능 귀요미
+variants:
+- text: 복복이가 귀여운건 나도 알아
+  note: 디시 젠레스존제로 마이너갤 글 본문(제목 개추 그만해라), 게임 캐릭터 귀엽다는 개추가 계속되자
+  src: https://gall.dcinside.com/mgallery/board/view/?id=zenless_zone_zero&no=2456741
+  best: true
+  text_en: I know 복복이 is cute too
+  note_en: DC Zenless Zone Zero post, after nonstop 'so cute' posts
+- text: 네 인기에 더 이상 이용당하긴 싫어! 빨리 해!
+  note: 귀요미 포즈를 취하다 유재석에게 니킥을 날리며 한 말
+  src: https://namu.wiki/w/%EA%B7%80%EC%97%AC%EC%9A%B4%20%EA%B1%B4%20%EB%82%98%EB%8F%84%20%EC%95%8C%EC%95%84
+  use: false
+- text: 빨리 진행이나 해!! 귀여운 건 나도 알아!!
+  note: 원 대사
+  src: https://namu.wiki/w/%EA%B7%80%EC%97%AC%EC%9A%B4%20%EA%B1%B4%20%EB%82%98%EB%8F%84%20%EC%95%8C%EC%95%84
+  use: false
+- text: 어 그래 로하야 나도 나 귀여운거 알아ㅋㅋㅋㅋ
+  note: 디시 아일릿 마이너갤 글 제목, 아이돌의 말에 귀여운 건 나도 안다며 받아침
+  src: https://gall.dcinside.com/mgallery/board/view/?id=illit&no=985681
+  text_en: Yeah okay Roha, I know I'm cute too lol
+  note_en: DC ILLIT minor gallery title; replying to an idol's words

@@ -1,0 +1,121 @@
+id: eulyongta
+name:
+  ko: 을용타
+  en: Eulyongta (Lee Eul-yong slap)
+aliases:
+- 을룡타
+- 이을용 을용타
+- 이을용 뒤통수
+kind: scene
+origin:
+  region: kr
+  source: 2003 동아시아 축구 선수권 대회 한중전
+  year: 2003
+  who: 이을용(대한민국 축구 국가대표)
+  line: 을용타
+  look: 이을용이 중국 선수 리이의 뒤통수를 손바닥으로 친 뒤 바닥에 쓰러진 상대를 굳은 표정으로 내려다보는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%9D%84%EC%9A%A9%ED%83%80
+  src2: https://www.sportsworldi.com/newsView/20250706504962
+fetch:
+  query:
+  - 을용타 이을용 원본
+  - 2003 동아시아컵 한중전 을용타
+  urls:
+  - url: https://www.youtube.com/watch?v=JG8lIMuqbkk
+    start: '1:00.5'
+    end: '1:06.5'
+    note: 올스 (KBS 스포츠) — 2003 동아시아컵 중국전에서 이을용이 리이의 뒤통수를 손바닥으로 치는 장면
+  local: null
+meaning: 거친 반칙을 참고 넘기지 않고 되돌려 준 통쾌한 응징
+explain: 2003년 동아시아 축구 선수권 한중전에서 이을용이 발목을 걷어찬 중국 선수 리이의 뒤통수를 손바닥으로 때려 퇴장당한 사건이다. 이름과 칠 타(打)를 합쳐 '을용타'라 불렸고, 바닥에
+  쓰러진 상대를 내려다보는 사진이 크게 퍼졌다. 얌전히 당하지 않고 속 시원하게 한 방 먹이는 상황을 빗댈 때 쓴다.
+meaning_en: A palm slap to the back of the head delivered by South Korean footballer Lee Eul-yong to a Chinese player
+  who kicked his ankle in 2003, used jokingly for swift, cathartic payback.
+emotion:
+- 통쾌함
+- 분노
+- 응징
+- 웃김
+use_when:
+- 조별 과제에 아무것도 안 한 조원 이름을 빼고 제출했을 때
+- 게임에서 계속 도발하던 상대 팀을 역전승으로 이겼을 때
+- 새치기하려던 사람 앞에서 문이 딱 닫혔을 때
+- 무리한 요구를 하던 거래처에 정중하지만 단호하게 거절 메일을 보냈을 때
+use_when_en:
+- When you submit a group project without the freeloader's name
+- When you come back to beat a taunting opponent in a game
+- When the door shuts right in front of a line-cutter
+- When you send a polite but firm refusal to an unreasonable client
+avoid:
+- 실제 폭행이나 학교폭력 사건 영상
+- 특정 국가나 국민 전체를 싸잡아 비하하는 게시물
+- 공식 스포츠 중계나 광고에 퇴장 장면을 그대로 쓰는 일
+avoid_en:
+- Videos of real assault or school bullying
+- Posts mocking an entire country or nationality
+- Using the red-card broadcast clip directly in ads or official coverage
+swap:
+  keep:
+  - 손바닥 뒤통수 가격
+  - 응징 뒤의 무표정
+  change:
+  - 응징하는 대상
+  - 속 시원한 이유
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 손바닥이 닿는 순간부터 쓰러지는 장면까지 4~6초만 자르고 효과음을 얹으면 리듬이 산다.
+  example:
+    situation: 단톡방에서 계속 시비 걸던 친구가 자기 실수로 바로 자폭했을 때
+    text: 속 시원한 을용타 한 방
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2003
+risk:
+  level: high
+  note: 중계 화면 저작권은 방송사에 있고 폭력 장면이라 장난스러운 맥락에서만 써야 해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 이을용
+  - 리이
+  works:
+  - 2003 동아시아 축구 선수권 대회
+  situations:
+  - 참교육
+  - 역공
+  - 응징
+  - 사이다
+  - 스포츠 경기
+  see:
+  - 축구장
+  - 빨간 유니폼
+  - 뒤통수 때리기
+  - 쓰러진 선수
+  topic:
+  - 스포츠
+  - 표정 짤
+  from:
+  - 2003 동아시아 축구 선수권 대회
+  find:
+  - 이을용 중국 선수 때리는 짤
+  - 한중전 뒤통수 손바닥
+  - 축구 레드카드 응징 짤
+  - 을룡타 원본
+  - 공한증 사이다 장면
+variants:
+- text: 속 더부룩 할땐 을용타
+  note: 유튜브 축구 클립 제목에서 속 시원하다는 뜻으로 사용
+  src: https://www.youtube.com/watch?v=Urn-8bu28LA
+  text_en: When you feel stuffed, watch Eulyongta
+  note_en: Used in a YouTube clip title meaning something cathartic

@@ -1,0 +1,118 @@
+id: i-sageoneul-aneun
+name:
+  ko: '이 사건을 아는 사람 : 너무 무서워'
+  en: 'People who know this incident: too scary'
+aliases:
+- 이 사건을 아는 사람
+- '이 사실을 아는 사람 : 너무 무서워'
+- 천문학자 밈
+kind: format
+origin:
+  region: global
+  source: xQc 표정 변화 밈·Mother Mother 〈Verbatim〉 (국내 천문학 쇼츠 유입)
+  year: null
+  who: xQc(캐나다 스트리머)
+  line: '이 사건을 아는 사람 : 너무 무서워'
+  look: 해맑게 웃다가 갑자기 정색하고 어두워지는 얼굴 옆에 짧은 문장을 대비해 붙이는 형식
+  verified: web
+  src: https://maily.so/trendaword/posts/8mo58q07o9p
+  src2: https://namu.wiki/w/Verbatim
+fetch:
+  query:
+  - 이 사건을 아는 사람 너무 무서워 밈
+  - xQc goes from happy to sad verbatim
+  urls: []
+  local: null
+meaning: 모르는 사람과 숨겨진 내막을 아는 사람의 온도차 개그
+explain: 스트리머 xQc가 웃다가 정색하는 표정 변화 영상에 〈Verbatim〉을 깐 밈에서 나온 형식이다. 국내에서는 유튜버 신박한천문연구소의 쇼츠로 퍼져 '천문학자 밈'으로 불렸고, 정색한
+  xQc 이미지에 이 문장을 적은 짤이 유명해졌다. 모르는 사람과 아는 사람의 온도차를 보여 줄 때 쓴다.
+meaning_en: A two-line format contrasting people who don't know with people who know, from the xQc happy-to-sad
+  clip set to Mother Mother's 'Verbatim'.
+emotion:
+- 반전
+- 공포
+- 정색
+- 웃김
+use_when:
+- 방학 끝난 줄 모르고 신나하다가 개강 날짜를 떠올렸을 때
+- 한파 예보가 뜬 월요일 아침 출근길을 앞두고 절망할 때
+- 겉보기엔 평범한 일인데 내막을 아는 사람만 아는 사정이 있을 때
+- 친구들이 가볍게 넘긴 카톡 한 줄의 진짜 의미를 나만 눈치챘을 때
+use_when_en:
+- Realizing the semester starts soon after celebrating break
+- Facing a freezing Monday morning commute during a cold snap
+- When something looks ordinary but only insiders know the grim story behind it
+- Being the only one who catches the real meaning behind a casual text
+avoid:
+- 실제 범죄·참사 피해자를 자극적으로 소비하는 게시물
+- 상업·홍보 영상에 〈Verbatim〉 원곡 음원을 허가 없이 그대로 깔기
+avoid_en:
+- Exploiting real crimes or tragedy victims for shock memes
+- Putting the 'Verbatim' track into commercial or promo videos without permission
+swap:
+  keep:
+  - '''○○ 사람 : 너무 ○○'' 콜론(:) 대구 형식'
+  - 밝음과 정색의 온도차
+  change:
+  - 앞쪽 조건('이 사건을 아는'을 '내일 출근하는' 등으로)
+  - 뒤쪽 감정('무서워' 자리에 다른 말)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 첫 줄에는 밝은 컬러 사진과 평소 자막을, 둘째 줄에는 흑백 전환과 정색하는 얼굴을 붙여 1초 만에 온도차를 준다.
+  example:
+    situation: 수강신청 망한 걸 모르는 신입생과 아는 복학생의 표정 차이
+    text: '이 날짜를 아는 사람 : 너무 무서워'
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2025-02
+risk:
+  level: high
+  note: 배경음악 〈Verbatim〉과 스트리머 영상은 각각 음원사와 방송인에게 권리가 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - xQc
+  - Mother Mother
+  works:
+  - Verbatim
+  situations:
+  - 반전
+  - 온도차
+  - 출근
+  - 내막
+  - 정색
+  see:
+  - 웃다가 정색
+  - 흑백 얼굴
+  - 이분할
+  topic:
+  - 영어권 밈
+  - 노래
+  - 유튜버·스트리머
+  - 말투·대사
+  from:
+  - xQc
+  - Verbatim
+  - Mr. Incredible Becoming Uncanny
+  find:
+  - 아는 사람 모르는 사람 정색 밈
+  - 천문학자 정색 쇼츠 노래
+  - 웃다가 흑백으로 변하는 스트리머
+  - 이걸 아는 사람들 너무 무서워
+  - xQc goes from happy to sad
+variants:
+- text: '한파에 출근하는 사람 : 너무 무서워'
+  note: '트렌드어워드 #374 제목(2025-02)'
+  src: https://maily.so/trendaword/posts/8mo58q07o9p
+  text_en: 'People commuting in the cold wave: too scary'
+  note_en: 'Title of Trend Award #374 (2025-02)'

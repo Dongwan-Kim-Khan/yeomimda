@@ -1,0 +1,139 @@
+id: neo-T-ya
+name:
+  ko: 너 T야?
+  en: Are you a T?
+aliases: []
+kind: line
+origin:
+  region: kr
+  source: MBTI 파생, 코미디 채널 밈고리즘 폭스클럽
+  year: null
+  who: 밈고리즘
+  line: 너 T야?
+  look: ''
+  verified: web
+  src: https://namu.wiki/w/%EB%84%88%20T%EC%95%BC%3F
+fetch:
+  query:
+  - 너 T야 유래 밈고리즘
+  urls: []
+  local: null
+meaning: 공감 대신 팩트만 말하는 사람에게 던지는 장난
+explain: MBTI에서 갈라져 나온 말로, 코미디 채널 밈고리즘 폭스클럽에서 퍼졌다. 공감 대신 사실만 말하는 사람에게 사고형(T)이냐고 놀릴 때 쓴다.
+meaning_en: '''Are you a T?'' (MBTI Thinking) — teasing someone who replies with facts instead of empathy.'
+emotion:
+- 핀잔
+- 장난
+use_when:
+- 공감 없는 대답 직후 컷
+- 비 와서 우울하다 했더니 습도 수치만 읊어 줄 때
+- 새 옷 어떠냐고 물었더니 가격만 말해 줄 때
+- 여행 가고 싶다 했더니 비행기값 얘기부터 꺼낼 때
+use_when_en:
+- Right after a reply with no empathy
+- When you say rain makes you gloomy and they just recite humidity numbers
+- When you ask how the new outfit looks and they only mention the price
+- When you say you want a trip and they start with airfare
+avoid:
+- 진짜 슬픈 사람에게 공감 없이 이 말을 던지는 장면
+- MBTI로 사람을 비하하는 쪽으로 쓰기
+- 공감 없는 대답 직후가 아닌 곳에 쓰기
+avoid_en:
+- Scenes throwing this line at a truly sad person with no empathy
+- Using it to put people down by their MBTI
+- Using it anywhere other than right after an unsympathetic reply
+swap:
+  keep:
+  - 문구
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 공감 없는 대답 직후 컷 첫 박에 얹는다. 무음.
+  example:
+    situation: 시험 망했다니까 '공부 안 했잖아'
+    text: 너 T야?
+    situation_en: Said I bombed the exam; got 'you didn't study'
+    text_en: 너 T야? (Are you a T?)
+tts:
+  ok: true
+  read: 너 / **T**야?~
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 폭스클럽(밈고리즘 콘텐츠)
+  works:
+  - 밈고리즘(유튜브 채널)
+  - MBTI
+  - SK텔레콤 유심 광고('너 T야? 빨리 유심 바꿔!')
+  - 티머니 모바일 기후동행카드('너 T야?')
+  situations:
+  - 공감 못 받음
+  - 팩트폭력
+  - MBTI
+  - T와 F
+  - 섭섭함
+  - 립서비스
+  - 장난 지적
+  topic:
+  - 말투·대사
+  - 줄임말·신조어
+  - 광고
+  from:
+  - MBTI
+  - 밈고리즘
+  find:
+  - 공감 못하는 사람
+  - 팩트만 말하는 사람
+  - MBTI 놀림
+  - 감정 없는 말투
+  - 사실 폭행
+  - T야 F야
+  - 냉정한 반응
+  - 성격 유형 드립
+variants:
+- text: '너 X야? (T 자리에 한 글자를 바꿔 넣음, 예: P)'
+  note: '''T''에 아무 한 글자를 넣어 쓰고 알파벳 관련 드립으로 이어가기도 함'
+  src: https://namu.wiki/w/%EB%84%88%20T%EC%95%BC%3F
+  use: false
+- text: 너 T야? 다음에 큐티? 프리티? 영포티? 등을 덧붙임
+  note: '''너 T야?'' 뒤에 다른 말을 덧붙이는 변형'
+  src: https://namu.wiki/w/%EB%84%88%20T%EC%95%BC%3F
+  use: false
+- text: 나 우울해서 빵 샀어
+  note: T/F 판별 질문(T는 '무슨 빵 샀는데?'로 반응)으로 유명한 T판별 밈
+  src: https://namu.wiki/w/%EB%84%88%20T%EC%95%BC%3F
+  use: false
+- text: 너 T야? 빨리 유심 바꿔!
+  note: SK텔레콤 광고 활용
+  src: https://namu.wiki/w/%EB%84%88%20T%EC%95%BC%3F
+  text_en: 너 T야? (Are you a T?) Change your SIM now!
+  note_en: Used in an SK Telecom ad
+- text: 너 T야? 팩트로 꽂아버리는 아이돌 웃긴 장면 모음
+  note: 공감 대신 사실만 말하는 장면 모음 쇼츠 제목
+  src: https://www.youtube.com/shorts/8OHy-JAQRxs
+  best: true
+  text_en: 너 T야? (Are you a T?) Funny clips of idols hitting people with plain facts
+  note_en: 'Shorts title: clips of facts instead of empathy'
+- text: 야 닭강졍! 너 T야.?ㅣ공감..공감을!!
+  note: 공감을 안 해 준다고 따지는 쇼츠 제목
+  src: https://www.youtube.com/shorts/eliwZH833As
+  text_en: Hey Dakgangjeong! 너 T야 (are you a T)? | Empathy.. give me empathy!!
+  note_en: Shorts title complaining about a lack of empathy
+- text: 공감 못하면 술 마셔야되는 '너 T야?'술게임ㅋㅋㅋ
+  note: 술게임으로 만든 영상 제목 앞부분
+  src: https://www.youtube.com/watch?v=pJn9eAYSEJ0
+  text_en: 'The ''너 T야? (Are you a T?)'' drinking game: drink if you can''t empathize lol'
+  note_en: First part of a video title that made it a drinking game

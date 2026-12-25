@@ -1,0 +1,139 @@
+id: hynix-prayer
+name:
+  ko: 하이닉스를 위해 기도합시다
+  en: null
+aliases:
+- 종목기도회
+- 하이닉스 기도
+kind: line
+origin:
+  region: kr
+  source: 2026 상반기 SK하이닉스 등 '밈 주식' 변동성이 커지며 올라온 '종목기도회' 영상
+  note: 삼성전자나 현대차로 종목을 바꿔 따라 하고, 원금만 찾게 해 달라는 댓글이 붙는다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/155
+fetch:
+  query:
+  - 하이닉스를 위해 기도합시다
+  urls:
+  - url: https://www.youtube.com/watch?v=0_wejfs0jPE
+    start: '0:00.0'
+    end: '0:05.0'
+    note: 장투교 최병욱 전도사(공식) — 원본 채널 '종목기도회 EP.01 SK하이닉스'(쇼츠 1분 32초, 2026-07-13). 0:00~0:04에 '자, 그럼 하이닉스 위해서 기도드리겠습니다'가
+      나오는 밈 문장 장면.
+  - url: https://www.youtube.com/watch?v=UJETbqjRabQ
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=l4LsHr_mkUQ
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=CLgUJi6tpSg
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=p_smvs9fKEs
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 물린 주식을 위해 교회 기도회처럼 비는 패러디
+explain: 2026년 상반기 SK하이닉스 같은 종목이 크게 출렁이자 비싸게 산 사람들이 '종목기도회' 영상을 올리며 퍼졌다. 평단가를 어루만져 달라며 더없이 진지하게 비는 말투가 웃음을 준다. 손실
+  난 계좌처럼 빌 수밖에 없는 일이 생겼을 때 쓴다.
+meaning_en: '"Let us pray for Hynix" — a ''stock prayer meeting'' meme parodying failed stock investing as a church
+  prayer service.'
+emotion:
+- 간절
+- 주식
+use_when:
+- 물려 버린 종목이 오르길 밤마다 빌 때
+- 벼락치기를 끝내고 학점의 자비를 구할 때
+- 배달이 제발 빨리 오길 치킨 앱을 보며 빌 때
+- 응원하는 팀의 역전을 간절히 바랄 때
+use_when_en:
+- When you pray nightly for your stuck stock to rise
+- When you beg for mercy on your grade after cramming
+- When you pray at your delivery app for the chicken to arrive
+- When you desperately want your team to come back
+avoid:
+- 투자 조언·종목 추천으로 읽히게 쓰기
+- 실제 손실 본 사람을 놀리는 용도
+- 특정 기업 주가를 단정하는 자막
+avoid_en:
+- Wording that reads as investment advice or a stock tip
+- Teasing people who really lost money
+- Captions that assert a specific company's stock price
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 파랗게 물든 계좌 화면 뒤에 두 손 모은 컷을 붙이고, 잔잔한 반주에 '○○를 위해 기도합시다'를 띄운다.
+  example:
+    situation: 내 주식 계좌 파란불
+    text: 하이닉스를 위해 기도합시다
+    situation_en: My stock account is all blue (down)
+    text_en: Let us pray for Hynix
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-7
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 종목기도회 EP.01 SK하이닉스
+  - 머니코믹스 긴급 기도회
+  situations:
+  - 주식 손실
+  - 물타기
+  - 존버
+  - 평단가
+  - 기도
+  - 개미 투자자
+  - 원금 회복
+  see:
+  - 교회
+  - 기도
+  topic:
+  - 경제·주식
+  - 코미디
+  - 인터넷 문화
+  from:
+  - 종목기도회
+  find:
+  - 주식 기도
+  - 종목 살려주세요
+  - 주식 기도회
+  - 원금 회복 기도
+  - 손실 본 개미
+  - 주가 오르게 해주세요
+  - 교회 패러디
+variants:
+- text: 하이닉스 기도회에 참석이나 해
+  note: 디시 글 제목, 기도 패러디 영상을 권하며
+  text_en: Just go join the Hynix prayer meeting
+  note_en: DC post title, sharing the parody prayer video
+  src: https://gall.dcinside.com/board/view/?id=drama_new3&no=24055345
+  best: true
+- text: 하이닉스를 위한 기도 봄?
+  note: 디시 글 제목, 영상 링크를 올리며
+  text_en: Did you see the prayer for Hynix?
+  note_en: DC post title, posting the video link
+  src: https://gall.dcinside.com/board/view/?id=drama_new3&no=23935334

@@ -1,0 +1,110 @@
+id: geurae-gyeolsimhaesseo
+name:
+  ko: 그래, 결심했어!
+  en: Okay, I've decided! (Life Theater)
+aliases:
+- 인생극장
+- TV 인생극장
+- 이휘재 인생극장
+- 그래 나 결심했어
+kind: scene
+origin:
+  region: kr
+  source: MBC 일요일 일요일 밤에 〈TV 인생극장〉
+  year: 1993
+  who: 이휘재
+  line: 그래! 결심했어!
+  look: 밤 철길 위에서 화면이 둘로 나뉘고, 정장 차림의 이휘재가 비장한 얼굴로 결심을 외치는 장면
+  verified: checked
+  src: https://namu.wiki/w/TV%EC%9D%B8%EC%83%9D%EA%B7%B9%EC%9E%A5
+  src2: https://www.youtube.com/watch?v=hBwaYS1qyZo
+fetch:
+  query:
+  - 이휘재 인생극장 그래 결심했어
+  - TV 인생극장 첫방
+  urls:
+  - url: https://www.youtube.com/watch?v=hBwaYS1qyZo
+    start: '4:34.8'
+    end: '4:37.0'
+    note: 올끌 (All of MBClassic) — 분할 화면 속에서 이휘재가 '그래 결심했어'를 외치는 장면
+  local: null
+meaning: 두 갈래 선택지 앞에서 비장하게 마음을 굳힐 때 외치는 대사
+explain: 1993년 MBC 〈일요일 일요일 밤에〉의 코너 〈TV 인생극장〉에서 이휘재가 선택의 기로마다 외치던 대사다. 외친 뒤에는 고른 길의 결말이 펼쳐졌고, 이 코너로 이휘재는 단박에 스타가
+  됐다. 야식·결제처럼 사소한 갈림길에서 거창하게 결단을 내릴 때 쓴다.
+meaning_en: Dramatic catchphrase from MBC's 'TV Life Theater' (1993), shouted by Lee Hwi-jae at a split-screen crossroads
+  before showing both outcomes.
+emotion:
+- 비장함
+- 결단
+- 과장
+use_when:
+- 새벽에 야식을 시킬지 말지 고민하다 결국 주문 버튼을 누를 때
+- 공부할지 잘지 고민하다 침대로 다이빙하는 숏폼 편집
+- 장바구니에 담아 둔 물건을 눈 딱 감고 결제하는 순간
+- A와 B 두 선택지의 결말을 나란히 비교하는 분할 화면 영상
+use_when_en:
+- Debating late-night delivery before dramatically hitting 'Order'
+- Deciding between studying and sleeping, then diving into bed
+- Closing your eyes and buying something sitting in your cart
+- Setting up a split-screen A-vs-B outcome comparison
+avoid:
+- 실제로 중대한 피해나 위험을 가볍게 결정하는 듯한 장면
+- 지상파 방송 영상을 광고·유료 콘텐츠에 허락 없이 쓰기
+avoid_en:
+- Lightheartedly framing genuinely harmful or risky real-life choices
+- Using the broadcast clip in ads or paid content without permission
+swap:
+  keep:
+  - 비장한 결심 선언
+  - 둘로 갈리는 화면 구성
+  change:
+  - 앞에서 고민하는 두 가지 선택지
+edit:
+  layout: hero
+  sec: 2.0
+  audio: original
+  note: 선택지 두 개를 좌우로 띄운 뒤 2.2초 결심 컷을 붙여 바로 결과를 보여 준다.
+  example:
+    situation: 내일 1교시인데 밤 12시에 라면 물을 올릴 때
+    text: 그래, 결심했어!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 지상파 방송 장면이라 저작권은 MBC에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이휘재
+  works:
+  - 일요일 일요일 밤에
+  - TV 인생극장
+  situations:
+  - 선택
+  - 결심
+  - 고민
+  - 비교
+  see:
+  - 분할 화면
+  - 정장
+  - 철길
+  - 클로즈업
+  topic:
+  - 예능
+  - 말투·대사
+  from:
+  - 일요일 일요일 밤에
+  - TV 인생극장
+  find:
+  - 두 갈래 선택지 분할 화면
+  - 90년대 이휘재 결심 짤
+  - 그래 결심했어 원본
+  - 야식 고민 짤

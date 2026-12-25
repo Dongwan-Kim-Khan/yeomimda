@@ -1,0 +1,151 @@
+id: wilhelm-scream
+name:
+  ko: 빌헬름의 비명
+  en: Wilhelm scream
+aliases:
+- 빌헬름 비명
+- 빌헬름의 비명
+- 윌헬름 비명
+- Wilhelm scream
+- Wilhelm Scream
+kind: sound
+origin:
+  region: global
+  source: 1951 '머나먼 북소리'(Distant Drums)에서 처음 쓰인 효과음, 이름은 1953 '페더 강의 전투' 빌헬름 일병에서 유래
+  note: 한국엔 KBS 스펀지로 소개(나무위키).
+  year: 1951
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EB%B9%8C%ED%97%AC%EB%A6%84%EC%9D%98%20%EB%B9%84%EB%AA%85
+  src2: null
+fetch:
+  query:
+  - Wilhelm scream
+  urls:
+  - url: https://www.youtube.com/watch?v=G_g72yHhIiI
+    start: '0:07.4'
+    end: '0:09.0'
+    note: '''Wilhelm Scream (FULL ORIGINAL RECORDING)'' 31초. 영화 ''Distant Drums''(1951) 악어에 물리는 장면용으로 녹음한 스튜디오 녹음
+      세션.'
+  - url: https://www.myinstants.com/en/instant/wilhelm-scream/
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 영화 효과음 클리셰 - 남자 비명(낙사)
+explain: 영화에서 남자가 떨어지며 지르는 효과음 클리셰로, 1951년 〈머나먼 북소리〉에서 처음 쓰였다. 이름은 1953년 〈페더 강의 전투〉 빌헬름 일병에서 왔고, 넘어지거나 떨어지는 장면에
+  쓴다.
+meaning_en: The Wilhelm scream — a cliché movie sound of a man screaming as he falls.
+emotion:
+- 추락
+- 비명
+- 코믹
+use_when:
+- 낙사·넘어지는 컷
+- 앞이 아무것도 없는 허공에서 떨어지는 느낌
+- 눈길에 미끄러져 크게 넘어지는 친구를 볼 때
+- 계단을 헛디뎌 우스꽝스럽게 굴러떨어질 때
+- 의자에 앉으려다 뒤로 넘어가 버렸을 때
+use_when_en:
+- Falling or tripping shots
+- Feeling of dropping into empty space
+- When a friend slips hard on an icy road
+- When someone takes a comical tumble down the stairs
+- When you go to sit and the chair tips over backward
+avoid:
+- 소리를 길게 깔기
+- 진짜 추락 사고에 쓰기
+- 누구 소리인지 확인하지 않고 상업 영상에 쓰기
+avoid_en:
+- Playing it long
+- Using it on a real fall accident
+- Commercial videos without checking who owns the sound
+swap:
+  keep:
+  - 길이 1~2초
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1~2초. 낙사·넘어지는 컷 직전에 비명이 시작되게 맞춘다. 원음 -12~-6dB.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 원래 소리의 주인이 분명하지 않고, 영화에서 널리 인용돼 왔어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 쉐브 울리(Sheb Wooley, 제섭 이병 역)
+  - 벤 버트(Ben Burtt)
+  - 쿠엔틴 타란티노
+  - 스티븐 스필버그
+  - 라울 월시(감독)
+  - 게리 쿠퍼
+  works:
+  - 머나먼 북소리(Distant Drums, 1951)
+  - 페더 강의 전투(1953)
+  - 스타워즈 시리즈
+  - 인디아나 존스
+  - KBS 스펀지 160회
+  situations:
+  - 추락
+  - 비명
+  - 폭발
+  - 엑스트라
+  - 효과음
+  - 사망 장면
+  - 클리셰
+  - 개그
+  see:
+  - 비명
+  topic:
+  - 효과음
+  - 영화
+  from:
+  - 스타워즈
+  find:
+  - 영화 비명 소리
+  - 추락 비명
+  - 남자 비명
+  - 클리셰 효과음
+  - 낙사 소리
+  - 아아악 소리
+  - 영화 단골 소리
+  - 비명 효과음
+variants:
+- text: 빌헬름의 비명 들어가있네 ㅋㅋㅋㅋㅋ
+  note: 루리웹 유머 게시판 '킹덤 오브 헤븐에도..' 글 본문, 영화 전투 장면에서 효과음을 발견
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/72663544
+  best: true
+  text_en: The Wilhelm scream is in there lol
+  note_en: Ruliweb post body, on a Kingdom of Heaven battle
+- text: 빌헬름!
+  note: '갤럭시 히어로즈: 라쳇 앤 클랭크에서 동료가 외치는 장면'
+  src: https://namu.wiki/w/%EB%B9%8C%ED%97%AC%EB%A6%84%EC%9D%98%20%EB%B9%84%EB%AA%85
+  use: false
+- text: 하위 롱의 비명
+  note: 할리우드에서 자주 쓰이는 또 다른 비명 효과음으로 나무위키가 같이 언급
+  src: https://namu.wiki/w/%EB%B9%8C%ED%97%AC%EB%A6%84%EC%9D%98%20%EB%B9%84%EB%AA%85
+  use: false
+- text: 스타2 군단의 십장 트레일러에서 빌헬름의 비명 나오네
+  note: 루리웹 유머 게시판 글 제목, 게임 트레일러에서 해병이 밟힐 때 이 효과음이 쓰인 걸 알아봄
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/70895576
+  text_en: The Wilhelm scream is in the StarCraft 2 Heart of the Swarm trailer
+  note_en: Ruliweb humor board post title
+- text: 원피스 실사화보는데 빌헬름의 비명소리 나오네 ㅋㅋㅋ
+  note: 루리웹 유머 게시판 글 제목, 드라마 속 배가 부서지는 장면에 깔린 효과음을 짚음
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/62946927
+  text_en: Watching live-action One Piece and there's the Wilhelm scream lol
+  note_en: Ruliweb humor board post title

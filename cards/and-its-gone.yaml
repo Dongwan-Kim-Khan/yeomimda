@@ -1,0 +1,127 @@
+id: and-its-gone
+name:
+  ko: 그리고 사라졌습니다 (And It's Gone)
+  en: And It's Gone
+aliases:
+- Aaaand It's Gone
+- 자 그리고 다 날아갔습니다
+kind: scene
+origin:
+  region: global
+  source: 애니메이션 《사우스 파크》 시즌 13 'Margaritaville'
+  year: 2009
+  who: 사우스 파크 은행원
+  line: Aaaand it's gone.
+  look: 창구 데스크에 앉아 무표정하고 사무적인 얼굴로 말하는 은행원 클로즈업 짤.
+  verified: checked
+  src: https://knowyourmeme.com/memes/and-its-gone
+  src2: https://namu.wiki/w/%EB%B0%88(%EC%9D%B8%ED%84%B0%EB%84%B7%20%EC%9A%A9%EC%96%B4)/%EA%B8%B0%ED%83%80
+fetch:
+  query:
+  - and its gone south park meme
+  - 그리고 사라졌습니다 사우스파크 짤
+  urls:
+  - url: https://www.youtube.com/watch?v=Y3AM00DH0Zo
+    start: '0:31.8'
+    end: '0:34.8'
+    note: 은행 창구 직원이 맡긴 돈이 사라졌다고 말하는 장면
+  - url: https://knowyourmeme.com/memes/and-its-gone
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 방금 생긴 것이 눈 깜짝할 새 없어졌을 때 쓰는 장면
+explain: 애니메이션 〈사우스 파크〉 시즌 13의 'Margaritaville' 편에서 은행 직원이 맡긴 돈이 벌써 사라졌다고 무표정하게 알려 주는 장면이다. 영어 대사 "Aaaand it's gone"이
+  그대로 말버릇이 됐다. 돈이나 시간, 기회가 생기자마자 증발했을 때 쓴다.
+meaning_en: '''Aaaand it''s gone'' - money, time or a chance vanishing the moment you get it.'
+emotion:
+- 허탈
+- 무표정
+- 어이없음
+use_when:
+- 월급이 들어온 지 1분 만에 카드값으로 빠져나갔을 때
+- 챗봇 사용 한도가 질문 몇 번에 바닥났을 때
+- 눈여겨본 콘서트 좌석이 결제창에서 날아갔을 때
+- 한 달 치 데이터를 첫 주에 영상 보다가 다 썼을 때
+use_when_en:
+- When your pay leaves for the card bill a minute after it lands
+- When your chatbot limit runs out after a few questions
+- When your concert seat disappears at checkout
+- When you burn a month of mobile data on videos in week one
+avoid:
+- 서서히 줄어드는 상황보다 '눈 깜짝할 새 사라진' 순간에 쓰기
+avoid_en:
+- Things that shrink slowly — use it for 'gone in the blink of an eye'
+swap:
+  keep:
+  - 무표정·사무적 태도
+  - '''자, 그리고 사라졌습니다'' 2박자'
+  change:
+  - 앞줄에 사라진 대상(월급, 한도, 답변, 주말)을 넣기
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: 방금 들어온 금액이나 숫자를 1초 보여 주고 바로 직원 컷으로 넘겨 대사 끝에서 숫자를 지운다.
+  example:
+    situation: 챗GPT 한도 9분 만에 78% 씀
+    text: 내 토큰... 그리고 사라졌습니다
+    situation_en: Used 78% of my ChatGPT limit in 9 minutes
+    text_en: My tokens... and it's gone
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 사우스 파크 원본 화면과 영상은 그대로 쓰지 않도록 주의하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 사우스 파크 은행원
+  works:
+  - South Park
+  situations:
+  - 증발
+  - 한도 소진
+  - 월급 로그아웃
+  - 쿠폰 만료
+  - 허탈
+  see:
+  - 은행원
+  - 창구
+  - 돈
+  topic:
+  - 돈
+  - 표정 짤
+  - 영어권 밈
+  - 코미디
+  from:
+  - 사우스 파크
+  find:
+  - 돈이 순식간에 사라짐
+  - 월급 사라질 때
+  - 무표정 은행원
+  - 순식간에 없어짐
+  - 통장 잔고 허무
+  - 그리고 사라졌다
+variants:
+- text: I hope my post gets a lot of upvot- / Anddd it's gone
+  note: 2012-05-25 Reddit r/AdviceAnimals에 올라온 게시물 캡션(1,000+ 업보트)
+  src: https://knowyourmeme.com/memes/and-its-gone
+  best: true
+  note_en: 2012-05-25 r/AdviceAnimals post (1,000+ upvotes)
+- text: You post your new meme idea. You think it's going to do great / Aaaand it's gone
+  note: 2012-04-22 Quickmeme에 올라온 최초의 'And It's Gone' 이미지 매크로 캡션
+  src: https://knowyourmeme.com/memes/and-its-gone
+  note_en: first 'And It's Gone' macro, Quickmeme 2012-04-22
+- text: So this one time, me and Jason… / Anddd it's gone
+  note: 2012-05-14 Reddit r/trees에 올라온 게시물 캡션(1,100+ 업보트)
+  src: https://knowyourmeme.com/memes/and-its-gone
+  note_en: 2012-05-14 r/trees post (1,100+ upvotes)

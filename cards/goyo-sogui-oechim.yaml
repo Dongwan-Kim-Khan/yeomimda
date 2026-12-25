@@ -1,0 +1,122 @@
+id: goyo-sogui-oechim
+name:
+  ko: 고요 속의 외침
+  en: Shout in Silence (whisper challenge)
+aliases:
+- 고요속의 외침
+- 헤드폰 입모양 게임
+- 말 잇기 게임
+kind: format
+origin:
+  region: kr
+  source: KBS 〈가족오락관〉 (612회~)
+  year: 1996
+  who: 가족오락관 출연진
+  line: 고요 속의 외침
+  look: 시끄러운 음악이 나오는 헤드폰을 쓰고 상대의 입 모양만 보며 단어를 외쳐 전달하는 게임 장면
+  verified: checked
+  src: https://namu.wiki/w/%EA%B0%80%EC%A1%B1%EC%98%A4%EB%9D%BD%EA%B4%80/%EC%97%AD%EB%8C%80%20%EA%B2%8C%EC%9E%84/%EA%B3%A0%EC%9A%94%20%EC%86%8D%EC%9D%98%20%EC%99%B8%EC%B9%A8
+  src2: https://www.huffingtonpost.kr/article/77857
+fetch:
+  query:
+  - 가족오락관 고요 속의 외침
+  - 신서유기 고요 속의 외침
+  urls:
+  - url: https://www.youtube.com/watch?v=YDoozitlD-M
+    start: '0:24.5'
+    end: '0:32.0'
+    note: 'KBS Entertain: 깔깔티비 — 헤드폰을 낀 출연진이 ''금연구역''을 엉뚱한 말로 전달하는 장면'
+  local: null
+meaning: 서로 말이 안 통해 엉뚱한 소리가 오가는 답답하고 웃긴 소통 실패
+explain: KBS 〈가족오락관〉에서 1995년 '목소리를 높여라'로 시작해 1996년 7월 '고요 속의 외침'으로 이름을 굳힌 대표 게임이다. 시끄러운 헤드폰을 끼고 입 모양으로만 단어를 전달하다가
+  엉뚱한 말이 튀어나온다. 훗날 tvN 〈신서유기〉가 둘 다 헤드폰을 쓰는 방식으로 다시 유행시켰다. 서로 완전히 딴소리를 하며 소통이 어긋날 때 쓴다.
+meaning_en: The classic Korean TV game from Family Arcade where players wear loud headphones and read lips to pass
+  words along, revived by New Journey to the West; used for hilarious miscommunication.
+emotion:
+- 답답
+- 황당
+- 웃김
+- 혼란
+use_when:
+- 시끄러운 술집이나 콘서트장에서 친구 말을 못 알아듣고 엉뚱하게 대답할 때
+- 단톡방에서 서로 다른 얘기를 하면서 한참 대화한 걸 깨달았을 때
+- 아르바이트 중 손님 주문을 잘못 듣고 완전히 다른 메뉴를 말했을 때
+- 회사 회의에서 팀장과 내가 같은 용어를 다른 뜻으로 쓰고 있었을 때
+- MT·동아리 레크리에이션 게임을 소개하거나 진행할 때
+use_when_en:
+- Mishearing a friend and replying nonsense at a loud bar or concert
+- Realizing two people in a group chat were talking about completely different things
+- Mishearing a customer's order during a noisy part-time shift
+- Discovering you and your manager meant totally different things in a meeting
+- Introducing or playing party games at a club retreat
+avoid:
+- 청각장애를 소재로 삼거나 비하하는 맥락
+- 상업 광고나 공모전에 방송 장면 그대로 넣기
+avoid_en:
+- Making jokes about or demeaning hearing disabilities
+- Using the broadcast footage directly in commercial ads or contests
+swap:
+  keep:
+  - 헤드폰 끼고 목청만 높이는 구도와 엉뚱한 자막 변화(원래 단어→바뀐 단어)
+  change:
+  - 전달하려는 문제 단어나 오해한 문장
+edit:
+  layout: full
+  sec: 7.5
+  audio: none
+  note: 7.5초쯤 쓰거나 자막 화살표(원래 말→들은 말)만 빌려 쓴다. 실제 대화 장면 위에 겹쳐 넣으면 좋다.
+  example:
+    situation: 시끄러운 카페에서 알바생과 주문 확인이 계속 어긋날 때
+    text: 지금 우리 둘이 고요 속의 외침 중
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 1996
+risk:
+  level: high
+  note: 예능 방송 장면이라 저작권은 방송사에, 초상권은 출연자에게 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 허참
+  works:
+  - 가족오락관
+  - 신서유기
+  situations:
+  - 소통 실패
+  - 오해
+  - 게임
+  - 레크리에이션
+  - 말실수
+  see:
+  - 헤드폰
+  - 스튜디오
+  - 자막
+  - 외침
+  - 사람 여럿
+  topic:
+  - 예능
+  - 게임
+  from:
+  - 가족오락관
+  - 신서유기
+  find:
+  - 헤드폰 끼고 말 전하는 게임
+  - 입모양 보고 맞히는 게임
+  - 서로 딴소리하는 짤
+  - 가족오락관 대표 게임
+  - 신서유기 레전드 게임
+variants:
+- text: 고요 속의 외침 꺼지방구
+  note: tvN 〈신서유기2〉 공식 클립 제목에 붙은 오답 명장면
+  src: https://www.youtube.com/watch?v=CrqCE2Ryc60
+  text_en: 'Shout in Silence: ''kkeojibanggu'''
+  note_en: Famous misheard answer featured in an official tvN New Journey to the West 2 clip title

@@ -1,0 +1,138 @@
+id: molasseo-luffy
+name:
+  ko: 몰랐어 (루피)
+  en: null
+aliases:
+- 몰랐어 밈
+- 루피 몰랐어
+- 루피 당황 짤
+- 몰랐어 알았어
+kind: image
+origin:
+  region: kr
+  source: '''원피스'' 루피의 당황한 표정에 글자를 붙인 반응 짤(2025년)'
+  note: '''알았어''로 바꾸거나 다른 캐릭터 얼굴에 붙이기도 한다.'
+  year: 2025
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/88
+  doubt: 원피스 몇 화의 루피 표정인지 확인하지 못함. 한글 자막을 합성한 짤이라는 것까지만 확인함
+fetch:
+  query:
+  - 몰랐어 (루피)
+  urls: []
+  local: null
+template:
+  url: https://blog.kakaocdn.net/dn/k3Eow/btsMHlXRYnY/fUO7fmCms2KaVrZTF174Rk/img.jpg
+  page: https://www.instablank.com/meme/88
+  file: cache/_templates/molasseo-luffy.jpg
+  size:
+  - 1093
+  - 929
+  blank: false
+  animated: false
+  boxes: []
+  caption: top
+  note: 눈 커지며 당황한 원피스 루피 + 아래 빨간 밑줄 '몰랐어' 합성 짤(1093x929). 확인 완료.
+meaning: 어리둥절한 루피 얼굴로 몰랐다고 하는 짤
+explain: '''원피스'' 루피가 눈을 크게 뜨고 당황한 얼굴에 국내 누리꾼이 ''몰랐어'' 글자를 붙였다. 2025년 메신저 답장 짤로 자리 잡았고, 정말 몰랐거나 알면서 시치미를 뗄 때 쓴다.'
+meaning_en: Luffy's flustered face with 'I didn't know' — cheekily playing dumb or showing surprise.
+emotion:
+- 발뺌
+- 당황
+use_when:
+- 과제 마감이 어제였다는 걸 지금 알았을 때
+- 동생이 아껴 둔 푸딩을 먹고 딴청 부릴 때
+- 남의 우산을 내 것인 줄 알고 들고 왔을 때
+- 친구가 머리 바꾼 걸 일주일 만에 알았을 때
+use_when_en:
+- When you just learned the deadline was yesterday
+- When you play innocent after eating the saved pudding
+- When you walked off with someone else's umbrella
+- When you notice a friend's haircut a week late
+avoid:
+- 남을 속이는 거짓말을 정당화하는 용도
+- 캐릭터 이미지를 크게 오래 쓰기(저작권)
+- 정말 몰랐던 일이 아니어서 낙차가 없는 곳
+avoid_en:
+- Justifying a lie that deceives others
+- Showing the character image big and long (copyright)
+- Places with no contrast, because you plainly did know
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 잘못이 드러난 컷 바로 뒤에 짤을 꽉 차게 띄우고 소리는 잠깐 비운다.
+  example:
+    situation: 과제 마감이 오늘이었음
+    text: 몰랐어
+    situation_en: The assignment was due today
+    text_en: I didn't know
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-1
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 몽키 D. 루피
+  works:
+  - 원피스
+  situations:
+  - 발뺌
+  - 시치미
+  - 놀람
+  - 당황
+  - 메신저 답장
+  - 머쓱함
+  - 모르는 척
+  see:
+  - 만화 캐릭터
+  - 놀란 얼굴
+  - 밀짚모자
+  topic:
+  - 애니·만화
+  - 표정 짤
+  - 말투·대사
+  from:
+  - 원피스
+  find:
+  - 당황한 만화 주인공
+  - 발뺌하기
+  - 몰랐다고 딱 잡아떼기
+  - 놀란 표정
+  - 능청스러운 반응
+  - 고무고무 주인공
+  - 모른 척
+  - 원피스 반응 짤
+variants:
+- text: 몰랐어 짤 줄 플리🙋🏻‍♀️
+  note: 더쿠 아이돌 게시판, 짤을 나눠 달라는 글 제목
+  text_en: Line up to share your 'I didn't know' pics, please 🙋🏻‍♀️
+  note_en: Theqoo fan board title asking for the images
+  src: https://theqoo.net/plave/3914120318
+  best: true
+- text: 아래 댓글 보는데 우리 몰랐어 짤 다양한거같아서ㅋㅋㅋ
+  note: 같은 글 본문, 팬들이 짤을 모으는 상황
+  text_en: Reading the comments below, we've got so many 'didn't know' pics lol
+  note_en: 'Same post: fans collecting the images'
+  src: https://theqoo.net/plave/3914120318
+- text: ㅋㅋㅋ 루피 몰랐어
+  note: 디시 이세돌 갤러리 글 제목, 몰랐다는 반응을 루피 짤로 대신함
+  src: https://gall.dcinside.com/mgallery/board/view/?id=leesedol&no=4024211
+  text_en: lol Luffy 몰랐어 (I didn't know)
+  note_en: DC Isegye Idol title; a Luffy image as the reaction

@@ -1,0 +1,122 @@
+id: gajja-ban-jugeo
+name:
+  ko: 한 번만 더 보이면 반으로 죽일 거야
+  en: I will kill you in half (Fake Men)
+aliases:
+- 한 번만 더 보면 반으로 죽일 거야
+- 반으로 죽여버린다
+- 반으로 죽일 거야
+- 반만 죽인다
+kind: scene
+origin:
+  source: 피지컬갤러리 유튜브 가짜사나이 1기 (2020)
+  year: 2020
+  who: 이근 (교육대장)
+  line: 한 번만 더 보이면 반으로 죽일 거야. 알겠어?
+  look: 교육생이 훈련 중 뒤를 돌아보거나 짜증 낸 기색을 보이자 교관이 귓가에 바짝 다가와 살벌한 표정으로 경고하는 장면.
+  verified: checked
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B7%BC%2F%EC%96%B4%EB%A1%9D
+  src2: https://ko.wikipedia.org/wiki/%EA%B0%80%EC%A7%9C%EC%82%AC%EB%82%98%EC%9D%B4
+fetch:
+  query:
+  - 가짜사나이 반으로 죽일거야
+  - 이근 반으로 죽여
+  urls:
+  - url: https://www.youtube.com/watch?v=Dyn8OmFc7eI
+    start: '0:16.5'
+    end: '0:20.3'
+    note: 클립(Dyn8OmFc7eI). 자동자막 0:17.0~0:19.7에 '한 번만 더 보면 반으로 죽일 거야 알겠어'가 나옴.
+  local: null
+meaning: 한 번 더 그러면 가만 안 둔다는 과장된 경고
+explain: 2020년 유튜브 〈가짜사나이〉 1기에서 교관 이근이 훈련생 코앞에서 살벌하게 던진 말이다. 정말 반을 죽이겠다는 식의 센 말이라 오히려 웃음이 된다. 친구나 나 자신의 버릇을 장난으로
+  단속할 때 쓴다.
+meaning_en: A drill instructor's over-the-top 'do that once more and I'll half-kill you' from the Korean web show
+  Fake Men.
+emotion:
+- 살벌
+- 과장
+- 웃김
+- 긴장
+use_when:
+- 다이어트 중인데 손이 또 배달 앱을 켤 때
+- 친구가 아직 안 본 드라마 결말을 또 흘리려 할 때
+- 동생이 내 충전기를 말없이 또 가져갈 때
+- 조원이 마감 직전에 글꼴을 또 바꾸자고 할 때
+use_when_en:
+- When your thumb opens the delivery app again on a diet
+- When a friend is about to spoil your show again
+- When your sibling takes your charger again
+- When a teammate wants to change the font right before the deadline
+avoid:
+- 실제 타인에게 위협·학교폭력 연상 사용
+avoid_en:
+- Use on real people that suggests threats or school bullying
+swap:
+  keep:
+  - '"한 번만 더 ~하면"'
+  - '"반으로 죽일 거야"라는 특유의 번역투 표현'
+  change:
+  - '"보면" 자리(금지할 행동)'
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 같은 짓을 다시 하려는 컷에서 화면을 얼굴에 바짝 당기고, 낮은 목소리와 함께 자막을 한 어절씩 끊어 띄운다.
+  example:
+    situation: 시험 전날 릴스 또 켜는 나 자신에게
+    text: 한 번만 더 보면 반으로 죽일 거야
+    situation_en: To myself, opening reels again before the exam
+    text_en: Look one more time and I'll kill you in half
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 폭력적인 표현이라 장난이나 자기 다짐 맥락 말고는 다른 사람을 협박하듯 쓰지 마세요.
+  person_issue: true
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이근
+  works:
+  - 가짜사나이
+  situations:
+  - 경고
+  - 다짐
+  - 과장
+  - 훈련
+  - 웃김
+  see:
+  - 교관
+  - 군인
+  - 훈련생
+  topic:
+  - 군대
+  - 유튜버·스트리머
+  - 말투·대사
+  from:
+  - 가짜사나이
+  find:
+  - 살벌하게 경고
+  - 귓가에 대고 말하는 교관
+  - 한 번만 더 하면 혼남
+  - 무서운 교관
+  - 귀에 대고 협박
+  - 훈련 중 호통
+  - 가만 안 둔다는 말
+  - 반으로 죽인다
+variants:
+- text: 만약에 내 구령에 못 맞추면 반으로 죽일거야. 알겠어?
+  note: 이근이 다른 프로그램 '헬위크' 1화에서 목봉 체조 시키며 자기 유행어를 다시 씀
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B7%BC%2F%EC%96%B4%EB%A1%9D
+  best: true
+  text_en: If you can't keep up with my count, I'll 반으로 죽일거야 (kill you in half). Got it?
+  note_en: Lee Geun reusing his catchphrase on another show

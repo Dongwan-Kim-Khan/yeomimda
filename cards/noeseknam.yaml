@@ -1,0 +1,107 @@
+id: noeseknam
+name:
+  ko: 뇌섹남
+  en: Noeseknam (sapiosexual appeal / brainy guy)
+aliases:
+- 뇌섹녀
+- 뇌섹
+- 뇌가 섹시한 남자
+kind: line
+origin:
+  region: kr
+  source: 샤이니 종현이 만든 말·tvN 〈뇌섹시대 - 문제적 남자〉
+  year: null
+  who: 종현(샤이니)
+  line: 뇌섹남
+  look: (말뿐인 신조어)
+  verified: web
+  src: https://namu.wiki/w/%EB%87%8C%EC%84%B9%EB%82%A8
+  src2: https://news.tf.co.kr/read/life/1504923.htm
+fetch:
+  query:
+  - 뇌섹남 뜻
+  - 뇌섹남 문제적 남자
+  urls: []
+  local: null
+meaning: 지식과 재치로 지적인 매력을 주는 남자
+explain: '''뇌가 섹시한 남자''를 줄인 말이다. 샤이니 종현이 만든 말로 알려졌고, 〈더 지니어스〉 우승자 홍진호를 계기로 번져 tvN 〈뇌섹시대 - 문제적 남자〉 등을 거치며 퍼졌다. 2014년
+  국립국어원 신어에도 올랐다. 잘난 척 없이 똑똑함이 드러나는 사람을 칭찬할 때 쓴다.'
+meaning_en: Short for 'a man with a sexy brain,' popularized in 2014 and by TV quiz shows for effortless intellect.
+emotion:
+- 감탄
+- 호감
+- 칭찬
+use_when:
+- 조별 과제에서 막힌 엑셀 수식을 동기가 5초 만에 고쳐 줬을 때
+- 해외여행 중 길을 잃었는데 친구가 현지 말로 능숙하게 물어볼 때
+- 다들 포기한 보드게임 규칙을 누가 한 문장으로 명쾌하게 정리할 때
+- 긴 회의 논점을 한 줄로 요약해 팀장님까지 고개 끄덕이게 할 때
+- 상식이 필요한 퀴즈 쇼에서 뜻밖의 정답을 연달아 맞힐 때
+use_when_en:
+- When a classmate fixes a broken spreadsheet formula in five seconds
+- When a friend smoothly asks for directions in the local language abroad
+- When someone boils down a messy board game rulebook into one crisp sentence
+- When a teammate sums up a long meeting cleanly enough that everyone agrees
+- When someone unexpectedly nails trivia questions back to back
+avoid:
+- 학벌·출신 학교만으로 사람을 서열화하는 비교 편집
+- 상대가 틀렸다고 비웃으며 조롱하는 '뇌순' 낙인
+avoid_en:
+- Ranking people strictly by university prestige
+- Using its opposite slang to mock someone for making a mistake
+swap:
+  keep:
+  - '''뇌섹남''·''뇌섹녀'' 칭찬 틀'
+  change:
+  - 똑똑함이 드러난 순간
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 간단히 해결하는 손짓에 반짝 효과와 함께 안경 아이콘을 슬쩍 얹어 준다.
+  example:
+    situation: 고장 난 프린터를 친구가 설정 창 두 번 눌러 고쳤을 때
+    text: 오늘부터 넌 뇌섹남
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2014'
+risk:
+  level: low
+  note: 일상 칭찬 신조어라 저작권 부담 없이 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 종현
+  - 홍진호
+  works:
+  - 뇌섹시대 - 문제적 남자
+  - 더 지니어스
+  situations:
+  - 칭찬
+  - 문제 해결
+  - 똑똑함
+  - 감탄
+  see:
+  - 자막
+  - 텍스트
+  topic:
+  - 줄임말·신조어
+  - 예능
+  - 아이돌
+  - 학교
+  from:
+  - 뇌섹시대 - 문제적 남자
+  - 예능
+  find:
+  - 뇌가 섹시한 남자 줄임말
+  - 문제적 남자 별명
+  - 똑똑해서 매력적인 남자 신조어
+  - 2014 국립국어원 신어

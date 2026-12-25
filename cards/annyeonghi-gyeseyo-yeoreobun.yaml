@@ -1,0 +1,112 @@
+id: annyeonghi-gyeseyo-yeoreobun
+name:
+  ko: 안녕히 계세요, 여러분!
+  en: Goodbye, everyone! (InuYasha)
+aliases:
+- 안녕히 계세요 여러분
+- 가영이 퇴사짤
+- 이누야샤 퇴사짤
+- 굴레와 속박을 벗어던지고
+kind: scene
+origin:
+  region: kr
+  source: 이누야샤 (애니메이션) TV 5기 24화
+  year: 2003
+  who: 유가영(히구라시 카고메)
+  line: 안녕히 계세요, 여러분! 전 이 세상의 모든 굴레와 속박을 벗어던지고 제 행복을 찾아 떠납니다! 여러분도 행복하세요~!
+  look: 파란 하늘에서 왕관을 쓴 가영이가 손을 흔들며 점점 멀리 날아가는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%88%EB%85%95%ED%9E%88%20%EA%B3%84%EC%84%B8%EC%9A%94%20%EC%97%AC%EB%9F%AC%EB%B6%84
+  src2: https://news.sbs.co.kr/news/endPage.do?news_id=N1005147797
+fetch:
+  query:
+  - 안녕히 계세요 여러분 가영이 퇴사짤
+  urls:
+  - url: https://www.youtube.com/watch?v=0n2ItsCmLtw
+    start: '0:00.3'
+    end: '0:09.4'
+    note: 가영이가 하늘로 날아가며 작별 인사를 하는 장면
+  local: null
+meaning: 모든 걸 던지고 홀가분하게 떠나는 인사
+explain: 애니메이션 〈이누야샤〉 학교 축제 편에서 가영이가 연극 도중 하늘로 날아가며 외치는 작별 인사다. 한국어 더빙 성우 정미숙의 목소리가 퇴사 인사로 퍼졌다. 일을 그만두거나 어딘가를 떠날
+  때 쓴다.
+meaning_en: A cheerful farewell from InuYasha's Kagome flying away, used when quitting a job or leaving something
+  behind.
+emotion:
+- 홀가분
+- 통쾌
+- 작별
+use_when:
+- 퇴사 마지막 날 사무실을 나서며
+- 종강하고 마지막 과제를 제출한 직후
+- 조별과제 단톡방에서 나갈 때
+- 동아리 회장 임기를 끝내고 인수인계를 마쳤을 때
+- 시험이 끝난 날 도서관을 나서며
+use_when_en:
+- Walking out of the office on your last day at work
+- Right after submitting the final assignment of the semester
+- When you leave a group-project chat room
+- After handing over your club president role
+- Leaving the library on the day exams end
+avoid:
+- 진짜로 힘든 상황에서 떠나는 사람을 놀리는 장면
+- 광고·공모전에 애니메이션 원본 장면 쓰기
+- 누군가의 실제 이별이나 부고 소식
+avoid_en:
+- Mocking someone who is leaving a truly hard situation
+- Using the original anime clip in ads or contests
+- Someone's real breakup or a death announcement
+swap:
+  keep:
+  - 손 흔들며 멀어지는 장면
+  - 밝고 들뜬 목소리
+  change:
+  - 떠나는 이유와 대상
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 원래 소리 그대로 9초쯤. 앞에 답답한 장면을 먼저 보여 주고 날아가는 순간 자른다.
+  example:
+    situation: 오늘이 인턴 마지막 날일 때
+    text: 안녕히 계세요, 여러분! 전 이 세상의 모든 굴레와 속박을 벗어던지고 제 행복을 찾아 떠납니다!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션 원본이라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 정미숙
+  works:
+  - 이누야샤
+  situations:
+  - 퇴사
+  - 작별
+  - 해방
+  - 떠나기
+  see:
+  - 하늘
+  - 손 흔드는 소녀
+  - 왕관
+  - 구름
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 이누야샤
+  find:
+  - 하늘로 날아가며 손 흔드는 애니 캐릭터
+  - 퇴사짤
+  - 가영이 짤
+  - 굴레와 속박 벗어던지고
+  - 퇴사 인사 영상

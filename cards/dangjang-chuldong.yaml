@@ -1,0 +1,105 @@
+id: dangjang-chuldong
+name:
+  ko: 당장 출동하겠습니다
+  en: Dispatching right now
+aliases:
+- 네 경찰입니다
+- 지금 당장 출동하겠습니다
+kind: line
+origin:
+  region: kr
+  source: 엉덩국 만화 대사 (X·트위터 확산)
+  year: null
+  who: 경찰(만화 속 인물)
+  line: 네 경찰입니다. 네?? ~~했다고요? 이 개x끼가 진짜!! 당장 출동하겠습니다.
+  look: 신고를 받고 격분하며 당장 출동하겠다고 외치는 전화 상황극 말투
+  verified: web
+  src: https://gogumafarm.kr/%EC%9A%94%EC%A6%98%EC%9D%80-%EB%AF%B8%EC%B3%A4%EB%8B%A4-%EB%8C%80%EC%8B%A0-%ED%8F%AD%EB%A3%A1%EC%A0%81%EC%9D%B4%EB%8B%A4-%EA%B0%80%EC%9D%84%EB%A7%9E%EC%9D%B4-%EC%B5%9C%EC%8B%A0-%EB%B0%88-%EC%97%85/
+  src2: https://theqoo.net/ktalk/2846190663
+fetch:
+  query:
+  - 네 경찰입니다 당장 출동하겠습니다
+  - 엉덩국 당장 출동하겠습니다
+  urls: []
+  local: null
+meaning: 가만있을 수 없는 소식에 당장 달려가겠다는 과장 반응
+explain: 만화가 엉덩국이 인터넷에 연재하던 만화의 대사다. 신고를 받은 경찰이 욕을 섞어 버럭하며 출동하겠다는 말이 X(트위터)에서 짤로 돌다가 문장만 따로 쓰이게 됐다. 가만있을 수 없는 소식에
+  당장 나서겠다고 과장할 때 쓴다.
+meaning_en: An over-the-top reaction saying you will rush out right now over news you can't ignore.
+emotion:
+- 격분
+- 과몰입
+- 웃김
+use_when:
+- 친구가 냉장고에 둔 내 케이크를 먹었다고 털어놨을 때
+- 좋아하는 가수가 기습 컴백이나 깜짝 공연을 연다고 했을 때
+- 응원하는 팀이 어이없는 역전패 위기에 놓였을 때
+- 단톡방에서 누군가 야식 사진으로 밤늦게 유혹할 때
+use_when_en:
+- When a friend confesses to eating your cake from the fridge
+- When your favorite artist announces a surprise comeback or concert
+- When your sports team is about to blow an easy lead
+- When someone drops a late-night snack photo in the group chat
+avoid:
+- 실제 범죄나 경찰 출동 사건에 가볍게 얹는 말
+- 욕설이 그대로 드러나면 곤란한 공식 홍보 문구
+avoid_en:
+- Commenting lightly on real crimes or actual police dispatches
+- Unedited official brand copy where profanity is inappropriate
+swap:
+  keep:
+  - 네 __입니다. 네?? __했다고요? ... 당장 출동하겠습니다 틀
+  change:
+  - 신고 받는 직업, 사건 내용, 가운데 감탄사
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 사이렌 효과음과 함께 텍스트를 한 줄씩 빠르게 치면 상황극 느낌이 잘 살아난다.
+  example:
+    situation: 룸메가 시험 전날에 아직 1장이라고 할 때
+    text: 네 룸메입니다. 네?? 아직 1장이라고요? 당장 출동하겠습니다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 만화 원작 대사라 원본 짤 사용에는 주의가 필요하고, 가운데 욕설은 순화해서 쓰는 편이 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 엉덩국
+  works: []
+  situations:
+  - 급발진
+  - 참전
+  - 주접
+  - 분노
+  see:
+  - 전화받는 만화 컷
+  - 댓글 문구
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 표정 짤
+  from:
+  - X
+  - 온라인 커뮤니티
+  find:
+  - 네 경찰입니다 밈
+  - 트위터 신고 출동 드립
+  - 엉덩국 경찰 짤
+  - 주접 출동 문구
+variants:
+- text: 네 __입니다. 네?? __했다고요? 이 __이(가) 진짜!! 당장 출동하겠습니다.
+  note: 고구마팜 기사에서 욕설을 빼고 정리한 활용 틀
+  src: https://gogumafarm.kr/%EC%9A%94%EC%A6%98%EC%9D%80-%EB%AF%B8%EC%B3%A4%EB%8B%A4-%EB%8C%80%EC%8B%A0-%ED%8F%AD%EB%A3%A1%EC%A0%81%EC%9D%B4%EB%8B%A4-%EA%B0%80%EC%9D%84%EB%A7%9E%EC%9D%B4-%EC%B5%9C%EC%8B%A0-%EB%B0%88-%EC%97%85/
+  text_en: Hello, this is __. What?? You did __? Oh, come on!! Dispatching right now.
+  note_en: Clean fill-in-the-blank template suggested by Gogumafarm

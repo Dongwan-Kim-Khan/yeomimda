@@ -1,0 +1,120 @@
+id: too-much-talker
+name:
+  ko: 투 머치 토커
+  en: Too Much Talker (Park Chan-ho)
+aliases:
+- TMT
+- 투머치토커
+- 박찬호 LA 시절
+- 제가 LA에 있을 때
+kind: scene
+origin:
+  region: kr
+  source: 2016 플레이오프 관중석 장면 및 박찬호 인터뷰
+  year: 2016
+  who: 박찬호(전 야구선수)
+  line: 투 머치 토커
+  look: 박찬호가 진지하게 끊임없이 이야기하고, 화면 가득 인터뷰 자막이 쌓이다가 물을 들이켜는 장면
+  verified: checked
+  src: https://namu.wiki/w/%ED%88%AC%20%EB%A8%B8%EC%B9%98%20%ED%86%A0%EC%BB%A4
+  src2: https://www.youtube.com/watch?v=Ch-N84I5jwo
+fetch:
+  query:
+  - 박찬호 투머치토커 원본
+  - 박찬호 제가 LA에 있을 때
+  urls:
+  - url: https://www.youtube.com/watch?v=Ch-N84I5jwo
+    start: '1:12.5'
+    end: '1:21.0'
+    note: 엠빅뉴스 (MBC) — 박찬호의 긴 인터뷰가 2배속 자막으로 화면을 가득 채우다 물을 마시는 장면
+  local: null
+meaning: 질문 하나에 끝없이 긴 이야기를 이어 가는 수다쟁이
+explain: 한국인 최초 메이저리거 박찬호가 2016년 플레이오프 관중석과 각종 인터뷰·SNS에서 엄청난 양의 말을 이어 가는 모습이 화제가 되며 붙은 별명이다. '제가 1994년 LA에 있었을 때...'로
+  시작하는 패러디가 널리 퍼졌다. 한 번 입을 열면 좀처럼 끝나지 않는 수다나 잔소리를 놀릴 때 쓴다.
+meaning_en: A nickname for retired MLB pitcher Park Chan-ho, famous for giving extraordinarily long, winding answers
+  starting with 'Back when I was in LA...'; used for anyone who talks nonstop.
+emotion:
+- 웃김
+- 지침
+- 체념
+- 친근함
+use_when:
+- 친구한테 간단히 안부 물었다가 한 시간 동안 근황을 들을 때
+- 회의 끝나기 5분 전에 상사가 옛날 경험담을 꺼낼 때
+- 카톡으로 단답 하나 보냈는데 장문 세 개가 연달아 올 때
+- 친절한 알바생이나 택시 기사님과 끝없는 인생 이야기가 시작될 때
+use_when_en:
+- When you ask a friend 'what's up' and get a one-hour life update
+- When a boss starts a nostalgia story five minutes before a meeting ends
+- When you send one short text and receive three essay-length replies
+- When a friendly driver launches into a full life story
+avoid:
+- 말이 많은 특정 지인을 악의적으로 따돌리는 글
+- 방송 인터뷰 화면을 상업 광고에 허락 없이 쓰는 일
+avoid_en:
+- Posts meanly isolating a chatty friend or coworker
+- Using broadcast interview clips in commercial ads without permission
+swap:
+  keep:
+  - 2배속으로 쌓이는 긴 자막
+  - 끝날 듯 안 끝나는 말투
+  change:
+  - 주제(과거 경험담)
+  - 듣다 지친 상대 반응
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 말을 2배속으로 감고 자막이 화면을 덮을 때까지 쌓은 뒤 물 마시는 컷으로 끊는다.
+  example:
+    situation: 조원에게 '자료 조사 잘 돼 가?'라고 물었더니 음성 메모 9분이 올 때
+    text: 제가 LA에 있었을 때는 말이죠...
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2017
+risk:
+  level: high
+  note: 방송 뉴스 클립과 인물 초상이라 짧은 패러디나 텍스트 개그로 쓰는 게 안전해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 박찬호
+  works:
+  - MBC 뉴스데스크
+  situations:
+  - 수다
+  - 잔소리
+  - 장문
+  - 인터뷰
+  - 야구
+  see:
+  - 정장 입은 남자
+  - 빼곡한 자막
+  - 물 마시는 모습
+  - 2배속
+  topic:
+  - 스포츠
+  - 말투·대사
+  from:
+  - 박찬호
+  find:
+  - 박찬호 말 많은 짤
+  - 제가 LA에 있을때 원본
+  - 귀에서 피나는 인터뷰
+  - 투머치토커 2배속 자막
+  - TMT 뜻 박찬호
+variants:
+- text: 제가 1994년에 LA에 있었을 때⋯.
+  note: 박찬호의 긴 이야기를 흉내 낼 때 붙이는 대표적인 시작 문구
+  src: https://namu.wiki/w/%ED%88%AC%20%EB%A8%B8%EC%B9%98%20%ED%86%A0%EC%BB%A4
+  text_en: Back when I was in LA in 1994...
+  note_en: The signature opening line used to parody Park Chan-ho's endless stories

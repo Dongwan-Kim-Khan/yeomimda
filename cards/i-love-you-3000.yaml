@@ -1,0 +1,133 @@
+id: i-love-you-3000
+name:
+  ko: 3000만큼 사랑해 (I love you 3000)
+  en: I love you 3000
+aliases:
+- I Love You 3000
+- 3000만큼
+- 3000만큼 빡친다
+- '로다주 #loveyou #3000'
+kind: line
+origin:
+  region: global
+  source: '영화 어벤져스: 엔드게임 (2019)'
+  year: 2019
+  who: 모건 스타크 → 토니 스타크(로버트 다우니 주니어)
+  line: 'I love you 3000. (자막: 3000만큼 사랑해)'
+  look: 딸 모건이 아빠 토니에게 하는 잠자리 인사 대사. 밈으로는 '3000만큼 ○○' 문형 자막.
+  verified: web
+  src: https://namu.wiki/w/I%20Love%20You%203000
+  src2: https://www.insight.co.kr/news/224668
+fetch:
+  query:
+  - 3000만큼 사랑해 밈
+  - I love you 3000 meme
+  - 3000만큼 빡친다
+  urls:
+  - url: https://www.youtube.com/watch?v=sNWDSE3xFL0
+    start: null
+    end: null
+    note: 'sNWDSE3xFL0 46초 ''"I Love You 3000" // Tony and Morgan | Avengers: Endgame [Blu-Ray HD]''.'
+  local: null
+meaning: '''3000만큼''으로 마음이나 정도를 크게 말하는 대사'
+explain: '영화 ''어벤져스: 엔드게임''에서 어린 모건이 아빠 토니에게 자기가 아는 가장 큰 수로 사랑을 말한 대사다. 이후 ''3000만큼 고마워''처럼 감정의 크기를 키워 강조할 때 쓴다.'
+meaning_en: A child saying love with the biggest number they know; now used for degree — '3000 times ○○'.
+emotion:
+- 애정
+- 감동
+- 강조
+use_when:
+- 밤새 과제를 도와준 친구에게 고마움을 전할 때
+- 조카가 두 팔을 벌려 삼촌이 좋다고 말해 줄 때
+- 퇴근길에 가족이 붕어빵을 사 들고 들어왔을 때
+- 게임에서 다 이긴 판을 팀원 실수로 날려 속이 끓을 때
+use_when_en:
+- When you thank a friend who helped all night with homework
+- When your little niece spreads her arms to show she likes you
+- When someone comes home with fish-shaped bread for you
+- When a teammate throws a won game and you're fuming
+avoid:
+- 토니 스타크 죽음 장면과 엮어 조롱
+- 영화 장면 그대로 업로드
+avoid_en:
+- Linking it to Tony Stark's death scene to mock it
+- Uploading the film scene as is
+swap:
+  keep:
+  - '''3000만큼 ○○'' 숫자 3000'
+  change:
+  - 뒤에 오는 감정·동사
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 고마운 장면 끝에 '3000만큼'만 먼저 크게 띄우고 뒤에 상황 낱말을 붙인다. 영화 장면은 넣지 않는다.
+  example:
+    situation: 과제 도와준 친구에게
+    text: 3000만큼 고마워
+    situation_en: To a friend who helped with homework
+    text_en: thanks 3000
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면과 음성에 저작권이 있어요. 문구는 자유지만 영화 결말과 이어진 대사라 스포일러에 주의하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 로버트 다우니 주니어
+  - 토니 스타크
+  - 모건 스타크
+  works:
+  - '어벤져스: 엔드게임'
+  - MCU
+  situations:
+  - 강조
+  - 애정
+  - 고마움
+  - 정도 표현
+  - 욕 순화
+  see:
+  - 아빠
+  - 딸
+  - 아이
+  topic:
+  - 영화
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 어벤져스
+  - 마블
+  - MCU
+  find:
+  - 3000만큼 사랑해
+  - 3000만큼 좋아
+  - 정도 강조 표현
+  - 딸의 잠자리 인사
+  - 3000만큼 화났어
+  - 아이언맨 명대사
+  - 사랑 고백 숫자
+variants:
+- text: You'll love it 3000.
+  note: 롤링스톤 평론가 피터 트래버스의 엔드게임 리뷰 문장
+  src: https://namu.wiki/w/I%20Love%20You%203000
+  best: true
+  note_en: Peter Travers' Endgame review, Rolling Stone
+- text: 3000만큼 빡친다 / 3000만큼 보상해
+  note: 욕설 대신 정도를 나타내는 순화 표현
+  src: https://namu.wiki/w/I%20Love%20You%203000
+  text_en: I'm 3000 angry / Compensate me 3000
+  note_en: A softened way to show degree instead of swearing
+- text: Stan We Love You 3000
+  note: 엔드게임 재개봉판 쿠키 뒤 스탠 리 헌정 영상 문구
+  src: https://namu.wiki/w/I%20Love%20You%203000
+  note_en: Stan Lee tribute text, Endgame re-release

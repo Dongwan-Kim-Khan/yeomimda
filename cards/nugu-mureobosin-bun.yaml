@@ -1,0 +1,129 @@
+id: nugu-mureobosin-bun
+name:
+  ko: 누구 물어보신 분?(안물안궁)
+  en: Who asked
+aliases:
+- 안물안궁
+- 누물보
+- ㄴㅁㅂ
+- 안물
+- 안궁
+- Who asked
+- Didn't Ask
+- No one asked
+kind: line
+origin:
+  region: kr
+  source: 커뮤니티 댓글 문구(누물보·안물안궁)
+  year: null
+  who: 커뮤니티
+  line: 누구 물어보신 분?
+  look: ''
+  verified: web
+  src: https://namu.wiki/w/%EB%88%84%EA%B5%AC%20%EB%AC%BC%EC%96%B4%EB%B3%B4%EC%8B%A0%20%EB%B6%84%3F
+fetch:
+  query:
+  - 누물보 안물안궁 유래
+  urls: []
+  local: null
+meaning: 묻지도 않은 말에 대한 무시·핀잔
+explain: 묻지도 않은 말에 '누구 물어보신 분?' 하고 던지는 커뮤니티 댓글 문구(누물보·안물안궁). 묻지 않은 자랑을 늘어놓는 사람에게 핀잔을 줄 때 쓴다.
+meaning_en: '"Who asked?" — brushing off something nobody asked about.'
+emotion:
+- 무시
+- 시큰둥
+use_when:
+- 묻지 않은 자랑에 던지는 한 마디
+- 묻지도 않았는데 여행 다녀온 얘기를 길게 자랑할 때
+- 아무도 안 물어봤는데 학점 자랑을 시작할 때
+- SNS에 묻지도 않은 새 차 자랑이 올라올 때
+use_when_en:
+- A one-liner at an unrequested brag
+- When someone brags at length about a trip nobody asked about
+- When someone starts bragging about their GPA unprompted
+- When an unasked-for new car brag appears on social media
+avoid:
+- 실제 약자·피해자의 말에 던지기
+- 묻지도 않은 자랑이 없는 컷에 쓰기
+- 상대 모욕으로 번지게 쓰기
+avoid_en:
+- Throwing it at what a real vulnerable person or victim says
+- Using it on a shot with no unasked-for bragging
+- Letting it turn into insulting the other person
+swap:
+  keep:
+  - 문구
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 묻지 않은 자랑 컷 직후 박에 얹는다. 무음.
+  example:
+    situation: 친구가 MBTI 설명 시작
+    text: 누구 물어보신 분?
+    situation_en: A friend starts explaining MBTI
+    text_en: Did anyone ask?
+tts:
+  ok: true
+  read: 누구 / **물어보신** / 분?~
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 상대를 모욕하는 말로 들릴 수 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people: []
+  works: []
+  situations:
+  - 댓글
+  - 뜬금없는 글
+  - 애인 자랑
+  - 무관심
+  - 열폭
+  - 커뮤니티 무례
+  - 쓸모없는 글
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  find:
+  - 묻지도 않았는데
+  - 관심 없다는 말
+  - 핀잔주기
+  - 안물안궁
+  - 물어본 사람 없음
+  - 무시하는 댓글
+  - 자기 자랑 받아치기
+  - 쓸데없는 말
+variants:
+- text: 누물보)금태 무한회랑 방금 600층 뚫음
+  note: 디시 게임 갤 글 제목, 아무도 안 물어본 자랑을 스스로 '누물보'로 달고 올림
+  src: https://gall.dcinside.com/mgallery/board/view/?id=starsavior&no=213612
+  best: true
+  text_en: 누물보 (who asked?)) Just cleared floor 600 of the Infinite Corridor
+  note_en: DC Inside game board title; self-tagging an unasked-for brag
+- text: 너한테 안 물어봤다
+  note: '''누구 물어보신 분''을 똑같은 논리로 되받아치는 역관광 표현'
+  src: https://namu.wiki/w/%EB%88%84%EA%B5%AC%20%EB%AC%BC%EC%96%B4%EB%B3%B4%EC%8B%A0%20%EB%B6%84%3F
+  use: false
+- text: I Asked
+  note: Who asked?의 피해자를 감싸 주려고 영어권에서 받아치는 말
+  src: https://namu.wiki/w/%EB%88%84%EA%B5%AC%20%EB%AC%BC%EC%96%B4%EB%B3%B4%EC%8B%A0%20%EB%B6%84%3F
+  use: false
+- text: 안 물어봤다 요다 야 이아이아오
+  note: Old Macdonald had a farm 동요에 맞춰 부르는 패러디(곡 제목만)
+  src: https://namu.wiki/w/%EB%88%84%EA%B5%AC%20%EB%AC%BC%EC%96%B4%EB%B3%B4%EC%8B%A0%20%EB%B6%84%3F
+  use: false
+- text: 누물보) 바어게인 하면 한화 빨의향 o
+  note: 디시 롤 마이너갤 글 제목, 묻지도 않은 의견 앞머리
+  src: https://gall.dcinside.com/mgallery/board/view/?id=riot8989&no=639681
+  text_en: 누물보 (nobody asked, but)) if 'Ba-again' happens, I'm willing to root for Hanwha
+  note_en: DC LoL gallery title; opener for an unasked opinion

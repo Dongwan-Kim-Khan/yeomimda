@@ -1,0 +1,98 @@
+id: andromedaro
+name:
+  ko: 개념은 안드로메다로
+  en: Sent One's Common Sense to Andromeda
+aliases:
+- 안드로메다로 갔다
+- 개념을 안드로메다로
+kind: line
+origin:
+  region: kr
+  source: 2000년대 한국 인터넷 유행어
+  year: 2005
+  who: null
+  line: 개념은 안드로메다로
+  look: (대사 없음)
+  verified: web
+  src: https://namu.wiki/w/%EA%B0%9C%EB%85%90%EC%9D%80%20%EC%95%88%EB%93%9C%EB%A1%9C%EB%A9%94%EB%8B%A4%EB%A1%9C
+  src2: https://www.ggemguide.com/community/talk/223192/
+fetch:
+  query:
+  - 개념은 안드로메다로
+  - 안드로메다로 가다 뜻
+  urls: []
+  local: null
+meaning: 상식이나 예의가 아득히 먼 곳으로 날아가 버렸다고 비꼬는 말
+explain: '''아주 먼 곳'' 하면 떠오르던 안드로메다 은하에 빗대어 개념이 돌아오기 힘들 만큼 멀리 떠났다고 비꼬는 2000년대 인터넷 유행어다. 상식 없는 행동을 꼬집을 때 쓴다.'
+meaning_en: A 2000s Korean internet phrase saying someone's common sense has flown all the way to the Andromeda
+  galaxy.
+emotion:
+- 어이없음
+- 비꼼
+- 추억
+use_when:
+- 친구가 말도 안 되게 눈치 없는 말을 했을 때
+- 공공장소에서 기본 에티켓을 안 지키는 행동을 꼬집을 때
+- 약속을 까맣게 잊은 나를 스스로 놀릴 때
+- 2000년대 감성을 살려 농담을 주고받을 때
+use_when_en:
+- When a friend says something absurdly tactless
+- When calling out someone ignoring basic public etiquette
+- When mocking yourself for completely forgetting plans
+- When joking with nostalgic 2000s Korean internet slang
+avoid:
+- 트렌디한 요즘 말투가 필요한 10대 대상 광고 카피
+- 실제 대인 갈등에서 상대를 원색적으로 깎아내리는 말
+avoid_en:
+- Trendy youth ad copy meant to sound current
+- Harsh personal attacks during real conflicts
+swap:
+  keep:
+  - 개념이 아득히 먼 곳으로 떠났다는 비유
+  change:
+  - 안드로메다로 보낼 대상(개념, 정신줄 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 황당한 발언 직후 우주 배경 효과와 함께 짧은 자막으로 넣으면 옛날 예능 느낌이 난다.
+  example:
+    situation: 친구가 새벽 3시에 단톡방에 전화를 걸었을 때
+    text: 너 개념 안드로메다로 보냈냐
+tts:
+  ok: true
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 예전부터 쓰던 인터넷 관용구라 저작권 문제는 없지만, 지금 쓰면 꽤 올드하게 들릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 무개념
+  - 산으로감
+  - 황당함
+  - 옛유행어
+  see:
+  - 우주 배경
+  - 옛날 자막
+  topic:
+  - 인터넷 문화
+  - 말투·대사
+  - 줄임말·신조어
+  from:
+  - 인터넷 커뮤니티
+  find:
+  - 상식 없어짐 옛날 유행어
+  - 정신줄 안드로메다
+  - 무개념 비꼬는 말
+  - 2005년 유행어

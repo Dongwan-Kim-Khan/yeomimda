@@ -1,0 +1,102 @@
+id: honmono
+name:
+  ko: 혼모노
+  en: Honmono (Cringey Die-Hard Fan)
+aliases:
+- 이 녀석은 혼모노다
+kind: line
+origin:
+  region: global
+  source: 일본어 명사 本物(ほんもの)
+  year: null
+  who: 인터넷 커뮤니티
+  line: 혼모노
+  look: 남의 눈치를 보지 않는 극성 팬을 가리키는 말
+  verified: web
+  src: https://namu.wiki/w/%ED%98%BC%EB%AA%A8%EB%85%B8(%EC%9D%80%EC%96%B4)
+  src2: https://librewiki.net/wiki/%ED%98%BC%EB%AA%A8%EB%85%B8
+fetch:
+  query:
+  - 혼모노
+  - 혼모노 은어
+  urls: []
+  local: null
+meaning: 주변에 민폐를 끼칠 만큼 과몰입한 사람
+explain: 일본어로 진품을 뜻하는 말인데, 한국 인터넷에서는 눈치 없이 공공장소에서 소란을 피우는 극성 오타쿠를 비꼬는 은어로 바뀌었다. 2017년 〈너의 이름은.〉 극장 민폐 후기와 함께 퍼졌다.
+  과몰입이 심한 행동을 지적할 때 쓴다.
+meaning_en: Borrowed from Japanese for 'the real deal,' turned in Korean slang into a jab at socially oblivious
+  fans causing scenes in public.
+emotion:
+- 황당
+- 비꼼
+- 민망
+use_when:
+- 영화관에서 대사를 따라 외우는 관객 목격담을 옮길 때
+- 행사장에서 통역사가 있는데도 어설픈 외국어로 질문한 일을 말할 때
+- 단톡방에서 상대 관심사와 무관하게 덕질 얘기만 이어 갈 때
+- 지나치게 진지한 과몰입 연출을 친구끼리 장난으로 놀릴 때
+use_when_en:
+- Recounting a theatergoer shouting movie lines out loud
+- Describing someone awkwardly bypassing an interpreter at a fan event
+- Teasing a friend who only talks about one niche hobby in the group chat
+- Joking about overly dramatic roleplay among close friends
+avoid:
+- 특정 취미나 팬덤 전체를 싸잡아 깎아내리는 말
+- 외모·위생 비하나 장애와 연결 짓는 표현
+avoid_en:
+- Painting an entire hobby or fandom with one derogatory brush
+- Insulting someone's appearance, hygiene, or linking it to disabilities
+swap:
+  keep:
+  - 진짜라는 뜻의 반어적 뉘앙스
+  change:
+  - 과몰입 대상이나 민폐 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 최근엔 잘 안 쓰여 2017년 무렵 회상 톤으로 쓰면 자연스럽다.
+  example:
+    situation: 단톡방에 새벽 3시마다 만화 명대사 독백만 올리는 친구를 볼 때
+    text: 어이, 이 녀석 혼모노다
+tts:
+  ok: true
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2017-01
+risk:
+  level: low
+  note: 사람을 비하하는 말로 들릴 수 있어 대상이나 맥락을 가려서 써야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 너의 이름은.
+  situations:
+  - 민폐
+  - 과몰입
+  - 덕질
+  - 비꼼
+  see:
+  - 혼모노 글자
+  - 일본어 낫표 자막
+  - 댓글 반응
+  topic:
+  - 일본 밈
+  - 줄임말·신조어
+  - 덕질
+  - 인터넷 문화
+  from:
+  - 일본어
+  - 너의 이름은.
+  find:
+  - 진짜가 나타났다 일본어
+  - 영화관 민폐 오타쿠
+  - 혼모노 반어법
+  - 서브컬처 은어
+  - 너의 이름은 극장

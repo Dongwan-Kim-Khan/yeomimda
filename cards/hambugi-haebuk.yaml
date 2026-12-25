@@ -1,0 +1,150 @@
+id: hambugi-haebuk
+name:
+  ko: 햄부기 라임 주문
+  en: null
+aliases:
+- 햄부기햄북
+- 햄부기햄북 차려오거라
+- 햄부가티
+- 차려오거라
+- 햄부기
+- 햄북어
+- 햄북스딱스
+- 햄부기온앤온
+- 불다기불닭
+kind: line
+origin:
+  region: kr
+  source: 2024 중반 온라인 커뮤니티에서 시작된 표현 '햄부기'
+  note: '''친구가 햄버거를 계속 햄부기라고 불러서 어느새 나까지 햄부기라고 말하게 됐다''는 경험담이 공감을 얻어 확산.'
+  year: 2025
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/22
+  src2: https://yoarc.tistory.com/725
+fetch:
+  query:
+  - 햄부기 라임 주문
+  urls:
+  - url: https://www.youtube.com/watch?v=fG0tH6DXGYQ
+    start: '0:02.0'
+    end: '0:21.0'
+    note: '''햄부기햄북…'' 주문 영상의 한국어 더빙판(21초, 2025-01-16). 원본 X 글·영상은 문서에도 나오지 않아, 유튜브에서 가장 일찍·크게 퍼진 영상을 후보로 고름.'
+  - url: https://www.youtube.com/watch?v=fvYuKN52CVw
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: '''햄버거''를 ''햄부기''라 부르며 라임으로 주문하는 말장난'
+explain: 친구가 자꾸 햄부기라고 해서 나까지 옮았다는 2024년의 커뮤니티 경험담이 퍼지며 유행했다. 별 뜻 없이 발음이 귀여운 게 전부이고 '햄부기햄북 … 차려오거라' 같은 긴 주문으로 자랐다.
+  먹을 것을 유치하게 조를 때 쓴다.
+meaning_en: 'Wordplay that started by twisting ''hamburger'' into ''hambugi'' and grew into a rhyming order line:
+  ''Hambugi hambuk… bring it to me!'''
+emotion:
+- 말장난
+- 라임
+use_when:
+- 친구에게 햄버거 사 오라고 거들먹거릴 때
+- 치즈버거를 치즈부기라 불러 놓고 혼자 웃을 때
+- 진지한 단톡방 분위기를 일부러 유치하게 깰 때
+- 야식으로 햄버거가 당긴다고 온 집에 알릴 때
+use_when_en:
+- When you grandly order your friend to fetch a burger
+- When you call a cheeseburger a cheese-boogie and laugh
+- When you break a serious chat with something childish
+- When you announce to the house you're craving a burger
+avoid:
+- 진짜 주문 실수를 비꼬는 용도
+- 말장난 맛 없이 평범한 햄버거 이야기로 쓰기
+avoid_en:
+- Using it to be sarcastic about a real order mistake
+- Using it as a plain hamburger story with no wordplay
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 빈 접시 앞에서 왕처럼 앉은 컷에 '햄부기 차려오거라'를 띄우고 바로 햄버거가 놓이는 컷을 붙인다.
+  example:
+    situation: 점심 메뉴 고를 때
+    text: 햄부기햄북 햄북어 햄북스딱스
+    situation_en: Choosing a lunch menu
+    text_en: 햄부기햄북 햄북어 햄북스딱스 (rhyming 'hamburger' order)
+tts:
+  ok: true
+  read: '**햄부기** / 햄북~ / 차려오거라~'
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2024-6
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 정해인
+  works:
+  - 여성시대
+  - 트위터
+  situations:
+  - 햄버거
+  - 말장난
+  - 귀여운 발음
+  - 라임
+  - 친구 메신저
+  - 분위기 풀기
+  - 주문
+  - 음식
+  - 귀여움
+  - 사극톤
+  - 친구
+  see:
+  - 햄버거
+  topic:
+  - 음식
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 여성시대
+  find:
+  - 햄버거 귀여운 말
+  - 차려오거라 라임
+  - 햄부기 주문
+  - 햄버거 말장난
+  - 햄북 차려오라
+  - 라임 맞추는 주문
+  - 햄버거 먹고 싶을 때
+  - 귀여운 음식 말투
+variants:
+- text: 중앙대는 햄부기 안줘?
+  note: 디시 갤러리 글 제목 — 다른 학교가 햄버거를 돌렸다는 말에
+  src: https://gall.dcinside.com/mgallery/board/view/?id=democraticpolitics&no=866691
+  best: true
+  text_en: Doesn't Chung-Ang Univ. give out 햄부기 (burgers)?
+  note_en: DC gallery title, after another school handed out burgers
+- text: 햄북스딱스 / 함부르크햄부가우가 / 햄부가티햄부기온앤온
+  note: 블로그가 소개한 화려해진 변형들
+  src: https://yoarc.tistory.com/725
+  use: false
+- text: 불다기불닭 / 불닭스딱스
+  note: 같은 틀로 불닭을 부른 변형(블로그 서술)
+  src: https://yoarc.tistory.com/725
+  use: false
+- text: 1등되면 반드시 햄부기를 뿌릴테야
+  note: 디시 아이온2 갤러리 '이번주 로또 샀어' 글 본문 — 햄버거를 햄부기로 부름
+  src: https://gall.dcinside.com/mgallery/board/view/?id=aion2&no=3207450
+  text_en: If I win first prize, I'll definitely hand out 햄부기 (burgers)
+  note_en: DC Aion 2 gallery lottery post; calls hamburgers 'hambugi'
+- text: 햄부기 2개먹었는데 양이 애매하게 참
+  note: 디시 갤러리 '뱃속에 ㄹㅇ 자짤처럼 커비가 사나봄' 글 본문
+  src: https://gall.dcinside.com/board/view/?id=yjrs&no=5020149
+  text_en: Ate 2 햄부기 (burgers) but I'm only sort of full
+  note_en: Body of a DC gallery post ('a Kirby must live in my belly')

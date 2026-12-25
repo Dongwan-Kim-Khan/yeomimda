@@ -1,0 +1,109 @@
+id: dr-livesey-walk
+name:
+  ko: 닥터 리브시 걷기
+  en: Dr. Livesey Walk
+aliases:
+- 닥터 리브시 워킹
+- Dr. Livesey Walk
+- 리브시 워킹
+kind: scene
+origin:
+  region: global
+  source: 소련 애니메이션 〈보물섬〉
+  year: 1986
+  who: 닥터 리브시
+  line: null
+  look: 활짝 웃는 닥터 리브시가 양팔을 크게 흔들며 동료 둘과 함께 당당하게 걸어오는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%B3%B4%EB%AC%BC%EC%84%AC(1988%EB%85%84%20%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98)
+  src2: https://knowyourmeme.com/memes/dr-livesey-walk
+fetch:
+  query:
+  - Dr Livesey Walk Treasure Island
+  - 닥터 리브시 워킹
+  urls:
+  - url: https://www.youtube.com/watch?v=qprzqCCYjfs
+    start: '0:31.9'
+    end: '0:37.8'
+    note: 닥터 리브시가 활짝 웃으며 짐·트릴로니와 선술집 안을 당당하게 걸어 들어가는 원작 장면
+  local: null
+meaning: 엄청난 자신감과 여유로 위풍당당하게 등장하는 모습
+explain: 소련 애니메이션 〈보물섬〉(1부 1986년, 2부 1988년)에서 닥터 리브시가 활짝 웃으며 일행과 선술집 안을 걸어가는 장면이다. 2022년 여름 틱톡에서 퐁크 음악을 붙인 편집 영상으로
+  퍼졌다. 어떤 상황에서도 당당하게 걸어가는 모습을 빗댈 때 쓴다.
+meaning_en: A meme edit from the Soviet animated Treasure Island showing Dr. Livesey striding cheerfully with unshakeable
+  confidence, used for bold entrances.
+emotion:
+- 당당함
+- 자신감
+- 웃김
+use_when:
+- 시험 망친 걸 알면서도 해맑게 교문을 걸어 나올 때
+- 조별 과제 발표를 무사히 마치고 자리로 돌아올 때
+- 헬스장에서 첫날 등록만 하고 뿌듯하게 걸어 나올 때
+- 월급날 친구들과 점심 먹으러 나서는 발걸음을 꾸밀 때
+use_when_en:
+- When leaving school smiling cheerfully even though you bombed the exam
+- When walking back to your seat after surviving a group presentation
+- When strutting out of the gym feeling accomplished after only signing up
+- When dramatizing a payday lunch walk with coworkers
+avoid:
+- 원본 애니메이션 장면과 유행 퐁크 음원을 상업 광고에 그대로 쓰기
+- 위험하거나 무례한 행동을 멋있게 포장하는 영상
+avoid_en:
+- Using the original cartoon clip and phonk track directly in commercial ads
+- Glamorizing reckless or rude behavior as cool
+swap:
+  keep:
+  - 크게 웃으며 팔을 흔드는 보폭
+  - 세 사람이 나란히 전진하는 구도
+  change:
+  - 등장 이유나 머리 위에 붙이는 상황 라벨
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 세 인물 위에 각각 짧은 상황 라벨을 얹고, 음악은 저작권 없는 강한 비트로 바꾸면 편하다.
+  example:
+    situation: 금요일 6시 정각에 퇴근 찍고 문을 나설 때
+    text: '나: 정시 퇴근 / 동료들: 야근'
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2022-08
+risk:
+  level: high
+  note: 애니메이션 장면과 합성에 쓰이는 퐁크 음원 모두 저작권이 따로 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 닥터 리브시
+  works:
+  - 보물섬
+  situations:
+  - 등장
+  - 자신감
+  - 퇴근
+  - 하교
+  see:
+  - 걷는 모습
+  - 세 사람
+  - 미소
+  - 애니메이션
+  topic:
+  - 영어권 밈
+  - 애니·만화
+  - 캐릭터
+  from:
+  - 보물섬
+  - 틱톡
+  find:
+  - 웃으면서 당당하게 걷는 애니 캐릭터
+  - 세 명이 나란히 걸어오는 밈
+  - 소련 애니 보물섬 걷기 짤
+  - 폰크 음악에 맞춰 걷는 남자

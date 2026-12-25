@@ -1,0 +1,102 @@
+id: neuron-activation
+name:
+  ko: Neuron activation
+  en: Neuron Activation (Monkey Sees Action)
+aliases:
+- 뉴런 활성화
+- Monkey sees action
+- 원숭이 뉴런 짤
+kind: image
+origin:
+  region: global
+  source: 거울 뉴런 과학 도표 (2019년 FunnyJunk 축약판)
+  year: 2019
+  who: (출처 미상 과학 도표)
+  line: Neuron activation
+  look: 바나나를 보는 원숭이와 뉴런이 켜지는 뇌 그림이 나란히 놓인 두 칸 도표
+  verified: web
+  src: https://knowyourmeme.com/memes/neuron-activation
+  src2: https://www.meme.com/memes/neuron-activation
+fetch:
+  query:
+  - Neuron activation
+  - Monkey sees action
+  urls: []
+  local: null
+meaning: 단순한 자극 하나에 본능적으로 눈이 번쩍 뜨이는 반응
+explain: 원숭이가 바나나 먹는 다른 원숭이를 볼 때 거울 뉴런이 켜지는 과학 도표에서 나왔다. 2016년 블로그에 실린 도표가 2019년 12월 FunnyJunk에 두 칸 그림으로 줄었고, 2020년
+  2월 인스타그램·트위터에서 합성 짤로 퍼졌다. 좋아하는 것 하나만 보고 눈이 번쩍 뜨일 때 쓴다.
+meaning_en: A simplified mirror-neuron diagram of a monkey spotting a banana, used when something instantly triggers
+  focus.
+emotion:
+- 본능
+- 집중
+- 흥미
+- 웃김
+use_when:
+- 졸다가도 단톡방에 '공짜 밥' 세 글자가 올라오자마자 정신이 들 때
+- 쇼핑몰 스크롤을 내리다 '70% 할인' 배너가 눈에 확 들어올 때
+- 무심코 보던 게임 패치 노트에 내 주력 캐릭터 상향 소식이 뜰 때
+- 다이어트 중인데 옆자리에서 고기 굽는 냄새가 스칠 때
+use_when_en:
+- When you wake up instantly the moment someone types 'free food' in the chat
+- When a '70% off' banner stops your mindless scrolling cold
+- When you spot a buff for your main character halfway down the patch notes
+- When the smell of grilled meat drifts over right as you start a diet
+avoid:
+- 의학·뇌과학을 실제 근거로 설명해야 하는 교육 자료
+avoid_en:
+- Educational material presenting the meme as literal neuroscience evidence
+swap:
+  keep:
+  - 바나나를 노려보는 단순한 원숭이 + 켜지는 뇌 도표
+  change:
+  - 원숭이의 시선을 끄는 자극 이미지
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 자극이 되는 단어나 이미지를 1초 먼저 띄우고 도표를 붙이면 박자가 좋다.
+  example:
+    situation: 무기력하게 강의 듣다 교수가 '이거 시험에 나온다' 했을 때
+    text: Neuron activation
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2020-02
+risk:
+  level: mid
+  note: 원본 과학 도표의 정확한 출처가 확인되지 않아 상업적 디자인에 그대로 넣는 건 조심하는 게 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 집중
+  - 본능
+  - 유혹
+  - 관심
+  see:
+  - 원숭이
+  - 바나나
+  - 뇌 도표
+  topic:
+  - 영어권 밈
+  - 표정 짤
+  - 동물
+  - 인터넷 문화
+  from:
+  - FunnyJunk
+  find:
+  - 원숭이 뇌 반응 짤
+  - 바나나 보는 원숭이 밈
+  - 뉴런 액티베이션
+  - 거울 뉴런 짤
+  - 본능 반응 원숭이

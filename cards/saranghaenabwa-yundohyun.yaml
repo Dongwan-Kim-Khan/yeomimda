@@ -1,0 +1,139 @@
+id: saranghaenabwa-yundohyun
+name:
+  ko: 사랑했나봐 (곰돌이 푸 강남스타일)
+  en: Saranghaetnabwa Pooh Gangnam Style
+aliases:
+- 곰돌이 푸 강남스타일
+- 푸 강남스타일 밈
+- 푸 사랑했나봐
+- 사랑했나봐 챌린지
+- 사랑했나봐 강남스타일
+kind: sound
+origin:
+  region: kr
+  source: 윤도현 '사랑했나봐' (2005) + 곰돌이 푸 강남스타일 합성 영상
+  year: 2005
+  who: 윤도현
+  line: null
+  look: 애절한 발라드에 곰돌이 푸가 강남스타일 춤을 추는 영상을 합성
+  verified: checked
+  src: https://namu.wiki/w/%EC%82%AC%EB%9E%91%ED%96%88%EB%82%98%EB%B4%90%28%EC%9C%A4%EB%8F%84%ED%98%84%29
+fetch:
+  query:
+  - 사랑했나봐 곰돌이 푸 강남스타일
+  - 사랑했나봐 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=zh6U6lZW0cI
+    start: '0:00.0'
+    end: '0:16.0'
+    note: '''사랑했나봐 곰돌이푸 (고화질)''. 곰돌이 푸(빨간 상의) 3D가 푸른 회색 바닥에서 강남스타일식 춤을 추고, 노래 가사 자막이 화면에 한 줄씩 뜸(0초 푸 등장, 1.5초부터
+      자막 시작).'
+  local: null
+meaning: 애절한 노래와 엉뚱한 춤을 겹치는 밈
+explain: 윤도현의 2005년 발라드 '사랑했나봐'에 곰돌이 푸가 '강남스타일' 춤을 추는 영상을 합친 것이다. '○○했나봐'로 말을 바꾸기도 하며, 슬픈 일을 우스꽝스럽게 부풀릴 때 쓴다.
+meaning_en: A sad ballad paired with a silly dance to exaggerate sorrow
+emotion:
+- 애절
+- 웃김
+- 반전
+use_when:
+- 응원하던 팀이 마지막 회에 역전패했을 때
+- 아이스크림을 사 오자마자 바닥에 떨어뜨렸을 때
+- 짝사랑 상대의 프로필 사진이 커플 사진으로 바뀌었을 때
+- 쿠폰 유효기간이 어제까지였던 걸 알았을 때
+use_when_en:
+- When your team blows it in the last inning
+- When you drop your ice cream right after buying it
+- When your crush's profile turns into a couple photo
+- When the coupon expired yesterday
+avoid:
+- 진짜 이별·슬픔을 겪는 사람 앞에 쓰기
+- 음악 저작권을 확인하지 않고 공모전·광고에 쓰기
+- 가사를 자막으로 옮겨 적기(가사 저작권)
+avoid_en:
+- Using it in front of someone going through a real breakup or grief
+- Contest entries or paid ads (it's a commercial track)
+- Copying the lyrics into captions (lyrics copyright)
+swap:
+  keep:
+  - 애절한 노래와 병맛 춤의 대비
+  change:
+  - 춤추는 대상
+  - 가사 패러디
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 진지한 컷에서 소리를 먼저 깔고 엉뚱한 춤 컷을 한 박 뒤에 붙인다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2024-05
+risk:
+  level: high
+  note: 노래 원곡에 저작권이 있고, 유튜브 자동 저작권 검사에 걸릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 윤도현
+  - 전해성(작사)
+  - 곰돌이 푸
+  works:
+  - 사랑했나봐(2005, 정규 2집 Difference)
+  - 짱구는 못말려 국내판 삽입곡
+  - 강남스타일
+  situations:
+  - 이별
+  - 실연
+  - 푸 춤
+  - 챌린지
+  - 허탈
+  - 웃픈 장면
+  - 2000년대 감성
+  see:
+  - 곰돌이 푸
+  - 곰
+  - 춤
+  - 캐릭터
+  topic:
+  - 노래
+  - 춤
+  - 캐릭터
+  from:
+  - 곰돌이 푸
+  - 강남스타일
+  find:
+  - 곰이 춤추는 영상
+  - 슬픈 노래 웃긴 춤
+  - 발라드에 춤
+  - 푸 말춤
+  - 애절한 노래 패러디
+  - 곰돌이 합성
+  - 노래와 춤 반전
+variants:
+- text: 소련했나봐 이길 수 없나봐
+  note: 오망/Orange Mango 2024-07-17 영상 제목(히틀러 소재 합성)
+  src: https://namu.wiki/w/%EC%82%AC%EB%9E%91%ED%96%88%EB%82%98%EB%B4%90%28%EC%9C%A4%EB%8F%84%ED%98%84%29
+  text_en: Guess I was the Soviets, guess I can't win
+  note_en: Orange Mango video title (Hitler-themed edit)
+- text: 사퇴했나봐
+  note: 아크사인 2024-07-22 영상 제목(바이든 소재)
+  src: https://namu.wiki/w/%EC%82%AC%EB%9E%91%ED%96%88%EB%82%98%EB%B4%90%28%EC%9C%A4%EB%8F%84%ED%98%84%29
+  text_en: 사퇴했나봐 (I guess he stepped down)
+  note_en: ArkSign video title, 2024-07-22 (about Biden)
+- text: 쌀먹했나봐
+  note: CoD 2024-10-17 영상 제목(신창섭 소재)
+  src: https://namu.wiki/w/%EC%82%AC%EB%9E%91%ED%96%88%EB%82%98%EB%B4%90%28%EC%9C%A4%EB%8F%84%ED%98%84%29
+  best: true
+  text_en: 쌀먹했나봐 (I guess I farmed game items for cash)
+  note_en: Title of a 2024-10-17 video (Shin Chang-seop theme)
+- text: 남해마늘축제 밴드 공연 중 관객이 일어나 강남스타일 춤을 추는 영상
+  note: 따로 유명한 원본 영상
+  src: https://namu.wiki/w/%EC%82%AC%EB%9E%91%ED%96%88%EB%82%98%EB%B4%90%28%EC%9C%A4%EB%8F%84%ED%98%84%29
+  use: false

@@ -1,0 +1,136 @@
+id: isbun-baeusin-bun
+name:
+  ko: 이분 배우신 분
+  en: This person is educated (sarcasm)
+aliases:
+- 이분 최소
+- 이분 최소 xxx
+- 이분 최대 xxx
+kind: line
+origin:
+  region: kr
+  source: 인터넷 유행어 (해외축구 갤러리·야갤에서 확산, 무한도전 식객 특집 박명수가 시전)
+  year: 2014
+  who: null
+  line: 이분 배우신 분
+  look: '''이분 최소/최대 ~'' 꼴로 변형되며 칭찬인 척 비꼬는 문장'
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%B4%EB%B6%84%20%EB%B0%B0%EC%9A%B0%EC%8B%A0%20%EB%B6%84
+fetch:
+  query:
+  - 이분 배우신 분
+  - 이분 최소 하버드
+  urls: []
+  local: null
+meaning: 상대를 띄워 주는 척하며 칭찬하거나 비꼬는 말
+explain: 2014년 무렵부터 디시인사이드 등에서 퍼진 유행어다. 지금은 '이분 최소 하버드생'처럼 '최소'나 '최대'를 넣어 쓴다. 앞에 붙는 말에 따라 진짜 칭찬도 비아냥도 되며, 남다른 솜씨나
+  행동을 평할 때 쓴다.
+meaning_en: '''This one is well-educated'': praise or sarcasm about someone''s unusual skill, depending on context.'
+emotion:
+- 비꼼
+- 감탄
+use_when:
+- 친구가 뷔페에서 비싼 것만 골라 접시를 채울 때
+- 댓글 하나에 논문 같은 근거를 줄줄이 단 사람을 봤을 때
+- 동기가 병뚜껑을 숟가락으로 한 번에 딸 때
+- 후임이 지각 사유를 그럴듯한 보고서처럼 설명할 때
+use_when_en:
+- When a friend fills the plate with only pricey buffet items
+- When a comment cites sources like a thesis
+- When a classmate pops a bottle cap with a spoon in one go
+- When a junior explains being late like a formal report
+avoid:
+- 진짜 칭찬이 필요한 장면에 쓰면 비꼼으로 오해됨
+- 실존 인물을 직접 비꼬기
+- '''이분 ○○'' 구조를 풀어 길게 쓰기'
+avoid_en:
+- 'Scenes needing real praise: it will be mistaken for sarcasm'
+- Being sarcastic directly at a real person
+- Stretching the 'this one is ○○' structure into a long sentence
+swap:
+  keep:
+  - '''이분 ○○'' 구조'
+  change:
+  - 수식어
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 소개하는 컷에 한 줄로 올린다.
+  example:
+    situation: 엑셀 단축키 쓰는 조원
+    text: 이분 배우신 분
+    situation_en: A teammate who uses Excel shortcuts
+    text_en: 이분 배우신 분 (this one's educated)
+tts:
+  ok: true
+  read: 이분 / **배우신** / 분~
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 실존 인물을 비꼴 때는 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박명수(무한도전 식객 특집에서 시전)
+  works:
+  - 무한도전 식객 특집
+  - 해외축구 갤러리
+  - 야구 갤러리(야갤)
+  - 해외야구 갤러리(해야갤)
+  situations:
+  - 비아냥
+  - 칭찬
+  - 학벌 드립
+  - 추측 드립
+  - 정체 추정
+  - 높이는 척 깎기
+  topic:
+  - 줄임말·신조어
+  - 예능
+  - 축구
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 칭찬인 척 비꼼
+  - 이분 최소
+  - 배우신 분
+  - 비아냥 칭찬
+  - 높이는 척 깎아내림
+  - 변형 유행어
+  - 박명수 유행어
+variants:
+- text: 이분 제대로 배우신 분
+  note: 초기 변형
+  src: https://namu.wiki/w/%EC%9D%B4%EB%B6%84%20%EB%B0%B0%EC%9A%B0%EC%8B%A0%20%EB%B6%84
+  use: false
+- text: 이분 우스우신 분
+  note: 초기 변형
+  src: https://namu.wiki/w/%EC%9D%B4%EB%B6%84%20%EB%B0%B0%EC%9A%B0%EC%8B%A0%20%EB%B6%84
+  use: false
+- text: 크게 될 거라 믿었던 분
+  note: 초기 변형
+  src: https://namu.wiki/w/%EC%9D%B4%EB%B6%84%20%EB%B0%B0%EC%9A%B0%EC%8B%A0%20%EB%B6%84
+  use: false
+- text: 이분 최소 하버드생 / 이분 최소 삼성전자 연구원
+  note: 긍정 단어를 붙이면 칭찬이나 비아냥 모두 가능
+  src: https://namu.wiki/w/%EC%9D%B4%EB%B6%84%20%EB%B0%B0%EC%9A%B0%EC%8B%A0%20%EB%B6%84
+  text_en: This one's at least a Harvard student / at least a Samsung Electronics researcher
+  note_en: Can be praise or sarcasm
+- text: 이분 오늘만 사시는분
+  note: 높으신 분을 비판한 게시자에게 쓰는 표현
+  src: https://namu.wiki/w/%EC%9D%B4%EB%B6%84%20%EB%B0%B0%EC%9A%B0%EC%8B%A0%20%EB%B6%84
+  use: false
+- text: 이분 배우(맞으)신 분
+  note: 직업이 배우인 사람에게
+  src: https://namu.wiki/w/%EC%9D%B4%EB%B6%84%20%EB%B0%B0%EC%9A%B0%EC%8B%A0%20%EB%B6%84
+  best: true
+  text_en: 이분 배우(맞으)신 분 (This person is an actor, right? — pun on 'educated')
+  note_en: Said to someone whose job is acting

@@ -1,0 +1,114 @@
+id: kkilkkippappa
+name:
+  ko: 낄끼빠빠
+  en: Read the room ("join when you should, leave when you should")
+aliases:
+- 낄빠
+- 낄 때 끼고 빠질 때 빠져라
+- read the room
+kind: line
+origin:
+  region: kr
+  source: 인터넷 신조어(처음 쓴 사람은 알려지지 않음)
+  year: 2015
+  who: null
+  line: 낄 때 끼고 빠질 때 빠져라
+  look: 글자 한 줄. 분위기 파악 못 하는 장면 위에 "낄끼빠빠" 자막.
+  verified: web
+  src: https://namu.wiki/w/%EB%82%84%EB%81%BC%EB%B9%A0%EB%B9%A0
+  src2: https://slangdunk.com/ko/w/ko/%EB%82%84%EB%81%BC%EB%B9%A0%EB%B9%A0
+fetch:
+  query:
+  - 낄끼빠빠 뜻
+  - 낄끼빠빠 유래
+  urls: []
+  local: null
+meaning: 상황과 분위기를 살펴 나설 때와 물러날 때를 가리라는 말
+explain: '''낄 때 끼고 빠질 때 빠져라''의 줄임말로, 상황과 분위기를 살펴 나설 때와 물러날 때를 가리라는 뜻. 2015년경 인터넷에서 쓰이기 시작했다.'
+meaning_en: Know when to jump in and when to step back
+emotion:
+- 핀잔
+- 눈치
+- 웃김
+use_when:
+- 분위기 파악 못 하는 상황 자막
+- 팀플·단톡방에서 끼어들 때와 빠질 때 이야기
+- '"눈치껏" 한 줄 교훈'
+use_when_en:
+- Captions about not reading the room
+- When to jump in or stay out in group projects or chats
+- 'One-line lesson: ''use your sense'''
+avoid:
+- 남에게 직접 쓰면 "눈치 없다"는 핀잔이 된다 → 자기 다짐이나 친한 사이 농담으로
+avoid_en:
+- Said to others it means 'you're clueless' — use on yourself or close friends
+swap:
+  keep:
+  - '"낄 때 끼고 빠질 때 빠져라"의 줄임 형태'
+  change:
+  - 상황(회식·단톡방·팀플)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: null
+  example:
+    situation: 대화 중인 두 사람 사이에 발표 자료 얘기 꺼낸 나
+    text: 낄끼빠빠
+    situation_en: Me bringing up slides between two people talking
+    text_en: 낄끼빠빠 (read the room)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 눈치
+  - 분위기
+  - 팀플
+  - 단톡방
+  - 회식
+  topic:
+  - 줄임말·신조어
+  - 친구
+  - 말투·대사
+  find:
+  - 분위기 파악
+  - 눈치 없는 사람
+  - 낄 때 끼고 빠질 때 빠지기
+  - 눈치 챙겨
+  - 끼어들지 말라는 말
+  - 분위기 못 읽을 때
+  - 나서지 말라
+  - 눈치 게임
+variants:
+- text: 칠공아 낄끼빠빠하자
+  note: '디시 TV조선 갤 글 제목: 끼어든 사람에게 빠지라고'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=tvchosun2&no=354162
+  best: true
+  text_en: 칠공, let's do 낄끼빠빠 (know when to stay out)
+  note_en: DC TV Chosun gallery title; telling someone to step out
+- text: 둘이 진지하게 얘기 중이잖아. 낄끼빠빠 좀 하자.
+  note: 슬랭덩크 예문
+  src: https://slangdunk.com/ko/w/ko/%EB%82%84%EB%81%BC%EB%B9%A0%EB%B9%A0
+  text_en: Those two are talking seriously. Let's 낄끼빠빠 (know when to stay out).
+  note_en: Slang Dunk example sentence
+- text: 칸덴 뽀글머리 아저씨 낄끼빠빠하세요
+  note: '디시 갤 글 제목: 방송에 끼어든 출연자에게'
+  src: https://gall.dcinside.com/mini/board/view/?id=korchika&no=1775343
+  text_en: Curly-haired guy from Kanden, please 낄끼빠빠 (know when to join in and when to back off)
+  note_en: DC Inside board title; aimed at a guest who butted in

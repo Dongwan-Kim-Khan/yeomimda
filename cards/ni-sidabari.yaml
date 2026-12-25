@@ -1,0 +1,117 @@
+id: ni-sidabari
+name:
+  ko: 내는 니 시다바리가?
+  en: What am I, your lackey? (Friend)
+aliases:
+- 내가 니 시다바리가
+- 친구 동수 시다바리
+- 장동건 내는 뭔데
+- 친구 내는 뭔데
+kind: scene
+origin:
+  region: kr
+  source: 친구 (영화)
+  year: 2001
+  who: 동수(장동건 분)
+  line: 내는 뭔데? 내는 니 시다바리가?
+  look: 좁은 방 안에서 검은 옷의 남자가 파란 점퍼를 입은 친구를 올려다보며 따지는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%B9%9C%EA%B5%AC(%EC%98%81%ED%99%94)
+  src2: https://dvdprime.com/g2/bbs/board.php?bo_table=movie&wr_id=1499306
+fetch:
+  query:
+  - 친구 내는 니 시다바리가 동수
+  urls:
+  - url: https://www.youtube.com/watch?v=PjXoRhVAzP0
+    start: '11:21.4'
+    end: '11:25.0'
+    note: 동수가 준석에게 '내는 뭔데? 내는 니 시다바리가?'라고 따지는 장면
+  local: null
+meaning: 대등한 대접을 요구하는 서운한 항의
+explain: 영화 〈친구〉에서 고교 시절 동수(장동건)가 준석(유오성)에게 따진 말. 준석이 진숙을 상택에게 소개해 준 일에 불만을 품은 동수가 '내는 뭔데? 내는 니 시다바리가?'라고 묻고 준석은
+  '죽고 싶나?'로 받는다. 나만 부하처럼 대하는 것 같아 서운할 때 쓴다.
+meaning_en: A hurt protest from someone who feels treated like a subordinate instead of an equal friend.
+emotion:
+- 서운함
+- 항의
+- 자존심
+use_when:
+- 조별과제에서 내 의견만 매번 묻히는 것 같을 때
+- 친구들이 다 같이 만나자면서 나만 늦게 알려 줬을 때
+- 선배가 동기만 챙기고 나한테는 심부름만 시킬 때
+- 룸메이트가 청소는 다 내 몫으로 넘길 때
+use_when_en:
+- When your opinion keeps getting ignored in a group project
+- When friends planned a meetup and told you last
+- When a senior looks after your classmate but only sends you on errands
+- When your roommate leaves all the cleaning to you
+avoid:
+- 실제 학교폭력·조직폭력 피해 이야기
+- 진짜 갈등을 푸는 진지한 대화
+- 광고·공모전에 영화 장면 그대로 쓰기
+avoid_en:
+- Stories of real school violence or gang victims
+- Serious conversations meant to resolve a real conflict
+- Using the movie clip as-is in ads or contests
+swap:
+  keep:
+  - 경상도 사투리 말끝
+  change:
+  - 서운하게 만든 사람
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 3~4초, 원래 소리 그대로. 앞에 서운해지는 상황을 1초 보여 준다.
+  example:
+    situation: 조별과제에서 내 의견만 계속 묻힐 때
+    text: 내는 뭔데? 내는 니 시다바리가?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 장동건
+  - 유오성
+  works:
+  - 친구
+  situations:
+  - 서운함
+  - 항의
+  - 차별
+  - 자존심
+  see:
+  - 검은 옷
+  - 파란 점퍼
+  - 좁은 방
+  - 남학생
+  - 경상도
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 친구
+  find:
+  - 장동건 따지는 장면
+  - 경상도 사투리 영화 대사
+  - 친구 영화 시다바리
+  - 동수 준석 장면
+  - 나만 홀대받을 때 밈
+variants:
+- text: 내가 니 똘마닌감?
+  note: 2001년 경인방송 개그드라마가 〈친구〉를 충청도 사투리로 바꿔 만들며 쓴 말
+  src: https://namu.wiki/w/%EC%B9%9C%EA%B5%AC(%EC%98%81%ED%99%94)
+  text_en: Am I your underling?
+  note_en: A 2001 comedy drama on a Korean broadcaster redid Friend in a Chungcheong dialect and used this version.

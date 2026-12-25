@@ -1,0 +1,100 @@
+id: yeolpok
+name:
+  ko: 열폭
+  en: Inferiority Complex Explosion
+aliases:
+- 열등감 폭발
+- 열폭하다
+kind: line
+origin:
+  region: kr
+  source: 2006~2007년 무렵 국내 인터넷 커뮤니티 줄임말
+  year: 2006
+  who: null
+  line: 열폭
+  look: 남을 깎아내리는 댓글이나 반응에 달리는 짧은 꼬리표
+  verified: web
+  src: https://namu.wiki/w/%EC%97%B4%ED%8F%AD
+  src2: https://www.nhis.or.kr/static/alim/paper/oldpaper/202209/sub/12.html
+fetch:
+  query:
+  - 열폭 뜻
+  - 열폭하다 뜻
+  urls: []
+  local: null
+meaning: 남을 질투해 열등감이 터져 나오는 모습을 뜻하는 줄임말
+explain: 열등감 폭발을 줄인 말로, 남의 장점이나 성공을 시기하며 과하게 깎아내리는 태도를 가리킨다. 2006~2007년 무렵 커뮤니티에서 쓰이기 시작했고, 열받아 폭발하는 뜻으로 잘못 쓰는 경우가
+  많다. 근거 없이 남을 질투하거나 찌질하게 반응하는 상대를 비꼬아 말할 때 쓴다.
+meaning_en: Short for 'inferiority complex explosion,' describing someone lashing out or nitpicking out of jealousy
+  rather than simple anger.
+emotion:
+- 질투
+- 비꼼
+- 분노
+use_when:
+- 잘된 친구 소식에 괜히 단점만 찾아내며 시비 거는 장면을 꼬집을 때
+- 게임에서 진 사람이 실력 대신 상대 장비를 탓하며 발끈할 때
+- 칭찬받는 사람 앞에서 굳이 예전 실수를 꺼내는 태도를 지적할 때
+- 단순히 화난 건데 열폭이란 말을 잘못 썼을 때 뜻을 짚어 줄 때
+use_when_en:
+- Calling out someone who immediately nitpicks a friend's good news
+- When a sore loser blames your gear instead of their skill
+- Pointing out someone dragging up old mistakes when another person gets praised
+- Correcting someone who misuses the slang to mean simple anger
+avoid:
+- 단순히 억울해서 화난 피해자에게 조롱조로 붙이는 말
+- 정당한 비판이나 의견 차이를 질투로 몰아가는 댓글
+avoid_en:
+- Mocking someone who is rightfully angry about unfair treatment
+- Dismissing fair criticism or disagreement as mere jealousy
+swap:
+  keep:
+  - 분노가 아니라 질투와 열등감이 바탕이라는 뜻
+  change:
+  - 질투의 대상이나 반응
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 뜻을 잘못 알기 쉬운 말이라 '열받아 폭발 X / 열등감 폭발 O' 보조 자막을 얹으면 친절하다.
+  example:
+    situation: 친구가 장학금 받았다니까 원래 쉬운 과라며 깎아내릴 때
+    text: 아니, 거기서 왜 열폭해
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 상대를 깎아내리는 말이라 실제 사람에게 직접 쓰면 다툼이나 모욕 논란이 생길 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 질투
+  - 열등감
+  - 댓글 싸움
+  - 비방
+  see:
+  - 댓글
+  - 글자
+  - 비방 문구
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 비교·대결
+  - 친구
+  from:
+  - 한국 인터넷 커뮤니티
+  find:
+  - 열등감 폭발 줄임말
+  - 질투하며 발끈하는 말
+  - 열받아 폭발과 헷갈리는 신조어

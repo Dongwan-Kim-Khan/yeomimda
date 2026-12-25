@@ -1,0 +1,104 @@
+id: crashout
+name:
+  ko: 크래시 아웃
+  en: Crashout / Crash Out
+aliases:
+- Crashout
+- 크래싱 아웃
+kind: line
+origin:
+  region: global
+  source: 미국 남부 힙합·틱톡 슬랭 (2017/2024)
+  year: 2017
+  who: (영어권 슬랭)
+  line: I'm about to crash out
+  look: 참고 있던 감정이 터져 앞뒤 안 가리고 폭발하거나 무모하게 들이받는 행동 묘사
+  verified: web
+  src: https://knowyourmeme.com/memes/crashout-crash-out
+  src2: https://www.dictionary.com/e/slang/crash-out/
+fetch:
+  query:
+  - crash out slang meaning
+  - 크래시 아웃 뜻
+  urls: []
+  local: null
+meaning: 참던 분노나 멘탈이 한꺼번에 터져 폭주하는 상태
+explain: 미국 흑인 영어(AAVE)에서 온 말로, 루이지애나 래퍼 NBA YoungBoy의 2017년 곡 〈Stepped On〉을 계기로 더 알려졌다. 2020년대 초 틱톡에서 흔해졌고, 요즘은
+  사소한 짜증에도 '나 곧 크래시 아웃한다'고 과장해 말한다. 참던 게 터져 폭발할 것 같을 때 쓴다.
+meaning_en: An AAVE-rooted slang term, common on TikTok since the early 2020s, meaning to lose emotional control
+  and erupt—often used hyperbolically for minor frustrations.
+emotion:
+- 분노
+- 폭발
+- 멘붕
+- 과장
+use_when:
+- 저장 안 한 PPT가 제출 10분 전에 강제 종료됐을 때
+- 배달이 1시간 늦었는데 요청사항까지 싹 틀렸을 때
+- 게임 승급전 마지막 판에서 인터넷이 끊겼을 때
+- 주말 출근하라는 문자를 일요일 저녁에 받았을 때
+use_when_en:
+- When an unsaved slide deck crashes ten minutes before submission
+- When a late food delivery also gets every single note wrong
+- When the internet drops during a game promotion match
+- When getting a Sunday-evening text asking you to work on the weekend
+avoid:
+- 실제 폭력·자해 위협처럼 심각한 상황에 농담으로 쓰기
+- 기존 뜻인 '잠들다·탈락하다' 문맥에 폭발 뜻으로 오해해 붙이기
+avoid_en:
+- Joking about real threats of violence or self-harm
+- Confusing it with older meanings like falling asleep or getting eliminated
+swap:
+  keep:
+  - 참고 있다가 한 번에 폭발하는 과장 표현
+  change:
+  - 멘탈을 터뜨린 사소한 사건
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 억누른 표정 정적 뒤에 흔들리는 확대 컷과 빨간 자막으로 꽂으면 과장된 폭발감이 산다.
+  example:
+    situation: 빨래 다 돌렸는데 주머니에서 휴지가 터져 나온 걸 봤을 때
+    text: 진짜 나 지금 크래시 아웃 직전임
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: 일상 표현이라 저작권 걱정은 없지만, 실제 폭력이나 위험한 충동을 부추기는 맥락에는 쓰지 않는 게 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - NBA YoungBoy
+  works:
+  - Stepped On
+  situations:
+  - 폭발
+  - 급발진
+  - 멘붕
+  - 짜증 한계
+  see:
+  - 폭발 자막
+  - 짜증 표정
+  topic:
+  - 영어권 밈
+  - 줄임말·신조어
+  - 말투·대사
+  - 노래
+  - 인터넷 문화
+  from:
+  - 틱톡
+  find:
+  - 참다가 폭발하는 영어 슬랭
+  - 멘탈 터진다 영어 표현
+  - 뚜껑 열리다 틱톡 신조어
+  - crash out 뜻
+  - 크래시 아웃 뜻

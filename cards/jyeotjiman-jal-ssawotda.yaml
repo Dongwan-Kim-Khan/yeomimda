@@ -1,0 +1,149 @@
+id: jyeotjiman-jal-ssawotda
+name:
+  ko: 졌지만 잘 싸웠다
+  en: null
+aliases:
+- 졌잘싸
+- 졌잘싸 시전
+- 졌지만 희망을 보았다
+- 아름다운 패배
+- 석패
+kind: line
+origin:
+  region: kr
+  source: 2006 독일 월드컵 스위스전 패배 뒤 지상파 방송에서 처음 쓴 것으로 알려짐. 2010 우루과이전 중계 등에서도 쓰임
+  year: 2006
+  who: null
+  line: 졌지만 잘 싸웠다
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EC%A1%8C%EC%A7%80%EB%A7%8C%20%EC%9E%98%20%EC%8B%B8%EC%9B%A0%EB%8B%A4
+fetch:
+  query:
+  - 졌잘싸 졌지만 잘 싸웠다
+  urls: []
+  local: null
+meaning: 패배를 위로하는 스포츠 클리셰
+explain: 지고도 잘 싸웠다고 위로하는 스포츠 상투어. 2006 독일 월드컵 스위스전 패배 뒤 지상파 방송에서 처음 쓴 것으로 알려졌고, '졌잘싸'로 줄여 쓴다.
+meaning_en: '''We lost, but fought well'' — a sports cliché comforting a defeat.'
+emotion:
+- 위로
+- 허탈
+use_when:
+- 실패한 장면 마무리
+- 패배 컷
+- 공모전에서 떨어졌지만 최선을 다했다고 스스로 위로할 때
+- 동아리 대항전에서 아쉽게 지고 서로 어깨를 두드릴 때
+- 면접에서 떨어졌지만 후련하게 마무리할 때
+use_when_en:
+- Wrapping up a failure
+- Defeat shots
+- When you lose a contest but console yourself that you did your best
+- When your club loses a close match and teammates pat each other's shoulders
+- When you wrap up a failed interview with relief
+avoid:
+- 진짜 큰 패배·사고를 위로하는 척 놀리기
+- '''졌잘싸'' 약칭만 쓰면 의미가 줄어드는 곳(첫 등장은 풀어 쓰기)'
+- 승리 장면에 쓰기
+avoid_en:
+- Teasing while pretending to comfort a truly big loss or accident
+- Only the short form '졌잘싸' where it loses meaning (spell it out first)
+- Using it on a winning scene
+swap:
+  keep:
+  - '"졌잘싸" 문구'
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 실패 컷 끝에 한 줄로 올린다.
+  example:
+    situation: 밤새고도 B0
+    text: 졌지만 잘 싸웠다
+    situation_en: Pulled an all-nighter, still got a B0
+    text_en: We lost, but fought well
+tts:
+  ok: true
+  read: 졌지만 / **잘** / 싸웠다~
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 서형욱(MBC 해설위원)
+  - 황선홍
+  - 홍명보
+  - 이청용
+  - 루이스 수아레스
+  works:
+  - 2006 FIFA 월드컵
+  - 2010 남아공 월드컵 16강 우루과이전
+  - 2009 WBC 결승 일본전
+  - 1994 미국 월드컵 독일전
+  situations:
+  - 스포츠
+  - 패배 위로
+  - 정신승리
+  - 월드컵
+  - 석패
+  - 응원
+  - 실패 후 위로
+  see:
+  - 축구
+  - 경기장
+  - 선수
+  topic:
+  - 축구
+  - 스포츠
+  - 말투·대사
+  from:
+  - 월드컵
+  find:
+  - 져도 잘했다
+  - 패배 위로
+  - 졌잘싸
+  - 경기에서 졌을 때
+  - 중계 멘트
+  - 월드컵 패배 후
+  - 희망을 보았다
+variants:
+- text: 잘 졌지만 싸웠다
+  note: 파생어. 거의 예외 없이 비아냥 용도
+  src: https://namu.wiki/w/%EC%A1%8C%EC%A7%80%EB%A7%8C%20%EC%9E%98%20%EC%8B%B8%EC%9B%A0%EB%8B%A4
+  use: false
+- text: 싸웠지만 잘 졌다
+  note: 파생어, 비아냥
+  src: https://namu.wiki/w/%EC%A1%8C%EC%A7%80%EB%A7%8C%20%EC%9E%98%20%EC%8B%B8%EC%9B%A0%EB%8B%A4
+  use: false
+- text: 잘 싸웠지만 졌다
+  note: 파생어
+  src: https://namu.wiki/w/%EC%A1%8C%EC%A7%80%EB%A7%8C%20%EC%9E%98%20%EC%8B%B8%EC%9B%A0%EB%8B%A4
+  use: false
+- text: 졌잘싸 시전
+  note: 조롱하는 어투
+  src: https://namu.wiki/w/%EC%A1%8C%EC%A7%80%EB%A7%8C%20%EC%9E%98%20%EC%8B%B8%EC%9B%A0%EB%8B%A4
+  use: false
+- text: 졌으니까 짐 잘 싸라
+  note: 졌잘싸를 비아냥으로 풀이한 말
+  src: https://namu.wiki/w/%EC%A1%8C%EC%A7%80%EB%A7%8C%20%EC%9E%98%20%EC%8B%B8%EC%9B%A0%EB%8B%A4
+  use: false
+- text: 졌지만 질 만했다
+  note: 2017-10-10 신태용호 모로코전 후 MBC 서형욱 해설위원의 경기 요약
+  src: https://namu.wiki/w/%EC%A1%8C%EC%A7%80%EB%A7%8C%20%EC%9E%98%20%EC%8B%B8%EC%9B%A0%EB%8B%A4
+  best: true
+  text_en: We lost, and we deserved to lose
+  note_en: Commentator's summary of a 2017 Morocco match
+- text: 이겼지만 못 싸웠다
+  note: 반대 개념(졌잘싸의 대칭점)
+  src: https://namu.wiki/w/%EC%A1%8C%EC%A7%80%EB%A7%8C%20%EC%9E%98%20%EC%8B%B8%EC%9B%A0%EB%8B%A4
+  use: false

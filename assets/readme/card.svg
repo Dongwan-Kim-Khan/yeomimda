@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="title desc">
+  <title id="title">밈 카드 한 장에 적혀 있는 것</title>
+  <desc id="desc">카드 파일 cards/jichyeonna.yaml 한 장을 펼친 그림. 왼쪽에는 이름, 원문 대사, 생김새, 원본 유튜브 링크와 시작·끝 시각, 뜻이 있고, 오른쪽에는 쓸 만한 상황, 피할 상황, 바꿔도 되는 부분, 그리고 확인 단계·유행·TTS로 읽어도 되는지·위험 표시가 있다. 카드에는 글만 있고 그림·영상 파일은 없다.</desc>
+
+  <rect width="1200" height="470" rx="28" fill="#FFF1EA"/>
+
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
+    <!-- 파일 탭 -->
+    <rect x="72" y="28" width="318" height="56" rx="16" fill="#1A1A1A"/>
+    <text x="94" y="60" font-size="20" font-weight="700" fill="#FFFFFF" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">cards/jichyeonna.yaml</text>
+    <text x="410" y="58" font-size="22" font-weight="900" fill="#1A1A1A">카드 한 장 = 파일 하나</text>
+    <text x="1152" y="58" text-anchor="end" font-size="19" font-weight="700" fill="#8A7F78">글만 있어요 · 그림·영상 파일 없음</text>
+
+    <!-- 카드 -->
+    <rect x="48" y="68" width="1104" height="372" rx="22" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="3"/>
+    <rect x="620" y="92" width="2" height="324" fill="#EBE5DF"/>
+
+    <!-- 왼쪽: 밈 자체 -->
+    <g id="what">
+      <rect x="80" y="92" width="112" height="28" rx="14" fill="#E4F0FF"/>
+      <text x="136" y="112" text-anchor="middle" font-size="18" font-weight="700" fill="#3B5B8C">장면 · 한국</text>
+      <text x="204" y="113" font-size="18" font-weight="700" fill="#8A7F78">무한도전 (MBC) · 2015</text>
+      <text x="80" y="162" font-size="32" font-weight="900" fill="#141414" letter-spacing="-0.5">지금 지쳤나요? 아니요</text>
+
+      <text x="80" y="200" font-size="18" font-weight="800" fill="#C2410C">원문 대사</text>
+      <text x="80" y="227" font-size="21" font-weight="700" fill="#141414">“지금 지쳤나요?” / “아니요”</text>
+
+      <text x="80" y="262" font-size="18" font-weight="800" fill="#C2410C">생김새</text>
+      <text x="80" y="289" font-size="21" font-weight="700" fill="#141414">무도 장면 + 무도 자막</text>
+
+      <text x="80" y="324" font-size="18" font-weight="800" fill="#C2410C">원본 링크 + 시작·끝 시각</text>
+      <rect x="80" y="334" width="516" height="34" rx="8" fill="#1A1A1A"/>
+      <text x="94" y="358" font-size="19" font-weight="700" fill="#FFFFFF" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">youtube.com/watch?v=…  <tspan fill="#FF8A6B">4:46.4 → 4:51.5</tspan></text>
+
+      <text x="80" y="396" font-size="18" font-weight="800" fill="#C2410C">뜻</text>
+      <text x="112" y="397" font-size="21" font-weight="700" fill="#141414">누가 봐도 지쳤는데 아니라고 버팀</text>
+    </g>
+
+    <!-- 오른쪽: 쓰는 법 -->
+    <g id="how">
+      <text x="652" y="116" font-size="18" font-weight="800" fill="#1B7F4D">쓸 만한 상황</text>
+      <text x="652" y="143" font-size="21" font-weight="700" fill="#141414">망했는데 괜찮은 척 · 밤샘·시험기간</text>
+
+      <text x="652" y="178" font-size="18" font-weight="800" fill="#C5221F">피할 상황</text>
+      <text x="652" y="205" font-size="21" font-weight="700" fill="#141414">진짜 지친 사람에게 장난으로 쓰기</text>
+
+      <text x="652" y="240" font-size="18" font-weight="800" fill="#C2410C">바꿔도 되는 부분</text>
+      <text x="652" y="267" font-size="21" font-weight="700" fill="#141414">보통 안 바꿈 (순서와 원문 그대로)</text>
+
+      <rect x="652" y="286" width="228" height="62" rx="14" fill="#E6F5EC"/>
+      <text x="670" y="310" font-size="18" font-weight="700" fill="#5C5C5C">확인 단계</text>
+      <text x="670" y="336" font-size="21" font-weight="800" fill="#1B7F4D">원본으로 확인</text>
+
+      <rect x="892" y="286" width="228" height="62" rx="14" fill="#F3EFE8"/>
+      <text x="910" y="310" font-size="18" font-weight="700" fill="#5C5C5C">유행</text>
+      <text x="910" y="336" font-size="21" font-weight="800" fill="#141414">스테디</text>
+
+      <rect x="652" y="358" width="228" height="62" rx="14" fill="#F3EFE8"/>
+      <text x="670" y="382" font-size="18" font-weight="700" fill="#5C5C5C">TTS로 읽기</text>
+      <text x="670" y="408" font-size="21" font-weight="800" fill="#141414">안 됨</text>
+
+      <rect x="892" y="358" width="228" height="62" rx="14" fill="#FCE8E6"/>
+      <text x="910" y="382" font-size="18" font-weight="700" fill="#5C5C5C">위험 표시</text>
+      <text x="910" y="408" font-size="21" font-weight="800" fill="#C5221F">high · 방송사 저작권</text>
+    </g>
+  </g>
+</svg>

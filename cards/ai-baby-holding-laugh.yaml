@@ -1,0 +1,108 @@
+id: ai-baby-holding-laugh
+name:
+  ko: 웃음 참는 AI 아기
+  en: AI Baby Holding Laugh
+aliases:
+- AI Baby Holding Laugh
+- Niche Baby
+- Tuff Baby
+- Baby Covering Mouth
+kind: scene
+origin:
+  region: global
+  source: 인스타그램에 올라온 AI 합성 영상 (2025)
+  year: 2025
+  who: (AI 합성 아기)
+  line: null
+  look: 흑백 화면 속 AI 합성 아기가 카메라를 응시하다가 손으로 입을 가리고 웃음을 참는 모습
+  verified: checked
+  src: https://namu.wiki/w/AI%20Baby%20Holding%20Laugh
+  src2: https://knowyourmeme.com/memes/ai-baby-holding-laugh
+fetch:
+  query:
+  - AI Baby Holding Laugh
+  - 웃음 참는 AI 아기
+  urls:
+  - url: https://www.youtube.com/watch?v=ub5Q-4pJmXE
+    start: '0:02.3'
+    end: '0:06.0'
+    note: 흑백 화면 속 AI 합성 아기가 카메라를 보며 손으로 입을 가리고 웃음을 참는 장면
+  local: null
+meaning: 입을 가린 채 웃음을 참는 기묘한 리액션 GIF
+explain: 아티스트 Dallas Rayburn이 올린 아기 그림을, 중국 인플루언서 Xiucai가 노래를 립싱크하다 입을 가리고 웃음을 참는 영상에 AI로 합성한 클립이다. 2025년 11월 인스타그램과
+  틱톡에서 퍼졌다. 웃긴데 표정을 관리해야 할 때 반응 짤로 쓴다.
+meaning_en: An uncanny AI-rotoscoped reaction video of a stylized baby covering its mouth to hold back a laugh,
+  traced to artist Dallas Rayburn and Chinese influencer Xiucai.
+emotion:
+- 웃참
+- 기묘
+- 당황
+use_when:
+- 수업 중 옆자리 친구가 엉뚱한 대답을 해서 웃음을 참을 때
+- 회사 회의에서 누군가 말실수했는데 표정을 굳혀야 할 때
+- 예상 밖의 허당 실수를 보고 조용히 입을 가릴 때
+- 상대가 뻔한 변명을 하는데 다 알고 있을 때
+use_when_en:
+- Trying not to laugh when the classmate next to you gives a wild answer
+- Keeping a straight face after a coworker's slip-up in a meeting
+- Quietly covering your mouth at someone's silly, clumsy mistake
+- Listening to an obvious excuse when you already know the truth
+avoid:
+- 불쾌한 골짜기 화면을 싫어하는 어린이·가족 대상 채널
+- 원본 영상 속 실제 인물을 놀리거나 깎아내리는 영상
+avoid_en:
+- Family or kids channels sensitive to uncanny-valley imagery
+- Videos mocking or belittling the real person in the source footage
+swap:
+  keep:
+  - 입을 가리고 웃음을 참는 손동작
+  - 미묘하게 부자연스러운 아기 표정
+  change:
+  - 웃음을 참는 이유(자막)
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 웃긴 한마디 직후 1.5~3초 리액션 컷이나 GIF로 끼워 넣는다.
+  example:
+    situation: 교수님이 마이크 꺼진 줄 알고 혼잣말하셨을 때
+    text: (입 가리고 웃음 참는 아기)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-11
+risk:
+  level: mid
+  note: 원작 그림 제작자와 원본 영상 인물이 따로 있어 수익화·광고 영상에 그대로 쓰면 권리 문제가 생길 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Dallas Rayburn
+  - Xiucai
+  works: []
+  situations:
+  - 웃음 참기
+  - 리액션
+  - 당황
+  - 들킴
+  see:
+  - 아기
+  - 입 가리기
+  - 카메라 응시
+  topic:
+  - AI·기술
+  - 영어권 밈
+  - 표정 짤
+  from:
+  - AI Baby Holding Laugh
+  find:
+  - 입 가리고 웃음 참는 AI 아기
+  - tuff baby covering mouth gif
+  - niche baby laughing meme
+  - 불쾌한 골짜기 아기 웃참

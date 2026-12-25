@@ -1,0 +1,103 @@
+id: kingwangjjang
+name:
+  ko: 킹왕짱
+  en: King-wang-jjang (the absolute best)
+aliases:
+- 우주킹왕짱
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 월드 오브 워크래프트 갤러리 (와갤)
+  year: null
+  who: ''
+  line: 킹왕짱
+  look: 2000년대 중후반 감성의 과장된 감탄 자막.
+  verified: web
+  src: https://namu.wiki/w/%ED%82%B9%EC%99%95%EC%A7%B1
+  src2: https://www.kgnews.co.kr/news/article.html?no=187630
+fetch:
+  query:
+  - 킹왕짱
+  - 킹왕짱 유래
+  urls: []
+  local: null
+meaning: 최고를 뜻하는 세 말을 겹쳐 만든 옛 인터넷 유행어
+explain: 영어 '킹(King)', 한자 '왕(王)', 속어 '짱'을 한꺼번에 붙여 만든 말이다. 디시인사이드 와우 갤러리에서 한 게임 닉네임을 캡처해 올린 것이 퍼지며 2000년대 후반 유행했다.
+  요즘은 옛날 감성을 일부러 살리거나 촌스러운 칭찬을 장난으로 던질 때 쓴다.
+meaning_en: A mid-2000s Korean slang word stacking 'King', '왕 (wang, king)', and '짱 (jjang, the best)'—now used
+  mainly for nostalgic or goofy retro humor.
+emotion:
+- 감탄
+- 레트로
+- 과장
+- 유치함
+use_when:
+- 싸이월드 시절 사진첩을 친구들과 다시 보며 떠들 때
+- 신입생에게 2000년대 유행어 테스트를 하며 일부러 던질 때
+- 사소한 칭찬을 촌스럽고 유쾌하게 과장해 주고 싶을 때
+- 옛날 감성 카페 간판이나 레트로 디자인을 리뷰할 때
+use_when_en:
+- When scrolling through Cyworld-era photo albums with friends
+- When teasing college freshmen with 2000s slang trivia
+- When giving a deliberately cheesy, retro compliment for a tiny favor
+- When reviewing a nostalgic throwback cafe or vintage design
+avoid:
+- 최신 트렌드를 강조하는 광고 카피
+- 진지한 평가서나 공식 문서의 칭찬 문구
+avoid_en:
+- Ad copy meant to sound cutting-edge and trendy
+- Serious evaluations or official written praise
+swap:
+  keep:
+  - '''킹왕짱'' 세 글자 그대로'
+  change:
+  - 뒤에 붙이는 꾸밈말(킹왕짱 멋있어, 킹왕짱 맛있다 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 옛날 싸이월드풍 글꼴이나 반짝이 테두리 자막과 함께 띄우면 레트로 개그가 분명해진다.
+  example:
+    situation: 후배가 2000년대 패션으로 꾸미고 왔을 때
+    text: 오늘 코디 킹왕짱이네
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 옛날 인터넷 유행어 자체라 저작권 문제 없이 자유롭게 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 월드 오브 워크래프트
+  situations:
+  - 추억
+  - 레트로
+  - 과장 칭찬
+  - 세대 차이
+  see:
+  - 자막
+  - 2000년대 글꼴
+  - 별표
+  topic:
+  - 게임
+  - 말투·대사
+  - 줄임말·신조어
+  - 인터넷 문화
+  from:
+  - 월드 오브 워크래프트
+  find:
+  - 2000년대 최고 유행어
+  - 킹이랑 왕이랑 짱
+  - 싸이월드 감성 말
+  - 옛날 인터넷 최고라는 말
+  - 와갤 유래 신조어

@@ -1,0 +1,129 @@
+id: pieona-neo-nae-dododuk
+name:
+  ko: 피어나, 너 내 도도독
+  en: Pieona, neo nae dododuk (tongue-slip line)
+aliases:
+- 너 내 도도독
+- 도도독
+- 도도도독
+- 김도도독
+- 피어나 너 내 동료가 돼라
+kind: scene
+origin:
+  region: kr
+  source: 르세라핌 첫 단독 콘서트 'FLAME RISES' 서울(2023-08-13) 김채원 멘트 실수 → 숏폼 확산
+  year: 2023
+  who: 김채원(르세라핌)
+  line: 피어나, 너 내 도도독
+  look: 콘서트에서 외치던 멘트가 꼬여 '동료가'가 '도도독'이 된 장면. 영상 없이 문구만 써도 통함.
+  verified: checked
+  src: https://www.memenews.kr/memes/55
+  src2: https://mobile.newsis.com/view.html?ar_id=NISX20230920_0002457117
+  note: 이 일로 김채원에게는 '김도도독'이라는 별명이 생겼다.
+fetch:
+  query:
+  - 피어나 너 내 도도독
+  - 김채원 도도독 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=cX_SBwedGV0
+    start: '0:00.3'
+    end: '0:02.3'
+    note: 르세라핌 콘서트 직캠, '피어나 너 내 도도독' 멘트
+  local: null
+meaning: '''동료가 돼라''가 꼬여 나온 귀여운 말실수'
+explain: 2023년 8월 르세라핌 첫 단독 콘서트에서 김채원이 팬덤 피어나에게 '너 내 동료가 돼라'라고 외치려다 발음이 꼬여 '너 내 도도독'이 됐다. 말이 꼬인 순간을 귀엽게 넘기거나 누군가를
+  장난스럽게 끌어들일 때 쓴다.
+meaning_en: A tongue-twisted line — a cute slip when nervous, or a playful way to recruit someone into your group.
+emotion:
+- 귀여움
+- 당황
+- 웃김
+use_when:
+- 발표 중 말이 꼬인 순간 자막
+- 팀플에 조원을 영입하는 장면
+- 긴장해서 버벅거린 컷
+use_when_en:
+- Caption when you trip over words in a presentation
+- Recruiting a member for a group project
+- Stammering from nerves
+avoid:
+- 말실수한 사람을 비하하는 맥락
+- 공연 영상 그대로 사용
+avoid_en:
+- Contexts that put down the person who misspoke
+- Using the performance footage as is
+swap:
+  keep:
+  - '''너 내 도도독''(동료가 → 도도독)의 말실수 구조'
+  change:
+  - 영입하는 대상·상황(도'도'의 개수 늘리기 가능)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: original
+  note: 말이 꼬인 컷을 한 번 더 반복해 들려주고 '너 내 도도독' 자막을 입 모양에 맞춰 크게 띄운다.
+  example:
+    situation: 발표 첫 문장부터 꼬임
+    text: 피어나, 너 내 도도독
+    situation_en: Tongue-tied from the first line
+    text_en: 피어나, 너 내 도도독 (join my team, tongue-twisted)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 원본은 콘서트 영상이라 문구만 쓰세요. 말실수를 한 사람을 놀리지 말고 귀엽게 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김채원
+  works:
+  - FLAME RISES(르세라핌 콘서트)
+  - Fire in the Belly(르세라핌)
+  situations:
+  - 말실수
+  - 버벅임
+  - 영입
+  - 귀여운 실수
+  - 동료
+  see:
+  - 여자
+  - 콘서트
+  - 무대
+  topic:
+  - 아이돌
+  - 덕질
+  - 말투·대사
+  from:
+  - 르세라핌
+  find:
+  - 말 꼬임
+  - 혀 꼬인 멘트
+  - 콘서트 실수
+  - 귀여운 말실수
+  - 동료 영입
+  - 멤버 실수
+  - 더듬는 말
+  - 긴장해서 꼬임
+variants:
+- text: 도도도독
+  note: '뉴시스: ''도''를 늘려 쓰는 변형'
+  src: https://mobile.newsis.com/view.html?ar_id=NISX20230920_0002457117
+  use: false
+- text: 김도도독
+  note: '밈뉴스: 김채원에게 붙은 별명'
+  src: https://www.memenews.kr/memes/55
+  use: false
+- text: 트집쟁이들 내 도도독
+  note: '밈뉴스: 변형'
+  src: https://www.memenews.kr/memes/55
+  best: true
+  text_en: Nitpickers, be my 도도독 (a tongue-twisted 'join me')
+  note_en: 'Meme News: a variant'

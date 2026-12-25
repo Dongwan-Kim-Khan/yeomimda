@@ -1,0 +1,118 @@
+id: fbi-agent-meme
+name:
+  ko: 내 폰 보는 FBI 요원
+  en: FBI Agent Watching Me
+aliases:
+- FBI Agent
+- Government Agent Watching Me
+- 알고리즘 CCTV
+kind: line
+origin:
+  region: global
+  source: 트위터·레딧 감시·웹캠 패러디 밈
+  year: 2017
+  who: null
+  line: My FBI agent watching me...
+  look: 웹캠/모니터 너머로 어이없어하거나 안쓰러워하는 요원 반응 짤과 함께 쓰는 텍스트 밈.
+  verified: web
+  src: https://knowyourmeme.com/sensitive/memes/government-agent-watching-me
+  src2: https://meme.com/memes/fbi
+fetch:
+  query:
+  - my fbi agent meme
+  - 내 폰 보는 FBI 밈
+  urls:
+  - url: https://knowyourmeme.com/sensitive/memes/government-agent-watching-me
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 내 화면을 엿보는 요원이 있다고 치는 농담
+explain: 2017년 말부터 영어권에서 유행한 농담이다. 웹캠이나 폰으로 나를 감시하는 정부 요원을 떠올리되, 무섭기보다 내 처지를 안쓰러워해 주는 사이로 그린다. 추천 화면이 내 속을 너무 잘
+  맞힐 때 쓴다.
+meaning_en: Joking that a sympathetic government agent watches you through your camera and knows you too well.
+emotion:
+- 소름
+- 웃픔
+- 공감
+use_when:
+- 헤어진 날 밤에 이별 노래 모음이 첫 화면에 뜰 때
+- 속으로만 생각한 운동화 광고가 따라다닐 때
+- 새벽 네 시에 혼자 춤추다 카메라 렌즈와 눈이 마주칠 때
+- 검색 기록을 지우면서 누군가에게 괜히 변명할 때
+use_when_en:
+- When breakup songs fill your feed the night you split
+- When ads for sneakers you only thought about follow you
+- When you catch your webcam's eye while dancing alone at 4 a.m.
+- When you clear your history and explain yourself to nobody
+avoid:
+- 실제 해킹·개인정보 유출 피해 사건을 농담으로 덮을 때
+avoid_en:
+- Joking away a real hacking or personal data leak case
+swap:
+  keep:
+  - 감시자를 얄밉기보다 친구·동거인처럼 유쾌하게 그리는 톤
+  change:
+  - FBI 자리에 '인스타 알고리즘 담당자', '구글 요원' 등 치환 가능
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 추천 화면이 딱 맞는 컷 뒤에 웹캠을 빤히 보는 컷을 붙이고 '내 담당 요원, 보고 있죠?' 자막을 단다.
+  example:
+    situation: 알고리즘이 갑자기 내 속마음을 그대로 띄워 줌
+    text: 내 폰 보는 알고리즘 담당자 야근하는 듯
+    situation_en: Algorithm suddenly shows exactly what I was thinking
+    text_en: The algorithm staffer watching my phone must be on overtime
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 알고리즘
+  - 소름
+  - 맞춤 추천
+  - 사생활
+  - 일상
+  see:
+  - 요원
+  - 웹캠
+  - 모니터
+  topic:
+  - 스마트폰·메신저
+  - 인터넷 문화
+  - 영어권 밈
+  find:
+  - 내 폰 보는 사람
+  - 감시당하는 느낌
+  - 검색 기록 들킴
+  - 알고리즘이 맞힘
+  - 정부 요원이 지켜봄
+  - 어이없어하는 요원
+  - 사생활 들킨 느낌
+  - 검색 기록 보며 한숨
+variants:
+- text: 본인이 만갤 감시중인 fbi 고문담당 요원이면 개추
+  note: 디시 만화 갤 글 제목, 게시판을 지켜보는 FBI 요원이 있다는 농담
+  src: https://gall.dcinside.com/board/view/?id=comic_new6&no=5176603
+  best: true
+  text_en: Upvote if you're the FBI agent in charge of torture watching the manga gallery
+  note_en: DC manga gallery title; joke that an FBI agent watches
+- text: your FBI agent is real and his name is Kevin
+  note: 'meme.com ''FBI Meme'': 2018년 Best Buy Geek Squad 보도 이후 확산된 캡션'
+  src: https://meme.com/memes/fbi
+  note_en: 'meme.com ''FBI Meme'': spread after 2018 Geek Squad news'

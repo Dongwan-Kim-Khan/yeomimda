@@ -1,0 +1,103 @@
+id: jamsil-tower
+name:
+  ko: 잠실타워
+  en: Lotte World Tower visible everywhere
+aliases:
+- 잠실 롯데타워
+- 롯데월드타워 가시권
+- 롯데타워 어디서나 보인다
+kind: image
+origin:
+  region: kr
+  source: 롯데월드타워 가시권 관측 화제 및 커뮤니티 합성 짤
+  year: 2022
+  who: 롯데월드타워
+  line: null
+  look: 멀리 떨어진 도시나 제주도·일본·LA·달·화성 풍경 끝에 뾰족한 롯데월드타워가 합성된 사진
+  verified: web
+  src: https://namu.wiki/w/%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C%ED%83%80%EC%9B%8C/%EA%B0%80%EC%8B%9C%EA%B6%8C
+  src2: https://www.goodgag.net/268334
+fetch:
+  query:
+  - 롯데월드타워 가시권 밈
+  - 잠실 롯데타워 어디서나 보인다
+  urls: []
+  local: null
+meaning: 너무 높아 어디서든 보인다는 과장 합성 밈
+explain: 높이 555.7m인 서울 잠실 롯데월드타워(123층)가 수원과 충청·강원 일부 산지에서도 보인다는 이야기가 화제가 되면서 생긴 밈이다. 실제로 보일 만한 곳에서 시작해 제주도·일본·LA·달·화성에서도
+  보인다고 합성하며 터무니없이 과장할 때 쓴다.
+meaning_en: An exaggerated Korean Photoshop meme claiming Seoul's towering Lotte World Tower is visible from Jeju,
+  Tokyo, LA, the Moon, and even Mars.
+emotion:
+- 과장
+- 황당
+- 웃김
+- 허세
+use_when:
+- 서울 외곽이나 수도권 여행 사진 구석에 롯데월드타워가 작게 찍혔을 때
+- 멀리서도 혼자 유난히 튀는 친구의 키·패션·짐을 놀릴 때
+- 지방이나 해외 여행 사진을 올리면서 장난스럽게 배경 합성 드립을 칠 때
+- 처음엔 그럴듯하다가 점점 말도 안 되게 커지는 허풍 글을 만들 때
+use_when_en:
+- When Lotte World Tower barely peeks out in the distance of a suburban photo
+- When teasing something or someone impossibly tall or conspicuous
+- When adding a joking skyline edit to a domestic or overseas travel photo
+- When building a joke that escalates from believable to absurd
+avoid:
+- 실제 항공·지리 정보나 지도 안내 콘텐츠에 합성 사진 섞기
+- 오해를 부르는 뉴스·기상 사진 자료
+avoid_en:
+- Mixing edited skyline jokes into real geography, travel, or aviation info
+- Presenting edited photos as genuine news or weather imagery
+swap:
+  keep:
+  - 가까운 곳(사실)에서 먼 곳(황당)으로 단계적으로 커지는 흐름
+  - 하늘 끝에 살짝 걸친 타워 실루엣
+  change:
+  - 타워를 합성할 엉뚱한 배경 장소(제주·해외·우주 등)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 실제 수도권 사진 2장을 먼저 보여 준 뒤, 마지막 3번째 장에 제주·우주 합성 컷을 꽂아야 반전이 산다.
+  example:
+    situation: 부산 광안리 사진 구석에 작은 탑 실루엣을 슬쩍 넣어 두고 올릴 때
+    text: 오늘 날씨 좋아서 여기도 롯데타워 보이네요
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2022-12
+risk:
+  level: mid
+  note: 직접 찍은 풍경이나 무료 이미지로 패러디하면 위험이 낮지만, 남이 찍은 사진이나 합성 짤을 쓸 때는 출처를 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 롯데월드타워
+  situations:
+  - 과장
+  - 합성
+  - 여행 사진
+  - 점층 개그
+  see:
+  - 뾰족한 초고층 빌딩
+  - 먼 지평선
+  - 하늘
+  topic:
+  - 표정 짤
+  from:
+  - 한국 인터넷 커뮤니티
+  find:
+  - 수원에서 보이는 롯데타워
+  - 제주도에서도 보이는 롯데타워
+  - 화성에서 보이는 롯데타워
+  - 어디서나 보이는 뾰족한 탑
+  - 사우론의 탑 잠실

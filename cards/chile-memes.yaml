@@ -1,0 +1,154 @@
+id: chile-memes
+name:
+  ko: 칠레 밈 (길쭉한 나라)
+  en: null
+aliases:
+- Chile Memes
+- 길쭉한 나라 드립
+- 칠레 지도 밈
+- Average OO in Chile
+- 칠레의 흔한 OOO
+- OO in Chile be like
+kind: image
+origin:
+  region: global
+  source: 2020년 무렵부터 레딧에 있던 칠레 국토 모양 농담
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/277
+  src2: https://namu.wiki/w/%EC%B9%A0%EB%A0%88%20%EB%B0%88
+  note: 항공사 라이언에어도 아주 가느다란 비행기 그림을 올려 끼어들었다.
+fetch:
+  query:
+  - 칠레 밈 (길쭉한 나라)
+  urls:
+  - url: https://www.reddit.com/r/memes/comments/is9qec/ah_yes_chili/
+    start: null
+    end: null
+    note: 이미지·영상 밈 모음이라 장면 시각은 없음. 칠레의 길쭉한 국토 농담은 2020-09-13 r/memes 'ah_yes_chili'(고추를 칠레 지도에 겹친 이미지)가 대표적인 초기
+      예.
+  local: null
+template:
+  url: https://i.kym-cdn.com/photos/images/original/003/324/191/96d.jpg
+  page: https://knowyourmeme.com/memes/chile-memes
+  file: cache/_templates/chile-memes.jpg
+  size:
+  - 1242
+  - 1420
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: KYM 원본 고추(chili)+칠레 지도 겹친 대표 이미지(1242x1420).
+meaning: 뭐든 가늘고 길게 늘려 칠레 지도를 놀리는 짤
+explain: 칠레 땅이 남북으로 길고 좁은 데서 나온 농담이다. 2026년 9월 해외 틱톡에서 자동차, 집, 학교, 축구장까지 홀쭉하게 늘린 그림이 다시 터졌다. 어떤 물건이든 길쭉해졌을 때 '칠레에서는
+  이렇다'며 쓴다.
+meaning_en: 'A global geography meme: since Chile is long and narrow, Chilean cars, houses, schools and stadiums
+  are all shown stretched thin.'
+emotion:
+- 웃김
+- 과장
+use_when:
+- 버스에 좌석이 한 줄만 있는 모습을 상상할 때
+- 좁고 긴 자취방에 누울 자리가 없을 때
+- 급식 줄이 끝없이 한 줄로 늘어섰을 때
+- 사진 비율을 잘못 조절해 친구가 젓가락처럼 됐을 때
+use_when_en:
+- When you picture a bus with only one row of seats
+- When your long narrow studio has no room to lie down
+- When the lunch line stretches forever in single file
+- When a bad resize turns your friend into a chopstick
+avoid:
+- 특정 국가·국민을 비하하는 연출
+- 길쭉한 느낌 없이 평범한 이미지 쓰기
+avoid_en:
+- Staging it to put down a country or its people
+- Using a normal image without the long, stretched look
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 평범한 사진을 1초 보여 준 뒤 가로만 확 눌러 홀쭉하게 만들고 '칠레의 OO'을 붙인다.
+  example:
+    situation: 좁은 자취방 소개
+    text: 칠레식 원룸
+    situation_en: Tour of my narrow studio
+    text_en: Chile-style studio apartment
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-9
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 라이언에어(기업 계정)
+  works:
+  - 배드 피기스 주제곡 리믹스(BGM)
+  - Can't Hold Us 리믹스(BGM)
+  situations:
+  - 길쭉함
+  - 지리
+  - 세로로 늘리기
+  - 국가 드립
+  - 좁음
+  - 기업 홍보
+  - 틱톡
+  - 지역드립
+  see:
+  - 지도
+  - 자동차
+  - 집
+  - 학교
+  - 축구장
+  topic:
+  - 여행
+  - 인터넷 문화
+  - 틱톡 챌린지
+  - 영어권 밈
+  find:
+  - 길쭉한 나라
+  - 홀쭉하게 늘린 사진
+  - 세로로 쭉 늘린 이미지
+  - 끝없이 긴 복도
+  - 남미 나라 농담
+  - 길쭉한 자동차
+  - 납작하게 늘어난 건물
+variants:
+- text: Average OO in Chile
+  note: 나무위키가 든 기본 캡션 형식('칠레의 흔한 OOO')
+  src: https://namu.wiki/w/%EC%B9%A0%EB%A0%88%20%EB%B0%88
+  use: false
+  best: true
+- text: 칠레에서 체스를 두는 법
+  note: 나무위키에 실린 예
+  src: https://namu.wiki/w/%EC%B9%A0%EB%A0%88%20%EB%B0%88
+  text_en: How to play chess in Chile
+  note_en: Namuwiki usage example
+- text: 침대에 누우려 했는데 칠레에 산다는 걸 알았을 때
+  note: 나무위키에 실린 예
+  src: https://namu.wiki/w/%EC%B9%A0%EB%A0%88%20%EB%B0%88
+  text_en: When I tried to lie down in bed but realized I live in Chile
+  note_en: Namuwiki usage example
+- text: 칠레의 흔한 자동차 / 샌드위치 / 집 / 도시
+  note: 나무위키 활용 예시 목록
+  src: https://namu.wiki/w/%EC%B9%A0%EB%A0%88%20%EB%B0%88
+  use: false
+- text: '*특정 국가*에서 가장 ~한 *무엇*'
+  note: 그리스·그린란드·튀르키예·폴란드·호주 같은 다른 나라로 퍼진 변형
+  src: https://namu.wiki/w/%EC%B9%A0%EB%A0%88%20%EB%B0%88
+  use: false

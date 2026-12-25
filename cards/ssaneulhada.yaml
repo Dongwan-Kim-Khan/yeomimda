@@ -1,0 +1,106 @@
+id: ssaneulhada
+name:
+  ko: 싸늘하다, 가슴에 비수가 날아와 꽂힌다
+  en: It's chilly. A dagger flies into my chest.
+aliases:
+- 싸늘하다
+- 가슴에 비수가 날아와 꽂힌다
+- 타짜 싸늘하다
+kind: scene
+origin:
+  region: kr
+  source: 타짜 (영화)
+  year: 2006
+  who: 고니(조승우 분)
+  line: 싸늘하다. 가슴에 비수가 날아와 꽂힌다.
+  look: 아귀와 정 마담 사이에 앉은 고니가 화투패를 쥔 채 낮게 속으로 읊조리는 장면
+  verified: checked
+  src: https://namu.wiki/w/%ED%83%80%EC%A7%9C(%EC%98%81%ED%99%94)/%EB%AA%85%EB%8C%80%EC%82%AC
+  src2: https://www.slist.kr/news/articleView.html?idxno=314567
+fetch:
+  query:
+  - 타짜 싸늘하다 가슴에 비수가
+  - 고니 싸늘하다
+  urls:
+  - url: https://www.youtube.com/watch?v=kHql9z2iwR0
+    start: '1:40.7'
+    end: '1:44.5'
+    note: 아귀·정 마담과의 마지막 판에서 고니가 속으로 읊조리는 장면
+  local: null
+meaning: 분위기가 갑자기 얼어붙고 긴장이 몰려올 때 쓰는 독백
+explain: 2006년 영화 〈타짜〉에서 고니(조승우 분)가 아귀·정 마담과의 마지막 화투판에 앉아 속으로 읊조린 대사다. 바로 뒤에 '하지만 걱정하지 마라. 손은 눈보다 빠르니까.'로 이어진다.
+  분위기가 싸해지거나 긴장되는 순간에 과장되게 깔아 쓸 때 쓴다.
+meaning_en: Goni's tense inner monologue from the 2006 film Tazza, used when the atmosphere suddenly turns ice cold.
+emotion:
+- 긴장
+- 당황
+- 진지
+- 웃김
+use_when:
+- 단체 톡방에서 농담을 던졌는데 아무도 답장을 안 할 때
+- 팀 회의에서 발표 파일을 열었는데 슬라이드가 전부 깨져 있을 때
+- 연인과 대화하다가 갑자기 한마디로 정적이 찾아왔을 때
+- 보드게임 마지막 턴에 친구가 눈빛을 바꾸며 카드를 뒤집을 때
+use_when_en:
+- When you crack a joke in a group chat and nobody replies
+- When your slides look completely broken during a team meeting
+- When a casual talk with your partner suddenly goes dead silent
+- When a friend glares and flips a card on the final board game turn
+avoid:
+- 진짜 흉기 사고나 범죄 피해 보도 영상
+- 광고·공모전에 영화 장면을 허락 없이 그대로 넣는 일
+avoid_en:
+- Reports about real weapon incidents or crime victims
+- Putting the movie clip directly into ads or contests without permission
+swap:
+  keep:
+  - 낮고 진지한 내레이션 톤
+  change:
+  - 분위기가 얼어붙은 이유
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 3.8초, 원래 소리 그대로. 앞에 정적이 흐르는 컷을 1초 먼저 두면 대비가 산다.
+  example:
+    situation: 보낸 메일에서 오타를 제출 뒤에 발견했을 때
+    text: 싸늘하다. 가슴에 비수가 날아와 꽂힌다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면과 대사 저작권이 제작사·배급사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 조승우
+  works:
+  - 타짜
+  situations:
+  - 정적
+  - 긴장
+  - 갑분싸
+  - 승부
+  see:
+  - 도박판
+  - 정장 남자
+  - 화투패
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 타짜
+  find:
+  - 가슴에 비수 꽂힌다
+  - 타짜 조승우 독백
+  - 분위기 싸해질 때 짤
+  - 아귀 고니 마지막 판

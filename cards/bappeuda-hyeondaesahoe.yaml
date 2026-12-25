@@ -1,0 +1,104 @@
+id: bappeuda-hyeondaesahoe
+name:
+  ko: 바쁘다 바빠 현대사회
+  en: Busy, busy modern society
+aliases:
+- 바쁘다 바빠
+- 바쁘다 바빠 현대인
+kind: line
+origin:
+  region: kr
+  source: 예능과 인터넷에서 퍼진 유행어 (처음 쓴 사람은 분명하지 않음)
+  year: null
+  who: 특정되지 않음
+  line: 바쁘다 바빠 현대사회
+  look: null
+  verified: web
+  src: https://www.instiz.net/name_enter/70797187
+  src2: https://www.honam.ac.kr/HnuCalum/2/read/281
+fetch:
+  query:
+  - 바쁘다 바빠 현대사회 유래
+  urls: []
+  local: null
+meaning: 정신없이 돌아가는 바쁜 일상을 가볍게 털어놓는 말
+explain: 예능과 인터넷에서 퍼진 말로, 처음 누가 썼는지는 분명하지 않다. 한 사람이 맡은 일이 많아 늘 바쁜 요즘 생활을 가리킨다. 정신없는 하루를 웃으며 털어놓을 때 쓴다.
+meaning_en: A light Korean catchphrase for shrugging off the nonstop pace of modern life.
+emotion:
+- 공감
+- 자조
+- 유쾌함
+- 피곤
+use_when:
+- 아침 알바 끝나자마자 강의실로 뛰어갈 때
+- 회의 세 개가 연달아 잡힌 캘린더를 볼 때
+- 주말에도 약속과 집안일이 줄줄이 밀려 있을 때
+- 친구가 밥 먹을 시간도 없다며 투덜거릴 때
+- 게임 일일 퀘스트까지 숙제처럼 해치우고 있을 때
+use_when_en:
+- When you sprint straight from a morning shift to class
+- When your calendar shows three back-to-back meetings
+- When even your weekend is packed with plans and chores
+- When a friend complains they have no time to eat
+- When daily game quests start feeling like homework
+avoid:
+- 과로나 사고로 크게 다친 사람에게 농담으로 쓰기
+- 진짜 우울하거나 힘겨워하는 고민을 가볍게 넘기기
+avoid_en:
+- Joking about someone injured or severely overworked
+- Brushing off a friend's serious burnout or distress
+swap:
+  keep:
+  - '''바쁘다 바빠'' 반복 리듬'
+  - 가볍게 툭 던지는 말투
+  change:
+  - 뒤에 붙는 상황 한 줄
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 바쁘게 뛰어다니는 장면이나 빽빽한 일정표 위에 자막으로 짧게 얹기 좋다.
+  example:
+    situation: 점심도 삼각김밥으로 때우며 과제할 때
+    text: 바쁘다 바빠 현대사회
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 일상에서 널리 쓰이는 말뿐인 유행어라 부담 없이 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 바쁜 일상
+  - 야근
+  - 시험 기간
+  - 피곤함
+  - 공감
+  see:
+  - 일정표
+  - 달리는 사람
+  - 자막
+  topic:
+  - 예능
+  - 말투·대사
+  - 회사
+  from:
+  - 개그맨 유행어
+  find:
+  - 바쁜 일상 유행어
+  - 현대인 피곤 공감 말
+  - 바쁘다 바빠 유래
+  - 시간 없을 때 하는 말
+  - 정신없는 하루 드립

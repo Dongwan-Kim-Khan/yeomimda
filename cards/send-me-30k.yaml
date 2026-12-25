@@ -1,0 +1,120 @@
+id: send-me-30k
+name:
+  ko: Can you send me 30k?
+  en: Can You Send Me 30K?
+aliases:
+- 3만만 땡겨조
+- Paypal me $30000
+- 펠리카 30K
+kind: scene
+origin:
+  region: global
+  source: Simi and Chapchap 유튜브 영상 'Can You Send Me 30K?'
+  year: 2026
+  who: 초티지(Simi and Chapchap), 펠리카(캐릭터), 진천우(캐릭터)
+  line: Can you send me 30k?
+  look: 게임 캐릭터 펠리카와 진천우가 '$30000' 글자와 함께 익살스러운 표정으로 춤추는 애니메이션
+  verified: checked
+  src: https://namu.wiki/w/Can%20You%20Send%20Me%2030K%3F
+  src2: https://knowyourmeme.com/memes/can-you-send-me-30k
+fetch:
+  query:
+  - Can You Send Me 30K Simi and Chapchap
+  - 3만만 땡겨조 엔드필드
+  urls:
+  - url: https://www.youtube.com/watch?v=kRhG9wWs6Uw
+    start: '0:00.0'
+    end: '0:07.8'
+    note: 펠리카와 진천우가 '$30000' 문구와 함께 춤추며 오프닝 구절을 부르는 장면
+  local: null
+meaning: 상대에게 뜬금없이 거액을 송금해 달라고 조르는 밈
+explain: '2026년 1월 22일 만화가 초티지가 〈Simi and Chapchap〉 채널에 올린 〈명일방주: 엔드필드〉 노래 영상으로, 원래는 게임 출시 광고였다. 화제였던 펠리카의 ''Paypal
+  me $30000'' 움짤과 진천우의 우스꽝스러운 포즈를 엮었고, 운영진도 3만 재화를 나눠 줬다. 돈이 궁할 때 농담으로 큰돈을 부탁하며 쓴다.'
+meaning_en: 'A January 2026 Arknights: Endfield animated meme song by Simi and Chapchap (Chotiji), made as a launch
+  ad, where Perlica asks for $30,000.'
+emotion:
+- 유쾌
+- 황당
+- 장난
+use_when:
+- 월급날 전에 카드값을 보고 친구에게 장난으로 돈을 빌려 달라고 할 때
+- 새 학기 전공 책 값을 계산한 뒤 부모님 단톡방에 농담 짤을 던질 때
+- 좋아하는 게임의 한정 픽업 시즌에 지갑이 텅 비었을 때
+- 친구끼리 정산할 금액이 커서 어이없이 웃음이 나올 때
+use_when_en:
+- When joking with a friend to wire you cash after seeing your credit card bill
+- When sending a playful plea in the family chat after totaling textbook costs
+- When your wallet is empty during a limited banner in your favorite game
+- When splitting a hilariously huge bill with friends
+avoid:
+- 실제 금전 차용·사기·후원 요청으로 오해할 수 있는 게시물
+- 원 제작자 허락 없는 음원·애니메이션 상업적 재배포
+avoid_en:
+- Posts that could be mistaken for real scams or money solicitations
+- Commercial redistribution of the song or animation without permission
+swap:
+  keep:
+  - 천연덕스럽게 거액을 요구하는 구도
+  - 화면에 크게 띄우는 3만 달러
+  change:
+  - 돈을 조르는 캐릭터와 화폐 단위
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 질문 문구를 먼저 띄우고 환율·원화 숫자를 빠르게 넘기는 컷 편집으로 박자를 맞춘다.
+  example:
+    situation: 해외여행 항공권 가격을 캡처해 친구한테 보낼 때
+    text: Can you send me 30k?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-01
+risk:
+  level: high
+  note: 게임 광고로 만든 노래와 애니메이션이라 저작권은 초티지와 게임 권리사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 초티지
+  - 펠리카
+  - 진천우
+  works:
+  - '명일방주: 엔드필드'
+  situations:
+  - 송금 장난
+  - 빈 지갑
+  - 패러디
+  - 덕질
+  see:
+  - 춤
+  - 환율 숫자
+  - 게임 캐릭터
+  - 애니메이션
+  topic:
+  - 영어권 밈
+  - 게임
+  - 노래
+  - 춤
+  - 돈
+  - 캐릭터
+  from:
+  - '명일방주: 엔드필드'
+  - Simi and Chapchap
+  find:
+  - 엔드필드 3만 달러 춤 밈
+  - 펠리카 페이팔 30000
+  - 진천우 포즈 밈
+  - 3만만 땡겨조 원본
+variants:
+- text: Ouhhh… husbant… We don't have $30000
+  note: 레딧 r/Endfield에 올라온 다른 밈과의 합성 팬아트 제목
+  src: https://knowyourmeme.com/memes/can-you-send-me-30k
+  text_en: Ouhhh… husbant… We don't have $30000
+  note_en: Crossover meme fanart title posted on r/Endfield

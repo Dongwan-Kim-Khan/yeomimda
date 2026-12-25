@@ -1,0 +1,138 @@
+id: bungee-team
+name:
+  ko: 번지점프 팀 (24시간 찍고 5분 나왔다)
+  en: Bungee team
+aliases:
+- 번지팀
+- 번지점프 팀
+- 24시간 찍고 5분
+- 24시간 찍어서 5분 만들었다
+- 오마이텐트 번지점프
+- 5분 나왔다 5분
+kind: line
+origin:
+  region: kr
+  source: 무한도전 (MBC) 오마이텐트 번지점프 편 (자리분양 특집)
+  year: null
+  who: 길
+  line: 셋이서 번지점프대 말아먹은 거 못 봤냐? 야, 24시간 찍고 5분 나왔다 5분!
+  look: 세 명이 한 팀으로 묶인 조합
+  verified: checked
+  src: https://namu.wiki/w/%EB%B2%88%EC%A7%80%EC%A0%90%ED%94%84%20%ED%8C%80
+  src2: null
+fetch:
+  query:
+  - 무한도전 번지점프 24시간 찍고 5분 나왔다 길
+  urls:
+  - url: https://www.youtube.com/watch?v=8JOnd8VGjn8
+    start: '18:07.2'
+    end: '18:18.5'
+    note: 올끌 (All of MBClassic)(공식) — 무한도전 자리분양 특집(2010-06-26)에서 '셋이서 번지점프대 말아먹은 거 못 봤냐, 24시간 찍고 5분 나왔다'고 말하는 장면.
+  local: null
+meaning: 분량 못 뽑은 흑역사 팀
+explain: 〈무한도전〉 번지점프 편에서 멤버 셋이 한 팀이던 번지점프를 두고 한 말 '24시간 찍고 5분 나왔다 5분!'. 오래 찍었는데 쓸 분량이 거의 없을 때 쓴다.
+meaning_en: '"Filmed 24 hours, aired 5 minutes" — the embarrassing team that got no usable footage.'
+emotion:
+- 허탈
+- 자조
+use_when:
+- 오래 찍었는데 쓸 게 없을 때(촬영 후기)
+- 편집할 분량 없는 날 자막
+- 하루 종일 찍은 영상에서 쓸 컷이 몇 초뿐일 때
+- 여행 사진을 천 장 찍었는데 올릴 만한 건 세 장일 때
+- 밤새 쓴 과제에서 건질 문장이 한 줄뿐일 때
+use_when_en:
+- When you filmed for ages but have nothing usable (shoot recap)
+- Caption on days with nothing to edit
+- When a full day of footage yields only a few usable seconds
+- When you take a thousand trip photos and only three are postable
+- When an all-nighter essay has only one salvageable sentence
+avoid:
+- MBC 원본 영상·자막을 길게 쓰기(저작권)
+- 세 출연자를 조롱하는 연출
+- 24시간/5분 대비 없이 평범한 후기로 쓰기
+avoid_en:
+- Using long original MBC clips or captions (copyright)
+- Staging that mocks the three cast members
+- Using it as a plain review without the 24 hours vs 5 minutes contrast
+swap:
+  keep:
+  - 24시간/5분 대비
+  change:
+  - 숫자·대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. '24시간 찍고 5분 나왔다' 문형만 박에 맞춰 띄운다. 숫자 대비(24시간·5분)는 바꾸지 않는다.
+  example:
+    situation: 4시간 찍고 릴스 15초 나옴
+    text: 4시간 찍고 15초 나왔다 15초!
+    situation_en: Filmed 4 hours, got a 15-second reel
+    text_en: Filmed 4 hours and got 15 seconds — 15 seconds!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 영상과 자막에는 저작권이 있어요. 문구만 쓰면 괜찮아요.
+  person_issue: true
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 길
+  - 박명수
+  - 정준하
+  - 유재석
+  works:
+  - 무한도전 외박 특집 오마이텐트
+  - 무한도전 자리분양 특집
+  - 법정공방 죄와 길
+  situations:
+  - 분량 없음
+  - 흑역사
+  - 못 하는 팀
+  - 실패
+  - 조합
+  - 아무것도 안 함
+  - 편집
+  - 시간 낭비
+  see:
+  - 남자 셋
+  - 번지점프
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 분량 못 뽑은 팀
+  - 하루 찍고 5분 나옴
+  - 편집당한 출연자
+  - 셋이 말아먹은 방송
+  - 번지점프 못한 사람들
+  - 분량 없는 조합
+variants:
+- text: 24시간 찍고 분량만 5분 나왔다는 번지점프팀 조합
+  note: 루리웹 유머 게시판 글. 세 사람 조합을 이 별명으로 부르며 요즘 예능과 비교
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/62868093
+  best: true
+  text_en: The bungee jump team combo that filmed 24 hours and got just 5 minutes of airtime
+  note_en: Ruliweb humor post comparing the trio with today's variety
+- text: 번지점프 팀 + 유재석
+  note: 약속한 대로 무도스타일 뮤비·형! 어디 가 제설 작업에서 이 셋에 유재석을 투입
+  src: https://namu.wiki/w/%EB%B2%88%EC%A7%80%EC%A0%90%ED%94%84%20%ED%8C%80
+  use: false
+- text: 몸개그계 전설의 3인
+  note: 춘향뎐 특집 그네뛰기로 먼저 묶인 별명
+  src: https://namu.wiki/w/%EB%B2%88%EC%A7%80%EC%A0%90%ED%94%84%20%ED%8C%80
+  use: false

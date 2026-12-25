@@ -1,0 +1,98 @@
+id: kaoryung-kaoryung
+name:
+  ko: 카우룽 카우룽
+  en: Kaurung Kaurung (Misheard 'It Feels Like Autumn')
+aliases:
+- 카오룽 카오룽
+- 가을은 가을인가 보네요
+kind: line
+origin:
+  region: kr
+  source: X(트위터) 말놀이 밈
+  year: 2023
+  who: SNS 이용자
+  line: 카우룽 카우룽
+  look: 가을 사진이나 긴팔 옷 차림에 덧붙이는 짧은 문구
+  verified: web
+  src: https://gogumafarm.kr/%EC%96%B4%EB%8A%90%EB%8D%A7-%EC%B9%B4%EC%9A%B0%EB%A3%BD%EC%B9%B4%EC%9A%B0%EB%A3%BD-%EA%B0%9C%ED%81%B0%EA%B5%AC%EB%A7%A4%EC%9A%94-%EC%9D%B4-%EC%B5%9C%EC%8B%A0-%EB%B0%88%EC%9D%B4-%EB%82%AF/
+  src2: https://www.yugacrew.com/yugawiki/%EC%B9%B4%EC%9A%B0%EB%A3%BD_%EC%B9%B4%EC%9A%B0%EB%A3%BD_%EB%B0%88
+fetch:
+  query:
+  - 카오룽 카오룽 밈
+  - 카우룽 카우룽 뜻
+  urls: []
+  local: null
+meaning: '''가을은 가을인가 보네요''를 잘못 들은 가을 인사'
+explain: 2023년 10월 X(옛 트위터)에서 퍼진 말놀이 밈이다. '가을은 가을인가 보네요'라는 말이 '카우룽 카우룽'처럼 잘못 들렸다는 데서 나왔고, 말 자체에는 뜻이 없다. 날씨가 선선해지거나
+  단풍이 들어 가을이 왔음을 알릴 때 쓴다.
+meaning_en: A playful autumn greeting born from mishearing the Korean for 'it really is autumn' as 'kaurung kaurung.'
+emotion:
+- 귀여움
+- 계절감
+- 장난
+use_when:
+- 아침저녁 바람이 갑자기 선선해져 겉옷을 꺼냈을 때
+- 캠퍼스나 출근길 은행잎·단풍 사진을 올릴 때
+- 친구가 엉뚱하게 잘못 들은 말을 놀리며 따라 쓸 때
+- 가을 한정 음료나 군고구마를 처음 사 먹었을 때
+use_when_en:
+- When the breeze turns cool enough to pull out a jacket
+- When posting a photo of autumn leaves on campus or your commute
+- When teasing a friend who hilariously misheard a normal sentence
+- When buying your first seasonal autumn drink or snack
+avoid:
+- 홍콩 지명 '구룡(카오룽)'을 설명하는 정보 글에서 헷갈리게 쓰기
+- 계절과 상관없는 한여름·한겨울 진지한 안내문
+avoid_en:
+- Mixing it into factual travel posts about Kowloon in Hong Kong
+- Serious off-season notices where the joke makes no sense
+swap:
+  keep:
+  - 가을이 왔다는 맥락
+  - 두 번 반복하는 리듬
+  change:
+  - 뒤에 붙이는 계절 감상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 낙엽·가디건·따뜻한 라떼 컷에 짧게 얹고, 처음 보는 사람을 위해 괄호로 '(가을은 가을인가 보네요)'를 작게 달면 좋다.
+  example:
+    situation: 갑자기 밤공기가 차가워져서 가디건을 꺼냈을 때
+    text: 날씨 벌써 카우룽 카우룽이네
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2023-10
+risk:
+  level: low
+  note: 일상 말을 잘못 들은 데서 나온 말놀이라 자유롭게 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 가을
+  - 날씨
+  - 잘못 들음
+  - 계절 인사
+  see:
+  - 단풍 사진
+  - 가을 옷
+  - SNS 캡션
+  topic:
+  - 말투·대사
+  from:
+  - X(트위터)
+  find:
+  - 가을은 가을인가 보네요 밈
+  - 카우룽 카우룽
+  - 가을 잘못 들은 말
+  - 가을 왔다 밈

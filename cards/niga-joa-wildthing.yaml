@@ -1,0 +1,132 @@
+id: niga-joa-wildthing
+name:
+  ko: 니가 좋아(와일드 씽)
+  en: null
+aliases:
+- 니가 좋아 챌린지
+- 니가 좋아 립싱크
+kind: sound
+origin:
+  region: kr
+  source: 영화 <와일드 씽>(2026-06 개봉) 오정세 연기 최성곤
+  year: 2026
+  who: 오정세(최성곤)
+  line: null
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%eb%94%94%ec%98%a4-%ec%a3%bc%ea%b0%84-%eb%8b%88%ea%b0%80-%ec%a2%8b%ec%95%84-%ec%a7%80%ea%b8%88-%eb%8b%b9%ec%9e%a5-%ec%8d%a8%ec%95%bc%ed%95%98%eb%8a%94-%ec%b5%9c%ec%8b%a0-%ec%9c%a0%ed%96%89-%eb%b0%88/
+fetch:
+  query:
+  - 와일드 씽 니가 좋아 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=iTu8K6WeAKg
+    start: '0:27.0'
+    end: '0:42.0'
+    note: 롯데엔터테인먼트(공식) — '[와일드 씽] 최성곤 니가 좋아 MV'(204초, 2026-06-02). 오정세(최성곤) 솔로곡 MV 공개 뒤 립싱크 챌린지가 퍼졌으나, 챌린지가 쓰는 구간은
+      문서에 없음.
+  - url: https://youtu.be/iTu8K6WeAKg
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 영화 속 캐릭터의 솔로곡 뮤직비디오를 립싱크하는 챌린지.
+explain: 영화 〈와일드 씽〉(2026년 6월 개봉)에서 오정세가 연기한 최성곤의 솔로곡 뮤직비디오를 립싱크하는 챌린지. 사람이나 물건을 향해 진지하게 고백하는 장면에 쓴다.
+meaning_en: A challenge lip-syncing a movie character's solo music video, 'I Like You' (Wild Thing).
+emotion:
+- 진지
+- 코믹
+- 중독
+use_when:
+- 제품·사람을 향한 고백 립싱크
+- 새로 산 노트북을 향해 진지하게 사랑을 고백하는 장면
+- 치킨을 앞에 두고 열렬하게 고백하는 장면
+- 친구에게 장난으로 진지하게 고백 립싱크를 할 때
+use_when_en:
+- Lip-synced confessions to a product or person
+- When you earnestly declare love to your new laptop
+- When you passionately confess your love to fried chicken
+- When you lip-sync a mock love confession to a friend
+avoid:
+- 영화·음원을 길게 쓰기(저작권)
+- 가사를 자막에 옮겨 적기
+- 유행이 지났는데 새 밈처럼 소개하기
+avoid_en:
+- Long use of the film or track (copyright)
+- Copying the lyrics into captions
+- Introducing this dated meme as a new one
+swap:
+  keep:
+  - 진지한 립싱크 톤
+  change:
+  - 고백 대상
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안쪽. 고백 립싱크 컷에서 진지한 톤으로 소리 시작을 첫 박에 맞춘다. 원음 -12~-6dB. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2026-06
+risk:
+  level: high
+  note: 영화와 음원에 저작권이 있어요. 가사를 길게 옮겨 쓰지 마세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 오정세
+  - 최성곤(극중 인물)
+  works:
+  - 와일드 씽(2026-06 개봉 영화)
+  - 이디야·투썸플레이스(브랜드 활용 사례)
+  situations:
+  - 립싱크
+  - 촌스러운데 세련됨
+  - 중독성
+  - 영화 홍보
+  - 챌린지
+  - 수능 금지곡 반응
+  - 애정 고백
+  see:
+  - 남자
+  - 마이크
+  topic:
+  - 영화
+  - 노래
+  from:
+  - 와일드 씽
+  find:
+  - 립싱크 챌린지
+  - 뮤직비디오 립싱크
+  - 영화 속 솔로곡
+  - 남자 가수 연기
+  - 느끼한 노래
+  - 영화 홍보 챌린지
+  - 한국 영화 노래
+  - 입 모양 맞추기
+variants:
+- text: 너무 진심이라 킹받는 니가 좋아 챌린지
+  note: 일반인이 진지하게 따라 부른 챌린지 쇼츠 제목
+  src: https://www.youtube.com/watch?v=eosa8ujTsV0
+  best: true
+  text_en: A 니가 좋아 (I like you) challenge so sincere it's annoying
+  note_en: 'Shorts title: an ordinary person''s earnest take'
+- text: 노래에 맞춘 립싱크 챌린지
+  note: '고구마팜 2026-06-23: 연예인들이 많이 참여해 확산'
+  src: https://gogumafarm.kr/%eb%94%94%ec%98%a4-%ec%a3%bc%ea%b0%84-%eb%8b%88%ea%b0%80-%ec%a2%8b%ec%95%84-%ec%a7%80%ea%b8%88-%eb%8b%b9%ec%9e%a5-%ec%8d%a8%ec%95%bc%ed%95%98%eb%8a%94-%ec%b5%9c%ec%8b%a0-%ec%9c%a0%ed%96%89-%eb%b0%88/
+  use: false
+- text: 브랜드 제품명을 가사 자리에 넣는 개사
+  note: 이디야는 수박 주스('수박 100%'), 투썸플레이스는 아박가토('달콤하고 쌉쌀')에 적용
+  src: https://gogumafarm.kr/%eb%94%94%ec%98%a4-%ec%a3%bc%ea%b0%84-%eb%8b%88%ea%b0%80-%ec%a2%8b%ec%95%84-%ec%a7%80%ea%b8%88-%eb%8b%b9%ec%9e%a5-%ec%8d%a8%ec%95%bc%ed%95%98%eb%8a%94-%ec%b5%9c%ec%8b%a0-%ec%9c%a0%ed%96%89-%eb%b0%88/
+  use: false
+- text: 와일드 씽 니가 좋아 태국 진출 완료
+  note: 해외에서 따라 한 영상을 소개한 쇼츠 제목
+  src: https://www.youtube.com/watch?v=yBDyusMzOR0
+  text_en: Wild Thing '니가 좋아 (I Like You)' has made it to Thailand
+  note_en: Shorts title introducing an overseas cover

@@ -1,0 +1,135 @@
+id: munsonghabnida
+name:
+  ko: 문송합니다
+  en: Munsonghabnida
+aliases:
+- 문송
+- 문과라서 죄송합니다
+- 이송합니다
+- 순송합니다
+- 문풍당당
+- 이풍당당
+- 문송길
+kind: line
+origin:
+  region: kr
+  source: 문과생 자조 유머('문과라서 죄송합니다')
+  year: 2015
+  who: 문과생
+  line: 문송합니다
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EB%AC%B8%EC%86%A1%ED%95%A9%EB%8B%88%EB%8B%A4
+fetch:
+  query:
+  - 문송합니다 유래
+  urls: []
+  local: null
+meaning: 문과라서 죄송하다는 자조 섞인 말
+explain: '''문과라서 죄송합니다''를 줄인 말로 2015년 무렵 생긴 것으로 보인다. 문과생이 취업난을 자조하거나, 수학·과학 얘기를 혼자 못 알아들을 때 스스로를 낮추며 쓴다. 이과 지식 앞에서
+  멋쩍을 때 쓴다.'
+meaning_en: '''Sorry, I''m a humanities major'' — a self-deprecating apology'
+emotion:
+- 자조
+- 체념
+use_when:
+- 공대 친구들이 전공 얘기를 시작해 고개만 끄덕일 때
+- 더치페이 계산을 암산하다 혼자 틀렸을 때
+- 와이파이 고쳐 달라는 부탁에 전원만 껐다 켤 때
+- 채용 공고마다 이공계 우대라고 적혀 있을 때
+use_when_en:
+- When your engineering friends talk shop and you just nod
+- When you botch the mental math for splitting the bill
+- When asked to fix the Wi-Fi and you only reboot it
+- When every job post says STEM preferred
+avoid:
+- 전공·학과를 진짜로 깎아내리는 쪽으로 쓰기
+- 취업난을 놀리는 쪽으로 쓰기
+- 이과 용어 앞 멍한 컷 없이 글자만 쓰기
+avoid_en:
+- Using it to truly put down a major or department
+- Using it to make fun of the tough job market
+- Text only, without a blank-faced shot facing science terms
+swap:
+  keep:
+  - 단어
+  change:
+  - 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 이과 용어 앞에서 멍한 컷 첫 박에 얹는다. 무음.
+  example:
+    situation: 코딩 과제 앞에서
+    text: 문송합니다
+    situation_en: Facing a coding assignment
+    text_en: 문송합니다 (sorry for being a liberal arts major)
+tts:
+  ok: true
+  read: '**문송**합니다~'
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 유시민
+  - 김승원(법무부장관 후보자, 문서 표기)
+  works:
+  - 도전 골든벨(2016-06-26 태양폭풍 문제)
+  - JTBC 뉴스룸 가상통화 긴급토론(2018-01-18)
+  - 채만식 소설 레디메이드 인생
+  - 동아일보 '문송합니다' 칼럼
+  situations:
+  - 이과 지식 모름
+  - 취업난
+  - 문과 자조
+  - 수학·과학
+  - 전공
+  - 자학개그
+  - 면접·취준
+  see:
+  - 문과생
+  topic:
+  - 학교
+  - 줄임말·신조어
+  - 경제·주식
+  from:
+  - 도전 골든벨
+  find:
+  - 문과라서 죄송합니다
+  - 문과생 자조
+  - 취업난 한탄
+  - 이과에 밀림
+  - 전공 자조 유머
+  - 문과 신세 한탄
+  - 대학생 농담
+  - 취업 걱정 유행어
+variants:
+- text: 이송합니다(이과라 죄송합니다)
+  note: 문과 관련 내용에서 난처할 때 쓰는 반대 표현
+  src: https://namu.wiki/w/%EB%AC%B8%EC%86%A1%ED%95%A9%EB%8B%88%EB%8B%A4
+  use: false
+- text: 문풍당당 / 이풍당당
+  note: 인터넷에서 쓴 글이 강한 임팩트를 남겼을 때 문과를 추앙하는 말
+  src: https://namu.wiki/w/%EB%AC%B8%EC%86%A1%ED%95%A9%EB%8B%88%EB%8B%A4
+  use: false
+- text: 문과라서 죄송하다, 문송한데
+  note: 2018-01-18 JTBC 뉴스룸 암호화폐 토론에서 유시민이 쓴 표현
+  src: https://namu.wiki/w/%EB%AC%B8%EC%86%A1%ED%95%A9%EB%8B%88%EB%8B%A4
+  best: true
+  text_en: 'Sorry for being a liberal arts major: 문송한데 (sorry-liberal-arts, but)…'
+  note_en: Used by Rhyu Si-min in a 2018 JTBC crypto debate
+- text: 저는 문과입니다. (치료제 성능은 제가 알 수 없고요)
+  note: 법무부장관 후보자 청문회 답변으로 기사 제목 '문송합니다'가 붙은 사례
+  src: https://namu.wiki/w/%EB%AC%B8%EC%86%A1%ED%95%A9%EB%8B%88%EB%8B%A4
+  text_en: I'm a liberal arts major. (I can't know how well the treatment works)
+  note_en: Minister nominee's hearing answer, headlined '문송합니다'

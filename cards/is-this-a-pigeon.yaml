@@ -1,0 +1,145 @@
+id: is-this-a-pigeon
+name:
+  ko: 이거 비둘기야?
+  en: Is This a Pigeon?
+aliases:
+- 나비 비둘기
+- Is this a butterfly?
+- 이게 비둘기냐
+kind: image
+origin:
+  region: global
+  source: 태양의 용자 파이버드(太陽の勇者ファイバード, 1990) 3화
+  year: 1990
+  who: 카토리 유타로(안드로이드 주인공)
+  line: Is this a pigeon?(영어 자막 오역이 밈의 시작)
+  look: 안경 쓴 애니 남자가 손바닥으로 노란 나비를 가리킴. 라벨 = 남자 몸 위·나비 옆, 아래 자막 "Is this a ___?"
+  verified: local
+  src: https://knowyourmeme.com/memes/is-this-a-pigeon
+fetch:
+  query:
+  - is this a pigeon blank template
+  urls:
+  - url: https://i.imgflip.com/1o00in.jpg
+    start: null
+    end: null
+    note: imgflip 빈 틀 1587x1425 (글자 없음)
+template:
+  url: https://i.imgflip.com/1o00in.jpg
+  page: https://imgflip.com/memetemplate/100777631/Is-This-A-Pigeon
+  file: cache/_templates/is-this-a-pigeon.jpg
+  size:
+  - 1587
+  - 1425
+  blank: true
+  animated: false
+  boxes:
+  - name: 주체(남자)
+    x: 0.04
+    y: 0.64
+    w: 0.36
+    h: 0.2
+    style: outline
+    align: center
+    valign: middle
+  - name: 대상(나비)
+    x: 0.7
+    y: 0.1
+    w: 0.28
+    h: 0.26
+    style: outline
+    align: center
+    valign: middle
+  - name: 아래 질문 자막
+    x: 0.06
+    y: 0.85
+    w: 0.88
+    h: 0.13
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: imgflip 인기 틀 고해상도. 남자·나비 라벨 + 하단 질문 자막.
+meaning: 뻔히 다른 것을 엉뚱하게 알아보고 묻는 짤
+explain: 1990년 애니 '태양의 용자 파이버드' 3화에서 안경 쓴 남자가 나비를 가리키며 비둘기냐고 묻는 장면이다. 남자와 나비에 이름표를 붙여, 무언가를 크게 착각하거나 그게 맞는지 되물을
+  때 쓴다.
+meaning_en: Confidently misidentifying something and asking if it is that
+emotion:
+- 어리둥절
+- 의심
+- 웃김
+use_when:
+- 새내기가 교수님을 복학생 선배로 알고 말을 놓으려 할 때
+- 고수를 깻잎인 줄 알고 한 움큼 쌈에 올릴 때
+- 과자 부스러기를 먹고 이게 저녁인가 싶을 때
+- 낮잠 두 번 잔 걸 자기 관리라고 부를 때
+use_when_en:
+- When a freshman takes the professor for an older student
+- When you pile cilantro into a wrap thinking it's perilla
+- When you eat crumbs and wonder if that was dinner
+- When you call two naps self-care
+avoid:
+- 라벨 없이 쓰기(남자·나비·자막 세 자리가 다 있어야 읽힘)
+- 실존 인물 얼굴을 합성하기
+avoid_en:
+- Using it without labels (man, butterfly and caption all need one)
+- Compositing a real person's face onto it
+swap:
+  keep:
+  - 남자가 나비를 가리키는 구도
+  - 이거 ___? 되묻는 말
+  change:
+  - 남자 라벨
+  - 나비 라벨
+  - 자막 낱말
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 남자에는 착각하는 사람, 나비에는 착각당한 대상을 이름표로 붙이고 아래 자막 '이건 ○○인가?'를 마지막에 띄운다.
+tts:
+  ok: false
+  read: ''
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2011
+risk:
+  level: mid
+  note: 애니메이션 캡처이고 저작권은 선라이즈에 있어요.
+  tags: []
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 이건 비둘기인가?
+  note: 루리웹 '소전) 새는 왜 이름도 없지' 글 본문, 게임 속 새 그림을 두고 씀
+  src: https://bbs.ruliweb.com/etcs/board/300779/read/40873767
+  best: true
+  text_en: Is this a pigeon?
+  note_en: Ruliweb post body about a bird drawing in a game
+- text: ME; EATING 1 TEASPOON OF PEANUT BUTTER; IS THIS DINNER?
+  note: imgflip 사용자 짤. 남자=나, 나비=땅콩버터 한 숟갈
+  src: https://imgflip.com/i/2h705b
+  note_en: 'imgflip user: man=me, butterfly=a spoon of peanut butter'
+labels:
+  see:
+  - 나비
+  - 안경 쓴 남자
+  - 손
+  topic:
+  - 애니·만화
+  - 영어권 밈
+  - 표정 짤
+  from:
+  - 태양의 용자 파이버드
+  find:
+  - 이거 비둘기야
+  - 나비를 비둘기로 착각
+  - 엉뚱하게 잘못 알아봄
+  - 나비 가리키는 애니 남자
+  - 이게 그거 맞아
+  - 오역 밈
+  - 잘못 알아보기

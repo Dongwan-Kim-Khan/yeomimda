@@ -1,0 +1,111 @@
+id: nooryeok
+name:
+  ko: 노오력
+  en: Nooryeok (sarcastic 'try harder!')
+aliases:
+- 노오력이 부족하다
+- 노오오력
+kind: line
+origin:
+  region: kr
+  source: 2015년 무렵 한국 인터넷 커뮤니티에서 퍼진 사회 풍자 말투
+  year: 2015
+  who: null
+  line: 노오력
+  look: '''노력''의 ''노'' 뒤에 ''오''를 길게 늘여 비꼬는 문구'
+  verified: web
+  src: https://namu.wiki/w/%EB%85%B8%EC%98%A4%EB%A0%A5
+  src2: https://m.joongdo.co.kr/view.php?key=20160420000002294
+fetch:
+  query:
+  - 노오력 뜻
+  - 노오력 유래
+  urls: []
+  local: null
+meaning: 구조 문제를 개인의 노력 부족 탓으로 돌릴 때 비꼬는 말
+explain: '''노력''의 모음 ''ㅗ''를 길게 늘인 ''노오력''으로 적는 풍자 표현이다. 2015년 무렵 취업난과 불평등 속에서 청년들의 어려움을 모두 개인 의지 부족 탓으로 돌리는 태도를
+  비꼬며 퍼졌다. ''ㅗ''를 길게 늘이는 말투도 함께 번졌으며, 억지스러운 훈계에 자조 섞어 맞받아칠 때 쓴다.'
+meaning_en: A sarcastic stretched spelling of 'noryeok' (effort) from around 2015, mocking attitudes that blame
+  structural hardship solely on people not trying hard enough.
+emotion:
+- 비꼼
+- 자조
+- 냉소
+- 허탈함
+use_when:
+- 월급은 제자리인데 집값 얘기 끝에 '아껴 쓰면 된다'는 말을 들었을 때
+- 이미 스펙을 잔뜩 쌓았는데 '간절함이 부족하다'는 조언을 들었을 때
+- 밤새 준비한 팀 프로젝트가 억지 기준으로 밀렸을 때
+- 운이 크게 작용한 결과를 전부 본인 노력 덕분이라고 우길 때
+use_when_en:
+- When told to just save more while housing prices keep outpacing flat wages
+- When someone says you lack grit despite already building a packed resume
+- When an all-nighter project loses out to unfair judging criteria
+- When someone credits pure luck entirely to their own hard work
+avoid:
+- 실제로 진심 어린 응원이나 조언을 건네는 자리
+- 열심히 준비하는 사람을 아무 맥락 없이 조롱하는 댓글
+avoid_en:
+- Sincere encouragement or mentoring conversations
+- Mocking people who are genuinely working hard without context
+swap:
+  keep:
+  - '''ㅗ''를 길게 늘인 비꼬는 말투'
+  change:
+  - 부족하다고 비꼴 대상이나 늘일 글자
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: ‘오’ 글자가 옆으로 하나씩 늘어나는 자막 애니메이션으로 비꼬는 억양을 시각적으로 살린다.
+  example:
+    situation: 야근과 주말 공부를 다 하고도 떨어졌다는 글을 보고
+    text: 아직 노오력이 부족했나 봅니다
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 사회를 풍자하는 오래된 유행어라 가볍게 쓸 수 있지만, 세대나 집단 전체를 싸잡아 비난하면 반감을 살 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 사회 풍자
+  - 자조
+  - 취업난
+  - 꼰대 대응
+  see:
+  - 한숨
+  - 이력서
+  - 청년
+  - 빈 지갑
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 말투·대사
+  - 회사
+  from:
+  - 디시인사이드
+  - 헬조선 담론
+  find:
+  - 노력이 부족하다 비꼬는 말
+  - 오 모음 늘려 쓰는 풍자 말투
+  - 헬조선 유행어
+  - 노력충 뜻
+  - 만물노력설
+variants:
+- text: 노오오오오오력이 부족하다
+  note: 모음을 여러 번 늘여 비꼬는 대표 문구
+  src: https://namu.wiki/w/%EB%85%B8%EC%98%A4%EB%A0%A5
+  text_en: You lack effooooort
+  note_en: Stretched sarcastic catchphrase

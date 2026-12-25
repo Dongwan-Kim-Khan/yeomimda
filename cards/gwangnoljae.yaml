@@ -1,0 +1,138 @@
+id: gwangnoljae
+name:
+  ko: 광놀재 (이광수 놀리려고 런닝맨하는 유재석)
+  en: Gwangnoljae
+aliases:
+- 이광수 놀리려고 런닝맨하는 유재석
+- 광수 놀리기
+- 광놀재 시리즈
+kind: format
+origin:
+  region: kr
+  source: 런닝맨 (SBS) / SBS NOW 채널
+  year: null
+  who: 유재석, 이광수
+  line: 윗물이 맑아야 아랫물이 맑지! 내가 보고 배운 게 이런 건데. (광놀재 1탄 중)
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EA%B4%91%EB%86%80%EC%9E%AC
+fetch:
+  query:
+  - 광놀재 런닝맨
+  - 유재석 이광수 광놀재
+  urls:
+  - url: https://www.youtube.com/watch?v=q7Q9DZKVVrI
+    start: '2:09.5'
+    end: '2:17.0'
+    note: SBS NOW(공식) — [런닝맨] 광놀재 1탄(472초, 2019-07-28). 2:07~2:21에 '윗물이 맑아야 아랫물이 맑지'로 시작해 유재석이 맞받아치는 대목이 나옴.
+  local: null
+meaning: 유재석이 이광수를 놀리는 장면 모음
+explain: '''이광수 놀리려고 런닝맨하는 유재석''을 줄인 말로, SBS 영상 시리즈 이름이다. 유재석의 갖가지 장난과 이광수의 억울한 반응이 핵심이다. 한 사람이 다른 한 사람만 골라 끈질기게
+  놀릴 때 쓴다.'
+meaning_en: '''Gwang-nol-jae'': clips of Yoo Jae-suk on Running Man living to tease Lee Kwang-soo.'
+emotion:
+- 웃김
+- 장난
+use_when:
+- 동아리 회장이 유독 한 후배만 지목해 벌칙을 줄 때
+- 언니가 내 옛날 말투를 하루 종일 따라 할 때
+- 보드게임에서 친구가 나만 노리고 공격할 때
+- 점장님이 한가할 때마다 나한테만 장난을 걸 때
+use_when_en:
+- When the club president keeps picking on one junior
+- When your sister mimics your old way of talking all day
+- When a friend targets only you in a board game
+- When the manager pranks only you on slow shifts
+avoid:
+- SBS 영상을 그대로 길게 쓰기(저작권)
+- 놀림이 괴롭힘으로 읽히는 상황에 쓰기
+- 두 사람 구도 없이 한 사람만 쓰기
+avoid_en:
+- Using SBS footage as is, at length (copyright)
+- Situations where the teasing reads as bullying
+- Showing one person only, without the two-person setup
+swap:
+  keep:
+  - 놀리는 쪽 vs 황당한 쪽 구도
+  change:
+  - 인물
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 전체 화면 4초. 한 사람이 장난치고 다른 사람이 황당해하는 두 컷을 박에 맞춰 번갈아 보여 준다. 소리 없음.
+  example:
+    situation: 룸메 놀리는 영상 모음
+    text: 룸메 놀리려고 자취하는 나
+    situation_en: Compilation of teasing my roommate
+    text_en: Me, living on my own just to tease my roommate
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: SBS 영상이라 저작권은 SBS에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 유재석
+  - 이광수
+  - 추성훈
+  - 지석진
+  - 김종국
+  works:
+  - 런닝맨
+  - SBS NOW 채널
+  - 놀면 뭐하니?
+  - 어쩌다 사장2
+  - 더존
+  - 코리아넘버원
+  situations:
+  - 놀리기
+  - 장난
+  - 억울한 리액션
+  - 친구 괴롭히기
+  - 선배 후배
+  - 답답함
+  - 예능
+  see:
+  - 남자
+  - 예능 출연자
+  topic:
+  - 예능
+  - 코미디
+  - 친구
+  from:
+  - 런닝맨
+  - 놀면 뭐하니
+  find:
+  - 장난치는 형 당황하는 동생
+  - 광수 놀리기 모음
+  - 유재석 장난
+  - 황당해하는 표정
+  - 런닝맨 놀리기
+  - 당하는 사람 반응
+  - 놀리는 사람 영상 모음
+  - 예능 장난 시리즈
+variants:
+- text: 지석진 놀리려고 런닝맨하는 유재석 / 김종국 놀리려고 런닝맨하는 유재석
+  note: 이름만 바꾼 자매품
+  src: https://namu.wiki/w/%EA%B4%91%EB%86%80%EC%9E%AC
+  use: false
+- text: 나는… 정말 장난이 30만 개 이상이 있어. 광수한테 다 써 보는 게 내 소원이야.
+  note: 유재석이 추성훈에게 한 말
+  src: https://namu.wiki/w/%EA%B4%91%EB%86%80%EC%9E%AC
+  use: false
+- text: '유재석을 때릴 수 있는 유일한 연예인: 이광수'
+  note: '''유재석 대한민국 싸움왕'' 밈의 카운터로 달리는 댓글'
+  src: https://namu.wiki/w/%EA%B4%91%EB%86%80%EC%9E%AC
+  best: true
+  text_en: 'The only celebrity who can hit Yoo Jae-suk: Lee Kwang-soo'
+  note_en: Comment countering the 'Yoo Jae-suk, fight king' meme

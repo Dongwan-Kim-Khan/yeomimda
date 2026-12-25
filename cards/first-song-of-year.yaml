@@ -1,0 +1,105 @@
+id: first-song-of-year
+name:
+  ko: 새해 첫 곡
+  en: First song of the new year
+aliases:
+- 이루리 역주행
+kind: format
+origin:
+  region: kr
+  source: 새해에 처음 들은 노래가 한 해를 정한다는 놀이
+  year: 2019
+  who: 우주소녀 〈이루리〉
+  line: 새해 첫 곡
+  look: 12월 31일 자정에 맞춰 재생 버튼을 누르는 폰 화면
+  verified: checked
+  src: https://namu.wiki/w/%EC%9D%B4%EB%A3%A8%EB%A6%AC(%EC%9A%B0%EC%A3%BC%EC%86%8C%EB%85%80)
+  src2: https://www.tenasia.co.kr/article/2025123148424
+fetch:
+  query:
+  - 새해 첫 곡 이루리
+  - 새해 첫 곡 추천
+  urls:
+  - url: https://www.youtube.com/watch?v=2Q9G6R2hKIQ
+    start: '1:15.4'
+    end: '1:23.0'
+    note: 〈이루리〉 뮤직비디오 후렴
+  local: null
+meaning: 첫 노래 제목대로 한 해가 풀린다는 놀이
+explain: 새해에 처음 듣는 노래가 한 해를 결정한다는 이야기에서 나온 놀이. 2019년에 나온 우주소녀 〈이루리〉는 해마다 1월 1일 차트에 다시 오른다. 자정에 맞춰 바라는 뜻의 노래를 고를
+  때 쓴다.
+meaning_en: The idea that the first song you hear in the new year sets its luck, so people time it at midnight.
+emotion:
+- 기대
+- 설렘
+- 소원
+use_when:
+- 31일 밤 11시 59분에 재생 버튼 위에 손가락을 올려둘 때
+- 취업 준비 중이라 합격 느낌 나는 곡을 고를 때
+- 자정에 광고가 먼저 나와 첫 곡을 망쳤을 때
+- 친구들과 각자 새해 첫 곡을 단톡방에 올릴 때
+- 알람 소리가 새해 첫 곡이 돼 버렸을 때
+use_when_en:
+- When your thumb hovers over play at 11:59 on New Year's Eve
+- When job hunting and picking a song that sounds like a job offer
+- When an ad plays first at midnight and ruins it
+- When friends post their first songs in the group chat
+- When your alarm tone ends up being your first song
+avoid:
+- 남이 고른 곡을 불길하다고 몰아가기
+- 허락 없이 음원을 영상에 길게 깔기
+avoid_en:
+- Calling someone else's pick bad luck
+- Laying the track under a video without permission
+swap:
+  keep:
+  - 첫 곡이 한 해를 정한다는 설정
+  change:
+  - 고르는 곡과 소원
+edit:
+  layout: full
+  sec: 7.5
+  audio: original
+  note: 카운트다운 숫자 뒤에 재생 버튼 누르는 손을 1초 보여 준다.
+  example:
+    situation: 31일 23시 59분, 재생 버튼을 누르기 직전
+    text: 새해 첫 곡 신중하게 고르는 중
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2020-01
+risk:
+  level: low
+  note: 말과 놀이는 자유롭지만 음원을 깔면 저작권에 걸릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 우주소녀
+  works:
+  - 이루리
+  situations:
+  - 새해
+  - 연말
+  - 소원
+  see:
+  - 폰
+  - 자정
+  - 음악 앱
+  topic:
+  - 노래
+  - 아이돌
+  - 인터넷 문화
+  from:
+  - 이루리
+  find:
+  - 1월 1일 첫 노래
+  - 자정에 듣는 노래
+  - 새해 운세 노래
+  - 해마다 역주행하는 노래

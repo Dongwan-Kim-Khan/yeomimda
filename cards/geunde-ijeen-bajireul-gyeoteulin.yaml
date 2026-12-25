@@ -1,0 +1,129 @@
+id: geunde-ijeen-bajireul-gyeoteulin
+name:
+  ko: 근데 이제 바질을 곁들인
+  en: '''…but now, with basil'' (Human Gangrok-style)'
+aliases:
+- 휴먼강록체
+- ~를 곁들인
+- 제목은 고추장 닭날개 조림으로 하겠습니다
+- 최강록체
+kind: line
+origin:
+  region: kr
+  source: 마스터셰프 코리아 시즌2 (올리브)
+  year: 2013
+  who: 최강록 (셰프)
+  line: 제목은 고추장 닭날개 조림으로 하겠습니다, 근데 이제 바질을 곁들인
+  look: 요리 이름을 담담히 읊다가 '근데 이제 ~를 곁들인'으로 엉뚱한 재료를 붙이는 말투. 화면은 요리 접시·셰프 인터뷰 자막(원본).
+  verified: web
+  src: https://www.womansense.co.kr/news/articleView.html?idxno=61717
+  src2: https://v.daum.net/v/20251202153050785
+fetch:
+  query:
+  - 근데 이제 바질을 곁들인
+  - 휴먼강록체
+  - 최강록 마스터셰프 코리아 바질
+  urls: []
+  local: null
+meaning: '''근데 이제 ~를 곁들인''으로 한 번 비트는 말투'
+explain: 마스터셰프 코리아 2에서 최강록 셰프가 요리 이름을 소개하며 한 말에서 나왔다. 담담한 말투 끝에 엉뚱한 요소를 하나 얹는 틀이라, 두 가지가 뜻밖에 섞인 상황을 소개할 때 쓴다.
+meaning_en: '''...but now with a side of basil'' — adding an unexpected twist to the end of a calm description'
+emotion:
+- 담담
+- 엉뚱
+- 웃김
+use_when:
+- 점심시간인데 팀 회의까지 같이 하게 됐을 때
+- 여행을 갔는데 노트북으로 과제를 해야 할 때
+- 데이트 코스에 친구 이삿짐 나르기가 끼어들었을 때
+- 알바 퇴근길이 갑자기 소나기 달리기가 됐을 때
+use_when_en:
+- When your lunch break comes with a side of team meeting
+- When your trip includes homework on a laptop
+- When your date plan includes hauling a friend's moving boxes
+- When the walk home from work turns into a sprint through rain
+avoid:
+- 출연자 외모·사생활 조롱
+- 방송 원본 영상 통째 사용
+avoid_en:
+- Mocking the cast member's looks or private life
+- Using the whole original broadcast clip
+swap:
+  keep:
+  - '''제목은 ~로 하겠습니다, 근데 이제 ~를 곁들인'' 문형'
+  - 담담한 어조
+  change:
+  - 앞 요리명과 '곁들인' 앞 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 앞말을 차분한 자막으로 띄우고, 반 박 쉰 뒤 '근데 이제 ○○를 곁들인'을 따로 올린다.
+  example:
+    situation: null
+    text: 제목은 기말 벼락치기로 하겠습니다, 근데 이제 AI를 곁들인
+    situation_en: null
+    text_en: 'Title: finals cramming — but now, with AI on the side'
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 방송 영상에는 저작권이 있어요. 대사를 자막으로 쓰거나 직접 따라 하는 건 괜찮아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 최강록
+  works:
+  - 흑백요리사
+  - 마스터셰프 코리아
+  situations:
+  - 제목 소개
+  - 말장난
+  - 곁들임
+  - 조합
+  - 요리
+  see:
+  - 요리
+  - 접시
+  - 셰프
+  - 닭날개
+  topic:
+  - 음식
+  - 예능
+  - 말투·대사
+  from:
+  - 흑백요리사
+  - 마스터셰프 코리아
+  find:
+  - 요리 이름 읊는 말투
+  - 바질을 곁들인
+  - 담담하게 요리 소개
+  - 셰프 인터뷰 말투
+  - 엉뚱한 재료 곁들임
+  - 제목은 이걸로 하겠습니다
+  - 요리사 말장난
+  - 곁들인 말투
+variants:
+- text: 휴식시간 근데 이제 유산소를 곁들인
+  note: 유튜브 영상 제목, 쉬는 시간인데 운동이 섞인 상황
+  src: https://www.youtube.com/watch?v=XSvd-6120vI
+  best: true
+  text_en: Break time, 근데 이제 유산소를 곁들인 (but now with cardio on the side)
+  note_en: YouTube title; a break that has exercise mixed in
+- text: ~를 곁들인 (휴먼강록체)
+  note: '''~~를 곁들인''이라는 말투가 휴먼강록체로 지금까지 회자된다고 우먼센스가 서술'
+  src: https://www.womansense.co.kr/news/articleView.html?idxno=61717
+  use: false
+- text: 솔랭... 근데 이제 루시드를 곁들인...
+  note: 유튜브 프로게이머 채널 영상 제목, 솔로 랭크에 다른 프로가 같이 나온 판
+  src: https://www.youtube.com/watch?v=w1SZ2OPeFO4
+  text_en: Solo queue... 근데 이제 (but now) with Lucid on the side...
+  note_en: pro gamer channel title; another pro in the same game

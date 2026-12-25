@@ -1,0 +1,116 @@
+id: osalhim
+name:
+  ko: 오살힘
+  en: null
+aliases:
+- 오늘을 살아갈 힘
+- 오살힘 얻었다
+kind: line
+origin:
+  region: kr
+  source: X 팬덤에서 시작된 '오살힘'(오늘을 살아갈 힘), 2025 중반부터 사용 흔적
+  note: 2026년 7월에는 트렌드 매체 캐릿의 Z세대 신조어 특집에도 실렸다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/171
+fetch:
+  query:
+  - 오살힘
+  urls: []
+  local: null
+meaning: '''오늘을 살아갈 힘''을 줄인 말'
+explain: X의 팬덤에서 최애 셀카나 귀여운 동물 영상을 보고 하루 버틸 기운을 얻었다고 하던 말을 줄인 것이다. 지금은 덕질이 아니어도 퇴근길 간식처럼 오늘을 버티게 해 주는 작은 즐거움이면 무엇에든
+  쓴다.
+meaning_en: Short for 'the strength to get through today'
+emotion:
+- 힐링
+- 덕질
+use_when:
+- 힘든 하루 끝에 강아지 영상을 보며 기운을 얻을 때
+- 최애 가수의 새 사진 한 장으로 하루를 버틸 때
+- 출근길에 본 아기 고양이 사진이 힘이 될 때
+- 점심에 먹을 떡볶이만 생각하며 오전을 버틸 때
+use_when_en:
+- When a puppy video revives you after a rough day
+- When one new photo of your fave gets you through the day
+- When a kitten photo on the way to work gives you strength
+- When lunch is the only thing carrying you through the morning
+avoid:
+- 실존 최애 사진을 허락 없이 크게 쓰기
+- 낱말 뜻 설명 없이 낱말만 쓰기
+- 진짜 힘든 사람을 위로하는 말처럼 쓰기
+avoid_en:
+- Showing a real fave's photo large without permission
+- Using just the word without explaining what it means
+- Using it like words of comfort for someone truly struggling
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 지친 표정 컷 뒤에 귀여운 사진을 화면 가득 띄우고 '오살힘'을 크게 얹은 다음 표정이 풀린 컷으로 넘긴다.
+  example:
+    situation: 최애 사진 보고 출근
+    text: 오살힘
+    situation_en: Going to work after seeing my fave's photo
+    text_en: 오살힘 (strength to live today)
+tts:
+  ok: true
+  read: '**오살힘** / 얻었다~'
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-6
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 캐릿 Z세대 신조어 특집(2026-07)
+  situations:
+  - 덕질
+  - 힘든 하루
+  - 귀여운 동물
+  - 최애
+  - 작은 기쁨
+  - 퇴근길
+  - 위로
+  topic:
+  - 줄임말·신조어
+  - 덕질
+  find:
+  - 하루 버틸 힘
+  - 최애 보고 힘남
+  - 오늘을 살아갈 힘
+  - 귀여운 사진 보고
+  - 에너지 충전
+  - 힘이 되는 사진
+  - 팬 용어
+  - 하루 살아갈 힘
+variants:
+- text: 여러분들의 오살힘은 무엇인가요
+  note: 디시 아이돌 갤러리 글 제목
+  text_en: What gives you the strength to get through today?
+  note_en: DCInside post title asking readers
+  src: https://gall.dcinside.com/mgallery/board/view/?id=idolism&no=1304403
+  best: true
+- text: 갑자기 피곤이 사라짐 낼 개큰기대로 오살힘 생김
+  note: 디시 글, 내일이 기대돼 기운 난 날
+  text_en: Tiredness suddenly gone, so hyped for tomorrow I got my strength for today
+  note_en: DCInside post, energized by anticipation
+  src: https://gall.dcinside.com/mgallery/board/view/?id=junho&no=174985
+- text: 콘서트 팬미팅 예약 해놓은것도 없어서 삶이 더 고단하구나... 오살힘이 없어
+  note: 디시 글, 기다릴 일정이 없는 아침
+  text_en: No concerts or fan meetings booked, so life is harder... no strength for today
+  note_en: DCInside post on a morning with nothing to look forward to
+  src: https://gall.dcinside.com/mgallery/board/view/?id=minijju&no=30231

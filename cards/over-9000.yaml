@@ -1,0 +1,135 @@
+id: over-9000
+name:
+  ko: It's over 9000!
+  en: It's over 9000
+aliases:
+- over 9000
+- '>9000'
+- 9000 초과
+- 잇쯔 오붤 나인 따우즈은
+kind: line
+origin:
+  region: global
+  source: 드래곤볼 Z (캐나다 오션 영어 더빙)
+  year: null
+  who: 베지터
+  line: '내퍼: 스카우터가 놈의 전투력이 얼마라고 한 거야? 베지터: (스카우터를 부수며) It''s over 9000!!!'
+  look: 베지터가 스카우터를 부수며 외침. 서양 밈
+  verified: web
+  src: https://namu.wiki/w/It's%20over%209000
+fetch:
+  query:
+  - It's over 9000 vegeta
+  urls:
+  - url: https://www.youtube.com/watch?v=SiMHTK15Pik
+    start: null
+    end: null
+    note: '''Its Over 9000!!! [Original Video and Audio]''(17초). 제목으로만 확인했고 17초 전체가 그 장면으로 추정됨. 팬 업로드이며 애니 공식 채널
+      원본은 못 찾음.'
+  local: null
+meaning: 전투력이 한계를 넘었다는 외침. 수치가 터졌을 때 쓰는 대사
+explain: 〈드래곤볼 Z〉 영어 더빙에서 베지터가 스카우터를 부수며 외치는 'It's over 9000!' 대사. 전투력이 한계를 넘었다는 뜻으로, 조회수나 점수가 터졌을 때 쓴다.
+meaning_en: '''It''s over 9000!'' — shouting that a power level broke the limit; used when a number explodes.'
+emotion:
+- 충격
+- 과장
+use_when:
+- 숫자·조회수가 터졌을 때
+- 올린 영상 조회수가 하루 만에 갑자기 터졌을 때
+- 월급날 통장 잔액을 보고 놀랄 만큼 숫자가 많을 때
+- 모의고사 점수가 내 최고 기록을 한참 넘었을 때
+use_when_en:
+- Numbers or views blowing up
+- When your video views suddenly explode in a single day
+- When your balance on payday shows a shocking number
+- When your mock exam score blows past your personal best
+avoid:
+- 수치가 터지지 않은 장면에 쓰기
+- 더빙 원본을 길게 쓰기(저작권)
+- 옛날 밈인데 새 밈처럼 소개하기
+avoid_en:
+- Scenes where no number blows up
+- Using the original dub at length (copyright)
+- Introducing this old meme as a new one
+swap:
+  keep:
+  - 스카우터를 부수는 동작
+  change:
+  - 수치
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 조회수·숫자가 터지는 컷 첫 박에 얹고, 스카우터를 부수는 동작을 같이 쓴다. 무음.
+  example:
+    situation: 조회수 확인
+    text: It's over 9000!!!
+    situation_en: Checking the view count
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 애니메이션 장면과 더빙에 저작권이 있어요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 베지터
+  - 내퍼
+  - 손오공(카카로트)
+  - 브라이언 드러먼드(오션 더빙 베지터 성우)
+  - 호리카와 료(일본판 베지터 성우)
+  - 오프라 윈프리
+  - 프레디 웡
+  works:
+  - 드래곤볼 Z 오션 프로덕션 영어 더빙(캐나다)
+  - 월드 오브 워크래프트 업적 It's Over Nine Thousand!(한국판 이름 초와우저인)
+  - 리그 오브 레전드 이즈리얼 스킨 대사·로그인 대기 문구
+  situations:
+  - 수치 폭발
+  - 전투력
+  - 한계 돌파
+  - 놀라움
+  - 스카우터 터짐
+  - 숫자 과장
+  see:
+  - 남자
+  - 스카우터
+  - 만화 캐릭터
+  topic:
+  - 애니·만화
+  - 게임
+  from:
+  - 드래곤볼
+  find:
+  - 전투력 측정기
+  - 수치가 터짐
+  - 전투력 9000
+  - 측정기 부숨
+  - 놀라는 악당
+  - 엄청 세다
+  - 영어 더빙
+  - 수치 초과
+variants:
+- text: 8,000 이상이다!
+  note: 일본 원본·한국 정발판 등 다른 나라 번역은 8,000 이상, 영어 더빙만 9,000 초과(입 모양 때문이라는 설)
+  src: https://namu.wiki/w/It's%20over%209000
+  use: false
+- text: 9천 이하는 감지가 안 됩니다.
+  note: 리그 오브 레전드 이즈리얼 스킨 도발 대사
+  src: https://namu.wiki/w/It's%20over%209000
+  best: true
+  text_en: Anything under 9,000 can't be detected.
+  note_en: A League of Legends Ezreal skin taunt
+- text: 초와우저인
+  note: 월드 오브 워크래프트 'It's Over Nine Thousand!' 업적의 한국어 이름
+  src: https://namu.wiki/w/It's%20over%209000
+  text_en: Super WoW-yan (초와우저인)
+  note_en: Korean name of WoW's 'Over Nine Thousand!' achievement

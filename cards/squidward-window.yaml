@@ -1,0 +1,141 @@
+id: squidward-window
+name:
+  ko: 창밖 보는 징징이
+  en: Squidward Looking Out the Window
+aliases:
+- Squidward Window
+- 징징이 창문
+- 소외된 징징이
+kind: image
+origin:
+  region: global
+  source: 애니메이션 스폰지밥 네모바지 'That Sinking Feeling' (2010 방영, 2013 Tumblr 밈화)
+  year: 2013
+  who: 징징이·스폰지밥·뚱이
+  line: null
+  look: 한 컷 — 어두운 집 안 창가에서 밖을 내다보는 징징이와 창밖에서 해맑게 노는 스폰지밥·뚱이가 좌우로 함께 보이는 장면.
+  verified: web
+  src: https://knowyourmeme.com/memes/squidward-looking-out-the-window
+  src2: https://imgflip.com/meme/67452763/Squidward-window
+fetch:
+  query:
+  - Squidward looking out the window template
+  - 창밖 보는 징징이 짤
+  urls:
+  - url: https://imgflip.com/meme/67452763/Squidward-window
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/145qvv.jpg
+  page: https://imgflip.com/meme/67452763/Squidward-window
+  file: cache/_templates/squidward-window.jpg
+  size:
+  - 598
+  - 420
+  blank: true
+  animated: false
+  boxes:
+  - name: 소외된 나 (징징이)
+    x: 0.03
+    y: 0.05
+    w: 0.42
+    h: 0.25
+    style: outline
+    align: center
+    valign: middle
+  - name: 즐기는 남들
+    x: 0.48
+    y: 0.56
+    w: 0.46
+    h: 0.25
+    style: outline
+    align: center
+    valign: middle
+  caption: null
+  note: 1컷 빈 틀. 왼쪽에 징징이, 오른쪽에 스폰지밥과 뚱이가 함께 있는 1컷 구도.
+meaning: 남들 노는 걸 창밖으로 지켜보는 징징이 짤
+explain: 애니메이션 '스폰지밥'의 'That Sinking Feeling' 편 장면으로, 2013년 텀블러에서 밈이 됐다. 징징이가 어두운 집 안에서 신나게 노는 스폰지밥과 뚱이를 내다본다. 끼지
+  못하고 구경만 하며 부러울 때 쓴다.
+meaning_en: Feeling left behind indoors while everybody else is out having fun
+emotion:
+- 소외감
+- 부러움
+- 체념
+- 공감
+use_when:
+- 축제 날 노랫소리를 들으며 도서관에서 시험공부를 할 때
+- 주말 알바 중 유리문 너머로 소풍 가는 사람들을 볼 때
+- 다른 반은 일찍 끝났는데 우리 강의만 길어질 때
+- 감기에 걸려 누워 단톡방의 여행 사진을 볼 때
+use_when_en:
+- When you study while festival music plays outside
+- When you watch picnickers pass during a weekend shift
+- When every other class ends early but yours
+- When you lie sick scrolling your friends' trip photos
+avoid: []
+swap:
+  keep:
+  - 어두운 실내 징징이 vs 밖에서 뛰는 둘의 온도차
+  change:
+  - 징징이 위(나/소외 대상)
+  - 스폰지밥·뚱이 위(신난 남들)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 친구들이 노는 컷을 밝게 보여 준 뒤 창가의 나로 넘기며 소리를 작게 줄인다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 스폰지밥 장면이라 저작권은 니켈로디언에 있어요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: (대충 징징이가 창밖으로 뚱이랑 스폰지밥 보는 짤)
+  note: 디시 프리코네 갤 글 본문, 남들만 쓰는 걸 구경하는 처지를 짤 설명으로 대신함
+  src: https://gall.dcinside.com/mgallery/board/view/?id=purikone_redive&no=8028722
+  best: true
+  text_en: (Imagine Squidward watching Patrick and SpongeBob out the window)
+  note_en: DC Princess Connect gallery post body
+- text: pluto / every other planet in the solar system
+  note: 'imgflip 짤: 행성에서 빠진 명왕성이 창밖으로 구경'
+  src: https://imgflip.com/i/atdwik
+  note_en: 'imgflip: demoted Pluto watching from the window'
+- text: MY FRIENDS IN THE SAME CLASSES / ME IN MY CLASSES WITH UNKNOWN PEOPLE
+  note: 'imgflip 올해 인기 짤: 친구들은 같은 반, 나만 모르는 사람들 반'
+  src: https://imgflip.com/i/akjiek
+  note_en: 'imgflip top this year: friends share a class, I got strangers'
+- text: Me still in drivers ed / Everyone else my age driving
+  note: 'imgflip 짤: 또래는 다 운전하는데 나만 아직 운전 교육 중'
+  src: https://imgflip.com/i/b7e34d
+  note_en: 'imgflip: peers all drive, I''m still in driver''s ed'
+labels:
+  see:
+  - 오징어
+  - 창문
+  - 만화 캐릭터
+  topic:
+  - 애니·만화
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 스폰지밥
+  find:
+  - 창밖 보는 캐릭터
+  - 혼자 집에 있음
+  - 남들만 즐거움
+  - 소외감
+  - 부러워하는 눈
+  - 집에서 구경만 함
+  - 친구들은 놀고 있는데

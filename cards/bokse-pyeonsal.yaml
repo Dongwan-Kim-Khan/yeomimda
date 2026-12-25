@@ -1,0 +1,99 @@
+id: bokse-pyeonsal
+name:
+  ko: 복세편살
+  en: Live easy in a complex world (Bokse-pyeonsal)
+aliases:
+- 복잡한 세상 편하게 살자
+kind: line
+origin:
+  region: kr
+  source: 온라인 신조어 (메신저·SNS)
+  year: null
+  who: null
+  line: 복잡한 세상 편하게 살자
+  look: 자막이나 댓글 한 줄로 얹어 쓰는 네 글자 줄임말
+  verified: web
+  src: https://www.ajunews.com/view/20180415145241364
+  src2: https://www.etoday.co.kr/news/view/1672750
+fetch:
+  query:
+  - 복세편살
+  urls: []
+  local: null
+meaning: 복잡한 일에 매달리지 말고 편히 살자는 다짐
+explain: '''복잡한 세상 편하게 살자''의 앞 글자만 딴 줄임말이다. 2018년 아주경제 기사는 이 말을 ''미니멀 라이프''와 함께 묶어 소개했다. 골치 아픈 일을 굳이 키우지 않고 마음 편히
+  넘기기로 했을 때 쓴다.'
+meaning_en: An abbreviation of 'Let's live comfortably in a complicated world,' used when choosing to let go of
+  unnecessary stress.
+emotion:
+- 체념
+- 여유
+- 위로
+use_when:
+- 조별 과제 역할 분담이 꼬여서 그냥 내가 편한 쪽으로 타협할 때
+- 단톡방 논쟁에 끼어들기 귀찮아 읽고 넘기기로 했을 때
+- 퇴근 후 요리 대신 편의점 도시락을 고르며 스스로를 다독일 때
+- 가성비 따지다가 지쳐 제일 무난한 물건을 바로 결제할 때
+use_when_en:
+- When group project roles get tangled and you just pick the easiest compromise
+- When you stay out of a messy group chat argument
+- When you buy a convenience store meal after work instead of cooking
+- When you stop over-comparing prices and just buy the standard option
+avoid:
+- 진지한 사과문이나 책임이 필요한 공지
+- 사건·사고의 원인을 따지는 보도
+avoid_en:
+- Sincere apologies or notices requiring accountability
+- Reports examining the cause of an accident or incident
+swap:
+  keep:
+  - 복잡한 고민을 접어 두는 태도
+  change:
+  - 편하게 넘기기로 한 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 귀찮은 상황을 짧게 보여 준 뒤 자막으로 한 박자 늦게 띄운다.
+  example:
+    situation: 밀린 설거지는 내일로 미루고 누웠을 때
+    text: 복세편살…
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 일상적인 줄임말이라 저작권 걱정 없이 편하게 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 포기
+  - 타협
+  - 위로
+  - 피로
+  see:
+  - 자막
+  - 네 글자
+  - 줄임말
+  topic:
+  - 줄임말·신조어
+  - 회사
+  - 학교
+  - 친구
+  from:
+  - 온라인 신조어
+  find:
+  - 복잡한 세상 편하게 살자 줄임말
+  - 스트레스 덜 받자는 네 글자
+  - 마음 비우고 대충 살자 신조어
+  - 복세편살 네 글자

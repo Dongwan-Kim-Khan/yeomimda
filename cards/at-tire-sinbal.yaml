@@ -1,0 +1,100 @@
+id: at-tire-sinbal
+name:
+  ko: 앗! 타이어 신발보다 싸다
+  en: Whoa! Tires cheaper than shoes
+aliases:
+- 앗! 타이어 신발보다 싼 곳
+- 타이어뱅크 신발보다
+kind: line
+origin:
+  region: kr
+  source: 타이어뱅크 매장 간판·광고 문구
+  year: 1999
+  who: 타이어뱅크
+  line: 앗! 타이어 신발보다 싼 곳
+  look: 도로변 타이어 매장 간판과 펼침막에 크게 적힌 가격 홍보 문구
+  verified: web
+  src: https://namu.wiki/w/%ED%83%80%EC%9D%B4%EC%96%B4%EB%B1%85%ED%81%AC
+  src2: https://h21.hani.co.kr/arti/society/society_general/23422.html
+fetch:
+  query:
+  - 앗 타이어 신발보다 싸다
+  - 타이어뱅크 슬로건
+  urls: []
+  local: null
+meaning: 가격이 터무니없이 싸 보일 때 과장해 빗대는 광고 문구
+explain: 타이어 유통업체 타이어뱅크가 1999년부터 내건 슬로건 '앗! 타이어 신발보다 싼 곳'에서 퍼진 말이다. 운동화·구두보다 타이어 값이 더 싸다는 대비로 도로변 간판에 자주 보여 익숙해졌다.
+  물건 값이 예상 밖으로 싸거나 과장된 할인 문구를 패러디할 때 쓴다.
+meaning_en: A famous 1999 Korean tire-chain slogan comparing tires to shoe prices, parodied when talking about shockingly
+  cheap deals.
+emotion:
+- 과장
+- 놀람
+- 웃김
+use_when:
+- 중고 거래나 특가 세일에서 말도 안 되게 싼 가격을 봤을 때
+- 식당 간판이나 동네 홍보 문구가 지나치게 자극적으로 보일 때
+- 친구에게 물건 살 때 가격 비교 드립을 치고 싶을 때
+- 게임 아이템이나 굿즈가 예상보다 훨씬 싸게 풀렸을 때
+use_when_en:
+- When you spot an unbelievably cheap secondhand or flash-sale price
+- When a neighborhood shop banner looks overly dramatic
+- When joking about price comparisons with a friend while shopping
+- When an in-game item or piece of merch drops way cheaper than expected
+avoid:
+- 실제 브랜드의 법적 분쟁이나 논란을 가볍게 희화화하는 영상
+- 상표권이 걸린 간판 문구를 그대로 상업 광고에 쓰는 일
+avoid_en:
+- Videos making light of real legal disputes involving the brand
+- Copying the trademarked banner slogan directly into commercial ads
+swap:
+  keep:
+  - '''앗! ~ ○○보다 싸다''는 가격 대비 구조'
+  change:
+  - 비교하는 두 물건
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 노란·빨간 굵은 글씨로 간판 느낌을 내고 1.5초쯤 짧게 띄운다.
+  example:
+    situation: 편의점 마감 할인 도시락이 1천 원대로 내려온 걸 봤을 때
+    text: 앗! 도시락 삼각김밥보다 싸다
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 문구 자체는 패러디로 자주 쓰이지만 특정 브랜드 간판이나 글씨체를 상업 홍보에 그대로 쓰는 건 주의하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 할인
+  - 가격 비교
+  - 간판
+  - 과장
+  see:
+  - 간판
+  - 펼침막
+  - 타이어 매장
+  topic:
+  - 광고
+  - 말투·대사
+  - 쇼핑
+  from:
+  - 타이어뱅크
+  find:
+  - 도로변 타이어 매장 문구
+  - 신발보다 싼 타이어
+  - 옛날 간판 드립
+  - 앗 신발보다 싸다

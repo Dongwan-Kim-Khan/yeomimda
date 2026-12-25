@@ -1,0 +1,131 @@
+id: gg-ez-challenge
+name:
+  ko: GG EZ 챌린지
+  en: null
+aliases:
+- GG이지
+- GG EZ 챌린지(M.Sasuke)
+- GGEZ챌린지
+kind: format
+origin:
+  region: kr
+  source: M.Sasuke 'GG EZ'(2026-05), 6월 초 안무가 lulu_lunapi의 손동작 안무로 챌린지 형성
+  year: 2026
+  who: M.Sasuke(곡) · lulu_lunapi(안무)
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/143
+fetch:
+  query:
+  - GG EZ 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=6lN51mwvuA8
+    start: '0:00.0'
+    end: '0:11.0'
+    note: M.Sasuke(공식) — GG EZ Lyrics Video EN/KR/JP(2:48, 2026-05-30). 챌린지 음원은 곡 시작 0:00~0:11 구간. 챌린지 장면은 TREASURE
+      공식 쇼츠에 있음.
+  - url: https://www.youtube.com/watch?v=EaKAaWZxQFw
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=OOZemiWdrYI
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: '''GG EZ'' 노래에 맞춰 게임기를 쥔 듯 손을 놀리는 춤'
+explain: M.Sasuke가 2026년 5월에 낸 곡 'GG EZ'에 6월 초 한 안무가가 손춤을 붙이면서 챌린지가 됐다. 제목은 게임에서 쉽게 이겼다는 말이고, 여러 아이돌이 따라 췄다. 가볍게
+  이긴 티를 내거나 둘이 손을 맞춰 놀 때 쓴다.
+meaning_en: A summer 2026 dance challenge doing game-controller hand moves to M.Sasuke's catchy music.
+emotion:
+- 게이머
+- 손동작
+use_when:
+- 게임에서 압승하고 여유롭게 뽐낼 때
+- 랭크 게임 연승을 손짓으로 자랑할 때
+- 친구나 연인과 좌우를 맞춰 춤을 찍을 때
+- 어렵다던 과제를 순식간에 끝냈을 때
+use_when_en:
+- When you crush a match and show off
+- When you flaunt a ranked win streak with your hands
+- When you film a mirrored dance with a friend or partner
+- When you breeze through a task everyone called hard
+avoid:
+- 음악 저작권을 확인하지 않고 공모전·광고에 쓰기
+- 안무 없이 곡만 쓰기
+- 게임 컨트롤러 동작 없이 일반 손동작으로 쓰기
+avoid_en:
+- Contest entries or ads (music copyright)
+- Using only the song without the dance
+- Ordinary hand moves instead of the game-controller moves
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 승리 화면 컷 뒤에 상반신 정면으로 두 손 동작을 박자에 맞춰 넣고, 끝에 'GG EZ'와 게임기 이모지를 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-6
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - M.Sasuke(엠사스케)
+  - lulu_lunapi(안무가)
+  - 트레저 하루토
+  - 트레저 요시
+  - TWS 경민
+  - 스테이씨 아이사
+  - 있지 예지
+  - 아일릿 이로하
+  - 라이즈 쇼타로
+  works:
+  - M.Sasuke 'GG EZ'(곡, 2026.5)
+  situations:
+  - 게임
+  - 손동작 챌린지
+  - 아이돌 챌린지
+  - 쉬운 승리
+  - Good Game Easy
+  - 커플 영상
+  - 컨트롤러
+  see:
+  - 손
+  - 컨트롤러
+  - 게임기
+  topic:
+  - 틱톡 챌린지
+  - 게임
+  - 노래
+  find:
+  - 게임 컨트롤러 손동작
+  - 손가락 움직이는 영상
+  - 지지이지 노래
+  - 게임 하는 척 춤
+  - 컨트롤러 흉내 챌린지
+  - 게임 이겼을 때 말
+  - 숏폼 손동작 춤
+variants:
+- text: 'GG YE-Z🐈‍⬛🏹  #ITZY #YEJI #예지 #GGEZ'
+  note: 'ITZY 공식 틱톡 GG EZ 챌린지 캡션: ''EZ'' 자리에 멤버 이름(예지)을 넣은 말장난'
+  src: https://knowyourmeme.com/memes/gg-ez-by-kaien-sugar-msasuke
+  best: true
+  text_en: 'GG YE-Z🐈‍⬛🏹 #ITZY #YEJI #GGEZ'
+  note_en: 'ITZY TikTok caption: pun putting Yeji''s name in "EZ"'
+- text: GG PHONKIN EZ 🤣🤣
+  note: 틱톡 유저가 이 곡을 퐁크로 리믹스해 올린 영상 캡션
+  src: https://knowyourmeme.com/memes/gg-ez-by-kaien-sugar-msasuke
+  note_en: TikTok caption on a phonk remix of the song

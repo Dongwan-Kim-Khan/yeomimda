@@ -1,0 +1,106 @@
+id: npc-meme
+name:
+  ko: NPC (회색 얼굴)
+  en: NPC Wojak
+aliases:
+- NPC
+- NPC 워작
+- 현실판 NPC
+- NPC meme
+kind: image
+origin:
+  region: global
+  source: 4chan /v/·/pol/ (워작 변형 캐릭터)
+  year: 2018
+  who: (익명 4chan 이용자)
+  line: null
+  look: 회색 피부에 표정 없이 앞만 멍하니 보는 단순한 만화 얼굴
+  verified: web
+  src: https://knowyourmeme.com/memes/npc-wojak
+  src2: https://www.meme.com/memes/npc-wojak
+fetch:
+  query:
+  - NPC Wojak
+  - NPC meme
+  urls: []
+  local: null
+meaning: 정해진 대사·행동만 반복하는 사람이나 유행을 그대로 따라 하는 태도
+explain: 게임 속 비플레이어 캐릭터(NPC)처럼 정해진 패턴대로만 움직이는 사람을 빗댄 그림이다. 2016년 4chan 게임 게시판 글에서 개념이 나왔고, 2018년 9월 회색 워작 얼굴이 붙어
+  번졌다. 2018년 말 미국 정치 조롱에 쓰여 논란이 일기도 했으나, 일상에서는 대사만 되풀이하는 모습을 놀릴 때 쓴다.
+meaning_en: A blank grey Wojak face based on video game NPCs, depicting people who repeat scripted lines or habits.
+emotion:
+- 무표정
+- 비꼼
+- 공감
+- 웃김
+use_when:
+- 월요일 아침 회사 엘리베이터에서 다들 똑같이 '주말 순삭이네요'만 할 때
+- 카페 알바 중 매번 같은 인사말과 영수증 멘트를 영혼 없이 되풀이할 때
+- 누군가 유행하는 릴스 멘트만 하루 종일 똑같이 따라 할 때
+- 대화 상대가 내 말은 안 듣고 준비된 대답만 기계적으로 내놓을 때
+use_when_en:
+- When everyone in the Monday elevator says 'the weekend flew by' on autopilot
+- When you repeat the exact same cafe greeting and receipt line on your shift
+- When a friend recites the same viral Reel catchphrase all day long
+- When someone ignores your question and gives a canned, scripted answer
+avoid:
+- 정치 성향이 다른 사람을 비인간적으로 몰아가는 공격 게시물
+- 특정 인물·집단을 조롱하려고 회색 얼굴을 합성하기
+avoid_en:
+- Dehumanizing political opponents
+- Editing the blank face onto real individuals to mock them
+swap:
+  keep:
+  - 감정 없는 회색 정면 얼굴
+  change:
+  - 기계처럼 반복하는 대사·상황
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 똑같은 대사가 2~3번 나올 때마다 얼굴을 점점 확대해 넣으면 기계적인 느낌이 살아난다.
+  example:
+    situation: 점심 메뉴 물어봤더니 일주일 내내 '아무거나'만 답하는 친구
+    text: (무표정 회색 얼굴)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2018-10
+risk:
+  level: mid
+  note: 2018년 미국 정치 조롱에 쓰였던 이력이 있어, 일상적인 반복 멘트 농담 정도로만 쓰는 게 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 워작
+  works: []
+  situations:
+  - 무표정
+  - 반복
+  - 영혼 없음
+  - 따라 하기
+  see:
+  - 회색 얼굴
+  - 무표정
+  - 단순한 그림
+  topic:
+  - 영어권 밈
+  - 게임
+  - 표정 짤
+  - 캐릭터
+  - 인터넷 문화
+  from:
+  - 4chan
+  find:
+  - 회색 무표정 남자 짤
+  - 영혼 없는 알바 밈
+  - 게임 NPC 같은 사람
+  - 생각 없는 회색 얼굴
+  - wojak grey face

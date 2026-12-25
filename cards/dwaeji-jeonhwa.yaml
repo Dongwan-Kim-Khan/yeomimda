@@ -1,0 +1,110 @@
+id: dwaeji-jeonhwa
+name:
+  ko: 돼지 전화
+  en: John Pork Is Calling
+aliases:
+- 존 포크
+- John Pork
+- John Pork is calling
+kind: scene
+origin:
+  region: global
+  source: 인스타그램 가상 캐릭터 John Pork(2018) · 틱톡 전화 수신 밈(2023)
+  year: 2023
+  who: John Pork
+  line: John Pork is calling
+  look: 사람 몸에 돼지 얼굴을 한 캐릭터 셀카 위로 스마트폰 전화 수신 화면(거절·수락 버튼)이 뜬 장면
+  verified: checked
+  src: https://knowyourmeme.com/memes/john-pork
+  src2: https://thetab.com/2023/03/30/john-pork-is-calling-tiktok-meme
+fetch:
+  query:
+  - John Pork is calling
+  - 돼지 전화 짤
+  urls:
+  - url: https://www.youtube.com/watch?v=s_rUYxT8_xI
+    start: '0:00.0'
+    end: '0:06.5'
+    note: John Pork에게 전화가 왔다가 거절 버튼을 누르자 표정이 굳는 장면
+  local: null
+meaning: 돼지 얼굴 캐릭터에게 뜬금없이 전화가 오는 장난
+explain: 2018년 인스타그램에 등장한 돼지 머리 가상 캐릭터 '존 포크(John Pork)' 셀카에 2023년 틱톡에서 전화 수신 화면과 벨 소리를 얹으며 유행했다. 기묘하게 웃기면서도 살짝
+  오싹한 분위기라, 받기 싫은 연락이나 뜬금없는 친구의 호출을 놀릴 때 쓴다.
+meaning_en: A viral TikTok meme showing a creepy-funny fake incoming phone call from 'John Pork,' a CGI pig-headed
+  virtual influencer.
+emotion:
+- 기괴
+- 황당
+- 웃김
+- 난감
+use_when:
+- 받을까 말까 망설여지는 뜬금없는 연락이나 스팸 전화가 올 때
+- 주말에 알바 사장님이나 팀장님에게서 부재중 전화가 찍혀 있을 때
+- 친구가 심심할 때마다 계속 전화나 영상통화를 걸며 괴롭힐 때
+- 수업이나 회의 중 조용해야 할 타이밍에 폰이 울려 당황할 때
+use_when_en:
+- When a suspicious or random phone call pops up on your screen
+- When your boss calls out of the blue on your day off
+- When a friend relentlessly spam-calls you out of boredom
+- When your phone rings loudly during a quiet lecture or meeting
+avoid:
+- 특정 사람의 외모를 돼지에 빗대어 놀리는 용도
+- 진짜 사칭·피싱 전화처럼 꾸며 상대를 속이기
+avoid_en:
+- Mocking a real person's appearance by comparing them to a pig
+- Making it look like a real scam or impersonation call to fool someone
+swap:
+  keep:
+  - 돼지 얼굴 캐릭터 셀카 + 전화 수신 화면
+  - 전화를 거절·수락할지 망설이는 리듬과 벨 소리
+  change:
+  - 발신자 이름(교수님·팀장님·과제·월요일 등)
+edit:
+  layout: hero
+  sec: 6.5
+  audio: original
+  note: 전화 벨 소리와 함께 수신 화면을 3초 보여 준 뒤, 거절을 누르는 순간 정적이나 표정 반전을 넣는다.
+  example:
+    situation: 쉬는 날 오전 9시에 알바 대타 구한다는 연락이 울릴 때
+    text: John Pork is calling
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2023-03
+risk:
+  level: mid
+  note: 가상 캐릭터 이미지와 틱톡 효과음이 엮인 밈이라 상업 영상에서는 직접 만든 화면으로 바꾸는 게 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - John Pork
+  works: []
+  situations:
+  - 전화 수신
+  - 스팸 전화
+  - 호출 공포
+  - 불쾌한 골짜기
+  see:
+  - 돼지 얼굴
+  - 전화 화면
+  - 거절 버튼
+  topic:
+  - 표정 짤
+  - 영어권 밈
+  - 효과음
+  - 스마트폰·메신저
+  from:
+  - 인스타그램
+  - 틱톡
+  find:
+  - 돼지한테 전화 오는 짤
+  - 존 포크 전화
+  - 받으면 큰일 나는 전화
+  - 기괴한 돼지 사람
+  - john pork calling

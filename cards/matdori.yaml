@@ -1,0 +1,103 @@
+id: matdori
+name:
+  ko: 맛도리
+  en: Matdori (Tasty Treat)
+aliases:
+- 맛돌이
+kind: line
+origin:
+  region: kr
+  source: 온라인 커뮤니티·맘카페 신조어
+  year: null
+  who: 특정 인물 없음
+  line: 맛도리
+  look: (글·자막에서 쓰는 낱말, 고정 장면 없음)
+  verified: web
+  src: https://namu.wiki/w/%EC%A4%8C%EB%A7%88%EC%B2%B4
+  src2: https://www.newspim.com/news/view/20230802000692
+fetch:
+  query:
+  - 맛도리 뜻
+  - 맛도리 유래
+  urls: []
+  local: null
+meaning: '''맛있는 음식''이나 ''맛있다''를 친근하게 부르는 말'
+explain: '''맛있는 음식''이나 ''맛있다''를 친근하게 부르는 신조어다. 맘카페에서 자주 쓰는 말로 꼽혔고 지금은 인터넷 전반과 예능 자막에도 쓰인다. 국어사전에는 없고 어원도 분명하지 않다.
+  음식이 입에 착 붙어 추천하고 싶을 때 쓴다.'
+meaning_en: A playful Korean slang noun for tasty food or 'delicious', widely used online and in variety show captions;
+  its origin is unclear.
+emotion:
+- 만족
+- 친근
+- 감탄
+use_when:
+- 편의점 신상 디저트가 생각보다 훨씬 맛있었을 때
+- 냉장고를 털어 만든 야식 조합을 자랑할 때
+- 알바 끝나고 동료에게 야식 메뉴를 추천할 때
+- 친구에게 자주 가는 분식집을 소개할 때
+use_when_en:
+- When a new convenience store dessert tastes much better than expected
+- When showing off a snack combo made from leftovers
+- When recommending a post-shift snack to coworkers
+- When introducing your go-to snack shop to a friend
+avoid:
+- 공문서나 교과서식 격식 있는 식음료 안내문
+- 확인되지 않은 특정 어원을 사실처럼 단정하는 글
+avoid_en:
+- Formal documents or textbook-style food descriptions
+- Claims presenting one disputed etymology as proven fact
+swap:
+  keep:
+  - 맛도리 낱말
+  - 귀엽고 가벼운 추천 톤
+  change:
+  - 가리키는 음식이나 콘텐츠
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 음식 클로즈업 위에 작은 강조 자막으로 1~2초만 얹는다.
+  example:
+    situation: 학교 앞 분식집 신메뉴를 한 입 먹고
+    text: 여기 떡볶이 진짜 맛도리다
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 누구나 쓰는 말이라 저작권 걱정은 없지만, 어원 논란이 있어 공식 글에는 피하는 편이 나아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 맛집 추천
+  - 먹방
+  - 디저트
+  - 칭찬
+  - 일상 대화
+  see:
+  - 자막
+  - 음식
+  - 후기
+  topic:
+  - 말투·대사
+  - 예능
+  - 줄임말·신조어
+  - 음식
+  from:
+  - 맘카페
+  - 온라인 커뮤니티
+  find:
+  - 맛있는 음식 신조어
+  - 맛있다 줄임말 비슷한 말
+  - 예능 자막 맛 표현
+  - 맛집 후기 유행어

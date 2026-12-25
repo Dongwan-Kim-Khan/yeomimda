@@ -1,0 +1,114 @@
+id: kinggat-general
+name:
+  ko: 킹갓제너럴
+  en: King-God-General (over-the-top praise)
+aliases:
+- 킹갓엠페러제너럴
+- 킹갓엠페러제너럴충무공마제스티
+- 퀸갓제너럴
+kind: line
+origin:
+  region: kr
+  source: 온라인 게임·스포츠 커뮤니티 수식어 문화
+  year: 2016
+  who: ''
+  line: 킹갓제너럴 ○○
+  look: 칭찬할 대상 이름 앞에 왕·신·장군 같은 칭호를 띄어쓰기 없이 줄줄이 붙이는 글자 밈.
+  verified: web
+  src: https://ohfun.net/?ac=article_view&entry_id=20368
+  src2: https://namu.wiki/w/%ED%82%B9%EC%99%95%EC%A7%B1
+fetch:
+  query:
+  - 킹갓제너럴
+  - 킹갓엠페러제너럴충무공마제스티
+  urls: []
+  local: null
+meaning: 최고급 칭호를 줄줄이 붙여 과하게 치켜세우는 말
+explain: 왕·신·황제·장군·충무공·폐하 같은 존칭을 끝없이 이어 붙여 대상을 띄워 주는 인터넷 말투다. 해외축구 갤러리의 킹갓 표현이 오버워치 팬덤 등을 거치며 길게 부풀었다. 대단한 활약에 호들갑스럽게
+  박수 치거나 망한 실수를 반어적으로 비꼴 때 쓴다.
+meaning_en: Stacking grand titles like 'King', 'God', and 'General' in front of a name to lavishly praise—or sarcastically
+  tease—someone.
+emotion:
+- 과장
+- 찬양
+- 비꼼
+- 웃김
+use_when:
+- 팀 프로젝트 마감 직전에 동기 한 명이 PPT 전체를 살려 냈을 때
+- 한타에서 혼자 트리플킬을 따낸 친구를 채팅으로 띄워 줄 때
+- 다 탄 계란말이를 내민 룸메이트를 반어적으로 놀릴 때
+- 전공 시험 예상 문제를 정확히 짚어 준 선배에게 고마워할 때
+- 카페 알바 피크 타임에 설거지를 싹 비워 준 매니저를 칭찬할 때
+use_when_en:
+- When one teammate rescues the entire group-project slide deck right before the deadline
+- When hyping up a friend in chat after they score a solo triple kill
+- When sarcastically praising a roommate who just served burnt rolled eggs
+- When thanking a senior who nailed the exact exam topics
+- When applauding a cafe manager who clears the whole sink during peak rush
+avoid:
+- 진지한 수상 소감이나 공식 보도자료 문장
+- 실제 사고나 큰 피해를 낸 사람을 반어적으로 조롱하는 글
+avoid_en:
+- Formal press releases or serious award speeches
+- Sarcastic jabs at someone who caused real harm or an accident
+swap:
+  keep:
+  - 킹·갓·제너럴 같은 거창한 수식어 나열
+  change:
+  - 뒤에 붙는 이름이나 엠페러·충무공 같은 추가 칭호
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 긴 수식어를 화면 가득 빠르게 타이핑하거나 자막 한 줄씩 쌓아 올리면 과장된 느낌이 산다.
+  example:
+    situation: 야근 직전 버그를 한 줄로 고친 사수에게
+    text: 킹갓제너럴엠페러 사수님
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 커뮤니티에서 자연스럽게 굳은 말투라 저작권 걱정 없이 편하게 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 오버워치
+  situations:
+  - 극찬
+  - 과장
+  - 반어
+  - 게임
+  - 감사
+  see:
+  - 긴 수식어
+  - 자막
+  - 댓글
+  topic:
+  - 게임
+  - 말투·대사
+  - 줄임말·신조어
+  - 인터넷 문화
+  from:
+  - 킹갓
+  find:
+  - 이름 앞에 칭호 줄줄이
+  - 킹갓엠페러
+  - 과한 칭찬 드립
+  - 킹왕짱 진화형
+  - 반어법 칭찬
+variants:
+- text: 킹갓제너럴 세종머왕의 한글 갓띵작
+  note: 한글날 인터넷 신조어를 다룬 뉴스1 기사 제목
+  src: https://www.news1.kr/society/general-society/4081696
+  text_en: King-God-General Sejong the Great's God-tier masterpiece Hangul
+  note_en: News1 headline covering Korean internet slang around Hangul Day

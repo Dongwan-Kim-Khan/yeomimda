@@ -1,0 +1,133 @@
+id: gologban-tongsin
+name:
+  ko: 골반통신
+  en: Pelvis Communication (Ppongwi)
+aliases:
+- 골반이 안 멈추는데 어떡해
+- '골반통신: 이상 감지'
+- 가속 모드 진입
+- 내 골반이 멈추지 않는 탓일까
+- 후야 골반
+kind: format
+origin:
+  region: kr
+  source: 크리에이터 퐁귀의 상황극 시리즈 '골반이 안 멈추는데 어떡해…' (골반통신)
+  year: 2025
+  who: 퐁귀
+  line: '골반통신: 이상 감지 / 가속 모드 진입!'
+  look: '''골반이 멈추지 않는 병''에 걸린 설정. 말풍선 자막(''골반통신: 이상 감지'', ''가속 모드 진입!'')과 함께 골반 춤을 추는 AI풍 세계관 영상. BGM은 AOA ''짧은
+    치마''.'
+  verified: checked
+  src: https://maily.so/trendaword/posts/3jrk3pyez51
+  src2: https://gogumafarm.kr/2025%eb%85%84%ec%97%94-%ec%95%84%ec%a3%bc-%eb%a7%8e%ec%9d%80-%eb%b0%88%ec%9d%b4-%ec%9e%87%ec%97%87%ec%8a%a8-%ec%98%ac%ed%95%b4%eb%a5%bc-%eb%92%a4%ed%9d%94%eb%93%a0-%eb%b0%88-%ec%b4%9d/
+fetch:
+  query:
+  - 골반통신 퐁귀
+  - 골반이 안 멈추는데 어떡해
+  - 퐁귀 골반통신
+  urls:
+  - url: https://www.youtube.com/watch?v=LOXxPH4Zi4w
+    start: '0:11.0'
+    end: '0:16.0'
+    note: 퐁귀(공식) — 퐁귀 본인 채널 통합본에서 분홍 방 배경 춤과 말풍선 자막 '내 골반이 멈추지 않는 탓일까? ㅜ.ㅜ'가 뜨는 장면
+  local: null
+meaning: 골반이 멋대로 움직인다는 설정의 상황극
+explain: 크리에이터 퐁귀의 '골반이 안 멈추는데 어떡해' 시리즈에서 2025년에 퍼졌다. AOA '짧은 치마'에 맞춰 춤추며 '골반통신' 말풍선으로 이상 감지를 알린다. 무언가에 몸이나 마음이
+  먼저 반응한 것을 시스템 알림처럼 표현할 때 쓴다.
+meaning_en: A skit where your hips move on their own, announced like a system alert
+emotion:
+- 신남
+- 웃김
+- 중독
+use_when:
+- 일하는 중에 휴대폰 급여 알림이 울렸을 때
+- 새로 배운 줄임말을 친구가 써서 귀가 번쩍 뜨일 때
+- 실수로 친구 과제 파일을 덮어쓰고 미안함이 밀려올 때
+- 자습실에서 옆자리 치킨 배달 냄새를 맡았을 때
+use_when_en:
+- When a payday alert buzzes mid-work
+- When a friend drops new slang and your ears perk up
+- When guilt hits after overwriting a friend's assignment
+- When you smell someone's fried chicken in the study room
+avoid:
+- 성적 암시로 쓰기
+avoid_en:
+- Using it as a sexual innuendo
+swap:
+  keep:
+  - '''골반통신: ○○ 감지'' 알림 말투'
+  change:
+  - 감지 대상 낱말(미안함, 신조어, 월급)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: '하던 일을 멈춘 얼굴 컷 옆에 ''골반통신: 퇴근 감지'' 말풍선을 띄우고, 춤 대신 의자가 들썩이는 정도로 표현한다.'
+  example:
+    situation: 월급 들어온 날
+    text: '골반통신: 월급 입금 감지'
+    situation_en: Payday
+    text_en: '골반통신 (hip signal): salary deposit detected'
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-10
+risk:
+  level: mid
+  note: 크리에이터 영상과 AOA 음원이 원본이에요. 골반 춤은 선정적으로 보이지 않게 말투만 가져오세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 퐁귀
+  works:
+  - 골반이 안 멈추는데 어떡해… 시리즈
+  - AOA '짧은 치마'
+  situations:
+  - 신남
+  - 춤
+  - 감지
+  - 알림
+  - 중독
+  - 몸이 저절로
+  see:
+  - 춤
+  - 골반
+  - 말풍선
+  - 여성
+  topic:
+  - 춤
+  - AI·기술
+  - 인터넷 문화
+  from:
+  - AOA
+  find:
+  - 골반이 멈추지 않는 영상
+  - 골반 춤 AI 영상
+  - 이상 감지 자막
+  - 가속 모드 진입
+  - 멈추지 않는 춤
+  - AI 세계관 영상
+  - 골반 안 멈춰
+  - 병에 걸린 척 춤
+variants:
+- text: '골반통신 : 미안함 감지'
+  note: 뉴스레터 트렌드어워드 439호에 실린 예
+  src: https://maily.so/trendaword/posts/3jrk3pyez51
+  best: true
+  text_en: '골반통신 (Pelvis Comms): feeling sorry detected'
+  note_en: Usage example from Trend A Word no. 439
+- text: '골반통신 : 신조어 감지'
+  note: 뉴스레터 트렌드어워드 439호에 실린 예
+  src: https://maily.so/trendaword/posts/3jrk3pyez51
+  text_en: '골반통신 (Pelvis Comms): new slang detected'
+  note_en: Usage example from Trend A Word no. 439
+- text: 유저 반응 감지⚡ '골반통신'을 아세요?
+  note: 오픈애즈 기사 제목(마케팅 활용)
+  src: https://www.openads.co.kr/content/contentDetail?contsId=17688
+  use: false

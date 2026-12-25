@@ -1,0 +1,226 @@
+id: jeongsanghwa
+name:
+  ko: 정상화 (신창섭)
+  en: null
+aliases:
+- 신창섭
+- 神창섭
+- 정상화
+- 바로 리부트 정상화
+- 다 해줬잖아
+- 신창섭 강림
+- 정상화당하다
+- 기가창섭
+- 건강해지고 있다
+- 팩트는 게임이 건강해지고 있다는 거임
+- 이 또한 신창섭의 은혜겠지요
+- 단, XX는 제외
+- 아! 좋은 비유네용
+- 이해가 쏙쏙 되잖아
+- 갈등의 주범
+- 비정상의 정상화
+kind: line
+origin:
+  region: kr
+  source: 게임 '메이플스토리' 운영·패치 풍자에서 비롯됨
+  note: 2026년 5월 삼성 투수 양창섭이 완봉승을 거두자 이름이 닮은 '신창섭'이 다시 쏟아졌다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/107
+  doubt: 2026년은 다시 유행한 해. 처음 유행한 때는 확인하지 못함
+  src2: https://namu.wiki/w/%EC%A0%95%EC%83%81%ED%99%94(%EC%9D%B8%ED%84%B0%EB%84%B7%20%EB%B0%88)
+fetch:
+  query:
+  - 정상화 (신창섭)
+  urls:
+  - url: https://www.youtube.com/watch?v=cYRkZmBuDqI
+    start: '0:22.0'
+    end: '0:40.0'
+    note: 밈의 계기는 게임 운영 발표라 영상 원본 장면은 없음. 이 링크는 밈을 퍼뜨린 AI 노래 MV(2분 20초, 2024-07-25)이며 업로더가 원 제작자인지는 확인하지 못함.
+  - url: https://www.youtube.com/watch?v=mb7bfWa1NZQ
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=DYbt8rmJT40
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 나빠진 걸 두고 '정상화됐다'고 비꼬는 말
+explain: 게임 '메이플스토리'의 김창섭 디렉터가 혜택을 줄이며 '정상화'라고 하자 이용자들이 2024년부터 조롱하며 썼다. 원래가 비정상이었다는 듯 개악을 포장하는 말투다. 억지 조정이나 낯익은
+  실수가 또 나올 때 쓴다.
+meaning_en: '''Normalization'' — a meme sarcastically calling a blunder ''normalization''; revived in 2026 by Yang
+  Chang-seop''s shutout win.'
+emotion:
+- 비꼼
+- 야구
+use_when:
+- 잘 쓰던 앱이 업데이트 뒤 더 불편해졌을 때
+- 한 번 이긴 팀이 다음 날 다시 질 때
+- 서버가 또 터져 이제야 원래대로라고 비꼴 때
+- 할인하던 학식 값이 슬쩍 올랐을 때
+use_when_en:
+- When an update makes a good app worse
+- When a team loses again the day after a rare win
+- When the server crashes again and you call it normal
+- When the cheap cafeteria price quietly goes up
+avoid:
+- 게임·운영진 실명을 조롱하는 용도
+- 반어가 아닌 진짜 칭찬처럼 읽히게 쓰기
+- 실제 정책 비판에 정치 풍자로 얹기
+avoid_en:
+- Using it to mock a game or its staff by real name
+- Using it so it reads as real praise, not irony
+- Adding it as political satire to criticism of real policy
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 멀쩡하던 화면이 망가지는 컷 직후에 안내 방송처럼 딱딱한 글씨로 '정상화 완료'를 띄운다.
+  example:
+    situation: 조원이 PPT 또 날림
+    text: 정상화
+    situation_en: Teammate lost the PPT again
+    text_en: 정상화 (sarcastic 'normalization')
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-5
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김창섭(메이플스토리 제8대 디렉터)
+  - 양창섭(삼성 라이온즈 투수)
+  - 김창섭(신창섭, 메이플스토리 디렉터)
+  - 강원기
+  - 팡이요(대이요)
+  works:
+  - 메이플스토리
+  - KBO(삼성 라이온즈 vs 롯데, 사직)
+  - 메이플스토리(리부트 월드 논란)
+  - 창팝(다 해줬잖아, 바로 리부트 정상화)
+  - 로드나인(비정상의 정상화)
+  situations:
+  - 개악
+  - 패치
+  - 운영 논란
+  - 반어
+  - 야구
+  - 게임
+  - 조롱
+  - 풍자
+  - 너프
+  - 자조
+  - 역설적 찬양
+  - 정책 비판
+  - 학점 망함
+  - 게임 패치
+  see:
+  - 야구 선수
+  - 게임
+  topic:
+  - 게임
+  - 야구
+  - 인터넷 문화
+  from:
+  - 메이플스토리
+  - 삼성 라이온즈
+  find:
+  - 정상화라고 비꼼
+  - 실책을 반어법으로
+  - 패치 풍자
+  - 운영진 비꼬기
+  - 완봉승 정상화
+  - 메이플 디렉터
+  - 반어적 표현
+variants:
+- text: 드디어 리부트 월드가 정상화되었다.
+  note: 2024년 1월 메이플스토리 리부트 메소 5배 삭제 패치 당시 일반 월드 유저들이 조롱·환호하며 쓴 원조 문구.
+  src: https://namu.wiki/w/%EC%A0%95%EC%83%81%ED%99%94(%EC%9D%B8%ED%84%B0%EB%84%B7%20%EB%B0%88)
+  use: false
+- text: 팩트는 게임이 건강해지고 있다는 거임
+  note: 유저 수 급감을 체질 개선으로 포장하던 논리를 역으로 비꼬는 대표 변형(카운터사이드 팩트는 -는 거임 말투 결합).
+  src: https://namu.wiki/w/%EC%A0%95%EC%83%81%ED%99%94(%EC%9D%B8%ED%84%B0%EB%84%B7%20%EB%B0%88)
+  use: false
+- text: 팩트는 치지직이 정상화되고 있다는 거임
+  note: 타 플랫폼·인터넷 방송 이슈로 확장된 댓글.
+  src: https://namu.wiki/w/%EC%A0%95%EC%83%81%ED%99%94(%EC%9D%B8%ED%84%B0%EB%84%B7%20%EB%B0%88)
+  text_en: The fact is, Chzzk is being 정상화 (normalized)
+  note_en: 'Namuwiki: comment extended to streaming-platform issues'
+- text: 팩트는 학점이 정상화되고 있다는 거임
+  note: 대학생 학점 망한 상황에 자조적으로 쓰는 일상 변형.
+  src: https://namu.wiki/w/%EC%A0%95%EC%83%81%ED%99%94(%EC%9D%B8%ED%84%B0%EB%84%B7%20%EB%B0%88)
+  best: true
+  text_en: The fact is my GPA is 정상화 (being 'normalized')
+  note_en: 'Namuwiki: self-mocking everyday variant for ruined grades'
+- text: 팩트는 이게 스타벅스가 건강해지는 과정이라는 거임
+  note: 일상 프랜차이즈·소비 이슈 패러디.
+  src: https://namu.wiki/w/%EC%A0%95%EC%83%81%ED%99%94(%EC%9D%B8%ED%84%B0%EB%84%B7%20%EB%B0%88)
+  text_en: Fact is, this is the process of Starbucks getting healthier
+  note_en: 'Namuwiki usage: parody on franchise and consumer issues'
+- text: 팩트는 직구 규제가 아닌 직구 정상화라는 거임
+  note: 사회·정책 이슈 비판에 쓰이는 댓글.
+  src: https://namu.wiki/w/%EC%A0%95%EC%83%81%ED%99%94(%EC%9D%B8%ED%84%B0%EB%84%B7%20%EB%B0%88)
+  text_en: The fact is it's not regulating overseas direct buying, it's 정상화 (normalizing) it
+  note_en: 'Namuwiki usage: comment criticizing a policy issue'
+- text: 팩트는 경기력이 건강해지고 있다는 거임
+  note: 스포츠 팀 부진·하락세 조롱 댓글.
+  src: https://namu.wiki/w/%EC%A0%95%EC%83%81%ED%99%94(%EC%9D%B8%ED%84%B0%EB%84%B7%20%EB%B0%88)
+  text_en: The fact is, the team's play is getting healthier
+  note_en: 'Namuwiki: comment mocking a sports team''s slump'
+- text: 팩트는 리부트가 아직도 사기라는 거임 / 팩트는 점유율 결사대는 든든하다는 거임
+  note: 문장 틀 팩트는 [XX]라는 거임 응용한 말
+  src: https://namu.wiki/w/%EC%A0%95%EC%83%81%ED%99%94(%EC%9D%B8%ED%84%B0%EB%84%B7%20%EB%B0%88)
+  text_en: Fact is, Reboot is still overpowered / Fact is, the market-share die-hards are reliable
+  note_en: Usage of the pattern 'The fact is [XX]'
+- text: 이 또한 신창섭의 은혜겠지요
+  note: 나쁜 일·황당한 패치를 모두 디렉터의 뜻이라며 역설적으로 찬양하는 댓글.
+  src: https://namu.wiki/w/%EC%A0%95%EC%83%81%ED%99%94(%EC%9D%B8%ED%84%B0%EB%84%B7%20%EB%B0%88)
+  text_en: This too must be the grace of 신창섭 (Shin Chang-seop)
+  note_en: Comment ironically praising every bad patch as his will
+- text: 단, XX는 제외
+  note: 원문 단, 리부트 월드는 제외에서 유래. 특정 대상만 차별·누락될 때 다는 댓글.
+  src: https://namu.wiki/w/%EC%A0%95%EC%83%81%ED%99%94(%EC%9D%B8%ED%84%B0%EB%84%B7%20%EB%B0%88)
+  use: false
+- text: 아! 좋은 비유네용 / 이해가 쏙쏙 되잖아
+  note: 메이플 게시판에서 어긋난 식당 비유에 달린 댓글들
+  src: https://namu.wiki/w/%EC%A0%95%EC%83%81%ED%99%94(%EC%9D%B8%ED%84%B0%EB%84%B7%20%EB%B0%88)
+  use: false
+- text: 정상화당하다
+  note: 피동형 확장. 무언가 개악·너프되었을 때 쓰는 말.
+  src: https://namu.wiki/w/%EC%A0%95%EC%83%81%ED%99%94(%EC%9D%B8%ED%84%B0%EB%84%B7%20%EB%B0%88)
+  use: false
+- text: 비정상의 정상화
+  note: 2024년 6월 로드나인 쇼케이스 발언이 창팝·커뮤니티 밈과 결합된 변형.
+  src: https://namu.wiki/w/%EC%A0%95%EC%83%81%ED%99%94(%EC%9D%B8%ED%84%B0%EB%84%B7%20%EB%B0%88)
+  use: false
+- text: KFC 쿠폰 정상화됐네
+  note: 쿠폰 혜택이 돌아왔다는 글 제목(디시)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=grancypher&no=371001
+  text_en: The KFC coupons got 정상화 (back to normal)
+  note_en: 'DC post title: the coupon deal came back'
+- text: 프레임 드디어 정상화됐네
+  note: 게임 프레임이 고쳐졌다는 글 제목(디시 오버워치 갤)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=overwatch2&no=2049745
+  text_en: The frame rate is finally 정상화 (normalized)
+  note_en: DC Overwatch gallery title; game frame rate fixed
+- text: 습도 드디어 정상화됐네
+  note: 글 제목(디시)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=gundam&no=4240924
+  text_en: The humidity finally got 정상화 (normalized)
+  note_en: Post title (DC)

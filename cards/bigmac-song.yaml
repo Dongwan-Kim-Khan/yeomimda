@@ -1,0 +1,132 @@
+id: bigmac-song
+name:
+  ko: 빅맥송
+  en: null
+aliases:
+- 참깨빵 위에 순 쇠고기 패티 두 장
+- 참깨빵 위에 순쇠고기 패티 두 장
+- 빅맥송 패러디
+- 참깨빵 위에 참깨빵
+- 빠라빠빠빠
+kind: sound
+origin:
+  region: kr
+  source: 맥도날드 빅맥 광고(한국 2011 버전, 래퍼 케이준 작사·작곡·노래)
+  year: 2011
+  who: 케이준
+  line: 참깨빵 위에 순 쇠고기 패티 두 장 특별한 소스 양상추 치즈 피클 양파까지
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EB%B9%85%EB%A7%A5%EC%86%A1
+  src2: null
+fetch:
+  query:
+  - 맥도날드 빅맥송 광고 2011
+  urls:
+  - url: https://www.youtube.com/watch?v=2QD4UYR6fF8
+    start: '0:00.0'
+    end: '0:06.0'
+    note: Big Mac Song(공식) — 맥도날드 2011 빅맥송 이벤트 TV광고 15초 전체. 정장 입은 보컬그룹이 피아노 앞에서 재료를 나열하는 노래를 부르고, 밈 핵심은 0:00~0:06.
+  local: null
+meaning: 재료를 줄줄이 나열하는 광고 노래
+explain: 2011년 맥도날드 빅맥 광고 노래로, 래퍼 케이준이 '참깨빵 위에 순 쇠고기 패티 두 장…' 하며 재료를 줄줄이 읊는다. 재료나 목록을 빠르게 나열할 때 따라 한다.
+meaning_en: An ad jingle that rattles off a long list of ingredients.
+emotion:
+- 중독
+- 유머
+- 허기
+use_when:
+- 재료·목록을 빠르게 나열하는 장면
+- 햄버거 먹는 장면
+- 라면에 넣은 재료를 줄줄이 읊을 때
+- 여행 가방에 챙긴 물건을 빠르게 나열할 때
+- 편의점 도시락 반찬 구성을 한 번에 나열할 때
+use_when_en:
+- Quickly listing ingredients or items
+- Scenes of eating a burger
+- When you rattle off every ingredient you put in the ramen
+- When you list everything packed in your travel bag at speed
+- When you list every side dish in a convenience store lunch box in one breath
+avoid:
+- 가사를 자막으로 옮겨 적기(가사 저작권)
+- 원곡 리듬을 안 따르고 평범하게 나열하기
+- 광고 음악을 공모전이나 다른 광고에 그대로 쓰기(저작권)
+avoid_en:
+- Copying the lyrics into captions (lyrics copyright)
+- Listing things plainly instead of following the song's rhythm
+- Using it in contest entries or paid ads (it's ad music)
+swap:
+  keep:
+  - 재료 나열 가사 리듬
+  change:
+  - 재료 자리를 다른 목록으로
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 목록이 하나씩 화면에 뜨는 박에 맞춰 재료 자리만 바꾼 나열을 넣는다. 가사 자막은 달지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 광고 음원과 가사에 저작권이 있으니 가사를 자막에 옮겨 쓰지 마세요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 케이준(래퍼)
+  works:
+  - 맥도날드 빅맥 광고(2011 한국)
+  - 마인크래프트 빅맥송(2013)
+  - 순풍산부인과 예고
+  situations:
+  - 나열
+  - 재료
+  - 먹방
+  - 광고송
+  - 중독성
+  - 패러디
+  - 어울리지 않는 것 쌓기
+  - 순서
+  see:
+  - 햄버거
+  - 빵
+  - 패티
+  - 치즈
+  topic:
+  - 음식
+  - 광고
+  - 노래
+  from:
+  - 맥도날드
+  - 마인크래프트
+  find:
+  - 재료 나열하는 노래
+  - 햄버거 광고 노래
+  - 참깨빵 노래
+  - 줄줄이 읊는 재료
+  - 패티 두 장 소스
+  - 광고 CM송
+variants:
+- text: 참깨빵 위에 참깨빵
+  note: 참깨빵 위에 참깨빵을 올리는 영상으로 2020년 밈 재유행 시작
+  src: https://namu.wiki/w/빅맥송
+  best: true
+  text_en: Sesame bun on top of a sesame bun
+  note_en: Video that restarted the meme in 2020 (source 2)
+- text: 참깨빵 인수분해 / 참깨빵 미적분 / 참깨빵 위에 샌즈 / 참깨빵 위에 어몽어스 / 참깨빵 위에 양파
+  note: 패러디 영상 제목들
+  src: https://namu.wiki/w/빅맥송
+  text_en: Sesame bun factorization / sesame bun calculus / Sans on a sesame bun / Among Us on it / onion on it
+  note_en: Titles of parody videos
+- text: 우왁굳 버전(왁맥송) / 스폰지밥 버전 / 내장파괴 버전 / 국악 버전
+  note: 패러디 영상 제목들
+  src: https://namu.wiki/w/빅맥송
+  use: false

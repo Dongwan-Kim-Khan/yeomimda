@@ -1,0 +1,105 @@
+id: sarangeun-umjigineun
+name:
+  ko: 사랑은 움직이는 거야
+  en: Love moves on
+aliases:
+- 내가 니꺼야?
+- 한솔M018 사랑은 움직이는 거야
+kind: line
+origin:
+  region: kr
+  source: 한솔엠닷컴(M018) 시리즈 광고
+  year: 2000
+  who: 김민희, 차태현
+  line: 사랑은 움직이는 거야
+  look: 김민희가 차태현에게 당당하게 마음이 움직인다고 선언하는 2000년 이동통신 광고
+  verified: web
+  src: https://www.donga.com/news/Economy/article/all/20000509/7533513/1
+  src2: https://namu.wiki/w/%ED%95%9C%EC%86%94%EC%97%A0%EB%8B%B7%EC%BB%B4
+fetch:
+  query:
+  - 한솔 M018 차태현 김민희 사랑은 움직이는 거야
+  urls: []
+  local: null
+meaning: 마음이나 취향이 바뀔 수 있다고 쿨하게 선언하는 말
+explain: 2000년 이동통신 〈한솔엠닷컴〉 광고에서 김민희가 차태현에게 '내가 니꺼야? 난 누구한테도 갈 수 있어!'와 함께 던진 말이다. 연인 사이를 쿨하게 끊어 내는 설정이 당시 크게 화제가
+  되며 이어지는 시리즈로 제작됐다. 연애에서 마음이 식었다고 능청스럽게 말하거나 최애·단골 가게를 갈아탈 때 장난스럽게 쓴다.
+meaning_en: A bold breakup line from a 2000 Korean mobile carrier ad starring Kim Min-hee and Cha Tae-hyun. It is
+  used half-jokingly whenever someone changes their mind in love, switches fandom biases, or betrays a favorite
+  hangout spot.
+emotion:
+- 당당함
+- 뻔뻔
+- 장난
+use_when:
+- 오래 파던 아이돌 대신 다른 그룹으로 입덕했을 때
+- 늘 가던 단골 카페를 두고 새 카페로 갈아탔을 때
+- 친구가 전 연인 말고 새 썸이 생겼다고 고백할 때
+- 치킨만 찾던 친구가 하루아침에 마라탕파가 됐을 때
+use_when_en:
+- When you jump ship from your longtime idol group to a brand-new bias
+- When you ditch your usual café for a shiny new spot down the street
+- When a friend admits they've already moved on to a new crush
+- When a die-hard fried chicken fan turns into a malatang person overnight
+avoid:
+- 실제 이별이나 바람 피해로 상처받은 친구에게 웃으며 던지기
+- 원본 광고 영상이나 배우 장면을 허가 없이 상업 영상에 쓰기
+avoid_en:
+- Quoting it jokingly to someone freshly hurt by a real breakup or cheating
+- Reusing the 2000 ad clip commercially without permission
+swap:
+  keep:
+  - 단호하고 쿨한 선언 어조
+  - 사랑은 OO하는 거야 틀
+  change:
+  - 사랑 자리의 대상(입덕·취향·단골)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 최애나 단골 메뉴에서 다른 쪽으로 화면이 휙 넘어갈 때 굵은 자막으로 깔아 준다.
+  example:
+    situation: 매일 시키던 치킨 브랜드 대신 경쟁사 메뉴를 주문하며
+    text: 사랑은 움직이는 거야
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 광고 영상과 배우 초상권이 있으니 글이나 말투로만 패러디하는 게 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김민희
+  - 차태현
+  works:
+  - 한솔엠닷컴
+  situations:
+  - 연애
+  - 변심
+  - 환승
+  - 덕질
+  see:
+  - 김민희
+  - 차태현
+  - 남녀 커플
+  topic:
+  - 광고
+  - 연애
+  - 말투·대사
+  from:
+  - 한솔엠닷컴
+  find:
+  - M018 광고 대사
+  - 김민희 차태현 CF
+  - 내가 니꺼야 광고
+  - 환승 연애 유행어
+  - 2000년 통신사 광고

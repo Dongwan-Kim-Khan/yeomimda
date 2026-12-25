@@ -1,0 +1,123 @@
+id: misery-pupsies
+name:
+  ko: misery. (pupsies)
+  en: Misery.
+aliases:
+- Misery Girl
+- 이모 걸 밈
+- 내가 제일 좋아하는 노래가 Misery인 걸 어떻게 알았지
+- Misery.
+- pupsies Misery
+kind: sound
+origin:
+  region: kr
+  source: pupsies가 2026-03-18 발매한 싱글. 3월엔 주목받지 못하다 7월부터 SNS BGM으로 밈화
+  year: 2026
+  who: pupsies
+  line: 내가 제일 좋아하는 노래가 Misery인 걸 어떻게 알았지? (번역)
+  look: 이모 패션을 한 여자 사진에 위 문구 같은 캡션을 넣는 방식
+  verified: checked
+  src: https://namu.wiki/w/Misery.
+fetch:
+  query:
+  - pupsies misery 밈
+  - Misery Girl 밈
+  - pupsies misery 릴스
+  urls:
+  - url: https://www.youtube.com/watch?v=TNjRdugYuy8
+    start: '0:07.0'
+    end: '0:19.0'
+    note: pupsies(공식) — pupsies 공식 'misery. (Official Visualizer)'.
+  local: null
+meaning: 내 최애곡을 어떻게 알았냐고 넘겨짚는 짤
+explain: pupsies가 2026년 3월에 낸 곡 'Misery'가 7월부터 SNS 배경음악으로 퍼진 것이다. 주로 이모 패션 사진에 내가 제일 좋아하는 노래인 걸 어떻게 알았냐는 문구를 붙인다.
+  겉모습만으로 취향이 들통난 듯 굴 때 쓴다.
+meaning_en: Emo-style photos set to 'Misery' with a caption asking how you knew it was my favorite song.
+emotion:
+- 이모
+- 센치
+- 능청
+use_when:
+- 검은 옷에 앞머리를 내린 날 친구가 플레이리스트를 맞힐 때
+- 비 오는 날 창가에서 괜히 세상 쓸쓸한 셀카를 올릴 때
+- 중학생 때 이모 감성으로 찍은 흑역사 사진을 발견했을 때
+- 시험 망치고 후드를 뒤집어쓴 채 버스 창에 기댈 때
+use_when_en:
+- When a friend guesses your playlist on your all-black day
+- When you post a gloomy window selfie on a rainy day
+- When you find your old emo photos from middle school
+- When you lean on the bus window in a hoodie after a bad exam
+avoid:
+- 가사를 자막에 옮겨 적기
+- 학교·공모전 제출 영상(음원 저작권)
+- 이모 감성 사진 없이 곡만 깔기
+avoid_en:
+- Copying the lyrics into captions
+- School or contest submissions (music copyright)
+- Playing only the song, without emo-style photos
+swap:
+  keep:
+  - 사진+문구+곡 조합
+  change:
+  - 사진 속 인물·문구
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only로 1초만 빌린다. 센치한 사진 슬라이드에 곡 시작을 첫 박에 맞춘다. 원음 -12~-6dB. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-07
+risk:
+  level: high
+  note: 노래에 저작권이 있어요. 가사를 길게 옮겨 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - pupsies
+  works:
+  - Misery.(pupsies 싱글, 2026-03-18)
+  situations:
+  - 이모
+  - 감성
+  - 슬픔
+  - 최애곡
+  - 사진 BGM
+  - 넘겨짚기
+  - 혹평 곡
+  see:
+  - 여자
+  - 이모 패션
+  - 검은 옷
+  topic:
+  - 노래
+  - 패션·외모
+  - 인터넷 문화
+  from:
+  - pupsies
+  find:
+  - 이모 감성 사진
+  - 좋아하는 노래 맞히기
+  - 검은 옷 소녀
+  - 음침한 감성
+  - 최애곡 넘겨짚기
+  - SNS 배경 음악
+  - 어떻게 알았지
+  - 우울한 노래 유행
+variants:
+- text: How did you know my fav song is Misery?
+  note: 피어싱 많은 얼터 스타일 여성 사진 위 틱톡 캡션(2026-08, 초기 예)
+  src: https://knowyourmeme.com/memes/misery-girl
+  best: true
+  note_en: TikTok caption on a pierced alt woman photo (2026-08, early)
+- text: 내가 제일 좋아하는 노래가 Misery인 걸 어떻게 알았지?
+  note: 이모 패션 여자 사진에 넣는 대표 문구
+  src: https://namu.wiki/w/Misery.
+  use: false

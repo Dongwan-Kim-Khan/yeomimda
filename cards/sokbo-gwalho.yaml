@@ -1,0 +1,112 @@
+id: sokbo-gwalho
+name:
+  ko: 속보)
+  en: Breaking) (Community news-flash format)
+aliases:
+- 속보 드립
+- 명절 속보
+kind: format
+origin:
+  region: kr
+  source: 디시인사이드 수능 갤러리 등 커뮤니티 게시글 제목 문화
+  year: 2019
+  who: null
+  line: 속보)
+  look: 게시글 제목 맨 앞에 '속보)'를 붙이고 사건 주체와 나이를 기사체로 적은 글
+  verified: web
+  src: https://namu.wiki/w/%EC%86%8D%EB%B3%B4)
+  src2: https://gall.dcinside.com/board/view/?id=dcnews&no=28597
+fetch:
+  query:
+  - 속보) 드립 유래
+  - 설날 디시 속보
+  urls: []
+  local: null
+meaning: 사소한 일상 해프닝을 뉴스 속보처럼 과장해 중계하는 제목 틀
+explain: 게시물 제목 맨 앞에 '속보)'를 붙이고 '큰아버지(54), ~발언'처럼 뉴스 문체로 사건을 적는 형식이다. 스포츠 커뮤니티의 중계 문화에서 출발해 2019년 설날 수능 갤러리에서 명절
+  친척 에피소드를 중계하며 크게 퍼졌다. 별일 아닌 소동을 긴급 뉴스처럼 웃기게 전할 때 쓴다.
+meaning_en: A post-title format starting with '속보)' (Breaking) that reports tiny everyday drama like an urgent news
+  flash.
+emotion:
+- 과장
+- 중계
+- 웃김
+use_when:
+- 명절에 친척이 내 방 물건이나 포스터를 보고 한마디 했을 때
+- 자취방 룸메가 드디어 밀린 설거지를 끝낸 순간을 단체방에 알릴 때
+- 고양이가 책상 위 물컵을 건드려 대참사가 났을 때
+- 학과 단톡방에서 교수님 휴강 공지를 호들갑스럽게 퍼 나를 때
+- 알바 도중 포스기가 멈춰 손님 줄이 길어진 상황을 친구에게 중계할 때
+use_when_en:
+- When a relative comments on something in your room during the holidays
+- When you announce in the group chat that your roommate finally did the dishes
+- When your cat knocks over a glass of water on your desk
+- When you dramatically forward a class cancellation notice to your college chat
+- When you live-report the card machine freezing during a rush at your part-time job
+avoid:
+- 실제 재난·사건·사망 소식과 섞어 오해를 부르는 가짜 뉴스 제목
+- 가족이나 타인의 이름·얼굴을 동의 없이 공개해 망신 주는 글
+avoid_en:
+- Fake headlines that could be confused with real disasters, crimes, or deaths
+- Publicly shaming relatives or others with their real names or faces without consent
+swap:
+  keep:
+  - 제목 맨 앞 '속보)' 말머리와 건조한 기사체
+  change:
+  - 주체·나이·일상 사건
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 화면 하단에 빨간 속보 자막 바처럼 깔고, 짧고 건조한 기사체로 한 줄만 적는다.
+  example:
+    situation: 매번 늦던 친구가 약속 10분 전에 먼저 도착했을 때
+    text: 속보) 김○○(23), 약속 시간 10분 전 도착… 학계 충격
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2019-02
+risk:
+  level: low
+  note: 제목 형식 자체는 저작권 문제가 없지만 가짜 뉴스처럼 오해받지 않게 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 명절
+  - 일상 중계
+  - 과장
+  - 단톡방
+  - 해프닝
+  see:
+  - 제목
+  - 뉴스 자막
+  - 괄호
+  topic:
+  - 말투·대사
+  - 뉴스
+  - 표정 짤
+  - 인터넷 문화
+  from:
+  - 디시인사이드
+  - 수능 갤러리
+  find:
+  - 뉴스 속보 말머리 드립
+  - 명절 중계 글 형식
+  - 큰아버지 속보 드립
+  - 괄호 속보 제목
+  - 사소한 일 기사체로 쓰기
+variants:
+- text: 속보) 큰아버지(54), 누나(20)방 남자 아이돌 포스터 보고 “쓸데없는 건 좀 떼라” 발언
+  note: 명절 친척 중계 예시
+  src: https://namu.wiki/w/%EC%86%8D%EB%B3%B4)
+  text_en: Breaking) Uncle (54) sees sister's (20) idol poster, says 'Take that useless thing down'
+  note_en: Classic holiday family live-report example

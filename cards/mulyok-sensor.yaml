@@ -1,0 +1,136 @@
+id: mulyok-sensor
+name:
+  ko: 물욕센서
+  en: Desire Sensor (Mulyok Sensor)
+aliases:
+- 物欲センサー
+- Desire sensor
+- 물욕 센서
+- 물욕 소재
+kind: line
+origin:
+  region: kr
+  source: 게임 커뮤니티 속어(일본 유래, 판타시 스타 온라인에서 시작 → 몬스터 헌터 시리즈에서 널리 퍼짐)
+  year: 2006
+  who: 게이머 커뮤니티
+  line: 원하는 아이템만 안 나오네… 게임사가 물욕센서 달았나
+  look: 문구 밈. 화면에 '물욕센서' 글자만 넣는다. '물욕센서 퇴치 부적' 굿즈도 나왔다
+  verified: web
+  src: https://namu.wiki/w/%EB%AC%BC%EC%9A%95%EC%84%BC%EC%84%9C
+  src2: https://librewiki.net/wiki/%EB%AC%BC%EC%9A%95_%EC%84%BC%EC%84%9C
+fetch:
+  query:
+  - 물욕센서 뜻
+  - 몬스터 헌터 물욕센서
+  urls: []
+  local: null
+meaning: 간절히 원하는 것일수록 안 나온다는 농담
+explain: 뽑기나 아이템 드랍이 있는 게임에 내 욕심을 알아채는 센서가 있다는 우스갯소리다. 일본에서 건너왔고 '몬스터 헌터' 시리즈로 널리 퍼졌다. 게임 밖에서도 바라는 것만 쏙 빠질 때 쓴다.
+meaning_en: '''Desire sensor'' — the joke that the more you want it, the less it drops.'
+emotion:
+- 억울함
+- 좌절
+- 체념 웃음
+use_when:
+- 랜덤 키링에서 최애만 빼고 다 나올 때
+- 공부 안 한 단원에서만 시험이 나올 때
+- 평소 자주 보이던 편의점 빵이 먹고 싶은 날만 없을 때
+- 친구는 첫 뽑기에 얻은 캐릭터가 나만 안 나올 때
+use_when_en:
+- When the blind box gives everyone except your favorite
+- When the exam hits only the chapter you skipped
+- When the usual bread is gone the day you crave it
+- When your friend pulls the character first try and you can't
+avoid:
+- 게임을 모르는 시청자에게 설명 없이 쓰기
+- 실제 도박·가챠 과금을 부추기는 맥락
+avoid_en:
+- Using it unexplained on viewers who don't know games
+- Contexts that encourage real gambling or gacha spending
+swap:
+  keep:
+  - '''물욕센서''라는 낱말 자체'
+  - 센서가 내 욕망을 감지한다는 농담 구도
+  change:
+  - 원하는 대상(문제·가챠·택시 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 원하지 않는 결과가 연달아 나오는 컷 위에 '물욕센서 작동 중' 경고창을 깜빡인다.
+  example:
+    situation: 필요한 문제만 쏙 빼고 나오는 기말
+    text: 물욕센서
+    situation_en: Finals that skip only the questions I need
+    text_en: desire sensor
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 츠지모토 료조(몬스터 헌터 프로듀서)
+  works:
+  - 몬스터 헌터 시리즈
+  - 판타시 스타 온라인
+  situations:
+  - 확률
+  - 뽑기
+  - 가챠
+  - 드랍
+  - 좌절
+  - 시험
+  - 운
+  see:
+  - 게임 화면
+  topic:
+  - 게임
+  - 줄임말·신조어
+  - 쇼핑
+  from:
+  - 몬스터 헌터
+  - 판타시 스타 온라인
+  find:
+  - 원하는 건 안 나옴
+  - 가챠 운 없음
+  - 드랍 안 나옴
+  - 간절할수록 안 뜸
+  - 뽑기 징크스
+  - 게임 아이템 농담
+  - 갖고 싶은 것만 안 줌
+  - 물욕 퇴치 부적
+variants:
+- text: 역시 뭐 필요하다 싶어서 물욕센서 켜지는 순간 템 안 뜨는 건 국룰임
+  note: 디시 타르코프 갤 글 제목
+  src: https://gall.dcinside.com/mgallery/board/view/?id=eft&no=2955302
+  best: true
+  text_en: The moment you need an item and the 물욕센서 (desire sensor) turns on, it won't drop — that's the rule
+  note_en: DC Tarkov gallery post title
+- text: 물욕센서 퇴치 부적
+  note: 공식이 만든 굿즈 이야기
+  src: https://namu.wiki/w/%EB%AC%BC%EC%9A%95%EC%84%BC%EC%84%9C
+  use: false
+- text: 꼬리는 신선함이 생명
+  note: 몬헌 일본 팬덤의 갈무리 미신(尻尾は鮮度が命)
+  src: https://namu.wiki/w/%EB%AC%BC%EC%9A%95%EC%84%BC%EC%84%9C
+  use: false
+- text: 5번단서에 물욕센서 걸렸네
+  note: 디시 마이너갤 글 제목, 필요한 아이템만 안 나올 때
+  src: https://gall.dcinside.com/mgallery/board/view/?id=mibj&no=6210925
+  text_en: The 물욕센서 (desire sensor) kicked in on clue no. 5
+  note_en: DC Inside minor board title; the one needed item won't drop
+- text: 보조 약피 모드 물욕센서 걸렸나봐
+  note: 디시 워프레임 갤 글 제목
+  src: https://gall.dcinside.com/mgallery/board/view/?id=ordis&no=511545
+  text_en: Looks like the 물욕센서 (desire sensor) got me on the secondary weak-point mod
+  note_en: DC Warframe gallery post title

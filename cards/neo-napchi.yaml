@@ -1,0 +1,107 @@
+id: neo-napchi
+name:
+  ko: 너 납치된 거야
+  en: You've been kidnapped (The Roundup)
+aliases:
+- 범죄도시2 너 납치된 거야
+- 강해상 너 납치된 거야
+- 니 눈에는 내가 렌터카 하는 사람으로 보여
+kind: scene
+origin:
+  region: kr
+  source: 범죄도시2 (영화)
+  year: 2022
+  who: 강해상(손석구 분)
+  line: 니 눈에는 내가 렌터카 하는 사람으로 보여? 너 납치된 거야.
+  look: 어두운 승합차 안에서 강해상이 서늘한 눈빛으로 앞을 노려보며 낮게 말하는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%EB%84%88%20%EB%82%A9%EC%B9%98%EB%90%9C%20%EA%B1%B0%EC%95%BC
+  src2: https://www.busan.com/view/busan/view.php?code=2023060214363431725
+fetch:
+  query:
+  - 범죄도시2 너 납치된 거야 손석구
+  urls:
+  - url: https://www.youtube.com/watch?v=BDZ07idLNtk
+    start: '3:22.5'
+    end: '3:25.2'
+    note: 승합차 안에서 강해상이 상대를 노려보며 '너 납치된 거야'라고 말하는 장면
+  local: null
+meaning: 갖고 싶던 걸 손에 넣었다고 장난스럽게 알리는 말
+explain: 영화 〈범죄도시2〉(2022) 초반에 악당 강해상(손석구)이 던지는 대사다. 원래는 살벌한 협박이지만 온라인에서는 뜻이 순해졌다. 최애를 잡았거나 원하던 굿즈를 손에 넣었다고 장난스럽게
+  알릴 때 쓴다.
+meaning_en: A playful way to announce you've finally got your hands on something you wanted.
+emotion:
+- 서늘함
+- 장난
+- 집착
+use_when:
+- 좋아하는 캐릭터 인형을 뽑기에서 건졌을 때
+- 갖고 싶던 최애 포토카드를 드디어 구했을 때
+- 장바구니에 담아 둔 굿즈를 결국 결제했을 때
+- 내 자리에 누워 잠든 반려견을 끌어안았을 때
+use_when_en:
+- When you finally win that plushie from the claw machine
+- When you finally get your favorite member's photo card
+- Finally checking out that collectible sitting in your cart
+- Scooping up your sleepy dog that stole your spot
+avoid:
+- 실제 납치·감금·실종 사건을 다루는 뉴스나 영상
+- 낯선 사람이나 아이에게 위협적으로 들리게 쓰는 상황
+avoid_en:
+- News or content about real kidnapping or missing-person cases
+- Directing it threateningly at strangers or children
+swap:
+  keep:
+  - 무심하고 낮게 끊어 말하는 톤
+  change:
+  - 납치 대상(반려동물·친구·굿즈 등)
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 약 2.7초. 앞에 평화로운 모습(귀여운 인형·간식 등)을 1초 보여 준 뒤 이 컷을 붙이면 반전이 산다.
+  example:
+    situation: 마음에 드는 인형을 뽑아 가방에 넣었을 때
+    text: 너 납치된 거야
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 배급사·제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 손석구
+  - 강해상
+  works:
+  - 범죄도시2
+  situations:
+  - 덕질
+  - 강제 동행
+  - 지름
+  - 장난
+  see:
+  - 어두운 차 안
+  - 노려보는 남자
+  - 클로즈업
+  topic:
+  - 영화
+  - 말투·대사
+  - 덕질
+  from:
+  - 범죄도시2
+  find:
+  - 손석구 차 안에서 협박하는 장면
+  - 범죄도시2 강해상 대사
+  - 렌터카 하는 사람으로 보여
+  - 너 납치된거야

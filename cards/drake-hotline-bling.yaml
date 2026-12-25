@@ -1,0 +1,188 @@
+id: drake-hotline-bling
+name:
+  ko: 드레이크 싫어/좋아
+  en: Drakeposting (Hotline Bling)
+aliases:
+- Drakeposting
+- Hotline Bling
+- 드레이크 밈
+- Drake meme
+kind: image
+origin:
+  region: global
+  source: Drake - Hotline Bling 뮤직비디오 (1분 18~20초 구간)
+  year: 2015
+  who: 드레이크
+  line: null
+  look: '위 칸: 손으로 얼굴을 가리며 고개 돌리는 표정(싫어함), 아래 칸: 손가락으로 가리키며 미소(좋아함). 오른쪽에 사진·글자 삽입'
+  verified: checked
+  src: https://namu.wiki/w/Hotline%20Bling
+fetch:
+  query:
+  - drakeposting template
+  - Drake hotline bling meme
+  urls:
+  - url: https://www.youtube.com/watch?v=uxpDa-c-4Mc
+    start: '1:17.5'
+    end: '1:21.5'
+    note: Drake(공식) — 공식 채널 'Drake - Hotline Bling'(4분56초 뮤직비디오).
+  - url: https://media.giphy.com/media/0Om9UjOvTmBZQH5eFe/giphy.mp4
+    start: null
+    end: null
+    note: 드레이크 본인이 아니라 닮은 사람이 같은 포즈를 한 패러디 짤(빨간 가죽 재킷). 원형이 필요하면 공식 MV 1:18.5(좋아)·1:21(싫어) 장면을 쓸 것. GIPHY 'No Way
+      Yes GIF by Jukebox Saints'.
+  local: null
+template:
+  url: https://i.imgflip.com/30b1gx.jpg
+  page: https://imgflip.com/memetemplate/181913649/Drake-Hotline-Bling
+  file: cache/_templates/drake-hotline-bling.jpg
+  size:
+  - 1200
+  - 1200
+  blank: true
+  animated: false
+  boxes:
+  - name: 싫어하는 것
+    x: 0.5
+    y: 0.0
+    w: 0.5
+    h: 0.5
+    style: dark
+    align: center
+    valign: middle
+  - name: 좋아하는 것
+    x: 0.5
+    y: 0.5
+    w: 0.5
+    h: 0.5
+    style: dark
+    align: center
+    valign: middle
+  caption: null
+  note: imgflip 인기 틀. 오른쪽 위·아래 흰 칸 2개.
+meaning: 위에는 싫어하는 것, 아래에는 좋아하는 것을 놓는 비교 밈
+explain: 드레이크의 〈Hotline Bling〉 뮤직비디오 속 두 장면으로, 위는 손으로 얼굴을 가리며 싫어하고 아래는 손가락으로 가리키며 좋아한다. 싫은 것과 좋은 것을 비교할 때 쓴다.
+meaning_en: 'Comparison meme: what you dislike on top, what you like below.'
+emotion:
+- 선호
+- 비교
+- 거부
+use_when:
+- 싫어하는 선택지 vs 좋아하는 선택지 비교 컷
+- 새벽까지 과제하기는 싫고 일찍 일어나 하기는 좋을 때
+- 배달 음식은 싫고 집밥은 좋다고 고를 때
+- 개강 첫날 아침 수업은 싫고 오후 수업은 좋을 때
+use_when_en:
+- Comparing a disliked option vs a liked one
+- Hating the all-nighter but liking the early-morning grind
+- Rejecting delivery food and picking home cooking
+- Rejecting morning classes and preferring afternoon ones on day one
+avoid:
+- 뮤직비디오 원본 스틸을 그대로 쓰기(권리)
+- 실제 선택(정치·종교 등)을 비하하는 비교
+- 2칸 위아래 구도가 아닌 한 칸짜리로 쓰기
+avoid_en:
+- Using original music video stills as is (high rights risk)
+- Comparisons that put down real choices (politics, religion, etc.)
+- Using a single panel instead of the two-panel top/bottom layout
+swap:
+  keep:
+  - 2칸 위아래 구도·표정 대비
+  change:
+  - 오른쪽 사진·글자
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 주인공 칸에 2초. 위 칸(싫어함)과 아래 칸(좋아함)을 한 박씩 순서대로 보여 준다. 원본 이미지가 없으면 틀을 재현한다. 소리 없음.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 뮤직비디오 원본 스틸이라 저작권은 음반사에 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 드레이크
+  - Director X
+  - 티미 토마스
+  works:
+  - Hotline Bling
+  - Views
+  - 4chan
+  - SNL
+  situations:
+  - 취향 비교
+  - 싫어/좋아
+  - 선택
+  - 비교
+  - 거절과 인정
+  - 반응 짤
+  see:
+  - 남자
+  - 손
+  - 표정
+  - 두 칸
+  topic:
+  - 표정 짤
+  - 비교·대결
+  - 영어권 밈
+  - 노래
+  from:
+  - Hotline Bling
+  find:
+  - 싫어하는 것과 좋아하는 것
+  - 두 칸 비교
+  - 손으로 거부하는 남자
+  - 가리키며 좋아하는 남자
+  - 위아래 두 컷
+  - 취향 비교 짤
+  - 위 칸 싫어 아래 칸 좋아
+  - 가수 두 컷 짤
+variants:
+- text: Music in the 2020s; Music in the 1990s
+  note: imgflip 드레이크 짤 위(싫어)/아래(좋아) 글자
+  src: https://imgflip.com/i/aa4jma
+  note_en: imgflip Drake meme, top (no) / bottom (yes) text
+- text: Drake Predicts Covid In 2015?! — 뮤비에 'in 2019 a virus named corona will start' 자막을 얹은 짜깁기
+  note: 드레이크가 코로나를 예언했다는 밈(가짜)
+  src: https://namu.wiki/w/Hotline%20Bling
+  use: false
+- text: You used to call me on my cell phone — 어설픈 PPT 슬라이드쇼 + 저음질 도입부
+  note: 뒤늦게 유행한 밈
+  src: https://namu.wiki/w/Hotline%20Bling
+  use: false
+- text: Drakeposting에서 위아래 드레이크 이미지 순서를 바꿈
+  note: 기출변형(싫어/좋아 자리 바꾸기)
+  src: https://namu.wiki/w/Hotline%20Bling
+  use: false
+- text: Me when the sun. Me when it's raining.
+  note: imgflip 드레이크 짤에 날씨 취향을 얹은 글자
+  src: https://imgflip.com/i/aizs12
+  note_en: imgflip Drake meme text on weather preferences
+- text: 레제로 드레이크 밈 만들어봄
+  note: 다른 캐릭터로 이 틀을 따라 그렸다는 글 제목(디시 체인소맨 갤)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=chainsaw&no=1038502
+  best: true
+  text_en: Made a 드레이크 (Drake) meme with Reze
+  note_en: 'DC Inside Chainsaw Man board title: redrawn with a character'
+- text: 내가 그린 건 아무것도 안 볼꺼야 ㅠㅠ / 어차피 나밖에 안 볼꺼니 꼴리는대로 그려야지
+  note: 한국 작가가 그린 드레이크 밈 미쿠 버전의 위/아래 글자를 기억해 적은 글(디시 미쿠 갤)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=mikuhatsune&no=760838
+  text_en: Nobody will look at what I draw (sob) / Only I'll see it anyway, so I'll draw whatever I like
+  note_en: DC Miku gallery post recalling a Korean artist's version
+- text: 라오라 메이드 드레이크 밈 그려봄
+  note: 디시 버튜버 갤 글 제목, 버튜버로 드레이크 2칸을 그린 팬아트
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kizunaai&no=12770412
+  text_en: Drew a Drake meme with 라오라 as a maid
+  note_en: DC VTuber gallery title; 2-panel Drake fan art of a VTuber

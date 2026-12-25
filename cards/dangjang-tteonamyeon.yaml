@@ -1,0 +1,114 @@
+id: dangjang-tteonamyeon
+name:
+  ko: 지금 당장 떠나면 아무도 다치지 않는다
+  en: 'Leave now and no one gets hurt (Honkai: Star Rail)'
+aliases:
+- 샘 그 긴거
+- 반디 그 긴거
+- 그렇지 않으면 너흰 모두 죽어
+kind: scene
+origin:
+  region: kr
+  source: '붕괴: 스타레일 (게임) 2.0 버전 페나코니'
+  year: 2024
+  who: 샘 (반디)
+  line: 지금 당장 떠나면 아무도 다치지 않는다. 그렇지 않으면 너흰 모두 죽어!
+  look: 거대 갑옷 캐릭터 샘이 손을 뻗어 살벌하게 경고한 뒤 불길을 터뜨리는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%83%98(%EB%B6%95%EA%B4%B4:%20%EC%8A%A4%ED%83%80%EB%A0%88%EC%9D%BC)
+  src2: https://namu.wiki/w/%EA%B7%B8%20%EA%B8%B4%EA%B1%B0
+fetch:
+  query:
+  - 지금 당장 떠나면 아무도 다치지 않는다
+  - 반디야 그거해봐 그거
+  urls:
+  - url: https://www.youtube.com/watch?v=i8o8GN96DXc
+    start: '0:25.0'
+    end: '0:31.8'
+    note: 샘(반디)이 '지금 당장 떠나면 아무도 다치지 않는다'를 외치는 장면
+  local: null
+meaning: 사소한 일에 던지는 과하게 비장하고 긴 경고
+explain: '게임 〈붕괴: 스타레일〉에서 스텔라론 헌터 샘(정체는 반디)이 전투에 들어갈 때 하는 대사다. 뒤의 대사까지 띄어쓰기 없이 길게 붙인 글을 ''그 긴거''라고 부르며 복사해 썼다. 사소한
+  일에 과하게 비장한 경고를 던지며 놀릴 때 쓴다.'
+meaning_en: 'An overdramatic, long battle threat from Sam (Firefly) in Honkai: Star Rail, copied as a ''that long
+  thing'' copypasta.'
+emotion:
+- 과장
+- 중2병
+- 웃김
+- 반전
+use_when:
+- 냉장고에 둔 내 간식을 룸메이트가 건드리려 할 때
+- 게임에서 상대에게 선전포고하며 허세를 부릴 때
+- 친구에게 장문의 경고를 일부러 띄어쓰기 없이 보낼 때
+- 얌전한 친구가 갑자기 진지한 목소리로 농담할 때
+- 시험 전날 공부 방해하는 단톡방에 경고할 때
+use_when_en:
+- When your roommate reaches for the snack you left in the fridge
+- When dramatically trash-talking an opponent in a game
+- When spamming a friend with an overly long warning without spaces
+- When a quiet friend suddenly delivers a dead-serious joke
+- When warning a noisy group chat the night before an exam
+avoid:
+- 실제 협박이나 위협으로 읽힐 수 있는 메시지
+- 게임 저작권이 문제 되는 상업 광고
+avoid_en:
+- Messages that could be mistaken for real threats
+- Commercial ads using copyrighted game footage
+swap:
+  keep:
+  - 비장한 기계음 톤과 장황한 경고 말투
+  change:
+  - 경고를 날리는 사소한 상황
+edit:
+  layout: hero
+  sec: 7.0
+  audio: original
+  note: 경고 문장을 띄어쓰기 없이 화면 아래에 길게 깔아 두면 원작 밈 느낌이 산다.
+  example:
+    situation: 동생이 내 마지막 푸딩을 숟가락으로 뜰 때
+    text: 지금 당장 떠나면 아무도 다치지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 게임 영상과 음원이라 저작권은 제작사 호요버스에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - '붕괴: 스타레일'
+  situations:
+  - 경고
+  - 허세
+  - 반전
+  - 게임
+  see:
+  - 로봇
+  - 갑옷
+  - 불꽃
+  - 자막
+  topic:
+  - 게임
+  - 말투·대사
+  from:
+  - '붕괴: 스타레일'
+  find:
+  - 붕괴 스타레일 반디 대사 밈
+  - 갑옷 로봇 중2병 경고 대사
+  - 그 긴거 반디 버전
+  - 탐정 놀이도 이제 끝이다
+variants:
+- text: 지금당장떠나면아무도다치지않는다그러지않으면너희는모두죽어
+  note: 커뮤니티에서 띄어쓰기 없이 한 줄로 이어 붙인 장문 밈 형태
+  src: https://namu.wiki/w/%EC%83%98(%EB%B6%95%EA%B4%B4:%20%EC%8A%A4%ED%83%80%EB%A0%88%EC%9D%BC)
+  text_en: Leavenowandnoonegetshurtotherwiseyoualldie
+  note_en: Community copypasta format with all spaces removed

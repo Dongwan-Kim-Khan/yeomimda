@@ -1,0 +1,135 @@
+id: idol-yoasobi
+name:
+  ko: 아이돌 (YOASOBI)
+  en: Idol (YOASOBI)
+aliases:
+- YOASOBI 아이돌
+- アイドル
+- Idol
+- 최애의 아이 OP
+- 오시노코 OP
+kind: sound
+origin:
+  region: global
+  source: 최애의 아이 1기 OP, YOASOBI 곡
+  year: 2023
+  who: YOASOBI
+  line: null
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB
+fetch:
+  query:
+  - YOASOBI 아이돌 한국 인기
+  - 最愛の子 アイドル 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=ZRtdQ81jPUQ
+    start: '0:00.0'
+    end: '0:15.0'
+    note: YOASOBI(공식) — YOASOBI 공식 채널 Official Music Video. 나무위키 '아이돌(YOASOBI)' 문서로 곡 확인(최애의 아이 1기 OP, 2023-04-12
+      발매).
+  local: null
+meaning: '''최애의 아이'' 오프닝으로 세계에서 뜬 노래'
+explain: 일본 듀오 YOASOBI가 2023년 4월에 낸 곡으로, 애니메이션 '최애의 아이' 1기 오프닝이다. 세계적으로 크게 유행했고 한국 음원 차트에도 올랐다. 아이돌처럼 화려하게 등장하는
+  장면을 꾸밀 때 쓴다.
+meaning_en: YOASOBI's 'Idol' (2023), the 'Oshi no Ko' opening that became a worldwide hit.
+emotion:
+- 신남
+- 동경
+use_when:
+- 축제 무대에 오른 동기가 눈웃음과 윙크를 쏟아낼 때
+- 콘서트 티켓팅에 성공해 방 안에서 혼자 춤출 때
+- 우리 집 강아지가 손님 앞에서 온갖 애교를 부릴 때
+- 평소 수수하던 친구가 완벽하게 꾸미고 나타났을 때
+use_when_en:
+- When a classmate fires winks from the festival stage
+- When you dance alone after scoring concert tickets
+- When your dog turns on every charm for guests
+- When your plain-dressing friend shows up perfectly styled
+avoid:
+- 원곡을 길게 깔기(일본 음원)
+- 음악 저작권을 확인하지 않고 학교·공모전 영상에 쓰기
+- 일본어 가사를 번역·옮겨 적어 자막으로 쓰기
+avoid_en:
+- Playing the original song for long (Japanese track)
+- School or contest entries
+- Translating or copying the Japanese lyrics into captions
+swap:
+  keep:
+  - 도입 후렴
+  change:
+  - 자막
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only. 도입 후렴 시작 1~2초를 원음으로, 컷 전환 박을 곡 박에 맞춘다. 아이돌·무대 소재 컷 앞에만.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 일본 원곡 음원에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - YOASOBI
+  - Ayase
+  - 아카사카 아카(원작·소설 〈45510〉)
+  - 호시노 아이
+  - 타카하시 리에(호시노 아이 성우)
+  works:
+  - 최애의 아이 1기 오프닝
+  - THE BOOK 3(수록 EP, 7번 트랙)
+  - 진 겟타로보 대 네오 겟타로보(STORM, 겟타 매시업)
+  situations:
+  - 아이돌 챌린지
+  - 숏폼 커버
+  - 애니 OP
+  - 후렴 BGM
+  - 한국 아이돌 챌린지
+  - 매시업
+  - 팬 영상
+  see:
+  - 아이돌
+  - 무대
+  - 춤
+  topic:
+  - 노래
+  - 애니·만화
+  - 춤
+  - 일본 밈
+  from:
+  - 최애의 아이
+  - 오시노코
+  find:
+  - 아이돌 애니 오프닝
+  - 최애의 아이 노래
+  - 일본 애니 노래
+  - 후렴 춤 챌린지
+  - 무대 위 아이돌
+  - 애니 OP 커버
+  - 일본 노래 챌린지
+variants:
+- text: 너는 완벽한 궁극의 겟타
+  note: 아이돌 후렴과 겟타로보 STORM 멜로디가 비슷하다며 합성한 일본 매드무비 밈(2023-04-19경)
+  src: https://namu.wiki/w/%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB
+  use: false
+- text: 싸우기 위해 뛰쳐나가라 아이돌 / 너는 완벽한 궁극의 겟타를 잘 먹겠습니다!! / 진・겟타의 아이
+  note: 겟타 매시업 파생 매드 제목
+  src: https://namu.wiki/w/%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB
+  text_en: Dash out to fight, Idol / You're the perfect ultimate Getter — thanks for the meal!! / Child of Shin
+    Getter
+  note_en: Titles of Getter Robo mashup videos
+- text: 돌+아이
+  note: 여유만만의 노홍철 버전 제목
+  src: https://namu.wiki/w/%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB
+  text_en: '돌+아이 (pun: "idol" reversed = "crazy person")'
+  note_en: 'Section 6.1: title of Noh Hong-chul''s TV version'

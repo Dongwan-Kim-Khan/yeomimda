@@ -1,0 +1,131 @@
+id: jingi-myeonggi
+name:
+  ko: 진기명기
+  en: Jin-gi myeong-gi
+aliases:
+- 무한도전 3대 미스터리
+- 독침수거
+- 삼각패스
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC) 베이징 올림픽 특집 '다찌지리와 리남매' (2008-09-06)
+  year: 2008
+  who: 전진
+  line: (셔틀콕을 왼손으로 잡음)
+  look: 전진이 손으로 얼굴을 닦다가 셔틀콕을 잡음
+  verified: checked
+  src: https://namu.wiki/w/%EB%AC%B4%ED%95%9C%EB%8F%84%EC%A0%84%203%EB%8C%80%20%EB%AF%B8%EC%8A%A4%ED%84%B0%EB%A6%AC
+fetch:
+  query:
+  - 무한도전 진기명기 전진 셔틀콕 다찌지리와 리남매
+  urls:
+  - url: https://www.youtube.com/watch?v=dgRV63bfFNo
+    start: '0:34.0'
+    end: '0:40.5'
+    note: 'MBCentertainment(공식) — 무한도전 다찌지리와 리남매(2008-09-06) 전진이 손으로 얼굴을 닦다 날아온 셔틀콕을 왼손으로 잡아내는 장면 (화면 자막: 0:38 진기명기
+      / 0:40 하고도 놀란 잔진)'
+  local: null
+meaning: 3대 미스터리 중 하나. 우연한 신기한 장면
+explain: 〈무한도전〉 베이징 올림픽 특집(2008)에서 전진이 손으로 얼굴을 닦다 셔틀콕을 왼손으로 잡은 우연한 장면. 무한도전 3대 미스터리의 하나로, 신기한 우연을 봤을 때 쓴다.
+meaning_en: '''Amazing feats'' — a strange, lucky coincidence caught on camera.'
+emotion:
+- 황당
+- 웃김
+use_when:
+- 신기한 우연 컷
+- 무심코 던진 휴지가 쓰레기통에 그대로 들어갔을 때
+- 떨어지는 물건을 얼떨결에 한 손으로 잡았을 때
+- 운 좋게 우연히 신기한 장면이 연달아 일어날 때
+use_when_en:
+- Shots of amazing coincidences
+- When a casually tossed tissue lands perfectly in the trash can
+- When you accidentally catch a falling object with one hand
+- When a lucky coincidence produces an amazing moment
+avoid:
+- MBC 원본 영상을 길게 쓰기(저작권)
+- 전진을 조롱하는 연출
+- 우연이 아닌 연출된 장면에 쓰기
+avoid_en:
+- Using the original MBC footage at length (copyright)
+- Staging it to mock Jun Jin
+- A staged scene rather than a real coincidence
+swap:
+  keep:
+  - 타이밍
+  change:
+  - 없음
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 신기한 우연 컷에서 잡는 순간 타이밍을 박에 맞춘다. 원음 낮게 또는 문구만.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 영상과 자막에는 저작권이 있어요. 문구만 쓰면 괜찮아요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 전진
+  - 박명수
+  - 유재석
+  - 정실장(정석권)
+  - 정준하
+  - 길
+  works:
+  - 무한도전 베이징 올림픽 특집 '다찌지리와 리남매'(2008-09-06)
+  - 무한도전 네 꿈을 펼처라 특집(2008-04-05, 독침수거)
+  - 형! 어디가? 자메이카 특집 서브 에피소드(2014-03-01, 삼각패스)
+  situations:
+  - 우연
+  - 신기한 장면
+  - 어이없는 신기
+  - 셔틀콕
+  - 배드민턴
+  - 미스터리
+  see:
+  - 셔틀콕
+  - 손
+  - 배드민턴
+  topic:
+  - 예능
+  - 스포츠
+  - 코미디
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 셔틀콕 잡는 장면
+  - 우연한 신기한 장면
+  - 3대 미스터리
+  - 손으로 셔틀콕 잡음
+  - 얼굴 닦다가 잡음
+  - 믿기지 않는 우연
+  - 올림픽 특집 장면
+variants:
+- text: 전진 셔틀콕잡기마냥 스윽 들어가노
+  note: 디시 갤러리 글 제목, 우연히 기막히게 들어간 장면을 보고
+  src: https://gall.dcinside.com/mgallery/board/view/?id=wackgood&no=6193894
+  best: true
+  text_en: It slides right in like Jun Jin catching a shuttlecock
+  note_en: DC gallery title, on an uncannily lucky shot
+- text: 방금 셔틀콕잡은 전진의 기분을 느꼇음
+  note: 디시 게임 갤러리 글 제목, 가챠 이펙트를 스킵했는데 얼떨결에 원하던 캐릭터가 뜬 상황
+  src: https://gall.dcinside.com/mgallery/board/view/?id=takashitakeuchi&no=2926584
+  text_en: Just felt how Jun Jin felt when he caught the shuttlecock
+  note_en: DC game gallery title; skipped the gacha effect, got the wanted character
+- text: '[에스파] 이게 된다고?? 무도 전진 진기명기 재현한 윈터 ㅋㅋ'
+  note: 유튜브 영상 제목, 아이돌이 날아온 셔틀콕을 얼떨결에 받은 장면
+  src: https://www.youtube.com/watch?v=pYLHWtmfkQk
+  text_en: '[aespa] This works?? Winter recreates Jun Jin''s 진기명기 (amazing feat) from Infinite Challenge lol'
+  note_en: 'YouTube title: an idol accidentally catching a shuttlecock'

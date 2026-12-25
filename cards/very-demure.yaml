@@ -1,0 +1,106 @@
+id: very-demure
+name:
+  ko: 베리 드뮤어
+  en: Very Demure, Very Mindful
+aliases:
+- very demure, very mindful
+- 드뮤어
+- Demure
+kind: line
+origin:
+  region: global
+  source: 틱톡 영상 (2024년 8월)
+  year: 2024
+  who: Jools Lebron (틱톡 크리에이터)
+  line: Very demure, very mindful
+  look: 틱톡 크리에이터가 차분하고 진지한 말투로 출근 화장을 소개하는 짧은 영상
+  verified: web
+  src: https://knowyourmeme.com/memes/very-demure-very-mindful
+  src2: https://www.dictionary.com/e/word-of-the-year-2024/
+fetch:
+  query:
+  - very demure very mindful meme
+  - 드뮤어 밈 뜻
+  urls: []
+  local: null
+meaning: 얌전하고 신중하다며 능청스럽게 하는 칭찬
+explain: 2024년 8월 틱톡 크리에이터 줄스 르브론(Jools Lebron)이 출근 화장을 소개하며 한 말에서 퍼졌다. '얌전하고 신중하다'는 뜻인데, 정작 평범하거나 엉뚱한 행동에 진지하게
+  갖다 붙이는 반어로 유행했다. 같은 해 딕셔너리닷컴이 'demure'를 올해의 단어로 뽑았다. 별것 아닌 태도를 우아한 척 포장할 때 쓴다.
+meaning_en: A tongue-in-cheek catchphrase started by TikTok creator Jools Lebron in August 2024, ironically labeling
+  everyday or unhinged actions as polite, modest, and restrained.
+emotion:
+- 능청
+- 유쾌함
+- 자기포장
+- 풍자
+use_when:
+- 월요일 아침 과하지 않게 무채색 셔츠만 입고 출근했을 때
+- 식당에서 음식이 쏟아질 뻔한 걸 얌전히 수습하고 태연한 척할 때
+- 밤새 과제한 뒤 티 안 나게 텀블러만 들고 조용히 등교했을 때
+- 친구가 뻔한 변명을 우아하고 점잖은 말투로 늘어놓을 때
+use_when_en:
+- When wearing a plain neutral shirt to work on Monday
+- When neatly recovering from nearly spilling food and acting composed
+- When pulling an all-nighter and quietly strolling into class with a tumbler
+- When a friend delivers a flimsy excuse in a calm, polite tone
+avoid:
+- 특정 사람의 외모나 차림새를 진짜로 조롱하는 비하
+- 진지한 사과문이나 공식 안내에 장난스러운 반어법으로 넣기
+avoid_en:
+- Genuinely mocking someone's appearance or attire
+- Slipping ironic phrasing into serious apologies or formal notices
+swap:
+  keep:
+  - 차분하고 진지한 나긋나긋한 어조
+  - 평범하거나 엉뚱한 행동과 고급스러운 형용사의 대비
+  change:
+  - 드뮤어하다고 우기는 일상 행동
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 과하게 정중한 자막 폰트로 차분하게 띄우고, 실제 행동이 엉성할수록 반전 웃음이 커진다.
+  example:
+    situation: 지각 직전인데 뛰지 않고 우아하게 빠른 걸음으로 들어갈 때
+    text: 지각이지만 뛰지 않고 들어가기, very demure, very mindful
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2024-08
+risk:
+  level: low
+  note: 유행어 문구 자체는 자유롭게 써도 되지만, 원본 영상이나 음성을 그대로 쓰면 크리에이터 저작물에 해당해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Jools Lebron
+  works: []
+  situations:
+  - 출근 준비
+  - 꾸안꾸
+  - 능청스러운 자기자랑
+  - 반어법
+  see:
+  - 차 안
+  - 메이크업
+  topic:
+  - 영어권 밈
+  - 말투·대사
+  - 줄임말·신조어
+  - 패션·외모
+  - 회사
+  - 틱톡 챌린지
+  from:
+  - 틱톡
+  find:
+  - 얌전하고 조신하게 틱톡 밈
+  - 드뮤어 뜻
+  - very cutesy very mindful
+  - 출근 메이크업 드뮤어
+  - 딕셔너리닷컴 2024 올해의 단어

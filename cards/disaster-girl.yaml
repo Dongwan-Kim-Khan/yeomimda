@@ -1,0 +1,143 @@
+id: disaster-girl
+name:
+  ko: 재난 소녀
+  en: Disaster Girl
+aliases:
+- 불타는 집 앞 소녀
+- Firestarter
+- Disaster Girl
+kind: image
+origin:
+  region: global
+  source: 노스캐롤라이나 메이번 소방서 훈련(2005-01) 중 아버지가 찍은 사진, 2007 업로드·2008 확산(Know Your Meme)
+  note: 실제 사고 아님.
+  year: 2008
+  who: 사진 속 소녀
+  line: null
+  look: 불타는 집 앞에서 카메라를 보며 묘하게 웃는 소녀
+  verified: web
+  src: https://knowyourmeme.com/memes/disaster-girl
+fetch:
+  query: []
+  urls:
+  - url: https://media.giphy.com/media/iH2IldVkqeLuJ7eJ0L/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Girl Fire GIF by MOODMAN'
+  - url: https://www.youtube.com/watch?v=j_y88KAPKW0
+    start: null
+    end: null
+    note: 'BuzzFeedVideo — 이미지 밈이라 시각 없음, 영상 원본 없음. 이 URL은 원본이 아니라 대표 영상: BuzzFeedVideo ''I Accidentally Became
+      A Meme: Disaster Girl''.'
+  local: null
+template:
+  url: https://i.kym-cdn.com/entries/icons/original/000/000/043/dg1.jpg
+  page: https://knowyourmeme.com/memes/disaster-girl
+  file: cache/_templates/disaster-girl.jpg
+  size:
+  - 1280
+  - 675
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: KYM 고해상도 원본(1280x675). 반응 짤.
+meaning: 사고 현장 앞에서 태연하게 웃는 소녀 짤
+explain: 2005년 미국의 소방서 훈련 날 아버지가 찍은 딸 사진으로, 2008년부터 퍼졌다. 불타는 집을 뒤에 두고 카메라를 보며 웃어서 범인처럼 보이지만 사실은 훈련용 불이다. 내가 벌인 일을
+  모른 척할 때 쓴다.
+meaning_en: A little girl smirking at the camera with a house burning behind her, as if she did it.
+emotion:
+- 능청
+- 흑막
+use_when:
+- 동생 게임 저장 파일을 지워 놓고 옆에서 과자를 먹을 때
+- 단체 주문을 내 맘대로 바꿔 놓고 모르는 척할 때
+- 회의실 프로젝터를 건드려 먹통이 됐는데 조용히 빠져나올 때
+- 친구 커플 싸움에 불씨를 던지고 구경할 때
+use_when_en:
+- When you delete your sibling's save file and snack beside them
+- When you secretly change the group order and play innocent
+- When you break the meeting-room projector and slip out
+- When you start a fight between a couple and sit back to watch
+avoid:
+- 실존 인물(어린이) 사진을 조롱하는 용도
+- 진짜 화재·재난 피해에 얹기
+- 불+미소 구도 없이 글자만 쓰기
+avoid_en:
+- Using it to mock the real person (a child) in the photo
+- Adding it to real fire or disaster damage
+- Using only text without the fire + smile layout
+swap:
+  keep:
+  - 불 + 미소
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 주인공 칸에 2초. 내가 일 벌여 놓고 모른 척하는 컷에 사진을 박에 맞춰 올린다. 소리 없음.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 실존 일반인이 어릴 때 찍힌 사진이라 얼굴을 바꾸거나 쓰지 않는 쪽이 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - JPG Magazine
+  - Zooomr
+  - BuzzFeed
+  situations:
+  - 내가 저질렀다
+  - 악동
+  - 재난
+  - 사고
+  - 불장난
+  - 책임 전가
+  - 웃는 얼굴
+  see:
+  - 소녀
+  - 어린이
+  - 불
+  - 집
+  - 미소
+  topic:
+  - 표정 짤
+  - 영어권 밈
+  - 인터넷 문화
+  find:
+  - 불난 집 앞에서 웃는 아이
+  - 불타는 집 소녀
+  - 사고 치고 태연한 표정
+  - 씩 웃는 어린이
+  - 방화 소녀
+  - 내가 저지른 일
+  - 불구경하는 아이
+  - 음흉한 미소 아이
+variants:
+- text: there was a cockroach; its gone now
+  note: imgflip 짤
+  src: https://imgflip.com/i/aor7mx
+  best: true
+  note_en: imgflip meme
+- text: 웃는 소녀 사진을 자연재해·사고 사진 위에 합성해 '이 애가 저질렀다'로 만듦
+  note: 대표 형식은 포토샵 합성(exploitable)
+  src: https://knowyourmeme.com/memes/disaster-girl
+  use: false
+- text: I killed; my first spider
+  note: 'imgflip 짤: 거미 잡으려다 집을 태움'
+  src: https://imgflip.com/i/aqld2c
+  note_en: 'imgflip: burning the house down to kill a spider'
+- text: When you fart loudly; But someone else is blamed
+  note: imgflip 짤
+  src: https://imgflip.com/i/ay36pp
+  note_en: imgflip meme

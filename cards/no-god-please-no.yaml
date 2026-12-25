@@ -1,0 +1,121 @@
+id: no-god-please-no
+name:
+  ko: 노 갓 플리즈 노
+  en: No God, Please No! (The Office)
+aliases:
+- NO GOD PLEASE NO
+- 마이클 스콧 절규
+- 오피스 노 갓 플리즈 노
+- 토비 돌아왔을 때 마이클
+kind: scene
+origin:
+  region: global
+  source: 더 오피스 (NBC 시트콤) 시즌 5 9화 'Toby Returns'
+  year: 2008
+  who: 마이클 스콧(스티브 카렐 분)
+  line: NO GOD! NO GOD, PLEASE NO! NO! NOOOOOO!
+  look: 사무실 복도에서 정장 차림의 남자가 뒤를 돌아 누군가를 보고 입을 크게 벌려 절규하는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/NO%20GOD%20PLEASE%20NO
+  src2: https://knowyourmeme.com/memes/no-god-please-no
+fetch:
+  query:
+  - 더 오피스 마이클 노 갓 플리즈 노
+  - NO GOD PLEASE NO
+  urls:
+  - url: https://www.youtube.com/watch?v=CQ_eDE0OMds
+    start: '1:44.1'
+    end: '1:53.4'
+    note: 토비를 본 마이클이 'No God' 하며 절규하는 장면
+  local: null
+meaning: 정말 싫은 것을 마주친 순간의 절규
+explain: 미국 시트콤 〈더 오피스〉에서 지점장 마이클 스콧이 싫어하던 직원 토비가 휴가 뒤 돌아온 걸 보고 외친 절규다. 스티브 카렐의 애드리브라고 알려졌다. 정말 싫은 것이 눈앞에 나타났을 때
+  쓴다.
+meaning_en: A desperate scream at the sudden sight of something you really dread.
+emotion:
+- 절규
+- 경악
+- 과장
+- 웃김
+use_when:
+- 월요일 아침 알람이 울렸을 때
+- 조별과제 조장이 또 나로 정해졌을 때
+- 시험 전날 교수님이 범위가 늘었다고 공지했을 때
+- 엘리베이터 문이 열렸는데 마주치기 싫은 사람이 서 있을 때
+- 배달 앱에 '주문이 취소되었습니다'가 떴을 때
+use_when_en:
+- When the Monday alarm goes off
+- When you get picked as team leader for the group project again
+- When the professor expands the exam scope the night before
+- When the elevator opens and the person you avoid is standing there
+- When the delivery app says your order was canceled
+avoid:
+- 실제 괴롭힘·위협을 겪은 사람의 이야기를 다루는 영상
+- 특정 동료를 지목해 비꼬는 사내 영상
+- 광고·공모전에 드라마 장면 그대로 쓰기
+avoid_en:
+- Videos about people who were really harassed or threatened
+- Office videos that single out a real coworker to mock
+- Using the show's footage as-is in ads or contests
+swap:
+  keep:
+  - 끝까지 이어지는 절규 소리
+  - 카메라 정면 클로즈업
+  change:
+  - 싫어하는 대상
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 9초쯤, 원래 소리 그대로. 앞에 싫은 대상이 나오는 장면을 1초 먼저 보여 주고 절규는 끝까지 둔다.
+  example:
+    situation: 조별과제 조장이 또 나로 정해졌을 때
+    text: NO GOD! PLEASE NO!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2010
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 스티브 카렐
+  works:
+  - 더 오피스
+  situations:
+  - 절규
+  - 싫은 사람 등장
+  - 월요일
+  - 경악
+  see:
+  - 사무실
+  - 정장 남자
+  - 입 벌린 얼굴
+  topic:
+  - 드라마
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 더 오피스
+  find:
+  - 사무실에서 소리 지르는 남자
+  - 마이클 스콧 절규
+  - 노 갓 플리즈 노 짤
+  - 정장 입고 안돼 하고 외침
+  - 미드 절규 짤
+variants:
+- text: 〈겨울왕국 2〉 노래 〈Into the Unknown〉의 정령 목소리와 그 부분을 전부 'NOOOOO'로 바꾼 편집
+  note: 노래 속 목소리를 마이클의 절규로 바꾼 패러디
+  src: https://namu.wiki/w/NO%20GOD%20PLEASE%20NO
+  text_en: A remix of Frozen 2's "Into the Unknown" with the spirit's voice and that whole section replaced by "NOOOOO"
+  note_en: A parody that swaps the voice in the song for Michael's scream.
+  use: false

@@ -1,0 +1,159 @@
+id: mentbung
+name:
+  ko: 멘붕
+  en: Mentbung
+aliases:
+- 멘탈붕괴
+- 멘탈 붕괴
+- 멘붕 플레이
+- 멘붕 스타즈
+- 정신줄 놓았다(정줄놓)
+- 유리 멘탈
+- 쿠크다스 멘탈
+- 두부 멘탈
+- 종이 멘탈
+- 순두부 멘탈
+- 휴지 멘탈
+- 비눗방울 멘탈
+- 헬륨 멘탈
+- 멘탈 탈곡
+- Tilt
+kind: line
+origin:
+  region: kr
+  source: 멘탈 붕괴, 포커 용어에서 유래(2000년대 중후반 스타크래프트 갤러리 등으로 확산)
+  year: 2008
+  who: 디시 스타 갤러리
+  line: 멘붕
+  look: ''
+  verified: web
+  src: https://namu.wiki/w/%EB%A9%98%ED%83%88%EB%B6%95%EA%B4%B4
+fetch:
+  query:
+  - 멘붕 유래
+  urls: []
+  local: null
+meaning: 정신이 무너질 만큼 좌절
+explain: '''멘탈 붕괴''를 줄인 말로, 포커 용어에서 나와 2000년대 중후반 스타크래프트 갤러리 등으로 퍼졌다. 충격이나 좌절로 정신이 무너질 때 쓴다.'
+meaning_en: '''Mental breakdown'' — so frustrated your mind collapses.'
+emotion:
+- 좌절
+- 당황
+use_when:
+- 충격으로 얼어붙는 장면
+- 시험지를 받았는데 처음 보는 유형이 나올 때
+- 발표 직전에 파일이 통째로 날아갔을 때
+- 택시에서 내리려는데 지갑이 없는 걸 알았을 때
+use_when_en:
+- Freezing up from shock
+- When the exam paper has a question type you've never seen
+- When your file vanishes right before the presentation
+- When you realize you have no wallet as the taxi stops
+avoid:
+- 진짜 정신건강 위기를 놀리듯 쓰기
+- 옛날 말인데 새 유행처럼 소개하기
+- 충격 없는 평범한 장면에 쓰기
+avoid_en:
+- Using it to mock a real mental health crisis
+- Introducing this dated word as a new buzzword
+- Ordinary scenes with no shock
+swap:
+  keep:
+  - 단어
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 충격으로 얼어붙는 컷 첫 박에 큼직하게 얹는다. 무음.
+  example:
+    situation: 과제 파일 저장 안 됨
+    text: 멘붕
+    situation_en: Assignment file didn't save
+    text_en: 멘붕 (mental breakdown)
+tts:
+  ok: true
+  read: '**멘붕**~ / 이잖아'
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 박명수
+  - 유재석
+  - 김종국
+  - 강만식(카오스게이머 ZIA)
+  - 윤아
+  - CL
+  - 카가와 신지
+  works:
+  - 무한도전 명수는 12살(2011-12-03)
+  - 1박 2일 2012-01-23
+  - 런닝맨 유임스본드 특집
+  - 개그콘서트 멘붕스쿨
+  - 소녀시대 I GOT A BOY
+  - CL '멘붕'
+  - 디시인사이드 스타크래프트 갤러리
+  situations:
+  - 좌절
+  - 당황
+  - 충격
+  - 시험 망침
+  - 게임 패배
+  - 멘탈 약함
+  - 예능 반응
+  - 실수
+  topic:
+  - 줄임말·신조어
+  - 예능
+  - 말투·대사
+  from:
+  - 무한도전
+  - 1박 2일
+  find:
+  - 정신이 무너짐
+  - 좌절
+  - 멘탈 나감
+  - 포커 용어
+  - 정신줄 놓음
+  - 충격받았을 때
+  - 당황해서 멍함
+  - 게임하다 멘붕
+variants:
+- text: 폰이 예고도 없이 전원이 나가 버려서 순간 멘붕왓었어...;;
+  note: 디시 등산 갤 글, 설산에서 폰이 꺼진 상황
+  src: https://gall.dcinside.com/board/view/?id=climbing&no=413543
+  best: true
+  text_en: My phone shut off without warning and I had a 멘붕 (mental breakdown) for a moment...;;
+  note_en: 'DC hiking gallery post: phone died on a snowy mountain'
+- text: 멘붕 플레이
+  note: 스갤에서 놀라 새가슴 플레이를 하는 것
+  src: https://namu.wiki/w/%EB%A9%98%ED%83%88%EB%B6%95%EA%B4%B4
+  use: false
+- text: 멘붕 스타즈
+  note: 웅진 스타즈가 중요한 무대에서 무너져 붙은 별명
+  src: https://namu.wiki/w/%EB%A9%98%ED%83%88%EB%B6%95%EA%B4%B4
+  use: false
+- text: 유리 멘탈 / 쿠크다스 멘탈 / 두부 멘탈 / 종이 멘탈
+  note: 멘탈붕괴를 쉽게 일으키는 사람, 심하면 순두부·휴지·비눗방울·헬륨 멘탈
+  src: https://namu.wiki/w/%EB%A9%98%ED%83%88%EB%B6%95%EA%B4%B4
+  use: false
+- text: 나 깜짝 멘붕이야
+  note: 소녀시대 I GOT A BOY 윤아 파트(제목·한 줄만)
+  src: https://namu.wiki/w/%EB%A9%98%ED%83%88%EB%B6%95%EA%B4%B4
+  use: false
+- text: 12500번대뜨고 멘붕와서 걍 터짐
+  note: 디시 갤 글 제목, 대기번호가 뒤로 밀려 좌절
+  src: https://gall.dcinside.com/mgallery/board/view/?id=songhayoung&no=1131450
+  text_en: Got a queue number in the 12,500s, had a 멘붕 (meltdown) and just gave up
+  note_en: DC Inside board title; pushed far back in the queue

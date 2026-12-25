@@ -1,0 +1,111 @@
+id: goneunghada
+name:
+  ko: 고능하다
+  en: High-functioning / smart (meme slang)
+aliases:
+- 고능
+- 고능해짐
+- 고능아
+- 개 고능
+kind: line
+origin:
+  region: kr
+  source: 온라인 커뮤니티·SNS (저능의 반대말로 파생)
+  year: 2025
+  who: 커뮤니티 댓글 말투
+  line: 고능하다
+  look: 텍스트 형용사·감탄사. 기사 제목, 팬덤 댓글, 일상 칭찬에 다양하게 붙는다.
+  verified: web
+  src: https://namu.wiki/w/%EA%B3%A0%EB%8A%A5%ED%95%98%EB%8B%A4
+  src2: https://www.sportschosun.com/entertainment/2026-11-04/202611040100029350003030
+fetch:
+  query:
+  - 고능하다 뜻 신조어
+  - 고능하다 밈
+  urls: []
+  local: null
+meaning: 똑똑하다, 훌륭하다고 감탄하는 말
+explain: '''저능''의 반대말로 만들어진 것으로 짐작되는 신조어다. 뛰어나고 영리하다는 뜻에서 넓어져 그냥 좋다, 최고라는 감탄으로도 쓴다. 기발한 해결책이나 잘 짠 연출, 현명한 소비를 칭찬할
+  때 쓴다.'
+meaning_en: Slang for 'brilliant' or simply 'great'
+emotion:
+- 감탄
+- 칭찬
+- 만족
+- 유쾌
+use_when:
+- 룸메이트가 옷걸이로 휴대폰 거치대를 만들었을 때
+- 팀원이 회의 시간을 점심 직전에 잡아 빨리 끝냈을 때
+- 드라마에 깔아 둔 복선이 마지막에 딱 회수될 때
+- 친구가 쿠폰을 겹쳐서 커피를 거의 공짜로 마셨을 때
+use_when_en:
+- When your roommate builds a phone stand from a hanger
+- When a teammate books the meeting just before lunch so it ends fast
+- When a drama's foreshadowing pays off perfectly
+- When a friend stacks coupons for nearly free coffee
+avoid: []
+swap:
+  keep:
+  - '''고능-'' 어근 그대로'
+  change:
+  - 수식 대상(소비, 연출, 미모, 종족 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 꼼수 같은 해결책을 순서대로 보여 주고, 완성되는 컷에서 고개를 끄덕이는 얼굴과 '고능하다' 네 글자를 띄운다.
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: '2025'
+risk:
+  level: low
+  note: '''고능아''처럼 장애 비하로 들릴 수 있는 파생형과 ''씹고능'' 같은 거친 말은 영상 자막에서 피하세요.'
+examples: []
+updated: '2026-12-25'
+variants:
+- text: '''재혼 황후'' 고능한 신민아에 신며든다'
+  note: 스포츠조선 2026-11-04 기사 제목. 연예·드라마 기사에까지 확산됨.
+  src: https://www.sportschosun.com/entertainment/2026-11-04/202611040100029350003030
+  text_en: Falling for the 고능한 (brilliant) Shin Min-a in 'The Remarried Empress'
+  note_en: Sports Chosun headline, 2026-11-04; spread to drama news
+- text: 고능 소비하세요.
+  note: '나무위키 사용 예: 현명한 소비를 권하는 말투.'
+  src: https://namu.wiki/w/%EA%B3%A0%EB%8A%A5%ED%95%98%EB%8B%A4
+  text_en: Spend 고능 (smartly).
+  note_en: 'Namuwiki example: recommending wise spending'
+- text: 하고싶은거 다 할 수 있는거 개 고능.
+  note: '나무위키 사용 예: 일상 감탄형.'
+  src: https://namu.wiki/w/%EA%B3%A0%EB%8A%A5%ED%95%98%EB%8B%A4
+  text_en: Being able to do everything you want is so 고능 (brilliant).
+  note_en: 'Namuwiki example: everyday exclamation'
+- text: 진짜 이 고능 연출 뭐지
+  note: '나무위키 사용 예: 영상·콘텐츠 연출 호평 댓글.'
+  src: https://namu.wiki/w/%EA%B3%A0%EB%8A%A5%ED%95%98%EB%8B%A4
+  best: true
+  text_en: Seriously, what is this 고능 (brilliant) directing?
+  note_en: 'Namuwiki usage: a comment praising a video''s direction'
+- text: 김민주, 블랙스완의 우아한 자태…고능한 미모 (포토)
+  note: '나무위키 사용 예: 언론 포토 기사 제목에까지 확장.'
+  src: https://namu.wiki/w/%EA%B3%A0%EB%8A%A5%ED%95%98%EB%8B%A4
+  text_en: Kim Min-ju, the elegant figure of a black swan… 고능한 (top-class) beauty (photo)
+  note_en: 'Namuwiki example: extended to press photo headlines'
+labels:
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  find:
+  - 똑똑하다 칭찬
+  - 탁월하다는 뜻
+  - 머리 좋다 감탄
+  - 대단하다는 말
+  - 팬덤 칭찬 댓글
+  - 고능해졌다
+  - 지능 높다 신조어
+  - 감탄 표현

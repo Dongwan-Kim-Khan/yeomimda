@@ -1,0 +1,155 @@
+id: backrooms
+name:
+  ko: 백룸 밈
+  en: null
+aliases:
+- 백룸
+- 백룸스
+- Backrooms
+- 리미널 스페이스
+- 노클립
+- 여기 완전 백룸 같다
+- 이곳이 백룸 아니냐
+kind: image
+origin:
+  region: global
+  source: 미국의 4chan 게시판에 2019년 사진 한 장과 짧은 글로 올라온 괴담
+  note: 2022년 유튜버 케인 파슨스의 영상으로 유명해졌고, 그가 영화 연출까지 맡았다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/69
+fetch:
+  query:
+  - 백룸 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=H4dGpz6cnHo
+    start: '0:30.0'
+    end: '1:00.0'
+    note: Kane Pixels(공식) — 원작 'The Backrooms (Found Footage)'(9분 14초, 2022-01-07). 0:30~1:00 노란 벽지·형광등 복도와 'BACKROOMS'
+      타이틀이 나옴. 같은 카드의 다른 링크는 영화 '백룸' 예고편·인터뷰.
+  - url: https://www.youtube.com/watch?v=bxQiF2TnEnU
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=0HjdiohVOik
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=tmmqyaStVTg
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+template:
+  url: https://i.imgflip.com/32fzja.jpg
+  page: https://imgflip.com/meme/185503654/The-Backrooms
+  file: cache/_templates/backrooms.jpg
+  size:
+  - 640
+  - 480
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: 4chan 원본 노란 방(Level 0) 빈 이미지.
+meaning: 텅 비고 끝없어 보이는 노란 방에 빗대는 괴담 밈
+explain: 벽을 잘못 뚫고 들어가면 노란 벽지와 형광등뿐인 방에 갇힌다는 인터넷 괴담이다. 2026년 5월 영화 '백룸'이 개봉하면서 다시 떴다. 사람 없는 복도나 지하 주차장이 묘하게 으스스할
+  때 '여기 백룸 같다'며 쓴다.
+meaning_en: The 'Backrooms' — creepy endless yellow rooms; after the movie it spread as 'this place looks just like
+  the Backrooms'.
+emotion:
+- 기괴
+- 섬뜩
+use_when:
+- 새벽 도서관 지하 복도가 끝없이 이어져 보일 때
+- 텅 빈 건물에서 형광등 소리만 윙윙 들릴 때
+- 아무도 없는 지하 주차장에서 출구를 못 찾을 때
+- 폐점한 지하상가를 혼자 지나갈 때
+use_when_en:
+- When the library basement corridor seems endless
+- When all you hear in an empty building is the buzzing lights
+- When you can't find the exit of a deserted parking garage
+- When you walk alone through a closed underground mall
+avoid:
+- 밝고 사람 많은 일상 공간에 쓰기
+- 실제 공포 콘텐츠로 오해될 만한 연출
+- 노란 톤·빈 복도 느낌 없이 이름만 쓰기
+avoid_en:
+- Bright, crowded everyday places
+- Staging that could be mistaken for real horror content
+- Using just the name without the yellow tone or empty-hallway feel
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 빈 복도를 천천히 걸어가며 찍고 화면을 누렇게 만든 뒤 형광등 윙 소리만 깐다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-5
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 케인 파슨스(Kane Pixels)
+  works:
+  - 백룸(2026 영화, A24)
+  - 4chan 괴담(2019)
+  situations:
+  - 텅 빈 공간
+  - 지하상가
+  - 복도
+  - 위화감
+  - 공포
+  - 주차장
+  - 노란 방
+  - 도시 전설
+  see:
+  - 노란 방
+  - 복도
+  - 형광등
+  - 빈 공간
+  topic:
+  - 공포
+  - 영화
+  - 인터넷 문화
+  from:
+  - 백룸
+  find:
+  - 끝없는 노란 복도
+  - 이상한 빈 공간
+  - 여기 이상하다
+  - 무한 반복되는 방
+  - 으스스한 사무실
+  - 괴담 공간
+variants:
+- text: 오 갤주 방 벽지색깔 완전 백룸인데
+  note: 디시 글 제목, 방송인 방 벽지를 보고
+  text_en: Whoa, the wallpaper color in their room is totally the Backrooms
+  note_en: DC Inside post title, on a streamer's wallpaper
+  src: https://gall.dcinside.com/mini/board/view/?id=mioricelesta&no=11835
+  best: true
+- text: 무슨 백룸처럼 생겼더라
+  note: 디시 후기, 행사 때 묵은 숙소 복도·건물
+  text_en: It looked like some kind of Backrooms
+  note_en: DC Inside review of a place stayed at for a game event (seen in search results)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=dfip&no=6025341
+- text: 진짜 뭔가 공허한 그게있음 백룸같은 느낌?
+  note: 디시 글, 게임을 혼자 AI 동료랑 할 때
+  text_en: There's this real emptiness to it, kind of a Backrooms feeling?
+  note_en: DC Inside post on playing a game with only AI companions (seen in search results)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=loaon&no=2931962

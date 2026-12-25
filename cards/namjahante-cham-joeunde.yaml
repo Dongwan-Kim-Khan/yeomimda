@@ -1,0 +1,108 @@
+id: namjahante-cham-joeunde
+name:
+  ko: 남자한테 참 좋은데
+  en: It's really good for men, but...
+aliases:
+- 남자한테 정말 좋은데
+- 어떻게 표현할 방법이 없네
+- 산수유 광고
+kind: scene
+origin:
+  region: kr
+  source: 천호식품 산수유 1000 광고
+  year: 2010
+  who: 천호식품 회장
+  line: 남자한테 참 좋은데, 어떻게 표현할 방법이 없네
+  look: 와이셔츠에 넥타이를 맨 중년 남성이 두 손을 모으고 앉아 미간을 찌푸리며 답답한 표정으로 말하는 장면
+  verified: checked
+  src: https://lady.khan.co.kr/issue/article/201010041821281
+  src2: https://www.newsprime.co.kr/news/article/?no=209723
+fetch:
+  query:
+  - 천호식품 산수유 남자한테 참 좋은데 광고
+  urls:
+  - url: https://www.youtube.com/watch?v=CaAZ6TCMiTY
+    start: '0:01.7'
+    end: '0:07.0'
+    note: 산수유 광고에서 '남자한테 정말 좋은데 어떻게 표현할 방법이 없네'라고 말하는 장면
+  local: null
+meaning: 진짜 좋은데 말로 설명하거나 대놓고 자랑하기 애매한 상황
+explain: 2010년 천호식품 산수유 광고에서 회사 회장이 직접 나와 한 말이다. 실제 광고에서는 '남자한테 정말 좋은데'라고 한다. 효능을 대놓고 말할 수 없어 돌려 말한 투박한 말투가 유행했다.
+  좋은 점이나 속마음을 직접 말하기 쑥스러울 때 쓴다.
+meaning_en: A blunt line from a 2010 health-tonic TV ad where the founder sighs he can't quite explain why it's
+  so good for men, used whenever something is awkward to put into words.
+emotion:
+- 답답
+- 능청
+- 쑥스러움
+- 웃김
+use_when:
+- 좋아하는 노래나 영화를 추천하려는데 매력을 말로 설명하기 어려울 때
+- 연인이나 친구에게 고마운데 직접 표현하기 쑥스러울 때
+- 정말 맛있는 맛집을 발견했는데 표현력이 부족할 때
+- 게임에서 사기 캐릭터를 쓰고 싶은데 대놓고 말하기 민망할 때
+use_when_en:
+- When recommending a song or film whose appeal is hard to explain
+- When feeling shy about expressing gratitude to a partner or friend
+- When eating at a great spot but running out of descriptive words
+- When trying to justify a strong game build without sounding boastful
+avoid:
+- 건강기능식품 효능을 과장하거나 허위 홍보하는 영상
+- 성적인 암시를 노린 부적절한 패러디 광고
+avoid_en:
+- Videos making exaggerated or misleading health-product claims
+- Inappropriate parody ads relying on sexual innuendo
+swap:
+  keep:
+  - '''~한테 정말 좋은데, 어떻게 표현할 방법이 없네'' 구조'
+  - 답답한 표정과 손짓
+  change:
+  - 대상('남자') 자리
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 5초쯤 쓰고, 설명하려다 말문이 막힌 컷 바로 뒤에 붙이면 찰떡이다.
+  example:
+    situation: 친구가 인생 맛집이 어땠냐고 물어보는데 어휘력이 딸릴 때
+    text: 참 좋은데, 어떻게 표현할 방법이 없네
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2010
+risk:
+  level: high
+  note: 상업 광고 영상이라 저작권과 인물 초상권 문제가 생길 수 있어요.
+  person_issue: true
+examples: []
+updated: '2026-12-24'
+labels:
+  people: []
+  works:
+  - 산수유 1000
+  situations:
+  - 설명 불가
+  - 추천
+  - 말로 표현 안 됨
+  - 머쓱함
+  see:
+  - 흰 셔츠
+  - 넥타이
+  - 두 손 모으기
+  - 인상 찌푸림
+  topic:
+  - 광고
+  - 말투·대사
+  from:
+  - 산수유 1000
+  find:
+  - 어떻게 표현할 방법이 없네 원본
+  - 산수유 회장님 광고
+  - 직접 말하기도 그렇고 광고
+  - 남자한테 정말 좋은데

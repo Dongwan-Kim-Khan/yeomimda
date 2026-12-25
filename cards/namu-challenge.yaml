@@ -1,0 +1,126 @@
+id: namu-challenge
+name:
+  ko: 나무 챌린지
+  en: null
+aliases:
+- 나무 챌린지 카더가든
+- 춤추는 나무
+- 나무가 되
+- 나무챌린지
+kind: format
+origin:
+  region: kr
+  source: 카더가든의 '나무'(2019)가 2026년 3월 춤 놀이로 다시 유행
+  note: 키스오브라이프와 티니웨이 등이 참여했다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/54
+fetch:
+  query:
+  - 나무 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=DGrW15CfPAU
+    start: '0:00.0'
+    end: '0:10.0'
+    note: KISS OF LIFE(공식) — 공식 쇼츠 '춤을 추는 나무'(10초, 2026-02-21). 무표정으로 팔다리를 흔들며 추는 나무춤을 낮은 앵글로 담았고, 영상 전체 10초가 챌린지
+      한 컷.
+  - url: https://www.youtube.com/watch?v=cHkDZ1ekB9U
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=mSGdNh9yI58
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 노래 '나무'에 팔다리를 마구 흔드는 춤
+explain: 카더가든이 2019년에 낸 차분한 곡 '나무'에 맞춰 무표정으로 팔다리를 가지처럼 휘젓는다. 2026년 3월 쇼츠와 릴스에서 아이돌과 크리에이터가 따라 했고, 정색한 채 엉뚱하게 몸을
+  흔들 때 쓴다.
+meaning_en: Car, the Garden's calm 2019 song 'Tree' resurfaced in spring 2026 shorts and reels as a dance challenge
+  of wildly flailing arms and legs.
+emotion:
+- 혼란
+- 흔들
+use_when:
+- 조용하던 친구가 갑자기 온몸을 휘저을 때
+- 시험 끝난 날 운동장에서 셋이 흔들릴 때
+- 바람 센 날 우산을 들고 버틸 때
+- 식목일에 진지한 얼굴로 나무 흉내를 낼 때
+use_when_en:
+- When the quiet friend suddenly flails everywhere
+- When three of you sway on the field after exams
+- When you cling to an umbrella on a windy day
+- When you impersonate a tree with a dead-serious face
+avoid:
+- 곡 원본을 길게 깔기(음원 저작권)
+- 표정을 웃게 두기(무표정이 핵심)
+- 원곡의 잔잔한 분위기와의 낙차 없이 찍기
+avoid_en:
+- Playing the original song for long (music copyright)
+- Smiling (the blank face is the point)
+- Filming without the contrast to the song's calm mood
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 카메라를 바닥에 두고 올려 찍어 나무처럼 솟게 하고 표정은 끝까지 굳힌다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-3
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 카더가든
+  - 키스오브라이프
+  - 티니웨이
+  works:
+  - 나무(Tree, 카더가든)
+  situations:
+  - 댄스 챌린지
+  - 무표정
+  - 로우앵글
+  - 잔잔한 곡 반전
+  - 아이돌 챌린지
+  - 팔다리 흔들기
+  topic:
+  - 춤
+  - 노래
+  from:
+  - 카더가든
+  find:
+  - 나무 춤
+  - 팔다리 흔드는 춤
+  - 정신없이 흔들기
+  - 나무 되기
+  - 잔잔한 노래 댄스
+  - 흔들흔들 챌린지
+  - 나무처럼 서서 춤
+  - 봄 숏폼 춤
+variants:
+- text: '멈춰주세요 ! #그대 춤을 추는 나무 같아요'
+  note: 인천소방 유튜브 쇼츠 제목, 춤 챌린지
+  text_en: 'Please stop! #YouLookLikeADancingTree'
+  note_en: Incheon Fire Dept. Shorts title for the dance challenge
+  src: https://www.youtube.com/watch?v=uuPmlKYMVuY
+  best: true
+- text: 나무챌린지
+  note: 유튜브 쇼츠 제목, 나무 춤을 따라 춘 영상
+  text_en: Tree challenge
+  note_en: YouTube Shorts title, doing the tree dance
+  src: https://www.youtube.com/watch?v=om-RoJk7DvI

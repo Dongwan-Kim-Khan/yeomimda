@@ -1,0 +1,127 @@
+id: stop-hes-already-dead
+name:
+  ko: 그만해! 이미 죽었어
+  en: Stop, Stop! He's Already Dead
+aliases:
+- Stop he's already dead
+- 이미 죽었다고
+kind: scene
+origin:
+  region: global
+  source: 애니메이션 《심슨 가족》 'Homie the Clown'
+  year: 1995
+  who: 심슨 가족의 아이(호머 폭행 목격자)
+  line: Stop! Stop! He's already dead!
+  look: 울먹이며 양팔을 벌려 말리는 노란 아이 캐릭터 클로즈업 짤.
+  verified: checked
+  src: https://knowyourmeme.com/memes/stop-stop-hes-already-dead
+  src2: https://meme.com/memes/stop-stop-hes-already-dead
+fetch:
+  query:
+  - stop stop hes already dead simpsons meme
+  - 그만해 이미 죽었어 심슨 짤
+  urls:
+  - url: https://www.youtube.com/watch?v=qQ6wSei-NJU
+    start: '1:07.7'
+    end: '1:13.0'
+    note: 크러스티 버거 행사에서 아이들이 그만하라고 외치는 장면
+  - url: https://knowyourmeme.com/memes/stop-stop-hes-already-dead
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 이미 끝장난 대상은 그만 때리라고 말리는 짤
+explain: 《심슨 가족》 1995년 방영분에서 광대 분장을 한 호머가 좀도둑을 마구 때리고, 아이들이 겁에 질려 지켜보는 장면이 원본이다. 2014년쯤부터 반응 짤이 됐다. 놀림이나 불행이 도를
+  넘게 이어질 때 쓴다.
+meaning_en: A reaction for when someone already finished keeps taking hits.
+emotion:
+- 참담
+- 안쓰러움
+- 과장
+use_when:
+- 발표를 망친 친구를 단톡방에서 계속 놀려 댈 때
+- 응원 팀이 이미 크게 지고 있는데 또 홈런을 맞았을 때
+- 게임에서 쓰러진 상대 캐릭터를 친구가 계속 때릴 때
+- 지각해서 혼난 날 과제 감점 알림까지 날아올 때
+use_when_en:
+- When the group chat won't stop roasting a friend's failed presentation
+- When your team is already crushed and gives up another home run
+- When a friend keeps hitting a knocked-out character in a game
+- When a grade penalty arrives the same day you got scolded for being late
+avoid:
+- 실제 폭력·학대 사건을 풍자할 때
+avoid_en:
+- Satirizing real violence or abuse cases
+swap:
+  keep:
+  - 이미 끝났는데 더 맞고 있다는 과장
+  change:
+  - 위에 누적된 에러·탈락 내역을 나열
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 연달아 당하는 컷을 두세 개 빠르게 쌓은 뒤, 말리는 아이 얼굴을 붙이고 대사 자막을 크게 띄운다.
+  example:
+    situation: 오류 하나 고쳤더니 에러가 12개로 늘어남
+    text: 그만해! 내 앱은 이미 죽었어
+    situation_en: Fixed one error and now there are 12
+    text_en: Stop! My app is already dead
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 심슨 가족 원본 캡처에는 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - The Simpsons
+  situations:
+  - 연쇄 버그
+  - 멘탈 붕괴
+  - 연속 탈락
+  - 과장
+  - 참사
+  see:
+  - 아이
+  - 만화 캐릭터
+  - 울음
+  topic:
+  - 애니·만화
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 심슨
+  find:
+  - 이미 끝난 일
+  - 그만 때려
+  - 울면서 말림
+  - 두 팔 벌려 막음
+  - 계속 불행이 닥침
+  - 과장된 말림
+  - 망한 뒤 더 망함
+variants:
+- text: 누나... 그만해. 이미 죽었어.
+  note: 디시 심즈 갤러리 글 본문. 게임 캐릭터 남매 스크린샷에 붙인 가상 대사
+  src: https://gall.dcinside.com/mgallery/board/view/?id=sims&no=282591
+  best: true
+  text_en: Sis... stop. They're already dead.
+  note_en: DC Sims gallery post; made-up line on a sibling screenshot
+- text: How I feel watching the Superbowl after the 3rd quarter.
+  note: 2014-02-03 9GAG 최초 밈 게시물 제목(2014 슈퍼볼 43-8 일방적 스코어, 1.2만+ 업보트)
+  src: https://knowyourmeme.com/memes/stop-stop-hes-already-dead
+  note_en: 2014-02-03 9GAG first post title (Super Bowl 43-8)
+- text: 딸깍메 "그만해 릴리 그는 이미 죽었어" 진입
+  note: 디시 게임 갤러리 글 제목. 이미 끝난 상대를 계속 몰아붙이는 게임 상황을 두고
+  src: https://gall.dcinside.com/board/view/?id=projectnike&no=6298709
+  text_en: 딸깍메 entering "Stop it, Lily, he's already dead" mode
+  note_en: 'DC game gallery title: piling on an already-beaten opponent'

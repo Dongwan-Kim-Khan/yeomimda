@@ -1,0 +1,116 @@
+id: jungguk-musul
+name:
+  ko: 샨셴부 (중국 무술 밈)
+  en: Shanshenbu (Chinese folk dance step meme)
+aliases:
+- 중국 무술
+- 샨셴부
+- 샨션부
+- 산셴부
+- 섬신보
+- 闪身步
+- 회피 스텝
+kind: scene
+origin:
+  region: global
+  source: 중국 전통 무용 〈화고등〉 교본 영상 (1990년대 촬영, 2018년 업로드)
+  year: null
+  who: 무용 강사
+  line: 闪身步 (샨셴부)
+  look: 파란 배경 무대에서 흰 상의를 입은 강사가 기술명을 외치며 팔을 벌리고 옆으로 피하는 스텝을 밟는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%83%A8%EC%85%B4%EB%B6%80
+  src2: https://m.blog.naver.com/sadad209/224525515452
+fetch:
+  query:
+  - 샨셴부 원본
+  - 闪身步
+  - 중국 무술 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=RxE0wJG2Z5k
+    start: '0:00.0'
+    end: '0:07.6'
+    note: 파란 배경 무대에서 '闪身步(샨셴부)'를 외치며 회피 스텝을 시연하는 장면
+  local: null
+meaning: 필살기처럼 이름을 외치고 상황을 슥 피하는 춤 스텝
+explain: 2026년 10월부터 숏폼에서 '중국 무술'처럼 퍼진 회피 스텝 밈이다. 실은 무술이 아니라 안후이성 전통 무용 〈화고등〉의 동작으로, 1990년대에 찍은 교육 영상에서 동작 이름을 외치고
+  시범 보인 부분만 잘려 퍼졌다. 귀찮은 일이나 잔소리를 필살기처럼 피할 때 쓴다.
+meaning_en: A viral 2026 short-form dodge step mistaken for martial arts; it is actually from a 1990s instructional
+  video of Chinese folk dance.
+emotion:
+- 황당
+- 웃김
+- 회피
+- 과장
+use_when:
+- 부모님이 청소나 설거지를 시키려 할 때 슬쩍 빠질 때
+- 팀플에서 발표 맡을 사람을 정할 때 시선을 피할 때
+- 회사 단톡방에 주말 출근 이야기가 올라올 때
+- 게임에서 날아오는 공격을 간신히 옆으로 피했을 때
+- 친구가 밥값을 누가 낼지 쳐다볼 때
+use_when_en:
+- When slipping away right before your parents ask you to clean
+- When dodging eye contact as the group picks a presenter
+- When weekend shift talk pops up in the work group chat
+- When barely sidestepping an incoming attack in a game
+- When a friend looks around to see who's paying the bill
+avoid:
+- 실제 무술이나 중국 전통문화 자체를 조롱하는 영상
+- 따라 하다 다치기 쉬운 좁은 곳에서의 시연 영상
+avoid_en:
+- Videos mocking real martial arts or Chinese heritage
+- Copying the footwork in cramped or slippery spaces
+swap:
+  keep:
+  - 동작 이름을 비장하게 외치고 바로 끊어 움직이는 박자
+  change:
+  - 회피하는 귀찮은 상황
+edit:
+  layout: hero
+  sec: 7.5
+  audio: original
+  note: 기술 이름을 외치는 소리에 맞춰 자막을 크게 박고, 피하는 동작 2~3초만 잘라 붙인다.
+  example:
+    situation: 과제 조장이 '자료 조사 맡으실 분?' 하고 물었을 때
+    text: 샨셴부!
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-10
+risk:
+  level: high
+  note: 원본 무용 교본 영상과 음원이라 저작권은 원 제작자에게 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 화고등 교본 영상
+  situations:
+  - 회피
+  - 잔소리
+  - 도망
+  - 게임
+  see:
+  - 파란 배경
+  - 스텝
+  - 중국 무용
+  - 남자
+  topic:
+  - 영어권 밈
+  - 춤
+  - 유튜버·스트리머
+  - 틱톡 챌린지
+  from:
+  - 화고등
+  find:
+  - 기술 이름 외치고 피하는 중국 영상
+  - 중국 전통 무용 회피 스텝
+  - 파란 배경 쿵푸 교본 밈
+  - 랑즈티추 거우숑둬숴마오
+  - 산셴부 챌린지

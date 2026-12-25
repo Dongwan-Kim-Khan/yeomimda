@@ -1,0 +1,104 @@
+id: sangtaechang
+name:
+  ko: 상태창
+  en: Status Window (Web Novel Cliché)
+aliases:
+- 스탯창
+- 시스템창
+- 스테이터스 창
+kind: format
+origin:
+  region: kr
+  source: 한국 게임 판타지·헌터물 웹소설
+  year: null
+  who: 웹소설 주인공들
+  line: 상태창!
+  look: 허공에 반투명한 게임 능력치·레벨·퀘스트 네모 창이 떠오르는 연출
+  verified: web
+  src: https://namu.wiki/w/%EC%83%81%ED%83%9C%EC%B0%BD
+  src2: https://namu.wiki/w/%EB%8B%AC%EB%B9%9B%EC%A1%B0%EA%B0%81%EC%82%AC
+fetch:
+  query:
+  - 상태창 밈
+  - 웹소설 상태창 예시
+  urls: []
+  local: null
+meaning: 게임처럼 자기 능력치와 상태를 창으로 띄워 보는 웹소설 클리셰
+explain: 게임의 능력치 화면을 소설 속 장치로 가져온 클리셰다. 〈달빛조각사〉가 크게 흥행한 뒤 한국 게임 판타지·헌터물 웹소설의 단골 설정이 됐다. 내 피로·체력·잔고를 게임 수치처럼 웃기게
+  적거나 주인공처럼 '상태창!'을 외칠 때 쓴다.
+meaning_en: A staple Korean web-novel cliché where a character summons a floating RPG status box—used in memes to
+  rate real-life exhaustion, bank balances, or habits like video-game stats.
+emotion:
+- 과몰입
+- 자조
+- 재치
+use_when:
+- 야근이나 시험 공부 후 체력 3%, 카페인 의존도 MAX처럼 적어 올릴 때
+- 새해 목표를 게임 퀘스트와 보상 목록처럼 꾸며 정리할 때
+- '자취방 냉장고 상태를 확인하고 ''위험: 공복'' 알림을 합성할 때'
+- 브이로그에 자기소개 대신 키·MBTI·수면 시간을 반투명 창으로 띄울 때
+use_when_en:
+- 'When posting ''HP: 3%, Caffeine: MAX'' after an all-nighter or shift'
+- When framing New Year's resolutions like game quests and rewards
+- When editing a warning popup over an empty fridge
+- When introducing yourself in a vlog using a floating RPG stat box
+avoid:
+- 진지한 건강 진단·의료 정보를 가짜 수치로 대체하는 게시물
+- 특정 사람의 외모나 장애를 점수화해 평가하는 편집
+avoid_en:
+- Replacing real medical or health information with joke stat bars
+- Scoring or mocking someone's appearance or disability as stats
+swap:
+  keep:
+  - 대괄호와 콜론으로 정리한 게임 UI 말투
+  - '''상태창!'' 하고 부르는 시작 신호'
+  change:
+  - 항목 이름
+  - 수치와 상태 이상 문구
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 파란 반투명 창 그래픽과 짧은 알림 효과음을 붙이면 웹소설·게임 느낌이 확 산다.
+  example:
+    situation: 월요일 아침 출근길 피로를 숏폼 자막으로 표현할 때
+    text: '[상태창] 체력: 12/100 / 상태 이상: 월요병'
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 장르 전반에서 쓰는 흔한 표현이라 직접 그린 UI 창을 쓰면 저작권 걱정이 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 달빛조각사
+  situations:
+  - 일상 수치화
+  - 자기소개
+  - 피로 표현
+  - 과몰입
+  see:
+  - 반투명 네모 창
+  - 게임 UI
+  - 레벨·스탯
+  topic:
+  - 애니·만화
+  - 게임
+  - 말투·대사
+  from:
+  - 달빛조각사
+  find:
+  - 허공에 뜨는 능력치 창
+  - 헌터물 주인공 시스템 창
+  - 체력 잔고 게임처럼 적기
+  - 내 인생 스탯 확인

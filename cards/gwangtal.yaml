@@ -1,0 +1,120 @@
+id: gwangtal
+name:
+  ko: 광탈
+  en: Gwangtal (eliminated at lightspeed)
+aliases:
+- 광속 탈락
+- 광탈하다
+kind: line
+origin:
+  region: kr
+  source: 광속 탈락(光速脫落)을 줄인 인터넷·취업 신조어
+  year: null
+  who: null
+  line: 광탈
+  look: 지원·대회·게임에서 순식간에 떨어진 결과를 알리는 짧은 자막
+  verified: web
+  src: https://namu.wiki/w/%EA%B4%91%ED%83%88
+  src2: https://www.hani.co.kr/arti/society/society_general/721545.html
+fetch:
+  query:
+  - 광탈 뜻
+  - 광속 탈락 취업 신조어
+  urls: []
+  local: null
+meaning: 빛처럼 빠른 속도로 초반에 떨어지는 것
+explain: '''광속 탈락''을 줄인 말로, 빛처럼 빠르게 떨어졌다는 뜻이다. 대회에서 일찍 탈락할 때도 쓰지만, 취업 서류나 면접에서 떨어진 것을 자조할 때도 많이 쓴다. 뭘 해 보기도 전에 떨어졌을
+  때 쓴다.'
+meaning_en: Short for 'elimination at the speed of light', used when someone crashes out early in a tournament,
+  game, exam, or especially job application screening.
+emotion:
+- 허탈함
+- 좌절
+- 자조
+- 웃픔
+use_when:
+- 공들여 쓴 자기소개서가 하루 만에 불합격으로 돌아왔을 때
+- 배틀그라운드에서 착지하자마자 몇 초도 못 버티고 쓰러졌을 때
+- 수강신청 클릭 한 번에 인기 교양 전 과목을 놓쳤을 때
+- 공모전 예선 명단에 내 이름이 1차부터 보이지 않을 때
+use_when_en:
+- When a cover letter you labored over gets rejected the next day
+- When you get knocked out seconds after landing in a battle royale game
+- When every popular class fills up the instant course registration opens
+- When your name is already missing from the first-round contest shortlist
+avoid:
+- 실제로 크게 상심한 지원자를 놀리는 말
+- 회사 인사팀의 공식 불합격 안내문
+avoid_en:
+- Mocking someone who is genuinely crushed by a rejection
+- Official HR rejection emails or notices
+swap:
+  keep:
+  - 순식간에 떨어졌다는 속도감과 자조 톤
+  change:
+  - 떨어진 시험·전형·게임·예선 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 알림이 뜨는 효과음과 함께 0.5초 만에 '광탈' 자막을 띄워 허탈한 속도를 살린다.
+  example:
+    situation: 기대했던 아르바이트 면접에서 문자 한 통으로 떨어졌을 때
+    text: 면접 끝난 지 2시간 만에 광탈
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 가볍게 웃으며 쓰기 좋은 말이지만, 당사자가 아니라 남의 불합격 결과에 함부로 붙이면 상처가 될 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 불합격
+  - 취업
+  - 입시
+  - 조기 탈락
+  see:
+  - 불합격 화면
+  - 이력서
+  - 메일함
+  - 탈락
+  topic:
+  - 줄임말·신조어
+  - 시험
+  - 회사
+  - 스포츠
+  from:
+  - 취업·게임 커뮤니티
+  find:
+  - 빛의 속도로 탈락 줄임말
+  - 취업 불합격 신조어
+  - 서탈 면탈 비슷한 말
+  - 대회 초반 탈락 말
+  - 광속 탈락
+variants:
+- text: 서탈
+  note: 서류 전형 탈락을 줄인 말(이투데이 기사)
+  src: https://bravo.etoday.co.kr/view/atc_view/8245
+  text_en: Seotal (resume screening rejection)
+  note_en: Shortened term for failing the document round (Etoday)
+- text: 면탈
+  note: 면접 전형 탈락을 줄인 말(이투데이 기사)
+  src: https://bravo.etoday.co.kr/view/atc_view/8245
+  text_en: Myeontal (interview rejection)
+  note_en: Shortened term for failing the interview round (Etoday)
+- text: 광탈절
+  note: 여러 기업의 발표일이 겹쳐 탈락이 몰리는 날을 빗댄 말(한겨레 기사)
+  src: https://www.hani.co.kr/arti/society/society_general/721545.html
+  text_en: Gwangtaljeol (mass rejection day)
+  note_en: Tongue-in-cheek 'holiday' when multiple rejections land on one day (Hankyoreh)

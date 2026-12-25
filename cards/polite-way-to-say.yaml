@@ -1,0 +1,115 @@
+id: polite-way-to-say
+name:
+  ko: ~를 무례하지 않게 말해 주세요
+  en: null
+aliases:
+- 무례하지 않게 말해주세요
+- ~를 무례하지 않게 말해 주세요
+kind: format
+origin:
+  region: kr
+  source: 인스타 곽범 릴스
+  year: 2026
+  who: 곽범
+  line: 까맣다를 무례하지 않게 말해주세요 / 여름이 널 아주 사랑했나 보다
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%eb%8c%80%eb%b0%95%ec%82%90-%ec%82%90%eb%b0%94%ec%82%90-%eb%b0%88%ec%9e%98%ec%95%8c%ec%82%90-%eb%a7%8c%eb%93%a4%ec%96%b4-%ec%a3%bc%eb%8a%94-2026%eb%85%84-8%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88/
+fetch:
+  query:
+  - 무례하지 않게 말해주세요 곽범
+  urls:
+  - url: https://www.instagram.com/reel/DbfAp1zSKDC/
+    start: null
+    end: null
+    note: 형식 밈(원본은 인스타 릴스, YouTube 없음 — 곽범·'까맣다' 관련 YouTube 검색 결과 0건).
+  local: null
+meaning: 민감한 특징을 돌려 말하는 댓글 유도 릴스.
+explain: 인스타그램 릴스에서 '까맣다를 무례하지 않게 말해주세요'처럼 민감한 특징을 돌려 말해 보라며 댓글을 유도하는 형식. 상처 주지 않게 돌려 말해야 할 때 쓴다.
+meaning_en: '''Say ~ without being rude'' — a reel that invites comments by asking people to describe a sensitive
+  trait indirectly.'
+emotion:
+- 재치
+- 아슬아슬
+use_when:
+- 돌려 말하기 퀴즈 자막
+- 친구의 독특한 패션 취향을 상처 주지 않고 표현해야 할 때
+- 요리 못하는 친구의 음식을 정중하게 평가해야 할 때
+- 상사에게 시간 지키라는 말을 돌려서 전해야 할 때
+use_when_en:
+- Captions for 'say it nicely' quizzes
+- When you need to describe a friend's unusual fashion taste without hurting them
+- When you must politely review a friend's bad cooking
+- When you need to tell your boss to be punctual in a roundabout way
+avoid:
+- 외모·피부색 등을 비하하는 쪽으로 쓰기
+- 돌려 말하기 정답 없이 질문만 던지기
+avoid_en:
+- Using it to put down looks, skin color and the like
+- Only asking the question, with no roundabout answer
+swap:
+  keep:
+  - 무례하지 않게 말해 주세요
+  change:
+  - 대상 특징(외모 비하 주의)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초. '~를 무례하지 않게 말해 주세요' 질문을 1.5초, 돌려 말한 답을 박에 맞춰 공개. 외모 소재는 쓰지 않는다. 무음.
+  example:
+    situation: 내 성적을 돌려 말하기
+    text: F를 무례하지 않게 말해 주세요
+    situation_en: Describing my grade indirectly
+    text_en: Say 'F' without being rude
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-08
+risk:
+  level: mid
+  note: 외모 소재라 비하 표현은 쓰지 마세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 곽범
+  works:
+  - 인스타그램 릴스
+  - 리챔(브랜드 사례)
+  - 뽀로로 틱톡(브랜드 사례)
+  situations:
+  - 돌려 말하기
+  - 외모·신체 특징 언급
+  - 결과물 평가
+  - 낭만 댓글
+  - 댓글 유도
+  - 순화 표현
+  topic:
+  - 말투·대사
+  - 코미디
+  find:
+  - 돌려 말하기
+  - 순화해서 말하기
+  - 까맣다 돌려말하기
+  - 예쁘게 표현하기
+  - 민감한 말 바꾸기
+  - 댓글 유도
+  - 좋게 말해줘
+  - 완곡한 표현
+variants:
+- text: 너 얼굴이 네모나다는 말을 무례하지 않게 해주세요
+  note: '고구마팜 2026-08-26: 리챔이 같은 형식의 릴스로 댓글 이벤트'
+  src: https://gogumafarm.kr/%eb%8c%80%eb%b0%95%ec%82%90-%ec%82%90%eb%b0%94%ec%82%90-%eb%b0%88%ec%9e%98%ec%95%8c%ec%82%90-%eb%a7%8c%eb%93%a4%ec%96%b4-%ec%a3%bc%eb%8a%94-2026%eb%85%84-8%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88/
+  best: true
+  text_en: Please say 'your face is square' without being rude
+  note_en: 'Goguma Farm 2026-08-26: Richam''s comment-event reel'
+- text: (뽀로로가 맛없는 음식을 만들어 친구들에게 주는 상황을 이 형식으로 요약)
+  note: 뽀로로 틱톡 공식 계정 사례
+  src: https://gogumafarm.kr/%eb%8c%80%eb%b0%95%ec%82%90-%ec%82%90%eb%b0%94%ec%82%90-%eb%b0%88%ec%9e%98%ec%95%8c%ec%82%90-%eb%a7%8c%eb%93%a4%ec%96%b4-%ec%a3%bc%eb%8a%94-2026%eb%85%84-8%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88/
+  use: false

@@ -1,0 +1,128 @@
+id: mock-exam-queen
+name:
+  ko: 모의고사 여왕 챌린지
+  en: null
+aliases:
+- 모의고사 여왕
+- 포커페이스 챌린지
+- 시험지 망토 챌린지
+- 모의고사여왕챌린지
+kind: format
+origin:
+  region: kr
+  source: 고3 학생의 모의고사 망토 복도 행진 영상(2026년 7월)
+  note: 직장인은 영수증이나 결재 서류처럼 자기가 가장 많이 만지는 종이로 따라 했다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/200
+fetch:
+  query:
+  - 모의고사 여왕 챌린지
+  urls: []
+  local: null
+meaning: 시험지를 망토로 두르고 무표정하게 걷기
+explain: 한 고3 학생이 쌓아 둔 모의고사를 테이프로 이어 망토처럼 걸치고 복도를 걸은 영상에서 시작됐다. 2026년 7월 말 레이디 가가의 'Poker Face'와 함께 퍼졌고, 고생한 흔적을
+  왕처럼 뽐낼 때 쓴다.
+meaning_en: A challenge of taping mock exam papers into a cape and crown and walking down the hallway expressionless.
+emotion:
+- 도도
+- 패러디
+use_when:
+- 6월 모의고사를 끝낸 날 교실에서 행진할 때
+- 한 학기 프린트를 버리기 전에 한 번 입어 볼 때
+- 마감 끝낸 사무실에서 서류 왕관을 쓸 때
+- 카페 알바가 영수증 롤을 목에 두를 때
+use_when_en:
+- When you parade the classroom after the June mock exam
+- When you wear a semester's handouts before tossing them
+- When you crown yourself with paperwork after a deadline
+- When a barista drapes receipt rolls around their neck
+avoid:
+- 실제 시험을 망친 친구를 놀리는 용도
+- 망토가 안 보이게 가까이 찍기(전신이 걸어야 웃김)
+- 표정을 웃게 두기(무표정이 핵심)
+avoid_en:
+- Using it to tease a friend who really failed an exam
+- Filming too close to see the cape (the full body walking is the joke)
+- Letting yourself smile (the blank face is the point)
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 낮은 각도에서 정면으로 걸어오게 찍고, 음악 도입부에 첫 걸음을 맞춘다.
+  example:
+    situation: 시험지로 망토 만들기
+    text: 모의고사 여왕 챌린지
+    situation_en: Making a cape out of exam papers
+    text_en: Mock Exam Queen challenge
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-7
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 레이디 가가
+  works:
+  - Poker Face(레이디 가가)
+  situations:
+  - 수능
+  - 모의고사
+  - 고3
+  - 시험 스트레스
+  - 학교 복도
+  - 직장인 자기소개
+  - 무표정
+  see:
+  - 시험지
+  - 복도
+  - 망토
+  - 왕관
+  - 학생
+  topic:
+  - 시험
+  - 학교
+  - 틱톡 챌린지
+  from:
+  - 레이디 가가
+  find:
+  - 시험지 망토
+  - 무표정으로 복도 걷기
+  - 시험지 이어 붙이기
+  - 고3 챌린지
+  - 시험지 왕관
+  - 학교 복도 영상
+  - 포커페이스 노래
+  - 수험생 챌린지
+variants:
+- text: '??? : 6모 끝내러온 공주'
+  note: 유튜브 쇼츠 제목, 6월 모의고사 시험지로 한 챌린지
+  src: https://www.youtube.com/watch?v=8-i6cjKLFIc
+  best: true
+  text_en: '??? : The princess who came to finish off the June mock exam'
+  note_en: YouTube Shorts title; challenge with June mock exam papers
+- text: 전교생이 도왔다는 모의고사 시험지 여왕 끝판왕 ㅋㅋㅋㅋ
+  note: 유튜브 쇼츠 제목, 시험지 망토가 엄청 긴 챌린지 영상
+  src: https://www.youtube.com/watch?v=Jl_dIoK-1Rg
+  text_en: The ultimate 모의고사 여왕 (mock exam paper queen), helped by the whole school lolol
+  note_en: Shorts title; a challenge video with a very long cape
+- text: '한의여왕 #건강검진 #여왕 #모의고사'
+  note: 유튜브 쇼츠 제목, 시험지 대신 다른 직업 종이로 바꾼 변형
+  src: https://www.youtube.com/watch?v=9xL1o6wooGk
+  text_en: '한의여왕 (Queen of Korean medicine) #healthcheckup #queen #mockexam'
+  note_en: Shorts title; variant using another job's papers

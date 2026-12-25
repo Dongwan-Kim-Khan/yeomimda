@@ -1,0 +1,111 @@
+id: youre-finally-awake
+name:
+  ko: You're finally awake
+  en: Hey, you. You're finally awake.
+aliases:
+- Hey, you. You're finally awake
+- 드디어 깨어났군
+- Toddroll
+- Skyrimroll
+- 스카이림 마차 오프닝
+kind: scene
+origin:
+  region: global
+  source: '엘더스크롤 5: 스카이림'
+  year: 2011
+  who: 랄로프
+  line: Hey, you. You're finally awake. You were trying to cross the border, right?
+  look: 검은 화면이 서서히 밝아지며 눈 덮인 산길을 달리는 죄수 마차 안에서 금발 병사가 말을 거는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%9E%84%EB%A1%9C%ED%94%84
+  src2: https://knowyourmeme.com/memes/toddroll
+fetch:
+  query:
+  - Skyrim Hey you youre finally awake
+  - 스카이림 랄로프 마차 오프닝
+  urls:
+  - url: https://www.youtube.com/watch?v=_WZCvQ5J3pk
+    start: '0:33.9'
+    end: '0:40.5'
+    note: 눈길 마차 안에서 랄로프가 'Hey, you. You're finally awake.'라고 말하는 오프닝 장면
+  local: null
+meaning: 정신 잃는 장면 끝에 갑자기 스카이림 오프닝으로 전환하는 낚시
+explain: '2011년 게임 〈엘더스크롤 5: 스카이림〉 첫 장면에서 랄로프가 건네는 첫 대사다. 2018년 6월 무렵부터 이야기 속 누가 정신을 잃었다 깨면 이 마차 장면이 나오는 낚시(Toddroll)로
+  퍼졌다. 긴 이야기를 황당하게 끝내거나 기절·졸음 장면을 이을 때 쓴다.'
+meaning_en: The opening cart line from Skyrim, widely used as a bait-and-switch transition whenever someone blacks
+  out or falls asleep.
+emotion:
+- 황당
+- 반전
+- 피곤
+- 웃김
+use_when:
+- 오전 수업에서 살짝 졸았다가 눈을 떴을 때
+- 영상에서 누군가 기절하거나 화면이 새까매졌을 때
+- 술 마시고 다음 날 낮에 낯선 천장을 보며 깼을 때
+- 진지한 썰 끝에 허무한 반전 장난을 치고 싶을 때
+use_when_en:
+- When you nod off in a morning lecture and suddenly wake back up
+- When a video cuts to black after someone faints or gets knocked out
+- When waking up late the next day totally groggy
+- When ending a dramatic story with an absurd bait-and-switch gag
+avoid:
+- 실제 사고·실신·응급 상황을 다룬 영상
+- 시청자에게 진짜 중요한 전환 안내를 가리는 편집
+avoid_en:
+- Real accidents, fainting, or medical emergency footage
+- Covering up genuinely important transitions or alerts
+swap:
+  keep:
+  - 검은 화면 페이드인
+  - 마차 위의 랄로프 첫 대사
+  change:
+  - 기절하거나 까매지기 직전의 앞 장면
+edit:
+  layout: hero
+  sec: 6.5
+  audio: original
+  note: 앞 장면이 어두워진 뒤 0.5~1초 암전을 주고 마차 화면이 서서히 밝아지게 잇는다.
+  example:
+    situation: 1교시 전공에서 깜빡 졸고 고개 들었을 때
+    text: Hey, you. You're finally awake.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2018-06
+risk:
+  level: high
+  note: 게임 오프닝 영상과 음성은 베데스다에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 랄로프
+  works:
+  - '엘더스크롤 5: 스카이림'
+  situations:
+  - 잠에서 깸
+  - 화면 전환 낚시
+  - 기절 반전
+  - 졸음
+  see:
+  - 눈 덮인 숲
+  - 목재 마차
+  - 손 묶인 죄수
+  - 금발 병사
+  topic:
+  - 게임
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - '엘더스크롤 5: 스카이림'
+  find:
+  - 눈 뜨니까 마차 안인 짤
+  - 어이 자네 드디어 깨어났군
+  - 기절하면 스카이림
+  - 눈길 죄수 마차 오프닝

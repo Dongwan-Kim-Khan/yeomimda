@@ -1,0 +1,130 @@
+id: train-hitting-school-bus
+name:
+  ko: 스쿨버스 들이받는 기차
+  en: Train Hitting School Bus
+aliases:
+- 버스 기차 충돌 짤
+- A train hitting a school bus
+- 현실 폭격
+kind: image
+origin:
+  region: global
+  source: YouTube 영상 (infinitefx 업로드)
+  year: 2007
+  who: 스쿨버스와 돌진하는 기관차
+  line: null
+  look: 위 칸엔 철길을 지나는 노란 스쿨버스, 아래 칸엔 기관차가 스쿨버스를 정면으로 밀고 나가는 2단 이미지.
+  verified: web
+  src: https://knowyourmeme.com/memes/train-hitting-school-bus
+  src2: https://imgflip.com/meme/247113703/A-train-hitting-a-school-bus
+fetch:
+  query:
+  - Train Hitting School Bus template
+  - 기차 스쿨버스 짤
+  urls:
+  - url: https://imgflip.com/meme/247113703/A-train-hitting-a-school-bus
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/434i5j.png
+  page: https://imgflip.com/meme/247113703/A-train-hitting-a-school-bus
+  file: cache/_templates/train-hitting-school-bus.png
+  size:
+  - 920
+  - 1086
+  blank: true
+  animated: false
+  boxes:
+  - name: 평화롭던 대상 (스쿨버스)
+    x: 0.26
+    y: 0.2
+    w: 0.66
+    h: 0.15
+    style: outline
+    align: center
+    valign: middle
+  - name: 압도적 현실·변수 (기차)
+    x: 0.12
+    y: 0.64
+    w: 0.37
+    h: 0.24
+    style: outline
+    align: center
+    valign: middle
+  caption: null
+  note: 2단 고화질 빈 틀.
+meaning: 잘 가던 계획을 현실이 들이받는 짤
+explain: 철길을 건너던 노란 스쿨버스를 기차가 들이받는 유튜브 영상 장면이다. 안전 테스트처럼 연출한 그림이다. 순조롭던 계획이나 상대가 훨씬 센 무언가에 한 번에 박살 날 때 쓴다.
+meaning_en: Reality smashing into a plan that was going fine
+emotion:
+- 충격
+- 붕괴
+- 반전
+- 웃김
+use_when:
+- 여행 적금을 잘 모으다가 노트북이 고장 났을 때
+- 오늘은 일찍 자겠다고 누웠는데 단톡방에 싸움이 터졌을 때
+- 다이어트 사흘째에 팀장이 치킨을 쏘겠다고 할 때
+- 느긋한 연휴를 짜 놨는데 엄마가 대청소를 선언했을 때
+use_when_en:
+- When your laptop dies just as your travel fund grows
+- When a group chat fight erupts as you go to bed early
+- When the boss offers fried chicken on diet day three
+- When mom announces a deep clean on your lazy holiday
+avoid: []
+swap:
+  keep:
+  - 스쿨버스(희생자)와 기관차(압도적 힘) 대비
+  change:
+  - 버스 위 라벨(깨지는 것)
+  - 기차 위 라벨(들이받는 압도적 대상)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 버스에 계획 이름을 먼저 달고, 부딪히는 순간 기차에 방해한 것의 이름을 크게 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 유튜브 영상 캡처이고, 안전 테스트를 연출한 이미지예요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: '총알도 막아내는 스쿨버스(잉글랜드)가 간다 기차(이탈리아): ?'
+  note: 루리웹 유머 게시판 댓글, 축구 대표팀을 스쿨버스·기차에 대입
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/52930154
+  best: true
+  text_en: 'Here goes the bulletproof school bus (England). Train (Italy): ?'
+  note_en: Ruliweb comment casting football teams
+- text: Me trying to search up a definition / Some random movie from 2004
+  note: imgflip 인기 짤 글자(검색하면 엉뚱한 영화가 뜸)
+  src: https://imgflip.com/meme/247113703/A-train-hitting-a-school-bus
+  note_en: imgflip top text (search shows the wrong movie)
+labels:
+  see:
+  - 기차
+  - 스쿨버스
+  - 철길
+  topic:
+  - 교통
+  - 비교·대결
+  find:
+  - 기차가 버스 박음
+  - 노란 버스 사고
+  - 현실이 박살
+  - 계획 망함
+  - 압도적인 현실
+  - 철길 사고
+  - 순진한 계획 폭파
+  - 버스 기차 충돌

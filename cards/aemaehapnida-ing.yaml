@@ -1,0 +1,127 @@
+id: aemaehapnida-ing
+name:
+  ko: 애매합니다잉
+  en: It's ambiguous~ing (Aemaehapnida-ing)
+aliases:
+- 애매합니다
+- 요거 애매합니다잉
+- 애정남 최효종
+- 애매하죠잉
+kind: scene
+origin:
+  region: kr
+  source: 개그콘서트 (KBS) 코너 '애정남'
+  year: 2011
+  who: 최효종
+  line: 애매합니다잉~
+  look: 흰 셔츠에 나비넥타이와 뿔테안경을 쓴 최효종이 정면을 보며 기준을 정해 주기 직전 눈을 크게 뜨고 말하는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%A0%EC%A0%95%EB%82%A8
+  src2: https://www.joongang.co.kr/article/6368551
+fetch:
+  query:
+  - 개그콘서트 애정남 최효종 애매합니다잉
+  - 애정남 화이트데이
+  urls:
+  - url: https://www.youtube.com/watch?v=3oXPjJbq2jY
+    start: '0:34.4'
+    end: '0:36.8'
+    note: KBS 한국방송 — 뿔테안경과 나비넥타이 차림의 최효종이 사연을 듣고 '자, 애매합니다'라고 시작하는 장면
+  local: null
+meaning: 애매한 상황에서 나름의 기준을 내려 주기 전에 던지는 말
+explain: 2011~2012년 KBS 〈개그콘서트〉 코너 〈애정남(애매한 것을 정해주는 남자)〉에서 최효종이 일상 속 애매한 고민에 기준을 정해 주며 쓰던 유행어다. 말끝에 '잉~'을 붙이는 사투리
+  억양은 함께 출연한 신종령의 말투에서 따왔다고 알려졌다. 의견이 갈리거나 판단하기 곤란한 주제를 유쾌하게 정리할 때 쓴다.
+meaning_en: A playful 'It's a gray area~' from Gag Concert's The Decider, used before jokingly laying down a strict
+  rule for everyday social dilemmas.
+emotion:
+- 고민
+- 능청
+- 공감
+- 웃김
+use_when:
+- 회식이나 친구 모임에서 더치페이 기준을 따져야 할 때
+- 썸인지 어장인지 헷갈리는 카톡 답장을 함께 분석할 때
+- 축의금이나 명절 용돈을 얼마 낼지 정하지 못할 때
+- 냉장고에 남은 음식 유통기한을 보고 먹을지 말지 고민할 때
+use_when_en:
+- When figuring out how to split the bill after a group hangout
+- When analyzing a mixed-signal text from a crush with friends
+- When debating how much gift money to give for a wedding or holiday
+- When staring at leftovers debating whether they are still safe to eat
+avoid:
+- 법적·의학적 판단처럼 진짜 명확한 근거가 필요한 안내
+- 상업 광고나 공모전에 방송 화면을 허락 없이 쓰기
+avoid_en:
+- Legal or medical guidance requiring real objective standards
+- Using the broadcast clip in ads or contests without permission
+swap:
+  keep:
+  - 어미에 '잉~'을 붙이는 구수한 사투리 억양
+  - 진지한 진행자 톤
+  change:
+  - 애매하다고 꼽은 주제나 고민
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 질문 화면 직후 2.4초만 컷으로 치고, 바로 이어서 나만의 웃긴 기준을 1·2·3으로 띄우면 좋다.
+  example:
+    situation: 친구가 '썸인가?' 하며 애매한 카톡을 보여 줄 때
+    text: 요거 애매합니다잉~
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2011'
+risk:
+  level: high
+  note: KBS 예능 방송 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 최효종
+  - 류근지
+  - 이원구
+  - 신종령
+  works:
+  - 개그콘서트
+  - 애정남
+  situations:
+  - 기준 정하기
+  - 고민
+  - 찬반 갈림
+  - 판단 보류
+  see:
+  - 뿔테안경
+  - 나비넥타이
+  - 흰 셔츠
+  - 남자
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - 개그콘서트
+  find:
+  - 최효종 안경 애매합니다
+  - 애정남 기준 정하기
+  - 개콘 애매합니다잉
+  - 어정쩡한 상황 짤
+  - 결론 내리는 개그맨
+variants:
+- text: 애정남 말대로 안 해도 쇠고랑 차는 건 아닙니다잉
+  note: 중앙일보 2011년 애정남 인기 분석 기사 제목
+  src: https://www.joongang.co.kr/article/6368551
+  text_en: You won't go to jail even if you ignore Aejeongnam's rules~ing
+  note_en: 2011 JoongAng Ilbo article headline echoing the catchphrase ending
+- text: 이거 참 애매합니다잉. 웃자고 한 개그를 심각하게 받아들이는 경우가 있습니다잉.
+  note: 엘르 코리아 2011년 최효종 인터뷰 서두
+  src: https://www.elle.co.kr/article/6473
+  text_en: This is really ambiguous~ing. Some people take jokes too seriously~ing.
+  note_en: Playful opening of a 2011 Elle Korea profile

@@ -1,0 +1,106 @@
+id: sbuljae
+name:
+  ko: 스불재
+  en: Self-Inflicted Disaster (Sbuljae)
+aliases:
+- 스스로 불러온 재앙
+kind: line
+origin:
+  source: 온라인 신조어 (곡 'Lazenca, Save Us' 가사 '스스로 불러온 재앙에 짓눌려' 연상 확산)
+  year: 2016
+  who: null
+  line: 스스로 불러온 재앙
+  look: 자기가 저지른 선택의 대가를 맞는 순간에 짧게 박는 자막·말풍선.
+  verified: web
+  src: https://www.chosun.com/culture-life/culture_general/2024/06/27/Q6XSFSGZUVARFIEOQKZYXPI5JI/
+  src2: https://www.busan.com/view/busan/view.php?code=2023071718163337058
+fetch:
+  query:
+  - 스불재 뜻
+  - 스스로 불러온 재앙 밈
+  urls: []
+  local: null
+meaning: '''스스로 불러온 재앙''을 줄인 말'
+explain: '''스스로 불러온 재앙''의 앞 글자를 딴 줄임말이다. 노래 ''Lazenca, Save Us''의 구절을 떠올리며 퍼졌다. 남 탓할 데 없이 내가 한 선택 때문에 곤란해졌을 때, 스스로를
+  놀리며 쓴다. 벌인 일이 그대로 돌아올 때 쓴다.'
+meaning_en: Short for 'a disaster I brought on myself'
+emotion:
+- 후회
+- 자조
+- 체념
+use_when:
+- 학점 욕심에 전공을 일곱 개 담고 중간고사를 맞았을 때
+- 무료 체험 해지를 까먹어 일 년 치가 결제됐을 때
+- 할 수 있다고 나섰다가 동아리 행사 총무를 떠맡았을 때
+- 새벽에 앞머리를 직접 자르고 아침에 거울을 봤을 때
+use_when_en:
+- When you took seven major classes and midterms arrive
+- When you forgot to cancel a free trial and paid for a year
+- When you volunteered and ended up running the club event
+- When you cut your own bangs at 3 a.m. and see them in daylight
+avoid:
+- 본인 잘못이 아닌 피해 상황·사고에 쓰기
+avoid_en:
+- Using it for harm or accidents that weren't the person's own fault
+swap:
+  keep:
+  - 스스로 만든 문제라는 인과관계
+  change:
+  - 앞에 내가 한 행동 한 줄을 붙이고 결론 도장처럼 사용
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 신나게 일을 벌이는 컷 뒤에 후회하는 얼굴을 붙이고 세 글자만 크게 띄운다.
+  example:
+    situation: 무료 체험 끝나는 날 해지 까먹고 연 결제됨
+    text: 아 이건 진짜 스불재다
+    situation_en: Forgot to cancel a free trial; got billed for a year
+    text_en: Ah, this really is 스불재 (a disaster I brought on myself)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 자업자득
+  - 후회
+  - 실수
+  - 결제 사고
+  - 귀찮음
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  find:
+  - 내가 한 선택 후회
+  - 남 탓 못할 때
+  - 자업자득
+  - 스스로 만든 곤란
+  - 자조하는 말
+  - 자막 줄임말
+  - 내 탓 상황
+variants:
+- text: 이거 다 스불재임
+  note: 디시 마이너갤 글 본문 첫 줄, 판매자들이 자초한 상황이라며
+  src: https://gall.dcinside.com/mgallery/board/view/?id=amos&no=204539
+  best: true
+  text_en: This is all 스불재 (a disaster I brought on myself)
+  note_en: 'First line of a DC post: sellers brought it on themselves'
+- text: 아무래도 스불재라는거죠
+  note: 디시 미니갤 글 제목, 본문 '본인이 자초하신거긴해요 ㅋㅋ' — 자초한 일을 두고
+  src: https://gall.dcinside.com/mini/board/view/?id=charonuniversew&no=345283
+  text_en: So basically it's a 스불재 (self-inflicted disaster)
+  note_en: DC Inside mini board title; "you did bring it on yourself"

@@ -1,0 +1,144 @@
+id: running-away-balloon
+name:
+  ko: 뒤에서 붙잡는 분홍 젤리
+  en: Running Away Balloon
+aliases:
+- Pink Blob
+- 기회를 붙잡는 분홍
+- 달려가는 풍선
+- 나를 잡는 방해물
+kind: image
+origin:
+  region: global
+  source: 웹툰 작가 Superlmer (Facebook 게시물)
+  year: 2017
+  who: 회색 사람·노란 풍선·분홍 캐릭터
+  line: null
+  look: 위 칸엔 회색 사람이 노란 풍선을 잡으려 달려가고, 아래 칸엔 분홍 캐릭터가 뒤에서 끌어안아 막는 2칸 웹툰.
+  verified: web
+  src: https://knowyourmeme.com/memes/running-away-balloon
+  src2: https://imgflip.com/meme/Running-Away-Balloon
+fetch:
+  query:
+  - Running Away Balloon meme template
+  - 달려가는 풍선 분홍 짤
+  urls:
+  - url: https://imgflip.com/meme/Running-Away-Balloon
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/261o3j.jpg
+  page: https://imgflip.com/meme/Running-Away-Balloon
+  file: cache/_templates/running-away-balloon.jpg
+  size:
+  - 761
+  - 1024
+  blank: true
+  animated: false
+  boxes:
+  - name: 나
+    x: 0.03
+    y: 0.32
+    w: 0.22
+    h: 0.16
+    style: outline
+    align: center
+    valign: middle
+  - name: 목표·기회
+    x: 0.63
+    y: 0.08
+    w: 0.34
+    h: 0.25
+    style: dark
+    align: center
+    valign: middle
+  - name: 발목 잡는 방해물
+    x: 0.01
+    y: 0.72
+    w: 0.27
+    h: 0.24
+    style: outline
+    align: center
+    valign: middle
+  caption: null
+  note: 2컷 웹툰 빈 틀. 위 컷 회색 사람·노란 풍선, 아래 컷 분홍 캐릭터에 라벨.
+meaning: 목표를 잡으려는데 뒤에서 무언가 붙잡는 만화 짤
+explain: 웹툰 작가 Superlmer가 페이스북에 올린 그림에서 나왔다. 노란 풍선을 잡으러 달려가는 사람을 분홍 캐릭터가 뒤에서 끌어안아 막는다. 풍선에 목표를, 분홍 쪽에 방해물을 적어 하려는
+  일이 자꾸 막힐 때 쓴다.
+meaning_en: Reaching for a goal while something holds you back
+emotion:
+- 좌절
+- 공감
+- 자조
+- 답답함
+use_when:
+- 과제 파일을 열자마자 침대가 나를 끌어당길 때
+- 월급 모으겠다고 다짐한 날 쇼핑 앱 할인 알림이 뜰 때
+- 일찍 자려는데 친구가 딱 한 판만 하자고 부를 때
+- 퇴근하려고 가방을 멨는데 팀장이 잠깐 보자고 할 때
+use_when_en:
+- When your bed drags you back the moment you open your assignment
+- When a sale alert pops up the day you vow to save
+- When you try to sleep early and a friend wants one more game
+- When you grab your bag to leave and your boss asks for a minute
+avoid: []
+swap:
+  keep:
+  - 달려가는 사람·노란 풍선·막는 분홍 캐릭터 3요소
+  change:
+  - 회색 사람(나)
+  - 노란 풍선(목표/기회)
+  - 분홍 캐릭터(방해물)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 풍선, 사람, 분홍 캐릭터 순서로 이름표를 한 개씩 띄우고 마지막 이름표에서 멈춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 개인 웹툰 작가의 저작물이에요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: taking a screenshot / me / the volume bar
+  note: 'imgflip 인기 짤: 스크린샷 찍으려는데 볼륨 버튼이 눌려 볼륨 막대가 뜨는 상황'
+  src: https://imgflip.com/i/ayzwoj
+  best: true
+  note_en: 'imgflip top: volume bar pops up while taking a screenshot'
+- text: A PERFECTLY RIPE AVOCADO / ME / THE 14-MINUTE WINDOW BEFORE IT TURNS BROWN
+  note: 'imgflip 올해 인기 짤: 잘 익은 아보카도(노란 공)를 잡으려는 나를 ''갈변 전 14분''이 붙잡음'
+  src: https://imgflip.com/i/b639gd
+  note_en: 'imgflip top this year: ripe avocado vs ''14 min till brown'''
+- text: Ai / Humanity golden age / Weekly usage exceeded
+  note: 'imgflip 인기 짤: AI가 인류 황금기로 가려는데 ''주간 사용량 초과''가 붙잡음'
+  src: https://imgflip.com/i/b4soyx
+  note_en: 'imgflip top: AI''s golden age held back by ''weekly limit hit'''
+labels:
+  see:
+  - 풍선
+  - 분홍색
+  - 만화
+  topic:
+  - 인터넷 문화
+  - 표정 짤
+  - 영어권 밈
+  find:
+  - 뒤에서 잡는 캐릭터
+  - 목표 향해 달리기
+  - 발목 잡는 습관
+  - 풍선 쫓는 사람
+  - 끌어안아서 막음
+  - 나쁜 습관 만화
+  - 2컷 웹툰

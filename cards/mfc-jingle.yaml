@@ -1,0 +1,103 @@
+id: mfc-jingle
+name:
+  ko: MFC 로고송
+  en: MFC Jingle
+aliases:
+- MFC 송
+- Mehar Fast Food Corner
+- 메하르 패스트푸드 코너
+- MFC 버거
+kind: sound
+origin:
+  region: global
+  source: 파키스탄 음식점 MFC(Mehar Fast Food Corner)의 AI 홍보 노래
+  year: 2026
+  who: AI로 만든 가게 홍보 노래
+  line: MFC
+  look: 하트 모양 버거를 파는 시골 가게 홍보 영상에 노래가 깔림
+  verified: web
+  src: https://namu.wiki/w/MFC(%EC%9D%8C%EC%8B%9D%EC%A0%90)
+  src2: https://www.youtube.com/watch?v=fKN0_Eyya8w
+fetch:
+  query:
+  - MFC 밈
+  - MFC song
+  urls: []
+  local: null
+meaning: 시골 버거 가게를 KFC 라이벌로 모시는 놀이
+explain: 파키스탄의 작은 버거 가게 MFC가 AI로 만든 홍보 노래다. 2026년 11월부터 릴스와 틱톡에서 퍼졌다. 사람들은 이 가게를 KFC에 맞서는 세계적 브랜드처럼 대하고, KFC 매장에서
+  노래를 틀기도 한다. 작은 쪽을 거대 브랜드처럼 띄워 줄 때 쓴다.
+meaning_en: A catchy AI jingle for a tiny Pakistani burger shop that people hype up as KFC's great rival.
+emotion:
+- 신남
+- 응원
+- 웃김
+use_when:
+- 동네 분식집을 프랜차이즈보다 높게 칠 때
+- 작은 동아리가 큰 동아리를 제치고 부스 1등을 했을 때
+- 친구네 가게 개업을 요란하게 응원할 때
+- 편의점 대신 학교 앞 토스트 트럭을 고를 때
+use_when_en:
+- When you rank a neighborhood snack shop above a big chain
+- When a small club beats a big one at the festival booth
+- When cheering loudly for a friend's new shop
+- When you pick the toast truck over the convenience store
+avoid:
+- 가게나 그 나라 사람을 얕잡아 웃는 데
+- 광고에 원곡 그대로 쓰기
+avoid_en:
+- Laughing down at the shop or its country
+- Using the original song in ads
+swap:
+  keep:
+  - MFC를 반복하는 노래
+  change:
+  - 밀어 주는 작은 가게
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 음식을 비추며 이름이 반복되는 부분을 5초 안쪽으로 쓴다.
+  example:
+    situation: 학교 앞 토스트 트럭에 줄을 섰을 때
+    text: MFC MFC MFC
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: high
+  note: 가게의 홍보 음원이라 영상에 쓸 때 권리를 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - MFC
+  situations:
+  - 응원
+  - 가게 홍보
+  - 다윗과 골리앗
+  see:
+  - 버거
+  - KFC
+  - 가게
+  topic:
+  - 영어권 밈
+  - 노래
+  - 음식
+  - 광고
+  - 비교·대결
+  - AI·기술
+  from:
+  - 파키스탄
+  find:
+  - 파키스탄 버거집 노래
+  - KFC 라이벌 밈
+  - KFC에서 트는 노래
+  - 하트 버거 밈

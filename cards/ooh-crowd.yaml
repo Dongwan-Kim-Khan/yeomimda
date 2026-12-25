@@ -1,0 +1,104 @@
+id: ooh-crowd
+name:
+  ko: '''오~'' 감탄 방청객'
+  en: Crowd ooh
+aliases: []
+kind: sound
+origin:
+  region: kr
+  source: 예능 방청객 효과음
+  year: null
+  who: null
+  line: null
+  look: null
+  verified: memory
+  src: null
+fetch:
+  query:
+  - crowd ooh sound effect
+  urls:
+  - url: https://www.youtube.com/watch?v=F_ZAwZKGUiA
+    start: '0:00.0'
+    end: '0:05.0'
+    note: '''Crowd saying oooh sound effect'' 5초. 문서 없음(일반 효과음).'
+  local: null
+meaning: 방청객이 '오~' 하고 감탄하는 효과음
+explain: 예능에서 놀랍거나 대단한 장면에 깔리는 방청객 소리다. 말 없이도 지금 것이 감탄할 만하다고 알려 주고, 별것 아닌 일에 붙이면 웃음이 난다. 뜻밖의 실력이나 사실이 드러날 때 쓴다.
+meaning_en: A studio audience going 'Ooh~' in admiration
+emotion:
+- 감탄
+- 놀람
+use_when:
+- 친구가 병뚜껑을 한 번에 던져 넣었을 때
+- 아빠가 유창하게 외국어로 주문할 때
+- 신입이 복사기 고장을 단번에 고쳤을 때
+- 자취생이 냉장고 남은 재료로 근사한 한 상을 차렸을 때
+use_when_en:
+- When a friend sinks a bottle cap in one throw
+- When your dad orders fluently in a foreign language
+- When the new hire fixes the copier at once
+- When a student living alone turns leftovers into a feast
+avoid:
+- 소리를 길게 깔기
+- 진지한 순간에 깔기
+- 대단한 공개 직후가 아닌 시점에 깔기
+avoid_en:
+- Playing it long
+- Serious moments
+- Any moment other than right after a big reveal
+swap:
+  keep:
+  - 길이 1초
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안쪽. 대단한 사실 공개 직후 0.3초 뒤에 낮게 깐다. 원음 -18dB쯤.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 무료 소리가 많아요. Pixabay에서 'crowd ooh'를 찾아보세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 감탄
+  - 리액션
+  - 예능
+  - 방청객
+  - 놀람
+  - 반전
+  - 칭찬
+  see:
+  - 관객
+  topic:
+  - 효과음
+  - 예능
+  find:
+  - 오~ 하는 소리
+  - 감탄하는 관객
+  - 방청객 반응
+  - 놀라는 소리
+  - 관중 환호
+  - 와 하는 소리
+  - 예능 효과음
+  - 감탄사 소리
+variants:
+- text: 어머 오 아 이러고 돈벌고파
+  note: 디시 빌보드 갤러리 글 제목, 방청객 알바가 내는 감탄 소리를 흉내 냄
+  src: https://gall.dcinside.com/mgallery/board/view/?id=billboard&no=4757404
+  best: true
+  text_en: I want to earn money just going 'oh my, ooh, ah'
+  note_en: DC Billboard gallery title, mimicking paid audience

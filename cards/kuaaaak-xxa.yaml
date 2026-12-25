@@ -1,0 +1,108 @@
+id: kuaaaak-xxa
+name:
+  ko: 크아아악! XX아!
+  en: Gwaaaah! XX!
+aliases:
+- 크아아악! XX아! XX아!
+- 나 oo의 oo라고오오!!
+- 크아아악 우라우메
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 외모지상주의 마이너 갤러리 (2022, 웹툰 268화 합성)
+  year: 2022
+  who: 외지주 갤러리 합성 짤(진호빈·장현·채원석)
+  line: 크아아아악! XX아! XX아!
+  look: 팔이 꺾인 채 울부짖으며 자기 편 이름을 애타게 외치는 합성 짤·댓글 대사.
+  verified: web
+  src: https://namu.wiki/w/%ED%81%AC%EC%95%84%EC%95%84%EC%95%85!%20XX%EC%95%84!
+  src2: https://gall.dcinside.com/board/view/?id=maplestory_new&no=3759040
+fetch:
+  query:
+  - 크아아악 XX아 밈
+  - 외모지상주의 크아아악 원본
+  urls: []
+  local: null
+meaning: 몰렸을 때 추하게 자기 편을 부르짖는 대사
+explain: 2022년 디시 외모지상주의 갤러리에서 웹툰 268화 장면을 합성한 짤이 시작이다. 원래 장면과 달리 팔을 붙잡힌 인물이 괴성을 지르며 누군가를 애타게 부른다. 게임이나 말싸움에서 밀려
+  편을 찾을 때 쓴다.
+meaning_en: '"Gaaah! XX!" — screaming pathetically for your side when cornered.'
+emotion:
+- 절규
+- 궁지
+- 치졸함
+- 웃김
+use_when:
+- 게임에서 혼자 셋에게 쫓기며 정글 담당을 부를 때
+- 동생과 말싸움에서 밀려 엄마를 찾을 때
+- 발표 질문에 막혀 자료 조사한 조원을 쳐다볼 때
+- 포스기가 멈춰서 사장님을 애타게 부를 때
+use_when_en:
+- When three enemies chase you and you scream for your jungler
+- When you're losing to your sibling and call for Mom
+- When a question stumps you and you look for the teammate who did the research
+- When the register freezes and you yell for the owner
+avoid: []
+swap:
+  keep:
+  - '''크아아악!'' 괴성과 이름 2회 연호'
+  change:
+  - 도움을 요청하는 대상 이름(XX아!)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 지고 있는 화면 바로 뒤에 '크아아악!'을 화면 가득 띄우고, XX 자리에 부를 사람 이름을 넣는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 웹툰 원본을 합성한 짤은 저작권에 주의하세요. 문구만 쓰는 건 부담이 적어요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 크아아아악! XX아! XX아!
+  note: 기본형. 원작 장현이 채원석을 부르는 합성 짤 대사(원작 실제 대사는 전혀 다름).
+  src: https://namu.wiki/w/%ED%81%AC%EC%95%84%EC%95%84%EC%95%85!%20XX%EC%95%84!
+  use: false
+- text: 나 oo의 oo라고오오!!
+  note: 외지주 364화 최창원 장면에서 유래해 함께 세트로 쓰이는 자매품.
+  src: https://namu.wiki/w/%ED%81%AC%EC%95%84%EC%95%84%EC%95%85!%20XX%EC%95%84!
+  use: false
+- text: 크아아악!! 우라우메!!!
+  note: 주술회전 료멘스쿠나 패러디 변형.
+  src: https://namu.wiki/w/%ED%81%AC%EC%95%84%EC%95%84%EC%95%85!%20XX%EC%95%84!
+  best: true
+  text_en: Gwaaaah!! Uraume!!!
+  note_en: Jujutsu Kaisen Ryomen Sukuna parody variant
+- text: 메이플 vs 로아 그려봄 (팔 꺾기 패러디)
+  note: 2023년 로스트아크 검열 논란 이후 게임 커뮤니티로 대확산된 대표 패러디 게시글.
+  src: https://gall.dcinside.com/board/view/?id=maplestory_new&no=3759040
+  use: false
+labels:
+  see:
+  - 울부짖는 사람
+  - 팔 꺾인 사람
+  topic:
+  - 애니·만화
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 외모지상주의
+  find:
+  - 팔 꺾여 울부짖기
+  - 친구 이름 애타게 부르기
+  - 궁지에 몰린 절규
+  - 웹툰 합성짤
+  - 발리면서 외치기
+  - 절규하는 대사
+  - 누군가를 찾는 비명
+  - 크아악 대사

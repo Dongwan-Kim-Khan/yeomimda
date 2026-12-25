@@ -1,0 +1,129 @@
+id: gongju-ui-gyuchik
+name:
+  ko: 공주의 규칙
+  en: Princess's Rules (Haebom, prod. Gwana)
+aliases:
+- 공주의 규칙 챌린지
+- 기억해 공주의 규칙
+- 공주답게 나는 살 거야
+kind: sound
+origin:
+  region: kr
+  source: 유튜버 해봄(HAEBOM) 노래 '공주의 규칙'(과나 프로듀싱) MV + TikTok 챌린지
+  year: 2025
+  who: 해봄 / 과나
+  line: null
+  look: 병맛 애니메이션 MV에서 경비원·요리사·회사원 등이 공주로 변신. 챌린지는 내가 정한 '나만의 규칙'을 자막으로 보여주며 춤/한 호흡.
+  verified: checked
+  src: https://maily.so/trendaword/posts/wdr9vxw0zlx
+  src2: https://gogumafarm.kr/%ea%b3%b5%ec%a3%bc%ec%9d%98-%ea%b7%9c%ec%b9%99-%ec%84%b9%ec%8b%9c-%ed%91%b8%eb%93%9c-%ed%97%88%ea%b1%b0%eb%8d%a9%ea%b1%b0%eb%8d%a9%ec%8a%a4%ed%95%9c-%ec%8b%a0%ec%83%81-%eb%b0%88-%eb%aa%a8%ec%95%84/
+fetch:
+  query:
+  - 공주의 규칙 해봄
+  - 공주의 규칙 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=yMKUKI9bxaE
+    start: '1:03.8'
+    end: '1:14.7'
+    note: 공주 옷으로 변한 주인공이 나오는 첫 후렴
+  local: null
+meaning: 내가 정한 나만의 규칙을 당당히 선언하는 챌린지
+explain: 유튜버 해봄이 부르고 과나가 프로듀싱한 노래 '공주의 규칙'에서 나왔고, 2025년 2월 무렵 틱톡 챌린지로 퍼졌다. 남 눈치 없이 내 방식대로 살겠다는 초긍정 선언을 할 때 쓴다.
+meaning_en: A challenge where you proudly declare your own rules, from the song 'Princess Rules'
+emotion:
+- 당당
+- 귀여움
+- 긍정
+use_when:
+- 시험 전날 야식은 필수라며 치킨을 시킬 때
+- 주말엔 정오 전 연락은 안 받겠다고 선언할 때
+- 자취방에서는 내가 왕이라며 배달비를 감수할 때
+- 알바 끝난 뒤 한 시간은 아무와도 말하지 않을 때
+use_when_en:
+- When you declare a late-night snack mandatory before exams
+- When you announce no messages before noon on weekends
+- When you pay the delivery fee because you rule your own room
+- When you stay silent for an hour after your shift
+avoid:
+- 가사 자막 옮기기
+- 원곡 소리 사용
+avoid_en:
+- Putting the lyrics into captions
+- Using the original song's audio
+swap:
+  keep:
+  - '''공주의 규칙'' 이름'
+  - 나만의 규칙을 선언하는 구조
+  change:
+  - 규칙 내용
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 왕관을 씌운 평범한 일상 컷에 '이건 내 공주의 규칙'을 띄우고, 규칙마다 한 컷씩 넘긴다.
+  example:
+    situation: 시험 전날 야식을 시키며
+    text: 시험 전날 야식은 필수, 이건 내 공주의 규칙
+    situation_en: Ordering a snack the night before an exam
+    text_en: 'A late-night snack is a must: my princess rule'
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-02
+risk:
+  level: high
+  note: 해봄과 과나의 노래에 저작권이 있어요. 노래 소리는 쓰지 말고 '○○의 규칙' 자막 틀만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 해봄
+  - 과나
+  - NCT 재민
+  - 산들
+  works:
+  - 공주의 규칙 MV
+  situations:
+  - 규칙
+  - 루틴
+  - 선언
+  - 당당
+  - 야식
+  - 퇴근
+  see:
+  - 공주
+  - 드레스
+  - 춤
+  - 애니메이션
+  topic:
+  - 노래
+  - 틱톡 챌린지
+  - 춤
+  from:
+  - 공주의 규칙
+  find:
+  - 나만의 규칙 자막 챌린지
+  - 공주로 변신
+  - 내 방에선 내가 왕
+  - 공주 노래 따라하기
+  - 병맛 애니 뮤직비디오
+  - 시험 전날 야식 필수
+  - 경비원이 공주로 변신
+  - 나만의 규칙 정하기
+variants:
+- text: 퇴근 후엔 방해 금지 모드. 이건 내 공주의 규칙
+  note: 뉴스레터 트렌드어워드 380호에 실린 예
+  src: https://maily.so/trendaword/posts/wdr9vxw0zlx
+  best: true
+  text_en: Do-not-disturb mode after work. That's my 공주의 규칙 (princess's rule)
+  note_en: Usage example from Trend A Word no. 380
+- text: 밤 12시 이후 야식 금지? 그건 남들의 규칙. 공주의 규칙은 달라
+  note: 뉴스레터 트렌드어워드 380호에 실린 예
+  src: https://maily.so/trendaword/posts/wdr9vxw0zlx
+  text_en: No snacks after midnight? That's other people's rule. 공주의 규칙 (the princess's rules) are different
+  note_en: Usage example from Trend A Word no. 380

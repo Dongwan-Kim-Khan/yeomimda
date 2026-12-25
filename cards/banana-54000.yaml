@@ -1,0 +1,127 @@
+id: banana-54000
+name:
+  ko: 오늘 밤 바나나 54000개를 먹을 거야
+  en: null
+aliases:
+- 바나나 54000개
+- 54000개
+- 54,000개
+kind: line
+origin:
+  region: kr
+  source: 커뮤니티·X에 퍼진 AI 대화 캡처
+  year: 2026
+  who: null
+  line: 오늘 밤 바나나 54000개를 먹을 거야.
+  look: AI 챗봇이 말리는 대화 캡처
+  verified: web
+  src: https://gogumafarm.kr/%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c-%e2%86%90-%ec%9d%b4-%eb%b6%80%eb%b6%84-%ec%a7%84%ec%a7%9c-%ea%b0%90%eb%8f%99-2026%eb%85%84-11%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+fetch:
+  query:
+  - 오늘 밤 바나나 54000개를 먹을 거야
+  urls: []
+  local: null
+meaning: 터무니없이 큰 숫자로 많이 하겠다고 떠는 허풍
+explain: 바나나 54000개를 먹겠다는 말에 AI가 기겁하며 말리는 대화 캡처에서 퍼졌다. 사람 몸으로는 어림도 없는 숫자를 태연히 말하는 게 웃음거리다. 무언가를 아주 많이 먹거나 하겠다고 과장해서
+  선언할 때 쓴다.
+meaning_en: Bragging you'll do something an absurd number of times
+emotion:
+- 과장
+- 웃음
+use_when:
+- 기말이 끝난 날 밤새 떡볶이를 먹겠다고 선언할 때
+- 일주일 다이어트를 마치고 붕어빵 가게 앞에 섰을 때
+- 밀린 드라마를 주말에 몰아서 보겠다고 할 때
+- 월급 들어온 날 초밥을 끝없이 시키겠다고 큰소리칠 때
+use_when_en:
+- When you vow to eat tteokbokki all night after finals
+- When you face a bungeoppang stall after a week of dieting
+- When you announce you'll binge every backlogged episode this weekend
+- When payday makes you swear you'll order sushi forever
+avoid:
+- 숫자를 현실적으로 바꿔 평범하게 쓰기(터무니없는 5만 단위 과장이 핵심)
+- AI 대화 원문을 지어내서 가짜 캡처로 올리기
+- '''오늘 밤 ~'' 문형 없이 쓰기'
+avoid_en:
+- Making the number realistic (the absurd 50,000-scale is the point)
+- Inventing AI chat text and posting it as a fake screenshot
+- Dropping the 'Tonight I'm going to ~' pattern
+swap:
+  keep:
+  - 오늘 밤 ~ 5만 단위 숫자
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 음식이나 할 일이 쌓인 컷에 '오늘 밤 ○○ 54000개'를 2초 띄우고, 이어서 AI처럼 다급히 말리는 말풍선을 붙인다.
+  example:
+    situation: 종강하면 하고 싶은 것
+    text: 오늘 밤 마라탕 54000개를 먹을 거야.
+    situation_en: What I want to do when the term ends
+    text_en: Tonight I'm going to eat 54,000 bowls of malatang.
+tts:
+  ok: true
+  read: 오늘 밤 / **바나나** / 오만 사천 개를 / 먹을 거야~
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 유 퀴즈 온 더 블럭
+  - 바퀴 달린 집4
+  - 디글
+  situations:
+  - 과장
+  - 폭식
+  - 먹방
+  - 말리는 AI
+  - 큰 숫자
+  - 많이 할 것
+  - 전 국민 발송
+  see:
+  - 바나나
+  - 챗봇
+  - 대화 캡처
+  topic:
+  - 음식
+  - AI·기술
+  - 예능
+  - 말투·대사
+  from:
+  - 유 퀴즈
+  - 유퀴즈
+  find:
+  - 엄청 많이 먹겠다
+  - 터무니없는 숫자 과장
+  - AI가 말리는 대화
+  - 오늘 밤 먹을 거야
+  - 바나나 대량
+  - 챗봇 대화 캡처
+variants:
+- text: '[심괴ASMR] 오늘 밤 바나나 54000개를 먹으며 심괴 볼 거야🍌'
+  note: MBC 심야괴담회 공식 영상 제목에 밈을 붙임
+  src: https://www.youtube.com/watch?v=7hbzPxUNWxk
+  best: true
+  text_en: '[Simgoe ASMR] Tonight I''ll watch Simgoe while eating 54,000 bananas🍌'
+  note_en: Meme added to an official MBC Simya Goedamhoe video title
+- text: 오늘 밤 가래떡을 54,000개 먹을 거야
+  note: 디글 클래식이 <바퀴 달린 집4> 가래떡 콘텐츠 제목에 사용
+  src: https://gogumafarm.kr/%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c-%e2%86%90-%ec%9d%b4-%eb%b6%80%eb%b6%84-%ec%a7%84%ec%a7%9c-%ea%b0%90%eb%8f%99-2026%eb%85%84-11%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+  text_en: Tonight I'm going to eat 54,000 garae-tteok (rice cake sticks)
+  note_en: Used by channel Diggle Classic for a rice-cake clip title
+- text: 오늘 밤 바나나 54000개를 먹을 거야 / Hello Jadoo
+  note: 유튜브 영상 제목 (안녕 자두야 영상에 붙임)
+  src: https://www.youtube.com/watch?v=FCChf2hEB3Y
+  text_en: I'm going to eat 54,000 bananas tonight / Hello Jadoo
+  note_en: YouTube video title (on a Hello Jadoo clip)

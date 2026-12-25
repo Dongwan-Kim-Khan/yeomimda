@@ -1,0 +1,101 @@
+id: jimotmi
+name:
+  ko: 지못미
+  en: Jimotmi (Sorry I couldn't protect you)
+aliases:
+- 지켜주지 못해 미안해
+kind: line
+origin:
+  region: kr
+  source: 2000년대 인터넷 유행어
+  year: null
+  who: ''
+  line: 지켜주지 못해 미안해
+  look: 굴욕적인 사진이나 안타까운 상황에 짧은 자막·댓글로 달아 위로하거나 놀리는 말
+  verified: web
+  src: https://namu.wiki/w/%EC%A7%80%EB%AA%BB%EB%AF%B8
+  src2: https://www.snujn.com/news/articleView.html?idxno=3204
+fetch:
+  query:
+  - 지못미
+  - 지켜주지 못해 미안해
+  urls: []
+  local: null
+meaning: '''지켜주지 못해 미안해''를 줄인 말'
+explain: '''지켜주지 못해 미안해''를 줄인 말로, 2002년 인터넷 추모 글 등에서 주목받기 시작했고 2008년 숭례문 화재와 MBC 〈무한도전〉 ''지못미'' 특집으로 언론과 예능에서도 다뤄졌다.
+  요즘은 옛날 감성으로 친구의 흑역사 사진이나 안타까운 실수를 장난스럽게 놀릴 때 쓴다.'
+meaning_en: Short for 'sorry I couldn't protect you'.
+emotion:
+- 안타까움
+- 놀림
+- 동정
+- 추억
+use_when:
+- 친구 졸업사진이나 엽기 사진이 단톡방에 올라와 장난스레 놀릴 때
+- 아끼던 흰 운동화에 떡볶이 국물이 튀어 구할 수 없을 때
+- 최애 연예인이 예능에서 웃긴 표정으로 캡처된 장면을 볼 때
+- 밤새 만든 피피티가 저장 안 되고 꺼져 버린 동기를 위로할 때
+- 오랜만에 2000년대 감성 자막으로 복고 느낌을 살리고 싶을 때
+use_when_en:
+- When an embarrassing graduation or goofy photo of a friend pops up in the group chat
+- When spicy tteokbokki sauce splatters onto favorite white sneakers beyond saving
+- When your favorite celebrity gets screenshot with a hilarious mid-blink face on TV
+- When consoling a classmate whose unsaved presentation crashed overnight
+- When adding deliberate 2000s retro internet slang captions for comedic nostalgia
+avoid:
+- 실제 사고나 희생자 추모 글을 장난스럽게 놀리는 쓰임
+- 진지한 사과가 필요한 상황에 줄임말로 가볍게 답하는 것
+avoid_en:
+- Mocking genuine memorial posts or real tragedy victims
+- Replying casually with the abbreviation when a sincere apology is needed
+swap:
+  keep:
+  - 세 글자 줄임말의 2000년대 감성
+  change:
+  - 안타깝거나 망가진 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 망가진 사진 위에 흑백 효과와 함께 작은 글씨로 얹으면 2000년대 느낌이 살아난다.
+  example:
+    situation: 눈 감고 찍힌 친구 사진이 단체사진으로 올라갔을 때
+    text: 네 눈을... 지못미
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 일상적인 옛 인터넷 줄임말이라 저작권 문제는 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 무한도전
+  situations:
+  - 흑역사 사진
+  - 굴욕
+  - 안타까움
+  - 레트로 유행어
+  see:
+  - 댓글
+  - 옛날 자막
+  topic:
+  - 말투·대사
+  - 예능
+  - 줄임말·신조어
+  from:
+  - 인터넷 커뮤니티
+  - 무한도전
+  find:
+  - 지켜주지 못해 미안해 줄임말
+  - 2000년대 굴욕 사진 유행어
+  - 무한도전 지못미 특집

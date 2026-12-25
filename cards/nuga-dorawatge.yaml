@@ -1,0 +1,141 @@
+id: nuga-dorawatge
+name:
+  ko: 감옥에서 누가 돌아왔게~?
+  en: null
+aliases:
+- 누가 돌아왔게
+- 누가 돌아왔게 밈
+- 출소자 남친 상황극
+- 검은 흑곰이 돌아왔다
+- 가짜 영상통화 밈
+kind: line
+origin:
+  region: kr
+  source: 크리에이터 팔리아치(@82achii) 가짜 영상통화 상황극
+  year: 2026
+  who: 팔리아치
+  line: 감옥에서 누가 돌아왔게~? / 그래. 검은 흑곰이 돌아왔다.
+  look: null
+  verified: web
+  src: https://letter.wepick.kr/post/25721
+fetch:
+  query:
+  - 누가 돌아왔게 팔리아치
+  - 감옥에서 누가 돌아왔게
+  urls:
+  - url: https://www.youtube.com/watch?v=r78ixs4IW5o
+    start: '0:00.0'
+    end: '0:20.0'
+    note: 이 영상이 원본인지는 미확인(ZX8x3DXBZeE 79초 'Guess who's back from prison?', fImbVvOEYjk 54초 리믹스 등 2차 영상 다수).
+  local: null
+meaning: 누가 돌아왔는지 큰 목소리로 알리는 말
+explain: 크리에이터 팔리아치의 가짜 영상통화 상황극에 나온 첫 대사로 2026년 여름에 유행했다. '감옥' 자리에 다른 곳을 넣고 우렁차게 외친다. 한동안 안 보이던 사람이나 물건의 귀환을 알릴
+  때 쓴다.
+meaning_en: '''Guess who''s back from prison~?'': a loud comeback announcement where ''prison'' can be swapped'
+emotion:
+- 허세
+- 장난
+- 으스스
+use_when:
+- 군대 간 친구가 휴가를 받아 단톡방에 나타날 때
+- 세탁소에 맡겼던 최애 패딩을 다시 입고 나갈 때
+- 수리 맡긴 노트북이 2주 만에 돌아왔을 때
+- 접었던 게임에 업데이트 소식을 듣고 다시 접속할 때
+use_when_en:
+- When your enlisted friend pops into the group chat on leave
+- When you step out in your favorite puffer back from the cleaners
+- When your laptop returns after two weeks of repairs
+- When an update pulls you back into a game you quit
+avoid:
+- 진지한 주제·실제 범죄 이야기에 쓰기
+- 원본 목소리 흉내를 어설프게 내기
+- '''OO에서 누가 돌아왔게'' 틀을 깨고 쓰기'
+avoid_en:
+- Serious topics or real crime stories
+- A clumsy imitation of the original voice
+- Breaking the frame 'Guess who's back from OO'
+swap:
+  keep:
+  - 억양·성량
+  - OO에서 누가 돌아왔게
+  change:
+  - OO(장소)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. '~에서 누가 돌아왔게~?' 틀로 돌아온 것을 소개하는 컷 앞에 얹는다. 성량·억양은 원문을 살린 TTS 또는 직접 녹음. 인스타 900만 조회 밈이라 어설픈 흉내는
+    쓰지 않는다.
+  example:
+    situation: 군 휴학 끝나고 복학
+    text: 학교에 누가 돌아왔게~?
+    situation_en: Back at school after military leave
+    text_en: Guess who's back at school~?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2026-07
+risk:
+  level: mid
+  note: 원본 목소리를 어설프게 흉내 내면 불편할 수 있어요. 진지한 주제에는 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 팔리아치(@82achii)
+  works:
+  - 팔리아치 출소자 남자친구 상황극 영상
+  - 위험한 택시 대처용 가짜 영상통화 콘텐츠(원형)
+  situations:
+  - 귀환
+  - 출소
+  - 컴백
+  - 신제품
+  - 과잉 코미디
+  - 택시
+  - 남친 상황극
+  see:
+  - 영상통화
+  - 남자
+  topic:
+  - 코미디
+  - 연애
+  find:
+  - 영상통화 상황극
+  - 돌아왔다 선언
+  - 가짜 영상통화
+  - 출소 남친
+  - 상황극 목소리
+  - 큰 소리로 말하는
+  - 귀환 선언
+  - 누가 왔게
+variants:
+- text: 휴게소에서 누가 돌아왔게~?
+  note: 감옥 자리에 휴게소를 넣은 쇼츠 제목
+  src: https://www.youtube.com/watch?v=Z3jlHEJ03yQ
+  best: true
+  text_en: Guess who's back from the rest stop~?
+  note_en: Shorts title with 'rest stop' in place of 'prison'
+- text: OO에서 누가 돌아왔게~?
+  note: '''감옥'' 자리에 다른 장소·말을 넣는 기본 변형(신제품 출시·정기 발행·비하인드에 귀환 스토리로 응용)'
+  src: https://letter.wepick.kr/post/25721
+  use: false
+- text: 그래. 검은 흑곰이 돌아왔다.
+  note: 기본 포맷의 두 번째 줄
+  src: https://letter.wepick.kr/post/25721
+  use: false
+- text: 지옥에서 누가 돌아왔게?
+  note: 감옥을 지옥으로 바꾼 영상 제목
+  src: https://www.youtube.com/watch?v=dN-6IWMXw4o
+  text_en: Guess who's back from hell?
+  note_en: Video title swapping 'prison' for 'hell'
+- text: 감옥에서 못돌아온 검은 흑곰ㅠㅠ
+  note: 밈을 비튼 쇼츠 제목
+  src: https://www.youtube.com/watch?v=2QRSg7Z8inA
+  text_en: The black bear that couldn't come back from prison (sob)
+  note_en: Shorts title twisting the meme

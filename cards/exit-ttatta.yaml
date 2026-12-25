@@ -1,0 +1,133 @@
+id: exit-ttatta
+name:
+  ko: 따따따 따 따 따
+  en: Exit trumpet chant
+aliases:
+- 엑시트 따따따
+- 엑시트 SOS
+- 따따따 따-따-따- 따따따
+- 엑시트 따따따 댄스
+kind: sound
+origin:
+  region: kr
+  source: 엑시트 (영화)
+  year: 2019
+  who: 조정석(용남)·임윤아(의주)
+  line: 사람 살려주세요! … 따따따 따-따-따- 따따따
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EC%97%91%EC%8B%9C%ED%8A%B8
+  src2: null
+fetch:
+  query:
+  - 엑시트 따따따
+  urls:
+  - url: https://www.youtube.com/watch?v=TmAyhkhuv4E
+    start: '5:54.7'
+    end: '5:57.6'
+    note: '디글 클래식 :Diggle Classic — 영화 엑시트 옥상 SOS 구호 장면(의주 제안, 모스부호 박자). 나무위키 엑시트 문서: "SOS 구호(따따따 따-따-따- 따따따)",
+      대사 "사람 살려주세요!"로 시작.'
+  - url: https://www.youtube.com/watch?v=9ZuRhI5qSxY
+    start: null
+    end: null
+    note: '''엑시트 명장면'' 44초 업로드. 따따따 장면인지는 확인하지 못함.'
+  local: null
+meaning: 살려 달라고 외치는 '따따따' 구조 신호
+explain: 영화 '엑시트'에서 주인공들이 옥상에서 '사람 살려 주세요'와 함께 SOS 박자로 외친 구호다. 이승환의 노래 '슈퍼히어로' 속 함성을 바꾼 것이다. 곤란한 처지에서 누가 좀 구해 달라고
+  장난스럽게 소리칠 때 쓴다.
+meaning_en: A rhythmic SOS chant from the film Exit for yelling 'help'.
+emotion:
+- 응원
+- 웃음
+use_when:
+- 화장실에 휴지가 없어 문틈으로 친구를 부를 때
+- 팀플을 혼자 떠안고 단톡방에 도움을 청할 때
+- 마감 시간 알바 중 단체 손님이 들어올 때
+- 가파른 계단을 오르다 숨이 차 친구를 부를 때
+use_when_en:
+- When there's no toilet paper and you call a friend through the door
+- When you're stuck with the whole group project
+- When a big party walks in at closing time
+- When the stairs win and you call for backup
+avoid:
+- 영화 소리 원본을 길게 쓰기(저작권)
+- 소리를 들어 보지 않고 글자만 쓰기
+- 진지한 재난 장면에 얹기
+avoid_en:
+- Using the film's original audio at length (copyright)
+- Writing it without hearing the sound (the exact wording is unconfirmed)
+- Putting it on a serious disaster scene
+swap:
+  keep: []
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 곤란해진 컷에서 짧게 세 번, 길게 세 번, 짧게 세 번 박자로 직접 외치고 자막도 같은 박에 찍는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 소리 원본에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 조정석
+  - 임윤아
+  - 용남
+  - 의주
+  works:
+  - 엑시트(2019)
+  - 이승환 '슈퍼히어로'
+  - 얼렁뚱땅 흥신소
+  situations:
+  - 구조 요청
+  - SOS
+  - 재난
+  - 탈출
+  - 응원
+  - 옥상
+  - 구호
+  see:
+  - 옥상
+  - 남자
+  - 여자
+  - 손 흔들기
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 엑시트
+  find:
+  - 살려달라고 외치기
+  - 옥상 구조 요청
+  - SOS 구호
+  - 구조 신호
+  - 손 흔드는 사람들
+  - 재난 영화 대사
+  - 따따따 구호
+  - 구해달라는 소리
+variants:
+- text: 따따따 따 따 따 따따따 구조신호 장인 조이현 🆘
+  note: 다른 출연자가 이 구조 신호를 따라 한 쇼츠 제목
+  src: https://www.youtube.com/shorts/ROOcj6dvXAc
+  best: true
+  text_en: '따따따 따 따 따 따따따 (the SOS chant): Jo Yi-hyun, master of the rescue signal 🆘'
+  note_en: 'Shorts title: another cast member copies the SOS signal'
+- text: 사람 살려주세요! 따따따 따-따-따- 따따따
+  note: '나무위키 엑시트: 옥상에서 구조 신호를 보낼 때의 SOS 구호, 700만 땡큐 쇼케이스에서 재연'
+  src: https://namu.wiki/w/%EC%97%91%EC%8B%9C%ED%8A%B8
+  use: false
+- text: 엑시트 따따따 댄스
+  note: 틱톡 CJ ENM 계정에 조정석·임윤아 댄스 영상이 올라옴
+  src: https://namu.wiki/w/%EC%97%91%EC%8B%9C%ED%8A%B8
+  use: false

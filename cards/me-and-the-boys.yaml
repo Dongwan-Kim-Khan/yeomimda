@@ -1,0 +1,157 @@
+id: me-and-the-boys
+name:
+  ko: 미 앤 더 보이즈
+  en: Me and the boys
+aliases:
+- Me and the boy
+- Me and the boi
+kind: image
+origin:
+  region: global
+  source: 1967 스파이더맨 애니 'To Catch a Spider' 장면 + 라이노 사진(Reddit, 2019-03)
+  year: 2019
+  who: null
+  line: null
+  look: 악당들이 모여 괴상하게 웃는 옛 애니 장면 캡처
+  verified: checked
+  src: https://namu.wiki/w/Me%20and%20the%20Boys
+fetch:
+  query:
+  - me and the boys meme
+  urls:
+  - url: https://www.youtube.com/watch?v=cTwqDWWoyfE
+    start: '2:14.0'
+    end: '2:21.5'
+    note: 1967 스파이더맨 'To Catch a Spider' 편 장면 확인.
+  local: null
+template:
+  url: https://i.imgflip.com/320xfw.jpg
+  page: https://imgflip.com/memetemplate/Me-And-The-Boys
+  file: cache/_templates/me-and-the-boys.jpg
+  size:
+  - 720
+  - 476
+  blank: true
+  animated: false
+  boxes:
+  - name: 나와 친구들 상황
+    x: 0.02
+    y: 0.01
+    w: 0.96
+    h: 0.22
+    style: dark
+    align: left
+    valign: middle
+  caption: null
+  note: imgflip 공식 빈 틀. 상단 흰 여백에 상황 문구를 넣는 형식
+meaning: 친구들끼리 신나서 별짓을 벌이려는 짤
+explain: 1967년 스파이더맨 애니메이션의 악당 웃음 장면에 라이노를 합성해 2019년 레딧에 올린 짤이다. 별것도 아닌 일에 친구 여럿이 뭉쳐 근거 없는 자신감이 솟을 때 'me and the
+  boys' 뒤에 상황을 붙여 쓴다.
+meaning_en: A grinning cartoon-villain image for you and your friends hyped about doing something dumb
+emotion:
+- 즐거움
+- 우정
+- 악동
+use_when:
+- 시험 끝나고 친구 넷이 PC방으로 우르르 달려갈 때
+- 새벽에 단체로 편의점 원정을 모의할 때
+- 엠티에서 잠든 친구 얼굴에 낙서하려 모일 때
+- 동아리 남은 예산으로 뭘 할지 키득거릴 때
+use_when_en:
+- When four friends storm the PC room after exams
+- When you plot a 3 a.m. convenience store run
+- When you gather to draw on a sleeping friend
+- When you giggle over how to spend leftover club money
+avoid:
+- 옛날 밈인데 새 밈처럼 소개하기
+- 친구들을 실제로 비웃는 쪽으로 쓰기
+- 원래 장면(악당 모임) 구도 없이 쓰기
+avoid_en:
+- Introducing this old meme as a new one
+- Using it to actually laugh at your friends
+- Using it without the original group layout (a gathering of villains)
+swap:
+  keep:
+  - 모여서 웃는 장면 구도
+  change:
+  - 내용 자막
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2초. 친구들끼리 신난 컷 위에 짤을 나란히 놓는다. 무음, 박 첫머리에 등장.
+  example:
+    situation: 시험 끝나고 PC방 가는 우리
+    text: me and the boys
+    situation_en: Us heading to the PC bang after exams
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 옛 만화 장면을 캡처한 이미지예요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 벌처
+  - 일렉트로
+  - 그린 고블린
+  - Dr. Noah Boddy
+  - 라이노(합성)
+  works:
+  - 스파이더맨(1967 애니메이션) 'To Catch a Spider' 에피소드
+  - Reddit
+  situations:
+  - 친구들끼리
+  - 남자들 모임
+  - 별것 아닌 일에 합심
+  - 평균 지능 하락
+  - 근거 없는 자신감
+  - 같이 사고 치러 감
+  see:
+  - 만화 악당
+  - 무리
+  - 웃는 얼굴
+  topic:
+  - 애니·만화
+  - 영어권 밈
+  - 친구
+  from:
+  - 스파이더맨
+  find:
+  - 친구들과 모일 때
+  - 우리끼리 신남
+  - 악당들 모임
+  - 괴상하게 웃는 무리
+  - 옛날 만화 장면
+  - 친구들이랑 노는 중
+  - 남자애들끼리
+  - 모여서 신난 모습
+variants:
+- text: Me and the boys in creative mode
+  note: 인스타그램(2019.1) 떠 있는 인형 사진 캡션
+  src: https://knowyourmeme.com/memes/me-and-the-boys
+  best: true
+  note_en: 'Know Your Meme: Instagram (Jan 2019) caption on floating doll photo'
+- text: Me and the boys going to supermarket
+  note: 제목 형식 예(Me and the boy/boi 뒤에 새 문장을 붙임)
+  src: https://namu.wiki/w/Me%20and%20the%20Boys
+  note_en: Title format example (new line after 'Me and the boy/boi')
+- text: (네 캐릭터 중 한두 명이 사진에서 빠지는 변형)
+  note: 라이노가 여친 만나러 가다 차에 치임 / 벌처가 딸 등교시키러 감 / 일렉트로가 가스불 안 잠그고 되돌아감 처럼 빠진 이유를 적는 식
+  src: https://namu.wiki/w/Me%20and%20the%20Boys
+  use: false
+- text: Me and the Boys at bible study
+  note: 레딧 초기 글(2018), 여러 캐릭터가 성경을 든 사진
+  src: https://knowyourmeme.com/memes/me-and-the-boys
+  note_en: 'Early Reddit post (2018): characters holding a Bible'
+- text: Eating in class be like
+  note: imgflip Me And The Boys 게시물 제목
+  src: https://imgflip.com/meme/Me-And-The-Boys
+  note_en: imgflip Me And The Boys post title

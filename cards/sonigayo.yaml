@@ -1,0 +1,107 @@
+id: sonigayo
+name:
+  ko: 손이 가요, 손이 가
+  en: My hand keeps reaching for it
+aliases:
+- 새우깡 CM송
+kind: sound
+origin:
+  region: kr
+  source: 농심 새우깡 CM송
+  year: 1988
+  who: 윤형주(작곡)
+  line: 손이 가요, 손이 가
+  look: 경쾌한 멜로디에 맞춰 새우깡 봉지로 계속 손이 가는 모습을 그린 광고 노래
+  verified: checked
+  src: https://www.donga.com/news/Economy/article/all/20150831/73357701/1
+  src2: https://namu.wiki/w/%EC%83%88%EC%9A%B0%EA%B9%A1
+fetch:
+  query:
+  - 농심 새우깡 손이 가요 손이 가
+  urls:
+  - url: https://www.youtube.com/watch?v=1mjJhpzz1eQ
+    start: '0:02.3'
+    end: '0:06.5'
+    note: 새우깡 광고 CM송 첫 소절(2023년에 다시 만든 판)
+  local: null
+meaning: 자꾸 손이 가는 간식이나 중독성 있는 것을 뜻하는 말
+explain: 1988년 방송을 타기 시작한 농심 〈새우깡〉 광고 음악의 첫 구절이다. 가수 겸 방송인 윤형주가 작곡한 멜로디로, 세대를 가리지 않고 누구나 흥얼거리는 장수 CM송이 됐다. 과자·안주처럼
+  먹다 보면 멈출 수 없는 음식을 소개하거나 자꾸 클릭하고 보게 되는 콘텐츠를 표현할 때 쓴다.
+meaning_en: The opening line of the beloved 1988 Nongshim Saeukkang (shrimp cracker) jingle composed by Yoon Hyung-joo.
+  Used whenever a snack, drink, or habit is so addictive you can't stop reaching for it.
+emotion:
+- 중독성
+- 신남
+- 익숙함
+use_when:
+- 공부하다가 책상 위 과자 한 봉지를 순식간에 비웠을 때
+- 야구장이나 술자리에서 기본 안주를 쉬지 않고 집어 먹을 때
+- 유튜브 쇼츠나 릴스를 끄려다 계속 다음 영상으로 넘길 때
+- 사이드 메뉴가 메인보다 더 맛있어서 젓가락이 계속 갈 때
+use_when_en:
+- When you accidentally polish off an entire snack bag while studying
+- When you keep grabbing bar snacks nonstop during a game or hangout
+- When you mean to close Shorts/Reels but keep swiping to the next clip
+- When the side dish is so good your chopsticks won't stop going back
+avoid:
+- 원본 새우깡 CM송 음원을 허가 없이 상업 영상에 그대로 넣기
+- 타 과자 브랜드 공식 광고에 경쟁사 CM송 쓰기
+avoid_en:
+- Using the original Saeukkang jingle audio in commercial videos without licensing
+- Playing a rival brand's jingle inside another snack brand's ad
+swap:
+  keep:
+  - 같은 구절이 겹치는 쉬운 리듬
+  - 멈출 수 없다는 뉘앙스
+  change:
+  - 손이 가는 음식이나 물건
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 손이 접시로 왔다 갔다 하는 빠른 컷 편집에 맞춰 박자를 찍어 준다.
+  example:
+    situation: 한 줌만 먹으려던 안주를 5분 만에 바닥냈을 때
+    text: 손이 가요, 손이 가
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 저작권이 남아 있는 유명 CM송이라 원본 음원을 영상에 깔 때는 주의해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 윤형주
+  works:
+  - 새우깡
+  situations:
+  - 간식
+  - 중독
+  - 먹방
+  - 반복
+  see:
+  - 새우깡 봉지
+  - 손
+  - 과자
+  topic:
+  - 광고
+  - 노래
+  - 음식
+  - 말투·대사
+  from:
+  - 새우깡
+  find:
+  - 새우깡 광고 노래
+  - 윤형주 CM송
+  - 자꾸 집어 먹는 밈
+  - 국민 과자 광고 음악

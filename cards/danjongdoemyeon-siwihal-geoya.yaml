@@ -1,0 +1,119 @@
+id: danjongdoemyeon-siwihal-geoya
+name:
+  ko: 단종되면 시위할 거야 (달피자)
+  en: If it's discontinued, I'll protest (Dal-pizza)
+aliases:
+- 단종되면 시위 할 거야
+- 달피자
+- 달피자 밈
+- ○○ 단종되면 시위할 거야
+- 이 피자 단종되면 시위할거야
+kind: line
+origin:
+  region: kr
+  source: 유튜브 쇼츠 '명예영국인 world' (2026-05-31) → 피자에땅 '달피자' 유행
+  year: 2026
+  who: 유튜버 '명예영국인' 백진경
+  line: 이 피자 단종되면 시위할거야 ㅠ (광고아님)
+  look: 음식을 먹으며 너무 맛있다고 우는 소리로 말하는 쇼츠 제목·자막. 이후 다른 제품에 '○○ 단종되면 시위할 거야'로 바꿔 쓴다.
+  verified: web
+  src: https://onmeme.com/danjongdoemyeon-siwihal-geoya
+  src2: https://jjalnews.com/archives/14911
+fetch:
+  query:
+  - 단종되면 시위할 거야 달피자
+  - 이 피자 단종되면 시위할거야
+  urls: []
+  local: null
+meaning: 없어지면 시위하겠다고 할 만큼 그 제품이 좋다는 말
+explain: 한 유튜브 쇼츠에서 피자에땅 '달피자'를 먹으며 울먹이듯 한 말이 2026년 여름에 퍼졌다. 정말 시위하겠다는 게 아니라 그만큼 맛있다는 칭찬이다. 단골 메뉴나 아끼는 물건이 사라지지
+  않길 바랄 때 쓴다.
+meaning_en: '''If it''s discontinued, I''ll protest'' — an exaggerated way of saying a product is so good it must
+  never disappear (not a real protest).'
+emotion:
+- 애정
+- 과장
+- 웃김
+use_when:
+- 맛집·제품 칭찬 자막
+- 학식 메뉴·학교 앞 가게 단골 표현
+- '''없어지면 안 되는 것'' 소개'
+use_when_en:
+- Captions praising a restaurant or product
+- Regular favorites like cafeteria menus or shops near school
+- Introducing 'things that must never disappear'
+avoid:
+- 실제 브랜드 광고처럼 보이는 구성
+avoid_en:
+- Layouts that look like a real brand ad
+swap:
+  keep:
+  - '''단종되면 시위할 거야'' 문형'
+  change:
+  - 앞 ○○(제품 이름)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: null
+  example:
+    situation: 학식 돈까스
+    text: 학식 돈까스 단종되면 시위할 거야
+    situation_en: Cafeteria pork cutlet
+    text_en: I'll protest if it's cut
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-06
+risk:
+  level: mid
+  note: 특정 브랜드 상품명을 붙이면 광고처럼 보일 수 있고 원 영상은 유튜버 저작물이에요. 문장 틀만 쓰고 상품은 일반 이름으로 바꾸세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 백진경(명예영국인)
+  works:
+  - 피자에땅 달피자
+  situations:
+  - 극찬
+  - 단골
+  - 맛집
+  - 제품 애정
+  - 과장
+  see:
+  - 피자
+  - 우는 소리
+  topic:
+  - 음식
+  - 쇼핑
+  - 말투·대사
+  from:
+  - 피자에땅
+  find:
+  - 없어지면 안 돼
+  - 엄청 맛있다고 우는 소리
+  - 좋아하는 제품 팔 때
+  - 과장된 애정 표현
+  - 단종 반대
+  - 판매 중단 반대
+  - 칭찬 관용구
+  - 피자 후기 영상
+variants:
+- text: 나 제로콜라 레몬맛 단종되면 코카콜라 본사앞에서 시위할거야
+  note: '디시 아이마스갤 글 제목: 좋아하는 음료 이름을 넣어 씀'
+  src: https://gall.dcinside.com/board/view/?id=idolmaster_new1&no=5152169
+  best: true
+  text_en: If lemon Coke Zero gets discontinued, I'll protest in front of Coca-Cola HQ
+  note_en: 'DC Idolmaster gallery title: with a favorite drink'
+- text: -이상 단종되면 시위 할 생각인 막내 올림-
+  note: 화장품 브랜드 공식 X 계정의 앞선 사례(2026-03-10)
+  src: https://onmeme.com/danjongdoemyeon-siwihal-geoya
+  text_en: -From the youngest staffer, who plans to protest if this gets discontinued-
+  note_en: Earlier case from a cosmetics brand's X account (2026-03-10)

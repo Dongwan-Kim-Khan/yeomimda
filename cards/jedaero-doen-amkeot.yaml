@@ -1,0 +1,158 @@
+id: jedaero-doen-amkeot
+name:
+  ko: 이건 제대로 된 암컷이다
+  en: null
+aliases:
+- 암컷 아저씨
+- 입질의 추억 암컷
+- 제대로 걸린 물건
+- 제대로 된 암컷
+- 어류(호모 암컷 변형)
+kind: scene
+origin:
+  region: kr
+  source: '''입질의 추억''(수산·낚시 유튜버)이 2023-02-24 ''언박싱도 좋지만, 더 중요한 이야기가 있습니다'' 편에서 한 말'
+  note: EBS '성난물고기' 태국 편 큰가물치(자이언트 스네이크헤드) 낚시를 회상하며 함.
+  year: 2023
+  who: 입질의 추억
+  line: 이건 제대로 된 암컷이다
+  look: '''이건 제대로 된 암컷이다..!'' 자막과 함께 주먹을 불끈 쥐는 모습(영상 16:00부터). 발퀄 합성과 조합'
+  verified: checked
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B1%B4%20%EC%A0%9C%EB%8C%80%EB%A1%9C%20%EB%90%9C%20%EC%95%94%EC%BB%B7%EC%9D%B4%EB%8B%A4
+fetch:
+  query:
+  - 입질의 추억 이건 제대로 된 암컷이다
+  - 입질의 추억 성난물고기 태국 큰가물치
+  urls:
+  - url: https://www.youtube.com/watch?v=X9bQJVszjGo
+    start: '16:48.8'
+    end: '16:51.5'
+    note: 입질의추억TV jiminTV(공식) — 원본 채널 영상. 16:49.0~16:50.5 주먹을 불끈 쥔 입질의 추억 모습과 하단 자막 '이건 제대로 된 암컷이다..!' 확인(16:51.0부터
+      태국 가물치 낚시 회상 화면 전환)
+  - url: https://www.youtube.com/watch?v=ETART5B_oP8
+    start: null
+    end: null
+    note: 나무위키 문서에 박힌 영상, 원본인지 미확인
+  local: null
+meaning: 대어를 직감하듯 '이거 진짜다' 하고 감탄하는 말
+explain: 수산 유튜버 '입질의 추억'이 2023년 가물치를 낚던 순간을 떠올리며 한 말이다. 2025년 하반기쯤부터 주먹 쥔 장면이 퍼져 매력적인 캐릭터를 호평할 때 쓴다. 월척을 확신할 때도
+  쓴다.
+meaning_en: An angler's 'this is the real deal', now used to praise an appealing character or a great catch
+emotion:
+- 감탄
+- 환호
+- 흥분
+use_when:
+- 낚싯대가 휘청할 만큼 묵직한 입질이 왔을 때
+- 회를 뜨다가 유난히 두툼한 뱃살 한 점을 건졌을 때
+- 신작 게임에서 첫눈에 키우고 싶은 캐릭터가 나왔을 때
+- 중고 장터에서 새것 같은 카메라를 반값에 발견했을 때
+use_when_en:
+- When the rod bends hard with a heavy bite
+- When you slice sashimi and find an extra thick belly cut
+- When a new game reveals a character you must raise
+- When you find a like-new camera at half price
+avoid:
+- 성적 뉘앙스로 소비하는 파생(합성) 변형
+- 실존 강연자 합성 컷과 함께 쓰기
+- 낚시 장면 원맥락 밖에서 여성 캐릭터 평가로 쓰기
+avoid_en:
+- Spin-offs (edits) that use it with a sexual nuance
+- Using it with edited shots of the real lecturer
+- Using it to rate female characters, outside the original fishing context
+swap:
+  keep:
+  - 낚시 장면 원맥락 안에서 쓸 때 가장 안전
+  change:
+  - 자막 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 낚시·득템 장면 원맥락 안에서만. 주인공 칸에 2.5초, 주먹 쥐는 컷에 박을 맞춘다. 소리는 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 성적인 농담으로 바뀐 합성이 많아서 낚시 이야기 말고는 쓰지 않는 쪽이 안전해요. 원본은 개인 유튜버 영상이에요.
+  tags:
+  - sexual
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 입질의 추억(유튜버)
+  - 김경일(인지심리학자)
+  works:
+  - 성난물고기(EBS) 태국 편
+  - 어쩌다 어른(tvN, 김경일 강의)
+  - 입질의 추억 채널 '언박싱도 좋지만, 더 중요한 이야기가 있습니다'(2023-02-24)
+  - 입질의 추억 채널 '내돈내산 즉석 고등어 구이 7종 비교, 충격적인 결과가 나와버렸다..'(2026-09-29)
+  - 입질의 추억 채널 '한 마리에 200원, 요즘 엄청 잡혀 난리 난 생선!'
+  situations:
+  - 낚시
+  - 대물
+  - 호평
+  - 캐릭터 칭찬
+  - 순애
+  - 서브컬처
+  - 신중함
+  - 자체 패러디
+  see:
+  - 낚싯대
+  - 물고기
+  - 유튜버
+  topic:
+  - 유튜버·스트리머
+  - 줄임말·신조어
+  - 인터넷 문화
+  from:
+  - 입질의 추억
+  find:
+  - 낚시 대물
+  - 제대로 걸렸다
+  - 낚시 유튜버 대사
+  - 주먹 쥐는 낚시꾼
+  - 낚싯대 세운 순간
+  - 서브컬처 호평 유행어
+  - 대물 걸림
+variants:
+- text: 자 이번엔 제대로 된 뱃살이다
+  note: 본인이 2026-09-29 고등어 구이 비교 영상에서 한 자체 패러디
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B1%B4%20%EC%A0%9C%EB%8C%80%EB%A1%9C%20%EB%90%9C%20%EC%95%94%EC%BB%B7%EC%9D%B4%EB%8B%A4
+  best: true
+  text_en: Okay, this time it's a proper belly (fatty cut)
+  note_en: His own self-parody in a grilled-mackerel video (2026-09-29)
+- text: (이건) 제대로 된 암컷이다..! + 주먹 쥐는 컷
+  note: 2025년 하반기부터 순애 루트·매력적인 여성 캐릭터를 호평할 때 쓰는 기본형. 발퀄 합성과 어울림
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B1%B4%20%EC%A0%9C%EB%8C%80%EB%A1%9C%20%EB%90%9C%20%EC%95%94%EC%BB%B7%EC%9D%B4%EB%8B%A4
+  use: false
+- text: 김경일 강의 컷과 묶은 합성(성적 농담, 사용 주의)
+  note: 2026년 생긴 조합 짤. 수위 높은 드립이라 영상엔 쓰지 말 것
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B1%B4%20%EC%A0%9C%EB%8C%80%EB%A1%9C%20%EB%90%9C%20%EC%95%94%EC%BB%B7%EC%9D%B4%EB%8B%A4
+  use: false
+- text: 이건 제대로 된 암컷이다..!
+  note: 기본형. 입질의 추억이 EBS 성난물고기 태국 편 큰가물치 낚시를 회상하며 주먹을 불끈 쥐는 컷. 2025년 하반기부터 커뮤니티(실베·펨코·개드립)·서브컬처에서 순애 루트·매력적인 여성
+    캐릭터를 호평하는 댓글·짤로 쓰임.
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B1%B4%20%EC%A0%9C%EB%8C%80%EB%A1%9C%20%EB%90%9C%20%EC%95%94%EC%BB%B7%EC%9D%B4%EB%8B%A4
+  use: false
+- text: 이거는 내가 놓치면 나 집에 안가...
+  note: 원본 영상 16:48 부근에서 '이건 제대로 된 암컷이다' 바로 뒤에 이어진 원문 대사. 큰 입질을 놓칠까 봐 신중하게 릴링했다는 회상.
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B1%B4%20%EC%A0%9C%EB%8C%80%EB%A1%9C%20%EB%90%9C%20%EC%95%94%EC%BB%B7%EC%9D%B4%EB%8B%A4
+  use: false
+- text: 자 이번엔 제대로 된 뱃살이다.
+  note: 입질의 추억 본인이 다시 쓴 것. 2026-09-29 '내돈내산 즉석 고등어 구이 7종 비교' 편에서 뱃살 한 점을 집어 들고 말함
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B1%B4%20%EC%A0%9C%EB%8C%80%EB%A1%9C%20%EB%90%9C%20%EC%95%94%EC%BB%B7%EC%9D%B4%EB%8B%A4
+  text_en: Now, this time it's a proper belly cut.
+  note_en: his own self-parody, lifting mackerel belly (2026-09-29)
+- text: 이건 제대로 된 [OOO]이다
+  note: '명사 자리만 바꿔 칭찬·감탄 댓글로 응용하는 문장 틀(예: 제대로 된 뱃살이다, 매력적인 서브컬처 캐릭터 호평 등).'
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B1%B4%20%EC%A0%9C%EB%8C%80%EB%A1%9C%20%EB%90%9C%20%EC%95%94%EC%BB%B7%EC%9D%B4%EB%8B%A4
+  use: false

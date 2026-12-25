@@ -1,0 +1,135 @@
+id: netflix-doc-interview
+name:
+  ko: Netflix 다큐멘터리 인터뷰
+  en: null
+aliases:
+- 넷플릭스 다큐 밈
+- 넷플릭스 다큐 패러디
+- 넷플릭스 다큐 인터뷰 챌린지
+- 인터뷰 밈
+- 넷플 다큐 인터뷰
+- Preparing for My Netflix Documentary
+- It's my dream to be introduced in the last episode of a Netflix doc
+kind: format
+origin:
+  region: global
+  source: 넷플릭스 다큐 인터뷰 준비 장면을 따라 한 숏폼(2026년 6~7월)
+  note: 끝까지 웃지 않아야 진짜 다큐처럼 보인다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/130
+  src2: https://jjalnews.com/archives/19796
+fetch:
+  query:
+  - Netflix 다큐멘터리 인터뷰
+  urls:
+  - url: https://www.youtube.com/watch?v=AUwzhceNE7Y
+    start: '0:00.0'
+    end: '0:25.0'
+    note: 원본 영상은 알려지지 않음(해외 숏폼이 먼저). 영상 전체가 한 컷 구성(0~25초). 무음 구간 약 6.0~7.0초 뒤 소리가 이어짐(넷플릭스 시작음 위치는 확인 안 함 — 귀로 확인
+      필요).
+  - url: https://www.youtube.com/watch?v=-gU0XIXPvTg
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=WOc8RcTTchU
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 사소한 일을 다큐 인터뷰처럼 꾸미는 상황극
+explain: 넷플릭스 다큐에서 말하기 전 마이크를 달고 물을 마시는 모습을 흉내 낸다. 해외에서 먼저 돌고 2026년 7월 국내 릴스로 퍼졌다. 별것 아닌 경험을 큰 사건처럼 증언할 때 쓴다.
+meaning_en: Global skit challenge recreating the solemn mood right before an interview in a Netflix documentary.
+emotion:
+- 진지
+- 상황극
+use_when:
+- 단톡방에 흑역사가 풀린 날을 증언할 때
+- 마지막 만두를 누가 먹었는지 밝힐 때
+- 2주 연속 야근한 사연을 담담히 털어놓을 때
+- 아이 셋과 보낸 하루를 회고할 때
+use_when_en:
+- When you testify about the day the group chat leaked
+- When you reveal who ate the last dumpling
+- When you calmly recount two straight weeks of overtime
+- When you look back on a day with three kids
+avoid:
+- 실제 인터뷰 대상을 놀리는 쪽으로 쓰기
+- 미소를 짓고 찍기(엄숙함이 핵심)
+- 넷플릭스 로고를 그대로 쓰기
+avoid_en:
+- Using it to make fun of a real interviewee
+- Smiling while filming (solemnity is the point)
+- Using the Netflix logo as is
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 친구가 옷깃을 만져 주는 컷, 물 한 모금, 넷플릭스 시작음 순으로 잇고 웃지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-6
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - Netflix 다큐멘터리(인터뷰 직전 장면 패러디)
+  - Netflix 다큐멘터리 형식
+  situations:
+  - 상황극
+  - 야근
+  - 육아
+  - 덕질
+  - 진지한 척
+  - 일상 포장
+  - 친구와 촬영
+  - 과장
+  - 일상
+  - 인터뷰
+  - 직장
+  see:
+  - 카메라
+  - 의자
+  topic:
+  - 영화
+  from:
+  - 넷플릭스
+  find:
+  - 다큐 인터뷰 패러디
+  - 인터뷰 직전 긴장
+  - 엄숙한 분위기
+  - 다큐 상황극
+  - 진지한 인터뷰
+  - 카메라 앞 준비
+  - 다큐 찍는 척
+  - 인터뷰 앞두고 심호흡
+variants:
+- text: Preparing for my Netflix documentary when the group chat leaks
+  note: Know Your Meme 해설 글이 인용한 틱톡·릴스 인기 자막, 단톡방 유출 사태를 다큐 주제로
+  src: https://trending.knowyourmeme.com/editorials/guides/whats-up-with-the-netflix-documentary-meme-the-viral-preparing-for-my-netflix-doc-trend-explained
+  best: true
+  note_en: 'Know Your Meme explainer: popular caption, group chat leak as documentary'
+- text: 개인적인 어려움을 다큐 인터뷰처럼 풀어낸 국내 참여 영상
+  note: 국내 Instagram 2026-07-02
+  src: https://onmeme.com/netflix-documentary-challenge
+  use: false
+- text: Preparing for the Netflix documentary about surviving the dumbest coworkers alive
+  note: 인기 자막, 직장 동료 썰을 다큐 주제로
+  src: https://trending.knowyourmeme.com/editorials/guides/whats-up-with-the-netflix-documentary-meme-the-viral-preparing-for-my-netflix-doc-trend-explained
+  note_en: Popular caption, coworker story as documentary

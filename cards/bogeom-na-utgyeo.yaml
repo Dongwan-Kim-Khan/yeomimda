@@ -1,0 +1,141 @@
+id: bogeom-na-utgyeo
+name:
+  ko: 박보검~나 웃겨
+  en: Park Bo-gum-na Utgyeo
+aliases:
+- 박보검나웃겨
+- 박보검 나 웃겨
+- 검나 웃긴콘
+- 무도 암흑기 짤
+- 무도 무리수 밈
+kind: line
+origin:
+  region: kr
+  source: 무한도전 (MBC) 2018 평창 특집 (2017-04-15, 04-22)
+  year: 2017
+  who: 하하
+  line: 박보검~ 나 웃겨 (박보검+겁나게 웃기다)
+  look: 박보검 삼행시 '검' 뒤 하하가 드립
+  verified: checked
+  src: https://namu.wiki/w/%EB%B0%95%EB%B3%B4%EA%B2%80~%EB%82%98%20%EC%9B%83%EA%B2%A8
+  src2: null
+fetch:
+  query:
+  - 무한도전 박보검 나 웃겨 하하 평창 특집
+  urls:
+  - url: https://www.youtube.com/watch?v=Wy3tgyaHdDA
+    start: '1:40.0'
+    end: '1:44.5'
+    note: MBCentertainment(공식) — 무한도전 평창 특집(2017-04-15)에서 박보검이 배운 유행어로 '박보검~나 웃겨'를 시연하는 장면.
+  local: null
+meaning: 무리수 드립의 상징(암흑기 짤)
+explain: 〈무한도전〉 평창 특집에서 하하가 박보검 삼행시의 '검' 뒤에 던진 '박보검~ 나 웃겨'(겁나게 웃기다). 억지로 던졌다가 썰렁하게 끝난 개그를 놀릴 때 쓴다.
+meaning_en: A pun on actor Park Bo-gum's name ('Bo-gum-na' + 'utgyeo', 'that's funny') — the symbol of a forced,
+  failed joke.
+emotion:
+- 어색함
+- 썰렁함
+use_when:
+- 썰렁한 개그 직후 자막
+- 억지 유행어 놀릴 때
+- 아재개그를 던졌는데 분위기가 얼어붙었을 때
+- 억지 삼행시를 지었는데 아무도 안 웃을 때
+- 회의에서 무리한 말장난이 썰렁하게 끝났을 때
+use_when_en:
+- Caption right after a lame joke
+- Teasing a forced catchphrase
+- When you tell a dad joke and the room freezes
+- When your forced acrostic poem gets zero laughs
+- When a strained pun falls flat in a meeting
+avoid:
+- 배우 박보검 본인을 조롱하는 톤
+- 방송 원본 영상을 길게 쓰기(저작권)
+- 억지 드립이 아닌 진짜 재미있는 장면에 쓰기(뜻은 썰렁함)
+avoid_en:
+- A tone that mocks actor Park Bo-gum himself
+- Using the original broadcast footage at length (copyright)
+- A truly funny scene, not a forced joke (it means the joke fell flat)
+swap:
+  keep:
+  - 억지 드립 느낌
+  change:
+  - 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 썰렁한 개그 직후 컷에 문구만 박에 맞춰 올린다. 소리 없음.
+  example:
+    situation: 친구 아재개그
+    text: 박보검~ 나 웃겨
+    situation_en: A friend's dad joke
+    text_en: 박보검~ 나 웃겨 (Park Bo-gum pun on 'so funny')
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 방송 영상 저작권은 방송사에 있어요. 배우 이름이 들어가고 조롱하는 톤으로 읽힐 수 있으니 주의하세요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 하하
+  - 박보검
+  - 유재석
+  - 박명수
+  works:
+  - 무한도전 2018 평창 특집
+  - 폭싹 속았수다(언급 시 소환)
+  situations:
+  - 무리수
+  - 억지 유행어
+  - 노잼 드립
+  - 자막
+  - 인기 연예인 띄우기
+  - 암흑기
+  - 썰렁
+  - 암묵적 비난
+  see:
+  - 남자
+  - 삼행시
+  topic:
+  - 예능
+  - 줄임말·신조어
+  - 코미디
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 무리수 드립
+  - 삼행시 개그
+  - 억지 말장난
+  - 썰렁한 드립
+  - 이름으로 드립
+  - 재미없는 개그
+variants:
+- text: 박보검나 웃겨 = 제나 웃겨 ㅋㅋㅋㅋ
+  note: 디시 여자 아이돌 컨텐츠 갤 글 제목. 다른 이름을 넣어 같은 무리수 드립을 침
+  src: https://gall.dcinside.com/mgallery/board/view/?id=girlidolcontents&no=145645
+  best: true
+  text_en: 박보검나 웃겨 = 제나 웃겨 lol (the same forced name pun with another name)
+  note_en: DC girl-idol content gallery post title
+- text: 검나 보고 싶었습니다
+  note: 박보검이 이름 삼행시 마지막 '검'에 한 말. 여기서 하하가 박보검~나 웃겨 드립을 침
+  src: https://namu.wiki/w/%EB%B0%95%EB%B3%B4%EA%B2%80~%EB%82%98%20%EC%9B%83%EA%B2%A8
+  use: false
+- text: 검~나웃긴콘
+  note: 2018-01 이후 밈으로 본격 정착
+  src: https://namu.wiki/w/%EB%B0%95%EB%B3%B4%EA%B2%80~%EB%82%98%20%EC%9B%83%EA%B2%A8
+  use: false
+- text: 야옹 혼다 = 박보검나 웃겨 보는 거 같음
+  note: 디시 블리치 갤 글 제목. 억지로 미는 유행어를 볼 때 비유로 씀
+  src: https://gall.dcinside.com/mgallery/board/view/?id=bleach&no=671486
+  text_en: Yaong Honda = feels like watching 박보검나 웃겨 (a forced joke)
+  note_en: DC Bleach gallery title; compared to a forced catchphrase

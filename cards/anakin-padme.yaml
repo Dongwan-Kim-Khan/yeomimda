@@ -1,0 +1,145 @@
+id: anakin-padme
+name:
+  ko: 아나킨·파드메 4칸
+  en: Anakin and Padme / For the Better, Right?
+aliases:
+- For the better, right?
+- 아나킨 파드메
+- ~하는 거죠?
+kind: image
+origin:
+  region: global
+  source: '스타워즈 에피소드 2: 클론의 습격(2002) 나부 풀밭 장면'
+  year: 2002
+  who: 아나킨 스카이워커(헤이든 크리스텐슨)·파드메(나탈리 포트만)
+  line: '(밈 문형) A: 말함 → B: 웃으며 "~하는 거죠?" → A: 말없이 봄 → B: 굳은 얼굴로 "~하는 거죠?"'
+  look: '2x2 칸: 왼쪽 아나킨, 오른쪽 파드메. 위 칸 웃음, 아래 칸 굳은 얼굴. 글자는 칸 아래쪽'
+  verified: local
+  src: https://knowyourmeme.com/memes/for-the-better-right
+fetch:
+  query:
+  - anakin padme 4 panel blank
+  urls:
+  - url: https://i.imgflip.com/5c7lwq.png
+    start: null
+    end: null
+    note: imgflip 4칸 빈 틀 768x768
+template:
+  url: https://i.imgflip.com/5c7lwq.png
+  page: https://imgflip.com/memetemplate/322841258/Anakin-Padme-4-Panel
+  file: cache/_templates/anakin-padme.png
+  size:
+  - 768
+  - 768
+  blank: true
+  animated: false
+  boxes:
+  - name: 아나킨 말
+    x: 0.02
+    y: 0.34
+    w: 0.46
+    h: 0.14
+    style: outline
+    align: center
+    valign: bottom
+  - name: 파드메 웃으며 확인
+    x: 0.52
+    y: 0.34
+    w: 0.46
+    h: 0.14
+    style: outline
+    align: center
+    valign: bottom
+  - name: 파드메 굳어져 재확인
+    x: 0.52
+    y: 0.84
+    w: 0.46
+    h: 0.14
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: imgflip 인기 틀. 3번째 칸(좌하)은 무언의 응시라 3칸 배치.
+meaning: 당연한 답을 기대하고 되묻다 상대의 침묵에 불안해지는 짤
+explain: 영화 '스타워즈 에피소드 2'의 풀밭 장면으로 만든 네 칸 짤이다. 아나킨이 무언가 말하면 파드메가 웃으며 좋은 뜻이냐고 묻고, 대답이 없자 굳은 얼굴로 다시 묻는다. 당연하다고 믿은
+  것이 아닐 수도 있을 때 쓴다.
+meaning_en: You expect the obvious answer, ask again, and the silence gets worrying
+emotion:
+- 불안
+- 배신감
+- 웃김
+use_when:
+- 교수님이 시험이 쉽다고 해서 객관식이냐고 되물을 때
+- 사장님이 회식하자는데 법인카드로 사 주는 거냐고 물을 때
+- 친구가 돈을 빌려 가며 웃길래 갚을 거냐고 물을 때
+- 연인이 할 말이 있다길래 좋은 얘기냐고 물을 때
+use_when_en:
+- When the professor calls the exam easy and you ask if it's multiple choice
+- When the boss suggests dinner and you ask if the company is paying
+- When a friend borrows money with a smile and you ask if they'll pay it back
+- When your partner says 'we need to talk' and you ask if it's good news
+avoid:
+- 3번째 칸에 글자 넣기(침묵이 웃음)
+- 4번째 칸 문장을 2번째와 다르게 바꾸기
+avoid_en:
+- Putting text in panel 3 (the silence is the joke)
+- Making the panel 4 line different from panel 2
+swap:
+  keep:
+  - 4칸 순서
+  - 3칸 침묵
+  - 4칸에서 2칸 말 되풀이
+  change:
+  - 1칸 말
+  - 2·4칸 되묻는 낱말
+edit:
+  layout: hero
+  sec: 3.0
+  audio: none
+  note: '캐러셀: 1080 폭, 위 칸 위·아래 칸 아래를 60px씩 잘라 960 높이'
+tts:
+  ok: false
+  read: ''
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2020
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 루카스필름에 있어요.
+  tags: []
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 사료도 두배인거지?
+  note: 디시 소녀전선2 갤 글 제목, 본문에 아나킨·파드메 짤을 붙여 '보상도 두 배 주는 거지?' 하고 불안해하는 글
+  src: https://gall.dcinside.com/mgallery/board/view/?id=gf2&no=621460
+  best: true
+  text_en: The feed (free rewards) is doubled too, right?
+  note_en: DC Girls' Frontline 2 post with the image; hoping rewards double
+- text: 그래, 스타워즈에 나온 아나킨이랑 파드메 짤 파쿠리 해 온 거 아니지?
+  note: 디시 듄 갤, 듄 인물로 4칸을 다시 만든 글(끝줄 '....그렇지?')
+  src: https://gall.dcinside.com/mgallery/board/view/?id=dune&no=5753
+  text_en: Right, you didn't rip off that Anakin and Padme meme from Star Wars, did you?
+  note_en: 'DC Dune gallery: 4 panels remade with Dune characters'
+labels:
+  see:
+  - 커플
+  - 웃는 얼굴
+  - 굳은 얼굴
+  topic:
+  - 영화
+  - 연애
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 스타워즈
+  find:
+  - 넷 칸 짜리 짤
+  - 웃다가 굳는 표정
+  - 확인했는데 대답 없음
+  - 좋은 거 맞죠
+  - 대답 안 해서 불안
+  - 상대가 말이 없을 때

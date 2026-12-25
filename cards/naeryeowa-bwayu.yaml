@@ -1,0 +1,121 @@
+id: naeryeowa-bwayu
+name:
+  ko: 조보아씨 내려와봐유
+  en: Jo Bo-ah, come on down and try this
+aliases:
+- 조보아씨
+- 조보아씨 이리와봐유
+- 맛없슐랭 조보아
+- 백종원 조보아 호출
+kind: scene
+origin:
+  region: kr
+  source: SBS 〈백종원의 골목식당〉
+  year: 2018
+  who: 백종원·조보아
+  line: 조보아씨 내려와봐유
+  look: 맛이 의심스러운 음식을 먹은 백종원이 상황실의 조보아를 부르며 조보아가 난감하게 웃는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%B0%B1%EC%A2%85%EC%9B%90/%EB%B3%84%EB%AA%85%20%EB%B0%8F%20%EB%B0%88
+  src2: https://www.tvj.co.kr/news/articleView.html?idxno=53543
+fetch:
+  query:
+  - 조보아씨 내려와봐유
+  - 골목식당 조보아 호출
+  urls:
+  - url: https://www.youtube.com/watch?v=d3E9xfEuR2I
+    start: '0:07.1'
+    end: '0:10.6'
+    note: 스브스 트렌즈 — 백종원이 상황실의 조보아를 부르자 조보아가 난감하게 웃는 장면
+  local: null
+meaning: 맛없거나 이상한 걸 남에게도 떠넘겨 확인시킬 때 부르는 말
+explain: 2018년 SBS 〈백종원의 골목식당〉에서 백종원이 문제의 음식을 맛본 뒤 상황실의 배우 조보아를 불러 시식시키던 장면이다. 호출 직후 조보아가 난감해하는 모습까지 짝을 이뤄 유명해졌다.
+  실제 방송에선 '내려와 봐유', '이리와 봐유' 등으로 불렀다. 최악의 맛이나 황당한 걸 남에게도 겪게 할 때 쓴다.
+meaning_en: From the TV show Baek Jong-won's Alley Restaurant, where Baek calls co-host Jo Bo-ah down to taste questionable
+  dishes; used when making someone else experience something awful.
+emotion:
+- 당황
+- 난감
+- 웃김
+- 장난
+use_when:
+- 친구가 사 온 이상한 신메뉴 과자를 옆 사람에게도 먹여 볼 때
+- 회사 탕비실에 정체 모를 음식이 놓여 있어 동료를 부를 때
+- 처음 도전한 자취 요리가 망해서 룸메이트를 부를 때
+- 친구와 게임하다 말도 안 되는 버그를 발견했을 때
+- 수업 과제가 너무 황당해서 조원에게 확인을 부탁할 때
+use_when_en:
+- Making a friend try a weird new snack you just bought
+- Calling a coworker over to inspect mystery food in the office pantry
+- Summoning your roommate when your first cooking attempt goes wrong
+- Finding a ridiculous bug in a game and calling your friend over
+- Asking a group member to double-check a bizarre assignment prompt
+avoid:
+- 실제 식당·자영업자를 비하하는 후기 영상
+- 상업 광고나 공모전에 방송 장면 그대로 넣기
+avoid_en:
+- Videos attacking or mocking real local restaurants
+- Using the broadcast clip directly in commercial ads or contests
+swap:
+  keep:
+  - 충청도 말투(~봐유)와 호출 직후 난감한 표정
+  change:
+  - 조보아씨 자리에 친구·동료 이름
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 3.5초쯤, 원래 소리 그대로. 앞에 괴식이나 난감한 화면을 1~2초 먼저 보여 준 뒤 붙인다.
+  example:
+    situation: 민트초코 볶음밥 같은 괴식을 처음 만들어 본 뒤
+    text: 룸메야 내려와봐유
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2018
+risk:
+  level: high
+  note: 방송 장면이라 저작권은 방송사에, 초상권은 출연자에게 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 백종원
+  - 조보아
+  works:
+  - 백종원의 골목식당
+  situations:
+  - 시식
+  - 호출
+  - 당황
+  - 맛없음
+  - 공범
+  see:
+  - 여자
+  - 남자
+  - 이마 짚음
+  - 웃음
+  - 식당
+  topic:
+  - 예능
+  - 말투·대사
+  from:
+  - 백종원의 골목식당
+  find:
+  - 백종원 조보아 부르는 짤
+  - 맛없어서 남 부르는 밈
+  - 골목식당 맛없슐랭
+  - 이마 짚고 웃는 조보아
+  - 내려와서 먹어봐유
+variants:
+- text: 조보아씨! 내려와서 이것 좀 먹어봐유
+  note: SBS 공식 유튜브 클립 제목에 쓰인 말
+  src: https://www.youtube.com/watch?v=d3E9xfEuR2I
+  text_en: Jo Bo-ah! Come down and taste this
+  note_en: Title used on the official SBS YouTube clip

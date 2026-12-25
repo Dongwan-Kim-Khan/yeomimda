@@ -1,0 +1,108 @@
+id: palgo-olge
+name:
+  ko: 팔고 올게
+  en: I'll Go Sell the Baby (Human Theater)
+aliases:
+- 아기 팔고 올게
+- 장바구니 아기
+- 인간극장 장바구니
+kind: scene
+origin:
+  region: kr
+  source: KBS 〈인간극장〉 '스무 살, 부모가 되다' 편
+  year: 2015
+  who: null
+  line: ○○ 팔고 올게
+  look: 아기가 베이지색 장바구니에 쏙 담겨 어리둥절하게 쳐다보는 장면
+  verified: checked
+  src: http://www.busan.com/view/busan/view.php?code=2021090116433912861
+  src2: http://www.topstarnews.net/news/articleView.html?idxno=835665
+fetch:
+  query:
+  - 인간극장 팔고 올게
+  - 스무 살 부모가 되다 장바구니
+  urls:
+  - url: https://www.youtube.com/watch?v=ZJEAOrK_-aI
+    start: '27:44.0'
+    end: '27:49.5'
+    note: 'KBS HUMAN : 뭉클티비 — 장바구니에 아기를 담고 ''팔고 올게''라고 장난치는 장면'
+  local: null
+meaning: 말 안 듣거나 귀여운 대상을 장난스레 판다는 농담
+explain: 2015년 10월 KBS 〈인간극장〉에서 아빠가 11개월 아기를 장바구니에 넣고 엄마에게 '○○ 팔고 올게'라고 장난친 장면이다. 엄마가 '안 돼, 쟤 안 팔아'라고 받아치고, 아기의
+  어리둥절한 표정이 짤로 퍼졌다. 반려동물이나 친구가 얄미우면서도 귀여울 때 쓴다.
+meaning_en: A wholesome TV documentary joke where a dad puts his baby in a tote bag and pretends to go sell him,
+  used playfully for cute troublemakers.
+emotion:
+- 귀여움
+- 장난
+- 허탈
+use_when:
+- 반려동물이 소파를 뜯어 놓은 뒤 가방에 들어갔을 때
+- 동생이나 조카가 장난을 치다 어리둥절하게 쳐다볼 때
+- 친구가 내기에서 지고도 뻔뻔하게 버틸 때
+- 장바구니나 캐리어 안에 고양이·강아지가 쏙 들어갔을 때
+use_when_en:
+- When your pet shreds the couch and then crawls into a tote bag
+- When a sibling or nephew pulls a prank and looks innocently confused
+- When a friend loses a bet and acts totally unapologetic
+- When a cat or dog climbs right into your shopping bag
+avoid:
+- 실제 아동 학대나 거래처럼 보일 수 있는 진지한 맥락
+- 방송 속 일반 가족 얼굴 클립을 상업 광고에 그대로 쓰기
+avoid_en:
+- Any serious context that could look like child mistreatment or trafficking
+- Using the broadcast clip of a real private family in commercial ads
+swap:
+  keep:
+  - 가방에 쏙 담긴 모습과 멍한 표정
+  - '''○○ 팔고 올게'' 장난 대사'
+  change:
+  - 장바구니 속 대상(반려동물·물건·친구 등)
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 5초 안팎으로 '팔고 올게'와 '안 돼, 쟤 안 팔아' 주고받는 대사만 짧게 자르고, 직접 찍은 반려동물 사진으로 바꿔 쓰면 안전하다.
+  example:
+    situation: 고양이가 빈 마트 장바구니에 쏙 들어가 앉았을 때
+    text: 나 얘 팔고 올게
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 실존 일반인 가족과 아기가 나오는 방송 장면이에요. 얼굴이 보이는 화면 대신 말투만 빌려 쓰는 편이 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 인간극장
+  situations:
+  - 장난
+  - 육아
+  - 반려동물
+  - 귀여움
+  see:
+  - 장바구니
+  - 아기
+  - 멍한 표정
+  - 부엌
+  topic:
+  - 예능
+  - 표정 짤
+  - 육아
+  from:
+  - 인간극장
+  find:
+  - 아기 장바구니에 넣고 파는 아빠
+  - 안 돼 쟤 안 팔아
+  - 에코백에 담긴 아기 짤
+  - 장바구니 아기 표정
+  - 엄마 안녕 불효자는 갑니다

@@ -1,0 +1,115 @@
+id: i-am-iron-man
+name:
+  ko: 나는 아이언맨이다
+  en: I am Iron Man
+aliases:
+- I am Iron Man
+- 아이 엠 아이언맨
+kind: scene
+origin:
+  region: global
+  source: '영화 〈아이언맨〉 (2008) · 〈어벤져스: 엔드게임〉 (2019)'
+  year: 2008
+  who: 토니 스타크(로버트 다우니 주니어 분)
+  line: And I... am... Iron Man.
+  look: 손에 인피니티 스톤이 박힌 나노 건틀렛을 든 토니 스타크가 정면을 응시하며 읊조리고 손가락을 튕기는 장면
+  verified: checked
+  src: https://en.wikipedia.org/wiki/Iron_Man_(2008_film)
+  src2: https://knowyourmeme.com/memes/i-am-inevitable
+fetch:
+  query:
+  - I am Iron Man
+  - 어벤져스 엔드게임 나는 아이언맨이다
+  urls:
+  - url: https://www.youtube.com/watch?v=yy98fTCa8SM
+    start: '0:40.0'
+    end: '0:50.5'
+    note: Marvel Entertainment — 엔드게임에서 토니 스타크가 스톤이 박힌 손을 들고 대사를 말한 뒤 스냅하는 장면
+  local: null
+meaning: 상대의 거창한 선언을 받아치며 정체를 밝히거나 반전을 날리는 결정적 대사
+explain: '2008년 〈아이언맨〉 끝 기자회견에서 토니 스타크가 정체를 밝히는 대사로, 배우가 즉석에서 만든 말이다. 2019년 〈어벤져스: 엔드게임〉에서 타노스의 ''I am inevitable''에
+  되받아치며 다시 유명해졌다. 숨긴 역할을 드러내거나 상대 말에 맞받아칠 때 쓴다.'
+meaning_en: 'Tony Stark''s iconic reveal in Iron Man (2008) and final comeback in Avengers: Endgame (2019), used
+  to boldly claim a role or counter someone''s boast.'
+emotion:
+- 비장함
+- 반전
+- 자신감
+- 당당함
+use_when:
+- 조별 과제에서 자료를 다 모아 온 진짜 발표 담당이 나설 때
+- 게임 팀원이 포기할 때 마지막 에이스가 조용히 캐리를 선언할 때
+- 회식 계산을 두고 다들 눈치 볼 때 총무가 카드를 꺼내 들 때
+- 친구들이 '범인 누구야' 추궁하다 결국 자수하며 드립 칠 때
+- 정체를 숨기고 있던 마피아나 보드게임 배신자가 본색을 드러낼 때
+use_when_en:
+- Stepping up as the one who actually finished the whole group presentation
+- Quietly taking over when your game team is about to give up
+- Pulling out the team card while everyone stalls on splitting the dinner bill
+- Confessing jokingly as the culprit after your friends interrogate the group
+- Revealing your secret role in Mafia or a board game
+avoid:
+- 타인의 신상이나 사적인 비밀을 폭로하는 영상
+- 영화 장면 원본을 상업 광고에 무단 삽입
+avoid_en:
+- Exposing someone's private personal information
+- Using the copyrighted movie clip in commercial ads
+swap:
+  keep:
+  - 상대의 말 뒤에 뜸 들이며 받아치는 구조
+  - 정체를 또렷이 선언하는 묵직한 어조
+  change:
+  - '''Iron Man'' 자리에 자신의 역할이나 정체를 바꿔 넣기'
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 상대의 말을 먼저 1~2초 보여 준 뒤 토니의 뜸 들이는 구간을 살려 붙인다. 패러디 자막은 '아이언맨' 자리만 바꿔 준다.
+  example:
+    situation: 조원들이 '발표 누가 해?' 하며 눈치만 볼 때
+    text: 그리고 나는… 발표자다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2019-04
+risk:
+  level: high
+  note: 마블 영화 장면이라 저작권이 제작사에 있어 긴 영상이나 상업적 사용은 조심해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 로버트 다우니 주니어
+  - 토니 스타크
+  - 아이언맨
+  works:
+  - 아이언맨
+  - '어벤져스: 엔드게임'
+  situations:
+  - 반전
+  - 정체 공개
+  - 결단
+  - 받아치기
+  see:
+  - 아이언맨 슈트
+  - 빛나는 스톤
+  - 상처 입은 얼굴
+  - 손가락 튕기기
+  topic:
+  - 영화
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 아이언맨
+  - '어벤져스: 엔드게임'
+  find:
+  - 토니 스타크 엔드게임 마지막 대사
+  - 아이 엠 아이언맨
+  - 나는 필연적이다 받아치기
+  - 아이언맨 기자회견 결말

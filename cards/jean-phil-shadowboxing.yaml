@@ -1,0 +1,130 @@
+id: jean-phil-shadowboxing
+name:
+  ko: 장 필 쉐도우복싱
+  en: null
+aliases:
+- Jean Phil
+- Jean Philanthrope
+- 장 필
+- JEANPHIL
+kind: scene
+origin:
+  region: global
+  source: 2026년 9월 인스타그램·틱톡에 올라온 AI 캐릭터 영상
+  note: 계정에 밈코인이 연결돼 있어 코인 홍보용 가짜 인플루언서라는 비판이 나왔다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/276
+fetch:
+  query:
+  - 장 필 쉐도우복싱
+  urls:
+  - url: https://www.youtube.com/watch?v=g-AIhYjrPrg
+    start: '0:10.5'
+    end: '0:14.5'
+    note: '''Who the Hell Is Jean Phil?''(62초, 2026-09-26) 풍자 영상(2차 편집물). 0:10~0:14.5에 거리에서 쉐도우복싱하는 틱톡 원본 화면이 인용됨.
+      원본(@jean_philanthrope 인스타·틱톡)은 유튜브에 없음.'
+  local: null
+meaning: 정장 신사가 난데없이 허공에 주먹질하는 AI 영상
+explain: 2026년 9월 인스타그램과 틱톡에 금발 단발과 말린 콧수염의 프랑스 남자 '장 필'이 나타났다. 거리나 카페에서 진지하게 쉐도우복싱을 해 화제였지만 AI로 만든 가짜 인물이었다. 보이지
+  않는 상대와 싸우는 처지를 빗댈 때 쓴다.
+meaning_en: A video series of a French man with a blond bob, curled mustache and checked suit suddenly shadowboxing
+  in the street — later revealed to be an AI character.
+emotion:
+- 엉뚱
+- 기괴
+use_when:
+- 월요일 아침 알람에게 덤빌 때
+- 다이어트 첫날 야식 앞에서 버틸 때
+- 날아다니는 모기와 혼자 씨름할 때
+- 면접 전에 혼자 기합을 넣을 때
+use_when_en:
+- When you take on your Monday morning alarm
+- When you fight off a late-night snack on diet day one
+- When you battle a mosquito all by yourself
+- When you psych yourself up before an interview
+avoid:
+- AI 캐릭터를 실존 인물처럼 소개하기
+- 폭력을 미화하는 맥락
+- 계정 원작자(@jean_philanthrope) 크레딧 없이 영상 그대로 쓰기
+avoid_en:
+- Introducing the AI character as a real person
+- Contexts that glorify violence
+- Using the video as is without crediting the account (@jean_philanthrope)
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 얌전히 앉은 컷에서 갑자기 주먹을 날리는 컷으로 넘기고 위에 '○○한테 맞서는 나' 자막을 단다.
+  example:
+    situation: 기말 시험장 가기 전 몸풀기
+    text: (갑자기 쉐도우복싱)
+    situation_en: Warming up before the finals exam room
+    text_en: (sudden shadowboxing)
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-9
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 장 필(AI 캐릭터)
+  - '@jean_philanthrope(계정)'
+  works:
+  - JEANPHIL(솔라나 기반 밈코인)
+  - LADbible
+  - Dexerto
+  situations:
+  - 쉐도우복싱
+  - 허공에 싸움
+  - 뜬금없음
+  - AI 인플루언서
+  - 밈코인
+  - 진지한 표정
+  - 프랑스 신사
+  see:
+  - 금발 남자
+  - 콧수염
+  - 정장
+  - 복싱
+  topic:
+  - AI·기술
+  - 인터넷 문화
+  - 영어권 밈
+  from:
+  - Jean Phil
+  find:
+  - 길거리 쉐도우복싱
+  - AI 캐릭터 영상
+  - 콧수염 프랑스 남자
+  - 체크 정장 복싱
+  - 갑자기 싸움 자세
+  - 거리에서 복싱
+  - AI 인물 쇼츠
+variants:
+- text: Jean phil up too much
+  note: X 글, 장 필 AI 랩 영상에 붙인 말장난
+  text_en: Jean phil up too much
+  note_en: 'X post: a pun captioning an AI rap video of Jean Phil'
+  src: https://knowyourmeme.com/memes/jean-philanthrope-jean-phil
+  best: true
+- text: jean phil chosen
+  note: X 글, 장 필을 주인공 삼은 AI 랩 뮤비
+  text_en: jean phil chosen
+  note_en: 'X post: an AI rap music video starring Jean Phil'
+  src: https://knowyourmeme.com/memes/jean-philanthrope-jean-phil

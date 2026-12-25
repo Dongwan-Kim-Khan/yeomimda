@@ -1,0 +1,122 @@
+id: text-hip
+name:
+  ko: 텍스트힙
+  en: Text Hip (reading is cool)
+aliases:
+- Text Hip
+- 독서는 섹시하다
+- 텍스트힙 열풍
+kind: line
+origin:
+  region: kr
+  source: 2024년 상반기에 퍼진 신조어. 가디언 기사 'Reading is so sexy'(2024-02)의 영향을 받은 것으로 보임
+  year: 2024
+  who: 1020세대 / 출판계
+  line: 텍스트힙
+  look: 종이책을 들고 카페·도서전에 있는 사진, 읽는 책 인증샷, 독립서점 방문 영상.
+  verified: web
+  src: https://onmeme.com/text-hip
+  src2: https://www.yna.co.kr/view/AKR20260628048000005
+fetch:
+  query:
+  - 텍스트힙 뜻
+  - 텍스트힙 서울국제도서전
+  urls: []
+  local: null
+meaning: 책 읽고 글 쓰는 걸 멋진 취향으로 여기는 유행
+explain: '''텍스트''와 ''힙하다''를 합친 말이다. 2024년부터 퍼졌고, 짧은 영상에 익숙한 젊은 층에게 종이책과 긴 글이 오히려 새롭게 보인다는 뜻을 담는다. 책 읽는 사진을 올리거나
+  도서전·독립서점에 다녀온 걸 자랑할 때 쓴다.'
+meaning_en: The trend of treating reading and writing as a cool taste
+emotion:
+- 지적
+- 감성
+- 유행
+use_when:
+- 카페에 시집 한 권 올려놓고 사진만 삼십 장 찍을 때
+- 지하철에서 혼자 종이책을 펴고 괜히 표지가 보이게 들 때
+- 도서전에 가서 책보다 굿즈를 더 많이 사 왔을 때
+- 게임만 하던 친구가 갑자기 독서 기록을 올리기 시작할 때
+use_when_en:
+- When you take thirty photos of one poetry book on a café table
+- When you read a paperback on the subway with the cover showing
+- When you buy more merch than books at the book fair
+- When your gamer friend suddenly starts posting reading logs
+avoid:
+- 책 안 읽는 사람을 깎아내리는 구도
+avoid_en:
+- A setup that puts down people who don't read books
+swap:
+  keep:
+  - '''텍스트힙'' 단어'
+  change:
+  - 책 소개 자막
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 폰을 내려놓고 책을 펴는 컷에 '텍스트힙'을 작게 띄우고, 잠든 얼굴 컷을 이어 붙인다.
+  example:
+    situation: 시험 끝 도서관
+    text: 텍스트힙 입문
+    situation_en: Library after exams
+    text_en: Getting into 텍스트힙 (reading is cool)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-06
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 서울국제도서전
+  situations:
+  - 독서
+  - 책
+  - 도서관
+  - 감성
+  - 취향
+  see:
+  - 책
+  - 종이책
+  - 독립서점
+  - 카페
+  topic:
+  - 인터넷 문화
+  - 줄임말·신조어
+  from:
+  - 서울국제도서전
+  find:
+  - 책 읽는 게 멋
+  - 독서 유행
+  - 종이책 인증
+  - 책 들고 카페
+  - 독서는 힙하다
+  - 책 읽는 사람
+  - 도서전 열풍
+  - 독립서점 감성
+variants:
+- text: 텍스트힙의 슬픈 전설
+  note: 텍스트힙을 비꼬는 쇼츠 제목
+  src: https://www.youtube.com/shorts/9SctFr1OtOE
+  best: true
+  text_en: The sad legend of 텍스트힙 (text-hip)
+  note_en: title of a Shorts mocking text-hip
+- text: ‘텍스트힙’ 열풍에 다시 읽는 고전…세계문학전집의 귀환
+  note: 동아일보 기사 제목(2026-07-08)
+  src: https://onmeme.com/text-hip
+  use: false
+- text: 책 위에 얹어지는 작은 기와.텍스트힙을 완성하는 독서링
+  note: 독서 소품 가게 홍보 쇼츠 제목에 쓴 예
+  src: https://www.youtube.com/shorts/5klvaD1VPbA
+  text_en: A small roof tile that sits on your book. A reading ring that completes 텍스트힙 (text-hip)
+  note_en: Promo Shorts title for a reading-accessories shop

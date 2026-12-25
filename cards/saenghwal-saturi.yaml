@@ -1,0 +1,110 @@
+id: saenghwal-saturi
+name:
+  ko: 생활 사투리
+  en: Dialects in Daily Life (Gag Concert)
+aliases:
+- 박준형의 생활사투리
+- 내 아를 낳아도
+kind: scene
+origin:
+  region: kr
+  source: KBS 개그콘서트 〈박준형의 생활사투리〉
+  year: 2002
+  who: 김시덕·박준형·이재훈·정종철
+  line: 내 아를 낳아도
+  look: 생활영어 방송처럼 진행하다 무표정한 김시덕이 클로즈업으로 경상도 사투리를 던지는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%83%9D%ED%99%9C%EC%82%AC%ED%88%AC%EB%A6%AC
+  src2: https://www.donga.com/news/article/all/20031229/8015649/1
+fetch:
+  query:
+  - 개그콘서트 생활사투리 내 아를 낳아도
+  - 박준형의 생활사투리
+  urls:
+  - url: https://www.youtube.com/watch?v=vAV-dFN95B8
+    start: '1:12.3'
+    end: '1:16.0'
+    note: 'KBS COMEDY: 크큭티비 — 박준형 진행 뒤 김시덕이 ''내 아를 낳아도''를 외치는 장면'
+  local: null
+meaning: 표준어 한 문장을 지역 사투리로 극과 극 바꿔 말하는 개그 코너
+explain: 2002년 10월부터 2004년 2월까지 방영한 KBS 〈개그콘서트〉 코너다. 라디오 생활영어를 흉내 내 박준형이 진행하고 이재훈·김시덕이 전라도·경상도 말로 옮겼다. '나는 당신을 사랑합니다'를
+  '내 아를 낳아도'로 옮긴 대사가 유명하다. 점잖은 말을 짧고 투박한 사투리로 바꿔 웃길 때 쓴다.
+meaning_en: A Gag Concert corner (2002–2004) parodying radio English lessons by translating polite Korean phrases
+  into blunt regional dialects, famous for 'Nae a-reul na-a-do'.
+emotion:
+- 반전
+- 직설
+- 웃김
+use_when:
+- 점잖게 돌려 한 말을 짧고 투박한 사투리 자막으로 바꿔 보여 줄 때
+- 같은 문장을 지역 친구들 말투로 장난스럽게 옮겨 볼 때
+- 사투리 억양을 살린 숏폼 상황극이나 커플 영상에 넣을 때
+- 회식·친구 모임에서 옛 개그콘서트 대사를 흉내 낼 때
+use_when_en:
+- Turning a polite, roundabout line into a blunt dialect caption
+- Playfully translating the same sentence into regional friend dialects
+- Adding dialect-humor timing to short skits or couple videos
+- Imitating classic Gag Concert catchphrases with friends
+avoid:
+- 특정 지역이나 지역민을 비하하는 맥락
+- 가까운 사이가 아닌 사람에게 '내 아를 낳아도' 대사를 던지는 상황
+avoid_en:
+- Contexts that mock or belittle specific regions or residents
+- Saying 'bear my child' to strangers or coworkers who aren't close
+swap:
+  keep:
+  - 생활영어 교실 진행 틀
+  - 무표정 직설 대사
+  change:
+  - 옮길 표준어 문장
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 질문 1초와 무표정 클로즈업 대사 2초를 붙이고, 마지막 관객 웃음소리로 끊는다.
+  example:
+    situation: 친구의 긴 인사말을 사투리 한마디로 옮길 때
+    text: '표준어: 식사는 하셨는지요 → 경상도: 밥 뭇나'
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 지상파 방송 장면이라 저작권은 KBS에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박준형
+  - 김시덕
+  - 이재훈
+  - 정종철
+  works:
+  - 개그콘서트
+  situations:
+  - 비교
+  - 고백
+  - 반전
+  - 추억
+  see:
+  - 정장
+  - 클로즈업
+  - 개그 무대
+  topic:
+  - 코미디
+  - 말투·대사
+  from:
+  - 개그콘서트
+  - 박준형의 생활사투리
+  find:
+  - 경상도 사투리 개그
+  - 전라도 사투리 개그
+  - 네이티브 스피커 개콘
+  - 내 아를 낳아도 원본

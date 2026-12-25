@@ -1,0 +1,113 @@
+id: dak-seoyeoljeongni
+name:
+  ko: 닭 서열정리
+  en: Rooster Hierarchy Meme (Xing Youye)
+aliases:
+- 수탉 서열정리
+- 서열정리
+- 계가
+kind: scene
+origin:
+  region: global
+  source: 성유야(星有野) 단편 애니메이션 (2020)
+  year: 2020
+  who: 계가(닭 수인 캐릭터)
+  line: null
+  look: 지하철에서 행패를 부리던 사자·개 수인 앞에 덩치 큰 수탉 수인이 나타나 제압하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%84%B1%EC%9C%A0%EC%95%BC
+  src2: https://kai-you.net/article/91184
+fetch:
+  query:
+  - 성유야 계가
+  - 닭 서열정리 밈 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=GVRpcagdanM
+    start: '0:46.5'
+    end: '0:53.0'
+    note: 지하철에서 덩치 큰 수탉 수인이 개 수인의 뒤에 나타나 제압하는 장면
+  local: null
+meaning: 마지막에 등장한 최강자가 판을 단번에 정리하는 구도
+explain: 중국 애니메이터 성유야(星有野)의 단편에서, 지하철에서 행패를 부리던 사자·개 수인을 닭 수인 '계가'가 나타나 제압하는 장면에서 나왔다. 한국 숏폼에서는 각종 서열을 매기는 영상에 쓰인다.
+  후보들 끝에 진짜 최강자를 내세울 때 쓴다.
+meaning_en: From Chinese animator Xing Youye's shorts, where a muscular rooster character beats lions and dogs—used
+  as a ranking meme where an unexpected ultimate boss ends the debate.
+emotion:
+- 반전
+- 압도
+- 웃김
+use_when:
+- 친구들과 야식 최강자를 고르다 아무도 못 이길 메뉴를 마지막에 꺼낼 때
+- 과제·업무 도구 비교 끝에 결국 제일 기본 기능으로 돌아올 때
+- 게임 캐릭터 티어표를 만들다 압도적 1티어 하나를 맨 뒤에 배치할 때
+- 집안 청소 도구 중 물티슈나 다이소 꿀템을 끝판왕으로 소개할 때
+use_when_en:
+- When you drop the undisputed late-night snack winner at the end of a debate
+- When a comparison of work tools ends with the simplest classic winning
+- 'When you rank game characters and save the broken #1 tier for last'
+- When you reveal a cheap household item as the ultimate cleaning champion
+avoid:
+- 특정 학교·직업·사람을 우열로 줄 세워 비하하는 비교
+- 원작자 표시 없이 애니메이션 영상을 통째로 재업로드하기
+avoid_en:
+- Ranking real people, schools, or jobs to demean them
+- Re-uploading the full animation clip without crediting the creator
+swap:
+  keep:
+  - 차례로 등장하다 마지막에 최강자가 제압하는 흐름
+  change:
+  - 캐릭터 위에 붙이는 비교 대상 이름
+edit:
+  layout: hero
+  sec: 6.5
+  audio: original
+  note: 수탉이 등장하는 순간에 최강자 이름을 크게 붙이고 강한 효과음을 넣으면 리듬이 산다.
+  example:
+    situation: 라면 순위를 매기다 마지막에 끝판왕을 내놓을 때
+    text: (사자·개) 다른 라면들 / (수탉) 신라면
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 해외 애니메이션 채널의 창작 영상이라 저작권은 원작자에게 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 성유야
+  - 계가
+  - 시가
+  - 구가
+  works:
+  - 성유야 애니메이션
+  situations:
+  - 서열
+  - 반전
+  - 순위
+  - 최강자
+  see:
+  - 수탉 캐릭터
+  - 빨간 선글라스
+  - 사자
+  - 도베르만
+  topic:
+  - 애니·만화
+  - 영어권 밈
+  - 유튜버·스트리머
+  - 비교·대결
+  from:
+  - 성유야
+  - 틱톡
+  - 유튜브
+  find:
+  - 닭이 사자 이기는 애니
+  - 동물 수인 서열정리
+  - 지하철 수탉 애니

@@ -1,0 +1,114 @@
+id: jjanggu-plan
+name:
+  ko: 계획대로 안되는 게 인생이다
+  en: Life doesn't go as planned
+aliases:
+- 계획대로 안되는 게 인생
+- 계획대로 안 되는 게 인생이다
+kind: line
+origin:
+  region: kr
+  source: 짱구는 못말려 극장판 '폭풍을 부르는 노래하는 엉덩이 폭탄' (2009, 더빙)
+  year: 2009
+  who: 신형만
+  line: 계획대로 안되는 게 인생이다!
+  look: null
+  verified: checked
+  src: https://www.wikitree.co.kr/articles/247129
+fetch:
+  query:
+  - 짱구 계획대로 안되는 게 인생이다
+  urls:
+  - url: https://www.youtube.com/watch?v=8UXEyyav_IY
+    start: '2:18.7'
+    end: '2:24.0'
+    note: '짱구아빠 명언 모음(375만 뷰) 중 신형만 대사 장면 (실제 대사: 계획대로 안 되는 게 인생이다, 똑똑히 기억해 둬)'
+  local: null
+meaning: 예상 어긋남 위로·체념
+explain: 〈짱구는 못말려〉 극장판(2009, 더빙)에서 신형만이 한 대사 '계획대로 안되는 게 인생이다!'. 일정이나 예상이 어긋났을 때 위로나 체념으로 쓴다.
+meaning_en: '''Life never goes as planned'' — comfort or resignation when things go off track.'
+emotion:
+- 체념
+- 웃음
+use_when:
+- 계획 틀어질 때
+- 여행 일정이 비행기 취소로 통째로 틀어졌을 때
+- 시간표를 완벽히 짰는데 수강신청에 실패했을 때
+- 소개팅 약속에 맞춰 준비했는데 비가 쏟아질 때
+use_when_en:
+- When plans fall apart
+- When a canceled flight wrecks your whole trip plan
+- When your perfect timetable fails at course registration
+- When rain pours down right as you're ready for a blind date
+avoid:
+- 애니 원본 장면을 길게 쓰기(저작권)
+- 진짜 큰 실패를 가볍게 체념으로 넘기기
+- 대사를 바꿔 원형을 잃기
+avoid_en:
+- Using the original anime scene for long (copyright)
+- Shrugging off a truly big failure too lightly
+- Changing the line so the original is lost
+swap:
+  keep:
+  - 대사
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 계획이 틀어진 컷에 대사 문구를 박에 맞춰. 소리 없음.
+  example:
+    situation: 공부 계획표와 현실
+    text: 계획대로 안되는 게 인생이다!
+    situation_en: Study plan vs. reality
+    text_en: Life never goes as planned!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 애니메이션 장면이라 저작권이 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 신형만(짱구 아빠)
+  works:
+  - '짱구는 못말려 극장판: 폭풍을 부르는 노래하는 엉덩이 폭탄(2009)'
+  situations:
+  - 계획 실패
+  - 체념
+  - 위로
+  - 인생
+  - 예상 밖
+  - 시험
+  - 여행
+  see:
+  - 짱구 아빠
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 가족
+  from:
+  - 짱구는 못말려
+  find:
+  - 계획대로 안 되는 게 인생
+  - 예상이 어긋날 때
+  - 체념하는 말
+  - 위로하는 말
+  - 인생 명언
+  - 계획이 틀어짐
+  - 극장판 대사
+variants:
+- text: 계획대로 안되는게 인생이라 언제나 보험을 들어야됨
+  note: 루리웹 유머 게시판 댓글. 일이 틀어진 이야기에 붙인 말
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/37137820
+  text_en: Life never goes as planned, so you always need insurance
+  note_en: Ruliweb comment on a story where things went wrong
+  best: true

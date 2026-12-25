@@ -1,0 +1,142 @@
+id: uno-draw-25
+name:
+  ko: 우노 25장 뽑기
+  en: UNO Draw 25 Cards
+aliases:
+- Draw 25
+- 우노 드로우 25
+- 차라리 25장 뽑기
+- UNO Draw 25
+kind: image
+origin:
+  region: global
+  source: Facebook 게시물 (보드게임 UNO 패러디)
+  year: 2020
+  who: UNO 카드 25장을 든 남자
+  line: call/text your recent ex or draw 25
+  look: 왼쪽엔 UNO 카드 1장(글자 칸, 아래 OR DRAW 25), 오른쪽엔 카드 한 무더기를 들고 씁쓸하게 웃는 남자 사진이 붙은 2칸 가로형 이미지.
+  verified: web
+  src: https://knowyourmeme.com/memes/draw-25
+  src2: https://imgflip.com/meme/UNO-Draw-25-Cards
+fetch:
+  query:
+  - UNO Draw 25 Cards meme template
+  - 우노 25장 뽑기 짤
+  urls:
+  - url: https://imgflip.com/meme/UNO-Draw-25-Cards
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/3lmzyx.jpg
+  page: https://imgflip.com/meme/UNO-Draw-25-Cards
+  file: cache/_templates/uno-draw-25.jpg
+  size:
+  - 500
+  - 494
+  blank: true
+  animated: false
+  boxes:
+  - name: 하기 싫은 행동
+    x: 0.15
+    y: 0.3
+    w: 0.29
+    h: 0.21
+    style: dark
+    align: center
+    valign: middle
+  - name: 대상(나)
+    x: 0.55
+    y: 0.36
+    w: 0.38
+    h: 0.17
+    style: outline
+    align: center
+    valign: middle
+  caption: null
+  note: OR draw 25가 적힌 표준 빈 틀. 와일드 카드는 1장.
+meaning: 하기 싫은 일 대신 벌칙 25장을 고르는 짤
+explain: 보드게임 우노를 패러디한 2칸 짤이다. 카드에 '이걸 하거나 25장 뽑기'라고 적혀 있고, 옆 사람은 카드를 한가득 들고 있다. 큰 손해를 봐도 그것만은 못 하겠다는 고집을 놀릴 때 쓴다.
+meaning_en: Taking a huge penalty to avoid one task
+emotion:
+- 고집
+- 체념
+- 황당
+- 유머
+use_when:
+- 친구에게 먼저 사과하느니 25장을 들겠다고 버틸 때
+- 설거지를 지금 하느니 그릇을 새로 사겠다고 할 때
+- 병원 예약 전화를 거느니 일주일 더 아프겠다고 할 때
+- 게임 설명서를 읽느니 열 번 죽는 쪽을 택할 때
+use_when_en:
+- When you'd take 25 cards over apologizing first
+- When you'd buy new plates rather than wash now
+- When you'd stay sick rather than phone the clinic
+- When you'd die ten times rather than read the manual
+avoid: []
+swap:
+  keep:
+  - 왼쪽 카드 'OR DRAW 25' 구조
+  - 오른쪽 카드 한 다발 들고 웃는 표정
+  change:
+  - 왼쪽 카드 상단 조건 문구
+  - 오른쪽 인물 위 대상 라벨
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 카드에 적힌 할 일을 먼저 읽게 한 뒤 카드 더미를 든 컷으로 툭 넘긴다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 실존 일반인 사진이라 얼굴을 바꾸거나 쓰지 않는 쪽이 안전해요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 새벽 3시에 정보 검색하는걸 멈추기 vs 카드 25장 뽑기
+  note: 디시 심리검사 갤러리 '인팁특집' 글 본문. INTP는 검색을 멈추느니 25장을 뽑는다는 짤을 우리말로 풀어 적음
+  src: https://gall.dcinside.com/mgallery/board/view/?id=pstest&no=294641
+  best: true
+  text_en: Stop searching for info at 3 a.m. vs draw 25 cards
+  note_en: DC Inside psych-test board post; INTP version in Korean
+- text: Admit your child made a valid point OR Draw 25 — Parents
+  note: 'Know Your Meme 예시 갤러리: 25장 잔뜩 든 사람 = 부모'
+  src: https://knowyourmeme.com/memes/draw-25
+  note_en: 'Know Your Meme gallery: person holding 25 cards = parents'
+- text: Stop doom scrolling and making yourself sad OR draw 25
+  note: 'Know Your Meme 예시 갤러리: 카드 든 사람 = Me(imgflip 제작)'
+  src: https://knowyourmeme.com/memes/draw-25
+  note_en: 'Know Your Meme gallery: card holder = Me (made on imgflip)'
+- text: Actually play backlog of games from sales OR draw 25 — Gamers
+  note: Know Your Meme 예시 갤러리
+  src: https://knowyourmeme.com/memes/draw-25
+  note_en: Know Your Meme example gallery
+labels:
+  see:
+  - 우노 카드
+  - 카드
+  topic:
+  - 게임
+  - 비교·대결
+  - 표정 짤
+  from:
+  - 우노
+  find:
+  - 카드 25장
+  - 차라리 벌칙
+  - 하기 싫은 행동
+  - 양자택일 짤
+  - 카드 한 무더기
+  - 큰 벌칙 선택
+  - 절대 안 해
+  - 우노 선택지

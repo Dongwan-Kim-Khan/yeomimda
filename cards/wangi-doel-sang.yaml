@@ -1,0 +1,110 @@
+id: wangi-doel-sang
+name:
+  ko: 내가 왕이 될 상인가
+  en: Do I have the face of a king? (The Face Reader)
+aliases:
+- 관상 이정재 내가 왕이 될 상인가
+- 수양대군 왕이 될 상
+- 이정재 관상 대사
+- 내가 왕이 될 상이냐
+kind: scene
+origin:
+  region: kr
+  source: 관상 (영화)
+  year: 2013
+  who: 수양대군(이정재 분)
+  line: 내가 왕이 될 상인가?
+  look: 등불이 켜진 밤, 붉은 옷에 칼을 곁에 둔 남자가 관상가에게 몸을 기울여 낮게 묻는 장면
+  verified: checked
+  src: https://www.newsen.com/news_view.php?uid=201902220827416710
+  src2: https://namu.wiki/w/%EA%B4%80%EC%83%81(%EC%98%81%ED%99%94)
+fetch:
+  query:
+  - 관상 내가 왕이 될 상인가 이정재
+  urls:
+  - url: https://www.youtube.com/watch?v=-aZC1ay8VS0
+    start: '3:58.5'
+    end: '4:00.6'
+    note: 쇼박스 — 수양대군이 관상가에게 '내가 왕이 될 상인가?'라고 묻는 장면
+  local: null
+meaning: 듣고 싶은 답을 압박하듯 던지는 질문
+explain: 영화 〈관상〉에서 수양대군(이정재)이 관상가 내경(송강호)에게 던진 질문. 대답에 따라 일이 크게 달라질 수 있어 긴장감이 큰 장면으로, 이정재의 유행어 가운데 하나로 꼽힌다. 상대에게
+  듣고 싶은 답을 압박하듯 물을 때 쓴다.
+meaning_en: A loaded question that pressures someone to give the answer you want.
+emotion:
+- 압박
+- 긴장
+- 웃김
+use_when:
+- 친구가 내 자소서를 내밀며 '이 정도면 붙을 상이지?' 하고 물을 때
+- 동생이 성적표를 보여 주며 '나 장학금 받을 상인가?' 하고 물을 때
+- 친구가 소개팅 사진을 내밀며 '나 인기 있을 상인가?' 하고 물을 때
+- 팀장이 발표 연습을 마치고 '이거 A+ 나올 상인가?' 하고 물을 때
+use_when_en:
+- When a friend hands you a cover letter and asks 'this will get me in, right?'
+- When your sibling shows a report card and asks 'do I look like a scholarship winner?'
+- When a friend shows a blind-date photo and asks 'will I be popular?'
+- When the team leader finishes a rehearsal and asks 'is this an A+?'
+avoid:
+- 실제 정치인·선거 이야기에 붙여 조롱하기
+- 광고·공모전에 영화 장면 그대로 쓰기
+avoid_en:
+- Using it to mock real politicians or elections
+- Using the movie clip as-is in ads or contests
+swap:
+  keep:
+  - 낮고 느린 압박하는 말투
+  change:
+  - 듣고 싶은 답
+edit:
+  layout: hero
+  sec: 2.0
+  audio: original
+  note: 2~3초, 원래 소리 그대로. 앞에 상대가 서류나 결과물을 내미는 컷을 붙이면 잘 읽힌다.
+  example:
+    situation: 동생이 성적표를 내밀며 '나 장학금 받을 상인가?' 하고 물을 때
+    text: 내가 왕이 될 상인가
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 이정재
+  - 송강호
+  works:
+  - 관상
+  situations:
+  - 압박
+  - 확인
+  - 기대
+  - 질문
+  see:
+  - 사극
+  - 붉은 옷
+  - 등불
+  - 밤
+  - 칼
+  topic:
+  - 영화
+  - 표정 짤
+  - 말투·대사
+  from:
+  - 관상
+  find:
+  - 이정재 사극 대사
+  - 수양대군 짤
+  - 붉은 곤룡포 남자 묻는 장면
+  - 내가 왕이 될 상
+  - 압박하며 묻는 밈

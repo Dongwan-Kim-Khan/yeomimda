@@ -1,0 +1,122 @@
+id: gajang-wanbyeokhan-gyehoek-mugyehoek
+name:
+  ko: 가장 완벽한 계획은 무계획이야
+  en: The most perfect plan is no plan
+aliases:
+- 무계획이야
+- 계획을 하면 계획대로 되지 않는 게 인생
+- 기택 명대사
+kind: line
+origin:
+  region: kr
+  source: 영화 기생충 (2019)
+  year: 2019
+  who: 기택 (송강호 분)
+  line: 가장 완벽한 계획이 뭔지 알아? 무계획이야. 계획을 하면 모든 계획이 다 계획대로 되지 않는 게 인생이거든.
+  look: 아들 기우가 '아버지 그 계획이 뭐예요?' 묻자 기택이 답하는 장면. 자막 문구로 쓴다.
+  verified: checked
+  src: https://www.dispatch.co.kr/2024477
+  src2: https://www.insight.co.kr/news/231150
+fetch:
+  query:
+  - 가장 완벽한 계획은 무계획 기생충
+  - 기택 무계획 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=yqs_DiMuKgc
+    start: '0:27.0'
+    end: '0:34.0'
+    note: 기생충 체육관 장면에서 기택(송강호)이 누워 기우에게 미소 지으며 '무계획이야' 대사를 하는 구간 (자막 없음, 0:39부터 눈을 팔로 가림)
+  local: null
+meaning: 계획이 없으면 틀어질 일도 없다는 자조
+explain: 영화 '기생충'에서 계획이 뭐냐고 묻는 아들에게 아버지 기택이 답한 대사다. 계획은 어차피 어긋나니 아예 안 세우면 실패할 수 없다는 체념이 담겼다. 세운 계획이 다 무너졌거나 대놓고
+  되는 대로 가기로 할 때 쓴다.
+meaning_en: '''The best plan is no plan'': resigned self-mockery.'
+emotion:
+- 체념
+- 자조
+- 달관
+use_when:
+- 분 단위 여행 일정이 첫날 비행기 지연으로 무너졌을 때
+- 방학 계획표를 만들고 개강 전날 처음 다시 볼 때
+- 친구가 오늘 어디 갈 거냐는데 그냥 버스부터 탈 때
+- 다이어트 식단을 짠 날 저녁에 회식이 잡혔을 때
+use_when_en:
+- When a delayed flight wrecks your minute-by-minute trip
+- When you reopen the vacation plan the night before term
+- When asked where to go, you just hop on a bus
+- When a work dinner lands on diet day one
+avoid:
+- 영화 속 결말 상황과 엮어 가볍게 소비
+avoid_en:
+- Linking it to the film's ending and treating that lightly
+swap:
+  keep:
+  - '''가장 완벽한 계획이 뭔지 알아? 무계획이야'' 문답 구조'
+  change:
+  - 계획 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 빽빽한 계획표를 먼저 보여 준 뒤 어두운 화면에 '무계획이야'만 천천히 띄운다.
+  example:
+    situation: 방학 계획 세운 나
+    text: 가장 완벽한 계획이 뭔지 알아? 무계획이야
+    situation_en: Me making vacation plans
+    text_en: the perfect plan? No plan
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면과 음성은 저작권이 있고, 문구는 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 송강호
+  - 최우식
+  - 기택
+  - 기우
+  works:
+  - 기생충
+  situations:
+  - 계획 실패
+  - 체념
+  - 연말
+  - 자조
+  - 여행 계획
+  see:
+  - 아버지
+  - 아들
+  - 체육관
+  - 남자
+  topic:
+  - 영화
+  - 말투·대사
+  - 가족
+  from:
+  - 기생충
+  find:
+  - 계획 없는 게 최고
+  - 계획대로 안 됨
+  - 자조하는 대사
+  - 체념하는 아버지
+  - 무계획 여행
+  - 한국 영화 명대사
+  - 어차피 틀어짐
+  - 계획 세워도 소용없음
+variants:
+- text: 무계획이 가장 완벽한 계획
+  note: '디시 갤러리 글 제목: 앞뒤를 뒤집어 쓴 형태'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=sameway&no=6126
+  best: true
+  text_en: No plan is the most perfect plan
+  note_en: 'DC gallery post title: the line flipped around'

@@ -1,0 +1,140 @@
+id: sosikjwa
+name:
+  ko: 소식좌
+  en: Sosikjwa
+aliases:
+- 대식좌(반대말)
+- 소식가
+kind: line
+origin:
+  region: kr
+  source: 인터넷 유행어 (나 혼자 산다 안소희 편에서 확산)
+  year: 2022
+  who: null
+  line: 소식에 좌(높임말)를 붙인 단어
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EC%86%8C%EC%8B%9D%EC%A2%8C
+fetch:
+  query:
+  - 소식좌 뜻
+  - 소식좌 안소희
+  urls: []
+  local: null
+meaning: 평소 적게 먹는 사람. 먹는 양이 적다는 뜻
+explain: '''소식''에 높임의 뜻인 ''좌''를 붙인 말로, 평소 적게 먹는 사람을 가리킨다. 2022년 〈나 혼자 산다〉를 통해 퍼졌고 반대말은 대식좌다.'
+meaning_en: Someone who usually eats very little.
+emotion:
+- 귀여움
+- 놀람
+use_when:
+- 적게 먹는 장면 자막
+- '''소식좌'' 자막 대비 대식가 컷'
+- 친구가 반 공기만 먹고 배부르다고 할 때
+- 뷔페에서 한 접시만 먹고 앉아 있는 사람을 볼 때
+- 먹방 영상 옆에서 샐러드만 깨작거릴 때
+use_when_en:
+- Captions for eating tiny portions
+- A small eater captioned next to a big eater
+- When a friend says they're full after half a bowl
+- When someone at the buffet stops after one plate
+- When you pick at a salad next to a mukbang video
+avoid:
+- 실제 섭식장애를 놀리는 쪽으로 쓰기
+- 양이 적게 보이지 않는 컷에 쓰기
+- 낱말을 풀어쓰기
+avoid_en:
+- Using it to make fun of real eating disorders
+- A shot where the portion doesn't look small
+- Spelling the word out in full
+swap:
+  keep:
+  - 단어
+  change:
+  - 인물
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 적게 먹는 컷에 얹고 대식가 컷을 다음 박에 대비로 붙인다. 무음.
+  example:
+    situation: 라면 반 개 먹는 룸메
+    text: 소식좌
+    situation_en: A roommate who eats half a pack of ramyeon
+    text_en: 소식좌 (light eater)
+tts:
+  ok: true
+  read: '**소식좌**~'
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 안소희
+  - 박소현
+  - 산다라박
+  - 김숙
+  - 코드 쿤스트
+  works:
+  - 나 혼자 산다
+  - 밥 맛 없는 언니들(흥마늘 스튜디오)
+  - 놀면 뭐하니?
+  situations:
+  - 적게 먹음
+  - 다이어트
+  - 먹방
+  - 입 짧음
+  - 식사량
+  - 아이돌
+  - 연예인 식습관
+  - 배부름
+  see:
+  - 음식
+  - 밥
+  topic:
+  - 음식
+  - 줄임말·신조어
+  - 건강·운동
+  from:
+  - 나 혼자 산다
+  find:
+  - 조금만 먹는 사람
+  - 밥 적게 먹는 사람
+  - 양 적은 사람
+  - 금방 배부름
+  - 먹는 양 적음
+  - 입 짧은 사람
+  - 대식좌 반대
+variants:
+- text: 44kg 소식좌의 하루식단
+  note: 자기 식단 브이로그 제목
+  src: https://www.youtube.com/watch?v=_RKC6czeUIo
+  best: true
+  text_en: A day of meals for a 44 kg 소식좌 (very light eater)
+  note_en: title of a personal diet vlog
+- text: 대식좌
+  note: 반대말로 쓰이는 말
+  src: https://namu.wiki/w/%EC%86%8C%EC%8B%9D%EC%A2%8C
+  use: false
+- text: 소식 4남매 / 소식좌 남매
+  note: 놀면 뭐하니? 등에서 소식하는 출연자들을 묶어 부른 말
+  src: https://namu.wiki/w/%EC%86%8C%EC%8B%9D%EC%A2%8C
+  use: false
+- text: '[현실적 소식좌의 하루 6] 아아, 참치김밥, 치즈오븐스파게티'
+  note: 일상 식사 브이로그 시리즈 제목
+  src: https://www.youtube.com/watch?v=-jfGmlccGLk
+  text_en: '[A realistic 소식좌 (light eater)''s day 6] iced Americano, tuna gimbap, baked cheese spaghetti'
+  note_en: Title in a daily-meals vlog series
+- text: 소식을 넘어 시식좌라는 여돌의 실제 식사량
+  note: '''시식좌''로 비튼 쇼츠 제목'
+  src: https://www.youtube.com/watch?v=TdEp42YmEoo
+  text_en: 'Beyond 소식 (light eating), a 시식좌 (sample-size eater): a girl idol''s real portions'
+  note_en: Shorts title twisting it into '시식좌'

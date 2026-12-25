@@ -1,0 +1,131 @@
+id: you-shall-not-pass
+name:
+  ko: 너는 지나갈 수 없다 (You shall not pass)
+  en: You shall not pass!
+aliases:
+- 넌 지나갈 수 없다
+- You Shall Not Pass
+- 간달프 발로그
+kind: scene
+origin:
+  region: global
+  source: '영화 반지의 제왕: 반지 원정대 (2001)'
+  year: 2001
+  who: 간달프
+  line: 'YOU SHALL NOT PASS! (자막: 넌 지나갈 수 없다!)'
+  look: 모리아의 다리 위에서 간달프가 지팡이를 짚고 발로그를 막아서는 장면. 이미지 매크로·움짤로 '못 지나감' 상황에 붙인다.
+  verified: checked
+  src: https://namu.wiki/w/%EA%B0%84%EB%8B%AC%ED%94%84
+  src2: https://knowyourmeme.com/memes/you-shall-not-pass
+fetch:
+  query:
+  - You shall not pass 간달프
+  - 너는 지나갈 수 없다 간달프 모리아
+  urls:
+  - url: https://www.youtube.com/watch?v=GwmJ76VjXaE
+    start: '0:02.0'
+    end: '0:06.5'
+    note: The Lord of the Rings(공식) — 모리아 다리 위 간달프가 검과 지팡이를 양손에 들고 외치는 장면(0:02 정면 구도, 0:04 외치는 클로즈업, 0:06 지팡이 내리치기).
+      공식 채널.
+  local: null
+meaning: 더는 못 넘어온다고 단호하게 막아서는 말
+explain: '영화 《반지의 제왕: 반지 원정대》에서 간달프가 모리아의 다리에서 발로그를 막으며 외치는 대사다. 지팡이를 짚고 선 장면이 짤로 퍼졌다. 달갑지 않은 사람이나 유혹이 다가오는 것을 온몸으로
+  막을 때 쓴다.'
+meaning_en: Gandalf's line for firmly blocking something from getting through.
+emotion:
+- 단호함
+- 결의
+- 웃김
+use_when:
+- 동생이 내 방 문턱을 넘으려 할 때
+- 강아지가 문 앞에 드러누워 출근을 막을 때
+- 야식 배달 앱을 켜려는 손을 친구가 붙잡을 때
+- 퇴근 오 분 전에 새 일을 들고 오는 사람을 막고 싶을 때
+use_when_en:
+- When your sibling tries to cross into your room
+- When the dog lies at the door to stop you leaving
+- When a friend grabs your hand before you open the delivery app
+- When you want to block new work arriving five minutes before leaving
+avoid:
+- 원본 장면 그대로 업로드(Content ID)
+avoid_en:
+- Uploading the original scene as is (Content ID)
+swap:
+  keep:
+  - 간달프가 다리 위에서 지팡이를 내리치는 구도와 'YOU SHALL NOT PASS'
+  change:
+  - 막아서는 대상(발로그 자리)
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 다가오는 것을 먼저 보여 주고 막아서는 컷으로 바꾼 뒤, 대사 끝에 맞춰 화면을 한 번 울린다.
+  example:
+    situation: 새벽 2시 치킨 앱 알림 vs 나
+    text: YOU SHALL NOT PASS
+    situation_en: 2 a.m. chicken app alert vs me
+    text_en: YOU SHALL NOT PASS
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면과 음성의 저작권은 워너에 있어요. 대사 자막이나 직접 그린 그림은 안전하고, 한국어 더빙판은 번역이 달라요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 간달프
+  - 이안 매켈런
+  works:
+  - 반지의 제왕
+  situations:
+  - 막기
+  - 저지
+  - 마감
+  - 유혹
+  - 결제
+  see:
+  - 마법사
+  - 지팡이
+  - 다리
+  - 괴물
+  topic:
+  - 영화
+  - 말투·대사
+  - 영어권 밈
+  from:
+  - 반지의 제왕
+  find:
+  - 지나갈 수 없다
+  - 간달프 장면
+  - 막아서는 선언
+  - 지팡이 짚고 막음
+  - 다리 위 마법사
+  - 넘어오지 마
+  - 못 지나감
+  - 단호한 거절
+variants:
+- text: 넌 못 지나간다! 리트리버 다리 수호자 등장!🐶🧙‍♂️
+  note: '유튜브 쇼츠 제목: 길을 막고 선 리트리버를 간달프에 빗댐'
+  src: https://www.youtube.com/watch?v=aBK58H7Qtek
+  best: true
+  text_en: You shall not pass! The retriever bridge guardian appears!🐶🧙‍♂️
+  note_en: Shorts title; a retriever blocking the way as Gandalf
+- text: 'System: 간달프(마법사)님이 전장에서 탈주하셨습니다'
+  note: 개드립 게시판 댓글(2019-08-21)에 올라온 게임식 패러디
+  src: https://www.dogdrip.net/222125778
+  text_en: 'System: Gandalf (Wizard) has deserted the battlefield'
+  note_en: Game-style parody in a Gaedrip comment (2019-08-21)
+- text: If you don't revise properly...You Shall Not Pass!
+  note: '유튜브 영상 제목: 시험 공부 안 하면 통과 못 한다는 말장난(pass=합격)'
+  src: https://www.youtube.com/watch?v=YZf0Q-v3u-k
+  note_en: 'YouTube title: no study, no pass — a pun on ''pass'''

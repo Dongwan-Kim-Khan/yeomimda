@@ -1,0 +1,124 @@
+id: hallae-mallae
+name:
+  ko: 할래 말래 애매하긴 해
+  en: Do it or not? Kinda borderline
+aliases:
+- 할래말래
+- 애매하긴 해
+- 쨀래말래
+- 숏박스 이진
+kind: scene
+origin:
+  region: kr
+  source: 유튜브 〈숏박스〉 시리즈 '이진' (편의점 편 등)
+  year: 2024
+  who: 김원훈, 조진세
+  line: 할래 말래 할래 말래? 애매하긴 해
+  look: 패딩 입은 고등학생 둘이 편의점 앞에서 심각하게 고민하며 말 주고받는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%88%8F%EB%B0%95%EC%8A%A4
+  src2: https://maily.so/trendaword/posts/l1zqp46jr5x
+fetch:
+  query:
+  - 숏박스 이진 편의점 애매하긴 해
+  - 할래말래 애매하긴 해
+  urls:
+  - url: https://www.youtube.com/watch?v=MtiHSv1iwXs
+    start: '3:43.2'
+    end: '3:45.6'
+    note: 편의점 앞에서 고등학생 둘이 '애매하긴 해'를 주고받는 장면
+  local: null
+meaning: 일탈이나 선택을 앞두고 망설이며 허세 떠는 말투
+explain: 유튜브 채널 〈숏박스〉의 '이진' 시리즈에서 김원훈과 조진세가 고등학생 역으로 주고받는 말투다. '할래 말래'처럼 일탈을 고민하며 허세를 부리다 '애매하긴 해'라고 물러선다. 할지 말지
+  망설이다 결국 안 하게 될 때 쓴다.
+meaning_en: Hesitating over a bold move or small decision with mock bravado, echoing the Shortbox comedy sketch
+  series 'Ijin'.
+emotion:
+- 고민
+- 망설임
+- 허세
+use_when:
+- 밤늦게 야식 시킬까 말까 장바구니만 한참 열어 둘 때
+- 직장에서 사직서 쓸까 말까 하면서 다음 날 정상 출근할 때
+- 시험 전날 벼락치기할지 그냥 잘지 친구와 떠들 때
+- 장바구니에 담은 비싼 옷을 살지 말지 사흘째 고민할 때
+- 게임 랭크 돌리기 전에 한 판 더 할지 말지 눈치 볼 때
+use_when_en:
+- When staring at a late-night delivery cart wondering whether to order
+- When joking about quitting your job and showing up on time the next day
+- When debating with a friend whether to cram or sleep the night before an exam
+- When agonizing for three days over clothes sitting in your cart
+- When hesitating to queue for one more ranked game
+avoid:
+- 안전·법규 위반처럼 실제로 심각한 일탈을 부추기는 문맥
+- 유튜브 원본 클립을 허락 없이 길게 재업로드하는 일
+avoid_en:
+- Contexts encouraging genuinely dangerous or illegal acts
+- Reuploading long clips from the original YouTube video without permission
+swap:
+  keep:
+  - 반복하는 '○○래 말래?' 리듬
+  - 뒤에 붙는 '애매하긴 해' 체념 톤
+  change:
+  - 고민하는 행동(살래·낼래·갈래·먹을래)
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 3초쯤 클립으로 '애매하긴 해' 박자를 그대로 살리고, 자막에 고민 중인 선택지를 같이 적으면 잘 전달된다.
+  example:
+    situation: 시험 전날 밤늦게 족보 볼까 말까 할 때
+    text: 밤샘 할래말래 할래말래? 내일 1교시라 애매하긴 해
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 유튜브 원본 영상과 출연자 얼굴이라 그대로 잘라 쓸 때는 채널 정책과 초상권을 조심해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김원훈
+  - 조진세
+  works:
+  - 숏박스
+  - 이진
+  situations:
+  - 결정 장애
+  - 야식 고민
+  - 쇼핑 고민
+  - 출근·퇴사
+  see:
+  - 패딩 입은 남자 둘
+  - 편의점 앞
+  - 고등학생
+  topic:
+  - 유튜버·스트리머
+  - 코미디
+  - 말투·대사
+  from:
+  - 숏박스
+  find:
+  - 숏박스 김원훈 조진세 애매하긴 해
+  - 야자 쨀래말래
+  - 고등학생 둘 망설이는 짤
+  - 사러 갈래말래
+variants:
+- text: 투표 할래말래할래말래 안 하기 애매하긴 해.
+  note: '트렌드어워드 #405에 실린 활용 예문'
+  src: https://maily.so/trendaword/posts/l1zqp46jr5x
+  text_en: Vote or not, do it or not? Kinda hard not to.
+  note_en: 'Example quoted in Trend A Word #405.'
+- text: 트워드 구독 할래말래할래말래 솔직히 재밌긴 해.
+  note: '트렌드어워드 #405 제목·용례'
+  src: https://maily.so/trendaword/posts/l1zqp46jr5x
+  text_en: Subscribe or not? Honestly, it's pretty fun.
+  note_en: 'Title and example from Trend A Word #405.'

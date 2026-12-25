@@ -1,0 +1,144 @@
+id: three-headed-dragon
+name:
+  ko: 세 머리 용 (기드라)
+  en: Three-Headed Dragon
+aliases:
+- King Ghidorah in a Nutshell
+- 세 머리 드래곤
+- 멍청한 오른쪽 용
+- 기도라 밈
+kind: image
+origin:
+  region: global
+  source: DeviantArt 팬아트 'King Ghidorah in a Nutshell' (Michael J. Larson)
+  year: 2019
+  who: 킹 기도라 패러디 3머리 용
+  line: null
+  look: 왼쪽·가운데 용 머리는 진지하고 위협적인데 오른쪽 머리만 해맑게 혀를 내밀고 멍청해 보이는 그림.
+  verified: web
+  src: https://knowyourmeme.com/memes/three-headed-dragon
+  src2: https://imgflip.com/meme/187102311/Three-headed-Dragon
+fetch:
+  query:
+  - Three-headed Dragon meme template
+  - 세 머리 용 짤
+  urls:
+  - url: https://imgflip.com/meme/187102311/Three-headed-Dragon
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/33e92f.jpg
+  page: https://imgflip.com/meme/187102311/Three-headed-Dragon
+  file: cache/_templates/three-headed-dragon.jpg
+  size:
+  - 680
+  - 544
+  blank: true
+  animated: false
+  boxes:
+  - name: 정상·우수한 쪽 1
+    x: 0.02
+    y: 0.64
+    w: 0.3
+    h: 0.28
+    style: outline
+    align: center
+    valign: middle
+  - name: 정상·우수한 쪽 2
+    x: 0.35
+    y: 0.64
+    w: 0.3
+    h: 0.28
+    style: outline
+    align: center
+    valign: middle
+  - name: 허술한 하나
+    x: 0.68
+    y: 0.64
+    w: 0.3
+    h: 0.28
+    style: outline
+    align: center
+    valign: middle
+  caption: null
+  note: 글자 없는 원본 빈 틀. 얼굴을 가리지 않게 각 목 아래쪽에 3칸 배치.
+meaning: 셋 중 하나만 유독 멍청해 보이는 비교 짤
+explain: 영화 괴수 킹 기드라를 패러디한 팬아트에서 왔다. 두 머리는 사납게 노려보는데 한 머리만 혀를 내밀고 해맑게 있다. 나란한 셋 가운데 둘은 멀쩡하고 하나만 수준이 다를 때 쓴다.
+meaning_en: Two heads look serious, one looks clueless
+emotion:
+- 황당
+- 웃김
+- 비교
+- 공감
+use_when:
+- 자취생 셋 중 둘은 요리하고 한 명은 컵라면 물을 태울 때
+- 단체 사진에서 둘은 멋지게 섰는데 한 명만 입 벌리고 있을 때
+- 새로 산 앱 세 개 중 하나만 자꾸 튕길 때
+- 삼 남매 중 둘은 취직 얘기하는데 막내는 곤충 얘기할 때
+use_when_en:
+- When two roommates cook and the third burns noodle water
+- When two pose nicely and one has their mouth open
+- When one of three new apps keeps crashing
+- When two siblings talk jobs and the youngest talks bugs
+avoid: []
+swap:
+  keep:
+  - 진지한 두 머리와 해맑은 오른쪽 머리의 대비
+  change:
+  - 왼쪽·가운데·오른쪽 용 머리 위 라벨 3개
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 머리마다 이름표를 하나씩 붙이고, 마지막에 멍한 머리를 크게 당겨 보여 준다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 팬아트 일러스트에 저작권이 있고, 영화 캐릭터를 패러디한 그림이에요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: Microsoft Store / Steam / Epic Store
+  note: 'Know Your Meme 예시 갤러리: 멀쩡한 두 머리 + 멍한 한 머리에 게임 스토어 셋을 붙인 짤'
+  src: https://knowyourmeme.com/memes/three-headed-dragon
+  best: true
+  note_en: 'Know Your Meme gallery: 2 fine heads + 1 derpy, as three game stores'
+- text: Kids born in 90s / Kids born from 2000 to 2003 / Kids born from 2004 and present
+  note: 'Know Your Meme 예시 갤러리: 세대 비교(마지막이 멍한 머리)'
+  src: https://knowyourmeme.com/memes/three-headed-dragon
+  note_en: 'Know Your Meme gallery: generation comparison (last is the derpy head)'
+- text: SIT-UPS / PULL-UPS / ME WHO THINKS ICE CREAM WHEN I HEAR PUSH-UP
+  note: imgflip 인기 짤 글자
+  src: https://imgflip.com/meme/187102311/Three-headed-Dragon
+  note_en: imgflip top meme text
+labels:
+  see:
+  - 용
+  - 머리 셋
+  - 혀
+  topic:
+  - 캐릭터
+  - 비교·대결
+  - 영화
+  from:
+  - 고질라
+  find:
+  - 머리 셋 달린 용
+  - 한 명만 이상
+  - 셋 중 하나 멍청
+  - 오른쪽 용 바보
+  - 혀 내민 용
+  - 두 명은 멀쩡
+  - 용 머리 비교
+  - 나사 빠진 하나

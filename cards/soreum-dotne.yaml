@@ -1,0 +1,111 @@
+id: soreum-dotne
+name:
+  ko: 소름 돋네
+  en: Gives Me Goosebumps (Dotne)
+aliases:
+- 돋네
+- 레알돋네
+- 소름이 돋네
+kind: line
+origin:
+  region: kr
+  source: KBS 〈해피선데이 - 1박 2일〉 (MC몽 발언) · 디시인사이드
+  year: null
+  who: MC몽
+  line: 리얼이야, 소름 돋았어
+  look: (장면 없음)
+  verified: web
+  src: https://namu.wiki/w/%EB%8F%8B%EB%84%A4
+  src2: https://librewiki.net/wiki/%EB%8F%8B%EB%84%A4
+fetch:
+  query:
+  - 소름 돋네 유래
+  - 돋네 레알돋네
+  urls: []
+  local: null
+meaning: 과장된 감탄에서 나온 '○○돋네' 계열 유행어
+explain: KBS 〈1박 2일〉에서 MC몽이 프로그램의 실제감을 강조하며 외친 '이건 진짜 리얼이야. 나 소름 돋았어!'가 디시인사이드로 퍼져 만든 말이다. '레알돋네'를 거쳐 명사 뒤에 붙이는
+  '~돋네'로 굳었다. 지금은 놀라움이나 어이없음을 옛날 인터넷 감성으로 가볍게 비꼬며 말할 때 쓴다.
+meaning_en: An early-2010s Korean internet slang suffix (-dotne) born from an exaggerated 'this is real, I have
+  goosebumps' remark on 2 Days & 1 Night.
+emotion:
+- 놀람
+- 비꼼
+- 추억
+use_when:
+- 우연이 겹쳐서 앞뒤가 기가 막히게 맞아떨어졌을 때
+- 예상 못 한 반전이나 소름 끼치는 전개를 봤을 때
+- 친구의 썰이 지나치게 과장됐다고 놀릴 때
+- 2010년대 초 인터넷 감성을 일부러 살리고 싶을 때
+use_when_en:
+- When two coincidences line up uncannily well
+- When witnessing an unexpected plot twist
+- When teasing a friend for telling an overly dramatic story
+- When leaning into early-2010s Korean internet nostalgia
+avoid:
+- 실제 범죄 피해나 사고 소식에 가벼운 유행어를 붙이는 일
+- 진지한 직장 보고서나 공식 발표문
+avoid_en:
+- Using casual slang on real crime or accident news
+- Formal workplace reports or public announcements
+swap:
+  keep:
+  - 문장 끝의 '돋네' 어미
+  change:
+  - 앞에 붙이는 명사·형용사(소름·레알·귀염 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 자막으로 짧게 톡 치거나 효과음 뒤에 붙이면 옛날 예능 맛이 산다.
+  example:
+    situation: 친구가 찍은 객관식 3문제가 전부 정답일 때
+    text: 와 레알 소름 돋네
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 커뮤니티에서 퍼진 말투라 저작권 부담 없이 쓸 수 있어요.
+  person_issue: true
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - MC몽
+  works:
+  - 1박 2일
+  situations:
+  - 놀람
+  - 우연
+  - 비꼼
+  - 추억
+  see:
+  - 자막
+  - 댓글 창
+  topic:
+  - 예능
+  - 말투·대사
+  - 줄임말·신조어
+  - 인터넷 문화
+  from:
+  - 1박 2일
+  - 디시인사이드
+  find:
+  - 레알돋네 유래
+  - MC몽 리얼 소름
+  - 귀염돋네 어원
+  - 2010년대 인터넷 말투
+variants:
+- text: 귀염돋네
+  note: 온라인에서 긍정적인 감정으로 바꿔 쓴 표현
+  src: https://librewiki.net/wiki/%EB%8F%8B%EB%84%A4
+  text_en: Gwiyeom-dotne (gives me cuteness)
+  note_en: A positive variation used online for cute things

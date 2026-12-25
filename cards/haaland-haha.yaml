@@ -1,0 +1,127 @@
+id: haaland-haha
+name:
+  ko: Haaland Ha Ha Ha
+  en: null
+aliases:
+- Haaland (Ha Ha Ha)
+- HaHaHaHaaland
+- 하란드 응원가
+- 홀란 응원가
+kind: sound
+origin:
+  region: global
+  source: CTID 'Haaland (Ha Ha Ha)', 월드컵 홀란 활약과 함께 급상승한 응원가
+  note: 옛 팝송 'Moskau'를 닮은 가락이라 경기 영상은 물론 걸음걸이를 흉내 내는 영상에도 깔린다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/135
+fetch:
+  query:
+  - Haaland Ha Ha Ha
+  urls:
+  - url: https://www.youtube.com/watch?v=cixr-7fMWwU
+    start: '0:07.3'
+    end: '0:14.2'
+    note: Xploded Music(공식) — CTID 곡의 레이블 채널(Xploded Music) 'CTID - Haaland Song (Ha Ha Ha) [Man City chant | English
+      Version]'.
+  - url: https://www.youtube.com/watch?v=MA6Sa_l88Do
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 홀란 이름을 거듭 부르는 응원가를 등장 장면에 붙이는 밈
+explain: CTID의 곡 'Haaland (Ha Ha Ha)'가 2026년 월드컵에서 홀란이 활약하며 떴다. 옛 노래 'Moskau'를 떠올리게 하는 가락에 이름을 되풀이한다. 골 장면은 물론이고
+  누군가 당당하게 나타나거나 큰 것을 터뜨릴 때 쓴다.
+meaning_en: A catchy chant repeating Haaland's name, added to goals, wins and entrances — a top 2026 World Cup meme.
+emotion:
+- 응원
+- 축구
+use_when:
+- 팀 에이스가 마지막 순간에 결정타를 날릴 때
+- 과 대표가 박수를 받으며 강당에 들어설 때
+- 조별과제를 살려 줄 선배가 나타날 때
+- 사람 얼굴만 한 햄버거가 식탁에 올라올 때
+use_when_en:
+- When the team ace delivers the winning blow
+- When the class rep walks into the hall to applause
+- When the senior who will save your group project appears
+- When a burger bigger than your face hits the table
+avoid:
+- 음원·월드컵 영상 저작권을 확인하지 않고 공모전 등에 내기
+- 선수를 조롱하는 연출
+- 골·등장 장면이 아닌 곳에 후렴 붙이기
+avoid_en:
+- Contest entries or ads (copyright)
+- Mocking the player
+- Adding the chant to scenes that aren't goals or entrances
+swap:
+  keep: []
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 주인공이 문을 여는 컷에서 후렴을 시작해 이름이 반복될 때마다 한 걸음씩 걸어오게 자른다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-7
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 엘링 홀란
+  - CTID
+  works:
+  - 2026 월드컵
+  - Haaland (Ha Ha Ha)(CTID)
+  situations:
+  - 골
+  - 승리
+  - 압도적인 등장
+  - 큰 물건 공개
+  - 월드컵
+  - 응원가
+  - 에이스 소개
+  see:
+  - 축구선수
+  - 경기장
+  - 골
+  topic:
+  - 축구
+  - 노래
+  - 스포츠
+  from:
+  - 월드컵
+  find:
+  - 하란드 응원가
+  - 골 넣을 때 노래
+  - 이름 반복하는 노래
+  - 월드컵 축구 노래
+  - 중독성 있는 응원가
+  - 승리했을 때 BGM
+  - 골 세리머니 음악
+  - 하하하 노래
+variants:
+- text: 홀란 응원가 중독성 오지네
+  note: 디시 맨체스터 시티 갤러리 글 제목. 응원가 영상을 올리며 중독성 있다고 한 글
+  src: https://gall.dcinside.com/mgallery/board/view/?id=manchestercity&no=1135710
+  best: true
+  text_en: The Haaland chant is crazy addictive
+  note_en: DC Man City gallery post title
+- text: 조디산 응원가 홀란 응원가 쓰면 안됨?
+  note: 디시 SSG 랜더스 갤러리 글 제목. 야구 선수 응원가로 갖다 쓰자는 말
+  src: https://gall.dcinside.com/board/view/?id=skwyverns_new1&no=3060891
+  text_en: Can't 조디산's cheer song just be the Haaland chant?
+  note_en: DC SSG Landers gallery title; for a baseball player

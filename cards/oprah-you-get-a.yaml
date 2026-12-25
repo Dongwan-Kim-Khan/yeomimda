@@ -1,0 +1,135 @@
+id: oprah-you-get-a
+name:
+  ko: 너도 하나, 나도 하나 (오프라 윈프리)
+  en: Oprah's 'You Get a Car'
+aliases:
+- Oprah You Get A
+- 오프라 다 줘
+- 유 겟 어 카
+kind: image
+origin:
+  region: global
+  source: The Oprah Winfrey Show 방청객 자동차 증정 방송 (2004, 2008 밈화)
+  year: 2008
+  who: Oprah Winfrey
+  line: You get a car! You get a car!
+  look: 무대 위에서 두 팔을 벌려 열광적으로 방청객을 가리키는 오프라 캡처, 위/아래 자막 자리.
+  verified: web
+  src: https://knowyourmeme.com/memes/oprahs-you-get-a-car
+  src2: https://imgflip.com/meme/Oprah-You-Get-A
+fetch:
+  query:
+  - Oprah You Get A meme template
+  - 오프라 너도 하나 짤
+  urls:
+  - url: https://imgflip.com/meme/Oprah-You-Get-A
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/gtj5t.jpg
+  page: https://imgflip.com/meme/Oprah-You-Get-A
+  file: cache/_templates/oprah-you-get-a.jpg
+  size:
+  - 620
+  - 464
+  blank: true
+  animated: false
+  boxes:
+  - name: 너도 X!
+    x: 0.04
+    y: 0.02
+    w: 0.92
+    h: 0.22
+    style: outline
+    align: center
+    valign: top
+  - name: 모두가 X!
+    x: 0.04
+    y: 0.74
+    w: 0.92
+    h: 0.24
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: imgflip 표준 빈 틀.
+meaning: 모두에게 빠짐없이 하나씩 안기는 짤
+explain: '''오프라 윈프리 쇼''에서 진행자 오프라 윈프리가 방청객 모두에게 자동차를 선물하며 한 명씩 가리켜 외친 장면이다. 선물이든 벌이든 여러 사람에게 마구 나눠 줄 때 쓴다.'
+meaning_en: A reaction for handing something to absolutely everyone
+emotion:
+- 열광
+- 관대함
+- 과장
+- 웃김
+use_when:
+- 감기 걸린 채 동아리방에 와서 전원에게 옮겼을 때
+- 조장이 회의 끝에 조원마다 숙제를 하나씩 안길 때
+- 여행에서 돌아와 자석 기념품을 한 명씩 돌릴 때
+- 게임에서 접속 보상이 전 계정에 뿌려졌을 때
+use_when_en:
+- When you bring a cold to the club room and give it to everyone
+- When the team lead hands every member homework
+- When you pass out souvenir magnets after a trip
+- When a game drops a login reward to every account
+avoid: []
+swap:
+  keep:
+  - 두 팔 벌려 가리키는 제스처와 '너도 ~! 너도 ~!' 반복 리듬
+  change:
+  - 위 칸(대상 A에게 X)
+  - 아래 칸(모두에게 X)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 손가락으로 가리키는 컷을 세 번 빠르게 반복하고, 가리킬 때마다 받는 사람 이름을 바꿔 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: TV 토크쇼 캡처에 저작권이 있고 실존 유명인이 나와요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 대충 오프라 원프리 짤
+  note: 디시 '우리모두당첨입니다' 글 본문, 모두가 당첨됐다는 뜻으로 짤 설명을 대신 적음('윈프리' 오타 그대로)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=zuttomayo&no=301134
+  best: true
+  text_en: (Imagine the Oprah Winfrey image)
+  note_en: DC post body, 'everyone wins' (typo kept)
+- text: 'Me when I realize upvoting gives you points: YOU GET AN UPVOTE! YOU GET AN UPVOTE!'
+  note: imgflip 템플릿 페이지 대표 짤 글자
+  src: https://imgflip.com/meme/Oprah-You-Get-A
+  note_en: imgflip template page top meme text
+- text: You get an upvote! / and you get an upvote! / and you get an upvote! / Everybody gets an upvote!
+  note: 2012년 r/AdviceAnimals 'Merry Christmas everybody!' 글의 오프라 짤 글자
+  src: https://knowyourmeme.com/memes/oprahs-you-get-a-car
+  note_en: 'Know Your Meme: 2012 r/AdviceAnimals Oprah text, ''Merry Christmas…'''
+labels:
+  see:
+  - 여자
+  - 방청객
+  - 자동차
+  topic:
+  - 예능
+  from:
+  - 오프라 윈프리 쇼
+  find:
+  - 다 나눠주는 사람
+  - 두 팔 벌린 여자
+  - 너도 하나 나도 하나
+  - 차 선물
+  - 무차별 증정
+  - 방청객 선물
+  - 퍼주는 장면
+  - 다 가져가세요

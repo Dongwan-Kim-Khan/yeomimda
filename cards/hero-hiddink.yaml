@@ -1,0 +1,104 @@
+id: hero-hiddink
+name:
+  ko: 나는 아직 배고프다
+  en: I am still hungry (Guus Hiddink)
+aliases:
+- 나는 아직 배가 고프다
+- 나는 아직도 배고프다
+- 난 아직 배고프다
+kind: line
+origin:
+  region: kr
+  source: 2002 한일 월드컵 거스 히딩크 감독 인터뷰
+  year: 2002
+  who: 거스 히딩크
+  line: 나는 아직 배고프다
+  look: 2002년 월드컵 16강 확정 뒤 인터뷰에서 더 높은 성적을 다짐한 장면
+  verified: web
+  src: https://www.korea.kr/news/cultureColumnView.do?newsId=148862004
+  src2: https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0002591423
+fetch:
+  query:
+  - 히딩크 나는 아직 배고프다
+  urls: []
+  local: null
+meaning: 성과에 안주하지 않고 더 욕심을 내겠다는 선언
+explain: 2002년 한일 월드컵에서 거스 히딩크 감독이 대표팀을 16강에 올린 뒤 한 말이다. 만족에 젖은 선수단의 투쟁심을 다시 깨운 어록으로 꼽힌다. 목표를 이루고도 더 욕심낼 때나, 먹고도
+  배고프다고 장난칠 때 쓴다.
+meaning_en: Guus Hiddink's famous 2002 World Cup quote after reaching the round of 16, used to refuse complacency
+  or joke about literal hunger.
+emotion:
+- 의지
+- 자신감
+- 야망
+- 유머
+use_when:
+- 목표 학점이나 기록을 채우고도 다음 목표를 바로 잡을 때
+- 뷔페에서 세 접시나 비우고도 디저트 코너로 향할 때
+- 게임에서 연승하고 바로 다음 판 랭크전을 돌릴 때
+- 큰 프로젝트를 끝낸 직후 곧바로 후속 기획을 꺼낼 때
+use_when_en:
+- When setting an even higher goal right after hitting your target grade or record
+- When walking back to the buffet dessert bar after three full plates
+- When immediately queueing another ranked match during a win streak
+- When pitching a sequel project right after wrapping a huge launch
+avoid:
+- 식량난이나 기아 같은 진지한 사회 이슈에 농담으로 얹기
+- 방송사 중계·인터뷰 영상을 허락 없이 상업 광고에 쓰기
+avoid_en:
+- Joking with the phrase around serious famine or food-insecurity news
+- Using broadcast interview clips in commercial ads without permission
+swap:
+  keep:
+  - '''아직 배고프다''의 단호한 말투'
+  change:
+  - 주어나 더 원하는 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 음식 컷이나 목표 달성 장면 직후에 비장한 효과음과 함께 1~2초 띄운다.
+  example:
+    situation: 고기 3인분에 냉면까지 다 먹고 볶음밥을 추가할 때
+    text: 나는 아직 배고프다
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 짧은 말 자체는 부담 없이 쓸 수 있지만, 당시 방송 인터뷰 영상을 가져오면 저작권에 주의해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 거스 히딩크
+  works:
+  - 2002 FIFA 월드컵 한국·일본
+  situations:
+  - 도전
+  - 식사
+  - 야망
+  - 연승
+  see:
+  - 축구 감독 인터뷰
+  - 트레이닝복
+  - 훈련장
+  topic:
+  - 스포츠
+  - 축구
+  - 뉴스
+  - 말투·대사
+  from:
+  - 2002 월드컵
+  find:
+  - 히딩크 명언
+  - 2002 월드컵 16강 인터뷰
+  - 배고프다 축구 감독
+  - 더 욕심낼 때 멘트

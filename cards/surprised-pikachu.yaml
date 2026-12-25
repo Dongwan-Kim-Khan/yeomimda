@@ -1,0 +1,165 @@
+id: surprised-pikachu
+name:
+  ko: 놀란 피카츄
+  en: Surprised Pikachu
+aliases:
+- 충격받은 피카츄
+- Shocked Pikachu
+kind: image
+origin:
+  region: global
+  source: 포켓몬스터 애니메이션 장면
+  year: 2018
+  who: 피카츄
+  line: null
+  look: 입을 동그랗게 벌린 피카츄 얼굴 클로즈업, 저화질
+  verified: checked
+  src: https://knowyourmeme.com/memes/surprised-pikachu
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=8LiiV7zACbI
+    start: '0:24.3'
+    end: '0:25.8'
+    note: 포켓몬 S1E10 'Bulbasaur and the Hidden Village'(KYM 확인). 클립 끝 24.3~25.8초 입 벌린 피카츄.
+  - url: https://media.giphy.com/media/3kzJvEciJa94SMW3hN/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Surprised Pokemon GIF'
+  local: null
+template:
+  url: https://i.imgflip.com/2kbn1e.jpg
+  page: https://imgflip.com/memetemplate/155067746/Surprised-Pikachu
+  file: cache/_templates/surprised-pikachu.jpg
+  size:
+  - 1893
+  - 1892
+  blank: true
+  animated: false
+  boxes:
+  - name: 뻔한 상황과 결과
+    x: 0.03
+    y: 0.02
+    w: 0.94
+    h: 0.36
+    style: dark
+    align: left
+    valign: middle
+  caption: null
+  note: imgflip 인기 100 공식 빈 틀. 상단 40% 흰 여백에 상황 글자를 넣는 형식
+meaning: 뻔히 예상되는 결과에 놀란 척
+explain: 〈포켓몬스터〉 애니메이션에서 입을 동그랗게 벌린 피카츄 얼굴 클로즈업을 저화질로 쓴 짤. 뻔히 예상되는 결과에 놀란 척할 때 쓴다.
+meaning_en: Surprised Pikachu — acting shocked at an obviously predictable result.
+emotion:
+- 충격
+- 자업자득
+- 웃김
+use_when:
+- 당연한 결과에 놀라는 나 (공부 안 하고 시험 망함)
+- 시험공부를 하나도 안 하고 성적이 낮게 나와 놀랄 때
+- 밤새 게임하고 다음 날 피곤하다고 놀랄 때
+- 충전 없이 하루 종일 썼는데 배터리가 없다고 놀랄 때
+use_when_en:
+- Me shocked after failing an exam I didn't study for
+- When you study nothing and act shocked at a low grade
+- When you game all night then are surprised you're tired
+- When you use your phone all day without charging and act stunned at 0%
+avoid:
+- 포켓몬 이미지를 크게 오래 쓰기(저작권)
+- 예상 못한 결과에 쓰기(뻔한 결과여야 웃김)
+- 실제 시험 낙방을 놀리는 쪽으로 쓰기
+avoid_en:
+- Using the Pokémon image large and for long (copyright)
+- Using it for an unexpected result (it must be obvious to be funny)
+- Using it to tease someone who really failed an exam
+swap:
+  keep:
+  - 얼굴 클로즈업
+  change:
+  - 앞 상황 자막
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2초. 당연한 결과가 나온 컷 직후 박에 짤을 올린다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 포켓몬 캐릭터라 저작권이 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 피카츄
+  works:
+  - 포켓몬스터 애니메이션 1기 10화 'Bulbasaur and the Hidden Village'
+  situations:
+  - 뻔한 결과
+  - 예상된 결과에 놀람
+  - 자업자득
+  - 결과 놀람
+  - 당연한 일
+  - 시험
+  - 주식
+  - 놀란 척
+  see:
+  - 피카츄
+  - 동물
+  - 캐릭터
+  - 놀란 얼굴
+  topic:
+  - 애니·만화
+  - 표정 짤
+  - 캐릭터
+  from:
+  - 포켓몬스터
+  - 포켓몬
+  find:
+  - 놀란 노란 쥐
+  - 입 벌린 피카츄
+  - 뻔한 결과
+  - 놀란 척
+  - 충격받은 캐릭터
+  - 예상된 결과 놀람
+  - 포켓몬 놀람
+  - 입 벌린 캐릭터
+variants:
+- text: 네가 그렇게 만들었잖아. 뭘 놀란 피카츄 눈을 떠
+  note: 루리웹 유머 게시판 댓글, 자기가 저질러 놓고 놀라는 상대를 놀란 피카츄에 빗댐
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/75477181
+  best: true
+  text_en: You made it that way. Why the surprised-Pikachu eyes?
+  note_en: 'Ruliweb comment: someone shocked at their own doing'
+- text: 'Me: Installs 500 Skyrim mods Skyrim: Crashes immediately Me:'
+  note: 'Know Your Meme 예시 갤러리: 게임 모드 500개 깔고 튕기자 놀란 피카츄'
+  src: https://knowyourmeme.com/memes/surprised-pikachu
+  note_en: 'Know Your Meme gallery: Surprised Pikachu after 500 mods crash the game'
+- text: 'Me: Hmm what happens if I decide to procrastinate and only study a bit before the test? *Flat out fails
+    the test* Me:'
+  note: 'Know Your Meme 예시 갤러리: 뻔한 결과에 놀란 척하는 마지막 칸에 피카츄'
+  src: https://knowyourmeme.com/memes/surprised-pikachu
+  note_en: 'Know Your Meme gallery: Pikachu last panel, fake shock at the obvious'
+- text: 'me: I don''t need to write that down, I''ll remember it also me: *forgets it*'
+  note: 'Know Your Meme 예시 갤러리: 자기가 자초한 일에 놀라는 짤'
+  src: https://knowyourmeme.com/memes/surprised-pikachu
+  note_en: 'Know Your Meme gallery: surprised at something self-inflicted'
+- text: 동생이랑 디트로이트하다 밀치기/가만히있기 선택지에서 밀쳤다가 둘이 놀란 피카츄짤 된거 기억나네
+  note: 루리웹 댓글, 게임에서 뻔한 선택을 하고 결과에 놀란 경험을 말함
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/59726035
+  text_en: Played Detroit with my sibling, chose "push" over "stay still", and we both became the surprised Pikachu
+    pic
+  note_en: Ruliweb comment about an obvious in-game choice
+- text: 자기가 이용당하기 딱 좋게 게임 만들어 놓고 놀란 피카츄 얼굴.
+  note: 루리웹 댓글, 환불 규정을 알면서 당한 개발자를 두고
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/53649561
+  text_en: Built the game to be perfectly exploitable, then made a 놀란 피카츄 (surprised Pikachu) face.
+  note_en: Ruliweb comment about a dev caught by refund rules

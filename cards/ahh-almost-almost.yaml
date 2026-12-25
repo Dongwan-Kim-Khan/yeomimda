@@ -1,0 +1,130 @@
+id: ahh-almost-almost
+name:
+  ko: 아아 까비 까비 (Ahh Almost Almost)
+  en: Ahh Almost Almost
+aliases:
+- 아 거의 다 됐다
+- Ahh, Almost Almost
+- Jynxzi 상자 밈
+- 까비
+- Almost Almost
+- 아아 까비
+kind: line
+origin:
+  region: global
+  source: 스트리머 Jynxzi의 포트나이트 방송 클립 — 친구들이 파티하는 동안 해적 토큰을 얻으려 상자를 열었는데 안 나오자 한 말
+  year: 2026
+  who: Jynxzi (스트리머)
+  line: While they're out partying by the way. (상자를 연다) Ahh, Almost Almost.
+  look: 상자를 여는 장면 끝에 실망한 목소리로 'Ahh, Almost Almost'
+  verified: checked
+  src: https://namu.wiki/w/Ahh%20Almost%20Almost
+fetch:
+  query:
+  - Ahh Almost Almost Jynxzi
+  - 아아 거의 거의 Jynxzi 원본
+  - 아 거의 다 됐다 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=VXDHkG2uE6U
+    start: '1:11.0'
+    end: '1:20.0'
+    note: '''The ORIGINAL Jynxzi "Ahh Almost Almost" Clip (Full Moment)'' 157초. 1:12 부근 ''ALMOST, ALMOST, ALMOST''가
+      밈 본장면.'
+  local: null
+meaning: 아깝게 놓쳤을 때 '아 까비'처럼 내뱉는 말
+explain: 스트리머 Jynxzi가 포트나이트 방송에서 상자를 열었는데 원하던 해적 토큰이 안 나오자 한 말이 2026년 11월부터 밈이 됐다. 여기서 'Almost'는 '까비'에 가깝다. 열심히
+  했는데 간발의 차로 실패했거나 가망 없이 망했을 때 쓴다.
+meaning_en: 'What you blurt out after just barely missing: ''so close!'''
+emotion:
+- 아쉬움
+- 허탈
+- 까비
+use_when:
+- 수강신청에서 눈앞의 한 자리를 뺏겼을 때
+- 인형 뽑기 집게가 출구 바로 앞에서 인형을 떨어뜨렸을 때
+- 과제를 마감 1분 지나서 올렸을 때
+- 게임에서 상대 체력을 딱 1 남기고 졌을 때
+use_when_en:
+- When someone grabs the last seat during course registration
+- When the claw drops the plushie right before the chute
+- When you upload an assignment one minute past the deadline
+- When you lose with the enemy left at 1 HP
+avoid:
+- 성공 직전이 아닌 완전히 크게 망한 상황(뜻이 '까비')
+- 진지한 실패·사고·추모성 장면
+- 원음 없이 자막 'Ahh, Almost Almost'만 쓰기(억양이 웃음 포인트)
+avoid_en:
+- A total, huge failure rather than a near miss (it means 'so close')
+- Serious failures, accidents or memorial scenes
+- Only the caption 'Ahh, Almost Almost' without the audio (the tone is the joke)
+swap:
+  keep:
+  - Ahh, Almost Almost. 대사와 억양
+  change:
+  - 자막으로 붙는 실패 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 아깝게 놓친 순간 바로 뒤에 'Ahh, Almost Almost'를 2초쯤 크게 띄운다. 번역 자막은 달지 않는다.
+  example:
+    situation: 장학금 커트라인 0.01 차이로 떨어짐
+    text: Ahh, Almost Almost.
+    situation_en: Missed the scholarship cutoff by 0.01
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: mid
+  note: 원본이 스트리머 방송 클립이라 그대로 가져다 쓰는 건 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Jynxzi
+  works:
+  - 포트나이트
+  situations:
+  - 아깝게 실패
+  - 뽑기 실패
+  - 가챠
+  - 까비
+  - 열심히 했는데 실패
+  - 아쉬움
+  - 성공 기미 없음
+  see:
+  - 상자
+  topic:
+  - 게임
+  - 유튜버·스트리머
+  - 효과음
+  from:
+  - 포트나이트
+  find:
+  - 아깝게 실패
+  - 상자 열다 실패
+  - 실망한 목소리
+  - 거의 다 됐는데
+  - 아쉬운 효과음
+  - 까비 소리
+variants:
+- text: 'AAAHHH ALMOST ALMOST 😬 #jynxzi #chess'
+  note: '유튜브 쇼츠 제목: 체스에서 아깝게 놓친 장면'
+  src: https://www.youtube.com/shorts/69QhklfKr7Q
+  best: true
+  note_en: 'YouTube Shorts title: a near miss in chess'
+- text: 'AHHH ALMOST ALMOST ALMOST 😭 #roblox'
+  note: '유튜브 쇼츠 제목: 로블록스 영상에 붙임'
+  src: https://www.youtube.com/shorts/OmzairfDOpo
+  note_en: 'YouTube Shorts title: added to a Roblox clip'
+- text: 아아아 거의 거의 | 로블록스 애니메이션
+  note: 유튜브 쇼츠 제목 (한국어로 옮긴 제목)
+  src: https://www.youtube.com/shorts/mXv-pcvY5Mw
+  text_en: Ahhh almost almost | Roblox animation
+  note_en: YouTube Shorts title (translated into Korean)

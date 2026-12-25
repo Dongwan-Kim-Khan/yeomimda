@@ -1,0 +1,120 @@
+id: itgeoteun
+name:
+  ko: 옛날에 ○○가 잇엇은 (딱히 뭘 하진 않았은)
+  en: Once there was a ○○ (it didn't do anything)
+aliases:
+- 잇엇은
+- 잇엇슨
+- 있었슨
+- 그냥 잇엇은
+- 딱히 뭘 하진 않았은
+kind: line
+origin:
+  region: kr
+  source: X에서 귀신 이야기를 해 달라는 글에 '옛날에 엄청 무서운 귀신이 잇엇은' → '네 그래서요?' → '그냥 잇엇은. 딱히 뭘 하진 않앗은.'이라고 답한 대화
+  note: ~슨체 유행과 결합.
+  year: 2025
+  who: X(트위터) 이용자
+  line: 옛날에 엄청 무서운 귀신이 잇엇은 / 그냥 잇엇은. 딱히 뭘 하진 않앗은.
+  look: null
+  verified: web
+  src: https://maily.so/trendaword/posts/l1zqp21nr5x
+  src2: https://gogumafarm.kr/%ec%9d%b4%ea%b1%b4-%ec%b2%ab-%eb%b2%88%ec%a7%b8-%eb%a0%88%ec%8a%a8-%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88%ec%9d%80-%ec%95%8c%ea%b3%a0-%ea%b0%80%ea%b8%b0-2025%eb%85%84-7/
+fetch:
+  query:
+  - 잇엇은 밈
+  - 옛날에 귀신이 잇엇은 딱히 뭘 하진 않았은
+  urls: []
+  local: null
+meaning: '''잇엇은''으로 싱겁게 누가 있었다고 소개하는 말투'
+explain: 2025년 6월 무렵 X에서 귀신 얘기를 해 달라는 글에, 무서운 귀신이 그냥 '잇엇은' 뿐 아무것도 안 했다고 답한 대화가 퍼졌다. 별일 없는 일상이나 가만있어도 귀여운 존재를 소개할
+  때 쓴다.
+meaning_en: '"Once there was a ○○ (it didn''t do anything)" — deadpan intro of something that did nothing; also
+  for a cute dog or fave that''s adorable just existing.'
+emotion:
+- 허탈
+- 귀여움
+- 무해
+use_when:
+- 주말 내내 침대에 누워 있던 나를 일기에 남길 때
+- 창틀에 앉아 하루 종일 졸기만 한 고양이를 올릴 때
+- 출근해서 자리만 지키다 퇴근한 하루를 돌아볼 때
+- 블로그에 올릴 사건은 없고 점심 사진만 남았을 때
+use_when_en:
+- When you log a weekend spent entirely in bed
+- When you post a cat that only dozed on the sill all day
+- When your workday was just occupying your chair
+- When your blog has no event, only a lunch photo
+avoid: []
+swap:
+  keep:
+  - '''~가 잇엇은 / 딱히 뭘 하진 않았은'' 두 줄 구조'
+  - ~슨체 맞춤법
+  change:
+  - 주인공(귀신 자리)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 아무 일 없는 장면을 길게 두고 '옛날에 ○○가 잇엇은'을 띄운 뒤 뜸을 들여 '딱히 뭘 하진 않앗은'을 붙인다.
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-06
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 무해
+  - 허탈
+  - 반전
+  - 귀여움
+  - 아무 일 없음
+  - 슨체
+  see:
+  - 귀신
+  - 강아지
+  topic:
+  - 인터넷 문화
+  - 공포
+  - 말투·대사
+  find:
+  - 그냥 있었어
+  - 귀신 이야기 반전
+  - 아무것도 안 함
+  - 허탈한 괴담
+  - 옛날에 귀신이 있었는데
+  - 아무 일도 없음
+  - 존재만으로 귀여움
+variants:
+- text: 오늘 집에 있었은 그냥 있었은 딱히 뭘 하진 않았은
+  note: 일상 블로그 제목 예(고구마팜 글에 실림)
+  src: https://gogumafarm.kr/%ec%9d%b4%ea%b1%b4-%ec%b2%ab-%eb%b2%88%ec%a7%b8-%eb%a0%88%ec%8a%a8-%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88%ec%9d%80-%ec%95%8c%ea%b3%a0-%ea%b0%80%ea%b8%b0-2025%eb%85%84-7/
+  best: true
+  text_en: Today I was at home, just was there, didn't really do anything
+  note_en: everyday blog title cited in a Goguma Farm post
+- text: 옛날에 한 강아지가 잇엇은. 그냥 귀여웠슨. 딱히 뭘 하진 않았은.
+  note: 뉴스레터 트렌드어워드 413호에 실린 예
+  src: https://maily.so/trendaword/posts/l1zqp21nr5x
+  text_en: Once there was a puppy. It was just cute. It didn't really do anything.
+  note_en: Usage example from Trend A Word no. 413
+- text: 휴재하고싶은 에디터가 잇엇은. 근데 그냥 썼은. 딱히 뭘 하진 않았은.
+  note: 뉴스레터 트렌드어워드에 독자가 보낸 문장
+  src: https://maily.so/trendaword/posts/l1zqp21nr5x
+  text_en: Once there was an editor who wanted a break. But just wrote anyway. Didn't really do anything.
+  note_en: Reader entry in the Trend A Word newsletter
+- text: 트워드 에디터가 잇엇은. 딱히 뭘 하진 않았은.
+  note: 뉴스레터 트렌드어워드 413호 제목
+  src: https://maily.so/trendaword/posts/l1zqp21nr5x
+  text_en: Once there was a T-word editor. Didn't really do anything.
+  note_en: 'Title of the Trend A Word newsletter, issue #413'

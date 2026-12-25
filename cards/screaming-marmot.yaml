@@ -1,0 +1,114 @@
+id: screaming-marmot
+name:
+  ko: 소리 지르는 마멋
+  en: Screaming Marmot
+aliases:
+- Screaming Beaver
+- 비명 지르는 비버
+- 마멋 비명
+- Screaming Marmot
+kind: scene
+origin:
+  region: global
+  source: 인스타그램 마멋 영상 (캐나다 휘슬러 블랙컴 산)
+  year: 2015
+  who: 마멋
+  line: null
+  look: 산비탈 난간 위에 마멋이 두 발로 꼿꼿이 서서 입을 크게 벌리고 소리치는 모습
+  verified: checked
+  src: https://knowyourmeme.com/memes/screaming-marmot
+  src2: https://namu.wiki/w/Screaming%20Beaver
+fetch:
+  query:
+  - 소리 지르는 마멋
+  - 비명 지르는 비버 짤
+  urls:
+  - url: https://www.youtube.com/watch?v=O1gB_aoVJQY
+    start: '0:00.0'
+    end: '0:10.5'
+    note: 마멋이 산 위에 서서 소리치는 'Screaming Beaver Meme' 영상
+  local: null
+meaning: 산 위에서 꼿꼿이 서서 터뜨리는 비명
+explain: 2015년 7월 캐나다 휘슬러의 산에서 찍혀 인스타그램에 올라온, 마멋이 서서 크게 우는 영상이다. 여기에 비명 소리를 입혀 퍼졌고 소리는 영상마다 합성이다. 갑자기 터지는 비명이 필요할
+  때 쓴다.
+meaning_en: A marmot standing upright on a mountain slope, with a scream dubbed over it.
+emotion:
+- 비명
+- 절규
+- 황당
+- 웃김
+use_when:
+- 기말고사 성적 공개 버튼을 누르기 직전
+- 통장 잔액이 한 자리인 걸 확인했을 때
+- 새벽 세 시에 이웃집 드릴 소리가 시작됐을 때
+- 자고 일어났더니 약속 시간 10분 전일 때
+- 공강인 줄 알았던 시간에 출석 체크가 시작됐을 때
+use_when_en:
+- Right before you tap the final grade release button
+- When you check your bank balance and it's a single digit
+- When the neighbor's drill starts at 3 a.m.
+- When you wake up ten minutes before the appointment
+- When attendance starts in what you thought was a free period
+avoid:
+- 진짜 동물이 다치거나 위험한 상황을 다룬 영상
+- 실제 사고·재난 소식 영상
+- 광고·공모전에 원본 영상 그대로 쓰기
+avoid_en:
+- Videos about animals that are really hurt or in danger
+- Footage of real accidents or disasters
+- Using the original video as-is in ads or contests
+swap:
+  keep:
+  - 꼿꼿이 선 마멋 모습
+  - 합성 비명
+  change:
+  - 비명 소리를 지르는 이유
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 10초쯤. 소리가 영상마다 합성이라 비명이 터지는 순간을 장면 끝에 맞춘다.
+  example:
+    situation: 기말고사 성적 공개 버튼을 누르기 직전
+    text: 으아아아악!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 원본 영상은 올린 사람에게 저작권이 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people: []
+  works:
+  - Screaming Marmot
+  situations:
+  - 비명
+  - 절규
+  - 황당
+  - 공포
+  see:
+  - 마멋
+  - 산
+  - 서 있는 동물
+  - 입 벌린 얼굴
+  topic:
+  - 동물
+  - 유튜버·스트리머
+  - 영어권 밈
+  - 효과음
+  from:
+  - Screaming Marmot
+  find:
+  - 서서 소리 지르는 동물
+  - 비명 지르는 비버
+  - 산에서 소리치는 마멋
+  - 다람쥐 비명 짤
+  - 곰이 소리 지르는 영상

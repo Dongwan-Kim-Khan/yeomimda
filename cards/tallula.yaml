@@ -1,0 +1,108 @@
+id: tallula
+name:
+  ko: 탈룰라
+  en: Tallulah (sudden U-turn)
+aliases:
+- 탈룰라 밈
+- 탈룰라급 태세전환
+- 쿨 러닝 탈룰라
+kind: scene
+origin:
+  region: kr
+  source: 쿨 러닝 (영화)
+  year: 1993
+  who: 상카·주니어
+  line: 제 어머니 성함인데요. / 탈룰라… 마음에 드는데.
+  look: 썰매 이름을 비웃다가 어머니 이름이라는 말에 정적 후 급히 칭찬으로 돌변하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%ED%83%88%EB%A3%B0%EB%9D%BC(%EC%9D%B8%ED%84%B0%EB%84%B7%20%EB%B0%88)
+  src2: https://enter.etoday.co.kr/news/view/171184
+fetch:
+  query:
+  - 쿨 러닝 탈룰라
+  - Cool Runnings Tallulah
+  urls:
+  - url: https://www.youtube.com/watch?v=XzwSW4OTZA4
+    start: '0:14.8'
+    end: '0:20.1'
+    note: 영화 쿨 러닝에서 어머니 이름이라는 말에 '탈룰라, 마음에 드네'로 말을 바꾸는 장면
+  local: null
+meaning: 모르고 흉보다가 당사자인 걸 알고 급히 말을 바꾸는 일
+explain: 1993년 영화 〈쿨 러닝〉에서 썰매 이름 '탈룰라'를 비웃던 팀원이 '제 어머니 성함'이라는 말에 곧바로 멋진 이름이라며 태도를 바꾼 장면에서 나왔다. 사정을 모르고 놀리거나 깐 뒤
+  민망한 진실을 알고 급히 칭찬으로 수습할 때 쓴다.
+meaning_en: From a 1993 Cool Runnings gag where a teammate mocks the name 'Tallulah,' learns it's his friend's mother's
+  name, and instantly praises it.
+emotion:
+- 당황
+- 민망
+- 웃김
+use_when:
+- 카페에서 디자인을 흉봤는데 옆자리가 만든 사람이었을 때
+- 동아리 새내기에게 선배 흉을 보다가 그 선배 동생임을 알았을 때
+- 회식에서 노래를 놀렸는데 부장님 애창곡이었을 때
+- SNS에 올라온 그림을 혹평했다가 친구 작품인 걸 깨달았을 때
+use_when_en:
+- When criticizing a design at a cafe and realizing the designer sits next to you
+- When complaining about a senior to a freshman who turns out to be their sibling
+- When mocking a karaoke song that turns out to be your boss's favorite
+- When dissing artwork online before realizing your friend drew it
+avoid:
+- 실제 가족 비하나 악성 패드립 장난
+- 상대에게 진짜 상처 주는 말실수 가볍게 넘기기
+avoid_en:
+- Actual insults toward someone's family
+- Brushing off genuinely hurtful remarks
+swap:
+  keep:
+  - 정적 뒤 급한 태세 전환
+  - 칭찬으로 바로 뒤집기
+  change:
+  - 오해한 대상
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 4~6초쯤 정적 순간을 살리고, 당사자 고백 뒤에 바로 태도를 바꾸는 컷으로 이어 붙인다.
+  example:
+    situation: 신곡 별로라고 말했는데 친구가 팬클럽 회장이었을 때
+    text: 아 근데 들을수록 명곡이네 (탈룰라)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2018
+risk:
+  level: high
+  note: 해외 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 더그 E. 더그
+  - 롤 D. 루이스
+  works:
+  - 쿨 러닝
+  situations:
+  - 말실수
+  - 태세전환
+  - 민망
+  - 수습
+  see:
+  - 봅슬레이
+  - 정적
+  - 어색한 웃음
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 쿨 러닝
+  find:
+  - 모르고 흉보다가 말 바꿈
+  - 쿨러닝 썰매 이름
+  - 급격한 태세전환 밈
+  - 탈룰라 뜻

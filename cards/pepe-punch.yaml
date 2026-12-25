@@ -1,0 +1,149 @@
+id: pepe-punch
+name:
+  ko: 페페 펀치
+  en: Pepe Punch
+aliases:
+- Punching Pepe
+- 화면 때리는 페페
+- 페페 주먹
+kind: image
+origin:
+  region: global
+  source: 4chan /biz/ · 드래곤볼 베지터 포즈 패러디
+  year: 2018
+  who: 페페 더 프로그 (Smug Pepe 변형)
+  line: null
+  look: 비웃는 듯 의기양양한 표정의 초록 개구리 페페가 화면(시청자) 쪽으로 큰 주먹을 당겨 날리기 직전/내지르는 구도.
+  verified: web
+  src: https://knowyourmeme.com/memes/pepe-punch
+  src2: https://meme.com/memes/pepe-punch
+fetch:
+  query:
+  - Pepe punch meme
+  - 페페 펀치 짤
+  urls:
+  - url: https://knowyourmeme.com/memes/pepe-punch
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/45oewu.jpg
+  page: https://imgflip.com/memesearch?q=Pepe%20Punch
+  file: cache/_templates/pepe-punch.jpg
+  size:
+  - 639
+  - 385
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 비웃는 페페가 화면 쪽으로 큰 주먹을 내지르는 원본 빈 틀. imgflip 확인 완료.
+meaning: 페페가 화면 쪽으로 주먹을 날리는 짤
+explain: 능글맞게 웃는 개구리 페페에 '드래곤볼' 베지터의 자세를 합친 짤이다. 2018년 4chan에서 처음 보였고 답글용 리액션으로 퍼졌다. 얄밉거나 헛소리하는 상대를 한 대 치고 싶을 때
+  쓴다.
+meaning_en: 'Pepe swinging a fist at the viewer: wanting to punch someone annoying'
+emotion:
+- 분노
+- 응징
+- 도발
+- 웃김
+use_when:
+- 친구가 시험 망했다더니 만점을 받았을 때
+- 동생이 내 이름 적어 둔 푸딩을 먹었을 때
+- 팀원이 발표 당일에 뭐 하면 되냐고 물을 때
+- 게임에서 진 상대에게 '쉽네' 소리를 들었을 때
+use_when_en:
+- When the friend who 'failed' got a perfect score
+- When your sibling eats the pudding with your name on it
+- When a teammate asks what to do on presentation day
+- When your opponent types 'too easy' after beating you
+avoid:
+- 실제 폭행 예고나 혐오 커뮤니티 맥락
+- 진지한 사과·위로 영상
+avoid_en:
+- Real assault threats or hate-community contexts
+- Serious apology or comfort videos
+swap:
+  keep:
+  - 카메라 향해 주먹 휘두르는 원근 구도
+  - 비웃는 눈빛
+  change:
+  - 위에 얹는 짧은 응징 문구
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: null
+  example:
+    situation: '''그냥 열심히 하면 돼'' 같은 무책임한 조언 들을 때'
+    text: 딱 한 대만...
+    situation_en: Hearing careless advice like 'just work hard'
+    text_en: Just one punch...
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 페페 원작자의 캐릭터 저작권이 있어서 상업적으로 남용하지 마세요. 혐오 맥락에는 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Pepe the Frog
+  works:
+  - 4chan
+  - Dragon Ball 패러디
+  situations:
+  - 한대치고싶음
+  - 죽빵
+  - 화면뚫고펀치
+  - 킹받음
+  - 헛소리응징
+  see:
+  - 개구리
+  - 주먹
+  - 동물
+  topic:
+  - 캐릭터
+  - 표정 짤
+  - 인터넷 문화
+  from:
+  - 페페
+  find:
+  - 화면 뚫고 때리기
+  - 주먹 날리는 개구리
+  - 킹받을 때
+  - 한 대 치고 싶다
+  - 의기양양한 개구리
+  - 화면 쪽 주먹
+  - 초록 개구리
+  - 때리고 싶은 반응
+variants:
+- text: 니 인생이 레전드다
+  note: 국내 커뮤니티 낚시글 결합 문구
+  src: https://namu.wiki/w/%ED%8E%98%ED%8E%98%20%EB%8D%94%20%ED%94%84%EB%A1%9C%EA%B7%B8
+  text_en: Your life is the legend
+  note_en: phrase paired with bait posts on Korean forums
+- text: If you do, than this punch is for you.
+  note: '2018년 4chan /biz/에 펀치 페페 짤과 함께 붙은 글(앞: ''Yes, I hope you don''t actually take /biz/ seriously.'')'
+  src: https://knowyourmeme.com/memes/pepe-punch
+  note_en: 'Know Your Meme: 2018 4chan /biz/ text with punch Pepe (second half)'
+- text: 총대장 이거 페페가 주먹 날리는 짤 같음
+  note: 만화 장면이 이 짤 같다는 글 제목(디시 만화 갤)
+  src: https://gall.dcinside.com/board/view/?id=comic_new6&no=4585319
+  best: true
+  text_en: This commander-in-chief looks like the meme of Pepe throwing a punch
+  note_en: DC comics gallery title; a manga scene looks like the meme
+- text: 페페 죽빵 갈기는 짤
+  note: 이 짤을 올린 글 제목(디시)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=nagatoro&no=17002
+  text_en: The meme of Pepe throwing a punch to the face
+  note_en: Title of the post sharing this image (DC)

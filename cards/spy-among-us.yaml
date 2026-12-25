@@ -1,0 +1,144 @@
+id: spy-among-us
+name:
+  ko: 우리들 가운데 스파이가 있는 것 같아
+  en: I think there's a spy among us
+aliases:
+- I think there's a spy among us
+- 스파이가 있는 것 같아
+- 우리들 가운데 스파이가 있는 것 같아.jpg
+- 1명만 다른 짤
+kind: image
+origin:
+  region: kr
+  source: 인터넷 꾸준글 짤방 ('I think there's a spy among us')
+  year: null
+  who: null
+  line: 우리들 가운데 스파이가 있는 것 같아
+  look: 비슷한 것들이 나열된 이미지에 하나만 다른 것이 섞여 있고 제목을 '우리들 가운데 스파이가 있는 것 같아.jpg'로 단 형식
+  verified: web
+  src: https://namu.wiki/w/%EC%9A%B0%EB%A6%AC%EB%93%A4%20%EA%B0%80%EC%9A%B4%EB%8D%B0%20%EC%8A%A4%ED%8C%8C%EC%9D%B4%EA%B0%80%20%EC%9E%88%EB%8A%94%20%EA%B2%83%20%EA%B0%99%EC%95%84
+fetch:
+  query:
+  - 우리들 가운데 스파이가 있는 것 같아
+  - spy among us 짤
+  urls: []
+  local: null
+template:
+  url: https://lh3.googleusercontent.com/-LyCMd6T5JFo/XAJLKuRNoSI/AAAAAAAGiIg/ZwEYxjMWl78JooaMNO_5dT9vhMRFSbFVACHMYCw/s0/954ca32a4ce2dfa8d1e066e71bb35f96c58f9675.jpg
+  page: https://namu.wiki/w/%EC%9A%B0%EB%A6%AC%EB%93%A4%20%EA%B0%80%EC%9A%B4%EB%8D%B0%20%EC%8A%A4%ED%8C%8C%EC%9D%B4%EA%B0%80%20%EC%9E%88%EB%8A%94%20%EA%B2%83%20%EA%B0%99%EC%95%84
+  file: cache/_templates/spy-among-us.jpg
+  size:
+  - 430
+  - 268
+  blank: false
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 고양이 3마리 사이 낀 포메라니안 원본 짤. 세로 268px로 300px 미만이나 원본 그대로 유지(hotlink_ok=true).
+meaning: 비슷한 것들 속 혼자 다른 하나를 찾는 짤
+explain: 비슷한 것들을 잔뜩 모아 놓고 그 사이에 다른 것 하나를 섞은 뒤 '우리들 가운데 스파이가 있는 것 같아'라고 제목을 붙이던 인터넷 짤에서 나왔다. 무리 속에서 혼자 튀는 대상을 콕 집을
+  때 쓴다.
+meaning_en: A meme for spotting the one that differs among near-identical things.
+emotion:
+- 의심
+- 웃김
+use_when:
+- 과잠 맞춰 입은 사진에 혼자 다른 학교 과잠이 섞였을 때
+- 조원 모두 검은 정장인데 한 명만 등산복으로 발표하러 왔을 때
+- 단톡방 프로필이 다 셀카인데 한 명만 증명사진일 때
+- 붕어빵 사이에 잉어빵 하나가 끼어 있는 걸 발견했을 때
+use_when_en:
+- When one jacket in the group photo is from another university
+- When everyone presents in a black suit except one in hiking gear
+- When every profile picture is a selfie but one is an ID photo
+- When one odd pastry is hiding among identical ones
+avoid:
+- 단체 사진 속 특정인을 놀리거나 조롱하는 느낌으로 쓰기
+- 한 명만 다른 구도가 안 읽히게 쓰기
+- 사진 각각의 권리를 확인하지 않고 쓰기
+avoid_en:
+- Using it in a way that teases or mocks a specific person in a group photo
+- Using it when the 'one is different' layout doesn't read
+- Using photos without checking the rights to each one
+swap:
+  keep:
+  - 여러 개 + 이질적 하나 구도
+  change:
+  - 나열 대상
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2.0초, 무음. 단체 컷 위에 튀는 한 명을 동그라미로 표시하고 자막 한 줄만 얹는다.
+  example:
+    situation: 과잠 입은 단체 사진에 혼자 패딩
+    text: 우리들 가운데 스파이가 있는 것 같아
+    situation_en: One padded coat in a group photo of varsity jackets
+    text_en: I think there's a spy among us
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 쓰는 사진마다 저작권자를 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - Among Us(문서상 이 밈의 패러디로 보인다고 서술)
+  situations:
+  - 하나만 다름
+  - 숨은그림찾기
+  - 끼어 있는 이물질
+  - 마피아 게임
+  - 위화감 없는 차이
+  - 사진 낚시
+  - 다른 게 하나
+  see:
+  - 사람들
+  topic:
+  - 인터넷 문화
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 어몽어스
+  find:
+  - 하나만 다른 사진
+  - 틀린 그림 찾기
+  - 단체 사진 튀는 사람
+  - 섞여 있는 한 명
+  - 비슷한 것 중 이상한 것
+  - 임포스터 찾기
+  - 수상한 한 명
+variants:
+- text: 우리들 가운데 금수저가 있는 것 같아
+  note: 서울 택시 사진 변형
+  src: https://namu.wiki/w/%EC%9A%B0%EB%A6%AC%EB%93%A4%20%EA%B0%80%EC%9A%B4%EB%8D%B0%20%EC%8A%A4%ED%8C%8C%EC%9D%B4%EA%B0%80%20%EC%9E%88%EB%8A%94%20%EA%B2%83%20%EA%B0%99%EC%95%84
+  best: true
+  text_en: I think there's a 금수저 (rich kid) among us
+  note_en: A Seoul taxi photo variant
+- text: 우리들 가운데 스파이더맨 한 명이 앉아있는 것 같아...
+  note: 학생들 사진
+  src: https://namu.wiki/w/%EC%9A%B0%EB%A6%AC%EB%93%A4%20%EA%B0%80%EC%9A%B4%EB%8D%B0%20%EC%8A%A4%ED%8C%8C%EC%9D%B4%EA%B0%80%20%EC%9E%88%EB%8A%94%20%EA%B2%83%20%EA%B0%99%EC%95%84
+  text_en: I think there's one Spider-Man sitting among us...
+  note_en: A photo of students
+- text: 우리들 가운데 너무 눈에 잘 띄는 스파이가 있는 것 같아...
+  note: 식빵
+  src: https://namu.wiki/w/%EC%9A%B0%EB%A6%AC%EB%93%A4%20%EA%B0%80%EC%9A%B4%EB%8D%B0%20%EC%8A%A4%ED%8C%8C%EC%9D%B4%EA%B0%80%20%EC%9E%88%EB%8A%94%20%EA%B2%83%20%EA%B0%99%EC%95%84
+  text_en: I think there's a way-too-obvious spy among us...
+  note_en: 'Example 3.1 in the write-up: a bread loaf'
+- text: '우리들 가운데 스파이가 있는 것 같아... (이름표: 서울우유·포장김치·미어캣·B747 등)'
+  note: 대상만 바꿔 쓰는 형식
+  src: https://namu.wiki/w/%EC%9A%B0%EB%A6%AC%EB%93%A4%20%EA%B0%80%EC%9A%B4%EB%8D%B0%20%EC%8A%A4%ED%8C%8C%EC%9D%B4%EA%B0%80%20%EC%9E%88%EB%8A%94%20%EA%B2%83%20%EA%B0%99%EC%95%84
+  use: false
+- text: I think there's a spy among us...
+  note: 고양이 셋 사이 포메라니안 원본 짤 문구
+  src: https://namu.wiki/w/%EC%9A%B0%EB%A6%AC%EB%93%A4%20%EA%B0%80%EC%9A%B4%EB%8D%B0%20%EC%8A%A4%ED%8C%8C%EC%9D%B4%EA%B0%80%20%EC%9E%88%EB%8A%94%20%EA%B2%83%20%EA%B0%99%EC%95%84
+  use: false

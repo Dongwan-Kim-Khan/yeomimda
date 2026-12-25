@@ -1,0 +1,107 @@
+id: jingyeogui
+name:
+  ko: 진격의 ○○
+  en: Attack on ___ (Jingyeogui ___)
+aliases:
+- 진격의 장미칼
+- 진격의 거인 패러디
+kind: format
+origin:
+  region: kr
+  source: 만화·애니메이션 〈진격의 거인〉 (2013년 애니 1기 방영)
+  year: 2013
+  who: ''
+  line: 진격의 ○○
+  look: 거침없이 몰려오는 대상이나 압도적인 크기·기세를 작품 제목 틀에 끼워 부르는 문구
+  verified: web
+  src: https://www.hani.co.kr/arti/culture/movie/596409.html
+  src2: https://zdnet.co.kr/view/?no=20130604101301
+fetch:
+  query:
+  - 진격의 거인 패러디
+  - 진격의 장미칼
+  urls: []
+  local: null
+meaning: 압도적으로 크거나 거침없는 것에 붙이는 말
+explain: 이사야마 하지메 원작 〈진격의 거인〉 애니메이션이 2013년 4월 한·일 동시 방영되면서 제목을 본뜬 '진격의 ○○' 패러디가 퍼졌다. '진격의 장미칼' 같은 합성 영상이 화제가 됐듯,
+  크기나 기세가 압도적인 대상을 과장해 부를 때 쓴다.
+meaning_en: A label for anything overwhelmingly huge or unstoppable.
+emotion:
+- 과장
+- 박진감
+- 위압감
+- 웃김
+use_when:
+- 엄청난 양의 시험 범위와 과제가 한꺼번에 몰려올 때
+- 배달 음식을 시켰는데 평소보다 덩치가 어마어마하게 큰 메뉴가 왔을 때
+- 출근길 지하철 개찰구로 사람들이 거세게 몰려드는 장면을 찍을 때
+- 밀려 있던 택배가 한꺼번에 문 앞에 쌓였을 때
+- 몸집 큰 반려견이 간식을 보고 곧장 달려오는 영상을 올릴 때
+use_when_en:
+- When massive exam coverage and assignments all rush in at once
+- When a delivery order arrives absurdly oversized
+- When filming a rush-hour crowd surging toward the subway gates
+- When a backlog of parcels piles up at your door all at once
+- When posting a video of a huge dog barreling straight toward a treat
+avoid:
+- 원작 애니메이션 장면이나 오프닝 곡을 상업 영상에 무단 사용하기
+- 외모나 체형을 깎아내리는 조롱성 별명
+avoid_en:
+- Using copyrighted Attack on Titan clips or opening songs without permission in commercial videos
+- Mocking someone's appearance or body shape
+swap:
+  keep:
+  - '''진격의''라는 수식어와 웅장한 연출'
+  change:
+  - 뒤에 붙이는 대상(물건·동물·상황 등)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 대상이 다가오는 화면을 느리게 재생하며 굵은 명조체 제목을 크게 띄운다.
+  example:
+    situation: 중간고사 일주일 전인데 강의 녹화가 15개 밀려 있을 때
+    text: 진격의 밀린 강의
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2013-06
+risk:
+  level: mid
+  note: 말틀 자체는 자유롭게 써도 되지만 원작 장면이나 음악을 넣으면 저작권에 걸려요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이사야마 하지메
+  works:
+  - 진격의 거인
+  situations:
+  - 과장
+  - 압도적 크기
+  - 돌진
+  - 패러디 제목
+  see:
+  - 타이틀 로고
+  - 패러디 자막
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 진격의 거인
+  find:
+  - 진격의 거인 제목 패러디
+  - 거대한 게 몰려올 때 붙이는 말
+  - 진격의 장미칼
+  - 무한도전 거인 패러디
+variants:
+- text: 진격의 장미칼
+  note: 2013년 6월 〈진격의 거인〉과 홈쇼핑 장미칼 광고를 합성해 화제가 된 패러디 영상 제목
+  src: https://zdnet.co.kr/view/?no=20130604101301
+  text_en: Attack on Rose Knife
+  note_en: A June 2013 viral parody video mashing up Attack on Titan scenes with a home-shopping knife ad

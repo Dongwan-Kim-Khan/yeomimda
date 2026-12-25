@@ -1,0 +1,119 @@
+id: brat-summer
+name:
+  ko: brat
+  en: Brat / Brat Summer
+aliases:
+- 브랫
+- brat summer
+- 브랫 서머
+- 찰리 XCX brat
+kind: format
+origin:
+  region: global
+  source: Charli XCX 정규 6집 〈BRAT〉 커버·인스타그램 (2024)
+  year: 2024
+  who: Charli XCX
+  line: null
+  look: 형광 라임 연두색 바탕에 흐릿한 검정 소문자 글씨만 덩그러니 올린 정사각 표지
+  verified: web
+  src: https://knowyourmeme.com/memes/charli-xcx-brat-cover-parodies
+  src2: https://meme.com/memes/brat-summer
+fetch:
+  query:
+  - Charli XCX brat
+  - brat cover parody
+  - brat summer
+  urls: []
+  local: null
+meaning: 완벽함 대신 솔직하고 제멋대로 노는 태도와 연두색 표지 패러디
+explain: 영국 가수 찰리 XCX가 2024년 정규 6집 〈BRAT〉 표지를 연두색 바탕에 흐릿한 검정 소문자 글자로 공개하며 시작됐다. 앨범 공개 전후로 팬들과 기업들이 연두색 배경에 문구를 바꿔
+  넣는 패러디를 쏟아냈고, 완벽하게 꾸미기보다 솔직하고 자유롭게 즐기는 'brat summer' 유행으로 이어졌다. 자기 취향이나 상태를 쿨하고 거침없이 선언할 때 쓴다.
+meaning_en: A 2024 album-cover parody format and cultural trend sparked by Charli XCX's lime-green lowercase cover,
+  representing messy, unapologetic confidence and hedonistic summer fun.
+emotion:
+- 당당
+- 자유
+- 힙함
+- 유쾌
+use_when:
+- 과제나 시험을 대충 넘기고 주말에 신나게 놀러 가는 인증샷을 올릴 때
+- 동아리나 브랜드 계정이 공지 이미지를 강렬한 형광 연두색으로 꾸밀 때
+- 화장·옷차림을 완벽히 챙기지 않고 편하게 나간 날 사진을 올릴 때
+- 여름휴가·페스티벌 브이로그 썸네일을 한 단어로 강렬하게 뽑을 때
+use_when_en:
+- When celebrating ditching perfection to go out after finishing exams
+- When a club or brand styles a promo image in stark lime green
+- When posting a casual, unpolished outfit photo with confidence
+- When designing a bold one-word thumbnail for a summer vlog
+avoid:
+- 엄숙한 공식 공지나 추모 게시물
+- 특정 정당 홍보물처럼 보이게 선거 문구와 무분별하게 섞어 쓰기
+avoid_en:
+- Solemn official notices or memorial posts
+- Mixing casually with partisan campaign slogans where neutrality matters
+swap:
+  keep:
+  - 선명한 형광 연두색(#8ACF00) 배경
+  - 흐릿하고 자간 좁은 검정 소문자 글씨
+  change:
+  - 가운데 들어갈 단어나 문구
+  - 패러디 대상 브랜드·작품
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: '배경은 #8ACF00 연두색, 글자는 Arial 소문자를 가로세로 비율로 늘려 살짝 블러를 주면 원조 느낌이 난다.'
+  example:
+    situation: 기말고사 끝난 날 연두색 바탕에 한 단어만 적어 스토리에 올릴 때
+    text: 종강
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2024-06
+risk:
+  level: mid
+  note: 앨범 표지 구도와 색감 패러디는 흔하지만, 실제 앨범 음원이나 공식 아트워크를 그대로 쓰면 저작권에 걸려요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Charli XCX
+  works:
+  - BRAT
+  situations:
+  - 패러디
+  - 자기표현
+  - 여름
+  - 브랜딩
+  see:
+  - 형광 연두색
+  - 흐릿한 검정 글자
+  - 정사각 앨범 표지
+  topic:
+  - 노래
+  - 영어권 밈
+  - 패션·외모
+  - 표정 짤
+  from:
+  - Charli XCX
+  - X(트위터)
+  - 인스타그램
+  - 틱톡
+  find:
+  - 형광 연두색 앨범 표지
+  - 찰리 xcx 연두색 글자
+  - 흐릿한 소문자 폰트 밈
+  - 브랫 썸머
+  - 라임그린 배경 패러디
+variants:
+- text: maduro? não não, sou verde brat
+  note: 듀오링고 브라질 공식 X 계정이 올린 표지 패러디(2024-06-04)
+  src: https://knowyourmeme.com/memes/charli-xcx-brat-cover-parodies
+  text_en: maduro? não não, sou verde brat
+  note_en: Corporate parody posted by Duolingo Brasil's official X account in June 2024

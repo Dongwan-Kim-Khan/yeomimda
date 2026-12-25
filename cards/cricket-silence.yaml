@@ -1,0 +1,116 @@
+id: cricket-silence
+name:
+  ko: 귀뚜라미 소리
+  en: Crickets chirping
+aliases:
+- crickets
+- Crickets
+- so quiet you can hear crickets
+- 어색한 침묵
+- awkward silence
+kind: sound
+origin:
+  region: kr
+  source: 만화·예능 편집 관행
+  year: null
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://en.wikipedia.org/wiki/Cricket_(insect)
+  src2: null
+fetch:
+  query:
+  - crickets sound effect
+  urls:
+  - url: https://www.youtube.com/watch?v=CpGtBnVZLSk
+    start: '0:00.0'
+    end: '0:10.0'
+    note: '''Crickets (Awkward Silence)'' 10초 효과음, 소리 크기로 전 구간 재생 확인(작은 소리 -37dB, 쓸 때 이득 올릴 것).'
+  local: null
+meaning: 조용할 때 귀뚜라미 소리 - 분위기 썰렁
+explain: 조용한 정적 위에 귀뚜라미 울음소리를 깔아 분위기가 썰렁함을 보여 주는 만화·예능 편집 관행. 농담에 아무 반응이 없을 때 쓴다.
+meaning_en: Crickets chirping in silence — the mood fell flat and nobody reacted.
+emotion:
+- 썰렁
+- 어색
+use_when:
+- 농담 던졌는데 반응 없는 컷 2초 정적 위에
+- 친구가 대답 안 하는 컷
+- 아재개그를 던졌는데 면접관이 무표정으로 쳐다볼 때
+- 조별 발표 뒤 질문 있느냐고 물었는데 아무도 손을 안 들 때
+- 건배사를 했는데 회식 자리가 갑자기 조용해질 때
+use_when_en:
+- Over 2 seconds of silence after a joke flops
+- When a friend doesn't reply
+- When your dad joke gets a blank stare from the interviewer
+- When nobody raises a hand after you ask for questions at the end of a presentation
+- When your toast makes the whole dinner table go quiet
+avoid:
+- 소리 없이 무음으로 처리하기(정적+귀뚜라미가 핵심)
+- 반응이 이미 있는 컷에 쓰기
+- 귀뚜라미를 너무 크게 틀어 음악을 덮기
+avoid_en:
+- Leaving it silent with no sound (silence + crickets is the point)
+- Using it on a shot that already has a reaction
+- Playing the crickets so loud they cover the music
+swap:
+  keep:
+  - 정적 + 귀뚜라미만
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 소리만(audio_only) 2초. 반응 없는 컷에 음악을 끊고 귀뚜라미만 -12dB 쯤으로 깐다. CC0 소스 사용.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: Freesound 같은 곳에 무료 소리가 많아요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people: []
+  works:
+  - 다람이의 복수(스폰지밥, 개그 무대 장면)
+  situations:
+  - 분위기 썰렁
+  - 침묵
+  - 아무 반응 없음
+  - 개그 실패
+  - 어색한 정적
+  - 관객 무반응
+  - 대답 없음
+  see:
+  - 귀뚜라미
+  - 곤충
+  topic:
+  - 효과음
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 스폰지밥
+  find:
+  - 썰렁한 분위기
+  - 아무도 웃지 않음
+  - 조용해진 순간
+  - 귀뚜라미 소리 효과음
+  - 개그 망했을 때
+  - 정적
+  - 어색한 침묵
+  - 대답 없을 때
+variants:
+- text: crickets
+  note: '위키백과 Cricket(insect): ''so quiet that you can hear crickets''를 줄여 ''crickets''만으로 완전한 침묵을 뜻함'
+  src: https://en.wikipedia.org/wiki/Cricket_(insect)
+  use: false

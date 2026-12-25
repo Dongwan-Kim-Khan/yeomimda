@@ -1,0 +1,144 @@
+id: works-on-my-machine
+name:
+  ko: 내 컴퓨터에선 되는데
+  en: Works on My Machine
+aliases:
+- Works on my machine
+- 내 컴에선 되는데
+- It works on my machine
+kind: image
+origin:
+  region: global
+  source: Joseph Cooney 풍자 글(2007-02) · Jeff Atwood Coding Horror 인증 배지(2007-03)
+  year: 2007
+  who: Joseph Cooney, Jeff Atwood
+  line: Works on my machine
+  look: 초록 체크 표시가 붙은 가짜 품질 인증 배지(Works on My Machine Certified) 또는 어깨 으쓱하는 개발자 짤.
+  verified: web
+  src: https://blog.codinghorror.com/the-works-on-my-machine-certification-program/
+  src2: https://www.inflearn.com/pages/inflearnsnack-6-20220802
+fetch:
+  query:
+  - works on my machine badge meme
+  - 내 컴퓨터에선 되는데 짤
+  urls:
+  - url: https://blog.codinghorror.com/the-works-on-my-machine-certification-program/
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://storage.ghost.io/c/eb/aa/ebaa2665-01a8-4415-8825-69d1f0e8fd19/content/images/2025/05/works-on-my-machine-v2-2025-jon-galloway-1.png
+  page: https://blog.codinghorror.com/the-works-on-my-machine-certification-program/
+  file: cache/_templates/works-on-my-machine.png
+  size:
+  - 1084
+  - 1080
+  blank: false
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 원본 출처(Coding Horror 블로그)에 실린 노란 별 배지 'works on my machine' 공식 이미지(투명 PNG). imgflip·KYM엔 배지 템플릿 없음.
+meaning: 내 자리에선 멀쩡했다는 개발자의 단골 변명
+explain: 2007년 조지프 쿠니의 아이디어를 받아 제프 앳우드가 블로그에 '내 컴퓨터에선 된다' 인증 배지를 올리며 알려졌다. 내 환경에서는 돌아가는 프로그램이 다른 곳에서 터지는 상황을 비꼰다.
+  남의 자리에서만 안 될 때 쓴다.
+meaning_en: 'The classic developer excuse: it works on my machine.'
+emotion:
+- 황당
+- 뻔뻔
+- 공감
+use_when:
+- 내 노트북에선 예쁘던 발표 자료가 강의실 컴퓨터에서 다 깨질 때
+- 조교님 컴퓨터에서만 과제 코드가 안 돌아갈 때
+- 집 프린터로는 잘 나오던 파일이 인쇄소에서 밀릴 때
+- 내 폰에선 열리는 링크가 친구 폰에선 안 열릴 때
+use_when_en:
+- When slides that looked great on your laptop break on the classroom PC
+- When your code fails only on the grader's computer
+- When a file that printed fine at home shifts at the print shop
+- When a link opens on your phone but not your friend's
+avoid:
+- 비개발자 대상 영상에서 설명 없이 영문 전문용어로만 쓰기
+avoid_en:
+- Only English jargon, unexplained, in videos for non-developers
+swap:
+  keep:
+  - '''내 컴퓨터에선 되는데''라는 책임 회피 톤'
+  - 체크 배지나 무심한 표정
+  change:
+  - 배포·발표·제출 대상(내 폰에선, 내 크롬에선 등)만 바꿔 사용
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 오류 화면 뒤에 태연한 얼굴을 붙이고, 초록 도장 모양의 '내 컴에선 됨'을 쾅 찍는다.
+  example:
+    situation: 내 컴퓨터에선 되는데 배포하니까 터짐
+    text: '인증: 내 컴퓨터에선 완벽하게 작동함'
+    situation_en: Works on my machine, blew up on deploy
+    text_en: 'Verified: works perfectly on my machine'
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: Coding Horror 배지는 CC 라이선스로 배포돼요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Jeff Atwood
+  - Joseph Cooney
+  works:
+  - Coding Horror
+  situations:
+  - 배포 실패
+  - 버그
+  - 환경 차이
+  - 오류
+  - 책임 회피
+  see:
+  - 초록 체크
+  - 인증 배지
+  topic:
+  - 컴퓨터·개발
+  - 회사
+  find:
+  - 내 컴퓨터에선 돼
+  - 개발자 변명
+  - 서버에서만 터짐
+  - 로컬에선 정상
+  - 체크 표시 배지
+  - 배포하니 안 됨
+  - 다른 PC에선 오류
+  - 전설의 변명
+variants:
+- text: 제컴에선 되는데요? 님 혹시 컴 초보임?
+  note: 루리웹 유머 게시판 글 제목(2026-03-24)
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/74571138
+  best: true
+  text_en: Works on my computer? Are you a computer newbie?
+  note_en: Ruliweb humor board post title (2026-03)
+- text: works on my machine
+  note: Coding Horror 원문 인증 배지 문구
+  src: https://blog.codinghorror.com/the-works-on-my-machine-certification-program/
+  use: false
+- text: The “Works on My Machine” Certification Program
+  note: 'Coding Horror 원문(2007-03-15): Jeff Atwood가 가짜 품질 인증 배지를 만들어 풍자한 블로그 글 제목'
+  src: https://blog.codinghorror.com/the-works-on-my-machine-certification-program/
+  note_en: 'Coding Horror (2007-03-15): Jeff Atwood''s satire post title'
+- text: Brand your app with your shiny new Works on My Machine badge.
+  note: 'Coding Horror 원문(2007-03-15): F5로 한 번만 실행해 보고 커밋한 뒤 인증 배지를 붙이라는 풍자 문구'
+  src: https://blog.codinghorror.com/the-works-on-my-machine-certification-program/
+  note_en: 'Coding Horror (2007-03-15): satire — F5 once, commit, badge'
+- text: 저렇게 하다가 안되면 , 제컴에선 잘 되는데욥 하고 ㅌㅌ 해야함
+  note: 루리웹 유머 게시판 '사무실에서 문제를 해결하는 표준 자세' 글의 베스트 댓글(2026-08-20)
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/76378260
+  text_en: If that fails, just say 'works fine on my PC' and run
+  note_en: Ruliweb best comment (2026-08) on office fixes

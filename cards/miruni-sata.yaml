@@ -1,0 +1,139 @@
+id: miruni-sata
+name:
+  ko: 미룬이 사태
+  en: null
+aliases:
+- 미룬이
+- 미룬이 챌린지
+- 미룬이 떼창 사태
+kind: scene
+origin:
+  region: kr
+  source: 과나가 프로듀싱한 노래 '미룬이' 무대(2024년)
+  note: 할 일을 미루는 자신을 '미룬이'라 부르며 놀리기도 한다.
+  year: 2024
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/112
+fetch:
+  query:
+  - 미룬이 사태
+  urls:
+  - url: https://www.youtube.com/watch?v=uU608EJc5vE
+    start: '1:57.7'
+    end: '2:12.0'
+    note: '[이제규] 유튜브 팬페스트 코리아 2024 미룬이 cut, 2분25초. 사태 순간 = 1:57.7~2:12.0(원하면 정적 후 멘트까지 2:24).'
+  - url: https://www.youtube.com/watch?v=yx1z7MbbKyM
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=kWpQWT-iOu0
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=kUzPtfx7N_I
+    start: null
+    end: null
+    note: '''팬미팅 미룬이 사태'' 63초 클립. 대안 uU608EJc5vE 유튜브 팬페스트 코리아 2024 미룬이 cut 145초(이제규)'
+  local: null
+meaning: 떼창을 유도했다가 정적만 흐른 무대 순간
+explain: 과나가 프로듀싱한 노래 '미룬이' 무대에서 가수가 곡 이름을 외치며 따라 해 달라고 했지만 관객이 조용했던 장면이다. 2024년 숏폼에서 돌았고, 호응을 기대했다가 혼자 민망해졌을 때
+  쓴다.
+meaning_en: A meme from an awkward stage moment where trying to get the crowd to sing along failed badly.
+emotion:
+- 민망
+- 갑분싸
+use_when:
+- 축제 사회자가 소리 질러 달라 했는데 조용할 때
+- 건배사를 외쳤는데 아무도 잔을 안 들 때
+- 발표 중 던진 농담에 강의실이 얼었을 때
+- 과제를 또 내일로 넘기며 스스로를 놀릴 때
+use_when_en:
+- When the festival host asks for noise and gets silence
+- When you shout a toast and nobody lifts a glass
+- When your presentation joke freezes the room
+- When you push the assignment to tomorrow yet again
+avoid:
+- 실존 가수·팬을 조롱하는 쪽으로 쓰기
+- 떼창 실패가 아닌 일반 실수에 쓰기
+- 무대 영상 원본을 길게 쓰기(저작권)
+avoid_en:
+- Using it to mock the real singer or fans
+- A general mistake rather than a failed sing-along
+- Using the original stage footage at length (copyright)
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 크게 외친 직후 모든 소리를 끄고 무표정한 관객 컷을 2초 가만히 둔다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2024-9
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이제규
+  - 과나(GWANA)
+  works:
+  - 미룬이(이제규, Prod. 과나)
+  - 팬페스트 코리아 2024
+  situations:
+  - 갑분싸
+  - 떼창 실패
+  - 미루기
+  - 어색한 정적
+  - 무반응
+  - 자조
+  - 공연
+  see:
+  - 무대
+  - 관객
+  - 가수
+  topic:
+  - 노래
+  - 덕질
+  - 코미디
+  from:
+  - 미룬이
+  - 팬페스트 코리아
+  find:
+  - 떼창 실패
+  - 관객 호응 없음
+  - 갑분싸 무대
+  - 노래 따라 안 부름
+  - 페스티벌 민망한 순간
+  - 호응 유도 실패
+  - 무대 분위기 싸늘
+  - 민망한 공연
+variants:
+- text: 그냥 요즘 보면 쇼미에서 미룬이 사태 볼수도 있겠다는..ㅇㅇ
+  note: 디시 힙합 갤러리, 경연 무대 걱정
+  text_en: The way things look, we might get a Miruni incident on Show Me The Money..
+  note_en: DC hip-hop gallery, worrying about a contest stage
+  src: https://gall.dcinside.com/board/view/?id=hiphop_new1&no=3656667
+- text: 미룬이 사태를 간접체험하는 기분임
+  note: 디시 학원 갤러리, 수업 분위기가 싸할 때
+  text_en: Feels like I'm living through the Miruni incident
+  note_en: DC academy gallery, when the class goes dead silent
+  src: https://gall.dcinside.com/mgallery/board/view/?id=dshw&no=305522
+  best: true
+- text: 미룬이!! 미룬이!! 이거 우리나라 사람 얼마나알음?
+  note: '디시 만화갤 글 제목: 원작 장면 대사를 외치며'
+  src: https://gall.dcinside.com/board/view/?id=comic_new6&no=7192393
+  text_en: 미룬이 (Miruni)!! Miruni!! How many Koreans know this?
+  note_en: DC manga gallery title, shouting the original line

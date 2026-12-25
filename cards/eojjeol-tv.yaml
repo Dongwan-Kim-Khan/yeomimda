@@ -1,0 +1,166 @@
+id: eojjeol-tv
+name:
+  ko: 어쩔티비
+  en: Eojjeol TV
+aliases:
+- 저쩔티비
+- 안물티비
+- 안궁티비
+- 뇌절티비
+- 우짤래미
+- 저짤래미
+- 쿠쿠루삥뽕
+- 어쩔저쩔
+- so whaTV
+kind: line
+origin:
+  region: kr
+  source: 10대 초중고생 사이에서 시작, 유튜브·커뮤니티로 확산
+  year: 2021
+  who: 10대
+  line: 어쩔티비
+  look: '''어쩔 ○○'' 뒤에 전자제품을 붙여 상대를 약올리는 틀(저쩔티비 등)'
+  verified: web
+  src: https://namu.wiki/w/%EC%96%B4%EC%A9%94%ED%8B%B0%EB%B9%84
+fetch:
+  query:
+  - 어쩔티비 유래
+  - 어쩔티비 저쩔티비
+  urls: []
+  local: null
+meaning: 상대 말을 차단하고 조롱하는 말. 어쩌라고
+explain: '''어쩔 ○○'' 뒤에 전자제품 이름을 붙여 상대 말을 ''어쩌라고'' 하며 조롱하는 말. 2021년 10대 사이에서 시작돼 ''저쩔티비'' 등으로 변형됐고, 상대 말을 무시하며 받아칠
+  때 쓴다.'
+meaning_en: '''So what?'' — shutting down and mocking what someone says.'
+emotion:
+- 약올림
+- 무시
+use_when:
+- 상대 말을 무시하며 받아치는 장면
+- 룸메이트의 잔소리를 못 들은 척 받아칠 때
+- 친구가 내 선택을 놀리자 장난으로 되받아칠 때
+- 동생이 잔소리하는 나에게 대놓고 대꾸할 때
+use_when_en:
+- Brushing off what someone said
+- Brushing off your roommate's nagging as if you didn't hear
+- Playfully snapping back when a friend mocks your choice
+- When your little sibling talks back to your nagging
+avoid:
+- 옛날 10대 말투인데 요즘 유행처럼 쓰기
+- 상대를 진짜로 조롱하는 상황
+- '''어쩔 ○○'' 틀을 풀어서 설명하기'
+avoid_en:
+- Using it as if it were a current trend
+- Situations where you truly mock the other person
+- Explaining the '어쩔 ○○' pattern
+swap:
+  keep:
+  - 어쩔 + 전자제품 틀
+  change:
+  - 붙이는 낱말
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 상대 말을 무시하며 받아치는 컷에 문구만 박에 맞춰. 소리 없음. 낡은 말투라 사용 전 알린다.
+  example:
+    situation: 엄마가 방 치우라고 함
+    text: 어쩔티비
+    situation_en: Mom tells me to clean my room
+    text_en: 어쩔티비 (so what?)
+tts:
+  ok: true
+  read: '**어쩔**~ 티비~'
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: 지금 쓰면 낡은 10대 말투로 들려요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 신혜선(SNL 코리아 2022-01 시전)
+  - 백지헌(프로미스나인)
+  - 레이(IVE)
+  works:
+  - SNL 코리아(2022-01)
+  - TVING(2022 만우절 '어쩔티빙')
+  - '뮤지컬 민쩌미: 사랑해요 엄마!'
+  - 빨간풍선
+  situations:
+  - 대화 차단
+  - 조롱
+  - 약올리기
+  - 10대 유행어
+  - 어쩌라고
+  - 맞받아치기
+  see:
+  - TV
+  - 전자제품
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  - 예능
+  from:
+  - SNL 코리아
+  find:
+  - 어쩌라고
+  - 약 올리는 말
+  - 상대 말 무시
+  - TV 붙이는 말
+  - 초딩 유행어
+  - 저쩔티비
+  - 놀리는 말투
+  - 대꾸하기 싫을 때
+variants:
+- text: 닭값 오를때는 양 줄이더니 내리니까 어쩔티비
+  note: 루리웹 유머 게시판 글 제목. 값 내렸는데도 양은 그대로인 걸 '어쩌라고' 식 배짱으로 비꼼
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/76691148
+  text_en: They cut portions when chicken prices rose; now prices fell and it's 어쩔티비 (so what?)
+  note_en: Ruliweb humor title; mocks portions staying small
+- text: 어쩔냉장고 / 어쩔청소기 / 어쩔컴퓨터 / 저쩔에어컨
+  note: TV 자리에 전자제품 등 맥락 없는 낱말을 붙임
+  src: https://namu.wiki/w/%EC%96%B4%EC%A9%94%ED%8B%B0%EB%B9%84
+  use: false
+- text: 저쩔티비
+  note: 받아치는 방법
+  src: https://namu.wiki/w/%EC%96%B4%EC%A9%94%ED%8B%B0%EB%B9%84
+  use: false
+- text: 어쩔티빙
+  note: 2022 만우절 TVING 모든 SNS 프로필 이름
+  src: https://namu.wiki/w/%EC%96%B4%EC%A9%94%ED%8B%B0%EB%B9%84
+  use: false
+- text: 어쩔코르키
+  note: 리그 오브 레전드 챔피언 코르키를 후반 사기일 때 부르는 말, '저쩔미사일' 등과 이어 씀
+  src: https://namu.wiki/w/%EC%96%B4%EC%A9%94%ED%8B%B0%EB%B9%84
+  use: false
+- text: 어쩔수국?
+  note: 쿠키런 오븐브레이크 수국맛 쿠키 패러디
+  src: https://namu.wiki/w/%EC%96%B4%EC%A9%94%ED%8B%B0%EB%B9%84
+  use: false
+- text: 어쩔티비? 난 리센느가 제일 좋음
+  note: 남이 뭐라든 상관없다는 글 제목(디시 걸그룹 갤)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kpopgirlgroup&no=2361022
+  best: true
+  text_en: 어쩔티비 (so what)? I like RESCENE the most
+  note_en: 'DC girl-group gallery title: don''t care what others say'
+- text: 그타6 디테일한건 맞는데 어쩔티비임
+  note: '''그래서 어쩌라고''라는 뜻으로 쓴 글 제목(디시)'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=aoegame&no=32137143
+  text_en: Sure, GTA 6 is detailed, but 어쩔티비 (so what?)
+  note_en: DC Inside post title, used as "so what?"
+- text: 어쩔티비로 말싸움 할 때!!
+  note: 상황극 영상 제목 앞부분([딩굴딩굴])
+  src: https://www.youtube.com/watch?v=-UMSeAKI3dU
+  text_en: When you argue using 어쩔티비 (so what?)!!
+  note_en: start of a skit video title
+- text: 캐릭터는 완벽한데 니가 똥손인걸 어쩔티비ㅋㅋㅋ
+  note: 루리웹 유머 게시판 글 제목. 게임 개발자의 태도를 한 줄로 흉내 낸 말
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/76678473
+  text_en: The character's perfect, you just have clumsy hands, 어쩔티비 (so what?) lol
+  note_en: Ruliweb humor title mimicking a game dev's attitude

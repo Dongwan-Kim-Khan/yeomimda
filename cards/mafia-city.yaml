@@ -1,0 +1,108 @@
+id: mafia-city
+name:
+  ko: 마피아 시티
+  en: Mafia City (That's how Mafia Works)
+aliases:
+- That's how Mafia Works
+- Lv.1 Crook
+- Lv.35 Boss
+- 마피아시티 광고
+kind: scene
+origin:
+  region: global
+  source: 모바일 게임 〈Mafia City〉 해외 광고
+  year: 2018
+  who: ''
+  line: That's how Mafia Works
+  look: 초라한 레벨 1 캐릭터가 엉뚱한 행동으로 순식간에 레벨 35 보스로 변하는 과장된 게임 광고
+  verified: checked
+  src: https://namu.wiki/w/Mafia%20City
+  src2: https://knowyourmeme.com/memes/thats-how-mafia-works
+fetch:
+  query:
+  - Mafia City That's how mafia works
+  - 마피아 시티 광고
+  urls:
+  - url: https://www.youtube.com/watch?v=Yke9BhP1uks
+    start: '0:12.0'
+    end: '0:19.5'
+    note: Lv.1 Crook(오토바이)에서 Lv.10 Hitman(스포츠카)을 거쳐 Lv.35 Boss(탱크)로 바뀌는 원본 게임 광고 장면
+  local: null
+meaning: 말도 안 되는 전개로 갑자기 신분이 수직 상승하는 과장 광고 패러디
+explain: 모바일 게임 〈Mafia City〉의 과장 광고를 2018년 12월 한 유튜버가 놀리면서 밈이 됐다. 'Lv.1' 졸개가 황당한 일을 거쳐 순식간에 'Lv.35' 보스가 되고 'That's
+  how Mafia Works'라는 문구가 붙는 식이다. 터무니없는 과정으로 큰 결과를 냈다고 농담할 때 쓴다.
+meaning_en: A parody of absurd mobile-game ads where a 'Lv.1 Crook' instantly turns into a 'Lv.35 Boss', captioned
+  'That's how Mafia Works.'
+emotion:
+- 황당함
+- 과장
+- 웃김
+use_when:
+- 과제 표지 글꼴만 바꿨는데 교수님이 칭찬해 줬을 때
+- 자취방 정리하다 동전 몇 개 찾고 부자 된 기분일 때
+- 조별 과제에서 발표 한 번 맡았다가 팀 에이스로 불릴 때
+- 운 좋게 게임 뽑기 한 번에 최고 등급이 나왔을 때
+use_when_en:
+- When only fixing the cover font somehow earns praise from a professor
+- When finding spare coins while cleaning feels like becoming rich
+- When presenting once turns you into the unofficial team MVP
+- When pulling the rarest item on a single lucky gacha try
+avoid:
+- 폭력이나 범죄를 미화하는 진지한 맥락
+- 게임 광고 원본 영상과 삽입곡을 상업 콘텐츠에 그대로 쓰기
+avoid_en:
+- Serious contexts glorifying crime or violence
+- Reusing the original ad footage or music track commercially
+swap:
+  keep:
+  - 캐릭터 머리 위 레벨 숫자(Lv.1→Lv.35)
+  - 어이없는 급변 전개와 영문 결말 문구
+  change:
+  - 레벨 이름과 성장 계기
+edit:
+  layout: hero
+  sec: 7.5
+  audio: original
+  note: 초록색 'Lv.1'과 금색 'Lv.35' 머리 위 자막만 흉내 내도 원본 없이 바로 패러디가 살아난다.
+  example:
+    situation: 지갑 속 만 원짜리 하나 발견하고 자신감이 치솟을 때
+    text: Lv.1 빈털터리 → Lv.35 재벌
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2019-01
+risk:
+  level: high
+  note: 게임 광고 원본과 삽입된 음악 저작권이 회사 쪽에 있어, 레벨 UI만 따라 만드는 편이 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - Mafia City
+  situations:
+  - 성공
+  - 과장
+  - 반전
+  - 운
+  see:
+  - 레벨 숫자
+  - 정장 남자
+  - 모바일 광고
+  topic:
+  - 게임
+  - 광고
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - Mafia City
+  find:
+  - 레벨 1에서 레벨 35 보스 되는 광고
+  - 엉뚱한 게임 광고 패러디
+  - 마피아 일처리 방식 밈
+  - 신분 상승 과장 모바일 광고

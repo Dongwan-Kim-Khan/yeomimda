@@ -1,0 +1,106 @@
+id: tteongjang
+name:
+  ko: 텅장
+  en: Empty Bank Account (Teongjang)
+aliases:
+- 텅 빈 통장
+- 월급텅장
+kind: line
+origin:
+  region: kr
+  source: 2010년대 전후 온라인·직장인 신조어
+  year: null
+  who: null
+  line: 텅장
+  look: 잔액 0원대 은행 앱 화면 옆에 붙는 짧은 자막
+  verified: web
+  src: https://www.shinailbo.co.kr/news/articleView.html?idxno=5076318
+  src2: https://www.yugacrew.com/yugawiki/%ED%85%85%EC%9E%A5
+fetch:
+  query:
+  - 텅장 뜻
+  - 텅장 짤
+  urls: []
+  local: null
+meaning: 돈이 다 빠져나가 텅 비어 버린 통장
+explain: '''텅 비다''의 텅과 통장을 합친 말이다. 월급이나 용돈이 카드값, 월세, 공과금으로 빠져나가 잔액이 거의 없는 통장을 스스로 웃으며 부른다. 쇼핑하거나 돈을 잔뜩 낸 뒤 바닥난 계좌를
+  보여 줄 때 쓴다.'
+meaning_en: A portmanteau of 'empty' and 'bankbook,' joking about an account drained right after payday by bills
+  and spending.
+emotion:
+- 자조
+- 허탈
+- 공감
+use_when:
+- 월급이 들어온 지 하루 만에 카드값과 월세로 다 빠져나갔을 때
+- 세일 기간 쇼핑을 마치고 은행 앱 잔액을 확인한 직후
+- 모임 정산을 끝낸 뒤 남은 돈이 몇천 원뿐일 때
+- 명절 선물과 축의금이 겹친 달에 가계부를 쓸 때
+use_when_en:
+- When rent and card bills wipe out your paycheck the day after payday
+- Right after checking your balance following a big sale spree
+- When you have only a few thousand won left after splitting group bills
+- Balancing your budget in a month packed with gifts and wedding envelopes
+avoid:
+- 개인 계좌번호·잔액·신상 정보가 노출되는 캡처
+- 과도한 빚이나 사채를 가볍게 조장하는 홍보 글
+avoid_en:
+- Screenshots that leak real account numbers or personal info
+- Promotions that make heavy debt or predatory loans sound lighthearted
+swap:
+  keep:
+  - 빈 통장 상태를 텅과 통장의 말장난으로 비트는 느낌
+  change:
+  - 통장이 비게 된 지출 이유
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 실제 계좌 화면은 가리고 가짜 숫자 그래픽으로 0원을 찍어 주면 깔끔하다.
+  example:
+    situation: 월급 다음 날 자동이체 알림이 연달아 울릴 때
+    text: 통장 아니고 텅장 됐습니다
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 가벼운 말장난 신조어지만 실제 계좌 화면을 올릴 땐 개인정보를 꼭 가려 주세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 월급날
+  - 잔액 부족
+  - 쇼핑
+  - 지출
+  see:
+  - 은행 앱
+  - 영수증
+  topic:
+  - 줄임말·신조어
+  - 돈
+  - 회사
+  - 쇼핑
+  - 경제·주식
+  from:
+  - 한국 인터넷
+  find:
+  - 잔액 없는 통장 줄임말
+  - 월급 스쳐 가는 통장
+  - 돈 다 쓰고 남은 계좌
+variants:
+- text: 월급은 통장을 스칠뿐…'텅장'
+  note: 신아일보 2026년 기사 제목에서 월급 소진을 비유하며 쓴 표현
+  src: https://www.shinailbo.co.kr/news/articleView.html?idxno=5076318
+  text_en: Paychecks only brush past the account... 'empty bankbook'
+  note_en: Used in a 2026 Shin-A Ilbo headline about fast post-payday depletion.

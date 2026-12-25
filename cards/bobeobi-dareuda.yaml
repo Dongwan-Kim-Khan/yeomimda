@@ -1,0 +1,110 @@
+id: bobeobi-dareuda
+name:
+  ko: 보법이 다르다
+  en: On another level (different footwork)
+aliases:
+- 보법부터 다르다
+- 보법이 다름
+- 보법이 남다르다
+kind: line
+origin:
+  region: kr
+  source: 무술 용어 '보법'에서 온 인터넷 유행어 (스트리머 한동숙 팬카페 글에서 시작됐다고 알려짐)
+  year: null
+  who: 인터넷 유행어
+  line: 보법이 다르다
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EB%B3%B4%EB%B2%95
+  src2: https://letter.wepick.kr/post/1460
+fetch:
+  query:
+  - 보법이 다르다 뜻
+  urls: []
+  local: null
+meaning: 실력이나 방식이 남들과 차원이 다를 정도로 독특함
+explain: '''보법''은 원래 무술에서 발 움직임을 뜻하는 말이다. 스트리머 한동숙의 팬카페 글에서 축구 선수를 두고 쓴 ''보법이 다름''이 퍼진 것으로 알려졌다. 실력이 남다르거나 상상 못
+  한 행동을 하는 사람을 보고 감탄하거나 놀릴 때 쓴다.'
+meaning_en: Borrowed from martial arts 'footwork,' used online to say someone's skill or antics are on a totally
+  different level.
+emotion:
+- 감탄
+- 칭찬
+- 놀람
+- 비꼼
+use_when:
+- 조별 과제 첫 회의부터 완벽한 초안을 가져온 조원을 볼 때
+- 연애 고수 친구가 자연스럽게 분위기를 이끄는 걸 볼 때
+- 신입인데도 일 처리를 노련하게 끝낸 동료를 칭찬할 때
+- 게임에서 예상 못 한 동선으로 상대를 압도하는 장면을 볼 때
+- 남들은 상상 못 할 기발하거나 황당한 핑계를 들었을 때
+use_when_en:
+- When a teammate brings a polished draft to the very first group meeting
+- When a smooth friend effortlessly leads the mood on a group hangout
+- When praising a new hire who already handles tasks like a pro
+- When a player outplays everyone with an unexpected route
+- When someone drops an excuse so wild nobody else would think of it
+avoid:
+- 진지한 추모나 사과문처럼 격식이 필요한 글
+- 맥락 없이 비하 욕설을 덧붙이는 댓글
+avoid_en:
+- Formal statements like apologies or memorials
+- Comments tacking insults onto the phrase without context
+swap:
+  keep:
+  - '''보법이'' + ''다르다·남다르다'' 구조'
+  change:
+  - 앞에 놓는 칭찬·놀림 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 압도적인 결과나 뜻밖의 행동이 드러나는 순간 짧은 리액션 자막으로 붙인다.
+  example:
+    situation: 벼락치기 하루 만에 만점 받은 친구 성적표를 볼 때
+    text: 진짜 보법이 다르다
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 말로만 쓰는 유행어라 저작권 걱정 없이 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 칭찬
+  - 감탄
+  - 실력 차이
+  - 독특함
+  - 주접
+  see:
+  - 댓글
+  - 자막
+  topic:
+  - 말투·대사
+  - 게임
+  - 줄임말·신조어
+  from:
+  - 무협 용어
+  find:
+  - 클래스가 다르다 신조어
+  - 수준이 다르다 요즘 말
+  - 남다르다 커뮤니티 말
+  - 무협에서 온 칭찬 밈
+  - 보법 뜻 유행어
+variants:
+- text: 새해부터 보법이 다른 요즘 트렌드 알려 드려요!
+  note: 마케팅 뉴스레터 소마코(위픽레터) 제목
+  src: https://letter.wepick.kr/post/1460
+  text_en: Here are the new year trends already on a different level!
+  note_en: Headline from marketing newsletter Somako (Wepick Letter)

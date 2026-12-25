@@ -1,0 +1,136 @@
+id: annyeonghasyeossseyo
+name:
+  ko: 안녕하셨쎄요 (쎄요체)
+  en: Annyeonghasyeossseyo
+aliases:
+- 쎄요체
+- 안녕하셨쎄요
+- 시청자 여러분 안녕하셨쎄요
+- 안녕하셨셰요
+- 안녕갑쎄요
+kind: line
+origin:
+  region: kr
+  source: 무한도전 (MBC, 2007)
+  year: 2007
+  who: 박명수
+  line: 시청자 여러분 안녕하셨쎄요? / 비 많이 오는데 괜찮으셥쎄요?
+  look: 어미를 '쎄요?'로 바꿈
+  verified: checked
+  src: https://namu.wiki/w/%EC%8E%84%EC%9A%94%EC%B2%B4
+  src2: null
+fetch:
+  query:
+  - 무한도전 안녕하셨쎄요 박명수 쎄요체
+  urls:
+  - url: https://www.youtube.com/watch?v=4a1X2FiTy3I
+    start: '6:54.8'
+    end: '7:00.6'
+    note: 'MBCentertainment(공식) — 무한도전 가을 운동회 특집(2007-10-06) 중 박명수 ''시청자 여러분 안녕하셨쎄요'' 유행어 장면 (자막: 시청자 여러분 안녕하셨어요)'
+  local: null
+meaning: 박명수 말실수에서 나온 말투 밈
+explain: 〈무한도전〉에서 박명수가 '안녕하셨쎄요?'처럼 말끝을 '쎄요'로 꼬아 말한 데서 나온 말투. 인사나 말을 일부러 어색하게 꼬아서 할 때 쓴다.
+meaning_en: A speech-style meme from Park Myung-soo's slip of the tongue (a garbled 'how have you been?').
+emotion:
+- 어색
+- 웃김
+use_when:
+- 인사하는 첫 컷
+- 말투 꼬이는 장면
+- 온라인 수업 시작 인사를 일부러 이상하게 꼬아서 할 때
+- 출근하자마자 동료에게 장난스럽게 어색한 인사를 건넬 때
+- 친구 부모님께 인사하다가 말이 꼬여 버렸을 때
+use_when_en:
+- The opening greeting shot
+- Scenes where someone's words get tangled
+- When you deliberately mangle the greeting at the start of an online class
+- When you greet a coworker with a deliberately awkward hello at work
+- When your words tangle while greeting a friend's parents
+avoid:
+- 박명수 흉내를 내며 실존 인물을 조롱하는 느낌
+- 어미 '-쎄요' 없이 평범한 인사로 쓰기
+- 진지한 공식 인사 자막
+avoid_en:
+- Imitating Park Myung-soo in a way that feels like mocking a real person
+- Using it as a plain greeting without the '-sseyo' ending
+- Captions for serious, formal greetings
+swap:
+  keep:
+  - 어미 '-쎄요'
+  change:
+  - 인사말 내용
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 인사·말실수 컷에 어미만 '-쎄요'로 바꾼 문구를 박에 맞춰 띄운다. TTS로 읽어도 되나 일부러 꼬인 억양을 살린다.
+  example:
+    situation: 릴스 첫인사
+    text: 여러분 안녕하셨쎄요?
+    situation_en: Opening greeting of a reel
+    text_en: Everyone, 안녕하셨쎄요? (garbled 'how have you been?')
+tts:
+  ok: true
+  read: 시청자 여러분 / **안녕하셨쎄요**~?
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 박명수
+  - 유재석
+  works:
+  - 무한도전
+  - 1박 2일
+  - 프로듀스 101 시즌2
+  situations:
+  - 인사
+  - 말투
+  - 말실수
+  - 당황
+  - 말장난
+  - 오프닝
+  - 유행어 뺏김
+  - 어미 바꾸기
+  topic:
+  - 예능
+  - 말투·대사
+  - 줄임말·신조어
+  from:
+  - 무한도전
+  - 무도
+  - 1박 2일
+  find:
+  - 어미를 쎄요로 바꾼 말투
+  - 안녕하세요 이상한 인사
+  - 말실수에서 나온 말투
+  - 시청자 여러분 인사
+  - 이상한 존댓말
+  - 박명수 말실수
+variants:
+- text: 안녕갑쎄요
+  note: 유재석에게 유행어를 뺏긴 박명수가 서부특집에서 만든 새 변형
+  src: https://namu.wiki/w/쎄요체
+  use: false
+- text: 안녕하쌉싸리와요 / 안녕갑디
+  note: 춘향전 특집에서 나온 변형, 이후 오픈채팅 '고독한 명수방'에서 재발굴
+  src: https://namu.wiki/w/쎄요체
+  use: false
+- text: 안녕하끼니 / 안녕하묘 / 안녕하드래용
+  note: 베리에이션 목록(안녕하묘는 신묘년용)
+  src: https://namu.wiki/w/쎄요체
+  use: false
+- text: 즐거우셨쎄요?
+  note: KBS 1박 2일에서 쓰다 유행어 남발 논란
+  src: https://namu.wiki/w/쎄요체
+  best: true
+  text_en: 즐거우셨쎄요? (Did you have fun? — in the garbled 쎄요 style)
+  note_en: Used on KBS 2 Days & 1 Night; criticized as catchphrase overuse

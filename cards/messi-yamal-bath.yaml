@@ -1,0 +1,148 @@
+id: messi-yamal-bath
+name:
+  ko: 메시와 야말 아기 목욕 사진
+  en: null
+aliases:
+- 메시 야말 목욕
+- 메시-야말 구도
+- 메시 아기 야말 목욕
+- 세대교체 짤
+kind: image
+origin:
+  region: kr
+  source: 2007년 유니세프 자선 화보 (2026 월드컵 결승을 앞두고 재조명)
+  note: 결승은 스페인이 1-0으로 이겼고, 야말이 눈물 흘리는 메시를 안아 주는 장면도 돌았다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/165
+fetch:
+  query:
+  - 메시와 야말 아기 목욕 사진
+  urls:
+  - url: https://www.youtube.com/watch?v=2jgRMkOt4T4
+    start: null
+    end: null
+    note: UNICEF USA(유니세프 공식, 88초, 2026-07-17) — 이미지 밈이라 영상 시각은 없음. 원본 사진은 2007년 유니세프 달력 촬영으로, 메시가 생후 6개월 아기(라민
+      야말)와 아기 엄마와 함께 포즈를 취한 것.
+  local: null
+template:
+  url: https://i.imgflip.com/awyslz.png
+  page: https://imgflip.com/memetemplate/660032855/Lamine-yamal-bath
+  file: cache/_templates/messi-yamal-bath.png
+  size:
+  - 1920
+  - 1397
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: imgflip 고화질 원본 사진(2007 유니세프 메시·아기 야말 목욕). 세대교체 밈
+meaning: 메시가 아기 야말을 씻기는 사진 짤
+explain: 유니세프가 2007년에 찍은 자선 화보에는 스무 살 메시가 갓난아기 야말을 목욕시키는 모습이 있다. 둘이 2026 월드컵 마지막 경기에서 맞붙게 되자 이 사진이 다시 돌았다. 키워 준
+  사람과 훌쩍 큰 후배가 겨룰 때 쓴다.
+meaning_en: When Spain beat Argentina in the 2026 World Cup final, a 19-year-old photo of Messi bathing baby Yamal
+  blew up as a 'changing of generations' meme.
+emotion:
+- 세대교체
+- 감동
+use_when:
+- 내가 게임을 가르친 동생에게 처음 졌을 때
+- 신입 때 챙겨 준 후배가 내 팀장이 됐을 때
+- 어릴 때 업어 준 조카가 나보다 키가 커졌을 때
+- 제자와 스승이 결승에서 만났을 때
+use_when_en:
+- When the kid you taught the game beats you for the first time
+- When the rookie you looked after becomes your boss
+- When the niece or nephew you carried outgrows you
+- When a teacher and student meet in the final
+avoid:
+- 실존 선수·아기를 놀리는 쪽으로 쓰기
+- 세대교체 맥락 없이 사진만 띄우기
+- 합성 사진을 진짜인 척 쓰기
+avoid_en:
+- Making fun of the real player or the baby
+- Showing the photo alone, without the 'changing generations' context
+- Passing off an edited photo as real
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 옛 사진을 먼저 보여 주고, 같은 구도의 지금 모습으로 컷을 바꿔 세월을 드러낸다.
+  example:
+    situation: 신입생 때 챙겨 준 후배가 과탑
+    text: (19년 전 목욕 사진 구도)
+    situation_en: The junior I looked after as a freshman is top now
+    text_en: (framed like the bath photo from 19 years ago)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-7
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 리오넬 메시
+  - 라민 야말
+  works:
+  - 2007 유니세프 자선 화보
+  - 2026 북중미 월드컵
+  situations:
+  - 세대교체
+  - 후배에게 추월당함
+  - 스승과 제자
+  - 직장
+  - 학교
+  - 운명적 대결
+  - 월드컵
+  see:
+  - 아기
+  - 축구선수
+  - 욕조
+  - 축구
+  topic:
+  - 축구
+  - 스포츠
+  - 비교·대결
+  from:
+  - 2026 월드컵
+  - 유니세프
+  find:
+  - 세대교체 사진
+  - 아기 씻겨 주는 선수
+  - 목욕시키는 축구선수
+  - 아기와 스타
+  - 어릴 적 인연
+  - 월드컵 결승 짤
+  - 선배와 아기
+  - 옛 사진 재조명
+variants:
+- text: 메시가 씻겨주던 아기, 월드컵 결승전 상대로 “낭만 치사량”
+  note: KBS 유튜브 제목, 월드컵 결승 전
+  text_en: The baby Messi bathed is now his World Cup final opponent, a "lethal dose of romance"
+  note_en: KBS YouTube title before the World Cup final
+  src: https://www.youtube.com/watch?v=Hom2Wmz-uqk
+  best: true
+- text: '''목욕시킨 아기와 결승에서''…메시·야말, 19년 만에 월드컵서 재회'
+  note: 부산일보 기사 제목
+  text_en: '"In the final against the baby he bathed"… Messi and Yamal reunite after 19 years'
+  note_en: Busan Ilbo news headline
+  src: https://mobile.busan.com/view/busan/view.php?code=2026071615224516288
+- text: 드디어 성사된 목욕더비
+  note: 메시와 야말의 월드컵 맞대결을 목욕 사진에 빗댄 쇼츠 제목
+  src: https://www.youtube.com/watch?v=LdXQJPyDjJ8
+  text_en: The "bath derby" finally happens
+  note_en: Shorts title likening Messi vs Yamal to the bath photo

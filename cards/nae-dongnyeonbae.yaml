@@ -1,0 +1,100 @@
+id: nae-dongnyeonbae
+name:
+  ko: 내 동년배들 다 ○○
+  en: Everyone My Age Does X
+aliases:
+- 동년배 드립
+- 우리 동년배들
+- 나 20대인데 내 동년배들
+kind: line
+origin:
+  region: kr
+  source: 네이버 뉴스 댓글 (2018)
+  year: 2018
+  who: 댓글 작성자
+  line: 내 동년배들 다 ○○한다
+  look: (장면 없음)
+  verified: web
+  src: https://namu.wiki/w/%EB%8F%99%EB%85%84%EB%B0%B0%20%EB%93%9C%EB%A6%BD
+  src2: https://www.artinsight.co.kr/news/view.php?no=42198
+fetch:
+  query:
+  - 내 동년배들 다
+  - 동년배 드립
+  urls: []
+  local: null
+meaning: 세대 사칭 댓글 말투를 비틀어 과장되게 편드는 드립
+explain: 2018년 하반기 네이버 뉴스 댓글에서 청년이라면서 '동년배' 같은 어색한 말을 써 사칭을 의심받은 글에서 나왔다. '나 ○살인데 내 동년배들 다 ○○한다' 꼴로 인터넷에 퍼졌다. 내
+  취향을 또래 모두의 취향인 것처럼 너스레 떨며 우길 때 쓴다.
+meaning_en: A sarcastic Korean catchphrase mocking awkward age-impersonating comments online, now used playfully
+  to exaggerate popularity.
+emotion:
+- 비꼼
+- 과장
+- 유머
+use_when:
+- 좋아하는 인디 가수나 게임을 억지로 대세라고 띄울 때
+- 친구 사이에서 누가 봐도 옛날 유행을 당당하게 말할 때
+- 댓글에서 나이나 신분을 어색하게 강조하는 글을 놀릴 때
+- 동아리·팀원 모두가 공감한다는 듯 너스레 떨 때
+use_when_en:
+- When jokingly hyping up a niche artist or game as universally popular
+- When proudly defending an outdated trend among friends
+- When poking fun at suspicious 'as a 20-year-old' comments
+- When playfully claiming your whole group shares your taste
+avoid:
+- 실제 특정 세대·노인을 비하하거나 갈등을 부추기는 글
+- 정치 선동처럼 오해받을 수 있는 공식 채널 게시물
+avoid_en:
+- Posts that demean older generations or stir up age-based conflict
+- Official channel posts that could look like political astroturfing
+swap:
+  keep:
+  - '''동년배''라는 딱딱한 단어'
+  - 단정적인 '다 ○○한다' 어미
+  change:
+  - ○○ 자리(대상·행동)
+  - 앞의 나이
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 말풍선이나 댓글 캡처 모양의 자막으로 띄우면 원래 댓글 맛이 산다.
+  example:
+    situation: 추억의 플래시 게임을 밤새며 친구한테 추천할 때
+    text: 나 대학생인데 내 동년배들 다 슈게임 한다
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 말투만 빌린 표현이라 저작권 걱정은 없지만, 세대 비하로 읽히지 않게 조심해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 과장
+  - 주접
+  - 비꼼
+  - 세대 농담
+  see:
+  - 댓글 창
+  - 자막
+  topic:
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 네이버 뉴스 댓글
+  find:
+  - 나 20대인데 드립
+  - 청년 동년배 댓글 밈
+  - 요즘 애들 다 이거 한다 말투
+  - 나이 사칭 댓글 패러디

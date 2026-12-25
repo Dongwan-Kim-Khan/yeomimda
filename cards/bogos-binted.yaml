@@ -1,0 +1,97 @@
+id: bogos-binted
+name:
+  ko: bogos binted?
+  en: Bogos Binted?
+aliases:
+- photos printed
+- 보고스 빈티드
+kind: image
+origin:
+  region: global
+  source: 텀블러 문자 캡처 게시물
+  year: 2016
+  who: (익명 텀블러 이용자)
+  line: bogos binted?
+  look: 사진 인화했냐는 문자에 엉뚱하게 'bogos binted?'와 외계인 이모지로 답한 화면 캡처
+  verified: web
+  src: https://knowyourmeme.com/memes/bogos-binted
+  src2: https://www.urbandictionary.com/define.php?term=bogos+binted
+fetch:
+  query:
+  - bogos binted
+  - photos printed bogos binted
+  urls: []
+  local: null
+meaning: 말을 일부러 외계어처럼 뭉개 상대를 벙찌게 하는 부조리 농담
+explain: 2016년 7월 텀블러에 올라온 남매 문자 캡처에서 나왔다. 사진 인화했냐('photos printed?')는 질문에 'bogos binted?'라고 되묻고, 'what'이 오자 외계인
+  이모지(👽)만 보낸 대화다. 2018년부터 텀블러에서 패러디가 늘었고 2021년엔 더빙 영상으로도 퍼졌다. 뜬금없는 헛소리로 대답을 넘길 때 쓴다.
+meaning_en: An intentionally garbled reply to 'photos printed?' followed by an alien emoji, used for absurd non-sequiturs.
+emotion:
+- 황당
+- 엉뚱
+- 웃김
+use_when:
+- 밤새 과제하다 혀가 꼬여 엉뚱한 오타를 보냈을 때
+- 친구의 진지한 질문에 대답하기 귀찮아 헛소리로 넘길 때
+- 자다 깬 직후 온 전화에 알아들을 수 없는 말만 중얼거릴 때
+- 외계인이나 이상한 발음이 떠오르는 웃긴 말실수를 했을 때
+use_when_en:
+- When you're sleep-deprived on an assignment and type total gibberish
+- When you dodge a serious question from a friend with pure nonsense
+- When someone calls right after you wake up and you mumble incoherently
+- When someone slips up with a bizarre mispronunciation that sounds alien
+avoid:
+- 정확한 정보 전달이 필요한 공지·업무 메신저
+avoid_en:
+- Work chats or announcements that need clear information
+swap:
+  keep:
+  - 질문을 뭉갠 말 + '뭐?' + 외계인 이모지 박자
+  change:
+  - 앞쪽의 평범한 질문
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 두 마디 대사 뒤에 잠깐 정적을 주고 외계인 이모지(👽)를 크게 띄우면 맛있다.
+  example:
+    situation: 친구가 '레포트 프린트했어?'라고 물었는데 뇌가 멈췄을 때
+    text: bogos binted? 👽
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: 짧은 개인 문자 캡처 유래라 문구와 외계인 이모지 조합만 빌리면 부담 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 오타
+  - 헛소리
+  - 외계인
+  - 황당
+  see:
+  - 문자 캡처
+  - 외계인 이모지
+  topic:
+  - 영어권 밈
+  - 표정 짤
+  - 인터넷 문화
+  - 스마트폰·메신저
+  from:
+  - Tumblr
+  find:
+  - 외계인 이모지 문자 밈
+  - photos printed 뜻
+  - 보코스 빈티드
+  - 보고스 빈티드 뜻
+  - 엉뚱한 오타 밈

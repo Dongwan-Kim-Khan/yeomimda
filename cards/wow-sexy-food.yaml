@@ -1,0 +1,124 @@
+id: wow-sexy-food
+name:
+  ko: 와우 섹시푸드
+  en: WOW SEXY FOOD
+aliases:
+- 와우 섹시 푸드
+- 와우 섹시푸드
+kind: line
+origin:
+  region: kr
+  source: 유튜버 빵먹다살찐떡 영상(막내에게 유행어 배우기 2편)
+  year: 2024
+  who: 빵먹다살찐떡의 막내
+  line: 와우, 섹시 푸드🥵
+  look: null
+  verified: web
+  src: https://namu.wiki/w/WOW%20SEXY%20FOOD
+fetch:
+  query:
+  - 와우 섹시 푸드 빵먹다살찐떡
+  - 섹시푸드 유행어
+  urls: []
+  local: null
+meaning: 맛있는 음식이 앞에 있을 때 하는 말. 10~20대에서 유행
+explain: 유튜버 빵먹다살찐떡 영상에서 막내가 한 '와우, 섹시 푸드' 유행어. 맛있는 음식이 앞에 있을 때 하는 말로, 10~20대에서 유행했다.
+meaning_en: '''Wow sexy food'' — said when delicious food is in front of you; popular with teens and 20s.'
+emotion:
+- 식욕
+- 흥분
+- 웃음
+use_when:
+- 음식 나오는 장면
+- 먹방 컷 자막
+- 치킨이 막 도착해서 포장을 열 때
+- 뷔페에서 갓 구운 고기를 접시에 담을 때
+- 자취방에서 라면에 계란을 풀어 완성했을 때
+use_when_en:
+- Food arriving
+- Mukbang shot captions
+- When fried chicken arrives and you open the box
+- When you plate fresh grilled meat at a buffet
+- When you finish a ramen with a cracked egg in your room
+avoid:
+- 음식이 아닌 사람·장면에 말투를 그대로 얹기(성적 뉘앙스로 읽힘)
+- 유튜버 원본 영상·소리를 쓰기(저작권)
+- 어순을 바꿔 쓰기('와우, 섹시 푸드' 순서가 기준)
+avoid_en:
+- Using the line on people or scenes that aren't food (reads as sexual)
+- Using the YouTuber's original video or sound (the original is not used)
+- Changing the word order ('Wow, sexy food' is the standard)
+swap:
+  keep:
+  - '''와우 섹시 푸드'' 어순'
+  change:
+  - 음식 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2초. 음식이 나오는 컷 직후 띠 자막으로 띄운다. TTS는 기본 톤으로 짧게, 음식 컷은 한 박에 보여 주고 자막은 박에 맞춰 등장.
+  example:
+    situation: 시험 끝나고 삼겹살
+    text: 와우, 섹시 푸드🥵
+    situation_en: Pork belly after exams
+    text_en: Wow, sexy food 🥵
+tts:
+  ok: true
+  read: 와우 / **섹시** 푸드~
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2024-08
+risk:
+  level: low
+  note: 유튜버의 원본 영상은 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 빵먹다살찐떡의 막내
+  works:
+  - 빵먹다살찐떡(유튜브) 막내에게 유행어 배우기 2편
+  situations:
+  - 맛있는 음식
+  - 먹방
+  - 음식 앞 감탄
+  - 10~20대 유행어
+  - 군침
+  see:
+  - 음식
+  topic:
+  - 음식
+  - 줄임말·신조어
+  - 유튜버·스트리머
+  from:
+  - 빵먹다살찐떡
+  find:
+  - 맛있는 음식 앞에서
+  - 음식 감탄
+  - 10대 유행어
+  - 먹기 전 말
+  - 음식 보고 외침
+  - 맛있겠다 신조어
+  - 음식 칭찬하는 말
+  - 막내 유행어
+variants:
+- text: 와우 섹시푸드 섹시디저트🖤
+  note: 가수 X 글, 빵지순례 영상 소개
+  text_en: Wow sexy food, sexy dessert🖤
+  note_en: Singer's X post for a bakery-tour video
+  src: https://x.com/i/status/1888900634252128553
+  best: true
+- text: '진정한 섹시푸드!!! #햄부기'
+  note: 원주시 공식 쇼츠 제목, 햄버거 패러디
+  text_en: 'The true sexy food!!! #burger'
+  note_en: Wonju City's official Shorts title, a burger parody
+  src: https://www.youtube.com/shorts/DEk0DODoFLI
+- text: 7월 최고의 섹시푸드
+  note: 산림청 쇼츠 제목, 임산물 홍보
+  text_en: July's best sexy food
+  note_en: Korea Forest Service Shorts title promoting forest produce
+  src: https://www.youtube.com/shorts/UbREPDw42zk

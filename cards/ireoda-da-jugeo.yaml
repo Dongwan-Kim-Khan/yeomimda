@@ -1,0 +1,119 @@
+id: ireoda-da-jugeo
+name:
+  ko: 이러다 다 죽어
+  en: At this rate, we'll all die!
+aliases:
+- 이러다가는 다 죽어
+- 제발 그만해 이러다가는 다 죽어
+- 나 너무 무서워 이러다간 다 죽어
+kind: scene
+origin:
+  region: kr
+  source: 오징어 게임 시즌 1 (넷플릭스) 4화
+  year: 2021
+  who: 오일남(오영수 분)
+  line: 제발 그만해, 나 무서워, 이러다가는 다 죽어!
+  look: 숙소 철제 침대 꼭대기에 올라가 양손을 떨며 참가자들을 내려다보고 외치는 할아버지
+  verified: checked
+  src: https://namu.wiki/w/%EC%98%A4%EC%9D%BC%EB%82%A8
+  src2: https://www.mediapen.com/news/view/856725
+fetch:
+  query:
+  - 오징어게임 오일남 이러다 다 죽어
+  urls:
+  - url: https://www.youtube.com/watch?v=qHRF1an9ygs
+    start: '0:05.5'
+    end: '0:13.0'
+    note: 불이 깜빡이는 숙소에서 오일남이 침대 꼭대기에 올라가 '나 무서워… 이러다가는 다 죽어'라고 외치는 장면(원래 화면이 깜빡임)
+  local: null
+meaning: 판이 커져 모두가 망할 위기일 때 던지는 경고
+explain: 넷플릭스 〈오징어 게임〉 시즌 1의 4화에서 오일남(오영수)이 숙소 난투극 도중 침대 꼭대기에 올라가 '이러다가는 다 죽어'라고 외친 장면이다. 갈등이나 과열 경쟁이 멈추지 않을 때 모두가
+  손해 볼 수 있다는 위기감을 과장해 말할 때 쓴다.
+meaning_en: An exaggerated warning from Squid Game shouted when chaos or rivalry spins out of control and threatens
+  to ruin everyone.
+emotion:
+- 다급함
+- 공포
+- 경고
+use_when:
+- 단톡방에서 팀플 역할 분담 싸움이 길어질 때
+- 게임에서 아군끼리 남 탓하며 던지기 시작할 때
+- 물가와 월세가 계속 오르는 기사를 볼 때
+- 회식에서 술자리가 끝나지 않고 계속 이어질 때
+use_when_en:
+- When a group project argument keeps spiraling in the chat
+- When teammates start blaming each other and throwing the match
+- When reading news about rising prices and rent
+- When a company dinner keeps dragging on with more rounds
+avoid:
+- 실제 인명 사고나 재난 속보
+- 자해·사망을 다루는 무거운 게시물
+avoid_en:
+- Real disaster or casualty news
+- Serious posts about death or self-harm
+swap:
+  keep:
+  - 절박하게 말리는 떨리는 외침
+  - 이러다 다 죽어 문구
+  change:
+  - 말리고 싶은 상황
+edit:
+  layout: hero
+  sec: 7.5
+  audio: original
+  note: 2~3초쯤 원음 그대로 넣고, 앞에 다투는 단톡방이나 혼란 장면을 짧게 붙인다.
+  example:
+    situation: 마감 하루 전에 기획안을 처음부터 갈아엎자고 할 때
+    text: 제발 그만해 이러다 다 죽어
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2021
+risk:
+  level: high
+  note: 넷플릭스 드라마 장면이라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 오영수
+  works:
+  - 오징어 게임
+  situations:
+  - 과열
+  - 갈등
+  - 위기
+  - 중재
+  see:
+  - 침대 위
+  - 노인
+  - 초록 체육복
+  - 절규
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 오징어 게임
+  find:
+  - 오징어게임 할아버지 침대
+  - 나 무서워 그만해 짤
+  - 오일남 외치는 장면
+  - 다 죽어 할아버지
+variants:
+- text: 《오징어 게임》 시즌2의 OX 편 가르기…“이러다간 다 죽어!”
+  note: 시사저널 기사 제목
+  src: https://www.sisajournal.com/news/articleView.html?idxno=320082
+  text_en: Squid Game 2's O/X divide... 'At this rate, everyone dies!'
+  note_en: Sisa Journal article headline
+- text: “이러다 다 죽어요” 외치는 이정재
+  note: 파이낸셜뉴스 〈오징어 게임〉 시즌 2 예고편 기사 제목
+  src: https://www.fnnews.com/news/202411011442486339
+  text_en: Lee Jung-jae shouting 'At this rate, we'll all die!'
+  note_en: Financial News headline on the Squid Game 2 trailer

@@ -1,0 +1,137 @@
+id: sarang-a-boyeonghae
+name:
+  ko: 사랑아 보영해
+  en: Sarang-a Boyeonghae
+aliases:
+- 보영 내 여자니까
+- 서순 드립
+- 두음전환
+- 스푸너리즘
+kind: line
+origin:
+  region: kr
+  source: 무한도전 (MBC) 무한 택배편 (2011)
+  year: 2011
+  who: 인터뷰하던 해경 한 명
+  line: (사랑해 보영아를 뒤집어 말함) 사랑아 보영해
+  look: 정형돈이 인천 해경을 인터뷰하는데, 해경이 긴장해 말 순서를 뒤집음
+  verified: checked
+  src: https://namu.wiki/w/%EC%82%AC%EB%9E%91%EC%95%84%20%EB%B3%B4%EC%98%81%ED%95%B4
+fetch:
+  query:
+  - 무한도전 무한택배 사랑아 보영해 경찰
+  - 무도 사랑아 보영해
+  urls:
+  - url: https://www.youtube.com/watch?v=ZFZypO5_Qvc
+    start: '1:37.1'
+    end: '1:43.5'
+    note: 'MBCentertainment(공식) — 무한도전 무한택배(2) #14(2011-12-17) 정형돈이 해경을 인터뷰하는 장면. 자막 대사: "여자니까 사랑아 보영해, 아 사랑아 보영해,
+      아 보영아 사랑해"'
+  local: null
+meaning: 말 순서를 뒤집은 실수 밈
+explain: 〈무한도전〉 무한 택배편에서 인터뷰하던 해경이 '사랑해 보영아'를 뒤집어 '사랑아 보영해'라고 한 말실수. 앞뒤 순서를 바꿔 말한 실수를 가리킬 때 쓴다.
+meaning_en: A slip-of-the-tongue meme where the word order got flipped.
+emotion:
+- 어색
+- 웃김
+use_when:
+- 말 실수 컷
+- 팬덤 장난 자막
+- 발표 중 앞뒤 단어를 뒤바꿔 말해 버렸을 때
+- 친구 이름과 인사말을 순서 바꿔 외쳤을 때
+- 주문하다가 메뉴와 매장 이름이 뒤섞였을 때
+use_when_en:
+- Slip-of-the-tongue shots
+- Playful fandom captions
+- When you flip two words around mid-presentation
+- When you mix up a friend's name and the greeting
+- When you scramble the menu item and the shop name while ordering
+avoid:
+- 일반 시민 얼굴을 그대로 쓰기
+- 방송 원본을 길게 쓰기(저작권)
+- 말 순서를 뒤집은 낙차 없이 쓰기
+avoid_en:
+- Using an ordinary citizen's face as is
+- Using the original TV footage for long (copyright)
+- Using it without the twist of flipped word order
+swap:
+  keep:
+  - 순서 뒤집기
+  change:
+  - 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 말 실수 컷에 뒤집은 문장을 박 첫머리에 얹는다. 무음.
+  example:
+    situation: 친구 이름 순서 뒤집기
+    text: 사랑아 민수해
+    situation_en: Flipping the order with a friend's name
+    text_en: 사랑아 민수해 ('Love, I Minsu you', order flipped)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 일반 시민이 나온 장면이라 사람 얼굴을 쓸 때 주의하세요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 정형돈
+  - 김태호PD
+  works:
+  - 무한도전 무한 택배편(2011)
+  - 유퀴즈 113회
+  - 손석희의 질문들 김태호PD 편(방청객 출연)
+  situations:
+  - 고백
+  - 말실수
+  - 거꾸로 말하기
+  - 팬 응원
+  - 사랑
+  - 긴장
+  - 인터뷰
+  see:
+  - 해양경찰
+  - 인터뷰
+  topic:
+  - 예능
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 말 순서 뒤집어 말함
+  - 인터뷰 말실수
+  - 거꾸로 말하기
+  - 경찰 인터뷰
+  - 순서 바뀐 고백
+  - 두음전환
+  - 시민 인터뷰
+variants:
+- text: ㅇㄴ 이거 사랑아 보영해 아님?ㅋㅋㅋ
+  note: 네이트판 글 제목, 말 순서가 뒤집힌 걸 보고
+  src: https://pann.nate.com/talk/361815222
+  best: true
+  text_en: Wait, isn't this 사랑아 보영해 (the flipped-word slip)? lol
+  note_en: Nate Pann post title, on seeing word order flipped
+- text: 사랑아 ○○해
+  note: 아이돌 팬들이 쓰는 형태
+  src: https://namu.wiki/w/%EC%82%AC%EB%9E%91%EC%95%84%20%EB%B3%B4%EC%98%81%ED%95%B4
+  use: false
+- text: ○하다 추○○
+  note: 인터넷 방송인 팬들이 쓰는 형태
+  src: https://namu.wiki/w/%EC%82%AC%EB%9E%91%EC%95%84%20%EB%B3%B4%EC%98%81%ED%95%B4
+  use: false
+- text: 보영아! 이번에 이사하면서 짐정리하고 많이 힘들었을텐데 내가 부족하지만 많이 도와줄게. 보영 내 여자니까~ 보영 내 여자니까~
+  note: 원 인터뷰 앞부분 대사
+  src: https://namu.wiki/w/%EC%82%AC%EB%9E%91%EC%95%84%20%EB%B3%B4%EC%98%81%ED%95%B4
+  use: false

@@ -1,0 +1,104 @@
+id: yeoljeong-pay
+name:
+  ko: 열정페이
+  en: Passion Pay (Underpaid Labor)
+aliases:
+- passion pay
+kind: line
+origin:
+  region: kr
+  source: 2012년 인디 음악 잡지 〈칼방귀〉 여름호 기고글·2014년 언론 보도
+  year: 2012
+  who: null
+  line: 열정페이
+  look: 글·자막에서 무급이나 저임금 일을 비꼬아 쓰는 문구
+  verified: web
+  src: https://namu.wiki/w/%EC%97%B4%EC%A0%95%ED%8E%98%EC%9D%B4
+  src2: https://www.hani.co.kr/arti/society/labor/697367.html
+fetch:
+  query:
+  - 열정페이 뜻
+  - 열정페이 유래
+  urls: []
+  local: null
+meaning: 열정을 핑계로 급여를 적게 주거나 안 주는 일
+explain: 일하고 싶다는 마음을 빌미로 낮은 임금을 주거나 무급으로 부리는 관행을 비꼬는 말이다. 2012년 인디 음악 잡지 〈칼방귀〉 기고글에 쓰였고, 2014년 YTN과 2015년 KBS 〈추적
+  60분〉에서 다뤘다. 경험을 쌓는다는 핑계로 보수를 깎는 상황을 꼬집을 때 쓴다.
+meaning_en: A sarcastic Korean term for underpaid or unpaid labor justified by saying workers should be grateful
+  to do what they love.
+emotion:
+- 비꼼
+- 분노
+- 자조
+use_when:
+- 동아리나 공모전에서 보수 없이 밤샘 작업만 맡겨질 때
+- 체험형 인턴 공고의 업무량이 정직원 수준인데 급여가 적을 때
+- 지인이 가게 오픈을 도와 달라며 밥 한 끼로 때우려 할 때
+- 알바 수습 기간을 이유로 최저임금보다 적은 돈을 주려 할 때
+- 야근이 잦은데 추가 수당 없이 배우는 게 많다고만 할 때
+use_when_en:
+- When a club or contest asks for all-night work with no pay
+- When an internship demands full-time output for tiny pay
+- When a friend asks you to help open a shop in exchange for just a meal
+- When a part-time job tries to pay below minimum wage during training
+- When heavy overtime is waved off as a good learning experience
+avoid:
+- 실제 특정 업체나 개인을 단정해 비방하는 글
+- 순수한 자원봉사 모집 안내문
+avoid_en:
+- Defaming a specific real company or person as facts
+- Genuine volunteer recruitment notices
+swap:
+  keep:
+  - 열정과 보수의 부당한 맞바꿈이라는 뜻
+  change:
+  - 업계·직무·보수 대신 내세우는 핑계
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 급여·조건 캡처 옆에 짧은 자막으로 붙이면 뜻이 바로 산다.
+  example:
+    situation: 시급은 없고 포트폴리오에 좋다며 영상 편집을 맡긴다
+    text: 이게 바로 열정페이인가요
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 말뿐인 신조어지만 특정 회사를 지목하면 명예훼손 문제가 생길 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 칼방귀
+  - 추적 60분
+  situations:
+  - 노동
+  - 저임금
+  - 인턴
+  - 알바
+  see:
+  - 자막
+  - 채용 공고
+  - 글자
+  topic:
+  - 줄임말·신조어
+  - 회사
+  - 돈
+  - 학교
+  from:
+  - 한국 인터넷
+  find:
+  - 경험 쌓기라며 돈 안 주는 말
+  - 열정으로 일하라는 신조어
+  - 저임금 인턴 비꼬는 말
+  - 무급 노동 은어

@@ -1,0 +1,133 @@
+id: chimpanzini-bananini
+name:
+  ko: 침판지니 바나니니
+  en: Chimpanzini Bananini
+aliases:
+- Scimpanzini Bananini
+- 침판치니 바나니니
+kind: image
+origin:
+  region: global
+  source: 2025-03-13 틱톡 영상에서 시작해 3월 말 유행한 AI 브레인롯 캐릭터
+  year: 2025
+  who: AI 캐릭터
+  line: Chimpanzini Bananini, Wah! Wah! Wah!
+  look: 껍질을 벗으면 근육질 침팬지가 나오는 바나나 캐릭터. "와! 와! 와!" 소리와 함께 나온다. 침판지니 코코시니 등 과일 변형도 많다.
+  verified: web
+  src: https://knowyourmeme.com/memes/chimpanzini-bananini-italian-brainrot
+  src2: https://namu.wiki/w/%EC%B9%A8%ED%8C%90%EC%A7%80%EB%8B%88%20%EB%B0%94%EB%82%98%EB%8B%88%EB%8B%88
+fetch:
+  query:
+  - Chimpanzini Bananini
+  - 침판지니 바나니니 밈
+  urls: []
+  local: null
+template:
+  url: https://i.imgflip.com/9r9mu1.jpg
+  page: https://imgflip.com/meme/589994713/chimpanzini-bananini
+  file: cache/_templates/chimpanzini-bananini.jpg
+  size:
+  - 1000
+  - 936
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 침판지니 바나니니 대표 AI 정글 이미지(1000x936).
+meaning: 바나나 껍질 속에 침팬지가 든 AI 캐릭터
+explain: 2025년 3월 틱톡에서 시작한 이탈리안 브레인롯 캐릭터다. 초록 침팬지가 바나나 안에 들어가 있고 '와! 와! 와!' 소리를 낸다. 이름 맞히기 퀴즈로 자주 돌아, 닮은 친구에게 영상을
+  보내며 놀릴 때 쓴다.
+meaning_en: 'An AI brainrot character: a chimpanzee inside a banana'
+emotion:
+- 엉뚱함
+- 웃김
+- 브레인롯
+use_when:
+- 노란 후드를 턱까지 조인 친구를 발견했을 때
+- 헬스를 시작한 선배가 겉옷을 벗으며 팔뚝을 자랑할 때
+- 바나나를 까다가 갑자기 원숭이 흉내를 낼 때
+- 조카가 캐릭터 이름 맞히기 퀴즈를 내며 졸라 댈 때
+use_when_en:
+- When you spot a friend in a yellow hoodie pulled tight
+- When a gym-newbie senior takes off a jacket to show off arms
+- When you start doing monkey noises while peeling a banana
+- When your nephew won't stop quizzing you on character names
+avoid:
+- 닮았다며 실제 사람을 놀리는 용도
+avoid_en:
+- Using it to tease a real person by saying they look alike
+swap:
+  keep:
+  - '"침판지니 바나니니 와! 와! 와!" 외침'
+  change:
+  - 변형 과일 이름
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 후드를 머리까지 뒤집어쓴 친구를 확대하고 '와! 와! 와!'를 글자 세 번으로 끊어 띄운 뒤 캐릭터 이름을 묻는다.
+  example:
+    situation: 바나나 한 송이 사 온 룸메이트에게 "침판지니 바나니니 와! 와! 와!"
+    text: Chimpanzini Bananini, Wah! Wah! Wah!
+    situation_en: To the roommate who brought home a bunch of bananas
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-03
+risk:
+  level: mid
+  note: AI로 만든 캐릭터라 원작자가 분명하지 않아요. 영상을 그대로 가져오기보다 이름이나 말투만 쓰는 쪽이 안전해요. 원래 영상의 말에는 욕설이나 선정적인 표현이 섞인 것도 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - Italian Brainrot
+  situations:
+  - 바나나
+  - 브레인롯
+  - 퀴즈
+  - AI 영상
+  see:
+  - 바나나
+  - 침팬지
+  - 근육
+  - 과일
+  - 캐릭터
+  topic:
+  - 캐릭터
+  - 인터넷 문화
+  - 애니·만화
+  from:
+  - 이탈리안 브레인롯
+  - 브레인롯
+  find:
+  - 바나나 입은 원숭이
+  - 근육질 원숭이
+  - 껍질 벗는 바나나
+  - 와 와 와 소리
+  - 이상한 AI 캐릭터
+  - 이탈리아어 이름 캐릭터
+  - 바나나 침팬지
+  - AI 괴물 캐릭터
+variants:
+- text: 🍌🙉  "침판지니 바나니니"가 진짜 포켓몬이었다면 ?!
+  note: 캐릭터를 포켓몬으로 바꿔 그린 쇼츠 제목
+  src: https://www.youtube.com/watch?v=JNNWOdprnxg
+  best: true
+  text_en: 🍌🙉 What if "Chimpanzini Bananini" were a real Pokémon?!
+  note_en: Shorts title; the character redrawn as a Pokémon
+- text: 침판지니 코코시니 / 아나나시니 / 칵투시니 / 스트로베리니 / 그라펠리니
+  note: 나무위키가 적은 변형 이름들
+  src: https://namu.wiki/w/%EC%B9%A8%ED%8C%90%EC%A7%80%EB%8B%88%20%EB%B0%94%EB%82%98%EB%8B%88%EB%8B%88
+  use: false
+- text: 노란색물건만 보면 침판지니바나니니가 다 훔쳐간다고??!! 내꺼 내놔!!!
+  note: 캐릭터를 상황극에 등장시킨 쇼츠 제목
+  src: https://www.youtube.com/watch?v=KLnfggWUy6k
+  text_en: Chimpanzini Bananini steals anything yellow it sees??!! Give mine back!!!
+  note_en: Shorts title putting the character in a skit

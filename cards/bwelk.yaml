@@ -1,0 +1,101 @@
+id: bwelk
+name:
+  ko: 뷁
+  en: Bwelk (2000s annoyance sound)
+aliases:
+- 뷁어
+kind: line
+origin:
+  region: kr
+  source: 문희준 노래 〈I〉·디시인사이드
+  year: 2002
+  who: 문희준 (원래 노래 가수)
+  line: 뷁
+  look: (말뿐인 신조어)
+  verified: web
+  src: https://namu.wiki/w/%EB%B7%81
+  src2: https://librewiki.net/wiki/%EB%B7%81
+fetch:
+  query:
+  - 뷁 뜻
+  - 뷁 유래 2003 국립국어원
+  urls: []
+  local: null
+meaning: 짜증이나 어이없음을 터뜨리는 2000년대 한 글자 감탄사
+explain: 2002년 가수 문희준의 곡 〈I〉에 나온 영어 단어 발음을 디시인사이드 이용자들이 비틀며 '쀍'을 거쳐 만든 글자다. 처음에는 당사자를 놀리는 말이었으나 시간이 지나며 그 색채가 옅어졌고,
+  2003년 국립국어원의 새 낱말 자료집에도 불쾌할 때 내는 감탄사로 실렸다. 어이없거나 난감한 순간 2000년대 감성의 감탄사로 꺼내 쓴다.
+meaning_en: A quirky single-syllable 2000s Korean exclamation used for frustration or shock, listed in a 2003 new-words
+  survey.
+emotion:
+- 짜증
+- 어이없음
+- 추억
+use_when:
+- 열심히 쓴 댓글이 새로고침 한 번에 통째로 날아갔을 때
+- 이어폰 한쪽이 갑자기 안 들려 2000년대 감성으로 탄식할 때
+- 일본어 파일이 인코딩 오류로 깨져 알 수 없는 한글로 뜰 때
+- 오랜만에 켠 싸이월드·메신저 추억 영상에 시대 소품으로 넣을 때
+use_when_en:
+- When a long comment vanishes on an accidental page refresh
+- Reacting with 2000s flair when one earbud suddenly goes dead
+- Seeing mojibake garbled Korean characters from a mis-encoded file
+- Adding a period slang stamp to a nostalgic 2000s internet video
+avoid:
+- 특정 가수나 개인을 겨냥해 다시 조롱하는 영상
+- 사태의 심각성이 큰 재난·피해 소식 자막
+avoid_en:
+- Mocking a singer or real individual with it again
+- Captioning serious disasters or personal tragedy news
+swap:
+  keep:
+  - 복잡한 한 글자 '뷁'
+  change:
+  - 앞뒤의 짜증·어이없는 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 황당한 순간 화면 한가운데 큼직한 궁서체나 굴림체로 0.8초쯤 띄운다.
+  example:
+    situation: 수업 자료 파일을 열었더니 글자가 전부 깨져 있을 때
+    text: 아 진짜 뷁이다
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2003'
+risk:
+  level: low
+  note: 한 글자 유행어라 저작권 문제는 없지만 원래 가수 조롱에서 시작됐으니 사람을 공격하는 데는 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 문희준
+  works:
+  - I
+  situations:
+  - 짜증
+  - 어이없음
+  - 오류
+  - 추억
+  see:
+  - 자막
+  - 텍스트
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 노래
+  from:
+  - 인터넷 커뮤니티
+  - 노래
+  find:
+  - 기분 나쁠 때 내뱉는 한 글자 옛 유행어
+  - 깨진 한글 외계어 대표 글자
+  - 2003 국립국어원 신어 한 글자
+  - 아햏햏 시절 유행어

@@ -1,0 +1,112 @@
+id: eotteoke-geureol
+name:
+  ko: 어떻게 이별까지 사랑하겠어
+  en: How can I love even the heartbreak (AKMU title meme)
+aliases:
+- 어떻게 이별까지 사랑하겠어, 널 사랑하는 거지
+- 어떻게 YG까지 사랑하겠어, 악뮤를 사랑하는 거지
+- 어사널사
+kind: line
+origin:
+  region: kr
+  source: AKMU 〈어떻게 이별까지 사랑하겠어, 널 사랑하는 거지〉 (정규 3집 《항해》)
+  year: 2019
+  who: AKMU (이찬혁 작사·작곡)
+  line: 어떻게 ○○까지 사랑하겠어, ○○을 사랑하는 거지
+  look: (특정 장면 없이 긴 곡 제목을 바꿔 쓰는 문구 밈)
+  verified: web
+  src: https://namu.wiki/w/%EC%96%B4%EB%96%BB%EA%B2%8C%20%EC%9D%B4%EB%B3%84%EA%B9%8C%EC%A7%80%20%EC%82%AC%EB%9E%91%ED%95%98%EA%B2%A0%EC%96%B4,%20%EB%84%90%20%EC%82%AC%EB%9E%91%ED%95%98%EB%8A%94%20%EA%B1%B0%EC%A7%80
+  src2: https://www.newsen.com/news_view.php?uid=201909260828100410
+fetch:
+  query:
+  - 어떻게 이별까지 사랑하겠어 YG 패러디
+  urls: []
+  local: null
+meaning: 싫은 쪽은 빼고 진짜 좋아하는 것만 품겠다는 애정·자조 문구
+explain: AKMU의 정규 3집 타이틀곡 〈어떻게 이별까지 사랑하겠어, 널 사랑하는 거지〉(2019) 제목을 패러디한 말투다. 발매 직후 '어떻게 YG까지 사랑하겠어, 악뮤를 사랑하는 거지' 댓글이
+  화제가 되며 시작됐다. 싫은 과정이나 환경은 못 좋아해도 대상만큼은 좋아한다는 뜻으로 쓴다.
+meaning_en: A sentence-swap meme based on AKMU's 2019 song title, sparked by a comment swapping 'heartbreak' for
+  'YG' to say you can love an artist while disliking the wrapper.
+emotion:
+- 자조
+- 애정
+- 웃김
+use_when:
+- 과제나 출근은 싫지만 학점이나 월급을 위해 버틸 때
+- 게임 운영은 아쉽지만 게임 자체는 계속 좋아할 때
+- 브랜드나 소속사는 맘에 안 들어도 아티스트·제품은 애정할 때
+- 지하철 출근길은 싫지만 맛집·회사 동기는 좋을 때
+use_when_en:
+- Hating homework or commuting while hanging on for the grades or paycheck
+- Disliking a game's management while still loving the game itself
+- Supporting an artist or product despite disliking their company
+- Dreading the crowded subway ride but liking the destination
+avoid:
+- 실제 이별이나 아픈 사연을 가볍게 희화화하는 영상
+- 원곡 음원이나 뮤직비디오를 허락 없이 배경음악으로 깔아 쓰는 일
+avoid_en:
+- Videos mocking someone's real breakup or grief
+- Using the original audio track or MV without permission
+swap:
+  keep:
+  - '''어떻게 OO까지 사랑하겠어, OO을 사랑하는 거지'' 구조'
+  change:
+  - 앞칸의 싫은 대상·과정, 뒷칸의 좋아하는 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 영상 클립 없이 원곡 제목 리듬을 살린 자막 한 줄을 2~3초 띄워 쓴다.
+  example:
+    situation: 월요일 아침 출근길 지하철을 타며
+    text: 어떻게 월요일까지 사랑하겠어, 월급을 사랑하는 거지
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2019-09
+risk:
+  level: low
+  note: 문구만 바꿔 쓰는 건 괜찮지만 원곡 음원을 영상에 넣으면 저작권 문제가 생겨요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - AKMU
+  - 이찬혁
+  - 이수현
+  works:
+  - 어떻게 이별까지 사랑하겠어, 널 사랑하는 거지
+  situations:
+  - 패러디
+  - 자조
+  - 애정
+  - 불만
+  see:
+  - 긴 문구
+  - 패러디 제목
+  - 댓글 드립
+  topic:
+  - 노래
+  - 말투·대사
+  - 연애
+  - 덕질
+  from:
+  - AKMU
+  - 어떻게 이별까지 사랑하겠어, 널 사랑하는 거지
+  find:
+  - 악뮤 제목 패러디
+  - 어떻게 YG까지 사랑하겠어
+  - 어사널사 드립
+  - 어떻게까지 사랑하겠어 틀
+variants:
+- text: 어떻게 YG까지 사랑하겠어, 악뮤를 사랑하는 거지
+  note: 곡 발매 직후 댓글창에서 화제가 된 시초 패러디(뉴스엔 2019-09-26 보도)
+  src: https://www.newsen.com/news_view.php?uid=201909260828100410
+  text_en: How could I love even YG? I love AKMU
+  note_en: Earliest viral comment parody right after release (Newsen, Sep 26, 2019)

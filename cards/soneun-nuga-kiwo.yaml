@@ -1,0 +1,126 @@
+id: soneun-nuga-kiwo
+name:
+  ko: 소는 누가 키워
+  en: Then who's going to raise the cows?
+aliases:
+- 소는 누가 키울 거야
+- 그럼 소는 누가 키워
+- 두분토론 박영진
+- 소는 누가 키워 소는
+kind: scene
+origin:
+  region: kr
+  source: 개그콘서트 (KBS) 코너 '두분토론'
+  year: 2010
+  who: 남하당 대표(박영진 분)
+  line: 소는 누가 키워?
+  look: 흰 점퍼에 안경을 쓴 박영진이 토론 연단에서 억울한 표정으로 팔을 휘저으며 '소는~' 하고 외치는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EB%91%90%EB%B6%84%ED%86%A0%EB%A1%A0
+  src2: https://www.etoday.co.kr/news/view/404822
+fetch:
+  query:
+  - 개그콘서트 두분토론 박영진 소는 누가 키워
+  - 박영진 소는 누가 키울 거야
+  urls:
+  - url: https://www.youtube.com/watch?v=-jHCwgpYB-k
+    start: '9:49.1'
+    end: '9:55.7'
+    note: 'KBS COMEDY: 크큭티비 — 남하당 연단에 선 박영진이 ''소는 누가 키울 거야? 소는!''이라고 외치는 장면'
+  local: null
+meaning: 사소한 일에 힘 다 쓰면 본업은 누가 하냐며 타박하는 말
+explain: 2010~2011년 KBS 〈개그콘서트〉 코너 〈두분토론〉에서 옛날 사람 콘셉트의 남하당 대표 박영진이 외치던 유행어다. 실제 방송에서는 '소는 누가 키울 거야, 소는?'으로도 자주 나왔다.
+  사소한 일에 과하게 매달리거나 엉뚱한 우선순위를 고집하는 사람에게 장난스럽게 태클을 걸 때 쓴다.
+meaning_en: A dramatic 'Then who's going to raise the cows?' from Gag Concert's Two-Person Debate, used to mock
+  absurd priorities or overdoing trivial things.
+emotion:
+- 타박
+- 황당
+- 과장
+- 웃김
+use_when:
+- 시험 전날 공부 대신 책상 정리랑 필기구 색깔 맞추기에만 몰두할 때
+- 다이어트한다면서 운동은 안 하고 샐러드 사진만 찍을 때
+- 회사에서 본업보다 PPT 폰트 고르느라 두 시간을 쓸 때
+- 여행 가서 관광은 안 하고 카페 줄만 하루 종일 서 있을 때
+use_when_en:
+- When organizing your desk and pens instead of studying the night before finals
+- When spending more time photographing salad than actually exercising
+- When wasting two hours picking PowerPoint fonts instead of finishing the work
+- When spending an entire vacation standing in café lines
+avoid:
+- 성차별·지역 비하 의도로 두분토론 대사를 그대로 흉내 내는 맥락
+- 상업 광고나 공모전에 방송 화면을 허락 없이 쓰기
+avoid_en:
+- Using the debate character seriously to promote sexism or stereotypes
+- Using the broadcast clip in ads or contests without permission
+swap:
+  keep:
+  - 경상도 사투리 억양으로 끝을 끌어올리는 '소는~?'
+  - 억울하고 호통치는 토론자 표정
+  change:
+  - 앞에서 지적할 엉뚱한 행동
+edit:
+  layout: hero
+  sec: 6.5
+  audio: original
+  note: 쓸데없는 일에 열중하는 장면을 보여 준 뒤 6.6초 전체나 '소는 누가 키울 거야? 소는!' 부분만 짧게 잘라 넣는다.
+  example:
+    situation: 마감 3시간 전에 갑자기 폴더 아이콘 색을 정리하고 있을 때
+    text: 그렇게 다 정리하면 소는 누가 키워?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2010'
+risk:
+  level: high
+  note: KBS 예능 방송 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 박영진
+  - 김영희
+  - 김기열
+  works:
+  - 개그콘서트
+  - 두분토론
+  situations:
+  - 본업 외면
+  - 우선순위 붕괴
+  - 태클
+  - 과장된 호통
+  see:
+  - 토론 연단
+  - 흰 점퍼
+  - 안경
+  - 소리치는 남자
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - 개그콘서트
+  find:
+  - 박영진 남하당
+  - 두분토론 소 유행어
+  - 소는 누가 키울거야
+  - 본말전도 태클 짤
+  - 개콘 토론 호통
+variants:
+- text: 소는 누가 키워? 笑는 내가 키워
+  note: 이투데이 2010년 박영진·김영희 인터뷰 제목의 한자 말장난
+  src: https://www.etoday.co.kr/news/view/404822
+  text_en: Who raises the cows? I raise the laughs
+  note_en: Pun in a 2010 EToday interview headline
+- text: 박영진 한우사업 시작..."소는 누가 키워" 외치더니
+  note: 스타데일리뉴스 2012년 한우 쇼핑몰 창업 기사 제목
+  src: https://www.stardailynews.co.kr/news/articleView.html?idxno=7731
+  text_en: Park Young-jin starts beef business after shouting 'Who raises the cows?'
+  note_en: 2012 Star Daily News headline referencing the catchphrase

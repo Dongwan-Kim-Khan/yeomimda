@@ -1,0 +1,109 @@
+id: sleepers-myeongsu
+name:
+  ko: 슬리퍼즈 박명수
+  en: Sleepers Myungsu
+aliases:
+- 슬리퍼즈
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC) 스피드 레이서 특집
+  year: null
+  who: 박명수
+  line: (자막 중심)
+  look: 서포터인데 에어컨 켜고 차에서 자는 박명수, 이후 청문회
+  verified: checked
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%20%EC%96%B4%EB%A1%9D
+fetch:
+  query:
+  - 무한도전 스피드 레이서 박명수 슬리퍼즈
+  urls:
+  - url: https://www.youtube.com/watch?v=Z0o9sbVD1LI
+    start: '1:22.3'
+    end: '1:28.5'
+    note: 'MBCentertainment(공식) — 무한도전 스피드 레이서(5) #06(2014-07-12) 차에서 자는 박명수 장면.'
+  local: null
+meaning: 팀원이 할 일 안 하고 자는 장면
+explain: 〈무한도전〉 스피드 레이서 특집에서 서포터 박명수가 에어컨을 켜고 차에서 자던 장면. 팀원이 할 일은 안 하고 자는 모습을 가리킬 때 쓴다.
+meaning_en: '''Sleepers Myung-soo'' — a teammate sleeping instead of doing their job.'
+emotion:
+- 어이없음
+- 웃음
+use_when:
+- 일 안 하고 자는 사람 장면
+- 팀 프로젝트 중 한 명이 슬쩍 사라져 자고 있을 때
+- 엠티에서 다들 준비하는데 한 명만 드러누워 있을 때
+- 차 안에서 내려야 할 때 한 사람이 에어컨 켜고 자고 있을 때
+use_when_en:
+- Someone sleeping instead of working
+- When one teammate slips away to nap during a team project
+- When everyone prepares at the retreat and one person lies down
+- When everyone gets out and one person stays napping with the AC on
+avoid:
+- 방송 원본을 그대로 쓰기(MBC 저작권)
+- 실제 일 안 하는 동료를 저격하는 쪽으로 쓰기
+- 차 안 취침 구도 없이 쓰기
+avoid_en:
+- Using the original TV footage as is (MBC copyright)
+- Using it to call out a real coworker who isn't working
+- Without the sleeping-in-the-car shot
+swap:
+  keep:
+  - 차 안 취침 구도
+  change:
+  - 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 일 안 하고 자는 컷에 차 안 취침 구도를 짧게 인용한다. 원음, 방송 원본은 2.5초를 넘기지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 장면이라 저작권은 방송사와 제작사에 있어요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 박명수
+  - 유재석
+  - 노홍철
+  - 정형돈
+  works:
+  - 무한도전
+  - 무한도전 스피드 레이서 특집
+  situations:
+  - 자는 팀원
+  - 할 일 안 함
+  - 직무유기
+  - 졸림
+  - 조별과제
+  - 민폐
+  see:
+  - 차
+  - 아저씨
+  - 에어컨
+  topic:
+  - 예능
+  - 코미디
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 차에서 자는 사람
+  - 일 안 하고 잠
+  - 에어컨 켜고 낮잠
+  - 청문회
+  - 할 일 안 하는 팀원
+  - 레이싱 서포터
+  - 팀원 졸고 있음
+variants: []

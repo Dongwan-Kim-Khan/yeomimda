@@ -1,0 +1,115 @@
+id: naya-jaedojeon
+name:
+  ko: 나야, 재도전
+  en: '''It''s me, retry'''
+aliases:
+- 나야 재도전
+- 최강록 재도전
+- 흑백요리사2 예고 문구
+kind: line
+origin:
+  region: kr
+  source: '흑백요리사: 요리 계급 전쟁 시즌2 (넷플릭스)'
+  year: 2025
+  who: 최강록 (셰프)
+  line: 나야, 재도전.
+  look: 시즌2 예고(2025.12.2 공개)에서 베일에 가린 인물이 한 말로 나옴. 이후 최강록 셰프의 1화 출사표로 확인.
+  verified: web
+  src: https://namu.wiki/w/%ED%9D%91%EB%B0%B1%EC%9A%94%EB%A6%AC%EC%82%AC:%20%EC%9A%94%EB%A6%AC%20%EA%B3%84%EA%B8%89%20%EC%A0%84%EC%9F%81(%EC%8B%9C%EC%A6%8C%202)/%EC%96%B4%EB%A1%9D
+  src2: https://www.etoday.co.kr/news/view/2545591
+fetch:
+  query:
+  - 나야 재도전 최강록
+  - 흑백요리사2 최강록 재도전
+  urls: []
+  local: null
+meaning: 한 번 떨어진 사람이 다시 나섰다고 알리는 말
+explain: '''흑백요리사'' 시즌2에서 최강록 셰프가 남긴 출사표다. 시즌1에서 탈락했던 그가 전 시즌 유행어 ''나야, 들기름''을 비틀어 말했고, 결국 우승까지 했다. 실패했던 일에 다시 덤빌
+  때 쓴다.'
+meaning_en: '''It''s me, the retry'': someone who failed before announcing another attempt'
+emotion:
+- 의지
+- 담담한 각오
+- 웃김
+use_when:
+- 작년에 떨어진 동아리 면접장에 또 들어설 때
+- 세 번째 운전면허 시험 접수 화면을 캡처해 올릴 때
+- 지난 학기 F를 받은 과목의 첫 수업에 앉을 때
+- 차였던 게임 보스 방 문을 다시 열 때
+use_when_en:
+- When you walk back into the club interview you failed last year
+- When you post your third driving test sign-up
+- When you sit down in the class you failed last semester
+- When you reopen the door to the boss room that crushed you
+avoid:
+- 출연자 외모·사생활 조롱
+- 방송 원본 영상 통째 사용
+avoid_en:
+- Mocking the cast members' looks or private lives
+- Using the original broadcast footage in full
+swap:
+  keep:
+  - '''나야, 재도전.'' 문장 그대로'
+  change:
+  - 없음(문장 그대로 쓰는 게 안전)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 재도전 장면 직전에 화면을 잠깐 어둡게 하고, 얼굴이 드러나는 첫 프레임에 '나야, 재도전.' 자막을 띄운다.
+  example:
+    situation: F 학점 받고 다음 학기
+    text: 나야, 재수강
+    situation_en: Got an F, next semester
+    text_en: It's me, retake
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2025-12
+risk:
+  level: mid
+  note: 방송 영상에는 저작권이 있어요. 대사를 자막으로 쓰거나 직접 따라 하는 건 괜찮아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 최강록
+  works:
+  - 흑백요리사
+  - 마스터셰프 코리아
+  situations:
+  - 재도전
+  - 재수강
+  - 취준
+  - 재시험
+  - 각오
+  see:
+  - 요리사
+  topic:
+  - 음식
+  - 예능
+  - 말투·대사
+  from:
+  - 흑백요리사
+  - 넷플릭스
+  find:
+  - 다시 도전한다
+  - 재도전 선언
+  - 요리 서바이벌 예고
+  - 베일에 싸인 인물
+  - 셰프 출사표
+  - 예고편 한 줄
+  - 떨어진 사람 복귀
+  - 시즌2 예고
+variants:
+- text: 지선이도 최강록 되자 나야,재도전
+  note: 디시 운명전쟁49 갤 글 제목, 떨어진 출연자가 다시 나오길 바라며
+  src: https://gall.dcinside.com/mgallery/board/view/?id=fatewar49&no=2891
+  best: true
+  text_en: Ji-sun should become like Choi Kang-rok too — 나야, 재도전 (it's me, retry)
+  note_en: 'DC gallery title: hoping an eliminated contestant returns'

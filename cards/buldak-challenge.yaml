@@ -1,0 +1,108 @@
+id: buldak-challenge
+name:
+  ko: 불닭볶음면 챌린지
+  en: Fire Noodle Challenge
+aliases:
+- Fire Noodle Challenge
+- 파이어 누들 챌린지
+kind: format
+origin:
+  region: global
+  source: 유튜브 〈영국남자〉 / 삼양식품 불닭볶음면
+  year: 2014
+  who: 영국남자(조쉬)
+  line: null
+  look: 매운 볶음면을 먹으며 땀·눈물을 쏟는 도전 영상 형식
+  verified: web
+  src: https://www.donga.com/news/Economy/article/all/20181225/93442044/1
+  src2: https://www.youtube.com/watch?v=JWZmdWP67DA
+fetch:
+  query:
+  - 불닭볶음면 챌린지 영국남자
+  - Fire Noodle Challenge original
+  urls: []
+  local: null
+meaning: 아주 매운 불닭볶음면을 먹고 반응을 찍어 올리는 도전
+explain: 2014년 유튜브 채널 〈영국남자〉의 조시가 2012년에 나온 불닭볶음면에 도전하는 영상을 올린 것이 전환점이 됐다. 매워서 눈물·콧물을 쏟는 반응이 화제가 되며 'Fire Noodle
+  Challenge'로 번졌다. 매운 음식 내기를 하거나 반응 영상을 찍을 때 쓴다.
+meaning_en: A viral eating challenge where people film themselves trying to finish intensely spicy Buldak noodles,
+  sparked globally by Korean Englishman's 2014 video.
+emotion:
+- 도전
+- 매움
+- 당황
+- 웃김
+use_when:
+- 친구들과 벌칙 걸고 매운 라면 먹기 내기를 할 때
+- 해외 지인에게 한국 매운 음식을 처음 소개할 때
+- 유튜브 먹방이나 쇼츠에서 리액션 주제를 고를 때
+- 캠핑·자취방에서 심심풀이 도전을 찍을 때
+use_when_en:
+- When making a spicy noodle bet with friends as a forfeit
+- When introducing Korean spicy food to a friend from abroad
+- When picking a reaction theme for a mukbang video or Short
+- When filming a casual dare at a dorm or camping trip
+avoid:
+- 매운 음식을 먹기 힘든 어린이나 위장 질환이 있는 사람에게 억지로 권하는 자리
+- 타 유튜버의 도전 영상을 허락 없이 재업로드하는 채널
+avoid_en:
+- Pressuring kids or anyone with stomach issues to eat extreme spice
+- Reposting another creator's challenge footage without permission
+swap:
+  keep:
+  - 매운맛에 무너지는 솔직한 반응
+  - 도전·완식 구도
+  change:
+  - 도전할 제품이나 매운맛 단계
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 첫 입 전의 자신감 있는 말과 1분 뒤 땀 흘리는 얼굴을 바로 붙여 편집하면 대비가 확 산다.
+  example:
+    situation: 매운 걸 잘 먹는다는 동기에게 핵불닭 한 그릇을 건넸을 때
+    text: '오늘의 도전: 물 없이 완식'
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2014-02
+risk:
+  level: low
+  note: 도전 형식 자체는 자유롭게 쓸 수 있지만, 제품 상표나 타 채널 영상 사용은 조심해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 조쉬
+  - 영국남자
+  works:
+  - 불닭볶음면
+  situations:
+  - 먹방
+  - 도전
+  - 매운맛
+  - 내기
+  see:
+  - 빨간 라면
+  - 땀
+  - 우유
+  - 먹방
+  topic:
+  - 유튜버·스트리머
+  - 영어권 밈
+  - 음식
+  - 틱톡 챌린지
+  from:
+  - 영국남자
+  - 불닭볶음면
+  find:
+  - 외국인 매운 라면 먹방
+  - 파이어 누들 챌린지 원조
+  - 조쉬 매운맛 반응
+  - 매운 볶음면 도전

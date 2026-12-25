@@ -1,0 +1,100 @@
+id: things-kids-fear
+name:
+  ko: 아이들이 무서워하는 것
+  en: What Scares You the Most?
+aliases:
+- 가장 무서운 게 뭐야
+- What Scares You The Most
+- 아이들이 가장 무서워하는 것
+kind: image
+origin:
+  region: global
+  source: Obvious Plant의 핼러윈 설문 패러디
+  year: 2016
+  who: 설문에 답하는 아이들 (패러디)
+  line: 가장 무서운 게 뭐야?
+  look: 흑백 아이 사진 옆에 질문과 대답 칸이 줄지어 있음
+  verified: web
+  src: https://knowyourmeme.com/memes/what-scares-you-the-most
+  src2: https://www.youtube.com/watch?v=kizkoAP5C4s
+fetch:
+  query:
+  - What Scares You The Most meme
+  - 아이들이 무서워하는 것 밈
+  urls: []
+  local: null
+meaning: 귀여운 대답 사이에 혼자 너무 무거운 대답
+explain: 아이들에게 가장 무서운 것을 묻는 핼러윈 게시판을 흉내 낸 패러디다. 늑대인간, 유령 같은 답 사이에 딜런만 '우리를 죽음으로 끌고 가는 멈출 수 없는 시간'이라고 답한다. 답을 바꾼
+  판도 많다. 혼자 차원이 다른 걱정을 말할 때 쓴다.
+meaning_en: A mock classroom poll where one child's answer is far darker or stranger than the others.
+emotion:
+- 황당
+- 섬뜩
+- 웃김
+use_when:
+- 친구들이 벌레가 무섭다는데 나는 통장 잔고가 무서울 때
+- 조별과제에서 남들은 발표를 걱정하는데 나는 졸업을 걱정할 때
+- 회식 자리에서 무서운 것 얘기에 월요일이라고 답할 때
+- 다들 공포 영화 얘기를 하는데 나는 카드값이 더 무서울 때
+use_when_en:
+- When friends fear bugs but you fear your bank balance
+- When your group worries about the presentation and you worry about graduating
+- When the answer to 'what scares you' is Monday
+- When everyone talks horror movies but your card bill scares you more
+avoid:
+- 실제 아이 사진을 가져다 대답 붙이기
+- 병이나 죽음을 겪은 사람 앞에서
+avoid_en:
+- Pasting answers onto photos of real children
+- Around people dealing with illness or death
+swap:
+  keep:
+  - 같은 질문, 줄지은 답
+  change:
+  - 마지막 대답
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 평범한 답 두 개를 먼저 보여 주고 마지막 칸을 천천히 띄운다.
+  example:
+    situation: 친구들이 귀신이 무섭다고 할 때
+    text: 가장 무서운 게 뭐야? 다음 달 카드값이요.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 원본은 해외 코미디 계정의 창작물이에요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - Obvious Plant
+  situations:
+  - 걱정
+  - 반전
+  - 질문과 답
+  see:
+  - 흑백 아이 사진
+  - 설문
+  - 게시판
+  topic:
+  - 영어권 밈
+  - 표정 짤
+  - 공포
+  from:
+  - Obvious Plant
+  find:
+  - 딜런이 무서워하는 것
+  - 흑백 아이 설문 짤
+  - 가장 무서운 게 뭐야 짤
+  - 늑대인간 상어 딜런

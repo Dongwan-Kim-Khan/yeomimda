@@ -1,0 +1,118 @@
+id: na-sanaida
+name:
+  ko: 나 사나이다
+  en: Na sanaida
+aliases:
+- 야인시대 2부 엔딩곡
+- 시라소니 테마곡
+- 야인시대 BGM
+kind: sound
+origin:
+  region: kr
+  source: 야인시대 2부 BGM·엔딩 (SBS)
+  year: 2003
+  who: 가수 김지현 (작곡 이혁준)
+  line: (분위기가 위압적인 곡)
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EB%82%98%20%EC%82%AC%EB%82%98%EC%9D%B4%EB%8B%A4
+fetch:
+  query:
+  - 나 사나이다 야인시대 BGM
+  urls:
+  - url: https://www.youtube.com/watch?v=n8WgWvRyZeQ
+    start: '0:00.0'
+    end: '0:12.0'
+    note: 'RIAK Official(공식) — 나무위키: 2003-01 야인시대 2부 BGM·엔딩, 작곡 이혁준·노래 김지현, 라단조, ''분위기가 매우 위압스러운 노래''. 소리 크기는 곡
+      내내 거의 일정(조용한 구간 없음).'
+  local: null
+meaning: 야인시대 2부 BGM. 위압적인 분위기
+explain: 드라마 〈야인시대〉 2부의 BGM이자 엔딩곡으로, 김지현이 부르고 이혁준이 작곡했다. 분위기가 위압적인 곡이라 비장한 등장 장면에 깐다.
+meaning_en: '''I am a man'' — BGM from the drama Rustic Period part 2 with an intimidating mood.'
+emotion:
+- 위압
+- 비장함
+use_when:
+- 비장한 등장 컷
+- 개강 첫날 선배가 문을 열고 비장하게 들어올 때
+- 치킨 포장을 들고 룸메이트 앞에 의기양양하게 등장할 때
+- 조별 발표자가 일어나 위엄 있게 걸어 나올 때
+use_when_en:
+- Solemn, dramatic entrances
+- When a senior strides in solemnly on the first day of term
+- When you enter triumphantly with a chicken box before your roommate
+- When the group presenter rises and walks out with gravitas
+avoid:
+- 가벼운 장면에 위압감 있는 곡을 깔아 낙차 없이 쓰기
+- 음원 길게 쓰기(저작권)
+- 학교·공모전 제출 영상
+avoid_en:
+- Putting the intimidating track on a light scene without a clear contrast
+- Using the music for long (copyright)
+- Videos submitted to schools or contests
+swap:
+  keep:
+  - 곡 도입부 분위기
+  change:
+  - 영상
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 비장하게 등장하는 컷에 곡 도입부만 빌려 컷 첫 박에 맞춘다. 원음 -12~-6dB. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 노래에 저작권이 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 김지현(가수)
+  - 이혁준(작곡·음악감독)
+  - 김문섭(발라드 버전)
+  - 김두한
+  - 시라소니
+  works:
+  - 야인시대 2부(2003-01 완성)
+  - Dramatic 1.5 - 야인시대 OST Special
+  situations:
+  - 싸움 장면
+  - 등장
+  - 위압감
+  - 비장함
+  - 결투
+  - 건달 분위기
+  topic:
+  - 드라마
+  - 노래
+  - 효과음
+  from:
+  - 야인시대
+  find:
+  - 비장한 브금
+  - 깡패 드라마 음악
+  - 싸움 나기 전 음악
+  - 웅장한 배경음악
+  - 위압적인 노래
+  - 주먹 드라마 노래
+  - 성악 노래
+  - 사나이 노래
+variants:
+- text: 피아노 버전 / 일렉 기타 버전
+  note: 편곡 BGM 버전들. 일렉 버전은 시라소니 싸움 장면 테마처럼 여겨짐(54회 첫 등장)
+  src: https://namu.wiki/w/%EB%82%98%20%EC%82%AC%EB%82%98%EC%9D%B4%EB%8B%A4
+  use: false
+- text: 나 창섭이다
+  note: Suno AI로 만든 창섭 패러디 노래 제목
+  src: https://namu.wiki/w/%EB%82%98%20%EC%82%AC%EB%82%98%EC%9D%B4%EB%8B%A4
+  text_en: 나 창섭이다 (I am Chang-seop)
+  note_en: Title of a Suno AI parody song

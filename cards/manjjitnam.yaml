@@ -1,0 +1,101 @@
+id: manjjitnam
+name:
+  ko: 만찢남
+  en: Straight out of a comic (Manjjitnam)
+aliases:
+- 만화를 찢고 나온 남자
+- 만찢녀
+- 만찢
+kind: line
+origin:
+  region: kr
+  source: 온라인 커뮤니티·대중문화 기사
+  year: null
+  who: null
+  line: 만화를 찢고 나온 남자
+  look: 비현실적인 외모나 만화 같은 활약을 칭찬하는 세 글자
+  verified: web
+  src: https://namu.wiki/w/%EB%A7%8C%EC%B0%A2%EB%82%A8
+  src2: https://www.hani.co.kr/arti/specialsection/esc_section/964161.html
+fetch:
+  query:
+  - 만찢남
+  urls: []
+  local: null
+meaning: 만화에서 막 나온 듯 빼어난 외모나 재능을 지닌 사람
+explain: '''만화를 찢고 나온 남자''의 줄임말이다. 만화 주인공 같은 외모를 가졌거나, 야구에서 투수와 타자를 다 해내는 것처럼 만화 같은 실력을 보이는 사람을 칭찬한다. 여자에게는 ''만찢녀''라고
+  한다. 만화에서 나온 듯한 모습이나 활약을 봤을 때 쓴다.'
+meaning_en: Short for 'a man who tore out of a comic book,' praising unreal good looks or manga-like talent.
+emotion:
+- 감탄
+- 설렘
+- 칭찬
+use_when:
+- 웹툰 원작 드라마 배우가 캐릭터와 똑같은 스타일로 나왔을 때
+- 아이돌 무대 직캠 조명이 비현실적으로 잘 나왔을 때
+- 스포츠 선수가 혼자 경기 막판 역전극을 완성했을 때
+- 친구 졸업사진이 평소와 다르게 너무 잘 찍혔을 때
+use_when_en:
+- When an actor in a webtoon adaptation looks identical to the original character
+- When an idol's stage lighting looks unreal in a fancam
+- When an athlete pulls off a storybook comeback single-handedly
+- When a friend's graduation photo turns out shockingly photogenic
+avoid:
+- 외모를 과도하게 비교하거나 깎아내리는 글
+- 사전 합의 없이 일반인 얼굴을 올려 평가하는 게시물
+avoid_en:
+- Posts harshly comparing or putting down people's looks
+- Uploading private individuals' photos without consent to rate them
+swap:
+  keep:
+  - 만화처럼 비현실적이라는 찬사
+  change:
+  - 칭찬받는 인물과 성별(남·녀)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 만화 컷과 실제 사진을 나란히 붙인 뒤 가운데에 짧은 자막으로 넣는다.
+  example:
+    situation: 웹툰 원작 드라마 스틸컷이 떴는데 원작과 똑같을 때
+    text: 완전 만찢남 그 자체
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 흔히 쓰는 칭찬 표현이지만 일반인 사진에 붙일 땐 당사자 동의를 먼저 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 외모 칭찬
+  - 아이돌
+  - 실사화
+  - 스포츠
+  see:
+  - 자막
+  - 세 글자
+  - 외모 칭찬
+  topic:
+  - 줄임말·신조어
+  - 패션·외모
+  - 애니·만화
+  - 아이돌
+  from:
+  - 온라인 신조어
+  find:
+  - 만화를 찢고 나온 남자 줄임말
+  - 웹툰 캐릭터 닮은 배우 칭찬
+  - 만찢녀 비슷한 말
+  - 만화 주인공 같은 사람 세 글자

@@ -1,0 +1,111 @@
+id: geujapchae
+name:
+  ko: 그잡채
+  en: Geujapchae (Literally that)
+aliases:
+- 그 자체
+kind: line
+origin:
+  region: kr
+  source: 온라인·SNS 언어유희 표현
+  year: null
+  who: 불특정
+  line: ○○ 그 잡채
+  look: 음식 이름 '잡채'를 활용한 말장난 텍스트
+  verified: web
+  src: https://www.joongang.co.kr/article/25114541
+  src2: https://www.asiaa.co.kr/news/articleView.html?idxno=128889
+fetch:
+  query:
+  - 그잡채
+  - 그 잡채 뜻
+  urls: []
+  local: null
+meaning: '''그 자체''를 발음이 비슷한 음식 ''잡채''로 바꾼 말장난'
+explain: ‘○○ 그 자체’를 소리가 비슷한 음식 이름 ‘잡채’로 일부러 바꿔 적는 말장난이다. SNS에서 유행해 연예인이나 친구를 격하게 칭찬할 때 자주 쓰였고, 기사 제목에도 올랐다. 어떤 분위기나
+  성질이 더없이 뚜렷할 때 쓴다.
+meaning_en: A playful pun swapping 'geu jache' (itself) with 'japchae' (glass noodles) to praise something as the
+  pure embodiment of a vibe.
+emotion:
+- 감탄
+- 칭찬
+- 유머
+use_when:
+- 주말 내내 푹 쉬고 나온 카페 풍경을 인스타 스토리에 올릴 때
+- 친구가 코디를 완벽하게 맞춰 입고 나타난 모습을 치켜세울 때
+- 아이돌 무대 직캠을 보며 주접 댓글을 남길 때
+- 월요일 아침부터 업무가 꼬여 버린 어이없는 상황을 표현할 때
+use_when_en:
+- When posting a peaceful weekend cafe shot on Instagram Stories
+- When hyping up a friend who nailed their outfit
+- When leaving an over-the-top fan comment on an idol fancam
+- When joking that a chaotic Monday morning is pure disaster
+avoid:
+- 공식 보도자료나 학술 글처럼 오타로 오해받기 쉬운 문서
+- 실제 음식 잡채 레시피 글에서 뜻이 헷갈리게 쓰기
+avoid_en:
+- Formal press releases or papers where it looks like a typo
+- Actual japchae cooking posts where the pun creates confusion
+swap:
+  keep:
+  - 명사 뒤에 붙는 '그 잡채' 어순
+  change:
+  - 앞에 붙는 명사(힐링, 완벽, 귀여움 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 잡채 사진이나 젓가락 소리를 0.5초만 스치듯 끼워 말장난을 살려도 재미있다.
+  example:
+    situation: 날씨 맑은 날 공원 벤치에 앉아 커피 마시는 사진을 올릴 때
+    text: 오늘 날씨 힐링 그 잡채
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 언어유희로 쓰이는 표현이라 저작권 문제는 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 극찬
+  - 주접
+  - 분위기 묘사
+  - 말장난
+  see:
+  - 제목 자막
+  - 주접 댓글
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  - 인터넷 문화
+  - 덕질
+  from:
+  - 트위터
+  - 인터넷 신조어
+  find:
+  - 그 자체 잡채 말장난
+  - 힐링 그 잡채 뜻
+  - 완벽 그 잡채 유래
+  - 주접 댓글 표현
+variants:
+- text: 마동석, 귀여움 그 잡채
+  note: 중앙일보 칼럼에 인용된 연예 사진 기사 제목
+  src: https://www.joongang.co.kr/article/25114541
+  text_en: Ma Dong-seok, cuteness itself (geu japchae)
+  note_en: Entertainment photo headline cited in a JoongAng Ilbo column
+- text: '''MZ 그 잡채'' 기자들 신조어 점수는?'
+  note: 아시아에이 기획 기사 제목
+  src: https://www.asiaa.co.kr/news/articleView.html?idxno=128889
+  text_en: How did reporters who are 'pure MZ' score on slang?
+  note_en: Feature article headline from Asia A

@@ -1,0 +1,104 @@
+id: gaesori-jibeochyeo
+name:
+  ko: 개소리 집어쳐
+  en: Cut the crap! (Age of Street Fighters)
+aliases:
+- 김두한 개소리 집어쳐
+- 야인시대 개소리 집어쳐
+- 김영철 개소리 집어쳐
+kind: scene
+origin:
+  region: kr
+  source: 야인시대 (SBS 드라마)
+  year: 2002
+  who: 김두한(김영철 분)
+  line: 개소리 집어쳐!
+  look: 중절모를 쓴 남자가 얼굴을 가까이 대고 소리치는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%EA%B9%80%EB%91%90%ED%95%9C(%EC%95%BC%EC%9D%B8%EC%8B%9C%EB%8C%80)/%ED%95%A9%EC%84%B1%EB%AC%BC
+  src2: https://www.youtube.com/watch?v=NLPdjMoOy8E
+fetch:
+  query:
+  - 야인시대 김두한 개소리 집어쳐
+  urls:
+  - url: https://www.youtube.com/watch?v=NLPdjMoOy8E
+    start: '0:00.0'
+    end: '0:01.9'
+    note: 김두한이 중절모 차림으로 '개소리 집어쳐'를 외치는 장면
+  local: null
+meaning: 헛소리를 단칼에 끊는 호통
+explain: SBS 드라마 〈야인시대〉의 김두한이 외친 대사. 야인시대 합성물에서 자주 쓰여, 영상 편집에서도 헛소리를 끊을 때 자주 쓴다. 믿기 힘든 변명이나 말도 안 되는 주장이 나올 때 쓴다.
+meaning_en: A hat-wearing gangster boss cutting off nonsense; used to shut down a ridiculous claim.
+emotion:
+- 호통
+- 분노
+- 단호함
+use_when:
+- 친구가 '이번 시험은 공부 안 해도 돼'라고 우길 때
+- 조별과제 팀원이 '다음 주에 다 해 올게'라고 또 말할 때
+- 룸메이트가 '설거지는 내가 한 거야'라고 우길 때
+- 누가 '요즘 주식은 무조건 오른다'고 장담할 때
+use_when_en:
+- When a friend insists you can skip studying for the exam
+- When a teammate again promises to finish everything next week
+- When a roommate insists they did the dishes
+- When someone swears stocks only go up these days
+avoid:
+- 진지하게 사정을 털어놓는 사람에게 쓰기
+- 광고·공모전에 드라마 장면 그대로 쓰기
+avoid_en:
+- Using it on someone sincerely sharing their troubles
+- Using the drama clip as-is in ads or contests
+swap:
+  keep:
+  - 짧게 끊는 호통
+  change:
+  - 헛소리의 내용
+edit:
+  layout: hero
+  sec: 2.0
+  audio: original
+  note: 2초 안팎, 원래 소리 그대로. 헛소리 자막 바로 뒤에 붙인다.
+  example:
+    situation: 친구가 '이번 시험은 안 봐도 A'라고 우길 때
+    text: 개소리 집어쳐!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요. '개소리'라는 말이 들어 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 김영철
+  works:
+  - 야인시대
+  situations:
+  - 호통
+  - 헛소리
+  - 거절
+  - 분노
+  see:
+  - 중절모
+  - 클로즈업
+  - 소리치는 얼굴
+  - 남자
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 야인시대
+  find:
+  - 중절모 쓴 남자가 소리침
+  - 김두한 호통
+  - 개소리 집어쳐 짤
+  - 야인시대 짤
+  - 김영철 야인시대 분노

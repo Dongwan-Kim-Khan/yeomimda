@@ -1,0 +1,136 @@
+id: ja-ige-click
+name:
+  ko: 자 이게 클릭이야
+  en: This is a click
+aliases:
+- 이게 클릭이야
+- 자 이게 XX야
+- 자 이게 아시아야
+- 하 사원 컴맹
+- 무한상사 컴맹
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC) 무한상사 편
+  year: null
+  who: 노홍철
+  line: 자 이게 클릭이야 (하 사원에게 알려줌)
+  look: 컴퓨터로 표 만들기 미션에서 마우스로 글자를 쓰는 하하를 노홍철이 지도
+  verified: checked
+  src: https://namu.wiki/w/%EC%9E%90%20%EC%9D%B4%EA%B2%8C%20%ED%81%B4%EB%A6%AD%EC%9D%B4%EC%95%BC
+fetch:
+  query:
+  - 무한도전 무한상사 자 이게 클릭이야 노홍철 하하
+  urls:
+  - url: https://www.youtube.com/watch?v=BjDCzTc0eyI
+    start: '4:05.0'
+    end: '4:12.5'
+    note: 'MBCentertainment(공식) — 무한도전 무한상사 업무 능력 평가 중 노홍철이 하하에게 마우스 클릭을 가르쳐 주는 장면 (자막: 자 이게 클릭이야 왼쪽을 눌러야 클릭이 돼
+      이게 클릭이야)'
+  local: null
+meaning: 어설픈 사람을 가르치는 장면, 컴퓨터 실력 밈
+explain: 〈무한도전〉 무한상사 편에서 노홍철이 컴퓨터로 표를 만드는 미션 중 마우스로 글자를 쓰는 하하에게 알려 주던 대사. 컴퓨터에 서툰 사람에게 기초부터 가르칠 때 쓴다.
+meaning_en: '''Okay, this is a click'' — teaching someone clumsy with computers from the very basics.'
+emotion:
+- 답답
+- 웃김
+use_when:
+- 컴퓨터·IT 못 다루는 장면
+- 가르쳐주는 장면
+- 부모님께 휴대폰 사용법을 처음부터 알려드릴 때
+- 엑셀 처음 쓰는 선배에게 기초부터 가르칠 때
+- 친구에게 게임 조작법을 하나하나 짚어 줄 때
+use_when_en:
+- Someone who can't handle computers or tech
+- Teaching scenes
+- When you teach your parents phone basics from scratch
+- When you teach an Excel newbie senior the very basics
+- When you walk a friend through game controls step by step
+avoid:
+- MBC 원본 영상을 길게 쓰기(저작권)
+- 하하·노홍철을 조롱하는 연출
+- IT를 못 다루는 사람을 실제로 무시하는 용도
+avoid_en:
+- Using the original MBC footage at length (copyright)
+- Staging it to mock Haha or Noh Hong-chul
+- Actually looking down on people who are bad with tech
+swap:
+  keep:
+  - 대사
+  change:
+  - 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 컴퓨터·IT를 못 다루는 컷에 대사 문구만 박에 맞춰. 원음 대신 직접 읽기도 가능.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 영상과 자막에는 저작권이 있어요. 문구만 쓰면 괜찮아요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 노홍철(노 사원)
+  - 하하(하 사원)
+  - 유재석(유 부장)
+  - 정형돈(정 대리)
+  - 정준하(정 과장)
+  - 박명수(박 차장)
+  - 길(길 인턴)
+  works:
+  - 무한도전 무한상사
+  - 서폿차이(하하 유튜브)
+  - 런닝맨 2021-11-21
+  situations:
+  - 컴맹
+  - 가르침
+  - 무시
+  - 한글 표 작업
+  - 마우스
+  - 동기
+  - 회사
+  - 밈 썸네일
+  see:
+  - 컴퓨터
+  - 마우스
+  - 사원
+  topic:
+  - 회사
+  - 예능
+  - 컴퓨터·개발
+  from:
+  - 무한도전
+  - 무한상사
+  find:
+  - 이게 클릭이야
+  - 컴퓨터 못하는 사람 가르치기
+  - 마우스로 글자 쓰는 사람
+  - 컴맹 가르치기
+  - 회사 직원 컴퓨터 교육
+  - 어설픈 컴퓨터 실력
+  - 사원 교육
+variants:
+- text: 자 이게 XX야 (클릭 자리에 쉬운 말을 넣음)
+  note: 주로 유튜브 썸네일로 활용
+  src: https://namu.wiki/w/%EC%9E%90%20%EC%9D%B4%EA%B2%8C%20%ED%81%B4%EB%A6%AD%EC%9D%B4%EC%95%BC
+  use: false
+- text: 자 이게 아시아야
+  note: 2021-11-21 런닝맨 사회 교과서 퀴즈에서 유재석이 양세찬에게 한 패러디
+  src: https://namu.wiki/w/%EC%9E%90%20%EC%9D%B4%EA%B2%8C%20%ED%81%B4%EB%A6%AD%EC%9D%B4%EC%95%BC
+  best: true
+  text_en: Okay, this is Asia
+  note_en: Yoo Jae-suk's parody to Yang Se-chan on Running Man, 2021
+- text: 서폿차이 프롤로그 영상 썸네일 패러디
+  note: 하하 유튜브에서 밈화
+  src: https://namu.wiki/w/%EC%9E%90%20%EC%9D%B4%EA%B2%8C%20%ED%81%B4%EB%A6%AD%EC%9D%B4%EC%95%BC
+  use: false

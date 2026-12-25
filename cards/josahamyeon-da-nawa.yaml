@@ -1,0 +1,112 @@
+id: josahamyeon-da-nawa
+name:
+  ko: 조사하면 다 나와
+  en: Check the Records and It'll All Come Out
+aliases:
+- 조사하면 다 나온다
+- 황현희 조사하면 다 나와
+kind: scene
+origin:
+  region: kr
+  source: 개그콘서트 (KBS2) 〈범죄의 재구성〉
+  year: 2006
+  who: 황검사(황현희 분)
+  line: 조사하면 다 나와!
+  look: 회색 정장을 입은 황현희가 서류철을 들고 앉아 있는 곽한구에게 정색하며 다그치는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EB%B2%94%EC%A3%84%EC%9D%98%20%EC%9E%AC%EA%B5%AC%EC%84%B1(%EA%B0%9C%EA%B7%B8%EC%BD%98%EC%84%9C%ED%8A%B8)
+  src2: https://www.starnewskorea.com/sports/2006/04/29/2006042817545415867
+fetch:
+  query:
+  - 개그콘서트 범죄의 재구성 조사하면 다 나와
+  - 황현희 조사하면 다 나와
+  urls:
+  - url: https://www.youtube.com/watch?v=xI6xBp80KPI
+    start: '6:50.6'
+    end: '6:53.0'
+    note: 'KBS COMEDY: 크큭티비 — 범죄의 재구성, 황현희가 곽한구에게 "조사하면 다 나와"라고 다그치는 장면'
+  local: null
+meaning: 상대가 시치미 떼는 일을 파헤칠 것처럼 장난스레 몰아세울 때 쓰는 말
+explain: KBS2 〈개그콘서트〉 코너 〈범죄의 재구성〉에서 검사 역 황현희가 용의자 곽한구를 취조하며 외친 유행어다. 말장난과 억지 추리로 용의자를 몰아붙이는 전개가 웃음 포인트였다. 친구나 가족이
+  작은 거짓말을 하거나 범인을 찾고 싶을 때 장난스레 쓴다.
+meaning_en: Prosecutor Hwang Hyun-hee's deadpan interrogation line from 2006 Gag Concert's 'Reconstruction of a
+  Crime', jokingly accusing someone who's playing dumb.
+emotion:
+- 추궁
+- 정색
+- 장난
+- 웃김
+use_when:
+- 냉장고 속 내 푸딩이 사라져서 동생에게 누구 소행인지 물을 때
+- 누가 단톡방에 스포일러를 흘렸는지 찾아낼 때
+- 회사 간식통의 과자만 쏙 사라져 팀원들을 의심할 때
+- 친구가 전날 술자리 기억 안 난다며 시치미 뗄 때
+use_when_en:
+- When your pudding disappears from the fridge and you interrogate your sibling
+- When tracking down who dropped a spoiler in the group chat
+- When only the good snacks vanish from the office pantry
+- When a friend pretends not to remember last night's outing
+avoid:
+- 실제 수사·재판 보도나 범죄 피해자 관련 영상
+- 사적 대화·개인정보를 무단으로 캐내며 협박하는 맥락
+avoid_en:
+- Real police investigations, trials, or crime victim coverage
+- Contexts threatening to dig up private messages or personal data
+swap:
+  keep:
+  - 단호하게 끊어 말하는 검사 말투
+  - 상대를 몰아세우는 타이밍
+  change:
+  - 추궁하는 사소한 사건
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 2초쯤, 의심스러운 표정 컷 뒤에 딱 끊어 넣는다.
+  example:
+    situation: 마지막 아이스크림을 누가 먹었는지 모른 척할 때
+    text: 조사하면 다 나와!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2006-04
+risk:
+  level: high
+  note: 방송 개그 코너 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 황현희
+  - 곽한구
+  works:
+  - 개그콘서트
+  situations:
+  - 취조
+  - 의심
+  - 범인 찾기
+  - 시치미
+  - 거짓말
+  see:
+  - 취조실 세트
+  - 정장
+  - 정색 표정
+  - 남자
+  topic:
+  - 코미디
+  - 예능
+  - 말투·대사
+  from:
+  - 개그콘서트
+  find:
+  - 황현희 검사 유행어
+  - 범죄의 재구성 취조 개그
+  - 거짓말 캐물을 때 쓰는 짤
+  - 범인 찾을 때 대사
+  - 조사하면 다 나온다 원본

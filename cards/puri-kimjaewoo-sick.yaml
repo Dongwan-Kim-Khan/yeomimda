@@ -1,0 +1,116 @@
+id: puri-kimjaewoo-sick
+name:
+  ko: 군대에서 아픈 건 자기관리 못해서 (김재우 병장)
+  en: Getting sick in the army is bad self-management (Blue Tower)
+aliases:
+- 김재우 병장 자기관리
+- 자기관리의 신 김병장
+- 푸른거탑 김병장
+kind: scene
+origin:
+  source: tvN 푸른거탑 EP.40 (2013-06-06)
+  year: 2013
+  who: 김재우 (병장 분대장)
+  line: 군대에서 아프다는 건 정말 특별한 일을 제외하곤 대부분이 자기관리를 못하거나 긴장을 하지 않기 때문이다.
+  look: 각 잡은 김재우 분대장이 아픈 후임 앞에서 엄근진하게 훈계했다가 나중에 본인이 감기 걸려 반전을 맞는 장면.
+  verified: checked
+  src: https://namu.wiki/w/%EA%B9%80%EC%9E%AC%EC%9A%B0%28%ED%91%B8%EB%A5%B8%EA%B1%B0%ED%83%91%29
+  src2: https://ko.wikipedia.org/wiki/%ED%91%B8%EB%A5%B8%EA%B1%B0%ED%83%91
+fetch:
+  query:
+  - 푸른거탑 김재우 자기관리
+  - 군대에서 아픈 건 자기관리
+  urls:
+  - url: https://www.youtube.com/watch?v=iQlFW66vODk
+    start: '5:48.5'
+    end: '5:57.1'
+    note: subs / mid
+  local: null
+meaning: 남에게 훈계하고 본인이 그대로 걸리는 개그
+explain: tvN '푸른거탑'의 분대장 김재우가 군대에서 아픈 건 자기관리를 못 해서라고 후임을 꾸짖지만, 나중에 본인이 감기에 걸린다. 큰소리친 사람이 똑같은 실수를 할 때 쓴다.
+meaning_en: 'A boomerang gag: lecturing others, then doing the same thing'
+emotion:
+- 엄근진
+- 웃김
+- 아이러니
+- 허세
+use_when:
+- 과제는 미리 하라던 선배가 마감 날 밤에 도와 달라고 할 때
+- 핸드폰 그만 보라던 부모님이 새벽까지 숏폼을 볼 때
+- 보조배터리 챙기라던 친구 폰이 제일 먼저 꺼졌을 때
+- 저장 자주 하라던 조교가 파일을 날렸을 때
+use_when_en:
+- When the senior who said start early begs for help on deadline night
+- When parents who scold your phone use scroll till dawn
+- When the friend who said bring a charger dies first
+- When the TA who said save often loses a file
+avoid:
+- 실제로 아픈 사람에게 진지하게 비난용 사용
+avoid_en:
+- Using it seriously to blame someone who is actually sick
+swap:
+  keep:
+  - 진지한 훈계 톤
+  - 직후 반전(본인도 아픔)
+  change:
+  - '"군대에서 아프다는 건" → "시험 망친 건 / 지각한 건" 등'
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 엄한 훈계 컷을 그대로 보여 준 뒤 바로 콧물 흘리는 컷으로 넘기고, 같은 대사를 작게 되풀이한다.
+  example:
+    situation: 밤새면 안 된다고 훈계한 다음 날 밤샘
+    text: '시험 망친 건 자기관리와 긴장 부족이다 (다음 컷: 본인 F)'
+    situation_en: Lectured against all-nighters, pulled one the next day
+    text_en: 'Bombing an exam means poor self-management and slackness (next cut: own F)'
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: tvN 공식 클립이라 직접 영상을 쓰면 저작권에 주의하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김재우
+  works:
+  - 푸른거탑
+  situations:
+  - 훈계
+  - 부메랑
+  - 감기
+  - 내로남불
+  - 군대
+  see:
+  - 군인
+  - 병장
+  topic:
+  - 군대
+  - 드라마
+  - 코미디
+  from:
+  - 푸른거탑
+  find:
+  - 아픈 후임 훈계
+  - 군대에서 감기
+  - 자기관리 못했네
+  - 병장 훈계 반전
+  - 말하고 본인이 당함
+  - 군대 아픈 사람
+  - 엄근진 선임
+variants:
+- text: 아픈건 자기관리가..
+  note: 디시 갤러리 글 제목(2025-09-22). 대사를 줄여 아픈 사람에게 던진 말
+  src: https://gall.dcinside.com/mini/board/view/?id=sandboxurl&no=127248
+  best: true
+  text_en: Getting sick means poor self-management..
+  note_en: DC board post title (2025-09), line shortened

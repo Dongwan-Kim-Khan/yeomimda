@@ -1,0 +1,106 @@
+id: hwaseong-galkkeunikka
+name:
+  ko: 화성 갈끄니까
+  en: Cuz we're going to Mars
+aliases:
+- 화성 갈 거니까
+kind: line
+origin:
+  region: kr
+  source: 나몰라패밀리 '나 일론 머스크' (유튜브)
+  year: 2021
+  who: 김경욱 (나 일론 머스크 캐릭터)
+  line: 화성 갈끄니까
+  look: 일론 머스크 얼굴을 합성한 채 사투리로 노래하는 영상
+  verified: checked
+  src: https://namu.wiki/w/%EB%82%98%EB%AA%B0%EB%9D%BC%ED%8C%A8%EB%B0%80%EB%A6%AC
+  src2: http://sports.khan.co.kr/bizlife/sk_index.html?art_id=202106041049013&sec_id=564001
+fetch:
+  query:
+  - 나 일론 머스크 화성 갈끄니까
+  - 나몰라패밀리 일론 머스크 코인노래방
+  urls:
+  - url: https://www.youtube.com/watch?v=n7GRLa3FARA
+    start: '0:24.7'
+    end: '0:28.1'
+    note: 로켓 폭발 뒤 '괜찮아, 언젠가는 화성 갈 거니까'라고 하는 장면
+  local: null
+meaning: 대박을 꿈꾸며 큰소리치는 말
+explain: 개그맨 김경욱이 일론 머스크 얼굴을 합성해 '전남 영광 출신 나일론 머스크'를 연기하며 퍼뜨린 말. 코인과 주식 열풍 때 화제가 됐다. 무모해 보여도 크게 가 보겠다고 할 때 쓴다.
+meaning_en: A catchphrase from a Korean comedian's deepfake Elon Musk persona, used to brag about shooting for the
+  moon.
+emotion:
+- 허세
+- 신남
+- 웃김
+use_when:
+- 산 주식이 3% 올랐다고 벌써 차를 고를 때
+- 로또 한 장 사고 퇴사 계획을 세울 때
+- 팀플 주제를 터무니없이 크게 잡자고 할 때
+- 가챠에 모아 둔 재화를 한 번에 쏟아부을 때
+use_when_en:
+- When your stock goes up 3% and you're already picking a car
+- When you buy one lottery ticket and plan your resignation
+- When someone proposes a wildly ambitious team project
+- When you blow all your saved currency on one gacha pull
+avoid:
+- 투자로 큰돈을 잃었다는 사람 앞
+- 특정 종목을 사라고 부추기는 게시물
+avoid_en:
+- In front of someone who lost big on investments
+- Posts pushing people to buy a specific asset
+swap:
+  keep:
+  - '''갈끄니까'' 사투리 억양'
+  change:
+  - 앞에 붙는 목적지나 목표
+edit:
+  layout: band
+  sec: 3.5
+  audio: none
+  note: 끝을 길게 끄는 억양을 살려 한 번만. 로켓이나 오르는 차트를 뒤에 붙인다.
+  example:
+    situation: 오천 원어치 주식을 처음 산 날
+    text: 화성 갈끄니까
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2021-06
+risk:
+  level: high
+  note: 실존 인물 합성 영상과 개사곡이라 원본을 그대로 쓰기는 조심스러워요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김경욱
+  works:
+  - 나 일론 머스크
+  situations:
+  - 투자
+  - 허세
+  - 도전
+  - 대박 꿈
+  see:
+  - 우주선
+  - 코인
+  - 사투리
+  - 합성
+  topic:
+  - 유튜버·스트리머
+  - 코미디
+  - 말투·대사
+  - 경제·주식
+  - 돈
+  from:
+  - 나몰라패밀리
+  find:
+  - 사투리 쓰는 일론 머스크
+  - 도지코인 노래 머스크 패러디
+  - 화성 간다 밈
+  - 코인 떡상 외치는 짤

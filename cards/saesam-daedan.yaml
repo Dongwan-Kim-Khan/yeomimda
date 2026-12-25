@@ -1,0 +1,195 @@
+id: saesam-daedan
+name:
+  ko: 새삼 ○○가 대단하다고 느껴지네
+  en: null
+aliases:
+- 새삼릅
+- 새삼 페이커
+- 기습숭배
+- 상습숭배
+- 기습목격
+- 문득 새삼 대단
+- 새삼 XXX가 대단하다고 느껴지네
+- 압축숭배
+- 신상혁
+kind: line
+origin:
+  region: kr
+  source: NBA 르브론 팬덤의 '새삼릅'이 먼저 → 이를 비꼰 드립이 페이커 팬덤으로 퍼짐(나무위키)
+  note: 페이커 안티가 팬인 척 도배하는 조롱으로도 쓰임.
+  year: 2023
+  who: null
+  line: 이걸 보니 문득 롤 초창기부터 지금까지 현역으로 달려온 페이커가 새삼 대단하다고 느껴지네…
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EC%83%88%EC%82%BC%20XXX%EA%B0%80%20%EB%8C%80%EB%8B%A8%ED%95%98%EB%8B%A4%EA%B3%A0%20%EB%8A%90%EA%BB%B4%EC%A7%80%EB%84%A4
+fetch:
+  query:
+  - 새삼 페이커가 대단하다고 느껴지네
+  urls:
+  - url: https://www.youtube.com/watch?v=OA5NzQrhRyE
+    start: '0:04.0'
+    end: '0:10.0'
+    note: 페이커 '억빠' 밈 해설 영상. 페이커 사진과 함께 자막 '10년동안 쉬지않고 꾸준히 세계 최정상으로 폼을 유지하는 페이커가 → 새삼 대단하다고 느껴지네요...'가 뜸.
+  local: null
+meaning: 관계없는 상황에서 갑자기 한 대상을 찬양하는 문장
+explain: '''이걸 보니 문득 ○○가 새삼 대단하다고 느껴지네'' 꼴의 문장. NBA 르브론 팬덤의 ''새삼릅''을 비꼰 드립이 페이커 팬덤으로 퍼졌고, 상관없는 상황에서 갑자기 한 대상을 찬양할
+  때 쓴다.'
+meaning_en: '''Suddenly I realize how amazing ___ is'' — out-of-nowhere praise of something unrelated.'
+emotion:
+- 뜬금
+- 과장 찬양
+use_when:
+- 상관없는 장면 뒤에 갑자기 대상을 띄우는 자막
+- 진지한 문장으로 끝내기
+- 빵집에서 새벽부터 빵을 굽는 사장님을 보고 갑자기 존경심이 들 때
+- 이사 짐 나르다 매일 택배 나르는 분이 대단하다고 느낄 때
+- 자취 시작하고 매일 밥 해 주던 부모님이 대단해 보일 때
+use_when_en:
+- Caption suddenly praising something after an unrelated scene
+- Ending on a serious line
+- When you suddenly respect the baker who starts before dawn
+- When moving boxes makes you admire delivery workers
+- When living alone makes you appreciate your parents' daily cooking
+avoid:
+- 진짜 칭찬이 필요한 자리에서 비꼬듯 쓰기
+- 실존 인물(선수) 이름을 넣어 조롱하기
+- 문장 틀을 줄이거나 바꾸기
+avoid_en:
+- Using it sarcastically where real praise is needed
+- Putting in a real person's (player's) name to mock them
+- Shortening or changing the sentence frame
+swap:
+  keep:
+  - '"이걸 보니 문득 ~ 새삼 ~가 대단하다고 느껴지네…" 틀'
+  change:
+  - ○○ 자리에 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 상관없는 장면 뒤에 한 줄로 올리고 ○○ 자리에 대상만 바꾼다.
+  example:
+    situation: 밤새 과제하다가
+    text: 새삼 매일 출근하는 부모님이 대단하다고 느껴지네…
+    situation_en: Doing homework all night
+    text_en: Suddenly I see how amazing my parents are, going to work every day…
+tts:
+  ok: true
+  read: 이걸 보니 문득 / ○○가 / **새삼** / 대단하다고 / 느껴지네…
+era:
+  status: classic
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: 페이커 실명을 쓰면 실존 인물 언급이 돼요. 실존 선수를 조롱하는 쪽으로 쓰이기도 하니 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 페이커(이상혁)
+  - 르브론 제임스
+  - 데프트
+  - 김창섭(메이플스토리 디렉터)
+  - 박용택(LG 트윈스, 기습음해 변형)
+  - 손흥민
+  - 박용택
+  works:
+  - 리그 오브 레전드
+  - T1
+  - NBA 갤러리
+  - LG 트윈스 갤러리
+  - 2022 월즈
+  - 리그 오브 레전드(T1)
+  - NBA 매니아
+  - 페이커 신전 전시회(하이커그라운드)
+  situations:
+  - 찬양
+  - 뜬금없는 칭찬
+  - 숭배
+  - GOAT
+  - 경력 오래됨
+  - 갤러리 드립
+  - 스포츠
+  - 기습숭배
+  - 스포츠 댓글
+  - 자기관리
+  - 역설적 존경
+  see:
+  - 선수
+  - 게이머
+  topic:
+  - 게임
+  - e스포츠
+  - 인터넷 문화
+  from:
+  - 리그오브레전드
+  - 롤
+  - T1
+  find:
+  - 갑자기 찬양하는 말
+  - 뜬금없이 칭찬
+  - 현역 레전드
+  - 오래 활동한 선수
+  - 관련 없는데 찬양
+  - 팬덤 드립
+  - 문득 대단하다
+variants:
+- text: 기습숭배
+  note: T1 부진 때 T1 팬덤을 놀리려 페이커를 신처럼 찬양한다며 변형
+  src: https://namu.wiki/w/%EC%83%88%EC%82%BC%20XXX%EA%B0%80%20%EB%8C%80%EB%8B%A8%ED%95%98%EB%8B%A4%EA%B3%A0%20%EB%8A%90%EA%BB%B4%EC%A7%80%EB%84%A4
+  use: false
+- text: 상습숭배 / 기습목격
+  note: 페이커 팬이 '기습숭배가 아니라 24시간 365일 상시숭배, 너희가 기습목격했을 뿐'으로 되받은 패턴
+  src: https://namu.wiki/w/%EC%83%88%EC%82%BC%20XXX%EA%B0%80%20%EB%8C%80%EB%8B%A8%ED%95%98%EB%8B%A4%EA%B3%A0%20%EB%8A%90%EA%BB%B4%EC%A7%80%EB%84%A4
+  use: false
+- text: 젠장, 또 대상혁이야.
+  note: 상습숭배 밈과 GOAT이 합쳐진 변형
+  src: https://namu.wiki/w/%EC%83%88%EC%82%BC%20XXX%EA%B0%80%20%EB%8C%80%EB%8B%A8%ED%95%98%EB%8B%A4%EA%B3%A0%20%EB%8A%90%EA%BB%B4%EC%A7%80%EB%84%A4
+  use: false
+- text: 문득 새삼 대단
+  note: '''새삼'', ''XXX가 대단하게 느껴지네''를 줄인 ''대단''에 원문에 없던 ''문득''을 추가'
+  src: https://namu.wiki/w/%EC%83%88%EC%82%BC%20XXX%EA%B0%80%20%EB%8C%80%EB%8B%A8%ED%95%98%EB%8B%A4%EA%B3%A0%20%EB%8A%90%EA%BB%B4%EC%A7%80%EB%84%A4
+  use: false
+- text: 신(神)상혁
+  note: 신창섭 밈과 유사한 흐름
+  src: https://namu.wiki/w/%EC%83%88%EC%82%BC%20XXX%EA%B0%80%20%EB%8C%80%EB%8B%A8%ED%95%98%EB%8B%A4%EA%B3%A0%20%EB%8A%90%EA%BB%B4%EC%A7%80%EB%84%A4
+  use: false
+- text: 정상화의 신 신창섭
+  note: 2024년 하반기부터 메이플스토리 디렉터 김창섭을 숭배하는 비슷한 드립(기습숭배 사진 구도를 따라 함)
+  src: https://namu.wiki/w/%EC%83%88%EC%82%BC%20XXX%EA%B0%80%20%EB%8C%80%EB%8B%A8%ED%95%98%EB%8B%A4%EA%B3%A0%20%EB%8A%90%EA%BB%B4%EC%A7%80%EB%84%A4
+  use: false
+- text: 기습음해 / 상습음해
+  note: LG 트윈스 갤러리에서 박용택 음해 밈으로 변형
+  src: https://namu.wiki/w/%EC%83%88%EC%82%BC%20XXX%EA%B0%80%20%EB%8C%80%EB%8B%A8%ED%95%98%EB%8B%A4%EA%B3%A0%20%EB%8A%90%EA%BB%B4%EC%A7%80%EB%84%A4
+  use: false
+- text: 새삼 철강왕인 르브론이 대단하다고 느껴지네요
+  note: 원조(새삼릅). NBA 매니아 르브론 팬덤 찬양을 타 선수 부상 글 등에서 비꼬며 시작된 드립.
+  src: https://namu.wiki/w/%EC%83%88%EC%82%BC%20XXX%EA%B0%80%20%EB%8C%80%EB%8B%A8%ED%95%98%EB%8B%A4%EA%B3%A0%20%EB%8A%90%EA%BB%B4%EC%A7%80%EB%84%A4
+  use: false
+- text: 이걸 보니 문득 롤 초창기부터 지금까지 현역으로 달려온 페이커가 새삼 대단하다고 느껴지네…
+  note: 대표 기본형. 2023 월즈 이후 조롱에서 진짜 경의·숭배로 의미가 반전됨.
+  src: https://namu.wiki/w/%EC%83%88%EC%82%BC%20XXX%EA%B0%80%20%EB%8C%80%EB%8B%A8%ED%95%98%EB%8B%A4%EA%B3%A0%20%EB%8A%90%EA%BB%B4%EC%A7%80%EB%84%A4
+  use: false
+- text: 이런 걸 보면 문득 식욕도 참아가며 몸관리해서 10년 넘게 유럽에서 활약하는 손흥민이 새삼 대단하다고 느껴지네
+  note: 먹방 유튜브 영상 등 무관한 글에 끌어다 쓰는 가장 유명한 타 분야 변형.
+  src: https://namu.wiki/w/%EC%83%88%EC%82%BC%20XXX%EA%B0%80%20%EB%8C%80%EB%8B%A8%ED%95%98%EB%8B%A4%EA%B3%A0%20%EB%8A%90%EA%BB%B4%EC%A7%80%EB%84%A4
+  text_en: 'Seeing this, I suddenly realize how amazing Son Heung-min is: curbing his appetite and staying fit to
+    play in Europe for 10+ years'
+  note_en: Best-known variant, dropped on unrelated posts like mukbangs
+- text: 우리는 기습숭배가 아니라 24시간 365일 상시숭배를 하고 있었는데 너희가 이를 기습목격했을 뿐
+  note: 기습숭배 비난에 팬들이 맞받아치며 만든 상습숭배·기습목격 변형.
+  src: https://namu.wiki/w/%EC%83%88%EC%82%BC%20XXX%EA%B0%80%20%EB%8C%80%EB%8B%A8%ED%95%98%EB%8B%A4%EA%B3%A0%20%EB%8A%90%EA%BB%B4%EC%A7%80%EB%84%A4
+  text_en: We weren't doing surprise worship; we worship 24/7, 365 days — you just happened to witness it
+  note_en: Fans' comeback variant to 'sudden worship' criticism
+- text: 상습 비난, 상습 박해, 상습 폭행
+  note: 2023 월즈 8강 이후 젠지 팬덤·커뮤니티에서 기습XX·상습XX로 확장된 자매품.
+  src: https://namu.wiki/w/%EC%83%88%EC%82%BC%20XXX%EA%B0%80%20%EB%8C%80%EB%8B%A8%ED%95%98%EB%8B%A4%EA%B3%A0%20%EB%8A%90%EA%BB%B4%EC%A7%80%EB%84%A4
+  use: false
+- text: 6번 우승하는 분도 계신데, 6번 진출이 뭐라고 이렇게..
+  note: 2026 발로란트 챔피언스 진출 확정 후 T1 버즈의 인터뷰 패러디.
+  src: https://namu.wiki/w/%EC%83%88%EC%82%BC%20XXX%EA%B0%80%20%EB%8C%80%EB%8B%A8%ED%95%98%EB%8B%A4%EA%B3%A0%20%EB%8A%90%EA%BB%B4%EC%A7%80%EB%84%A4
+  text_en: Some people win it 6 times, so what's qualifying 6 times to fuss about..
+  note_en: Parody of T1 Buzz's interview after reaching Champions 2026

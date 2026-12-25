@@ -1,0 +1,160 @@
+id: rage-guy
+name:
+  ko: 레이지 가이 (분노 짤)
+  en: Rage Guy
+aliases:
+- 레이지 코믹
+- Rage Guy
+- Rage Comic
+- FFFUUUUUU
+kind: image
+origin:
+  region: global
+  source: 4chan /b/ 4컷 만화
+  year: 2008
+  who: Rage Guy
+  line: null
+  look: 화난 남자 얼굴 선화(rage comic)
+  verified: checked
+  src: https://namu.wiki/w/Rage%20Guy
+  korea_note: '나무위키: 한국에서도 정착된 밈, 아이템의 인벤토리·청원이 등이 사용'
+  src2: null
+fetch:
+  query:
+  - rage guy
+  - rage comic
+  urls:
+  - url: https://www.youtube.com/watch?v=-YRcYIys0yA
+    start: '6:14.0'
+    end: '6:49.0'
+    note: The Digital Saloon ('The Secret Evolution of Rage Comics' 설명 영상, 19분 9초, 2024-06-08) — 이미지 밈이라 원본 영상은
+      없고, 설명 영상의 해당 구간을 찾음.
+  local: null
+template:
+  url: https://i.imgflip.com/3rqdto.png
+  page: https://imgflip.com/memetemplate/227979132/Rage-Guy
+  file: cache/_templates/rage-guy.png
+  size:
+  - 919
+  - 961
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: imgflip 고화질 투명 PNG(레이지 가이 원형 선화). 반응·분노 짤
+meaning: 분노·좌절
+explain: 2008년 4chan 4컷 만화에서 나온, 화난 남자 얼굴을 그린 선화. 분노와 좌절을 나타내며, 일이 어이없게 꼬여 화가 날 때 붙인다.
+meaning_en: Anger and frustration.
+emotion:
+- 분노
+- 좌절
+use_when:
+- 분노하는 컷에 얼굴 짤
+- 조별과제 파일을 저장 안 하고 꺼서 날렸을 때
+- 마지막 한 판에서 팀이 어이없게 져서 폰을 던지고 싶을 때
+- 와이파이가 끊겨 결제 직전 화면이 날아갔을 때
+use_when_en:
+- Face image on angry shots
+- When you close the project file without saving and lose everything
+- When your team throws away the last round and you want to hurl your phone
+- When the wifi drops right before you pay and the page is gone
+avoid:
+- 옛날 짤인데 새 밈처럼 쓰기
+- 실제 분노·학대 상황에 쓰기
+- 이미지를 크게 오래 쓰기
+avoid_en:
+- Using this dated image as if it were a new meme
+- Using it on real anger or abuse situations
+- Using the image large and for long
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2초. 분노하는 컷 직후 박에 짤을 얹는다. 낡은 느낌을 일부러 살릴 때만. 무음.
+  example:
+    situation: 과제 파일이 날아감
+    text: (분노 짤)
+    situation_en: The assignment file got wiped
+    text_en: (rage image)
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 낡아서 아재 느낌이 나요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 아이템의 인벤토리(한국 유튜버, 문서 언급)
+  - 청원이(한국 유튜버, 문서 언급)
+  works:
+  - 4chan /b/(2008년경 4컷만화)
+  - Reddit
+  situations:
+  - 분노
+  - 빡침
+  - FFFUUUUUU
+  - 열받는 상황
+  - 4컷 만화
+  - 어이없음
+  - 좌절
+  see:
+  - 화난 얼굴
+  - 만화
+  topic:
+  - 표정 짤
+  - 영어권 밈
+  - 인터넷 문화
+  from:
+  - 4chan
+  find:
+  - 화난 얼굴 그림
+  - 분노 만화
+  - 4컷 만화 얼굴
+  - 빡친 얼굴
+  - 열받은 남자 그림
+  - 분노 폭발
+  - 좌절 얼굴
+variants:
+- text: Forever Alone(안생겨요)
+  note: 우거지상이 눈물 흘리며 Forever Alone
+  src: https://namu.wiki/w/Rage%20Guy
+  use: false
+- text: Challenge Accepted(도전을 받아주마)
+  note: 자매품
+  src: https://namu.wiki/w/Rage%20Guy
+  use: false
+- text: Okay Guy(그래...)
+  note: 마지막에 처량한 얼굴로 상황을 수긍. 원본은 미드 오피스 토비 플렌더슨
+  src: https://namu.wiki/w/Rage%20Guy
+  use: false
+- text: Y U NO ~(왜 안 ~요?)
+  note: 자매품
+  src: https://namu.wiki/w/Rage%20Guy
+  use: false
+- text: Me Gusta(존나좋군)
+  note: 스페인어로 'I like (it)'
+  src: https://namu.wiki/w/Rage%20Guy
+  use: false
+- text: True Story(레알.)
+  note: 바니 스틴슨(내가 그녀를 만났을 때) 표정
+  src: https://namu.wiki/w/Rage%20Guy
+  use: false
+- text: You Don't Say?(어련하시겠습니까?)
+  note: 원본은 니콜라스 케이지
+  src: https://namu.wiki/w/Rage%20Guy
+  use: false
+- text: Poker Face
+  note: 무슨 표정을 지어야 할지 모를 때
+  src: https://namu.wiki/w/Rage%20Guy
+  use: false

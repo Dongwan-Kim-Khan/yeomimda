@@ -1,0 +1,115 @@
+id: dannasama-pikopiko
+name:
+  ko: 단나사마 피코피코
+  en: Dannasama Pikopiko
+aliases:
+- 단나사마
+- 旦那様とのラブラブ・ラブソング
+- 서방님과의 러브러브 러브 송
+- 펜리스 오프닝
+kind: sound
+origin:
+  region: global
+  source: Lv2부터 치트였던 전직 용사 후보의 유유자적 이세계 라이프 (애니메이션 1기) 오프닝 — 펜리스(CV 쿠기미야 리에) 〈旦那様とのラブラブ・ラブソング〉
+  year: 2024
+  who: 펜리스 (쿠기미야 리에)
+  line: 단나사마 피코피코
+  look: 여우 귀 캐릭터 펜리스가 타이틀 로고 뒤에서 얼굴을 내밀고 귀를 쫑긋거리는 동작을 반복하는 밝은 애니메이션 오프닝
+  verified: checked
+  src: https://namu.wiki/w/Lv2%EB%B6%80%ED%84%B0%20%EC%B9%98%ED%8A%B8%EC%98%80%EB%8D%98%20%EC%A0%84%EC%A7%81%20%EC%9A%A9%EC%82%AC%20%ED%9B%84%EB%B3%B4%EC%9D%98%20%EC%9C%A0%EC%9C%A0%EC%9E%90%EC%A0%81%20%EC%9D%B4%EC%84%B8%EA%B3%84%20%EB%9D%BC%EC%9D%B4%ED%94%84(%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98%201%EA%B8%B0)
+  src2: https://www.youtube.com/watch?v=wXhyX7Lztjc
+fetch:
+  query:
+  - 단나사마 피코피코
+  - 旦那様とのラブラブ・ラブソング
+  - 단나사마 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=wXhyX7Lztjc
+    start: '0:12.7'
+    end: '0:18.5'
+    note: AniGC 音楽 とアニメ — Lv2부터 치트 1기 논크레딧 오프닝에서 펜리스가 귀를 쫑긋거리는 '단나사마 피코피코' 구간
+  local: null
+meaning: 귀를 쫑긋거리는 애교 춤으로 퍼진 애니 오프닝 밈
+explain: 2024년 애니메이션 〈Lv2부터 치트였던 전직 용사 후보의 유유자적 이세계 라이프〉 오프닝에서 나왔다. 쿠기미야 리에가 펜리스 목소리로 부른 노래로, 초반에 펜리스가 추는 춤이 밈이
+  돼 따라 추는 쇼츠가 나왔다. 귀여운 애교 춤이나 반전 춤 영상에 쓴다.
+meaning_en: A viral anime opening remembered for its cute ear-twitching dance.
+emotion:
+- 귀여움
+- 애교
+- 중독
+- 웃김
+use_when:
+- 반려동물 귀가 쫑긋거리는 순간에 맞춰 짧은 릴스를 편집할 때
+- 커플이나 친구 사이에서 장난스럽게 애교 부리는 영상을 찍을 때
+- 무뚝뚝한 캐릭터나 사람이 갑자기 귀여운 춤을 추는 반전 편집에 넣을 때
+- 버튜버나 코스어가 오프닝 안무를 따라 하는 숏폼 챌린지를 올릴 때
+use_when_en:
+- Timing a short Reel to a pet twitching its ears
+- Filming a playful, overly cute moment with a partner or friend
+- Editing a contrast clip where a stoic character suddenly dances adorably
+- Posting a VTuber or cosplayer short-form dance cover challenge
+avoid:
+- 허가 없이 상업 광고나 유료 콘텐츠에 원곡 음원·영상 그대로 쓰기
+- 진지하거나 엄숙한 분위기의 정보·추모 영상
+avoid_en:
+- Using the original track or clip in commercial ads without licensing
+- Serious, formal, or memorial videos
+swap:
+  keep:
+  - 반복되는 '단나사마' 리듬
+  - 귀를 쫑긋거리는 손동작
+  change:
+  - 춤추는 인물·반려동물
+  - 배경 상황
+edit:
+  layout: audio_only
+  sec: 6.0
+  audio: original
+  note: 0:12.7~0:18.5 구간의 박자에 맞춰 손동작이나 귀 움직임 컷을 반복 편집하면 리듬감이 살아난다.
+  example:
+    situation: 간식 봉지 소리에 강아지가 귀를 쫑긋 세울 때
+    text: 단나사마 피코피코
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션 오프닝 영상과 음원이라 저작권은 제작사와 음반사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 쿠기미야 리에
+  - 펜리스
+  works:
+  - Lv2부터 치트였던 전직 용사 후보의 유유자적 이세계 라이프
+  situations:
+  - 댄스 챌린지
+  - 애교 연출
+  - 반려동물
+  - 반전
+  see:
+  - 은발 캐릭터
+  - 동물 귀
+  - 타이틀 로고
+  - 귀 쫑긋 손동작
+  topic:
+  - 애니·만화
+  - 노래
+  - 춤
+  - 영어권 밈
+  - 일본 밈
+  - 틱톡 챌린지
+  from:
+  - Lv2부터 치트였던 전직 용사 후보의 유유자적 이세계 라이프
+  find:
+  - 단나사마 챌린지 노래
+  - 쿠기미야 리에 서방님 오프닝
+  - 귀 쫑긋거리는 애니 댄스
+  - Lv2부터 치트 오프닝

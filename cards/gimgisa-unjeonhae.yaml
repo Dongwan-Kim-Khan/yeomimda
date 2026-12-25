@@ -1,0 +1,119 @@
+id: gimgisa-unjeonhae
+name:
+  ko: 김기사~ 운전해
+  en: Driver Kim, Drive!
+aliases:
+- 김기사 운전해 어서
+- 사모님 김기사 운전해
+kind: scene
+origin:
+  region: kr
+  source: 개그야 (MBC) 〈사모님〉
+  year: 2006
+  who: 사모님(김미려 분)
+  line: 김 기사~ 운전해~ 어~서~
+  look: 흰 퍼 숄과 티아라를 쓴 김미려가 맨살 양복 차림의 김철민 옆에 다리를 꼬고 앉아 도도하게 말하는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EC%82%AC%EB%AA%A8%EB%8B%98(%EA%B0%9C%EA%B7%B8%EC%95%BC)
+  src2: https://www.hani.co.kr/arti/culture/entertainment/146179.html
+fetch:
+  query:
+  - 개그야 사모님 김기사 운전해
+  - 김미려 김기사 운전해 어서
+  urls:
+  - url: https://www.youtube.com/watch?v=mX8yW7LgJsc
+    start: '0:16.4'
+    end: '0:23.2'
+    note: 올끌 (All of MBClassic) — MBC 개그야 사모님(2006-07-17 방송), '운전해~'하고 '김기사'를 부르는 장면
+  local: null
+meaning: 거만하고 우아한 척하며 상대에게 엉뚱한 지시를 내리는 말투
+explain: MBC 〈개그야〉의 대표 코너 〈사모님〉에서 김미려가 운전기사 김철민에게 던지던 유행어다. 고급스러운 차림과 느긋한 어조 뒤에 황당한 명령을 붙여 큰 인기를 끌었다. 친구에게 운전·길
+  안내·심부름을 장난스레 부탁할 때 쓴다.
+meaning_en: A haughty catchphrase from MBC's 2006 comedy sketch 'Madam', where Kim Mi-ryeo lazily orders her shirtless-under-a-suit
+  driver around.
+emotion:
+- 거만
+- 도도
+- 능청
+- 웃김
+use_when:
+- 친구 차 조수석에 타자마자 목적지 대신 맛집부터 찍어 줄 때
+- 조별 과제에서 자료 조사 담당 친구에게 깔끔한 정리를 맡길 때
+- 소파에 누운 채 동생에게 리모컨을 갖다 달라고 할 때
+- 게임에서 운전 역할 친구를 믿고 뒤에서 응원만 할 때
+use_when_en:
+- When hopping into a friend's passenger seat and setting the GPS straight to a diner
+- When dramatically assigning cleanup or slides to a teammate
+- When lounging on the sofa and asking a sibling to fetch the remote
+- When riding shotgun in a game and cheering while your friend drives
+avoid:
+- 실제 운전기사·택시·대리 기사에게 무례하게 명령하는 영상
+- 직장 내 갑질이나 위계 괴롭힘을 미화하는 상황
+avoid_en:
+- Videos acting rude toward real chauffeurs, taxi, or designated drivers
+- Situations glorifying real workplace bullying or power trips
+swap:
+  keep:
+  - 늘어지는 '~해~ 어~서~' 억양
+  - 상대 성을 붙인 '○기사' 호칭
+  change:
+  - '''김'' 자리의 상대 성씨'
+  - '''운전해'' 자리의 사소한 부탁'
+edit:
+  layout: hero
+  sec: 7.0
+  audio: original
+  note: 6~7초쯤 원문 대화 리듬을 살리고, '김기사' 자막만 상대 성으로 바꿔도 된다.
+  example:
+    situation: 여행 가는 차 조수석에 앉자마자 과자 봉지를 뜯으며
+    text: 박기사~ 운전해~ 어~서~
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2006-07
+risk:
+  level: high
+  note: 방송 개그 코너 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김미려
+  - 김철민
+  works:
+  - 개그야
+  situations:
+  - 드라이브
+  - 조수석
+  - 부탁
+  - 상황극
+  - 도도
+  see:
+  - 흰 퍼 숄
+  - 티아라
+  - 검은 정장
+  - 두 사람
+  topic:
+  - 코미디
+  - 예능
+  - 말투·대사
+  from:
+  - 개그야
+  find:
+  - 김미려 사모님 유행어
+  - 운전해 어서 원본
+  - 개그야 김철민 맨살 양복
+  - 차 탈 때 장난치는 대사
+  - 부잣집 사모님 말투
+variants:
+- text: 이기사 운전해
+  note: 엑스포츠뉴스 — 예능 〈드루와〉에서 김미려가 이수근에게 바꿔 부른 대사
+  src: https://www.xportsnews.com/article/1305147
+  text_en: Driver Lee, drive
+  note_en: Xportsnews — Kim Mi-ryeo swapping the surname for Lee Su-geun on a variety show

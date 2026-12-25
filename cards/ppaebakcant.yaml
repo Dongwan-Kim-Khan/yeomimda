@@ -1,0 +1,100 @@
+id: ppaebakcant
+name:
+  ko: 빼박캔트
+  en: Ppaebak can't (undeniably stuck)
+aliases:
+- 빼박
+kind: line
+origin:
+  region: kr
+  source: 한국어 관용구 + 영어 합성 신조어
+  year: null
+  who: 인터넷 이용자
+  line: 빼박캔트
+  look: (말뿐인 신조어)
+  verified: web
+  src: https://namu.wiki/w/%EB%B9%BC%EB%B0%95%EC%BA%94%ED%8A%B8
+  src2: https://www.kbmaeil.com/article/202309050371159
+fetch:
+  query:
+  - 빼박캔트 뜻
+  - 빼박 유래
+  urls: []
+  local: null
+meaning: '''빼도 박도 못한다''에 can''t를 붙여, 부정 못 할 사실을 뜻하는 말'
+explain: 이러지도 저러지도 못한다는 뜻의 '빼도 박도 못하다'를 줄인 '빼박'에 영어 can't를 붙인 말이다. 2010년대 인터넷에서 쓰였고, 지금은 '부정할 수 없는 명백한 사실'이라는 뜻으로
+  훨씬 자주 쓴다. 증거가 확실해 빠져나갈 수 없을 때 쓴다.
+meaning_en: Combines Korean idiom '빼박' (neither pull out nor push in) with English 'can't' to mean undeniably proven.
+emotion:
+- 확신
+- 통쾌
+- 들킴
+- 장난
+use_when:
+- 안 먹었다고 잡아떼던 동생 입가에 초콜릿이 묻어 있을 때
+- 연습 안 했다고 말한 친구가 녹음 파일에서 실수 없이 완주할 때
+- CCTV에 지각 출근 시각이 그대로 찍혀 변명이 안 통할 때
+- 단톡방에 올려 둔 예약 날짜 스크린샷이 남아 있을 때
+- 가방을 뒤지자 찾던 차 키가 바지 주머니에서 바로 나올 때
+use_when_en:
+- When your sibling denies eating the cake with chocolate on their lip
+- When a friend claims they never practiced yet plays the song flawlessly
+- When the security camera logs the exact minute you arrived late
+- When a screenshot in the group chat proves the exact date you promised
+- When the missing car key pops right out of your own pocket
+avoid:
+- 검증되지 않은 추측을 사실인 양 몰아가는 폭로 편집
+- 법원 판결·공문 등 정확한 사실 관계가 필요한 뉴스
+avoid_en:
+- Framing unverified rumors as undeniable proof
+- Formal news coverage requiring strict legal phrasing
+swap:
+  keep:
+  - '''빼박'' + ''캔트'' 리듬'
+  change:
+  - 들켜 버린 증거 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 결정적 증거가 보이는 장면을 확대하며 '빼박캔트'를 도장 찍듯 얹어 준다.
+  example:
+    situation: 야식 안 시켰다던 룸메이트 쓰레기통에서 치킨 뼈가 나왔을 때
+    text: 이건 진짜 빼박캔트네
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 관용구와 영어 단어를 섞은 말이라 저작권 제약 없이 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 증거
+  - 들킴
+  - 확정
+  - 반박 불가
+  see:
+  - 자막
+  - 텍스트
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 친구
+  from:
+  - 인터넷 커뮤니티
+  find:
+  - 빼도 박도 못한다 줄임말
+  - 한글 영어 합성 신조어
+  - 반박 불가 증거 뜻하는 말
+  - 빼박 뒤에 영어

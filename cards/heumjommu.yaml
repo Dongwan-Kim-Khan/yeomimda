@@ -1,0 +1,108 @@
+id: heumjommu
+name:
+  ko: 흠좀무
+  en: Hmm, a bit scary if true (Heumjommu)
+aliases:
+- 흠사좀무
+- 흠 이게 사실이라면 좀 무섭군요
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 일본 애니메이션 갤러리 글
+  year: 2006
+  who: null
+  line: 흠 이게 사실이라면 좀 무섭군요;
+  look: 황당한 괴담이나 놀라운 소문 밑에 다는 세 글자 댓글
+  verified: web
+  src: https://namu.wiki/w/%ED%9D%A0%EC%A2%80%EB%AC%B4
+  src2: https://www.busan.com/view/busan/view.php?code=20080212000773
+fetch:
+  query:
+  - 흠좀무
+  urls: []
+  local: null
+meaning: 사실이라면 꽤 무섭겠다는 뜻의 옛 인터넷 줄임말
+explain: 2006년 디시인사이드 일본 애니메이션 갤러리에 반복해 올라온 〈짱구는 못말려〉 결말 루머 글의 마지막 문장 '흠 이게 사실이라면 좀 무섭군요;'에서 나왔다. 댓글의 '흠사좀무'를 거쳐
+  세 글자로 줄었고 2008년 부산일보 기사에도 실렸다. 믿기 힘든 괴담이나 소문에 반 장난으로 반응할 때 쓴다.
+meaning_en: An old internet acronym for 'Hmm, if that's true, it's kind of scary,' born from a viral Crayon Shin-chan
+  rumor post in 2006.
+emotion:
+- 당황
+- 오싹함
+- 익살
+use_when:
+- 자취방 근처 오래된 괴담을 밤에 읽었을 때
+- 친구가 믿기 힘든 회사 흉흉한 소문을 슬쩍 전해 줄 때
+- 오래된 인터넷 밈을 꺼내며 일부러 옛날 감성을 낼 때
+- 게임 패치 유출 글이 너무 파격적일 때
+use_when_en:
+- When reading an old ghost story about your neighborhood at night
+- When a friend whispers a wild rumor going around the office
+- When dropping an old-school internet phrase for nostalgic humor
+- When a leaked game patch note sounds almost unbelievable
+avoid:
+- 진짜 범죄·피해가 확인된 무거운 뉴스
+- 사실 관계가 분명한 공적 사실 전달
+avoid_en:
+- Serious news about confirmed crimes or victims
+- Stating clear, verified public facts
+swap:
+  keep:
+  - 진위 여부를 유보하며 놀라는 톤
+  change:
+  - 사실인지 궁금한 소문이나 글
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 글이나 화면을 천천히 확대한 뒤 아래에 작게 자막으로 띄운다.
+  example:
+    situation: 중고로 산 책 사이에 10년 전 메모가 끼어 있을 때
+    text: 흠좀무…
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 오래된 인터넷 줄임말이라 말 자체는 자유롭게 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 짱구는 못말려
+  situations:
+  - 괴담
+  - 소문
+  - 옛 감성
+  - 댓글 반응
+  see:
+  - 댓글
+  - 세 글자
+  - 줄임말
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 공포
+  - 애니·만화
+  from:
+  - 디시인사이드
+  - 짱구는 못말려
+  find:
+  - 흠 이게 사실이라면 좀 무섭군요
+  - 짱구 결말 루머 줄임말
+  - 디시 애갤 옛날 유행어
+  - 좌우대칭 세 글자 신조어
+variants:
+- text: 흠많무
+  note: '''좀''을 ''많이''로 바꾼 파생어'
+  src: https://namu.wiki/w/%ED%9D%A0%EC%A2%80%EB%AC%B4
+  text_en: Heummanmu (very scary if true)
+  note_en: Variant replacing 'a bit' with 'a lot,'

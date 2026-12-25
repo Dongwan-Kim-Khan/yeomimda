@@ -1,0 +1,145 @@
+id: beomjoe-nae-nugunji
+name:
+  ko: 니 내 누군지 아니
+  en: Do you know who I am
+aliases:
+- 마동석 캐릭터 통합 밈
+- 니 내 누군지 아니
+- 니 내 누군지 아니?
+- 범죄도시 장첸 대사
+- 하얼빈 장첸
+- 독사 니 내 누군지 아니
+- 니 내가 누군지 아니?
+- 내가 누군지 아니
+kind: line
+origin:
+  region: kr
+  source: 범죄도시 (영화)
+  year: 2017
+  who: 윤계상(장첸)
+  line: 니 내 누군지 아니
+  look: null
+  verified: checked
+  src: https://www.fnnews.com/news/202207220546283407
+  src2: https://namu.wiki/w/%EB%8B%88%20%EB%82%B4%20%EB%88%84%EA%B5%B0%EC%A7%80%20%EC%95%84%EB%8B%88
+fetch:
+  query:
+  - 범죄도시 니 내 누군지 아니
+  urls:
+  - url: https://www.youtube.com/watch?v=08G4aXh6H6w
+    start: '0:52.5'
+    end: '0:57.0'
+    note: 영화 범죄도시에서 장첸(윤계상)이 '근데 니 내 누군지 아니?' 묻는 장면.
+  local: null
+meaning: 내가 누군지 알고 덤비냐고 위세를 부리는 말
+explain: 영화 '범죄도시' 1편에서 독사가 먼저 말하고, 뒤에 장첸이 장이수에게 다시 하는 대사다. 마동석이 아니라 악당 쪽 대사로, 장첸의 협박 말투로 알려졌다. 괜히 센 척하며 허세를 부릴
+  때 쓴다.
+meaning_en: '''Do you know who I am?'' — a tough-guy threat used for mock bragging'
+emotion:
+- 위압
+- 웃음
+use_when:
+- 게임에서 한 판 이기고 처음 만난 상대에게 으스댈 때
+- 알바 삼 일 차가 이틀 차 신입 앞에서 선배 행세를 할 때
+- 길고양이가 내 벤치를 차지하고 눈싸움을 걸 때
+- 복학생이 새내기에게 학식 꿀팁으로 어깨를 펼 때
+use_when_en:
+- When you brag to a stranger after winning a single match
+- When a day-three part-timer plays senior to the day-two hire
+- When a stray cat takes your bench and stares you down
+- When a returning student flexes cafeteria tips on a freshman
+avoid:
+- 진짜 위협처럼 들리게 특정인에게 쓰기
+- 영화 원본 장면을 길게 쓰기(저작권)
+- 허세가 아닌 진지한 협박·분쟁 장면
+avoid_en:
+- Saying it to a specific person so it sounds like a real threat
+- Using a long piece of the original movie scene (copyright)
+- Serious threats or disputes rather than playful bluster
+swap:
+  keep:
+  - 억양
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 허세 부리는 얼굴을 가까이 잡고 대사를 띄운 뒤, 다음 컷에서 바로 기죽는 모습을 붙인다.
+  example:
+    situation: 4년째 가는 단골 카페에서
+    text: 니 내 누군지 아니
+    situation_en: At the café I've gone to for 4 years
+    text_en: 니 내 누군지 아니 (Do you know who I am?)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 장첸
+  - 안성태(독사)
+  - 장이수
+  - 강해상
+  works:
+  - 범죄도시
+  - 범죄도시2
+  situations:
+  - 위협
+  - 기선제압
+  - 허세
+  - 자기소개
+  - 시비
+  - 깡패
+  - 보스
+  see:
+  - 조폭
+  - 깡패
+  - 험악한 남자
+  topic:
+  - 영화
+  - 말투·대사
+  - 코미디
+  from:
+  - 범죄도시
+  find:
+  - 내가 누군지 아냐고 협박
+  - 위세 부리는 깡패
+  - 험악한 대사
+  - 덤비는 사람에게 하는 말
+  - 조폭 영화 대사
+  - 살벌한 한마디
+variants:
+- text: '"니 내 누군지 아니?" "밥 먹으러 왔는데 그것까지 알아야 하니?" 길고양이 기싸움'
+  note: 길고양이 두 마리가 대치하는 쇼츠 제목에 장첸 대사를 붙임
+  src: https://www.youtube.com/shorts/N9BG0ixUal4
+  best: true
+  text_en: '"니 내 누군지 아니? (Know who I am?)" "I just came to eat, must I know that too?" Stray cats'' standoff'
+  note_en: 'Shorts title: Jang Chen''s line on two stray cats facing off'
+- text: 너 내 누군지 아니?! 하얼빈 장첸이야
+  note: 장첸이 장이수에게 한 버전
+  src: https://namu.wiki/w/%EB%8B%88%20%EB%82%B4%20%EB%88%84%EA%B5%B0%EC%A7%80%20%EC%95%84%EB%8B%88
+  use: false
+- text: (범죄도시2) 장이수 → 강해상에게 같은 대사, 자신을 '하얼빈의 장첸'이라 소개
+  note: 범죄도시2에서 장이수가 강해상에게 한 같은 대사
+  src: https://namu.wiki/w/%EB%8B%88%20%EB%82%B4%20%EB%88%84%EA%B5%B0%EC%A7%80%20%EC%95%84%EB%8B%88
+  use: false
+- text: 나 ○○○인데
+  note: 장첸이 쓰는 또 다른 유명 대사로 언급(관련 밈)
+  src: https://namu.wiki/w/%EB%8B%88%20%EB%82%B4%20%EB%88%84%EA%B5%B0%EC%A7%80%20%EC%95%84%EB%8B%88
+  use: false
+- text: 마! 니 야리냐옹? 함 다이뜰까 마? 어?! 니 내누군지 아니?
+  note: 고양이가 노려보는 쇼츠 제목 — 사투리 시비 말투에 대사를 이어 붙임
+  src: https://www.youtube.com/shorts/E-E2qS3bdCA
+  text_en: Hey! You glaring at meow? Wanna fight? Huh?! 니 내누군지 아니 (know who I am)?
+  note_en: glaring-cat Shorts title; dialect taunt plus the line

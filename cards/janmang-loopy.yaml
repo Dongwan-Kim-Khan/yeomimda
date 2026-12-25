@@ -1,0 +1,145 @@
+id: janmang-loopy
+name:
+  ko: 잔망루피
+  en: null
+aliases:
+- 군싹
+- 군침싹
+- 군침이 싹 도노
+- 사악하게 웃는 루피
+kind: image
+origin:
+  region: kr
+  source: '''뽀롱뽀롱 뽀로로''의 루피를 고친 짤(2019)과 트위터발 문구 ''군침이 싹 도노''(2020)의 합성'
+  year: 2020
+  who: null
+  line: 군침이 싹 도노
+  look: 흰 배경에 무표정한 루피 짤, 위에 글자·그림을 합성(잔망스러운 표정)
+  verified: web
+  src: https://namu.wiki/w/%EC%9E%94%EB%A7%9D%EB%A3%A8%ED%94%BC
+fetch:
+  query:
+  - 잔망루피 군침이 싹 도노
+  - 루피 밈 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=bcmXNMAbe88
+    start: null
+    end: null
+    note: 스브스뉴스 SUBUSUNEWS(SBS 뉴스 설명 영상, 2분 2초) — '루피가 대체 무슨 잘못을 했을까?... 진짜 루피 만든 사람한테 물어봄'. 나무위키 본문이 인용한 영상이며 이미지
+      밈이라 장면 시각은 없음.
+  local: null
+template:
+  url: https://i.pinimg.com/originals/8e/2e/ab/8e2eabecaac5513179b241b3dd5f0f01.jpg
+  page: https://www.youtube.com/watch?v=bcmXNMAbe88
+  file: cache/_templates/janmang-loopy.jpg
+  size:
+  - 1080
+  - 1395
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 흰 배경 잔망루피("군침이 싹 도노" 표정) 고해상도 빈 틀(1080x1395).
+meaning: 능청스러운 루피 짤에 글자를 얹어 노는 밈
+explain: '''뽀롱뽀롱 뽀로로''의 루피 얼굴을 고친 짤에 2020년 트위터발 문구 ''군침이 싹 도노''가 합쳐지며 퍼졌다. 판권사 아이코닉스도 상품과 협업을 낸다. 음흉하게 탐나는 속마음을
+  드러낼 때 쓴다.'
+meaning_en: 'Zanmang Loopy: a sly edit of Pororo''s Loopy with captions, later embraced by the rights holder.'
+emotion:
+- 귀여움
+- 능청
+use_when:
+- 점심시간 10분 전에 옆자리에서 치킨 냄새가 풍겨 올 때
+- 친구가 아르바이트비 받았다며 한턱내겠다고 할 때
+- 장바구니에 담아 둔 노트북이 할인에 들어갔을 때
+- 팀원이 내 몫의 일까지 해 오겠다고 나설 때
+use_when_en:
+- When chicken wafts over ten minutes before lunch
+- When a friend got paid and offers to treat
+- When the laptop in your cart goes on sale
+- When a teammate volunteers to do your share too
+avoid:
+- 상업·유료 광고에 캐릭터 이미지를 허락 없이 쓰기
+- 루피 얼굴을 직접 그려 비꼬거나 비하하는 문구 얹기
+- 무표정 원형을 안 쓰고 다른 표정으로 바꾸기
+avoid_en:
+- Using the character image in commercial or paid ads (check with rights holder)
+- Drawing Loopy's face yourself and adding sarcastic or insulting text
+- Changing the original blank face to another expression
+swap:
+  keep:
+  - 루피의 무표정+글자 합성 형태
+  change:
+  - 글자 문구
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2.0초, 무음. 군침 도는 컷 뒤에 짤을 붙이고 글자 문구만 바꾼다.
+  example:
+    situation: 학식 메뉴 공개
+    text: 군침이 싹 도노
+    situation_en: Cafeteria menu revealed
+    text_en: 군침이 싹 도노 (my mouth's watering)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 캐릭터 저작권은 아이코닉스에 있어요. 공식에서도 패러디를 반기는 편이지만 상업적으로 쓰려면 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - kainite(사악한 루피 짤을 처음 만든 사람)
+  - 김유림(잔망루피 성우)
+  - 홍소영(원작 루피 성우)
+  works:
+  - 뽀롱뽀롱 뽀로로
+  - 아이코닉스(공식 판권사)
+  - 카카오톡 이모티콘 '잔망 루피'(2020-07-31)
+  - LG 트윈스 마스코트(2021)
+  situations:
+  - 군침
+  - 맛있는 음식
+  - 음흉한 웃음
+  - 합성짤
+  - 귀여운 악당
+  - 먹고싶다
+  - 이모티콘
+  - 콜라보
+  see:
+  - 루피
+  - 비버
+  - 핑크색 캐릭터
+  topic:
+  - 애니·만화
+  - 캐릭터
+  - 인터넷 문화
+  from:
+  - 뽀로로
+  - 뽀롱뽀롱 뽀로로
+  find:
+  - 무표정 루피
+  - 잔망스러운 표정
+  - 군침이 싹 도노
+  - 루피 합성 짤
+  - 사악한 루피
+  - 루피 밈
+  - 글자 얹는 합성 짤
+variants:
+- text: 군침이 싹 도노
+  note: 2020-03-03 트위터 발 밈 문구를 루피 짤에 얹음(줄임말 군싹·군침싹)
+  src: https://namu.wiki/w/%EC%9E%94%EB%A7%9D%EB%A3%A8%ED%94%BC
+  best: true
+  text_en: My mouth is watering already
+  note_en: 2020 Twitter phrase put on a Loopy image
+- text: ~뤂
+  note: 잔망루피 세계관 루피의 말끝 말버릇
+  src: https://namu.wiki/w/%EC%9E%94%EB%A7%9D%EB%A3%A8%ED%94%BC
+  use: false

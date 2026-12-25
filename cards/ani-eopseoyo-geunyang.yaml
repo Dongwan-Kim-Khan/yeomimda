@@ -1,0 +1,128 @@
+id: ani-eopseoyo-geunyang
+name:
+  ko: 아니 없어요 그냥
+  en: No, I don't, just
+aliases:
+- 없어요 짤
+- 김태헌 없어요
+- 슈스케 없어요
+- 아니 없어요
+kind: scene
+origin:
+  region: kr
+  source: 슈퍼스타K2 (Mnet)
+  year: 2010
+  who: 김태헌 / 길
+  line: '길: 여자친구 있어요? 김태헌: 아니 없어요 / 없었어요? / 없어요 / 아니 없어요! 김태우: 아 있었는데? 김태헌: 아니 없어요 그냥'
+  look: 참가자가 쭈뼛대며 반복 대답
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%84%EB%8B%88%20%EC%97%86%EC%96%B4%EC%9A%94%20%EA%B7%B8%EB%83%A5
+  src2: null
+fetch:
+  query:
+  - 아니 없어요 그냥 김태헌 슈스케
+  urls:
+  - url: https://www.youtube.com/watch?v=NhCkgYPbwj4
+    start: '1:08.8'
+    end: '1:16.8'
+    note: 슈스케2 김태헌 오디션 91초 클립(개인 업로드, Mnet 공식 클립은 못 찾음). 68.8~76.8초에 '여자친구 있어요?' 문답이 이어짐.
+  local: null
+meaning: 당황·어색함 속에서 같은 답을 반복하는 것
+explain: 〈슈퍼스타K2〉에서 여자친구가 있냐는 질문에 한 참가자가 '아니 없어요'를 쭈뼛대며 되풀이한 장면. 당황하고 어색해서 같은 부정만 반복할 때 쓴다.
+meaning_en: Flustered and awkward, repeating the same denial over and over ('No, I don't, just…').
+emotion:
+- 어색
+- 당황
+use_when:
+- 어색하게 부정하는 컷
+- 선배가 썸 타는 사람 있냐고 계속 캐물을 때
+- 엄마가 설거지했냐고 묻는데 어색하게 얼버무릴 때
+- 면접관이 다른 곳도 지원했냐고 물어 쭈뼛대며 부정할 때
+use_when_en:
+- Awkward denial shots
+- When a senior keeps pressing you about who you're seeing
+- When mom asks if you did the dishes and you awkwardly dodge
+- When an interviewer asks if you applied elsewhere and you awkwardly say no
+avoid:
+- 쭈뼛대는 참가자 본인을 조롱하는 식으로 쓰기
+- 원본 방송 장면을 길게 쓰기(저작권)
+- 어색함 없이 단순 부정에 쓰기
+avoid_en:
+- Mocking the shy contestant themselves
+- Using the original broadcast scene at length (copyright)
+- A plain denial with no awkwardness
+swap:
+  keep:
+  - 반복되는 '아니 없어요'
+  change:
+  - 질문
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 어색하게 부정하는 컷을 원음 그대로 짧게 인용. 반복되는 '아니 없어요' 리듬을 컷 박에 맞춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 방송 영상과 자막의 저작권은 방송사에 있어요. 쓰더라도 짧게만 인용하세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 김태헌
+  - 길
+  - 김태우
+  - 정우성
+  works:
+  - 슈퍼스타K2
+  - 무한도전 신들의 전쟁
+  - 근황올림픽
+  situations:
+  - 당황
+  - 모태솔로
+  - 연애 없음
+  - 어색함
+  - 반복 대답
+  - 부정
+  - 질문 회피
+  - 민망
+  see:
+  - 참가자
+  - 심사위원
+  topic:
+  - 예능
+  - 연애
+  - 말투·대사
+  from:
+  - 슈퍼스타K
+  - 무한도전
+  find:
+  - 여자친구 있냐는 질문
+  - 쭈뼛대며 대답
+  - 당황해서 같은 말 반복
+  - 없다고 우김
+  - 어색한 대답
+  - 심사위원 질문 당황
+variants:
+- text: 공이 있었는데? 아니 없어요 그냥
+  note: 유튜브 쇼츠 제목, 공이 사라진 장면에 슈스케 대사를 붙임
+  src: https://www.youtube.com/shorts/mOTafxHsrU8
+  best: true
+  text_en: There was a ball just now? 아니 없어요 그냥 (No, there isn't, just…)
+  note_en: YouTube Shorts title; Superstar K line on a vanished ball
+- text: '없어요 (정우성: 자기자랑 의미로)'
+  note: 무한도전 신들의 전쟁 편에서 게스트 정우성이 같은 답을 자랑 뜻으로 해 폭소
+  src: https://namu.wiki/w/%EC%95%84%EB%8B%88%20%EC%97%86%EC%96%B4%EC%9A%94%20%EA%B7%B8%EB%83%A5
+  use: false
+- text: 없어요
+  note: 김태헌 본인이 이 밈을 이용해 광고를 찍음
+  src: https://namu.wiki/w/%EC%95%84%EB%8B%88%20%EC%97%86%EC%96%B4%EC%9A%94%20%EA%B7%B8%EB%83%A5
+  use: false

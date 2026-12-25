@@ -1,0 +1,119 @@
+id: who-made-this
+name:
+  ko: 후메잌디스 (Who made this?)
+  en: Who made this?! (cause I love it)
+aliases:
+- 후메이드디스
+- 후메잌디스
+- Who made this
+- Who made this? Cause I love it
+kind: scene
+origin:
+  region: global
+  source: 해외 SNS 'Who made this?!' → 'Cause I love it!' 치킨 먹방 영상, 국내는 제로베이스원 김규빈 라이브가 계기
+  year: 2024
+  who: 해외 틱톡 이용자 / 제로베이스원 김규빈
+  line: Who made this?! … Cause I love it!
+  look: 음식을 손가락으로 여러 번 가리키며 화난 듯 소리치다가 '너무 맛있어서'라는 반전. 과장된 손동작.
+  verified: web
+  src: https://maily.so/trendaword/posts/2qzpywjwz4x
+  src2: https://gogumafarm.kr/%eb%b0%88-%eb%aa%b0%eb%9d%bc%eb%8f%84-%ec%95%88-%ea%b4%9c%ec%b0%ae%ec%95%84-%eb%94%a9%eb%94%a9%eb%94%a9%eb%94%a9%eb%94%a9-2025%eb%85%84-1%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+fetch:
+  query:
+  - 후메잌디스 밈
+  - Who made this cause I love it
+  - 제로베이스원 김규빈 후메이드디스
+  urls: []
+  local: null
+meaning: 너무 좋아서 누가 만들었냐고 외치는 말
+explain: 해외 틱톡에서 음식을 손가락질하며 화내듯 'Who made this?!'를 외친 영상에서 왔다. 국내에서는 아이돌 제로베이스원 김규빈이 따라 하며 퍼졌다. 음식이나 작품이 감탄스럽게 좋을
+  때 쓴다.
+meaning_en: Shouting 'who made this' because it's so good
+emotion:
+- 감탄
+- 맛있음
+- 반전
+use_when:
+- 편의점 신상 케이크가 생각보다 너무 맛있을 때
+- 친구가 끓여 준 해장 라면 첫 국물을 떠먹었을 때
+- 드라마에서 대사 한 줄이 기가 막히게 터졌을 때
+- 팀원이 만든 발표 자료 디자인을 열고 감탄할 때
+use_when_en:
+- When a new convenience store cake is shockingly good
+- When you taste a friend's hangover ramen
+- When a drama line absolutely lands
+- When you open a teammate's beautiful slides
+avoid:
+- 음식 외 맥락에 억지로 쓰기
+avoid_en:
+- Forcing it into contexts other than food
+swap:
+  keep:
+  - 음식을 여러 번 가리키는 동작
+  - '''Who made this'' 구호'
+  change:
+  - 음식·제품 이름 앞에 붙이기
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 첫입 컷에서 음식을 손가락으로 세 번 찌르고 세 번째에 자막을 화면 가득 띄운다.
+  example:
+    situation: 학식 돈까스를 한 입 먹고
+    text: 후메잌디스!!
+    situation_en: One bite of the cafeteria cutlet
+    text_en: 후메잌디스!! (who made this?!)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2024-12
+risk:
+  level: mid
+  note: 원본은 해외 틱톡 영상이에요. 영상 대신 구호와 손동작 연출만 가져오세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김규빈(제로베이스원)
+  works: []
+  situations:
+  - 맛있다
+  - 먹방
+  - 극찬
+  - 음식
+  - 반전
+  - 감탄
+  see:
+  - 음식
+  - 손가락
+  - 화난 사람
+  topic:
+  - 음식
+  - 표정 짤
+  - 영어권 밈
+  find:
+  - 누가 만들었어
+  - 화난 듯 칭찬
+  - 너무 맛있어서 화남
+  - 맛있다고 소리침
+  - 음식 가리키며 소리
+  - 맛 극찬 반전
+  - 화내다 반전
+  - 맛있는 음식 리액션
+variants:
+- text: 투쌈 후메잌디스!
+  note: 뉴스레터 트렌드어워드 366호에 실린 예(투썸 스초생)
+  src: https://maily.so/trendaword/posts/2qzpywjwz4x
+  best: true
+  text_en: Twosome, 후메잌디스 (who made this)!
+  note_en: Trend A Word no. 366 example (A Twosome Place cake)
+- text: 옥씨부인전 진짜 대사 후메잌디스임
+  note: 뉴스레터 트렌드어워드 366호에 실린 예
+  src: https://maily.so/trendaword/posts/2qzpywjwz4x
+  text_en: The lines in 옥씨부인전 (a drama) are truly 후메잌디스 (who made this?!)
+  note_en: Usage example from Trend A Word no. 366

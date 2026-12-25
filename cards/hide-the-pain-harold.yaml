@@ -1,0 +1,144 @@
+id: hide-the-pain-harold
+name:
+  ko: 고통을 숨기는 해럴드
+  en: Hide the Pain Harold
+aliases:
+- 해럴드 할아버지
+- Harold
+- Maurice
+- Hide the Pain Harold
+kind: image
+origin:
+  region: global
+  source: 스톡 사진 모델
+  year: 2011
+  who: 아라토 언드라시
+  line: null
+  look: 백발 할아버지가 억지 미소, 눈은 슬퍼 보임
+  verified: web
+  src: https://knowyourmeme.com/memes/hide-the-pain-harold
+fetch:
+  query: []
+  urls:
+  - url: https://media.giphy.com/media/xaWgNxCJQNQjsX1lGJ/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Harold Smile GIF'
+  - url: https://www.youtube.com/watch?v=a3WnvDtDD2M
+    start: null
+    end: null
+    note: BuzzFeedVideo — 이미지 밈이라 영상 시각은 없음. 2011-09-13 Facepunch 포럼에 Dreamstime 스톡 사진이 올라온 것이 가장 이른 기록이고, 2016-03
+      모델 András Arató가 신원을 밝힘. 이 영상은 본인 이야기를 다룬 BuzzFeedVideo 영상(237초)이라 원본은 아님.
+  - url: https://i.kym-cdn.com/entries/icons/original/000/016/546/hidethepainharold.jpg
+    start: null
+    end: null
+    note: 정지 사진 고화질(1410x793). 전화를 받으며 억지웃음을 짓는 원본 스톡 컷.
+  local: null
+template:
+  url: https://i.kym-cdn.com/entries/icons/original/000/016/546/hidethepainharold.jpg
+  page: https://knowyourmeme.com/memes/hide-the-pain-harold
+  file: cache/_templates/hide-the-pain-harold.jpg
+  size:
+  - 1410
+  - 793
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: KYM 고해상도 단일 표정 원본(1410x793). 반응 짤.
+meaning: 괜찮은 척 웃지만 속은 고통
+explain: 스톡 사진 속 백발 노인이 억지로 미소 짓지만 눈은 슬퍼 보이는 짤. 괜찮은 척 웃고 있지만 속은 힘들 때 쓴다.
+meaning_en: Smiling like you're fine, but in pain inside.
+emotion:
+- 억지웃음
+- 체념
+- 웃픔
+use_when:
+- 힘든데 웃어야 하는 순간(조별과제, 월요일 출근)
+- 교수님 앞에서 괜찮다고 웃고 있지만 과제 5개가 밀렸을 때
+- 친구 결혼식에서 축의금이 부담되는데 웃을 때
+- 월급 통장이 비었는데 괜찮은 척할 때
+use_when_en:
+- Smiling through hard moments (group projects, Monday work)
+- When you smile at the professor with five assignments overdue
+- When you smile at a friend's wedding while dreading the gift money
+- When you act fine with an empty paycheck account
+avoid:
+- 스톡 사진 속 실존 인물을 조롱하는 용도
+- 진짜 우울·고통을 가볍게 놀리기
+- 억지 미소 얼굴 없이 글자만 쓰기
+avoid_en:
+- Using it to mock the real person in the stock photo
+- Making light of real depression or pain
+- Text only, without the forced-smile face
+swap:
+  keep:
+  - 억지 미소 얼굴
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 주인공 칸에 2초. 힘든데 웃어야 하는 컷에 사진을 박에 맞춰 올린다. 소리 없음.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 실존 일반인 모델이 나온 스톡 사진이라 얼굴을 바꾸거나 쓰지 않는 쪽이 안전해요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - András Arató(스톡 사진 모델 본인)
+  works:
+  - Dreamstime 스톡 사진
+  - Facepunch(2011)
+  - 4chan /b/ 스레드(2014-05)
+  - /r/youdontsurf
+  situations:
+  - 괜찮은 척
+  - 속으로 고통
+  - 억지 미소
+  - 불편함
+  - 직장
+  - 스톡 사진
+  - 애써 웃음
+  see:
+  - 할아버지
+  - 백발
+  - 억지 미소
+  - 노인
+  topic:
+  - 표정 짤
+  - 영어권 밈
+  - 인터넷 문화
+  find:
+  - 억지로 웃는 할아버지
+  - 괜찮은 척 웃는 노인
+  - 눈은 슬픈 미소
+  - 속은 고통스러운 사람
+  - 웃고 있지만 힘든
+  - 백발 할아버지 사진
+  - 참는 표정
+  - 슬픈 눈 웃는 입
+variants:
+- text: I JUST GOT AN EMAIL FROM MY SON; HE'S DROPPED OUT OF UNIVERSITY AND WANTS TO TALK ABOUT THE ILLUMINATI
+  note: imgflip 사용자 짤. 아들의 황당한 메일을 웃으며 견디는 해럴드
+  src: https://imgflip.com/i/ywvug
+  note_en: 'imgflip user: Harold smiling through son''s absurd email'
+- text: YOU LEARN SOMETHING NEW EVERY DAY. SUCH AS, THE VASES BEHIND ME ARE LAUGHING AT MY PAIN
+  note: imgflip 사용자 짤. 해럴드 뒤 꽃병까지 비웃는다는 자기 조롱
+  src: https://imgflip.com/i/289sb8
+  note_en: 'imgflip user: even the vase behind Harold mocks him'
+- text: WHEN YOUR FATHER WHO KNOWS NOTHING ABOUT MEMES BORROWS YOUR PHONE
+  note: imgflip 사용자 짤. 아빠가 폰을 빌려 가 해럴드 짤 폴더를 들킬 때
+  src: https://imgflip.com/i/2x0tp5
+  note_en: 'imgflip user: dad borrows phone, Harold folder exposed'

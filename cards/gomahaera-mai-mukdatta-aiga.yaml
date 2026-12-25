@@ -1,0 +1,125 @@
+id: gomahaera-mai-mukdatta-aiga
+name:
+  ko: 고마해라, 마이 묵었다 아이가
+  en: That's enough, you've had your fill
+aliases:
+- 마이 무따 아이가 고마해라
+- 마이 묵었다 아이가
+- 고마해라 마이 묵었다
+kind: line
+origin:
+  region: kr
+  source: 영화 친구 (곽경택, 2001)
+  year: 2001
+  who: 동수 (장동건 분)
+  line: 마이 무따 아이가.. 고마해라... (원래 대사. 순서가 바뀐 '고마해라, 마이 묵었다 아이가'로 더 알려짐)
+  look: 영화 속 동수의 마지막 유언. 죽어가며 웅얼거리듯 말해서 개봉 뒤 무슨 말인지 설왕설래가 있었다.
+  verified: web
+  src: https://namu.wiki/w/%EC%B9%9C%EA%B5%AC%28%EC%98%81%ED%99%94%29
+  src2: http://www.iaynews.com/m/page/view.php?no=16581
+fetch:
+  query:
+  - 고마해라 마이 묵었다 아이가 친구
+  - 마이 무따 아이가 고마해라 장동건
+  urls:
+  - url: https://www.youtube.com/watch?v=6ClOTzbXrj4
+    start: null
+    end: null
+    note: 영화 '친구'(2001) 동수의 유언 장면 클립. 영화사 공식 클립은 못 찾았고 대사 시각은 못 잡음.
+  local: null
+meaning: 그만큼 했으면 됐다고 말리는 부산 사투리
+explain: 2001년 영화 〈친구〉에서 장동건이 연기한 동수가 칼에 찔리며 마지막으로 남긴 대사다. 원래 순서는 '마이 무따'가 앞이다. 과하게 이어지는 일을 그만하라고 사투리로 말릴 때 쓴다.
+meaning_en: '''Stop it, I''ve had enough'' in Busan dialect, from the 2001 film Friend.'
+emotion:
+- 만류
+- 체념
+- 웃김
+use_when:
+- 친구가 같은 성대모사를 열 번째 반복할 때
+- 할머니가 배부른데 밥을 또 퍼 담으실 때
+- 교수님 과제가 이번 주에만 세 개째 올라올 때
+- 쇼핑몰 할인 문자가 하루에 다섯 통 올 때
+use_when_en:
+- When a friend does the same impression for the tenth time
+- When grandma refills your rice though you're stuffed
+- When the third assignment of the week is posted
+- When a store texts you five sales in a day
+avoid:
+- 원본 영화 장면·음성 통째 사용
+- 폭력·죽음 장면을 가볍게 웃기는 용도로만 소비
+avoid_en:
+- Using the original film scene or audio in full
+- Using a violence and death scene only for cheap laughs
+swap:
+  keep:
+  - '''고마해라, 마이 묵었다 아이가'' 사투리 말맛'
+  change:
+  - 앞에 붙는 상황 자막
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 과한 일이 반복되는 컷을 빠르게 쌓다가 멈추고, 힘 빠진 낮은 목소리와 자막 한 줄만 남긴다.
+  example:
+    situation: 밤 11시 세 번째 야식
+    text: 고마해라, 마이 묵었다 아이가
+    situation_en: Third late-night snack at 11 p.m.
+    text_en: stop, that's enough
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 원본은 칼부림으로 사람이 죽는 장면이에요. 대사를 자막이나 기계 음성으로만 쓰고 장면은 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 장동건
+  - 유오성
+  - 곽경택
+  works:
+  - 친구
+  situations:
+  - 만류
+  - 과함
+  - 그만해
+  - 사투리
+  - 체념
+  see:
+  - 남자
+  - 부산
+  - 피 흘리는 얼굴
+  topic:
+  - 영화
+  - 말투·대사
+  - 친구
+  from:
+  - 친구
+  find:
+  - 그만해라 많이 먹었다
+  - 부산 사투리 만류
+  - 영화 마지막 유언
+  - 죽어가며 웅얼거리는 대사
+  - 과하다고 말릴 때
+  - 이제 그만하라고
+  - 국민 유행어
+  - 동수 대사
+variants:
+- text: 고마해라 마이 무따 아이가
+  note: '인천공항뉴스 칼럼 제목(2019-12): 지역 단체·선출직의 ''자기 배 불리기''를 그만하라는 뜻으로 씀'
+  src: http://www.iaynews.com/m/page/view.php?no=16581
+  best: true
+  text_en: 고마해라 마이 무따 아이가 (Stop it, you've had enough)
+  note_en: Incheon Airport News column title (2019-12) on self-serving
+- text: 한방 묵었다 아이가
+  note: 나무위키는 이 대사가 임상수 감독 <그때 그 사람들>의 각하 대사 '한방 묵었다 아이가'에 영향을 줬다고 함
+  src: https://namu.wiki/w/%EC%B9%9C%EA%B5%AC%28%EC%98%81%ED%99%94%29
+  use: false

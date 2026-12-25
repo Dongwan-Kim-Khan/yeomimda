@@ -1,0 +1,105 @@
+id: kinglijeok-gatsim
+name:
+  ko: 킹리적 갓심
+  en: King-reasonable God-suspicion
+aliases:
+- 킹리적 의심
+kind: line
+origin:
+  region: kr
+  source: 온라인 커뮤니티 신조어
+  year: null
+  who: ''
+  line: 킹리적 갓심
+  look: 의심이나 추측을 드러낼 때 붙이는 짧은 문구.
+  verified: web
+  src: https://namu.wiki/w/%ED%82%B9%EB%A6%AC%EC%A0%81%20%EA%B0%93%EC%8B%AC
+  src2: https://www.pointdaily.co.kr/news/articleView.html?idxno=72302
+fetch:
+  query:
+  - 킹리적 갓심
+  - 킹리적 갓심 뜻
+  urls: []
+  local: null
+meaning: 합리적 의심을 장난스럽게 부풀려 말하는 표현
+explain: '''합리적 의심''에 강조 접두사 ''킹''과 ''갓''을 끼워 만든 말이다. 처음에는 억지 근거를 진지한 추론인 척 우기는 태도를 비꼬는 데 쓰였고, 뒤에는 가벼운 낌새나 농담 섞인
+  추측에도 넓게 쓰인다. 영화 〈데드풀과 울버린〉 자막에도 등장했다. 증거는 얇지만 그냥 느낌이 딱 올 때 쓴다.'
+meaning_en: A playful exaggeration of 'reasonable suspicion' made by slotting 'king' and 'god' in front, used for
+  cheeky hunches or to poke fun at flimsy conspiracy theories.
+emotion:
+- 의심
+- 장난
+- 비꼼
+- 추측
+use_when:
+- 냉장고에 둔 푸딩이 사라졌는데 동생 입가에 크림이 묻어 있을 때
+- 조별과제에서 조용하던 팀원이 마감 날 갑자기 카페인이 부족하다고 할 때
+- 평소 연락 없던 친구가 주말 저녁 맛집 링크를 슬쩍 보낼 때
+- 상사가 회식 얘기를 꺼내며 내일 오전 일정을 먼저 물어볼 때
+- 연인이 휴대전화를 갑자기 화면이 바닥으로 가게 내려놓을 때
+use_when_en:
+- When the pudding disappears from the fridge and your sibling has cream on their mouth
+- When the quiet teammate suddenly claims they're low on caffeine on deadline day
+- When a friend who rarely texts drops a dinner spot link for Friday night
+- When your boss casually asks about tomorrow morning before mentioning a team dinner
+- When your partner suddenly puts their phone face down on the table
+avoid:
+- 범죄 의혹이나 법적 분쟁을 진지하게 다루는 글
+- 근거 없이 특정인을 범인으로 몰아가는 콘텐츠
+avoid_en:
+- Serious legal disputes or real criminal allegations
+- Accusing a real person of wrongdoing without evidence
+swap:
+  keep:
+  - '''킹리적 갓심'' 어감 그대로'
+  change:
+  - 앞뒤에 붙는 추측 내용
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 정황 증거 컷 두세 장을 짧게 비춘 뒤 마지막에 돋보기 효과음과 함께 자막으로 띄운다.
+  example:
+    situation: 친구가 시험 망쳤다면서 성적표를 안 보여 줄 때
+    text: 이건 킹리적 갓심이 든다
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 흔히 쓰는 인터넷 신조어라 저작권 부담 없이 자막이나 대사에 넣어도 돼요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 데드풀과 울버린
+  situations:
+  - 추측
+  - 의심
+  - 장난
+  - 억지 추리
+  - 눈치
+  see:
+  - 자막
+  - 댓글
+  - 물음표
+  topic:
+  - 말투·대사
+  - 줄임말·신조어
+  - 인터넷 문화
+  from:
+  - 온라인 커뮤니티
+  find:
+  - 합리적 의심 유행어
+  - 킹갓 의심
+  - 데드풀 자막 유행어
+  - 촉이 온다는 말
+  - 장난스러운 추측

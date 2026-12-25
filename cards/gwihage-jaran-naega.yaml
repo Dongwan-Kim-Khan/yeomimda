@@ -1,0 +1,137 @@
+id: gwihage-jaran-naega
+name:
+  ko: 귀하게 자란 내가 이런걸 봐도 될까?
+  en: Can someone raised preciously like me watch this?
+aliases:
+- 귀하게 자란 내가
+- 귀하게 자란 내가 이런 걸 봐도 될까
+kind: line
+origin:
+  region: kr
+  source: 유튜브 쇼츠(하루감상Playlist) 고정 댓글에서 퍼진 것으로 알려짐
+  year: 2025
+  who: null
+  line: 귀하게 자란 내가 이런 걸 봐도 될까?
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EA%B7%80%ED%95%98%EA%B2%8C%20%EC%9E%90%EB%9E%80%20%EB%82%B4%EA%B0%80%20%EC%9D%B4%EB%9F%B0%EA%B1%B8%20%EB%B4%90%EB%8F%84%20%EB%90%A0%EA%B9%8C%3F
+fetch:
+  query:
+  - 귀하게 자란 내가 이런걸 봐도 될까
+  urls: []
+  local: null
+meaning: 차마 못 볼 걸 봤다고 귀한 척 과장하는 말
+explain: 2025년 하반기부터 유행했고, 유튜브 쇼츠의 고정 댓글에서 퍼진 것으로 알려져 있다. 진짜 귀하게 자랐다는 게 아니라 눈앞의 것이 너무 B급이라는 너스레다. 황당한 영상이나 고달픈 현실에
+  쓴다.
+meaning_en: '''Is someone raised as preciously as me allowed to see this?'' — mock-refined shock at trashy or harsh
+  things.'
+emotion:
+- 민망
+- 당황
+- 황당
+use_when:
+- 친구가 겨드랑이로 리코더 부는 영상을 보냈을 때
+- 알바 첫날 막힌 배수구를 맨손으로 뚫으라고 할 때
+- 부장님의 아이돌 춤 연습을 우연히 목격했을 때
+- 자취방에서 곰팡이 핀 반찬통을 열었을 때
+use_when_en:
+- When a friend sends a video of armpit recorder playing
+- When your first shift involves unclogging a drain by hand
+- When you walk in on your boss practicing an idol dance
+- When you open a moldy side-dish box in your studio
+avoid:
+- 진짜 혐오·불쾌한 영상에 쓰기(과장된 엄살이 웃음)
+- 문장 틀을 깨고 길게 늘이기
+- 원본 영상(피식대학)을 가져오기
+avoid_en:
+- Using it on truly hateful or disturbing videos (the joke is fake fuss)
+- Breaking the sentence frame and stretching it out
+- Bringing in the original video (Psick Univ)
+swap:
+  keep:
+  - 문장 틀 '귀하게 자란 내가 ~해도 될까?'
+  change:
+  - '''이런걸 봐도'' 자리를 상황으로 교체(출근을, 과제를 등)'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 황당한 컷 직후에 올린다. '이런 걸 봐도' 자리만 상황(출근·과제)으로 바꾼다.
+  example:
+    situation: 8시 수업 시간표
+    text: 귀하게 자란 내가 이런 시간표를 받아도 될까?
+    situation_en: A timetable with 8 a.m. classes
+    text_en: Can someone raised as preciously as me get a timetable like this?
+tts:
+  ok: true
+  read: 귀하게 자란 내가 / **이런 걸** / 봐도 될까~?
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-H2
+risk:
+  level: low
+  note: 원본 쇼츠는 피식대학 영상을 소재로 해서, 영상 자체를 쓰지 않으면 문제없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 피식대학
+  - 하루감상Playlist(유튜브)
+  works:
+  - 하루감상Playlist(유튜브 쇼츠)
+  - 플라이 투 더 스카이 Sea Of Love 뮤직비디오 패러디(피식대학)
+  - 피식대학(Sea Of Love 패러디)
+  - 플라이 투 더 스카이 Sea Of Love
+  situations:
+  - B급 감성
+  - 오글거림
+  - 항마력
+  - 리액션
+  - 출근
+  - 과제
+  - 황당한 영상
+  - 당혹감
+  - 유튜브 댓글
+  topic:
+  - 인터넷 문화
+  - 말투·대사
+  - 코미디
+  from:
+  - 피식대학
+  find:
+  - 못 봐주겠다는 반응
+  - 오글거리는 영상 반응
+  - 귀하게 자란 사람 말투
+  - 황당한 콘텐츠 보고
+  - B급 영상 리액션
+  - 과장된 거부 반응
+  - 보기 힘든 영상
+  - 유튜브 쇼츠 패러디
+variants:
+- text: 귀하게 자란 내가 매일 출근을 해도 될까?
+  note: 기본 문형 '귀하게 자란 내가 ○○을/를 해도 될까?'의 변형, 직장 고충용
+  src: https://namu.wiki/w/%EA%B7%80%ED%95%98%EA%B2%8C%20%EC%9E%90%EB%9E%80%20%EB%82%B4%EA%B0%80%20%EC%9D%B4%EB%9F%B0%EA%B1%B8%20%EB%B4%90%EB%8F%84%20%EB%90%A0%EA%B9%8C%3F
+  text_en: Can someone raised as preciously as me go to work every day?
+  note_en: Variant of the base pattern, for work complaints
+- text: 귀하게 자란 내가 이런 과제를 해도 될까?
+  note: 변형, 학업 고충용
+  src: https://namu.wiki/w/%EA%B7%80%ED%95%98%EA%B2%8C%20%EC%9E%90%EB%9E%80%20%EB%82%B4%EA%B0%80%20%EC%9D%B4%EB%9F%B0%EA%B1%B8%20%EB%B4%90%EB%8F%84%20%EB%90%A0%EA%B9%8C%3F
+  best: true
+  text_en: Should someone raised as preciously as me be doing this homework?
+  note_en: Variant for study struggles
+- text: 귀하게 자란 내가 이런걸 봐도 될까?
+  note: 기본형. 하루감상Playlist 쇼츠 고정 댓글에서 확산. B급·오글거리는 콘텐츠를 볼 때 쓰는 리액션 댓글.
+  src: https://namu.wiki/w/%EA%B7%80%ED%95%98%EA%B2%8C%20%EC%9E%90%EB%9E%80%20%EB%82%B4%EA%B0%80%20%EC%9D%B4%EB%9F%B0%EA%B1%B8%20%EB%B4%90%EB%8F%84%20%EB%90%A0%EA%B9%8C%3F
+  use: false
+- text: 귀하게 자란 내가 이런걸 봐야지
+  note: 뜻을 뒤집은 긍정·역설 버전
+  src: https://namu.wiki/w/%EA%B7%80%ED%95%98%EA%B2%8C%20%EC%9E%90%EB%9E%80%20%EB%82%B4%EA%B0%80%20%EC%9D%B4%EB%9F%B0%EA%B1%B8%20%EB%B4%90%EB%8F%84%20%EB%90%A0%EA%B9%8C%3F
+  text_en: Preciously raised me is exactly who should watch this
+  note_en: The positive, ironic flip
+- text: 귀하게 자란 내가 ○○을/를 해도 될까?
+  note: 기본 문장 틀. 대상만 바꿔 현실 고충·민망한 콘텐츠에 반복 사용.
+  src: https://namu.wiki/w/%EA%B7%80%ED%95%98%EA%B2%8C%20%EC%9E%90%EB%9E%80%20%EB%82%B4%EA%B0%80%20%EC%9D%B4%EB%9F%B0%EA%B1%B8%20%EB%B4%90%EB%8F%84%20%EB%90%A0%EA%B9%8C%3F
+  use: false

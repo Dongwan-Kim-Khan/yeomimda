@@ -1,0 +1,121 @@
+id: yeonrak-eopne
+name:
+  ko: 연락 없네 잘 살아
+  en: null
+aliases:
+- 연락 없네 잘 살아 블라인드
+- 37분 답장
+- 잘 살아 밈
+kind: line
+origin:
+  region: kr
+  source: 직장인 커뮤니티 블라인드 연애 고민 글
+  year: 2026
+  who: null
+  line: 연락 없네 잘 살아
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%eb%8c%80%eb%b0%95%ec%82%90-%ec%82%90%eb%b0%94%ec%82%90-%eb%b0%88%ec%9e%98%ec%95%8c%ec%82%90-%eb%a7%8c%eb%93%a4%ec%96%b4-%ec%a3%bc%eb%8a%94-2026%eb%85%84-8%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88/
+fetch:
+  query:
+  - 연락 없네 잘 살아 밈
+  urls:
+  - url: https://www.teamblind.com/kr/post/%EB%82%A8%EC%9E%90%EC%B9%9C%EA%B5%AC%EA%B0%80-37%EB%B6%84%EC%A7%B8-%EC%B9%B4%E3%85%8C-%EB%8B%B5-%EC%95%88%ED%95%98%EB%8A%94%EB%8D%B0-hkj3ojnb
+    start: null
+    end: null
+    note: 문구 밈이라 시각은 없음. 카드에 붙은 블라인드 글은 열어 보지 않아 내용을 확인하지 못함.
+  local: null
+meaning: 답장이 늦을 때 새침하게 던지는 극단적 반응.
+explain: 직장인 커뮤니티 블라인드의 연애 고민 글에서 나온 '연락 없네 잘 살아'. 답장이 늦을 때 새침하게 던지는 극단적인 반응으로, 읽씹한 친구에게 삐친 척할 때 쓴다.
+meaning_en: '''No reply? Fine, have a nice life'' — an extreme, sulky reaction when a reply is late.'
+emotion:
+- 새침
+- 삐침
+- 장난
+use_when:
+- 답장·알림 기다리는 장면
+- 읽씹한 친구에게 삐친 척 한마디 보낼 때
+- 한참 연락 없던 친구에게 장난으로 서운한 척할 때
+- 배달 앱 알림이 끝내 안 올 때 혼잣말할 때
+use_when_en:
+- Waiting for a reply or notification
+- When you send a mock-offended text to a friend who left you on read
+- When you jokingly act hurt at a friend who has gone quiet
+- When you mutter at a delivery app that never sends the notification
+avoid:
+- 진짜 이별·왕따를 가볍게 다루기
+- 낱말을 바꿔 쓰기
+- 답장·알림 기다리는 컷 없이 쓰기
+avoid_en:
+- Making light of a real breakup or of being shut out
+- Changing the wording
+- Using it with no shot of waiting for a reply or notification
+swap:
+  keep:
+  - 전문
+  change:
+  - 없음
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 답장·알림을 기다리다 포기하는 컷 첫 박에 얹는다. 무음.
+  example:
+    situation: 친구 답장 3시간째 없음
+    text: 연락 없네 잘 살아
+    situation_en: No reply from a friend for 3 hours
+    text_en: No reply? Fine, have a nice life
+tts:
+  ok: true
+  read: 연락 없네~ / **잘 살아**
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2026-08
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-20'
+labels:
+  people: []
+  works:
+  - 블라인드(커뮤니티)
+  situations:
+  - 답장 없음
+  - 기다림
+  - 이별 통보
+  - 불안
+  - 연락
+  - 읽씹
+  - 연애
+  - 37분
+  topic:
+  - 연애
+  - 스마트폰·메신저
+  - 말투·대사
+  from:
+  - 블라인드
+  find:
+  - 답장 없을 때
+  - 연락 끊긴 상대
+  - 새침한 말
+  - 잘 살아
+  - 답이 늦을 때
+  - 극단적 반응
+  - 톡 안 읽음
+  - 쿨한 척 이별
+variants:
+- text: 축하한다는 말도 없네. 잘 살아
+  note: GS건설이 시공능력평가 3위 소식을 올리며 쓴 문구(고구마팜 기사)
+  src: https://gogumafarm.kr/%eb%8c%80%eb%b0%95%ec%82%90-%ec%82%90%eb%b0%94%ec%82%90-%eb%b0%88%ec%9e%98%ec%95%8c%ec%82%90-%eb%a7%8c%eb%93%a4%ec%96%b4-%ec%a3%bc%eb%8a%94-2026%eb%85%84-8%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88/
+  text_en: Not even a word of congratulations. Have a nice life
+  note_en: GS E&C's post on ranking 3rd in a builders' evaluation
+- text: 아무도 관심 없네. 잘 살아
+  note: 에이블리 신상 이벤트 게시글 문구(고구마팜 기사)
+  src: https://gogumafarm.kr/%eb%8c%80%eb%b0%95%ec%82%90-%ec%82%90%eb%b0%94%ec%82%90-%eb%b0%88%ec%9e%98%ec%95%8c%ec%82%90-%eb%a7%8c%eb%93%a4%ec%96%b4-%ec%a3%bc%eb%8a%94-2026%eb%85%84-8%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88/
+  best: true
+  text_en: Nobody cares, huh. Have a nice life
+  note_en: Copy from an Ably new-arrivals event post (Gogumafarm)

@@ -1,0 +1,127 @@
+id: directed-by-robert-weide
+name:
+  ko: Directed by Robert B. Weide (커브 엔딩 크레딧)
+  en: '"Directed by Robert B. Weide" (Curb ending credits)'
+aliases:
+- 커브 유어 엔수지애즘 엔딩
+- 로버트 B. 웨이드 밈
+- 커브 엔딩
+- Curb Your Enthusiasm 엔딩 크레딧
+kind: scene
+origin:
+  region: global
+  source: 커브 유어 엔수지애즘 (HBO 시트콤) 엔딩 크레딧
+  year: 2000
+  who: 로버트 B. 웨이드(감독, 자막 이름)
+  line: Directed by ROBERT B. WEIDE
+  look: 검은 화면에 'Directed by ROBERT B. WEIDE' 글자가 뜨고 경쾌한 음악이 나온다
+  verified: checked
+  src: https://knowyourmeme.com/memes/curb-your-enthusiasm-theme-remixes
+  src2: https://vice.com/en/article/curb-your-enthusiasm-theme-song-meme-interview
+fetch:
+  query:
+  - 커브 엔딩 크레딧
+  - Directed by Robert B. Weide
+  urls:
+  - url: https://www.youtube.com/watch?v=h3RNElMbdUY
+    start: '0:00.6'
+    end: '0:03.9'
+    note: 검은 화면에 'Directed by ROBERT B. WEIDE' 자막이 뜨는 엔딩 크레딧
+  local: null
+meaning: 곧 망할 게 뻔한 순간에 끊고 붙이는 엔딩
+explain: HBO 시트콤 〈커브 유어 엔수지애즘〉(2000~)은 일이 꼬이기 직전에 끊고 'Directed by Robert B. Weide' 자막과 경쾌한 음악을 띄운다. 곧 망할 일이 뻔한 영상
+  끝에 붙인다. 일이 틀어질 게 눈에 보일 때 쓴다.
+meaning_en: An ending-credits cut dropped in right when something is about to go awkwardly wrong.
+emotion:
+- 예고된 불행
+- 체념
+- 능청
+- 웃김
+use_when:
+- 마감 5분 전인데 '지금 시작한다'고 했을 때
+- 배터리 3%에서 지도 앱을 켜고 길 안내를 받을 때
+- 비 오는 날 우산 없이 '금방 그치겠지' 하고 나설 때
+- 치킨을 시키며 '다이어트는 내일부터'라고 선언할 때
+- 시험 전날 밤 '한 판만' 하고 게임을 켤 때
+use_when_en:
+- When you say 'I'm starting now' five minutes before the deadline
+- When you open a map app at 3% battery
+- When you head out in the rain saying 'it'll stop soon' with no umbrella
+- When you order fried chicken saying 'diet starts tomorrow'
+- When you start 'just one game' the night before an exam
+avoid:
+- 실제 사고·재난 소식 영상
+- 실제 피해자가 있는 사건 영상
+- 광고·공모전에 드라마 화면 그대로 쓰기
+avoid_en:
+- Footage of real accidents or disasters
+- Footage of incidents with real victims
+- Using the show's screen as-is in ads or contests
+swap:
+  keep:
+  - 자막이 뜨는 타이밍
+  - 경쾌한 음악
+  change:
+  - 앞에 붙는 망할 상황
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 4초쯤, 원래 소리 그대로. 망할 게 뻔한 장면에서 한 박자 쉬고 바로 이어 붙인다.
+  example:
+    situation: 마감 5분 전인데 '지금 시작한다'고 했을 때
+    text: Directed by ROBERT B. WEIDE
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 화면과 음악이라 저작권은 각각 방송사와 작곡가에게 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 로버트 B. 웨이드
+  - 래리 데이비드
+  works:
+  - 커브 유어 엔수지애즘
+  situations:
+  - 예고된 불행
+  - 망하기 직전
+  - 체념
+  - 엔딩
+  see:
+  - 검은 화면
+  - 흰 글씨 자막
+  topic:
+  - 드라마
+  - 효과음
+  - 영어권 밈
+  from:
+  - 커브 유어 엔수지애즘
+  find:
+  - 망하기 직전에 나오는 엔딩 크레딧
+  - 검은 화면 자막 경쾌한 음악
+  - 커브 엔딩 밈
+  - 곧 망할 때 쓰는 영상
+  - 웨이드 감독 자막
+variants:
+- text: 영화 〈Se7en〉 결말에 커브 엔딩을 붙인 편집
+  note: 2008년 6월 유튜버 WTFTheater가 올린 것이 가장 이른 사례로 알려짐
+  src: https://knowyourmeme.com/memes/curb-your-enthusiasm-theme-remixes
+  text_en: The ending of the film Se7en with the Curb credits attached
+  note_en: The earliest known example, posted by YouTuber WTFTheater in June 2008
+  use: false
+- text: 영화 〈The Mist〉의 어두운 결말을 커브 엔딩으로 바꾼 편집
+  note: 2011년 10월 유튜버 Nikolaj Christensen이 올림
+  src: https://knowyourmeme.com/memes/curb-your-enthusiasm-theme-remixes
+  text_en: The bleak ending of The Mist replaced with the Curb credits
+  note_en: Posted by YouTuber Nikolaj Christensen in October 2011
+  use: false

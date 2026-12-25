@@ -1,0 +1,169 @@
+id: bukgeukgom
+name:
+  ko: 북극곰은 사람을 찢어
+  en: Polar bears tear people
+aliases:
+- 북사찢
+- 곰사찢
+- 북극곰은 사람을 찢어
+- OO는 사람을 찢어
+- O사찢
+- 북극곰 드립
+- 정준하 북극곰
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC) 릴레이툰 (483회, 2016-06-11)
+  year: 2016
+  who: 정준하
+  line: (김태호 PD에게) 너 나 북극곰 만나라고 할 때는 '위험하다'라는 그런 얘기 한 번도 안 했잖아! 북극곰은 사람을 찢어~~!!
+  look: 정준하가 과장된 표정·손짓, 늘어지면서도 악센트 강한 어조. 북극곰 사진을 자막으로 붙임
+  verified: checked
+  src: https://namu.wiki/w/%EB%B6%81%EA%B7%B9%EA%B3%B0%EC%9D%80%20%EC%82%AC%EB%9E%8C%EC%9D%84%20%EC%B0%A2%EC%96%B4
+fetch:
+  query:
+  - 무한도전 릴레이툰 북극곰은 사람을 찢어 정준하
+  urls:
+  - url: https://www.youtube.com/watch?v=cV8srEt0-ms
+    start: '0:52.0'
+    end: '0:59.5'
+    note: 올끌 (All of MBClassic)(공식) — 무한도전 릴레이툰 1편 오프닝 정준하가 북극곰 사진 자막과 함께 '북극곰 만나라고 할 때는 위험하다는 얘기 한 번도 안 했잖아 / 북극곰은
+      사람을 찢어' 외치는 장면
+  local: null
+meaning: 위험한 일을 시키는 데 대한 항의
+explain: 〈무한도전〉 릴레이툰에서 정준하가 김태호 PD에게 '북극곰은 사람을 찢어'라며 항의한 말. 위험하다는 말도 없이 위험한 일을 시켰을 때 쓴다.
+meaning_en: '''Polar bears tear people apart!'' — protesting being sent to do something dangerous without warning.'
+emotion:
+- 억울
+- 경고
+- 웃김
+use_when:
+- 위험하다고 말해주지 않은 일
+- 나만 위험한 일 시킬 때
+- 조원이 어려운 발표 파트를 아무 설명 없이 내게 넘겼을 때
+- 선배가 엄청 매운 음식을 말없이 시켜 놓고 먹어 보라 할 때
+- 엄마가 무거운 이삿짐을 아무 말 없이 내게 맡길 때
+use_when_en:
+- A task nobody told you was dangerous
+- When only you get the dangerous job
+- When a teammate hands you the hardest presentation part without warning
+- When a senior orders something extremely spicy without warning and tells you to try
+- When mom silently hands you the heaviest moving boxes
+avoid:
+- MBC 원본 영상을 길게 쓰기(저작권)
+- 정준하 본인을 조롱하는 느낌
+- 늘어지는 억양 없이 평범하게 항의하기
+avoid_en:
+- Using the original MBC clip for long (copyright)
+- Feeling like mockery of Jeong Jun-ha himself
+- Protesting in a plain voice, without the drawn-out intonation
+swap:
+  keep:
+  - 늘어지는 억양
+  - 북극곰 사진
+  change:
+  - 북극곰 자리
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 위험한 일을 시킨 컷 직후에 원음 억양을 그대로. 북극곰 사진이 자막처럼 따라 붙는다. 소리가 불가능하면 문구만.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 영상과 자막에는 저작권이 있어요. 문구만 쓰면 괜찮아요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 정준하
+  - 김태호 PD
+  - 유재석
+  - 박명수
+  - 캐니언(Dplus KIA)
+  - 카리나
+  works:
+  - 무한도전 릴레이툰(2016-06-11, 483회)
+  - 런닝맨 574화
+  - 스브스뉴스
+  - 너덜트
+  - Pokemon 다투곰
+  - 엘든 링 룬베어
+  situations:
+  - 위험한 일 항의
+  - 억울함
+  - 강함
+  - 사납다
+  - 게임 해설
+  - 찢었다
+  - 무대 찢었다
+  - 위협
+  see:
+  - 북극곰
+  - 남자
+  - 과장된 손짓
+  topic:
+  - 예능
+  - 동물
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  - 런닝맨
+  find:
+  - 위험한 일 시킨다고 항의
+  - 북극곰 만나라고 할 때
+  - 억울해서 따지는 장면
+  - 곰이 사람을 찢음
+  - 정준하 항의
+  - 과장된 항의 말투
+variants:
+- text: 캐니언은 사람을 찢어요
+  note: Dplus KIA 정글러 캐니언의 별명이 북극곰이라 해설에서 쓰인 말
+  src: https://namu.wiki/w/%EB%B6%81%EA%B7%B9%EA%B3%B0%EC%9D%80%20%EC%82%AC%EB%9E%8C%EC%9D%84%20%EC%B0%A2%EC%96%B4
+  best: true
+  text_en: Canyon tears people apart
+  note_en: 'Namuwiki: caster line; jungler Canyon''s nickname is polar bear'
+- text: 종국이는 박스를 찢어
+  note: 런닝맨 574화(2021-10-10) 자막 패러디
+  src: https://namu.wiki/w/%EB%B6%81%EA%B7%B9%EA%B3%B0%EC%9D%80%20%EC%82%AC%EB%9E%8C%EC%9D%84%20%EC%B0%A2%EC%96%B4
+  text_en: Jong-kook tears boxes apart
+  note_en: 'Namuwiki: Running Man ep. 574 (2021-10-10) caption parody'
+- text: 토종은... 외래종을 찢어...!
+  note: 스브스뉴스 2021-11-08, 황소개구리·뉴트리아를 잡아먹는 토종 동물 소개
+  src: https://namu.wiki/w/%EB%B6%81%EA%B7%B9%EA%B3%B0%EC%9D%80%20%EC%82%AC%EB%9E%8C%EC%9D%84%20%EC%B0%A2%EC%96%B4
+  text_en: Native species... tear invasive species apart...!
+  note_en: 'Namuwiki: Subusu News 2021-11-08, native animals eating invasive ones'
+- text: 브론즈는 게임을 찢어
+  note: 너덜트 '방금 뭐라고 했어' 편(2022-02-18) 정준하 자체 패러디
+  src: https://namu.wiki/w/%EB%B6%81%EA%B7%B9%EA%B3%B0%EC%9D%80%20%EC%82%AC%EB%9E%8C%EC%9D%84%20%EC%B0%A2%EC%96%B4
+  text_en: Bronze players tear games apart
+  note_en: 'Namuwiki: Jung Jun-ha''s self-parody in a Neoldult skit (2022)'
+- text: 나비는 사람을 찢어.
+  note: 국내 리듬게임 팬덤 밈(PUPA 수록 뒤 유행)
+  src: https://namu.wiki/w/%EB%B6%81%EA%B7%B9%EA%B3%B0%EC%9D%80%20%EC%82%AC%EB%9E%8C%EC%9D%84%20%EC%B0%A2%EC%96%B4
+  text_en: The butterfly tears people apart.
+  note_en: 'Namuwiki: Korean rhythm-game fandom meme (after PUPA)'
+- text: 다투곰은 사람을 찢어.
+  note: 포켓몬 시리즈 내 밈
+  src: https://namu.wiki/w/%EB%B6%81%EA%B7%B9%EA%B3%B0%EC%9D%80%20%EC%82%AC%EB%9E%8C%EC%9D%84%20%EC%B0%A2%EC%96%B4
+  text_en: 다투곰 (a bear Pokémon) tears people apart.
+  note_en: 'Namuwiki: a meme within the Pokémon series'
+- text: 스프라이트는 매운맛을 찢어
+  note: 카리나 스프라이트 광고 문구 패러디
+  src: https://namu.wiki/w/%EB%B6%81%EA%B7%B9%EA%B3%B0%EC%9D%80%20%EC%82%AC%EB%9E%8C%EC%9D%84%20%EC%B0%A2%EC%96%B4
+  text_en: Sprite tears spiciness apart
+  note_en: 'Namuwiki: parody copy in Karina''s Sprite ad'
+- text: 사람들은 북극곰을 찢어
+  note: 역지사지 드립
+  src: https://namu.wiki/w/%EB%B6%81%EA%B7%B9%EA%B3%B0%EC%9D%80%20%EC%82%AC%EB%9E%8C%EC%9D%84%20%EC%B0%A2%EC%96%B4
+  text_en: People tear polar bears apart
+  note_en: 'Namuwiki: a role-reversal joke'

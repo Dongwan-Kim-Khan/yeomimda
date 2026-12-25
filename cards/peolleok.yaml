@@ -1,0 +1,110 @@
+id: peolleok
+name:
+  ko: 펄-럭
+  en: Peolleok (flag-flapping patriotism meme)
+aliases:
+- 태극기 펄럭
+- 펄럭펄럭
+kind: image
+origin:
+  region: kr
+  source: 한국 인터넷 커뮤니티 태극기 짤 문화
+  year: null
+  who: ''
+  line: 펄-럭
+  look: 바람에 크게 휘날리는 태극기 이미지와 함께 적는 짧은 의성어.
+  verified: web
+  src: https://namu.wiki/w/%ED%83%9C%EA%B7%B9%EA%B8%B0
+  src2: https://m.ruliweb.com/community/board/300143/read/72021124
+fetch:
+  query:
+  - 펄-럭 태극기
+  - 펄럭 밈
+  urls: []
+  local: null
+meaning: 과한 애국심을 비꼬거나 자부심을 드러내는 태극기 짤
+explain: 바람에 태극기가 휘날리는 소리를 흉내 낸 말과 태극기 짤을 함께 다는 커뮤니티 밈이다. 원래는 과장된 애국주의나 자국 비하 글 끝에 붙여 비꼬는 용도로 많이 쓰였으나, 요즘은 스포츠나
+  해외 성과처럼 실제로 뿌듯한 소식에도 가볍게 붙는다. 한국 관련 화제에 장난스럽게 태극기를 흔들 때 쓴다.
+meaning_en: An onomatopoeia ('flap-flap') paired with a waving Taegeukgi image—originally used ironically to mock
+  forced patriotism, now also used lightly for genuine Korean pride.
+emotion:
+- 뿌듯함
+- 풍자
+- 과장
+- 유머
+use_when:
+- 해외 방송 화면 구석에 한국 과자나 한글 간판이 잠깐 잡혔을 때
+- 월드컵·올림픽에서 한국 선수가 결정적인 장면을 만들었을 때
+- 해외 여행 중 현지인이 한국어를 자연스럽게 말해 줄 때
+- 국내 대중교통이나 배달 속도를 외국인이 놀라워하는 영상을 볼 때
+- 일부러 과하게 웅장한 애국 분위기 댓글을 달아 웃길 때
+use_when_en:
+- When Korean snacks or Hangul signs briefly appear in the background of a foreign show
+- When a Korean athlete pulls off a clutch play at the World Cup or Olympics
+- When a local abroad speaks natural Korean to you while traveling
+- When watching foreigners react in awe to Korean transit or delivery speed
+- When dropping an intentionally over-dramatic patriotic joke in the comments
+avoid:
+- 다른 나라를 깎아내리거나 혐오하는 글
+- 진지한 추모·국경일 행사 영상의 희화화
+avoid_en:
+- Posts putting down or attacking other countries
+- Mocking solemn memorial or national holiday ceremonies
+swap:
+  keep:
+  - '''펄-럭'' 의성어와 태극기 이미지 조합'
+  change:
+  - 앞에 오는 자랑·풍자 소재
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 태극기가 흔들리는 짤이나 이모티콘을 화면 구석에 1초 띄우고, 효과음 없이 담백하게 자막만 붙인다.
+  example:
+    situation: 외국 예능에서 한국 라면이 인기라고 나올 때
+    text: 펄-럭
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 태극기를 모욕하거나 비하하는 맥락으로는 쓰지 않는 게 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 국뽕
+  - 자부심
+  - 해외 반응
+  - 스포츠 응원
+  - 풍자
+  see:
+  - 태극기
+  - 바람에 펄럭임
+  - 국기
+  topic:
+  - 표정 짤
+  - 인터넷 문화
+  from:
+  - 태극기
+  find:
+  - 태극기 휘날리는 짤
+  - 국뽕 댓글 밈
+  - 한국인 자부심 드립
+  - 태극기 의성어
+variants:
+- text: 이번 월드컵 국뽕 치사량 순간 — 펄-럭
+  note: 루리웹 베스트 게시글(2026-06-12)과 베스트 댓글
+  src: https://m.ruliweb.com/best/board/300143/read/75541380
+  text_en: Peak Korean-pride moment at this World Cup — flap-flap
+  note_en: Ruliweb post (2026-06-12) and its top comment

@@ -1,0 +1,116 @@
+id: utpeuda
+name:
+  ko: 웃프다
+  en: Funny but sad
+aliases:
+- 웃픈
+- funny but sad
+kind: line
+origin:
+  region: kr
+  source: 2012년쯤부터 웹에서 보이기 시작한 신조어
+  year: 2012
+  who: null
+  line: 웃기면서 슬프다
+  look: 자막 한 줄. 웃긴데 처지가 서글픈 장면(😂 이모지와 함께).
+  verified: web
+  src: https://namu.wiki/w/%EC%9B%83%ED%94%84%EB%8B%A4
+  src2: https://slangdunk.com/ko/w/ko/%EC%9B%83%ED%94%84%EB%8B%A4
+fetch:
+  query:
+  - 웃프다 뜻
+  - 웃픈 짤
+  urls: []
+  local: null
+meaning: 웃기면서도 슬픈 일을 두고 하는 말
+explain: '''웃기다''와 ''슬프다''를 붙여 만든 말로, 2012년쯤부터 인터넷에 보였다. 남의 일로 보면 웃음이 나는데 막상 내 일이라고 생각하면 서글프다. 짠한 자취나 시험, 알바 이야기를
+  웃으며 털어놓을 때 쓴다.'
+meaning_en: '''Funny but sad'' — a situation that''s funny until you think about how sad it really is.'
+emotion:
+- 웃김
+- 서글픔
+- 공감
+use_when:
+- 웃기지만 짠한 자취·시험·알바 상황
+- 실패 상황 자막 + 😂
+- '"웃픈 현실" 한 줄'
+use_when_en:
+- Funny-but-pitiful living-alone, exam or part-time job moments
+- Failure captions + 😂
+- A one-line 'funny-sad reality'
+avoid:
+- 실제 재난·사고 피해자를 두고 쓰기
+avoid_en:
+- Using it about victims of real disasters or accidents
+swap:
+  keep:
+  - '"웃기다 + 슬프다" 합성 낱말'
+  - 😂 이모지와 어울림
+  change:
+  - 웃픈 상황 내용
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: null
+  example:
+    situation: 기말 끝나자마자 계좌 확인
+    text: 웃프다
+    situation_en: Checking my account right after finals
+    text_en: 웃프다 (funny but sad)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 짤방 속 배우 장면은 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 자조
+  - 짠함
+  - 웃긴 현실
+  - 실패
+  - 그냥 웃음
+  see:
+  - 😂
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  find:
+  - 웃긴데 슬픔
+  - 웃픈 상황
+  - 웃기지만 서글픔
+  - 눈물 나게 웃김
+  - 씁쓸한 웃음
+  - 웃으면서 우는
+  - 처지가 서글픈
+  - 자막 한 줄
+variants:
+- text: '[자막뉴스] "코미디보다 웃프다"…'
+  note: SBS 자막뉴스 제목
+  src: https://news.sbs.co.kr/news/endPage.do?news_id=N1008803883&plink=ORI&cooper=NAVER
+  best: true
+  text_en: '[Subtitled news] "More 웃프다 (funny-yet-sad) than a comedy"…'
+  note_en: SBS subtitled news title
+- text: 본격 웃픈 사진.jpg
+  note: 나무위키에 실린 예
+  src: https://namu.wiki/w/%EC%9B%83%ED%94%84%EB%8B%A4
+  text_en: A seriously 웃픈 (funny-but-sad) photo.jpg
+  note_en: Usage example on Namuwiki
+- text: '''멸공'' 문자 새긴 점퍼 중국서 만들다 제동…누리꾼들 "웃프다"'
+  note: '아이뉴스24 기사 제목: 누리꾼 반응'
+  src: http://www.inews24.com/view/2030128
+  text_en: 'Jumper with ''멸공'' lettering blocked while being made in China… netizens: "웃프다 (funny but sad)"'
+  note_en: 'iNews24 headline: netizen reaction'

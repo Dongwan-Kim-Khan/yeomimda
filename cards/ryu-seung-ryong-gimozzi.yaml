@@ -1,0 +1,117 @@
+id: ryu-seung-ryong-gimozzi
+name:
+  ko: 류승룡 기모찌
+  en: '"Ryu Seung-ryong Gimozzi" (Genji ultimate mondegreen)'
+aliases:
+- 류승룡 기모찌!
+- 겐지 궁극기 대사
+kind: sound
+origin:
+  region: kr
+  source: 오버워치 겐지 궁극기 용검 대사 "竜神の剣を喰らえ!"가 한국어로 그렇게 들리는 몬더그린
+  year: 2016
+  who: 겐지(성우 김혜성)
+  line: 류진노 켄오 쿠라에! (→ 류승룡 기모찌!)
+  look: '게임 효과음: 겐지가 용검을 뽑을 때 울림이 들어간 대사. 일본어 원문이 "류승룡 기모찌"로 들린다고 해서 밈. 배속·피치를 약간 올려 재생하면 더 비슷하게 들린다(나무위키).'
+  verified: checked
+  src: https://namu.wiki/w/%EB%A5%98%EC%8A%B9%EB%A3%A1%20%EA%B8%B0%EB%AA%A8%EC%B0%8C%21
+  src2: https://www.gamemeca.com/view.php?gid=1089573
+fetch:
+  query:
+  - 류승룡 기모찌 겐지
+  - 오버워치 겐지 궁극기 대사
+  urls:
+  - url: https://www.youtube.com/watch?v=HB9KIAfaQwk
+    start: '0:07.0'
+    end: '0:09.5'
+    note: 겐지가 용검 궁극기를 발동하며 초록색 용 이펙트가 화면에 나타나는 순간(0:08에 용이 포효함). '류진노 켄오 쿠라에!'가 '류승룡 기모찌'로 들리는 몬더그린 구간.
+  local: null
+meaning: 게임 대사가 엉뚱한 한국어로 들리는 몬더그린 소리 밈
+explain: 게임 〈오버워치〉 겐지 궁극기의 일본어 대사 '류진노 켄오 쿠라에!'가 한국어 '류승룡 기모찌!'로 들린다고 해서 퍼진 소리 밈. 배속이나 피치를 올리면 더 비슷하게 들린다.
+meaning_en: 'A mishearing meme: a game voice line sounds like random Korean words (''Ryu Seung-ryong gimozzi'').'
+emotion:
+- 웃김
+- 과몰입
+- 환호
+use_when:
+- '"그렇게 들린다" 자막을 단 소리 한 컷'
+- 게임 하이라이트·궁극기 장면
+- 몬더그린 소리 모음
+use_when_en:
+- A sound clip captioned 'that's what it sounds like'
+- Game highlights or ultimate moves
+- Collections of misheard sounds
+avoid:
+- 배우 류승룡 본인을 겨냥한 놀림으로 쓰기
+avoid_en:
+- Using it as teasing aimed at actor Ryu Seung-ryong himself
+swap:
+  keep:
+  - '"류진노 켄오 쿠라에" 원음'
+  - 자막은 "류승룡 기모찌"
+  change:
+  - 자막 문구 위치
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: null
+  example:
+    situation: 궁극기 켜는 순간 자막 "류승룡 기모찌"
+    text: 류승룡 기모찌!
+    situation_en: 'Caption as the ultimate fires: ''류승룡 기모찌'''
+    text_en: 류승룡 기모찌! (misheard game voice line)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2016-06
+risk:
+  level: high
+  note: 오버워치 게임 음성이라 저작권은 블리자드에 있어요. 원본 클립을 쓰면 위험이 커요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 겐지
+  works:
+  - 오버워치
+  - 히어로즈 오브 더 스톰
+  situations:
+  - 게임
+  - 궁극기
+  - 몬더그린
+  - 들리는 소리
+  see:
+  - 게임 캐릭터
+  - 검
+  topic:
+  - 게임
+  - 효과음
+  - 일본 밈
+  from:
+  - 오버워치
+  - 히어로즈 오브 더 스톰
+  find:
+  - 게임 캐릭터 대사
+  - 일본어 대사 한국어로 들림
+  - 궁극기 소리
+  - 용검 대사
+  - 검 뽑는 소리
+  - 몬더그린
+  - 엉뚱하게 들리는 말
+variants:
+- text: 류승룡기모찌로 삼연시 좀 해봐
+  note: 디시 우울증 갤 글 제목(2026-12)
+  src: https://gall.dcinside.com/board/view/?id=depression_new1&no=15326669
+  best: true
+  text_en: Try making a three-line acrostic with 류승룡기모찌
+  note_en: DC depression gallery post title (2026-12)
+- text: 아곤 빠가돈(자리야 궁극기 대사 몬더그린)
+  note: 나무위키가 같은 사례로 든 것
+  src: https://namu.wiki/w/%EB%A5%98%EC%8A%B9%EB%A3%A1%20%EA%B8%B0%EB%AA%A8%EC%B0%8C%21
+  use: false

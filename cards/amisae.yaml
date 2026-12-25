@@ -1,0 +1,110 @@
+id: amisae
+name:
+  ko: 아미새
+  en: Amisae (Hyun Chul trot song / TikTok revival)
+aliases:
+- 현철 아미새
+- 아미새 챌린지
+kind: sound
+origin:
+  region: kr
+  source: 현철 〈아미새〉 (2002)
+  year: 2002
+  who: 현철
+  line: 아미새
+  look: 틱톡 라이브에서 오이 필터 같은 우스운 필터를 켜고 트로트를 부르는 짧은 영상
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%84%EB%AF%B8%EC%83%88
+  src2: https://namu.wiki/w/%EC%9E%90%EC%95%BC(%ED%8B%B1%ED%86%A1%EC%BB%A4)
+fetch:
+  query:
+  - 현철 아미새
+  - 자야 아미새
+  urls:
+  - url: https://www.youtube.com/watch?v=0wlFPx_fRwA
+    start: '0:46.0'
+    end: '0:54.0'
+    note: MBC강원영동 MUSIC — 현철 〈아미새〉 무대(2007), 제목 구절 후렴
+  local: null
+meaning: 틱톡에서 다시 유행한 현철의 2002년 트로트 노래
+explain: 가수 현철이 2002년에 낸 트로트 곡이다. 한 틱톡커가 라이브 방송에서 오이 필터 같은 우스운 필터를 켜고 부른 것이 화제가 되며 숏폼에서 다시 유행했다. 뽕짝 흥을 돋우거나 우스꽝스러운
+  필터 영상을 만들 때 쓴다.
+meaning_en: Hyun Chul's 2002 trot song that became popular again on TikTok.
+emotion:
+- 흥
+- 중독성
+- 웃김
+use_when:
+- 친구들끼리 노래방이나 차 안에서 트로트 텐션을 끌어올릴 때
+- 중독성 강한 리듬에 맞춰 짧은 댄스 챌린지를 찍을 때
+- 별일 아닌데 콧노래로 흥얼거리며 장난스럽게 릴스를 만들 때
+- 오이 필터처럼 우스꽝스러운 카메라 효과로 리액션 영상을 찍을 때
+use_when_en:
+- When hyping up the mood with trot music in a car or karaoke room
+- When filming a short dance challenge to a catchy rhythm
+- When making a playful Reel while humming casually
+- When recording a reaction clip with a goofy camera filter
+avoid:
+- 라이브 방송에 몰려가 노래나 필터를 계속 조르는 행동
+- 상업 광고나 수익 영상에 원곡 음원을 허락 없이 넣는 일
+- 노래를 부른 사람의 외모나 나이를 조롱하는 편집
+avoid_en:
+- Flooding a livestream with nonstop requests for the song or filters
+- Using the original song in commercial ads without a license
+- Edits mocking the singer's appearance or age
+swap:
+  keep:
+  - 트로트 특유의 꺾기 리듬과 제목
+  change:
+  - 노래에 얹는 상황과 카메라 필터
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 플랫폼 내 정식 음원으로 붙이고, 2~4초 후렴 포인트에 동작이나 화면 전환을 맞춘다.
+  example:
+    situation: MT 가는 차 안에서 분위기를 띄우는 짧은 브이로그에 BGM으로 쓸 때
+    text: 아미새
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 상업 음원이라 쓰기 전에 저작권을 확인해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 현철
+  works:
+  - 아미새
+  situations:
+  - 챌린지
+  - 트로트
+  - 흥
+  - 숏폼
+  see:
+  - 오이 필터
+  - 라이브 방송
+  - 노래
+  topic:
+  - 노래
+  - 춤
+  - 유튜버·스트리머
+  - 틱톡 챌린지
+  from:
+  - 아미새
+  - 자야 틱톡
+  find:
+  - 오이 필터 트로트
+  - 틱톡 아미새
+  - 현철 2002 트로트
+  - AMISE 리믹스

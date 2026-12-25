@@ -1,0 +1,131 @@
+id: an-haebwasseumyeon-mareul
+name:
+  ko: 안 해 봤으면 말을 하지 마세요
+  en: Don't talk if you haven't tried it
+aliases:
+- 안 해봤으면 말을 하지 마세요
+- 안 해봤으면 말을 하질 마세요
+- 달인 김병만
+- 말을 하지 마세요
+kind: scene
+origin:
+  region: kr
+  source: 개그콘서트 (KBS) 코너 '달인'
+  year: 2007
+  who: 달인(김병만 분)
+  line: 안 해 봤으면 말을 하지 마세요
+  look: 체크 조끼와 분홍 나비넥타이를 맨 김병만이 콧수염을 붙인 채 능청스러운 무표정으로 진행자를 쳐다보는 얼굴
+  verified: checked
+  src: https://namu.wiki/w/%EB%8B%AC%EC%9D%B8(%EA%B0%9C%EA%B7%B8%EC%BD%98%EC%84%9C%ED%8A%B8)
+  src2: https://ko.wikipedia.org/wiki/%EB%8B%AC%EC%9D%B8_(%EA%B0%9C%EA%B7%B8%EC%BD%98%EC%84%9C%ED%8A%B8)
+fetch:
+  query:
+  - 개그콘서트 달인 김병만 안 해봤으면 말을 하지 마세요
+  - 달인 안 봤으면 말을 하지 마세요
+  urls:
+  - url: https://www.youtube.com/watch?v=wqoRQO2AhvE
+    start: '3:22.2'
+    end: '3:26.5'
+    note: 'KBS COMEDY: 크큭티비 — 김병만이 류담에게 ''을왕리 상어 봤어요?''라고 물은 뒤 ''안 봤으면 말을 하지 마세요''라고 능청맞게 받아치는 장면'
+  local: null
+meaning: 근거 없는 허풍을 들키기 직전 상대의 경험 없음을 탓하며 입을 막는 말
+explain: 2007~2011년 KBS 〈개그콘서트〉의 최장수 코너 〈달인〉에서 김병만이 진행자 류담의 의심을 받아칠 때 쓰던 유행어다. 실제 방송에서는 상황에 맞춰 '안 해 봤으면 말을 하질 마세요',
+  '안 봤으면 말을 하지 마세요'로 변주됐다. 터무니없는 자신감이나 엉뚱한 고집을 능청스럽게 밀어붙일 때 쓴다.
+meaning_en: A deadpan 'Don't talk if you haven't tried it' used by Gag Concert's fake-expert character to bluff
+  past skeptical questions.
+emotion:
+- 능청
+- 허풍
+- 당당함
+- 웃김
+use_when:
+- 직접 먹어 본 적도 없는 특이한 음식 조합을 우길 때
+- 밤샘 과제나 야근의 고통을 모르는 사람에게 너스레 떨 때
+- 친구한테 내 엉뚱한 루틴이나 취미를 진지하게 변호할 때
+- 게임 고인물처럼 초보 친구의 훈수를 웃으며 받아칠 때
+use_when_en:
+- When defending a bizarre food combo to friends who haven't tasted it
+- When playfully shutting down someone who has never pulled an all-nighter
+- When deadpanning your defense of a quirky personal habit
+- When waving off a rookie friend's advice like a stubborn veteran
+avoid:
+- 상대의 정당한 지적이나 안전 경고를 무시해야 하는 자리
+- 상업 광고나 공모전에 방송 화면을 허락 없이 쓰기
+avoid_en:
+- Dismissing valid criticism or safety warnings
+- Using the broadcast clip in ads or contests without permission
+swap:
+  keep:
+  - 차분하고 진지한 표정으로 내뱉는 단호한 말투
+  - '''안 ○○ 봤으면 말을 하지 마세요'' 구조'
+  change:
+  - '''해'' 자리의 동사(봐·먹어·가·사 등)'
+edit:
+  layout: hero
+  sec: 4.5
+  audio: original
+  note: 상대의 의문이나 태클이 나온 직후 4초 클립을 그대로 넣으면 티키타카 리듬이 살아난다. 진지한 표정 컷에서 끊어 준다.
+  example:
+    situation: 친구가 민트초코 국밥을 의심할 때
+    text: 안 먹어 봤으면 말을 하지 마세요
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2008'
+risk:
+  level: high
+  note: KBS 예능 방송 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 김병만
+  - 류담
+  - 노우진
+  works:
+  - 개그콘서트
+  - 달인
+  situations:
+  - 허풍
+  - 능청스러운 반박
+  - 고집
+  - 경험자 척
+  see:
+  - 분홍 나비넥타이
+  - 체크 조끼
+  - 콧수염 분장
+  - 남자
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - 개그콘서트
+  find:
+  - 김병만 달인 대사
+  - 안 해봤으면 말도 하지마
+  - 분홍 나비넥타이 달인
+  - 개콘 달인 허풍
+  - 안 봤으면 말을 하지 마세요
+variants:
+- text: 무료쇼핑 안해봤으면 말을 하지 마세요
+  note: 세계일보 2009년 기사 제목 속 패러디 표현
+  src: http://www.segye.com/Articles/NEWS/ECONOMY/Article.asp?aid=20090316001344&subctg1=&subctg2=
+  text_en: Don't talk if you haven't tried free shopping
+  note_en: 2009 Segye Ilbo headline parodying the line
+- text: 인도에서 팔씨름 안 해봤으면 말도 하지 마요~
+  note: 크큭티비 공식 업로드 제목
+  src: https://www.youtube.com/watch?v=wqoRQO2AhvE
+  text_en: Don't talk if you haven't arm-wrestled in India~
+  note_en: KBS Comedy official upload title
+- text: 제 연기 안봤으면 말을 마세요
+  note: 동아일보 2008년 김병만 인터뷰 제목
+  src: http://www.donga.com/fbin/output?n=200806130234
+  text_en: Don't talk if you haven't seen my acting
+  note_en: 2008 Dong-A Ilbo interview headline

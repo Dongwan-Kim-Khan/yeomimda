@@ -1,0 +1,128 @@
+id: confused-travolta
+name:
+  ko: 두리번거리는 트라볼타
+  en: Confused Travolta
+aliases:
+- 어리둥절 트라볼타
+- Confused Travolta
+- Vincent Vega 두리번 GIF
+- /r/ConfusedTravolta
+kind: scene
+origin:
+  region: global
+  source: 영화 펄프 픽션 — 미아 집 인터폰 목소리를 따라 두리번거리는 장면, 짤 GIF 2012-11
+  year: 2012
+  who: 존 트라볼타
+  line: null
+  look: 정장 남자가 두 손 벌리고 두리번, 배경을 지운 합성용
+  verified: checked
+  src: https://knowyourmeme.com/memes/confused-travolta
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=yaMRzF9arDc
+    start: '0:02.0'
+    end: '0:09.0'
+    note: 펄프 픽션 속 빈센트(트라볼타)가 미아 집 인터폰 목소리를 따라 거실을 두리번거리는 장면.
+  - url: https://media.giphy.com/media/g01ZnwAUvutuK8GIQn/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Confused High Quality GIF'
+  - url: https://media.giphy.com/media/A5PYmtufdQIjD37IC0/giphy.gif
+    start: null
+    end: null
+    note: 배경 지운 스티커(투명 GIF 480x466, 허리 아래 잘림) — 합성은 이걸로. giphy.com/stickers/meme-mod-subreddit-A5PYmtufdQIjD37IC0
+  local: null
+meaning: 있어야 할 게 없어서 두리번
+explain: 영화 〈펄프 픽션〉에서 존 트라볼타가 두 손을 벌리고 두리번거리는 장면을 배경 없이 합성용으로 만든 GIF. 있어야 할 것이 없어서 두리번거릴 때 쓴다.
+meaning_en: Looking around confused because what should be there isn't.
+emotion:
+- 어리둥절
+- 허탈
+use_when:
+- 통장 잔고·약속 장소에 아무것도 없을 때
+- 문 앞에 둔다던 택배가 아무리 찾아도 없을 때
+- 냉장고에 넣어 둔 내 케이크가 감쪽같이 사라졌을 때
+- 세워 둔 자리에 내 자전거가 없어졌을 때
+use_when_en:
+- Nothing in your bank account or nobody at the meeting spot
+- When the parcel left at your door is nowhere to be found
+- When the cake you put in the fridge has vanished
+- When your bike isn't where you parked it
+avoid:
+- 영화 원본 장면을 길게 쓰기(저작권)
+- 두리번 동작 없이 정지 사진으로 쓰기
+- 실존 배우를 조롱하는 연출
+avoid_en:
+- Using the original film scene at length (copyright)
+- A still photo without the looking-around motion
+- Staging it to mock the real actor
+swap:
+  keep:
+  - 두리번 동작
+  change:
+  - 합성 배경
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 있어야 할 게 없어서 두리번거리는 컷에 배경을 지운 합성 형태로. 소리 없음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권이 있어요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - John Travolta
+  - Vincent Vega
+  - Mia Wallace
+  works:
+  - Pulp Fiction(1994)
+  situations:
+  - 두리번
+  - 있어야 할 게 없음
+  - 어리둥절
+  - 슈퍼마켓
+  - 빈 교실
+  - 길 잃음
+  - 리액션
+  see:
+  - 두리번
+  - 정장
+  - 남자
+  topic:
+  - 영화
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 펄프 픽션
+  - Pulp Fiction
+  find:
+  - 두리번거리는 남자
+  - 어리둥절한 아저씨
+  - 없어서 찾는 중
+  - 양팔 벌리고 두리번
+  - 뭐지 하는 표정
+  - 배경 지운 합성 짤
+  - 물건 찾는 남자
+  - 당황한 정장 남자
+variants:
+- text: MRW no one tells me the class is canceled
+  note: 빈 교실 사진에 트라볼타 GIF를 합성한 Imgur 게시물 제목
+  src: https://knowyourmeme.com/memes/confused-travolta
+  best: true
+  note_en: 'Know Your Meme: Imgur post title, Travolta GIF in an empty classroom'
+- text: Return of the Confused Travolta
+  note: 스타워즈 제다이의 귀환 장면에 합성한 유튜브 영상 제목
+  src: https://knowyourmeme.com/memes/confused-travolta
+  note_en: 'Know Your Meme: YouTube title, edited into a Return of the Jedi scene'

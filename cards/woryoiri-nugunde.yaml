@@ -1,0 +1,114 @@
+id: woryoiri-nugunde
+name:
+  ko: 월요일이 누군데
+  en: Who Even Is Monday?
+aliases:
+- 월요일이 누군데 상의도 없이 오냐고
+- 월요일이 뭐하는 놈인데
+- 월요일이 누군데 상의도 안 입고
+kind: line
+origin:
+  region: kr
+  source: 2025년 6월 온라인 커뮤니티·아이돌 영상통화 팬사인회
+  year: 2025
+  who: 소희(라이즈)
+  line: 월요일이 누군데;; 월요일이 누군데 누나랑 상의도 없이 오냐고;; 월요일이 뭐하는 놈인데 상의도 안 입고 오는건데
+  look: 월요일을 무례한 불청객처럼 따지는 주접 대사
+  verified: web
+  src: https://theqoo.net/square/3770725410
+  src2: https://www.instiz.net/name_enter/96309434
+fetch:
+  query:
+  - 월요일이 누군데 상의도 없이
+  - 월요일이 누군데 소희
+  urls: []
+  local: null
+meaning: 월요일을 사람처럼 취급해 따지는 월요병 말장난
+explain: 2025년 6월 아이돌 영상통화 팬사인회 요청 대사로 X와 더쿠·인스티즈에 퍼진 문구다. '상의도 없이 오냐고'와 '상의도 안 입고 오냐고'의 동음이의어 말장난으로 월요일을 어이없게 의인화한다.
+  일요일 밤이나 월요일 아침에 출근·등교를 투덜댈 때 쓴다.
+meaning_en: A playful Korean wordplay rant treating Monday like an uninvited rude guest showing up without consulting
+  you (or wearing a shirt).
+emotion:
+- 투정
+- 황당
+- 공감
+use_when:
+- 일요일 밤 11시에 내일 첫 교시 알람을 맞출 때
+- 연휴 마지막 날 저녁에 출근 생각이 스멀스멀 들 때
+- 월요일 아침 8시 지하철에서 멍하니 서 있을 때
+- 시험 기간이 갑자기 코앞으로 닥쳤을 때 요일을 바꿔 말할 때
+use_when_en:
+- When setting your 8 a.m. class alarm at 11 p.m. on Sunday
+- When reality hits on the final evening of a long holiday
+- When standing dazed on the Monday morning subway
+- When swapping in 'exam day' as a sudden exam week sneaks up
+avoid:
+- 진지한 공지·업무 메일에 말장난을 넣는 일
+- 팬이 올린 영상을 출처 없이 그대로 띄우기
+avoid_en:
+- Dropping the wordplay into formal work notices or emails
+- Reposting fans' clips without credit
+swap:
+  keep:
+  - '''○○이 누군데'' + ''상의도 없이/상의도 안 입고'' 말장난'
+  change:
+  - 호칭('누나' 자리)과 싫은 요일·일정
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 알람 화면이나 달력을 띄우고 '상의도 없이' / '상의도 안 입고'를 두 줄로 나눠 자막을 친다.
+  example:
+    situation: 일요일 저녁 9시, 주말이 끝난 걸 깨달았을 때
+    text: 월요일이 누군데 나랑 상의도 없이 오냐고
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-06
+risk:
+  level: low
+  note: 말장난 문구 자체는 편하게 쓸 수 있지만 아이돌 팬사인회 영상이나 음성을 그대로 쓰면 권리에 걸려요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 소희(라이즈)
+  works: []
+  situations:
+  - 월요병
+  - 일요일 밤
+  - 출근·등교
+  - 말장난
+  see:
+  - 카톡 캡처
+  - 영통 팬싸
+  - 글자 자막
+  topic:
+  - 말투·대사
+  - 유튜버·스트리머
+  - 회사
+  from:
+  - X
+  - 더쿠
+  - 인스티즈
+  find:
+  - 상의도 없이 오는 월요일
+  - 월요병 말장난 대사
+  - 아이돌 영통 월요일 밈
+  - 주말 끝나기 싫을 때
+variants:
+- text: 월요일? 월요일이 누군데 나랑 상의도 없이 오냐고
+  note: 유튜브 플레이리스트 제목 변형
+  src: https://www.youtube.com/watch?v=Ne2IPkgCMUA
+  text_en: Monday? Who is Monday to show up without asking me
+  note_en: Adapted in a YouTube commute playlist title
+- text: 월요일이 누군데 상의도 안 입고 오는 건데
+  note: 올아워즈 공식 유튜브 영상 제목
+  src: https://www.youtube.com/watch?v=DCw-WlYBbAA
+  text_en: Who is Monday to show up without even wearing a shirt
+  note_en: Title of an official ALL(H)OURS YouTube video

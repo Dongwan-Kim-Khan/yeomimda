@@ -1,0 +1,123 @@
+id: dp-hwang-jangsu
+name:
+  ko: 황장수 병장 (D.P. 내무반 갈굼)
+  en: Sgt. Hwang Jang-soo (D.P.)
+aliases:
+- 황장수
+- D.P. 황장수
+- PTSD 유발 황장수
+kind: scene
+origin:
+  source: 넷플릭스 오리지널 드라마 D.P. 시즌1 (2021)
+  year: 2021
+  who: 황장수 (배우 신승호)
+  line: null
+  look: 좁은 생활관 침상에서 후임을 노려보며 숨 막히는 압박감을 주는 황장수 병장의 현실적인 눈빛·자세.
+  verified: checked
+  src: https://namu.wiki/w/%ED%99%A9%EC%9E%A5%EC%88%98(D.P.)
+  src2: https://www.ytn.co.kr/_ln/0117_202109070800016119
+fetch:
+  query:
+  - D.P. 황장수
+  - 신승호 황장수 병장
+  urls:
+  - url: https://www.youtube.com/watch?v=TiEBIiFtPns
+    start: '0:20.3'
+    end: '0:25.0'
+    note: 〈D.P.〉 황장수 병장이 생활관에서 후임을 갈구는 대목(욕설 있음)
+  local: null
+meaning: 숨 막히게 후임을 괴롭히는 선임의 상징
+explain: 2021년 넷플릭스 드라마 'D.P.'에서 신승호가 연기한 내무반 선임이다. 폭언과 폭행으로 후임을 몰아붙이는 모습이 너무 현실 같아 군대 부조리의 얼굴처럼 불린다. 눈빛만으로 사람을
+  얼어붙게 하는 압박을 빗댈 때 쓴다.
+meaning_en: The face of suffocating, abusive seniority in the barracks.
+emotion:
+- 공포
+- 압박
+- 불쾌
+- 긴장
+use_when:
+- 선배가 내 뒤에 서서 모니터를 말없이 내려다볼 때
+- 점장이 휴게 시간을 분 단위로 따지며 노려볼 때
+- 동아리 선배가 인사 소리가 작다고 다시 시킬 때
+- 전역한 친구가 생활관 얘기를 꺼내다 표정이 굳을 때
+use_when_en:
+- When a senior looms silently behind your screen
+- When the manager glares while counting your break minutes
+- When a club senior makes you greet again, louder
+- When a discharged friend tenses up talking about barracks life
+avoid:
+- 실제 폭력·피해자 희화화
+- 배우 본인에게 악플/과몰입
+avoid_en:
+- Making fun of real violence or its victims
+- Hateful comments at, or over-identifying with, the actor himself
+swap:
+  keep:
+  - 어두운 생활관 톤
+  - 싸늘한 표정
+  change:
+  - 상황 자막(월요일 아침, 팀 회의 등)
+edit:
+  layout: hero
+  sec: 4.5
+  audio: original
+  note: 장면은 쓰지 말고 말없이 노려보는 눈만 직접 연출해 잠깐 정적을 둔 뒤 당한 사람 표정으로 넘긴다.
+  example:
+    situation: 퇴근 5분 전에 메신저 "잠깐 회의실로" 떴을 때
+    text: (황장수 병장 노려보는 컷)
+    situation_en: '''Meeting room, a sec'' pops up 5 min before leaving'
+    text_en: (Sgt. Hwang Jang-soo glaring)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 넷플릭스 오리지널이라 영상 클립은 직접 쓰지 마세요. 실제 폭력을 미화하거나 가혹행위 피해자를 조롱하는 데 쓰면 안 돼요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 신승호
+  works:
+  - D.P.
+  situations:
+  - 내무반
+  - 압박
+  - 갈굼
+  - 부조리
+  - 상사
+  see:
+  - 군인
+  - 병장
+  - 침상
+  - 눈빛
+  - 생활관
+  topic:
+  - 군대
+  - 드라마
+  - 공포
+  from:
+  - D.P.
+  - 디피
+  - 넷플릭스
+  find:
+  - 노려보는 병장
+  - 군대 갈굼
+  - 내무반 압박
+  - 숨 막히는 선임
+  - 후임 괴롭히는 장면
+  - 무서운 선임
+  - 군대 악몽
+  - 생활관 분위기
+variants:
+- text: 오늘따라 디피 나오는 황장수인가 걔 닮았노
+  note: 디시 미니 갤러리 글 제목, 방송인이 유독 무섭게 보이는 날 황장수에 빗댐
+  src: https://gall.dcinside.com/mini/board/view/?id=ragoona&no=1666
+  text_en: Today they look like that Hwang Jang-soo guy from D.P.
+  note_en: DC mini gallery title; a streamer looked scary that day

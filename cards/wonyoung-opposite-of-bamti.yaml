@@ -1,0 +1,136 @@
+id: wonyoung-opposite-of-bamti
+name:
+  ko: 밤티 반대말 장원영
+  en: null
+aliases:
+- 밤티 반대말
+- 밤티의 반대말은 장원영
+- 장원영 당면
+- 원영고치
+- 너무 좋으면 단어에 장원영을 붙인다
+kind: line
+origin:
+  region: kr
+  source: JTBC <냉장고를 부탁해> 비비 '장원영 당면', 다마고치 '원영고치'
+  year: 2025
+  who: 장원영
+  line: 너무 좋으면 단어에 장원영을 붙인다
+  look: null
+  verified: checked
+  src: https://gogumafarm.kr/%eb%82%b4%ea%b0%80-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b4%ec%97%88%ec%9c%bc%eb%a9%b4-%ec%9d%b4-%eb%b0%88%ec%9d%80-%ea%bc%ad-%ec%86%8c%ea%b0%9c%ed%95%98%ea%b3%a0-%ec%8b%b6%ec%9d%8c-2026/
+fetch:
+  query:
+  - 밤티 반대말 장원영
+  - 장원영 당면
+  urls:
+  - url: https://www.youtube.com/watch?v=kXpZ6Oj0a2M
+    start: '2:07.5'
+    end: '2:35.0'
+    note: JTBC Entertainment(공식) — JTBC '아는 형님 86회'(2026-08-30 방송분 클립, 597초).
+  - url: https://youtu.be/kXpZ6Oj0a2M
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 아주 좋은 것에 '장원영'을 붙이는 말
+explain: 촌스럽다는 뜻인 '밤티'의 반대말로 아이브 장원영의 이름을 쓴다. 방송 '냉장고를 부탁해'에서 비비가 당면 요리를 '장원영 당면'이라 했다. 모양이나 맛이 마음에 쏙 들 때 이름 앞에
+  붙여 쓴다.
+meaning_en: Adding 'Jang Wonyoung' to things you love
+emotion:
+- 칭찬
+- 감탄
+use_when:
+- 처음 간 빵집 크루아상이 모양도 맛도 완벽할 때
+- 뽑기에서 제일 예쁜 키링이 나왔을 때
+- 자취방에서 만든 볶음밥이 식당처럼 나왔을 때
+- 친구가 골라 준 코트가 거울 앞에서 찰떡일 때
+use_when_en:
+- When a new bakery's croissant is perfect
+- When you pull the prettiest keyring
+- When your homemade fried rice looks restaurant-grade
+- When the coat a friend picked suits you exactly
+avoid:
+- 실존 인물을 비하하는 쪽으로 쓰기
+- '''밤티''를 사람에게 붙이기'
+- 장원영+낱말 형식 없이 쓰기
+avoid_en:
+- Using it to put down a real person
+- Calling a person 'bamti'
+- Using it without the 'Jang Won-young + word' format
+swap:
+  keep:
+  - 장원영 + 낱말
+  change:
+  - 낱말
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 음식·물건을 극찬하는 컷 직후 박에 '장원영 ○○'를 얹는다. 긍정 용법만, 무음.
+  example:
+    situation: 학식 신메뉴가 맛있음
+    text: 장원영 학식
+    situation_en: The cafeteria's new menu item is tasty
+    text_en: 장원영 학식 (Jang Won-young-level cafeteria meal)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-09
+risk:
+  level: mid
+  note: 실존 인물의 이름이니 긍정적인 뜻으로만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 장원영
+  - 비비
+  works:
+  - 냉장고를 부탁해
+  - JTBC
+  situations:
+  - 칭찬
+  - 미감
+  - 예쁨
+  - 마음에 듦
+  - 맛있음
+  - 밤티
+  - 긍정
+  - 검색
+  see:
+  - 아이돌
+  topic:
+  - 아이돌
+  - 패션·외모
+  - 줄임말·신조어
+  from:
+  - 냉장고를 부탁해
+  find:
+  - 촌스러움 반대말
+  - 멋진 것에 이름 붙임
+  - 좋은 걸 칭찬하는 말
+  - 장원영 당면
+  - 예쁘고 좋은 것
+  - 밤티 반대
+  - 세련된 것
+  - 칭찬 신조어
+variants:
+- text: 장원영 당면
+  note: 냉장고를 부탁해에서 비비가 맛있다는 뜻으로 한 표현(고구마팜 기사)
+  src: https://gogumafarm.kr/%eb%82%b4%ea%b0%80-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b4%ec%97%88%ec%9c%bc%eb%a9%b4-%ec%9d%b4-%eb%b0%88%ec%9d%80-%ea%bc%ad-%ec%86%8c%ea%b0%9c%ed%95%98%ea%b3%a0-%ec%8b%b6%ec%9d%8c-2026/
+  best: true
+  text_en: 장원영 당면 (Jang Won-young glass noodles, i.e. great noodles)
+  note_en: Said by BIBI on a cooking show to mean 'delicious'
+- text: 원영고치
+  note: 다마고치 크리에이터들이 예쁜 캐릭터에 붙인 말(고구마팜 기사)
+  src: https://gogumafarm.kr/%eb%82%b4%ea%b0%80-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b4%ec%97%88%ec%9c%bc%eb%a9%b4-%ec%9d%b4-%eb%b0%88%ec%9d%80-%ea%bc%ad-%ec%86%8c%ea%b0%9c%ed%95%98%ea%b3%a0-%ec%8b%b6%ec%9d%8c-2026/
+  use: false
+- text: 밤티 반대말 검색하면 장원영이 뜨는 화면
+  note: 장원영이 인스타그램에 직접 올린 화면 녹화(고구마팜 기사)
+  src: https://gogumafarm.kr/%eb%82%b4%ea%b0%80-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b4%ec%97%88%ec%9c%bc%eb%a9%b4-%ec%9d%b4-%eb%b0%88%ec%9d%80-%ea%bc%ad-%ec%86%8c%ea%b0%9c%ed%95%98%ea%b3%a0-%ec%8b%b6%ec%9d%8c-2026/
+  use: false

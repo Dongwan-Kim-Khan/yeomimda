@@ -1,0 +1,129 @@
+id: jotjotso
+name:
+  ko: 좋좋소
+  en: Jjoh-Jjoh-So (small-company web drama / slang)
+aliases:
+- 좋소
+- 좋소기업
+- 좋소좋소 좋소기업
+kind: line
+origin:
+  region: kr
+  source: 웹드라마 '좋좋소'(이과장 채널, 감독 빠니보틀) 2021
+  year: 2021
+  who: 웹드라마 제목·중소기업 비꼬는 말
+  line: 좋소좋소 좋소기업(제목을 줄인 말)
+  look: 문구·드라마 제목. 원작 장면(면접·탕비실)은 영상 저작물이라 쓰지 않고 자막만 쓴다.
+  verified: web
+  src: https://namu.wiki/w/%EC%A2%8B%EC%A2%8B%EC%86%8C
+  src2: https://www.mediatoday.co.kr/news/articleView.html?idxno=214469
+fetch:
+  query:
+  - 좋좋소 뜻
+  - 좋좋소 웹드라마
+  urls: []
+  local: null
+meaning: 처우와 체계가 엉망인 중소기업을 비꼬는 말
+explain: 2021년 빠니보틀이 감독한 웹드라마 '좋좋소'가 주먹구구 회사의 현실을 그려 공감을 얻었다. 제목은 '좋소좋소 좋소기업'을 줄인 것이다. 일 처리와 대우가 허술한 조직을 비꼴 때 쓴다.
+meaning_en: Slang for a small company with poor working conditions; 'so jotjotso' mocks a badly run place.
+emotion:
+- 씁쓸함
+- 자조
+- 공감
+use_when:
+- 입사 첫날 인수인계가 '눈치껏'이라는 한마디로 끝났을 때
+- 회의하자더니 사장님 골프 얘기만 한 시간 들었을 때
+- 알바 근무표가 매일 아침 단톡방에서 새로 바뀔 때
+- 동아리 회비 장부가 영수증 뭉치 한 봉지일 때
+use_when_en:
+- When your handover is just 'figure it out'
+- When the meeting is an hour of the boss's golf stories
+- When the shift schedule changes in the chat every morning
+- When the club's ledger is a bag of receipts
+avoid:
+- 실제 회사·사람을 지목
+- 중소기업 근로자 전체를 깎아내리는 맥락
+avoid_en:
+- Naming a real company or person
+- Contexts that put down all small-company workers
+swap:
+  keep:
+  - '''좋소'' 낱말(중소기업을 비꼬는 말)'
+  change:
+  - 대상(회사·모임·팀플 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: '''체계적인 우리 회사'' 자막 뒤에 엉망인 책상이나 뒤죽박죽 단톡방 컷을 붙이고 ''좋좋소''를 도장처럼 찍는다.'
+  example:
+    situation: 조 편성 후 아무도 연락 안 함
+    text: 좋좋소 팀플
+    situation_en: No contact after teams are set
+    text_en: 좋좋소 (shoddy shop) team project
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 드라마 원본 영상은 저작물이에요. 낱말만 쓰는 건 위험이 낮지만, 실제 회사를 지목하면 명예훼손이 될 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 빠니보틀(감독)
+  - 조충범(주인공)
+  works:
+  - 좋좋소
+  - 미나씨, 또 프사 바뀌었네요?
+  situations:
+  - 중소기업
+  - 취업
+  - 인턴
+  - 직장
+  - 면접
+  - 회사 현실
+  see:
+  - 사무실
+  - 회사원
+  - 탕비실
+  topic:
+  - 회사
+  - 드라마
+  - 줄임말·신조어
+  from:
+  - 좋좋소
+  find:
+  - 열악한 중소기업
+  - 회사가 엉망일 때
+  - 좋소기업
+  - 작은 회사 현실
+  - 중소기업 웹드라마
+  - 회사 비꼬기
+  - 근무환경 나쁜 회사
+variants:
+- text: 좋좋소 에서 나왔던 일이 우리 회사에 생기고 있다
+  note: 디시 중소기업 갤러리 글 제목
+  src: https://gall.dcinside.com/board/view/?id=jungsopd&no=1862521
+  best: true
+  text_en: What happened in 좋좋소 (the bad-small-company drama) is happening at my company
+  note_en: DC small-business gallery post title
+- text: 좋소좋소 좋소기업
+  note: '미디어오늘: 제목 ''좋좋소''가 줄이기 전 문구'
+  src: https://www.mediatoday.co.kr/news/articleView.html?idxno=214469
+  use: false
+- text: 미생이 판타지라면 좋좋소는 다큐멘터리다
+  note: 미디어오늘 기사가 인용한 왓챠 평가글
+  src: https://www.mediatoday.co.kr/news/articleView.html?idxno=214469
+  use: false
+- text: ai시대가 왔다고들 하는데 왜 내주변은 좋좋소일까
+  note: 디시 나스닥 갤러리 글 제목, 열악한 회사를 '좋좋소'라 부름
+  src: https://gall.dcinside.com/mgallery/board/view/?id=nasdaq&no=2313782
+  text_en: They say the AI era is here, so why is everything around me 좋좋소 (a shabby small company)?
+  note_en: DC Nasdaq gallery title; calls a poor workplace 'jotjotso'

@@ -1,0 +1,110 @@
+id: himart-gayo
+name:
+  ko: 하이마트로 가요
+  en: Let's go to Hi-Mart
+aliases:
+- 하이마트 CM송
+- 전자제품 살 땐 하이마트
+- 하이마트 오페라 광고
+kind: sound
+origin:
+  region: kr
+  source: 하이마트 오페라 광고 시리즈
+  year: 2002
+  who: 유준상, 김현수(출연)
+  line: 하이마트로 가요
+  look: 학교에서 남녀 모델이 오페라 발성으로 대화를 주고받다가 브랜드 징글로 끝맺는 2002년 광고
+  verified: checked
+  src: https://cine21.com/news/view/?mag_id=14717
+  src2: https://namu.wiki/w/%EB%A1%AF%EB%8D%B0%ED%95%98%EC%9D%B4%EB%A7%88%ED%8A%B8
+fetch:
+  query:
+  - 하이마트 오페라 광고 하이마트로 가요
+  urls:
+  - url: https://www.youtube.com/watch?v=jzFlvVxd0RE
+    start: '0:16.9'
+    end: '0:20.4'
+    note: 2002년 하이마트 오페라 광고 학교 편 끝의 '하이마트로 가요' 합창
+  local: null
+meaning: 갈 곳이나 살 곳을 노래하듯 외치는 광고 문구
+explain: 2002년 유준상과 김현수가 나온 하이마트 오페라 광고 시리즈에서 끝을 장식하던 구절이다. 오페라 〈리골레토〉의 '여자의 마음' 선율에 우리말을 붙여 그해 광고대상을 받았다. 전자제품
+  살 얘기나 갈 곳이 나올 때 노래하듯 쓴다.
+meaning_en: A sung ad line people belt out when saying where to go or where to buy.
+emotion:
+- 중독성
+- 장난
+- 추억
+use_when:
+- 친구가 갑자기 갈 데가 있다고 따라오라고 할 때
+- 자취방 냉장고나 노트북이 고장 나 새 제품을 사러 갈 때
+- 누군가 오페라 톤으로 진지한 이야기를 꺼낼 때
+- 대화 흐름이 뜬금없이 쇼핑 이야기로 새어 나갈 때
+use_when_en:
+- When a friend dramatically announces they have somewhere to take you
+- When your studio fridge or laptop breaks down and you need a replacement
+- When someone launches into overly dramatic opera vocals
+- When a conversation suddenly detours into shopping
+avoid:
+- 타 브랜드 협찬이나 공식 홍보 영상에 경쟁사 징글 넣기
+- 원본 오페라 광고 음원이나 영상을 허가 없이 상업 영상에 쓰기
+avoid_en:
+- Adding a rival brand jingle into sponsored commercial videos
+- Using the original Hi-Mart ad audio or footage in commercial work without permission
+swap:
+  keep:
+  - 마지막을 힘차게 끊는 징글 리듬
+  - 갈 곳을 묻고 답하는 호흡
+  change:
+  - 하이마트 자리의 실제 목적지
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 화면 전환이나 퇴장 장면 끝에 1초짜리 징글처럼 잘라 붙이는 용도로 맞는다.
+  example:
+    situation: 자취생 친구가 노트북 충전기가 터졌다고 울상일 때
+    text: 하이마트로 가요~
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 원곡 오페라 멜로디는 퍼블릭 도메인이지만, 광고 편곡과 브랜드 징글은 회사에 권리가 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 유준상
+  - 김현수
+  works:
+  - 하이마트
+  situations:
+  - 쇼핑
+  - 전자기기
+  - 외출
+  - 장난
+  see:
+  - 학교
+  - 남녀 모델
+  - 오페라 포즈
+  - 유준상
+  topic:
+  - 광고
+  - 노래
+  - 쇼핑
+  - 말투·대사
+  from:
+  - 하이마트
+  find:
+  - 하이마트 노래
+  - 유준상 오페라 광고
+  - 전자제품 살 땐
+  - 리골레토 개사 광고
+  - 2002 광고대상

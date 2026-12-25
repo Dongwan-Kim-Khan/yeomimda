@@ -1,0 +1,128 @@
+id: cringe-word
+name:
+  ko: 크린지
+  en: Cringe
+aliases:
+- 크린지
+- Cringe
+- 크린지 코미디
+- Cringe Comedy
+- 오글거림
+- 못 볼 꼴
+kind: line
+origin:
+  region: global
+  source: 영미권/틱톡
+  year: 2018
+  who: null
+  line: Cringe
+  look: 오글거리는 영상에 자막 'Cringe'
+  verified: web
+  src: https://namu.wiki/w/Cringe
+fetch:
+  query:
+  - cringe meme
+  - 크린지
+  urls: []
+  local: null
+meaning: 오글거림·눈살 찌푸려짐을 뜻하는 영어 유행어
+explain: 오글거려서 눈살이 찌푸려지는 것을 뜻하는 영어 유행어. 영미권과 틱톡에서 오글거리는 영상에 자막으로 붙이며, 옛 일기나 느끼한 멘트를 볼 때 쓴다.
+meaning_en: An English slang word for something embarrassing or awkward that makes you wince.
+emotion:
+- 오글
+- 불편
+- 웃김
+use_when:
+- 손발 오그라드는 장면 라벨
+- 예전에 쓴 싸이월드 감성 글을 다시 발견했을 때
+- 중2 때 쓴 일기를 소리 내어 읽게 됐을 때
+- 친구가 너무 느끼한 고백 멘트를 진지하게 읊을 때
+use_when_en:
+- A label for toe-curling, awkward scenes
+- When you rediscover an old over-emotional post you once wrote
+- When you have to read your middle-school diary out loud
+- When a friend delivers a super cheesy pickup line with a straight face
+avoid:
+- 특정인을 직접 공격하는 라벨로 쓰기
+- 오글거림이 없는 평범한 장면에 쓰기
+- 영어 발음을 한국어로 번역해 자막 달기
+avoid_en:
+- As a label to attack a specific person directly
+- Ordinary scenes with nothing cringey in them
+- Captioning the English word with a Korean translation
+swap:
+  keep:
+  - 단어
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 오글거리는 순간 직후에 'Cringe'만 박에 맞춰 띄운다. 소리 없음.
+  example:
+    situation: 1년 전 내 첫 릴스
+    text: 크린지 그 자체
+    situation_en: My first reel from a year ago
+    text_en: 크린지 (cringe) itself
+tts:
+  ok: true
+  read: '**크린지**~'
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people: []
+  works:
+  - The Office(더 오피스, Cringe Comedy 대표작)
+  situations:
+  - 오글거림
+  - 민망함
+  - 불편해서 못 봐줌
+  - 낯간지러움
+  - 눈살 찌푸려짐
+  - 극혐
+  - TikTok
+  see:
+  - 자막
+  topic:
+  - 줄임말·신조어
+  - 표정 짤
+  - 인터넷 문화
+  - 영어권 밈
+  from:
+  - 더 오피스
+  - The Office
+  find:
+  - 오글거리는 영상
+  - 민망한 장면
+  - 손발 오그라듦
+  - 눈살 찌푸려지는
+  - 창피한 순간
+  - 보기 민망
+  - 오글 자막
+  - 못 보겠다
+variants:
+- text: 원작 장면에 자캐 그려넣는거 왤케 크린지 하지
+  note: 디시 마이너갤 글 제목
+  src: https://gall.dcinside.com/mgallery/board/view/?id=euca&no=1700551
+  best: true
+  text_en: Why is drawing your own character into original scenes so 크린지 (cringe)?
+  note_en: DC minor gallery post title
+- text: Cringe Comedy
+  note: 등장인물이 민망한 행동을 하는 코미디. 더 오피스가 대표적
+  src: https://namu.wiki/w/Cringe
+  use: false
+- text: 크린지에 긁힌게 당황스러워
+  note: '디시 마이너갤 글 제목: ''크린지하다''는 말을 듣고 발끈'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=alargemansion&no=33784
+  text_en: Getting triggered by 크린지 (cringe) is baffling
+  note_en: 'DC minor gallery title: upset at being called cringe'

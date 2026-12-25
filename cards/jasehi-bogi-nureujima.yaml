@@ -1,0 +1,119 @@
+id: jasehi-bogi-nureujima
+name:
+  ko: 자세히 보기를 누르지 마십시오
+  en: Do not click 'Read more'
+aliases:
+- 자세히 보기를 누르지 마십시요
+- 자세히 보기 드립
+kind: line
+origin:
+  region: kr
+  source: 유튜브 베스트 댓글 드립 (2019년 말부터)
+  year: 2019
+  who: null
+  line: 자세히 보기를 누르지 마십시오
+  look: 인기 영상 베댓에 이 문장을 쓰고 자세히 보기를 열면 의미 없는 뻘댓글이 나오는 드립
+  verified: web
+  src: https://namu.wiki/w/%EC%9E%90%EC%84%B8%ED%9E%88%20%EB%B3%B4%EA%B8%B0%EB%A5%BC%20%EB%88%84%EB%A5%B4%EC%A7%80%20%EB%A7%88%EC%8B%AD%EC%8B%9C%EC%98%A4
+fetch:
+  query:
+  - 자세히 보기를 누르지 마십시오
+  - 자세히 보기 누르지 마세요 댓글
+  urls: []
+  local: null
+meaning: 누르지 말라고 해서 눌렀더니 허탈한 결말. 낚시·반전 드립
+explain: 2019년 말부터 유튜브 베스트 댓글에 쓰던 드립. 이 문장을 써 두고 '자세히 보기'를 열어 보면 의미 없는 댓글이 나온다. 누르지 말라는 걸 눌렀다가 허탈할 때 쓴다.
+meaning_en: '"Do not click ''Read more''" — you click because you were told not to, and get an anticlimax. A bait-and-twist
+  joke.'
+emotion:
+- 허탈
+- 호기심
+use_when:
+- 클릭 유도 후 허탈한 반전 컷
+- 자막에 낚시 깔기
+- 궁금해서 눌렀더니 별 내용 없어 허탈할 때
+- 비밀이라는 말에 열어 봤는데 아무것도 없을 때
+- 하지 말랬는데 굳이 해 보고 후회할 때
+use_when_en:
+- Anticlimax shots after baiting a click
+- Planting bait in captions
+- When you click out of curiosity and it's pointless
+- When you open a so-called secret and find nothing
+- When you do what you were told not to and regret it
+avoid:
+- 진짜 경고·위험 안내에 장난으로 쓰기
+- 낚시 뒤 허탈한 결말 없이 문구만 쓰기
+- '''누르지 마십시오'' 말투를 바꾸기'
+avoid_en:
+- Using it as a joke on real warnings or danger notices
+- Using only the phrase with no bait and letdown ending
+- Changing the formal 'do not click' tone
+swap:
+  keep:
+  - '''누르지 마십시오'' 말투'
+  change:
+  - 누르는 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 클릭 유도 자막을 먼저 띄우고 한 박 뒤 허탈한 반전 컷을 붙인다.
+  example:
+    situation: 릴스 캡션 낚시
+    text: 자세히 보기를 누르지 마십시오
+    situation_en: Clickbait reel caption
+    text_en: Do not tap 'Read more'
+tts:
+  ok: true
+  read: 자세히 보기를 / **누르지** / 마십시오~
+era:
+  status: classic
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - Wall Su(풍자 영상)
+  works:
+  - 유튜브 댓글 드립(2019년 말~)
+  situations:
+  - 낚시
+  - 반전
+  - 허탈
+  - 유튜브 댓글
+  - 누르지 말라는 말
+  - 기대 꺾기
+  - 설명란
+  see:
+  - 유튜브
+  - 댓글
+  topic:
+  - 인터넷 문화
+  - 말투·대사
+  - 코미디
+  from:
+  - 유튜브
+  find:
+  - 자세히 보기 누르지 마
+  - 베스트 댓글 드립
+  - 눌렀더니 허탈
+  - 낚시 댓글
+  - 누르지 말라 해서 눌렀더니
+  - 댓글 반전
+  - 뻘댓글 드립
+variants:
+- text: 자세히 보기를 누르세요 / 자세히 보기를 누르면 어떻게 될까요? / 자세히 보기를 누르시던지 마시던지
+  note: 변형
+  src: https://namu.wiki/w/%EC%9E%90%EC%84%B8%ED%9E%88%20%EB%B3%B4%EA%B8%B0%EB%A5%BC%20%EB%88%84%EB%A5%B4%EC%A7%80%20%EB%A7%88%EC%8B%AD%EC%8B%9C%EC%98%A4
+  use: false
+- text: 영상의 내용은 절대 고정댓글을 보지 마십시오 / 고정댓글엔 제 채널을 누르지 마시오 / 영상의 내용은 설명창을 보지 마십시오
+  note: 변형
+  src: https://namu.wiki/w/%EC%9E%90%EC%84%B8%ED%9E%88%20%EB%B3%B4%EA%B8%B0%EB%A5%BC%20%EB%88%84%EB%A5%B4%EC%A7%80%20%EB%A7%88%EC%8B%AD%EC%8B%9C%EC%98%A4
+  text_en: Never look at the pinned comment for the video's content / Don't click my channel in the pinned comment
+    / Don't look at the description
+  note_en: Over-the-top chain variants, like a treasure hunt

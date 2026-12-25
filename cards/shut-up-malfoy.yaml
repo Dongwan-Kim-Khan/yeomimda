@@ -1,0 +1,143 @@
+id: shut-up-malfoy
+name:
+  ko: 입 닥쳐, 말포이
+  en: Shut up, Malfoy
+aliases:
+- 입 닥쳐 말포이
+- 닥쳐 말포이
+- Shut up Malfoy
+- 다마루포이(일본 표현)
+- 입닥쳐말포이
+kind: line
+origin:
+  region: global
+  source: 해리 포터와 아즈카반의 죄수
+  year: null
+  who: 해리·론 등
+  line: Shut up, Malfoy. / 입 닥쳐, 말포이.
+  look: 3편 6장 해그리드 수업에서 말포이가 시비 걸 때 말을 끊는 장면이 가장 유명
+  verified: checked
+  src: https://namu.wiki/w/%EC%9E%85%20%EB%8B%A5%EC%B3%90,%20%EB%A7%90%ED%8F%AC%EC%9D%B4
+fetch:
+  query:
+  - 입 닥쳐 말포이 해리포터
+  urls:
+  - url: https://www.youtube.com/watch?v=Pdzjng7-5Fs
+    start: '0:00.5'
+    end: '0:03.5'
+    note: 해그리드 수업 야외 장면에서 해리가 말포이를 향해 'Shut up, Malfoy.'라고 끊는 순간(0:01 해리·론·헤르미온느, 0:02~0:03 말포이 반응).
+  - url: https://www.youtube.com/watch?v=tu4_BdAEhe4
+    start: null
+    end: null
+    note: 영화 '해리 포터와 아즈카반의 죄수'(2004) 해그리드 수업 장면.
+  local: null
+meaning: 빈정거림을 끊어 버리는 대사
+explain: 〈해리 포터와 아즈카반의 죄수〉에서 해그리드 수업 중 말포이가 시비를 걸자 끊는 대사. 빈정거리는 사람의 말을 끊어 버릴 때 쓴다.
+meaning_en: '''Shut up, Malfoy'' — cutting off someone''s sarcasm.'
+emotion:
+- 단호
+- 통쾌
+use_when:
+- 시비 거는 사람 말을 끊을 때
+- 회의에서 계속 말 끊는 사람에게 단호하게 한마디 할 때
+- 친구가 남의 외모를 놀리려 할 때 끊어 버릴 때
+- 온라인 댓글에서 시비 거는 사람에게 짧게 한 줄로 받아칠 때
+use_when_en:
+- Cutting off someone picking a fight
+- When you firmly shut down someone who keeps interrupting a meeting
+- When you cut off a friend who's about to mock someone's looks
+- When you answer a comment troll with one short line
+avoid:
+- 진짜 따돌림·괴롭힘을 정당화하는 쪽으로 쓰기
+- 영화 원본을 길게 쓰기(저작권)
+- 한 마디로 끊는 낙차 없이 쓰기
+avoid_en:
+- Using it to justify real bullying or harassment
+- Using a long original film clip (copyright)
+- Using it without the punch of cutting someone off in one line
+swap:
+  keep:
+  - 말포이를 끊는 한 마디
+  change:
+  - '''말포이'' → 상대'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 시비 거는 말이 나온 직후 컷 첫 박에 한 마디로 끊는다. 무음.
+  example:
+    situation: 시험 범위 아는 척하는 친구
+    text: Shut up, 민수.
+    situation_en: A friend acting like they know the exam scope
+    text_en: Shut up, Minsu.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권이 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 해리 포터
+  - 론 위즐리
+  - 드레이코 말포이
+  - 파르바티 파틸(작품 내 최초 시전자)
+  - 루비우스 해그리드
+  works:
+  - 해리 포터와 아즈카반의 죄수(6장 '발톱과 찻잎')
+  - 해리 포터 시리즈
+  situations:
+  - 입 막기
+  - 시비 걸 때
+  - 빈정거림 끊기
+  - 분노 폭발
+  - 반박
+  - 찌질한 상대
+  - 비꼼 차단
+  see:
+  - 학생
+  - 마법사
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 해리 포터
+  - 해리포터
+  find:
+  - 빈정거림 끊기
+  - 시비 거는 사람
+  - 말 끊는 대사
+  - 마법학교 학생
+  - 얄미운 놈한테
+  - 입 막을 때
+  - 영화 명장면
+variants:
+- text: 닥쳐, 말포이
+  note: 개정판 번역은 '닥쳐'로 수정됐지만 국내에선 '입 닥쳐'가 초월 번역 수준 평가
+  src: https://namu.wiki/w/%EC%9E%85%20%EB%8B%A5%EC%B3%90,%20%EB%A7%90%ED%8F%AC%EC%9D%B4
+  use: false
+- text: My father will hear about this / POTTER
+  note: 해외에서 말포이를 상징하는 유행어(전자는 아빠 빽 캐릭터성, 후자는 배우의 발음)
+  src: https://namu.wiki/w/%EC%9E%85%20%EB%8B%A5%EC%B3%90,%20%EB%A7%90%ED%8F%AC%EC%9D%B4
+  use: false
+- text: 민달팽이나 처먹어 (원문 Eat slugs)
+  note: 20주년 개정판 재번역, 기존 번역은 더 센 표현
+  src: https://namu.wiki/w/%EC%9E%85%20%EB%8B%A5%EC%B3%90,%20%EB%A7%90%ED%8F%AC%EC%9D%B4
+  use: false
+- text: 다마루포이(黙るフォイ)
+  note: 일본에서 '다물다(黙る)'와 '말포이(マルフォイ)'를 합친 표현
+  src: https://namu.wiki/w/%EC%9E%85%20%EB%8B%A5%EC%B3%90,%20%EB%A7%90%ED%8F%AC%EC%9D%B4
+  use: false
+- text: 해리포터) 입닥쳐 말포이쿤이 첫인상을 조진 이유
+  note: 루리웹 유머 게시판 글 제목. 말포이를 아예 '입닥쳐 말포이'로 부름
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/77780745
+  text_en: Harry Potter) Why "입닥쳐 말포이 (Shut-up Malfoy)-kun" wrecked his first impression
+  note_en: Ruliweb humor board title; Malfoy called "Shut-up Malfoy"

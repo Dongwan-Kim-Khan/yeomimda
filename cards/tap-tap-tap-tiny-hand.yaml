@@ -1,0 +1,132 @@
+id: tap-tap-tap-tiny-hand
+name:
+  ko: 탭탭탭 마이 타이니 핸드
+  en: null
+aliases:
+- 탭탭탭 밈
+- 마이 타이니 핸드
+- My Tiny Hand
+- 탭탭탭
+- Mr Tiny Hand
+kind: format
+origin:
+  region: global
+  source: '해외 크리에이터 Mr Tiny Hand의 쇼츠(예: 2026-03-18), 작은 손 모형으로 화면·달력을 톡톡 치는 무언극'
+  note: 국내에는 직장인의 사정을 담은 버전이 많이 퍼졌다.
+  year: 2026
+  who: Mr Tiny Hand
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/154
+fetch:
+  query:
+  - 탭탭탭 마이 타이니 핸드
+  urls:
+  - url: https://www.youtube.com/watch?v=44RDXQg5C9E
+    start: '0:00.0'
+    end: '0:10.0'
+    note: Mr Tiny Hand(공식) — 본인 채널 쇼츠(2026-03-18, 10초) 전체가 밈. 사무실 채팅 화면을 작은 손 모형이 톡톡 치다가 달력의 'Pay Day'를 가리키고, 마지막에
+      Super Noodles 봉지(점심은 라면)가 나옴.
+  - url: https://www.youtube.com/watch?v=9eX8AuG257g
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=35cB4XMp7-E
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=Zpc4ckxZiQ0
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 손 모양 막대로 톡톡 치며 말없이 보여 주는 개그
+explain: 해외의 '타이니 핸드' 영상에서 시작된 형식이다. 작은 손가락 모형 막대로 화면이나 달력을 두드리면 다음 장면에서 초라한 현실이 드러난다. 말로 하기 애매한 직장이나 일상의 속사정을 무언극으로
+  털어놓을 때 쓴다.
+meaning_en: Short-form format tapping the screen and objects with a tiny hand-on-a-stick to mime relatable daily
+  moments.
+emotion:
+- 공감
+- 무언극
+use_when:
+- 월급날을 기다렸는데 통장이 금방 비었을 때
+- 곧 연락드리겠다 해 놓고 퇴근까지 잠잠할 때
+- 말없이 내 하루 일정을 화면으로 짚어 보여 줄 때
+- 점심 약속을 잡다가 잔고를 보고 라면을 꺼낼 때
+use_when_en:
+- When payday comes and the account empties right away
+- When 'we'll contact you soon' means silence all day
+- Tapping through your daily schedule without a word
+- Planning lunch out, checking your balance, grabbing ramen
+avoid:
+- 대사로 설명하기(무언극이 핵심)
+- '''탭'' 소리 없이 쓰기'
+- 공감 없는 일상에 쓰기
+avoid_en:
+- Explaining it with spoken lines (silent mime is the point)
+- Using it without the 'tap' sound
+- Using it on daily moments nobody relates to
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: '''탭'' 소리 한 번에 장면 하나씩 넘기며 기대, 현실, 반응의 세 컷으로 짜고 대사는 넣지 않는다.'
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-7
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - My Tiny Hand
+  - taptap.e
+  works: []
+  situations:
+  - 월급날
+  - 직장인
+  - 빈 지갑
+  - 무언극
+  - 공감
+  - 사무실
+  - 메신저
+  - 자조
+  see:
+  - 작은 손
+  - 손가락 모형
+  topic:
+  - 유튜버·스트리머
+  - 코미디
+  - 틱톡 챌린지
+  find:
+  - 작은 손 톡톡
+  - 손가락 막대
+  - 무언극 영상
+  - 화면 톡톡 치기
+  - 공감 일상 숏폼
+  - 손가락 모형 영상
+  - 작은 손 해외 쇼츠
+variants:
+- text: 나 아직 기다리고 있어 언제와;;
+  note: '''탭탭'' 계정 영상 문구, 안 오는 상대를 톡톡'
+  text_en: I'm still waiting, when are you coming;;
+  note_en: taptap.e video caption, tapping for someone who hasn't shown
+  src: https://blog.hsad.co.kr/3760
+  best: true
+- text: 'I would love lunch but no #tinyhand #mrtinyhand #payday'
+  note: My Tiny Hand 영상 제목, 월급 전 빈 지갑
+  text_en: 'I would love lunch but no #tinyhand #mrtinyhand #payday'
+  note_en: My Tiny Hand video title, broke before payday
+  src: https://blog.hsad.co.kr/3760

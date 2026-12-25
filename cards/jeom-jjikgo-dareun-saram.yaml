@@ -1,0 +1,115 @@
+id: jeom-jjikgo-dareun-saram
+name:
+  ko: 점 찍고 다른 사람
+  en: A mole turns you into a new person (Temptation of Wife)
+aliases:
+- 아내의 유혹 점
+- 민소희 점
+- 눈 밑에 점 찍고 복수
+kind: scene
+origin:
+  region: kr
+  source: 아내의 유혹 (SBS 드라마)
+  year: 2009
+  who: 구은재·민소희(장서희 분)
+  line: 눈 아래쪽 이쪽 부분에 점을 찍고 싶어요
+  look: 여자가 자기 왼쪽 눈 아래를 손가락으로 가리킨 뒤, 눈 밑에 작은 점이 찍힌 클로즈업으로 이어지는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EA%B5%AC%EC%9D%80%EC%9E%AC
+  src2: https://www.tenasia.co.kr/article/2026092777774
+fetch:
+  query:
+  - 아내의 유혹 45 47회 민소희 점 SBS Catch
+  urls:
+  - url: https://www.youtube.com/watch?v=PPQpLBjf6m0
+    start: '37:04.5'
+    end: '37:11.9'
+    note: SBS Catch — 구은재가 눈 아래를 가리키며 점을 찍고 싶다고 한 뒤 눈 밑 점이 클로즈업되는 장면
+  local: null
+meaning: 조금만 바꿨는데 아예 딴사람인 척하는 뻔한 위장·변신
+explain: SBS 드라마 〈아내의 유혹〉에서 구은재(장서희)가 눈 밑에 점을 찍고 '민소희'로 돌아와 복수한 설정에서 나온 밈이다. 극 중에선 치아 교정과 다른 점 제거 등 여러 변화가 있었지만
+  '점 하나 찍었다고 못 알아본다'는 과장된 농담으로 굳었다. 얕은 변신이나 리브랜딩을 놀릴 때 쓴다.
+meaning_en: A meme from Temptation of Wife where adding a single mole lets the heroine pass as a completely different
+  person, used to tease superficial makeovers, disguises, or rebrands.
+emotion:
+- 황당
+- 뻔뻔
+- 통쾌
+- 웃김
+use_when:
+- 친구가 앞머리만 조금 자르고 완전 새 사람이 됐다고 우길 때
+- 서비스나 가게가 이름·간판만 바꾸고 새로 연 척할 때
+- 동기가 안경만 벗고 오늘 분위기 다르지 않냐고 물을 때
+- 게임 캐릭터 스킨 하나 바꾸고 부캐인 척할 때
+use_when_en:
+- When a friend trims their bangs and claims to be a whole new person
+- When a shop or service just changes its name and acts brand new
+- When a coworker takes off their glasses and calls it a transformation
+- When a gamer swaps a skin and pretends to be someone else
+avoid:
+- 외모나 실제 피부의 점을 조롱하는 발언
+- 실제 신분 위조·사기를 가볍게 다루는 글
+avoid_en:
+- Mocking someone's real appearance or facial moles
+- Making light of real identity fraud or scams
+swap:
+  keep:
+  - 눈 밑에 점 하나만 찍는 단순한 변신 설정
+  change:
+  - 점 찍고 바뀐 척하는 대상
+edit:
+  layout: hero
+  sec: 7.5
+  audio: original
+  note: 7.4초, 원음 그대로. 눈 밑에 점을 찍어 넣는 간단한 효과와 붙이면 웃음 포인트가 산다.
+  example:
+    situation: 친구가 닉네임만 바꾸고 흑화한 척할 때
+    text: 점 찍고 다른 사람
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2009
+risk:
+  level: high
+  note: SBS 드라마 장면이라 저작권은 방송사에 있고 배우 초상권도 주의해야 해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 장서희
+  works:
+  - 아내의 유혹
+  situations:
+  - 변신
+  - 위장
+  - 리브랜딩
+  - 복수
+  see:
+  - 눈 밑 점
+  - 여자
+  - 얼굴 클로즈업
+  - 병원
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 아내의 유혹
+  find:
+  - 눈 밑에 점 찍고 복수 드라마
+  - 점 하나 찍고 딴사람
+  - 장서희 민소희 점
+  - 아내의 유혹 눈물점
+  - 얕은 변신 비꼬는 짤
+variants:
+- text: 왔다 장보리 연민정, 눈 밑에 점 찍고 '민소희'로 등장
+  note: MBC 드라마 '왔다! 장보리'가 아내의 유혹을 패러디한 장면 기사 제목
+  src: https://www.kyeongin.com/article/906625
+  text_en: Yeon Min-jeong from Jang Bo-ri appears as 'Min So-hee' with a mole under her eye
+  note_en: Gyeongin Ilbo headline on MBC drama Jang Bo-ri parodying Temptation of Wife

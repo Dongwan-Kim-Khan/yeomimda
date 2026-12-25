@@ -1,0 +1,113 @@
+id: high-ground
+name:
+  ko: I have the high ground
+  en: I Have the High Ground
+aliases:
+- 내가 고지를 선점했다
+- 하이 그라운드
+- It's over Anakin
+kind: scene
+origin:
+  region: global
+  source: '스타워즈: 시스의 복수 (영화)'
+  year: 2005
+  who: 오비완 케노비(이완 맥그리거 분)
+  line: It's over, Anakin! I have the high ground!
+  look: 화산 행성의 높은 언덕 위에 오른 오비완이 아래의 아나킨을 내려다보며 외치는 장면
+  verified: checked
+  src: https://namu.wiki/w/I%20Have%20The%20High%20Ground
+  src2: https://knowyourmeme.com/memes/i-have-the-high-ground
+fetch:
+  query:
+  - I have the high ground Revenge of the Sith
+  - 오비완 내가 고지를 선점했다
+  urls:
+  - url: https://www.youtube.com/watch?v=U8wLBOlCKPU
+    start: '0:00.0'
+    end: '0:03.5'
+    note: 화산 행성 높은 곳에서 오비완이 'It's over, Anakin! I have the high ground!'라고 외치는 장면
+  local: null
+meaning: 조금 더 유리한 자리나 명분을 잡았다며 승리를 선언하는 말
+explain: '2005년 영화 〈스타워즈: 시스의 복수〉 후반 결투에서 높은 언덕에 오른 오비완(이완 맥그리거)이 아나킨에게 외치는 대사다. 아나킨은 자기 힘을 얕본다고 받아치고 뛰어들었다가 패배한다.
+  2013년 4chan, 이후 레딧에서 유행했다. 별것 아닌 우위를 잡았을 때 쓴다.'
+meaning_en: Obi-Wan Kenobi's climactic line to Anakin Skywalker in Revenge of the Sith (2005), joked about online
+  whenever someone claims a decisive advantage from minor height or leverage.
+emotion:
+- 자신감
+- 과장
+- 웃김
+use_when:
+- 계단 한 칸 위나 의자에 올라가서 친구와 장난싸움할 때
+- 총 게임에서 지붕이나 언덕 자리를 먼저 차지했을 때
+- 친구와 말다툼하다 결정적인 캡처 증거를 찾았을 때
+- 동생보다 리모컨이나 간식을 먼저 손에 쥐었을 때
+use_when_en:
+- When play-fighting with a friend while standing one step higher
+- When securing a rooftop or hill spot in a shooter game
+- When pulling out the winning screenshot during a friendly debate
+- When grabbing the remote or last snack before your sibling does
+avoid:
+- 진짜 폭력이나 위험한 높은 곳 장난 영상
+- 상업 광고에 영화 원본 장면을 허가 없이 쓰기
+avoid_en:
+- Clips of real violence or dangerous stunts at heights
+- Using the movie footage in commercial ads without licensing
+swap:
+  keep:
+  - 위아래 높이 차이를 강조한 구도
+  - 비장하게 승리를 선언하는 말투
+  change:
+  - 부르는 이름(아나킨 자리)
+  - 차지한 사소한 고지
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 아래에서 올려다보는 각도와 위에서 내려다보는 각도를 교차해 짧은 대결처럼 짠다.
+  example:
+    situation: 보드게임에서 마지막 칸 바로 앞을 먼저 밟았을 때
+    text: 끝났다! 내가 고지를 선점했다!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 배급사와 제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이완 맥그리거
+  - 헤이든 크리스텐슨
+  - 오비완 케노비
+  - 아나킨 스카이워커
+  works:
+  - '스타워즈: 시스의 복수'
+  situations:
+  - 우위
+  - 대결
+  - 승리 선언
+  - 게임
+  see:
+  - 화산
+  - 언덕
+  - 광선검
+  - 위아래 구도
+  topic:
+  - 영화
+  - 영어권 밈
+  - 말투·대사
+  - 비교·대결
+  from:
+  - 스타워즈
+  find:
+  - 오비완 높은 곳 대사
+  - 스타워즈 고지 선점 밈
+  - 끝났다 아나킨 명대사
+  - 언덕 위 광선검 승부 짤

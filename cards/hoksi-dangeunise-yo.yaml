@@ -1,0 +1,124 @@
+id: hoksi-dangeunise-yo
+name:
+  ko: 혹시… 당근이세요?
+  en: Are you from Danggeun? (marketplace meet-up greeting)
+aliases:
+- 당근이세요
+- 당근입니다
+- 혹시 당근이세요
+kind: line
+origin:
+  region: kr
+  source: 중고거래 앱 당근마켓 직거래 인사말(2020년 말 유행)
+  year: 2020
+  who: 당근마켓 이용자
+  line: 혹시… 당근이세요?
+  look: 거래 장소에서 낯선 사람을 조심스럽게 확인하는 말.
+  verified: web
+  src: https://www.memenews.kr/memes/43
+  src2: https://magazine.cheil.com/49154
+fetch:
+  query:
+  - 혹시 당근이세요
+  - 당근이세요 밈
+  urls: []
+  local: null
+meaning: 중고거래 상대를 조심스럽게 확인하는 첫 인사
+explain: 당근마켓에서 얼굴 모르는 거래 상대를 만나면 건네던 말이 2020년 무렵 유행어가 됐다. 상대는 '네, 당근입니다'로 받는다. 지금은 낯선 사람의 정체를 장난스럽게 떠볼 때도 쓴다.
+meaning_en: '''Are you from Danggeun?'' — the opener for meeting a secondhand-app buyer; also used jokingly to check
+  a stranger''s identity.'
+emotion:
+- 어색함
+- 설렘
+- 친근함
+use_when:
+- 지하철역 출구에서 쇼핑백 든 사람에게 조심스레 다가갈 때
+- 소개팅 장소에서 상대 같은 사람에게 말을 걸어야 할 때
+- 새 알바 첫날 문 앞에서 서성이는 사람을 마주쳤을 때
+- 조별 과제 첫 모임에서 카페에 혼자 앉은 사람을 찾을 때
+use_when_en:
+- When you edge toward someone holding a shopping bag at a station
+- When you have to approach someone who might be your blind date
+- When a stranger is hovering at the door on your first shift
+- When you look for your unknown teammate at a café
+avoid:
+- 개인 거래 상대의 얼굴·채팅 캡처 노출
+- 안전 문제가 있는 약속 장소 홍보
+avoid_en:
+- Showing a private seller's or buyer's face or chat screenshots
+- Promoting meeting places that have safety problems
+swap:
+  keep:
+  - '''혹시…'' 머뭇거림 + ''당근이세요?'''
+  change:
+  - 상대 정체(그 외의 것)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 두리번거리는 컷 뒤에 '혹시…'를 먼저 띄우고 한 박 쉰 다음 '당근이세요?'를 이어 붙인다.
+  example:
+    situation: 중고 교재 거래하러 나간 자리
+    text: 혹시… 당근이세요?
+    situation_en: Meeting someone to trade a used textbook
+    text_en: Are you… from Danggeun?
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 당근마켓 로고와 굿즈 디자인은 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 당근마켓
+  situations:
+  - 중고거래
+  - 직거래
+  - 약속
+  - 어색한 첫 만남
+  - 장터
+  see:
+  - 당근
+  - 토끼
+  - 장바구니
+  topic:
+  - 쇼핑
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 당근마켓
+  - 당근
+  find:
+  - 중고거래 인사
+  - 직거래 만났을 때
+  - 낯선 사람 확인
+  - 약속 장소에서 상대 찾기
+  - 당근 거래 첫마디
+  - 당근이세요
+  - 주황색 장바구니
+variants:
+- text: 혹시 아니면 어떡하나, "당근이세요?"
+  note: 중고거래 만남 상황 영상 제목
+  src: https://www.youtube.com/watch?v=UVmqu5mlyUc
+  best: true
+  text_en: What if I'm wrong... "당근이세요? (Are you from Danggeun?)"
+  note_en: Video title about a secondhand-trade meetup
+- text: 네, 당근입니다
+  note: 이어지는 대답
+  src: https://www.memenews.kr/memes/43
+  use: false
+- text: 떨리는 이 마음 그댄 알까, "당근이세요?"
+  note: 중고거래 만남 상황 영상 제목
+  src: https://www.youtube.com/watch?v=0YGtj-YvqeI
+  text_en: Do you know my fluttering heart? "당근이세요? (Are you from Danggeun?)"
+  note_en: Video title about a secondhand-deal meetup

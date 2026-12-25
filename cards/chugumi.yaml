@@ -1,0 +1,116 @@
+id: chugumi
+name:
+  ko: 추구미
+  en: Chugumi (the aesthetic I'm aiming for)
+aliases:
+- 추구하는 미
+- 추구미 룩
+- 추구미 챌린지
+- ○○ 추구미
+- 6인 6추구미
+kind: line
+origin:
+  region: kr
+  source: X(트위터) 아이돌·연예인 사진 밈 → 언론 '신조어 사전'(서울경제 2024-01-21)
+  year: 2024
+  who: 인터넷 이용자들(작성자 특정 불가)
+  line: 완전 내 추구미
+  look: 사진·영상에 '○○ 추구미' 자막을 달아 되고 싶은 이상적 이미지를 보여 주는 형식. 2026년엔 서로 다른 취향의 소지품·음료·짐을 차례로 보여 주는 '추구미 챌린지'로도 변주.
+  verified: web
+  src: https://onmeme.com/chugumi
+  src2: https://www.sedaily.com/NewsView/2D466REONF
+fetch:
+  query:
+  - 추구미 뜻
+  - 내 추구미
+  urls: []
+  local: null
+meaning: 내가 닮고 싶고 되고 싶은 이상적인 모습이나 분위기
+explain: '''추구하다''에 아름다울 ''미(美)''를 붙인 말이다. X에서 연예인 사진에 ''○○ 추구미''를 달던 데서 퍼져 외모, 옷, 말투, 취향까지 내가 지향하는 모습을 가리킨다. ''완전
+  내 거다'' 싶은 분위기를 발견했거나 현실의 나와 비교할 때 쓴다.'
+meaning_en: The ideal look or vibe you want to have or grow into.
+emotion:
+- 동경
+- 취향
+- 자기표현
+use_when:
+- 카페에서 노트북을 펴고 일하는 사람을 보고 저렇게 살고 싶을 때
+- 차분한 선배의 말투를 따라 하다가 3분 만에 원래대로 돌아올 때
+- 친구 자취방 인테리어를 보고 내 방에도 똑같이 하고 싶을 때
+- 갓생 브이로그를 저장해 놓고 침대에 누워 다시 볼 때
+use_when_en:
+- When someone working on a laptop at a cafe looks like the life you want
+- When you copy a calm senior's way of talking and drop it in three minutes
+- When a friend's studio decor is exactly what you want at home
+- When you save a productive-day vlog and rewatch it in bed
+avoid:
+- 특정인을 꼬집는 용도
+avoid_en:
+- Using it to take a dig at a specific person
+swap:
+  keep:
+  - '''(누구의/무엇의) 추구미'' 구조'
+  change:
+  - 앞 대상(사람·스타일)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 닮고 싶은 모습 사진 한 컷에 '추구미'를 띄우고, 바로 다음 컷에 현실의 내 모습을 붙인다.
+  example:
+    situation: 취준생
+    text: 내 추구미는 인턴 합격, 현실은 재수강
+    situation_en: Job seeker
+    text_en: 'My 추구미 (ideal vibe): internship; reality: retaking'
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 연예인 사진을 곁들이면 초상권 문제가 생겨요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - X(트위터)
+  - Instagram
+  situations:
+  - 취향
+  - 이상형
+  - 스타일
+  - 동경
+  - 현실 대비
+  topic:
+  - 패션·외모
+  - 인터넷 문화
+  - 줄임말·신조어
+  from:
+  - 인스타그램
+  find:
+  - 되고 싶은 모습
+  - 이상형 스타일
+  - 내가 추구하는 이미지
+  - 닮고 싶은 분위기
+  - 소지품 보여주기
+  - 취향 소개 챌린지
+  - 추구하는 아름다움
+  - 이상적인 나
+variants:
+- text: 외모와 추구미가 다르다
+  note: 조선비즈 기사 제목(2026-07-18)
+  src: https://onmeme.com/chugumi
+  best: true
+  text_en: My looks and my 추구미 (the aesthetic I'm going for) don't match
+  note_en: Chosun Biz headline usage (per Onmeme, 2026-07-18)
+- text: ○○○ 추구미 / 손민수와 대비
+  note: 초기 형태
+  src: https://onmeme.com/chugumi
+  use: false

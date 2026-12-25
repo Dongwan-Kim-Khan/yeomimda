@@ -1,0 +1,150 @@
+id: urin-andoel-geoya-ama
+name:
+  ko: 우린 안될 거야 아마
+  en: null
+aliases:
+- 안될 거야 아마
+- 우린 안될 꺼야 아마
+- 나루토를 보고 말하는 오덕후
+kind: image
+origin:
+  region: kr
+  source: 음악 다큐 '반드시 크게 들을 것' — 타바코 쥬스 권기욱 인터뷰(4컷 만화 짤방으로 유행) (영상 2009-05-05 업로드)
+  year: 2009
+  who: 권기욱(타바코 쥬스)
+  line: 우리는 열심히 안 하잖아. 우린 안될꺼야. 아마.
+  look: 4컷 만화 형식 짤방('나루토를 보고 말하는 오덕후')
+  verified: checked
+  src: https://namu.wiki/w/%EC%9A%B0%EB%A6%B0%20%EC%95%88%EB%90%A0%20%EA%B1%B0%EC%95%BC%20%EC%95%84%EB%A7%88
+fetch:
+  query:
+  - 우린 안될 거야 아마 나루토 타바코쥬스
+  - 반드시 크게 들을 것 권기욱 인터뷰
+  urls:
+  - url: https://www.youtube.com/watch?v=1gZu0cXJ-IY
+    start: '0:00.0'
+    end: '0:12.5'
+    note: 음악 다큐 '반드시 크게 들을 것'의 타바코 쥬스 권기욱 인터뷰 장면. 12.5초 클립 전체가 밈 장면이고 한글 자막이 들어 있음.
+  local: null
+template:
+  url: https://i3.ruliweb.com/ori/25/08/10/19892b8237157f4ff.png
+  page: https://bbs.ruliweb.com/community/board/300143/read/71851977
+  file: cache/_templates/urin-andoel-geoya-ama.png
+  size:
+  - 550
+  - 1473
+  blank: false
+  animated: false
+  boxes: []
+  caption: top
+  note: 타바코 쥬스 권기욱 인터뷰 원본 4컷 짤(다큐 자막 4줄 박혀 있음, 무자막 원본 없음)
+meaning: 열심히 안 하니 안 될 거라며 체념하는 말
+explain: 인디 음악 다큐 《반드시 크게 들을 것》에서 타바코쥬스 보컬 권기욱이 만화 《나루토》를 보고 열심히 해야 한다고 느꼈지만 우리는 안 한다고 말한 데서 나왔다. 4컷 짤로 퍼졌으며, 뻔한
+  실패를 자조할 때 쓴다.
+meaning_en: A resigned 'we're probably not going to make it' since we don't try hard.
+emotion:
+- 체념
+- 자조
+use_when:
+- 조별 과제 첫 모임에서 아무도 자료를 안 읽어 왔을 때
+- 토익 책 첫 장만 까맣고 시험이 다음 주일 때
+- 새벽 러닝 약속을 한 둘 다 점심에 일어났을 때
+- 게임 팀원 전원이 튜토리얼을 건너뛰었을 때
+use_when_en:
+- When nobody read the material for the first group meeting
+- When only page one of your test prep book is marked and the exam is next week
+- When both of you wake at noon after planning a dawn run
+- When your whole game team skipped the tutorial
+avoid:
+- 진짜 우울·포기 상황에 쓰기
+- 인터뷰 원본 영상·4컷 짤을 출처 확인 없이 쓰기
+- 체념 톤을 밝게 바꾸기
+avoid_en:
+- Using it for real depression or giving up
+- Using the interview clip or 4-panel image without checking the source
+- Turning the resigned tone cheerful
+swap:
+  keep:
+  - '''우린 안될 거야. 아마.'' 체념 톤'
+  change:
+  - 앞 문장
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초, 원음. 공부 안 한 컷 뒤에 체념하는 톤이 닿게 시작점을 맞춘다.
+  example:
+    situation: 시험 이틀 전 노는 우리
+    text: 우리는 열심히 안 하잖아. 우린 안될 거야. 아마.
+    situation_en: Us goofing off two days before the exam
+    text_en: We don't work hard, do we. We won't make it. Probably.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 인터뷰 원본 영상과 4컷 짤은 출처를 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 권기욱(타바코 쥬스 보컬)
+  - 백승화(다큐 감독·타바코 쥬스 드러머)
+  - 록 리(나루토 캐릭터, 인터뷰에서 언급)
+  works:
+  - 반드시 크게 들을 것(2010 음악 다큐)
+  - 나루토
+  - 갤럭시 익스프레스·타바코 쥬스
+  situations:
+  - 패배주의
+  - 무기력
+  - 노력 안 함
+  - 포기
+  - 자조
+  - 시험
+  - 취업
+  - 열심히 안 하는 나
+  see:
+  - 만화
+  - 오타쿠
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 나루토
+  find:
+  - 열심히 안 하면 안 돼
+  - 나루토 보는 사람
+  - 4컷 만화 인터뷰
+  - 안 될 거라는 말
+  - 오덕 인터뷰
+  - 체념 섞인 말
+  - 옛날 짤방
+  - 노력 부족 한탄
+variants:
+- text: 우린 못 찾을 거야. 아마.
+  note: 군 정훈 만화 <아름다운 승리>에서 유해 발굴 장면 패러디
+  src: https://namu.wiki/w/%EC%9A%B0%EB%A6%B0%20%EC%95%88%EB%90%A0%20%EA%B1%B0%EC%95%BC%20%EC%95%84%EB%A7%88
+  best: true
+  text_en: We probably won't find them.
+  note_en: Parody in an army comic's remains-recovery scene
+- text: 우린 안될 거야 아마 (굽시니스트 2차대전 만화, 슈페어 대사 패러디)
+  note: 굽시니스트의 본격 제2차 세계대전 만화에서 알베르트 슈페어 입으로 같은 틀 사용
+  src: https://namu.wiki/w/%EC%9A%B0%EB%A6%B0%20%EC%95%88%EB%90%A0%20%EA%B1%B0%EC%95%BC%20%EC%95%84%EB%A7%88
+  use: false
+- text: 아마우린 안될 거야
+  note: 유벤투스 팬들이 '아마우리'를 까는 표현으로 뒤집어 씀
+  src: https://namu.wiki/w/%EC%9A%B0%EB%A6%B0%20%EC%95%88%EB%90%A0%20%EA%B1%B0%EC%95%BC%20%EC%95%84%EB%A7%88
+  text_en: 아마우린 안될 거야 (Amauri won't make it)
+  note_en: Juventus fans flipped it to bash 'Amauri'
+- text: 안될 거야 아마 (팀 포트리스 2 무기 체험 종료 창 선택지)
+  note: 구매 안 한다는 선택지 이름
+  src: https://namu.wiki/w/%EC%9A%B0%EB%A6%B0%20%EC%95%88%EB%90%A0%20%EA%B1%B0%EC%95%BC%20%EC%95%84%EB%A7%88
+  use: false

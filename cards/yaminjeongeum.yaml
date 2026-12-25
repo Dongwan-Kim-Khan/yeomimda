@@ -1,0 +1,98 @@
+id: yaminjeongeum
+name:
+  ko: 야민정음
+  en: Yaminjeongeum
+aliases:
+- 野民正音
+kind: format
+origin:
+  region: kr
+  source: 디시인사이드 국내야구 갤러리
+  year: null
+  who: 온라인 커뮤니티 이용자
+  line: null
+  look: 비슷하게 생긴 한글 글자로 바꿔 적어 '멍멍이'를 '댕댕이', '명곡'을 '띵곡'처럼 표기하는 글자 놀이
+  verified: web
+  src: https://namu.wiki/w/%EC%95%BC%EB%AF%BC%EC%A0%95%EC%9D%8C
+  src2: https://www.incheonilbo.com/news/articleView.html?idxno=1164118
+fetch:
+  query:
+  - 야민정음 뜻
+  - 댕댕이 띵곡 유래
+  urls: []
+  local: null
+meaning: 모양이 닮은 한글 음절로 바꿔 적는 인터넷 문체
+explain: 디시인사이드 국내야구 갤러리(야갤)와 훈민정음을 합쳐 붙인 말이다. '멍멍이→댕댕이', '귀여워→커여워', '명곡→띵곡'처럼 닮은 글자로 바꾸어 쓰는 방식으로 퍼졌다. 커뮤니티나 일상
+  SNS에서 낱말을 귀엽거나 재미있게 변형할 때 쓴다.
+meaning_en: An internet writing style named after DC Inside's Domestic Baseball Gallery and Hunminjeongeum, replacing
+  Hangul syllables with visually similar ones like daengdaengi for meongmeongi.
+emotion:
+- 웃김
+- 귀여움
+- 말장난
+use_when:
+- 강아지 사진을 올리며 '댕댕이'라고 귀엽게 부를 때
+- 좋은 노래나 작품을 추천하며 '띵곡', '띵작'으로 쓸 때
+- 친한 친구에게 '커여워'처럼 장난스럽게 반응할 때
+- 가벼운 커뮤니티 글이나 짤 제목에 말맛을 더할 때
+use_when_en:
+- When posting a dog photo using 'daengdaengi' instead of 'meongmeongi'
+- When recommending a great song or movie as 'ttinggok' or 'ttingjak'
+- When playfully calling something cute using 'keoyeowo'
+- When adding humor to casual post or meme captions
+avoid:
+- 공식 문서·공공기관 행사명 등 공적인 자리
+- 출신 커뮤니티의 정치인·지역 비하식 변형 표현
+avoid_en:
+- Formal documents or official public-institution events
+- Derogatory political or regional variants from the originating forum
+swap:
+  keep:
+  - 시각적으로 닮은 한글 음절로 치환하기
+  change:
+  - 바꿔 적을 일상 단어
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 원래 단어와 바꾼 글자를 대비해 보여 주면 뜻을 모르는 사람도 바로 이해한다.
+  example:
+    situation: 오랜만에 본 친구네 강아지 사진을 올릴 때
+    text: 오늘 만난 댕댕이 진짜 커여움, 이 사진 완전 띵작
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: '''댕댕이'' 같은 말은 널리 쓰이지만, 누군가를 비하하려고 만든 변형은 쓰지 마세요.'
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 글자 놀이
+  - 귀여운 말투
+  - 추천
+  - 댓글
+  see:
+  - 바꿔 쓴 한글
+  - 댕댕이
+  - 띵곡
+  topic:
+  - 인터넷 문화
+  - 줄임말·신조어
+  from:
+  - 디시인사이드
+  find:
+  - 멍멍이 댕댕이 바꾸는 법
+  - 귀여워 커여워 글자
+  - 명곡 띵곡 뜻
+  - 닮은 글자 한글 놀이

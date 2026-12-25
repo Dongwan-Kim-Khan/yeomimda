@@ -1,0 +1,141 @@
+id: shooting-stars-bag-raiders
+name:
+  ko: 슈팅스타 (무파사 세계로 가)
+  en: Shooting Stars (Bag Raiders)
+aliases:
+- 세계로 가
+- Shooting Stars
+- 슈팅스타 밈
+- Bag Raiders Shooting Stars
+- 어라운드 더 월드
+- 라운더월
+- 무파사 어라운드 더 월드
+- Mufasa Spreading Good Vibes
+kind: format
+origin:
+  region: global
+  source: Bag Raiders 곡 + 인물이 구르거나 점프하는 장면을 우주·바다 배경에 합성하는 밈
+  year: 2009
+  who: Bag Raiders
+  line: null
+  look: 인물이 점프·다이브하는 순간을 잘라 광활한 배경(우주·바다)에 얹음
+  verified: web
+  src: https://namu.wiki/w/Shooting%20Stars
+  doubt: 같이 언급되는 '세계로 가'(무파사, 2024)의 음악이 이 곡과 같은지는 확인하지 못함
+fetch:
+  query:
+  - Shooting Stars Bag Raiders 밈
+  - 무파사 세계로 가 쇼츠
+  urls:
+  - url: https://www.youtube.com/watch?v=feA64wXhbjo
+    start: '2:18.0'
+    end: '2:33.0'
+    note: Modular YouTube (Bag Raiders)(공식) — Bag Raiders 'Shooting Stars (Official Video)'(232초, 2009-07-22). 호주
+      듀오의 2009-08-07 싱글로, 2016년 중반 밈이 된 뒤 인물이 점프·넘어지는 순간을 우주·바다 같은 곳에 떠돌게 합성하는 영상에 쓰임. 밈이 쓰는 정확한 순간은 확인하지 못함.
+  local: null
+meaning: 몸이 우주를 떠다니는 합성에 까는 노래
+explain: 호주 듀오 Bag Raiders의 2009년 곡으로, 2017년 밈이 됐다. 구르거나 넘어지는 사람을 잘라 우주나 바다에 띄운다. 국내에선 '세계로 가 무파사' 영상으로도 알려졌고, 붕
+  뜨는 순간에 쓴다.
+meaning_en: A song laid over people floating through space after a fall or jump
+emotion:
+- 허탈
+- 웃음
+- 우주
+use_when:
+- 빙판길에서 두 발이 동시에 허공에 떴을 때
+- 의자를 뒤로 젖히다 그대로 넘어갈 때
+- 워터슬라이드에서 튜브만 두고 날아갔을 때
+- 월급 알림을 보고 정신이 저 멀리 날아갈 때
+use_when_en:
+- When both feet leave the ice at once
+- When you tip your chair back too far
+- When you fly off the water slide without your tube
+- When the payday alert sends your mind into orbit
+avoid:
+- 진짜 사고·부상·추락 영상에 쓰기(웃음거리가 됨)
+- 하이라이트 타이밍과 곡 박을 안 맞추기
+- 음원을 길게 깔기
+avoid_en:
+- Real accident, injury or fall videos (it turns them into a joke)
+- Not matching the highlight moment to the song's beat
+- Playing the track for long
+swap:
+  keep:
+  - 하이라이트 타이밍에 맞춰 날아가는 구도
+  change:
+  - 배경 합성 대상
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: full 4초. 점프·넘어지는 순간을 잘라 우주·바다 배경에 얹고, 곡의 상승 박에 컷을 맞춘다. 소리는 앱 '오디오 사용'을 쓰거나 배경 합성만 하고 소리는 따로 정한다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 노래에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Bag Raiders
+  - 하람베(추모 영상 계기)
+  - 무파사
+  works:
+  - NBA2K16 사운드트랙
+  - 닥터 스트레인지·앤트맨 합성
+  - 케이티 페리 Swish Swish 뮤비(밈 삽입)
+  - YouTube Rewind
+  situations:
+  - 넘어짐
+  - 점프
+  - 우주
+  - 광활한 공간
+  - 우울할 때
+  - 허공에 떠다님
+  - 추락
+  see:
+  - 우주
+  - 바다
+  - 사람
+  topic:
+  - 노래
+  - 인터넷 문화
+  - 영어권 밈
+  from:
+  - 무파사
+  find:
+  - 우주 배경 점프
+  - 떨어지는 사람
+  - 우울할 때 보는 영상
+  - 점프 장면 합성
+  - 다이빙 합성
+  - 몸 날리는 장면
+  - 우주 바다 배경
+variants:
+- text: 닥터 스트레인지 버전 / 앤트맨 버전
+  note: 편집 없이 어울리는 영화 장면
+  src: https://namu.wiki/w/Shooting%20Stars
+  use: false
+- text: 릭롤링 버전 / Sandstorm 버전 / 하프라이프 3 버전 / 팰퍼틴 버전 / 시그마 버전 / Noob 버전
+  note: 여러 버전 이름 목록
+  src: https://namu.wiki/w/Shooting%20Stars
+  use: false
+- text: 세계로 가 (Mufasa Spreading Good Vibes)
+  note: '2024-04경부터 한국에서 ''우울할 때 보는 영상'' 자막 쇼츠로 인기, ''around the world'' 대사 때문에 ''세계로 가!''·''어라운드 더 월드''·''라운더월''로
+    부름(추임새: 자카피야 무츠, 댄스: 무파사)'
+  src: https://namu.wiki/w/Shooting%20Stars
+  use: false
+- text: 우울할때 보는 영상ㅋ세계로 가 방글ㅋㅋ (완도군) / KTX-청룡 세계로 가!! (코레일TV)
+  note: 주요 커버 제목
+  src: https://namu.wiki/w/Shooting%20Stars
+  text_en: Video for when you're down lol 'go to the world' smile lol (Wando County) / KTX-Cheongryong, go to the
+    world!! (Korail TV)
+  note_en: Titles of major covers

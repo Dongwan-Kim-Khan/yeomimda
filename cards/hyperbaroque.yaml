@@ -1,0 +1,100 @@
+id: hyperbaroque
+name:
+  ko: 하이퍼바로크
+  en: Hyperbaroque (maximalist AI poster)
+aliases:
+- Hyperbaroque
+- AI 과잉 장식 포스터
+- 20년 만에 바뀐 요즘 포스터
+kind: format
+origin:
+  region: global
+  source: AI 특유의 과한 포스터를 비튼 이미지 양식 (2026)
+  year: 2026
+  who: null
+  line: null
+  look: 금테와 네온, 리본, 큼직한 글자가 빈자리 없이 들어차 어디부터 봐야 할지 모르겠는 포스터
+  verified: web
+  src: https://www.creativebloq.com/news/what-is-hyperbaroque-the-ai-slop-trend-that-might-actually-be-art
+  src2: https://www.ladn.eu/mondes-creatifs/lhyperbaroque-ou-quand-le-mauvais-gout-de-lia-devient-un-style-revendique/
+fetch:
+  query:
+  - 하이퍼바로크 포스터
+  - hyperbaroque AI poster
+  urls: []
+  local: null
+meaning: AI 티 나는 과한 장식을 일부러 더 얹은 포스터 짤
+explain: 동네 전단지나 행사 포스터에 AI 그림이 흔해지자, 그 정신없는 느낌을 끝까지 밀어붙여 놀리는 양식이다. 2026년 11월 X에서 크게 퍼졌고, 영화 포스터나 앨범 표지를 이렇게 바꾼
+  짤이 많다. 별것 아닌 일을 쓸데없이 거창하게 알리거나 AI 티 나는 디자인을 놀릴 때 쓴다.
+meaning_en: A poster parody that piles gold trim, neon and giant lettering onto AI-generated art until there is
+  no empty space left.
+emotion:
+- 황당
+- 웃김
+- 과장
+use_when:
+- 동아리 모임 공지를 블록버스터 영화처럼 거창하게 만들 때
+- 가게 전단지에 글자와 효과가 끝없이 들어간 걸 봤을 때
+- 발표 자료 한 장에 온갖 정보를 다 욱여넣은 걸 놀릴 때
+- 평범한 점심 메뉴를 쓸데없이 웅장하게 소개할 때
+use_when_en:
+- When announcing a small club meetup as if it were a blockbuster
+- When a shop flyer packs endless text and glowing effects onto one page
+- When teasing a slide stuffed with far too much information
+- When introducing an ordinary lunch in an absurdly epic way
+avoid:
+- 특정 디자이너의 실제 작업물을 조롱하는 용도
+- 저작권 있는 남의 포스터 이미지를 무단으로 덮어쓰기
+avoid_en:
+- Ridiculing a specific designer's real commissioned work
+- Reusing copyrighted posters without permission
+swap:
+  keep:
+  - 빈자리 없이 채운 장식과 번쩍이는 금색·네온
+  change:
+  - 포스터로 만들 대상과 문구
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 내용은 사소할수록, 장식은 과할수록 웃긴다. 포스터를 화면 가득 띄우고 웅장한 음악을 붙인다.
+  example:
+    situation: 다음 주 조별 과제 모임을 알리는 포스터를 만들 때
+    text: 세기의 대결! 조별 과제 1차 회의, 이번 주 목요일 전격 개봉
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-11
+risk:
+  level: low
+  note: 양식 자체는 괜찮지만, 남의 포스터나 앨범 표지를 바탕으로 만들 때는 저작권을 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 과장
+  - 공지
+  - 디자인
+  - AI 그림
+  see:
+  - 여백 없는 화려한 포스터
+  - 금색 장식과 네온
+  topic:
+  - 영어권 밈
+  - AI·기술
+  - 인터넷 문화
+  from:
+  - Hyperbaroque
+  find:
+  - AI 티 나는 정신없는 포스터
+  - 빈자리 없이 꽉 찬 금색 포스터 짤
+  - AI가 만든 전단지 놀리는 밈
+  - 20년 만에 바뀐 포스터

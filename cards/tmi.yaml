@@ -1,0 +1,102 @@
+id: tmi
+name:
+  ko: TMI
+  en: TMI (Too Much Information)
+aliases:
+- 티엠아이
+- Too Much Information
+kind: line
+origin:
+  region: global
+  source: 영어권 인터넷 축약어 · 2017년 한국 SNS 유입
+  year: 2017
+  who: ''
+  line: TMI
+  look: ''
+  verified: web
+  src: https://namu.wiki/w/TMI
+  src2: http://www.topstarnews.net/news/articleView.html?idxno=588860
+fetch:
+  query:
+  - TMI 뜻
+  - TMI 유래
+  urls: []
+  local: null
+meaning: 굳이 알 필요 없는 사소한 정보나 지나치게 많은 이야기
+explain: '''Too Much Information''의 줄임말이다. 영어권에서는 듣기 부담스러운 사생활을 끊을 때 쓰지만, 한국에서는 2017년 하반기 트위터 등에서 퍼지며 뜻이 달라졌다. 소소한
+  일상 뒷이야기나 쓸데없는 참고 정보를 덧붙일 때 쓴다.'
+meaning_en: Short for 'Too Much Information.' In Korean slang, it is used lightly for trivia, side notes, or trivial
+  personal updates rather than only oversharing you wish you hadn't heard.
+emotion:
+- 머쓱함
+- 수다
+- 가벼움
+use_when:
+- 자기소개 끝에 아무도 안 물어본 점심 메뉴 얘기를 붙일 때
+- 친구가 화장실이나 배탈 얘기를 너무 자세히 풀어놓을 때
+- 발표 자료에 본론과 무관한 제작 뒷얘기를 짧게 끼워 넣을 때
+- 아이돌 팬콘텐츠에서 멤버들의 소소한 습관을 묶어 올릴 때
+use_when_en:
+- When tacking your lunch menu onto the end of a self-introduction
+- When a friend goes into way too much detail about stomach troubles
+- When slipping a tiny behind-the-scenes note into a slide deck
+- When compiling minor habits of an idol for fan content
+avoid:
+- 영어권 사람에게 '내 사소한 이야기'라는 뜻으로 먼저 던지기
+- 상사나 어른의 말을 'TMI'라고 끊어 버리기
+avoid_en:
+- Using it with English speakers as a friendly label for cute fun facts
+- Saying 'TMI' to shut down a boss or elder mid-sentence
+swap:
+  keep:
+  - 알파벳 세 글자 TMI
+  - 사족이나 소소한 뒷얘기를 짚는 맥락
+  change:
+  - 앞이나 뒤에 붙이는 쓸데없는 정보 내용
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 본론 옆 작은 말풍선이나 괄호 자막으로 1~2초 띄워 사소한 뒷얘기를 분리해 준다.
+  example:
+    situation: 과제 파일 올리면서 늦잠 잔 이유까지 길게 적을 때
+    text: TMI지만 어제 밤샘하다 라면 두 봉지 먹었어요
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 흔히 쓰는 영어 줄임말이라 저작권 걱정은 없지만, 영어권에서는 불쾌감을 주는 말로 들릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 수다
+  - 사족
+  - 자기소개
+  - 일상 공유
+  see:
+  - 말풍선
+  - 자막
+  topic:
+  - 영어권 밈
+  - 줄임말·신조어
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 트위터
+  find:
+  - 굳이 알 필요 없는 정보 줄임말
+  - Too Much Information 한국 뜻
+  - 안물안궁 영어 버전
+  - 쓸데없는 정보 신조어

@@ -1,0 +1,140 @@
+id: nugubodabbareuge
+name:
+  ko: 누구보다 빠르게 난 남들과는 다르게
+  en: null
+aliases:
+- Speed Star
+- 아웃사이더 가사
+- 속도광
+- Motivation 가사
+- 빠른 랩 구절
+kind: sound
+origin:
+  region: kr
+  source: 아웃사이더 Speed Star 싱글 수록곡 Motivation 가사(시그니처 구절)
+  year: null
+  who: 아웃사이더
+  line: 누구보다 빠르게 난 남들과는 다르게
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EB%88%84%EA%B5%AC%EB%B3%B4%EB%8B%A4%20%EB%B9%A0%EB%A5%B4%EA%B2%8C%20%EB%82%9C%20%EB%82%A8%EB%93%A4%EA%B3%BC%EB%8A%94%20%EB%8B%A4%EB%A5%B4%EA%B2%8C
+fetch:
+  query:
+  - 아웃사이더 Motivation 누구보다 빠르게
+  urls:
+  - url: https://www.youtube.com/watch?v=0weEIgyCJgY
+    start: '0:09.5'
+    end: '0:13.0'
+    note: '나무위키(수정 2026-08-13): 아웃사이더 Speed Star 싱글 수록곡 Motivation 가사 일부, 시그니처 가사(2006년 데뷔 후 여러 곡·라이브에 반복, 쇼미더머니2
+      매드클라운 합동무대에서 점점 빠르게 랩).'
+  - url: https://www.youtube.com/watch?v=IlGqIab-tRA
+    start: null
+    end: null
+    note: SBS Entertainment(공식) — 스타킹 461회 아웃사이더 속사포 랩(1:58), 제목 기준
+  local: null
+meaning: 빠르게 말하는 랩으로 유명한 구절
+explain: 래퍼 아웃사이더의 곡 〈Motivation〉에 나오는 대표 가사로, 빠른 랩으로 유명한 구절. 할 일을 속사포로 해치우는 장면이나 자기소개를 쏟아낼 때 붙인다.
+meaning_en: '''Faster than anyone, different from the rest'' — a rap line famous for its rapid delivery.'
+emotion:
+- 빠름
+- 당당
+use_when:
+- 빠른 컷 몽타주
+- 자기소개 컷
+- 할 일을 빠르게 연달아 해치우는 모습을 몽타주로 보여줄 때
+- 자기소개를 당당하게 속사포로 쏟아낼 때
+- 개강 첫날 강의실로 누구보다 빨리 뛰어갈 때
+use_when_en:
+- Fast-cut montages
+- Self-intro shots
+- When you show someone knocking out tasks in a fast montage
+- When you rattle off a confident self-intro at full speed
+- When you sprint to the classroom faster than anyone on the first day
+avoid:
+- 가사를 길게 자막으로 옮겨 적기(가사 저작권)
+- 음악 저작권을 확인하지 않고 공모전·광고에 쓰기
+- 속도를 늦춰 틀기
+avoid_en:
+- Copying long stretches of lyrics into captions (lyric copyright)
+- Contest entries or paid ads (it's a music track)
+- Playing it slowed down
+swap:
+  keep:
+  - 랩 속도
+  change:
+  - 자막
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 빠른 컷 몽타주 첫 박에 곡 시작점을 맞춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 노래에 저작권이 있어요. 가사를 길게 옮겨 쓰지 마세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 아웃사이더
+  - MC 스나이퍼
+  - 매드클라운
+  - 문스윙스
+  - 김근육
+  works:
+  - Speed Star 싱글 수록곡 Motivation
+  - 쇼미더머니 2 아웃사이더·매드클라운 합동 무대
+  - Run&Run(MC 스나이퍼 곡)
+  - DS커넥션 Listen Up
+  - 쿠키런 보더맛 쿠키
+  - 김근육 시리즈 빡틀그라운드 6화
+  - 두찜 배달 숟가락
+  situations:
+  - 빠름
+  - 속도
+  - 랩
+  - 남과 다르게
+  - 재빠른 행동
+  - 이동속도
+  - 배달
+  see:
+  - 가수
+  - 마이크
+  topic:
+  - 노래
+  - 말투·대사
+  - 예능
+  from:
+  - 쇼미더머니
+  find:
+  - 빠른 랩
+  - 속사포 랩
+  - 빨리 말하기
+  - 랩 가사
+  - 남들과 다르게
+  - 속도 자랑
+  - 래퍼 대표곡
+  - 빠르게 말하는 노래
+variants:
+- text: 남들과는 다르게 누구보다 빠르게 냠냠 두찜
+  note: 두찜 배달 일회용 숟가락에 인쇄된 문구
+  src: https://namu.wiki/w/%EB%88%84%EA%B5%AC%EB%B3%B4%EB%8B%A4%20%EB%B9%A0%EB%A5%B4%EA%B2%8C%20%EB%82%9C%20%EB%82%A8%EB%93%A4%EA%B3%BC%EB%8A%94%20%EB%8B%A4%EB%A5%B4%EA%B2%8C
+  best: true
+  text_en: Different from the rest, faster than anyone, yum yum Dujjim
+  note_en: Printed on Dujjim's disposable delivery spoons
+- text: 빅맥송
+  note: 이 구절을 빅맥송으로 패러디한 곡(제목만 적음)
+  src: https://namu.wiki/w/%EB%88%84%EA%B5%AC%EB%B3%B4%EB%8B%A4%20%EB%B9%A0%EB%A5%B4%EA%B2%8C%20%EB%82%9C%20%EB%82%A8%EB%93%A4%EA%B3%BC%EB%8A%94%20%EB%8B%A4%EB%A5%B4%EA%B2%8C
+  use: false
+- text: 두찜 배달 일회용 숟가락 인쇄 변형
+  note: 두찜 배달 시 구절을 변형한 문구가 인쇄된 숟가락이 옴
+  src: https://namu.wiki/w/%EB%88%84%EA%B5%AC%EB%B3%B4%EB%8B%A4%20%EB%B9%A0%EB%A5%B4%EA%B2%8C%20%EB%82%9C%20%EB%82%A8%EB%93%A4%EA%B3%BC%EB%8A%94%20%EB%8B%A4%EB%A5%B4%EA%B2%8C
+  use: false

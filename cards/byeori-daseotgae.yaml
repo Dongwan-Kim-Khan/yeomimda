@@ -1,0 +1,112 @@
+id: byeori-daseotgae
+name:
+  ko: 별이 다섯 개!
+  en: Five stars! (Jangsoo Stone Bed)
+aliases:
+- 장수돌침대 별이 다섯 개
+- 별이 다섯 개
+kind: scene
+origin:
+  region: kr
+  source: 장수돌침대 TV 광고
+  year: 2004
+  who: 장수돌침대 회장
+  line: 별이 다섯 개!
+  look: 이마에 분홍색 별 다섯 개 그래픽을 띄운 중년 남성이 정장을 입고 손바닥을 활짝 펴 보이며 외치는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%EC%9E%A5%EC%88%98%EB%8F%8C%EC%B9%A8%EB%8C%80
+  src2: https://www.kfenews.co.kr/news/articleView.html?idxno=650553
+fetch:
+  query:
+  - 장수돌침대 별이 다섯 개 광고
+  urls:
+  - url: https://www.youtube.com/watch?v=z4SbQHlEAqE
+    start: '0:12.7'
+    end: '0:15.1'
+    note: 장수돌침대 — 이마에 별 다섯 개를 띄우고 손바닥을 펴며 '별이 다섯 개'를 외치는 장면
+  local: null
+meaning: 어떤 대상에 만점이나 확실한 정품 인증을 유쾌하게 외치는 표현
+explain: 2004년 장수돌침대 TV 광고에서 유사 브랜드가 난립하자 창업주가 직접 출연해 이마에 별 다섯 개를 붙이고 '별이 다섯 개!'를 외친 장면이다. 단순하고 중독성 강한 구호로 오래 기억됐다.
+  최고 평점을 주거나 진짜인지 따질 때 장난스럽게 쓴다.
+meaning_en: A famous 2004 stone-bed commercial catchphrase where the company founder shows five fingers and five
+  forehead stars, used to humorously give a 5-star rating.
+emotion:
+- 자신감
+- 유쾌
+- 과장
+use_when:
+- 친구 요리가 생각보다 맛있어서 만점을 주고 싶을 때
+- 배달앱·숙소 리뷰에서 5점 만점을 표현할 때
+- 알바나 시험에서 역대급 컨디션으로 잘 해냈을 때
+- 짝퉁 대신 정품이나 원조를 강조할 때
+use_when_en:
+- When a friend's cooking turns out unexpectedly great and deserves full marks
+- When joking about giving a 5-star review for food delivery or a hotel
+- When acing an exam or a work shift in peak form
+- When emphasizing something is the genuine original rather than a knockoff
+avoid:
+- 별점 테러나 허위 리뷰를 유도하는 영상
+- 상표권 분쟁과 무관한 광고에서 장수돌침대 원본 클립 무단 사용
+avoid_en:
+- Videos encouraging fake reviews or review-bombing
+- Unauthorized use of the brand's original clip in unrelated ads
+swap:
+  keep:
+  - 손가락 다섯 개 펴는 동작
+  - 이마 위 별 다섯 개 구도
+  change:
+  - 칭찬하거나 평가하는 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 2.4초 원음을 쓰고, 마지막 순간에 별 다섯 개 이모지나 효과음을 얹으면 경쾌하다.
+  example:
+    situation: 자취생이 처음으로 김치찌개 간을 딱 맞췄을 때
+    text: 별이 다섯 개!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2004
+risk:
+  level: high
+  note: 기업 TV 광고 영상과 일반 기업인 얼굴이라 상업적 사용은 피해야 해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people: []
+  works:
+  - 장수돌침대
+  situations:
+  - 만점
+  - 극찬
+  - 리뷰
+  - 원조 인증
+  see:
+  - 이마 별 다섯 개
+  - 정장 남성
+  - 손바닥 펴기
+  topic:
+  - 광고
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 장수돌침대
+  find:
+  - 이마에 별 다섯개 붙인 아저씨
+  - 돌침대 광고 아저씨
+  - 별 다섯개 짤
+  - 장수돌침대 CF
+variants:
+- text: 충북은 별이 일곱 개
+  note: 충청타임즈 칼럼에 소개된 지역 홍보 패러디 문구
+  src: http://www.cctimes.kr/news/articleView.html?idxno=873484
+  text_en: Chungbuk has seven stars
+  note_en: A regional slogan parody cited in a Chungcheong Times column

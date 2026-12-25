@@ -1,0 +1,111 @@
+id: kirby-falling
+name:
+  ko: 떨어지는 커비
+  en: Kirby Falls
+aliases:
+- Kirby Falls
+- Kirby Falling
+- 추락하는 커비
+- 커비 떨어지는 짤
+kind: scene
+origin:
+  region: global
+  source: 별의 커비 (애니메이션) 1화
+  year: 2001
+  who: 커비
+  line: null
+  look: 분홍색 커비가 팔다리를 허우적대며 어두운 절벽 아래로 끝없이 떨어지는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%BB%A4%EB%B9%84
+  src2: https://knowyourmeme.com/memes/kirby-falls
+fetch:
+  query:
+  - Kirby falls meme
+  - 별의 커비 떨어지는 장면
+  urls:
+  - url: https://www.youtube.com/watch?v=aWfOalyu-RQ
+    start: '0:08.2'
+    end: '0:12.3'
+    note: 애니메이션 〈별의 커비〉 1화에서 디디디 대왕의 해머를 맞은 커비가 어두운 구멍 아래로 떨어지는 장면
+  local: null
+meaning: 어둠 속으로 추락하는 커비에 각종 비명을 합성하는 영상
+explain: 2001년 방영된 애니메이션 〈별의 커비〉 1화에서 디디디 대왕의 해머를 맞고 절벽 아래 구멍으로 떨어지는 장면이다. 2019년 4월 유튜브에서 이 장면에 과장된 비명을 입힌 편집본이
+  퍼지며 온갖 비명 샘플 합성 짤로 굳었다. 끝없이 추락하거나 멘탈이 나락 갈 때 쓴다.
+meaning_en: A clip from episode 1 of the 2001 Kirby anime of Kirby falling into a dark pit, remixed online with
+  countless scream audio edits.
+emotion:
+- 절망
+- 추락
+- 당황
+- 웃김
+use_when:
+- 중간고사 점수 보고 멘탈이 바닥으로 떨어질 때
+- 게임에서 실수로 낭떠러지에 빠져 허무하게 죽을 때
+- 알바 첫날부터 실수해서 머릿속이 하얘질 때
+- 올라가던 게임 랭크가 연패로 끝없이 곤두박질칠 때
+use_when_en:
+- When your mood plummets after seeing your midterm score
+- When you accidentally fall off a ledge and lose a run in a game
+- When your mind goes blank after messing up on day one of a part-time job
+- When a losing streak sends your game rank into free fall
+avoid:
+- 실제 추락·투신 등 심각한 사고를 떠올리게 하는 영상
+- 애니메이션 장면을 허락 없이 상업 광고에 쓰기
+avoid_en:
+- Content touching on real falls, self-harm, or accidents
+- Using the anime clip in commercial ads without permission
+swap:
+  keep:
+  - 어두운 구멍으로 떨어지는 커비 화면
+  change:
+  - 입히는 비명·효과음
+  - 화면에 얹는 상황 자막
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 원본 소리 대신 상황에 맞는 비명이나 긴 효과음을 얹어 2~4초쯤 쓴다.
+  example:
+    situation: 기말고사 범위 공지가 평소 두 배로 떴을 때
+    text: (어둠으로 떨어지는 커비)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2019-04
+risk:
+  level: high
+  note: 애니메이션 화면과 캐릭터는 저작권자에게 권리가 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 커비
+  - 디디디 대왕
+  works:
+  - 별의 커비
+  situations:
+  - 멘붕
+  - 나락
+  - 추락
+  - 게임 낙사
+  see:
+  - 분홍색 캐릭터
+  - 어두운 절벽
+  - 허우적대는 모습
+  topic:
+  - 애니·만화
+  - 게임
+  - 영어권 밈
+  - 표정 짤
+  from:
+  - 별의 커비
+  find:
+  - 핑크색 공 떨어지는 짤
+  - 절벽으로 추락하는 캐릭터
+  - 비명 합성 추락 애니
+  - 커비 나락

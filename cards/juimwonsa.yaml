@@ -1,0 +1,113 @@
+id: juimwonsa
+name:
+  ko: 자네가 주임원사인가?
+  en: Are you the Command Sergeant Major?
+aliases:
+- 자네가 주임원사인가
+- 소위 주임원사 밈
+kind: line
+origin:
+  source: 대한민국 군대 구전 클리셰·인터넷 썰
+  year: null
+  who: 초임 소위 (가상 인물)
+  line: 자네가 주임원사인가?
+  look: 갓 임관한 어린 소위가 아버지뻘 최고참 주임원사에게 계급만 믿고 패기(?) 부리며 하대하는 상상을 그린 텍스트/댓글 밈.
+  verified: web
+  src: https://namu.wiki/w/%EC%9E%90%EB%84%A4%EA%B0%80%20%EC%A3%BC%EC%9E%84%EC%9B%90%EC%82%AC%EC%9D%B8%EA%B0%80
+  src2: http://www.todayhumor.co.kr/board/view.php?table=humordata&no=1629390
+fetch:
+  query:
+  - 자네가 주임원사인가
+  - 주임원사 밈
+  urls: []
+  local: null
+meaning: 신참이 겁 없이 고참을 아랫사람 대하는 걸 놀리는 말
+explain: 갓 온 소위가 아버지뻘 주임원사에게 계급만 믿고 반말했다가 혼쭐났다는 군대 도시전설에서 나왔다. 경력과 연륜을 몰라보고 직함만 믿는 신참의 무리수를 놀릴 때 쓴다.
+meaning_en: '"Are you the Sergeant Major?" — mocking a newbie who ignores veterans'' experience and trusts only
+  titles or theory.'
+emotion:
+- 황당
+- 아찔
+- 웃김
+- 풍자
+use_when:
+- 새로 온 알바가 10년 차 점장에게 포스기를 가르치려 할 때
+- 갓 가입한 회원이 모임장에게 회칙을 설명할 때
+- 초보 운전자가 택시 기사 아저씨에게 지름길을 훈수 둘 때
+- 게임 시작 이틀 차가 만렙 유저에게 공략을 알려 줄 때
+use_when_en:
+- When a new part-timer tries teaching the ten-year manager the register
+- When a brand-new member explains the rules to the founder
+- When a new driver lectures a taxi driver on shortcuts
+- When a two-day player coaches a max-level veteran
+avoid:
+- 실제 군 간부·직장인 모욕
+avoid_en:
+- Insulting real military officers or office workers
+swap:
+  keep:
+  - '"자네가 ~인가?" 하대 어투'
+  change:
+  - '"주임원사" 자리(현장 실세·고인물)'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 신참이 당당하게 말하는 컷 뒤에 주변이 얼어붙는 정적을 두고, 고참 얼굴에 '자네가 ○○인가?'를 말풍선으로 단다.
+  example:
+    situation: 첫날 온 조원이 과탑 팀장한테 역할 지시할 때
+    text: 자네가 조장인가?
+    situation_en: Day-one teammate bossing the top-student leader around
+    text_en: Are you the team leader?
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 하극상
+  - 신입
+  - 짬
+  - 실세
+  - 풍자
+  see:
+  - 군인
+  - 소위
+  - 주임원사
+  topic:
+  - 군대
+  - 말투·대사
+  - 회사
+  find:
+  - 어린 소위가 하대
+  - 짬 무시하는 신입
+  - 계급만 믿는 사람
+  - 연륜 무시
+  - 신입의 무리수
+  - 최고참에게 반말
+  - 군대 썰
+variants:
+- text: 자네가 소대장인가?
+  note: 고참 병사가 신임 소위를 무시하는 역전 변형 표현
+  src: https://namu.wiki/w/%EC%9E%90%EB%84%A4%EA%B0%80%20%EC%A3%BC%EC%9E%84%EC%9B%90%EC%82%AC%EC%9D%B8%EA%B0%80
+  best: true
+  text_en: Are you the platoon leader?
+  note_en: 'Namuwiki reverse case: a senior soldier ignoring a new officer'
+- text: 자네가 대대장인가?
+  note: 대대 주임원사가 대대장을 하대하는 역전 변형 표현
+  src: https://namu.wiki/w/%EC%9E%90%EB%84%A4%EA%B0%80%20%EC%A3%BC%EC%9E%84%EC%9B%90%EC%82%AC%EC%9D%B8%EA%B0%80
+  text_en: Are you the battalion commander?
+  note_en: 'Namuwiki ''reverse case'': sergeant major talking down'

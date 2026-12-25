@@ -1,0 +1,106 @@
+id: jeonseorui-legend
+name:
+  ko: 전설의 레전드
+  en: Legend of Legends
+aliases:
+- 전설은 아니고 레전드급
+- 레전설
+kind: line
+origin:
+  region: kr
+  source: 온라인 겹말 말장난 유행어 (2012년 언론 소개)
+  year: null
+  who: null
+  line: 전설의 레전드
+  look: 같은 뜻의 우리말과 영어를 겹쳐 과장하는 자막·문구
+  verified: web
+  src: https://namu.wiki/w/%EC%A0%84%EC%84%A4%EC%9D%80%20%EC%95%84%EB%8B%88%EA%B3%A0%20%EB%A0%88%EC%A0%84%EB%93%9C%EA%B8%89
+  src2: https://zzalog.com/dict/%EB%A0%88%EC%A0%84%EB%93%9C
+fetch:
+  query:
+  - 전설의 레전드
+  - 전설은 아니고 레전드급
+  urls: []
+  local: null
+meaning: '''전설''과 ''레전드''를 겹쳐 역대급임을 과장하는 말'
+explain: 같은 뜻의 우리말 '전설'과 영어 단어 '레전드(Legend)'를 겹쳐 쓴 대표적인 인터넷 겹말 농담이다. '전설은 아니고 레전드급', '레전설' 같은 변형과 함께 쓰이며 2012년 언론에도
+  소개됐다. 진짜 대단하거나 황당한 장면을 과장해 부를 때 쓴다.
+meaning_en: A classic Korean redundant slang phrase stacking '전설' and 'legend' together to playfully exaggerate
+  something epic.
+emotion:
+- 감탄
+- 과장
+- 옛날 맛
+use_when:
+- 축제 무대에서 친구가 역대급 실수를 하거나 찢어 놓았을 때
+- MT에서 평생 안주거리 될 만한 흑역사가 터졌을 때
+- 맛집에 갔는데 인생 첫 손맛급 메뉴가 나왔을 때
+- 일부러 옛날 인터넷 감성으로 과장된 자막을 넣고 싶을 때
+use_when_en:
+- When a friend either crushes or completely botches a festival stage
+- When an unforgettable embarrassing moment happens on a group trip
+- When you taste the best dish you have had in years at a restaurant
+- When you intentionally add throwback internet exaggeration to a caption
+avoid:
+- 공식 보고서·논문처럼 정확한 문장이 필요한 글
+- 요즘 유행어인 것처럼 심각하게 쓰기(옛날 맛이 핵심)
+avoid_en:
+- Formal reports or papers where redundant phrasing looks careless
+- Playing it straight as a brand-new trend instead of a classic joke
+swap:
+  keep:
+  - 한국어·영어 동의어 겹말 리듬
+  change:
+  - 앞뒤에 붙는 칭찬·놀림 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 옛날 예능 자막 스타일로 크게 띄우고 짧은 팡파르 효과음을 붙이면 복고 맛이 산다.
+  example:
+    situation: 친구가 시험 전날 벼락치기로 A+을 받아 왔을 때
+    text: 이건 전설의 레전드다
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 누구나 아는 옛날 유행어라 말만 쓰면 저작권 걱정 없이 편하게 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 역대급
+  - 감탄
+  - 겹말 개그
+  - 과장
+  see:
+  - 자막
+  - 말장난
+  - 옛날 감성
+  topic:
+  - 말투·대사
+  - 코미디
+  from:
+  - 한국 인터넷 커뮤니티
+  find:
+  - 역전앞 개그
+  - 레전드 겹말
+  - 레전설 뜻
+  - 옛날 인터넷 유행어
+  - 전설은 아니고
+variants:
+- text: 이순신 장군은 명장이야. 전설은 아니고 레전드급이지.
+  note: 대표 용례
+  src: https://namu.wiki/w/%EC%A0%84%EC%84%A4%EC%9D%80%20%EC%95%84%EB%8B%88%EA%B3%A0%20%EB%A0%88%EC%A0%84%EB%93%9C%EA%B8%89
+  text_en: Admiral Yi is a great commander. Not a myth, more of a legend.
+  note_en: Classic usage example

@@ -1,0 +1,130 @@
+id: sseuregi-gateun-gomin
+name:
+  ko: 쓰레기 같은 고민 했구나
+  en: What trash worries
+aliases:
+- 쓰레기 같은 고민
+- 쓰레기 같은 고민 했구나 짤
+kind: image
+origin:
+  region: kr
+  source: 무한도전 (MBC) 무한뉴스 (459회)
+  year: null
+  who: 김혜자 (영상 자막)
+  line: 아... 쓰레기 같은 고민 했구나
+  look: 김혜자 짤방이 무한뉴스에서 사용됨
+  verified: checked
+  src: https://namu.wiki/w/%EC%93%B0%EB%A0%88%EA%B8%B0%20%EA%B0%99%EC%9D%80%20%EA%B3%A0%EB%AF%BC%20%ED%96%88%EA%B5%AC%EB%82%98
+fetch:
+  query:
+  - 무한도전 쓰레기 같은 고민 했구나 김혜자
+  urls:
+  - url: https://www.youtube.com/watch?v=v1vE_tvE6Zo
+    start: '5:18.5'
+    end: '5:26.0'
+    note: 오분순삭(공식) — 무한도전 레전드 짤 모음 공식 클립 중 무한뉴스 김혜자 발언 인용 장면. 자막으로 '쓰레기 같은 고민 했구나'가 나옴.
+  local: null
+template:
+  url: https://image.fmkorea.com/files/attach/new4/20250127/7966475581_486616_e03289448127425822d6b8000fa1cecc.jpg
+  page: https://www.fmkorea.com/7966475581
+  file: cache/_templates/sseuregi-gateun-gomin.jpg
+  size:
+  - 1053
+  - 1080
+  blank: false
+  animated: false
+  boxes: []
+  caption: top
+  note: 무한도전 459회 무한뉴스 김혜자 고화질 캡처('쓰레기 같은 고민 했구나' 방송 자막 포함, 무자막 원본 없음)
+meaning: 더 큰 일 앞에 내 고민이 작아 보임
+explain: 〈무한도전〉 무한뉴스 459회에서 김혜자 짤방과 함께 쓰인 '아... 쓰레기 같은 고민 했구나' 자막. 더 큰 일을 접하고 내 고민이 작아 보일 때 쓴다.
+meaning_en: '''What trashy worries I had'' — your worries look small in front of something bigger.'
+emotion:
+- 깨달음
+- 자조
+use_when:
+- 사소한 고민이 쏟아진 뒤
+- 뉴스에서 큰 재난 소식을 보고 내 고민이 작아 보일 때
+- 한 시간 동안 어떤 옷을 입을지 고민하다 시간을 확인할 때
+- 친구의 힘든 사연을 듣고 내 시험 걱정이 부끄러워질 때
+use_when_en:
+- After pouring out small worries
+- When big news makes your own worries seem tiny
+- When you spend an hour choosing an outfit then check the clock
+- When a friend's hardship makes your exam stress feel small
+avoid:
+- 진짜 힘든 사람의 고민을 쓰레기라고 깎아내리는 쪽으로 쓰기
+- 김혜자 사진·영상을 크게 쓰기(출연자 권리)
+- 더 큰 일 없이 사소한 고민만 쓰기
+avoid_en:
+- Using it to dismiss a truly struggling person's worries as trash
+- Using Kim Hye-ja's photo or video large (performer's rights)
+- Showing only the small worry, with no bigger thing next to it
+swap:
+  keep:
+  - 자막
+  change:
+  - 고민 내용
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2초. 더 큰 일을 겪은 뒤 사소한 고민이 쏟아지는 컷 직후 박에 자막을 얹는다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 배우 김혜자가 나온 영상과 사진이 원본이에요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 김혜자
+  works:
+  - 무한도전 무한뉴스 459회
+  - 무한도전 토토즐 2탄 기획(토토드, 미방영)
+  situations:
+  - 자책
+  - 별것 아닌 고민
+  - 후회
+  - 시험
+  - 연애 고민
+  - 사소한 걱정
+  - 깨달음
+  - 큰 일 앞
+  see:
+  - 할머니
+  - 여자
+  topic:
+  - 예능
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 더 큰 일 앞에서
+  - 내 고민이 작아 보임
+  - 별것 아닌 걱정
+  - 김혜자 짤
+  - 고민 하찮아짐
+  - 어이없는 고민
+  - 큰일 앞의 고민
+variants:
+- text: 참으로 쓰레기 같은 고민을 했구나
+  note: 인벤 로스트아크 게시판 글 제목, 지나고 보니 별것 아닌 고민이었다는 뜻
+  src: https://www.inven.co.kr/board/lostark/5349/83786
+  best: true
+  text_en: What truly trashy worries I had
+  note_en: Inven Lost Ark board title; worries looked small in hindsight
+- text: 가면 뭐가 있는지 아세요? 서울에서 했던 이런 고민들이 아.. 쓰레기 같은 고민 했구나
+  note: 아프리카 봉사 경험담에서 나온 김혜자 멘트의 앞뒤 문맥
+  src: https://namu.wiki/w/%EC%93%B0%EB%A0%88%EA%B8%B0%20%EA%B0%99%EC%9D%80%20%EA%B3%A0%EB%AF%BC%20%ED%96%88%EA%B5%AC%EB%82%98
+  use: false

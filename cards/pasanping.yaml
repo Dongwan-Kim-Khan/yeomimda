@@ -1,0 +1,124 @@
+id: pasanping
+name:
+  ko: 파산핑
+  en: Pasanping (broke from Tiniping toys)
+aliases:
+- ~핑 접미사
+- 파산+티니핑
+- 파산핑 시리즈
+kind: line
+origin:
+  region: kr
+  source: 애니메이션 '캐치! 티니핑' 팬 부모들의 말(2021 생성, 2022~23 확산)
+  year: 2022
+  who: 부모·SNS 이용자
+  line: 파산핑 시리즈 또 나왔어… 지갑 얇아질 준비 해야겠다
+  look: 문구. 티니핑 장난감 이미지는 쓰지 말고 낱말·자막만.
+  verified: web
+  src: https://www.memenews.kr/memes/61
+  src2: https://sinjo.genericit.co.kr/w/3e8e8711/
+fetch:
+  query:
+  - 파산핑 뜻
+  urls: []
+  local: null
+meaning: 티니핑 사 주다 지갑이 비는 처지
+explain: 애니메이션 '캐치! 티니핑'의 '핑'에 '파산'을 붙인 말이다. 캐릭터가 많아 아이 장난감 값이 끝없이 든다는 부모들의 푸념에서 나왔다. 돈이 바닥난 처지를 귀엽게 자조할 때 쓴다.
+meaning_en: '''Bankrupt'' plus Teenieping''s ''ping'': broke from buying toys, or just broke'
+emotion:
+- 자조
+- 웃픔
+- 귀여움
+use_when:
+- 조카가 장난감 가게 앞에서 움직이지 않을 때
+- 월급날 다음 날 잔액이 네 자리일 때
+- 최애 굿즈 새 시리즈가 열 종류로 나왔을 때
+- 개강 첫 주에 전공책을 다 사고 났을 때
+use_when_en:
+- When your nephew won't budge from the toy store
+- When your balance is down to four digits the day after payday
+- When your favorite's new merch comes in ten versions
+- When you've just bought every textbook in week one
+avoid:
+- 실제 파산·빚 문제를 겪는 사람을 놀리는 쓰임
+avoid_en:
+- Using it to tease people with real bankruptcy or debt problems
+swap:
+  keep:
+  - '''파산핑'' 낱말'
+  - 상태 뒤에 '~핑'을 붙이는 구조
+  change:
+  - 앞에 붙는 상태 낱말(알바핑·시험핑 식)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 장바구니나 영수증 컷을 빠르게 보여 준 뒤 빈 지갑 컷에 '파산핑' 자막을 동글한 글씨로 띄운다.
+  example:
+    situation: 월말 통장 보고
+    text: 파산핑
+    situation_en: Seeing my bank balance at month-end
+    text_en: 파산핑 (broke-ping)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 캐치! 티니핑 캐릭터 이미지는 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 캐치! 티니핑
+  situations:
+  - 돈 없음
+  - 통장
+  - 지출
+  - 자조
+  - 월말
+  see:
+  - 장난감
+  topic:
+  - 육아
+  - 줄임말·신조어
+  - 쇼핑
+  from:
+  - 캐치 티니핑
+  - 티니핑
+  find:
+  - 지갑 거덜
+  - 아이 장난감값
+  - 부모 지출
+  - 돈 없는 엄마 아빠
+  - 장난감 사다 파산
+  - 티니핑 장난감
+  - 육아 지출
+  - 시리즈 신제품
+variants:
+- text: 파산핑 졸업하더니 이제는...먼작귀냐 ㅠ
+  note: 유튜브 쇼츠 제목, 티니핑 다음엔 다른 캐릭터 굿즈에 돈 쓰게 됐다는 부모 하소연
+  src: https://www.youtube.com/shorts/ygUIDAszIY4
+  best: true
+  text_en: Just graduated from 파산핑 (going broke on Teenieping), and now... it's Chiikawa? ㅠ
+  note_en: Shorts title; a parent now spending on another character's goods
+- text: 갑자기 통장을 보니 알바해야 할 듯. 완전 파산핑이야.
+  note: 오늘의 신조어 예문
+  src: https://sinjo.genericit.co.kr/w/3e8e8711/
+  use: false
+- text: 등골 브레이커 파산핑 최신 근황
+  note: 유튜브 쇼츠 제목, 새 티니핑 장난감 소식
+  src: https://www.youtube.com/shorts/-A3zL8OZej4
+  text_en: Latest on 파산핑 ('bankrupt-ping'), the parents' wallet breaker
+  note_en: 'YouTube Shorts title: news of new Teenieping toys'
+- text: 파산핑 시즌4 신상!! 새콤달콤 티니핑 몽땅!!언박싱💖
+  note: 유튜브 언박싱 영상 제목, 티니핑 장난감을 파산핑이라 부름
+  src: https://www.youtube.com/watch?v=gjZFoxfvWgo
+  text_en: 파산핑 (bankrupt-ping) season 4 new arrivals!! Sweet-and-sour Teenieping, the whole lot!! Unboxing 💖
+  note_en: YouTube unboxing title; Teenieping toys called 파산핑

@@ -1,0 +1,112 @@
+id: real-kk
+name:
+  ko: ㄹㅇㅋㅋ
+  en: RLKK (For Real lol)
+aliases:
+- fdzz
+- ㄹㅇㅋㅋ만 치세요
+- 레알ㅋㅋ
+- 리얼ㅋㅋ
+kind: line
+origin:
+  region: kr
+  source: 다음팟·카카오TV 팟수 채팅 문화
+  year: null
+  who: null
+  line: ㄹㅇㅋㅋ
+  look: 채팅창이나 댓글에 네 글자 초성만 달랑 적힌 짧은 반응 문구
+  verified: web
+  src: https://namu.wiki/w/%E3%84%B9%E3%85%87%E3%85%8B%E3%85%8B
+  src2: https://www.siminilbo.co.kr/news/newsview.php?ncode=1160287438797301
+fetch:
+  query:
+  - ㄹㅇㅋㅋ 뜻
+  - ㄹㅇㅋㅋ 유래
+  urls: []
+  local: null
+meaning: '''진짜 그렇네''라며 공감하거나 반대로 영혼 없이 비꼬며 넘기는 네 글자'
+explain: '''리얼(Real)''의 초성 ''ㄹㅇ''과 웃음소리 ''ㅋㅋ''를 붙인 말이다. 다음팟·카카오TV 시청자들 사이에서 억지 논리에 반박하지 않고 대충 맞춰 주며 비꼬는 채팅으로 퍼졌다.
+  친구 말에 진짜 공감할 때도 쓰지만, 말 섞기 귀찮거나 황당한 주장을 웃어넘길 때도 쓴다.'
+meaning_en: A four-consonant Korean slang reply meaning 'fr lol,' used either for genuine agreement or as a dry,
+  dismissive brush-off.
+emotion:
+- 공감
+- 비꼼
+- 귀찮음
+- 웃김
+use_when:
+- 단톡방에서 친구가 너무 공감되는 팩트를 짧게 던졌을 때
+- 늦잠 자 놓고 알람이 안 울렸다고 우기는 말에 영혼 없이 맞장구칠 때
+- 다이어트는 내일부터라는 친구의 세 번째 선언에 답장할 때
+- 구구절절 반박하기 귀찮은 인터넷 댓글을 한 줄로 끝낼 때
+use_when_en:
+- When a friend drops a brutally relatable one-liner in the group chat
+- When replying dryly to someone blaming their alarm for oversleeping again
+- When a friend swears for the third time that the diet starts tomorrow
+- When shutting down an argument online without typing a paragraph
+avoid:
+- 업무 보고·교수님 메일 등 공식적인 대화창
+- 진지한 사과나 해명이 필요한 갈등 상황에서 조롱으로 쓰기
+avoid_en:
+- Work chats, formal emails, or messages to professors
+- Mocking someone who needs a serious apology or explanation
+swap:
+  keep:
+  - 네 글자 초성 'ㄹㅇㅋㅋ'
+  - 짧고 건조한 리듬
+  change:
+  - 뒤의 'ㅋ' 개수(감정 강도 조절)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 황당한 발언이 끝난 직후 화면 구석에 작은 채팅창 그래픽처럼 'ㄹㅇㅋㅋ'를 두세 줄 연속으로 띄운다.
+  example:
+    situation: 시험 전날인데 '이번엔 정말 벼락치기 안 한다'는 친구에게 답할 때
+    text: ㄹㅇㅋㅋ
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 일상 초성 줄임말이라 자유롭게 써도 되지만 상대를 무시하는 느낌으로 들릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 카카오TV
+  situations:
+  - 짧은 공감
+  - 영혼 없는 리액션
+  - 비꼼
+  - 말 아끼기
+  see:
+  - 채팅창 도배
+  - 네 글자 초성
+  - 무표정 짤
+  topic:
+  - 말투·대사
+  - 유튜버·스트리머
+  - 줄임말·신조어
+  from:
+  - 다음팟
+  - 카카오TV
+  find:
+  - fdzz 영타 뜻
+  - 레알 크크 초성
+  - 영혼 없는 맞장구 댓글
+  - ㄹㅇㅋㅋ만 치세요
+variants:
+- text: ㄹㅇㅋㅋ만 치세요
+  note: 대표적인 확인사살형 파생 문구
+  src: https://namu.wiki/w/%E3%84%B9%E3%85%87%E3%85%8B%E3%85%8B
+  text_en: Just type 'RLKK' only
+  note_en: Classic follow-up line shutting down debate.

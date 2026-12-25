@@ -1,0 +1,137 @@
+id: kkaennip-nonjaeng
+name:
+  ko: 깻잎 논쟁
+  en: Perilla leaf debate
+aliases: []
+kind: format
+origin:
+  region: kr
+  source: SNS(2021 하반기~2022 상반기), 과거 예능 발언이 재유행
+  year: 2021
+  who: SNS
+  line: null
+  look: '질문 형식: ''내 애인이 내 친구의 깻잎을 떼어 줘도 될까?'''
+  verified: checked
+  src: https://namu.wiki/w/%EA%B9%BB%EC%9E%8E%20%EB%85%BC%EC%9F%81
+fetch:
+  query:
+  - 깻잎 논쟁 유래
+  urls:
+  - url: https://www.youtube.com/watch?v=bkxeoZ_a4uA
+    start: '1:03.0'
+    end: '1:23.0'
+    note: SBS Entertainment(공식) — 나무위키가 '원조'로 소개한 노사연·이무송 부부 사건을 다룬 공식 클립(집사부일체 83회, 2019-08-25 '매너다 VS 쭉 지켜봤다 이무송·노사연
+      깻잎대란', 3분15초; 나무위키에 이 영상 임베드).
+  local: null
+meaning: 연인 앞 이성친구 깻잎 떼 주기 허용 여부 논쟁
+explain: 내 애인이 내 친구의 깻잎 떼는 걸 도와줘도 되느냐를 두고 편이 갈리는 논쟁. 2021년 하반기 SNS에서 크게 번졌고, 커플의 연애관을 묻거나 비슷한 양자택일 질문을 던질 때 쓴다.
+meaning_en: 'The perilla leaf debate: is it OK for your partner to help a friend of the opposite sex peel off a
+  perilla leaf?'
+emotion:
+- 갈등
+- 호기심
+use_when:
+- 커플 연애관 질문 장면
+- A/B 갈라치기 투표 화면
+- 친구 사이에서 애인이 해도 되는지 갈리는 질문을 던질 때
+- 투표로 A와 B 중 어느 쪽인지 편 가를 때
+- 밥 먹다가 연애관 질문으로 의견이 갈릴 때
+use_when_en:
+- Couples' dating-values question scenes
+- A/B split vote screens
+- When you ask a question that splits friends on what a partner may do
+- When you split people into A or B camps with a poll
+- When a meal turns into a debate over dating views
+avoid:
+- 옛날 논쟁인데 요즘 유행처럼 쓰기
+- 실제 연인 사이 갈등을 조장하는 투표
+- 한쪽 입장을 틀렸다고 단정하는 어조
+avoid_en:
+- Using it as if it were a current trend
+- Polls that stir up conflict in a real couple
+- A tone that declares one side wrong
+swap:
+  keep:
+  - 질문 틀
+  change:
+  - 논쟁 소재
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 전체 화면 4초. 질문 틀을 한 박 보여 주고 두 선택지를 반 박씩 번갈아 띄운다. 소리 없음. 낡은 밈이라 사용 전 알린다.
+  example:
+    situation: 새 논쟁 거리
+    text: 새우 껍질 까 주기 OK vs NO
+    situation_en: A new thing to debate
+    text_en: 'Peeling shrimp for someone: OK vs NO'
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 노사연
+  - 이무송
+  - 표인봉
+  - 나라
+  - 양세찬
+  - 장도연
+  works:
+  - 해피투게더
+  - 아는 형님
+  - EXO의 사다리 타고 세계여행
+  situations:
+  - 연애
+  - 남사친·여사친
+  - 질투
+  - 식사 자리
+  - 허용 범위
+  - 애인의 이성친구
+  see:
+  - 깻잎
+  - 젓가락
+  - 커플
+  topic:
+  - 연애
+  - 음식
+  - 예능
+  from:
+  - 해피투게더
+  - 아는 형님
+  find:
+  - 깻잎 떼 주기
+  - 애인 앞에서 이성 친구
+  - 연인 있는데 괜찮을까
+  - 젓가락질 논쟁
+  - 깻잎 한 장 논란
+  - 연애 밸런스 질문
+  - 질투 논쟁
+  - 반찬 떼 주기
+variants:
+- text: 깻잎논쟁 왜있는지 알겠다
+  note: 디시 뱅드림 갤 글 제목
+  src: https://gall.dcinside.com/mgallery/board/view/?id=bang_dream&no=6724301
+  best: true
+  text_en: Now I get why the 깻잎논쟁 (perilla leaf debate) exists
+  note_en: DC Inside BanG Dream board post title
+- text: 저 시대에도 있었던 깻잎논쟁 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ
+  note: '디시 드라마 갤 글 제목: 사극(백일의 낭군님) 선공개에 깻잎논쟁 장면이 나오자'
+  src: https://gall.dcinside.com/board/view/?id=drama_new3&no=24732310
+  text_en: Even in that era they had the 깻잎논쟁 (perilla leaf debate) lololol
+  note_en: DC drama gallery title; the debate in a period drama clip
+- text: 백일 선공개뜨고 깻잎논쟁 실트오름ㅋㅋ
+  note: '디시 드라마 갤 글 제목: 드라마가 깻잎논쟁을 다루자 실시간 트렌드에'
+  src: https://gall.dcinside.com/board/view/?id=drama_new3&no=24721469
+  text_en: After the 백일 preview dropped, 깻잎논쟁 (perilla leaf debate) hit the real-time trends lol
+  note_en: DC drama gallery title; a drama covered the debate

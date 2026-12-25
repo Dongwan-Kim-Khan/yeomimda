@@ -1,0 +1,130 @@
+id: monkey-puppet
+name:
+  ko: 원숭이 인형 눈치
+  en: Awkward Look Monkey Puppet
+aliases:
+- 곁눈질 원숭이
+- Awkward Look Monkey Puppet
+- Monkey Puppet
+- Kenta 원숭이
+- Pedro 원숭이
+- 어색한 눈빛 원숭이
+- Surprised Monkey
+kind: scene
+origin:
+  region: global
+  source: 일본 어린이 방송 〈大きくなる子〉 인형 Kenta — 곁눈질은 방송에 없고 2016-05 Daniel Flores 포토샵 합성, 2019 유행
+  year: 2019
+  who: null
+  line: null
+  look: 원숭이 인형이 옆을 힐끔 보다가 고개를 돌림
+  verified: web
+  src: https://knowyourmeme.com/memes/awkward-look-monkey-puppet
+fetch:
+  query: []
+  urls:
+  - url: https://media.giphy.com/media/kdFKwmwADglUorwrIa/giphy.mp4
+    start: null
+    end: null
+    note: GIPHY (Monkey Side Eye GIF) — 유튜브에서 이 짤의 쓸 만한 원본 클립은 못 찾음. 방송 원본은 15분짜리 전체 에피소드만 있음(Radio Cinema TV olE3ueIF1jo·r7WpCJzHAqM
+      등, 장면 시각 확인 안 함).
+  local: null
+meaning: 어색해서 못 본 척 눈 피하기
+explain: 원숭이 인형이 옆을 힐끔 보다 고개를 돌리는 사진. 일본 어린이 방송 인형 Kenta를 2016년 포토샵으로 합성해 2019년 유행했다. 찔리거나 어색해 못 본 척할 때 쓴다.
+meaning_en: Awkwardly looking away and pretending not to see.
+emotion:
+- 어색
+- 눈치
+use_when:
+- 찔리는 말 들었을 때
+- 어색한 침묵
+- 조용한 방에서 방귀 소리가 났는데 모두 서로 쳐다볼 때
+- 교수님이 수업 중 폰 보는 사람이 있다고 둘러볼 때
+- 내가 비밀로 한 일을 다들 얘기하기 시작할 때
+use_when_en:
+- When a remark hits too close
+- Awkward silence
+- When someone farts in a quiet room and everyone glances around
+- When the professor scans for phone users mid-class
+- When everyone starts talking about what you kept secret
+avoid:
+- 진짜 곤란해하는 사람을 놀리는 용도
+- 힐끔→고개 돌림 두 동작 중 하나만 잘라 쓰기
+- 방송 장면을 길게 쓰기(저작권)
+avoid_en:
+- Teasing someone who is truly in an awkward spot
+- Cutting to only one of the two moves (glance, then look away)
+- Using the broadcast scene at length (copyright)
+swap:
+  keep:
+  - 힐끔 → 고개 돌림 2동작
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 찔리는 말 직후 힐끔→고개 돌림 두 동작을 통째로 쓴다. 원음 또는 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 방송 장면에 저작권이 있어요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - Kenta(켄타, 스페인어 더빙명 Pedro)
+  - Daniel Flores
+  works:
+  - Ōkiku Naru Ko(大きくなる子, 1959~1988)
+  - Niños en Crecimiento(스페인어 더빙판)
+  situations:
+  - 눈 마주침
+  - 짝사랑 들킴
+  - 어색한 순간
+  - 곁눈질
+  - 민망
+  - 수군거림
+  - 눈치 보기
+  see:
+  - 원숭이
+  - 인형
+  - 곁눈질
+  - 동물
+  topic:
+  - 동물
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - Ōkiku Naru Ko
+  find:
+  - 곁눈질하는 원숭이
+  - 어색해서 눈 피하기
+  - 못 본 척 고개 돌림
+  - 힐끔 보는 인형
+  - 눈치 보는 표정
+  - 민망한 순간
+  - 시선 회피
+  - 옆 보는 원숭이
+variants:
+- text: when u accidentally look at someone and realize they were already looking at you
+  note: 2016-08-13 Imgur 변형
+  src: https://knowyourmeme.com/memes/awkward-look-monkey-puppet
+  best: true
+  note_en: 2016-08-13 Imgur variant
+- text: when u walk by a group of girls and hear them say 'SHH' and start laughing
+  note: 2019 @n--eobama 트윗, 레딧에서 크게 퍼짐
+  src: https://knowyourmeme.com/memes/awkward-look-monkey-puppet
+  note_en: 2019 @n--eobama tweet, spread widely on Reddit
+- text: When you're staring at your crush like an idiot and she noticed.
+  note: 2016-05-05 Daniel Flores 원본 캡션(스페인어 원문의 번역)
+  src: https://knowyourmeme.com/memes/awkward-look-monkey-puppet
+  use: false

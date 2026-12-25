@@ -1,0 +1,106 @@
+id: minchodan
+name:
+  ko: 민초단
+  en: Minchodan (Mint-chocolate lovers)
+aliases:
+- 민트초코단
+- 민초파
+kind: line
+origin:
+  region: kr
+  source: SNS·커뮤니티 음식 취향 놀이
+  year: null
+  who: null
+  line: 민초단
+  look: 민트초코 아이스크림·음료 취향을 두고 민초단과 반민초단으로 편을 나눠 노는 대화
+  verified: web
+  src: https://www.joongang.co.kr/article/24004339
+  src2: https://www.hani.co.kr/arti/economy/consumer/1051884.html
+fetch:
+  query:
+  - 민초단 반민초단
+  urls: []
+  local: null
+meaning: 민트초코를 좋아하는 사람들을 묶어 부르는 말
+explain: 민트와 초콜릿을 섞은 음식이나 아이스크림을 즐기는 사람들을 가리킨다. 치약 맛이 난다며 싫어하는 '반민초단'과 편을 나눠 가볍게 논쟁하는 놀이로 쓰였고, 손흥민 선수가 SNS 질문에 중립을
+  선언할 만큼 화제였다. 식품업계 한정판 제품을 이야기하거나 입맛 취향을 나눌 때 쓴다.
+meaning_en: A playful tribe name for fans of mint-chocolate flavor, jokingly squared off against 'anti-minchodan'
+  who claim it tastes like toothpaste.
+emotion:
+- 호불호
+- 소속감
+- 장난
+use_when:
+- 카페에서 친구들끼리 아이스크림이나 음료 메뉴 고를 때
+- 단체 회식 후식으로 민트초코 케이크를 살지 투표할 때
+- 편의점에 새로 나온 민트초코 한정판 간식을 먹어 본 후기를 올릴 때
+- 소개팅이나 친구 모임에서 가벼운 취향 질문으로 대화를 열 때
+use_when_en:
+- Debating ice cream or drink orders with friends at a cafe
+- Voting on whether to grab a mint-chocolate cake after a group dinner
+- Reviewing a new limited-edition mint-chocolate convenience store snack
+- Breaking the ice with a light food-preference question on a date or hangout
+avoid:
+- 음식 취향 차이를 진짜 성격 비하나 배척으로 끌고 가는 연출
+- 식품 알레르기나 건강 문제와 엮어 조롱하는 표현
+avoid_en:
+- Turning a playful flavor debate into real insults or exclusion
+- Mocking genuine food allergies or dietary restrictions
+swap:
+  keep:
+  - 민초단 대 반민초단 구도
+  change:
+  - 비교하는 음식(아이스크림·소스·과자)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 반민초단과 좌우로 나누거나 투표 스티커와 붙이면 참여가 쉽게 붙는다.
+  example:
+    situation: 친구가 디저트로 민트초코 아이스크림만 한 통 사 왔을 때
+    text: 여기 민초단 몇 명이야
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 음식 취향을 가리키는 신조어라 저작권 문제 없이 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 취향 논쟁
+  - 카페 주문
+  - 간식 리뷰
+  - 아이스브레이킹
+  see:
+  - 민트초코 아이스크림
+  - 투표 화면
+  - 글자
+  topic:
+  - 음식
+  - 비교·대결
+  - 줄임말·신조어
+  - 인터넷 문화
+  from:
+  - SNS·온라인 커뮤니티
+  find:
+  - 민트초코 좋아하는 사람
+  - 치약맛 논쟁
+  - 부먹 찍먹 같은 취향 싸움
+  - 반민초단 반대말
+variants:
+- text: 반민초단
+  note: 민트초코에서 치약 맛이 난다며 싫어하는 쪽을 부르는 말(중앙일보·한겨레)
+  src: https://www.joongang.co.kr/article/24004339
+  text_en: Anti-minchodan
+  note_en: The opposing camp for people who dislike mint chocolate as tasting like toothpaste.

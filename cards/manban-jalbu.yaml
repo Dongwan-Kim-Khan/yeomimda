@@ -1,0 +1,101 @@
+id: manban-jalbu
+name:
+  ko: 만반잘부
+  en: Manbanjalbu (Nice to meet you)
+aliases:
+- 만나서 반가워 잘 부탁해
+kind: line
+origin:
+  region: kr
+  source: 트위터 새학기 패러디 글 (2018)
+  year: 2018
+  who: 온라인 커뮤니티·트위터
+  line: 만반잘부
+  look: 텍스트 줄임말 표현
+  verified: web
+  src: https://namu.wiki/w/%EB%A7%8C%EB%B0%98%EC%9E%98%EB%B6%80
+  src2: https://www.edaily.co.kr/News/Read?newsId=01790886638763296&mediaCodeNo=257
+fetch:
+  query:
+  - 만반잘부
+  - 만나서 반가워 잘 부탁해 줄임말
+  urls: []
+  local: null
+meaning: '''만나서 반가워 잘 부탁해''를 네 글자로 줄인 첫인사'
+explain: '''만나서 반가워 잘 부탁해''의 앞 글자를 딴 네 글자 인사말이다. 2017년 말 디시인사이드 〈오우~ 놀 줄 아는 놈인가?〉 글이 2018년 3월 트위터에서 새학기 인사 버전으로
+  패러디되며 주목받았다. 가벼운 모임이나 온라인 첫 만남에서 장난스럽게 인사를 건넬 때 쓴다.'
+meaning_en: A four-syllable abbreviation of 'nice to meet you, please take care of me' used as a playful icebreaker.
+emotion:
+- 친근
+- 유쾌
+- 장난
+use_when:
+- 개강 총회 단톡방에 새로 들어가 첫인사를 남길 때
+- 게임 길드나 오픈채팅에 신규 멤버로 가입했을 때
+- 알바 첫 출근 날 또래 동료와 통성명하며 분위기를 풀 때
+- 새 팀플 조원들과 어색함을 깨고 첫 메시지를 보낼 때
+use_when_en:
+- When dropping a first hello in a new college club group chat
+- When joining a game guild or open chat room as a newcomer
+- When breaking the ice with coworkers your age on day one of a part-time job
+- When sending a casual first message to new group-project teammates
+avoid:
+- 거래처·면접관 같은 공식 자리의 첫인사
+- 줄임말에 익숙하지 않은 어르신과의 대화
+avoid_en:
+- Formal introductions with clients or job interviewers
+- Conversations with elders unfamiliar with internet abbreviations
+swap:
+  keep:
+  - 네 글자 축약 리듬
+  - 친근한 반말 톤
+  change:
+  - 인사하는 대상과 모임 성격
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 첫인사 장면에 괄호로 원래 뜻을 짧게 붙여 보여 주면 보기 편하다.
+  example:
+    situation: 동아리 단톡방에 새로 초대받아 인사할 때
+    text: 안녕 다들 만반잘부!
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 말로만 쓰는 줄임말이라 저작권 부담은 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 첫인사
+  - 자기소개
+  - 어색함 해소
+  - 신규 가입
+  see:
+  - 채팅 자막
+  - 소개 문구
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  - 학교
+  - 친구
+  - 인터넷 문화
+  from:
+  - 트위터
+  - 디시인사이드
+  find:
+  - 만나서 반가워 줄임말
+  - 네 글자 첫인사
+  - 새학기 인싸 인사말
+  - 상스치콤 패러디

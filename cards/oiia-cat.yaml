@@ -1,0 +1,135 @@
+id: oiia-cat
+name:
+  ko: 오이이아 고양이
+  en: Oiia Oiia Cat
+aliases:
+- Oiia Cat
+- 빙글빙글 고양이
+- OIIA OIIA (Spinning Cat)
+- Oiia Extended
+- Spinning Cat
+- Oiia Oiia
+kind: sound
+origin:
+  region: global
+  source: Bilibili 2023-04 'Oiia Extended' 원본, W&W 2025-01 리믹스
+  year: 2025
+  who: 빙글빙글 도는 고양이
+  line: null
+  look: 고양이가 제자리에서 빙글 도는 영상, 후렴 반복 트랜스
+  verified: checked
+  src: https://namu.moe/w/Oiia%20Oiia
+  korea_note: 나무위키에 2025년 인터넷 밈으로 문서 있음, 유튜브 조회 6.8억(문서 기준)
+fetch:
+  query:
+  - oiia oiia
+  - W&W OIIA
+  - 오이이아 고양이
+  urls:
+  - url: https://www.youtube.com/watch?v=IxX_QHay02M
+    start: '0:33.0'
+    end: '0:45.0'
+    note: 'W&W(공식) — W&W 공식 ''OIIA OIIA (Spinning Cat)''. 나무위키(수정 2026-12-12): W&W 싱글 2025-01-17(2:13), 원조는 2023-04
+      Bilibili 黑瘦的鱼头의 음매드(인지도 높음).'
+  local: null
+meaning: 뜻 없이 계속 도는 중독성 밈
+explain: 고양이가 제자리에서 빙글빙글 도는 영상에 후렴이 반복되는 트랜스 음악을 얹은 밈. 특별한 뜻 없이 정신없이 돌며 중독적으로 반복되는 장면에 쓴다.
+meaning_en: An addictive meme of a cat spinning nonstop, with no meaning.
+emotion:
+- 엉뚱함
+- 광기
+- 신남
+use_when:
+- 정신없는 장면
+- 무한 반복 강조
+- 정신없이 빙글빙글 돌며 신나는 장면
+- 시험 끝난 뇌가 완전히 맛이 가서 제자리를 도는 장면
+- 같은 동작이 계속 반복돼 이상하게 중독적일 때
+use_when_en:
+- Chaotic scenes
+- Emphasizing endless repetition
+- When something spins round and round chaotically and happily
+- When your post-exam brain is fried and just spins in circles
+- When a repeated motion becomes weirdly addictive
+avoid:
+- 깜빡임에 민감한 시청자를 고려하지 않고 길게 쓰기(영상 깜빡임)
+- W&W 곡을 길게 깔기(저작권)
+- 돌아가는 고양이 없이 곡만 쓰기
+avoid_en:
+- Long use without regard for flicker-sensitive viewers (the video flashes)
+- Playing the W&W track for long (copyright)
+- Using only the song without the spinning cat
+swap:
+  keep:
+  - 돌아가는 고양이
+  - 반복 후렴
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 정신없는 컷에 후렴 반복 구간을 박에 맞춰 짧게 빌린다. 돌아가는 영상은 1초를 넘기지 않는다. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: '2025'
+risk:
+  level: high
+  note: W&W 곡에 저작권이 있고, 영상이 깜빡여서 주의가 필요해요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - W&W
+  - 黑瘦的鱼头(Bilibili 음매드 제작자)
+  works:
+  - OIIA OIIA (Spinning Cat)(W&W 싱글, 2025-01-17)
+  - Happy Happy Happy(관련 문서, 제목만)
+  situations:
+  - 고양이
+  - 빙글빙글
+  - 중독성
+  - EDM
+  - 브레인롯
+  - 돌기
+  - 리믹스
+  see:
+  - 고양이
+  - 동물
+  topic:
+  - 동물
+  - 노래
+  find:
+  - 빙글빙글 도는 고양이
+  - 돌아가는 고양이
+  - 제자리에서 회전
+  - 중독성 영상
+  - 트랜스 음악
+  - 뜻 없는 영상
+  - 고양이 계속 돔
+  - 후렴 반복
+variants:
+- text: 새 오프닝 중간 우메 Oiia cat ㅋㅋㅋㅋㅋ
+  note: 디시 애니 마이너갤 글 제목, 애니 오프닝 속 캐릭터 자세가 도는 고양이 같다며
+  src: https://gall.dcinside.com/mgallery/board/view/?id=saetokai3124&no=8526
+  best: true
+  text_en: Ume in the middle of the new opening is the Oiia cat lol
+  note_en: 'DC anime gallery title: a character''s pose looks like the spinning cat'
+- text: Oiia Extended
+  note: 2023년 4월 Bilibili에 올라온 음매드 원본의 다른 이름이라고 함
+  src: https://namu.moe/w/Oiia%20Oiia
+  use: false
+- text: OIIA OIIA (Spinning Cat) — W&W 리믹스
+  note: 2025-01-17 싱글로 나온 리믹스 버전
+  src: https://namu.moe/w/Oiia%20Oiia
+  use: false
+- text: 이렘 OIIA 스탠드 맹그렀어
+  note: 디시 이터널리턴갤 글 제목, 게임 캐릭터를 도는 고양이 모양 아크릴 스탠드로 만듦
+  src: https://gall.dcinside.com/mgallery/board/view/?id=bser&no=11161318
+  text_en: Made an Irem OIIA (spinning cat) stand
+  note_en: DC Inside Eternal Return board title; acrylic stand of a character

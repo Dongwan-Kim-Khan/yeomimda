@@ -1,0 +1,108 @@
+id: saejang-sae
+name:
+  ko: 새장 안에 갇힌 새
+  en: A Bird Trapped in a Cage (KNTM3)
+aliases:
+- 새장 안에 갇힌 새 아웃
+- 도수코 새장 안에 갇힌 새
+kind: scene
+origin:
+  region: kr
+  source: 도전! 수퍼모델 코리아 3 (ONSTYLE)
+  year: 2012
+  who: 도전! 수퍼모델 코리아 3 출연 모델
+  line: 새장 안에 갇힌 새
+  look: 파란 글씨 '새장 안에 갇힌 새' 화면에 이어 두 모델이 포즈를 취하고, 한쪽 조명이 꺼지며 '아웃' 자막이 뜨는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%9D%B4%EB%AF%BC%EC%A0%95(%EB%AA%A8%EB%8D%B8)
+  src2: https://www.youtube.com/watch?v=YJpBXrSdkiI
+fetch:
+  query:
+  - 도수코3 새장 안에 갇힌 새
+  - 새장 안에 갇힌 새 아웃
+  urls:
+  - url: https://www.youtube.com/watch?v=YJpBXrSdkiI
+    start: '0:00.4'
+    end: '0:06.6'
+    note: '''새장 안에 갇힌 새'' 미션 자막부터 포즈, 탈락 발표까지 이어지는 구간'
+  local: null
+meaning: 난감한 주제를 과장된 포즈로 소화하고 바로 '아웃'으로 끝내는 예능 짤
+explain: 2012년 ONSTYLE 〈도전! 수퍼모델 코리아 3〉의 1대1 포즈 대결에서 '새장 안에 갇힌 새'라는 뜬금없는 주제가 나온 장면이다. 2024년에 뒤늦게 화제가 됐고 유튜버 승헌쓰의
+  패러디로 더 알려졌다. 난감한 상황을 과장된 포즈로 넘기고 '아웃'으로 끝낼 때 쓴다.
+meaning_en: A 2012 Korea's Next Top Model 3 clip where contestants strike dramatic poses for the bizarre prompt
+  'a bird trapped in a cage' before one gets eliminated with a spotlight cut.
+emotion:
+- 황당
+- 비장함
+- 웃김
+use_when:
+- 주말에도 방에서 못 나가고 과제만 붙잡고 있는 나를 찍을 때
+- 친구와 번갈아 이상한 포즈를 찍은 뒤 한 명을 장난스레 탈락시킬 때
+- 알바 면접이나 발표에서 엉뚱한 질문을 받고 몸이 굳어 버렸을 때
+- 단톡방에서 가장 무리수 드립을 친 친구 이름을 부르며 아웃 처리할 때
+use_when_en:
+- When filming yourself stuck inside all weekend working on assignments
+- When doing silly pose battles with a friend and jokingly eliminating the loser
+- When freezing up after getting a bizarre question in an interview or presentation
+- When jokingly voting out the friend who dropped the worst pun in the group chat
+avoid:
+- 실제 출연자 외모·실력을 악의적으로 비하하는 영상
+- 상업 광고에 방송 화면을 허락 없이 그대로 삽입하기
+avoid_en:
+- Maliciously mocking the real contestants' looks or careers
+- Putting the raw TV broadcast clip into commercial ads without permission
+swap:
+  keep:
+  - '''새장 안에 갇힌 새'' 주제 문구'
+  - 진지한 포즈 직후 '○○ 아웃'으로 조명을 끄는 마무리
+  change:
+  - 아웃 당하는 대상 이름
+  - 따라 하는 포즈
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 주제 화면부터 '아웃' 조명 꺼짐까지 6초 안에 짧게 끊어 쓰면 리듬이 좋다.
+  example:
+    situation: 야근·과제 때문에 주말 내내 자취방에만 갇혀 있을 때
+    text: 새장 안에 갇힌 새 / 내 주말 아웃
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 예능 방송 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 승헌쓰
+  works:
+  - 도전! 수퍼모델 코리아 3
+  situations:
+  - 엉뚱한 포즈
+  - 탈락 개그
+  - 난감함
+  - 패러디
+  see:
+  - 스포트라이트
+  - 모델 포즈
+  - 조명 꺼짐
+  - 하얀 배경
+  topic:
+  - 예능
+  - 표정 짤
+  - 말투·대사
+  from:
+  - 도전! 수퍼모델 코리아 3
+  find:
+  - 도수코 포즈 대결 짤
+  - 목 잡는 모델 짤
+  - 스포트라이트 꺼지며 아웃
+  - 승헌쓰 패러디 새장

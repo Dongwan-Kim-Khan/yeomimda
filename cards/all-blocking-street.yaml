@@ -1,0 +1,126 @@
+id: all-blocking-street
+name:
+  ko: 다 같이 길 막는 중
+  en: null
+aliases:
+- We're All Just Blocking the Street
+- 길막 밈
+- Blocking the Street
+- 길 막는 중
+kind: sound
+origin:
+  region: global
+  source: 애니메이션 '패밀리 가이' 시즌 15의 2017년 4월 30일 방영분 중 끼워 넣은 짧은 장면
+  note: 원래 장면에서는 피자를 배달하러 가던 개 브라이언이 밴드 행렬에 발이 묶인다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/278
+fetch:
+  query:
+  - 다 같이 길 막는 중
+  urls:
+  - url: https://www.youtube.com/watch?v=mKYoFMx1NGw
+    start: '0:11.8'
+    end: '0:22.5'
+    note: '''Family Guy - We''re All Just Blockin'' The Street!''.'
+  local: null
+meaning: 길이 꽉 막힌 장면에 까는 마칭밴드 노래
+explain: 애니메이션 '패밀리 가이'에서 마칭밴드가 길을 점령하고 느릿느릿 연주하던 장면의 노래다. 2026년 9월 틱톡에서 실제 밴드와 교통 체증 영상에 붙으며 퍼졌다. 사람, 동물, 차가 앞을
+  가로막거나 일이 자꾸 막힐 때 쓴다.
+meaning_en: 'A TikTok sound meme: the song from a Family Guy scene where a New Orleans marching band blocks the
+  street, added to any ''something''s in the way'' video.'
+emotion:
+- 답답
+- 코믹
+use_when:
+- 좁은 인도를 일행이 나란히 걸으며 차지할 때
+- 지하철 출구 앞에 사람들이 멈춰 서서 못 지나갈 때
+- 편의점 입구를 친구들이 점령해 들어갈 수 없을 때
+- 고양이가 발밑을 맴돌며 걸음을 막을 때
+use_when_en:
+- When your group takes up the whole narrow sidewalk
+- When people stop right at the subway exit
+- When your friends crowd the convenience store door
+- When your cat keeps circling your feet
+avoid:
+- 진짜 교통사고·응급 상황에 얹기
+- 원곡을 길게 틀기(저작권)
+- 막힘이 아닌 무관한 컷에 쓰기
+avoid_en:
+- Real traffic accidents or emergencies
+- Playing the original song for long (copyright)
+- Unrelated shots where nothing is blocked
+swap:
+  keep: []
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 앞이 막힌 것이 보이는 컷에서 노래를 바로 틀고, 비켜나는 순간 뚝 끊는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-9
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 브라이언
+  - BTS(활용 영상)
+  works:
+  - 패밀리 가이
+  - The Peter Principal
+  situations:
+  - 길막
+  - 교통 체증
+  - 인파
+  - 가로막힘
+  - 업무 지연
+  - 고양이
+  - 관광지
+  - 마칭밴드
+  see:
+  - 밴드
+  - 도로
+  - 행진
+  topic:
+  - 효과음
+  - 노래
+  - 영어권 밈
+  - 교통
+  from:
+  - 패밀리 가이
+  - 틱톡
+  find:
+  - 길 막히는 상황
+  - 행진하는 악단
+  - 마칭밴드 노래
+  - 길막 영상 노래
+  - 다 같이 막고 있는
+  - 도로 막힌 영상 BGM
+variants:
+- text: 'We''re all just blocking the street🕺😂 #trucker #trucking'
+  note: '유튜브 쇼츠 제목: 트럭 기사 영상에 붙임'
+  src: https://www.youtube.com/shorts/831s5n3GVbM
+  best: true
+  note_en: 'YouTube Shorts title: added to a trucker clip'
+- text: '"We''re all just blocking the ele" #dandysworld'
+  note: '유튜브 쇼츠 제목: 길 대신 엘리베이터 막기로 바꿈'
+  src: https://www.youtube.com/shorts/RwPpiUHzOQU
+  note_en: 'YouTube Shorts title: an elevator blocked, not the street'
+- text: STEAM TEAM'S BLOCKIN THE STREET
+  note: '유튜브 영상 제목: 기차 캐릭터들로 패러디'
+  src: https://www.youtube.com/watch?v=GJwPaC9Rv4w
+  note_en: 'YouTube video title: parody with train characters'

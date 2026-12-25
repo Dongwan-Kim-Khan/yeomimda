@@ -1,0 +1,117 @@
+id: renai-circulation
+name:
+  ko: 연애 서큘레이션
+  en: Renai Circulation
+aliases:
+- 恋愛サーキュレーション
+- 렌아이 사큐레숀
+- Love Cycle
+- 바케모노가타리 오프닝
+- 나데코 오프닝
+kind: sound
+origin:
+  region: global
+  source: 바케모노가타리 (애니메이션) 나데코 스네이크 오프닝 — 하나자와 카나 〈恋愛サーキュレーション〉
+  year: 2009
+  who: 센고쿠 나데코 (하나자와 카나)
+  line: null
+  look: 파스텔 글자가 떠 있는 밝은 배경에서 센고쿠 나데코가 노래하며 자세를 바꾸는 애니메이션 오프닝
+  verified: checked
+  src: https://namu.wiki/w/%EC%97%B0%EC%95%A0%20%EC%84%9C%ED%81%98%EB%A0%88%EC%9D%B4%EC%85%98
+  src2: https://knowyourmeme.com/memes/renai-circulation
+fetch:
+  query:
+  - 연애 서큘레이션 오프닝
+  - 恋愛サーキュレーション
+  - Renai Circulation
+  urls:
+  - url: https://www.youtube.com/watch?v=Y6Z1vKUguJE
+    start: '0:00.0'
+    end: '0:07.8'
+    note: アニプレックス チャンネル — 바케모노가타리 논크레딧 OP 도입부, 센고쿠 나데코 클로즈업과 인형 장면
+  local: null
+meaning: 상큼하고 귀여운 분위기를 깔 때 쓰는 대표 애니송 밈
+explain: 2009년 애니메이션 〈바케모노가타리〉 나데코 스네이크 편의 오프닝 곡으로, 하나자와 카나가 불렀다. 밝은 리듬 덕에 니코니코 동화에서 춤 커버와 리믹스가 쏟아졌다. 설레거나 지나치게
+  귀여운 분위기를 반전 배경음악으로 깔 때 쓴다.
+meaning_en: A bright, cute anime opening song widely remixed and used as playful or ironic background music.
+emotion:
+- 설렘
+- 귀여움
+- 밝음
+- 반전
+use_when:
+- 살벌한 게임이나 액션 장면에 일부러 귀여운 반전 BGM을 깔 때
+- 좋아하는 사람한테 고백하러 가는 브이로그 연출에 쓸 때
+- 고양이나 강아지가 신나서 뛰노는 짧은 영상을 편집할 때
+- 대학 동기나 친구를 괜히 로맨틱하게 놀리는 편집에 넣을 때
+- 예전 애니·서브컬처 감성의 댄스 커버 릴스를 만들 때
+use_when_en:
+- Adding ironic cute background music over intense game or action clips
+- Editing a playful confession or crush vlog moment
+- Backing a short clip of a happy pet bouncing around
+- Teasing a friend with an overly romantic montage
+- Making a nostalgic anime-style dance cover Reel
+avoid:
+- 저작권 허가 없이 상업 광고에 원곡 음원 그대로 쓰기
+- 진짜 슬프거나 추모가 필요한 진지한 뉴스·사건 영상
+avoid_en:
+- Using the original recording in commercial ads without licensing
+- Serious news, grief, or memorial videos
+swap:
+  keep:
+  - 경쾌한 도입부 박자
+  - 귀엽고 해맑은 반전 분위기
+  change:
+  - 화면에 얹는 반전 장면
+  - 리믹스·매시업 속도
+edit:
+  layout: audio_only
+  sec: 8.0
+  audio: original
+  note: 도입부 박자에 맞춰 컷 전환을 넣으면 리듬감이 산다. 유튜브·릴스에서는 플랫폼 음원 라이브러리 허용 여부를 먼저 확인한다.
+  example:
+    situation: 보스전 직전에 일부러 해맑은 브금을 깔 때
+    text: 연애 서큘레이션 도입부
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션 오프닝 음원이라 저작권은 제작위원회와 음반사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 하나자와 카나
+  - 센고쿠 나데코
+  works:
+  - 바케모노가타리
+  situations:
+  - 설렘
+  - 반전
+  - 귀여운 연출
+  - 노래 커버
+  see:
+  - 애니메이션 오프닝
+  - 춤 커버
+  - 밝은 색감
+  topic:
+  - 애니·만화
+  - 노래
+  - 영어권 밈
+  - 춤
+  - 일본 밈
+  from:
+  - 바케모노가타리
+  find:
+  - 바케모노가타리 나데코 오프닝
+  - 하나자와 카나 애니송
+  - 귀여운 반전 브금 일본 노래
+  - 니코동 춤춰보았다 대표곡

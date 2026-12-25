@@ -1,0 +1,104 @@
+id: kkaemureo-jugo
+name:
+  ko: 널 깨물어 주고 싶어
+  en: I want to take a bite out of you
+aliases:
+- 너를 깨물어 주고 싶어
+- 초록매실 조성모
+- 난 네가 좋아 너도 내가 좋니
+kind: line
+origin:
+  region: kr
+  source: 웅진식품 초록매실 광고
+  year: 2000
+  who: 조성모
+  line: 널 깨물어 주고 싶어
+  look: 조성모가 초록매실을 손에 쥐고 환하게 웃으며 고백하듯 말하는 광고 장면
+  verified: web
+  src: https://news.bizwatch.co.kr/article/consumer/2026/08/06/0013
+  src2: https://www.munhwa.com/article/10897922
+fetch:
+  query:
+  - 초록매실 조성모 널 깨물어 주고 싶어
+  urls: []
+  local: null
+meaning: 귀여움을 과장하거나 오그라드는 고백을 놀리는 말
+explain: 2000년 웅진식품 〈초록매실〉 광고에서 조성모가 '난 네가 좋아, 너도 내가 좋니?' 하고는 '널 깨물어 주고 싶어'라고 말한 데서 나왔다. 광고가 크게 화제가 돼 '조매실'이라는 별명이
+  붙었다. 아주 달달하거나 오그라드는 말을 흉내 낼 때 쓴다.
+meaning_en: A notoriously cheesy line delivered by ballad singer Jo Sung-mo in a Green Plum drink ad (widely remembered
+  as 'I want to bite you'). Used both to act playfully smitten and to tease anyone for a cringe-worthy confession.
+emotion:
+- 오글거림
+- 장난
+- 애정
+use_when:
+- 반려동물이나 아기가 볼살을 통통하게 드러내고 웃을 때
+- 친구가 예전에 쓴 부끄러운 연애 편지를 들켰을 때
+- 연인에게 일부러 과장된 애교를 부리며 놀릴 때
+- 과거 흑역사 사진이나 영상을 다시 틀어 보며 웃을 때
+use_when_en:
+- When a pet or baby gives you an unbearably cute chubby-cheeked smile
+- When a friend gets caught with an old, overly cheesy love letter
+- When teasing a partner with intentionally over-the-top affection
+- When laughing over someone's embarrassing throwback clip
+avoid:
+- 친하지 않은 상대에게 농담으로 보내 불쾌감을 주기
+- 원본 광고 영상을 허가 없이 상업 콘텐츠에 쓰기
+avoid_en:
+- Sending it as a joke to acquaintances who might find it creepy
+- Reusing the original commercial footage in branded videos without permission
+swap:
+  keep:
+  - 과장된 다정함
+  - 오글거리는 고백 톤
+  change:
+  - 깨물고 싶은 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 달달한 필터나 하트 스티커를 과하게 얹은 뒤, 바로 '으악' 하는 리액션 컷으로 끊어 주면 잘 산다.
+  example:
+    situation: 잠든 고양이 발바닥을 가까이 찍어 올릴 때
+    text: 널 깨물어 주고 싶어
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 광고 영상과 초상권이 있어 문구만 장난으로 쓰는 편이 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 조성모
+  works:
+  - 초록매실
+  situations:
+  - 오글거림
+  - 흑역사
+  - 애교
+  - 귀여움
+  see:
+  - 매실 음료 병
+  - 웃는 남자
+  - 조성모
+  topic:
+  - 광고
+  - 연애
+  - 말투·대사
+  from:
+  - 초록매실
+  find:
+  - 조매실 광고
+  - 조성모 흑역사 CF
+  - 오글거리는 고백 밈
+  - 난 네가 좋아 너도 내가 좋니
+  - SNL 매실의 추억

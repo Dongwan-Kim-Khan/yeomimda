@@ -1,0 +1,120 @@
+id: goku-teleport
+name:
+  ko: 순간이동
+  en: Goku teleport
+aliases:
+- Instant Transmission
+kind: sound
+origin:
+  region: global
+  source: 애니메이션 〈드래곤볼〉에서 손오공이 순간이동할 때 나는 소리
+  year: null
+  who: null
+  line: null
+  look: null
+  verified: local
+  src2: null
+  src: https://namu.wiki/w/%EC%88%9C%EA%B0%84%EC%9D%B4%EB%8F%99
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=yhb8J3PzEaE
+    start: '0:00.8'
+    end: '0:02.5'
+    note: 흰 배경 스피커 아이콘 정지화면, 오디오 RMS 측정 결과 0:00.8 시작·0:01.2 피크(-18.0dB)·0:02.2 종료 확인
+meaning: 슉 — 갑자기 나타남·사라짐
+explain: 애니메이션 〈드래곤볼〉에서 손오공이 순간이동할 때 나는 '슉' 소리. 화면이나 사람이 순식간에 나타나고 사라질 때 쓴다.
+meaning_en: Goku's 'shoom' teleport — suddenly appearing or vanishing.
+emotion:
+- 순간
+- 빠름
+use_when:
+- 화면·사람이 순식간에 바뀔 때
+- 개학하자마자 어느새 기말고사 시즌이 되었을 때
+- 방금 앉았는데 눈 깜짝할 새 점심시간이 지나갔을 때
+- 친구가 말도 없이 눈앞에 나타났다 사라질 때
+use_when_en:
+- When the screen or person changes in an instant
+- When the semester starts and suddenly it's finals season
+- When lunch hour vanishes in the blink of an eye
+- When a friend appears and vanishes without a word
+avoid:
+- 효과음을 너무 크게 틀어 말소리를 덮기
+- 학교·공모전 제출 영상(애니메이션 소리라 저작권이 있음)
+- 순간이동이 없는 컷에 아무 때나 넣기
+avoid_en:
+- Playing the sound effect so loud it covers the speech
+- School or contest videos (copyrighted anime sound)
+- Dropping it anywhere on a shot with no teleport
+swap:
+  keep:
+  - 원음
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 효과음 중 폰에서 잘 들린 소리. 릴스 전용.
+  example:
+    situation: 알바 끝나자마자 집 도착
+    text: (슉)
+    situation_en: Home the moment my shift ends
+    text_en: (shoom)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 손오공
+  works:
+  - 드래곤볼
+  situations:
+  - 순식간에 나타남
+  - 순간이동
+  - 갑자기 사라짐
+  - 빠름
+  - 장면 전환
+  - 집 도착
+  - 슉
+  see:
+  - 손가락
+  - 애니 캐릭터
+  - 이마
+  topic:
+  - 애니·만화
+  - 효과음
+  - 일본 밈
+  from:
+  - 드래곤볼
+  find:
+  - 이마에 손가락 대고 순간이동
+  - 슉 하고 사라짐
+  - 갑자기 나타나는 소리
+  - 손 올려 순간이동
+  - 사라지는 효과음
+  - 나타날 때 효과음
+  - 빠르게 이동
+  - 손오공 이동 소리
+variants:
+- text: 드래곤볼 순간이동 효과음 넣어도 되겠네
+  note: 루리웹 유머 게시판 댓글. 갑자기 나타나는 장면에 이 소리를 붙이면 되겠다는 말
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/60044800
+  best: true
+  text_en: You could add the Dragon Ball teleport sound effect here
+  note_en: Ruliweb comment on a sudden-appearance scene
+- text: (드래곤볼 순간이동 효과음)
+  note: 루리웹 유머 게시판 댓글. 소리를 글로 적어 순간이동한 것처럼 표현
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/62574826
+  text_en: (Dragon Ball teleport sound effect)
+  note_en: Ruliweb comment, writing the sound out as text

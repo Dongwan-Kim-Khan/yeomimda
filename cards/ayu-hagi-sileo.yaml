@@ -1,0 +1,148 @@
+id: ayu-hagi-sileo
+name:
+  ko: 아유... 하기 싫어...
+  en: Ugh... I don't wanna
+aliases:
+- 박차장 하기싫어
+- 아유 하기 싫어
+- 직장인 공감짤
+- 대학생 공감짤
+- 박명수 하기 싫어
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC) 무한상사 편 (286회, 2012-01-21)
+  year: 2012
+  who: 박명수(박 차장)
+  line: 아유 하기 싫어.
+  look: 무한상사 회사 콩트. 박차장 복장의 박명수가 CI 작업 전에 혼잣말처럼 중얼거림. 자막은 직장인 짤로 많이 편집됨
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%84%EC%9C%A0...%20%ED%95%98%EA%B8%B0%20%EC%8B%AB%EC%96%B4...
+fetch:
+  query:
+  - 무한도전 무한상사 아유 하기 싫어 박명수 CI 장면
+  - 박차장 아유 하기 싫어
+  urls:
+  - url: https://www.youtube.com/watch?v=y5iXdP6jXpY
+    start: '0:26.0'
+    end: '0:33.5'
+    note: MBCentertainment(공식) — 무한도전 무한상사 CI 공모전 준비 중 박명수가 혼잣말로 '아유... 하기 싫어...'를 중얼거리다 들키는 장면.
+  local: null
+meaning: 일·과제·업무가 하기 싫을 때의 속마음
+explain: 〈무한도전〉 무한상사 편에서 박 차장 역의 박명수가 혼잣말처럼 중얼거린 '아유 하기 싫어'. 일이나 과제를 시작하기 싫을 때의 속마음으로 붙인다.
+meaning_en: '''Ugh... I don''t wanna'' — your inner voice when you hate doing work or assignments.'
+emotion:
+- 귀찮음
+- 체념
+- 공감
+use_when:
+- 작업·과제 시작 전 컷
+- 월요일 출근·마감 직전 장면
+- 월요일 아침 출근길에 가방을 메고 한숨이 나올 때
+- 방학 숙제 첫 장을 펼치기 싫을 때
+- 설거지가 쌓여서 주방에 들어가기 싫을 때
+use_when_en:
+- Right before starting work or an assignment
+- Monday commute or just before a deadline
+- When you sigh on the way to work on Monday morning
+- When you don't want to open page one of the vacation homework
+- When dishes have piled up and you dread going into the kitchen
+avoid:
+- MBC 원본 영상·자막을 길게 그대로 쓰기
+- 마감을 앞둔 진짜 큰 사고·피해에 장난으로 얹기
+- 혼잣말 톤 없이 크게 외치기
+avoid_en:
+- Using a long stretch of the original MBC clip or captions as is
+- Joking with it over a real disaster or harm before a deadline
+- Shouting it loudly instead of muttering to yourself
+swap:
+  keep:
+  - 혼잣말 톤
+  - 박명수 표정
+  change:
+  - 하기 싫은 대상은 자막으로 바꿔도 됨
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 과제·출근 직전 컷에 혼잣말 톤으로. 원음을 쓰면 컷 박에 맞추고 직접 읽으면 문구만 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 영상과 자막에는 저작권이 있어요. 문구만 쓰면 괜찮아요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 박명수
+  - 유재석(유 부장)
+  works:
+  - 무한도전 무한상사(2012-01-21, 286회)
+  situations:
+  - 하기 싫음
+  - 출근
+  - 과제
+  - 업무
+  - 시험 공부
+  - 귀찮음
+  - 직장인
+  - 대학생
+  see:
+  - 회사원
+  - 사무실
+  - 직장인
+  topic:
+  - 회사
+  - 예능
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 일하기 싫을 때
+  - 직장인 속마음
+  - 과제 하기 싫음
+  - 한숨 쉬는 직장인
+  - 중얼거리는 박차장
+  - 월요일 출근 싫어
+variants:
+- text: 내 일 아닌데 시킬 때 속마음
+  note: 박명수 장면을 직장 상황(남의 일 떠맡기)에 붙인 쇼츠 제목
+  src: https://www.youtube.com/shorts/M9QczTJ9e-U
+  best: true
+  text_en: My inner voice when I'm told to do work that isn't mine
+  note_en: 'Shorts title: Park Myung-soo scene applied to office life'
+- text: 잠을 자도 피로가 안 풀리냐
+  note: 아유 하기 싫어와 함께 직장인 공감짤로 퍼진 박명수 발언
+  src: https://namu.wiki/w/%EC%95%84%EC%9C%A0...%20%ED%95%98%EA%B8%B0%20%EC%8B%AB%EC%96%B4...
+  use: false
+- text: 돈 벌려고 일하는데 돈을 거꾸로 가져가
+  note: 같은 결의 직장인 공감 짤
+  src: https://namu.wiki/w/%EC%95%84%EC%9C%A0...%20%ED%95%98%EA%B8%B0%20%EC%8B%AB%EC%96%B4...
+  use: false
+- text: 돈 벌기 참 힘들다
+  note: 같은 결의 직장인 공감 짤
+  src: https://namu.wiki/w/%EC%95%84%EC%9C%A0...%20%ED%95%98%EA%B8%B0%20%EC%8B%AB%EC%96%B4...
+  use: false
+- text: 일찍 일어나는 새가 피곤하다
+  note: 박명수 명언 제조기 이미지와 겹친 말
+  src: https://namu.wiki/w/%EC%95%84%EC%9C%A0...%20%ED%95%98%EA%B8%B0%20%EC%8B%AB%EC%96%B4...
+  use: false
+- text: 박명수 얼굴을 다른 사람 얼굴로 합성한 움짤
+  note: 2024년경 AI 합성으로, 해야 할 일을 안 하는 인물을 놀리는 용도로 유행
+  src: https://namu.wiki/w/%EC%95%84%EC%9C%A0...%20%ED%95%98%EA%B8%B0%20%EC%8B%AB%EC%96%B4...
+  use: false
+- text: 회사에서 내모습
+  note: 같은 장면을 회사 생활 자조로 올린 쇼츠 제목
+  src: https://www.youtube.com/shorts/dNr5lcG2-Vg
+  text_en: Me at work
+  note_en: Shorts title reusing the scene as office self-mockery

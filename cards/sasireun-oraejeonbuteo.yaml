@@ -1,0 +1,146 @@
+id: sasireun-oraejeonbuteo
+name:
+  ko: 사실은 오래전부터 당신 같은 XXX를 기다려 왔다우
+  en: I've been waiting for someone like you (Rose, Shin-chan)
+aliases:
+- 뻥이야 로즈
+- 뻥이야
+- 기다려 왔다우
+- 로즈 오카마
+- 사실은 오래전부터
+- 당신 같은 남자를 기다려 왔다우
+kind: scene
+origin:
+  region: kr
+  source: '극장판 짱구는 못말려: 암흑 마왕 대추적(로즈 대사, 대원방송 더빙판)'
+  year: null
+  who: 로즈(오카마) / 헥슨
+  line: 사실은 오래전부터 당신 같은 남자를 기다려 왔다우~. → (헥슨) 솔직히 나도 그랬어. → 정말로? → 뻥이야. → 나의 순결한 마음을 이렇게 짓밟다니…!
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EC%82%AC%EC%8B%A4%EC%9D%80%20%EC%98%A4%EB%9E%98%EC%A0%84%EB%B6%80%ED%84%B0%20%EB%8B%B9%EC%8B%A0%20%EA%B0%99%EC%9D%80%20XXX%EB%A5%BC%20%EA%B8%B0%EB%8B%A4%EB%A0%A4%20%EC%99%94%EB%8B%A4%EC%9A%B0
+fetch:
+  query:
+  - 짱구 로즈 당신 같은 남자를 기다려 왔다우 뻥이야
+  urls:
+  - url: https://www.youtube.com/watch?v=pY70URV8buk
+    start: '0:06.0'
+    end: '0:21.0'
+    note: 대사 전체가 6.0~21.0초(15초), 훅만 쓰려면 6.0~8.5초. 방송사 공식 채널 클립은 검색에 안 뜸.
+  local: null
+meaning: 설레게 해 놓고 '뻥이야'로 뒤집는 대사
+explain: '''짱구는 못말려: 암흑 마왕 대추적'' 더빙판에서 로즈가 하는 말이다. 상대가 맞장구치다 곧 ''뻥이야'' 해서 분노로 번진다. ''당신 같은'' 뒤만 바꿔 누군가를 간절히 반기는
+  척할 때 쓴다.'
+meaning_en: '''I''ve been waiting for someone like you'', then ''just kidding'''
+emotion:
+- 기대
+- 배신
+- 분노
+use_when:
+- 일손이 모자란 가게에 경력 있는 알바 지원자가 왔을 때
+- 조별 과제에 발표를 자원하는 사람이 나타났을 때
+- 세 명이 하던 보드게임에 네 번째 친구가 들어올 때
+- 내 마이너한 취향 노래를 안다는 사람을 처음 만났을 때
+use_when_en:
+- When an experienced applicant walks into your short-staffed shop
+- When someone volunteers to present for the group
+- When a fourth player finally joins your board game
+- When you meet someone who knows your obscure song
+avoid:
+- 극장판 영상·더빙을 공모전·광고 영상에 그대로 쓰기(저작권)
+- 대사 순서(기다렸다 → 뻥이야 → 분노)를 섞기
+- 진짜 배신·연애 상처 상황에 쓰기
+avoid_en:
+- Using the movie footage or dub in contest entries or paid ads
+- Mixing up the order (been waiting → just kidding → anger)
+- Using it for real betrayal or romantic hurt
+swap:
+  keep:
+  - 대사 순서(기다렸다 → 뻥이야 → 분노)
+  - 대원판 사투리 말투
+  change:
+  - '''당신 같은 XXX'' 자리를 대상으로 교체'
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초, 원음. 기대하게 한 컷 뒤 '뻥이야'에서 반전 컷으로 넘기고, 박은 반전 순간에 맞춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 극장판 영상과 더빙 음성에는 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 로즈(오카마)
+  - 헥슨
+  - 여경
+  works:
+  - '극장판 짱구는 못말려: 암흑 마왕 대추적'
+  - 중성마녀
+  - 훈이 마녀사냥
+  situations:
+  - 기대했다 배신
+  - 뻥이야
+  - 고백 낚시
+  - 장난에 상처
+  - 분노 전환
+  - 더빙
+  - 낚시
+  see:
+  - 애니 캐릭터
+  - 마녀
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 짱구는 못말려
+  - 짱구
+  find:
+  - 기대하게 하고 배신
+  - 뻥이야
+  - 기다려 왔다는 말
+  - 낚시 대사
+  - 오카마 캐릭터
+  - 기대했는데 속음
+  - 극장판 대사
+variants:
+- text: 사실은 오래전부터 당신 같은 중성마녀를 기다려왔다우
+  src: https://namu.wiki/w/%EC%82%AC%EC%8B%A4%EC%9D%80%20%EC%98%A4%EB%9E%98%EC%A0%84%EB%B6%80%ED%84%B0%20%EB%8B%B9%EC%8B%A0%20%EA%B0%99%EC%9D%80%20XXX%EB%A5%BC%20%EA%B8%B0%EB%8B%A4%EB%A0%A4%20%EC%99%94%EB%8B%A4%EC%9A%B0
+  text_en: Actually, I've long been waiting for a neutral witch like you
+  note_en: Parody with another name in the slot
+  note: 자리에 다른 이름을 넣은 패러디
+- text: 사실은 오래전부터 당신같은 이즈리얼을 기다려왔다우
+  note: 리그 오브 레전드 캐릭터를 넣은 패러디
+  src: https://namu.wiki/w/%EC%82%AC%EC%8B%A4%EC%9D%80%20%EC%98%A4%EB%9E%98%EC%A0%84%EB%B6%80%ED%84%B0%20%EB%8B%B9%EC%8B%A0%20%EA%B0%99%EC%9D%80%20XXX%EB%A5%BC%20%EA%B8%B0%EB%8B%A4%EB%A0%A4%20%EC%99%94%EB%8B%A4%EC%9A%B0
+  best: true
+  text_en: Actually, I've long been waiting for an Ezreal like you
+  note_en: Parody with a League of Legends champion
+- text: 사실은 오래전부터 당신같은 TRAP을 기다려왔다우
+  note: 동물의 숲 함정 아이템을 넣은 패러디
+  src: https://namu.wiki/w/%EC%82%AC%EC%8B%A4%EC%9D%80%20%EC%98%A4%EB%9E%98%EC%A0%84%EB%B6%80%ED%84%B0%20%EB%8B%B9%EC%8B%A0%20%EA%B0%99%EC%9D%80%20XXX%EB%A5%BC%20%EA%B8%B0%EB%8B%A4%EB%A0%A4%20%EC%99%94%EB%8B%A4%EC%9A%B0
+  text_en: Actually, I've been waiting a long time for a TRAP like you
+  note_en: Animal Crossing parody
+- text: 사실은 오래전부터 당신과 '몸이 바뀌었다우'
+  src: https://namu.wiki/w/%EC%82%AC%EC%8B%A4%EC%9D%80%20%EC%98%A4%EB%9E%98%EC%A0%84%EB%B6%80%ED%84%B0%20%EB%8B%B9%EC%8B%A0%20%EA%B0%99%EC%9D%80%20XXX%EB%A5%BC%20%EA%B8%B0%EB%8B%A4%EB%A0%A4%20%EC%99%94%EB%8B%A4%EC%9A%B0
+  text_en: Actually, long ago I 'swapped bodies' with you
+  note_en: Parody fitted to a body-swap story
+  note: 영화 내용에 맞춘 패러디
+- text: 당신 같은 시청자를 기다려왔다우
+  src: https://namu.wiki/w/%EC%82%AC%EC%8B%A4%EC%9D%80%20%EC%98%A4%EB%9E%98%EC%A0%84%EB%B6%80%ED%84%B0%20%EB%8B%B9%EC%8B%A0%20%EA%B0%99%EC%9D%80%20XXX%EB%A5%BC%20%EA%B8%B0%EB%8B%A4%EB%A0%A4%20%EC%99%94%EB%8B%A4%EC%9A%B0
+  text_en: I've been waiting for a viewer like you
+  note_en: Parody aimed at viewers
+  note: 시청자에게 하는 말로 바꾼 패러디
+- text: '로즈: 사실은 당신 같은 사람은 착하게 살면 좋은데. / 헥슨: 내 생각도 그렇다. → 정~말? → 뻥이야.'
+  note: 비디오판 자막(대원방송판과 번역이 다름)
+  src: https://namu.wiki/w/%EC%82%AC%EC%8B%A4%EC%9D%80%20%EC%98%A4%EB%9E%98%EC%A0%84%EB%B6%80%ED%84%B0%20%EB%8B%B9%EC%8B%A0%20%EA%B0%99%EC%9D%80%20XXX%EB%A5%BC%20%EA%B8%B0%EB%8B%A4%EB%A0%A4%20%EC%99%94%EB%8B%A4%EC%9A%B0
+  use: false

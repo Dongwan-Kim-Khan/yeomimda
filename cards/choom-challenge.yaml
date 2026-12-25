@@ -1,0 +1,130 @@
+id: choom-challenge
+name:
+  ko: CHOOM 챌린지
+  en: null
+aliases:
+- 춤 챌린지
+- CHOOM_challenge
+- LETS_CHOOM
+- 베이비몬스터 춤
+- BABYMONSTER 춤 챌린지
+kind: format
+origin:
+  region: kr
+  source: BABYMONSTER 미니 3집 타이틀 '춤(CHOOM)' 공식 챌린지(2026-05-04)
+  note: '참여 영상에는 #LETS_CHOOM 같은 태그를 달아 틱톡이나 인스타그램에 올린다.'
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/141
+fetch:
+  query:
+  - CHOOM 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=x3eqqoZPV_E
+    start: '1:09.4'
+    end: '1:21.9'
+    note: BABYMONSTER(공식) — 공식 M/V(3:25). 공식 자막상 후렴의 'Let's choom'이 1:09.99부터 시작하고, 챌린지 포인트는 이 후렴 외침과 팔다리 동작, 'Watch
+      out'(1:20.7)에서 손을 뒤집는 동작.
+  - url: https://www.youtube.com/watch?v=wqSHogLRtJI
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 베이비몬스터 '춤' 후렴 안무를 따라 추는 챌린지
+explain: 베이비몬스터가 2026년 5월 미니 3집 타이틀곡 '춤(CHOOM)'을 내며 연 공식 챌린지다. 음원에 맞춰 팔다리를 크게 뻗는 후렴 동작을 20초 넘게 찍어 해시태그와 올린다. 혼자나
+  여럿이 춤 실력을 보여 줄 때 쓴다.
+meaning_en: Global dance challenge copying a 20-second clip of BABYMONSTER's powerful chorus choreography.
+emotion:
+- 강렬
+- 댄스
+use_when:
+- 학과 친구들과 대형을 맞춰 춤 영상을 남길 때
+- 연습실에서 후렴 안무를 거듭 맞춰 볼 때
+- 동아리 홍보용 짧은 춤 영상을 찍을 때
+- 새로 배운 안무를 혼자 방에서 뽐낼 때
+use_when_en:
+- When you film a formation dance with classmates
+- When you drill the chorus moves in the practice room
+- When you shoot a short dance clip to promote your club
+- When you show off new choreography alone in your room
+avoid:
+- 음원 저작권이 있는데 학교·공모전 제출
+- 안무 없이 곡만 쓰기
+- 20초 넘게 길게 끌기
+avoid_en:
+- School or contest submissions (music copyright)
+- Using only the song without the choreography
+- Dragging it out past 20 seconds
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 멈춘 자세로 시작해 비트가 터지는 박자에 다 같이 움직이고, 전신이 보이게 찍는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-5
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - BABYMONSTER
+  works:
+  - BABYMONSTER 미니 3집 춤(CHOOM)(2026-05-04)
+  - YG 30명 댄서 퍼포먼스 영상
+  situations:
+  - 댄스
+  - 20초 영상
+  - 후렴구 안무
+  - 정지 후 비트에 맞춰 전환
+  - 친구들과 대형 바꾸기
+  - K팝 챌린지
+  see:
+  - 춤
+  - 아이돌
+  topic:
+  - 춤
+  - 아이돌
+  - 틱톡 챌린지
+  - 노래
+  from:
+  - 베이비몬스터
+  find:
+  - 걸그룹 춤 따라하기
+  - 20초 안무
+  - 후렴 안무 챌린지
+  - 강렬한 춤
+  - 베몬 춤
+  - 따라 추는 댄스
+  - 케이팝 안무 영상
+variants:
+- text: 베몬 루카 x 아일릿 민주 "춤 (CHOOM)" 챌린지
+  note: 디시 글 제목, 두 아이돌이 같이 춘 챌린지
+  text_en: BABYMONSTER Ruka x ILLIT Minju "CHOOM" challenge
+  note_en: DC Inside title, two idols dancing the challenge together (seen in search results)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=girlsong&no=1246286
+  best: true
+- text: We don’t stop @Billlie 🐰🌙
+  note: 베이비몬스터 공식 쇼츠, 빌리 멤버와 춤 챌린지
+  text_en: We don't stop @Billlie 🐰🌙
+  note_en: BABYMONSTER official Short, dancing with a Billlie member
+  src: https://www.youtube.com/shorts/8duXXD2HyaE
+- text: I’ll show you my every choom 💃🏻
+  note: 베이비몬스터 공식 쇼츠 제목, 춤 영상
+  text_en: I'll show you my every choom 💃🏻
+  note_en: BABYMONSTER official Short title, a dance clip
+  src: https://www.youtube.com/shorts/u0HBCGjJvFY

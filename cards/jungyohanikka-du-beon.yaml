@@ -1,0 +1,127 @@
+id: jungyohanikka-du-beon
+name:
+  ko: 중요하니까 두 번 말했습니다
+  en: It's important, so I said it twice
+aliases:
+- 大事なことなので二回言いました
+- 大事なことなので二度言いましたよ
+- 두 번 말했습니다
+- 중요해서 두 번 말했다
+kind: line
+origin:
+  region: kr
+  source: 일본 인터넷 유행어, 원래 출처는 고바야시 제약 터프덴트 광고
+  year: null
+  who: null
+  line: 중요하니까 두 번 말했습니다
+  look: 같은 자막을 두 번 연속 띄우는 형식
+  verified: web
+  src: https://namu.wiki/w/%EC%A4%91%EC%9A%94%ED%95%98%EB%8B%88%EA%B9%8C%20%EB%91%90%20%EB%B2%88%20%EB%A7%90%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4
+fetch:
+  query:
+  - 중요하니까 두 번 말했습니다
+  - 大事なことなので二回言いました
+  urls: []
+  local: null
+meaning: 강조하려고 같은 말을 반복한 걸 스스로 설명하는 말
+explain: 일본 인터넷에서 유행한 '大事なことなので二回言いました'를 옮긴 말로, 원래 소재는 고바야시 제약 터프덴트 광고다. 강조하려고 같은 말을 반복한 걸 스스로 설명할 때 쓴다.
+meaning_en: '''It''s important, so I said it twice'' — explaining why you repeated something for emphasis.'
+emotion:
+- 강조
+- 웃김
+use_when:
+- 핵심 문장을 두 번 반복하는 자막
+- 아무도 안 들어서 억지로 반복할 때
+- 공지를 아무도 안 읽어서 단톡방에 한 번 더 올릴 때
+- 룸메이트에게 문 잠그라고 몇 번째 말하는 장면
+- 제출 기한을 팀원들에게 두 번 강조하는 장면
+use_when_en:
+- Caption repeating a key line twice
+- Repeating it because nobody listened
+- When you repost a notice in the group chat because nobody read it
+- When you tell your roommate to lock the door yet again
+- When you stress a submission deadline to teammates twice
+avoid:
+- 두 번 띄우지 않고 한 번만 쓰기(두 번이 핵심)
+- 정말 중요한 안내·경고를 이걸로 가볍게 처리하기
+- 같은 영상에서 여러 번 반복하기
+avoid_en:
+- Showing it only once (saying it twice is the point)
+- Using it to brush off truly important notices or warnings
+- Repeating it several times in one video
+swap:
+  keep:
+  - 같은 문장을 두 번
+  change:
+  - 반복하는 내용
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 같은 자막을 한 박 간격으로 두 번 띄운다.
+  example:
+    situation: 발표 자료 마감은 금요일
+    text: 금요일까지. 금요일까지. 중요하니까 두 번 말했습니다
+    situation_en: Presentation slides are due Friday
+    text_en: By Friday. By Friday. It's important, so I said it twice
+tts:
+  ok: true
+  read: '**중요하니까** / 두 번 / 말했습니다~'
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 루크(유희왕 SEVENS 대사)
+  - 에구치 타쿠야(두 번 말하는 습관)
+  works:
+  - 고바야시 제약 터프덴트(원네타 광고)
+  - 기어와라! 냐루코 양
+  - 초차원게임 넵튠
+  - 유희왕 SEVENS
+  situations:
+  - 강조
+  - 반복
+  - 확인사살
+  - 멋쩍음 감춤
+  - 합리화
+  - 중요한 말
+  - 두 번 말함
+  see:
+  - 자막
+  topic:
+  - 일본 밈
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 유희왕
+  find:
+  - 중요해서 두 번 말함
+  - 같은 말 반복
+  - 강조하려고 반복
+  - 두 번 말했습니다
+  - 자막 두 번
+  - 일본 유행어
+  - 반복 강조
+variants:
+- text: 大事なことなので二度言いましたよ
+  note: 대중화된 표현과 약간 다른 원래 표기(다이지나 코토나노데 니도 이이마시타요)
+  src: https://namu.wiki/w/%EC%A4%91%EC%9A%94%ED%95%98%EB%8B%88%EA%B9%8C%20%EB%91%90%20%EB%B2%88%20%EB%A7%90%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4
+  use: false
+- text: '"그만둬!"라고 해도 이미 늦었어! 2번 말한 데에는 이유가 있지'
+  note: 유희왕 SEVENS 루크의 반복 대사 패턴
+  src: https://namu.wiki/w/%EC%A4%91%EC%9A%94%ED%95%98%EB%8B%88%EA%B9%8C%20%EB%91%90%20%EB%B2%88%20%EB%A7%90%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4
+  text_en: Too late even if you say "Stop!" There's a reason I said it twice
+  note_en: Luke's repeated lines in Yu-Gi-Oh! SEVENS
+- text: 두 번 죽이는 거
+  note: 정준하가 탄생시킨 대사(확인사살 의미)
+  src: https://namu.wiki/w/%EC%A4%91%EC%9A%94%ED%95%98%EB%8B%88%EA%B9%8C%20%EB%91%90%20%EB%B2%88%20%EB%A7%90%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4
+  use: false

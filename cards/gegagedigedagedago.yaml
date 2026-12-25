@@ -1,0 +1,127 @@
+id: gegagedigedagedago
+name:
+  ko: 게게게디게다게다고
+  en: gegagedigedagedago (Roblox chicken nugget)
+aliases:
+- 게가게디게다게다고
+- Roblox Chicken Nugget
+- Cotton Eye Joe 밈
+kind: sound
+origin:
+  region: global
+  source: Rednex 'Cotton-Eye Joe' 도입부가 빠른 발음 때문에 'gegagedigedagedago'로 들린다는 틱톡 밈
+  note: 로블록스 남자 얼굴(Man Face)을 합성한 치킨너겟 영상.
+  year: 2023
+  who: 로블록스 얼굴 치킨너겟
+  line: null
+  look: 치킨너겟 등 음식·사물에 로블록스 Man Face 표정을 합성하고 AI 필터로 춤추는 영상. 음원은 Cotton-Eye Joe 도입 구간.
+  verified: checked
+  src: https://knowyourmeme.com/memes/roblox-chicken-nugget-gegagedigedagedago
+  src2: https://namu.wiki/w/gegagedigedagedago
+fetch:
+  query:
+  - gegagedigedagedago
+  - 로블록스 치킨너겟 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=h_CaoxnX_Vc
+    start: '0:00.0'
+    end: '0:07.9'
+    note: 표정을 합성한 치킨너겟이 노래하는 영상
+  local: null
+meaning: '''코튼 아이 조'' 도입부처럼 들리는 빠른 소리 밈'
+explain: 2023년 틱톡에서 로블록스 남자 얼굴을 단 치킨너겟이 노래하는 영상이 퍼졌다. 그중 'Cotton Eye Joe' 도입부가 '게가게디게다게다고'처럼 들려 이 이름이 붙었다. 맥락 없이
+  정신없는 장면을 만들 때 쓴다.
+meaning_en: A fast, garbled-sounding brainrot chant from the Roblox-faced chicken nugget videos
+emotion:
+- 엉뚱함
+- 웃김
+- 브레인롯
+use_when:
+- 새벽에 과제하다 정신이 나가 혼자 중얼거릴 때
+- 조카가 알 수 없는 소리를 계속 따라 하며 뛰어다닐 때
+- 점심 메뉴를 묻는 친구에게 아무 소리로 대답할 때
+- 편의점 알바 중 손님이 끊기자 혼자 춤출 때
+use_when_en:
+- When you start muttering nonsense over homework at dawn
+- When your little nephew runs around repeating a strange sound
+- When a friend asks about lunch and you answer with noise
+- When the convenience store empties and you dance alone
+avoid:
+- 어린이 시청 영상에 과도하게 반복해 쓰기
+avoid_en:
+- Repeating it too much in videos watched by children
+swap:
+  keep:
+  - 도입 발음 구간
+  - 로블록스 얼굴 합성 연출
+  change:
+  - 합성할 사물
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 조용한 컷 뒤에 음식에 얼굴을 붙여 갑자기 흔들고, 빠른 소리는 3초 안에 끊는다.
+  example:
+    situation: 학식 치킨너겟이 갑자기 노래하는 컷
+    text: gegagedigedagedago
+    situation_en: Cafeteria chicken nuggets suddenly singing
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: Rednex 음원과 로블록스 얼굴 에셋에 저작권이 있어요. 원 영상은 저작권 문제로 노래가 바뀐 적이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 로블록스
+  - Cotton-Eye Joe(Rednex)
+  situations:
+  - 브레인롯
+  - 음식
+  - 뜬금없음
+  - 로블록스
+  see:
+  - 치킨너겟
+  - 음식
+  - 춤
+  - 얼굴
+  - 로블록스
+  topic:
+  - 인터넷 문화
+  - 게임
+  - 음식
+  - 노래
+  from:
+  - 로블록스
+  find:
+  - 치킨너겟 춤추는 영상
+  - 음식에 얼굴 합성
+  - 빠르게 말하는 소리
+  - 브레인롯 영상
+  - 이상한 노래 영상
+  - 게게게 소리
+  - AI 춤 필터
+  - 웃기는 AI 영상
+variants:
+- text: CHICKEN NUGGET; NO THATS GEGAGEDIGEDAGEDAGO
+  note: imgflip 짤 글자, 치킨 너겟을 밈 이름으로 고쳐 부름
+  src: https://imgflip.com/i/8qwrvd
+  best: true
+  note_en: 'imgflip text: renaming chicken nuggets after the meme'
+- text: 'Some random Gen Alpha kid: Gegagedigedagedago-; Me:'
+  note: imgflip 짤 글자, 이 소리를 따라 하는 아이에게 질린 반응
+  src: https://imgflip.com/i/8snfj5
+  note_en: 'imgflip text: fed up with a kid copying this sound'
+- text: Do u know what is the current famous thing? Gegagedigedagedago!
+  note: imgflip 더 락 운전 짤 글자
+  src: https://imgflip.com/i/8fiajz
+  note_en: imgflip The Rock driving meme text

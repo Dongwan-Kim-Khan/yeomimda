@@ -1,0 +1,118 @@
+id: i-geimeul-haebwasseoyo
+name:
+  ko: 나는 이 게임을 해봤어요
+  en: I've played these games before!
+aliases:
+- 난 이 게임을 해봤어요
+- 난 이 게임 해봤어요
+- 이 게임 해봤어요
+kind: scene
+origin:
+  region: kr
+  source: 오징어 게임 시즌 2 (넷플릭스)
+  year: 2024
+  who: 성기훈(이정재 분)
+  line: 난 이 게임을 해 봤어요! 이러다 정말 다 죽어요!
+  look: 초록 체육복을 입고 다른 참가자들 앞에서 다급하게 손을 들며 외치는 모습
+  verified: checked
+  src: https://www.newstopkorea.com/ko-kr/articles/25889
+  src2: https://www.heraldk.com/article/2024103123024415974
+fetch:
+  query:
+  - 오징어게임2 난 이 게임을 해봤어요
+  urls:
+  - url: https://www.youtube.com/watch?v=iJsWRpSetq0
+    start: '1:03.2'
+    end: '1:08.6'
+    note: Netflix Korea 넷플릭스 코리아 — 오징어 게임 시즌 2 공식 티저 예고편에서 성기훈(이정재)이 '난 이 게임을 해 봤어요! 이러다 정말 다 죽어요!'라고 외치는 장면
+  local: null
+meaning: 이미 겪어 본 사람의 절박한 경고이자 경력직 자랑
+explain: 넷플릭스 〈오징어 게임〉 시즌 2 예고편과 본편에서 성기훈(이정재)이 다른 참가자들에게 '난 이 게임을 해 봤어요'라고 외친 대사다. 이미 한 번 망해 본 일이나 겪어 본 고생을 남들에게
+  경고할 때, 또는 유독 고인물처럼 허세를 섞어 말할 때 쓴다.
+meaning_en: From Squid Game Season 2, used both as an urgent warning from someone who already survived it and as
+  a cheeky veteran flex.
+emotion:
+- 절박함
+- 경고
+- 허세
+use_when:
+- 재수강하는 친구에게 이 교수님 시험을 경고할 때
+- 주식 하락장이 시작됐다며 과거 손실을 떠올릴 때
+- 신입 알바생에게 피크타임이 곧 온다고 알려 줄 때
+- 이미 망해 본 소개팅 코스를 친구가 가려 할 때
+use_when_en:
+- When warning a friend retaking a class about the professor's exam
+- When spotting a stock market dip and recalling past losses
+- When telling a new part-timer that rush hour is coming
+- When a friend picks a date plan you already watched fail
+avoid:
+- 실제 사기·투자 피해자 조롱
+- 상업 광고에 드라마 원본 그대로 쓰기
+avoid_en:
+- Mocking real scam or investment victims
+- Using the raw show clip in commercial ads
+swap:
+  keep:
+  - 나는 이 [일]을 해봤어요 틀
+  - 절박하게 외치는 톤
+  change:
+  - 게임 자리에 넣을 경험
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 2~3초쯤 외치는 장면만 원음 그대로 자르고, 앞에 반복된 실수나 망한 상황을 먼저 보여 준다.
+  example:
+    situation: 후배가 마감 2시간 전에 과제 시작한다며 웃을 때
+    text: 난 이 게임을 해봤어요 이러다 다 죽어요
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2024
+risk:
+  level: high
+  note: 넷플릭스 드라마 장면이라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 이정재
+  works:
+  - 오징어 게임 시즌 2
+  situations:
+  - 경고
+  - 경험담
+  - 재도전
+  - 고인물
+  see:
+  - 초록 체육복
+  - 손드는 남자
+  - 군중
+  - 456번
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 오징어 게임 시즌 2
+  find:
+  - 이정재 해봤어요
+  - 오겜2 예고편 외침
+  - 경력직 경고 짤
+  - 다 죽어요 이정재
+variants:
+- text: 난 블랙옵스 6와 워존을 해 봤다구요!!
+  note: 게임 콜라보 트레일러 반응 (게임와이 기사 인용)
+  src: http://www.gamey.kr/news/articleView.html?idxno=3011118
+  text_en: I've played Black Ops 6 and Warzone before!!
+  note_en: Viewer comment quoted in a GameY article on the collab trailer
+- text: '[기자수첩] “난 이 게임을 해봤어요”'
+  note: 뉴스톱 벤처투자 불황 칼럼 제목
+  src: https://www.newstopkorea.com/ko-kr/articles/25889
+  text_en: '[Reporter''s Note] ''I''ve played this game before'''
+  note_en: NewsTop column headline on VC downturn

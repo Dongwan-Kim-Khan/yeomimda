@@ -1,0 +1,129 @@
+id: mom-doesnt-know-everyone-wears
+name:
+  ko: 엄마가 모르셔서 그렇지 요즘은 다들 이렇게 입어요
+  en: Mom just doesn't know, everyone wears this now
+aliases:
+- 엄마가 모르셔서 그렇지 요즘 애들은 다
+kind: image
+origin:
+  region: kr
+  source: 볼캡을 뒤로 쓰고 강렬한 컬러 후드·루즈핏 데님·금목걸이를 한 인물이 하는 말 짤(고전 짤이 2025에 다시 유행)
+  year: 2025
+  who: 짤 속 인물
+  line: 엄마가 모르셔서 그렇지 요즘은 다들 이렇게 입어요
+  look: 뒤로 쓴 볼캡, 레드 상의·통 넓은 바지·금목걸이 차림에 팔을 벌리고 엄마에게 반박하는 포즈. 캐릭터·내 거울샷에 합성해 쓰기도 한다.
+  verified: web
+  src: https://maily.so/trendaword/posts/g0zm6933rql
+  src2: https://gogumafarm.kr/%ec%9d%b4%ea%b1%b4-%ec%b2%ab-%eb%b2%88%ec%a7%b8-%eb%a0%88%ec%8a%a8-%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88%ec%9d%80-%ec%95%8c%ea%b3%a0-%ea%b0%80%ea%b8%b0-2025%eb%85%84-7/
+fetch:
+  query:
+  - 엄마가 모르셔서 그렇지 요즘은 다들 이렇게 입어요
+  - 엄마가 모르셔서 그렇지 짤
+  urls: []
+  local: null
+template:
+  url: https://r2.jjalbot.com/2023/07/sS9TG8GYt.jpeg
+  page: https://jjalbot.com/jjals/sS9TG8GYt
+  file: cache/_templates/mom-doesnt-know-everyone-wears.jpg
+  size:
+  - 564
+  - 569
+  blank: false
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 원본 일러스트 짤('엄마가 모르셔서 그렇지 요즘은 다들 이렇게 입어요.' 말풍선 포함, 빈 틀 없음)
+meaning: 요즘 옷차림을 몰라준다며 엄마에게 억울해하는 짤
+explain: 뒤로 쓴 모자, 빨간 윗옷, 통 넓은 바지에 금목걸이를 한 인물이 팔을 벌리고 엄마에게 해명하는 옛날 짤이다. 2025년에 다시 돌았다. 어른 눈에는 이상해 보이는 내 취향이나 유행을
+  감쌀 때 쓴다.
+meaning_en: '''Mom just doesn''t know — everyone dresses like this now'' — a cute comeback to nagging, playing on
+  generation and taste gaps.'
+emotion:
+- 반항
+- 당당
+- 유머
+use_when:
+- 내 취향·옷·유행을 해명하는 장면
+- 엄마·어른이 모르는 요즘 것(AI, 앱)을 소개할 때
+- 거울샷 합성 코디 자랑
+use_when_en:
+- Defending my taste, clothes or trends
+- Introducing new things parents don't know (AI, apps)
+- Showing off a mirror-selfie outfit edit
+avoid: []
+swap:
+  keep:
+  - '''엄마가 모르셔서 그렇지 요즘은 다들 ○○해요'' 구조'
+  change:
+  - 뒤 문장(라부부 사요, AI 써요)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: null
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-05
+risk:
+  level: high
+  note: 실존 일반인이 찍힌 사진이라 사진은 직접 찍은 걸로 바꾸고 문구 구조만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 잔소리
+  - 세대차이
+  - 코디
+  - 반박
+  - 요즘 것
+  - 유행
+  see:
+  - 엄마
+  - 볼캡
+  - 후드
+  - 금목걸이
+  - 청바지
+  - 팔 벌린 사람
+  topic:
+  - 가족
+  - 패션·외모
+  - 표정 짤
+  find:
+  - 엄마한테 반박
+  - 뒤로 쓴 볼캡
+  - 세대 차이
+  - 요즘 패션 변명
+  - 루즈핏 청바지
+  - 금목걸이 차림
+  - 잔소리에 답하기
+  - 힙합 스타일 포즈
+variants:
+- text: 엄마가 모르셔서 그렇지 요즘은 다들 이런거 들어요
+  note: '디시 갤 글 제목: 음악 취향 변명으로 바꿈'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=singer_&no=752035
+  best: true
+  text_en: Mom just doesn't know — everyone listens to this stuff these days
+  note_en: DC Inside board title; turned into a music-taste excuse
+- text: 엄마가 모르셔서 그렇지 요즘 애들은 다 라부부 사요!
+  note: 뉴스레터 트렌드어워드 404호에 실린 예
+  src: https://maily.so/trendaword/posts/g0zm6933rql
+  text_en: 'Mom, you just don''t know: all the kids buy Labubu these days!'
+  note_en: Example from the Trend A Word newsletter, no. 404
+- text: 엄마가 모르셔서 그렇지 요즘 다들 직캠 감상만해요
+  note: '디시 갤 글 제목: ''입어요'' 자리를 다른 행동으로 바꾼 변형'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=hanmath&no=12166066
+  text_en: 'Mom, you just don''t know: these days everyone only watches fancams'
+  note_en: DC gallery title; 'dress' swapped for another action
+- text: 윤진이 오늘 제대로 엄마가 모르셔서 그렇지룩이네
+  note: '디시 위버스 갤 글 제목: 연예인의 특이한 옷차림을 이 밈 ''룩''으로 부름'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=weverse&no=1509478
+  text_en: Yunjin's wearing a full-on 'Mom just doesn't know' look today
+  note_en: 'DC Weverse gallery title: a celebrity''s odd outfit called this ''look'''

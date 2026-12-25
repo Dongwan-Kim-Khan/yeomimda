@@ -1,0 +1,105 @@
+id: tired-spongebob
+name:
+  ko: 숨찬 스폰지밥
+  en: Tired SpongeBob
+aliases:
+- Tired SpongeBob
+- SpongeBob Whew
+- 지친 스폰지밥
+- 헐떡이는 스폰지밥
+- 힘든 스폰지밥
+kind: image
+origin:
+  region: global
+  source: 네모바지 스폰지밥 시즌 1 'Nature Pants'
+  year: 1999
+  who: 스폰지밥
+  line: null
+  look: 옷을 벗은 스폰지밥이 산호 벽에 기대어 숨을 헐떡이는 정지 화면
+  verified: web
+  src: https://knowyourmeme.com/memes/tired-spongebob
+  src2: https://www.businessinsider.com/tired-spongebob-meme-explained-2018-3
+fetch:
+  query:
+  - Tired SpongeBob
+  - 숨찬 스폰지밥 짤
+  urls: []
+  local: null
+meaning: 아주 사소한 일을 끝내고도 엄청 힘들었다고 과장할 때 쓰는 짤
+explain: 〈네모바지 스폰지밥〉 시즌 1 'Nature Pants'(1999년 9월 방영)에서 옷을 벗은 스폰지밥이 숨을 헐떡이는 장면이다. 2018년 3월 트위터에서 'me after…(…하고
+  난 나)' 문구를 붙이는 짤로 퍼졌다. 아주 사소한 일을 하고도 기진맥진한 척할 때 쓴다.
+meaning_en: An exhausted SpongeBob catching his breath, paired with 'me after...' jokes about tiny everyday tasks.
+emotion:
+- 지침
+- 허탈함
+- 공감
+use_when:
+- 밀린 카톡 한 통에 답장 보내고 진이 다 빠졌을 때
+- 이불 커버 혼자 끼우고 10분 동안 바닥에 드러누웠을 때
+- 전화 예약 한 건 끝내고 숨을 크게 내쉴 때
+- 분리수거 봉투 하나 들고 엘리베이터에서 나왔을 때
+use_when_en:
+- Feeling wiped out after replying to one overdue text
+- Collapsing on the floor after putting a duvet cover on alone
+- Catching your breath after making a single phone reservation
+- Stepping off the elevator after taking out one bag of recycling
+avoid:
+- 심각한 질병이나 실제 응급 상황을 가볍게 희화화할 때
+- 방송 캡처를 상업 홍보물에 무단 사용할 때
+avoid_en:
+- Making light of serious illnesses or real medical emergencies
+- Putting TV screenshots into paid promos without permission
+swap:
+  keep:
+  - 지쳐서 손 짚고 기대 있는 정지 컷
+  - 사소한 일과 대비되는 과장 캡션
+  change:
+  - 지치게 만든 사소한 할 일
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 이미지 위에 흰 배경 검정 글씨로 '○○한 직후의 나'처럼 붙인다.
+  example:
+    situation: 병원 예약 전화 한 통 걸고 끊었을 때
+    text: 전화 한 통 끝낸 직후의 나
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2018-03
+risk:
+  level: mid
+  note: 애니메이션 캡처 짤이라 상업적으로 그대로 쓰면 저작권 문제가 생길 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 스폰지밥
+  works:
+  - 네모바지 스폰지밥
+  situations:
+  - 피곤
+  - 방전
+  - 귀찮음
+  - 일상
+  see:
+  - 바위에 기댄 스폰지밥
+  - 헐떡이는 표정
+  - 땀방울
+  topic:
+  - 애니·만화
+  - 영어권 밈
+  - 표정 짤
+  from:
+  - 네모바지 스폰지밥
+  find:
+  - 기진맥진 스폰지밥
+  - 스폰지밥 숨 차는 짤
+  - 체력 방전 스폰지밥
+  - me after spongebob

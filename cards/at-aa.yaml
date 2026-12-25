@@ -1,0 +1,104 @@
+id: at-aa
+name:
+  ko: 앗… 아아…
+  en: Ah... oh... (Speechless reaction)
+aliases:
+- 앗... 아
+kind: line
+origin:
+  region: kr
+  source: 김케장 만화 〈바로 자부쉼, 후라이드 말이야.〉 (2016)
+  year: 2016
+  who: 김케장
+  line: 앗… 아아…
+  look: 케장콘 그림과 함께 댓글로 다는 짧은 탄식
+  verified: web
+  src: https://namu.wiki/w/%EC%95%97...%20%EC%95%84%EC%95%84...
+  src2: https://gall.dcinside.com/board/view/?id=cartoon&no=304585
+fetch:
+  query:
+  - 앗 아아 밈 유래
+  - 김케장 바로 자부쉼
+  urls: []
+  local: null
+meaning: 안타깝거나 어이없어 말문이 턱 막혔을 때 남기는 짧은 탄식
+explain: 2016년 7월 작가 김케장이 올린 만화 〈바로 자부쉼, 후라이드 말이야.〉에서 퍼진 표현으로, 2017년 하반기부터 커뮤니티 댓글 반응으로 자리 잡았다. 안타까운 실수나 눈치 없는 발언,
+  흑역사를 보고 차마 뭐라 못 할 때 쓴다.
+meaning_en: A short Korean reaction meme from webcomic artist Kim Kejang's 2016 comic, widely used in comments when
+  left speechless by cringe, tragedy, or awkward moments.
+emotion:
+- 당황
+- 안타까움
+- 어이없음
+- 말문 막힘
+use_when:
+- 중고거래 글에 '남편이 선물 받은 미개봉 게임기 팝니다'가 올라온 걸 봤을 때
+- 친구가 전 애인 이름을 현재 연인 앞에서 실수로 불렀다는 썰을 들었을 때
+- 조별 과제 단톡방에서 발표 전날 '저희 주제가 뭐였죠?'라는 질문이 떴을 때
+- 예전 미니홈피나 중학생 때 쓴 글 캡처가 갑자기 소환됐을 때
+use_when_en:
+- When seeing a secondhand listing for an unopened console gifted by a spouse
+- When a friend admits they accidentally called their partner by an ex's name
+- When someone asks what the presentation topic is the night before the deadline
+- When someone digs up cringey posts you wrote in middle school
+avoid:
+- 실제 사망·중상 사고 소식에 장난스러운 댓글 반응으로 달기
+- 작가 동의 없이 케장콘 그림 컷을 상업 광고나 공모전에 그대로 쓰기
+avoid_en:
+- Dropping it as a joking comment on news of real deaths or severe injuries
+- Using the copyrighted comic panels directly in commercial ads or contests
+swap:
+  keep:
+  - 말줄임표로 뜸을 들이는 '앗… 아아…' 호흡
+  change:
+  - 말문을 막히게 한 앞선 상황이나 사연
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 안타까운 장면 직후 정적을 0.5초 두고, 화면 아래에 작고 조용한 글씨로 띄우면 여운이 산다.
+  example:
+    situation: 팀플 발표 시작 5분 전 USB에 PPT 파일이 없는 걸 확인했을 때
+    text: 앗… 아아…
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 짧은 말투 자체는 부담 없지만, 만화 컷이나 케장콘 이미지는 작가에게 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김케장
+  works:
+  - 바로 자부쉼, 후라이드 말이야.
+  situations:
+  - 말문 막힘
+  - 안타까움
+  - 흑역사
+  - 눈치 없음
+  - 댓글 반응
+  see:
+  - 커뮤니티 댓글
+  - 말줄임표
+  - 이모티콘
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 케장콘
+  - 카툰-연재 갤러리
+  find:
+  - 할 말 없을 때 쓰는 댓글
+  - 안타까울 때 짧은 탄식
+  - 케장콘 유행어
+  - 어이없는 사연 반응 밈
+  - 말문이 막힐 때 앗 아아

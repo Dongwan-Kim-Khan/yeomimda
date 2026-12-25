@@ -1,0 +1,129 @@
+id: taeyang-eoryeoun
+name:
+  ko: 안 되는데, 그 어려운 걸 자꾸 해냅니다 (유시진)
+  en: I keep pulling off the hard stuff (Descendants of the Sun)
+aliases:
+- 그 어려운 걸 자꾸 해냅니다
+- 그 어려운 걸 해냅니다
+- 태양의 후예 유시진
+kind: scene
+origin:
+  source: KBS2 드라마 태양의 후예 (2016)
+  year: 2016
+  who: 유시진 대위 (배우 송중기)
+  line: 안 되는데, 그 어려운 걸 자꾸 해냅니다, 내가.
+  look: 군복 차림의 송중기가 능청스럽고 자신감 넘치는 미소로 담담하게 내뱉는 명대사 장면.
+  verified: checked
+  src: https://namu.wiki/w/%ED%83%9C%EC%96%91%EC%9D%98%20%ED%9B%84%EC%98%88
+  src2: https://www.chosun.com/site/data/html_dir/2016/03/07/2016030700875.html
+fetch:
+  query:
+  - 태양의 후예 그 어려운 걸 자꾸 해냅니다
+  - 유시진 그 어려운 걸
+  urls:
+  - url: https://www.youtube.com/watch?v=9BVs5G9rVzc
+    start: '2:03.3'
+    end: '2:08.2'
+    note: KBS Drama Classic — 〈태양의 후예〉 사막 재회, '그 어려운 걸 자꾸 해냅니다, 내가'
+  local: null
+meaning: 어려운 일을 또 해냈다고 능청 떠는 말
+explain: 2016년 KBS 드라마 '태양의 후예'에서 송중기가 연기한 유시진의 대사다. 안 될 일을 자꾸 해낸다며 담담하게 자랑하는 투다. 불가능해 보이던 걸 해냈을 때나, 거꾸로 황당한 실수를
+  또 저질러 자신을 놀릴 때 쓴다.
+meaning_en: Coolly claiming you pulled off the impossible again
+emotion:
+- 능청
+- 자신감
+- 웃김
+- 자조
+use_when:
+- 과제 제출 1분 전에 업로드를 끝내는 데 성공했을 때
+- 물만 올려놓고 냄비를 새까맣게 태워 먹었을 때
+- 매진된 공연 표를 취소분에서 건져 냈을 때
+- 알람을 세 개 맞추고도 셋 다 끄고 늦잠 잤을 때
+use_when_en:
+- When you upload your assignment with one minute left
+- When you scorch a pot that only held water
+- When you snag a sold-out ticket from a cancellation
+- When you sleep through all three alarms
+avoid:
+- 지나친 오글거림
+avoid_en:
+- Being too cheesy and cringey
+swap:
+  keep:
+  - '"그 어려운 걸 자꾸 해냅니다" 리듬'
+  change:
+  - 끝에 붙는 상황(시험, 마감, 실수)
+edit:
+  layout: hero
+  sec: 5.0
+  audio: original
+  note: 결과를 보여 준 뒤 여유로운 미소 컷을 잡고 대사를 두 번에 나눠 띄운다.
+  example:
+    situation: 마감 3분 전에 제출 버튼 성공했을 때
+    text: 그 어려운 걸 자꾸 해냅니다, 내가.
+    situation_en: Hit submit with 3 minutes to the deadline
+    text_en: I keep pulling off the hard stuff, me.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: KBS 드라마 원본에 저작권이 있어요. 대사 문구만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 송중기
+  - 송혜교
+  works:
+  - 태양의 후예
+  situations:
+  - 성취
+  - 능청
+  - 자랑
+  - 자조
+  - 다나까
+  see:
+  - 군인
+  - 군복
+  - 미소
+  topic:
+  - 드라마
+  - 말투·대사
+  - 군대
+  from:
+  - 태양의 후예
+  find:
+  - 송중기 대사
+  - 군인 드라마 대사
+  - 어려운 일 해낸다
+  - 자꾸 해낸다 대사
+  - 능청스러운 군인
+  - 자랑할 때 대사
+  - 드라마 명대사
+  - 불가능한 일 해냄
+variants:
+- text: 그 어려운 걸 자꾸 해냅니다, 에이피알이
+  note: 2026-10 비즈워치 기업 분석 기사 제목(계속 성과 내는 회사)
+  src: https://news.bizwatch.co.kr/article/consumer/2026/10/30/0033
+  best: true
+  text_en: They keep pulling off that hard thing — APR
+  note_en: BizWatch company analysis headline, 2026-10
+- text: '[어닝 18·3Q]삼성전자, ‘그 어려운 걸 자꾸 해냅니다’'
+  note: '2018-10 비즈니스워치 기사 제목: 역대 최대 실적을 유시진 대사로'
+  src: http://news.bizwatch.co.kr/article/industry/2018/10/05/0005/naver
+  text_en: '[Earnings Q3 ''18] Samsung Electronics "keeps pulling off that hard thing"'
+  note_en: Business Watch headline (2018-10) on record earnings
+- text: '[夜TV] ''음악의신2'' 이상민, 그 어려운걸 자꾸 해냅니다'
+  note: 2016-07 마이데일리 예능 리뷰 제목
+  src: http://www.mydaily.co.kr/new_yk/html/read.php?newsid=201607010008731136&ext=na
+  text_en: '[Night TV] Lee Sang-min of ''God of Music 2'' keeps pulling off the hard stuff'
+  note_en: My Daily variety review headline (2016-07)

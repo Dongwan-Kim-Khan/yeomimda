@@ -1,0 +1,103 @@
+id: holy-moly
+name:
+  ko: 홀리 몰리 과카몰리
+  en: Holy Moly Guacamole
+aliases:
+- 홀리몰리
+- Holy Moly Guacamole
+kind: line
+origin:
+  region: global
+  source: 영어권 감탄사 'Holy moly' · 빨간내복야코 〈홀리몰리 과카몰리 송〉
+  year: null
+  who: 야코, 양양(빨간내복야코)
+  line: 홀리 몰리 과카몰리
+  look: ''
+  verified: web
+  src: https://namu.wiki/w/%EB%B9%A8%EA%B0%84%EB%82%B4%EB%B3%B5%EC%95%BC%EC%BD%94/%EC%98%81%EC%83%81%20%EB%AA%A9%EB%A1%9D/%EC%95%BC%EC%BD%94%20%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90
+  src2: https://qooing.com/%ED%99%80%EB%A6%AC%EB%AA%B0%EB%A6%AC-%EA%B3%BC%EC%B9%B4%EB%AA%B0%EB%A6%AC-%EB%9C%BB-holy-moly/
+fetch:
+  query:
+  - 홀리몰리 과카몰리
+  - 빨간내복야코 홀리몰리 과카몰리 송
+  urls: []
+  local: null
+meaning: 깜짝 놀라거나 감탄할 때 리듬 맞춰 붙이는 말
+explain: 놀랄 때 쓰는 영어 감탄사 'Holy moly'에 발음이 비슷한 멕시코 음식 '과카몰리'를 붙인 말장난이다. 2022년 5월 유튜버 빨간내복야코가 같은 이름의 노래를 올리기도 했다. 별
+  뜻 없이 크게 놀랐다는 티를 낼 때 쓴다.
+meaning_en: A playful rhyming exclamation that tacks 'guacamole' onto the English 'holy moly' to show surprise
+emotion:
+- 놀람
+- 감탄
+- 유쾌함
+use_when:
+- 친구 시험 점수나 성적표를 보고 생각보다 잘 나왔을 때
+- 배달시킨 음식이 사진보다 훨씬 푸짐하게 왔을 때
+- 뽑기나 가챠에서 낮은 확률 아이템이 한 번에 나왔을 때
+- 욕설 쓰기 애매한 자리에서 크게 놀란 티를 내고 싶을 때
+use_when_en:
+- When a friend's exam score turns out way higher than expected
+- When your delivery food arrives looking far more generous than the photo
+- When you pull a rare gacha item on the very first try
+- When you want to act shocked without swearing in a casual setting
+avoid:
+- 실제 비극이나 슬픈 소식에 반응할 때
+- 공식 회의나 진지한 보고 자리
+avoid_en:
+- Reacting to real tragedies or sad news
+- Formal meetings or serious reports
+swap:
+  keep:
+  - 라임을 맞춘 리듬감
+  - 놀란 듯한 밝은 톤
+  change:
+  - 놀란 대상
+  - 뒤에 이어 붙이는 운율 단어
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 예상 밖의 결과 화면이 뜨는 박자에 맞춰 자막을 두 박자로 나눠 띄우면 경쾌하다.
+  example:
+    situation: 중고 거래로 산 물건 상태가 거의 새것이었을 때
+    text: 홀리 몰리 과카몰리!
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: 말 자체는 부담 없이 쓸 수 있지만, 빨간내복야코 음원을 그대로 넣으면 저작권 문제가 생길 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 빨간내복야코
+  - 야코
+  - 양양
+  works:
+  - 홀리몰리 과카몰리 송
+  situations:
+  - 놀람
+  - 감탄
+  - 말장난
+  see:
+  - 자막
+  - 감탄 텍스트
+  topic:
+  - 유튜버·스트리머
+  - 노래
+  - 말투·대사
+  - 영어권 밈
+  from:
+  - 빨간내복야코
+  find:
+  - 홀리몰리 뒤에 붙이는 말
+  - 아보카도 소스 이름 놀람 표현
+  - 욕 대신 쓰는 놀란 감탄사
+  - 야코 말장난 노래

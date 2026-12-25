@@ -1,0 +1,146 @@
+id: spikki
+name:
+  ko: 스핔이
+  en: Spikki
+aliases:
+- 스피키
+- 스삐끼
+- 으아앙 스피키 네르지 마세요
+- 쁘띠 스핔이
+- ｽﾋﾟｷ
+- 스피키 네르지 마세요
+- 스피키 바보 아니란 말이에요
+kind: line
+origin:
+  region: kr
+  source: 트릭컬 리바이브 캐릭터 스피키에서 파생된 2차 창작 괴생명체 밈 (영상 '으아앙! 스피키 네르지 마세요!!!')
+  year: 2025
+  who: 스핔이
+  line: 으아앙! 스피키 네르지 마세요!!! / 쪼와요~ 쪼와요~ 물걸레질 쪼와요! 쪼와요~ 쪼와요~ 호박이 쪼와요! 쪼와요~ 쪼와요~ 숨바꼭질 쪼와요! 에에에에! 에-으!!!
+  look: 네발로 엎드린 OTL 포즈의 불쌍하지만 귀여운 표정 일러스트 + 히트 맞았을 때의 웃는 얼굴
+  verified: web
+  src: https://namu.wiki/w/%EC%8A%A4%ED%95%94%EC%9D%B4
+  note_name: 공식 영상 제목은 '누르지'(나무위키는 '네르지')
+fetch:
+  query:
+  - 스핔이 으아앙 스피키 네르지 마세요
+  - 트릭컬 스핔이
+  urls:
+  - url: https://www.youtube.com/watch?v=5zg36WvWmqg
+    start: '0:00.0'
+    end: '0:12.0'
+    note: Trikat 트리캣(공식) — 트릭컬 리바이브 스피키에서 나온 파생 밈(나무위키). 공식 채널 영상(2025-07-10, 12초 전체)의 제목은 '스피키 누르지 마세요'.
+  - url: https://www.youtube.com/watch?v=aEGVaWJSsIU
+    start: null
+    end: null
+    note: 나무위키 문서에 박힌 영상, 원본인지 미확인
+  local: null
+meaning: 우는 게임 캐릭터에서 나온 괴생명체 2차 창작 밈
+explain: 게임 '트릭컬 리바이브'의 캐릭터 스피키를 바탕으로 한 2차 창작이다. 누르지 말라며 우는 영상에서 '네르지 마세요'라는 말투가 퍼졌고, 엎드린 그림의 별개 생물처럼 다뤄진다. 귀엽게
+  징징대거나 억울해할 때 쓴다.
+meaning_en: A pitiful, cute fan-made creature from a game character
+emotion:
+- 귀여움
+- 애처로움
+- 병맛
+use_when:
+- 친구가 볼을 자꾸 찔러서 그만하라고 울상 지을 때
+- 청소 당번에 또 걸려 바닥에 엎드려 버릴 때
+- 게임에서 내 캐릭터만 집중 공격을 받아 억울할 때
+- 고양이가 발을 만지지 말라며 애처롭게 울 때
+use_when_en:
+- When a friend keeps poking your cheek and you whine
+- When you get cleaning duty again and flop on the floor
+- When only your character gets targeted in a game
+- When a cat cries pitifully for you to leave its paws
+avoid:
+- 게임 커뮤니티 밖 시청자에게 설명 없이 쓰기(인지도 낮음)
+- 게임 IP 일러스트를 크게 오래 쓰기(저작권)
+- '''쪼와요~'' 반복 리듬을 깨고 문장만 쓰기'
+avoid_en:
+- Unexplained use on viewers outside the game community (little known)
+- Long, large use of the game's IP artwork (copyright)
+- Just the sentence, breaking the repeating '쪼와요~' rhythm
+swap:
+  keep:
+  - '''쪼와요~'' 반복 리듬'
+  - '''네르지 마세요'' 오타 표기'
+  change:
+  - '''~ 쪼와요'' 앞 낱말'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. '~ 쪼와요~' 반복 문형을 박에 맞춰 세 번 띄운다. 무음. 게임을 모르는 사람이 읽도록 대상은 일상 소재로 바꾼다.
+  example:
+    situation: 새 이불 자랑
+    text: 쪼와요~ 쪼와요~ 이불이 쪼와요!
+    situation_en: Showing off a new blanket
+    text_en: So nice~ so nice~ this blanket's so nice! (baby talk)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 게임 트릭컬 리바이브의 팬 창작 밈이에요. 게임 커뮤니티 밖에서는 잘 알려져 있지 않아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 스피키
+  - 박시윤(스피키 성우)
+  - 코자카이 유리에(일본어 성우)
+  - 이딴게(제작자)
+  works:
+  - 트릭컬 리바이브
+  - 스피키크래프트
+  situations:
+  - 게임 캐릭터
+  - 우는 소리
+  - 귀여움
+  - 음MAD
+  - 불쌍함
+  - 유행 역수입
+  - 서브컬처
+  - 누르지 마
+  see:
+  - 캐릭터
+  - 괴물
+  topic:
+  - 게임
+  - 캐릭터
+  - 애니·만화
+  from:
+  - 트릭컬 리바이브
+  - 스피키
+  find:
+  - 우는 소리 캐릭터
+  - 엎드린 캐릭터
+  - 괴생명체
+  - 불쌍하고 귀여운 얼굴
+  - 게임 캐릭터 우는 소리
+  - 눌렀을 때 소리
+  - 2차 창작 괴물
+variants:
+- text: 스피키 바보 아니란 말이에요!
+  note: 창팝 제작자 이딴게가 밈 음성을 써서 만든 곡 제목
+  src: https://namu.wiki/w/%EC%8A%A4%ED%95%94%EC%9D%B4
+  best: true
+  text_en: 스피키 is not a dummy, I'm telling you!
+  note_en: Song title by a producer using the meme voice
+- text: 스피키 울면 안돼 (울어도 돼)
+  note: 2025-12-17 성우 박시윤이 공개한 스피키 캐롤송 제목
+  src: https://namu.wiki/w/%EC%8A%A4%ED%95%94%EC%9D%B4
+  text_en: Spikki, you mustn't cry (it's okay to cry)
+  note_en: Spikki carol title released by voice actor Park Si-yoon, 2025-12-17
+- text: 스피키 - 가랑눈
+  note: 음MAD 제목(2025-12-20 투고, 원곡 레미오로멘 '가랑눈')
+  src: https://namu.wiki/w/%EC%8A%A4%ED%95%94%EC%9D%B4
+  text_en: 스피키 (Spiki) - Konayuki (powder snow)
+  note_en: Sound-remix video title (uploaded 2025-12-20)

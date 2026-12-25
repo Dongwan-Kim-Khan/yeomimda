@@ -1,0 +1,115 @@
+id: eotteon-minjok
+name:
+  ko: 우리가 어떤 민족입니까
+  en: What kind of people are we? (Baedal Minjok)
+aliases:
+- 배달의민족 류승룡
+- 배민 우리가 어떤 민족입니까
+- 우리가 어떤 민족
+kind: scene
+origin:
+  region: kr
+  source: 배달의민족 TV 광고 티저편
+  year: 2014
+  who: 류승룡
+  line: 우리가 어떤 민족입니까
+  look: 고구려 무용총 벽화 위에서 철가방을 든 류승룡이 말을 타는 듯 씩씩하게 외치는 장면
+  verified: checked
+  src: https://www.the-pr.co.kr/news/articleView.html?idxno=10792
+  src2: https://news.bizwatch.co.kr/article/consumer/2026/04/29/0042
+fetch:
+  query:
+  - 배달의민족 우리가 어떤 민족입니까 류승룡
+  urls:
+  - url: https://www.youtube.com/watch?v=JgvV1rOSRuo
+    start: '0:07.7'
+    end: '0:10.8'
+    note: 배달의민족 — 류승룡이 고구려 벽화 속 말을 타고 철가방을 든 채 '우리가 어떤 민족입니까'를 외치는 장면
+  local: null
+meaning: 먹을 일이나 한국인 특유의 습관을 비장하게 과장해 치켜세우는 말
+explain: 2014년 〈배달의민족〉 TV 광고 티저편에서 배우 류승룡이 고구려 수렵도 벽화 배경에서 철가방을 들고 외친 카피다. 진지한 사극 톤과 엉뚱한 설정의 대비로 화제가 됐다. 야식·배달 주문이나
+  한국인이라면 공감할 고집을 유쾌하게 정당화할 때 쓴다.
+meaning_en: A mock-heroic tagline shouted by Ryu Seung-ryong in a 2014 food-delivery app ad parodying a Goguryeo
+  mural, used to celebrate funny Korean habits or cravings.
+emotion:
+- 비장
+- 유쾌
+- 자부심
+- 웃김
+use_when:
+- 새벽에 다이어트를 접고 결국 치킨 배달 버튼을 누를 때
+- 외국 여행 중에도 꼭 김치나 라면을 챙겨 먹을 때
+- 마감 직전에 기적처럼 과제를 완성했을 때
+- 무더위나 폭설 속에서도 아이스 아메리카노를 고집할 때
+use_when_en:
+- When abandoning your diet at 2 a.m. and ordering fried chicken
+- When packing instant noodles and kimchi even on an overseas trip
+- When pulling off an impossible last-minute deadline clutch
+- When insisting on iced Americano in freezing snow
+avoid:
+- 특정 국가·민족을 비하하거나 배타적으로 비교하는 영상
+- 상업 광고에서 타 브랜드 원본 영상 무단 삽입
+avoid_en:
+- Videos disparaging other nationalities or promoting xenophobia
+- Unauthorized use of another brand's commercial clip in ads
+swap:
+  keep:
+  - 비장한 질문 억양
+  - '''○○의 민족'' 대구'
+  change:
+  - 뒤에 이어 붙는 '○○의 민족' 정의
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: 3초 클립 뒤에 '○○의 민족' 자막 카드를 1초 이어 붙이면 리듬이 깔끔하다.
+  example:
+    situation: 야밤에 맵고 짠 야식 메뉴를 고르며
+    text: 우리가 어떤 민족입니까!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2014
+risk:
+  level: high
+  note: 상업 광고 영상이라 저작권과 배우 초상권이 따로 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 류승룡
+  works:
+  - 배달의민족
+  situations:
+  - 야식
+  - 합리화
+  - 공감
+  - 과장된 비장함
+  see:
+  - 철가방
+  - 벽화 배경
+  - 말 타기
+  - 한복·갑옷
+  topic:
+  - 광고
+  - 말투·대사
+  from:
+  - 배달의민족
+  find:
+  - 류승룡 철가방 벽화 광고
+  - 배민 티저 CF
+  - 우리가 어떤 민족 원본
+  - 사극풍 배달 광고
+variants:
+- text: 우리가 어떤 민족입니까, 정시의 민족입니다
+  note: 월드컵 자정 경기 승리를 두고 누리꾼이 만든 패러디 문구
+  src: https://news.tf.co.kr/read/soccer/1983734.htm
+  text_en: What kind of people are we? People of midnight sharp.
+  note_en: A fan parody celebrating a World Cup win played at midnight

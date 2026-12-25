@@ -1,0 +1,113 @@
+id: ttakdae
+name:
+  ko: 딱 대
+  en: Just Wait (Ttak-dae)
+aliases:
+- XX차이 딱대
+- 원딜차이 딱대
+kind: line
+origin:
+  region: kr
+  source: 온라인 게임·인터넷 방송 유행어
+  year: null
+  who: 게임 이용자·방송인(괴물쥐 등)
+  line: 딱 대
+  look: 게임 대결이나 내기를 앞두고 상대를 도발하거나 기대감을 던지며 붙이는 짧은 자막
+  verified: web
+  src: https://namu.wiki/w/%EA%B4%B4%EB%AC%BC%EC%A5%90/%EC%9C%A0%ED%96%89%EC%96%B4
+  src2: https://talk.op.gg/s/lol/free/1568787/%EB%94%B1%EB%8C%80%20%EC%9D%98%EB%AF%B8%EA%B0%80%20%EB%AD%90%EC%9E%84%3F
+fetch:
+  query:
+  - 딱 대 뜻
+  - 딱대 유래
+  urls: []
+  local: null
+meaning: 맞을 준비하라는, 곧 이겨 주겠다는 장난 섞인 도발
+explain: 때릴 테니 '딱 대라'는 말투에서 온 것으로, 게임에서 상대를 도발할 때 '원딜차이 딱대'처럼 쓰였다. 방송인 괴물쥐의 유행어 목록에도 있다. 승부를 앞두고 벼르거나, 기다리던 것을 앞두고
+  각오를 짧게 외칠 때 쓴다.
+meaning_en: A playful taunt from Korean gaming meaning 'brace yourself, you're about to get it', also used to declare
+  you're coming for something.
+emotion:
+- 도발
+- 자신감
+- 기대
+use_when:
+- 친구와 볼링·게임 리매치를 앞두고 복수를 예고할 때
+- 기다리던 주말이나 방학 전날 들뜬 마음을 표현할 때
+- 시험 범위 다 외운 뒤 내일 시험 보러 가는 각오를 남길 때
+- 재고 알림 뜬 인기 굿즈나 신제품 출시일을 카운트다운할 때
+use_when_en:
+- When calling out a friend before a bowling or gaming rematch
+- When hyping up an upcoming weekend or semester break
+- When declaring you're ready to crush tomorrow's exam
+- When counting down to a hyped product drop or restock
+avoid:
+- 실제로 상대를 위협하거나 괴롭히는 싸움성 발언
+- 격식을 차려야 하는 직장 상사·거래처 메신저
+avoid_en:
+- Genuine threats or harassing someone during a real argument
+- Formal messages to bosses or business clients
+swap:
+  keep:
+  - '''딱 대'' 두 글자의 짧은 명령조 리듬'
+  change:
+  - 앞에 붙는 대상(상대 포지션, 시험, 주말 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 결의에 찬 표정이나 알림 화면 직후 1초짜리 굵은 자막으로 박는다.
+  example:
+    situation: 기말고사 전날 벼락치기 끝내고 노트를 덮으며
+    text: 교수님 딱 대…
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 일상과 게임에서 널리 쓰는 짧은 유행어라 저작권 걱정은 낮아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 괴물쥐
+  works:
+  - 리그 오브 레전드
+  situations:
+  - 도발
+  - 내기
+  - 리매치
+  - 기대
+  - 각오
+  see:
+  - 자막
+  - 게임 채팅
+  topic:
+  - 게임
+  - 말투·대사
+  from:
+  - 인터넷 방송
+  - 리그 오브 레전드
+  find:
+  - 게임에서 상대 도발하는 두 글자
+  - 원딜차이 뒤에 붙는 말
+  - 곧 이겨 주겠다는 유행어
+  - 때릴 테니 대라는 말
+variants:
+- text: 아이폰 16 딱 대
+  note: 인크로스 마케팅 뉴스레터 〈마마트〉 제목(2024)
+  src: https://incross.com/ko/insight/report.asp?page=9&serboardsort=9&search=1&searchStr=
+  text_en: iPhone 16, just wait
+  note_en: Incross marketing newsletter headline (2024)
+- text: 원딜차이 딱대~
+  note: OP.GG 커뮤니티 댓글(2019)
+  src: https://talk.op.gg/s/lol/free/1568787/%EB%94%B1%EB%8C%80%20%EC%9D%98%EB%AF%B8%EA%B0%80%20%EB%AD%90%EC%9E%84%3F
+  text_en: ADC gap, just wait~
+  note_en: Comment on OP.GG community (2019)

@@ -1,0 +1,114 @@
+id: panmun-gyeongchal
+name:
+  ko: 형사는 무조건 잡는 거야
+  en: Detectives always catch them
+aliases:
+- 판단은 판사가 변명은 변호사가
+- 용서는 목사가
+- 우 형사 명대사
+kind: line
+origin:
+  region: kr
+  source: 인정사정 볼 것 없다 (영화)
+  year: 1999
+  who: 우 형사(박중훈)
+  line: 판단은 판사가 하고, 변명은 변호사가 하고, 용서는 목사가 하고, 형사는 무조건 잡는 거야.
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%B8%EC%A0%95%EC%82%AC%EC%A0%95%20%EB%B3%BC%20%EA%B2%83%20%EC%97%86%EB%8B%A4
+  src2: https://www.wikitree.co.kr/articles/1003501
+fetch:
+  query:
+  - 인정사정 볼 것 없다 판단은 판사가
+  urls: []
+  local: null
+meaning: 역할 구분 후 단호
+explain: 영화 〈인정사정 볼 것 없다〉에서 우 형사가 한 대사로, 판단은 판사가, 변명은 변호사가, 용서는 목사가 하고 형사는 무조건 잡는다는 말. 역할을 딱 잘라 나눌 때 쓴다.
+meaning_en: '''Detectives always catch them'' — dividing roles, then being firm about yours.'
+emotion:
+- 단호
+- 장난스러움
+use_when:
+- 역할 나눠서 정리
+- 조별 과제에서 각자 맡을 역할을 딱 잘라 정리할 때
+- 가족 모임에서 요리·설거지·청소 담당을 정리해 줄 때
+- 동아리 회식에서 총무·회계·기획 역할을 단호하게 나눌 때
+use_when_en:
+- Sorting things out by dividing roles
+- When you firmly lay out each person's role in a group project
+- When you assign cooking, dishes, and cleaning at a family gathering
+- When you decisively split roles among club officers
+avoid:
+- 실제 사건·수사를 가볍게 다루기
+- 영화 장면을 길게 쓰기(저작권)
+- 운율을 깨고 문장을 바꿔 쓰기
+avoid_en:
+- Treating real cases or investigations lightly
+- Using a long piece of the movie scene (copyright)
+- Rewording the sentence and breaking its rhythm
+swap:
+  keep:
+  - 운율
+  change:
+  - 직업 대입
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 역할을 나눠 정리하는 컷에서 문장 하나씩 박에 맞춰 띄우고 마지막 줄을 가장 크게. 무음.
+  example:
+    situation: 조별과제 역할 나누기
+    text: 자료는 너가 찾고, PPT는 쟤가 하고, 발표는 무조건 조장이 하는 거야.
+    situation_en: Splitting roles for a group project
+    text_en: You find sources, they do slides, and the leader always presents.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 우 형사(박중훈)
+  - 장성민(안성기)
+  - 김 형사(장동건)
+  - 이명세
+  works:
+  - 인정사정 볼 것 없다
+  situations:
+  - 단호함
+  - 역할 구분
+  - 직업 정체성
+  - 체포
+  - 업무 마감
+  - 내 일은 이거다
+  - 형사
+  see:
+  - 형사
+  - 경찰
+  - 남자
+  - 양복
+  topic:
+  - 영화
+  - 말투·대사
+  - 정치
+  from:
+  - 인정사정 볼 것 없다
+  find:
+  - 판사 변호사 목사
+  - 역할 구분 대사
+  - 형사 명대사
+  - 단호한 형사
+  - 잡는 게 내 일
+  - 범인 잡는 형사
+  - 각자 할 일
+  - 형사 영화 대사
+variants: []

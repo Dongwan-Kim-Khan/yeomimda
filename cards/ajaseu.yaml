@@ -1,0 +1,118 @@
+id: ajaseu
+name:
+  ko: 아자스
+  en: null
+aliases:
+- あざす
+- 닥터후 아자스
+- 아자스 대결
+kind: line
+origin:
+  region: kr
+  source: 일본 구어 'あざす(ありがとうございます의 줄임)'. 틱톡커·유튜버 닥터후가 영상 끝마다 쓰면서 퍼짐
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/16
+fetch:
+  query:
+  - 아자스
+  urls:
+  - url: https://www.youtube.com/watch?v=99JlCybnihY
+    start: '0:22.0'
+    end: '0:24.5'
+    note: 근환TV(공식) — 공식 MV. 복서 후드를 쓴 장면 위에 흰 큰 글자 'AZAS'가 뜨는 순간(0:20쯤, 0:55쯤에도 반복).
+  local: null
+meaning: '''감사합니다''를 가볍고 능청스럽게 줄인 인사'
+explain: 일본 젊은 층이 감사 인사를 줄여 'あざす'라고 하던 말이다. 틱톡커 겸 유튜버 닥터후가 영상 끝마다 외치면서 2025년 하반기 국내에 퍼졌다. 고마움을 장난스럽게 전할 때, 또는 비꼬는
+  말 끝에 붙여 쓴다.
+meaning_en: '''Ajaseu'' — a slangy shortening of a Japanese thank-you (arigatou gozaimasu), spread by the creator
+  ''닥터후''.'
+emotion:
+- 감사
+- 줄임말
+use_when:
+- 친구가 과제 자료를 보내 줘서 가볍게 인사할 때
+- 동기가 커피를 사 줘서 장난스럽게 고마워할 때
+- 룸메이트가 택배를 대신 받아 줬을 때
+- 선배가 밥값을 내 줘서 꾸벅하며 외칠 때
+use_when_en:
+- When a friend sends you their assignment notes
+- When a classmate buys you coffee
+- When your roommate picks up your package
+- When an older student pays for your meal
+avoid:
+- 일본어 감사 표현을 존댓말이 필요한 자리(교수·어른)에 쓰기
+- 일본인 말투를 흉내 내며 놀리는 뉘앙스
+avoid_en:
+- Where polite speech is needed (professors, elders)
+- A tone that mocks how Japanese people talk
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 무언가 받는 컷에서 고개를 까딱하며 '아자스!'를 크게 띄우고 바로 다음 컷으로 넘긴다.
+  example:
+    situation: 친구가 커피 사 줌
+    text: 아자스
+    situation_en: A friend buys me coffee
+    text_en: 아자스 (thanks!)
+tts:
+  ok: true
+  read: '**아자스**~'
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-12
+risk:
+  level: low
+  note: 비꼬는 말로도 쓰이니 가벼운 감사 인사에만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 닥터후
+  works: []
+  situations:
+  - 감사
+  - 인사
+  - 영상 마무리 멘트
+  - 능청스러운 고마움
+  - 일본어 줄임말
+  topic:
+  - 줄임말·신조어
+  - 일본 밈
+  - 말투·대사
+  from:
+  - 닥터후
+  find:
+  - 일본어 감사 인사
+  - 고맙다 일본어 줄임
+  - 아자스 뜻
+  - 감사합니다 일본어
+  - 일본어 유행어
+  - 닥터후 유행
+variants:
+- text: 샤갈! 밤티 교과서 싹싹김치 해주세요 아자쓰!
+  note: '유튜브 쇼츠 제목: 신조어를 몰아 쓴 말 끝에 붙임'
+  src: https://www.youtube.com/shorts/IWjxczTI8Gw
+  best: true
+  text_en: Dang! Please make this tacky (밤티) textbook totally great, 아자쓰 (thanks)!
+  note_en: 'YouTube Shorts title: tacked on after a pile of new slang'
+- text: 윤정이 vs 평여중 아자스대결
+  note: '유튜브 쇼츠 제목: ''아자스 대결'' 놀이'
+  src: https://www.youtube.com/shorts/Ta762xVLKEc
+  text_en: 'Yunjeong vs Pyeong Girls'' Middle School: 아자스 (thanks) battle'
+  note_en: 'YouTube Shorts title: the ''아자스 battle'' game'
+- text: 우주최초 2:2 아자스대결
+  note: 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/-U1ihyj1q-I
+  text_en: The universe's first 2-vs-2 아자스 (thanks) battle
+  note_en: YouTube Shorts title

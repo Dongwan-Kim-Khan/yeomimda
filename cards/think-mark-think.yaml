@@ -1,0 +1,128 @@
+id: think-mark-think
+name:
+  ko: 생각을 해 봐라 마크
+  en: Think, Mark! THINK!!
+aliases:
+- Think Mark Think
+- 생각해라 마크
+- 옴니맨 훈수 짤
+kind: scene
+origin:
+  region: global
+  source: 애니메이션 인빈시블(Invincible)
+  year: null
+  who: 옴니맨(놀런) / 마크
+  line: Think, Mark! THINK!! (생각을 해 봐라, 마크! 생각을!!)
+  look: 어두운 장면에서 아버지 옴니맨이 아들 마크를 때리며 과장된 몸짓으로 외침
+  verified: checked
+  src: https://namu.wiki/w/Think%2C%20Mark%21%20THINK%21%21
+fetch:
+  query:
+  - Think Mark Think invincible
+  - 인빈시블 생각을 해 마크
+  urls:
+  - url: https://www.youtube.com/watch?v=tYNNRwyYK4s
+    start: '3:22.0'
+    end: '3:30.0'
+    note: Prime Video Nederland(공식) — 'Think Mark, Think! [SPOILER ALERT] | Invincible [MEME ORIGIN]'(284초, 2021-05-06).
+      설명에 'Think, Mark 밈이 나온 클라이맥스 장면'이라 적혀 있고 3:21쯤 해당 대사가 시작됨.
+  local: null
+meaning: 생각 좀 하라고 과장되게 다그치는 대사
+explain: 애니메이션 인빈시블에서 옴니맨이 아들 마크를 두들겨 패며 외치는 대사다. 원래는 무겁고 심각한 장면인데 과장된 몸짓과 말투 때문에 밈이 됐다. 생각 없이 일을 저지르는 사람에게 정신 차리라고
+  소리칠 때 쓴다.
+meaning_en: An over-the-top line yelled at someone to make them think
+emotion:
+- 호통
+- 답답함
+- 웃김
+use_when:
+- 친구가 새벽에 헤어진 애인에게 전화를 걸려고 할 때
+- 팀원이 백업도 안 하고 파일을 통째로 지우려 할 때
+- 월급날 첫날에 게임 뽑기에 전부 넣으려는 나를 말릴 때
+- 시험 답안을 다 채운 친구가 마지막에 답을 싹 고치려 할 때
+use_when_en:
+- When a friend is about to call their ex at dawn
+- When a teammate tries to delete everything with no backup
+- When you're about to spend your whole paycheck on game pulls
+- When a friend wants to change every answer at the last minute
+avoid:
+- 애니 원본의 폭력 장면을 길게 쓰기(아마존 프라임 저작권)
+- 진짜 폭력·학대를 가볍게 다루기
+- 억양 없이 평범하게 읽기
+avoid_en:
+- The anime's violent scene at length (Amazon Prime copyright)
+- Making light of real violence or abuse
+- Reading it plainly, with no intonation
+swap:
+  keep:
+  - 대사 억양·원본 장면 구도
+  change:
+  - 마크 자리에 붙는 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 고민 안 하고 지르는 컷에 대사를 원음으로 짧게 인용하고, 억양 그대로 '생각을 해 봐라' 자막을 박에 맞춘다. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 아마존 프라임 비디오 애니메이션 장면이라 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 옴니맨(놀런)
+  - 마크
+  works:
+  - 인빈시블
+  situations:
+  - 훈수
+  - 잔소리
+  - 야단
+  - 상하 관계
+  - 아버지
+  - 자식
+  - 정신 차려
+  - 드러누운 상대
+  see:
+  - 아버지
+  - 아들
+  - 맞는 장면
+  topic:
+  - 애니·만화
+  - 캐릭터
+  - 영어권 밈
+  from:
+  - 인빈시블
+  find:
+  - 생각해라 외침
+  - 아들 혼내는 아버지
+  - 훈수 짤
+  - 진지한 호통
+  - 정신 차려 장면
+  - 슈퍼히어로 아버지
+  - 생각 좀 해라
+  - 호통 장면
+variants:
+- text: 트수야 정신좀 차려 제발(omni man think mark)
+  note: 유튜브 영상 제목. 옴니맨 장면에 시청자(트수)를 꾸짖는 말을 얹은 패러디
+  src: https://www.youtube.com/watch?v=GmCkYL35aGc
+  best: true
+  text_en: Viewers, please snap out of it (omni man think mark)
+  note_en: YouTube title; Omni-Man scene scolding stream viewers
+- text: Think, homelander! THINK!
+  note: 주인공 이름만 바꿔 쓴 패러디
+  src: https://namu.wiki/w/Think%2C%20Mark%21%20THINK%21%21
+  note_en: All Might parody
+- text: 도대체 500년 뒤의 너에게 뭐가 남아 있겠냔 말이다!
+  note: 같은 장면의 뒷부분 대사
+  src: https://namu.wiki/w/Think%2C%20Mark%21%20THINK%21%21
+  use: false

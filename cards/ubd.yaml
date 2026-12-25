@@ -1,0 +1,106 @@
+id: ubd
+name:
+  ko: 엄복동 (UBD)
+  en: UBD (Um Bok-dong box office unit)
+aliases:
+- UBD
+- 엄복동 지수
+- UBD 단위
+kind: line
+origin:
+  region: kr
+  source: 영화 〈자전차왕 엄복동〉 누적 관객 수에서 나온 온라인 단위 밈
+  year: 2019
+  who: null
+  line: null
+  look: (숫자·단위 표현 밈)
+  verified: web
+  src: https://namu.wiki/w/UBD
+  src2: https://news.sbs.co.kr/news/endPage.do?news_id=N1005369312
+fetch:
+  query:
+  - 엄복동 UBD 단위
+  - 1 UBD 17만
+  urls: []
+  local: null
+meaning: 약 17만 명을 뜻하는 영화 흥행·인원 비교용 풍자 단위
+explain: 2019년 영화 〈자전차왕 엄복동〉이 제작비 150억 원을 들이고도 관객 172,212명(약 17만 명)에 그치자, 네티즌이 엄복동의 영문 머리글자를 따 '1 UBD = 약 17만 명'이라는
+  단위를 만들었다. 〈명량〉이 약 100 UBD라서 영화·공연의 흥행 크기를 이 단위로 비교한다. 흥행 성적을 농담으로 바꿔 말하거나 비교할 때 쓴다.
+meaning_en: 'A satirical Korean unit equal to roughly 170,000 people, taken from the 2019 box-office flop Race to
+  Freedom: Um Bok Dong (172,212 viewers). Since the record-holder Roaring Currents is about 100 UBD, people use
+  it to compare movie or concert turnouts.'
+emotion:
+- 풍자
+- 웃김
+- 헛웃음
+- 허탈
+use_when:
+- 개봉 영화의 주말 누적 관객 수를 커뮤니티에서 우스개로 환산할 때
+- 인기 가수 콘서트 예매 대기자 수가 17만 명을 넘었을 때
+- 화제가 된 유튜브 영상 조회 수를 장난스럽게 비교할 때
+- 기대한 행사의 참가 인원이 생각보다 훨씬 적게 나왔을 때
+use_when_en:
+- When joking about a newly released movie's box office numbers in UBD units
+- When ticket queue counts for a big concert pass 170,000
+- When playfully comparing viral video views using an absurd unit
+- When a hyped event draws a disappointingly small crowd
+avoid:
+- 특정 배우나 감독을 향해 선 넘은 인신공격을 하는 영상
+- 영화 포스터나 스틸 이미지를 허락 없이 상업 광고에 쓰기
+avoid_en:
+- Vicious personal attacks targeting cast or crew members
+- Using copyrighted movie posters or stills in commercial ads
+swap:
+  keep:
+  - '''1 UBD = 약 17만''으로 환산하는 도량형 놀이'
+  change:
+  - 비교하는 관객·관중·판매량 숫자
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 실제 숫자 옆에 '(= 약 ○ UBD)' 자막을 작게 붙이면 아는 사람들만 터지는 비교 개그가 된다.
+  example:
+    situation: 새로 개봉한 영화 첫 주 관객이 34만 명이라고 떴을 때
+    text: 딱 2 UBD 찍었네
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 숫자 단위 농담 자체는 저작권 부담이 없어요. 영화 포스터나 스틸을 쓸 때는 저작권을 확인해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 비
+  - 엄복동
+  works:
+  - 자전차왕 엄복동
+  situations:
+  - 흥행 비교
+  - 단위 놀이
+  - 관객 수
+  - 폭망 풍자
+  see:
+  - 관객 수 그래프
+  - 계산기
+  - 숫자 자막
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 자전차왕 엄복동
+  find:
+  - 영화 관객 수 17만 단위
+  - 엄복동 지수 뜻
+  - 흥행 망했을 때 쓰는 단위
+  - UBD 몇 명
+  - 명량 100 UBD

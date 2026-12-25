@@ -1,0 +1,106 @@
+id: haneureseo-jeongui
+name:
+  ko: 하늘에서 정의가 빗발친다!
+  en: Justice Rains From Above!
+aliases:
+- 하늘에서 정의가 으아악
+- Justice Rains From Above
+kind: line
+origin:
+  region: kr
+  source: 게임 〈오버워치〉 (2016) 파라 궁극기 대사
+  year: 2016
+  who: 파라(조현정 성우)
+  line: 하늘에서 정의가 빗발친다!
+  look: 전투 슈트를 입고 공중에 떠서 미사일을 쏟아붓는 캐릭터
+  verified: web
+  src: https://namu.wiki/w/%ED%8C%8C%EB%9D%BC(%EC%98%A4%EB%B2%84%EC%9B%8C%EC%B9%98)
+  src2: https://knowyourmeme.com/memes/justice-rains-from-above
+fetch:
+  query:
+  - 하늘에서 정의가 빗발친다
+  - 오버워치 파라 궁극기 대사
+  urls: []
+  local: null
+meaning: 웅장하게 위에서 쏟아붓는 기세를 내거나 직후 허무하게 끊길 때 쓰는 대사
+explain: 2016년 출시된 게임 〈오버워치〉에서 파라가 궁극기 '포화'를 쓸 때 외치는 대사다. 영어 원문은 'Justice rains from above!'다. 위력에 비해 시전 중 움직임이
+  묶여 대사를 끝맺기 전에 처치당하는 일이 잦아 '하늘에서 정의가 으아악'이라는 변형도 생겼다. 무언가 위에서 쏟아지거나 호기롭게 시작했다가 허무하게 멈출 때 쓴다.
+meaning_en: Pharah's ultimate quote in Overwatch, often parodied as getting cut off mid-sentence because she becomes
+  an easy target in midair.
+emotion:
+- 비장함
+- 과장
+- 허무함
+- 웃김
+use_when:
+- 갑작스럽게 과제 공지가 한꺼번에 우르르 올라올 때
+- 자신만만하게 발표를 시작했다가 첫 장에서 말이 꼬였을 때
+- 위층이나 높은 곳에서 물건·물줄기가 쉴 새 없이 떨어질 때
+- 게임에서 화려한 궁극기를 쓰자마자 바로 끊겨 버렸을 때
+- 다 같이 몰아치는 단톡방 알림이 쉴 새 없이 울릴 때
+use_when_en:
+- When multiple assignment announcements drop all at once
+- Stumbling on the very first slide after starting a presentation too boldly
+- When something keeps falling nonstop from above
+- Getting instantly shut down right after triggering a flashy ultimate move
+- When a group chat floods your screen with nonstop notifications
+avoid:
+- 실제 공습·폭격·재난 뉴스 영상
+- 게임 음성 원본을 상업 광고에 무단 삽입
+avoid_en:
+- Real air strikes, bombings, or disaster news footage
+- Using the copyrighted game voice line in commercial ads
+swap:
+  keep:
+  - 거창하게 외치는 영웅식 선언 톤
+  - 위에서 쏟아지는 상황이나 중도 끊김
+  change:
+  - '''정의'' 자리에 쏟아지는 대상을 바꿔 넣기'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위에서 쏟아지는 장면에 자막으로 얹거나, '하늘에서 정의가—'에서 뚝 끊고 실패 효과음을 붙이면 웃음이 난다.
+  example:
+    situation: 수업 끝나자마자 단톡방에 조별 과제 할 일이 한 번에 쏟아질 때
+    text: 하늘에서 정의가 빗발친다!
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2016-05
+risk:
+  level: low
+  note: 말투만 패러디하는 것은 괜찮지만 게임 음성과 장면은 블리자드에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 파라
+  - 조현정
+  works:
+  - 오버워치
+  situations:
+  - 호기로운 시작
+  - 허무한 실패
+  - 쏟아짐
+  - 게임
+  see:
+  - 공중 비행
+  - 전투 슈트
+  - 미사일 폭격
+  topic:
+  - 게임
+  - 말투·대사
+  from:
+  - 오버워치
+  find:
+  - 오버워치 파라 대사
+  - 정의가 으아악
+  - 궁 쓰자마자 죽는 밈
+  - 위에서 쏟아질 때 대사

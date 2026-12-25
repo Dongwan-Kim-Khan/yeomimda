@@ -1,0 +1,132 @@
+id: jarvis-you-up
+name:
+  ko: 자비스 유 업?
+  en: Jarvis, you up?
+aliases:
+- 자비스
+- 토니 스타크
+- For you sir, always
+kind: sound
+origin:
+  region: global
+  source: 아이언맨 시리즈 대사를 이어 붙인 인스타그램 밈 오디오
+  year: null
+  who: 토니 스타크 / 자비스
+  line: Jarvis, you up? / For you, sir. Always.
+  look: 소리 밈. 화면은 내 작업 화면만
+  verified: checked
+fetch:
+  query:
+  - jarvis you up meme
+  urls:
+  - url: https://www.youtube.com/watch?v=DZaAFADoF1M
+    start: '0:03.3'
+    end: '0:06.7'
+    note: 작업실에서 토니가 자비스를 부르고 자비스가 답하는 장면
+  local: null
+meaning: 밤늦게 AI(자비스)를 깨워 일을 떠맡기는 상황
+explain: 〈아이언맨〉 대사를 이어 붙인 소리 밈. 토니 스타크가 'Jarvis, you up?' 하면 자비스가 'For you, sir. Always.' 하고 답한다. 밤늦게 AI에게 일을 맡길
+  때 쓴다.
+meaning_en: '''Jarvis, you up?'' — waking your AI late at night to hand off work.'
+emotion:
+- 떠맡기기
+- 든든함
+- 허세
+use_when:
+- AI한테 일 시키는 장면
+- 밤샘 작업 시작
+- 새벽에 AI한테 못다 한 과제를 떠넘기려 할 때
+- 마감 전날 밤 코딩 에이전트를 깨워서 일을 맡길 때
+- 밤샘 작업을 시작하며 든든한 조수를 부를 때
+use_when_en:
+- Making AI do your work
+- Starting an all-nighter
+- When you hand unfinished homework to AI at dawn
+- When you wake your coding agent the night before a deadline
+- When you call your reliable assistant to start an all-nighter
+avoid:
+- 영어 대사에 번역 자막 달기(소리로 아는 밈)
+avoid_en:
+- Adding translated captions to the English line (known by its sound)
+swap:
+  keep:
+  - 대사 두 줄 순서·원음
+  change:
+  - 화면 = 내가 AI에게 부탁하는 장면
+edit:
+  layout: audio_only
+  sec: 5.4
+  audio: original
+  note: 인스타 '오디오 사용'으로 소리만 빌린다. 대사가 1초 안에 오게 시작점 고르기. 첫 줄에 부탁 화면, 'For you sir, always'(5.4초)에 결과 화면.
+  example:
+    situation: 새벽 3시 과제를 AI에게
+    text: Jarvis, you up?
+    situation_en: Handing homework to AI at 3 a.m.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+risk:
+  level: mid
+  note: 영화에 나온 소리라 저작권이 있어요. 인스타그램 같은 앱에 올라와 있는 오디오를 쓰는 쪽이 안전해요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 토니 스타크
+  - 자비스
+  - 로버트 다우니 주니어(Jarvis Commands 밈 기반 스틸)
+  works:
+  - 아이언맨 시리즈
+  situations:
+  - AI 비서
+  - 호출
+  - 야밤
+  - 충성
+  - 응답
+  - 아이언맨
+  - AI 집사
+  see:
+  - 토니 스타크
+  - 로봇
+  - 컴퓨터
+  topic:
+  - AI·기술
+  - 영화
+  - 효과음
+  from:
+  - 아이언맨
+  - 마블
+  find:
+  - 밤에 AI 깨우기
+  - 자비스 있어
+  - AI에게 일 맡기기
+  - 늦은 밤 작업
+  - 아이언맨 대사
+  - AI 비서
+  - 항상이죠 대사
+variants:
+- text: 자비스, 방금 거 클립 따놔
+  note: 디시 마블 라이벌즈 갤러리 글 제목, 게임에서 잘한 장면 자랑
+  src: https://gall.dcinside.com/mgallery/board/view/?id=marvelrivals&no=21875
+  best: true
+  text_en: Jarvis, clip what just happened
+  note_en: DC Marvel Rivals gallery title; bragging about a good play
+- text: Clip that Jarvis
+  note: '파생 밈 ''Jarvis Clip That'': 2024-12-18 틱톡 아이언맨 플레이 영상 캡션(230만 조회)'
+  src: https://knowyourmeme.com/memes/jarvis-clip-that
+  note_en: 'Spin-off ''Jarvis Clip That'': 2024-12 TikTok gameplay caption (2.3M views)'
+- text: 'Jarvis clip that #marvelrivals #superiorironman #marvelrivalsironman #marvel'
+  note: '파생 밈 ''Jarvis Clip That'': 틱톡 게임 플레이 영상 캡션'
+  src: https://knowyourmeme.com/memes/jarvis-clip-that
+  note_en: 'Spin-off ''Jarvis Clip That'': TikTok gameplay caption'
+- text: 자비스, 방금 그거 클립 따놔.webp
+  note: 디시 갤러리 글 제목, 방금 나온 명장면을 자비스에게 시키는 말투로 올림
+  src: https://gall.dcinside.com/mgallery/board/view/?id=aoegame&no=27779456
+  text_en: Jarvis, clip what just happened.webp
+  note_en: 'DC gallery title: asking ''Jarvis'' to clip a great moment'

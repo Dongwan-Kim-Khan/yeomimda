@@ -1,0 +1,109 @@
+id: pizza-time
+name:
+  ko: Pizza time
+  en: Pizza Time
+aliases:
+- 피자 타임
+- 스파이더맨 피자 타임
+kind: scene
+origin:
+  region: global
+  source: 스파이더맨 2 (영화)
+  year: 2004
+  who: 피터 파커(토비 맥과이어 분)
+  line: Pizza time!
+  look: 피자 상자를 안고 사무실에 들어와 웃으며 'Pizza time!'이라고 말하는 장면
+  verified: checked
+  src: https://knowyourmeme.com/memes/pizza-time
+  src2: https://namu.wiki/w/%EC%8A%A4%ED%8C%8C%EC%9D%B4%EB%8D%94%EB%A7%A8%202
+fetch:
+  query:
+  - Spider-Man 2 Pizza time
+  - 스파이더맨 2 피자 타임
+  urls:
+  - url: https://www.youtube.com/watch?v=o4ZhrJFWpuU
+    start: '3:00.5'
+    end: '3:03.2'
+    note: 피터 파커가 피자 상자 더미를 들고 사무실에 들어서며 'Pizza time.'이라고 말하는 장면
+  local: null
+meaning: 피자나 야식 먹을 시간이 왔다고 신나게 알리는 말
+explain: 2004년 영화 〈스파이더맨 2〉 초반에서 피자 배달 알바를 하는 피터 파커(토비 맥과이어)가 손님에게 피자를 건네며 하는 대사다. 2010년대 초부터 유튜브 리믹스 영상으로 퍼졌고 레딧에서
+  짤로도 쓰였다. 피자가 도착했거나 야식을 먹기 시작할 때 쓴다.
+meaning_en: A cheerful way to announce that it's time for pizza or a late-night snack
+emotion:
+- 유쾌함
+- 반가움
+- 기대감
+use_when:
+- 야근이나 조별과제를 마치고 드디어 피자를 시켰을 때
+- 주말 밤 영화 틀어 놓고 야식 상자를 열 때
+- 배달 앱 도착 알림을 받고 현관문으로 뛰어갈 때
+- 힘든 하루를 버틴 친구에게 저녁 메뉴를 제안할 때
+use_when_en:
+- When finally ordering pizza after overtime or a long group project
+- When opening late-night food boxes before starting a weekend movie
+- When dashing to the door as the delivery alert pops up
+- When cheering up a tired friend with dinner plans
+avoid:
+- 실제 배달 기사에게 무리한 요구를 하는 영상
+- 상업 음식점 광고에 영화 장면을 허가 없이 쓰기
+avoid_en:
+- Videos pressuring or mocking real delivery couriers
+- Using the film clip in commercial restaurant ads without licensing
+swap:
+  keep:
+  - 해맑게 미소 지으며 던지는 짧은 한마디
+  - 피자 상자를 안고 들어오는 포즈
+  change:
+  - 피자 대신 먹으러 가는 메뉴
+  - 기다리던 쉬는 시간
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 상자를 탁 내려놓는 동작에 1.5초쯤 짧게 끼워 넣으면 리듬이 산다.
+  example:
+    situation: 중간고사 마지막 과목 끝나고 동기들이랑 배달 피자 열 때
+    text: Pizza time!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 배급사와 제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 토비 맥과이어
+  - 피터 파커
+  works:
+  - 스파이더맨 2
+  situations:
+  - 배달
+  - 야식
+  - 퇴근
+  - 알바
+  see:
+  - 피자 상자
+  - 남자
+  - 웃는 얼굴
+  - 사무실
+  topic:
+  - 영화
+  - 영어권 밈
+  - 말투·대사
+  - 음식
+  from:
+  - 스파이더맨
+  find:
+  - 토비 맥과이어 피자 배달 짤
+  - 스파이더맨 피자 상자 장면
+  - 야식 먹을 때 쓰는 영어 밈
+  - Pizza time 원본

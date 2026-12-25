@@ -1,0 +1,129 @@
+id: agidari-godari
+name:
+  ko: 아기다리 고기다리
+  en: Waiting and waiting
+aliases:
+- 아기다리 고기다리 던데이트
+- 고교얄개 명대사
+kind: line
+origin:
+  region: kr
+  source: 고교얄개 (영화)
+  year: 1977
+  who: null
+  line: 아기다리 고기다리 던데이트!
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EA%B3%A0%EA%B5%90%EC%96%84%EA%B0%9C
+  src2: https://www.wikitree.co.kr/articles/1003501
+fetch:
+  query:
+  - 고교얄개 아기다리 고기다리
+  urls:
+  - url: https://www.youtube.com/watch?v=sVar682qxtQ
+    start: '0:46.3'
+    end: '0:53.2'
+    note: '영화 고교얄개에서 ''아기다리고기다리던 데이트'' 대사가 나오는 원본 장면 (자막: 아기다리고기다리던 데이트 왔어)'
+  local: null
+meaning: 기다리던 데이트를 말장난으로
+explain: 영화 〈고교얄개〉의 대사 '아기다리 고기다리 던데이트!'. 기다리던 데이트를 말장난으로 부른 것으로, 기다리던 일을 앞두고 들뜰 때 쓴다.
+meaning_en: Wordplay for something you've been waiting and waiting for, like a long-awaited date.
+emotion:
+- 설렘
+- 장난
+use_when:
+- 기다리던 일 앞두고
+- 기다리던 택배가 드디어 집 앞에 도착했을 때
+- 방학이 시작되는 첫날 아침을 맞았을 때
+- 월급날 아침 입금 알림이 울릴 때
+use_when_en:
+- Right before something you've been waiting for
+- When the package you've been waiting for finally arrives
+- When the first morning of vacation finally arrives
+- When the payday deposit notification pings in the morning
+avoid:
+- 기다림이 없는 평범한 장면에 쓰기
+- 영화 원본 장면을 길게 쓰기(저작권)
+- 말장난 맛이 없게 '기다리던 데이트'만 평서문으로 쓰기
+avoid_en:
+- Ordinary scenes with no waiting involved
+- Using a long piece of the original movie scene (copyright)
+- Plain 'the date I waited for' wording that loses the wordplay
+swap:
+  keep:
+  - 말장난
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자로 2초. 기다리던 일(약속·택배·시험 끝) 직전 컷에 말장난 문구를 박에 맞춰 띄운다. 소리 없음.
+  example:
+    situation: 주말 약속만 보고 버틴 한 주
+    text: 아기다리 고기다리 던데이트!
+    situation_en: A week survived only for the weekend plans
+    text_en: 아기다리 고기다리 (long-awaited) date!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 이승현
+  - 김정훈
+  - 하명중
+  - 정윤희
+  - 석래명(감독)
+  works:
+  - 고교얄개(1977)
+  situations:
+  - 데이트
+  - 기다림
+  - 말장난
+  - 설렘
+  - 약속
+  - 옛날 영화
+  - 연애
+  - 기대
+  see:
+  - 데이트
+  topic:
+  - 영화
+  - 연애
+  - 말투·대사
+  from:
+  - 고교얄개
+  find:
+  - 기다리던 데이트
+  - 옛날 영화 대사
+  - 말장난 대사
+  - 데이트 기다릴 때
+  - 설레는 약속
+  - 옛날 유행어
+variants:
+- text: 아기다리 고기다리 던 쌈뽕한 싸제장비 도착
+  note: '유튜브 쇼츠 제목: 기다리던 택배 도착'
+  src: https://www.youtube.com/shorts/HUM5f6jLM0g
+  best: true
+  text_en: The 아기다리 고기다리 (long-awaited) cool civilian-bought gear has arrived
+  note_en: 'YouTube Shorts title: awaited package arrives'
+- text: 아기다리 고기다리 던 금요일입니다 영단어와 함께 하루만 더 힘내요!
+  note: 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/dvhQzTbwm1s
+  text_en: It's the 아기다리 고기다리 (long-awaited) Friday! One more day, with some English words!
+  note_en: YouTube Shorts title
+- text: 아기다리 고기다리 던 문해교실 드디어 개강♡
+  note: 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/7jR_aI6avng
+  text_en: The literacy class I 아기다리 고기다리 (waited and waited for) finally opens ♡
+  note_en: YouTube Shorts title

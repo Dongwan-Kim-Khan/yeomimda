@@ -1,0 +1,108 @@
+id: na-yeogi-itgo
+name:
+  ko: 나 여기 있고 너 거기 있지
+  en: I'm here, and you're there (The King and the Clown)
+aliases:
+- 나 여기 있고 너 거기 있어
+- 왕의 남자 장님 놀이
+- 장생 공길 장님 놀이
+kind: scene
+origin:
+  region: kr
+  source: 왕의 남자 (영화)
+  year: 2005
+  who: 장생(감우성 분), 공길(이준기 분)
+  line: 나 여기 있고 너 거기 있어? / 아, 나 여기 있고 너 거기 있지.
+  look: 언덕 소나무 아래에서 장생과 공길이 막대기를 들고 앞이 안 보이는 척 더듬으며 서로의 자리를 확인하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%99%95%EC%9D%98%20%EB%82%A8%EC%9E%90
+  src2: https://www.hankookilbo.com/news/article/201902081718013581
+fetch:
+  query:
+  - 왕의 남자 나 여기 있고 너 거기 있지
+  urls:
+  - url: https://www.youtube.com/watch?v=VQ1dPHLRhW8
+    start: '1:41.8'
+    end: '1:47.4'
+    note: 언덕 소나무 아래에서 장생과 공길이 장님 놀이를 하며 '나 여기 있고 너 거기 있어? / 나 여기 있고 너 거기 있지'를 주고받는 장면
+  local: null
+meaning: 서로 떨어져 있거나 엇갈린 상태를 장난스럽고 애틋하게 확인하는 말
+explain: 영화 〈왕의 남자〉(2005)에서 광대 장생(감우성)과 공길(이준기)이 장님 놀이를 하며 주고받는 대사다. 예능에서도 이 장면을 따라 한 패러디가 나왔다. 서로 어디 있는지 장난스럽게
+  확인할 때 쓴다.
+meaning_en: A playful yet poignant call-and-response from The King and the Clown (2005), used when two people are
+  separated or checking each other's spot.
+emotion:
+- 장난
+- 애틋함
+- 거리감
+use_when:
+- 인파 속에서 일행을 놓쳐 통화로 위치를 찾을 때
+- 각자 다른 출구에서 기다리다 뒤늦게 알았을 때
+- 장거리 연애나 타지 생활 중인 친구에게 안부를 전할 때
+- 게임에서 팀원과 엉뚱하게 반대 방향으로 갔을 때
+use_when_en:
+- Losing a friend in a crowd and checking locations over the phone
+- Realizing you're each waiting at a different subway exit
+- Checking in with a long-distance partner or friend in another city
+- Splitting up the wrong way on the map in a co-op game
+avoid:
+- 시각장애인을 흉내 내거나 희화화하는 연출
+- 실제 실종·조난 등 심각한 상황을 다루는 영상
+avoid_en:
+- Imitating or mocking visually impaired people
+- Content about real missing-person or emergency situations
+swap:
+  keep:
+  - 묻고 답하는 두 줄 리듬
+  change:
+  - '''여기''·''거기'' 자리에 들어갈 실제 장소'
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 약 5.6초. 두 사람의 주고받기를 끊지 말고 그대로 둔다. 엇갈린 지도 캡처를 겹치면 이해가 빠르다.
+  example:
+    situation: 서로 다른 지하철 출구에서 기다리고 있을 때
+    text: 나 3번 출구 있고 너 6번 출구 있지
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 제작사·배급사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 감우성
+  - 이준기
+  - 장생
+  - 공길
+  works:
+  - 왕의 남자
+  situations:
+  - 엇갈림
+  - 위치 확인
+  - 거리감
+  - 추억
+  see:
+  - 소나무 언덕
+  - 한복 입은 두 남자
+  - 막대기
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 왕의 남자
+  find:
+  - 감우성 이준기 장님놀이
+  - 왕의 남자 언덕 명대사
+  - 나 여기 있고 너 거기 있어
+  - 광대 두 명 대사

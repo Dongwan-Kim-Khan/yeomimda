@@ -1,0 +1,106 @@
+id: aigo-museowora
+name:
+  ko: 아이고, 무서워라
+  en: Oh my, I'm so scared (King Gwanggaeto)
+aliases:
+- 풍발 아이고 무서워라
+- 광개토태왕 아이고 무서워라
+- 정호근 아이고 무서워라
+kind: scene
+origin:
+  region: kr
+  source: 광개토태왕 (KBS1 대하드라마)
+  year: 2011
+  who: 풍발(정호근 분)
+  line: 아이고~ 무서워라!
+  look: 두건을 쓴 장수가 눈과 입을 동그랗게 열고 놀란 척하는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%ED%92%8D%EB%B0%9C
+  src2: https://namu.wiki/w/%EC%97%AC%EC%84%9D%EA%B0%9C
+fetch:
+  query:
+  - 광개토태왕 풍발 아이고 무서워라
+  urls:
+  - url: https://www.youtube.com/watch?v=AznBp3IK8K4
+    start: '0:18.8'
+    end: '0:22.2'
+    note: 풍발이 눈을 동그랗게 뜨고 '아이고 무서워라'를 말하는 장면
+  local: null
+meaning: 허세 부리는 사람을 놀리는 겁먹은 척
+explain: KBS1 대하드라마 〈광개토태왕〉에서 풍발이 상대 장수 여석개가 큰소리치자 눈을 크게 뜨며 한 말. 하나도 무섭지 않다는 비꼼이다. 큰소리치는 사람을 놀릴 때 쓴다.
+meaning_en: A general's mock terror in reply to a boast; used to tease someone who is bluffing.
+emotion:
+- 비꼼
+- 조롱
+- 웃김
+use_when:
+- 친구가 '내일부턴 진짜 열심히 한다'고 선언했을 때
+- 후배가 '다음 대회엔 내가 이긴다'고 큰소리쳤을 때
+- 게임에서 상대가 '이번엔 다 부숴 주겠다'고 채팅을 쳤을 때
+- 룸메이트가 '나 오늘부터 일찍 일어난다'고 말했을 때
+use_when_en:
+- When a friend declares they'll start working hard tomorrow
+- When a junior swears they'll win the next contest
+- When an opponent in a game types 'I'll crush you this time'
+- When a roommate says they'll wake up early from today
+avoid:
+- 정말 위협을 느끼는 상대에게 쓰기
+- 진지하게 사과를 받아야 하는 자리
+avoid_en:
+- Using it on someone who is truly threatening you
+- Moments when a serious apology is due
+swap:
+  keep:
+  - 눈을 동그랗게 뜬 얼굴
+  change:
+  - 큰소리치는 내용
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 3초 안팎, 원래 소리 그대로. 앞에 큰소리치는 자막을 1초 먼저 보여 준다.
+  example:
+    situation: 친구가 '내일부터 매일 운동한다'고 말했을 때
+    text: 아이고, 무서워라
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 정호근
+  - 방형주
+  works:
+  - 광개토태왕
+  situations:
+  - 비꼼
+  - 허세
+  - 놀림
+  - 큰소리
+  see:
+  - 두건
+  - 놀란 얼굴
+  - 클로즈업
+  - 남자
+  topic:
+  - 드라마
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 광개토태왕
+  find:
+  - 두건 쓴 장수가 놀란 척
+  - 아이고 무서워라 짤
+  - 정호근 놀란 표정
+  - 겁먹은 척하는 짤
+  - 허세 놀리는 짤

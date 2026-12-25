@@ -1,0 +1,133 @@
+id: brag-my-kid
+name:
+  ko: 우리 애 자랑 좀 할게요
+  en: null
+aliases:
+- 우리 애 자랑 좀 할게요
+- 댓글 예쁘게 써줘
+- 내 남편인데 자랑할 게 있다거든
+- 권또또 댓글 예쁘게
+- 댓글 좀 예쁘게 써라
+- 댓글 예쁘게 달아라
+- 얘들아 댓글 예쁘게 달아라
+kind: format
+origin:
+  region: global
+  source: 해외 틱톡 영상에서 시작한 것으로 보임
+  note: 남자친구가 키우는 식물을 소개하는데, 여자친구가 뒤에서 '멋지다고 말해줘' 하며 흐뭇하게 반응하는 방식.
+  year: 2025
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/87
+fetch:
+  query:
+  - 우리 애 자랑 좀 할게요
+  urls:
+  - url: https://www.youtube.com/watch?v=pgC_wmEaTHI
+    start: '0:00.0'
+    end: '0:07.6'
+    note: 권또또 KWONTTOTTO(공식) — 한국 유행의 시작인 권또또 본인 채널 '우리 애 자랑 좀 할게요'(37초, 2025-06-27). 뒤에 선 남자가 반지·부츠 만든 걸 소개하고 '댓글
+      예쁘게 써줘'로 끝남.
+  - url: https://www.youtube.com/watch?v=uOfuOTotPq8
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=ZPj3zwI8x98
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 수줍은 사람 대신 자랑해 주며 좋은 댓글을 부탁하는 영상
+explain: 해외 틱톡에서 식물을 소개하는 남자친구를 여자친구가 거들던 영상이 원형으로 꼽힌다. 2025년 여름 권또또가 '댓글 예쁘게 써줘'라는 말로 옮겨 오며 퍼졌다. 내성적인 연인이나 친구의
+  작품을 대신 자랑할 때 쓴다.
+meaning_en: '''Let me brag about my kid'' — introducing a shy person for them and asking for kind comments; a 2025
+  summer trend from TikTok.'
+emotion:
+- 대신 소개
+- 훈훈
+use_when:
+- 낯 가리는 친구가 직접 만든 것을 내가 대신 소개할 때
+- 동생 그림 실력을 자랑하며 칭찬을 부탁할 때
+- 룸메이트가 만든 노래를 대신 들려줄 때
+- 연인이 처음 구운 빵을 내가 먼저 자랑할 때
+use_when_en:
+- When you introduce a shy friend's handmade thing for them
+- When you show off your sibling's drawing and ask for praise
+- When you share the song your roommate wrote
+- When you brag about your partner's first loaf of bread
+avoid:
+- 수줍은 사람을 억지로 소개해 곤란하게 하기
+- 실제 연인·친구를 동의 없이 올리기
+avoid_en:
+- Forcing a shy person into the spotlight and embarrassing them
+- Posting a real partner or friend without consent
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 뒤에서 한 사람이 '댓글 예쁘게 써 줘' 하고 말한 뒤, 앞사람이 쭈뼛대며 자랑거리를 내민다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-8
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 권또또
+  - NCT WISH 사쿠야·재희
+  works:
+  - 워크맨
+  - 틱톡 원본(식물 소개 영상)
+  situations:
+  - 대신 자랑
+  - 수줍은 사람
+  - 연인
+  - 친구
+  - 반려동물
+  - 취미
+  - 작업물
+  - 칭찬 댓글
+  - 테토녀 에겐남
+  see:
+  - 친구
+  - 식물
+  topic:
+  - 친구
+  - 예능
+  - 인터넷 문화
+  from:
+  - 워크맨
+  - 틱톡
+  find:
+  - 대신 소개해 주는 영상
+  - 댓글 예쁘게 써줘
+  - 내성적인 친구 자랑
+  - 친구 자랑하기
+  - 한마디 부탁하는 영상
+  - 대신 칭찬해 줄게
+variants:
+- text: 내 남편인데 지금 뭐 자랑할게 있다 하거든? 그니깐 댓글 좀 예쁘게 써줘?
+  note: X 글, 대신 자랑해 주며 댓글 부탁
+  text_en: This is my husband and he says he's got something to brag about, so be nice in the comments?
+  note_en: X post asking for kind comments on someone's behalf
+  src: https://x.com/i/status/1942201591693767013
+  best: true
+- text: 우리애긴장했으니까 댓글예쁘게달아라
+  note: X 글, 긴장한 '우리 애' 영상을 올리며
+  text_en: My kid's nervous, so leave nice comments
+  note_en: X post sharing a clip of a nervous favorite
+  src: https://x.com/i/status/1967942731206197659

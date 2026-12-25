@@ -1,0 +1,146 @@
+id: panik-kalm-panik
+name:
+  ko: 패닉·캄·패닉
+  en: Panik Kalm Panik
+aliases:
+- Panik Kalm
+- Panic Calm
+- Meme Man Panik
+- 멘붕 안심 멘붕
+kind: image
+origin:
+  region: global
+  source: Reddit r/memes
+  year: 2020
+  who: Meme Man (Stonks 캐릭터)
+  line: Panik / Kalm / Panik
+  look: 왼쪽 열에 3개의 흰 글자 칸, 오른쪽 열에 흔들리는 당황 표정(Panik)·평온한 표정(Kalm)·다시 크게 당황한 표정(Panik)이 3단 배치된 세로 표.
+  verified: web
+  src: https://knowyourmeme.com/memes/panik-kalm
+  src2: https://imgflip.com/meme/Panik-Kalm-Panik
+fetch:
+  query:
+  - Panik Kalm Panik template
+  - 패닉 캄 패닉 짤
+  urls:
+  - url: https://imgflip.com/meme/Panik-Kalm-Panik
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/3qqcim.png
+  page: https://imgflip.com/meme/Panik-Kalm-Panik
+  file: cache/_templates/panik-kalm-panik.png
+  size:
+  - 640
+  - 881
+  blank: true
+  animated: false
+  boxes:
+  - name: 첫 위기 (패닉)
+    x: 0.025
+    y: 0.02
+    w: 0.435
+    h: 0.305
+    style: dark
+    align: center
+    valign: middle
+  - name: 잠깐 안심 (캄)
+    x: 0.025
+    y: 0.355
+    w: 0.435
+    h: 0.305
+    style: dark
+    align: center
+    valign: middle
+  - name: 더 큰 위기 (패닉)
+    x: 0.025
+    y: 0.69
+    w: 0.435
+    h: 0.295
+    style: dark
+    align: center
+    valign: middle
+  caption: null
+  note: 왼쪽 3칸 흰 여백 표준 빈 틀.
+meaning: 놀람, 안심, 더 큰 놀람을 잇는 세 칸 짤
+explain: 3D 캐릭터 Meme Man에서 파생된 영어권 짤이다. 위에서부터 Panik, Kalm, Panik 칸 옆에 상황을 적어 안심하자마자 일이 더 커지는 흐름을 만든다. 한숨 돌렸다가 반전을
+  맞았을 때 쓴다.
+meaning_en: 'A three-panel meme: panic, calm, then even bigger panic'
+emotion:
+- 당황
+- 안심
+- 멘붕
+- 반전
+use_when:
+- 알람을 놓친 줄 알았는데 주말이었다가 알바 대타가 떠올랐을 때
+- USB를 잃어버려 놀랐다가 찾았는데 파일이 비어 있을 때
+- 시험 범위를 잘못 본 줄 알았다가 맞았는데 시험이 오늘일 때
+- 택배가 안 와 놀랐다가 완료 문자를 봤는데 주소가 옛집일 때
+use_when_en:
+- When you oversleep, relax because it's Saturday, then recall your cover shift
+- When you find your lost USB but it's empty
+- When you studied the right chapters but the exam is today
+- When your package shows delivered, to your old address
+avoid: []
+swap:
+  keep:
+  - Panik / Kalm / Panik 철자와 3단 표정 리듬
+  change:
+  - 왼쪽 1~3칸 상황 설명
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: null
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 3D 밈 캐릭터(Meme Man)에서 파생된 이미지예요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: Kalm panik 이상으로 못버티겠는게 티어표야
+  note: 디시 버튜버 갤러리 글 본문. 안심했다가 다시 불안해지는 걸 이 짤 낱말로 표현
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kizunaai&no=1859425
+  best: true
+  text_en: What I can't bear, even more than Kalm→panik, is the tier list
+  note_en: 'DC VTuber gallery post: relief turning back to anxiety'
+- text: You need to pee / Finally you reach the bathroom / You're dreaming.
+  note: 2020년 2월 레딧에서 2.4만 점 받은 글자
+  src: https://knowyourmeme.com/memes/panik-kalm
+  note_en: 'Know Your Meme: text that got 24K points on Reddit, Feb 2020'
+- text: When the mother comes home and you haven't done dishes / You're a burglar / You're a burglar.
+  note: 2020년 2월 레딧 첫 사례로 소개된 3칸 글자(패닉/캄/패닉)
+  src: https://knowyourmeme.com/memes/panik-kalm
+  note_en: 'Know Your Meme: Feb 2020 first Reddit example, 3 panels (panic/kalm)'
+- text: You're in an airplane and the engine noise is making it hard to sleep; The engines turn off and it's quieter;
+    The engines turned off
+  note: imgflip 템플릿 페이지 대표 짤 글자
+  src: https://imgflip.com/meme/Panik-Kalm-Panik
+  note_en: imgflip template page top meme text
+labels:
+  see:
+  - 얼굴
+  - 표
+  topic:
+  - 비교·대결
+  find:
+  - 당황했다 안심했다
+  - 세 칸 표정
+  - 감정 롤러코스터
+  - 위기 후 반전
+  - 놀랐다가 침착
+  - 다시 놀람
+  - 3컷 반응
+  - 안심했는데 또 위기

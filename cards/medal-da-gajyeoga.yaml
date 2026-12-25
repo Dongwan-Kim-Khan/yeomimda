@@ -1,0 +1,102 @@
+id: medal-da-gajyeoga
+name:
+  ko: 그냥 개최국이 메달 다 가져가라고 하자
+  en: Just Let the Host Country Take All the Medals
+aliases:
+- 그냥 개최국 중국이 메달 모두 가져가라고 하자
+- 그냥 중국이 메달 모두 가져가라고 하자
+- 개최국이 메달 다 가져가
+kind: line
+origin:
+  region: kr
+  source: 서울신문 온라인 기사 (2022년 2월, 삭제됨)
+  year: 2022
+  who: 신문사 기자
+  line: 그냥 개최국 중국이 메달 모두 가져가라고 하자
+  look: 같은 문장을 10번 되풀이해 올린 뉴스 기사 문구
+  verified: web
+  src: https://namu.wiki/w/%EA%B7%B8%EB%83%A5%20%EA%B0%9C%EC%B5%9C%EA%B5%AD%20%EC%A4%91%EA%B5%AD%EC%9D%B4%20%EB%A9%94%EB%8B%AC%20%EB%AA%A8%EB%91%90%20%EA%B0%80%EC%A0%B8%EA%B0%80%EB%9D%BC%EA%B3%A0%20%ED%95%98%EC%9E%90
+  src2: https://www.mediaus.co.kr/news/articleView.html?idxno=238671
+fetch:
+  query:
+  - 그냥 개최국 중국이 메달 모두 가져가라고 하자
+  - 메달 다 가져가라고 하자
+  urls: []
+  local: null
+meaning: 판정이 편파적일 때 해탈한 듯 체념하며 던지는 말
+explain: 2022년 베이징 동계올림픽 쇼트트랙 남자 1,000m 준결승 실격 판정 뒤, 서울신문의 한 기자가 같은 문장을 본문에 10번 되풀이해 송고했다가 삭제된 기사에서 나왔다. 규칙이나 심판이
+  한쪽으로만 기울어 어이가 없을 때 쓴다.
+meaning_en: From a 2022 deleted newspaper article that repeated one frustrated line ten times after controversial
+  Olympic short-track disqualifications.
+emotion:
+- 체념
+- 분노
+- 황당
+use_when:
+- 게임 대회나 동네 체육대회 판정이 주최 측에만 유리해 보일 때
+- 규칙을 자기 편한 대로만 바꾸는 상사를 보고 해탈했을 때
+- 뽑기나 경품 행사에서 아는 사람만 계속 당첨되는 것 같을 때
+- 기울어진 운동장 같은 경쟁을 체념하며 받아칠 때
+use_when_en:
+- When a local tournament's calls only favor the hosting team
+- When a boss keeps rewriting the rules in their own favor
+- When an event giveaway somehow keeps landing on insiders
+- Sighing with resignation at an obviously tilted competition
+avoid:
+- 특정 나라나 국민 전체를 싸잡아 비하하는 영상이나 글
+- 확인되지 않은 승부조작 의혹을 사실처럼 단정 짓는 일
+avoid_en:
+- Attacking an entire country or its people based on sports calls
+- Stating unproven match-fixing claims as confirmed fact
+swap:
+  keep:
+  - 같은 문장을 거듭 복붙한 해탈 말투
+  change:
+  - 개최국·메달 자리(상대·상품·우승)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 같은 문장을 서너 번 이어 붙이면 원래 기사 느낌이 더 잘 산다.
+  example:
+    situation: 회사 체육대회에서 임원 팀에만 계속 보너스 점수를 줄 때
+    text: 그냥 임원 팀이 상금 모두 가져가라고 하자
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2022-02
+risk:
+  level: low
+  note: 삭제된 신문 기사 문구라서 기사 캡처 화면 대신 글자 패러디로만 쓰는 게 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 편파 판정
+  - 체념
+  - 해탈
+  - 반복
+  see:
+  - 반복되는 문장
+  - 해탈한 댓글 글자
+  topic:
+  - 뉴스
+  - 스포츠
+  - 말투·대사
+  from:
+  - 서울신문
+  - 2022 베이징 동계올림픽
+  find:
+  - 베이징 올림픽 기사 10번 반복
+  - 쇼트트랙 편파 판정 기사
+  - 삭제된 서울신문 기사
+  - 그냥 쟤가 다 가져가라
+  - 복붙 해탈 뉴스

@@ -1,0 +1,102 @@
+id: onoranom
+name:
+  ko: 오놀아놈
+  en: Onoranom (Oh, someone who knows how to have fun?)
+aliases:
+- 오~ 놀 줄 아는 놈인가
+- 상스치콤
+- 오우 놀 줄 아는 놈인가
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 리그 오브 레전드 갤러리 게시글 (2017)
+  year: 2017
+  who: null
+  line: 오우~ 놀 줄 아는 놈인가?
+  look: 햄버거 메뉴를 줄여 주문하면 점원이 속으로 감탄한다는 과장된 상황극에서 나온 문장
+  verified: web
+  src: https://namu.wiki/w/%EC%98%A4%EB%86%80%EC%95%84%EB%86%88
+  src2: https://www.topstarnews.net/news/articleView.html?idxno=600516
+fetch:
+  query:
+  - 오놀아놈 뜻
+  - 오놀아놈 상스치콤
+  urls: []
+  local: null
+meaning: '''오~ 놀 줄 아는 놈인가''를 줄여 장난스레 칭찬하는 말'
+explain: 2017년 12월 1일 디시인사이드 리그 오브 레전드 갤러리에 올라온 글에서 '상스치콤'처럼 말을 줄이는 사람을 보고 점원이 속으로 '오우~ 놀줄아는 놈인가?'라고 생각한다는 대목이 화제가
+  되며 생겼다. 이후 줄임말 신조어로 번져, 친구가 예상 밖의 센스를 보일 때 능청스럽게 치켜세우며 쓴다.
+meaning_en: A Korean slang acronym from a 2017 satirical post about ordering 'Sangseuchikom' at McDonald's, meaning
+  'Oh, someone who knows how to have fun?' and used teasingly to praise someone's wit.
+emotion:
+- 감탄
+- 장난
+- 능청
+use_when:
+- 조용하던 동기가 회식에서 숨겨 둔 노래 실력을 뽐낼 때
+- 알바 동료가 사장님 없는 틈에 기막힌 농담을 날릴 때
+- 친구가 딱 맞는 숨은 맛집을 찾아냈을 때
+- 누군가 유행어나 밈을 타이밍 좋게 받아칠 때
+use_when_en:
+- When a quiet classmate suddenly nails karaoke at a gathering
+- When a coworker cracks the perfect joke while the boss is away
+- When a friend finds a surprisingly great hidden restaurant
+- When someone lands a meme or slang comeback at the exact right moment
+avoid:
+- 격식을 차려야 하는 직장 상사나 교수님과의 대화
+- 오래된 줄임말을 요즘 신조어처럼 내세우는 광고
+avoid_en:
+- Formal conversations with bosses or professors
+- Ads presenting a dated 2017 acronym as brand-new slang
+swap:
+  keep:
+  - 줄임말 특유의 뻔뻔한 톤
+  - 능청스러운 칭찬
+  change:
+  - 칭찬할 행동이나 센스
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 풀어 쓴 원문 '오~ 놀 줄 아는 놈인가'를 작은 괄호 자막으로 달면 모르는 사람도 바로 웃는다.
+  example:
+    situation: 친구가 생일 케이크 대신 치킨에 초를 꽂아 들고 왔을 때
+    text: 오놀아놈~ 좀 치는데?
+tts:
+  ok: true
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 흔한 줄임말 유행어라 저작권 부담 없이 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 칭찬
+  - 센스
+  - 줄임말
+  - 유머
+  see:
+  - 텍스트
+  - 자막
+  - 채팅창
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  - 인터넷 문화
+  - 친구
+  from:
+  - 리그 오브 레전드 갤러리
+  find:
+  - 오 놀 줄 아는 놈인가 줄임말
+  - 만반잘부 인싸 신조어
+  - 상스치콤이랑 같이 나오는 말
+  - 햄버거 줄임말 주문 썰

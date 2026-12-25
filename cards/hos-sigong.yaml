@@ -1,0 +1,114 @@
+id: hos-sigong
+name:
+  ko: 시공의 폭풍은 정말 최고야
+  en: The Nexus is the best!
+aliases:
+- 시공조아
+- 히오스 낚시
+kind: line
+origin:
+  region: kr
+  source: 히어로즈 오브 더 스톰 (트레이서 소개 시네마틱)
+  year: 2016
+  who: 트레이서
+  line: 시공의 폭풍은 정말 최고야!
+  look: 게임 배경인 소용돌이(시공의 폭풍) 이미지나 다운로드 링크로 낚는 게시물
+  verified: checked
+  src: https://namu.wiki/w/%EC%8B%9C%EA%B3%B5%EC%9D%98%20%ED%8F%AD%ED%92%8D
+  src2: https://namu.wiki/w/%EA%B3%A0%EA%B8%89%20%EB%A0%88%EC%8A%A4%ED%86%A0%EB%9E%91
+fetch:
+  query:
+  - 히어로즈 오브 더 스톰 트레이서 트레일러
+  - 시공의 폭풍은 정말 최고야
+  urls:
+  - url: https://www.youtube.com/watch?v=BQuab2ivCew
+    start: '0:43.3'
+    end: '0:46.6'
+    note: 히어로즈 오브 더 스톰 — 공식 트레이서 트레일러에서 '시공의 폭풍은 정말 최고야'라고 말하는 장면
+  local: null
+meaning: 히오스를 억지로 찬양하며 링크로 낚는 대표 멘트
+explain: 게임 〈히어로즈 오브 더 스톰〉(히오스)의 트레이서 소개 영상 대사다. 흥행이 부진한 히오스를 '고급 레스토랑'이라 비꼬며 글에 설치 링크를 숨기던 낚시글에 '시공조아'와 함께 붙어 굳었다.
+  상관없는 이야기를 갑자기 게임 홍보로 틀 때 쓴다.
+meaning_en: A Tracer trailer line from Heroes of the Storm paired with ironic 'high-end restaurant' jokes and bait-and-switch
+  download links.
+emotion:
+- 황당
+- 장난
+- 자조
+- 웃김
+use_when:
+- 진지한 썰처럼 시작하다가 갑자기 엉뚱한 동아리·게임 홍보로 틀 때
+- 친구에게 꿀팁 링크라며 웃긴 짤이나 다른 페이지로 낚을 때
+- 인기가 식은 옛날 게임을 괜히 거창하게 찬양하며 놀릴 때
+- 단체방에서 뜬금없이 내 취미를 끼워 팔 때
+use_when_en:
+- When starting a serious story only to pivot into a shameless game or club plug
+- When baiting a friend with a 'helpful link' that opens something ridiculous
+- When sarcastically hyping up an old game whose popularity faded
+- When shoehorning your niche hobby into an unrelated group chat
+avoid:
+- 진짜 긴급 공지나 안내 링크에 낚시 섞기
+- 실제 게임 화면이나 트레일러를 상업 광고에 쓰기
+avoid_en:
+- Putting bait-and-switch links inside urgent notices or real instructions
+- Using the official trailer clip in commercial ads
+swap:
+  keep:
+  - 시공의 폭풍은 정말 최고야!
+  - 진지한 글 뒤에 갑자기 게임으로 트는 흐름
+  change:
+  - 앞부분의 낚시용 이야기
+  - 마지막에 꽂아 넣는 대상
+edit:
+  layout: band
+  sec: 3.5
+  audio: none
+  note: 앞부분을 최대한 진지하게 편집하다가 한순간에 소용돌이 화면과 문구로 전환하면 재미가 산다.
+  example:
+    situation: 진지하게 연애 상담 글을 쓰는 척하다가 마지막 줄에
+    text: 시공의 폭풍은 정말 최고야!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 게임 트레일러와 음성은 블리자드에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 트레이서
+  works:
+  - 히어로즈 오브 더 스톰
+  situations:
+  - 낚시
+  - 반전 홍보
+  - 자조
+  - 과장 찬양
+  see:
+  - 소용돌이
+  - 히오스 로고
+  - 트레이서
+  topic:
+  - 게임
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 히어로즈 오브 더 스톰
+  find:
+  - 시공조아 원조
+  - 히오스 링크 낚시 멘트
+  - 고급 레스토랑 게임
+  - 시공으로 빨려 들어간다
+variants:
+- text: 그리고 저 또한, 시.공.조.아!
+  note: 히오스 디렉터 앨런 다비리의 발언
+  src: https://namu.wiki/w/%EC%8B%9C%EA%B3%B5%EC%9D%98%20%ED%8F%AD%ED%92%8D
+  text_en: And I too love the Nexus!
+  note_en: Phrase attributed to former director Alan Dabiri

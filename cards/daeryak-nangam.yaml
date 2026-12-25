@@ -1,0 +1,112 @@
+id: daeryak-nangam
+name:
+  ko: 대략 난감
+  en: Daeryak nangam (roughly awkward)
+aliases:
+- 대략 난감이네요
+- 大略難堪
+kind: line
+origin:
+  region: kr
+  source: 2000년대 인터넷 통신어
+  year: null
+  who: 인터넷 이용자
+  line: 대략 난감
+  look: (말뿐인 신조어)
+  verified: web
+  src: https://www.joongang.co.kr/article/2564739
+  src2: https://www.hani.co.kr/arti/society/schooling/127318.html
+fetch:
+  query:
+  - 대략난감 뜻
+  - 대략 난감 유래
+  urls: []
+  local: null
+meaning: 어찌할 바 모를 난처함을 사자성어처럼 줄인 말
+explain: '''대략''과 ''난감''을 붙여 사자성어처럼 쓴 인터넷 말이다. 2006년 드라마 〈궁〉에서 주인공의 대사로 나왔고, 신문에서도 청소년 말투의 예로 소개했다. 이러지도 저러지도 못하는
+  곤란한 상황을 가볍게 넘길 때 쓴다.'
+meaning_en: A four-syllable internet phrase blending 'roughly' and 'awkward' in the style of a classical idiom.
+emotion:
+- 당황
+- 난처
+- 머쓱
+use_when:
+- 카페 알바 마감 직전에 단체 손님 열 명이 한꺼번에 들어왔을 때
+- 모임 회비를 걷었는데 총무가 누구 것인지 헷갈린다고 할 때
+- 앞자리 사람 이름을 까먹었는데 상대가 먼저 반갑게 안부를 물을 때
+- 이사 짐을 다 쌌는데 새집 비밀번호가 안 눌릴 때
+- 온라인 발표 화면 공유 중에 개인 카톡 알림이 크게 떴을 때
+use_when_en:
+- When a group of ten walks in right before closing shift at a cafe
+- When the treasurer forgets who paid for the group dinner
+- When someone greets you warmly and you have completely forgotten their name
+- When the keypad code fails right after you move all your boxes outside
+- When a personal chat popup appears during screen share
+avoid:
+- 법률·계약 분쟁처럼 심각한 손해가 오가는 공문서
+- 진짜 사자성어를 외워야 하는 시험 해설
+avoid_en:
+- Serious legal notices or formal contract disputes
+- Exam guides teaching authentic four-character idioms
+swap:
+  keep:
+  - 사자성어 같은 네 글자 어감
+  change:
+  - 앞뒤의 난처한 상황 설명
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 어색한 정적이 흐르는 순간 붓글씨 풍 자막으로 띄워 주면 사자성어 느낌이 살아난다.
+  example:
+    situation: 팀장이 회의 중에 아재 개그를 치고 반응을 기다릴 때
+    text: 분위기 대략 난감
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2006'
+risk:
+  level: low
+  note: 관용구처럼 굳어진 유행어라 저작권 부담 없이 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 궁
+  situations:
+  - 난처
+  - 당황
+  - 곤란
+  - 머쓱
+  see:
+  - 자막
+  - 텍스트
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 드라마
+  from:
+  - 인터넷 커뮤니티
+  find:
+  - 사자성어 아닌 네 글자 난처 표현
+  - 드라마 궁 채경 통신어
+  - 이러지도 저러지도 못할 때 옛말
+  - 대략 난감하네
+variants:
+- text: ‘대략난감’이 사자성어? 대략난감일세
+  note: 2007년 중앙일보 신사자성어 기사 제목
+  src: https://www.joongang.co.kr/article/2564739
+  text_en: '''Daeryak nangam'' is a classical idiom? Now that''s roughly awkward'
+  note_en: 2007 JoongAng Ilbo article headline on faux idioms
+- text: 아이들 말 ‘대략’난감 엄마 아빠, ‘열공’하삼
+  note: 2006년 한겨레 기사 제목
+  src: https://www.hani.co.kr/arti/society/schooling/127318.html
+  text_en: Kids' slang is 'roughly' awkward—Mom and Dad, study hard
+  note_en: 2006 Hankyoreh article headline

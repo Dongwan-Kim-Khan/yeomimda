@@ -1,0 +1,109 @@
+id: bulpyeonhamyeon-jasereul
+name:
+  ko: 불편하면 자세를 고쳐 앉아
+  en: If you're uncomfortable, fix your posture
+aliases:
+- 불편해? 불편하면 자세를 고쳐 앉아
+- 보는 자세가 잘못된 거 아니에요
+- 랄로 자세
+kind: scene
+origin:
+  region: kr
+  source: 인터넷 방송인 랄로 유튜브 〈랄로와 기울어진 마라탕〉
+  year: 2020
+  who: 랄로 (인터넷 방송인)
+  line: 불편해? 불편하면 자세를 고쳐 앉아.
+  look: 선글라스를 쓰고 마라탕을 먹다가 카메라를 보며 태연히 말하는 방송 화면
+  verified: checked
+  src: https://namu.wiki/w/%EB%B6%88%ED%8E%B8%ED%95%98%EB%A9%B4%20%EC%9E%90%EC%84%B8%EB%A5%BC%20%EA%B3%A0%EC%B3%90%20%EC%95%89%EC%95%84
+  src2: https://www.wikitree.co.kr/articles/664103
+fetch:
+  query:
+  - 랄로 불편하면 자세를 고쳐 앉아
+  - 랄로와 기울어진 마라탕
+  urls:
+  - url: https://www.youtube.com/watch?v=_-J-gDPQpNU
+    start: '2:55.2'
+    end: '3:01.5'
+    note: 방송 중 마라탕을 먹다 불편하다는 시청자에게 '불편하면 자세를 고쳐 앉아'라고 받아치는 장면
+  local: null
+meaning: 사소한 불편이나 예민한 시비를 농담으로 태연하게 받아침
+explain: 2020년 인터넷 방송인 랄로가 방송에서 마라탕을 먹다가, 보기 불편하다는 시청자에게 받아친 말이다. '보는 자세가 잘못된 거 아니에요'까지 이어지는 클립이 널리 퍼졌다. 사소한 불평이나
+  트집을 장난스럽게 넘길 때 쓴다.
+meaning_en: A deadpan comeback from Korean streamer Ralo (2020) telling complaining viewers to fix their sitting
+  posture, used to brush off petty nitpicking.
+emotion:
+- 능청
+- 당당
+- 웃김
+use_when:
+- 친구가 사소한 맞춤법이나 영상 색감을 두고 과하게 트집 잡을 때
+- 직장이나 조모임에서 별일 아닌 일로 투덜대는 분위기를 풀 때
+- 유튜브나 릴스 댓글에서 괜히 예민하게 반응하는 말에 장난스럽게 받아칠 때
+- 허리 굽히고 폰 보는 친구에게 진짜 자세 교정을 권하는 농담을 할 때
+use_when_en:
+- When a friend nitpicks something tiny like a typo or video color
+- When lightening the mood after petty grumbling in a team chat
+- When jokingly shrugging off overly sensitive comments
+- When literally teasing a slouching friend to sit up straight
+avoid:
+- 정당한 불편·피해 호소나 사과가 필요한 공지·해명 영상
+- 거친 욕설 부분을 그대로 두고 어린이·공식 홍보물에 쓰기
+avoid_en:
+- Dismissing genuine grievances, apologies, or harm reports
+- Leaving the profanity uncensored in official promos or kid-friendly content
+swap:
+  keep:
+  - 불편해?
+  - 불편하면 자세를 고쳐 앉아
+  - 보는 자세가 잘못된 거 아니에요
+  change:
+  - 불편해 대신 다른 감정(어색해, 답답해 등)
+edit:
+  layout: hero
+  sec: 6.5
+  audio: original
+  note: 원본 거친 표현은 삐 처리하거나 자막만 순화해서 3~6초 안에 짧게 넣으면 깔끔하다.
+  example:
+    situation: 친구가 편집 1픽셀 어긋났다고 계속 딴지를 걸 때
+    text: 불편해? 불편하면 자세를 고쳐 앉아.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2021
+risk:
+  level: high
+  note: 개인 방송 원본 영상이고 거친 표현이 섞여 있어 쓰기 전 허락이나 묵음 처리를 고려해야 해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 랄로
+  works:
+  - 랄로와 기울어진 마라탕
+  situations:
+  - 트집 대응
+  - 농담 받아치기
+  - 능청
+  - 자세 지적
+  see:
+  - 선글라스 남자
+  - 마라탕
+  - 인터넷 방송 화면
+  - 채팅창
+  topic:
+  - 유튜버·스트리머
+  - 말투·대사
+  from:
+  - 랄로
+  find:
+  - 선글라스 끼고 마라탕 먹는 남자
+  - 불편해 자세 고쳐 앉아 짤
+  - 스트리머 보는 자세 드립
+  - 트집 잡을 때 쓰는 밈

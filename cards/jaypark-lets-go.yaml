@@ -1,0 +1,129 @@
+id: jaypark-lets-go
+name:
+  ko: 박재범 Let's go
+  en: Jay Park, let's go (World Class line)
+aliases:
+- 박재범 월클라인
+- 월클라인
+- 제이팍 렛츠고
+kind: sound
+origin:
+  region: kr
+  source: 릴보이 〈ON AIR〉 (Feat. 로꼬, 박재범 & GRAY), Mnet 〈쇼미더머니 9〉 파이널
+  year: 2020
+  who: 박재범
+  line: Jay Park, let's go
+  look: 〈쇼미더머니 9〉 파이널 무대에서 형광 선이 들어간 검은 재킷의 박재범이 마이크를 잡고 랩하는 클로즈업, 아래 자막에 세계적으로 유명한 이름 셋과 자기 이름
+  verified: checked
+  src: https://namu.wiki/w/ON%20AIR
+  src2: https://www.mt.co.kr/entertainment/2023/08/21/2023082117252136189
+fetch:
+  query:
+  - 릴보이 ON AIR 박재범 Mnet
+  urls:
+  - url: https://www.youtube.com/watch?v=7b3N6Jga48U
+    start: '3:01.5'
+    end: '3:06.9'
+    note: Mnet TV — 〈쇼미더머니 9〉 파이널 〈ON AIR〉 무대에서 박재범의 월클라인 랩 구간
+  local: null
+meaning: 유명한 셋 뒤에 뜬금없는 대상을 끼워 넣어 띄워 주는 말
+explain: 2020년 Mnet 〈쇼미더머니 9〉 파이널에서 릴보이의 〈ON AIR〉에 피처링한 박재범의 랩 구절에서 나왔다. 방탄소년단·봉준호·손흥민 뒤에 자기 이름과 'let's go'를 나란히
+  붙여 '월클라인'으로 화제가 됐다. 유명한 셋 뒤에 뜬금없는 대상을 넣어 웃기게 띄워 줄 때 쓴다.
+meaning_en: From Jay Park's verse on lIlBOI's 2020 SMTM9 track 'ON AIR,' naming three global Korean icons before
+  himself. Used to hype an underdog or random fourth pick.
+emotion:
+- 자신감
+- 뻔뻔
+- 패러디
+- 웃김
+- 자랑
+use_when:
+- 대기업 세 곳 이름 뒤에 동네 가게나 내 알바처를 끼워 넣을 때
+- 친구 네 명이 모여 자기 이름만 거창한 무리에 넣어 장난칠 때
+- 유명 브랜드 대신 가성비 제품 하나를 슬쩍 추천할 때
+- 동아리나 소모임 소개 영상에서 멤버를 과장되게 띄워 줄 때
+- 게임 캐릭터 티어표에 내 애정 캐릭터를 억지로 넣을 때
+use_when_en:
+- When slipping a local shop or your part-time job right after three giant brands
+- When joking with three friends by putting yourself in an elite lineup
+- When playfully slipping a budget pick after three luxury items
+- When over-hyping a member in a club intro video
+- When sneaking your favorite character into an S-tier game list
+avoid:
+- 실제로 비하하려는 대상을 넷째 자리에 넣어 조롱하는 글
+- 상업 영상에 방송 무대나 음원을 허락 없이 그대로 쓰기
+avoid_en:
+- Putting someone in the fourth slot purely to mock or demean them
+- Using the broadcast clip or song audio in commercial videos without permission
+swap:
+  keep:
+  - 유명한 세 가지 나열 + 마지막 한 가지 + 'let's go' 리듬
+  change:
+  - 앞의 거물 셋과 마지막의 반전 대상
+edit:
+  layout: audio_only
+  sec: 5.5
+  audio: original
+  note: 5초쯤. 네 번째 대상이 뜨는 박자에 화면을 확대하거나 사진을 띄우면 웃기다.
+  example:
+    situation: 유명 카페 세 곳 이름 뒤에 우리 집 보리차를 끼워 넣을 때
+    text: 스타벅스, 블루보틀, 투썸, 집 보리차 let's go!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2020-12
+risk:
+  level: high
+  note: 방송 무대와 음원이라 저작권은 방송사와 권리자에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박재범
+  - 릴보이
+  - 손흥민
+  - 봉준호
+  works:
+  - ON AIR
+  - 쇼미더머니 9
+  situations:
+  - 자랑
+  - 과장
+  - 비교
+  - 끼워 넣기
+  - 자기애
+  see:
+  - 공연 무대
+  - 남자 래퍼
+  - 마이크
+  - 가사 자막
+  topic:
+  - 노래
+  - 예능
+  - 말투·대사
+  from:
+  - 쇼미더머니 9
+  - ON AIR
+  find:
+  - 박재범 손흥민 봉준호
+  - 유명한 셋 뜬금없는 하나
+  - 월클라인 렛츠고
+  - 쇼미9 박재범 가사
+  - 뻔뻔한 자기자랑 랩
+variants:
+- text: 아이언맨, 슈퍼맨, 배트맨, 침착맨 렛츠고!
+  note: 커뮤니티 패러디 예시
+  src: https://namu.wiki/w/ON%20AIR
+  text_en: Iron Man, Superman, Batman, CalmDownMan, let's go!
+  note_en: Community parody example
+- text: 롯데리아, 맥도날드, 맘스터치, 석봉토스트 렛츠고!
+  note: 패스트푸드 버전 예시
+  src: https://namu.wiki/w/ON%20AIR
+  text_en: Lotteria, McDonald's, Mom's Touch, Seokbong Toast, let's go!
+  note_en: Fast-food parody example

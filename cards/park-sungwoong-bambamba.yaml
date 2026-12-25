@@ -1,0 +1,160 @@
+id: park-sungwoong-bambamba
+name:
+  ko: 박성웅 바밤바
+  en: null
+aliases:
+- 기승전 바밤바
+- 바밤바 삼행시
+- 바밤바 장인
+- 삼행시빌런
+- 박성웅 삼행시
+kind: line
+origin:
+  region: kr
+  source: 박성웅이 JTBC '아는 형님'에서 처음 선보였으나 방송 못 나간 바밤바 삼행시, 2023-03-22 라디오스타 선공개분에서 직접 밝힘
+  note: 이 삼행시가 인기를 얻어 바밤바 광고 '삼행시빌런' 편까지 찍었고, 2026년 12월에는 모음 쇼츠로 다시 퍼졌다.
+  year: null
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/309
+  src2: https://www.mk.co.kr/news/broadcasting-service/10693177
+fetch:
+  query:
+  - 박성웅 바밤바
+  urls:
+  - url: https://www.youtube.com/watch?v=JGVQ_XR0rJ0
+    start: '0:22.0'
+    end: '0:33.0'
+    note: 아는형님 Knowingbros(공식) — 아는 형님 미방분(2020-10-10) 박성웅 삼행시 '바밤바 시리즈'(145초). 0:24~0:32에 박성웅이 제시어 삼행시를 계속 '바밤바'로
+      끝냄. 밈의 최초 출처인지는 문서에 없어 확인하지 못함.
+  - url: https://www.youtube.com/watch?v=EnFzcXLBPg0
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=xMuCb584Q-Y
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=VoxPBc_6yvU
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=lqdl9pwRNwg
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=OwzP2c9V64Q
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 어떤 삼행시든 '바밤바'로 끝내는 말장난
+explain: 배우 박성웅이 JTBC '아는 형님'에서 선보였지만 제품 이름이라 방송에 나가지 못한 삼행시에서 시작했다. 제시어가 무엇이든 마지막 줄은 아이스크림 '바밤바'가 된다. 무슨 얘기를 해도
+  결론이 같은 상황을 놀릴 때 쓴다.
+meaning_en: A gag where every acrostic poem ends with 'Bambamba', a Korean ice cream
+emotion:
+- 말장난
+- 어이없음
+use_when:
+- 친구가 삼행시를 시켰는데 일부러 엉뚱하게 끝낼 때
+- 무슨 얘기를 해도 결국 같은 결론으로 돌아갈 때
+- 회의가 돌고 돌아 처음 안건으로 끝날 때
+- 뭘 먹을지 한참 고민하다 늘 먹던 걸 시킬 때
+use_when_en:
+- When asked for an acrostic poem and you end it absurdly on purpose
+- When every topic leads back to the same conclusion
+- When a meeting goes in circles and ends where it began
+- When you debate food for ages and order the usual
+avoid:
+- 실존 배우를 조롱하는 쪽으로 쓰기
+- 광고처럼 보이게 아이스크림 이름을 반복하기
+- 삼행시 구조 없이 낱말만 쓰기
+avoid_en:
+- Using it to mock the real actor
+- Repeating the ice cream name so it looks like an ad
+- The word alone, without the three-line acrostic structure
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 삼행시를 한 줄씩 띄우며 앞 두 줄은 진지하게 읽고, 마지막 줄에서 잠깐 멈춘 뒤 '바밤바'만 크게 터뜨린다.
+  example:
+    situation: '''종강'' 삼행시'
+    text: '종: 종일 / 강: 강의 듣고 / 바: 바밤바'
+    situation_en: A three-line acrostic on '종강' (end of term)
+    text_en: '종: all day / 강: in lectures / 바: Bambamba'
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: '2020'
+  note: 2020 아는 형님 미방분에서 시작한 옛날 밈. 2026-12 편집 쇼츠로 다시 돌았을 뿐
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박성웅
+  - 엄정화(놀라운 토요일 반응)
+  works:
+  - MBC 라디오스타(2023-03-22 선공개 미방분)
+  - JTBC 아는 형님 미방분
+  - 해태아이스크림 시모나·바밤바 광고 '삼행시빌런' 편
+  - 컬투쇼
+  - 놀라운 토요일
+  - 유튜브 팅숏 편집 쇼츠
+  situations:
+  - 삼행시
+  - 말장난
+  - 뻔뻔함
+  - 같은 결론
+  - 아이스크림
+  - 아재개그
+  - 예능 미방분
+  see:
+  - 남자
+  - 아이스크림
+  topic:
+  - 예능
+  - 음식
+  - 코미디
+  from:
+  - 아는 형님
+  - 라디오스타
+  find:
+  - 삼행시
+  - 마지막은 바밤바
+  - 아이스크림 말장난
+  - 배우 삼행시
+  - 썰렁 개그
+  - 뭐든 바밤바로
+  - 삼행시 장인
+  - 기승전 아이스크림
+variants:
+- text: 밤으로 뭔 디저트를 만들어도 기승전 바밤바
+  note: 디시 글, 밤 디저트는 결국 바밤바
+  text_en: Whatever chestnut dessert you make, it all ends in Bambamba
+  note_en: 'DC Inside post: every chestnut dessert leads to Bambamba (seen in search results)'
+  src: https://gall.dcinside.com/board/view/?id=baseball_ab2&no=10663637
+  best: true
+- text: 메로나 로우킥 나도 먹을래 바밤바
+  note: 디시 글, '메로나' 삼행시
+  text_en: Me-low kick, ro-I want some too, na-Bambamba
+  note_en: DC Inside three-line acrostic on 'Melona' (seen in search results)
+  src: https://gall.dcinside.com/mini/board/view/?id=soopsosopbj&no=5479282
+- text: 박성웅님 바밤바로 시작하는 3행시 시리즈가 개웃긴데 ㅋㅋ 기승전 바밤바 ㅋㅋ
+  note: 디시 글, 배우의 삼행시 영상 감상
+  text_en: Park Sung-woong's acrostic series is hilarious lol everything ends in Bambamba lol
+  note_en: DC Inside post reacting to the actor's acrostic videos
+  src: https://gall.dcinside.com/mgallery/board/view/?id=123ive&no=15265

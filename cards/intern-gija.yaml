@@ -1,0 +1,116 @@
+id: intern-gija
+name:
+  ko: 인턴기자 주기자
+  en: Intern Reporter Joo (SNL Korea)
+aliases:
+- 주기자
+- 주현영 인턴기자
+- 안녕하세요 인턴기자 주현영입니다
+- SNL 주기자
+kind: scene
+origin:
+  region: kr
+  source: 쿠팡플레이 〈SNL 코리아〉 리부트 시즌1 2회
+  year: 2021
+  who: 주기자(주현영 분)
+  line: 젊은 패기로 신속 정확한 뉴스를 전달한다! 안녕하세요, 인턴 기자 주, 현, 영입니다!
+  look: 회색 정장을 입고 마이크를 든 채 눈을 동그랗게 뜨고 힘주어 인사하는 인턴기자 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%A3%BC%ED%98%84%EC%98%81
+  src2: https://www.hankookilbo.com/news/article/A2021110413240003865
+fetch:
+  query:
+  - 인턴기자 주기자
+  - SNL 주현영 인턴기자 첫 번째 하이라이트
+  urls:
+  - url: https://www.youtube.com/watch?v=PBTjJLrjKcA
+    start: '0:03.5'
+    end: '0:11.6'
+    note: 쿠팡플레이 Coupang Play — '위켄드 업데이트'에서 주현영이 인턴기자로 처음 자기소개하는 장면
+  local: null
+meaning: 의욕만 앞서고 실전엔 약한 사회초년생·발표 초보의 전형
+explain: 2021년 9월 공개된 쿠팡플레이 〈SNL 코리아〉 리부트 시즌1의 '위켄드 업데이트' 코너에서 배우 주현영이 연기한 인턴기자 캐릭터다. 당찬 첫인사와 달리 추가 질문이 들어오면 말을
+  더듬고 눈을 굴리는 디테일이 큰 공감을 얻었다. 대학 발표나 신입 면접처럼 긴장 티가 나는 상황을 묘사할 때 쓴다.
+meaning_en: An overly eager yet easily flustered intern reporter character played by Joo Hyun-young on SNL Korea;
+  used to capture awkward rookie or presentation moments.
+emotion:
+- 긴장
+- 당황
+- 공감
+- 웃김
+use_when:
+- 대학생 조별 과제 발표에서 교수님 질문에 말이 막혔을 때
+- 첫 면접에서 준비한 멘트만 외우고 꼬리질문에 흔들릴 때
+- 신입 사원이 회의 시간에 첫 보고를 맡아 떨릴 때
+- 알바 첫날 손님 질문에 일단 열심히 대답하고 볼 때
+- 자기소개 시간마다 지나치게 비장한 인사를 할 때
+use_when_en:
+- Freezing up during Q&A after a college group presentation
+- Stumbling over follow-up questions in your very first job interview
+- Being visibly nervous giving your first report as a new hire
+- Trying to answer a customer's question confidently on day one of a part-time job
+- Giving an overly intense self-introduction in front of new people
+avoid:
+- 특정 성별이나 신입 직원을 비하·조롱하는 영상
+- 상업 광고나 공모전에 방송 장면 그대로 넣기
+avoid_en:
+- Mocking a specific gender or insulting real junior employees
+- Using the show clip directly in commercial ads or contests
+swap:
+  keep:
+  - 힘주어 끊어 말하는 자기소개 톤과 동그랗게 뜬 눈
+  change:
+  - 주현영 자리에 본인 이름이나 직책
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 8초쯤 자기소개 구간을 쓰거나 앞 4초만 짧게 자른다. 발표·면접 실수 장면 직전에 붙이면 대비가 산다.
+  example:
+    situation: 팀플 발표 첫 순서로 나서며 긴장한 티가 다 날 때
+    text: 안녕하세요, 조원 김, 민, 수입니다!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2021
+risk:
+  level: high
+  note: OTT 오리지널 방송 장면이라 저작권은 제작사에, 초상권은 배우에게 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 주현영
+  - 안영미
+  works:
+  - SNL 코리아
+  situations:
+  - 발표
+  - 면접
+  - 사회초년생
+  - 자기소개
+  - 긴장
+  see:
+  - 정장
+  - 마이크
+  - 여자
+  - 뉴스 세트
+  - 동그란 눈
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - SNL 코리아
+  find:
+  - SNL 신입 기자 캐릭터
+  - 눈 크게 뜨고 인사하는 기자
+  - 사회초년생 발표 짤
+  - 주현영 마이크 들고 말하는 짤
+  - 면접 긴장 밈

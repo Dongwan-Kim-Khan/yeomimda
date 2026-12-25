@@ -1,0 +1,109 @@
+id: chitaneun-utgo-itda
+name:
+  ko: 치타는 웃고 있다
+  en: The cheetah is smiling
+aliases:
+- 치타는 지금 웃고 있다
+- 치타 짤
+kind: image
+origin:
+  region: kr
+  source: 2018년 롯데 자이언츠 갤러리 게시글 (원래 사진은 2000년 아우디 지면 광고)
+  year: 2018
+  who: 치타
+  line: 이 사진 보면 뭐가 느껴지냐?
+  look: 치타와 경주견이 함께 달리는 광고 사진 아래 긴 글
+  verified: web
+  src: https://namu.wiki/w/%EC%B9%98%ED%83%80
+  src2: https://arca.live/b/bluearchive/103723100
+fetch:
+  query:
+  - 치타는 지금 웃고 있다
+  urls: []
+  local: null
+meaning: 뒤처져 보여도 곧 앞선다는 정신승리
+explain: 2018년 롯데 팬 커뮤니티에서 부진하던 이대호를 비꼬아 치타에 빗댄 글에서 나왔다. 종자가 다른 치타는 몇 초 늦게 출발해도 경주견을 따돌린다는 내용이다. 지고 있거나 늦었는데 여유
+  있는 척할 때 쓴다.
+meaning_en: Mock-confident claim that you are only holding back and will overtake everyone soon.
+emotion:
+- 허세
+- 정신승리
+- 웃김
+use_when:
+- 응원하는 팀이 꼴찌인데 진짜 실력은 아직 안 나왔다고 할 때
+- 시험 3일 전까지 책을 안 펴고 여유를 부릴 때
+- 친구들 다 취업 준비할 때 나는 천천히 가도 된다고 할 때
+- 게임에서 혼자 레벨이 한참 뒤처졌을 때
+- 과제 마감 한 시간 전에 이제 시작하면서 큰소리칠 때
+use_when_en:
+- When your last-place team 'hasn't shown its true power yet'
+- When you lounge around three days before an exam
+- When friends job-hunt and you claim you can start late
+- When your game level is far behind everyone
+- When you start an assignment an hour before the deadline and brag
+avoid:
+- 정말 뒤처져 힘들어하는 사람에게 던질 때
+- 특정 선수를 계속 조롱하는 용도
+avoid_en:
+- Throwing it at someone truly struggling to keep up
+- Using it to keep mocking a particular player
+swap:
+  keep:
+  - 진지하게 분석하는 말투
+  - '''지금 웃고 있다'''
+  change:
+  - 치타 자리에 자기나 팀 이름
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 치타나 느긋한 자기 모습을 정지 화면으로 두고 글을 한 줄씩 올린다.
+  example:
+    situation: 동기들 다 과제 냈는데 나만 안 냈을 때
+    text: 치타는 지금 웃고 있다
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 사진은 광고 이미지라 광고물에 그대로 쓰지 않는 게 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이대호
+  works:
+  - 롯데 자이언츠
+  situations:
+  - 정신승리
+  - 늦은 출발
+  - 여유 부리기
+  - 역전 기대
+  see:
+  - 치타
+  - 개
+  - 달리기
+  topic:
+  - 스포츠
+  - 인터넷 문화
+  - 표정 짤
+  - 동물
+  from:
+  - 롯데 자이언츠 갤러리
+  find:
+  - 치타랑 개 달리기 짤
+  - 야생의 치타에게는 개일 뿐
+  - 늦게 출발해도 이긴다는 짤
+  - 이대호 치타
+variants:
+- text: 이대호는 지금 웃고있다
+  note: 롯데 갤러리 게시글 제목
+  src: https://gall.dcinside.com/board/view/?id=giants_new2&no=10060316
+  text_en: Lee Dae-ho is smiling now
+  note_en: Title of a Lotte fan board post

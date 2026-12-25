@@ -1,0 +1,148 @@
+id: christina-bomigu-na
+name:
+  ko: 크리스티나 봄이구나
+  en: null
+aliases:
+- 구나체
+- 그러시구나
+- 봄이구나
+- 크리스티나 구나체
+- 크리스티나 그러시구나
+- 봄이구나 따뜻하구나
+kind: sound
+origin:
+  region: kr
+  source: 크리스티나 콘팔로니에리의 '그러시구나~' 반응과 2026년 봄의 '봄이구나~' 영상
+  note: KBS '미녀들의 수다' 출연자로 먼저 얼굴을 알린 방송인이다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/72
+fetch:
+  query:
+  - 크리스티나 봄이구나
+  urls:
+  - url: https://www.youtube.com/watch?v=f6FfWudi7s8
+    start: '0:01.5'
+    end: '0:07.5'
+    note: 벚꽃 배경 강아지 캐릭터와 '봄이구나 / It's spring.' 자막이 나오는 크리스티나 '구나체' 2차 패러디 쇼츠. 인스타 원본 릴스는 못 찾음.
+  - url: https://www.youtube.com/watch?v=55L7WDQdIPU
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=Ikcbv_fwKAE
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=9UU2Gud3Uf0
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=nMvs9WQwGuQ
+    start: null
+    end: null
+    note: 리믹스 버전 59초. 원본 릴스는 미확인.
+  local: null
+meaning: 높은 목소리로 말끝에 '~구나'를 붙이는 말투
+explain: 이탈리아에서 온 크리스티나가 웹예능에서 '그러시구나~' 하고 받아친 말투가 눈길을 끌었고, 2026년 봄 직접 올린 '봄이구나~' 영상으로 크게 퍼졌다. 계절을 느끼거나 남의 말을 적당히
+  받아넘길 때 쓴다.
+meaning_en: A meme from Italian TV personality Christina's 'It's spring~' reel, with her unique high-pitched '~guna'
+  way of talking.
+emotion:
+- 하이톤
+- 구나체
+use_when:
+- 벚꽃이 핀 캠퍼스를 걷다가 계절을 실감할 때
+- 겨울 코트를 벗고 가벼운 옷으로 나설 때
+- 친구의 끝없는 자랑을 적당히 받아넘길 때
+- 달력을 보고 벌써 월요일인 걸 알았을 때
+use_when_en:
+- When you walk under cherry blossoms and feel the season
+- When you ditch your winter coat for light clothes
+- When you politely brush off a friend's endless bragging
+- When you check the calendar and it's Monday again
+avoid:
+- 크리스티나 말투를 외국인 조롱으로 쓰기
+- 봄이 아닌 계절 영상에 억지로 쓰기
+- 하이톤 '구나체' 없이 평범한 억양으로 쓰기
+avoid_en:
+- Using Christina's way of talking to mock foreigners
+- Forcing it onto videos of other seasons than spring
+- Saying it in a normal voice, without the high-pitched '~guna' style
+swap:
+  keep: []
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 풍경이나 사건 컷 뒤에 얼굴을 비추고 한 톤 높게 'OO구나~'를 말하며 같은 자막을 단다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-3
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 크리스티나 콘팔로니에리
+  - 크러쉬(패러디 대상)
+  - X:IN
+  works:
+  - 미녀들의 수다(KBS)
+  - 크리스티나 '봄이구나' 릴스(2026-03)
+  situations:
+  - 봄
+  - 계절
+  - 공감
+  - 거리 두기
+  - 하이톤
+  - 말투
+  - 월요일
+  - 패러디
+  see:
+  - 외국인
+  - 봄
+  topic:
+  - 말투·대사
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 예능
+  from:
+  - 미녀들의 수다
+  find:
+  - ~구나 말투
+  - 하이톤 말투
+  - 이탈리아 방송인
+  - 봄이구나 릴스
+  - 그러시구나 말투
+  - 이탈리아 언니
+  - 외국인 말투 따라하기
+  - 따뜻하구나 밈
+variants:
+- text: 이제부터 인생 마인드 '그러시구나'로 하려고
+  note: 디시 글 제목, 억까를 흘려 넘기겠다며
+  text_en: From now on my life motto is 'Oh, is that so~'
+  note_en: DC post title, vowing to let unfair hate slide
+  src: https://gall.dcinside.com/board/view/?id=lgbt&no=10678849
+  best: true
+- text: 봄이구나~? 따뜻하구나~? 드디어 야장의 계절이 오고야 말았습니다!?
+  note: 쇼핑몰 채널 게시물 문구, 야외 술자리 소개
+  text_en: Ah, it's spring~? How warm~? Outdoor-drinking season is finally here!?
+  note_en: A shopping brand channel's post introducing outdoor bars
+  src: https://gall.dcinside.com/mgallery/board/view?id=triplescosmos&no=137888
+- text: 음 그러시구나… 흐음??
+  note: 디시 글 본문, 상대 말에 뜨뜻미지근한 반응
+  text_en: Hmm, is that so... hmm??
+  note_en: DC post, a lukewarm reply to what someone said
+  src: https://gall.dcinside.com/board/view/?id=projectnike&no=6699534

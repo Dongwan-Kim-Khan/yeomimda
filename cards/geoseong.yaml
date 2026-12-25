@@ -1,0 +1,138 @@
+id: geoseong
+name:
+  ko: 왜? 거성 옆에 있으니까 떨려?
+  en: Is it nerves, standing next to a great star?
+aliases:
+- 거성
+- 박 거성
+- 거성 박명수
+- G-PARK(Great Park)
+kind: line
+origin:
+  region: kr
+  source: 무한도전 (MBC) 무한소년체전 특집
+  year: 2006
+  who: 박명수
+  line: 왜? 거성 옆에 있으니까 떨려?
+  look: 정형돈에게 한 말 뒤 궁서체 자막 '네... 치가 떨리네요...'
+  verified: checked
+  src: https://namu.wiki/w/%EA%B1%B0%EC%84%B1%28%EB%B0%95%EB%AA%85%EC%88%98%29
+fetch:
+  query:
+  - 무한도전 무한소년체전 거성 옆에 있으니까 떨려
+  urls:
+  - url: https://www.youtube.com/watch?v=cT_gdrhB2RU
+    start: '0:26.0'
+    end: '0:33.0'
+    note: MBCentertainment(공식) — 무한도전 무한소년체전(2006-12-09). 정형돈이 박명수의 '왜? 거성 옆에 있으니까 떨려?'를 재연하고 0:31에 궁서체 자막 '네...
+      치가 떨리네요...'가 뜸.
+  local: null
+meaning: 박명수의 아호 '거성'이 정착된 계기 멘트
+explain: 〈무한도전〉 무한소년체전 특집에서 박명수가 정형돈에게 한 말 '왜? 거성 옆에 있으니까 떨려?'. 박명수의 아호 '거성'이 굳어진 계기로, 잘난 척하는 인물을 소개할 때 쓴다.
+meaning_en: '''What, nervous standing next to a great star?'' — the line that made ''Geoseong'' (great star) comedian
+  Park Myung-soo''s nickname.'
+emotion:
+- 허세
+- 자뻑
+use_when:
+- 잘난 척하는 인물 소개
+- 자뻑 캐릭터 등장
+- 자기소개서 쓰면서 스스로 대단하다고 믿는 장면
+- 조별과제에서 자기가 제일 잘난 줄 아는 팀원이 등장할 때
+- 거울 보며 오늘따라 내가 너무 잘생겼다고 느낄 때
+use_when_en:
+- Introducing someone full of themselves
+- A self-absorbed character's entrance
+- When you write your cover letter totally convinced you're a star
+- When the teammate who thinks they're the best shows up
+- When you look in the mirror and think you look amazing today
+avoid:
+- MBC 원본 영상·자막을 길게 쓰기(저작권)
+- 박명수·정형돈을 조롱하는 연출
+- 궁서체 자막 받아치기 없이 첫 멘트만 쓰기
+avoid_en:
+- Using the original MBC footage or captions at length (copyright)
+- Staging it to mock Park Myung-soo or Jeong Hyeong-don
+- Only the first line, without the comeback caption in brush-style font
+swap:
+  keep:
+  - 궁서체 자막 받아치기
+  change:
+  - 거성 자리에 대상 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초씩 두 줄. 질문 줄 뒤 한 박 쉬고 궁서체 받아치기 자막. 소리 없음.
+  example:
+    situation: 발표 조장 옆자리
+    text: 왜? 조장 옆에 있으니까 떨려?
+    situation_en: Seat next to the presentation team leader
+    text_en: What, nervous next to the team leader?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 영상과 자막에는 저작권이 있어요. 문구만 쓰면 괜찮아요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 박명수
+  - 정형돈
+  - 유재석
+  works:
+  - 무한도전 무한소년체전 특집(2006)
+  - 놀러와
+  - 할명수(박명수 채널)
+  situations:
+  - 허세
+  - 잘난 척
+  - 거만
+  - 자랑
+  - 떨림
+  - 후배 놀리기
+  - 별명
+  see:
+  - 남자
+  - 자막
+  - 궁서체
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  - 놀러와
+  find:
+  - 거성 옆에 있어서 떨려
+  - 박명수 명대사
+  - 치가 떨리네요
+  - 궁서체 자막
+  - 예능 거만한 멘트
+  - 무도 시절 예능
+  - 떨리냐고 묻는 말
+variants:
+- text: 거성들 옆에 있으니까 떨리는 이시카와의 모습이 보인다.
+  note: 루리웹 댓글, 대선배들 사이에 선 사람 사진에 무한도전 대사를 빌려 단 말
+  src: https://bbs.ruliweb.com/etcs/board/300001/read/1673260
+  best: true
+  text_en: You can see Ishikawa nervous standing next to the great stars.
+  note_en: Ruliweb comment borrowing the Infinite Challenge line
+- text: 네… 치가 떨리네요…
+  note: 거성 멘트 직후 나온 궁서체 자막(정형돈 반응)
+  src: https://namu.wiki/w/%EA%B1%B0%EC%84%B1%28%EB%B0%95%EB%AA%85%EC%88%98%29
+  use: false
+- text: 나예요 어록
+  note: 유재석이 박 거성을 흉내 내며 만든 어록
+  src: https://namu.wiki/w/%EA%B1%B0%EC%84%B1%28%EB%B0%95%EB%AA%85%EC%88%98%29
+  use: false

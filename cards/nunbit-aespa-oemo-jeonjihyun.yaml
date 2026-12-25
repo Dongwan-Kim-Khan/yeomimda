@@ -1,0 +1,109 @@
+id: nunbit-aespa-oemo-jeonjihyun
+name:
+  ko: 눈빛은 에스파 씹어먹었고 외모는 한결같이 전지현
+  en: Eyes outdo aespa, looks as always Jun Ji-hyun
+aliases:
+- 눈빛은 ○○ 씹어먹었고 외모는 ○○
+- 한결같이 전지현
+kind: line
+origin:
+  region: kr
+  source: 유튜브 댓글에서 시작된 긴 칭찬 문장이 2025-02 독립된 밈 문장으로 유행
+  year: 2025
+  who: 유튜브 댓글 작성자(익명)
+  line: 눈빛은 에스파 씹어먹었고 외모는 한결같이 전지현
+  look: null
+  verified: web
+  src: https://maily.so/trendaword/posts/92ze8x98zep
+  src2: https://gogumafarm.kr/%ea%b3%b5%ec%a3%bc%ec%9d%98-%ea%b7%9c%ec%b9%99-%ec%84%b9%ec%8b%9c-%ed%91%b8%eb%93%9c-%ed%97%88%ea%b1%b0%eb%8d%a9%ea%b1%b0%eb%8d%a9%ec%8a%a4%ed%95%9c-%ec%8b%a0%ec%83%81-%eb%b0%88-%eb%aa%a8%ec%95%84/
+fetch:
+  query:
+  - 눈빛은 에스파 씹어먹었고 외모는 한결같이 전지현
+  urls: []
+  local: null
+meaning: 매력을 한껏 부풀려 칭찬하는 긴 문장
+explain: 뮤직비디오에 달린 유튜브 댓글에서 시작해 2025년 2월 밈이 됐다. '눈빛은 ○○ 씹어먹었고 외모는 한결같이 ○○' 틀에 좋아하는 것을 넣어 바꾼다. 사람이나 음식의 존재감을 과하게
+  띄워 줄 때 쓴다.
+meaning_en: '''Eyes crush aespa, looks always Jun Ji-hyun'': over-the-top praise used as a template'
+emotion:
+- 극찬
+- 감탄
+- 과장
+use_when:
+- 친구의 증명사진이 유난히 잘 나왔을 때
+- 학식에 나온 돈가스가 평소와 다른 자태일 때
+- 우리 집 고양이가 창가에서 카메라를 노려볼 때
+- 게임에서 새로 뽑은 캐릭터를 단톡방에 자랑할 때
+use_when_en:
+- When a friend's ID photo comes out unusually great
+- When the cafeteria pork cutlet looks extra glorious
+- When your cat glares into the camera by the window
+- When you show off your new game character in the chat
+avoid:
+- 실존 인물 외모 비교로 깎아내리기
+avoid_en:
+- Putting someone down by comparing real people's looks
+swap:
+  keep:
+  - '''눈빛은 A 씹어먹었고 외모는 한결같이 B'' 틀'
+  change:
+  - A, B 자리
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: null
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-02
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 에스파
+  - 전지현
+  works: []
+  situations:
+  - 극찬
+  - 칭찬
+  - 소개
+  - 과장
+  - 비주얼
+  see:
+  - 여자
+  topic:
+  - 아이돌
+  - 패션·외모
+  - 줄임말·신조어
+  from:
+  - 에스파
+  find:
+  - 극찬하는 문장
+  - 외모 칭찬
+  - 눈빛이 강렬
+  - 한결같은 미모
+  - 칭찬 댓글
+  - 매력 극찬
+  - 긴 칭찬 문장
+  - 팬 댓글
+variants:
+- text: 눈빛은 예전부터 모델 씹어 먹었고 외모는 한결같이 매드몬스터
+  note: '키움 히어로즈 유튜브: 선수들 무신사 화보 촬영 비하인드 영상 제목(고구마팜 소개)'
+  src: https://gogumafarm.kr/%ea%b3%b5%ec%a3%bc%ec%9d%98-%ea%b7%9c%ec%b9%99-%ec%84%b9%ec%8b%9c-%ed%91%b8%eb%93%9c-%ed%97%88%ea%b1%b0%eb%8d%a9%ea%b1%b0%eb%8d%a9%ec%8a%a4%ed%95%9c-%ec%8b%a0%ec%83%81-%eb%b0%88-%eb%aa%a8%ec%95%84/
+  best: true
+  text_en: His eyes have long outshone models, and his looks are always Mad Monster
+  note_en: 'Kiwoom Heroes YouTube: photo shoot behind-the-scenes title'
+- text: 육즙은 와규 씹어먹었고 비주얼은 한결같이 미슐랭이네
+  note: 뉴스레터 트렌드어워드 379호에 실린 예
+  src: https://maily.so/trendaword/posts/92ze8x98zep
+  text_en: The juiciness outshines wagyu and the look is Michelin as always
+  note_en: Usage example from Trend A Word no. 379

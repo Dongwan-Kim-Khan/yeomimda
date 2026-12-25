@@ -1,0 +1,131 @@
+id: skeleton-banging-shield
+name:
+  ko: 방패 치며 소리치는 해골 (RAHHHHH)
+  en: Skeleton Banging Shield / Rahhhhh
+aliases:
+- Skeleton Banging Shield
+- Rahhhhh
+- Skyrim Skeleton meme
+kind: sound
+origin:
+  region: global
+  source: 엘더스크롤 5 스카이림 해골 NPC 모션 + 사람 고함 + 하프라이프 쇠지렛대 소리
+  year: 2025
+  who: 스카이림 해골 NPC(게임 캐릭터)
+  line: (방패를 칼로 세 번 두드리며) RAHHHHH!
+  look: 칼과 방패를 든 해골이 방패를 세 번 치며 소리치는 짧은 영상. 그린스크린 합성·리믹스 소재.
+  verified: checked
+  src: https://namu.wiki/w/Skeleton%20Banging%20Shield
+  src2: https://knowyourmeme.com/memes/skeleton-banging-shield
+fetch:
+  query:
+  - skeleton banging shield
+  - RAHHHHH skeleton meme
+  urls:
+  - url: https://www.youtube.com/watch?v=pyBEvMXVfL0
+    start: '0:00.0'
+    end: '0:03.5'
+    note: 검은 배경에서 스카이림 해골이 방패를 두드리며 'RAHHHHH!' 고함을 지르는 원본 밈 영상. 0:00.5~0:01.5에 나오고 0:03~0:05에 반복됨.
+  - url: https://www.youtube.com/watch?v=uN4fk-wrQqE
+    start: null
+    end: null
+    note: '''Skeleton Banging Shield Original Meme''(16초)와 ''Original vs Meme vs Original Sound''(45초) 등이 검색됨. 제목으로만
+      확인함.'
+  local: null
+meaning: 해골이 방패를 치며 고함지르는 편집용 밈
+explain: 게임 '스카이림'의 해골이 공격 전에 하는 동작에 사람의 고함과 타격음을 입힌 것이다. 2025년 12월 말부터 2026년 2월 초까지 유행했다. 방패를 세 번 치고 소리치는 영상을 조용한
+  상황에 갑자기 끼워 놀라게 할 때 쓴다.
+meaning_en: A skeleton banging its shield and roaring into any scene
+emotion:
+- 웃김
+- 과장
+- 소름
+use_when:
+- 조용한 열람실에서 내 배에서 꼬르륵 소리가 터질 때
+- 크리스마스 새벽에 선물을 뜯자고 동생이 방에 들이닥칠 때
+- 이어폰이 빠진 줄 모르고 알람이 강의실에 울릴 때
+- 마감 10분 전이라는 알림이 화면에 갑자기 뜰 때
+use_when_en:
+- When your stomach roars in a silent study room
+- When your sibling bursts in at dawn to open presents
+- When your alarm blares in class because the earphones came out
+- When a ten-minutes-left alert suddenly appears
+avoid:
+- 고함 소리 원본을 그대로 반복 사용(저작권)
+- 무서운 장면 없이 소리만 큰 음량으로 깔기
+avoid_en:
+- Reusing the original scream sound over and over as is (copyright)
+- Blasting the sound loudly with no scary scene
+swap:
+  keep:
+  - 방패를 세 번 치는 타이밍
+  - 고함 소리
+  change:
+  - 해골 대신 방패 든 다른 캐릭터로 바꾸는 패러디
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 아주 조용한 컷을 2초 둔 뒤 방패 소리 세 번과 고함을 음량을 키워 끼운다.
+  example:
+    situation: 월요일 아침 알람 vs 나
+    text: RAHHHHH
+    situation_en: Monday morning alarm vs me
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 게임 캐릭터 모션과 고함·효과음에 권리자가 있어요. 직접 녹음한 소리로 바꾸는 걸 권해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - '엘더스크롤 5: 스카이림'
+  - 하프라이프
+  situations:
+  - 갑툭튀
+  - 리믹스
+  - 효과음
+  - 게임 밈
+  - 과장
+  see:
+  - 해골
+  - 방패
+  - 칼
+  topic:
+  - 게임
+  - 효과음
+  - 영어권 밈
+  from:
+  - 스카이림
+  - 엘더스크롤
+  find:
+  - 해골이 소리침
+  - 방패 치는 해골
+  - 그린스크린 해골
+  - 고함 소리
+  - 세 번 치는 소리
+  - 갑자기 소리 지르기
+  - 게임 해골 영상
+variants:
+- text: my stomach the second I'm in a quiet public space
+  note: 해골 애니메이션 X 게시물 캡션(좋아요 30만)
+  src: https://knowyourmeme.com/memes/skeleton-banging-shield
+  best: true
+  note_en: X post caption on skeleton animation (300K likes)
+- text: Bad Apple·It's Been So Long·브라질 스타일 리믹스
+  note: 소리를 악기로 쓴 리믹스
+  src: https://namu.wiki/w/Skeleton%20Banging%20Shield
+  use: false
+- text: me waking up my parents on Christmas at 3am (I need to open presents now)
+  note: 방패 치는 해골 애니메이션 틱톡 캡션(2025-12)
+  src: https://knowyourmeme.com/memes/skeleton-banging-shield
+  note_en: TikTok caption, shield-banging skeleton animation (2025-12)

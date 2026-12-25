@@ -1,0 +1,109 @@
+id: pyeonanhame
+name:
+  ko: 편안함에 이르렀나
+  en: Have you reached peace? (My Mister)
+aliases:
+- 지안, 편안함에 이르렀나?
+- 나의 아저씨 편안함에 이르렀나
+- 편안함에 이르렀는가
+kind: scene
+origin:
+  region: kr
+  source: 나의 아저씨 (tvN 드라마) 16화
+  year: 2018
+  who: 박동훈(이선균 분)
+  line: 지안, 편안함에 이르렀나?
+  look: 각자 걸어가는 길에서 박동훈이 미소 지으며 조용히 묻고 지안이 미소로 답하는 최종화 엔딩 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%82%98%EC%9D%98%20%EC%95%84%EC%A0%80%EC%94%A8/%EB%AA%85%EB%8C%80%EC%82%AC
+  src2: https://mlbpark.donga.com/mp/b.php?id=202204040067381341
+fetch:
+  query:
+  - 나의 아저씨 편안함에 이르렀나 tvN
+  urls:
+  - url: https://www.youtube.com/watch?v=gRKVvInmo_8
+    start: '3:53.5'
+    end: '3:59.5'
+    note: tvN DRAMA — 최종화 엔딩에서 각자 걸어가던 박동훈이 '지안, 편안함에 이르렀나?'라고 속삭이듯 묻는 장면
+  local: null
+meaning: 고된 시간을 지나 마음이 놓였는지 묻거나 해탈을 표현하는 말
+explain: tvN 드라마 〈나의 아저씨〉(2018) 마지막 16화에서 박동훈(이선균)이 이지안(이지은)의 이름 '지안(至安, 편안함에 이르다)'을 풀어 건넨 안부다. 힘든 일이나 시험을 끝내고 한숨
+  돌릴 때, 다 내려놓고 마음이 차분해졌을 때 쓴다.
+meaning_en: The tender final line of My Mister (2018), echoing Ji-an's name ('reaching peace'); also used online
+  for relief or calm resignation after an ordeal.
+emotion:
+- 위로
+- 여운
+- 해탈
+use_when:
+- 기말고사가 다 끝나고 침대에 대자로 누웠을 때
+- 긴 야근이나 프로젝트를 끝내고 퇴근길에 한숨 돌릴 때
+- 오래된 걱정이 드디어 정리되어 속이 후련해졌을 때
+- 시험을 망치고 오히려 마음이 차분해진 친구를 볼 때
+use_when_en:
+- Flopping onto your bed right after the final exam ends
+- Taking a breath on the commute home after a brutal project week
+- Feeling quiet relief once a lingering worry is finally settled
+- Checking on a friend who bombed a test and went eerily serene
+avoid:
+- 실제 고인을 희화화하거나 추모 분위기를 가볍게 소비하는 영상
+- 드라마 원본 장면을 광고·상업 영상에 그대로 쓰는 일
+avoid_en:
+- Content that trivializes memorials or jokes about real-life deaths
+- Using the original drama clip as-is in ads or commercial videos
+swap:
+  keep:
+  - 조용하고 따뜻한 안부 톤
+  - '''편안함에 이르렀나'' 어투'
+  change:
+  - 앞에 부르는 이름이나 대상
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 약 6초. 원음에 배경음악이 크게 깔려 있으니 가벼운 장면에 쓸 때는 자막만 얹는 편이 깔끔하다.
+  example:
+    situation: 기말고사가 전부 끝나고 집에 돌아와 누웠을 때
+    text: 편안함에 이르렀나?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사와 제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이선균
+  - 이지은
+  - 박동훈
+  - 이지안
+  works:
+  - 나의 아저씨
+  situations:
+  - 위로
+  - 해탈
+  - 휴식
+  - 마무리
+  see:
+  - 정장 입은 남자
+  - 걸어가는 두 사람
+  - 미소
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 나의 아저씨
+  find:
+  - 나의 아저씨 마지막 대사
+  - 박동훈 이지안 엔딩
+  - 아이유 이선균 재회
+  - 편안함에 이르렀는가

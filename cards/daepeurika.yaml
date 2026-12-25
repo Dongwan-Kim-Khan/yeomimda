@@ -1,0 +1,111 @@
+id: daepeurika
+name:
+  ko: 대프리카
+  en: Daefrica (Daegu + Africa)
+aliases:
+- 대구 아프리카
+kind: line
+origin:
+  region: kr
+  source: 인터넷 신조어 (대구 + 아프리카)
+  year: null
+  who: 인터넷 신조어
+  line: 대프리카
+  look: 여름철 찜통 같은 대구 폭염을 아프리카에 빗댄 합성어
+  verified: web
+  src: https://www.etnews.com/20180803000145
+  src2: https://www.segye.com/newsView/20180730003195
+fetch:
+  query:
+  - 대프리카 뜻 유래
+  urls: []
+  local: null
+meaning: 여름철 대구처럼 몹시 더운 날씨를 부르는 말
+explain: '''대구''와 ''아프리카''를 합친 말로, 대구의 여름이 아프리카만큼 덥다는 뜻이다. 2010년대 들어 생겨났고, ''홍프리카''·''서프리카''처럼 다른 지역에도 붙는다. 숨 막히게
+  더운 날 투덜거릴 때 쓴다.'
+meaning_en: A portmanteau of Daegu and Africa coined in the 2010s to describe Daegu's intense basin summer heat,
+  later adapted to other hot Korean cities.
+emotion:
+- 더위
+- 질림
+- 유머
+- 공감
+use_when:
+- 한여름 낮 휴대폰 날씨 앱에 38도가 떠 있을 때
+- 에어컨 없는 자취방에서 선풍기만 돌릴 때
+- 지하철역에서 나와 10초 만에 땀이 쏟아질 때
+- 대구보다 더 더운 날 다른 동네 이름을 붙여 투덜거릴 때
+use_when_en:
+- When your weather app flashes 38°C on a midsummer afternoon
+- When surviving in an un-air-conditioned studio with only a desk fan
+- When stepping out of the subway and breaking a sweat in ten seconds
+- When swapping your own city name onto '-frica' on a hotter day than Daegu
+avoid:
+- 특정 지역이나 대륙 전체를 낮춰 부르는 비하 맥락
+- 온열 질환 위험을 가볍게 넘기는 안전 안내 문구
+avoid_en:
+- Using it to demean a region or the African continent as a whole
+- Downplaying serious heat-stroke warnings in safety notices
+swap:
+  keep:
+  - 지역 앞 글자 + '-프리카' 합성 틀
+  change:
+  - 폭염이 심한 지역 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 온도계 그래픽이나 찌그러진 햇빛 효과와 함께 화면 상단에 크게 띄운다.
+  example:
+    situation: 8월 점심시간 대구 동성로 바닥에서 아지랑이가 피어오를 때
+    text: 오늘 대프리카 출근 완료
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 흔한 신조어라 저작권 부담은 없지만, 아프리카 대륙 전체를 더운 곳으로만 단정하는 표현은 조심해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 폭염
+  - 여름
+  - 날씨
+  - 여행
+  see:
+  - 기온 온도계
+  - 땡볕 거리
+  - 땀
+  topic:
+  - 줄임말·신조어
+  - 뉴스
+  - 인터넷 문화
+  from:
+  - 인터넷 커뮤니티
+  find:
+  - 대구 폭염 별명
+  - 아프리카 합성어
+  - 여름 찜통 더위 말
+  - 홍프리카 서프리카 원조
+variants:
+- text: 홍프리카
+  note: 2018년 강원 홍천 폭염을 다룬 전자신문 기사 제목
+  src: https://www.etnews.com/20180803000145
+  text_en: Hongfrica (Hongcheon + Africa)
+  note_en: ETNews headline describing Hongcheon's 2018 record heatwave
+- text: 서프리카
+  note: 서울 폭염을 다룬 세계일보 기사 제목
+  src: https://www.segye.com/newsView/20180730003195
+  text_en: Seofrica (Seoul + Africa)
+  note_en: Segye Ilbo headline describing Seoul's 2018 heatwave

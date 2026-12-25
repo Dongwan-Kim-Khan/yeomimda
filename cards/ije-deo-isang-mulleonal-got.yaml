@@ -1,0 +1,127 @@
+id: ije-deo-isang-mulleonal-got
+name:
+  ko: 이제는 더 이상 물러날 곳이 없다
+  en: No more place to retreat
+aliases:
+- ETA
+- 시험을 앞둔 대학생들 상황
+- 무도 수능 응원가
+kind: sound
+origin:
+  region: kr
+  source: 무한도전 (MBC) 대학수학능력평가 편 (2011-11-05)
+  year: 2011
+  who: 정준하
+  line: 이제는! 더 이상! 물러날 곳이 없~다!
+  look: 정준하가 즉흥 응원가를 부름 (중학생 팀과 대결 응원)
+  verified: checked
+  src: https://namu.wiki/w/%EC%9D%B4%EC%A0%9C%EB%8A%94%20%EB%8D%94%20%EC%9D%B4%EC%83%81%20%EB%AC%BC%EB%9F%AC%EB%82%A0%20%EA%B3%B3%EC%9D%B4%20%EC%97%86%EB%8B%A4
+fetch:
+  query:
+  - 무한도전 대학수학능력평가 이제는 더 이상 물러날 곳이 없다 정준하
+  urls:
+  - url: https://www.youtube.com/watch?v=K9Z8Q_6b5Ds
+    start: '1:01.7'
+    end: '1:10.5'
+    note: 'MBCentertainment(공식) — 무한도전 수학능력평가(2011-11-05) 정준하 즉흥 응원가 장면 (자막: 원 투 쓰리 고 이제는 더 이상 물러날 곳이 없다 이제는 더 이상
+      물러날 곳이 없다)'
+  local: null
+meaning: 더 이상 후퇴할 수 없는 상황 선언
+explain: 〈무한도전〉 수능 편(2011)에서 정준하가 즉흥 응원가로 부른 '이제는! 더 이상! 물러날 곳이 없~다!'. 마감이나 시험 직전처럼 더는 물러설 수 없는 상황을 말할 때 쓴다.
+meaning_en: '"There''s nowhere left to retreat" — declaring you can''t back down anymore.'
+emotion:
+- 비장
+- 웃김
+use_when:
+- 마감 직전
+- 시험 전 마지막 컷
+- 제출 마감이 한 시간 남아 도망칠 곳이 없을 때
+- 경기 마지막 세트에서 지면 끝인 상황일 때
+- 월세 낼 돈이 바닥나 이번 달이 마지막 기회일 때
+use_when_en:
+- Right before a deadline
+- Last shot before an exam
+- When the deadline is an hour away and there's no escape
+- When it's the final set and a loss ends everything
+- When the rent money is gone and this month is the last chance
+avoid:
+- MBC 원본 영상·자막을 길게 쓰기(저작권)
+- 억양 없이 평범하게 읽기
+- 진짜 절박한 상황(사고·재난)을 놀리는 용도
+avoid_en:
+- Using long original MBC clips or captions (copyright)
+- Reading it flat without the intonation
+- Using it to tease truly desperate situations (accidents, disasters)
+swap:
+  keep:
+  - 억양
+  change:
+  - 상황
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 소리만(audio_only) 1~2초. 마감 직전·시험 마지막 컷에 억양을 살려 박에 맞춘다. 소리를 못 쓰면 문구만.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 영상과 자막에는 저작권이 있어요. 문구만 쓰면 괜찮아요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 정준하
+  - 유재석
+  - 박명수
+  - 뉴진스(ETA·Hype Boy 안무 유사 언급)
+  - NMIXX 해원
+  - 곽윤기
+  works:
+  - 무한도전 대학수학능력평가(2011-11-05)
+  - 뉴진스 Hype Boy, ETA
+  - LENIVERSE(르세라핌)
+  situations:
+  - 시험 전날
+  - 마감 직전
+  - 배수진
+  - 각오
+  - 절박
+  - 응원가
+  - 수능
+  see:
+  - 응원가
+  - 학생
+  topic:
+  - 예능
+  - 시험
+  - 노래
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 더 이상 물러날 곳이 없다
+  - 수능 응원가
+  - 시험 전날 노래
+  - 배수의 진
+  - 즉흥 응원가
+  - 시험 앞둔 대학생
+  - 물러설 곳 없을 때
+variants:
+- text: 'E: 이제는 T: 더 이상 물러날 곳이 A: 없다'
+  note: 뉴진스 ETA 안무와 유사하다는 소문에서 생긴 풀이 밈
+  src: https://namu.wiki/w/%EC%9D%B4%EC%A0%9C%EB%8A%94%20%EB%8D%94%20%EC%9D%B4%EC%83%81%20%EB%AC%BC%EB%9F%AC%EB%82%A0%20%EA%B3%B3%EC%9D%B4%20%EC%97%86%EB%8B%A4
+  best: true
+  text_en: 'E: 이제는 T: 더 이상 물러날 곳이 A: 없다 (ETA spelled out as ''nowhere left to retreat'')'
+  note_en: Acronym joke from a rumor it resembles NewJeans' ETA dance
+- text: 수능이~ 그렇게~ 어렵지 않아요~ 파이팅!
+  note: 같은 편 2단계(고등학생 팀) 응원가 — 밈으로 퍼진 건 3단계 응원가뿐
+  src: https://namu.wiki/w/%EC%9D%B4%EC%A0%9C%EB%8A%94%20%EB%8D%94%20%EC%9D%B4%EC%83%81%20%EB%AC%BC%EB%9F%AC%EB%82%A0%20%EA%B3%B3%EC%9D%B4%20%EC%97%86%EB%8B%A4
+  use: false

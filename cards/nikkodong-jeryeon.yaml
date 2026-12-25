@@ -1,0 +1,96 @@
+id: nikkodong-jeryeon
+name:
+  ko: 니꼬동제련
+  en: Nikko Smelting name slip
+aliases:
+- 니똥꼬제련
+- 아주 불쾌
+kind: line
+origin:
+  region: kr
+  source: LS니꼬동제련(현 LS MnM) 면접에서 회사 이름을 잘못 말했다는 블라인드 글
+  year: 2023
+  who: 면접 지원자
+  line: 니똥꼬제련
+  look: (그림 없이 말로 하는 드립)
+  verified: web
+  src: https://namu.wiki/w/LS%20MnM
+  src2: https://www.instiz.net/name_enter/90495238
+fetch:
+  query:
+  - 니꼬동제련 면접 썰
+  urls: []
+  local: null
+meaning: 긴장해서 이름을 민망하게 잘못 부른 실수
+explain: 2023년 12월, 면접에서 '니꼬동제련'을 '니똥꼬제련'으로 잘못 말해 떨어졌다는 글이 화제가 됐다. 면접관이던 임원이 '아주 불쾌'했다는 대목도 함께 퍼졌다. 이름을 한번 잘못 읽고
+  나니 그렇게만 보일 때나 말실수를 놀릴 때 쓴다.
+meaning_en: A viral story about mangling a company name into something childish during a job interview.
+emotion:
+- 당황
+- 민망
+- 웃김
+use_when:
+- 발표에서 교수님 성함을 잘못 말했을 때
+- 알바 첫날 손님에게 메뉴 이름을 이상하게 읊었을 때
+- 면접 직전에 회사 이름이 자꾸 다르게 읽힐 때
+- 친구가 간판을 잘못 읽고 혼자 빵 터졌을 때
+use_when_en:
+- When you mispronounce your professor's name in a presentation
+- When you garble a menu item on your first shift
+- When the company name keeps reading wrong right before your interview
+- When a friend misreads a sign and cracks up
+avoid:
+- 실제 회사 면접·업무 자리
+- 남의 이름을 일부러 우스꽝스럽게 바꿔 부르기
+avoid_en:
+- An actual interview or work setting
+- Deliberately twisting someone's name to mock them
+swap:
+  keep:
+  - 한 글자 차이로 민망해지는 말장난
+  change:
+  - 잘못 읽은 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 자막으로만 쓴다. 틀린 이름이 뜬 뒤 1초 멈춘다.
+  example:
+    situation: 면접 보러 가는 길에 회사 이름을 되뇔 때
+    text: 니똥꼬... 아니 니꼬동
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2023-12
+risk:
+  level: low
+  note: 실제 회사의 옛 이름이고, 회사가 LS MnM으로 이름을 바꾼 건 이 일 때문이 아니에요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 면접
+  - 말실수
+  - 발표
+  - 잘못 읽기
+  see:
+  - 회사
+  - 간판
+  topic:
+  - 회사
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 블라인드
+  find:
+  - 면접에서 회사 이름 잘못 말한 썰
+  - 회사 이름 말실수 밈
+  - 동제련 면접 탈락
+  - 아주 불쾌합니다 회사명

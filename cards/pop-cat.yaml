@@ -1,0 +1,146 @@
+id: pop-cat
+name:
+  ko: 팝캣
+  en: Pop Cat
+aliases:
+- 오트밀 고양이
+- Pop Cat
+- 뻐끔뻐끔 팝캣
+- 뻐끔뻐끔
+- 팝캣 클릭
+- popcat.click
+kind: sound
+origin:
+  region: global
+  source: Reddit r/MEOW_IRL 고양이 오트밀 영상 편집본
+  year: 2020
+  who: 고양이 오트밀(Oatmeal)
+  line: null
+  look: 고양이 사진 두 장(입 닫음/입 벌림)을 번갈아 보여 주는 짧은 반복 영상, 입 터지는 '뽁' 효과음
+  verified: checked
+  src: https://namu.wiki/w/Pop%20Cat
+  korea_note: 2021-08 popcat.click 순위 때 한국 인원이 몰려 49위에서 5위까지 올라감, 2022년 초 시들함
+  src2: null
+fetch:
+  query:
+  - popcat
+  - pop cat meme
+  - popcat.click
+  urls:
+  - url: https://www.youtube.com/watch?v=eD-d3S4YCKY
+    start: '0:00.0'
+    end: '0:03.0'
+    note: '''Pop Cat Meme ORIGINAL''(3초, 2020-12-02, 비공식 재업). 입을 크게 벌린 고양이 그림이 반복되는 짧은 루프로 영상 전체(0~3초)가 밈 구간. 효과음은
+      귀로 확인이 필요함.'
+  local: null
+meaning: 입을 뻐끔거리며 '뽁' 소리를 내는 고양이 짤
+explain: 오트밀이라는 고양이가 벌레를 보며 채터링하는 영상에서 사진을 따 입 벌린 모습을 합성하고 뽁 소리를 붙였다. 특별한 뜻 없이 연타하거나 박자를 맞추며 귀여운 재미를 낼 때 쓴다.
+meaning_en: A cat popping its mouth open with a 'pop' sound
+emotion:
+- 귀여움
+- 엉뚱함
+use_when:
+- 수강 신청 버튼을 손가락이 안 보이게 연타할 때
+- 뽁뽁이를 터뜨리다 멈추지 못할 때
+- 노래방 탬버린을 박자도 없이 마구 칠 때
+- 친구가 할 말을 잊고 입만 벙긋거릴 때
+use_when_en:
+- When you spam the course sign-up button
+- When you can't stop popping bubble wrap
+- When you go wild on the karaoke tambourine
+- When a friend forgets their words and just mouths the air
+avoid:
+- 옛날 밈인데 새 밈처럼 소개하기
+- 고양이 원본 사진·영상을 그대로 크게 쓰기(주인 권리)
+- 박자 컷마다 남발해 귀 아프게 쓰기
+avoid_en:
+- Presenting this dated meme as if it were new
+- Using the original cat photo or video large as is (owner's rights)
+- Spamming it on every beat cut until it hurts the ears
+swap:
+  keep:
+  - 입 닫음/벌림 두 장 번갈아
+  - 뽁 소리
+  change:
+  - 얼굴 대신 다른 대상 합성은 가능
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 효과음만 쓰고 입 닫음/벌림 두 장을 박에 맞춰 번갈아 보여 줘도 된다. 원음 -12~-6dB.
+  example:
+    situation: 클릭할 때마다
+    text: (뽁)
+    situation_en: With every click
+    text_en: (pop)
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 원본 사진과 영상의 권리는 고양이 주인에게 있어요. 효과음만 쓰면 부담이 적어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 오트밀(고양이)
+  - 머독(스트리머, 팝캣 순위 경쟁 참여)
+  - 라라(사이트 개발자, 문서 표기)
+  works:
+  - Reddit
+  - popcat.click(셰필드 대학교 학생 제작)
+  - maxwellcat.world
+  - POPXI
+  - POPCROCO
+  - TTUBYPOP
+  situations:
+  - 귀여움
+  - 웃음
+  - 클릭 게임
+  - 순위 경쟁
+  - 입 뻐끔
+  - 효과음
+  - 멍함
+  see:
+  - 고양이
+  - 입
+  - 동물
+  topic:
+  - 동물
+  - 효과음
+  find:
+  - 입 뻐끔 고양이
+  - 입 터지는 소리
+  - 뽁 소리
+  - 클릭하는 고양이
+  - 입 벌리는 고양이
+  - 오트밀 고양이
+  - 귀여운 반응
+  - 고양이 클릭 게임
+variants:
+- text: 뻐끔뻐끔 팝캣 포켓몬 (Pop Cat Meme X Pokemon)
+  note: 팝캣 패러디 영상 제목
+  src: https://namu.wiki/w/Pop%20Cat
+  best: true
+  text_en: Mouth-popping 팝캣 (Pop Cat) Pokémon (Pop Cat Meme X Pokemon)
+  note_en: Title of a parody video
+- text: 고양이 VS 강아지 (Pop Cat VS Gabe the Dog)
+  note: 팝캣 패러디 영상 제목
+  src: https://namu.wiki/w/Pop%20Cat
+  text_en: Cat VS Dog (Pop Cat VS Gabe the Dog)
+  note_en: Title of a parody video
+- text: 뻐끔뻐끔 루시드냥 / Anime Pop cat / 뽕캣 / 고양이 사쿠란보
+  note: 팝캣 패러디 영상 제목들
+  src: https://namu.wiki/w/Pop%20Cat
+  text_en: Pop-pop Lucid cat / Anime Pop cat / 뽕캣 / Cat Sakuranbo
+  note_en: Titles of parody videos
+- text: 팝 캣 클릭 국가 순위 경쟁
+  note: 2021-08-25 한 트위터리안의 '우리 이렇게 하위권인데 난 못 참는다' 트윗 후 한국 이용자가 몰려 순위가 급상승(8-26 24위 → 9-30 5위)
+  src: https://namu.wiki/w/Pop%20Cat
+  use: false

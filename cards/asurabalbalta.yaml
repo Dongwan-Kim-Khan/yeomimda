@@ -1,0 +1,106 @@
+id: asurabalbalta
+name:
+  ko: 아수라발발타
+  en: Asura Balbalta
+aliases:
+- 타짜 아수라발발타
+- 평경장 주문
+kind: scene
+origin:
+  region: kr
+  source: 타짜 (영화)
+  year: 2006
+  who: 평경장(백윤식 분)
+  line: 아수라발발타
+  look: 낮게 읊조리며 현란한 손놀림으로 화투 패를 섞는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%84%EC%88%98%EB%9D%BC%EB%B0%9C%EB%B0%9C%ED%83%80
+  src2: https://www.chosun.com/site/data/html_dir/2011/08/28/2011082801677.html
+fetch:
+  query:
+  - 타짜 평경장 아수라발발타
+  urls:
+  - url: https://www.youtube.com/watch?v=A0vnonUyP5o
+    start: '0:59.8'
+    end: '1:05.2'
+    note: 영화 타짜에서 평경장이 화투 패를 섞으며 아수라발발타를 두 번 읊조리는 장면
+  local: null
+meaning: 원하는 결과가 나오길 비는 장난스러운 주문
+explain: 2006년 영화 〈타짜〉에서 평경장(백윤식)이 화투 패를 섞으며 읊조린 애드리브 대사다. 정확한 뜻은 분명치 않지만 '수리수리 마수리'처럼 행운을 비는 주문으로 굳었다. 뽑기나 시험 발표처럼
+  운에 맡기는 순간을 앞두고 장난스럽게 외칠 때 쓴다.
+meaning_en: An improvised incantation muttered by Master Pyeong while shuffling cards in Tazza. Used playfully like
+  'abracadabra' for luck.
+emotion:
+- 기원
+- 장난
+- 긴장
+use_when:
+- 게임 뽑기 버튼을 누르기 직전에 눈을 감을 때
+- 시험 성적 조회 페이지가 열리기를 기다릴 때
+- 수강신청 클릭 직전에 새로고침을 누를 때
+- 가위바위보나 제비뽑기로 저녁 쏠 사람을 정할 때
+use_when_en:
+- Right before tapping the gacha pull button
+- While waiting for exam grades to load
+- Before hitting refresh for course registration
+- When drawing lots to decide who pays for dinner
+avoid:
+- 종교 의식을 조롱하는 맥락
+- 실제 도박을 권유하는 홍보물
+avoid_en:
+- Mocking real religious rituals
+- Ads encouraging real gambling
+swap:
+  keep:
+  - 낮게 읊조리는 리듬
+  - 아수라발발타 주문
+  change:
+  - 앞에 둔 운 시험
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 2초쯤 주문 읊는 부분만 잘라 결과 공개 직전에 붙인다.
+  example:
+    situation: 수강신청 3초 전 마우스를 쥐고 있을 때
+    text: 아수라발발타...
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2006
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 제작사와 배급사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 백윤식
+  - 최동훈
+  works:
+  - 타짜
+  situations:
+  - 뽑기
+  - 운
+  - 주문
+  - 기도
+  see:
+  - 화투패
+  - 손기술
+  - 중년 남자
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 타짜
+  find:
+  - 타짜 행운 주문
+  - 백윤식 화투 섞는 주문
+  - 아수라발발타 뜻
+  - 가챠 전 주문 짤

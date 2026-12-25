@@ -1,0 +1,124 @@
+id: born-in-year-dance
+name:
+  ko: 나 ○○년생 ○○○인데~
+  en: null
+aliases:
+- 나 oo년생 ooo인데
+- 나 72년생 앤드류형인데
+- 나 몇 년생 누구인데
+kind: format
+origin:
+  region: kr
+  source: 2026년 인스타 릴스에서 돈 자기소개 춤 형식
+  year: 2026
+  who: null
+  line: 나 ○○년생 ○○○인데~
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%eb%82%98-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b8%eb%8d%b0-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ea%b0%80%ec%a0%b8%ec%99%94%eb%8b%a4-2026%eb%85%84-6%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+fetch:
+  query:
+  - 나 년생 인데 릴스 춤
+  urls:
+  - url: https://www.instagram.com/reel/DYZAZAuvk1a
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 자기소개를 하고 춤추다 뜬금없는 말로 끝나는 밈
+explain: 2026년 여름 무렵 인스타 릴스에서 돈 형식이다. "나 ○○년생 ○○○인데~" 하고 나이와 처지를 말한 뒤 고개를 숙이고 정신없이 춤추며 예상 밖의 말이나 광고 문구를 붙였다. 지금은
+  유행이 지났고, 내 처지를 웃기게 알릴 때 쓴다.
+meaning_en: '''I''m a (birth year) (job)...'' then a frantic dance and an unexpected line.'
+emotion:
+- 능청
+- 웃음
+use_when:
+- 3학년인데 졸업 학점을 한 번도 안 세 봤다고 털어놓을 때
+- 카페 알바생이 팔 아프니 신메뉴는 시키지 말라고 할 때
+- 동아리 모집 글을 평범하게 올리기 싫을 때
+- 자취 3년 차인데 아직도 계란말이를 못 한다고 알릴 때
+use_when_en:
+- When a junior admits never having counted graduation credits
+- When a barista begs you not to order the new menu item
+- When you refuse to post a boring club recruitment notice
+- When three years living alone and you still can't roll an omelette
+avoid:
+- 유행이 지났는데 요즘 밈처럼 쓰기
+- 음악 출처 확인 없이 쓰기
+- 반전 없이 평범한 자기소개로 끝내기
+avoid_en:
+- Using it as if it were a current trend
+- Using the music without checking its source
+- Ending as a plain self-intro with no twist
+swap:
+  keep:
+  - 년생 + 직업 소개
+  change:
+  - 연도·직업·상황
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 나이와 처지를 말하는 컷 다음에 춤을 붙이고 반전 문구가 뜨는 순간 끊는다. 전체 길이는 4초 안팎.
+  example:
+    situation: 자기소개 릴스
+    text: 나 05년생 휴학생인데~
+    situation_en: Self-intro reel
+    text_en: I'm an '05-born student on leave, but~
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-06
+risk:
+  level: mid
+  note: 쓰인 음악에 저작권이 있을 수 있으니 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 자기소개
+  - 나이·직업 넣기
+  - 예상 밖 반전
+  - 자영업 홍보
+  - 음악에 맞춘 춤
+  - 학생·선거 후보 패러디
+  see:
+  - 춤
+  - 사람
+  topic:
+  - 춤
+  - 인터넷 문화
+  - 코미디
+  from:
+  - 인스타그램
+  find:
+  - 몇 년생이라고 소개
+  - 나이 말하고 춤추기
+  - 직업 말하다 반전
+  - 음악에 맞춰 자기소개
+  - 예상 밖 엔딩 춤
+  - 나이 드립 춤
+variants:
+- text: 나 72년생 앤드류형인데~ 우리 학원은 운동회도 해~
+  note: 고구마팜 2026-06-10 기사 예시
+  src: https://gogumafarm.kr/%eb%82%98-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b8%eb%8d%b0-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ea%b0%80%ec%a0%b8%ec%99%94%eb%8b%a4-2026%eb%85%84-6%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+  text_en: I'm Andrew, born in '72~ our academy even holds a sports day~
+  note_en: Example sentence
+- text: 나 카페 알바생인데~ 팔 아프니까 신메뉴 먹지 마~
+  note: 고구마팜 글에 실린 예
+  src: https://gogumafarm.kr/%eb%82%98-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b8%eb%8d%b0-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ea%b0%80%ec%a0%b8%ec%99%94%eb%8b%a4-2026%eb%85%84-6%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+  best: true
+  text_en: I'm a cafe part-timer~ my arms hurt, so don't order the new menu~
+  note_en: Example from an article
+- text: 나 사장인데~ 오늘 매출도 0원이야~
+  note: 고구마팜 글에 실린 예
+  src: https://gogumafarm.kr/%eb%82%98-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b8%eb%8d%b0-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ea%b0%80%ec%a0%b8%ec%99%94%eb%8b%a4-2026%eb%85%84-6%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+  text_en: I'm the boss~ and today's sales are 0 won again~
+  note_en: Example from an article

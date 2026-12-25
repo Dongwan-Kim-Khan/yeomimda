@@ -1,0 +1,106 @@
+id: ah-geureokuna
+name:
+  ko: 아하, 그렇구나
+  en: Aha, I see (DoReMi Trio)
+aliases:
+- 도레미 트리오
+- 아하 그렇구나 웃거나 말거나
+kind: scene
+origin:
+  region: kr
+  source: KBS 개그콘서트 〈도레미 트리오〉
+  year: 2002
+  who: 이재훈·정형돈·김인석
+  line: 아하, 그렇구나
+  look: 턱시도를 입은 세 개그맨이 나란히 서서 손짓하며 후렴구를 합창하는 무대 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%8F%84%EB%A0%88%EB%AF%B8%20%ED%8A%B8%EB%A6%AC%EC%98%A4
+  src2: https://www.youtube.com/watch?v=cV8SaMtY41c
+fetch:
+  query:
+  - 개그콘서트 도레미 트리오 아하 그렇구나
+  urls:
+  - url: https://www.youtube.com/watch?v=cV8SaMtY41c
+    start: '0:32.1'
+    end: '0:37.2'
+    note: KBS Entertain — 턱시도 차림 세 명이 '아하 그렇구나' 후렴구를 부르는 장면
+  local: null
+meaning: 서로 다른 이야기를 억지로 이어 붙이며 넘기는 후렴구 대사
+explain: 2002년 10월부터 2004년 4월까지 방영한 KBS 〈개그콘서트〉 코너 〈도레미 트리오〉의 후렴구다. 세 사람이 노래 가사를 엉뚱하게 이어 붙이며 사이사이에 '아하, 그렇구나, 웃거나
+  말거나'를 불렀다. 황당한 이야기를 태연하게 받아넘기며 화제를 바꿀 때 쓴다.
+meaning_en: Signature transition chorus from Gag Concert's 'DoReMi Trio' (2002–2004), where three tuxedoed comedians
+  mashed unrelated songs into absurd stories.
+emotion:
+- 능청
+- 리듬
+- 추억
+use_when:
+- 친구가 두서없이 변명을 이어 가다 억지 결론을 냈을 때
+- 관련 없어 보이는 두 사건을 편집으로 엮어 넘기는 장면
+- 수업·회의 중 긴 설명을 일단 알겠다고 가볍게 끊고 싶을 때
+- 2000년대 개그콘서트 합창 개그를 따라 하며 분위기를 풀 때
+use_when_en:
+- When a friend strings together rambling excuses into an absurd conclusion
+- Bridging two seemingly unrelated clips in a comedic edit
+- Lightly moving past a long explanation in class or a meeting
+- Callback humor referencing classic 2000s Gag Concert harmony skits
+avoid:
+- 상대가 진지한 고민이나 사과를 전하는 상황
+- 지상파 방송 영상을 광고·유료 콘텐츠에 허락 없이 쓰기
+avoid_en:
+- When someone is sharing serious worries or a sincere apology
+- Using the broadcast clip in ads or paid content without permission
+swap:
+  keep:
+  - 세 사람 합창 리듬
+  - '''아하 그렇구나'' 후렴'
+  change:
+  - 앞뒤에 붙이는 엉뚱한 상황
+edit:
+  layout: hero
+  sec: 5.0
+  audio: original
+  note: 황당한 발언 직후 3~5초 합창 구간을 끼워 넣어 다음 화제로 넘긴다.
+  example:
+    situation: 친구의 핑계가 끝없이 이어지다 딴 얘기로 샐 때
+    text: 아하, 그렇구나~ 웃거나 말거나~
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 지상파 방송 장면이라 저작권은 KBS에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이재훈
+  - 정형돈
+  - 김인석
+  works:
+  - 개그콘서트
+  situations:
+  - 전환
+  - 납득
+  - 능청
+  - 추억
+  see:
+  - 턱시도
+  - 나비넥타이
+  - 남자 셋
+  topic:
+  - 코미디
+  - 말투·대사
+  from:
+  - 개그콘서트
+  - 도레미 트리오
+  find:
+  - 턱시도 남자 셋 합창 개그
+  - 아하 그렇구나 웃거나 말거나
+  - 노래 이어 부르기 개콘

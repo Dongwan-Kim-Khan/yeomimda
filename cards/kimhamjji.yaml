@@ -1,0 +1,146 @@
+id: kimhamjji
+name:
+  ko: 정서불안 김햄찌
+  en: null
+aliases:
+- 김햄찌
+- 직장인 햄스터
+- 햄찌
+- 정서불안 김햄찌
+- AI 햄스터
+kind: image
+origin:
+  region: kr
+  source: AI 햄스터가 직장인의 하루를 연기하는 숏폼 채널(2025년)
+  note: 만든 이는 디자인 회사를 7년쯤 다닌 사람으로 알려졌다.
+  year: 2025
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/86
+fetch:
+  query:
+  - 정서불안 김햄찌
+  urls:
+  - url: https://www.youtube.com/channel/UCU5Bngb-griCg_96ZXpXOgg
+    start: null
+    end: null
+    note: '캐릭터 이미지 밈이라 특정 장면 시각은 없음. 대표 영상 예: ''여름이여따''(42초, 2026-09-18).'
+  local: null
+template:
+  url: https://yt3.googleusercontent.com/DtnsCJ0mRt8kgaWDoQDhgLcEN6TM8e5a6g7HPrRsShn43grqd0HOoteYkZuyfge01fWtki5r=s900-c-k-c0x00ffffff-no-rj
+  page: https://www.instablank.com/meme/86
+  file: cache/_templates/kimhamjji.jpg
+  size:
+  - 900
+  - 900
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 스마트폰 거울 셀카 찍는 AI 햄스터 '정서불안 김햄찌' 공식 프로필 이미지(900x900). 확인 완료.
+meaning: 퇴근·퇴사만 바라는 직장인 햄스터 캐릭터
+explain: AI로 만든 햄스터가 직장인의 하루를 30초 안팎으로 보여 주는 숏폼 채널의 주인공이다. 출근하자마자 그만둘 생각을 하는 모습이 2025년 여름부터 가을까지 직장인 사이에 크게 돌았고,
+  회사 생활이 버거울 때 짤로 쓴다.
+meaning_en: '''Emotionally Unstable Kim Hamjji'', an AI hamster character voicing office workers'' longing to clock
+  out and quit; hugely relatable in 2025.'
+emotion:
+- 직장인
+- 공감
+use_when:
+- 월요일 지하철에서 벌써 퇴근 생각을 할 때
+- 점심 먹고 돌아와 사직서 양식을 검색할 때
+- 퇴근 5분 전에 팀장이 부를 때
+- 월급날 하루만 회사가 좋아 보일 때
+use_when_en:
+- When you're already dreaming of clocking out on Monday's train
+- When you search for resignation letter templates after lunch
+- When your boss calls you five minutes before closing
+- When you only love your job on payday
+avoid:
+- 캐릭터·채널 크리에이터 허락 없이 캐릭터 영상을 그대로 쓰기
+- 실제 직장 상사를 겨냥해 퇴사 충동을 부추기기
+- AI 생성 캐릭터를 직접 만든 것처럼 말하기
+avoid_en:
+- Using the character's videos as is without the creator's permission
+- Aiming it at a real boss to stir up the urge to quit
+- Saying the AI-generated character is something you made yourself
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 알람이나 업무 메시지가 뜬 컷 뒤에 멍한 햄스터 컷을 붙이고 속마음을 자막으로 단다.
+  example:
+    situation: 월요일 출근길 직장인
+    text: (정서불안 김햄찌 짤)
+    situation_en: Office worker on the Monday commute
+    text_en: (Emotionally Unstable 김햄찌 image)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-9
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 정서불안 김햄찌(숏폼 채널)
+  situations:
+  - 퇴사
+  - 퇴근
+  - 야근
+  - 월요병
+  - 직장인
+  - 칼퇴
+  - 웃프다
+  see:
+  - 햄스터
+  - 동물
+  - 쥐
+  - 회사원
+  - 캐릭터
+  topic:
+  - 동물
+  - 회사
+  - 캐릭터
+  - 유튜버·스트리머
+  from:
+  - 정서불안 김햄찌
+  find:
+  - 직장인 햄스터
+  - 퇴사하고 싶은 햄스터
+  - AI 햄스터
+  - 퇴근 갈망
+  - 출근하기 싫은 직장인
+  - 귀여운 직장인 캐릭터
+  - 숏폼 햄스터 채널
+  - 직장인 공감
+variants:
+- text: 김햄찌 추석편 보다가 오열함
+  note: 디시 일상 갤러리 글 제목, 영상에 공감했다는 반응
+  src: https://gall.dcinside.com/mgallery/board/view/?id=daily&no=118894
+  best: true
+  text_en: Bawled my eyes out watching 김햄찌 (Kim Hamjji)'s Chuseok episode
+  note_en: DC Inside daily-life board title; related to the video
+- text: 김햄찌 보는데 팀장 실장 왜이리 꺼드럭거림?
+  note: 디시 중소기업 갤러리 글 제목, 영상 속 상사에 자기 회사를 겹쳐 봄
+  src: https://gall.dcinside.com/board/view/?id=jungsopd&no=1812077
+  text_en: 'Watching 김햄찌 (Kim Hamjji): why are the team lead and director so cocky?'
+  note_en: DC small-business title; seeing own bosses in the video
+- text: 나도 제2의 김햄찌 노려볼건데동물 정해줄사람
+  note: 네이트판 글 제목, 김햄찌 같은 AI 동물 직장인 채널을 만들겠다는 말
+  src: https://pann.nate.com/talk/375207775
+  text_en: I'm going to aim to be the next 김햄찌 too, someone pick an animal for me
+  note_en: Nate Pann title; planning an AI animal office-worker channel

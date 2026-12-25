@@ -1,0 +1,102 @@
+id: gogae-kkattak-search
+name:
+  ko: 구글 고개 까딱
+  en: Google Headbop
+aliases:
+- 구글 헤드밥
+- 구글 헤드뱁
+- Google Headbop
+- 벡터 헤드뱁
+kind: format
+origin:
+  region: global
+  source: 구글 검색 AI 모드로 만드는 벡터 애니메이션 놀이
+  year: 2026
+  who: 캐릭터
+  line: null
+  look: 평면 그림체 캐릭터가 박자에 맞춰 고개를 까딱이고 아래에 속도·강도 조절 막대가 있음
+  verified: web
+  src: https://www.memereel.io/blog/why-the-headbop-ai-trend-went-viral
+  src2: https://www.youtube.com/watch?v=KamJjlCesEo
+fetch:
+  query:
+  - Google headbop trend
+  - 구글 고개 까딱 밈
+  urls: []
+  local: null
+meaning: AI가 그려 준 캐릭터가 박자 타며 끄덕임
+explain: 구글 AI 모드에 캐릭터를 말하거나 사진을 올리고 고개를 까딱이는 벡터 애니메이션을 만들어 달라고 하는 놀이다. 2026년 12월에 틱톡에서 퍼졌다. 빠르기 조절 막대까지 나온 화면을
+  녹화해 음악을 붙여 올린다. 좋아하는 캐릭터를 리듬 타게 만들 때 쓴다.
+meaning_en: Asking Google's AI Mode for a flat vector character that bops its head, with tempo sliders.
+emotion:
+- 신남
+- 중독
+- 웃김
+use_when:
+- 팀 마스코트를 만들어 단톡방에 올릴 때
+- 최애 캐릭터가 노래에 맞춰 끄덕이는 걸 보고 싶을 때
+- 게임 동아리 홍보 영상 첫 장면이 필요할 때
+- 친구 프로필 사진으로 장난 영상을 만들 때
+use_when_en:
+- When you make a mascot for the group chat
+- When you want your favorite character nodding to a song
+- When a game club promo needs an opening shot
+- When you make a prank clip from a friend's profile picture
+avoid:
+- 허락 없이 남의 얼굴 사진을 올리기
+- 저작권 있는 캐릭터를 광고에 쓰기
+avoid_en:
+- Uploading someone's face without permission
+- Using copyrighted characters in ads
+swap:
+  keep:
+  - 목을 축으로 끄덕이는 움직임
+  change:
+  - 캐릭터와 음악
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 음악 박자에 맞춰 3~5초. 조절 막대가 보이게 녹화하면 알아본다.
+  example:
+    situation: 최애 캐릭터가 박자 타는 걸 보고 싶을 때
+    text: 닥터둠 인터랙티브 벡터 헤드밥 만들어줘
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-12
+risk:
+  level: mid
+  note: 원하는 그림이 늘 나오지는 않고, 캐릭터와 음악의 권리는 따로 확인해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 구글 AI 모드
+  situations:
+  - 리듬
+  - 만들기 놀이
+  - 캐릭터
+  see:
+  - 고개
+  - 슬라이더
+  - 평면 그림
+  topic:
+  - AI·기술
+  - 틱톡 챌린지
+  - 춤
+  - 영어권 밈
+  - 인터넷 문화
+  from:
+  - 구글
+  find:
+  - 구글에 치면 고개 끄덕이는 캐릭터
+  - 헤드뱅잉 벡터 애니 만들기
+  - 구글 AI 모드 끄덕 영상
+  - 속도 조절 고개 까딱

@@ -1,0 +1,129 @@
+id: aireongeollo-pigonhago
+name:
+  ko: 아 이런 걸로 피곤하고 싶지 않다
+  en: null
+aliases:
+- 아이런걸로피곤하고싶지않다
+- 스윙스 해명 라이브
+- 아 그냥 ~로 피곤하고 싶지 않다
+kind: sound
+origin:
+  region: kr
+  source: 래퍼 스윙스 해명 라이브 방송(빅나티 디스 관련)
+  year: 2026
+  who: 스윙스
+  line: 아, 이런 걸로 피곤하고 싶지 않다
+  look: null
+  verified: checked
+  src: https://gogumafarm.kr/%eb%82%98-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b8%eb%8d%b0-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ea%b0%80%ec%a0%b8%ec%99%94%eb%8b%a4-2026%eb%85%84-6%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+fetch:
+  query:
+  - 스윙스 이런 걸로 피곤하고 싶지 않다
+  urls:
+  - url: https://www.youtube.com/watch?v=AYu0Y3QPuFk
+    start: '18:54.0'
+    end: '18:57.5'
+    note: '''빅나티의 디스에 대한 스윙스의 1차 입장표명 Full Ver. (2026.04.16)'' 인스타 라이브 녹화본(팬 재업로드). 같은 발언이 다른 재업로드에도 있고 시작 시각은 영상마다
+      다름.'
+  - url: https://www.instagram.com/reel/DXTedXDj4S6
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 지치는 상황을 한 문장으로 정리. 원본 음성을 깔아 쓴다.
+explain: 래퍼 스윙스가 해명 라이브 방송에서 한 말 '아, 이런 걸로 피곤하고 싶지 않다'. 원본 음성을 깔아 과제·알바·모임 조율처럼 일이 겹쳐 지칠 때 쓴다.
+meaning_en: '''I don''t want to get tired over stuff like this'' — sums up a draining situation in one line; used
+  with the original audio.'
+emotion:
+- 피곤
+- 체념
+- 짜증
+use_when:
+- 출근·시험 스트레스 컷에 음성
+- 과제·알바·팀플이 겹쳐서 다 귀찮아질 때
+- 퇴근하고 저녁 메뉴 고르는 것조차 귀찮을 때
+- 조별 모임 시간 조율하다 지쳐 버렸을 때
+use_when_en:
+- Commute or exam-stress clips, with the original audio
+- When assignments, work and group projects pile up and you can't be bothered
+- When even picking dinner after work feels exhausting
+- When scheduling a group meeting wears you out
+avoid:
+- 실존 인물(래퍼) 해명 방송을 조롱하는 식으로 쓰기
+- 화면에 래퍼 얼굴을 넣어 쓰기(소리만 빌리기)
+- 음성 없이 자막만 쓰기(톤이 핵심)
+avoid_en:
+- Mocking the real rapper's explanation stream
+- Showing the rapper's face on screen (borrow the sound only)
+- Captions only, no audio (the tone is the point)
+swap:
+  keep:
+  - 원본 음성 톤
+  change:
+  - 피곤한 상황 영상
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 소리만 빌린다(audio_only). 1초 안팎 원음을 지치는 컷 직전·직후에 깔고 화면은 내 컷. 음성 시작을 컷 박에 맞춘다.
+  example:
+    situation: 조별과제 단톡방 새 알림 30개
+    text: 아, 이런 걸로 피곤하고 싶지 않다
+    situation_en: 30 new alerts in the group-project chat
+    text_en: Ugh, I don't want to get tired over stuff like this
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2026-04
+risk:
+  level: mid
+  note: 원본이 라이브 방송 음성이라 저작권과 인물 초상 문제가 있을 수 있어요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 스윙스
+  - 빅나티
+  works:
+  - 스윙스 해명 라이브 방송
+  situations:
+  - 지침
+  - 스트레스
+  - 출근
+  - 시험 기간
+  - 귀찮음
+  - 사소한 고민
+  - 해명
+  - 피로
+  see:
+  - 남자
+  topic:
+  - 유튜버·스트리머
+  - 효과음
+  - 말투·대사
+  from:
+  - 스윙스
+  find:
+  - 피곤해서 안 하고 싶을 때
+  - 귀찮은 일 거절
+  - 해명 방송 말
+  - 지치는 상황 한 문장
+  - 피곤한 말투
+  - 상대하기 싫을 때
+variants:
+- text: 아 그냥 화장 뜨는 걸로 피곤하고 싶지 않다
+  note: '고구마팜 글: 뷰티 브랜드 활용 예시'
+  src: https://gogumafarm.kr/%eb%82%98-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b8%eb%8d%b0-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ea%b0%80%ec%a0%b8%ec%99%94%eb%8b%a4-2026%eb%85%84-6%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+  text_en: Ugh, I just don't want to get worn out over my makeup caking
+  note_en: Beauty-brand usage example
+- text: 아 그냥 오늘 메뉴 고민으로 피곤하고 싶지 않다
+  note: '고구마팜 글: 식품 브랜드 활용 예시'
+  src: https://gogumafarm.kr/%eb%82%98-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b8%eb%8d%b0-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ea%b0%80%ec%a0%b8%ec%99%94%eb%8b%a4-2026%eb%85%84-6%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+  best: true
+  text_en: Ah, I just don't want to get tired over today's menu choice
+  note_en: 'Goguma Farm post: food brand usage example'

@@ -1,0 +1,120 @@
+id: grizzly-seupgyeok
+name:
+  ko: 그리즐리에게 습격당한다면♡
+  en: If I'm Attacked by a Grizzly
+aliases:
+- 그리즐리에게 습격당하면
+- 파자마라도 달려와 줘
+- グリズリーに襲われたら♡
+kind: sound
+origin:
+  region: global
+  source: 카미야도(KAMIYADO) 〈그리즐리에게 습격당한다면♡〉
+  year: 2019
+  who: 카미야도
+  line: 그리즐리에게 습격당하면
+  look: 화면 한쪽에 캐릭터 그림이 나오고, 구석에서 다른 캐릭터가 계속 달려오는 그림 애니메이션 구도
+  verified: checked
+  src: https://namu.wiki/w/%E3%82%B0%E3%83%AA%E3%82%BA%E3%83%AA%E3%83%BC%E3%81%AB%E8%A5%B2%E3%82%8F%E3%82%8C%E3%81%9F%E3%82%89%E2%99%A1
+  src2: https://cafe.naver.com/chunhoe/39497
+fetch:
+  query:
+  - 그리즐리에게 습격당한다면
+  - 神宿 グリズリーに襲われたら MV
+  urls:
+  - url: https://www.youtube.com/watch?v=k7eGPMCy_ms
+    start: '0:59.1'
+    end: '1:06.5'
+    note: 神宿 KAMIYADO — 〈グリズリーに襲われたら♡〉 공식 MV 후렴 도입부
+  local: null
+meaning: 귀여운 노래에 맞춰 캐릭터가 달려오는 그림 영상 밈
+explain: 일본 아이돌 카미야도가 2019년에 낸 노래 〈그리즐리에게 습격당한다면♡〉에서 나왔다. 귀여운 노래인데 곰에게 습격당한다는 살벌한 내용이라 눈길을 끌었고, 2022년 스오 산고의 커버로도
+  알려졌다. 이 곡에 맞춰 캐릭터가 달려오는 그림 영상이 2026년 한국에서도 유행했다. 다급하게 달려오는 장면을 과장해서 꾸밀 때 쓴다.
+meaning_en: A cute idol song about a bear attack, now the soundtrack to drawn clips of characters sprinting to the
+  rescue.
+emotion:
+- 다급
+- 귀여움
+- 과장
+use_when:
+- 자캐나 최애 캐릭터가 위급 상황에 달려오는 팬 애니메이션을 만들 때
+- 친구가 사소한 일로 난리를 치며 당장 와 달라고 부를 때
+- 게임에서 팀원이 보스나 적에게 쫓기며 살려 달라고 외칠 때
+- 과제 마감 직전 급하게 달려가는 장면을 숏폼으로 꾸밀 때
+- 반려동물이 간식 소리만 듣고 전력 질주해 오는 모습을 편집할 때
+use_when_en:
+- When animating your OC or favorite character rushing to the rescue
+- When a friend dramatizes a tiny problem and begs you to come right away
+- When a teammate gets chased by a boss in a game and screams for help
+- When editing a frantic dash right before an assignment deadline
+- When a pet sprints at full speed after hearing a treat bag
+avoid:
+- 실제 야생동물 습격 사고나 인명 피해 뉴스 영상
+- 상업 광고·공모전에 원곡 음원 무단 삽입
+- 남이 그린 달리기 애니메이션을 허락 없이 그대로 가져다 쓰기
+avoid_en:
+- Real wildlife-attack accidents or injury news clips
+- Using the copyrighted track without permission in commercial ads or contests
+- Reusing someone else's drawn running animation as-is without permission
+swap:
+  keep:
+  - 구석에서 달려오는 캐릭터 구도
+  - 곡에 맞춘 달리기 동작
+  change:
+  - 도움 요청하는 캐릭터
+  - 달려오는 인물·동물
+edit:
+  layout: audio_only
+  sec: 7.5
+  audio: original
+  note: 곡의 한 대목만 짧게 쓴다. 한쪽에 캐릭터를 두고 구석에서 다른 캐릭터가 달려오는 구도가 핵심이다.
+  example:
+    situation: 조별과제 발표 5분 전에 팀원이 못 온다고 연락 왔을 때
+    text: 그리즐리에게 습격당하면
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 원곡 음원과 커버 영상에 저작권이 있어요. 영상에 쓸 때는 사용 허락 범위를 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 카미야도
+  - 키요시 류진
+  - 스오 산고
+  works:
+  - 그리즐리에게 습격당한다면♡
+  situations:
+  - 달리기
+  - 구조 요청
+  - 위급 상황
+  - 패러디
+  - 팬아트
+  see:
+  - 달리는 캐릭터
+  - 그림 애니메이션
+  - 화면 구석
+  - 클로즈업
+  topic:
+  - 노래
+  - 영어권 밈
+  - 표정 짤
+  - 일본 밈
+  from:
+  - 카미야도
+  - 일본 아이돌
+  - 버튜버 커버
+  find:
+  - 곰한테 습격당하는 노래
+  - 화면 구석에서 달려오는 그림 밈
+  - 일본 아이돌 곰 노래
+  - 다급하게 달려오는 짤
+  - 캐릭터 달리기 애니메이션

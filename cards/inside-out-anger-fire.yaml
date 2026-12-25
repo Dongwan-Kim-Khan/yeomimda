@@ -1,0 +1,133 @@
+id: inside-out-anger-fire
+name:
+  ko: 인사이드 아웃 버럭이 (머리 불꽃)
+  en: Inside Out Anger
+aliases:
+- 버럭이
+- 버럭이 화남
+- Anger Head on Fire
+kind: scene
+origin:
+  region: global
+  source: 인사이드 아웃 (Disney·Pixar 영화)
+  year: 2015
+  who: 버럭이 (Anger)
+  line: (제어판을 내리치고 의자를 집어던지며 폭발)
+  look: 네모난 빨간 캐릭터(버럭이)가 넥타이 매고 제어판 버튼을 주먹으로 내리치다가 급기야 접이식 의자를 들어 집어던지는 3D 애니메이션 장면.
+  verified: checked
+  src: https://namu.wiki/w/%EB%B2%84%EB%9F%AD(%EC%9D%B8%EC%82%AC%EC%9D%B4%EB%93%9C%20%EC%95%84%EC%9B%83%20%EC%8B%9C%EB%A6%AC%EC%A6%88)
+  src2: https://knowyourmeme.com/memes/subcultures/inside-out
+fetch:
+  query:
+  - Inside Out Meet Anger Disney UK
+  - 인사이드 아웃 버럭이 화남 클립
+  urls:
+  - url: https://www.youtube.com/watch?v=Ivo1JGv_eh4
+    start: '0:22.5'
+    end: '0:27.5'
+    note: Disney UK / 공식 / frames / high
+  local: null
+meaning: 화가 폭발해 머리에서 불꽃이 치솟는 장면
+explain: 디즈니·픽사 영화 '인사이드 아웃'의 버럭이는 분노를 맡은 감정이다. 열이 오를수록 머리가 달아오르다 불꽃을 뿜는다. 참던 화가 한계를 넘은 상황을 귀엽게 표현할 때 쓴다.
+meaning_en: Inside Out's Anger with his head on fire — a cute explosion of rage, losing your cool and wanting to
+  throw a chair.
+emotion:
+- 분노
+- 짜증
+- 폭발
+- 귀여움
+use_when:
+- 아껴 둔 푸딩 통이 빈 채로 냉장고에 남아 있을 때
+- 저장 안 한 과제 파일이 업데이트 재부팅으로 날아갔을 때
+- 윗집이 새벽 두 시에 러닝머신을 돌리기 시작할 때
+- 마지막 보스 앞에서 게임이 튕겼을 때
+use_when_en:
+- When your saved pudding cup sits empty in the fridge
+- When an update reboot eats your unsaved homework
+- When upstairs starts the treadmill at 2 a.m.
+- When the game crashes right at the final boss
+avoid:
+- 심각한 사건·사고에 가볍게 사용
+- 과도한 욕설과 함께 과격한 공격처럼 편집
+avoid_en:
+- Using it lightly for a serious incident or accident
+- Editing it with heavy swearing so it looks like a harsh attack
+swap:
+  keep:
+  - 빨간 네모 캐릭터 + 과격한 행동의 귀여운 갭
+  - 의자 던지기/콘솔 난타 동작
+  change:
+  - 화나는 원인 문구
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 화를 참는 얼굴을 잠깐 보여 준 뒤 머리 위에 직접 그린 불꽃을 올리고 화면을 붉게 바꾼다.
+  example:
+    situation: 마감 10분 전인데 와이파이가 끊겼을 때
+    text: 내 머릿속 버럭이 의자 집어던짐
+    situation_en: Wi-Fi drops 10 minutes before the deadline
+    text_en: Anger in my head just threw a chair
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 디즈니와 픽사 영상에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 버럭이
+  - Anger
+  works:
+  - 인사이드 아웃
+  - Inside Out
+  situations:
+  - 뚜껑열림
+  - 귀여운분노
+  - 인내심바닥
+  - 일상짜증
+  - 의자던지기
+  see:
+  - 버럭이
+  - 빨간 캐릭터
+  - 의자
+  - 제어판
+  topic:
+  - 애니·만화
+  - 캐릭터
+  - 표정 짤
+  from:
+  - 인사이드 아웃
+  - 픽사
+  find:
+  - 뚜껑 열린 캐릭터
+  - 의자 던지는 분노
+  - 머리에 불 나는 캐릭터
+  - 빨간 화난 캐릭터
+  - 화나서 폭발
+  - 제어판 내리치기
+  - 귀여운 분노
+variants:
+- text: 시뻘건거봐ㅋㅋ 인사이드아웃 버럭이×5 버스기사같네ㅋㅋ
+  note: 루리웹 유머 게시판 댓글, 화난 사람을 버럭이에 빗댐
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/75124325
+  best: true
+  text_en: Look how red lol, like a bus driver who's Inside Out's 버럭이 (Anger) ×5 lol
+  note_en: Ruliweb humor board comment likening an angry person to Anger
+- text: WHEN I GET HOMEWORK; MY BRAIN TELLS ME KILLLL HER!
+  note: imgflip 사용자 짤. 숙제 받았을 때 머릿속 버럭이
+  src: https://imgflip.com/i/3ggdkd
+  note_en: 'imgflip user: Anger in my head on getting homework'
+- text: 'me says: chocco milk; literally every meme website:'
+  note: imgflip 사용자 짤(제목 ANGERY). 말 한마디에 폭발하는 반응
+  src: https://imgflip.com/i/5kt7vi
+  note_en: 'imgflip user (title ANGERY): exploding at one remark'

@@ -1,0 +1,140 @@
+id: ige-bullak-iya
+name:
+  ko: 이게 불낙이야?
+  en: Is this a 'bullak'?
+aliases:
+- 허재 불낙
+- 이게 불낙이냐
+- 불낙
+- 허재 이게 블락이야
+kind: scene
+origin:
+  region: kr
+  source: 프로농구 경기 중 항의 장면(전주 KCC 이지스 vs 울산 모비스 피버스, 2013-10-15)
+  year: 2013
+  who: 허재 감독
+  line: 이게 불낙이야? 어? 이게 불낙이냐고?
+  look: 흥분한 허재 감독이 심판에게 파울 아니냐고 항의하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B2%8C%20%EB%B6%88%EB%82%99%EC%9D%B4%EC%95%BC%3F
+fetch:
+  query:
+  - 허재 이게 불낙이야 명장면
+  urls:
+  - url: https://www.youtube.com/watch?v=Hz6MYk39a3k
+    start: '0:03.0'
+    end: '0:10.5'
+    note: 허재 감독 항의 장면 49초 클립(2019-02 업로드, 방송사 원본 아님). 앞 3~10.5초에 '이게 불낙이야!' 대사가 나옴.
+  - url: https://www.youtube.com/watch?v=82GB6Ya29S8
+    start: null
+    end: null
+    note: '''전설의 이게 불낙이야?'' 139초 설명 클립. 자동자막이 엉망이라 대사 시각은 못 찾음.'
+  local: null
+meaning: 억울한 판정에 그게 맞냐고 따져 묻는 말
+explain: 2013년 프로농구 경기에서 허재 감독이 파울 아니냐고 심판에게 항의하다 '블락'이 '불낙'처럼 들린 장면에서 나왔다. 납득할 수 없는 판정에 '이게 ○○야?' 꼴로 바꿔 따질 때 쓴다.
+meaning_en: '"Is this a ''bullak''?" — ''block'' came out as ''bullak'' in an excited protest; a meme for disputing
+  an unfair call.'
+emotion:
+- 억울
+- 항의
+- 분노
+use_when:
+- 족발을 시켰는데 뼈만 가득한 상자를 열었을 때
+- 가위바위보를 늦게 낸 친구가 이겼다고 우길 때
+- 보고서를 다 썼는데 분량 미달이라며 반려됐을 때
+- 동생이 한 입만 먹겠다더니 절반을 가져갔을 때
+use_when_en:
+- When your pork order turns out to be a box of bones
+- When a friend throws rock-paper-scissors late and claims a win
+- When your finished report bounces back as too short
+- When your sibling's 'one bite' takes half
+avoid:
+- 진짜 스포츠 폭력·심판 위협 장면에 쓰기
+- 중계 영상을 공모전·광고 영상에 그대로 쓰기(저작권)
+- 실존 감독을 조롱하는 맥락에 쓰기
+avoid_en:
+- Using it on real sports violence or threats against referees
+- Using broadcast footage in contest entries or ads
+- Using it in a context that mocks the real coach
+swap:
+  keep:
+  - '''이게 ~이야?''를 반복해서 따지는 톤'
+  change:
+  - 불낙 자리를 상황 낱말로 교체
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 억울한 결과를 보여 준 직후 '이게 ○○야?'를 두 번 연달아 띄우고 두 번째는 글자를 더 키운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 중계 영상에 저작권이 있으니 짧게만 인용하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 허재
+  - 홍기환(심판)
+  - 함지훈
+  - 장민국
+  works:
+  - 전주 KCC 이지스 vs 울산 모비스 피버스 경기(2013-10-15)
+  - 근황올림픽
+  - 안싸우면 다행이야
+  - 뭉쳐야 쏜다
+  - 크블식당
+  situations:
+  - 심판 항의
+  - 오심
+  - 억울함
+  - 농구
+  - 스포츠
+  - 판정 불만
+  - 발음 꼬임
+  see:
+  - 농구
+  - 심판
+  - 감독
+  topic:
+  - 스포츠
+  - 말투·대사
+  from:
+  - KBL
+  - 프로농구
+  find:
+  - 이게 파울이냐
+  - 심판에게 항의
+  - 억울한 판정
+  - 블락이 불낙으로
+  - 농구 감독 항의
+  - 오심에 분통
+  - 흥분한 감독
+variants:
+- text: 이게 패스야?!(불낙이야?!)  플로터 패스..
+  note: 아마추어 농구 패스 장면 쇼츠 제목에 틀을 바꿔 씀
+  src: https://www.youtube.com/shorts/yzWCDxj1TiM
+  best: true
+  text_en: Is this a pass?! (Is this a 불낙?!) A floater pass..
+  note_en: Amateur basketball Shorts title; the template reworded
+- text: 이게 ○○야?!
+  note: 다른 종목에서도 관중이 심판 판정에 항의할 때 쓰는 형식
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B2%8C%20%EB%B6%88%EB%82%99%EC%9D%B4%EC%95%BC%3F
+  use: false
+- text: 이게(혹은 그게) 불낙이냐?
+  note: 파울을 블록으로 잡거나 골텐딩을 번복하면 관중이 외침
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B2%8C%20%EB%B6%88%EB%82%99%EC%9D%B4%EC%95%BC%3F
+  use: false
+- text: 배구 이게 불낙이야? 😏 Is this a block? 😏
+  note: 배구 블로킹 장면 쇼츠 제목
+  src: https://www.youtube.com/shorts/YuKpDHdNSXM
+  text_en: 'Volleyball: 이게 불낙이야? 😏 Is this a block? 😏'
+  note_en: Shorts title on a volleyball block

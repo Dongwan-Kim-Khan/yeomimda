@@ -1,0 +1,110 @@
+id: jjarithae-neul-saerowo
+name:
+  ko: 짜릿해, 늘 새로워
+  en: Thrilling, always fresh, being handsome is best
+aliases:
+- 짜릿해 늘 새로워 잘생긴게 최고야
+- 잘생긴 게 최고야
+- 정우성 짜릿해
+kind: scene
+origin:
+  region: kr
+  source: 연예가중계 (KBS2) 인터뷰
+  year: 2014
+  who: 정우성
+  line: 짜릿해, 늘 새로워, 잘생긴 게 최고야
+  look: 검은 정장을 입은 정우성이 턱에 손가락을 댄 채 장난스럽게 미소 지으며 답하는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%EC%A0%95%EC%9A%B0%EC%84%B1
+  src2: https://www.donga.com/news/article/all/20151217/75423702/1
+fetch:
+  query:
+  - 정우성 짜릿해 늘 새로워 잘생긴게 최고야
+  urls:
+  - url: https://www.youtube.com/watch?v=QKU-XiV-EXE
+    start: '0:05.9'
+    end: '0:13.1'
+    note: KBS2 연예가중계에서 정우성이 '짜릿해, 늘 새로워, 잘생긴 게 최고야'라고 답하는 원본 장면
+  local: null
+meaning: 칭찬을 겸손하게 사양하지 않고 당당하고 유쾌하게 받아치는 표현
+explain: 2014년 6월 KBS2 〈연예가중계〉에서 '잘생겼다는 말이 지겹지 않냐'는 질문에 정우성이 '좋아요~ 짜릿해! 늘 새로워~!'라고 답하고, 이어 '잘생긴 게 최고야'라고 덧붙인 두 대답이
+  한 문장으로 퍼졌다. 외모·실력·결과물을 뻔뻔하고 귀엽게 자랑할 때 쓴다.
+meaning_en: Jung Woo-sung's playful 2014 TV interview lines stitched together, used to shamelessly and charmingly
+  relish praise or flex your favorite trait.
+emotion:
+- 뻔뻔
+- 자신감
+- 유쾌
+- 웃김
+use_when:
+- 좋아하는 아이돌이나 캐릭터가 또 레전드 사진을 올렸을 때
+- 시험·게임에서 좋은 성적을 받아 당당하게 자랑할 때
+- 친구가 칭찬해 줄 때 겸손 빼고 바로 받아칠 때
+- 새로 맞춘 최애 장비나 코디가 마음에 들었을 때
+use_when_en:
+- When your favorite idol or character drops another stunning photo
+- When bragging shamelessly about a great exam score or game win
+- When skipping fake modesty and happily accepting a compliment
+- When admiring a brand-new outfit or favorite setup
+avoid:
+- 실제로 타인을 외모로 줄 세우거나 비하하는 비교 영상
+- 진지한 사과나 반성이 필요한 해명 콘텐츠
+avoid_en:
+- Videos ranking or disparaging people's real-life looks
+- Serious apology or accountability videos
+swap:
+  keep:
+  - '''짜릿해, 늘 새로워, ○○한 게 최고야'' 3단 리듬'
+  - 당당하게 웃는 표정
+  change:
+  - '''잘생긴'' 자리의 자랑 포인트'
+edit:
+  layout: hero
+  sec: 7.0
+  audio: original
+  note: 7초 그대로 쓰거나 마지막 '잘생긴 게 최고야' 2초만 짧게 잘라 강조해도 좋다.
+  example:
+    situation: 최애가 컴백 티저에서 또 비주얼을 갱신했을 때
+    text: 짜릿해, 늘 새로워, 잘생긴 게 최고야
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2014
+risk:
+  level: high
+  note: 방송 인터뷰 장면이라 저작권은 방송사에 있고 배우 초상권도 주의해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 정우성
+  works:
+  - 연예가중계
+  situations:
+  - 자랑
+  - 자화자찬
+  - 최애 찬양
+  - 칭찬 수락
+  see:
+  - 웃는 남자 배우
+  - 검은 정장
+  - 턱에 손
+  - 예능 자막
+  topic:
+  - 예능
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 연예가중계
+  find:
+  - 정우성 잘생긴게 최고야 원본
+  - 자뻑 명언 배우
+  - 잘생겼다는 말 지겹냐 인터뷰
+  - 늘 새로워 짜릿해

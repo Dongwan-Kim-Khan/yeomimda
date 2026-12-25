@@ -1,0 +1,116 @@
+id: sinui-han-su
+name:
+  ko: 신의 한 수
+  en: Stroke of genius (a god-tier move)
+aliases:
+- 神の一手
+- 신의 악수
+- 최악의 한 수
+kind: line
+origin:
+  region: kr
+  source: 만화 『히카루의 바둑』(한국판 『고스트바둑왕』)에서 유래한 신조어
+  year: null
+  who: 후지와라노 사이(만화 캐릭터)
+  line: 신의 한 수
+  look: 자막 한 줄. 결과가 잘 맞아떨어진 선택·행동 직후 "신의 한 수".
+  verified: web
+  src: https://namu.wiki/w/%EC%8B%A0%EC%9D%98%20%ED%95%9C%20%EC%88%98
+  src2: https://weekly.khan.co.kr/article/201603151640011
+fetch:
+  query:
+  - 신의 한 수 뜻
+  - 신의 한 수 유래 히카루의 바둑
+  urls: []
+  local: null
+meaning: 결과적으로 딱 맞아떨어진 기막힌 선택
+explain: 바둑 만화 '히카루의 바둑'에서 최고의 경지를 가리키던 말에서 나왔다. 지금은 기상천외한 묘책이나 앞을 내다본 행동이 들어맞을 때는 물론, 별생각 없이 한 선택이 잘 풀렸을 때도 쓴다.
+  지나고 보니 정말 잘한 일일 때 쓴다.
+meaning_en: A brilliant choice that paid off perfectly
+emotion:
+- 감탄
+- 뿌듯함
+- 칭찬
+use_when:
+- 시험 직전에 화장실에서 본 쪽이 그대로 문제로 나왔을 때
+- 귀찮아하며 챙긴 우산이 소나기에서 나를 살렸을 때
+- 마지막에 바꾼 버스 노선이 사고 정체를 피해 갔을 때
+- 게임에서 실수로 놓은 덫에 상대가 걸려 역전했을 때
+use_when_en:
+- When the page you skimmed before the exam is the question
+- When the umbrella you almost left saves you
+- When your last-minute route change dodges a traffic jam
+- When a trap you placed by mistake wins the game
+avoid:
+- 실제 사고·범죄를 두고 칭찬하는 말투
+avoid_en:
+- A praising tone about real accidents or crimes
+swap:
+  keep:
+  - '"신의 한 수"라는 4글자'
+  - 결과가 좋았다는 쓰임
+  change:
+  - 어떤 선택이 신의 한 수였는지
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 선택하는 컷을 짧게 두고 결과가 보인 뒤 다시 돌려 '신의 한 수'를 찍는다.
+  example:
+    situation: 교환학생 지원했던 그 선택
+    text: 신의 한 수
+    situation_en: That choice to apply for exchange
+    text_en: 신의 한 수 (a masterstroke)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 히카루의 바둑
+  situations:
+  - 선택
+  - 결과
+  - 묘수
+  - 후회 없는 결정
+  see:
+  - 바둑
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  - 애니·만화
+  from:
+  - 히카루의 바둑
+  - 고스트바둑왕
+  find:
+  - 잘한 선택 칭찬
+  - 묘수
+  - 기막힌 판단
+  - 결과 좋을 때 자막
+  - 바둑 한 수
+  - 탁월한 선택
+  - 신의 선택
+variants:
+- text: 개빡센 아이돌 사이에서 신의 한수였던 선택
+  note: 아이돌 활동 중 결과적으로 잘한 선택을 소개하는 쇼츠 제목
+  src: https://www.youtube.com/shorts/pNlpv7-maA0
+  best: true
+  text_en: The choice that proved a 신의 한수 (masterstroke) among hard-working idols
+  note_en: Shorts title about a choice that paid off for an idol
+- text: 신의 악수 / 최악의 한 수
+  note: 반대 표현
+  src: https://namu.wiki/w/%EC%8B%A0%EC%9D%98%20%ED%95%9C%20%EC%88%98
+  use: false

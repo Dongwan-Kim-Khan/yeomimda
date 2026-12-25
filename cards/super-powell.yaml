@@ -1,0 +1,107 @@
+id: super-powell
+name:
+  ko: 힘을 내요, 슈퍼 파월
+  en: Hang In There, Super Power!
+aliases:
+- 슈퍼파월
+- 김영철 슈퍼파월
+kind: scene
+origin:
+  region: kr
+  source: MBC 예능 〈무한도전〉 설 특집 〈무도큰잔치〉
+  year: 2015
+  who: 김영철
+  line: 힘을 내요 슈퍼 파월
+  look: 〈무한도전〉 베개싸움 대결 도중 김영철이 옆에서 리듬을 붙여 응원을 외치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%ED%9E%98%EC%9D%84%20%EB%82%B4%EC%9A%94%20%EC%8A%88%ED%8D%BC%ED%8C%8C%EC%9B%94
+  src2: https://plus.hankyung.com/apps/newsinside.view?aid=201504255072A&category=AA006&sns=y
+fetch:
+  query:
+  - 무한도전 김영철 힘을 내요 슈퍼파월
+  - 힘을내요 슈퍼파월 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=SPkh8P9xpjU
+    start: '0:00.0'
+    end: '0:02.2'
+    note: 베개싸움 도중 '힘을 내요 슈퍼 파~ 월~'을 외치는 장면
+  local: null
+meaning: '''파워''를 ''파월''로 늘려 부르며 기운을 북돋는 웃긴 응원'
+explain: 2015년 2월 MBC 〈무한도전〉 설 특집 〈무도큰잔치〉에서 현주엽이 베개싸움을 하던 중 김영철이 즉흥으로 부른 응원 로고송이다. '슈퍼 파워'를 '슈퍼 파~월~'로 늘려 부른 것이
+  유행해 노래로도 나왔다. 지친 친구를 웃기며 응원할 때 쓴다.
+meaning_en: A goofy cheer that stretches 'power' into 'po-wol' to pump someone up.
+emotion:
+- 응원
+- 웃김
+- 활기
+use_when:
+- 야근이나 밤샘 공부로 축 처진 친구를 웃기며 응원할 때
+- 월요일 아침 팀 단톡방에 가볍게 기합을 넣을 때
+- 헬스장 마지막 세트에서 힘빠진 동료에게 외칠 때
+- 시험이나 면접 앞둔 동생에게 짤로 파이팅을 보낼 때
+use_when_en:
+- When cheering up a friend exhausted from overtime or cramming
+- When dropping a playful morning pep talk in a work group chat
+- When hyping up a gym buddy on their last tough set
+- When sending lighthearted encouragement before an exam or interview
+avoid:
+- 진짜 큰 상실이나 슬픔을 겪은 사람에게 가볍게 건네는 위로
+avoid_en:
+- Serious grief or deep distress where a goofy cheer feels insensitive
+swap:
+  keep:
+  - '''파월~'' 하고 늘려 부르는 억양'
+  - 과장되게 밝은 응원 에너지
+  change:
+  - 앞뒤에 붙이는 응원 대상이나 상황
+edit:
+  layout: hero
+  sec: 2.0
+  audio: original
+  note: 지친 장면에 2~3초 짧게 끼워 분위기를 확 환기한다.
+  example:
+    situation: 시험 전날 새벽까지 도서관에 남아 있는 친구에게 카톡 보낼 때
+    text: 조금만 더 버텨! 힘을 내요~ 슈퍼 파월~
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2015-03
+risk:
+  level: high
+  note: 〈무한도전〉 방송 장면과 음성은 MBC에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김영철
+  - 현주엽
+  works:
+  - 무한도전
+  situations:
+  - 응원
+  - 격려
+  - 피곤함
+  - 파이팅
+  see:
+  - 베개싸움
+  - 웃는 얼굴
+  - 예능 세트
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  - 친구
+  - 회사
+  - 시험
+  from:
+  - 무한도전
+  find:
+  - 김영철 응원 로고송
+  - 무한도전 무도큰잔치 현주엽
+  - 파워를 파월로 부르는 유행어

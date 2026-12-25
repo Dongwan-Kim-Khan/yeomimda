@@ -1,0 +1,123 @@
+id: amsepodo-saengmyeong
+name:
+  ko: 암세포도 생명이잖아요
+  en: Cancer cells are alive too (Princess Aurora)
+aliases:
+- 암세포도 생명
+- 암세포들도 어쨌든 생명이에요
+- 설설희 암세포
+kind: scene
+origin:
+  region: kr
+  source: 오로라 공주 (MBC 드라마) 118회
+  year: 2013
+  who: 설설희(서하준 분)
+  line: 암세포도 생명이잖아요
+  look: 공원 벤치에 앉은 남자가 담담한 표정으로 고개를 끄덕이며 말하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%94%EC%84%B8%ED%8F%AC%EB%8F%84%20%EC%83%9D%EB%AA%85
+  src2: https://www.dailian.co.kr/news/view/402741/
+fetch:
+  query:
+  - 오로라 공주 118회 암세포들도 어쨌든 생명이에요 MBC
+  urls:
+  - url: https://www.youtube.com/watch?v=1ZX30b3RLOs
+    start: '1:53.2'
+    end: '1:56.0'
+    note: MBCdrama — 공원 벤치에서 설설희가 '암세포들도 어쨌든 생명이에요'라고 말하는 장면
+  local: null
+meaning: 말도 안 되는 핑계로 해로운 것을 감싸는 말
+explain: MBC 드라마 〈오로라 공주〉 118회에서 설설희(서하준)가 항암 치료를 거부하며 '암세포들도 어쨌든 생명이에요'라고 말한 장면이다. 방영 직후 황당한 논리로 큰 논란과 패러디를 낳았다.
+  없애야 할 나쁜 대상이나 버릇을 억지로 감싸는 농담을 할 때 쓴다.
+meaning_en: An infamous absurd line from Princess Aurora defending cancer cells as living things, used to mock bizarre
+  excuses for keeping something harmful.
+emotion:
+- 황당
+- 어이없음
+- 웃김
+use_when:
+- 방에 들어온 모기를 안 잡고 그냥 놔둘 때
+- 냉장고 구석에 곰팡이 핀 반찬을 바로 못 버릴 때
+- 게임 속 골칫거리 버그를 정이 들었다고 말할 때
+- 밀린 빨래나 집안일이 쌓여 가는데 그대로 둘 때
+use_when_en:
+- When you let the mosquito in your room live
+- When you hesitate to toss moldy leftovers in the back of the fridge
+- When players joke they've grown attached to an annoying game bug
+- When you leave a mountain of laundry untouched with weak excuses
+avoid:
+- 실제 암 환자나 유가족을 놀리거나 치료를 말리는 글
+- 건강·의학 정보를 다루는 진지한 영상
+avoid_en:
+- Teasing real cancer patients, bereaved families, or discouraging medical care
+- Serious health or medical information videos
+swap:
+  keep:
+  - 차분하고 진지한 표정
+  - '''○○도 생명이잖아요'' 구조'
+  change:
+  - 억지로 감싸는 대상
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: 3초 안팎, 원음 그대로. 실제 병이 아니라 사소한 생활 속 골칫거리에만 쓴다.
+  example:
+    situation: 자취방 곰팡이를 보고도 청소하기 귀찮아 넘어갈 때
+    text: 곰팡이도 생명이잖아요
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2013
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있고, 실제 환자를 향한 농담은 피해야 해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 서하준
+  - 임성한
+  works:
+  - 오로라 공주
+  situations:
+  - 억지 논리
+  - 황당한 변명
+  - 방치
+  see:
+  - 공원 벤치
+  - 정장
+  - 남자
+  - 여자
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 오로라 공주
+  find:
+  - 암세포도 생명 드라마
+  - 벤치에서 진지하게 헛소리
+  - 막장드라마 명대사
+  - 오로라공주 서하준
+  - 억지 생명 존중 짤
+variants:
+- text: 치질 세포도 생명인데
+  note: KBS 개그콘서트 '시청률의 제왕' 코너에서 이상훈이 패러디
+  src: https://namu.wiki/w/%EC%95%94%EC%84%B8%ED%8F%AC%EB%8F%84%20%EC%83%9D%EB%AA%85
+  text_en: Hemorrhoid cells are alive too.
+  note_en: Parodied by comedian Lee Sang-hoon on Gag Concert
+- text: 감기 세포도 생명
+  note: KBS 개그콘서트에서 전소민이 출연해 패러디
+  src: https://namu.wiki/w/%EC%95%94%EC%84%B8%ED%8F%AC%EB%8F%84%20%EC%83%9D%EB%AA%85
+  text_en: Cold cells are alive too.
+  note_en: Parodied on Gag Concert with Jeon So-min
+- text: 백혈구도 생명인데
+  note: 게임 메이플스토리 '버섯의 성' 대사에서 패러디
+  src: https://namu.wiki/w/%EC%95%94%EC%84%B8%ED%8F%AC%EB%8F%84%20%EC%83%9D%EB%AA%85
+  text_en: White blood cells are alive too.
+  note_en: Parodied in MapleStory's Mushroom Castle quest

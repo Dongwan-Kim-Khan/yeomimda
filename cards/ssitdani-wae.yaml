@@ -1,0 +1,106 @@
+id: ssitdani-wae
+name:
+  ko: 씻다니, 왜?
+  en: Wash up? Why? (Extreme Job)
+aliases:
+- 씻다니 왜
+- 극한직업 씻다니
+- 극한직업 고반장 구찌
+- 여보 그게 무슨 말이야
+kind: scene
+origin:
+  region: kr
+  source: 극한직업 (영화) 고 반장 집 장면
+  year: 2019
+  who: 고 반장(류승룡 분)
+  line: 여보... 그게 무슨 말이야? 씻다니? 왜?
+  look: 점퍼를 입은 남자가 당황해 시선을 피하며 점퍼 지퍼를 끝까지 올리는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%EA%B7%B9%ED%95%9C%EC%A7%81%EC%97%85(%EC%98%81%ED%99%94)/%EB%AA%85%EB%8C%80%EC%82%AC
+  src2: https://www.youtube.com/watch?v=RQ-JB7thqyU
+fetch:
+  query:
+  - 극한직업 씻다니 왜
+  urls:
+  - url: https://www.youtube.com/watch?v=RQ-JB7thqyU
+    start: '0:36.3'
+    end: '0:38.2'
+    note: 아내가 '빨리 씻을게' 한 뒤 고 반장이 '씻다니? 왜?' 하고 되묻는 장면
+  local: null
+meaning: 뜻밖의 말에 당황해서 되묻는 한마디
+explain: 영화 〈극한직업〉(2019)에서 치킨집으로 번 돈으로 구찌 가방을 사 온 고 반장에게 아내가 "빨리 씻을게"라고 하자, 고 반장이 점퍼 지퍼를 끝까지 올리며 되묻는 말이다. 상대의 갑작스러운
+  말에 당황해 시치미를 떼며 되물을 때 쓴다.
+meaning_en: A flustered reply when someone says something unexpected.
+emotion:
+- 당황
+- 어색함
+- 웃김
+use_when:
+- 친구가 갑자기 이번엔 자기가 쏜다고 했을 때
+- 룸메이트가 먼저 청소하자고 했을 때
+- 과 동기가 갑자기 과제를 도와주겠다고 했을 때
+- 부모님이 용돈을 보내면서 맛있는 걸 사 먹으라고 했을 때
+use_when_en:
+- When a friend suddenly says it's their treat this time
+- When your roommate is the first to suggest cleaning
+- When a classmate offers to help with your assignment out of nowhere
+- When your parents send pocket money and tell you to eat something nice
+avoid:
+- 진짜 사고나 사건에 대한 반응 영상
+- 광고·공모전에 원본 장면 그대로 쓰기
+avoid_en:
+- Videos reacting to real accidents or incidents
+- Using the original movie scene as-is in ads or contests
+swap:
+  keep:
+  - '''○○다니? 왜?'' 되묻는 말투'
+  - 당황한 몸짓
+  change:
+  - '''씻다니'' 자리에 들어갈 말'
+edit:
+  layout: hero
+  sec: 2.0
+  audio: original
+  note: 2초쯤, 원래 소리 그대로. 상대가 말하는 장면을 1초 먼저 보여 준다.
+  example:
+    situation: 친구가 갑자기 이번엔 자기가 쏜다고 했을 때
+    text: 쏜다니? 왜?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 류승룡
+  works:
+  - 극한직업
+  situations:
+  - 당황
+  - 되묻기
+  - 어색함
+  - 뜻밖의 말
+  see:
+  - 점퍼 지퍼
+  - 집 안
+  - 당황한 남자
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 극한직업
+  find:
+  - 류승룡 지퍼 올림
+  - 점퍼 지퍼 끝까지
+  - 씻다니 왜
+  - 극한직업 아내 장면
+  - 당황해서 되묻는 대사

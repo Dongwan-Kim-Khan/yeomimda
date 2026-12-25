@@ -1,0 +1,103 @@
+id: minecraft-command-nahante
+name:
+  ko: 나한테 명령하지 마. 할 거면 마인크래프트 명령어로 해
+  en: Don't command me—use Minecraft commands
+aliases:
+- 마인크래프트 명령어로 해
+- /tell로 물어봐줘
+kind: line
+origin:
+  region: kr
+  source: 마인크래프트 명령어(Command) 문법을 이용해 2025-03 말 X(트위터)에서 퍼진 밈
+  year: 2025
+  who: X 이용자들
+  line: 나한테 공부하라고 명령하지 마. 할거면 마인크래프트 명령어로 해.
+  look: null
+  verified: web
+  src: https://maily.so/trendaword/posts/2qzplm99r4x
+  src2: https://gogumafarm.kr/%ec%9d%bc%eb%b3%b8-%ed%8b%b1%ed%86%a1-1%ec%9c%84-%ec%b0%8d%ec%9d%80-%eb%82%98%eb%8b%88%ea%b0%80%ec%8a%a4%ed%82%a4%eb%b6%80%ed%84%b0-%ec%83%88%eb%a1%9c%ec%9a%b4-%eb%a7%88%ec%9d%b8%ed%81%ac%eb%9e%98/
+fetch:
+  query:
+  - 나한테 명령하지마 할거면 마인크래프트 명령어로 해
+  urls: []
+  local: null
+meaning: 명령하려면 게임 명령어로 하라는 장난 반박
+explain: 2025년 3월 말 X에서 퍼진 말이다. 마인크래프트에서 '/tell' 같은 명령어를 넣어 게임을 움직이는 걸 빗대, 현실에서는 안 통하니 시키지 말라는 뜻이다. 잔소리를 웃기게 받아칠
+  때 쓴다.
+meaning_en: '''Don''t boss me around — if you must, use Minecraft commands.'''
+emotion:
+- 반항
+- 장난
+- 귀찮음
+use_when:
+- 엄마가 빨래 좀 개라고 방문을 열 때
+- 친구가 과제 먼저 하라고 게임을 끄라 할 때
+- 트레이너가 한 세트만 더 하라고 외칠 때
+- 선배가 커피 좀 사 오라고 시킬 때
+use_when_en:
+- When Mom opens your door and says fold the laundry
+- When a friend tells you to quit the game and do homework
+- When your trainer yells one more set
+- When an older student sends you on a coffee run
+avoid: []
+swap:
+  keep:
+  - '''명령하지 마 / 할거면 마인크래프트 명령어로 해'' 구조'
+  change:
+  - 명령 내용(공부, 운동)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 잔소리 자막 뒤에 이 대답을 띄우고, 채팅창 모양 칸에 '/tell'로 시작하는 줄을 타자 치듯 넣는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-03
+risk:
+  level: mid
+  note: 마인크래프트 화면은 게임 저작물이라 글자 위주로 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 마인크래프트
+  situations:
+  - 명령
+  - 잔소리
+  - 반항
+  - 게임
+  - 귀찮음
+  topic:
+  - 게임
+  - 말투·대사
+  - 컴퓨터·개발
+  from:
+  - 마인크래프트
+  find:
+  - 명령하지 말라는 말
+  - 게임 명령어로 말해
+  - 잔소리 피하기
+  - 공부하라고 하지마
+  - 슬래시 명령어
+  - tp로 이동
+  - 위트 있는 거절
+  - 시키지 말라는 장난
+variants:
+- text: 나한테 공부하라고 명령하지 마. 할거면 마인크래프트 명령어로 해.
+  note: 뉴스레터 트렌드어워드에 독자가 보낸 문장('명령하지 마' 앞을 공부로 바꿈)
+  src: https://maily.so/trendaword/posts/2qzplm99r4x
+  best: true
+  text_en: Don't command me to study. If you must, use Minecraft commands.
+  note_en: Reader entry in the Trend A Word newsletter, with 'study' swapped in
+- text: 나한테 운동하라고 명령하지 마. 할거면 마인크래프트 명령어로 해.
+  note: 뉴스레터 트렌드어워드 388호에 실린 예
+  src: https://maily.so/trendaword/posts/2qzplm99r4x
+  text_en: Don't command me to exercise. If you must, use Minecraft commands.
+  note_en: Usage example from newsletter Trend A Word no. 388

@@ -1,0 +1,148 @@
+id: smug-dancin
+name:
+  ko: 햇 키드 춤(스머그 댄싱)
+  en: Smug Dancin
+aliases:
+- Mexican Cat
+- 모자걸 춤
+- Smug Dancin
+- Smug Dancing
+- 모자걸 댄스
+- Hat Kid Dancin
+- 평화와 안정
+- Peace and Tranquility
+- Military Style
+kind: format
+origin:
+  region: kr
+  source: 게임 A Hat in Time 햇 키드 춤 + Aaron Smith ft. Luvli - Dancin (Krono Remix)
+  year: 2018
+  who: null
+  line: null
+  look: 햇 키드가 춤을 추고 베이퍼웨이브 클립이 섞이며 배경에 갑자기 이상한 장면이 지나가는 영상
+  verified: checked
+  src: https://namu.wiki/w/Smug%20Dancin
+fetch:
+  query:
+  - Smug Dancin meme
+  - A Hat in Time hat kid dance
+  urls:
+  - url: https://www.youtube.com/watch?v=erPE0d5EyZY
+    start: '0:00.0'
+    end: '0:15.0'
+    note: 나무위키가 '가장 먼저 올라온 것으로 알려진 Smug Dancin 영상'으로 처음 임베드한 원본(2018-11-09, 65초). 햇 키드 춤·Dancin Krono Remix·베이퍼웨이브
+      클립을 조합한 영상.
+  local: null
+meaning: BGM에 맞춰 추는 모자걸 춤을 바탕으로 한 뜬금포 편집 밈
+explain: 게임 〈A Hat in Time〉 햇 키드의 춤에 〈Dancin〉 리믹스를 얹고 기괴한 클립을 섞은 2018년 편집 밈. 영상 중간에 뜬금없는 장면을 끼워 웃기고 싶을 때 쓴다.
+meaning_en: Random edit meme built on a hat-wearing girl dancing smugly to the BGM.
+emotion:
+- 이상함
+- 중독성
+use_when:
+- 기괴한 몽타주 편집
+- 영상 편집 중 갑자기 이상한 장면을 끼워 넣어 웃기고 싶을 때
+- 새벽 편집 끝에 정신이 이상해져 아무 효과나 붙일 때
+- 평범한 브이로그가 갑자기 뜬금없는 춤으로 바뀔 때
+use_when_en:
+- Bizarre montage edits
+- When you slip a random odd scene into an edit for laughs
+- When late-night editing makes you pile on random effects
+- When a plain vlog abruptly switches to a random dance
+avoid:
+- 음원 원본을 길게 깔기(권리)
+- 옛날 밈인데 새 밈처럼 소개하기
+- 베이퍼웨이브 클립을 출처 없이 가져오기
+avoid_en:
+- Playing the original music at length (rights)
+- Introducing this old meme as a new one
+- Taking the vaporwave clip without credit
+swap:
+  keep:
+  - Dancin 리믹스 BGM
+  change:
+  - 대상 영상
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: full 4초. 춤 컷에 이상한 장면을 박에 맞춰 끼운다. 음원은 쓰지 않거나 1초 안쪽. 릴스 전용.
+  example:
+    situation: 시험 끝난 순간 뜬금포
+    text: (모자걸 춤)
+    situation_en: Out of nowhere the moment exams end
+    text_en: (Hat Kid dance)
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 노래에 저작권이 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 햇 키드(극중 인물)
+  - JerryTerry(2017 히죽이 영상)
+  - cuptoast(Mexican Cat 원형 애니)
+  works:
+  - A Hat in Time(Gears for Breakfast)
+  - Dancin (Krono Remix)(Aaron Smith ft. Luvli)
+  - 동물의 숲 포켓 캠프(No one's around to help 에러 문구)
+  - Death Wish / 냐쿠쟈 지하철 DLC
+  situations:
+  - 춤
+  - 평화
+  - 스트레스 받을 때 위로
+  - 잘난 척 표정
+  - 베이퍼웨이브 분위기
+  - 게임 클리어
+  - 좌절 후 휴식
+  see:
+  - 모자 쓴 아이
+  - 춤
+  - 캐릭터
+  - 고양이
+  topic:
+  - 게임
+  - 춤
+  - 영어권 밈
+  from:
+  - 모자 이야기
+  - A Hat in Time
+  find:
+  - 모자 쓴 여자아이 춤
+  - 히죽 웃는 춤
+  - 뜬금없는 편집
+  - 게임 캐릭터 춤
+  - 이상한 장면 끼어듦
+  - 음악에 맞춘 춤
+  - 베이퍼웨이브 영상
+variants:
+- text: hat kid smug dances across the multiverse
+  note: 여러 그림체로 춤을 이어 붙인 영상 제목
+  src: https://www.youtube.com/watch?v=HSPAggOM4yc
+  best: true
+  note_en: 'Video title: the dance chained across art styles'
+- text: No one's around to help / Peace and Tranquility
+  note: 원 영상(JerryTerry 2017-11-27, 동물의 숲 히죽이)과 A Hat in Time의 DLC 연출에서 쓰인 문구
+  src: https://namu.wiki/w/Smug%20Dancin
+  use: false
+- text: Mexican Cat
+  note: 2020-05 cuptoast 고양이 버전 → 2021-08 FuzzyMinotaur97 스페인어 노래 버전 → 솜브레로·마라카스 틱톡 영상으로 별개 밈화
+  src: https://namu.wiki/w/Smug%20Dancin
+  use: false
+- text: Military Style(군대 버전)
+  note: 2019년 군인 춤 영상 모음, ARMA 3·GTA V·Roblox 군대 모드 등에서 확산
+  src: https://namu.wiki/w/Smug%20Dancin
+  use: false
+- text: Smug Hat Kid D A N C I N [10 hours]
+  note: 2018-12-29 Pisi creator의 10시간 버전
+  src: https://namu.wiki/w/Smug%20Dancin
+  use: false

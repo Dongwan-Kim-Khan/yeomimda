@@ -1,0 +1,145 @@
+id: han-meori-du-naemsae
+name:
+  ko: 한 머리 두 냄새
+  en: One Head, Two Smells
+aliases:
+- 원 머리 투 냄새
+- 한 머리 원 냄새
+- 옷 늘어나
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC) 자리 재배치 편
+  year: null
+  who: 정준하 (박명수에게)
+  line: 머리 좀 감아! … 앞하고 뒤하고 냄새가 달라! 아니 앞하고 뒤하고 냄새가 다르다니까!
+  look: 일렬 종대, 정준하가 박명수 뒤에서 정수리 냄새를 따지고 멤버들이 차례로 맡아보는 장면. 유재석은 "유치한 애드립 치지 말라"며 말리다 직접 맡고 어이없어함
+  verified: checked
+  src: https://namu.wiki/w/%ED%95%9C%20%EB%A8%B8%EB%A6%AC%20%EB%91%90%20%EB%83%84%EC%83%88
+fetch:
+  query:
+  - 무한도전 한 머리 두 냄새
+  - 정준하 박명수 머리 냄새 자리 재배치
+  urls:
+  - url: https://www.youtube.com/watch?v=XREMU-UkFmQ
+    start: '3:28.2'
+    end: '3:47.0'
+    note: MBCentertainment(공식) — 무한도전 자리 분양(2010-06-26). 정준하가 박명수에게 '머리 좀 감아… 앞하고 뒤하고 냄새가 달라!'라고 따지는 장면(핵심 3:38~3:46.5).
+  local: null
+meaning: 앞과 뒤가 다르다는 폭로 / 정준하와 박명수의 투닥 개그
+explain: 〈무한도전〉 자리 재배치 편에서 정준하가 박명수에게 '앞하고 뒤하고 냄새가 달라!'라고 따진 장면. 겉과 속이 다르다는 걸 폭로할 때 쓴다.
+meaning_en: '"One head, two smells" — exposing that front and back are different; a bickering gag.'
+emotion:
+- 어이없음
+- 폭소
+- 디스
+use_when:
+- 겉과 속이 다른 걸 폭로할 때
+- 누군가 억울하게 지목당하는 장면
+- 겉으로는 깔끔한 친구의 책상 서랍이 엉망일 때
+- 카페에선 우아하던 사람이 집에선 완전 다를 때
+- 앞에서는 칭찬하던 친구가 뒤에서는 딴말하는 걸 알았을 때
+use_when_en:
+- Exposing a two-faced difference
+- Someone getting unfairly singled out
+- When the neat friend's desk drawer is a mess
+- When someone elegant at cafes is totally different at home
+- When you find out a friend who praised you to your face says something else behind your back
+avoid:
+- MBC 원본 영상을 길게 쓰기(저작권)
+- 실제 사람의 체취·위생을 놀리는 용도
+- 억지로 지목당하는 구도 없이 폭로 장면에만 쓰기
+avoid_en:
+- Using the original MBC clip for long (copyright)
+- Using it to tease a real person's body odor or hygiene
+- Using it only for an exposé, without someone being unfairly singled out
+swap:
+  keep:
+  - 정준하의 '앞하고 뒤하고 냄새가 달라' 억양
+  change:
+  - 지목 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 겉과 속이 다르다는 폭로 컷에 억양 있는 대사를 박에 맞춘다. 원음 대신 문구만도 가능.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 장면이라 저작권은 방송사와 제작사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 정준하
+  - 박명수
+  - 유재석
+  - 정형돈
+  - 김태호 PD
+  works:
+  - 무한도전 자리 재배치 편
+  - 무한도전 시크릿 바캉스
+  - 무한도전 레슬링 특집
+  - 할명수
+  situations:
+  - 머리 냄새
+  - 위생
+  - 구박
+  - 앞뒤가 다름
+  - 정수리
+  - 놀림
+  - 탈모
+  see:
+  - 남자들
+  - 일렬
+  - 머리
+  - 줄
+  topic:
+  - 예능
+  - 코미디
+  - 친구
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 정수리 냄새 맡는 장면
+  - 머리 감으라고 하는 장면
+  - 앞뒤 냄새가 다르다
+  - 줄 서서 냄새 맡기
+  - 박명수 정준하 투닥
+  - 냄새 맡고 어이없는 표정
+  - 예능 정수리 냄새
+  - 머리 좀 감아
+variants:
+- text: 백후장의 한머리 두냄새
+  note: SNL 직장인 콩트 쇼츠 제목
+  src: https://www.youtube.com/shorts/YhCunghGfqo
+  best: true
+  text_en: Baek Hu-jang's 한머리 두냄새 (one head, two smells)
+  note_en: SNL office-skit Shorts title
+- text: 원 머리 투 냄새
+  note: 레슬링 특집에서 박명수의 링네임
+  src: https://namu.wiki/w/%ED%95%9C%20%EB%A8%B8%EB%A6%AC%20%EB%91%90%20%EB%83%84%EC%83%88
+  use: false
+- text: 한 머리 원 냄새
+  note: 지금은 감는 방식을 바꿔서 이렇게 불린다고 함
+  src: https://namu.wiki/w/%ED%95%9C%20%EB%A8%B8%EB%A6%AC%20%EB%91%90%20%EB%83%84%EC%83%88
+  use: false
+- text: 아니 옷 늘어나! 아저씨!
+  note: 정준하 애드리브. 김태호 PD가 몇 분 뒤 궁서체 자막으로 재활용
+  src: https://namu.wiki/w/%ED%95%9C%20%EB%A8%B8%EB%A6%AC%20%EB%91%90%20%EB%83%84%EC%83%88
+  use: false
+- text: 한머리 두냄새가 되지 않기 위해 탈모 의사가 알려주는 제대로 샴푸하는 법!
+  note: 샴푸법 건강 정보 쇼츠 제목에 갖다 씀
+  src: https://www.youtube.com/shorts/rR5ruZms_Os
+  text_en: How to shampoo properly, from a hair-loss doctor, so you don't become 한머리 두냄새 (one head, two smells)!
+  note_en: borrowed for a shampoo health-tip Shorts title

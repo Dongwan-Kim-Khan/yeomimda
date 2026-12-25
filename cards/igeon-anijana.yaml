@@ -1,0 +1,118 @@
+id: igeon-anijana
+name:
+  ko: 이건 아니잖아~
+  en: This Isn't Right!
+aliases:
+- 이건 아니잖아 이건 아니잖아
+- 웃찾사 이건 아니잖아
+kind: scene
+origin:
+  region: kr
+  source: 웃음을 찾는 사람들 (SBS) 〈이건 아니잖아〉
+  year: 2006
+  who: 예재형, 이상준
+  line: 이건 아니잖아!
+  look: 노란 장갑과 스카프를 두른 예재형·이상준이 허리를 굽히고 팔을 흔들며 리듬감 있게 후렴구를 외치는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B1%B4%20%EC%95%84%EB%8B%88%EC%9E%96%EC%95%84
+  src2: https://weekly.khan.co.kr/article/12684
+fetch:
+  query:
+  - 웃찾사 이건 아니잖아 이상준 예재형
+  - 이상준 이건 아니잖아 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=kqn5GSrnfkg
+    start: '0:26.5'
+    end: '0:29.5'
+    note: SBS 옛날 예능 - 빽능 — 웃찾사 〈이건 아니잖아〉, 두 사람이 노란 장갑과 스카프 차림으로 '이건 아니잖아 이건 아니잖아' 하는 장면
+  local: null
+meaning: 상식 밖이거나 황당한 상황을 랩 같은 리듬으로 따질 때 쓰는 말
+explain: SBS 〈웃음을 찾는 사람들〉 코너 〈이건 아니잖아〉에서 신인 예재형과 이상준이 유행시킨 후렴구다. 어이없는 사연을 늘어놓은 뒤 빠른 박자와 독특한 동작으로 '이건 아니잖아!'를 반복한다.
+  누가 봐도 선을 넘거나 앞뒤가 안 맞는 일을 유쾌하게 지적할 때 쓴다.
+meaning_en: A catchy, rap-like refrain by Ye Jae-hyung and Lee Sang-joon from the 2006 SBS comedy sketch 'This Isn't
+  Right', calling out absurd situations.
+emotion:
+- 황당
+- 억울
+- 항의
+- 웃김
+use_when:
+- 기대했던 세일이 막상 들어가 보니 100원 할인뿐일 때
+- 친구들이 조별 과제 회의 날짜를 잡아 놓고 나만 늦게 알려 줬을 때
+- 배달 최소 주문 금액 맞추려고 사이드를 추가했더니 배달비가 또 붙을 때
+- 연휴 직전에 회사가 갑자기 주말 근무를 공지했을 때
+use_when_en:
+- When a hyped sale turns out to be only 100 won off
+- When teammates schedule the project meeting and tell you last
+- When adding a side for minimum delivery triggers an extra fee
+- When work drops a surprise weekend shift right before a holiday
+avoid:
+- 실제 법적 분쟁이나 피해 고발이 필요한 무거운 사안
+- 특정 개인의 외모나 실수를 집단으로 조롱하는 영상
+avoid_en:
+- Serious legal disputes or formal victim reports
+- Videos piling on an individual's looks or genuine mistake
+swap:
+  keep:
+  - 두 번 이어 부르는 후렴 리듬
+  - 올라갔다 내려가는 특유의 억양
+  change:
+  - 앞에 놓는 어이없는 사연
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: 2~3초쯤, 황당한 화면 바로 뒤에 리듬감 있게 붙인다.
+  example:
+    situation: 사진이랑 전혀 다른 양의 볶음밥이 배달 왔을 때
+    text: 이건 아니잖아~ 이건 아니잖아~
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2006-05
+risk:
+  level: high
+  note: 방송 개그 코너 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 예재형
+  - 이상준
+  works:
+  - 웃음을 찾는 사람들
+  situations:
+  - 황당
+  - 부당함
+  - 어이없음
+  - 항의
+  - 반복
+  see:
+  - 노란 장갑
+  - 스카프
+  - 두 사람
+  - 개그 무대
+  topic:
+  - 코미디
+  - 예능
+  - 말투·대사
+  from:
+  - 웃음을 찾는 사람들
+  find:
+  - 웃찾사 노란 장갑 듀오
+  - 이상준 예재형 데뷔 코너
+  - 이건 아니잖아 후렴
+  - 어이없을 때 부르는 개그 멘트
+  - 빠른 리듬 항의 짤
+variants:
+- text: 형 이건 아니잖아 이건 아니잖아~
+  note: 위키트리 — 배우 김우빈이 〈코미디 빅리그〉 이상준 장면을 인용하며 남긴 글
+  src: https://www.wikitree.co.kr/articles/600839
+  text_en: Hyung, this isn't right, this isn't right
+  note_en: Wikitree — actor Kim Woo-bin reacting to Lee Sang-joon on Comedy Big League

@@ -1,0 +1,110 @@
+id: lotte-chilsung-ttagwi
+name:
+  ko: 따귀 맞는 옛날 광고 (롯데칠성)
+  en: The old slap-scene ad (Lotte Chilsung)
+aliases:
+- 한방에다린 따귀 편
+- 평온차 광고 따귀
+- 사람이 말을 하면 쳐다봐야 될 거 아니야
+- 막장 드라마 광고
+kind: scene
+origin:
+  region: kr
+  source: 롯데칠성 '한방에다린 평온차' 광고 따귀 편
+  year: 2014
+  who: 광고 출연 배우
+  line: 사람이 말을 하면 쳐다봐야 될 거 아니야.
+  look: 주방에서 초록 옷의 여자가 앞치마 입은 여자를 몰아세우다 따귀를 때리는 막장 드라마풍 장면
+  verified: checked
+  src: https://www.apnews.kr/news/articleView.html?idxno=867431
+  src2: https://www.edaily.co.kr/News/Read?newsId=01728566606192568
+fetch:
+  query:
+  - 사람이 말을 하면 쳐다봐야 될 거 아니야
+  urls:
+  - url: https://www.youtube.com/watch?v=8MJ3xTQEFks
+    start: '0:02.2'
+    end: '0:05.2'
+    note: 롯데칠성 LOTTE CHILSUNG — 한방에다린 따귀 편에서 '사람이 말을 하면 쳐다봐야 될 거 아니야' 하고 따귀를 때리는 장면
+  local: null
+meaning: 과장된 막장 드라마식 폭발
+explain: 롯데칠성이 2014년 8월 공개한 생활비법차 '한방에다린' 온라인 광고. 막장 드라마처럼 찍은 따귀 장면이 이어지다 엔딩에서 제품이 나온다. 감정이 폭발할 때 평온이 필요하다는 뜻을 담았다.
+  사소한 일에 과하게 화내는 상황을 우스꽝스럽게 보여 줄 때 쓴다.
+meaning_en: A drama-style slap scene from a tea ad, used to show a ridiculously overblown outburst over something
+  small.
+emotion:
+- 분노
+- 과장
+- 웃김
+use_when:
+- 단톡방에서 읽고도 답이 없는 친구에게 갑자기 화가 날 때
+- 룸메이트가 설거지를 사흘째 미뤘을 때
+- 팀플 파일을 열었더니 폰트가 제각각일 때
+- 발표 중인데 앞자리가 계속 폰만 보고 있을 때
+use_when_en:
+- When a friend who clearly read your message stays silent and you suddenly snap
+- When your roommate has postponed the dishes for the third day
+- When you open the group file and every slide has a different font
+- When someone in the front row keeps staring at their phone during your presentation
+avoid:
+- 실제 폭력·가정폭력을 다룬 글에 쓰기
+- 특정 사람을 겨냥해 조롱하는 글
+- 광고·공모전에 원본 광고 그대로 쓰기
+avoid_en:
+- Posts about real violence or domestic abuse
+- Posts aimed at mocking a specific person
+- Using the original ad as is in other ads or contests
+swap:
+  keep:
+  - 또박또박 몰아붙이는 말투
+  - 따귀 직전의 정지
+  change:
+  - 화나게 만든 일
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: 3초쯤, 원래 소리 그대로. 앞에 화나는 일을 1~2초 먼저 보여 준다.
+  example:
+    situation: 단톡방 읽씹이 3일째가 되던 날
+    text: 사람이 말을 하면 쳐다봐야 될 거 아니야.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: '2014'
+risk:
+  level: high
+  note: 광고 영상이라 저작권은 롯데칠성에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people: []
+  works:
+  - 한방에다린 평온차
+  situations:
+  - 폭발
+  - 과한 분노
+  - 막장
+  - 따귀
+  see:
+  - 주방
+  - 초록 옷 여자
+  - 앞치마
+  - 따귀 장면
+  - 막장 드라마풍
+  topic:
+  - 광고
+  - 말투·대사
+  from:
+  - 롯데칠성
+  find:
+  - 막장 드라마 같은 광고
+  - 주방에서 따귀 때리는 광고
+  - 한방에다린 평온차
+  - 사람이 말을 하면 쳐다봐야지
+  - 옛날 광고 따귀

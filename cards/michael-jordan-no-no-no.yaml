@@ -1,0 +1,110 @@
+id: michael-jordan-no-no-no
+name:
+  ko: 마이클 조던 "No, No, No" 리액션
+  en: Michael Jordan "No, No, No" Reaction
+aliases:
+- Michael Jordan No No No Reaction
+- MJ no no no
+kind: scene
+origin:
+  region: global
+  source: 2021-11 샬럿 호네츠 vs 뉴욕 닉스 경기 중계 화면 → 2025-08 TikTok 편집 영상으로 바이럴
+  year: 2025
+  who: 마이클 조던(NBA 은퇴 선수, 당시 샬럿 호네츠 구단주)
+  line: No, no, no!
+  look: 경기장 관중석의 조던이 웃으며 손을 휘저으면서 "No, no, no" 하는 짧은 클립. 이모지가 겹쳐진 편집본이 퍼졌다.
+  verified: web
+  src: https://namu.wiki/w/Michael%20Jordan%20No%20No%20No
+  src2: https://knowyourmeme.com/memes/michael-jordan-no-no-no-reaction
+fetch:
+  query:
+  - Michael Jordan no no no
+  - 조던 no no no 밈
+  urls: []
+  local: null
+meaning: 부탁·제안·질문에 손사래를 치며 거절하는 반응 클립
+explain: 2021년 11월 샬럿 호네츠 대 뉴욕 닉스 중계에서 관중석의 조던이 웃으며 손을 휘저으며 'No, no, no' 한 클립. 2025년 8월 편집본으로 퍼졌고, 거절할 때 쓴다.
+meaning_en: A clip of waving your hand to refuse a request, offer or question.
+emotion:
+- 거절
+- 손사래
+- 웃김
+use_when:
+- 거절·사양하고 싶은 상황 자막
+- 기본적인 것도 못 하는 사람을 놀리는 반응
+- '"아니 그건 좀" 정리 컷'
+use_when_en:
+- Captions for wanting to refuse or decline
+- Teasing someone who can't do the basics
+- A 'nah, not that' wrap-up shot
+avoid:
+- 실제 중계 영상 원본 사용
+- 특정 선수·사건 조롱에 쓰기
+avoid_en:
+- Using the original broadcast footage
+- Using it to mock a specific player or incident
+swap:
+  keep:
+  - 손을 휘저으며 웃는 반응 장면
+  - '"No, no, no" 소리'
+  change:
+  - 위에 붙이는 자막(거절하는 내용)
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: null
+  example:
+    situation: 교수님이 "발표 한 명만 더?" 했을 때 나
+    text: No, no, no!
+    situation_en: Me when the professor asks 'One more presenter?'
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-09
+risk:
+  level: high
+  note: NBA 중계 영상을 그대로 쓰면 권리와 초상 문제가 생길 수 있어요. 직접 재연하거나 글자 반응으로 대신하세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 마이클 조던
+  works: []
+  situations:
+  - 거절
+  - 손사래
+  - 사양
+  - 반응 클립
+  - 웃으며 부정
+  see:
+  - 농구선수
+  - 관중석
+  - 손사래
+  - 농구
+  topic:
+  - 스포츠
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - NBA
+  find:
+  - 손 흔들며 거절
+  - 아니아니 손사래
+  - 웃으며 거부
+  - 관중석 농구 스타
+  - 싫다고 하는 반응
+  - 거절 반응 클립
+  - 손가락 흔들기
+  - 부탁 거절할 때
+variants:
+- text: Went corner shop with my mum and bossman asked if i want the usual…
+  note: 나무위키가 든 사용 예(캡션 형식, 영어)
+  src: https://namu.wiki/w/Michael%20Jordan%20No%20No%20No
+  best: true
+  note_en: Usage example given by Namuwiki (caption format, English)

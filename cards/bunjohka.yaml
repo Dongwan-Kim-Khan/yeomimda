@@ -1,0 +1,131 @@
+id: bunjohka
+name:
+  ko: 분좋카
+  en: Bunjohka (atmospheric café)
+aliases:
+- 분조카
+- 분위기 좋은 카페
+- 성수 분좋카
+- 분당 사는 조카
+kind: line
+origin:
+  region: kr
+  source: Instagram 해시태그 문화 → MBC 전지적 참견 시점 대성 일화(2023-03)
+  year: 2023
+  who: 인터넷 이용자들 / 대성(방송에서 '분당 사는 조카'로 오답)
+  line: 분좋카 (분위기 좋은 카페)
+  look: 지역명+분좋카 해시태그. 방송에서 대성이 '분당 사는 조카'로 잘못 풀어 웃음이 된 장면이 유명.
+  verified: web
+  src: https://onmeme.com/bunjohka
+  src2: https://www.edaily.co.kr/News/Read?newsId=02820806635542992&mediaCodeNo=257
+fetch:
+  query:
+  - 분좋카 뜻
+  - 분좋카 분당 사는 조카
+  urls: []
+  local: null
+meaning: 분위기 좋은 카페를 줄여 부르는 말
+explain: '''분위기 좋은 카페''의 앞 글자를 딴 말로 인스타그램 해시태그에서 퍼졌다. 조명과 인테리어가 예뻐 사진 찍기 좋은 곳을 뜻하며, 2023년 방송에서 대성이 ''분당 사는 조카''로
+  풀어 웃음을 줬다. 감성 카페를 소개할 때 쓴다.'
+meaning_en: Short for 'a café with a nice vibe'
+emotion:
+- 감성
+- 친근
+- 웃김
+use_when:
+- 시험 공부를 핑계로 예쁜 카페를 찾아다닐 때
+- 소개팅 장소를 고르며 조명 좋은 곳을 뒤질 때
+- 여행지에서 창밖 풍경이 좋은 카페를 발견했을 때
+- 커피 맛은 몰라도 사진이 잘 나와 또 가자고 할 때
+use_when_en:
+- When studying is your excuse to hunt pretty cafés
+- When you search for a nicely lit spot for a blind date
+- When you find a café with a great view on a trip
+- When the coffee is so-so but the photos make you want to return
+avoid:
+- 특정 카페 홍보처럼 보이게 쓰기
+avoid_en:
+- Making it look like an ad for a specific café
+swap:
+  keep:
+  - '''지역명 + 분좋카'' 틀'
+  change:
+  - 지역명
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 카페 내부를 천천히 훑는 컷에 '지역명 분좋카' 자막을 작게 얹는다.
+  example:
+    situation: 시험기간 카페
+    text: 학교 앞 분좋카 탐방
+    situation_en: Exam-season café
+    text_en: Touring a 분좋카 (a café with a nice vibe) near campus
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 대성
+  works:
+  - 전지적 참견 시점
+  situations:
+  - 카페
+  - 감성
+  - 공부
+  - 사진
+  - 동네 맛집
+  see:
+  - 카페
+  - 커피
+  - 인테리어
+  topic:
+  - 음식
+  - 쇼핑
+  - 줄임말·신조어
+  from:
+  - 전지적 참견 시점
+  find:
+  - 분위기 좋은 카페
+  - 사진 찍기 좋은 카페
+  - 감성 카페
+  - 분당 사는 조카
+  - 성수 카페
+  - 인테리어 예쁜 카페
+variants:
+- text: 분좋카에서 독서하려다
+  note: 디시 독서갤 글 제목, 분위기 좋은 카페 갔더니 조명이 너무 어두웠다는 글
+  src: https://gall.dcinside.com/mgallery/board/view/?id=reading&no=852897
+  best: true
+  text_en: Tried to read at a 분좋카 (nice-vibe café), but...
+  note_en: DC reading gallery title; the café lighting was too dark
+- text: 분당 사는 조카
+  note: 대성의 오답 일화(이데일리 기사 제목)
+  src: https://www.edaily.co.kr/News/Read?newsId=02820806635542992&mediaCodeNo=257
+  use: false
+- text: 예카(예쁜 카페)
+  note: 차세대 표현(2025-11 트렌드 레터 분석)
+  src: https://onmeme.com/bunjohka
+  use: false
+- text: 남자랑 분좋카가면 무슨대화해야돼?..
+  note: 디시 마이너갤 글 제목, 두 번째 만남 데이트 장소로
+  src: https://gall.dcinside.com/mgallery/board/view/?id=billboard&no=4915142
+  text_en: What do I talk about if I go to a 분좋카 (nice-vibe café) with a guy?..
+  note_en: DC Inside minor board title; as a second-date spot
+- text: 햄붕님 저 밥먹고 노트북들고 분좋카갈거
+  note: 디시 갤 글 제목, 시험 공부하러 카페 간다며
+  src: https://gall.dcinside.com/board/view/?id=cs_new1&no=9331576
+  text_en: Hambung, after eating I'm taking my laptop to a 분좋카 (nice-vibe cafe)
+  note_en: DC gallery title; going to a cafe to study for exams

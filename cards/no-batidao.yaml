@@ -1,0 +1,134 @@
+id: no-batidao
+name:
+  ko: NO BATIDÃO
+  en: NO BATIDÃO
+aliases:
+- 노 바치다웅
+- NO BATIDAO ZXKAI
+- 두바이 에스프레소
+- Laggy Bear
+- Eladeselesobinubaliepraso
+- 브라질리언 펑크
+- 브라질 펑크
+kind: sound
+origin:
+  region: global
+  source: ZXKAI, slxughter의 브라질리언 펑크 곡 (Rubix Records)
+  year: 2025
+  who: ZXKAI, slxughter
+  line: null
+  look: null
+  verified: web
+  src: https://namu.wiki/w/NO%20BATID%C3%83O
+fetch:
+  query:
+  - NO BATIDÃO ZXKAI slxughter
+  - 노 바치다웅 펑크
+  - NO BATIDÃO 한국어 가사 해석
+  urls:
+  - url: https://www.youtube.com/watch?v=orOgilmiL_4
+    start: '0:09.5'
+    end: '0:18.0'
+    note: slxughter(공식) — 아티스트 slxughter 채널 'ZXKAI, slxughter - NO BATIDÃO (Official Audio)'.
+  local: null
+meaning: AI 패러디로도 퍼진 브라질리언 펑크 곡
+explain: ZXKAI와 slxughter가 2025년 9월에 낸 곡으로 릴스와 쇼츠에 자주 깔린다. 호날두, 야말, 음바페가 AI로 이 곡을 부르는 영상도 밈이 됐다. 빠른 컷 편집이나 신나는 분위기를
+  띄울 때 쓴다.
+meaning_en: A 2025 Brazilian funk track common in reels, also spread through AI singing parodies
+emotion:
+- 텐션
+- 파티
+- 중독성
+use_when:
+- 종강하고 친구들과 노래방 문을 박차고 들어갈 때
+- 풋살에서 넣은 골 장면만 모아 이어 붙일 때
+- 퇴근 도장을 찍자마자 발걸음이 춤이 될 때
+- 방 청소 전후를 빠른 컷으로 넘길 때
+use_when_en:
+- When you burst into karaoke with friends after finals
+- When you stitch together your futsal goals
+- When your walk turns into a dance right after clocking out
+- When you flash through a room cleaning before and after
+avoid:
+- 곡 원본을 길게 깔기(음원 저작권)
+- 드롭 타이밍 없이 시작하기
+- 학교·공모전 제출 영상
+avoid_en:
+- Playing the original song long (music copyright)
+- Starting without timing it to the drop
+- Videos submitted to schools or contests
+swap:
+  keep:
+  - 드롭 타이밍
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 드롭을 컷 전환 첫 박에 맞춰 짧게 빌린다. 원음 -12~-6dB. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 노래에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - ZXKAI
+  - slxughter
+  - 크리스티아누 호날두(AI 커버 밈)
+  - 라민 야말(AI 커버 밈)
+  - 킬리안 음바페(AI 커버 밈)
+  - 섀도우 더 헤지혹(앨범 캐릭터)
+  works:
+  - NO BATIDÃO
+  - BATIDAO FUNK(리메이크)
+  - HOMAGE FUNK
+  - Slowed 버전
+  situations:
+  - 클럽
+  - 춤
+  - 파티
+  - 중독성
+  - AI 커버
+  - 숏폼 BGM
+  - 몬더그린
+  topic:
+  - 노래
+  - 춤
+  find:
+  - 브라질 펑크
+  - 펑크 노래
+  - 두바이 에스프레소
+  - 릴스 인기곡
+  - 축구선수 AI 영상
+  - 빠른 비트 노래
+  - 브라질 음악
+  - 쇼츠 배경음악
+variants:
+- text: 핫한🔥 NO BATIDÃO🪞 원속도 도전 가능?😳
+  note: 원래 속도로 춤 따라 하기 도전 쇼츠 제목
+  src: https://www.youtube.com/shorts/P5wuIgphXso
+  best: true
+  text_en: The hot🔥 NO BATIDÃO🪞 Can you do it at original speed?😳
+  note_en: 'Shorts title: dance challenge at original speed'
+- text: Laggy Bear
+  note: BATIDAO FUNK 하이라이트에서 곰이 렉 걸린 듯 좌우로 왔다갔다 하는 파생 밈
+  src: https://namu.wiki/w/NO%20BATID%C3%83O
+  use: false
+- text: Eladeselesobinubaliepraso
+  note: 호날두·야말·음바페가 AI로 이 노래를 부르는 파생 밈 이름
+  src: https://namu.wiki/w/NO%20BATID%C3%83O
+  use: false
+- text: 두바이 에스프레소
+  note: 후렴 발음이 이렇게 들린다는 몬더그린(브라질리언 펑크 곡에 흔함)
+  src: https://namu.wiki/w/NO%20BATID%C3%83O
+  use: false

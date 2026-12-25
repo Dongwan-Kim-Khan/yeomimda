@@ -1,0 +1,116 @@
+id: ppyeo-ttaerida
+name:
+  ko: 뼈 때린다
+  en: Hits the bone (Brutal truth)
+aliases:
+- 뼈 맞았다
+- 뼈 때리는 말
+- 2000원 비싸졌다
+- 뼈를 때린다
+kind: line
+origin:
+  region: kr
+  source: 온라인 커뮤니티·일상 신조어
+  year: null
+  who: null
+  line: 뼈 때린다
+  look: (대사·자막 중심 표현)
+  verified: web
+  src: https://www.joongang.co.kr/article/23918350
+  src2: https://www.hanglow.app/word/ppyeo-ttae-ri-da
+fetch:
+  query:
+  - 뼈 때린다 뜻
+  - 뼈 맞았다 2000원 비싸졌다
+  urls: []
+  local: null
+meaning: 아픈 정곡이나 약점을 정확히 찔러 뜨끔하게 만듦
+explain: 정곡을 찌르는 말이 살이 아니라 뼈까지 때리는 것처럼 아프다는 비유다. '팩폭'과 비슷하며, 들은 쪽은 '뼈 맞았다'나 뼈가 다 발라졌다는 뜻의 '2000원 비싸졌다'로 받는다. 직설적인
+  조언이나 내 얘기 같은 글에 뜨끔할 때 쓴다.
+meaning_en: A blunt truth that hits so close to home it feels like a strike to the bone.
+emotion:
+- 뜨끔함
+- 공감
+- 씁쓸함
+use_when:
+- 헬스장 회원권만 끊고 한 달째 안 간다는 친구의 지적을 들었을 때
+- 카드값 명세서 정리하다가 카페 지출이 월세급인 걸 확인했을 때
+- '''자격증 책은 1단원만 까맣다''는 글을 보고 내 책이 떠올랐을 때'
+- 연애 고민을 털어놓다가 친구에게 현실적인 한마디를 들었을 때
+- 팀장님이 회의에서 미뤄둔 업무의 핵심을 단 한 줄로 짚었을 때
+use_when_en:
+- When a friend points out you bought a gym membership and never went
+- When your bank statement reveals your coffee bill rivals your rent
+- When a post says only chapter one of your certification book is ever marked up and you think of yours
+- When a friend delivers a painfully realistic take on your dating trouble
+- When your manager summarizes the exact issue you were avoiding in one line
+avoid:
+- 상대가 실제로 겪는 질병·외모·가정사 같은 상처를 건드리는 장면
+- 악의적 비난이나 괴롭힘을 솔직한 조언으로 포장하는 글
+avoid_en:
+- Scenes targeting someone's real illness, appearance, or family pain
+- Framing malicious insults or bullying as honest advice
+swap:
+  keep:
+  - '''뼈 때린다 / 뼈 맞았다''의 타격 비유'
+  change:
+  - 정곡을 찌르는 말이나 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 뜨끔한 대사 직후 1~2초간 짧게 자막으로 띄우거나 타격 효과음을 살짝 얹는다.
+  example:
+    situation: 다이어트 선언하고 2시간 뒤 치킨 시키려다 동생한테 한소리 들었을 때
+    text: 아 뼈 맞았다…
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 일상에서 널리 쓰이는 비유 표현이라 저작권 걱정 없이 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 정곡
+  - 팩폭
+  - 조언
+  - 현타
+  - 공감
+  see:
+  - 자막
+  - 뜨끔
+  topic:
+  - 말투·대사
+  - 표정 짤
+  - 줄임말·신조어
+  from:
+  - 온라인 커뮤니티
+  find:
+  - 정곡 찌르는 말 유행어
+  - 뼈 맞았어 뜻
+  - 순살 됐다 뜻
+  - 2000원 비싸졌다 뜻
+  - 팩폭 비슷한 말
+variants:
+- text: 2000원 비싸졌다
+  note: 뼈가 발라져 순살이 됐다는 뜻으로 중앙일보 기사에서 소개된 파생 표현
+  src: https://www.joongang.co.kr/article/23918350
+  text_en: Got 2,000 won more expensive
+  note_en: Pun meaning you got 'deboned' into boneless chicken (which costs 2,000 won extra)
+- text: 진짜 뼈 때리네
+  note: 대표 예문 표현
+  src: https://www.hanglow.app/word/ppyeo-ttae-ri-da
+  text_en: That really hits the bone
+  note_en: Common reaction example

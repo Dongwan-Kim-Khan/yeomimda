@@ -1,0 +1,118 @@
+id: ani-anidoeo
+name:
+  ko: 아니 아니 아니 되오
+  en: No, No, That Won't Do
+aliases:
+- 아니 아니 아니 아니 되오
+- 키 작다고 오해하면 아니 아니 아니되오
+- 네가지 아니 아니 아니되오
+kind: scene
+origin:
+  region: kr
+  source: 개그콘서트 (KBS2) 〈네가지〉
+  year: 2012
+  who: 허경환
+  line: 키 작다고 오해하면 아니 아니 아니되오!
+  look: 검은 정장에 빨간 넥타이를 맨 허경환이 검지를 좌우로 저으며 단호하게 선을 긋는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EB%84%A4%EA%B0%80%EC%A7%80
+  src2: https://ent.sbs.co.kr/news/article.do?article_id=E10001926333
+fetch:
+  query:
+  - 개그콘서트 네가지 허경환 아니 아니 아니 되오
+  - 허경환 아니 아니 아니되오
+  urls:
+  - url: https://www.youtube.com/watch?v=_ljH_mgTvGY
+    start: '5:35.3'
+    end: '5:40.2'
+    note: 'KBS COMEDY: 크큭티비 — 네가지 637회, 허경환이 손가락을 저으며 ''키 작다고 오해하면 아니 아니 아니되오'' 하는 장면'
+  local: null
+meaning: 상대의 오해나 섣부른 단정을 유쾌하고 단호하게 말릴 때 쓰는 말
+explain: KBS2 〈개그콘서트〉 코너 〈네가지〉에서 허경환이 키에 대한 편견을 반박하며 끝맺던 유행어다. '아니'를 여러 번 이어 붙이고 사극풍 어미 '아니되오'로 마무리하며 손가락을 흔든다.
+  친구가 오해하거나 무리한 행동을 하려 할 때 장난스레 말릴 때 쓴다.
+meaning_en: Heo Kyung-hwan's finger-wagging catchphrase from 2012 Gag Concert's 'Four Guys', playfully rejecting
+  assumptions in faux-old-timey Korean.
+emotion:
+- 단호
+- 억울
+- 장난
+- 웃김
+use_when:
+- 조용히 집에서 쉰다는데 친구가 약속 파투 낸 거라고 오해할 때
+- 다이어트 중이라면서 야식으로 치킨을 시키려는 친구를 말릴 때
+- 팀플 회의에서 나 빼고 일정부터 확정하려 할 때
+- 중고 거래에서 시세보다 절반 가격에 깎으려 할 때
+use_when_en:
+- When a friend assumes you're flaking just because you want a night in
+- When stopping a dieting friend from ordering midnight fried chicken
+- When teammates try to lock a meeting time without checking with you
+- When a buyer tries to haggle a secondhand item down to half price
+avoid:
+- 타인의 키나 외모를 놀리며 웃음거리로 삼는 영상
+- 피해 호소나 심각한 거절 의사 표시가 필요한 상황
+avoid_en:
+- Videos mocking someone's height or appearance
+- Serious refusals or situations where someone is stating real boundaries
+swap:
+  keep:
+  - '''아니 아니''를 반복하는 박자'
+  - 검지를 흔드는 동작과 '아니되오' 어미
+  change:
+  - 앞의 '~하면' 자리의 오해나 행동
+edit:
+  layout: hero
+  sec: 5.0
+  audio: original
+  note: 5초쯤, 상대가 선 넘는 말이나 오해를 꺼낸 직후 붙인다.
+  example:
+    situation: 약속 한 번 미뤘더니 친구가 '너 나 손절했냐'고 할 때
+    text: 손절했다고 오해하면 아니 아니 아니되오!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2012-02
+risk:
+  level: high
+  note: 방송 개그 코너 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 허경환
+  works:
+  - 개그콘서트
+  situations:
+  - 오해
+  - 만류
+  - 거절
+  - 장난
+  - 손사래
+  see:
+  - 검은 정장
+  - 빨간 넥타이
+  - 손가락 흔들기
+  - 남자
+  topic:
+  - 코미디
+  - 예능
+  - 말투·대사
+  from:
+  - 개그콘서트
+  find:
+  - 허경환 네가지 유행어
+  - 손가락 저으며 거절하는 짤
+  - 키 작다고 오해하면
+  - 아니아니 아니되오 원본
+  - 오해 말릴 때 쓰는 짤
+variants:
+- text: 개그콘서트, 잊으면 아니 아니되오
+  note: MBN — 2020년 〈개그콘서트〉 종영 특집에서 허경환이 남긴 말
+  src: https://www.mbn.co.kr/news/entertain/4198282
+  text_en: Don't you dare forget Gag Concert
+  note_en: 'MBN: Heo Kyung-hwan''s words in the 2020 Gag Concert finale special'

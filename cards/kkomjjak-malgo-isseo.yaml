@@ -1,0 +1,116 @@
+id: kkomjjak-malgo-isseo
+name:
+  ko: 니들 거기 꼼짝 말고 있어
+  en: Stay right there! I'm coming with a tank! (The 5th Republic)
+aliases:
+- 장포스 꼼짝 말고
+- 장태완 전차를 몰고 가서
+- 제5공화국 장포스
+kind: scene
+origin:
+  region: kr
+  source: 제5공화국 (MBC 드라마) 7화
+  year: 2005
+  who: 장태완(김기현 분)
+  line: 야, 이 반란군 놈의 새끼야! 니들 거기 꼼짝 말고 있어! 내 지금 전차를 몰고 가서 니놈들 머리통을 다 날려 버리겠어!
+  look: 군복 차림의 군인이 수화기를 들고 손가락질하며 호통치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%9E%A5%ED%8F%AC%EC%8A%A4
+  src2: https://www.ggilbo.com/news/articleView.html?idxno=573430
+fetch:
+  query:
+  - 제5공화국 장태완 꼼짝 말고 전차
+  urls:
+  - url: https://www.youtube.com/watch?v=62BtmRfakv8
+    start: '10:24.7'
+    end: '10:30.7'
+    note: 장태완이 수화기를 들고 '니들 거기 꼼짝 말고 있어'를 외치는 장면
+  local: null
+meaning: 전화로 퍼붓는 기세등등한 협박
+explain: MBC 드라마 〈제5공화국〉 7화에서 수도경비사령관 장태완이 반란군을 향해 전화로 일갈한 장면. 배우의 쩌렁쩌렁한 발성 덕에 '장포스'라는 별명이 붙었다. 누군가에게 큰소리로 경고하는
+  장면에 쓴다.
+meaning_en: A commander shouting over the phone that he will drive a tank over to blow up the rebels; used for a
+  bombastic threat.
+emotion:
+- 호통
+- 분노
+- 기세
+use_when:
+- 팀플 단톡방에 한 명이 사라진 채 마감이 다가올 때
+- 층간소음이 새벽에 또 시작됐을 때
+- 자리 맡아 둔 도서관 책상에 누가 짐을 치웠을 때
+- 택배 기사가 문 앞에 둔다더니 다른 집에 둔 걸 알았을 때
+use_when_en:
+- When one teammate vanishes from the group chat near the deadline
+- When the noise upstairs starts again at dawn
+- When someone moved your stuff off your library desk
+- When the courier left your parcel at the wrong door
+avoid:
+- 실제 협박이나 위협으로 읽힐 수 있는 상황
+- 12·12 사건 자체를 다루는 진지한 자리에서 가볍게 쓰기
+- 광고·공모전에 드라마 장면 그대로 쓰기
+avoid_en:
+- Situations that could read as a real threat
+- Treating the real 12.12 events lightly in a serious setting
+- Using the drama clip as-is in ads or contests
+swap:
+  keep:
+  - 전화를 붙잡고 손가락질하는 기세
+  change:
+  - 경고하는 상대와 이유
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 6초 안팎, 원래 소리 그대로. 수화기를 내려놓는 소리까지 쓰면 끝맺음이 좋다.
+  example:
+    situation: 자리 맡아 둔 도서관 책상에서 내 짐이 치워졌을 때
+    text: 니들 거기 꼼짝 말고 있어
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요. 실제 역사 인물과 사건을 다룬 장면이에요.
+  tags:
+  - politics
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 김기현
+  works:
+  - 제5공화국
+  situations:
+  - 호통
+  - 경고
+  - 협박
+  - 분노
+  see:
+  - 군복
+  - 수화기
+  - 손가락질
+  - 군인
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 제5공화국
+  find:
+  - 군인이 전화로 호통
+  - 전차를 몰고 가겠다는 짤
+  - 장포스
+  - 수화기 들고 손가락질하는 군인
+  - 제5공화국 명장면
+variants:
+- text: OOO이(가) XX로 우릴 날려버리겠다는데 어쩌지?
+  note: 이 장면 바로 뒤, 전화를 받은 쪽이 허둥대는 장면에서 나온 농담
+  src: https://namu.wiki/w/%EC%9E%A5%ED%8F%AC%EC%8A%A4
+  text_en: So-and-so says they'll blow us away with XX, what do we do?
+  note_en: A gag built on the scene right after this one, where the other side panics.

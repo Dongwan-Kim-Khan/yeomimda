@@ -1,0 +1,109 @@
+id: heomhan-geosi
+name:
+  ko: 험한 것이 나왔다
+  en: Something ominous has emerged (Exhuma)
+aliases:
+- 뭐가 나왔다고 거기서 겁나 험한 게
+- 겁나 험한 게
+- 파묘 험한 것
+kind: scene
+origin:
+  region: kr
+  source: 파묘 (영화)
+  year: 2024
+  who: 화림(김고은 분)
+  line: 험한 것이 나왔다
+  look: 흙이 묻은 채 떨고 있는 상덕 위로 '뭐가 나왔다고 거기서' 자막이 지나간 뒤 검은 화면에 〈파묘〉 제목과 '겁나 험한 게'가 뜨는 예고편 장면
+  verified: checked
+  src: https://namu.wiki/w/%ED%8C%8C%EB%AC%98(%EC%98%81%ED%99%94)
+  src2: https://www.dizzotv.com/site/data/html_dir/2024/03/08/2024030880113.html
+fetch:
+  query:
+  - 파묘 겁나 험한 게 예고편 쇼박스
+  urls:
+  - url: https://www.youtube.com/watch?v=rjW9E1BR_30
+    start: '1:09.5'
+    end: '1:13.5'
+    note: 쇼박스 SHOWBOX — 1차 예고편 후반부에서 '뭐가 나왔다고 거기서, 겁나 험한 게' 대사와 영화 제목이 뜨는 장면
+  local: null
+meaning: 예상 못 한 무섭거나 골치 아픈 게 튀어나왔다는 표현
+explain: 영화 〈파묘〉(2024)의 홍보 문구다. 1차 예고편에서는 화림(김고은)의 목소리로 '뭐가 나왔다고 거기서, 겁나 험한 게.'가 나온다. 뜻밖의 무서운 존재나 감당하기 힘든 일, 기괴한
+  결과물이 눈앞에 나타났을 때 과장해서 쓴다.
+meaning_en: The tagline and trailer line from Exhuma (2024) — spoken as '뭐가 나왔다고 거기서, 겁나 험한 게' — used when something
+  scary or painfully awful pops up.
+emotion:
+- 공포
+- 당황
+- 과장
+use_when:
+- 시험 성적이나 카드 명세서가 예상보다 훨씬 처참할 때
+- 자취방 싱크대 아래나 베란다에서 큰 벌레를 발견했을 때
+- 오래된 외장하드를 열었다가 흑역사 사진이 쏟아졌을 때
+- 직접 만든 요리가 생각과 전혀 다른 모습으로 완성됐을 때
+use_when_en:
+- Opening exam grades or a credit-card bill that looks far worse than expected
+- Spotting a giant bug behind the kitchen sink or on the balcony
+- Opening an old hard drive and stumbling onto embarrassing past photos
+- Pulling a homemade dish out of the pan looking utterly cursed
+avoid:
+- 실제 재난이나 사고 현장을 공포스럽게 소비하는 영상
+- 영화 예고편 장면과 제목 로고를 광고에 그대로 쓰는 일
+avoid_en:
+- Exploiting real disasters or accident footage for shock value
+- Using the trailer footage or title logo as-is in ads
+swap:
+  keep:
+  - 음산하게 끌어 올리는 말투
+  - '''겁나 험한 게'' 표현'
+  change:
+  - '''험한 것'' 자리에 들어갈 대상(웃긴 것·멋진 것 등)'
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 약 4초. 결과를 공개하기 직전 0.5초 정적 뒤에 붙이면 반전 효과가 좋다.
+  example:
+    situation: 기말 성적표 조회 버튼을 눌렀을 때
+    text: 험한 것이 나왔다
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2024-03
+risk:
+  level: high
+  note: 영화 예고편 장면이라 저작권은 배급사·제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김고은
+  - 이화림
+  works:
+  - 파묘
+  situations:
+  - 충격
+  - 흑역사
+  - 발견
+  - 공포
+  see:
+  - 어두운 화면
+  - 흙 묻은 남자
+  - 영화 제목
+  topic:
+  - 영화
+  - 말투·대사
+  - 공포
+  from:
+  - 파묘
+  find:
+  - 파묘 1차 예고편 마지막
+  - 김고은 겁나 험한 게
+  - 뭐가 나왔다고 거기서
+  - 파묘 흥행 문구

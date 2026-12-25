@@ -1,0 +1,115 @@
+id: next-level
+name:
+  ko: 넥스트 레벨 (ㄷ춤)
+  en: Next Level (Digeut Dance)
+aliases:
+- 디귿춤
+- 에스파 ㄷ춤
+- Next Level ㄷ춤
+kind: scene
+origin:
+  region: kr
+  source: 에스파(aespa) 디지털 싱글 〈Next Level〉 (2021)
+  year: 2021
+  who: 에스파(카리나·지젤·윈터·닝닝)
+  line: null
+  look: 팔과 손목을 직각으로 꺾어 한글 'ㄷ' 모양을 번갈아 만드는 안무
+  verified: checked
+  src: https://namu.wiki/w/Next%20Level(aespa)
+  src2: https://www.hankookilbo.com/news/article/A2021100510280002351
+fetch:
+  query:
+  - 에스파 Next Level 디귿춤
+  - 넥스트레벨 ㄷ춤
+  urls:
+  - url: https://www.youtube.com/watch?v=4TWR90KJl84
+    start: '0:51.5'
+    end: '0:54.5'
+    note: SMTOWN — 에스파가 후렴구에서 'ㄷ' 모양 팔 안무를 추는 장면
+  local: null
+meaning: 팔을 'ㄷ'자로 꺾어 추는 에스파의 대표 포인트 안무
+explain: 2021년 5월에 나온 에스파의 〈Next Level〉 후렴 안무다. 팔을 꺾어 한글 'ㄷ' 모양을 만들어 '디귿춤'으로 불렸고, 커버와 패러디가 쏟아졌다. 백신 접종 뒤 팔이 아픈지
+  확인하는 춤으로도 유행했다. 'ㄷ' 팔동작으로 분위기를 띄우거나 '다음 단계'를 자랑할 때 쓴다.
+meaning_en: The viral right-angle arm choreography from aespa's 2021 hit 'Next Level', shaped like the Korean letter
+  'ㄷ'.
+emotion:
+- 당당함
+- 신남
+- 중독
+use_when:
+- 시험 점수나 실력이 지난번보다 확 올랐을 때
+- 주변 사람들과 숏폼 챌린지로 합을 맞출 때
+- 운동이나 주사 맞은 뒤 팔이 잘 올라가는지 장난칠 때
+- 일상 브이로그에서 급발진 포즈를 잡을 때
+use_when_en:
+- When your exam score or skill jumps to the next level
+- When filming a coordinated short-form dance challenge with friends
+- When joking about checking arm soreness after a workout or shot
+- When striking an overdramatic pose in a vlog
+avoid:
+- 엄숙하거나 진지한 다큐멘터리·뉴스 영상
+- 음원·뮤직비디오 장면을 허가 없이 상업 광고에 넣는 일
+avoid_en:
+- Solemn or serious documentaries and news segments
+- Using the song or MV clip in commercial ads without permission
+swap:
+  keep:
+  - 팔을 직각으로 꺾는 'ㄷ' 모양
+  - 딱딱 끊어 주는 절도 있는 박자
+  change:
+  - 춤추는 사람
+  - 한 단계 오른 상황
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: 3초짜리 후렴 핵심 동작만 잘라 넣고, 앞뒤에 '전/후' 자막을 붙이면 효과가 크다.
+  example:
+    situation: 전공 시험 성적이 D에서 A+로 뛰었을 때
+    text: 다음 단계로 올라감 (ㄷ춤)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2021-05
+risk:
+  level: high
+  note: 음원과 뮤직비디오 장면 모두 기획사에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 에스파
+  - 카리나
+  - 지젤
+  - 윈터
+  - 닝닝
+  works:
+  - Next Level
+  situations:
+  - 성장
+  - 챌린지
+  - 자랑
+  - 패러디
+  see:
+  - 팔 꺾기
+  - 걸그룹
+  - 무대 의상
+  - 군무
+  topic:
+  - 노래
+  - 춤
+  - 틱톡 챌린지
+  - 아이돌
+  from:
+  - Next Level
+  find:
+  - 팔 ㄷ자로 꺾는 아이돌 춤
+  - 백신 맞고 추는 춤
+  - 디귿춤 원본
+  - 에스파 대표 안무

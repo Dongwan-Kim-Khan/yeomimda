@@ -1,0 +1,121 @@
+id: el-risitas-laugh
+name:
+  ko: 빵 터진 스페인 아저씨 (엘 리시타스)
+  en: El Risitas laughing (Spanish laughing man)
+aliases:
+- 엘 리시타스
+- 후안 호야 보르하
+- 스페인 아저씨 웃음
+- KEKW
+- 웃는 스페인 아저씨 짤
+kind: scene
+origin:
+  region: global
+  source: 스페인 TV 쇼 〈Ratones Coloraos〉 토크 장면
+  year: null
+  who: 후안 호야 보르하(엘 리시타스)
+  line: null
+  look: 회색 스웨터에 콧수염을 한 아저씨가 마이크 앞에서 이가 드러나게 넘어갈 듯 크게 웃는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%97%98%20%EB%A6%AC%EC%8B%9C%ED%83%80%EC%8A%A4
+  src2: https://knowyourmeme.com/memes/el-risitas
+fetch:
+  query:
+  - 엘 리시타스 웃음
+  - 스페인 아저씨 웃는 짤
+  urls:
+  - url: https://www.youtube.com/watch?v=QT13kk8HDDo
+    start: '0:05.0'
+    end: '0:09.5'
+    note: 엘 리시타스가 터지게 웃는 장면을 모은 영상
+  local: null
+meaning: 말을 잇지 못할 만큼 터져 나오는 큰 웃음
+explain: 스페인 TV 쇼 〈Ratones Coloraos〉에서 코미디언 엘 리시타스가 식당에서 일하던 시절 이야기를 하다 멈추지 못하고 웃은 장면이다. 웃음소리와 얼굴이 강렬해 자막만 바꿔 쓰는
+  밈이 됐다. 웃기거나 어이없는 일에 크게 웃음이 터질 때 쓴다.
+meaning_en: A Spanish comedian unable to stop laughing during a TV talk show, used for uncontrollable laughter.
+emotion:
+- 웃김
+- 폭소
+- 어이없음
+- 즐거움
+use_when:
+- 단톡방에서 친구의 흑역사 사진이 갑자기 올라왔을 때
+- 수업 중 교수님이 말실수를 하고 강의실이 조용해졌을 때
+- 시험 끝나고 친구와 서로 틀린 답을 비교하다 웃음이 터졌을 때
+- 어제 한 내 실수를 친구가 흉내 내는 걸 볼 때
+use_when_en:
+- When a friend's embarrassing old photo suddenly lands in the group chat
+- When the professor slips up and the lecture hall goes silent
+- When you and a friend compare wrong answers after an exam and burst out laughing
+- When a friend imitates your mistake from yesterday
+avoid:
+- 다른 사람의 불행이나 사고를 비웃는 글
+- 고인이 된 출연자를 놀리듯 쓰는 글
+- 광고·공모전에 원본 영상 그대로 쓰기
+avoid_en:
+- Posts laughing at someone else's misfortune or an accident
+- Using it to mock the late performer
+- Using the original footage as is in ads or contests
+swap:
+  keep:
+  - 숨넘어가는 웃음소리
+  - 화면 가득한 큰 얼굴
+  change:
+  - 웃게 만든 일
+edit:
+  layout: hero
+  sec: 4.5
+  audio: original
+  note: 4~5초, 원래 소리 그대로. 앞에 웃긴 일을 1초 먼저 보여 준다.
+  example:
+    situation: 친구가 내 흑역사 사진을 단톡방에 올렸을 때
+    text: ㅋㅋㅋㅋㅋㅋㅋ
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 스페인 방송 장면이라 저작권은 방송사에 있어요. 출연자는 2021년에 세상을 떠났어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 후안 호야 보르하
+  works:
+  - Ratones Coloraos
+  situations:
+  - 폭소
+  - 웃음 참기 실패
+  - 어이없음
+  - 공감
+  see:
+  - 콧수염 아저씨
+  - 웃는 얼굴
+  - 회색 스웨터
+  - 토크쇼
+  topic:
+  - 예능
+  - 영어권 밈
+  - 유튜버·스트리머
+  - 표정 짤
+  from:
+  - Ratones Coloraos
+  find:
+  - 콧수염 아저씨 크게 웃는 짤
+  - 스페인 아저씨 웃음
+  - 이빨 빠진 아저씨 웃는 영상
+  - KEKW 짤
+  - 웃음 터진 할아버지 밈
+variants:
+- text: KEKW
+  note: 이 얼굴이 트위치 이모티콘으로 쓰인다
+  src: https://knowyourmeme.com/memes/el-risitas
+  text_en: KEKW
+  note_en: His face is used as a Twitch emote
+  use: false

@@ -1,0 +1,112 @@
+id: ibul-bakkeun-wiheomhae
+name:
+  ko: 이불 밖은 위험해
+  en: It's dangerous outside the blanket
+aliases:
+- 역시 이불 밖은 위험해
+- 이불밖은 위험해
+- 집 밖은 위험해
+kind: line
+origin:
+  region: kr
+  source: 한국 인터넷 유행어
+  year: 2015
+  who: 인터넷 이용자들
+  line: 이불 밖은 위험해
+  look: 이불 속에 얼굴만 내민 시바견이나 햄스터 짤과 함께 자주 쓰이는 문구
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%B4%EB%B6%88%20%EB%B0%96%EC%9D%80%20%EC%9C%84%ED%97%98%ED%95%B4
+  src2: https://www.donga.com/news/article/all/20180415/89613646/1
+fetch:
+  query:
+  - 이불 밖은 위험해 짤
+  - 시바견 이불 밖은 위험해
+  urls: []
+  local: null
+meaning: 밖에 나가기 싫어 이불 속에 있고 싶다는 말
+explain: 2015년 무렵 인터넷에서 크게 퍼진 유행어다. 이불 속에 들어간 시바견 '카보스'나 〈집 보는 에비츄〉 짤과 자주 함께 쓰였다. 한파가 오거나 집 밖에 사건 사고가 많을 때, 혹은 쉬는
+  날 꼼짝도 하기 싫을 때 쓴다.
+meaning_en: A catchphrase saying it is too cold, tiring, or chaotic outside so you should stay under the blanket.
+emotion:
+- 귀찮음
+- 집돌이
+- 공감
+use_when:
+- 영하 날씨에 아침 수업 가기 싫을 때
+- 주말에 약속을 취소하고 하루 종일 침대에 누워 있을 때
+- 출근길에 비가 쏟아지거나 지하철이 지연됐다는 소식을 볼 때
+- 바깥에서 황당한 사고 소식이 뉴스로 올라왔을 때
+use_when_en:
+- When it is freezing out and you do not want to go to a morning class
+- When you cancel weekend plans and stay in bed all day
+- When rain pours or the subway is delayed on your way to work
+- When you read news about a bizarre mishap happening outside
+avoid:
+- 인명 피해가 큰 재난·사고 추모 글
+- 긴급 대피나 외출 자제를 안내하는 공지
+avoid_en:
+- Posts mourning severe disasters or casualties
+- Urgent evacuation or safety advisories
+swap:
+  keep:
+  - 이불 밖은 위험해라는 단정 말투
+  change:
+  - 밖에 있는 위험한 이유나 앞에 붙는 역시
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 자막이나 짤 위로 짧게 띄운다. 겨울 한파나 외출 실패 장면 뒤에 붙이면 자연스럽다.
+  example:
+    situation: 토요일 아침 창밖에서 칼바람 소리가 들릴 때
+    text: 역시 이불 밖은 위험해
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2015
+risk:
+  level: low
+  note: 흔한 인터넷 말이라 자유롭게 쓸 수 있지만 동물·캐릭터 짤을 같이 쓰면 출처 확인이 필요해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people: []
+  works:
+  - 집 보는 에비츄
+  situations:
+  - 귀찮음
+  - 한파
+  - 주말
+  - 집순이
+  see:
+  - 이불 속
+  - 강아지
+  - 침대
+  topic:
+  - 말투·대사
+  - 동물
+  from:
+  - 인터넷 유행어
+  find:
+  - 침대에서 나오기 싫을 때 짤
+  - 집돌이 유행어
+  - 이불 속 시바견 짤
+  - 밖이 춥다 밈
+variants:
+- text: 역시 이불 밖은 위험해
+  note: MBC 뉴스 클립과 일상 댓글에서 자주 붙이는 말
+  src: https://imnews.imbc.com/replay/2019/nw1400/article/5111686_29333.html
+  text_en: Knew it, outside the blanket is dangerous
+  note_en: Common variant used in comments and an MBC News clip
+- text: 이불 안과 밖 모두 위험해
+  note: 한겨레 칼럼 제목(2022)
+  src: https://www.hani.co.kr/arti/culture/culture_general/1058961.html
+  text_en: Both inside and outside the blanket are dangerous
+  note_en: Hankyoreh column headline (2022)

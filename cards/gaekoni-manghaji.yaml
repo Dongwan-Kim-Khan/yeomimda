@@ -1,0 +1,102 @@
+id: gaekoni-manghaji
+name:
+  ko: 이러니까 개콘이 망하지
+  en: No wonder Gag Concert went under
+aliases:
+- 이러니 개콘이 망하지
+- 이러니 개콘 망하지
+- 이러니 개콘이 망했지
+kind: line
+origin:
+  region: kr
+  source: KBS 〈개그콘서트〉 인기 하락·종영과 함께 퍼진 인터넷 댓글
+  year: 2015
+  who: 온라인 커뮤니티 이용자
+  line: 이러니 개콘이 망하지
+  look: ''
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%B4%EB%9F%AC%EB%8B%88%20%EA%B0%9C%EC%BD%98%EC%9D%B4%20%EB%A7%9D%ED%95%98%EC%A7%80
+  src2: https://www.lcnews.co.kr/news/articleView.html?idxno=203092
+fetch:
+  query:
+  - 이러니 개콘이 망하지
+  - 이러니까 개콘이 망하지
+  urls: []
+  local: null
+meaning: 현실이 개그보다 더 웃기거나 어이없을 때 던지는 말
+explain: KBS 〈개그콘서트〉의 인기가 떨어지던 2015년 무렵 생겨, 2020년 종영 뒤 커뮤니티 댓글에 자주 보인 말이다. 2023년 11월 방송이 부활한 뒤로는 덜 쓰인다. 개그보다 웃긴
+  현실이나 황당한 글을 보고 비꼬듯 댓글을 달 때 쓴다.
+meaning_en: A sarcastic Korean remark used when real-life news, politics, or online posts feel more absurd or funnier
+  than professional comedy shows.
+emotion:
+- 헛웃음
+- 풍자
+- 어이없음
+use_when:
+- 뉴스에 상식 밖의 해명이 연달아 보도될 때
+- 조별 과제 단톡방에서 변명이 코미디 수준으로 길어질 때
+- 회사 공지가 말장난처럼 바뀌어 내려왔을 때
+- 동네 단톡방 소동이 시트콤 줄거리처럼 꼬였을 때
+use_when_en:
+- When news reports pile up absurd excuses in a row
+- When a group project chat turns into a comedy of excuses
+- When a company notice reads like wordplay instead of clear policy
+- When a neighborhood chat drama spirals like a sitcom plot
+avoid:
+- 진짜 피해자가 나온 사건을 웃음거리로 소비하는 글
+- 특정 방송인이나 제작진 개인을 깎아내리는 맥락
+avoid_en:
+- Posts treating real victims of accidents or crimes as a joke
+- Attacks directed at individual comedians or production staff
+swap:
+  keep:
+  - 현실이 더 코미디라는 반어적 톤
+  - 개콘이라는 짧은 줄임말
+  change:
+  - 앞에 붙이는 황당한 사건·장면
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 황당한 발언이나 공지 캡처 바로 아래 짧은 자막으로 붙이면 리듬이 산다.
+  example:
+    situation: 회의 결론이 '다음 회의 날짜를 잡기 위한 회의'로 났을 때
+    text: 이러니 개콘이 망하지
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 말투로만 쓰는 유행어라 별도 저작권 부담은 적지만, 실제 사건이나 정치 논쟁에 붙이면 반응이 갈릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 개그콘서트
+  situations:
+  - 어이없음
+  - 풍자
+  - 뉴스 댓글
+  - 헛웃음
+  see:
+  - 댓글
+  - 자막
+  topic:
+  - 코미디
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 개그콘서트
+  find:
+  - 현실이 개그보다 웃길 때
+  - 코미디 프로 망한 이유 드립
+  - 개그콘서트 댓글 밈
+  - 어이없는 뉴스 댓글

@@ -1,0 +1,119 @@
+id: august-xmas
+name:
+  ko: 아저씨는 왜 나만 보면 웃어요
+  en: Why do you smile whenever you see me
+aliases:
+- 8월의 크리스마스 명대사
+- 아저씨는 왜 나만 보면 웃어요?
+kind: line
+origin:
+  region: kr
+  source: 8월의 크리스마스 (영화)
+  year: 1998
+  who: null
+  line: 아저씨는 왜 나만 보면 웃어요?
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/8%EC%9B%94%EC%9D%98%20%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4
+  src2: https://www.wikitree.co.kr/articles/1003501
+fetch:
+  query:
+  - 8월의 크리스마스 아저씨는 왜 나만 보면 웃어요
+  urls:
+  - url: https://www.youtube.com/watch?v=ugBnSKU-lkc
+    start: '4:53.3'
+    end: '5:00.6'
+    note: '출발! 비디오여행(공식) — 영화 8월의 크리스마스 심은하가 한석규에게 ''아저씨는 왜 나만 보면 웃어요?'' 묻는 장면 (MBC 출발! 비디오여행 클립, 자막: 응 아저씨는 왜 나만
+      보면 웃어요)'
+  local: null
+meaning: 순수한 호기심에서 나온 질문
+explain: 영화 〈8월의 크리스마스〉의 대사 '아저씨는 왜 나만 보면 웃어요?'. 순수한 호기심에서 나온 질문으로, 누가 나만 보면 자꾸 웃는 것 같을 때 쓴다.
+meaning_en: '"Mister, why do you smile whenever you see me?" — a question from pure, innocent curiosity.'
+emotion:
+- 풋풋
+- 설렘
+use_when:
+- 귀여운 질문 장면
+- 어린 조카가 왜 자꾸 웃느냐고 순진하게 물을 때
+- 카페 직원이 나만 보면 웃는 것 같아서 궁금할 때
+- 짝사랑하는 사람이 나만 보면 웃는 것 같을 때
+use_when_en:
+- Cute question scenes
+- When a little nephew innocently asks why you keep smiling
+- When the cafe staff seems to smile every time they see you
+- When your crush seems to smile whenever they see you
+avoid:
+- 영화 원본 장면을 길게 쓰기
+- 진짜 고인·투병을 연상시키는 상황을 놀리는 용도
+- 순수한 질문 맛 없이 웃기려고만 쓰기
+avoid_en:
+- Using the original movie scene for long
+- Teasing situations that recall a real death or serious illness
+- Using it only for laughs, without the innocent-question feel
+swap:
+  keep:
+  - 대사
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 귀여운 질문이 나오는 컷 아래에 대사 문구만 띄운다. 소리 없음.
+  example:
+    situation: 편의점 사장님이 자꾸 웃어 주심
+    text: 아저씨는 왜 나만 보면 웃어요?
+    situation_en: The convenience-store owner keeps smiling at me
+    text_en: Mister, why do you smile whenever you see me?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 한석규(유정원 역)
+  - 심은하(김다림 역)
+  - 허진호(감독)
+  works:
+  - 8월의 크리스마스(1998)
+  situations:
+  - 순수한 질문
+  - 호감
+  - 연애
+  - 설렘
+  - 고백 전
+  - 어색함
+  - 웃음
+  - 순수함
+  see:
+  - 아저씨
+  - 소녀
+  topic:
+  - 영화
+  - 말투·대사
+  - 연애
+  from:
+  - 8월의 크리스마스
+  find:
+  - 왜 나만 보면 웃어요
+  - 순수한 질문
+  - 옛날 한국 영화 대사
+  - 아저씨 웃는 이유
+  - 설레는 대사
+  - 수줍은 질문
+variants:
+- text: 왜 나만 보면 웃어요? 하고 물어보니까
+  note: 루리웹 글 "여자후배가 나만 보면 웃길래" 본문. 영화 대사처럼 실제로 물어봤다는 이야기
+  src: https://bbs.ruliweb.com/etcs/board/300713/read/32061776
+  best: true
+  text_en: So I asked, 'Why do you smile whenever you see me?'
+  note_en: Ruliweb post body, asked like the movie line

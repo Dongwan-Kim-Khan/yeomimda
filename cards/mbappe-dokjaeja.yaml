@@ -1,0 +1,113 @@
+id: mbappe-dokjaeja
+name:
+  ko: 음바페 독재자
+  en: Dictator Mbappé
+aliases:
+- 독재자 음바페
+- Dictator Mbappé
+kind: format
+origin:
+  region: global
+  source: 2024년 3월 프랑스 인플루언서의 발언에서 번진 합성 밈
+  year: 2024
+  who: 킬리안 음바페
+  line: null
+  look: 음바페 얼굴을 군복이나 독재자 사진·AI 영상에 합성한 모습
+  verified: web
+  src: https://knowyourmeme.com/memes/dictator-mbappe
+  src2: https://namu.wiki/w/%ED%82%AC%EB%A6%AC%EC%95%88%20%EC%9D%8C%EB%B0%94%ED%8E%98
+fetch:
+  query:
+  - 음바페 독재자
+  - Dictator Mbappe meme
+  urls: []
+  local: null
+meaning: 음바페를 팀을 쥐락펴락하는 독재자로 과장해 놀리는 합성 밈
+explain: 프랑스 축구 선수 음바페가 팀을 쥐락펴락한다며 독재자에 빗댄 합성 밈이다. 2024년 한 프랑스 인플루언서가 음바페가 자기 이름을 독재로 만든다고 비꼰 뒤 퍼졌고 2026년 4월 다시
+  크게 유행했다. 누군가 뭐든 혼자 멋대로 정할 때 쓴다.
+meaning_en: AI and Photoshop edits portraying footballer Kylian Mbappé as a supreme dictator exaggerating his influence
+  over clubs and teammates.
+emotion:
+- 과장
+- 풍자
+- 웃김
+use_when:
+- 동아리 회장이 간식 메뉴부터 회식 시간까지 혼자 다 정했을 때
+- 게임 파티장이 캐릭터 조합을 강제로 지정할 때
+- 조장이 모든 역할 배정과 마감 시간을 단톡방에 일방 통보할 때
+- 해외 축구 팬끼리 선수의 구단 내 영향력을 과장해 농담할 때
+use_when_en:
+- When the club president unilaterally picks both the snacks and dinner time
+- When the party leader forces everyone's character picks in a game
+- When the group leader dictates all tasks and deadlines in the chat
+- When football fans joke about a star player running the whole club
+avoid:
+- 역사 속 독재자 초상·상징과 합성해 피해자를 가볍게 다루기
+- 특정 국가·민족을 겨냥한 조롱 영상
+- 선수의 초상을 상업 광고에 무단으로 쓰기
+avoid_en:
+- Edits using real historical dictators that trivialize victims
+- Videos mocking a specific country or nationality
+- Unauthorized commercial use of the real player's likeness
+swap:
+  keep:
+  - 과장된 권력자·군복 합성 구도
+  change:
+  - 권력을 휘두르는 사소한 이유
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 사소한 지시 장면에 무게감 있는 행진곡 풍 짧은 효과음과 함께 자막만 얹는다.
+  example:
+    situation: 친구가 여행 코스 다섯 군데를 혼자 확정하고 통보했을 때
+    text: 오늘부터 이 모임은 독재자 음바페 체제다
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-04
+risk:
+  level: mid
+  note: 실존 축구 선수의 얼굴과 역사 인물을 엮은 합성이라 초상권과 국가·정치 논란에 조심해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 킬리안 음바페
+  works: []
+  situations:
+  - 독단
+  - 권력
+  - 해외 축구
+  - AI 합성
+  see:
+  - 군복 합성
+  - 축구선수
+  - 경례
+  topic:
+  - 스포츠
+  - 영어권 밈
+  - 표정 짤
+  - 축구
+  from:
+  - 레딧
+  - 틱톡
+  - 해외 축구
+  find:
+  - 축구선수 군복 합성
+  - 음바페 모부투
+  - 레알 마드리드 독재자
+  - Mbappe Ditador
+  - 케밥 고소 음바페
+variants:
+- text: Mbappe is Listening
+  note: 체인소 맨 패러디로 아르벨로아가 들고 있는 노트 문구
+  src: https://namu.wiki/w/%ED%82%AC%EB%A6%AC%EC%95%88%20%EC%9D%8C%EB%B0%94%ED%8E%98
+  text_en: Mbappe is Listening
+  note_en: Chainsaw Man parody note edit

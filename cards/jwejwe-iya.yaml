@@ -1,0 +1,136 @@
+id: jwejwe-iya
+name:
+  ko: 줴줴이야
+  en: null
+aliases:
+- ㅈㅈㅇㅇ
+- GG 줴줴이야
+kind: line
+origin:
+  region: kr
+  source: 2026년 SOOP 리그 오브 레전드 대회를 관전하던 스트리머 저라뎃의 외침
+  note: 자음만 따서 'ㅈㅈㅇㅇ'로 적기도 하고, 페이커가 쓴 것으로도 알려졌다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/267
+fetch:
+  query:
+  - 줴줴이야
+  urls:
+  - url: https://www.youtube.com/watch?v=eGZFL9oHbFM
+    start: null
+    end: null
+    note: 'instablank(직접 읽음): SOOP 스트리머 저라뎃이 ''SOOP LoL League(SLL)'' 다른 팀 경기를 관전하다 승부가 기울자 ''GG''를 독특한 억양으로 외친
+      데서 나온 감탄사, 2026-09~10 유행.'
+  local: null
+meaning: '''GG''를 늘여 외친 ''망했다''는 뜻의 감탄사'
+explain: 남의 롤 대회 경기를 지켜보던 SOOP의 저라뎃이, 한쪽으로 승부가 기울자 'GG'를 '줴줴이야'라고 거듭 외친 것이 시작이다. 게임 밖으로 넘어와, 일이 꼬였을 때 '아~ 줴줴이야~'
+  하고 늘여 말할 때 쓴다.
+meaning_en: A streamer's oddly pronounced 'GG' while watching LoL; now a general exclamation when things go wrong.
+emotion:
+- 탄식
+- 아쉬움
+use_when:
+- 눈앞에서 막차 버스가 떠나 버렸을 때
+- 다 이긴 경기를 마지막 1분에 뒤집혔을 때
+- 발표 직전에 파일이 열리지 않을 때
+- 배달이 오다가 엎어졌다는 전화를 받았을 때
+use_when_en:
+- When the last bus pulls away right in front of you
+- When your team blows a sure win in the final minute
+- When your slides won't open right before the presentation
+- When the rider calls to say your food spilled
+avoid:
+- 스트리머 저라뎃을 조롱하는 연출
+- 원래 게임 패배 맥락을 모르고 억양 없이 쓰기
+- 낡아질 수 있는 유행어라 시기 확인 없이 쓰기
+avoid_en:
+- Mocking the streamer Jeoradet
+- Saying it flat, without knowing the original game-loss context
+- Using it without checking if this passing catchphrase is still current
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 실수가 터지는 컷에서 화면을 잠깐 멈추고 늘어지는 '줴줴이야'를 크게 띄운다.
+  example:
+    situation: 게임 지고 나서
+    text: 줴줴이야
+    situation_en: After losing a game
+    text_en: 줴줴이야 (GG, it's over)
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-9
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 저라뎃
+  - 페이커(이상혁)
+  works:
+  - SOOP LoL League(SLL)
+  - 리그 오브 레전드
+  situations:
+  - 망함
+  - 일이 틀어짐
+  - 게임 패배
+  - 버스 놓침
+  - 시험
+  - 계획 어긋남
+  - 스트리머
+  see:
+  - 스트리머
+  - 게임 화면
+  topic:
+  - 유튜버·스트리머
+  - e스포츠
+  - 줄임말·신조어
+  from:
+  - 리그오브레전드
+  - 롤
+  - SOOP
+  find:
+  - GG 외침
+  - 독특한 억양 감탄사
+  - 경기 보다 소리침
+  - 일이 틀어졌을 때
+  - 스트리머 클립
+  - 롤 관전 외침
+  - GG를 길게
+variants:
+- text: 아 줴줴이야
+  note: 아카라이브 롤 채널 대회 중계 중 글 제목
+  text_en: Ah, it's GG (we're done)
+  note_en: Arca Live LoL post title during a pro match
+  src: https://arca.live/b/leagueoflegends/147018654
+  best: true
+- text: GGEZ 챌린지... 아 줴줴이야 접으센
+  note: 챌린지에 도전했다가 포기하는 쇼츠 제목
+  text_en: GGEZ challenge... ah, it's over, just quit
+  note_en: Short title about failing a challenge
+  src: https://www.youtube.com/shorts/HdCYRZiRgIQ
+- text: 아 줴줴이야 티원 승리
+  note: LoL 인벤 글 제목, 경기가 끝난 상황
+  text_en: Ah, GG, T1 wins
+  note_en: LoL Inven post title as a match ends
+  src: https://www.inven.co.kr/board/lol/4625/4242758
+- text: 유니의 느낌있는 아 줴줴이야~
+  note: 버튜버가 말투를 살려 외친 장면 쇼츠 제목
+  text_en: Yuni's stylish 'ahh, it's GG~'
+  note_en: Short title of a VTuber saying the line
+  src: https://www.youtube.com/shorts/fhJMVX648lI

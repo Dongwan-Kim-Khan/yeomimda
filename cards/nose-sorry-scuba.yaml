@@ -1,0 +1,123 @@
+id: nose-sorry-scuba
+name:
+  ko: 코 때리고 미안해하는 챌린지
+  en: null
+aliases:
+- 스쿠바 댄스
+- Scuba 댄스
+- Scuba Juke 챌린지
+- 코 때리기 챌린지
+kind: format
+origin:
+  region: global
+  source: h5wk의 'Scuba Juke' 춤이 국내에서 코 때리기 버전으로 유행(2026년 5월)
+  note: 국내에서는 원곡보다 Zorven의 'NEON HORIZON'을 많이 깔았다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/139
+fetch:
+  query:
+  - 코 때리고 미안해하는 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=_mLIi8N1au4
+    start: '0:00.0'
+    end: '0:19.0'
+    note: '''This is the dance that started the scuba trend…'' 19초 쇼츠(2026-04-06). 여러 사람이 코를 막고 손을 휘젓는 스쿠바 춤 모음으로,
+      ''코 때리기'' 반전 버전은 아닌 비공식 모음.'
+  - url: https://www.youtube.com/watch?v=NPJDFG5ZP74
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=agCaoXst1YM
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=H5VH8qx91rg
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 코를 친 걸 사과하다 춤으로 넘어가는 챌린지
+explain: 해외 크리에이터 h5wk의 '스쿠바 댄스'를 둘이 하는 상황극으로 바꾼 것이다. 친구 코를 건드리고 걱정하던 손짓이 코 잡고 팔 젓는 춤이 된다. 2026년 5월부터 국내에서 돌았고,
+  장난 뒤 분위기를 뒤집을 때 쓴다.
+meaning_en: A challenge where you lightly bop a friend's nose, act sorry, then smoothly switch into the Scuba dance
+  — the twist is the joke.
+emotion:
+- 반전
+- 웃김
+use_when:
+- 하이파이브가 빗나가 친구 코를 쳤을 때
+- 진지하게 사과하는 척하다 같이 터뜨릴 때
+- 삐진 친구를 웃겨서 풀어 주고 싶을 때
+- 둘이서 반전 있는 장난 영상을 찍을 때
+use_when_en:
+- When a missed high five lands on your friend's nose
+- When a serious apology bursts into dancing
+- When you want to dance a sulking friend into laughing
+- When two friends film a prank with a twist
+avoid:
+- 진짜 폭력·사고 상황을 연상시키게 찍기
+- 혼자 찍어 두 사람 구도를 빼기
+- 반전(스쿠바 댄스 전환) 타이밍을 박에 안 맞추기
+avoid_en:
+- Filming it so it suggests real violence or an accident
+- Filming alone and losing the two-person setup
+- Missing the beat on the twist (the switch into the Scuba dance)
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 미안해하는 부분은 진짜처럼 조용히 찍고, 코를 잡는 순간 음악을 터뜨린다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-5
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - h5wk
+  - 투어스(TWS) 원진
+  - 리센느(RESCENE)
+  works:
+  - Scuba Juke(h5wk)
+  - NEON HORIZON(Zorven, 국내 릴스 BGM)
+  situations:
+  - 반전
+  - 친구와 촬영
+  - 실수
+  - 미안한 척
+  - 댄스 챌린지
+  - 아이돌 챌린지
+  - 장난
+  see:
+  - 코
+  - 친구
+  - 춤
+  topic:
+  - 춤
+  - 친구
+  find:
+  - 코 건드리기
+  - 친구 코 때림
+  - 미안한 척 춤
+  - 반전 댄스
+  - 장난치다 춤
+  - 갑자기 춤추기
+  - 스쿠바 춤
+  - 사과하다 안무
+variants: []

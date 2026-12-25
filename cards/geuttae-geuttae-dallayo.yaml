@@ -1,0 +1,109 @@
+id: geuttae-geuttae-dallayo
+name:
+  ko: 그때그때 달라요
+  en: It depends on the moment
+aliases:
+- 미친소 그때그때 달라요
+- 그건 그때그때 달라요
+- 컬투 그때그때 달라요
+kind: scene
+origin:
+  region: kr
+  source: 웃음을 찾는 사람들 (SBS) '그때그때 달라요'
+  year: 2004
+  who: 미친소(정찬우 분)
+  line: 그건 그때그때 달라요
+  look: 해바라기 머리띠와 분홍 정장을 입은 정찬우가 칠판 앞에서 엉터리 영어 해석을 하며 능청스럽게 말하는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EA%B7%B8%EB%95%8C%EA%B7%B8%EB%95%8C%20%EB%8B%AC%EB%9D%BC%EC%9A%94
+  src2: https://www.kihoilbo.co.kr/news/articleView.html?idxno=544475
+fetch:
+  query:
+  - 웃찾사 그때그때 달라요 컬투
+  urls:
+  - url: https://www.youtube.com/watch?v=yVIfbIJic9E
+    start: '1:32.4'
+    end: '1:35.2'
+    note: SBS 옛날 예능 - 빽능 — 미친소 정찬우가 '그건 그때그때 달라요'라고 말하는 장면
+  local: null
+meaning: 정답 없이 상황에 따라 말이 바뀌는 능청스러운 변명
+explain: SBS 〈웃음을 찾는 사람들〉 코너 '그때그때 달라요'에서 영어 강사 '미친소' 역의 정찬우가 엉터리 해석을 지적받으면 받아치던 말이다. 기준이 없는데도 당당하게 얼버무릴 때나 답이 하나로
+  정해지지 않은 질문을 넘길 때 쓴다.
+meaning_en: A cheeky dodge from a 2004 Korean sketch comedy show, meaning 'it varies every time' with no consistent
+  rule.
+emotion:
+- 능청
+- 황당
+- 웃김
+use_when:
+- 친구가 '너는 보통 몇 시에 자?'라고 물을 때
+- 팀장님이 '이 작업 얼마나 걸려?'라고 물어볼 때
+- 알바 사장님이 주말 스케줄 되는지 확인하실 때
+- 시험 공부 몇 시간 하냐는 질문에 답하기 애매할 때
+use_when_en:
+- When a friend asks what time you usually go to bed
+- When your manager asks how long a task will take
+- When your part-time job boss checks your weekend availability
+- When someone asks how many hours you study for exams
+avoid:
+- 약속·계약 조건을 정확히 답해야 하는 상황
+- 법률·의료처럼 기준이 분명해야 하는 안내 영상
+avoid_en:
+- Situations requiring exact terms or commitments
+- Legal or medical info videos that need clear standards
+swap:
+  keep:
+  - 능청스럽게 넘기는 억양
+  - 짧고 단정적인 말투
+  change:
+  - 앞에 붙는 질문이나 상황
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: 3초 안팎으로 잘라 원래 소리 그대로 붙인다. 애매한 질문 뒤에 0.3초 쉬고 넣으면 리듬이 산다.
+  example:
+    situation: 점심 메뉴 뭐 먹을지 계속 바뀔 때
+    text: 그건 그때그때 달라요
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2004
+risk:
+  level: high
+  note: 방송 개그 코너 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 정찬우
+  - 김태균
+  works:
+  - 웃음을 찾는 사람들
+  situations:
+  - 능청
+  - 얼버무리기
+  - 답변 회피
+  - 케바케
+  see:
+  - 해바라기 머리띠
+  - 분홍 정장
+  - 칠판
+  - 남자 두 명
+  topic:
+  - 코미디
+  - 예능
+  - 말투·대사
+  from:
+  - 웃음을 찾는 사람들
+  find:
+  - 해바라기 쓰고 영어 가르치는 개그맨
+  - 미친소 영어
+  - 케바케 원조 유행어
+  - 정찬우 유행어

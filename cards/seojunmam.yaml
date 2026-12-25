@@ -1,0 +1,118 @@
+id: seojunmam
+name:
+  ko: 서준맘
+  en: Seojun's Mom (Park Se-mi persona)
+aliases:
+- 류인나
+- 박세미 서준맘
+- 서준이 엄마
+- 안녕하세미 서준맘
+kind: format
+origin:
+  region: kr
+  source: 피식대학 〈05학번이즈히어〉 · 유튜브 〈안녕하세미〉
+  year: 2022
+  who: 서준맘·류인나(박세미 분)
+  line: 눈물 콧물 기절이야
+  look: 롱 원피스와 화려한 네일, 진주 폰 스트랩 차림으로 쉬지 않고 수다와 호들갑을 떠는 모습
+  verified: web
+  src: https://namu.wiki/w/%EB%B0%95%EC%84%B8%EB%AF%B8
+  src2: https://www.womansense.co.kr/news/articleView.html?idxno=54181
+fetch:
+  query:
+  - 서준맘 박세미
+  - 서준맘 눈물 콧물 기절이야
+  urls: []
+  local: null
+meaning: 정 많고 텐션 높은 신도시 30대 엄마 캐릭터와 말투
+explain: 피식대학 〈05학번이즈히어〉에서 개그우먼 박세미가 연기한 신도시 젊은 엄마 류인나의 별명이다. 빠른 말투에 ‘항시’, ‘눈물 콧물 기절이야’ 같은 표현을 쓰는 캐릭터로 사랑받았다. 감동이나
+  놀라움을 넘치는 리액션으로 전할 때 쓴다.
+meaning_en: A high-energy, warmhearted young suburban mom persona created by Park Se-mi, famous for rapid chatter
+  and dramatic reactions.
+emotion:
+- 호들갑
+- 다정
+- 웃김
+- 공감
+use_when:
+- 친구에게 고마운 선물을 받고 과하게 감동한 척 반응할 때
+- 모임에서 쉴 새 없이 수다와 오지랖을 발휘하는 친구를 부를 때
+- 동네 카페나 단톡방에서 육아·공동구매 정보를 열정적으로 나눌 때
+- 놀란 일이나 억울한 일을 빠른 말투로 호들갑스럽게 전할 때
+use_when_en:
+- When reacting with theatrical gratitude to a friend's gift
+- When affectionately teasing the chattiest, most helpful friend in the group
+- When enthusiastically sharing group-buy deals or neighborhood tips
+- When telling a dramatic story at rapid-fire speed
+avoid:
+- 육아 중인 부모나 특정 지역 주민을 얕보는 조롱
+- 원본 영상이나 목소리 캡처를 허락 없이 공동구매 광고에 쓰는 것
+avoid_en:
+- Looking down on parents or residents of a specific suburb
+- Using Park Se-mi's clip or voice in product ads without consent
+swap:
+  keep:
+  - 빠른 호흡과 ‘항시’, ‘기절이야’ 같은 과장된 리액션
+  change:
+  - 칭찬하거나 호들갑 떠는 일상 대상
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 속도를 살짝 살려 말하듯 자막을 빠르게 띄우고, 끝에는 다정한 반전 멘트를 붙여도 잘 어울린다.
+  example:
+    situation: 친구가 시험 범위를 싹 정리해서 보내 줬을 때
+    text: 어머 눈물 콧물 기절이야, 나 항시 고마운 거 알지?
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 실존 인물이 연기한 캐릭터라 영상·사진을 광고나 홍보에 그대로 쓰려면 동의가 필요해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박세미
+  - 서준맘
+  - 류인나
+  works:
+  - 피식대학
+  - 05학번이즈히어
+  - 안녕하세미
+  situations:
+  - 감동
+  - 수다
+  - 호들갑
+  - 공동구매
+  see:
+  - 화려한 네일
+  - 진주 폰 스트랩
+  - 롱 원피스
+  topic:
+  - 유튜버·스트리머
+  - 코미디
+  - 육아
+  - 가족
+  - 말투·대사
+  from:
+  - 피식대학
+  find:
+  - 눈물 콧물 기절이야 엄마
+  - 박세미 신도시 맘 부캐
+  - 항시 쓰는 유튜버
+  - 공구 블로거 콩트
+  - 배서준 엄마
+variants:
+- text: 진짜 엄마도 서준맘에게 '항시' 배운다
+  note: 우먼센스 인터뷰 기사에서 서준맘 말투를 제목에 끌어 쓴 표현
+  src: https://www.womansense.co.kr/news/articleView.html?idxno=54181
+  text_en: Even real moms 'always' learn from Seojun's Mom
+  note_en: Subheading from Woman Sense magazine playing on her signature word 'hangsi' (always)

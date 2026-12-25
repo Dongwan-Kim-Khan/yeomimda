@@ -1,0 +1,106 @@
+id: jakgo-sojunghae
+name:
+  ko: 작고 소중해
+  en: Small and precious
+aliases:
+- 작고 소중한 내 월급
+- 작고소중하쥬
+kind: line
+origin:
+  region: kr
+  source: 온라인 커뮤니티·언론 기사에서 굳어진 일상 유행어
+  year: null
+  who: 온라인 커뮤니티 이용자들
+  line: 작고 소중해
+  look: 작은 물건·월급·반려동물 사진 옆에 붙는 짧은 문구
+  verified: web
+  src: https://blog.hansol.com/727
+  src2: https://www.instiz.net/name_enter/67425194
+fetch:
+  query:
+  - 작고 소중해
+  - 작고 소중한 내 월급
+  urls: []
+  local: null
+meaning: 크기나 액수는 작지만 아끼는 대상에 붙이는 애정·자조 표현
+explain: 온라인에서 두루 굳어진 말로, 귀엽고 조그만 것이나 얼마 안 되는 돈을 애틋하게 감싸 부른다. '작고 소중한 내 월급'처럼 적은 액수를 웃프게 말할 때도 많다. 작아서 귀엽거나 아쉽지만
+  지키고 싶은 것을 말할 때 쓴다.
+meaning_en: An affectionate or self-deprecating phrase for something tiny yet dear, famously used for both cute
+  pets and meager paychecks.
+emotion:
+- 귀여움
+- 자조
+- 애정
+use_when:
+- 카드값 빠져나가고 통장에 몇만 원만 남은 걸 확인할 때
+- 알바비 첫 입금 알림을 받고 뿌듯하면서도 아득할 때
+- 손바닥만 한 아기 강아지나 고양이 발바닥을 볼 때
+- 적금 만기 이자가 커피 몇 잔 값으로 찍혔을 때
+use_when_en:
+- When only a few tens of thousands of won are left after your card bill hits
+- When your first part-time paycheck lands and feels proud yet tiny
+- When looking at a tiny puppy or kitten's paws
+- When your savings interest turns out to be worth just a few coffees
+avoid:
+- 타인의 외모·신체를 낮춰 부르는 맥락
+- 임금 체불이나 진짜 생계 곤란 사연
+avoid_en:
+- Mocking someone's height or physical appearance
+- Serious stories about unpaid wages or severe financial hardship
+swap:
+  keep:
+  - '''작고 소중한 ○○''의 대비감 있는 어감'
+  change:
+  - 뒤에 붙는 대상(월급, 반려동물, 통장 잔고 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 잔고나 작은 물건 확대 컷과 함께 담백한 손글씨 자막으로 띄운다.
+  example:
+    situation: 세금 떼고 들어온 알바비 명세서를 캡처해서 올릴 때
+    text: 작고 소중한 내 월급...
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 흔히 쓰는 말이라 저작권 걱정은 거의 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 월급날
+  - 자조
+  - 귀여움
+  - 소비
+  see:
+  - 통장 캡처
+  - 반려동물 사진
+  - 자막
+  topic:
+  - 말투·대사
+  - 돈
+  from:
+  - 온라인 커뮤니티
+  find:
+  - 작고 소중한 내 월급
+  - 적은 월급 밈
+  - 작고 귀엽다
+  - 통장 잔고 드립
+variants:
+- text: 작고 소중한 내 월급
+  note: 머니투데이 경제 기사 제목(2025)
+  src: https://www.mt.co.kr/economy/2025/02/25/2025022509425184408
+  text_en: My small and precious paycheck
+  note_en: Money Today economy article headline (2025)

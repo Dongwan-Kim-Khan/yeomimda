@@ -1,0 +1,111 @@
+id: eusimdoe
+name:
+  ko: 으심되
+  en: Suspish (Eusimdoe)
+aliases:
+- 너 정말 으심되
+- 잇츠쿨띵 으심되
+- 의심되
+kind: image
+origin:
+  region: kr
+  source: 인스타그램 밈 계정 잇츠쿨띵(itiscoolthing) 동물 짤
+  year: null
+  who: 잇츠쿨띵
+  line: 으심되.
+  look: 동물 사진에 '으심되.'라고 틀린 맞춤법을 적어 넣은 짤
+  verified: web
+  src: https://namu.wiki/w/%EC%9E%87%EC%B8%A0%EC%BF%A8%EB%9D%B5
+  src2: https://somako.co.kr/%EA%B4%80%EC%84%B8%EC%B2%AD%EC%9D%B4-%EC%9C%A0%ED%8A%9C%EB%B8%8C%EB%A5%BC-%EC%99%9C%EC%9D%B4%EB%A6%AC-%EC%9E%98%ED%95%B4-b%EA%B8%89-%EB%B0%94%EC%9D%B4%EB%B8%8C%EB%A1%9C-a%EA%B8%89-%EB%B8%8C/
+fetch:
+  query:
+  - 잇츠쿨띵 으심되
+  - 너 정말 으심되
+  urls: []
+  local: null
+meaning: '''의심돼''를 일부러 틀리게 적어 귀엽게 의심하는 짤'
+explain: 인스타그램 밈 계정 잇츠쿨띵이 '허거덩;;;'에 이어 만든 동물 짤 문구로, '의심돼'를 일부러 '으심되.'라고 틀리게 적었다. 2025년 관세청 유튜브 '킁킁로그' 썸네일에도 '너 정말
+  으심되.'가 쓰였다. 수상한 낌새를 귀엽게 따질 때 쓴다.
+meaning_en: A cute intentional misspelling of '의심돼' (I'm suspicious), popularized by the Korean Instagram meme account
+  itiscoolthing.
+emotion:
+- 의심
+- 귀여움
+- 장난
+use_when:
+- 친구가 갑자기 아무 이유 없이 착하게 굴 때
+- 다이어트 중이라던 룸메이트가 밤에 배달 앱을 켤 때
+- 고양이나 강아지가 부엌 쪽을 뚫어져라 쳐다볼 때
+- 누가 내 과자 봉지를 몰래 열었다고 확신할 때
+use_when_en:
+- When a friend is suddenly being way too nice for no reason
+- When your dieting roommate opens a delivery app at midnight
+- When your cat or dog stares intensely at the kitchen counter
+- When you are sure someone secretly opened your snack bag
+avoid:
+- 실제 범죄 의혹이나 심각한 분쟁 게시물
+- 원작자의 짤 이미지를 허락 없이 상품·유료 광고에 넣기
+avoid_en:
+- Posts about real crimes or serious disputes
+- Using the creator's meme image in paid ads or merch without permission
+swap:
+  keep:
+  - '''으심되.'' 틀린 맞춤법과 마침표'
+  change:
+  - 의심하는 동물·인물 사진
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 동물이나 인물 얼굴을 살짝 줌인하고 작은 말풍선에 '으심되.' 한 마디만 1.5초 띄운다.
+  example:
+    situation: 동생이 내 지갑 옆에서 갑자기 방 청소를 할 때
+    text: 으심되.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 밈 계정이 만든 짤이라 상업적으로 쓰려면 먼저 허락을 받아야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 잇츠쿨띵
+  works:
+  - 관세청 킁킁로그
+  situations:
+  - 의심
+  - 눈치
+  - 동물 짤
+  - 귀여운 반응
+  see:
+  - 햄스터
+  - 강아지
+  - 저화질
+  - 말풍선
+  topic:
+  - 표정 짤
+  - 동물
+  - 말투·대사
+  from:
+  - 인스타그램
+  - 잇츠쿨띵
+  find:
+  - 의심돼 오타 짤
+  - 햄스터 으심되
+  - 관세청 킁킁로그 썸네일
+  - 허거덩 시리즈
+  - 귀여운 의심 짤
+variants:
+- text: 너 정말 으심되.
+  note: 관세청 유튜브 킁킁로그 시리즈 썸네일 문구(소마코 2025-08-19 기사 인용)
+  src: https://somako.co.kr/%EA%B4%80%EC%84%B8%EC%B2%AD%EC%9D%B4-%EC%9C%A0%ED%8A%9C%EB%B8%8C%EB%A5%BC-%EC%99%9C%EC%9D%B4%EB%A6%AC-%EC%9E%98%ED%95%B4-b%EA%B8%89-%EB%B0%94%EC%9D%B4%EB%B8%8C%EB%A1%9C-a%EA%B8%89-%EB%B8%8C/
+  text_en: I'm really suspish of you.
+  note_en: Thumbnail caption from Korea Customs Service's Sniff Log series (cited in Somako, 2025-08-19)

@@ -1,0 +1,133 @@
+id: kasane-teto-song
+name:
+  ko: 카사네 테토 킹받다 송
+  en: null
+aliases:
+- 난 오늘 네가 킹받으면 좋겠어
+- 킹받으면 좋겠어
+- 테토 킹받송
+- 킹받다 송
+- 카사네 테토 밈송
+kind: sound
+origin:
+  region: kr
+  source: 행복한피자빵의 '난 오늘 네가 킹받으면 좋겠어'(2025년 11월 유튜브 공개)
+  note: 2026 시즌 롯데 자이언츠가 상대 타자를 잡았을 때 트는 노래로도 골랐다.
+  year: 2025
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/31
+fetch:
+  query:
+  - 카사네 테토 킹받다 송
+  urls:
+  - url: https://www.youtube.com/watch?v=I6tOocUGNmQ
+    start: '0:00.0'
+    end: '0:13.9'
+    note: 행복한피자빵 HappyPizzaBread(공식) — 원곡. 작곡가 채널의 '난 오늘 네가 킹받으면 좋겠어'. 첫 바퀴 0:00~0:13.9가 클립이고, 한 줄만 쓰려면 0:00~0:03.7.
+  - url: https://www.youtube.com/watch?v=yqoZhCX7By4
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=tOOrhQAZgpo
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 네가 약 올랐으면 좋겠다고 놀리는 밝은 노래
+explain: 작곡가 행복한피자빵이 가상 가수 카사네 테토의 목소리를 빌려 만든 '난 오늘 네가 킹받으면 좋겠어'라는 곡이다. 2025년 11월에 나와 약 올리는 노랫말과 신나는 가락으로 릴스에 퍼졌고,
+  누군가를 놀리는 장면을 올릴 때 쓴다.
+meaning_en: A song made with virtual singer Kasane Teto, catchy for repeating 'kingbatda' (so annoying); a Reels
+  trend from late 2025.
+emotion:
+- 킹받음
+- 중독
+use_when:
+- 룸메이트의 마지막 남은 과자를 먹고 눈을 마주칠 때
+- 약속에 늦은 친구가 웃으며 손을 흔들 때
+- 게임에서 이기고 진 친구 앞에서 춤출 때
+- 동생 방 물건 위치를 몰래 바꿔 놨을 때
+use_when_en:
+- When you eat your roommate's last snack and lock eyes
+- When your late friend strolls up smiling and waving
+- When you dance in front of the friend you just beat
+- When you secretly rearrange your sibling's room
+avoid:
+- 가사를 자막으로 옮기기
+- 실제 누군가를 킹받게 하려는 괴롭힘 용도
+- 곡 전체를 길게 틀기
+avoid_en:
+- Copying the lyrics into captions
+- Using it to bully someone by really annoying them
+- Playing the whole song for long
+swap:
+  keep: []
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 장난을 친 직후 컷부터 노래를 넣고, 당한 사람의 표정을 화면 가득 당겨 잡는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-11
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 카사네 테토(Synthesizer V 가상 가수)
+  - 행복한피자빵(작곡)
+  - 조교자
+  - 빙쑤
+  - 롯데 자이언츠
+  works:
+  - 난 오늘 네가 킹받으면 좋겠어(2025-11-21 공개)
+  situations:
+  - 약 올리기
+  - 놀리기
+  - 킹받음
+  - 야구 응원
+  - 보컬로이드
+  - 도발
+  - 친구
+  see:
+  - 가상 가수
+  - 애니 캐릭터
+  topic:
+  - 노래
+  - 효과음
+  - 일본 밈
+  from:
+  - 카사네 테토
+  - 보컬로이드
+  find:
+  - 킹받다 노래
+  - 화나게 만드는 노래
+  - 중독성 노래
+  - 가상 가수 노래
+  - 릴스 유행 노래
+  - 네가 킹받으면 좋겠어
+  - 분노 유도 멜로디
+variants:
+- text: 난 네가 오늘 킹 받으면 좋겠어~ 자!
+  note: 디시 글 본문, 덕담이라며 놀리기
+  text_en: I hope you get totally annoyed today~ there!
+  note_en: 'DCInside post: teasing disguised as a blessing'
+  src: https://gall.dcinside.com/board/view/?id=yjrs&no=4588184
+  best: true
+- text: 야가미 라이토 - 난 오늘 니가 킹받으면 좋겠어
+  note: 유튜브 영상 제목, 만화 캐릭터 버전
+  text_en: Light Yagami - I want you to get annoyed today
+  note_en: 'YouTube title: an anime character version'
+  src: https://www.youtube.com/watch?v=NvtAl4pOGXo

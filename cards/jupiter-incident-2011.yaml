@@ -1,0 +1,168 @@
+id: jupiter-incident-2011
+name:
+  ko: 2011년 목성 사건
+  en: 2011 Jupiter Incident
+aliases:
+- Kies 열쇠 외계인
+- 열쇠 이모지
+- 2011 Jupiter Incident
+- 오디세이 9호 사건
+- Odyssey IX
+- Kies
+- Keis
+kind: format
+origin:
+  region: global
+  source: '2026-11 말부터 유행한 가상 사건: CaseOh 등이 NASA 목성 탐사에서 열쇠 모양 외계생명체 Kies에게 습격당함'
+  note: '등장 인물: CaseOh, IShowSpeed, KreekCraft, Joe Bartolozzi, o algo.'
+  year: 2026
+  who: 스트리머 합성 목소리
+  line: null
+  look: 우주선 블랙박스 녹음·구조 요청 기록 형식의 파운드 푸티지·아날로그 호러. 댓글은 실제 사건처럼 반응하는 것이 국룰
+  verified: checked
+  src: https://namu.wiki/w/2011%EB%85%84%20%EB%AA%A9%EC%84%B1%20%EC%82%AC%EA%B1%B4
+fetch:
+  query:
+  - 2011 Jupiter Incident Kies
+  - 2011년 목성 사건 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=opHe7ElRcI8
+    start: '1:26.0'
+    end: '2:07.0'
+    note: '''The Jupiter 2011 Incident''(3:12, 2026-11-24). ''Shenanigans News'' 뉴스 앵커로 시작해 우주선 내부 ''retrieved footage''가
+      이어지는 구성. 최초 영상인지는 확인하지 못함.'
+  - url: https://www.youtube.com/watch?v=-UbdqzC3cEQ
+    start: null
+    end: null
+    note: 나무위키 문서에 박힌 영상, 원본인지 미확인
+  local: null
+meaning: 목성 탐사 참사를 진짜처럼 꾸민 브레인롯 밈
+explain: 2026년 11월 말부터 퍼진 지어낸 사건이다. CaseOh, IShowSpeed 같은 스트리머들이 2011년 목성 탐사 중 열쇠 모양 외계 생명체 Kies에게 당했다는 내용이다. 말도
+  안 되는 일을 실제 사고 기록처럼 엄숙하게 전할 때 쓴다.
+meaning_en: A brainrot meme that tells an invented 2011 Jupiter mission disaster involving streamers as if it were
+  real.
+emotion:
+- 엉뚱함
+- 호러 패러디
+use_when:
+- 단톡방에서 냉장고 푸딩 실종 사건을 다큐처럼 보고할 때
+- 엠티 다음 날 사라진 라면의 행방을 생존자 증언으로 전할 때
+- 게임에서 팀 전원이 한 번에 전멸한 순간을 추모할 때
+- 동아리 회식 영수증 분실을 기밀 문서처럼 꾸밀 때
+use_when_en:
+- When you report the missing fridge pudding like a documentary
+- When you give survivor testimony about ramen lost after a trip
+- When your whole team wipes at once and you hold a memorial
+- When you turn a lost club receipt into a classified file
+avoid:
+- 실존 스트리머(CaseOh·IShowSpeed 등)의 이름을 실제 사건처럼 사실 전달하기
+- 한국에서 인지도가 낮은 영미권 밈을 설명 없이 쓰기
+- 실제 우주 사고·사망 소식과 혼동되게 쓰기
+avoid_en:
+- Reporting it as fact using real streamers' names (CaseOh, IShowSpeed)
+- Using this Western meme, little known in Korea, with no explanation
+- Using it so it gets confused with real space accidents or deaths
+swap:
+  keep:
+  - 실제 사건처럼 서술하는 톤
+  change:
+  - 연루 인물·시나리오
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 전체 화면 4초. 실제 사건처럼 진지하게 서술하는 가짜 다큐 톤으로 자막을 박에 맞춰 올린다. 소리 없음. 허구임이 드러나게 한다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: mid
+  note: 실존 스트리머의 목소리를 편집한 밈이에요. 영미권 밈이라 한국에서는 팬이 아니면 잘 몰라요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - CaseOh
+  - IShowSpeed
+  - KreekCraft
+  - Joe Bartolozzi
+  - o algo
+  works:
+  - 오디세이 9호(Odyssey IX)
+  - NASA 목성 탐사선 주노(모티브)
+  - 프레디의 피자가게 4(대사 원본)
+  - Shift At Midnight
+  - Water Park Sim
+  situations:
+  - 외계인
+  - 우주
+  - 파운드 푸티지
+  - 아날로그 호러
+  - 브레인롯
+  - 스트리머
+  - 추모 댓글
+  - 생존
+  - 실제 사건인 척
+  see:
+  - 열쇠
+  - 우주선
+  - 외계인
+  - 목성
+  topic:
+  - 공포
+  - 인터넷 문화
+  - 영어권 밈
+  from:
+  - CaseOh
+  - IShowSpeed
+  find:
+  - 열쇠 외계인
+  - 목성 탐사 사건
+  - 우주선 블랙박스
+  - 가상 사건 밈
+  - 열쇠 모양 외계생명체
+  - 우주 공포 영상
+  - 브레인롯 밈
+variants:
+- text: 2011년 목성 사건을 아는 사람들:😭😭
+  note: 유튜브 쇼츠 제목. 가상 사건을 진짜인 척 슬퍼하는 형식
+  src: https://www.youtube.com/shorts/wa0L_dCQCEw
+  best: true
+  text_en: People who know about the 2011 Jupiter incident:😭😭
+  note_en: Shorts title; pretending to mourn a made-up incident
+- text: What If CaseOh and Joe Planned the 2011 Jupiter Incident?
+  note: 스트리머 케이스오를 사건 주모자로 만든 쇼츠 제목
+  src: https://www.youtube.com/watch?v=Ulj-pBooRes
+  note_en: 'Shorts title: streamer CaseOh as the mastermind'
+- text: 2002 금성 사건
+  note: 같은 세계관 파생. 탑승자 Jacksepticeye·마키플라이어·PewDiePie·TheDiamondMinecart, 역시 Kies의 공격을 받음
+  src: https://namu.wiki/w/2011%EB%85%84%20%EB%AA%A9%EC%84%B1%20%EC%82%AC%EA%B1%B4
+  use: false
+- text: IShowSpeed가 미래에 국가원수가 되어 제3차 세계대전을 일으킨다는 영상
+  note: 비슷한 형식의 파생 밈
+  src: https://namu.wiki/w/2011%EB%85%84%20%EB%AA%A9%EC%84%B1%20%EC%82%AC%EA%B1%B4
+  use: false
+- text: 유로파·달 탐사 목적이었다가 궤도를 이탈해 목성에 도달했다는 설정
+  note: 창작자마다 시나리오가 다름
+  src: https://namu.wiki/w/2011%EB%85%84%20%EB%AA%A9%EC%84%B1%20%EC%82%AC%EA%B1%B4
+  use: false
+- text: Why Speed betrayed Mateo 💔 (2011 Jupiter Incident)
+  note: 스트리머들을 우주 사건 등장인물로 엮은 쇼츠 제목
+  src: https://www.youtube.com/watch?v=PbuQjzjeTKU
+  note_en: 'Shorts title: streamers cast in a space incident'
+- text: '목성 참사에서 죽은 스트리머들 추모 #목성사건'
+  note: 유튜브 쇼츠 제목. 설정 속 희생자를 추모하는 척하는 영상
+  src: https://www.youtube.com/shorts/Gh39FURq3p8
+  text_en: 'In memory of the streamers who died in the Jupiter disaster #JupiterIncident'
+  note_en: 'YouTube Shorts title: pretending to mourn fictional victims'
+- text: 2011흑ㅠㅠ 년 목ㅠ성사건으 ㄹ 아시니요ㅠㅠ?
+  note: 유튜브 쇼츠 제목. 우는 척 오타를 섞어 쓴 제목
+  src: https://www.youtube.com/shorts/aua3AshXDqU
+  text_en: Do you (sob) know about the 2011 (sob) Jupiter incident?
+  note_en: YouTube Shorts title written with fake-crying typos

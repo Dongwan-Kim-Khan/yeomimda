@@ -1,0 +1,123 @@
+id: sogogi-samukgetji
+name:
+  ko: 소고기 사묵겠지
+  en: I'd Probably Buy Beef
+aliases:
+- 돈 많이 벌면 뭐하겠노
+- 어르신 소고기 사묵겠지
+kind: scene
+origin:
+  region: kr
+  source: 개그콘서트 (KBS2) 〈어르신〉
+  year: 2012
+  who: 왕어르신(김대희 분)
+  line: 돈 많이 벌면 뭐하겠노, 기분 좋다고 소고기 사묵겠지
+  look: 백발 가발에 한복 차림의 김대희가 지팡이를 짚고 카메라를 빤히 보며 같은 말을 되풀이하는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EC%96%B4%EB%A5%B4%EC%8B%A0(%EA%B0%9C%EA%B7%B8%EC%BD%98%EC%84%9C%ED%8A%B8)
+  src2: https://www.donga.com/news/article/all/20121204/51283114/1
+fetch:
+  query:
+  - 개그콘서트 어르신 소고기 사묵겠지
+  - 김대희 소고기 사묵겠지
+  urls:
+  - url: https://www.youtube.com/watch?v=xi0IZJDRT3M
+    start: '7:20.9'
+    end: '7:31.7'
+    note: 'KBS COMEDY: 크큭티비(공식) — 〈어르신〉 662~664회 모음에서 ''돈 많이 벌면 뭐 할 긴데''에 ''소고기 사묵겠지''라고 답하는 대목'
+  local: null
+meaning: 어떤 질문이나 목표든 결국 먹는 낙으로 돌리는 순환 화법
+explain: KBS2 〈개그콘서트〉 코너 〈어르신〉에서 왕어르신 역 김대희가 끝없이 되풀이하던 사투리 대사다. 소고기를 사 먹어 힘내서 일하고 돈 벌어 또 소고기를 사 먹는다는 궤변이 반복된다. 월급·성과
+  보상을 결국 맛있는 음식 이야기로 돌릴 때 쓴다.
+meaning_en: A looping dialect punchline from the 2012 Gag Concert sketch 'Elders', reducing every life goal to eating
+  good beef.
+emotion:
+- 능청
+- 황당
+- 해탈
+- 웃김
+use_when:
+- 첫 월급을 타서 어디에 쓸지 고민하다가 결국 고깃집부터 예약할 때
+- 다이어트와 식비 절약을 다짐해 놓고 야근 뒤 회식을 반길 때
+- 시험 끝나고 뭐 할지 묻는 동기에게 먹는 계획만 줄줄 말할 때
+- 주말 알바 대타를 뛰고 그 돈으로 곧장 배달 음식을 시킬 때
+use_when_en:
+- When agonizing over how to spend your first paycheck and just booking K-BBQ
+- When swearing to diet and save money, then jumping at an overtime dinner
+- When telling classmates your only post-exam plan is eating something good
+- When covering a weekend shift only to immediately spend the pay on delivery
+avoid:
+- 진지한 재무 상담·저축 교육 콘텐츠
+- 특정 지역 사투리를 비하하는 맥락
+avoid_en:
+- Serious personal finance or budgeting advice
+- Contexts mocking regional dialects
+swap:
+  keep:
+  - '''~하면 뭐하겠노'' 물음과 답 반복'
+  - 결국 소고기로 돌아오는 순환 구조
+  change:
+  - 앞의 목표나 보상
+  - 소고기 자리의 최애 음식
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 원문 한 바퀴를 살리거나 반복 부분을 3초로 잘라 클로즈업과 함께 쓴다.
+  example:
+    situation: 야근 수당 들어오면 뭐 할 거냐는 질문에
+    text: 돈 많이 벌면 뭐하겠노, 기분 좋다고 소고기 사묵겠지
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2012-09
+risk:
+  level: high
+  note: 방송 개그 코너 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김대희
+  works:
+  - 개그콘서트
+  situations:
+  - 월급
+  - 보상
+  - 먹방
+  - 궤변
+  - 반복
+  see:
+  - 백발 가발
+  - 한복
+  - 지팡이
+  - 노인 분장
+  topic:
+  - 코미디
+  - 예능
+  - 말투·대사
+  from:
+  - 개그콘서트
+  find:
+  - 김대희 할아버지 유행어
+  - 돈 많이 벌면 뭐하겠노
+  - 소고기 무한반복 개그
+  - 어르신 코너 대사
+  - 월급 타면 고기 먹는 짤
+variants:
+- text: CF 찍으면 뭐하겠노~ 소고기 사묵겠지~
+  note: 동아일보 김대희 인터뷰 기사 제목
+  src: https://www.donga.com/news/article/all/20121204/51283114/1
+  text_en: What's the point of filming a commercial? I'd just buy beef
+  note_en: Dong-a Ilbo interview headline featuring Kim Dae-hee
+- text: 폐지되면 뭐하겠노 아쉽다고 소고기 사묵겠지
+  note: 메디컬투데이 〈어르신〉 종영 기사 제목
+  src: https://www.mdtoday.co.kr/news/articleView.html?idxno=195022
+  text_en: So the sketch ended—I'll just buy beef to cope
+  note_en: MDToday headline reporting the end of the 'Elders' sketch

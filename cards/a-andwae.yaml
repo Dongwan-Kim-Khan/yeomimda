@@ -1,0 +1,148 @@
+id: a-andwae
+name:
+  ko: 아 안돼
+  en: Ah, no! (IRIS)
+aliases:
+- 이병헌 아 안돼
+- 이병헌 발연기
+- 아이리스 이병헌 절규
+- 아 안돼 밈
+kind: scene
+origin:
+  region: kr
+  source: 아이리스 (KBS 드라마) 13화
+  year: null
+  who: 김현준(이병헌 분)
+  line: 아 안돼
+  look: 차 안에서 영상으로 유정훈 박사의 죽음을 보고 내뱉는 외마디 절규. 진지한 장면이라 오히려 발연기로 회자
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%84%20%EC%95%88%EB%8F%BC
+  src2: null
+fetch:
+  query:
+  - 아이리스 이병헌 아 안돼
+  - 아이리스 절규 장면
+  urls:
+  - url: https://www.youtube.com/watch?v=fJ0udLRNVdI
+    start: '14:53.2'
+    end: '14:55.0'
+    note: KBS Drama Classic(공식) — 아이리스 13회 클립 끝부분. 차 안에서 폰 영상(병실)을 본 이병헌이 얼굴을 찡그리며 '안돼'를 외치는 장면.
+  - url: https://www.youtube.com/watch?v=rR6RNIadaDs
+    start: null
+    end: null
+    note: 금성사 — 21초 원본 클립 제목 '이병헌 안돼 진짜원본'. 비공식 업로드(대안 IBPjIoSFLCw 79초 고화질 개선판, nx9UqqVDdSg 11초).
+  local: null
+meaning: 작은 불행에도 비극처럼 과하게 절규하는 장면
+explain: 드라마 〈아이리스〉 13화에서 이병헌이 연기한 김현준이 차 안에서 동영상으로 살해 장면을 보며 지른 외마디다. 심각한 대목인데 연기가 어색하게 들려 웃음거리가 됐다. 사소한 일이 터졌는데
+  세상이 끝난 것처럼 굴 때 쓴다.
+meaning_en: An over-the-top cry of despair from a serious drama scene, used when overreacting to a small misfortune.
+emotion:
+- 절규
+- 과장
+- 웃김
+use_when:
+- 아껴 두던 마지막 치킨 한 조각을 바닥에 떨어뜨렸을 때
+- 과제 제출 1분 전에 와이파이가 끊겼을 때
+- 산 주식이 자고 일어나니 뚝 떨어져 있을 때
+- 저장 안 한 게임이 보스를 깨자마자 튕겼을 때
+use_when_en:
+- When the last piece of chicken you were saving hits the floor
+- When the Wi-Fi cuts out a minute before an assignment is due
+- When you wake up and the stock you bought has tanked
+- When the game crashes right after you beat a boss without saving
+avoid:
+- 진짜 사망·사고 추모 장면에 얹기(원래도 진지한 장면이 웃겨서 밈이 된 것)
+- 절규를 줄이거나 담담하게 쓰기(과장된 외마디가 핵심)
+- 드라마 원본 장면을 공모전·광고 영상에 그대로 쓰기(저작권)
+avoid_en:
+- Real death or accident memorials (the meme is a serious scene turned funny)
+- Shortening the scream or playing it calm (the over-the-top cry is the point)
+- Videos for contests or ads (it's a TV drama clip)
+swap:
+  keep:
+  - 외마디 절규 톤
+  change:
+  - 절규하는 이유
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초, 원음. 절규 외마디가 박에 닿게 시작점을 잡고, 앞에 사소한 불행(배터리 0%)을 1초 먼저 보여 준다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김현준(이병헌)
+  - 유정훈 박사(김갑수)
+  - 백산(김영철)
+  - 싸이
+  works:
+  - 아이리스
+  - 싸이 I LUV IT 뮤직비디오
+  - 오징어 게임 2
+  - 브롤스타즈
+  - 선천적 얼간이들
+  - 닥터 X
+  situations:
+  - 절규
+  - 과장
+  - 비극
+  - 작은 불행
+  - 실수
+  - 발연기
+  - 패러디
+  - 좌절
+  see:
+  - 차 안
+  - 우는 얼굴
+  - 절규
+  - 남자
+  topic:
+  - 드라마
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 아이리스
+  find:
+  - 차에서 절규하는 남자
+  - 과장된 절규
+  - 발연기 짤
+  - 안 돼 하고 소리침
+  - 슬퍼서 소리 지르는 장면
+  - 오버하는 연기
+variants:
+- text: 주식 하락 아 안돼!
+  note: 유튜브 영상 제목, 주가 하락 장면에 이병헌 아 안돼 장면을 붙임
+  src: https://www.youtube.com/watch?v=8_I88EIm0w0
+  best: true
+  text_en: Stocks falling, 아 안돼 (oh no)!
+  note_en: YouTube title; Lee Byung-hun's scream on a stock drop
+- text: 난 케이크 따윈 믿지 않아
+  note: 선천적 얼간이들에서 케이크를 망가뜨릴 때 이 대사 후 나온 패러디
+  src: https://namu.wiki/w/%EC%95%84%20%EC%95%88%EB%8F%BC
+  use: false
+- text: 넌 나에게 모욕감을 줬어
+  note: 김영철(백산 역)이 나온 광고 3편 대사
+  src: https://namu.wiki/w/%EC%95%84%20%EC%95%88%EB%8F%BC
+  use: false
+- text: 아 안돼 (싸이 I LUV IT MV 패러디)
+  note: 싸이가 공식 채널에 재업로드해 널리 알려진 패러디
+  src: https://namu.wiki/w/%EC%95%84%20%EC%95%88%EB%8F%BC
+  use: false
+- text: 로켓 날라올 때 이병헌 아 안돼 육성으로 나왔다
+  note: 디시 마이너갤 글 제목, 게임에서 로켓이 날아올 때 절로 나온 비명
+  src: https://gall.dcinside.com/mgallery/board/view/?id=crl&no=58439
+  text_en: When the rocket flew in, I yelled Lee Byung-hun's 아 안돼 (oh no!) out loud
+  note_en: DC minor gallery post title; a scream during a game

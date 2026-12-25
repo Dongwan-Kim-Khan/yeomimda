@@ -1,0 +1,115 @@
+id: nakdo-rock
+name:
+  ko: 나락도 락이다
+  en: Even the abyss is rock (Nakdo rock)
+aliases:
+- 나락도 락
+- 나락도 락(樂)이다
+- 나락도 rock이다
+kind: line
+origin:
+  region: kr
+  source: 온라인 말장난(2022쯤부터), 2022 인천 펜타포트 락 페스티벌 깃발·굿즈로 화제
+  year: 2022
+  who: 커뮤니티·굿즈 문구
+  line: 나락도 락이다
+  look: 티셔츠·스티커·깃발에 적힌 문구. 캐릭터 '최고심' 이미지에도 쓰였다고 밈뉴스가 적음.
+  verified: web
+  src: https://www.memenews.kr/memes/53
+  src2: https://www.nongaek.com/news/articleView.html?idxno=87049
+fetch:
+  query:
+  - 나락도 락이다 뜻
+  - 나락도 락이다 굿즈
+  urls: []
+  local: null
+meaning: 망한 상황마저 즐기겠다는 초긍정 말장난
+explain: '''나락''의 ''락''을 록 음악이나 즐길 락(樂)으로 바꿔 읽은 말이다. 2022년 펜타포트 록 페스티벌(인천)에서 이 말을 적은 깃발이 눈길을 끌었다. 일이 틀어졌을 때 웃으며
+  스스로를 달랠 때 쓴다.'
+meaning_en: '''Even rock bottom is rock'' — enjoying the disaster anyway.'
+emotion:
+- 해탈
+- 자조
+- 유쾌함
+use_when:
+- 장학금에서 떨어지고 친구와 떡볶이를 시킬 때
+- 우산 없이 소나기를 만나 그냥 걸어갈 때
+- 막차를 놓쳐 새벽까지 걷게 됐을 때
+- 요리를 태워 놓고 불맛이라고 우길 때
+use_when_en:
+- When you miss the scholarship and order comfort food
+- When a downpour hits and you just keep walking
+- When you miss the last train and walk till dawn
+- When you burn dinner and call it smoky flavor
+avoid:
+- 실제 피해자·사건을 가볍게 만드는 맥락
+- '''나락 보내기'' 식 캔슬 문화 조롱'
+avoid_en:
+- Contexts that make light of real victims or incidents
+- Mocking in a 'cancel them' style
+swap:
+  keep:
+  - 나락/락 말장난
+  change:
+  - 망한 상황(앞에 붙는 사건)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 망한 장면에서 잠깐 멈췄다가 기타 소리와 함께 글자를 크게 터뜨린다.
+  example:
+    situation: 기말 D-1에 필기가 없다는 걸 알았을 때
+    text: 나락도 락이다
+    situation_en: Finals D-1, realizing I have no notes
+    text_en: 나락도 락이다 (even rock bottom rocks)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 굿즈 이미지와 캐릭터는 쓰지 마세요. '나락'을 가볍게 쓰는 문화가 불편하다는 지적도 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 피식대학(나락 퀴즈쇼)
+  situations:
+  - 좌절
+  - 시험
+  - 망함
+  - 해탈
+  - 긍정
+  - 록 페스티벌
+  see:
+  - 티셔츠
+  - 깃발
+  topic:
+  - 줄임말·신조어
+  - 노래
+  from:
+  - 펜타포트
+  - 피식대학
+  find:
+  - 망해도 즐겁게
+  - 나락 긍정
+  - 록페 굿즈
+  - 말장난 문구
+  - 해탈한 태도
+  - 록 페스티벌
+  - 망한 날 위로
+  - 초긍정
+variants:
+- text: 나락 퀴즈쇼
+  note: '농민신문: 피식대학이 이 밈을 콘텐츠로 활용한 시리즈'
+  src: https://www.nongaek.com/news/articleView.html?idxno=87049
+  best: true
+  text_en: 나락 퀴즈쇼 (Rock-Bottom Quiz Show)
+  note_en: 'Nongmin Shinmun: Psick Univ''s series using this meme'

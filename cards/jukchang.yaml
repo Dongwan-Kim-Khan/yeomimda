@@ -1,0 +1,103 @@
+id: jukchang
+name:
+  ko: 죽창
+  en: Bamboo spear (equalizer meme)
+aliases:
+- 죽창 드립
+- 죽창맨
+- 너도 한방 나도 한방
+kind: line
+origin:
+  region: kr
+  source: 온라인 커뮤니티 만화 〈처참해지리라〉(일명 〈죽창맨〉)
+  year: 2014
+  who: null
+  line: 너도 한방, 나도 한방
+  look: (글·자막·게임 용어 밈)
+  verified: web
+  src: https://namu.wiki/w/%EC%A3%BD%EC%B0%BD%EB%93%9C%EB%A6%BD
+  src2: https://m.ruliweb.com/community/board/300143/read/68257996
+fetch:
+  query:
+  - 죽창 드립 유래
+  - 죽창맨 너도 한방 나도 한방
+  urls: []
+  local: null
+meaning: 남의 자랑에 '죽창 앞에서는 다 평등하다'고 비꼬는 말
+explain: 2014년 무렵 온라인 커뮤니티에서 퍼진 만화 〈처참해지리라〉(〈죽창맨〉)의 '한방이면 관통된다'는 대사에서 나온 말이다. 부자나 커플의 자랑을 보고 '죽창 앞에서는 다 평등하다'며 비꼬는
+  농담이고, 게임에서 체력은 낮고 한 방이 센 캐릭터를 가리키기도 한다. 남의 자랑에 배가 아플 때 쓴다.
+meaning_en: A Korean internet meme from a 2014 webcomic joking that everyone is equal before a single hit, used
+  ironically when reacting to rich brags, happy couples, or glass-cannon game builds.
+emotion:
+- 질투
+- 자조
+- 풍자
+- 웃김
+use_when:
+- 친구가 연애 자랑이나 명품 선물 사진을 단톡방에 올렸을 때
+- 게임에서 체력은 종이장인데 공격력만 극단적으로 센 캐릭터를 설명할 때
+- 누군가 시험을 발로 풀었는데도 만점 받았다며 은근히 자랑할 때
+- 가진 것 없는 사람들끼리 농담 삼아 울분을 토할 때
+use_when_en:
+- When a friend floods the group chat with happy couple photos or luxury gifts
+- When describing a glass-cannon game character with low HP and massive burst damage
+- When someone casually brags about acing an exam without studying
+- When joking dramatically about unfair luck among friends
+avoid:
+- 실제 폭력이나 위협으로 들릴 수 있는 발언·영상
+- 2012년 남아공 광산 파업 시위의 '죽창 핥는 사진'처럼 실제 유혈 사건 사진을 웃음거리로 쓰기
+avoid_en:
+- Using it in a way that reads as a real threat or call for violence
+- Joking with photos of real bloody incidents, like the 2012 South African mine strike photo
+swap:
+  keep:
+  - '''너도 한방, 나도 한방''의 과장된 평등 농담'
+  - 게임 극딜 한 방 메타 비유
+  change:
+  - 질투·풍자의 대상(연애 자랑·금수저·극딜 캐릭터)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 실제 시위 사진 대신 텍스트 자막이나 가벼운 게임 한 방 연출에만 쓰는 것이 안전하다.
+  example:
+    situation: 시험 끝난 친구가 애인이랑 해외여행 간다고 자랑할 때
+    text: 죽창... 죽창을 가져와라...
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 말투 자체는 저작권 부담이 없어요. 실제 시위·파업 사진에 죽창을 합성한 짤은 사건 맥락이 있으니 쓰기 전에 확인해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 처참해지리라
+  situations:
+  - 질투
+  - 염장질
+  - 빈부격차 풍자
+  - 게임 극딜
+  see:
+  - 커뮤니티 댓글
+  - 만화 컷
+  - 게임 화면
+  topic:
+  - 말투·대사
+  - 게임
+  from:
+  - 온라인 커뮤니티
+  find:
+  - 죽창 앞에서는 평등하다 밈
+  - 커플 염장질에 쓰는 댓글
+  - 게임 극딜 한 방 죽창 메타
+  - 죽창 낼름 뜻
+  - 죽창맨 원본

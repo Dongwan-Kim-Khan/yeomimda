@@ -1,0 +1,139 @@
+id: trollface
+name:
+  ko: 트롤페이스
+  en: Trollface
+aliases:
+- 트롤 얼굴
+- TrollFace
+- 트롤 페이스
+- Problem?
+kind: image
+origin:
+  region: global
+  source: Carlos Ramirez(Whynne)가 2008-09-19 DeviantArt에 올린 그림판 만화
+  year: 2008
+  who: Trollface (그린 사람 Carlos Ramirez)
+  line: null
+  look: 각진 얼굴에 상대를 비웃는 듯한 큰 미소(흑백 선화)
+  verified: web
+  src: https://namu.wiki/w/%ED%8A%B8%EB%A1%A4%ED%8E%98%EC%9D%B4%EC%8A%A4
+  korea_note: '나무위키: 한국에서 해외만큼 인기 없고 쇼츠로 유입된 저연령층 위주 → 쓰면 호불호'
+  src2: null
+fetch:
+  query:
+  - trollface
+  - 트롤페이스
+  urls:
+  - url: https://media.giphy.com/media/GDp7LycxkT3LG/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: White Teeth GIF'
+  - url: https://www.deviantart.com/whynne/art/Comic-Trolls-98357844
+    start: null
+    end: null
+    note: 이미지 밈이라 영상 시각 없음.
+  local: null
+template:
+  url: https://i.imgflip.com/1kzr.jpg
+  page: https://imgflip.com/memetemplate/73863/Trollface
+  file: cache/_templates/trollface.jpg
+  size:
+  - 400
+  - 365
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: imgflip 공식 트롤페이스 빈 틀. 반응·합성용 선화
+meaning: 남을 약 올리며 비웃는 흑백 얼굴 짤
+explain: 2008년 한 네컷 만화에 나온, 각진 얼굴로 크게 비웃는 그림이다. 처음부터 상대를 열받게 하는 낚시의 상징이었고 2020년대에는 기괴한 공포 버전도 생겼다. 장난으로 누군가를 속여
+  넘긴 뒤 약 올릴 때 쓴다.
+meaning_en: A black-and-white grinning face for trolling and teasing.
+emotion:
+- 약올림
+- 비웃음
+- 장난
+use_when:
+- 친구 휴대폰 언어를 몰래 아랍어로 바꿔 놓았을 때
+- 치약을 넣은 샌드 과자를 동생에게 건넸을 때
+- 당첨 문자처럼 꾸민 장난에 친구가 환호할 때
+- 과제 마감이 연장됐다고 속이고 표정을 지켜볼 때
+use_when_en:
+- When you secretly switch a friend's phone to another language
+- When you hand your sibling a toothpaste-filled cookie
+- When a friend cheers at your fake prize text
+- When you claim the deadline moved and watch their face
+avoid:
+- 실제 괴롭힘·사기를 장난으로 포장하기
+- 공포 변형(Trollge)을 설명 없이 섞기
+- 원작자 표시 없이 크게 쓰기
+avoid_en:
+- Dressing up real bullying or scams as a joke
+- Mixing in the horror version (Trollge) without explanation
+- Using it large without crediting the original artist
+swap:
+  keep:
+  - 흑백 선화 얼굴
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2초. 반전 낚시 컷 직후 '속았지?' 순간에 흑백 선화 얼굴을 박 첫머리에 올린다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Carols(제작자 닉네임, DeviantArt)
+  works: []
+  situations:
+  - 약 올리기
+  - 트롤링
+  - 비웃음
+  - 장난
+  - 브레인롯 숏폼
+  - 저질 퐁크 음악 풍자
+  see:
+  - 얼굴
+  - 미소
+  - 흑백
+  topic:
+  - 인터넷 문화
+  - 표정 짤
+  - 캐릭터
+  find:
+  - 비웃는 얼굴
+  - 약 올리는 얼굴
+  - 능글맞은 미소
+  - 각진 얼굴 웃음
+  - 놀리는 표정
+  - 트롤링 얼굴
+  - 흑백 웃는 얼굴
+  - 그림판 얼굴
+variants:
+- text: Problem? 긁?
+  note: 짤 아래 붙은 글귀(한국식으로 '긁혔냐'를 덧붙임)
+  src: https://namu.wiki/w/%ED%8A%B8%EB%A1%A4%ED%8E%98%EC%9D%B4%EC%8A%A4
+  best: true
+  text_en: Problem? Triggered?
+  note_en: caption under the Namuwiki Trollface image
+- text: Problem?
+  note: 대표 문구('무슨 문제라도?'로 직역)
+  src: https://namu.wiki/w/%ED%8A%B8%EB%A1%A4%ED%8E%98%EC%9D%B4%EC%8A%A4
+  use: false
+- text: HEY WHYNNE… U MAD BRO?
+  note: 2011년 원작자 저작권 소동 때 레딧 f7u12 배경을 트롤페이스와 이 글귀로 바꿈
+  src: https://knowyourmeme.com/memes/trollface
+  note_en: '2011 copyright row: Reddit f7u12 set to trollface + this line'

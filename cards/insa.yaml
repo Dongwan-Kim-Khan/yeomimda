@@ -1,0 +1,115 @@
+id: insa
+name:
+  ko: 인싸
+  en: Insa
+aliases:
+- 인사이더
+- 핵인싸
+- 인싸템
+- 인싸력
+- normie
+- 陽キャ
+kind: line
+origin:
+  region: kr
+  source: 인사이더(약어), 2004년경 등장·2017년부터 본격 확산
+  year: 2017
+  who: 커뮤니티
+  line: 인싸
+  look: ''
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%B8%EC%8B%B8
+fetch:
+  query:
+  - 인싸 아싸 유래
+  urls: []
+  local: null
+meaning: 무리 안에서 잘 어울리는 외향적인 사람
+explain: '''인사이더''를 줄인 말로, 무리 안에서 잘 어울리는 외향적인 사람. 2004년경 나왔고 2017년부터 널리 퍼졌다. 핵인싸·인싸템처럼 뒤에 붙여 쓰기도 한다.'
+meaning_en: '''Insider'' — an outgoing person who fits in well with the group.'
+emotion:
+- 활기
+- 사교
+use_when:
+- 파티·모임 중심 장면
+- 모임마다 모르는 사람과도 금방 친해지는 친구를 볼 때
+- 개강 파티에서 인맥 넓은 사람이 마이크를 잡을 때
+- 새 학기에 첫 주부터 단톡방 분위기를 띄우는 사람을 볼 때
+use_when_en:
+- Being the center of a party or gathering
+- When a friend instantly bonds with strangers at any gathering
+- When the well-connected person grabs the mic at a semester party
+- When someone livens up the group chat from week one
+avoid:
+- 사람을 인싸/아싸로 가르며 비하하는 연출
+avoid_en:
+- Staging it to split people into insiders and outsiders and put them down
+swap:
+  keep:
+  - 단어
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 파티·모임 컷에 단어만 박에 맞춰. 소리 없음.
+  example:
+    situation: 동아리 첫 모임에서 다 친해진 친구
+    text: 인싸
+    situation_en: A friend who befriended everyone at the first club meet
+    text_en: 인싸 (insider, social butterfly)
+tts:
+  ok: true
+  read: '**인싸**~'
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-20'
+labels:
+  people: []
+  works: []
+  situations:
+  - 대학 생활
+  - 새내기
+  - 무리
+  - 사회성
+  - 외향적
+  - 모임
+  - 아싸
+  topic:
+  - 줄임말·신조어
+  - 친구
+  - 인터넷 문화
+  find:
+  - 인기 많은 사람
+  - 잘 어울리는 사람
+  - 외향적인 사람
+  - 핵인싸
+  - 인싸템
+  - 분위기 주도하는 사람
+  - 무리 중심 사람
+variants:
+- text: 인싸력
+  note: 인싸가 되기 위한 기본 소양을 가리키는 말(기원은 여자력)
+  src: https://namu.wiki/w/%EC%9D%B8%EC%8B%B8
+  use: false
+- text: 군대 갈 때 총 사 가면 인싸될 수 있다
+  note: 사회적으로 매장당할 기행을 반어법으로 '인싸'라 부르는 드립
+  src: https://namu.wiki/w/%EC%9D%B8%EC%8B%B8
+  text_en: Buy a gun to bring to the army and you can become 인싸 (popular)
+  note_en: Ironically calling socially ruinous antics '인싸'
+- text: 요새 인싸들 유행
+  note: 커뮤니티에서 이런 제목 글은 인싸 문화를 비꼬는 글일 가능성이 크다고 설명
+  src: https://namu.wiki/w/%EC%9D%B8%EC%8B%B8
+  best: true
+  text_en: What 인싸 (popular insiders) are into these days
+  note_en: Such titles often mock insider culture

@@ -1,0 +1,109 @@
+id: yonggamhan-nyeoseokdeul
+name:
+  ko: 용감한 녀석들
+  en: Brave Guys (Gag Concert)
+aliases:
+- 한숨 대신 함성으로
+- 용감한 녀석들 구호
+kind: scene
+origin:
+  region: kr
+  source: KBS 개그콘서트 〈용감한 녀석들〉
+  year: 2012
+  who: 박성광·신보라·정태호·양선일
+  line: 한숨 대신 함성으로, 걱정 대신 열정으로, 포기 대신 죽기 살기로, 우리가 바로 용감한 녀석들!
+  look: 흰 정장과 모자를 쓴 신보라 등이 무대 위에서 비장하게 마무리 구호를 외치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%9A%A9%EA%B0%90%ED%95%9C%20%EB%85%80%EC%84%9D%EB%93%A4
+  src2: https://www.youtube.com/watch?v=50ItCwH0CW4
+fetch:
+  query:
+  - 개그콘서트 용감한 녀석들 한숨 대신 함성으로
+  urls:
+  - url: https://www.youtube.com/watch?v=50ItCwH0CW4
+    start: '0:54.7'
+    end: '1:04.6'
+    note: KBS 한국방송 — '한숨 대신 함성으로'부터 '우리가 바로 용감한 녀석들'까지 외치는 엔딩 장면
+  local: null
+meaning: 거침없는 발언 끝에 외치는 열정적인 마무리 구호
+explain: 2012년 2월부터 2013년 2월까지 방영한 KBS 〈개그콘서트〉의 음악 개그 코너다. 박성광·신보라·정태호 등이 연예계와 사회를 겨냥한 말을 노래로 터뜨리며 '한숨 대신 함성으로'
+  구호를 외쳐 인기를 끌었다. 억지로 기합을 넣거나 거창하게 다짐할 때 쓴다.
+meaning_en: Closing battle cry from Gag Concert's hip-hop comedy corner 'Brave Guys' (2012–2013), shouted after
+  bold disses and complaints.
+emotion:
+- 기합
+- 허세
+- 열정
+use_when:
+- 시험 기간 밤샘 직전 친구들과 억지 파이팅을 외칠 때
+- 마감 하루 전 밀린 과제를 두고 자기 암시를 걸 때
+- 운동·다이어트 1일 차 브이로그 마무리 다짐 장면
+- 거창하게 외쳤지만 실상은 사소한 결심으로 웃길 때
+use_when_en:
+- Forcing hype with friends right before an exam all-nighter
+- Giving yourself a dramatic pep talk a day before a deadline
+- Closing a Day 1 gym or diet vlog with overblown resolve
+- Pairing a grand battle cry with a tiny everyday commitment
+avoid:
+- 특정 인물이나 방송 관계자를 실제 비난하는 영상
+- 지상파 음원·무대 영상을 광고에 허락 없이 쓰기
+avoid_en:
+- Videos making real accusations or attacks against individuals
+- Using broadcast music or footage in ads without permission
+swap:
+  keep:
+  - '''대신''으로 잇는 삼단 구호'
+  - 비장한 떼창 마무리
+  change:
+  - 대신할 행동 세 가지
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 사소한 결심을 보여 준 뒤 엔딩 10초 구호를 붙여 웅장하게 닫는다.
+  example:
+    situation: 기말고사 전날 도서관에 들어가며 비장하게 다짐할 때
+    text: 한숨 대신 커피로, 걱정 대신 벼락치기로, 포기 대신 부분 점수로
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 지상파 방송 장면과 무대 음원이 함께 들어가 저작권은 KBS에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박성광
+  - 신보라
+  - 정태호
+  - 양선일
+  works:
+  - 개그콘서트
+  situations:
+  - 파이팅
+  - 마감
+  - 다짐
+  - 시험기간
+  see:
+  - 흰 정장
+  - 흰 모자
+  - 마이크
+  - 무대
+  topic:
+  - 코미디
+  - 말투·대사
+  from:
+  - 개그콘서트
+  - 용감한 녀석들
+  find:
+  - 한숨 대신 함성으로 원본
+  - 걱정 대신 열정으로
+  - 포기 대신 죽기 살기로
+  - 신보라 랩 개콘

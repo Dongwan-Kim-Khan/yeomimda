@@ -1,0 +1,134 @@
+id: jangtugyo-longmen
+name:
+  ko: 장투교 (롱멘~)
+  en: null
+aliases:
+- 장투교
+- 롱멘
+- 롱멘~
+- 최병욱 전도사
+- 장기투자 종교
+- 장투교 심야예배
+kind: line
+origin:
+  region: kr
+  source: 개그맨 정승우의 부캐 '최병욱 전도사'
+  note: 주가가 떨어져 속이 타던 투자자들이 마음을 달래려고 돌려 보면서 '장투교'라는 이름이 붙었다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/197
+fetch:
+  query:
+  - 장투교 (롱멘~)
+  urls:
+  - url: https://www.youtube.com/watch?v=p9mo6BydlTA
+    start: '2:06.5'
+    end: '2:11.5'
+    note: 장투교 최병욱 전도사(공식) — 장투교 최병욱 전도사 본 채널. 자막은 '롱맨', 문서는 '롱멘'으로 적음. 같은 형식의 주일예배 영상 1:58쯤에 '유동성의 이름으로 기도드립니다'가
+      나옴.
+  - url: https://www.youtube.com/watch?v=gE7VrE4N3MI
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 장기투자를 종교처럼 설교하며 '롱멘~'으로 맺는 말
+explain: 개그맨 정승우의 부캐 '최병욱 전도사'가 2026년 7월 주가가 빠질 때 올린 '심야예배'에서 퍼졌다. '롱멘'은 '롱'과 '아멘'을 합친 말이다. 말투는 설교인데 내용은 기업 분석이라,
+  손실을 견디며 끝까지 버티자고 다짐할 때 쓴다.
+meaning_en: '''Church of Long-term Investing'' — ''Preacher Choi Byung-wook'', comedian Jung Seung-woo''s character
+  who preaches long-term investing like a religion; his sign-off ''Long-men~'' caught on among retail investors.'
+emotion:
+- 인내
+- 유머
+use_when:
+- 떨어진 주식을 몇 년째 붙들고 있을 때
+- 적금을 끝까지 넣자고 친구를 설득할 때
+- 마음이 흔들리지만 일단 버티기로 할 때
+- 파란 계좌를 보며 서로를 위로할 때
+use_when_en:
+- When you have held a fallen stock for years
+- When you urge a friend to keep up their savings plan
+- When you waver but decide to hang on
+- When friends console each other over red-ink accounts
+avoid:
+- 투자 권유·종목 추천으로 읽히게 쓰기
+- 종교 의식을 조롱하는 연출
+- 실존 개그맨(정승우)을 조롱하는 연출
+avoid_en:
+- Using it so it reads as investment advice or a stock tip
+- Staging it to mock religious rituals
+- Staging it to mock the real comedian (Jeong Seung-woo)
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 주식 창을 보며 두 손 모은 컷에 울림 있는 목소리로 다짐을 읊고 마지막에 '롱멘~'만 큰 글자로 띄운다.
+  example:
+    situation: 주식 앱 지우며
+    text: 롱멘~
+    situation_en: Deleting the stock app
+    text_en: 롱멘~ (long-term + amen)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-7
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 정승우(개그맨)
+  - 최병욱 전도사(부캐)
+  works:
+  - 장투교 심야예배
+  - 장투교 주일예배
+  situations:
+  - 주식
+  - 존버
+  - 장기투자
+  - 손실
+  - 멘탈 관리
+  - 설교
+  - 투자 밈
+  see:
+  - 전도사
+  - 교회
+  - 성경
+  topic:
+  - 경제·주식
+  - 코미디
+  - 종교
+  from:
+  - 장투교
+  find:
+  - 장기투자 전도사
+  - 롱멘
+  - 주식 종교 개그
+  - 존버 설교
+  - 개미 투자자 유행어
+  - 주식 목사 부캐
+  - 장기투자 설교
+variants:
+- text: 아무튼 롱멘...
+  note: 더쿠 주식방 글, 장투교 영상을 소개하며 맺은 말
+  text_en: Anyway, long-men...
+  note_en: TheQoo stock board post, signing off after sharing a Church of Long-Term Investing video
+  src: https://theqoo.net/stock/4279618645
+  best: true
+- text: 장투교 재밌어요. 주식 하락에 우울이 오는데 이런 웃음으로 승화시켜 주다니.
+  note: 기사에 인용된 영상 댓글, 주가 떨어진 때
+  text_en: The Church of Long-Term Investing is fun. Falling stocks get me down, and it turns that into laughs.
+  note_en: Video comment quoted in an article, during a market drop
+  src: https://www.media-journalist.com/jangtoo-church-viral-short/

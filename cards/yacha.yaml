@@ -1,0 +1,114 @@
+id: yacha
+name:
+  ko: 야차(野茶)
+  en: Yacha (outdoor tea)
+aliases:
+- 야차 할래
+- 야차하자
+- 티크닉
+- 야외 다회
+- 야외 찻자리
+kind: line
+origin:
+  region: kr
+  source: 2026-11 맑은 가을 날씨에 '야외에서 차를 마신다'는 뜻으로 화제가 된 신조어. 보온병·휴대용 다기를 챙겨 한강·공원에서 차를 우리는 문화
+  year: 2026
+  who: 2030 / 인스타그램 이용자
+  line: 야차 할래? / 야차하자
+  look: null
+  verified: web
+  src: https://maily.so/trendaword/posts/2nznj784rp5
+  src2: https://www.koreadaily.com/article/20261204210026361
+  note: 밤에 마시는 차는 '밤티'라고 부르는 말장난도 있다.
+fetch:
+  query:
+  - 야차 뜻 야외 차
+  - 야차 할래 보온병
+  - 티크닉 야차
+  urls: []
+  local: null
+meaning: 밖에서 차 마시는 '야(野)차'를 싸움 '야차'에 겹친 말장난
+explain: 2026년 가을 맑은 날이 이어지며 한강이나 공원에 다구와 보온병을 들고 나가 차를 마시는 일이 화제가 됐다. 맨몸 싸움을 뜻하는 '야차'와 소리가 같다. 싸우자는 듯 던져 놓고 차 약속을
+  잡을 때 쓴다.
+meaning_en: '''Yacha'' = drinking tea outdoors; the pun is that it sounds like ''yacha'' (a no-rules fight). Tea
+  at night is jokingly ''bamti''.'
+emotion:
+- 여유
+- 말장난
+- 힐링
+use_when:
+- 친구에게 '야차 뜨자'며 차 약속을 잡을 때
+- 한강에 돗자리를 펴고 찻주전자를 꺼낼 때
+- 싸우자는 줄 안 친구에게 찻잔을 내밀 때
+- 카페 대신 보온병을 챙겨 공원에 나갈 때
+use_when_en:
+- Inviting a friend to tea with fighting words
+- Unpacking a teapot on a mat by the Han River
+- Handing a teacup to a friend who expected a fight
+- Taking a thermos to the park instead of going to a cafe
+avoid: []
+swap:
+  keep:
+  - '''야차'' 낱말과 발음 말장난'
+  change:
+  - 함께 먹는 간식(한정선 요거트 찹쌀떡 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: '''야차 할래?''를 험악한 글씨와 효과음으로 띄운 직후, 돗자리 위 찻잔에 차를 따르는 잔잔한 컷으로 확 바꾼다.'
+  example:
+    situation: 기말 끝난 날 친구에게
+    text: 한강 가서 야차 하자
+    situation_en: To a friend once finals are over
+    text_en: Let's go to the Han River for 야차 (outdoor tea)
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2026-11
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 야외
+  - 차
+  - 피크닉
+  - 약속
+  - 가을
+  - 힐링
+  - 말장난
+  see:
+  - 차
+  - 야외
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  find:
+  - 야외에서 차 마심
+  - 발음 같은 말
+  - 말장난 신조어
+  - 차 마시기
+  - 싸움 이름과 같음
+  - 캠핑 차
+  - 야외 티타임
+variants:
+- text: 야차 붐은 온다
+  note: 뉴스레터 트렌드어워드 649호에 실린 예
+  src: https://maily.so/trendaword/posts/2nznj784rp5
+  best: true
+  text_en: The 야차 (outdoor tea) boom is coming
+  note_en: Example from the Trend A Word newsletter, no. 649
+- text: 밤에 마시는 차는 '밤티'
+  note: '뉴스레터 트렌드어워드 649호: 말장난으로 소개'
+  src: https://maily.so/trendaword/posts/2nznj784rp5
+  use: false

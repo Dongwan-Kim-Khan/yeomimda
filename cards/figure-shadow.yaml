@@ -1,0 +1,115 @@
+id: figure-shadow
+name:
+  ko: 피규어 그림자 인증샷
+  en: null
+aliases:
+- 피규어 그림자
+- 피규어 그림자 밈
+- 그림자 실루엣 인증샷
+kind: format
+origin:
+  region: global
+  source: 일본 유튜버 ARuFa가 X에 올린 생일 사진(토이피플 기사 2026-04-21)
+  note: 원래 사진은 실바니안 패밀리 인형을 비춘 것으로, 파티처럼 꾸미려던 장면이 수상한 의식처럼 나왔다.
+  year: 2026
+  who: ARuFa(アルファ)
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/103
+  src2: https://www.toy-people.com/jp/?p=109393
+fetch:
+  query:
+  - 피규어 그림자 인증샷
+  urls:
+  - url: https://www.toy-people.com/jp/?p=109393
+    start: null
+    end: null
+    note: Toy People(기사) — 사진 밈이라 영상·시각은 없음. 원조는 실바니안 인형 그림자이고, '피규어 그림자 인증샷'은 이후 확산된 일반화로 보임.
+  local: null
+meaning: 작은 피규어를 조명에 비춰 벽에 거대한 그림자를 만드는 인증샷
+explain: 일본 유튜버 ARuFa가 혼자 맞는 생일이 쓸쓸해서 집에 있던 동물 인형을 벽에 크게 비춘 사진에서 퍼졌다. 손바닥만 한 인형이 그림자로는 괴물이나 의식 장면처럼 보이는 반전이 재미다.
+  아끼는 피규어나 굿즈를 색다르게 자랑할 때 쓴다.
+meaning_en: 'A photo meme: put a figure in front of a light so it casts a giant shadow on the wall, and pose with
+  it.'
+emotion:
+- 거대함
+- 재미
+use_when:
+- 생일을 혼자 보내며 인형들과 파티 사진을 남길 때
+- 새로 산 피규어를 평범하게 찍기 아쉬울 때
+- 책상 위 작은 인형이 스탠드 불빛에 괴물처럼 커 보일 때
+- 정전이 된 방에서 손전등 하나로 놀 때
+use_when_en:
+- When you celebrate your birthday alone with your figurines
+- When a plain photo of your new figure isn't enough
+- When a tiny doll looks like a monster under your desk lamp
+- When the power goes out and you play with a flashlight
+avoid:
+- 피규어 없이 평범한 그림자 사진
+- 저작권 있는 캐릭터 피규어를 상업 영상에 쓰기
+avoid_en:
+- A plain shadow photo with no figure
+- Using a copyrighted character figure in a commercial video
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 불을 끄고 피규어 앞에 휴대폰 플래시를 낮게 둔다. 피규어만 보여 준 컷 다음에 뒤로 빠지며 벽 그림자를 드러낸다.
+  example:
+    situation: 책상 위 피규어 + 스탠드 조명
+    text: (벽에 거대한 그림자)
+    situation_en: Desk figure + desk lamp
+    text_en: (giant shadow on the wall)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-5
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - ARuFA
+  works: []
+  situations:
+  - 덕질 인증
+  - 굿즈 자랑
+  - 실루엣
+  - 반전 연출
+  - 취미
+  - 조명
+  - 광고 사진
+  see:
+  - 피규어
+  - 그림자
+  - 조명
+  - 벽
+  topic:
+  - 덕질
+  - 캐릭터
+  - 인터넷 문화
+  find:
+  - 피규어 그림자 사진
+  - 거대한 그림자
+  - 벽에 비친 실루엣
+  - 조명 앞 피규어
+  - 같이 찍은 사진
+  - 그림자 인증
+  - 커다랗게 비친 그림자
+  - 덕후 인증샷
+variants:
+- text: 一人でケーキを食べるのがあまりにも寂しかったので、家にある『森林家族』のぬいぐるみをシルエットで投影して、賑やかなパーティー感を演出してみたんです。そしたら、まさかの“生贄の儀式”みたいな写真が撮れちゃいました。
+  note: 'Toy-People 기사(2026-04-21): 일본 유튜버 ARuFa가 X에 올린 생일 인증샷 원문 코멘트(혼자 생일이라 실바니안 패밀리 그림자를 벽에 비췄더니 의식처럼 됐다는 내용)'
+  src: https://www.toy-people.com/jp/?p=109393
+  note_en: 'Toy-People (2026-04-21): JP YouTuber ARuFa''s birthday X post'

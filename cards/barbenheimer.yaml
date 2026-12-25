@@ -1,0 +1,110 @@
+id: barbenheimer
+name:
+  ko: 바벤하이머
+  en: Barbenheimer
+aliases:
+- Barbenheimer
+- 바비하이머
+- Oppenbarbie
+kind: format
+origin:
+  region: global
+  source: 영화 〈바비〉·〈오펜하이머〉 북미 동시 개봉 (2023)
+  year: 2023
+  who: 바비 / 오펜하이머
+  line: null
+  look: 분홍빛 판타지 〈바비〉와 어두운 전기 영화 〈오펜하이머〉의 포스터·색감·관람 일정을 하나로 묶어 대비시킨 합성 밈
+  verified: web
+  src: https://namu.wiki/w/%EB%B0%94%EB%B2%A4%ED%95%98%EC%9D%B4%EB%A8%B8
+  src2: https://knowyourmeme.com/memes/barbenheimer
+fetch:
+  query:
+  - Barbenheimer meme
+  - 바벤하이머 밈
+  urls: []
+  local: null
+meaning: 정반대 분위기의 두 작품·일정을 한 묶음으로 즐기는 합성 밈
+explain: 2023년 7월 21일 북미에서 같은 날 개봉한 〈바비〉와 〈오펜하이머〉의 제목을 합친 말이다. 화사한 분홍색 코미디와 어두운 원자폭탄 개발 드라마라는 정반대 조합이 화제가 되어 팬아트·동시
+  관람 놀이로 퍼졌다. 극과 극 분위기의 두 가지를 하루에 연달아 즐기거나 비교할 때 쓴다.
+meaning_en: A portmanteau meme sparked by the July 21, 2023 simultaneous release of Barbie and Oppenheimer, pairing
+  two polar-opposite films or vibes as a double feature.
+emotion:
+- 대비
+- 유쾌함
+- 아이러니
+- 기대
+use_when:
+- 오전엔 엄숙한 전공 시험 보고 오후엔 축제 공연 보러 갈 때
+- 친구 두 명의 옷차림이 분홍 원피스와 올블랙 정장으로 극과 극일 때
+- 장르가 완전히 다른 두 게임이나 영화가 같은 날 공개될 때
+- 진지한 다큐 보다가 바로 가벼운 예능으로 연달아 넘어갈 때
+use_when_en:
+- When taking a grim morning exam and heading to a festival concert that afternoon
+- When two friends show up in polar-opposite outfits like pink vs. all black
+- When two completely opposite games or movies drop on the same day
+- When binging a heavy documentary right into a lighthearted variety show
+avoid:
+- 원자폭탄 버섯구름을 밝은 캐릭터·일상 이미지에 가볍게 합성하는 연출
+- 히로시마·나가사키 원폭 피해를 웃음거리로 소비하는 표현
+avoid_en:
+- Combining atomic mushroom clouds lightly with cheerful characters or daily memes
+- Turning the Hiroshima and Nagasaki atomic bombings into a joke
+swap:
+  keep:
+  - 극과 극 색감·분위기의 나란한 대비
+  - 두 이름을 붙인 합성어 형식
+  change:
+  - 비교하는 두 작품·일정·사람
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 화면을 좌우 반반으로 갈라 한쪽은 화사한 색감, 반대쪽은 차갑고 어두운 색감으로 대비시키면 바로 읽힌다.
+  example:
+    situation: 올블랙 입은 친구와 파스텔 핑크 입은 내가 나란히 사진 찍을 때
+    text: 오늘 우리 둘 조합 완전 바벤하이머
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2023-07
+risk:
+  level: mid
+  note: '두 영화를 나란히 묶는 놀이는 무난하지만, 일본에서 버섯구름 합성 등으로 #NoBarbenheimer 원폭 희화화 논란이 컸으니 핵폭발 이미지는 쓰지 마세요. 영화 포스터 저작권도 각
+    배급사에 있어요.'
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 바비
+  - 크리스토퍼 놀란
+  works:
+  - 바비
+  - 오펜하이머
+  situations:
+  - 극과 극 대비
+  - 동시 개봉
+  - 하루 일정 조합
+  - 패션 대비
+  see:
+  - 분홍색 대 흑백
+  - 반반 분할 포스터
+  topic:
+  - 영화
+  - 영어권 밈
+  - 비교·대결
+  - 인터넷 문화
+  - 줄임말·신조어
+  from:
+  - 바비
+  - 오펜하이머
+  find:
+  - 바비 오펜하이머 동시 개봉 밈
+  - 분홍색 흑백 정반대 영화 조합
+  - 극과 극 두 개 연속으로 보기
+  - 제2의 바벤하이머
+  - 정반대 분위기 합성 포스터

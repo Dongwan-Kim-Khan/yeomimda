@@ -1,0 +1,119 @@
+id: chicken-screaming-on-tree
+name:
+  ko: 나무 위 닭이 비명 지르는 밈
+  en: Chicken Screaming On Tree / Rooster Screaming
+aliases:
+- Chicken Screaming On Tree
+- Rooster Screaming
+- Aaaaaaaaa Meme
+- 나무 위 닭
+kind: sound
+origin:
+  region: global
+  source: 2025-11 인스타그램 닭 사진 + 2025-12 비명 소리 결합
+  year: 2025
+  who: null
+  line: (나무 위 닭 사진 + 비명)
+  look: 집 앞 나무 꼭대기에 올라가 있는 닭 사진이 갑자기 화면에 튀어나오며 "아아아아" 비명이 깔린다.
+  verified: web
+  src: https://namu.wiki/w/Screaming%20chicken%20on%20tree
+  src2: https://knowyourmeme.com/memes/chicken-screaming-on-tree
+fetch:
+  query:
+  - screaming chicken on tree
+  - 나무 위 닭 비명 밈
+  urls: []
+  local: null
+meaning: 나무 위 닭 사진이 비명과 함께 튀어나오는 뜬금 밈
+explain: 나무 꼭대기에 올라간 닭 사진에 고함 소리를 붙여 아무 영상에나 갑자기 끼워 넣는다. 2025년 말부터 2026년 초까지 유행했다. 비명은 닭이 아니라 사람 목소리다. 민망하거나 어이없는
+  순간을 소리 한 방으로 끊을 때 쓴다.
+meaning_en: A chicken up a tree screaming out of nowhere to punctuate a cringe moment
+emotion:
+- 어이없음
+- 민망
+- 웃김
+use_when:
+- 발표 중 내 아재 개그에 아무도 안 웃을 때
+- 영상통화에서 내 마이크가 켜진 줄 모르고 노래했을 때
+- 손 흔든 상대가 내 뒷사람에게 인사한 것일 때
+- 맨발로 레고를 밟고 온 집에 소리를 지를 때
+use_when_en:
+- When nobody laughs at your dad joke mid-presentation
+- When you sang without knowing your mic was on
+- When the wave you returned was meant for the person behind you
+- When you step on a Lego barefoot and yell
+avoid:
+- 큰 음량으로 갑자기 깔기
+- 실제 학대처럼 보이는 동물 영상과 섞기
+avoid_en:
+- Dropping it in suddenly at high volume
+- Mixing it with animal footage that looks like real abuse
+swap:
+  keep:
+  - 닭 사진 + 비명 조합
+  - 갑자기 끼어드는 타이밍
+  change:
+  - 닭이 여러 마리거나 티라노로 바꾼 변형
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 민망한 말이 끝나는 프레임에 바로 닭 사진을 꽉 차게 띄우고 비명을 1초 쓴 뒤 끊는다.
+  example:
+    situation: 발표 중 마이크가 안 꺼진 줄 모르고 혼잣말한 나
+    text: (닭 비명)
+    situation_en: Me muttering mid-presentation with the mic still on
+    text_en: (chicken scream)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 밈 사진과 비명 효과음은 출처가 개인이라, 직접 합성하거나 녹음한 걸로 바꾸는 게 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 민망
+  - 갑툭튀
+  - 브레인롯
+  - 엔딩 컷
+  - 크린지
+  see:
+  - 닭
+  - 나무
+  - 비명
+  topic:
+  - 동물
+  - 효과음
+  - 인터넷 문화
+  find:
+  - 나무 위 닭 사진
+  - 비명 지르는 소리
+  - 갑자기 튀어나오는 사진
+  - 아아아 하는 소리
+  - 영상 끝에 붙는 닭
+  - 민망할 때 비명
+variants:
+- text: 고막 주의 ⚠️ 나무 위의 닭 패러디 케데헌 귀마 헌트릭스 누구 목소리야?
+  note: 유튜브 쇼츠 제목. 닭 비명 자리에 케이팝 데몬 헌터스 캐릭터 목소리를 넣은 패러디
+  src: https://www.youtube.com/shorts/tUmfJryAwMQ
+  best: true
+  text_en: 'Ear warning ⚠️ chicken-in-a-tree parody: which KPop Demon Hunters voice is it?'
+  note_en: YouTube Shorts title; K-pop Demon Hunters voices as the scream
+- text: They stopped crossing roads huh
+  note: 2025-11-14 인스타 pissed 계정이 나무 위 닭 사진을 처음 올리며 단 설명(가장 이른 업로드)
+  src: https://knowyourmeme.com/memes/chicken-screaming-on-tree
+  note_en: 2025-11-14 Instagram 'pissed' caption, earliest chicken photo
+- text: CHICKEN SCREAMING BUT TOO MANY
+  note: 수백 마리 닭이 화면을 가득 채운 변형 영상
+  src: https://namu.wiki/w/Screaming%20chicken%20on%20tree
+  use: false

@@ -1,0 +1,103 @@
+id: tatakae
+name:
+  ko: 타타카에
+  en: Tatakae / Fight! (Attack on Titan)
+aliases:
+- 싸우지 않으면 이길 수 없어
+- 에렌 타타카에
+- 엘런 타타카에
+kind: line
+origin:
+  region: global
+  source: 진격의 거인 (1기 6화 / 파이널 시즌)
+  year: 2013
+  who: 에렌 예거
+  line: 타타카에
+  look: 거울을 보거나 이를 악물며 '싸워라'를 되뇌는 장면
+  verified: web
+  src: https://namu.wiki/w/%EC%97%90%EB%A0%8C%20%EC%98%88%EA%B1%B0
+  src2: https://skdesu.com/ko/what-means-tatakae-and-tatakai/
+fetch:
+  query:
+  - 진격의 거인 타타카에
+  - 에렌 거울 싸워라
+  urls: []
+  local: null
+meaning: 힘들거나 귀찮은 일 앞에서 스스로를 과장되게 다잡을 때 외치는 말
+explain: 〈진격의 거인〉 주인공 에렌 예거가 '싸워라(戦え)'라고 외치는 대사에서 왔다. 어린 시절 미카사를 구하며 외친 장면과, 4기에서 거울을 보며 '타타카에, 타타카에' 되뇌는 장면이 유명하다.
+  하기 싫은 일이나 고비 앞에서 혼자 비장하게 의지를 다질 때 쓴다.
+meaning_en: Eren Yeager's intense 'Fight!' from Attack on Titan, memed for overdramatic self-pep talks.
+emotion:
+- 다짐
+- 비장함
+- 광기
+use_when:
+- 아침 알람을 세 번 끄고 겨우 이불 밖으로 나올 때
+- 기말고사 벼락치기를 시작하며 거울을 볼 때
+- 월요일 출근길 지하철 문을 통과하기 직전
+- 운동 마지막 세트 한 개가 안 들려서 이를 악물 때
+use_when_en:
+- Dragging yourself out of bed after snoozing three alarms
+- Staring into the mirror right before cramming for finals
+- Stepping onto the Monday morning commute train
+- Gritting your teeth through the very last rep at the gym
+avoid:
+- 실제 폭력이나 싸움을 부추기는 상황
+- 애니메이션 장면을 허가 없이 상업 영상에 넣을 때
+avoid_en:
+- Encouraging real violence or physical fights
+- Putting the anime clip in commercial videos without rights
+swap:
+  keep:
+  - 짧고 낮게 되뇌는 '타타카에'
+  - 비장하게 각오를 다지는 흐름
+  change:
+  - 맞서 싸워야 할 일상의 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 자막을 두 번 반복해 띄우며 낮은 음으로 여운을 준다.
+  example:
+    situation: 세탁기 돌린 걸 깜빡하고 밤 11시에 빨래 널러 갈 때
+    text: 타타카에... 타타카에...
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션 대사·장면이라 영상 클립과 음원은 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 에렌 예거
+  works:
+  - 진격의 거인
+  situations:
+  - 자기암시
+  - 출근
+  - 시험
+  - 운동
+  see:
+  - 거울 보는 남자
+  - 묶은 머리
+  - 진지한 독백
+  topic:
+  - 애니·만화
+  - 일본 밈
+  - 말투·대사
+  from:
+  - 진격의 거인
+  find:
+  - 진격거 싸워라
+  - 거울 보며 타타카에
+  - 에렌 싸우지 않으면 이길 수 없어
+  - 스스로 다잡는 애니 짤

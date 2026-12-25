@@ -1,0 +1,134 @@
+id: angry-german-kid
+name:
+  ko: 키보드 부수는 독일 소년 (독일초딩)
+  en: Angry German Kid (Keyboard Crasher)
+aliases:
+- 독일초딩
+- 키보드 크래셔
+- Leopold Slikk
+- 화난 독일 아이
+kind: scene
+origin:
+  region: global
+  source: 'Echter Gangster 5: PC Spielen (유튜브 코미디 스케치)'
+  year: 2006
+  who: 영상 속 독일 소년(연기한 캐릭터 이름은 Leopold Slikk)
+  line: Ich will Unreal Tournament spielen! (언리얼 토너먼트 하고 싶다고!)
+  look: CRT 모니터 앞 소년이 게임 로딩이 안 된다며 고함치고 키보드를 책상에 내리쳐 박살 내는 저화질 웹캠풍 영상 (실제가 아닌 연출 코미디 스케치).
+  verified: checked
+  src: https://namu.wiki/w/%EB%8F%85%EC%9D%BC%EC%B4%88%EB%94%A9
+  src2: https://knowyourmeme.com/memes/angry-german-kid-keyboard-crasher
+fetch:
+  query:
+  - Angry German Kid smashes keyboard
+  - 독일초딩 키보드 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=zFCh1tt6Pss
+    start: '0:01.0'
+    end: '0:07.0'
+    note: frames / high
+  local: null
+meaning: 게임이 안 돌아가 키보드를 부수며 폭발하는 장면
+explain: 독일의 한 소년이 컴퓨터 앞에서 소리를 지르며 키보드를 책상에 내리치는 영상이다. 실제 상황이 아니라 연출한 코미디지만 '독일초딩'으로 세계에 퍼졌다. 게임이나 프로그램이 말을 안 들어
+  참기 힘들 만큼 화가 날 때 쓴다.
+meaning_en: A staged clip of a boy smashing his keyboard, used for rage at games or software that won't cooperate.
+emotion:
+- 분노
+- 빡침
+- 폭발
+- 짜증
+use_when:
+- 게임 로딩이 99%에서 10분째 멈춰 있을 때
+- 마감 직전에 편집 프로그램이 저장도 없이 꺼졌을 때
+- 수강신청 버튼을 눌렀는데 흰 화면만 뜰 때
+- 랭크전 마지막 한 타에 인터넷이 끊겼을 때
+use_when_en:
+- When the loading bar sits at 99% for ten minutes
+- When your editor crashes unsaved right before the deadline
+- When course registration gives you a blank white screen
+- When your connection drops during the deciding ranked fight
+avoid:
+- 실제 정신질환·폭력 문제로 조롱
+- 본인 외모 비하
+avoid_en:
+- Mocking it as a real mental illness or violence problem
+- Putting down the boy's looks
+swap:
+  keep:
+  - 연출된 코미디 연기라는 점
+  - 키보드 책상에 내려치는 타격 동작
+  change:
+  - 화내는 이유(로딩·에러·서버 터짐·저장 안 됨)
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 게임이 멈춘 화면을 먼저 1초 보여 주고 키보드를 내리치는 순간을 전체 화면으로 짧게 붙인다.
+  example:
+    situation: 저장 안 했는데 워드가 갑자기 응답 없음 떴을 때
+    text: (키보드 내려치는 장면)
+    situation_en: Word froze before I saved
+    text_en: (scene of smashing the keyboard)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 실존 일반인이 어릴 때 찍은 영상이라 얼굴을 바꾸거나 쓰지 않는 쪽이 안전해요. 놀림감으로 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Leopold Slikk
+  works:
+  - Angry German Kid
+  - Echter Gangster 5
+  situations:
+  - 컴퓨터렉
+  - 코딩에러
+  - 키보드샷건
+  - 게임분노
+  - 로딩지연
+  see:
+  - 키보드
+  - 모니터
+  - 소년
+  - 고함
+  topic:
+  - 게임
+  - 컴퓨터·개발
+  - 코미디
+  - 영어권 밈
+  find:
+  - 키보드 부수는 아이
+  - 게임 안 돼서 화냄
+  - 컴퓨터 때문에 분노
+  - 독일 아이 고함
+  - 화나서 책상 내리침
+  - 로딩 안 돼서 폭발
+variants:
+- text: WHAT!!! I HAVE THE CIH VIRUS?!
+  note: imgflip 독일초딩 짤에 얹힌 글자
+  src: https://imgflip.com/i/10c7tl
+  best: true
+  note_en: imgflip Angry German Kid meme text
+- text: Keyboard Crasher / Unreal Tournament Kid
+  note: 해외 밈 별칭
+  src: https://knowyourmeme.com/memes/angry-german-kid-keyboard-crasher
+  use: false
+- text: '독일초딩: 프레디의 피자가게를 하게 된 독일초딩'
+  note: '유튜브 영상 제목: 원본 장면에 한국어 자막을 새로 단 시리즈'
+  src: https://www.youtube.com/watch?v=gzM3FA18u38
+  text_en: '독일초딩 (angry German kid): the kid ends up playing Five Nights at Freddy''s'
+  note_en: 'YouTube title: series with new Korean subtitles'
+- text: '독일초딩: 인터넷 방송을 하게 된 독일초딩'
+  note: 유튜브 영상 제목 (같은 시리즈)
+  src: https://www.youtube.com/watch?v=tKaHgcRXS5Y
+  text_en: '독일초딩 (German kid): the German kid who became a live streamer'
+  note_en: YouTube video title (same series)

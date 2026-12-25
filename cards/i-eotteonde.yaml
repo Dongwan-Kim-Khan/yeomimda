@@ -1,0 +1,106 @@
+id: i-eotteonde
+name:
+  ko: 이런 나 어떤데
+  en: How about me doing this?
+aliases:
+- OO하는 나 어떤데
+- ~하는 사람 어떤데
+kind: format
+origin:
+  region: kr
+  source: 온라인 커뮤니티·SNS 유행 말투
+  year: null
+  who: 온라인 커뮤니티·SNS
+  line: 이런 나 어떤데?
+  look: 자신의 행동이나 모습을 보여 주고 문장 끝에 '어떤데?'를 붙여 칭찬이나 반응을 유도하는 자막·글
+  verified: web
+  src: https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000468683
+  src2: https://a2.bbalri.com/entry/%EC%96%B4%EB%96%A4%EB%8D%B0-%EB%B0%88-%EB%9C%BB-%EC%9D%98%EB%AF%B8
+fetch:
+  query:
+  - 이런 나 어떤데 밈
+  - 이거 어떤데 밈
+  urls: []
+  local: null
+meaning: 자기 행동이나 결과물을 내보이며 능청스럽게 칭찬을 바라는 말투
+explain: SNS와 커뮤니티에서 '이런 나 어떤데?' 꼴로 퍼진 유행 말투다. 질문처럼 보이지만 실제로는 자기 행동이나 결과물을 보여 주며 칭찬과 반응을 은근히 바라는 뉘앙스를 담는다. 별것 아닌
+  성취나 엉뚱한 모습을 자랑하듯 올릴 때 쓴다.
+meaning_en: A playful online phrasing ending in 'how about this?' or 'how about me?', fishing for praise over small
+  wins or quirky moves.
+emotion:
+- 자랑
+- 능청
+- 장난
+- 웃김
+use_when:
+- 야식 참기로 해 놓고 샐러드 사진 올리면서 자랑하고 싶을 때
+- 알바 끝나고 헬스장 출석 인증할 때
+- 연인에게 새로 산 옷이나 바뀐 머리 스타일을 보여 줄 때
+- 방 청소를 미루다 드디어 책상 한 칸만 치웠을 때
+use_when_en:
+- When posting a salad photo to brag about skipping late-night snacks
+- When checking into the gym right after finishing a part-time shift
+- When showing off a new outfit or haircut to your partner
+- When you finally clear just one corner of a messy desk
+avoid:
+- 진지한 고민 상담이나 사과 글에 가볍게 붙이는 일
+- 타인의 실수나 외모를 평가하듯 물어보는 연출
+avoid_en:
+- Tacking it onto serious confessions or apology posts
+- Using it to put someone else's mistake or looks on trial
+swap:
+  keep:
+  - 문장 끝을 '어떤데?'로 닫는 말투
+  change:
+  - 자랑하거나 보여 주는 행동·대상
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 인증 사진이나 컷 끝에 가벼운 손글씨·자막으로 'OO하는 나 어떤데?'를 붙인다.
+  example:
+    situation: 시험 기간에 밤새우고 1교시 출석을 간신히 찍었을 때
+    text: 밤새우고 1교시 온 나 어떤데?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 흔한 일상 말투라 저작권이나 표현 위험이 거의 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 자랑
+  - 칭찬
+  - 인증
+  - 자화자찬
+  see:
+  - 인증샷
+  - 자막
+  - 스토리
+  topic:
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - SNS·커뮤니티
+  find:
+  - OO하는 나 어떤데
+  - 칭찬 바라는 말투 밈
+  - 이런 나 어떤데
+  - 자기 자랑 끝말
+variants:
+- text: 턱걸이 하는 나 어떤데?
+  note: 채널A 〈여랑야랑〉에서 2030 유행 밈을 활용한 사례로 보도
+  src: https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000468683
+  text_en: How about me doing pull-ups?
+  note_en: Example reported by Channel A showing the meme adapted in public.

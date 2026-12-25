@@ -1,0 +1,148 @@
+id: chill-guy
+name:
+  ko: 칠가이
+  en: Chill guy
+aliases:
+- just a chill guy
+- My New Character
+- Chill Guy Meme
+- I'm Just a Chill Guy
+kind: image
+origin:
+  region: global
+  source: 필립 뱅크스 그림(원작 2023-10, 유행 2024)
+  year: 2024
+  who: null
+  line: null
+  look: 회색 스웨터·청바지에 손 넣은 강아지 캐릭터
+  verified: web
+  src: https://knowyourmeme.com/memes/just-a-chill-guy-my-new-character
+fetch:
+  query:
+  - chill guy meme
+  urls:
+  - url: https://media.giphy.com/media/UbaoBXXnTpXy3voUyG/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Cartoon Dog Chillguy GIF'
+  - url: https://www.youtube.com/watch?v=brBOwdRzbJU
+    start: null
+    end: null
+    note: 원본은 영상이 아니라 Phillip Banks의 X 게시글 그림(2023-10-04 'My new character'). 대표 영상으로 'chill guy' 노래 영상을 걸었지만 공식·원본은
+      아님.
+  - url: https://x.com/PhillipBankss/status/1709421400686010418
+    start: null
+    end: null
+    note: 작가 Phillip Banks가 2023-10-04에 올린 원작 그림 'My new character. His whole deal is he's a chill guy that lowkey
+      doesn't give a fuck'. 이미지 밈이라 영상은 없음.
+  local: null
+template:
+  url: https://i.imgflip.com/9au02y.jpg
+  page: https://imgflip.com/meme/562391530/Chill-guy
+  file: cache/_templates/chill-guy.jpg
+  size:
+  - 415
+  - 415
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: 노을 들판 배경 칠가이 빈 틀.
+meaning: 아무렇지 않은 척 여유 부림
+explain: 회색 스웨터에 청바지를 입고 손을 넣은 강아지 캐릭터. 필립 뱅크스의 그림으로 2024년에 퍼졌고, 다들 난리인데 나만 태평할 때 쓴다.
+meaning_en: Acting totally relaxed like nothing matters.
+emotion:
+- 여유
+- 태연
+use_when:
+- 다들 난리인데 나만 태평
+- 다들 마감에 허둥대는데 나만 태평할 때
+- 시험 시작 5분 전에도 느긋하게 커피를 마실 때
+- 주변이 난리인데도 여유롭게 라면을 끓일 때
+use_when_en:
+- Everyone's panicking but I'm calm
+- When everyone panics about a deadline and you're calm
+- When you sip coffee at ease five minutes before an exam
+- When you casually cook ramen while chaos erupts around you
+avoid:
+- 작가 저작권(무단 상업 사용) 문제로 광고·상업 영상
+- 옛날 밈인데 요즘 유행처럼 쓰기
+- 직접 그린 재현이 아닌 원 캐릭터 이미지 그대로 쓰기
+avoid_en:
+- Ads or commercial videos (artist's copyright, unlicensed use)
+- Using it as if it were a current trend
+- Using the original character image instead of your own redraw
+swap:
+  keep:
+  - 포즈
+  change: []
+edit:
+  layout: sticker
+  sec: 1.5
+  audio: none
+  note: 스티커 크기로 1.5초. 다들 난리인 컷 구석에 캐릭터를 얹는다. 소리 없음. 낡은 밈이라 사용 전 알리고 상업 영상엔 쓰지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+risk:
+  level: high
+  note: 작가가 무단 상업 사용에 저작권을 주장한 적이 있고, 2024년 유행이라 낡았어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - Phillip Banks(@PhillipBankss, 필립 뱅크스 — 그림 작가)
+  works:
+  - My New Character 그림(2023-10-04, X·인스타)
+  situations:
+  - 아무렇지 않은 척
+  - 여유
+  - 쿨한 태도
+  - 무심
+  - 갈등 완화
+  - TikTok 슬라이드쇼
+  see:
+  - 강아지
+  - 동물
+  - 스웨터
+  - 청바지
+  - 손 넣은 자세
+  topic:
+  - 동물
+  - 캐릭터
+  - 인터넷 문화
+  - 표정 짤
+  find:
+  - 여유로운 강아지
+  - 회색 스웨터 강아지
+  - 쿨한 강아지
+  - 태평한 개
+  - 아무 걱정 없는 캐릭터
+  - 손 주머니에 넣은 개
+  - 느긋한 강아지 그림
+  - 무심한 강아지
+variants:
+- text: Gta) 제이슨은 chill guy 그 자체임
+  note: 루리웹 유머 게시판 글 제목, 게임 캐릭터가 태평하다는 뜻으로
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/77513047
+  best: true
+  text_en: GTA) Jason is the very definition of a chill guy
+  note_en: Ruliweb humor post title; a laid-back game character
+- text: My new character. His whole deal is he's a chill guy that lowkey doesn't give a fuck.
+  note: 2023-10-04 원작 트윗 캡션
+  src: https://knowyourmeme.com/memes/just-a-chill-guy-my-new-character
+  use: false
+- text: my new character. his whole deal is he's a jolly guy who highkey wishes you a merry Christmas
+  note: 2023-12-23 작가 본인의 크리스마스 변형
+  src: https://knowyourmeme.com/memes/just-a-chill-guy-my-new-character
+  note_en: 'Know Your Meme: 2023-12-23 the artist''s own Christmas version'
+- text: Chill Guy는 차가 미끄러져도 당황하지 않지...
+  note: 루리웹 마이피 글 제목
+  src: https://mypi.ruliweb.com/mypi.htm?num=9663&nid=5180742
+  text_en: Chill Guy doesn't panic even when the car skids...
+  note_en: Ruliweb MyPi post title

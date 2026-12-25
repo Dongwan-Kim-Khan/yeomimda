@@ -1,0 +1,105 @@
+id: kagongjok
+name:
+  ko: 카공족
+  en: Ka-gong-jok (Cafe study crowd)
+aliases:
+- 카공
+- 카페 공부족
+kind: line
+origin:
+  region: kr
+  source: 한국 카페 문화·신조어
+  year: null
+  who: null
+  line: 카공족
+  look: 카페 테이블에 노트북·태블릿·책을 펼쳐 두고 오래 머무는 모습
+  verified: web
+  src: https://namu.wiki/w/%EC%B9%B4%EA%B3%B5%EC%A1%B1
+  src2: https://health.chosun.com/site/data/html_dir/2024/04/18/2024041802275.html
+fetch:
+  query:
+  - 카공족 뜻
+  - 노스터디존 카공족
+  urls: []
+  local: null
+meaning: 카페에서 장시간 공부하거나 작업하는 사람들
+explain: ‘카페’와 ‘공부’, 사람을 가리키는 ‘-족(族)’을 합쳐 만든 말이다. 콘센트와 와이파이를 무료로 제공하는 대형 프랜차이즈 카페가 자리 잡으면서 늘었다. 시험 기간이나 취업 준비 때
+  적당한 소음 속에서 집중하려는 사람들을 부르거나, 장시간 자리 차지 갈등을 말할 때 쓴다.
+meaning_en: A blend of 'cafe,' 'study,' and '-jok' (crowd) describing people who spend hours studying or working
+  in coffee shops.
+emotion:
+- 일상
+- 집중
+- 공감
+- 논쟁
+use_when:
+- 도서관이 너무 조용해 집중이 안 되어 카페 콘센트 자리를 찾을 때
+- 시험 기간마다 노트북 가방을 메고 단골 커피숍으로 향할 때
+- 음료 한 잔으로 오래 앉아 눈치가 보이는 상황을 털어놓을 때
+- ‘노스터디존’ 안내문을 보고 어디서 공부할지 고민할 때
+use_when_en:
+- When the library feels too quiet and you hunt for an outlet at a cafe
+- When packing a laptop to head to your go-to cafe during exams
+- When joking about feeling awkward lingering over one drink
+- When spotting a 'No Study Zone' sign and figuring out where to go
+avoid:
+- 단순히 잠깐 책 읽는 손님까지 무작정 비난하는 표현
+- 특정 자영업자나 손님의 얼굴을 찍어 올리는 저격 영상
+avoid_en:
+- Sweeping attacks aimed at every customer who opens a book briefly
+- Call-out videos filming specific shop owners or patrons without consent
+swap:
+  keep:
+  - 카페·공부·무리 조합
+  change:
+  - 카공 대상(시험, 취준, 코딩, 과제 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 노트북·음료·시계 타임랩스 위에 붙이면 설명 없이도 바로 읽힌다.
+  example:
+    situation: 시험 전날 음료 한 잔 시켜 두고 세 시간째 타이핑하는 자신을 돌아볼 때
+    text: 눈치 보여서 추가 주문하는 카공족의 삶
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 흔한 일상 신조어지만, 실제 갈등 소재로 쓸 때는 한쪽을 일방적으로 몰아가지 않도록 조심해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 시험 공부
+  - 과제
+  - 자리 갈등
+  - 집중
+  see:
+  - 카페 테이블
+  - 노트북
+  - 콘센트 자리
+  topic:
+  - 줄임말·신조어
+  - 학교
+  - 시험
+  - 회사
+  - 음식
+  from:
+  - 카페 문화
+  find:
+  - 카페에서 오래 공부하는 사람 부르는 말
+  - 커피숍에 노트북 펴고 죽치는 무리
+  - 노스터디존 생기는 이유 관련 단어
+  - 도서관 대신 카페 가는 사람 신조어
+  - 콘센트 자리 찾는 대학생 표현

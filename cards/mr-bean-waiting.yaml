@@ -1,0 +1,116 @@
+id: mr-bean-waiting
+name:
+  ko: 기다리는 미스터 빈
+  en: Mr. Bean Waiting
+aliases:
+- 미스터 빈 기다리는 짤
+- 미스터 빈 길가
+- 유채밭 미스터 빈
+- Mr Bean waiting meme
+- 미스터 빈 누워서 기다림
+kind: scene
+origin:
+  region: global
+  source: 미스터 빈의 홀리데이 (영화)
+  year: 2007
+  who: 미스터 빈(로완 앳킨슨 분)
+  line: null
+  look: 노란 꽃밭 옆 도로가에서 정장 차림의 남자가 시계를 보다가 주저앉고 끝내 바닥에 드러눕는 장면
+  verified: checked
+  src: https://knowyourmeme.com/memes/mr-bean-waiting
+  src2: https://namu.wiki/w/%EB%AF%B8%EC%8A%A4%ED%84%B0%20%EB%B9%88%EC%9D%98%20%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4
+fetch:
+  query:
+  - 미스터 빈 기다리는 밈
+  - mr bean waiting meme
+  urls:
+  - url: https://www.youtube.com/watch?v=nvoJ6cMUV5E
+    start: '0:03.0'
+    end: '0:10.3'
+    note: 꽃밭 옆 도로가에서 기다리다 눕는 미스터 빈 장면
+  local: null
+meaning: 오지 않는 무언가를 하염없이 기다리는 모습
+explain: 영화 〈미스터 빈의 홀리데이〉에서 미스터 빈이 노란 꽃밭 옆 도로가에서 지나가는 차를 기다리다 지쳐 눕는 장면이다. 2016년쯤부터 기다리는 상황을 말하는 밈으로 쓰이기 시작했다. 답장이나
+  결과를 오래 기다릴 때 쓴다.
+meaning_en: Mr. Bean waiting by a roadside until he lies down, used when you wait forever for something that never
+  comes.
+emotion:
+- 기다림
+- 지침
+- 허탈
+- 웃김
+use_when:
+- 교수님 성적 발표가 올라오기만 기다리고 있을 때
+- 카톡 답장을 세 시간째 기다리고 있을 때
+- 인턴 지원 결과가 안 나와 메일함만 새로고침할 때
+- 친구가 '5분 뒤 도착'이라 했는데 30분이 지났을 때
+use_when_en:
+- When you keep waiting for the professor to post grades
+- When you've been waiting three hours for a text reply
+- When you refresh your inbox for internship results that never come
+- When a friend said 'five minutes away' thirty minutes ago
+avoid:
+- 실제로 구조를 기다리는 사고·재난 상황
+- 아픈 사람의 응급 대기 영상
+- 광고·공모전에 영화 장면 그대로 쓰기
+avoid_en:
+- Real accidents or disasters where people await rescue
+- Videos of sick people waiting for emergency care
+- Using the film clip as is in ads or contests
+swap:
+  keep:
+  - 시계를 보다 눕는 순서
+  - 멀리서 잡은 넓은 구도
+  change:
+  - 기다리는 대상
+edit:
+  layout: hero
+  sec: 7.5
+  audio: original
+  note: '5~7초, 소리 없이 쓴다. 앞에 기다리는 대상(예: 메일함)을 1초 먼저 보여 준다.'
+  example:
+    situation: 합격 발표 시간만 계속 기다리고 있을 때
+    text: 기다리는 중...
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 로완 앳킨슨
+  works:
+  - 미스터 빈의 홀리데이
+  - 미스터 빈
+  situations:
+  - 기다림
+  - 지침
+  - 답장 없음
+  - 결과 대기
+  see:
+  - 노란 꽃밭
+  - 도로
+  - 정장 남자
+  - 시계 보기
+  - 누운 사람
+  topic:
+  - 영화
+  - 영어권 밈
+  - 표정 짤
+  from:
+  - 미스터 빈의 홀리데이
+  find:
+  - 꽃밭 앞에 누워 있는 남자
+  - 길가에서 기다리다 눕는 짤
+  - 시계 보는 정장 남자 밈
+  - 미스터 빈 짤
+  - 기다리다 지친 짤

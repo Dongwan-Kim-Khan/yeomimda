@@ -1,0 +1,111 @@
+id: mian-amanai
+name:
+  ko: 미안, 아마나이
+  en: Gomen, Amanai (Throughout Heaven and Earth)
+aliases:
+- GOMEN AMANAI
+- 천상천하 유아독존
+- 미안하다 아마나이
+kind: scene
+origin:
+  region: global
+  source: 애니 〈주술회전〉 2기(회옥·옥절 편)
+  year: 2023
+  who: 고죠 사토루
+  line: 미안, 아마나이. 난 지금 널 위해 화를 내는 게 아니야. 아무도 미워하지 않아. 지금은 그저 한없이 이 세계가 유쾌하다. 천상천하 유아독존.
+  look: 각성한 고죠 사토루가 공중에 떠오른 채 하늘을 올려다보며 도취된 표정으로 독백하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EA%B3%A0%EC%A3%A0%20%EC%82%AC%ED%86%A0%EB%A3%A8/%EB%B0%88
+  src2: https://arca.live/b/hkstarrail/173793711
+fetch:
+  query:
+  - 주술회전 고죠 사토루 미안 아마나이 천상천하
+  - GOMEN AMANAI
+  urls:
+  - url: https://www.youtube.com/watch?v=obz_1xGHcLA
+    start: '0:04.3'
+    end: '0:15.8'
+    note: 고죠 사토루가 '미안, 아마나이'부터 독백하고 공중에 떠 손을 드는 장면
+  local: null
+meaning: 혼자 해탈하거나 붕 떠서 유쾌해진 상태를 과장하는 말
+explain: 애니 〈주술회전〉 2기에서 각성한 고죠 사토루가 공중에 떠서 읊는 독백이다. 한국에서는 긴 복붙 밈으로, 해외에서는 'GOMEN AMANAI'로 비슷한 자세의 영상에 얹는 밈으로 퍼졌다.
+  현실 감각을 잃고 혼자 상쾌하게 해탈했을 때 쓴다.
+meaning_en: Satoru Gojo's floating enlightenment monologue from Jujutsu Kaisen Season 2, used as a copypasta and
+  floating-pose reel meme for absurd transcendence.
+emotion:
+- 해탈
+- 황당
+- 과장
+- 웃김
+use_when:
+- 밤샘 시험 끝나고 오전 10시에 학교 잔디밭에 누워 하늘을 볼 때
+- 월요일 반차를 쓰고 평일 낮 침대에 눕는 순간
+- 아르바이트 마지막 날 시급 정산까지 끝내고 퇴근할 때
+- 연속 패배 뒤 마음을 완전히 비우고 오히려 기분이 좋아졌을 때
+use_when_en:
+- When you lie on campus grass staring at the sky after finishing an all-nighter exam
+- When you take Monday off and collapse onto your bed at noon
+- When you clock out of your very last shift at a part-time job
+- When a losing streak finally breaks you into eerie inner peace
+avoid:
+- 실제 추모나 슬픈 사고 소식에 장난 댓글로 붙이는 경우
+- 광고·공모전에 애니메이션 장면과 OST 그대로 쓰기
+avoid_en:
+- Posting it as a joke comment under real memorials or tragedies
+- Using the anime clip and OST directly in ads or contests
+swap:
+  keep:
+  - 공중에 뜬 듯 하늘을 보는 구도
+  - 진지하고 느릿한 독백 톤
+  change:
+  - 앞부분의 호칭('아마나이')
+  - 해탈하게 만든 상황
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 잔잔한 피아노 톤과 함께 하늘을 보는 슬로모션 3~5초에 대사를 천천히 자막으로 얹는다.
+  example:
+    situation: 기말고사 마지막 답안지 내고 교문 나왔을 때
+    text: 미안, 학점. 난 지금 널 위해 화를 내는 게 아니야
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션 장면과 배경음악이라 저작권은 제작사와 음원사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 고죠 사토루
+  works:
+  - 주술회전
+  situations:
+  - 해탈
+  - 종강
+  - 퇴사
+  - 복붙
+  - 공중 부양
+  see:
+  - 하늘 보는 남자
+  - 공중에 뜬 자세
+  - 빛나는 효과
+  topic:
+  - 애니·만화
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 주술회전
+  find:
+  - 천상천하 유아독존 고죠
+  - 공중에 떠서 하늘 보는 애니 짤
+  - 미안 아마나이 복붙
+  - 이 세계가 유쾌하다

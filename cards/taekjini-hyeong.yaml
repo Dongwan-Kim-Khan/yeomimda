@@ -1,0 +1,110 @@
+id: taekjini-hyeong
+name:
+  ko: 택진이 형, 밤샜어요?
+  en: Taek-jin hyung, did you pull an all-nighter?
+aliases:
+- 택진이형
+- 일찍 일어나 일하고 있어요
+kind: line
+origin:
+  region: kr
+  source: 리니지2M 출시 전 광고 (엔씨소프트)
+  year: 2019
+  who: 김택진(엔씨소프트 대표), 어린이 출연자
+  line: 택진이 형, 밤샜어요?
+  look: 어린이가 전화를 걸어 밤샜냐고 묻고, 엔씨소프트 대표가 목소리로 답하는 게임 광고
+  verified: web
+  src: https://www.joongang.co.kr/article/23917780
+  src2: https://www.asiae.co.kr/article/2020111320451837962
+fetch:
+  query:
+  - 리니지2M 택진이형 밤샜어요
+  urls: []
+  local: null
+meaning: 야근이나 출시 준비로 바쁜 사람에게 건네는 짓궂은 안부
+explain: 2019년 게임 〈리니지2M〉 광고에서 어린이가 엔씨소프트 김택진 대표에게 전화해 '택진이 형, 밤샜어요?'라고 묻고, 대표가 '일찍 일어나 일하고 있어요'라고 답한 데서 나왔다. 야근이나
+  마감에 매달린 사람을 놀릴 때 쓴다.
+meaning_en: A cheeky check-in from a Korean game ad asking the company CEO if he stayed up all night, used to tease
+  anyone grinding through late-night work or waiting on a release.
+emotion:
+- 능청
+- 장난
+- 놀림
+use_when:
+- 시험 기간에 밤새 공부하고 도서관에서 나오는 친구와 마주쳤을 때
+- 팀장이 새벽 4시에 회의 자료를 메신저에 올렸을 때
+- 업데이트 공지가 계속 미뤄지는 게임 운영자를 부를 때
+- 자취방 불이 아침까지 켜져 있는 룸메이트를 볼 때
+use_when_en:
+- When you bump into a friend leaving the library after studying all night
+- When your team lead posts meeting slides in chat at 4 a.m.
+- When calling out a game operator whose patch keeps getting delayed
+- When your roommate's bedroom light is still on in the morning
+avoid:
+- 진짜 과로나 건강 악화로 고생하는 동료에게 장난치기
+- 엔씨소프트 광고 영상이나 음성을 허가 없이 상업 영상에 쓰기
+avoid_en:
+- Joking about someone who is genuinely exhausted or ill from overwork
+- Reusing the original game ad clip in commercial videos without permission
+swap:
+  keep:
+  - 친근하게 형으로 부르는 호칭
+  - 밤샜냐는 질문 투
+  change:
+  - 상대방 이름
+  - 기다리는 결과물
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 밤샘 인증샷이나 새벽 카톡 캡처 위에 질문 자막으로 얹고, 다음 컷에 지친 얼굴을 붙이면 리듬이 산다.
+  example:
+    situation: 마감 직전까지 코드 고친 선배를 아침에 만났을 때
+    text: ○○이 형, 밤샜어요?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 말투만 글로 쓰기는 괜찮지만, 원본 광고 영상은 게임사 저작권이 걸려 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 리니지2M
+  situations:
+  - 야근
+  - 밤샘
+  - 출시 대기
+  - 장난
+  see:
+  - 밤 회사 건물
+  - 남자
+  - 전화 통화
+  topic:
+  - 광고
+  - 게임
+  - 회사
+  - 말투·대사
+  from:
+  - 리니지2M
+  find:
+  - 택진이 형
+  - 리니지2M 광고
+  - 밤샜어요 드립
+  - 일찍 일어나 일하고 있어요
+  - 대표님 야근 밈
+variants:
+- text: 택진이형 '밤샘' 보람있네
+  note: 조선비즈 리니지2M 매출 1위 기사 제목
+  src: https://biz.chosun.com/site/data/html_dir/2019/12/01/2019120101632.html
+  text_en: Taek-jin hyung's all-nighter paid off
+  note_en: 'Chosun Biz headline on Lineage 2M hitting #1 revenue'

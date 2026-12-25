@@ -1,0 +1,104 @@
+id: jinsireun-hana
+name:
+  ko: 진실은 언제나 하나!
+  en: There Is Always Only One Truth! (Detective Conan)
+aliases:
+- 코난 진실은 언제나 하나
+- 신지츠와 이츠모 히토츠
+- 진실은 언제나 단 하나
+kind: line
+origin:
+  region: global
+  source: 명탐정 코난 (TV 애니·극장판)
+  year: 1996
+  who: 에도가와 코난(쿠도 신이치)
+  line: 진실은 언제나 하나!
+  look: 검지 손가락을 들어 올리며 자신 있게 가리키는 포즈
+  verified: web
+  src: https://namu.wiki/w/%EC%97%90%EB%8F%84%EA%B0%80%EC%99%80%20%EC%BD%94%EB%82%9C
+  src2: https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%88%B8%E5%B7%9D%E3%82%B3%E3%83%8A%E3%83%B3
+fetch:
+  query:
+  - 명탐정 코난 진실은 언제나 하나
+  - 코난 명대사
+  urls: []
+  local: null
+meaning: 뻔한 사실이나 사소한 비밀을 추리물처럼 거창하게 밝힐 때 쓰는 말
+explain: 추리 만화·애니메이션 〈명탐정 코난〉 주인공의 대표 대사다. 일본어 원문은 '真実はいつもひとつ！'이며, 한국어 더빙판 인트로 등에서도 그대로 쓰인다. 친구의 뻔한 거짓말을 캐내거나 사라진
+  간식 범인을 추리물처럼 밝힐 때 쓴다.
+meaning_en: Detective Conan's signature catchphrase, used playfully when solving tiny everyday mysteries.
+emotion:
+- 자신감
+- 추리
+- 장난
+use_when:
+- 냉장고에 넣어 둔 내 케이크를 동생이 먹은 흔적을 찾았을 때
+- 단체 대화에서 누가 약속을 늦게 잡았는지 대화 기록을 찾아냈을 때
+- 친구들이 헷갈려 하는 회계 정산 오류를 딱 집어냈을 때
+- 고양이가 소파를 긁어 둔 정황을 발견하고 지목할 때
+use_when_en:
+- Finding crumbs that prove your sibling ate your cake
+- Scrolling through chat history to prove who was actually late
+- Spotting the exact math mistake in a group bill
+- Catching your cat red-handed by the scratched sofa
+avoid:
+- 근거 없이 사람을 범인으로 몰아가는 글
+- 애니메이션 화면이나 주제곡을 허가 없이 그대로 넣을 때
+avoid_en:
+- Accusing real people of wrongdoing without proof
+- Using anime footage or theme music without permission
+swap:
+  keep:
+  - 손가락을 치켜드는 추리 포즈
+  - 또렷한 외침 톤
+  change:
+  - 밝혀내는 사소한 진실
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 정답이나 증거를 보여 주기 바로 직전에 끊어 치듯 자막을 넣는다.
+  example:
+    situation: 리모컨이 없어진 줄 알았는데 아빠 소파 쿠션 밑에서 나왔을 때
+    text: 진실은 언제나 하나!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션 대표 대사와 화면·음악이라 클립을 그대로 쓰면 저작권 문제가 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 에도가와 코난
+  works:
+  - 명탐정 코난
+  situations:
+  - 추리
+  - 발견
+  - 폭로
+  - 장난
+  see:
+  - 안경 쓴 소년
+  - 손가락 치켜들기
+  - 탐정 포즈
+  topic:
+  - 애니·만화
+  - 일본 밈
+  - 말투·대사
+  from:
+  - 명탐정 코난
+  find:
+  - 코난 손가락질 대사
+  - 몸은 작아졌어도 두뇌는 그대로
+  - 탐정 명대사
+  - 범인 밝히는 말

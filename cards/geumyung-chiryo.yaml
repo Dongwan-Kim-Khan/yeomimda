@@ -1,0 +1,121 @@
+id: geumyung-chiryo
+name:
+  ko: 금융치료
+  en: Financial Therapy (Geumyung Chiryo)
+aliases:
+- 금융 치료
+kind: line
+origin:
+  source: 온라인 커뮤니티 신조어
+  year: null
+  who: null
+  line: 금융치료
+  look: 입금 알림·보너스 화면을 보며 표정이 180도 밝아지는 대비 컷이나 자막으로 쓰임.
+  verified: web
+  src: https://namu.wiki/w/%EA%B8%88%EC%9C%B5%EC%B9%98%EB%A3%8C
+  src2: https://www.labortoday.co.kr/news/articleView.html?idxno=233126
+fetch:
+  query:
+  - 금융치료 뜻
+  - 금융치료 짤
+  urls: []
+  local: null
+meaning: 돈이 들어오거나 물게 해서 문제가 싹 낫는다는 말
+explain: 돈을 치료약에 빗댄 신조어다. 월급이나 보너스가 들어와 일하기 싫던 마음이 풀릴 때, 또는 잘못한 사람에게 배상금이나 벌금을 물려 정신 차리게 할 때 쓴다.
+meaning_en: '''Financial therapy'' — money coming in, or being made to pay, instantly fixes the problem'
+emotion:
+- 기쁨
+- 안도
+- 냉소
+use_when:
+- 그만두겠다던 알바를 주휴수당 들어온 날 더 하겠다고 할 때
+- 월요일 아침 최악이었는데 환급금 문자가 왔을 때
+- 무단 주차한 차에 과태료가 붙은 걸 보고 속이 풀릴 때
+- 팀플 과제로 지친 날 생각 못 한 용돈이 들어올 때
+use_when_en:
+- When you were quitting until the holiday pay landed
+- When a tax refund text saves a terrible Monday
+- When the illegally parked car finally gets a fine
+- When surprise pocket money arrives after a group project
+avoid:
+- 타인에게 과도한 벌금·소송을 부추기는 맥락으로 오해되게 쓰기
+avoid_en:
+- Using it so it seems to push excessive fines or lawsuits on others
+swap:
+  keep:
+  - 돈이 감정·태도를 즉시 치료한다는 과장된 표현
+  change:
+  - 치료 대상(월요병, 야근병 등)을 앞에 붙여 활용
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 축 처진 얼굴 컷에 입금 알림 소리를 넣고, 바로 다음 컷을 환하게 웃는 얼굴로 바꾼다.
+  example:
+    situation: 퇴근 5분 전에 상사가 잠깐 시간 돼요 함
+    text: 이건 금융치료 말고는 약이 없음
+    situation_en: Boss says 'got a minute?' 5 min before quitting time
+    text_en: No cure for this except 금융치료 (money therapy)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 월급
+  - 보너스
+  - 스트레스
+  - 인턴
+  - 야근
+  see:
+  - 돈
+  - 입금 알림
+  - 휴대폰
+  topic:
+  - 돈
+  - 회사
+  - 줄임말·신조어
+  find:
+  - 월급 들어오면 기분 좋음
+  - 입금되니까 표정 밝아짐
+  - 돈 들어오자 우울 해결
+  - 보너스 받은 표정
+  - 돈이 약이다
+  - 스트레스 풀리는 돈
+  - 표정 180도 바뀜
+  - 통장 입금 알림
+variants:
+- text: 차량 블랙박스로 신호위반범에게 금융치료 처방을 떼주었다
+  note: 신고·과태료 처분을 빗댄 용법 예시
+  src: https://namu.wiki/w/%EA%B8%88%EC%9C%B5%EC%B9%98%EB%A3%8C
+  best: true
+  text_en: I prescribed 금융치료 (financial therapy) to a red-light runner with my dashcam
+  note_en: 'Namuwiki ''negative sense'': example for reports and fines'
+- text: 일하기 싫어서 사직서를 낼까 고민하고 있었는데 월급날에 생각지도 못한 보너스가 들어오니까 금융치료가 되었다.
+  note: 예상 밖 보너스로 일하기 싫던 마음이 사라질 때의 용법 예시
+  src: https://namu.wiki/w/%EA%B8%88%EC%9C%B5%EC%B9%98%EB%A3%8C
+  text_en: I was about to quit, but a surprise payday bonus was my 금융치료 (financial therapy).
+  note_en: Namuwiki "positive sense" usage example
+- text: 상대방이 음주운전으로 내 차를 들이받아서 금융치료를 시켜줬다.
+  note: 거액의 합의금·배상으로 상대가 대가를 치르게 할 때의 용법 예시
+  src: https://namu.wiki/w/%EA%B8%88%EC%9C%B5%EC%B9%98%EB%A3%8C
+  text_en: The other driver hit my car drunk, so I gave them 금융치료 (made them pay up).
+  note_en: 'Namuwiki ''negative sense'' example: making someone pay'
+- text: 억대의 빚을 내서 산 A코인이 거품붕괴와 함께 10분의 1로 폭락해 금융치료를 당했다.
+  note: 투자 손실로 정신을 차리게 된 상황을 자조하는 용법 예시
+  src: https://namu.wiki/w/%EA%B8%88%EC%9C%B5%EC%B9%98%EB%A3%8C
+  text_en: 'Coin A, bought with huge debt, crashed to a tenth when the bubble burst: I got 금융치료 (financial therapy).'
+  note_en: 'Namuwiki, negative sense: sobered up by an investment loss'

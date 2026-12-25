@@ -1,0 +1,107 @@
+id: horangnabi-dance
+name:
+  ko: 호랑나비 춤
+  en: Horangnabi (Swallowtail Butterfly) Dance
+aliases:
+- 김흥국 춤
+- 호랑나비 막춤
+- 앗싸 호랑나비 춤
+kind: scene
+origin:
+  region: kr
+  source: 김흥국 〈호랑나비〉 (1989)
+  year: 1989
+  who: 김흥국
+  line: null
+  look: 분홍색 정장을 입고 콧수염을 기른 김흥국이 옛 가요 무대에서 팔을 휘저으며 몸을 흔드는 모습
+  verified: checked
+  src: https://namu.wiki/w/%ED%98%B8%EB%9E%91%EB%82%98%EB%B9%84(%EA%B9%80%ED%9D%A5%EA%B5%AD)
+  src2: https://www.mk.co.kr/news/hot-issues/9036713
+fetch:
+  query:
+  - 김흥국 호랑나비 KBS 가요톱10
+  - 호랑나비 춤
+  urls:
+  - url: https://www.youtube.com/watch?v=pKLg0YoGE5I
+    start: '1:25.0'
+    end: '1:31.0'
+    note: 'Again 가요톱10 : KBS KPOP Classic — 김흥국이 가요톱10 무대에서 팔을 휘저으며 춤추는 장면'
+  local: null
+meaning: 박자를 무시하듯 흐느적거리며 추는 유쾌한 막춤
+explain: 1989년 가수 김흥국이 부른 〈호랑나비〉의 안무다. 팔을 휘젓고 몸을 툭툭 던지는 동작이 개그 소재로 오래 기억됐고, 2019년에는 영화 〈조커〉의 계단 춤과 닮았다는 비교까지 화제가
+  됐다. 엉성하고 흥 넘치는 막춤이나 억지 세리머니 장면에 쓴다.
+meaning_en: Kim Heung-guk's iconic 1989 floppy freestyle dance, revived online in 2019 when Koreans compared it
+  to Joker's stair dance.
+emotion:
+- 흥
+- 엉성
+- 웃김
+use_when:
+- 노래방에서 박자 맞추기 포기하고 몸만 흔들 때
+- 계단에서 흥이 올라 휘청휘청 춤추며 내려올 때
+- 알바 마감 청소가 끝나고 기분만 과장되게 띄울 때
+- 내향인이 어쩔 수 없이 장기자랑 무대에 불려 나왔을 때
+use_when_en:
+- When giving up on the beat at karaoke and just flailing around
+- When wobbling and dancing your way down a staircase
+- When wildly exaggerating your relief after closing shift cleanup
+- When an introvert gets forced onto a talent-show stage
+avoid:
+- 원본 방송 화면이나 음원을 상업 광고에 무단 사용
+- 가벼운 막춤과 어울리지 않는 엄숙한 행사
+avoid_en:
+- Using the original broadcast clip or song in commercial ads without rights
+- Solemn events unsuited for goofy dancing
+swap:
+  keep:
+  - 영혼 없이 흐느적거리는 팔 동작
+  - 어설픈 계단·무대 포즈
+  change:
+  - 막춤 추는 인물이나 장소
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 팔을 휘젓는 2~3초에 슬로모션을 살짝 걸면 조커 패러디 느낌이 난다.
+  example:
+    situation: 회식 2차에서 아무도 안 시켰는데 구석에서 흔들 때
+    text: 호랑나비 빙의
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 방송 무대 영상과 음원에 저작권이 있어 상업적 사용은 조심해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김흥국
+  works:
+  - 호랑나비
+  situations:
+  - 막춤
+  - 흥
+  - 장기자랑
+  - 엉성함
+  see:
+  - 콧수염
+  - 팔 휘젓기
+  - 옛날 가요 무대
+  topic:
+  - 노래
+  - 춤
+  from:
+  - 호랑나비
+  find:
+  - 김흥국 흐느적거리는 춤
+  - 조커 계단 춤이랑 닮은 한국 춤
+  - 1989년 콧수염 가수 막춤
+  - 노래방 막춤 원조

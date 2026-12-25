@@ -1,0 +1,101 @@
+id: dapjeongneo
+name:
+  ko: 답정너
+  en: Dapjeongneo (Answer already decided)
+aliases:
+- 답은 정해져 있고 너는 대답만 하면 돼
+- 답정넌
+kind: line
+origin:
+  region: kr
+  source: 온라인 커뮤니티·SNS (줄임말 신조어)
+  year: null
+  who: null
+  line: 답은 정해져 있고 너는 대답만 하면 돼
+  look: 질문하는 척하지만 이미 원하는 칭찬이나 결론이 정해진 대화
+  verified: web
+  src: https://namu.wiki/w/%EB%8B%B5%EC%A0%95%EB%84%88
+  src2: http://www.sisunnews.co.kr/news/articleView.html?idxno=3143
+fetch:
+  query:
+  - 답정너 뜻 퇴치법
+  urls: []
+  local: null
+meaning: 원하는 답을 정해 놓고 상대에게 그대로 말하게 하는 사람이나 화법
+explain: '''답은 정해져 있고 너는 대답만 하면 돼''를 줄인 말로, 2010년대 초 온라인 커뮤니티에서 쓰이며 퍼졌다. 은근히 자랑하면서 칭찬을 유도하거나 결론을 이미 내려놓고 동의만 요구하는
+  말투를 가리킨다. 질문인 척하지만 정해진 반응만 기다리는 상대를 꼬집을 때 쓴다.'
+meaning_en: Short for 'the answer is already set, you just need to say it,' describing someone fishing for compliments
+  or demanding a predetermined reply.
+emotion:
+- 답답함
+- 어이없음
+- 피곤함
+use_when:
+- 친구가 잘 나온 셀카를 올리며 못생기지 않았냐고 물을 때
+- 이미 살 물건을 결제하기 직전에 '이거 살까 말까?' 하고 물어올 때
+- 회의에서 결론을 다 정해 둔 채 팀원 의견을 묻는 척할 때
+- 누가 '나 살쪘지?' 하고 물으며 아니라는 말만 기다릴 때
+use_when_en:
+- When a friend posts a flattering selfie asking if they look ugly
+- When someone asks 'should I buy this?' while already holding their card
+- When a leader pretends to ask for team input after deciding the outcome
+- When someone asks 'I've gained weight, haven't I?' and waits only to hear no
+avoid:
+- 정말 조언이 필요해서 진지하게 고민을 털어놓는 친구에게 놀리듯 쓰기
+- 갈등 중인 상대를 몰아세우는 대화
+avoid_en:
+- Mocking a friend who is genuinely seeking advice
+- Escalating an active conflict by labeling the other person
+swap:
+  keep:
+  - '''답정너''라는 세 글자 압축'
+  change:
+  - 누가 어떤 대답을 바라는지
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 질문과 속마음을 대비시키는 자막이나 카톡 대화 연출에 넣으면 바로 읽힌다.
+  example:
+    situation: 친구가 '나 이번에 좀 꾸몄는데 별로지?' 하며 기대할 때
+    text: 또 답정너 시작이네
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 오래 쓰여 온 신조어라 저작권 부담 없이 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 칭찬 유도
+  - 자랑
+  - 형식적 질문
+  - 답답함
+  see:
+  - 채팅 화면
+  - 글자
+  - 말풍선
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 연애
+  - 친구
+  from:
+  - 온라인 커뮤니티
+  find:
+  - 답은 정해져 있어
+  - 칭찬 유도하는 친구
+  - 결론 정해놓고 묻기
+  - 메시지 전송 실패 답정너

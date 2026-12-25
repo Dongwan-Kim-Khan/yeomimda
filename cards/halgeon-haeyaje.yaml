@@ -1,0 +1,105 @@
+id: halgeon-haeyaje
+name:
+  ko: 할 건 해야제
+  en: Still gotta do my stuff (halgeon haeyaje)
+aliases:
+- 할 건 해야지
+kind: line
+origin:
+  region: kr
+  source: 메이플스토리 갤러리에서 퍼진 말
+  year: 2024
+  who: ''
+  line: 할 건 해야제..
+  look: (정해진 장면 없음)
+  verified: web
+  src: https://www.dogdrip.net/532332566
+  src2: https://arca.live/b/leagueoflegends/191239543
+fetch:
+  query:
+  - 할건 해야제
+  - 할건해야제 메갤
+  urls: []
+  local: null
+meaning: 불만이 있어도 할 일은 하고 보는 체념
+explain: 메이플스토리 갤러리 이용자들이 확률 조작 보상을 기다리면서도 '사료가 안 나와도 할 건 해야제..' 하며 일일 숙제를 하던 데서 퍼진 말. 투덜대면서도 결국 할 일을 할 때 쓴다.
+meaning_en: A resigned 'still gotta do what I gotta do', said while grumbling but doing the routine anyway.
+emotion:
+- 체념
+- 덤덤
+- 웃김
+use_when:
+- 시험을 망쳤는데 다음 날 과제 마감이 있어 노트북을 다시 열 때
+- 게임 운영에 화가 난 채로 일일 퀘스트를 돌릴 때
+- 알바에서 한 소리 듣고도 마감 청소를 끝까지 할 때
+- 감기 기운이 있는데 빨래통이 넘쳐 세탁기를 돌릴 때
+use_when_en:
+- When you bombed an exam but open your laptop again for tomorrow's deadline
+- When you're mad at a game's operators but run your dailies anyway
+- When you got scolded at work and still finish the closing cleanup
+- When you feel a cold coming on but the laundry basket is overflowing
+avoid:
+- 몸이 많이 아프다는 사람에게 일을 시키며 하는 말
+- 진지하게 항의하는 사람의 말을 끊는 자리
+avoid_en:
+- Telling a really sick person to keep working
+- Cutting off someone who is seriously complaining
+swap:
+  keep:
+  - '''할 건 해야제'' 말투'
+  change:
+  - 앞에 붙는 안 좋은 일
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 작은 글씨로 화면 아래에. 풀 죽은 채 손은 일하는 장면에 붙인다.
+  example:
+    situation: 과제 점수에 충격받고도 다음 과제 파일을 열면서
+    text: 할 건 해야제..
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 게임 커뮤니티에서 나온 말투라 격식 있는 자리에는 안 맞아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 체념
+  - 할 일
+  - 불만
+  - 숙제
+  see:
+  - 게임
+  - 커뮤니티
+  - 투덜
+  - 루틴
+  topic:
+  - 게임
+  - 인터넷 문화
+  - 말투·대사
+  - 학교
+  - 회사
+  from:
+  - 메이플스토리 갤러리
+  find:
+  - 투덜대면서 할 일 하는 밈
+  - 사료 안 나와도 할 건 해야
+  - 그래도 해야지 체념
+  - 메갤 할 건
+variants:
+- text: 사료가 안나와도 할 건 해야제..
+  note: 메이플 이용자들의 말로 개드립에 소개
+  src: https://www.dogdrip.net/532332566
+  text_en: Even with no freebies, still gotta do my stuff..
+  note_en: Quoted on Dogdrip as what MapleStory players were saying

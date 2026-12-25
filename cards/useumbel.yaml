@@ -1,0 +1,122 @@
+id: useumbel
+name:
+  ko: 웃음벨
+  en: Laugh bell (instant laugh trigger)
+aliases:
+- 내 웃음벨
+- 웃음버튼
+- 웃음지뢰
+kind: scene
+origin:
+  region: kr
+  source: MBC 예능 〈진짜 사나이〉·군 병영 프로그램
+  year: 2005
+  who: 출연자·분대장
+  line: 웃음벨
+  look: 생활관 벽에 달린 벨을 누르자 병사들이 일제히 두 팔을 들고 크게 웃는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%9B%83%EC%9D%8C%EB%B2%A8
+  src2: https://www.newsen.com/news_view.php?uid=201402161857391210
+fetch:
+  query:
+  - 진짜 사나이 웃음벨
+  - 웃음벨 유래
+  urls:
+  - url: https://www.youtube.com/watch?v=5CPcNpa2RBY
+    start: '2:49.5'
+    end: '2:56.5'
+    note: MBCentertainment — 분대장이 웃음벨을 누르자 선임들이 일제히 박장대소하는 장면
+  local: null
+meaning: 보기만 해도 조건반사처럼 웃게 되는 대상
+explain: 2005년 뉴스에 처음 소개되고 2014년 MBC 〈진짜 사나이〉 특공대 편에도 나온 군 생활관 '웃음벨'에서 왔다. 종을 울리면 다 같이 크게 웃어야 하는 모습에서 유래해, 이제는 떠올리기만
+  해도 빵 터지는 사람·장면을 뜻할 때 쓴다.
+meaning_en: Originating from a military barracks 'laugh bell' shown on Korean TV where soldiers had to burst out
+  laughing on cue, now meaning anything that triggers instant laughter.
+emotion:
+- 폭소
+- 황당
+- 유쾌함
+use_when:
+- 눈만 마주쳐도 웃음이 터지는 친구를 소개할 때
+- 게임 캐릭터가 엉뚱한 실수만 반복해 볼 때마다 웃길 때
+- 노래방에서 음정이 매번 똑같이 꺾이는 친구를 놀릴 때
+- 영상에 특정 효과음이나 단어가 나오자마자 빵 터졌을 때
+use_when_en:
+- When introducing a friend who makes you laugh just by making eye contact
+- When a game character keeps making the same goofy mistake
+- When teasing a friend who always misses the same note at karaoke
+- When a certain sound cue or catchphrase instantly cracks you up
+avoid:
+- 진지한 추모나 사과가 필요한 상황
+- 외모·장애 때문에 당사자가 상처받을 만한 별명으로 쓰기
+avoid_en:
+- Serious memorials or apology contexts
+- Labeling someone's looks or disability in a hurtful way
+swap:
+  keep:
+  - 누르자마자 조건반사처럼 웃음이 터진다는 비유
+  change:
+  - 웃음벨이 되는 대상이나 상황
+edit:
+  layout: hero
+  sec: 7.0
+  audio: original
+  note: 벨 소리 효과음을 넣고 3~5초 짧게 편집하면 웃음 포인트가 또렷해진다.
+  example:
+    situation: 친구가 진지한 표정으로 발음이 꼬인 걸 떠올렸을 때
+    text: 아 진짜 내 웃음벨이다
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 예능 방송 장면이라 저작권은 방송사에 있고, 일반 출연자 이름은 넣지 않는 게 좋아요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 김수로
+  - 서경석
+  - 샘 해밍턴
+  - 박형식
+  works:
+  - 진짜 사나이
+  situations:
+  - 폭소
+  - 친구
+  - 조건반사
+  - 방송
+  see:
+  - 군복
+  - 생활관
+  - 벨
+  - 단체 웃음
+  topic:
+  - 예능
+  - 뉴스
+  - 말투·대사
+  from:
+  - 진짜 사나이
+  find:
+  - 종 치면 웃는 군대 짤
+  - 볼 때마다 웃긴 사람 밈
+  - 웃음버튼 비슷한 말
+  - 웃음지뢰 뜻
+variants:
+- text: 웃음버튼
+  note: 비슷한 뜻으로 일상에서 자주 바꿔 쓰는 말
+  src: https://ko.hinative.com/questions/18641668
+  text_en: Laugh button
+  note_en: Popular synonym used in everyday Korean slang
+- text: 웃음지뢰
+  note: 밟으면 웃음이 터진다는 뜻으로 함께 쓰이는 변형
+  src: https://ko.hinative.com/questions/18641668
+  text_en: Laugh landmine
+  note_en: Related slang for something that unexpectedly triggers laughter

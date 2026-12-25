@@ -1,0 +1,119 @@
+id: parrot-courtship
+name:
+  ko: 앵무새 구애 밈
+  en: null
+aliases:
+- 모란앵무 밈
+- 원주시 앵무새
+- 철망 앵무새
+- 일방적 구애
+kind: format
+origin:
+  region: global
+  source: 모란앵무 두 마리 영상이 먼저 인기를 끌었고, 2026-12-07 강원 원주시가 사람이 연기하는 직장 내 괴롭힘·성희롱 예방 영상으로 따라 만듦
+  note: 2026년 12월 강원 원주시는 직원들이 이 장면을 사람이 흉내 내는 영상을 찍어 직장 괴롭힘·성희롱을 막는 교육에 썼다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/307
+  src2: https://www.newsis.com/view/NISX20261207_0003898892
+fetch:
+  query:
+  - 앵무새 구애 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=g3qrIoaydU4
+    start: '0:00.0'
+    end: '0:15.0'
+    note: MBCNEWS — MBC 뉴스투데이 '앵무새로 변신한 공무원들'(43초, 2026-12-07). 0~15초가 원본 앵무새 구애 클립이고 15~28초는 원주시 공무원들의 재연. 원본 클립의
+      최초 업로더는 문서도 확인하지 못함. MBC 로고·자막이 얹힌 방송 화면이라 워터마크 주의.
+  - url: https://www.youtube.com/watch?v=vR9rY-OEGHI
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 한쪽만 들이대고 한쪽은 외면하는 앵무새 영상 밈
+explain: 모란앵무 두 마리를 담은 영상에서 나왔다. 한쪽은 몸을 흔들며 자꾸 붙는데 다른 쪽은 굳은 채 딴 데만 본다. 짝사랑이나 눈치 없는 들이댐처럼 두 사람의 온도 차가 큰 상황을 빗댈 때
+  쓴다.
+meaning_en: A video of one lovebird courting hard while the other looks away
+emotion:
+- 어색
+- 회피
+use_when:
+- 혼자만 열심히 들이대는데 상대는 눈길도 안 줄 때
+- 소개팅에서 계속 말을 걸어도 상대가 폰만 볼 때
+- 놀자고 조르는데 룸메가 이어폰만 끼고 있을 때
+- 단톡방에서 나 혼자만 신났을 때
+use_when_en:
+- When you keep coming on strong and get no glance back
+- When your blind date only looks at their phone while you talk
+- When your roommate keeps their earphones in while you beg to hang out
+- When you're the only one excited in the group chat
+avoid:
+- 성희롱·스토킹 피해를 가볍게 다루기
+- 한쪽만 들이대는 상황이 아닌 곳에 쓰기
+- 앵무새 영상을 허락 없이 크게 쓰기
+avoid_en:
+- Treating sexual harassment or stalking harm lightly
+- Using it where it isn't one side pushing and the other ignoring
+- Using the parrot video large without permission
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 신나서 말을 거는 사람과 무표정한 상대를 한 화면에 나란히 잡고, 양쪽 머리 위에 '나', '친구'를 적는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-12
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 강원 원주시 직장 내 괴롭힘·성희롱 예방 교육 영상(2026-12-07)
+  situations:
+  - 짝사랑
+  - 일방적 관심
+  - 온도 차
+  - 눈치 없음
+  - 답장 없음
+  - 직장 내 괴롭힘 예방
+  - 공공기관 패러디
+  - 동물
+  see:
+  - 앵무새
+  - 새장
+  - 새
+  - 동물
+  topic:
+  - 동물
+  - 회사
+  find:
+  - 일방적 구애
+  - 춤추는 앵무새
+  - 무표정한 새
+  - 새장 속 두 마리
+  - 따라다니는 새
+  - 무시당하는 새
+  - 귀여운 새
+  - 구애 춤
+variants:
+- text: 일방적 구애 앵무새, 알고 보니 직장 내 괴롭힘?
+  note: 기사 제목, 원주시가 밈을 따라 한 예방 영상
+  text_en: The one-sided courting parrot turns out to be workplace harassment?
+  note_en: News headline on Wonju City's training video parodying the meme
+  src: https://www.kinn.co.kr/news/article.html?no=845062
+  best: true

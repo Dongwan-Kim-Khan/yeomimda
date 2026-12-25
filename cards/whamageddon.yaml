@@ -1,0 +1,103 @@
+id: whamageddon
+name:
+  ko: 웸마겟돈
+  en: Whamageddon
+aliases:
+- Whamageddon
+- 왬마겟돈
+- 라스트 크리스마스 안 듣기 챌린지
+kind: format
+origin:
+  region: global
+  source: Wham! 〈Last Christmas〉를 피하는 온라인 놀이
+  year: 2009
+  who: ''
+  line: null
+  look: 캐럴이 들리자 귀를 막거나 가게에서 뛰쳐나가는 구도
+  verified: web
+  src: https://en.wikipedia.org/wiki/Whamageddon
+  src2: https://www.nbcnews.com/news/us-news/whamageddon-viral-game-turning-christmas-classic-rcna129579
+fetch:
+  query:
+  - Whamageddon
+  - 웸마겟돈 뜻
+  urls: []
+  local: null
+meaning: 〈Last Christmas〉 안 듣고 버티기
+explain: Wham!의 〈Last Christmas〉 원곡을 12월 1일부터 24일까지 듣지 않고 버티는 놀이. 원곡을 알아듣는 순간 탈락이고 리메이크는 괜찮다. 길에서 그 노래를 만나 올해 도전이
+  끝났다고 알릴 때 쓴다.
+meaning_en: A game of avoiding Wham!'s original Last Christmas from December 1 to the end of Christmas Eve.
+emotion:
+- 긴장
+- 허탈
+- 웃김
+use_when:
+- 12월 첫 주에 편의점 문을 열자마자 그 노래가 나올 때
+- 24일 밤까지 버텼는데 친구가 스피커로 틀었을 때
+- 알바하는 카페 재생 목록에 그 곡이 한 시간마다 돌아올 때
+- 단톡방 친구들과 누가 먼저 듣는지 내기할 때
+- 택시 라디오 전주만 듣고 탈락을 직감할 때
+use_when_en:
+- When you walk into a store in early December and the song is playing
+- When you make it to the 24th and a friend blasts it on a speaker
+- When your cafe's playlist repeats it every hour
+- When the group chat bets on who hears it first
+- When the taxi radio intro tells you you're out
+avoid:
+- 원곡을 넣은 탈락 영상을 광고에 쓰기
+- 싫다는 사람에게 일부러 반복해 틀기
+avoid_en:
+- Using a clip with the original song in an ad
+- Replaying it at someone who doesn't want to play
+swap:
+  keep:
+  - 노래 하나를 피해 다니는 규칙
+  change:
+  - 탈락하는 장소와 상황
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 전주가 나오려는 순간 뚝 끊고 '탈락' 자막을 띄운다. 원곡은 넣지 않는다.
+  example:
+    situation: 12월 2일, 편의점 문을 열었을 때
+    text: 웸마겟돈 탈락
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 놀이 이름을 쓰는 건 괜찮지만 노래를 영상에 깔면 저작권에 걸릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - Last Christmas
+  situations:
+  - 크리스마스
+  - 연말
+  - 내기
+  - 탈락
+  see:
+  - 이어폰
+  - 귀 막기
+  - 가게
+  topic:
+  - 영어권 밈
+  - 노래
+  - 인터넷 문화
+  from:
+  - Last Christmas
+  find:
+  - 라스트 크리스마스 피하기
+  - 크리스마스 노래 안 듣기 게임
+  - 왬 노래 들으면 탈락
+  - Wham 챌린지

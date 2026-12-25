@@ -1,0 +1,123 @@
+id: yongseo-dowajulsu
+name:
+  ko: 그렇게 하면은 도와줄 수가 없어 (하정우)
+  en: If you do it like that, I cannot help you (The Unforgiven)
+aliases:
+- 그렇게 하면은 도와줄 수가 없어
+- 느리게 말하면 도와줄 수가 없어
+- 용서받지 못한 자 하정우
+kind: scene
+origin:
+  source: 영화 용서받지 못한 자 (2005, 윤종빈 감독)
+  year: 2005
+  who: 유태정 병장 (배우 하정우)
+  line: 그러면 도와줄 수가 없어. 너처럼 그렇게 느리게 말하면 도와줄 수가 없어.
+  look: 답답하게 버벅대는 후임을 바라보며 하정우가 특유의 낮고 냉소적인 말투로 숨 막히게 타이르는(?) 내무반 장면.
+  verified: checked
+  src: https://namu.wiki/w/%EC%9A%A9%EC%84%9C%EB%B0%9B%EC%A7%80%20%EB%AA%BB%ED%95%9C%20%EC%9E%90%282005%29
+  src2: https://ko.wikipedia.org/wiki/%EC%9A%A9%EC%84%9C%EB%B0%9B%EC%A7%80_%EB%AA%BB%ED%95%9C_%EC%9E%90_%282005%EB%85%84_%EC%98%81%ED%99%94%29
+fetch:
+  query:
+  - 용서받지 못한 자 도와줄 수가 없어
+  - 하정우 그렇게 하면은
+  urls:
+  - url: https://www.youtube.com/watch?v=Tzj2a5cdDng
+    start: '2:39.1'
+    end: '2:46.1'
+    note: subs / mid
+  local: null
+meaning: 너무 답답해서 못 도와주겠다는 대사
+explain: 윤종빈 감독의 2005년 군대 영화 '용서받지 못한 자'에 나오는 하정우의 대사다. 느릿느릿 답답하게 구는 후임을 낮은 목소리로 몰아붙인다. 설명이나 일처리가 속 터지게 느릴 때 흉내
+  내어 쓴다.
+meaning_en: Too slow and frustrating to even help
+emotion:
+- 답답
+- 냉소
+- 압박
+- 웃김
+use_when:
+- 키오스크 앞에서 친구가 메뉴를 십 분째 고를 때
+- 후배가 무슨 일인지 말 안 하고 '저기요'만 반복할 때
+- 부모님께 앱 설치를 알려 드리는 척 친구끼리 흉내 낼 때
+- 게임에서 팀원이 느릿느릿 아이템만 구경할 때
+use_when_en:
+- When a friend spends ten minutes at the kiosk
+- When a junior keeps saying 'um' instead of the problem
+- When friends mimic a painfully slow how-to
+- When a teammate window-shops items mid-game
+avoid:
+- 실제 말더듬·신입 괴롭힘 용도
+avoid_en:
+- Using it for real stuttering or for bullying a newcomer
+swap:
+  keep:
+  - 담담하고 차가운 말투
+  - '"도와줄 수가 없어" 반복'
+  change:
+  - '"느리게 말하면" 자리(답답한 행동)'
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 상대가 뜸 들이는 컷을 일부러 길게 두었다가 정색한 얼굴에 대사를 천천히 단다.
+  example:
+    situation: AI한테 질문했는데 빙빙 돌려 답할 때
+    text: 그렇게 하면은 도와줄 수가 없어…
+    situation_en: Asked AI a question; it talks in circles
+    text_en: If you do it like that, I can't help you…
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 원본과 JTBC 방송 클립에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 하정우
+  works:
+  - 용서받지 못한 자
+  situations:
+  - 답답
+  - 보고
+  - 내무반
+  - 압박
+  - 설명
+  see:
+  - 군인
+  - 군복
+  - 내무반
+  topic:
+  - 군대
+  - 영화
+  - 말투·대사
+  from:
+  - 용서받지 못한 자
+  find:
+  - 답답한 후임
+  - 군대 대사
+  - 하정우 말투
+  - 낮고 냉소적
+  - 내무반 장면
+  - 속 터질 때
+  - 도와줄 수 없다
+  - 타이르는 선임
+variants:
+- text: '[신병3] 그러면 도와줄 수가 없어😑'
+  note: TVING 드라마 '신병3' 공식 쇼츠 제목, 군대 장면에 같은 대사를 씀
+  src: https://www.youtube.com/shorts/8Gmb8HLl9fY
+  best: true
+  text_en: '[New Recruit 3] If you do that, I can''t help you 😑'
+  note_en: TVING drama official Shorts title; same line in an army scene
+- text: 저처럼 이렇게 느리게 말하면 도와줄 수 없어
+  note: JTBC 방구석1열 클립 자막
+  src: https://www.youtube.com/watch?v=Tzj2a5cdDng
+  use: false

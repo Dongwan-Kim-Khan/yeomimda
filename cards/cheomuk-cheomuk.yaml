@@ -1,0 +1,123 @@
+id: cheomuk-cheomuk
+name:
+  ko: 처묵처묵
+  en: Gobble gobble
+aliases:
+- 쳐묵쳐묵
+- 처무루룩
+- 처묵처묵하다
+kind: line
+origin:
+  region: kr
+  source: 정준하 베어 그릴스 방언에서 파생
+  year: null
+  who: 정준하
+  line: 처묵처묵
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EC%B2%98%EB%AC%B5%EC%B2%98%EB%AC%B5
+  src2: null
+fetch:
+  query:
+  - 처묵처묵 정준하
+  urls: []
+  local: null
+meaning: 허겁지겁 입에 밀어 넣는 모습을 귀엽게 나타내는 흉내말
+explain: 정준하가 베어 그릴스를 흉내 낼 때 쓰던 말투에서 나왔다고 알려진 흉내말이다. 먹방이나 급하게 먹는 장면에 자막으로 붙인다. '처무루룩'처럼 다른 소리와 섞어 쓰기도 한다.
+meaning_en: '''Gobble gobble'' — a cute mimetic word for eating fast and greedily.'
+emotion:
+- 식욕
+- 신남
+- 귀여움
+use_when:
+- 먹방·급하게 먹는 장면 자막
+- 음식 앞 신난 장면
+- 배고픈 상태로 급식 줄을 서서 허겁지겁 먹을 때
+- 삼겹살 불판 앞에서 쉬지 않고 집어 먹을 때
+- 시험이 끝나 허기져서 떡볶이를 몰아 먹을 때
+use_when_en:
+- Captions for mukbang or hurried eating
+- Getting excited in front of food
+- When you wolf down school lunch after queuing while starving
+- When you keep grabbing pork belly from the grill nonstop
+- When you binge tteokbokki after exams because you're starving
+avoid:
+- 천천히 음미하거나 고급 식사 장면에 쓰기(허겁지겁 먹는 톤)
+- '''처묵처묵'' 반복을 한 번만 쓰기(두 번 반복이 틀)'
+- 정준하 원본 영상 화면을 쓰기(문구만)
+avoid_en:
+- Using it for slow or fine dining scenes (the tone is wolfing food down)
+- Saying it only once (the pattern is the word repeated twice)
+- Using Jeong Jun-ha's original footage (use the phrase only)
+swap:
+  keep:
+  - '''처묵처묵''/''쳐묵쳐묵'' 반복형'
+  change:
+  - 파생형 '처무루룩'(후루룩)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 음식이 나오는 컷에서 먹는 박자에 맞춰 두 번 반복해 올린다.
+  example:
+    situation: 시험 끝나고 마라탕
+    text: 처묵처묵
+    situation_en: Malatang after exams
+    text_en: 처묵처묵 (gobble gobble)
+tts:
+  ok: true
+  read: '**처묵** / **처묵**~'
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 정준하
+  - 베어 그릴스(방언 소재)
+  works:
+  - 1박 2일
+  situations:
+  - 먹방
+  - 게걸스럽게 먹음
+  - 맛있게 먹기
+  - 시식
+  - 푸드파이터
+  - 귀여운 먹기
+  - 1박 2일
+  - 배고픔
+  see:
+  - 음식
+  - 먹는 모습
+  topic:
+  - 음식
+  - 예능
+  - 줄임말·신조어
+  from:
+  - 1박 2일
+  find:
+  - 마구 먹는 소리
+  - 빨리 먹는 모습
+  - 쩝쩝 먹방
+  - 귀엽게 먹는 표현
+  - 허겁지겁 먹기
+  - 먹는 의태어
+variants:
+- text: 처무루룩 (처묵+후루룩)
+  note: 파생형
+  src: https://namu.wiki/w/처묵처묵
+  use: false
+- text: 삼겹살을 처묵처묵하다
+  note: 나무위키에 실린 예
+  src: https://namu.wiki/w/처묵처묵
+  best: true
+  text_en: 삼겹살을 처묵처묵하다 (to gobble up pork belly)
+  note_en: Usage explanation

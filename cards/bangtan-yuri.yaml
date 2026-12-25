@@ -1,0 +1,107 @@
+id: bangtan-yuri
+name:
+  ko: 이거 방탄유리야
+  en: This is bulletproof glass! (The Man from Nowhere)
+aliases:
+- 이거 방탄유리야 이 개새끼야
+- 아저씨 방탄유리
+- 김희원 방탄유리 절규
+- 방탄유리야 만석
+kind: scene
+origin:
+  region: kr
+  source: 아저씨 (영화) 주차장 장면
+  year: 2010
+  who: 만석(김희원 분)
+  line: 이거 방탄유리야! 이 개새끼야!
+  look: 푸른 조명의 차 안에서 얼굴을 돌린 남자가 크게 소리치는 옆모습
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%84%EC%A0%80%EC%94%A8(%EC%98%81%ED%99%94)
+  src2: https://blog.naver.com/sailerman/224335583229
+fetch:
+  query:
+  - 아저씨 이거 방탄유리야
+  urls:
+  - url: https://www.youtube.com/watch?v=lNa126pTXcg
+    start: '0:03.9'
+    end: '0:07.3'
+    note: 차 안의 만석이 '이거 방탄유리야'라고 소리치는 장면
+  local: null
+meaning: 믿는 구석이 있다며 기세등등하게 외치는 소리
+explain: 영화 〈아저씨〉(2010)에서 악당 만석이 자기 차 유리가 방탄이라는 걸 알고 기세가 올라 외친 말이다. 총을 맞아도 안전하다고 믿고 큰소리친 대사로, 든든한 믿는 구석이 있다며 기고만장할
+  때 쓴다.
+meaning_en: A boastful shout from someone sure they're protected.
+emotion:
+- 기고만장
+- 절규
+- 웃김
+use_when:
+- 교수님께 출석 인정 확인을 받아 놓고 큰소리칠 때
+- 공유 폴더에 백업이 있다며 노트북에 커피를 쏟은 친구가 큰소리칠 때
+- 보조배터리를 챙겨 와서 폰 배터리 걱정이 없을 때
+- 자기 팀이 확실히 이긴다고 믿고 기세등등할 때
+use_when_en:
+- When you have written proof of attendance and boast about it
+- When a friend who spilled coffee on a laptop brags that the backup is safe
+- When you brought a power bank and have no battery worries
+- When your team is sure to win and you act cocky
+avoid:
+- 실제 총기 사건이나 사고 영상
+- 광고·공모전에 원본 장면 그대로 쓰기
+avoid_en:
+- Videos of real shootings or accidents
+- Using the original movie scene as-is in ads or contests
+swap:
+  keep:
+  - 악을 쓰는 절규 톤
+  change:
+  - 믿는 구석
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 3초쯤, 원래 소리 그대로. 믿는 구석을 보여 준 뒤에 붙인다.
+  example:
+    situation: 보조배터리를 챙겨 와서 폰 배터리 걱정이 없을 때
+    text: 이거 보조배터리야
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 김희원
+  - 원빈
+  works:
+  - 아저씨
+  situations:
+  - 기고만장
+  - 절규
+  - 믿는 구석
+  - 큰소리
+  see:
+  - 푸른 조명
+  - 차 안
+  - 소리치는 남자
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 아저씨
+  find:
+  - 김희원 차 안에서 소리침
+  - 방탄유리 대사
+  - 이거 방탄유리야
+  - 아저씨 악당 절규
+  - 총 맞아도 안전하다고 외침

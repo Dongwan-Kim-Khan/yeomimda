@@ -1,0 +1,123 @@
+id: pyramid-akpeul
+name:
+  ko: 피라미드에도 악플이 달린다는 사실을 기억하자
+  en: null
+aliases:
+- 피라미드 악플
+- 피라미드 리뷰
+- 에펠탑 리뷰
+- 명소 악플 밈
+- 건축물 리뷰 밈
+kind: line
+origin:
+  region: kr
+  source: 해외 건축물 리뷰 번역 이미지, RM이 SNS 공유
+  year: 2026
+  who: RM(공유)
+  line: 피라미드에도 악플이 달린다는 사실을 기억하자 / 다 무너져 가고 모래 너무 많음(리뷰 예시)
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%eb%82%98-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b8%eb%8d%b0-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ea%b0%80%ec%a0%b8%ec%99%94%eb%8b%a4-2026%eb%85%84-6%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+fetch:
+  query:
+  - 피라미드에도 악플이 달린다
+  urls:
+  - url: https://www.instagram.com/p/DXDz3j6j9Bx/?img_index=7
+    start: null
+    end: null
+    note: 문구 밈이라 시각 없음. 인스타 게시물 링크는 열어 보지 못해 미확인. 유튜브에서 RM 발언 원본 영상은 검색하지 않아 못 찾음.
+  local: null
+meaning: 대단한 것도 욕먹으니 기죽지 말라는 말
+explain: 해외의 유명 건축물 리뷰를 번역한 이미지에서 나온 말로, 피라미드에 '모래가 너무 많다'는 식의 평이 달렸다. 2026년 RM이 공유해 더 알려졌다. 남의 평가에 위축된 사람을 위로할
+  때 쓴다.
+meaning_en: '''Even the pyramids get hate comments'': don''t shrink over others'' criticism'
+emotion:
+- 위로
+- 여유
+use_when:
+- 과제 피드백 한 줄에 하루 종일 마음이 쓰일 때
+- 정성껏 끓인 찌개에 가족이 짜다고만 할 때
+- 올린 영상에 뜬금없는 지적 댓글이 달렸을 때
+- 별점 하나짜리 리뷰를 본 사장님 친구를 달랠 때
+use_when_en:
+- When one line of feedback bothers you all day
+- When your family only says your stew is salty
+- When a random nitpick lands on your video
+- When you comfort a shop-owner friend hit with one star
+avoid:
+- 진짜 악플·사이버 폭력 피해자를 가볍게 위로하기
+- 피라미드 리뷰 대비 없이 문장만 쓰기
+- 실제 악플 문장을 가져다 쓰기
+avoid_en:
+- Lightly comforting real victims of hate comments or cyberbullying
+- The sentence alone, without the contrast of pyramid reviews
+- Quoting actual hate comments
+swap:
+  keep:
+  - 피라미드 리뷰 대비
+  change:
+  - 비판받는 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 평가·악플 스트레스 컷에 문장 그대로 얹고 리뷰 예시는 다음 박에. 무음.
+  example:
+    situation: 내 릴스 악플에 상처받았을 때
+    text: 피라미드에도 악플이 달린다는 사실을 기억하자
+    situation_en: Hurt by hate comments on my reel
+    text_en: Remember, even the pyramids get hate comments
+tts:
+  ok: true
+  read: 피라미드에도 / **악플**이 달린다는 / 사실을 기억하자~
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-04
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - RM(이미지 공유)
+  works:
+  - Sign of the Times(배경음악으로 쓰임, 곡 제목만)
+  situations:
+  - 위로
+  - 남의 시선
+  - 자신감 하락
+  - 악플
+  - 비판
+  - 평가받음
+  - 자기 위로
+  see:
+  - 피라미드
+  - 사막
+  - 모래
+  topic:
+  - 인터넷 문화
+  - 역사
+  find:
+  - 피라미드 후기
+  - 건축물 리뷰
+  - 별점 테러
+  - 악플 위로
+  - 완벽해도 욕먹는다
+  - 남 시선 신경 쓰지 마
+  - 유명 관광지 평점
+variants:
+- text: 에펠탑 — 애매한 높이의 철골 덩어리
+  note: 에펠탑 버전 리뷰 예시
+  src: https://gogumafarm.kr/%eb%82%98-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b8%eb%8d%b0-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ea%b0%80%ec%a0%b8%ec%99%94%eb%8b%a4-2026%eb%85%84-6%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+  text_en: Eiffel Tower — a lump of steel of awkward height
+  note_en: Example review, Eiffel Tower version
+- text: 이거 마인크래프트로는 30초 만에 만들 듯
+  note: 피라미드 악플 예시로 소개됨
+  src: https://gogumafarm.kr/%eb%82%98-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b8%eb%8d%b0-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ea%b0%80%ec%a0%b8%ec%99%94%eb%8b%a4-2026%eb%85%84-6%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+  best: true
+  text_en: You could probably build this in Minecraft in 30 seconds
+  note_en: Introduced as a sample hate comment on the pyramids

@@ -1,0 +1,116 @@
+id: ai-one-word-challenge
+name:
+  ko: AI 한 단어 챌린지
+  en: null
+aliases:
+- AI가 보는 나
+- AI 한 단어
+- AI 한단어 챌린지
+kind: format
+origin:
+  region: kr
+  source: 2026년 9월 말 릴스·틱톡의 'AI가 보는 나' 영상
+  note: 최초 제작자는 알려지지 않음.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/270
+fetch:
+  query:
+  - AI 한 단어 챌린지
+  urls: []
+  local: null
+meaning: AI에게 나를 한 단어로 말해 달라고 하는 놀이
+explain: 2026년 9월 말 릴스와 틱톡에서 퍼졌다. 늘 대화하던 챗봇에게 낱말 하나로만 대답하게 하고 '나는 무슨 꽃이야?' 같은 질문을 던지고, 나온 단어에 어울리는 사진을 붙여 올린다. 남이
+  본 내 모습이 궁금할 때 장난삼아 쓴다.
+meaning_en: 'A self-discovery challenge: tell an AI to answer in one word only, ask what flower, color or weather
+  you are, and make a reel from the answers. Spread among people in their 20s-30s in late September.'
+emotion:
+- 궁금
+- 자기탐색
+use_when:
+- 챗봇에게 '나는 무슨 날씨야?' 하고 물어볼 때
+- 올 한 해를 한 단어로 정리해 달라고 할 때
+- 내 방 분위기를 색 하나로 말해 달라고 할 때
+- AI가 고른 단어가 뜻밖에 정곡을 찔렀을 때
+use_when_en:
+- When you ask a chatbot what kind of weather you are
+- When you ask it to sum up your year in one word
+- When you ask for one color that fits your room
+- When the word AI picks hits uncomfortably close
+avoid:
+- AI 답을 지어내서 실제 답처럼 보이게 하기
+- 본인이 아닌 타인을 대신해 '나는 무슨 꽃' 같은 판정 내리기
+avoid_en:
+- Making up AI answers and passing them off as real
+- Deciding 'what flower I am' on behalf of someone else
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 질문을 자막으로 띄운 뒤 0.5초 쉬고, AI가 답한 단어와 어울리는 사진을 크게 보여 준다.
+  example:
+    situation: AI한테 '한 단어로만 답해' 하고 질문
+    text: 나는 무슨 계절이야? → 겨울
+    situation_en: Telling an AI 'answer in one word only'
+    text_en: What season am I? → Winter
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-9
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - ChatGPT
+  situations:
+  - AI 챗봇
+  - 자아 탐색
+  - 성격 테스트
+  - MBTI
+  - 릴스 챌린지
+  - 꽃
+  - 나는 어떤 사람
+  see:
+  - 꽃
+  - 색깔
+  - 날씨
+  topic:
+  - AI·기술
+  - 틱톡 챌린지
+  - 인터넷 문화
+  from:
+  - 챗지피티
+  find:
+  - AI에게 나를 물어보기
+  - 한 단어로 대답
+  - 나는 무슨 꽃
+  - AI가 말해주는 나
+  - 자아 탐색 릴스
+  - AI 성격 테스트
+variants:
+- text: AI에게 ‘나’를 한 단어로 표현해보라고 해봤다.
+  note: 유튜브 쇼츠 제목, 밴쿠버 여행 브이로그에 챌린지를 얹음
+  src: https://www.youtube.com/shorts/koVjkHTAF7I
+  best: true
+  text_en: I asked AI to describe 'me' in one word.
+  note_en: YouTube Shorts title; challenge added to a Vancouver vlog
+- text: 'AI가 한 단어로 설명해준 나••✨🥲 #한단어챌린지'
+  note: 유튜브 쇼츠 제목, 결과를 받아 든 감상
+  src: https://www.youtube.com/shorts/Ob3qUfatDZ0
+  text_en: 'Me, described by AI in one word••✨🥲 #OneWordChallenge'
+  note_en: YouTube Shorts title; reaction to the result

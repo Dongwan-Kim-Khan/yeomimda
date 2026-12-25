@@ -1,0 +1,173 @@
+id: yareu
+name:
+  ko: 야르
+  en: Yareu
+aliases:
+- 개꿀야르
+- 얄루
+- 야르렁
+- 할렐 야루
+- 오!야르
+- 야르하다
+- 야르띠니
+- 개꿀쌉야르
+- 칭찬 야르
+kind: line
+origin:
+  region: kr
+  source: 웃찾사·무한도전 창작동요제 자막 등
+  year: 2008
+  who: ''
+  line: 야르
+  look: 긍정 감탄사. 2008년 무한도전 창작동요제 자막에도 언급
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%BC%EB%A5%B4
+fetch:
+  query:
+  - 야르 유행어
+  - 야르 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=PGrXUkqaZZg
+    start: '0:35.5'
+    end: '0:41.0'
+    note: KNN NEWS(공식) — KNN 뉴스 보도에 인용된 2008년 무한도전 창작동요제 정형돈의 '야르' 원본 장면(노란 멜빵바지 정형돈 + 화면 '야르' 자막, 자막+)
+  local: null
+meaning: '''아싸''처럼 신날 때 짧게 외치는 감탄사'
+explain: 2005년 '웃찾사' 때부터 쓰이던 말인데, 2026년 옛 영상이 다시 돌고 코미디언 류근일이 자주 쓰면서 10대와 20대 초 사이에 되살아났다. '오예'나 '나이스'와 비슷하다. 기분
+  좋은 일이 생겼을 때 쓴다.
+meaning_en: '''Yareu!'': a short happy shout like ''yay'' or ''nice'', revived among Korean teens and early 20s.'
+emotion:
+- 신남
+- 감탄
+- 긍정
+use_when:
+- 아침 1교시가 휴강이라는 문자를 눈뜨자마자 받았을 때
+- 뽑기 한 번에 갖고 싶던 키링이 나왔을 때
+- 사장님이 손님 없다고 일찍 퇴근하라고 할 때
+- 지갑에 넣고 잊었던 만 원짜리를 발견했을 때
+use_when_en:
+- When you wake to a text that first class is canceled
+- When you pull the keyring you wanted on one try
+- When the boss sends you home early on a slow day
+- When you find a forgotten bill in your wallet
+avoid:
+- 옛날 말로 느끼는 사람에게 설명 없이 쓰기
+- 좋은 일 아닌 곳에 쓰기
+- 낱말을 풀어쓰기
+avoid_en:
+- Using it unexplained with people who feel the word is dated
+- Using it when nothing good happened
+- Spelling the word out in full
+swap:
+  keep:
+  - 짧은 감탄 톤
+  change:
+  - 앞에 '개씹-' 같은 강조 접두(커뮤 말투, 비속어라 자막엔 '개-'까지만 권함)
+  - 자막 위치
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 1.5초. 좋은 일이 생긴 컷 첫 박에 '야르'만 짧게 얹는다. 무음.
+  example:
+    situation: 과제 제출 성공
+    text: 야르
+    situation_en: Assignment submitted
+    text_en: 야르 (yay!)
+tts:
+  ok: true
+  read: '**야르**~!'
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: '2026'
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 류근일
+  - 조우용
+  - 김하온
+  - 왕비실
+  - 유괴된돌고래
+  - 왜요쌤
+  works:
+  - 웃찾사 1학년 3반(2005)
+  - 상상플러스 세대공감 OLD & NEW(2006)
+  - 드라마 소울메이트(2006)
+  - 무한도전 창작동요제(2008)
+  - SNL 코리아 리부트 시즌8
+  - SHOW ME THE MONEY 12
+  - 신 도라에몽 26기 13화
+  - 야르송
+  - SNL 코리아 리부트 시즌8 스마일 클리닉
+  - SHOW ME THE MONEY 12 (김하온 'Yarrr')
+  - 신 도라에몽 26기 13화 '날아라! 이슬이의 로켓'
+  situations:
+  - 기쁨
+  - 신남
+  - 칭찬
+  - 성공
+  - 감탄
+  - 10대
+  - 재유행
+  - 오예 대신
+  topic:
+  - 효과음
+  - 줄임말·신조어
+  - 예능
+  from:
+  - 웃찾사
+  - 무한도전
+  - 상상플러스
+  find:
+  - 오예 같은 말
+  - 긍정 감탄사
+  - 좋을 때 외침
+  - 아싸 같은 말
+  - 신나는 감탄
+  - 재유행 말
+  - 옛날 유행어
+  - 10대 유행어
+variants:
+- text: 오!야르
+  note: 초기(2000년대) 쓰임. 90년대생 여학생들 사이에선 '얄루'로 변형
+  src: https://namu.wiki/w/%EC%95%BC%EB%A5%B4
+  use: false
+- text: 와, 정말 야르다
+  note: 대중문화사전(2009)에 적힌 의존 형태소 용법
+  src: https://namu.wiki/w/%EC%95%BC%EB%A5%B4
+  text_en: 와, 정말 야르다 (Wow, that's so 야르 — great)
+  note_en: Bound-morpheme usage noted in a 2009 pop culture dictionary
+- text: 야르렁
+  note: EXO '으르렁'과 합친 변형. X(트위터)에서 유행
+  src: https://namu.wiki/w/%EC%95%BC%EB%A5%B4
+  use: false
+- text: 할렐 야루
+  note: 오산침례교회 청년부가 '할렐루야' 팻말의 루·야를 바꿔 들어 생긴 실수가 밈이 됨
+  src: https://namu.wiki/w/%EC%95%BC%EB%A5%B4
+  use: false
+- text: 이거 완전 야르 아니야!
+  note: 신 도라에몽 26기 13화에서 왕비실이 사용
+  src: https://namu.wiki/w/%EC%95%BC%EB%A5%B4
+  best: true
+  text_en: Isn't this totally 야르 (yay)!
+  note_en: Used by a character in Doraemon S26 ep. 13
+- text: 얄루
+  note: 90년대생 여학생들 사이에서 '야르'가 변형된 긍정 감탄사.
+  src: https://namu.wiki/w/%EC%95%BC%EB%A5%B4
+  use: false
+- text: 아자스! 칭찬 야르~
+  note: SNL 코리아 리부트 시즌8 '스마일 클리닉' 안주미 대사 일부. 최신 유행어 '아자스'와 결합한 댓글·대사형.
+  src: https://namu.wiki/w/%EC%95%BC%EB%A5%B4
+  text_en: Thanks! A compliment, 야르 (yay)~
+  note_en: part of a line from SNL Korea season 8, with slang 'ajaseu'
+- text: 야르띠니
+  note: 요즘 10~20대 초반이 '야르'에 '티니핑' 식 어미를 붙여 쓰는 변형.
+  src: https://namu.wiki/w/%EC%95%BC%EB%A5%B4
+  use: false

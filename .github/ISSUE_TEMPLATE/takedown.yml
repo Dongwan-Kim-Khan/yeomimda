@@ -1,0 +1,52 @@
+name: 삭제 요청
+description: 권리자·당사자용 — 카드나 링크를 내려 달라는 요청 (Takedown request for rights holders or people shown in a card)
+title: "[삭제 요청] "
+labels: ["takedown"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        이 레포에는 영상·짤·음원 파일이 없고, 카드에는 글과 공개된 주소·시각만 있습니다.
+        그래도 카드나 링크를 내리고 싶은 권리자·당사자라면 아래를 적어 주세요. 확인되면 카드를 지우거나 링크·문구를 고칩니다.
+
+        **이슈는 누구나 볼 수 있습니다.** 전화번호·집 주소·신분증 같은 개인 정보는 적지 마세요.
+
+        There are no media files in this repository — only text, public links and timestamps. If you are a rights holder or a person shown in a card and want it removed, fill in the form below. Issues are public, so please do not post private information.
+  - type: input
+    id: card
+    attributes:
+      label: 어느 카드인가요
+      description: 카드 id 또는 카드 파일 주소. 여러 장이면 쉼표로 나눠 적어 주세요.
+      placeholder: "예: muyaho  또는  https://github.com/…/cards/muyaho.yaml"
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: 무엇을 내려야 하나요
+      multiple: true
+      options:
+        - 카드 전체
+        - 원본 링크
+        - 인용된 대사
+        - 사람 이름·생김새 설명
+        - 그 밖 (아래에 적어 주세요)
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: 요청하는 분
+      options:
+        - 저작권자 또는 그 대리인
+        - 카드에 나온 당사자 또는 그 가족·대리인
+        - 그 밖
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 이유와 확인할 수 있는 정보
+      description: 어떤 권리인지(저작권, 초상권 등), 권리자·당사자임을 확인할 수 있는 공개 정보(공식 채널·홈페이지 주소 등).
+    validations:
+      required: true

@@ -1,0 +1,113 @@
+id: haegandeo-eopne
+name:
+  ko: 올해 한 게 없네 밈
+  en: null
+aliases:
+- 올해 한 게 없네
+- I feel like I haven't done much this year
+- 연말 회고 릴스
+- 연말결산 릴스
+- 1년 기록
+kind: format
+origin:
+  region: global
+  source: 2026년 11월 인스타그램 연말 회고 릴스(음원 'Coming Up Roses')
+  note: 마케팅 매체 집계로는 이 음원을 쓴 릴스가 11월 말에 15만 개를 넘었다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/317
+  src2: http://later.com/blog/instagram-reels-trends
+fetch:
+  query:
+  - 올해 한 게 없네 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=M4qX5wzx-wY
+    start: null
+    end: null
+    note: Harry Styles(공식) — 'Coming Up Roses (Official Video)'(257초). 2026-11 중순 'I feel like I haven't done much
+      this year...' 자막과 이 곡을 쓴 회고 릴스가 퍼졌고, 여기서는 소리 원본만 확인함.'
+  local: null
+meaning: 한 게 없다더니 달마다 한 일이 쏟아지는 연말 결산
+explain: 2026년 11월 인스타그램에서 해리 스타일스의 'Coming Up Roses'를 깐 회고 릴스로 퍼졌다. '올해 별로 한 게 없는 것 같다'는 자막 뒤에 1월부터 12월까지 한 장면씩
+  빠르게 넘어간다. 연말에 한 해를 돌아보며 뿌듯함을 남길 때 쓴다.
+meaning_en: 'A year-end recap reel: starts with ''I feel like I didn''t do much this year'', flips one scene per
+  month from January to December, and reveals you actually did a lot.'
+emotion:
+- 반전
+- 뿌듯
+use_when:
+- 연말에 올해 뭐 했나 싶어 사진첩을 뒤질 때
+- 한 학기가 허무하다 싶었는데 의외로 알찼을 때
+- 가게의 일 년치 신상품과 손님 추억을 정리할 때
+- 졸업을 앞두고 마지막 해를 돌아볼 때
+use_when_en:
+- When you dig through your camera roll at year's end
+- When a semester felt empty but turns out full
+- When a shop recaps a year of new items and customers
+- When you look back on your final year before graduating
+avoid:
+- 진짜 우울·실패를 놀리는 연출
+- 월별 장면이 없는 한 컷으로 쓰기
+avoid_en:
+- Staging that mocks real depression or failure
+- Using it as a single shot with no month-by-month scenes
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 첫 자막은 2초 두고, 사진첩에서 달마다 한 컷을 골라 1초 안팎으로 넘기며 구석에 월 이름을 붙인다.
+  example:
+    situation: 12월 회고 릴스
+    text: 올해 별로 한 게 없는 것 같아
+    situation_en: December look-back reel
+    text_en: Feels like I didn't do much this year
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 해리 스타일스
+  works:
+  - Coming Up Roses
+  situations:
+  - 연말
+  - 회고
+  - 반전
+  - 사진첩
+  - 결산
+  - 1년
+  - 평범한 순간
+  see:
+  - 달력
+  - 장면 모음
+  topic:
+  - 인터넷 문화
+  - 영어권 밈
+  - 노래
+  find:
+  - 올해 한 게 없다
+  - 1월부터 12월 장면 넘기기
+  - 한 해 돌아보기 영상
+  - 달마다 한 장면
+  - 연말 회고 영상
+  - 아무것도 안 한 것 같을 때
+  - 빠르게 넘기는 사진들
+  - 한 해 정리 숏폼
+variants: []

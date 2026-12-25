@@ -1,0 +1,110 @@
+id: appado-hangyeda
+name:
+  ko: 이젠 아빠도 한계다
+  en: Dad's at his limit too (copypasta)
+aliases:
+- 아빠도 이제 한계다
+- 아빠도 이제 한계다. 그냥 나가 살아라.
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 꾸준글
+  year: null
+  who: null
+  line: 아빠도 이제 한계다. 그냥 나가 살아라.
+  look: 글로만 퍼지는 장문 절연 통보 템플릿. 실제 문장은 '아빠도 이제 한계다. 그냥 나가 살아라.'로 시작
+  verified: web
+  src: https://namu.wiki/w/%EA%BE%B8%EC%A4%80%EA%B8%80/%EB%94%94%EC%8B%9C%EC%9D%B8%EC%82%AC%EC%9D%B4%EB%93%9C
+  src2: https://orbi.kr/00074862670
+fetch:
+  query:
+  - 아빠도 이제 한계다
+  - 이젠 아빠도 한계다 밈
+  urls: []
+  local: null
+meaning: 철없는 상대에게 지쳐 선을 긋는 장문 꾸지람 틀
+explain: 디시인사이드 꾸준글로, 부모가 자식에게 이제 나가 살라고 선언하는 긴 글이다. '아빠도 이제 한계다'로 시작해 남 탓하지 말라고 다그치고 오래 참았다고 늘어놓는다. 한심한 행동이나 끝없는
+  핑계를 진지한 말투로 놀릴 때 쓴다.
+meaning_en: A dramatic Korean copypasta framed as a disappointed father telling his child to move out, used to tease
+  absurd or hopeless behavior.
+emotion:
+- 체념
+- 한심
+- 훈계
+- 웃김
+use_when:
+- 친구가 시험 전날 밤새 게임하고 학점 탓만 늘어놓을 때
+- 집안일 미루다가 설거지통이 산더미가 된 자취방 룸메이트를 볼 때
+- 연인이 똑같은 실수를 세 번째 반복하며 남 탓할 때
+- 커뮤니티나 단톡방에 누가 선 넘고 헛소리를 진지하게 올릴 때
+- 동생이 방 치우라는 말에 또 남 탓부터 늘어놓을 때
+use_when_en:
+- When a friend games all night before an exam and blames the grading
+- When a roommate lets the sink pile up for days and complains
+- When a partner repeats the same mistake a third time and makes excuses
+- When someone drops a wildly clueless post in a group chat
+- When your sibling blames everyone else after being told to clean their room
+avoid:
+- 진짜 가정불화·독립 갈등이 있는 사람에게 장난으로 보내기
+- 가슴 아픈 상담 글이나 진지한 고민 댓글로 쓰기
+avoid_en:
+- Sending it as a joke to someone facing real family conflict
+- Posting it under sincere personal-struggle or counseling threads
+swap:
+  keep:
+  - 무겁고 비장한 첫 줄('○○도 이제 한계다')
+  - 탓하지 말라는 다그침과 오랜 인내를 늘어놓는 문체
+  change:
+  - 주어('아빠'를 앱·고양이·컴싸·친구 등으로 교체)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 어이없는 말 직후에 검정 화면이나 심각한 표정 위로 진지한 자막처럼 첫 1~2줄만 천천히 띄운다.
+  example:
+    situation: 단톡방에서 친구가 새벽 3시에 '오늘부터 진짜 갓생 산다'고 다섯 번째 말할 때
+    text: 아빠도 이제 한계다. 그냥 나가 살아라.
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 커뮤니티에서 퍼진 글 틀이라 저작권 걱정은 적지만, 가정사 농담이라 상대와의 사이를 가려 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 한심함
+  - 훈계
+  - 절연 드립
+  - 장문 복사글
+  - 놀림
+  see:
+  - 장문 텍스트
+  - 진지한 어조
+  topic:
+  - 말투·대사
+  - 가족
+  from:
+  - 디시인사이드
+  find:
+  - 그냥 나가 살아라
+  - 유전자 탓 사회 탓 환경 탓
+  - 부모 절연 통보 밈
+  - 아빠도 엄마도 충분히 기다려줬다
+  - 당장 짐싸라
+variants:
+- text: 컴싸도 이제 한계다
+  note: 오르비 게시글 댓글에서 주어를 컴퓨터용 사인펜으로 바꾼 패러디
+  src: https://orbi.kr/00074862670
+  text_en: The exam marker is at its limit too
+  note_en: Comment parody on Orbi swapping 'Dad' for an exam-answer pen

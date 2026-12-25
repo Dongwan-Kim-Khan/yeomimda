@@ -1,0 +1,117 @@
+id: tomato-electric-machine
+name:
+  ko: 토마토에 전기 충격을 주는 기계
+  en: null
+aliases:
+- E-미터 밈
+- 토마토에 전기 충격을 주는 기계 밈
+- 나는 토마토에 전기 충격을 주는 기계
+kind: line
+origin:
+  region: kr
+  source: 사이언톨로지 창시자 허버드가 온실 토마토에 E-미터를 대 본 일에서 생긴 자조 밈 (나무위키 사이언톨로지)
+  year: null
+  who: null
+  line: 토마토에 전기 충격을 주는 기계
+  look: E-미터로 토마토에 반응을 보는 실험 영상
+  verified: web
+  src: https://namu.wiki/w/%EC%82%AC%EC%9D%B4%EC%96%B8%ED%86%A8%EB%A1%9C%EC%A7%80
+fetch:
+  query:
+  - 토마토에 전기 충격을 주는 기계 E-미터
+  urls: []
+  local: null
+meaning: 아무 소득 없는 일만 하는 나를 비웃는 말
+explain: 사이언톨로지를 만든 허버드가 토마토에 E-미터라는 기계를 대 본 일에서 왔다. 목적도 얻는 것도 없는 기계로 소개되면서, 쓸모없는 일에 매달리는 자신을 그 기계에 빗대어 놀릴 때 쓴다.
+meaning_en: Mocking yourself for doing pointless work
+emotion:
+- 자조
+- 허무
+use_when:
+- 하루 종일 바빴는데 끝낸 일이 하나도 없을 때
+- 아무도 안 보는 발표 자료의 글꼴만 세 시간째 고칠 때
+- 게임에서 보상도 없는 반복 사냥을 밤새 했을 때
+- 방 청소한다고 물건만 이쪽저쪽 옮기다 해가 졌을 때
+use_when_en:
+- When you were busy all day and finished nothing
+- When you spend three hours on fonts nobody will see
+- When you grind all night for no reward
+- When cleaning just means moving stuff around until dark
+avoid:
+- 종교 비하로 번지게 쓰기
+- 특정 사람을 이 말로 부르기
+- 자조 용법이 아닌 쪽으로 쓰기
+avoid_en:
+- Letting it turn into putting down religion
+- Calling a specific person by this phrase
+- Using it other than as self-mockery
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 목적도 소득도 없는 내 일을 하는 컷에 '나는 ~하는 기계' 꼴로 자조로만 얹는다. 무음.
+  example:
+    situation: 매일 같은 알바 반복
+    text: 나는 토마토에 전기 충격을 주는 기계
+    situation_en: Same part-time job every day
+    text_en: I'm a machine that electrocutes tomatoes
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 특정 종교 단체 이야기에서 나온 밈이라, 종교를 비하하는 쪽으로 번지지 않게 자기 얘기에 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - L. 론 허버드
+  - 데이비드 사우스웰
+  works:
+  - 사이언톨로지
+  - E-미터
+  situations:
+  - 자조
+  - 쓸모없음
+  - 의미 없는 일
+  - 목적 없음
+  - 노력
+  - 허무
+  - 현타
+  see:
+  - 토마토
+  - 기계
+  topic:
+  - 과학
+  - 인터넷 문화
+  - 종교
+  from:
+  - 사이언톨로지
+  find:
+  - 토마토 실험
+  - 전기 기계 토마토
+  - 자조 밈
+  - 나는 기계다
+  - 정체성 농담
+  - 토마토 전기 충격
+  - 이상한 자기소개
+variants:
+- text: 나는.... 그 뭐냐....토마토에 전기충격을 주는 기계다
+  note: 유머 게시판 글 제목, 하는 일이 쓸모없다는 자조로 자기를 이 기계라 부름
+  src: https://yul-do.com/humorissue/88326499
+  best: true
+  text_en: I'm.... what was it.... a machine that electrocutes tomatoes
+  note_en: humor board title; calling own work pointless
+- text: 저는 토마토에 전기충격기를 주는 기계이기 때문입니다.
+  note: 네이버 블로그 일상 글, 자기 일이 덧없다는 자조로 밈 문장을 살짝 틀어 씀
+  src: https://blog.naver.com/PostView.naver?blogId=grilledzini&logNo=224392396999
+  text_en: Because I am a machine that gives tomatoes a stun gun.
+  note_en: Naver blog post; tweaks the line to say one's work is futile

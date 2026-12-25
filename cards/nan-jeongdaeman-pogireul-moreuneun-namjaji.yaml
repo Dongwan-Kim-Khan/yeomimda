@@ -1,0 +1,113 @@
+id: nan-jeongdaeman-pogireul-moreuneun-namjaji
+name:
+  ko: 난 정대만, 포기를 모르는 남자지
+  en: I'm Jeong Dae-man, a man who doesn't know how to give up
+aliases:
+- 포기를 모르는 남자
+- 정대만 포기를 모르는 남자지
+- 그래, 난 정대만
+kind: line
+origin:
+  region: kr
+  source: 만화 슬램덩크 (이노우에 타케히코)
+  year: null
+  who: 정대만
+  line: 그래, 난 정대만. 포기를 모르는 남자지...
+  look: 산왕전에서 지칠 대로 지친 정대만이 슛을 노리며 하는 대사. '말로만 포기를 모르는 남자'라고 놀리는 농담도 있다.
+  verified: web
+  src: https://namu.wiki/w/%EC%A0%95%EB%8C%80%EB%A7%8C
+  src2: http://letter.ziness.co.kr/letter/?id=3369
+fetch:
+  query:
+  - 난 정대만 포기를 모르는 남자지
+  - 포기를 모르는 남자 밈
+  urls: []
+  local: null
+meaning: 끝까지 버티겠다고 선언하는 만화 대사
+explain: 만화 '슬램덩크'에서 3점 슈터 정대만이 지친 몸으로 뛰며 하는 대사다. 그만 포기할 수 없다는 다짐이다. 인터넷에서는 금방 포기하는 사람을 놀리는 반대 뜻으로도 쓰니, 끈기를 자랑하거나
+  놀릴 때 쓴다.
+meaning_en: '''I''m Jeong Dae-man, a man who never gives up'' — a vow, or a jab at quitters.'
+emotion:
+- 각오
+- 허세
+- 반어
+use_when:
+- 팔이 떨리는데 마지막 한 개를 더 들어 올릴 때
+- 떨어진 자격증 시험을 네 번째 접수할 때
+- 작심삼일 일기를 새해라고 또 펼칠 때
+- 매진 표를 취소분이 나올 때까지 새로고침할 때
+use_when_en:
+- When your arms shake and you push one more rep
+- When you register for the certificate exam a fourth time
+- When you reopen the diary you quit after three days
+- When you keep refreshing for a cancelled ticket
+avoid:
+- 만화 컷 그대로
+avoid_en:
+- Using the manga panel as is
+swap:
+  keep:
+  - '''난 정대만, 포기를 모르는 남자지'' 자기소개 문형'
+  change:
+  - 이름 자리(나)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 지친 숨소리 컷 위에 대사를 띄우고, 놀릴 때는 바로 다음 컷에 포기한 모습을 붙인다.
+  example:
+    situation: 재수강 신청하면서
+    text: 난 대학생, 포기를 모르는 남자지
+    situation_en: Signing up to retake a class
+    text_en: I'm a student, the man who never gives up
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 문구는 자유롭게 써도 돼요. 만화 컷과 애니메이션, 극장판 장면의 저작권은 슈에이샤와 토에이에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 정대만
+  works:
+  - 슬램덩크
+  situations:
+  - 다짐
+  - 반어
+  - 자기소개
+  - 끈기
+  see:
+  - 농구
+  - 농구공
+  - 학생
+  topic:
+  - 애니·만화
+  - 스포츠
+  - 말투·대사
+  from:
+  - 슬램덩크
+  find:
+  - 농구 만화 명대사
+  - 포기 안 하는 남자
+  - 끝까지 버틴다
+  - 쉽게 포기하는 사람 놀림
+  - 농구하는 남학생
+  - 말만 포기를 모름
+  - 안경 쓴 농구선수
+  - 불굴의 의지
+variants:
+- text: 말로만 포기를 모르는 남자지
+  note: 포기의 대명사라는 놀림 개그
+  src: https://namu.wiki/w/%EC%A0%95%EB%8C%80%EB%A7%8C
+  best: true
+  text_en: A man who never gives up, in words only
+  note_en: Teasing him as the icon of giving up

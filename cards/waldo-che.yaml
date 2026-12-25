@@ -1,0 +1,117 @@
+id: waldo-che
+name:
+  ko: 힘세고 강한 아침 (왈도체)
+  en: Mighty fine morning (Waldo-che)
+aliases:
+- 왈도체
+- 안녕하신가 힘세고 강한 아침
+- 나는 왈도
+- 힘센 이끼
+kind: line
+origin:
+  region: kr
+  source: '마이트 앤 매직 6: 천상의 구원자 (PC 게임) 한국어판'
+  year: 1998
+  who: 왈도 (게임 NPC)
+  line: 안녕하신가! 힘세고 강한 아침, 만일 내게 물어보면 나는 왈도.
+  look: 고전 RPG 게임 속 인물 대화창에 어색한 직역 문장이 뜬 화면
+  verified: web
+  src: https://namu.wiki/w/%EC%99%88%EB%8F%84%EC%B2%B4
+  src2: https://it.chosun.com/news/articleView.html?idxno=2023092146234
+fetch:
+  query:
+  - 마이트 앤 매직 6 힘세고 강한 아침 왈도
+  - 왈도체 힘센 이끼
+  urls: []
+  local: null
+meaning: 영어 문장을 단어별로 잘못 직역한 어색한 말투
+explain: 1998년 출시된 PC 게임 〈마이트 앤 매직 6〉 한국어판 NPC 왈도의 인사말 오역에서 나왔다. 원문은 'Hello there! Mighty fine morning, if you ask
+  me. I'm Waldo.'인데 단어별로 직역해 기묘한 문장이 됐다. 엉터리 번역이나 번역기 돌린 말투를 흉내 낼 때 쓴다.
+meaning_en: An awkwardly literal Korean translation style born from a notorious 1998 RPG localization, used to mock
+  clumsy machine-like phrasing.
+emotion:
+- 황당
+- 웃김
+- 어색함
+use_when:
+- 해외 직구 사이트 상품 설명이 말도 안 되는 번역기 한국어일 때
+- 과제에서 영어 문장을 너무 직역한 문장을 친구들과 놀릴 때
+- 월요일 아침부터 힘겹게 출근하며 스스로를 응원할 때
+- 게임 패치 노트나 앱 알림이 어색한 한국어로 떴을 때
+use_when_en:
+- When an overseas shopping site has hilariously broken auto-translated descriptions
+- When joking about an overly literal English-to-Korean translation in an assignment
+- When greeting a tough Monday morning commute with forced energy
+- When a game patch note or app push notification reads like clumsy translation
+avoid:
+- 실제로 한국어가 서툰 외국인이나 다문화 가정 발화를 조롱하는 영상
+- 공식 번역·통역 문서나 업무 이메일에 장난으로 섞어 쓰기
+avoid_en:
+- Mocking real non-native speakers learning Korean
+- Using it as a joke inside official translations or work emails
+swap:
+  keep:
+  - 안녕하신가!
+  - 힘세고 강한 ~
+  - 만일 내게 물어보면 나는 ~
+  change:
+  - 아침 대신 다른 명사
+  - 왈도 대신 자기 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 자막이나 텍스트로 넣고, 딱딱한 기계음 TTS로 읽히면 번역기 느낌이 잘 산다.
+  example:
+    situation: 해외 쇼핑몰 상세 페이지 번역이 엉망일 때
+    text: 안녕하신가! 힘세고 강한 아침
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 말투만 빌려 쓰는 것은 괜찮지만, 게임 원본 스크린샷 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people: []
+  works:
+  - 마이트 앤 매직 6
+  situations:
+  - 오역
+  - 번역기 말투
+  - 아침 인사
+  - 엉터리 설명
+  see:
+  - 게임 대화창
+  - 고전 RPG
+  - 오역 자막
+  topic:
+  - 게임
+  - 말투·대사
+  from:
+  - 마이트 앤 매직 6
+  find:
+  - 게임 발번역 레전드
+  - 힘센 이끼 게임
+  - 안녕하신가 나는 왈도
+  - 번역기 돌린 말투 밈
+  - 고전 게임 오역 인사말
+variants:
+- text: 힘세고 강한 하루!
+  note: '〈쿠키런: 킹덤〉 근육맛 쿠키 대사'
+  src: https://namu.wiki/w/%EC%99%88%EB%8F%84%EC%B2%B4
+  text_en: A mighty and strong day!
+  note_en: 'Line from Muscle Cookie in Cookie Run: Kingdom'
+- text: 힘세고 강한 돌진
+  note: 〈디아블로 3〉 야만용사 기술 룬 이름
+  src: https://namu.wiki/w/%EC%99%88%EB%8F%84%EC%B2%B4
+  text_en: Mighty and strong charge
+  note_en: Skill rune name for Barbarian in Diablo III

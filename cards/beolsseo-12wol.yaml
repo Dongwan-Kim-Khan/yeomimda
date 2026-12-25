@@ -1,0 +1,125 @@
+id: beolsseo-12wol
+name:
+  ko: 벌써 12월이라니
+  en: null
+aliases:
+- 벌써 12월이라니 성대모사
+- 12월 방송사고
+- 12월 되면 꼭 봐줘야 하는 방송사고
+kind: sound
+origin:
+  region: kr
+  source: 채널IT '생방송 스마트쇼' 출연자의 '벌써 12월이라니' 장면(캐릿 소개)
+  note: 원래 방송이 몇 회였고 언제 나갔는지는 알려져 있지 않다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/308
+  src2: https://www.careet.net/MicroTrend
+fetch:
+  query:
+  - 벌써 12월이라니
+  urls:
+  - url: https://www.youtube.com/watch?v=EUdwu-78IGc
+    start: '0:10.5'
+    end: '0:15.0'
+    note: 방송사고 재업로드 쇼츠(19초, 2022-12-01). 0:08 '12월 3일 월요일 생방송…' 뒤 0:11 '벌써 12월이라니', 0:13.6 '죄송합니다'로 이어짐. 방송사 공식
+      클립은 못 찾음.
+  local: null
+meaning: 목이 잠기며 12월을 실감하는 옛 방송 성대모사
+explain: 채널IT '생방송 스마트쇼' 출연자가 '벌써 12월이라니' 하다가 끝에서 목이 잠긴 장면에서 나왔다. 해마다 12월이면 다시 돌고, 2026년에는 따라 하는 릴스가 이어졌다. 한 해가
+  훌쩍 갔다고 허탈해할 때 쓴다.
+meaning_en: Impression of an old TV host whose voice cracks at the end of 'It's already December'; comes back every
+  December.
+emotion:
+- 허무
+- 체념
+use_when:
+- 12월 첫날 달력을 넘기다 올해가 허무해질 때
+- 연말 결산을 하다가 이룬 게 없다는 걸 깨달을 때
+- 거리에 트리가 켜진 걸 보고 날짜를 다시 확인할 때
+- 새해에 세운 계획표를 12월에 다시 펼쳤을 때
+use_when_en:
+- When you flip to December and the year suddenly feels empty
+- When your year-end review shows you got nothing done
+- When Christmas trees go up and you check the date again
+- When you reopen your New Year plan in December
+avoid:
+- 12월이 아닌 시기에 쓰기(연말 한정 밈)
+- 원 방송 출연자를 조롱하는 성대모사
+- 목소리가 잠기는 끝맺음 없이 평범하게 말하기
+avoid_en:
+- Using it outside December (a year-end-only meme)
+- An impression that mocks the original TV host
+- Saying it normally without the voice cracking at the end
+swap:
+  keep: []
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 12월 1일 달력을 넘기는 컷에서 끝 글자를 잠긴 목소리로 끌고, 자막 글씨도 점점 줄인다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-12
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 생방송 스마트쇼(채널IT)
+  situations:
+  - 12월
+  - 연말
+  - 한 해가 빨리 감
+  - 시간 빠름
+  - 허탈
+  - 성대모사
+  - 방송사고
+  - 시즌 밈
+  see:
+  - 진행자
+  - 방송 화면
+  topic:
+  - 뉴스
+  - 날씨·계절
+  - 예능
+  - 효과음
+  from:
+  - 생방송 스마트쇼
+  find:
+  - 12월 방송사고
+  - 말끝에서 목소리 잠김
+  - 연말 되면 보는 영상
+  - 벌써 한 해 끝나감
+  - 옛 방송사고 성대모사
+  - 12월 되면 생각나는 짤
+variants:
+- text: 벌써 12월이라니 새해 복 많이 받아라
+  note: 루리웹 유머 게시판, 12월 첫날 0시 30분 글
+  text_en: December already? Happy New Year, then
+  note_en: Ruliweb humor board post, 00:30 on Dec 1
+  src: https://bbs.ruliweb.com/family/4526/board/300143/read/77573960
+  best: true
+- text: 벌써! 12월!!!!이라니.mp4
+  note: 엠봉 움짤 게시판에 올라온 영상 글 제목
+  text_en: December!!!! Already!.mp4
+  note_en: Video post title on the Mbong GIF board
+  src: https://mbong.kr/gif/130897734
+- text: 오늘만 기다렸다. “벌써 12월이라니”
+  note: 루리웹 유머 게시판 글 제목, 12월 1일에 방송사고 짤을 올리며
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/77577418
+  text_en: I waited just for today. "벌써 12월이라니 (It's already December)"
+  note_en: Ruliweb humor post title, posted Dec 1 with the blooper clip

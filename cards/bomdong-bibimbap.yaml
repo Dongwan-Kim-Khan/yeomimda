@@ -1,0 +1,132 @@
+id: bomdong-bibimbap
+name:
+  ko: 봄동비빔밥 (강호동 봄동 비빔밥 먹방)
+  en: Spring-cabbage bibimbap craze (Kang Ho-dong mukbang clip)
+aliases:
+- 봄동 비빔밥
+- 강호동 비빔밥
+- 금동
+- 봄동비빔밥 챌린지
+kind: scene
+origin:
+  region: kr
+  source: KBS 2TV '1박 2일' 2008-02 강호동 전남 영광 봄동 먹방 → 2026년 봄 숏폼 재유행
+  year: 2026
+  who: 강호동
+  line: null
+  look: 2008년 예능 속 강호동이 양푼 가득 겉절이 비빔밥을 먹는 장면을 짧게 편집한 클립 + 봄동 겉절이를 얹은 비빔밥 만드는 숏폼(초록 잎 수북, 참기름 두르고 비비기).
+  verified: checked
+  src: https://www.fnnews.com/news/202602251437344326
+  src2: https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003210154
+fetch:
+  query:
+  - 강호동 봄동 비빔밥 1박2일
+  - 봄동비빔밥 유행
+  urls:
+  - url: https://www.youtube.com/watch?v=ivvfKeRmScM
+    start: '0:22.5'
+    end: '0:28.5'
+    note: SBS 뉴스(공식) — 강호동 1박2일 먹방 숏폼과 하단 자막 "18년 전 강호동 '전설의 먹방'에…봄동비빔밥 열풍". 0:31.5에는 봄동비빔밥 유행 숏폼 모음이 나옴.
+  - url: https://www.youtube.com/watch?v=NObK_xYMV08
+    start: null
+    end: null
+    note: KBS Entertain 깔깔티비(공식) — '[1박2일 스페셜] 전설의 봄동비빔밥 먹방 "전남 영광"'(1700초). 제목으로 강호동의 봄동비빔밥 먹방 회차임을 확인했고 장면 시각은
+      못 잡음.
+  local: null
+meaning: 강호동의 옛 먹방이 다시 떠 유행한 봄동 비빔밥
+explain: 2008년 '1박 2일'에서 강호동이 양푼 가득 봄동 겉절이 비빔밥을 먹은 장면이 2026년 숏폼으로 되살아났다. '두쫀쿠' 다음 유행 음식으로 불렸다. 제철 음식을 맛있게 먹거나 옛
+  방송이 다시 뜰 때 쓴다.
+meaning_en: Spring-cabbage bibimbap, a food craze revived by an old Kang Ho-dong eating clip
+emotion:
+- 군침
+- 유행 추종
+- 웃김
+use_when:
+- 자취방에서 양푼에 남은 반찬을 몽땅 넣고 비빌 때
+- 마트에서 봄동값이 오른 걸 보고 놀랄 때
+- 채소를 싫어하던 친구가 두 그릇째 비빌 때
+- 십 년 넘은 예능 장면이 갑자기 알고리즘에 뜰 때
+use_when_en:
+- When you dump every leftover side dish into one big bowl
+- When you're shocked at the price of spring cabbage at the market
+- When a veggie-hating friend mixes a second bowl
+- When a years-old TV clip suddenly fills your feed
+avoid:
+- 강호동 방송 화면을 그대로 가져다 쓰기
+- 시장가격 폭등을 단정하는 자막
+avoid_en:
+- Using Kang Ho-dong's broadcast footage as is
+- Captions stating as fact that market prices soared
+swap:
+  keep:
+  - 봄동 겉절이를 밥에 올려 비비는 구도
+  - '''두쫀쿠 다음'' 유행 음식이라는 맥락'
+  change:
+  - 따라 만드는 재료·곁들임
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 참기름을 두르고 비비는 손을 가까이 찍고, 크게 한입 먹는 컷에서 씹는 소리를 키운다.
+  example:
+    situation: 두쫀쿠 지나고 이번 학기 최애
+    text: 봄동비빔밥
+    situation_en: After Dujjonku, this term's favorite
+    text_en: bomdong bibimbap
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2026-02
+risk:
+  level: high
+  note: 원본은 KBS 예능 방송분이라 클립은 쓰지 말고, 직접 만든 봄동비빔밥 화면과 자막으로 하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 강호동
+  works:
+  - 1박 2일(KBS)
+  situations:
+  - 음식 유행
+  - 제철
+  - 건강식
+  - 먹방
+  - 두쫀쿠
+  - SNS 레시피
+  see:
+  - 비빔밥
+  - 양푼
+  - 봄동
+  - 남자 먹방
+  topic:
+  - 음식
+  - 예능
+  - 경제·주식
+  from:
+  - 1박 2일
+  find:
+  - 양푼 비빔밥 먹방
+  - 겉절이 비빔밥
+  - 옛 예능 먹방
+  - 봄나물 비빔밥
+  - 맛있게 먹는 아저씨
+  - 제철 음식 유행
+variants:
+- text: 공식이 말아주는 강호동의 봄동 비빔밥 먹방
+  note: '파이낸셜뉴스: KBS 공식 유튜브 영상 제목'
+  src: https://www.fnnews.com/news/202602251437344326
+  use: false
+- text: 두쫀쿠가 가고 이젠 봄동이 왔어
+  note: 오마이뉴스 시민기자 글에 나온 친구의 말
+  src: https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003210154
+  best: true
+  text_en: Dujjonku (Dubai chewy cookies) are out, now 봄동 (spring cabbage) is in
+  note_en: A friend's remark in an OhmyNews citizen-reporter piece

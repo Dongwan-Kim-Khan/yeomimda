@@ -1,0 +1,139 @@
+id: keodaran-jagaldoleun-jjangdol
+name:
+  ko: 커다란 자갈돌은 짱돌
+  en: A big pebble is a jjangdol
+aliases:
+- 짱돌
+- 짱돌 밈
+- 록밴드를 만들어요
+- 초코비 원샷하기
+kind: line
+origin:
+  region: kr
+  source: 짱구는 못말려 13기 9화 '록밴드를 만들어요' 편, 맹구의 랩
+  year: 2021
+  who: 맹구(짱구는 못말려)
+  line: 커다란 자갈돌은 짱돌~
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EC%BB%A4%EB%8B%A4%EB%9E%80%20%EC%9E%90%EA%B0%88%EB%8F%8C%EC%9D%80%20%EC%A7%B1%EB%8F%8C
+fetch:
+  query:
+  - 커다란 자갈돌은 짱돌 짱구
+  - 맹구 짱돌 맷돌
+  urls: []
+  local: null
+meaning: 짱구 만화에 나온 뜬금없는 말장난 랩 구절
+explain: 「짱구는 못말려」의 록밴드 만드는 편에서 맹구가 선보인 랩이 2021년 밈이 된 것이다. 큰 자갈돌을 짱돌이라고 당연한 듯 읊는 말장난이라, 진지한 분위기에 아무 의미 없는 라임을 던질
+  때 쓴다.
+meaning_en: A silly Crayon Shin-chan rap line stating that a big pebble is a 'jjangdol'
+emotion:
+- 황당
+- 귀여움
+- 유치
+use_when:
+- 노래방에서 랩 파트를 맡았는데 아는 단어만 늘어놓을 때
+- 발표 마지막에 할 말이 떨어져 당연한 소리를 진지하게 할 때
+- 조카가 돌멩이를 주워 와 자랑스럽게 설명할 때
+- 친구와 버스를 기다리며 아무 라임이나 주고받을 때
+use_when_en:
+- When you get the rap part at karaoke and just list words you know
+- When you run out of points and solemnly state the obvious
+- When a kid proudly explains the rock they picked up
+- When you trade random rhymes with a friend at the bus stop
+avoid:
+- 가사를 자막으로 옮겨 적기(가사 저작권)
+- 애니 원본·패러디 음악을 공모전·광고 영상에 그대로 쓰기(저작권)
+- '''짱돌''과 ''맷돌'' 말장난 구조를 바꾸기'
+avoid_en:
+- Copying the lyrics into captions (lyric copyright)
+- The original anime or parody music in contest or ad videos
+- Changing the '짱돌'/'맷돌' wordplay structure
+swap:
+  keep:
+  - '''짱돌''과 ''맷돌'' 말장난 구조'
+  change:
+  - 가사 이어붙이기(원곡 합성 시)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 엉뚱한 랩 컷에 한 줄로 올리고 소리는 쓰지 않는다.
+  example:
+    situation: 엉뚱한 말장난 컷
+    text: 커다란 자갈돌은 짱돌~
+    situation_en: A silly wordplay cut
+    text_en: A big pebble is a 짱돌 (jjangdol, a rock)~
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2021-H2
+risk:
+  level: high
+  note: 짱구 애니메이션과 패러디 음악에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 맹구
+  - 짱구(신짱)
+  - 철수
+  - 훈이(토루)
+  - Parang(NCT 127 영웅 패러디 제작자)
+  - 하라 카츠노리(해당 화 작화)
+  works:
+  - 짱구는 못말려 13기 9화 '록밴드를 만들어요'
+  - NCT 127 영웅(패러디 원곡)
+  - sokodomo 회전목마(믹스업)
+  - 엔플라잉 옥탑방(패러디)
+  - 티키틱 확김에 확(패러디)
+  situations:
+  - 엉뚱한 랩
+  - 말장난
+  - 즉흥 랩
+  - 록밴드
+  - 음악 배틀
+  - 허세
+  - 패러디 음악
+  see:
+  - 랩
+  - 아이
+  topic:
+  - 애니·만화
+  - 노래
+  - 말투·대사
+  from:
+  - 짱구는 못말려
+  - 짱구
+  find:
+  - 맹구 랩
+  - 자갈돌 랩
+  - 엉뚱한 말장난 노래
+  - 짱구 랩
+  - 록밴드 편
+  - 유치한 노래
+  - 패러디 음악
+variants:
+- text: '맷돌만 돌리면 되는데 고개는 왜 돌아가ㅋㅋ #짱구맷돌 #댄스챌린지'
+  note: 짱돌 노래 맷돌 춤을 따라 한 쇼츠 제목
+  src: https://www.youtube.com/watch?v=tHwma6VdZrQ
+  best: true
+  text_en: 'You only need to turn the millstone, so why''s your head turning lol #DanceChallenge'
+  note_en: Shorts title copying the millstone dance to the song
+- text: 초코비 원샷하기
+  note: 같은 에피소드에서 짱구가 부르는 노래 속 후렴 문구
+  src: https://namu.wiki/w/%EC%BB%A4%EB%8B%A4%EB%9E%80%20%EC%9E%90%EA%B0%88%EB%8F%8C%EC%9D%80%20%EC%A7%B1%EB%8F%8C
+  use: false
+- text: 영웅(NCT 127) 패러디
+  note: 밈의 인지도를 올린 패러디, 원곡 NCT 127 <영웅>(Parang 제작)
+  src: https://namu.wiki/w/%EC%BB%A4%EB%8B%A4%EB%9E%80%20%EC%9E%90%EA%B0%88%EB%8F%8C%EC%9D%80%20%EC%A7%B1%EB%8F%8C
+  use: false
+- text: 회전목마 믹스업
+  note: sokodomo 회전목마의 '빙빙 돌아가는' 가사와 엮은 패러디 영상
+  src: https://namu.wiki/w/%EC%BB%A4%EB%8B%A4%EB%9E%80%20%EC%9E%90%EA%B0%88%EB%8F%8C%EC%9D%80%20%EC%A7%B1%EB%8F%8C
+  use: false

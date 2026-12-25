@@ -1,0 +1,123 @@
+id: roblox-man-face
+name:
+  ko: 로블록스 맨 페이스
+  en: Roblox Man Face
+aliases:
+- Man Face
+- Johnny Face
+- 로블록스 얼굴
+kind: image
+origin:
+  region: global
+  source: 로블록스 아바타 상점에 2012년 올라온 무료 얼굴 아이템(원래 이름 Johnny Face). 2020~21년 합성 밈으로 유행
+  year: 2012
+  who: (게임 아이템)
+  line: null
+  look: 눈썹이 짙고 능글맞게 한쪽 입꼬리를 올린 로블록스 얼굴. 사람·동물·사물 사진 위에 합성하는 식으로 쓰며 로블록스와 관계없는 영상에도 뜬금없이 등장한다.
+  verified: web
+  src: https://knowyourmeme.com/memes/roblox-man-face
+  src2: https://namu.wiki/w/Man%20Face
+fetch:
+  query:
+  - Roblox man face
+  - 로블록스 맨 페이스
+  urls: []
+  local: null
+template:
+  url: https://i.kym-cdn.com/entries/icons/original/000/038/265/rmf.jpg
+  page: https://knowyourmeme.com/memes/roblox-man-face
+  file: cache/_templates/roblox-man-face.jpg
+  size:
+  - 1200
+  - 675
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 흰 바탕의 능글맞은 로블록스 맨 페이스 원본. 기존 rbxcdn 대신 KYM 원본 사용.
+meaning: 로블록스의 능글맞은 얼굴을 아무 데나 합성하는 밈
+explain: 로블록스 아바타용 얼굴 아이템 'Man Face'에서 나왔다. 2012년에 나온 평범한 아이템인데 짙은 눈썹과 능글맞은 표정 때문에 밈이 됐다. 사람, 동물, 물건에 뜬금없이 붙여 어이없는
+  웃음을 만들 때 쓴다.
+meaning_en: Pasting Roblox's smug 'Man Face' onto anything
+emotion:
+- 능글
+- 엉뚱함
+- 웃김
+use_when:
+- 자취방 밥솥을 찍었는데 왠지 나를 비웃는 것 같을 때
+- 단체 사진 속 치킨 너깃에 표정을 달아 주고 싶을 때
+- 팀플 발표 자료 마지막 장에 몰래 얼굴을 숨겨 둘 때
+- 친구네 고양이가 간식을 훔치고 태연하게 쳐다볼 때
+use_when_en:
+- When your rice cooker somehow looks like it is mocking you
+- When a chicken nugget in the group photo deserves a face
+- When you hide the face on the last slide of a team presentation
+- When a friend's cat steals a treat and stares back calmly
+avoid:
+- 실존 인물 사진 위에 합성해 조롱하기
+avoid_en:
+- Pasting it onto a real person's photo to mock them
+swap:
+  keep:
+  - 눈썹 짙은 능글 표정 그대로
+  change:
+  - 합성 대상
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 평범한 사물을 잡은 컷에서 한 박 뒤 얼굴을 툭 붙이고 그대로 1초 멈춘다.
+  example:
+    situation: 학식 메뉴판 위에 맨 페이스 합성
+    text: Man Face
+    situation_en: Man Face pasted over the cafeteria menu board
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  popular_since: null
+risk:
+  level: mid
+  note: 로블록스 게임 에셋이라 로블록스 코퍼레이션에 저작권이 있어요. 합성 패러디라도 상업 영상에는 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 로블록스
+  situations:
+  - 합성
+  - 능글
+  - 뜬금없음
+  - 로블록스
+  see:
+  - 얼굴
+  - 아바타
+  topic:
+  - 게임
+  - 표정 짤
+  - 인터넷 문화
+  from:
+  - 로블록스
+  find:
+  - 능글맞은 얼굴
+  - 입꼬리 올린 얼굴
+  - 합성 얼굴
+  - 뜬금없는 얼굴
+  - 짙은 눈썹 얼굴
+  - 사진에 얼굴 붙이기
+  - 게임 얼굴 짤
+variants:
+- text: 로블록스 맨페이스 치킨너겟
+  note: 루리웹 게시판 글 제목(2024-04-20)
+  src: https://bbs.ruliweb.com/etcs/board/700058/read/10753
+  text_en: Roblox Man Face chicken nugget
+  note_en: Ruliweb post title (2024-04)
+- text: random images but the roblox man face is on it
+  note: 2020년 12월부터 다른 캐릭터·사물 사진에 맨 페이스를 합성해 올린 트위터 계정의 콘셉트
+  src: https://knowyourmeme.com/memes/roblox-man-face
+  best: true
+  note_en: Concept of a Twitter account that began pasting Man Face onto things in Dec 2020

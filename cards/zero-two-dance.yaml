@@ -1,0 +1,146 @@
+id: zero-two-dance
+name:
+  ko: 제로투 댄스
+  en: Zero Two Dance (ME!ME!ME!)
+aliases:
+- Hai Phút Hơn
+- ME!ME!ME! 댄스
+- Zero Two Dance
+- Phút Hơn
+- Phut Hon Challenge
+- Dancing 002
+- 제로투 춤
+kind: format
+origin:
+  region: global
+  source: 애니 ME!ME!ME! 뮤직비디오 춤 + 달링 인 더 프랑키스 제로투 합성 GIF
+  year: 2019
+  who: null
+  line: null
+  look: ME!ME!ME! 뮤비의 힙 댄스를 제로투 캐릭터로 합성한 짧은 영상, 이후 Hai Phút Hơn 노래와 결합
+  verified: checked
+  src: https://namu.wiki/w/%EC%A0%9C%EB%A1%9C%ED%88%AC%20%EB%8C%84%EC%8A%A4
+fetch:
+  query:
+  - 제로투 댄스
+  - Zero Two dance Hai Phut Hon
+  urls:
+  - url: https://www.youtube.com/watch?v=mw7Y0jQ8_BU
+    start: '0:43.5'
+    end: '0:58.0'
+    note: Spinnin' Records(공식) — 제로투 댄스 밈 음원의 공식 채널 영상. 나무위키에 따르면 2020-11 틱톡에서 Pháo의 '2 Phút Hơn'(Hai
+      Phút Hơn)으로 올린 영상이 시초.
+  - url: https://www.youtube.com/watch?v=pToCymZ2wLU
+    start: null
+    end: null
+    note: 원본 ME!ME!ME! 뮤비/합성 GIF 원본은 못 찾음, 커버 영상만. 설명용 새벽의선율 XZ7FcT5UvOI
+  local: null
+meaning: 애니 캐릭터가 춤추는 영상을 깔고 따라 하거나 합성하는 포맷
+explain: 애니 ME!ME!ME! 뮤직비디오의 힙 댄스를 〈달링 인 더 프랑키스〉 제로투 캐릭터로 합성한 2019년 GIF에서 나왔다. 캐릭터가 춤추는 영상을 깔고 따라 하거나 합성하는 형식이다.
+meaning_en: A format that uses a clip of an anime character (Zero Two) dancing to copy the dance or edit it in.
+emotion:
+- 흥
+- 웃김
+use_when:
+- 춤 챌린지·밈 인트로
+- 캐릭터가 춤추는 패러디 컷
+- 좋아하는 애니 캐릭터 춤을 친구와 똑같이 따라 출 때
+- 방에서 혼자 노래에 맞춰 춤 연습을 할 때
+- 친구 얼굴 대신 캐릭터로 꾸민 영상을 만들 때
+use_when_en:
+- Dance challenge or meme intros
+- Parody shots of a character dancing
+- When you copy a favorite anime dance with a friend
+- When you practice a dance alone in your room
+- When you make a video using a character instead of a friend's face
+avoid:
+- 애니 원본·노래를 공모전·광고 영상에 그대로 쓰기(저작권)
+- 캐릭터 대신 실존 인물 얼굴로 합성하기
+- 춤 동작 반복을 끊어 쓰기
+avoid_en:
+- Using the original anime or song in contest entries or paid ads
+- Compositing a real person's face in place of the character
+- Cutting up the repeating dance move
+swap:
+  keep:
+  - 춤 동작 반복
+  - 노래
+  change:
+  - 춤추는 캐릭터/인물
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: full 4초, 무음. 쓴다면 직접 찍은 컷으로 짧게 반복하고 박에 맞춰 넘긴다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2019-12
+risk:
+  level: high
+  note: 애니 원본과 노래에 저작권이 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 제로투(달링 인 더 프랑키스 캐릭터)
+  - 마리쟈·부로(뮤즈 대시)
+  - 하야사카 아이(카구야 님은 고백받고 싶어)
+  works:
+  - ME!ME!ME!(일본 애니(이터) 견본시장 뮤직비디오)
+  - 달링 인 더 프랑키스
+  - Hai Phút Hơn(KAIZ 리믹스)
+  - Wallpaper Engine 월페이퍼
+  situations:
+  - 춤 따라 하기
+  - 챌린지
+  - 애니 캐릭터 댄스
+  - 골반 춤
+  - 합성 영상
+  - 틱톡
+  see:
+  - 춤
+  - 캐릭터
+  - 여자 캐릭터
+  - 분홍 머리
+  topic:
+  - 애니·만화
+  - 춤
+  - 틱톡 챌린지
+  from:
+  - 달링 인 더 프랑키스
+  - 프랑키스
+  find:
+  - 애니 춤 영상
+  - 캐릭터 합성 춤
+  - 엉덩이 춤 영상
+  - 애니 여자 춤
+  - 힙 댄스 캐릭터
+  - 분홍 머리 춤
+  - 뮤비 춤 합성
+  - 따라 추는 애니
+variants:
+- text: 친구가 자기네 고양이 제로투 춘다며 영상보냄ㅋㅋ
+  note: 유튜브 쇼츠 제목, 고양이 움직임에 제로투 음악을 붙임
+  src: https://www.youtube.com/shorts/nSSnIMY7-Q8
+  best: true
+  text_en: A friend sent a video saying their cat dances Zero Two lol
+  note_en: Shorts title; Zero Two music on a cat's moves
+- text: Phut Hon Challenge
+  note: 2020-11 중순부터 틱톡에서 월페이퍼 속 제로투·마리쟈·하야사카 아이의 댄스를 직접 따라 찍는 챌린지
+  src: https://namu.wiki/w/%EC%A0%9C%EB%A1%9C%ED%88%AC%20%EB%8C%84%EC%8A%A4
+  use: false
+- text: Among drip 등 낚시용 썸네일
+  note: 썸네일만 제로투 댄스로 해 놓고 다른 밈이 갑자기 튀어나오는 방식으로도 쓰임
+  src: https://namu.wiki/w/%EC%A0%9C%EB%A1%9C%ED%88%AC%20%EB%8C%84%EC%8A%A4
+  use: false
+- text: YES게임! 10초간 제로투 춤 추기😁
+  note: 유튜브 쇼츠 제목, 벌칙 게임으로 제로투 춤
+  src: https://www.youtube.com/shorts/-kYWe-YReXc
+  text_en: YES game! Dance the Zero Two dance for 10 seconds😁
+  note_en: 'YouTube Shorts title: Zero Two dance as a penalty'

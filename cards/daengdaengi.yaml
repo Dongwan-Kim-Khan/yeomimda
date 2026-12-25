@@ -1,0 +1,115 @@
+id: daengdaengi
+name:
+  ko: 댕댕이
+  en: Daengdaengi (cute doggie via lookalike letters)
+aliases:
+- 댕댕
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 국내야구 갤러리의 야민정음 표기
+  year: null
+  who: null
+  line: 댕댕이
+  look: ‘멍멍이’에서 ‘멍’을 모양이 닮은 ‘댕’으로 바꿔 적은 말
+  verified: web
+  src: https://namu.wiki/w/%EB%8C%95%EB%8C%95%EC%9D%B4
+  src2: https://www.newspim.com/news/view/20230829000751
+fetch:
+  query:
+  - 댕댕이 뜻
+  - 댕댕이 야민정음 유래
+  urls: []
+  local: null
+meaning: ‘멍멍이’를 비슷한 모양 글자로 바꾼 강아지 애칭
+explain: 모양이 닮은 글자로 바꿔 쓰는 '야민정음'에서 '멍멍이'의 '멍'을 '댕'으로 적은 말이다. 디시인사이드 국내야구 갤러리에서 시작해 방송 자막과 광고, 행사 이름까지 퍼졌다. 강아지나
+  강아지 같은 사람을 귀엽게 부를 때 쓴다.
+meaning_en: An affectionate nickname for dogs created by swapping lookalike Hangul letters in 'meongmeongi' (doggy),
+  originating from DC Inside's Yaminjeongeum wordplay.
+emotion:
+- 귀여움
+- 애정
+- 다정함
+- 힐링
+use_when:
+- 산책하다 반갑게 꼬리 흔드는 강아지 사진을 SNS에 올릴 때
+- 친구가 어리숙하고 해맑은 표정을 지어 강아지 같아 보일 때
+- 반려견 간식이나 장난감 브이로그 제목을 친근하게 붙일 때
+- 힘든 하루 끝에 강아지 영상을 보며 기분을 풀 때
+use_when_en:
+- When posting a photo of a happy dog wagging its tail on a walk
+- When a friend looks goofy and cheerful just like a puppy
+- When titling a pet treat or toy vlog in a warm tone
+- When unwinding with puppy clips after a tiring day
+avoid:
+- 맞춤법을 지켜야 하는 교과서·공문서
+- 한글 바로 쓰기를 알리는 캠페인이나 언어 교육 자료
+avoid_en:
+- Textbooks or official documents that require standard spelling
+- Campaigns or lessons promoting correct Korean usage
+swap:
+  keep:
+  - 강아지를 귀엽게 부르는 부드러운 어감
+  change:
+  - 가리키는 강아지나 닮은 사람
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 둥근 글씨체로 강아지 옆에 띄우고, 짧은 종소리나 발소리 효과음을 얹으면 밝은 분위기가 살아난다.
+  example:
+    situation: 주인 오자마자 현관으로 뛰어온 강아지 영상 자막
+    text: 우리 집 댕댕이 오늘도 신났다
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 일상에서 널리 쓰는 애칭이지만 격식을 차려야 하는 글에서는 '강아지'가 무난해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 반려견
+  - 귀여움
+  - 산책
+  - 힐링
+  see:
+  - 강아지
+  - 꼬리
+  - 시바견
+  - 발바닥
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 동물
+  from:
+  - 디시인사이드
+  - 야민정음
+  find:
+  - 멍멍이 바꾼 말
+  - 강아지 귀엽게 부르는 신조어
+  - 야민정음 강아지
+  - 댕댕미 뜻
+  - 갓댕이 뜻
+variants:
+- text: 댕댕미
+  note: 강아지처럼 해맑고 귀여운 매력을 가리키는 방송·일상 용어(뉴스핌)
+  src: https://www.newspim.com/news/view/20230829000751
+  text_en: Daengdaeng-mi (puppy-like charm)
+  note_en: Term used on TV for bright, puppy-like cuteness (Newspim)
+- text: 갓댕이
+  note: 칭찬하는 뜻의 '갓(God)'을 앞에 붙인 말
+  src: https://namu.wiki/w/%EB%8C%95%EB%8C%95%EC%9D%B4
+  text_en: Gatdaengi (god-tier doggy)
+  note_en: Praising variant adding 'god'

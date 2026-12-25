@@ -1,0 +1,132 @@
+id: jalja-yo-agassi
+name:
+  ko: 잘자요 아가씨
+  en: Good night, Ojosama
+aliases:
+- Good night ojosama
+- ASMRZ 잘자요 아가씨
+- ASMRZ
+- 잘자요 아저씨
+- 잘자요 아가씨 챌린지
+kind: sound
+origin:
+  region: kr
+  source: 다나카·닛몰캐쉬 듀오 ASMRZ 싱글(2024), 과나 작곡·프로듀싱
+  year: 2024
+  who: 다나카, 닛몰캐쉬(부캐 류헤이)
+  line: 잘자요 아가씨
+  look: 일본 호스트·집사 컨셉 과장 연기, 아가씨를 재우려고 집사들이 춤추는 상황극 뮤비
+  verified: checked
+  src: https://namu.wiki/w/%EC%9E%98%EC%9E%90%EC%9A%94%20%EC%95%84%EA%B0%80%EC%94%A8
+fetch:
+  query:
+  - 잘자요 아가씨 다나카 닛몰캐쉬
+  - ASMRZ 잘자요 아가씨 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=FoO7Pmx0bE4
+    start: '0:17.0'
+    end: '0:22.0'
+    note: 나몰라패밀리 핫쇼(공식) — 나몰라패밀리 핫쇼(다나카 채널) 공식 뮤직비디오(129초, 2024-03-07). 나무위키 문서에 임베드된 MV이며 0:17~0:21에 첫 호칭 소절이 나옴.
+  local: null
+meaning: 느끼한 한본어와 민망한 상황극으로 중독되는 노래·춤
+explain: 다나카와 닛몰캐쉬 듀오 ASMRZ가 2024년에 낸 싱글. 일본 호스트·집사 콘셉트의 느끼한 한일 혼합 말투와 상황극 춤이 중독적이라 챌린지로 퍼졌다.
+meaning_en: '"Good night, ojosama" — an addictive song and dance with cheesy Korean-Japanese mix and cringe roleplay.'
+emotion:
+- 민망
+- 중독
+- 웃김
+use_when:
+- 집사/호스트 같은 느끼한 연출
+- 챌린지 춤 장면
+- 느끼한 말투로 상대를 재우려고 오글거리게 연기할 때
+- 친구들과 오글거리는 상황극을 일부러 크게 할 때
+- 밤늦게 잠자리 인사를 과하게 격식 차려 보낼 때
+use_when_en:
+- Cheesy butler or host-style acting
+- Challenge dance scenes
+- When you act out a cringey, smooth bedtime routine
+- When friends deliberately overact a cringey skit
+- When you send an over-formal goodnight message
+avoid:
+- 가사를 자막으로 옮겨 적기(가사 저작권)
+- 음악·뮤직비디오를 유료 광고에 쓰기(저작권)
+- 특정 직업·국적 비하로 읽히게 쓰기
+avoid_en:
+- Copying the lyrics into captions (lyrics copyright)
+- Contest entries or paid ads (music and music-video copyright)
+- Using it so it reads as putting down a certain job or nationality
+swap:
+  keep:
+  - 한본어 말투와 안무
+  change:
+  - 상황 자막
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 느끼한 연출 컷의 첫 박에 곡이 시작되게 맞춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 노래와 뮤직비디오에 저작권이 있으니 챌린지용으로 짧은 구간만 쓰세요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 다나카
+  - 닛몰캐쉬(부캐 류헤이)
+  - 과나(작곡·프로듀서)
+  - 이짜나언짜나(안무 원형 제작)
+  works:
+  - ASMRZ 싱글(2024)
+  - 더 쇼 2024-05-14(음악방송 첫 출연)
+  situations:
+  - 챌린지
+  - 잠 안 잘 때
+  - 밤샘
+  - 집사 상황극
+  - 느끼한 말투
+  - 한본어
+  - 수치 개그
+  - 중독성
+  see:
+  - 집사
+  - 호스트
+  - 춤
+  topic:
+  - 노래
+  - 코미디
+  - 일본 밈
+  from:
+  - ASMRZ
+  find:
+  - 잘자요 아가씨
+  - 집사 상황극
+  - 일본 호스트 연기
+  - 느끼한 노래
+  - 재우는 노래
+  - 집사들이 춤추는 영상
+  - 중독성 노래
+variants:
+- text: '잘자요 아가씨 #집사'
+  note: 네이트판 글 제목. 집사 콘셉트 챌린지 영상 글
+  src: https://pann.nate.com/talk/372597267
+  best: true
+  text_en: '잘자요 아가씨 (Good night, my lady) #butler'
+  note_en: Nate Pann post title; a butler-concept challenge video
+- text: 잘자요 아저씨
+  note: 2024-06 유튜브 코리아의 '아가씨' 키워드 검열로 추천·자동완성에 생긴 표현(검색해도 원 영상 나옴)
+  src: https://namu.wiki/w/%EC%9E%98%EC%9E%90%EC%9A%94%20%EC%95%84%EA%B0%80%EC%94%A8
+  use: false
+- text: 이건 J-POP이다 vs 이건 K-POP으로 인정해야 한다
+  note: 한일 네티즌 떠넘기기 댓글 드립
+  src: https://namu.wiki/w/%EC%9E%98%EC%9E%90%EC%9A%94%20%EC%95%84%EA%B0%80%EC%94%A8
+  use: false

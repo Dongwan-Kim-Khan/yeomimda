@@ -1,0 +1,118 @@
+id: jikeop-illegal
+name:
+  ko: 자기 직업 불법적으로 말하기
+  en: null
+aliases:
+- 직업 불법적으로 설명
+- 직업 범죄처럼 말하기
+kind: format
+origin:
+  region: kr
+  source: 인스타 릴스
+  year: 2026
+  who: null
+  line: 백여 명을 금속관에 가둔 뒤 외부 통신을 차단하고…(승무원 예시)
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%eb%82%98-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b8%eb%8d%b0-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ea%b0%80%ec%a0%b8%ec%99%94%eb%8b%a4-2026%eb%85%84-6%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+fetch:
+  query:
+  - 직업 불법적으로 말하기 릴스
+  urls:
+  - url: https://www.instagram.com/reel/DYPMxTRPUkJ
+    start: null
+    end: null
+    note: Instagram — 자기 직업을 불법 조직 소개처럼 과장해 설명하는 형식 밈이라 영상 시각은 없음. 처음 올린 계정은 확인하지 못함.
+  local: null
+meaning: 자기 직업을 범죄처럼 과장해 설명하는 밈.
+explain: 2026년 인스타 릴스에서 퍼진 형식으로, 자기 직업을 범죄처럼 과장해 설명한다. 승무원이라면 '백여 명을 금속관에 가둔 뒤 외부 통신을 차단하고…'처럼 말한다.
+meaning_en: Describing your job as if it were a crime.
+emotion:
+- 과장
+- 웃음
+use_when:
+- 직업 소개 자막
+- 편의점 알바를 수상한 업종처럼 설명할 때
+- 강의하는 교수님을 사람들을 가두는 일로 표현할 때
+- 개발자 일을 몰래 시스템 침입처럼 소개할 때
+use_when_en:
+- Job-introduction captions
+- When you describe a convenience store job like a shady business
+- When you describe a professor's lecture like holding people captive
+- When you describe a developer's job like breaking into systems
+avoid:
+- 직업을 실제 범죄처럼 오해하게 만드는 서술
+- 특정 직군을 모욕하는 서술
+avoid_en:
+- Wording that makes people think the job is an actual crime
+- Wording that insults a specific line of work
+swap:
+  keep:
+  - 범죄 보고서식 서술
+  change:
+  - 직업
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 전체 화면 4초. 직업 설명을 범죄 보고서 문체로 한 줄씩 박에 맞춰 올린다. 소리 없음. 낡은 밈이라 사용 전 알린다.
+  example:
+    situation: 카페 알바를 범죄처럼 소개
+    text: 매일 아침 수백 명에게 각성 물질을 판매합니다
+    situation_en: Describing a café job like a crime
+    text_en: Every morning I sell a stimulant to hundreds of people
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-06
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-15'
+labels:
+  people: []
+  works: []
+  situations:
+  - 직업 소개
+  - 과장
+  - 범죄 영화 소개 말투
+  - 반전 설명
+  - 직장인 공감
+  see:
+  - 승무원
+  - 자막
+  topic:
+  - 회사
+  - 인터넷 문화
+  - 코미디
+  find:
+  - 직업을 범죄처럼 설명
+  - 승무원 범죄 설명
+  - 과장된 직업 소개
+  - 불법적으로 말하기
+  - 직업 소개 개그
+  - 직업병 개그
+  - 범죄 보고서 말투
+variants:
+- text: 미성년자를 한 공간에 집단 수용한 뒤 정해진 시간마다 이동, 식사, 수면을 강제 통제(교사)
+  note: 고구마팜 2026-06-10 기사 예시
+  src: https://gogumafarm.kr/%eb%82%98-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b8%eb%8d%b0-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ea%b0%80%ec%a0%b8%ec%99%94%eb%8b%a4-2026%eb%85%84-6%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+  text_en: Confining minors together in one space, then forcibly controlling movement, meals and sleep at set times
+    (teacher)
+  note_en: Example sentence
+- text: 피부 겉면 깎아내고 눈, 입 다 막고 방치시키기(피부 관리사)
+  note: 고구마팜 글에 실린 예
+  src: https://gogumafarm.kr/%eb%82%98-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b8%eb%8d%b0-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ea%b0%80%ec%a0%b8%ec%99%94%eb%8b%a4-2026%eb%85%84-6%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+  best: true
+  text_en: Shaving off the skin's surface, covering the eyes and mouth, and leaving them there (esthetician)
+  note_en: Example sentence
+- text: 백여 명을 금속관에 가둔 뒤 외부 통신을 차단하고 수만 피트 상공에서 감시하는 사람(승무원)
+  note: 고구마팜 글에 실린 예
+  src: https://gogumafarm.kr/%eb%82%98-%ea%b3%a0%ea%b5%ac%eb%a7%88%ed%8c%9c%ec%9d%b8%eb%8d%b0-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%ea%b0%80%ec%a0%b8%ec%99%94%eb%8b%a4-2026%eb%85%84-6%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+  use: false

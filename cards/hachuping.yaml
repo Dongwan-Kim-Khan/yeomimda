@@ -1,0 +1,110 @@
+id: hachuping
+name:
+  ko: 사랑의 하츄핑
+  en: 'Heartsping: Teenieping of Love'
+aliases:
+- 하츄핑
+- 사랑의 하츄핑 극장판
+kind: image
+origin:
+  region: kr
+  source: 극장판 애니메이션 〈사랑의 하츄핑〉 (2024)
+  year: 2024
+  who: 하츄핑 · 로미
+  line: 내 사랑을 듬뿍듬뿍 줄게~ 츄~
+  look: 분홍빛 하트 요정 캐릭터 하츄핑 또는 극장판 포스터·굿즈 인증 구도.
+  verified: web
+  src: https://namu.wiki/w/%EC%82%AC%EB%9E%91%EC%9D%98%20%ED%95%98%EC%B8%84%ED%95%91
+  src2: https://news.sbs.co.kr/news/endPage.do?news_id=N1007777499
+fetch:
+  query:
+  - 사랑의 하츄핑
+  - 하츄핑 극장판
+  - 사랑의 하츄핑 밈
+  urls: []
+  local: null
+meaning: 어른들도 용기 내서 극장에서 봤다는 극장판 밈
+explain: 2024년 8월 개봉한 〈캐치! 티니핑〉의 프리퀄 극장판으로, 로미와 하츄핑의 첫 만남을 그렸다. 어른들의 '너무 보고 싶어 용기 내 마침내 봤다'는 후기가 챌린지처럼 이어지며 밈이 됐다.
+  부끄럽지만 좋아하는 것을 고백할 때 쓴다.
+meaning_en: The 2024 prequel film to Catch! Teenieping, which became a meme as adults posted 'I finally worked up
+  the courage to watch it' reviews.
+emotion:
+- 반전
+- 감동
+- 머쓱함
+- 귀여움
+use_when:
+- 어린이용 영화인 줄 알고 따라갔다 혼자 제일 열심히 집중해서 볼 때
+- 다 큰 어른이 캐릭터 인형이나 키링을 사고 혼자 뿌듯해할 때
+- 평소 진지한 친구가 사실 귀여운 애니에 푹 빠졌다고 고백할 때
+- 예상보다 완성도가 높았던 작품에 솔직한 후기를 남길 때
+use_when_en:
+- When tagging along to a kids' movie and ending up the most invested person in the theater
+- When buying a cute plushie or keychain as a full-grown adult and feeling secretly proud
+- When your usually serious friend confesses they're obsessed with a cute animated show
+- When leaving an unexpectedly earnest review for something much better than expected
+avoid:
+- 영화관에 혼자 온 성인 관객을 조롱하는 글
+- 캐릭터 이미지를 허락 없이 상업 굿즈·광고에 쓰기
+avoid_en:
+- Mocking adults who go see animated movies alone
+- Using the character art in commercial ads or merch without permission
+swap:
+  keep:
+  - '''용기 내서 봤다''는 머쓱한 자조와 반전 감동'
+  change:
+  - 혼자 빠져 버린 귀여운 취향이나 영화
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 예매 티켓 사진 위에 비장한 음악을 살짝 깔고, 반전으로 감동한 표정 자막을 붙인다.
+  example:
+    situation: 혼자 귀여운 캐릭터 영화를 예매하며 올리는 스토리
+    text: 오늘 큰 용기 냈다… 사랑의 하츄핑
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2024-08
+risk:
+  level: high
+  note: 극장판 포스터와 캐릭터 이미지는 제작사 저작권이 있어, 상업 영상에는 직접 쓰지 않는 게 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 하츄핑
+  - 로미
+  - 윈터
+  works:
+  - 사랑의 하츄핑
+  - 캐치! 티니핑
+  situations:
+  - 관람 인증
+  - 반전 감동
+  - 취향 고백
+  - 키덜트
+  see:
+  - 분홍 캐릭터
+  - 하트
+  - 영화관 티켓
+  topic:
+  - 영화
+  - 애니·만화
+  - 캐릭터
+  - 덕질
+  - 육아
+  from:
+  - 캐치! 티니핑
+  - 사랑의 하츄핑
+  find:
+  - 어른들이 용기 내서 본 영화
+  - 분홍 하트 요정 극장판
+  - 조카 따라가서 본 영화
+  - 티니핑 극장판 밈

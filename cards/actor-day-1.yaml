@@ -1,0 +1,123 @@
+id: actor-day-1
+name:
+  ko: 배우 도전 1일차
+  en: null
+aliases:
+- 배우도전
+- 배우 도전
+- 배우도전 1일차
+- 즉흥연기 릴스
+kind: format
+origin:
+  region: kr
+  source: 인스타그램 릴스에서 2026년 6월 끝 무렵 시작된 10초 즉흥 연기 영상
+  note: '''집이 불에 타서 없어졌다'' 상황이 대표적. 일반인·커플 크리에이터에 투모로우바이투게더 같은 아이돌까지 참여해 7월 첫째 주까지 숏폼을 채움.'
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/104
+fetch:
+  query:
+  - 배우 도전 1일차
+  urls:
+  - url: https://www.youtube.com/watch?v=1T_k-EBP_Wo
+    start: '0:00.5'
+    end: '0:06.0'
+    note: '''집에 불이 타서 없어진 상황 연기'' 자막이 붙은 즉흥 연기 영상(0:06.5에 ''배우 도전 1일차'' 표지 카드). 인스타 릴스 원작은 유튜브에 없음.'
+  - url: https://www.youtube.com/watch?v=t9I8-_B4z8A
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=EfVB4MZ6qC4
+    start: null
+    end: null
+    note: 형식 밈이라 특정 장면 시각은 없음. '배우 도전 1일차' 형식의 영상.
+  local: null
+meaning: '''배우 도전'' 자막을 걸고 어설픈 즉흥 연기를 하는 릴스'
+explain: 2026년 6월 말 릴스에서 시작됐다. '집이 불에 타서 없어졌다' 같은 황당한 상황을 받고 10초쯤 바로 연기하는데, 어색할수록 웃기다. '배우 도전 1일차' 자막을 붙여 연기 실력을
+  뽐내는 척하며 놀 때 쓴다.
+meaning_en: 'Reels format: captioned ''Day 1 of trying to be an actor'', you improvise an extreme scene (your house
+  burned down) in 10 seconds; the bad acting is the joke.'
+emotion:
+- 어설픔
+- 웃김
+use_when:
+- 친구가 황당한 상황을 불러 주고 바로 연기해 보라고 할 때
+- 룸메이트 앞에서 갑자기 오열하는 연기를 하며 놀 때
+- 벌칙으로 10초 안에 즉흥 연기를 해야 할 때
+- 친구 생일에 어설픈 연기로 몰래카메라를 칠 때
+use_when_en:
+- When a friend throws out a wild scenario and tells you to act it
+- When you burst into fake sobbing in front of your roommate
+- When your penalty is a 10-second improv
+- When you prank a friend's birthday with terrible acting
+avoid:
+- 10초를 넘겨 길게 끄는 연기
+- 연기가 아닌 진짜 불행한 사건(화재·재난 피해)에 얹기
+- '''N일차'' 자막 없이 연기만 올리기'
+avoid_en:
+- Acting that drags on past 10 seconds
+- Real misfortunes (fire or disaster victims), not acting
+- Posting the acting without the 'Day N' caption
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 위에 '배우 도전 1일차'와 상황 한 줄을 띄우고 연기 뒤에 '소속사 연락 기다립니다'를 붙인다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-6
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 투모로우바이투게더(TXT)
+  works: []
+  situations:
+  - 즉흥 연기
+  - 어설픔
+  - 황당한 상황
+  - 브랜드 응용
+  - 품절
+  - 10초 영상
+  see:
+  - 불
+  - 집
+  - 배우
+  topic:
+  - 코미디
+  - 인터넷 문화
+  - 드라마
+  find:
+  - 집 불타는 연기
+  - 즉흥 연기 릴스
+  - 어설픈 연기
+  - 10초 연기 도전
+  - 불난 집 연기
+  - 배우 지망생 연기
+variants:
+- text: '미야오 배우 도전 1일차 #배우챌린지'
+  note: 아이돌 공식 쇼츠 제목, 즉흥 연기 영상
+  text_en: 'MEOVV, day 1 of trying to be an actor #ActorChallenge'
+  note_en: Idol group's Shorts title for an improv acting clip
+  src: https://www.youtube.com/shorts/WHQpSiRHV_s
+  best: true
+- text: 우정잉 배우 도전 1일차
+  note: 스트리머 유튜브 영상 제목, 연기 챌린지
+  text_en: Woo Jung-ing, day 1 of trying to be an actor
+  note_en: Streamer's YouTube title for an acting challenge
+  src: https://www.youtube.com/watch?v=6RCeCs7FcJA

@@ -1,0 +1,170 @@
+id: employee-of-the-month
+name:
+  ko: 이달의 우수사원
+  en: Employee of the month
+aliases:
+- Boardroom Suggestion
+- Boardroom Meeting Suggestion
+- Boardroom Meeting Suggestion Meme
+- Employee of the month meme
+kind: image
+origin:
+  region: kr
+  source: 서양 밈 Boardroom Suggestion 파생, 한국에선 스폰지밥 영향으로 이 이름
+  year: 2012
+  who: null
+  line: ''
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%B4%EB%8B%AC%EC%9D%98%20%EC%9A%B0%EC%88%98%EC%82%AC%EC%9B%90
+fetch:
+  query:
+  - 이달의 우수사원 스폰지밥 밈
+  urls:
+  - url: https://web.archive.org/web/20121226235748/https://hejibits.com/comics/outlook-oust/
+    start: null
+    end: null
+    note: Hejibits (웹코믹, 웨이백 보관본)(공식) — 만화 밈이라 영상 시각 없음.
+  local: null
+template:
+  url: https://i.imgflip.com/88f60b.jpg
+  page: https://imgflip.com/memetemplate/497873963/Boardroom-Suggestion-Employee-of-the-Month
+  file: cache/_templates/employee-of-the-month.jpg
+  size:
+  - 1677
+  - 2197
+  blank: true
+  animated: false
+  boxes:
+  - name: 상사 질문
+    x: 0.31
+    y: 0.015
+    w: 0.6
+    h: 0.075
+    style: dark
+    align: center
+    valign: middle
+  - name: 직원 1 의견
+    x: 0.05
+    y: 0.388
+    w: 0.19
+    h: 0.048
+    style: dark
+    align: center
+    valign: middle
+  - name: 직원 2 의견
+    x: 0.32
+    y: 0.392
+    w: 0.2
+    h: 0.048
+    style: dark
+    align: center
+    valign: middle
+  - name: 우수사원 꼼수 의견
+    x: 0.58
+    y: 0.368
+    w: 0.39
+    h: 0.075
+    style: dark
+    align: center
+    valign: middle
+  caption: null
+  note: imgflip 이달의 우수사원 변형 고해상도 빈 틀(창문 추락 아닌 액자 수여 결말).
+meaning: 엉뚱한 의견이 채택되거나 꼼수로 문제를 푸는 걸 비꼼
+explain: 서양 밈 Boardroom Suggestion에서 갈라진 이름. 엉뚱한 의견이 채택되거나 꼼수로 문제를 푼 사람이 칭찬받는 상황을 비꼴 때 쓴다.
+meaning_en: Sarcasm for a silly idea getting adopted, or a problem solved with a cheap trick.
+emotion:
+- 비꼼
+- 웃김
+use_when:
+- 꼼수로 해결한 장면
+- 사소한 아이디어가 채택될 때
+- 급하게 대충 만든 포스터가 오히려 호평받을 때
+- 찍어서 맞춘 문제가 가장 칭찬받을 때
+- 꼼수로 땜질한 팀원이 에이스 대접을 받을 때
+use_when_en:
+- Solving it with a shortcut
+- When a trivial idea gets picked
+- When a hastily thrown-together poster gets all the praise
+- When the question you guessed right earns the most praise
+- When the teammate who hacked a patch gets treated like the star
+avoid:
+- 스폰지밥 캐릭터 이미지를 직접 쓰기(저작권)
+- 진짜 좋은 성과를 칭찬하는 장면에 쓰기(꼼수 채택을 비꼬는 밈)
+- 짤 구도를 빼고 문구만 쓰기
+avoid_en:
+- Using SpongeBob character images directly (copyright)
+- Praising truly good results (it mocks cheap tricks being adopted)
+- Using just the phrase without the image layout
+swap:
+  keep:
+  - 이달의 우수사원 문구
+  change:
+  - 상황
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2.0초, 무음. 꼼수로 해결한 컷에 자막 한 줄로 올린다. 캐릭터 이미지는 직접 그린 틀 재현으로.
+  example:
+    situation: AI로 5분 만에 과제 끝낸 조원
+    text: 이달의 우수사원
+    situation_en: Teammate who finished the assignment in 5 min with AI
+    text_en: Employee of the month
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 스폰지밥 캐릭터 이미지에 저작권이 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - John Kleckner(원본 만화가)
+  - 메닥불
+  works:
+  - 네모바지 스폰지밥
+  - Wii U
+  - 메이플스토리 큐브 확률조작 사건 풍자
+  situations:
+  - 꼼수
+  - 눈 가리고 아웅
+  - 회사 회의
+  - 문제 은폐
+  - 엉터리 해결책
+  - 풍자
+  see:
+  - 회의실
+  - 회사원
+  - 만화
+  topic:
+  - 회사
+  - 코미디
+  - 영어권 밈
+  from:
+  - 스폰지밥
+  find:
+  - 회의실 만화
+  - 엉뚱한 의견 채택
+  - 꼼수로 해결
+  - 사장님이 발표
+  - 직원 아이디어
+  - 어이없는 해결책
+  - 회사 풍자
+  - 이상한 아이디어 칭찬
+variants:
+- text: '원본(Boardroom Meeting Suggestion): 쓸모없는 의견을 낸 직원이 창밖으로 던져짐 → 변형(employee of the month): 시답잖은 꼼수 의견이 채택돼
+    우수사원이 됨'
+  note: 원본 만화는 2012-12-14 John Kleckner 업로드(Wii U 소재), 마지막 컷을 뒤집어 한국에도 퍼짐
+  src: https://namu.wiki/w/%EC%9D%B4%EB%8B%AC%EC%9D%98%20%EC%9A%B0%EC%88%98%EC%82%AC%EC%9B%90
+  use: false
+- text: WHAT SHOULD WE CHANGE IN ROBLOX; BRING BACK FORUMES; TEH OOF SOUND; FRIEND LIMIT
+  note: 'imgflip 같은 틀 짤: 로블록스 회의'
+  src: https://imgflip.com/i/82oy2s
+  note_en: 'imgflip same template: Roblox meeting'

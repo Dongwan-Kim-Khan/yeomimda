@@ -1,0 +1,124 @@
+id: na-idae
+name:
+  ko: 나 이대 나온 여자야
+  en: I graduated from Ewha
+aliases:
+- 이대 나온 여자
+- 정 마담 이대
+- 이대 나온 여자야
+kind: line
+origin:
+  region: kr
+  source: 타짜 (영화)
+  year: 2006
+  who: 정 마담(김혜수) — 애드리브로 알려졌지만 대본 대사(나무위키)
+  line: 나 이대 나온 여자야.
+  look: null
+  verified: checked
+  src: https://www.wikitree.co.kr/articles/1003501
+  src2: https://namu.wiki/w/%ED%83%80%EC%A7%9C%28%EC%98%81%ED%99%94%29
+fetch:
+  query:
+  - 타짜 나 이대 나온 여자야
+  urls:
+  - url: https://www.youtube.com/watch?v=Pso-sz3V0-o
+    start: '0:05.3'
+    end: '0:08.1'
+    note: 'subs / high / 영화 타짜(2006) 정마담(김혜수) 명대사 장면. 자막 대사: "나 이대 나온 여자야"'
+  local: null
+meaning: 자기 학벌·자격을 앞세워 큰소리침
+explain: 영화 〈타짜〉(2006)에서 정 마담(김혜수)이 한 대사 '나 이대 나온 여자야'. 자기 학벌이나 자격을 앞세워 큰소리칠 때 쓴다.
+meaning_en: '''I graduated from Ewha!'' — talking big by flaunting your school or credentials.'
+emotion:
+- 당당
+- 허세
+- 비장
+use_when:
+- 자격·경력을 내세우며 큰소리칠 때
+- 별것 아닌 근거로 우길 때
+- 토익 점수 하나로 팀플에서 목소리를 키울 때
+- 내가 요리 자격증이 있다며 라면 끓이는 법을 훈수할 때
+- 이 동네에서 십 년 살았다며 큰소리칠 때
+use_when_en:
+- Talking big by citing credentials
+- Insisting on flimsy grounds
+- When you use one test score to talk big in a team project
+- When you lecture on ramen citing your cooking certificate
+- When you boast you've lived in the neighborhood ten years
+avoid:
+- 실제 출신 학교를 조롱하는 쪽으로 쓰기
+- 영화 장면을 길게 쓰기(저작권)
+- 말투·억양 없이 글자만 쓰기
+avoid_en:
+- Using it to mock someone's real school
+- Using the film scene at length (copyright)
+- Text only, without the tone and intonation
+swap:
+  keep:
+  - 이대 나왔다는 말투와 억양
+  change:
+  - 학교·소속 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 별것 아닌 근거로 큰소리치는 컷 첫 박에 억양 그대로 얹는다. 무음.
+  example:
+    situation: 동아리에서 큰소리칠 때
+    text: 나 이 동아리 4년 한 사람이야.
+    situation_en: Talking big in the club
+    text_en: I've been in this club for four years, you know.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 정 마담(김혜수)
+  - 김혜수
+  - 최동훈(감독)
+  works:
+  - 타짜
+  situations:
+  - 학벌 자랑
+  - 자존심
+  - 허세
+  - 학력
+  - 당당함
+  - 기싸움
+  - 거짓말
+  see:
+  - 여자
+  - 마담
+  topic:
+  - 영화
+  - 말투·대사
+  - 학교
+  from:
+  - 타짜
+  find:
+  - 학벌 자랑
+  - 이화여대 출신
+  - 큰소리치는 여자
+  - 도박 영화 명대사
+  - 학력 내세우기
+  - 나 대학 나왔어
+  - 당당한 여자 대사
+variants:
+- text: 이대면 이대나온 여자라고 쳐주는게 있잖음
+  note: 디시 입시 갤러리, 대학 고민 글에서 대사를 학벌 자랑의 상징으로 씀
+  src: https://gall.dcinside.com/mgallery/board/view/?id=jeongbyeongkwon&no=1009482
+  best: true
+  text_en: If it's Ewha, you do get some credit as "a woman who went to Ewha"
+  note_en: DC Inside admissions board; line as a symbol of school pride

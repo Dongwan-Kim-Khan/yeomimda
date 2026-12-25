@@ -1,0 +1,112 @@
+id: hello-darkness
+name:
+  ko: Hello darkness, my old friend (정적 BGM)
+  en: Hello Darkness, My Old Friend
+aliases:
+- 사운드 오브 사일런스 밈
+- 사이먼 앤 가펑클 밈
+- The Sound of Silence 밈
+- 외로울 때 트는 노래
+- 정적 브금
+kind: sound
+origin:
+  region: global
+  source: 사이먼 앤 가펑클 〈The Sound of Silence〉 (1964)
+  year: 1964
+  who: 사이먼 앤 가펑클
+  line: null
+  look: 화면이 갑자기 조용해지고 쓸쓸한 상황이 보이는 순간, 잔잔한 기타 반주와 낮은 목소리가 깔린다
+  verified: checked
+  src: https://namu.wiki/w/The%20Sound%20Of%20Silence
+  src2: https://knowyourmeme.com/memes/hello-darkness-my-old-friend
+fetch:
+  query:
+  - the sound of silence 밈
+  - 사이먼 앤 가펑클 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=l0q7MLPo-u8
+    start: '0:03.5'
+    end: '0:07.2'
+    note: 〈The Sound of Silence〉 공식 음원의 도입부
+  local: null
+meaning: 외롭거나 허탈한 순간에 깔리는 쓸쓸한 노래
+explain: 사이먼 앤 가펑클의 노래 〈The Sound of Silence〉 도입부다. 2010년대 이후 서양 인터넷에서 영상 속 상황이 슬프거나 외로울 때 틀어 놓는 밈 노래로 쓰였다. 혼자 남았거나
+  크게 허탈한 순간을 과장해서 보여 줄 때 쓴다.
+meaning_en: The quiet opening of a folk classic, played over lonely or deflating moments for comic effect.
+emotion:
+- 쓸쓸함
+- 허탈
+- 외로움
+- 웃김
+use_when:
+- 조별 과제 단톡방에 내가 보낸 메시지에만 아무도 답하지 않을 때
+- 친구들이 다 약속이 있어 주말에 혼자 남았을 때
+- 마감 직전에 어제 저장 안 한 파일이 날아간 걸 알았을 때
+- 수강신청에서 내 차례만 마감됐을 때
+use_when_en:
+- When nobody answers your message in the group project chat
+- When all your friends have plans and you're alone on the weekend
+- When you realize yesterday's unsaved file vanished right before the deadline
+- When the course you wanted closes just as it's your turn
+avoid:
+- 실제로 외로워하는 사람을 놀리는 글
+- 추모·애도 영상
+- 음악 저작권이 걸린 광고·공모전 영상
+avoid_en:
+- Posts mocking someone who is genuinely lonely
+- Memorial or mourning videos
+- Ads or contest videos where the music copyright applies
+swap:
+  keep:
+  - 잔잔한 기타 도입
+  - 화면이 조용해지는 타이밍
+  change:
+  - 외로운 상황
+edit:
+  layout: audio_only
+  sec: 3.5
+  audio: original
+  note: 4초쯤, 원래 소리 그대로. 앞에 쓸쓸한 상황을 1초 먼저 보여 주고, 노래는 첫 소절부터 작게 깐다.
+  example:
+    situation: 단톡방에 내가 보낸 메시지에만 아무도 답하지 않을 때
+    text: '......'
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 노래 원본에는 음악 저작권이 있어서 영상에 쓰면 저작권 신고가 올 수 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 사이먼 앤 가펑클
+  works:
+  - The Sound of Silence
+  situations:
+  - 외로움
+  - 허탈
+  - 좌절
+  - 혼자 남음
+  see:
+  - 쓸쓸한 상황
+  - 혼자 있는 사람
+  - 조용한 화면
+  topic:
+  - 노래
+  - 영어권 밈
+  - 효과음
+  from:
+  - The Sound of Silence
+  find:
+  - 쓸쓸할 때 나오는 노래 밈
+  - 외로울 때 깔리는 브금
+  - 사이먼 앤 가펑클 밈
+  - 혼자 남았을 때 노래
+  - 허탈할 때 쓰는 음악

@@ -1,0 +1,116 @@
+id: banana-for-scale
+name:
+  ko: 바나나 스케일 (Banana for scale)
+  en: Banana for scale
+aliases:
+- Banana for scale
+- banana for reference
+kind: format
+origin:
+  region: global
+  source: 레딧·imgur 등에서 사진 속 물체 크기를 바나나로 비교하는 관습(2013년경 확산)
+  year: 2013
+  who: null
+  line: banana for scale
+  look: 사진 속 물체 옆에 바나나 하나를 세워 크기를 가늠하게 하는 구도.
+  verified: web
+  src: https://namu.wiki/w/%EB%B0%94%EB%82%98%EB%82%98%20%EC%8A%A4%EC%BC%80%EC%9D%BC
+  src2: https://knowyourmeme.com/sensitive/memes/banana-for-scale
+fetch:
+  query:
+  - banana for scale
+  - 바나나 스케일 밈
+  urls: []
+  local: null
+meaning: 크기를 알려 주려 옆에 바나나를 두는 사진 놀이
+explain: 해외 커뮤니티에서 물건 옆에 바나나를 놓고 크기를 가늠하게 하던 데서 퍼졌고, 2013년 무렵 레딧에서 널리 알려졌다. 거리나 높이를 바나나 개수로 바꿔 말하기도 한다. 얼마나 크고 작은지
+  웃기게 보여 줄 때 쓴다.
+meaning_en: Putting a banana next to something to show how big it is
+emotion:
+- 웃김
+- 기발함
+use_when:
+- 택배로 온 책상이 생각보다 너무 작아 친구에게 보낼 때
+- 식당 돈가스가 얼굴만 해서 인증 사진을 찍을 때
+- 자취방이 얼마나 좁은지 부모님께 설명할 때
+- 첫눈이 쌓인 높이를 단톡방에 알릴 때
+use_when_en:
+- When the desk you ordered turns out tiny and you show a friend
+- When the cutlet is as big as your face and needs proof
+- When you explain to your parents how small your room is
+- When you report the depth of the first snow to the group chat
+avoid:
+- 정확한 길이를 재야 하는 설명(바나나 크기는 일정하지 않음)
+avoid_en:
+- Explanations that need exact lengths (bananas vary in size)
+swap:
+  keep:
+  - 바나나를 기준 단위로 세운다는 점
+  - '"banana for scale" 문구'
+  change:
+  - 바나나 대신 쓰는 엉뚱한 기준물(패러디)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 대상 옆에 바나나를 세워 한 컷 찍고, 화살표와 함께 '바나나 몇 개'를 숫자로 띄운다.
+  example:
+    situation: 책상에 쌓인 공부량을 찍어 올리며
+    text: 내 방 책상 위 공부량, banana for scale
+    situation_en: Posting the study pile on my desk
+    text_en: My study pile, banana for scale
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 구도와 문구로 즐기는 밈이라, 특정 사진 원본은 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 크기 비교
+  - 단위 환산
+  - 사진 구도
+  - 웃긴 기준
+  see:
+  - 바나나
+  - 물건 크기 비교
+  topic:
+  - 음식
+  - 인터넷 문화
+  - 영어권 밈
+  find:
+  - 크기 비교 바나나
+  - 옆에 바나나 놓고 찍기
+  - 물건 크기 가늠
+  - 바나나 기준 사진
+  - 얼마나 큰지 보여줌
+  - 크기 알려주는 구도
+variants:
+- text: Texas is very large (banana for scale) 🍌
+  note: '유튜브 쇼츠 제목: 지도에 바나나를 놓고 크기 비교'
+  src: https://www.youtube.com/shorts/Cl4IDAp-CwU
+  best: true
+  note_en: 'YouTube Shorts title: banana on a map to compare size'
+- text: Double Bed For Scale
+  note: 'meme.com: 이 형식에서 나온 패러디'
+  src: https://meme.com/memes/banana-for-scale
+  use: false
+- text: 'Bananas for Scale #starship #space'
+  note: '유튜브 쇼츠 제목: 로켓 크기를 바나나로'
+  src: https://www.youtube.com/shorts/rrkEwD21oe4
+  note_en: 'YouTube Shorts title: rocket size in bananas'
+- text: Dinosaurs, but with a BANANA for scale
+  note: 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/WDAHHCHYqhE
+  note_en: YouTube Shorts title

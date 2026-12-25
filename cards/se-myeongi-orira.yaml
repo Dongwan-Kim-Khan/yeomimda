@@ -1,0 +1,105 @@
+id: se-myeongi-orira
+name:
+  ko: 세 명이 오리라
+  en: By Three They Come (Diablo IV)
+aliases:
+- By Three They Come
+- 디아블로 4 세 명이 오리라
+- 그들 셋으로 길이 열릴 것이며
+kind: scene
+origin:
+  region: kr
+  source: 디아블로 4 공식 시네마틱 트레일러
+  year: 2019
+  who: 학자 (시네마틱 등장인물)
+  line: 세 명이 오리라
+  look: 어두운 지하 유적 돌기둥 앞에서 학자가 고대 소환 문구를 읽어 내려가는 시네마틱 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%94%94%EC%95%84%EB%B8%94%EB%A1%9C%204
+  src2: https://m.blog.naver.com/sunkwang0307/224450322988
+fetch:
+  query:
+  - 디아블로 4 세 명이 오리라
+  - Diablo IV By Three They Come
+  urls:
+  - url: https://www.youtube.com/watch?v=Y8z-9Za0Jcw
+    start: '3:54.6'
+    end: '4:00.6'
+    note: 디아블로 — 학자가 돌기둥 앞에서 소환 문구 '세 명이 오리라'를 읽는 장면
+  local: null
+meaning: 세 사람 얘기가 나오면 예언처럼 외치는 말
+explain: 2019년 11월 공개된 〈디아블로 4〉 시네마틱 '세 명이 오리라'에서 악마 릴리트를 불러내는 의식의 주문 첫 구절이다. 인터넷 방송에서 삼총사·삼인조처럼 세 명 얘기가 나오면 채팅창을
+  이 말로 도배하며 장난칠 때 쓴다.
+meaning_en: A prophecy-style line shouted whenever three people come up.
+emotion:
+- 음산함
+- 장엄함
+- 유쾌
+use_when:
+- 인터넷 방송이나 단톡방에서 딱 세 명이 함께 모인다는 얘기가 나왔을 때
+- 조별과제에서 안 오던 세 명이 마감 전날 한꺼번에 카톡방에 떴을 때
+- 식당에서 세 명이 들어가려다 자리가 없어 비장하게 대기할 때
+- 게임 파티 모집에 세 명이 동시에 입장했을 때
+use_when_en:
+- When a livestream chat hears that a trio is about to arrive
+- When three missing group-project teammates all message the night before the deadline
+- When three friends enter a restaurant with dramatic timing
+- When three players join your game lobby at the same time
+avoid:
+- 실제 사고나 불길한 범죄를 다루는 진지한 영상
+- 특정 종교 의식을 조롱하는 맥락
+avoid_en:
+- Serious coverage of real accidents or crimes
+- Content mocking real-world religious rituals
+swap:
+  keep:
+  - 낮고 장엄한 예언 톤
+  - '''세 명'' 숫자 강조'
+  change:
+  - 도착하는 세 명이나 상황
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 어두운 화면에 묵직한 목소리가 포인트라 자막만 살짝 크게 넣고 6초 안쪽으로 끊는다.
+  example:
+    situation: 지각한 친구 세 명이 동시에 강의실 뒷문으로 들어올 때
+    text: 세 명이 오리라
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 게임 시네마틱 영상과 음성의 저작권은 블리자드에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 릴리트
+  works:
+  - 디아블로 4
+  situations:
+  - 등장
+  - 삼인조
+  - 파티 모집
+  - 전조
+  see:
+  - 지하 유적
+  - 돌기둥
+  - 어두운 화면
+  topic:
+  - 게임
+  - 말투·대사
+  from:
+  - 디아블로 4
+  find:
+  - 디아블로 릴리트 소환 대사
+  - 셋이 온다 밈
+  - 어두운 시네마틱 주문
+  - By Three They Come

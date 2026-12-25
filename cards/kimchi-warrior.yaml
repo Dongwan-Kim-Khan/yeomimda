@@ -1,0 +1,109 @@
+id: kimchi-warrior
+name:
+  ko: 김치워리어
+  en: Kimchi Warrior
+aliases:
+- 김치 전사
+- Kimchi Warrior
+kind: scene
+origin:
+  region: kr
+  source: 웹 애니메이션 〈김치 전사〉 (감독 강영만)
+  year: 2009
+  who: 김치 전사, 고추걸
+  line: null
+  look: 배추 머리와 초록 쫄쫄이를 입은 김치 전사가 괴물들과 맞서는 어설픈 작화의 오프닝
+  verified: checked
+  src: https://namu.wiki/w/%EA%B9%80%EC%B9%98%EC%9B%8C%EB%A6%AC%EC%96%B4
+  src2: https://www.hani.co.kr/arti/culture/movie/633494.html
+fetch:
+  query:
+  - 김치워리어 1화
+  - 김치 전사 애니메이션
+  urls:
+  - url: https://www.youtube.com/watch?v=apKboqdVP8c
+    start: '0:13.5'
+    end: '0:17.3'
+    note: 1화 오프닝에서 김치 전사와 질병 괴물들이 등장하는 장면
+  local: null
+meaning: 김치 홍보 애니의 엉성한 완성도로 유명해진 괴작 밈
+explain: 강영만 감독이 2009년 첫 화를 공개하고 2011년까지 15화로 만든 김치 홍보 웹 애니메이션이다. 2014년 세금 1억4000만 원이 들어간 사실과 조악한 완성도가 화제가 되며 '괴작'
+  밈이 됐다. 엉성한 홍보물이나 결과물을 빗댈 때 쓴다.
+meaning_en: A notorious low-budget Korean web animation made to promote kimchi that became a meme in 2014 for its
+  rough quality and the 140 million KRW of public money behind it.
+emotion:
+- 당황
+- 황당함
+- 어이없음
+use_when:
+- 예산은 많이 썼는데 결과물이 엉성해 보일 때
+- 어색한 공공기관·학교 홍보 영상을 발견했을 때
+- 조별과제 PPT 디자인이 의도치 않게 웃겨졌을 때
+- B급 감성이나 전설의 괴작 콘텐츠를 이야기할 때
+use_when_en:
+- When a big-budget project ends up looking weirdly amateurish
+- When spotting an awkward school or public-agency promo video
+- When a group-project slide deck turns out unintentionally hilarious
+- When chatting about infamous so-bad-it's-funny animation
+avoid:
+- 실제 제작 관계자에 대한 과도한 인신공격
+- 애니메이션 장면을 허락 없이 상업 영상에 그대로 쓰는 일
+avoid_en:
+- Personal harassment aimed at the creators
+- Using animation clips in commercial videos without permission
+swap:
+  keep:
+  - 어설픈 B급 작화와 황당한 설정
+  - 기대 이하 완성도 비유
+  change:
+  - 비교 대상이 되는 홍보물이나 결과물
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 번쩍이는 오프닝 3~4초만 짧게 붙이고 어설픈 작화와 설정을 짚는 자막을 곁들인다.
+  example:
+    situation: 동아리 홍보 영상을 급하게 만들었더니 2010년대 플래시 느낌이 날 때
+    text: 이 정도면 김치워리어급 퀄리티 아니냐
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2014-04
+risk:
+  level: high
+  note: 애니메이션 원본 영상이라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 강영만
+  - 김치 전사
+  - 고추걸
+  works:
+  - 김치 전사
+  situations:
+  - 괴작
+  - B급
+  - 예산 낭비
+  - 홍보 실패
+  see:
+  - 초록 쫄쫄이
+  - 배추 머리
+  - 바이러스 괴물
+  - 타이틀 화면
+  topic:
+  - 애니·만화
+  - 음식
+  - 인터넷 문화
+  from:
+  - 김치 전사
+  find:
+  - 배추 머리 김치 히어로 애니
+  - 1억4천만원 김치 홍보 만화
+  - 고추걸 나오는 괴작 애니
+  - 옹기 로봇 김치 만화

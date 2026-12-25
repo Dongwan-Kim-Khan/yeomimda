@@ -1,0 +1,104 @@
+id: hyeongnim-meonjeo
+name:
+  ko: 형님 먼저, 아우 먼저
+  en: After you, big brother; after you, little brother
+aliases:
+- 형님 먼저 드시오
+- 아우 먼저 들게나
+- 농심라면 형님 먼저 아우 먼저
+kind: line
+origin:
+  region: kr
+  source: 농심라면 광고 (구 롯데공업)
+  year: 1975
+  who: 구봉서, 곽규석
+  line: 형님 먼저, 아우 먼저
+  look: 코미디언 구봉서와 곽규석이 라면 그릇을 사이에 두고 서로 양보하는 옛 광고 장면
+  verified: web
+  src: https://www.mk.co.kr/news/business/11211323
+  src2: https://www.brandbrief.co.kr/site/data/html/2025/02/24/2025022407772.html
+fetch:
+  query:
+  - 농심라면 구봉서 곽규석 형님 먼저 아우 먼저
+  urls: []
+  local: null
+meaning: 음식이나 차례를 서로 먼저 하라고 권하는 말
+explain: 1975년 〈농심라면〉 광고에서 코미디언 구봉서와 곽규석이 '형님 먼저 드시오', '아우 먼저 들게나' 하며 라면을 권한 데서 나왔다. 라면이 크게 흥행해 롯데공업은 1978년 사명을
+  농심으로 바꿨다. 음식이나 차례를 서로 양보할 때 쓴다.
+meaning_en: Politely urging each other to take the food or the turn first.
+emotion:
+- 양보
+- 정겨움
+- 비꼼
+use_when:
+- 회식에서 마지막 남은 고기 한 점을 두고 서로 먹으라고 미룰 때
+- 조별 과제 발표 순서를 정할 때 모두가 앞 순서를 피할 때
+- 치킨 마지막 조각을 누구 것인지 눈치 보며 권할 때
+- 집안일이나 설거지 차례를 형제끼리 떠넘길 때
+use_when_en:
+- When everyone at a team dinner politely refuses the last piece of grilled meat
+- When group-project members keep urging each other to present first
+- When friends awkwardly offer each other the final piece of fried chicken
+- When siblings try to pass dishwashing duty back and forth
+avoid:
+- 위계질서나 나이가 민감한 진지한 공식 갈등 상황
+- 원본 광고 영상이나 고인 배우 얼굴의 AI 합성을 무단으로 상업 활용하기
+avoid_en:
+- Sensitive real-life hierarchy disputes where teasing worsens tension
+- Using the vintage ad footage or AI recreations of the late comedians commercially without consent
+swap:
+  keep:
+  - 형님 먼저와 아우 먼저의 대칭 구조
+  - 서로 권하는 리듬
+  change:
+  - 형님·아우 자리의 호칭
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 그릇이나 마이크를 양쪽이 밀고 당기는 2컷 사이에 자막을 번갈아 띄우면 웃기다.
+  example:
+    situation: 팀플 발표 첫 순서를 두고 다들 눈을 피할 때
+    text: 형님 먼저, 아우 먼저
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 옛 광고 영상은 농심에 권리가 있고, 고인이 되신 출연자 영상은 재사용 시 특히 조심해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 구봉서
+  - 곽규석
+  works:
+  - 농심라면
+  situations:
+  - 양보
+  - 미루기
+  - 식사
+  - 가족
+  see:
+  - 라면 그릇
+  - 두 남자
+  - 양보하는 손짓
+  topic:
+  - 광고
+  - 음식
+  - 가족
+  - 말투·대사
+  from:
+  - 농심라면
+  find:
+  - 옛날 라면 양보 광고
+  - 구봉서 곽규석 라면
+  - 의좋은 형제 라면
+  - 서로 먼저 하라는 밈

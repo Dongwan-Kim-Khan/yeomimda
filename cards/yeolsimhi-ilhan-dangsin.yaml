@@ -1,0 +1,109 @@
+id: yeolsimhi-ilhan-dangsin
+name:
+  ko: 열심히 일한 당신, 떠나라
+  en: You who worked hard, leave now
+aliases:
+- 열심히 일한 당신 떠나라
+- 현대카드 떠나라
+kind: scene
+origin:
+  region: kr
+  source: 현대카드 TV 광고
+  year: 2002
+  who: 배우 정준호·장진영
+  line: 열심히 일한 당신, 떠나라!
+  look: 지친 얼굴로 눈을 감은 직장인 클로즈업에서 '떠나라!' 문구와 시원한 바다 도로 화면으로 넘어가는 장면
+  verified: checked
+  src: https://namu.wiki/w/%ED%98%84%EB%8C%80%EC%B9%B4%EB%93%9C
+  src2: https://m.sedaily.com/article/10241352
+fetch:
+  query:
+  - 현대카드 열심히 일한 당신 떠나라
+  - 열심히 일한 당신 떠나라 정준호
+  urls:
+  - url: https://www.youtube.com/watch?v=6Qn7Afb7cqU
+    start: '0:09.2'
+    end: '0:13.8'
+    note: 정준호가 지친 얼굴로 눈을 감았다가 '떠나라!' 문구와 바다 화면으로 전환되는 현대카드 광고
+  local: null
+meaning: 고생 끝의 휴가·퇴근·여행을 권하는 대표 유행어
+explain: 2002년 〈현대카드〉 초기 TV 광고에서 배우 정준호와 장진영이 출연해 외친 슬로건이다. 지친 직장인의 표정에서 트인 해안 도로로 바뀌는 연출과 함께 큰 공감을 얻었다. 긴 시험이나
+  프로젝트가 끝난 뒤 여행·휴식을 권하거나 반어적으로 퇴근을 부추길 때 쓴다.
+meaning_en: A classic 2002 Hyundai Card ad slogan urging exhausted workers to take a break and get away.
+emotion:
+- 해방감
+- 피로
+- 응원
+- 여유
+use_when:
+- 기말고사가 끝난 날 바로 여행 브이로그를 시작할 때
+- 야근 주간을 버틴 동료에게 연차 쓰라고 등 떠밀 때
+- 오랜 알바 끝에 받은 휴무 날을 자축할 때
+- 공부나 작업 화면에서 갑자기 바다·캠핑 장면으로 전환할 때
+use_when_en:
+- Opening a post-finals travel vlog the moment exams end
+- Encouraging a coworker who survived crunch week to take PTO
+- Celebrating a rare day off after a streak of part-time shifts
+- Cutting suddenly from a study desk straight to a beach or camping trip
+avoid:
+- 해고·권고사직·잠적 등 무거운 맥락에 조롱조로 붙이기
+- 카드사·여행사 상업 광고에 원본 영상 그대로 쓰기
+avoid_en:
+- Mocking layoffs, forced resignations, or missing-person news
+- Reusing the original footage in commercial card or travel ads
+swap:
+  keep:
+  - '''열심히 ~한 당신, 떠나라!'' 구조'
+  - 지친 표정에서 트인 풍경으로의 전환
+  change:
+  - '''일한'' 자리에 수고한 행동'
+edit:
+  layout: hero
+  sec: 4.5
+  audio: original
+  note: 정준호 편 0:09.2~0:13.8(4.6초)로 전환 포인트를 잡거나, 장진영 편 0:29.5~0:36.0을 써도 같은 연출이 산다.
+  example:
+    situation: 기말 과제 제출 버튼 누르자마자 짐 싸는 영상
+    text: 열심히 공부한 당신, 떠나라!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2002
+risk:
+  level: high
+  note: TV 광고 영상과 배경음악 저작권이 있어 유튜브·릴스에서는 짧게 인용하거나 문구만 쓰는 편이 안전해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 정준호
+  - 장진영
+  works:
+  - 현대카드 광고
+  situations:
+  - 휴가
+  - 여행
+  - 퇴근
+  - 종강
+  - 장면 전환
+  see:
+  - 안경 쓴 남자 클로즈업
+  - 눈 감는 얼굴
+  - 떠나라 자막
+  - 해안 도로
+  topic:
+  - 광고
+  - 말투·대사
+  from:
+  - 현대카드 광고
+  find:
+  - 옛날 현대카드 여행 광고
+  - 정준호 바다 도로 CF
+  - 종강 여행 전환 짤
+  - 장진영 카드 광고

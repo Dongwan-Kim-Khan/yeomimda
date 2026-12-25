@@ -1,0 +1,142 @@
+id: aj-styles-undertaker
+name:
+  ko: 뒤에서 지켜보는 언더테이커
+  en: Undertaker Standing Behind AJ Styles
+aliases:
+- AJ Styles & Undertaker
+- 뒤에 언더테이커
+- 방심한 순간 등 뒤
+kind: image
+origin:
+  region: global
+  source: WWE WrestleMania 36 (Boneyard Match)
+  year: 2020
+  who: AJ Styles와 The Undertaker
+  line: null
+  look: 앞의 레슬러(AJ 스타일스)가 승리에 취해 웃는 동안 바로 등 뒤에 거대한 언더테이커가 서늘하게 서 있는 1컷.
+  verified: web
+  src: https://knowyourmeme.com/memes/undertaker-standing-behind-aj-styles
+  src2: https://imgflip.com/meme/234202281/AJ-Styles--Undertaker
+fetch:
+  query:
+  - AJ Styles Undertaker meme template
+  - 뒤에 언더테이커 짤
+  urls:
+  - url: https://imgflip.com/meme/234202281/AJ-Styles--Undertaker
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/3vfrmx.jpg
+  page: https://imgflip.com/meme/234202281/AJ-Styles--Undertaker
+  file: cache/_templates/aj-styles-undertaker.jpg
+  size:
+  - 933
+  - 525
+  blank: true
+  animated: false
+  boxes:
+  - name: 방심하고 웃는 나
+    x: 0.28
+    y: 0.72
+    w: 0.42
+    h: 0.24
+    style: outline
+    align: center
+    valign: middle
+  - name: 곧 덮칠 더 큰 위기
+    x: 0.65
+    y: 0.48
+    w: 0.32
+    h: 0.26
+    style: outline
+    align: center
+    valign: middle
+  caption: null
+  note: 고화질 빈 틀.
+meaning: 다 끝난 줄 알고 웃는데 뒤에 더 무서운 게 기다리는 짤
+explain: WWE 레슬매니아 36 경기에서 AJ 스타일스 뒤에 언더테이커가 서 있는 장면이다. 앞사람은 이긴 줄 알고 웃지만 등 뒤에는 거대한 상대가 버티고 있다. 한 고비를 넘기고 방심한 사이
+  더 큰 일이 다가올 때 쓴다.
+meaning_en: You think it's over and grin, while something scarier stands right behind you
+emotion:
+- 위기
+- 방심
+- 반전
+- 웃김
+use_when:
+- 중간고사가 끝났다고 놀러 가는데 팀플 발표가 다음 주일 때
+- 월급이 들어와 신났는데 카드값 빠지는 날이 내일일 때
+- 설거지를 다 끝냈는데 싱크대 옆에 냄비가 남아 있을 때
+- 게임 보스를 잡고 환호하는데 두 번째 형태가 일어설 때
+use_when_en:
+- When you celebrate midterms ending while a group talk looms next week
+- When payday cheers you up but the card bill hits tomorrow
+- When you finish the dishes and spot one more greasy pot
+- When you cheer for beating a boss and its second phase rises
+avoid: []
+swap:
+  keep:
+  - 앞에서 방심하는 인물과 등 뒤 위협적 존재의 배치
+  change:
+  - 앞 사람 라벨(방심한 나)
+  - 뒤 사람 라벨(곧 덮칠 위기)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 웃는 내 컷에서 천천히 화면을 넓혀 뒤의 큰 일 글자가 드러나게 하고 거기서 1초 멈춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: WWE 중계 화면이라 저작권은 WWE에 있고, 실제 프로레슬러의 초상도 조심해야 해요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 뒤에 언더테이커 대기중ㅋㅋㅋ
+  note: 디시 국내야구 갤러리 글 제목. 누군가 뒤에서 노리고 서 있는 장면에 붙인 말
+  src: https://gall.dcinside.com/board/view/?id=baseball_new9&no=5255681
+  best: true
+  text_en: The Undertaker is waiting behind you lol
+  note_en: DC KBO baseball board post title
+- text: Page 2; Me thinking I finished my test
+  note: 'imgflip 짤: 시험 다 푼 줄 아는 나 뒤의 2쪽'
+  src: https://imgflip.com/i/aemoe4
+  note_en: 'imgflip: page 2 behind me thinking the test is done'
+- text: Back to school ads; Me finally starting to enjoy summer
+  note: 'imgflip 짤: 언더테이커=개학 광고, AJ=이제야 여름 즐기는 나'
+  src: https://imgflip.com/i/axy3bb
+  note_en: 'imgflip: Undertaker=school ads, AJ=me enjoying summer'
+- text: 뒤에 언더테이커들 뭐냐ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ
+  note: 디시 국내야구 갤러리 글 제목. 뒤에 줄줄이 서 있는 사람들을 보고 쓴 말
+  src: https://gall.dcinside.com/board/view/?id=baseball_new11&no=5499046
+  text_en: Who are all those Undertakers lined up behind? lolol
+  note_en: DC KBO baseball board post title
+labels:
+  see:
+  - 레슬러
+  - 웃는 얼굴
+  - 큰 사람
+  - 뒤통수
+  topic:
+  - 스포츠
+  - 비교·대결
+  - 표정 짤
+  from:
+  - WWE
+  find:
+  - 뒤에서 지켜보는 거인
+  - 방심하다 큰일
+  - 등 뒤에 무서운 사람
+  - 웃다가 뒤에 서 있는
+  - 승리에 취한 순간
+  - 뒤에 누가 서 있어

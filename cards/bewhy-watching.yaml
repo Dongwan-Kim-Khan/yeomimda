@@ -1,0 +1,153 @@
+id: bewhy-watching
+name:
+  ko: 실시간으로 상황을 지켜보는 비와이
+  en: null
+aliases:
+- 팝콘 각
+- 실시간으로 상황을 지켜보는 ○○○
+- 실시간 비와이
+- 비와이 짤
+kind: image
+origin:
+  region: kr
+  source: SHOW ME THE MONEY 5 C JAMM 2차 예선 영상(2016-05-20) 짤
+  year: 2016
+  who: BewhY(비와이)
+  line: ''
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EC%8B%A4%EC%8B%9C%EA%B0%84%EC%9C%BC%EB%A1%9C%20%EC%83%81%ED%99%A9%EC%9D%84%20%EC%A7%80%EC%BC%9C%EB%B3%B4%EB%8A%94%20%EB%B9%84%EC%99%80%EC%9D%B4
+  src2: null
+fetch:
+  query:
+  - 실시간으로 상황을 지켜보는 비와이 짤
+  urls:
+  - url: https://www.youtube.com/watch?v=OF7BZRDRlcg
+    start: '3:06.5'
+    end: '3:09.0'
+    note: Mnet TV(공식) — [SMTM5] C Jamm 'BeWhy never beat me ever' 2차 예선 EP.02(198초). 3:07~3:08.5 방청석의 비와이에 자막 '실시간으로
+      상황을 지켜보는 비와이'가 뜸.
+  local: null
+template:
+  url: https://i.ytimg.com/vi/AogEg6PuEvo/sddefault.jpg
+  page: https://www.youtube.com/watch?v=OF7BZRDRlcg
+  file: cache/_templates/bewhy-watching.jpg
+  size:
+  - 640
+  - 480
+  blank: false
+  animated: false
+  boxes: []
+  caption: top
+  note: 쇼미더머니5 2차 예선 "실시간으로 상황을 지켜보는 비와이" 자막 원본 캡처(640x480).
+meaning: 흥미진진한 상황을 구경하는 사람
+explain: 래퍼 비와이가 〈쇼미더머니5〉 C JAMM 2차 예선 영상에서 지켜보던 모습의 짤. 싸움이나 논란을 팝콘 들고 구경하듯 지켜볼 때 쓴다.
+meaning_en: Rapper BewhY watching in real time — someone spectating an exciting situation.
+emotion:
+- 구경
+- 흥미
+use_when:
+- 싸움·논란을 지켜보는 컷
+- 단톡방에서 싸움이 시작되자 팝콘 들고 구경할 때
+- 옆 테이블 커플이 말다툼하는 걸 몰래 지켜볼 때
+- 학과 대표 투표 논쟁을 말없이 지켜볼 때
+use_when_en:
+- Shots of watching a fight or controversy unfold
+- When a fight breaks out in the group chat and you watch with popcorn
+- When you secretly watch the couple at the next table argue
+- When you silently follow a heated department election debate
+avoid:
+- 실제 인물을 조롱하는 용도로 쓰기(짤 속 인물은 실존 래퍼)
+- 진지한 사고·피해 상황을 구경거리처럼 보이게 쓰기
+- 자막 없이 짤만 올리기(상황 설명이 있어야 웃김)
+avoid_en:
+- Using it to mock the real person (he is a real rapper)
+- Making a serious accident or harm look like entertainment
+- Posting the image with no caption (it needs the situation explained)
+swap:
+  keep:
+  - 짤 구도
+  change:
+  - 자막
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2.0초, 무음. 싸움·논란이 벌어지는 컷 뒤에 짤을 올리고 자막 한 줄로 구경하는 대상을 적는다.
+  example:
+    situation: 단톡방 싸움 구경
+    text: 실시간으로 상황을 지켜보는 중
+    situation_en: Watching a group-chat fight
+    text_en: Watching the situation in real time
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: Mnet 방송 장면 캡처이고 실존 인물의 초상이 나와요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - BewhY(비와이)
+  - C JAMM(씨잼)
+  works:
+  - 쇼미더머니 5(SHOW ME THE MONEY 5)
+  - 쇼미더머니 8
+  - 딩고 프리스타일 힙합청년부 데자부
+  situations:
+  - 구경
+  - 팝콘 각
+  - 남의 싸움
+  - 쌤통
+  - 관전
+  - 흥미진진
+  - 리액션
+  - 사건
+  see:
+  - 남자
+  - 구경하는 얼굴
+  - 팝콘
+  topic:
+  - 예능
+  - 노래
+  - 표정 짤
+  from:
+  - 쇼미더머니
+  find:
+  - 구경하는 얼굴
+  - 재밌는 상황 지켜보기
+  - 팝콘 먹으며 구경
+  - 흥미진진한 싸움 구경
+  - 실시간 구경 짤
+  - 남의 일 구경
+variants:
+- text: 실시간으로 힙갤을 지켜보는 비와이
+  note: 디시 힙합갤 글 제목, 갤 싸움 구경하는 짤로
+  src: https://gall.dcinside.com/board/view/?id=hiphop&no=8660953
+  best: true
+  text_en: BewhY watching the hip-hop gallery in real time
+  note_en: DC hip-hop gallery title; image for watching a fight
+- text: 실시간으로 상황을 지켜보는 ○○○
+  note: 상대에게는 중대한 사건을 흥미진진하게 구경한다는 뜻으로 ○○○에 대상을 넣는 기본 문형
+  src: https://namu.wiki/w/%EC%8B%A4%EC%8B%9C%EA%B0%84%EC%9C%BC%EB%A1%9C%20%EC%83%81%ED%99%A9%EC%9D%84%20%EC%A7%80%EC%BC%9C%EB%B3%B4%EB%8A%94%20%EB%B9%84%EC%99%80%EC%9D%B4
+  use: false
+- text: 나 안 뽑더니 쌤통이다
+  note: 주목받던 선수가 명단에서 빠진 뒤 그 팀이 부진할 때 쓰는 식
+  src: https://namu.wiki/w/%EC%8B%A4%EC%8B%9C%EA%B0%84%EC%9C%BC%EB%A1%9C%20%EC%83%81%ED%99%A9%EC%9D%84%20%EC%A7%80%EC%BC%9C%EB%B3%B4%EB%8A%94%20%EB%B9%84%EC%99%80%EC%9D%B4
+  use: false
+- text: 실시간으로 군대에서 상황을 지켜보는 비와이ㅋㅋㅋㅋ
+  note: 디시 힙합갤 글 제목, 군대 간 비와이에 짤을 갖다 붙임
+  src: https://gall.dcinside.com/board/view/?id=hiphop_new1&no=117196
+  text_en: BewhY watching the situation in real time from the army lol
+  note_en: DC hip-hop gallery title; meme applied to enlisted BewhY
+- text: 울갤을 지켜보는 비와이
+  note: 디시 우울증갤 글 제목, 갤러리 분위기를 지켜본다며 짤 올림
+  src: https://gall.dcinside.com/board/view/?id=depression&no=9864776
+  text_en: BewhY watching the depression gallery
+  note_en: DC depression gallery title; posted with the image

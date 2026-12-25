@@ -1,0 +1,106 @@
+id: danggeuniji
+name:
+  ko: 당근이지
+  en: Of Course! (Danggeun-iji)
+aliases:
+- 당근
+- 당근빠따
+- 당빠
+kind: line
+origin:
+  region: kr
+  source: SBS 라디오 〈임창정의 랄랄라 스튜디오〉 (1997)
+  year: 1997
+  who: 임창정
+  line: 당근이지
+  look: 엄마 오이가 아기 오이 질문에 당근을 들고 '당근이지'라고 답해 오이 아들이 가출하는 광고
+  verified: checked
+  src: https://namu.wiki/w/%EB%8B%B9%EA%B7%BC(%ED%8C%8C%EC%83%9D%20%EC%86%8D%EC%96%B4)
+  src2: https://www.joongang.co.kr/article/3729299
+fetch:
+  query:
+  - 당근이지
+  - 국민일보 오이편
+  urls:
+  - url: https://www.youtube.com/watch?v=RYXWgBA1NGY
+    start: '0:00.2'
+    end: '0:06.2'
+    note: 1999년 국민일보 광고 — 엄마 오이가 '당근이지'라고 답하자 아들 오이가 집을 나가는 장면
+  local: null
+meaning: '''당연하지''를 말장난으로 바꾼 90년대 유행어'
+explain: '''당연하지''의 ''당''을 채소 ''당근''으로 바꾼 말장난이다. 1997년 임창정이 라디오 〈임창정의 랄랄라 스튜디오〉에서 유행시켰고, 1999년 국민일보의 오이 모자 TV 광고에도
+  쓰였다. 질문에 거리낌 없이 ''당연하지''라고 답하거나 옛날 감성을 살릴 때 쓴다.'
+meaning_en: A classic late-1990s Korean pun replacing 'dangyeonhaji' (of course) with 'danggeun' (carrot).
+emotion:
+- 능청
+- 쾌활
+- 추억
+use_when:
+- 친구가 '오늘 야식 먹을 거지?' 하고 물었을 때
+- 시험 끝나면 바로 놀러 가냐는 질문에 답할 때
+- 일부러 아재 개그나 90년대 감성을 살리고 싶을 때
+- 회사 동기한테 밥 사주냐는 농담에 쿨하게 받아칠 때
+use_when_en:
+- When a friend asks if you're getting late-night snacks
+- When asked if you're going straight out after exams
+- When leaning into dad-joke or 90s nostalgia vibes
+- When playfully agreeing to grab lunch with a coworker
+avoid:
+- 공식 보고서나 정중한 비즈니스 메일
+- 무거운 책임 여부를 확인하는 진지한 자리
+avoid_en:
+- Formal reports or polite business emails
+- Serious questions confirming responsibility
+swap:
+  keep:
+  - 가볍게 받아치는 한마디
+  - 말장난 느낌
+  change:
+  - 앞 질문 내용
+edit:
+  layout: band
+  sec: 6.0
+  audio: none
+  note: 말로만 쓸 땐 자막으로 톡 띄우고, 광고 클립을 쓸 땐 6초짜리 오이 문답 전체를 넣으면 잘 먹힌다.
+  example:
+    situation: '동기: 오늘 끝나고 치맥 갈 거지?'
+    text: 당근이지
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 일상 말장난이라 그냥 쓰면 괜찮고, 1999년 TV 광고 영상을 넣을 때만 저작권에 주의해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 임창정
+  works:
+  - 국민일보 오이 광고
+  situations:
+  - 긍정
+  - 말장난
+  - 추억
+  - 아재 개그
+  see:
+  - 오이 캐릭터
+  - 당근
+  - 부엌
+  topic:
+  - 광고
+  - 말투·대사
+  from:
+  - 임창정의 랄랄라 스튜디오
+  find:
+  - 엄마 나 오이 맞아
+  - 난 당근이 싫어요
+  - 당연하지 말장난
+  - 90년대 유행어 당근

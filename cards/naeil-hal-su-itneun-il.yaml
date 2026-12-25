@@ -1,0 +1,141 @@
+id: naeil-hal-su-itneun-il
+name:
+  ko: 내일 할 수 있는 일은 오늘 할 필요가 없다
+  en: Don't do today
+aliases:
+- 박명수 명언
+- 일찍 일어나는 새가 피곤하다
+- early bird가 very tired
+- 명수옹 어록
+kind: line
+origin:
+  region: kr
+  source: 무한도전 (MBC) 박명수 어록
+  year: null
+  who: 박명수
+  line: 내일 할 수 있는 일은 오늘 할 필요가 없다 / 일찍 일어나는 새가 피곤하다
+  look: 직장인 공감 어록
+  verified: web
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98/%ED%8A%B9%EC%A7%95
+  src2: null
+fetch:
+  query:
+  - 박명수 어록 내일 할 수 있는 일은 오늘 할 필요가 없다
+  urls: []
+  local: null
+meaning: 게으름 어록
+explain: 〈무한도전〉 박명수 어록으로 '내일 할 수 있는 일은 오늘 할 필요가 없다'. 일을 미루고 싶을 때 대는 게으른 핑계로, 직장인들이 공감해 쓴다.
+meaning_en: '"Never do today what you can do tomorrow" — a lazy person''s motto.'
+emotion:
+- 귀찮음
+- 공감
+use_when:
+- 미루고 싶을 때
+- 직장인 컷
+- 시험 한 달 전에 아직 여유 있다고 합리화할 때
+- 쌓인 빨래를 내일 하자고 미룰 때
+- 답장은 내일 해도 된다고 폰을 엎어 둘 때
+use_when_en:
+- When you want to procrastinate
+- Office-worker shots
+- When you rationalize that exams are a month away
+- When you push the pile of laundry off to tomorrow
+- When you flip your phone over, reply can wait till tomorrow
+avoid:
+- 진짜 일 미루기를 부추기는 조언처럼 쓰기
+- 누가 한 말인지 단정해서 소개하기
+- 두 줄 어록 중 한 줄만 잘라 쓰기
+avoid_en:
+- Using it like real advice to put off work
+- Stating the quote's source as certain (the episode is unconfirmed)
+- Cutting out just one line of the two-line quote
+swap:
+  keep:
+  - 어록 문구
+  change:
+  - 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 미루고 싶은 컷에 첫 줄을 먼저, 다음 박에 둘째 줄을 띄운다. 무음.
+  example:
+    situation: 과제 미루는 밤
+    text: 내일 할 수 있는 일은 오늘 할 필요가 없다
+    situation_en: A night of putting off homework
+    text_en: No need to do today what you can do tomorrow
+tts:
+  ok: true
+  read: 내일 / 할 수 있는 일은 / **오늘** 할 필요가 없다~
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 박명수
+  works:
+  - 무한도전
+  - 박명수 어록
+  situations:
+  - 미루기
+  - 귀찮음
+  - 퇴근
+  - 게으름
+  - 월요일
+  - 시험 전날
+  - 공감 명언
+  see:
+  - 아저씨
+  topic:
+  - 예능
+  - 회사
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 게으름 명언
+  - 미루기 명언
+  - 직장인 공감
+  - 내일로 미루기
+  - 일찍 일어나는 새
+  - 어록 모음
+  - 귀차니즘
+  - 오늘은 쉬자
+variants:
+- text: 일찍일어나는새가 피곤하다냐
+  note: 디시 야니네코 갤러리 '일어낫다냐' 글 본문, 일찍 깬 아침 인사에 어록을 고양이 말투로
+  src: https://gall.dcinside.com/mgallery/board/view/?id=ynnk&no=40713
+  best: true
+  text_en: The early bird gets tired, meow
+  note_en: DC Yanineko gallery post body, in cat-speak
+- text: 내일 할 수 있는 일을 오늘 할 필요는 없다
+  note: 조사('을/는')만 다른 표기
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%20%EC%96%B4%EB%A1%9D
+  use: false
+- text: early bird가 very tired 하다. (일찍 일어난 새가 피곤하다)
+  note: 박명수가 한 비슷한 말
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%20%EC%96%B4%EB%A1%9D
+  use: false
+- text: 일찍 일어난 벌레는 잡아먹힙니다
+  note: 박명수가 한 비슷한 말
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%20%EC%96%B4%EB%A1%9D
+  use: false
+- text: 늦었다고 생각할 땐 이미 늦었다. 그러니 지금 당장 시작해라
+  note: 박명수가 한 비슷한 말
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%20%EC%96%B4%EB%A1%9D
+  use: false
+- text: 일찍 일어나는 새가 피곤한데 새벽 함바집이 맛집인거 알제?
+  note: 디시 롯데 자이언츠 갤러리 글 본문, 새벽 일 나가는 얘기에 박명수 어록을 섞음
+  src: https://gall.dcinside.com/board/view/?id=giants_new3&no=6436296
+  text_en: The early bird gets tired, but you know the dawn site canteen is the best eats, right?
+  note_en: DC Lotte Giants gallery post body, about early work

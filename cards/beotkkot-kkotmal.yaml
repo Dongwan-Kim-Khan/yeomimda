@@ -1,0 +1,100 @@
+id: beotkkot-kkotmal
+name:
+  ko: 벚꽃의 꽃말은 중간고사
+  en: Cherry Blossoms Mean Midterms
+aliases:
+- 벚꽃 꽃말 중간고사
+- 꽃말은 중간고사
+kind: format
+origin:
+  region: kr
+  source: 학생 커뮤니티·SNS 계절 유행어
+  year: null
+  who: null
+  line: 벚꽃의 꽃말은 중간고사
+  look: 벚꽃 사진이나 풍경에 시험 현실을 꽃말처럼 붙이는 말장난
+  verified: web
+  src: https://bizhankook.com/articles/13111.html
+  src2: https://www.seoul.co.kr/news/society/accident/2023/04/04/20230404500189
+fetch:
+  query:
+  - 벚꽃의 꽃말은 중간고사
+  - 꽃말은 밈
+  urls: []
+  local: null
+meaning: 예쁜 벚꽃철이 곧 시험 기간이라는 씁쓸한 농담
+explain: 벚꽃이 활짝 피는 때가 대학의 1학기 중간고사 준비 기간과 겹친다는 데서 나온 농담이다. 꽃말이 들어갈 자리에 시험을 넣어 벚꽃놀이를 못 가는 처지를 말한다. 봄 풍경을 보면서 시험 걱정을
+  할 때 쓴다.
+meaning_en: A wry joke that pretty cherry blossom season is also exam season.
+emotion:
+- 자조
+- 현타
+- 공감
+- 웃픔
+use_when:
+- 4월 캠퍼스 벚꽃 사진에 공부하는 현실을 덧붙여 올릴 때
+- 친구가 벚꽃 보러 가자는데 시험이 코앞일 때
+- 봄 날씨는 좋은데 도서관에만 있어야 할 때
+- 창밖에 벚꽃이 만발했는데 밤샘 벼락치기를 시작할 때
+use_when_en:
+- Adding your study reality to a campus cherry blossom photo in April
+- When a friend suggests going to see the blossoms right before exams
+- Stuck in the library while the spring weather is perfect
+- Starting an all-night cram while cherry trees bloom outside the window
+avoid:
+- 정말 꽃말 정보를 찾는 글이나 원예 설명에 섞기
+avoid_en:
+- Mixing the joke into factual guides looking up real flower meanings
+swap:
+  keep:
+  - '''벚꽃의 꽃말은''이라는 서정적인 도입'
+  - 뒤에 오는 현실 단어와의 낙차
+  change:
+  - 중간고사 자리에 넣는 현실 일정
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 예쁜 풍경 사진을 1초 먼저 띄워 낭만적인 분위기를 만든 뒤 자막으로 반전을 준다.
+  example:
+    situation: 벚꽃 사진 아래 도서관 과제 화면을 덧붙일 때
+    text: 벚꽃의 꽃말은 중간고사
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 흔히 쓰이는 말장난이라 별다른 권리 문제 없이 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 시험
+  - 계절
+  - 현타
+  - 공감
+  see:
+  - 벚꽃 사진
+  - 도서관
+  - 캠퍼스 봄
+  topic:
+  - 학교
+  - 시험
+  - 날씨·계절
+  - 말투·대사
+  from:
+  - 한국 학사 일정
+  find:
+  - 벚꽃 피면 시험 기간인 말
+  - 중간고사 꽃말 드립
+  - 대학생 봄 유행어
+  - 꽃말 비트는 농담

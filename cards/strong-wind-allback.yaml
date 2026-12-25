@@ -1,0 +1,110 @@
+id: strong-wind-allback
+name:
+  ko: 강풍 올백
+  en: Strong Wind All Back (Kyoufuu All Back)
+aliases:
+- 強風オールバック
+- Kyoufuu All Back
+- 쿄후 올백
+kind: sound
+origin:
+  region: global
+  source: Yukopi 〈強風オールバック (feat. 歌愛ユキ)〉
+  year: 2023
+  who: Yukopi(유코피), 카아이 유키
+  line: 강풍 올백
+  look: 노란색·하늘색 단색 배경에서 빨간 가방을 멘 소녀가 올백 머리로 걷고, 검은 새와 병아리가 함께 나오는 MV
+  verified: checked
+  src: https://namu.wiki/w/%EA%B0%95%ED%92%8D%20%EC%98%AC%EB%B0%B1
+  src2: https://www.youtube.com/watch?v=D6DVTLvOupE
+fetch:
+  query:
+  - 강풍 올백 원본
+  - Yukopi 強風オールバック
+  urls:
+  - url: https://www.youtube.com/watch?v=D6DVTLvOupE
+    start: '0:21.7'
+    end: '0:28.8'
+    note: 하늘색·노란색 배경 전환과 함께 '강풍 올백' 제목이 크게 뜨는 리코더 구간
+  local: null
+meaning: 밖에 나가자마자 세찬 바람에 앞머리가 날아가는 억울한 일상 노래
+explain: 일본 보컬로이드 프로듀서 유코피(Yukopi)가 카아이 유키 음성으로 2023년 3월 공개한 곡이다. 엉뚱한 리코더 반주와 바람에 머리가 뒤로 젖혀지는 단순한 애니메이션 덕분에 숏폼 패러디와
+  현실판 영상이 쏟아졌다. 태풍급 바람에 앞머리나 우산이 망가진 출근·등굣길에 쓴다.
+meaning_en: A 2023 Japanese Vocaloid hit by Yukopi about stepping outside only to have ferocious wind instantly
+  blow your hair straight back.
+emotion:
+- 억울
+- 허무
+- 웃김
+use_when:
+- 고데기하고 나간 지 5분 만에 바닷바람이나 빌딩풍에 앞머리가 뒤집힐 때
+- 비 오는 날 우산이 뒤집혀 앞으로 못 걸어갈 때
+- 한강이나 선착장에서 찍은 사진마다 머리카락이 얼굴을 덮을 때
+- 공들여 꾸미고 출근하다가 강풍 주의보 문자를 받았을 때
+use_when_en:
+- When carefully styled bangs get blown straight back five minutes outside
+- When your umbrella flips inside out during a windy commute
+- When every photo by the river has hair whipping across your face
+- When getting a strong-wind alert right after stepping out dressed up
+avoid:
+- 태풍·강풍으로 인명·재산 피해가 발생한 실제 재난 보도
+- 유코피 원곡과 MV를 허가 없이 상업 광고에 그대로 쓰기
+avoid_en:
+- Real storm damage or casualty news coverage
+- Using Yukopi's track or animation commercially without licensing
+swap:
+  keep:
+  - 바람을 맞으며 제자리걸음하는 구도와 리코더 리듬
+  change:
+  - 바람에 망가지는 사람·동물·앞머리
+edit:
+  layout: audio_only
+  sec: 7.0
+  audio: original
+  note: 리코더 박자에 맞춰 머리가 뒤집히는 사진이나 짧은 영상을 7초 안에 반복 배치하면 웃기다.
+  example:
+    situation: 아침에 힘줘서 만든 앞머리가 지하철역 나오자마자 뒤로 넘어갔을 때
+    text: 강풍 올백
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2023-03
+risk:
+  level: high
+  note: 상업 음원과 애니메이션 뮤직비디오라 원음·영상 재사용에 저작권 주의가 필요해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Yukopi
+  - 카아이 유키
+  works:
+  - 強風オールバック
+  situations:
+  - 강풍
+  - 등굣길
+  - 출근길
+  - 앞머리
+  see:
+  - 비둘기
+  - 노란 배경
+  - 하늘색 배경
+  - 앞머리
+  topic:
+  - 노래
+  - 영어권 밈
+  - 애니·만화
+  - 일본 밈
+  from:
+  - Yukopi
+  - 보컬로이드
+  find:
+  - 바람 많이 부는 리코더 노래
+  - 머리 뒤로 넘어가는 일본 애니 노래
+  - 빨간 가방 올백 소녀 MV
+  - 강풍 현실판 브금

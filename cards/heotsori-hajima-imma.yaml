@@ -1,0 +1,110 @@
+id: heotsori-hajima-imma
+name:
+  ko: 헛소리하지 마, 임마
+  en: Stop talking nonsense, kid! (Bonobono)
+aliases:
+- 헛소리하지마 임마
+- 보노보노 헛소리하지마 임마
+- 너부리 헛소리하지마
+- 보노보노 너부리 짤
+kind: scene
+origin:
+  region: kr
+  source: 보노보노 (애니메이션) 한국어 더빙
+  year: null
+  who: 너부리
+  line: 헛소리하지 마, 임마!
+  look: 비 오는 숲에서 입을 크게 벌린 너부리가 파란 보노보노를 향해 소리치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%B3%B4%EB%85%B8%EB%B3%B4%EB%85%B8(%EB%B3%B4%EB%85%B8%EB%B3%B4%EB%85%B8)
+  src2: https://theqoo.net/ktalk/2744667636
+fetch:
+  query:
+  - 보노보노 헛소리하지마 임마
+  urls:
+  - url: https://www.youtube.com/watch?v=r9n9CUOvXCU
+    start: '0:57.8'
+    end: '1:03.2'
+    note: 보노보노가 예언한 뒤 너부리가 '헛소리하지 마, 임마'를 외치는 장면
+  local: null
+meaning: 말도 안 되는 소리에 버럭 하는 한마디
+explain: 애니메이션 〈보노보노〉에서 너부리가 보노보노에게 외치는 대사다. 보노보노가 너부리의 내일 일을 미리 맞히는 장면이라, 이 대사를 한 박자 먼저 읊은 뒤 너부리가 똑같이 소리친다. 황당한
+  말에 크게 한마디 할 때 쓴다.
+meaning_en: Neoburi the raccoon's outburst at Bonobono in the Korean dub, used to shut down a ridiculous claim.
+emotion:
+- 버럭
+- 황당
+- 어이없음
+use_when:
+- 친구가 '이번 시험은 벼락치기 안 해도 돼'라고 큰소리칠 때
+- 조별과제 팀원이 '내일 아침에 다 할게'라고 말했을 때
+- 룸메이트가 '나 내일부터 새벽 운동 간다'고 선언했을 때
+- 친구가 '이번 달은 배달 안 시킨다'고 말했을 때
+use_when_en:
+- When a friend brags that they won't need to cram for the exam
+- When a teammate says they'll finish everything tomorrow morning
+- When your roommate announces they'll start morning workouts tomorrow
+- When a friend says they won't order delivery this month
+avoid:
+- 진짜로 억울하거나 아픈 사람이 하는 말에 대꾸하기
+- 광고·공모전에 애니메이션 원본 장면 쓰기
+- 진지한 사과나 고백 장면
+avoid_en:
+- Replying to someone who is truly wronged or hurt
+- Using the original anime clip in ads or contests
+- Serious apologies or confessions
+swap:
+  keep:
+  - 버럭 소리치는 톤
+  - 앞의 황당한 말 한 줄
+  change:
+  - 황당한 말의 내용
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 원래 소리 그대로 4~5초. 앞에 허풍 한 줄을 먼저 보여 주고 대사 시작에 맞춘다.
+  example:
+    situation: 친구가 이번 학기는 과제 미리 한다고 했을 때
+    text: 헛소리하지 마, 임마
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션 원본이라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 너부리
+  - 보노보노
+  works:
+  - 보노보노
+  situations:
+  - 버럭
+  - 황당
+  - 허풍
+  - 반박
+  see:
+  - 숲
+  - 비
+  - 너부리
+  - 파란 동물
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 보노보노
+  find:
+  - 입 벌리고 소리치는 너구리 애니
+  - 파란 동물한테 버럭하는 짤
+  - 헛소리 하지마 인마
+  - 보노보노 너부리 버럭
+  - 애니 반박 짤

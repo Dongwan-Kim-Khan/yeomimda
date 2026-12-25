@@ -1,0 +1,139 @@
+id: thug-life
+name:
+  ko: 떡라이프 (Thug Life)
+  en: Thug Life
+aliases:
+- 간지작살 짤
+- Thug Life
+- 떠그 라이프
+- 간지작살
+- Thug Life 선글라스
+- MLG 선글라스
+kind: format
+origin:
+  region: global
+  source: 인터넷 밈(그룹 Thug Life 이름에서)
+  year: null
+  who: null
+  line: null
+  look: 흑백·정지 화면에 'THUG LIFE' 글자와 힙합 음악. 8비트 선글라스·담배는 Deal With It 등에서 합성해 붙인 것으로 원본 영상엔 없다. 단일 원본 없음 — Know Your
+    Meme은 2014년 6월에 올라온 영상을 확산 계기로 적음
+  verified: checked
+  src: https://namu.wiki/w/Thug%20Life
+  korea_note: 나무위키가 '간지작살'로 풀이, 영화 Colossal 언급 정도라 한국 일상 사용 근거는 약함
+  src2: null
+fetch:
+  query:
+  - thug life meme
+  - deal with it sunglasses
+  urls:
+  - url: https://www.youtube.com/watch?v=GoUWdzNp9SM
+    start: '0:00.0'
+    end: '0:22.0'
+    note: 'Know Your Meme이 ''Thug Life 리믹스'' 확산의 계기로 기록한 영상: 2014-06-13 ''Thug Life (nerf gun review)''가 이 업로드.'
+  local: null
+meaning: 겁 없이 멋지게 해냄
+explain: 흑백 정지 화면에 'THUG LIFE' 글자와 힙합 음악을 얹은 밈으로, 8비트 선글라스는 나중에 합성해 붙인 것이다. 단일 원본은 없고, 겁 없이 쿨하게 해냈을 때 쓴다.
+meaning_en: Pulling something off fearlessly and coolly.
+emotion:
+- 쿨함
+- 통쾌
+use_when:
+- 쿨하게 해결하는 순간
+- 마감 1분 전에 제출 버튼을 쿨하게 눌렀을 때
+- 무례한 말에 한 줄로 받아쳐 상대를 조용하게 만들었을 때
+- 어려운 문제를 선글라스 낀 듯 여유롭게 풀었을 때
+use_when_en:
+- Coolly solving something
+- When you coolly hit submit one minute before the deadline
+- When one clean comeback silences a rude person
+- When you solve a hard problem like it is nothing
+avoid:
+- 옛날 형식인데 새 밈처럼 소개하기
+- 배경음악 저작권 확인 없이 쓰기
+- 실제 범죄·폭력을 미화하는 맥락에 쓰기
+avoid_en:
+- Presenting this dated format as a new meme
+- Using it without checking the background music copyright
+- Using it in a context that glorifies real crime or violence
+swap:
+  keep:
+  - 선글라스 내려오는 효과
+  - THUG LIFE 글자
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초. 쿨하게 해결하는 순간 컷에 선글라스가 내려오는 효과와 THUG LIFE 글자를 박에 맞춰 올린다. 무음.
+  example:
+    situation: 교수님 질문에 당당히 '모르겠습니다'
+    text: Thug Life
+    situation_en: Boldly telling the professor 'I don't know'
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 배경음악은 별도 곡이라 저작권을 주의하세요. 대마초·갱스터 이미지는 마약을 미화하는 걸로 읽힐 수 있고, 실존 사망 인물(투팍)과도 얽혀 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 투팍 샤커
+  - 스트레치
+  works:
+  - Thug Life(힙합 그룹)
+  - MLG
+  - 콜로설(영화에 이 밈 언급)
+  situations:
+  - 멋진 행동
+  - 재난 피함
+  - 시비 역관광
+  - 훔쳐 감
+  - 쿨한 척
+  - 간지
+  - 태연한 행동
+  see:
+  - 선글라스
+  - 담배
+  topic:
+  - 인터넷 문화
+  - 노래
+  - 영어권 밈
+  from:
+  - MLG
+  find:
+  - 간지 선글라스
+  - 멋있게 해냄
+  - 힙합 선글라스
+  - 흑백 멋짐
+  - 멋진 순간
+  - 썬글라스 내려오기
+  - 쿨하게 해결
+  - 거침없는 사람
+variants:
+- text: 코리아 할렘가 떠그
+  note: 한국 동네 장면에 Thug Life 편집을 붙인 쇼츠 제목
+  src: https://www.youtube.com/shorts/2uuPMHzuU0c
+  best: true
+  text_en: Korean Harlem thug
+  note_en: 'Shorts title: Thug Life edit on a Korean neighborhood'
+- text: 선글라스·스냅백·대마초·금목걸이를 씌우고 'Thug Life' 글자를 띄우는 편집
+  note: 간지나는 행동 때 화면을 멈추거나 느리게 하고 다양한 폰트로 문구를 띄운 뒤 Thug 찬양 곡을 트는 형식
+  src: https://namu.wiki/w/Thug%20Life
+  use: false
+- text: MLG 섞기
+  note: 외국 게임 실황 플레이에 MLG를 섞어 표현
+  src: https://namu.wiki/w/Thug%20Life
+  use: false
+- text: GTA Thug Life Dad🤯🔥
+  note: GTA 게임 장면에 Thug Life 편집을 붙인 쇼츠 제목(해외)
+  src: https://www.youtube.com/shorts/62z1jmbNV7U
+  note_en: 'Shorts title: Thug Life edit on a GTA scene (overseas)'

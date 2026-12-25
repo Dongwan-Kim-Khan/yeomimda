@@ -1,0 +1,112 @@
+id: an-saenggyeoyo
+name:
+  ko: 안 생겨요
+  en: It Won't Happen (ASKY)
+aliases:
+- ASKY
+- 생길 거 같죠? 안 생겨요
+kind: line
+origin:
+  region: kr
+  source: 오늘의유머 (2007) · 개그콘서트 (KBS2) 〈안 생겨요〉 (2013)
+  year: 2007
+  who: 온라인 커뮤니티 댓글 · 유민상, 송영길
+  line: 안 생겨요
+  look: 노란 셔츠와 빨간 셔츠에 검은 재킷을 입은 송영길과 유민상이 나란히 정면을 보며 허탈하게 외치는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%88%20%EC%83%9D%EA%B2%A8%EC%9A%94
+  src2: https://www.asiatoday.co.kr/kn/view.php?key=926378
+fetch:
+  query:
+  - 개그콘서트 안생겨요 유민상 송영길
+  - 안 생겨요 ASKY 유래
+  urls:
+  - url: https://www.youtube.com/watch?v=FLVHcRXCE58
+    start: '1:36.4'
+    end: '1:39.4'
+    note: 'KBS COMEDY: 크큭티비 — 안생겨요 745회, 송영길과 유민상이 나란히 서서 "같이 밥 먹을 일도 안 생겨요" 하는 장면'
+  local: null
+meaning: 아무리 노력해도 애인이 생기지 않는다는 솔로 자학 유행어
+explain: 2007년 오늘의유머 고민 글에 '~하면 생길 거 같죠? 안 생겨요'라는 댓글이 달린 캡처가 퍼지며 유행했다. 'ASKY'로도 쓰였고, 2013년 〈개그콘서트〉 코너 〈안 생겨요〉에서
+  다시 쓰였다. 연애 기대를 웃기게 꺾을 때 쓴다.
+meaning_en: A classic Korean self-deprecating solo meme ('It won't happen', abbreviated ASKY) born in a 2007 forum
+  thread and revived by a 2013 Gag Concert sketch.
+emotion:
+- 자학
+- 체념
+- 쓸쓸
+- 웃김
+use_when:
+- 새 학기에 동아리 3개나 들었는데도 썸 소식이 전혀 없을 때
+- 소개팅 앱 프로필 사진을 밤새 고치고도 매칭이 0건일 때
+- 크리스마스 약속을 미리 비워 뒀다가 결국 집에서 치킨 시킬 때
+- 친구가 '운동하면 인연이 생긴다'고 응원할 때 농담으로 받아칠 때
+use_when_en:
+- When joining three campus clubs in a new semester with zero romantic leads
+- When tweaking a dating app profile all night for zero matches
+- When clearing your holiday schedule only to end up ordering chicken solo
+- When teasingly shutting down a friend's 'work out and you'll meet someone' advice
+avoid:
+- 실제로 연애나 외모로 상처받은 사람을 비하·조롱하는 맥락
+- 말을 비틀어 특정 지역이나 집단을 헐뜯는 데 쓰기
+avoid_en:
+- Mocking someone genuinely hurt about dating or appearance
+- Twisting the phrase to attack a region or group
+swap:
+  keep:
+  - 희망을 쌓아 올린 뒤 뚝 끊는 '안 생겨요'
+  - 담담하거나 처절한 자학 어조
+  change:
+  - 앞에 놓는 기대나 노력
+edit:
+  layout: band
+  sec: 3.0
+  audio: none
+  note: 3초쯤, 기대하는 장면을 2초 보여 준 뒤 정적과 함께 자막이나 클립을 딱 붙인다.
+  example:
+    situation: 올해는 연애하려고 옷도 사고 미용실도 다녀왔을 때
+    text: 꾸미면 생길 거 같죠? 안 생겨요
+tts:
+  ok: true
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2007-12
+risk:
+  level: low
+  note: 원래 인터넷에서 퍼진 말이라 글로 쓰기엔 부담이 적지만, 방송 코너 클립은 방송사 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 유민상
+  - 송영길
+  works:
+  - 개그콘서트
+  situations:
+  - 솔로
+  - 연애
+  - 체념
+  - 자학
+  - 크리스마스
+  see:
+  - 솔로 드립
+  - 자학 자막
+  - 개그 무대
+  topic:
+  - 말투·대사
+  - 코미디
+  - 표정 짤
+  from:
+  - 오늘의유머
+  - 개그콘서트
+  find:
+  - ASKY 뜻
+  - 유민상 송영길 솔로 코너
+  - 여자친구 안 생겨요
+  - 하면 생길 거 같죠
+  - 옛날 솔로 밈

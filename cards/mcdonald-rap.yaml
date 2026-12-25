@@ -1,0 +1,138 @@
+id: mcdonald-rap
+name:
+  ko: 맥도날드 랩 (존박)
+  en: McDonald's rap
+aliases:
+- 존박 맥도날드 랩
+- 존박 세트
+- 맥도날드 주문 랩
+kind: sound
+origin:
+  region: kr
+  source: 유튜브 '존이냐박이냐' — 존박과 곽진언이 로꼬에게 힙합을 배운 뒤 맥도날드에서 랩으로 주문한 영상
+  year: 2026
+  who: 존박, 곽진언
+  line: null
+  look: 매장에서 직접 만든 랩으로 메뉴를 주문하고, 직원이 흥겹게 받아 준다
+  verified: checked
+  src: https://namu.wiki/w/%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%EB%9E%A9
+fetch:
+  query:
+  - 존박 맥도날드 랩
+  - 맥도날드 랩 주문 존이냐박이냐
+  urls:
+  - url: https://www.youtube.com/watch?v=PnaKtFPlKoo
+    start: '17:57.5'
+    end: '18:34.0'
+    note: 존이냐박이냐(공식) — 원본 풀영상 = 존이냐박이냐 '맥도날드에서 랩으로 주문하는 존박(with 로꼬)'.
+  - url: https://www.youtube.com/watch?v=vUXQmYmDDMk
+    start: null
+    end: null
+    note: 존박×곽진언 맥도날드 랩 62초 리마스터링. 원본 풀영상은 1590초짜리 영상에 있음.
+  local: null
+meaning: 존박이 맥도날드에서 랩으로 주문한 노래
+explain: 2026년 10월 유튜브 '존이냐박이냐'에서 가수 존박이 맥도날드 매장에 랩으로 주문한 장면이다. 발라드 가수답지 않은 실력에 화제가 됐고 광고와 세트 메뉴로 이어졌다. 주문이나 음식
+  장면을 랩처럼 꾸밀 때 쓴다.
+meaning_en: Singer John Park's rap order at McDonald's, which surprised people by being really good.
+emotion:
+- 놀람
+- 재밌음
+use_when:
+- 드라이브스루에서 친구가 주문을 갑자기 랩으로 시작할 때
+- 얌전하던 선배가 노래방에서 뜻밖의 랩 실력을 터뜨릴 때
+- 야식 메뉴를 정하고 단톡방에 박자 맞춰 읊어 줄 때
+- 카페 알바 중 긴 커스텀 주문을 리듬 타며 복창할 때
+use_when_en:
+- When a friend starts rapping the order at the drive-thru
+- When a quiet senior suddenly kills it with rap at karaoke
+- When you chant the late-night snack order in the group chat
+- When you repeat a long custom order with a beat at the cafe
+avoid:
+- 광고처럼 보이게 쓰기(특정 브랜드)
+- 학교·공모전 제출 영상(음원 저작권)
+- 실제 주문 장면 없이 랩만 길게 깔기
+avoid_en:
+- Making it look like an ad (a specific brand)
+- School or contest submissions (music copyright)
+- Playing the rap long with no real ordering scene
+swap:
+  keep:
+  - 자작 랩 주문 구성
+  change:
+  - 주문 메뉴
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 주문·음식 장면에 랩 소리만 1초 빌린다. 첫 박 직전에 시작점을 잡고 원음 -12~-6dB. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2026-10
+risk:
+  level: high
+  note: 노래와 유튜브 원본 영상에 저작권이 있어요. 노래방에도 올라와 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 존박
+  - 곽진언
+  - 로꼬
+  - 김하온
+  - 넉살
+  - 비프리
+  works:
+  - 유튜브 존이냐박이냐
+  - 성시경의 고막남친
+  - 맥도날드 빅아치 · 존박 세트
+  situations:
+  - 주문
+  - 랩
+  - 맥도날드
+  - 발라더
+  - 힙합
+  - CM송
+  - 반전 매력
+  - 광고
+  see:
+  - 햄버거
+  - 랩
+  - 매장
+  topic:
+  - 음식
+  - 노래
+  - 유튜버·스트리머
+  from:
+  - 맥도날드
+  - 존이냐박이냐
+  find:
+  - 랩으로 주문
+  - 햄버거 주문 노래
+  - 즉흥 랩
+  - 가수가 주문하기
+  - 맥도날드 직원 반응
+  - 의외의 랩 실력
+  - 발라드 가수 랩
+  - 주문 영상
+variants:
+- text: 국힙 95% 정리
+  note: 극찬 반응 댓글
+  src: https://namu.wiki/w/%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%EB%9E%A9
+  best: true
+  text_en: Sums up 95% of Korean hip-hop
+  note_en: rave reaction comment (example in the article)
+- text: 국힙 래퍼들은 존박이 쇼미더머니 안 나온 걸 감사해야 한다
+  note: 극찬 반응 댓글
+  src: https://namu.wiki/w/%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%EB%9E%A9
+  text_en: Korean hip-hop rappers should be thankful John Park never went on Show Me the Money
+  note_en: Rave comment (example given in the article)
+- text: 김하온의 맥도날드 주문 랩
+  note: 11월 20일 성시경의 고막남친에서 화답으로 자작해 선보임. 원본보다 아쉽다는 반응이 많았다고 함
+  src: https://namu.wiki/w/%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C%20%EB%9E%A9
+  use: false

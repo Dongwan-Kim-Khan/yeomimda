@@ -1,0 +1,124 @@
+id: best-friend-name-challenge
+name:
+  ko: 친한 친구 이름 대기 챌린지
+  en: null
+aliases:
+- 친한 친구 이름 대기
+- 베스트프렌드 이름대기
+- 이름대기 챌린지
+- 친한친구이름대기
+kind: format
+origin:
+  region: global
+  source: 기존 포맷, 2026-07 틱톡 영상이 100만 좋아요를 얻으며 재조명
+  note: 쌍둥이 유튜버와 NCT 127 도영의 영상도 큰 조회수를 냈다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/282
+fetch:
+  query:
+  - 친한 친구 이름 대기 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=JO-EOAQM4qc
+    start: '0:00.0'
+    end: '0:05.5'
+    note: STAYC(공식) — 공식 채널 '친한 친구 이름 대기'(36초). 두 멤버가 나란히 박수를 치며 구호를 외치고 각자 이름을 대는 한 판이 0~5.5초.
+  - url: https://www.youtube.com/watch?v=ZxxKF4YR_kg
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=hfGnthmRCDY
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 친한 친구를 대라는데 서로 엇갈려 혼나는 상황극
+explain: '''친한 친구 이름 대기!'' 구호가 떨어지면 A는 곁에 선 B를 부르는데 B는 딴사람을 말한다. 화면이 잠깐 꺼졌다 켜지면 배신한 쪽이 혼난 몰골로 나온다. 2026년 7월 틱톡에서
+  다시 떠 아이돌에게 번졌고, 친한 사이를 장난으로 떠볼 때 쓴다.'
+meaning_en: 'A short-form skit: at ''Name your best friend!'', one person names the person next to them, the other
+  says a random name and gets scolded.'
+emotion:
+- 배신
+- 웃김
+use_when:
+- 단짝이라 믿었는데 그 친구 입에서 다른 이름이 나올 때
+- 둘이 서로 다른 사람을 베프로 꼽았을 때
+- 연인과 해 봤는데 엉뚱한 이름이 먼저 튀어나올 때
+- 엄마가 제일 아끼는 자식으로 강아지를 부를 때
+use_when_en:
+- When your supposed best friend names someone else
+- When you two pick different people as best friend
+- When your partner blurts out the wrong name first
+- When mom names the dog as her favorite child
+avoid:
+- 실제 친구를 진짜로 혼내거나 망신 주는 연출
+- 두 사람이 아닌 혼자 찍은 컷에 쓰기
+avoid_en:
+- Really scolding or shaming an actual friend
+- Using it on a clip filmed alone instead of with two people
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 엉뚱한 이름이 나오는 순간 화면을 까맣게 끊고, 1초 뒤 헝클어진 모습을 보여 준다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-10
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 도영(NCT 127)
+  - 문수아·수현(빌리)
+  - 스테이씨
+  works: []
+  situations:
+  - 친구
+  - 우정
+  - 아이돌 챌린지
+  - 눈치
+  - 혼남
+  - 암전
+  - 무언의 압박
+  - 엄마와 딸
+  see:
+  - 친구
+  - 두 사람
+  topic:
+  - 친구
+  - 틱톡 챌린지
+  - 코미디
+  find:
+  - 친한 친구 이름 말하기
+  - 엉뚱한 이름 말하고 혼남
+  - 옆 사람 이름 부르기
+  - 이름 대기 숏폼
+  - 친구 이름 틀려서 혼나기
+  - 베프 이름 구호
+variants:
+- text: 서운해지는 친한 친구 이름대기ㅋㅋㅋㅋㅋ
+  note: 이름이 안 맞아 서운해지는 상황으로 쓴 쇼츠
+  src: https://www.youtube.com/shorts/bxM5tSToxqI
+  best: true
+  text_en: Naming your best friend — and feelings get hurt lol
+  note_en: Shorts where mismatched names hurt feelings
+- text: '[프나] 연인(?)과 함께 베스트 프렌드 이름 대기를 하면 안 되는 이유'
+  note: 버튜버 클립 제목
+  src: https://www.youtube.com/shorts/Fk8I9rg2h10
+  text_en: '[Clip] Why you shouldn''t play "name your best friend" with your (maybe) lover'
+  note_en: VTuber clip title

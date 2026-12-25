@@ -1,0 +1,125 @@
+id: jagangducheon
+name:
+  ko: 자강두천
+  en: A showdown between two prideful geniuses (ironic)
+aliases:
+- 자존심 강한 두 천재의 대결
+- 자강세천
+- 자강네천
+- 자강두병
+kind: line
+origin:
+  region: kr
+  source: 유튜버 붐바야의 페이커·도파 대결 편집본 제목, 2018년 반어로 확산
+  year: 2018
+  who: 롤갤·유튜브
+  line: 자강두천
+  look: 사자성어처럼 보이는 4글자. 둘의 어설픈 졸전에 반어법 자막으로 붙인다.
+  verified: web
+  src: https://namu.wiki/w/%EC%9E%90%EA%B0%95%EB%91%90%EC%B2%9C
+  src2: https://sinjoeo.kr/dict/%EC%9E%90%EA%B0%95%EB%91%90%EC%B2%9C
+fetch:
+  query:
+  - 자강두천 유래 뜻
+  - 자강두천 클템
+  urls: []
+  local: null
+meaning: 어설픈 두 사람의 민망한 맞대결을 비꼬는 말
+explain: '''자존심 강한 두 천재의 대결''의 줄임말이다. 롤 편집 영상 제목에서 나와 처음엔 고수의 명승부를 뜻했지만, 2018년 무렵 반어로 뒤집혔다. 수준 낮은 둘이 진지하게 맞붙는 걸
+  놀릴 때 쓴다.'
+meaning_en: Originally 'a showdown of two proud geniuses', now used ironically for a clumsy, embarrassing fight
+  between two people.
+emotion:
+- 비꼼
+- 웃김
+- 황당
+- 조롱
+use_when:
+- 둘 다 길치인 친구가 서로 자기 길이 맞다며 다툴 때
+- 볼링 점수 40점대끼리 자세를 지적하며 싸울 때
+- 형제가 리모컨을 두고 삼십 분째 눈싸움할 때
+- 맞춤법을 틀린 두 사람이 서로의 맞춤법을 비웃을 때
+use_when_en:
+- When two friends with no sense of direction argue over the way
+- When two 40-point bowlers critique each other's form
+- When siblings stare each other down over the remote
+- When two bad spellers mock each other's spelling
+avoid: []
+swap:
+  keep:
+  - 사자성어 같은 4글자 어감
+  change:
+  - 인원수에 따라 자강세천·자강네천
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 두 사람의 실수 컷을 번갈아 두 번씩 보여 준 뒤 화면을 반으로 나누고 '자강두천'을 비장한 글씨로 얹는다.
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: '''자강두병''은 욕설처럼 들릴 수 있으니 조심하세요.'
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 경매장에서 자강두천을 봄
+  note: 디시 젠레스 존 제로 갤 글 제목(게임 경매 입찰 싸움)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=zenless_zone_zero&no=3282961
+  best: true
+  text_en: Saw 자강두천 (a clumsy duel between two) at the auction house
+  note_en: DC Zenless Zone Zero gallery title (in-game bidding war)
+- text: 자존심 강한 두 천재의 대결
+  note: 원본 문구(유튜버 붐바야 편집본). 경향신문 칼럼 제목에도 진지하게 인용됨.
+  src: https://www.khan.co.kr/article/202209292140005
+  use: false
+- text: 자강두천! 페이커의 킬각! 되갚아주는 이안!
+  note: 2018 LCK 스프링 MVP vs SKT 졸전 이후 반어적 의미가 굳어진 롤갤 원조 문구.
+  src: https://namu.wiki/w/%EC%9E%90%EA%B0%95%EB%91%90%EC%B2%9C
+  use: false
+- text: 자존심만 강한 두 명의 천치
+  note: 아이언·브론즈 티어 등 하위권 대결을 묘사할 때 비튼 문구.
+  src: https://namu.wiki/w/%EC%9E%90%EA%B0%95%EB%91%90%EC%B2%9C
+  use: false
+- text: 자강세천 / 자강네천
+  note: 대결 인원이 3명·4명일 때 숫자를 바꾼 응용.
+  src: https://namu.wiki/w/%EC%9E%90%EA%B0%95%EB%91%90%EC%B2%9C
+  use: false
+- text: 필즈상 수상자 vs 만붕이 자강두천
+  note: 디시 만화갤 글 제목(수준 차이 나는 둘을 비꼼)
+  src: https://gall.dcinside.com/board/view/?id=comic_new6&no=7602125
+  text_en: 'Fields Medalist vs a comics-board user: 자강두천 (ironic "clash of two geniuses")'
+  note_en: DC Inside comics board title mocking a mismatched pair
+- text: 진심 둠스데이랑 군체랑 서로 자강두천으로 비빌 듯
+  note: 디시 상업영화갤 글 제목(두 영화 흥행 대결)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=commercial_movie&no=2090475
+  text_en: Seriously, Doomsday and Colony will be a 자강두천 (clumsy showdown) against each other
+  note_en: DC commercial film gallery title (two films' box office)
+labels:
+  see:
+  - 사자성어
+  - 자막
+  topic:
+  - 줄임말·신조어
+  - e스포츠
+  - 인터넷 문화
+  from:
+  - 리그오브레전드
+  - 롤
+  find:
+  - 자존심 강한 두 천재
+  - 두 명의 졸전
+  - 수준 낮은 대결 조롱
+  - 반어법 자막
+  - 민망한 싸움
+  - 엉성한 둘의 대결
+  - 사자성어 자막

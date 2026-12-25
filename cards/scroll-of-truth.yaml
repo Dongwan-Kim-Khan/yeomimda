@@ -1,0 +1,130 @@
+id: scroll-of-truth
+name:
+  ko: 진실의 두루마리 (던지기)
+  en: The Scroll of Truth
+aliases:
+- Scroll of Truth
+- 진실의 두루마리 짤
+- Nyehh
+kind: image
+origin:
+  region: global
+  source: Tumblr 웹툰 'Truth' (Tate Parker)
+  year: 2017
+  who: 고고학자/탐험가
+  line: NYEHH
+  look: 고고학자가 진실의 두루마리를 펼치고 진실을 읽은 뒤 마지막 컷에 짜증 내며 내던지는 4컷 만화.
+  verified: web
+  src: https://knowyourmeme.com/memes/the-scroll-of-truth
+  src2: https://imgflip.com/meme/The-Scroll-Of-Truth
+fetch:
+  query:
+  - The Scroll of Truth meme template
+  - 진실의 두루마리 짤
+  urls:
+  - url: https://imgflip.com/meme/The-Scroll-Of-Truth
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/21tqf4.jpg
+  page: https://imgflip.com/meme/The-Scroll-Of-Truth
+  file: cache/_templates/scroll-of-truth.jpg
+  size:
+  - 1280
+  - 1236
+  blank: true
+  animated: false
+  boxes:
+  - name: 인정하기 싫은 팩트
+    x: 0.185
+    y: 0.575
+    w: 0.185
+    h: 0.23
+    style: dark
+    align: center
+    valign: middle
+  caption: null
+  note: 3번째 컷 두루마리가 비어 있는 고화질 표준 빈 틀.
+meaning: 듣기 싫은 진실을 읽고 던져 버리는 만화 짤
+explain: 작가 테이트 파커가 2017년 텀블러에 올린 웹툰에서 나왔다. 탐험가가 오래 찾던 진실의 두루마리를 펼쳤다가 불편한 말이 적혀 있자 짜증 내며 던진다. 맞는 말인 건 알지만 인정하기 싫을
+  때 쓴다.
+meaning_en: Reading an unwelcome truth and tossing it away
+emotion:
+- 부정
+- 짜증
+- 팩폭
+- 자조
+use_when:
+- 밤새워 공부해 봤자 머리에 안 남는다는 말을 들었을 때
+- 이번 달 카드값의 주범이 배달 음식이라는 걸 확인했을 때
+- 썸 타는 상대가 바빠서 답이 늦는 게 아니라는 말을 들었을 때
+- 게임에서 진 이유가 팀이 아니라 내 기록에 있었을 때
+use_when_en:
+- When you are told all-nighters do not help you remember
+- When delivery food turns out to be your biggest card expense
+- When a friend says your crush is not just busy
+- When the match stats show the problem was you
+avoid: []
+swap:
+  keep:
+  - 두루마리 펼치기 → 진실 공개 → 짜증 내며 내던지기
+  change:
+  - 두루마리 속 '인정하기 싫은 팩트' 문구
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 두루마리에 팩트 한 줄을 크게 적어 읽을 시간을 준 뒤 던지는 컷을 빠르게 넘긴다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 개인 작가의 웹툰이라 저작권은 작가에게 있어요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 15년만에 진실의 두루마리를 발견했다!.jpg
+  note: 루리웹 유머 게시판 글 제목. 짤 첫 칸 대사를 제목으로 씀
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/62535792
+  best: true
+  text_en: After 15 years, I've found the Scroll of Truth!.jpg
+  note_en: Ruliweb humor board post title, the meme's first line
+- text: Upvote begging never works / Imgflip users
+  note: 'imgflip 인기 짤: 추천 구걸은 안 통한다는 진실을 던져 버리는 사용자들'
+  src: https://imgflip.com/i/av4db5
+  note_en: 'imgflip top: users tossing the ''upvote begging fails'' truth'
+- text: Although we may never admit it, school is necessary for getting a good life
+  note: 'imgflip 올해 인기 짤: 두루마리에 적힌 인정하기 싫은 진실'
+  src: https://imgflip.com/i/at5grz
+  note_en: 'imgflip top this year: a hard truth written on the scroll'
+- text: Complaining about all/any of the current issues in the world is not going to make them go away
+  note: 'imgflip 인기 짤: 불평해도 문제는 안 사라진다는 진실'
+  src: https://imgflip.com/i/aubtdr
+  note_en: 'imgflip top: complaining won''t fix it'
+labels:
+  see:
+  - 두루마리
+  - 귀 막은 사람
+  - 만화
+  topic:
+  - 인터넷 문화
+  - 표정 짤
+  - 영어권 밈
+  find:
+  - 사실 듣고 던지기
+  - 현실 부정
+  - 팩트 폭행
+  - 두루마리 던지는 사람
+  - 인정하기 싫을 때
+  - 귀 막기
+  - 4컷 만화

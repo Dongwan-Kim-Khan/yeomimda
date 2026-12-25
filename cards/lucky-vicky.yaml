@@ -1,0 +1,212 @@
+id: lucky-vicky
+name:
+  ko: 럭키비키
+  en: Lucky Vicky
+aliases:
+- 원영적 사고
+- 럭키 비키
+- 럭키비키잔앙
+- 럭키OO
+- OO적 사고
+- 완전 럭키비키잖아~
+- 완전 럭키비키잖앙
+- 언럭키비키
+- 느끼비키
+- 명수적 사고
+- 럭키다이브잖아
+kind: line
+origin:
+  region: kr
+  source: 아이브 장원영 — 첫 언급 2022-08-31 생일 V LIVE(빵 일화), 2024-03 팬 계정 패러디 → 2024-04 유행
+  note: Vicky는 장원영 영문 이름.
+  year: 2024
+  who: 장원영
+  line: 완전 럭키비키잖아
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EB%9F%AD%ED%82%A4%EB%B9%84%ED%82%A4
+  src2: https://namu.wiki/w/%EC%9B%90%EC%98%81%EC%A0%81%20%EC%82%AC%EA%B3%A0
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=wjHroVobYns
+    start: '2:54.0'
+    end: '2:58.5'
+    note: '디글 :Diggle(공식) — 유퀴즈 클립 13:44(디글=tvN 공식 클립 채널): 자막 2:54.3~2:57.7 ''완전 럭키 비키잖아'', 1:16.9~1:20 ''완전 럭키잖아'',
+      0:55~1:03 장원영이 ''비키니까 럭키한 비키'' 유래를 설명.'
+  local: null
+meaning: 나쁜 일도 긍정적으로 해석
+explain: 아이브 장원영이 2022년 생일 V LIVE에서 빵 일화를 말한 데서 시작해 2024년 유행한 말. 나쁜 일도 긍정적으로 해석하는 사고방식을 '완전 럭키비키잖아'로 표현한다.
+meaning_en: Spinning even bad things into something positive.
+emotion:
+- 긍정
+- 정신승리
+use_when:
+- 망한 걸 좋게 포장
+- 버스를 놓친 덕에 우연히 맛집을 발견했을 때
+- 비 때문에 약속이 취소돼 집에서 푹 쉬게 됐을 때
+- 시험은 망쳤지만 재수강 안 해도 되는 과목일 때
+use_when_en:
+- Dressing up a failure as a good thing
+- When missing the bus leads you to a great restaurant
+- When rain cancels plans and you get a cozy day at home
+- When you flunked an exam in a course you didn't need to retake
+avoid:
+- 진짜 큰 불행·추모 장면에 긍정 포장으로 쓰기
+- 2024년 유행어인데 새 밈처럼 쓰기
+- '''완전 ~잖아'' 틀을 깨고 문장 바꿔 쓰기'
+avoid_en:
+- Using it as positive spin on a real tragedy or memorial scene
+- Using this 2024 phrase as if it were new (unless retro on purpose)
+- Breaking the 'this is totally ~!' frame and rewording it
+swap:
+  keep:
+  - '''완전 ~잖아'''
+  change: []
+edit:
+  layout: band
+  sec: 1.5
+  audio: none
+  note: 위 띠 글자 1.5초. 망한 장면 직후 박에 '완전 ~잖아' 틀로 얹고, 일부러 옛날 느낌일 때만 쓴다. 무음.
+  example:
+    situation: 시험 범위 절반만 나옴
+    text: 완전 럭키비키잖아
+    situation_en: Only half the exam scope showed up
+    text_en: That's totally 럭키비키 (lucky me)
+tts:
+  ok: true
+  read: 완전 럭키비키잖아 — 밝게
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+risk:
+  level: mid
+  note: 2024년에 유행한 말이라 지금은 낡았어요. 일부러 옛날 느낌을 낼 때만 쓰세요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 장원영
+  - 리즈
+  - 이서
+  - 가을
+  - 명재현
+  - 김풍
+  - 장원영(IVE)
+  - 박명수
+  - 최다니엘
+  - 이영지
+  - 김계란
+  works:
+  - IVE(아이브)
+  - 엠 카운트다운
+  - 유 퀴즈 온 더 블럭
+  - 냉장고를 부탁해 since 2014
+  - V LIVE
+  - IVE
+  - EBS 지식채널e
+  - 할명수
+  - 미떼 광고
+  situations:
+  - 긍정
+  - 정신승리
+  - 불운
+  - 비 오는 날
+  - 재난·실수
+  - 위로
+  - 월요일
+  - 시험범위 늘어남(사고 동음이의 농담)
+  - 초긍정
+  - 해탈
+  - 역설적 위로
+  - 스포츠 자조
+  - 광고 패러디
+  - 댓글 드립
+  see:
+  - 아이돌
+  - 웃는 얼굴
+  topic:
+  - 아이돌
+  - 말투·대사
+  - 덕질
+  from:
+  - 아이브
+  - 유 퀴즈 온 더 블럭
+  find:
+  - 긍정적으로 생각하기
+  - 나쁜 일도 좋게 해석
+  - 빵 일화
+  - 긍정 회로
+  - 좋게 보는 사고방식
+  - 불행도 행운으로
+  - 생일 라이브 일화
+  - 낙천적인 말
+variants:
+- text: 완전 럭키비키잔앙🍀
+  note: 채널십오야 백상예술대상 비하인드 영상 제목, 살롱드립 영상 제목('원영적 사고를 배우다니 완전 럭키 비키잔앙🍀') 등
+  src: https://namu.wiki/w/%EB%9F%AD%ED%82%A4%EB%B9%84%ED%82%A4
+  use: false
+- text: 럭키 다이브잖아~
+  note: 아이브 이서가 엠카 사전녹화에서 DIVE(팬덤)에게 한 애드립, IVE SWITCH X 프로모션 문구
+  src: https://namu.wiki/w/%EB%9F%AD%ED%82%A4%EB%B9%84%ED%82%A4
+  text_en: 럭키 다이브잖아~ (It's lucky DIVE~)
+  note_en: IVE Leeseo's ad-lib to DIVE (fans); IVE SWITCH X promo line
+- text: 완전 럭키지효잖앙💕
+  note: 트와이스 지효 웹예능 '세입자' 1화 제목
+  src: https://namu.wiki/w/%EB%9F%AD%ED%82%A4%EB%B9%84%ED%82%A4
+  text_en: Totally 럭키지효 (Lucky Jihyo)💕
+  note_en: Episode 1 title of TWICE Jihyo's web show (section 4)
+- text: 완전 럭키바오잖앙~
+  note: 에버랜드 유튜브 아이바오·러바오 먹방 영상 제목
+  src: https://namu.wiki/w/%EB%9F%AD%ED%82%A4%EB%B9%84%ED%82%A4
+  text_en: That's totally Lucky-Bao~ (럭키바오)
+  note_en: Everland panda mukbang video title
+- text: 럭키 보현적 사고
+  note: tvN 백패커 2 자막(파스타 소스가 떨어져 새로 만들게 된 상황)
+  src: https://namu.wiki/w/%EB%9F%AD%ED%82%A4%EB%B9%84%ED%82%A4
+  text_en: Lucky 보현적 사고 (Bo-hyun-style thinking)
+  note_en: tvN Backpacker 2 caption (had to remake pasta sauce)
+- text: 명수적 사고
+  note: 박명수 염세적 사고를 원영적 사고에 빗댄 말(할명수·라디오쇼)
+  src: https://namu.wiki/w/%EB%9F%AD%ED%82%A4%EB%B9%84%ED%82%A4
+  use: false
+- text: 럭키비키니시티
+  note: 비키 → 스폰지밥 비키니시티 말장난
+  src: https://namu.wiki/w/%EB%9F%AD%ED%82%A4%EB%B9%84%ED%82%A4
+  use: false
+- text: 레닌적 사고
+  note: 디시 일부에서 볼셰비키 말장난
+  src: https://namu.wiki/w/%EB%9F%AD%ED%82%A4%EB%B9%84%ED%82%A4
+  use: false
+- text: 아직 공격이 6번 남았잖아? 완전 럭키비키잖아
+  note: 2024-06-28 KIA vs 키움 15:1 상황에서 KIA 팬이 휴대폰 전광판에 띄운 문구
+  src: https://namu.wiki/w/%EB%9F%AD%ED%82%A4%EB%B9%84%ED%82%A4
+  best: true
+  text_en: We still have 6 turns at bat left? That's totally 럭키비키 (lucky)
+  note_en: KIA fan's phone sign at 15:1, KIA vs Kiwoom, 2024-06-28
+- text: 완전 럭키비키잖아~!
+  note: 기본형. 장원영의 영어 이름 Vicky+Lucky에서 유래. 2024년 4월 팬계정 트윗 패러디로 대유행, 2025~2026년에도 계속 쓰임.
+  src: https://namu.wiki/w/%EC%9B%90%EC%98%81%EC%A0%81%20%EC%82%AC%EA%B3%A0
+  use: false
+- text: 럭키다이브잖아~
+  note: IVE 멤버 이서가 팬덤 DIVE 이름을 넣어 응용한 변형.
+  src: https://namu.wiki/w/%EC%9B%90%EC%98%81%EC%A0%81%20%EC%82%AC%EA%B3%A0
+  use: false
+- text: 완전 럭키[OO]잖앙~ (럭키지효/럭키바오/럭키토끼/럭키미떼)
+  note: 트와이스 지효, 에버랜드 바오 가족, 메이플스토리 NPC, 미떼 광고 등 대상만 바꿔 쓰는 공식 문장 틀.
+  src: https://namu.wiki/w/%EC%9B%90%EC%98%81%EC%A0%81%20%EC%82%AC%EA%B3%A0
+  use: false
+- text: 명수적 사고 / 다니적 사고 / 럭키 보현적 사고
+  note: 할명수·전참시·백패커 2 등에서 인물 이름을 바꿔 만든 변형.
+  src: https://namu.wiki/w/%EC%9B%90%EC%98%81%EC%A0%81%20%EC%82%AC%EA%B3%A0
+  use: false
+- text: 느끼비키
+  note: 2025년 1월 냉장고를 부탁해에서 장원영이 직접 요청한 음식 관련 말장난 변형.
+  src: https://namu.wiki/w/%EC%9B%90%EC%98%81%EC%A0%81%20%EC%82%AC%EA%B3%A0
+  use: false
+- text: 언럭키비키
+  note: 냉장고를 부탁해 김풍의 암흑 요리처럼 감당이 안 되는 상황에 붙이는 반대 변형.
+  src: https://namu.wiki/w/%EC%9B%90%EC%98%81%EC%A0%81%20%EC%82%AC%EA%B3%A0
+  use: false

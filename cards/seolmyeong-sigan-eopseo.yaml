@@ -1,0 +1,133 @@
+id: seolmyeong-sigan-eopseo
+name:
+  ko: 설명할 시간이 없어, 빨리 타
+  en: No time to explain, get in
+aliases:
+- 어서 타
+- 설명할 시간 없어 어서 타
+- 설명할 시간이 없어 어서 내려
+kind: scene
+origin:
+  region: kr
+  source: 에반게리온 미사토·신지 차 장면 밈, 2026-02 코스피 상승 때 AI 그림 주식 밈으로 유행
+  year: 2026
+  who: 카츠라기 미사토(원작)
+  line: 설명할 시간이 없어, 어서 (빨리) 타
+  look: 차 안에서 손짓하는 장면 합성(우주선·헬기 변형)
+  verified: checked
+  src: https://namu.wiki/w/%EC%84%A4%EB%AA%85%ED%95%A0%20%EC%8B%9C%EA%B0%84%EC%9D%B4%20%EC%97%86%EC%96%B4%2C%20%EB%B9%A8%EB%A6%AC%20%ED%83%80
+fetch:
+  query:
+  - 설명할 시간이 없어 어서 타 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=aV0mhRvHAkY
+    start: '0:21.2'
+    end: '0:27.5'
+    note: SBS 뉴스(공식) — 2026년 코스피 상승 때 유행한 대기업 총수 차 문 열고 손 내미는 AI 밈("설명할 시간이 없어, 어서 타!")을 보도한 SBS 공식 뉴스 클립(원작 에반게리온
+      미사토 차 장면 한국어 단독 클립은 유튜브에서 미확인)
+  local: null
+meaning: 지금 안 타면 놓친다고 재촉하는 밈
+explain: 〈에반게리온〉 미사토가 차 안에서 손짓하는 장면을 합성한 밈으로 '설명할 시간이 없어, 어서 타'라고 재촉한다. 2026년 2월 코스피 상승 때 주식 밈으로 유행했다.
+meaning_en: '''No time to explain, get in!'' — urging someone to jump in now or miss out.'
+emotion:
+- 다급함
+- 재촉
+use_when:
+- 오르는 주식·좋은 기회 재촉
+- 합류 권유
+- 마감 5분 전에 친구가 제출 링크를 급하게 보낼 때
+- 버스 놓칠 것 같은데 친구가 함께 뛰자고 손짓할 때
+- 선착순 쿠폰이 곧 끝난다며 서둘러 합류하라고 할 때
+use_when_en:
+- Urging on a rising stock or a good chance
+- Inviting someone to join
+- When a friend sends the submission link with five minutes to spare
+- When you might miss the bus and a friend waves you to run with them
+- When someone says the first-come coupon is ending and urges you to join
+avoid:
+- 투자·주식 권유로 읽히게 쓰기
+- 에반게리온 원본을 길게 쓰기(저작권)
+- AI 합성에 실존 기업인 얼굴 쓰기
+avoid_en:
+- Using it so it reads as investment or stock advice
+- Using a long original Evangelion clip (copyright)
+- Using a real business leader's face in AI edits
+swap:
+  keep:
+  - 대사
+  change:
+  - 타라고 하는 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 좋은 기회를 재촉하는 컷에 손짓하는 장면을 짧게 쓰고 '설명할 시간이 없어, 빨리 타'를 박 첫머리에 원음 또는 자막으로. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2026-02
+risk:
+  level: high
+  note: 에반게리온 저작권이 있어요. AI로 합성할 때 실존 기업인의 얼굴을 쓰면 초상 문제가 생길 수 있어요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 카츠라기 미사토
+  - 이카리 신지
+  - 이재용
+  - 최태원
+  - 정의선
+  - 유해진
+  works:
+  - 신세기 에반게리온
+  - 키움증권 광고
+  situations:
+  - 주식
+  - 투자
+  - 코스피
+  - 군중심리
+  - 상승장
+  - 하락장
+  - 포모
+  - 재촉
+  see:
+  - 자동차
+  - 여자
+  - 남자
+  topic:
+  - 애니·만화
+  - 경제·주식
+  from:
+  - 에반게리온
+  - 키움증권
+  find:
+  - 빨리 타라고 재촉
+  - 놓치면 안 돼
+  - 차 타라는 손짓
+  - 지금 안 타면
+  - 주식 상승 밈
+  - 급하게 부르는 말
+  - 차 안에서 손짓
+variants:
+- text: 설명할 시간이 없어, 어서 내려!!
+  note: 주식 하락 때 '타라' 반대로 쓴 파생
+  src: https://namu.wiki/w/%EC%84%A4%EB%AA%85%ED%95%A0%20%EC%8B%9C%EA%B0%84%EC%9D%B4%20%EC%97%86%EC%96%B4%2C%20%EB%B9%A8%EB%A6%AC%20%ED%83%80
+  best: true
+  text_en: No time to explain, hurry and get off!!
+  note_en: Spin-off reversing 'get in' when stocks fall
+- text: 어이 김씨 빨리 타
+  note: 미국-이란 전쟁 하락 뒤 노가다 가서 인스턴트 커피를 탄다는 파생
+  src: https://namu.wiki/w/%EC%84%A4%EB%AA%85%ED%95%A0%20%EC%8B%9C%EA%B0%84%EC%9D%B4%20%EC%97%86%EC%96%B4%2C%20%EB%B9%A8%EB%A6%AC%20%ED%83%80
+  text_en: Hey Mr. Kim, hurry and 타 (get in / mix the coffee)
+  note_en: 'Spin-off: mixing instant coffee at a day-labor job after a war-driven drop'
+- text: 내가 다시 온다 캤제, 으이? 어서 타
+  note: 코스피 반등 때 추가된 파생
+  src: https://namu.wiki/w/%EC%84%A4%EB%AA%85%ED%95%A0%20%EC%8B%9C%EA%B0%84%EC%9D%B4%20%EC%97%86%EC%96%B4%2C%20%EB%B9%A8%EB%A6%AC%20%ED%83%80
+  text_en: I told ya I'd be back, didn't I? Hurry, get on
+  note_en: Spin-off added when KOSPI rebounded

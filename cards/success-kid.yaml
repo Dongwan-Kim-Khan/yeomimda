@@ -1,0 +1,161 @@
+id: success-kid
+name:
+  ko: 성공한 아기
+  en: Success Kid
+aliases:
+- Success Kid
+- I Hate Sandcastles
+kind: image
+origin:
+  region: global
+  source: 해변 아기 사진
+  year: 2007
+  who: 사진 속 아기
+  line: null
+  look: 모래 쥔 주먹을 불끈 쥐고 결연한 표정의 아기
+  verified: web
+  src: https://knowyourmeme.com/memes/success-kid-i-hate-sandcastles
+fetch:
+  query: []
+  urls:
+  - url: https://media.giphy.com/media/dV9O9k4Gt0NNkYkFPY/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: New Year Christmas GIF'
+  - url: https://www.youtube.com/watch?v=umW4koJU3e0
+    start: null
+    end: null
+    note: 'BuzzFeedVideo(공식) — KYM: ''Success Kid / I Hate Sandcastles'', 2007 촬영 사진, 2008 유행. 이미지 밈이라 장면 없음.'
+  - url: https://www.flickr.com/photos/sammyjammy/1285612321/
+    start: null
+    end: null
+    note: 이미지 밈이라 영상 시각 없음.
+  local: null
+template:
+  url: https://i.imgflip.com/1bhk.jpg
+  page: https://imgflip.com/memetemplate/Success-Kid
+  file: cache/_templates/success-kid.jpg
+  size:
+  - 500
+  - 500
+  blank: true
+  animated: false
+  boxes:
+  - name: 위 문장 (상황)
+    x: 0.04
+    y: 0.02
+    w: 0.92
+    h: 0.22
+    style: outline
+    align: center
+    valign: top
+  - name: 아래 문장 (작은 성공)
+    x: 0.04
+    y: 0.76
+    w: 0.92
+    h: 0.22
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: imgflip 공식 빈 틀. 위 상황 + 아래 성공 2칸 매크로
+meaning: 작은 일이 뜻밖에 잘 풀려 뿌듯해하는 짤
+explain: 해변에서 모래를 쥔 주먹을 불끈 쥔 아기 사진이다. 처음에는 'I Hate Sandcastles' 같은 문구와 돌았고, 2011년 초부터 생각보다 일이 잘 풀린 상황을 적는 짤이 됐다.
+  작은 성공을 자랑할 때 쓴다.
+meaning_en: Feeling proud when a small thing goes better than expected.
+emotion:
+- 뿌듯
+- 승리
+use_when:
+- 찍은 객관식 세 문제가 전부 정답이었을 때
+- 자판기에서 음료가 두 개 나왔을 때
+- 결석한 줄 알았던 날이 알고 보니 휴강이었을 때
+- 설거지 당번 날 가족이 밖에서 저녁을 먹고 왔을 때
+use_when_en:
+- When all three guessed answers turn out right
+- When the vending machine drops two drinks
+- When the class you skipped was cancelled anyway
+- When it's your dish night and everyone ate out
+avoid:
+- 실존 아이 사진을 크게 오래 쓰기
+- 옛날 밈인데 새 밈처럼 소개하기
+- 큰 성공에 쓰기(작은 성공이 핵심)
+avoid_en:
+- Showing the real child's photo big and long
+- Introducing this old meme as a new one
+- A big success (a small win is the point)
+swap:
+  keep:
+  - 주먹 쥔 아기
+  change:
+  - 위아래 문구
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2초. 사소한 성공(지각 안 함 등) 컷에 주먹 쥔 아기 짤을 박 첫머리에 올린다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 실존 일반인이 어릴 때 찍힌 사진이라 얼굴을 바꾸거나 쓰지 않는 쪽이 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - Flickr
+  - Getty Images
+  - Advice Animals
+  - Virgin Media 광고(2012)
+  - Vitamin Water 광고(2012)
+  situations:
+  - 성공
+  - 예상보다 잘 풀림
+  - 자신만만
+  - 좌절 반전(frustration 용도도 있음)
+  - 승리
+  - 해냈다
+  see:
+  - 아기
+  - 주먹
+  - 모래
+  - 해변
+  topic:
+  - 육아
+  - 표정 짤
+  - 영어권 밈
+  find:
+  - 주먹 쥔 아기
+  - 뿌듯한 아기
+  - 결연한 표정 아기
+  - 모래 쥔 아기
+  - 성공했을 때
+  - 해냈다 짤
+  - 작은 성공
+  - 의기양양 아기
+variants:
+- text: The feeling when you corrected your spelling mistake; Before you submitted your meme
+  note: imgflip 성공한 아기 짤에 얹힌 글자(위;아래)
+  src: https://imgflip.com/i/aot37t
+  best: true
+  note_en: imgflip Success Kid meme text (top;bottom)
+- text: I Hate Sandcastles
+  note: 2008년 초 마이스페이스 프로필에서 사진과 함께 쓰인 문구
+  src: https://knowyourmeme.com/memes/success-kid-i-hate-sandcastles
+  use: false
+- text: 일이 예상보다 잘 풀린 상황을 묘사하는 Advice Animal 캡션
+  note: 'Know Your Meme About/Advice Animal: 2011년 초 image macro 형태로 정착, 2011-01-28 Reddit 초기 사례'
+  src: https://knowyourmeme.com/memes/success-kid-i-hate-sandcastles
+  use: false
+- text: Spain won the world cup
+  note: imgflip 성공한 아기 짤 글자
+  src: https://imgflip.com/i/awzs18
+  note_en: imgflip Success Kid meme text

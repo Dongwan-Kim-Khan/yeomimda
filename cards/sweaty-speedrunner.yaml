@@ -1,0 +1,135 @@
+id: sweaty-speedrunner
+name:
+  ko: 땀 흘리는 스피드러너
+  en: Sweaty Speedrunner
+aliases:
+- Sweaty Speedrunner
+- 땀 흘리는 스피드러너
+- 스피드런 밈
+kind: scene
+origin:
+  region: global
+  source: 유튜버 H*ck No의 Among Us 영상(2020-10-04)
+  year: 2020
+  who: H*ck No
+  line: null
+  look: 한 남자가 땀을 흘리며 초조하게 스피드런하는 장면, 귀갱 효과음
+  verified: checked
+  src: https://namu.wiki/w/Sweaty%20Speedrunner
+fetch:
+  query:
+  - sweaty speedrunner meme
+  urls:
+  - url: https://www.youtube.com/watch?v=6oMUiZXYQC4
+    start: '0:00.0'
+    end: '0:08.0'
+    note: H*ck Maybe and H*ck No(공식) — 원작자 H*ck No가 밈용으로 따로 올린 웹캠 원본('Sweaty Speedrunner Meme Webcam (Original)',
+      242초, 2020-12-25, 설명에 원본 영상 hxSXv9xZZcM 링크).
+  - url: https://media.giphy.com/media/jvyUAQ32nDki8V0uDH/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Gamer Sweat GIF'
+  local: null
+meaning: 극한으로 긴장하며 몰두하는 상황
+explain: 유튜버 H*ck No의 Among Us 영상에서 한 남자가 땀을 흘리며 초조하게 스피드런하는 장면. 극도로 긴장해 몰두하는 상황, 마감 직전에 쓴다.
+meaning_en: Extremely tense, total concentration.
+emotion:
+- 초조
+- 긴장
+- 몰입
+use_when:
+- 마감 직전 몰아치는 작업 컷
+- 제출 5분 전에 마지막 문장을 쓰며 식은땀 흘릴 때
+- 모바일 게임 마지막 스테이지에서 한 판에 모든 걸 걸 때
+- 점심시간 안에 밥 먹고 수업 들어가야 해서 초조할 때
+use_when_en:
+- Rushing work right before a deadline
+- When you sweat while typing the last sentence five minutes before submission
+- When you bet everything on one run in the final mobile game stage
+- When you must eat and rush back to class within the lunch break
+avoid:
+- 옛날 밈인데 새 밈처럼 소개하기
+- 유튜버 영상 원본을 그대로 쓰기
+- 귀갱 효과음을 크게 길게 틀기
+avoid_en:
+- Introducing this old meme as a new one
+- Using the YouTuber's original video as is
+- Playing the ear-blasting sound effect loud and long
+swap:
+  keep:
+  - 땀 흘리는 표정·귀갱 효과음
+  change:
+  - 자막
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 마감 직전 몰아치는 작업 컷에 땀 흘리는 표정과 귀갱 효과음을 박에 맞춰 짧게. 효과음은 -12~-6dB, 원본은 짧게만 인용.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 원본은 유튜버가 올린 영상이에요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - H*ck No(유튜버)
+  works:
+  - Among Us(2020-10-04 영상)
+  - osu!
+  - Cover Yourself in Oil 밈 스피드런 영상
+  - Speedrunners Vs. Cyberpunk 2077
+  - DRAWING KIRBY SPEEDRUN ANY%
+  situations:
+  - 초조
+  - 급함
+  - 마감 직전
+  - 스피드런
+  - 땀 뻘뻘
+  - 시험·과제 막판
+  - 분노 폭발
+  see:
+  - 땀
+  - 게이머
+  - 남자
+  topic:
+  - 게임
+  - 유튜버·스트리머
+  - 영어권 밈
+  from:
+  - 어몽어스
+  find:
+  - 땀 흘리며 게임
+  - 긴장한 게이머
+  - 땀 많은 남자
+  - 집중해서 게임
+  - 초조한 게임 영상
+  - 스피드런 땀
+  - 진지하게 게임하는 사람
+  - 빡집중
+variants:
+- text: Ishowspeed became sweaty speedrunner 😂😂😂😂😂
+  note: 유튜브 쇼츠 제목, 스트리머가 땀 흘리며 게임하는 모습을 스피드러너 밈에 빗댐
+  src: https://www.youtube.com/watch?v=v5xD3yhVkQI
+  best: true
+  note_en: 'YouTube Shorts: sweaty streamer likened to speedrunner meme'
+- text: osu!에서 자기 계정 찾으려고 온갖 고생
+  note: 본격 밈으로 발전한 사례 영상
+  src: https://namu.wiki/w/Sweaty%20Speedrunner
+  use: false
+- text: Cover Yourself in Oil 만화를 스피드런으로 똑같이 그리는 영상
+  note: 인스타그램 사례
+  src: https://namu.wiki/w/Sweaty%20Speedrunner
+  use: false
+- text: 카드 긁기 미션 영상(수난 끝에 임포스터에게 죽음)
+  note: 원본 영상은 QWOP 클리어·정부 해킹 등 허구 미션을 합성한 것
+  src: https://namu.wiki/w/Sweaty%20Speedrunner
+  use: false

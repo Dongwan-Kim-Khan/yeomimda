@@ -1,0 +1,130 @@
+id: ppeuaksu
+name:
+  ko: 쁘악수
+  en: Ppeuaksu
+aliases:
+- 박수쌤
+- 인간박수
+- BBaksoo
+- 박수 레슨
+- 쁘악수 원진
+kind: scene
+origin:
+  region: kr
+  source: 프로듀스 X 101 4화 (Mnet)
+  year: 2019
+  who: 함원진 / 주헌(박수 레슨)
+  line: '''박수'' 이렇게 하면 (박수) 칠 거 같아요? 절대 안 쳐요. 쁘악수!'
+  look: 연습생이 박수 레슨을 받다 어색하게 치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%81%98%EC%95%85%EC%88%98
+fetch:
+  query:
+  - 쁘악수 함원진
+  - 프듀x 박수 레슨
+  urls:
+  - url: https://www.youtube.com/watch?v=UAzAMdROSZA
+    start: '0:16.5'
+    end: '0:22.5'
+    note: 팬 편집 '2년 후 다시 만난 그때 그 쁘악수 선생님'(86초). 맨 앞 0:00~0:33이 프듀X 4화 원본 장면 재편집이고, 0:17.5~0:20에 주헌의 박수 장면이 나옴.
+  local: null
+meaning: 박수가 어설프다는 놀림. 함원진 별명
+explain: 〈프로듀스 X 101〉 박수 레슨에서 '절대 안 쳐요. 쁘악수!' 하던 장면에서 나온 말로, 어설픈 박수를 놀리는 말이자 함원진의 별명이다.
+meaning_en: Teasing someone's awkward clapping; a nickname of Produce X 101 trainee Ham Won-jin.
+emotion:
+- 웃김
+- 어색
+use_when:
+- 박수 치는 장면·어색한 박수 자막
+- 공연이 끝났는데 박수가 영 어설프게 터질 때
+- 축하 파티에서 박수가 박자가 안 맞게 나올 때
+- 어색한 분위기에서 마지못해 박수를 치는 장면
+use_when_en:
+- Captions for clapping or awkward applause
+- When applause after a performance is awkwardly weak
+- When claps at a celebration are out of sync
+- When people reluctantly clap in an awkward atmosphere
+avoid:
+- 방송 원본을 길게 쓰기(저작권)
+- 실존 인물(함원진)을 조롱하는 쪽으로 쓰기
+- 박수 장면이 없는 곳에 쓰기
+avoid_en:
+- Long use of the original broadcast (copyright)
+- Mocking the real person (Ham Won-jin)
+- Scenes with no clapping in them
+swap:
+  keep:
+  - 박수 레슨 장면
+  change:
+  - 박수 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 어색한 박수 컷에 박수 레슨 장면을 짧게 인용하고 '쁘악수' 자막을 박에 맞춘다. 원음, 방송 원본은 2.5초를 넘기지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 방송 영상과 자막의 저작권은 방송사에 있어요. 쓰더라도 짧게만 인용하세요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 함원진
+  - 주헌(몬스타엑스)
+  - 에스쿱스(세븐틴)
+  works:
+  - 프로듀스 X 101
+  - CRAVITY
+  - 몬스타엑스
+  situations:
+  - 박수
+  - 박자 못 맞춤
+  - 레슨
+  - 연습생
+  - 웃긴 발음
+  - 놀림
+  - 박수 안 침
+  see:
+  - 박수
+  - 연습생
+  - 손
+  topic:
+  - 아이돌
+  - 예능
+  - 효과음
+  from:
+  - 프로듀스X101
+  - 프로듀스 101
+  find:
+  - 어색한 박수
+  - 박수 못 치는 사람
+  - 박수 레슨
+  - 박자 안 맞는 박수
+  - 박수 치는 방법
+  - 절대 안 쳐요
+  - 박수 선생님
+variants:
+- text: 박수 역병 돌고 있는 스타쉽즈
+  note: 박수 장면을 모은 영상 제목
+  src: https://namu.wiki/w/%EC%81%98%EC%95%85%EC%88%98
+  best: true
+  text_en: The Starship crew, where a clapping plague is going around
+  note_en: Title of a clapping compilation
+- text: 본격 에스쿱스가 주헌에게 피드백 받는 영상
+  src: https://namu.wiki/w/%EC%81%98%EC%95%85%EC%88%98
+  text_en: Full-on video of S.Coups getting feedback from Joohoney
+  note_en: Title of a parody video
+  note: 패러디 영상 제목
+- text: 박수,BBaksoo (2019)
+  src: https://namu.wiki/w/%EC%81%98%EC%95%85%EC%88%98
+  use: false
+  note: 영상 제목

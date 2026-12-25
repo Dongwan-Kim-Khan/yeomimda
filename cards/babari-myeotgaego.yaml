@@ -1,0 +1,112 @@
+id: babari-myeotgaego
+name:
+  ko: 밥알이 몇 개고?
+  en: How many grains of rice? (Reborn Rich)
+aliases:
+- 초밥 밥알이 몇 개고
+- 몇 개고? 밥알 말이다
+kind: scene
+origin:
+  region: kr
+  source: 재벌집 막내아들 (JTBC 드라마) 2화
+  year: 2022
+  who: 진양철(이성민 분)
+  line: 밥알이 몇 개고?
+  look: 회갑연 상석에 앉은 회장이 초밥을 내려다보며 주방장을 쏘아보는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%A7%84%EC%96%91%EC%B2%A0/%EB%93%9C%EB%9D%BC%EB%A7%88
+  src2: https://www.kukinews.com/article/view/kuk202212020129
+fetch:
+  query:
+  - 재벌집 막내아들 밥알이 몇 개고
+  - 진양철 초밥 밥알
+  urls:
+  - url: https://www.youtube.com/watch?v=ERosdTl-beQ
+    start: '0:30.1'
+    end: '0:35.7'
+    note: JTBC Drama — 회갑연 자리에서 진양철 회장이 초밥 장인에게 '몇 개고? 밥알 말이다. 몇 개고?'라고 묻는 장면
+  local: null
+meaning: 상대의 실력을 시험하려고 집요하고 까다롭게 따져 묻는 질문
+explain: JTBC 드라마 〈재벌집 막내아들〉 2화에서 진양철 회장(이성민)이 일본에서 온 초밥 장인에게 던진 말. 실제 대사는 '몇 개고? 밥알 말이다. 몇 개고?'이며, 320알과 280알을
+  짚어 내며 기선을 제압한다. 사소한 디테일까지 과하게 트집 잡거나 깐깐한 장인 흉내를 낼 때 쓴다.
+meaning_en: An intimidating question from Chairman Jin Yang-cheol in JTBC's Reborn Rich testing a sushi chef on
+  the exact grain count of his rice, used to joke about obsessive nitpicking.
+emotion:
+- 위엄
+- 깐깐함
+- 웃김
+- 압박
+use_when:
+- 카페 알바생에게 샷 온도와 얼음 개수를 농담처럼 진지하게 물을 때
+- 친구들이 만든 도시락이나 요리를 심사위원 흉내 내며 평가할 때
+- 보고서 폰트 자간과 줄 간격까지 지적하는 선배를 패러디할 때
+- 치킨 조각 수나 배달 반찬 개수를 진지하게 세어 보일 때
+use_when_en:
+- When joking around like a stern boss inspecting the exact temperature and ice count of a drink
+- When judging a friend's homemade lunchbox like a harsh food critic
+- When parodying a perfectionist senior who nitpicks font spacing in a report
+- When dramatically counting every piece of fried chicken in a delivery box
+avoid:
+- 실제 자영업자나 알바생에게 갑질하는 상황을 미화하는 영상
+- 광고나 공모전에 드라마 원본 영상을 그대로 쓰기
+avoid_en:
+- Videos glorifying real workplace bullying toward service workers
+- Using the original drama clip as-is in ads or contests
+swap:
+  keep:
+  - 낮고 묵직한 사투리 톤
+  - '''몇 개고?''를 되풀이하는 압박감'
+  change:
+  - 따져 묻는 사소한 디테일 대상
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 약 5.6초, 원래 소리 그대로. 앞에 음식이나 결과물을 클로즈업하고 진지하게 붙여 대비를 살린다.
+  example:
+    situation: 편의점 삼각김밥을 반으로 갈라 놓고 진지하게 쳐다볼 때
+    text: 밥알이 몇 개고?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2022-11
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이성민
+  - 진양철
+  works:
+  - 재벌집 막내아들
+  situations:
+  - 깐깐함
+  - 트집
+  - 심사
+  - 기선제압
+  - 회장님 흉내
+  see:
+  - 정장
+  - 안경
+  - 초밥
+  - 주방장
+  - 고급 식당
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 재벌집 막내아들
+  find:
+  - 이성민 초밥 몇 개고
+  - 재벌 회장 초밥 장인 장면
+  - 초밥 밥알 320개 짤
+  - 깐깐하게 따져 묻는 드라마 장면
+  - 재벌집 진양철 사투리

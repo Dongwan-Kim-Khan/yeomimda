@@ -1,0 +1,109 @@
+id: seogyangi-jinda
+name:
+  ko: 석양이 진다
+  en: It's High Noon
+aliases:
+- 잇츠 하이 눈
+- It's High Noon
+- 맥크리 석양이 진다
+- 캐서디 석양이 진다
+kind: line
+origin:
+  region: kr
+  source: 게임 〈오버워치〉 (2016) 캐서디(구 맥크리) 궁극기 대사
+  year: 2016
+  who: 캐서디(곽윤상 성우)
+  line: 석양이 진다.
+  look: 서부극 무법자 차림의 캐릭터가 한 손으로 외투를 젖히고 황혼빛 화면 속에서 총을 겨누는 장면
+  verified: web
+  src: https://namu.wiki/w/%EC%84%9D%EC%96%91%EC%9D%B4%20%EC%A7%84%EB%8B%A4
+  src2: https://knowyourmeme.com/memes/its-high-noon
+fetch:
+  query:
+  - 석양이 진다
+  - 오버워치 캐서디 궁극기 대사
+  urls: []
+  local: null
+meaning: 서부극 결투처럼 한 방을 노릴 때나 허무하게 실패할 때 꺼내는 결정적 대사
+explain: 게임 〈오버워치〉의 영웅 캐서디(옛 이름 맥크리)가 궁극기 '황야의 무법자'를 쓸 때 외치는 한국어 대사다. 영어 원문 'It's high noon'은 서부극의 정오 결투를 떠올리게 한다.
+  마감이나 결판을 앞두고 폼을 잡을 때 쓴다.
+meaning_en: Cassidy's (formerly McCree) ultimate voice line in Overwatch, localized from 'It's high noon' into a
+  dramatic sunset duel phrase.
+emotion:
+- 비장함
+- 허세
+- 긴장
+- 웃김
+use_when:
+- 퇴근 10분 전, 남은 업무를 한꺼번에 처리하려 자세를 잡을 때
+- 과제 마감 시간 직전 노을 지는 창밖을 보며 타자를 몰아칠 때
+- 노을 사진이나 주황빛 하늘을 찍어 올리며 멋있는 척할 때
+- 친구들과 보드게임·내기에서 마지막 역전 한 방을 노릴 때
+- 한껏 폼을 잡고 나섰다가 시작하자마자 실패해 머쓱할 때
+use_when_en:
+- Gearing up to finish every last task ten minutes before clocking out
+- Typing furiously against a deadline with a sunset outside the window
+- Posting an orange sunset photo with an overly dramatic caption
+- Going for one last comeback move in a board game or friendly bet
+- Striking a cool pose right before getting shut down immediately
+avoid:
+- 실제 총기 사고나 범죄 관련 영상
+- 게임 캐릭터 음성 파일을 상업 광고에 무단 삽입
+avoid_en:
+- Videos about real gun violence or crime
+- Using the copyrighted game voice line in commercial ads
+swap:
+  keep:
+  - 낮고 여유롭게 끄는 서부극 말투
+  - 노을빛·시계·결투 분위기
+  change:
+  - '''석양'' 자리에 마감이나 끝나는 대상을 넣는 응용'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 자막만 넣어도 통한다. 화면 색감을 잠깐 노을빛 주황색으로 바꾸고 바람 소리를 얹으면 서부극 느낌이 잘 산다.
+  example:
+    situation: 오후 5시 55분, 마지막 보고서 전송 버튼을 앞에 두고
+    text: 석양이 진다…
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2016-05
+risk:
+  level: low
+  note: 문구만 빌려 쓰는 것은 괜찮지만 게임 음성과 화면에는 블리자드 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 캐서디
+  - 곽윤상
+  works:
+  - 오버워치
+  situations:
+  - 결투
+  - 마감
+  - 폼 잡기
+  - 노을
+  see:
+  - 서부 모자
+  - 리볼버
+  - 노을빛 화면
+  - 시계
+  topic:
+  - 게임
+  - 말투·대사
+  from:
+  - 오버워치
+  find:
+  - 오버워치 카우보이 궁극기
+  - 잇츠 하이 눈 한국어
+  - 맥크리 명대사
+  - 노을 볼 때 치는 드립

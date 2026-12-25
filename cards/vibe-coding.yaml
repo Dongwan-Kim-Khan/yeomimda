@@ -1,0 +1,109 @@
+id: vibe-coding
+name:
+  ko: 바이브 코딩
+  en: Vibe Coding
+aliases:
+- Vibe coding
+- 느낌 코딩
+kind: line
+origin:
+  region: global
+  source: Andrej Karpathy X(트위터) 게시물
+  year: 2025
+  who: 안드레이 카파시(Andrej Karpathy)
+  line: Vibe Coding
+  look: 터미널·IDE를 띄워 두고 코드는 안 읽은 채 프롬프트만 연타해 앱을 굴리는 장면 자막으로 쓰임.
+  verified: web
+  src: https://namu.wiki/w/%EB%B0%94%EC%9D%B4%EB%B8%8C%20%EC%BD%94%EB%94%A9
+  src2: https://www.ibm.com/kr-ko/think/topics/vibe-coding
+fetch:
+  query:
+  - 바이브 코딩 뜻
+  - vibe coding meme
+  urls: []
+  local: null
+meaning: AI에게 말로 시켜 감으로 코드를 짜는 방식
+explain: 2025년 2월 안드레 카파시의 게시물에서 나온 말이다. 코드를 직접 짜거나 다 이해하지 않고, 평소 말로 시키고 결과를 보며 고쳐 나간다. AI한테 '해줘'만 반복하며 뭔가를 만드는
+  자신을 놀릴 때 쓴다.
+meaning_en: Building software by telling an AI what you want in plain language and going on feel.
+emotion:
+- 신기함
+- 자조
+- 황당
+use_when:
+- 전공도 아닌데 주말에 학식 알림 앱을 뚝딱 만들었을 때
+- 오류 문구를 그대로 붙여 넣고 고쳐 달라고만 열 번 할 때
+- 잘 돌아가는데 왜 돌아가는지 물어보면 대답을 못 할 때
+- 동아리 홈페이지를 커피 한 잔 마시며 말로만 만들 때
+use_when_en:
+- When a non-major builds a cafeteria alert app in a weekend
+- When you paste the error and say 'fix it' ten times
+- When it works but you can't explain why
+- When you build the club site just by talking over coffee
+avoid:
+- 전통 개발자 노력을 조롱하는 용도로만 과하게 쓸 때
+- 보안·검증이 끝난 실무 코드처럼 포장할 때
+avoid_en:
+- Overusing it only to mock traditional developers' efforts
+- Presenting the result as security-checked, production-ready code
+swap:
+  keep:
+  - 코드를 깊이 보지 않고 AI에게 맡기는 뉘앙스
+  change:
+  - 바이브 ○○처럼 다른 분야에 빗대어 사용 가능
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: '''해줘''를 치는 화면과 앱이 바뀌는 화면을 번갈아 붙이고, 끝에 오류창을 한 번 띄운다.'
+  example:
+    situation: 내가 짠 코드보다 AI가 5초 만에 짠 게 더 나음
+    text: 이거 싹 다 바이브 코딩으로 돌렸더니 나도 모름
+    situation_en: AI's 5-second code beats the code I wrote
+    text_en: Vibe-coded all of this, so even I have no idea
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2025-02
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Andrej Karpathy
+  works: []
+  situations:
+  - AI 코딩
+  - 개발
+  - 자동화
+  - 유지보수
+  - 현타
+  see:
+  - 터미널
+  - 모니터
+  topic:
+  - AI·기술
+  - 컴퓨터·개발
+  - 줄임말·신조어
+  find:
+  - AI로 코딩
+  - 프롬프트만 입력
+  - 코드 안 읽고 개발
+  - 감으로 개발
+  - 자연어로 지시
+  - AI한테 시키는 개발
+  - 코딩 안 하는 개발
+  - 앱 만드는 AI
+variants:
+- text: 해줘
+  note: 세부 설계 없이 AI에게 막연히 맡기는 '해줘'식 프롬프트를 가리키는 말
+  src: https://namu.wiki/w/%EB%B0%94%EC%9D%B4%EB%B8%8C%20%EC%BD%94%EB%94%A9
+  text_en: Do it for me
+  note_en: A vague 'just do it' prompt to AI

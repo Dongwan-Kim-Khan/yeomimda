@@ -1,0 +1,117 @@
+id: in-soviet-russia
+name:
+  ko: 러시아식 유머
+  en: In Soviet Russia (Russian Reversal)
+aliases:
+- 러시아식 도치법
+- In Soviet Russia
+- Russian Reversal
+kind: format
+origin:
+  region: global
+  source: 야코프 스미르노프 1985년 밀러 라이트 광고·스탠드업 코미디
+  year: 1938
+  who: 야코프 스미르노프
+  line: In Russia, party always finds you.
+  look: 앞 문장의 주어와 목적어를 뒤 문장에서 그대로 뒤집어 놓는 텍스트 개그 구도
+  verified: web
+  src: https://namu.wiki/w/%EB%9F%AC%EC%8B%9C%EC%95%84%EC%8B%9D%20%EC%9C%A0%EB%A8%B8
+  src2: https://knowyourmeme.com/memes/in-soviet-russia
+fetch:
+  query:
+  - 러시아식 유머 야코프 스미르노프
+  - In Soviet Russia Miller Lite
+  urls: []
+  local: null
+meaning: 주어와 목적어를 통째로 뒤집어 황당한 반전을 만드는 말장난 틀
+explain: 1938년 무렵부터 보이던 개그를 우크라이나 출신 미국 코미디언 야코프 스미르노프가 냉전 시절에 널리 알렸다. 1985년 맥주 광고의 '러시아에선 파티(당)가 당신을 찾는다'가 대표적이다.
+  내가 하던 일에 거꾸로 내가 휘둘리는 상황을 말할 때 쓴다.
+meaning_en: A classic 'Russian Reversal' joke template popularized by comedian Yakov Smirnoff that flips subject
+  and object.
+emotion:
+- 풍자
+- 어이없음
+- 웃김
+use_when:
+- 내가 알람이나 일정 관리 앱에 끌려다니는 기분일 때
+- 과제를 하려다 과제한테 두들겨 맞은 듯한 기분을 표현할 때
+- 게임에서 내가 몬스터를 잡는 게 아니라 계속 역관광당할 때
+- 알고리즘을 내가 고르는 게 아니라 알고리즘이 나를 조종할 때
+use_when_en:
+- When your alarm or productivity app ends up bossing you around
+- When an assignment feels like it is crushing you instead of getting done
+- When monsters keep farming you in a game instead of the other way around
+- When the recommendation algorithm starts controlling what you watch
+avoid:
+- 특정 국적 사람이나 전쟁 피해자를 조롱하는 소재로 쓰기
+- 주어·목적어를 바꿔도 뜻이 안 통하는 어색한 문장 억지로 끼우기
+avoid_en:
+- Mocking specific nationalities or war victims with the template
+- Forcing lines where swapping subject and object makes no sense
+swap:
+  keep:
+  - 앞뒤 문장의 주어·목적어 맞바꾸기
+  - 대비되는 두 절 구조
+  change:
+  - 장소나 상황
+  - 행동과 대상
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 첫 줄과 둘째 줄을 좌우 분할이나 위아래 대비 자막으로 띄우고, 둘째 줄의 바뀐 단어만 색을 달리해 강조한다.
+  example:
+    situation: 넷플릭스 보려다 추천 알고리즘에 새벽까지 붙잡혔을 때
+    text: 보통은 내가 알고리즘을 고른다. 우리 집에선 알고리즘이 나를 고른다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '1985'
+risk:
+  level: low
+  note: 말장난 형식이라 자유롭게 써도 되지만 원본 광고 영상 자체는 저작권에 주의하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 야코프 스미르노프
+  works:
+  - 밀러 라이트 광고
+  situations:
+  - 역전
+  - 풍자
+  - 주객전도
+  - 말장난
+  see:
+  - 두 줄 비교 자막
+  - 주어 목적어 뒤집기
+  topic:
+  - 영어권 밈
+  - 말투·대사
+  - 코미디
+  from:
+  - 야코프 스미르노프
+  - 밀러 라이트
+  - 백괴사전
+  find:
+  - 주어 목적어 뒤집는 밈
+  - 소련에선 당신을 봅니다
+  - 주객전도 영어 유머
+  - Russian Reversal 밈
+variants:
+- text: 소련에서는 밈이 당신을 봅니다!
+  note: 예시
+  src: https://namu.wiki/w/%EB%9F%AC%EC%8B%9C%EC%95%84%EC%8B%9D%20%EC%9C%A0%EB%A8%B8
+  text_en: In Soviet Russia, meme watches you!
+  note_en: Example.
+- text: In Soviet Russia, car drives you!
+  note: 애니메이션 〈패밀리 가이〉에 나온 패러디(소련에선 차가 당신을 몬다)
+  src: https://knowyourmeme.com/memes/in-soviet-russia
+  text_en: In Soviet Russia, car drives you!
+  note_en: Parody line from Family Guy.

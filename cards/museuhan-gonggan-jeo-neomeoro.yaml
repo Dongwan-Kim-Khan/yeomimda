@@ -1,0 +1,122 @@
+id: museuhan-gonggan-jeo-neomeoro
+name:
+  ko: 무한한 공간 저 너머로!
+  en: To infinity and beyond!
+aliases:
+- To infinity and beyond
+- 버즈 대사
+- 무한한 공간 저 너머로
+kind: line
+origin:
+  region: kr
+  source: 애니메이션 토이 스토리 (픽사)
+  year: null
+  who: 버즈 라이트이어
+  line: To Infinity, and Beyond! (무한한 공간, 저 너머로!)
+  look: 버즈가 팔을 들어 올리는 포즈와 함께 외친다. 자막은 느낌표로 끝낸다.
+  verified: web
+  src: https://namu.wiki/w/%EB%B2%84%EC%A6%88%20%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%9D%B4%EC%96%B4
+  src2: https://v.daum.net/v/20190711133606805
+fetch:
+  query:
+  - 무한한 공간 저 너머로 버즈
+  - To infinity and beyond
+  urls:
+  - url: https://www.youtube.com/watch?v=5sI6MydXyWs
+    start: null
+    end: null
+    note: Disney Kids(공식) — Disney Kids(디즈니 공식 키즈 채널) 5sI6MydXyWs 88초 'Great Buzz Infinity and Beyond Moments |
+      Pixar's Toy Story'(대사 시각은 못 잡음).
+  local: null
+meaning: 한계를 넘어 끝까지 가자고 외치는 구호
+explain: 픽사 애니메이션 '토이 스토리'에서 버즈 라이트이어가 팔을 뻗으며 외치는 대사다. 영어로는 'To Infinity, and Beyond!'다. 뭔가를 크게 시작하며 기세를 올릴 때, 또는
+  무리한 도전에 허세를 부릴 때 쓴다.
+meaning_en: Buzz Lightyear's 'To infinity and beyond!' — a cry to push past every limit.
+emotion:
+- 호기
+- 의욕
+- 웃김
+use_when:
+- 새 학기 첫날 시간표를 꽉 채우고 의욕에 찰 때
+- 자전거를 처음 사서 한강 끝까지 가겠다고 할 때
+- 무한 리필 고깃집에 들어서며 각오를 다질 때
+- 마감 세 시간 전에 에너지 음료를 따며 외칠 때
+use_when_en:
+- When you pack your timetable on day one of term
+- When you buy a bike and vow to ride the whole river
+- When you walk into all-you-can-eat barbecue
+- When you crack an energy drink three hours before deadline
+avoid:
+- 픽사 캐릭터 이미지 그대로 올리기
+avoid_en:
+- Uploading Pixar character images as is
+swap:
+  keep:
+  - '''무한한 공간 저 너머로!'' 한국어판 표현'
+  change:
+  - 앞 상황 자막
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 한 팔을 위로 뻗는 동작에 맞춰 화면을 위로 밀어 올리고, 대사를 느낌표로 끝낸다.
+  example:
+    situation: 기말 D-3 선언
+    text: 무한한 공간 저 너머로!(사실 새벽 3시)
+    situation_en: Finals D-3 vow
+    text_en: To infinity and beyond! (it's 3 a.m.)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 픽사와 디즈니의 캐릭터와 음성에는 저작권이 있어요. 대사 자막은 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 버즈 라이트이어
+  works:
+  - 토이 스토리
+  situations:
+  - 호기
+  - 도전
+  - 시작
+  - 의욕
+  - 구호
+  see:
+  - 우주비행사
+  - 장난감
+  - 날아가는 포즈
+  - 팔 든 캐릭터
+  topic:
+  - 애니·만화
+  - 영화
+  - 말투·대사
+  from:
+  - 토이 스토리
+  - 픽사
+  find:
+  - 우주 장난감 구호
+  - 끝까지 가보자
+  - 한계를 넘어서
+  - 팔 들어 외치기
+  - 사기 올리는 외침
+  - 우주 비행 대사
+  - 호기로운 한마디
+  - 날아가는 포즈
+variants:
+- text: 무한한 공간 틴도우 저 너머로
+  note: 유튜브 영상 제목, 가운데에 다른 낱말을 끼워 넣음
+  src: https://www.youtube.com/watch?v=uilf_3y_r84
+  best: true
+  text_en: To infinity, Tindou, and beyond
+  note_en: YouTube title with another word slipped into the middle

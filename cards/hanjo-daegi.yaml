@@ -1,0 +1,104 @@
+id: hanjo-daegi
+name:
+  ko: 한조 대기 중
+  en: Hanzo Waiting (Overwatch)
+aliases:
+- 오버워치 한조 대기
+kind: line
+origin:
+  region: kr
+  source: 게임 〈오버워치〉 (2016) 한조 영웅 변경 대사
+  year: 2016
+  who: 한조(한신 성우)
+  line: 한조, 대기 중.
+  look: 활을 든 일본계 궁수 캐릭터가 무표정한 저음으로 출격을 알리는 게임 선택 화면
+  verified: web
+  src: https://namu.wiki/w/%ED%95%9C%EC%A1%B0(%EC%98%A4%EB%B2%84%EC%9B%8C%EC%B9%98)/%EB%8C%80%EC%82%AC
+  src2: https://namu.wiki/w/%EC%98%A4%EB%B2%84%EC%9B%8C%EC%B9%98(2016)/%EC%9A%A9%EC%96%B4
+fetch:
+  query:
+  - 한조 대기 중
+  - 오버워치 한조 대사
+  urls: []
+  local: null
+meaning: 남들이 뭐라 하든 하고 싶은 것을 고집할 때 하는 말
+explain: 게임 〈오버워치〉에서 영웅을 한조로 바꿀 때 나오는 대사다. 출시 초기부터 한조는 고르기만 해도 욕을 먹는 '트롤픽'의 대명사여서 이 대사 자체가 밈이 됐다. 팀 사정은 모른 척 내가
+  하고 싶은 것을 고를 때 쓴다.
+meaning_en: Said when stubbornly sticking with your own pick no matter what others say.
+emotion:
+- 체념
+- 고집
+- 무덤덤함
+- 웃김
+use_when:
+- 조별 과제 역할을 나눌 때 눈치 안 보고 쉬운 것부터 가져갈 때
+- 저녁 메뉴 정하는 단톡방에서 혼자 한 가지만 계속 밀 때
+- 다들 말리는데 꿋꿋이 민트초코를 고를 때
+- 게임 팀 조합이 무너지든 말든 원하는 캐릭터를 고를 때
+- 여행 일정 짜는데 가고 싶은 한 곳만 우길 때
+use_when_en:
+- Grabbing the easiest task without a care when the group splits up work
+- Pushing the same dinner option alone in the group chat
+- Sticking with mint chocolate while everyone objects
+- Locking in your favorite character no matter what the team needs
+- Insisting on one must-visit spot while planning a trip
+avoid:
+- 특정 플레이어나 친구를 악의적으로 몰아가는 괴롭힘 영상
+- 게임 음성 원본을 상업 광고에 무단 삽입
+avoid_en:
+- Harassing or piling on a specific teammate maliciously
+- Using the copyrighted game voice line in commercial ads
+swap:
+  keep:
+  - 낮고 담담하게 끊어 말하는 말투
+  - '''○○, 대기 중''이라는 문장 틀'
+  change:
+  - '''한조'' 자리에 내가 고집하는 것을 넣기'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 조용한 정적 뒤에 자막만 툭 띄우고 진지한 효과음 하나를 얹으면 엉뚱한 웃음이 살아난다.
+  example:
+    situation: 다들 말리는 메뉴를 혼자 주문하면서
+    text: 민초, 대기 중.
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2016-05
+risk:
+  level: low
+  note: 말투만 빌려 쓰는 건 괜찮지만 게임 음성과 캐릭터 이미지는 블리자드에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 한조
+  - 한신
+  works:
+  - 오버워치
+  situations:
+  - 대기
+  - 고집
+  - 마이웨이
+  - 게임
+  see:
+  - 활
+  - 궁수
+  - 선택 화면
+  topic:
+  - 게임
+  - 말투·대사
+  from:
+  - 오버워치
+  find:
+  - 오버워치 활쟁이 대사
+  - 누구 대기 중 드립
+  - 오버워치 트롤픽 밈
+  - 내 맘대로 고를 때 말

@@ -1,0 +1,112 @@
+id: sikppang-eonni
+name:
+  ko: 식빵언니
+  en: Bread Unnie (Kim Yeon-koung)
+aliases:
+- Bread Unnie
+- 김연경 식빵언니
+- 식빵 김연경
+kind: line
+origin:
+  region: kr
+  source: 2016 리우 올림픽 여자배구 중계 / 유튜브 〈식빵언니〉
+  year: 2016
+  who: 김연경
+  line: 식빵
+  look: 경기 중 공격이 빗나간 뒤 혼잣말하듯 강한 입모양을 짓는 장면에서 비롯된 별명
+  verified: web
+  src: https://namu.wiki/w/%EC%8B%9D%EB%B9%B5%EC%96%B8%EB%8B%88
+  src2: https://www.etnews.com/20180217000002
+fetch:
+  query:
+  - 식빵언니 김연경
+  - 김연경 식빵 유래
+  urls: []
+  local: null
+meaning: 욕 같은 입모양을 '식빵'이라 순화한 김연경의 별명
+explain: 2016년 리우 올림픽 여자배구 한일전에서 김연경이 공격 실수 뒤 욕하는 듯한 입모양을 하자, 누리꾼이 '식빵'이라고 순화해 붙인 별명이다. 2019년엔 본인이 같은 이름의 유튜브를 열었다.
+  욕 대신 '식빵'으로 분을 삭일 때 쓴다.
+meaning_en: Volleyball star Kim Yeon-koung's famous nickname, jokingly softening her caught-on-camera lip-reading
+  swear word from the 2016 Rio Olympics into 'white bread' (sikppang).
+emotion:
+- 통쾌함
+- 승부욕
+- 유쾌함
+use_when:
+- 아깝게 실수한 뒤 욕 대신 순한 말로 분을 삭일 때
+- 팀을 든든하게 이끄는 리더나 선배를 친근하게 부를 때
+- 게임에서 한 끗 차이로 져서 탄식이 튀어나올 때
+- 시험 문제를 잘못 읽고 아차 싶을 때
+use_when_en:
+- When you swallow a swear word after a frustrating mistake
+- When affectionately calling a fierce, dependable team leader
+- When you lose a match by a hair and blurt out a reaction
+- When you realize you misread an exam question right after turning it in
+avoid:
+- 어린이 대상 공식 안내문에서 욕설 연상이 불편한 자리
+- 중계 화면이나 선수 사진을 허락 없이 상업 광고에 쓰는 일
+avoid_en:
+- Formal children's materials where swear-word associations feel unfit
+- Using broadcast clips or athlete photos in commercial ads without permission
+swap:
+  keep:
+  - 욕설을 '식빵'으로 바꾼 유머
+  - 시원시원한 승부욕 이미지
+  change:
+  - 실수하거나 화나는 일상 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 자막으로 '식빵'을 띄울 때 실제 빵 그림을 잠깐 붙이면 순화 유머가 바로 전해진다.
+  example:
+    situation: 볼링에서 마지막 핀 하나만 남겼을 때
+    text: 아 진짜 식빵 굽게 만드네
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2016-08
+risk:
+  level: low
+  note: 별명 자체는 부담 없이 쓸 수 있지만, 실제 경기 영상이나 선수 사진은 권리를 확인해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김연경
+  works:
+  - 식빵언니
+  situations:
+  - 실수
+  - 승부욕
+  - 별명
+  - 순화
+  see:
+  - 배구 경기
+  - 코트
+  - 유튜브
+  - 입모양
+  topic:
+  - 스포츠
+  - 유튜버·스트리머
+  - 말투·대사
+  from:
+  - 식빵언니
+  find:
+  - 김연경 별명
+  - 리우 올림픽 배구 입모양
+  - 욕 대신 식빵
+  - 김연경 유튜브
+variants:
+- text: 한국의 김연경은 식빵언니
+  note: 도쿄 올림픽 당시 일본 언론 보도를 인용한 중앙일보 기사 제목
+  src: https://www.joongang.co.kr/article/24118444
+  text_en: Korea's Kim Yeon-koung is Bread Unnie
+  note_en: JoongAng Ilbo headline citing Japanese press coverage during the Tokyo Olympics

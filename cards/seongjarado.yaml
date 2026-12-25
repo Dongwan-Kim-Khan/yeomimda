@@ -1,0 +1,109 @@
+id: seongjarado
+name:
+  ko: 성자라도 상대하는 줄 알았나
+  en: Did you think you were fighting a saint?
+aliases:
+- 벤 베크맨 성자
+- 성자라도 상대하고 있는 줄 알았나
+- 성자라도 상대하고 있는 줄 알았냐
+- 비겁? 얼빠진 소리하고 있네
+kind: scene
+origin:
+  region: kr
+  source: 원피스 (만화 1권 / 애니)
+  year: 1997
+  who: 벤 베크맨
+  line: 성자라도 상대하고 있는 줄 알았나.
+  look: 해적단 부선장 벤 베크맨이 비겁하다고 따지는 산적을 보며 냉소적으로 받아치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%B2%A4%20%EB%B2%A0%ED%81%AC%EB%A7%A8
+  src2: https://m.blog.naver.com/ink2777/224485895475
+fetch:
+  query:
+  - 벤 베크맨 성자라도
+  - 聖者でも相手にしてるつもりか
+  urls:
+  - url: https://www.youtube.com/watch?v=JYWemWe_xBU
+    start: '1:23.0'
+    end: '1:30.9'
+    note: 산적에게 비겁하냐고 되묻는 벤 베크맨과 샹크스 일당
+  local: null
+meaning: 원래 선하지 않은 상대에게 도덕성을 기대하지 말라는 일침
+explain: 만화 〈원피스〉 1권에서 비겁하다고 따지는 산적에게 빨간 머리 해적단 부선장 벤 베크맨이 받아친 말이다. 해적에게 정정당당함을 기대하지 말라는 뜻이다. 커뮤니티에서 선역 캐릭터를 음해하거나
+  반칙·꼼수를 능청스럽게 넘길 때 쓴다.
+meaning_en: A line from One Piece's Benn Beckman reminding bandits that pirates are not saints, used online to joke
+  about dirty tricks or slander heroic characters.
+emotion:
+- 냉소
+- 능청
+- 통쾌
+use_when:
+- 게임에서 꼼수나 기습 전략으로 이긴 뒤 친구가 비겁하다고 따질 때
+- 착한 이미지였던 만화 캐릭터가 은근히 이기적으로 구는 장면을 볼 때
+- 주인공 편이 적보다 더 치사한 수를 써서 이기는 장면에 댓글을 달 때
+- 간지럼 안 태우기로 해 놓고 먼저 기습한 뒤 항의를 받았을 때
+use_when_en:
+- When a friend calls your sneaky gaming tactic unfair after you win
+- When a seemingly heroic fictional character acts selfishly
+- When commenting on heroes who win with a dirtier trick than the villain
+- When you break a no-tickling truce first and get complaints
+avoid:
+- 실제 사기나 폭력 피해를 당한 사람에게 조롱처럼 쓰는 댓글
+- 심각한 윤리 논란이 걸린 실제 인물 옹호
+avoid_en:
+- Comments mocking victims of real fraud or violence
+- Defending serious real-world ethical misconduct
+swap:
+  keep:
+  - 냉소적인 반문 말투
+  - 성자라는 대비 단어
+  change:
+  - 뒤에 오는 본업·정체 설명
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 우측 상단에 편집 앱 워터마크가 있는 비공식 클립이라 2차 편집 시 잘라 내거나 글자 밈으로 대체한다.
+  example:
+    situation: 보드게임에서 배신으로 우승하고 욕먹을 때
+    text: 성자라도 상대하고 있는 줄 알았나.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 만화·애니메이션 장면과 음성은 원작자와 제작사에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 벤 베크맨
+  - 샹크스
+  works:
+  - 원피스
+  situations:
+  - 반칙
+  - 게임 승리
+  - 음해
+  - 일침
+  see:
+  - 해적단
+  - 비웃는 얼굴
+  - 애니메이션
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 원피스
+  find:
+  - 원피스 해적 비겁 대사
+  - 벤 베크맨 1화 명대사
+  - 착한 사람인 줄 알았나
+  - 산적 참교육 대사

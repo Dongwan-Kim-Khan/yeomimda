@@ -1,0 +1,117 @@
+id: sindon-useum
+name:
+  ko: 신돈 웃음
+  en: Shin Don's Laugh (Staccato laugh)
+aliases:
+- 하하창민
+- 신돈 하하하하하
+- 손창민 웃음
+kind: scene
+origin:
+  region: kr
+  source: 신돈 (MBC 드라마) 3화
+  year: 2005
+  who: 신돈(손창민 분)
+  line: 하하하하하하하
+  look: 숲속에서 장발 승려 차림의 신돈이 고개를 젖히며 크게 웃는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%EC%8B%A0%EB%8F%88(%EB%93%9C%EB%9D%BC%EB%A7%88)
+  src2: https://www.imbc.com/broad/tv/drama/netizenfun/newstalk/1475163_14215.html
+fetch:
+  query:
+  - 신돈 손창민 웃음
+  - 신돈 하하하하하
+  urls:
+  - url: https://www.youtube.com/watch?v=GI5miqAlB0s
+    start: '0:00.0'
+    end: '0:03.8'
+    note: 숲속에서 신돈(손창민)이 고개를 젖히며 '하하하하하' 크게 웃는 장면
+  local: null
+meaning: 끊어 치듯 미친 듯이 터뜨리는 사극 웃음
+explain: 2005년 MBC 드라마 〈신돈〉 3화의 숨바꼭질 장면에서 신돈(손창민)이 처음 보여 준 끊어 웃는 폭소다. 네티즌들이 '하하창민'이라 부르며 다이어트 패러디 사진 등을 만들었다. 황당해서
+  웃음이 터지거나 대놓고 비웃을 때 쓴다.
+meaning_en: A wild, staccato burst of laughter from a historical drama.
+emotion:
+- 광기
+- 헛웃음
+- 과장
+use_when:
+- 시험 직전 범위가 두 배로 늘었다는 공지를 보고 헛웃음 날 때
+- 연휴 끝나기 10분 전 시계를 보고 어이없어 웃음이 터질 때
+- 다이어트 결심한 친구가 야식을 시킨 장면을 놀릴 때
+- 게임에서 허무한 버그로 전멸하고 해탈한 듯 웃을 때
+- 월요일 아침 알림이 울린 순간 정신이 혼미해질 때
+use_when_en:
+- When the professor doubles the exam scope right before test day and you just laugh
+- When you check the clock ten minutes before the holiday ends
+- When teasing a friend who swore they'd diet and then ordered late-night food
+- When a ridiculous game bug wipes your team and you laugh in surrender
+- When Monday morning's alarm goes off and your brain short-circuits
+avoid:
+- 진짜 슬픈 사고나 누군가의 실패를 악의적으로 조롱하는 영상
+- 상업 광고나 공모전에 방송 장면을 허가 없이 그대로 넣는 편집
+avoid_en:
+- Maliciously mocking real tragedies or someone's genuine misfortune
+- Reusing the broadcast clip in commercial ads or contests without permission
+swap:
+  keep:
+  - 고개 젖힌 클로즈업과 끊어 치는 '하하하하' 소리
+  change:
+  - 웃음 앞에 붙이는 황당한 상황
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 3~4초 클로즈업 구간을 원음 그대로 끼워 넣는다. 앞의 황당한 상황을 1초 먼저 보여 주면 타격감이 산다.
+  example:
+    situation: 지갑 잃어버린 줄 알았는데 손에 들고 있던 걸 깨달았을 때
+    text: 하하하하하하하
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2005-10
+risk:
+  level: high
+  note: 방송 드라마 장면이라 저작권은 MBC에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 손창민
+  works:
+  - 신돈
+  situations:
+  - 헛웃음
+  - 황당
+  - 해탈
+  - 비웃음
+  - 광기
+  see:
+  - 사극
+  - 승려
+  - 숲
+  - 폭소 클로즈업
+  topic:
+  - 드라마
+  - 표정 짤
+  - 효과음
+  from:
+  - 신돈
+  find:
+  - 손창민 웃음소리
+  - 사극 미친 웃음 짤
+  - 하하창민
+  - 언제까지 그따위로 살텐가 드라마
+  - 고개 젖히고 웃는 사극
+variants:
+- text: 네 살을 봐라 하하하하
+  note: 2005년 스포츠조선 기사에 소개된 다이어트 패러디 문구
+  src: https://www.imbc.com/broad/tv/drama/netizenfun/newstalk/1475163_14215.html
+  text_en: Look at your fat, hahahahaha
+  note_en: 2005 diet-joke meme caption reported in Sports Chosun / MBC

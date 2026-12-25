@@ -1,0 +1,144 @@
+id: crying-jordan
+name:
+  ko: 우는 조던
+  en: Crying Jordan
+aliases:
+- Crying Michael Jordan
+- Sad Michael Jordan
+kind: image
+origin:
+  region: global
+  source: 마이클 조던 명예의 전당 연설 사진(2009), 밈 2012
+  year: 2012
+  who: 마이클 조던
+  line: null
+  look: 우는 조던 얼굴을 다른 사람 얼굴에 합성
+  verified: checked
+  src: https://knowyourmeme.com/memes/crying-michael-jordan
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=XLzBMGXfK4c
+    start: '0:59.5'
+    end: '1:04.0'
+    note: OfficialHoophall(공식) — 2009 농구 명예의 전당 연설(23분). 0:41부터 울기 시작하고 눈물 맺힌 얼굴로 고개를 숙인 샷이 1:00~1:03에 나옴.
+  - url: https://media.giphy.com/media/t5qY8FyyM85a0/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Golden State Warriors Michael Jordan Crying GIF'
+  local: null
+template:
+  url: https://i.imgflip.com/148i47.jpg
+  page: https://imgflip.com/meme/67581367/Michael-Jordan-Crying
+  file: cache/_templates/crying-jordan.jpg
+  size:
+  - 900
+  - 900
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: 우는 조던 고해상도(900x900) 빈 틀.
+meaning: 패배·실패한 사람
+explain: 마이클 조던이 명예의 전당 연설에서 우는 사진을 다른 사람 얼굴에 합성한 밈. 2012년경 퍼졌고 진 쪽이나 실패한 쪽을 나타낼 때 쓴다.
+meaning_en: The face of someone who lost or failed.
+emotion:
+- 패배
+- 슬픔
+- 조롱
+use_when:
+- 진 쪽, 망한 쪽 얼굴
+- 응원하던 팀이 마지막 경기에서 역전패했을 때
+- 로또 번호가 딱 하나 차이로 빗나갔을 때
+- 공모전에 낸 작품이 1차에서 바로 탈락했을 때
+use_when_en:
+- The losing or failed side's face
+- When your team loses in a last-minute comeback
+- When your lottery numbers miss by exactly one
+- When your contest entry gets cut in the first round
+avoid:
+- 마이클 조던 본인을 조롱하는 용도로 쓰기
+- 친구 얼굴 합성을 동의 없이 올리기
+- 옛날 밈인데 요즘 유행처럼 쓰기
+avoid_en:
+- Using it to mock Michael Jordan himself
+- Posting an edit of a friend's face without their consent
+- Using it as if it were a current trend
+swap:
+  keep:
+  - 우는 얼굴 합성
+  change:
+  - 합성할 대상
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 주인공 칸에 2초. 진 쪽 얼굴에만 우는 얼굴을 합성한다. 소리 없음. 낡은 밈이라 사용 전 알린다.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 실존 인물 사진이라 초상 문제를 조심하세요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 마이클 조던
+  works:
+  - 2009 농구 명예의 전당 헌액 연설(2009-09-11)
+  situations:
+  - 패배
+  - 실패
+  - 응원팀 졌을 때
+  - 슬픔
+  - 합성 얼굴
+  - 좌절
+  see:
+  - 우는 얼굴
+  - 농구
+  topic:
+  - 스포츠
+  - 표정 짤
+  - 인터넷 문화
+  - 영어권 밈
+  from:
+  - NBA
+  - 농구
+  find:
+  - 눈물 흘리는 농구 선수
+  - 합성 우는 얼굴
+  - 실패한 사람 얼굴
+  - 패배 짤
+  - 남의 얼굴에 붙이는 눈물
+  - 슬픈 선수 연설
+  - 졌을 때 짤
+  - 얼굴 합성 놀림
+variants:
+- text: 조던 우는 짤 쓰고 싶은데 쓸 기회가 없노 ㅋㅋ
+  note: 디시 NBA 갤러리 글 제목, 진 팀을 놀릴 때 쓰는 짤이라 쓸 일을 기다림
+  src: https://gall.dcinside.com/board/view/?id=nba&no=4389175
+  best: true
+  text_en: I want to use the crying Jordan pic but never get the chance lol
+  note_en: DC Inside NBA board title; waiting for a team to lose
+- text: United are basically relegated atp
+  note: 'imgflip 짤: 축구팀 강등 위기에 우는 조던'
+  src: https://imgflip.com/i/b8jkdc
+  note_en: 'imgflip: Jordan crying over a team''s relegation scare'
+- text: Why / Did I buy the Bobcats?
+  note: 2012-04-23 MemeCrunch에 올라온 'Sad Michael Jordan' 이미지 매크로 캡션
+  src: https://knowyourmeme.com/memes/crying-michael-jordan
+  note_en: 'Know Your Meme: 2012-04-23 ''Sad Michael Jordan'' macro on MemeCrunch'
+- text: When You Make A good Meme; But It Only gets 1 Upvote
+  note: imgflip 짤
+  src: https://imgflip.com/i/5c0p6s
+  note_en: imgflip meme
+- text: how it feels when your best friend moves away/ switches schools
+  note: imgflip 짤
+  src: https://imgflip.com/i/aroe7v
+  note_en: imgflip meme

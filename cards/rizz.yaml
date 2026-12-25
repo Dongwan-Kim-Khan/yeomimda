@@ -1,0 +1,128 @@
+id: rizz
+name:
+  ko: 리즈
+  en: Rizz
+aliases:
+- unspoken rizz
+- rizz up
+- to rizz up
+kind: line
+origin:
+  region: global
+  source: Kai Cenat 방송으로 확산
+  year: 2023
+  who: 카이 시냇(Kai Cenat)
+  line: null
+  look: null
+  verified: web
+  src: https://namu.wiki/w/Rizz
+fetch:
+  query:
+  - rizz meaning
+  - unspoken rizz
+  - W rizz
+  urls: []
+  local: null
+meaning: 이성의 마음을 끄는 말솜씨와 매력
+explain: 영어 charisma를 줄인 말로, 이성을 꼬시는 능력을 뜻한다. 방송인 카이 시냇이 쓰면서 유행했고 2023년 옥스퍼드 올해의 단어로 뽑혔다. 말없이 분위기만으로 끌면 'Unspoken
+  Rizz'라고 한다. 누가 능숙하게 호감을 살 때 쓴다.
+meaning_en: Charm and smooth talk that wins someone over
+emotion:
+- 매력
+- 플러팅
+- 자신감
+use_when:
+- 소개팅에 나간 친구가 첫마디로 상대를 빵 터뜨릴 때
+- 카페 손님이 알바생에게 능청스럽게 말을 걸어 웃음을 받아낼 때
+- 말수 없는 복학생이 눈인사만 했는데 번호를 물어보는 사람이 생길 때
+- 게임에서 처음 만난 사람과 한 판 만에 친구 추가까지 할 때
+use_when_en:
+- When your friend cracks up their blind date with the very first line
+- When a customer smoothly makes the barista smile
+- When a quiet returning student just nods and someone asks for their number
+- When a friend gets a stranger's friend request after one match
+avoid:
+- 이성에게 압박·접근을 정당화하는 쪽으로 쓰기
+- 낱말 뜻 설명 없이 쓰기
+- 실제 연애 상대를 평가하듯 쓰기
+avoid_en:
+- Using it to justify pressuring or approaching someone you like
+- Using the word without explaining what it means
+- Using it as if rating a real dating partner
+swap:
+  keep:
+  - 단어 rizz
+  change:
+  - 대상 인물
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 매력 있게 말 거는 컷 직후 박에 얹는다. 무음.
+  example:
+    situation: 과팅에서 말 잘하는 친구
+    text: rizz 장난 아님
+    situation_en: A smooth-talking friend at a group blind date
+    text_en: That rizz is no joke
+tts:
+  ok: true
+  read: '**리즈** 있다~'
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 카이 시냇(Kai Cenat)
+  - 톰 홀랜드
+  works: []
+  situations:
+  - 이성 유혹
+  - 카리스마
+  - 연애
+  - 플러팅
+  - 꼬시기
+  - 외모
+  topic:
+  - 영어권 밈
+  - 줄임말·신조어
+  - 연애
+  find:
+  - 꼬시는 능력
+  - 이성 매력
+  - 플러팅 잘하는 사람
+  - 카리스마
+  - 올해의 단어
+  - 썸 타는 기술
+  - 말발
+variants:
+- text: 잼민이 Rizz 가 좀 있네
+  note: 디시 해외축구 갤러리 글 제목(2023)
+  src: https://gall.dcinside.com/board/view/?id=football_new8&no=2025014
+  best: true
+  text_en: That little kid has some rizz
+  note_en: DC overseas football board post title (2023)
+- text: W RIZZ
+  note: 2021-07-09 Kai Cenat 트윗(좋아요 8,600+), 매력이 통했을 때 붙이는 대표 표현
+  src: https://knowyourmeme.com/sensitive/memes/rizz-unspoken-rizz
+  note_en: 2021-07-09 Kai Cenat tweet (8,600+ likes)
+- text: Imma be on silky’s stream tonight IRL let’s see who really got RIZZ….
+  note: 2021-06-11 트위치 스트리머 Kai Cenat이 온라인에 처음 남긴 'rizz' 트윗
+  src: https://knowyourmeme.com/sensitive/memes/rizz-unspoken-rizz
+  note_en: 2021-06-11 Kai Cenat's first 'rizz' tweet
+- text: Unspoken Rizz
+  note: 2021-09-01 Duke Dennis 트윗에서 처음 확산된 파생 표현(말 안 해도 통하는 매력)
+  src: https://knowyourmeme.com/sensitive/memes/rizz-unspoken-rizz
+  note_en: 'Know Your Meme: 2021-09-01 Duke Dennis tweet, spin-off (unspoken charm)'
+- text: unspoken rizz가 몸에서 뿜어져나와 끝붕이들의 마음을 사로잡을 수 있을거라 생각한다.
+  note: 디시 '오빠는 끝' 갤러리 글 본문(2023). 애니 캐릭터 매력을 말하며 씀
+  src: https://gall.dcinside.com/mgallery/board/view/?id=onii&no=44652
+  text_en: I think the unspoken rizz radiating from them will win fans' hearts
+  note_en: DC anime board post (2023) about a character

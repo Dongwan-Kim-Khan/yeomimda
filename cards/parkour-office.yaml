@@ -1,0 +1,110 @@
+id: parkour-office
+name:
+  ko: 파쿠르! (Parkour!)
+  en: Parkour! (The Office)
+aliases:
+- 더 오피스 파쿠르
+- 마이클 스콧 파쿠르
+kind: scene
+origin:
+  region: global
+  source: 더 오피스 (NBC 드라마) 시즌 6 1화 〈Gossip〉
+  year: 2009
+  who: 마이클 스콧(스티브 카렐 분)
+  line: Parkour!
+  look: 사무실 소파 위로 어설프게 굴러 넘어가며 'Parkour!'라고 외치는 장면
+  verified: checked
+  src: https://knowyourmeme.com/memes/parkour-the-office
+  src2: https://www.denofgeek.com/tv/the-office-updates-a-fan-favorite-scene/
+fetch:
+  query:
+  - The Office Parkour cold open
+  - 더 오피스 파쿠르
+  urls:
+  - url: https://www.youtube.com/watch?v=6VhnU3_-KUY
+    start: '0:02.0'
+    end: '0:06.6'
+    note: 마이클 스콧이 사무실 소파 위로 어설프게 굴러 넘으며 'Parkour!'라고 외치는 장면
+  local: null
+meaning: 어설픈 동작이나 급격한 상황 변화를 거창하게 외치는 표현
+explain: 2009년 9월 방영된 미국 드라마 〈더 오피스〉 시즌 6 1화 오프닝에서 지점장 마이클 스콧(스티브 카렐)이 소파를 어설프게 굴러 넘고 'Parkour!'라고 외치는 장면이다. 2019년
+  1월부터 레딧에서 짤로 크게 퍼졌다. 상황이 확확 바뀌거나 어설픈 동작을 멋진 척 넘길 때 쓴다.
+meaning_en: From The Office season 6 premiere (2009), where Michael Scott clumsily rolls over a couch shouting 'Parkour!',
+  used for rapid swings or awkward attempts.
+emotion:
+- 엉뚱함
+- 허세
+- 웃김
+use_when:
+- 오전에 봄 날씨였다가 오후에 폭설이 쏟아질 때
+- 기분 좋았다가 과제 공지 하나에 바로 우울해질 때
+- 책상 위 물건을 어설프게 건너뛰려다 걸려 넘어졌을 때
+- 성적이나 코인 그래프가 위아래로 정신없이 오르내릴 때
+use_when_en:
+- When the weather jumps from spring warmth to a snowstorm in one afternoon
+- When your mood crashes instantly after one assignment notification
+- When awkwardly hopping over a chair and pretending it looked cool
+- When a grade or chart swings wildly up and down
+avoid:
+- 실제로 크게 다친 낙상 사고 영상
+- 상업 광고에 드라마 원본 클립을 허가 없이 쓰기
+avoid_en:
+- Clips of real serious falls or injuries
+- Using the TV clip in commercial ads without licensing
+swap:
+  keep:
+  - 어설픈 구르기 동작
+  - 자신만만하게 외치는 'Parkour!'
+  change:
+  - 오가는 두 상태나 상황
+  - 소파 대신 넘어가는 대상
+edit:
+  layout: hero
+  sec: 4.5
+  audio: original
+  note: 극단적으로 다른 두 장면을 1초 간격으로 붙인 뒤 구르며 외치는 2초 컷으로 마무리한다.
+  example:
+    situation: 아침엔 반팔이었는데 퇴근길엔 패딩이 필요할 때
+    text: Parkour!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2019-01
+risk:
+  level: high
+  note: 미국 드라마 장면이라 저작권은 방송사와 제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 스티브 카렐
+  - 마이클 스콧
+  works:
+  - 더 오피스
+  situations:
+  - 급변
+  - 감정 기복
+  - 어설픈 행동
+  - 허세
+  see:
+  - 사무실
+  - 소파
+  - 구르기
+  - 양복 남자
+  topic:
+  - 드라마
+  - 영어권 밈
+  - 말투·대사
+  - 회사
+  from:
+  - 더 오피스
+  find:
+  - 소파 구르면서 파쿠르 외치는 짤
+  - 더 오피스 사무실 점프
+  - 스티브 카렐 파쿠르
+  - 기분 왔다 갔다 파쿠르 밈

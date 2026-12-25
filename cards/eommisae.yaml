@@ -1,0 +1,114 @@
+id: eommisae
+name:
+  ko: 엄미새
+  en: Eommisae (crazy about mom)
+aliases:
+- ○미새
+- 언미새
+- 동미새
+kind: line
+origin:
+  region: kr
+  source: 온라인 커뮤니티·SNS 신조어 ('~에 미친 새끼')
+  year: 2025
+  who: 특정 출처 없음(온라인 신조어)
+  line: 엄미새
+  look: (글자·말투 신조어. '엄마에 미친 새끼'의 줄임말이지만 긍정적·친근한 애정 표현으로 쓰임)
+  verified: web
+  src: https://www.etoday.co.kr/news/view/2588242
+  src2: https://www.careet.net/1910
+fetch:
+  query:
+  - 엄미새 뜻 ○미새
+  urls: []
+  local: null
+meaning: 엄마를 유난히 좋아하고 붙어 지내는 사람
+explain: '''엄마에 미친 새끼''를 줄인 말로, 엄마와 유독 친하고 일상을 자주 나누는 사람을 뜻한다. 예전 ''마마보이''와 달리 스스로 자랑하듯 부른다. 언니·동생을 향한 ''언미새'',
+  ''동미새''로도 바꿔 쓰며, 가족 사랑을 유쾌하게 드러낼 때 쓴다.'
+meaning_en: Someone who is crazy about their mom and spends a lot of time with her
+emotion:
+- 애정
+- 친근함
+- 유쾌함
+- 공감
+use_when:
+- 주말마다 친구 대신 엄마와 카페나 쇼핑을 다니는 일상을 올릴 때
+- 최근 통화 목록이 전부 엄마나 언니로 채워진 캡처를 공유할 때
+- 자신이 유독 좋아하는 가족·취미 대상을 거칠지만 애정 어리게 표현할 때
+- SNS의 '엄미새 테스트' 점수를 친구나 엄마에게 보내며 놀 때
+use_when_en:
+- When posting about hanging out at cafes or shopping with your mom every weekend
+- When sharing a screenshot of a call log filled only with mom or a sister
+- When playfully bragging about being obsessed with a favorite family member
+- When sending your 'eommisae test' score to friends or your mom
+avoid:
+- 비속어가 그대로 담긴 말이라 공식 안내문·학교 보고서·업무 메일에 넣는 일
+- '''○미새'' 꼴을 남을 깎아내리는 욕처럼 던지는 상황'
+- 어르신이나 가족 앞에서 어원의 욕설을 설명 없이 그대로 말해 불쾌감을 주는 일
+avoid_en:
+- Using the slang in formal notices, school papers, or work emails because of the embedded profanity
+- Throwing the '-misae' form at someone as an insult
+- Saying it aloud to older relatives who may only hear the swear word in its origin
+swap:
+  keep:
+  - '''○미새'' 어미와 유쾌한 과장 톤'
+  change:
+  - 앞 글자(엄마, 언니, 동생 등)에 들어갈 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 영상 제목이나 자막에 쓸 때는 듣는 연령대를 고려해 뜻을 함께 풀거나 부드러운 톤의 영상에만 붙인다.
+  example:
+    situation: 자취방에서 주말마다 본가에 내려가는 대학생 브이로그 제목
+    text: 주말 100% 본가 출석하는 엄미새의 하루
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 어원에 '새끼'라는 욕설이 들어 있어 어른이나 공식 자리에서는 조심해서 써야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 가족
+  - 엄마
+  - 일상 공유
+  - 테스트
+  see:
+  - 신조어
+  - 채팅
+  - 테스트
+  topic:
+  - 줄임말·신조어
+  - 가족
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 온라인 커뮤니티
+  find:
+  - 엄마에 미친 줄임말
+  - 엄마랑 제일 친한 신조어
+  - 언미새 동미새 뜻
+  - 엄미새 테스트
+variants:
+- text: 언미새
+  note: 언니를 유난히 좋아하는 사람
+  src: https://www.etoday.co.kr/news/view/2588242
+  text_en: Eonmisae
+  note_en: Someone crazy about their older sister
+- text: 동미새
+  note: 동생을 유난히 좋아하는 사람
+  src: https://www.etoday.co.kr/news/view/2588242
+  text_en: Dongmisae
+  note_en: Someone crazy about their younger sibling

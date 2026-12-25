@@ -1,0 +1,106 @@
+id: opium-bird
+name:
+  ko: 오피움 버드
+  en: Opium Bird (Meme from 2027)
+aliases:
+- Opium Bird
+- 이로션 버드
+- Erosion Bird
+- 러캄핏 버드
+kind: image
+origin:
+  region: global
+  source: 홍찬희(Seoul the Soloist) AI 이미지·DreVFX 틱톡 영상
+  year: 2023
+  who: 오피움 버드(AI 생성 캐릭터)
+  line: null
+  look: 눈보라 치는 설산에 서 있는 키 크고 흰 털투성이 새 괴생명체
+  verified: web
+  src: https://visla.kr/article/etc/233903/
+  src2: https://knowyourmeme.com/memes/erosion-bird-opium-bird
+fetch:
+  query:
+  - 오피움 버드
+  - Opium Bird 2027
+  - 다음 주면 이해된다는 밈
+  urls: []
+  local: null
+meaning: 정체불명 AI 괴생명체를 미래의 유행이라고 우기는 밈
+explain: 2023년 바밍타이거 소속 홍찬희가 올린 AI 이미지를 바탕으로 DreVFX가 9월에 영상을 만들며 퍼진 흰 새 괴생명체다. '이건 2027년 밈이라 넌 이해 못 한다'는 농담이 붙었다.
+  난해한 짤을 미래의 유행인 척 던지거나, 2027년을 앞두고 다시 꺼낼 때 쓴다.
+meaning_en: A towering white AI-generated bird creature jokingly billed as a 'meme from 2027 that you won't understand
+  yet.'
+emotion:
+- 황당
+- 기괴
+- 장난
+use_when:
+- 맥락 없는 이상한 짤을 단톡방에 던지고 설명을 거부할 때
+- 연말마다 예전에 '몇 년 뒤 밈'이라고 떠돌던 떡밥을 다시 꺼낼 때
+- 친구들이 이해 못 한 내 취향을 '시대를 앞섰다'고 우길 때
+- AI로 만든 기묘한 생물 사진에 가짜 다큐 설정을 붙일 때
+use_when_en:
+- When you drop a surreal image in a group chat and refuse to explain it
+- When a new year approaches and an old 'future meme' resurfaces
+- When you claim your odd taste is just ahead of its time
+- When you add fake documentary lore to a bizarre AI-generated creature
+avoid:
+- 실제로 발견된 신종 동물이나 뉴스 사진처럼 속이는 글
+- 상업 디자인에 원작자 허락 없이 이미지 그대로 쓰기
+avoid_en:
+- Presenting the image as a real discovered species or news photo
+- Reusing the creator's artwork commercially without permission
+swap:
+  keep:
+  - 설산의 거대한 흰 새 + 미래 밈이라는 능청
+  change:
+  - 연도나 엉뚱한 세계관 설명
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 진지한 분위기 BGM 위에 흰 새 이미지를 천천히 확대하며 '2027년 밈' 자막만 올린다.
+  example:
+    situation: 아무 설명 없이 난해한 과제 시안을 팀 단톡에 올릴 때
+    text: 이건 2027년 감성이라 지금은 이해 못 함
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2023-09
+risk:
+  level: mid
+  note: 창작자의 AI 이미지와 편집 영상이 원본이라 상업적으로 쓸 땐 출처와 이용 범위를 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 홍찬희
+  - DreVFX
+  works: []
+  situations:
+  - 이해 불가
+  - 미래 드립
+  - 연말 회상
+  - AI 괴생명체
+  see:
+  - 설산
+  - 흰 새 괴물
+  - 거대한 털 코트
+  topic:
+  - 영어권 밈
+  - AI·기술
+  - 표정 짤
+  - 인터넷 문화
+  from:
+  - 틱톡
+  - DreVFX
+  find:
+  - 2027년 밈이라 아직 이해 못 하는 짤
+  - 눈 덮인 산에 서 있는 하얀 새 괴물
+  - AI로 만든 새 괴생명체
+  - 다음 주면 이해된다는 밈

@@ -1,0 +1,114 @@
+id: chwijon
+name:
+  ko: 취존
+  en: Respect personal taste (Chwijon)
+aliases:
+- 취향 존중
+- 취향입니다 존중해주시죠
+- 개취존중
+kind: line
+origin:
+  region: global
+  source: 일본 방송 장면 합성 짤·한국 온라인 커뮤니티
+  year: null
+  who: null
+  line: 취향입니다. 존중해주시죠.
+  look: 남의 독특한 호불호를 옹호하거나 방어할 때 쓰는 짧은 문구
+  verified: web
+  src: https://namu.wiki/w/%EC%B7%A8%EC%A1%B4
+  src2: https://h21.hani.co.kr/arti/culture/culture_general/43525.html
+fetch:
+  query:
+  - 취존
+  - 취향입니다 존중해주시죠
+  urls: []
+  local: null
+meaning: 서로 다른 취향과 기호를 인정하자는 표현
+explain: '''취향 존중''의 줄임말이다. 일본 다키마쿠라 개발자의 사업 설명 장면 사진에 누군가 ''오타쿠라뇨. 불쾌하군요. 취향입니다. 존중해주시죠.'' 문구를 붙인 짤이 한국 커뮤니티에 퍼지며
+  자리 잡았다. 한겨레21 기사도 온라인에서 논쟁을 멈추는 말로 다뤘다. 음식·덕질·패션처럼 호불호가 갈릴 때 쓴다.'
+meaning_en: Short for 'respecting tastes,' popularized by a captioned Japanese pitch-show meme and used to defend
+  personal preferences.
+emotion:
+- 당당함
+- 능청
+- 방어
+use_when:
+- 민트초코나 파인애플 피자를 좋아한다고 친구들이 놀릴 때
+- 특이한 최애 캐릭터 굿즈를 동료에게 들켰을 때
+- 여행지 숙소를 고르며 서로 원하는 분위기가 다를 때
+- 남자친구의 독특한 양말 패션을 보고 그냥 넘어가기로 했을 때
+use_when_en:
+- When friends tease you for liking mint chocolate or pineapple pizza
+- When coworkers spot your quirky favorite character merch
+- When travel buddies want completely different kinds of hotels
+- When you decide to accept your partner's unusual socks
+avoid:
+- 남에게 피해를 주는 행동을 취향으로 덮는 상황
+- 방송에서 원본 일본인 사진을 무단 삽입하는 편집
+avoid_en:
+- Excusing harmful behavior as a personal preference
+- Dropping the original Japanese broadcast image without rights
+swap:
+  keep:
+  - 다름을 인정하자는 말투
+  change:
+  - 존중해 달라는 취향 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 호불호 갈리는 물건을 크게 비춘 뒤 진지한 글꼴로 한 줄만 넣는다.
+  example:
+    situation: 탕수육 소스 부어 먹는 걸 보고 친구가 정색했을 때
+    text: 취향입니다. 존중해주시죠.
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 줄임말 자체는 부담 없이 쓸 수 있지만, 원조 합성 짤의 사진은 초상권·방송권 문제가 있을 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 호불호
+  - 취향 논쟁
+  - 덕질
+  - 음식
+  see:
+  - 자막
+  - 댓글
+  - 두 글자
+  topic:
+  - 줄임말·신조어
+  - 일본 밈
+  - 덕질
+  - 음식
+  from:
+  - 일본 방송 합성 짤
+  - 온라인 커뮤니티
+  find:
+  - 취향 존중 두 글자
+  - 오타쿠라뇨 불쾌하군요 짤
+  - 호불호 존중해 달라 신조어
+  - 싫존주의 원래 말
+variants:
+- text: 존중입니다 취향해 주시죠
+  note: 두 단어 자리를 바꾼 패러디 문구
+  src: https://namu.wiki/w/%EC%B7%A8%EC%A1%B4
+  text_en: It's respect, please taste it.
+  note_en: Word-swap parody
+- text: 싫존주의
+  note: 싫어하는 취향도 존중하자는 파생어
+  src: https://namu.wiki/w/%EC%B7%A8%EC%A1%B4
+  text_en: Respect for disliking (Siljonjuui)
+  note_en: Derived term for respecting dislikes

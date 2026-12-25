@@ -1,0 +1,132 @@
+id: dopaming
+name:
+  ko: 도파밍
+  en: Dopaming (dopamine + farming)
+aliases:
+- dopaming
+- 도파민 파밍
+- 도파민 중독
+- 트렌드 코리아 2024 도파밍
+kind: line
+origin:
+  region: kr
+  source: 서울대 김난도 교수팀 '트렌드 코리아 2024' (2023-10-12 출간) 키워드
+  year: 2023
+  who: 김난도 교수팀
+  line: 도파밍
+  look: 쇼츠·릴스를 끝없이 넘기는 화면, 자극적인 콘텐츠를 모으듯 소비하는 장면에 자막으로 쓴다.
+  verified: checked
+  src: https://onmeme.com/dopaming
+  src2: https://www.nocutnews.co.kr/news/6099454
+fetch:
+  query:
+  - 도파밍 뜻
+  - 트렌드 코리아 2024 도파밍
+  urls:
+  - url: https://www.youtube.com/watch?v=PzXbCNtDTag
+    start: '0:05.2'
+    end: '0:14.0'
+    note: 자막 '도파밍은…  도파민(Dopamine)과 게임에서 아이템이나 재화를 모으는 파밍(Farming)의 합성어입니다' (0:01.8에는 '21. 도파밍(Dopaming)' 타이틀)
+  local: null
+meaning: 아이템 모으듯 재미와 자극을 찾아다니는 일
+explain: 쾌감과 관련된 '도파민'에 게임에서 아이템을 모으는 '파밍'을 붙인 말이다. 책 '트렌드 코리아 2024'가 꼽은 키워드로 널리 알려졌고, 숏폼을 끝없이 넘기는 모습이 대표 사례다. 자극거리를
+  계속 찾아 헤매는 나를 말할 때 쓴다.
+meaning_en: Hunting for fun and stimulation like farming items in a game.
+emotion:
+- 중독
+- 자조
+- 자극 추구
+use_when:
+- 5분 쉬려고 켠 쇼츠를 새벽 두 시까지 넘기고 있을 때
+- 시험 끝난 날 놀 거리를 하루에 다섯 개 잡을 때
+- 수업이 심심해 단톡방 다섯 곳을 번갈아 들여다볼 때
+- 연애 프로와 게임과 야구를 동시에 틀어 놓았을 때
+use_when_en:
+- When a five-minute break of shorts lasts until 2 a.m.
+- When you book five plans for the day exams end
+- When a dull class has you cycling through group chats
+- When a dating show, a game and baseball are all on at once
+avoid:
+- 실제 중독·치료 문제를 가볍게 놀리는 용도
+avoid_en:
+- Making light of real addiction or treatment issues
+swap:
+  keep:
+  - '''도파민+파밍'' 조어'
+  change:
+  - 파밍하는 대상(릴스·쇼핑 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 릴스 넘기는 엄지를 빠르게 이어 붙이고 넘길 때마다 게임 아이템 획득 소리를 넣는다.
+  example:
+    situation: 기말 D-3 릴스 정주행
+    text: 도파밍 중
+    situation_en: Finals D-3, binge-watching reels
+    text_en: 도파밍 (dopamine farming)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김난도
+  works:
+  - 트렌드 코리아 2024
+  situations:
+  - 숏폼
+  - 중독
+  - 소비
+  - 시험기간
+  - 자조
+  see:
+  - 스마트폰
+  topic:
+  - 스마트폰·메신저
+  - 줄임말·신조어
+  - 게임
+  - 인터넷 문화
+  from:
+  - 트렌드 코리아
+  find:
+  - 숏츠 계속 넘기기
+  - 자극 찾아다니기
+  - 도파민 중독
+  - 릴스 무한 스크롤
+  - 재미 모으기
+  - 끊임없이 넘김
+  - 자극적인 영상 소비
+  - 쉴 새 없이 보는 폰
+variants:
+- text: 니아 경기 도파밍 오지긴했다
+  note: 디시 버츄얼 갤러리 글 제목, 언더독 경기가 짜릿했다는 말
+  src: https://gall.dcinside.com/mini/board/view/?id=virtual123&no=2255926
+  best: true
+  text_en: The Nia match was seriously good 도파밍 (dopamine farming)
+  note_en: DC VTuber gallery title; an underdog match was thrilling
+- text: 2026학년도 하계 도파밍 리더십 캠프
+  note: 강원대 학과 공지 제목에 쓰인 기관 사례(2026-07-21)
+  src: https://onmeme.com/dopaming
+  text_en: 2026 summer 도파밍 (dopamine-farming) leadership camp
+  note_en: Kangwon Nat'l Univ. department notice title (2026-07-21)
+- text: 일상물은 도파밍이 안도라 너무 슴슴해
+  note: 디시 헤드폰 갤러리, 일상물 애니가 자극이 없어 심심하다는 글
+  src: https://gall.dcinside.com/mgallery/board/view/?id=newheadphone&no=2658653
+  text_en: Slice-of-life shows give no 도파밍 (dopamine farming), way too bland
+  note_en: 'DC headphone gallery post: slice-of-life anime is dull'
+- text: 18 19 왔다갔다하는게 도파밍 덩어리임
+  note: 디시 토트넘 갤러리, 강등권 순위 싸움이 짜릿하다는 글
+  src: https://gall.dcinside.com/mgallery/board/view/?id=tottenham&no=6771696
+  text_en: Bouncing between 18th and 19th place is pure 도파밍 (dopamine farming)
+  note_en: DC Tottenham gallery; the relegation fight is thrilling

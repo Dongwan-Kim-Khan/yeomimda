@@ -1,0 +1,142 @@
+id: one-piece-treasure
+name:
+  ko: 원피스 로저 '거기 두고 왔다'
+  en: 'One Piece: Roger''s treasure'
+aliases:
+- 원피스
+- 골 D 로저
+- 세상 모든 걸 거기 두고 왔다
+- 해적왕 로저의 유언
+- 대해적시대
+- 나의 보물
+- 내 보물 말이냐
+- 로저 유언
+kind: line
+origin:
+  region: kr
+  source: 원피스 원작 만화 1권 / 애니메이션 1화 처형대 장면
+  year: 1999
+  who: 골 D. 로저
+  line: 내 보물 말이냐? 원한다면 줄 수도 있지. 찾아봐라. 이 세상 전부를 거기에 두고 왔으니!
+  look: 처형대 위 로저 + 모여든 군중
+  verified: checked
+  src2: null
+  src: https://namu.wiki/w/%EA%B3%A8%20D.%20%EB%A1%9C%EC%A0%80
+fetch:
+  query:
+  - 원피스 로저 처형 장면 내 보물
+  urls:
+  - url: https://www.youtube.com/watch?v=OAytboCX6QU
+    start: '1:55.5'
+    end: '2:05.5'
+    note: 원피스 한글 자막본. 1:56~2:05에 '내 보물 말인가? / 원한다면 주도록 하지! / 어디 찾아봐라! / 이 세상의 모든 것을 거기에 두고 왔다' 자막이 뜸. 영어판에서도 같은
+      장면을 확인함.
+  local: null
+meaning: 엄청난 보물이 어딘가 있다 → 다들 찾으러 뛰어듦
+explain: 만화 〈원피스〉에서 처형대에 선 골 D. 로저가 '이 세상 전부를 거기에 두고 왔다'며 보물을 찾아보라고 하는 장면. 대단한 보물이 있다는 소문에 다들 몰려들 때 쓴다.
+meaning_en: 'Roger: "I left it all there" — a huge treasure exists somewhere, so everyone rushes to find it.'
+emotion:
+- 일확천금
+- 모험
+use_when:
+- 숨은 큰돈·보물 이야기(코인 지갑, 로또)
+- 서랍 어딘가에 옛날 용돈이 숨어 있다는 소문이 돌 때
+- 할아버지 집에 보물이 있다는 말에 가족이 다 몰려갈 때
+- 누군가 로또 번호를 어딘가에 묻어 뒀다고 할 때
+use_when_en:
+- Stories about hidden money or treasure (crypto wallets, lottery)
+- When a rumor says old pocket money is hidden somewhere in a drawer
+- When everyone rushes to grandpa's house over a treasure rumor
+- When someone says they left their lottery numbers hidden somewhere
+avoid:
+- 대사를 기계 목소리로 읽기
+avoid_en:
+- Reading the line with TTS
+swap:
+  keep:
+  - 대사 원문
+  change:
+  - 보물 = 이번 편 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: none
+  note: 명대사는 내레이션 말고 짤(장면)으로. 말 시간은 설명에 쓴다.
+  example:
+    situation: 족보가 어딘가 있다는 소문
+    text: 이 세상의 모든 것을 거기에 두고 왔다
+    situation_en: A rumor that past exams exist somewhere
+    text_en: I left everything in this world there
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+risk:
+  level: high
+  note: 애니메이션에 저작권이 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 골 D. 로저
+  - 몽키 D. 루피
+  works:
+  - 원피스(원작 1권, 애니메이션)
+  - 원피스 오프닝 '우리의 꿈'(가사에 오마주, 곡 제목만)
+  situations:
+  - 유언
+  - 보물
+  - 시작
+  - 모험
+  - 떡밥
+  - 처형
+  - 전설
+  see:
+  - 해적
+  - 처형대
+  - 군중
+  - 바다
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 역사
+  from:
+  - 원피스
+  find:
+  - 보물 거기 있다
+  - 해적왕 마지막 말
+  - 처형 장면
+  - 보물 찾으러 뛰어듦
+  - 대해적 시대
+  - 찾아봐라
+  - 군중 몰려듦
+  - 해적 선언
+variants:
+- text: 이 세상의 모든 유즈맵을 거기 두고 왔다!
+  note: 루리웹 유머 게시판 댓글. '보물' 자리에 스타 유즈맵을 넣어 자료가 잔뜩 모인 곳을 가리킴
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/76437992
+  best: true
+  text_en: I left every use map in the world in that place!
+  note_en: Ruliweb comment; StarCraft custom maps in place of 'treasure'
+- text: 내 보물 말이냐? 원한다면 줄 수도 있지. 찾아봐라. 이 세상 전부를 거기에 두고 왔으니!
+  note: KBS 더빙판 표기
+  src: https://namu.wiki/w/%EA%B3%A8%20D.%20%EB%A1%9C%EC%A0%80
+  use: false
+- text: 내 보물 말이냐? 원한다면 기꺼이 주지. 찾아봐라. 이 세상의 모든 걸 그곳에 두고 왔다!
+  note: 대원방송 더빙판 표기
+  src: https://namu.wiki/w/%EA%B3%A8%20D.%20%EB%A1%9C%EC%A0%80
+  use: false
+- text: 보물 말이냐? 원한다면 주도록 하지. 잘 찾아봐. 돈. 명예. 권력. 난 세상 최고의 것들을 찾아냈다. 속박을 풀고 바다로 나가라. 이 세상 전부를 거기에 두고 왔으니.
+  note: 넷플릭스 드라마판 표기
+  src: https://namu.wiki/w/%EA%B3%A8%20D.%20%EB%A1%9C%EC%A0%80
+  use: false
+- text: '"이 세상 모든 자료를 거기에 두고 왔다!"'
+  note: 루리웹 유머 게시판 댓글. 자료가 다 모여 있다는 곳을 로저 유언처럼 말함
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/76577387
+  text_en: '"I left all the world''s files there!"'
+  note_en: 'Ruliweb comment: a place with all the files, said like Roger''s will'

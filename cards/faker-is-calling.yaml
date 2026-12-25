@@ -1,0 +1,105 @@
+id: faker-is-calling
+name:
+  ko: 페이커에게 전화가 왔다
+  en: Faker is calling
+aliases:
+- faker is calling
+kind: format
+origin:
+  region: kr
+  source: 릴스·쇼츠의 페이커 전화 수신 화면 편집
+  year: 2025
+  who: 편집한 영상 속 페이커의 전화
+  line: null
+  look: 게임 장면이 나오다가 노래가 바뀌며 페이커에게 전화가 걸려 오는 화면이 뜬다
+  verified: checked
+  src: https://arca.live/b/leagueoflegends/148339595
+  src2: https://gall.dcinside.com/board/view/?id=leagueoflegends6&no=11018771
+fetch:
+  query:
+  - 페이커 전화 밈
+  - faker is calling meme
+  urls:
+  - url: https://www.youtube.com/watch?v=rgnfyCTLths
+    start: '0:04.5'
+    end: '0:07.6'
+    note: 게임 장면 뒤에 페이커 전화 수신 화면이 뜨는 편집 예
+  local: null
+meaning: 어이없는 실수나 엄청난 플레이에 페이커가 전화를 거는 편집
+explain: 멍청한 실수나 멋진 플레이 장면 끝에 페이커에게 전화가 오는 화면을 붙이는 릴스·쇼츠 편집이다. 2025년 8~9월 무렵부터 가끔 보였다는 글이 있다. 방금 한 플레이가 대단하거나 황당할
+  때 쓴다.
+meaning_en: A Reels and Shorts edit where an incoming call from Faker pops up after a ridiculous blunder or a great
+  play.
+emotion:
+- 황당
+- 감탄
+- 웃김
+use_when:
+- 랭크 게임에서 말도 안 되는 실수를 한 친구 영상에
+- 처음 해 본 캐릭터로 다섯 명을 잡았을 때
+- 볼링에서 눈 감고 던졌는데 스트라이크가 났을 때
+- 종이컵을 뒤로 던졌는데 휴지통에 쏙 들어갔을 때
+use_when_en:
+- On a clip of a friend making an absurd mistake in ranked
+- When you wipe the whole team with a champion you just tried
+- When a blind bowling throw ends in a strike
+- When a paper cup tossed backwards lands in the bin
+avoid:
+- 실제 전화처럼 속여 놀라게 하는 영상
+- 남의 실수를 조리돌림하는 영상
+avoid_en:
+- Videos that trick people into thinking the call is real
+- Videos that pile on someone's mistake
+swap:
+  keep:
+  - 장면 뒤에 갑자기 뜨는 전화 수신 화면
+  change:
+  - 앞에 붙이는 장면
+edit:
+  layout: full
+  sec: 3.0
+  audio: none
+  note: 2~3초. 장면을 끊고 벨소리와 함께 전화 화면을 띄운다.
+  example:
+    situation: 당구에서 실수로 친 공이 다 들어갔을 때
+    text: 페이커에게 전화가 왔다
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 선수 사진과 게임 화면은 저작권과 초상권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 페이커
+  works:
+  - 리그 오브 레전드
+  situations:
+  - 실수
+  - 활약
+  - 반전
+  see:
+  - 휴대폰
+  - 전화 화면
+  - 게임
+  topic:
+  - 게임
+  - 인터넷 문화
+  - 스마트폰·메신저
+  - e스포츠
+  from:
+  - 리그 오브 레전드
+  - T1
+  find:
+  - 페이커한테 전화 오는 영상
+  - 롤 실수하면 전화 오는 밈
+  - 게임 하이라이트에 전화 화면
+  - faker calling

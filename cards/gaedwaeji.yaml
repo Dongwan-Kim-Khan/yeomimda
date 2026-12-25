@@ -1,0 +1,136 @@
+id: gaedwaeji
+name:
+  ko: 어차피 대중들은 개돼지입니다
+  en: The public are dogs and pigs
+aliases:
+- 개돼지
+- 대중은 개돼지
+- 어차피 대중들은 개돼지
+kind: line
+origin:
+  region: kr
+  source: 내부자들 (영화)
+  year: 2015
+  who: 백윤식(논설주간 이강희)
+  line: 어차피 대중들은 개돼지입니다. 거 뭐 하러 개돼지한테 신경을 쓰시고 그러십니까? 적당히 짖어대다가 알아서 조용해질 겁니다.
+  look: null
+  verified: checked
+  src: https://www.wikitree.co.kr/articles/1003501
+  src2: https://namu.wiki/w/%EB%82%B4%EB%B6%80%EC%9E%90%EB%93%A4(%EC%98%81%ED%99%94)
+fetch:
+  query:
+  - 내부자들 개돼지
+  urls:
+  - url: https://www.youtube.com/watch?v=Z9v9NFUZok0
+    start: '0:05.4'
+    end: '0:26.5'
+    note: 영화 내부자들에서 이강희(백윤식)의 '개돼지' 대사 전체 구간. 첫 문장만 쓰려면 0:05.4~0:10.0.
+  local: null
+meaning: 대중 멸시 발언 (풍자·비꼼용)
+explain: 영화 〈내부자들〉에서 논설주간 이강희가 한 말 '어차피 대중들은 개돼지입니다'. 대중을 멸시하는 대사로, 냉소적인 권력자를 풍자할 때 쓴다.
+meaning_en: '''The public are just dogs and pigs'' — a contemptuous line, used to satirize cynical people in power.'
+emotion:
+- 냉소
+- 풍자
+use_when:
+- 권력자 시니컬 장면 패러디
+- 공지를 어차피 아무도 안 읽을 거라며 대충 쓰는 담당자
+- 약관을 어차피 아무도 안 읽는다며 글자를 깨알같이 쓰는 회사
+use_when_en:
+- Parodying cynical people in power
+- An admin writing a notice carelessly because nobody reads it anyway
+- A company shrinking the terms into tiny text because no one reads them
+avoid:
+- 특정 계층을 비하하는 뜻으로 오해될 맥락
+- 영화 원본 장면을 길게 쓰기(저작권)
+- 실제 정치인·권력자를 직접 겨냥하기
+avoid_en:
+- Contexts where it could read as insulting a social class
+- Using a long piece of the original movie scene (copyright)
+- Aiming it directly at real politicians or people in power
+swap:
+  keep:
+  - 대사
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 권력자 시니컬 컷에 문구만 박에 맞춰. 소리 없음. 풍자임이 드러나게 쓴다.
+  example:
+    situation: 구독료 또 올린 서비스를 비꼴 때
+    text: 어차피 대중들은 개돼지입니다.
+    situation_en: Mocking a service that raised its fee again
+    text_en: The public are just dogs and pigs anyway.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면 저작권은 배급사에 있어요. 특정 계층을 깎아내리는 말로 읽힐 수 있으니 맥락에 주의하세요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 이강희
+  - 백윤식
+  - 안상구
+  - 이병헌
+  - 우장훈
+  - 조승우
+  works:
+  - 내부자들(2015)
+  situations:
+  - 대중 멸시
+  - 풍자
+  - 정치
+  - 여론 조작
+  - 비꼼
+  - 언론
+  - 권력자
+  see:
+  - 정장
+  - 남자
+  - 사무실
+  topic:
+  - 영화
+  - 정치
+  - 말투·대사
+  from:
+  - 내부자들
+  find:
+  - 대중을 깔보는 말
+  - 정치인 대사
+  - 적당히 짖다 그만둠
+  - 멸시하는 말
+  - 풍자 대사
+  - 영화 명대사
+  - 비꼬는 말
+  - 재벌 언론인 대사
+variants:
+- text: 나는 소전2를 하는 개돼지입니다
+  note: 루리웹 유머 게시판 글 제목. 게임에 계속 돈을 쓰는 자신을 자조
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/71726621
+  best: true
+  text_en: I am a 개돼지 (dog-and-pig, mindless consumer) who plays Girls' Frontline 2
+  note_en: Ruliweb humor title; mocking own spending on a game
+- text: 끝에 단어 세 개만 좀 바꿉시다. '볼 수 있다'가 아니라 '매우 보여진다'로.
+  note: '나무위키 내부자들: 같은 이강희의 다른 명대사, 어미를 피동형으로 바꿔 여론을 선동하는 장면'
+  src: https://namu.wiki/w/%EB%82%B4%EB%B6%80%EC%9E%90%EB%93%A4(%EC%98%81%ED%99%94)
+  use: false
+- text: 적당히 짖어대다가 알아서 조용해질 겁니다.
+  note: 대사 뒷문장, 풍자·비판용으로 함께 인용
+  src: https://namu.wiki/w/%EB%82%B4%EB%B6%80%EC%9E%90%EB%93%A4(%EC%98%81%ED%99%94)
+  use: false
+- text: 'NC : 고객은 개돼지입니다 뭐하려 눈치를 봅니까'
+  note: 루리웹 유머 게시판 글. 게임 회사 운영을 영화 대사에 빗대 비꼼
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/73208963
+  text_en: 'NC: Customers are 개돼지 (dogs and pigs), why bother caring what they think?'
+  note_en: Ruliweb humor post mocking a game company with the film line

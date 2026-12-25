@@ -1,0 +1,162 @@
+id: woman-yelling-at-cat
+name:
+  ko: 고양이에게 소리치는 여자
+  en: Woman Yelling at a Cat
+aliases:
+- 고양이 테이블
+- The Table Cat
+- Smudge the Cat
+- 스머지
+kind: image
+origin:
+  region: global
+  source: 베벌리힐스의 진짜 주부들(Real Housewives of Beverly Hills) 2011 + 고양이 스머지 사진
+  year: 2019
+  who: 테일러 암스트롱 / 고양이 Smudge
+  line: null
+  look: 왼쪽 오열하며 삿대질하는 금발 여성+말리는 여성, 오른쪽 식탁 앞에서 뚱한 표정의 흰 고양이(앞에 채소 접시). 두 사진을 나란히 합침
+  verified: checked
+  src: https://namu.wiki/w/Woman%20Yelling%20at%20a%20Cat
+  src2: null
+fetch:
+  query:
+  - woman yelling at cat meme
+  - Smudge the cat table
+  urls:
+  - url: https://www.youtube.com/watch?v=xvOhgtSiza4
+    start: '3:56.0'
+    end: '3:58.5'
+    note: 밈 왼쪽 사진의 출처인 RHOBH 시즌2 14화 'Malibu Beach Party From Hell'(2011-12-05 방영). 눈물 흘리며 삿대질하는 Taylor Armstrong과
+      달래는 Kyle Richards 장면. 오른쪽은 2018-06-19 텀블러에 올라온 흰 고양이 Smudge 사진.
+  - url: https://media.giphy.com/media/RIq4eoF2iw3eZeJMtv/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: The Real Housewives Of Beverly Hills Cat GIF by MOODMAN'
+  local: null
+template:
+  url: https://i.imgflip.com/345v97.jpg
+  page: https://imgflip.com/memetemplate/188390779/Woman-Yelling-At-Cat
+  file: cache/_templates/woman-yelling-at-cat.jpg
+  size:
+  - 680
+  - 438
+  blank: true
+  animated: false
+  boxes:
+  - name: 화내며 몰아붙이는 쪽
+    x: 0.01
+    y: 0.01
+    w: 0.48
+    h: 0.21
+    style: dark
+    align: center
+    valign: middle
+  - name: 뚱하게 받아치는 고양이 쪽
+    x: 0.51
+    y: 0.01
+    w: 0.48
+    h: 0.21
+    style: dark
+    align: center
+    valign: middle
+  caption: null
+  note: imgflip 인기 100 공식 빈 틀. 상단 흰 여백 좌우 2칸
+meaning: 화내며 몰아붙이는 쪽 vs 차분히 언짢게 받아치는 쪽 대비
+explain: 왼쪽엔 〈베벌리힐스의 진짜 주부들〉 장면의 오열하며 삿대질하는 여성, 오른쪽엔 식탁 앞 뚱한 흰 고양이 스머지 사진을 나란히 합친 밈. 화내는 쪽과 차분히 받아치는 쪽을 대비할 때 쓴다.
+meaning_en: Contrast between someone yelling and pushing hard vs. someone calmly and grumpily answering back.
+emotion:
+- 억울
+- 언쟁
+- 차분한 반박
+use_when:
+- 사과 요구 vs 태연한 상대 대비
+- 화난 사람 vs 무심한 고양이 구도
+- 친구가 사과하라며 소리치는데 상대는 태연할 때
+- 엄마가 방 청소 안 했다고 화내는데 나는 무표정일 때
+- 팀원이 항의하는데 고양이처럼 시큰둥한 사람을 볼 때
+use_when_en:
+- Demanding an apology vs. an unbothered other side
+- Angry person vs. indifferent cat setup
+- When a friend demands an apology and the other stays unbothered
+- When mom scolds you about your messy room and you stay blank
+- When a teammate protests and the other responds with bored indifference
+avoid:
+- 방송 속 개인사를 소재로 쓰기
+- 원 영상의 당사자를 조롱하기
+- 좌우 2분할 구도·고양이의 뚱한 표정 없이 쓰기
+avoid_en:
+- Mentioning domestic violence when describing the scene
+- Mocking the people in the original video
+- Dropping the left/right split layout or the cat's sulky face
+swap:
+  keep:
+  - 좌우 2분할 구도·고양이의 뚱한 표정
+  change:
+  - 양쪽에 붙는 말풍선·자막
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2초. 화난 사람 vs 태연한 상대 구도에서 좌우 2분할 이미지를 통째로, 박 첫머리에 올린다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 실제 방송 출연자의 얼굴이라 사진 속 사람을 놀리는 쪽으로는 쓰지 마세요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 테일러 암스트롱
+  - 스머지(고양이)
+  - 존 블루허
+  works:
+  - 베벌리힐스의 진짜 주부들
+  situations:
+  - 말다툼
+  - 대비
+  - 싸움
+  - 억울함
+  - 무표정
+  - 반박
+  - 화냄 vs 차분함
+  see:
+  - 고양이
+  - 동물
+  - 여자
+  - 식탁
+  - 삿대질
+  topic:
+  - 동물
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 베벌리힐스의 진짜 주부들
+  find:
+  - 소리치는 여자 고양이
+  - 고양이 뚱한 표정
+  - 식탁 앞 흰 고양이
+  - 삿대질하는 여자
+  - 화내는 쪽 차분한 쪽
+  - 채소 접시 고양이
+  - 싸우는 두 사람
+  - 언짢은 고양이
+variants:
+- text: These photos together is making me lose it
+  note: 2019-05-01 트위터에서 두 사진을 처음 엮어 올린 글
+  src: https://namu.wiki/w/Woman%20Yelling%20at%20a%20Cat
+  use: false
+- text: 엇디하야 저 괴는 밥을 먹디 ㅇㆍ니한다
+  note: 옛말투로 바꾼 패러디 그림의 글
+  src: https://namu.wiki/w/Woman%20Yelling%20at%20a%20Cat
+  best: true
+  text_en: Why does that cat not eat its food (in archaic Korean)
+  note_en: Parody caption in old-style Korean

@@ -1,0 +1,113 @@
+id: gaseume-gukbap-ssodeum
+name:
+  ko: 가슴에 국밥 쏟음
+  en: Spilled gukbap on my chest
+aliases:
+- 가슴에 국밥
+- 가슴에 국밥 N개 쏟았다
+kind: line
+origin:
+  region: kr
+  source: 트위터에서 쓰이던 표현. 한 카페에서 이 드립에 진짜 국밥을 쏟은 줄 안 걱정 댓글이 달리며 화제
+  year: 2024
+  who: 트위터(X) 이용자
+  line: 데이식스 사진 보고 가슴에 국밥 쏟음 / 기부 기사 보고 가슴에 국밥 쏟음
+  look: null
+  verified: web
+  src: https://maily.so/trendaword/posts/e9o023p5z8w
+  src2: https://gogumafarm.kr/%eb%b0%88-%eb%aa%b0%eb%9d%bc%eb%8f%84-%ec%95%88-%ea%b4%9c%ec%b0%ae%ec%95%84-%eb%94%a9%eb%94%a9%eb%94%a9%eb%94%a9%eb%94%a9-2025%eb%85%84-1%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+fetch:
+  query:
+  - 가슴에 국밥 쏟음 뜻
+  - 가슴에 국밥 쏟음 밈
+  urls: []
+  local: null
+meaning: 감동해서 가슴이 뜨끈해졌다는 비유
+explain: 뜨거운 국밥이 가슴에 쏟아진 것 같다는 트위터식 표현이다. 한 카페에서 이 말에 진짜로 쏟은 줄 알고 걱정한 댓글이 달리며 더 유명해졌다. 훈훈한 사연이나 최애를 보고 벅찰 때 쓴다.
+meaning_en: '''Spilled gukbap on my chest'' — something was so touching it warmed your heart'
+emotion:
+- 감동
+- 뭉클
+- 애정
+use_when:
+- 할머니가 아르바이트 힘들지 않냐며 용돈을 쥐여 줄 때
+- 밤샌 팀원 책상에 누가 말없이 음료를 두고 갔을 때
+- 최애의 새 콘셉트 사진이 뜨자마자 심장이 달아오를 때
+- 단골 가게 사장님이 시험 잘 보라고 서비스를 줄 때
+use_when_en:
+- When grandma slips you pocket money and asks if work is tough
+- When someone quietly leaves a drink on a sleepless teammate's desk
+- When your fave's new concept photo drops
+- When your regular restaurant owner gives you a freebie for your exam
+avoid:
+- 슬픈 사건에 가볍게 붙이기
+avoid_en:
+- Attaching it lightly to sad events
+swap:
+  keep:
+  - '''가슴에 국밥 쏟음'' 문구'
+  change:
+  - 앞의 감동 대상
+  - 국밥 개수
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 미담이나 귀여운 장면 끝에서 멈추고, 국밥 그릇을 가슴 위치에 붙인 뒤 글자를 띄운다.
+  example:
+    situation: 동기가 노트 공유해 줌
+    text: 가슴에 국밥 쏟음
+    situation_en: Classmate shares notes
+    text_en: '가슴에 국밥 쏟음 (spilled hot soup on my chest: so touched)'
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 감동
+  - 뭉클
+  - 훈훈
+  - 최애
+  - 미담
+  - 추운 날
+  see:
+  - 국밥
+  - 가슴
+  topic:
+  - 음식
+  - 덕질
+  - 인터넷 문화
+  find:
+  - 가슴이 뜨끈해질 때
+  - 감동받아 따뜻함
+  - 훈훈한 소식 반응
+  - 최애 보고 심쿵
+  - 국밥 쏟은 가슴
+  - 뭉클한 장면
+  - 감동 비유 표현
+  - 마음이 따뜻해진다
+variants:
+- text: 날씨가 추워서 가슴에 국밥 쏟음
+  note: 뉴스레터 트렌드어워드 356호 제목
+  src: https://maily.so/trendaword/posts/e9o023p5z8w
+  best: true
+  text_en: It's cold out, so 가슴에 국밥 쏟음 (my heart got warmed)
+  note_en: 'Trend A Word newsletter #356 title'
+- text: 가슴에 국밥 N개 쏟았다
+  note: 고구마팜 2025-01
+  src: https://gogumafarm.kr/%eb%b0%88-%eb%aa%b0%eb%9d%bc%eb%8f%84-%ec%95%88-%ea%b4%9c%ec%b0%ae%ec%95%84-%eb%94%a9%eb%94%a9%eb%94%a9%eb%94%a9%eb%94%a9-2025%eb%85%84-1%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+  use: false

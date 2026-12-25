@@ -1,0 +1,113 @@
+id: labubu
+name:
+  ko: 24K 골드 라부부
+  en: 24 Karat Gold Labubu
+aliases:
+- 24K 라부부
+- 골드 라부부
+- 라 뷰 뷰
+- La Bew Bew
+- 24 Karat Gold Labubu
+- 골든 라부부
+kind: line
+origin:
+  region: global
+  source: 팝마트 캐릭터 라부부 · 틱톡 (2025)
+  year: 2025
+  who: 라부부 (팝마트 캐릭터)
+  line: I have the one and only 24-karat gold Labubu
+  look: 금색으로 번쩍이는 라부부 인형을 들고 진지하게 순금이라고 자랑하는 영상
+  verified: web
+  src: https://namu.wiki/w/%EB%9D%BC%EB%B6%80%EB%B6%80
+  src2: https://knowyourmeme.com/memes/24-karat-gold-labubu
+fetch:
+  query:
+  - 24k gold labubu meme
+  - 24k 라부부 밈
+  urls: []
+  local: null
+meaning: 조잡한 물건을 세상 유일한 명품이라며 우기는 허세 패러디
+explain: 라부부는 카싱 룽이 만들고 팝마트가 파는 몬스터 인형이다. 2025년 6월 영국의 한 틱톡 계정이 금색 라부부를 들고 '라 뷰 뷰'처럼 들리는 발음으로 '세상에 하나뿐인 24K 골드 라부부'라고
+  자랑했고, 이 영상이 패러디와 따라 그리기 밈이 됐다. 싸구려를 귀한 것처럼 뽐내며 장난칠 때 쓴다.
+meaning_en: A June 2025 TikTok meme mocking a video declaring ownership of 'the one and only 24-karat gold Labubu'
+  (pronounced 'La Bew Bew'), spawning parodies and character redraws.
+emotion:
+- 허세
+- 황당함
+- 패러디
+- 웃김
+use_when:
+- 중고로 싼값에 건진 알 수 없는 한정판 굿즈를 친구에게 자랑할 때
+- 직접 허접하게 칠하거나 꾸민 소품을 국보급처럼 소개할 때
+- 편의점 경품이나 뽑기에서 나온 황금색 장난감을 뽐낼 때
+- 자취방에 굴러다니는 이상한 인형을 진지하게 언박싱할 때
+use_when_en:
+- When dramatically showing off a cheap secondhand collectible to friends
+- When presenting a sloppy DIY craft as a priceless treasure
+- When flexing a shiny plastic prize from a claw machine
+- When earnestly unboxing a bizarre knickknack found at home
+avoid:
+- 가품 인형을 진짜 순금이나 정품처럼 속여 판매 홍보에 쓰기
+- 원본 틱톡 계정의 이후 인종차별 논란 소재를 그대로 따라 하기
+avoid_en:
+- Advertising counterfeit goods as genuine gold or authentic merchandise
+- Reproducing the later blackface controversy tied to the original account
+swap:
+  keep:
+  - '''세상 단 하나뿐인 24K'' 식의 과장된 자랑 말투'
+  - 진지한 태도와 허접한 실물의 대비
+  change:
+  - 자랑하는 물건이나 캐릭터
+  - 진품이라고 우기는 엉뚱한 검증법
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 하찮은 물건을 천천히 들어 올리며 지나치게 웅장한 자막이나 조명 효과를 주면 허세 대비가 살아난다.
+  example:
+    situation: 학교 앞 인형 뽑기에서 금색 키링을 천 원에 뽑고 돌아왔을 때
+    text: 보아라, 세상 단 하나뿐인 24K 골드 라부부다
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-06
+risk:
+  level: mid
+  note: 라부부 캐릭터 상표는 팝마트에 있고, 가품 판매·인종차별 논란이 얽힌 파생 영상은 피하는 편이 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 라부부
+  - 카싱 룽
+  works:
+  - THE MONSTERS (라부부)
+  situations:
+  - 허세
+  - 언박싱 패러디
+  - 굿즈 자랑
+  - 가짜 명품 개그
+  see:
+  - 금색 인형
+  - 긴 귀와 이빨 인형
+  topic:
+  - 영어권 밈
+  - 캐릭터
+  - 쇼핑
+  - 덕질
+  - 말투·대사
+  - 틱톡 챌린지
+  from:
+  - 팝마트
+  - 틱톡
+  find:
+  - 순금 라부부 자랑 밈
+  - 라 뷰 뷰 발음 밈
+  - 팝마트 토끼 귀 몬스터 인형
+  - 금색 장난감 진짜 순금 테스트 밈
+  - 전 세계 하나뿐인 24k 인형

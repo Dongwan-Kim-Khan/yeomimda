@@ -1,0 +1,131 @@
+id: xxx-neun-jangsoga-aniyeyo
+name:
+  ko: XXX는 장소가 아니다
+  en: null
+aliases:
+- X스가르드
+- 아스가르드는 장소가 아니다
+- 국장은 장소가 아니다
+kind: line
+origin:
+  region: kr
+  source: '영화 토르: 라그나로크 오딘의 대사(원대사 ''아스가르드는 장소가 아니다. 백성들이 있는 곳이 곧 아스가르드이다.'')'
+  year: null
+  who: 오딘
+  line: 아스가르드는 장소가 아니다. 백성들이 있는 곳이 곧 아스가르드이다.
+  look: 자막 틀 '○○는 장소가 아니다. (사람들)이 있는 곳이 곧 ○○이다'
+  verified: checked
+  src: https://namu.wiki/w/XXX%EB%8A%94%20%EC%9E%A5%EC%86%8C%EA%B0%80%20%EC%95%84%EB%8B%88%EB%8B%A4
+fetch:
+  query:
+  - 아스가르드는 장소가 아니다 오딘
+  - 국장은 장소가 아니다
+  urls:
+  - url: https://www.youtube.com/watch?v=QcufoHksv0w
+    start: '0:20.0'
+    end: '0:27.5'
+    note: 영문 자막 0:20 'Asgard is not a place. Never was.'(오딘 정면) → 0:24 'This could be Asgard.' → 0:26 'Asgard is
+      where our people stand.'(토르).
+  local: null
+meaning: '''○○는 장소가 아니다''로 시작하는 대사 패러디'
+explain: '영화 《토르: 라그나로크》에서 오딘이 아스가르드는 장소가 아니라 백성이 있는 곳이라고 한 대사에서 나왔다. 국내에서는 뜬금없는 곳에서 뭔가 나타날 때도 쓴다. 대상의 이름을 넣어 어디든
+  그곳이 된다고 우길 때 쓴다.'
+meaning_en: A parody of Odin's 'Asgard is not a place' line.
+emotion:
+- 단호함
+- 패러디
+use_when:
+- 해외여행 중에 우리 학교 과잠 입은 사람을 봤을 때
+- 동아리방이 없어져도 모이는 곳이 동아리라고 할 때
+- 카페에서도 노트북을 펴고 일하는 팀장님을 볼 때
+- 친구 자취방이 사실상 우리 과 휴게실이 됐을 때
+use_when_en:
+- When you spot your university jacket while abroad
+- When the club room is gone but the club lives wherever you meet
+- When your boss works on a laptop even at a café
+- When a friend's studio has become the department lounge
+avoid:
+- 영화 장면 원본을 공모전·광고 영상에 그대로 쓰기(저작권)
+- 원뜻(사람이 곧 장소)과 반대로 비꼬는 용도만으로 쓰기
+- 틀(○○는 장소가 아니다. ◇◇가 있는 곳이 곧 ○○이다)을 한 줄로 줄이기
+avoid_en:
+- Using the original movie scene in contest entries or paid ads
+- Using it only sarcastically, against its meaning (people are the place)
+- Cutting the two-sentence template down to one line
+swap:
+  keep:
+  - '''○○는 장소가 아니다. ◇◇가 있는 곳이 곧 ○○이다'' 틀'
+  change:
+  - ○○·◇◇ 자리
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 두 줄을 한 박 간격으로 차례로 띄운다.
+  example:
+    situation: 도서관 못 가는 날
+    text: 도서관은 장소가 아니다. 공부하는 곳이 곧 도서관이다.
+    situation_en: A day I can't get to the library
+    text_en: A library isn't a place. Wherever you study is the library.
+tts:
+  ok: true
+  read: ○○는 / **장소가** / 아니다. / ◇◇가 있는 곳이 / 곧 ○○이다~
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 영화 장면 원본에는 저작권이 있으니 문구만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 오딘
+  - 라이트엘프(변호사 쉬헐크 속 인물)
+  works:
+  - '토르: 라그나로크'
+  - 변호사 쉬헐크
+  situations:
+  - 뜬금없는 장소에 등장
+  - 어디나 있음
+  - 투자
+  - 학교 과잠
+  - 본질은 사람
+  - 패러디 틀
+  see:
+  - 사람들
+  topic:
+  - 영화
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 토르 라그나로크
+  - 토르
+  find:
+  - 장소가 아니라 사람
+  - 사람이 있는 곳
+  - 패러디 문장
+  - 있는 곳이 곧
+  - 토르 대사 패러디
+  - 자막 틀
+  - 본질은 사람
+  - 빈칸 채우기 대사
+variants:
+- text: 경북대는 장소가 아니다
+  note: '엉뚱한 곳에서 낯익은 것을 봤을 때 씀(예: 유럽에서 마주친 경북대 과잠)'
+  src: https://namu.wiki/w/XXX%EB%8A%94%20%EC%9E%A5%EC%86%8C%EA%B0%80%20%EC%95%84%EB%8B%88%EB%8B%A4
+  use: false
+- text: 진에어는 장소가 아니다. 인간 넥서스가 있는 곳이 곧 진에어다.
+  note: 나무위키에 실린 예
+  src: https://namu.wiki/w/XXX%EB%8A%94%20%EC%9E%A5%EC%86%8C%EA%B0%80%20%EC%95%84%EB%8B%88%EB%8B%A4
+  best: true
+  text_en: Jin Air is not a place. Wherever the human Nexus is, that is Jin Air.
+  note_en: Example sentence
+- text: 국장은 장소가 아니다. 한국인이 투자하는 곳 그곳이 곧 국장이다.
+  note: 한국 주식 시장을 넣은 예
+  src: https://namu.wiki/w/XXX%EB%8A%94%20%EC%9E%A5%EC%86%8C%EA%B0%80%20%EC%95%84%EB%8B%88%EB%8B%A4
+  text_en: The Korean stock market is not a place. Wherever Koreans invest, that is the Korean market.
+  note_en: Parody about the Korean stock market

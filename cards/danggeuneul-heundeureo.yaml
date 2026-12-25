@@ -1,0 +1,107 @@
+id: danggeuneul-heundeureo
+name:
+  ko: 당근을 흔들어 주세요
+  en: Wave a carrot if you're being held
+aliases:
+- 당근을 그려주세요
+- 당근 흔들어
+kind: line
+origin:
+  region: kr
+  source: 웹툰 〈킬더킹〉 댓글의 당근 드립
+  year: null
+  who: ''
+  line: 당근을 흔들어 주세요
+  look: (글로 쓰는 말, 정해진 장면 없음)
+  verified: web
+  src: https://namu.wiki/w/%EB%8B%B9%EA%B7%BC(%ED%8C%8C%EC%83%9D%20%EC%86%8D%EC%96%B4)
+  src2: https://m.blog.naver.com/huie76/223966045136
+fetch:
+  query:
+  - 당근을 흔들어주세요 유래
+  - 잡혀있다면 당근을
+  urls: []
+  local: null
+meaning: 붙잡혀 있으면 몰래 신호를 보내라는 농담
+explain: 네이버 웹툰 〈킬더킹〉이 갑자기 제시간에 올라오자 '본사에 잡혀 계시면 당근 하나만 그려 달라'는 댓글이 달렸고, 다음 화에 정말 당근이 그려져 퍼진 드립. 누가 억지로 하는 것 같을
+  때 쓴다.
+meaning_en: A joke asking someone to signal with a carrot if they're being forced, born from webtoon comments.
+emotion:
+- 걱정하는 척
+- 놀림
+- 웃김
+use_when:
+- 게으르던 친구가 일주일째 새벽 공부 인증을 올릴 때
+- 아이돌 자체 콘텐츠가 갑자기 매일 올라올 때
+- 짠돌이 선배가 갑자기 밥을 산다고 할 때
+- 광고를 안 하던 유튜버가 너무 공손하게 광고를 읽을 때
+use_when_en:
+- When a lazy friend posts late-night study proof all week
+- When your idol suddenly uploads content every single day
+- When the stingy senior suddenly offers to buy lunch
+- When a YouTuber reads an ad way too politely
+avoid:
+- 진짜 납치·감금이 의심되는 상황
+- 실제 감금 사건 기사 댓글
+avoid_en:
+- A situation where someone may really be in danger
+- Comments on news about real confinement cases
+swap:
+  keep:
+  - '''~라면 당근을 흔들어 주세요'' 틀'
+  change:
+  - 대상
+  - 흔들 물건
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 의심스러운 장면 위에 속삭이듯 작은 자막. 당근 그림을 살짝 흔든다.
+  example:
+    situation: 짠돌이 친구가 커피를 쏜다고 할 때
+    text: 협박받고 있으면 당근을 흔들어
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 실제 위험 신호와 헷갈릴 만한 상황에는 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 킬더킹
+  situations:
+  - 의심
+  - 놀림
+  - 평소와 다름
+  - 걱정
+  see:
+  - 당근
+  - 감금
+  - 댓글
+  - 신호
+  topic:
+  - 인터넷 문화
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 킬더킹
+  find:
+  - 납치되면 당근 흔들어
+  - 협박당하면 신호 줘 밈
+  - 당근 그려주세요 웹툰 댓글
+  - 잡혀있으면 당근
+variants:
+- text: 고든램지님 당신이 부당하게 잡혀계시다면 방송중에 당근을 흔들어주세요
+  note: 2017년 고든 램지가 한국에 왔을 때 나온 글
+  src: https://namu.wiki/w/%EB%8B%B9%EA%B7%BC(%ED%8C%8C%EC%83%9D%20%EC%86%8D%EC%96%B4)
+  text_en: Gordon Ramsay, if you're being held against your will, wave a carrot on air
+  note_en: A post from around Gordon Ramsay's 2017 visit to Korea

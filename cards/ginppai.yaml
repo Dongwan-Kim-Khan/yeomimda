@@ -1,0 +1,102 @@
+id: ginppai
+name:
+  ko: 긴빠이
+  en: Ginppai (Military Slang for Swiping/Taking)
+aliases:
+- 긴빠이치다
+- 긴빠이 친다
+kind: line
+origin:
+  region: kr
+  source: 대한민국 해병대 은어 및 인터넷 해병문학 밈
+  year: null
+  who: 군대(해병대) 은어
+  line: 긴빠이 친다
+  look: (대사 없음)
+  verified: web
+  src: https://namu.wiki/w/%EA%B8%B4%EB%B9%A0%EC%9D%B4
+  src2: https://m.ruliweb.com/community/board/300143/read/62544789
+fetch:
+  query:
+  - 긴빠이 뜻
+  - 긴빠이 어원
+  urls: []
+  local: null
+meaning: 남의 물건이나 비품을 슬쩍 챙겨 오는 일을 가리키는 군대 은어
+explain: 일본 해군에서 음식에 달라붙는 파리(긴바에)처럼 식료품을 몰래 빼먹던 데서 온 은어가 해병대에 남았다. 남의 물건을 슬쩍 훔치거나 빼돌린다는 뜻이며 인터넷 해병문학을 타고 유명해졌다.
+  누가 몰래 챙겨 간 일을 장난스레 말할 때 쓴다.
+meaning_en: Korean military slang—originally from Japanese naval slang meaning 'silver fly'—for sneaking or swiping
+  someone else's gear, revived via internet Marine Corps parody fiction.
+emotion:
+- 황당함
+- 장난
+- 자조
+use_when:
+- 룸메이트가 내 냉장고 음료를 몰래 마시고 모른 척할 때
+- 사무실 책상에 둔 여분의 볼펜이 자꾸 사라질 때
+- 게임에서 팀원이 내가 노리던 아이템을 먼저 주워 갔을 때
+- 군대 동기들끼리 옛 보급품 챙기던 이야기를 농담으로 풀 때
+use_when_en:
+- When a roommate secretly drinks your soda from the fridge
+- When the extra pen on your office desk keeps disappearing
+- When a teammate snags the loot you were about to grab in a game
+- When veterans joke about old barracks supply stories
+avoid:
+- 실제 절도·횡령 피해 사건을 다루는 심각한 글
+- 일본어투 은어를 피해야 하는 공문서나 기사 본문
+avoid_en:
+- Serious reports about actual theft or embezzlement
+- Formal documents or news articles avoiding Japanese-origin slang
+swap:
+  keep:
+  - '''긴빠이(치다)''라는 단어와 훔친 걸 눙치는 뉘앙스'
+  change:
+  - 사라진 물건이나 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 가벼운 도둑질(?) 장면에 1초 자막으로 얹으면 딱 맞는다.
+  example:
+    situation: 자취방 과자가 하루 만에 반 통이나 줄어든 걸 봤을 때
+    text: 누가 내 과자 긴빠이 쳤냐
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 일상 속 말장난으로 쓰는 단어라 저작권 문제는 없지만, 실제 범죄를 가볍게 다루는 맥락은 조심해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 해병문학
+  situations:
+  - 물건실종
+  - 슬쩍하기
+  - 군대썰
+  - 장난
+  see:
+  - 커뮤니티 글
+  - 군대 자막
+  topic:
+  - 군대
+  - 말투·대사
+  - 줄임말·신조어
+  - 인터넷 문화
+  from:
+  - 해병대
+  - 해병문학
+  find:
+  - 군대 훔치다 은어
+  - 해병대 보급품 챙기기
+  - 해병문학 위치 이동
+  - 긴바이 유래

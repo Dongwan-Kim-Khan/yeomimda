@@ -1,0 +1,144 @@
+id: malhago-gamdong
+name:
+  ko: '"말하고" ← 이 부분 진짜 감동'
+  en: null
+aliases:
+- 이 부분 진짜 감동
+- 화살표 감동
+- '"말하고" 이 부분 진짜 감동'
+kind: format
+origin:
+  region: kr
+  source: 죠지 노래에 맞춰 춘 인스타그램 릴스에 달린 댓글
+  year: 2026
+  who: null
+  line: '"말하고" ← 이 부분 진짜 감동'
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c-%e2%86%90-%ec%9d%b4-%eb%b6%80%eb%b6%84-%ec%a7%84%ec%a7%9c-%ea%b0%90%eb%8f%99-2026%eb%85%84-11%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+fetch:
+  query:
+  - 이 부분 진짜 감동 말하고 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=pRmsP7A-DtY
+    start: '1:17.0'
+    end: '1:22.0'
+    note: 죠지(공식) — 죠지 '좋아해..'에 맞춘 춤 릴스에 '"말하고" ← 이 부분 진짜 감동' 댓글이 달리며 유행. 화살표로 부분을 가리키는 형식.
+  - url: https://www.instagram.com/reels/DbiJ4q0qhbE/
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 사소한 부분을 화살표로 짚어 감동하는 댓글 말투
+explain: 죠지의 '좋아해'에 맞춰 춤춘 릴스에 노래 속 '말하고' 부분이 감동이라는 댓글이 달리며 퍼졌다. 따옴표로 한 대목을 적고 화살표를 붙인다. 남들은 지나칠 작은 포인트가 유독 마음에 꽂힐
+  때 쓴다.
+meaning_en: 'A comment style that quotes one tiny detail and points at it with an arrow: ''this part is so touching''.'
+emotion:
+- 감동
+- 짚기
+use_when:
+- 친구 브이로그에서 작게 들린 웃음소리 하나에 꽂혔을 때
+- 교수님이 수업 끝에 '수고했어요'라고 해 준 말이 뭉클할 때
+- 단체 사진 구석에서 내 가방을 들어 준 손을 발견했을 때
+- 알바 사장님 문자의 '밥은 먹었니' 한 줄만 다시 읽을 때
+use_when_en:
+- When one small laugh in a friend's vlog gets you
+- When the professor's 'good work today' moves you
+- When you spot a hand holding your bag in a group photo
+- When you reread the 'did you eat?' line in your boss's text
+avoid:
+- 화살표·따옴표 없이 문장만 쓰기(형식이 핵심)
+- 정작 감동 아닌 걸 가리킬 때 낙차 없이 쓰기
+- 고른 말이 너무 길어서 한눈에 안 읽히기
+avoid_en:
+- Only the sentence, without the arrow and quotes (the format is the point)
+- Pointing at something unmoving but without the comic contrast
+- Picking a quote too long to read at a glance
+swap:
+  keep:
+  - 따옴표 + 화살표 + 이 부분 진짜 감동
+  change:
+  - 짚는 부분
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초. 따옴표 낱말 뒤에 화살표와 '이 부분 진짜 감동'을 박 단위로 차례로 띄운다. 무음.
+  example:
+    situation: 교수님 강의 영상 댓글
+    text: '"휴강" ← 이 부분 진짜 감동'
+    situation_en: Comment on the professor's lecture video
+    text_en: '''Class canceled'' ← this part is so touching'
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 죠지 '좋아해..'(제목만)
+  situations:
+  - 인상적인 부분 강조
+  - 화살표
+  - 댓글
+  - 시선 유도
+  - 감동
+  - 포인트
+  - 춤 릴스
+  see:
+  - 화살표
+  - 댓글
+  topic:
+  - 인터넷 문화
+  - 노래
+  - 춤
+  from:
+  - 죠지
+  find:
+  - 화살표로 가리키기
+  - 이 부분 감동
+  - 댓글 형식
+  - 인상적인 부분 지목
+  - 춤 릴스 댓글
+  - 화살표 표시
+  - 감동 포인트 짚기
+  - 한 줄 댓글 놀이
+variants:
+- text: '''점마 했어요'' 이 부분 진짜 감동ㅜㅜ'
+  note: 다른 영상 속 한마디를 짚은 쇼츠 제목
+  src: https://www.youtube.com/watch?v=bsHzkdnoW5E
+  best: true
+  text_en: '''I did that guy'' — this part is so touching (sob)'
+  note_en: Shorts title pointing at one line in another video
+- text: '"말하고" ← 이 부분 진짜 감동'
+  note: 죠지 노래에 맞춘 춤 릴스 댓글에서 시작. 화살표로 특정 부분을 가리키며 쓰는 형식이라고 함
+  src: https://gogumafarm.kr/%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c-%e2%86%90-%ec%9d%b4-%eb%b6%80%eb%b6%84-%ec%a7%84%ec%a7%9c-%ea%b0%90%eb%8f%99-2026%eb%85%84-11%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+  use: false
+- text: 르세라핌 공식 계정이 멤버 허윤진의 옷핏을 가리키며 사용
+  note: 아이돌 공식 계정이 활용한 예
+  src: https://gogumafarm.kr/%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c-%e2%86%90-%ec%9d%b4-%eb%b6%80%eb%b6%84-%ec%a7%84%ec%a7%9c-%ea%b0%90%eb%8f%99-2026%eb%85%84-11%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+  use: false
+- text: 드라마 <닥터X>가 극 중 임팩트 있는 장면을 짚는 데 사용
+  note: 드라마 계정이 활용한 예
+  src: https://gogumafarm.kr/%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c-%e2%86%90-%ec%9d%b4-%eb%b6%80%eb%b6%84-%ec%a7%84%ec%a7%9c-%ea%b0%90%eb%8f%99-2026%eb%85%84-11%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+  use: false
+- text: Always I'm ready to go ← 이 부분 진짜 감동
+  note: 화살표로 영어 한 구절을 가리킨 쇼츠 제목
+  src: https://www.youtube.com/watch?v=RboTusfBW88
+  text_en: Always I'm ready to go ← this part is truly touching
+  note_en: Shorts title pointing at an English line with an arrow
+- text: itadakimasu ⬅️이 부분 진짜 감동
+  note: '''잘 먹겠습니다'' 한마디를 짚은 쇼츠 제목'
+  src: https://www.youtube.com/watch?v=4vk1cabHfNE
+  text_en: itadakimasu ⬅️ this part is so touching
+  note_en: Shorts title pointing at the single word 'itadakimasu'

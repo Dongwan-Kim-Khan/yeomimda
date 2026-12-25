@@ -1,0 +1,127 @@
+id: emotional-damage
+name:
+  ko: 이모셔널 데미지 (스티븐 히)
+  en: Emotional Damage! (Steven He)
+aliases:
+- Emotional Damage
+- 이모우쌰날 따미지
+- 스티븐 히 이모셔널 데미지
+- 신발 던지는 아시아 남자
+kind: scene
+origin:
+  region: global
+  source: 스티븐 히 〈When "Asian" Is a Difficulty Mode〉 (유튜브 코미디 영상)
+  year: 2021
+  who: 스티븐 히(유튜버·코미디언)
+  line: Emotional damage!
+  look: 회색 재킷에 주황 티셔츠를 입은 남자가 소파에서 신발을 던지고 소리친다
+  verified: checked
+  src: https://knowyourmeme.com/memes/emotional-damage
+  src2: https://namu.wiki/w/Emotional%20Damage
+fetch:
+  query:
+  - 이모셔널 데미지
+  - 스티븐 히 emotional damage
+  urls:
+  - url: https://www.youtube.com/watch?v=miD_TWmdGIY
+    start: '1:06.2'
+    end: '1:10.0'
+    note: 게임 속 캐릭터가 죽자 소파에서 신발을 던지며 'Emotional damage' 하고 소리치는 장면
+  local: null
+meaning: 말 한마디에 정통으로 맞은 마음의 비명
+explain: 유튜버 스티븐 히가 〈When "Asian" Is a Difficulty Mode〉에서 게임 속 캐릭터가 말에 상처받아 죽자 신발을 던지며 외친 'Emotional damage!'다.
+  누가 말로 크게 당하는 영상 끝에 붙인다. 말 한마디에 정통으로 맞았을 때 쓴다.
+meaning_en: A shoe-throwing shout of "Emotional damage!" for when words hit you right where it hurts.
+emotion:
+- 상처
+- 절규
+- 과장
+- 웃김
+use_when:
+- 친구가 '너 그거 아직도 못 했어?'라고 물었을 때
+- 카톡 답장이 '읽씹'으로 온 걸 알았을 때
+- 교수님이 내 발표를 '다음 사람 준비하세요'로 끊으셨을 때
+- 엄마가 '옆집 아들은 벌써 취업했다더라'고 말했을 때
+- 친구가 내 사진을 '실물이 훨씬 낫다'고 말했을 때
+use_when_en:
+- When a friend asks 'You still haven't done that?'
+- When you realize your text got left on read
+- When the professor cuts off your presentation with 'next person, get ready'
+- When your mom says 'the neighbor's son already got a job'
+- When a friend says 'you look way better in person' about your photo
+avoid:
+- 특정 인종·국적의 억양을 놀리는 영상
+- 진짜 상처받은 사람을 비웃는 영상
+- 광고·공모전에 코미디 영상 그대로 쓰기
+avoid_en:
+- Videos mocking a specific race or nationality's accent
+- Videos laughing at someone who is truly hurt
+- Using the comedy video as-is in ads or contests
+swap:
+  keep:
+  - 신발 던지는 동작
+  - 외침 소리
+  change:
+  - 상처받은 이유
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 4초쯤, 원래 소리 그대로. 말에 크게 당하는 장면 바로 뒤에 붙인다.
+  example:
+    situation: 엄마가 '옆집 아들은 벌써 취업했다더라'고 말했을 때
+    text: Emotional damage!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2021
+risk:
+  level: high
+  note: 유튜브 코미디 영상이라 저작권은 스티븐 히에게 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 스티븐 히
+  works:
+  - When "Asian" Is a Difficulty Mode
+  situations:
+  - 상처
+  - 말에 맞음
+  - 절규
+  - 반응
+  see:
+  - 신발
+  - 소파
+  - 주황 티셔츠 남자
+  topic:
+  - 유튜버·스트리머
+  - 영어권 밈
+  - 표정 짤
+  - 말투·대사
+  from:
+  - Steven He
+  find:
+  - 신발 던지며 소리치는 남자
+  - 이모셔널 데미지 짤
+  - 소파에서 소리치는 아시아 남자
+  - 말 한마디에 상처받는 반응
+  - emotional damage 영상 끝에 붙이는 밈
+variants:
+- text: 노래 〈Pompeii〉에 맞춰 이 외침을 얹은 편집
+  note: 노래 박자에 맞춰 외침을 넣은 편집
+  src: https://knowyourmeme.com/memes/emotional-damage
+  text_en: An edit setting the shout to the song "Pompeii"
+  note_en: An edit that drops the shout on the beat of the song.
+  use: false
+- text: 자막을 단 장면 캡처를 반응 이미지로 쓰는 형태
+  note: 영상 대신 한 장면만 잘라 반응 짤로 쓴다
+  src: https://knowyourmeme.com/memes/emotional-damage
+  text_en: A subtitled screenshot used as a reaction image
+  note_en: A single subtitled frame used as a reaction image.
+  use: false

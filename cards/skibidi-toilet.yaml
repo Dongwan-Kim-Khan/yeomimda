@@ -1,0 +1,137 @@
+id: skibidi-toilet
+name:
+  ko: 스키비디 토일렛
+  en: Skibidi Toilet
+aliases:
+- 스키비디
+- 스키비디 변기
+- Skibidi Toilet
+- Dom Dom Yes Yes
+- 스키비디 토일렛
+- 스키비디 밥 밥 예스 예스
+kind: scene
+origin:
+  region: global
+  source: YouTube 쇼츠 3D 애니 시리즈 (DaFuq!?Boom!)
+  year: 2023
+  who: 스키비디 토일렛(사람 머리 달린 변기)
+  line: null
+  look: 사람 머리가 나온 변기, 카메라맨·스피커맨·TV맨 등장
+  verified: checked
+  src: https://namu.wiki/w/Skibidi%20Toilet
+  korea_note: 국내 언론이 부정적으로 소개, 스키비디 토일렛 마이너 갤러리 있음. 한국어 사전 https://www.yugacrew.com/yugawiki/%EC%8A%A4%ED%82%A4%EB%B9%84%EB%94%94
+    는 알파·잘파 세대 유행어로 설명
+  src2: null
+fetch:
+  query:
+  - 스키비디 토일렛
+  - skibidi toilet
+  urls:
+  - url: https://media.giphy.com/media/qv1MlmBCqhJzVegKsL/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Gamer Wtf GIF'
+  - url: https://www.youtube.com/watch?v=WePNs-G7puA
+    start: '0:03.0'
+    end: '0:10.5'
+    note: skibidi(공식) — 원작자 공식 채널의 시즌1 풀스크린 합본 중 1화 원본 장면. 변기에서 사람 머리가 튀어나와 노래하는 상징 장면.
+  local: null
+meaning: 변기에서 머리가 나오는 뜻 없는 병맛 시리즈
+explain: 2023년 2월부터 DaFuq!?Boom!이 유튜브에 올린 3D 애니메이션으로, 사람 머리가 달린 변기와 카메라맨이 싸운다. '스키비디'는 뜻 없이 붙이는 말로 퍼졌고, 영문 모를 웃음을
+  낼 때 쓴다.
+meaning_en: A nonsense animated series about heads in toilets
+emotion:
+- 황당
+- 뇌절
+use_when:
+- 초등학생 과외 학생의 말을 하나도 못 알아들을 때
+- 사촌 동생과 세대 차이를 뼈저리게 느낄 때
+- 친구가 진지한 질문에 아무 소리나 내며 대답할 때
+- 화장실 간 친구가 문틈으로 얼굴만 내밀 때
+use_when_en:
+- When you can't understand a word your young student says
+- When your little cousin makes you feel ancient
+- When a friend answers a serious question with random noises
+- When a friend pokes just their head out of the bathroom
+avoid:
+- 원작 소리·캐릭터를 그대로 쓰기(저작권)
+- 옛날 밈인데 새 밈처럼 소개하기
+- 성인 시청자에게 설명 없이 길게 쓰기
+avoid_en:
+- Using the original sounds or characters as is (copyright)
+- Introducing this dated meme as a new one
+- Long use on adult viewers with no explanation
+swap:
+  keep:
+  - 변기 머리 캐릭터 또는 후렴 소리
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 의미 없이 웃긴 장면에서만 쓰고 후렴 소리는 쓰지 않는다. 캐릭터는 짧게, 박 첫머리에 시작. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 원작 영상에 저작권이 있어서 소리와 캐릭터를 그대로 쓰면 위험해요. 어린이용 이미지라 성인 시청자에게는 비호감일 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - DaFuq!?Boom!(다퍽붐, 제작자)
+  - HoovyTube(파티클 제공)
+  works:
+  - Skibidi Toilet 시리즈(Source Filmmaker)
+  - 'Skibidi Toilet: Emergence'
+  - 스키비디 토일렛(영화)
+  - 하프라이프 2
+  - Only in Ohio
+  situations:
+  - 브레인롯
+  - 코미디 공포
+  - 변기
+  - 전쟁
+  - 오브젝트 헤드
+  - Z세대 밈
+  - 아포칼립스
+  see:
+  - 변기
+  - 머리
+  - 카메라맨
+  - TV
+  topic:
+  - 유튜버·스트리머
+  - 애니·만화
+  - 인터넷 문화
+  from:
+  - 스키비디 토일렛
+  find:
+  - 변기에서 나온 머리
+  - 변기 머리 애니
+  - 3D 쇼츠 애니
+  - 변기와 카메라맨
+  - 뜻 없는 말
+  - 어린이 밈
+  - 이상한 3D 영상
+variants:
+- text: 카메라맨 / 스피커맨 / TV맨 / 타이탄 스피커맨
+  note: 시리즈 속 대결 구도의 주요 종족·캐릭터(토일렛 vs 카메라맨 등)
+  src: https://namu.wiki/w/Skibidi%20Toilet
+  use: false
+- text: The Skibidi Wars · Skibidi Multiverse · The Skibidi Saga 등
+  note: 메이저 파생작 이름들
+  src: https://namu.wiki/w/Skibidi%20Toilet
+  use: false
+- text: 스키비디와빠빠
+  note: 디시 마이너갤 글 제목, 뜻 없이 '스키비디'를 갖다 붙인 말
+  src: https://gall.dcinside.com/mgallery/board/view/?id=hanmath&no=12284456
+  text_en: Skibidi wa-ppa-ppa
+  note_en: DC minor gallery title; 'skibidi' stuck on with no meaning

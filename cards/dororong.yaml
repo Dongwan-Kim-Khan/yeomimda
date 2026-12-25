@@ -1,0 +1,117 @@
+id: dororong
+name:
+  ko: 도로롱
+  en: Dororong (Doro)
+aliases:
+- DORO
+- 도로이누
+- 댕댕도로시
+- 오렌지 도로롱
+kind: image
+origin:
+  region: global
+  source: '승리의 여신: 니케 (2차 창작 캐릭터, 소울워커 ''댕댕라'' 기반)'
+  year: 2023
+  who: 도로시 (도로롱)
+  line: null
+  look: 분홍 머리 도로시 얼굴에 짤막한 흰 네 발 동물 몸체를 붙인 하찮고 멍한 표정의 SD 캐릭터
+  verified: checked
+  src: https://namu.wiki/w/%EB%8F%84%EB%A1%9C%EB%A1%B1
+  src2: https://game.donga.com/116722/
+fetch:
+  query:
+  - 도로롱
+  - 니케 도로롱
+  - Doro meme
+  urls:
+  - url: https://www.youtube.com/watch?v=NDnb8Qgp9Tk
+    start: '0:04.0'
+    end: '0:09.5'
+    note: '승리의 여신: 니케 — 공식 서머 송 영상 속 네 발로 달리는 도로롱 장면'
+  local: null
+meaning: 하찮고 멍한 얼굴로 기행을 벌이는 니케 팬덤 대표 밈 캐릭터
+explain: '2023년 6월 게임 〈승리의 여신: 니케〉 커뮤니티에서 〈소울워커〉 팬아트 ''댕댕라''의 몸에 도로시를 입혀 만든 2차 창작 캐릭터다. 멍한 얼굴로 빠르게 벌이는 기행이 인기를 끌어
+  해외로 퍼졌고 공식 이모티콘도 나왔다. 엉뚱한 짓이나 선물을 건네는 상황에 쓴다.'
+meaning_en: 'A goofy four-legged chibi meme character created by combining a SoulWorker fan-art body with Dorothy
+  from Goddess of Victory: Nikke, famous across Korea, Japan, and China.'
+emotion:
+- 하찮음
+- 귀여움
+- 엉뚱함
+- 웃김
+use_when:
+- 친구에게 쓸데없지만 귀여운 기프티콘이나 귤을 건넬 때
+- 야근이나 시험을 겨우 끝내고 멍해진 상태를 짤로 보낼 때
+- 그래픽카드나 램 가격이 올랐을 때 커뮤니티 유머 짤로 쓸 때
+- 원작을 몰라도 웃긴 4족보행 캐릭터 움짤로 단톡방 분위기를 띄울 때
+- 겉은 진지한데 속은 멍한 반전 매력을 표현하고 싶을 때
+use_when_en:
+- Giving a friend a small, silly gift like a tangerine or snack coupon
+- Sending a blank-faced reaction after surviving overtime or exams
+- Making PC hardware price jokes in tech and gaming communities
+- Lightening a group chat with an absurd scurrying mascot GIF
+- Showing a gap between a serious mood and a goofy reaction
+avoid:
+- 무허가 2차 창작 이미지를 상업 굿즈나 유료 광고에 그대로 쓰기
+- 진지한 추모나 재난 안내 글에 웃긴 동물 짤로 붙이기
+avoid_en:
+- Using fan-made artwork in unlicensed commercial merch or paid ads
+- Posting goofy reaction GIFs on serious memorials or emergency notices
+swap:
+  keep:
+  - 큰 머리·짧은 흰 몸체 비율
+  - 생각 없어 보이는 멍한 표정
+  change:
+  - 손에 든 물건(오렌지·그래픽카드·램 등)
+  - 합성할 배경·움직임
+edit:
+  layout: hero
+  sec: 5.5
+  audio: none
+  note: 빠르게 통통 뛰는 움짤이나 오렌지·부품을 내미는 정지 짤로 1~2초 짧게 넣으면 잘 산다.
+  example:
+    situation: 야근 끝에 팀원에게 간식 하나를 건넬 때
+    text: (오렌지를 든 도로롱 짤)
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2023-12
+risk:
+  level: mid
+  note: 게임 캐릭터를 바탕으로 한 2차 창작이라, 광고나 굿즈 같은 상업 용도로는 쓰지 않는 게 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 도로시
+  works:
+  - '승리의 여신: 니케'
+  - 소울워커
+  situations:
+  - 야근
+  - 선물
+  - 컴퓨터 부품
+  - 단톡방 짤
+  see:
+  - 분홍 머리 캐릭터
+  - 흰 네 발 몸체
+  - 오렌지
+  - 멍한 표정
+  topic:
+  - 게임
+  - 표정 짤
+  - 영어권 밈
+  - 캐릭터
+  from:
+  - '승리의 여신: 니케'
+  find:
+  - 분홍 머리 네 발 댕댕이 짤
+  - 니케 멍한 캐릭터
+  - 오렌지 들고 있는 밈 캐릭터
+  - 중고 그래픽카드 들고 오는 짤

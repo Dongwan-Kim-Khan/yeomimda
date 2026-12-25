@@ -1,0 +1,117 @@
+id: maxwell-cat
+name:
+  ko: 맥스웰 고양이
+  en: Maxwell the Cat / Spinning Cat
+aliases:
+- Maxwell the Cat
+- 맥스웰 캣
+- 회전하는 고양이
+kind: scene
+origin:
+  region: global
+  source: Imgur 사진(2017) · 〈게리모드〉 3D 모델·트위터(2022)
+  year: 2022
+  who: (3D 고양이 모델)
+  line: null
+  look: 앞발을 모으고 엎드린 저해상도 3D 흑백 턱시도 고양이가 무표정으로 제자리에서 빙글빙글 도는 모습
+  verified: checked
+  src: https://knowyourmeme.com/memes/maxwell-the-cat-spinning-cat
+  src2: https://www.meme.com/memes/maxwell-the-cat-spinning-cat
+fetch:
+  query:
+  - 맥스웰 고양이 원본
+  - Maxwell the Cat Theme
+  urls:
+  - url: https://www.youtube.com/watch?v=kOG0_qjKWEI
+    start: '0:00.0'
+    end: '0:05.8'
+    note: 저해상도 3D 턱시도 고양이 모델이 제자리에서 한 바퀴 빙글빙글 도는 장면
+  local: null
+meaning: 아무 생각 없이 빙글빙글 도는 무표정 3D 고양이
+explain: 2017년 Imgur에 올라온 흑백 고양이 사진(실제 이름 제스)을 2022년 10월 〈게리모드〉용 3D 모델로 만든 데서 시작됐다. 그해 11월 트위터에 회전 GIF가 올라온 뒤 Weebl의
+  'Stockmarket' 곡과 자주 묶여 맥스웰 테마로 불린다. 멍하거나 엉뚱한 정적 장면에 끼워 넣을 때 쓴다.
+meaning_en: A low-poly 3D black-and-white tuxedo cat model from Garry's Mod spinning endlessly, famously paired
+  with Weebl's chiptune track 'Stockmarket'.
+emotion:
+- 무념무상
+- 엉뚱함
+- 중독성
+- 귀여움
+use_when:
+- 할 일은 산더미인데 머릿속이 하얘져 멍때리는 장면을 넣을 때
+- 시험 문제를 읽자마자 뇌가 멈춘 상태를 표현할 때
+- 로딩 화면이나 답변 기다리는 짧은 공백을 채울 때
+- 중요한 회의 뒤 아무 의미 없는 휴식 시간을 보여 줄 때
+- 친구 말의 맥락을 전혀 못 알아들어 머리가 빙빙 돌 때
+use_when_en:
+- When zoning out blankly with a pile of unfinished tasks
+- When your brain freezes the second you read an exam question
+- When filling a short loading screen or waiting pause
+- When showing a mindless break right after a tense meeting
+- When completely failing to follow what a friend just said
+avoid:
+- 진지한 사고·위로 영상의 로딩이나 여백 화면
+- 다른 회전 고양이 밈(OIIA 회색 고양이)과 같은 밈으로 섞어 설명하기
+avoid_en:
+- Serious accidents or somber videos
+- Confusing it with the separate grey spinning cat (OIIA) meme
+swap:
+  keep:
+  - 저해상도 3D 흑백 고양이의 일정한 회전
+  - 무표정과 경쾌한 배경음악의 대비
+  change:
+  - 회전 속도와 배경음악
+  - 고양이가 떠 있는 배경
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 4~6초 한 바퀴 루프 구간을 얹어 멍한 정적을 채운다. 빠르게 돌려 배속하면 정신없는 뇌정지 느낌이 난다.
+  example:
+    situation: 강의 중 교수님 설명이 안 들려서 머릿속이 비었을 때
+    text: 내 머릿속 현재 상태 (맥스웰 고양이 회전)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2022-11
+risk:
+  level: mid
+  note: 배경음악('Stockmarket') 저작권은 원작자 Weebl에게 있어요. 실제 사진 기반 3D 팬 모델이라 상업 영상에 그대로 쓸 때는 출처를 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 게리모드
+  - Stockmarket (Weebl)
+  situations:
+  - 멍때림
+  - 로딩
+  - 무념무상
+  - 뇌정지
+  - 공백 채우기
+  see:
+  - 흑백 고양이
+  - 저해상도 3D
+  - 식빵 자세
+  - 제자리 회전
+  topic:
+  - 게임
+  - 동물
+  - 영어권 밈
+  - 표정 짤
+  - 인터넷 문화
+  from:
+  - 게리모드
+  - 트위터
+  find:
+  - 빙글빙글 도는 검은 고양이 3D
+  - 회전하는 턱시도 고양이
+  - 스톡마켓 브금 고양이
+  - 게리모드 들고 다니는 고양이
+  - 무표정 회전 고양이 gif

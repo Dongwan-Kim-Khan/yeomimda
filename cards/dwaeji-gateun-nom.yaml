@@ -1,0 +1,105 @@
+id: dwaeji-gateun-nom
+name:
+  ko: 도대체 얼마나 처먹는 게야, 돼지 같은 놈
+  en: How much do you eat, you pig! (King Gwanggaeto)
+aliases:
+- 풍발 돼지 같은 놈
+- 광개토태왕 돼지 같은 놈
+- 정호근 도대체 얼마나 처먹는 게야
+kind: scene
+origin:
+  region: kr
+  source: 광개토태왕 (KBS1 대하드라마)
+  year: 2011
+  who: 풍발(정호근 분)
+  line: 도대체 얼마나 처먹는 게야! 돼지 같은 놈...
+  look: 두건을 쓴 장수가 눈을 치켜뜨고 상대를 꾸짖는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%ED%92%8D%EB%B0%9C(%EA%B4%91%EA%B0%9C%ED%86%A0%ED%83%9C%EC%99%95)
+  src2: https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003221760
+fetch:
+  query:
+  - 광개토태왕 풍발 도대체 얼마나 처먹는 게야
+  urls:
+  - url: https://www.youtube.com/watch?v=AznBp3IK8K4
+    start: '0:00.0'
+    end: '0:05.3'
+    note: 풍발이 '도대체 얼마나 처먹는 게야, 돼지 같은 놈'을 말하는 장면
+  local: null
+meaning: 많이 먹는 사람에게 던지는 핀잔
+explain: KBS1 대하드라마 〈광개토태왕〉에서 풍발이 여석개를 도발하며 한 말. 겁을 얼마나 먹었느냐는 뜻이지만 먹는 이야기로 쓰인다. 다이어트하겠다던 사람이 먹을 때 놀리는 데 쓴다.
+meaning_en: A general's taunt, 'how much are you eating?'; now used to tease someone who is eating a lot.
+emotion:
+- 핀잔
+- 놀림
+- 웃김
+use_when:
+- 다이어트한다던 친구가 치킨을 시켰을 때
+- 뷔페에서 세 번째 접시를 가져오는 친구를 봤을 때
+- 야식 안 먹겠다던 룸메이트가 라면을 끓일 때
+- 혼자 피자 한 판을 다 먹었다는 말을 들었을 때
+use_when_en:
+- When a friend on a diet orders fried chicken
+- When you see a friend bring a third plate at the buffet
+- When a roommate who swore off late-night snacks boils ramen
+- When you hear someone ate a whole pizza alone
+avoid:
+- 체형이나 몸무게에 예민한 사람에게 쓰기
+- 섭식 문제를 겪는 사람을 놀리는 글
+avoid_en:
+- Using it on someone sensitive about body shape or weight
+- Posts that tease someone with an eating problem
+swap:
+  keep:
+  - 꾸짖는 말투
+  change:
+  - 먹는 대상
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 4~5초, 원래 소리 그대로. 앞에 먹는 장면을 1초 먼저 보여 준다.
+  example:
+    situation: 다이어트한다던 친구가 치킨을 시켰을 때
+    text: 도대체 얼마나 처먹는 게야, 돼지 같은 놈
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요. 체형을 놀리는 말로 읽히지 않게 조심하세요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 정호근
+  - 방형주
+  works:
+  - 광개토태왕
+  situations:
+  - 핀잔
+  - 다이어트
+  - 야식
+  - 먹방
+  see:
+  - 두건
+  - 수염
+  - 꾸짖는 얼굴
+  - 남자
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 광개토태왕
+  find:
+  - 두건 쓴 장수가 꾸짖음
+  - 돼지 같은 놈 짤
+  - 정호근 명대사
+  - 다이어트 놀리는 짤
+  - 사극 먹을 때 쓰는 짤

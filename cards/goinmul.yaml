@@ -1,0 +1,103 @@
+id: goinmul
+name:
+  ko: 고인물
+  en: Stagnant Water (Hardcore Veteran)
+aliases:
+- 썩은물
+- 고여버렸다
+kind: line
+origin:
+  region: kr
+  source: 게임 〈마비노기 영웅전〉 간담회 발언
+  year: 2010
+  who: 게임 디렉터
+  line: 고인물
+  look: 신규 유입 없이 오래 머문 유저를 가리키던 말
+  verified: web
+  src: https://namu.wiki/w/%EA%B3%A0%EC%9D%B8%EB%AC%BC
+  src2: https://www.dailygame.co.kr/view.php?ud=201108111737500048650
+fetch:
+  query:
+  - 고인물
+  - 게임 고인물
+  urls: []
+  local: null
+meaning: 한 분야에 오래 머물러 압도적으로 숙련된 사람
+explain: 2010년 게임 〈마비노기 영웅전〉 디렉터가 신규 유저가 안 들어오면 고인 물처럼 된다고 말한 데서 퍼졌다. 기존 유저를 가리키던 말이 지금은 게임 밖에서도 초고수나 텃세 부리는 올드비를
+  뜻한다. 압도적인 숙련도를 볼 때 쓴다.
+meaning_en: From a 2010 game director's remark about stagnant player pools; now refers to hardcore veterans with
+  absurd mastery (or gatekeeping old-timers).
+emotion:
+- 감탄
+- 경외
+- 자조
+use_when:
+- 게임에서 기본 복장만 입고 보스를 한 대도 안 맞고 잡을 때
+- 신입이 이제 막 배우는 일을 선배가 눈 감고 1분 만에 끝낼 때
+- 한 카페 메뉴나 맛집을 10년째 다닌 친구를 놀릴 때
+- 장수 시험이나 취미 판의 수준이 너무 높아져 진입이 어려울 때
+use_when_en:
+- Watching a player beat a tough boss naked without taking a hit
+- Seeing a senior finish a task in a minute that takes rookies hours
+- Teasing a friend who has gone to the same spot for ten years straight
+- Describing an exam or hobby dominated by longtime veterans
+avoid:
+- 노력해 온 초보자를 배척하며 텃세 부리는 말
+- 누군가의 나이 자체를 비하하는 맥락
+avoid_en:
+- Gatekeeping or shaming newcomers trying to learn
+- Attacking someone simply for their age
+swap:
+  keep:
+  - 오래 머문 숙련자·올드비 비유
+  change:
+  - 단계 표현(썩은물·화석·석유)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 초보와 고수의 속도 차이를 나란히 보여 주는 편집에 잘 어울린다.
+  example:
+    situation: 알바 3년 차 선배가 포스기 안 보고 주문을 다 외워 찍을 때
+    text: 이 구역 고인물 등장
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 일상 어휘처럼 쓰여 부담 없지만 상대를 꼰대 취급하는 뉘앙스는 조심해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 마비노기 영웅전
+  situations:
+  - 고수
+  - 장인
+  - 진입장벽
+  - 올드비
+  see:
+  - 고인물 글자
+  - 게임 플레이 화면
+  - 숙련자와 초보 대비
+  topic:
+  - 게임
+  - 줄임말·신조어
+  - 인터넷 문화
+  from:
+  - 마비노기 영웅전
+  find:
+  - 뉴비 반대 고수
+  - 썩은물 석유 등급
+  - 마영전 디렉터 발언
+  - 오래된 장인 유저
+  - 하드코어 올드비

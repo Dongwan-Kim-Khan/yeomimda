@@ -1,0 +1,131 @@
+id: always-has-been
+name:
+  ko: 원래 그랬어 (우주인)
+  en: Always Has Been
+aliases:
+- Wait, it's all Ohio?
+- Always has been
+- 우주인 총 밈
+kind: image
+origin:
+  region: global
+  source: 우주인 두 명이 지구를 보는 그림(뒤 우주인이 총을 겨눔), 2016년 첫 등장, 2020년 확산
+  year: 2016
+  who: null
+  line: Wait, it's all ___? / Always has been
+  look: 검은 우주, 왼쪽 지구, 앞 우주인이 지구를 보고 뒤 우주인이 그 등 뒤에서 총을 겨눔
+  verified: checked
+  src: https://knowyourmeme.com/memes/wait-its-all-ohio-always-has-been
+fetch:
+  query: []
+  urls: []
+template:
+  url: https://i.imgflip.com/46e43q.png
+  page: https://imgflip.com/memetemplate/252600902/Always-Has-Been
+  file: cache/_templates/always-has-been.png
+  size:
+  - 960
+  - 540
+  blank: true
+  animated: false
+  boxes:
+  - name: 지구(정체)
+    x: 0.11
+    y: 0.33
+    w: 0.31
+    h: 0.28
+    style: outline
+    align: center
+    valign: middle
+  - name: 앞 우주인(깨달음)
+    x: 0.34
+    y: 0.12
+    w: 0.3
+    h: 0.2
+    style: outline
+    align: center
+    valign: middle
+  - name: 뒤 우주인(원래 그랬어)
+    x: 0.65
+    y: 0.68
+    w: 0.31
+    h: 0.2
+    style: outline
+    align: center
+    valign: middle
+  caption: null
+  note: imgflip 인기 틀. 지구·앞 우주인·뒤 우주인 3칸.
+meaning: 방금 깨달은 충격적인 사실이 사실 원래부터 그랬음
+explain: 지구를 보는 우주인 등 뒤에서 다른 우주인이 총을 겨누며 'Always has been'(원래 그랬어)이라 답하는 그림. 방금 깨달은 충격적인 사실이 원래부터 그랬다고 밝힐 때 쓴다.
+meaning_en: A shocking thing you just realized has actually always been true ('Wait, it's all X?' 'Always has been').
+emotion:
+- 깨달음
+- 허탈
+use_when:
+- '''알고 보니 원래부터 ~였다'' 반전'
+- 폰 용량을 차지한 게 사진이 아니라 앱 캐시였다는 걸 알았을 때
+- 학과 단톡방 알림이 원래부터 전부 과제 공지였다는 걸 깨달았을 때
+- 내 월급이 처음부터 월세에 쓰이도록 짜여 있었다는 걸 알았을 때
+use_when_en:
+- 'Twist: ''turns out it was always like this'''
+- When you find out your phone storage was mostly app cache, not photos
+- When you realize your department chat was always just assignment notices
+- When you realize your salary was always meant for rent
+avoid:
+- 총을 강조하는 폭력 맥락
+- '''Always has been'' 줄을 바꾸기'
+avoid_en:
+- Violent contexts that focus on the gun
+- Changing the 'Always has been' line
+swap:
+  keep:
+  - Always has been
+  change:
+  - 앞 우주인의 '잠깐, ~?' 질문
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 캐러셀 표지 위 칸 꽉 채움.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+risk:
+  level: low
+  tags: []
+  note: null
+updated: '2026-12-22'
+variants:
+- text: 추억이라니 그게 무슨 소리야 데브는 항상 그래왔어
+  note: 루리웹 유머 게시판 '쿠키런) 보상 97% 토막낸 한국 게임 근황' 글의 댓글(2026-08-31). 짤 없이 대사만 우리말로 옮겨 씀
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/76506047
+  best: true
+  text_en: Memories? What are you talking about, the devs have always been like this
+  note_en: Ruliweb comment on a game-rewards-cut post (2026-08)
+- text: Always has been; Wait, it's all inverted?
+  note: imgflip 우주인 짤
+  src: https://imgflip.com/i/b4jwon
+  note_en: imgflip astronaut meme
+- text: Always has been. wait there's no ice wall?
+  note: imgflip 우주인 짤 (지구평평설 놀림)
+  src: https://imgflip.com/i/b6v7c3
+  note_en: imgflip astronaut meme (mocking flat-earthers)
+labels:
+  see:
+  - 우주인
+  - 지구
+  - 총
+  - 우주
+  topic:
+  - 과학
+  - 표정 짤
+  - 영어권 밈
+  find:
+  - 우주인 총 겨누는 짤
+  - 지구 보는 우주인
+  - 원래 그랬어
+  - 충격적인 사실 깨달음
+  - 뒤에서 총 겨눈 우주인
+  - 사실은 처음부터

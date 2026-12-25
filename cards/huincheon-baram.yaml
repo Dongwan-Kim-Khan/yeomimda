@@ -1,0 +1,120 @@
+id: huincheon-baram
+name:
+  ko: 흰 천과 바람만 있으면 어디든 갈 수 있어
+  en: With a white cloth and wind, I can go anywhere
+aliases:
+- 하얀 천이랑 바람만 있으면 어디든 갈 수 있어
+- 흰 천과 바람만 있다면
+- 윤지후 흰 천과 바람
+- 꽃보다 남자 요트 대사
+kind: scene
+origin:
+  region: kr
+  source: 꽃보다 남자 (KBS 2TV 드라마)
+  year: 2009
+  who: 윤지후(김현중 분)
+  line: 흰 천과 바람만 있으면 어디든 갈 수 있어
+  look: 요트의 흰 돛과 붉은 돛대 옆에 선 윤지후가 바람을 맞으며 아련한 표정으로 금잔디에게 말하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%9C%A4%EC%A7%80%ED%9B%84
+  src2: https://www.fnnews.com/news/201110282143422736
+fetch:
+  query:
+  - 꽃보다 남자 하얀 천이랑 바람만 있으면 KBS
+  urls:
+  - url: https://www.youtube.com/watch?v=P5fRslAmVLo
+    start: '0:04.9'
+    end: '0:10.2'
+    note: 돛대 옆에 선 윤지후가 금잔디에게 '하얀 천이랑 바람만 있으면 어디든 갈 수 있어'라고 말하는 장면
+  local: null
+meaning: 괜히 분위기 잡고 낭만에 빠진 척하는 말
+explain: KBS 드라마 〈꽃보다 남자〉(2009)에서 윤지후(김현중)가 한 말로, 실제 대사는 '하얀 천이랑 바람만 있으면 어디든 갈 수 있어'다. 오글거리는 명대사로 꼽혀 배우 이종석이 폼 잡은
+  사진에 붙이기도 했다. 괜히 분위기 잡고 허세를 부릴 때 쓴다.
+meaning_en: A cheesy line for striking a dreamy, overly romantic pose.
+emotion:
+- 오글거림
+- 허세
+- 낭만
+use_when:
+- 선풍기 바람에 이불을 휘날리며 방구석에서 폼 잡을 때
+- 잔고 없는 친구와 무계획 여행을 떠나려 할 때
+- 스쿠터나 자전거에 기대 아련한 사진을 찍어 올릴 때
+- 빨래를 널다가 흰 침대보가 바람에 크게 부풀었을 때
+use_when_en:
+- Posing dramatically indoors with a bedsheet flapping in front of a fan
+- Planning an impulsive, low-budget trip with a broke friend
+- Taking a deliberately wistful pose leaning on a scooter or bike
+- Hanging laundry and watching a white sheet billow in the wind
+avoid:
+- 선박·해양 안전 사고처럼 실제 바다 위험을 다루는 영상
+- 방송사 드라마 원본 클립을 광고나 수익형 콘텐츠에 그대로 쓰는 일
+avoid_en:
+- Serious maritime safety or accident coverage
+- Using the original drama clip as-is in ads or commercial videos
+swap:
+  keep:
+  - 아련한 눈빛과 바람 맞는 구도
+  - '''OO과 바람만 있으면'' 틀'
+  change:
+  - '''흰 천'' 자리에 넣을 일상 물건(이불·마스크 등)'
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 약 5초. 아련한 분위기 뒤에 엉뚱한 현실 컷(걸어가는 뒷모습 등)을 바로 붙이면 웃음이 커진다.
+  example:
+    situation: 교통카드 잔액이 부족해서 걸어가야 할 때
+    text: 흰 천과 바람만 있으면 어디든 갈 수 있어
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김현중
+  - 구혜선
+  - 윤지후
+  - 금잔디
+  works:
+  - 꽃보다 남자
+  situations:
+  - 허세
+  - 오글거림
+  - 여행
+  - 추억
+  see:
+  - 요트 돛
+  - 긴 머리 남자
+  - 밀짚모자 쓴 여자
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 꽃보다 남자
+  find:
+  - 꽃남 요트 대사
+  - 김현중 오글거리는 대사
+  - 하얀 천이랑 바람만 있으면
+  - 어디든 갈 수 있어 짤
+variants:
+- text: 흰 천과 바람만 있으면 어디든 갈 수 있어! 어떻게 가나요?
+  note: 배우 이종석이 2011년 미투데이에 스쿠터 사진과 함께 올린 패러디(파이낸셜뉴스 보도)
+  src: https://www.fnnews.com/news/201110282143422736
+  text_en: With a white cloth and wind, I can go anywhere! How do I get there?
+  note_en: Parody posted by actor Lee Jong-suk in 2011 with a scooter photo (Financial News)
+- text: 하얀 천과 바람만 있으면, 타임머신 탑승 가능?!
+  note: KBS 해피투게더 선공개 유튜브 영상 제목(2026-09-04)
+  src: https://www.youtube.com/watch?v=cAG59wrUEIA
+  text_en: With a white cloth and wind, can we board a time machine?!
+  note_en: KBS Happy Together preview video title (Sep 4, 2026)

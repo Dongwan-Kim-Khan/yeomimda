@@ -1,0 +1,135 @@
+id: meolligalli
+name:
+  ko: 멀리갈리
+  en: null
+aliases:
+- 멀리 할리갈리
+- 할리갈리 하우스룰
+kind: format
+origin:
+  region: kr
+  source: 할리갈리 종을 멀리 두는 놀이 규칙(2026년 8월 릴스)
+  note: 발이 빠르면 뒤집을 수 있고, 다칠 수 있으니 장애물 없는 넓은 곳에서 해야 한다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/192
+fetch:
+  query:
+  - 멀리갈리
+  urls:
+  - url: https://www.youtube.com/watch?v=j6jU7PLCRbI
+    start: '0:03.2'
+    end: '0:05.7'
+    note: 수원삼성 블루윙즈TV(공식) — '명절연휴에 모여서 (피도 눈물도 없는) 멀리갈리' (2026-09-23, 4분, 구단 공식).
+  - url: https://www.youtube.com/watch?v=Ge0EiEiKOmQ
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=UPg84Yt_1F4
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=O7HjFI8saT0
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 종을 멀리 놓고 뛰어가서 치는 할리갈리
+explain: 같은 과일이 5개가 되면 종을 치는 할리갈리에서 종만 저 멀리 옮긴 규칙이다. 눈치 싸움이 달리기 시합이 돼 2026년 8월 릴스에서 인기를 끌었고, 엠티나 모임에서 몸을 쓰며 놀 때
+  쓴다.
+meaning_en: 'Halli Galli variant with the bell far away: collect five fruits first, then run to ring it.'
+emotion:
+- 경쟁
+- 달리기
+use_when:
+- 엠티에서 앉아만 있던 사람들을 뛰게 만들 때
+- 해변에서 모래를 차며 종까지 달릴 때
+- 보드게임이 지루해진 가족이 규칙을 바꿀 때
+- 다음 날 온몸이 쑤신 이유를 설명할 때
+use_when_en:
+- When you need the couch potatoes on the retreat to run
+- When you kick up sand racing to the bell on the beach
+- When a bored family changes the board game rules
+- When you explain why your whole body aches today
+avoid:
+- 규칙 설명 없이 이름만 던지기
+- 실제 게임 장면 없이 글자만 쓰기
+- 낱말 뜻 모르는 사람에게 해설 없이 쓰기
+avoid_en:
+- Dropping just the name without explaining the rules
+- Using only text with no real game scene
+- Using it unexplained with people who don't know the word
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 다 같이 조용히 카드를 보는 컷을 길게 두었다가 일제히 뛰는 순간 음악을 터뜨린다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-8
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 할리갈리(보드게임)
+  situations:
+  - 보드게임
+  - MT
+  - 여름 휴가
+  - 친구 모임
+  - 순발력
+  - 달리기
+  - 부상 주의
+  see:
+  - 종
+  - 카드
+  - 과일
+  - 보드게임
+  topic:
+  - 게임
+  - 친구
+  - 인터넷 문화
+  from:
+  - 할리갈리
+  find:
+  - 종 멀리 두기
+  - 보드게임 변형 규칙
+  - 과일 다섯 개
+  - 종 치러 달려가기
+  - 하우스룰
+  - 보드게임 릴스
+  - 달리는 게임
+  - 종을 먼저 치기
+variants:
+- text: 명절연휴에 모여서 (피도 눈물도 없는) 멀리갈리🔔
+  note: 축구단 유튜브 제목, 선수들이 명절에 한 게임
+  text_en: A holiday get-together for (ruthless) Long-Distance Halli Galli 🔔
+  note_en: Football club YouTube title; players' holiday game
+  src: https://www.youtube.com/watch?v=j6jU7PLCRbI
+  best: true
+- text: 추석 멀리갈리
+  note: 몬스타엑스 유튜브 제목, 추석에 멤버끼리 게임
+  text_en: Chuseok Long-Distance Halli Galli
+  note_en: MONSTA X YouTube title; members play on the harvest holiday
+  src: https://www.youtube.com/watch?v=Jsh5qFddRK8
+- text: 🤪우당탕탕 멀리갈리 대작전🤪
+  note: 부부 유튜브 제목, 둘이 뛰며 하는 게임
+  text_en: 🤪Operation Chaotic Long-Distance Halli Galli🤪
+  note_en: A couple's YouTube title; the two race for the bell
+  src: https://www.youtube.com/watch?v=5mFdH4Wqndw

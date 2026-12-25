@@ -1,0 +1,123 @@
+id: be-like-bill
+name:
+  ko: 빌처럼 되세요
+  en: Be like Bill
+aliases:
+- Bill is smart
+- 빌은 똑똑합니다
+kind: format
+origin:
+  region: global
+  source: Reddit 등 (2015-10경 등장)
+  year: 2015
+  who: null
+  line: Bill is smart. Be like Bill. (빌은 똑똑합니다. 빌처럼 되세요.)
+  look: 졸라맨 그림체의 빌이 컴퓨터를 하는 단순한 그림 + 3인칭 문장
+  verified: web
+  src: https://namu.wiki/w/Be%20like%20Bill
+fetch:
+  query:
+  - be like bill meme template
+  urls:
+  - url: https://knowyourmeme.com/memes/be-like-bill
+    start: null
+    end: null
+    note: Know Your Meme — 이미지(졸라맨 그림) 문구 밈이라 영상·시각 없음. 나무위키는 2015-10경 레딧 등 최초 등장, 기원 불명.
+  local: null
+meaning: 당연한데 사람들이 안 지키는 것을 모범 사례로 비꼬는 형식
+explain: 졸라맨 그림체의 빌이 컴퓨터를 하며 '빌은 똑똑합니다. 빌처럼 되세요.'라고 하는 형식. 2015년경 Reddit 등에서 시작됐고, 당연한데 잘 안 지키는 행동을 비꼴 때 쓴다.
+meaning_en: Sarcastic format praising 'Bill' for obvious good behavior that people still don't follow.
+emotion:
+- 비꼼
+- 교훈
+use_when:
+- 하지 말아야 할 행동을 비꼬는 자막 컷
+- 단톡방에서 읽고 바로 답하는 모범 사례를 비꼴 때
+- 지하철에서 내리는 사람 먼저 보내는 모범 시민을 말할 때
+- 알림을 끄고 공부에 집중하는 모범 사례를 소개할 때
+use_when_en:
+- Captions mocking things people shouldn't do
+- When you mock the model way of replying promptly in the group chat
+- When you point out the model commuter who lets people exit first
+- When you present the model student who mutes notifications to study
+avoid:
+- 옛날 밈인데 요즘 감성 장면에 섞기
+- 졸라맨 그림 없이 문형만 쓰기
+- 특정인을 직접 겨냥해 비꼬기
+avoid_en:
+- Mixing this dated meme into a trendy, current-style edit
+- Using only the sentence pattern without the stick figure
+- Aiming the sarcasm directly at a specific person
+swap:
+  keep:
+  - '''빌은 ~합니다. 빌은 똑똑합니다. 빌처럼 되세요'' 문형'
+  change:
+  - 빌이 하는 행동
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 전체 화면 4초. 졸라맨 빌 그림에 '빌은 ~합니다' 문형을 한 줄씩 박에 맞춰 올린다. 낡은 밈이라 사용 전 사용자에게 알린다. 소리 없음.
+  example:
+    situation: 과제를 미리 끝내는 친구
+    text: 빌은 과제를 미리 냅니다. 빌처럼 되세요.
+    situation_en: A friend who finishes homework early
+    text_en: Bill turns in homework early. Be like Bill.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-15'
+labels:
+  people:
+  - 빌(졸라맨 그림체 캐릭터)
+  works:
+  - 레딧(2015-10경 등장)
+  situations:
+  - 당연한 일 안 지키는 사람 비꼼
+  - 모범 사례
+  - SNS 매너
+  - 페이스북
+  - 인터넷 예절
+  - 교훈 드립
+  see:
+  - 졸라맨
+  - 컴퓨터
+  topic:
+  - 인터넷 문화
+  - 영어권 밈
+  - 코미디
+  from:
+  - 레딧
+  find:
+  - 당연한데 안 지키는 것
+  - 졸라맨 그림
+  - 모범 사례 비꼬기
+  - 빌은 똑똑하다
+  - 막대 인간 그림
+  - 세 줄 짜리 훈계
+variants:
+- text: 빌입니다. 빌은 페이스북의 색깔을 바꿀 수 있다는 광고를 봅니다. 빌은 바보가 아니라서, 그걸 누르지 않습니다. 빌은 똑똑합니다. 빌처럼 되세요.
+  note: 나무위키 예시(스팸광고를 본 빌)
+  src: https://namu.wiki/w/Be%20like%20Bill
+  text_en: This is Bill. Bill sees an ad saying he can change Facebook's color. Bill is no fool, so he doesn't click
+    it. Bill is smart. Be like Bill.
+  note_en: Example sentence
+- text: 빌입니다. 빌은 위키피디아에서 오류를 발견하고 고칩니다. 빌은 사려 깊습니다. 빌처럼 되세요.
+  note: 나무위키 예시(위키페어리)
+  src: https://namu.wiki/w/Be%20like%20Bill
+  text_en: This is Bill. Bill finds an error on Wikipedia and fixes it. Bill is thoughtful. Be like Bill.
+  note_en: Example in the wiki article (WikiFairy)
+- text: 빌은 인터넷을 하다 불쾌한 것을 발견하고 지나갑니다. 빌은 똑똑합니다. 빌처럼 되세요.
+  note: 제일 널리 알려진 시초 유형
+  src: https://namu.wiki/w/Be%20like%20Bill
+  use: false

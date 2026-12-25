@@ -1,0 +1,126 @@
+id: jusik-gwangdae
+name:
+  ko: 주식 광대
+  en: Stock Market Clown (Pennywise)
+aliases:
+- 페니와이즈 주식
+- 주식 페니와이즈
+- 하수구 광대
+kind: image
+origin:
+  region: global
+  source: 1990년 TV 미니시리즈 〈그것(It)〉의 페니와이즈 장면을 주식 커뮤니티가 짤로 쓴 것
+  year: 1990
+  who: 페니와이즈(팀 커리 분)
+  line: null
+  look: 흰 분장을 한 광대가 하수구 구멍 안에서 웃으며 내다보는 모습
+  verified: checked
+  src: https://namu.wiki/w/%E2%97%8B%E2%97%8B%ED%95%98%EB%A9%B4%20%EA%B7%B8%EB%A7%8C%EC%9D%B4%EC%95%BC
+  src2: https://www.youtube.com/watch?v=4ZVP5Kfe4o0
+fetch:
+  query:
+  - 주식 광대 페니와이즈
+  - It 1990 Pennywise sewer scene
+  urls:
+  - url: https://www.youtube.com/watch?v=WeTgEtu1uoQ
+    start: '0:59.8'
+    end: '1:05.6'
+    note: Hulu — 1990년 〈그것〉 하수구 속에서 페니와이즈가 웃으며 풍선을 꺼내는 장면
+  local: null
+meaning: 하락장에서 절망하거나 남을 꼬드기는 투자자 비유
+explain: 1990년 드라마 〈그것〉에서 팀 커리가 연기한 광대 페니와이즈를 주식·코인에 실패한 투자자의 상징으로 쓰는 밈이다. 2025년 세계 증시 폭락 때 더 힘을 얻었고, 종목을 사라고 꼬드기는
+  모습으로도 쓴다. 잔고가 녹은 처지를 자조할 때 쓴다.
+meaning_en: Tim Curry's 1990 Pennywise repurposed in Korean stock/crypto communities as a desperate, sewer-dwelling
+  investor meme.
+emotion:
+- 절망
+- 자조
+- 광기
+- 웃김
+use_when:
+- 적금 깨고 산 종목이 사자마자 파랗게 내려갔을 때
+- 친구가 망해 가는 코인을 '두 번째 기회'라며 권할 때
+- 5% 떨어지고 2% 오른 걸 반등이라고 좋아할 때
+- 장이 열리자마자 계좌가 녹는 걸 지켜볼 때
+use_when_en:
+- When the stock you bought turns red the second you hit buy
+- When a friend pitches a sinking coin as your 'second chance'
+- When you cheer a 2% bounce after a 5% drop
+- When you watch your account melt right at the opening bell
+avoid:
+- 극단적 선택·자해를 가볍게 다루는 문구와 함께 쓰기
+- 실제 큰 금전 피해를 입은 사람을 조롱하기
+- 영화 원본 장면을 유료 광고·상업 영상에 무단으로 넣기
+avoid_en:
+- Pairing the meme with jokes about self-harm or suicide
+- Mocking people who suffered real financial ruin
+- Using the original film clip in commercial ads without permission
+swap:
+  keep:
+  - 하수구에서 빼꼼 웃는 광대 구도와 자조적 톤
+  change:
+  - 망한 종목이나 빈 잔고 이유
+edit:
+  layout: hero
+  sec: 6.0
+  audio: none
+  note: 파란 수익률 화면 뒤에 하수구 광대 정지 컷을 1~2초 붙이고 낮은 서스펜스 효과음으로 끊는다.
+  example:
+    situation: 믿고 산 종목이 하루 만에 급락했을 때
+    text: 내가 장난칠 기분이 아니라서 그래
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 1990년 미니시리즈 영상과 캐릭터 이미지라 저작권이 원작·배급사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 페니와이즈
+  - 팀 커리
+  works:
+  - 그것(1990)
+  situations:
+  - 주식 폭락
+  - 코인
+  - 자조
+  - 물귀신
+  see:
+  - 하수구
+  - 광대 분장
+  - 흰 얼굴
+  - 풍선
+  topic:
+  - 영화
+  - 표정 짤
+  - 영어권 밈
+  - 돈
+  - 경제·주식
+  from:
+  - 그것(1990)
+  - 디시인사이드
+  find:
+  - 하수구 광대 짤
+  - 그것 1990 삐에로
+  - 코인 떡락 광대
+  - 팀 커리 광대
+  - 사람이 죽는다고 짤
+variants:
+- text: 내가 장난칠 기분이 아니라서 그래
+  note: 주식·코인 커뮤니티에서 페니와이즈 짤과 함께 퍼진 대사
+  src: https://namu.wiki/w/%E2%97%8B%E2%97%8B%ED%95%98%EB%A9%B4%20%EA%B7%B8%EB%A7%8C%EC%9D%B4%EC%95%BC
+  text_en: I'm not in the mood to joke around
+  note_en: Line paired with the Pennywise meme in Korean stock communities
+- text: 5프로 떨어지고 2프로 오르고
+  note: 하락장 반등을 비꼬는 페니와이즈 짤 문구
+  src: https://namu.wiki/w/%E2%97%8B%E2%97%8B%ED%95%98%EB%A9%B4%20%EA%B7%B8%EB%A7%8C%EC%9D%B4%EC%95%BC
+  text_en: Down 5%, up 2%
+  note_en: Caption mocking dead-cat bounces alongside the Pennywise meme

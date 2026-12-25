@@ -1,0 +1,145 @@
+id: windows-error
+name:
+  ko: 윈도우 오류 띵
+  en: Windows error ding
+aliases:
+- 윈도우 오류음
+- Windows XP 오류음
+- Critical Stop
+- Windows XP system sound remix
+- 윈도우 XP 시스템 사운드 밈
+kind: sound
+origin:
+  region: global
+  source: 마이크로소프트 윈도우
+  year: null
+  who: null
+  line: null
+  look: null
+  verified: memory
+  src: https://knowyourmeme.com/memes/windows-xp-system-sound-remixes
+  src2: null
+fetch:
+  query:
+  - Windows error sound effect
+  urls:
+  - url: https://www.youtube.com/watch?v=_YyzVXQyE_8
+    start: '0:00.0'
+    end: null
+    note: '''All Windows error sounds''(29초, 제목 기준). 단일 소리는 wzw3VNLOX_c(Windows Error Meme Sound Effect 5초).'
+  local: null
+meaning: 윈도우 경고창 '띵'
+explain: 마이크로소프트 윈도우의 경고창이 뜰 때 나는 '띵' 소리. 컴퓨터 에러 화면이나 잘못 눌렀을 때, 발표 직전 에러 창이 뜰 때 쓴다.
+meaning_en: The 'ding' of a Windows warning pop-up.
+emotion:
+- 오류
+- 당황
+use_when:
+- 컴퓨터 화면 에러 컷
+- 잘못 눌렀을 때
+- 작업 끝나기 직전에 저장 안 하고 창을 닫았을 때
+- 발표 직전에 노트북에 에러 창이 뜰 때
+- 엉뚱한 파일을 삭제해서 당황할 때
+use_when_en:
+- Error shots on a computer screen
+- Clicking the wrong thing
+- When you close a file without saving just before finishing
+- When an error window pops up right before the presentation
+- When you delete the wrong file and panic
+avoid:
+- 진짜 컴퓨터 오류를 놀리는 용도
+- MS 시스템 소리를 길게 쓰기
+- 에러 컷 없이 소리만 쓰기
+avoid_en:
+- Using it to make fun of a real computer error
+- Using the Microsoft system sound for long
+- Sound only, with no error shot
+swap:
+  keep:
+  - 짧은 소리
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 컴퓨터 화면 에러 컷이 뜨는 프레임에 맞춘다. 원음 -12~-6dB.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 마이크로소프트 윈도우 시스템 소리예요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - Alex Roark(XP 시스템 사운드 영상)
+  works:
+  - Windows XP
+  - Vine
+  - TikTok
+  situations:
+  - 오류
+  - 놀람
+  - 실수
+  - 컴퓨터
+  - 경고
+  - 반전
+  - 시스템 에러
+  - 정지
+  see:
+  - 컴퓨터
+  - 경고창
+  topic:
+  - 효과음
+  - 컴퓨터·개발
+  - 스마트폰·메신저
+  from:
+  - 윈도우
+  - 바인
+  find:
+  - 오류 소리
+  - 경고창 소리
+  - 띵 소리
+  - 컴퓨터 오류음
+  - 옛날 컴퓨터 소리
+  - 윈도우 에러
+  - 오류 알림음
+  - 띵 효과음
+variants:
+- text: '윈도우 오류 강아지 #shorts #meme'
+  note: 유튜브 쇼츠 제목. 강아지가 멈칫하는 순간에 오류음을 붙인 영상
+  src: https://www.youtube.com/shorts/e1FR-IbLQJE
+  best: true
+  text_en: 'Windows error dog #shorts #meme'
+  note_en: 'YouTube Shorts title: error sound when a dog freezes'
+- text: Windows XP Vacuum Cleaner
+  note: 청소기 소리를 윈도우 XP 시스템음으로 바꾼 영상
+  src: https://knowyourmeme.com/memes/windows-xp-system-sound-remixes
+  note_en: 'Know Your Meme video list: vacuum noise swapped for Windows XP sounds'
+- text: 시작음 + Critical Stop 오류음 조합
+  note: 2019-04-27 틱톡에서 놀란 표정 영상에 시작음과 오류음을 붙인 것이 시초로 알려짐
+  src: https://knowyourmeme.com/memes/windows-xp-system-sound-remixes
+  use: false
+- text: U.N. OWEN WAS WINDOWS XP
+  note: 게임 음악을 윈도우 XP 소리로 리믹스한 영상
+  src: https://knowyourmeme.com/memes/windows-xp-system-sound-remixes
+  note_en: 'Know Your Meme video list: game music remixed with Windows XP sounds'
+- text: (티비플)(재능낭비)윈도우XP 에러음으로 만든 음악!
+  note: 유튜브 영상 제목. 오류음을 이어 붙여 곡을 만든 영상
+  src: https://www.youtube.com/watch?v=dmV66If_yK4
+  text_en: (TVple)(wasted talent) Music made with Windows XP error sounds!
+  note_en: YouTube title; a tune made by stitching error sounds
+- text: 윈도우 XP 시작음부터 오류음까지, 왈츠로 연주해보았다
+  note: 유튜브 쇼츠 제목. 시스템 소리를 악기로 연주한 영상
+  src: https://www.youtube.com/shorts/3Wp71NHcHU8
+  text_en: From the Windows XP startup sound to the error sound, played as a waltz
+  note_en: Shorts title; system sounds played on instruments

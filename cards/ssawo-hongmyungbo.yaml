@@ -1,0 +1,168 @@
+id: ssawo-hongmyungbo
+name:
+  ko: 싸워 (홍명보 밈)
+  en: null
+aliases:
+- 단어 알지? 싸워
+- 오늘 경기장 나가서 싸워
+- FIGHT
+- 단어 알지 싸워
+- 홍명보 싸워
+- FIGHT 홍명보
+- 단어 알지? 싸워.
+- FIGHT 싸워
+- 홍명보 싸워 밈
+- 순간 순간마다 싸워
+kind: scene
+origin:
+  region: kr
+  source: '쿠팡플레이 다큐멘터리 〈국대: 로드 투 노스 아메리카〉 5회 (2025-11-18 가나전 당일 팀 미팅)'
+  year: 2025
+  who: 홍명보 감독
+  line: 단어 알지? 싸워. 오늘 경기장 나가서 싸워. 바보 같은 행동을 해서 퇴장을 받는다거나 그거는 절대 안 돼. 하지만 순간, 순간, 순간마다 싸워. 나는 오늘 그거, 여러분, 볼 거야.
+  look: 프레젠테이션 화면에 'FIGHT'(싸워) 한 단어를 띄운 팀 미팅. 화질·움직임 때문에 AI 영상 같다는 반응도 있음
+  verified: checked
+  src: https://namu.wiki/w/%EC%8B%B8%EC%9B%8C
+fetch:
+  query:
+  - 홍명보 싸워 밈
+  - 국대 로드 투 노스 아메리카 싸워
+  urls:
+  - url: https://www.youtube.com/watch?v=ij1q8rGccTE
+    start: '0:00.0'
+    end: '0:07.8'
+    note: 개인 편집 '단어 알지 싸워'(53초, 2026-07-02). 맨 앞 0~8초가 쿠팡플레이 다큐 원본 장면 그대로로, 'FIGHT' 슬라이드와 '2025년 11월 18일 경기 당일 팀미팅'
+      자막이 나옴.
+  - url: https://www.youtube.com/watch?v=acvMmYUPjZA
+    start: null
+    end: null
+    note: YTN(공식) — YTN 뉴스 '홍명보 밈' 106초. 쿠팡플레이 원본 영상은 못 찾음, 대사 시각 미확인
+  local: null
+meaning: 전술 없이 '싸워'만 외치는 것을 비꼬는 밈
+explain: '쿠팡플레이 다큐 ''국대: 로드 투 노스 아메리카'' 5회에서 홍명보 감독이 가나전 팀 미팅 때 ''싸워''만 거듭 말한 장면이다. 2026 월드컵 졸전 뒤 무전술을 풍자하는 밈이 됐다.
+  방법 없이 의지만 강조할 때 쓴다.'
+meaning_en: Mocking a pep talk that is all fight and no plan
+emotion:
+- 허탈
+- 어이없음
+- 풍자
+use_when:
+- 조장이 역할도 안 나누고 일단 열심히 해 보자고 할 때
+- 점심 피크에 사장님이 방법 설명 없이 빨리만 외칠 때
+- 시험 전날 친구가 공부법 대신 정신력을 강조할 때
+- 게임에서 작전 없이 돌격만 외치는 팀원을 볼 때
+use_when_en:
+- When the leader assigns nothing and says just try hard
+- When your boss only shouts faster during the lunch rush
+- When a friend preaches willpower instead of study tips
+- When a teammate only yells charge with no plan
+avoid:
+- 실존 감독을 조롱하는 쪽으로 쓰기
+- 쿠팡플레이 원본 화면을 길게 쓰기(저작권)
+- 월드컵 졸전 감정을 거칠게 받아 쓰기
+avoid_en:
+- Using it to mock the real coach
+- Using the original Coupang Play footage at length (copyright)
+- Echoing the anger over the poor World Cup in a harsh way
+swap:
+  keep:
+  - '''단어 알지? 싸워.'' 첫 문장과 FIGHT 슬라이드'
+  change:
+  - 상황 자막
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 무계획으로 열심히만 외치는 컷에 FIGHT 슬라이드와 '단어 알지? 싸워.'를 짧게 인용한다. 원음 또는 자막, 대상은 순한 상황으로만.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2026-06
+risk:
+  level: mid
+  note: 쿠팡플레이 다큐 화면이에요. 감독을 조롱하는 밈이라 거칠게 번질 수 있으니 순한 상황 풍자로만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 홍명보
+  - 감스트
+  works:
+  - '국대: 로드 투 노스 아메리카'
+  - 쿠팡플레이
+  - 2026 FIFA 월드컵
+  - '국대: 로드 투 노스 아메리카(쿠팡플레이 다큐멘터리 5회)'
+  - 개그콘서트
+  - 짤툰
+  - 브롤스타즈
+  situations:
+  - 무전술
+  - 무능
+  - 파이팅
+  - 팀 미팅
+  - 축구
+  - 월드컵
+  - 동기부여
+  - 브리핑 없음
+  - 정신론 풍자
+  - 무계획 동기부여
+  - 출근/시험 각오
+  - 공공기관 패러디
+  - 스포츠 댓글
+  - 장난
+  see:
+  - 감독
+  - 축구
+  - 발표 화면
+  topic:
+  - 축구
+  - 스포츠
+  - 뉴스
+  from:
+  - 쿠팡플레이
+  - 월드컵
+  find:
+  - 싸우라는 말
+  - 작전 설명 없음
+  - 한 단어 발표
+  - 전술 없는 감독
+  - FIGHT 화면
+  - 경기 전 미팅
+  - 무전술 풍자
+variants:
+- text: (패러디 사례) 감스트·개그콘서트·돌잼·동대문구청 공식 계정·브롤스타즈 공식 계정·산림청·의정부고·짤툰·정육왕·케인·포항공과대학교
+  note: 패러디 제목
+  src: https://namu.wiki/w/%EC%8B%B8%EC%9B%8C
+  use: false
+- text: 단어 알지? 싸워. 오늘 경기장 나가서 싸워.
+  note: 원문. 쿠팡플레이 다큐 5회(2025-11-18 가나전 팀 미팅). 프레젠테이션에 FIGHT 한 단어 띄우고 한 멘트.
+  src: https://namu.wiki/w/%EC%8B%B8%EC%9B%8C
+  use: false
+- text: 바보 같은 행동을 해서 퇴장을 받는다거나 그거는 절대 안 돼. 하지만 순간, 순간, 순간마다 싸워. 나는 오늘 그거, 여러분, 볼 거야.
+  note: '나무위키 상세: 원문 후반부 대사. 무전술·정신론 풍자 댓글에서 이어 붙임.'
+  src: https://namu.wiki/w/%EC%8B%B8%EC%9B%8C
+  use: false
+- text: 불이랑 싸워
+  note: 산림청 공식 패러디(한국경제신문 뉴스클립). 산불 진화 홍보 영상에 적용해 화제.
+  src: https://www.youtube.com/shorts/LnFXq7thWKA
+  best: true
+  text_en: Fight the fire
+  note_en: Korea Forest Service's official parody in a wildfire promo
+- text: 브롤 볼? 싸워
+  note: 브롤스타즈 공식 채널 패러디 쇼츠.
+  src: https://www.youtube.com/shorts/nAC3CnKi4pM
+  text_en: Brawl Ball? 싸워 (Fight)
+  note_en: Parody Shorts on the official Brawl Stars channel
+- text: 의정부고 졸업사진 홍명보 싸워 패러디
+  note: 'JTBC Shorts 보도: 2026년 의정부고 졸업사진 주요 밈으로 선정.'
+  src: https://www.youtube.com/shorts/fKMHP_WAGIg
+  use: false
+- text: FIGHT / 싸워 (짤툰 우주경찰들 패러디)
+  note: 짤툰 애니메이션 패러디 쇼츠.
+  src: https://www.youtube.com/shorts/o7wckLAn3DE
+  use: false

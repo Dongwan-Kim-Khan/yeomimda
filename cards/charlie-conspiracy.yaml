@@ -1,0 +1,129 @@
+id: charlie-conspiracy
+name:
+  ko: 빨간 실 음모론 화이트보드
+  en: Pepe Silvia (Charlie Conspiracy)
+aliases:
+- Charlie Conspiracy
+- 음모론 설명하는 남자
+- 빨간 실 보드
+kind: image
+origin:
+  region: global
+  source: 드라마 It's Always Sunny in Philadelphia 시즌 4 'Sweet Dee Has a Heart Attack'
+  year: 2008
+  who: Charlie Kelly (찰리 데이 분)
+  line: Pepe Silvia
+  look: 수많은 종이와 빨간 실로 엮인 화이트보드 앞에서 담배를 든 채 광기 어린 눈으로 열변하는 남자 캡처.
+  verified: web
+  src: https://knowyourmeme.com/memes/pepe-silvia
+  src2: https://imgflip.com/meme/92084495/Charlie-Conspiracy-Always-Sunny-in-Philidelphia
+fetch:
+  query:
+  - Charlie Conspiracy Pepe Silvia template
+  - 음모론 설명 짤
+  urls:
+  - url: https://imgflip.com/meme/92084495/Charlie-Conspiracy-Always-Sunny-in-Philidelphia
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/1itoun.jpg
+  page: https://imgflip.com/meme/92084495/Charlie-Conspiracy-Always-Sunny-in-Philidelphia
+  file: cache/_templates/charlie-conspiracy.jpg
+  size:
+  - 1024
+  - 768
+  blank: true
+  animated: false
+  boxes:
+  - name: 위 줄 (상황)
+    x: 0.04
+    y: 0.02
+    w: 0.92
+    h: 0.2
+    style: outline
+    align: center
+    valign: top
+  - name: 아래 줄 (과몰입 설명)
+    x: 0.04
+    y: 0.76
+    w: 0.92
+    h: 0.22
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: 고화질 빈 틀.
+meaning: 사소한 일을 음모론처럼 파고들며 열변하는 짤
+explain: 미국 드라마 《It's Always Sunny in Philadelphia》 시즌 4의 장면이다. 종이와 빨간 실로 가득한 판 앞에서 남자가 담배를 들고 정신없이 설명한다. 별것 아닌
+  일에 온갖 근거를 끌어와 진지하게 추리할 때 쓴다.
+meaning_en: Frantically explaining a red-string theory about something trivial
+emotion:
+- 광기
+- 과몰입
+- 피곤
+- 웃김
+use_when:
+- 교수님 말버릇을 모아 시험 문제를 예측할 때
+- 단톡방 읽은 시각으로 누가 썸인지 추리할 때
+- 냉장고 속 우유가 줄어든 경로를 설명할 때
+- 게임 예고 영상 한 컷으로 출시일을 맞히려 할 때
+use_when_en:
+- When you predict exam questions from the professor's verbal tics
+- When you deduce who's flirting from read receipts
+- When you explain the trail of the vanishing milk
+- When you work out a release date from one trailer frame
+avoid: []
+swap:
+  keep:
+  - 빨간 실 가득한 보드와 열변하는 광기 표정
+  change:
+  - 상단/하단 설명('내가 ~ 설명하는 모습')
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 추리하는 말을 빠르게 자막으로 쏟아내며 짤의 눈 쪽으로 두 번 끊어 확대한다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 캡처 저작권은 FX에 있어요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: Me explaining why the process has 6 gateways for a 2-step…
+  note: imgflip 찰리 음모론 짤
+  src: https://imgflip.com/i/azmuzh
+  best: true
+  note_en: imgflip Charlie conspiracy meme
+  cut: true
+labels:
+  see:
+  - 화이트보드
+  - 빨간 실
+  - 종이
+  - 남자
+  - 담배
+  topic:
+  - 드라마
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 필라델피아는 항상 맑음
+  find:
+  - 빨간 실로 연결한 보드
+  - 음모론 설명하는 남자
+  - 광기 어린 눈
+  - 과몰입해서 파헤치기
+  - 증거 붙인 벽
+  - 복잡한 사건 분석

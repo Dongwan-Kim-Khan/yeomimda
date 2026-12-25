@@ -1,0 +1,120 @@
+id: soulless-jwa
+name:
+  ko: 소울리스좌
+  en: Soulless-jwa (Everland Amazon Express rap)
+aliases:
+- 에버랜드 소울리스좌
+- 아마존 익스프레스 랩
+- 소리좌
+kind: scene
+origin:
+  region: kr
+  source: 에버랜드 공식 유튜브 〈티타남〉 (2022년 4월)
+  year: 2022
+  who: 에버랜드 아마존 익스프레스 안내 직원
+  line: 다 젖습니다 … 아 마 존조로존조로존
+  look: 마스크와 모자를 쓴 에버랜드 직원이 무심한 눈빛으로 탑승 안내 랩과 율동을 하는 장면
+  verified: checked
+  src: https://www.etoday.co.kr/news/view/2138041
+  src2: http://www.fnnews.com/news/202205141416493185
+fetch:
+  query:
+  - 에버랜드 아마존 N년차의 멘트 중독성 갑 티타남
+  - 소울리스좌 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=ptCIhrBnWn8
+    start: '0:12.5'
+    end: '0:19.8'
+    note: 아마존 익스프레스 안내 직원이 '다 젖습니다 … 아 마 존조로존조로존' 랩을 하는 장면
+  local: null
+meaning: 영혼 없는 눈빛과 완벽한 발음·텐션의 반전으로 직장인 애환을 대변하는 밈
+explain: 2022년 4월 에버랜드 유튜브 〈티타남〉의 아마존 익스프레스 안내 영상에서 화제가 됐다. 영혼 없는 눈빛으로 빠르고 정확하게 안내 랩을 해내 직장인의 애환을 보여 줬다는 반응을 얻었다.
+  영혼은 나갔어도 맡은 일은 해낼 때 쓴다.
+meaning_en: A viral 2022 Everland ride-attendant clip praised for pairing tired, 'soulless' eyes with flawless,
+  upbeat safety-rap delivery.
+emotion:
+- 공감
+- 반전
+- 체념
+use_when:
+- 알바 8시간째인데 손님에게는 밝게 '어서 오세요'를 외칠 때
+- 금요일 오후 5시 반 회의에서 표정은 멍한데 발표는 완벽히 끝냈을 때
+- 조별과제 발표를 밤새우고 기계적으로 매끄럽게 읊어낼 때
+- 반복되는 전화 응대 멘트를 반사적으로 술술 말하고 있을 때
+- 집안일을 다 끝내고 영혼 빠진 얼굴로 마지막 분리수거를 나갈 때
+use_when_en:
+- When greeting customers cheerfully eight hours into a shift
+- When zoning out inside during a Friday 5:30 PM meeting while presenting smoothly
+- When delivering a group presentation fluently after an all-nighter
+- When reciting the same customer-service script on pure autopilot
+- When finishing all your chores and taking out recycling with a blank stare
+avoid:
+- 출연자 개인 신상을 과도하게 파헤치거나 사생활을 엮는 콘텐츠
+- 원본 영상을 상업 광고나 타 브랜드 홍보에 허락 없이 쓰는 경우
+avoid_en:
+- Digging into the attendant's private life or personal details
+- Reusing the original video in commercial ads or brand promotions without permission
+swap:
+  keep:
+  - 무심한 눈빛과 정확한 속사포 말투의 대비
+  change:
+  - 반복 안내하는 상황이나 문구
+edit:
+  layout: hero
+  sec: 7.5
+  audio: original
+  note: 7초쯤 리듬과 발음이 살아 있는 구간만 자른다. 자막은 박자에 맞춰 짧게 끊어 띄운다.
+  example:
+    situation: 오픈 알바 6시간째 기계적으로 메뉴 안내를 마쳤을 때
+    text: 아이스 아메리카노 한 잔, 따뜻한 아메리카노 한 잔 다 나옵니다
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2022-04
+risk:
+  level: high
+  note: 에버랜드 공식 채널 영상이라 저작권과 출연자 초상권이 있어 그대로 재사용하면 안 돼요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 티타남
+  situations:
+  - 알바
+  - 직장인
+  - 번아웃
+  - 자동응답
+  - 반전
+  see:
+  - 모자
+  - 마스크
+  - 에버랜드
+  - 율동
+  topic:
+  - 유튜버·스트리머
+  - 말투·대사
+  - 표정 짤
+  - 회사
+  from:
+  - 에버랜드
+  - 티타남
+  find:
+  - 아마존 익스프레스 알바
+  - 영혼 없는 랩 안내
+  - K직장인 텐션 영상
+  - 아마존조로존
+  - 머리 옷 신발 양말 다 젖습니다
+variants:
+- text: 장미향에 젖습니다 젖는 겁니다 젖습니다
+  note: 2022년 5월 에버랜드 장미축제 홍보 영상으로 개사된 문구
+  src: http://www.fnnews.com/news/202205141416493185
+  text_en: You get soaked in rose scent, truly soaked
+  note_en: Official Everland Rose Festival parody line from May 2022

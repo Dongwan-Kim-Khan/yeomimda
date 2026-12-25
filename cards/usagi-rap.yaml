@@ -1,0 +1,115 @@
+id: usagi-rap
+name:
+  ko: 우사기 랩
+  en: Usagi Rap (Chiikawa movie OST)
+aliases:
+- うさぎラップ
+- Usagi Rap
+- 토끼 랩
+kind: sound
+origin:
+  region: global
+  source: '〈극장판 치이카와: 인어 섬의 비밀〉 OST (2026)'
+  year: 2026
+  who: 우사기(치이카와), 모몽가, 인어들
+  line: null
+  look: 극장판에서 추격당하던 우사기가 갑자기 랩을 하며 인어들의 주의를 끄는 장면의 OST
+  verified: checked
+  src: https://namu.wiki/w/%EC%9A%B0%EC%82%AC%EA%B8%B0(%EC%B9%98%EC%9D%B4%EC%B9%B4%EC%99%80)
+  src2: https://www.atono.co.jp/blog/usagi-rap-chiikawa-utaikata/
+fetch:
+  query:
+  - うさぎラップ ちいかわ
+  - 우사기 랩 치이카와
+  urls:
+  - url: https://www.youtube.com/watch?v=sT1A-4zjKqQ
+    start: '0:12.8'
+    end: '0:16.0'
+    note: 東宝MOVIEチャンネル 공식 광고. 선글라스 낀 우사기가 랩하는 장면이고, 이 구간엔 광고 내레이션이 겹쳐 들릴 수 있다
+  local: null
+meaning: 말 뜻보다 괴성과 비트로 중독되는 치이카와 극장판 랩
+explain: '2026년 7월 사운드트랙이 나온 〈극장판 치이카와: 인어 섬의 비밀〉 수록곡으로, 원작자 나가노가 작사했다. 추격당하던 우사기가 갑자기 랩을 해 인어들의 주의를 끄는 장면에서 나온다.
+  중독성 있는 랩을 따라 하거나 노래방에서 도전할 때 쓴다.'
+meaning_en: An addictive nonsense-syllable rap track from the 2026 Chiikawa movie, where Usagi distracts pursuers
+  with rhythmic shrieks and hooks.
+emotion:
+- 황당함
+- 중독성
+- 신남
+- 웃김
+use_when:
+- 친구들과 노래방에서 발음이 꼬이는 웃긴 곡으로 내기할 때
+- 별 뜻 없는 말이나 괴성을 비트에 맞춰 숏폼 오디오로 쓸 때
+- 정신없이 바쁜 마감 직전 텐션이 이상하게 올라간 모습을 담을 때
+- 여럿이 모인 자리에서 우사기·모몽가·인어 파트를 나눠 따라 할 때
+use_when_en:
+- When daring friends at karaoke to keep up with a tongue-twisting track
+- When pairing absurd sounds or noises with a short-form beat
+- When filming delirious high energy right before a late-night deadline
+- When splitting the Usagi, Momonga, and mermaid parts with a group
+avoid:
+- 상업 광고나 수익 영상에 원곡 OST를 라이선스 없이 붙이는 일
+- 조용한 브이로그나 진지한 설명 영상에 갑작스럽게 큰 볼륨으로 넣는 편집
+- 원작 영화를 아직 안 본 사람에게 극장판 결말을 함께 설명하는 게시물
+avoid_en:
+- Putting the original movie soundtrack into commercial ads without a license
+- Blasting it suddenly at high volume inside a calm vlog or serious video
+- Spoiling the movie's ending while describing where the track plays
+swap:
+  keep:
+  - 박자감 있는 괴성 랩 리듬과 역할 분담 코러스
+  change:
+  - 따라 부르는 사람이나 겹치는 상황
+edit:
+  layout: audio_only
+  sec: 3.0
+  audio: original
+  note: 솔로 ver.(47초)와 리듬감 있는 자들 ver.(1분 15초) 두 판이 있다. 원곡 음원 대신 플랫폼 정식 음원이나 직접 부른 소리를 얹어 쓴다.
+  example:
+    situation: 노래방에서 친구들이 박자를 놓치며 웃는 릴스 자막
+    text: 솔로 47초도 입이 안 따라감
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-07
+risk:
+  level: high
+  note: 극장판 영화 OST 음원이라 쓰기 전에 저작권과 플랫폼 음원 정책을 확인해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 우사기
+  - 모몽가
+  - 나가노
+  works:
+  - '극장판 치이카와: 인어 섬의 비밀'
+  situations:
+  - 노래방
+  - 챌린지
+  - 흥
+  - 장난
+  see:
+  - 토끼 캐릭터
+  - 랩
+  - 인어
+  - 노래방
+  topic:
+  - 애니·만화
+  - 영화
+  - 노래
+  - 일본 밈
+  - 캐릭터
+  from:
+  - '극장판 치이카와: 인어 섬의 비밀'
+  find:
+  - 먼작귀 극장판 토끼 랩
+  - 치이카와 인어 섬 OST
+  - 우사기 랩 노래방
+  - 뜻 없는 괴성 랩 노래

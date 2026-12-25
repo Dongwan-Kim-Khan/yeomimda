@@ -1,0 +1,143 @@
+id: teojyeoseo-eopseojim
+name:
+  ko: 터져서 없어짐 수고하세요
+  en: null
+aliases:
+- 터져서 없어졌습니다
+- 벌써 터짐 ㅅㄱ
+- 터져서 없어짐
+- 안 터졌음 즐감하세요
+kind: format
+origin:
+  region: kr
+  source: 커뮤니티 낚시글(섹시한 제목 → 열어 보면 '터져서 없어졌습니다') + 2026-07-19 잇츠쿨띵 인스타그램의 고양이 밈 사진
+  year: 2026
+  who: null
+  line: 터져서 없어짐 수고하세요
+  look: 자극적 제목 뒤에 '터져서 없어졌습니다'만 적힌 낚시, 고양이 밈 짤을 얹은 디시콘 형태
+  verified: checked
+  src: https://namu.wiki/w/%ED%84%B0%EC%A0%B8%EC%84%9C%20%EC%97%86%EC%96%B4%EC%A7%90%20%EC%88%98%EA%B3%A0%ED%95%98%EC%84%B8%EC%9A%94
+fetch:
+  query:
+  - 터져서 없어짐 수고하세요 잇츠쿨띵
+  urls:
+  - url: https://www.youtube.com/watch?v=niLIfhvcoGg
+    start: '0:29.5'
+    end: '0:36.0'
+    note: 스트리머 케인 반응 영상. 0:30부터 '터져서 없어짐 수고하세요' 이미지가 화면에 뜸. 원본 짤은 인스타 고양이 짤(2026-07-19 잇츠쿨띵)이라 영상은 아님.
+  - url: https://www.youtube.com/watch?v=pVYHi6xmldA
+    start: null
+    end: null
+    note: 나무위키 문서에 박힌 영상, 원본인지 미확인
+  local: null
+meaning: 기대를 키워 놓고 허무하게 끝내는 낚시 말
+explain: 커뮤니티에서 눈길 끄는 제목을 달고 다음 장에는 터져서 없어졌다고만 적던 낚시글에서 나왔다. 2026년 7월 고양이 밈 사진이 붙으며 크게 유행했다. 잔뜩 기대하게 한 뒤 아무것도 없이
+  끝내 버릴 때 쓴다.
+meaning_en: Building hype and ending with nothing
+emotion:
+- 허무
+- 낚임
+- 장난
+use_when:
+- 중대 발표가 있다며 친구들을 모아 놓고 별것 없을 때
+- 아껴 둔 풍선껌 신기록을 찍으려는 순간 풍선이 터질 때
+- 장학금 안내 메일을 열었더니 이미 마감됐을 때
+- 회식 고깃집을 기대했는데 도시락이 배달돼 왔을 때
+use_when_en:
+- When your big announcement turns out to be nothing
+- When the bubble pops just before your record
+- When the scholarship email says it already closed
+- When the promised barbecue dinner arrives as lunch boxes
+avoid:
+- 성적 암시 제목(터질 듯한 가슴 등)을 쓰기
+- 낚시를 허락 없이 실제 이용자에게 쓰기
+- 기대→허무 구조 없이 쓰기
+avoid_en:
+- Titles with sexual innuendo
+- Baiting real users without their permission
+- Using it without the hype-then-letdown structure
+swap:
+  keep:
+  - 낚시 → 터져서 없어짐 구조
+  change:
+  - 제목 소재
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초. 비성적 소재로 기대를 올린 뒤 '터져서 없어짐 수고하세요'로 박에 맞춰 허무하게 끝낸다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  popular_since: 2026-07
+risk:
+  level: mid
+  note: 원래 낚시 제목이 성적 암시를 담고 있었어요. 성적인 제목은 쓰지 말고 성적이지 않은 소재로만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Rigby Cat(밈 속 고양이)
+  - 잇츠쿨띵(인스타그램)
+  - Rigby Cat(원본 고양이)
+  works:
+  - 잇츠쿨띵(인스타그램)
+  - 해연갤 게시글
+  - 해연갤
+  - 트릭컬 리바이브(수소 커틀릿 패러디)
+  situations:
+  - 낚시
+  - 허무
+  - 기대 배신
+  - 다음 장
+  - 낚시글
+  - 디시콘
+  - 짤 패러디
+  - 반전
+  - 2장 구성
+  - 고양이 짤
+  - 커뮤니티 유머
+  see:
+  - 고양이
+  topic:
+  - 인터넷 문화
+  - 동물
+  - 표정 짤
+  from:
+  - 해연갤
+  find:
+  - 낚시글 제목
+  - 터져서 없어졌다
+  - 기대하게 만들고 허무
+  - 허무한 낚시
+  - 커뮤니티 낚시
+  - 고양이 짤 낚시
+  - 열어보면 허무
+variants:
+- text: 안 터졌음 즐감하세요
+  note: 기출변형으로 쓰이는 말
+  src: https://namu.wiki/w/%ED%84%B0%EC%A0%B8%EC%84%9C%20%EC%97%86%EC%96%B4%EC%A7%90%20%EC%88%98%EA%B3%A0%ED%95%98%EC%84%B8%EC%9A%94
+  best: true
+  text_en: It didn't blow up, enjoy the show
+  note_en: A common twist on the original line
+- text: (지퍼·단추가 '터져서' 없어지는 변형)
+  note: 지퍼나 단추가 터진 것으로 바꾼 변형
+  src: https://namu.wiki/w/%ED%84%B0%EC%A0%B8%EC%84%9C%20%EC%97%86%EC%96%B4%EC%A7%90%20%EC%88%98%EA%B3%A0%ED%95%98%EC%84%B8%EC%9A%94
+  use: false
+- text: 벌써 터짐 ㅅㄱ
+  note: 해연갤발 원형 낚시글에서 쓰인 모티브 구절.
+  src: https://namu.wiki/w/%ED%84%B0%EC%A0%B8%EC%84%9C%20%EC%97%86%EC%96%B4%EC%A7%90%20%EC%88%98%EA%B3%A0%ED%95%98%EC%84%B8%EC%9A%94
+  use: false
+- text: 지퍼/단추가 터져서 없어짐
+  note: 선정적 요소를 비틀어 옷이 터지는 쪽으로 바꾼 순화 변형.
+  src: https://namu.wiki/w/%ED%84%B0%EC%A0%B8%EC%84%9C%20%EC%97%86%EC%96%B4%EC%A7%90%20%EC%88%98%EA%B3%A0%ED%95%98%EC%84%B8%EC%9A%94
+  use: false
+- text: 터질듯한 까스
+  note: 트릭컬 리바이브 패러디(수소 커틀릿과 결합한 말장난).
+  src: https://namu.wiki/w/%ED%84%B0%EC%A0%B8%EC%84%9C%20%EC%97%86%EC%96%B4%EC%A7%90%20%EC%88%98%EA%B3%A0%ED%95%98%EC%84%B8%EC%9A%94
+  text_en: A cutlet (kkaseu, 'gas') about to burst
+  note_en: Trickcal Re:VIVE parody (pun with 'hydrogen cutlet')

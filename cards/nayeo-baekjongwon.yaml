@@ -1,0 +1,135 @@
+id: nayeo-baekjongwon
+name:
+  ko: 나여 백종원!
+  en: It's me, Baek Jong-won!
+aliases:
+- 나여
+- 나여 백종원 짤
+- 백종원 가슴에 손 짤
+- 내가 있잖아요 백종원
+- 나여 짤
+kind: scene
+origin:
+  region: kr
+  source: 백종원의 골목식당 (SBS) 2019년 겨울특집
+  year: 2019
+  who: 백종원
+  line: 나여 백종원!
+  look: 파란 스웨터를 입은 백종원이 턱을 치켜들고 오른손을 가슴에 얹은 화면, 아래에 흰색·노란색 자막 '나여 백종원!'
+  verified: checked
+  src: https://namu.wiki/w/%EB%B0%B1%EC%A2%85%EC%9B%90/%EB%B3%84%EB%AA%85%20%EB%B0%8F%20%EB%B0%88
+  src2: https://www.mediaus.co.kr/news/articleView.html?idxno=315283
+fetch:
+  query:
+  - 백종원 자금난 돈가스집 사장의 키다리 아저씨 골목식당
+  - 나여 백종원 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=dmGlYlmAuXQ
+    start: '1:03.7'
+    end: '1:06.6'
+    note: SBS Entertainment — 턱을 들고 가슴에 손을 얹는 순간 '나여 백종원!' 자막이 뜨는 장면. 앞의 1분 1초부터 틀면 '내가 있잖아요'까지 들어감
+  local: null
+meaning: 나만 믿으라며 자신만만하게 큰소리치는 짤
+explain: SBS 〈백종원의 골목식당〉에서 걱정하는 식당 사장에게 백종원이 '내가 있잖아요'라며 가슴에 손을 얹을 때 뜬 자막. 직접 한 말은 아니다. 2025년 백종원 논란 때 비꼬는 짤로 퍼졌다.
+  이름만 바꿔 근거 없이 큰소리치거나 자기를 내세울 때 쓴다.
+meaning_en: 'A caption from a Korean restaurant makeover show, shown as host Baek Jong-won lifts his chin and puts
+  a hand on his chest. Used for loud, unearned confidence: ''Don''t worry, you''ve got me.'''
+emotion:
+- 자신만만
+- 허세
+- 뻔뻔
+- 비꼼
+- 웃김
+use_when:
+- 걱정하는 조원들에게 발표는 나만 믿으라고 큰소리칠 때
+- 길도 모르면서 앞장서서 따라오라고 할 때
+- 요리 한 번 해 보고 셰프처럼 으스댈 때
+- 새로 나온 AI가 뭐든 다 해 준다고 자랑할 때
+- 자신 있게 나섰다가 바로 망하는 장면 앞에
+use_when_en:
+- When you tell worried teammates to leave the presentation to you
+- When you lead the way without knowing the route
+- When you act like a chef after cooking once
+- When a new AI is hyped as able to do anything
+- Right before a scene where the confident person fails at once
+avoid:
+- 백종원이나 가맹점을 욕하는 글에 붙이기
+- 식당 일을 하는 사람을 놀리는 장면
+- 같이 잡힌 식당 사장 얼굴을 그대로 쓰기
+- 광고·공모전에 방송 장면 그대로 쓰기
+avoid_en:
+- Attaching it to posts insulting Baek Jong-won or franchise owners
+- Making fun of people who run restaurants
+- Showing the faces of the restaurant owners in the shot
+- Using the broadcast scene as is in ads or contests
+swap:
+  keep:
+  - '''나여 ○○!'' 말투와 느낌표'
+  - 치켜든 턱과 가슴에 얹은 손
+  change:
+  - 이름 자리
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: 3초쯤. 자막이 뜨는 순간을 말 끝에 맞춘다. 이름만 바꿀 때는 흰색 '나여' + 노란색 이름 자막을 그대로 따라 한다.
+  example:
+    situation: 아무도 안 시켰는데 조장을 맡겠다고 나설 때
+    text: 나여 조장!
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2025'
+risk:
+  level: high
+  note: 방송 장면이라 저작권은 SBS에 있어요. 실제 인물을 비꼬면서 퍼진 짤이니 그 사람을 욕하는 데에는 쓰지 마세요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 백종원
+  works:
+  - 백종원의 골목식당
+  situations:
+  - 큰소리
+  - 허세
+  - 자기소개
+  - 나만 믿어
+  - 자신감
+  - 자랑
+  - 근거 없는 자신감
+  see:
+  - 파란 스웨터
+  - 남자
+  - 가슴에 손
+  - 치켜든 턱
+  - 노란 자막
+  topic:
+  - 예능
+  - 음식
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 골목식당
+  - 백종원의 골목식당
+  find:
+  - 백종원 가슴에 손 얹는 짤
+  - 백종원 파란 옷
+  - 나만 믿어 짤
+  - 자신만만한 백종원
+  - 충청도 말투 자기소개
+  - 백종원 밈
+variants:
+- text: 나여 비앙카!
+  note: 디시인사이드 이터널 리턴 갤러리에서 게임 캐릭터 비앙카로 만든 패러디
+  src: https://namu.wiki/w/%EB%B0%B1%EC%A2%85%EC%9B%90/%EB%B3%84%EB%AA%85%20%EB%B0%8F%20%EB%B0%88
+  text_en: It's me, Bianca!
+  note_en: A parody with the game character Bianca from an Eternal Return fan board
+  best: true

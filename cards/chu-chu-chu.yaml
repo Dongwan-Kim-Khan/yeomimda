@@ -1,0 +1,137 @@
+id: chu-chu-chu
+name:
+  ko: 츄츄츄 (Chu♡Chu♡Chu)
+  en: null
+aliases:
+- Chu♡Chu♡Chu
+- 츄츄츄 밈
+- 동방 어레인지 츄츄츄
+- 츄츄츄 상태
+- U.N.오웬은 그녀인가? 어레인지
+kind: sound
+origin:
+  region: global
+  source: 가네메(ガネメ)의 'Chu♡Chu♡Chu', 2019-12-31 코믹마켓 C97 발표, 2020-08-01 유튜브에 PV 공개
+  note: 게임 '동방홍마향'의 곡을 편곡했고 TaSk가 불렀다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/303
+  src2: https://namu.wiki/w/Chu%E2%99%A1Chu%E2%99%A1Chu
+fetch:
+  query:
+  - 츄츄츄 (Chu♡Chu♡Chu)
+  urls:
+  - url: https://www.youtube.com/watch?v=hJ78i-6uwGM
+    start: '0:17.5'
+    end: '0:28.0'
+    note: ガネメ(공식) — ガネメ 공식 채널 '東方ヴォーカルPV Chu♡Chu♡Chu / ガネメ feat.TaSk' 확인.
+  local: null
+meaning: '''츄'' 박자에 그림을 갈아 끼우는 편집용 노래'
+explain: 동인 음악 서클 가네메가 2019년 말 낸 동방 편곡 곡이다. 2026년 가을에 접어들며 틱톡에서 귀여운 캐릭터 그림을 박자마다 바꾸는 영상에 깔리며 뒤늦게 떴다. 팬 편집을 만들거나
+  설레서 어쩔 줄 모를 때 쓴다.
+meaning_en: '''Chu♡Chu♡Chu'', a Touhou arrangement by doujin circle Ganeme, revived in fall 2026 as background music
+  for character art and fan edits on TikTok and X.'
+emotion:
+- 귀여움
+- 중독
+use_when:
+- 반려동물이 간식 앞에서 애교를 부릴 때
+- 동생이 용돈을 달라며 두 손 모으고 눈웃음칠 때
+- 좋아하는 캐릭터 그림을 박자에 맞춰 넘겨 보여 줄 때
+- 짝사랑 상대의 답장에 마음이 정신없이 뛸 때
+use_when_en:
+- When your pet acts cute for a treat
+- When your sibling begs for pocket money with puppy eyes
+- When you flip through favorite character art on the beat
+- When a crush replies and your heart goes wild
+avoid:
+- 팬이 만든 원곡의 저작권을 확인하지 않고 공모전·광고에 쓰기
+- 캐릭터·반려동물 사진이 박에 안 맞게 바꿔 끼우기
+- 곡 길게 틀기
+avoid_en:
+- Contest entries or ads without checking the fan-made song's copyright
+- Swapping character or pet photos off the beat
+- Playing the song for a long time
+swap:
+  keep: []
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: '''Chu'' 소리 한 번마다 그림이나 사진을 한 장씩 바꾸고, 얼굴 위치를 가운데로 맞춘다.'
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-9
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 가네메(ガネメ)
+  - TaSk(보컬)
+  - ZUN(원곡 작곡)
+  - 플랑드르 스칼렛
+  works:
+  - 동방홍마향
+  - U.N.오웬은 그녀인가?
+  - 코믹마켓 C97
+  - 프로세카(행복형 3D MV와 합성)
+  situations:
+  - 설렘
+  - 사랑
+  - 반려동물
+  - 트레틀
+  - 캡컷 템플릿
+  - 역주행
+  - 귀여운 캐릭터
+  - 애니메이션 밈
+  see:
+  - 캐릭터
+  - 애니 그림
+  topic:
+  - 노래
+  - 덕질
+  - 일본 밈
+  - 애니·만화
+  from:
+  - 동방프로젝트
+  - 동방
+  - 동방홍마향
+  find:
+  - 동방 어레인지
+  - 캐릭터 그림 배경음
+  - 일본 동인 음악
+  - 팬 편집 영상
+  - 귀여운 중독성 노래
+  - 역주행한 곡
+  - 틱톡 일본 노래
+  - 동인 음악 서클
+variants:
+- text: 츄츄츄 밈-캡컷 템플릿용 트레틀 입니다.. (사용예시는 타래로)
+  note: X에 그림 밑본(트레틀)을 나눠 준 글
+  text_en: Tracing template for the Chu Chu Chu CapCut meme (examples in the thread)
+  note_en: X post sharing a drawing base for the edit
+  src: https://x.com/i/status/2123388745802256575
+- text: 'chu♡ chu♡ chu♡ meme #츄츄츄 #animation'
+  note: 박자에 맞춰 그림이 바뀌는 애니 쇼츠 제목
+  text_en: 'chu♡ chu♡ chu♡ meme #chuchuchu #animation'
+  note_en: Title of an animation short that swaps art on the beat
+  src: https://www.youtube.com/shorts/6Fn9LQ1ZZWk
+  best: true
+- text: 타마모가 치요에게 츄츄츄 하는 거 그려오면 봐줌?
+  note: '디시 마이너갤 글 제목: 캐릭터 둘로 츄츄츄 그림 만들기'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=netease&no=114022
+  text_en: If I draw Tamamo doing 츄츄츄 to Chiyo, will you let it slide?
+  note_en: 'DC minor gallery title: 츄츄츄 art with two characters'

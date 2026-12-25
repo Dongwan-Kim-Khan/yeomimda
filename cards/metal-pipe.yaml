@@ -1,0 +1,130 @@
+id: metal-pipe
+name:
+  ko: 쇠 파이프
+  en: Metal pipe clang
+aliases:
+- metal pipe falling sound effect
+- Destruction_Metal_Pole_L_Wave_2_0_0
+- 쇠 파이프 떨어지는 소리
+- metal pipe falling
+kind: sound
+origin:
+  region: global
+  source: 유튜버 Jixaw가 2020-09-17 처음 사용, 원본 파일 'Destruction_Metal_Pole_L_Wave_2_0_0.wav'(2022-11 공개)
+  note: 트위치 사운드보드로 퍼짐. 배틀필드 4 출처설은 미확인(KYM).
+  year: 2020
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src2: null
+  src: https://knowyourmeme.com/memes/metal-pipe-falling-sound-effect
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=iDLmYZ5HqgM
+    start: '0:01.1'
+    end: '0:04.2'
+    note: 쇠 파이프 떨어지는 효과음만 있는 영상
+meaning: 쨍그랑 — 뜬금없는 큰 소리로 웃김
+explain: 쇠 파이프가 떨어지는 요란한 효과음. 유튜버 Jixaw가 2020년 처음 써서 퍼졌고, 갑자기 뭔가 떨어지거나 끝나는 장면에서 뜬금없이 웃길 때 쓴다.
+meaning_en: A random, loud metal clang used for laughs.
+emotion:
+- 뜬금
+- 충격
+use_when:
+- 갑자기 무언가 떨어지거나 끝날 때
+- 장면 전환 펀치
+- 조용한 도서관에서 누가 책을 우당탕 떨어뜨렸을 때
+- 엄숙한 발표 중 뒤에서 의자가 쓰러질 때
+- 조용한 새벽에 냄비 뚜껑이 바닥에 떨어질 때
+use_when_en:
+- Something suddenly drops or ends
+- Punch for a scene transition
+- When someone drops a pile of books in a silent library
+- When a chair crashes down behind you in a solemn presentation
+- When a pot lid clangs to the floor in the quiet of dawn
+avoid:
+- 진지하거나 슬픈 장면 뒤에 얹기
+- 뜬금없는 낙차가 없는 곳에 쓰기
+- 음량을 키워 귀 아프게 쓰기
+avoid_en:
+- Putting it after a serious or sad scene
+- Places with no sudden, random drop
+- Turning it up until it hurts the ears (over -6dB)
+swap:
+  keep:
+  - 원음
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 릴스 전용(공모전·학교 제출 영상 금지). 효과음 크기 -12~-6dB, 폰 대역에서 들리는지 확인.
+  example:
+    situation: 조용한 열람실에서 텀블러 떨어뜨림
+    text: (쨍그랑)
+    situation_en: Dropping a tumbler in a silent reading room
+    text_en: (clang!)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - Jixaw(유튜버)
+  - Pokelawls
+  - xQc
+  works:
+  - Battlefield 4(출처 설은 미확인)
+  - Ultimate Spider-Man 'Great Power'(비슷한 소리)
+  situations:
+  - 갑작스러운 편치라인
+  - 썰렁한 개그 뒤
+  - 충격
+  - 반전
+  - 아이러니 밈
+  - 뜬금없는 소리
+  - 사고
+  see:
+  - 쇠 파이프
+  topic:
+  - 효과음
+  - 영어권 밈
+  - 게임
+  from:
+  - 배틀필드
+  find:
+  - 쇠 파이프 떨어지는 소리
+  - 쨍그랑 소리
+  - 뜬금없는 큰 소리
+  - 깜짝 효과음
+  - 금속 소리
+  - 웃긴 소리 효과
+  - 갑자기 울리는 소리
+  - 큰 쇳소리
+variants:
+- text: 쇠파이프 떨어지는 소리남 캉! ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ
+  note: 디시 몬스터 헌터 갤러리 글 본문. 게임 타격음이 그 효과음 같다고 웃으며
+  src: https://gall.dcinside.com/mgallery/board/view/?id=capcommh&no=527569
+  best: true
+  text_en: It makes a 쇠파이프 (metal pipe) dropping sound, clang! lololol
+  note_en: DC Monster Hunter post; a hit sound like the effect
+- text: X, Just A Week Away! 틀에서 'Christmas'를 쇠 파이프 소리로 교체
+  note: 2021-12-09 iFunny 변형
+  src: https://knowyourmeme.com/memes/metal-pipe-falling-sound-effect
+  use: false
+- text: metal pipe falling type beat
+  note: 변형 영상 제목
+  src: https://knowyourmeme.com/memes/metal-pipe-falling-sound-effect
+  note_en: Variant video title

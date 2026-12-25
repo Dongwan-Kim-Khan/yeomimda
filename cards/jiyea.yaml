@@ -1,0 +1,103 @@
+id: jiyea
+name:
+  ko: 지예아
+  en: Jiyeah (Ksmartboi ad-lib)
+aliases:
+- 김감전 지예아
+- Mufasa talk 지예아
+kind: line
+origin:
+  region: kr
+  source: 김상민그는감히전설이라고할수있다(김감전) 〈Mufasa talk〉
+  year: 2022
+  who: 김상민그는감히전설이라고할수있다(김감전)
+  line: 지예아
+  look: 힙합 곡 도입부에 길게 깔리는 특유의 추임새 '지예아'
+  verified: web
+  src: https://namu.wiki/w/%EA%B9%80%EC%83%81%EB%AF%BC%EA%B7%B8%EB%8A%94%EA%B0%90%ED%9E%88%EC%A0%84%EC%84%A4%EC%9D%B4%EB%9D%BC%EA%B3%A0%ED%95%A0%EC%88%98%EC%9E%88%EB%8B%A4
+  src2: https://hiphople.com/fboard/28846504
+fetch:
+  query:
+  - 김감전 지예아
+  - Mufasa talk
+  urls: []
+  local: null
+meaning: 래퍼 김감전의 디스곡 도입부에서 퍼진 특유의 추임새
+explain: 래퍼 김상민그는감히전설이라고할수있다(약칭 김감전)가 디스곡 〈Mufasa talk〉 도입부에서 내는 추임새다. 2024년 이 곡이 다시 회자되면서 '지예아'가 힙합 커뮤니티 밈이 됐다.
+  들뜨거나 허세 섞인 한마디를 시작할 때 쓴다.
+meaning_en: A quirky opening ad-lib from rapper Ksmartboi's diss track 'Mufasa talk' that resurfaced in 2024 and
+  turned into a Korean hip-hop community catchphrase.
+emotion:
+- 흥
+- 장난
+- 과장
+- 웃김
+use_when:
+- 힙합 좋아하는 친구가 폼 잡고 이야기를 시작할 때
+- 소소한 일을 거창하게 발표하듯 말문을 열 때
+- 게임에서 연승하고 기분 좋게 한마디 던질 때
+- 댓글에서 장난스럽게 맞장구를 치며 들어갈 때
+- 노래방에서 첫 소절 전에 분위기 띄우려 외칠 때
+use_when_en:
+- When a hip-hop fan friend launches into a story dramatically
+- When announcing a tiny everyday update like a big drop
+- When tossing out a cocky line after a winning streak
+- When playfully chiming in at the start of a comment
+- When hyping up the room before the first verse at karaoke
+avoid:
+- 맥락을 모르는 사람과 나누는 공식 대화
+- 음원이나 인물을 그대로 광고·공개 영상에 끼워 넣기
+avoid_en:
+- Formal conversations with people who don't know the meme
+- Dropping the original audio or artist into public ads
+swap:
+  keep:
+  - 곡을 여는 듯한 '지예아' 한마디 추임새
+  change:
+  - 뒤에 이어지는 장난스러운 소식이나 평가
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 말을 시작하는 첫 박자에 짧은 자막으로만 띄운다.
+  example:
+    situation: 친구에게 시험 겨우 턱걸이했다고 신나게 자랑할 때
+    text: 지예아~ 재수강 면했다
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 힙합 디스곡에서 나온 말이라 음원은 저작권에 주의하고, 말투만 빌려 쓰는 편이 좋아요.
+  person_issue: true
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김감전
+  works:
+  - Mufasa talk
+  situations:
+  - 추임새
+  - 힙합
+  - 허세
+  - 등장
+  see:
+  - 텍스트
+  - 커뮤니티 댓글
+  topic:
+  - 노래
+  - 말투·대사
+  from:
+  - Mufasa talk
+  find:
+  - 래퍼 김상민 추임새
+  - 힙합 갤러리 지예아
+  - 디스곡 시작 추임새 밈
+  - 무파사 톡 도입부

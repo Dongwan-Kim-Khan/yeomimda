@@ -1,0 +1,149 @@
+id: sad-pepe
+name:
+  ko: 슬픈 페페
+  en: Sad Pepe
+aliases:
+- 페페
+- 개구리
+- Sad Frog
+- Feels Bad Man
+- feelsbadman
+kind: image
+origin:
+  region: global
+  source: 맷 퓨리 'Boy's Club' 캐릭터에서 나온 밈
+  year: null
+  who: 페페
+  line: null
+  look: 슬픈 표정 녹색 개구리
+  verified: local
+  src2: null
+  src: https://knowyourmeme.com/memes/pepe-the-frog
+fetch:
+  query: []
+  urls:
+  - url: https://media.giphy.com/media/K7R6LIolX3oLtT64RR/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Sad Follow GIF'
+  local: null
+template:
+  url: https://i.imgflip.com/wf22y.jpg
+  page: https://imgflip.com/memetemplate/54450250/sad-pepe
+  file: cache/_templates/sad-pepe.jpg
+  size:
+  - 1600
+  - 1200
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: imgflip 고화질 빈 틀(빗방울 창밖 바라보는 슬픈 페페). 반응 짤
+meaning: 자조, 우울, 현타
+explain: 맷 퓨리의 〈Boy's Club〉 캐릭터에서 나온, 슬픈 표정의 녹색 개구리. 자조와 우울, 현타를 나타내며 일이 망했거나 혼자 처량할 때 쓴다.
+meaning_en: Sad Pepe — self-pity, gloom and that 'what am I doing with my life' feeling.
+emotion:
+- 현타
+- 슬픔
+- 자조
+use_when:
+- 마스코트처럼 말하는 장면
+- 망했을 때 리액션
+- 오래 준비한 대회에서 떨어진 걸 혼자 곱씹을 때
+- 친구들은 다 약속이 있는데 나만 집에 있을 때
+- 월급날이 멀었는데 통장이 비어 있다는 걸 알았을 때
+use_when_en:
+- Talking like a mascot
+- Reaction when things go wrong
+- When you replay a loss at a contest you prepared for
+- When everyone has plans and you're home alone
+- When payday is far off and you find your account empty
+avoid:
+- 혐오 변형 페페 쓰기
+- 혐오 변형(머리·옷 바꾼 극우 변형 등)과 헷갈리게 쓰기
+avoid_en:
+- Using hate-variant Pepes
+- Letting it be confused with hate variants (far-right edits of hair or clothes)
+swap:
+  keep:
+  - 몸 그림은 자기 것으로 바꿔도 됨
+  change:
+  - 옷·포즈
+edit:
+  layout: sticker
+  sec: 2.0
+  audio: none
+  note: 채널 talk_pepe 자산 사용. 옷은 번갈아(흰 플리스/와인 니트).
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+risk:
+  level: mid
+  note: 일부 변형은 해외에서 혐오 상징으로 쓰여요. 혐오 변형은 쓰지 말고 기본 슬픈 페페만 쓰세요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 맷 퓨리(Matt Furie)
+  - 페페
+  works:
+  - Boy's Club(맷 퓨리 웹코믹)
+  - 4chan
+  situations:
+  - 자조
+  - 우울
+  - 현타
+  - 실패
+  - 실망
+  - 외로움
+  - 포기
+  - 좌절
+  see:
+  - 개구리
+  - 우는 얼굴
+  - 동물
+  topic:
+  - 캐릭터
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 4chan
+  find:
+  - 슬픈 개구리
+  - 초록 개구리
+  - 우울한 개구리
+  - 현타 올 때
+  - 슬픈 표정 짤
+  - 자조하는 개구리
+  - 페페 우울
+variants:
+- text: 나 슬픈 페페 닮음
+  note: 디시 우울증 갤러리 글 제목, 자기 처지·얼굴을 슬픈 페페에 빗댐
+  src: https://gall.dcinside.com/board/view/?id=depression_new1&no=14951343
+  text_en: I look like 슬픈 페페 (Sad Pepe)
+  note_en: DC depression gallery title; own state likened to Sad Pepe
+- text: feelsbadman.jpg
+  note: 4chan 그린텍스트 썰 끝에 기분 망했다는 뜻으로 붙이던 말
+  src: https://knowyourmeme.com/memes/feels-bad-man-sad-frog
+  note_en: 'Tag ending 4chan greentext stories: mood ruined'
+- text: Feels bad man
+  note: 2009년경 4chan·Body Building Forums에 올라온 슬픈 페페 이미지 캡션. Feels Good Man에서 바뀜
+  src: https://knowyourmeme.com/memes/pepe-the-frog
+  use: false
+- text: 군대 가서 슬픈 페페
+  note: 영상 제목
+  src: https://www.youtube.com/watch?v=IWahDce_SAA
+  best: true
+  text_en: Sad Pepe, off to the army
+  note_en: Video title
+- text: 페페짤보면 진짜 나를 보는것 같다
+  note: 본문 '내 심정이랑 너무 똑같아서'(디시 모태솔로 갤)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=foreversolo&no=491957
+  text_en: Looking at Pepe memes really feels like looking at myself
+  note_en: 'DC forever-single gallery post: ''exactly how I feel'''

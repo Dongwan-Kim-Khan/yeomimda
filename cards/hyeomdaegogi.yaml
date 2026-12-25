@@ -1,0 +1,164 @@
+id: hyeomdaegogi
+name:
+  ko: 혐대고기
+  en: null
+aliases:
+- 혐대고기 400개분
+- 닷대행
+- AI 음식 사진
+- 혐대고기 장조림
+- 혐대고기 사백개분
+- 닷대행닷컴
+- 장바누
+kind: image
+origin:
+  region: kr
+  source: 쿠팡 광고 배너의 AI 생성 캔 장조림 이미지(글자가 엉터리로 출력, '혐대고기(400개분)')
+  year: 2026
+  who: null
+  line: 혐대고기(400개분)
+  look: 글자가 모두 정체불명(닷대행, 말꿀한 양년건강에 국산 대지고기를 가리 재문 등)으로 채워진 AI 생성 장조림 캔
+  verified: web
+  src: https://namu.wiki/w/%ED%98%90%EB%8C%80%EA%B3%A0%EA%B8%B0
+fetch:
+  query:
+  - 혐대고기 쿠팡 AI 광고
+  - 닷대행닷컴
+  urls: []
+  local: null
+template:
+  url: https://i.namu.wiki/i/U0gGwnRqt6ZCNlaugI36LIz7yGME_otZooLsyoTuE0iyary4f3bCSMr5yb6C8wOfd3qVH4uKMFOp_Ko118D-y28Agc3nQLD2i1ro0G53brPFQO46jWEkG0_cgGopQFMrEPzoBN9tNv5kbSBntsiZ_A.webp
+  page: https://namu.wiki/w/%ED%98%90%EB%8C%80%EA%B3%A0%EA%B8%B0
+  file: cache/_templates/hyeomdaegogi.webp
+  size:
+  - 895
+  - 1389
+  blank: false
+  animated: false
+  boxes: []
+  caption: top
+  note: 원본 쿠팡 AI 장조림 광고 캡처('혐대고기(400개분)' 문구 포함, 기존 ruliweb 403 대신 i.namu.wiki 사용). 상단 게시물 제목에 비속어 포함 참고.
+meaning: AI가 망쳐 놓은 징그러운 음식 사진과 광고
+explain: 쿠팡 광고 속 AI가 그린 장조림 캔에 '혐대고기'라는 엉터리 글자가 찍힌 데서 2026년에 퍼졌다. 이후 AI 수정을 반복해 벌집처럼 뭉개진 음식 사진도 이렇게 부른다. 검수 없이 낸
+  AI 이미지를 비웃을 때 쓴다.
+meaning_en: Botched AI food images and ads with gibberish text
+emotion:
+- 황당
+- 혐오스러움
+use_when:
+- 배달 앱 대표 사진 속 치킨에 벌집 무늬가 있을 때
+- 학교 축제 주점 메뉴판 글자가 외계어로 인쇄됐을 때
+- 팀원이 만든 발표 그림 속 음식이 괴물처럼 생겼을 때
+- 엄마가 광고 사진을 보고 이게 먹는 거냐고 물을 때
+use_when_en:
+- When the chicken in a delivery app photo has a honeycomb texture
+- When the festival pub menu prints in alien text
+- When the food in a teammate's slide image looks like a monster
+- When mom asks if the thing in the ad is even edible
+avoid:
+- 쿠팡 광고 캡처를 그대로 쓰기
+- 실제 광고주·업체를 조롱하는 연출
+- AI가 만든 엉터리 글자를 사람이 쓴 것처럼 속이기
+avoid_en:
+- Using the Coupang ad screenshot as is
+- Staging that mocks the real advertiser or business
+- Passing off AI's garbled text as written by a person
+swap:
+  keep:
+  - 엉터리 글자 그대로
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 주인공 칸에 2초. AI가 만든 엉터리 글자 이미지를 컷에 크게 두고 박에 맞춰 보여 준다. 소리 없음. 엉터리 글자는 그대로 둔다.
+  example:
+    situation: AI로 만든 가게 전단지
+    text: 혐대고기(400개분)
+    situation_en: A shop flyer made with AI
+    text_en: 혐대고기 (garbled AI text) (serves 400)
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 쿠팡 광고 이미지를 캡처한 것이에요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 쿠팡 광고 배너
+  - 와플대학(AI 의혹 해명 사건)
+  - 닷대행닷컴(풍자 사이트)
+  situations:
+  - AI 생성 오류
+  - 글자 깨짐
+  - 쿠팡 광고
+  - 장조림
+  - 혐짤 음식
+  - 나폴리탄 괴담
+  - X
+  see:
+  - 캔
+  - 장조림
+  - 고기
+  topic:
+  - AI·기술
+  - 음식
+  - 광고
+  - 인터넷 문화
+  from:
+  - 쿠팡
+  find:
+  - AI가 만든 엉망 글씨
+  - 글자 깨진 음식 사진
+  - AI 광고 이상한 글자
+  - 캔 장조림 이미지
+  - 이상한 한글 광고
+  - AI 음식 사진 실패
+  - 정체불명 글자 배너
+variants:
+- text: 그런 당신에게 혐대고기 한박스를 드리겠습니다
+  note: 루리웹 유머 게시판, AI로 만든 샘 알트만 영화 포스터 글에 달린 베스트 댓글(AI 티 나는 결과물을 놀림)
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/77459702
+  best: true
+  text_en: For someone like you, here's a box of 혐대고기 (AI-botched meat ad)
+  note_en: Ruliweb top comment on an AI movie poster post
+- text: 혐대고기(400개분)
+  note: AI가 글자를 깨뜨린 캔 장조림 쿠팡 광고 배너의 문구
+  src: https://namu.wiki/w/%ED%98%90%EB%8C%80%EA%B3%A0%EA%B8%B0
+  use: false
+- text: 클릭! 내 장바누에 담기
+  note: 같은 쿠팡 AI 생성 광고 배너의 유사 사례(장바구니→장바누, 이번 달→이리달 오기)
+  src: https://namu.wiki/w/%ED%98%90%EB%8C%80%EA%B3%A0%EA%B8%B0
+  use: false
+- text: 닷대행
+  note: 혐대고기 캔에 적힌 비정상 텍스트 중 하나로 '닷대행'이라 불림
+  src: https://namu.wiki/w/%ED%98%90%EB%8C%80%EA%B3%A0%EA%B8%B0
+  use: false
+- text: 판판고가 60/12 붕, 혐대고기(400개분)
+  note: 쿠팡 AI 생성 장조림 캔 광고 캡처 문구
+  src: https://namu.wiki/w/%ED%98%90%EB%8C%80%EA%B3%A0%EA%B8%B0
+  use: false
+- text: 혐대고기를 너무 많이 만드는 사장들...
+  note: 루리웹 유머 게시판, 자영업자 가게의 AI 그림 글에 달린 댓글
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/77728316
+  text_en: Shop owners who make way too much 혐대고기 (botched AI ads)...
+  note_en: Ruliweb comment on a shop's AI image
+- text: 혐대고기에 이은 혐대네일.x
+  note: 루리웹 유머 게시판 글 제목, 글자가 깨진 AI 네일 광고 그림에 '혐대'를 붙임
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/77624505
+  text_en: After 혐대고기, now 혐대네일 (botched AI nail ad)
+  note_en: Ruliweb post title on a garbled AI nail ad
+- text: 에이아이 해봤자 혐대고기 같은거나 만드는데
+  note: 디시 남자 연예인 갤러리 글 제목, AI 결과물이 엉망이라는 뜻의 보통명사로 씀
+  src: https://gall.dcinside.com/board/view/?id=m_entertainer_new1&no=26207219
+  text_en: AI just makes stuff like 혐대고기 (garbled AI junk) anyway
+  note_en: DC male celebrity gallery post title

@@ -1,0 +1,118 @@
+id: saida-goguma
+name:
+  ko: 사이다와 고구마
+  en: Cider and Sweet Potato (Catharsis vs Frustration)
+aliases:
+- 사이다
+- 고구마
+- 고답이
+kind: line
+origin:
+  region: kr
+  source: 온라인 커뮤니티·창작물 전개 비유 (2016년 유행어 부상)
+  year: 2013
+  who: null
+  line: 사이다 / 고구마
+  look: (대사·자막 중심 비유)
+  verified: web
+  src: https://namu.wiki/w/%EC%82%AC%EC%9D%B4%EB%8B%A4(%EC%9C%A0%ED%96%89%EC%96%B4)
+  src2: https://www.segye.com/newsView/20260205515097
+fetch:
+  query:
+  - 사이다 고구마 뜻
+  - 사이다 유행어
+  urls: []
+  local: null
+meaning: 답답한 상황(고구마)과 속 시원한 해결(사이다)의 대비
+explain: 답답함은 삶은 고구마에, 통쾌함은 톡 쏘는 사이다에 빗댄 말이다. 고구마 비유는 2013년 무렵부터 보이고, 둘은 드라마·웹소설 전개를 말하다 2016년쯤 널리 유행했다. 속 터지는 상황이나
+  시원한 해결을 한마디로 평할 때 쓴다.
+meaning_en: Korean slang pairing sweet potato (choking frustration) with cider/lemon-lime soda (refreshing payoff
+  or comeback).
+emotion:
+- 답답함
+- 통쾌함
+- 공감
+use_when:
+- 10화 내내 오해만 쌓던 드라마 주인공이 드디어 진실을 터뜨릴 때
+- 단톡방에서 빙빙 돌리던 친구가 핵심을 한 줄로 정리해 줄 때
+- 고객센터 연결을 한 시간 기다리다 깔끔하게 환불받았을 때
+- 답답한 팀플 회의가 끝나고 교수님이 명쾌하게 역할을 나눠 줄 때
+- 게임에서 억울하게 지다가 막판 역전승으로 끝냈을 때
+use_when_en:
+- When a drama lead finally reveals the truth after ten episodes of misunderstandings
+- When a friend cuts through vague group chat talk with one clear sentence
+- When you finally get a clean refund after an hour on hold
+- When the professor clearly assigns roles after a frustrating team meeting
+- When you pull off a last-second comeback after an unfair gaming match
+avoid:
+- 복잡한 사회 사건을 단순한 통쾌함·응징 구도로만 몰아가는 보도
+- 실제 피해나 갈등이 남은 문제를 가벼운 예능 자막처럼 다루는 영상
+avoid_en:
+- Framing complex social issues purely as simple revenge or payoff
+- Captioning ongoing real-world harm or disputes like lighthearted variety show drama
+swap:
+  keep:
+  - '''고구마=답답함'', ''사이다=시원함''의 대비'
+  change:
+  - 비교하는 전개나 말투·상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 답답한 장면에 고구마 아이콘, 해결 직후 탄산 따는 효과음과 함께 '사이다' 자막을 붙인다.
+  example:
+    situation: 돌려 말하던 상대에게 친구가 딱 한 마디로 정리해 줬을 때
+    text: 고구마 백 개 먹다 사이다 마신 기분
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 일상어처럼 널리 정착한 표현이라 저작권 문제 없이 자유롭게 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 답답함
+  - 통쾌함
+  - 반전
+  - 해결
+  - 드라마 전개
+  see:
+  - 탄산음료
+  - 고구마
+  - 자막
+  topic:
+  - 말투·대사
+  - 드라마
+  - 애니·만화
+  - 줄임말·신조어
+  from:
+  - 온라인 커뮤니티
+  find:
+  - 속 시원한 전개 비유
+  - 답답한 사람 별명
+  - 고구마 백 개 먹은 느낌
+  - 고답이 뜻
+  - 통쾌한 반박 표현
+variants:
+- text: 거 참 사이다같은 발언이다!
+  note: 대표 용례
+  src: https://namu.wiki/w/%EC%82%AC%EC%9D%B4%EB%8B%A4(%EC%9C%A0%ED%96%89%EC%96%B4)
+  text_en: Now that's a cider-like remark!
+  note_en: Representative usage
+- text: 고답이
+  note: '''고구마+답답이''를 줄여 답답한 사람을 부르는 파생어'
+  src: https://namu.wiki/w/%EA%B3%A0%EA%B5%AC%EB%A7%88(%EC%9C%A0%ED%96%89%EC%96%B4)
+  text_en: Godabi (sweet-potato frustrator)
+  note_en: Portmanteau of goguma (sweet potato) and dapdabi (frustrating person)

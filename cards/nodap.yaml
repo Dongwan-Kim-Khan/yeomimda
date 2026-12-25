@@ -1,0 +1,110 @@
+id: nodap
+name:
+  ko: 노답
+  en: Nodap (hopeless / no answer)
+aliases:
+- 답이 없죠
+- 개노답
+- 핵노답
+kind: line
+origin:
+  region: kr
+  source: 게임 중계 유행어·온라인 게임 채팅
+  year: 2010
+  who: 김태형 (유행 배경)
+  line: 노답
+  look: (말뿐인 신조어)
+  verified: web
+  src: https://namu.wiki/w/%EB%85%B8%EB%8B%B5
+  src2: https://www.ytn.co.kr/_ln/0106_201610090502070867
+fetch:
+  query:
+  - 노답 뜻
+  - 노답 유래 답이 없다
+  urls: []
+  local: null
+meaning: '''No''와 ''답''을 합쳐 대책이나 가망이 없다는 뜻'
+explain: 영어 'No'와 '답'을 합친 말이다. 게임 해설가 김태형이 스타크래프트 중계에서 자주 하던 '답이 없죠'가 퍼졌고, 2010년 말부터 게임 채팅 등에서 '노답'으로 줄여 쓰기 시작했다.
+  가망이나 해결책이 안 보이는 상황을 짧게 평가할 때 쓴다.
+meaning_en: Combining English 'no' and Korean 'answer' (답), used to describe hopeless situations or clueless behavior.
+emotion:
+- 답답
+- 체념
+- 황당
+use_when:
+- 시험 3시간 전인데 범위의 10%도 못 봤다는 걸 깨달았을 때
+- 코드 한 줄 고쳤더니 에러 메시지가 스무 개로 불어났을 때
+- 팀원이 회의 전날 밤까지 자료를 한 장도 안 올렸을 때
+- 자취방 싱크대가 막혀 물이 바닥으로 넘치기 직전일 때
+- 게임에서 아군이 한타 직전에 혼자 반대편으로 갔을 때
+use_when_en:
+- Realizing three hours before an exam you have read less than 10%
+- Fixing one line of code only to trigger twenty new errors
+- When a teammate hasn't uploaded a single slide the night before the meeting
+- When your kitchen sink backs up right before overflowing
+- When a teammate wanders to the far lane right before a team fight
+avoid:
+- 어려움을 겪는 친구나 학생을 인격적으로 낙인찍는 말
+- 공식 고객 응대나 회사 보고서의 평가 표현
+avoid_en:
+- Labeling struggling friends or students as hopeless people
+- Using it in formal customer service or workplace reports
+swap:
+  keep:
+  - 영어 '노' + 한국어 '답'
+  change:
+  - 앞에 붙는 상황·사람·과목
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 망한 결과 화면에 짧게 얹고 한숨 소리나 둔탁한 효과음을 맞춘다.
+  example:
+    situation: 마감 30분 전에 발표 파일이 저장 안 되고 꺼졌을 때
+    text: 오늘 발표 진짜 노답
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2011'
+risk:
+  level: low
+  note: 말뿐인 표현이라 저작권 걱정 없지만 상대에게 쓰면 상처가 될 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김태형
+  works: []
+  situations:
+  - 포기
+  - 답답
+  - 실수
+  - 위기
+  see:
+  - 자막
+  - 텍스트
+  topic:
+  - 줄임말·신조어
+  - 게임
+  - 인터넷 문화
+  from:
+  - 게임
+  - 인터넷 커뮤니티
+  find:
+  - 답이 없다 줄임말
+  - 해결책 없을 때 두 글자
+  - 게임 채팅에서 퍼진 말
+  - 핵노답 기본형
+variants:
+- text: 우리 언어생활이요? ‘노답’ 수준은 아니에요
+  note: 2014년 중앙일보 기획 기사 제목
+  src: https://www.joongang.co.kr/article/16019851
+  text_en: Our language habits? We're not at a 'hopeless (nodap)' level
+  note_en: 2014 JoongAng Ilbo feature article headline

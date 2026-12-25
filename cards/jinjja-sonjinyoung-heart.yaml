@@ -1,0 +1,111 @@
+id: jinjja-sonjinyoung-heart
+name:
+  ko: 손진영 대함경례 하트 발사
+  en: Son Jin-young heart salute (Real Men)
+aliases:
+- 손진영 구멍병사
+- 손진영 하트 경례
+- 누가 쉬어 하기 전에 하트 보내고
+kind: scene
+origin:
+  source: MBC 일밤 - 진짜 사나이 35회 해군 편 (2013-12-08)
+  year: 2013
+  who: 손진영
+  line: 누가 쉬어 하기 전에 하트 보내고 그러라 했어!
+  look: 엄숙한 해군 대함 경례 도중 손진영이 아는 동기를 보고 몰래 하트를 날렸다가 갑판사관에게 딱 걸려 혼나는 장면.
+  verified: checked
+  src: https://ko.wikipedia.org/wiki/%EC%A7%84%EC%A7%9C_%EC%82%AC%EB%82%98%EC%9D%B4
+  src2: https://www.osen.co.kr/article/G1109618980
+fetch:
+  query:
+  - 진짜 사나이 손진영 하트
+  - 손진영 대함경례 딱 걸렸네
+  urls:
+  - url: https://www.youtube.com/watch?v=FTwjjzswLxg
+    start: '2:19.0'
+    end: '2:25.2'
+    note: subs / mid
+  local: null
+meaning: 엄숙한 자리에서 몰래 장난치다 딱 걸리는 장면
+explain: 2013년 12월 MBC '진짜 사나이' 해군 편에서 손진영이 대함 경례 중 아는 동기를 보고 몰래 하트를 보냈다가 갑판사관에게 혼난다. 진지한 분위기에서 딴짓을 들켰을 때 쓴다.
+meaning_en: Son Jin-young sneaking a heart during a navy salute on 'Real Men' (2013) and getting caught.
+emotion:
+- 들킴
+- 민망
+- 웃김
+- 허당
+use_when:
+- 온라인 수업에서 카메라가 켜진 줄 모르고 손하트를 날렸을 때
+- 결혼식 단체 사진 찍다 혼자 브이를 하고 사회자에게 지적받을 때
+- 도서관에서 맞은편 친구에게 입모양으로 말하다 사서와 눈이 마주칠 때
+- 전 직원 조회 시간에 동료에게 윙크하다 사장님이 돌아봤을 때
+use_when_en:
+- When you flash a finger heart not knowing your camera is on
+- When you're called out for a peace sign in the wedding photo
+- When the librarian catches you mouthing words to a friend
+- When the boss turns around just as you wink at a coworker
+avoid:
+- 특정 출연자 조롱 과장
+avoid_en:
+- Over-the-top mockery of a specific cast member
+swap:
+  keep:
+  - 엄숙한 경례 분위기
+  - 하트 날리다 딱 걸리는 타이밍
+  change:
+  - 딱 걸린 딴짓 행동
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 모두가 굳어 있는 컷에서 한 사람 손만 확대해 하트를 보여 주고, 호통 자막으로 끊는다.
+  example:
+    situation: 교수님 수업 중에 뒷자리 친구한테 인사하다 눈 마주침
+    text: 누가 쉬어 하기 전에 하트 보내라 했어!
+    situation_en: Caught greeting a friend in the back during class
+    text_en: Who told you to send hearts before 'at ease'!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 손진영
+  works:
+  - 진짜 사나이
+  situations:
+  - 들킴
+  - 민망
+  - 허당
+  - 경례
+  - 군대
+  see:
+  - 군인
+  - 경례
+  - 하트
+  - 해군
+  topic:
+  - 군대
+  - 예능
+  - 말투·대사
+  from:
+  - 진짜 사나이
+  find:
+  - 경례하다 하트
+  - 몰래 하트 날리기
+  - 엄숙한 자리 딴짓
+  - 해군 경례
+  - 걸린 순간
+  - 동기에게 하트
+  - 쉬어 하기 전

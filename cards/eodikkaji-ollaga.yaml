@@ -1,0 +1,111 @@
+id: eodikkaji-ollaga
+name:
+  ko: 어느 정도 높이까지 올라가는 거예요?
+  en: How high is this going up? (Gyeongsang dialect pitch meme)
+aliases:
+- 어디까지 올라가는 거예요
+- 어느 정도 높이까지 내려가는 거예요
+kind: line
+origin:
+  region: kr
+  source: 트위터·온라인 커뮤니티 경상도 방언 억양 짤
+  year: 2021
+  who: 미상(SNS 게시글)
+  line: 어느 정도 높이까지 올라가는 거예요?
+  look: 글자를 계단처럼 점점 높거나 낮게 배치해 억양 차이를 보여 주는 텍스트 이미지
+  verified: checked
+  src: https://mbn.co.kr/news/culture/4398592
+  src2: https://www.instiz.net/name_enter/76274617
+fetch:
+  query:
+  - 어느 정도 높이까지 올라가는 거예요 경상도
+  - 어디까지 올라가는 거예요 사투리
+  urls:
+  - url: https://www.youtube.com/watch?v=ecc2ZQTwYUc
+    start: '0:19.0'
+    end: '0:22.1'
+    note: 경상도 억양으로 '어느 정도 높이까지 올라가는 거예요?'를 읽는 구간
+  local: null
+meaning: 경상도 사투리 억양이 끝없이 올라간다며 노는 말
+explain: 2021년 1월 트위터에 '어느 정도 높이까지 올라가는 거예요?'를 글자 높이를 달리해 적은 사진이 올라왔다. 경상도 말로 읽으면 음이 계속 올라가고 서울말은 내려간다는 내용으로 화제가
+  됐고, 직접 읽어 보는 인증 영상도 이어졌다. 사투리 억양을 비교하며 놀 때 쓴다.
+meaning_en: A viral sentence showing how Gyeongsang dialect pitch keeps rising while Seoul speech falls.
+emotion:
+- 신기함
+- 웃김
+- 놀람
+use_when:
+- 경상도 출신 친구에게 이 문장을 읽게 하고 억양 차이를 비교할 때
+- 서울말과 사투리로 번갈아 읽는 영상이나 짤을 올릴 때
+- 글자를 계단처럼 올려 쓴 이미지를 따라 만들 때
+use_when_en:
+- Asking a friend from Gyeongsang to read this sentence aloud to compare intonation
+- Posting a video or image that reads it in Seoul speech and then in dialect
+- Recreating the staircase-style text image
+avoid:
+- 지역 말투를 비하하거나 조롱하는 분위기
+- 사투리를 쓰는 사람이 모두 똑같이 말한다고 단정하는 말투
+avoid_en:
+- Mocking or belittling regional accents in a mean-spirited way
+- Assuming everyone who speaks a dialect talks in exactly the same way
+swap:
+  keep:
+  - 점점 올라가는 듯한 과장된 억양
+  - '''올라가는 거예요?'' 어미'
+  change:
+  - 앞에 붙는 대상(물가·월세·점수 등)
+  - '''올라가는''을 ''내려가는''으로 바꾸기'
+edit:
+  layout: band
+  sec: 3.0
+  audio: none
+  note: 말이 올라갈수록 자막 위치를 한 글자씩 계단처럼 올려 주면 웃김 포인트가 바로 산다.
+  example:
+    situation: 경상도 친구에게 이 문장을 소리 내어 읽어 보라고 시켰을 때
+    text: 어느 정도 높이까지 올라가는 거예요?
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2021-01
+risk:
+  level: low
+  note: 일상 문장이라 말로 쓰는 건 괜찮지만 남의 비교 영상 화면을 그대로 쓸 때는 출처를 지켜야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 사투리
+  - 억양
+  - 상승
+  - 가격 인상
+  - 놀람
+  see:
+  - 글자 높이
+  - 계단 배열
+  - 텍스트
+  topic:
+  - 말투·대사
+  - 유튜버·스트리머
+  from:
+  - 트위터
+  - 경상도 사투리
+  find:
+  - 경상도 사투리 올라가는 문장
+  - 서울말 경상도말 억양 비교 짤
+  - 음정이 계속 올라가는 문장
+  - 어느 정도 높이까지 내려가는 거예요
+  - 지역 사투리 챌린지 문장
+variants:
+- text: 어느 정도 높이까지 내려가는 거예요?
+  note: MBN 기사에서 비교 문장으로 소개
+  src: https://mbn.co.kr/news/culture/4398592
+  text_en: How far down is this going?
+  note_en: Introduced as the comparison sentence in an MBN article

@@ -1,0 +1,110 @@
+id: yachae-eopsinnyeogim
+name:
+  ko: 야채를 업신여김
+  en: Looks down on vegetables (full moon meme)
+aliases:
+- 보름달 뜨기 전과 후의 나
+- 보름달 후의 나
+- 우드머리
+kind: format
+origin:
+  region: kr
+  source: 인스타그램 릴스 '보름달 뜨기 전과 후의 나'
+  year: 2025
+  who: 릴스 크리에이터
+  line: 야채를 업신여김
+  look: 보름달 뜨기 전의 착한 나와 'emo' 필터가 씌워진 보름달 뜬 뒤의 나 밑에 '우드머리', '야채를 업신여김' 같은 허세 문구가 뜬 비교 화면
+  verified: web
+  src: https://gogumafarm.kr/%EA%B3%A8%EB%B0%98%ED%86%B5%EC%8B%A0-n%EB%B6%84%ED%95%A0-%EB%B8%8C%EC%9D%B4%EB%A1%9C%EA%B7%B8-%EC%9D%B8%EA%B8%89%EB%8F%99-%EB%8C%80%EC%8B%A0-%EA%BC%AD-%EB%B4%90%EC%95%BC-%ED%95%A0-%EC%9D%B8%EA%B8%B0/
+  src2: https://m.blog.naver.com/12735009/224023435742
+fetch:
+  query:
+  - 야채를 업신여김 밈
+  - 보름달 뜨기 전과 후의 나
+  urls: []
+  local: null
+meaning: 거창한 반항아 행세 속 소소하고 어설픈 일탈
+explain: 2025년 인스타그램 릴스에서 보름달이 뜨면 늑대인간처럼 거칠게 변한다는 설정으로 올린 비교 영상에서 나왔다. '우드머리', '야채를 업신여김'처럼 무서운 척하려는데 어설프고 유치한 문구가
+  웃음 포인트로, 사소한 반항이나 전후 갭을 장난스럽게 꾸밀 때 쓴다.
+meaning_en: A 2025 Korean Instagram Reels format comparing a sweet 'before' self to an edgy 'after' werewolf self
+  with hilariously lame rebellion traits like 'looks down on vegetables.'
+emotion:
+- 어설픔
+- 허세
+- 중2병
+- 웃김
+use_when:
+- 고깃집·뷔페에서 채소 코너만 쏙 빼놓고 고기와 탄수화물만 담아 올 때
+- 출근 전과 출근 후의 기분 차이를 과장된 체크리스트로 비교할 때
+- 시험 끝나고 거창한 일탈을 예고했다가 소소한 편식·늦잠으로 그칠 때
+- 반려동물이나 친구가 평소와 달리 삐져 있을 때 과한 흑화 자막을 붙일 때
+use_when_en:
+- When you skip the entire salad bar at a buffet and load up on meat and fries
+- When making an exaggerated before-and-after checklist for going to work
+- When hyping up wild post-exam rebellion that turns out totally harmless
+- When captioning a sulking friend or pet like an edgy villain origin
+avoid:
+- 어린이 편식이나 건강 식단을 무조건 깎아내리는 조언 영상
+- 남을 진짜 위협하거나 거칠게 비난하는 맥락
+avoid_en:
+- Serious nutrition or parenting advice discouraging vegetables
+- Content meant to genuinely intimidate or attack someone
+swap:
+  keep:
+  - 순한 '전' vs 어두운 필터 '후'의 대비 구도
+  - 세 보이고 싶지만 유치한 어설픈 문구
+  change:
+  - 비교 기준('보름달' 대신 '출근'·'시험'·'월요일' 등)과 사소한 일탈 목록
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 밝은 컷 2초 뒤 흑백·어두운 필터 컷으로 확 전환하고 굵은 흰 글씨 목록을 하나씩 띄운다.
+  example:
+    situation: 야근 확정된 날 저녁 메뉴로 매운 떡볶이만 시켜 먹을 때
+    text: '야근 후의 나: 야채를 업신여김'
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2025-09
+risk:
+  level: low
+  note: 유튜브·릴스 문구 틀만 빌려 직접 찍어 쓰면 저작권 부담 없이 안전하게 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 전후 비교
+  - 편식
+  - 흑화 드립
+  - 출근
+  - 중2병
+  see:
+  - 어두운 필터
+  - 전후 비교 자막
+  - 보름달
+  topic:
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 인스타그램 릴스
+  find:
+  - 보름달 뜬 후의 나
+  - 우드머리 야채를 업신여김
+  - 악마를 부른다 밈
+  - 퇴근 무자비하게
+  - 출근 전후 릴스
+variants:
+- text: '출근 후의 나 : 야채를 업신여김, 악마를 부른다, 퇴근 무자비하게'
+  note: 네이버 블로그 글에서 보름달 대신 출근 전후 상황으로 바꾼 변형
+  src: https://m.blog.naver.com/12735009/224023435742
+  text_en: 'After clocking in: looks down on vegetables, summons demons, clocks out mercilessly'
+  note_en: Naver Blog parody replacing the full moon with starting work

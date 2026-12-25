@@ -1,0 +1,109 @@
+id: hapgyeok-mokgeori
+name:
+  ko: 그에게 주어지는 합격 목걸이
+  en: The Passing Necklace Handed to Him (SMTM5)
+aliases:
+- 그의 손에 쥐어지는 합격 목걸이
+- 합격 목걸이 짤
+- 쇼미 합격 목걸이
+kind: scene
+origin:
+  region: kr
+  source: Mnet 〈쇼미더머니 5〉 1차 예선 추가 공개 영상
+  year: 2016
+  who: 정상수, 쿠시
+  line: 그리고 그의 손에 쥐어지는 합격 목걸이
+  look: 오디션 현장에서 프로듀서 쿠시가 등번호를 단 정상수의 손에 금색 합격 목걸이를 건네주는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%A0%95%EC%83%81%EC%88%98/%EB%B0%A9%EC%86%A1%20%EC%B6%9C%EC%97%B0
+  src2: http://m.tvdaily.co.kr/article.php?aid=14635487451115756010
+fetch:
+  query:
+  - 쇼미더머니5 정상수 합격 목걸이
+  - 그의 손에 쥐어지는 합격 목걸이
+  urls:
+  - url: https://www.youtube.com/watch?v=EzvCPl9lnXg
+    start: '0:25.7'
+    end: '0:30.0'
+    note: 쿠시가 정상수 손에 합격 목걸이를 건네며 '그리고 그의 손에 쥐어지는 합격 목걸이' 자막이 뜨는 장면
+  local: null
+meaning: 재치 있는 드립이나 훌륭한 결과를 봤을 때 심사위원처럼 합격 판정을 내리는 말
+explain: 2016년 Mnet 〈쇼미더머니 5〉 1차 예선 추가 공개 영상에서 쿠시가 정상수에게 합격 목걸이를 건넨 장면이다. '그의 손에 쥐어지는 합격 목걸이'라는 자막이 캡처 짤로 유행했다.
+  기발한 댓글이나 재치 있는 아이디어를 인정할 때 쓴다.
+meaning_en: A Show Me The Money 5 meme from a 2016 bonus clip where producer Kush hands rapper Jung Sang-soo the
+  passing necklace, used online to applaud clever jokes or ideas.
+emotion:
+- 인정
+- 감탄
+- 웃김
+use_when:
+- 단톡방에서 친구가 예상 못 한 기발한 언어유희를 던졌을 때
+- 과제 발표에서 팀원이 기가 막힌 핵심 요약으로 분위기를 살렸을 때
+- 자취 요리가 생각보다 그럴듯하게 완성돼 스스로 칭찬할 때
+- 유튜브나 커뮤니티 댓글에 유독 재치 있는 글이 달렸을 때
+use_when_en:
+- When a friend drops a surprisingly clever pun in the group chat
+- When a teammate nails the summary during a class presentation
+- When your quick home-cooked meal turns out unexpectedly good
+- When a witty comment stands out in a YouTube or forum thread
+avoid:
+- 실제 채용·입시 합격을 가볍게 놀리는 상황
+- 상업 광고에 방송 화면을 허락 없이 그대로 삽입하는 사용
+avoid_en:
+- Mocking real job or school admission results
+- Inserting the broadcast clip directly into commercial ads without permission
+swap:
+  keep:
+  - 심사위원이 목걸이를 건네는 듯한 엄숙하고 과장된 문구
+  change:
+  - 합격 목걸이를 받는 대상이나 칭찬받는 이유
+edit:
+  layout: hero
+  sec: 4.5
+  audio: original
+  note: 칭찬할 발언을 띄운 직후 목걸이를 거는 듯한 짧은 연출이나 자막으로 마무리한다.
+  example:
+    situation: 친구가 딱 한 줄로 모임 이름을 완벽하게 지었을 때
+    text: 그에게 주어지는 합격 목걸이
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 방송 영상과 캡처의 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 정상수
+  - 쿠시
+  works:
+  - 쇼미더머니 5
+  situations:
+  - 칭찬
+  - 인정
+  - 드립
+  - 합격
+  see:
+  - 합격 목걸이
+  - 오디션 장면
+  - 건네주는 손
+  topic:
+  - 예능
+  - 말투·대사
+  - 표정 짤
+  - 인터넷 문화
+  from:
+  - 쇼미더머니 5
+  find:
+  - 쇼미 목걸이 주는 짤
+  - 드립 인정할 때
+  - 정상수 쿠시 예선
+  - 합격입니다 밈

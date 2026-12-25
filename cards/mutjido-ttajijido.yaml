@@ -1,0 +1,110 @@
+id: mutjido-ttajijido
+name:
+  ko: 묻지도 따지지도 않고
+  en: No questions asked
+aliases:
+- 묻지도 않고 따지지도 않고
+- 묻지도 않고 OK 따지지도 않고 OK
+kind: line
+origin:
+  region: kr
+  source: 라이나생명 OK실버보험 광고
+  year: null
+  who: 이순재
+  line: 묻지도 따지지도 않고
+  look: 배우 이순재가 까다롭게 묻지 않고 가입된다고 말하는 보험 광고
+  verified: web
+  src: https://namu.wiki/w/%EB%9D%BC%EC%9D%B4%EB%82%98%EC%83%9D%EB%AA%85
+  src2: https://m.newsprime.co.kr/section_view.html?no=547240
+fetch:
+  query:
+  - 라이나생명 이순재 묻지도 따지지도 않고
+  urls: []
+  local: null
+meaning: 까다로운 조건이나 이유를 캐묻지 않고 곧장 해 준다는 뜻
+explain: 라이나생명 보험 광고에서 배우 이순재가 한 '묻지도 않고 OK, 따지지도 않고 OK'가 줄어든 말이다. 광고에서는 문제가 돼 못 쓰게 됐지만 말은 일상과 기사에 남았다. 이유나 조건을
+  따지지 않고 바로 해 줄 때 쓴다.
+meaning_en: Shortened from veteran actor Lee Soon-jae's iconic 2006 insurance commercial line ('No asking, no questioning,
+  OK'). Even after ad regulators dropped the slogan, the phrase stayed in everyday Korean to mean acting unconditionally
+  with zero hassle.
+emotion:
+- 호쾌
+- 무조건
+- 풍자
+use_when:
+- 친구가 급한 사정을 말하기도 전에 바로 돈을 빌려줬을 때
+- 부모님이 자취방에 먹을거리를 잔뜩 보내 주셨을 때
+- 조건을 꼼꼼히 보지 않고 무턱대고 구독·결제를 눌러 버렸을 때
+- 후기나 상세 페이지를 안 보고 특가 상품을 바로 담을 때
+use_when_en:
+- When a friend lends you money before you even finish explaining
+- When your parents ship a huge box of groceries to your studio without being asked
+- When you blindly tap subscribe without reading the terms
+- When you add a flash-sale item to your cart without checking reviews
+avoid:
+- 실제 보험·대출·투자 상품을 과장해 광고하는 문구
+- 불완전 판매 피해자를 가볍게 다루는 맥락
+avoid_en:
+- Exaggerated promotional copy for real insurance, loan, or investment products
+- Contexts making light of victims of deceptive sales
+swap:
+  keep:
+  - 묻지도·따지지도라는 리듬 있는 부정 대구
+  change:
+  - 뒤에 붙는 행동(결제·승인·지원·먹기)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 설명 없이 곧장 결제·전송 버튼이 눌리는 장면 앞에 짧은 자막으로 붙인다.
+  example:
+    situation: 친구가 사유도 안 묻고 과제 자료를 통째로 넘겨줬을 때
+    text: 묻지도 따지지도 않고 보내 주는 친구
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 말은 관용구처럼 널리 쓰지만, 보험 광고 영상과 고인 배우 초상은 상업적으로 쓰기 어렵고 금융 홍보에는 쓰면 안 돼요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이순재
+  works:
+  - 라이나생명 OK실버보험
+  situations:
+  - 무조건
+  - 결제
+  - 신뢰
+  - 충동구매
+  see:
+  - 정장
+  - 할아버지
+  - 이순재
+  - 정면 응시
+  topic:
+  - 광고
+  - 돈
+  - 말투·대사
+  from:
+  - 라이나생명
+  find:
+  - 이순재 보험 유행어
+  - 묻지도 않고 OK
+  - 조건 없이 해주는 말
+  - 라이나생명 옛날 광고
+  - 무조건 지원 드립
+variants:
+- text: '[기자수첩] 묻지도 따지지도 않고 가입 했다가…'
+  note: 프라임경제 2021년 기자수첩 제목
+  src: https://m.newsprime.co.kr/section_view.html?no=547240
+  text_en: '[Reporter''s Note] Signing up with no questions asked, only to…'
+  note_en: Headline of a 2021 Prime Economy column

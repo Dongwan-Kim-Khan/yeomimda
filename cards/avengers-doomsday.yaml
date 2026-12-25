@@ -1,0 +1,98 @@
+id: avengers-doomsday
+name:
+  ko: 어벤져스 둠스데이 밈
+  en: 'Avengers: Doomsday memes'
+aliases:
+- 'X Will Return in Avengers: Doomsday'
+- ○○ Will Return
+- 둠스데이 캐스팅 의자
+kind: format
+origin:
+  region: global
+  source: '영화 〈어벤져스: 둠스데이〉 출연진 발표 생방송 (2025)'
+  year: 2025
+  who: 마블 출연진 발표 의자
+  line: 'X Will Return in Avengers: Doomsday'
+  look: '''X Will Return in Avengers: Doomsday'' 문구의 X 자리에 엉뚱한 캐릭터·인물을 넣은 합성 짤'
+  verified: web
+  src: https://knowyourmeme.com/memes/x-will-return-in-avengers-doomsday-avengers-doomsday-cast-announcement-parodies
+  src2: https://blackgirlnerds.com/the-birth-of-a-meme-why-everyone-is-joking-about-whos-returning-in-avengers-doomsday/
+fetch:
+  query:
+  - 어벤져스 둠스데이 의자 패러디
+  - X Will Return in Avengers Doomsday
+  urls: []
+  local: null
+meaning: 엉뚱한 인물이 대작에 합류한다고 알리는 패러디
+explain: '2025년 3월 마블이 빈 감독 의자를 차례로 비추며 5시간 넘게 출연진을 공개한 생방송에서 나왔다. ''X Will Return in Avengers: Doomsday''의 X에 작품과
+  상관없는 인물을 넣는다. 뜬금없는 누군가가 돌아오거나 합류한다고 장난칠 때 쓴다.'
+meaning_en: A parody announcing that some random person or character is joining a blockbuster
+emotion:
+- 황당함
+- 웃김
+use_when:
+- 전혀 상관없는 친구나 학교 마스코트가 대작에 합류한 듯 합성 장난을 칠 때
+- 한동안 안 보이던 동아리 사람이 다시 나타났을 때
+- 종영한 지 오래된 드라마 인물이 돌아왔으면 하는 마음을 적을 때
+use_when_en:
+- When editing a totally unrelated friend or mascot into a fake blockbuster cast card
+- When a long-missing club member suddenly shows up again
+- When wishing a character from a long-finished show would come back
+avoid:
+- 영화 줄거리나 등장인물 생사 같은 스포일러를 설명과 함께 올리는 일
+- 영화 공식 포스터·예고편 장면을 상업 홍보물에 무단으로 쓰는 일
+avoid_en:
+- Mixing major plot spoilers or character fates into the meme caption
+- Using official movie posters or trailer frames in commercial promos without permission
+swap:
+  keep:
+  - '''X Will Return in Avengers: Doomsday'' 문구 틀'
+  change:
+  - X 자리에 넣는 인물이나 캐릭터
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 검정 화면에 흰 글자만 띄우면 저작권 부담 없이 '○○이 돌아옵니다' 형식을 쓸 수 있다. 스포일러가 되는 본편 장면은 넣지 않는다.
+  example:
+    situation: 졸업한 선배가 조별과제 단톡방에 다시 들어왔을 때 띄우는 검은 화면 자막
+    text: 김 선배가 조별과제에 돌아옵니다
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2025-03
+risk:
+  level: high
+  note: 영화 포스터·로고·예고편 장면 저작권은 마블·디즈니에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 로버트 다우니 주니어
+  - 닥터 둠
+  works:
+  - '어벤져스: 둠스데이'
+  situations:
+  - 합성 패러디
+  - 깜짝 복귀
+  - 합류 알림
+  see:
+  - 검은 배경 자막
+  - 접이식 의자
+  topic:
+  - 영화
+  - 영어권 밈
+  - 인터넷 문화
+  from:
+  - '어벤져스: 둠스데이'
+  find:
+  - 아무나 돌아온다는 마블 합성 짤
+  - 돌아옵니다 검은 화면 패러디
+  - 둠스데이 의자 생방송
+  - 닥터 둠 캐스팅 의자 방송

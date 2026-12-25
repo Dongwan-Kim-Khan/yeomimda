@@ -1,0 +1,127 @@
+id: gomu-jjagi-asmr
+name:
+  ko: 고무짜기 ASMR
+  en: Rubber squeezing ASMR
+aliases:
+- 고무짜기
+- 제 최애 고무짜기 영상 소개합니다
+- 완익파 vs 덜익파
+kind: format
+origin:
+  region: global
+  source: 해외 계정의 라텍스 짜기 ASMR 영상에 한국 이용자가 단 품평 댓글
+  year: 2025
+  who: 해외 ASMR 계정 + 한국 댓글러
+  line: 너무 덜 익었어요 8점 / 엄지손가락 힘 분배 아쉽네요 / 제 최애 고무짜기 영상 소개합니다
+  look: 갓 굳은 고무 덩어리를 손으로 꾹꾹 눌러 짜는 확대 영상. 늘어난 치즈처럼 하얗고 말랑하다.
+  verified: checked
+  src: https://gogumafarm.kr/ai-%ec%82%bf%ed%8f%ac%eb%a1%9c%ec%83%b7%eb%b6%80%ed%84%b0-%ea%b3%a0%eb%ac%b4%ec%a7%9c%ea%b8%b0%ea%b9%8c%ec%a7%80-%ec%a7%80%ea%b8%88-%ec%95%88-%eb%b3%b4%eb%a9%b4-%eb%8a%a6%eb%8a%94-2025%eb%85%84-10/
+  src2: https://letter.wepick.kr/post/23942
+fetch:
+  query:
+  - 고무짜기 ASMR
+  - 고무짜기 영상 완익파
+  - inspirgreen 고무
+  urls:
+  - url: https://www.youtube.com/watch?v=tYltgUGpke0
+    start: '0:04.0'
+    end: '0:12.0'
+    note: 제목 '덜익은 고무짜기 무편집 영상 공유'. 0:04~0:12 흰 책상 위 모차렐라 치즈처럼 보이는 흰 고무/라텍스 덩어리를 양손으로 쥐어짜며 주무르는 클로즈업(무자막 ASMR 예시
+      영상)
+  local: null
+meaning: 고무 짜는 영상에 점수와 품평을 다는 댓글 놀이
+explain: 해외 계정의 라텍스 짜기 영상에 한국 이용자들이 평을 달며 2025년 9월 무렵 퍼졌다. 덜 익음과 완전히 익음으로 편을 가르고 손놀림에 점수를 매긴다. 사소한 것을 진지하게 심사할 때
+  쓴다.
+meaning_en: Commenting on latex-squeezing ASMR videos with scores and picky reviews
+emotion:
+- 힐링
+- 중독
+- 웃김
+use_when:
+- 동생이 수제비 반죽을 엄숙하게 치대고 있을 때
+- 친구의 고양이 볼 주무르는 솜씨를 평가할 때
+- 붕어빵 반죽 붓는 사장님 손길에 감탄할 때
+- 처음 빚은 송편을 가족이 돌려 보며 따질 때
+use_when_en:
+- When your sibling solemnly kneads dough for dinner
+- When you rate a friend's cat-cheek squishing technique
+- When you admire a street vendor pouring batter
+- When the family judges your first rice cakes
+avoid:
+- 원본 영상 무단 사용
+avoid_en:
+- Using the original video without permission
+swap:
+  keep:
+  - 품평 말투('덜 익었어요 8점')
+  - ASMR 소리 질감
+  change:
+  - 대상(반려동물, 반죽, 쿠션)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 손으로 주무르는 장면을 크게 잡고, 댓글 창처럼 점수와 한 줄 평을 차례로 올려붙인다.
+  example:
+    situation: 노트북 키보드를 조물조물 누르며
+    text: 덜 익었어요, 8점
+    situation_en: Kneading my laptop keys
+    text_en: Undercooked, 8 points
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-09
+risk:
+  level: mid
+  note: 원본은 해외 계정의 영상이에요. 영상은 쓰지 말고 댓글 말투 형식만 따라 하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 인스타그램 @mmellium
+  - '@inspirgreen'
+  situations:
+  - ASMR
+  - 조물조물
+  - 힐링
+  - 품평
+  - 점수
+  - 반죽
+  see:
+  - 손
+  - 고무
+  - 라텍스
+  - 슬라임
+  topic:
+  - 인터넷 문화
+  - 코미디
+  find:
+  - 손으로 쥐어짜는 영상
+  - 고무 짜는 영상 댓글
+  - 덜 익었어요 점수
+  - 완익파 덜익파
+  - 슬라임 같은 질감
+  - 치즈 같은 고무
+  - 품평 댓글 놀이
+  - 탱글탱글한 영상
+variants:
+- text: 앞으로 쟈느 경기 나오기전에 완익 고무짜기 릴스봐라
+  note: 디시 피규어 마이너갤 글 제목, 선수에게 잘 익은 고무처럼 하라며 농담
+  src: https://gall.dcinside.com/mgallery/board/view/?id=figurefans&no=964703
+  best: true
+  text_en: From now on, before Jyaneu's matches, watch a well-done 고무짜기 (rubber-squeezing) reel
+  note_en: DC figure gallery title; joke telling a player to be 'well done'
+- text: 완익파 / 덜익파
+  note: 고무가 익은 정도에 따른 취향 파
+  src: https://gogumafarm.kr/ai-%ec%82%bf%ed%8f%ac%eb%a1%9c%ec%83%b7%eb%b6%80%ed%84%b0-%ea%b3%a0%eb%ac%b4%ec%a7%9c%ea%b8%b0%ea%b9%8c%ec%a7%80-%ec%a7%80%ea%b8%88-%ec%95%88-%eb%b3%b4%eb%a9%b4-%eb%8a%a6%eb%8a%94-2025%eb%85%84-10/
+  use: false
+- text: 밤티고무
+  note: '위픽 아카이브: 맘에 안 드는 고무'
+  src: https://letter.wepick.kr/post/23942
+  use: false

@@ -1,0 +1,107 @@
+id: dabi-imo
+name:
+  ko: 둘째이모 김다비
+  en: Second Aunt Kim DaVi
+aliases:
+- 다비이모
+- 김다비
+- 둘째이모
+- Second Aunt Kim DaVi
+kind: format
+origin:
+  region: kr
+  source: 싱글 〈주라주라〉 (김신영 부캐)
+  year: 2020
+  who: 둘째이모 김다비(김신영 분)
+  line: 인생은 한 번, 노래는 두 번
+  look: 중년 이모 느낌으로 꾸민 트로트 가수가 '조카들'을 부르며 사투리로 할 말을 하는 모습
+  verified: web
+  src: https://namu.wiki/w/%EB%91%98%EC%A7%B8%EC%9D%B4%EB%AA%A8%20%EA%B9%80%EB%8B%A4%EB%B9%84
+  src2: https://www.joongang.co.kr/article/23767846
+fetch:
+  query:
+  - 둘째이모 김다비 주라주라
+  - 김신영 다비이모 부캐
+  urls: []
+  local: null
+meaning: 친근한 이모 콘셉트로 직장인과 젊은 층의 속마음을 대신 외치는 부캐
+explain: 코미디언 김신영이 2020년 5월 〈주라주라〉로 데뷔시킨 '빠른 45년생' 트로트 가수 부캐다. 사투리를 섞어 말하고 끝에 '맹세, 맹세'를 붙이며, 직장인의 애환을 대신 말해 화제가
+  됐다. 윗사람에게 하기 어려운 부탁을 유쾌하게 꺼낼 때 쓴다.
+meaning_en: Comedian Kim Shin-young's persona as a cheeky elderly aunt and trot singer who voices the blunt complaints
+  workers dare not say to their bosses.
+emotion:
+- 시원함
+- 웃김
+- 공감
+use_when:
+- 회식 자리에서 야근을 줄여 달라고 웃으며 말하고 싶을 때
+- 명절이나 가족 모임에서 이모처럼 잔소리를 재미있게 흉내 낼 때
+- 알바 사장님께 휴무를 조심스럽게 부탁하는 짤을 보낼 때
+- 친한 친구에게 맹세한다는 말투로 장난스럽게 다짐할 때
+use_when_en:
+- When jokingly asking at a team dinner to cut down on overtime
+- When playfully mimicking a blunt aunt at a holiday gathering
+- When texting a boss to request a day off in a lighthearted way
+- When swearing a silly promise to a close friend
+avoid:
+- 실제 상사·거래처에 예의 없이 요구사항을 던지는 공식 연락
+- 노년층이나 특정 지역 사투리를 비하하는 표현
+avoid_en:
+- Sending blunt demands to a real boss or client in formal messages
+- Mocking older adults or regional dialects
+swap:
+  keep:
+  - 구수한 이모 말투와 사투리
+  - 말끝의 '맹세, 맹세'
+  change:
+  - 부탁하거나 외치는 대상
+  - 조카 자리의 부르는 말
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 노래 제목이나 이모 말투 자막만 얹어 직장·알바 고충을 가볍게 털어놓는 장면에 맞다.
+  example:
+    situation: 금요일 오후에 조별 과제 마감이 또 밀렸을 때
+    text: 조카들아~ 오늘 저녁엔 제발 끝내 주라, 맹세 맹세
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2020-05
+risk:
+  level: mid
+  note: 말투만 따라 하는 건 괜찮지만 음원 〈주라주라〉나 방송 무대 영상을 넣으려면 저작권 허가가 필요해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김신영
+  works:
+  - 주라주라
+  situations:
+  - 직장 애환
+  - 부탁
+  - 사투리
+  - 부캐
+  see:
+  - 파마머리
+  - 선글라스
+  - 화려한 의상
+  topic:
+  - 코미디
+  - 노래
+  - 캐릭터
+  - 회사
+  from:
+  - 주라주라
+  find:
+  - 김신영 트로트 부캐
+  - 조카들 부르는 이모 가수
+  - 맹세 맹세 이모
+  - 둘째이모 김다비

@@ -1,0 +1,119 @@
+id: gungjeon-euro-gal-su-do-isseo
+name:
+  ko: 궁전으로 갈 수도 있어
+  en: I could go to the palace
+aliases:
+- 궁전밈
+- 궁전 간다
+- 하룰라라 궁전
+kind: line
+origin:
+  region: kr
+  source: 이문세 '깊은 밤을 날아서'(1987) 가사 한 구절이 2025-05~06 X(트위터)에서 최상급 표현으로 유행
+  year: 2025
+  who: X 이용자들
+  line: null
+  look: null
+  verified: web
+  src: https://maily.so/trendaword/posts/32z8w2jvzn4
+  src2: https://gogumafarm.kr/%ec%9d%b8%ea%b8%b0-%eb%b0%88-%ec%95%8c%eb%a9%b4-%ed%95%98%eb%a3%b0%eb%9d%bc%eb%9d%bc-%eb%82%a0%ec%95%84%ec%84%9c-%ea%b6%81%ec%a0%84%ec%9c%bc%eb%a1%9c-%ea%b0%88-%ec%88%98%eb%8f%84-%ec%9e%88%ec%96%b4/
+fetch:
+  query:
+  - 궁전으로 갈 수도 있어 밈
+  - 이문세 깊은 밤을 날아서 밈
+  urls: []
+  local: null
+meaning: 너무 좋아서 터지는 최상급 감탄
+explain: 이문세의 1987년 노래 '깊은 밤을 날아서'의 한 구절이 2025년 6월 무렵 X에서 유행어가 됐다. 먹고 보고 하는 것이 말할 수 없이 좋아 날아갈 것 같은 기분일 때 쓴다.
+meaning_en: '''I might even go to the palace'' — a top-level exclamation when something is unbelievably good'
+emotion:
+- 황홀
+- 행복
+- 주접
+use_when:
+- 시험 끝나고 마시는 첫 아이스 음료가 너무 시원할 때
+- 최애가 직캠에서 내 쪽을 보고 웃었을 때
+- 퇴근길 바람과 노을이 딱 좋은 날일 때
+- 자취생이 오랜만에 엄마 갈비찜을 먹을 때
+use_when_en:
+- When the first iced drink after exams hits
+- When your fave smiles toward your camera
+- When the breeze and sunset on the way home are perfect
+- When you finally eat mom's braised ribs again
+avoid:
+- 가사 이어 쓰기
+- 원곡 음원 사용
+avoid_en:
+- Continuing the lyrics
+- Using the original song audio
+swap:
+  keep:
+  - '''궁전으로 갈 수도 있어'' 문구'
+  change:
+  - 앞 상황(치맥, 이 챌린지)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 좋은 것을 한입 베어 무는 컷 뒤에 몸을 위로 띄우고 반짝이는 성 그림과 문구를 올린다.
+  example:
+    situation: 월급 들어온 날 치킨
+    text: 궁전으로 갈 수도 있어
+    situation_en: Chicken on payday
+    text_en: I could go to the palace
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2025-06
+risk:
+  level: mid
+  note: 원곡 소리는 쓰지 말고 문구만 쓰세요. 1987년 곡이라 알아보는 연령층이 넓어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이문세
+  works:
+  - 깊은 밤을 날아서(1987)
+  situations:
+  - 황홀
+  - 최상급
+  - 맛있다
+  - 행복
+  - 주접
+  - 날씨
+  see:
+  - 궁전
+  - 노래
+  topic:
+  - 노래
+  - 덕질
+  - 말투·대사
+  find:
+  - 너무 좋아서 궁전 간다
+  - 최상급 감탄
+  - 최애 보고 주접
+  - 하룰라라 노래
+  - 엄청 맛있을 때 감탄
+  - 궁전 갈 정도로 좋다
+  - 옛날 가요 후렴
+  - 주접 멘트
+variants:
+- text: 한강에서 치맥하면 궁전으로 갈 수 있는 날씨임
+  note: 뉴스레터 트렌드어워드 407호에 실린 예
+  src: https://maily.so/trendaword/posts/32z8w2jvzn4
+  best: true
+  text_en: The weather's so good that chicken and beer by the Han River could send you to the palace (bliss)
+  note_en: Usage example from newsletter Trend A Word no. 407
+- text: 이 챌린지 너무 좋아서 궁전으로 날아갈 것 같음
+  note: 뉴스레터 트렌드어워드 407호에 실린 예
+  src: https://maily.so/trendaword/posts/32z8w2jvzn4
+  text_en: This challenge is so good I might fly off to the palace
+  note_en: Example from the Trend A Word newsletter, no. 407

@@ -1,0 +1,103 @@
+id: weezer-blue
+name:
+  ko: Weezer 블루 앨범
+  en: Weezer Blue Album Cover Parodies
+aliases:
+- 위저 블루 앨범
+- Blue Album
+- 위저 짤
+kind: image
+origin:
+  region: global
+  source: 밴드 위저 정규 1집 〈Weezer (Blue Album)〉 표지
+  year: 1994
+  who: 위저 (밴드)
+  line: null
+  look: 밝은 파란 배경 앞에 멤버 네 명이 나란히 서 있는 앨범 표지
+  verified: web
+  src: https://knowyourmeme.com/memes/weezer-blue-album-cover-parodies
+  src2: https://www.meme.com/memes/weezer
+fetch:
+  query:
+  - Weezer Blue Album cover meme
+  - Weezer blue album parody
+  urls: []
+  local: null
+meaning: 파란 배경에 네 명이 선 앨범 표지 구도를 패러디하는 짤
+explain: 1994년 5월 나온 록 밴드 위저의 데뷔 앨범 표지다. 파란 배경 앞에 멤버 네 명이 나란히 선 단순한 구도라 2010년대부터 텀블러·레딧에 패러디가 올라왔고, 2019년 여름 iFunny·인스타그램에서
+  합성 짤이 크게 늘었다. 네 명을 다른 캐릭터나 친구들로 바꿔 넣을 때 쓴다.
+meaning_en: Parody edits of Weezer's 1994 debut album cover, swapping in other characters or backdrops behind the
+  four-person lineup.
+emotion:
+- 황당
+- 장난
+- 웃김
+use_when:
+- 친구 네 명이 파란 벽 앞에서 얼떨결에 일렬로 사진을 찍었을 때
+- 게임 파티원 네 명이 마을에 나란히 멍하니 서 있을 때
+- 단체 사진 속 네 명이 하나같이 무표정으로 어색하게 서 있을 때
+- 좋아하는 애니·아이돌 멤버 네 명을 같은 구도로 합성해 놀 때
+use_when_en:
+- When four friends accidentally line up shoulder to shoulder in front of a blue wall
+- When your four-player game squad stands stiffly in a row in town
+- When four people in a group photo all stand awkwardly with blank faces
+- When you edit four favorite anime or idol characters into the iconic lineup
+avoid:
+- 원본 앨범 사진과 음원을 허락 없이 광고에 쓰기
+avoid_en:
+- Using the original album photo or audio in commercial ads without permission
+swap:
+  keep:
+  - 선명한 파란 배경과 4명 정면 일렬 구도
+  change:
+  - 서 있는 네 명의 인물·캐릭터
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 네 명이 일렬로 선 순간 배경을 채도 높은 파란색으로 확 바꾸고 정지 화면을 준다.
+  example:
+    situation: 조별 과제 팀원 넷이 강의실 칠판 앞에 어색하게 줄 서 있을 때
+    text: (파란 배경 + Weezer 블루 앨범 구도)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2019-05
+risk:
+  level: high
+  note: 유명 음반 표지 사진이라 원본 이미지를 그대로 상업 영상에 쓰기는 조심해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 위저
+  works:
+  - Weezer (Blue Album)
+  situations:
+  - 패러디
+  - 단체 사진
+  - 낚시
+  - 합성
+  see:
+  - 파란 배경
+  - 네 명 일렬
+  - 앨범 표지
+  topic:
+  - 영어권 밈
+  - 노래
+  - 표정 짤
+  - 인터넷 문화
+  from:
+  - Weezer
+  find:
+  - 파란 배경 네 명 앨범 표지
+  - 네 명 일렬 패러디
+  - 파란색 밴드 자켓 밈
+  - 위저 앨범 표지 합성

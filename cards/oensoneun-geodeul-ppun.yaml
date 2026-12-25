@@ -1,0 +1,112 @@
+id: oensoneun-geodeul-ppun
+name:
+  ko: 왼손은 거들 뿐
+  en: The left hand is just there to assist
+aliases:
+- 왼손은 거들 뿐
+- 왼손은 거들뿐
+- 왼손은 거둘 뿐(오기)
+kind: line
+origin:
+  region: kr
+  source: 만화 슬램덩크 (이노우에 타케히코)
+  year: null
+  who: 강백호
+  line: 왼손은 거들 뿐...
+  look: 산왕전 종료 직전, 노마크의 강백호가 슛 자세에서 읊조리는 장면. 극장판에서는 이 장면이 무음으로 처리됐다. 밈은 텍스트 자막으로 쓴다.
+  verified: web
+  src: https://namu.wiki/w/%EC%99%BC%EC%86%90%EC%9D%80%20%EA%B1%B0%EB%93%A4%20%EB%BF%90
+  src2: http://letter.ziness.co.kr/letter/?id=3369
+fetch:
+  query:
+  - 왼손은 거들 뿐 슬램덩크
+  - 왼손은 거들뿐 패러디
+  urls: []
+  local: null
+meaning: 주된 건 따로 있고 나는 살짝 돕는다는 말
+explain: 만화 '슬램덩크'에서 강백호가 산왕전 마지막 슛을 앞두고 읊조린 대사다. 원래는 슛할 때 왼손에 힘을 빼라는 기본기지만, 지금은 진짜 일은 다른 쪽이 한다는 뜻으로도 비튼다. 보조만 하는
+  척할 때 쓴다.
+meaning_en: '''The left hand only assists'': the real work is elsewhere and you''re just support'
+emotion:
+- 허세
+- 집중
+- 웃김
+use_when:
+- AI가 보고서를 쓰고 나는 오타만 고칠 때
+- 친구가 요리를 다 하고 나는 접시만 꺼낼 때
+- 게임에서 고수 옆에 붙어 힐만 넣을 때
+- 이사하는 날 큰 짐은 남이 들고 나는 끝만 받칠 때
+use_when_en:
+- When AI writes the report and you just fix typos
+- When your friend cooks and you only get the plates
+- When you just heal beside a pro player
+- When others carry the heavy boxes and you barely hold a corner
+avoid:
+- 성적 중의 개그로만 소비
+- 만화 컷 그대로 올리기
+avoid_en:
+- Using it only as a sexual double-meaning gag
+- Posting the comic panel as is
+swap:
+  keep:
+  - '''왼손은 거들 뿐'' 문장'
+  - 낮게 중얼거리는 톤
+  change:
+  - '''왼손'' 자리(대상 신체·도구)'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: null
+  example:
+    situation: AI가 코딩, 나는 엔터
+    text: 왼손은 거들 뿐
+    situation_en: AI codes, I press Enter
+    text_en: the left hand just assists
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 문구는 자유롭게 써도 돼요. 만화 컷과 애니메이션, 극장판 장면의 저작권은 슈에이샤와 토에이에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 강백호
+  - 채치수
+  works:
+  - 슬램덩크
+  situations:
+  - 허세
+  - 보조
+  - 슛
+  - 집중
+  - 패러디
+  see:
+  - 농구
+  - 학생
+  - 슛
+  topic:
+  - 애니·만화
+  - 스포츠
+  - 말투·대사
+  from:
+  - 슬램덩크
+  find:
+  - 슛 쏘기 전 속삭임
+  - 농구 만화 명장면
+  - 핵심은 따로 있다
+  - 보조일 뿐
+  - 허세 대사
+  - 슛 자세
+  - 빨간 머리 농구선수
+  - 결정적 순간
+variants: []

@@ -1,0 +1,119 @@
+id: gunggeumhamyeon-500won
+name:
+  ko: 궁금하면 500원
+  en: If You're Curious, 500 Won
+aliases:
+- 궁금해요? 궁금하면 500원
+- 꽃거지 궁금하면 500원
+- 거지의 품격 궁금하면 500원
+kind: scene
+origin:
+  region: kr
+  source: 개그콘서트 (KBS2) 〈거지의 품격〉
+  year: 2012
+  who: 꽃거지(허경환 분)
+  line: 궁금해요? 궁금하면 500원!
+  look: 긴 가발에 낡은 점퍼를 입은 허경환이 흰 플라스틱 의자에 앉아 김지민을 바라보며 능청스럽게 말하는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EA%B1%B0%EC%A7%80%EC%9D%98%20%ED%92%88%EA%B2%A9
+  src2: https://www.donga.com/news/article/all/20120903/49082710/1
+fetch:
+  query:
+  - 개그콘서트 거지의 품격 궁금하면 500원
+  - 꽃거지 허경환 궁금하면 500원
+  urls:
+  - url: https://www.youtube.com/watch?v=wT1JrtqGaNY
+    start: '3:49.4'
+    end: '3:54.8'
+    note: 'KBS COMEDY: 크큭티비 — 거지의 품격 662회, 의자에 앉아 ''궁금해요? 궁금하면 500원'' 하는 장면'
+  local: null
+meaning: 답을 알려 주는 대가로 장난스럽게 돈을 요구할 때 쓰는 말
+explain: KBS2 〈개그콘서트〉 코너 〈거지의 품격〉에서 꽃거지 역 허경환이 김지민이 궁금해할 때마다 던진 유행어다. '궁금해요?'를 되물은 뒤 '궁금하면 500원'이라고 받아친다. 친구나 동료가
+  뒷이야기를 캐물을 때 뜸 들이며 장난칠 때 쓴다.
+meaning_en: A cheeky catchphrase from the 2012 Gag Concert sketch 'The Dignity of a Beggar', jokingly charging 500
+  won before spilling the tea.
+emotion:
+- 능청
+- 장난
+- 깐족
+- 웃김
+use_when:
+- 친구가 소개팅 후기를 궁금해하며 빨리 말하라고 조를 때
+- 알바 회식에서 들은 사장님 썰을 동기에게 풀기 직전 뜸 들일 때
+- 시험 족보 핵심이 뭔지 단톡방에서 묻는 동기를 놀릴 때
+- 가족이 생일 선물이 뭔지 자꾸 캐물을 때
+use_when_en:
+- When a friend begs you to spill how your blind date went
+- When stalling before telling a coworker what the boss said at the dinner
+- When teasing a classmate asking in the group chat for exam hints
+- When family keeps trying to guess what their birthday gift is
+avoid:
+- 긴급한 사고·재난 정보나 업무상 꼭 공유해야 하는 안내
+- 금전 거래를 진짜로 요구하거나 다투는 상황
+avoid_en:
+- Urgent safety alerts or critical work updates
+- Situations involving real money disputes or demands
+swap:
+  keep:
+  - '''궁금해요?'' 되묻기 리듬'
+  - 금액을 장난스럽게 붙이는 끝맺음
+  change:
+  - 궁금해하는 대상
+  - 500원 자리의 커피나 소소한 조건
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 5초쯤, 원래 소리 그대로. 질문 컷 직후 끼워 넣으면 리듬이 산다.
+  example:
+    situation: 친구가 소개팅 애프터 결과를 캐물을 때
+    text: 궁금해요? 궁금하면 500원!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2012-09
+risk:
+  level: high
+  note: 방송 개그 코너 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 허경환
+  - 김지민
+  works:
+  - 개그콘서트
+  situations:
+  - 뜸 들이기
+  - 뒷이야기
+  - 장난
+  - 비밀
+  see:
+  - 긴 가발
+  - 낡은 점퍼
+  - 플라스틱 의자
+  - 남자
+  topic:
+  - 코미디
+  - 예능
+  - 말투·대사
+  from:
+  - 개그콘서트
+  find:
+  - 꽃거지 유행어
+  - 허경환 500원
+  - 궁금해요 네 궁금하면 500원
+  - 거지의 품격 대사
+  - 비밀 말해줄 때 쓰는 짤
+variants:
+- text: 궁금하면 500원, 안 궁금하면 200원
+  note: 첫 방송 기사(머니투데이방송)에 실린 코너 속 변형 대사
+  src: https://news.mtn.co.kr/news-detail/2012090311173467895
+  text_en: 500 won if you're curious, 200 won if you're not
+  note_en: In-sketch variation quoted in an MTN news report on the premiere

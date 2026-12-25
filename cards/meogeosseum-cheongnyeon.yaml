@@ -1,0 +1,111 @@
+id: meogeosseum-cheongnyeon
+name:
+  ko: 먹었음 청년
+  en: Just Ate Youth (wordplay on Resting Youth)
+aliases:
+- ○○했음 청년
+- 놀았음 청년
+kind: line
+origin:
+  region: kr
+  source: 경제활동인구조사 비경제활동인구 '쉬었음' 분류에서 나온 말장난
+  year: 2026
+  who: null
+  line: 먹었음 청년
+  look: 점심이나 일상 사진 아래 짧게 덧붙이는 문구
+  verified: web
+  src: https://www.etoday.co.kr/news/view/2664143
+  src2: https://namu.wiki/w/%EC%89%AC%EC%97%88%EC%9D%8C%20%EC%B2%AD%EB%85%84
+fetch:
+  query:
+  - 먹었음 청년
+  - 쉬었음 청년 밈
+  - 놀았음 청년
+  urls: []
+  local: null
+meaning: 방금 한 일을 고용 통계 말투로 줄여 부르는 농담
+explain: 통계에서 일도 구직도 하지 않고 쉬는 젊은 층을 가리키는 '쉬었음 청년'을 비튼 말장난이다. 무미건조한 조사 항목 말투가 웃음을 주며, 밥 사진을 올리며 '먹었음 청년'처럼 짧게 하루를
+  보고하거나 별 성과가 없을 때 자조하듯 말할 때 쓴다.
+meaning_en: A playful spin on Korea's job-stats label 'resting youth' (쉬었음 청년), turning mundane actions like eating
+  lunch into a dry status report.
+emotion:
+- 자조
+- 일상
+- 웃김
+use_when:
+- 배달시켜 먹은 점심 사진만 SNS에 툭 올릴 때
+- 주말 내내 방 밖을 안 나가고 침대에서 굴렀을 때
+- 도서관에 갔다가 밥만 맛있게 먹고 집에 돌아왔을 때
+- 연차 내고 아무 계획 없이 친구랑 수다만 떨었을 때
+use_when_en:
+- When you post a quick photo of your delivered lunch with no context
+- When you spend the whole weekend without leaving your bed
+- When you go to the library only to eat a great meal and head home
+- When you take a day off just to chat with friends with zero plans
+avoid:
+- 장기 구직난으로 실제로 지친 사람을 조롱하는 맥락
+- 청년 고용 통계를 희화화하는 공공 홍보물
+avoid_en:
+- Mocking someone genuinely struggling with long-term job hunting
+- Public-sector campaigns that trivialize youth employment statistics
+swap:
+  keep:
+  - '''○○했음 청년'' 형태'
+  change:
+  - 앞의 행동(먹었음·놀았음 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 음식이나 누워 있는 컷 아래 짧은 자막으로 2초쯤 띄운다.
+  example:
+    situation: 공부하러 카페 갔다가 디저트만 두 접시 비웠을 때
+    text: 오늘도 먹었음 청년
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 말장난 자체는 가볍지만 실제 취업난으로 힘든 사람에게 향하면 상처가 될 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 점심 인증
+  - 일상 보고
+  - 백수 자조
+  - 휴일
+  see:
+  - 밥 사진
+  - 짧은 자막
+  topic:
+  - 말투·대사
+  - 인터넷 문화
+  - 줄임말·신조어
+  - 음식
+  from:
+  - 경제활동인구조사
+  find:
+  - 쉬었음 청년 패러디
+  - 밥 먹고 붙이는 청년 밈
+  - 통계 말투 일상 보고
+  - 놀았음 청년
+variants:
+- text: 놀았음 청년
+  note: 이투데이·캐릿에서 함께 소개된 친구 만난 날 버전
+  src: https://www.etoday.co.kr/news/view/2664143
+  text_en: Just Hung Out Youth (놀았음 청년)
+  note_en: Variation for hanging out with friends, cited in Etoday and Careet
+- text: 안 뽑음 기업
+  note: 채용을 안 하는 쪽을 가리키는 반박형 표현
+  src: https://namu.wiki/w/%EC%89%AC%EC%97%88%EC%9D%8C%20%EC%B2%AD%EB%85%84
+  text_en: Not Hiring Companies (안 뽑음 기업)
+  note_en: Counter-phrase flipping blame onto employers

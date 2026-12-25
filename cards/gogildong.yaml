@@ -1,0 +1,120 @@
+id: gogildong
+name:
+  ko: 고길동이 불쌍해 보이면 어른
+  en: You're an adult when you pity Go Gil-dong
+aliases:
+- 둘리보다 고길동이 불쌍해지면 어른
+- 고길동 재평가
+- 고길동 이해되면 어른
+kind: line
+origin:
+  region: kr
+  source: 아기공룡 둘리(김수정 원작)에서 나온 인터넷 평가
+  year: 2012
+  who: 고길동(캐릭터)·김수정(원작자)
+  line: 둘리보다 고길동이 불쌍해지면, 너도 어른이 되는 거란다.
+  look: 축 처진 어깨로 의자에 앉아 한숨 쉬는 만년 과장 고길동의 모습
+  verified: checked
+  src: https://namu.wiki/w/%EA%B3%A0%EA%B8%B8%EB%8F%99
+  src2: https://www.donga.com/news/article/all/20121017/50176399/1
+fetch:
+  query:
+  - 고길동 불쌍해지면 어른
+  - 고길동 재평가
+  - 국순당 백세주 고길동
+  urls:
+  - url: https://www.youtube.com/watch?v=2J3QmOfATrY
+    start: '0:14.6'
+    end: '0:21.7'
+    note: 국순당 — 2024 백세주 광고에서 고길동을 보며 '우리는 어른이 된다'고 말하는 장면
+  local: null
+meaning: 철들고 나서야 평범한 어른의 고단함이 보인다는 말
+explain: 어릴 땐 둘리를 괴롭히는 심술쟁이로 보였던 〈아기공룡 둘리〉의 고길동이, 어른이 되어 보면 식객을 먹여 살리는 불쌍한 가장으로 보인다는 말이다. 2012년 커뮤니티 게시물과 기사로 크게
+  퍼졌고 광고에도 인용됐다. 사회생활의 무게를 체감했을 때 쓴다.
+meaning_en: A Korean saying that once you grow up, the grumpy dad Go Gil-dong from Dooly the Little Dinosaur stops
+  looking like a villain and starts looking like an exhausted breadwinner.
+emotion:
+- 공감
+- 짠함
+- 성숙
+use_when:
+- 첫 월급을 받고 월세와 공과금이 한 번에 빠져나갔을 때
+- 어릴 때 보던 만화 속 엄한 부모님이 갑자기 이해될 때
+- 자취하면서 집안일과 식비 걱정이 동시에 밀려올 때
+- 회사에서 후배들 사고를 수습하다 조용히 한숨 쉴 때
+use_when_en:
+- When rent and utility bills wipe out your first paycheck
+- When strict parents from childhood cartoons suddenly make sense
+- When living alone hits you with chores and grocery costs at once
+- When you quietly sigh while fixing a junior coworker's mess
+avoid:
+- 실제 아동 학대나 가정 폭력을 가볍게 옹호하는 글
+- 기업 광고 영상을 허락 없이 상업 콘텐츠에 그대로 쓰기
+avoid_en:
+- Excusing real child abuse or domestic violence
+- Reusing the corporate ad clip in commercial content without permission
+swap:
+  keep:
+  - 어릴 때 미워하던 어른이 불쌍해 보이면 철든 것이라는 구도
+  change:
+  - 고길동 자리에 넣는 다른 작품의 엄한 어른 캐릭터
+edit:
+  layout: band
+  sec: 7.0
+  audio: none
+  note: 지친 퇴근길이나 고지서 화면 뒤에 5~7초쯤 잔잔한 톤으로 붙여 공감을 끌어낸다.
+  example:
+    situation: 야근 마치고 집에 왔는데 월세 알림이 떴을 때
+    text: 고길동이 불쌍해 보이면 어른이라더니…
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2012
+risk:
+  level: high
+  note: 만화 캐릭터와 기업 광고 영상이 함께 들어 있어 상업적 사용 전 권리 확인이 필요해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 김수정
+  works:
+  - 아기공룡 둘리
+  situations:
+  - 사회생활
+  - 가장
+  - 직장인
+  - 철듦
+  see:
+  - 의자
+  - 지친 남자
+  - 직장인
+  - 만화
+  topic:
+  - 애니·만화
+  - 광고
+  - 말투·대사
+  from:
+  - 아기공룡 둘리
+  find:
+  - 어른인지 알 수 있는 사진
+  - 둘리 아빠 불쌍함
+  - 어릴 땐 악역이었는데 커서 보니 불쌍한 캐릭터
+  - 직장인 공감 만화 밈
+variants:
+- text: 고길동이 불쌍하면 어른이 된 것
+  note: tvN 〈유 퀴즈 온 더 블럭〉 김수정 작가 출연분 기사(iMBC, 2023)
+  src: https://enews.imbc.com/News/RetrieveNewsInfo/381708
+  text_en: If you pity Go Gil-dong, you've become an adult
+  note_en: Quoted in an iMBC article on You Quiz on the Block (2023)
+- text: 고길동이 불쌍하다고요? 둘리 응원했던 첫마음 잊지 마세요!
+  note: 〈얼음별 대모험〉 리마스터링 개봉 인터뷰 제목(씨네플레이)
+  src: https://www.cineplay.co.kr/ko-kr/articles/7495
+  text_en: You pity Go Gil-dong? Don't forget cheering for Dooly!
+  note_en: Interview headline for the remastered Dooly movie release

@@ -1,0 +1,140 @@
+id: gordon-ramsay-idiot-sandwich
+name:
+  ko: 고든 램지 바보 샌드위치
+  en: Idiot Sandwich
+aliases:
+- 바보 샌드위치
+- 이디엇 샌드위치
+- What are you? An idiot sandwich
+kind: scene
+origin:
+  region: global
+  source: The Late Late Show with James Corden - Hell's Cafeteria
+  year: 2015
+  who: 고든 램지 (Gordon Ramsay) / 줄리 첸 (Julie Chen)
+  line: What are you? / An idiot sandwich.
+  look: 조리복 입은 고든 램지가 식빵 두 조각을 상대 얼굴 양옆에 딱 대고 고함치며 묻는 코미디 콩트 장면.
+  verified: checked
+  src: https://namu.wiki/w/Idiot%20Sandwich
+  src2: https://www.memish.app/dictionary/idiot-sandwich
+fetch:
+  query:
+  - Gordon Ramsay Idiot Sandwich James Corden
+  - Hell's Cafeteria Gordon Ramsay
+  urls:
+  - url: https://www.youtube.com/watch?v=nqY3tv-y62A
+    start: '0:52.5'
+    end: '0:58.5'
+    note: The Late Late Show with James Corden / 공식 / frames / high
+  local: null
+meaning: 어이없는 실수에 '바보 샌드위치'라 호통치는 장면
+explain: 제임스 코든의 토크쇼에서 '헬스 키친'을 흉내 낸 콩트가 원본이다. 고든 램지가 식빵 두 장을 상대 얼굴 양옆에 대고 정체를 묻는다. 어처구니없는 실수를 한 남이나 나를 놀릴 때 쓴다.
+meaning_en: Gordon Ramsay's 'idiot sandwich' bit, used to mock a ridiculous mistake
+emotion:
+- 호통
+- 분노
+- 자조
+- 웃김
+use_when:
+- 과제를 다 써 놓고 저장 안 한 채 노트북을 끌 때
+- 냉장고에 휴대폰을 넣고 온 집을 뒤졌을 때
+- 반대 방향 지하철에서 세 정거장 만에 알아챘을 때
+- 단톡방에 보낼 험담을 당사자 개인 톡에 보냈을 때
+use_when_en:
+- When you shut the laptop without saving the finished essay
+- When you search the whole house for the phone in the fridge
+- When you notice the wrong-way train three stops later
+- When you send the gossip straight to the person it's about
+avoid:
+- 타인 외모·인격을 모욕하는 진지한 공격
+- 실제 직장 내 괴롭힘 상황
+avoid_en:
+- A serious attack on someone's looks or character
+- Real workplace bullying situations
+swap:
+  keep:
+  - 얼굴 양옆 식빵 두 조각 구도
+  - '''What are you? / An idiot sandwich'' 문답'
+  change:
+  - '''바보'' 자리를 ''코딩바보·지각생·텅장'' 등 상황 말로 바꿈'
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 실수 장면에서 멈추고 식빵 두 장을 얼굴 양옆에 붙인 뒤, 묻고 답하는 자막을 주고받는다.
+  example:
+    situation: 세미콜론 하나 빼먹고 3시간 날린 나 자신에게
+    text: 넌 뭐야? / 바보 샌드위치입니다...
+    situation_en: To myself after losing 3 hours to a missing semicolon
+    text_en: What are you? / An idiot sandwich...
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: CBS 방송 콩트 원본이라 출연자 초상권도 걸려 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Gordon Ramsay
+  - Julie Chen
+  - 고든 램지
+  works:
+  - The Late Late Show with James Corden
+  - Hell's Cafeteria
+  situations:
+  - 어이없는실수
+  - 자책
+  - 호통
+  - 코믹분노
+  - 멘붕
+  - 실수반성
+  see:
+  - 요리사
+  - 식빵
+  - 샌드위치
+  - 남자
+  - 조리복
+  topic:
+  - 음식
+  - 코미디
+  - 영어권 밈
+  from:
+  - 고든 램지
+  - 헬스 캐피테리아
+  find:
+  - 식빵 두 장 얼굴에 대는
+  - 호통치는 요리사
+  - 바보 샌드위치
+  - 나 자신에게 화낼 때
+  - 셰프가 소리지르는
+  - 요리사 분노
+  - 실수한 사람에게 호통
+  - 빵 사이에 얼굴
+variants:
+- text: 넌 이디엇 샌드위치야
+  note: 디시 갤러리 글 제목, 실수한 상대를 놀리는 말로 씀
+  src: https://gall.dcinside.com/mini/board/view/?id=aa&no=15265
+  best: true
+  text_en: You're an 이디엇 샌드위치 (idiot sandwich)
+  note_en: DC Inside board title; teasing someone who messed up
+- text: When the teacher calls on you but you get the answer wrong
+  note: 2015 바인에 장면을 올리며 붙인 캡션
+  src: https://knowyourmeme.com/memes/an-idiot-sandwich
+  note_en: Caption on the scene posted to Vine, 2015
+- text: 넌 뭐야? / 바보 샌드위치입니다
+  note: 한국어 번역 짤 자막
+  src: https://namu.wiki/w/Idiot%20Sandwich
+  use: false
+- text: Don't pay the idiot sandwich!
+  note: 레딧 /r/fatwichwehate 글 제목(장면 GIF 첨부)
+  src: https://knowyourmeme.com/memes/an-idiot-sandwich
+  note_en: Reddit /r/fatwichwehate post title (scene GIF attached)

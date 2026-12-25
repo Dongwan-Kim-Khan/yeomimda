@@ -1,0 +1,115 @@
+id: gaviscon-jjal
+name:
+  ko: 개비스콘 짤
+  en: Gaviscon meme (Discomfort vs. Relief)
+aliases:
+- 불편 편안 짤
+- 개비스콘 아저씨
+- 개비스콘좌
+- 김하균 개비스콘
+kind: scene
+origin:
+  region: kr
+  source: 개비스콘 츄어블정 TV 광고 (옥시레킷벤키저)
+  year: 2011
+  who: 배우 김하균
+  line: 불-편 / 편-안
+  look: 식사 자리에서 가슴에 노란 불길이 번져 찡그린 얼굴과, 파란 빛이 돌며 활짝 웃는 얼굴을 위아래나 좌우로 맞붙인 장면
+  verified: checked
+  src: https://namu.wiki/w/%EA%B0%9C%EB%B9%84%EC%8A%A4%EC%BD%98
+  src2: https://www.kmib.co.kr/article/20211102500663
+fetch:
+  query:
+  - 개비스콘 광고 김하균
+  - 개비스콘 불편 편안 짤
+  urls:
+  - url: https://www.youtube.com/watch?v=k0j1vuuzSsM
+    start: '0:02.0'
+    end: '0:17.5'
+    note: 김하균이 식사 뒤 가슴을 쥐고 괴로워하다 소방관 연출 뒤 편안해지는 개비스콘 광고
+  local: null
+meaning: 답답한 상태와 속 시원한 해결을 나란히 대비
+explain: 위장약 〈개비스콘〉 TV 광고에서 배우 김하균이 가슴을 움켜쥐며 괴로워하다 약을 먹고 활짝 웃는 두 장면이다. 실제 대사는 '통증은 가라앉고 편안함은 오래 갈 거야'였고, 네티즌이 '불-편'·'편-안'을
+  붙여 밈이 됐다. 답답하던 문제가 한 번에 풀릴 때 쓴다.
+meaning_en: A before-and-after meme contrasting burning discomfort with instant relief from a Korean Gaviscon TV
+  ad.
+emotion:
+- 시원함
+- 답답함
+- 만족
+- 유쾌함
+use_when:
+- 엉켜 있던 엑셀 수식 오류를 드디어 고쳐서 저장했을 때
+- 계속 밀리던 프로젝트에서 까다로운 조건이 빠지고 통과됐을 때
+- 꽉 막히던 퇴근길 버스에서 내려 집 소파에 누웠을 때
+- 게임 패치 뒤 늘 지던 버그가 수정돼 연승할 때
+- 쌓아 둔 설거지와 빨래를 한 번에 끝냈을 때
+use_when_en:
+- When you finally fix a broken spreadsheet formula and hit save
+- When a tough requirement gets dropped and your project clears review
+- When you get off a jammed commuter bus and collapse onto the couch
+- When a game patch fixes an annoying bug and you go on a win streak
+- When you knock out a pile of dishes and laundry all at once
+avoid:
+- 실제 환자·응급 상황을 다룬 진지한 영상
+- 브랜드 광고나 공익 캠페인에 광고 화면 그대로 쓰기
+avoid_en:
+- Serious videos about real patients or emergencies
+- Using the ad footage as is in brand ads or public campaigns
+swap:
+  keep:
+  - 고통스러운 표정과 개운한 표정의 2단 대비
+  - 불-편 / 편-안 구도
+  change:
+  - 답답했던 일과 해결된 일
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 편집할 때는 0:03~0:05(불편)와 0:15~0:17(편안) 두 컷만 1초씩 잘라 좌우나 위아래로 붙이면 가장 잘 읽힌다.
+  example:
+    situation: 조별 과제에서 자료 안 주던 팀원 몫까지 끝내고 파일 올렸을 때
+    text: 불-편(과제 중) → 편-안(제출 완료)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2011
+risk:
+  level: high
+  note: TV 광고 원본 영상과 배우 초상권이 있어 상업 용도로 쓰면 문제가 될 수 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 김하균
+  works:
+  - 개비스콘 TV 광고
+  situations:
+  - 해결
+  - 속 시원함
+  - 비교
+  - 후련함
+  - 전후 대비
+  see:
+  - 가슴 잡는 중년 남자
+  - 노란 불꽃
+  - 파란 빛
+  - 환한 미소
+  topic:
+  - 광고
+  - 표정 짤
+  from:
+  - 개비스콘 광고
+  find:
+  - 개운한 표정 아저씨 짤
+  - 가슴에 불나는 남자 광고
+  - 불편 편안 비교 짤
+  - 김하균 속쓰림 광고
+  - 속 시원해지는 짤

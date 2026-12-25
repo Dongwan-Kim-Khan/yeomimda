@@ -1,0 +1,107 @@
+id: cheonma-gunrimbo
+name:
+  ko: 천마군림보
+  en: Heavenly Demon's Overlord Step
+aliases:
+- 천마 걸음
+- 천마 보법
+kind: line
+origin:
+  region: kr
+  source: 무협 소설 〈황제의 검〉에 처음 나온 천마의 걸음걸이 설정
+  year: null
+  who: 천마(무협 캐릭터)
+  line: 천마군림보
+  look: (말 밈) 주변이 눌릴 만큼 거만하고 당당하게 걷는 모습에 붙이는 기술 이름
+  verified: web
+  src: https://namu.wiki/w/%EC%B2%9C%EB%A7%88%EA%B5%B0%EB%A6%BC%EB%B3%B4
+  src2: https://www.dogdrip.net/362075581
+fetch:
+  query:
+  - 천마군림보 짤
+  urls: []
+  local: null
+meaning: 땅이 울릴 듯 거만하고 당당한 걸음
+explain: 무협물에서 마교의 우두머리 천마가 세상을 다스리듯 걷는 기술. 걷기만 해도 주변이 눌리고 땅이 울린다고 묘사되며, '○○군림보'처럼 센 기세를 나타내는 말로도 빌려 쓴다. 누가 기세등등하게
+  걸어 들어올 때 쓴다.
+meaning_en: A martial-arts technique name for a domineering, ground-shaking walk.
+emotion:
+- 당당
+- 허세
+- 웃김
+use_when:
+- 시험 만점 받은 친구가 강의실에 들어올 때
+- 월급날 친구가 오늘은 내가 쏜다며 가게에 들어설 때
+- 고양이가 책상 위 물건을 밀며 느긋하게 걸어올 때
+- 지각했는데 사장님처럼 천천히 걸어 들어오는 동료를 볼 때
+- 게임에서 최강 장비를 맞추고 적진으로 걸어갈 때
+use_when_en:
+- When a friend with a perfect score walks into class
+- When a friend strides into a restaurant on payday offering to treat
+- When a cat strolls across the desk knocking things off
+- When a late coworker saunters in like the boss
+- When you walk into enemy lines with endgame gear
+avoid:
+- 걸음이 불편한 사람의 걸음을 놀릴 때
+- 무거운 회의나 추모 자리 영상
+avoid_en:
+- Mocking someone with a walking disability
+- Serious meetings or memorials
+swap:
+  keep:
+  - 기술 이름을 외치는 무협 말투
+  change:
+  - '''○○군림보''로 앞말 바꾸기'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 걷는 장면을 느리게 돌리고 발이 닿을 때마다 쿵 소리와 화면 흔들림을 준다.
+  example:
+    situation: 과 수석이 발표하러 앞으로 걸어 나올 때
+    text: 천마군림보!
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 말만 쓰면 괜찮고, 웹툰 컷을 가져다 쓰면 저작권은 작가에게 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 황제의 검
+  situations:
+  - 당당한 등장
+  - 허세
+  - 걸어 들어오기
+  - 기세
+  see:
+  - 걷는 모습
+  - 무협
+  - 위압감
+  topic:
+  - 인터넷 문화
+  - 말투·대사
+  - 애니·만화
+  from:
+  - 무협
+  find:
+  - 천마가 걷는 기술
+  - 땅 울리는 걸음
+  - 거만하게 걸어오는 드립
+  - 무협 걸음걸이 이름
+variants:
+- text: 천마굴림보
+  note: '''천마군림보''를 비틀어 굴러가는 걸음으로 바꾼 말'
+  src: https://namu.wiki/w/%EC%B2%9C%EB%A7%88%EA%B5%B0%EB%A6%BC%EB%B3%B4
+  text_en: Heavenly Demon Rolling Step
+  note_en: A twist that swaps 'reigning' for 'rolling'

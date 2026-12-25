@@ -1,0 +1,117 @@
+id: service-jongnyoda
+name:
+  ko: 서비스 종료다
+  en: Service is shutting down (EoS)
+aliases:
+- 에? 혼또?
+- ㅇㅇㅇ은 서비스 종료다
+kind: line
+origin:
+  region: kr
+  source: 디얍 〈라스트 오리진〉 만화
+  year: null
+  who: 디얍 (만화가)
+  line: ㅇㅇㅇ은 서비스 종료다... / 에 혼또?
+  look: 서버 데이터를 지워 놓고 서비스 종료라고 둘러대자 상대가 '에? 혼또?'라고 되묻는 만화 컷
+  verified: web
+  src: https://namu.wiki/w/%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%A2%85%EB%A3%8C
+  src2: https://bbs.ruliweb.com/community/board/300143/read/76669989
+fetch:
+  query:
+  - 서비스 종료다 디얍
+  - 에 혼또 라스트오리진
+  urls: []
+  local: null
+meaning: 어떤 대상이 망하거나 끝장났다고 과장해 선언하는 말
+explain: 디얍의 〈라스트 오리진〉 만화에서 나온 말이다. 후배에게 일을 가르치다 서버 데이터 삭제 버튼을 눌러 버리고, 정말 서비스를 끝내는 것처럼 둘러댄다. '에? 혼또?'라는 되물음과 짝으로,
+  게임이나 일이 망했다고 농담할 때 쓴다.
+meaning_en: A mock-dramatic declaration that a game, project, or routine is 'shutting down,' usually paired with
+  'Eh, really?'
+emotion:
+- 당황
+- 자조
+- 과장
+use_when:
+- 수강신청 서버가 터져서 원하는 수업을 다 놓쳤을 때
+- 카페 알바 중 원두 그라인더가 고장 나서 주문이 멈췄을 때
+- 게임 업데이트 직후 버그가 터져 임시 점검 공지가 떴을 때
+- 회사 메신저나 사내 시스템이 갑자기 먹통이 됐을 때
+- 냉장고에 아껴 둔 디저트를 가족이 이미 다 먹었을 때
+use_when_en:
+- When the course registration server crashes and you miss every class
+- When the coffee grinder breaks mid-shift at a cafe job
+- When a game patch hits emergency maintenance due to bugs
+- When the office messenger suddenly stops working
+- When someone at home eats the dessert you saved in the fridge
+avoid:
+- 실제 폐업이나 해고로 생계가 달린 소식을 다루는 글
+- 남의 채널이나 가게가 망하길 바라며 다는 악성 댓글
+avoid_en:
+- Real business closures or layoffs affecting people's livelihoods
+- Mean-spirited comments wishing failure on someone's shop or channel
+swap:
+  keep:
+  - ○○은 서비스 종료다 형식
+  - 에? 혼또? 맞장구
+  change:
+  - 앞에 붙는 대상 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 말풍선 자막으로 띄운 뒤 다음 컷에 '에? 혼또?'를 짧게 붙이면 리듬이 산다.
+  example:
+    situation: 팀플 발표 10분 전에 PPT 파일이 깨졌을 때
+    text: 오늘 발표는... 서비스 종료다...
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 만화 짤을 그대로 쓰면 작가와 게임사 저작권이 걸릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 디얍
+  works:
+  - 라스트 오리진
+  situations:
+  - 서버 터짐
+  - 실수
+  - 위기
+  - 종료 선언
+  see:
+  - 만화 컷
+  - 당황한 얼굴
+  - 말풍선
+  topic:
+  - 게임
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 라스트 오리진
+  - 디얍
+  find:
+  - 에 혼또 만화
+  - 섭종 선언 짤
+  - 디얍 만화 대사
+  - 게임 망했다 밈
+variants:
+- text: 밀리시타는..서비스 종료다.. 에..?? 혼또..?
+  note: 웃긴대학 게시판에서 다른 게임에 바꿔 쓴 사례
+  src: https://web.humoruniv.com/board/humor/read.html?table=thema2&number=1358333
+  text_en: Million Live is... shutting down... Eh...?? Really..?
+  note_en: Swapped to another mobile game on Humoruniv
+- text: 유희왕)레이즈 문은... 서비스 종료다... 에...? 혼또!?
+  note: 루리웹 유머 게시판 패러디 게시물
+  src: https://bbs.ruliweb.com/community/board/300143/read/76669989
+  text_en: Raise Moon is... shutting down... Eh...? Really!?
+  note_en: Parody post on Ruliweb humor board

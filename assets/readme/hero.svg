@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">여밈다 — 여기 밈 다 있어요 (Korean Meme Cards)</title>
+  <desc id="desc">한국어 밈 카드와 Claude Code 스킬·MCP 서버. 대본 한 줄을 넣으면 선택지 A·B·C를 고르고, 원본 구간과 넣는 법까지 알려 준다. 오른쪽은 밈 이름과 뜻만 적힌 글자 카드 벽이다. 밈 그림은 들어 있지 않다.</desc>
+  <defs>
+    <pattern id="kk" width="72" height="72" patternUnits="userSpaceOnUse">
+      <g fill="#FFE2D6">
+        <rect x="10" y="10" width="15" height="4" rx="1"/>
+        <rect x="21" y="10" width="4" height="16" rx="1"/>
+        <rect x="10" y="17" width="13" height="3.6" rx="1"/>
+        <rect x="46" y="46" width="15" height="4" rx="1"/>
+        <rect x="57" y="46" width="4" height="16" rx="1"/>
+        <rect x="46" y="53" width="13" height="3.6" rx="1"/>
+      </g>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="420" rx="28"/></clipPath>
+  </defs>
+
+  <!-- 바탕: 브랜드 코럴을 옅게 + ㅋㅋ 무늬 -->
+  <rect width="1200" height="420" rx="28" fill="#FFF1EA"/>
+  <rect width="1200" height="420" rx="28" fill="url(#kk)"/>
+
+  <!-- 제목 묶음 -->
+  <g id="title-block" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
+    <!-- 로고: 코럴 칸 + 짤 자막 '밈' (site/brand/mark.svg 와 같은 모양, 12/21) -->
+    <g transform="translate(60 44) scale(0.5)"><rect width="120" height="120" rx="28" fill="#FF5A36"/><g transform="translate(29.6,88.1)"><path d="M56.388 -56.239999999999995H42.476V-25.604H56.388ZM4.4399999999999995 -55.647999999999996V-26.343999999999998H37.443999999999996V-55.647999999999996ZM18.352 -36.778V-45.214H23.532V-36.778ZM56.388 -22.2H5.92V0.0H56.388ZM42.476 -12.506V-9.693999999999999H19.832V-12.506Z" fill="#111111" stroke="#111111" stroke-width="11" stroke-linejoin="round" /><path d="M56.388 -56.239999999999995H42.476V-25.604H56.388ZM4.4399999999999995 -55.647999999999996V-26.343999999999998H37.443999999999996V-55.647999999999996ZM18.352 -36.778V-45.214H23.532V-36.778ZM56.388 -22.2H5.92V0.0H56.388ZM42.476 -12.506V-9.693999999999999H19.832V-12.506Z" fill="#FFFFFF"/></g></g>
+    <rect x="136" y="52" width="330" height="44" rx="22" fill="#1A1A1A"/>
+    <text x="158" y="81" font-size="21" font-weight="700" fill="#FFFFFF">Claude Code 스킬 · MCP 서버</text>
+
+    <!-- 워드마크 '여밈다': 짤 자막 글씨(블랙한산스, 흰 글씨 + 검은 테두리 + 코럴 그림자, 12/21 로고 A) -->
+    <svg x="56" y="116" width="314.1" height="118" viewBox="0 0 274.7 103.2"><g transform="translate(11.0,93.2)"><path d="M76.0 -76.2V0.0H57.2V-16.0H50.2Q46.7 -1.0 28.5 -1.0Q17.400000000000002 -1.0 11.700000000000001 -6.7Q6.0 -12.4 6.0 -23.5V-53.5Q6.0 -64.60000000000001 11.700000000000001 -70.30000000000001Q17.400000000000002 -76.0 28.5 -76.0Q46.6 -76.0 50.2 -61.2H57.2V-76.2ZM32.0 -57.5Q32.0 -61.0 28.5 -61.0Q25.0 -61.0 25.0 -57.5V-19.5Q25.0 -16.0 28.5 -16.0Q32.0 -16.0 32.0 -19.5ZM57.2 -31.1V-46.1H51.0V-31.1ZM161.2 -76.0H142.4V-34.6H161.2ZM91.0 -75.2V-35.6H135.6V-75.2ZM109.8 -49.7V-61.1H116.8V-49.7ZM161.2 -30.0H93.0V0.0H161.2ZM142.4 -16.900000000000002V-13.100000000000001H111.8V-16.900000000000002ZM246.2 -76.0H227.39999999999998V0.0H246.2V-32.1H253.7V-47.1H246.2ZM176.2 -75.0V-3.0H220.7V-18.0H195.0V-60.0H218.7V-75.0Z" fill="#FF5A36" stroke="#FF5A36" stroke-width="16" stroke-linejoin="round"/></g><g transform="translate(4.0,86.2)"><path d="M76.0 -76.2V0.0H57.2V-16.0H50.2Q46.7 -1.0 28.5 -1.0Q17.400000000000002 -1.0 11.700000000000001 -6.7Q6.0 -12.4 6.0 -23.5V-53.5Q6.0 -64.60000000000001 11.700000000000001 -70.30000000000001Q17.400000000000002 -76.0 28.5 -76.0Q46.6 -76.0 50.2 -61.2H57.2V-76.2ZM32.0 -57.5Q32.0 -61.0 28.5 -61.0Q25.0 -61.0 25.0 -57.5V-19.5Q25.0 -16.0 28.5 -16.0Q32.0 -16.0 32.0 -19.5ZM57.2 -31.1V-46.1H51.0V-31.1ZM161.2 -76.0H142.4V-34.6H161.2ZM91.0 -75.2V-35.6H135.6V-75.2ZM109.8 -49.7V-61.1H116.8V-49.7ZM161.2 -30.0H93.0V0.0H161.2ZM142.4 -16.900000000000002V-13.100000000000001H111.8V-16.900000000000002ZM246.2 -76.0H227.39999999999998V0.0H246.2V-32.1H253.7V-47.1H246.2ZM176.2 -75.0V-3.0H220.7V-18.0H195.0V-60.0H218.7V-75.0Z" fill="#111111" stroke="#111111" stroke-width="16" stroke-linejoin="round" /><path d="M76.0 -76.2V0.0H57.2V-16.0H50.2Q46.7 -1.0 28.5 -1.0Q17.400000000000002 -1.0 11.700000000000001 -6.7Q6.0 -12.4 6.0 -23.5V-53.5Q6.0 -64.60000000000001 11.700000000000001 -70.30000000000001Q17.400000000000002 -76.0 28.5 -76.0Q46.6 -76.0 50.2 -61.2H57.2V-76.2ZM32.0 -57.5Q32.0 -61.0 28.5 -61.0Q25.0 -61.0 25.0 -57.5V-19.5Q25.0 -16.0 28.5 -16.0Q32.0 -16.0 32.0 -19.5ZM57.2 -31.1V-46.1H51.0V-31.1ZM161.2 -76.0H142.4V-34.6H161.2ZM91.0 -75.2V-35.6H135.6V-75.2ZM109.8 -49.7V-61.1H116.8V-49.7ZM161.2 -30.0H93.0V0.0H161.2ZM142.4 -16.900000000000002V-13.100000000000001H111.8V-16.900000000000002ZM246.2 -76.0H227.39999999999998V0.0H246.2V-32.1H253.7V-47.1H246.2ZM176.2 -75.0V-3.0H220.7V-18.0H195.0V-60.0H218.7V-75.0Z" fill="#FFFFFF"/></g></svg>
+
+    <text x="60" y="306" font-size="28" font-weight="800" fill="#1A1A1A">여기 밈 다 있어요<tspan fill="#8A7F78" font-weight="700"> · Korean Meme Cards</tspan></text>
+
+    <!-- 쓰는 순서 칩 -->
+    <g font-size="20" font-weight="800">
+      <rect x="60" y="334" width="124" height="40" rx="12" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.5"/>
+      <text x="122" y="361" text-anchor="middle" fill="#1A1A1A">대본 한 줄</text>
+      <path d="M191 354 h16" stroke="#FF5A36" stroke-width="3" stroke-linecap="round"/>
+      <rect x="214" y="334" width="120" height="40" rx="12" fill="#1A1A1A"/>
+      <text x="274" y="361" text-anchor="middle" fill="#FFFFFF">A · B · C</text>
+      <path d="M341 354 h16" stroke="#FF5A36" stroke-width="3" stroke-linecap="round"/>
+      <rect x="364" y="334" width="118" height="40" rx="12" fill="#1A1A1A"/>
+      <text x="423" y="361" text-anchor="middle" fill="#FFFFFF">원본 구간</text>
+      <path d="M489 354 h16" stroke="#FF5A36" stroke-width="3" stroke-linecap="round"/>
+      <rect x="512" y="334" width="100" height="40" rx="12" fill="#FF5A36"/>
+      <text x="562" y="361" text-anchor="middle" fill="#FFFFFF">넣는 법</text>
+    </g>
+  </g>
+
+  <!-- 오른쪽: 글자 카드 벽 (밈 이름 + 뜻만, 그림 없음) -->
+  <g id="card-wall" clip-path="url(#frame)">
+    <g transform="rotate(-2 920 210)" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
+      <!-- A1 -->
+      <g transform="translate(664 34)">
+        <rect width="238" height="148" rx="18" fill="#FFF3D6" stroke="#1A1A1A" stroke-width="2.5"/>
+        <rect x="16" y="16" width="100" height="28" rx="14" fill="#FFFFFF"/>
+        <text x="66" y="36" text-anchor="middle" font-size="18" font-weight="700" fill="#5C5C5C">짤 · 해외</text>
+        <text x="18" y="80" font-size="26" font-weight="800" fill="#141414">this is fine 개</text>
+        <text x="18" y="108" font-size="18" font-weight="600" fill="#5C5C5C">다 망하는 중인데</text>
+        <text x="18" y="132" font-size="18" font-weight="600" fill="#5C5C5C">괜찮은 척</text>
+      </g>
+      <!-- A2 -->
+      <g transform="translate(664 196)">
+        <rect width="238" height="148" rx="18" fill="#FCE6F2" stroke="#1A1A1A" stroke-width="2.5"/>
+        <rect x="16" y="16" width="112" height="28" rx="14" fill="#FFFFFF"/>
+        <text x="72" y="36" text-anchor="middle" font-size="18" font-weight="700" fill="#5C5C5C">소리 · 한국</text>
+        <text x="18" y="80" font-size="26" font-weight="800" fill="#141414">슬픈 바이올린</text>
+        <text x="18" y="108" font-size="18" font-weight="600" fill="#5C5C5C">바이올린 한 줄로</text>
+        <text x="18" y="132" font-size="18" font-weight="600" fill="#5C5C5C">‘슬프다’ 과장</text>
+      </g>
+      <!-- A3: 아래로 이어짐 -->
+      <g transform="translate(664 358)">
+        <rect width="238" height="120" rx="18" fill="#FF5A36" stroke="#1A1A1A" stroke-width="2.5"/>
+        <text x="119" y="37" text-anchor="middle" font-size="22" font-weight="800" fill="#FFFFFF">+ 2,000장 더</text>
+      </g>
+      <!-- B1 -->
+      <g transform="translate(916 34)">
+        <rect width="234" height="182" rx="18" fill="#E4F0FF" stroke="#1A1A1A" stroke-width="2.5"/>
+        <rect x="16" y="16" width="112" height="28" rx="14" fill="#FFFFFF"/>
+        <text x="72" y="36" text-anchor="middle" font-size="18" font-weight="700" fill="#5C5C5C">장면 · 한국</text>
+        <text x="18" y="80" font-size="26" font-weight="800" fill="#141414">지금 지쳤나요?</text>
+        <text x="18" y="112" font-size="26" font-weight="800" fill="#141414">아니요</text>
+        <text x="18" y="142" font-size="18" font-weight="600" fill="#5C5C5C">누가 봐도 지쳤는데</text>
+        <text x="18" y="166" font-size="18" font-weight="600" fill="#5C5C5C">아니라고 버팀</text>
+      </g>
+      <!-- B2 -->
+      <g transform="translate(916 230)">
+        <rect width="234" height="148" rx="18" fill="#E3F4EA" stroke="#1A1A1A" stroke-width="2.5"/>
+        <rect x="16" y="16" width="112" height="28" rx="14" fill="#FFFFFF"/>
+        <text x="72" y="36" text-anchor="middle" font-size="18" font-weight="700" fill="#5C5C5C">문구 · 한국</text>
+        <text x="18" y="80" font-size="26" font-weight="800" fill="#141414">나락도 락이다</text>
+        <text x="18" y="108" font-size="18" font-weight="600" fill="#5C5C5C">망한 상황도 즐기겠다는</text>
+        <text x="18" y="132" font-size="18" font-weight="600" fill="#5C5C5C">초긍정·해탈 태도</text>
+      </g>
+      <!-- B3: 아래로 이어짐 -->
+      <g transform="translate(916 392)">
+        <rect width="234" height="120" rx="18" fill="#EFE7FF" stroke="#1A1A1A" stroke-width="2.5"/>
+      </g>
+    </g>
+  </g>
+</svg>

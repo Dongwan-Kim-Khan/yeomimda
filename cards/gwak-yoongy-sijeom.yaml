@@ -1,0 +1,117 @@
+id: gwak-yoongy-sijeom
+name:
+  ko: 곽윤기 뒷선수 시점
+  en: View behind Kwak Yoon-gy
+aliases:
+- 곽윤기 뒤 시점
+- 핑크 머리 곽윤기 뒷선수 시점
+- 곽윤기 견제 자세
+kind: image
+origin:
+  region: kr
+  source: 2022 베이징 동계올림픽 쇼트트랙 남자 5000m 계주
+  year: 2022
+  who: 곽윤기(쇼트트랙 국가대표)
+  line: 곽윤기 뒷선수 시점
+  look: 허리를 숙인 쇼트트랙 선수가 두 다리 사이로 뒤를 노려보는 모습을 뒷사람 눈높이로 그린 그림과 실제 경기 장면
+  verified: checked
+  src: https://namu.wiki/w/%EA%B3%BD%EC%9C%A4%EA%B8%B0
+  src2: https://ent.sbs.co.kr/news/article.do?article_id=E10010246213
+fetch:
+  query:
+  - 곽윤기 뒷선수 시점
+  - 핑크 머리 곽윤기 뒷선수 시점
+  urls:
+  - url: https://www.youtube.com/watch?v=P_4QmZDFjyg
+    start: '1:19.5'
+    end: '1:25.5'
+    note: MBCNEWS (뉴스데스크) — 2022 베이징 올림픽 남자 계주에서 곽윤기가 다리 사이로 뒤를 보는 장면과 밈 그림
+  local: null
+meaning: 상대 눈치를 보거나 뒤를 확인하는 우스꽝스럽고 강렬한 시선
+explain: 2022 베이징 동계올림픽 쇼트트랙 계주에서 곽윤기가 고개를 돌리지 않고 다리 사이로 뒷선수를 확인하는 자세가 중계에 잡히며 화제가 됐다. 한 트위터 이용자가 이를 그림으로 그려 올리면서
+  4만 회 넘게 퍼졌고, 곽윤기가 직접 재연 영상까지 찍어 더 유명해졌다. 엉뚱한 자세로 누군가를 감시하거나 눈치를 볼 때 쓴다.
+meaning_en: A viral fan drawing of short-track skater Kwak Yoon-gy's habit of checking behind him through his legs
+  during the 2022 Beijing Olympics relay, used for awkward, intense side-eye or staring.
+emotion:
+- 웃김
+- 황당
+- 눈치
+- 당황
+use_when:
+- 수업 중 몰래 간식 먹는데 앞줄 친구가 돌아보며 쳐다볼 때
+- 게임에서 뒤에 따라오는 상대를 계속 의식할 때
+- 카페에서 노트북으로 딴짓하다가 알바생과 눈이 마주쳤을 때
+- 반려동물이 다리 사이로 밥 달라며 뚫어지게 볼 때
+use_when_en:
+- When a classmate turns around and stares while you sneak a snack in class
+- When you keep glancing back nervously at a chasing rival in a game
+- When you lock eyes with a cafe worker while slacking off on your laptop
+- When a pet stares intensely between your legs waiting for food
+avoid:
+- 신체 부위를 강조하거나 성적 농담으로 왜곡하는 편집
+- 방송 화면을 광고에 허락 없이 사용하는 일
+avoid_en:
+- Edits that distort the pose into sexual jokes
+- Using Olympic broadcast footage in ads without permission
+swap:
+  keep:
+  - 다리 사이로 거꾸로 보는 구도
+  - 진지한 시선 대비
+  change:
+  - 쳐다보는 인물·동물
+  - 눈치 보는 상황
+edit:
+  layout: hero
+  sec: 6.0
+  audio: none
+  note: 실제 경기 장면을 2초 보여 준 뒤 정지 화면에 그림 구도를 겹치면 바로 이해된다.
+  example:
+    situation: 헬스장에서 마지막 한 개 들고 있는 나에게 트레이너가 다가올 때
+    text: 트레이너 시점 (곽윤기 자세)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2022
+risk:
+  level: high
+  note: 올림픽 중계 영상과 원작자 그림 모두 저작권이 있으니 직접 그린 패러디로 쓰는 게 안전해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 곽윤기
+  works:
+  - 2022 베이징 동계올림픽
+  situations:
+  - 눈치
+  - 감시
+  - 웃긴 자세
+  - 아이컨택
+  - 스포츠 경기
+  see:
+  - 빙판
+  - 핑크색 머리
+  - 다리 사이 시선
+  - 스케이트 선수
+  topic:
+  - 스포츠
+  from:
+  - 2022 베이징 동계올림픽
+  find:
+  - 쇼트트랙 다리 사이로 보는 짤
+  - 가랑이 사이 뒷선수 확인
+  - 베이징올림픽 핑크머리 짤
+  - 곽윤기 거꾸로 눈맞춤
+  - 꽉잡아윤기 뒷시점
+variants:
+- text: 핑크 머리 곽윤기 뒷선수 시점
+  note: 곽윤기 본인 유튜브 채널 쇼츠 제목으로 재연 영상에 사용
+  src: https://www.fnnews.com/news/202202131024311817
+  text_en: View behind pink-haired Kwak Yoon-gy
+  note_en: Title Kwak Yoon-gy used on his own YouTube Shorts reenactment

@@ -1,0 +1,123 @@
+id: hello-there
+name:
+  ko: Hello there
+  en: Hello there
+aliases:
+- 헬로 데어
+- 오비완 Hello there
+- General Kenobi
+- 케노비 장군
+kind: scene
+origin:
+  region: global
+  source: '스타워즈 에피소드 3: 시스의 복수 (영화, 2005)'
+  year: 2005
+  who: 오비완 케노비(이완 맥그리거 분)
+  line: Hello there.
+  look: 위에서 뛰어내린 오비완이 적장 그리버스 뒤에 서서 천연덕스럽게 인사하는 장면
+  verified: checked
+  src: https://knowyourmeme.com/memes/hello-there
+  src2: https://meme.com/memes/hello-there
+fetch:
+  query:
+  - Obi-Wan Hello there
+  - Hello there General Kenobi
+  - 스타워즈 Hello there
+  urls:
+  - url: https://www.youtube.com/watch?v=rEq1Z0bjdwc
+    start: '0:08.0'
+    end: '0:14.0'
+    note: 오비완이 뛰어내려 'Hello there'라고 인사하고 그리버스가 'General Kenobi'라고 답하는 장면
+  local: null
+meaning: 상대 앞에 불쑥 나타나 던지는 능청스러운 인사 밈
+explain: '2005년 영화 〈스타워즈 에피소드 3: 시스의 복수〉에서 오비완 케노비가 그리버스 장군 앞에 뛰어내리며 건넨 인사다. 2017년 무렵 레딧 /r/PrequelMemes에서 크게 유행해,
+  ''Hello there''에 ''General Kenobi!''로 받아치는 놀이가 됐다. 뜬금없이 등장해 인사하거나 팬인지 떠볼 때 쓴다.'
+meaning_en: 'Obi-Wan Kenobi''s casual drop-in greeting to General Grievous in Star Wars: Episode III (2005), traditionally
+  answered with ''General Kenobi!'' in online fandom.'
+emotion:
+- 능청
+- 당당
+- 반가움
+- 웃김
+use_when:
+- 단톡방에서 며칠 조용하다가 갑자기 나타나 말을 걸 때
+- 게임에서 적 뒤를 잡거나 위에서 기습할 때
+- 친구 모임에 몰래 깜짝 등장했을 때
+- 상대가 스타워즈 팬인지 인사말 하나로 떠보고 싶을 때
+use_when_en:
+- When popping into a group chat after days of silence
+- When ambushing an enemy from above or behind in a game
+- When making a surprise entrance at a hangout
+- When testing whether someone is a Star Wars fan with one greeting
+avoid:
+- 격식을 차려야 하는 교수님·거래처 첫 인사
+- 영화 장면을 상업 광고나 공모전 영상에 그대로 넣기
+avoid_en:
+- Formal first greetings to professors or business clients
+- Using the movie clip directly in commercial ads or contests
+swap:
+  keep:
+  - 천연덕스러운 'Hello there' 억양
+  - '''General Kenobi!''로 이어지는 주고받기'
+  change:
+  - 갑자기 등장하는 인물·장소
+  - 맞받아치는 호칭
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 뛰어내린 뒤 오비완 얼굴이 올라오는 0:08.0부터 그리버스 대사가 끝나는 0:14.0까지 6초, 원래 소리 그대로.
+  example:
+    situation: 팀플 발표 직전에 겨우 뛰어 들어온 조원이 인사할 때
+    text: Hello there
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 〈스타워즈〉 영화 장면이라 영상과 소리 저작권은 디즈니·루카스필름에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이완 맥그리거
+  - 오비완 케노비
+  - 그리버스 장군
+  works:
+  - '스타워즈 에피소드 3: 시스의 복수'
+  situations:
+  - 등장
+  - 기습
+  - 인사
+  - 덕후 확인
+  see:
+  - 갈색·베이지 로브
+  - 수염 난 남자
+  - 로봇 장군
+  topic:
+  - 영화
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 스타워즈
+  - 레딧
+  find:
+  - 위에서 뛰어내려 인사
+  - 스타워즈 오비완 인사
+  - 케노비 장군 맞받아치기
+  - 능청스러운 등장 짤
+  - 드로이드 앞 인사
+variants:
+- text: General Kenobi!
+  note: 그리버스 장군의 바로 다음 대사로, 'Hello there'에 꼭 붙여 다는 답글 놀이
+  src: https://meme.com/memes/hello-there
+  text_en: General Kenobi!
+  note_en: General Grievous's reply, used as the mandatory call-and-response

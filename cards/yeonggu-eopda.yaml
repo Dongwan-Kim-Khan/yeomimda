@@ -1,0 +1,115 @@
+id: yeonggu-eopda
+name:
+  ko: 영구 없다
+  en: Yeong-gu isn't here! (Yeong-gu eopda)
+aliases:
+- 영구 없~다!
+- 영구없다
+- 심형래 영구 없다
+- 유머 1번지 영구
+kind: scene
+origin:
+  region: kr
+  source: 유머 1번지 (KBS) 코너 '영구야 영구야'
+  year: 1988
+  who: 영구(심형래 분)
+  line: 영구 없~다!
+  look: 한쪽 바지를 걷어 올린 개량 한복과 쥐 파먹은 듯한 가발 차림으로 문틈에 고개를 내밀어 능청맞게 시치미를 떼는 모습
+  verified: web
+  src: https://namu.wiki/w/%EC%98%81%EA%B5%AC(%EC%8B%AC%ED%98%95%EB%9E%98)
+  src2: https://www.newsis.com/view/NISX20261020_0003833057
+fetch:
+  query:
+  - 유머 1번지 영구야 영구야 심형래 영구 없다
+  - 심형래 영구 없다
+  urls: []
+  local: null
+meaning: 뻔히 눈앞에 있으면서 없는 척 시치미를 떼는 고전 바보 개그
+explain: 1988~1990년 KBS 〈유머 1번지〉 코너 〈영구야 영구야〉에서 심형래가 맡은 바보 캐릭터 영구의 대표 유행어다. 드라마 〈여로〉의 영구를 패러디한 캐릭터로 전국적인 신드롬을 일으키며
+  영화 시리즈로도 이어졌다. 찾기 싫거나 몰래 빠지고 싶을 때 눈앞에 있으면서 능청스럽게 없는 척할 때 쓴다.
+meaning_en: A classic Korean slapstick catchphrase ('Yeong-gu isn't here!') shouted while standing in plain sight,
+  used to playfully pretend you aren't around.
+emotion:
+- 능청
+- 시치미
+- 바보 개그
+- 웃김
+use_when:
+- 단톡방에서 심부름이나 발표자를 찾을 때 조용히 눈치 보며 빠질 때
+- 집안일 할 시간만 되면 방에서 쏙 사라져 모른 척할 때
+- 월요일 아침 출근·등교 직전에 현실 도피하고 싶을 때
+- 내 이름 불렀는데 대답하기 귀찮아서 없는 사람인 척할 때
+use_when_en:
+- When the group chat asks for volunteers and you pretend not to see it
+- When you mysteriously vanish right when chores begin
+- When you want to disappear right before Monday morning
+- When someone calls your name for a favor and you act invisible
+avoid:
+- 장애가 있는 사람이나 특정인을 놀리려고 바보 말투를 쓰는 상황
+- 상업 광고나 공모전에 방송 화면을 허락 없이 쓰기
+avoid_en:
+- Imitating the voice to mock people with disabilities or a specific person
+- Using the broadcast footage in ads or contests without permission
+swap:
+  keep:
+  - '''없~다!'' 하고 길게 꺾어 외치는 톤'
+  - 시치미를 떼며 웃는 표정
+  change:
+  - '''영구'' 자리(본인 이름·직책·돈 등)'
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 공식 영상 대신 화면을 살짝 가리거나 문틈에서 고개를 빼꼼 내미는 연출에 '○○ 없~다!' 자막과 함께 2초만 넣어도 잘 산다.
+  example:
+    situation: 총대 멜 사람 구하는 단톡방에 내 이름이 올라왔을 때
+    text: 영구 없~다!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '1988'
+risk:
+  level: high
+  note: KBS 예능 방송 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 심형래
+  works:
+  - 유머 1번지
+  - 영구야 영구야
+  situations:
+  - 시치미
+  - 회피
+  - 모른 척
+  - 부재
+  see:
+  - 한복
+  - 가발
+  - 문틈
+  - 옛날 방송
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - 유머 1번지
+  find:
+  - 심형래 바보 캐릭터
+  - 영구 없다 원조
+  - 옛날 코미디 유행어
+  - 유머1번지 영구
+  - 없는 척 시치미
+variants:
+- text: 『영구- 없다』 이제 정말 영구는 없다.
+  note: 한국일보 1999년 심형래 감독 전환 기사 서두
+  src: https://www.hankookilbo.com/news/article/199912270047152121
+  text_en: '''Yeong-gu isn''t here'' — now Yeong-gu is really gone.'
+  note_en: Opening line of a 1999 Hankook Ilbo feature on Shim Hyung-rae's move to directing

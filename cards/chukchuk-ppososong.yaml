@@ -1,0 +1,112 @@
+id: chukchuk-ppososong
+name:
+  ko: 축축 뽀송
+  en: Damp vs. Fluffy (Subculture Character Vibe)
+aliases:
+- 축축 고양이
+- 뽀송 고양이
+- 습도가 높다
+kind: line
+origin:
+  region: kr
+  source: 서브컬처 커뮤니티(〈블루 아카이브〉 팬덤 등)
+  year: null
+  who: 서브컬처 팬덤
+  line: null
+  look: 질척한 집착 캐릭터와 산뜻한 캐릭터를 나란히 비교하는 반응·짤
+  verified: web
+  src: https://namu.wiki/w/%ED%82%A4%EB%A5%98%20%ED%82%A4%EC%BF%84
+  src2: https://m.ruliweb.com/community/board/300143/read/77292953
+fetch:
+  query:
+  - 축축 뽀송 밈
+  - 축축 고양이 뽀송 고양이
+  - 습도가 높다 블루아카
+  urls: []
+  local: null
+meaning: 은근한 집착(축축)과 깔끔한 호감(뽀송)의 대비
+explain: 일본에서 은근하고 무겁게 매달리는 캐릭터를 '습도'로 묶던 말에서 나왔다. 국내 〈블루 아카이브〉 팬덤에선 '축축 고양이'와 반대 성향의 '뽀송 고양이'라는 말이 생겼다. 키류 키쿄처럼
+  질척한 캐릭터와 세리카·마리처럼 산뜻한 캐릭터를 견줄 때 쓴다.
+meaning_en: Subculture slang contrasting clingy, heavy affection ('damp/humid') against clean, lighthearted affection
+  ('fluffy/dry').
+emotion:
+- 대비
+- 웃김
+- 덕질
+use_when:
+- 좋아하는 게임·애니 캐릭터의 집착 대사를 보고 반응할 때
+- 연애 상담에서 집착이 강한 타입과 담백한 타입을 비교할 때
+- 강아지·고양이 친구 중 찰싹 달라붙는 애와 쿨한 애를 묶을 때
+- 밤늦게 장문 톡을 보내는 친구와 단답으로 끝내는 친구를 놀릴 때
+use_when_en:
+- When reacting to a game or anime character's clingy dialogue
+- When comparing clingy vs. easygoing relationship styles
+- When contrasting a velcro pet with an aloof pet
+- When teasing a friend who sends intense late-night texts vs. a chill texter
+avoid:
+- 서브컬처 맥락을 모르는 공식 홍보 글이나 진지한 연애 고민
+- 실제 사람에게 '축축하다'며 기분 나쁘게 외모·체취를 놀리는 자리
+avoid_en:
+- General audiences unfamiliar with anime or gaming slang
+- Calling a real person 'damp' in a way that sounds like an insult about hygiene
+swap:
+  keep:
+  - 습도로 관계의 무게를 비유하는 말투
+  - 축축과 뽀송의 대비
+  change:
+  - 비교 대상 캐릭터나 친구
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 두 캐릭터나 친구 반응 캡처를 좌우로 나누고, 한쪽에 물방울·습도 99%, 반대쪽에 보송한 햇볕 표시를 얹으면 한눈에 들어온다.
+  example:
+    situation: 친구가 답장 5분 늦었다며 서운한 장문을 보낼 때
+    text: 으아악 습도 경보, 축축하네
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 게임 캐릭터 팬아트나 스크린샷을 함께 쓸 때는 원작 저작권과 2차 창작 규칙을 지켜야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 키류 키쿄
+  - 세리카
+  - 마리
+  works:
+  - 블루 아카이브
+  situations:
+  - 집착
+  - 캐릭터 성향
+  - 연애 타입
+  - 비교
+  see:
+  - 고양이 캐릭터
+  - 습도계 그림
+  topic:
+  - 게임
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 블루 아카이브
+  find:
+  - 습도 높다 캐릭터
+  - 축축한 여자 밈
+  - 뽀송한 캐릭터 반대말
+  - 축축이 뽀송이
+  - 장마 담당 캐릭터
+variants:
+- text: 으아악 습도경보 / 긴급 뽀송 투입!!!
+  note: 루리웹 블루아카 게시물 댓글에서 집착 성향 캐릭터를 보고 쓴 반응
+  src: https://m.ruliweb.com/community/board/300143/read/77292953
+  text_en: Humidity alert! Deploy emergency fluffiness!
+  note_en: A Ruliweb comment reacting to heavy, clingy character tropes

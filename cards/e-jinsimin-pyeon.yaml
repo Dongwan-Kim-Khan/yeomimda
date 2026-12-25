@@ -1,0 +1,136 @@
+id: e-jinsimin-pyeon
+name:
+  ko: ~에 진심인 편
+  en: The type who's serious about ~
+aliases:
+- 진심인 편
+- ~에 진심
+- 번역체 진심인 편
+kind: line
+origin:
+  region: kr
+  source: 일본어 번역체 유행어
+  year: 2020
+  who: null
+  line: ~에 진심인 편
+  look: null
+  verified: web
+  src: https://namu.wiki/w/~%EC%97%90%20%EC%A7%84%EC%8B%AC%EC%9D%B8%20%ED%8E%B8
+fetch:
+  query:
+  - 에 진심인 편 유행어
+  urls: []
+  local: null
+meaning: 특정 분야에 특별히 진심이라는 뜻의 번역체 문형
+explain: '''~에 진심인 편''이라는 일본어 번역체 유행 문형. 특정 분야에 유독 진심인 사람이나 나를 소개할 때 자막으로 붙인다.'
+meaning_en: '''I''m kind of serious about ~'' — a translated-sounding phrase for being really into something.'
+emotion:
+- 진지
+- 능청
+use_when:
+- 성격 소개·자기 소개 자막
+- '''XX에 진심인 편'' 자막 라벨'
+- 룸메이트가 라면 끓이는 데에만 유독 열정적일 때
+- 아빠가 등산 양말을 고르는 데 엄청나게 신경 쓸 때
+- 휴게소 우동을 지나치게 좋아하는 사람을 소개할 때
+use_when_en:
+- Personality or self-intro captions
+- '''Serious about XX'' caption label'
+- When your roommate is oddly dedicated to making instant noodles
+- When your dad is intensely particular about hiking socks
+- Introducing someone who's way too into rest-stop udon
+avoid:
+- 진짜 열정을 칭찬하는 장면에 쓰면 어색(번역체 능청이 웃음)
+- '''~에 진심인 편'' 틀을 안 따르고 ''~에 진심이다''로 바꾸기'
+- 자막 라벨이 너무 길어지게 쓰기
+avoid_en:
+- 'Sincere praise of real passion: awkward (the sly translated tone is the joke)'
+- Changing the '~에 진심인 편' pattern to '~에 진심이다'
+- Making the caption label too long
+swap:
+  keep:
+  - '''~에 진심인 편'' 문형'
+  change:
+  - 앞 낱말만 교체
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 소개 컷마다 같은 틀로 두세 번 연달아 박자에 맞춰 올린다.
+  example:
+    situation: 학식 메뉴를 다 외움
+    text: 학식에 진심인 편
+    situation_en: Memorized the whole cafeteria menu
+    text_en: Kind of serious about cafeteria food
+tts:
+  ok: true
+  read: ○○에 / **진심인** / 편~
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-20'
+labels:
+  people: []
+  works:
+  - 빵에 진심인 편(MBC 플러스 웹예능)
+  - 로코에 진심인 편(티몬 웹드라마)
+  - 꽃에 진심인 편(DJMAX RESPECT V 도전과제)
+  - 게임에 진심인 편(EBS 다큐프라임)
+  situations:
+  - 취향
+  - 덕질
+  - 성격 소개
+  - 취미
+  - 진지함
+  - 자기소개
+  - MBTI 말투
+  topic:
+  - 말투·대사
+  - 줄임말·신조어
+  - 인터넷 문화
+  from:
+  - 빵에 진심인 편
+  find:
+  - 진심이라는 말투
+  - 특정 분야 덕후
+  - 번역체 문장
+  - 나 이거 좋아하는 편
+  - 좋아하는 걸 소개할 때
+  - 빵에 진심
+  - 취향 소개 말투
+  - 영상 제목 말투
+variants:
+- text: 빵에 진심인 편
+  note: '나무위키 사용 예시: MBC 플러스 웹예능'
+  src: https://namu.wiki/w/~%EC%97%90%20%EC%A7%84%EC%8B%AC%EC%9D%B8%20%ED%8E%B8
+  best: true
+  text_en: 빵에 진심인 편 (kind of serious about bread)
+  note_en: 'Namuwiki example: MBC Plus web variety show'
+- text: 요리에 진심인 편
+  note: 나무위키 사용 예시 목록
+  src: https://namu.wiki/w/~%EC%97%90%20%EC%A7%84%EC%8B%AC%EC%9D%B8%20%ED%8E%B8
+  text_en: Kind of serious about cooking
+  note_en: Namuwiki usage example list
+- text: 로코에 진심인 편
+  note: '나무위키 사용 예시: 티몬 웹드라마'
+  src: https://namu.wiki/w/~%EC%97%90%20%EC%A7%84%EC%8B%AC%EC%9D%B8%20%ED%8E%B8
+  text_en: Kind of serious about rom-coms
+  note_en: 'Namuwiki example: a TMON web drama'
+- text: 결혼에 진심인 편
+  note: '나무위키 사용 예시: 웹소설'
+  src: https://namu.wiki/w/~%EC%97%90%20%EC%A7%84%EC%8B%AC%EC%9D%B8%20%ED%8E%B8
+  text_en: Kind of serious about marriage
+  note_en: 'Namuwiki usage example: a web novel'
+- text: 게임에 진심인 편
+  note: '나무위키 사용 예시: EBS 다큐프라임 에피소드'
+  src: https://namu.wiki/w/~%EC%97%90%20%EC%A7%84%EC%8B%AC%EC%9D%B8%20%ED%8E%B8
+  text_en: 게임에 진심인 편 (kind of serious about games)
+  note_en: 'Namuwiki example: EBS Docuprime episode'

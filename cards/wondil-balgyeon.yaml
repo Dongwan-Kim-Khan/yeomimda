@@ -1,0 +1,113 @@
+id: wondil-balgyeon
+name:
+  ko: 원딜 발견
+  en: ADC Spotted (Doran)
+aliases:
+- 우효 원딜 발견
+- 어 원딜?
+- 도란 원딜 발견
+kind: line
+origin:
+  region: kr
+  source: 2025 LCK (도란 경기 플레이 및 방송 표정)
+  year: 2025
+  who: 도란(최현준)
+  line: 우효~! 원 딜 발 견!
+  look: 도란이 혀를 살짝 내밀고 입맛 다시는 듯한 표정을 합성한 썸네일
+  verified: web
+  src: https://namu.wiki/w/%EB%8F%84%EB%9E%80
+  src2: https://www.youtube.com/watch?v=_OR8CBtFiKY
+fetch:
+  query:
+  - 도란 원딜 발견
+  - LCK 우효 원딜 발견
+  urls: []
+  local: null
+meaning: 상대 원딜만 보면 끝까지 쫓아가 물어버리는 모습
+explain: 2025년 T1 탑 라이너 도란이 한타마다 상대 원거리 딜러만 노리는 플레이에, 혀를 내밀고 입맛 다시는 듯 찍힌 표정이 합쳐진 밈이다. '우효~! 원 딜 발 견!' 대사가 붙었고 강퀴
+  유튜브와 LCK 공식 썸네일에도 그 표정이 쓰였다. 한 대상만 보고 달려들 때 쓴다.
+meaning_en: A LoL meme joking about top laner Doran single-mindedly hunting down the enemy ADC the moment he spots
+  them.
+emotion:
+- 집요함
+- 웃김
+- 과몰입
+use_when:
+- 게임에서 상대 딜러를 보자마자 스킬을 다 쏟으며 돌진할 때
+- 뷔페에 새로 나온 스테이크를 제일 먼저 발견했을 때
+- 고양이가 장난감을 포착하고 엉덩이를 들썩일 때
+- 세일 코너 구석에서 찾던 사이즈를 딱 발견했을 때
+- 친구 단체 사진에서 맨 뒤에 숨은 내 모습을 확대해 볼 때
+use_when_en:
+- When you dump every skill straight at the enemy carry the second you see them
+- When you are the first to spot a fresh tray of steak at the buffet
+- When a cat locks onto a toy and starts wiggling
+- When you spot the last piece in your size at the back of the sale rack
+- When you zoom into a group photo to spot yourself hiding in the back
+avoid:
+- 선수를 악의적으로 비방하는 합성
+- 공식 중계 화면이나 썸네일을 상업 영상에 그대로 복사해 쓰기
+avoid_en:
+- Malicious edits mocking the real player
+- Copying official broadcast clips or thumbnails straight into commercial videos
+swap:
+  keep:
+  - '''○○ 발견!'' 말투와 집요하게 돌진하는 구도'
+  change:
+  - '''원딜'' 자리에 쫓는 대상'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 목표를 발견하는 순간 화면을 확 당기고 '○○ 발 견!' 글자를 한 자씩 띄워 박자를 맞춘다.
+  example:
+    situation: 마감 1시간 전에 1+1 삼각김밥을 찾았을 때
+    text: 우효~! 삼김 발 견!
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 대회 방송 화면과 선수 초상이 들어 있어 공식 썸네일이나 클립을 그대로 쓰면 저작권·초상권 문제가 생겨요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 도란(최현준)
+  works:
+  - 리그 오브 레전드
+  - LCK
+  situations:
+  - 집착
+  - 돌진
+  - 발견
+  - 게임 플레이
+  see:
+  - 입맛 다시는 표정
+  - 썸네일 합성
+  - 게임 한타
+  topic:
+  - 게임
+  - 스포츠
+  - 표정 짤
+  - 말투·대사
+  from:
+  - LCK
+  - T1
+  find:
+  - 도란 입맛 다시는 짤
+  - 우효 원딜 발견
+  - 원딜만 무는 탑솔러
+  - LCK 공식 썸네일
+variants:
+- text: 우효오오오옷-♥
+  note: LCK 공식 채널 2026 LCK CUP T1 vs DK 1게임 하이라이트 제목
+  src: https://www.youtube.com/watch?v=k5zblHkZjjs
+  text_en: Uhyooooh-♥
+  note_en: LCK official highlight title for T1 vs DK Game 1 (2026 LCK Cup)

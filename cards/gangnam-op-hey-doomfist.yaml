@@ -1,0 +1,135 @@
+id: gangnam-op-hey-doomfist
+name:
+  ko: 강남 옵 헤이 둠피스트
+  en: null
+aliases:
+- 강남 옵 헤이
+- 강남여자
+- 인간여자
+- 강남스타일 둠피스트
+kind: format
+origin:
+  region: kr
+  source: 싸이 '강남스타일' 매시업·합성 밈 계열(Triple-Q·SilvaGunner 등), 중국 커뮤니티 합성 영상이 인스타 릴스로 확산
+  note: 콤보로 못 끝내 한 대 더 때리면 '퐈!'를 붙이는 식의 추임새가 따로 있다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/23
+  src2: https://namu.wiki/w/%EA%B0%95%EB%82%A8%20%EC%98%B5%20%ED%97%A4%EC%9D%B4
+fetch:
+  query:
+  - 강남 옵 헤이 둠피스트
+  urls:
+  - url: https://www.youtube.com/watch?v=8ZpQUe6insI
+    start: '0:00.0'
+    end: '0:35.0'
+    note: 주먹왕 김둠피(공식) — '오버워치 둠피스트 시네마틱 효과음 버전 몰아보기'(165초, 2026-03-24). 둠피스트 컷에 한국어 효과음을 붙인 모음으로 0~35초에 '강남스타' 외침이
+      반복됨. 문서가 말한 2026-01 오버워치 클래식 영상은 못 찾음.
+  local: null
+meaning: 둠피스트 콤보에 '강남! 옵! 헤이!'를 끊어 붙이는 합성
+explain: 2026년 1월 '주먹왕 김둠피'의 오버워치 클래식 둠피스트 영상이 인기를 끌며 퍼졌다. 지진 강타에 '강남', 평타에 '옵', 라이징 어퍼컷에 '헤이'를 싸이 노래에서 따 붙인다. 연속
+  타격이 착착 꽂히는 장면을 웃기게 만들 때 쓴다.
+meaning_en: A meme putting 'Gangnam Style' over Overwatch Doomfist gameplay, matching 'Gangnam! Op! Hey!' to his
+  combo; it spread widely in early 2026.
+emotion:
+- 콤보
+- 타격
+use_when:
+- 게임에서 연속 기술이 줄줄이 들어갈 때
+- 베개 싸움에서 세 대를 연달아 맞혔을 때
+- 고양이가 앞발로 장난감을 연타할 때
+- 도장 세 개를 박자 맞춰 쾅쾅 찍을 때
+use_when_en:
+- When a combo lands hit after hit in a game
+- When you land three pillow hits in a row
+- When a cat bats a toy several times
+- When you slam three stamps in rhythm
+avoid:
+- 게임 영상 저작권을 확인하지 않고 공모전·광고에 쓰기
+- 곡 원음을 길게 쓰기(저작권)
+- 타격 장면 구호가 안 맞는 컷에 쓰기
+avoid_en:
+- Contest entries or ads without checking game footage copyright
+- Playing the original song for long (copyright)
+- Shots where the chant doesn't match the hits
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 타격이 세 번 이어지는 컷을 골라 맞는 프레임마다 '강남', '옵', '헤이' 소리와 큰 글자를 하나씩 얹는다.
+  example:
+    situation: 게임 하이라이트 편집
+    text: 강남 옵 헤이 둠피스트
+    situation_en: Editing game highlights
+    text_en: Gangnam, op, hey, Doomfist
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-1
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 주먹왕 김둠피
+  - 작곡괴물
+  - 싸이
+  - 한로로
+  works:
+  - '오버워치: 클래식(둠피스트)'
+  - 강남스타일
+  - 0+0(한로로)
+  - 마인크래프트
+  - 발로란트
+  situations:
+  - 게임 콤보
+  - 리믹스
+  - 효과음
+  - 합성
+  - 오버워치
+  - 싸이
+  - 타이밍 맞춤
+  see:
+  - 게임 캐릭터
+  - 주먹
+  - 춤
+  - 어퍼컷
+  topic:
+  - 게임
+  - 노래
+  - 영어권 밈
+  - 춤
+  from:
+  - 오버워치
+  - 강남스타일
+  find:
+  - 게임 캐릭터가 말춤
+  - 주먹으로 치는 콤보에 노래
+  - 오버워치 영웅 노래 합성
+  - 어퍼컷 박자 영상
+  - 강남 옵 헤이
+  - 게임 영상에 노래 얹기
+  - 콤보 맞춰 노래
+  - 강남스타일 게임 밈
+variants:
+- text: 에~~~ 강남 옵 헤이
+  note: 둠피스트 지진강타(에~)→강남→평타(옵)→라이징 어퍼컷(헤이) 콤보에 음절을 잘라 넣는 방식
+  src: https://namu.wiki/w/%EA%B0%95%EB%82%A8%20%EC%98%B5%20%ED%97%A4%EC%9D%B4
+  use: false
+- text: 퐈!
+  note: 콤보로 안 죽어서 평타를 한 번 더 넣을 때 붙이는 소리
+  src: https://namu.wiki/w/%EA%B0%95%EB%82%A8%20%EC%98%B5%20%ED%97%A4%EC%9D%B4
+  use: false

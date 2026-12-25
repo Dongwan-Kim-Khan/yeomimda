@@ -1,0 +1,121 @@
+id: yeongmi-curling
+name:
+  ko: 영미!
+  en: Yeongmi! (PyeongChang Curling)
+aliases:
+- 영미야
+- 영미 영미
+- 팀킴 영미
+- 안경 선배 영미
+kind: scene
+origin:
+  region: kr
+  source: 2018 평창 동계올림픽 여자 컬링
+  year: 2018
+  who: 김은정(컬링 대표팀 스킵)
+  line: 영미!
+  look: 커다란 안경을 쓴 김은정이 심각한 표정으로 목청껏 리드 김영미의 이름을 외치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EA%B9%80%EC%98%81%EB%AF%B8
+  src2: https://news.kbs.co.kr/news/view.do?ncd=3610158
+fetch:
+  query:
+  - 평창 컬링 영미 김은정 원본
+  - 여자 컬링 영미
+  urls:
+  - url: https://www.youtube.com/watch?v=A7AMNvWIGq0
+    start: '0:07.5'
+    end: '0:11.0'
+    note: 비디오머그 (SBS) — 2018 평창 올림픽 여자 컬링에서 김은정이 '영미!'를 외치는 장면
+  local: null
+meaning: 간절하고 다급하게 누군가를 부르며 지시하는 외침
+explain: 2018 평창 동계올림픽 여자 컬링 경기에서 주장 김은정이 스톤의 움직임을 보며 친구이자 리드인 김영미의 이름을 반복해 부른 데서 유행했다. 억양과 속도에 따라 스위핑 강도와 방향을 뜻하는
+  구호가 되면서 큰 인기를 끌었다. 다급하거나 간절하게 친구·동료를 불러 도움을 청할 때 쓴다.
+meaning_en: Skip Kim Eun-jung repeatedly yelling her teammate Kim Yeong-mi's name during the 2018 PyeongChang Olympics
+  women's curling matches; used when urgently calling someone for help.
+emotion:
+- 다급함
+- 간절함
+- 열정
+- 웃김
+use_when:
+- 시험 직전에 짝에게 필기 빌려 달라고 급하게 부를 때
+- 게임에서 위기 순간 팀원에게 빨리 도와달라고 소리칠 때
+- 요리하다가 불 끄는 걸 잊고 가족을 급히 부를 때
+- 단체 사진 찍기 1초 전에 화장실 간 친구를 찾을 때
+use_when_en:
+- When urgently calling a classmate to borrow notes before an exam
+- When calling a teammate to save you during a clutch gaming moment
+- When calling family in a panic because something is boiling over
+- When shouting for a friend in the restroom one second before a group photo
+avoid:
+- 실제 이름인 시청자나 지인을 과도하게 놀리는 장난
+- 올림픽 방송 화면을 상업 광고에 허락 없이 사용하는 일
+avoid_en:
+- Overly teasing real people named Yeongmi
+- Using Olympic broadcast footage in commercial ads without permission
+swap:
+  keep:
+  - 절박한 외침 억양
+  - 진지한 표정으로 이름 반복
+  change:
+  - 부르는 이름
+  - 다급한 상황
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 중계 현장음의 '영미!' 외침을 1~2초 살리고 상대방 이름이 들어갈 자막을 크게 띄운다.
+  example:
+    situation: 마감 5분 전 프린터가 종이 걸렸을 때
+    text: 영미! 영미! 종이 좀 빼 줘!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2018
+risk:
+  level: high
+  note: 올림픽 중계 영상 저작권은 방송사에 있어서 말투만 패러디하면 더 안전해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 김은정
+  - 김영미
+  works:
+  - 2018 평창 동계올림픽
+  situations:
+  - 호출
+  - 응원
+  - 위기
+  - 협동
+  - 스포츠 경기
+  see:
+  - 안경 쓴 여성
+  - 빙판
+  - 소리치는 얼굴
+  - 컬링
+  topic:
+  - 스포츠
+  - 말투·대사
+  from:
+  - 2018 평창 동계올림픽
+  find:
+  - 안경 선배 소리치는 짤
+  - 컬링 이름 부르는 밈
+  - 평창올림픽 여자컬링 유행어
+  - 팀킴 영미야
+  - 갈릭걸스 컬링 외침
+variants:
+- text: 영미에겐 무료
+  note: 2018년 당시 소셜미디어에서 '영미' 이름 보유자에게 혜택을 주던 이벤트 문구
+  src: https://news.kbs.co.kr/news/view.do?ncd=3610158
+  text_en: Free for anyone named Yeongmi
+  note_en: 2018 social media promotion trend offering perks to people named Yeongmi

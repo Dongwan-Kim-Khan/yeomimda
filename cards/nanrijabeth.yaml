@@ -1,0 +1,142 @@
+id: nanrijabeth
+name:
+  ko: 난리자베스
+  en: null
+aliases:
+- 난리자베스 밈
+- '[감정]+자베스'
+- 자베스 밈
+- 난리 엘리자베스
+kind: line
+origin:
+  region: kr
+  source: 인스타 @oh_sangchu(오상추) 릴스, 2025-12-31 '2026년 유행어 배포합니다'
+  year: 2025
+  who: 오상추
+  line: 아, 상황 완전 난리자베스~
+  look: null
+  verified: web
+  src: https://letter.wepick.kr/post/24063
+fetch:
+  query:
+  - 난리자베스
+  - 오상추 유행어 배포
+  urls:
+  - url: https://www.instagram.com/reel/DS5Tk88gagh/
+    start: null
+    end: null
+    note: 문구 밈이라 시각은 없음. 유튜브에서는 혜리의 혤's club 같은 사용 예만 보이고 오상추의 원 영상은 못 찾음. 카드의 인스타 릴스 링크는 열어 보지 못함.
+  local: null
+meaning: '''난리 났다''를 이름처럼 바꾼 호들갑 말'
+explain: '''난리''에 엘리자베스를 붙인 말장난으로, 2025년 12월 31일 인스타의 오상추가 릴스에서 유행어라며 내놓았다. ''배고파자베스''처럼 감정에 붙여 쓴다. 놀라거나 일이 꼬인 순간을
+  가볍게 넘길 때 쓴다.'
+meaning_en: A pun on 'it's chaos' with Elizabeth; also feeling + '-zabeth'.
+emotion:
+- 놀람
+- 호들갑
+- 장난
+use_when:
+- 택배 상자 열 개가 한꺼번에 도착했을 때
+- 점심 직전 가게 앞에 단체 버스가 설 때
+- 발표 날 아침에 늦잠에서 깼을 때
+- 수업이 길어져 배에서 큰 소리가 날 때
+use_when_en:
+- When ten parcels arrive at once
+- When a tour bus pulls up right before lunch rush
+- When you oversleep on presentation day
+- When class runs long and your stomach roars
+avoid:
+- '''~자베스'' 어미 없이 쓰기'
+- 낡았다고 느끼는 층에 새 유행처럼 소개하기
+- 진짜 재난·사고 상황에 가볍게 쓰기
+avoid_en:
+- Using it without the '-jabeth' ending
+- Introducing it as new to people who find it dated
+- Using it lightly for real disasters or accidents
+swap:
+  keep:
+  - ~자베스 어미
+  change:
+  - 앞 감정 낱말
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 놀란 얼굴 첫 박자에 'OO자베스'를 큼직하게 띄우고 우아한 효과음을 곁들인다.
+  example:
+    situation: 시험 3개 겹친 날
+    text: 상황 완전 난리자베스~
+    situation_en: A day with three exams at once
+    text_en: It's total 난리자베스 (chaos-zabeth)~
+tts:
+  ok: true
+  read: 아, 상황 완전 / **난리자베스**~
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-01
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 오상추
+  works:
+  - 인스타 @oh_sangchu 릴스 '2026년 유행어 배포합니다'
+  situations:
+  - 호들갑
+  - 놀람
+  - 할인
+  - 출근
+  - 퇴근
+  - 마케팅 문구
+  - 우아한 과장
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  find:
+  - 난리 났다 말장난
+  - 엘리자베스 말장난
+  - 배고파자베스
+  - 감정 자베스
+  - 신조어 말장난
+  - 2026 유행어
+  - 예쁘자베스
+  - 자베스 붙이기
+variants:
+- text: 충격자베스
+  note: '[감정]+자베스 공식 예시(위픽레터 문구 모음)'
+  src: https://letter.wepick.kr/post/24063
+  text_en: 충격자베스 (shock-zabeth)
+  note_en: Example of the [feeling]+자베스 formula (Wepick Letter)
+- text: 배고파자베스
+  note: 공식 예시
+  src: https://letter.wepick.kr/post/24063
+  text_en: Hungry-zabeth (배고파자베스)
+  note_en: Official example given
+- text: 예쁘자베스
+  note: 공식 예시
+  src: https://letter.wepick.kr/post/24063
+  text_en: 예쁘자베스 (pretty-zabeth)
+  note_en: Official example given
+- text: 집가자베스
+  note: 퇴근하고 싶을 때 예시
+  src: https://letter.wepick.kr/post/24063
+  best: true
+  text_en: 집가자베스 (let's-go-home-zabeth)
+  note_en: Example for when you want to leave work
+- text: 혜자베스
+  note: 혜택이 혜자일 때(마케팅 문구 예시)
+  src: https://letter.wepick.kr/post/24063
+  text_en: 혜자베스 (great-deal-zabeth)
+  note_en: When the perks are generous (marketing copy example)
+- text: 다시 출근자베스
+  note: 연휴 끝 직장인 문구 예시
+  src: https://letter.wepick.kr/post/24063
+  text_en: Back-to-work-zabeth (다시 출근자베스)
+  note_en: example phrase for workers after a long holiday

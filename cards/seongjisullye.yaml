@@ -1,0 +1,118 @@
+id: seongjisullye
+name:
+  ko: 성지순례 왔습니다
+  en: Here for the pilgrimage (Prophetic post visit)
+aliases:
+- 성지순례
+- ㅅㅈㅅㄹ
+- 성지글
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드·네이버 지식iN 등 온라인 커뮤니티 댓글 문화
+  year: 2001
+  who: null
+  line: 성지순례 왔습니다
+  look: (댓글·자막 중심 표현)
+  verified: web
+  src: https://namu.wiki/w/%EC%84%B1%EC%A7%80(%EC%9D%B8%ED%84%B0%EB%84%B7)
+  src2: https://neokja.com/%EB%A7%90/%EC%84%B1%EC%A7%80%EC%88%9C%EB%A1%80/
+fetch:
+  query:
+  - 성지순례 왔습니다 뜻
+  - 인터넷 성지글 유래
+  urls: []
+  local: null
+meaning: 예언이 맞거나 크게 화제가 된 옛 글에 남기는 방문 인증
+explain: 종교의 성지순례에서 빌려 온 말로, 크게 화제가 된 인터넷 글을 '성지'라 부르며 찾아가 댓글을 남기는 문화다. 주로 예언이 맞은 옛 글 아래에 '성지순례 왔습니다'라고 쓰고 합격이나
+  로또 소원을 빈다. 과거 글이 소름 돋게 들어맞았을 때 쓴다.
+meaning_en: A comment left on an old post that went viral or eerily predicted the future, joking that visitors are
+  making a pilgrimage.
+emotion:
+- 감탄
+- 재미
+- 기원
+use_when:
+- 몇 년 전 친구가 단체방에 '이 코인 오를 듯'이라고 쓴 걸 발견했을 때
+- 작년에 대충 적은 시험 예상 문제가 그대로 출제된 노트를 다시 열었을 때
+- 좋아하는 가수의 무명 시절 블로그 댓글이 뒤늦게 화제가 됐을 때
+- 옛날 유튜브 댓글이 올해 뉴스를 그대로 맞힌 걸 찾아갔을 때
+- 두 사람이 사귀기 전에 '너네 사귈 듯'이라고 적은 단톡방 기록이 발견됐을 때
+use_when_en:
+- When you find a friend's years-old group chat prediction that came true
+- When you reopen last year's notes and find an exact exam question you guessed
+- When a famous singer's pre-debut blog post gets rediscovered
+- When an old YouTube comment accurately predicted this year's news
+- When an old chat predicting that two people would date resurfaces
+avoid:
+- 사고나 추모처럼 진지한 애도가 담긴 옛 글에 장난스럽게 소원 빌기
+- 종교적 성지순례 자체를 가볍게 조롱하는 맥락
+avoid_en:
+- Leaving joke wishes on old posts meant for mourning or real tragedies
+- Mocking actual religious pilgrimages
+swap:
+  keep:
+  - '''성지순례 왔습니다'' 인증 + 소원 빌기 형식'
+  change:
+  - 빌고 싶은 소원(시험 합격·로또 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 예전 게시물 캡처 위에 형광펜으로 날짜를 강조하고 댓글처럼 하단에 띄운다.
+  example:
+    situation: 친구 예언이 정확히 맞은 2년 전 카톡 캡처를 올리며
+    text: 성지순례 왔습니다. 이번 학기 올 A+ 받게 해주세요
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 일상적인 댓글 문화 표현이라 저작권 걱정 없이 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 예언
+  - 댓글 인증
+  - 화제의 글
+  - 기원
+  - 발굴
+  see:
+  - 댓글창
+  - 오래된 글
+  - 자막
+  topic:
+  - 말투·대사
+  - 표정 짤
+  - 인터넷 문화
+  from:
+  - 디시인사이드
+  - 네이버 지식iN
+  find:
+  - 옛날 예언 글 댓글
+  - ㅅㅈㅅㄹ 뜻
+  - 유명해진 게시물 방문 댓글
+  - 로또 맞게 해주세요 댓글
+  - 미래 맞힌 글
+variants:
+- text: ㅅㅈㅅㄹ
+  note: 댓글창에서 '성지순례'의 초성만 줄여 쓰는 표기
+  src: https://namu.wiki/w/%EC%84%B1%EC%A7%80(%EC%9D%B8%ED%84%B0%EB%84%B7)
+  text_en: ㅅㅈㅅㄹ (initial consonants of 성지순례)
+  note_en: Abbreviated consonant-only comment form
+- text: 수능 잘 보게 해 주세요
+  note: 성지순례 댓글에 소원을 비는 대표 문구
+  src: https://namu.wiki/w/%EC%84%B1%EC%A7%80(%EC%9D%B8%ED%84%B0%EB%84%B7)
+  text_en: Please let me ace the CSAT exam
+  note_en: Typical wish posted under a viral 'pilgrimage' post

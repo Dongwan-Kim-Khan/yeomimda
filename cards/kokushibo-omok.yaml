@@ -1,0 +1,107 @@
+id: kokushibo-omok
+name:
+  ko: 코쿠시보 오목
+  en: Kokushibo Gomoku Meme
+aliases:
+- 귀칼 오목
+- 아카자여 이리와서 오목 한 판 두자꾸나
+kind: format
+origin:
+  region: kr
+  source: '디시인사이드 귀멸의 칼날 마이너 갤러리 패러디 글(원작: 〈귀멸의 칼날〉)'
+  year: 2025
+  who: 코쿠시보, 아카자
+  line: 아카자여.. 이리와서.. 오목 한 판.. 두자꾸나..
+  look: 위엄 있는 상현 1 코쿠시보가 오목판 앞에서 후배에게 대국을 강요하다 지면 억지로 물리거나 무력으로 밀어붙이는 패러디 글·영상
+  verified: web
+  src: https://namu.wiki/w/%EC%BD%94%EC%BF%A0%EC%8B%9C%EB%B3%B4/%EB%B0%88
+  src2: https://gall.dcinside.com/mgallery/board/view/?id=a778827&no=1034681
+fetch:
+  query:
+  - 코쿠시보 오목 밈
+  - 아카자여 이리와서 오목 한 판
+  urls: []
+  local: null
+meaning: 엄숙한 강자가 하찮은 게임에 집착해 억지 부리는 개그
+explain: 2025년 9월 〈귀멸의 칼날〉 무한성 편이 흥행할 때 디시인사이드 갤러리에서 퍼진 2차 창작 밈이다. 원래 취미가 바둑인 코쿠시보가 오목조차 못 두면서 질 것 같으면 억지로 수를 물리게
+  한다. 근엄한 고수가 사소한 내기에서 찌질하게 승부욕을 부릴 때 쓴다.
+meaning_en: A Korean Demon Slayer fandom parody where the stern Upper Rank One forces Akaza into Gomoku, plays terribly,
+  and intimidates him to redo moves when losing.
+emotion:
+- 웃김
+- 찌질함
+- 반전
+- 황당
+use_when:
+- 게임 고인물 선배가 미니게임에서 지자마자 '방금 건 연습'이라며 무를 때
+- 회사 회식 뒤 내기 보드게임에서 팀장님이 룰을 슬쩍 바꿀 때
+- 친구랑 오목·체스 두다 불리해지자 갑자기 말투만 진지하게 뜸 들일 때
+- 카리스마 넘치는 캐릭터를 하찮은 일상 상황으로 망가뜨릴 때
+use_when_en:
+- When a veteran gamer loses a mini-game and claims 'that round was just practice'
+- When a boss casually bends board-game rules after falling behind at a team outing
+- When a friend stalls dramatically mid-match because they are about to lose
+- When contrasting a fearsome character with a petty everyday hobby
+avoid:
+- 실제 어르신이나 직장 상사를 대놓고 조롱하는 영상
+- 광고·공모전에 애니메이션 캐릭터 이미지 그대로 쓰기
+avoid_en:
+- Mocking real older adults or managers by name
+- Using copyrighted anime character artwork directly in ads or contests
+swap:
+  keep:
+  - 말줄임표를 잔뜩 넣은 느릿한 말투
+  - 지고 나서 무력으로 억지 부리는 반전
+  change:
+  - 강요하는 게임 종목(장기·체스·가위바위보 등)
+  - 끌려가는 상대 인물
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 느릿한 저음 TTS에 말줄임표 자막을 3~4초 띄우고, 지는 순간 효과음과 함께 표정을 과장해 컷을 전환한다.
+  example:
+    situation: 방금 졌는데 바로 한 판 더 하자고 붙잡는 친구
+    text: 친구여.. 이리와서.. 오목 한 판.. 두자꾸나..
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2025-09
+risk:
+  level: mid
+  note: 커뮤니티에서 만든 패러디 템플릿이지만 캐릭터 저작권은 〈귀멸의 칼날〉 원작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 코쿠시보
+  - 아카자
+  works:
+  - 귀멸의 칼날
+  situations:
+  - 내기
+  - 억지
+  - 물리기
+  - 반전
+  - 선배
+  see:
+  - 오목판
+  - 느릿한 자막
+  - 말줄임표
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 귀멸의 칼날
+  find:
+  - 귀칼 오목 밈
+  - 코쿠시보 바둑 오목
+  - 진지한 캐릭터가 보드게임 지고 우기는 짤
+  - 아카자 오목 강요

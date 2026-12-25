@@ -1,0 +1,108 @@
+id: junbihasigo-ssoseyo
+name:
+  ko: 준비하시고, 쏘세요!
+  en: '"Ready... fire!" (the old Housing Lottery draw)'
+aliases:
+- 주택복권 준비하시고 쏘세요
+- 복권 추첨 멘트
+- 준비하시고 쏘세요 효과음
+kind: sound
+origin:
+  region: kr
+  source: 주택복권 추첨 방송 (KBS 등)
+  year: 1969
+  who: 추첨 방송 진행자
+  line: 준비하시고... 쏘세요!
+  look: 돌아가는 룰렛 앞에 안내원들이 서 있고 다트를 쏴 당첨 번호를 정하는 복권 추첨 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%A3%BC%ED%83%9D%EB%B3%B5%EA%B6%8C
+  src2: https://seoul.co.kr/news/economy/2017/02/11/20170211014003
+fetch:
+  query:
+  - 준비하시고 쏘세요 주택복권
+  urls:
+  - url: https://www.youtube.com/watch?v=IBRKO0n5VN0
+    start: '3:58.2'
+    end: '4:02.8'
+    note: '옛날티비 : KBS Archive — 주택복권 추첨 장면에서 ''준비하시고, 쏘세요'' 하는 부분'
+  local: null
+meaning: 결과가 나오기 직전 시작을 알리는 구호
+explain: 1969년부터 2006년까지 발행된 주택복권 추첨 방송에서 진행자가 외치던 멘트. 구호 뒤에 다트가 돌아가는 룰렛에 꽂혀 당첨 번호가 정해졌다. 일요일 아침 방송을 본 세대에게는 유행어로
+  남았다. 결과를 기다리는 순간에 긴장을 올릴 때 쓴다.
+meaning_en: The catchphrase shouted on the old Housing Lottery draw show right before a dart hit the spinning roulette,
+  used to build suspense before a result.
+emotion:
+- 긴장
+- 기대
+- 추억
+use_when:
+- 합격 발표 사이트의 조회 버튼을 누르기 직전
+- 성적 공개 버튼을 누르기 직전
+- 수강신청 시작 시각 0초를 기다릴 때
+- 배달 앱에서 주문하기 버튼을 누르기 직전
+use_when_en:
+- Right before clicking the admission results button
+- Right before opening your grades
+- Waiting for course registration to open at second zero
+- Right before tapping 'order' in a delivery app
+avoid:
+- 실제 사고·재난 소식 영상
+- 복권이나 도박을 부추기는 광고
+- 방송 장면 그대로를 광고·공모전에 쓰기
+avoid_en:
+- Videos about real accidents or disasters
+- Ads that encourage lotteries or gambling
+- Using the broadcast clip as is in ads or contests
+swap:
+  keep:
+  - '''준비하시고'' 뒤에 한 박 쉬고 ''쏘세요'''
+  - 씩씩한 진행자 목소리
+  change:
+  - 기다리는 결과
+edit:
+  layout: audio_only
+  sec: 4.5
+  audio: original
+  note: 3초쯤, 원래 소리 그대로. 눌러야 할 버튼이나 결과 화면 직전에 넣는다.
+  example:
+    situation: 합격자 발표 페이지를 열기 직전
+    text: 준비하시고... 쏘세요!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 방송 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people: []
+  works:
+  - 주택복권
+  situations:
+  - 결과 발표 직전
+  - 긴장
+  - 기다림
+  - 추억
+  see:
+  - 돌아가는 룰렛
+  - 추첨 안내원
+  - 다트
+  - 복권 추첨 무대
+  topic:
+  - 효과음
+  - 말투·대사
+  from:
+  - 주택복권
+  find:
+  - 복권 추첨할 때 준비하시고 쏘세요
+  - 룰렛에 다트 꽂는 복권 방송
+  - 옛날 복권 방송 멘트
+  - 결과 발표 직전 효과음
+  - 추첨 방송 유행어

@@ -1,0 +1,110 @@
+id: fbi-open-up
+name:
+  ko: FBI, open up!
+  en: FBI, Open Up!
+aliases:
+- FBI다 문 열어
+- FBI 문 열어
+kind: scene
+origin:
+  region: global
+  source: RackaRacka 유튜브 영상 (문 부수는 특수부대 장면 + 합성 음성)
+  year: 2016
+  who: RackaRacka
+  line: FBI, open up!
+  look: 특수부대원들이 문과 지붕을 부수며 집 안으로 요란하게 들이닥치는 장면
+  verified: checked
+  src: https://namu.wiki/w/FBI
+  src2: https://knowyourmeme.com/memes/fbi
+fetch:
+  query:
+  - FBI open up original
+  - FBI open up RackaRacka
+  - FBI다 문 열어
+  urls:
+  - url: https://www.youtube.com/watch?v=c46_iL2QqOE
+    start: '1:01.0'
+    end: '1:07.0'
+    note: 특수부대가 문을 부수고 천장을 뚫으며 집 안으로 들이닥치는 원본 장면(대사 없음)
+  local: null
+meaning: 수상하거나 선 넘은 장면 직후에 특수부대가 덮치는 과장된 반전 컷
+explain: 호주 유튜브 듀오 라카라카(RackaRacka)의 파티 탈출 콩트 영상에서 조명탄을 터뜨리자 특수부대가 집을 부수며 난입하는 장면에 'FBI, open up!' 음성을 덮어 씌워 퍼졌다.
+  원래 영상에는 그 대사가 없었다. 인터넷에서 경찰을 부를 법한 황당하거나 수상한 화면 바로 뒤에 붙여 급습 개그로 쓴다.
+meaning_en: An over-the-top SWAT raid clip from RackaRacka's YouTube skit dubbed with 'FBI, open up!', spliced right
+  after suspicious or cursed moments as a raid joke.
+emotion:
+- 당황
+- 급습
+- 과장
+- 웃김
+use_when:
+- 게임에서 꼼수나 버그를 쓰다가 운영자 제재 공지가 떴을 때
+- 친구가 톡방에 이상한 검색 기록이나 수상한 드립을 올렸을 때
+- 조용한 공부·요리 영상인 척하다가 기괴한 반전 장면을 터뜨릴 때
+- 내 책상·방 상태를 보여 주다가 치워야 할 참사가 드러났을 때
+use_when_en:
+- When getting caught using an exploit or glitch in a game
+- When a friend drops a suspicious screenshot in a group chat
+- When cutting from a calm clip to a chaotic punchline
+- When revealing something hilariously incriminating or messy
+avoid:
+- 실제 체포·압수수색·범죄 사건 뉴스나 피해자 영상
+- 어린이·미성년자 관련 부적절한 장난에 엮어 쓰기
+avoid_en:
+- Real arrest, raid, or crime victim news clips
+- Pairing with inappropriate jokes involving minors
+swap:
+  keep:
+  - 수상한 정적 직후에 문이 박살 나는 급전환
+  - 큰 소리의 'FBI, open up!' 외침
+  change:
+  - 앞에 놓는 수상하거나 어이없는 상황
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 1:01.0~1:07.0(6초쯤). 원래 영상엔 대사가 없어 'FBI, open up!' 효과음을 1:01.0 문이 부서지는 순간에 따로 얹어 쓴다.
+  example:
+    situation: 친구가 시험 전날 새벽에 기상천외한 꼼수를 공유할 때
+    text: FBI, open up!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 유튜브 창작 채널의 영상과 별도 합성 음성이 섞인 클립이라 상업 영상에 그대로 쓰면 저작권 문제가 생길 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - RackaRacka
+  works: []
+  situations:
+  - 급습
+  - 들킴
+  - 반전
+  - 과장
+  see:
+  - 특수부대
+  - 부서지는 문
+  - 집 안 난입
+  topic:
+  - 유튜버·스트리머
+  - 영어권 밈
+  - 말투·대사
+  - 효과음
+  from:
+  - RackaRacka
+  - 유튜브
+  find:
+  - 문 부수고 들어오는 특수부대
+  - 경찰 난입 짤
+  - 수상한 화면 뒤 급습
+  - FBI 문 열어라

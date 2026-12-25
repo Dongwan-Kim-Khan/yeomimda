@@ -1,0 +1,134 @@
+id: seopseopji-anke
+name:
+  ko: 섭섭지 않게 넣었어요
+  en: I put in enough so you won't be disappointed
+aliases:
+- 돈봉투 클리셰
+- 헤어지라고 돈봉투
+- 막장 드라마 돈봉투
+- 시어머니 돈봉투
+- 결혼 무르라는 장면
+kind: scene
+origin:
+  region: kr
+  source: 막장 드라마 클리셰 (고급 레스토랑 장면)
+  year: null
+  who: null
+  line: '중년 여성: (흰 봉투를 내밀며) 자요, 받아요. … 섭섭지 않게 넣었어요'
+  look: 부잣집 시어머니가 서민 출신 여자친구에게 흰 봉투를 내밀고 결혼을 물리라고 회유
+  verified: web
+  src: https://namu.wiki/w/%EC%84%AD%EC%84%AD%EC%A7%80%20%EC%95%8A%EA%B2%8C%20%EB%84%A3%EC%97%88%EC%96%B4%EC%9A%94
+fetch:
+  query:
+  - 섭섭지 않게 넣었어요 막장 드라마 봉투
+  urls: []
+  local: null
+meaning: 돈봉투로 문제를 덮으려는 장면 클리셰
+explain: 막장 드라마에서 부잣집 시어머니가 서민 출신 여자친구에게 흰 봉투를 내밀며 결혼을 물리라고 회유하는 클리셰 대사. 돈으로 문제를 덮으려 할 때 패러디로 쓴다.
+meaning_en: '''I put in enough so you won''t be disappointed'' — the cliché scene of covering up a problem with
+  an envelope of cash.'
+emotion:
+- 비꼼
+- 드라마틱
+use_when:
+- 돈으로 해결하려는 장면 패러디
+- 헤어지자는 말과 함께 마지막 선물을 건넬 때
+- 조별과제 불참을 돈으로 때우겠다는 팀원이 나타났을 때
+- 지각한 사람이 커피를 사 오며 무마하려 할 때
+use_when_en:
+- Parodying solving things with money
+- When you hand over a last gift along with the breakup line
+- When a teammate offers cash to skip the group project
+- When a latecomer tries to smooth it over with a coffee
+avoid:
+- 실제 갈등·금전 회유를 가볍게 다루기
+- 특정 방송 원본 장면처럼 소개하기(형식임)
+- 흰 봉투·고급 카페 구도 없이 쓰기
+avoid_en:
+- Treating real disputes or hush money lightly
+- Introducing it as a scene from a specific show (it's a format)
+- Using it without the white envelope and fancy-café setup
+swap:
+  keep:
+  - 흰 봉투·고급 카페 구도
+  change:
+  - 봉투 속 → 상황
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 돈으로 해결하려는 장면을 직접 찍거나 흰 봉투 구도로 재현하고 대사를 박 첫머리에. 원음 또는 직접 녹음.
+  example:
+    situation: 과제 도와준 친구에게 커피 쿠폰
+    text: 섭섭지 않게 넣었어요
+    situation_en: Coffee coupon for a friend who helped with homework
+    text_en: I put in enough so you won't be disappointed
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people: []
+  works:
+  - 막장 드라마 클리셰
+  situations:
+  - 돈으로 해결
+  - 헤어지라고 회유
+  - 부잣집
+  - 갑질
+  - 뇌물 아닌 선심
+  - 결혼 반대
+  - 사내 권력관계
+  see:
+  - 돈봉투
+  - 아줌마
+  - 여자
+  - 식당
+  topic:
+  - 드라마
+  - 돈
+  - 말투·대사
+  from:
+  - 막장 드라마
+  find:
+  - 돈 주며 헤어지라고
+  - 흰 봉투 내밀기
+  - 시어머니 회유
+  - 부잣집 엄마
+  - 결혼 반대 장면
+  - 돈으로 해결
+  - 봉투 받아요
+variants:
+- text: 오늘 밤, 막장🫠 섭섭치 않게 넣었어요
+  note: 토크쇼 영상 제목 — 막장 드라마 얘기를 이 대사로 소개
+  src: https://www.youtube.com/watch?v=9jdeWTZb2rM
+  best: true
+  text_en: Tonight, makjang (over-the-top drama)🫠 섭섭치 않게 넣었어요 (we put in plenty)
+  note_en: Talk show video title introducing soap-opera talk
+- text: 왜요, 부족해요? 부족하면 더 드릴 수도 있어요.
+  note: 같은 장면의 연속 대사
+  src: https://namu.wiki/w/%EC%84%AD%EC%84%AD%EC%A7%80%20%EC%95%8A%EA%B2%8C%20%EB%84%A3%EC%97%88%EC%96%B4%EC%9A%94
+  use: false
+- text: 어머님이라니, 누가 네 어머님이야?
+  note: 갈등이 무르익을 때 나오는 명대사
+  src: https://namu.wiki/w/%EC%84%AD%EC%84%AD%EC%A7%80%20%EC%95%8A%EA%B2%8C%20%EB%84%A3%EC%97%88%EC%96%B4%EC%9A%94
+  use: false
+- text: 내 눈에 흙이 들어가도 안 돼!
+  note: 같은 시기 명대사
+  src: https://namu.wiki/w/%EC%84%AD%EC%84%AD%EC%A7%80%20%EC%95%8A%EA%B2%8C%20%EB%84%A3%EC%97%88%EC%96%B4%EC%9A%94
+  use: false
+- text: 내가 널 어떻게 키웠는데 / 내가 다 너 잘 되라고 이러는 거야
+  note: 남주인공이 항의할 때 중년 여성이 맞받는 대사
+  src: https://namu.wiki/w/%EC%84%AD%EC%84%AD%EC%A7%80%20%EC%95%8A%EA%B2%8C%20%EB%84%A3%EC%97%88%EC%96%B4%EC%9A%94
+  use: false

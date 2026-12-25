@@ -1,0 +1,136 @@
+id: eomchina
+name:
+  ko: 엄친아
+  en: Eomchina
+aliases:
+- 엄마 친구 아들
+- 엄친딸
+- 엄더엄
+kind: line
+origin:
+  region: kr
+  source: 엄마 친구 아들(엄마 비교 화법)
+  year: null
+  who: 엄마들
+  line: 엄마 친구 아들은 이번에도 전교 일등이래!
+  look: ''
+  verified: web
+  src: https://namu.wiki/w/%EC%97%84%EB%A7%88%20%EC%B9%9C%EA%B5%AC%20%EC%95%84%EB%93%A4
+fetch:
+  query:
+  - 엄친아 유래
+  urls: []
+  local: null
+meaning: 모든 면에서 완벽한 비교 대상
+explain: '''엄마 친구 아들''의 줄임말. 엄마들이 비교 대상으로 드는 모든 면에서 완벽한 사람으로, 친척이나 부모님이 남과 비교할 때 쓴다.'
+meaning_en: '''Mom''s friend''s son'' — the perfect-in-every-way kid you''re always compared to.'
+emotion:
+- 부러움
+- 압박
+use_when:
+- 비교당하는 장면
+- 명절에 친척이 사촌의 합격 소식을 늘어놓을 때
+- 취업 준비 중에 동기의 취업 자랑 소식이 올라올 때
+- 부모님이 앞집 아들 얘기를 꺼내실 때
+use_when_en:
+- Being compared to someone
+- When a relative goes on about your cousin's success during the holidays
+- When a classmate's job announcement pops up while you're job hunting
+- When your parents bring up the neighbor's son
+avoid:
+- 실제 친구·형제를 비교해 상처 주는 용도
+- 엄친아가 이미 유행 지난 단어인 점을 모르고 최신인 척 쓰기
+avoid_en:
+- Comparing real friends or siblings in a way that hurts them
+- Using it as if it were new, not knowing the word is already dated
+swap:
+  keep:
+  - 문구
+  change:
+  - 비교 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 비교당하는 컷에 문구만. 소리 없음.
+  example:
+    situation: 명절 친척 모임
+    text: 엄마 친구 아들은 이번에도 장학금 받았대!
+    situation_en: Holiday family gathering
+    text_en: Mom's friend's son got a scholarship again, I hear!
+tts:
+  ok: true
+  read: 엄마 친구 아들은 / **이번에도** / 전교 일등이래~
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - wony(골방환상곡 작가)
+  - 김규삼(입시명문 사립 정글고등학교 작가)
+  works:
+  - 골방환상곡
+  - 입시명문 사립 정글고등학교
+  - 블랙테트라(노래 기원설)
+  situations:
+  - 비교
+  - 잔소리
+  - 열등감
+  - 명절 스트레스
+  - 성적
+  - 취업
+  - 부모님
+  see:
+  - 학생
+  - 시험
+  topic:
+  - 가족
+  - 학교
+  - 시험
+  - 줄임말·신조어
+  find:
+  - 엄마 친구 아들
+  - 공부 잘하는 친구
+  - 비교 대상
+  - 완벽한 사람
+  - 엄마가 비교함
+  - 전교 일등
+  - 잘난 사람
+  - 엄마 말투 비교
+variants:
+- text: 아니 노바마린 왜케 엄친아 챕터임
+  note: 디시 워해머 소설 갤 글 제목, 다 잘나가는 진영을 두고
+  src: https://gall.dcinside.com/mgallery/board/view/?id=blacklibrary&no=571781
+  best: true
+  text_en: Why is Nova Marine such an 엄친아 (perfect golden boy) chapter?
+  note_en: DC Warhammer novel gallery title; a too-successful faction
+- text: 엄마 친구 아들은 벌써 취직했대! / 크게 출세했대! / 부모한테 빌딩 사 줬대! / 엄마 해외여행 보내 줬대!
+  note: 엄마들이 자식을 혼낼 때 나오는 대사 형태들
+  src: https://namu.wiki/w/%EC%97%84%EB%A7%88%20%EC%B9%9C%EA%B5%AC%20%EC%95%84%EB%93%A4
+  use: false
+- text: 엄마 친구 아들 오브 더 엄마 친구 아들 → 엄더엄
+  note: 유행 시절 줄임말
+  src: https://namu.wiki/w/%EC%97%84%EB%A7%88%20%EC%B9%9C%EA%B5%AC%20%EC%95%84%EB%93%A4
+  use: false
+- text: 여자친구의 친구의 남자친구 / 아내 친구 남편 / 아들 친구 아빠
+  note: 자매품·상위 호환
+  src: https://namu.wiki/w/%EC%97%84%EB%A7%88%20%EC%B9%9C%EA%B5%AC%20%EC%95%84%EB%93%A4
+  use: false
+- text: 우리 아들 친구
+  note: 자식 성적 망치는 원흉으로 꼽히는 자매품, 엄친아만큼 유명하진 못함
+  src: https://namu.wiki/w/%EC%97%84%EB%A7%88%20%EC%B9%9C%EA%B5%AC%20%EC%95%84%EB%93%A4
+  use: false
+- text: 폭숭이 처음 이미지 엄친아 맞다
+  note: 디시 마이너갤 글 제목, 방송인 첫인상이 완벽해 보였다며
+  src: https://gall.dcinside.com/mgallery/board/view/?id=beancurd&no=53632
+  text_en: 폭숭이's first image really was 엄친아 (the perfect son)
+  note_en: DC minor gallery title; a TV personality's first impression

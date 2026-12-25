@@ -1,0 +1,101 @@
+id: angry-bird-ear
+name:
+  ko: 앵그리버드 귀
+  en: Angry Bird Ear
+aliases:
+- Angry Bird Ear
+- Angry Bird Listening
+kind: image
+origin:
+  region: global
+  source: 말 따라 하기 앱 Talking Red의 그림
+  year: 2024
+  who: 레드 (앵그리버드)
+  line: null
+  look: 빨간 새 레드가 사람 귀에 손을 대고 화면 쪽으로 기울임
+  verified: web
+  src: https://namu.wiki/w/Angry%20Bird%20Ear
+  src2: https://knowyourmeme.com/memes/angry-bird-ear-angry-birds-ear
+fetch:
+  query:
+  - Angry Bird Ear meme
+  - 앵그리버드 귀
+  urls: []
+  local: null
+meaning: 귀 쫑긋 세우고 듣는 중
+explain: 앵그리버드의 레드에게 사람 귀와 손이 달린 그림이다. 말을 따라 하는 앱 Talking Red에서 나왔다. 2026년 초부터 댓글 반응 짤로 널리 쓰였고, 이상한 소리에도 좋은 노래에도
+  달린다. 소리를 집중해서 듣는다는 표시로 쓴다.
+meaning_en: 'Red from Angry Birds cupping a huge human ear: listening very closely.'
+emotion:
+- 집중
+- 흥미
+- 웃김
+use_when:
+- 옆자리에서 내 이름이 들렸을 때
+- 친구가 새로 뜬 노래를 틀어 줄 때
+- 회식에서 연애 얘기가 시작됐을 때
+- 교수님이 시험 범위를 말하려 할 때
+use_when_en:
+- When you hear your name from the next table
+- When a friend plays a great new song
+- When dating talk starts at a work dinner
+- When the professor is about to say what's on the exam
+avoid:
+- 피부색 등을 바꾼 파생 짤 쓰기
+- 진지한 고민 상담에 대한 답
+avoid_en:
+- Using variants that change skin color or mock people
+- Replying to someone's serious worries
+swap:
+  keep:
+  - 귀에 손 댄 자세
+  change:
+  - 듣고 있는 것
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 소리가 나오는 순간 구석에 1초 띄운다.
+  example:
+    situation: 뒤에서 시험 정보 얘기가 들릴 때
+    text: (귀 쫑긋)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-02
+risk:
+  level: mid
+  note: 게임 캐릭터라 상업용으로는 권리를 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 레드
+  works:
+  - 앵그리버드
+  situations:
+  - 엿듣기
+  - 노래 반응
+  - 관심
+  see:
+  - 귀
+  - 빨간 새
+  - 손
+  topic:
+  - 게임
+  - 캐릭터
+  - 표정 짤
+  - 영어권 밈
+  - 인터넷 문화
+  from:
+  - 앵그리버드
+  find:
+  - 귀 대고 듣는 빨간 새
+  - 앵그리버드 사람 귀
+  - 귀 기울이는 새 짤
+  - 소리 좋다 반응 짤

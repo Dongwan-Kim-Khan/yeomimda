@@ -1,0 +1,122 @@
+id: gapbunssa
+name:
+  ko: 갑분싸
+  en: Gapbunssa
+aliases:
+- 갑분싸하다
+- 갑분싸되다
+- 갑자기 분위기 싸해짐
+kind: line
+origin:
+  region: kr
+  source: '''개꿀잼 몰카'' 드립의 댓글 파생(2017 중반)'
+  year: 2017
+  who: 커뮤니티
+  line: 갑자기 분위기가 싸해지는 거임
+  look: ''
+  verified: web
+  src: https://namu.wiki/w/%EA%B0%91%EB%B6%84%EC%8B%B8
+fetch:
+  query:
+  - 갑분싸 유래
+  urls: []
+  local: null
+meaning: 갑자기 분위기가 싸해짐
+explain: '''갑자기 분위기가 싸해짐''의 줄임말. 말실수나 썰렁한 농담 뒤에 갑자기 정적이 흐를 때 쓴다.'
+meaning_en: The mood suddenly turns awkwardly cold.
+emotion:
+- 어색
+- 정적
+use_when:
+- 드립 뒤 정적, 말실수 직후 컷
+- 조용한 엘리베이터에서 누가 방귀를 뀌었을 때
+- 회의 중에 던진 농담에 아무도 웃지 않을 때
+- 단톡방에 올린 글에 아무도 답이 없을 때
+use_when_en:
+- Silence after a bad joke, or right after a slip of the tongue
+- When someone farts in a silent elevator
+- When your joke in a meeting gets zero laughs
+- When your message in the group chat gets no reply
+avoid:
+- 진짜 사고·분쟁으로 분위기가 싸해진 상황
+- 설명 없이 단어만 크게 넣기
+- 옛날 말투인데 요즘 유행처럼 쓰기
+avoid_en:
+- A mood that went cold over a real accident or dispute
+- Just the word in big letters with no explanation
+- Using it as if it were a current trend
+swap:
+  keep:
+  - 단어
+  change:
+  - 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 드립 뒤 정적 컷에 문구를 박에 맞춰 띄운다. 소리 없음, 정적을 한 박 두면 더 산다.
+  example:
+    situation: 단톡방에 교수님 등장
+    text: 갑분싸
+    situation_en: The professor appears in the group chat
+    text_en: 갑분싸 (mood suddenly freezes)
+tts:
+  ok: true
+  read: '**갑분싸**~'
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-20'
+labels:
+  people: []
+  works:
+  - 개꿀잼 몰카 드립
+  - 트위치 스틸로 방송(궨트)
+  - 밤도깨비(급식체 소개)
+  - tvN 코미디빅리그 코너 '갑분싸'(문서 6절)
+  situations:
+  - 어색한 침묵
+  - 분위기 깨짐
+  - 썰렁
+  - 몰카
+  - 드립 실패
+  - 급식체
+  - 예능 자막
+  topic:
+  - 줄임말·신조어
+  - 코미디
+  - 인터넷 문화
+  from:
+  - 코미디빅리그
+  find:
+  - 갑자기 분위기 싸해질 때
+  - 분위기 얼어붙음
+  - 어색한 침묵
+  - 썰렁한 분위기
+  - 갑자기 조용해짐
+  - 분위기 망쳤을 때
+  - 급식체 줄임말
+  - 아재개그 후 정적
+variants:
+- text: 갑분띠(갑자기 분위기 띠용) / 갑분핫(갑자기 분위기 핫해졌다)
+  note: 파생·반의어
+  src: https://namu.wiki/w/%EA%B0%91%EB%B6%84%EC%8B%B8
+  use: false
+- text: 갑분수 / 갑분발 / 갑분아(아이스 에이지) / 갑분교(교장선생님) / 갑분사(사회주의)
+  note: 갑분XX 바리에이션들
+  src: https://namu.wiki/w/%EA%B0%91%EB%B6%84%EC%8B%B8
+  use: false
+- text: 갑자기 분위기 번개
+  note: 분위기와 무관한 상황에도 '갑자기 분위기 + 상황'을 붙이는 쓰임, 예능 자막에 자주 나옴
+  src: https://namu.wiki/w/%EA%B0%91%EB%B6%84%EC%8B%B8
+  best: true
+  text_en: 갑자기 분위기 번개 (suddenly the mood is lightning)
+  note_en: '''Suddenly the mood is + situation'' form, common in TV captions'

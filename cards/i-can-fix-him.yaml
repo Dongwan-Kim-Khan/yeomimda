@@ -1,0 +1,106 @@
+id: i-can-fix-him
+name:
+  ko: I can fix him
+  en: I can fix him / I can fix her
+aliases:
+- I can fix her
+- 아이 캔 픽스 힘
+kind: line
+origin:
+  region: global
+  source: 나쁜 상대를 고칠 수 있다는 로맨스 클리셰를 비튼 트위터 글
+  year: 2019
+  who: 트위터 이용자
+  line: I can fix him
+  look: 위험해 보이는 캐릭터 사진 위에 'I can fix him'이라는 글을 얹은 짤
+  verified: web
+  src: https://knowyourmeme.com/memes/i-can-fix-him-i-can-fix-her
+  src2: https://hygall.com/608838770
+fetch:
+  query:
+  - I can fix him meme
+  - I can fix her meme
+  urls: []
+  local: null
+meaning: 문제 많은 상대를 내가 바꿔 보겠다는 헛된 자신감
+explain: 나쁜 남자도 내 사랑이면 바뀔 거라는 클리셰를 비튼 말이다. 2019년부터 트위터에서 누가 봐도 구제 불능인 캐릭터에게 '내가 고칠 수 있어'라고 붙였다. 여자 상대로는 'I can fix
+  her'를 쓴다. 단점이 뻔한데도 끌리는 것에 매달릴 때 쓴다.
+meaning_en: A parody of the idea that love can fix a bad partner, applied to characters who are clearly beyond saving.
+emotion:
+- 집착
+- 자신감
+- 자조
+use_when:
+- 성격 최악인 악역 캐릭터에게 빠졌을 때
+- 다 망가진 중고 키보드를 내가 살리겠다고 살 때
+- 매번 터지는 내 코드를 또 붙잡고 있을 때
+- 시든 화분을 들고 살릴 수 있다고 우길 때
+use_when_en:
+- When you fall for a terrible villain
+- When you buy a broken keyboard sure you can revive it
+- When you cling to code that keeps crashing
+- When you insist a dying plant can still be saved
+avoid:
+- 실제 폭력적인 연인 관계를 미화하는 영상
+- 특정인의 성격이나 병을 놀리는 글
+avoid_en:
+- Videos romanticizing real abusive relationships
+- Mocking a specific person's personality or illness
+swap:
+  keep:
+  - '''내가 고칠 수 있어''라는 근거 없는 확신'
+  change:
+  - 고치려는 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 1~2초. 문제 장면 직후 당당한 표정 위에 글자만 띄운다.
+  example:
+    situation: 팀플마다 잠수 타는 선배를 또 같은 조에 넣었을 때
+    text: I can fix him
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: 말뿐인 유행어라 저작권 부담은 적어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 덕질
+  - 짝사랑
+  - 고장
+  - 미련
+  see:
+  - 캐릭터
+  - 사진
+  - 글자
+  topic:
+  - 영어권 밈
+  - 말투·대사
+  - 인터넷 문화
+  - 연애
+  - 덕질
+  from:
+  - 트위터
+  find:
+  - 나쁜 남자 고쳐 쓰기
+  - 내가 바꿀 수 있어 밈
+  - 악역한테 빠졌을 때 영어
+  - i can fix him 뜻
+variants:
+- text: I can fix her
+  note: 'Know Your Meme: 여성 캐릭터에게 쓰는 형태'
+  src: https://knowyourmeme.com/memes/i-can-fix-him-i-can-fix-her
+  text_en: I can fix her
+  note_en: Female version

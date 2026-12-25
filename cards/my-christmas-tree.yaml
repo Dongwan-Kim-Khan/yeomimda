@@ -1,0 +1,118 @@
+id: my-christmas-tree
+name:
+  ko: 나만의 크리스마스 트리
+  en: null
+aliases:
+- My Kind of Christmas Tree
+- The Christmas Tree I Deserve
+- All I Want for Christmas Is…
+- 내 취향 트리
+- 취향 트리
+kind: format
+origin:
+  region: global
+  source: 해외 인스타그램의 'my kind of Christmas tree' 게시물(2026년 11월 말)
+  note: 둘째 장에 빈 트리를 넣으면 보는 사람이 따라 만들기 쉽다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/318
+  src2: https://newengen.com/insights/instagram-trends/
+fetch:
+  query:
+  - 나만의 크리스마스 트리
+  urls: []
+  local: null
+meaning: 좋아하는 물건 사진을 장식으로 단 트리 그림
+explain: 트리 그림에 방울 대신 화장품·운동화·책·커피처럼 아끼는 것의 사진을 오려 붙인다. 2026년 11월 말 해외 인스타그램에서 'my kind of Christmas tree'로 퍼졌고,
+  연말에 내 취향을 소개할 때 쓴다.
+meaning_en: 'An Instagram image format: cut out photos of things you love and stick them on a Christmas tree instead
+  of ornaments.'
+emotion:
+- 취향
+- 아기자기
+use_when:
+- 올해 가장 많이 먹은 간식을 트리에 모아 볼 때
+- 책 좋아하는 친구가 표지로 트리를 채울 때
+- 갖고 싶은 선물을 가족에게 은근히 알릴 때
+- 친구들과 서로의 취향 트리를 맞혀 볼 때
+use_when_en:
+- When you hang this year's most-eaten snacks on a tree
+- When a book lover fills a tree with covers
+- When you hint at wished-for gifts to your family
+- When friends guess whose taste tree is whose
+avoid:
+- 남이 찍은 물건 사진을 허락 없이 쓰기
+- 트리를 비워 둔 채 참여 유도 한 줄 없이 올리기
+- 연말이 지난 뒤에 쓰기(시즌 밈)
+avoid_en:
+- Using item photos whose source is unclear
+- Posting an empty tree with no line inviting people to join in
+- Using it after the year-end season (it's a seasonal meme)
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 빈 트리에 물건이 하나씩 붙게 하고 가장 아끼는 것은 꼭대기에 마지막으로 올린다.
+  example:
+    situation: 12월 취향 정리
+    text: 나만의 크리스마스 트리
+    situation_en: Sorting my December favorites
+    text_en: My own Christmas tree
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 크리스마스
+  - 취향
+  - 최애템
+  - 화장품
+  - 책
+  - 연말
+  - 선물 추천
+  - 참여형
+  see:
+  - 크리스마스 트리
+  - 오너먼트
+  - 사진
+  topic:
+  - 명절·기념일
+  - 인터넷 문화
+  - 패션·외모
+  from:
+  - 인스타그램
+  find:
+  - 내 취향 트리
+  - 트리 그림에 사진 붙이기
+  - 오너먼트 대신 물건
+  - 크리스마스 꾸미기
+  - 좋아하는 물건 모음
+  - 콜라주 트리
+  - 연말 인스타 유행
+  - 나만의 트리 만들기
+variants:
+- text: My Kind of Christmas Tree 🎄
+  note: 아일랜드 치과 쇼츠 제목, 치과식 취향 트리
+  text_en: My Kind of Christmas Tree 🎄
+  note_en: Short title from an Irish dental clinic doing its own version
+  src: https://www.youtube.com/watch?v=2g5R7nUTDd4
+  best: true

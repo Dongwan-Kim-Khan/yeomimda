@@ -1,0 +1,145 @@
+id: i-cha-neun-je-geomnida
+name:
+  ko: 이 차는 이제 제 겁니다
+  en: null
+aliases:
+- 도둑 기자
+- 괴도 기자
+- 이 ~는 이제 제 겁니다
+- 동료 기자 제 겁니다
+kind: scene
+origin:
+  region: kr
+  source: MBC 뉴스데스크(2011-09-06) 차량 명의 도용 보도
+  year: 2011
+  who: MBC 기자
+  line: 이 차는 이제 제 겁니다, 제 마음대로 팔 수 있는 겁니다.
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EC%9D%B4%20%EC%B0%A8%EB%8A%94%20%EC%9D%B4%EC%A0%9C%20%EC%A0%9C%20%EA%B2%81%EB%8B%88%EB%8B%A4
+fetch:
+  query:
+  - 이 차는 이제 제 겁니다 MBC
+  urls:
+  - url: https://www.youtube.com/watch?v=FPEV7FmFwAM
+    start: '1:23.3'
+    end: '1:29.8'
+    note: 2011-09-06 MBC 뉴스데스크의 차량담보 대출 단독 보도를 그대로 올린 비공식 영상(2분 12초). 83.8~89.3초에 '이 차는 이제 제 겁니다'로 시작하는 대목이 나옴.
+  local: null
+meaning: 뉴스에서 나온 뜻밖의 당당한 선언
+explain: 2011년 MBC 〈뉴스데스크〉의 차량 명의 도용 보도에서 기자가 한 대사 '이 차는 이제 제 겁니다'. 남의 것을 당당하게 자기 것이라고 우길 때 쓴다.
+meaning_en: '''This car is mine now'' — an unexpectedly confident declaration from a news clip.'
+emotion:
+- 당당
+- 웃김
+use_when:
+- 남의 것을 가져올 때 자막
+- 친구가 빌려 간 물건을 당당하게 자기 거라고 우길 때
+- 형이 입던 옷을 슬쩍 내 옷으로 만들어 버릴 때
+- 남은 치킨 마지막 한 조각을 내 것이라 선언할 때
+use_when_en:
+- Caption when taking something that isn't yours
+- When a friend boldly claims what they borrowed as theirs
+- When you quietly turn your sibling's clothes into your own
+- When you declare the last piece of chicken as yours
+avoid:
+- 진짜 절도·명의 도용 사건에 쓰기
+- MBC 뉴스 원본을 공모전·광고 영상에 그대로 쓰기(저작권)
+- 문장 앞뒤를 바꿔 어색하게 읽기
+avoid_en:
+- Real theft or identity fraud cases
+- The original MBC news clip in contest or ad videos
+- Swapping the word order so it reads awkwardly
+swap:
+  keep:
+  - 선언 문장
+  change:
+  - '"이 ○○는 이제 제 겁니다" 대상'
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초, 원음. 남의 것을 가져오는 컷 직후에 선언 문장이 닿게 시작점을 맞추거나, 문구만 자막으로 올린다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 뉴스 원본이에요. 기자 얼굴이 나오는 장면보다 문구만 쓰는 쪽이 안전해요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 배현진(당시 앵커)
+  - 조명아 기자(2019 후속 보도)
+  works:
+  - MBC 뉴스데스크(2011-09-06)
+  - MBC 뉴스데스크 '다시 간다' 후속 보도(2019-12-25)
+  - GTA 시리즈(패러디)
+  - 월드 오브 워크래프트(업적 패러디)
+  situations:
+  - 도둑질
+  - 무단 점유
+  - 내 것 선언
+  - 차
+  - 남의 물건 가로채기
+  - 당당함
+  - 무단승차
+  - 물건 챙김
+  see:
+  - 자동차
+  - 기자
+  - 뉴스
+  topic:
+  - 뉴스
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - MBC 뉴스데스크
+  - 뉴스데스크
+  find:
+  - 이 차는 내 거
+  - 당당한 소유 선언
+  - 뉴스 기자 멘트
+  - 남의 것을 내 것으로
+  - 도둑 기자
+  - 빌려간 물건 내 거라 우김
+  - 뉴스에서 나온 웃긴 말
+variants:
+- text: 핑크빈은 이제 제 차지입니다
+  note: 메이플스토리 카오스 핑크빈 단독 격파 업적
+  src: https://namu.wiki/w/%EC%9D%B4%20%EC%B0%A8%EB%8A%94%20%EC%9D%B4%EC%A0%9C%20%EC%A0%9C%20%EA%B2%81%EB%8B%88%EB%8B%A4
+  text_en: Pink Bean is mine now
+  note_en: MapleStory Chaos Pink Bean solo-kill achievement
+- text: 이 사탕은 이제 내 거!
+  note: 소녀전선 2017-11 이벤트 명·코스튬 명
+  src: https://namu.wiki/w/%EC%9D%B4%20%EC%B0%A8%EB%8A%94%20%EC%9D%B4%EC%A0%9C%20%EC%A0%9C%20%EA%B2%81%EB%8B%88%EB%8B%A4
+  text_en: This candy is mine now!
+  note_en: Girls' Frontline event and costume name (2017-11)
+- text: 이 케이크는 제 겁니다
+  note: 스타크래프트 2 6주년 드립
+  src: https://namu.wiki/w/%EC%9D%B4%20%EC%B0%A8%EB%8A%94%20%EC%9D%B4%EC%A0%9C%20%EC%A0%9C%20%EA%B2%81%EB%8B%88%EB%8B%A4
+  best: true
+  text_en: This cake is mine now
+  note_en: StarCraft 2 6th-anniversary joke
+- text: 이 금은 이제 제 겁니다
+  note: JTBC 뉴스룸 패러디
+  src: https://namu.wiki/w/%EC%9D%B4%20%EC%B0%A8%EB%8A%94%20%EC%9D%B4%EC%A0%9C%20%EC%A0%9C%20%EA%B2%81%EB%8B%88%EB%8B%A4
+  text_en: This gold is mine now
+  note_en: JTBC Newsroom parody
+- text: 이 땅은 이제 제 겁니다
+  note: 깃발 꽂아 점령 선언 비유
+  src: https://namu.wiki/w/%EC%9D%B4%20%EC%B0%A8%EB%8A%94%20%EC%9D%B4%EC%A0%9C%20%EC%A0%9C%20%EA%B2%81%EB%8B%88%EB%8B%A4
+  text_en: This land is mine now
+  note_en: Metaphor for planting a flag to claim land
+- text: 이 미사일은 이제 제 겁니다. 제 마음대로 쏠 수 있는 겁니다
+  note: 카운터 스트라이크 온라인 패러디
+  src: https://namu.wiki/w/%EC%9D%B4%20%EC%B0%A8%EB%8A%94%20%EC%9D%B4%EC%A0%9C%20%EC%A0%9C%20%EA%B2%81%EB%8B%88%EB%8B%A4
+  text_en: This missile is mine now. I can fire it however I want
+  note_en: Counter-Strike Online parody

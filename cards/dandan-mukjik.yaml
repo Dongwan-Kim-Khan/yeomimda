@@ -1,0 +1,108 @@
+id: dandan-mukjik
+name:
+  ko: 단단 묵직
+  en: Dandan Mukjik (Solid & Heavy)
+aliases:
+- 단묵
+- 묵직이
+kind: line
+origin:
+  region: kr
+  source: 괴물쥐 유튜브·방송 (리그 오브 레전드 부계정 닉네임)
+  year: 2023
+  who: 괴물쥐
+  line: 단단묵직
+  look: 챔피언 선택 화면 아래 캠에서 스트리머가 자막 '단단묵직이기 때문에'와 함께 웃으며 말하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EA%B4%B4%EB%AC%BC%EC%A5%90/%EC%9C%A0%ED%96%89%EC%96%B4
+  src2: https://talk.op.gg/s/lol/free/5873243/%EB%B6%80%EC%BA%90%EB%A1%9C%20%ED%81%AC%EC%82%B0%ED%85%8C%20%EC%9E%90%EC%A3%BC%ED%95%98%EB%8A%94%EB%8D%B0%20%EC%99%9C%20%EC%9E%90%EA%BE%B8%20%EB%AC%B5%EC%A7%81~%20%EC%9D%B4%EB%9F%AC%EB%82%98%20%ED%96%88%EB%84%A4..
+fetch:
+  query:
+  - 괴물쥐 단단묵직
+  - 묵직이가 쓰러지지 않아
+  urls:
+  - url: https://www.youtube.com/watch?v=sCMRMFavgro
+    start: '6:32.2'
+    end: '6:36.3'
+    note: '''단묵은 저런 욕에 안 긁힙니다. 단단묵직이기 때문에''라고 말하는 장면'
+  local: null
+meaning: 탱커처럼 단단하고 묵직하게 버티는 모습을 일컫는 말
+explain: 스트리머 괴물쥐가 〈리그 오브 레전드〉 탑에서 크산테를 주로 하던 부계정 닉네임이다. 이후 크산테를 상징하는 별명이자 유행어가 됐다. 끄떡없이 버티거나 멋지게 해낸 사람을 추켜세울 때
+  쓴다.
+meaning_en: A catchphrase from streamer Goemuljwi's League of Legends smurf account name, used to describe someone
+  or something tanky, sturdy, and unshakable.
+emotion:
+- 든든함
+- 웃김
+- 자신감
+use_when:
+- 게임에서 탱커로 상대 공격을 다 받아내고 살아남았을 때
+- 지하철 출퇴근길 인파 속에서도 밀리지 않고 자리를 지켰을 때
+- 조별과제 마감 전 혼자 묵묵히 자료를 정리해 냈을 때
+- 휴대폰 케이스를 바꿔서 떨어뜨려도 흠집 하나 없을 때
+use_when_en:
+- When you soak up all the enemy damage as a tank and survive in a game
+- When you hold your spot on a packed subway without getting pushed
+- When you calmly organize all the slides alone before a group deadline
+- When you swap to a rugged phone case and a drop leaves no scratch
+avoid:
+- 타인의 체형이나 외모를 조롱하는 맥락
+- 게임 방송 영상을 허락 없이 상업 광고에 그대로 쓰기
+avoid_en:
+- Mocking someone's body type or appearance
+- Reusing the livestream clip directly in commercial ads without permission
+swap:
+  keep:
+  - '''단단묵직''이라는 네 글자 어감'
+  change:
+  - 버티는 대상이나 상황
+edit:
+  layout: band
+  sec: 4.0
+  audio: none
+  note: 클립을 쓸 때는 약 4초로 자르고, 탱커가 버티는 화면이나 무표정 리액션 뒤에 붙인다.
+  example:
+    situation: 친구가 3일 밤새고도 멀쩡히 출근했을 때
+    text: 진짜 단단묵직하네
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 말 자체는 쓰기 편하지만, 방송 클립 화면과 음성은 저작권이 스트리머에게 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 괴물쥐
+  - 크산테
+  works:
+  - 리그 오브 레전드
+  situations:
+  - 방어
+  - 버팀
+  - 게임
+  - 칭찬
+  see:
+  - 챔피언 선택창
+  - 안경 쓴 스트리머
+  - 자막
+  topic:
+  - 게임
+  - 유튜버·스트리머
+  - 말투·대사
+  from:
+  - 괴물쥐
+  - 리그 오브 레전드
+  find:
+  - 크산테 별명
+  - 괴물쥐 부계정 닉네임
+  - 단단하고 묵직하다 밈
+  - 롤 탱커 유행어

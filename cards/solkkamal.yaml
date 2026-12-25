@@ -1,0 +1,111 @@
+id: solkkamal
+name:
+  ko: 솔까말
+  en: Honestly speaking (TBH)
+aliases:
+- 솔까
+- 솔직히 까놓고 말해서
+- TBH
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 등에서 많이 쓰이던 줄임말
+  year: null
+  who: null
+  line: 솔직히 까놓고 말해서
+  look: 말머리 한 줄. 속마음을 터놓기 전에 붙이는 "솔까말".
+  verified: web
+  src: https://namu.wiki/w/%EC%86%94%EA%B9%8C%EB%A7%90
+  src2: https://slangdunk.com/ko/w/ko/%EC%86%94%EA%B9%8C%EB%A7%90
+fetch:
+  query:
+  - 솔까말 뜻
+  - 솔까말 유래
+  urls: []
+  local: null
+meaning: '''솔직히 까놓고 말해서''를 줄인 말'
+explain: '''솔직히 까놓고 말해서''의 앞 글자를 딴 말이다. 디시인사이드 같은 커뮤니티에서 많이 썼다. 돌려 말하지 않고 본심을 꺼내기 직전에 문장 맨 앞에 쓴다.'
+meaning_en: Short for 'honestly, laying it all out' — like 'TBH', added before saying what you really think.
+emotion:
+- 솔직함
+- 비교
+- 핀잔
+use_when:
+- 솔직한 의견·평가를 꺼내기 직전 자막
+- '"솔까말 ~~ 아니냐?" 질문형 훅'
+- 영어 tbh와 같은 쓰임
+use_when_en:
+- Caption right before an honest opinion
+- 'Question hook: ''TBH, isn''t it ~?'''
+- Used just like English 'tbh'
+avoid:
+- 남을 비하하는 의견을 "솔직히"로 포장하기
+avoid_en:
+- Wrapping put-downs of others in 'honestly'
+swap:
+  keep:
+  - 말머리로 쓰는 위치
+  - '"솔까말" 줄임 형태'
+  change:
+  - 뒤에 이어지는 의견 내용
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: null
+  example:
+    situation: 솔까말 학식 이 가격이면 괜찮지 않냐
+    text: 솔까말
+    situation_en: 솔까말, cafeteria food at this price isn't bad, right?
+    text_en: 솔까말 (TBH)
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 의견 말머리
+  - 솔직 후기
+  - 평가
+  - 비교
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  - 인터넷 문화
+  find:
+  - 속마음 말하기 전
+  - 솔직히 말하면
+  - 까놓고 말해서
+  - 말머리 줄임말
+  - 진심 털어놓기
+  - 솔직하게 말할게
+  - TBH
+variants:
+- text: 홍준용 강의는 솔까말 내 열등감때문에 못듣겠다
+  note: '디시 수능 인강 갤러리 글 제목: 속마음 털어놓는 말머리'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=csatlecture&no=675963
+  best: true
+  text_en: 솔까말 (honestly), I can't take Hong Jun-yong's lectures because of my inferiority complex
+  note_en: DC Inside online-lecture board title; a frank opener
+- text: 솔까말 원더걸스보다는 소녀시대 아니냐?
+  note: 나무위키 예문
+  src: https://namu.wiki/w/%EC%86%94%EA%B9%8C%EB%A7%90
+  text_en: 솔까말 (honestly), isn't Girls' Generation better than Wonder Girls?
+  note_en: Namuwiki example sentence
+- text: 솔까말 예시 준 사람 아재 아니냐?
+  note: 나무위키에 실린 예
+  src: https://namu.wiki/w/%EC%86%94%EA%B9%8C%EB%A7%90
+  text_en: 솔까말 (honestly), isn't whoever gave this example an old guy?
+  note_en: Example sentence from Namuwiki

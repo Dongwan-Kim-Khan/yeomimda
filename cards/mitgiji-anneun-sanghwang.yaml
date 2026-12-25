@@ -1,0 +1,137 @@
+id: mitgiji-anneun-sanghwang
+name:
+  ko: 믿기지 않는 상황이 펼쳐졌습니다
+  en: null
+aliases:
+- 카타르 개그슛
+- 카타르 예능축구
+- Qatarstrophe
+- 카타르산 의족
+- 믿기지 않는 상황
+kind: scene
+origin:
+  region: kr
+  source: 2010 광저우 아시안게임 축구 16강 카타르 vs 우즈베키스탄, 정병문 캐스터 중계
+  year: 2010
+  who: 정병문 캐스터
+  line: 믿기지 않는 상황이 펼쳐졌습니다
+  look: '축구 중계 화면: 골문 앞 빈 골대를 앞에 두고 골대를 맞히는 카타르 선수(파하드 할판)'
+  verified: checked
+  src: https://namu.wiki/w/%EB%AF%BF%EA%B8%B0%EC%A7%80%20%EC%95%8A%EB%8A%94%20%EC%83%81%ED%99%A9%EC%9D%B4%20%ED%8E%BC%EC%B3%90%EC%A1%8C%EC%8A%B5%EB%8B%88%EB%8B%A4
+fetch:
+  query:
+  - 카타르 우즈베키스탄 광저우 아시안게임 골대 믿기지 않는 상황
+  - 정병문 캐스터 믿기지 않는 상황이 펼쳐졌습니다
+  urls:
+  - url: https://www.youtube.com/watch?v=WPMYtzVJNOw
+    start: '0:00.0'
+    end: '0:15.0'
+    note: 개인 채널 '믿기지 않는 상황이 펼쳐졌습니다'(28초, 2023-12-08, MBC HD 로고가 보이는 방송 화면).
+  local: null
+meaning: 있을 수 없는 허무한 실수를 본 중계진의 말
+explain: 2010 광저우 아시안게임 카타르 대 우즈베키스탄 중계에서 빈 골대 앞 카타르 선수가 골대를 맞히자 캐스터가 한 말. 쉬운 걸 놓친 허무한 실수를 볼 때 쓴다.
+meaning_en: '''An unbelievable situation has unfolded'' — a commentator''s line on seeing an absurdly silly mistake.'
+emotion:
+- 어이없음
+- 허탈
+use_when:
+- 쉬운 걸 놓친 실수 장면에 자막·소리
+- 믿기 힘든 허무한 상황
+- 공강 풋살에서 빈 골대 앞에서 헛발질할 때
+- 문제집 마지막 쉬운 문제를 틀렸을 때
+- 너무 쉬운 걸 놓친 친구를 지켜보는 장면
+use_when_en:
+- Caption or sound for missing something easy
+- Unbelievably deflating situations
+- When you whiff in front of an empty goal at free-period futsal
+- When you miss the easiest last question in the workbook
+- A scene of watching a friend miss something way too easy
+avoid:
+- 진짜 사고·부상 장면에 쓰기
+- 중계 영상을 공모전·광고 영상에 그대로 쓰기(저작권)
+- 실존 선수를 조롱하는 맥락에 쓰기
+avoid_en:
+- Using it on real accident or injury scenes
+- Using the broadcast footage in contest entries or ads
+- Using it in a context that mocks a real player
+swap:
+  keep:
+  - '''믿기지 않는 상황이 펼쳐졌습니다'' 중계 톤'
+  change:
+  - 상황 자막
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초, 원음. 쉬운 걸 놓친 컷에 중계 톤이 닿게 시작점을 맞춘다.
+  example:
+    situation: 다 푼 시험지에 이름 안 씀
+    text: 믿기지 않는 상황이 펼쳐졌습니다
+    situation_en: No name on a fully solved exam paper
+    text_en: An unbelievable situation has unfolded
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 스포츠 중계 영상이라 저작권이 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 정병문(캐스터)
+  - 파하드 할판(칼판)
+  - 티무르 주라예프
+  - 알리 자랄라
+  - 이반 나가예프
+  works:
+  - 2010 광저우 아시안게임 축구 16강 카타르 vs 우즈베키스탄
+  - MBC SPORTS+ 중계
+  situations:
+  - 어이없는 실수
+  - 골 놓침
+  - 결정적 기회 날림
+  - 허무
+  - 축구 중계
+  - 설마 했던 일
+  see:
+  - 축구선수
+  - 골대
+  - 축구장
+  topic:
+  - 축구
+  - 뉴스
+  - 코미디
+  from:
+  - 아시안게임
+  - MBC
+  find:
+  - 빈 골대 놓침
+  - 허무한 실수
+  - 카타르 개그슛
+  - 축구 중계 명장면
+  - 골대 맞힌 선수
+  - 있을 수 없는 일
+  - 어이없는 슛
+  - 아나운서 외침
+variants:
+- text: '[러시 & 크래시] 믿기지 않는 상황이 펼쳐졌습니다 #고전게임 #오락실게임'
+  note: 오락실 고전 게임 플레이 영상 제목
+  src: https://www.youtube.com/watch?v=DVXUc-zR0Ek
+  best: true
+  text_en: '[Rush & Crash] 믿기지 않는 상황이 펼쳐졌습니다 (An unbelievable situation has unfolded) #retrogames #arcade'
+  note_en: Title of a classic arcade game play video
+- text: 믿기지 않는 상황이 펼쳐졌습니다 (이 결정적인 기회, 아무도 없는 무인지경…)
+  note: 원 중계 멘트(교체 투입 파하드 선수가 무인지경에서 골대를 맞힘)
+  src: https://namu.wiki/w/%EB%AF%BF%EA%B8%B0%EC%A7%80%20%EC%95%8A%EB%8A%94%20%EC%83%81%ED%99%A9%EC%9D%B4%20%ED%8E%BC%EC%B3%90%EC%A1%8C%EC%8A%B5%EB%8B%88%EB%8B%A4
+  use: false
+- text: Qatarstrophe
+  note: 영국 더 선이 catastrophe와 합쳐 붙인 이름
+  src: https://namu.wiki/w/%EB%AF%BF%EA%B8%B0%EC%A7%80%20%EC%95%8A%EB%8A%94%20%EC%83%81%ED%99%A9%EC%9D%B4%20%ED%8E%BC%EC%B3%90%EC%A1%8C%EC%8A%B5%EB%8B%88%EB%8B%A4
+  use: false

@@ -1,0 +1,106 @@
+id: geoneomulnyeo
+name:
+  ko: 건어물녀·초식남
+  en: Himono-onna / Herbivore man
+aliases:
+- 건어물녀
+- 초식남
+- 히모노온나
+- 초식계 남자
+kind: line
+origin:
+  region: global
+  source: 일본 만화·드라마 〈호타루의 빛〉 / 칼럼
+  year: null
+  who: 아메미야 호타루(아야세 하루카 분)
+  line: 건어물녀·초식남
+  look: (말뿐인 신조어)
+  verified: web
+  src: https://namu.wiki/w/%EA%B1%B4%EC%96%B4%EB%AC%BC%EB%85%80
+  src2: https://www.joongang.co.kr/article/3689732
+fetch:
+  query:
+  - 건어물녀 초식남 뜻
+  - 호타루의 빛 건어물녀
+  urls: []
+  local: null
+meaning: 연애보다 혼자만의 편안한 삶을 택한 남녀 유형
+explain: 일본에서 건너온 두 말이다. 건어물녀는 〈호타루의 빛〉 주인공처럼 집에선 추리닝 차림으로 늘어져 연애에 무심한 여성, 초식남은 2006년 일본 칼럼니스트 후카자와 마키가 만든 말로 연애에
+  소극적인 남성을 뜻한다. 혼자 쉬는 생활을 즐기는 모습을 말할 때 쓴다.
+meaning_en: A pair of Japanese-origin labels for adults who prefer solo comfort and hobbies over chasing romance.
+emotion:
+- 공감
+- 자조
+- 여유
+use_when:
+- 금요일 밤 소개팅 대신 추리닝 입고 집에서 넷플릭스 정주행을 택할 때
+- 평일엔 회사에서 꾸미고 다니다 퇴근하자마자 바닥과 한 몸이 될 때
+- 썸 타는 과정이 피곤해서 그냥 주말에 혼자 프라모델만 조립할 때
+- 카톡 알림을 꺼 두고 반려묘와 조용히 낮잠 자는 휴일이 제일 좋을 때
+use_when_en:
+- Choosing sweatpants and streaming at home over a Friday blind date
+- Collapsing on the living room floor after looking sharp at the office all day
+- Skipping dating drama to build model kits alone on the weekend
+- Muting notifications so you can nap quietly with your cat all afternoon
+avoid:
+- 연애나 결혼을 안 하는 개인을 문제 삼아 비아냥대는 편집
+- 특정 성별을 싸잡아 무기력하다고 깎아내리는 논평
+avoid_en:
+- Mocking people who choose not to date or marry
+- Generalizing an entire gender as lazy or unmotivated
+swap:
+  keep:
+  - 건어물녀·초식남 대비 구도
+  change:
+  - 퇴근·주말의 집순이·집돌이 습관
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 밖에서의 멀쩡한 모습과 집 안의 늘어진 모습을 반으로 나눠 비교하면 뜻이 바로 보인다.
+  example:
+    situation: 회사에서 깔끔한 정장 입고 일하다 집 오자마자 머리 질끈 묶을 때
+    text: 오늘도 완벽한 건어물녀 모드
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2009'
+risk:
+  level: low
+  note: 사회·문화 유행어 자체는 저작권 제한 없이 인용할 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 아메미야 호타루
+  - 아야세 하루카
+  - 히우라 사토루
+  works:
+  - 호타루의 빛
+  situations:
+  - 집순이
+  - 비연애
+  - 퇴근 후
+  - 휴식
+  see:
+  - 자막
+  - 텍스트
+  topic:
+  - 줄임말·신조어
+  - 일본 밈
+  - 연애
+  - 드라마
+  from:
+  - 호타루의 빛
+  - 해외
+  find:
+  - 집에서 추리닝 입고 맥주 마시는 여자 용어
+  - 연애 안 하는 온순한 남자 일본어
+  - 육식남 반대말
+  - 히모노온나 한국어

@@ -1,0 +1,126 @@
+id: dicaprio-pointing
+name:
+  ko: 가리키는 디카프리오
+  en: Leonardo DiCaprio Pointing
+aliases:
+- 원스 어폰 어 타임 인 할리우드 손가락
+- Pointing Rick Dalton
+- Pointing Leonardo DiCaprio
+- Leo Pointing
+- Leonardo Dicaprio Pointing Meme
+kind: scene
+origin:
+  region: global
+  source: 영화 원스 어폰 어 타임 인 할리우드
+  year: 2019
+  who: 레오나르도 디카프리오
+  line: null
+  look: 노란 셔츠 디카프리오가 소파에서 맥주 들고 화면을 손가락질
+  verified: checked
+  src: https://knowyourmeme.com/memes/pointing-rick-dalton
+  src2: null
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=Qu4pYvGBp5s
+    start: '0:00.5'
+    end: '0:03.5'
+    note: 원스 어폰 어 타임 인 할리우드(2019)에서 릭이 TV를 보며 손가락질하는 5초 클립. 영화 공식 클립은 아님.
+  - url: https://media.giphy.com/media/kd9BlRovbPOykLBMqX/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Leonardo Dicaprio Look GIF by Once Upon A Time In Hollywood'
+  local: null
+meaning: 아는 게 나와서 반가워 가리킴
+explain: 영화 〈원스 어폰 어 타임 인 할리우드〉에서 노란 셔츠의 디카프리오가 소파에서 맥주를 들고 화면을 가리키는 장면. 아는 장소나 사람이 나와 반가울 때 쓴다.
+meaning_en: DiCaprio pointing at the screen — excited to recognize something you know.
+emotion:
+- 반가움
+- 알아봄
+use_when:
+- 아는 장소·밈·사람이 나왔을 때
+- 유튜브에서 내가 아는 가게가 화면에 나올 때
+- 드라마 배경이 우리 동네라는 걸 알아봤을 때
+- 영상 속 지나가는 사람이 아는 사람인 걸 알아챘을 때
+use_when_en:
+- When a place, meme or person you know shows up
+- When a shop you know shows up in a YouTube video
+- When you realize the drama's backdrop is your own neighborhood
+- When you spot someone you know walking by in a video
+avoid:
+- 영화 원본 장면을 길게 쓰기(저작권)
+- 아는 대상이 나오지 않은 장면에 쓰기
+- 실존 배우를 조롱하는 연출
+avoid_en:
+- Using the original movie scene for long (copyright)
+- Using it on a scene with nothing familiar to recognize
+- Staging it to mock the real actor
+swap:
+  keep:
+  - 손가락질 동작
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 아는 장소·밈이 나온 직후 컷에 손가락질 동작을 박에 맞춘다. 소리 없음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권이 있어요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 레오나르도 디카프리오
+  - 릭 달튼
+  - 브래드 피트(클리프 부스)
+  works:
+  - 원스 어폰 어 타임 인 할리우드(2019)
+  - 드라마 F.B.I(극중 극)
+  situations:
+  - 알아봄
+  - 반가움
+  - 디테일 발견
+  - 오타쿠 반응
+  - 영화 속 장면 인식
+  - 덕후 포인트
+  see:
+  - 남자
+  - 손가락질
+  - 맥주
+  - 소파
+  - TV
+  topic:
+  - 영화
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 원스 어폰 어 타임 인 할리우드
+  find:
+  - 화면 가리키는 남자
+  - TV 보고 손가락질
+  - 아는 거 나와서 반가움
+  - 맥주 든 아저씨
+  - 노란 셔츠 남자
+  - 어 저거 나야
+  - 소파에서 가리키기
+  - 반가워서 가리킴
+variants:
+- text: when someone says the title of the movie in the movie
+  note: 2020-04-05 트윗(43만 좋아요), 영화 속에서 영화 제목이 불릴 때
+  src: https://knowyourmeme.com/memes/pointing-rick-dalton
+  best: true
+  note_en: '2020-04-05 tweet (430K likes): when the movie says its own title'
+- text: when I notice the timeline changes in Little Women
+  note: 2020-02-07 트윗, 가장 이른 밈 사용 사례
+  src: https://knowyourmeme.com/memes/pointing-rick-dalton
+  note_en: 2020-02-07 tweet, earliest known use

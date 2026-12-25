@@ -1,0 +1,119 @@
+id: hangugeul-musihaji
+name:
+  ko: 다시는 한국을 무시하지 마라
+  en: Never Ignore Korea Again
+aliases:
+- 앤디 다시는 한국을 무시하지 마라
+- 두 아내 앤디
+- 다시는 ○○을 무시하지 마라
+kind: scene
+origin:
+  region: kr
+  source: SBS 일일드라마 〈두 아내〉 (2009)
+  year: 2009
+  who: 윤남준(앤디 분)
+  line: 다시는 한국을 무시하지 마라
+  look: 유원지 사격장 앞에서 앤디가 외국인 일행을 향해 비장하게 영어로 일침을 놓는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%8B%A4%EC%8B%9C%EB%8A%94%20%ED%95%9C%EA%B5%AD%EC%9D%84%20%EB%AC%B4%EC%8B%9C%ED%95%98%EC%A7%80%20%EB%A7%88%EB%9D%BC
+  src2: https://www.ppss.kr/news/articleView.html?idxno=197839
+fetch:
+  query:
+  - 다시는 한국을 무시하지 마라
+  - 두 아내 앤디
+  urls:
+  - url: https://www.youtube.com/watch?v=hRurVZ69jbA
+    start: '1:47.0'
+    end: '2:03.5'
+    note: SBS 〈두 아내〉에서 윤남준(앤디 분)이 김연아·박지성을 들며 외국인에게 일침을 놓는 장면
+  local: null
+meaning: 과한 애국 연출을 비꼬거나 장난스럽게 자랑할 때 쓰는 밈
+explain: 2009년 SBS 드라마 〈두 아내〉에서 앤디가 사격장 외국인에게 김연아와 박지성까지 들먹이며 따지는 장면에서 나온 말이다. 영화 〈러브 액츄얼리〉 연설을 따라 했는데 어색해 국뽕 짤이
+  됐고, 2013년 패러디가 유행했다. 과장된 자부심을 놀리거나 뽐낼 때 쓴다.
+meaning_en: A cheesy 2009 Korean drama speech (parodying Love Actually) used ironically to mock over-the-top nationalism
+  or playfully boast.
+emotion:
+- 오글거림
+- 과장
+- 풍자
+use_when:
+- 한국 음식이나 게임이 해외에서 소소하게 화제가 됐을 때
+- 별것 아닌 내기에서 이기고 과장되게 자부심을 뽐낼 때
+- 친구 모임이나 학교 학과가 무시당했다가 만회했을 때
+- 지나치게 오글거리는 애국 홍보 문구를 장난스럽게 놀릴 때
+use_when_en:
+- When Korean food or games go slightly viral overseas
+- When dramatically flexing after winning a tiny bet
+- When your school club or major proves everyone wrong
+- When poking fun at overly cheesy patriotic marketing
+avoid:
+- 실제 외교 갈등이나 혐오 표현이 섞인 영상
+- 드라마 장면을 허가 없이 상업 광고에 그대로 쓰는 일
+avoid_en:
+- Real diplomatic disputes or hateful content
+- Using the drama footage in commercial ads without permission
+swap:
+  keep:
+  - 비장하게 읊는 자랑 목록
+  - '''다시는 ○○을 무시하지 마라'' 마무리'
+  change:
+  - 자랑하는 대상(국가·학과·팀)
+  - 앞에 늘어놓는 업적
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 드라마 자막이 흐릿하니 '다시는 ○○을 무시하지 마라' 굵은 자막을 새로 얹는다.
+  example:
+    situation: 우리 동네 떡볶이 집이 방송에 잠깐 나왔을 때
+    text: 다시는 우리 동네를 무시하지 마라
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2013-05
+risk:
+  level: high
+  note: 드라마 방송 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 앤디
+  - 김연아
+  - 박지성
+  works:
+  - 두 아내
+  - 러브 액츄얼리
+  situations:
+  - 국뽕
+  - 과장 자랑
+  - 풍자
+  - 오글거림
+  see:
+  - 사격장
+  - 남자 배우
+  - 외국인
+  - 방송 자막
+  topic:
+  - 드라마
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 두 아내
+  find:
+  - 앤디 외국인 사격장 짤
+  - 김연아 박지성의 오른발 왼발
+  - 국뽕 대표 드라마 짤
+  - 두 아내 명대사
+variants:
+- text: 비록 나라가 작지만 즐거운 한화와 류현진의 왼팔, 박태환의 오른팔...
+  note: 야구·스포츠 팬들이 온라인에서 바꿔 쓴 패러디 문구
+  src: https://namu.wiki/w/%EB%8B%A4%EC%8B%9C%EB%8A%94%20%ED%95%9C%EA%B5%AD%EC%9D%84%20%EB%AC%B4%EC%8B%9C%ED%95%98%EC%A7%80%20%EB%A7%88%EB%9D%BC
+  text_en: Our country may be small, yet we have Ryu Hyun-jin's left arm...
+  note_en: Community sports parody swapping in Korean athletes

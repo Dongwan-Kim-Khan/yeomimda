@@ -1,0 +1,113 @@
+id: petpet
+name:
+  ko: 쓰담쓰담 (PET THE ○○)
+  en: PET THE PEEPO (Petpet)
+aliases:
+- PET THE PEEPO
+- petpet
+- 펫펫
+kind: image
+origin:
+  region: global
+  source: 트위터 개구리 쓰다듬기 움짤·트위치 BetterTTV 이모티콘
+  year: 2020
+  who: ''
+  line: null
+  look: 위에서 나타난 손이 캐릭터나 사진의 머리를 빠른 속도로 반복해 쓰다듬는 움직이는 짤
+  verified: web
+  src: https://namu.wiki/w/PET%20THE%20PEEPO
+  src2: https://knowyourmeme.com/memes/mmmm-myes-pet-froge
+fetch:
+  query:
+  - PET THE PEEPO
+  - petpet gif
+  - 쓰담쓰담 밈
+  urls: []
+  local: null
+meaning: 귀엽거나 안쓰러운 대상을 손으로 마구 쓰다듬어 주는 움짤 틀
+explain: 2020년 2월 트위터에 올라온 개구리 쓰다듬기 움짤에서 출발했다. 같은 해 5월 트위치 확장 프로그램 BetterTTV에 페페의 얼굴을 쓰다듬는 이모티콘 'PETTHEPEEPO'가 올라오며
+  퍼졌고, 사진만 넣으면 같은 움직임으로 바꿔 주는 제작 사이트도 생겼다. 좋아하는 캐릭터나 지친 친구를 달랠 때 쓴다.
+meaning_en: An animated GIF template showing a rapid petting hand overlaid on a character, pet, or friend's photo
+  to express affection or comfort.
+emotion:
+- 귀여움
+- 응원
+- 장난
+use_when:
+- 시험 끝나고 녹초가 된 친구에게 위로 짤을 보낼 때
+- 반려동물 사진에 격한 애정을 표현하고 싶을 때
+- 최애 캐릭터가 새로 나왔을 때 팬톡방에 올릴 때
+- 실수하고 시무룩해진 팀원을 가볍게 달랠 때
+use_when_en:
+- When sending a comforting GIF to a friend exhausted after exams
+- When showing exaggerated affection for a pet photo
+- When reacting to a new release of your favorite character in a fan chat
+- When playfully cheering up a teammate after a small mistake
+avoid:
+- 동의 없는 지인이나 타인 얼굴 사진을 넣은 움짤 공개 게시
+- 상업 콘텐츠에 페페 등 캐릭터 원본이나 게임 배경음을 그대로 넣기
+avoid_en:
+- Publicly posting petting GIFs made with someone's photo without consent
+- Using original character art or game music tracks in commercial content
+swap:
+  keep:
+  - 위에서 아래로 통통 튀며 쓰다듬는 손 동작
+  - 대상이 납작하게 눌렸다 펴지는 리듬
+  change:
+  - 쓰다듬는 대상 사진·캐릭터
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 1~2초 짧은 루프 움짤로 붙이고, 소리는 〈슈퍼 마리오 월드〉 원곡 대신 가벼운 효과음으로 바꾸면 편하다.
+  example:
+    situation: 야근 마친 동기가 단톡에 한숨을 보냈을 때
+    text: (동기 캐릭터 사진에 손이 쓰다듬는 움짤)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2020-05
+risk:
+  level: mid
+  note: 움짤 틀 자체는 흔히 쓰이지만, 안에 넣는 캐릭터나 사진·배경음 저작권은 따로 확인해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 페페
+  works: []
+  situations:
+  - 위로
+  - 귀여움
+  - 덕질
+  - 장난
+  see:
+  - 손
+  - 쓰다듬기
+  - 움짤
+  - 머리
+  topic:
+  - 영어권 밈
+  - 표정 짤
+  - 캐릭터
+  - 동물
+  - 인터넷 문화
+  from:
+  - 트위터
+  - 트위치
+  find:
+  - 손이 머리 쓰다듬는 움짤
+  - 페페 쓰다듬는 이모티콘
+  - 캐릭터 쓰다듬기 짤 만드는 법
+  - pet the meme
+variants:
+- text: mmmm myes pet froge
+  note: 디스코드·Tenor에 퍼진 초기 개구리 쓰다듬기 문구
+  src: https://knowyourmeme.com/memes/mmmm-myes-pet-froge
+  text_en: mmmm myes pet froge
+  note_en: Early frog-petting GIF caption spread on Discord and Tenor

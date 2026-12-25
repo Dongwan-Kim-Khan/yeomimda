@@ -1,0 +1,128 @@
+id: nae-maeumeun-mwolkka
+name:
+  ko: 진짜 내 마음은 뭘까
+  en: What are my real feelings?
+aliases:
+- 난 네가 참 좋아 근데 네가 너무 싫어
+- 정재혁 원소주
+- 고라파덕 내 마음은 뭘까
+- But However Nevertheless
+- However, but, nevertheless
+kind: scene
+origin:
+  region: kr
+  source: 피식대학 〈05학번이즈백〉 '난생처음 원소주를 마신 대한민국 톱모델의 충격적인 반응'
+  year: 2022
+  who: 정재혁(정재형 분)
+  line: 난 니가 참 좋아. 그런데!!! 니가 너무 싫어. 하지만!!! 널 사랑해. 그러나!!! 널 미워해. However!!! 널 갖고 싶어. But!!! I hate you. Nevertheless!
+    너와 평생 함께하고 싶어. 진짜… 내 마음은 뭘까?
+  look: 베이지 페도라와 검은 정장 차림의 남자가 치킨과 원소주 앞에서 느끼한 표정으로 양가감정을 털어놓는 장면
+  verified: checked
+  src: https://maily.so/trendaword/posts/2qzp8xdwo4x
+  src2: https://www.edaily.co.kr/News/Read?newsId=01239846638860384
+fetch:
+  query:
+  - 피식대학 원소주 정재혁
+  - 진짜 내 마음은 뭘까 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=X0UI_xKc3P8
+    start: '5:24.4'
+    end: '5:30.5'
+    note: 정재혁(정재형 분)이 '너와 평생 함께하고 싶어. 진짜… 내 마음은 뭘까?'라고 말하는 장면
+  local: null
+meaning: 좋고 싫은 감정이 오락가락할 때 쓰는 과장 고백
+explain: 2022년 4월 유튜브 채널 〈피식대학〉의 〈05학번이즈백〉 원소주 편에서 정재형(부캐 정재혁)이 취한 채 내뱉은 대사다. '근데·하지만·그러나'에 이어 'However·But·Nevertheless'로
+  감정을 뒤집다 '진짜… 내 마음은 뭘까?'로 끝낸다. 애증이나 결정 장애가 터져 마음이 오락가락할 때 쓴다.
+meaning_en: An overly dramatic drunken monologue from Psick Univ's 2022 sketch flipping between love and hate with
+  English conjunctions, ending in 'What are my real feelings?'
+emotion:
+- 혼란
+- 애증
+- 오글
+- 웃김
+use_when:
+- 최애가 얼른 컴백했으면 좋겠는데 푹 쉬기도 했으면 할 때
+- 퇴사하고 싶은데 월급날 생각하면 못 그만두겠을 때
+- 운동하러 가기 싫은데 살은 빼고 싶을 때
+- 헤어진 연인이 밉다가도 문득 보고 싶어질 때
+- 게임이 너무 열받는데 다시 큐를 돌리고 있을 때
+use_when_en:
+- When you want your bias to drop a comeback yet also rest
+- When you want to quit your job yet need the paycheck
+- When you hate working out yet want to get fit
+- When you resent an ex yet still miss them out of nowhere
+- When a game makes you rage yet you queue right back up
+avoid:
+- 진짜 진지한 상담이나 갈등 사과 영상
+- 상대방 마음을 가볍게 비하하는 편집
+avoid_en:
+- Sincere counseling or serious apology videos
+- Edits dismissing someone else's genuine feelings
+swap:
+  keep:
+  - 한글·영어 접속사를 번갈아 감정을 뒤집는 흐름
+  - '''진짜… 내 마음은 뭘까?'' 마무리'
+  change:
+  - 서로 부딪히는 두 가지 마음
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 세로 자막으로 한 줄씩 접속사를 강조해 띄우고, 마지막 질문에서 1초 멈춰 여운을 준다.
+  example:
+    situation: 졸업은 하기 싫은데 학교 다니기도 지친 대학생이 올릴 때
+    text: 과제는 하기 싫어. 근데! 학점은 잘 받고 싶어. However! 내일 시험이야. 진짜… 내 마음은 뭘까?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 유튜브 원본 영상과 목소리라 저작권은 제작 채널 피식대학에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 정재형
+  works:
+  - 피식대학
+  - 05학번이즈백
+  situations:
+  - 고민
+  - 덕질
+  - 애증
+  - 결정 장애
+  see:
+  - 페도라
+  - 정장
+  - 치킨
+  - 소주병
+  topic:
+  - 유튜버·스트리머
+  - 코미디
+  - 말투·대사
+  - 덕질
+  from:
+  - 피식대학
+  find:
+  - 근데 하지만 그러나 하우에버 밈
+  - 피식대학 톱모델 원소주 대사
+  - 춤추는 고라파덕 인형 음성
+  - 좋으면서 싫을 때 쓰는 짤
+variants:
+- text: 싫은데 좋아! 진짜 내 마음 뭘까?
+  note: OTT 신작 소개 기사 제목으로 바꿔 쓴 예
+  src: https://www.cineplay.co.kr/ko-kr/articles/7113
+  text_en: I hate it yet love it! What are my real feelings?
+  note_en: Adapted in an entertainment article headline
+- text: “근데! 하지만! 그러나! 하우에버!…진짜 내 마음은 뭘까.”
+  note: 경제지 칼럼 도입부에 인용·축약해 쓴 예
+  src: https://www.edaily.co.kr/News/Read?newsId=01239846638860384
+  text_en: '"But! Yet! However! ... What are my real feelings."'
+  note_en: Condensed quote used in a newspaper column

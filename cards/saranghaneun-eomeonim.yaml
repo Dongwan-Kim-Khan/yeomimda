@@ -1,0 +1,107 @@
+id: saranghaneun-eomeonim
+name:
+  ko: 사랑하는 우리 어머니 상처받게 한 벌
+  en: For hurting my beloved mother, I'll take the punishment (You Are My Destiny)
+aliases:
+- 호세 사랑하는 우리 어머니
+- 발호세 명장면
+- 너는 내 운명 박재정 하트
+kind: scene
+origin:
+  region: kr
+  source: 너는 내 운명 (KBS1 드라마)
+  year: 2008
+  who: 강호세(박재정 분)
+  line: 사랑하는 우리 어머니 상처받게 한 벌, 제가 받을게요.
+  look: 파란 니트의 남자가 머리 위로 손을 올려 하트를 그리며 말하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%84%88%EB%8A%94%20%EB%82%B4%20%EC%9A%B4%EB%AA%85(%EB%93%9C%EB%9D%BC%EB%A7%88)
+  src2: https://gall.dcinside.com/board/view/?id=unmyung&no=33801
+fetch:
+  query:
+  - 너는 내 운명 호세 우리 어머니 상처받게 한 벌
+  urls:
+  - url: https://www.youtube.com/watch?v=CfhDCWblDso
+    start: '0:03.6'
+    end: '0:09.0'
+    note: 호세가 머리 위로 하트를 그리며 '우리 어머니 상처받게 한 벌 제가 받을게요'를 말하는 장면
+  local: null
+meaning: 뜬금없이 하트를 그리며 하는 어색한 효도
+explain: KBS1 일일드라마 〈너는 내 운명〉에서 주인공 호세가 어머니를 달래려고 스스로를 때리다 하트를 그리며 한 말. 뜬금없는 상황과 어색한 연기가 화제가 됐다. 엉뚱하게 사과하거나 과하게
+  아첨할 때 쓴다.
+meaning_en: A man draws a heart over his head and awkwardly offers to take his mother's punishment; used for a cringy
+  over-the-top apology.
+emotion:
+- 어색함
+- 민망
+- 웃김
+use_when:
+- 교수님께 갑자기 과하게 사과 메일을 쓸 때
+- 엄마에게 성적표를 보여 주기 전 일부러 애교를 부릴 때
+- 동아리 선배 앞에서 갑자기 어설프게 충성을 다짐할 때
+- 친구가 낸 잘못을 대신 사과하겠다고 나설 때
+use_when_en:
+- When you suddenly write an over-the-top apology to a professor
+- When you act cute before showing your mom a bad report card
+- When you awkwardly pledge loyalty to a club senior
+- When you volunteer to apologize for a friend's mistake
+avoid:
+- 진짜로 가족에게 사과해야 하는 진지한 자리
+- 출연 배우의 연기를 깎아내리려는 글
+avoid_en:
+- A serious moment when you really must apologize to family
+- Posts meant to put down the actor's performance
+swap:
+  keep:
+  - 어색하게 올리는 하트
+  change:
+  - 사과하는 이유
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 5초 안팎, 원래 소리 그대로. 하트를 그리는 동작부터 끝까지 끊지 않고 쓴다.
+  example:
+    situation: 교수님께 메일로 과하게 사과할 때
+    text: 사랑하는 우리 어머니 상처받게 한 벌, 제가 받을게요
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 방송사가 저작권을 가진 드라마 장면이에요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 박재정
+  - 양금석
+  works:
+  - 너는 내 운명
+  situations:
+  - 사과
+  - 아첨
+  - 어색함
+  - 민망
+  see:
+  - 하트
+  - 파란 니트
+  - 거실
+  - 남자
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 너는 내 운명
+  find:
+  - 머리 위로 하트 그리는 남자
+  - 발호세
+  - 너는 내 운명 짤
+  - 어색한 사과 짤
+  - 박재정 발연기

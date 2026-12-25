@@ -1,0 +1,120 @@
+id: runningman-jamak
+name:
+  ko: 런닝맨 자막 (상황설명·말풍선·궁서체)
+  en: Running Man captions
+aliases:
+- 런닝맨 자막
+kind: format
+origin:
+  region: kr
+  source: 런닝맨 (SBS)
+  year: null
+  who: null
+  line: 룰 설명, 상황 설명, 심리 표현, 이름표 뜯길 때, 아웃 방송, 말풍선, 궁서체 등 자막 종류
+  look: 2020년 최보필 PD 체제 이후 자막만으로도 웃음을 뽑는 센스 있는 스타일
+  verified: web
+  src: https://namu.wiki/w/%EB%9F%B0%EB%8B%9D%EB%A7%A8/%EC%9E%90%EB%A7%89
+fetch:
+  query:
+  - 런닝맨 자막 스타일
+  urls: []
+  local: null
+meaning: 상황 설명을 넘어 웃음을 주는 예능 자막
+explain: 〈런닝맨〉(SBS)의 예능 자막으로, 룰·상황·심리 설명과 말풍선, 궁서체 등 종류가 다양하다. 설명을 넘어 자막만으로 웃기는 스타일이라 영상에 한 줄 자막을 달 때 쓴다.
+meaning_en: Variety-show captions (as in Running Man) that go beyond explaining and add the laughs.
+emotion:
+- 익살
+use_when:
+- 예능 느낌 자막 연출
+- 친구 브이로그에 예능처럼 한 줄 자막을 달아 줄 때
+- 모임 영상에서 누가 먼저 들어오는지 이름표를 붙일 때
+- 여행 영상에 상황을 한 줄로 재밌게 정리할 때
+use_when_en:
+- Variety-show-style captions
+- When you caption a friend's vlog like a variety show
+- When you tag everyone in a group video like a game show
+- When you sum up a trip video in a funny one-liner
+avoid:
+- 방송사 자막 그래픽·글꼴을 그대로 가져다 쓰기(폰트 라이선스)
+- 상황 설명 자막만 길게 늘어놓기
+- 자막 종류를 한 컷에 다 쓰기
+avoid_en:
+- Copying the broadcaster's caption graphics or fonts as is (font license)
+- Lining up only long situation-explaining captions
+- Using every caption type in a single shot
+swap:
+  keep:
+  - 자막 위치·글꼴 다양성
+  change:
+  - 문구
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초. 상황 설명·말풍선·궁서체 같은 자막 한 종류만 골라 박에 맞춰 띄운다. 폰트는 라이선스 확인된 비슷한 글꼴로. 무음.
+  example:
+    situation: 친구 실수 장면
+    text: (궁서체) 진지하다
+    situation_en: A friend's blunder scene
+    text_en: (in formal brush font) Dead serious
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 방송사 그래픽이라 비슷한 스타일만 참고하고, 원본 폰트는 쓸 수 있는지 라이선스를 확인하세요.
+examples: []
+updated: '2026-12-15'
+labels:
+  people:
+  - 최보필 PD
+  - 정철민 PD
+  - 유재석
+  - 지석진
+  - 양세찬
+  - 이광수
+  works:
+  - 런닝맨
+  situations:
+  - 예능 자막
+  - 상황 설명
+  - 놀림
+  - 말풍선
+  - 심리 표현
+  - 편집
+  - 오글거림
+  - 자막 센스
+  see:
+  - 자막
+  topic:
+  - 예능
+  - 말투·대사
+  from:
+  - 런닝맨
+  find:
+  - 예능 자막 스타일
+  - 궁서체 자막
+  - 말풍선 자막
+  - 상황 설명 자막
+  - 웃긴 자막
+  - 룰 설명 자막
+  - 아웃 자막
+variants:
+- text: 못난 놈들도 모이니 즐겁기는 한 듯!
+  note: 2020년 이후 런닝맨 자막 예시. 멤버를 놀리는 자막
+  src: https://namu.wiki/w/%EB%9F%B0%EB%8B%9D%EB%A7%A8/%EC%9E%90%EB%A7%89
+  use: false
+- text: 날고 기어본 적도 없으면서 체력저하로 체념
+  note: 지석진이 이광수에게 '넌 아무리 날고 기어도 나에게는 안 돼' 한 뒤 나온 자막
+  src: https://namu.wiki/w/%EB%9F%B0%EB%8B%9D%EB%A7%A8/%EC%9E%90%EB%A7%89
+  use: false
+- text: 새 우 싸움에 고래 등 터짐
+  note: 양세찬 제기차기 미션 때 자막
+  src: https://namu.wiki/w/%EB%9F%B0%EB%8B%9D%EB%A7%A8/%EC%9E%90%EB%A7%89
+  use: false

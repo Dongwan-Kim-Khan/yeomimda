@@ -1,0 +1,121 @@
+id: its-a-trap
+name:
+  ko: It's a trap! (아크바 제독)
+  en: It's a trap! (Admiral Ackbar)
+aliases:
+- 함정이다 아크바
+- 아크바 제독 밈
+- 스타워즈 함정이다
+- 물고기 제독 짤
+- 이건 함정이다
+kind: scene
+origin:
+  region: global
+  source: '스타워즈 에피소드 6: 제다이의 귀환'
+  year: 1983
+  who: 아크바 제독(캐릭터)
+  line: It's a trap!
+  look: 우주선 지휘실 창가에서 물고기 얼굴을 한 외계인 제독이 눈을 크게 뜨고 외치는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%EA%B8%B0%EC%96%BC%20%EC%95%84%ED%81%AC%EB%B0%94
+  src2: https://knowyourmeme.com/memes/its-a-trap
+fetch:
+  query:
+  - 아크바 제독 함정이다
+  - it's a trap 스타워즈
+  urls:
+  - url: https://www.youtube.com/watch?v=4F4qzPbcFiA
+    start: '0:00.5'
+    end: '0:01.9'
+    note: 아크바 제독이 'It's a trap!'을 외치는 장면
+  local: null
+meaning: 뻔히 보이는 함정이라고 다급하게 경고하는 외침
+explain: '영화 〈스타워즈: 제다이의 귀환〉 엔도 전투에서 아크바 제독이 적의 매복을 알아채고 외친 대사다. 짧고 다급한 말투가 인상적이라 미국 인터넷에서 밈이 됐다. 뻔한 속임수나 미끼를 눈치챘을
+  때 쓴다.'
+meaning_en: Admiral Ackbar's panicked warning when he realizes the ambush, used when you spot an obvious bait or
+  scam.
+emotion:
+- 경고
+- 다급함
+- 당황
+- 웃김
+use_when:
+- '''선착순 한 명에게 치킨 쿠폰''이라는 단톡방 링크를 봤을 때'
+- '''이번 학기 과제 하나도 없음''이라는 수강 후기를 읽었을 때'
+- 친구가 '진짜 안 아파, 한 번만 눌러 봐' 할 때
+- '''무료 체험 후 자동 결제''가 작은 글씨로 적혀 있을 때'
+use_when_en:
+- When you see a group-chat link promising a chicken coupon to the first person
+- When a course review says there's no homework at all this semester
+- When a friend says it really doesn't hurt, just press it once
+- When 'free trial, then auto-billing' shows up in tiny print
+avoid:
+- 성소수자를 놀리는 속어 뜻으로 쓰기
+- 실제 사기 피해자에게 장난으로 던지기
+- 광고·공모전에 영화 장면 그대로 쓰기
+avoid_en:
+- Using the slang sense that mocks LGBTQ people
+- Tossing it jokingly at real scam victims
+- Using the film clip as is in ads or contests
+swap:
+  keep:
+  - 눈을 크게 뜬 다급한 말투
+  - 한 번에 끊어 외치기
+  change:
+  - 눈치챈 함정의 내용
+edit:
+  layout: hero
+  sec: 1.5
+  audio: original
+  note: 1.5초쯤, 원래 소리 그대로. 앞에 수상한 제안을 1초 먼저 보여 준다.
+  example:
+    situation: 단톡방에 '지금 접속하면 무조건 이긴다'는 링크가 올라왔을 때
+    text: It's a trap!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 루카스필름·디즈니에 있어요. 인터넷에는 성소수자를 놀리는 뜻으로도 퍼져 있어서 쓸 때 조심해야 해요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 에릭 바우어스펠드
+  works:
+  - 스타워즈
+  - 제다이의 귀환
+  situations:
+  - 경고
+  - 함정 눈치챔
+  - 속임수
+  - 사기 의심
+  see:
+  - 우주선 창가
+  - 물고기 얼굴 외계인
+  - 흰 제복
+  - 우주 전투
+  topic:
+  - 영화
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 스타워즈
+  find:
+  - 물고기 얼굴 제독 외치는 짤
+  - 함정이다 외치는 외계인
+  - 스타워즈 제독 밈
+  - 속임수 눈치챘을 때 짤
+  - 우주선에서 놀라는 외계인
+variants:
+- text: 함정이다!
+  note: 스타크래프트 2 전투순양함 함장이 공격받을 때 외치는 대사가 이 대사의 패러디
+  src: https://namu.wiki/w/%EA%B8%B0%EC%96%BC%20%EC%95%84%ED%81%AC%EB%B0%94
+  text_en: It's a trap!
+  note_en: The StarCraft II battlecruiser captain's shout when attacked is a parody of this line

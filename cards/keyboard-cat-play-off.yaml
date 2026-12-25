@@ -1,0 +1,121 @@
+id: keyboard-cat-play-off
+name:
+  ko: 키보드 고양이 (Play Him Off)
+  en: Keyboard Cat (Play Him Off)
+aliases:
+- 키보드 캣
+- Keyboard Cat
+- Play him off
+- 건반 치는 고양이
+- 실패 영상 퇴장 음악
+kind: scene
+origin:
+  region: global
+  source: 찰리 슈미트가 1984년에 찍은 고양이 팻소의 건반 연주 영상 (2007년 유튜브 공개)
+  year: 1984
+  who: 찰리 슈미트(촬영자), 고양이 팻소
+  line: null
+  look: 하늘색 옷을 입은 주황 고양이가 앞발로 건반을 두드리듯 연주하는 정면 영상
+  verified: checked
+  src: https://namu.wiki/w/Keyboard%20Cat
+  src2: https://knowyourmeme.com/memes/keyboard-cat
+fetch:
+  query:
+  - 키보드 고양이 밈
+  - keyboard cat play him off
+  urls:
+  - url: https://www.youtube.com/watch?v=DK7CVqbtW0A
+    start: '0:00.3'
+    end: '0:08.0'
+    note: 고양이 팻소가 건반을 연주하는 'Play Him Off' 영상
+  local: null
+meaning: 실패한 사람을 무대 밖으로 내보내는 우스꽝스러운 퇴장 음악
+explain: 1984년 찰리 슈미트가 고양이 팻소에게 옷을 입히고 앞발을 움직여 건반을 치게 한 영상이다. 2009년 한 유튜버가 실패 영상 끝에 이 영상을 붙이면서 밈이 됐다. 망한 장면 직후에
+  붙여 실패한 사람을 퇴장시킬 때 쓴다.
+meaning_en: A cat in a shirt 'playing' a keyboard, attached to the end of fail videos as a comic exit music.
+emotion:
+- 실패
+- 웃김
+- 허탈
+- 퇴장
+use_when:
+- 발표 도중 노트북 화면이 꺼져서 말이 끊겼을 때
+- 시험장에서 큰소리로 자신 있게 틀린 답을 말했을 때
+- 자신 있게 던진 농담에 아무도 웃지 않았을 때
+- 축구 경기에서 헛발질하고 넘어졌을 때
+use_when_en:
+- When your laptop screen dies mid-presentation and you lose your words
+- When you confidently announce a wrong answer in class
+- When nobody laughs at the joke you were so sure of
+- When you whiff a kick and fall over in a soccer match
+avoid:
+- 다친 사람이 나오는 진짜 사고 영상
+- 진지한 사과·항의 자리
+- 광고·공모전에 원본 영상 그대로 쓰기
+avoid_en:
+- Real accident footage with injured people
+- Serious apologies or complaints
+- Using the original video as is in ads or contests
+swap:
+  keep:
+  - 실패 장면 바로 뒤에 붙이는 타이밍
+  - 화면 가득 연주하는 고양이
+  change:
+  - 실패한 장면
+edit:
+  layout: hero
+  sec: 7.5
+  audio: original
+  note: 5~8초, 원래 소리 그대로. 실패 장면이 끝나자마자 바로 이어 붙인다.
+  example:
+    situation: 자신 있게 시작한 발표 중에 PPT가 날아갔을 때
+    text: 퇴장.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 원본 영상의 권리는 촬영자인 찰리 슈미트에게 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 찰리 슈미트
+  works:
+  - Keyboard Cat
+  situations:
+  - 실패
+  - 망신
+  - 퇴장
+  - 허탈
+  see:
+  - 고양이
+  - 건반
+  - 하늘색 옷
+  - 주황 고양이
+  topic:
+  - 동물
+  - 유튜버·스트리머
+  - 영어권 밈
+  - 효과음
+  from:
+  - Keyboard Cat
+  find:
+  - 건반 치는 고양이 짤
+  - 옷 입은 고양이 연주
+  - 실패 영상 끝에 나오는 고양이
+  - 퇴장 음악 밈
+  - 주황 고양이 피아노
+variants:
+- text: '"Play Him Off, Keyboard Cat"'
+  note: 찰리 슈미트가 올린 영상 제목
+  src: https://www.youtube.com/watch?v=DK7CVqbtW0A
+  text_en: '"Play Him Off, Keyboard Cat"'
+  note_en: Title of the video Charlie Schmidt posted
+  use: false

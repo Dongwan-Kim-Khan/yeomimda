@@ -1,0 +1,141 @@
+id: sus
+name:
+  ko: 서스
+  en: sus
+aliases:
+- amogus sus
+- 경크
+- ss
+- suspicious
+- sussy
+- (색깔) is sus
+- Kinda sus
+kind: line
+origin:
+  region: global
+  source: Among Us
+  year: 2020
+  who: Among Us 플레이어
+  line: null
+  look: Jerma985의 조커 웃음 사진과 함께 쓰이는 경우가 많음
+  verified: web
+  src: https://namu.wiki/w/sus
+fetch:
+  query:
+  - sus meme
+  - among us sus
+  - 어몽어스 sus
+  urls: []
+  local: null
+meaning: 수상하다, 범인 같다고 의심하는 말
+explain: 영어 suspicious를 줄인 말로 마피아 게임 '어몽 어스'에서 퍼졌다. 뜻은 수상하다지만 게임에서는 '쟤가 임포스터'라는 확신에 가깝게 쓴다. 'red sus'처럼 색 이름과 붙인다.
+  누군가의 행동이 영 의심스러울 때 쓴다.
+meaning_en: Calling someone or something suspicious
+emotion:
+- 의심
+- 수상함
+- 장난
+use_when:
+- 팀플에서 연락 없던 조원이 발표 날 제일 먼저 나타날 때
+- 친구가 내가 다가가자 노트북 화면을 급히 닫을 때
+- 냉장고 케이크가 사라졌는데 룸메 입가에 크림이 있을 때
+- 칼퇴하던 동료가 오늘따라 정장을 입고 일찍 나갈 때
+use_when_en:
+- When the silent teammate shows up first on presentation day
+- When a friend slams the laptop shut as you approach
+- When the cake is gone and your roommate has cream on their lip
+- When a coworker leaves early in a suit
+avoid:
+- 친구를 실제로 의심·비난하는 쪽으로 쓰기
+- 낱말 뜻 설명 없이 쓰기
+- 수상한 행동이 없는 컷에 쓰기
+avoid_en:
+- Using it to really suspect or blame a friend
+- Using it without explaining the word
+- Using it on a shot with no suspicious behavior
+swap:
+  keep:
+  - sus 글자 / 의심하는 맥락
+  change:
+  - 대상 닉네임·색깔
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 1.5초. 수상한 행동 컷 첫 박에 'sus'를 얹는다. 무음.
+  example:
+    situation: 과제 다 했다는 조원
+    text: sus
+    situation_en: A teammate who says the work is all done
+tts:
+  ok: true
+  read: '**서스**~'
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Jerma985
+  - 딘 노리스
+  works:
+  - Among Us
+  - AMOGUS
+  - '쿠키런: 킹덤'
+  situations:
+  - 의심
+  - 수상함
+  - 임포스터
+  - 게임
+  - 마피아류
+  - 범인 찾기
+  - 거짓말
+  - 추궁
+  see:
+  - 우주복
+  topic:
+  - 게임
+  - 줄임말·신조어
+  - 영어권 밈
+  from:
+  - 어몽어스
+  find:
+  - 수상한데
+  - 의심스러울 때
+  - 임포스터 의심
+  - 쟤 수상해
+  - 범인 같아
+  - 의심하는 말
+  - 수상하다 짤
+  - 마피아 게임 말
+variants:
+- text: 거스가 통통 sussy해짐...
+  note: 디시 글 제목, 'sussy'를 한국어 문장에 섞어 쓴 예
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kanye&no=227364
+  best: true
+  text_en: Gus got chubby and sussy...
+  note_en: DC post title; 'sussy' mixed into a Korean sentence
+- text: sussy baka
+  note: sus를 형용사화한 sussy + 일본어 baka. 딘 노리스 생일축하 영상에서 유명해짐
+  src: https://namu.wiki/w/sus
+  use: false
+- text: Kinda sus
+  note: 어몽어스 2차 창작물에서 많이 쓰임
+  src: https://namu.wiki/w/sus
+  note_en: Often used in Among Us fan works
+- text: (색깔) is sus
+  note: 어몽어스 관련 영상 댓글 형식
+  src: https://namu.wiki/w/sus
+  use: false
+- text: Not sus at all / How sus.
+  note: '쿠키런: 킹덤 2025 만우절 이벤트 쿠키 대사 번역'
+  src: https://namu.wiki/w/sus
+  note_en: 'Translated cookie line, Cookie Run: Kingdom April Fools 2025'

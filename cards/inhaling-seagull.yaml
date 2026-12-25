@@ -1,0 +1,143 @@
+id: inhaling-seagull
+name:
+  ko: 숨 들이마시고 소리치는 갈매기
+  en: Inhaling Seagull
+aliases:
+- 소리치는 갈매기
+- 갈매기 들숨 날숨
+- Boi Inhale
+kind: image
+origin:
+  region: global
+  source: YouTube 갈매기 영상 (Dimaniztlt, 2012) → 2017 Reddit 밈화
+  year: 2017
+  who: 고개를 뒤로 젖혔다 내지르는 갈매기
+  line: inhales
+  look: 위쪽 컷들은 고개를 젖히며 숨을 크게 들이마시고, 마지막 컷은 목청껏 앞으로 소리치는 4컷 세로형 사진.
+  verified: web
+  src: https://knowyourmeme.com/memes/inhaling-seagull
+  src2: https://imgflip.com/meme/Inhaling-Seagull
+fetch:
+  query:
+  - Inhaling Seagull meme template
+  - 소리치는 갈매기 짤
+  urls:
+  - url: https://imgflip.com/meme/Inhaling-Seagull
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/1w7ygt.jpg
+  page: https://imgflip.com/meme/Inhaling-Seagull
+  file: cache/_templates/inhaling-seagull.jpg
+  size:
+  - 1269
+  - 2825
+  blank: true
+  animated: false
+  boxes:
+  - name: 들숨 (숨 고르기)
+    x: 0.04
+    y: 0.51
+    w: 0.92
+    h: 0.1
+    style: outline
+    align: center
+    valign: top
+  - name: 날숨 (크게 외칠 본심)
+    x: 0.04
+    y: 0.77
+    w: 0.92
+    h: 0.21
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: 4컷 세로 고화질 빈 틀.
+meaning: 쌓인 말을 쏟기 직전 크게 숨을 들이켜는 짤
+explain: 2012년 유튜브의 갈매기 영상 장면이 2017년 레딧에서 밈이 됐다. 갈매기가 고개를 젖혀 숨을 모았다가 목청껏 내지르는 순서로 되어 있다. 참았던 말이나 함성을 터뜨리기 직전에 쓴다.
+meaning_en: A seagull taking a huge breath before screaming — when you've got so much to say and finally let it
+  out.
+emotion:
+- 분노
+- 열변
+- 환호
+- 웃김
+use_when:
+- 누가 내 최애 게임 얘기를 꺼내 설명을 시작하려 할 때
+- 설거지를 또 미룬 룸메이트가 현관문을 열고 들어올 때
+- 생일 노래의 마지막 음을 다 같이 길게 뽑기 직전일 때
+- 환불 안 된다는 말을 듣고 조목조목 따지려고 할 때
+use_when_en:
+- When someone mentions your favorite game and you're about to explain
+- When the roommate who skipped dishes walks in
+- When everyone's about to hold the last note of happy birthday
+- When you're told no refunds and prepare your case
+avoid: []
+swap:
+  keep:
+  - 들숨 컷 → 폭발적 날숨 절규 리듬
+  change:
+  - 상단 소곤/들숨 자리
+  - 하단 대문자 절규 문구
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 숨 들이켜는 컷을 점점 당기며 길게 끌다가 입을 벌리는 순간 큰 글자와 함께 소리를 터뜨린다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 유튜브 갈매기 영상의 스틸컷이에요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: (대충 갈매기 들숨 짤)
+  note: 루리웹 유머 게시판 댓글. 할 말이 많을 때 짤 대신 글로 씀
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/69310927
+  best: true
+  text_en: (Imagine the inhaling seagull image)
+  note_en: Ruliweb comment, text in place of the image
+- text: IF U UPVOTE; THIS MEME; I WILL; DRINK WATER
+  note: imgflip 사용자 짤. 칸마다 한 마디씩 끊어 마지막 칸에서 소리침
+  src: https://imgflip.com/i/57bfn7
+  note_en: 'imgflip user: a word per panel, shout in the last'
+- text: OH COME LET US ADORE HIM; OH COME LET US ADORE HIM; *INHALES*; OH COME LET US ADORE HIM CHRIST THE LORD
+  note: imgflip 사용자 짤. 캐럴 후렴을 칸마다 반복하다 마지막에 터뜨림
+  src: https://imgflip.com/i/1xmh8m
+  note_en: 'imgflip user: carol chorus per panel, bursting at the end'
+- text: SEAGULL PREPARING TO SCREAM; OPENS MOUTH TO SCREAM; ... AAAAAAAAAAAAAAHHHHHHH
+  note: imgflip 사용자 짤. 칸마다 갈매기 동작 설명 + 마지막 칸 비명
+  src: https://imgflip.com/i/6etl6o
+  note_en: 'imgflip user: seagull moves per panel + final scream'
+- text: '...(대충 갈매기 깊은 들숨 짤)'
+  note: 루리웹 유머 게시판 댓글. 같은 쓰임
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/63529042
+  text_en: '...(Imagine the seagull''s deep inhale image)'
+  note_en: Ruliweb comment, same use
+labels:
+  see:
+  - 갈매기
+  - 새
+  topic:
+  - 동물
+  - 영어권 밈
+  - 표정 짤
+  find:
+  - 숨 들이마시고 소리침
+  - 소리 지르는 새
+  - 잔소리 직전
+  - 할 말 쌓인 상태
+  - 크게 외치는 새
+  - 갈매기 4컷
+  - 속 시원히 소리치기

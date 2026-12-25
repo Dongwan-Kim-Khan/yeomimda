@@ -1,0 +1,130 @@
+id: sallyeoneun-deurilge
+name:
+  ko: 살려는 드릴게
+  en: I'll let you live (at least)
+aliases:
+- 살려는 드릴게
+- 이중구 대사
+- 중구 형님
+kind: line
+origin:
+  region: kr
+  source: 영화 신세계
+  year: 2013
+  who: 이중구 (박성웅 분)
+  line: 살려는 드릴게.
+  look: 골드문 이사들 앞에서 이중구가 하는 협박조 대사. 직후 '회장님이 과연 사고로 죽었을까?'를 덧붙인다.
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%B4%EC%A4%91%EA%B5%AC%28%EC%8B%A0%EC%84%B8%EA%B3%84%29
+  src2: https://www.sedaily.com/article/12054318
+fetch:
+  query:
+  - 살려는 드릴게 신세계
+  - 이중구 살려는 드릴게
+  urls:
+  - url: https://www.youtube.com/watch?v=jmIE6cCcl8g
+    start: null
+    end: null
+    note: 아이지 필름 jmIE6cCcl8g 149초 '[신세계] 살려는 드릴게'와 One Moment iTJwae5srD4(170초 '신세계 이중구(박성웅) 아? 머? 없냐고? 살려는 드릴게..
+      됐지?')가 나옴.
+  local: null
+meaning: 큰 인심 쓰듯 던지는 협박조의 말
+explain: 영화 '신세계'에서 이중구(박성웅)가 뒤를 봐 주면 대가가 있냐고 묻는 이사들에게 답하는 대사다. 목숨만은 보장하겠다는 뜻이라, 상대에게 선심 쓰는 척 허세를 부릴 때 쓴다.
+meaning_en: 'A menacing ''favor'': I''ll at least let you live'
+emotion:
+- 협박
+- 허세
+- 여유
+use_when:
+- 노트 필기를 빌려 달라는 친구에게 거드름을 피울 때
+- 게임 마지막에 남은 상대를 한 번 살려 줄 때
+- 설거지를 대신해 주면 냉장고 케이크는 눈감아 주겠다고 할 때
+- 신입 부원에게 뒤풀이에 오면 편하게 해 주겠다고 농담할 때
+use_when_en:
+- When a friend asks for your notes and you act mighty
+- When you spare the last enemy in a game
+- When you offer to overlook the eaten cake if they do dishes
+- When you joke with a newbie that coming to the afterparty buys mercy
+avoid:
+- 실제 협박·괴롭힘 맥락에서 쓰기
+- 원본 영화 장면 영상 통째 사용
+avoid_en:
+- Using it in real threat or bullying contexts
+- Using the original movie scene whole
+swap:
+  keep:
+  - 대사 그대로 '살려는 드릴게'
+  - 낮고 느린 말투
+  change:
+  - 앞에 붙는 상황 자막
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 의자에 기대 낮은 목소리로 말하는 컷을 넣고, 대사 뒤 한 박은 소리를 비워 상대 표정만 보여 준다.
+  example:
+    situation: 교수님이 과제 연장해 준 날
+    text: 살려는 드릴게
+    situation_en: Professor extends the deadline
+    text_en: I'll at least let you live
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면과 음성에는 저작권이 있어요. 대사 자막만 쓰거나 목소리를 직접 따라 하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박성웅
+  - 이중구
+  works:
+  - 신세계
+  situations:
+  - 협박
+  - 허세
+  - 봐줌
+  - 역전
+  - 선심
+  - 마감
+  see:
+  - 조폭
+  - 아저씨
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 신세계
+  find:
+  - 협박하는 대사
+  - 목숨만은 살려준다
+  - 조폭 두목 대사
+  - 봐주겠다는 허세
+  - 살려는 드릴게
+  - 선심 쓰는 척
+  - 영화 협박 장면
+variants:
+- text: 병사내주면 살려는드릴게 ㄷㄷ
+  note: '디시 드라마 갤 글 제목(2026-12): 극 중 협상 장면을 이 말투로 요약'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=daewangmunmu&no=26138
+  best: true
+  text_en: Hand over the soldiers and 살려는드릴게 (I'll at least let you live), whoa
+  note_en: DC drama gallery title (2026-12) summing up a negotiation
+- text: 어머니, 저 뽑아주셨으니까 살려는 드릴게
+  note: 박성웅이 KBS 해피투게더3(2014.06)에서 주부 팬에게 한 응수
+  src: https://www.xportsnews.com/article/457377
+  text_en: Ma'am, since you picked me, I'll at least let you live
+  note_en: Park Sung-woong's reply to a fan on Happy Together 3 (2014)
+- text: 금고 내놓으라면서 살려는 드릴게를 시전하면 이건 뭐 양아치..
+  note: 디시 웹툰 갤 감상글(2026-12) 일부
+  src: https://gall.dcinside.com/mgallery/board/view/?id=baekxx&no=9386
+  text_en: Demanding the safe while pulling a '살려는 드릴게 (I'll let you live)' — that's just a thug..
+  note_en: Part of a DC webtoon gallery review (2026-12)

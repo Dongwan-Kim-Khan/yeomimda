@@ -1,0 +1,120 @@
+id: my-disappointment-is-immeasurable
+name:
+  ko: 실망이 이만저만이 아니다
+  en: My Disappointment Is Immeasurable, and My Day Is Ruined
+aliases:
+- 리뷰브라
+- Reviewbrah
+- 내 하루는 망했다
+kind: scene
+origin:
+  region: global
+  source: 유튜브 채널 TheReportOfTheWeek 패스트푸드 리뷰 영상
+  year: 2017
+  who: John Jurasek (Reviewbrah)
+  line: My disappointment is immeasurable, and my day is ruined.
+  look: 정장 차림으로 진지하고 참담한 표정을 짓는 남성 클로즈업 + 하단 흰 자막.
+  verified: checked
+  src: https://knowyourmeme.com/memes/my-disappointment-is-immeasurable-and-my-day-is-ruined
+  src2: https://en.namu.wiki/w/My%20disappointment%20is%20immeasurable%2C%20and%20my%20day%20is%20ruined
+fetch:
+  query:
+  - my disappointment is immeasurable meme
+  - 리뷰브라 실망 짤
+  urls:
+  - url: https://www.youtube.com/watch?v=cEd_efoEeiA
+    start: '0:04.8'
+    end: '0:10.8'
+    note: 야외 리뷰에서 실망이 크다고 말하는 장면
+  - url: https://knowyourmeme.com/memes/my-disappointment-is-immeasurable-and-my-day-is-ruined
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 사소한 일에 비장하게 실망하는 리액션 짤
+explain: 2017년 유튜버 TheReportOfTheWeek가 패스트푸드 새우 메뉴를 리뷰하다가 실망이 헤아릴 수 없고 하루를 망쳤다고 말한 장면이다. 정장 차림의 진지한 얼굴 덕에, 작은 기대가
+  깨진 것을 거창하게 한탄할 때 쓴다.
+meaning_en: A solemn reaction declaring immeasurable disappointment over something small
+emotion:
+- 실망
+- 허탈
+- 진지함
+use_when:
+- 쿠폰 유효기간이 어제 끝난 걸 알았을 때
+- 과자 봉지를 뜯었는데 절반이 공기일 때
+- 공들여 편집한 영상 조회수가 열두 번에 그쳤을 때
+- 기다리던 급식 특식이 당일에 바뀌었을 때
+use_when_en:
+- When your coupon expired yesterday
+- When the chip bag is half air
+- When your carefully edited video gets twelve views
+- When the special lunch you awaited is swapped out
+avoid:
+- 진짜 심각한 사고·피해에 장난조로 붙이기
+avoid_en:
+- Adding it jokingly to truly serious accidents or harm
+swap:
+  keep:
+  - 무표정·정장·과장된 진지함 대비
+  change:
+  - 앞에 사소한 실망 거리만 짧게 제시
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 기대에 찬 컷 뒤에 실망스러운 실물을 보여 주고, 굳은 얼굴 컷 아래에 흰 자막을 한 줄씩 올린다.
+  example:
+    situation: 무료 커피 쿠폰 쓰려다 유효기간 어제 끝난 거 앎
+    text: 내 실망은 측정 불가고 오늘 하루는 망했다
+    situation_en: Free coffee coupon expired yesterday
+    text_en: My disappointment is immeasurable and my day is ruined
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 유튜브 개인 크리에이터 영상을 캡처한 거라 출처를 밝혀 주세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - John Jurasek
+  - Reviewbrah
+  works:
+  - TheReportOfTheWeek
+  situations:
+  - 실망
+  - 헛수고
+  - 조회수 망함
+  - 쿠폰 만료
+  - 과장
+  see:
+  - 정장
+  - 진지한 얼굴
+  topic:
+  - 유튜버·스트리머
+  - 음식
+  - 표정 짤
+  from:
+  - TheReportOfTheWeek
+  find:
+  - 진지한 실망
+  - 패스트푸드 리뷰
+  - 참담한 표정
+  - 정장 입은 리뷰어
+  - 하루가 망했다
+  - 비장한 리액션
+  - 기대 이하 음식
+  - 슬픈 눈빛 남자
+variants:
+- text: When you carry your pet into your room and it just walks out
+  note: 2017-12-08 레딧 r/meirl 게시물 캡션
+  src: https://knowyourmeme.com/memes/my-disappointment-is-immeasurable-and-my-day-is-ruined
+  best: true
+  note_en: 2017-12-08 r/meirl post caption

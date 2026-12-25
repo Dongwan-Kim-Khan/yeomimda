@@ -1,0 +1,181 @@
+id: rago-hal-ppeon
+name:
+  ko: 라고 할 뻔
+  en: null
+aliases:
+- 라고할뻔
+- 라고 할 뻔~
+- 라고 함
+- 라고 말할 뻔
+- 라는 채팅치지 마세요~
+- 라는 나쁜 말은 ㄴㄴ
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 드립 → 2020년 하반기 코뚱잉 등 트위치 스트리머들이 사용하며 유행
+  year: 2020
+  who: 코뚱잉 등 트위치 스트리머
+  line: (하고 싶은 말) 라고 할 뻔~
+  look: 자막·채팅 형식. 할 말 다 하고 마지막에 붙임
+  verified: web
+  src: https://namu.wiki/w/%EB%9D%BC%EA%B3%A0%20%ED%95%A0%20%EB%BB%94
+fetch:
+  query:
+  - 라고 할 뻔 밈 코뚱잉
+  urls: []
+  local: null
+meaning: 할 말 다 하고 안 한 척 발 빼는 말투
+explain: 2020년 하반기에 트위치 방송과 채팅에서 유행한 말투로, 디시인사이드 댓글이 먼저 쓰던 드립이다. 속마음을 끝까지 말해 놓고 이 말을 붙여 안 한 척 빠져나간다. 상대를 놀리면서 반박은
+  막고 싶을 때 쓴다.
+meaning_en: Saying it all, then adding 'is what I almost said'
+emotion:
+- 얄미움
+- 장난
+use_when:
+- 친구가 자른 앞머리를 보고 솔직한 감상을 말해 버렸을 때
+- 부장님 개그에 재미없다고 속마음이 먼저 나갔을 때
+- 동생이 끓인 라면을 음식물 쓰레기 같다고 놀릴 때
+- 세 번째 지각한 조원에게 쌓인 말을 쏟아냈을 때
+use_when_en:
+- When you blurt your honest take on a friend's new bangs
+- When 'that's not funny' slips out at your boss's joke
+- When you roast your sibling's ramen as food waste
+- When you unload on a teammate who's late a third time
+avoid:
+- 진짜 모욕·험담을 하고 '라고 할 뻔'으로 빠져나가는 용도
+- 문장 끝에 붙이지 않고 앞에 쓰기
+- 같은 영상에서 여러 번 반복하기
+avoid_en:
+- Saying real insults or gossip, then escaping with '…is what I almost said'
+- Putting it at the start instead of the end of the sentence
+- Repeating it several times in one video
+swap:
+  keep:
+  - 문장 끝에 '라고 할 뻔'
+  change:
+  - 앞 문장
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 놀리는 문장을 먼저 띄우고 한 박 뒤 '라고 할 뻔~'을 덧붙인다.
+  example:
+    situation: 조원한테 할 말 다 하고
+    text: 이번엔 좀 일해 줘 라고 할 뻔~
+    situation_en: After telling a teammate everything
+    text_en: Do some work this time, ...is what I almost said~
+tts:
+  ok: true
+  read: (앞 문장) / **라고 할 뻔**~
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: ''
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 코뚱잉
+  - 코뚱잉(스트리머)
+  works:
+  - 하이뮨 광고(일동후디스)
+  - 트위치
+  - 디시인사이드
+  - 일동후디스 하이뮨 광고
+  situations:
+  - 책임 회피
+  - 약올리기
+  - 욕 하고 빠지기
+  - 도발
+  - 트위치 채팅
+  - 반박 봉쇄
+  - 직설
+  - 장난
+  - 댓글 드립
+  see:
+  - 자막
+  topic:
+  - 말투·대사
+  - 유튜버·스트리머
+  - 인터넷 문화
+  from:
+  - 트위치
+  - 디시인사이드
+  find:
+  - 하고 싶은 말 하고 빠지기
+  - 책임 회피 말투
+  - 할 말 다 하고 붙이는 말
+  - 자막 드립
+  - 스트리머 말투
+  - 뒷말 붙이기
+  - 말해놓고 취소
+variants:
+- text: 나도 엄마라고 할 뻔
+  note: 쇼츠 제목 끝에 '라고 할 뻔'
+  src: https://www.youtube.com/watch?v=-mhT-Dc1USM
+  best: true
+  text_en: I almost said 'Mom' too
+  note_en: Shorts title ending in 'is what I almost said'
+- text: 라고 말할 뻔
+  note: 자매품 드립
+  src: https://namu.wiki/w/%EB%9D%BC%EA%B3%A0%20%ED%95%A0%20%EB%BB%94
+  use: false
+- text: 라고 함
+  note: 하고 싶은 말을 하고 취소 없이 한 번 더 꺾는 드립(그냥 긁히라는 말)
+  src: https://namu.wiki/w/%EB%9D%BC%EA%B3%A0%20%ED%95%A0%20%EB%BB%94
+  use: false
+- text: 라고 하기 전에 / 라고 하고 싶지만
+  note: 자매품 드립
+  src: https://namu.wiki/w/%EB%9D%BC%EA%B3%A0%20%ED%95%A0%20%EB%BB%94
+  use: false
+- text: 라고 제가 아는 사람이 말했습니다
+  note: 자매품 드립
+  src: https://namu.wiki/w/%EB%9D%BC%EA%B3%A0%20%ED%95%A0%20%EB%BB%94
+  use: false
+- text: 라고 하면 안 되겠죠?
+  note: 자매품 드립
+  src: https://namu.wiki/w/%EB%9D%BC%EA%B3%A0%20%ED%95%A0%20%EB%BB%94
+  use: false
+- text: 라는 채팅치지 마세요~ / 라는 채팅(댓글) 신고했습니다 / 라는 나쁜 말은 ㄴㄴ
+  note: 2023년 즈음 등장한 비슷한 바리에이션
+  src: https://namu.wiki/w/%EB%9D%BC%EA%B3%A0%20%ED%95%A0%20%EB%BB%94
+  use: false
+- text: 라고 할 뻔 / 라고할뻔
+  note: 원형. 하고 싶은 말·욕설을 다 해 놓고 책임 회피하듯 붙여 약올리는 댓글 말투.
+  src: https://namu.wiki/w/%EB%9D%BC%EA%B3%A0%20%ED%95%A0%20%EB%BB%94
+  use: false
+- text: 라고 하기 전에
+  note: 나무위키 여담 자매품.
+  src: https://namu.wiki/w/%EB%9D%BC%EA%B3%A0%20%ED%95%A0%20%EB%BB%94
+  use: false
+- text: 라고 하고 싶지만
+  note: 나무위키 여담 자매품.
+  src: https://namu.wiki/w/%EB%9D%BC%EA%B3%A0%20%ED%95%A0%20%EB%BB%94
+  use: false
+- text: 라는 채팅치지 마세요~
+  note: 2023년경 등장한 인터넷 방송·댓글형 변형.
+  src: https://namu.wiki/w/%EB%9D%BC%EA%B3%A0%20%ED%95%A0%20%EB%BB%94
+  use: false
+- text: 라는 채팅/댓글 신고했습니다
+  note: 2023년경 등장한 변형. 앞 문장을 나쁜 말로 몰아 놀리는 용법.
+  src: https://namu.wiki/w/%EB%9D%BC%EA%B3%A0%20%ED%95%A0%20%EB%BB%94
+  use: false
+- text: 라는 나쁜 말은 ㄴㄴ
+  note: 2023년경 등장한 순화·조롱 결합형 댓글.
+  src: https://namu.wiki/w/%EB%9D%BC%EA%B3%A0%20%ED%95%A0%20%EB%BB%94
+  use: false
+- text: '"그 말 취소해!" 라고 할 뻔'
+  note: 쇼츠 제목
+  src: https://www.youtube.com/watch?v=_uu3Sa3H_I8
+  text_en: '"Take that back!" 라고 할 뻔 (…is what I almost said)'
+  note_en: Shorts title
+- text: '[사쿠야] 사랑해~라고 할 뻔'
+  note: 아이돌 영상통화 팬사인회 클립 제목
+  src: https://www.youtube.com/watch?v=eIj_XIV75EU
+  text_en: '[Sakuya] I love you~ 라고 할 뻔 (…is what I almost said)'
+  note_en: Idol video-call fan-sign clip title

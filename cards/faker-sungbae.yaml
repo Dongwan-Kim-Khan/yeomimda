@@ -1,0 +1,108 @@
+id: faker-sungbae
+name:
+  ko: 대상혁 숭배
+  en: Worship the Great Sang-hyeok (Faker)
+aliases:
+- 대상혁
+- 페이커 숭배
+- 젠장 또 대상혁이야
+kind: line
+origin:
+  region: kr
+  source: LoL 커뮤니티의 페이커(이상혁) 별명 '대상혁'
+  year: 2017
+  who: LoL 팬
+  line: 대 상 혁
+  look: 채팅창과 댓글에 '대 상 혁'이 줄줄이 올라오는 화면
+  verified: web
+  src: https://namu.wiki/w/%EB%8C%80%EC%83%81%ED%98%81
+  src2: https://www.insight.co.kr/news/470047
+fetch:
+  query:
+  - 페이커 대상혁 숭배
+  - 대상혁 기습 숭배
+  urls: []
+  local: null
+meaning: 누군가의 대단함을 과장해서 떠받드는 말
+explain: 프로게이머 페이커의 본명 '상혁' 앞에 '대'를 붙인 별명이다. 2017년 무렵 팬들이 쓰기 시작했고, 팀이 부진할 때는 비꼬는 말로도 쓰였다가 다시 찬양의 뜻으로 굳었다. 갑자기 떠받드는
+  '기습 숭배'도 있다. 누군가 말도 안 되게 잘했을 때 쓴다.
+meaning_en: A nickname used to jokingly worship League of Legends star Faker (Lee Sang-hyeok), spammed when someone
+  does something incredible.
+emotion:
+- 감탄
+- 존경
+- 장난
+use_when:
+- 조별 과제를 혼자 하루 만에 끝낸 팀원이 있을 때
+- 친구가 게임에서 다 진 판을 혼자 뒤집었을 때
+- 알바 선배가 주문 열 개를 한 번에 처리할 때
+- 몇 년째 같은 자리에서 잘하는 사람을 보고 새삼 놀랄 때
+- 엄마가 사라진 리모컨을 3초 만에 찾았을 때
+use_when_en:
+- When one teammate finishes the whole group project in a day
+- When a friend single-handedly turns a lost game around
+- When a senior coworker handles ten orders at once
+- When you are amazed again by someone who has stayed great for years
+- When Mom finds the lost remote in three seconds
+avoid:
+- 못한 사람을 비꼬아 망신 주는 댓글
+- 페이커 사진을 써서 광고처럼 보이게 만들기
+avoid_en:
+- Mocking someone who failed
+- Using Faker's photo so it looks like an ad
+swap:
+  keep:
+  - '''대 ○ ○''처럼 한 글자씩 띄어 쓰는 모양'
+  change:
+  - 떠받드는 대상의 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 1~2초. 댓글이 줄줄이 올라오듯 한 줄씩 띄운다.
+  example:
+    situation: 팀원이 발표 자료를 혼자 다 만들어 왔을 때
+    text: 대 상 혁
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 실존 선수의 별명이라 비꼬는 뜻으로 읽히지 않게 써요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 페이커
+  works:
+  - 리그 오브 레전드
+  situations:
+  - 감탄
+  - 칭찬
+  - 활약
+  see:
+  - 게임
+  - 댓글
+  - 남자
+  topic:
+  - 게임
+  - 인터넷 문화
+  - 말투·대사
+  - 스포츠
+  - e스포츠
+  from:
+  - 리그 오브 레전드
+  - T1
+  find:
+  - 페이커 찬양 댓글
+  - 대 상 혁 도배
+  - 페이커 숭배하는 밈
+  - 잘한 사람 떠받들기
+  - 기습숭배

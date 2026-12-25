@@ -1,0 +1,105 @@
+id: footsteps-japan
+name:
+  ko: 일본 발걸음 전기
+  en: Japan Is Turning Footsteps Into Electricity
+aliases:
+- Japan is turning footsteps into electricity
+- footsteps japan
+- 일본 발걸음 발전
+kind: line
+origin:
+  region: global
+  source: 인스타그램 릴스 설명란 복사·붙여넣기 문구
+  year: 2025
+  who: (익명 인스타그램 이용자)
+  line: Japan is turning footsteps into electricity!
+  look: (릴스 설명란 장문 복붙)
+  verified: web
+  src: https://knowyourmeme.com/memes/japan-is-turning-footsteps-into-electricity
+  src2: https://www.meme.com/memes/japan-is-turning-footsteps-into-electricity
+fetch:
+  query:
+  - Japan is turning footsteps into electricity
+  urls: []
+  local: null
+meaning: 영상과 상관없는 설명란에 도배된 발걸음 발전 글
+explain: 일본 시부야역 등에서 시험한 적 있는 압전 타일(밟으면 전기가 나는 바닥)을 소개하는 글이다. 2025년 하반기 인스타그램 릴스에서 알고리즘을 노리고 영상과 무관한 설명란에 복사해 붙였고,
+  2026년 2월 이용자들이 알아채며 밈이 됐다. 상관없는 긴 복붙 글을 비꼴 때 쓴다.
+meaning_en: A viral caption about Japanese piezoelectric tiles spam-pasted on unrelated Reels to game watch time.
+emotion:
+- 황당
+- 반복
+- 비꼼
+- 웃김
+use_when:
+- 고양이 영상인데 설명란에는 갑자기 장황한 과학 상식이 적혀 있을 때
+- 단톡방에서 대화 맥락과 전혀 안 맞는 긴 글을 누군가 복붙할 때
+- 폰 배터리가 꺼졌을 때 걸어서 충전하라며 친구에게 농담할 때
+- 알고리즘 노출을 노린 억지 긴 글이나 복붙 도배를 비꼬고 싶을 때
+use_when_en:
+- When a cat Reel hides a long science blurb in its caption
+- When someone pastes an unrelated wall of text into a group chat
+- When you joke about walking harder to charge a dead phone battery
+- When you poke fun at obvious algorithm-bait caption spam
+avoid:
+- 실제 압전 발전 효율을 과장해 과학 뉴스처럼 전달하기
+avoid_en:
+- Presenting the exaggerated caption as serious energy news
+swap:
+  keep:
+  - 진지한 과학 상식 말투와 엉뚱한 맥락의 충돌
+  change:
+  - 도배되는 설명란 앞의 무관한 영상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 영상 내용과 아무 상관없는 장면 끝에 설명란 문구를 휙 지나가게 넣는다.
+  example:
+    situation: 평범한 먹방 릴스 더보기를 눌렀더니 장문의 과학 설명이 나올 때
+    text: Japan is turning footsteps into electricity!
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-02
+risk:
+  level: low
+  note: 알고리즘 꼼수로 퍼진 설명 문구라 짧은 패러디나 인용은 저작권 부담이 적어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 도배
+  - 알고리즘
+  - 복붙
+  - 황당
+  see:
+  - 릴스 설명란
+  - 긴 영어 글
+  topic:
+  - 영어권 밈
+  - 인터넷 문화
+  - AI·기술
+  - 말투·대사
+  - 스마트폰·메신저
+  from:
+  - Instagram
+  find:
+  - 일본 발로 전기 만드는 밈
+  - 릴스 설명란 일본 발전
+  - 압전 타일 카피파스타
+  - battery dies in japan
+  - 발걸음 발전 바닥 밈
+variants:
+- text: People In Japan When Their Phone Dies
+  note: 배터리가 꺼지면 걸어서 충전하는 것처럼 편집한 틱톡·릴스 파생 제목
+  src: https://knowyourmeme.com/memes/japan-is-turning-footsteps-into-electricity
+  text_en: People In Japan When Their Phone Dies
+  note_en: Follow-up caption meme showing frantic walking to charge a dead phone

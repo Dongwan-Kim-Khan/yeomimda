@@ -1,0 +1,118 @@
+id: what-sound-does-it-make
+name:
+  ko: What Sound Does It Make
+  en: null
+aliases:
+- 소리 흉내 챌린지
+- 소리챌린지
+- '#WhatSoundDoesItMake'
+- '#소리흉내'
+- 성대모사 챌린지
+kind: format
+origin:
+  region: global
+  source: 2026-07~ 틱톡 참여형 챌린지
+  note: null
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/132
+fetch:
+  query:
+  - What Sound Does It Make
+  urls:
+  - url: https://www.youtube.com/watch?v=oQ8Gi3R5G0k
+    start: '0:00.0'
+    end: '0:23.0'
+    note: 대표 쇼츠(23초, 2026-06-22). 0~11초 부엌에서 'What sound does a dinosaur make?' 자막과 함께 영어 대사로 성대모사를 주고받는 장면.
+  local: null
+meaning: 입으로 낸 물건 소리를 실제 장면에 입히는 놀이
+explain: 2026년 7월부터 틱톡에서 돈 참여형 챌린지다. 친구나 동료에게 공구, 차, 악기 같은 것의 소리를 흉내 내게 하고 그 목소리를 실제 작동 화면에 덧씌운다. 예상과 진짜의 어긋남으로
+  웃기거나 제품을 재미있게 소개할 때 쓴다.
+meaning_en: 'An interactive challenge: people imitate an object''s sound with their mouths, then that sound is dubbed
+  over a video of the real thing.'
+emotion:
+- 웃김
+- 참여
+use_when:
+- 친구들에게 냉장고 소리를 흉내 내 보라고 할 때
+- 가족에게 청소기 소리를 입으로 내게 시킬 때
+- 동아리원이 악기 소리를 자신 있게 틀릴 때
+- 직장 동료의 목소리로 프린터 영상을 더빙할 때
+use_when_en:
+- Asking friends to imitate the fridge
+- Making your family do the vacuum cleaner sound
+- When a club member confidently gets an instrument wrong
+- Dubbing the office printer with a coworker's voice
+avoid:
+- 남의 목소리를 허락 없이 쓰기
+- 실제 소리를 처음부터 보여 주기(마지막 공개가 핵심)
+- 참여자 얼굴을 허락 없이 쓰기
+avoid_en:
+- Using someone's voice without permission
+- Showing the real sound from the start (the final reveal is the point)
+- Using participants' faces without permission
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 3~5명의 흉내를 짧게 이어 보여 준 뒤, 실물이 움직이는 화면의 원래 소리를 지우고 가장 웃긴 목소리를 입힌다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-7
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 틱톡
+  situations:
+  - 성대모사
+  - 챌린지
+  - 소리
+  - 예상과 현실
+  - 틱톡 트렌드
+  - 친구에게 묻기
+  - 직장인
+  - 제품 소개
+  see:
+  - 입 모양
+  - 소리 흉내
+  topic:
+  - 틱톡 챌린지
+  - 효과음
+  from:
+  - 틱톡
+  find:
+  - 소리 흉내 내기
+  - 물건 소리 입으로
+  - 입소리 챌린지
+  - 실제 소리와 비교
+  - 사람들에게 물어봄
+  - 입으로 흉내
+  - 작동 소리 영상
+  - 의성어 챌린지
+variants:
+- text: What Sound Does a Dinosaur Make
+  note: 유튜브 쇼츠 제목, 사람들의 공룡 소리 흉내를 모은 영상
+  src: https://www.youtube.com/watch?v=UiNihBA0rO8
+  best: true
+  note_en: 'YouTube Shorts title: people imitating dinosaur sounds'
+- text: 'What Sound Does It Make?#VR #fyp #AnimalCompany'
+  note: 유튜브 쇼츠 제목, VR 게임 'Animal Company' 안에서 한 챌린지
+  src: https://www.youtube.com/watch?v=ovP4c7EAInw
+  note_en: 'YouTube Shorts title: challenge in VR game ''Animal Company'''

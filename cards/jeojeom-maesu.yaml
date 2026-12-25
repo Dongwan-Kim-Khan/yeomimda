@@ -1,0 +1,117 @@
+id: jeojeom-maesu
+name:
+  ko: 저점매수
+  en: Buying the Dip (Early Fan)
+aliases:
+- 저점 매수하고 갑니다
+- 지금이 저점인가요
+- 저점매수 크리에이터
+kind: line
+origin:
+  region: kr
+  source: 주식·투자 용어의 SNS·댓글 비유 표현
+  year: null
+  who: null
+  line: 저도 저점 매수하고 갑니다.
+  look: 팔로워가 아직 적은 신인·크리에이터 영상에 달린 응원 댓글
+  verified: web
+  src: https://somako.co.kr/undervalued-creators-marketers-find-first-2026/
+  src2: https://www.youtube.com/watch?v=7ppPzNRIfd8
+fetch:
+  query:
+  - 저점매수 댓글 밈
+  - 저점매수하고 갑니다
+  urls: []
+  local: null
+meaning: 뜨기 전부터 미리 알아보고 팬이 된다는 투자 비유
+explain: 원래는 주가가 낮을 때 사는 투자 용어지만, SNS에서는 아직 덜 알려진 크리에이터나 신인을 먼저 알아보고 팔로우해 두는 일을 뜻한다. '내가 뜨기 전부터 봤다'는 안목 인증 놀이로,
+  2026년 12월 〈개그콘서트〉 코너 이름에도 쓰였다. 숨은 재능을 일찍 발견했을 때 쓴다.
+meaning_en: Borrowing stock-market slang ('buying the dip') to mean following a rising creator or rookie before
+  they become famous.
+emotion:
+- 뿌듯함
+- 응원
+- 기대
+use_when:
+- 구독자 500명짜리 유튜브 채널에서 편집 실력이 미친 영상을 봤을 때
+- 아직 잘 안 알려진 인디 밴드 노래에 푹 빠졌을 때
+- 동기 가운데 곧 크게 잘될 것 같은 친구에게 미리 친한 척할 때
+- 동네 신생 카페가 소문나기 전에 단골로 자리 잡았을 때
+use_when_en:
+- When you find a 500-subscriber channel with insanely good editing
+- When you fall for an indie band before anyone else knows them
+- When you jokingly butter up a classmate who is clearly going places
+- When you become a regular at a brand-new neighborhood café before the hype
+avoid:
+- 실제 주식·코인 투자 조언으로 오해될 수 있는 금전 홍보 글
+- 상대를 가격이나 상품으로만 낮춰 부르는 무례한 표현
+avoid_en:
+- Financial promotions where it could be mistaken for real investment advice
+- Rude phrasing that treats a person purely as a cheap commodity
+swap:
+  keep:
+  - 뜨기 전 미리 찜했다는 '저점매수' 비유
+  change:
+  - 발굴한 사람·가게·채널
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 팔로워 수가 적게 보이는 캡처를 먼저 띄우고 초록·빨간 화살표 그래픽과 함께 '저점매수 완료' 자막을 넣는다.
+  example:
+    situation: 팔로워 800명인 요리 릴스 계정의 감각이 너무 좋을 때
+    text: 저도 저점매수하고 갑니다
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 일상 비유로 흔히 쓰는 말이라 표현 자체는 부담 없이 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 개그콘서트
+  situations:
+  - 입덕
+  - 안목 인증
+  - 신인 응원
+  - 댓글 드립
+  see:
+  - 댓글 캡처
+  - 구독자 수
+  - 팔로워 수
+  topic:
+  - 말투·대사
+  - 유튜버·스트리머
+  - 코미디
+  - 경제·주식
+  - 덕질
+  from:
+  - 인스타그램
+  - 유튜브
+  find:
+  - 떡상 전 성지순례
+  - 무명 때 알아보기
+  - 안목 인증 댓글
+  - 지금이 저점인가요
+  - 개콘 저점매수
+variants:
+- text: 와.. 영상 퀄 미쳤네요.. 지금이 저점인가요??
+  note: 인스타그램 게시물 댓글 예시(소마코 2026-05-07 기사 인용)
+  src: https://somako.co.kr/undervalued-creators-marketers-find-first-2026/
+  text_en: Whoa, the video quality is insane... is this the dip??
+  note_en: Instagram comment example cited in Somako (2026-05-07)
+- text: 저점 매수 연애
+  note: 〈SNL 코리아〉 시즌 8 코너 제목(국제뉴스 보도)
+  src: https://www.gukjenews.com/news/articleView.html?idxno=3600175
+  text_en: Buying-the-dip dating
+  note_en: Title of an SNL Korea Season 8 sketch (Gukje News)

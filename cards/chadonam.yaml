@@ -1,0 +1,117 @@
+id: chadonam
+name:
+  ko: 차도남·까도남
+  en: Chadonam / Kkadonam (cold urban guy)
+aliases:
+- 차도남
+- 까도남
+- 차가운 도시 남자
+- 까칠한 도시 남자
+- 차도녀
+kind: line
+origin:
+  region: kr
+  source: 웹툰 〈마음의 소리〉 / 드라마 〈시크릿 가든〉
+  year: 2008
+  who: 조석 / 김주원(현빈 분)
+  line: 차도남·까도남
+  look: (말뿐인 신조어)
+  verified: web
+  src: https://namu.wiki/w/%EC%B0%A8%EB%8F%84%EB%82%A8
+  src2: https://news.tf.co.kr/read/entertain/901876.htm
+fetch:
+  query:
+  - 차도남 유래 마음의 소리
+  - 까도남 시크릿 가든
+  urls: []
+  local: null
+meaning: 겉은 차갑거나 까칠하지만 매력을 풍기는 도시 남자
+explain: 차도남은 '차가운 도시 남자'의 준말로, 2008년 조석의 웹툰 〈마음의 소리〉 242화 〈도시남자〉에서 '내 여자에겐 따뜻하겠지'라는 대목과 함께 널리 퍼졌다. 까도남은 '까칠하고 도도한
+  남자'를 줄인 말로, 2010년 SBS 드라마 〈시크릿 가든〉에서 현빈이 연기한 김주원의 별칭으로 유행했다. 시크하거나 까칠한 태도를 장난스레 포장할 때 쓴다.
+meaning_en: Contractions for a cold or prickly city man who hides a soft spot behind an aloof exterior.
+emotion:
+- 허세
+- 까칠
+- 매력
+- 장난
+use_when:
+- 겨울에 코트 깃 세우고 아메리카노 들었는데 친구가 추워서 떤다고 놀릴 때
+- 평소 무뚝뚝한 팀장님이 야근하는 날 슬쩍 캔커피를 놓고 갔을 때
+- 고양이가 평소엔 모른 척하다 간식 봉지 소리만 나면 달려올 때
+- 까칠하게 말하던 친구가 정작 내 시험 노트까지 정리해 줬을 때
+- 프로필 사진에 무표정 흑백 셀카를 올리고 장난칠 때
+use_when_en:
+- Wearing a coat collar up with iced coffee while shivering in winter
+- When a blunt manager quietly drops a canned coffee on your desk late at night
+- When a cat ignores everyone until the treat bag rustles
+- When a sarcastic friend secretly hands you neatly typed study notes
+- Posting a moody black-and-white selfie with tongue-in-cheek drama
+avoid:
+- 타인에게 실제로 무례하게 구는 행동을 멋있다고 포장하는 편집
+- 차도남 콘셉트를 핑계로 고객이나 동료에게 반말하는 상황극
+avoid_en:
+- Framing genuinely rude behavior as cool or charming
+- Excusing disrespectful speech toward coworkers or customers as a persona
+swap:
+  keep:
+  - '''차도남''·''까도남'' 수식어'
+  change:
+  - 반전 다정함이 드러나는 행동
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 무표정한 컷 직후에 작은 선의를 보여 주면 반전 개그가 산다.
+  example:
+    situation: 평소 퉁명스러운 친구가 비 오니까 우산을 하나 더 챙겨 왔을 때
+    text: 역시 우리 과 까도남
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2010'
+risk:
+  level: low
+  note: 말로 쓰는 별칭이라 저작권 문제 없이 편하게 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 조석
+  - 현빈
+  - 김주원
+  works:
+  - 마음의 소리
+  - 시크릿 가든
+  situations:
+  - 허세
+  - 츤데레
+  - 연애
+  - 캐릭터
+  see:
+  - 자막
+  - 텍스트
+  topic:
+  - 줄임말·신조어
+  - 드라마
+  - 애니·만화
+  - 연애
+  from:
+  - 마음의 소리
+  - 시크릿 가든
+  find:
+  - 하지만 내 여자에겐 따뜻하겠지
+  - 현빈 김주원 별명
+  - 차가운 도시 남자 줄임말
+  - 까칠하고 도도한 남자
+variants:
+- text: ‘까도남 현빈, 3월 해병대 자원입대’
+  note: 2011년 동아일보 연예 기사 제목
+  src: https://www.donga.com/news/Entertainment/article/all/20110112/33880682/4
+  text_en: '''Kkadonam'' Hyun Bin volunteers to join the Marine Corps in March'
+  note_en: 2011 Dong-A Ilbo entertainment headline

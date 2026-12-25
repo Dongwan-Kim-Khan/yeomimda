@@ -1,0 +1,149 @@
+id: flex-tape
+name:
+  ko: 구멍에 테이프 붙이기 (플렉스 테이프)
+  en: Flex Tape
+aliases:
+- Phil Swift Flex Tape
+- 임시방편 테이프 짤
+- 수조 테이프
+kind: image
+origin:
+  region: global
+  source: Flex Seal 광고 영상 (Phil Swift 출연, YouTube)
+  year: 2017
+  who: Phil Swift
+  line: null
+  look: 물줄기가 뿜어져 나오는 커다란 물탱크 구멍을 검은 테이프 한 장으로 힘껏 붙여 막는 사진.
+  verified: web
+  src: https://knowyourmeme.com/memes/flex-tape
+  src2: https://imgflip.com/meme/166969924/Flex-Tape
+fetch:
+  query:
+  - Flex Tape meme template
+  - 물탱크 테이프 짤
+  urls:
+  - url: https://imgflip.com/meme/166969924/Flex-Tape
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/2reqtg.png
+  page: https://imgflip.com/meme/166969924/Flex-Tape
+  file: cache/_templates/flex-tape.png
+  size:
+  - 510
+  - 572
+  blank: true
+  animated: false
+  boxes:
+  - name: 터진 큰 문제 (물탱크)
+    x: 0.6
+    y: 0.14
+    w: 0.36
+    h: 0.28
+    style: outline
+    align: center
+    valign: middle
+  - name: 임시방편 해결책 (테이프)
+    x: 0.44
+    y: 0.63
+    w: 0.38
+    h: 0.16
+    style: outline
+    align: center
+    valign: middle
+  - name: 나 (사람)
+    x: 0.12
+    y: 0.2
+    w: 0.32
+    h: 0.24
+    style: outline
+    align: center
+    valign: middle
+  caption: null
+  note: 2단 빈 틀.
+meaning: 큰 문제를 테이프 한 장 같은 임시방편으로 막기
+explain: 강력 테이프 '플렉스 테이프' 광고에서 물이 콸콸 새는 물탱크 구멍을 검은 테이프를 철썩 붙여 막는 장면이 원본이다. 구멍에는 문제를, 테이프에는 해결책을 적는다. 근본은 그대로 두고
+  대충 덮어 넘길 때 쓴다.
+meaning_en: Slapping a flimsy quick fix over a huge problem.
+emotion:
+- 억지
+- 임시방편
+- 웃김
+- 공감
+use_when:
+- 터진 바지를 스테이플러로 집고 면접장에 갈 때
+- 새는 수도꼭지에 수건을 감고 집주인 연락을 미룰 때
+- 발표 자료 빈 장을 '질문받겠습니다'로 채울 때
+- 수면 부족을 에너지 음료 한 캔으로 버티려 할 때
+use_when_en:
+- When you staple torn pants before an interview
+- When a towel on the leak replaces calling the landlord
+- When a Q&A slide covers the unfinished deck
+- When one energy drink is meant to replace sleep
+avoid: []
+swap:
+  keep:
+  - 뿜어 나오는 물탱크·검은 테이프·붙이는 사람 3라벨
+  change:
+  - 물탱크(터진 문제)
+  - 테이프(임시 해결책)
+  - 사람(나)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 문제가 터지는 컷 뒤에 손바닥으로 테이프를 철썩 붙이는 소리를 크게 넣고 바로 조용해지게 한다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 상업 광고 영상 캡처와 상표가 얽혀 있어요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 플렉스 테이프라도 얼렁 붙혀.
+  note: 루리웹 댓글, 망가진 것을 급히 때우라는 농담
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/63076334
+  best: true
+  text_en: Hurry and slap some 플렉스 테이프 (Flex Tape) on it, at least.
+  note_en: Ruliweb comment; joke about a quick patch for something broken
+- text: KIDS ACTUALLY BEING RIGHT IN AN ARGUMENT / PARENTS / “STOP GIVING ME ATTITUDE”
+  note: imgflip 대표 짤. 구멍=말싸움에서 맞는 말 하는 아이, 테이프=부모의 '말대꾸하지 마'
+  src: https://imgflip.com/i/6mj85n
+  note_en: 'imgflip top: hole=kid with a point, tape=''don''t talk back'''
+- text: 붙여만 주세요! 어디든 짝 붙는 플렉스 테이프!
+  note: 루리웹 글 제목, 광고 말투 흉내
+  src: https://bbs.ruliweb.com/etcs/board/300780/read/50875774
+  text_en: Just stick it on! 플렉스 테이프 (Flex Tape) sticks tight anywhere!
+  note_en: Ruliweb post title, imitating an ad tone
+labels:
+  see:
+  - 테이프
+  - 물탱크
+  - 물
+  - 구멍
+  topic:
+  - 광고
+  - 영어권 밈
+  - 집·이사
+  from:
+  - 플렉스 테이프
+  find:
+  - 구멍 막는 테이프
+  - 임시방편 해결
+  - 물 새는 곳 막기
+  - 테이프 광고
+  - 대충 때우기
+  - 큰 문제 허술하게 해결
+  - 물줄기 막는 사진
+  - 땜질 처방

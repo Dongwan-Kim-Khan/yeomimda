@@ -1,0 +1,134 @@
+id: seho-ya-tto-sokya
+name:
+  ko: 세호야 또 속냐!!
+  en: Seho, fooled again?!
+aliases:
+- 또 속냐
+- 구라야 또 속냐
+- 낚시 설법
+- 세호야 또 속냐
+- 낚시용 법정 짤
+kind: line
+origin:
+  region: kr
+  source: (구)주식 갤러리 낚시 짤방 (틱톡으로 여자를 만나려던 세호 낚시)
+  year: null
+  who: null
+  line: 세호야 또 속냐!!
+  look: 낚은 뒤 장난인 척하다 다시 속이고 마지막에 이 문자를 날려 결정타를 주는 캡처
+  verified: web
+  src: https://namu.wiki/w/%EC%84%B8%ED%98%B8%EC%95%BC%20%EB%98%90%20%EC%86%8D%EB%83%90%21%21
+fetch:
+  query:
+  - 세호야 또 속냐
+  - 세호야 또 속냐 짤
+  urls: []
+  local: null
+meaning: 또 낚인 사람을 놀리는 말
+explain: 옛 주식 갤러리의 한 이용자가 틱톡으로 여자를 만나려던 사람을 낚은 캡처에서 나왔다. 한 번 속인 걸 알려 준 뒤 다시 속이고 날린 말로, 욕심에 끌려 같은 수에 또 걸렸을 때 쓴다.
+meaning_en: '''Fooled again?!'' for someone who falls for it twice'
+emotion:
+- 허탈
+- 조롱
+- 웃김
+use_when:
+- '''마지막 세일''이 일주일 뒤에 또 열린 걸 봤을 때'
+- 급한 일이라던 친구의 카톡을 열었더니 게임 초대일 때
+- 이번 학기는 다르다며 새 플래너를 또 샀을 때
+- 만우절에 같은 고백 장난에 두 번 넘어갔을 때
+use_when_en:
+- When the 'final sale' is back a week later
+- When a friend's 'urgent' message is a game invite
+- When you buy another planner swearing this term is different
+- When you fall for the same April Fools' confession twice
+avoid:
+- 원본 캡처에 쓰인 고인 사진을 가져오기
+- 진짜 사기에 두 번 당한 사람을 놀리기
+- 이름 자리 외에 문장을 바꾸기
+avoid_en:
+- Taking the photo of a deceased person used in the original screenshot
+- Teasing someone who was really scammed twice
+- Changing the sentence anywhere other than the name slot
+swap:
+  keep:
+  - 문장 그대로
+  change:
+  - 이름 부분
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 낚인 컷 직후에 이름만 바꾼 문장을 한 줄로 올린다.
+  example:
+    situation: 또 '이번 시험 쉬워요'에 속음
+    text: 민수야 또 속냐!!
+    situation_en: Fooled again by 'this exam is easy'
+    text_en: Minsu, fooled again?!
+tts:
+  ok: true
+  read: ○○야 / **또** / 속냐!!
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 원본 캡처에 고인의 사진이 쓰였으니 문구만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 법정 스님(사진 속 인물)
+  works:
+  - (구)주식 갤러리
+  - 틱톡(메신저)
+  - 무한도전 최종 에피소드 《친구야 보고 싶다》(관련 문서의 함정카드 장면)
+  situations:
+  - 낚시
+  - 속았을 때
+  - 호구
+  - 같은 실수 반복
+  - 헛된 욕망
+  - 과욕
+  - 함정카드
+  see:
+  - 스님
+  - 메신저
+  - 대화 캡처
+  topic:
+  - 인터넷 문화
+  - 말투·대사
+  - 스마트폰·메신저
+  from:
+  - 주식갤러리
+  find:
+  - 또 속았냐는 말
+  - 낚시 대화 캡처
+  - 낚인 사람
+  - 스님 사진
+  - 호구 놀림
+  - 속은 사람에게
+  - 낚시 결정타
+variants:
+- text: 구라야! 또 속냐!!
+  note: 방송에 많이 등장해 원조인 줄 아는 사람도 있다고 함
+  src: https://namu.wiki/w/%EC%84%B8%ED%98%B8%EC%95%BC%20%EB%98%90%20%EC%86%8D%EB%83%90%21%21
+  best: true
+  text_en: Gura, fooled again?!
+  note_en: On TV so often some think it's the original
+- text: 공갈아 또 속냐!! / 리플아! 또 속냐!! / 막내야! 또 속냐!! / 병구야 또 속냐!! / 영호야! 또 속냐!! / 토르야 또 속냐!!
+  note: 이름 자리만 바꾼 변형들
+  src: https://namu.wiki/w/%EC%84%B8%ED%98%B8%EC%95%BC%20%EB%98%90%20%EC%86%8D%EB%83%90%21%21
+  text_en: 공갈, fooled again?!! / 리플, fooled again?!! / Youngest… / Byeong-gu… / Young-ho… / Thor, fooled again?!!
+  note_en: Only the name changed
+- text: 중일아 또 속냐!!!
+  note: 한화전 한정
+  src: https://namu.wiki/w/%EC%84%B8%ED%98%B8%EC%95%BC%20%EB%98%90%20%EC%86%8D%EB%83%90%21%21
+  text_en: Jung-il, fooled again?!!!
+  note_en: Only for games against Hanwha
+- text: 하하하 막내야 또 속았구나 / 속아만 보셨어요 / YOU JUST ACTIVATED MY TRAP CARD
+  note: 비슷한 낚시 밈
+  src: https://namu.wiki/w/%EC%84%B8%ED%98%B8%EC%95%BC%20%EB%98%90%20%EC%86%8D%EB%83%90%21%21
+  use: false

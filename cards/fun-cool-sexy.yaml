@@ -1,0 +1,114 @@
+id: fun-cool-sexy
+name:
+  ko: 펀쿨섹
+  en: Fun, Cool, Sexy (Shinjiro Koizumi)
+aliases:
+- 펀쿨섹좌
+- Fun Cool Sexy
+kind: scene
+origin:
+  region: global
+  source: 2019년 유엔 기후행동 정상회의 전날 발언 (고이즈미 신지로)
+  year: 2019
+  who: 고이즈미 신지로
+  line: it gotta be fun, it gotta be cool, and you gotta be sexy too.
+  look: 회의장 마이크 앞에 앉은 일본 정치인이 진지한 표정으로 영어로 말하는 뉴스 장면
+  verified: checked
+  src: https://namu.wiki/w/%EA%B3%A0%EC%9D%B4%EC%A6%88%EB%AF%B8%20%EC%8B%A0%EC%A7%80%EB%A1%9C
+  src2: https://www.youtube.com/watch?v=N2_8gh-rkHU
+fetch:
+  query:
+  - 고이즈미 신지로 fun cool sexy
+  - 펀쿨섹좌 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=N2_8gh-rkHU
+    start: '0:31.5'
+    end: '0:39.3'
+    note: JTBC News — 고이즈미 신지로가 기후변화 대응은 'fun, cool, sexy'해야 한다고 말하는 장면
+  local: null
+meaning: 알맹이 없이 멋있는 말만 되풀이하거나 동문서답하는 진지한 화법
+explain: 2019년 9월 일본 환경상 고이즈미 신지로가 유엔 기후행동 정상회의를 앞두고 기후변화 대응은 'fun하고 cool하고 sexy해야 한다'고 말했다. 일본 방송 자막이 앞부분을 잘라 전하는
+  바람에 엉뚱하게 들렸고, 한국에서는 '펀쿨섹', 그를 부르는 '펀쿨섹좌'로 퍼졌다. 알맹이 없이 멋있어 보이는 말만 늘어놓을 때 쓴다.
+meaning_en: A meme from Japanese politician Shinjiro Koizumi's 2019 UN climate press briefing saying climate action
+  must be 'fun, cool, and sexy', used to mock overly solemn, circular, or empty talk.
+emotion:
+- 황당
+- 웃김
+- 진지함
+- 풍자
+use_when:
+- 조별 과제 발표에서 해결책은 없이 '열심히 하겠습니다'만 돌려서 말할 때
+- 친구가 이유를 물었는데 '그냥 그런 거니까 그런 거다'라고 동어반복할 때
+- 면접이나 회의에서 멋진 영어 낱말만 잔뜩 쓰고 결론이 비어 있을 때
+- 설명하기 귀찮은 걸 진지한 표정으로 그럴싸하게 얼버무릴 때
+use_when_en:
+- When giving a presentation with zero concrete plan beyond 'we will try harder'
+- When a friend answers 'why?' with a completely circular, solemn statement
+- When a meeting is packed with buzzwords but no actual conclusion
+- When dodging a tough explanation with an overly serious face
+avoid:
+- 특정 나라 사람 전체를 비하하거나 혐오로 번지는 편집
+- 뉴스 원본 화면을 광고나 공모전에 그대로 쓰기
+avoid_en:
+- Edits that turn into hate speech or generalizations about an entire nationality
+- Using the news broadcast clip as-is in ads or contests
+swap:
+  keep:
+  - 진지한 표정으로 알맹이 없는 말을 꺼내는 태도
+  - '''Fun, Cool, Sexy'' 세 단어 나열'
+  change:
+  - 그럴싸하게 포장하려는 사소한 주제
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 약 7.8초, 원래 영어 음성과 뉴스 자막 그대로. 앞에서 뜬구름 잡는 계획을 깔고 클립으로 받는다.
+  example:
+    situation: 기말고사 계획을 묻는 친구에게 진지한 표정으로
+    text: 공부는 Fun하고 Cool하고 Sexy하게 해야 합니다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2019-09
+risk:
+  level: high
+  note: 뉴스 방송 화면이라 저작권은 언론사에 있어요. 정치 발언이 얽힌 밈이니 말투 풍자 정도로만 써요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 고이즈미 신지로
+  works:
+  - JTBC 뉴스
+  situations:
+  - 동어반복
+  - 동문서답
+  - 말돌리기
+  - 빈수레
+  - 발표 얼버무리기
+  see:
+  - 정장
+  - 마이크
+  - 기자회견
+  - 진지한 표정
+  - 뉴스 자막
+  topic:
+  - 뉴스
+  - 영어권 밈
+  - 말투·대사
+  - 일본 밈
+  from:
+  - 유엔 기후행동 정상회의
+  find:
+  - 기후변화 섹시해야 일본 장관
+  - 동어반복 정치인 밈
+  - 그것이 약속이니까 정치인
+  - 펀쿨섹좌 뜻
+  - 알맹이 없는 진지한 화법 짤

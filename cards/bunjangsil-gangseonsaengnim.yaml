@@ -1,0 +1,127 @@
+id: bunjangsil-gangseonsaengnim
+name:
+  ko: 니들이 고생이 많다
+  en: You all have it rough
+aliases:
+- 너희가 고생이 많다
+- 분장실의 강선생님
+- 강유미 니들이 고생이 많다
+- 고생이 많다
+kind: scene
+origin:
+  region: kr
+  source: 개그콘서트 (KBS) 코너 '분장실의 강선생님'
+  year: 2009
+  who: 강선생님(강유미 분)
+  line: 니들이 고생이 많다
+  look: 파격적인 뽀글머리·과한 분장 차림으로 의자에 기대 앉아 후배들을 인자한 척 내려다보는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EB%B6%84%EC%9E%A5%EC%8B%A4%EC%9D%98%20%EA%B0%95%EC%84%A0%EC%83%9D%EB%8B%98
+  src2: http://www.sisapress.com/news/articleView.html?idxno=50925
+fetch:
+  query:
+  - 개그콘서트 분장실의 강선생님 니들이 고생이 많다
+  - 강유미 니들이 고생이 많다
+  urls:
+  - url: https://www.youtube.com/watch?v=TZ3bqLAMujM
+    start: '2:55.3'
+    end: '3:03.0'
+    note: 'KBS COMEDY: 크큭티비 — 과한 분장의 강유미가 안영미 부채질을 받으며 ''영미야 네가 고생이 많다''라고 말하는 장면'
+  local: null
+meaning: 여유로운 선배나 윗사람이 아랫사람을 위로하는 척 위세를 부리는 말
+explain: 2009년 KBS 〈개그콘서트〉 코너 〈분장실의 강선생님〉에서 왕고 선배 강유미가 기괴한 분장을 한 채 후배들에게 던지던 고정 멘트다. '너희가(니들이) 고생이 많다?'로도 불리며, 선후배
+  위계질서를 비틀어 큰 인기를 얻었다. 힘든 티를 내는 동료나 친구에게 짐짓 선배처럼 인자한 척 말할 때 쓴다.
+meaning_en: A mock-condescending 'You all are working hard' from an extravagantly costumed senior comedian, used
+  to playfully act like a dramatic boss or elder.
+emotion:
+- 여유
+- 허세
+- 풍자
+- 웃김
+use_when:
+- 야근·팀플로 지친 동기들에게 괜히 팀장 말투로 격려할 때
+- 집안일 다 끝내고 소파에 누워 가족들에게 수고했다고 말할 때
+- 게임에서 나만 먼저 죽어 관전하며 열심히 싸우는 팀원을 볼 때
+- 연휴에 출근하는 친구에게 이불 속에서 톡을 보낼 때
+use_when_en:
+- When joking around with exhausted teammates using dramatic boss energy
+- When lounging on the sofa after chores and praising the rest of the family
+- When spectating after dying first in a game while your squad fights hard
+- When texting a friend working on a holiday from under your blanket
+avoid:
+- 실제 직장 내 괴롭힘이나 군기 문화 피해 상황
+- 상업 광고나 공모전에 방송 화면을 허락 없이 쓰기
+avoid_en:
+- Real workplace bullying or toxic hierarchy situations
+- Using the broadcast clip in ads or contests without permission
+swap:
+  keep:
+  - 늘어지는 인자한 톤과 약간의 콧소리
+  - 분장·의자 등 과장된 선배 자세
+  change:
+  - 격려받는 대상('니들' 자리)
+edit:
+  layout: hero
+  sec: 7.5
+  audio: original
+  note: 앞에 '수고했어' 같은 말을 깔지 말고, 한가한 내 모습과 힘든 친구 모습을 교차한 뒤 3~5초 클립을 바로 붙인다.
+  example:
+    situation: 팀원들 밤새울 때 난 내 파트 먼저 끝내고 누워 있을 때
+    text: 그래 얘들아, 니들이 고생이 많다
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2009'
+risk:
+  level: high
+  note: KBS 예능 방송 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 강유미
+  - 안영미
+  - 정경미
+  - 김경아
+  works:
+  - 개그콘서트
+  - 분장실의 강선생님
+  situations:
+  - 위로
+  - 선배 말투
+  - 장난스러운 꼰대미
+  - 관전
+  see:
+  - 분장
+  - 파마 가발
+  - 분장실
+  - 의자
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - 개그콘서트
+  find:
+  - 분장실 강유미 대사
+  - 골룸 분장 안영미
+  - 선배님이 니들이 고생이 많다
+  - 개콘 강선생님
+  - 그래 영미야 니가 고생이 많다
+variants:
+- text: '니들이 고생이 많다 :: 국민대학교 온라인갤러리'
+  note: 대학 온라인 갤러리 글 제목으로 쓰인 사례
+  src: https://k-art.kookmin.ac.kr/author/professor/149/1091
+  text_en: 'You all have it rough :: Kookmin University Online Gallery'
+  note_en: Title of a university online gallery essay
+- text: 그래 영미야 니가 고생이 많다^^
+  note: 크큭티비 공식 업로드 제목 속 응용 표현
+  src: https://www.youtube.com/watch?v=TZ3bqLAMujM
+  text_en: Yeah Young-mi, you're the one having a rough time^^
+  note_en: Phrase echoed in KBS Comedy's official upload title

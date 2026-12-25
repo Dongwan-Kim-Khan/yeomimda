@@ -1,0 +1,148 @@
+id: dragostea-din-tei-maiyahi
+name:
+  ko: 마이야히 (Dragostea Din Tei)
+  en: Dragostea Din Tei
+aliases:
+- 마이야히
+- Numa Numa
+- 마이아히
+- 누마 누마 송
+- Numa Numa Song
+- Numa Numa guy
+- 사랑의 마이야히
+kind: sound
+origin:
+  region: global
+  source: 몰도바 그룹 O-Zone 곡(루마니아어)
+  year: 2003
+  who: O-Zone
+  line: null
+  look: 후렴이 '마이야히'처럼 들리는 몬더그린으로 유명
+  verified: checked
+  src: https://namu.wiki/w/Dragostea%20Din%20Tei
+fetch:
+  query:
+  - 마이야히 마이야후
+  - Dragostea Din Tei Numa Numa
+  urls:
+  - url: https://www.youtube.com/watch?v=YnopHCL1Jk8
+    start: '1:00.0'
+    end: '1:08.0'
+    note: Time Records(공식) — O-Zone 'Dragostea Din Tei [Official Video]'(286초). 마이야히 음절이 나오는 구간이 앞 60초 안일 수 있어 시각은
+      귀로 확인하길 권함.
+  local: null
+meaning: 후렴이 '마이야히'로 들리는 루마니아어 노래
+explain: 몰도바 그룹 O-Zone의 곡으로 2004년 여름 유럽에서 크게 히트했다. 뜻 없는 추임새가 우리 귀에는 '마이야히'로 들려 한국어 몬더그린 가사와 영상이 돌았다. 전화를 거는 장면이나
+  옛 인터넷 감성을 낼 때 쓴다.
+meaning_en: O-Zone's Romanian-language hit whose chorus Koreans hear as 'maiyahi', tied to early-2000s internet
+  nostalgia.
+emotion:
+- 웃음
+- 신남
+- 추억
+use_when:
+- 밤늦게 친구가 영상 통화를 걸어오며 얼굴을 들이밀 때
+- 노래방에서 뜻도 모르는 가사를 자신 있게 따라 부를 때
+- 부모님 창고에서 옛날 MP3 플레이어를 찾아냈을 때
+- 동창회에서 초등학교 때 유행하던 노래 얘기가 나올 때
+use_when_en:
+- When a friend video-calls late at night with their face filling the screen
+- When you belt out lyrics you don't understand at karaoke
+- When you dig an old MP3 player out of your parents' storage
+- When songs from elementary school come up at a reunion
+avoid:
+- 원곡을 길게 깔기(음원 저작권)
+- 음악 저작권을 확인하지 않고 학교·공모전 영상에 쓰기
+- 외국어 가사에 번역 자막 달기
+avoid_en:
+- Playing the original song long (music copyright)
+- Using it in school or contest entries
+- Adding translated captions to the foreign lyrics
+swap:
+  keep:
+  - 후렴 멜로디
+  change:
+  - 자막 속 상황
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only, 후렴 멜로디 1~2초. 전화·통화 컷에 후렴이 시작되는 박을 맞추고 원음 그대로. 가사는 자막으로 옮기지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 노래 원곡에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - O-Zone
+  - 단 발란(Dan Balan)
+  - 게리 브롤즈마(Gary Brolsma)
+  - 마에다 켄
+  - 현영
+  works:
+  - Newgrounds
+  - 위저 Pork And Beans 뮤직비디오
+  - 사우스 파크
+  - 누마헤이
+  situations:
+  - 립싱크
+  - 전화
+  - 중독성
+  - 2000년대 추억
+  - 몬더그린
+  - 춤
+  - 신남
+  see:
+  - 남자
+  - 웹캠
+  - 노래
+  topic:
+  - 노래
+  - 인터넷 문화
+  - 영어권 밈
+  from:
+  - O-Zone
+  - Numa Numa
+  find:
+  - 마이야히 노래
+  - 귀에 맴도는 후렴
+  - 외국 노래 잘못 들림
+  - 웹캠 앞에서 춤추는 남자
+  - 몬더그린
+  - 전화하는 가사
+  - 루마니아 노래
+  - 마이야후 노래
+variants:
+- text: 아 오늘 지수 마이야히였구나
+  note: 디시 나스닥 갤 글 제목 — 출렁인 장을 '마이야히'라고 부름
+  src: https://gall.dcinside.com/mgallery/board/view/?id=nasdaq&no=2248680
+  best: true
+  text_en: Oh, so today the index was 마이야히 (swinging up and down)
+  note_en: DC Nasdaq gallery title; a choppy market called 'maiyahi'
+- text: 마에다 켄의 '사랑의 마이야히'
+  note: 2005년 일본 여장 커버 싱글, 오리콘 12위(2005)
+  src: https://namu.wiki/w/Dragostea%20Din%20Tei
+  use: false
+- text: 현영 '누나의 꿈'
+  note: 2006-03 방송인 현영의 한국어 커버 제목
+  src: https://namu.wiki/w/Dragostea%20Din%20Tei
+  use: false
+- text: 마이야히 랩 버전 / 항공기 버전 / 전 세계 대통령 및 지도자 버전 / 침착맨 버전 / 고길동 버전
+  note: 영상 제목들
+  src: https://namu.wiki/w/Dragostea%20Din%20Tei
+  use: false
+- text: 나스닥 마이야히후
+  note: 디시 S&P500 갤 글 제목 — 지수가 오르내리는 걸 후렴 소리로
+  src: https://gall.dcinside.com/mgallery/board/view/?id=snp500index&no=93932
+  text_en: Nasdaq 마이야히후 (maiyahi-hu)
+  note_en: 'DC S&P500 gallery title: index ups and downs as the chorus'

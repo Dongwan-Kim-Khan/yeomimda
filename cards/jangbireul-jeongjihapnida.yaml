@@ -1,0 +1,108 @@
+id: jangbireul-jeongjihapnida
+name:
+  ko: 장비를 정지합니다
+  en: '"Shutting down the equipment" (Half-Life Korean dub)'
+aliases:
+- 장비를 정지합니다 정지하겠습니다
+- 정지가 안 돼
+- 하프라이프 과학자 더빙
+- 정지시킬 수가 없어
+kind: sound
+origin:
+  region: kr
+  source: 하프라이프 (게임) 한국어 더빙판
+  year: 2003
+  who: 과학자
+  line: 장비를 정지합니다. 정지하겠습니다. 안 되잖아? 어, 정지가 안 돼. 정지시킬 수가 없어. 안 돼!
+  look: 화면 없이 과학자 두 명이 기계가 멈추지 않자 당황해 외치는 목소리만 나오는 소리
+  verified: checked
+  src: https://namu.wiki/w/%EC%9E%A5%EB%B9%84%EB%A5%BC%20%EC%A0%95%EC%A7%80%ED%95%A9%EB%8B%88%EB%8B%A4
+  src2: https://www.hellot.net/news/article.html?no=116939
+fetch:
+  query:
+  - 하프라이프 장비를 정지합니다
+  urls:
+  - url: https://www.youtube.com/watch?v=1c4V0Dyktqo
+    start: '0:00.0'
+    end: '0:09.3'
+    note: 하프라이프 과학자가 '장비를 정지합니다'부터 '안 돼'까지 말하는 효과음
+  local: null
+meaning: 멈추려 해도 멈춰지지 않아 쩔쩔매는 상황
+explain: 게임 〈하프라이프〉 한국어 더빙판에서 과학자가 폭주하는 장비 앞에서 하는 대사다. 목소리가 어색하고 담담해서 긴박한 장면이 오히려 웃겨 유명해졌다. 통제가 안 되는 일에 쩔쩔맬 때 쓴다.
+meaning_en: A scientist's flat, panicky lines in the Korean dub of Half-Life as a machine won't stop, used when
+  things spiral out of control.
+emotion:
+- 당황
+- 허둥지둥
+- 어색함
+use_when:
+- 새벽에 알람이 안 꺼지고 계속 울릴 때
+- 팀플 단톡방 알림이 멈추지 않을 때
+- 노트북 업데이트가 꺼지지 않고 계속 진행될 때
+- 야식을 그만 시키려 해도 손이 멈추지 않을 때
+use_when_en:
+- When your alarm won't stop ringing at dawn
+- When the group-project chat notifications won't stop
+- When a laptop update won't cancel and keeps going
+- When you can't stop yourself from ordering another late-night meal
+avoid:
+- 실제 기계 사고나 재난 영상
+- 광고·공모전에 게임 음원 그대로 쓰기
+- 진짜 위급한 상황을 알리는 안내
+avoid_en:
+- Videos of real machine accidents or disasters
+- Using the game audio as-is in ads or contests
+- Real emergency notices
+swap:
+  keep:
+  - 담담하게 허둥대는 말투
+  - '''안 돼'' 마무리'
+  change:
+  - 멈추지 않는 대상
+edit:
+  layout: audio_only
+  sec: 8.0
+  audio: original
+  note: 9초쯤, 원래 소리 그대로. 멈추지 않는 장면을 보여 주며 첫 대사에 맞춘다.
+  example:
+    situation: 알람이 꺼지지 않고 계속 울릴 때
+    text: 장비를 정지합니다. 정지하겠습니다. 안 되잖아?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 게임 음성이라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people: []
+  works:
+  - 하프라이프
+  situations:
+  - 통제 불능
+  - 당황
+  - 멈추지 않음
+  - 허둥지둥
+  see:
+  - 검은 화면
+  - 소리만
+  topic:
+  - 게임
+  - 효과음
+  - 말투·대사
+  from:
+  - 하프라이프
+  find:
+  - 정지가 안 돼 효과음
+  - 어색한 한국어 더빙 게임
+  - 과학자 목소리 밈
+  - 멈추지 않을 때 쓰는 소리
+  - 하프라이프 한국어 더빙

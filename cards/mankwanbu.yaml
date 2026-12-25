@@ -1,0 +1,100 @@
+id: mankwanbu
+name:
+  ko: 많관부
+  en: Mankwanbu (Please show lots of interest)
+aliases:
+- 많은 관심 부탁드립니다
+kind: line
+origin:
+  region: kr
+  source: SNS·연예계 홍보 멘트 줄임말
+  year: null
+  who: 불특정
+  line: 많관부
+  look: 텍스트 줄임말 표현
+  verified: web
+  src: https://namu.wiki/w/%EB%A7%8E%EA%B4%80%EB%B6%80
+  src2: https://view.asiae.co.kr/article/2020111908022300197
+fetch:
+  query:
+  - 많관부
+  - 많은 관심 부탁드립니다 줄임말
+  urls: []
+  local: null
+meaning: '''많은 관심 부탁드립니다''를 줄인 가벼운 홍보 인사'
+explain: '''많은 관심 부탁드립니다''의 앞 글자를 모은 세 글자 말이다. 새 음반이나 방송을 알리는 연예인과 인플루언서, 팬들이 SNS 홍보 글 끝에 자주 붙인다. 무언가를 새로 시작하거나
+  공개하며 부담 없이 응원을 청할 때 쓴다.'
+meaning_en: Short for 'please show lots of interest,' a light sign-off used when promoting new projects or posts.
+emotion:
+- 기대
+- 친근
+- 응원 요청
+use_when:
+- 새 유튜브 채널이나 계정을 열어 첫 게시물을 올릴 때
+- 동아리 전시회나 축제 부스 홍보 포스터를 공유할 때
+- 중고거래나 플리마켓 오픈 글을 가볍게 홍보할 때
+- 과제 설문지 링크를 동기 단톡방에 올리며 부탁할 때
+use_when_en:
+- When launching a new YouTube channel or social account
+- When promoting a club exhibition or festival booth
+- When sharing a small pop-up or flea market post
+- When dropping a survey link in a class group chat
+avoid:
+- 기관 공식 보도자료나 격식 있는 거래처 메일
+- 취지를 설명하지 않고 처음부터 끝까지 줄임말만 쓰기
+avoid_en:
+- Official press releases or formal business emails
+- Replacing clear explanations with slang alone
+swap:
+  keep:
+  - 문장 끝에 붙이는 세 글자 마무리
+  change:
+  - 홍보 대상(영상, 앨범, 부스, 설문 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 홍보 카드뉴스나 영상 맨 마지막 컷에 작게 붙여 마무리 톤을 살린다.
+  example:
+    situation: 졸업 과제 설문 링크를 단톡방에 올릴 때
+    text: 조금만 시간 내 주세요! 많관부
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 누구나 쓰는 홍보 인사 줄임말이라 저작권 제약이 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 홍보
+  - 새 출발
+  - 응원 부탁
+  - 마무리 인사
+  see:
+  - 게시글 끝줄
+  - 포스터 문구
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  - 회사
+  - 학교
+  - 덕질
+  from:
+  - SNS
+  - 연예계 홍보
+  find:
+  - 많은 관심 부탁드립니다 줄임말
+  - 홍보 끝인사 신조어
+  - 많사부 비슷한 말
+  - 아이돌 라이브 많관부

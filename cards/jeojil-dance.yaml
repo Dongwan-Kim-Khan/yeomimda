@@ -1,0 +1,141 @@
+id: jeojil-dance
+name:
+  ko: 저질 댄스
+  en: Dirty dance
+aliases:
+- Dirty Dance
+- 엘리베이터 가이(해외에서 강남스타일 장면)
+- 노홍철 허리춤
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC) 모내기(비) 특집 (2007-06)
+  year: 2007
+  who: 노홍철
+  line: (대사 없음. No Limit 2 Unlimited BGM 위에서 춤)
+  look: 노홍철이 허리를 돌리는 난동 수준의 춤
+  verified: checked
+  src: https://namu.wiki/w/%EC%A0%80%EC%A7%88%20%EB%8C%84%EC%8A%A4
+fetch:
+  query:
+  - 무한도전 노홍철 저질댄스 모내기 특집 No Limit
+  urls:
+  - url: https://www.youtube.com/watch?v=X36Ejfg-c1Q
+    start: '0:52.0'
+    end: '1:04.0'
+    note: 'TV-People(공식) — 무한도전 모내기 특집(2007-06) 무한리 노래자랑에서 노홍철이 저질댄스를 추는 장면 (화면 자막: 0:48 저질댄스 시동거는 돌+I / 1:02 무한리
+      휩쓴 저질댄스!)'
+  local: null
+meaning: 충격적 몸개그 댄스
+explain: 〈무한도전〉 모내기 특집(2007)에서 노홍철이 No Limit 2 Unlimited 음악에 맞춰 허리를 마구 돌리며 춘 충격적인 몸개그 춤. 부끄러움 없이 막춤을 출 때 쓴다.
+meaning_en: '''Trashy dance'' — a shockingly silly, slapstick dance.'
+emotion:
+- 민망
+- 웃김
+use_when:
+- 춤 장면 효과
+- BGM 컷
+- 부끄러움 없이 허리를 막 돌리며 춤출 때
+- 회식 자리에서 막춤으로 분위기를 띄울 때
+- 혼자 방에서 아무도 안 볼 때 춤출 때
+use_when_en:
+- Effect for dance scenes
+- BGM cuts
+- When you dance wildly with no shame
+- When you liven up a dinner with freestyle dancing
+- When you dance alone in your room where nobody sees
+avoid:
+- MBC 원본 영상을 길게 쓰기(저작권)
+- 배경 음악의 저작권을 확인하지 않고 공모전·광고에 쓰기
+- 노홍철을 조롱하는 연출
+avoid_en:
+- Long use of the original MBC footage (copyright)
+- Contest entries or ads without checking BGM copyright (2 Unlimited)
+- Mocking Noh Hong-chul
+swap:
+  keep:
+  - BGM 무한도전 느낌
+  change:
+  - 없음
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 춤 컷에 BGM 박을 맞춰 충격 몸개그 구간만. 인스타 릴스에만.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 배경 음악은 2 Unlimited의 'No Limit'이라 저작권이 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 노홍철
+  - 싸이
+  - 유재석
+  - 정형돈
+  - 박명수
+  - 하하
+  - 티에리 앙리
+  - 김연아
+  works:
+  - 무한도전
+  - 무모한도전 탈수기 vs 인간(2005, 첫 방송)
+  - 2007-06 모내기(비) 특집
+  - 강남스타일 뮤직비디오(엘리베이터 장면)
+  - No Limit - 2 Unlimited(BGM)
+  situations:
+  - 몸개그
+  - 민망함
+  - 난동
+  - 허리 튕기기
+  - 갑자기 춤
+  - 미친 텐션
+  - 엘리베이터
+  see:
+  - 춤
+  - 허리
+  topic:
+  - 예능
+  - 춤
+  - 코미디
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 허리 돌리는 춤
+  - 난동 수준 춤
+  - 몸개그 댄스
+  - 저질 춤
+  - 민망한 춤
+  - 엘리베이터 춤
+  - 옛날 예능 춤
+variants:
+- text: 사료보고 기분째져서 동생방가서 노홍철저질댄스 3번갈기고옴
+  note: 디시 갤 글, 기쁜 소식에 저질댄스로 신남 표현
+  src: https://gall.dcinside.com/mgallery/board/view/?id=silverpalace&no=69841
+  best: true
+  text_en: So thrilled by the free rewards I went to my sibling's room and did Noh Hong-chul's 저질댄스 (trashy dance)
+    3 times
+  note_en: DC gallery post; showing joy at good news
+- text: 코리안 사이코 앙리 침공
+  note: 티에리 앙리 편 자막
+  src: https://namu.wiki/w/%EC%A0%80%EC%A7%88%20%EB%8C%84%EC%8A%A4
+  use: false
+- text: 일본 열도 경악!!!
+  note: 긴자 한복판에서 춘 장면 자막
+  src: https://namu.wiki/w/%EC%A0%80%EC%A7%88%20%EB%8C%84%EC%8A%A4
+  use: false
+- text: 지피티 이놈은 릴리스 제로투 만들랫더니 릴리스로 노홍철 저질댄스를 만들고있냐
+  note: 디시 FGO 갤 글, AI가 만든 엉망 춤 영상을 두고
+  src: https://gall.dcinside.com/mgallery/board/view/?id=mfgo&no=4641986
+  text_en: I told GPT to make a Lilith Zero Two dance and it's making Noh Hong-chul's 저질댄스 (trashy dance)?
+  note_en: DC FGO gallery post about a messy AI-made dance video

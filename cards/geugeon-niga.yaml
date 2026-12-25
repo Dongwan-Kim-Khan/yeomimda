@@ -1,0 +1,112 @@
+id: geugeon-niga
+name:
+  ko: 그건 니가 (그건 당신이)
+  en: That's because you... (Benzema meme)
+aliases:
+- 그건 니가
+- 그건 당신이
+- 그건 내가
+- 벤제마 짤
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 해외축구 갤러리 (2018, 카림 벤제마 2017 인스타 사진)
+  year: 2018
+  who: 카림 벤제마 짤(해축갤)
+  line: 그건 니가
+  look: 선글라스 끼고 손가락을 구부린 채 가리키는 벤제마 사진과 함께 낚시 제목 뒤에 반전처럼 붙는 3~4글자.
+  verified: web
+  src: https://namu.wiki/w/%EA%B7%B8%EA%B1%B4%20%EB%8B%88%EA%B0%80
+  src2: https://www.fmkorea.com/best/1251062278
+fetch:
+  query:
+  - 그건 니가 벤제마 짤
+  - 그건 당신이 1등급 받을 갤러
+  urls: []
+  local: null
+meaning: 말끝에 '그건 니가'를 붙여 탓을 돌리는 댓글 틀
+explain: 2018년 해외축구 갤러리에서 벤제마가 손가락질하는 듯한 사진과 함께 퍼졌다. '이유가 뭘까?'라는 제목 뒤에 '그건 니가 ~때문'으로 받아치고, 반대로 '바로 당신입니다'라며 응원할
+  때 쓴다.
+meaning_en: '''That''s because you...'' — a comeback that pins the reason on the other person, or flips into praise'
+emotion:
+- 약올림
+- 장난
+- 반전
+- 훈훈(변형)
+use_when:
+- 지각한 이유를 버스 탓하는데 늦잠 잔 걸 친구가 알 때
+- 연애를 왜 못 하냐는 푸념에 단톡방이 바로 답할 때
+- 게임에서 졌다고 팀 탓하는 친구에게 한마디 할 때
+- 면접 앞둔 친구에게 합격할 사람은 너라고 띄워 줄 때
+use_when_en:
+- When you blame the bus but your friend knows you overslept
+- When someone asks why they're single and the chat answers instantly
+- When a friend blames the team for losing a game
+- When you tell an interview-nervous friend the one passing is them
+avoid: []
+swap:
+  keep:
+  - 짧은 단답 '그건 니가'
+  change:
+  - 뒤에 생략된 대상(또는 '그건 내가', '바로 당신입니다')
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: '''왜 안 될까?'' 질문 컷 다음에 화면을 확 당기며 손가락질 자세와 ''그건 니가''를 띄운다.'
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 해외에서 변형된 인종차별 말장난과 스포츠 멸칭은 절대 쓰지 마세요. 벤제마 원본 사진은 초상권에 주의하세요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 오늘 OO경기가 재미없었던 이유 → 그건 니가 XXX팬이기 때문이지
+  note: 해축갤 원조 낚시글·댓글 패턴.
+  src: https://namu.wiki/w/%EA%B7%B8%EA%B1%B4%20%EB%8B%88%EA%B0%80
+  use: false
+- text: 그건 당신이
+  note: 존댓말로 바꾼 완곡·장난형.
+  src: https://namu.wiki/w/%EA%B7%B8%EA%B1%B4%20%EB%8B%88%EA%B0%80
+  use: false
+- text: 1등급 받을 갤러 → 바로 당신입니다.
+  note: 수능 갤러리 등지에서 응원·훈훈하게 뒤튼 긍정 변형.
+  src: https://namu.wiki/w/%EA%B7%B8%EA%B1%B4%20%EB%8B%88%EA%B0%80
+  text_en: The gallery user who'll get grade 1 → that's you.
+  note_en: warm, cheering variant from CSAT galleries
+- text: 그건 내가
+  note: 손가락 방향을 거꾸로 포토샵해 자학 개그로 쓴 변형.
+  src: https://namu.wiki/w/%EA%B7%B8%EA%B1%B4%20%EB%8B%88%EA%B0%80
+  use: false
+- text: 정보) 벤제마의 해변을 찾아서
+  note: '에펨코리아 포텐: 짤방 원본 장소까지 역추적하며 화제된 커뮤니티 사례.'
+  src: https://www.fmkorea.com/best/1251062278
+  use: false
+labels:
+  see:
+  - 선글라스
+  - 손가락
+  - 축구선수
+  - 남자
+  topic:
+  - 표정 짤
+  - 인터넷 문화
+  - 축구
+  find:
+  - 선글라스 낀 손가락질
+  - 그건 네가 노잼이라서
+  - 상대 약올리는 반전
+  - 가리키는 손가락 사진
+  - 낚시 제목 반전
+  - 너 때문이야 짤
+  - 말꼬리 끊기
+  - 벤제마 사진

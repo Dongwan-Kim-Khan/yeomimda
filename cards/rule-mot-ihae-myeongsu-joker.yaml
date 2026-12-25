@@ -1,0 +1,146 @@
+id: rule-mot-ihae-myeongsu-joker
+name:
+  ko: 룰을 이해 못 한 박명수 (조커!)
+  en: Myungsu Who Missed the Rules (Joker!)
+aliases:
+- 룰을 이해 못 한 박명수
+- 박명수 조커
+- 조커박
+- 박명수의 룰 이해력
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC) 말하는 대로
+  year: null
+  who: 박명수
+  line: 조커!
+  look: '''조커'' 찬스 칸에 진짜로 "조커!"라고 써서 붙이고 의기양양한 박명수, 멤버들이 비웃는 장면'
+  verified: checked
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%EC%9D%98%20%EB%A3%B0%20%EC%9D%B4%ED%95%B4%EB%A0%A5
+fetch:
+  query:
+  - 무한도전 말하는 대로 조커 박명수
+  - 박명수 조커 칸
+  urls:
+  - url: https://www.youtube.com/watch?v=ki58JNJGxCQ
+    start: '4:37.0'
+    end: '4:44.5'
+    note: 오분순삭(공식) — 무한도전 말하는 대로 특집(2012-08-11). 박명수가 '조커가 있으면 맘대로 하는 거...?'라며 '조커!'라고 써 붙인 판을 공개하고 멤버들이 폭소하는 장면(5:10
+      '조커!' 클로즈업).
+  local: null
+meaning: 설명서를 글자 그대로만 읽고 틀린 것
+explain: 〈무한도전〉에서 박명수가 '조커' 찬스 칸에 진짜로 '조커!'라고 써 붙이고 의기양양해하다 비웃음을 산 장면. 지시를 글자 그대로만 읽고 틀렸을 때 쓴다.
+meaning_en: Park Myung-soo misreading the rules ("Joker!") — following instructions too literally and getting it
+  wrong.
+emotion:
+- 어이없음
+- 민망
+- 웃음
+use_when:
+- 규칙을 오해하고 자신만만한 자기 자신
+- 시험·과제 지시를 글자 그대로 따라 한 실수
+- 공지에 '자유 주제'라 적혀 있어서 정말 아무거나 냈을 때
+- 레시피 대로 했더니 '소금 약간'을 한 스푼 넣어 망쳤을 때
+- 게임 규칙을 반만 이해하고 자신 있게 나섰다 당황할 때
+use_when_en:
+- Me, confidently misunderstanding the rules
+- Mistakes from taking exam or assignment instructions literally
+- When the notice says free topic and you really hand in anything
+- When you follow a recipe literally and wreck it with a full spoon of salt
+- When you confidently play a game after half-reading the rules
+avoid:
+- MBC 원본을 그대로 쓰기(저작권)
+- 실제 시험·지시를 오해한 친구를 놀리는 쪽으로 쓰기
+- 의기양양→비웃음 대비 없이 쓰기
+avoid_en:
+- Using the original MBC clip as is (copyright)
+- Teasing a friend who misread a real exam or instruction
+- Using it without the proud-then-laughed-at contrast
+swap:
+  keep:
+  - 의기양양한 표정 → 비웃음 대비
+  change:
+  - 붙이는 단어
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 글자 그대로 따른 실수 컷에 의기양양한 표정과 '조커!' 자막을 박에 맞춘다. 방송 원본은 짧게 인용하고 원음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 장면이라 저작권은 방송사와 제작사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 박명수
+  - 유재석
+  - 정형돈
+  - 정준하
+  - 길
+  - 하하
+  - 노홍철
+  works:
+  - 무한도전
+  - 무한도전 말하는 대로
+  - 무한도전 꼬리잡기 특집
+  - 무한도전 공동경비구역
+  - 무한도전 숫자야구
+  situations:
+  - 규칙 오해
+  - 글자 그대로
+  - 설명서
+  - 실수
+  - 눈치 없음
+  - 시험
+  - 과제
+  - 멍청한 짓
+  see:
+  - 아저씨
+  - 종이
+  - 글씨
+  topic:
+  - 예능
+  - 표정 짤
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 글자 그대로 쓴 사람
+  - 조커 쓴 종이
+  - 룰 못 알아들음
+  - 의기양양한 표정
+  - 멤버들이 비웃음
+  - 설명서 곧이곧대로
+  - 찬스 칸에 조커
+variants:
+- text: 룰을 완전히 이해하지 못한 박명수 같은 상대 매칭되면
+  note: '디시 제5인격 갤 글(2020-10) 본문 일부: 엉뚱하게 플레이하는 상대'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=identity5&no=771584
+  best: true
+  text_en: If I get matched with an opponent like Park Myung-soo who never fully got the rules
+  note_en: From a DC Identity V post (2020-10); an oddball opponent
+- text: 조커 붙이면... 쓰는 거 아니야 자기 맘대로?
+  note: 조커 칸에 '조커!'라고만 쓴 뒤 박명수가 멤버들에게 되물은 말(말하는 대로 편)
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%EC%9D%98%20%EB%A3%B0%20%EC%9D%B4%ED%95%B4%EB%A0%A5
+  use: false
+- text: 무도 추격전 특) 룰 이해 못한 박명수의 캐리
+  note: '디시 갤 글 제목(2021-08): 본문 ''웃음을 캐리하건 게임을 캐리하건 둘 중 하나는 함'''
+  src: https://gall.dcinside.com/mgallery/board/view/?id=mnet_k&no=19591339
+  text_en: Infinite Challenge chase special) Park Myung-soo carries without understanding the rules
+  note_en: DC gallery post title (2021-08)
+- text: 재넌=룰이해못한박명수 릎=이광수
+  note: '디시 스트리머 갤 글 제목(2020-07): 합방 멤버를 예능 캐릭터에 빗댐'
+  src: https://gall.dcinside.com/board/view/?id=stream&no=4339867
+  text_en: Jaeneon = 룰이해못한박명수 (Park Myung-soo who didn't get the rules), Leup = Lee Kwang-soo
+  note_en: DC Inside streamer board title (2020-07); streamers as TV types

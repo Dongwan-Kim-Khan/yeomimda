@@ -1,0 +1,115 @@
+id: ipdeok
+name:
+  ko: 입덕·탈덕
+  en: Ip-deok & Tal-deok (Entering & Leaving fandom)
+aliases:
+- 입덕
+- 탈덕
+- 입덕부정기
+kind: line
+origin:
+  region: kr
+  source: 온라인 팬덤·덕질 문화 용어
+  year: null
+  who: null
+  line: 입덕 / 탈덕
+  look: 어떤 대상에 푹 빠지거나 흥미를 접는 전환점을 가리키는 말
+  verified: web
+  src: https://namu.wiki/w/%ED%83%88%EB%8D%95
+  src2: https://www.joongang.co.kr/article/25038847
+fetch:
+  query:
+  - 입덕 탈덕 뜻
+  - 입덕부정기 뜻
+  urls: []
+  local: null
+meaning: 어떤 대상의 팬이 되기 시작함, 반대로 팬 활동을 그만둠
+explain: ‘오덕후’의 ‘덕’에 들 입(入)과 벗을 탈(脫)을 붙여 만든 팬덤 말이다. 인물·작품·취미에 새로 빠져들면 입덕, 관심을 접고 떠나면 탈덕이라 한다. 좋아하는 마음을 아직 부정하는 과도기는
+  입덕부정기라 부르며, 빠져들거나 식는 순간을 재미있게 짚을 때 쓴다.
+meaning_en: Fandom slang combining 'deok' (fan/geek) with 'enter' (ip-deok) and 'leave' (tal-deok) to describe getting
+  hooked on or drifting away from a favorite.
+emotion:
+- 설렘
+- 열정
+- 아쉬움
+- 유머
+use_when:
+- 별 기대 없이 본 드라마 1화를 틀었다가 밤새 정주행했을 때
+- 오랜만에 꽂힌 취미 장비에 첫 주문을 완료했을 때
+- 예전에 모으던 굿즈를 정리하며 다른 관심사로 넘어갈 때
+- 안 좋아한다면서 유튜브 추천 영상을 계속 눌러 보는 친구를 놀릴 때
+use_when_en:
+- When you put on episode one casually and end up binging all night
+- When you buy starter gear for a brand-new hobby obsession
+- When you clear out old merch and move on to a different interest
+- When teasing a friend who denies liking something while clicking every clip
+avoid:
+- 특정 팬덤을 조롱하거나 비꼬는 공격적 비교 글
+- 실제 이별이나 중대한 사고에 가벼운 농담처럼 붙이기
+avoid_en:
+- Hostile posts mocking or attacking specific fandoms
+- Applying playful fandom slang to painful breakups or serious incidents
+swap:
+  keep:
+  - 들어가고 나오는 비유
+  change:
+  - 입덕·탈덕의 계기
+  - 부정기·완덕 같은 단계 말
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: '''부정 → 검색 → 정주행 → 입덕'' 순서로 3~4컷 편집하면 공감 포인트가 뚜렷하다.'
+  example:
+    situation: 관심 없다던 그룹 직캠을 새벽 2시까지 본 걸 들켰을 때
+    text: 지금 딱 입덕부정기 거치는 중이네
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 팬덤과 일상에서 오래 쓰인 말이라 저작권이나 표현 부담 없이 쓰기 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 팬 입문
+  - 취미 변화
+  - 정주행
+  - 부정기
+  see:
+  - 감정 변화
+  - 입문 계기
+  topic:
+  - 줄임말·신조어
+  - 덕질
+  - 아이돌
+  - 인터넷 문화
+  from:
+  - 팬덤 문화
+  find:
+  - 팬이 되기 시작했다는 신조어
+  - 좋아하는 거 그만두는 팬덤 용어
+  - 좋아하면서 아니라고 하는 시기
+  - 성덕 완덕과 같이 쓰는 말
+  - 드라마 보고 푹 빠질 때 쓰는 표현
+variants:
+- text: 입덕부정기
+  note: 이미 마음이 기울었는데도 아니라고 우기는 시기를 가리키는 파생어
+  src: https://www.joongang.co.kr/article/25038847
+  text_en: Ip-deok denial phase
+  note_en: Derived term for denying you are falling into a fandom when you already are
+- text: 완덕
+  note: 나쁜 감정 없이 질릴 만큼 즐기고 자연스럽게 끝냈다는 뜻의 변형
+  src: https://namu.wiki/w/%ED%83%88%EB%8D%95
+  text_en: Wan-deok (graduated happily)
+  note_en: Variation meaning you enjoyed something fully and moved on without bitterness

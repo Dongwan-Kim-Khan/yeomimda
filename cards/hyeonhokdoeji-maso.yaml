@@ -1,0 +1,107 @@
+id: hyeonhokdoeji-maso
+name:
+  ko: 절대 현혹되지 마소
+  en: Do not be deceived (The Wailing)
+aliases:
+- 절대 현혹되지 마라
+- 곡성 일광 현혹
+kind: scene
+origin:
+  region: kr
+  source: 곡성 (영화)
+  year: 2016
+  who: 일광(황정민 분)
+  line: 절대 현혹되지 마소
+  look: 검은 화면에 '절대 현혹되지 마라' 흰 글자가 떠오르는 영화 예고편 타이틀 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%9D%BC%EA%B4%91(%EA%B3%A1%EC%84%B1)
+  src2: https://brunch.co.kr/@sjy4416/19
+fetch:
+  query:
+  - 곡성 티저 예고편 현혹
+  urls:
+  - url: https://www.youtube.com/watch?v=Ej25zrnaTXk
+    start: '1:29.7'
+    end: '1:33.5'
+    note: 20th Century Studios Korea — 메인예고편 후반부에 '절대 현혹되지 마라' 문구가 뜨는 장면
+  local: null
+meaning: 그럴듯한 유혹이나 거짓말에 넘어가기 전에 던지는 경고
+explain: 영화 〈곡성〉(2016)에서 무속인 일광(황정민)이 한 말이다. 작중 실제 대사는 '절대... 절대 현혹되지 마소잉.'이고, 예고편과 포스터에는 '절대 현혹되지 마라'로 실렸다. 과장
+  광고, 가짜 소문, 야식·할인 유혹 앞에서 마음을 다잡으라고 경고할 때 쓴다.
+meaning_en: A warning from The Wailing (2016)—spoken as '절대 현혹되지 마소잉' and printed as '절대 현혹되지 마라'—used against bait,
+  hype, or temptation.
+emotion:
+- 경고
+- 불안
+- 의심
+use_when:
+- 다이어트 중 새벽에 치킨 쿠폰 알림이 떴을 때
+- 확인되지 않은 소문이나 자극적인 제목에 낚이기 직전일 때
+- 수상할 정도로 수익이 높다는 투자 광고를 볼 때
+- 마감 직전 '오늘만 할인' 배너에 손이 갈 때
+use_when_en:
+- Getting a fried-chicken coupon notification at midnight while dieting
+- Right before clicking on unverified rumors or clickbait headlines
+- Scrolling past suspiciously high-return investment ads
+- Being tempted by a flashy 'today only' sale banner
+avoid:
+- 실제 사기 피해자나 종교·지역을 조롱하는 영상
+- 영화 예고편 영상과 로고를 상업 광고에 그대로 쓰는 일
+avoid_en:
+- Mocking real fraud victims, religions, or regions
+- Using the trailer footage or logo as-is in commercial ads
+swap:
+  keep:
+  - 무겁고 단호한 경고 말투
+  - 검은 화면 흰 글자 구도
+  change:
+  - 현혹되지 말아야 할 대상(야식·할인·소문 등)
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 약 3.8초. 유혹 화면(할인 배너·치킨 사진) 직후 검은 타이틀 카드로 끊어 넣으면 긴장감이 재밌게 살아난다.
+  example:
+    situation: '''무조건 원금 보장'' 문구가 뜬 화면을 볼 때'
+    text: 절대 현혹되지 마소
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 예고편 장면이라 저작권은 배급사·제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 황정민
+  - 일광
+  works:
+  - 곡성
+  situations:
+  - 경고
+  - 유혹
+  - 과장광고
+  - 다짐
+  see:
+  - 검은 화면
+  - 흰 글씨
+  - 어두운 분위기
+  topic:
+  - 영화
+  - 말투·대사
+  - 공포
+  from:
+  - 곡성
+  find:
+  - 곡성 포스터 문구
+  - 황정민 무속인 경고 대사
+  - 절대 현혹되지 마라
+  - 현혹되지 마소잉

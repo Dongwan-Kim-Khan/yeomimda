@@ -1,0 +1,104 @@
+id: redsun
+name:
+  ko: 레드썬!
+  en: Red Sun!
+aliases:
+- Red Sun
+kind: line
+origin:
+  region: kr
+  source: KBS 〈개그콘서트〉 코너 〈범죄의 재구성〉 (2006)
+  year: 2006
+  who: 이상구
+  line: 이거 한방에 훅 간다! 레드 썬!
+  look: 최면수사 역의 개그맨이 '레드 썬'을 외치고는 엉뚱하게 본인이 잠드는 개그 장면
+  verified: web
+  src: https://namu.wiki/w/%EB%B2%94%EC%A3%84%EC%9D%98%20%EC%9E%AC%EA%B5%AC%EC%84%B1(%EA%B0%9C%EA%B7%B8%EC%BD%98%EC%84%9C%ED%8A%B8)
+  src2: https://namu.wiki/w/%EB%A0%88%EB%93%9C%EC%8D%AC
+fetch:
+  query:
+  - 개그콘서트 범죄의 재구성 레드썬
+  - 레드썬 최면 유행어
+  urls: []
+  local: null
+meaning: 최면을 걸거나 현실을 부정하는 장난스러운 자기암시 구호
+explain: 원래 최면술에서 쓰던 비공식 용어다. 2006년 KBS 〈개그콘서트〉 〈범죄의 재구성〉 코너에서 이상구가 '레드 썬!'을 외치고는 본인이 잠드는 개그를 하면서 널리 알려졌다. 흑역사나
+  믿기 싫은 현실을 억지로 잊으려 할 때 쓴다.
+meaning_en: A mock-hypnosis catchphrase popularized by a 2006 Gag Concert sketch, shouted as a joke to erase awkward
+  memories or deny reality.
+emotion:
+- 최면
+- 현실부정
+- 추억
+use_when:
+- 전날 밤 보낸 민망한 카톡을 다음 날 아침에 보고 기억을 지우고 싶을 때
+- 시험 점수를 확인하자마자 이건 꿈이라며 눈을 질끈 감을 때
+- 할 일은 산더미인데 억지로 집중하려 자기암시를 걸 때
+- 충동구매 결제 문자를 본 직후 장난스럽게 현실을 부정할 때
+use_when_en:
+- When seeing an embarrassing text you sent last night and wanting to erase it
+- When peeking at a bad exam score and pretending it is a dream
+- When jokingly hypnotizing yourself into focusing on a pile of work
+- When denying reality right after an impulse-buy receipt arrives
+avoid:
+- 실제 심리 치료·의학적 최면 시술 안내
+- 범죄 피해자나 심각한 트라우마를 가볍게 지우자고 농담하는 글
+avoid_en:
+- Real psychotherapy or medical hypnosis advice
+- Joking about erasing a real victim's trauma
+swap:
+  keep:
+  - 손가락을 튕기듯 짧게 끊어 외치는 '레드썬!' 톤
+  change:
+  - 지우고 싶거나 최면을 거는 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 민망한 장면을 1초 보여 준 뒤 화면을 흑백으로 빼면서 '레드썬!' 자막과 튕기는 효과음만 짧게 넣어도 잘 산다.
+  example:
+    situation: 어제 새벽에 올린 흑역사 스토리를 발견했을 때
+    text: 방금 아무것도 못 봤다, 레드썬!
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 유행어 말투는 자유롭게 써도 되지만 방송 장면을 가져오면 KBS 저작권에 주의해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이상구
+  works:
+  - 개그콘서트
+  - 범죄의 재구성
+  situations:
+  - 현실부정
+  - 최면
+  - 흑역사
+  - 자기암시
+  see:
+  - 최면수사관
+  - 손가락 튕김
+  - 졸림
+  - 무대
+  topic:
+  - 코미디
+  - 예능
+  - 말투·대사
+  from:
+  - 개그콘서트
+  - 범죄의 재구성
+  find:
+  - 최면 걸 때 외치는 말
+  - 기억 지우는 최면 구호
+  - 개콘 최면수사관 유행어
+  - 레드 썬 원본

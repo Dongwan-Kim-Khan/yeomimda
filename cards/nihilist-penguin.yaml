@@ -1,0 +1,130 @@
+id: nihilist-penguin
+name:
+  ko: 허무주의 펭귄
+  en: null
+aliases:
+- But why?
+- Nihilist Penguin
+- 세상 끝과의 조우 펭귄
+- 죽음의 행진 펭귄
+- 허무주의 펭귄 밈
+kind: scene
+origin:
+  region: kr
+  source: 베르너 헤어조크의 다큐 '세상 끝과의 조우'(2008) 속 펭귄
+  note: 웃기기보다 쓸쓸한 분위기로 쓰며, 힘내서 계속 간다는 뜻의 댓글로 바뀌기도 했다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/27
+fetch:
+  query:
+  - 허무주의 펭귄
+  urls:
+  - url: https://www.youtube.com/watch?v=O_XehlRTz_U
+    start: '2:06.5'
+    end: '2:16.0'
+    note: 헤어조크 <세상 끝과의 조우> 발췌(149초, 개인 채널, 공식 클립은 못 찾음). 2:06.5에 펭귄이 멈춰 선 뒤 배로 미끄러지듯 산 쪽으로 가고, 2:16 이후 멀리 걸어가 사라짐.
+  - url: https://www.youtube.com/watch?v=-xYXDtuFDJg
+    start: null
+    end: null
+    note: '''The Nihilistic Penguin'' 104초. 원본(헤어조크 세상 끝과의 조우) 공식 클립은 못 찾음'
+  local: null
+meaning: 무리를 떠나 홀로 산으로 걷는 펭귄 장면
+explain: 헤어조크 감독의 2008년 남극 다큐 '세상 끝과의 조우'에서 펭귄 한 마리가 바다를 두고 70km 밖 산맥으로 간다. 2026년 1월 크게 유행했고, 다 내려놓고 어디론가 가 버리고
+  싶은 마음을 보일 때 쓴다.
+meaning_en: A penguin leaving its colony alone for mountains 70 km away; with the question 'but why?', it spread
+  as a nihilism meme in early 2026.
+emotion:
+- 허무
+- 고독
+use_when:
+- 회식 중 말없이 빠져나와 혼자 걸을 때
+- 다들 취업 준비할 때 전혀 다른 길로 갈 때
+- 알람을 끄고 학교 반대편 버스를 타고 싶을 때
+- 마감 전날 갑자기 산에 가고 싶어질 때
+use_when_en:
+- When you slip out of a work dinner and walk alone
+- When everyone job hunts and you head somewhere else
+- When you want the bus going away from school
+- When you suddenly crave the mountains before a deadline
+avoid:
+- 진짜 동물 학대·야생 영상 출처를 모르고 쓰기
+- '''대체 왜?'' 자막 없이 영상만 쓰기'
+- 허무한 톤이 필요 없는 응원 장면에 쓰기
+avoid_en:
+- Using wild-animal footage without knowing its source or if abuse is involved
+- The video alone, without the 'but why?' caption
+- Cheering scenes that don't need an empty, hollow tone
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 멀어지는 뒷모습을 자르지 않고 길게 두며 'But why?' 자막만 조용히 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-1
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 베르너 헤어조크
+  - 데이비드 에인리 박사
+  - 도널드 트럼프(백악관 SNS 합성 사진)
+  works:
+  - 세상 끝과의 조우(2008, 남극 다큐멘터리)
+  - L'Amour Toujours 오르간 편곡(BGM)
+  - The Winner Takes It All(BGM)
+  situations:
+  - 허무
+  - 실존적 불안
+  - 고립
+  - 현실 도피
+  - 우울
+  - 퇴사 충동
+  - 동기부여 반전
+  see:
+  - 펭귄
+  - 동물
+  - 남극
+  - 산
+  topic:
+  - 동물
+  - 영화
+  from:
+  - 세상 끝과의 조우
+  find:
+  - 혼자 가는 펭귄
+  - 무리 떠난 펭귄
+  - 산으로 가는 펭귄
+  - 남극 다큐
+  - 왜 가는 거야
+  - 허무한 동물
+  - 홀로 걸어가는 펭귄
+  - 죽음의 길
+variants:
+- text: 접붕이가 된 허무주의 펭귄
+  note: 디시 야구 갤러리 글 제목, 펭귄을 팬에 빗댐
+  text_en: The nihilist penguin who became a quitting fan
+  note_en: DC Inside baseball post title likening the penguin to a fan giving up
+  src: https://gall.dcinside.com/board/view/?id=ncdinos&no=9366080
+  best: true
+- text: 펭귄 해야할듯
+  note: 디시 글, 허무주의에 빠진 것 같을 때
+  text_en: Guess I should go be the penguin
+  note_en: DC Inside post, on feeling nihilistic (seen in search results)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=zetam&no=780382

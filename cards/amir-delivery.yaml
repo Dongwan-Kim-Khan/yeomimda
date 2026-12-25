@@ -1,0 +1,127 @@
+id: amir-delivery
+name:
+  ko: 아미르 (I deliver your food sir)
+  en: Amir
+aliases:
+- 아미르 밈
+- 싸장님 아미르
+- I deliver your food sir
+kind: format
+origin:
+  region: global
+  source: 틱톡·인스타 밈 (iMessage 형식 썰 영상)
+  year: 2024
+  who: 배달기사 아미르
+  line: I deliver your food sir / 2 DOLLA DOLLA TIPS?!
+  look: 사장님(Sir)과 배달기사의 iMessage 대화 형식 숏폼
+  verified: web
+  src: https://namu.wiki/w/%EC%95%84%EB%AF%B8%EB%A5%B4(%EB%B0%88)
+fetch:
+  query:
+  - 아미르 밈 배달 2 dolla tips
+  urls:
+  - url: https://www.youtube.com/watch?v=RKyerUXdZ5E
+    start: '0:00.0'
+    end: '0:40.0'
+    note: '''AMIR''S BUILT DIFFERENT [COMPILATION]''(482초). 만족 영상 위에 iMessage 대화창이 뜨는 형식의 대표 예시. 최초 영상은 못 찾음.'
+  local: null
+meaning: 어디든 순식간에 배달하고 팁 2달러에 기뻐하는 캐릭터
+explain: 2024년 틱톡·인스타의 메신저 대화 형식 썰 영상에 나온 배달기사 캐릭터다. 사장님과 만담을 주고받으며 우주든 이세계든 10분 안에 배달한다. 지금은 유행이 지났고, 말도 안 되게 빠른
+  배달이나 작은 팁에 크게 감격하는 콩트를 만들 때 쓴다.
+meaning_en: A delivery-rider character who gets anywhere in minutes and is thrilled by a $2 tip; the trend has passed.
+emotion:
+- 황당
+- 과장
+use_when:
+- 주문 버튼을 누른 지 5분 만에 치킨이 문 앞에 왔을 때
+- 산꼭대기에서 시킨 짜장면이 진짜로 올라왔을 때
+- 심부름값 이천 원에 동생이 눈물까지 글썽일 때
+- 새벽에 보낸 급한 부탁을 친구가 순식간에 해치웠을 때
+use_when_en:
+- When chicken is at your door five minutes after you order
+- When the noodles you ordered to a mountaintop actually arrive
+- When your little sibling tears up over a tiny errand fee
+- When a friend finishes your urgent 3 a.m. favor instantly
+avoid:
+- 옛날 밈인데 요즘 감성 장면에 섞기
+- 실제 배달 노동자를 조롱하는 용도
+- iMessage 대화 형식 없이 이름만 쓰기
+avoid_en:
+- Mixing this dated meme into trendy shots (only for a retro feel)
+- Mocking real delivery workers
+- Using just the name without the iMessage chat format
+swap:
+  keep:
+  - iMessage 대화 형식
+  change:
+  - 상황
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 메신저 대화창을 전체 화면으로 4초 띄우고 사장과 기사의 말풍선을 한 박씩 올린다. 소리는 넣지 않는다.
+  example:
+    situation: 주문하자마자 배달 도착
+    text: I deliver your food sir
+    situation_en: Delivery arrives the moment I order
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: SNS에 올라온 영상이라 그대로 퍼 가지 말고 형식만 따라 하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 아미르(밈 속 배달기사 캐릭터)
+  - 미남예찬(팬으로 언급)
+  works:
+  - 아미르(인플루언서) 한국 인스타그램 계정
+  - iMessage 형식 썰 영상
+  situations:
+  - 배달
+  - 팁
+  - 말도 안 되는 속도
+  - 부자 되기
+  - 썰 영상
+  - iMessage 형식
+  see:
+  - 배달기사
+  - 문자 대화
+  - 음식
+  topic:
+  - 음식
+  - 인터넷 문화
+  - 영어권 밈
+  - 코미디
+  from:
+  - 아이메시지
+  find:
+  - 빨리 배달하는 기사
+  - 사장님 배달 문자
+  - 팁 2달러
+  - 말도 안 되는 배달 속도
+  - 배달 대화 썰
+  - 배달기사 캐릭터
+variants:
+- text: 싸장님 아미르 퇴근이 하고 싶어요
+  note: 디시 사볼갤 글 제목, 본문 1시간만 일찍 보내주세요 — 아미르 말투로 퇴근 투정
+  src: https://gall.dcinside.com/board/view/?id=sdvx&no=3150241
+  best: true
+  text_en: Boss, Amir wants to go home from work
+  note_en: DC gallery post title; begging to leave early in Amir's voice
+- text: 제가 음식 배달합니다 싸장님
+  note: 한국판 영상 시작 대사(원문 I deliver your food sir의 한국 번역)
+  src: https://namu.wiki/w/%EC%95%84%EB%AF%B8%EB%A5%B4%28%EB%B0%88%29
+  use: false
+- text: 2처넌 처넌 팁이요??
+  note: 한국판 대사(원문 2 dolla dolla tips?!의 한국 번역)
+  src: https://namu.wiki/w/%EC%95%84%EB%AF%B8%EB%A5%B4%28%EB%B0%88%29
+  use: false

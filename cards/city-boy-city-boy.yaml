@@ -1,0 +1,128 @@
+id: city-boy-city-boy
+name:
+  ko: 시티 보이! 시티 보이! (그래비티 폴즈)
+  en: City Boy! City Boy!
+aliases:
+- City Boy
+- City boy! City boy!
+kind: scene
+origin:
+  region: global
+  source: 디즈니 채널 애니메이션 그래비티 폴즈 시즌1 3화(2012-06-30 방영)
+  year: 2012
+  who: 덜렌드 보안관보(캐릭터)
+  line: CITY BOY! CITY BOY!
+  look: 덜렌드 보안관보가 디퍼 파인즈를 보고 비꼬듯이 외치는 장면. 2026-01 TikTok에서 다시 유행.
+  verified: checked
+  src: https://namu.wiki/w/City%20boy%21%20City%20boy%21
+  src2: https://knowyourmeme.com/memes/city-boy-city-boy
+fetch:
+  query:
+  - City boy City boy Gravity Falls
+  - 시티보이 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=Mz1PQr1cc1E
+    start: '0:06.9'
+    end: '0:09.5'
+    note: 덜렌드 보안관보가 두 손을 입에 모으고 'CITY BOY! CITY BOY!'를 외치는 장면
+  - url: https://www.youtube.com/watch?v=W9wVoRCo_38
+    start: null
+    end: null
+    note: 그래비티 폴즈 'CITY BOY' 장면 팬 업로드(57초). 디즈니 공식 클립은 못 찾음.
+  local: null
+meaning: 도시 출신 티 내며 멋 부리는 사람을 비꼬는 외침
+explain: 디즈니 애니메이션 '그래비티 폴즈' 1기 3화에서 시골 보안관보가 주인공 디퍼를 비꼬며 외친 말이다. 2022년에 잠깐 돌았고 2026년 1월 미국에서 다시 유행했다. 누가 오글거리게
+  멋진 척하거나 잘난 체할 때 놀리며 쓴다.
+meaning_en: A mocking shout at someone acting cool like a slick city kid.
+emotion:
+- 놀림
+- 비꼼
+- 웃김
+use_when:
+- 방학에 서울 다녀온 친구가 갑자기 지하철 노선을 아는 척할 때
+- 알바 첫 월급 받은 동생이 선글라스를 끼고 나타날 때
+- 조원이 아이스 아메리카노를 들고 영어 섞어 회의를 시작할 때
+- 친구가 거울 앞에서 폼 잡고 셀카를 스무 장째 찍을 때
+use_when_en:
+- When a friend back from the big city suddenly acts like a subway expert
+- When your sibling shows up in sunglasses after a first paycheck
+- When a teammate opens the meeting with an iced coffee and English buzzwords
+- When a friend is on their twentieth posed mirror selfie
+avoid:
+- '"city boy"를 다른 속어 의미로 쓰기(AAVE 속어에서는 뜻이 다름)'
+avoid_en:
+- Using "city boy" in its other, sexist slang sense
+swap:
+  keep:
+  - '"City boy! City boy!" 외침'
+  - 비꼬는 어조
+  change:
+  - 놀리는 대상(서울·도시 사람 등)
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 멋 부리는 동작이 끝나는 순간 컷을 끊고, CITY BOY 자막을 두 번 크게 띄우며 따라 외친 목소리를 넣는다.
+  example:
+    situation: '"서울 올라오면 다 이런 줄 알지?" 하는 친구에게'
+    text: CITY BOY! CITY BOY!
+    situation_en: 'To a friend: ''think it''s all like this in Seoul?'''
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-01
+risk:
+  level: high
+  note: 디즈니 애니메이션 장면과 대사라서 그대로 쓰지 말고 자막과 목소리 재연으로 바꾸세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 덜렌드 보안관보
+  - 디퍼 파인즈
+  - 블럽스 보안관
+  works:
+  - 그래비티 폴즈
+  situations:
+  - 놀림
+  - 잘난 척
+  - 도시 vs 시골
+  - 반응 컷
+  see:
+  - 보안관
+  - 시골
+  - 도시
+  topic:
+  - 애니·만화
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 그래비티 폴즈
+  find:
+  - 도시 남자 놀리는 보안관
+  - 시골 경찰이 비꼼
+  - 도시 촌놈 놀림
+  - 외치며 놀리는 장면
+  - 미국 만화 짤
+  - 비꼬는 한마디
+  - 시티보이 놀리기
+  - 도시에서 온 사람 놀림
+variants:
+- text: 'POV: you humble people for a living💰💸🤑'
+  note: '틱톡: 셀카 부탁을 거절당한 여자에게 남자가 자기 오토바이에서 사진 찍지 말라고 하는 영상 끝에 붙임'
+  src: https://knowyourmeme.com/memes/city-boy-city-boy
+  best: true
+  note_en: 'TikTok: ends a clip of a man refusing photos on his motorbike'
+- text: Don’t ask me how but it’s back… CITY BOYYY CITY BOYYY
+  note: '틱톡: 2026년 1월 이 밈이 다시 유행하자 피드에 넘쳐난다고 말하는 영상의 캡션'
+  src: https://knowyourmeme.com/memes/city-boy-city-boy
+  note_en: 'TikTok caption: the meme floods feeds again, Jan 2026'
+- text: CITY BOYSSSS STAND UP
+  note: '틱톡: 차 안에서 커플이 대화하는 클립 끝에 그래비티 폴즈 장면을 붙인 영상의 캡션'
+  src: https://knowyourmeme.com/memes/city-boy-city-boy
+  note_en: 'TikTok caption: couple-in-car clip + Gravity Falls scene'

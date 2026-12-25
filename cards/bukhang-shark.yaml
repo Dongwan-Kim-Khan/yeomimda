@@ -1,0 +1,144 @@
+id: bukhang-shark
+name:
+  ko: 북항친수공원 상어 (부캉이)
+  en: null
+aliases:
+- 부캉이
+- 북항 상어
+- 생닭 던진 사람
+- 북항친수공원 상어
+- 부산 상어
+- 생닭 상어
+- 부캉이 구조 작전
+kind: scene
+origin:
+  region: kr
+  source: 2026-09-18~10-23 부산 동구 북항친수공원 수로에 상어 한 마리 출몰(보도·SNS 영상)
+  note: 어종은 흑상어라는 설명과 무태상어라는 보도가 갈린다.
+  year: 2026
+  who: 상어(부캉이)
+  line: null
+  look: 공원 수로를 배회하다 물 밖으로 2초가량 튀어나오는 쇼맨십 영상, 구경 인파
+  verified: checked
+  src: https://namu.wiki/w/%EB%B6%81%ED%95%AD%EC%B9%9C%EC%88%98%EA%B3%B5%EC%9B%90%20%EC%83%81%EC%96%B4%20%EC%B6%9C%EB%AA%B0%20%EC%82%AC%EA%B1%B4
+fetch:
+  query:
+  - 북항친수공원 상어
+  - 부캉이 상어 생닭
+  urls:
+  - url: https://www.youtube.com/watch?v=liy_hzkWw80
+    start: '0:20.5'
+    end: '0:26.5'
+    note: KBS News(공식) — KBS 2026.09.18 보도(1분 57초). 0:21~0:26에 수면 위로 상어 등지느러미가 보이고, 0:02.9 자막에 '3.5미터의 상어 한 마리가
+      나타났습니다'가 뜸.
+  - url: https://www.youtube.com/watch?v=7hqQcaV1NNQ
+    start: null
+    end: null
+    note: 나무위키 문서에 박힌 영상, 원본인지 미확인
+  - url: https://www.youtube.com/watch?v=4yxK9ShTH4w
+    start: null
+    end: null
+    note: 나무위키 문서에 박힌 영상, 원본인지 미확인
+  local: null
+meaning: 부산 공원 수로에 나타나 구경 인파를 모은 상어 '부캉이'
+explain: 2026년 9월 부산 북항친수공원 수로에 상어가 나타나 한 달 넘게 머물며 사람을 끌어모았다. 큰돈 든 국제행사보다 낫다는 풍자가 나왔고 생닭을 던진 일화도 돌았다. 뜬금없는 손님에 다들
+  몰릴 때 쓴다.
+meaning_en: The shark that turned up in a Busan park canal and drew crowds
+emotion:
+- 황당
+- 웃김
+- 구경
+use_when:
+- 캠퍼스 연못에 오리 가족이 나타나 다들 폰을 들 때
+- 회사 로비에 길고양이가 들어와 업무가 멈췄을 때
+- 조용하던 동네 가게에 뜬금없는 줄이 생겼을 때
+- 축제 초대 가수보다 지나가던 강아지가 인기를 끌 때
+use_when_en:
+- When ducks appear on the campus pond and everyone films them
+- When a stray cat walks into the office lobby and work stops
+- When a random queue forms outside a sleepy local shop
+- When a passing puppy outshines the festival headliner
+avoid:
+- 실제 사건의 시민 얼굴이 보이는 영상 쓰기
+- 방송사 보도영상 그대로 쓰기(말·상황 드립 위주)
+- '''생닭 던졌다 쫓겨남'' 일화를 사실처럼 단정하기'
+avoid_en:
+- Footage showing bystanders' faces from the real incident
+- Using TV news footage as is (stick to verbal or situational jokes)
+- Stating the 'raw chicken, chased off' story as confirmed fact
+swap:
+  keep:
+  - 수로를 도는 상어 영상 맥락
+  change:
+  - 상황 자막
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 도심에 뜬금없이 나타난 대상을 2초 안쪽으로 잡고 '제2의 부캉이' 글자를 붙인다. 보도 영상은 쓰지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2026-09
+risk:
+  level: mid
+  note: 방송사 보도영상이 원본이고 실제 사건과 시민 얼굴이 나와요. 영상은 쓰지 말고 말과 상황 드립 위주로 하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 전재수(부산시장)
+  - 김민석
+  - 강철호(동구청장)
+  works:
+  - 북항친수공원 상어 출몰 사건(2026-09-18~10-23)
+  - 부캉이 부산 명예홍보대사
+  situations:
+  - 관광
+  - 지역 홍보
+  - 상어 출몰
+  - 야생동물
+  - 생닭
+  - 풍자
+  - 서사
+  - 국제행사
+  see:
+  - 상어
+  - 공원
+  - 구경하는 사람들
+  - 생닭
+  - 물
+  topic:
+  - 뉴스
+  - 동물
+  - 여행
+  - 인터넷 문화
+  find:
+  - 도시 공원에 상어 나타남
+  - 물 밖으로 튀어나온 상어
+  - 상어에게 닭 던지기
+  - 구경 나온 사람들
+  - 부산 상어 사건
+  - 수로에 상어
+variants:
+- text: 부캉이도 살리고 돔 아레나도 살려내자
+  note: 김민석 대표가 상어 관심을 북항 돔 야구장으로 잇자며 쓴 글 제목
+  src: https://namu.wiki/w/%EB%B6%81%ED%95%AD%EC%B9%9C%EC%88%98%EA%B3%B5%EC%9B%90%20%EC%83%81%EC%96%B4%20%EC%B6%9C%EB%AA%B0%20%EC%82%AC%EA%B1%B4
+  best: true
+  text_en: Let's save 부캉이 (the Bukhang shark) and save the dome arena too
+  note_en: 'Namuwiki: post title linking shark buzz to a dome stadium'
+- text: 상어도 밥은 먹어야 한다며 우럭을 던져 줌
+  note: 생닭 일화와 함께 회자된 먹이 던지기 후기
+  src: https://namu.wiki/w/%EB%B6%81%ED%95%AD%EC%B9%9C%EC%88%98%EA%B3%B5%EC%9B%90%20%EC%83%81%EC%96%B4%20%EC%B6%9C%EB%AA%B0%20%EC%82%AC%EA%B1%B4
+  use: false
+- text: 1,800억을 넘게 써놓은 국제행사가 돈 한푼 안 들였는데 알아서 찾아온 상어 한 마리보다 못하다
+  note: 같은 시기 여수 세계섬박람회 성과 논란과 엮인 비판 문구
+  src: https://namu.wiki/w/%EB%B6%81%ED%95%AD%EC%B9%9C%EC%88%98%EA%B3%B5%EC%9B%90%20%EC%83%81%EC%96%B4%20%EC%B6%9C%EB%AA%B0%20%EC%82%AC%EA%B1%B4
+  text_en: An international event that cost over 180 billion won did worse than one shark that showed up on its
+    own for free
+  note_en: 'Namuwiki: jab tied to the Yeosu island expo controversy'

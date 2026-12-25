@@ -1,0 +1,105 @@
+id: dodeokchaek
+name:
+  ko: 도덕책
+  en: Dodeokchaek ('moral textbook' for 'what on earth')
+aliases:
+- 당신은 도덕책
+- 그는 도덕책
+kind: line
+origin:
+  region: kr
+  source: '''도대체''를 ''도덕책''으로 바꾼 인터넷 말장난'
+  year: 2017
+  who: ''
+  line: 당신은 도덕책...
+  look: (정해진 장면 없음)
+  verified: web
+  src: https://namu.wiki/w/%EB%8F%84%EB%8D%95%EC%B1%85
+  src2: https://www.sedaily.com/article/12882724
+fetch:
+  query:
+  - 도덕책 뜻 도대체
+  - 당신은 도덕책 짤
+  urls: []
+  local: null
+meaning: '''도대체 뭐 하는 사람이야''라는 감탄'
+explain: '''도대체''를 발음이 비슷한 ''도덕책''으로 바꾼 말장난. 2017~2018년에 많이 썼다. 상식 밖의 실력이나 기행을 보고 ''당신은 도덕책…'' 하고 감탄하거나 비꼴 때 쓴다.'
+meaning_en: A pun swapping 'dodaeche' (what on earth) with 'dodeokchaek' (ethics textbook) to marvel at someone
+  unbelievable.
+emotion:
+- 감탄
+- 어이없음
+- 놀람
+use_when:
+- 친구가 밤새고도 시험 1등을 했을 때
+- 선배가 라면 다섯 봉지를 혼자 끓여 먹을 때
+- 알바 동료가 접시 열 개를 한 번에 나를 때
+- 룸메이트가 한겨울에 반팔로 나갈 때
+use_when_en:
+- When a friend pulls an all-nighter and still tops the exam
+- When a senior cooks and eats five packs of ramen alone
+- When a coworker carries ten plates at once
+- When your roommate heads out in short sleeves in midwinter
+avoid:
+- 진지하게 따져 묻는 항의 메일
+- 큰 잘못을 저지른 일을 감탄처럼 말하기
+avoid_en:
+- A serious complaint email
+- Making real wrongdoing sound impressive
+swap:
+  keep:
+  - '''당신은 도덕책'' 말줄임'
+  change:
+  - 앞에 붙는 놀라운 행동
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 놀라운 장면 뒤에 천천히 말줄임표까지. 도덕 교과서 그림을 곁들여도 된다.
+  example:
+    situation: 친구가 3일 만에 자격증을 딴 걸 봤을 때
+    text: 당신은 도덕책...
+tts:
+  ok: true
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 지금은 옛날 유행어라 일부러 아재 말투로 쓸 때 어울려요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 감탄
+  - 기행
+  - 말장난
+  - 칭찬
+  see:
+  - 책
+  - 교과서
+  - 감탄
+  - 댓글
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 인터넷 말장난
+  find:
+  - 도대체를 도덕책
+  - 당신은 도대체 말장난
+  - 도덕 교과서 드립
+  - 놀라울 때 쓰는 책 드립
+variants:
+- text: 맨주먹으로 권총을 이기다니, 당신은 도덕책
+  note: 서울경제 신조어 사전의 쓰임 예
+  src: https://www.sedaily.com/article/12882724
+  text_en: Beating a gun with bare fists? You are... a textbook
+  note_en: Usage example from Seoul Economic Daily's slang column

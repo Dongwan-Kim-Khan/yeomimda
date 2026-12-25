@@ -1,0 +1,109 @@
+id: daechung-salja
+name:
+  ko: 대충 살자
+  en: Let's just live roughly
+aliases:
+- 대충 살자 ~처럼
+- 대충살자 시리즈
+kind: format
+origin:
+  region: kr
+  source: 트위터 '대충 살자' 시리즈
+  year: 2018
+  who: ''
+  line: 대충 살자.. ○○처럼
+  look: 어딘가 대충인 사진이나 그림에 한 줄 글
+  verified: web
+  src: https://www.wikitree.co.kr/articles/373701
+  src2: https://theqoo.net/square/1584706058
+fetch:
+  query:
+  - 대충 살자 시리즈 트위터
+  urls: []
+  local: null
+meaning: 대충인 모습을 본받자는 짤 틀
+explain: '''대충 살자, ○○해도 △△하는 □□처럼'' 꼴로 어설프거나 늘어진 사진에 붙이는 시리즈. 2018년 트위터에서 크게 퍼졌다. 완벽하게 하기를 포기하고 싶을 때 쓴다.'
+meaning_en: 'A photo-caption format: ''Let''s live carelessly, like...'' paired with something done half-heartedly.'
+emotion:
+- 느긋
+- 포기
+- 웃김
+use_when:
+- 양말을 짝짝이로 신고 나온 걸 알았을 때
+- 과제 표지 디자인을 포기하고 제목만 적을 때
+- 설거지 대신 냄비째 라면을 먹을 때
+- 고양이가 상자에 반만 들어가 잠든 걸 봤을 때
+use_when_en:
+- When you notice you left home in mismatched socks
+- When you give up on a cover design and just type the title
+- When you eat ramen straight from the pot to skip dishes
+- When you see a cat asleep half inside a box
+avoid:
+- 남이 정성껏 만든 것을 '대충'이라고 올리기
+- 남의 외모 사진에 붙여 놀리기
+avoid_en:
+- Calling someone's careful work careless
+- Captioning a stranger's looks to mock them
+swap:
+  keep:
+  - '''대충 살자'' 첫마디와 ''~처럼'' 끝'
+  change:
+  - 사진
+  - 가운데 설명
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 사진 한 장을 2초 보여 주고 아래에 한 줄. 음악은 느릿하게.
+  example:
+    situation: 후드티를 뒤집어 입고 수업에 온 날
+    text: 대충 살자.. 후드티 뒤집어 입은 나처럼..
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2018-09
+risk:
+  level: mid
+  note: 남의 사진이나 캐릭터 그림을 쓸 때는 출처를 살펴요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 귀찮음
+  - 포기
+  - 위로
+  - 실수
+  see:
+  - 짤
+  - 고양이
+  - 아서
+  - 한 줄 자막
+  topic:
+  - 표정 짤
+  - 인터넷 문화
+  - 동물
+  from:
+  - 트위터
+  find:
+  - 대충 살자 처럼 짤
+  - 귀 대신 관자놀이로 듣는 아서
+  - 대충 사는 고양이 짤
+  - 한 줄 자막 게으름 짤
+variants:
+- text: 대충 살자 귀가 있어도 관자놀이로 노래 듣는 아서처럼
+  note: 2018년 트위터에 올라와 여러 커뮤니티에 퍼진 글
+  src: https://www.wikitree.co.kr/articles/373701
+  text_en: Let's live carelessly, like Arthur who has ears but listens to music through the temples
+  note_en: A 2018 tweet shared across communities
+- text: 대충 살자.. 하우스 지붕에 누워서 자는 고양이처럼..
+  note: 2018년 트위터 글
+  src: https://www.wikitree.co.kr/articles/373701
+  text_en: Let's live carelessly.. like the cat sleeping on a greenhouse roof..
+  note_en: A 2018 tweet

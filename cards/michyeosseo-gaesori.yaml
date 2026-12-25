@@ -1,0 +1,129 @@
+id: michyeosseo-gaesori
+name:
+  ko: 미쳤어~ 개소리하지마~
+  en: Are you crazy, don't talk nonsense
+aliases:
+- 알리 개소리
+- 개소리하지마
+- 알리 미녀
+kind: line
+origin:
+  region: kr
+  source: 오징어 게임 시즌 1 (넷플릭스)
+  year: 2021
+  who: 알리
+  line: 미쳤어~ 개소리하지마~
+  look: 줄다리기 뒤 쉬는 시간, 알리가 미녀에게 한 말
+  verified: checked
+  src: https://namu.wiki/w/%EB%AF%B8%EC%B3%A4%EC%96%B4~%20%EA%B0%9C%EC%86%8C%EB%A6%AC%ED%95%98%EC%A7%80%EB%A7%88~
+fetch:
+  query:
+  - 미쳤어 개소리하지마 알리
+  urls:
+  - url: https://www.youtube.com/watch?v=fAODIXMy_UI
+    start: '0:00.0'
+    end: '0:04.0'
+    note: 오징어게임 알리 실사 원장면(5초 클립, 0:01~0:03 알리 찡그린 얼굴 클로즈업, 0:04 한미녀와 함께 있는 풀샷 전환). 기존 w4nUfTpY3Kw는 팬 애니메이션이라 실사
+      클립으로 교체
+  - url: https://www.youtube.com/watch?v=w4nUfTpY3Kw
+    start: null
+    end: null
+    note: 오징어게임 알리의 '미쳐쒀~ 개소리하…' 장면 팬 편집(15초). 넷플릭스 공식 클립은 못 찾았고 정확한 시각은 확인하지 못함.
+  local: null
+meaning: 전엔 개소리라고 해 놓고 이제 감탄하냐는 반응
+explain: 〈오징어 게임〉 시즌 1에서 줄다리기 뒤 쉬는 시간에 알리가 미녀에게 한 말. 처음엔 별로라더니 이제 와 감탄하는 사람처럼 말을 바꾼 상대에게 쓴다.
+meaning_en: '''Are you crazy? Stop talking nonsense~'' — calling out someone who dismissed it before and now praises
+  it.'
+emotion:
+- 황당
+- 비꼼
+use_when:
+- 말 바꾸는 사람에게
+- 처음엔 별로라던 친구가 그 음식을 제일 많이 먹을 때
+- 치킨은 끊는다던 친구가 먼저 시켜 먹자고 할 때
+- 반대하던 조원이 내 아이디어를 자기 것처럼 말할 때
+use_when_en:
+- To someone who flip-flops
+- When the friend who disliked a dish eats the most of it
+- When the friend who quit chicken suggests ordering it
+- When the teammate who opposed your idea presents it as theirs
+avoid:
+- 진짜 싸움·욕설 상황에 쓰기
+- 말을 바꾸는 사람이 없는 장면에 쓰기
+- 욕설이 들어 있어 학교·제출 영상에 쓰기
+avoid_en:
+- Real fights or swearing matches
+- Scenes where no one is changing their story
+- School or submission videos (it contains a swear word)
+swap:
+  keep:
+  - 가볍게 놀리는 어투
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 말 바꾸는 사람이 나오는 컷에 가볍게 놀리는 어투로 얹는다. 무음.
+  example:
+    situation: 말도 안 된다던 친구가 내 아이디어 칭찬
+    text: 미쳤어~ 개소리하지마~
+    situation_en: A friend who called it absurd now praises my idea
+    text_en: Are you crazy~ stop talking nonsense~
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 오징어 게임 장면이고 욕설 표현이 들어 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 알리(극중 인물)
+  - 미녀(극중 인물)
+  - 상우
+  works:
+  - 오징어 게임 시즌 1
+  situations:
+  - 말 바꾸는 사람
+  - 손바닥 뒤집기
+  - 어이없음
+  - 핀잔
+  - 앞뒤 다름
+  - 뒤늦은 감탄
+  see:
+  - 게임 참가자
+  - 줄다리기
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 오징어 게임
+  find:
+  - 감탄하는 외국인
+  - 개소리라더니
+  - 말 바꾸는 사람
+  - 줄다리기 후 대화
+  - 쉬는 시간 대사
+  - 알리와 미녀
+  - 앞뒤 다른 태도
+  - 오징어게임 대사
+variants:
+- text: '미쳐쏘옹~개소리 하지 마앙~ #오징어게임'
+  note: 알리 말투를 귀엽게 늘여 따라 한 쇼츠 제목
+  src: https://www.youtube.com/shorts/J_ZaBzLGSWs
+  best: true
+  text_en: '미쳐쏘옹~ 개소리 하지 마앙~ (Are you crazy~ stop the nonsense~) #SquidGame'
+  note_en: Shorts title cutely stretching Ali's way of talking
+- text: 케인 아죠씨 미쳤어 개소리 하지마
+  note: 스트리머가 알리 말투로 따라 한 영상 제목
+  src: https://www.youtube.com/watch?v=0YPlr8NMNbw
+  text_en: Mr. Kane, 미쳤어 개소리 하지마 (you crazy? stop talking nonsense)
+  note_en: 'Video title: a streamer imitating Ali''s way of speaking'

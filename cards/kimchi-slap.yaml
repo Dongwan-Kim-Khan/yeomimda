@@ -1,0 +1,144 @@
+id: kimchi-slap
+name:
+  ko: 김치싸대기
+  en: Kimchi Slap
+aliases:
+- 김치 따귀
+- 모두 다 김치 싸대기
+- 배추김치 싸대기
+kind: scene
+origin:
+  source: 모두 다 김치 (MBC) 제60회
+  year: 2014
+  who: 나은희 (이효춘) / 임동준 (원기준)
+  line: 무식한 건 지 엄마하고 딸하고 아주 똑같네
+  look: 비닐봉지에서 잘 익은 배추김치를 꺼내 상대 뺨을 내리치는 16:9 드라마 장면. 김치 국물이 셔츠와 얼굴에 튀어 덮임.
+  verified: checked
+  src: https://namu.wiki/w/%EA%B9%80%EC%B9%98%EC%8B%B8%EB%8C%80%EA%B8%B0
+  src2: https://www.xportsnews.com/article/1716400
+fetch:
+  query:
+  - 모두 다 김치 김치싸대기 MBCdrama
+  - 이것이 김치 싸대기의 원조다
+  urls:
+  - url: https://www.youtube.com/watch?v=mAz62Uckwsc
+    start: '0:24.5'
+    end: '0:30.5'
+    note: MBCdrama / 공식 / frames / high
+  local: null
+meaning: 김치로 뺨을 때리는 과장된 응징 장면
+explain: 2014년 MBC 아침 드라마 「모두 다 김치」 60회에서 배추김치로 뺨을 후려친 장면이다. 따귀의 끝판왕처럼 패러디되며, 선을 넘는 막말을 들어 속에서 불이 나거나 황당할 만큼 크게
+  되갚는 상황을 그릴 때 쓴다.
+meaning_en: An over-the-top drama scene of slapping someone with a whole leaf of kimchi
+emotion:
+- 분노
+- 응징
+- 황당
+- 사이다
+use_when:
+- 김장 도우러 갔더니 요리 못한다는 잔소리만 들을 때
+- 룸메이트가 내 반찬을 다 먹고 맛없었다고 할 때
+- 팀플에 안 나온 조원이 결과물을 타박할 때
+- 친척이 명절상 앞에서 취업 얘기로 선을 넘을 때
+use_when_en:
+- When you help make kimchi and only get nagged
+- When your roommate eats all your food and says it was bad
+- When the absent teammate criticizes the final project
+- When a relative goes too far about your job search at dinner
+avoid:
+- 실제 폭력을 미화하는 맥락
+- 피해자가 실존하는 심각한 다툼 영상에 사용
+avoid_en:
+- Contexts that glorify real violence
+- Videos of serious fights that have real victims
+swap:
+  keep:
+  - 김치로 뺨을 치는 직후 충격 표정
+  - 원본 드라마 타격 타이밍
+  change:
+  - 상대에게 하는 막말 자막
+  - 때리는 이유 상황 텍스트
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 막말 컷에서 화면을 잠깐 멈춘 뒤 '철썩' 효과음과 김치 그림을 얼굴 위로 날린다. 드라마 화면은 쓰지 않는다.
+  example:
+    situation: 팀플 무임승차한 조원이 오히려 큰소리칠 때
+    text: 무식한 건… (김치로 한 대 치는 장면)
+    situation_en: A free-riding teammate is the one raising their voice
+    text_en: Being ignorant is… (cut to a slap with kimchi)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 드라마 원본이라 출연자 초상권도 걸려 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이효춘
+  - 원기준
+  - 나은희
+  - 임동준
+  works:
+  - 모두 다 김치
+  - MBC 아침드라마
+  situations:
+  - 막말응징
+  - 참다못함
+  - 분노폭발
+  - 아침드라마
+  - 황당응징
+  - 한대치고싶음
+  see:
+  - 김치
+  - 따귀
+  - 비닐봉지
+  - 화난 얼굴
+  - 드라마 장면
+  topic:
+  - 드라마
+  - 음식
+  - 말투·대사
+  from:
+  - 모두 다 김치
+  - 아침드라마
+  find:
+  - 김치로 뺨 때리기
+  - 배추김치 따귀
+  - 김치 국물 튀는 장면
+  - 아침드라마 싸움
+  - 막말에 폭발
+  - 황당한 응징
+  - 김치 던지는 드라마
+  - 김치 맞은 얼굴
+variants:
+- text: 설마 장나라 김치싸대기 나오는거누?
+  note: '디시 드라마 갤 글 제목: 막장 전개를 예상하며'
+  src: https://gall.dcinside.com/board/view/?id=good_partner&no=7396
+  best: true
+  text_en: Don't tell me Jang Na-ra's 김치싸대기 (kimchi slap) is coming?
+  note_en: DC drama gallery title, expecting a wild plot turn
+- text: 미역 싸대기
+  note: 이후 아침드라마 파생 음식 싸대기 클리셰
+  src: https://www.xportsnews.com/article/1716400
+  use: false
+- text: 히어로 처음 김치싸대기 나왔을때 저게 뭐노 했는데
+  note: '디시 스텔라이브 갤 글 제목: 메이플스토리 히어로 스킬 모션을 김치싸대기라 부름'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=stellive&no=8369225
+  text_en: When Hero's 김치싸대기 (kimchi slap) first came out, I was like 'what is that?'
+  note_en: DC gallery title; nickname for a MapleStory Hero skill motion
+- text: 띵) 김치 싸대기? 그게 메이플에 있어?
+  note: '디시 SOOP 스트리머 갤 글 제목: 방송 중 게임 스킬을 김치 싸대기라 부른 장면'
+  src: https://gall.dcinside.com/mini/board/view/?id=soopstreamer&no=136196
+  text_en: 띵) Kimchi slap? That's in MapleStory?
+  note_en: 'DC SOOP streamer gallery title: a game skill called ''kimchi slap'''

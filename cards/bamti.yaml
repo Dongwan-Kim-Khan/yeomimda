@@ -1,0 +1,154 @@
+id: bamti
+name:
+  ko: 밤티 / 밤티난다
+  en: Bamti (looks off)
+aliases:
+- 밤티난다
+- 밤티력 무엇
+- 밤티 같다
+- 밤티고무
+- 밤티상
+- 밤티 호랑이
+- 중티
+- 눈티 밤티
+kind: line
+origin:
+  region: kr
+  source: 옛 라인플레이 게임 유저 '밤티'(천사 옷+긴 머리+수염 조합 외형) 짤
+  year: null
+  who: 라인플레이 유저 닉네임 '밤티'
+  line: 밤티난다 / 밤티력 무엇 / "밤티 같다" = 못생겼다의 새로운 표현
+  look: '게임 캐릭터 외형 캡처: 천사 옷에 긴 머리와 수염이 어울리지 않는 조합'
+  verified: web
+  src: https://gogumafarm.kr/ai-%ec%82%bf%ed%8f%ac%eb%a1%9c%ec%83%b7%eb%b6%80%ed%84%b0-%ea%b3%a0%eb%ac%b4%ec%a7%9c%ea%b8%b0%ea%b9%8c%ec%a7%80-%ec%a7%80%ea%b8%88-%ec%95%88-%eb%b3%b4%eb%a9%b4-%eb%8a%a6%eb%8a%94-2025%eb%85%84-10/
+  src2: https://letter.wepick.kr/post/23942
+fetch:
+  query:
+  - 밤티 뜻
+  - 밤티난다 밈
+  - 라인플레이 밤티
+  urls: []
+  local: null
+meaning: 못생겼거나 조합이 어색해 촌스럽다는 말
+explain: 옛 게임 라인플레이에서 천사 옷에 긴 머리와 수염을 한 '밤티'라는 유저의 모습에서 나왔다. '밤티난다'는 못생겼거나 어울리지 않는다는 뜻이다. 디자인이나 옷, 결과물이 영 아니다 싶을
+  때 쓴다.
+meaning_en: Slang for ugly, awkward or tacky, especially a mismatched design or look
+emotion:
+- 어색
+- 촌스러움
+- 놀림
+use_when:
+- 밤새 만든 발표 자료의 글꼴이 다섯 가지일 때
+- 새로 산 셔츠와 바지 색이 영 따로 놀 때
+- 집에서 혼자 자른 앞머리를 거울로 확인했을 때
+- 처음 만든 케이크의 크림이 한쪽으로 흘러내렸을 때
+use_when_en:
+- When your all-nighter slides use five different fonts
+- When your new shirt and trousers clash completely
+- When you check the bangs you cut yourself
+- When the frosting on your first cake slides to one side
+avoid:
+- 특정인 외모 조롱
+- 원본 게임 유저 이미지 사용
+avoid_en:
+- Mocking a specific person's looks
+- Using the original game player's image
+swap:
+  keep:
+  - '''밤티'' 낱말'
+  - 못생김을 가볍게 놀리는 톤
+  change:
+  - 대상(PPT, 포스터, 코디)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 어색한 결과물을 확대해 '밤티난다'를 붙이고, 고친 결과물 컷에서는 '장원영'으로 받는다.
+  example:
+    situation: 첫 PPT를 다시 봤을 때
+    text: 밤티난다
+    situation_en: Looking back at my first PPT
+    text_en: so 밤티 (tacky)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-10
+risk:
+  level: low
+  note: 사람 외모에 쓰면 비하가 되니 사물이나 결과물에 쓰고, 원본 게임 유저 이미지는 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 밤티(라인 플레이 유저)
+  - 범규(투모로우바이투게더, 밤티쥬 별명)
+  works:
+  - 라인플레이
+  - 라인 플레이
+  - 엔젤이(X 공식 계정)
+  - 왕과 사는 남자
+  - 스타워즈 콜라보(카일로 렌 눈)
+  situations:
+  - 어색
+  - 촌스러움
+  - 못생김
+  - 어울리지 않음
+  - 디자인
+  - 자조
+  - 퀄리티 저하
+  - 어설픔
+  - CG 혹평
+  - 디저트 리뷰
+  - 정감 가는 그림
+  - 댓글 평가
+  see:
+  - 천사
+  - 긴 머리
+  - 수염
+  - 게임 캐릭터
+  topic:
+  - 게임
+  - 패션·외모
+  - 줄임말·신조어
+  from:
+  - 라인플레이
+  find:
+  - 촌스러운 디자인
+  - 어색한 조합
+  - 이상한 캐릭터 외형
+  - 못생겼다는 말
+  - 수염 난 천사
+  - 어딘가 어설픈 모습
+variants:
+- text: 밤티난다 🌰
+  note: 고구마팜 2025년 10월 글의 제목
+  src: https://gogumafarm.kr/ai-%ec%82%bf%ed%8f%ac%eb%a1%9c%ec%83%b7%eb%b6%80%ed%84%b0-%ea%b3%a0%eb%ac%b4%ec%a7%9c%ea%b8%b0%ea%b9%8c%ec%a7%80-%ec%a7%80%ea%b8%88-%ec%95%88-%eb%b3%b4%eb%a9%b4-%eb%8a%a6%eb%8a%94-2025%eb%85%84-10/
+  use: false
+- text: 밤티고무 (고무짜기 영상에서 맘에 안 드는 고무)
+  note: 위픽 밈키피디아 2026 아카이브
+  src: https://letter.wepick.kr/post/23942
+  text_en: 밤티 (ugly) rubber band — the one you dislike in rubber-band weaving videos
+  note_en: Wepick "Memekipedia" 2026 archive
+- text: 밤티 호랑이
+  note: 영화 왕과 사는 남자의 어색한 호랑이 CG를 두고 SNS 리뷰에서 부른 별명.
+  src: https://namu.wiki/w/%EB%B0%A4%ED%8B%B0
+  best: true
+  text_en: 밤티 (tacky-looking) tiger
+  note_en: SNS nickname for the awkward CG tiger in a film
+- text: 밤티 난다 / 밤티 같다
+  note: '무언가가 촌스럽거나 엉성할 때, 또는 2026년엔 엉성해서 정감 가는 느낌(예: 케장콘)까지 완화해 쓰는 표현.'
+  src: https://namu.wiki/w/%EB%B0%A4%ED%8B%B0
+  use: false
+- text: 밤에 도티낳음
+  note: 개웃겨서 도티낳음 밈이 유행할 때 결합된 말장난 변형.
+  src: https://namu.wiki/w/%EB%B0%A4%ED%8B%B0
+  use: false
+- text: 장원영 (반대말)
+  note: 지적할 데 없이 완벽하거나 아주 예쁜 것을 밤티의 반대말로 지칭.
+  src: https://namu.wiki/w/%EB%B0%A4%ED%8B%B0
+  use: false

@@ -1,0 +1,108 @@
+id: gaekeun
+name:
+  ko: 개큰 ○○
+  en: Huge ○○ (slang intensifier)
+aliases:
+- 개큰구매
+- 개큰감동
+- 개큰실망
+kind: line
+origin:
+  region: kr
+  source: 온라인에서 쓰는 강조 말투
+  year: 2023
+  who: 인터넷 이용자
+  line: 개큰구매요!
+  look: (말로만 쓰는 표현)
+  verified: web
+  src: https://gogumafarm.kr/%EC%96%B4%EB%8A%90%EB%8D%A7-%EC%B9%B4%EC%9A%B0%EB%A3%BD%EC%B9%B4%EC%9A%B0%EB%A3%BD-%EA%B0%9C%ED%81%B0%EA%B5%AC%EB%A7%A4%EC%9A%94-%EC%9D%B4-%EC%B5%9C%EC%8B%A0-%EB%B0%88%EC%9D%B4-%EB%82%AF/
+  src2: https://blog.naver.com/khs0120/224429887951
+fetch:
+  query:
+  - 개큰 밈 뜻
+  urls: []
+  local: null
+meaning: 명사 앞에 붙여 '아주 큰'을 과장하는 말
+explain: '''개''에 ''큰''을 붙여 감정이나 일의 크기를 부풀리는 말투다. 2023년 가을 X에서는 마음에 쏙 드는 것을 봤을 때 외치는 ''개큰구매''가 유행했다. 행복, 감동, 실망처럼
+  뒤에 명사를 붙여 크게 느낀 것을 말할 때 쓴다.'
+meaning_en: A slang prefix meaning 'huge', stuck before a noun to exaggerate a feeling or event.
+emotion:
+- 과장
+- 신남
+- 감탄
+use_when:
+- 최애가 내가 좋아하는 옷까지 입고 나왔을 때
+- 종강 날 밀린 잠을 잘 생각에 벅찰 때
+- 기대한 학식 특식이 품절됐을 때
+- 알바비 들어온 날 장바구니를 통째로 결제할 때
+use_when_en:
+- When your favorite idol wears your favorite outfit
+- When thinking of sleeping in after finals
+- When the cafeteria special sells out
+- When payday means checking out the whole cart
+avoid:
+- 교수님·상사에게 보내는 메시지
+- 공식 안내문
+avoid_en:
+- Messages to professors or bosses
+- Official notices
+swap:
+  keep:
+  - '''개큰'' + 짧은 명사'
+  change:
+  - 뒤에 붙는 명사
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 자막을 화면 가운데 크게. 효과음 하나면 충분하다.
+  example:
+    situation: 시험이 리포트로 바뀌었다는 공지를 봤을 때
+    text: 개큰감동
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2023-10
+risk:
+  level: low
+  note: '''개''가 붙은 속된 말이라 격식 있는 자리에는 안 어울려요.'
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 지름
+  - 감동
+  - 실망
+  - 강조
+  see:
+  - 자막
+  - 댓글
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - X(트위터)
+  find:
+  - 개큰 뜻
+  - 엄청 큰을 요즘 말로
+  - 크게 샀다는 유행어
+  - 개큰 붙이는 말
+variants:
+- text: 개큰구매
+  note: 2023년 X에서 유행한 꼴
+  src: https://gogumafarm.kr/%EC%96%B4%EB%8A%90%EB%8D%A7-%EC%B9%B4%EC%9A%B0%EB%A3%BD%EC%B9%B4%EC%9A%B0%EB%A3%BD-%EA%B0%9C%ED%81%B0%EA%B5%AC%EB%A7%A4%EC%9A%94-%EC%9D%B4-%EC%B5%9C%EC%8B%A0-%EB%B0%88%EC%9D%B4-%EB%82%AF/
+  text_en: Huge purchase
+  note_en: Trend on X in 2023
+- text: 개큰감동
+  note: 신조어 정리 글에 실린 용례
+  src: https://blog.naver.com/khs0120/224429887951
+  text_en: Huge emotion
+  note_en: Listed in a slang round-up

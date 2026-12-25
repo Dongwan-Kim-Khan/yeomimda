@@ -1,0 +1,127 @@
+id: time-signal
+name:
+  ko: 정각 시보(뚜뚜뚜뚜)
+  en: Time signal beeps
+aliases:
+- 시보음
+- 정각 알림
+- 뚜뚜뚜땡
+- 4초 시보
+- 그리니치 시보
+- the pips
+kind: sound
+origin:
+  region: kr
+  source: '방송 시보: 정각 전 ''뚜'' 3번(57·58·59초) 뒤 정각 ''땡-''(4초 시보, KBS 1라디오 등)'
+  note: 방송사마다 3초·5초·멜로디·범종 등 소리가 다름.
+  year: null
+  who: null
+  line: null
+  look: null
+  verified: memory
+  src: https://namu.wiki/w/%EC%8B%9C%EB%B3%B4%20%EB%B0%A9%EC%86%A1
+fetch:
+  query:
+  - 시보 효과음
+  - 정각 시보 소리
+  urls:
+  - url: https://www.youtube.com/watch?v=E5NOy9j7hU0
+    start: '0:00.0'
+    end: null
+    note: '''MBC 시보음 1995년-현재'' 12초(제목 기준).'
+  local: null
+meaning: 정각 직전 짧은 삐 세 번 후 긴 삐 - 시간 흐름
+explain: 방송 정각 시보로, 정각 전에 '뚜' 소리가 세 번(57·58·59초) 난 뒤 정각에 긴 '땡-' 소리가 난다. 마감이나 카운트다운처럼 시간이 흘러가는 장면에 쓴다.
+meaning_en: 'The on-the-hour signal: three short beeps then a long one — time passing.'
+emotion:
+- 긴장
+- 시간경과
+use_when:
+- 마감·카운트다운 컷
+- '''정각에 …'' 시간 대기 컷'
+- 마감 시간이 다가오는데 제출을 못 끝내고 있을 때
+- 버스 도착까지 몇 초 안 남아서 달려야 할 때
+- 시험 종료 직전 마지막 문제를 쓰고 있을 때
+use_when_en:
+- Deadline or countdown shots
+- Waiting for 'at the top of the hour...'
+- When the deadline ticks closer and you are not done
+- When the bus is seconds away and you need to run
+- When you scribble the last answer just before time is up
+avoid:
+- 소리를 확인하지 않고 쓰기
+- 소리를 길게 틀기
+- 실제 방송 시보로 오해하게 쓰기
+avoid_en:
+- Using it without checking the sound (no source file)
+- Playing it long
+- Using it so it is mistaken for a real broadcast time signal
+swap:
+  keep:
+  - 삐삐삐 + 긴 삐
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 마감·카운트다운 컷 마지막에 삐삐삐+긴 삐를 박에 맞춘다. 소리를 확인한 뒤에만 쓰고 원음 -12~-6dB.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 소리로 쓰는 밈이라 쓰기 전에 먼저 들어 보세요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people: []
+  works:
+  - KBS 제1라디오
+  - KBS 뉴스 9
+  - MBC 뉴스데스크
+  - BBC Greenwich Time Signal(1922)
+  - NHK(원 사용처)
+  situations:
+  - 정각
+  - 뉴스 시작
+  - 카운트다운
+  - 시간 알림
+  - 긴장
+  - 마감
+  - 정시
+  see:
+  - 시계
+  topic:
+  - 뉴스
+  - 효과음
+  from:
+  - KBS
+  - MBC
+  find:
+  - 뚜뚜뚜 소리
+  - 정각 알림 소리
+  - 라디오 정각
+  - 시보 효과음
+  - 땡 하는 소리
+  - 뉴스 시작 소리
+  - 삐삐삐 삑
+  - 정시 알림
+variants:
+- text: 뚜 뚜 뚜 땡- (4초 시보)
+  note: 매시 59분 57초부터 '뚜'(440Hz)가 1초 간격으로 나오다 정각에 '땡-'(880Hz, 1~2초) — KBS 제1·3라디오, CBS, YTN 라디오, EBS FM 등이 사용
+  src: https://namu.wiki/w/%EC%8B%9C%EB%B3%B4%20%EB%B0%A9%EC%86%A1
+  use: false
+- text: 3초 시보 / 5초 시보
+  note: 일부 방송은 58초(3초) 또는 56초(5초)부터 '뚜'가 나옴(KBS 뉴스는 TV용 3초 시보)
+  src: https://namu.wiki/w/%EC%8B%9C%EB%B3%B4%20%EB%B0%A9%EC%86%A1
+  use: false
+- text: 로고송 후 '땡-' / 멜로디 시보
+  note: KBS 2FM·MBC FM4U·ubc 그린FM은 로고송 후 땡, KBS 제2라디오는 마림바 후 땡, 극동방송·TBC는 멜로디에 시보음 포함
+  src: https://namu.wiki/w/%EC%8B%9C%EB%B3%B4%20%EB%B0%A9%EC%86%A1
+  use: false

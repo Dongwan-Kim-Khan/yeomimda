@@ -1,0 +1,125 @@
+id: jjojjo-dance
+name:
+  ko: 쪼쪼 댄스
+  en: Jjojjo dance
+aliases:
+- 박명수 춤
+- 쪼 쪼 쪼 쪼
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC, 2007~)
+  year: 2007
+  who: 박명수
+  line: 쪼 쪼 (추임새)
+  look: 팔 다리를 폈다 줄이며 하늘을 찌르는 8비트 디스코 춤
+  verified: checked
+  src: https://namu.wiki/w/%EC%AA%BC%EC%AA%BC%20%EB%8C%84%EC%8A%A4
+fetch:
+  query:
+  - 박명수 쪼쪼댄스 무한도전
+  - 쪼쪼 댄스 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=4AWTWJJc7LA
+    start: '0:12.5'
+    end: '0:20.5'
+    note: 'TV-People(공식) — 무한도전 박명수 ''원기회복 쪼쪼'' 쪼쪼댄스 시범 장면 (화면 자막: 0:14 원기회복 쪼쪼 / 0:20 활력 재충전 쪼쪼 500번)'
+  local: null
+meaning: 박명수 상징 춤
+explain: 박명수가 〈무한도전〉(2007~)에서 선보인 춤. 팔다리를 폈다 줄이며 하늘을 찌르는 8비트 디스코 춤에 '쪼 쪼' 추임새를 넣는다. 신나서 막춤을 출 때 쓴다.
+meaning_en: Park Myung-soo's signature dance.
+emotion:
+- 신남
+- 흥
+use_when:
+- 춤 장면
+- 흥 오르는 컷
+- 신나는 노래에 팔다리를 흔들며 어깨춤이 절로 나올 때
+- 축제 날 신나서 친구들과 막춤을 출 때
+- 월급날 들떠서 혼자 퇴근길에 춤출 때
+use_when_en:
+- Dance scenes
+- Getting hyped
+- When a fun song makes your arms and legs sway on their own
+- When you dance freely with friends on festival day
+- When you boogie home on payday
+avoid:
+- MBC 원본 영상을 길게 쓰기(저작권)
+- 박명수를 조롱하는 연출
+- 춤 동작 없이 글자만 쓰기
+avoid_en:
+- Using the original MBC footage at length (copyright)
+- Staging it to mock Park Myung-soo
+- Text only, without the dance move
+swap:
+  keep:
+  - 찌르는 동작
+  change:
+  - 없음
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 흥 오르는 컷에 8비트 디스코 춤 동작을 박에 맞춘다. 원음 낮게 또는 직접 재현.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 영상과 자막에는 저작권이 있어요. 문구만 쓰면 괜찮아요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 박명수
+  - 김현철(공동 제작자 주장)
+  - 유재석
+  works:
+  - 무한도전
+  - BTS Dynamite 뮤직비디오(쪼쪼 댄스 등장 언급)
+  - PLAVE Pump Up The Volume!(오마주·박명수 특별출연)
+  - aespa 윈터(따라 춤)
+  situations:
+  - 춤
+  - 흥
+  - 디스코
+  - 복고
+  - 추임새
+  - 박명수 상징
+  - 점프
+  see:
+  - 춤
+  - 팔 다리
+  topic:
+  - 예능
+  - 춤
+  - 코미디
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 쪼쪼 춤
+  - 디스코 춤
+  - 박명수 춤
+  - 팔다리 폈다 줄이기
+  - 추임새 춤
+  - 옛날 디스코
+  - 하늘 찌르는 춤
+variants:
+- text: 길버트 쪼쪼댄스 리액션 ㅋㅋㅋㅋ
+  note: '디시 SOOP 스트리밍 갤 글 제목: 방송인이 리액션으로 쪼쪼댄스를 춤'
+  src: https://gall.dcinside.com/mini/board/view/?id=soopstreaming&no=4888603
+  best: true
+  text_en: Gilbert's 쪼쪼댄스 (Jjojjo dance) reaction lol
+  note_en: 'DC SOOP streaming gallery title: a streamer dancing it as a reaction'
+- text: Redrave 이거 그냥 쪼쪼댄스 아님?
+  note: '디시 EZ2ON 갤 글 제목: 리듬게임 곡 안무·모션이 쪼쪼댄스 같다고'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=ez2on&no=283241
+  text_en: Redrave — isn't this just the 쪼쪼댄스 (jjo-jjo dance)?
+  note_en: DC Inside EZ2ON board title; rhythm-game motion looks like it

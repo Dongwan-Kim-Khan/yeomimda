@@ -1,0 +1,134 @@
+id: gajja-sanai
+name:
+  ko: 가짜사나이
+  en: Fake Men
+aliases:
+- 가짜 사나이
+kind: scene
+origin:
+  region: kr
+  source: 피지컬갤러리·무사트 UDT/SEAL 체험 콘텐츠(2020-07-09 1기 공개), 진짜사나이 패러디
+  year: 2020
+  who: 인터넷 방송인
+  line: null
+  look: 해군 특수부대 훈련 체험 영상
+  verified: checked
+  src: https://namu.wiki/w/%EA%B0%80%EC%A7%9C%EC%82%AC%EB%82%98%EC%9D%B4
+fetch:
+  query:
+  - 가짜사나이 명장면
+  urls:
+  - url: https://www.youtube.com/watch?v=D4SkEKhq-Y0
+    start: '13:06.5'
+    end: '13:11.0'
+    note: 피지컬갤러리(공식) — 가짜사나이 1기 1화의 대표 유행 장면. 이근 대위가 '너 인성 문제 있어?'라고 묻는 장면.
+  local: null
+meaning: 교관 말투가 여러 유행어를 퍼뜨린 콘텐츠
+explain: 피지컬갤러리·무사트가 만든 해군 특수부대 훈련 체험 콘텐츠로 2020년 1기가 공개됐다. 진짜사나이 패러디이며 교관 말투가 여러 유행어를 낳았다.
+meaning_en: '''Fake Men'' — a web show whose drill instructors'' way of talking spread many catchphrases.'
+emotion:
+- 긴장
+- 웃음
+use_when:
+- 혹독한 훈련·교관 흉내 장면
+- 새벽 러닝을 훈련소처럼 시작하려는 친구를 볼 때
+- 헬스 트레이너가 마지막 한 개를 외치게 만들 때
+- 친구 이사를 도우며 대장 흉내를 낼 때
+use_when_en:
+- Harsh training or drill-instructor impressions
+- Watching a friend start dawn runs like they're at boot camp
+- When a trainer pushes you to shout out the last rep
+- Playing drill sergeant while helping a friend move
+avoid:
+- 방송 원본 영상을 길게 쓰기(저작권)
+- 원본이 비공개 처리된 영상을 구해 쓰기
+- 출연자 논란 인물을 조롱하는 연출
+avoid_en:
+- Using the original show footage for long (copyright)
+- Tracking down and using footage that was made private
+- Staging it to mock cast members involved in controversies
+swap:
+  keep:
+  - 교관 말투
+  change:
+  - 대사
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 혹독한 훈련 흉내 컷에 교관 말투를 박에 맞춘다. 원본 영상 대신 직접 흉내를 낸다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 원본 영상은 비공개 처리됐고, 인물 논란이 있어요.
+  person_issue: true
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 김계란
+  - 엑스 교관(X교관)
+  - 정형돈
+  - 노홍철
+  works:
+  - 피지컬갤러리
+  - 무사트(MUSAT)
+  - 진짜사나이
+  - '토이 솔져스: 가짜사나이2 더 컴플리트'
+  - '가짜사나이: 김계란키우기'
+  - 왓챠
+  - 카카오TV
+  situations:
+  - 군대
+  - 훈련
+  - 체험
+  - 도전
+  - 교관
+  - 인터넷 방송
+  - 극기
+  see:
+  - 군인
+  - 교관
+  - 군복
+  - 바다
+  - 훈련
+  topic:
+  - 군대
+  - 유튜버·스트리머
+  - 예능
+  from:
+  - 가짜사나이
+  - 진짜사나이
+  - 피지컬갤러리
+  find:
+  - 교관 소리지르는 영상
+  - 군대 훈련 체험
+  - 해군 특수부대 훈련
+  - 혹독한 훈련 흉내
+  - 극기 훈련 짤
+  - 교관 말투 따라하기
+  - UDT 체험
+variants:
+- text: 가짜 사나이 2기 면접 패러디 ㅋㅋㅋㅋㅋ(feat. 고깃집 알바, 결혼정보업체 면접)
+  note: '유튜브 영상 제목: 가짜사나이 면접 장면을 알바·결혼정보업체 면접으로 바꿈'
+  src: https://www.youtube.com/watch?v=JyyLWgP6PXw
+  best: true
+  text_en: Fake Men season 2 interview parody lol (feat. BBQ part-timer and matchmaking agency interviews)
+  note_en: 'YouTube title: the interview redone as job/matchmaking interviews'
+- text: 가짜사나이 2기 / 극장판(토이 솔져스) / 김계란키우기
+  note: 후속 시리즈 제목들
+  src: https://namu.wiki/w/%EA%B0%80%EC%A7%9C%EC%82%AC%EB%82%98%EC%9D%B4
+  use: false
+- text: 음식 맨날 남기는 친구 지옥의 먹사트(?) 훈련 시키기ㅋㅋㅋㅋㅋㅋㅋㅋㅋ(먹짜사나이)
+  note: '유튜브 영상 제목: 무사트 훈련 형식을 음식 남기는 친구 교육으로 패러디'
+  src: https://www.youtube.com/watch?v=rU18cC_xpwU
+  text_en: Hell eating-drill for a friend who always leaves food lol (먹짜사나이, "Fake Eaters")
+  note_en: 'YouTube title: drill-format parody about wasting food'

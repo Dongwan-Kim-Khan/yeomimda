@@ -1,0 +1,147 @@
+id: also-sprach-zarathustra
+name:
+  ko: 차라투스트라는 이렇게 말했다(2001 오프닝)
+  en: Also sprach Zarathustra
+aliases:
+- Sonnenaufgang
+- Sunrise 팡파르
+- 2001 스페이스 오디세이 BGM
+- 차라투스트라는 이렇게 말했다
+- Also sprach Zarathustra
+kind: sound
+origin:
+  region: global
+  source: '리하르트 슈트라우스 곡(1896) / 영화 〈2001: 스페이스 오디세이〉(1968) 오프닝'
+  year: 1968
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://en.wikipedia.org/wiki/Also_sprach_Zarathustra_(Strauss)
+fetch:
+  query:
+  - Also sprach Zarathustra intro
+  urls:
+  - url: https://www.youtube.com/watch?v=Szdziw4tI9o
+    start: '0:03.5'
+    end: '0:32.0'
+    note: Berliner Philharmoniker(공식) — 슈트라우스 '차라투스트라는 이렇게 말했다' 도입부 팡파르 연주 영상. 소리는 0:03.6부터 시작.
+  local: null
+meaning: 해 뜨는 도입 웅장 팡파르
+explain: '리하르트 슈트라우스의 곡으로 영화 〈2001: 스페이스 오디세이〉 오프닝에 쓰인, 해가 뜨는 듯한 웅장한 팡파르. 기상이나 언박싱처럼 사소한 시작을 거창하게 보여 줄 때 깐다.'
+meaning_en: 'The grand sunrise fanfare (the 2001: A Space Odyssey opening).'
+emotion:
+- 웅장
+- 개막
+use_when:
+- 하루 시작 / 일출 컷
+- 기상 컷 과장 연출
+- 알람을 끄고 드디어 일어나 하루를 시작하는 걸 과장할 때
+- 마지막 남은 컵라면 뚜껑을 열 때
+- 새 기기 상자를 열어 언박싱을 시작할 때
+use_when_en:
+- Start of the day / sunrise shots
+- Over-dramatizing waking up
+- When you dramatically rise and start the day after silencing the alarm
+- When you peel the lid off your last cup ramen
+- When you open a new gadget box to start unboxing
+avoid:
+- 진지한 장면에 과장 없이 쓰기(원래 웃기려는 과장용)
+- 도입 3음을 잘라먹고 중간부터 쓰기
+- 영화 녹음원을 길게 쓰기(녹음 저작권 별도)
+avoid_en:
+- Using it straight on a serious scene (it's meant for comic exaggeration)
+- Cutting the first three notes and starting in the middle
+- Using a long piece of the film recording (recording has its own copyright)
+swap:
+  keep:
+  - 도입 3음
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 소리만(audio_only) 도입 3음을 컷 전환 직전에 깔아 일출·기상 컷이 터지는 박에 맞춘다. 길이 3~4초, 볼륨은 -12~-6dB.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 곡 자체는 저작권이 끝났지만 영화에 쓰인 녹음은 따로 저작권이 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 리하르트 슈트라우스
+  - 스탠리 큐브릭
+  - 엘비스 프레슬리
+  - 에우미르 데오다토
+  works:
+  - '2001: A Space Odyssey'
+  - Barbie(2023)
+  - Wicked(2024)
+  - Paper Mario
+  situations:
+  - 해돋이
+  - 웅장한 등장
+  - 거대한 시작
+  - 진화
+  - 각성
+  - 대단한 발견
+  - 오프닝
+  see:
+  - 해
+  - 일출
+  topic:
+  - 영화
+  - 효과음
+  - 악기·연주
+  from:
+  - 2001 스페이스 오디세이
+  - 바비
+  find:
+  - 웅장한 도입 음악
+  - 해 뜨는 팡파르
+  - 거창한 등장 BGM
+  - 장엄한 시작
+  - 두둥 하는 배경음
+  - 주인공 등장 음악
+variants:
+- text: 스페이스 오디세이 브금이네 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ
+  note: 디시 야구 갤러리 글 제목. 웅장한 등장 장면에 이 곡이 깔리자 한 말
+  src: https://gall.dcinside.com/board/view/?id=baseball_new10&no=5487758
+  best: true
+  text_en: That's the Space Odyssey BGM lol
+  note_en: DC Inside baseball board title; song played on a grand entrance
+- text: When the Zarathustra kicks in..
+  note: '유튜브 쇼츠 제목: 웅장한 도입을 붙인 밈 영상'
+  src: https://www.youtube.com/shorts/gfFgnCMzO6g
+  note_en: 'YouTube Shorts title: meme clip with the grand intro'
+- text: Also Sprach Zarathustra (2001)
+  note: 데오다토의 재즈펑크 편곡(1973 빌보드 2위)
+  src: https://en.wikipedia.org/wiki/Also_sprach_Zarathustra_(Strauss)
+  use: false
+- text: Barbie 오프닝(2001 Dawn of Man 패러디)
+  note: 그레타 거윅 영화 Barbie(2023)가 인류의 새벽 장면을 패러디하며 사용
+  src: https://en.wikipedia.org/wiki/Also_sprach_Zarathustra_(Strauss)
+  use: false
+- text: Paper Mario 부채 패러디
+  note: 스티커스타·컬러스플래시에서 부채를 쓸 때 패러디
+  src: https://en.wikipedia.org/wiki/Also_sprach_Zarathustra_(Strauss)
+  use: false
+- text: Every bounce adds a side... watch it transform
+  note: '유튜브 쇼츠 제목: 도형 애니메이션에 붙임'
+  src: https://www.youtube.com/shorts/hokGs-zjmGI
+  note_en: 'YouTube Shorts title: on a shape animation'
+- text: 르망은 매년 스타트 직전이 차라투스트라는 이렇게 말했다 틀더만
+  note: 디시 F1 갤러리 '스타트 직전마다 웅장한 브금 깔면 어캐될까' 글 본문
+  src: https://gall.dcinside.com/mgallery/board/view/?id=formula1&no=574913
+  text_en: Le Mans plays 'Also sprach Zarathustra' right before the start every year
+  note_en: DC F1 gallery post about grand BGM before starts

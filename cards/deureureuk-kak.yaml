@@ -1,0 +1,100 @@
+id: deureureuk-kak
+name:
+  ko: 드르륵 칵
+  en: Drr-kak (convenience store chair sound)
+aliases:
+- 드르륵 탁
+- 그르륵 갉
+kind: line
+origin:
+  region: kr
+  source: 편의점 플라스틱 의자 끄는 소리를 적은 말
+  year: 2023
+  who: ''
+  line: 드르륵 칵
+  look: 편의점 앞 플라스틱 의자를 끌어다 앉는 모습
+  verified: web
+  src: https://maily.so/trendaword/posts/g0zmxjjwrql
+  src2: https://biz.heraldcorp.com/article/3844439
+fetch:
+  query:
+  - 드르륵 탁 뭔 밈
+  - 그르륵 갉 편의점 의자
+  urls: []
+  local: null
+meaning: 편의점 앞에 앉아 얘기하자는 소리
+explain: 편의점 야외 플라스틱 의자를 끌 때 나는 소리를 흉내 낸 말. '그르륵 갉'으로도 쓰며 2023년 여름에 퍼졌다. 편의점 앞에 앉아 한잔하거나 얘기 좀 하자고 할 때 쓴다.
+meaning_en: The scrape of a plastic chair outside a Korean convenience store, meaning 'sit down, let's talk'.
+emotion:
+- 진지한 척
+- 편안함
+- 웃김
+use_when:
+- 헤어진 친구의 얘기를 들어 주려고 편의점 앞에 앉힐 때
+- 시험 끝나고 맥주 한 캔 하자고 할 때
+- 팀플에서 안 한 사람과 따로 얘기해야 할 때
+- 여름밤 산책하다 아이스크림 먹고 가자고 할 때
+use_when_en:
+- When you sit a heartbroken friend down outside a convenience store
+- When you suggest a can of beer after exams
+- When you need a word with the teammate who did nothing
+- When a summer-night walk turns into an ice cream stop
+avoid:
+- 공식 면담 약속을 잡는 메시지
+- 이 말을 모르는 윗사람에게 보내는 연락
+avoid_en:
+- Scheduling a formal meeting
+- Messaging a senior who won't know the phrase
+swap:
+  keep:
+  - '''드르륵'' 뒤에 짧은 끝소리'
+  change:
+  - 앉아서 할 얘기
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 의자 끄는 실제 소리를 글자와 동시에. 앞에 심각한 표정을 1초 둔다.
+  example:
+    situation: 친구가 한숨 쉬며 연락했을 때
+    text: 드르륵 칵.. 일단 앉아 봐
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2023-08
+risk:
+  level: low
+  note: 말 자체는 문제없지만 모르는 사람에게는 뜻이 안 통해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 상담
+  - 편의점
+  - 진지한 얘기
+  - 뒤풀이
+  see:
+  - 의자
+  - 편의점
+  - 의성어
+  - 맥주
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 친구
+  - 음식
+  - 술
+  from:
+  - 편의점 의자
+  find:
+  - 편의점 의자 끄는 소리
+  - 앉아 봐 얘기 좀 해
+  - 플라스틱 의자 밈
+  - 그르륵 갉 뜻

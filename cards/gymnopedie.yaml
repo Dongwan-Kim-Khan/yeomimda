@@ -1,0 +1,135 @@
+id: gymnopedie
+name:
+  ko: 짐노페디 1번(슬픈 잔잔 브금)
+  en: Gymnopedie No.1
+aliases:
+- Gymnopédie No.1
+- Gymnopedie No.1
+- 짐노페디아
+- Gymnopaedia
+kind: sound
+origin:
+  region: global
+  source: Erik Satie 1888
+  year: null
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EC%A7%90%EB%85%B8%ED%8E%98%EB%94%94
+  src2: null
+fetch:
+  query:
+  - Gymnopedie No.1 public domain
+  urls:
+  - url: https://www.youtube.com/watch?v=pIbXrpy4EHY
+    start: '0:02.5'
+    end: '0:30.0'
+    note: KBS교향악단(공식) — 에릭 사티 짐노페디 1번(파스칼 로제 피아노, 3:39). 소리는 0:02.9에 시작. 곡은 퍼블릭 도메인.
+  local: null
+meaning: 잔잔한 피아노 - 쓸쓸한 감성
+explain: 에릭 사티가 1888년에 작곡한 〈짐노페디 1번〉. 잔잔한 피아노 곡으로, 혼자 있거나 쓸쓸한 분위기의 장면에 깐다.
+meaning_en: Gymnopédie No.1 — calm piano music with a lonely, wistful mood.
+emotion:
+- 쓸쓸함
+- 잔잔
+use_when:
+- 혼자 있는 컷·퇴근길 컷
+- 쓸쓸한 감성 인트로
+- 비 오는 날 혼자 창밖을 바라볼 때
+- 친구들이 모두 떠난 텅 빈 교실에서 짐을 쌀 때
+- 새벽 두 시에 이유 없이 마음이 가라앉을 때
+use_when_en:
+- Shots alone or on the way home from work
+- A lonely, sentimental intro
+- When you stare out the window alone on a rainy day
+- When you pack your bag in an empty classroom after everyone's gone
+- When your mood sinks for no reason at 2am
+avoid:
+- 진지한 클래식 감상 외 용도로 길게 쓰기
+- 녹음원 저작권 확인 없이 쓰기(PD 녹음만)
+- 밝은 컷에 깔기
+avoid_en:
+- Using it long for anything other than serious classical listening
+- Using a recording without checking copyright (public-domain recordings only)
+- Playing it under a bright, cheerful shot
+swap:
+  keep:
+  - 왼손 반주 느리게
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 소리만(audio_only) 첫 마디부터 4~6초. 혼자 있는 컷·퇴근길에 낮게(-20~-12dB). PD 녹음(Musopen 등)만 쓴다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 곡 자체는 저작권이 끝났어요. 녹음은 Musopen 등에서 저작권이 끝난 것을 확인하고 쓰세요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 에릭 사티
+  works:
+  - 틈만 나면,(SBS 예능)
+  - 눈 둘 데가 없네(홍상수, 2026)
+  - 먼 세계(신카이 마코토)
+  - 도깨비불(루이 말)
+  - MOTHER 3
+  - 마법사의 밤
+  situations:
+  - 쓸쓸함
+  - 허탈
+  - 도전 실패
+  - 잔잔함
+  - 카페 배경음
+  - 슬픈 장면
+  - 평화로운 분위기
+  see:
+  - 피아노
+  topic:
+  - 노래
+  - 악기·연주
+  - 효과음
+  from:
+  - 틈만 나면
+  find:
+  - 쓸쓸한 피아노 곡
+  - 잔잔한 배경음악
+  - 슬픈 장면 BGM
+  - 감성 피아노
+  - 차분한 음악
+  - 쓸쓸할 때 나오는 노래
+  - 고독한 분위기 음악
+  - 짐노페디
+variants:
+- text: 브금으로 짐노페디 입갤했어
+  note: 디시 빌보드 갤 글 제목. 방송 배경음악으로 깔린 것을 알림
+  src: https://gall.dcinside.com/mgallery/board/view/?id=billboard&no=3003035
+  best: true
+  text_en: Gymnopédie just came on as the background music
+  note_en: DC Billboard gallery title; noting a show's background music
+- text: 게임 최종 실패 시 짐노페디 1번이 흘러나옴
+  note: SBS 예능 '틈만 나면,'에서 실패 후 허탈한 분위기에 깔리는 음악으로 웃음 포인트
+  src: https://namu.wiki/w/%EC%A7%90%EB%85%B8%ED%8E%98%EB%94%94
+  use: false
+- text: 마이룸 브금도 짐노페디 1번 틀어주네 ㅋㅋㅋㅋㅋㅋ
+  note: 디시 타케우치 타카시 갤 글 제목. 게임 마이룸 배경음악
+  src: https://gall.dcinside.com/mgallery/board/view/?id=takashitakeuchi&no=1821776
+  text_en: Even the My Room BGM plays Gymnopédie No.1 lol
+  note_en: DC Takeuchi Takashi gallery title; a game's My Room music
+- text: 괴물쥐 지금 브금 짐노페디 리믹슨가?
+  note: 디시 치지직 갤 글 제목. 스트리머 방송 배경음악
+  src: https://gall.dcinside.com/mgallery/board/view/?id=chzzk&no=1162312
+  text_en: Is Goemuljwi's BGM right now a 짐노페디 (Gymnopédie) remix?
+  note_en: DC Inside Chzzk board title; a streamer's background music

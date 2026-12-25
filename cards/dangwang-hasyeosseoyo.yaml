@@ -1,0 +1,130 @@
+id: dangwang-hasyeosseoyo
+name:
+  ko: 많이 당황하셨어요?
+  en: Were you very flustered?
+aliases:
+- 고객님 많이 당황하셨어요
+- 당황하셨어요?
+- 황해 당황하셨어요
+- 보이스피싱 당황하셨어요
+kind: scene
+origin:
+  region: kr
+  source: 개그콘서트 (KBS) 코너 '황해'
+  year: 2013
+  who: 정찬민(신입 사기꾼 역)
+  line: 고객님, 많이 당황하셨어요?
+  look: 갈색 줄무늬 셔츠를 입은 정찬민이 흰 전화 수화기를 들고 책상 위 대본을 내려다보며 어눌하고 진지하게 말하는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%ED%99%A9%ED%95%B4(%EA%B0%9C%EA%B7%B8%EC%BD%98%EC%84%9C%ED%8A%B8)
+  src2: https://www.starnewskorea.com/broadcast-show/2013/06/11/2013061108164310164
+fetch:
+  query:
+  - 개그콘서트 황해 많이 당황하셨어요
+  - 황해 정찬민 이수지 보이스피싱
+  urls:
+  - url: https://www.youtube.com/watch?v=ZLo1eaTPt2I
+    start: '1:24.2'
+    end: '1:26.4'
+    note: 'KBS COMEDY: 크큭티비 — 전화기를 든 정찬민이 대본을 보며 ''많이 당황하셨어요?''라고 말하는 첫 회 클로즈업'
+  local: null
+meaning: 상대가 어이없어하거나 황당한 상황에 놓였을 때 능청스럽게 건네는 반문
+explain: 2013~2014년 KBS 〈개그콘서트〉의 보이스피싱 풍자 코너 〈황해〉에서 신입 사기꾼 역 정찬민이 대본을 읽듯 건네던 유행어다. 옆에서 코치하던 이수지의 '많이 놀라셨죠?'와 함께
+  기억되는 경우가 많으며, 당시 방송은 특정 억양 비하 논란도 겪었다. 예상치 못한 실수나 황당한 반전을 겪은 상대를 놀릴 때 쓴다.
+meaning_en: A deadpan 'Were you very flustered, customer?' from Gag Concert's voice-phishing parody Hwanghae, used
+  when teasing someone caught off guard.
+emotion:
+- 당황
+- 능청
+- 황당
+- 웃김
+use_when:
+- 친구가 주문 실수로 전혀 다른 메뉴를 받아 들고 얼어붙었을 때
+- 시험지를 펼쳤는데 공부 안 한 범위만 잔뜩 나온 걸 알았을 때
+- 깜짝 장난이나 반전 엔딩 뒤에 상대 반응을 놀리고 싶을 때
+- 팀플 발표 중 PPT 애니메이션이 꼬여서 화면이 다 날아갔을 때
+use_when_en:
+- When a friend freezes after accidentally ordering the wrong dish
+- When opening an exam paper filled with chapters you skipped
+- When teasing someone right after a harmless prank or plot twist
+- When slides glitch completely in the middle of a presentation
+avoid:
+- 실제 보이스피싱 피해자를 조롱하거나 사기 전화를 따라 하는 장난
+- 특정 국적·지역·동포 억양을 희화화하거나 비하하는 흉내
+- 상업 광고나 공모전에 방송 화면을 허락 없이 쓰기
+avoid_en:
+- Mocking real voice-phishing victims or making prank scam calls
+- Imitating regional or ethnic accents to mock or demean people
+- Using the broadcast clip in ads or contests without permission
+swap:
+  keep:
+  - 대본을 그대로 읽듯 차분하고 어색한 존댓말 톤
+  - 전화 수화기를 든 채 시선을 아래로 둔 표정
+  change:
+  - '''고객님'' 자리(친구·팀장님 등 상대 호칭)'
+edit:
+  layout: hero
+  sec: 2.0
+  audio: original
+  note: 상대의 당황한 얼굴 직후 2.2초 클립을 짧게 붙인다. 실제 억양 흉내 없이 깔끔하게 자막으로 써도 충분히 통한다.
+  example:
+    situation: 친구가 아이스크림을 한 입 먹고 바로 바닥에 떨어뜨렸을 때
+    text: 고객님, 많이 당황하셨어요?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2013'
+risk:
+  level: high
+  note: KBS 예능 방송 장면이라 저작권은 방송사에 있어요. 특정 억양 흉내는 비하 논란 소지가 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 정찬민
+  - 이수지
+  - 이상구
+  - 신윤승
+  - 홍순목
+  works:
+  - 개그콘서트
+  - 황해
+  situations:
+  - 당황한 반응
+  - 황당한 실수
+  - 반전
+  - 놀리기
+  see:
+  - 전화 수화기
+  - 줄무늬 셔츠
+  - 책상
+  - 남자
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - 개그콘서트
+  find:
+  - 보이스피싱 개그 당황
+  - 황해 정찬민
+  - 고객님 많이 당황하셨어요
+  - 전화기 들고 대본 읽는 개그맨
+  - 많이 놀라셨죠 황해
+variants:
+- text: 저희가 코너에서 '당황하셨어요?'라고 말하는데, 오히려 저희가 진짜 당황했어요.
+  note: 스타뉴스 2013년 황해 출연진 인터뷰 속 말장난
+  src: https://www.starnewskorea.com/broadcast-show/2013/06/11/2013061108164310164
+  text_en: We say 'Were you flustered?' in the sketch, but we're the ones who got flustered.
+  note_en: Quote from a 2013 StarNews interview with the Hwanghae cast
+- text: 개콘 황해 대박, 보이스 피싱 풍자하며 “고객님, 많이 당황하셨죠?”
+  note: 맥스무비 2013년 기사 제목 속 변형 표현
+  src: http://news.maxmovie.com/movie_info/ent_news_view.asp?mi_id=MI0099047407
+  text_en: 'Gag Concert''s Hwanghae hits big parodying voice phishing: ''Customer, were you very flustered?'''
+  note_en: 2013 MaxMovie headline variation

@@ -1,0 +1,123 @@
+id: gamtwi-moim
+name:
+  ko: 감튀 모임
+  en: Fries Meetup (Gamtwi Moim)
+aliases:
+- 감튀모임
+- 감자튀김 모임
+- 감튀 동아리
+- 감튀 같이 먹어요
+kind: format
+origin:
+  region: kr
+  source: 당근 '동네생활' 모임 게시판에서 2026-01 말부터 번진 감자튀김만 먹는 번개 모임
+  year: 2026
+  who: 2030 당근 이용자
+  line: 퇴근하고 동네 맥날에서 모여서 감튀 먹을 사람 구함, 다 먹으면 바로 해산
+  look: 햄버거 없이 감자튀김만 여러 개를 시켜 테이블 위에 산처럼 쌓아 먹는 모임 인증샷(패스트푸드점 테이블). 당근 모임 공지 캡처.
+  verified: web
+  src: https://www.memenews.kr/memes/125
+  src2: https://www.mt.co.kr/living/2026/01/31/2026013014355069986
+fetch:
+  query:
+  - 감튀 모임 당근
+  - 감튀모임 뜻
+  urls: []
+  local: null
+meaning: 감자튀김만 함께 먹고 바로 흩어지는 동네 모임
+explain: 2026년 1월 말 당근 동네생활 게시판에서 번진 번개 모임이다. 햄버거 없이 감자튀김만 잔뜩 시켜 테이블에 쌓아 두고 먹은 뒤 깔끔하게 헤어진다. 부담 없이 취향 하나로 만날 사람을
+  찾을 때 쓴다.
+meaning_en: A neighborhood meetup where people share a pile of french fries and then simply go home
+emotion:
+- 가벼움
+- 귀여움
+- 공감
+use_when:
+- 시험 끝난 밤에 혼자 먹기는 싫고 약속 잡기도 귀찮을 때
+- 자취방 근처에 아는 사람이 없어 가볍게 만날 이웃을 찾을 때
+- 동아리 뒤풀이 대신 한 시간만 보고 헤어지고 싶을 때
+- 눅눅한 감튀파인 내가 바삭파 친구와 담판을 짓고 싶을 때
+use_when_en:
+- When you don't want to eat alone after exams but can't be bothered to plan
+- When you know no one near your place and want a low-key meetup
+- When you'd rather meet for an hour than sit through a club after-party
+- When team soggy fries wants to settle it with team crispy
+avoid:
+- 건강을 해칠 만큼 먹는 걸 부추기기(헬스조선이 나트륨·열량을 우려)
+- 모임 참가자 얼굴 노출
+avoid_en:
+- Encouraging eating enough to harm health (press raised salt, calorie concerns)
+- Showing meetup members' faces
+swap:
+  keep:
+  - 취향 하나만으로 모임을 꾸린다는 구도
+  - 다 먹으면 바로 해산
+  change:
+  - 모이는 음식·장소(떡볶이·붕어빵 등)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 모임 공지 글자를 먼저 띄우고, 감자튀김을 쟁반에 한꺼번에 붓는 컷으로 넘긴다.
+  example:
+    situation: null
+    text: 시험 끝나면 학교 앞 맥날에서 감튀 모임
+    situation_en: null
+    text_en: After exams, a 감튀 (fries) meetup at McDonald's
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2026-01
+risk:
+  level: low
+  note: 롯데리아·맥도날드가 공식 계정으로 호응한 적이 있지만, 브랜드 로고는 쓰지 않는 편이 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 당근
+  situations:
+  - 모임
+  - 번개
+  - 감자튀김
+  - 패스트푸드
+  - 느슨한 관계
+  - MZ
+  see:
+  - 감자튀김
+  - 맥도날드
+  - 패스트푸드
+  - 테이블
+  - 사람들
+  topic:
+  - 음식
+  - 친구
+  - 인터넷 문화
+  from:
+  - 당근
+  find:
+  - 감자튀김 산처럼 쌓인
+  - 감튀만 먹는 모임
+  - 퇴근하고 모여서 먹기
+  - 다 먹으면 바로 해산
+  - 동네 모임 공지
+  - 맥날 감자튀김 모임
+  - 느슨한 만남
+  - 당근 모임 글
+variants:
+- text: 감튀 같이 먹어요
+  note: '머니투데이: 짧은 글 하나에 댓글이 붙어 모임이 커졌다고 소개'
+  src: https://www.mt.co.kr/living/2026/01/31/2026013014355069986
+  use: false
+- text: 내가 감튀에게로 간다
+  note: '머니투데이: 맥도날드 공식 인스타 문구로 소개'
+  src: https://www.mt.co.kr/living/2026/01/31/2026013014355069986
+  best: true
+  text_en: I am going to the 감튀 (french fries)
+  note_en: 'Money Today: quoted as McDonald''s official Instagram copy'

@@ -1,0 +1,151 @@
+id: confused-math-lady
+name:
+  ko: 계산하는 여자
+  en: Confused Math Lady
+aliases:
+- 수학 아줌마 짤
+- Math Lady
+- Confused Math Lady
+- Brazilian Woman Thinking
+- Nazaré Confusa
+- 수학 아줌마
+- 계산하는 여자
+kind: image
+origin:
+  region: global
+  source: 브라질 드라마 Senhora do Destino
+  year: 2016
+  who: 헤나타 소라
+  line: null
+  look: 혼란스러운 표정의 여자 얼굴 위로 수학 공식·도형이 겹쳐 지나감
+  verified: checked
+  src: https://knowyourmeme.com/memes/confused-math-lady
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=m7QA0ogagEc
+    start: '0:02.0'
+    end: '0:08.5'
+    note: 브라질 드라마 Senhora do Destino(2004)에서 나자레(레나타 소르라)가 창살 앞에서 곰곰이 생각하는 장면 클립(31초). 0:02~0:08에 시선을 돌리며 생각하는 얼굴이
+      나옴.
+  - url: https://media.giphy.com/media/WRQBXSCnEFJIuxktnw/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Confused Thinking GIF'
+  local: null
+template:
+  url: https://i.imgflip.com/1c81c1.jpg
+  page: https://imgflip.com/meme/80996545/Math-ladyConfused-lady
+  file: cache/_templates/confused-math-lady.jpg
+  size:
+  - 681
+  - 445
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: 4컷 수학 공식 겹쳐진 계산하는 여자 빈 틀.
+meaning: 이해가 안 돼 머릿속으로 계산하며 혼란
+explain: 브라질 드라마 〈Senhora do Destino〉에서 혼란스러운 얼굴 위로 수학 공식과 도형이 겹쳐 지나가는 장면. 말이 안 맞아 머릿속으로 계산하며 헷갈릴 때 쓴다.
+meaning_en: Woman doing mental math in confusion — trying hard to make sense of something.
+emotion:
+- 혼란
+- 계산
+use_when:
+- 복잡한 요금제·세금 계산 장면
+- 말이 안 맞아 머리 굴릴 때
+- 더치페이 정산에서 누가 얼마를 내야 하는지 꼬일 때
+- 마트에서 1+1과 할인 중 뭐가 더 싼지 계산하는 장면
+- 처음 보는 유형의 시험 문제를 마주했을 때
+use_when_en:
+- Complicated phone plans or tax calculations
+- When things don't add up
+- When splitting the bill gets so tangled nobody knows who owes what
+- Trying to work out whether 1+1 or a discount is cheaper at the store
+- When you meet a type of exam question you've never seen
+avoid:
+- 실존 배우를 조롱하는 연출
+- 수식·도형 겹침 없이 얼굴만 쓰기
+- 진짜 학업·건강 문제로 힘든 사람에게 쓰기
+avoid_en:
+- Mocking the real actress
+- Using just the face without the overlaid formulas and shapes
+- Using it on people truly struggling with studies or health
+swap:
+  keep:
+  - 얼굴 + 공식 겹침
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 주인공 칸에 2초. 복잡한 요금·세금 숫자가 나오는 컷 직후에 얼굴 위로 공식이 지나가는 장면. 소리 없음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 드라마 장면이라 저작권이 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - Renata Sorrah(헤나타 소라)
+  - Nazaré Tedesco
+  works:
+  - Senhora do Destino(브라질 텔레노벨라)
+  situations:
+  - 혼란
+  - 계산 중
+  - 이해 안 됨
+  - 머리 굴리기
+  - 수식
+  - 복잡한 상황
+  - 리액션
+  see:
+  - 아줌마
+  - 수식
+  - 도형
+  - 혼란스러운 얼굴
+  topic:
+  - 표정 짤
+  - 드라마
+  - 영어권 밈
+  from:
+  - Senhora do Destino
+  - 브라질 드라마
+  find:
+  - 수학 공식 뜬 여자
+  - 머리 굴리는 아줌마
+  - 이해 안 되는 표정
+  - 계산하는 얼굴
+  - 혼란스러운 아주머니
+  - 머릿속 계산 짤
+  - 숫자 떠다니는 얼굴
+  - 어리둥절한 여자
+variants:
+- text: WHEN YOU GET CAR INSURANCE BUT YOU OWN A TRUCK
+  note: imgflip 짤
+  src: https://imgflip.com/i/6a7cr9
+  best: true
+  note_en: imgflip meme
+- text: when she tells you she's 29 weeks pregnant
+  note: 9GAG 2016-07-21 인기 게시물에서 수식 얹은 스크린샷 4장에 붙은 캡션
+  src: https://knowyourmeme.com/memes/confused-math-lady
+  note_en: 'Know Your Meme: caption on 4 math-overlay screenshots, 9GAG 2016-07-21'
+- text: 'WHEN YOU STUDIED FOR THE TEST FOR 4 HOURS THE NIGHT BEFORE BUT YOU PANICKED SO MUCH… WHEN YOU SEE THE FIRST
+    QUESTION:'
+  note: 'imgflip 짤: 시험 첫 문제 보고 머리가 하얘짐'
+  src: https://imgflip.com/i/6fnv07
+  note_en: 'imgflip: mind goes blank at the first exam question'
+- text: WHEN YOU SEE SOMEONE AT THE STORE THAT YOU KNOW AND YOU TRY TO CALCULATE HOW TO GET EVERYTHING… WITHOUT
+    RUNNING INTO THEM
+  note: 'imgflip 짤: 마트에서 아는 사람 피하는 동선 계산'
+  src: https://imgflip.com/i/61riba
+  note_en: 'imgflip: plotting a route to dodge someone at the store'

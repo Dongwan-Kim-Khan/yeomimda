@@ -1,0 +1,112 @@
+id: na-dasi-doragallae
+name:
+  ko: 나 다시 돌아갈래
+  en: I want to go back! (Peppermint Candy)
+aliases:
+- 박하사탕 나 다시 돌아갈래
+- 설경구 철길 절규
+- 박하사탕 기찻길 장면
+- 나 돌아갈래 설경구
+kind: scene
+origin:
+  region: kr
+  source: 박하사탕 (영화)
+  year: 2000
+  who: 김영호(설경구 분)
+  line: 나 다시 돌아갈래!
+  look: 철길 위에서 두 팔을 벌린 정장 차림 남자가 소리를 지르고, 이어서 일그러진 얼굴이 화면을 가득 채우는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%B0%95%ED%95%98%EC%82%AC%ED%83%95(%EC%98%81%ED%99%94)
+  src2: https://sisanewszine.co.kr/article/%EB%A6%AC%EB%B7%B0%EC%98%81%ED%99%94-%EC%9E%AC%EA%B0%9C%EB%B4%89-%EB%B0%95%ED%95%98%EC%82%AC%ED%83%95%EC%9D%80-%EB%B3%80%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94%EB%8B%A4-47e4ade0a96075084ed8
+fetch:
+  query:
+  - 박하사탕 나 다시 돌아갈래
+  urls:
+  - url: https://www.youtube.com/watch?v=KUAkkXU1flI
+    start: '0:11.6'
+    end: '0:19.2'
+    note: 철길 위에서 두 팔을 벌리고 외치다 얼굴 클로즈업으로 이어지는 장면
+  local: null
+meaning: 되돌리고 싶은 마음이 터져 나오는 절규
+explain: 영화 〈박하사탕〉 첫머리에서 삶이 무너진 영호(설경구)가 철길 위에서 달려오는 기차를 향해 외치는 말. 한국 영화의 대표적인 절규로 꼽히고, 영화를 안 본 사람도 이 장면은 안다. 지난
+  선택이 너무 후회될 때 쓴다.
+meaning_en: A raw scream of regret, wishing you could turn back time.
+emotion:
+- 후회
+- 절규
+- 과장
+use_when:
+- 수강신청에서 필수 과목을 빼먹은 걸 마감 뒤에 알았을 때
+- 단톡방에 보낼 사진을 잘못 보낸 걸 확인했을 때
+- 시험이 끝난 뒤에야 정답이 떠올랐을 때
+- 방학 첫날로 돌아가고 싶을 때
+use_when_en:
+- When you notice after the deadline that you skipped a required course
+- When you realize you sent the wrong photo to the group chat
+- When the right answer pops into your head only after the exam
+- When you wish you could go back to the first day of break
+avoid:
+- 실제 사고·사망·극단적 선택 소식 영상
+- 광고·공모전에 영화 장면 그대로 쓰기
+avoid_en:
+- Videos about real accidents, deaths or suicide
+- Using the movie clip as-is in ads or contests
+swap:
+  keep:
+  - 두 팔을 벌린 절규
+  - 얼굴 클로즈업
+  change:
+  - 후회하는 이유
+edit:
+  layout: hero
+  sec: 7.5
+  audio: original
+  note: 5~7초, 원래 소리 그대로. 앞에 후회할 실수 한 컷을 1~2초 먼저 보여 준다.
+  example:
+    situation: 수강신청 마감 뒤에야 필수 과목을 빼먹은 걸 알았을 때
+    text: 나 다시 돌아갈래!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 배급사에 있어요. 극 중에서는 무거운 장면이니 가벼운 글에 쓸 때 맥락을 살펴 주세요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 설경구
+  - 이창동
+  works:
+  - 박하사탕
+  situations:
+  - 후회
+  - 절규
+  - 실수
+  - 되돌리고 싶음
+  see:
+  - 철길
+  - 정장
+  - 넥타이
+  - 기차
+  - 우는 얼굴
+  - 남자
+  topic:
+  - 영화
+  - 표정 짤
+  - 말투·대사
+  from:
+  - 박하사탕
+  find:
+  - 철길에서 절규하는 남자
+  - 설경구 두 팔 벌리고 소리치는 장면
+  - 기차 앞에서 외치는 정장 남자
+  - 과장된 후회 짤
+  - 나 돌아갈래

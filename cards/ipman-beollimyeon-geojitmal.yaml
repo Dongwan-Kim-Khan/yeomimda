@@ -1,0 +1,112 @@
+id: ipman-beollimyeon-geojitmal
+name:
+  ko: 입만 벌리면 거짓말이 자동으로 나와
+  en: The moment he opens his mouth, lies come out automatically. (Scary Love)
+aliases:
+- 입벌구
+- 입만 벌리면 구라
+- 김수미 입만 벌리면 거짓말
+- 사랑이 무서워 김수미
+kind: scene
+origin:
+  region: kr
+  source: 사랑이 무서워 (영화)
+  year: 2011
+  who: 상열의 어머니(김수미 분)
+  line: 이 새끼 아무튼 입만 벌리면 거짓말이 자동으로 나와.
+  look: 방 안 컴퓨터 앞에 앉은 아들 옆에서 보라색 조끼를 입은 어머니가 몸을 숙이고 쏘아보며 말하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%82%AC%EB%9E%91%EC%9D%B4%20%EB%AC%B4%EC%84%9C%EC%9B%8C
+  src2: https://www.cineplay.co.kr/ko-kr/articles/16308
+fetch:
+  query:
+  - 입만 벌리면 거짓말이 자동으로 나와 김수미
+  urls:
+  - url: https://www.youtube.com/watch?v=FDz7bR86wk0
+    start: '0:11.4'
+    end: '0:15.9'
+    note: 어머니가 아들에게 '입만 벌리면 거짓말이 자동으로 나와'라고 하는 장면
+  local: null
+meaning: 늘 둘러대는 사람을 향한 어이없는 일침
+explain: 2011년 영화 〈사랑이 무서워〉에서 김수미가 아들 상열(임창정)에게 한 말. 아들이 무언가를 들키고 아무 말이나 둘러대자 어머니가 일침을 놓는 장면이다. 줄여서 '입벌구'라고도 부른다.
+  그럴듯하게 둘러대는 사람에게 쓴다.
+meaning_en: A mother's deadpan scolding of someone who lies the moment they speak.
+emotion:
+- 어이없음
+- 핀잔
+- 웃김
+use_when:
+- 늦잠 잔 친구가 '버스가 안 왔어'라고 할 때
+- 과제를 안 낸 팀원이 '파일이 날아갔어'라고 할 때
+- '''곧 도착해''라던 친구가 아직 집에 있을 때'
+- 안 냈으면서 '낸 건데 시스템 오류인가 봐'라고 할 때
+use_when_en:
+- When a friend who overslept says 'the bus never came'
+- When a teammate who skipped the assignment says 'my file got wiped'
+- When a friend who said 'almost there' is still at home
+- When someone who never submitted says 'I did, must be a system error'
+avoid:
+- 사기·허위 사실을 다루는 진지한 뉴스
+- 고(故) 김수미 배우를 추모하는 글에 가볍게 얹기
+- 광고·공모전에 영화 장면 그대로 쓰기
+avoid_en:
+- Serious news about fraud or false claims
+- Casual use in tributes to the late actress Kim Su-mi
+- Using the movie clip as-is in ads or contests
+swap:
+  keep:
+  - 핀잔 주는 말투
+  change:
+  - 거짓말한 사람
+edit:
+  layout: hero
+  sec: 4.5
+  audio: original
+  note: 3~4초, 원래 소리 그대로. 앞에 거짓말하는 상대의 말풍선이나 컷을 먼저 보여 준다.
+  example:
+    situation: 지각한 친구가 '버스가 안 왔어'라고 둘러댈 때
+    text: 아무튼 입만 벌리면 거짓말이 자동으로 나와
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 배급사에 있어요. 욕이 섞인 대사예요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 김수미
+  - 임창정
+  works:
+  - 사랑이 무서워
+  situations:
+  - 거짓말
+  - 핀잔
+  - 변명
+  - 어이없음
+  see:
+  - 보라색 조끼
+  - 어머니
+  - 컴퓨터
+  - 방 안
+  - 곱슬머리
+  topic:
+  - 영화
+  - 표정 짤
+  - 말투·대사
+  from:
+  - 사랑이 무서워
+  find:
+  - 김수미 아들 혼내는 장면
+  - 보라색 조끼 아줌마
+  - 거짓말쟁이 핀잔 짤
+  - 입벌구
+  - 컴퓨터 보다 걸린 아들

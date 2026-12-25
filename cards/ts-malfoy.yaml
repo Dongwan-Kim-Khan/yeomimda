@@ -1,0 +1,177 @@
+id: ts-malfoy
+name:
+  ko: TS 말포이 (말포이드)
+  en: Malfoid
+aliases:
+- 여자 말포이
+- 여성화 말포이
+- Genderbent Malfoy
+- 말포이드
+- Malfoid
+- Female Malfoy
+- TS 말포이
+- 여체화 말포이
+- 해리말포
+- 말포해리
+kind: image
+origin:
+  region: global
+  source: 해리 포터 드레이코 말포이 성별전환 2차 창작, 2026-09-26 X 유저 REDTEN 팬아트로 서구권 폭발
+  note: 한국 팬픽 '악역영애 말포이'(2021)도 재조명.
+  year: 2026
+  who: null
+  line: 언제부터 네가 학교 최고 우등생 중 하나였지, 포터? 너랑 롱보텀 둘이 세운 학교라도 되니?
+  look: 금발 미인(여신앞머리 긴 생머리) 또는 마빡머리 메스가키 디자인, 회안/녹안
+  verified: web
+  src: https://namu.wiki/w/TS%20%EB%A7%90%ED%8F%AC%EC%9D%B4
+fetch:
+  query:
+  - TS 말포이 말포이드 REDTEN
+  urls:
+  - url: https://www.youtube.com/watch?v=s7Vf3yPV7QM
+    start: null
+    end: null
+    note: 나무위키 문서에 박힌 영상, 원본인지 미확인
+  - url: https://www.youtube.com/watch?v=i-mEnY9lxTs
+    start: null
+    end: null
+    note: 나무위키 문서에 박힌 영상, 원본인지 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/b2kqlw.png
+  page: https://imgflip.com/memetemplate/669454772/Malfoid
+  file: cache/_templates/ts-malfoy.png
+  size:
+  - 1127
+  - 1396
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: imgflip 고화질 글자 없는 말포이드(TS 말포이) 일러스트. 팬아트 파생 밈이라 고정 틀은 없음
+meaning: 해리 포터의 말포이를 여성으로 그린 2차 창작
+explain: '''해리 포터''의 드레이코 말포이를 여성으로 바꿔 그리거나 쓴 팬 창작이다. 오래전부터 있었지만 2026년 9월 X의 팬아트 한 장을 계기로 ''말포이드''라 불리며 크게 번졌다.
+  새침한 캐릭터를 보고 닮았다고 할 때 쓴다.'
+meaning_en: Fan art and fan fiction that reimagine Draco Malfoy as a woman, nicknamed 'Malfoid'.
+emotion:
+- 오타쿠
+- 애정
+use_when:
+- 새 웹소설 표지의 금발 악역을 보고 말포이 같다고 할 때
+- 친구가 탈색하고 도도한 표정을 지어 별명이 붙을 때
+- 팬아트를 보다가 원작 캐릭터를 한참 뒤에 알아챘을 때
+- 얄밉게 잘난 척하던 게임 캐릭터의 여성판을 상상할 때
+use_when_en:
+- When a blonde villainess on a novel cover looks like Malfoy
+- When a friend bleaches their hair and earns the nickname
+- When it takes you ages to recognize the original in fan art
+- When you imagine a female version of a smug game character
+avoid:
+- '영상에 쓰기(sexual 태그: 2차 창작 성적 소비 소지)'
+- '''입 닥쳐 말포이'' 카드와 섞어 쓰기'
+- 팬아트를 허락 없이 쓰기
+avoid_en:
+- 'Using it in videos (sexual tag: risk of sexualized fan works)'
+- Mixing it with the 'Shut up, Malfoy' card
+- Using fan art without permission
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 원작 화면 대신 직접 그린 금발 실루엣을 쓰고, 도도한 한 줄 대사를 말풍선으로 붙인다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-09
+risk:
+  level: high
+  note: 캐릭터를 성적으로 그린 2차 창작이 많아서 조심하세요.
+  tags:
+  - sexual
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - REDTEN(X 유저, 팬아트)
+  - 드레이코 말포이
+  - 해리 포터
+  - ねむ(2020 팬아트)
+  - Grizz(2024 팬아트)
+  works:
+  - 해리 포터 시리즈
+  - 악역영애 말포이(조아라·노벨피아, 2021)
+  - Pureblood & Prejudice(팬 게임)
+  - 말포이 영애는 손잡고 싶어(팬 게임)
+  situations:
+  - 성별 전환
+  - 팬아트
+  - 팬픽
+  - 츤데레
+  - 라이벌
+  - 악역영애
+  - 혐관 로맨스
+  - 해리 포터
+  see:
+  - 금발
+  - 여자
+  - 성별 전환
+  topic:
+  - 애니·만화
+  - 덕질
+  - 영화
+  from:
+  - 해리포터
+  find:
+  - 여자 말포이
+  - 성별 바뀐 캐릭터
+  - 금발 팬아트
+  - 해리포터 팬아트
+  - 악역 영애
+  - 여성화 그림
+  - 팬픽 유행
+  - 2차 창작 말포이
+variants:
+- text: 이거 뭔가 TS말포이 느낌 아님?
+  note: 디시 웹툰 갤 글 제목, 닮은 캐릭터를 보고
+  src: https://gall.dcinside.com/mgallery/board/view/?id=koreantoon&no=482862
+  best: true
+  text_en: Doesn't this kind of feel like TS Malfoy?
+  note_en: DC webtoon gallery title, on seeing a similar character
+- text: 악역영애 말포이
+  note: 2021년 한국 TS 팬픽. REDTEN 팬아트 유행 뒤 재조명
+  src: https://namu.wiki/w/TS%20%EB%A7%90%ED%8F%AC%EC%9D%B4
+  use: false
+- text: TS된 다른 인물들(론·스네이프·루시우스·덤블도어 등)
+  note: 다른 인물로 퍼진 팬아트
+  src: https://namu.wiki/w/TS%20%EB%A7%90%ED%8F%AC%EC%9D%B4
+  use: false
+- text: 썬 오브 제임스
+  note: TS 말포이 영향으로 성격이 뒤집힌 해리를 부르는 설정
+  src: https://namu.wiki/w/TS%20%EB%A7%90%ED%8F%AC%EC%9D%B4
+  use: false
+- text: 덤블도어는 차분하게 말했다 — 성별 전환 주문 드립
+  note: 나무위키에 실린 파생 개그 형식(해리 포터 대사 패러디)
+  src: https://namu.wiki/w/TS%20%EB%A7%90%ED%8F%AC%EC%9D%B4
+  use: false
+- text: 해리 포터 명장면을 AI로 해리말포 러브신으로 치환
+  note: 명장면을 바꿔 만든 AI 영상
+  src: https://namu.wiki/w/TS%20%EB%A7%90%ED%8F%AC%EC%9D%B4
+  use: false
+- text: 이거 표지 뭔가 왤케 TS말포이같냐 ㅋㅋㅋㅋㅋㅋ
+  note: 디시 장르소설 갤 글 제목, 닮은 소설 표지를 보고
+  src: https://gall.dcinside.com/mgallery/board/view/?id=genrenovel&no=13410782
+  text_en: Why does this cover look so much like TS Malfoy lol
+  note_en: 'DC genre-fiction gallery title: a similar novel cover'
+- text: 닥터둠도 ts말포이처럼 ts둠이였으면 좋았을듯
+  note: 디시 장르소설 갤 글 제목, 다른 악역도 여성화하자는 농담
+  src: https://gall.dcinside.com/mgallery/board/view/?id=genrenovel&no=13411105
+  text_en: Wish Doctor Doom were a gender-swapped Doom, like TS 말포이 (gender-swapped Malfoy)
+  note_en: DC Inside genre-fiction board title; joke about other villains

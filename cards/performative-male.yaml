@@ -1,0 +1,111 @@
+id: performative-male
+name:
+  ko: 퍼포머티브 메일
+  en: Performative Male
+aliases:
+- 퍼포남
+- 퍼포머티브 맨
+- Performative Male
+- Performative Man
+- 퍼포머티브 피메일
+kind: line
+origin:
+  region: global
+  source: X · 틱톡 영어권 인터넷 신조어 (2025)
+  year: 2025
+  who: (콘셉트·유형)
+  line: null
+  look: 말차 라떼, 라부부 키링을 단 에코백, 유선 이어폰, 책을 한가득 갖춘 '감성남' 차림
+  verified: web
+  src: https://knowyourmeme.com/memes/performative-male
+  src2: https://www.urbandictionary.com/define.php?term=performative%20male
+fetch:
+  query:
+  - performative male meme
+  - 퍼포머티브 메일 뜻
+  urls: []
+  local: null
+meaning: 호감을 사려고 감성·진보적 취향을 연출하는 남자 콘셉트
+explain: 여자에게 잘 보이려고 진짜 취향보다 보여 주기용 소품을 챙기는 남자를 놀리는 영어권 밈이다. 2024년 말부터 퍼져 2025년에 말차 라떼, 에코백, 라부부 키링, 유선 이어폰, 책,
+  클레어오(Clairo)·로페이(Laufey) 음악 조합으로 굳어졌다. 누가 감성을 너무 티 나게 꾸몄을 때 놀리며 쓴다.
+meaning_en: A 2025 internet archetype mocking men who curate performative aesthetics—matcha lattes, tote bags with
+  Labubus, wired earbuds, Clairo music, and feminist books—mainly to impress women.
+emotion:
+- 풍자
+- 능청
+- 민망함
+- 공감
+use_when:
+- 평소엔 아아만 마시던 친구가 소개팅 전날 말차 라떼를 들고 있을 때
+- 카페에 앉자마자 읽지도 않을 두꺼운 책을 로고 보이게 세워 둘 때
+- 무선 이어폰 두고 굳이 감성 때문에 줄 이어폰을 꺼낼 때
+- 누군가 취향 자랑을 너무 의식적으로 세팅한 게 티 날 때
+use_when_en:
+- When a friend who only drinks iced americano suddenly holds a matcha latte before a date
+- When someone props an unread book cover-out at a café table
+- When someone swaps wireless earbuds for wired ones purely for the aesthetic
+- When someone's curated taste clearly looks staged for attention
+avoid:
+- 특정 실존 인물 한 명을 지목해 가식적이라고 몰아가기
+- 말차나 독서, 인디 음악을 진짜 좋아하는 사람까지 비하하기
+avoid_en:
+- Targeting a single private individual as fake
+- Mocking people who genuinely enjoy matcha, reading, or indie music
+swap:
+  keep:
+  - 소품 조합으로 드러나는 의도된 감성
+  - 가벼운 유형 풍자 톤
+  change:
+  - 유행에 맞춘 소품 목록
+  - 연출하는 장소
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 소품 하나씩 체크리스트 자막처럼 화면에 딱딱 붙이며 보여 주면 콘셉트 풍자가 한눈에 들어온다.
+  example:
+    situation: 동아리 개강 총회 전에 유선 이어폰+말차 라떼 들고 나타난 동기
+    text: 오늘 퍼포머티브 메일 풀세팅하고 왔네
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-07
+risk:
+  level: low
+  note: 유형 풍자 말이라 부담이 적지만, 실제 사람을 지목하거나 성별 갈등으로 몰아가는 표현은 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 소개팅
+  - 보여 주기식 취향
+  - 카페 콘셉트
+  - 패션 클리셰
+  see:
+  - 말차 라떼
+  - 에코백
+  - 유선 이어폰
+  - 책
+  topic:
+  - 영어권 밈
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 패션·외모
+  - 연애
+  - 음식
+  from:
+  - 틱톡
+  - X
+  find:
+  - 말차 에코백 줄이어폰 남자
+  - 보여주기식 감성남
+  - 퍼포남 뜻
+  - 클레어오 라부부 남자 밈
+  - 카페에서 책 꺼내는 남자 콘셉트

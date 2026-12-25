@@ -1,0 +1,121 @@
+id: laugh-then-sob
+name:
+  ko: 웃다가 오열하기
+  en: null
+aliases:
+- 웃다가 오열
+- 웃다가 오열하기 챌린지
+- 거울 연기 챌린지
+- 어제보다 슬픈 오늘 챌린지
+kind: format
+origin:
+  region: kr
+  source: 우디가 리메이크한 '어제보다 슬픈 오늘'에 맞춘 릴스(2026년 6월 말)
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/202
+  note: 춤 대신 3초 안팎에 표정을 바꾸는 연기가 핵심이다.
+fetch:
+  query:
+  - 웃다가 오열하기
+  urls:
+  - url: https://www.youtube.com/watch?v=1mZ-hoIvEx8
+    start: '0:43.5'
+    end: '0:57.0'
+    note: 1theK (원더케이)(공식) — 우디 '어제보다 슬픈 오늘' 공식 MV(2025-03-31). 밈이 쓰는 '웃음 → 눈물' 구절이 첫 후렴 44~56초에 나오고 두 번째 후렴(2:12쯤)에도
+      있음. 릴스가 어느 구간을 쓰는지는 귀로 확인이 필요함.
+  - url: https://www.youtube.com/watch?v=xMpxBy6V0Vo
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 거울 앞에서 웃다가 눈물 터뜨리는 연기 놀이
+explain: 김건모 노래를 우디가 다시 부른 '어제보다 슬픈 오늘'에 맞춰, 거울 속에서는 웃고 거울 밖에서는 우는 모습을 연기한다. 2026년 6월 말 한 릴스에서 시작돼 여름에 돌았고, 괜찮은
+  척하던 마음이 무너지는 장면에 쓴다.
+meaning_en: An acting reel showing laughter in the mirror and tears outside it at the same time.
+emotion:
+- 반전
+- 연기
+use_when:
+- 괜찮다고 웃고 나서 화장실에서 무너질 때
+- 방학 끝났다고 신나게 말하다가 현실을 깨달을 때
+- 성적 확인 전까지만 해도 웃고 있었을 때
+- 월급 들어온 기쁨이 카드값 알림에 사라질 때
+use_when_en:
+- When you smile it off and then break down in the bathroom
+- When reality hits mid-cheer about the new semester
+- When you were laughing right up until grades dropped
+- When payday joy dies at the credit card alert
+avoid:
+- 가사·박자 전환 없이 표정만 바꾸기(전환 순간이 웃음 포인트)
+- 실제로 우는 사람을 찍어 놀리는 용도
+- 거울 속·밖 두 얼굴이 한 화면에 안 보이게 찍기
+avoid_en:
+- Changing only your face, with no lyric or beat switch (the switch is the joke)
+- Filming someone who is really crying to make fun of them
+- Framing where the mirror face and real face aren't both visible
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 거울 속 웃는 얼굴을 먼저 잡고, 노래 대목이 바뀔 때 카메라를 돌려 우는 얼굴을 보인다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-7
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 우디
+  - 김건모
+  works:
+  - 어제보다 슬픈 오늘(김건모 원곡, 우디 리메이크)
+  situations:
+  - 연기
+  - 감정 전환
+  - 거울
+  - 울음
+  - 아이돌·배우 지망
+  - 릴스 챌린지
+  - 발라드
+  see:
+  - 거울
+  - 우는 얼굴
+  - 웃는 얼굴
+  topic:
+  - 틱톡 챌린지
+  - 노래
+  - 표정 짤
+  from:
+  - 어제보다 슬픈 오늘
+  find:
+  - 거울 보며 연기
+  - 웃다가 우는 연기
+  - 거울 속 웃음 밖 눈물
+  - 표정 변하는 릴스
+  - 감정 연기 챌린지
+  - 슬픈 노래 연기
+  - 두 얼굴 영상
+  - 오열 연기
+variants:
+- text: 아니 사실 안 괜찮아..
+  note: 괜찮은 척하다 우는 연기 쇼츠 제목
+  text_en: No, actually I'm not okay..
+  note_en: 'Short title: pretending to be fine, then crying'
+  src: https://www.youtube.com/shorts/LCx_lhR88P4
+  best: true

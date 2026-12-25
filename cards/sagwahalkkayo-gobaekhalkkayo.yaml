@@ -1,0 +1,115 @@
+id: sagwahalkkayo-gobaekhalkkayo
+name:
+  ko: 사과할까요, 고백할까요
+  en: Should I apologize or confess? (Descendants of the Sun)
+aliases:
+- 고백할까요 사과할까요
+- 태양의 후예 사과할까요 고백할까요
+kind: scene
+origin:
+  region: kr
+  source: 태양의 후예 (KBS2 드라마)
+  year: 2016
+  who: 유시진(송중기 분)
+  line: 사과할까요, 고백할까요?
+  look: 밤 돌담 앞에서 군복을 입은 유시진(송중기)이 강모연(송혜교)을 바라보며 진지하게 묻는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%ED%83%9C%EC%96%91%EC%9D%98%20%ED%9B%84%EC%98%88
+  src2: https://www.osen.co.kr/article/G1110373737
+fetch:
+  query:
+  - 태양의 후예 사과할까요 고백할까요
+  - 송중기 사과할까요 고백할까요
+  urls:
+  - url: https://www.youtube.com/watch?v=ZGuf5-ABRsI
+    start: '0:08.7'
+    end: '0:13.8'
+    note: KBS Drama — 밤에 유시진(송중기)이 강모연(송혜교)에게 '사과할까요? 고백할까요?'라고 묻는 장면
+  local: null
+meaning: 직진 고백이나 능청스러운 양자택일 명대사
+explain: KBS2 드라마 〈태양의 후예〉에서 유시진(송중기)이 앞선 키스 이야기를 꺼내며 강모연(송혜교)에게 던진 말이다. "그때 허락 없이 키스한 거 말입니다. 뭘 할까요 내가. 사과할까요,
+  고백할까요?"라는 대사가 큰 화제를 모았다. 잘못을 사과하는 척 직진하거나, 뻔한 둘 중 하나를 고르게 장난칠 때 쓴다.
+meaning_en: A bold romantic ultimatum from Descendants of the Sun ('Should I apologize, or should I confess?'),
+  often parodied as a cheeky either-or choice.
+emotion:
+- 설렘
+- 능청
+- 직진
+- 오글거림
+use_when:
+- 친구와 사소한 장난 뒤에 일부러 드라마 톤으로 사과할 때
+- 연인이나 썸남·썸녀에게 귀엽게 마음을 표현하며 장난칠 때
+- 남은 치킨 조각을 몰래 먹고 자수하는 척 물어볼 때
+- 두 가지 메뉴나 선택지 앞에서 결정권을 상대에게 넘길 때
+- 지각해서 미안한데 오히려 뻔뻔하게 웃으며 들어올 때
+use_when_en:
+- When jokingly apologizing in a dramatic tone after a tiny prank
+- When playfully flirting with your partner or crush
+- When confessing you ate the last piece of chicken
+- When tossing an either-or choice (like dinner menus) onto someone else
+- When arriving slightly late and cheekily smiling your way through it
+avoid:
+- 진지하게 사과해야 할 중대한 실수나 피해 상황
+- 상대가 불편해할 수 있는 동의 없는 스킨십 미화
+- 상업 광고나 공모전에 방송 원본 영상 그대로 쓰기
+avoid_en:
+- Serious mistakes or harm that require a sincere apology
+- Romanticizing non-consensual advances toward an uncomfortable person
+- Using the raw broadcast clip in commercial ads or contests
+swap:
+  keep:
+  - 낮고 차분하게 묻는 어조
+  - ○○할까요, ○○할까요? 양자택일 구조
+  change:
+  - 두 동사(사과/고백 대신 먹을까요/참을까요 등)
+edit:
+  layout: hero
+  sec: 5.0
+  audio: original
+  note: 5.1초쯤. 앞 맥락('그때 허락 없이 키스한 거 말입니다')까지 넣으려면 0:01.2~0:13.8을 쓴다.
+  example:
+    situation: 친구 몫으로 남겨 둔 마지막 만두를 먹어 버린 뒤
+    text: 그때 허락 없이 먹은 거 말입니다. 사과할까요, 하나 더 시킬까요?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 송중기
+  - 송혜교
+  works:
+  - 태양의 후예
+  situations:
+  - 고백
+  - 사과
+  - 선택
+  - 장난
+  see:
+  - 군복
+  - 밤
+  - 돌담
+  - 남녀 클로즈업
+  topic:
+  - 드라마
+  - 말투·대사
+  - 연애
+  from:
+  - 태양의 후예
+  find:
+  - 송중기 군복 명대사
+  - 유시진 대위 키스 대사
+  - 오글거리는 고백 짤
+  - 둘 중 하나 선택 밈
+  - 사과할게요

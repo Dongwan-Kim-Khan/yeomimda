@@ -1,0 +1,103 @@
+id: gaejugi
+name:
+  ko: 개죽이
+  en: Gaejugi (Bamboo puppy)
+aliases:
+- 대나무 강아지
+- 웃는 개죽이
+- 개죽이 짤
+kind: image
+origin:
+  region: kr
+  source: 디시인사이드 강아지 사진 (2001년 촬영, 2002년 확산)
+  year: 2002
+  who: 디시인사이드 이용자가 찍은 강아지
+  line: 개죽이
+  look: 해맑은 표정의 새끼 강아지가 네 발로 대나무 줄기를 꼭 껴안고 매달린 사진
+  verified: web
+  src: https://namu.wiki/w/%EA%B0%9C%EC%A3%BD%EC%9D%B4
+  src2: https://www.seoul.co.kr/news/politics/north/2025/01/16/20250116500122
+fetch:
+  query:
+  - 개죽이 대나무 원본
+  - 웃는 개죽이 짤
+  urls: []
+  local: null
+meaning: 해맑고 능청스럽게 웃거나 2000년대 한국 인터넷을 상징하는 강아지 짤
+explain: 2001년 한 디시인사이드 이용자가 회사 마당의 강아지가 대나무에 매달린 모습을 찍어 2002년 커뮤니티에 퍼지며 큰 인기를 끌었다. 디시인사이드의 초창기 마스코트이자 2004년 총선
+  투표 독려와 2022년 NFT에도 쓰였다. 엉뚱하게 해맑거나 능청스럽게 웃는 분위기를 줄 때 쓴다.
+meaning_en: A legendary 2002 Korean internet meme photo of a cheerful puppy clinging to a bamboo stalk, used as
+  a playful mascot or cheeky reaction image.
+emotion:
+- 해맑음
+- 능청
+- 추억
+use_when:
+- 잘못해 놓고도 해맑게 웃으며 넘어가려는 친구를 표현할 때
+- 2000년대 초반 인터넷 추억이나 복고 콘텐츠에 마스코트처럼 넣을 때
+- 월급날이나 종강 직전 기분이 들떠 아무것도 안 하고 싶을 때
+- 엄청난 실수를 저질러 놓고 뻔뻔하게 버티는 상황을 비유할 때
+use_when_en:
+- When a friend tries to laugh off a mistake with an innocent grin
+- When referencing early-2000s Korean internet nostalgia
+- When clinging onto joy right before payday or semester break
+- When hanging on awkwardly in a funny or chaotic situation
+avoid:
+- 동물을 높은 곳에 매달거나 괴롭히는 학대 연출 영상
+- 상업 광고·굿즈에 원작자 허락 없이 원본 사진을 그대로 쓰기
+avoid_en:
+- Videos showing animals hung up or mistreated
+- Using the original photo commercially without the photographer's permission
+swap:
+  keep:
+  - 대나무에 매달린 구도
+  - 천진난만하거나 능청스러운 웃음
+  change:
+  - 배경이나 합성되는 상황
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 정지 사진으로 1~2초 띄워 복고풍 효과음과 함께 쓰면 웃음이 잘 산다.
+  example:
+    situation: 지각한 걸 알면서도 해맑게 웃으며 들어올 때
+    text: (대나무에 매달려 웃는 개죽이)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2002
+risk:
+  level: mid
+  note: 실제 촬영 사진이라 원작자 저작권이 있어 상업적 사용이나 무단 복제는 피해야 해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people: []
+  works:
+  - 디시인사이드
+  situations:
+  - 능청
+  - 해맑은 웃음
+  - 추억 소환
+  - 버티기
+  see:
+  - 강아지
+  - 대나무
+  - 웃는 얼굴
+  - 합성 사진
+  topic:
+  - 동물
+  - 표정 짤
+  from:
+  - 디시인사이드
+  find:
+  - 대나무에 매달린 강아지
+  - 디시 마스코트 개 짤
+  - 앞발로 입 가리고 웃는 개
+  - 2002년 유명 강아지 사진

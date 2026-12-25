@@ -1,0 +1,134 @@
+id: black-cat-clapping
+name:
+  ko: 박수 치는 검은 고양이
+  en: null
+aliases:
+- Black Cat Clapping
+- 박수 고양이
+- 검은 고양이 박수
+- AI 검은 고양이 박수
+kind: image
+origin:
+  region: global
+  source: 2026년 9월 25일 한 인스타그램 이용자가 올린 AI 고양이 영상
+  note: 고양이의 사람 손과 웃는 입은 AI로 그려 넣은 것이다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/275
+fetch:
+  query:
+  - 박수 치는 검은 고양이
+  urls:
+  - url: https://www.instagram.com/p/DdtWc0qIbdH/
+    start: null
+    end: null
+    note: 고양이가 웃으며 박수 치는 AI 생성 영상의 첫 게시(2026-09-25, 인스타그램). 주소는 Know Your Meme 임베드에서 가져왔고 영상 길이·시각은 확인하지 못함.
+  local: null
+template:
+  url: https://i.imgflip.com/b67llh.jpg
+  page: https://imgflip.com/meme/675560213/Black-Cat-Clapping
+  file: cache/_templates/black-cat-clapping.jpg
+  size:
+  - 860
+  - 484
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: 박수 치는 AI 검은 고양이 정지 틀(860x484).
+meaning: 검은 고양이가 사람처럼 웃으며 치는 비꼼 박수
+explain: 2026년 9월 25일 올라온, 먹이를 받은 고양이가 씩 웃으며 박수 치는 AI 영상에서 나왔다. 배경을 지운 판이 틱톡에 돌며 누구나 합성해 쓰게 됐다. 뻔뻔하거나 어이없는 짓에 '참
+  잘했다'고 비꼬거나 그냥 웃길 때 쓴다.
+meaning_en: A green-screen clip of an AI black cat with human hands and a human-like smile slowly clapping — sarcastic
+  applause or a 'you've got to be kidding' reaction.
+emotion:
+- 비꼼
+- 어이없음
+use_when:
+- 조별 회의에 지각하고도 당당한 조원을 볼 때
+- 새치기를 해 놓고 뻔뻔한 사람을 마주칠 때
+- 마감 하루 전에 시작했다고 자랑하는 친구에게
+- 선생님이 내 앞자리 친구의 휴대폰을 압수할 때
+use_when_en:
+- When a group member shows up late without a shred of shame
+- When someone cuts in line and acts like nothing happened
+- When a friend brags about starting the day before the deadline
+- When the teacher takes your classmate's phone
+avoid:
+- 처음 올린 사람의 영상을 출처 없이 쓰기
+- 진짜 피해자에게 보내는 비꼬는 박수
+- 캡션 없이 박수만 넣기(상황 설명이 먼저)
+avoid_en:
+- Using creator Alexandr Kim's cat video without credit
+- Sarcastic applause aimed at a real victim
+- Just the clapping with no caption (explain the situation first)
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 어이없는 행동 컷이 끝나면 화면 아래에 고양이를 합성하고 느린 박수 소리를 2초 넣는다.
+  example:
+    situation: 조원이 마감 1분 전에 파일 올림
+    text: (짝… 짝… 짝…)
+    situation_en: Teammate uploads the file 1 minute before deadline
+    text_en: (clap… clap… clap…)
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-9
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 비꼬는 박수
+  - 얄미움
+  - 어이없음
+  - 조별과제
+  - 리액션
+  - 그린스크린
+  - 뻔뻔함
+  see:
+  - 고양이
+  - 검은 고양이
+  - 박수
+  - 사람 손
+  - 웃는 얼굴
+  topic:
+  - 동물
+  - AI·기술
+  - 표정 짤
+  find:
+  - 박수 치는 고양이
+  - 비꼬는 박수
+  - 사람 손 가진 고양이
+  - 어이없을 때 박수
+  - 천천히 박수 치는 동물
+  - 얄미운 사람에게 박수
+variants:
+- text: I answered correctly and bro started clapping
+  note: 틱톡 자막, 정답 말했더니 박수 받는 상황
+  text_en: I answered correctly and bro started clapping
+  note_en: 'TikTok caption: getting applauded for a right answer'
+  src: https://knowyourmeme.com/memes/black-cat-clapping
+  best: true
+- text: Like dang bro be quiet
+  note: 틱톡 캡션, 눈치 없이 치는 박수에 한마디
+  text_en: Like dang bro be quiet
+  note_en: TikTok caption telling the loud clapper to stop
+  src: https://knowyourmeme.com/memes/black-cat-clapping

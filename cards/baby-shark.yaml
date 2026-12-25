@@ -1,0 +1,110 @@
+id: baby-shark
+name:
+  ko: 아기상어
+  en: Baby Shark (Pinkfong)
+aliases:
+- 상어 가족
+- Baby Shark
+- 핑크퐁 아기상어
+kind: sound
+origin:
+  region: global
+  source: 더핑크퐁컴퍼니 〈상어 가족〉 (2015)
+  year: 2015
+  who: 핑크퐁
+  line: 아기상어
+  look: 바닷속 애니메이션 배경에서 튜브를 낀 아이가 손동작으로 아기상어 율동을 하고 노란 상어가 지나가는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%83%81%EC%96%B4%20%EA%B0%80%EC%A1%B1
+  src2: https://www.thepinkfongcompany.com/news/pr/173
+fetch:
+  query:
+  - Pinkfong Baby Shark Dance
+  - 핑크퐁 상어가족 아기상어
+  urls:
+  - url: https://www.youtube.com/watch?v=XqZsoesa55w
+    start: '0:27.7'
+    end: '0:35.7'
+    note: 바닷속 배경에서 아이가 아기상어 손동작 율동을 하는 장면
+  local: null
+meaning: 세계적으로 유행한 중독성 강한 어린이 상어 동요
+explain: 더핑크퐁컴퍼니가 2015년 북미 구전 가요를 바탕으로 편곡해 내놓은 동요 〈상어 가족〉에서 나왔다. 영어 체조 영상이 2022년 1월 유튜브 최초로 단일 영상 100억 조회수를 넘겼다.
+  유아 콘텐츠의 끝없는 반복 재생이나 머리에 박히는 멜로디를 말할 때 쓴다.
+meaning_en: Pinkfong's mega-viral children's earworm that became the first YouTube video to surpass 10 billion views
+  in 2022.
+emotion:
+- 중독
+- 귀여움
+- 피곤
+use_when:
+- 조카나 어린 동생이 같은 영상을 스무 번 연속 틀어 달라고 할 때
+- 이어폰을 빼도 단순한 멜로디가 자꾸 머릿속에 맴돌 때
+- 자동 재생으로 같은 동요가 끝없이 이어질 때
+- 가족 모임에서 아이들 주의를 한 번에 끌어야 할 때
+use_when_en:
+- When a niece, nephew, or younger sibling begs to replay the same video twenty times
+- When a super simple melody keeps looping in your head after taking off earbuds
+- When autoplay keeps the same kids' song going forever
+- When you need to instantly grab kids' attention at a family gathering
+avoid:
+- 허락 없이 상업 영상·행사 BGM에 원곡 음원 그대로 삽입
+- 진지한 다큐멘터리나 비극적인 장면
+avoid_en:
+- Using the original audio in commercial videos or events without a license
+- Serious documentaries or tragic scenes
+swap:
+  keep:
+  - 상어 입 모양 율동
+  - 끝없이 반복되는 느낌
+  change:
+  - 반복 재생되는 상황이나 대상
+edit:
+  layout: audio_only
+  sec: 8.0
+  audio: original
+  note: 초반 2~3초만 짧게 깔아 무한 반복의 피곤함을 살린다.
+  example:
+    situation: 명절에 조카가 내 폰을 가져가 1시간째 같은 영상을 틀고 있을 때
+    text: 오늘도 끝나지 않는 아기상어
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 음원과 캐릭터·영상 저작권이 더핑크퐁컴퍼니에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 상어 가족
+  - Baby Shark Dance
+  situations:
+  - 육아
+  - 반복 재생
+  - 귀벌레
+  - 세계적 유행
+  see:
+  - 상어 캐릭터
+  - 바닷속 애니메이션
+  - 손으로 입 흉내
+  topic:
+  - 노래
+  - 춤
+  - 육아
+  - 캐릭터
+  from:
+  - 상어 가족
+  find:
+  - 유튜브 조회수 1위 동요
+  - 100억 뷰 넘긴 한국 동요
+  - 상어 입 흉내 율동
+  - 아이들이 계속 트는 상어 노래

@@ -1,0 +1,155 @@
+id: absolute-cinema
+name:
+  ko: 앱솔루트 시네마
+  en: Absolute Cinema
+aliases:
+- 스콜세지 손
+- absolute cinema
+- Absolute Cinema
+- Kino Is Served
+- This Is Cinema
+- kino
+- 마틴 스코세이지 짤
+kind: image
+origin:
+  region: global
+  source: 마틴 스코세이지 사진(2020-01 NYT 인터뷰)에 글자 붙인 해외 밈, 첫 기록 2022-12
+  year: 2022
+  who: 마틴 스코세이지
+  line: ABSOLUTE CINEMA
+  look: 흑백, 두 손을 벌린 스코세이지 + 아래 큰 글자
+  verified: web
+  src: https://knowyourmeme.com/memes/absolute-cinema
+fetch:
+  query:
+  - absolute cinema meme
+  urls:
+  - url: https://media.giphy.com/media/WWskaQSbxeNnTsmlcP/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Hands Up Cinema GIF'
+  - url: https://www.youtube.com/watch?v=kom0zaBWUaA
+    start: null
+    end: null
+    note: 원본 영상 없음(NYT 인터뷰 사진에 글자 붙인 이미지 밈). 설명 영상 자막에 마틴 스콜세지·'앱솔루트 시네마' 확인, 2023년 트위터 유저가 글자 붙였다고 설명.
+  local: null
+template:
+  url: https://i.imgflip.com/8d317n.png
+  page: https://imgflip.com/memetemplate/505705955/Absolute-Cinema
+  file: cache/_templates/absolute-cinema.png
+  size:
+  - 936
+  - 725
+  blank: true
+  animated: false
+  boxes:
+  - name: 아래 큰 글자
+    x: 0.04
+    y: 0.74
+    w: 0.92
+    h: 0.24
+    style: outline
+    align: center
+    valign: middle
+  caption: null
+  note: imgflip 인기 틀. 글자 없는 스코세이지 흑백 원본.
+meaning: 이건 명작이다(과장된 극찬)
+explain: 마틴 스코세이지 사진에 'ABSOLUTE CINEMA' 글자를 붙인 해외 밈. 장면이나 결과물이 완벽하게 나왔을 때 이건 명작이라며 과장해서 극찬하는 말로 쓴다.
+meaning_en: '"This is a masterpiece" — exaggerated over-the-top praise.'
+emotion:
+- 극찬
+- 감동(과장)
+use_when:
+- 장면·결과물이 너무 완벽할 때
+- 여행 영상 편집이 후렴 박자에 딱 떨어지게 나왔을 때
+- 새벽에 끓인 라면의 계란 익힘이 완벽하게 나왔을 때
+- 풋살 경기에서 마지막 골이 그림처럼 들어갔을 때
+use_when_en:
+- When a scene or result is just too perfect
+- When your travel video edit lands perfectly on the chorus
+- When the egg in your late-night ramen comes out perfectly cooked
+- When the final goal of the match goes in like a movie scene
+avoid:
+- 이름 그대로 극찬이 어울리지 않는 평범한 결과물에 진지하게 쓰기
+- 실존 인물(스코세이지) 사진을 조롱처럼 보이게 쓰기
+- 글자만 쓰고 흑백 두 팔 벌린 생김새 없이 쓰기
+avoid_en:
+- Using it seriously for ordinary work that doesn't deserve high praise
+- Using the real person's (Scorsese) photo so it looks like mockery
+- Text only, without the black-and-white arms-wide-open look
+swap:
+  keep:
+  - 흑백 + 문구
+  change: []
+edit:
+  layout: hero
+  sec: 1.5
+  audio: none
+  note: 흑백 사진 한 장을 주인공 자리에 1.5초 정도 크게 두고 아래에 ABSOLUTE CINEMA 글자. 소리 없이 컷 박에 맞춰 툭 등장.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 마틴 스코세이지
+  works:
+  - 뉴욕타임스 'Martin Scorsese Is Letting Go'(2020-01-02)
+  - 체인소 맨
+  situations:
+  - 극찬
+  - 명작
+  - 스포츠 명경기
+  - 영화 평가
+  - 게임 평가
+  - 감탄
+  - 반응 이미지
+  - 칭찬
+  see:
+  - 두 손
+  - 흑백
+  topic:
+  - 영화
+  - 표정 짤
+  - 영어권 밈
+  find:
+  - 감독 두 손 벌린 사진
+  - 극찬하는 짤
+  - 명작이다
+  - 흑백 두 손 사진
+  - 영화 감독 짤
+  - 최고라고 칭찬할 때
+variants:
+- text: 듄 2는 진짜 앱솔루트 시네마네 영화 정체가 아우라파밍임
+  note: 디시 영화 갤 글 제목, 영화 극찬
+  src: https://gall.dcinside.com/mgallery/board/view/?id=oticket&no=3296992
+  best: true
+  text_en: Dune 2 really is 앱솔루트 시네마 (absolute cinema); the film itself is pure aura farming
+  note_en: DC Inside movie board post title, raving about a film
+- text: Kino Is Served
+  note: 2023-09 일상 애니 greentext가 계기로 퍼진 변형
+  src: https://knowyourmeme.com/memes/absolute-cinema
+  use: false
+- text: This Is Cinema
+  note: 스코세이지의 다른 사진으로 만든 비슷한 반응 이미지
+  src: https://knowyourmeme.com/memes/absolute-cinema
+  use: false
+- text: 몇년전부터 꾸준히 챙겨봤던 기타리스트가 디맥 피쳐링으로 참여했다고 어흑흑 앱솔루트시네마
+  note: 디시 디제이맥스 갤 글, 좋아하던 기타리스트 참여 소식에 감격
+  src: https://gall.dcinside.com/mgallery/board/view/?id=djmaxrespect&no=2284688
+  text_en: A guitarist I've followed for years is featured in DJMAX *sob* 앱솔루트시네마 (absolute cinema)
+  note_en: DC DJMAX gallery post, moved by the guitarist news
+- text: 금사 앱솔루트 시네마지 말이 필요없엉
+  note: 디시 갤 콘서트 후기, 공연 무대 극찬
+  src: https://gall.dcinside.com/board/view/?id=kimkyungho&no=1190815
+  text_en: 금사 is 앱솔루트 시네마 (absolute cinema), no words needed
+  note_en: DC gallery concert review praising the stage

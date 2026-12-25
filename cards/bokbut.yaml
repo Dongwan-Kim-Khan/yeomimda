@@ -1,0 +1,110 @@
+id: bokbut
+name:
+  ko: 복붙
+  en: Bok-but (Copy and paste)
+aliases:
+- 복사 붙여넣기
+- 복붙하다
+kind: line
+origin:
+  region: kr
+  source: 컴퓨터 사용 일상 줄임말
+  year: null
+  who: null
+  line: 복붙
+  look: Ctrl+C, Ctrl+V로 글이나 서식을 고치지 않고 그대로 옮겨 붙이는 동작
+  verified: web
+  src: https://librewiki.net/wiki/%EB%B3%B5%EB%B6%99
+  src2: https://namu.wiki/w/%EB%B3%B5%EB%B6%99
+fetch:
+  query:
+  - 복붙 뜻
+  - 복붙하다 뜻
+  urls: []
+  local: null
+meaning: 복사해서 붙여넣기의 준말, 그대로 베낀 듯 똑같음
+explain: 컴퓨터의 ‘복사’와 ‘붙여넣기’를 두 글자로 줄인 말이다. 원래는 단축키로 하는 입력 동작을 가리키지만, 글이나 일정, 게임 구성, 발표 자료가 남의 것이나 이전 것을 그대로 옮긴 듯
+  똑같을 때 비유하거나 비판할 때 쓴다.
+meaning_en: Short for 'copy and paste' (Ctrl+C, Ctrl+V). Besides the basic shortcut, it's used to describe anything
+  repetitive or copied straight over without change.
+emotion:
+- 일상
+- 지루함
+- 비판
+- 유머
+use_when:
+- 지난주와 다를 바 없는 똑같은 일주일 일정을 설명할 때
+- 리포트나 코드에서 반복되는 문장을 빠르게 옮겨 쓸 때
+- 신작 게임 구성이나 이벤트 방식이 예전 것과 너무 닮았을 때
+- 회사 공지나 사과문이 영혼 없는 틀 문장처럼 읽힐 때
+use_when_en:
+- When describing a week that looks identical to the previous one
+- When reusing repeated text or code snippets in an assignment
+- When a new game event feels identical to an older version
+- When a company notice reads like a lifeless boilerplate template
+avoid:
+- 근거 없이 특정 창작물을 표절이라 단정하는 공격적 표현
+- 공식 안내서에서 '복사하여 붙이기' 대신 무심코 쓰기
+avoid_en:
+- Accusing a creator of plagiarism without evidence
+- Using slang instead of standard phrasing in formal manuals
+swap:
+  keep:
+  - 고치지 않고 그대로 옮긴 느낌
+  change:
+  - 대상(글, 일정, 코드, 디자인 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: Ctrl+C, Ctrl+V 키보드 자판 효과음과 함께 화면을 그대로 복제해 보여 주면 재치 있다.
+  example:
+    situation: 월요일부터 금요일까지 통학·수업·알바만 반복된 주간표를 볼 때
+    text: 이번 주도 저번 주 그대로 복붙이네
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 누구나 아는 일상 줄임말이라 표현 부담은 없지만, 남을 향한 표절 의혹 제기에는 사실 확인이 필요해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 과제
+  - 업무
+  - 반복 일상
+  - 표절 논란
+  see:
+  - 키보드 단축키
+  - 똑같은 문서
+  topic:
+  - 줄임말·신조어
+  - 컴퓨터·개발
+  - 회사
+  - 학교
+  from:
+  - 컴퓨터 단축키
+  - 우리말샘
+  find:
+  - 복사 붙여넣기 줄임말
+  - 컨트롤 씨 브이 한국어 은어
+  - 똑같이 베낀 것 부르는 두 글자
+  - 매번 같은 일상 비유하는 말
+  - 사과문이나 공지 베낀 느낌 표현
+variants:
+- text: Ctrl+C, Ctrl+V
+  note: 리브레위키 등에서 같은 뜻으로 병기하는 단축키 표현
+  src: https://librewiki.net/wiki/%EB%B3%B5%EB%B6%99
+  text_en: Ctrl+C, Ctrl+V
+  note_en: Keyboard-shortcut equivalent used for the exact same idea

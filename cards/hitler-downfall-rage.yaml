@@ -1,0 +1,156 @@
+id: hitler-downfall-rage
+name:
+  ko: 히틀러 분노 (몰락 패러디)
+  en: Hitler's Downfall Parodies
+aliases:
+- 다운폴 패러디
+- 몰락 패러디
+- 히틀러가 알게 되었다
+- Hitler Rant
+kind: scene
+origin:
+  region: global
+  source: 다운폴 / 몰락 (Der Untergang, 2004 영화)
+  year: 2004
+  who: 아돌프 히틀러 역 (배우 브루노 간츠)
+  line: (원작 독일어 대사 위에 엉뚱한 자막을 입혀 패러디)
+  look: 벙커 회의실 지도 앞에서 안경을 떨며 벗은 인물이 부하들을 삿대질하며 폭풍처럼 호통치는 영화 장면.
+  verified: checked
+  src: https://namu.wiki/w/%EB%8B%A4%EC%9A%B4%ED%8F%B4/%ED%8C%A8%EB%9F%AC%EB%94%94
+  src2: https://knowyourmeme.com/memes/hitlers-downfall-parodies
+fetch:
+  query:
+  - Downfall Hitler Steiner rant Shout Studios
+  - 다운폴 몰락 패러디 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=xBWmkwaTQ0k
+    start: '1:37.5'
+    end: '1:44.0'
+    note: Shout! Studios / 공식 / frames / high
+  local: null
+meaning: 영화 '몰락'의 격분 장면에 엉뚱한 자막을 붙이는 패러디
+explain: 2004년 독일 영화 '몰락'에서 히틀러가 작전 실패 소식에 폭발하는 장면이다. 독일어 대사는 그대로 두고 자막만 바꿔, 서버 다운이나 시험 낙방 같은 일에 화내는 것처럼 꾸민다. 별일
+  아닌 것에 과하게 분통을 터뜨릴 때 쓴다.
+meaning_en: Parodies that put new subtitles on the bunker rage scene from 'Downfall' (2004) to overreact to trivial
+  news.
+emotion:
+- 분노
+- 격분
+- 호통
+- 황당
+use_when:
+- 밤새 하던 게임이 점검에 들어가 진행이 날아갔을 때
+- 즐겨 먹던 학식 메뉴가 예고 없이 사라졌을 때
+- 구독료가 말도 없이 올랐다는 메일을 받았을 때
+- 응원하는 팀이 9회말에 역전패했을 때
+use_when_en:
+- When maintenance wipes a night of game progress
+- When your favorite cafeteria dish vanishes without notice
+- When an email says your subscription price went up
+- When your team blows the game in the ninth
+avoid:
+- 실제 나치·혐오 표현·전쟁 피해자 조롱
+- 진지한 정치 선동
+avoid_en:
+- Real Nazi content, hate speech, or mocking war victims
+- Serious political agitation
+swap:
+  keep:
+  - 독일어 원음 + 엉뚱한 창작 자막 대비
+  - 지도 앞 삿대질·부하 정적
+  change:
+  - 자막 전체를 상황에 맞게 개사
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 회의실 장면의 조용한 보고에 사소한 나쁜 소식을 자막으로 깔고, 안경 벗는 순간부터 글자를 키운다.
+  example:
+    situation: 무료 AI 도구가 갑자기 유료 전환됐다는 보고를 들었을 때
+    text: 그것만 빼고 다 나가! 무료라더니!
+    situation_en: Hearing a free AI tool suddenly went paid
+    text_en: Everyone out except that one! You said it was free!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 저작권은 Constantin Film에 있어요. 역사 인물과 얽힌 민감한 소재라 정치·혐오 맥락에는 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Bruno Ganz
+  - 브루노 간츠
+  works:
+  - 다운폴
+  - 몰락
+  - Der Untergang
+  situations:
+  - 요금인상
+  - 정책변경
+  - 보고후폭발
+  - 과장분노
+  - 회의실멘붕
+  see:
+  - 군복 입은 남자
+  - 안경
+  - 지도
+  - 회의실
+  - 부하들
+  topic:
+  - 영화
+  - 영어권 밈
+  - 코미디
+  from:
+  - 다운폴
+  - 몰락
+  find:
+  - 벙커에서 소리 지르는 남자
+  - 사소한 일에 세상 무너진 듯 분노
+  - 엉뚱한 자막 패러디
+  - 안경 벗고 호통치는
+  - 지도 앞에서 삿대질
+  - 어이없는 실패 소식에 격분
+  - 자막 입힌 영화 장면
+  - 분노 폭발 패러디
+variants:
+- text: 소니때메 히틀러 또화낫어
+  note: 루리웹 글 제목, 게임 회사 소식에 붙인 몰락 패러디
+  src: https://bbs.ruliweb.com/etcs/board/300780/read/48962218
+  best: true
+  text_en: Hitler's mad again because of Sony
+  note_en: Ruliweb post title; Downfall parody on game company news
+- text: Fuhrer Fails the Bar Exam
+  note: 유튜브 패러디 제목. 변호사 시험 결과를 기다리다 떨어진 상황 자막
+  src: https://www.youtube.com/watch?v=loKuM98Nhzs
+  note_en: 'YouTube parody title: subtitles on failing the bar exam'
+- text: Hitler Finds Out / Hitler Reacts
+  note: 해외 유튜브 자막 패러디 포맷
+  src: https://knowyourmeme.com/memes/hitlers-downfall-parodies
+  use: false
+- text: Hitler reacts to Germany being knocked out of the World Cup by Paraguay
+  note: Hitler Rants Parodies 채널 유튜브 제목. 다운폴 분노 장면에 월드컵 탈락 자막
+  src: https://www.youtube.com/watch?v=UmnXJfFZU_k
+  note_en: 'Hitler Rants Parodies title: Downfall rant, World Cup exit'
+- text: Hitler is informed he’s smiling
+  note: 유튜브 패러디 제목. 원래 장면 구도에 엉뚱한 보고를 넣음
+  src: https://www.youtube.com/watch?v=OWXwzMW33Es
+  note_en: 'YouTube parody title: absurd report in the original scene'
+- text: 슈퍼로봇대전 V 소식을 접한 히틀러 (몰락 패러디)
+  note: 루리웹 게임 게시판 글 제목
+  src: https://bbs.ruliweb.com/etcs/board/104427/read/9409714
+  text_en: Hitler hears the Super Robot Wars V news (Downfall parody)
+  note_en: Ruliweb game board post title
+- text: 몰락 패러디-지우의 우승 실패에 분노한 히틀러
+  note: 루리웹 글 제목, 포켓몬 애니 결말에 붙인 자막 패러디
+  src: https://bbs.ruliweb.com/etcs/board/300074/read/30573582
+  text_en: 'Downfall parody: Hitler furious at Ash failing to win'
+  note_en: Ruliweb title; subtitle parody on a Pokémon anime ending

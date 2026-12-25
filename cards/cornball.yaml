@@ -1,0 +1,100 @@
+id: cornball
+name:
+  ko: Cornball (콘볼)
+  en: Cornball
+aliases:
+- Cornball
+- 콘볼
+kind: line
+origin:
+  region: global
+  source: 영어권 속어 (1830~40년대부터 쓰인 단어)
+  year: null
+  who: 영어권 인터넷 이용자
+  line: cornball
+  look: (대사·글자 위주 밈)
+  verified: web
+  src: https://www.dictionary.com/browse/cornball
+  src2: https://www.urbandictionary.com/define.php?term=cornball
+fetch:
+  query:
+  - cornball meaning slang
+  - cornball 뜻
+  urls: []
+  local: null
+meaning: 뻔하고 감상적이라 오글거리는 사람이나 행동
+explain: 원래 팝콘을 뭉친 과자를 뜻하는 영어 단어로, 뻔한 말이나 감상에 빠진 사람, 촌스러운 사람을 가리키는 속어로도 쓴다. 'corny'처럼 오글거린다고 놀리는 말이다. 뻔한 허세나 손발이
+  오그라드는 장면을 짚을 때 쓴다.
+meaning_en: Someone or something cheesy, cliched and over-sentimental.
+emotion:
+- 오글
+- 놀림
+- 황당
+use_when:
+- 친구가 인스타 스토리에 뜬금없는 흑백 명언을 진지하게 올렸을 때
+- 게임 채팅창에서 혼자 만화 대사 같은 허세를 길게 칠 때
+- 과하게 감성적인 로맨스 클리셰 장면을 보며 피식할 때
+- 모임에서 쿨한 척하다가 타이밍을 완전히 놓친 상대를 놀릴 때
+use_when_en:
+- When a friend earnestly posts a moody black-and-white quote on their Instagram story
+- When someone drops overly dramatic anime-style trash talk in game chat
+- When chuckling at an overly sentimental cliché in a movie or drama
+- When teasing someone who tried too hard to act smooth in front of friends
+avoid:
+- 악의적 집단 괴롭힘이나 외모·배경 비하 댓글
+- 진지하게 사과하거나 속마음을 털어놓는 글에 조롱으로 다는 일
+avoid_en:
+- Targeted harassment or mocking someone's appearance or background
+- Dismissing a sincere apology or vulnerable message as corny
+swap:
+  keep:
+  - 짧고 무심하게 던지는 놀림 어감
+  - 진부함·오글거림을 지적하는 맥락
+  change:
+  - 지적할 오글거리는 말이나 행동
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 과장된 포즈나 오글거리는 문장이 나온 직후 짧은 자막으로 화면 구석에 띄운다.
+  example:
+    situation: 새벽에 장문의 중2병 글 올린 동기 단톡방에 반응할 때
+    text: what a cornball
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: 원래 있던 일반 영어 속어라 저작권 걱정은 없지만, 특정 개인에게 공격적으로 쓰면 시비로 번질 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 오글거림
+  - 허세
+  - 촌스러움
+  - 놀림
+  see:
+  - 영어 댓글
+  - 리액션
+  topic:
+  - 영어권 밈
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 영어 속어
+  - 틱톡
+  find:
+  - 오글거리는 사람 영어 밈
+  - cringe 대신 쓰는 영어 단어
+  - 콘볼 슬랭 뜻
+  - 유치한 허세 놀릴 때 영어

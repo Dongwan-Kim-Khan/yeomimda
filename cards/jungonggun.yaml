@@ -1,0 +1,108 @@
+id: jungonggun
+name:
+  ko: 중공군이라고? 어림도 없다, 암!
+  en: The Chinese army? No way, no way! (Age of Street Fighters)
+aliases:
+- 이승만 중공군 어림도 없다
+- 야인시대 이승만 암 암
+- 권성덕 중공군이라고
+kind: scene
+origin:
+  region: kr
+  source: 야인시대 (SBS 드라마)
+  year: 2002
+  who: 이승만(권성덕 분)
+  line: 중공군이라고? 암! 중공군이라고? 어림도 없다! 암! 아암―!!
+  look: 회색 양복의 노인이 주먹을 쥐고 흔들며 크게 외치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%9D%B4%EC%8A%B9%EB%A7%8C(%EC%95%BC%EC%9D%B8%EC%8B%9C%EB%8C%80)
+  src2: https://ko.wikipedia.org/wiki/%EA%B6%8C%EC%84%B1%EB%8D%95
+fetch:
+  query:
+  - 야인시대 이승만 중공군이라고 어림도 없다
+  urls:
+  - url: https://www.youtube.com/watch?v=jhydj0Gs9_c
+    start: '0:00.2'
+    end: '0:03.9'
+    note: 이승만이 주먹을 쥐고 '중공군이라고? 어림도 없다, 암'을 외치는 장면
+  local: null
+meaning: 말도 안 된다는 노인의 우렁찬 호언
+explain: SBS 드라마 〈야인시대〉에서 배우 권성덕이 연기한 이승만이 중공군 참전 소식을 듣고 주먹을 쥐며 외친 대사. 억양과 '암!'이 중독적이라 널리 퍼졌다. 말도 안 된다며 호기롭게 부정할
+  때 쓴다.
+meaning_en: An old statesman shaking his fist and refusing to believe the news; used for a booming 'no way!'.
+emotion:
+- 호언
+- 부정
+- 웃김
+use_when:
+- '''너 이번 학기는 학점 포기했지?''라는 말에 호기롭게 부정할 때'
+- '''너 이번에도 지각이지?''라는 말에 당당히 부인할 때'
+- 동기가 '이번엔 우리 과가 진다'고 말했을 때
+- '''이번 학기 과 대표는 아무도 안 할걸''이라는 말에 받아칠 때'
+use_when_en:
+- When someone says you've given up on your GPA and you boldly deny it
+- When you proudly deny being late again
+- When a classmate says your department will lose this time
+- When someone says nobody will run for class rep and you fire back
+avoid:
+- 정치적 의견을 가볍게 조롱하려는 용도
+- 실제 전쟁이나 역사적 피해를 다루는 진지한 자리
+avoid_en:
+- Using it to mock political opinions
+- Serious settings about real wars or historical suffering
+swap:
+  keep:
+  - '''암! 아암―'' 하는 억양'
+  change:
+  - 부정하는 대상
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 4초 안팎, 원래 소리 그대로. '암, 암'이 끝나는 곳까지 끊지 않고 쓴다.
+  example:
+    situation: 친구가 '너 오늘도 지각이지?'라고 놀릴 때
+    text: 중공군이라고? 어림도 없다, 암!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요. 실제 역사 인물이 나와요.
+  tags:
+  - politics
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 권성덕
+  works:
+  - 야인시대
+  situations:
+  - 부정
+  - 호언
+  - 큰소리
+  - 황당
+  see:
+  - 회색 양복
+  - 노인
+  - 주먹
+  - 남자
+  topic:
+  - 드라마
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 야인시대
+  find:
+  - 노인이 주먹 쥐고 소리침
+  - 어림도 없다 암 짤
+  - 권성덕 대사
+  - 야인시대 이승만
+  - 회색 양복 노인 호통

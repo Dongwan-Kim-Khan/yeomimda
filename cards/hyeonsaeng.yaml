@@ -1,0 +1,116 @@
+id: hyeonsaeng
+name:
+  ko: 현생·혐생
+  en: Hyeonsaeng / Hyeomsaeng (real life vs. grinding reality)
+aliases:
+- 현생
+- 혐생
+- 현생 살기
+kind: line
+origin:
+  region: kr
+  source: 불교 용어 현생(現生)에서 뜻이 넓어진 온라인 신조어
+  year: null
+  who: null
+  line: 현생
+  look: 게임·덕질·SNS 밖의 공부나 일로 바쁜 일상을 가리키는 글귀
+  verified: web
+  src: https://namu.wiki/w/%ED%98%84%EC%83%9D
+  src2: https://www.hani.co.kr/arti/society/society_general/837002.html
+fetch:
+  query:
+  - 현생 뜻
+  - 혐생 뜻
+  urls: []
+  local: null
+meaning: 온라인·취미 바깥의 현실 생활, 고달플 땐 혐생
+explain: 원래 불교에서 지금의 삶을 뜻하던 '현생'이 온라인에서는 게임·커뮤니티·덕질과 반대되는 오프라인 본업(공부·직장·집안일)을 가리키게 됐다. 일상이 너무 고단하고 치여 버거울 때는 싫어할
+  혐(嫌) 자를 붙여 '혐생'이라고 자조 섞어 부른다. 바빠서 취미를 잠시 미룰 때 쓴다.
+meaning_en: Originally a Buddhist term for one's current life, now used online for offline duties like school or
+  work—and twisted into 'hyeomsaeng' when reality feels exhausting.
+emotion:
+- 피곤함
+- 자조
+- 바쁨
+- 체념
+use_when:
+- 중간고사 기간이라 좋아하는 그룹 컴백 무대를 늦게 챙겨 봤을 때
+- 야근이 이어져 길드 레이드 약속에 빠지게 됐을 때
+- 커뮤니티에 온종일 싸움 글을 쓰는 사람에게 나가서 일상을 살라고 할 때
+- 월요일 아침 만원 지하철에 끼어 출근하며 한숨이 나올 때
+use_when_en:
+- When midterms make you miss your favorite group's comeback live
+- When overtime forces you to skip a guild raid with friends
+- When telling someone arguing online all day to step away into real life
+- When sighing on a packed Monday morning commute
+avoid:
+- 심각한 우울감이나 삶 자체에 대한 절망을 농담처럼 넘기는 글
+- 공식 학사·인사 문서의 근무·학업 안내
+avoid_en:
+- Brushing off serious depression or distress as a joke
+- Formal academic or HR notices
+swap:
+  keep:
+  - 온라인 취미와 대비되는 오프라인 본업의 무게감
+  change:
+  - 현생 때문에 미룬 취미·덕질·약속
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 쌓인 과제나 야근 화면을 흑백으로 짧게 넘긴 뒤 취미 화면으로 컬러 전환하며 대비를 준다.
+  example:
+    situation: 기말고사 끝나고 오랜만에 팬카페에 들어왔을 때
+    text: 혐생에 치이다 이제야 왔습니다
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 가볍게 바쁜 일상을 털어놓을 때 쓰는 말이지만, '혐생'은 부정적인 어감이 강해 공식 문서엔 안 맞아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 바쁜 일상
+  - 덕질 휴식
+  - 야근
+  - 시험기간
+  see:
+  - 책상
+  - 노트북
+  - 과제
+  - 퇴근길
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 덕질
+  - 회사
+  from:
+  - 덕질·인터넷 커뮤니티
+  find:
+  - 덕질 말고 현실 생활 말
+  - 현실이 고달플 때 신조어
+  - 갓생 반대말
+  - 현생 살다 옴 뜻
+  - 혐생 뜻
+variants:
+- text: 혐생
+  note: 취업난·생활고 등으로 혐오스러울 만큼 버거운 현실을 가리키는 말(한겨레 기사)
+  src: https://www.hani.co.kr/arti/society/society_general/837002.html
+  text_en: Hyeomsaeng (hateful real life)
+  note_en: Darker variant for an exhausting reality (Hankyoreh)
+- text: 갓생
+  note: 반대로 계획적이고 부지런하게 살아가는 일상을 뜻하는 말(충청타임즈 칼럼)
+  src: https://www.cctimes.kr/news/articleView.html?idxno=831848
+  text_en: Gatsaeng (god-tier productive life)
+  note_en: Positive counterpart for living diligently (Chungcheong Times)

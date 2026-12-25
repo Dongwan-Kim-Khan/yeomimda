@@ -1,0 +1,105 @@
+id: jinungi-om
+name:
+  ko: 진웅이 옴
+  en: Jin-woong is here (bar staff meme)
+aliases:
+- 진웅이 또 옴
+- 조진웅 알바생 썰
+kind: line
+origin:
+  region: kr
+  source: 온라인 커뮤니티 술집 알바 목격담 · 유튜브 〈살롱드립2〉 EP.26
+  year: null
+  who: 조진웅 · 술집 아르바이트생
+  line: 진웅이 옴
+  look: (글로 퍼진 목격담, 고정 장면 없음)
+  verified: web
+  src: https://www.starnewskorea.com/stview.php?no=2024013108584372515
+  src2: https://biz.chosun.com/entertainment/enter_general/2024/01/31/5RL5P5DFHHJ75JG6ZQMY3PM3O4/
+fetch:
+  query:
+  - 진웅이 옴 살롱드립
+  - 조진웅 알바생 목격담
+  urls: []
+  local: null
+meaning: 오래 앉아 있을 손님이 와서 퇴근이 멀어진 상황
+explain: 한 술집 아르바이트생이 단골이 된 배우 조진웅이 늦게까지 자리를 지키자 '진웅이 옴'이라고 반응했다는 일화에서 퍼진 밈이다. 2024년 1월 〈살롱드립2〉에서 조진웅이 직접 해명해 다시
+  화제가 됐다. 오래 머물 손님이 와서 퇴근이 멀어질 때 쓴다.
+meaning_en: A meme from a bar worker's reaction ('Jin-woong is here') to actor Cho Jin-woong staying late as a regular;
+  he addressed it on Salon Drip 2 in 2024.
+emotion:
+- 절망
+- 현타
+- 웃김
+- 공감
+use_when:
+- 알바 마감 10분 전에 단체 손님이 들어왔을 때
+- 칼퇴하려는데 팀장이 '잠깐 얘기 좀' 하고 부를 때
+- 집에 가려는 친구가 편의점 앞에서 맥주 한 캔 더 사자고 할 때
+- 과제 끝낸 줄 알았는데 교수가 추가 공지를 올렸을 때
+- 식당에서 설거지를 끝내자마자 배달 주문이 울릴 때
+use_when_en:
+- When a huge group walks in ten minutes before closing time
+- When your boss says 'got a quick minute?' right as you pack up
+- When a friend heading home suggests just one more convenience-store beer
+- When your professor posts an extra assignment after you finished
+- When a delivery order chimes right after you finish the dishes
+avoid:
+- 특정 손님이나 일반인을 실제로 저격·조롱하는 영상
+- 가게 이름이나 일반인 직원의 신상을 드러내는 콘텐츠
+avoid_en:
+- Targeting or mocking real customers or ordinary workers
+- Exposing real store names or ordinary employees' identities
+swap:
+  keep:
+  - '''○○이 옴'' 하고 짧게 알리는 경보 말투'
+  change:
+  - 마감을 미루는 대상이나 손님
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 가게 문이 열리거나 알림이 울리는 컷 위에 문자 창처럼 띄워 1.5~2초 보여 준다.
+  example:
+    situation: 카페 마감 청소를 끝낸 순간 오래 앉는 단골 무리가 들어올 때
+    text: 비상, 진웅이 옴
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 실제 배우의 일화에서 나온 말이라 배우 얼굴 대신 말투만 빌려 쓰는 편이 좋아요.
+  person_issue: true
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 조진웅
+  works:
+  - 살롱드립2
+  situations:
+  - 알바
+  - 마감
+  - 퇴근
+  - 야근
+  see:
+  - 문자 캡처
+  - 술집
+  - 예능 화면
+  topic:
+  - 예능
+  - 말투·대사
+  - 회사
+  from:
+  - 살롱드립2
+  find:
+  - 조진웅 술집 알바 목격담
+  - 퇴근 못 하게 하는 손님 밈
+  - 마감 직전 단골 등장 짤
+  - 언젠가 너 찾는다 살롱드립

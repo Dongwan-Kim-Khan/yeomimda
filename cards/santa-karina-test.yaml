@@ -1,0 +1,138 @@
+id: santa-karina-test
+name:
+  ko: 산타 카리나 테스트
+  en: null
+aliases:
+- 산타 카리나
+- 산타 카리나 봤어?
+- 카리나 테스트
+- 연인 눈치 테스트
+kind: line
+origin:
+  region: kr
+  source: 에스파 데뷔 6주년 팬미팅(2026-11-28~29, 고려대 화정체육관) 카리나 산타 직캠에서 번진 '산타 카리나 테스트'
+  note: '''징글벨 록''·''산타 베이비'' 무대 직캠이 조회수 950만을 넘기자, 연인에게 영상을 봤는지 슬쩍 묻고 반응을 공유하는 놀이가 유행(서울신문 12/8 보도).'
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/314
+  src2: http://seoul.co.kr/news/entertainments/celebrity/2026/12/08/20261208500103
+fetch:
+  query:
+  - 산타 카리나 테스트
+  urls:
+  - url: https://www.youtube.com/watch?v=oNVrSgW_r5E
+    start: '0:19.5'
+    end: '0:27.0'
+    note: 대안뉴스 753초(2026-12-09) '카리나 산타 봤어?' 질문에 답한 사람들을 해설한 영상.
+  - url: https://www.youtube.com/watch?v=2mE6oW23Xj8
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: '''산타 카리나 봤어?'' 물어 연인 반응 보는 놀이'
+explain: 2026년 11월 에스파 팬미팅에서 산타 옷을 입은 카리나의 직캠이 크게 퍼진 뒤 생겼다. 연인이 모르는 척하는지 순순히 인정하는지 지켜보는 것이 재미다. 상대를 가볍게 떠보며 눈치 게임을
+  하고 싶을 때 쓴다.
+meaning_en: Testing a partner's reaction by asking 'Did you see Santa Karina?'
+emotion:
+- 눈치
+- 능청
+use_when:
+- 남자친구에게 그 영상을 봤는지 슬쩍 물어볼 때
+- 무대를 같이 보며 연인의 표정을 살필 때
+- 남편이 '카리나가 누구야?'라며 시치미를 뗄 때
+- 친구 커플에게 같은 질문을 던져 분위기를 볼 때
+use_when_en:
+- Casually asking your boyfriend if he saw the clip
+- Watching your partner's face while the stage plays
+- When your husband pretends he's never heard of her
+- Asking a couple you know and watching the mood
+avoid:
+- 실존 연예인을 놀리는 쪽으로 쓰기
+- 실제 연인의 반응을 허락 없이 올리기
+- 질투를 부추기는 쪽으로 쓰기
+avoid_en:
+- Using it to make fun of the real celebrity
+- Posting your real partner's reaction without permission
+- Using it to stir up jealousy
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 상대 얼굴을 고정해 찍고 질문을 태연하게 던진 뒤, 대답 직전의 눈동자를 확대하고 결과를 '실패' 도장처럼 찍는다.
+  example:
+    situation: 연인에게 테스트
+    text: 산타 카리나 봤어?
+    situation_en: Testing my partner
+    text_en: Did you see Santa Karina?
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 카리나
+  - 에스파
+  - 러블리즈 진
+  works:
+  - 에스파 데뷔 6주년 팬미팅(2026-11-28~29)
+  - 징글벨 록
+  - 산타 베이비
+  situations:
+  - 연인
+  - 부부
+  - 눈치 게임
+  - 남친
+  - 여친
+  - 크리스마스
+  - 직캠
+  - 시치미
+  see:
+  - 산타
+  - 아이돌
+  topic:
+  - 아이돌
+  - 연애
+  - 명절·기념일
+  from:
+  - 에스파
+  find:
+  - 산타 복장 아이돌
+  - 여자친구 떠보는 말
+  - 애인 시험하는 질문
+  - 팬미팅 무대 영상
+  - 크리스마스 무대
+  - 남자친구 테스트
+  - 산타 의상
+variants:
+- text: 여친이 오빠도 산타카리나 봤어? 라고 하길래 내가
+  note: 디시 야구 갤러리 글 제목, 시험당한 썰
+  text_en: My girlfriend asked 'did you see Santa Karina too?' so I
+  note_en: DC baseball gallery title, a story about being tested
+  src: https://gall.dcinside.com/board/view/?id=baseball_new13&no=2935103
+  best: true
+- text: “산타 카리나? 그럼 넌 리본 최산·연하 투어스 봤어?”‥커플 전쟁 유발 K팝 3대장
+  note: 기사 제목, 반대로 되묻는 커플 싸움
+  text_en: “Santa Karina? Then did you see Ribbon Choi San or TWS?” The K-pop trio starting couple wars
+  note_en: News headline about partners firing the question back
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kpopgirlgroup&no=2379564
+- text: 나 산타 카리나 안 봤어 아직
+  note: 디시 MBTI 갤러리 글 제목, 결백 선언
+  text_en: I haven't watched Santa Karina yet
+  note_en: DC MBTI gallery title, declaring innocence
+  src: https://gall.dcinside.com/mgallery/board/view/?id=mbti&no=508942

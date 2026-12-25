@@ -1,0 +1,136 @@
+id: sohwakhaeng
+name:
+  ko: 소확행
+  en: Sohwakhaeng
+aliases:
+- 小確幸
+- 소소하지만 확실한 행복
+- 소확행 트렌드
+kind: line
+origin:
+  region: kr
+  source: 하루키 에세이(1986) 용어, 2018 올해의 유행어 1위(인크루트 설문 28.8%)
+  year: 2018
+  who: 무라카미 하루키
+  line: 소소하지만 확실한 행복
+  look: ''
+  verified: web
+  src: https://namu.wiki/w/%EC%86%8C%ED%99%95%ED%96%89
+fetch:
+  query:
+  - 소확행 유래
+  urls: []
+  local: null
+meaning: 작지만 확실한 일상 행복
+explain: '''소소하지만 확실한 행복''을 줄인 말로, 하루키 에세이의 용어. 2018년 올해의 유행어 1위였고, 갓 구운 빵이나 따뜻한 국물 같은 작은 일상의 행복에 쓴다.'
+meaning_en: '''Small but certain happiness'' — little everyday joys.'
+emotion:
+- 행복
+- 소소
+use_when:
+- 갓 구운 빵·커피 같은 작은 행복 컷
+- 비 오는 날 따뜻한 국물을 먹을 때
+- 퇴근길 신호등이 연달아 초록불일 때
+- 새 이불을 덮고 일요일에 늦잠 잘 때
+use_when_en:
+- Small happy moments like fresh bread or coffee
+- When you eat hot soup on a rainy day
+- When every light on the way home is green
+- When you sleep in under fresh bedding on a Sunday
+avoid:
+- 큰 불행 앞에서 억지 긍정으로 쓰기
+- 낱말 설명 없이 낱말만 쓰기
+- 작은 행복 컷 없이 자막만 쓰기
+avoid_en:
+- Using it as forced positivity in the face of a big misfortune
+- Using only the word with no explanation
+- Using only the caption with no shot of a small joy
+swap:
+  keep:
+  - 단어
+  change:
+  - 행복 소재
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 갓 구운 빵·커피 같은 작은 행복 컷 직후 박에 얹는다. 무음.
+  example:
+    situation: 수업 끝나고 붕어빵
+    text: 소확행
+    situation_en: Bungeoppang after class
+    text_en: 소확행 (small but certain happiness)
+tts:
+  ok: true
+  read: '**소확행**~ / 소소하지만 / 확실한 행복'
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 무라카미 하루키
+  - 임창정(동명 곡)
+  - 수호(EXO, 수확행 소재)
+  works:
+  - 랑게르한스섬의 오후(1986)
+  - 임창정 16집 '소확행'
+  - 블루 아카이브(패러디)
+  - 하츠 오브 아이언(드립)
+  situations:
+  - 작은 행복
+  - 일상
+  - 월급 없이도
+  - 소비 트렌드
+  - 휘게
+  - 힐링
+  - 빵·속옷 정리 같은 소소한 즐거움
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  from:
+  - 하루키
+  find:
+  - 작은 행복
+  - 일상의 즐거움
+  - 소소한 기쁨
+  - 작지만 확실한 기쁨
+  - 힐링 일상
+  - 올해의 유행어
+  - 별것 아닌 행복
+variants:
+- text: 소확행 저렴한 코디 하는중
+  note: 디시 메이플 갤러리 글 제목, 게임 속 싼 코디를 소확행이라 함
+  src: https://gall.dcinside.com/mgallery/board/view/?id=mapleclassic&no=137301
+  best: true
+  text_en: '소확행 (small but certain happiness): putting together a cheap outfit'
+  note_en: DC MapleStory title; a cheap in-game outfit as small joy
+- text: 소확횡 (소소하지만 확실한 횡령)
+  note: 회사 프린터·탕비실 이용처럼 회사와 무관한 일을 회사에서 해결
+  src: https://namu.wiki/w/%EC%86%8C%ED%99%95%ED%96%89
+  use: false
+- text: 수확행
+  note: EXO 팬들이 수호가 주는 확실한 행복이라며 사용
+  src: https://namu.wiki/w/%EC%86%8C%ED%99%95%ED%96%89
+  use: false
+- text: 소비에트 연방의 확장주의적 행보
+  note: 하츠 오브 아이언 시리즈 갤러리의 역두문자어 드립
+  src: https://namu.wiki/w/%EC%86%8C%ED%99%95%ED%96%89
+  use: false
+- text: 요즘내 소확행
+  note: 디시 갤러리 글 제목
+  src: https://gall.dcinside.com/mgallery/board/view/?id=curiosus&no=30324
+  text_en: My 소확행 (small but certain happiness) these days
+  note_en: DC gallery post title
+- text: 나만의 소확행이 있다
+  note: 디시 갤러리 글 제목
+  src: https://gall.dcinside.com/mgallery/board/view/?id=idolsy&no=523777
+  text_en: I have my own 소확행 (small but certain happiness)
+  note_en: DC gallery post title

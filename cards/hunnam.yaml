@@ -1,0 +1,107 @@
+id: hunnam
+name:
+  ko: 훈남·훈녀
+  en: Hunnam / Hunnyeo (warmly attractive)
+aliases:
+- 훈남
+- 훈녀
+- 훈훈한 남자
+- 훈훈한 여자
+kind: line
+origin:
+  region: kr
+  source: 2006년 온라인 커뮤니티·언론 보도
+  year: 2006
+  who: 박지성 (초기 대표 사례)
+  line: 훈남·훈녀
+  look: (말뿐인 신조어)
+  verified: web
+  src: https://namu.wiki/w/%ED%9B%88%EB%82%A8
+  src2: https://www.ajunews.com/view/20140326105643170
+fetch:
+  query:
+  - 훈남 뜻
+  - 훈녀 유래
+  urls: []
+  local: null
+meaning: 마음을 따뜻하게 만드는 호감형 남녀를 부르는 말
+explain: '''훈훈한 남자·여자''를 줄인 말로 2006년 무렵 퍼졌다. 처음엔 외모만 따지는 ''얼짱'' 분위기에 맞서, 축구선수 박지성처럼 주변을 따뜻하게 하는 사람을 가리켰다. 지금은 주로
+  호감 가게 생긴 사람을 칭찬할 때 쓴다.'
+meaning_en: Short for 'warm-feeling man/woman,' originally praising inner warmth over looks before broadening to
+  pleasant charm.
+emotion:
+- 호감
+- 칭찬
+- 훈훈
+use_when:
+- 동아리 신입이 첫날부터 먼저 의자를 나르고 모두에게 웃어 줄 때
+- 알바 동료가 단골 취향을 기억해 뒀다가 센스 있게 챙길 때
+- 소개팅 사진보다 실물 미소가 훨씬 편하고 호감일 때
+- 오랜만에 본 친구가 머리 스타일을 바꿔 인상이 확 살아났을 때
+- 버스에서 어르신에게 자연스럽게 자리를 양보하는 모습을 목격했을 때
+use_when_en:
+- When a new club member jumps in to stack chairs with an easy smile
+- When a coworker remembers a regular customer's order with warmth
+- When a blind date looks far friendlier and warmer in person than in photos
+- When a friend changes hairstyle and looks noticeably more put-together
+- When you see someone quietly give up their bus seat to an older rider
+avoid:
+- 남의 외모 점수를 매기며 서열을 가르는 편집
+- 동의 없이 찍은 일반인 행인 사진에 붙이는 자막
+avoid_en:
+- Ranking strangers' appearances on a numerical scale
+- Labeling candid photos of unconsenting passersby
+swap:
+  keep:
+  - '''훈남''·''훈녀'' 호칭'
+  change:
+  - 앞에 붙는 직업·학교·분위기 수식어
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 칭찬하고 싶은 행동 장면에서 밝은 색 작은 배지 자막으로 잠깐 붙인다.
+  example:
+    situation: 과대표가 비 오는 날 후배에게 우산을 씌워 줄 때
+    text: 역시 우리 과대표 훈남
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2006'
+risk:
+  level: low
+  note: 일상 칭찬 표현이라 저작권 걱정 없이 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박지성
+  works: []
+  situations:
+  - 칭찬
+  - 호감
+  - 소개팅
+  - 분위기
+  see:
+  - 자막
+  - 텍스트
+  topic:
+  - 줄임말·신조어
+  - 패션·외모
+  - 연애
+  - 스포츠
+  from:
+  - 인터넷 커뮤니티
+  - 뉴스
+  find:
+  - 훈훈한 남자 줄임말
+  - 박지성이 원조라는 신조어
+  - 얼짱 다음에 유행한 말
+  - 호감형 외모 칭찬

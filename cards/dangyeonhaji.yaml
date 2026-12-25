@@ -1,0 +1,111 @@
+id: dangyeonhaji
+name:
+  ko: 당연하지!
+  en: Of Course! (X-Man)
+aliases:
+- X맨 당연하지
+- 당연하지 게임
+kind: scene
+origin:
+  region: kr
+  source: SBS 〈일요일이 좋다 - X맨을 찾아라〉 코너
+  year: 2004
+  who: 이수영 등 X맨 출연자
+  line: 당연하지!
+  look: 마주 선 두 출연자가 뼈 아픈 질문을 던지면 상대가 웃으며 무조건 '당연하지!'로 받아치는 예능 게임 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%8B%B9%EC%97%B0%ED%95%98%EC%A7%80
+  src2: https://www.youtube.com/watch?v=H5Syqh4Jbfs
+fetch:
+  query:
+  - X맨 당연하지
+  - SBS 빽능 X맨 당연하지
+  urls:
+  - url: https://www.youtube.com/watch?v=H5Syqh4Jbfs
+    start: '1:20.2'
+    end: '1:28.2'
+    note: SBS 옛날 예능 - 빽능 — '그렇게 계속 잘될 것 같지?'라는 질문에 상대가 당황하다 '당연하지!'라고 받아치는 장면
+  local: null
+meaning: 곤란하거나 뼈 때리는 질문도 일단 맞다고 쿨하게 받아넘겨야 하는 상황
+explain: 2004년 SBS 예능 〈X맨을 찾아라〉의 인기 코너로, 마주 보고 반말로 번갈아 공격 질문을 던지는 게임이다. 어떤 말을 들어도 '당연하지'라고 받아야 하고 못 버티면 진다. 친구끼리
+  아픈 데를 찌르며 장난치거나 뼈아픈 말을 태연한 척 넘길 때 쓴다.
+meaning_en: From the hit 2004 SBS variety show X-Man segment where players must answer 'Of course!' to any teasing
+  question, used when playfully roasting someone or owning an awkward truth.
+emotion:
+- 도발
+- 당황
+- 티격태격
+- 웃김
+use_when:
+- 친구끼리 치부를 찌르는 질문을 던지고 버티기 게임을 할 때
+- 지인이 '너 요즘 살쪘지?'처럼 아픈 말을 할 때 쿨하게 넘길 때
+- 회사 동기랑 농담으로 서로의 약점을 하나씩 꺼낼 때
+- 연인이 짓궂게 장난을 걸어올 때 억지로 맞장구쳐 줄 때
+use_when_en:
+- Playing a teasing back-and-forth game with friends
+- Shrugging off a blunt remark like 'Did you gain weight?' with mock confidence
+- Jokingly trading petty jabs with a coworker
+- Going along with a partner's cheeky trap question
+avoid:
+- 외모·성별·배경으로 상대를 진짜 상처 주는 인신공격
+- 서로 친하지 않은 직장 상사나 공식 면접 자리
+avoid_en:
+- Mean-spirited personal attacks targeting appearance or background
+- Formal interviews or unfamiliar workplace superiors
+swap:
+  keep:
+  - 질문 직후 잠깐 당황하다 힘줘 외치는 '당연하지!' 리듬
+  change:
+  - 상대에게 던지는 짓궂은 질문 내용
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 질문 컷 뒤에 0.5초 정적을 넣고 '당연하지!' 외침을 터뜨리면 원본 게임 리듬이 살아난다.
+  example:
+    situation: 친구가 '너 이번 시험도 벼락치기지?'라고 물을 때
+    text: 당연하지!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 방송사 예능 장면이라 원본 영상과 자막의 저작권은 SBS에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이수영
+  - 유재석
+  - 강호동
+  works:
+  - X맨을 찾아라
+  situations:
+  - 도발
+  - 당황
+  - 팩폭
+  - 티격태격
+  see:
+  - 예능 스튜디오
+  - 마주 선 두 사람
+  - 당황 자막
+  - 분홍색 당연하지 자막
+  topic:
+  - 예능
+  - 말투·대사
+  - 친구
+  - 비교·대결
+  from:
+  - X맨을 찾아라
+  find:
+  - 옛날 예능 반말 공격 게임
+  - 질문 받고 무조건 맞다고 하는 예능
+  - 이수영 당연하지
+  - X맨 당연하지 게임

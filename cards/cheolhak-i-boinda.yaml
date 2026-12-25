@@ -1,0 +1,135 @@
+id: cheolhak-i-boinda
+name:
+  ko: 철학이 보인다
+  en: null
+aliases:
+- 철학이 느껴진다
+- 철학이 보이기 시작한다
+- 감독의 철학이 보인다
+- 그래도 철학이 안 보인다
+kind: line
+origin:
+  region: kr
+  source: 오징어 게임 해외 흥행 후 재평가 → 국내 자조 인터넷 밈 (나무위키 '인터넷 밈' 분류)
+  year: 2021
+  who: null
+  line: 철학이 보인다
+  look: '글자 위주(예: ''감독의 철학까지 느껴진다고'')'
+  verified: web
+  src: https://namu.wiki/w/%EC%B2%A0%ED%95%99%EC%9D%B4%20%EB%B3%B4%EC%9D%B8%EB%8B%A4
+  src2: null
+fetch:
+  query:
+  - 철학이 보인다 오징어게임 밈
+  urls: []
+  local: null
+meaning: 흥행하자 뒤늦게 깊은 뜻이 보인다고 비꼬는 말
+explain: 〈오징어 게임〉이 국내에선 평이 박하다가 해외에서 크게 흥하자 평가가 달라진 것을 자조하며 나왔다. '감독의 철학이 보인다'처럼 말하고 여러 분야로 번졌다. 시큰둥하던 것이 잘 팔리자
+  다들 말을 바꿀 때 쓴다.
+meaning_en: '''Now I see the philosophy'' - mocking how opinions flip once something becomes a hit.'
+emotion:
+- 비꼼
+- 자조
+use_when:
+- 별로라던 게임이 대박 나자 친구가 갓겜이라고 할 때
+- 내가 대충 고른 발표 색 배합을 교수님이 칭찬했을 때
+- 한산하던 단골 분식집이 방송을 타고 줄이 생겼을 때
+- 이상하다던 내 옷차림을 연예인이 입고 나왔을 때
+use_when_en:
+- When a friend who trashed a game calls it a masterpiece once it sells
+- When the professor praises colours you picked at random
+- When your quiet snack shop gets lines after a TV feature
+- When a celebrity wears the outfit your friends mocked
+avoid:
+- 작품을 진지하게 평론하는 장면에 쓰기(자조·비꼼 톤이어야 함)
+- 특정 작품·창작자를 직접 깎아내리는 용도
+- '''철학'' 자리에 앞말 없이 단독으로 쓰기(○○에 철학이 보인다 틀이 필요)'
+avoid_en:
+- A serious review of a work (the tone must be self-mocking, sarcastic)
+- Directly putting down a specific work or creator
+- Using '철학' alone (it needs the frame 'I see the philosophy in ○○')
+swap:
+  keep:
+  - '''○○에 철학이 느껴진다/보인다'' 틀'
+  change:
+  - ○○ 자리
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 평이 갑자기 달라진 컷에 '○○에 철학이 보인다' 한 줄로 올린다.
+  example:
+    situation: 해외에서 먼저 터진 내 릴스
+    text: 갑자기 철학이 보인다
+    situation_en: My reel that blew up abroad first
+    text_en: Suddenly I see the philosophy
+tts:
+  ok: true
+  read: ○○에 / **철학이** / 보인다~
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: ''
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 오징어 게임
+  situations:
+  - 재평가
+  - 역주행
+  - 흥행 뒤 말 바뀜
+  - 자조
+  - 넷플릭스 1위
+  - 혹평 뒤 흥행
+  - 해외 흥행
+  - 손바닥 뒤집기
+  see:
+  - 자막
+  topic:
+  - 드라마
+  - 영화
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 오징어게임
+  find:
+  - 해외에서 뜨니까 철학 보임
+  - 평 안 좋다가 반전
+  - 감독의 철학
+  - 갑자기 의미 부여
+  - 해외 반응 보고 달라짐
+  - 뒤늦은 재평가
+variants:
+- text: 감독의 철학까지 느껴진다고
+  note: 나무위키에 실린 예
+  src: https://namu.wiki/w/%EC%B2%A0%ED%95%99%EC%9D%B4%20%EB%B3%B4%EC%9D%B8%EB%8B%A4
+  text_en: They say you can even feel the director's philosophy
+  note_en: Usage
+- text: 요즘따라 게임에 철학이 느껴진다
+  note: 나무위키에 실린 예
+  src: https://namu.wiki/w/%EC%B2%A0%ED%95%99%EC%9D%B4%20%EB%B3%B4%EC%9D%B8%EB%8B%A4
+  best: true
+  text_en: Lately I feel a philosophy in this game
+  note_en: Example sentence
+- text: 갑자기 번역에 철학이 느껴진다
+  note: 나무위키에 실린 예
+  src: https://namu.wiki/w/%EC%B2%A0%ED%95%99%EC%9D%B4%20%EB%B3%B4%EC%9D%B8%EB%8B%A4
+  text_en: Suddenly I feel a philosophy in the translation
+  note_en: Example sentence
+- text: 철학이 보이기 시작한 주갤러
+  note: 나무위키에 실린 예
+  src: https://namu.wiki/w/%EC%B2%A0%ED%95%99%EC%9D%B4%20%EB%B3%B4%EC%9D%B8%EB%8B%A4
+  text_en: The stock-board user who's starting to see the philosophy
+  note_en: Usage example in source 2
+- text: 이 작품에 담긴 철학을 알겠어요?
+  note: 기타 응용
+  src: https://namu.wiki/w/%EC%B2%A0%ED%95%99%EC%9D%B4%20%EB%B3%B4%EC%9D%B8%EB%8B%A4
+  text_en: Do you get the philosophy in this work?
+  note_en: Another variation

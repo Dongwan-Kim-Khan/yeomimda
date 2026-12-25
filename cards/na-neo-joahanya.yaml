@@ -1,0 +1,115 @@
+id: na-neo-joahanya
+name:
+  ko: 나 너 좋아하냐
+  en: Do I like you? (The Heirs)
+aliases:
+- 혹시 나 너 좋아하냐
+- 김탄 나 너 좋아하냐
+- 상속자들 고백
+kind: scene
+origin:
+  region: kr
+  source: 상속자들 (SBS 드라마) 2회
+  year: 2013
+  who: 김탄(이민호 분)
+  line: 나 너 좋아하냐?
+  look: 어두운 영화관 좌석에서 남자가 옆에 앉은 여자를 빤히 바라보며 묻는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%83%81%EC%86%8D%EC%9E%90%EB%93%A4(%EB%93%9C%EB%9D%BC%EB%A7%88)
+  src2: https://www.etoday.co.kr/news/view/836256
+fetch:
+  query:
+  - 상속자들 2회 김탄 나 너 좋아하냐 SBS
+  urls:
+  - url: https://www.youtube.com/watch?v=RXV3NXC-nsA
+    start: '2:45.8'
+    end: '2:48.0'
+    note: SBS 스브스 Drama — 어두운 영화관에서 김탄이 차은상에게 '나 너 좋아하냐?'라고 말하는 장면
+  local: null
+meaning: 상대에게 갑자기 빠진 듯한 오글거리는 고백
+explain: SBS 드라마 〈상속자들〉 2회에서 김탄(이민호)이 영화관에서 차은상(박신혜)에게 '혹시 나 너 좋아하냐?'라고 물은 장면이다. 방영 직후 오글거리면서도 설레는 대사로 수많은 패러디를
+  낳았다. 어떤 사람이나 물건에 생각보다 푹 빠졌을 때 장난스럽게 쓴다.
+meaning_en: A famously cheesy question-form confession from The Heirs, used playfully when you unexpectedly realize
+  you are hooked on someone or something.
+emotion:
+- 설렘
+- 오글거림
+- 당황
+- 웃김
+use_when:
+- 처음엔 싫다던 음식이나 메뉴를 계속 주문하고 있을 때
+- 안 보려던 드라마를 밤새 정주행하고 있는 자신을 발견했을 때
+- 친구와 티격태격하다가 자꾸 챙겨 주는 스스로가 웃길 때
+- 사기 아깝다던 게임 스킨이나 굿즈를 또 결제했을 때
+use_when_en:
+- When you keep ordering a food you swore you disliked
+- When you catch yourself binge-watching a show you said you'd skip
+- When you laugh at how much you look out for a friend you bicker with
+- When you buy another game skin or merch item you called a waste
+avoid:
+- 상대가 거절했는데도 계속 밀어붙이는 상황
+- 진지한 고백이나 공식 행사에서 가볍게 패러디하기
+avoid_en:
+- Pushing someone who already said no
+- Turning a genuinely serious confession or formal event into a joke
+swap:
+  keep:
+  - 어이없다는 듯 되묻는 '나 ○○ 좋아하냐?' 어투
+  change:
+  - '''너'' 자리를 좋아하는 대상·행동으로 교체'
+edit:
+  layout: hero
+  sec: 2.0
+  audio: original
+  note: 2초 남짓, 원음 그대로. 직전에 '별로 안 좋아해' 같은 부정 장면을 붙이면 웃음 포인트가 커진다.
+  example:
+    situation: 야식으로 떡볶이를 일주일에 세 번째 시킬 때
+    text: 나 떡볶이 좋아하냐?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2013
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있고 배우 초상권도 주의해야 해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 이민호
+  - 박신혜
+  - 김은숙
+  works:
+  - 상속자들
+  situations:
+  - 고백
+  - 입덕
+  - 자각
+  - 오글거림
+  see:
+  - 영화관
+  - 어두운 실내
+  - 남자
+  - 여자
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 상속자들
+  find:
+  - 영화관에서 고백하는 드라마
+  - 이민호 오글거리는 대사
+  - 김은숙 물음표 고백
+  - 박신혜 이민호 영화관
+  - 혹시 나 너 좋아하냐
+variants:
+- text: 나 너 축하하냐
+  note: 이민호가 박신혜 결혼식 초대장을 받고 인스타그램에 올린 셀프 패러디
+  src: http://woman.chosun.com/news/articleView.html?idxno=93897
+  text_en: Do I congratulate you?
+  note_en: Lee Min-ho's own parody on Instagram for Park Shin-hye's wedding

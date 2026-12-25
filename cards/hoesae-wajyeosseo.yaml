@@ -1,0 +1,118 @@
+id: hoesae-wajyeosseo
+name:
+  ko: 회사에 와졌어
+  en: null
+aliases:
+- 와졌어
+- ~에 와졌어
+- 학교에 와졌어
+- 최종화 와졌어
+kind: line
+origin:
+  region: kr
+  source: 커뮤니티에 올라온 연인의 대화 글이 X(트위터)에서 퍼짐
+  year: 2026
+  who: null
+  line: 회사에 와졌어
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c-%e2%86%90-%ec%9d%b4-%eb%b6%80%eb%b6%84-%ec%a7%84%ec%a7%9c-%ea%b0%90%eb%8f%99-2026%eb%85%84-11%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+fetch:
+  query:
+  - 회사에 와졌어 밈
+  urls: []
+  local: null
+meaning: 정신 차려 보니 어느새 도착해 있었다는 뜻의 짧은 명언.
+explain: 2026년 커뮤니티에 올라온 연인의 대화 글이 X에서 퍼진 말로, 정신 차려 보니 어느새 도착해 있었다는 뜻. 멍하니 걷거나 졸다가 학교나 회사 앞에 와 있을 때 쓴다.
+meaning_en: '"I got-arrived at work" — a short line meaning you came to and were somehow already there.'
+emotion:
+- 체념
+- 웃음
+use_when:
+- 출근·도착 장면 자막
+- 멍하게 걷다 어느새 학교 앞에 도착했을 때
+- 택시에서 깜빡 졸았는데 벌써 집 앞일 때
+- 멍하니 출근하다 정신 차려 보니 어느새 회사 앞일 때
+use_when_en:
+- Captions for commuting or arriving
+- When you zone out walking and suddenly arrive at campus
+- When you doze off in a taxi and you're already home
+- When you zone out on your commute and snap to right outside the office
+avoid:
+- 출근이 정말 괴로운 사람을 놀리는 용도
+- 도착 맥락 없이 문구만 쓰기
+avoid_en:
+- Teasing someone for whom going to work is truly painful
+- The phrase alone, with no context of arriving
+swap:
+  keep:
+  - ~에 와졌어
+  change:
+  - 장소·상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 출근·도착 컷에 문구만 박에 맞춰. 소리 없음.
+  example:
+    situation: 졸면서 등교
+    text: 학교에 와졌어
+    situation_en: Dozing my way to school
+    text_en: I got-arrived at school
+tts:
+  ok: true
+  read: 회사에 / **와졌어**~
+era:
+  status: now
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2026-11
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-15'
+labels:
+  people: []
+  works:
+  - 안녕 자두야
+  - 닥터X
+  situations:
+  - 출근
+  - 자각 없이 도착
+  - 어느새
+  - 회사
+  - 배달 도착
+  - 콘서트장
+  - 정신 차리니
+  see:
+  - 회사
+  - 건물
+  topic:
+  - 회사
+  - 말투·대사
+  - 줄임말·신조어
+  from:
+  - 안녕 자두야
+  find:
+  - 정신 차리니 도착
+  - 어느새 출근
+  - 멍하니 오니 회사
+  - 자도 모르게 도착
+  - 출근길 멍함
+  - 어느새 와 있었다
+  - 도착해버렸다
+  - 학교에 와졌어
+variants:
+- text: 학교에 와졌어
+  note: 유튜브 Hello Jadoo TV 안녕 자두야 채널 사용
+  src: https://gogumafarm.kr/%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c-%e2%86%90-%ec%9d%b4-%eb%b6%80%eb%b6%84-%ec%a7%84%ec%a7%9c-%ea%b0%90%eb%8f%99-2026%eb%85%84-11%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+  best: true
+  text_en: I somehow got-arrived at school
+  note_en: used by the Hello Jadoo TV YouTube channel
+- text: 최종화 와졌어
+  note: 하이지음스튜디오가 드라마 <닥터X> 종영 소식에 사용
+  src: https://gogumafarm.kr/%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c-%e2%86%90-%ec%9d%b4-%eb%b6%80%eb%b6%84-%ec%a7%84%ec%a7%9c-%ea%b0%90%eb%8f%99-2026%eb%85%84-11%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+  text_en: 최종화 와졌어 (somehow the final episode has arrived)
+  note_en: Used by a studio for news of the drama Doctor X ending

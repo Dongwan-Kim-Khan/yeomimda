@@ -1,0 +1,106 @@
+id: danaka
+name:
+  ko: 다나카
+  en: Tanaka Yukio (Comedian Kim Kyung-wook persona)
+aliases:
+- 다나카 유키오
+- 김경욱 다나카
+- 다나카 부캐
+kind: format
+origin:
+  region: global
+  source: 나몰라패밀리 · 김경욱 부캐 〈다나카 유키오〉
+  year: 2018
+  who: 다나카 유키오(김경욱 분)
+  line: null
+  look: 2000년대 중반 일본풍 샤기컷에 아르마니 티셔츠를 입고 어눌한 한국어로 진지하게 말하는 모습
+  verified: web
+  src: https://namu.wiki/w/%EB%8B%A4%EB%82%98%EC%B9%B4%20%EC%9C%A0%ED%82%A4%EC%98%A4
+  src2: https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0500&key=20230103.22019000707
+fetch:
+  query:
+  - 다나카 김경욱
+  - 다나카 유키오 부캐
+  urls: []
+  local: null
+meaning: 가수를 꿈꾸는 일본인 호스트라는 설정의 부캐
+explain: 코미디언 김경욱이 2018년부터 선보인 가상의 일본인 캐릭터로, 가수를 꿈꾸며 한국에 왔지만 오래 고생한 호스트라는 설정이다. 샤기컷 머리와 어눌한 한국어로 2022년 후반에 큰 인기를
+  얻었다. 그 말투나 옛날식 허세를 장난스럽게 흉내 낼 때 쓴다.
+meaning_en: A fictional Japanese persona played by comedian Kim Kyung-wook, known for his dated shaggy haircut and
+  awkward Korean-Japanese speech.
+emotion:
+- 능청
+- 웃김
+- 과장
+use_when:
+- 친구가 일본식 억양을 섞어 진지한 척 인사할 때
+- 오래 밀던 취미나 게시물이 뒤늦게 반응을 얻었을 때
+- 누가 2000년대 샤기컷 시절 사진을 꺼냈을 때
+- 별것 아닌 일에 과하게 폼 잡는 친구를 흉내 낼 때
+use_when_en:
+- When a friend greets you in a mock Japanese accent with a straight face
+- When a long-ignored hobby or post finally gets attention
+- When someone pulls out a 2000s shaggy-haircut photo
+- When imitating a friend who strikes a dramatic pose over nothing
+avoid:
+- 유흥업소 문화나 특정 국적 사람을 깎아내리는 조롱
+- 어린이나 공공 행사 대상 홍보물에 유흥 콘셉트를 그대로 얹는 것
+avoid_en:
+- Glorifying nightlife host-club culture or mocking a nationality
+- Using the host-club backstory in youth-facing or public event ads
+swap:
+  keep:
+  - 샤기컷 인상과 진지한 일본어 억양
+  change:
+  - 도전하거나 쩔쩔매는 일상 상황
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 호스트·선정적 농담은 빼고, 2000년대 샤기컷이나 특유의 억양만 가볍게 흉내 내야 무난하다.
+  example:
+    situation: 몇 년 버틴 게시물이 갑자기 반응을 얻었을 때
+    text: 드디어 떴으므니다
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 유흥업소 호스트 설정에 대한 비판도 있고 캐릭터 자체의 초상권·저작권은 제작 측에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김경욱
+  - 다나카 유키오
+  works:
+  - 나몰라패밀리
+  situations:
+  - 성대모사
+  - 억양
+  - 역주행
+  - 패션
+  see:
+  - 샤기컷 머리
+  - 큰 로고 티셔츠
+  - 진지한 표정의 남자
+  topic:
+  - 유튜버·스트리머
+  - 코미디
+  - 일본 밈
+  - 말투·대사
+  - 패션·외모
+  from:
+  - 나몰라패밀리
+  find:
+  - 샤기컷 일본인 개그맨
+  - 한본어 부캐
+  - 김경욱 일본인 캐릭터
+  - 희망의 아이콘 부캐

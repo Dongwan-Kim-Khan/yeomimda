@@ -1,0 +1,98 @@
+id: jeonchejeogeuro-pyojeol
+name:
+  ko: 전체적으로 나를 표절함
+  en: Basically plagiarized me
+aliases:
+- 전체적으로 나를 표절한 것 같음
+kind: line
+origin:
+  region: kr
+  source: 서브컬처 게임 커뮤니티(디시인사이드·아카라이브 등) 게시물 템플릿
+  year: null
+  who: 온라인 커뮤니티 이용자들
+  line: 전체적으로 나를 표절함
+  look: 캐릭터 특징을 나열한 뒤 마지막에 딱 한 줄 붙는 문구
+  verified: web
+  src: https://arca.live/b/genshin/183796840
+  src2: https://gall.dcinside.com/mgallery/board/view/?id=staraiload&no=4795770
+fetch:
+  query:
+  - 전체적으로 나를 표절함
+  - 전체적으로 나를 표절한 것 같음
+  urls: []
+  local: null
+meaning: 멋지거나 특이한 캐릭터·대상이 자신을 베꼈다고 우기는 과장 농담
+explain: 게임 커뮤니티에서 캐릭터의 멋진 특징을 줄줄 적은 뒤 '전체적으로 나를 표절함'이라고 맺는 글 틀이다. 그 캐릭터가 나를 베꼈다고 뻔뻔하게 우기는 농담으로, 잘난 캐릭터나 나와 닮은 대상을
+  볼 때 쓴다.
+meaning_en: A mock-narcissistic joke listing a cool or quirky character's traits and claiming the creators clearly
+  plagiarized you.
+emotion:
+- 허세
+- 뻔뻔함
+- 웃김
+use_when:
+- 드라마나 웹툰 속 잘생긴 주인공이 나랑 혈액형·MBTI만 같을 때
+- 게임 신규 캐릭터가 내 사소한 버릇 하나랑 비슷할 때
+- 귀여운 고양이 짤이 밥 먹고 바로 자는 모습이 나와 똑같을 때
+- 친구와 영화 보다가 찌질하거나 게으른 조연을 가리킬 때
+use_when_en:
+- When a handsome lead character happens to share only your MBTI or blood type
+- When a new game character shares one tiny habit with you
+- When a cat photo shows it sleeping right after eating just like you
+- When pointing out a lazy or awkward side character while watching a movie with friends
+avoid:
+- 실제 저작권 침해·표절 분쟁을 다루는 글
+- 모르는 사람에게 진짜 자아도취처럼 오해받는 공개 자기소개
+avoid_en:
+- Discussions of real copyright or plagiarism disputes
+- Public bios or introductions where strangers might take it seriously
+swap:
+  keep:
+  - 특징 나열 뒤 '전체적으로 나를 표절함' 한 줄 반전
+  change:
+  - 앞에 적는 캐릭터의 멋진 점이나 우스운 특징
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 앞에 진지한 특징 3~4줄을 한 줄씩 띄운 뒤 마지막에 단정하듯 크게 얹는다.
+  example:
+    situation: 키 크고 돈 많은 주인공이 그냥 커피 좋아한다는 설정 하나만 보일 때
+    text: 전체적으로 나를 표절함
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 커뮤니티에서 쓰는 짧은 말투라 부담이 적지만 원본 캐릭터 이미지는 출처를 신경 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 과몰입
+  - 허세
+  - 캐릭터 감상
+  - 자조
+  see:
+  - 캐릭터 이미지
+  - 줄글 나열
+  - 자막
+  topic:
+  - 게임
+  - 말투·대사
+  from:
+  - 온라인 커뮤니티
+  find:
+  - 캐릭터가 나를 베낌
+  - 나를 표절한 캐릭터
+  - 뻔뻔한 드립
+  - 자아도취 밈

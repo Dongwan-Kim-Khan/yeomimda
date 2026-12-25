@@ -1,0 +1,113 @@
+id: daehanminguk-manghaenne
+name:
+  ko: 대한민국 완전히 망했네요, 와!
+  en: Korea is so screwed. Wow! (EBS Docu)
+aliases:
+- 대한민국 완전 망했네요
+- 한국 완전 망했네요 와
+- Korea is so screwed. Wow!
+kind: scene
+origin:
+  region: kr
+  source: EBS 〈다큐멘터리K - 인구대기획 초저출생〉 10부
+  year: 2023
+  who: 미국 교수(출연자)
+  line: 대한민국 완전히 망했네요. 와!
+  look: 백발의 외국인 교수가 양손으로 머리를 감싸 쥐고 크게 놀라며 말하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EC%99%84%EC%A0%84%ED%9E%88%20%EB%A7%9D%ED%96%88%EB%84%A4%EC%9A%94.%20%EC%99%80!
+  src2: https://www.asiae.co.kr/article/2023082410104942255
+fetch:
+  query:
+  - 대한민국 완전히 망했네요 EBS
+  - Korea is so screwed wow
+  urls:
+  - url: https://www.youtube.com/watch?v=RzzqDcp3X3M
+    start: '0:00.0'
+    end: '0:03.6'
+    note: EBS — 미국 교수가 합계출산율 0.78명을 듣고 양손으로 머리를 감싸며 놀라는 장면
+  local: null
+meaning: 답이 없어 보이는 숫자나 현실을 보고 단박에 터져 나온 절망적 감탄
+explain: 2023년 EBS 〈다큐멘터리K - 인구대기획 초저출생〉 인터뷰에서 미국 법학 교수가 한국의 2022년 합계출산율 0.78명을 처음 듣고 머리를 감싸며 'Korea is so screwed.
+  Wow!'라고 말한 장면. 기가 막힐 정도로 심각한 결과나 수치를 보여 주고 자조적으로 웃을 때 쓴다.
+meaning_en: A stunned American professor grabbing her head upon hearing South Korea's 0.78 fertility rate in a 2023
+  EBS documentary, used when reacting to absurdly dire stats or news.
+emotion:
+- 충격
+- 절망
+- 자조
+- 어이없음
+use_when:
+- 월말 카드값 명세서 합계를 처음 열어 보고 머리를 감싸 쥘 때
+- 시험 기간이 하루 남았는데 강의 영상이 20개 밀린 걸 확인했을 때
+- 팀 프로젝트 마감 전날 아무도 자료를 안 올린 단톡방을 봤을 때
+- 건강검진 결과표에서 온통 빨간 글씨 경고만 뜰 때
+use_when_en:
+- When you open your monthly credit card bill for the first time and grab your head
+- When you realize you have 20 unwatched lectures the day before an exam
+- When nobody has uploaded anything to the group chat the night before the deadline
+- When your health checkup sheet comes back covered in red warnings
+avoid:
+- 특정 세대나 성별을 저출생의 원인으로 몰아 비난하는 영상
+- 광고나 공모전에 방송 화면을 그대로 쓰기
+avoid_en:
+- Videos blaming or attacking a specific gender or generation for low birth rates
+- Using the broadcast clip as-is in ads or contests
+swap:
+  keep:
+  - 양손으로 머리를 감싸 쥐는 반응
+  - '''완전히 망했네요, 와!''의 반전 감탄 톤'
+  change:
+  - 충격을 준 숫자나 상황
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 약 3.6초, 원래 영어 소리와 한국어 자막 그대로. 충격적인 숫자 화면 직후에 컷으로 넘겨 붙인다.
+  example:
+    situation: 종강 D-1에 밀린 과제 목록 7개를 한꺼번에 띄웠을 때
+    text: 대한민국 완전히 망했네요, 와!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2023-08
+risk:
+  level: high
+  note: EBS 방송 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 다큐멘터리K - 인구대기획 초저출생
+  situations:
+  - 충격
+  - 망함
+  - 수치 공개
+  - 자조
+  - 멘붕
+  see:
+  - 머리 감싸 쥐기
+  - 외국인
+  - 교수
+  - 인터뷰
+  - 놀란 표정
+  topic:
+  - 뉴스
+  - 말투·대사
+  - 표정 짤
+  from:
+  - EBS 다큐멘터리K
+  find:
+  - 머리 감싸 쥐는 외국 교수
+  - 한국 출산율 듣고 놀라는 교수 짤
+  - Korea is so screwed wow
+  - EBS 초저출생 망했네요
+  - 절망적인 숫자 볼 때 짤

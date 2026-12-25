@@ -1,0 +1,114 @@
+id: ureora-jiok-chammado
+name:
+  ko: 울어라, 지옥참마도
+  en: Cry out, Hell-Slaying Blade
+aliases:
+- 울어라 지옥참마도
+- 지옥참마도
+- 지옥참마도 할머니
+- 영감 미안해요 다시는 안 뽑기로 했는데
+kind: image
+origin:
+  region: kr
+  source: 웃긴대학 만화 〈소울메이트〉 대사 + 일본 서바이벌 게임장 홍보 사진
+  year: 2013
+  who: 할머니 (사진 속 인물) / 영진도령 (대사 원작 만화가)
+  line: 영감, 미안해요. 다시는 안 뽑기로 했는데… 울어라, 지옥참마도!
+  look: 눈을 꼭 감은 백발 할머니가 비장한 표정으로 일본도를 수직으로 뽑아 드는 사진
+  verified: web
+  src: https://namu.wiki/w/%EC%9A%B8%EC%96%B4%EB%9D%BC%20%EC%A7%80%EC%98%A5%EC%B0%B8%EB%A7%88%EB%8F%84
+  src2: https://www.insight.co.kr/news/279766
+fetch:
+  query:
+  - 울어라 지옥참마도 할머니
+  - 지옥참마도 원본
+  urls: []
+  local: null
+meaning: 평범해 보이는 인물이 숨겨 둔 비장의 한 수를 꺼내는 과장된 연출
+explain: 2013년 웃긴대학에 올라온 영진도령의 만화 〈소울메이트〉 대사가 일본 서바이벌 게임장 할머니가 맹인 검사 콘셉트로 찍은 칼 뽑는 사진과 합쳐져 퍼졌다. 2017년 무렵 재유행해 피규어로도
+  나왔다. 숨겨 둔 실력이나 마지막 카드를 꺼내는 장난스러운 반전을 줄 때 쓴다.
+meaning_en: A Korean meme pairing a dramatic comic sword-summoning line with a photo of a Japanese grandmother drawing
+  a katana, used for mock-epic hidden power reveals.
+emotion:
+- 비장
+- 반전
+- 웃김
+use_when:
+- 평소 조용하던 팀원이 발표나 코딩 막판에 엄청난 실력을 꺼낼 때
+- 게임에서 지고 있다가 아껴 둔 궁극기를 쓸 타이밍이 왔을 때
+- 집안 대청소나 매운 요리 앞에서 비장하게 고무장갑이나 숟가락을 들 때
+- 시험 기간에 미뤄 둔 족보나 핵심 요약본을 마침내 꺼낼 때
+use_when_en:
+- When the quietest teammate suddenly saves the project at the last second
+- When you finally pop the ultimate skill you were saving while losing a game
+- When dramatically putting on rubber gloves before tackling a giant chore
+- When finally pulling out your secret study summary sheet before finals
+avoid:
+- 실제 흉기 위협이나 폭력 사건을 미화·조롱하는 영상
+- 사진 속 일반인 할머니의 초상·실명을 상업 광고에 무단 사용하기
+avoid_en:
+- Glorifying or joking about real weapon threats or violence
+- Using the real person's photo or name in commercial ads without permission
+swap:
+  keep:
+  - 영감, 미안해요. 다시는 안 뽑기로 했는데…
+  - 울어라, ~
+  change:
+  - 지옥참마도 대신 꺼내는 물건·도구 이름
+  - 영감 대신 상대 호칭
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 물건이나 도구를 꺼내기 직전 2초 정지 화면에 낮은 목소리로 깔면 반전 맛이 산다.
+  example:
+    situation: 조용하던 후배가 발표 10분 전에 직접 만든 고퀄 PPT를 꺼냈을 때
+    text: 다시는 안 뽑기로 했는데… 울어라, 지옥참마도!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2017
+risk:
+  level: high
+  note: 실존 일반인을 찍은 사진이라 초상권이 있어요. 사진 대신 대사만 빌려 쓰세요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 영진도령
+  works:
+  - 소울메이트
+  situations:
+  - 비장의 무기
+  - 반전 실력
+  - 과장된 각오
+  - 장비 장착
+  see:
+  - 할머니
+  - 일본도
+  - 눈 감은 표정
+  - 흑백·어두운 배경
+  topic:
+  - 표정 짤
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 웃긴대학
+  find:
+  - 할머니 칼 뽑는 짤
+  - 영감 미안해요 칼
+  - 다시는 안 뽑기로 했는데
+  - 검술 고수 할머니 밈
+  - 지옥참마 짤
+variants:
+- text: 울어라, 지옥참마굿즈
+  note: 게임 〈블루 아카이브〉 치도리 미치루 스킬 이름
+  src: https://namu.wiki/w/%EC%9A%B8%EC%96%B4%EB%9D%BC%20%EC%A7%80%EC%98%A5%EC%B0%B8%EB%A7%88%EB%8F%84
+  text_en: Cry out, Hell-Slaying Merch
+  note_en: Skill name of Chidori Michiru in Blue Archive

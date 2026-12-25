@@ -1,0 +1,134 @@
+id: napdeugi-an-gajanha
+name:
+  ko: 납득이 안 가잖아, 납득이
+  en: I can't accept it, Napdeuk-i
+aliases:
+- 납득이
+- 납뜩이
+- 납득이 안가잖아 납득이
+- 건축학개론 납득이
+kind: line
+origin:
+  region: kr
+  source: 영화 건축학개론 (2012)
+  year: 2012
+  who: 납득이 (조정석 분)
+  line: 납득이 안 가잖아 납득이.
+  look: 연애 상담을 해 주는 재수생 친구 납득이가 연애 이론을 늘어놓으며 말하는 대사. 팔을 열정적으로 비비는 장면이 유명.
+  verified: checked
+  src: https://namu.wiki/w/%EA%B1%B4%EC%B6%95%ED%95%99%EA%B0%9C%EB%A1%A0(%EC%98%81%ED%99%94)
+  src2: https://www.obsnews.co.kr/news/articleView.html?idxno=1207917
+fetch:
+  query:
+  - 납득이 안가잖아 납득이
+  - 건축학개론 납뜩이
+  urls:
+  - url: https://www.youtube.com/watch?v=0rKktFCjFPk
+    start: '4:20.0'
+    end: '4:24.5'
+    note: 건축학개론 납득이(조정석) 실제 영화 장면. 4:20.0~4:24.5 승민(이제훈) 앞에서 손을 저으며 '아니 납득이 안 가잖아 납득이 어'라고 말하는 구간(완료, 화면 중앙 붉은 워터마크
+      있음)
+  local: null
+meaning: '''납득''과 별명 ''납득이''를 겹친 이해 불가 선언'
+explain: 영화 「건축학개론」(2012)에서 배우 조정석이 맡은 재수생 친구의 대사다. '납득'이라는 말을 자주 해서 그대로 별명이 된 인물이며, 도무지 이해가 안 된다고 같은 말을 되풀이하며 따질
+  때 쓴다.
+meaning_en: '''I just can''t accept it'' — a movie line punning on the character''s nickname'
+emotion:
+- 답답
+- 억지
+- 웃김
+use_when:
+- 친구가 헤어진 연인에게 또 연락했다고 털어놓을 때
+- 똑같이 밤새운 동기만 학점이 훨씬 높게 나왔을 때
+- 방금 산 우유가 벌써 상해 있을 때
+- 게임에서 분명히 피했는데 맞은 판정이 났을 때
+use_when_en:
+- When your friend admits texting the ex again
+- When your all-nighter buddy gets a far better grade
+- When the milk you just bought is already sour
+- When the game says you got hit after you clearly dodged
+avoid:
+- 성적인 장면·키스 강의 부분 사용
+avoid_en:
+- Using the sexual scenes or the 'kissing lesson' part
+swap:
+  keep:
+  - '''납득이 안 가잖아 납득이'' 이름 겹치기'
+  change:
+  - 앞 상황 자막
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 어이없는 장면 직후 말하는 사람 얼굴을 당겨 잡고, '납득이'를 한 번 더 크게 찍어 반복한다.
+  example:
+    situation: 교수님 채점 기준
+    text: 납득이 안 가잖아 납득이
+    situation_en: Professor's grading criteria
+    text_en: I'm not convinced
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면에는 저작권이 있어요. 자막은 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 조정석
+  - 이제훈
+  - 수지
+  works:
+  - 건축학개론
+  situations:
+  - 말장난
+  - 이해 불가
+  - 연애 상담
+  - 설득
+  see:
+  - 남자
+  - 팔
+  topic:
+  - 영화
+  - 연애
+  - 말투·대사
+  from:
+  - 건축학개론
+  find:
+  - 납득이 안 가
+  - 이해가 안 갈 때
+  - 연애 상담
+  - 재수생 친구
+  - 손 비비는 장면
+  - 우기는 말투
+  - 연애 조언 친구
+  - 조정석 대사
+variants:
+- text: 이제훈이 마흔이 넘었다는 게 납득이 안 가잖아 납득이💦
+  note: 유퀴즈 공식 클립 제목, 동안 배우 나이에 붙임
+  src: https://www.youtube.com/watch?v=0CgKZ2WXI8I
+  best: true
+  text_en: Lee Je-hoon being over forty — 납득이 안 가잖아 (it just doesn't add up) 💦
+  note_en: Official You Quiz clip title about a youthful actor's age
+- text: 싱숭이 생숭이 / 다컸어 잘컸어 / 어떡하지 너?
+  note: 같은 영화에서 유행어가 된 납뜩이 대사들
+  src: https://namu.wiki/w/%EA%B1%B4%EC%B6%95%ED%95%99%EA%B0%9C%EB%A1%A0(%EC%98%81%ED%99%94)
+  use: false
+- text: 그게 키스냐 (신작에서 수지가 납득이 대사 패러디)
+  note: 인사이트 기사
+  src: https://www.insight.co.kr/news/308523
+  text_en: You call that a kiss? (Suzy parodies Napdeuk-i's line in a new work)
+  note_en: Insight article
+- text: 납득이 안 가잖아, 납득이
+  note: TV조선 뉴스9 앵커칼럼 제목으로 그대로 씀
+  src: https://www.youtube.com/watch?v=0SvVVWgvxpQ
+  text_en: 납득이 안 가잖아, 납득이 (I'm not convinced, Napdeuk-i)
+  note_en: Used as-is as a TV Chosun News 9 anchor column title

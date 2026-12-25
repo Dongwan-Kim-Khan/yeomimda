@@ -1,0 +1,186 @@
+id: distracted-boyfriend
+name:
+  ko: 한눈파는 남자친구
+  en: Distracted Boyfriend
+aliases:
+- 바람둥이 남친 짤
+- Distracted Boyfriend
+- Man Looking at Other Woman
+- Object Labeling
+kind: image
+origin:
+  region: global
+  source: 스톡 사진(안토니오 길렘)
+  year: 2017
+  who: null
+  line: null
+  look: 거리에서 남자가 지나가는 빨간 원피스 여자를 돌아보고, 옆의 여자친구가 기막힌 표정. 세 사람 위에 낱말 라벨
+  verified: web
+  src: https://knowyourmeme.com/memes/distracted-boyfriend
+fetch:
+  query: []
+  urls:
+  - url: https://media.giphy.com/media/6gSFHyU1mb1LAVw5aT/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Girl Couple GIF by LorenzoTheGawd'
+  - url: https://www.youtube.com/watch?v=lf5AnhPZY7A
+    start: null
+    end: null
+    note: Know Your Meme — 원본 영상 없음(Antonio Guillem 스톡 사진). KYM 4:20 설명 영상.
+  - url: https://www.istockphoto.com/photo/disloyal-man-with-his-girlfriend-looking-at-another-girl-gm493656728-77018851
+    start: null
+    end: null
+    note: iStock (Antonio Guillem) — 원본 사진 페이지(KYM이 원본 사진으로 링크한 주소). 이미지 밈이라 영상은 없음.
+  local: null
+template:
+  url: https://i.imgflip.com/1ur9b0.jpg
+  page: https://imgflip.com/memetemplate/112126428/Distracted-Boyfriend
+  file: cache/_templates/distracted-boyfriend.jpg
+  size:
+  - 1200
+  - 800
+  blank: true
+  animated: false
+  boxes:
+  - name: 한눈판 대상
+    x: 0.1
+    y: 0.64
+    w: 0.34
+    h: 0.22
+    style: outline
+    align: center
+    valign: middle
+  - name: 남자친구
+    x: 0.49
+    y: 0.46
+    w: 0.23
+    h: 0.2
+    style: outline
+    align: center
+    valign: middle
+  - name: 여자친구
+    x: 0.75
+    y: 0.56
+    w: 0.23
+    h: 0.22
+    style: outline
+    align: center
+    valign: middle
+  caption: null
+  note: imgflip 인기 틀. 세 인물 몸통 위 라벨 3칸.
+meaning: 가진 걸 두고 새것에 눈 돌림
+explain: 스톡 사진 속 남자가 지나가는 여자를 돌아보고 옆의 여자친구가 기막혀하는 모습에 낱말 라벨을 붙이는 밈. 가진 것을 두고 새것에 눈을 돌릴 때 쓴다.
+meaning_en: Ignoring what you already have to check out something new.
+emotion:
+- 유혹
+- 배신
+- 웃김
+use_when:
+- 원래 쓰던 것 두고 새 앱·새 취미·새 종목에 눈 돌릴 때
+- 세 사람에 라벨 붙여 상황 설명
+- 기말 공부하다 새로 나온 게임에 눈이 갈 때
+- 오래 다닌 단골 맛집 두고 새로 생긴 가게로 갈 때
+- 멀쩡한 내 폰 두고 신형 폰 광고에 눈이 돌아갈 때
+use_when_en:
+- Eyeing a new app, hobby or stock over your current one
+- Labeling the three people to explain a situation
+- When a new game release lures you away from studying for finals
+- When you leave your longtime favorite restaurant for the new place
+- When a new phone ad tempts you away from your perfectly good one
+avoid:
+- 실제 연인·부부 관계를 조롱하는 라벨
+- 세 사람 구도에 라벨이 안 붙은 채 쓰기
+- 특정인을 바람 상대로 지목하기
+avoid_en:
+- Labels that mock a real couple or marriage
+- Using the three-person layout without labels
+- Naming a specific person as the one being cheated with
+swap:
+  keep:
+  - 세 사람 구도
+  - 라벨 붙이기
+  change:
+  - 라벨 낱말
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 주인공 칸에 2초. 세 사람에게 낱말 라벨을 한 박씩 붙인다(원래 쓰던 것 / 새것 / 나). 소리 없음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 실존 일반인 모델이 나온 스톡 사진이라 얼굴을 바꾸거나 쓰지 않는 쪽이 안전해요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - Antonio Guillem
+  works:
+  - iStock 스톡 사진 'Disloyal man with his girlfriend looking at another girl'
+  situations:
+  - 바람
+  - 한눈팔기
+  - 새것 vs 기존
+  - 선택
+  - 유혹
+  - 취향 변화
+  - 갈아타기
+  see:
+  - 남자
+  - 여자친구
+  - 빨간 원피스
+  - 커플
+  - 돌아보는 얼굴
+  topic:
+  - 연애
+  - 표정 짤
+  - 영어권 밈
+  find:
+  - 한눈파는 남자
+  - 지나가는 여자 쳐다봄
+  - 바람 피우는 사진
+  - 여친이 째려봄
+  - 새것에 눈 돌림
+  - 삼각관계 짤
+  - 라벨 붙이는 짤
+  - 뒤돌아보는 남자친구
+variants:
+- text: GEN Z; ASSIGNMENTS; SCROLLING ON TIKTOK UNTIL 2 A.M.
+  note: 'imgflip 짤: 남자=Z세대, 여자친구=과제, 지나가는 여자=새벽 2시 틱톡'
+  src: https://imgflip.com/i/alztw4
+  best: true
+  note_en: 'imgflip: guy=Gen Z, girlfriend=homework, passerby=2am TikTok'
+- text: Phil Collins가 pop music을 쳐다보고 prog music이 지켜보는 버전
+  note: 2017-01-30 Prog Düşmanlarına Verilen Müthiş Cevaplar 페이지의 가장 이른 자막 버전 중 하나
+  src: https://knowyourmeme.com/memes/distracted-boyfriend
+  use: false
+- text: Tag That Friend Who Falls in Love Every Month
+  note: 2017-02-23 인스타그램 게시물
+  src: https://knowyourmeme.com/memes/distracted-boyfriend
+  note_en: 2017-02-23 Instagram post
+- text: socialism을 보는 남자와 capitalism이 지켜보는 버전
+  note: 2017-08-19 트위터 게시물
+  src: https://knowyourmeme.com/memes/distracted-boyfriend
+  use: false
+- text: Me at the thrift store; The thing I actually came to find; Random amazing thing I didn't come for
+  note: 'imgflip 짤: 중고가게에서 딴 물건에 눈 돌아감'
+  src: https://imgflip.com/i/auor6j
+  note_en: 'imgflip: distracted by other stuff at a thrift store'
+- text: Dad; His toothbrush; My toothbrush
+  note: imgflip 짤
+  src: https://imgflip.com/i/apu654
+  note_en: imgflip meme
+- text: 한눈파는 남자를 재현한 짤
+  note: 다른 장면으로 이 구도를 따라 한 짤 글 제목(디시)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=aoegame&no=21288957
+  text_en: A meme recreating the distracted boyfriend
+  note_en: DC post title; another scene copying this composition

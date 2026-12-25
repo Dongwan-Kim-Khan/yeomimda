@@ -1,0 +1,102 @@
+id: gaeideuk
+name:
+  ko: 개이득
+  en: Huge win / Total profit (Gaeideuk)
+aliases:
+- ㄱㅇㄷ
+kind: line
+origin:
+  region: kr
+  source: 온라인 게임 〈리그 오브 레전드〉 방송·커뮤니티
+  year: null
+  who: null
+  line: 개이득
+  look: 뜻밖의 이득을 챙긴 장면에 굵게 띄우는 세 글자
+  verified: web
+  src: https://namu.wiki/w/%EA%B0%9C%EC%9D%B4%EB%93%9D
+  src2: https://librewiki.net/wiki/%EA%B0%9C%EC%9D%B4%EB%93%9D
+fetch:
+  query:
+  - 개이득
+  urls: []
+  local: null
+meaning: 예상보다 훨씬 큰 이익을 봤다는 감탄사
+explain: 강조하는 '개-'에 '이득'을 붙인 말로 'ㄱㅇㄷ'로도 줄여 쓴다. 〈리그 오브 레전드〉 방송에서 BJ 해물파전이 불리한 상황도 이득이라며 자주 외치면서 널리 쓰이게 됐는데, 말 자체는
+  그전부터 있었다. 뜻밖의 공짜나 남는 장사가 생겼을 때 쓴다.
+meaning_en: Slang combining the intensifier 'gae-' with 'benefit,' popularized in League of Legends streams to celebrate
+  an unexpected win.
+emotion:
+- 기쁨
+- 능청
+- 승리감
+use_when:
+- 편의점에서 1+1 행사 상품을 딱 마지막 두 개로 집어 왔을 때
+- 지각할 뻔했는데 버스가 정류장 앞에서 신호에 걸려 타게 됐을 때
+- 게임에서 내 캐릭터는 잡혔지만 팀이 더 큰 오브젝트를 먹었을 때
+- 중고 거래로 산 기기 안에 미개봉 액세서리가 그대로 들어 있을 때
+use_when_en:
+- When you grab the last two items of a buy-one-get-one deal
+- When you nearly miss the bus, only for a red light to let you board
+- When your character dies in a game but your team secures the main objective
+- When a secondhand gadget arrives with unopened accessories inside
+avoid:
+- 남의 손해나 사고로 얻은 이익을 자랑하는 장면
+- 어르신이나 공식 고객 응대 안내 문구
+avoid_en:
+- Boasting about benefiting from someone else's loss or accident
+- Customer service notices or formal messages to elders
+swap:
+  keep:
+  - 예상 밖의 이득에 신난 톤
+  change:
+  - 이득을 본 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 결제 금액이나 보상 숫자가 뜨는 순간 효과음과 함께 큼직하게 넣는다.
+  example:
+    situation: 예상보다 할인 쿠폰이 중복 적용돼 절반 값에 결제했을 때
+    text: 개이득!
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 일상에서 흔히 쓰지만 '개-'가 거칠게 들릴 수 있어 공식 홍보물엔 피하는 편이 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 해물파전
+  works:
+  - 리그 오브 레전드
+  situations:
+  - 이득
+  - 행운
+  - 게임
+  - 쇼핑
+  see:
+  - 자막
+  - 세 글자
+  - 감탄사
+  topic:
+  - 줄임말·신조어
+  - 게임
+  - 쇼핑
+  - 돈
+  from:
+  - 리그 오브 레전드
+  - 인터넷 방송
+  find:
+  - ㄱㅇㄷ 뜻
+  - 롤 BJ 긍정 이득 유행어
+  - 엄청 큰 이득 세 글자
+  - 핵이득 비슷한 말

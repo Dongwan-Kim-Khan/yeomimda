@@ -1,0 +1,109 @@
+id: hero-welcome
+name:
+  ko: 새로운 영웅은 언제나 환영이야
+  en: The World Could Always Use More Heroes (Overwatch)
+aliases:
+- 새로운 영웅은 언제나 환영이야 너만 빼고
+- 트레이서 새로운 영웅은 언제나 환영이야
+- The world could always use more heroes
+kind: line
+origin:
+  region: global
+  source: 오버워치 첫 시네마틱 트레일러 (블리즈컨 2014)
+  year: 2014
+  who: 트레이서
+  line: 새로운 영웅은 언제나 환영이야
+  look: 사건을 마친 트레이서가 박물관의 소년에게 미소 지으며 건네는 장면
+  verified: web
+  src: https://namu.wiki/w/%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C(%EC%98%A4%EB%B2%84%EC%9B%8C%EC%B9%98)
+  src2: https://dh.aks.ac.kr/Edu/wiki/index.php/%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C
+fetch:
+  query:
+  - 오버워치 새로운 영웅은 언제나 환영이야
+  - 트레이서 시네마틱 대사
+  urls: []
+  local: null
+meaning: 새 멤버나 입문자를 반기는 인사, 혹은 장난스럽게 밀어낼 때 쓰는 말
+explain: 〈오버워치〉 첫 시네마틱 트레일러(2014년 11월)에서 트레이서가 박물관 소년에게 한 말이다. 뒤에 '너만 빼고'를 붙이는 놀림은 베타 테스트에 떨어진 사람들이 대사를 바꾼 데서 시작했다.
+  신입이나 뉴비를 반기거나 장난으로 밀어낼 때 쓴다.
+meaning_en: Tracer's line from the 2014 Overwatch cinematic trailer, used to welcome newcomers or playfully exclude
+  friends.
+emotion:
+- 환영
+- 응원
+- 장난
+use_when:
+- 동아리에 처음 가입한 신입 부원을 단톡방에서 반길 때
+- 친구에게 자주 하는 멀티게임을 영업해 드디어 같이 접속했을 때
+- 회사에 새 인턴이나 후배가 합류해 환영 인사를 남길 때
+- 예전 게임을 오랜만에 복귀한 친구에게 농담 섞어 인사할 때
+use_when_en:
+- Welcoming a new member into a club group chat
+- When a friend finally downloads the multiplayer game you pitched
+- Greeting a new intern or junior teammate on day one
+- Playfully welcoming back a friend returning to an old game
+avoid:
+- 따돌림이나 괴롭힘으로 들릴 수 있는 상황에서의 변형 사용
+- 공식 시네마틱 영상을 허가 없이 광고에 쓸 때
+avoid_en:
+- Using 'except you' in ways that feel like real bullying or exclusion
+- Reusing the official cinematic clip in ads without rights
+swap:
+  keep:
+  - 밝고 기대감 있는 환영 인사 톤
+  change:
+  - 환영하는 상대(신입·친구·복귀 유저)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 신입이나 새 아이템을 소개하는 장면에 밝은 톤 자막으로 얹는다.
+  example:
+    situation: 친구가 드디어 같이하자고 게임 설치 인증샷을 보냈을 때
+    text: 새로운 영웅은 언제나 환영이야!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 게임 공식 시네마틱 영상과 음성이라 그대로 쓰면 저작권은 블리자드에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 트레이서
+  works:
+  - 오버워치
+  situations:
+  - 환영
+  - 신입
+  - 게임
+  - 복귀
+  see:
+  - 박물관
+  - 웃는 영웅
+  - 소년
+  topic:
+  - 게임
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 오버워치
+  find:
+  - 오버워치 트레이서 명대사
+  - 박물관 트레일러 대사
+  - 신입 환영 게임 드립
+  - The world could always use more heroes
+variants:
+- text: 새로운 그리스 요리는 언제나 환영이야!
+  note: 오버워치 일리오스 전장에서 트레이서가 하는 공식 패러디 대사
+  src: https://namu.wiki/w/%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%84%9C(%EC%98%A4%EB%B2%84%EC%9B%8C%EC%B9%98)/%EB%8C%80%EC%82%AC
+  text_en: I always welcome new Greek food!
+  note_en: An official self-parody voice line Tracer speaks on the Ilios map

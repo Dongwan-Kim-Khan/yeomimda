@@ -1,0 +1,119 @@
+id: ounwan
+name:
+  ko: 오운완
+  en: Ounwan
+aliases:
+- 어운완
+- 오운
+- '#오운완'
+- 오늘 운동 완료
+- 오운완 인증
+kind: line
+origin:
+  region: kr
+  source: '''오늘 운동 완료'' 해시태그'
+  year: null
+  who: SNS
+  line: 오늘 운동 완료
+  look: ''
+  verified: checked
+  src: https://namu.wiki/w/%EC%98%A4%EC%9A%B4%EC%99%84
+fetch:
+  query:
+  - 오운완 뜻
+  urls:
+  - url: https://www.youtube.com/watch?v=EhNvIrIUsQk
+    start: '0:00.5'
+    end: '0:06.5'
+    note: 'MBCNEWS(공식) — MBC 뉴스투데이 앵커 화면과 "''오운완'' 유행에 헬스장 분쟁 급증" 제목 그래픽. 실제 음성: ''오운완이라고 들어보셨나요? 오늘 운동 완료라는 뜻으로
+      젊은 층 사이에 유행하는 SNS 인증인데요.'''
+  local: null
+meaning: 오늘 운동 완료 인증
+explain: '''오늘 운동 완료''를 줄인 말로, 운동을 마친 뒤 SNS에 해시태그와 함께 인증할 때 쓴다. 헬스장이나 아침 러닝을 끝낸 인증샷에 붙인다.'
+meaning_en: Short for 'today's workout done' — posting proof you exercised.
+emotion:
+- 뿌듯
+- 성실
+use_when:
+- 운동 마친 컷에 자막
+- 퇴근 후 헬스를 마치고 거울 앞에서 인증샷을 찍을 때
+- 아침 러닝을 끝내고 땀에 젖은 채 뿌듯해할 때
+- 집에서 스트레칭만 해도 오늘 운동 끝이라고 선언할 때
+use_when_en:
+- Captions on post-workout shots
+- When you take a mirror selfie after a post-work gym session
+- When you finish a morning run, sweaty and proud
+- When you declare your workout done after just stretching at home
+avoid:
+- 운동하지 않은 컷에 쓰기
+- 남의 운동 인증을 허락 없이 쓰기
+- 낱말을 풀어쓰기(약어가 핵심)
+avoid_en:
+- Using it on a shot with no workout
+- Using someone else's workout post without permission
+- Spelling out the words (the abbreviation is the point)
+swap:
+  keep:
+  - 약어
+  change:
+  - 운동 종류
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 1.5초. 운동 마친 컷 첫 박에 얹는다. 무음.
+  example:
+    situation: 헬스 3일째 인증
+    text: 오운완
+    situation_en: Gym proof, day 3
+    text_en: 오운완 (today's workout done)
+tts:
+  ok: true
+  read: '**오운완**~ / 오늘 운동 / 완료'
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people: []
+  works: []
+  situations:
+  - 운동
+  - 헬스
+  - 인증샷
+  - 꾸준함
+  - SNS
+  - 자기관리
+  - 과시
+  see:
+  - 운동
+  topic:
+  - 건강·운동
+  - 줄임말·신조어
+  find:
+  - 운동 인증
+  - 헬스장 사진
+  - 운동 끝
+  - 운동했다고 자랑
+  - 해시태그 운동
+  - 운동 기록
+  - 오늘 운동
+  - 헬스 인증
+variants:
+- text: 오늘 오운완 / 저에게 메가커피 딸기라떼 밀크프라페를 마셔도 되겠죠?
+  note: 디시 갤러리 글(제목 / 본문), 운동했으니 보상을 먹겠다는 인증
+  src: https://gall.dcinside.com/board/view/?id=jumper&no=4007118
+  best: true
+  text_en: Today's 오운완 (workout done) / So I can have a Mega Coffee strawberry latte frappe, right?
+  note_en: DC Inside post (title / body); reward after a workout
+- text: 어운완
+  note: 하루 늦게 올릴 때 쓰는 '어제 운동 완료'
+  src: https://namu.wiki/w/%EC%98%A4%EC%9A%B4%EC%99%84
+  use: false

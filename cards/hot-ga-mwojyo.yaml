@@ -1,0 +1,128 @@
+id: hot-ga-mwojyo
+name:
+  ko: 가장 쓸데없는 걱정이 연예인 걱정이다
+  en: The most pointless worry is worrying about celebrities
+aliases:
+- 연예인 걱정
+- H.O.T.가 뭐죠?
+- 수능 만점자 어록
+kind: line
+origin:
+  region: kr
+  source: 연예인 걱정을 두고 인터넷과 공부 쓴소리에서 오래 돈 말
+  year: null
+  who: null
+  line: 가장 쓸데없는 걱정이 연예인 걱정이다
+  look: 글자 한 줄 또는 공부하는 장면 위 자막.
+  verified: checked
+  src: https://namu.wiki/w/%EA%B0%80%EC%9E%A5%20%EC%93%B8%EB%8D%B0%EC%97%86%EB%8A%94%20%EA%B1%B1%EC%A0%95%EC%9D%B4%20%EC%97%B0%EC%98%88%EC%9D%B8%20%EA%B1%B1%EC%A0%95%EC%9D%B4%EB%8B%A4
+  src2: https://www.hani.co.kr/arti/society/society_general/1122962.html
+  note: 같이 이야기되는 'H.O.T.가 뭐죠?'는 수능 첫 만점자가 했다고 알려진 말인데, 본인은 방송에서 그런 말을 한 적이 없다고 했다.
+fetch:
+  query:
+  - 가장 쓸데없는 걱정 연예인 걱정
+  - H.O.T.가 뭐죠
+  urls:
+  - url: https://www.youtube.com/watch?v=oZl3eyDLdOs
+    start: '2:18.0'
+    end: '2:21.5'
+    note: 유 퀴즈 온 더 튜브(공식) — 유래 일화 클립(오승은 출연). 2:18~2:21에 자막 "그녀의 전설의 어록2 'H.O.T.가 뭐죠?'"가 뜸. 속담 문구 자체('가장 쓸데없는 걱정이
+      연예인 걱정이다')는 별도 영상 원문이 없음.
+  local: null
+meaning: 잘사는 연예인 걱정 말고 네 걱정이나 하라는 말
+explain: 연예인 걱정을 두고 인터넷에서 오래 오간 말로, 공부 쓴소리나 자기 계발 글에 자주 나온다. 형편 좋은 남을 염려할 시간에 자기 앞가림부터 하라는 뜻이다. 남 일에 과하게 마음 쓰는 사람에게
+  핀잔을 줄 때 쓴다.
+meaning_en: '''The most pointless worry is worrying about celebrities'' — they''re doing fine, so worry about your
+  own life.'
+emotion:
+- 핀잔
+- 현실 자각
+- 공부
+use_when:
+- 통장에 3천 원 남은 친구가 배우의 흥행 부진을 걱정할 때
+- 시험 전날 밤 아이돌 소속사 앞날을 한참 걱정할 때
+- 밀린 빨래를 두고 예능인의 휴식기를 안타까워할 때
+- 자취방 월세 날에 유명 유튜버 조회수를 염려할 때
+use_when_en:
+- When a friend with 3,000 won left frets over an actor's flop
+- When you worry about an idol agency the night before an exam
+- When you pity a comedian's hiatus with laundry piling up
+- When rent is due and you're worried about a YouTuber's views
+avoid:
+- 실제 만점자·연예인 실명·얼굴을 화면에 쓰기
+- 덕질하는 사람을 진짜로 깔아뭉개는 말투
+avoid_en:
+- Showing real top scorers' or celebrities' names or faces on screen
+- A tone that truly tramples on people who are fans
+swap:
+  keep:
+  - 문장 그대로(연예인 걱정)
+  - 훈계조 짧은 한 줄
+  change:
+  - '"연예인" 자리를 다른 대상으로 바꾼 변형은 문서에서 못 봄'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 연예 뉴스를 보며 심각해하는 컷 뒤에 내 통장이나 과제 화면을 붙이고 문장을 한 줄로 띄운다.
+  example:
+    situation: 기말 D-7인데 아이돌 컴백 영상 보는 나에게
+    text: 가장 쓸데없는 걱정이 연예인 걱정이다
+    situation_en: To me, watching idol comeback videos at finals D-7
+    text_en: The most pointless worry is worrying about celebrities
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 특정 연예인이나 수능 만점자의 실명·사진은 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 공부
+  - 시험
+  - 남 걱정
+  - 덕질
+  - 핀잔
+  see:
+  - 연예인
+  - 공부
+  topic:
+  - 시험
+  - 학교
+  - 말투·대사
+  find:
+  - 연예인 걱정하지 마
+  - 남 걱정할 시간에
+  - 쓸데없는 걱정
+  - 수능 만점자 어록
+  - H.O.T.
+  - 핀잔 한마디
+  - 네 걱정이나 해
+variants:
+- text: 가장 하지 말아야 할 걱정이 연예인 걱정이다
+  note: 이경규가 자기 유튜브 근황 영상에서 한 자학 개그
+  src: https://namu.wiki/w/%EA%B0%80%EC%9E%A5%20%EC%93%B8%EB%8D%B0%EC%97%86%EB%8A%94%20%EA%B1%B1%EC%A0%95%EC%9D%B4%20%EC%97%B0%EC%98%88%EC%9D%B8%20%EA%B1%B1%EC%A0%95%EC%9D%B4%EB%8B%A4
+  best: true
+  text_en: The worry you should avoid most is worrying about celebrities
+  note_en: Lee Kyung-kyu's self-deprecating joke on his YouTube
+- text: H.O.T.가 뭐죠?
+  note: 1999학년도 수능 최초 만점자의 말로 알려진 어록. 본인은 2024-01 방송에서 "그 말은 진짜 한 적이 없다, 맥락이 와전됐다"고 해명
+  src: https://www.hani.co.kr/arti/society/society_general/1122962.html
+  use: false
+- text: 제일 쓸데없는 걱정이 연예인 걱정, 류현진 제구력 걱정, 손흥민 골 결정력 걱정입니다
+  note: 김장훈이 생활고 방송이 화제가 되자 인스타그램에 올린 글
+  src: https://namu.wiki/w/%EA%B0%80%EC%9E%A5%20%EC%93%B8%EB%8D%B0%EC%97%86%EB%8A%94%20%EA%B1%B1%EC%A0%95%EC%9D%B4%20%EC%97%B0%EC%98%88%EC%9D%B8%20%EA%B1%B1%EC%A0%95%EC%9D%B4%EB%8B%A4
+  text_en: 'The most pointless worries: celebrities, Ryu Hyun-jin''s control, Son Heung-min''s finishing'
+  note_en: Kim Jang-hoon's Instagram post

@@ -1,0 +1,125 @@
+id: sweating-jordan-peele
+name:
+  ko: 땀 흘리는 조던 필
+  en: Sweating Jordan Peele
+aliases:
+- Jordan Peele Sweating
+- 땀 폭포 조던 필
+- 식은땀 짤
+kind: scene
+origin:
+  region: global
+  source: 코미디 센트럴 《Key & Peele》 시즌 3 'Browser History'
+  year: 2013
+  who: 조던 필 (Jordan Peele)
+  line: null
+  look: 조던 필이 눈을 크게 뜨고 정면을 응시한 채 얼굴 전체에 땀이 비 오듯 흐르는 GIF/짤.
+  verified: checked
+  src: https://knowyourmeme.com/memes/sweating-jordan-peele
+  src2: https://supermeme.ai/meme/sweating-bullets-meme-template
+fetch:
+  query:
+  - sweating jordan peele gif
+  - 조던 필 땀 짤
+  urls:
+  - url: https://www.youtube.com/watch?v=aLAlrw2knAM
+    start: '0:16.5'
+    end: '0:22.3'
+    note: 인터넷 기록 콩트에서 조던 필이 땀을 흘리며 앉아 있는 장면
+  - url: https://knowyourmeme.com/memes/sweating-jordan-peele
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 들킬까 봐, 큰일 날까 봐 식은땀 흘리는 짤
+explain: 미국 코미디 프로그램 《Key & Peele》의 한 콩트에서 조던 필이 눈을 크게 뜬 채 얼굴 가득 땀을 쏟는 장면이다. 숨길 것이 들통나기 직전이거나 큰 실수를 알아차려 바짝 긴장했을
+  때 쓴다.
+meaning_en: A reaction of breaking into a cold sweat over being caught or a big mistake.
+emotion:
+- 긴장
+- 불안
+- 당황
+use_when:
+- 교수님 험담을 교수님이 있는 단톡방에 보냈을 때
+- 발표 화면 공유 중에 친구의 메시지 알림이 뜰 때
+- 알바 마감 후 가게 문을 잠갔는지 기억이 안 날 때
+- 엄마가 내 방에서 택배 영수증을 들고 나올 때
+use_when_en:
+- When you send professor gossip to the chat the professor is in
+- When a friend's message pops up while you're screen sharing
+- When you can't remember if you locked the shop after your shift
+- When mom walks out of your room holding a delivery receipt
+avoid:
+- 단순 체력 운동으로 땀 흘리는 장면에 억지로 쓰기
+avoid_en:
+- Forcing it onto scenes of plain workout sweat
+swap:
+  keep:
+  - 비정상적으로 많이 흐르는 땀과 굳은 시선
+  change:
+  - 식은땀 나는 이유 자막만 교체
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 실수를 알아차리는 컷 바로 뒤에 땀 흘리는 얼굴을 붙이고, 음악을 끊어 정적을 만든다.
+  example:
+    situation: 회사 이름 안 바꾸고 다른 회사 자소서 제출함
+    text: 전송 취소 버튼 찾는 중...
+    situation_en: Sent a cover letter with another company's name in it
+    text_en: Looking for the unsend button...
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 방송 스케치 원본 GIF에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Jordan Peele
+  works:
+  - Key & Peele
+  situations:
+  - 긴장
+  - 들킴
+  - 실수
+  - 식은땀
+  - 불안
+  see:
+  - 땀
+  - 흑인 남성
+  - 눈 크게 뜬 얼굴
+  - 정색
+  topic:
+  - 코미디
+  - 예능
+  - 표정 짤
+  from:
+  - 키 앤 필
+  find:
+  - 땀 뻘뻘 흘리는 남자
+  - 식은땀 짤
+  - 들킬까 봐 긴장
+  - 땀 폭포
+  - 긴장한 얼굴
+  - 눈 휘둥그레 땀
+  - 거짓말 들킬 때
+  - 불안한 얼굴
+variants:
+- text: 'NASA when an asteroid misses Earth by 547 million miles:'
+  note: imgflip 'Sweating Jordan Peele' GIF 틀로 만든 움짤 글자
+  src: https://imgflip.com/meme/210959447/Sweating-Jordan-Peele
+  best: true
+  note_en: imgflip GIF text made with 'Sweating Jordan Peele' template
+- text: WHEN THE MATH TEACHER LOOKS AT YOUR SHEET AND SAYS 'MAKE SURE YOU LOOK CLOSELY AT QUESTION 6'
+  note: imgflip 'Jordan Peele Sweating' 틀로 만든 짤 글자, 시험지 보는 수학 선생님 앞 긴장
+  src: https://imgflip.com/meme/140580979/Jordan-Peele-Sweating
+  note_en: 'imgflip ''Jordan Peele Sweating'': math teacher checks my test'

@@ -1,0 +1,181 @@
+id: kkoma-seonjang-night-dancer
+name:
+  ko: 꼬마선장 (밤의 무희)
+  en: Boat Kid × Yoru no Odoriko
+aliases:
+- 꼬마 선장 챌린지
+- 밤의 무희 밈
+- 오라 파밍 보트 소년
+- 파쿠 잘루르 꼬마
+- Indonesian Boat Racing Kid
+- 夜の踊り子
+- Yoru no Odoriko
+- 카누 소년
+- 파추 잘루르
+- Pacu Jalur
+- 꼬마선장 밈
+- 밤의 무희 역주행
+- 아우라 파밍
+- 오라 파밍
+- 아우라 파밍 소년
+kind: scene
+origin:
+  region: global
+  source: 인도네시아 리아우 전통 보트 경주 '파쿠 잘루르' 영상(뱃머리에서 춤추며 노 젓는 박자를 맞추는 아이) + 사카낙션 '夜の踊り子'(2012)
+  year: 2026
+  who: 보트 뱃머리의 아이(꼬마선장)
+  line: null
+  look: 강 위를 달리는 긴 보트의 뱃머리에 선 아이가 선글라스·검은 옷(전통 두건)으로 무표정하게 몸을 흔들며 노 젓는 사람들을 지휘. 노 젓는 박자와 곡의 비트가 맞아떨어지게 편집
+  verified: checked
+  src: https://namu.wiki/w/%E5%A4%9C%E3%81%AE%E8%B8%8A%E3%82%8A%E5%AD%90
+  src2: https://www.jk-daily.co.kr/news/articleView.html?idxno=39605
+fetch:
+  query:
+  - 꼬마선장 밤의 무희
+  - 꼬마 선장 챌린지 밤의 무희 사카낙션
+  - Pacu Jalur boat kid aura farming
+  urls:
+  - url: https://www.youtube.com/watch?v=qmvrneJLA9k
+    start: '0:00.0'
+    end: '0:15.0'
+    note: '''Kid Dance _ Aura Farming Indonesian boat race Pacu Jalur''(17초, 비공식). 검은 전통 복장과 두건의 소년이 긴 보트 뱃머리에 서서
+      팔과 몸을 흔드는 원본 장면(0~15초).'
+  - url: https://www.youtube.com/watch?v=JJCnu5lx4TQ
+    start: null
+    end: null
+    note: 'SBS 뉴스: 보트 위 무표정 댄스 소년'
+  - url: https://www.youtube.com/watch?v=p0T-E9r9uk0
+    start: null
+    end: null
+    note: 'JTBC 사건반장: 뱃머리 보트 보이'
+  - url: https://www.youtube.com/watch?v=2I25AFSBm2g
+    start: null
+    end: null
+    note: サカナクション sakanaction(공식) — 밤의 무희 공식 MV 316s(음원). 꼬마선장 영상은 Tj8gjFf-1nw(운차피 22s, 비공식)
+  local: null
+meaning: 뱃머리 아이처럼 무표정하게 분위기를 휘어잡는 춤
+explain: 인도네시아 보트 경주에서 뱃머리에 선 아이가 춤추며 노 젓는 박자를 맞추는 영상이다. 한국에는 사카낙션의 '밤의 무희'를 입힌 판이 2026년 봄에 퍼졌다. 말없이 흐름을 이끄는 모습을
+  보여 줄 때 쓴다.
+meaning_en: 'Boat Kid: leading the rhythm and the mood with a blank face and no words.'
+emotion:
+- 여유
+- 멋짐
+- 자신감
+- 웃김
+use_when:
+- 팀플에서 말없이 앉아 있던 조원이 일을 다 끌고 갈 때
+- 바쁜 점심 주방에서 점장님이 손짓만으로 줄을 정리할 때
+- 노래방에서 한 명의 고갯짓에 다 같이 박자를 탈 때
+- 이삿날 친구 한 명이 선글라스를 끼고 짐 나르기를 지휘할 때
+use_when_en:
+- When the quiet teammate ends up steering the whole project
+- When the manager clears the lunch rush with hand signals
+- When everyone at karaoke follows one person's nod
+- When one friend in shades directs the whole move
+avoid:
+- 실존 어린이 초상·원본 영상을 그대로 쓰기
+- 원작자 URL 확인 없이 원본을 쓰기
+- 어린이를 조롱하는 연출
+avoid_en:
+- Using the real child's image or the original video as is
+- Using the original without checking the creator's URL
+- Staging that mocks the child
+swap:
+  keep:
+  - 뱃머리 아이 + 노 젓는 박자 컷
+  - 곡의 비트에 동작을 맞춤
+  change:
+  - 그 위에 붙는 자막·내 영상 장면
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 여럿이 박자를 맞추는 컷 다음에, 앞에 선 한 명이 무표정으로 팔을 젓는 직접 찍은 컷을 붙인다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-05
+risk:
+  level: high
+  note: 실존 일반인(어린이)이 나온 영상이라 얼굴은 쓰지 않는 쪽이 안전해요. 노래에도 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 사카낙션
+  - 야마구치 이치로
+  - BTS 뷔
+  - BTS 정국
+  - 카토 코나츠
+  works:
+  - 夜の踊り子(밤의 무희, 2012-08-29 싱글)
+  - sakanaction(6집)
+  - 파쿠 잘루르 보트경주 영상
+  - 2026 FIFA 월드컵 JTBC 방송
+  - TikTok 상반기 트렌드 대상 임팩트 송
+  situations:
+  - 오라 파밍
+  - 박자 맞추기
+  - 보트
+  - 노 젓기
+  - 역주행
+  - 챌린지
+  - 존재감
+  see:
+  - 아이
+  - 배
+  - 강
+  - 선글라스
+  - 보트
+  - 춤
+  topic:
+  - 틱톡 챌린지
+  - 춤
+  - 영어권 밈
+  - 노래
+  from:
+  - 사카낙션
+  - 파쿠 잘루르
+  find:
+  - 보트 위 춤추는 아이
+  - 뱃머리 꼬마
+  - 선글라스 낀 꼬마
+  - 노 젓는 박자
+  - 인도네시아 보트 경주
+  - 무표정으로 지휘
+  - 강 위 보트 영상
+  - 오라 있는 꼬마
+variants:
+- text: 꼬마선장챌린지는 안해주려나
+  note: 디시 아이돌 갤러리 글 제목, 좋아하는 가수가 챌린지를 찍어 주길 바람
+  src: https://gall.dcinside.com/mgallery/board/view/?id=twiceyou&no=3080558
+  best: true
+  text_en: Wonder if they'll do the 꼬마선장 (Boat Kid) challenge
+  note_en: DC Inside idol board title; hoping a singer films it
+- text: 'Jensen Huang AURA farming on his return to #nvidia'
+  note: 쇼츠 제목 — 젠슨 황 등장 장면에 꼬마선장 '오라 파밍'을 붙임
+  src: https://www.youtube.com/watch?v=P748k_Amsu8
+  note_en: Shorts title — 'aura farming' boat kid on Jensen Huang entry
+- text: BTS 뷔·정국의 멕시코 콘서트 재현
+  note: 2026년 5월 콘서트에서 이 밈을 따라 함
+  src: https://namu.wiki/w/%E5%A4%9C%E3%81%AE%E8%B8%8A%E3%82%8A%E5%AD%90
+  use: false
+- text: '야마구치 이치로 본인 참여: 카누 소년 모자 따라 입고 라이브, 카토 코나츠와 노 젓기 촬영'
+  note: 원곡자도 밈에 동참
+  src: https://namu.wiki/w/%E5%A4%9C%E3%81%AE%E8%B8%8A%E3%82%8A%E5%AD%90
+  use: false
+- text: JTBC 월드컵 노르웨이-세네갈 경기 후 엔딩곡
+  note: 노르웨이 응원단이 노 젓는 동작을 하는 데 맞춘 선곡으로 짐작됨
+  src: https://namu.wiki/w/%E5%A4%9C%E3%81%AE%E8%B8%8A%E3%82%8A%E5%AD%90
+  use: false
+- text: 꼬마선장 노래 개좋네 뒤늦게 챌린지도 보고있음
+  note: 디시 갤러리 글 제목, 밈으로 노래를 알게 된 반응
+  src: https://gall.dcinside.com/mini/board/view/?id=no3miggi33&no=502864
+  text_en: The 꼬마선장 (Boat Kid) song is so good; I'm watching the challenges late
+  note_en: DC gallery title; found the song through the meme

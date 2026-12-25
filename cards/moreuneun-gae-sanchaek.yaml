@@ -1,0 +1,122 @@
+id: moreuneun-gae-sanchaek
+name:
+  ko: 모르는 개 산책
+  en: null
+aliases:
+- 모르는개산책
+- 모르는 게 상책 말장난
+kind: line
+origin:
+  region: kr
+  source: '''모르는 게 상책''을 비튼 말장난 (2026년 여름 다시 유행)'
+  note: 남의 개에게 다가갈 때는 보호자에게 먼저 물어봐야 한다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/196
+fetch:
+  query:
+  - 모르는 개 산책
+  urls:
+  - url: https://www.youtube.com/watch?v=zYVI1uLWtzI
+    start: '0:10.5'
+    end: '0:24.0'
+    note: 박우진 wootube [ENG] '반려견 두 마리 집사 박우진의 모르는 개 산책' (13분 40초). 자막 0:11.5 '오늘의 컨셉은 모르는 개 산책입니다' ~ 0:23 '모르는 개
+      산책.
+  local: null
+meaning: '''모르는 게 상책''의 ''게''를 ''개''로 바꾼 말장난'
+explain: '''모르는 게 상책''에서 한 글자만 바꾼 농담이다. 예전부터 있었는데 2026년 여름 밸런스 게임 선택지로 다시 돌았다. 길에서 만난 남의 강아지와 잠깐 놀고 자랑하거나, 모르는 척
+  넘어가고 싶을 때 쓴다.'
+meaning_en: 'Pun: ''walking a dog you don''t know'' sounds like ''ignorance is the best policy'' in Korean.'
+emotion:
+- 말장난
+- 능청
+use_when:
+- 친척이 시험 점수를 물어 딴청을 부릴 때
+- 한강에서 만난 남의 강아지와 한참 놀았을 때
+- 친구 싸움에 누구 편이냐고 물을 때
+- 강아지는 키우고 싶은데 형편이 안 될 때
+use_when_en:
+- When a relative asks about your grades and you play dumb
+- When you spent ages playing with a stranger's dog by the river
+- When friends ask whose side you're on
+- When you want a dog but can't keep one
+avoid:
+- 강아지가 실제로 위험한 장면에 쓰기
+- '''모르는 게 상책'' 말장난 맥락 없이 쓰기'
+- 설명 자막이 길게 붙기(한 줄로 끝)
+avoid_en:
+- Using it on scenes where a dog is really in danger
+- Using it without the 'ignorance is the best policy' pun context
+- Adding a long explanation caption (keep it to one line)
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 곤란한 질문 컷 뒤에 처음 보는 강아지와 걷는 컷을 붙이고 여섯 글자만 띄운다.
+  example:
+    situation: 모르는 척이 답일 때
+    text: 모르는 개 산책
+    situation_en: When playing dumb is the answer
+    text_en: 모르는 개 산책 (walking a dog I don't know = ignorance is best)
+tts:
+  ok: true
+  read: 모르는 / **개** / 산책~
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-8
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박우진
+  works:
+  - 박우진의 반려견 산책기
+  situations:
+  - 밸런스게임
+  - 강아지
+  - 말장난
+  - 책임 없는 즐거움
+  - 반려견
+  - 한강공원
+  - 속담 패러디
+  see:
+  - 강아지
+  - 산책
+  - 동물
+  topic:
+  - 동물
+  - 줄임말·신조어
+  - 인터넷 문화
+  find:
+  - 모르는 강아지 산책
+  - 속담 말장난
+  - 모르는 게 상책
+  - 밸런스 게임 선택지
+  - 개 바꿔 쓴 속담
+  - 낯선 강아지
+  - 웃긴 한 줄
+  - 여름 유행 드립
+variants:
+- text: 이게 모르는개 산책 이라는거냐?
+  note: 유튜브 영상 제목, 낯선 개와 걷는 상황
+  text_en: So this is what 'walking a dog you don't know' means?
+  note_en: YouTube title about walking a strange dog
+  src: https://www.youtube.com/watch?v=dF7mrsM6F-E
+  best: true
+- text: 모르는 게 상책이고 모르는 개 산책이다 🐶
+  note: 유튜브 영상 제목, 처음 보는 개 산책 알바
+  text_en: Not knowing is best, and a dog you don't know is for walking 🐶
+  note_en: 'YouTube title: a dog-walking job'
+  src: https://www.youtube.com/watch?v=yuVEBar00ak

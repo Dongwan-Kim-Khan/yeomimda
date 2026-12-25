@@ -1,0 +1,136 @@
+id: kylo-ren-more
+name:
+  ko: 카일로 렌 MORE! (더!)
+  en: Kylo Ren's MORE!
+aliases:
+- 카일로 렌 더
+- MORE MORE 스타워즈
+- 모어 밈
+kind: scene
+origin:
+  region: global
+  source: '스타워즈: 라스트 제다이 (Star Wars: The Last Jedi)'
+  year: 2017
+  who: 카일로 렌 (애덤 드라이버)
+  line: MORE! (더!)
+  look: 붉은 조명과 어두운 함교 안에서 검은 옷을 입은 카일로 렌이 눈을 부라리며 목청껏 'MORE!'라고 두 번 절규하는 클로즈업 장면.
+  verified: checked
+  src: https://namu.wiki/w/%EC%B9%B4%EC%9D%BC%EB%A1%9C%20%EB%A0%8C
+  src2: https://www.memish.app/dictionary/kylo-ren-more
+fetch:
+  query:
+  - Kylo Ren MORE Star Wars Last Jedi
+  - 카일로 렌 MORE 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=xrg-RgF5F8o
+    start: '0:02.5'
+    end: '0:08.0'
+    note: frames / high
+  local: null
+meaning: 만족 못 하고 '더!'를 외치며 폭주하는 장면
+explain: '영화 ''스타워즈: 라스트 제다이''에서 카일로 렌이 붉은 함교에서 ''MORE!''라고 소리치는 장면이다. 영화 상황과 상관없이, 아무리 받아도 모자라다는 뜻으로 떼어 쓴다. 뭔가를
+  더 내놓으라고 조를 때 쓴다.'
+meaning_en: Kylo Ren screaming 'MORE!' — a wild demand for more and more.
+emotion:
+- 분노
+- 절규
+- 폭주
+- 집착
+use_when:
+- 치킨을 두 마리 시켰는데 순식간에 사라졌을 때
+- 교수님이 참고 문헌을 더 찾아오라고 할 때
+- 강아지가 간식 봉지를 든 손만 계속 쳐다볼 때
+- 드라마가 결정적 장면에서 끝나 다음 화를 당장 틀 때
+use_when_en:
+- When two boxes of chicken disappear in minutes
+- When the professor keeps demanding more sources
+- When the dog won't stop staring at the treat bag
+- When an episode ends on a cliffhanger and you hit next
+avoid:
+- 조용하고 차분한 감동 장면
+- 실제 피해 호소 콘텐츠
+avoid_en:
+- Quiet, calm, touching scenes
+- Content where someone is reporting real harm
+swap:
+  keep:
+  - 1차 'MORE!' → 2차 더 큰 'MORE!' 고조
+  - 애덤 드라이버 절규 클로즈업
+  change:
+  - 원하는 대상(치즈·조회수·토큰·야근·수정)
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 적당히 받은 컷 바로 뒤에 붙이고, 'MORE!' 소리에 맞춰 글자를 두 번 크게 키운다.
+  example:
+    situation: 피드백 5차까지 갔는데 '조금 더 센스 있게' 들었을 때
+    text: MORE! 수정 MORE!
+    situation_en: Feedback round 5, told 'a bit more flair'
+    text_en: MORE! Revisions, MORE!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 디즈니와 루카스필름에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Kylo Ren
+  - Adam Driver
+  - 카일로 렌
+  - 애덤 드라이버
+  works:
+  - '스타워즈: 라스트 제다이'
+  situations:
+  - 분노폭주
+  - 끝없는요구
+  - 수정지옥
+  - 도파민
+  - 과장절규
+  see:
+  - 검은 옷
+  - 함교
+  - 분노한 얼굴
+  topic:
+  - 영화
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 스타워즈
+  find:
+  - 소리 지르는 악당
+  - 더 달라고 외치기
+  - 눈 부릅뜬 남자
+  - 폭주하는 사람
+  - 광기 어린 표정
+  - 더 더 하고 외치기
+  - 검은 옷 악당
+  - 끝없는 요구
+variants:
+- text: 18 year old me after getting clothes on Christmas
+  note: '틱톡: ''10살 때 옷 선물 받은 나''(아나킨 I hate them) 다음 장면에 카일로 렌 MORE를 붙인 영상 자막'
+  src: https://knowyourmeme.com/memes/anakin-i-hate-them-kylo-ren-more-more
+  best: true
+  note_en: 'TikTok text: Kylo Ren MORE after an Anakin ''I hate them'' bit'
+- text: MORE! / MORE!
+  note: 해외 밈 템플릿 반복 외침
+  src: https://www.memish.app/dictionary/kylo-ren-more
+  use: false
+- text: Kylo wants more mayonnaise
+  note: 'Know Your Meme 영상 목록: MORE 장면에 마요네즈를 붙인 편집 영상 제목'
+  src: https://knowyourmeme.com/memes/kylo-rens-more-more
+  note_en: 'Know Your Meme video list: edit title, mayonnaise on the MORE scene'
+- text: Kylo Ren wants more chocolate
+  note: 'Know Your Meme 영상 목록: 초콜릿을 더 달라는 편집 영상 제목'
+  src: https://knowyourmeme.com/memes/kylo-rens-more-more
+  note_en: 'Know Your Meme video list: edit title asking for more chocolate'

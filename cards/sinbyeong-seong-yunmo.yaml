@@ -1,0 +1,122 @@
+id: sinbyeong-seong-yunmo
+name:
+  ko: 성윤모 (이병 성윤모 관등성명)
+  en: Seong Yun-mo (New Recruit)
+aliases:
+- 성윤모
+- 이병 성윤모
+- 개폐급 성윤모
+- 관심병사 성윤모
+kind: scene
+origin:
+  source: 장삐쭈 유튜브 애니메이션 신병 - 보직 편 (MOS 8)
+  year: 2019
+  who: 성윤모
+  line: 성윤모! / 이병.. 성윤모.. / 관등성명 똑바로 안 대!!!
+  look: 선임의 폭발에도 멍하고 묘한 표정으로 "이병... 성윤모..."만 힘없이 반복해 보는 사람 속을 뒤집는 장면.
+  verified: checked
+  src: https://namu.wiki/w/%EC%84%B1%EC%9C%A4%EB%AA%A8
+  src2: https://enews.imbc.com/News/RetrieveNewsInfo/356693
+fetch:
+  query:
+  - 신병 성윤모 관등성명
+  - 이병 성윤모
+  urls:
+  - url: https://www.youtube.com/watch?v=R1t4Vpi_HTM
+    start: '2:21.8'
+    end: '2:29.3'
+    note: subs / mid
+  local: null
+meaning: 아무리 말해도 안 통하는 속 터지는 신병
+explain: 장삐쭈의 애니메이션 '신병'에 나오는 캐릭터다. 선임이 폭발해도 멍한 얼굴로 '이병 성윤모'만 힘없이 되풀이한다. 드라마에서도 손꼽는 빌런으로 그려졌다. 몇 번을 설명해도 영혼 없는 대답만
+  돌아올 때 쓴다.
+meaning_en: A hopeless recruit who never gets it
+emotion:
+- 분노유발
+- 답답
+- 황당
+- 웃김
+use_when:
+- 조원에게 마감을 세 번 알려 줬는데 언제까지냐고 또 물을 때
+- 알바 후임이 방금 알려 준 계산법을 처음 듣는 표정을 지을 때
+- AI에게 빼 달라고 한 문장이 고칠 때마다 다시 나올 때
+- 동생에게 양말을 뒤집어 벗지 말라고 해도 대답만 할 때
+use_when_en:
+- When a teammate asks the deadline after being told three times
+- When the new hire looks blank at what you just showed
+- When AI keeps putting back the sentence you asked it to remove
+- When your sibling says okay and leaves socks inside out again
+avoid:
+- 실제 관심병사·정신건강 문제 조롱
+avoid_en:
+- Mocking real struggling soldiers or mental health problems
+swap:
+  keep:
+  - 힘 빠진 "이병... 성윤모..." 말투
+  - 선임의 절규 대비
+  change:
+  - 이름·역할
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 긴 설명 컷 뒤에 소리를 모두 죽이고 멍한 얼굴에 느린 대답 자막만 띄운다.
+  example:
+    situation: 프롬프트 5번 고쳐 줬는데 똑같이 틀리는 AI
+    text: 똑바로 안 해!! / 죄송..합니다..
+    situation_en: AI repeats the same mistake after 5 prompt fixes
+    text_en: Do it properly!! / S-sorry..
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 장삐쭈 공식 애니메이션이에요. 실존 인물을 가리키거나 괴롭히는 데 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 성윤모
+  - 장삐쭈
+  works:
+  - 신병(장삐쭈)
+  - 신병(드라마)
+  situations:
+  - 답답
+  - 고문관
+  - 폐급
+  - 관등성명
+  - 조별과제
+  see:
+  - 군인
+  - 이병
+  - 신병
+  topic:
+  - 군대
+  - 애니·만화
+  - 유튜버·스트리머
+  from:
+  - 신병
+  - 장삐쭈
+  find:
+  - 말 안 통하는 후임
+  - 멍한 표정 신병
+  - 고문관
+  - 관등성명 반복
+  - 선임 속 뒤집는 후임
+  - 폐급 이병
+  - 답답한 신병
+variants:
+- text: 진짜 개폐급짓하거나, 신병 성윤모급 아니면 안쫒아냄.
+  note: 네이트판 글. 알바 후기에서 '최악으로 일 못하는 사람'의 기준으로 씀
+  src: https://pann.nate.com/talk/374318752
+  best: true
+  text_en: Unless you act truly useless or are 신병 성윤모 (hopeless recruit) level, they won't kick you out.
+  note_en: 'Nate Pann post: benchmark for the worst worker in a job review'

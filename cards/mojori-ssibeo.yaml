@@ -1,0 +1,107 @@
+id: mojori-ssibeo
+name:
+  ko: 금이빨 빼고 모조리 씹어 먹어 줄게
+  en: I'll chew you up, everything but the gold teeth. (The Man from Nowhere)
+aliases:
+- 모조리 씹어 먹어 줄게
+- 충치가 몇 개냐
+- 아저씨 원빈 금이빨
+- 원빈 씹어먹어줄게
+kind: scene
+origin:
+  region: kr
+  source: 아저씨 (영화) 악당들 앞에 선 차태식
+  year: 2010
+  who: 차태식(원빈 분)
+  line: 금이빨 빼고 모조리 씹어 먹어 줄게.
+  look: 회색 배경에서 정면을 응시하던 남자가 점점 이를 드러내며 낮게 말하는 클로즈업
+  verified: checked
+  src: http://www.newspim.com/news/view/20160512000413
+  src2: https://m.blog.naver.com/happy_pj/224517150920
+fetch:
+  query:
+  - 아저씨 금이빨 빼고 모조리 씹어 먹어 줄게
+  urls:
+  - url: https://www.youtube.com/watch?v=MtumbP83UPE
+    start: '0:05.8'
+    end: '0:13.7'
+    note: 원빈이 정면 클로즈업에서 '금이빨 빼고 모조리 씹어 먹어 줄게'라고 말하는 장면
+  local: null
+meaning: 낮게 깔린 목소리로 던지는 섬뜩한 협박
+explain: 영화 〈아저씨〉(2010)에서 차태식(원빈)이 "충치가 몇 개냐"에 이어 내뱉은 협박이다. 조용히 가라앉은 목소리로 전부 가만두지 않겠다는 뜻을 전한다. 평소와 다른 서늘한 말투로 큰소리를
+  칠 때 쓴다.
+meaning_en: A chilling threat delivered in a low, calm voice.
+emotion:
+- 섬뜩
+- 협박
+- 과장
+use_when:
+- 밤새 시험공부한 친구가 "내일 시험 다 찢어 놓는다"고 선언할 때
+- 친구가 먹다 남긴 치킨을 노릴 때
+- 조별과제 무임승차한 팀원에게 마감을 경고할 때
+- 게임에서 지던 팀이 마지막 판에 반드시 이기겠다고 할 때
+use_when_en:
+- When a friend who stayed up studying vows to crush tomorrow's exam
+- When you eye the chicken a friend left unfinished
+- When you warn a freeloading teammate about the deadline
+- When a losing team swears to win the final round
+avoid:
+- 실제 협박이나 폭력 사건 영상
+- 광고·공모전에 원본 장면 그대로 쓰기
+avoid_en:
+- Videos about real threats or violence
+- Using the original movie scene as-is in ads or contests
+swap:
+  keep:
+  - 낮고 느린 말투
+  - 정면을 응시하는 클로즈업
+  change:
+  - 씹어 먹을 대상
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 4~8초, 원래 소리 그대로. 마지막 한 마디는 대사가 끝날 때까지 자르지 않는다.
+  example:
+    situation: 밤샘 공부한 친구가 내일 시험을 두고 한마디 할 때
+    text: 금이빨 빼고 모조리 씹어 먹어 줄게
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 원빈
+  works:
+  - 아저씨
+  situations:
+  - 협박
+  - 각오
+  - 과장
+  - 경고
+  see:
+  - 남자 얼굴 클로즈업
+  - 회색 벽
+  - 정면 응시
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 아저씨
+  find:
+  - 원빈 정면 클로즈업
+  - 금이빨 빼고
+  - 충치가 몇 개냐
+  - 씹어 먹어 줄게
+  - 아저씨 명대사

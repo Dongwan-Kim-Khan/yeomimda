@@ -1,0 +1,114 @@
+id: eomgeunjin
+name:
+  ko: 엄근진
+  en: Eom-geun-jin (Strict, Solemn, Serious)
+aliases:
+- 엄격 근엄 진지
+- 엄격 진지 근엄
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 게시물 〈교도소 일기〉
+  year: 2015
+  who: 디시인사이드 연재 만화 속 기동대원
+  line: null
+  look: 딱딱하게 정색한 인물 주변에 (엄격), (근엄), (진지) 글씨를 띄워 강조한 모습
+  verified: web
+  src: https://namu.wiki/w/%EC%97%84%EA%B2%A9%20%EA%B7%BC%EC%97%84%20%EC%A7%84%EC%A7%80
+  src2: https://librewiki.net/wiki/%EC%97%84%EA%B7%BC%EC%A7%84
+fetch:
+  query:
+  - 엄근진 뜻
+  - 엄격 근엄 진지 유래
+  urls: []
+  local: null
+meaning: 엄격하고 근엄하고 진지한 태도를 줄인 말
+explain: 2014년 국내야구 갤러리의 '엄격 진지'에서 출발해, 2015년 주식 갤러리에 올라온 만화 〈교도소 일기〉에서 벌점 스티커를 붙이려는 대원들 장면과 맞물려 퍼졌다. 사소한 일에 지나치게
+  굳어 있는 사람을 꼬집거나, 반대로 진지한 분위기를 일부러 과장해 웃길 때 쓴다.
+meaning_en: A short form of 'strict, solemn, serious,' used to tease someone being overly intense about something
+  trivial or to exaggerate a stiff mood for laughs.
+emotion:
+- 진지
+- 정색
+- 놀림
+- 딱딱함
+use_when:
+- 점심 메뉴 고르다 친구가 장문의 비교표를 올렸을 때
+- 게임 친선전인데 팀원이 회의처럼 작전을 브리핑할 때
+- 동아리 단체 사진에서 혼자만 증명사진 표정으로 찍혔을 때
+- 회사 메신저에서 늘 농담하던 선배가 갑자기 마침표까지 찍어 보낼 때
+- 고양이가 간식 통 앞에서 미동도 없이 정색하고 쳐다볼 때
+use_when_en:
+- When a friend sends a full comparison chart just to pick lunch
+- When a teammate treats a casual game match like a war room briefing
+- When one person poses like an ID photo in a club group shot
+- When a normally joking senior suddenly types with stiff periods in chat
+- When a cat stares dead-serious in front of the treat jar without moving
+avoid:
+- 조문이나 공식 사과문처럼 정말 무거운 글
+- 부당한 처우를 호소하는 진지한 상담 대화
+avoid_en:
+- Genuinely heavy messages such as condolences or official apologies
+- Serious counseling conversations reporting unfair treatment
+swap:
+  keep:
+  - 세 낱말을 끊어 부르는 리듬
+  - 과장된 엄숙함
+  change:
+  - 진지해진 사소한 상황
+  - 궁서체 자막 꾸밈
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 말풍선이나 화면 자막에 '(엄격) (근엄) (진지)'를 0.5초 간격으로 띄워 넣으면 리듬이 산다.
+  example:
+    situation: 라면 물 올리는 양까지 저울로 재는 자취생을 볼 때
+    text: 라면 끓이는데 왜 이렇게 엄근진이야
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 말 자체는 편하게 쓸 수 있지만, 원본 만화 그림은 작성자 허락 없이 쓰기 어려워요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 교도소 일기
+  situations:
+  - 과몰입
+  - 정색
+  - 훈수
+  - 분위기 반전
+  see:
+  - 글자 자막
+  - 딱딱한 표정
+  - 만화 컷
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 말투·대사
+  - 친구
+  from:
+  - 교도소 일기
+  find:
+  - 엄격 근엄 진지 줄임말
+  - 지나치게 진지한 사람 놀리는 말
+  - 정색한 표정 세 글자 밈
+  - 과몰입 분위기 꼬집는 신조어
+  - 솔직히 말해서 대신 쓰는 말
+variants:
+- text: 엄근진 빨고
+  note: '''솔직히 말해서''라는 뜻으로 쓰는 말투'
+  src: https://namu.wiki/w/%EC%97%84%EA%B2%A9%20%EA%B7%BC%EC%97%84%20%EC%A7%84%EC%A7%80
+  text_en: Putting on the strict-solemn-serious face
+  note_en: Used to mean 'honestly speaking'

@@ -1,0 +1,111 @@
+id: dugeun-eojil
+name:
+  ko: 두근 어질
+  en: Kyu-kurarin
+aliases:
+- 큐쿠라린
+- きゅうくらりん
+- Kyu-kurarin
+kind: sound
+origin:
+  region: global
+  source: 이요와(いよわ) · 카후(可不) 〈きゅうくらりん〉
+  year: 2021
+  who: 이요와(작사·작곡), 카후(보컬)
+  line: 두근 어질
+  look: 파스텔 톤 분홍 배경 위에 캐릭터 그림이 여러 겹 겹쳐 움직이는 뮤직비디오 연출
+  verified: checked
+  src: https://namu.wiki/w/%EB%91%90%EA%B7%BC%20%EC%96%B4%EC%A7%88
+  src2: https://www.youtube.com/watch?v=2b1IexhKPz4
+fetch:
+  query:
+  - 두근 어질
+  - きゅうくらりん いよわ
+  urls:
+  - url: https://www.youtube.com/watch?v=2b1IexhKPz4
+    start: '0:48.0'
+    end: '0:53.0'
+    note: 공식 MV에서 인물 그림이 여러 겹으로 겹쳐 나오는 구간
+  local: null
+meaning: 밝고 귀여운데 어딘가 불안한 분위기의 음성 합성 곡
+explain: 일본 작곡가 이요와가 2021년 8월 공개한 음성 합성 곡의 한국어 제목이다. 귀엽고 화사한데 어딘가 병든 듯한 분위기와 인물이 여러 겹 겹치는 MV 연출로 알려졌다. 겉은 밝은데 속은
+  불안하고 어지러운 장면을 꾸밀 때 쓴다.
+meaning_en: A 2021 Japanese vocal synth track by Iyowa feat. KAFU, known for contrasting bright pastel visuals with
+  an unsettling undertone.
+emotion:
+- 반전
+- 중독성
+- 불안함
+use_when:
+- 겉보기엔 아기자기하지만 속내는 멘붕인 일상 반전 숏폼을 꾸밀 때
+- 리듬게임·서브컬처 팬아트나 캐릭터 애니메이션 패러디를 만들 때
+- 겹치는 인물 구도로 혼란스럽거나 어지러운 기분을 표현할 때
+- 과제·마감 직전 겉으론 웃고 있지만 머릿속이 복잡한 상황을 담을 때
+use_when_en:
+- When making a cute-on-the-outside, panicked-on-the-inside short clip
+- When creating rhythm-game or anime character fan animations
+- When using layered character silhouettes to show dizziness or stress
+- When capturing smiling through exam-week chaos
+avoid:
+- 자살·우울을 연상시키는 소재를 가볍게 다루거나 장난으로 소비하기
+- 원곡 음원이나 MV 화면을 허락 없이 상업 영상에 그대로 쓰기
+avoid_en:
+- Trivializing themes of suicide or severe distress for laughs
+- Using the copyrighted audio or MV footage in commercial videos without permission
+swap:
+  keep:
+  - 파스텔 톤 겹침 연출과 빠른 경쾌한 리듬
+  change:
+  - 패러디할 캐릭터와 반전 상황
+edit:
+  layout: audio_only
+  sec: 5.0
+  audio: original
+  note: 밝은 색감으로 시작해 박자에 맞춰 인물 레이어를 겹치면 원곡 연출 느낌이 산다.
+  example:
+    situation: 발표 5분 전 침착하게 웃으며 대본을 보는 내 머릿속
+    text: 두근 어질
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 음원과 뮤직비디오 영상의 저작권은 원작자인 이요와 측에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이요와
+  - 카후
+  works:
+  - 두근 어질(きゅうくらりん)
+  - 프로젝트 세카이 컬러풀 스테이지! feat.하츠네 미쿠
+  situations:
+  - 반전
+  - 서브컬처
+  - 리듬게임
+  - 어지러움
+  - 패러디
+  see:
+  - 분홍 배경
+  - 단발 캐릭터
+  - 겹쳐진 그림
+  topic:
+  - 노래
+  - 게임
+  - 영어권 밈
+  - 일본 밈
+  from:
+  - 보컬로이드
+  - 프로젝트 세카이
+  find:
+  - 핑크 배경 캐릭터 겹치는 일본 노래
+  - 이요와 카후 곡
+  - 프세카 어나더 보컬 인기곡
+  - 귀여운데 무서운 반전 노래

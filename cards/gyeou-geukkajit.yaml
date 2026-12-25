@@ -1,0 +1,131 @@
+id: gyeou-geukkajit
+name:
+  ko: 겨우 그까짓 힘으로 감히
+  en: With that puny strength, you dare
+aliases:
+- 겨우 그까짓 힘으로
+- 라마트라 궁극기 대사
+- 그까짓 힘으로 으어억
+kind: line
+origin:
+  region: kr
+  source: '극장판 짱구는 못말려: 폭풍을 부르는 석양의 떡잎마을 방범대 (한국어 더빙)'
+  year: null
+  who: 저스티스 러브 시장 (한국어 더빙 성우 강구한)
+  line: 겨우 그까짓 힘으로 감히...! 어어어어억~!!!
+  look: 원판 대사는 '그런 약한 힘으로 이 나를…!'
+  verified: web
+  src: https://namu.wiki/w/%EA%B2%A8%EC%9A%B0%20%EA%B7%B8%EA%B9%8C%EC%A7%93%20%ED%9E%98%EC%9C%BC%EB%A1%9C%20%EA%B0%90%ED%9E%88
+fetch:
+  query:
+  - 겨우 그까짓 힘으로 감히 짱구 더빙
+  - 석양의 떡잎마을 방범대 대사
+  urls: []
+  local: null
+meaning: 약한 힘으로 덤비는 상대에게 호통치는 대사
+explain: 짱구 극장판 '석양의 떡잎마을 방범대' 더빙 대사를 유튜버 뒷목잡는맹꽁이방이 오버워치 2 밈으로 다시 만들었다. 원래 대사와는 조금 다르며, 만만한 공격을 비웃듯 크게 외칠 때 쓴다.
+meaning_en: '''With such puny strength, how dare you!'' — an over-acted dub line shouted at a weak attack'
+emotion:
+- 분노
+- 과장
+use_when:
+- 다섯 살 조카가 솜주먹으로 도전장을 내밀었을 때
+- 모기약 한 번에 안 죽고 다시 날아온 모기를 볼 때
+- 알람 소리 따위에 지지 않겠다며 이불을 끌어당길 때
+- 쪽지시험 하나가 내 학점을 흔들려고 할 때
+use_when_en:
+- When your five-year-old nephew challenges you with tiny fists
+- When a mosquito survives the spray and comes back
+- When you refuse to lose to a mere alarm
+- When one pop quiz dares to threaten your GPA
+avoid:
+- 방송·더빙 원본을 길게 쓰기(저작권)
+- 원판 대사('그런 약한 힘으로…')와 섞어 쓰기
+- 진짜 약자를 괴롭히는 상황에 쓰기
+avoid_en:
+- Using the original broadcast or dub at length (copyright)
+- Mixing it up with the original line ('그런 약한 힘으로…')
+- Situations of bullying someone who is truly weak
+swap:
+  keep:
+  - 비명 같은 '어어어억~'
+  change:
+  - 상황 영상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 작은 공격이 닿는 순간 멈추고 문구를 흔들며 띄운 뒤, 비명 '어어어억'에서 화면을 날린다.
+  example:
+    situation: 알람 5개를 이기고 잠듦
+    text: 겨우 그까짓 힘으로 감히...!
+    situation_en: Fell asleep, beating 5 alarms
+    text_en: With that puny strength, you dare...!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 애니메이션 장면과 더빙에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 강구한(성우)
+  - 저스티스 러브 시장
+  - 라마트라
+  - 뒷목잡는맹꽁이방
+  works:
+  - '극장판 짱구는 못말려: 폭풍을 부르는 석양의 떡잎마을 방범대'
+  - 오버워치 2
+  situations:
+  - 패배 플래그
+  - 도발하다 당함
+  - 낙사
+  - 허세
+  - 좌절
+  - 비명
+  - 성우 개그
+  - 오버워치
+  see:
+  - 애니 캐릭터
+  - 로봇
+  - 쓰러진 남자
+  topic:
+  - 게임
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 짱구는 못말려
+  - 오버워치
+  find:
+  - 그까짓 힘으로 감히
+  - 열연 더빙 대사
+  - 약한 힘으로 이 나를
+  - 오버워치 궁극기 대사
+  - 화나서 외치는 악당
+  - 괴로워하는 성우 연기
+  - 궁극기 외치기
+  - 분노 더빙
+variants:
+- text: 겨그힘감 써봤다가 800피 된거보고
+  note: '디시 오버워치2 갤러리 글 제목: 줄임말 ''겨그힘감''을 라마트라(궁극기) 대신 씀'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=overwatch2&no=185002
+  best: true
+  text_en: Tried 겨그힘감 (the 'puny strength' ultimate) and saw it at 800 HP
+  note_en: DC Overwatch 2 title; abbreviation used for Ramattra's ult
+- text: 겨우 그까짓 궁극기로 감히...!
+  note: 유튜버 뒷목잡는맹꽁이방이 라마트라를 플레이하다 죽을 위기에 외친 변형
+  src: https://namu.wiki/w/%EA%B2%A8%EC%9A%B0%20%EA%B7%B8%EA%B9%8C%EC%A7%93%20%ED%9E%98%EC%9C%BC%EB%A1%9C%20%EA%B0%90%ED%9E%88
+  text_en: With that puny ultimate, you dare...!
+  note_en: Variant shouted by a YouTuber about to die playing Ramattra
+- text: (라마트라 궁극기 시전 대사가 '겨우 그까짓 힘으로 감히!'로 바뀜)
+  note: 2024년 4월 2일 오버워치 2 만우절 이벤트 한정
+  src: https://namu.wiki/w/%EA%B2%A8%EC%9A%B0%20%EA%B7%B8%EA%B9%8C%EC%A7%93%20%ED%9E%98%EC%9C%BC%EB%A1%9C%20%EA%B0%90%ED%9E%88
+  use: false

@@ -1,0 +1,105 @@
+id: geunde-ije-mwoham
+name:
+  ko: 근데 이제 뭐함?
+  en: Okay, but what do we do now?
+aliases:
+- 근데 이제 뭐함
+- 喝(갈)!
+- 크으으으~~
+- 이대로만 갑시다!!
+- 자고로 신앙이란
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 가디언 테일즈 마이너 갤러리의 혹성탈출 장면 짜깁기 만화 (2021년 5월)
+  year: 2021
+  who: 머리 봉합된 오랑우탄(혹성탈출 짤)
+  line: 근데 이제 뭐함?
+  look: 모두가 들떠 찬양할 때 한 명이 찬물을 끼얹는 댓글 한 줄, 또는 만화 컷 템플릿.
+  verified: web
+  src: https://namu.wiki/w/%EA%B7%BC%EB%8D%B0%20%EC%9D%B4%EC%A0%9C%20%EB%AD%90%ED%95%A8
+  src2: https://gall.dcinside.com/mgallery/board/view/?id=guardiantales&no=2332176
+fetch:
+  query:
+  - 근데 이제 뭐함 오랑우탄
+  - 가테갤 시즌3 만화
+  urls: []
+  local: null
+meaning: 큰일이 끝난 뒤 할 게 없는 현실을 짚는 말
+explain: 가디언 테일즈 마이너 갤러리에 올라온 혹성탈출 장면 짜깁기 만화에서 오랑우탄이 던지는 대사다. 다들 업데이트 예고에 열광한 뒤의 허전함을 건드리며, 들뜬 일이 지나가 공백이 왔을 때 쓴다.
+meaning_en: '''So... what do we do now?'' — said when the excitement is over and nothing is left to do'
+emotion:
+- 현타
+- 허무
+- 냉소
+- 웃김
+use_when:
+- 수강신청에 성공해 소리를 지른 지 십 분 지났을 때
+- 전역 축하 파티가 끝나고 다음 날 아침을 맞았을 때
+- 몇 달 모은 돈으로 새 노트북을 사고 상자를 다 뜯었을 때
+- 방학 첫날 낮 두 시에 천장만 보고 있을 때
+use_when_en:
+- Ten minutes after cheering for winning course registration
+- The morning after your military discharge party
+- After unboxing the laptop you saved months for
+- At 2 p.m. on day one of break, staring at the ceiling
+avoid: []
+swap:
+  keep:
+  - '''근데 이제 뭐함?'' 짧은 의문형'
+  change:
+  - 세트 대사(크으으으~, 갈!, 이대로만 갑시다)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 환호하는 컷을 길게 보여 준 뒤 소리를 뚝 끊고 한 명의 무표정 얼굴에 이 대사를 올린다.
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 원작 만화를 패러디한 컷을 쓰면 영화·게임 이미지 저작권에 주의하세요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 근데 이제 뭐함?
+  note: 기본형. 들뜬 분위기나 업데이트 직후 찬물을 끼얹는 댓글.
+  src: https://namu.wiki/w/%EA%B7%BC%EB%8D%B0%20%EC%9D%B4%EC%A0%9C%20%EB%AD%90%ED%95%A8
+  use: false
+- text: 크으으으~~ / 喝(갈)!!!!!!! / 이대로만 갑시다!! / 자고로 '신앙'이란..!!
+  note: 원본 가테갤 만화에서 세트로 함께 소비되는 대표 밈 대사들.
+  src: https://namu.wiki/w/%EA%B7%BC%EB%8D%B0%20%EC%9D%B4%EC%A0%9C%20%EB%AD%90%ED%95%A8
+  use: false
+- text: 갈! 자고로 밥을 거른다는 것은!
+  note: 블루 아카이브 아케시로 루미 한국 서버 인연 스토리 공식 패러디.
+  src: https://namu.wiki/w/%EA%B7%BC%EB%8D%B0%20%EC%9D%B4%EC%A0%9C%20%EB%AD%90%ED%95%A8
+  use: false
+- text: 오늘 아이폰 14 공개 후 커뮤사이트들 상황
+  note: 루리웹 유머 게시판 등 게임 외 IT·일상 이슈로 확장된 패러디 사례.
+  src: https://bbs.ruliweb.com/community/board/300143/read/58502574
+  text_en: The state of community sites after today's iPhone 14 reveal
+  note_en: Parody case extended to IT/daily topics (Ruliweb etc.)
+labels:
+  see:
+  - 댓글
+  - 만화 컷
+  topic:
+  - 인터넷 문화
+  - 말투·대사
+  find:
+  - 찬물 끼얹는 댓글
+  - 분위기 깨는 한마디
+  - 끝나고 뭐하냐는 말
+  - 열광하는데 현실 직시
+  - 과열 분위기 식히기
+  - 그래서 뭐 어쩌라고
+  - 이대로만 갑시다
+  - 공백기 오는 말

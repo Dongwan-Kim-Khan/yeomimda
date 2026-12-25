@@ -1,0 +1,103 @@
+id: evil-levy
+name:
+  ko: 이블 레비
+  en: Evil Levy (Evil Gotham Chess)
+aliases:
+- Evil Levy
+- Evil Gotham Chess
+- 이블 고담체스
+- Levy Chill
+kind: format
+origin:
+  region: global
+  source: Chess.com의 GothamChess 봇 편집 영상
+  year: 2026
+  who: 레비 로즈만(GothamChess) 캐릭터 봇
+  line: L-l-l-Levy im scared
+  look: 무표정한 체스 유튜버 얼굴의 봇이 어두운 화면에서 눈으로 레이저를 쏘는 모습
+  verified: web
+  src: https://knowyourmeme.com/memes/evil-gotham-chess
+  src2: https://www.youtube.com/watch?v=pT6p5PbydT4
+fetch:
+  query:
+  - Evil Levy meme
+  - 이블 레비
+  urls: []
+  local: null
+meaning: 다정하던 상대가 갑자기 사악하게 돌변함
+explain: 체스 유튜버 GothamChess(레비 로즈만)를 본뜬 Chess.com 봇이 공포 게임처럼 흑화하는 편집 밈이다. 2026년 12월에 틱톡과 릴스에서 퍼졌고, Chess.com이 실제로
+  사악한 버전의 봇을 내놓았다. 친절하던 것이 돌변하는 순간에 쓴다.
+meaning_en: Edits of a friendly chess YouTuber's bot turning evil, staring and shooting lasers.
+emotion:
+- 섬뜩
+- 반전
+- 웃김
+use_when:
+- 착하던 선배가 마감 날 갑자기 차가워졌을 때
+- 보드게임에서 봐주던 친구가 본색을 드러낼 때
+- 쉬운 줄 알았던 시험이 2번 문제부터 달라질 때
+- 게임 튜토리얼 뒤 첫 보스가 갑자기 세질 때
+use_when_en:
+- When a kind senior turns cold on deadline day
+- When a friend who went easy on you in a board game gets serious
+- When an exam that seemed easy changes at question two
+- When the first boss after a tutorial suddenly hits hard
+avoid:
+- 실제 사람의 얼굴로 폭력적인 장면을 만드는 데
+- 체스를 모르는 사람만 보는 공지
+avoid_en:
+- Making violent edits with a real person's face
+- Notices for people who don't know the chess context
+swap:
+  keep:
+  - 갑자기 어두워지는 화면
+  - 무표정
+  change:
+  - 돌변하는 대상
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 평범한 화면을 1초 보여 준 뒤 어둡게 바꾸고 눈에 레이저를 얹는다.
+  example:
+    situation: 착하던 팀장이 마감 30분 전에 메시지를 보냈을 때
+    text: L-l-l-Levy im scared
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-12
+risk:
+  level: high
+  note: 실제 유튜버 얼굴과 서비스 화면이 나와서 광고에는 쓰기 어려워요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 레비 로즈만
+  works:
+  - Chess.com
+  situations:
+  - 돌변
+  - 반전
+  - 게임
+  see:
+  - 레이저 눈
+  - 체스
+  - 어두운 화면
+  topic:
+  - 영어권 밈
+  - 유튜버·스트리머
+  - 공포
+  - 캐릭터
+  from:
+  - Chess.com
+  find:
+  - 눈에서 레이저 쏘는 체스 유튜버
+  - 흑화한 체스봇
+  - 고담체스 밈
+  - 체스닷컴 무서운 봇

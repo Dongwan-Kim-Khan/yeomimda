@@ -1,0 +1,104 @@
+id: not-very-nonchalant
+name:
+  ko: Not Very Nonchalant
+  en: null
+aliases:
+- 반무심 밈
+- 기쁨 숨기지 않기
+- 쿨한 척 안 하기
+kind: format
+origin:
+  region: global
+  source: Trace Young의 타임스스퀘어 춤 영상(2026년 7월)
+  note: 꾸며 낸 연기보다 저절로 나온 웃음과 몸짓이 어울린다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/129
+fetch:
+  query:
+  - Not Very Nonchalant
+  urls: []
+  local: null
+meaning: 기쁜 티를 숨기지 않고 크게 내는 영상
+explain: 타임스스퀘어 한복판에서 춤을 추며 더는 시큰둥한 척하지 않겠다고 한 Trace Young의 영상이 출발점이다. 2026년 7월 '쿨한 척' 유행의 반대로 퍼졌고, 좋아 죽겠는 마음을 그대로
+  보일 때 쓴다.
+meaning_en: 'A positive short-form format: instead of acting indifferent, openly and loudly showing joy about what
+  you love.'
+emotion:
+- 기쁨
+- 솔직
+use_when:
+- 공항에서 오랜만에 본 친구에게 달려갈 때
+- 콘서트 예매에 성공하고 방에서 뛸 때
+- 여행 첫날 바다를 보고 춤이 나올 때
+- 집에 오니 강아지와 서로 난리가 날 때
+use_when_en:
+- When you sprint to a long-missed friend at the airport
+- When you jump around after scoring tickets
+- When the first sight of the sea makes you dance
+- When you and your dog both lose it at the door
+avoid:
+- 진짜 기뻐하지 않는 장면을 연출해 넣기
+- 무심한 척하는 컷과 섞어 형식이 흐려지기
+- 실제 영상이 아닌 연출 영상으로 만들기
+avoid_en:
+- Staging a scene where you aren't really happy
+- Mixing in acting-indifferent shots so the format gets blurry
+- Making it a staged video instead of real footage
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 무표정한 컷을 짧게 둔 뒤 뛰고 웃는 진짜 영상을 원래 소리 그대로 붙인다.
+  example:
+    situation: 종강 날 숨기지 않고 신나기
+    text: not very nonchalant
+    situation_en: Being openly thrilled on the last day of term
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-7
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Trace Young
+  works:
+  - 타임스스퀘어 댄스 영상(Trace Young)
+  situations:
+  - 기쁨
+  - 재회
+  - 여행
+  - 팬활동
+  - 반려동물
+  - 솔직함
+  - 친구 만남
+  see:
+  - 사람
+  - 도시
+  topic:
+  - 춤
+  find:
+  - 쿨한 척 안 하기
+  - 기쁨 숨기지 않기
+  - 신나게 춤추는 사람
+  - 타임스퀘어 춤
+  - 거리에서 춤
+  - 솔직하게 좋아하기
+  - 무심한 척 반대
+  - 설레는 모습
+variants: []

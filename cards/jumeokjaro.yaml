@@ -1,0 +1,122 @@
+id: jumeokjaro
+name:
+  ko: 주먹자로
+  en: null
+aliases:
+- 주먹+자로
+- 마운자로 대신 주먹자로
+- 주먹자로 다이어트
+kind: line
+origin:
+  region: kr
+  source: 비만 치료 주사 '마운자로(Mounjaro)' 이름을 비튼 말장난
+  note: 주사 맞을 돈이 없는 사람의 '가성비' 다이어트라는 식으로 스스로를 낮춰 말한다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/21
+fetch:
+  query:
+  - 주먹자로
+  urls: []
+  local: null
+meaning: 비싼 주사 대신 주먹으로 버틴다는 다이어트 농담
+explain: 비만 치료 주사 '마운자로'를 '주먹+자로'로 바꾼 말이다. 약값이 없으니 배를 주먹으로 치며 허기를 잊는다는 과장으로 2026년 초에 퍼졌다. 실제로 하라는 말이 아니라, 돈 없이 굶어
+  가며 살 빼는 처지를 자조할 때 쓴다.
+meaning_en: '''Fist-jaro'' — a pun on Mounjaro: a starvation diet of punching your own stomach instead of taking
+  the shot.'
+emotion:
+- 자조
+- 다이어트
+use_when:
+- 약속을 앞두고 급하게 살을 빼겠다고 선언할 때
+- 치팅데이 다음 날 배를 두드리며 반성할 때
+- 살 빼는 주사 값을 검색해 보고 창을 닫을 때
+- 야식 생각을 의지로만 버티겠다고 할 때
+use_when_en:
+- When you vow to slim down fast before a date
+- When you pat your belly in regret after a cheat day
+- When you look up diet shot prices and close the tab
+- When you plan to resist midnight snacks on willpower alone
+avoid:
+- 진짜 위험한 굶기 다이어트를 부추기는 용도
+- 의약품(마운자로) 복용을 권유하는 맥락
+- 섭식 문제가 있는 사람 앞에서 쓰기
+avoid_en:
+- Encouraging a truly dangerous starvation diet
+- Contexts that recommend taking the drug (Mounjaro)
+- Using it in front of someone with an eating problem
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 비싼 약값 화면 뒤에 비장하게 주먹을 쥐는 컷을 붙이고 '주먹자로 1일 차' 자막을 단다. 치는 장면은 넣지 않는다.
+  example:
+    situation: 월말 다이어트(=돈 없음)
+    text: 주먹자로 시작
+    situation_en: End-of-month diet (= no money)
+    text_en: Starting 주먹자로 (the fist diet)
+tts:
+  ok: true
+  read: 마운자로 말고 / **주먹자로**~
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-1
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 마운자로(Mounjaro)
+  situations:
+  - 다이어트
+  - 돈 없음
+  - 굶기
+  - 자조
+  - 식욕 참기
+  - 신조어
+  see:
+  - 주먹
+  - 배
+  topic:
+  - 건강·운동
+  - 줄임말·신조어
+  - 인터넷 문화
+  from:
+  - 마운자로
+  find:
+  - 굶는 다이어트
+  - 주먹으로 배 치기
+  - 마운자로 말장난
+  - 다이어트 드립
+  - 주사 대신 주먹
+  - 살 빼는 농담
+  - 굶어서 빼기
+variants:
+- text: 오늘부터 주먹자로 다이어트 한다;;
+  note: 디시 주식 갤러리 글 제목, 다이어트 선언
+  text_en: Starting today I'm dieting on Fist-jaro;;
+  note_en: DC stock gallery title, announcing a diet
+  src: https://gall.dcinside.com/mgallery/board/view/?id=nasdaq&no=1786153
+  best: true
+- text: 지금까지 주먹자로 갈기다가 도저히 안되겠어서 위고비나 마운자로 맞을까 고민.
+  note: 디시 비만 갤러리, 맨몸 버티기를 접을까 고민
+  text_en: I've been toughing it out on Fist-jaro, but I can't anymore, so I'm thinking of Wegovy or Mounjaro.
+  note_en: DC obesity gallery, thinking of giving up on willpower
+  src: https://gall.dcinside.com/mgallery/board/view/?id=obesity&no=603122
+- text: 주먹자로 해야지
+  note: 디시 글 '나도 살빼야지'의 본문
+  text_en: Guess I'll go on Fist-jaro
+  note_en: Body of a DC post titled 'I need to lose weight too'
+  src: https://gall.dcinside.com/board/view/?id=divination_new1&no=11825764

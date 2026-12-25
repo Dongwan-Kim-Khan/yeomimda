@@ -1,0 +1,146 @@
+id: sad-pablo-escobar
+name:
+  ko: 외롭게 기다리는 파블로 에스코바르
+  en: Sad Pablo Escobar
+aliases:
+- Pablo Escobar Waiting
+- 나르코스 기다림 짤
+- 멍때리는 아저씨
+- 쓸쓸한 기다림
+kind: image
+origin:
+  region: global
+  source: 넷플릭스 드라마 나르코스 (Narcos) 시즌 2
+  year: 2016
+  who: Pablo Escobar (바그너 모라 분)
+  line: null
+  look: 마당·그네 옆·텅 빈 방 등 세 장소에서 멍하니 서 있거나 앉아 기다리는 3컷 콜라주.
+  verified: web
+  src: https://knowyourmeme.com/memes/pablo-escobar-waiting
+  src2: https://imgflip.com/meme/Sad-Pablo-Escobar
+fetch:
+  query:
+  - Sad Pablo Escobar waiting template
+  - 나르코스 기다리는 짤
+  urls:
+  - url: https://imgflip.com/meme/Sad-Pablo-Escobar
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/1c1uej.jpg
+  page: https://imgflip.com/meme/Sad-Pablo-Escobar
+  file: cache/_templates/sad-pablo-escobar.jpg
+  size:
+  - 720
+  - 709
+  blank: true
+  animated: false
+  boxes:
+  - name: 기다리는 상황 1
+    x: 0.04
+    y: 0.35
+    w: 0.92
+    h: 0.135
+    style: outline
+    align: center
+    valign: bottom
+  - name: 기다리는 상황 2
+    x: 0.02
+    y: 0.85
+    w: 0.46
+    h: 0.135
+    style: outline
+    align: center
+    valign: bottom
+  - name: 기다리는 상황 3
+    x: 0.52
+    y: 0.85
+    w: 0.46
+    h: 0.135
+    style: outline
+    align: center
+    valign: bottom
+  caption: top
+  note: 3컷 콜라주 빈 틀. 1줄만 쓰면 위 컷 하단에 들어가고 3컷 모두 쓸 수도 있음.
+meaning: 텅 빈 곳에서 혼자 하염없이 기다리는 짤
+explain: 넷플릭스 드라마 '나르코스' 시즌 2의 장면 세 개를 이어 붙인 짤이다. 주인공 파블로 에스코바르가 마당, 그네 옆, 빈 방에서 멍하니 있는 모습이다. 답장이나 발표를 기다리며 심심하고
+  쓸쓸할 때 쓴다.
+meaning_en: Waiting alone and bored in an empty place
+emotion:
+- 지루함
+- 허무
+- 외로움
+- 체념
+use_when:
+- 수강 정정 승인이 안 떠서 새로고침만 하고 있을 때
+- 면접 결과를 준다던 날 저녁까지 메일함이 조용할 때
+- 약속 장소에 혼자 도착했는데 친구들이 이제 출발했다고 할 때
+- 영상 내보내기가 99%에서 멈춰 꼼짝도 안 할 때
+use_when_en:
+- When you keep refreshing for your course change to be approved
+- When it is evening on results day and your inbox is still empty
+- When you arrive alone and your friends have only just left home
+- When your video export is stuck at 99 percent
+avoid: []
+swap:
+  keep:
+  - 3컷 멍하니 기다리는 정적 분위기
+  change:
+  - 상단/중간/하단 기다리는 상황 문구
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 세 장면을 1초씩 차례로 넘기고 아래에 기다리는 것의 이름 한 줄만 둔다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 넷플릭스 드라마 장면이라 저작권은 넷플릭스에 있어요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 'POV: WAITING FOR NOTIFICATIONS'
+  note: 'imgflip 인기 짤: 알림 오기만 기다리는 3컷'
+  src: https://imgflip.com/i/ajnilg
+  best: true
+  note_en: 'imgflip top meme: 3 panels waiting for a notification'
+- text: 'Me realizing Despicable Me 3 came out 9 years ago:'
+  note: 'imgflip 인기 짤: 세월이 빨리 갔음을 깨닫고 허탈해하는 용법'
+  src: https://imgflip.com/i/akbn37
+  note_en: 'imgflip top meme: realizing how fast the years went'
+- text: When even using your phone is boring
+  note: 'imgflip 인기 짤: 폰을 해도 심심한 지루함'
+  src: https://imgflip.com/i/ar5ihe
+  note_en: 'imgflip top meme: bored even while on the phone'
+labels:
+  see:
+  - 아저씨
+  - 그네
+  - 빈 방
+  topic:
+  - 드라마
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 나르코스
+  - 넷플릭스
+  find:
+  - 하염없이 기다리는 아저씨
+  - 멍때리는 남자
+  - 답장 기다림
+  - 혼자 서 있는 사람
+  - 쓸쓸한 기다림
+  - 3컷 콜라주
+  - 기다리다 지침

@@ -1,0 +1,111 @@
+id: helltaker
+name:
+  ko: 헬테이커 춤
+  en: Helltaker Dance
+aliases:
+- 헬테이커
+- 헬테이커 댄스
+- 헬테이커 둠칫둠칫
+- Helltaker dance
+kind: scene
+origin:
+  region: global
+  source: Helltaker (인디 게임, Vanripper 제작)
+  year: 2020
+  who: 헬테이커·악마 캐릭터들
+  line: null
+  look: SD 비율 악마 캐릭터들이 박자에 맞춰 좌우로 몸을 흔드는 장면
+  verified: checked
+  src: https://namu.wiki/w/%ED%97%AC%ED%85%8C%EC%9D%B4%EC%BB%A4
+  src2: https://knowyourmeme.com/memes/helltaker-chibi-idle-art-style-helltaker-dance
+fetch:
+  query:
+  - 헬테이커 춤
+  - Helltaker dance
+  urls:
+  - url: https://www.youtube.com/watch?v=CLCy87zqMSQ
+    start: '0:03.2'
+    end: '0:05.4'
+    note: 공식 소개 영상 속 퍼즐 화면, 캐릭터들이 박자에 맞춰 흔들린다
+  local: null
+meaning: 박자 맞춰 좌우로 흔들거리는 귀여운 게임 춤
+explain: 2020년 5월에 나온 무료 인디 퍼즐 게임 〈헬테이커〉에서 캐릭터들이 제자리에서 박자에 맞춰 몸을 좌우로 흔드는 동작이다. 게임이 나온 달부터 다른 작품 캐릭터를 같은 SD 그림체로
+  그려 똑같이 흔들게 한 팬아트가 퍼졌다. 캐릭터나 사람이 가볍게 리듬 타는 장면을 꾸밀 때 쓴다.
+meaning_en: A catchy looping side-to-side sway from the free indie puzzle game Helltaker, widely parodied with other
+  characters.
+emotion:
+- 신남
+- 귀여움
+- 중독
+use_when:
+- 금요일 마지막 강의가 끝나고 짐을 챙길 때
+- 게임 랭크 승급에 성공해 기분이 좋을 때
+- 점심 메뉴로 좋아하는 음식이 나왔을 때
+- 월급·알바비 입금 알림을 확인했을 때
+use_when_en:
+- When packing up after the last class on Friday
+- When you finally rank up in a game
+- When the cafeteria serves your favorite lunch
+- When your paycheck notification hits
+avoid:
+- 장례·사고 등 진지하고 엄숙한 영상
+- 게임 원작 그림·음악을 상업 광고에 무단으로 넣는 일
+avoid_en:
+- Serious videos about accidents or funerals
+- Using the game sprites or music in commercial ads without permission
+swap:
+  keep:
+  - 좌우로 흔들리는 일정한 박자
+  - 무표정에 가까운 SD 그림체
+  change:
+  - 춤추는 캐릭터
+  - 신난 이유
+edit:
+  layout: hero
+  sec: 2.0
+  audio: original
+  note: 2~3초 반복 재생으로 박자를 맞추면 깔끔하다.
+  example:
+    situation: 수강신청 올클하고 기분 좋을 때
+    text: (둠칫둠칫 리듬 타는 화면)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2020-05
+risk:
+  level: mid
+  note: 인디 게임 캐릭터와 음악이라 상업적으로 쓸 땐 원작자 허락이 필요해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - vanripper
+  works:
+  - 헬테이커
+  situations:
+  - 신남
+  - 리듬
+  - 패러디
+  - 기분 좋음
+  see:
+  - SD 캐릭터
+  - 어두운 배경
+  - 빨간색
+  - 박자 흔들기
+  topic:
+  - 게임
+  - 춤
+  - 영어권 밈
+  from:
+  - 헬테이커
+  find:
+  - 둠칫둠칫 악마 춤
+  - 정장 악마 흔들기
+  - 인디게임 춤 밈
+  - SD 캐릭터 좌우 흔들기

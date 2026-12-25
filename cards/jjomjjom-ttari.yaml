@@ -1,0 +1,110 @@
+id: jjomjjom-ttari
+name:
+  ko: 쫌쫌따리
+  en: Jjomjjom-ttari (Bit by bit)
+aliases:
+- 좀좀따리
+kind: line
+origin:
+  region: kr
+  source: SNS 게시글 댓글 (닭뼈에 붙은 살 표현)
+  year: null
+  who: null
+  line: 쫌쫌따리
+  look: 아주 적은 양을 조금씩 모으거나 챙기는 모습을 귀엽게 부르는 표현
+  verified: web
+  src: https://www.joongang.co.kr/article/24130996
+  src2: https://www.sedaily.com/article/13063388
+fetch:
+  query:
+  - 쫌쫌따리 닭발
+  urls: []
+  local: null
+meaning: 아주 적은 양을 조금씩 야금야금 모으는 모양
+explain: 닭발이 살은 적어도 맛있다는 SNS 글에, 친구가 뼈에 쫌쫌따리 붙은 살이라고 놀리는 댓글을 달면서 알려졌다. 처음엔 아주 적은 양을 가리켰지만, 지금은 조금씩이라도 꾸준히 해 나간다는
+  좋은 뜻으로도 많이 쓴다. 잔돈 저축이나 틈틈이 하는 공부를 귀엽게 말할 때 쓴다.
+meaning_en: A cute slang term meaning gathering or doing something in tiny bits at a time, originally from picking
+  tiny scraps of meat off chicken feet bones.
+emotion:
+- 소소함
+- 귀여움
+- 뿌듯함
+use_when:
+- 편의점 포인트나 만보기 적립금으로 커피 한 잔 값을 모았을 때
+- 시험 기간 전날이 아니라 매일 열 페이지씩만 진도를 나갈 때
+- 알바 시급에서 남긴 돈을 매달 조금씩 저축 계좌에 넣을 때
+- 퇴근 뒤 피곤해서 방 한 구석씩만 나눠서 청소할 때
+use_when_en:
+- Saving up tiny reward points or step-counter credits until they buy a coffee
+- Reading just ten pages a day long before exams
+- Moving small amounts of leftover part-time pay into savings every month
+- Cleaning one small corner of your room each night after work
+avoid:
+- 정확한 수량이나 성과 보고가 필요한 직장 공식 문서
+- 심각한 손실이나 피해 규모를 축소하는 것처럼 들릴 수 있는 자리
+avoid_en:
+- Formal work reports needing exact quantities or metrics
+- Situations where sounding casual might downplay real losses or damage
+swap:
+  keep:
+  - '''쫌쫌따리'' 어감'
+  change:
+  - 뒤에 붙는 행동(모으기·공부·저축)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 잔돈 화면이나 공부 타이머 위에 작은 스티커처럼 얹으면 잘 어울린다.
+  example:
+    situation: 포인트 500원씩 모아 아이스크림을 사 먹었을 때
+    text: 오늘도 쫌쫌따리 모았다
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 일상에서 두루 쓰는 신조어라 편하게 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 절약
+  - 소소한 노력
+  - 자기계발
+  - 티끌 모아 태산
+  see:
+  - 글자
+  - 메신저 화면
+  - 적립금·잔돈
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 음식
+  - 돈
+  from:
+  - 온라인 게시판
+  find:
+  - 닭발 뼈에 붙은 살
+  - 조금씩 야금야금 모으기
+  - 티끌 모아 태산 신조어
+  - 앱테크 모으기 말
+variants:
+- text: 쫌쫌따리 해!
+  note: 중앙일보 칼럼에서 자기계발하는 친구에게 건네는 응원 말로 소개
+  src: https://www.joongang.co.kr/article/24130996
+  text_en: Do it jjomjjom-ttari!
+  note_en: Cited in a JoongAng Ilbo column as encouragement to keep going little by little.
+- text: 쫌쫌따리 수익
+  note: 서울경제 기사에서 소액 주식 차익을 가리킬 때 든 쓰임
+  src: https://www.sedaily.com/article/13063388
+  text_en: Jjomjjom-ttari profit
+  note_en: Used in a Seoul Economic Daily column to describe tiny stock gains.

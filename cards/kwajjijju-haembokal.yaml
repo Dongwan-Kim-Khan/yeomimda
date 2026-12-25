@@ -1,0 +1,146 @@
+id: kwajjijju-haembokal
+name:
+  ko: 꽈찌쭈 햄보칼수가업서
+  en: Kwajjijju (LOST Jin)
+aliases:
+- 권진수
+- 햄보칼수가업서
+- 꽈찌쭈스럽다
+- 아 페이퍼타워리 요기잉네
+- 자유에 모옴미 아냐
+kind: scene
+origin:
+  region: kr
+  source: LOST (ABC) 권진수 삭제 장면
+  year: 2008
+  who: 권진수(다니엘 대 킴 분)
+  line: 왜 나 꽈찌쭈는 햄보칼수가업서
+  look: 한국어 발음이 영어식으로 뭉개져 들리는 장면에 몬더그린 자막을 단 짤
+  verified: checked
+  src: https://namu.wiki/w/%EA%BD%88%EC%B0%8C%EC%AD%88
+fetch:
+  query:
+  - 꽈찌쭈 햄보칼수가업서
+  - LOST 권진수 한국어 장면
+  urls:
+  - url: https://www.youtube.com/watch?v=K6BtZbRrrj4
+    start: '0:32.0'
+    end: '0:37.5'
+    note: '''햄보칼수가업서(행복할수가없어) 원본''(75초).'
+  local: null
+meaning: 행복할 수가 없다고 어색한 발음으로 하는 하소연
+explain: 미국 드라마 「로스트」의 삭제 장면에서 배우 다니엘 대 킴이 맡은 권진수의 한국어가 뭉개져 들린 데서 나왔다. 들리는 대로 적은 자막이 퍼진 것으로, 되는 일이 하나도 없다고 우스꽝스럽게
+  투덜댈 때 쓴다.
+meaning_en: A garbled-Korean line from Lost, used to whine that you just can't be happy
+emotion:
+- 황당
+- 웃김
+use_when:
+- 게임을 다섯 판 연속으로 지고 패드를 내려놓을 때
+- 배달 음식을 받았는데 젓가락도 소스도 빠졌을 때
+- 퇴근 직전에 컴퓨터가 멈춰 보고서가 날아갔을 때
+- 과제 제출 버튼을 누르자 사이트가 먹통이 됐을 때
+use_when_en:
+- When you lose five games in a row
+- When your delivery arrives without chopsticks or sauce
+- When your PC freezes right before you leave work
+- When the site dies as you hit submit
+avoid:
+- 드라마 원본을 공모전·광고 영상에 그대로 쓰기(저작권)
+- 실제 외국어·발음 서투름을 조롱하는 데 쓰기
+- 자막 방식(몬더그린)을 빼고 소리만 쓰기
+avoid_en:
+- Using the original drama in contest entries or ads
+- Using it to mock real people's poor foreign language or pronunciation
+- Using only the sound, without the misheard-lyrics style captions
+swap:
+  keep:
+  - 몬더그린 자막 방식
+  - 원본 발음
+  change:
+  - 하소연 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초, 원음. 억울한 컷 직후 발음이 뭉개지는 구간에 몬더그린 자막을 얹는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 미국 드라마 방송 영상이라 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 권진수
+  - 다니엘 대 킴
+  - 마이클
+  - 헐리
+  - 백 회장
+  - 백선화
+  - 존 월컷(백 회장 부하 역)
+  works:
+  - LOST
+  situations:
+  - 어색한 발음
+  - 외국어
+  - 화남
+  - 억울함
+  - 골프·게임 실패
+  - 감시당함
+  - 계약
+  see:
+  - 외국인
+  - 자막
+  topic:
+  - 드라마
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - LOST
+  find:
+  - 한국어 발음 뭉개짐
+  - 외국 드라마 한국어
+  - 영어식 한국말
+  - 몬더그린 자막
+  - 어색한 한국어 대사
+  - 발음 웃긴 장면
+  - 나 햄보칼수가업서
+  - 미드 한국어 장면
+variants:
+- text: 이제는 햄보캐 보이는 꽈찌쭈 대니얼 대 킴ㅋㅋㅋ
+  note: 근황 클립 제목에 '햄보칼'을 비틀어 씀
+  src: https://www.youtube.com/shorts/8EtjpyWrWGQ
+  best: true
+  text_en: 꽈찌쭈 Daniel Dae Kim, who now looks 햄보캐 (happy) lol
+  note_en: Catch-up clip title twisting the 'haembokal' line
+- text: 아, 페이퍼타워리 요기잉네.
+  note: 시즌1 공항 화장실 회상 장면에서 주로 쓰이는 대사
+  src: https://namu.wiki/w/%EA%BD%88%EC%B0%8C%EC%AD%88
+  use: false
+- text: 요태까지 날 미행한 그야? / 물논.
+  note: 같은 회상 장면 대사
+  src: https://namu.wiki/w/%EA%BD%88%EC%B0%8C%EC%AD%88
+  use: false
+- text: 논... 자유에 모옴미 아냐. 요태까지 그래와꼬, 아패로도 개속.
+  note: 같은 장면 대사. T1 CEO 조 마쉬가 테디 계약 연장 발표에서 '자유에 모옴미' 부분을 패러디
+  src: https://namu.wiki/w/%EA%BD%88%EC%B0%8C%EC%AD%88
+  use: false
+- text: 꽈찌쭈 아저씨 한국에서 액션 찍었다길래 요태까지 미행한고야
+  note: 배우의 다른 드라마(버터플라이) 장면에 대사를 붙인 쇼츠 제목
+  src: https://www.youtube.com/shorts/hGorKO8HSFg
+  text_en: Heard Mr. 꽈찌쭈 shot an action show in Korea, so I've been tailing him till now (in his accent)
+  note_en: 'Shorts title: line put on the actor''s scene in drama Butterfly'
+- text: 햄보칼수가 없군요.
+  note: 속기 연습 쇼츠 제목
+  src: https://www.youtube.com/shorts/4bNTZQKBD4U
+  text_en: 햄보칼수가 없군요 (garbled "I can't be happy").
+  note_en: Stenography-practice Shorts title

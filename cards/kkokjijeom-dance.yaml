@@ -1,0 +1,111 @@
+id: kkokjijeom-dance
+name:
+  ko: 꼭짓점 댄스
+  en: Kkokjijeom Dance (Vertex Dance)
+aliases:
+- 꼭지점 댄스
+- 김수로 꼭짓점 댄스
+- 월드컵 꼭짓점 댄스
+kind: scene
+origin:
+  region: kr
+  source: KBS 2TV 예능 〈상상플러스〉 (2006년 1월 방송)
+  year: 2006
+  who: 김수로, 임형준
+  line: null
+  look: 여러 명이 삼각형 대형을 이뤄 맨 앞의 한 사람을 꼭짓점으로 두고 팔을 흔들며 박자에 맞춰 걷고 찌르는 단체 춤
+  verified: checked
+  src: https://namu.wiki/w/%EA%BC%AD%EC%A7%93%EC%A0%90%20%EB%8C%84%EC%8A%A4
+  src2: https://cine21.com/news/view/?mag_id=37212
+fetch:
+  query:
+  - 상상플러스 김수로 꼭짓점 댄스
+  - 꼭짓점 댄스 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=Sb_apoJfrDk
+    start: '25:40.7'
+    end: '25:48.0'
+    note: 'KBS Entertain: 깔깔티비 — 김수로가 출연진과 피라미드 대형을 맞춰 꼭짓점 댄스를 추는 장면'
+  local: null
+meaning: 피라미드 대형으로 다 함께 따라 추던 2006년 월드컵 무렵의 국민 유행 춤
+explain: 배우 김수로가 서울예전 93학번 동기들과 추던 군무를 2006년 1월 KBS 〈상상플러스〉에서 선보이며 큰 인기를 끌었다. 맨 앞에 선 사람이 피라미드의 꼭짓점이 된다고 해서 붙은 이름이다.
+  독일 월드컵 응원 춤으로도 퍼졌고, 추억의 단체 춤을 출 때 쓴다.
+meaning_en: A pyramid-formation group dance popularized by actor Kim Su-ro on a January 2006 KBS variety show that
+  became a nationwide cheer trend ahead of the 2006 World Cup.
+emotion:
+- 흥겨움
+- 추억
+- 유쾌함
+use_when:
+- MT나 워크숍 장기자랑에서 여러 명이 간단히 맞출 춤을 찾을 때
+- 축구 국가대표 경기를 보며 2006년 월드컵 응원 기억을 꺼낼 때
+- 05·06 군번 지인에게 군대에서 아침저녁으로 추던 기억을 장난스레 꺼낼 때
+- 동창회나 결혼식 뒤풀이에서 복고 감성 단체 댄스를 출 때
+use_when_en:
+- When picking an easy synchronized group dance for a retreat talent show
+- When reminiscing about 2006 World Cup street cheering during a match
+- When teasing mid-2000s army veterans about being made to dance it morning and evening
+- When doing a nostalgic group dance at a reunion or wedding after-party
+avoid:
+- 최신 K-pop 트렌드를 강조해야 하는 요즘 감성 광고
+- 저작권 허가 없이 KBS 원본 방송 영상을 길게 넣는 편집
+avoid_en:
+- Trendy ads meant to feel strictly up-to-date with current K-pop
+- Embedding long unedited KBS broadcast clips without permission
+swap:
+  keep:
+  - 삼각형 대형으로 맨 앞 사람을 따라 움직이는 단순한 박자
+  change:
+  - 대열 인원이나 배경 음악
+edit:
+  layout: hero
+  sec: 7.5
+  audio: original
+  note: 단체 대형을 위에서 내려다보는 컷이나 3~4초 박자 반복 컷으로 넣으면 흥겹다.
+  example:
+    situation: 신입생 OT에서 조원들이 급하게 단체 춤을 맞춰야 할 때
+    text: 자 다들 삼각형으로 서! 꼭짓점 댄스 간다
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2006-01
+risk:
+  level: high
+  note: 방송 영상 저작권은 KBS에 있으니 직접 따라 추는 방식이 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김수로
+  - 임형준
+  - 강성진
+  - 김민교
+  works:
+  - 상상플러스
+  situations:
+  - 응원
+  - 장기자랑
+  - 군대추억
+  - 복고댄스
+  see:
+  - 삼각형 대형
+  - 단체 춤
+  - 스튜디오 무대
+  topic:
+  - 예능
+  - 춤
+  - 스포츠
+  - 군대
+  from:
+  - 상상플러스
+  find:
+  - 피라미드 단체 춤
+  - 2006 월드컵 응원 댄스
+  - 김수로 예능 유행 춤
+  - 서울예대 93학번 춤

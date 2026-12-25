@@ -1,0 +1,134 @@
+id: raureol
+name:
+  ko: 라우럴
+  en: null
+aliases:
+- 라우럴 지수
+- 지수 라우럴
+- Raureol
+kind: sound
+origin:
+  region: kr
+  source: 블랙핑크 지수 'ADDICTED' 인기가요 무대 멘트, 최예나 MMA2026
+  year: 2026
+  who: 지수
+  line: 라우럴
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c-%e2%86%90-%ec%9d%b4-%eb%b6%80%eb%b6%84-%ec%a7%84%ec%a7%9c-%ea%b0%90%eb%8f%99-2026%eb%85%84-11%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+fetch:
+  query:
+  - 지수 라우럴 인기가요
+  urls:
+  - url: https://www.youtube.com/shorts/grzHfjqPN0o
+    start: '0:05.5'
+    end: '0:09.0'
+    note: '고구마팜 문서(2026-10~11월 밈 모음): ''라우럴''의 출처로 유튜브 ''잰츄리챙'' 영상을 적음.'
+  - url: https://youtube.com/shorts/grzHfjqPN0o
+    start: null
+    end: null
+    note: 시각 미확인
+  - url: https://www.youtube.com/watch?v=CEeI4XUeUFo
+    start: null
+    end: null
+    note: SBSKPOP X INKIGAYO(공식) — 지수 ADDICTED 인기가요 261108 방송 235초(공식). 라우럴 멘트 시각 미확인
+  local: null
+meaning: 환호에 발음을 안 굴리고 정직하게 답하는 말
+explain: 블랙핑크 지수가 인기가요의 'ADDICTED' 무대에서 팬들의 환호에 또박또박 '라우럴'이라고 외친 데서 나왔다. 최예나도 MMA2026에서 호응을 끌 때 썼다. 쏟아지는 칭찬이나 환호에
+  능청스럽게 답할 때 쓴다.
+meaning_en: '''Laurel'' said flat, without rolling it: a plain shout-back to cheering, from Jisoo''s stage.'
+emotion:
+- 호응
+- 귀여움
+use_when:
+- 발표를 끝내자 박수가 터져 무대 인사하듯 답할 때
+- 직접 끓인 찌개에 친구들이 감탄해 소리를 지를 때
+- 볼링에서 스트라이크를 치고 구경꾼에게 손을 들 때
+- 단톡방에 합격 소식을 올리고 축하가 쏟아질 때
+use_when_en:
+- When your presentation gets applause and you take a bow
+- When friends cheer for your homemade stew
+- When you wave to the crowd after a strike
+- When congrats flood the chat after your good news
+avoid:
+- 방송·무대 원본을 길게 쓰기
+- 소리를 확인하지 않고 쓰기
+- 환호가 없는 구간에 쓰기
+avoid_en:
+- Long use of the original broadcast or stage footage
+- Using it without checking the sound
+- Parts with no cheering
+swap:
+  keep:
+  - 발음
+  change:
+  - 호응 상황
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 환호에 호응하는 구간에 소리를 박 첫머리에 맞춘다. 원본 소리를 확인한 뒤에만 쓰고 원음 -12~-6dB. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: high
+  note: 방송과 무대 원본이라 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 지수(블랙핑크)
+  - 최예나
+  works:
+  - ADDICTED(지수 신곡, 제목만)
+  - SBS 인기가요
+  - MMA2026
+  situations:
+  - 환호
+  - 호응 유도
+  - 무대
+  - 응원
+  - 팬
+  - 샤라웃
+  - 칭찬
+  topic:
+  - 아이돌
+  - 말투·대사
+  - 효과음
+  from:
+  - 블랙핑크
+  - 인기가요
+  find:
+  - 환호에 대답하는 말
+  - 무대 멘트
+  - 발음 굴리지 않는 말
+  - 팬 호응 소리
+  - 라우럴 지수
+  - 호응해 주는 소리
+  - 아이돌 무대 인사
+variants:
+- text: 텔레토피 나.나 좋아하는 사람들 라우럴ㅋㅋ
+  note: 디시 갤러리 글 제목, 호응을 '라우럴'로
+  src: https://gall.dcinside.com/mgallery/board/view/?id=jisoo95&no=131228
+  best: true
+  text_en: People who like 텔레토피 나.나, 라우럴 (a deadpan cheer) lol
+  note_en: DC gallery title; a cheer of support as 'Laurel'
+- text: 라우럴
+  note: 팬들의 환호에 발음을 굴리지 않고 정직하게 말해 바이럴. 최예나가 MMA2026 무대에서 호응 유도에 사용
+  src: https://gogumafarm.kr/%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c-%e2%86%90-%ec%9d%b4-%eb%b6%80%eb%b6%84-%ec%a7%84%ec%a7%9c-%ea%b0%90%eb%8f%99-2026%eb%85%84-11%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+  use: false
+- text: 극지연구소가 위풍당당한 펭귄 사진에 라우럴 멘트를 적음
+  note: 공공기관이 활용한 예
+  src: https://gogumafarm.kr/%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c-%e2%86%90-%ec%9d%b4-%eb%b6%80%eb%b6%84-%ec%a7%84%ec%a7%9c-%ea%b0%90%eb%8f%99-2026%eb%85%84-11%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+  use: false
+- text: 영화관 시네큐브가 소비자 반응을 샤라웃하는 의미로 사용
+  note: 영화관이 활용한 예
+  src: https://gogumafarm.kr/%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c-%e2%86%90-%ec%9d%b4-%eb%b6%80%eb%b6%84-%ec%a7%84%ec%a7%9c-%ea%b0%90%eb%8f%99-2026%eb%85%84-11%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+  use: false

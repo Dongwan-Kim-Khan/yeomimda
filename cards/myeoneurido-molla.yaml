@@ -1,0 +1,111 @@
+id: myeoneurido-molla
+name:
+  ko: 며느리도 몰라
+  en: Not even my daughter-in-law knows
+aliases:
+- 며느리도 몰라 아무도 몰라
+kind: scene
+origin:
+  region: kr
+  source: 해찬들 태양초 고추장 광고
+  year: 1996
+  who: 신당동 떡볶이 가게 할머니
+  line: 며느리도 몰라, 아무도 몰라
+  look: 안경을 쓴 할머니 출연자가 고추장 비법을 감추며 환하게 웃는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%EB%A9%B0%EB%8A%90%EB%A6%AC%EB%8F%84%20%EB%AA%B0%EB%9D%BC%20%EC%95%84%EB%AC%B4%EB%8F%84%20%EB%AA%B0%EB%9D%BC
+  src2: https://letter.wepick.kr/post/117
+fetch:
+  query:
+  - 해찬들 고추장 며느리도 몰라
+  - 1996년 태양초 고추장 광고
+  urls:
+  - url: https://www.youtube.com/watch?v=1adbfK5Jybc
+    start: '0:05.8'
+    end: '0:10.0'
+    note: 1996년 해찬들 태양초 고추장 광고에서 출연자가 비법을 감추며 웃는 장면
+  local: null
+meaning: 가족한테도 안 알려 주는 나만의 비법
+explain: 1996년 해찬들 태양초 고추장 광고에서 신당동 떡볶이 가게 할머니가 한 말에서 퍼졌다. 실제 대사는 '고추장 비밀은 며느리도 몰라. 아무도 몰라!'이며 배우 이휘향도 함께 나왔다. 가족이나
+  친구에게도 밝히기 싫은 나만의 꿀팁·비법·출처를 능청스럽게 감출 때 쓴다.
+meaning_en: From a 1996 Korean chili paste commercial, meaning a trade secret so guarded that not even close family
+  knows it.
+emotion:
+- 비밀
+- 자부심
+- 추억
+use_when:
+- 직접 만든 라면·김치볶음밥 레시피를 친구가 알려 달라고 할 때
+- 어떤 요약본으로 시험을 잘 봤냐고 조원이 캐물을 때
+- 숨겨 둔 가성비 맛집이나 카페 이름을 밝히기 아까울 때
+- 게이밍 세팅이나 단축키 노하우를 농담 삼아 감출 때
+use_when_en:
+- When friends ask for your secret instant noodle or fried rice recipe
+- When classmates ask which study guide helped you ace the exam
+- When you want to tease friends about a hidden neighborhood restaurant
+- When jokingly keeping your game settings or shortcuts to yourself
+avoid:
+- 실제 의료·식품 알레르기 성분 질문에 장난으로 답하기
+- 옛 TV 광고 원본을 허가 없이 상업 영상에 그대로 넣기
+avoid_en:
+- Joking about real allergy or medical ingredient questions
+- Using the original TV commercial clip in commercial work without clearance
+swap:
+  keep:
+  - '''며느리도 몰라''라는 능청스러운 비밀 유지 말투'
+  change:
+  - 감추려는 비법이나 비밀 대상
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 질문 장면을 먼저 띄운 뒤 4초짜리 답변·웃음 구간을 원음 그대로 붙이면 딱 맞는다.
+  example:
+    situation: 자취방 된장찌개 비법 뭐냐고 친구가 물을 때
+    text: 며느리도 몰라, 아무도 몰라
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: TV 광고 원본 영상과 음원은 광고주와 출연자 권리가 있어 주의해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이휘향
+  works:
+  - 해찬들 태양초 고추장 광고
+  situations:
+  - 영업비밀
+  - 레시피
+  - 비법
+  - 장난
+  see:
+  - 할머니
+  - 안경
+  - 웃음
+  - 옛날 광고
+  topic:
+  - 광고
+  - 말투·대사
+  from:
+  - 해찬들 태양초 고추장
+  find:
+  - 신당동 떡볶이 고추장 광고
+  - 아무도 몰라 옛날 CF
+  - 영업 비밀 할머니 광고
+  - 해찬들 1996년 광고
+variants:
+- text: 엠파스의 지식은 나도 몰라, 지식인도 몰라!
+  note: 2003년 포털 엠파스 광고 패러디 문구
+  src: https://namu.wiki/w/%EB%A9%B0%EB%8A%90%EB%A6%AC%EB%8F%84%20%EB%AA%B0%EB%9D%BC%20%EC%95%84%EB%AC%B4%EB%8F%84%20%EB%AA%B0%EB%9D%BC
+  text_en: Even I don't know Empas's knowledge, and JiSikIn doesn't either!
+  note_en: A 2003 Empas web portal ad parodying the catchphrase

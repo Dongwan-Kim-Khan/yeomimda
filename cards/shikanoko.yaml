@@ -1,0 +1,143 @@
+id: shikanoko
+name:
+  ko: 시카노코노코노코코시탄탄
+  en: null
+aliases:
+- 사슴 아이 어슬렁어슬렁 호시탐탐
+- 시카노코
+- 지가못해놓고놓고남탓탓
+- 지가○○노코노코○○탓탓
+- 시카노코 탓탓
+- 남탓 밈
+- 사슴색 데이즈
+kind: sound
+origin:
+  region: global
+  source: 애니 「사슴 아이 어슬렁어슬렁 호시탐탐」 OP 「사슴색 데이즈」 인트로 가사(2024)
+  year: 2024
+  who: null
+  line: 시카노코노코노코코시탄탄
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EC%A7%80%EA%B0%80%E2%97%8B%E2%97%8B%EB%85%B8%EC%BD%94%EB%85%B8%EC%BD%94%E2%97%8B%E2%97%8B%ED%83%93%ED%83%93
+fetch:
+  query:
+  - 시카노코노코노코코시탄탄 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=ZZvIVRQ4E7I
+    start: '0:00.5'
+    end: '0:11.0'
+    note: TWIN ENGINE(공식) — 애니 제작위원회 공식 채널의 TV애니 '시카노코노코노코코시탄탄' 논크레딧 오프닝 영상(91초). 오프닝 곡은 'シカ色デイズ'.
+  - url: https://www.youtube.com/watch?v=soxeMB30Vkk
+    start: null
+    end: null
+    note: title / low / 팬 업로드 32초(공식 OP 영상 아님). 공식 PV 못 찾음
+  local: null
+meaning: 애니 OP 인트로가 중독성으로 밈이 됨
+explain: 애니 〈사슴 아이 어슬렁어슬렁 호시탐탐〉 OP 〈사슴색 데이즈〉의 인트로 가사로, 중독성 때문에 2024년 밈이 됐다. 반복 리듬 편집이나 같은 춤을 따라 할 때 쓴다.
+meaning_en: An anime opening intro ('shikanoko nokonoko koshitantan') that became a meme for being addictive.
+emotion:
+- 중독
+- 웃김
+use_when:
+- 반복 리듬 편집
+- 춤 컷
+- 수업 중에 갑자기 이상한 노래 한 줄이 입에서 튀어나올 때
+- 친구들끼리 같은 춤 동작을 박자 맞춰 반복할 때
+- 한 번 들은 중독성 있는 후렴이 하루 종일 맴돌 때
+use_when_en:
+- Edits with a repeating rhythm
+- Dance shots
+- When a weird song line pops out of your mouth during class
+- When friends loop the same dance move in rhythm
+- When a catchy hook loops in your head all day
+avoid:
+- 가사(인트로)를 자막으로 길게 옮겨 적기(가사 저작권)
+- 애니 OP 음원·영상을 그대로 쓰기
+- 진지한 장면에 깔기
+avoid_en:
+- Copying the (intro) lyrics at length into captions (lyrics copyright)
+- Using the anime opening audio or video in contest entries or ads
+- Playing it under a serious scene
+swap:
+  keep:
+  - 인트로 리듬
+  change:
+  - 자막
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 반복 리듬을 박에 맞춰 컷 전환에 쓴다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 애니 오프닝 음원과 영상에 저작권이 있어요.
+examples: []
+updated: '2026-12-15'
+labels:
+  people:
+  - 코시 토라코
+  - 츠노다
+  works:
+  - 사슴 아이 어슬렁어슬렁 호시탐탐
+  - 사슴색 데이즈(OP)
+  situations:
+  - 남 탓
+  - 적반하장
+  - 팀게임 탓
+  - 핑계
+  - 리그 오브 레전드·오버워치
+  - 못하면서 탓함
+  - 상황 탓
+  see:
+  - 사슴
+  - 캐릭터
+  topic:
+  - 애니·만화
+  - 노래
+  - 일본 밈
+  from:
+  - 시카노코
+  find:
+  - 사슴 애니
+  - 일본 애니 오프닝
+  - 중독성 오프닝
+  - 사슴 소녀
+  - 애니 노래 도입
+  - 따라 하는 일본어
+  - 오프닝 인트로
+variants:
+- text: 지가못해놓고놓고남탓탓
+  note: 한국어 어감('시카→지가', '노코노코→놓고놓고', '탄탄→탓탓')으로 적반하장 문장으로 응용한 밈
+  src: https://namu.wiki/w/%EC%A7%80%EA%B0%80%E2%97%8B%E2%97%8B%EB%85%B8%EC%BD%94%EB%85%B8%EC%BD%94%E2%97%8B%E2%97%8B%ED%83%93%ED%83%93
+  best: true
+  text_en: Messed-up-themselves-selves-blaming-others-others
+  note_en: Korean sound-alike of the anime chant
+- text: 지가모태노코노코교수탓탓 / 지가늦어늦어놓고공항탓탓
+  note: 교수·공항 소재
+  src: https://namu.wiki/w/%EC%A7%80%EA%B0%80%E2%97%8B%E2%97%8B%EB%85%B8%EC%BD%94%EB%85%B8%EC%BD%94%E2%97%8B%E2%97%8B%ED%83%93%ED%83%93
+  text_en: Their own fault, yet blaming the professor / Late themselves, yet blaming the airport (to the chant's
+    rhythm)
+  note_en: Parodies about professors and airports
+- text: 지가못해놓고놓고가챠탓탓 / 지가모태노코노코서폿탓탓
+  note: 블루 아카이브·로스트아크 소재
+  src: https://namu.wiki/w/%EC%A7%80%EA%B0%80%E2%97%8B%E2%97%8B%EB%85%B8%EC%BD%94%EB%85%B8%EC%BD%94%E2%97%8B%E2%97%8B%ED%83%93%ED%83%93
+  text_en: Played badly yourself, then blame the gacha / blame the support (sung to the song's rhythm)
+  note_en: Parodies about Blue Archive and Lost Ark
+- text: 지가못해노코노코고대탓탓
+  note: 고려대학교 소재
+  src: https://namu.wiki/w/%EC%A7%80%EA%B0%80%E2%97%8B%E2%97%8B%EB%85%B8%EC%BD%94%EB%85%B8%EC%BD%94%E2%97%8B%E2%97%8B%ED%83%93%ED%83%93
+  text_en: Can't-do-it-themselves-noko-noko, blame-blame-Korea-Univ (pun on the anime chant)
+  note_en: Parody item name (about Korea University)
+- text: ~탄탄을 '탄탄하다'로 바꾸거나 ~탕탕으로 바꾼 변형
+  src: https://namu.wiki/w/%EC%A7%80%EA%B0%80%E2%97%8B%E2%97%8B%EB%85%B8%EC%BD%94%EB%85%B8%EC%BD%94%E2%97%8B%E2%97%8B%ED%83%93%ED%83%93
+  use: false

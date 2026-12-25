@@ -1,0 +1,101 @@
+id: gukppong
+name:
+  ko: 국뽕
+  en: Gukppong (Hyper-Nationalist Pride)
+aliases:
+- 국뽕 치사량
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 역사 갤러리 은어
+  year: null
+  who: 인터넷 커뮤니티
+  line: 국뽕
+  look: 국가와 히로뽕을 합쳐 과한 애국심을 빗댄 말
+  verified: web
+  src: https://namu.wiki/w/%EA%B5%AD%EB%BD%95
+  src2: https://librewiki.net/wiki/%EA%B5%AD%EB%BD%95
+fetch:
+  query:
+  - 국뽕
+  - 국뽕 뜻
+  urls: []
+  local: null
+meaning: 자국에 지나치게 취해 찬양하는 태도나 자부심
+explain: 국가(또는 애국)와 마약 히로뽕을 합친 말로, 2010년대 초 디시인사이드 역사 갤러리에서 나와 야구 등 스포츠 커뮤니티로 번졌다. 처음엔 맹목적 애국심을 비꼴 때 썼으나 요즘은 스포츠·문화
+  성과에 대한 가벼운 자부심을 가리킬 때도 쓴다.
+meaning_en: A portmanteau of 'nation' and methamphetamine, mocking blind nationalism—though now also used lightly
+  for sports and K-culture pride.
+emotion:
+- 비꼼
+- 자부심
+- 과장
+use_when:
+- 외국인 유튜버가 한국 음식만 과장되게 칭찬하는 썸네일을 볼 때
+- 국제 대회에서 한국 선수가 극적으로 역전승했을 때
+- 해외 길거리에서 한국 노래가 크게 나오는 걸 들었을 때
+- 근거 없이 자국 우월론을 펼치는 댓글을 짚을 때
+use_when_en:
+- Spotting clickbait videos of foreigners overly hyping Korean food
+- Celebrating a dramatic Korean comeback win in an international match
+- Hearing a Korean song blasting on a street abroad
+- Calling out baseless claims of national superiority online
+avoid:
+- 다른 나라나 민족을 낮추며 우월감을 부추기는 영상
+- 건강한 응원이나 문화적 관심까지 무조건 비하하는 일
+avoid_en:
+- Pushing superiority by belittling other countries or people
+- Mocking genuine fan support or harmless cultural pride
+swap:
+  keep:
+  - 자국 성과에 취한 상태라는 마약 비유
+  change:
+  - 앞 글자(국가·분야)나 뒤에 붙는 말(치사량·한 사발)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 비하인지 가벼운 자부심인지 맥락이 바로 보이게 앞 장면을 분명히 넣는다.
+  example:
+    situation: 해외 여행 가서 현지 식당 메뉴판에 한국어 번역이 크게 적혀 있을 때
+    text: 오늘 국뽕 치사량
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 마약 이름에서 온 말이고 비꼬는 뜻으로도 많이 쓰여서, 남에게 붙일 때는 조심해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 애국심
+  - 자부심
+  - 비꼼
+  - 해외 반응
+  see:
+  - 국뽕 글자
+  - 해외 반응 화면
+  - 태극기
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 스포츠
+  from:
+  - 디시인사이드
+  find:
+  - 국가 히로뽕 합성어
+  - 과한 애국심 신조어
+  - 주모 한 사발
+  - 두 유 노 한국
+  - 국까 반대말

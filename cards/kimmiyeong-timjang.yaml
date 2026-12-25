@@ -1,0 +1,101 @@
+id: kimmiyeong-timjang
+name:
+  ko: 김미영 팀장입니다
+  en: This is Team Leader Kim Mi-young
+aliases:
+- 김미영 팀장
+- 김미영 팀장입니다 고객님
+kind: line
+origin:
+  region: kr
+  source: 대출 스팸·보이스피싱 문자
+  year: 2011
+  who: 대출 스팸 문자 발신자(가명)
+  line: 김미영 팀장입니다.
+  look: 휴대폰 문자 알림으로 뜨는 '김미영 팀장입니다. 고객님은 최저이율로…' 문구
+  verified: web
+  src: https://namu.wiki/w/%EA%B9%80%EB%AF%B8%EC%98%81%20%ED%8C%80%EC%9E%A5
+  src2: https://www.joongang.co.kr/article/10168834
+fetch:
+  query:
+  - 김미영 팀장입니다 스팸 문자
+  urls: []
+  local: null
+meaning: 대출 스팸과 보이스피싱 문자를 한 번에 떠올리게 하는 대표적인 이름
+explain: 2010년대 초 널리 퍼진 대출 권유 스팸 문자 첫머리에 쓰여 보이스피싱의 대명사가 된 이름이다. 실제 사건의 가명으로, 금융기관 직원을 사칭해 피해자를 노렸다. 지금은 어색하고 수상한
+  영업 연락이나 갑자기 돈 얘기를 꺼내는 친구를 놀릴 때 쓴다.
+meaning_en: An infamous pseudonym from early-2010s Korean loan-spam and phishing texts, now used to joke about shady
+  sales pitches or sudden money requests.
+emotion:
+- 의심
+- 풍자
+- 웃김
+use_when:
+- 모르는 번호에서 갑자기 대출·투자 안내 문자가 왔을 때
+- 오랜만에 연락 온 친구가 돈이나 영업 이야기를 꺼낼 때
+- 과장된 조건으로 홍보하는 광고 댓글을 비꼴 때
+- 게임 채팅에서 수상한 거래 제안을 받았을 때
+use_when_en:
+- When an unknown number suddenly texts you about loans or investments
+- When an old acquaintance messages out of nowhere to pitch something
+- When mocking an ad or comment with too-good-to-be-true terms
+- When someone makes a sketchy trade offer in game chat
+avoid:
+- 보이스피싱 실제 피해자를 조롱하는 영상
+- 타인을 사칭해 장난 문자를 보내는 콘텐츠
+avoid_en:
+- Videos mocking real voice-phishing victims
+- Prank content impersonating others via text
+swap:
+  keep:
+  - 정중한 영업 문체
+  - 첫머리 자기소개 형식
+  change:
+  - 제안하는 내용이나 조건
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 문자 알림 효과음과 함께 텍스트 말풍선으로 띄우면 바로 알아본다.
+  example:
+    situation: 안 친한 동기한테 '잠깐 통화돼?' 카톡이 왔을 때
+    text: 김미영 팀장입니다. 고객님 최저이율로…
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2011
+risk:
+  level: low
+  note: 실제 보이스피싱 조직이 쓰던 가짜 이름이에요. 피해자를 놀리거나 남을 속이는 문자에 쓰면 안 돼요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people: []
+  works:
+  - 대출 스팸 문자
+  situations:
+  - 스팸
+  - 수상한 연락
+  - 영업
+  - 보이스피싱 풍자
+  see:
+  - 문자 메시지
+  - 알림창
+  - 스마트폰 화면
+  topic:
+  - 뉴스
+  - 말투·대사
+  from:
+  - 스팸 문자
+  find:
+  - 대출 문자 팀장 이름
+  - 스팸 문자 원조
+  - 고객님 최저이율 문자
+  - 보이스피싱 대명사

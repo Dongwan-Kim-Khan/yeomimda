@@ -1,0 +1,110 @@
+id: bakje-cheonjae
+name:
+  ko: 박제가 되어 버린 천재를 아시오
+  en: Do you know a genius who became a stuffed specimen?
+aliases:
+- 박제된 천재
+- 천재를 아시오
+kind: line
+origin:
+  region: kr
+  source: 이상 단편소설 〈날개〉 (1936)
+  year: 1936
+  who: 이상 (소설 속 '나')
+  line: 박제가 되어 버린 천재를 아시오?
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EB%82%A0%EA%B0%9C(%EC%86%8C%EC%84%A4)
+  src2: https://www.youtube.com/watch?v=bOTmjrpL-6g
+fetch:
+  query:
+  - 박제가 되어 버린 천재를 아시오
+  urls: []
+  local: null
+meaning: 거창한 첫 문장에 빗대 처지나 흑역사를 비트는 말
+explain: 1936년 발표된 이상의 소설 〈날개〉의 첫 문장이다. 소설은 무기력하게 지내는 주인공을 그린다. 인터넷에서는 '박제가 되어 버린 ○○를 아시오?'로 바꿔, 누군가의 흑역사를 박제하거나
+  처지를 거창하게 털어놓을 때 쓴다.
+meaning_en: A grand opening line twisted to joke about someone's sorry state or embarrassing moment.
+emotion:
+- 자조
+- 무기력
+- 과장
+- 웃김
+- 비장
+use_when:
+- 밤샘 과제 뒤 멍하니 모니터만 바라보는 자신을 찍을 때
+- 예전 흑역사 사진이 단톡방에 다시 올라와 굳어 버렸을 때
+- 전성기 시절 실력을 떠올리며 게임 연패 화면을 올릴 때
+- 야근이 끝나지 않아 책상에서 돌처럼 멈춰 버린 동료를 볼 때
+use_when_en:
+- When filming yourself staring blankly at your screen after an all-nighter
+- When an old embarrassing photo resurfaces in the group chat
+- When posting a game losing streak while reminiscing about your peak
+- When seeing a coworker frozen at their desk from endless overtime
+avoid:
+- 고인이나 실제 피해자의 고통을 비유하는 글
+- 진지한 우울·질병 고백을 가볍게 놀리는 상황
+avoid_en:
+- Comparing real tragedies or the deceased to a 'stuffed specimen'
+- Making light of someone's genuine depression or illness
+swap:
+  keep:
+  - '''박제가 되어 버린 ○○를 아시오?'' 문어체 질문형'
+  change:
+  - '''박제'' 또는 ''천재'' 자리에 넣는 상황·인물'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 흑백 필터나 정지 화면 위에 명조체 자막으로 천천히 띄우면 고전 느낌이 난다.
+  example:
+    situation: 시험 기간 도서관 책상에 엎드려 뻗어 있을 때
+    text: 박제가 되어 버린 대학생을 아시오?
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 저작권 보호 기간이 끝난 고전 문학 구절이라 자유롭게 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이상
+  works:
+  - 날개
+  situations:
+  - 무기력
+  - 흑역사
+  - 영혼 탈출
+  - 자조
+  - 문학 드립
+  see:
+  - 책
+  - 명조체 자막
+  - 글
+  topic:
+  - 말투·대사
+  from:
+  - 날개
+  - 이상
+  find:
+  - 교과서 문학 첫 문장 밈
+  - 영혼 나간 상태 거창한 말
+  - 흑역사 박제 드립
+  - 무기력할 때 쓰는 소설 대사
+  - 천재 박제 패러디
+variants:
+- text: 박제가 되어 버린 천재들을 아시오?
+  note: 리그 오브 레전드 공식 유튜브 클래식 트레일러 제목
+  src: https://www.youtube.com/watch?v=bOTmjrpL-6g
+  text_en: Do you know the geniuses who became stuffed specimens?
+  note_en: Title of an official League of Legends Korea classic trailer

@@ -1,0 +1,114 @@
+id: muryang-gongcheo
+name:
+  ko: 무량공처
+  en: Unlimited Void (Muryokusho)
+aliases:
+- 고죠 사토루 무량공처
+- 영역전개 무량공처
+- Unlimited Void
+- 無量空処
+kind: scene
+origin:
+  region: kr
+  source: 애니 〈주술회전〉 1기
+  year: 2020
+  who: 고죠 사토루
+  line: 영역전개, 무량공처
+  look: 안대를 내린 고죠 사토루가 검지와 중지를 교차하는 수인을 맺으며 우주 같은 공간을 펼치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%AC%B4%EB%9F%89%EA%B3%B5%EC%B2%98
+  src2: https://m.blog.naver.com/grobiann/224448255612
+fetch:
+  query:
+  - 주술회전 고죠 사토루 무량공처 영역전개
+  - 고죠 사토루 료이키텐카이 무량공처
+  urls:
+  - url: https://www.youtube.com/watch?v=0n2uOC8WNqs
+    start: '0:00.7'
+    end: '0:07.5'
+    note: 고죠 사토루가 안대를 내리고 눈을 드러낸 뒤 수인을 맺으며 '영역전개 무량공처'를 외치는 장면
+  local: null
+meaning: 뇌에 정보가 넘쳐 정지되는 과부하 비유
+explain: 애니 〈주술회전〉에서 고죠 사토루가 펼치는 영역전개 '무량공처'에서 왔다. 상대에게 정보를 끝없이 흘려 넣어 아무것도 못 하게 멈춰 세우는 기술이다. 도저히 이해 안 되는 설명이나 말을
+  듣고 머리가 정지했을 때 쓴다.
+meaning_en: Satoru Gojo's Domain Expansion from Jujutsu Kaisen that overloads a target's brain with infinite information,
+  used for total brain-freeze moments.
+emotion:
+- 과부하
+- 황당
+- 멋짐
+- 패러디
+use_when:
+- 전공 교수가 슬라이드 한 장에 공식 12개를 빽빽하게 띄웠을 때
+- 회식에서 선배가 아무 맥락 없는 인생 훈계를 30분째 이어 갈 때
+- 친구가 꿈 이야기를 두서없이 쏟아 내서 뇌가 멈췄을 때
+- 새 알바 첫날 포스기 단축키 40개를 한꺼번에 외우라고 할 때
+- 게임 패치 노트가 10페이지 넘게 올라와서 읽기 포기했을 때
+use_when_en:
+- When a professor puts 12 formulas on a single lecture slide
+- When a coworker goes on a 30-minute rambling lecture at dinner
+- When a friend tells a chaotic dream with zero plot logic
+- When your new part-time job asks you to memorize 40 POS shortcuts on day one
+- When a game drops a 10-page patch note wall of text
+avoid:
+- 진짜 뇌 질환이나 정신 건강 이야기를 다루는 영상
+- 광고·공모전에 애니메이션 원본 장면 그대로 쓰기
+avoid_en:
+- Videos discussing real brain injuries or medical conditions
+- Using the original anime clip directly in ads or contests
+swap:
+  keep:
+  - 중지와 검지를 꼰 수인
+  - '''영역전개, 무량공처'' 외침'
+  - 정보 과부하로 멈추는 연출
+  change:
+  - 머리가 멈추게 만든 원인(과제·설명·문서 등)
+edit:
+  layout: hero
+  sec: 7.0
+  audio: original
+  note: 복잡한 화면을 1초 보여 준 뒤 수인과 '무량공처' 구간을 2~3초 붙이고, 화면을 잠시 정지시키면 과부하 느낌이 살아난다.
+  example:
+    situation: 시험 전날 300쪽 PDF 요약본을 열어 봤을 때
+    text: 내 뇌에 무량공처 들어왔다
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션 장면과 음성이라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 고죠 사토루
+  works:
+  - 주술회전
+  situations:
+  - 정보 과부하
+  - 뇌정지
+  - 설명
+  - 과제
+  - 패러디
+  see:
+  - 손가락 수인
+  - 우주 배경
+  - 눈 클로즈업
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 주술회전
+  find:
+  - 눈 가린 남자 손가락 꼬는 장면
+  - 뇌 정지 애니 밈
+  - 무한 정보 영역전개
+  - 료이키텐카이 무료쿠쇼

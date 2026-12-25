@@ -1,0 +1,19 @@
+{
+  "name": "yeomimda",
+  "owner": {
+    "name": "Dongwan-Kim-Khan"
+  },
+  "metadata": {
+    "description": "여밈다 — Korean Meme Cards (skill + MCP server)"
+  },
+  "plugins": [
+    {
+      "name": "yeomimda",
+      "source": "./",
+      "description": "여밈다 — Korean Meme Cards. 한국어 밈 카드 스킬 + MCP — 장면에 맞는 밈 찾기(pick/auto), 원본 구간 링크, 틀에 글자 얹기. Korean meme cards: scene → meme picker, source links with timestamps, template text overlay.",
+      "version": "0.1.0",
+      "category": "media",
+      "tags": ["korean", "meme", "video-editing", "mcp"]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+id: eommado-saramiya
+name:
+  ko: 엄마도 사람이야, 사람!
+  en: Mom is a human too!
+aliases:
+- 엄마도 사람이야 사람
+- 엄마도 사람이야
+- 이번엔 널 믿었단 말이야
+kind: scene
+origin:
+  region: kr
+  source: EBS 〈달라졌어요〉 '눈물로 얼룩진 모정의 세월' 편
+  year: 2015
+  who: 어머니 (출연자)
+  line: 엄마도 사람이야 사람!! 어? 이번엔 널 믿었단 말이야!
+  look: 컴퓨터 앞 아들에게 지친 어머니가 방에서 절규하며 오열하는 방송 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%97%84%EB%A7%88%EB%8F%84%20%EC%82%AC%EB%9E%8C%EC%9D%B4%EC%95%BC%20%EC%82%AC%EB%9E%8C
+  src2: https://www.joongang.co.kr/article/21288048
+fetch:
+  query:
+  - 달라졌어요 엄마도 사람이야 사람
+  - EBS 눈물로 얼룩진 모정의 세월
+  urls:
+  - url: https://www.youtube.com/watch?v=YQ7VSfRRTVQ
+    start: '0:00.0'
+    end: '0:04.1'
+    note: EBS 방송 중 '엄마도 사람이야 사람 이번에는 널 믿었단 말이야' 자막이 나오는 장면
+  local: null
+meaning: 참아 온 서러움과 실망이 터지며 나도 감정이 있다고 외침
+explain: 2015년 1월 EBS 〈달라졌어요〉 '눈물로 얼룩진 모정의 세월' 편에서 집에서 게임만 하는 아들에게 어머니가 참다못해 외친 말이다. 믿고 기다렸는데 또 실망했다는 절규로 큰 화제가
+  됐다. 자꾸 반복되는 실망이나 무리한 부탁에 지쳐 감정적으로 호소할 때 쓴다.
+meaning_en: An emotional outburst from a 2015 EBS family counseling broadcast where a mother cries out in exhaustion,
+  used when pushed past your limit by repeated letdowns.
+emotion:
+- 절규
+- 서러움
+- 답답함
+use_when:
+- 팀원 대신 혼자 과제 마감을 떠안다가 결국 폭발할 때
+- 식단·절약·운동 다짐을 또 깬 나 자신에게 하소연할 때
+- 알바 대타를 계속 부탁하는 친구에게 진심 반 장난 반으로 외칠 때
+- 기다리던 게임 서버나 앱이 또 터져서 지칠 때
+use_when_en:
+- When snapping after carrying a group project alone for the third time
+- When lamenting that you broke your diet or budget promise yet again
+- When playfully pleading with a friend who keeps asking you to cover their shifts
+- When a game server or app crashes right after you trusted it wouldn't
+avoid:
+- 실제 출연 가족의 실명이나 사연을 조롱·비하하는 영상
+- 심각한 가정폭력·정신건강 사연에 가볍게 갖다 쓰기
+avoid_en:
+- Mocking the real broadcast family's names or personal struggles
+- Making light of actual domestic abuse or mental health crises
+swap:
+  keep:
+  - ~도 사람이야, 사람!
+  - 이번엔 널 믿었단 말이야
+  change:
+  - 엄마 대신 지친 사람·역할(나, 팀장, 알바생 등)
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 말풍선·자막 패러디 위주로 쓰고, 방송 원본 클립과 일반인 얼굴 노출은 최소화한다.
+  example:
+    situation: 조원이 발표 하루 전에 또 자료를 안 보내줬을 때
+    text: 조장도 사람이야, 사람! 이번엔 널 믿었단 말이야!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2015
+risk:
+  level: high
+  note: 실존 일반인이 나온 방송 장면이라 저작권과 초상권이 모두 걸려 있어요. 영상 대신 말만 빌려 쓰세요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people: []
+  works:
+  - 달라졌어요
+  situations:
+  - 참다 폭발
+  - 실망
+  - 과도한 부탁
+  - 지침
+  see:
+  - 방 안
+  - 컴퓨터 책상
+  - 우는 어머니
+  - 방송 자막
+  topic:
+  - 예능
+  - 뉴스
+  - 말투·대사
+  from:
+  - 달라졌어요
+  find:
+  - 엄마도 사람이야 원본
+  - EBS 오열 엄마 짤
+  - 이번엔 널 믿었단 말이야
+  - 게임만 하는 아들 엄마 방송

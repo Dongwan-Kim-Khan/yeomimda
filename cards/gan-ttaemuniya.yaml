@@ -1,0 +1,145 @@
+id: gan-ttaemuniya
+name:
+  ko: 간 때문이야
+  en: It's because of the liver
+aliases:
+- 우루사 차두리 CM송
+- 피곤은 간 때문이야
+- 간 덕분이야
+- 우루사 CM송
+- 차두리 우루사
+kind: sound
+origin:
+  region: kr
+  source: 대웅제약 우루사 광고(차두리 출연, 2011년 1월 첫 방송)
+  year: 2011
+  who: 차두리(광고 모델), 노래 래준, 작사 임주혁
+  line: 간 때문이야~
+  look: 차두리가 춤추는 광고 영상, 합성 갤러리에서 '○○ 때문이야' 변형이 대량 제작됨
+  verified: checked
+  src: https://namu.wiki/w/%EA%B0%84%20%EB%95%8C%EB%AC%B8%EC%9D%B4%EC%95%BC
+fetch:
+  query:
+  - 우루사 차두리 간 때문이야 광고
+  - 간 때문이야 CM송
+  urls:
+  - url: https://www.youtube.com/watch?v=ULY5Y3yLpLI
+    start: '0:04.7'
+    end: '0:08.4'
+    note: 대웅제약(공식) — 대웅제약 공식 채널 '2011 우루사 간 때문이야 1차 TV광고'.
+  local: null
+meaning: 무엇이든 '○○ 때문이야' 하고 탓하는 CM송
+explain: 2011년 방송된 대웅제약 우루사 광고에서 차두리가 춤추며 부른 노래다. 피로를 간 탓으로 돌리는 멜로디가 귀에 박혀 '간' 자리에 다른 말을 넣은 패러디가 쏟아졌다. 일이 안 풀린 원인을
+  엉뚱한 데 떠넘길 때 쓴다.
+meaning_en: An Urusa ad jingle 'It's because of the liver', reused to blame anything on anything.
+emotion:
+- 중독
+- 웃김
+use_when:
+- 늦게 일어난 걸 푹신한 베개 탓으로 돌릴 때
+- 게임에서 진 뒤 마우스패드를 노려볼 때
+- 살찐 이유를 집 앞에 새로 생긴 빵집에 떠넘길 때
+- 보고서 오타를 키보드 자판 배열 탓으로 우길 때
+use_when_en:
+- When you blame your soft pillow for oversleeping
+- When you glare at the mouse pad after losing
+- When you blame the new bakery for your weight
+- When you blame the keyboard layout for report typos
+avoid:
+- 광고 음원을 공모전·광고 영상에 그대로 쓰기(저작권)
+- 실제 건강 문제를 놀리는 맥락에 쓰기
+- '''~때문이야~'' 억양을 안 따르고 평범하게 읽기'
+avoid_en:
+- Using the ad jingle in contest entries or paid ads
+- Using it to tease real health problems
+- Reading it flat without the '~ttaemuniya~' melody
+swap:
+  keep:
+  - 멜로디와 '~때문이야~' 억양
+  change:
+  - 원인 낱말(배리에이션)
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 원인을 뒤집어씌우는 컷의 박에 후렴이 닿게 시작점을 맞춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 광고 음원과 영상의 저작권은 대웅제약에 있어요. 문구를 바꿔 쓰는 건 자유예요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 차두리
+  - 래준
+  - 임주혁
+  - 노경환(기타)
+  - 차범근
+  - 정대세
+  - 윤종신
+  works:
+  - 우루사(대웅제약)
+  - 라 쿠카라차(원곡 멕시코 민요)
+  - 휘닉스 커뮤니케이션즈
+  situations:
+  - 피곤
+  - 간
+  - 원인 탓하기
+  - 광고송
+  - 귀에 맴돎
+  - 축구
+  - 잘못 들음
+  see:
+  - 춤
+  - 축구선수
+  - 피로회복제
+  topic:
+  - 광고
+  - 노래
+  - 춤
+  - 축구
+  from:
+  - 우루사
+  find:
+  - 간 때문이야 춤
+  - 차두리 춤추는 광고
+  - 피곤한 이유 노래
+  - 때문이야 합성
+  - 약 광고 노래
+  - 멕시코 민요 광고
+  - 피곤은 간 때문
+  - 원인 갖다 붙이기
+variants:
+- text: 간때문이야~간때문이야~ 담력은 간 때문이야♬
+  note: 네이트판 글 제목. '피로' 자리를 '담력'으로 바꿈
+  src: https://pann.nate.com/talk/312975196
+  best: true
+  text_en: 간때문이야 (it's the liver)~ it's the liver~ courage is because of the liver♬
+  note_en: Nate Pann post title; 'fatigue' swapped for 'courage'
+- text: 탁재훈이야 / 너 때문이야 / 콩 때문이야 / 북한 때문이야 / 간 대머리야
+  note: '''간 때문이야''를 잘못 듣고 만든 배리에이션 목록(정대세는 ''간 대머리야''로 들었다는 일화)'
+  src: https://namu.wiki/w/%EA%B0%84%20%EB%95%8C%EB%AC%B8%EC%9D%B4%EC%95%BC
+  use: false
+- text: 간 덕분이야
+  note: 2012-02 차범근·차두리·차세찌 3부자 편 3탄 별칭
+  src: https://namu.wiki/w/%EA%B0%84%20%EB%95%8C%EB%AC%B8%EC%9D%B4%EC%95%BC
+  use: false
+- text: 피곤은 간 때문이야 → 피곤한 간 때문이야
+  note: 광고 자막이 바뀐 것(과장광고 시정 권고 때문이라는 설)
+  src: https://namu.wiki/w/%EA%B0%84%20%EB%95%8C%EB%AC%B8%EC%9D%B4%EC%95%BC
+  use: false
+- text: ★★간 때문이야(토끼와 거북이)★★
+  note: 네이트판 글 제목. 토끼 간 이야기에 CM송 제목을 붙임
+  src: https://pann.nate.com/talk/315755230
+  text_en: ★★간 때문이야 (It's because of the liver) (The Hare and the Tortoise)★★
+  note_en: Nate Pann post title; jingle name on the rabbit-liver tale

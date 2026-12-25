@@ -1,0 +1,116 @@
+id: gachi-jugeullae
+name:
+  ko: 나랑 같이 죽을래
+  en: Do you want to die with me? (I'm Sorry, I Love You)
+aliases:
+- 밥 먹을래 나랑 같이 죽을래
+- 밥 먹을래 나랑 살래
+- 미사 소지섭 명대사
+kind: scene
+origin:
+  region: kr
+  source: 미안하다, 사랑한다 (KBS2 드라마) 9회
+  year: 2004
+  who: 차무혁(소지섭 분)
+  line: 밥 먹을래, 나랑 같이 죽을래?
+  look: 밤거리 차 안에서 빵모자를 쓴 남자가 옆자리 여자를 돌아보며 다그치는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%EB%AF%B8%EC%95%88%ED%95%98%EB%8B%A4,%20%EC%82%AC%EB%9E%91%ED%95%9C%EB%8B%A4
+  src2: https://isplus.com/article/view/isp202506170185
+fetch:
+  query:
+  - 미안하다 사랑한다 밥 먹을래 나랑 같이 죽을래 KBS
+  urls:
+  - url: https://www.youtube.com/watch?v=e6C56ju6u9o
+    start: '1:39.2'
+    end: '1:43.8'
+    note: KBS Entertain — 차 안에서 차무혁이 송은채에게 '밥 먹을래 나랑 같이 죽을래'를 말하는 장면
+  local: null
+meaning: 거절 못 할 극단적 양자택일을 던지는 과장된 말투
+explain: KBS2 드라마 〈미안하다, 사랑한다〉 9회에서 차무혁(소지섭)이 식음을 전폐한 송은채(임수정)에게 차 안에서 내뱉은 대사다. '나랑 뽀뽀할래', '잘래', '살래'를 차례로 묻다 '나랑
+  같이 죽을래?'로 치닫는다. 상대가 선택을 피할 때 과장된 둘 중 하나를 던지며 재촉할 때 쓴다.
+meaning_en: An intense, dramatic either-or ultimatum from I'm Sorry, I Love You, used humorously to pressure someone
+  into doing something simple like eating.
+emotion:
+- 박력
+- 과장
+- 절박함
+- 웃김
+use_when:
+- 바쁘다고 밥을 거르는 친구에게 점심 먹으러 가자고 조를 때
+- 과제 하기 싫어하는 조원에게 지금 시작하자고 극단적으로 보챌 때
+- 운동 안 가는 동생에게 나가자고 농담으로 협박할 때
+- 친구와 저녁 메뉴를 못 정하고 극단적 선택지를 던질 때
+use_when_en:
+- When you push a busy friend who keeps skipping meals to eat lunch
+- When you jokingly give a procrastinating teammate an extreme ultimatum
+- When you playfully threaten a sibling to finally go work out
+- When friends can't pick dinner and you throw out absurd either-or choices
+avoid:
+- 실제 자해·동반 사망 암시나 협박 맥락
+- 연인 간 강압적 태도나 데이트 폭력을 미화하는 글
+avoid_en:
+- Real self-harm, suicide references, or actual threats
+- Content glorifying coercive behavior or dating violence
+swap:
+  keep:
+  - '''밥 먹을래, 나랑 ○○할래?'' 반복 리듬'
+  change:
+  - 앞뒤의 선택지
+edit:
+  layout: hero
+  sec: 4.5
+  audio: original
+  note: 4.6초, 원음 그대로. 실제 심각한 상황이 아닌 식사·약속 같은 가벼운 선택에 붙인다.
+  example:
+    situation: 야근 중인 동기에게 저녁이라도 먹자고 끌고 갈 때
+    text: 밥 먹을래, 나랑 같이 죽을래?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2004
+risk:
+  level: high
+  note: KBS 방송 장면이라 저작권은 방송사에 있고, 요즘은 강압적 표현으로 읽힐 수도 있어 농담으로만 써야 해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 소지섭
+  - 임수정
+  works:
+  - 미안하다, 사랑한다
+  situations:
+  - 재촉
+  - 양자택일
+  - 강요
+  - 밥 먹자
+  see:
+  - 밤
+  - 차 안
+  - 빵모자
+  - 남자
+  - 여자
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 미안하다, 사랑한다
+  find:
+  - 소지섭 차 안에서 밥 먹을래
+  - 빵모자 남자 고백 협박
+  - 미안하다 사랑한다 차 장면
+  - 임수정 소지섭 자동차
+  - 둘 중 하나 고르라는 드라마 대사
+variants:
+- text: 밥 먹을래 나랑 사귈래
+  note: 유튜브 패러디·클립 제목에 쓰인 순화 버전
+  src: https://www.youtube.com/watch?v=FxXNIEOLC_Y
+  text_en: Will you eat with me, or date me?
+  note_en: Lighter parody wording seen in YouTube clip titles

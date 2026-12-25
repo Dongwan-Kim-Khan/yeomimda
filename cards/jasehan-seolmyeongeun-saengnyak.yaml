@@ -1,0 +1,118 @@
+id: jasehan-seolmyeongeun-saengnyak
+name:
+  ko: 더 이상의 자세한 설명은 생략한다
+  en: I will omit any further detailed explanation
+aliases:
+- 자세한 설명은 생략한다
+- 더 이상의 자세한 설명은 생략한다.
+- 교강용 설명 생략
+kind: image
+origin:
+  region: kr
+  source: 김성모 만화 〈대털〉
+  year: 2002
+  who: 교강용 (김성모 만화 주인공)
+  line: 더 이상의 자세한 설명은 생략한다.
+  look: 검은 선글라스를 낀 거친 인상 남자의 얼굴 클로즈업과 굵은 말풍선
+  verified: web
+  src: https://namu.wiki/w/%EB%8D%94%20%EC%9D%B4%EC%83%81%EC%9D%98%20%EC%9E%90%EC%84%B8%ED%95%9C%20%EC%84%A4%EB%AA%85%EC%9D%80%20%EC%83%9D%EB%9E%B5%ED%95%9C%EB%8B%A4.
+  src2: https://www.joongang.co.kr/article/23926967
+fetch:
+  query:
+  - 대털 더 이상의 자세한 설명은 생략한다
+  - 김성모 교강용 설명 생략
+  urls: []
+  local: null
+meaning: 말로 길게 풀기 곤란하거나 뻔한 내용을 뚝 끊어 넘김
+explain: 김성모 화백이 2002년 연재한 만화 〈대털〉에서 주인공 교강용이 적외선 굴절기 제조법을 설명하다 갑자기 멈추며 한 말이다. 작가는 모방 범죄를 막으려고 끊었다고 인터뷰에서 밝혔다. 길게
+  설명하기 귀찮거나 모두가 뻔히 아는 결과를 줄일 때 쓴다.
+meaning_en: A blunt panel from Kim Seong-mo's 2002 comic Daeteol that abruptly cuts off an explanation, used when
+  something is obvious or too awkward to spell out.
+emotion:
+- 능청
+- 단호
+- 웃김
+use_when:
+- 시험 전날 밤새고 본 시험 결과를 차마 말로 풀기 싫을 때
+- 다이어트 3일 차에 배달 앱을 켠 뒤 결말을 넘길 때
+- 회사 회의에서 다들 이미 아는 문제를 짧게 줄여 말할 때
+- 친구와 게임 내기를 하고 졌다는 사실만 쿨하게 남길 때
+use_when_en:
+- When you don't want to elaborate on how your exam went after pulling an all-nighter
+- When skipping past the obvious ending of ordering late-night food on day 3 of a diet
+- When wrapping up a meeting point that everyone already knows
+- When casually glossing over losing a bet to a friend
+avoid:
+- 실제로 상세 설명이 필요한 안내문·의약품·계약서 콘텐츠
+- 작가 허락 없이 만화 원본 컷을 채용 공고·상업 광고에 그대로 넣기
+avoid_en:
+- Guides, medical notices, or contracts where details actually matter
+- Using the original comic panel in job ads or commercial campaigns without permission
+swap:
+  keep:
+  - 더 이상의 자세한 설명은 생략한다
+  change:
+  - 앞에 붙는 상황 설명
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 결정적 장면 직전에 정지 화면으로 1.5초 끊어 넣고 자막으로 띄우면 좋다.
+  example:
+    situation: 점심시간에 다이어트 샐러드 먹고 밤 11시에 라면 물 올렸을 때
+    text: 더 이상의 자세한 설명은 생략한다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 만화 원본 컷은 작가 저작권이 있어 광고나 채용 공고에 무단으로 쓰면 안 돼요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 김성모
+  works:
+  - 대털
+  situations:
+  - 생략
+  - 뻔한 결과
+  - 귀찮음
+  - 말 줄이기
+  see:
+  - 만화 컷
+  - 선글라스 남자
+  - 말풍선
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 대털
+  find:
+  - 김성모 설명 생략 짤
+  - 만화 자세한 설명 생략
+  - 교강용 말풍선 짤
+  - 설명 뚝 끊는 만화 밈
+variants:
+- text: “난 근성작가 김성모”… 더 이상의 자세한 설명은 생략한다
+  note: 조선일보 기사 제목
+  src: https://www.chosun.com/national/weekend/2020/10/10/HNPNQTKGHZCFPK4XVHQDEIQVWQ/
+  text_en: '''I''m a gritty artist, Kim Seong-mo''... I''ll omit any further explanation'
+  note_en: Chosun Ilbo article headline
+- text: '"자세한 설명은 생략한다"…김성모 만화 ''대털'' 21년 만에 연재'
+  note: 파이낸셜뉴스 기사 제목
+  src: https://www.fnnews.com/news/202407011525077310
+  text_en: '''I''ll omit the detailed explanation''... Kim Seong-mo''s Daeteol returns after 21 years'
+  note_en: Financial News article headline
+- text: 아시아경제 김성모 만화 도용, "더 이상의 자세한 설명은 생략한다"
+  note: AP신문 기사 제목
+  src: https://www.apnews.kr/news/articleView.html?idxno=1058337
+  text_en: Asia Economy's unauthorized comic use, 'I'll omit any further explanation'
+  note_en: AP News Korea article headline

@@ -1,0 +1,124 @@
+id: kimmin-follow
+name:
+  ko: 김민 따라하기
+  en: null
+aliases:
+- 동두천 자연인
+- 동두천 자연인 모드
+- 요즘 대세 김민 따라하기
+- 김민님 낭만 따라잡기
+kind: format
+origin:
+  region: kr
+  source: MBC '나 혼자 산다' 배우 김민 편(2026년 10월 2일 방송)
+  note: 발전기를 돌리고 바닥을 직접 시멘트로 고치는 모습에 '동두천 자연인'이라는 별명이 붙었다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/272
+fetch:
+  query:
+  - 김민 따라하기
+  urls:
+  - url: https://www.youtube.com/watch?v=GT4FCrE381c
+    start: '0:17.0'
+    end: '0:43.0'
+    note: '엠뚜루마뚜루 : MBC 공식 종합 채널(공식) — 원본 방송 = MBC 나 혼자 산다 2026-10-02 방송분 김민 편(공식 클립 ''인생 자체가 파신이었네ㄷㄷ 무술 훈련하고 마당에서
+      고기 구워먹는 김민'', 22분).'
+  local: null
+meaning: 배우 김민의 자연인 같은 생활을 흉내 내는 놀이
+explain: 2026년 10월 '나 혼자 산다'에서 배우 김민이 동두천의 90년 된 옛집에 사는 모습이 나간 뒤 생겼다. 고기를 손으로 뜯는 투박한 생활을 따라 찍으며, 본인도 패러디를 모아 올렸다.
+  꾸밈없이 거칠게 지내는 척할 때 쓴다.
+meaning_en: Parodies copying actor Kim Min's old-house life in Dongducheon shown on 'I Live Alone'; he posted his
+  own version.
+emotion:
+- 패러디
+- 일상
+use_when:
+- 캠핑장에서 장작불 고기를 손으로 들고 뜯을 때
+- 자취방 보일러가 고장 나 원시 생활을 하게 됐을 때
+- 고장 난 가구를 직접 뚝딱거리며 고칠 때
+- 가위를 못 찾아 김치를 통째로 베어 물 때
+use_when_en:
+- When you tear into campfire meat with your bare hands
+- When your boiler breaks and you go full survival mode
+- When you bang away fixing broken furniture yourself
+- When you can't find scissors and bite the kimchi whole
+avoid:
+- 배우 김민을 조롱하는 연출
+- 방송(MBC) 원본 화면을 그대로 쓰기
+- 실제 낡은 집·생활을 비하하는 연출
+avoid_en:
+- Staging it to mock actor Kim Min
+- Using the original TV (MBC) footage as is
+- Staging it to put down real old homes or ways of living
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 고기를 손으로 뜯는 클로즈업에 '동두천 자연인 모드' 자막을 달고 씹는 소리를 살린다.
+  example:
+    situation: 시골집 방학 브이로그
+    text: 김민 따라하기
+    situation_en: Vacation vlog at a countryside house
+    text_en: Copying Kim Min (김민 따라하기)
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-10
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김민
+  works:
+  - MBC '나 혼자 산다'
+  - 유튜브 '꼰대희'
+  situations:
+  - 캠핑
+  - 장작불
+  - 고기
+  - 낭만
+  - 투박한 생활
+  - 자연인
+  - 패러디
+  see:
+  - 배우
+  - 구옥
+  - 마당
+  - 자연인
+  topic:
+  - 예능
+  - 인터넷 문화
+  - 집·이사
+  from:
+  - 나 혼자 산다
+  find:
+  - 동두천 자연인
+  - 옛날 집 생활 따라하기
+  - 나혼산 패러디
+  - 낭만 구옥 생활
+  - 시골집 살이 흉내
+  - SNS 따라하기 유행
+  - 자연인 모드
+  - 구옥 감성
+variants:
+- text: 요즘 대세 김민 따라하기
+  note: 배우 본인 SNS 글, 시청자 흉내 영상 공유 (기사 인용)
+  text_en: Copying Kim Min, the hot thing these days
+  note_en: The actor's own post sharing fans' imitations (quoted in the news)
+  src: https://www.mydaily.co.kr/page/view/2026100811024016348
+  best: true

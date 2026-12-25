@@ -1,0 +1,125 @@
+id: ppappinom
+name:
+  ko: 빠삐놈
+  en: PapiNom
+aliases:
+- 빠삐놈 리믹스
+- 빠삐놈 디스코믹스
+- 빠삐놈 송
+- 빠삐토닉
+kind: sound
+origin:
+  region: kr
+  source: 디시인사이드 합성-필수요소 갤러리 (빠삐코 CF + 영화 〈좋은 놈, 나쁜 놈, 이상한 놈〉 OST)
+  year: 2008
+  who: ESTi(디제이늅), tubebell
+  line: null
+  look: 빠삐코 아이스크림 이미지와 〈놈놈놈〉 추격전·당시 가요 무대가 빠르게 겹치는 합성 뮤직비디오
+  verified: checked
+  src: https://namu.wiki/w/%EB%B9%A0%EC%82%90%EB%86%88
+  src2: https://news.sbs.co.kr/news/endPage.do?news_id=N1000452067
+fetch:
+  query:
+  - 빠삐놈 디스코믹스
+  - 빠삐놈 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=9G9rIzN9E6w
+    start: '0:47.7'
+    end: '0:55.0'
+    note: 빠삐코 포장과 가요 무대가 리믹스 비트에 맞춰 빠르게 교차하는 구간
+  local: null
+meaning: 2008년 여름을 휩쓴 빠삐코 CM송과 영화 음악 합성 리믹스
+explain: 2008년 7월 디시인사이드 합성 갤러리에서 빙과 '빠삐코' CM송과 영화 〈좋은 놈, 나쁜 놈, 이상한 놈〉 OST를 섞어 만든 합성물이다. 전진·이효리·엄정화 노래를 더한 댄스 버전까지
+  퍼져 빠삐코 광고가 다시 방영될 만큼 화제였다. 2000년대 후반의 정신없는 신남을 불러올 때 쓴다.
+meaning_en: A legendary 2008 Korean internet mashup blending the Papico popsicle jingle with the soundtrack of The
+  Good, the Bad, the Weird.
+emotion:
+- 신남
+- 병맛
+- 추억
+use_when:
+- 전혀 안 어울리는 두 노래나 장면을 억지로 섞어 웃기고 싶을 때
+- 2000년대 후반 싸이월드·유행가 추억을 한 번에 꺼낼 때
+- 폭염 속 편의점에서 빠삐코 같은 옛날 빙과를 집었을 때
+- 별일 아닌 과제나 집안일을 쓸데없이 비장하고 신나게 편집할 때
+use_when_en:
+- When mashing up two wildly mismatched songs or clips for comedy
+- When bringing back late-2000s Korean internet nostalgia
+- When buying a nostalgic Papico ice pop during summer
+- When editing mundane chores or homework like an absurd rave
+avoid:
+- 진지한 추모·사과·공식 안내 영상
+- 원곡과 영화 OST 음원이 섞인 합성곡을 상업 광고에 쓰기
+avoid_en:
+- Serious memorials, apologies, or formal announcements
+- Using the mashed-up tracks commercially without music clearances
+swap:
+  keep:
+  - CM송과 웅장한 추격전 비트의 빠른 매시업 분위기
+  change:
+  - 얹는 화면이나 패러디 소재
+edit:
+  layout: audio_only
+  sec: 7.5
+  audio: original
+  note: 7초 안팎 리믹스 하이라이트를 깔고 화면 전환을 비트마다 짧게 끊어 붙이면 2008년 합성물 느낌이 산다.
+  example:
+    situation: 여름밤 편의점 냉동고에서 빠삐코를 꺼낼 때
+    text: (빠삐놈 리믹스 3초 재생)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2008-07
+risk:
+  level: high
+  note: 빙과 광고 음악과 영화 OST, 여러 가요가 섞여 있어 음원 저작권이 복잡해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 전진
+  - 이효리
+  - 엄정화
+  works:
+  - 좋은 놈, 나쁜 놈, 이상한 놈
+  - 빠삐코
+  situations:
+  - 추억
+  - 합성
+  - 신남
+  - 병맛
+  see:
+  - 아이스크림
+  - 추격전
+  - 가요 무대
+  - 빠른 편집
+  topic:
+  - 노래
+  - 광고
+  - 영화
+  from:
+  - 디시인사이드
+  - 빠삐코
+  - 좋은 놈, 나쁜 놈, 이상한 놈
+  find:
+  - 2008년 빠삐코 합성곡
+  - 놈놈놈 OST 리믹스
+  - 악마의 음악 빙과 밈
+  - 전삐놈 원본
+variants:
+- text: 9시빠삐코
+  note: SBS 뉴스 보도에 언급된 뉴스 시그널 음악 합성 버전
+  src: https://news.sbs.co.kr/news/endPage.do?news_id=N1000452067
+  text_en: 9 o'clock Papico
+  note_en: A remix blending the Papico jingle with a TV evening news theme
+- text: 빠삐릭스
+  note: SBS 뉴스 보도에 언급된 영화 〈매트릭스〉 음악 합성 버전
+  src: https://news.sbs.co.kr/news/endPage.do?news_id=N1000452067
+  text_en: Papirix
+  note_en: A remix blending the Papico jingle with music from The Matrix

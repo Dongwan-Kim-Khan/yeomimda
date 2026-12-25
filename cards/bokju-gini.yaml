@@ -1,0 +1,135 @@
+id: bokju-gini
+name:
+  ko: 폭주기니 (폭주하는 기니피그 챌린지)
+  en: Rampaging guinea pig challenge (Bokju-gini)
+aliases:
+- 폭주기니 챌린지
+- 폭주하는 기니피그
+- '#폭주기니'
+kind: format
+origin:
+  region: kr
+  source: 아이브 'ATTITUDE'(2025-02-03 발매) 후렴 안무 구간에 팬들이 붙인 별명 → 틱톡·릴스·쇼츠 챌린지
+  year: 2025
+  who: 아이브 레이 등 아이돌·팬
+  line: null
+  look: 팔을 힘차게 시간차로 흔들며 돌진하듯 움직이는 짧은 동작. 아이돌뿐 아니라 일반인·캐릭터 계정도 참여.
+  verified: web
+  src: https://www.memenews.kr/memes/85
+  src2: https://www.kmeme.co.kr/meme/%ED%8F%AD%EC%A3%BC%EA%B8%B0%EB%8B%88-%EC%B1%8C%EB%A6%B0%EC%A7%80
+fetch:
+  query:
+  - 폭주기니 챌린지
+  - 폭주기니 뜻 아이브
+  urls:
+  - url: https://www.youtube.com/watch?v=h3JHVZwlYyM
+    start: null
+    end: null
+    note: JTBC Entertainment(공식) — '[한블리] 폭주기니 레쓰고 아이브 레이의 ATTITUDE 맛보기 댄스'(497초)와 아이브 매거진 '폭주기니의 의미를 알고싶다면?'(68초).
+      제목으로만 확인했고 동작 시각은 못 잡음. 챌린지 원 영상은 레이 SNS 쇼츠로 보이나 못 찾음.
+  local: null
+meaning: 팔을 흔들며 신나게 돌진하는 귀여운 춤 챌린지
+explain: 아이브의 'ATTITUDE' 후렴에서 팔을 시간차로 흔드는 안무에 팬들이 '폭주하는 기니피그'라는 별명을 붙인 것이다. 2025년 숏폼 챌린지로 퍼졌다. 신이 나서 혼자 또는 떼 지어
+  달려갈 때 쓴다.
+meaning_en: A cute hyped-up charge with arms swinging, alone or in a pack
+emotion:
+- 귀여움
+- 신남
+- 흥
+use_when:
+- 마지막 시험지를 내고 친구들과 복도를 달려 나올 때
+- 퇴근 시간에 팀원들이 우르르 엘리베이터로 몰려갈 때
+- 아무도 없는 엘리베이터에서 혼자 신나게 팔을 흔들 때
+- 학식에 돈가스가 뜬 날 다 같이 식당으로 돌진할 때
+use_when_en:
+- When you sprint down the hall with friends after the last exam
+- When the whole team stampedes to the lift at quitting time
+- When you flail happily alone in an empty elevator
+- When everyone charges to the cafeteria on cutlet day
+avoid:
+- 원곡 음원 그대로 깔기
+- 타인 얼굴이 나온 챌린지 영상 사용
+avoid_en:
+- Playing the original track as is
+- Using challenge videos that show other people's faces
+swap:
+  keep:
+  - 팔을 흔들며 돌진하는 동작
+  - '''폭주기니'' 이름'
+  change:
+  - 참여하는 사람·장소
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 친구들이 화면 안쪽에서 카메라로 달려오게 찍고 '폭주기니'를 컷 시작에 크게 띄운다.
+  example:
+    situation: 모든 과제 제출 직후
+    text: 폭주기니
+    situation_en: Right after submitting everything
+    text_en: 폭주기니 (hyped charge)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-02
+risk:
+  level: high
+  note: 노래와 원본 안무 영상은 저작물이라, 직접 찍은 동작과 문구로만 하고 노래는 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 레이(아이브)
+  works:
+  - ATTITUDE(아이브)
+  situations:
+  - 달리기
+  - 신남
+  - 챌린지
+  - 단체 이동
+  - 귀여움
+  see:
+  - 팔 흔들기
+  - 기니피그
+  - 돌진
+  - 아이돌
+  topic:
+  - 아이돌
+  - 춤
+  - 동물
+  - 틱톡 챌린지
+  from:
+  - 아이브
+  find:
+  - 팔 흔들며 돌진
+  - 폭주하는 기니피그
+  - 신나게 달려가는 춤
+  - 귀여운 돌진 동작
+  - 멈출 수 없는 춤
+  - 떼지어 이동하는 챌린지
+variants:
+- text: 친구들 데려온 폭주기니
+  note: 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/cN_9DRMIbgY
+  best: true
+  text_en: 폭주기니 (rampaging guinea pig) who brought friends
+  note_en: YouTube Shorts title
+- text: '#폭주기니챌린지'
+  note: '케이밈: 아이브가 챌린지에 단 해시태그'
+  src: https://www.kmeme.co.kr/meme/%ED%8F%AD%EC%A3%BC%EA%B8%B0%EB%8B%88-%EC%B1%8C%EB%A6%B0%EC%A7%80
+  use: false
+- text: 폭주기니와 햄보르기니 (아일릿 원희, 아이브 레이)
+  note: '유튜브 쇼츠 제목: 말장난으로 이어 붙임'
+  src: https://www.youtube.com/shorts/Pwm0HE0SBws
+  text_en: 폭주기니 (rampaging guinea pig) and Ham-borghini (ILLIT Wonhee, IVE Rei)
+  note_en: 'YouTube Shorts title: joined by wordplay'
+- text: 폭주기니들의 런웨이
+  note: 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/Gtit0vQEhR4
+  text_en: The runway of the 폭주기니 (rampaging guinea pigs)
+  note_en: YouTube Shorts title

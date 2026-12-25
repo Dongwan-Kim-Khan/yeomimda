@@ -1,0 +1,121 @@
+id: gabe-the-dog
+name:
+  ko: 멍멍(Bork) 게이브
+  en: Gabe the Dog
+aliases:
+- Gabe the Dog
+- 게이브
+- 강아지 리믹스
+- Bork
+- Borks
+kind: sound
+origin:
+  region: global
+  source: 유기견 출신 포메라니안·아메리칸 에스키모 잡종 개 Gabe의 짖는 소리 영상
+  year: null
+  who: Gabe the Dog
+  line: null
+  look: 주인이 찍은 개 짖는 영상에 유튜버들이 음원을 합성
+  verified: checked
+  src: https://namu.wiki/w/Gabe%20the%20Dog
+fetch:
+  query:
+  - Gabe the dog bork
+  - 게이브 개 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=OLmKxHt6ewE
+    start: '0:00.5'
+    end: '0:09.0'
+    note: 게이브 원본 'dog source' 영상을 모아 재업로드한 34초 클립.
+  local: null
+meaning: 짖는 소리로 음악을 만든 강아지 게이브 밈
+explain: 주인이 올린 개 게이브의 짖는 영상을 유튜버들이 음정과 박자에 맞춰 편곡하며 유명해졌다. 게이브는 2017년에 세상을 떠났고, 2018년 말부터 한국에서 '강아지 리믹스'로 다시 돌았다.
+  노래를 멍멍 소리로 바꿔 웃길 때 쓴다.
+meaning_en: Gabe the dog, whose barks ('borks') were tuned into covers of popular songs.
+emotion:
+- 웃김
+- 귀여움
+use_when:
+- 생일 축하 노래를 평범하게 부르기 싫어 개 소리로 깔 때
+- 강아지 자랑 영상에 신나는 배경음이 필요할 때
+- 친구가 진지하게 부른 노래를 장난스럽게 바꿔 줄 때
+- 졸린 팀원을 깨우려 알람 소리를 멍멍으로 바꿀 때
+use_when_en:
+- When a plain birthday song won't do
+- When your puppy video needs a lively soundtrack
+- When you spoof a friend's serious singing
+- When you change a sleepy teammate's alarm to barking
+avoid:
+- 개가 죽었다는 사실을 모른 채 가볍게 소비하기
+- 옛날 밈인데 요즘 유행처럼 쓰기
+- 실제 개 영상을 출처 없이 쓰기
+avoid_en:
+- Using it lightly without knowing the dog has died
+- Using it as if it were a current trend
+- Using real dog footage without a source
+swap:
+  keep:
+  - Bork 짖는 소리
+  change:
+  - 얹는 음원
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 소리만(audio_only) 1초. 박에 맞춰 짖는 소리를 비트로 얹는다. 낡은 밈이라 사용 전 알리고 원 영상은 쓰지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 실제 개가 짖는 영상인데, 이 개는 2017년 1월 19일에 세상을 떠났어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Gabe(게이브, 포메라니안·아메리칸 에스키모 잡종)
+  works:
+  - Gabe the Dog 원본 영상 'dog source' 시리즈(2012~2016)
+  - We Are Number One but it's borked by Gabe the Dog
+  - Crab Rave - Doggo Rave
+  situations:
+  - 짖는 소리 박자
+  - 음악 합성
+  - 귀여운 개
+  - 병맛
+  - 리믹스
+  - 중독성
+  see:
+  - 강아지
+  - 동물
+  - 포메라니안
+  - 짖는 소리
+  topic:
+  - 동물
+  - 노래
+  - 인터넷 문화
+  - 영어권 밈
+  find:
+  - 짖는 강아지 노래
+  - 개 짖는 소리로 만든 음악
+  - 박자 맞춘 멍멍
+  - 작은 개 영상
+  - 복슬복슬한 강아지
+  - 개 짖음 리믹스
+  - 멍멍 소리 합성
+  - 댕댕이 노래
+variants:
+- text: 강아지 리믹스
+  note: 2018년 후반부터 국내에서 붙은 별칭. 노래를 게이브 짖는 소리로 합성(모모랜드 뿜뿜, MOSKAU, 아기상어 강아지 리믹스 등)
+  src: https://namu.wiki/w/Gabe%20the%20Dog
+  use: false
+- text: Bork 표기
+  note: 짖는 소리를 Bark가 아니라 'Bork'로 적는 것이 해외 불문율
+  src: https://namu.wiki/w/Gabe%20the%20Dog
+  use: false

@@ -1,0 +1,128 @@
+id: bakwi-state
+name:
+  ko: 박위상태
+  en: null
+aliases:
+- 박위 상태
+- 너 지금 완전 박위상태야
+- 박위상태 오기 전에 진정해
+kind: line
+origin:
+  region: kr
+  source: 유튜버 박위(위라클)의 사회복무요원 사과 영상 박제 건, 2026-08부터 밈
+  note: 실제 인물의 논란에서 나온 말이라 남을 깎아내리는 데 쓰는 것은 조심해야 한다는 의견도 있다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/256
+fetch:
+  query:
+  - 박위상태
+  urls:
+  - url: https://www.youtube.com/watch?v=V0HXLjdqnOs
+    start: '0:25.5'
+    end: '0:31.5'
+    note: 원본 영상(박위 본인 KTX 낙상 CCTV 영상)은 역풍 맞고 삭제돼 원본 URL 없음(JTBC·YTN·연합뉴스TV 쇼츠 뉴스가 사건 설명). 해설은 EI9M4VQ1Vh0에 있음.
+  - url: https://www.youtube.com/watch?v=j9MbaeZKTr4
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=EI9M4VQ1Vh0
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 사과를 받고도 화가 안 풀려 계속 붙잡는 상태
+explain: 유튜버 박위가 사회복무요원의 실수로 넘어진 뒤 사과까지 받고도 그 일을 영상으로 남겨 논란이 된 데서 나왔다. 멈출 때를 놓치고 화를 이어 가는 모습을 가리킨다. 2026년 8월부터 친구나
+  자신을 가볍게 말릴 때 쓴다.
+meaning_en: Internet slang for still being unable to calm down even after getting an apology.
+emotion:
+- 화남
+- 진정
+use_when:
+- 친구가 지각을 사과했는데도 마음이 안 풀릴 때
+- 룸메이트가 시끄럽게 해서 미안하다는데 계속 짜증 날 때
+- 가족이 내 물건을 망가뜨리고 사과했지만 화가 안 가라앉을 때
+- 화해해 놓고 그 이야기를 또 꺼내는 나를 발견했을 때
+use_when_en:
+- When a friend apologizes for being late and you're still sulking
+- When your roommate says sorry for the noise but you stay annoyed
+- When family break your things, apologize, and you're still fuming
+- When you catch yourself bringing it up again after making peace
+avoid:
+- 실제 피해자·특정 유튜버를 놀리는 용도
+- 사과가 없는 상황에 쓰기(뜻은 사과받고도 화 안 풀림)
+- 진지한 분쟁·피해 장면
+avoid_en:
+- Teasing real victims or a specific YouTuber
+- Situations with no apology (it means still angry after one)
+- Serious disputes or scenes of real harm
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: '''미안해'' 컷 뒤에도 씩씩대는 얼굴을 길게 잡고 ''현재 상태: 박위상태''를 띄운다.'
+  example:
+    situation: 사과는 받았는데 아직 화가 안 풀림
+    text: 지금 박위상태임
+    situation_en: Got the apology but still angry
+    text_en: I'm in 박위상태 (still fuming after an apology) now
+tts:
+  ok: true
+  read: 사과를 / **받았는데도** / 화가 / 안 풀려~ / 박위 **상태**
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-8
+risk:
+  level: high
+  note: 실제 장애인 유튜버의 논란에서 나온 밈이라 조롱으로 읽힐 수 있어요. 공개 영상에는 쓰지 않는 쪽이 좋고, 원본 영상은 삭제됐어요.
+  person_issue: true
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박위(위라클)
+  works: []
+  situations:
+  - 사과 받았는데 화남
+  - 분노
+  - 멈출 타이밍
+  - 진정해
+  - 갈등
+  - 댓글
+  topic:
+  - 줄임말·신조어
+  - 연애
+  - 친구
+  find:
+  - 사과 받아도 화남
+  - 화가 안 풀림
+  - 용서 안 되는 상태
+  - 화 못 가라앉힘
+  - 사과해도 소용없음
+  - 분노 유지 상태
+variants:
+- text: 진정해, 너 박위상태야.
+  note: 디시 갤러리 글, 흥분한 사람을 말리며
+  text_en: Calm down, you're in Park Wi mode.
+  note_en: DC gallery post, calming someone who's worked up
+  src: https://gall.dcinside.com/mgallery/board/view/?id=ahncheolsoo&no=198629
+  best: true
+- text: 나 지금 박위 상태야 진짜
+  note: 디시 만화 갤러리 글 제목, 화가 안 풀릴 때
+  text_en: I'm seriously in Park Wi mode right now
+  note_en: DC comics gallery title, when the anger won't go away
+  src: https://gall.dcinside.com/board/view/?id=comic_new6&no=6598932
+- text: 너희 지금 박위 상태야 앞으로 갤질은 이렇게 하도록
+  note: 디시 게임 갤러리 글, 과열된 사람들에게
+  text_en: You're all in Park Wi mode. Post like this from now on
+  note_en: DC game gallery post, to people who got too heated
+  src: https://gall.dcinside.com/mgallery/board/view/?id=dfip&no=5928136

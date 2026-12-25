@@ -1,0 +1,112 @@
+id: uju-sangsu
+name:
+  ko: 우주 상수
+  en: Cosmological Constant (1557)
+aliases:
+- 1557 우주 상수
+- 우주상수 1557
+- cosmological constant
+kind: line
+origin:
+  region: kr
+  source: 2019 MSI 그룹 스테이지 12경기 (IG vs SKT T1)
+  year: 2019
+  who: null
+  line: 1557은 우주 상수다
+  look: 전혀 다른 뉴스·일상 사진에서 숫자 1557이 발견된 캡처
+  verified: web
+  src: https://namu.wiki/w/1557
+  src2: https://www.youtube.com/watch?v=otdXnpyX6xo
+fetch:
+  query:
+  - 1557 우주 상수
+  - cosmological constant 클리드
+  urls: []
+  local: null
+meaning: 특정 숫자(1557)가 세상 곳곳에서 자꾸 보인다는 농담
+explain: 2019년 MSI에서 SKT T1이 IG에 크게 진 경기에서 IG가 넥서스를 깬 시각이 15분 57초였다. 이 '1557'이 뉴스와 일상 곳곳에서 자꾸 눈에 띄자 롤 커뮤니티가 물리학
+  용어 '우주 상수'에 빗대 불렀다. 우연히 그 숫자를 또 마주쳤을 때 쓴다.
+meaning_en: A Korean LoL meme joking that the infamous match time '1557' appears everywhere like a cosmological
+  constant.
+emotion:
+- 황당
+- 웃김
+- 우연
+use_when:
+- 영수증 금액이나 대기 번호에 1557이 떴을 때
+- 뉴스 통계나 환율에서 하필 1557이 찍힌 걸 봤을 때
+- 게임 전적이나 점수가 우연히 1557로 맞춰졌을 때
+- 친구가 올린 사진 속 시계나 숫자에서 익숙한 숫자를 발견했을 때
+use_when_en:
+- When a receipt total or queue number lands on 1557
+- When a news chart or exchange rate hits 1557
+- When a game score or match stat happens to read 1557
+- When you spot a familiar meme number inside a friend's photo
+avoid:
+- 1557 사건 맥락을 모르는 시청자에게 설명 없이 던지기
+- 특정 팀이나 선수 팬덤을 겨냥해 시비 거는 글
+avoid_en:
+- Dropping the joke with no context for viewers unfamiliar with 1557
+- Using it purely to provoke rival esports fans
+swap:
+  keep:
+  - 우연히 튀어나온 숫자 + '우주 상수' 비유
+  change:
+  - 숫자가 발견된 사진·상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 숫자 부분에 빨간 동그라미를 1초 확대해 보여 주고 바로 '우주 상수' 자막을 얹는다.
+  example:
+    situation: 커피 두 잔과 빵 값이 딱 15,570원 나왔을 때
+    text: 이 정도면 우주 상수다
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 원본 경기 영상과 중계 음성은 대회 주최 측 저작권이 있어 화면을 그대로 쓰면 위험해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 리그 오브 레전드
+  - 2019 MSI
+  situations:
+  - 우연
+  - 숫자 발견
+  - 댓글 드립
+  - e스포츠
+  see:
+  - 숫자 캡처
+  - 동그라미 강조
+  - 뉴스 화면
+  topic:
+  - 게임
+  - 스포츠
+  - 말투·대사
+  from:
+  - 2019 MSI
+  - SKT T1
+  - IG
+  find:
+  - 1557 뜻
+  - 어디에나 있는 숫자
+  - 환율 1557
+  - 클리드 cosmological constant
+  - 롤 숫자 드립
+variants:
+- text: cosmological constant
+  note: 당시 SKT 정글러 클리드의 유튜브 영상 제목
+  src: https://www.youtube.com/watch?v=otdXnpyX6xo
+  text_en: cosmological constant
+  note_en: Title of a YouTube video by former SKT jungler Clid

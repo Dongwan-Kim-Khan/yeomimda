@@ -1,0 +1,106 @@
+id: musae-suffix
+name:
+  ko: ○무새
+  en: -musae suffix (Parrot of X)
+aliases:
+- 껄무새
+- 망무새
+kind: line
+origin:
+  region: kr
+  source: '''앵무새''에서 앞 글자를 뗀 인터넷 접미사'
+  year: null
+  who: 온라인 커뮤니티 이용자
+  line: ○무새
+  look: ''
+  verified: web
+  src: https://namu.wiki/w/~%EB%AC%B4%EC%83%88
+  src2: https://www.edaily.co.kr/News/Read?newsId=02456726635476736
+fetch:
+  query:
+  - ~무새 뜻
+  - 껄무새 뜻
+  - 망무새 뜻
+  urls: []
+  local: null
+meaning: 같은 말이나 주장만 기계처럼 되풀이하는 사람을 가리키는 말
+explain: '''앵무새''에서 앞의 ''앵''을 떼고 ''무새''만 다른 낱말 뒤에 붙인 말이다. 맥락과 상관없이 같은 말만 되뇌는 사람을 가리키며, ''껄무새'', ''망무새''처럼 쓴다. 똑같은
+  후회나 불평을 되풀이하는 사람을 놀리거나 스스로를 자조할 때 쓴다.'
+meaning_en: A Korean slang suffix taken from 'aengmusae' (parrot), used to label someone who mechanically repeats
+  the same word, complaint, or regret regardless of context.
+emotion:
+- 짜증
+- 풍자
+- 자조
+use_when:
+- 오른 주식을 보며 '그때 살걸'만 한 시간째 말하는 친구를 놀릴 때
+- 조금만 막혀도 '이 게임 망했다'만 되풀이하는 팀원을 부를 때
+- 메뉴 정할 때마다 '아무거나'만 외치는 동기를 놀릴 때
+- 마감 전마다 '내일부터 한다'를 반복하는 자신을 자조할 때
+use_when_en:
+- When teasing a friend who keeps saying 'I should have bought it' about a rising stock
+- When calling out a teammate who repeats 'this game is dead' after one bad match
+- When poking fun at someone who answers 'anything' every time you pick a meal
+- When joking about yourself repeating 'I'll start tomorrow' before a deadline
+avoid:
+- 신체·성격 약점을 붙여 반복적으로 공격하는 맥락
+- 업무나 진지한 문제 제기를 모두 '무새'로 몰아세워 무시하기
+avoid_en:
+- Pairing it with personal flaws to repeatedly attack someone
+- Dismissing genuine workplace concerns or feedback by calling them a parrot
+swap:
+  keep:
+  - 반복하는 말 뒤에 붙는 '무새'
+  change:
+  - 앞에 붙이는 반복 낱말(껄·망·핵 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 같은 말을 세 번쯤 빠르게 이어 붙인 뒤 '○무새' 자막을 딱 띄우면 웃긴다.
+  example:
+    situation: 주식 차트를 보며 세 번 연속 같은 한숨을 쉴 때
+    text: 오늘도 껄무새 출근 완료
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 말뿐인 접미사라 저작권 부담은 없지만, 남에게 쓰면 비하로 들릴 수 있어 가벼운 농담이나 자조에 맞아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 반복
+  - 후회
+  - 자조
+  - 풍자
+  see:
+  - 댓글
+  - 자막
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 인터넷 커뮤니티
+  find:
+  - 같은 말만 반복하는 사람 신조어
+  - 앵무새에서 줄인 말
+  - 껄무새 무새 무슨 뜻
+  - 망무새 뜻
+variants:
+- text: '"마스크 없어요"…약사들, "우리는 마스크없무새"'
+  note: 히트뉴스 기사 제목(2020년 품귀 당시)
+  src: https://www.hitnews.co.kr/news/articleView.html?idxno=15253
+  text_en: '''No masks left''…pharmacists call themselves ''no-mask parrots'''
+  note_en: Hitnews headline during the 2020 mask shortage

@@ -1,0 +1,113 @@
+id: ja-magaenaera
+name:
+  ko: 자, 막아내라!
+  en: CHA! MAGANERA! (Now, go and block it!)
+aliases:
+- CHA! MAGANERA!
+- 차 마가네라
+kind: scene
+origin:
+  region: global
+  source: 게임 〈Limbus Company〉 5장 〈악으로 규정되는〉 에이해브 보스전 (원호 방어)
+  year: 2023
+  who: 에이해브(성우 이소영)
+  line: 자, 막아내라!
+  look: 모자 쓴 에이해브의 거친 표정 일러스트와 전투 화면에 'Now, go and block it!' 자막이 뜨는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%97%90%EC%9D%B4%ED%95%B4%EB%B8%8C(Project%20Moon%20%EC%84%B8%EA%B3%84%EA%B4%80)
+  src2: https://www.youtube.com/watch?v=kpMdaecOHP4
+fetch:
+  query:
+  - 림버스 컴퍼니 자 막아내라
+  - CHA MAGANERA Limbus Company
+  urls:
+  - url: https://www.youtube.com/watch?v=kpMdaecOHP4
+    start: '1:28.9'
+    end: '1:30.9'
+    note: 림버스 컴퍼니 에이해브 원호 방어 보이스 '자, 막아내라!'(Assist Defense 1) 장면
+  local: null
+meaning: 남을 방패막이로 내세우며 막으라고 외치는 보스의 광기 어린 지시
+explain: 게임 〈림버스 컴퍼니〉 5장 에이해브 보스전에서 원호 방어 기믹을 쓸 때 나오는 대사다. 한국어 발음이 해외 팬들에게 'CHA! MAGANERA!'로 들려 밈이 됐고, 친구나 동료를 앞세워
+  위기나 책임을 넘길 때 쓴다.
+meaning_en: Captain Ahab's fierce Assist Defense voiceline from Limbus Company Canto V, memed globally as 'CHA!
+  MAGANERA!' and used when shoving responsibility or danger onto someone else.
+emotion:
+- 광기
+- 당황
+- 장난
+use_when:
+- 협동 게임에서 체력이 거의 없을 때 탱커 친구를 앞에 세우며 도망칠 때
+- 조별 과제 발표 차례에 옆자리 조원에게 먼저 나가 보라고 떠밀 때
+- 배달비 내기나 술래잡기에서 다른 친구를 몰아넣을 때
+- 엄마가 누구 짓이냐고 물었을 때 괜히 동생 쪽으로 시선을 돌릴 때
+use_when_en:
+- When hiding behind your tank friend in a co-op game while low on HP
+- When nudging your group-project teammate to go up and present first
+- When pushing another friend to take the hit in a group bet
+- When quietly glancing at your sibling after your mom asks who did it
+avoid:
+- 실제 직장 괴롭힘이나 위험한 업무를 남에게 떠넘기는 상황
+- 진짜 사고·위기 상황에서 남을 비난하는 댓글
+avoid_en:
+- Real workplace bullying or forcing unsafe tasks on others
+- Comments blaming someone during a real accident or emergency
+swap:
+  keep:
+  - 짧고 거칠게 지시하는 '자, 막아내라!' 외침
+  change:
+  - 앞세우는 사람이나 막아야 하는 일
+edit:
+  layout: hero
+  sec: 2.0
+  audio: original
+  note: 2초짜리 외침을 원음 그대로 쓰고, 친구에게 시선을 돌리거나 방패를 들이미는 컷 직전에 꽂는다.
+  example:
+    situation: 팀플에서 교수님 예상 질문이 떨어져 발표 담당 친구를 쳐다볼 때
+    text: 자, 막아내라!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 게임 화면과 성우 음성이 담긴 원본이라 저작권은 개발사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 에이해브
+  - 이소영
+  works:
+  - 림버스 컴퍼니
+  situations:
+  - 게임
+  - 책임 떠넘기기
+  - 방어
+  - 보스전
+  see:
+  - 게임 캐릭터
+  - 전투 화면
+  - 영어 자막
+  topic:
+  - 게임
+  - 말투·대사
+  - 영어권 밈
+  from:
+  - 림버스 컴퍼니
+  find:
+  - 림버스 에이해브 밈
+  - 원호 방어 대사
+  - CHA MAGANERA 원본
+  - 피쿼드호 선장 보이스
+variants:
+- text: CHA! MAGANERA!
+  note: 해외 팬덤에서 발음을 그대로 옮겨 쓰는 밈 표기
+  src: https://namu.wiki/w/%EC%97%90%EC%9D%B4%ED%95%B4%EB%B8%8C(Project%20Moon%20%EC%84%B8%EA%B3%84%EA%B4%80)
+  text_en: CHA! MAGANERA!
+  note_en: Phonetic meme spelling used by international Limbus Company fans

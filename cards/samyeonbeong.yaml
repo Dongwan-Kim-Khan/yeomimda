@@ -1,0 +1,113 @@
+id: samyeonbeong
+name:
+  ko: 삼연벙
+  en: Samyeonbeong (Triple Bunker Rush)
+aliases:
+- 3연벙
+- 삼연속 벙커링
+- 3연속 벙커링
+kind: scene
+origin:
+  region: kr
+  source: 온게임넷 〈EVER 스타리그 2004〉 4강 2주차 임요환 대 홍진호
+  year: 2004
+  who: 임요환, 홍진호
+  line: null
+  look: 3연속 초반 벙커링 패배 직후 부스에서 멍해진 홍진호의 표정
+  verified: checked
+  src: https://namu.wiki/w/%EC%82%BC%EC%97%B0%EB%B2%99
+  src2: https://www.donga.com/news/Culture/article/all/20241126/130504497/1
+fetch:
+  query:
+  - 삼연벙 임요환 홍진호
+  - EVER 스타리그 2004 4강
+  urls:
+  - url: https://www.youtube.com/watch?v=tPGQlOyxWFc
+    start: '9:30.6'
+    end: '9:36.8'
+    note: 3경기 패배 직후 멍해진 홍진호의 표정과 해설이 나오는 장면
+  local: null
+meaning: 같은 초반 꼼수에 세 번 연달아 당한 어이없는 패배
+explain: 2004년 11월 12일 〈EVER 스타리그 2004〉 4강에서 임요환이 홍진호에게 세 세트 연속으로 초반 벙커링을 걸어 세 판 합계 22분 42초 만에 이긴 사건이다. 라이벌전이라 팬들
+  기대가 컸던 만큼 충격이 컸다. 같은 수법에 거듭 당하거나 순식간에 허무하게 끝난 승부를 놀릴 때 쓴다.
+meaning_en: 'Short for ''triple bunker rush'': Lim Yo-hwan''s infamous 2004 Starleague semifinal sweep of Hong Jin-ho
+  using the same early rush three games in a row in just 22 minutes 42 seconds total.'
+emotion:
+- 충격
+- 허무함
+- 웃김
+use_when:
+- 시험이나 게임에서 똑같은 실수를 세 번 연속으로 저질렀을 때
+- 기대했던 대결이나 회의가 예상보다 훨씬 빨리 끝나 버렸을 때
+- 상대가 똑같은 수만 쓰는데 속수무책으로 또 당했을 때
+- 친구와 내기하다 순식간에 3연패를 찍었을 때
+use_when_en:
+- When making the exact same blunder three times in a row on a test or game
+- When a hyped match or meeting ends absurdly fast
+- When an opponent spams one trick and you still lose to it again
+- When losing three straight rounds of a bet with friends in minutes
+avoid:
+- 실제 선수 비하나 인신공격이 섞인 악성 글
+- 방송 중계 화면을 허락 없이 상업 광고에 그대로 쓰는 일
+avoid_en:
+- Harsh personal attacks mocking real players
+- Using broadcast match footage in commercial ads without permission
+swap:
+  keep:
+  - 세 번 연속 같은 수에 당한 황당함
+  - 순식간에 끝난 속도감
+  change:
+  - 반복해서 당한 실수나 사건
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 실수 장면 세 개를 빠르게 이어 붙인 뒤 마지막에 멍해진 표정 클립을 3~4초 붙이면 웃음 포인트가 선명하다.
+  example:
+    situation: 가위바위보에서 세 판 연속 주먹만 낸 친구에게 졌을 때
+    text: 아 진짜 삼연벙 당했네
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2004-11
+risk:
+  level: high
+  note: 게임 대회 방송 장면이라 영상 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 임요환
+  - 홍진호
+  works:
+  - EVER 스타리그 2004
+  - 스타크래프트
+  situations:
+  - 연패
+  - 반복 실수
+  - 허무함
+  - 게임
+  see:
+  - 경기 부스
+  - 헤드셋
+  - 멍한 표정
+  - 게임 화면
+  topic:
+  - 게임
+  - 스포츠
+  - 비교·대결
+  - 말투·대사
+  from:
+  - EVER 스타리그 2004
+  - 스타크래프트
+  find:
+  - 스타리그 22분 만에 끝난 경기
+  - 임요환 홍진호 4강
+  - 치킨 오기 전에 끝난 경기
+  - 같은 전략 세 번 당함

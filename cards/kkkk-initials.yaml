@@ -1,0 +1,110 @@
+id: kkkk-initials
+name:
+  ko: ㅋㅋㅋ+초성 홍보
+  en: null
+aliases:
+- ㅋㅋㅋㄹㅌㅅ
+- ㅋㄹㅌㅅ
+- ㅋㅋㅋ+초성
+- 초성 홍보
+kind: line
+origin:
+  region: kr
+  source: 코르티스 팬들이 X에 올린 'ㅋㅋㅋㄹㅌㅅ'(2026년 초)
+  note: 초성 자리만 바꾸면 어느 그룹에나 붙일 수 있다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/7
+fetch:
+  query:
+  - ㅋㅋㅋ+초성 홍보
+  urls: []
+  local: null
+meaning: 웃음 뒤에 좋아하는 그룹 초성을 붙이는 홍보
+explain: 코르티스 팬들이 웃을 때 최애 이름도 슬쩍 말하자며 X에 올린 'ㅋㅋㅋㄹㅌㅅ'에서 시작해 2026년 초 다른 팬덤으로 번졌다. 'ㅋㅋ'를 치는 김에 좋아하는 그룹을 알릴 때 쓴다.
+meaning_en: A fandom habit of adding your fave idol group's Korean initials after 'ㅋㅋㅋ' (lol) to promote them.
+emotion:
+- 팬덤
+- 홍보
+use_when:
+- 친구의 웃긴 사진에 답하면서 내 최애를 알리고 싶을 때
+- 단톡방 농담에 웃는 척 컴백을 홍보할 때
+- 같은 팬을 댓글에서 몰래 알아보고 싶을 때
+- 덕질에 관심 없는 친구에게 이름을 계속 들려줄 때
+use_when_en:
+- When you answer a funny photo and plug your bias
+- When you slip a comeback promo into group chat laughter
+- When you want to spot fellow fans in the comments
+- When you keep planting the name in a non-fan friend's head
+avoid:
+- 실제 아이돌 팬덤끼리 비하하는 용도
+- 초성 없이 'ㅋㅋㅋ'만 쓰기(홍보 구조가 핵심)
+- 상업적 광고로 오해될 만한 대량 도배
+avoid_en:
+- Using it for real idol fandoms to put each other down
+- Only 'ㅋㅋㅋ' with no initials (the promo structure is the point)
+- Mass spamming that could be mistaken for commercial ads
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 웃긴 장면 자막 'ㅋㅋㅋ' 뒤에 초성만 다른 색으로 이어 붙여 눈에 띄게 한다.
+tts:
+  ok: true
+  read: ㅋㅋㅋ / **초성**~
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-1
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 코르티스(CORTIS)
+  works: []
+  situations:
+  - 팬덤
+  - 웃음
+  - K팝
+  - 최애
+  - 암호
+  - 소속감
+  - 홍보
+  topic:
+  - 아이돌
+  - 덕질
+  - 줄임말·신조어
+  from:
+  - 코르티스
+  find:
+  - 초성 홍보
+  - 최애 그룹 초성
+  - 아이돌 팬 말투
+  - 웃음 뒤에 초성
+  - 팬덤 홍보 방식
+  - ㅋㅋㅋ 뒤 글자
+  - 코르티스 팬
+  - K팝 팬 용어
+variants:
+- text: 레드레드 모르느냐 하지 마시고 느껴보세요ㅋㅋㅋㅋㄹㅌㅅ
+  note: 유튜브 뮤비 리액션 영상 제목
+  text_en: Don't say you don't know REDRED, just feel it lol CRTS
+  note_en: Title of a YouTube music video reaction
+  src: https://www.youtube.com/watch?v=kvIw9OjA44U
+  best: true
+- text: 영ㅋㅋㅋㄹㅌㅅ
+  note: '유튜브 영상 제목(#CORTIS #코르티스 해시태그와 함께). 웃음 뒤에 코르티스 초성을 붙여 씀'
+  src: https://www.youtube.com/watch?v=TlPrWmcvX-0
+  text_en: 영ㅋㅋㅋㄹㅌㅅ (lol + CORTIS's Korean initials)
+  note_en: 'YouTube title with #CORTIS tags; initials after the laugh'

@@ -1,0 +1,127 @@
+id: haengbokhaja-gangsikdang
+name:
+  ko: 행복하자, 행복하자고
+  en: Let's be happy (Kang's Kitchen)
+aliases:
+- 다 행복하자고 하는 거예요
+- 강식당 행복하자
+- 행복하자고 하는 거니까 너무 화를 내지 마
+- 우리가 행복해야 식당이 행복해
+kind: scene
+origin:
+  region: kr
+  source: tvN 〈신서유기 외전 - 강식당〉 시즌1
+  year: 2017
+  who: 강호동
+  line: 행복하자, 행복하자고
+  look: 강호동이 찡그린 얼굴로 손짓하며 멤버들에게 '행복하자고 하는 거니까 너무 화를 내지 마'라고 달래는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EA%B0%95%EC%8B%9D%EB%8B%B9
+  src2: https://www.starnewskorea.com/broadcast-show/2019/06/07/2019060719271982851
+fetch:
+  query:
+  - 강식당 행복하자
+  - 강호동 다 행복하자고 하는 거예요
+  urls:
+  - url: https://www.youtube.com/watch?v=stWO6rfmfXg
+    start: '1:59.0'
+    end: '2:04.0'
+    note: tvN D ENT — 〈강식당〉 회의 중 강호동이 '행복하자고 하는 거니까 너무 화를 내지 마'라며 말리는 장면
+  local: null
+meaning: 정작 화가 나고 지친 상태에서 억지로라도 평화를 외치는 웃픈 말
+explain: 2017년 tvN 〈신서유기 외전 - 강식당〉에서 강호동이 가격·주방 일로 멤버들과 티격태격할 때마다 '다 행복하자고 하는 거예요', '행복하자고 하는 거니까 너무 화를 내지 마'라고
+  말하던 장면에서 나왔다. 다투는 듯 다독이는 온도 차가 웃음을 줬다. 고된 일이나 말다툼 끝에 억지로 텐션을 다독일 때 쓴다.
+meaning_en: From Kang's Kitchen, where Kang Ho-dong pleads 'we're doing this to be happy!' amid chaotic kitchen
+  arguments; used when forcing calm while clearly stressed.
+emotion:
+- 억지 평화
+- 피곤
+- 답답
+- 웃픔
+use_when:
+- 조별 과제 회의에서 분위기가 험악해져 조장이 억지로 말릴 때
+- 아르바이트 마감 시간에 손님이 몰려 다들 예민해졌을 때
+- 친구들과 여행 일정을 짜다가 의견이 갈려 지쳤을 때
+- 게임을 즐기려고 켰는데 연패하고 서로 탓하기 시작했을 때
+- 야근 중에 팀원들과 서로 '이건 다 잘 되자고 하는 일'이라며 버틸 때
+use_when_en:
+- Trying to calm a heated group project meeting before everyone blows up
+- When everyone gets edgy during a chaotic closing rush at a part-time job
+- Exhausted after friends keep clashing over travel itinerary plans
+- When a game night meant for fun turns into a losing-streak blame game
+- Surviving late overtime by repeating that it's all for a good cause
+avoid:
+- 심각한 직장 내 괴롭힘이나 폭력을 가볍게 덮는 맥락
+- 상업 광고나 공모전에 방송 장면 그대로 넣기
+avoid_en:
+- Brushing off serious workplace bullying or abuse
+- Using the broadcast footage directly in commercial ads or contests
+swap:
+  keep:
+  - 지치고 찡그린 표정과 대비되는 '행복하자' 구호
+  change:
+  - 식당·일 자리에 지금 하는 고된 일
+edit:
+  layout: hero
+  sec: 5.0
+  audio: original
+  note: 5초쯤, 원래 소리 그대로. 다툼이나 지친 표정 컷 뒤에 붙이고, 잔잔한 배경음악을 잠깐 깔아 반전을 준다.
+  example:
+    situation: 여행 2일 차에 다들 다리 아프고 예민해져 티격태격할 때
+    text: 행복하자, 다 행복하자고 온 여행인데
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2017
+risk:
+  level: high
+  note: 예능 방송 장면이라 저작권은 방송사에, 초상권은 출연자에게 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 강호동
+  - 이수근
+  - 안재현
+  works:
+  - 강식당
+  situations:
+  - 갈등
+  - 중재
+  - 야근
+  - 피로
+  - 억지 평화
+  see:
+  - 남자
+  - 찡그린 얼굴
+  - 거실
+  - 손짓
+  - 자막
+  topic:
+  - 예능
+  - 말투·대사
+  from:
+  - 강식당
+  find:
+  - 강호동 싸우다 행복하자
+  - 다 행복하자고 하는 일
+  - 예민할 때 달래는 짤
+  - 조별과제 싸움 말릴 때
+  - 강식당 명대사
+variants:
+- text: 다 행복하자고 하는 거예요~
+  note: tvN Joy 공식 유튜브 〈강식당1〉 클립 제목에 쓰인 말
+  src: https://www.youtube.com/watch?v=fL6Vam5VQIY
+  text_en: We're all doing this to be happy~
+  note_en: Line used in the official tvN Joy Kang's Kitchen YouTube clip title
+- text: 우리가 행복해야 식당이 행복합니다
+  note: 〈강식당2〉 방송에서 강호동이 외친 변형 구호(스타뉴스 보도)
+  src: https://www.starnewskorea.com/broadcast-show/2019/06/07/2019060719271982851
+  text_en: Only when we are happy is the restaurant happy
+  note_en: Spin-off chant Kang Ho-dong shouted in Kang's Kitchen 2

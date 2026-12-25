@@ -1,0 +1,132 @@
+id: hoekeunik
+name:
+  ko: 회크닉
+  en: Hoe-nic (raw-fish picnic by the Han River)
+aliases:
+- 회크닉
+- 회크닉 코스
+- 회크닉 맛집
+- 회크닉 꿀조합
+- 한강 회
+kind: line
+origin:
+  region: kr
+  source: SNS·한강 유행 (연합뉴스 2026-09-28, 한경BUSINESS 2026-09-30 보도)
+  year: 2026
+  who: 2030세대 이용자들
+  line: 가을 한강에서 회 한 접시, 이게 진짜 낭만이죠
+  look: 노량진수산시장에서 포장한 회를 한강공원 돗자리 위에 펼치고 한강라면·전통주를 곁들이는 영상·사진.
+  verified: web
+  src: https://www.yna.co.kr/view/AKR20260923046900505
+  src2: https://magazine.hankyung.com/business/article/202609304040b
+fetch:
+  query:
+  - 회크닉
+  - 회크닉 노량진 한강
+  urls: []
+  local: null
+meaning: 수산시장에서 회를 떠 와 야외에서 즐기는 소풍
+explain: '''회''와 ''피크닉''을 합친 말로 2026년 9월 무렵 2030 사이에서 퍼졌다. 수산시장에서 떠 온 회를 한강공원 돗자리에 펼치고 라면이나 술을 곁들인다. 선선한 날 밖에서 회를
+  먹자고 할 때 쓴다.'
+meaning_en: 'A raw-fish picnic: sashimi from the fish market, eaten outdoors'
+emotion:
+- 낭만
+- 식욕
+- 유행
+use_when:
+- 중간고사가 끝난 오후에 동기들과 노량진에 들렀다 한강에 갈 때
+- 치킨만 시켜 먹던 동아리 소풍 메뉴를 바꿔 보자고 할 때
+- 더 추워지기 전에 야외에서 한 번 놀자고 친구를 꾈 때
+- 기념일에 식당 대신 돗자리와 광어 한 접시를 준비할 때
+use_when_en:
+- When you swing by the fish market after midterms and head to the river
+- When your club wants something other than chicken for a picnic
+- When you urge a friend to go out before it gets too cold
+- When you bring a mat and flounder instead of booking dinner
+avoid:
+- 쓰레기 무단 투기 연출
+avoid_en:
+- Showing littering
+swap:
+  keep:
+  - 회+피크닉 조합(포장해 야외에서)
+  change:
+  - 장소(한강공원 외)·곁들이는 음식
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 시장에서 회를 받는 손, 돗자리를 펴는 손, 첫 점 먹는 컷을 1초씩 잇고 '회크닉'을 마지막에 띄운다.
+  example:
+    situation: 기말 끝난 날
+    text: 회크닉 가자
+    situation_en: The day finals end
+    text_en: Let's go 회크닉 (sashimi picnic)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2026-09
+risk:
+  level: low
+  note: 쓰레기와 위생 논란이 있으니 실제 영상에는 정리까지 보여 주는 게 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 노량진수산시장
+  - 여의도한강공원
+  situations:
+  - 피크닉
+  - 한강
+  - 가을
+  - 회식
+  - 친구 모임
+  see:
+  - 회
+  - 한강
+  - 돗자리
+  - 소주
+  - 라면
+  topic:
+  - 음식
+  - 여행
+  - 술
+  - 날씨·계절
+  from:
+  - 노량진수산시장
+  find:
+  - 한강에서 회 먹기
+  - 회 포장해서 소풍
+  - 돗자리 위 회 한 접시
+  - 한강 라면과 회
+  - 수산시장 회 포장
+  - 야외에서 회
+  - 낭만 한강 회
+  - 회 피크닉
+variants:
+- text: 더 추워지기 전에 회크닉 막차 타세요
+  note: 'CJ 뉴스룸 쇼츠 제목: 노량진에서 회 포장해 여의도 한강공원 가는 영상'
+  src: https://cjnews.cj.net/videoarchive/shorts/%eb%8d%94-%ec%b6%94%ec%9b%8c%ec%a7%80%ea%b8%b0-%ec%a0%84%ec%97%90-%ed%9a%8c%ed%81%ac%eb%8b%89-%eb%a7%89%ec%b0%a8-%ed%83%80%ec%84%b8%ec%9a%94/
+  best: true
+  text_en: Catch the last chance for 회크닉 (raw-fish picnic) before it gets colder
+  note_en: 'CJ Newsroom Shorts: Noryangjin sashimi to a Han River park'
+- text: 회크닉맛집 / 회크닉꿀조합 / 회크닉코스 / 회크닉성지
+  note: 인스타그램 해시태그(한경BUSINESS 서술)
+  src: https://magazine.hankyung.com/business/article/202609304040b
+  use: false
+- text: 오늘 한강에서 회크닉 하기 좋을가?어디서 사가야하지 노량진?
+  note: 디시 갤러리 글 제목
+  src: https://gall.dcinside.com/board/view/?id=depression_new1&no=15079006
+  text_en: Is today good for a 회크닉 (sashimi picnic) at the Han River? Where do I buy it, Noryangjin?
+  note_en: DC gallery post title
+- text: 나 내일 회크닉 하기로 했는데 술 뽀지게 먹을듯
+  note: 디시 갤러리 글 제목
+  src: https://gall.dcinside.com/mgallery/board/view/?id=newjml&no=77946
+  text_en: Doing a 회크닉 (sashimi picnic) tomorrow, I'll probably drink a ton
+  note_en: DC Inside board post title

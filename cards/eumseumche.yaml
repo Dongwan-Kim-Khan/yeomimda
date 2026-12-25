@@ -1,0 +1,103 @@
+id: eumseumche
+name:
+  ko: 음슴체
+  en: Eumseumche (Noun-Ending Online Tone)
+aliases:
+- 음슴
+- ~음체
+kind: line
+origin:
+  region: kr
+  source: 한국 온라인 커뮤니티·메신저 말투
+  year: null
+  who: 온라인 커뮤니티 사용자
+  line: null
+  look: 문장 끝을 '~음', '~슴', '~임'으로 끝맺어 짧게 이어 쓴 글
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%8C%EC%8A%B4%EC%B2%B4
+  src2: https://www.donga.com/news/article/all/20120611/46915297/1
+fetch:
+  query:
+  - 음슴체
+  - 음슴체 뜻
+  - 음슴체 예시
+  urls: []
+  local: null
+meaning: 문장 끝을 '-음', '-임'으로 맺는 간결한 커뮤니티 말투
+explain: 동사나 형용사 뒤에 명사형 어미 '-(으)ㅁ'을 붙여 '~음', '~슴', '~임'으로 끝내는 인터넷 문체다. 존댓말도 반말도 어색한 익명 게시판이나 메신저에서 긴 사연('썰')을 빠르게
+  풀어낼 때 쓴다.
+meaning_en: A clipped Korean internet writing style ending sentences with noun-forming suffixes like '-eum' or '-im'
+  to tell stories quickly.
+emotion:
+- 담백
+- 건조
+- 간결
+use_when:
+- 커뮤니티에 길고 웃긴 경험담을 읽기 쉽게 요약해 올릴 때
+- 친구와 메신저로 근황을 빠르게 주고받을 때
+- 감정을 덜어내고 건조하게 하루 일과를 기록할 때
+- 익명 공간에서 반말도 존댓말도 애매한 거리감을 유지할 때
+use_when_en:
+- When summarizing a long funny story on an online forum
+- When texting quick updates to friends
+- When keeping a dry, matter-of-fact daily log
+- When staying between formal and casual speech in anonymous spaces
+avoid:
+- 교수님·상사에게 보내는 이메일이나 공식 보고서
+- 초면인 상대와의 예의가 필요한 첫 대화
+avoid_en:
+- Emails to professors or bosses and formal reports
+- First conversations with strangers where politeness is expected
+swap:
+  keep:
+  - 문장 끝을 ㅁ 받침으로 통일하는 종결 방식
+  - 조사를 줄여 속도감을 높인 짧은 호흡
+  change:
+  - 들려줄 사연이나 정보의 내용
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 화면 자막을 전부 '~음', '~임'으로 통일해 커뮤니티 게시글처럼 넘기면 몰입이 잘 된다.
+  example:
+    situation: 알바 중 겪은 황당한 손님 에피소드를 커뮤니티에 올릴 때
+    text: 오늘 알바 가다가 지갑 두고 온 걸 깨달았음
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 일반 문체라 저작권 걱정은 없지만, 공적인 자리나 윗사람에게는 반말처럼 들릴 수 있어 주의해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 썰 풀기
+  - 메신저
+  - 후기 작성
+  - 요약
+  see:
+  - 게시글
+  - 채팅 화면
+  topic:
+  - 말투·대사
+  - 줄임말·신조어
+  - 인터넷 문화
+  from:
+  - 디시인사이드
+  - 네이트 판
+  find:
+  - 문장 끝을 음 임으로 끝내는 말투
+  - 썰 풀 때 쓰는 말투
+  - 반말도 존댓말도 아닌 인터넷 문체
+  - ~했음 말투

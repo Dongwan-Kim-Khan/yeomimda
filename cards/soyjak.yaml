@@ -1,0 +1,107 @@
+id: soyjak
+name:
+  ko: 소이잭
+  en: Soyjak
+aliases:
+- Soyjak
+- 소이잭 포인팅
+- Two Soyjaks Pointing
+kind: image
+origin:
+  region: global
+  source: 4chan Wojak 파생 그림 (2017) · 트위터 사진 (2020)
+  year: 2017
+  who: 소이잭(보작 파생 캐릭터)
+  line: null
+  look: 안경과 짧은 수염을 달고 입을 크게 벌린 대머리 그림으로, 두 명이 뒤쪽 대상을 손가락으로 가리키는 구도도 자주 쓰인다
+  verified: web
+  src: https://namu.wiki/w/Soyjak
+  src2: https://knowyourmeme.com/memes/two-soyjaks-pointing
+fetch:
+  query:
+  - 소이잭 밈
+  - Two Soyjaks Pointing
+  urls: []
+  local: null
+meaning: 과장되게 입을 벌리고 흥분·감탄하는 반응을 비꼬는 그림 밈
+explain: 2017년 해외 커뮤니티 4chan에서 보작(Wojak)에 안경과 수염을 그리고 입을 크게 벌려 놓은 밈이다. 2020년에는 치킨 간판 앞에서 입을 벌리고 찍은 두 사람의 사진을 따라
+  그린 '두 소이잭 포인팅'이 퍼졌다. 사소한 것에 호들갑 떠는 반응을 풍자할 때 쓴다.
+meaning_en: A Wojak variant drawn with glasses, stubble, and a wide-open mouth—often seen as two figures excitedly
+  pointing behind them to mock overhyped reactions.
+emotion:
+- 비꼼
+- 과장
+- 감탄
+- 조롱
+use_when:
+- 별것 아닌 신제품 출시에 친구가 엄청 흥분해 단톡방에 올릴 때
+- 게임 업데이트 예고 한 줄 보고 과몰입하는 나를 자조할 때
+- 유명 카페나 팝업 간판 앞에서 사진 찍은 모습을 웃기게 꾸밀 때
+- 예고편 구석에 숨은 이스터에그를 발견한 듯 호들갑 떨 때
+- 평소 좋아하는 분야 얘기만 나오면 눈이 번쩍 뜨이는 순간
+use_when_en:
+- When a friend loses their mind in the group chat over a minor product drop
+- Making fun of yourself for overhyping a tiny game patch teaser
+- Turning a photo in front of a hyped pop-up store sign into a joke
+- Acting overly dramatic about spotting a tiny Easter egg in a trailer
+- Whenever someone instantly lights up at the mention of their niche hobby
+avoid:
+- 특정 개인의 외모나 취향을 악의적으로 조롱하는 콘텐츠
+- 온라인 논쟁에서 상대를 비하·인신공격하는 용도
+avoid_en:
+- Maliciously mocking a real person's appearance or tastes
+- Personal attacks or derogatory pile-ons in online arguments
+swap:
+  keep:
+  - 입을 쩍 벌리고 과장되게 감탄하는 표정
+  - 뒤쪽 대상을 가리키는 두 사람의 구도
+  change:
+  - 두 사람 뒤에 합성하는 대상·사진·문구
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 정지 짤이나 누끼로 따서 배경 대상 양옆 아래에 붙이면 된다. 지나친 인신공격이 되지 않게 자조나 가벼운 과장 상황에만 쓴다.
+  example:
+    situation: 새벽 편의점에 신상 빵 들어온 걸 발견한 나
+    text: (뒤쪽 진열대를 가리키며 입 벌린 두 소이잭)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2020-10
+risk:
+  level: mid
+  note: 커뮤니티에서 파생된 그림 밈이지만 원본 사진과 상업적 활용 여부는 따로 확인하는 게 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 소이잭
+  works: []
+  situations:
+  - 과몰입
+  - 호들갑
+  - 비꼼
+  - 덕질
+  see:
+  - 대머리 남성
+  - 뿔테안경
+  - 벌린 입
+  - 손가락으로 가리킴
+  topic:
+  - 영어권 밈
+  - 표정 짤
+  - 인터넷 문화
+  from:
+  - 4chan
+  find:
+  - 입 벌리고 가리키는 남자 두 명 짤
+  - 안경 쓴 대머리 가리키는 밈
+  - 보작 입 벌린 그림
+  - 과몰입 조롱 짤

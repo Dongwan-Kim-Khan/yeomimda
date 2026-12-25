@@ -1,0 +1,164 @@
+id: naega-ireoryeogo-daetongnyeong
+name:
+  ko: 내가 이러려고 대통령을 했나
+  en: null
+aliases:
+- 이러려고 대통령 했나
+- 내가 이러려고 ○○했나
+- 자괴감 들고 괴로워
+- 자괴감 드립
+kind: line
+origin:
+  region: kr
+  source: 박근혜 2016-11-04 2차 대국민 담화
+  year: 2016
+  who: 박근혜
+  line: 내가 이러려고 대통령을 했나 하는 자괴감이 들 정도로 괴롭기만 합니다.
+  look: 대국민 담화 장면, 문장 틀 '내가 이러려고 ○○했나'
+  verified: checked
+  src: https://namu.wiki/w/%EB%82%B4%EA%B0%80%20%EC%9D%B4%EB%9F%AC%EB%A0%A4%EA%B3%A0%20%EB%8C%80%ED%86%B5%EB%A0%B9%EC%9D%84%20%ED%96%88%EB%82%98
+fetch:
+  query:
+  - 내가 이러려고 대통령을 했나 밈
+  - 박근혜 대국민 담화 이러려고
+  urls:
+  - url: https://www.youtube.com/watch?v=Y9LSG-fWmCc
+    start: '0:43.5'
+    end: '0:53.0'
+    note: 'CBS노컷뉴스 — CBS노컷뉴스 106초 ''박 대통령 "내가 이러려고 대통령됐나 자괴감"''. 다른 후보: 연합뉴스TV rn9DXeQ09eM(113초), 민중의소리 xKB3eb6Yh1Q(124초).'
+  local: null
+meaning: 이러려고 고생했나 싶은 허탈함을 담은 말
+explain: 2016년 11월 박근혜 당시 대통령이 대국민 담화에서 자괴감이 든다며 한 말이다. '이러려고'가 여러 뜻으로 읽혀 화제가 됐고, '내가 이러려고 ○○했나' 틀로 애쓴 일이 허무하게 돌아올
+  때 쓴다.
+meaning_en: '''Is this what I worked so hard for?'' — a hollow lament built on a presidential quote'
+emotion:
+- 자괴감
+- 한탄
+use_when:
+- 밤새 만든 발표 자료를 아무도 안 볼 때
+- 한 시간 줄 서서 들어간 식당이 별로일 때
+- 어렵게 딴 자격증으로 복사 심부름만 할 때
+- 친구 고민을 새벽까지 들어줬는데 바로 재결합할 때
+use_when_en:
+- When nobody looks at the slides you stayed up making
+- When the hour-long queue leads to a mediocre meal
+- When your hard-won certificate gets you photocopy duty
+- When you counsel a friend all night and they get back together
+avoid:
+- 정치 풍자·편 가르기로 보이게 쓰기
+- 담화 영상·실존 인물을 드러내기(틀만 쓴다)
+- '''내가 이러려고 ○○했나'' 틀을 깨기'
+avoid_en:
+- Using it so it looks like political satire or taking sides
+- Showing the speech footage or the real person (use only the pattern)
+- Breaking the 'Did I do ○○ for this?' pattern
+swap:
+  keep:
+  - '''내가 이러려고 ○○했나'' 틀'
+  change:
+  - ○○ 자리 직업·행동
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 일이 꼬인 컷에 '○○' 자리만 직업·행동으로 바꿔 올린다.
+  example:
+    situation: 조장 된 지 3일째
+    text: 내가 이러려고 조장을 했나
+    situation_en: Day 3 as team leader
+    text_en: Did I become team leader for this?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 정치 사건에서 나온 발언이에요. 문구 틀만 쓰고 인물과 담화 영상은 쓰지 마세요.
+  tags:
+  - politics
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박근혜
+  - 최순실
+  - 유시민(썰전에서 비판)
+  - 김준현
+  - 안정환
+  - 데프콘
+  - 허준(BJ)
+  - 김준호
+  works:
+  - 박근혜 2016-11-04 2차 대국민 담화
+  - 맛있는 녀석들
+  - 뭉쳐야 찬다 2회
+  - SBS 드라마 커넥션
+  - 영화 파일럿
+  - 1박 2일(데프콘 화환)
+  - 개그콘서트 씁쓸한 인생
+  - 신서유기3
+  - 와이파이 초한지·삼국지
+  situations:
+  - 자괴감
+  - 한탄
+  - 실수
+  - 허탈
+  - 노력이 허무함
+  - 푸념
+  - 어이없음
+  see:
+  - 대통령
+  - 연설
+  topic:
+  - 정치
+  - 뉴스
+  - 말투·대사
+  from:
+  - 대국민 담화
+  find:
+  - 자괴감 들 때
+  - 후회하는 한탄
+  - 대통령 사과문
+  - 괴로워서 하는 말
+  - 내가 이러려고 했나
+  - 담화 발표
+  - 힘들 때 한탄 문장
+  - 후회막심
+variants:
+- text: 내가 이러려고 김프로 타이틀을 달았나 자괴감이 들고...
+  note: 맛있는 녀석들 2016-12-09 김준현이 배기후드를 떨어뜨린 뒤
+  src: https://namu.wiki/w/%EB%82%B4%EA%B0%80%20%EC%9D%B4%EB%9F%AC%EB%A0%A4%EA%B3%A0%20%EB%8C%80%ED%86%B5%EB%A0%B9%EC%9D%84%20%ED%96%88%EB%82%98
+  text_en: Did I earn the title 'Kim Pro' for this? I feel ashamed...
+  note_en: Kim Jun-hyun on Tasty Guys, 2016-12-09
+- text: 내가 이러려고 축구감독 자격증을 5년 동안 고생해서 땄나
+  note: 뭉쳐야 찬다 2회 안정환 감독
+  src: https://namu.wiki/w/%EB%82%B4%EA%B0%80%20%EC%9D%B4%EB%9F%AC%EB%A0%A4%EA%B3%A0%20%EB%8C%80%ED%86%B5%EB%A0%B9%EC%9D%84%20%ED%96%88%EB%82%98
+  text_en: Did I slog for five years to get a soccer coaching license for this?
+  note_en: 'Parody: coach Ahn Jung-hwan on a TV soccer show, ep. 2'
+- text: 내가 이러려고 마늘을 빻았나
+  note: OGN 켠김에 왕까지 2017-03-02 허준의 맛 평가
+  src: https://namu.wiki/w/%EB%82%B4%EA%B0%80%20%EC%9D%B4%EB%9F%AC%EB%A0%A4%EA%B3%A0%20%EB%8C%80%ED%86%B5%EB%A0%B9%EC%9D%84%20%ED%96%88%EB%82%98
+  best: true
+  text_en: Did I crush garlic for this?
+  note_en: A taste review on an OGN show, 2017-03-02
+- text: 내가 이러려고 기자가 됐나 막 자괴감도 들고...
+  note: SBS 드라마 커넥션 김우성(후배기자) 대사
+  src: https://namu.wiki/w/%EB%82%B4%EA%B0%80%20%EC%9D%B4%EB%9F%AC%EB%A0%A4%EA%B3%A0%20%EB%8C%80%ED%86%B5%EB%A0%B9%EC%9D%84%20%ED%96%88%EB%82%98
+  text_en: Did I become a reporter for this? I even feel ashamed of myself...
+  note_en: A junior reporter's line in the SBS drama Connection
+- text: 이러려고 콘서트 했나 행복감 들고 즐거워
+  note: 데프콘이 1박 2일 제작진에 보낸 화환(즐거운 상황 변형 '행복감 들고 즐거워')
+  src: https://namu.wiki/w/%EB%82%B4%EA%B0%80%20%EC%9D%B4%EB%9F%AC%EB%A0%A4%EA%B3%A0%20%EB%8C%80%ED%86%B5%EB%A0%B9%EC%9D%84%20%ED%96%88%EB%82%98
+  text_en: Did I hold a concert for this? I feel happy and joyful
+  note_en: Defconn's wreath to the 2 Days 1 Night crew
+- text: 내가 이러려고 왕조를 세웠나. 소외감 들고 괴로워.
+  note: 야구친구 최훈의 프로야구 카툰 2017 삼성 프리뷰
+  src: https://namu.wiki/w/%EB%82%B4%EA%B0%80%20%EC%9D%B4%EB%9F%AC%EB%A0%A4%EA%B3%A0%20%EB%8C%80%ED%86%B5%EB%A0%B9%EC%9D%84%20%ED%96%88%EB%82%98
+  text_en: Did I build a dynasty for this? I feel left out and miserable.
+  note_en: 'Parody: Choi Hoon''s baseball cartoon, 2017 Samsung preview'

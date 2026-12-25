@@ -1,0 +1,108 @@
+id: bunnoui-yangchijil
+name:
+  ko: 분노의 양치질
+  en: Furious toothbrushing (Hong Kong Express)
+aliases:
+- 차인표 분노의 양치질
+- 차인표 양치
+- 분노 4종 세트
+kind: scene
+origin:
+  region: kr
+  source: 홍콩 익스프레스 (SBS 드라마)
+  year: 2005
+  who: 최강혁(차인표 분)
+  line: null
+  look: 상의를 벗은 남자가 거울 앞에서 이를 악물고 칫솔질을 격렬하게 하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%ED%99%8D%EC%BD%A9%20%EC%9D%B5%EC%8A%A4%ED%94%84%EB%A0%88%EC%8A%A4(%EB%93%9C%EB%9D%BC%EB%A7%88)
+  src2: https://www.segye.com/newsView/20201229513921
+fetch:
+  query:
+  - 차인표 분노의 양치질 홍콩 익스프레스 SBS
+  urls:
+  - url: https://www.youtube.com/watch?v=3S4kB0XmQ0A
+    start: '0:08.2'
+    end: '0:11.3'
+    note: 차인표가 거울 앞에서 거칠게 양치질하는 장면
+  local: null
+meaning: 화를 겉으로 못 내고 사소한 일상 동작에 푸는 모습
+explain: SBS 드라마 〈홍콩 익스프레스〉에서 최강혁(차인표)이 화장실에서 이를 갈며 거칠게 양치질하는 장면이다. 원래 대본에는 화를 내는 지시만 있었는데 차인표가 양치질 연기로 풀었고, 이후
+  '분노 4종 세트'로 크게 퍼졌다. 속으로 부글거리는 분노를 사소한 행동에 쏟을 때 쓴다.
+meaning_en: An over-the-top rage-brushing scene from Hong Kong Express improvised by Cha In-pyo, used whenever someone
+  vents pent-up frustration on a mundane chore.
+emotion:
+- 분노
+- 울분
+- 과장
+- 웃김
+use_when:
+- 회의에서 억울한 말을 듣고 화장실에 와서 분이 안 풀릴 때
+- 시험이나 과제 직후 쌓인 스트레스를 설거지나 청소에 쏟을 때
+- 아침에 늦잠 자고 나가기 3분 전에 미친 듯이 씻을 때
+- 게임 연패하고도 화 못 내고 책상만 세게 닦을 때
+use_when_en:
+- When you leave an unfair meeting still seething in the restroom
+- When you dump post-exam frustration into furious dishwashing or cleaning
+- When you oversleep and aggressively brush your teeth 3 minutes before leaving
+- When you lose a game streak and angrily scrub your desk instead of yelling
+avoid:
+- 실제 치아 건강·양치법 안내 영상에서 따라 하기 권장으로 쓰기
+- 실제 폭력이나 위협적인 분노 표출을 미화하는 글
+avoid_en:
+- Recommending aggressive brushing in real dental-care tutorials
+- Glorifying real violence or threatening outbursts
+swap:
+  keep:
+  - 이를 악물고 격렬하게 문지르는 동작
+  change:
+  - 분노를 쏟는 일상 동작(양치질→설거지·청소 등)
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: 3.1초, 원음이나 격한 효과음을 얹어 빠르게 컷 전환하면 좋다.
+  example:
+    situation: 팀장님께 한소리 듣고 화장실에 와서 양치할 때
+    text: 분노의 양치질
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2005
+risk:
+  level: high
+  note: SBS 드라마 장면이라 저작권은 방송사에 있고 배우 초상권도 주의해야 해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 차인표
+  works:
+  - 홍콩 익스프레스
+  situations:
+  - 분노
+  - 화풀이
+  - 스트레스
+  - 급함
+  see:
+  - 화장실
+  - 칫솔
+  - 거울
+  - 상의 탈의 남자
+  topic:
+  - 드라마
+  - 표정 짤
+  from:
+  - 홍콩 익스프레스
+  find:
+  - 남자 화나서 세게 양치질
+  - 차인표 칫솔질 짤
+  - 홍콩익스프레스 차인표 분노
+  - 치아 갈며 양치하는 드라마
+  - 화풀이 일상 동작 짤

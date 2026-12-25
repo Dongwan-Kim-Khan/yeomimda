@@ -1,0 +1,102 @@
+id: hwasanjae-agi
+name:
+  ko: 화산재 아기
+  en: Ash Baby
+aliases:
+- Ash Baby
+- 폼페이 아기
+- Pompeii Baby
+- Screaming Baby Made of Ash
+kind: image
+origin:
+  region: global
+  source: 레딧 r/dalle2 (DALL·E 2 생성 이미지)
+  year: 2022
+  who: null
+  line: null
+  look: 잿빛 재를 뒤집어쓴 듯한 AI 생성 아기가 입을 크게 벌리고 우는 모습
+  verified: web
+  src: https://knowyourmeme.com/memes/ash-baby-screaming-baby-made-of-ash
+  src2: https://namu.wiki/w/Ash%20Baby
+fetch:
+  query:
+  - Ash Baby meme
+  - 화산재 아기 짤
+  urls: []
+  local: null
+meaning: 강한 빛이나 충격에 재가 된 듯한 과장 리액션 짤
+explain: 2022년 10월 레딧 r/dalle2에 한 이용자가 DALL·E 2로 만들어 올린 AI 이미지다. 폼페이 석고상을 닮아 '폼페이 아기'라고도 불리며, 실제 참사 피해자가 아닌 가상 이미지다.
+  2023년 틱톡에서 밝은 손전등이나 불벼락에 순식간에 재가 된 듯 반응하는 짤로 퍼졌다. 큰 충격을 받거나 멘탈이 바스러진 순간에 쓴다.
+meaning_en: A DALL·E 2 AI image of a screaming baby made of ash, popularized on TikTok as an over-the-top reaction
+  to blinding lights or instant defeat.
+emotion:
+- 충격
+- 멘붕
+- 기괴함
+use_when:
+- 불 끈 방에서 새벽에 폰을 켰다가 최대 밝기 화면에 눈부실 때
+- 시험지 첫 장을 넘기자마자 모르는 문제만 가득 보일 때
+- 게임에서 상대 궁극기 한 방에 체력이 순삭됐을 때
+- 자고 있는데 누가 갑자기 방 불을 켰을 때
+use_when_en:
+- When opening your phone at max brightness in a pitch-black room
+- When flipping the exam sheet and seeing only unfamiliar questions
+- When getting wiped out in one hit by an enemy ultimate
+- When someone suddenly flips the lights on while you're asleep
+avoid:
+- 실제 화산 폭발이나 화재·재난 피해자를 다룬 영상
+- 어린아이가 실제로 다치거나 우는 민감한 장면
+avoid_en:
+- Videos covering real volcanic eruptions, fires, or disaster victims
+- Sensitive clips of real children being hurt or distressed
+swap:
+  keep:
+  - 재가 된 듯한 아기의 비명 표정
+  change:
+  - 앞에 붙이는 눈부신 빛·충격 원인 장면
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 앞 장면을 0.3초 하얗게 날린 뒤 짤을 1초쯤 띄우고 먼지 흩날리는 효과음을 짧게 얹는다.
+  example:
+    situation: 방 불 다 끄고 알림 확인했다가 화면 최대 밝기에 맞았을 때
+    text: (눈부신 흰 화면 뒤 화산재 아기 정지 컷)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2023-10
+risk:
+  level: mid
+  note: AI로 만든 이미지지만 기괴한 비명 모습이라 유료 광고나 어린이 대상 콘텐츠에는 피하는 편이 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 눈부심
+  - 순삭
+  - 멘붕
+  - 과장 리액션
+  see:
+  - 회색 아기
+  - 비명
+  - 양팔 벌림
+  - 재
+  topic:
+  - 영어권 밈
+  - 표정 짤
+  from:
+  - 레딧
+  - 틱톡
+  find:
+  - 잿더미 아기 비명 짤
+  - 눈뽕 맞고 재 되는 짤
+  - 폼페이 석고상 닮은 AI 아기
+  - 순삭당한 리액션 이미지

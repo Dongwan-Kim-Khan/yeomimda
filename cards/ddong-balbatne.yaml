@@ -1,0 +1,129 @@
+id: ddong-balbatne
+name:
+  ko: 똥 밟았네
+  en: null
+aliases:
+- 포텐독 똥 밟았네
+kind: sound
+origin:
+  region: kr
+  source: 포텐독 시즌2 OST (나무위키 '2021년 인터넷 밈' 분류)
+  year: 2021
+  who: null
+  line: null
+  look: 레트로봇 그림체의 아파트 이웃들이 우스꽝스러운 노래에 맞춰 아이돌처럼 안무를 추는 영상
+  verified: checked
+  src: https://namu.wiki/w/%EB%98%A5%20%EB%B0%9F%EC%95%98%EB%84%A4
+fetch:
+  query:
+  - 포텐독 똥 밟았네
+  - 똥 밟았네 포텐독 시즌2 OST
+  urls:
+  - url: https://www.youtube.com/watch?v=pZeXW__xE4A
+    start: '1:07.5'
+    end: '1:21.0'
+    note: 포텐독TV(공식) — '똥 밟았네 l 포텐독 시즌2'(121초, 2021-06-26). 1:08~1:20에 '똥~ 밟았네'가 6번 반복되는 후렴이 나옴.
+  local: null
+meaning: 〈포텐독〉의 B급 노래와 춤이 퍼진 밈
+explain: 애니메이션 〈포텐독〉 시즌2의 삽입곡이다. 현실적으로 그려진 아파트 동네 사람들이 아이돌 춤을 따라 추는 영상이 컬트처럼 인기를 얻었고, 커버 영상도 많이 나왔다. 아침부터 일이 꼬였을
+  때 쓴다.
+meaning_en: The B-grade song and dance 'I Stepped in Poop' from the Korean cartoon Potendog.
+emotion:
+- B급
+- 흥
+- 웃김
+use_when:
+- 새로 산 흰 운동화에 누가 커피를 쏟았을 때
+- 지각을 겨우 면했는데 오늘이 휴강이었을 때
+- 알바 첫 타임부터 진상 손님이 들어왔을 때
+- 머리를 감자마자 단수 안내 방송이 나올 때
+use_when_en:
+- When someone spills coffee on your brand-new white sneakers
+- When you barely make it on time and class turns out to be canceled
+- When the first customer of your shift is a nightmare
+- When the water gets cut off right as you lather your hair
+avoid:
+- 진짜 불운·사고를 겪은 사람 앞에 놀리듯 쓰기
+- 원곡 가사를 자막으로 옮겨 적기(가사 저작권)
+- 드라마 OST를 공모전·광고 영상에 그대로 쓰기(저작권)
+avoid_en:
+- Teasing someone who had real bad luck or an accident
+- Copying the song's lyrics into captions (lyric copyright)
+- Contest entries or paid ads (it's a soundtrack song)
+swap:
+  keep:
+  - 노래 제목 '똥 밟았네'
+  change:
+  - 춤 영상 대상
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 아침에 불운이 터지는 컷의 첫 박에 곡이 시작되게 맞춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: OST 음원과 영상 원본에 저작권이 있으니, 소리를 쓰려면 써도 되는지 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이달(감독)
+  - 펭수
+  works:
+  - 포텐독
+  - 레트로봇
+  - EBS
+  - 검은사막 모바일
+  situations:
+  - 불운
+  - 재수 없는 날
+  - 자아도취
+  - 허세 부리다 망함
+  - 출근길
+  - 아침
+  - K팝 춤
+  see:
+  - 춤
+  - 아파트
+  - 동네 사람
+  topic:
+  - 노래
+  - 춤
+  - 유튜버·스트리머
+  - 코미디
+  from:
+  - 포텐독
+  - 레트로봇
+  - EBS
+  find:
+  - 동네 사람들이 춤추는 영상
+  - B급 노래 춤
+  - 아파트 단지 춤
+  - 한국 애니 춤
+  - 아이돌 댄스 커버
+  - 이상한 노래 영상
+  - 현실적인 만화 인물
+  - 펭수 나온 영상
+variants:
+- text: 펭수의 똥 밟았네 (언니 파트를 본인이 부르고 개사)
+  note: 커버 영상 제목, 2차 창작
+  src: https://namu.wiki/w/%EB%98%A5%20%EB%B0%9F%EC%95%98%EB%84%A4
+  text_en: Pengsoo's 똥 밟았네 (Stepped in Poop) (sings the sister's part and rewrites the lyrics)
+  note_en: Cover video title; a fan remake
+- text: 똥 밟았네 국악버전 / 모동숲 버전 / 김근육 시리즈 버전 / 역재생
+  note: 패러디 영상 제목들
+  src: https://namu.wiki/w/%EB%98%A5%20%EB%B0%9F%EC%95%98%EB%84%A4
+  use: false
+- text: 아이돌 커버(woo!ah!·TXT·MCND·온리원오브·아스트로·동키즈) 댄스
+  note: 안무가 실제 아이돌 춤에서 따와 커버가 이어짐
+  src: https://namu.wiki/w/%EB%98%A5%20%EB%B0%9F%EC%95%98%EB%84%A4
+  use: false

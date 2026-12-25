@@ -1,0 +1,127 @@
+id: bul-jom-kkeojullae
+name:
+  ko: 불 좀 꺼줄래? 내 램 좀 보게
+  en: Can you turn off the lights? I want to see my RAM
+aliases:
+- 불 좀 꺼줄래
+- 페이커 불 좀 꺼줄래
+- 페이커 클레브 광고
+- 내 램 좀 보게
+- 불꺼줘
+kind: scene
+origin:
+  region: kr
+  source: 클레브(KLEVV) x T1 광고 〈만들어 봐, 네 본체의 빛〉
+  year: 2020
+  who: 페이커(이상혁, 프로게이머)
+  line: 불 좀 꺼줄래? 내 램 좀 보게
+  look: 흰 방 의자에 앉은 페이커가 오른손으로 눈부신 빛을 가리듯 얼굴을 덮으며 카메라를 보고 말하는 장면
+  verified: checked
+  src: https://www.dailyesports.com/view.php?ud=2020062411571491363cf949c6b9_27
+  src2: https://www.kukinews.com/article/view/kuk202006260305
+fetch:
+  query:
+  - 페이커 불 좀 꺼줄래 내 램 좀 보게
+  - KLEVV T1 만들어 봐 네 본체의 빛
+  urls:
+  - url: https://www.youtube.com/watch?v=KUeq__RmAjE
+    start: '0:03.9'
+    end: '0:08.8'
+    note: KLEVV 공식 — 페이커가 오른손으로 빛을 가리며 '불 좀 꺼줄래? 내 램 좀 보게'라고 말하는 장면
+  local: null
+meaning: 멋진 척하지만 오글거리는 중2병 감성의 과장된 자랑
+explain: 2020년 메모리 브랜드 클레브(KLEVV)가 T1 선수단과 찍은 광고에서 페이커(이상혁)가 빛을 가리며 '불 좀 꺼줄래? 내 램 좀 보게'라고 말한 장면이다. 오글거리는 대사와 진지한
+  표정의 대비 덕분에 800만 뷰 넘게 퍼지며 밈이 됐다. 새로 산 물건을 굳이 어필하거나 민망한 허세를 장난스럽게 부릴 때 쓴다.
+meaning_en: A cheesy 2020 KLEVV RGB RAM commercial line delivered deadpan by League of Legends star Faker; widely
+  parodied whenever showing something off in an over-the-top, cringey way.
+emotion:
+- 오글거림
+- 웃김
+- 자랑
+- 민망함
+use_when:
+- 새로 맞춘 컴퓨터 본체나 키보드 불빛을 친구에게 자랑할 때
+- 비싼 신발이나 가방을 굳이 안 보인 척하면서 드러낼 때
+- 시험 성적이나 게임 티어 오른 걸 티 내고 싶을 때
+- 방 꾸미기 조명 세팅을 끝내고 SNS에 올릴 때
+use_when_en:
+- When showing off your glowing new PC setup or RGB keyboard
+- When casually flexing new shoes or a bag while pretending not to
+- When you want to brag about a better grade or game rank
+- When posting your newly lit bedroom setup online
+avoid:
+- 실제 개인적인 흑역사를 악의적으로 캐내어 조롱하는 영상
+- 광고 원본 영상을 다른 상업 홍보에 무단으로 쓰는 일
+avoid_en:
+- Maliciously digging up someone's embarrassing past to mock them
+- Reusing the original commercial clip in another brand's ad
+swap:
+  keep:
+  - 손으로 눈을 가리는 포즈
+  - '''불 좀 꺼줄래? 내 ○○ 좀 보게'' 틀'
+  change:
+  - '''램'' 자리에 넣을 자랑거리'
+  - 꺼 달라고 하는 이유
+edit:
+  layout: hero
+  sec: 5.0
+  audio: original
+  note: 손으로 눈을 가리는 순간 조명을 어둡게 내리고 네온 색으로 전환하면 광고 느낌이 살아난다.
+  example:
+    situation: 새로 산 반짝이는 케이스를 친구 방에서 보여 줄 때
+    text: 불 좀 꺼줄래? 내 케이스 좀 보게
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2020
+risk:
+  level: high
+  note: 광고 영상과 모델 초상권이 있어 문장 패러디나 직접 찍은 영상으로 쓰는 게 안전해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 페이커
+  works:
+  - 만들어 봐, 네 본체의 빛
+  situations:
+  - 자랑
+  - 허세
+  - 오글거림
+  - 게임
+  - 광고
+  see:
+  - 흰 방
+  - 게이밍 의자
+  - 손으로 눈 가리기
+  - RGB 본체
+  topic:
+  - 광고
+  - 게임
+  - 말투·대사
+  from:
+  - KLEVV
+  - T1
+  find:
+  - 페이커 흑역사 광고
+  - 불좀꺼줄래 내 램좀보게 원본
+  - 눈 가리는 프로게이머 짤
+  - 클레브 RGB 광고 밈
+  - 오글거리는 자랑 드립
+variants:
+- text: 불 좀 꺼줄래? 페이커 솔랭 좀 보게
+  note: 페이커 본인 공식 유튜브 하이라이트 영상 제목
+  src: https://www.wikitree.co.kr/articles/544871
+  text_en: Can you turn off the lights? I want to see Faker's solo queue
+  note_en: Title used on Faker's own official YouTube highlight video
+- text: 불 좀 꺼줄래? 팬들과의 2025년 기억 좀 보게
+  note: T1 공식 유튜브 클레브 협업 콘텐츠 제목
+  src: https://www.youtube.com/watch?v=zvTbnZ9_gQI
+  text_en: Can you turn off the lights? I want to see our 2025 memories with fans
+  note_en: Official T1 YouTube x KLEVV video title

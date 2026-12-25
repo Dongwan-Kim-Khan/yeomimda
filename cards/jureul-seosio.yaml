@@ -1,0 +1,102 @@
+id: jureul-seosio
+name:
+  ko: 줄을 서시오
+  en: Line up, please! (Heo Jun)
+aliases:
+- 허준 줄을 서시오
+- 임현식 줄을 서시오
+- 임오근 명대사
+- 줄을 서시요
+kind: scene
+origin:
+  region: kr
+  source: 허준 (MBC 드라마)
+  year: 1999
+  who: 임오근(임현식 분)
+  line: 줄을 서시오
+  look: 혜민서에 몰려든 환자들을 향해 소리치며 줄을 세우는 장면
+  verified: web
+  src: https://www.starnewskorea.com/broadcast-drama/2010/10/12/2010101222482756143
+  src2: https://blog.naver.com/ycs1737/224346658792
+fetch:
+  query:
+  - 허준 줄을 서시오
+  urls: []
+  local: null
+meaning: 한꺼번에 몰려든 사람들을 정리하는 외침
+explain: MBC 드라마 〈허준〉에서 임오근(임현식)이 혜민서에 몰려든 환자들을 정리하며 외친 대사. 당시 최고의 유행어였고 광고와 다른 드라마의 패러디로도 쓰였다. 사람이 한꺼번에 몰려 질서를
+  잡아야 할 때 쓴다.
+meaning_en: A shout to organize a crowd that rushed in all at once, famous from the drama Heo Jun.
+emotion:
+- 정리
+- 다급함
+- 웃김
+use_when:
+- 수강신청 첫날 학생이 한꺼번에 몰려왔을 때
+- 학식 배식구 앞이 점심시간에 뒤엉켰을 때
+- 동아리 박람회 부스에 사람이 몰렸을 때
+- 단톡방에서 다들 한꺼번에 질문을 올릴 때
+use_when_en:
+- When students rush the course registration all at once
+- When the cafeteria line gets tangled at lunch
+- When people crowd your booth at a club fair
+- When everyone posts questions in the group chat at once
+avoid:
+- 실제 환자나 재난 현장처럼 급박한 상황
+- 광고·공모전에 드라마 장면 그대로 쓰기
+avoid_en:
+- Real emergencies such as patients or disaster scenes
+- Using the drama clip as-is in ads or contests
+swap:
+  keep:
+  - 길게 뽑는 외침
+  - 양손으로 사람들을 막는 동작
+  change:
+  - 몰려든 사람들
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 2초쯤, 원래 소리 그대로. 사람이 북적이는 화면 뒤에 붙인다.
+  example:
+    situation: 수강신청 첫날 학생이 한꺼번에 몰려왔을 때
+    text: 줄을 서시오
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 임현식
+  works:
+  - 허준
+  situations:
+  - 혼잡
+  - 줄 세우기
+  - 수강신청
+  - 정리
+  see:
+  - 사극
+  - 환자들
+  - 소리치는 남자
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 허준
+  find:
+  - 줄을 서시오 허준
+  - 임현식 명대사
+  - 사극에서 줄 세우는 장면
+  - 사람 몰릴 때 쓰는 짤
+  - 옛날 드라마 유행어

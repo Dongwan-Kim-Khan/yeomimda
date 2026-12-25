@@ -1,0 +1,102 @@
+id: very-high-iq
+name:
+  ko: IQ 높아야 이해하는 릭 앤 모티
+  en: To Be Fair, You Have to Have a Very High IQ
+aliases:
+- To be fair, you have to have a very high IQ
+- Rick and Morty copypasta
+- 릭 앤 모티 카피파스타
+kind: line
+origin:
+  region: global
+  source: 레딧 댓글 (2017) · 애니 〈릭 앤 모티〉 팬덤 말투
+  year: 2017
+  who: (익명 레딧 이용자)
+  line: To be fair, you have to have a very high IQ to understand Rick and Morty.
+  look: (장문 복붙 글)
+  verified: web
+  src: https://knowyourmeme.com/memes/to-be-fair-you-have-to-have-a-very-high-iq-to-understand-rick-and-morty
+  src2: https://www.urbandictionary.com/define.php?term=To+be+fair%2C+you+have+to+have+a+very+high+IQ
+fetch:
+  query:
+  - To be fair you have to have a very high IQ
+  - Rick and Morty copypasta
+  urls: []
+  local: null
+meaning: 작품을 이해하려면 IQ가 높아야 한다며 거들먹거리는 팬덤을 비꼬는 복붙 글
+explain: 2017년 7월 레딧 댓글에서 확인되는 영어 복붙 글이다. 〈릭 앤 모티〉의 농담을 알아들으려면 IQ가 아주 높고 이론 물리학까지 알아야 한다며 거들먹거린다. 이후 작품 이름만 바꿔 끼워
+  퍼졌고, 유난히 잘난 척하는 팬이나 취향 부심을 비꼴 때 쓴다.
+meaning_en: A copypasta mocking pretentious fans by claiming you need a genius IQ to get Rick and Morty's jokes.
+emotion:
+- 비꼼
+- 허세
+- 오글거림
+use_when:
+- 누군가 대중적인 만화나 게임에 억지로 심오한 뜻을 붙이며 우월해할 때
+- 취향이 갈리는 영화를 두고 '이해 못 한 사람이 바보'라고 말할 때
+- 단순한 개그 영상에 친구들과 일부러 진지한 평론가 흉내를 낼 때
+- 어이없는 B급 콘텐츠를 천재 작품인 척 칭찬하는 댓글 놀이를 할 때
+use_when_en:
+- When someone acts superior over a mainstream cartoon or video game
+- When a viewer claims anyone who disliked a movie simply wasn't smart enough
+- When you and your friends pretend to write deep film criticism on a dumb gag
+- When commenters ironically hail a goofy B-tier show as sheer genius
+avoid:
+- 상대방의 실제 지능이나 학력을 깎아내리는 인신공격
+avoid_en:
+- Insulting someone's real intelligence or academic background
+swap:
+  keep:
+  - '''공정하게 말해서 IQ가 아주 높아야 한다''는 거드름 톤'
+  change:
+  - 〈릭 앤 모티〉 자리에 넣을 작품·취미 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 첫 문장만 크게 띄우고 뒤쪽은 빠르게 스크롤되는 텍스트처럼 보여 주면 재치가 산다.
+  example:
+    situation: 친구가 유치한 모바일 게임 스토리에서 인생을 논할 때
+    text: To be fair, you have to have a very high IQ to understand...
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 작품 이름만 빌려 쓰는 글 복붙 놀이라 표현 자체의 부담은 적은 편이에요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 릭 산체스
+  - 댄 하먼
+  works:
+  - 릭 앤 모티
+  situations:
+  - 비꼼
+  - 팬덤
+  - 잘난 척
+  - 복붙
+  see:
+  - 영문 장문 글
+  topic:
+  - 영어권 밈
+  - 애니·만화
+  - 말투·대사
+  - 인터넷 문화
+  - 덕질
+  from:
+  - Reddit
+  - 릭 앤 모티
+  find:
+  - 릭 앤 모티 IQ 밈
+  - 아이큐 높아야 이해하는 밈
+  - Rick and Morty 복사글
+  - 선민의식 팬덤 놀림 글
+  - to be fair high iq

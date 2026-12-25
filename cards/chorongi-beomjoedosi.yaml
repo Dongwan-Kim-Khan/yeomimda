@@ -1,0 +1,109 @@
+id: chorongi-beomjoedosi
+name:
+  ko: 초롱이
+  en: 'Chorong-i (The Roundup: No Way Out)'
+aliases:
+- 범죄도시3 초롱이
+- 선수가 일반인 때리면 안 돼
+- 고규필 초롱이
+kind: scene
+origin:
+  region: kr
+  source: 범죄도시3 (영화)
+  year: 2023
+  who: 초롱이(고규필 분)
+  line: null
+  look: 꽉 끼는 명품 로고 티셔츠와 문신, 형광 반바지 차림으로 허세를 부리다 마석도에게 한 방에 쓰러지는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%B4%88%EB%A1%B1%EC%9D%B4(%EB%B2%94%EC%A3%84%EB%8F%84%EC%8B%9C%20%EC%8B%9C%EB%A6%AC%EC%A6%88)
+  src2: https://m.news.nate.com/view/20230604n04166
+fetch:
+  query:
+  - 범죄도시3 초롱이 고규필
+  urls:
+  - url: https://www.youtube.com/watch?v=pC3q9vAPEGQ
+    start: '0:24.7'
+    end: '0:32.3'
+    note: 범죄도시3에서 초롱이 여자친구가 '선수가 일반인 때리면 안 돼'라며 말리다 한 방에 쓰러지는 장면
+  local: null
+meaning: 센 척하다 진짜 강자 앞에서 꺾이는 강약약강 캐릭터
+explain: 2023년 영화 〈범죄도시3〉에서 고규필이 연기한 감초 캐릭터다. 몸에 꽉 끼는 명품 티셔츠와 문신 차림으로 허세를 부리다가 마석도 앞에서는 금방 공손해진다. 옆에서 여자친구가 '선수가
+  일반인 때리면 안 돼!'라며 말리는 장면도 같이 퍼졌다. 겉만 요란하고 금방 기가 죽는 사람을 놀릴 때 쓴다.
+meaning_en: 'A flashy, blustering scene-stealer played by Go Kyu-pil in The Roundup: No Way Out, who instantly folds
+  before Ma Seok-do.'
+emotion:
+- 허세
+- 굴복
+- 웃김
+use_when:
+- 게임에서 큰소리치던 친구가 시작 10초 만에 쓰러졌을 때
+- 동아리방에선 거들먹대다 교수님 오자 공손해질 때
+- 운동 전엔 프로처럼 말하다 스쿼트 10개에 지칠 때
+- 중고거래 때 강하게 부르다 대면해서 바로 깎아 줄 때
+use_when_en:
+- When a friend talks big in a game and dies ten seconds in
+- When acting tough in the club room until the professor walks in
+- When boasting like a pro before getting winded after ten squats
+- When pricing aggressively online then folding immediately at the meetup
+avoid:
+- 특정 체형·외모를 비하하는 댓글
+- 실제 일반인을 조폭처럼 몰아세우는 편집
+avoid_en:
+- Mocking someone's real body type or looks
+- Labeling ordinary people as gangsters
+swap:
+  keep:
+  - 꽉 끼는 티셔츠와 클러치백 인상
+  - 허세 뒤 급한 공손함
+  change:
+  - 허세 부린 상황
+edit:
+  layout: hero
+  sec: 7.5
+  audio: original
+  note: 2~3초쯤 허세 부리다 꺾이는 장면을 자르고, 앞뒤 태도 차이를 대비시킨다.
+  example:
+    situation: 단톡방에서 큰소리치던 친구가 막상 만나니 존댓말을 할 때
+    text: 완전 초롱이네
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2023
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 제작사와 배급사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 고규필
+  - 마동석
+  works:
+  - 범죄도시3
+  situations:
+  - 허세
+  - 강약약강
+  - 반전
+  - 굴복
+  see:
+  - 문신
+  - 명품 티셔츠
+  - 형광 반바지
+  - 중고차 딜러
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 범죄도시3
+  find:
+  - 범죄도시 중고차 딜러
+  - 고규필 문신 캐릭터
+  - 한 방에 기절하는 씬
+  - 형님 태세전환 짤

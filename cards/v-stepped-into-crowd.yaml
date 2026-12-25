@@ -1,0 +1,104 @@
+id: v-stepped-into-crowd
+name:
+  ko: V stepped into the crowd
+  en: V Stepped Into the Crowd
+aliases:
+- Tonight V stepped into the crowd
+- THV took a turn in the audience
+kind: line
+origin:
+  region: global
+  source: Vogue 공식 인스타그램 2025년 10월 27일 게시물 캡션 변형
+  year: 2025
+  who: 뷔(방탄소년단)
+  line: 'V stepped into the crowd, taking in live performances at Vogue World: Hollywood. Known for his own standout
+    fashion moments, he kept it effortlessly stylish in a look worthy of the runway.'
+  look: (대사·글자 위주 밈)
+  verified: web
+  src: https://knowyourmeme.com/memes/v-stepped-into-the-crowd
+  src2: https://www.urbandictionary.com/define.php?term=V%20stepped%20into%20the%20crowd
+fetch:
+  query:
+  - V stepped into the crowd
+  - Tonight V stepped into the crowd
+  urls: []
+  local: null
+meaning: 상관없는 릴스 설명란에 도배되는 알고리즘 낚시 복붙 문구
+explain: '2025년 10월 27일 〈Vogue〉 인스타그램이 뷔의 Vogue World: Hollywood 관람 영상에 단 글에서 나왔다. 2026년 5월 무렵부터 원문을 바꾼 이 문장이 상관없는
+  릴스 설명란에 알고리즘을 노리고 복붙됐고, 6~7월엔 남발을 놀리는 밈도 퍼졌다. 엉뚱한 게시물에 뻔뻔하게 붙이는 장난을 칠 때 쓴다.'
+meaning_en: 'A viral Instagram Reels copypasta adapted from a Vogue caption about BTS''s V at Vogue World: Hollywood,
+  spammed on unrelated videos as rumored algorithm bait.'
+emotion:
+- 황당
+- 피식
+- 조롱
+use_when:
+- 평범한 자취 요리 영상 설명란에 갑자기 거창한 패션 기사 문체를 붙일 때
+- 친구 단톡방에서 아무 맥락 없이 진지한 영어 문단을 복붙해 장난칠 때
+- SNS 알고리즘 노출을 노리는 무리수 해시태그·문구를 풍자할 때
+- '''V''라는 이름의 게임·만화 캐릭터가 나오는 장면에 장난으로 붙일 때'
+use_when_en:
+- When pasting an overly dramatic fashion-magazine blurb under a mundane dorm cooking reel
+- When dropping a totally unrelated English paragraph in a group chat for absurd humor
+- When satirizing desperate keyword-stuffing tricks meant to game social algorithms
+- When connecting a different fictional character named V to the caption as a pun
+avoid:
+- 실제 아티스트 기사나 홍보 게시물로 오해하게 만드는 가짜 뉴스 편집
+- 특정 팬덤을 무분별하게 조롱하거나 갈등을 키우는 게시물
+avoid_en:
+- Misleading edits framed as real news or official artist promotions
+- Posts stirring hostility or targeting fandoms unfairly
+swap:
+  keep:
+  - 앞뒤 맥락 없이 튀어나오는 패션지 문체
+  - 원래 영상과 문구의 극단적인 부조화
+  change:
+  - 복붙 문구를 붙일 엉뚱한 영상이나 사진
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 별도 클립 없이 엉뚱한 영상 하단 자막이나 설명란에 그대로 복붙해 어이없는 부조화를 만든다.
+  example:
+    situation: 컵라면 물 붓는 5초 영상 설명란에 뜬금없이 붙일 때
+    text: 'V stepped into the crowd, taking in live performances at Vogue World: Hollywood.'
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-06
+risk:
+  level: low
+  note: 온라인에 퍼진 짧은 복붙 문구라 말 자체는 괜찮지만, 아티스트 사진·영상을 함께 쓰면 초상권과 저작권을 주의해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 뷔
+  works:
+  - 'Vogue World: Hollywood'
+  situations:
+  - 복붙
+  - 알고리즘
+  - 릴스 도배
+  - 풍자
+  see:
+  - 인스타그램 캡션
+  - 영어 문단
+  topic:
+  - 영어권 밈
+  - 아이돌
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - Vogue
+  - 인스타그램
+  find:
+  - 인스타 릴스 설명란 뷔 영어 문구
+  - 상관없는 릴스마다 달리는 BTS 캡션
+  - 보그 월드 뷔 복붙
+  - V stepped into the crowd 뜻

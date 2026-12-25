@@ -1,0 +1,116 @@
+id: mutji-ma-dacheo
+name:
+  ko: 묻지 마, 다쳐
+  en: Don't ask, you'll get hurt
+aliases:
+- 원샷 018 묻지마 다쳐
+- 018 다쳐
+kind: scene
+origin:
+  region: kr
+  source: 한솔PCS 원샷 018 투넘버 서비스 광고
+  year: 1999
+  who: 김정은, 차태현
+  line: 묻지 마, 다쳐
+  look: 차태현과 김정은이 가까이 마주 보며 번호를 캐묻고 단호하게 막는 투샷
+  verified: checked
+  src: https://www.sedaily.com/article/10096332
+  src2: https://namu.wiki/w/%EC%B0%A8%ED%83%9C%ED%98%84/%EA%B4%91%EA%B3%A0%20%EB%B0%8F%20%ED%99%8D%EB%B3%B4%EB%8C%80%EC%82%AC
+fetch:
+  query:
+  - 한솔 018 묻지마 다쳐
+  - 차태현 김정은 투넘버 광고
+  urls:
+  - url: https://www.youtube.com/watch?v=IH1X2Z926rg
+    start: '0:21.7'
+    end: '0:26.8'
+    note: 원샷 018 투넘버 서비스 광고에서 번호를 묻고 '다쳐'로 받아치는 장면
+  local: null
+meaning: 상대가 캐물을 때 장난스럽게 비밀을 감추는 경고 말투
+explain: 1999년 한솔PCS '원샷 018' 투넘버 서비스 광고로 다시 크게 퍼진 말이다. 차태현이 번호를 알려 달라고 하자 김정은이 '안 돼, 이 번호는 묻지 마'라고 하고, '왜 안 돼?'라고
+  되묻자 '다쳐'라고 받아친다. 곤란한 질문을 장난스럽게 잘라낼 때 쓴다.
+meaning_en: A playful warning from a 1999 Korean mobile carrier ad, used to shut down nosy questions about a secret.
+emotion:
+- 경고
+- 능청
+- 추억
+use_when:
+- 시험 점수가 몇 점인지 친구가 계속 캐물을 때
+- 야식으로 뭘 시켜 먹었는지 가족이 물어볼 때
+- 썸 타는 상대가 누구인지 단톡방에서 들킬 위기일 때
+- 월급이나 통장 잔고를 궁금해하는 지인을 능청스럽게 막을 때
+use_when_en:
+- When a friend keeps asking what score you got on an exam
+- When family asks what you secretly ordered late at night
+- When the group chat pushes to know who you are texting
+- When deflecting a question about your salary or bank balance
+avoid:
+- 실제 폭행이나 협박 상황이 담긴 영상
+- 광고 원본 영상을 허가 없이 상업 콘텐츠에 넣기
+avoid_en:
+- Videos showing real threats or physical violence
+- Using the original TV ad clip commercially without permission
+swap:
+  keep:
+  - '''묻지 마'' 뒤에 짧게 ''다쳐''로 끊는 말투'
+  change:
+  - 캐묻는 대상이나 숨기고 싶은 비밀
+edit:
+  layout: hero
+  sec: 5.0
+  audio: original
+  note: 상대의 질문 장면을 1초 먼저 붙인 뒤 '이 번호는 묻지 마~ 다쳐' 구간을 그대로 잘라 넣으면 리듬이 산다.
+  example:
+    situation: 기말고사 망친 점수 친구가 물어볼 때
+    text: 묻지 마, 다쳐
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: TV 광고 원본 영상과 음원은 광고주와 출연진 권리가 남아 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김정은
+  - 차태현
+  works:
+  - 원샷 018 투넘버 서비스 광고
+  situations:
+  - 비밀
+  - 거절
+  - 추궁
+  - 장난
+  see:
+  - 투샷
+  - 휴대전화
+  - 남녀
+  - 옛날 광고
+  topic:
+  - 광고
+  - 말투·대사
+  from:
+  - 한솔PCS 원샷 018
+  find:
+  - 차태현 김정은 옛날 광고
+  - 018 투넘버 서비스 CF
+  - 묻지 마 다쳐 원본
+  - 비밀 캐물을 때 자르는 짤
+variants:
+- text: 바꾸지 마, 다쳐
+  note: 같은 한솔 018 투넘버 서비스 광고 후속편 제목
+  src: https://namu.wiki/w/%EC%B0%A8%ED%83%9C%ED%98%84/%EA%B4%91%EA%B3%A0%20%EB%B0%8F%20%ED%99%8D%EB%B3%B4%EB%8C%80%EC%82%AC
+  text_en: Don't change it, you'll get hurt
+  note_en: Title of a follow-up ad in the same One Shot 018 series
+- text: 골라받지 마, 다쳐
+  note: 같은 한솔 018 광고 시리즈 후속편 제목
+  src: https://namu.wiki/w/%EC%B0%A8%ED%83%9C%ED%98%84/%EA%B4%91%EA%B3%A0%20%EB%B0%8F%20%ED%99%8D%EB%B3%B4%EB%8C%80%EC%82%AC
+  text_en: Don't screen your calls, you'll get hurt
+  note_en: Title of another follow-up ad in the same series

@@ -1,0 +1,103 @@
+id: kyaru
+name:
+  ko: 캬루
+  en: Karyl (Kyaru / Traitor Cat)
+aliases:
+- 캬루콘
+- 망조의 짐승
+kind: image
+origin:
+  region: kr
+  source: 모바일 게임 〈프린세스 커넥트! Re:Dive〉 (2018)
+  year: 2018
+  who: 캬루
+  line: null
+  look: 고양이 귀 캐릭터 캬루의 다양한 표정 짤과 '배신자' 이미지 합성물
+  verified: web
+  src: https://namu.wiki/w/%EC%BA%AC%EB%A3%A8/%EB%B0%88
+  src2: https://www.inven.co.kr/webzine/news/?news=248031&site=priconne
+fetch:
+  query:
+  - 캬루 배신자
+  - 프리코네 캬루 밈
+  urls: []
+  local: null
+meaning: 게임 속 배신 행적에서 퍼져 배신자·타 게임 갈아타기를 놀리는 캐릭터 밈
+explain: 게임 〈프린세스 커넥트! Re:Dive〉의 캬루가 주인공 일행을 감시하는 적의 스파이였던 데서 '배신자' 밈이 붙었다. 보이는 게임마다 망한다는 농담으로 '망조의 짐승'이라고도 불린다.
+  배신하거나 다른 게임으로 갈아탄 사람을 놀릴 때 쓴다.
+meaning_en: A cat-girl character from Princess Connect! Re:Dive known for spying and betraying allies in the story,
+  turned into a gaming meme for betrayers and game-hoppers.
+emotion:
+- 배신
+- 놀림
+- 당황
+- 유머
+use_when:
+- 같이 하던 온라인 게임을 접고 신작 게임으로 갈아탄 친구를 놀릴 때
+- 팀 게임에서 결정적인 순간에 아군과 반대로 움직인 동료를 부를 때
+- 같은 편이던 친구가 내기에서 갑자기 상대편에 붙었을 때
+- 다이어트하자고 같이 약속한 친구가 혼자 야식을 먹고 걸렸을 때
+use_when_en:
+- When teasing a friend who quits the game you play together for a hot new release
+- When calling out a teammate who flips sides or ruins a crucial play
+- When a friend on your side suddenly switches to the other side of a bet
+- When a friend who promised to diet with you gets caught eating late-night snacks
+avoid:
+- 게임 캐릭터를 싫어하거나 학대 짤을 불쾌해하는 팬들이 있는 자리
+- 공식·상업 영상에 게임 일러스트나 팬아트를 허락 없이 쓰기
+avoid_en:
+- Dropping character-abuse memes around fans who dislike them
+- Using official game art or fan art commercially without permission
+swap:
+  keep:
+  - '''배신자'' 이미지와 고양이 귀 표정 짤'
+  change:
+  - 배신하거나 갈아탄 대상
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 원작 장면이나 팬아트를 넣을 때는 출처를 확인하고 짧게 인용한다.
+  example:
+    situation: 같이 롤 하자던 친구가 혼자 다른 신작 게임을 켰을 때
+    text: 또 너야, 캬루? 이 배신자!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 게임 캐릭터 이미지와 팬아트 기반이라 상업용으로 쓰려면 저작권을 주의해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 캬루
+  - 페코린느
+  works:
+  - 프린세스 커넥트! Re:Dive
+  situations:
+  - 배신
+  - 게임 갈아타기
+  - 표정 리액션
+  see:
+  - 고양이 귀
+  - 흑발 캐릭터
+  - 디시콘
+  topic:
+  - 게임
+  - 표정 짤
+  - 애니·만화
+  from:
+  - 프린세스 커넥트! Re:Dive
+  find:
+  - 배신자 고양이 캐릭터
+  - 망조의 짐승
+  - 다른 게임으로 갈아타는 밈
+  - 프리코네 캬루콘

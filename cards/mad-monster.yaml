@@ -1,0 +1,107 @@
+id: mad-monster
+name:
+  ko: 매드몬스터
+  en: Mad Monster
+aliases:
+- Mad Monster
+- 매몬
+kind: format
+origin:
+  region: kr
+  source: 유튜브 채널 〈빵송국〉 〈Mad TV〉
+  year: 2020
+  who: 탄(곽범 분), 제이호(이창호 분)
+  line: 하이 에이치아이~ 매드몬스터! 탄이야, 제이호야~
+  look: 얼굴 축소·눈 확대 AR 필터를 과하게 씌워 비현실적인 외모로 변한 두 사람이 진지하게 아이돌처럼 인사하고 활동하는 모습
+  verified: web
+  src: https://namu.wiki/w/%EB%A7%A4%EB%93%9C%EB%AA%AC%EC%8A%A4%ED%84%B0
+  src2: https://h21.hani.co.kr/arti/culture/culture_general/50325.html
+fetch:
+  query:
+  - 매드몬스터 빵송국
+  - 매드몬스터 내 루돌프
+  urls: []
+  local: null
+meaning: 과한 보정 필터를 쓰고 세계적 아이돌 행세를 하는 부캐 놀이
+explain: 코미디언 곽범과 이창호가 유튜브 〈빵송국〉에서 만든 2인조 가상 아이돌이다. 카메라 앱 스노우로 얼굴을 심하게 보정하고, 2017년 데뷔한 스타라는 설정으로 음원과 〈Mad TV〉 영상을
+  냈다. 과한 보정을 놀리거나 아이돌 설정 놀이를 할 때 쓴다.
+meaning_en: A fictional K-pop duo played by comedians using extreme beauty-filter distortion, inviting viewers to
+  play along in character as devoted fans.
+emotion:
+- 웃김
+- 황당함
+- 과몰입
+use_when:
+- 사진 앱 보정을 너무 세게 걸어 뒤 배경이 휘어진 친구 사진을 봤을 때
+- 동아리 홍보 영상을 굳이 대형 아이돌 티저처럼 진지하게 찍었을 때
+- 모임에서 아무 말이나 진지한 설정극으로 받아쳐 주며 놀 때
+- 셀카와 실물 차이가 크다고 장난스럽게 놀릴 때
+use_when_en:
+- When a friend over-edits a photo so badly that the background warps
+- When a campus club shoots a promo teaser as seriously as a major idol comeback
+- When a group plays along with an absurd roleplay completely straight-faced
+- When playfully teasing someone about a huge gap between filtered selfies and reality
+avoid:
+- 외모 비하나 악의적인 보정 조롱
+- 실제 인물의 사진·얼굴을 동의 없이 왜곡해 올리는 상황
+avoid_en:
+- Body-shaming or mean-spirited mockery of someone's appearance
+- Distorting photos of real people without consent
+swap:
+  keep:
+  - 과도한 보정 필터
+  - 끝까지 깨지 않는 진지한 아이돌 설정
+  change:
+  - 그룹 이름과 콘셉트
+  - 팬처럼 받아쳐 주는 댓글 내용
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 보정 전후 비교나 턱을 깎는 필터 연출을 쓰고, 자막은 진지한 아이돌 자컨 말투로 붙인다.
+  example:
+    situation: 보정 어플을 최대로 올려서 눈이 커진 셀카를 단톡에 올렸을 때
+    text: 하이 에이치아이~ 오늘도 실물 소멸 직전인 우리
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2021-04
+risk:
+  level: mid
+  note: 캐릭터 콘셉트 패러디는 편하지만 〈빵송국〉 영상이나 음원 〈내 루돌프〉를 그대로 쓰면 저작권과 초상권이 걸려요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 곽범
+  - 이창호
+  works:
+  - 빵송국
+  situations:
+  - 보정
+  - 상황극
+  - 장난
+  - 과몰입
+  see:
+  - 과한 보정 얼굴
+  - 남자 둘
+  - 휘어진 배경
+  topic:
+  - 유튜버·스트리머
+  - 코미디
+  - 아이돌
+  - 인터넷 문화
+  - 패션·외모
+  from:
+  - 빵송국
+  find:
+  - 얼굴 필터 심한 아이돌
+  - 곽범 이창호 아이돌 부캐
+  - 배경 휘어지는 보정 개그
+  - 탄 제이호

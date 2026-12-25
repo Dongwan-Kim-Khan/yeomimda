@@ -1,0 +1,144 @@
+id: hakpok-meomchwo
+name:
+  ko: 학교폭력 멈춰!
+  en: null
+aliases:
+- 학폭 멈춰
+- 멈춰!
+- 멈춰 프로그램
+kind: line
+origin:
+  region: kr
+  source: 학교폭력 예방 매뉴얼 표어(2012~2014 도입), 2021년 초 인터넷 밈으로 역주행
+  year: 2021
+  who: null
+  line: 학교폭력 멈춰!
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%ED%95%99%EA%B5%90%ED%8F%AD%EB%A0%A5%20%EB%A9%88%EC%B6%B0%21
+fetch:
+  query:
+  - 학교폭력 멈춰 밈 KBS 뉴스
+  urls:
+  - url: https://www.youtube.com/watch?v=aQyLhYC4E8Y
+    start: '0:47.5'
+    end: '0:56.0'
+    note: KBS News(공식) — '학교 폭력 "멈춰" 도입 후 절반 감소'(99초). 학교폭력 '멈춰' 프로그램을 소개한 뉴스이며 2021 밈의 직접 출처인지는 확인하지 못함.
+  local: null
+meaning: 다툼·괴롭힘 장면에서 외치는 구호
+explain: 학교폭력 예방 표어 '학교폭력 멈춰!'가 2021년 초 인터넷 밈으로 다시 퍼진 말. 사소한 다툼이나 장난을 진지하게 말릴 때 쓴다.
+meaning_en: '''Stop school violence!'' — an anti-bullying slogan, jokingly shouted during squabbles.'
+emotion:
+- 엄숙한 척
+- 웃김
+use_when:
+- 사소한 다툼이나 장난에서 진지하게 말릴 때
+- 친구끼리 아이스크림 하나로 투닥거릴 때
+- 동생들이 리모컨 하나로 싸울 때 진지하게 말릴 때
+- 점심 메뉴 때문에 팀원끼리 목소리 높일 때
+use_when_en:
+- Seriously breaking up a tiny argument or prank
+- When friends bicker over one ice cream
+- When you solemnly break up siblings fighting over the remote
+- When teammates raise voices over the lunch menu
+avoid:
+- 진짜 학교폭력·괴롭힘 장면에 쓰기
+- KBS 뉴스 보도 원본을 공모전·광고 영상에 그대로 쓰기(저작권)
+- '''멈춰!'' 톤을 바꿔 진지하게 훈계하기'
+avoid_en:
+- Scenes of real school violence or bullying
+- The original KBS news report in contest or ad videos
+- Changing the '멈춰!' tone into a serious lecture
+swap:
+  keep:
+  - '"멈춰!" 구호 톤'
+  change:
+  - 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 사소한 다툼이나 장난 컷에 외치듯 한 줄로 올린다.
+  example:
+    situation: 친구들 장난이 과열될 때
+    text: 학교폭력 멈춰!
+    situation_en: When friends' horseplay gets heated
+    text_en: Stop school violence!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: KBS 뉴스 보도 영상이 원형이라 영상을 그대로 쓰면 방송사 저작권에 걸려요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 표창원
+  works:
+  - KBS 뉴스(2014-04-13 보도)
+  - Stop Bullying!(올베우스 프로그램)
+  - '쥬라기 월드: 도미니언'
+  situations:
+  - 다툼
+  - 괴롭힘
+  - 말리기
+  - 탁상행정 조롱
+  - 개학
+  - 개강
+  - 팩트폭력
+  - 어색한 연기
+  see:
+  - 학생
+  - 교복
+  topic:
+  - 학교
+  - 뉴스
+  - 말투·대사
+  from:
+  - 쥬라기 월드
+  find:
+  - 괴롭힘 말릴 때 외침
+  - 싸움 말리는 구호
+  - 학폭 멈춰라
+  - 다툼 장면 외침
+  - 멈추라고 소리치기
+  - 괴롭히지 마
+  - 뉴스 인터뷰 캠페인
+  - 공룡 영화 장면
+variants:
+- text: XX 멈춰! (바리에이션 틀)
+  note: '''XX 멈춰''라는 흔한 바리에이션이 가능해 패러디 다수. 학교폭력 자리에 팩트폭력·개학·개강·아재 개그 등을 넣음'
+  src: https://namu.wiki/w/%ED%95%99%EA%B5%90%ED%8F%AD%EB%A0%A5%20%EB%A9%88%EC%B6%B0%21
+  use: false
+- text: 학교폭력 무야호
+  note: 패러디 제목
+  src: https://namu.wiki/w/%ED%95%99%EA%B5%90%ED%8F%AD%EB%A0%A5%20%EB%A9%88%EC%B6%B0%21
+  text_en: School violence, 무야호 (mu-yaho)
+  note_en: Title in the write-up's parody list
+- text: 마이야히 멈춰
+  note: 패러디 제목
+  src: https://namu.wiki/w/%ED%95%99%EA%B5%90%ED%8F%AD%EB%A0%A5%20%EB%A9%88%EC%B6%B0%21
+  text_en: Mai-ya-hi, 멈춰 (stop)!
+  note_en: title in the article's list of parodies
+- text: 병원 폭력 멈춰
+  note: 패러디 제목
+  src: https://namu.wiki/w/%ED%95%99%EA%B5%90%ED%8F%AD%EB%A0%A5%20%EB%A9%88%EC%B6%B0%21
+  best: true
+  text_en: Stop hospital violence
+  note_en: Title in the article's parody list
+- text: 공룡 멈춰!
+  note: '쥬라기 월드: 도미니언 오웬이 랩터를 진정시키는 동작을 따라 하는 조롱성 밈'
+  src: https://namu.wiki/w/%ED%95%99%EA%B5%90%ED%8F%AD%EB%A0%A5%20%EB%A9%88%EC%B6%B0%21
+  text_en: 공룡 멈춰! (Dinosaurs, stop!)
+  note_en: Mocking meme copying Owen calming raptors in Jurassic World Dominion
+- text: 번개 멈춰!
+  note: 마인크래프트 1.17 한국어 번역 발전 과제명(Surge Protector!)
+  src: https://namu.wiki/w/%ED%95%99%EA%B5%90%ED%8F%AD%EB%A0%A5%20%EB%A9%88%EC%B6%B0%21
+  text_en: Lightning, 멈춰 (stop)!
+  note_en: Korean name of a Minecraft 1.17 advancement (Surge Protector)

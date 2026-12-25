@@ -1,0 +1,115 @@
+id: kong-line
+name:
+  ko: 콩라인
+  en: Kong Line (Perpetual Runner-up)
+aliases:
+- 콩진호
+- 콩라인 탈출
+- 2등의 아이콘
+- 숫자 2 드립
+kind: line
+origin:
+  region: kr
+  source: 스타크래프트 프로리그·스타리그 (홍진호)
+  year: 2007
+  who: 홍진호(전 스타크래프트 프로게이머·방송인)
+  line: 콩라인
+  look: 숫자 2를 두 번 반복해 쓰거나 준우승만 이어 가는 기록을 나열하는 표현
+  verified: web
+  src: https://namu.wiki/w/%EC%BD%A9%EB%9D%BC%EC%9D%B8
+  src2: https://m.sports.naver.com/general/article/236/0000125023
+fetch:
+  query:
+  - 홍진호 콩라인 유래
+  - 콩라인 탈출
+  urls: []
+  local: null
+meaning: 우승 문턱에서 번번이 미끄러지며 2등만 반복하는 계보
+explain: 스타크래프트 프로게이머 홍진호가 공식 개인리그에서 우승 없이 준우승만 다섯 번 기록한 데서 그의 별명 '콩'을 따 '콩라인'이라 불렀다. 2007년 무렵부터 스포츠·연예·가요계에서 만년
+  2인자를 가리키는 말로 널리 퍼졌다. 잘했는데도 아깝게 2등에 머문 상황을 유머로 풀 때 쓴다.
+meaning_en: Named after StarCraft pro gamer Hong Jin-ho ('Kong'), who famously finished runner-up five times without
+  winning a major title; used for anyone stuck in second place.
+emotion:
+- 아쉬움
+- 웃김
+- 자조
+- 존경
+use_when:
+- 공모전이나 대회에서 또 최우수상 대신 우수상을 받았을 때
+- 내신이나 모의고사에서 매번 한 문제 차이로 2등 할 때
+- 게임 랭크 승급전에서 계속 2등만 해서 티어가 안 오를 때
+- 회사 사내 경품 추첨에서 두 번 연속 2등 상품만 뽑았을 때
+use_when_en:
+- When you keep winning runner-up instead of first prize in contests
+- When you miss first place on a test by a single question every time
+- When you finish second in game matches over and over
+- When you win the second-place prize twice in a row at an office raffle
+avoid:
+- 열심히 노력해 2등을 한 선수를 악의적으로 비웃는 글
+- 실력이 아닌 개인 사생활을 깎아내리는 비교
+avoid_en:
+- Cruelly mocking athletes who worked hard for second place
+- Dragging personal lives into second-place jokes
+swap:
+  keep:
+  - 숫자 2 강조
+  - 우승 문턱에서 꺾인 아쉬움
+  change:
+  - 대상 인물·팀
+  - 2등 한 분야
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 순위표에서 2위에 화살표를 띄우고 모든 문장·효과음을 두 번씩 반복하면 재미가 산다.
+  example:
+    situation: 친선 볼링에서 매번 같은 친구에게 지고 2등만 할 때
+    text: 오늘도 2등, 영원한 콩라인
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2007
+risk:
+  level: low
+  note: 말 자체는 널리 쓰는 표현이라 저작권 걱정 없이 편하게 쓸 수 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 홍진호
+  works:
+  - 스타리그
+  situations:
+  - 준우승
+  - 2등
+  - 아쉬움
+  - 게임
+  - 경쟁
+  see:
+  - 숫자 2
+  - 시상대 왼쪽 자리
+  - 은메달
+  topic:
+  - 게임
+  - 스포츠
+  - 말투·대사
+  from:
+  - 스타크래프트
+  find:
+  - 만년 2등 별명
+  - 홍진호 2등 드립
+  - 준우승만 하는 사람
+  - 콩라인 탈출 뜻
+  - 숫자 2 밈
+variants:
+- text: 드디어 '콩라인' 탈출
+  note: 여러 차례 준우승하던 선수가 처음 우승했을 때 스포츠 기사 제목에 자주 쓰이는 문구
+  src: https://m.sports.naver.com/general/article/236/0000125023
+  text_en: Finally escaping the Kong Line
+  note_en: Common sports headline when a perennial runner-up wins their first title

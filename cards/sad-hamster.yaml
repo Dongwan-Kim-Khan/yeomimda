@@ -1,0 +1,119 @@
+id: sad-hamster
+name:
+  ko: 슬픈 햄스터
+  en: Sad Hamster (Hamster With Big Eyes)
+aliases:
+- 눈 큰 햄스터
+- 바이올린 햄스터
+- Sad Hamster
+- Hamster With Big Eyes
+kind: sound
+origin:
+  region: global
+  source: 틱톡 영상 + 리처드 마이힐 〈Woe Is Me!〉 (2024)
+  year: 2024
+  who: 슬픈 햄스터
+  line: null
+  look: 눈망울을 과장되게 크게 합성한 회색 햄스터가 촉촉한 눈으로 정면을 바라보는 모습
+  verified: checked
+  src: https://knowyourmeme.com/memes/sad-hamster-hamster-with-big-eyes
+  src2: https://meme.com/memes/sad-hamster
+fetch:
+  query:
+  - Sad Hamster
+  - Woe Is Me violin
+  - 슬픈 햄스터 노래
+  urls:
+  - url: https://www.youtube.com/watch?v=0OusGol4iC0
+    start: '0:00.0'
+    end: '0:07.0'
+    note: 슬픈 햄스터 영상에 주로 깔리는 리처드 마이힐의 바이올린 곡 〈Woe Is Me!〉 도입부(영상 0:12.5엔 스폰지밥 집게사장의 작은 바이올린 장면)
+  local: null
+meaning: 억울하고 서러운 기분을 슬픈 바이올린 선율과 함께 귀엽게 과장하는 밈
+explain: 인스타그램에 올라온 반려 햄스터 사진의 눈을 크게 보정한 이미지에, 〈스폰지밥〉에 쓰여 익숙한 리처드 마이힐의 〈Woe Is Me!〉 바이올린 곡을 붙인 2024년 2월 틱톡 영상에서
+  퍼졌다. 큰일 아닌데 괜히 불쌍하고 억울한 척하고 싶을 때 리액션 짤과 배경음악으로 쓴다.
+meaning_en: A February 2024 TikTok meme pairing a grey hamster edited with huge teary eyes and Richard Myhill's
+  'Woe Is Me!' violin track from SpongeBob to act pitifully sad.
+emotion:
+- 억울
+- 서러움
+- 처량
+- 귀여움
+use_when:
+- 야근·과제 중에 사소한 실수로 처음부터 다시 해야 할 때
+- 친구가 내 몫 간식을 먼저 먹어 버렸을 때
+- 아르바이트에서 괜히 혼난 기분을 장난스럽게 하소연할 때
+- 늦잠이나 지각 때문에 억울하고 불쌍한 표정을 연출할 때
+use_when_en:
+- When a tiny mistake forces you to redo homework or work from scratch
+- When a friend eats the snack you were saving for yourself
+- When playfully complaining about getting scolded at a part-time job
+- When putting on a pitiful face after oversleeping or running late
+avoid:
+- 실제로 심각한 피해·고통을 호소하는 사연 영상
+- 반려동물 원본 사진이나 배경 음원을 상업 광고에 무단 사용하기
+avoid_en:
+- Videos about serious real-life harm or grief
+- Using the edited pet photo or violin track in commercial ads without rights
+swap:
+  keep:
+  - 눈물 고일 듯 커진 눈망울
+  - 애처로운 바이올린 배경음악(〈Woe Is Me!〉)
+  change:
+  - 억울하거나 처량한 사연 자막
+  - 햄스터 위에 덧씌우는 소품(리본 등)
+edit:
+  layout: audio_only
+  sec: 7.0
+  audio: original
+  note: 슬픈 햄스터 이미지에 바이올린 도입부(0:00.0~0:07.0)를 얹고 억울한 자막 한 줄을 서서히 확대하면 느낌이 산다.
+  example:
+    situation: 팀장이 퇴근 10분 전에 수정 요청했을 때
+    text: (슬픈 햄스터 + 바이올린 소리)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2024-02
+risk:
+  level: high
+  note: 배경음악 〈Woe Is Me!〉는 상업 음원이라 영상에 그대로 넣으면 저작권 신고나 수익 제한이 걸릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 네모바지 스폰지밥
+  situations:
+  - 억울
+  - 서러움
+  - 하소연
+  - 피곤
+  see:
+  - 회색 햄스터
+  - 커다란 검은 눈
+  - 정면 응시
+  topic:
+  - 동물
+  - 영어권 밈
+  - 표정 짤
+  - 효과음
+  from:
+  - 틱톡
+  - 인스타그램
+  find:
+  - 눈 촉촉한 햄스터
+  - 슬픈 바이올린 햄스터
+  - 스폰지밥 작은 바이올린
+  - 불쌍한 척 햄스터 짤
+variants:
+- text: This is me if you even care
+  note: 슬픈 햄스터 영상을 리포스트하며 붙은 틱톡 캡션(2024-02-11)
+  src: https://knowyourmeme.com/memes/sad-hamster-hamster-with-big-eyes
+  text_en: This is me if you even care
+  note_en: Viral TikTok repost caption paired with the Sad Hamster clip in Feb 2024

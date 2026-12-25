@@ -1,0 +1,123 @@
+id: saving-private-ryan-aging
+name:
+  ko: 라이언 일병 구하기 노화 밈 (급격히 늙는 짤)
+  en: Matt Damon Aging (Saving Private Ryan)
+aliases:
+- 맷 데이먼 늙는 짤
+- 라이언 일병 구하기 늙는 짤
+- Matt Damon Aging GIF
+kind: scene
+origin:
+  region: global
+  source: 영화 라이언 일병 구하기 (1998, 스티븐 스필버그 감독)
+  year: 1998
+  who: 제임스 프랜시스 라이언 (배우 맷 데이먼)
+  line: null
+  look: 20대 젊은 병사의 얼굴이 순식간에 백발 노인으로 디졸브되며 세월을 정통으로 맞는 4컷/GIF 장면.
+  verified: checked
+  src: https://knowyourmeme.com/memes/matt-damon-aging
+  src2: https://namu.wiki/w/%EB%9D%BC%EC%9D%B4%EC%96%B8%20%EC%9D%BC%EB%B3%91%20%EA%B5%AC%ED%95%98%EA%B8%B0
+fetch:
+  query:
+  - Matt Damon aging meme
+  - 라이언 일병 구하기 늙는 짤
+  urls:
+  - url: https://www.youtube.com/watch?v=D3Igg77EvF8
+    start: '0:00.0'
+    end: '0:08.5'
+    note: 클립(10초). 젊은 병사에서 노인으로 바뀌는 구간을 프레임으로 직접 확인.
+  local: null
+meaning: 젊은 얼굴이 순식간에 노인으로 바뀌는 장면 짤
+explain: 1998년 영화 '라이언 일병 구하기'에서 젊은 병사의 얼굴이 노인의 얼굴로 서서히 겹쳐 바뀌는 장면이다. 시간이 확 흘러 버린 기분을 나타낸다. 옛 추억이 까마득해졌거나 힘든 일로 폭삭
+  늙은 것 같을 때 쓴다.
+meaning_en: A young face turning old in an instant
+emotion:
+- 현타
+- 노화
+- 허무
+- 웃김
+use_when:
+- 고등학교 때 듣던 노래가 벌써 10년 전 곡이라는 걸 알았을 때
+- 종강하고 거울을 보니 한 학기 만에 폭삭 늙은 것 같을 때
+- 연말정산 서류를 떼다가 반나절이 다 가 버렸을 때
+- 어릴 때 업어 준 사촌 동생이 군대 간다고 인사할 때
+use_when_en:
+- When a song from high school turns out to be ten years old
+- When the mirror shows you aged years in one semester
+- When tax paperwork eats half your day
+- When the cousin you carried as a baby says he is joining the army
+avoid:
+- 특정인 노화·외모 비하
+avoid_en:
+- Mocking a specific person's aging or looks
+swap:
+  keep:
+  - 젊음→노인 4단계 오버랩
+  change:
+  - 갑자기 늙은 이유 자막
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 힘든 일을 시작하는 컷 뒤에 젊은 얼굴에서 노인 얼굴로 천천히 겹쳐 넘긴다.
+  example:
+    situation: 군대 갔다 왔더니 신입생들이 07학번 아닌 07년생일 때
+    text: (맷 데이먼 급속 노화)
+    situation_en: 'Back from the army: freshmen born in ''07, not class of ''07'
+    text_en: (Matt Damon aging rapidly)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 원본 영상에는 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Matt Damon
+  works:
+  - Saving Private Ryan
+  situations:
+  - 세월
+  - 현타
+  - 피로
+  - 추억
+  - 군대
+  see:
+  - 병사
+  - 노인
+  - 군인
+  - 얼굴
+  topic:
+  - 영화
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 라이언 일병 구하기
+  find:
+  - 급격히 늙는 얼굴
+  - 젊은 얼굴 노인 얼굴
+  - 순식간에 늙음
+  - 백발 노인
+  - 세월 빠름
+  - 10년 늙은 느낌
+  - 디졸브 얼굴
+variants:
+- text: MRW I tell my son my first dad joke
+  note: Reddit r/reactiongifs, 맷 데이먼 늙는 GIF에 붙인 제목
+  src: https://knowyourmeme.com/memes/matt-damon-aging
+  best: true
+  note_en: r/reactiongifs title on Matt Damon aging GIF
+- text: ‘You’re 27,  you’re almost 30’ -Simone
+  note: 트위터 사용자가 같은 GIF에 붙인 글
+  src: https://knowyourmeme.com/memes/matt-damon-aging
+  note_en: Twitter user's text on the same GIF

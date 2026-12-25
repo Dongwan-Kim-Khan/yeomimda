@@ -1,0 +1,122 @@
+id: gidaegeon
+name:
+  ko: 기대컨
+  en: null
+aliases:
+- 기대컨해
+- 기대치 컨트롤
+kind: line
+origin:
+  region: kr
+  source: 우왁굳·왁타버스 콘텐츠에서 시청자 기대를 미리 낮추려 쓴 '기대컨'
+  note: 인벤·에펨코리아·디시인사이드 같은 롤 관련 커뮤니티에서도 자주 쓰임.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/1
+fetch:
+  query:
+  - 기대컨
+  urls: []
+  local: null
+meaning: 실망하지 않으려고 미리 기대치를 낮추는 일
+explain: '''기대 컨트롤''을 줄인 말로, 우왁굳과 왁타버스 방송에서 시청자의 기대를 미리 누르려고 쓰며 알려졌다. 게임 커뮤니티에도 퍼졌고, 기대 말랬는데 대박이 나는 일이 겹쳐 반어로도 통한다.
+  발표나 결과를 앞두고 설레발을 막을 때 쓴다.'
+meaning_en: '''Expectation control'' — lowering your expectations in advance so you''re less disappointed if things
+  don''t turn out well.'
+emotion:
+- 자조
+- 방어
+use_when:
+- 성적 발표 전에 마음을 바닥까지 낮춰 놓을 때
+- 소개팅에 나가며 별거 없을 거라고 되뇔 때
+- 면접 결과를 기다리며 떨어졌다고 미리 생각할 때
+- 신작 게임 출시를 앞두고 들뜬 친구를 말릴 때
+use_when_en:
+- When you lower your hopes before grades come out
+- When you tell yourself a blind date will be nothing special
+- When you assume you failed while waiting for interview results
+- When you calm down a friend hyped for a new game
+avoid:
+- 진짜 성과를 숨기려 기대를 낮추는 변명
+- 특정 스트리머를 조롱하는 연출
+avoid_en:
+- An excuse to lower expectations and hide real results
+- Staging it to mock a specific streamer
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 두근거리는 얼굴 컷 위에 음량 막대처럼 '기대' 게이지를 띄워 0까지 끌어내리고 결과 화면으로 넘긴다.
+  example:
+    situation: 성적 공개 전날
+    text: 기대컨 들어갑니다
+    situation_en: The night before grades come out
+    text_en: Starting 기대컨 (expectation control)
+tts:
+  ok: true
+  read: '**기대컨**~ / 기대 안 하셔도 돼요~'
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 우왁굳
+  - 이세계아이돌
+  works:
+  - 왁타버스
+  - 인벤
+  - 에펨코리아
+  - 디시인사이드
+  situations:
+  - 기대 낮추기
+  - 실망 방지
+  - 결과 발표 전
+  - 게임
+  - e스포츠
+  - 설레발
+  - 김칫국
+  topic:
+  - 줄임말·신조어
+  - 게임
+  - 인터넷 문화
+  from:
+  - 왁타버스
+  find:
+  - 기대치를 낮춰라
+  - 실망하기 싫어서 미리
+  - 기대 안 하면 편함
+  - 기대 낮추기
+  - 결과 기대에 못 미칠 때
+  - 미리 마음 비움
+  - 기대치 컨트롤
+variants:
+- text: 기대컨 하자 쓱붕이들아
+  note: 디시 야구 갤러리 글 제목, 영입 소식 앞두고
+  text_en: Let's keep our hopes in check, SSG fans
+  note_en: DC baseball gallery title, ahead of signing news
+  src: https://gall.dcinside.com/board/view/?id=skwyverns_new1&no=6471448
+  best: true
+- text: 크악 기대컨 실패했다
+  note: 디시 카드게임 갤러리, 재판 안 될 줄 알고 비싸게 산 날
+  text_en: Argh, I failed to keep my expectations down
+  note_en: DC card game gallery, after paying up for a card that got reprinted
+  src: https://gall.dcinside.com/mgallery/board/view/?id=mtg&no=538171
+- text: 근데 저거 프리뷰니까 기대컨 하자
+  note: 디시 AI 갤러리 글 제목, 새 모델 미리보기를 보고
+  text_en: But that's just a preview, so let's not get too excited
+  note_en: DC AI gallery title, on a new model preview
+  src: https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1093148

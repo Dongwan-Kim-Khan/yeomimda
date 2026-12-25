@@ -1,0 +1,139 @@
+id: jjam-tiger
+name:
+  ko: 짬타이거
+  en: Jjam Tiger (Military base cat)
+aliases:
+- 냥병장
+- 군대 고양이
+- 군묘
+kind: image
+origin:
+  source: 대한민국 국군 병영 은어·커뮤니티 짤 (한겨레 2018 보도 등)
+  year: null
+  who: 군부대 길고양이
+  line: null
+  look: 군부대 취사장·위장무늬 배경 속에서 잔반과 간식을 먹고 통통하게 살찐 고양이 사진. 일반 길고양이보다 덩치가 크고 당당한 표정이 포인트.
+  verified: web
+  src: https://namu.wiki/w/%EC%A7%AC%ED%83%80%EC%9D%B4%EA%B1%B0
+  src2: https://www.hani.co.kr/arti/animalpeople/human_animal/855909.html
+fetch:
+  query:
+  - 짬타이거 짤
+  - 군대 고양이 짬타이거
+  urls: []
+  local: null
+template:
+  url: https://flexible.img.hani.co.kr/flexible/normal/720/960/imgdb/resize/2018/0802/00501253_20180802.webp
+  page: https://www.hani.co.kr/arti/animalpeople/human_animal/855909.html
+  file: cache/_templates/jjam-tiger.webp
+  size:
+  - 720
+  - 960
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 한겨레 짬타이거 기사 원본 사진(위장무늬 군장·모자 장병 뒷모습 어깨 위 군부대 고양이, 얼굴 미노출·부대명 모자이크). 확인 완료.
+meaning: 부대 잔반을 먹으며 눌러앉아 사는 고양이
+explain: 군대 급식 찌꺼기를 뜻하는 '짬'에 호랑이를 붙인 말이다. 부대 식당 근처에서 얻어먹고 사는 길고양이를 친근하게 부른다. 먹성 좋고 덩치 큰 고양이나 눌러앉은 터줏대감을 소개할 때 쓴다.
+meaning_en: A friendly name (and image) for a military-base stray cat that grew tiger-sized eating leftover army
+  food.
+emotion:
+- 귀여움
+- 웃김
+- 당당함
+use_when:
+- 식당 뒷문에 정시마다 출근하는 통통한 고양이를 만났을 때
+- 면회 간 부대에서 송아지만 해 보이는 냥이가 지나갈 때
+- 회사 탕비실 간식을 제일 잘 아는 고참 직원을 소개할 때
+- 자취방에 밥만 먹으러 오는 친구의 볼살이 오를 때
+use_when_en:
+- When a chubby cat clocks in at the canteen back door
+- When a huge cat strolls by during a base visit
+- When you introduce the veteran who knows every office snack
+- When the friend who only visits to eat gets round cheeks
+avoid:
+- 동물 학대·잔반 급여 조장 맥락
+avoid_en:
+- Contexts that encourage animal abuse or feeding animals leftovers
+swap:
+  keep:
+  - 군부대·잔반(짬)+호랑이 대비
+  - 당당한 덩치·표정
+  change:
+  - 대상이 있는 장소(기숙사 짬타이거 등)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 고양이가 느릿하게 걸어오는 컷을 낮은 눈높이에서 잡고 '짬타이거' 이름표와 가짜 계급장을 붙인다.
+  example:
+    situation: 학식당 앞에서 매일 버티는 캠퍼스 고양이
+    text: 우리 학교 짬타이거 (4학년보다 선배)
+    situation_en: Campus cat always camped outside the cafeteria
+    text_en: Our school's 짬타이거 (senior even to 4th-years)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 특정 촬영자의 고양이 사진을 그대로 쓸 때는 출처를 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 푸른거탑
+  situations:
+  - 고양이
+  - 먹방
+  - 터줏대감
+  - 군대
+  - 귀여움
+  see:
+  - 고양이
+  - 군부대
+  - 잔반
+  topic:
+  - 군대
+  - 동물
+  - 인터넷 문화
+  from:
+  - 푸른거탑
+  find:
+  - 군대 길고양이
+  - 통통한 고양이
+  - 군부대 고양이
+  - 잔반 먹는 고양이
+  - 덩치 큰 길고양이
+  - 냥병장
+  - 취사장 고양이
+variants:
+- text: 짬 덜먹은 짬타이거
+  note: 오늘의유머 글 제목, 아직 작은 고양이
+  src: https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=428305
+  best: true
+  text_en: A 짬타이거 (army-base cat) that hasn't eaten enough army leftovers yet
+  note_en: Today's Humor post title; a still-small cat
+- text: 냥병장 / 말년병장 고양이
+  note: 부대 내 최고참 취급 별명
+  src: https://www.hani.co.kr/arti/animalpeople/human_animal/855909.html
+  use: false
+- text: '[고냥이] 우리 부대 짬타이거(아기)를 소개합니다'
+  note: 네이트판 글 제목, 군인이 부대 고양이를 소개
+  src: https://pann.nate.com/talk/316503246
+  text_en: '[Kitty] Meet our base''s 짬타이거 (army-base stray cat), a baby one'
+  note_en: Nate Pann post title; a soldier introduces the base cat
+- text: 아부지 회사에서 밥 챙겨주는 짬타이거들이 있는데
+  note: 오늘의유머 글 제목, 회사 길고양이를 짬타이거라 부름
+  src: https://www.todayhumor.co.kr/board/view.php?table=freeboard&no=1927782
+  text_en: There are 짬타이거 (leftover-fed stray cats) my dad's company feeds
+  note_en: Today's Humor title; company strays called jjam-tigers

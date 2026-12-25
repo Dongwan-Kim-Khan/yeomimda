@@ -1,0 +1,112 @@
+id: hawawa
+name:
+  ko: 하와와
+  en: Hawawa (Cute Panic Speech Meme)
+aliases:
+- 하와와 하와와
+- 하와와 여고생쨩
+- 군필 여고생
+- はわわ
+kind: line
+origin:
+  region: global
+  source: 일본 서브컬처 감탄사 〈はわわ〉·웃긴대학 커뮤니티 유행어
+  year: 2018
+  who: null
+  line: 하와와... 여고생쨩 ~인 거시와요
+  look: '''하와와''로 시작해 ''~인 거시와요'', ''~한 거시에요''처럼 일부러 비튼 말투로 끝나는 댓글 문구'
+  verified: web
+  src: https://namu.wiki/w/%ED%95%98%EC%99%80%EC%99%80
+  src2: https://web.humoruniv.com/board/humor/read.html?table=pdswait&number=5174705
+fetch:
+  query:
+  - 하와와 여고생쨩 밈
+  - 하와와 드립 유래
+  urls: []
+  local: null
+meaning: 당황한 소녀 말투를 과장해 흉내 내며 쓰는 장난스런 유행어
+explain: 일본 서브컬처에서 소심한 소녀 캐릭터가 당황할 때 내던 감탄사 'はわわ'가 한국 커뮤니티로 건너왔다. 2018년 무렵 웃긴대학 등지에서 여고생 흉내 댓글과 만화가 퍼지며 '군필 여고생쨩'
+  같은 반전 개그와 결합했다. 일부러 귀엽고 어눌한 말투로 장난치거나 당황한 척할 때 쓴다.
+meaning_en: A mock-cutesy Korean internet speech style borrowed from Japanese anime panic sounds, used ironically
+  by online communities.
+emotion:
+- 당황
+- 오글거림
+- 장난
+- 웃김
+use_when:
+- 덩치 큰 친구가 사소한 벌레나 공포 영화에 호들갑 떨며 놀랄 때
+- 자취방 요리가 망했는데 억지로 귀여운 척 무마하려 할 때
+- 게임에서 실수해 놓고 모르는 척 애교 말투로 변명할 때
+- 단톡방에서 2018년 커뮤니티 감성을 꺼내며 장난칠 때
+use_when_en:
+- When a tough-looking friend freaks out over a tiny bug
+- When you burn dinner and try to play it off with cute speech
+- When blaming a gaming blunder on fake innocence
+- When joking around in a group chat with 2018 Korean meme slang
+avoid:
+- 격식 있는 회사 메일이나 교수님께 보내는 연락
+- 실제 특정 성별이나 사람을 조롱·비하하는 맥락
+avoid_en:
+- Formal work emails or messages to professors
+- Mocking or belittling real people or genders
+swap:
+  keep:
+  - '''하와와'' 감탄사'
+  - '''~거시와요/~거시에요'' 어미'
+  change:
+  - 뒤에 붙는 당황 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 삐뚤빼뚤한 손글씨나 귀여운 분홍 자막으로 띄우고, 말끝에 땀 표시나 흔들림 효과를 넣으면 반전 맛이 산다.
+  example:
+    situation: 과제 제출 5분 전에 파일이 안 열릴 때
+    text: 하와와... 대학생쨩 파일이 깨진 거시와요...
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: '2018'
+risk:
+  level: low
+  note: 인터넷 말투 유행어라 자유롭게 써도 되지만 호불호가 갈려요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 웃긴대학
+  situations:
+  - 과장된 당황
+  - 장난스런 말투
+  - 반전 콘셉트
+  - 커뮤니티 개그
+  see:
+  - 커뮤니티 댓글
+  - 해오체 자막
+  - 땀 흘리는 이모티콘
+  topic:
+  - 말투·대사
+  - 애니·만화
+  - 영어권 밈
+  from:
+  - 웃긴대학
+  - 일본 서브컬처
+  find:
+  - 하와와 여고생 말투
+  - 군필 여고생 드립
+  - 오글거리는 귀여운 말투 밈
+  - 거시와요 어미 유행어
+variants:
+- text: 하와와..여고생쨩 텀블러 산거시와요...☆
+  note: 2018년 웃긴대학 게시글 제목에 실제로 쓰인 문구
+  src: https://web.humoruniv.com/board/humor/read.html?table=pdswait&number=5174705
+  text_en: Hawawa.. schoolgirl-chan bought a tumbler...☆
+  note_en: Actual 2018 Humoruniv post title using the meme speech.

@@ -1,0 +1,136 @@
+id: kkorijabgi-5m
+name:
+  ko: 근처 5m 안에서 접근 중입니다
+  en: Approaching within 5m
+aliases:
+- 무한 콜센터
+- 꼬리잡기 5m
+- 꼬리잡기 공중전화
+- 근처 5m
+kind: line
+origin:
+  region: kr
+  source: 무한도전 (MBC) 꼬리잡기 특집 (2009)
+  year: 2009
+  who: null
+  line: 근처 5m 안에서 접근 중입니다.
+  look: 추격전에서 나오는 안내 음성
+  verified: checked
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%EC%9D%98%20%EB%A3%B0%20%EC%9D%B4%ED%95%B4%EB%A0%A5
+  src2: https://www.osen.co.kr/article/G1110329130
+  doubt: null
+fetch:
+  query:
+  - 무한도전 꼬리잡기 근처 5m 안에서 접근 중입니다
+  urls:
+  - url: https://www.youtube.com/watch?v=4MprrjxTdeI
+    start: '7:52.0'
+    end: '7:57.0'
+    note: '올끌 (All of MBClassic)(공식) — 무한도전 꼬리잡기 특집 공중전화 위치 안내 장면. 자막 대사: "지금 박명수 씨 근처 5m 안에서 접근 중입니다"'
+  local: null
+meaning: 누가 가까이 왔는지 알리는 안내
+explain: 〈무한도전〉 꼬리잡기 특집(2009)의 추격전에서 나온 안내 음성 '근처 5m 안에서 접근 중입니다'. 누가 가까이 다가오는 걸 알아챘을 때 쓴다.
+meaning_en: '''Approaching within 5 m'' — an alert announcing someone is getting close.'
+emotion:
+- 긴장
+- 웃김
+use_when:
+- 누가 다가오는 컷
+- 추격 장면
+- 조용한 도서관에서 나를 향해 걸어오는 교수님을 발견할 때
+- 과제 안 낸 날 선생님이 복도에서 다가올 때
+- 단속하는 사람이 점점 가까이 오는 걸 눈치챌 때
+use_when_en:
+- Someone approaching
+- Chase scenes
+- When you spot a professor walking towards you in a quiet library
+- When your teacher approaches in the hall on a day you skipped homework
+- When you notice an enforcer getting closer
+avoid:
+- MBC 원본 영상·자막을 길게 쓰기(저작권)
+- 실제 스토킹·추격을 연상시키는 상황에 쓰기
+- 안내 음성 톤 없이 일반 자막으로 읽기
+avoid_en:
+- Long use of the original MBC footage or captions (copyright)
+- Situations that suggest real stalking or chasing
+- Reading it as a normal caption, without the announcement voice
+swap:
+  keep:
+  - 안내 음성 톤
+  change:
+  - 거리
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 누가 다가오는 컷에 안내 음성 톤 문구를 박에 맞춰. 소리 없음.
+  example:
+    situation: 교수님 강의실 도착 직전
+    text: 근처 5m 안에서 접근 중입니다.
+    situation_en: Just before the professor reaches the classroom
+    text_en: Approaching within 5 m.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 영상과 자막에는 저작권이 있어요. 문구만 쓰면 괜찮아요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 정형돈
+  - 박명수
+  - 노홍철
+  - 정준하
+  works:
+  - 무한도전 꼬리잡기 특집(2009-09-12)
+  - 무한 콜센터(여의도공원 공중전화)
+  situations:
+  - 추격전
+  - 긴장
+  - 가까이 옴
+  - 들킴
+  - 추적
+  - 코앞
+  - 전화
+  see:
+  - 공중전화
+  - 도로
+  topic:
+  - 예능
+  - 말투·대사
+  - 효과음
+  from:
+  - 무한도전
+  find:
+  - 근처에 접근 중
+  - 추격전 안내 음성
+  - 누가 다가올 때
+  - 콜센터 안내
+  - 꼬리잡기 특집
+  - 공중전화 안내
+  - 가까이 왔다는 소리
+  - 쫓기는 상황
+variants:
+- text: '근처 5m 안에서 접근 중입니다 #야인시대 #병맛시대'
+  note: SBS 옛날 드라마 채널 쇼츠 제목, 야인시대 장면에 병맛 자막으로 붙임
+  src: https://www.youtube.com/watch?v=LpHFlza-YB0
+  best: true
+  text_en: '근처 5m 안에서 접근 중입니다 (Approaching within 5 m) #YainSidae #absurd'
+  note_en: SBS classic-drama channel Shorts title with silly subtitles
+- text: (공중전화를 끊고 나니 박명수가 접근하고 있었다)
+  note: 'OSEN 기사: 정형돈이 콜센터에서 이 멘트를 듣고 전화를 끊은 직후 박명수가 접근 → 간신히 도망'
+  src: https://www.osen.co.kr/article/G1110329130
+  use: false
+- text: '지용 씨 지금 어디있습니까? ㄴ 📞: 근처 5m 안에서 접근 중입니다.'
+  note: 유튜브 버튜버 영상 '[고백] 근처 5m 안에서 접근 중입니다' 설명란, 추격전 콘셉트 영상 제목·대사로 씀
+  src: https://www.youtube.com/watch?v=F7lJj5lBMzY
+  text_en: 'Ji-yong, where are you now? ㄴ 📞: Approaching within 5 m.'
+  note_en: VTuber video description; a chase-concept title and line

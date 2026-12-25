@@ -1,0 +1,123 @@
+id: isseotneundeyo
+name:
+  ko: 있었는데요 없었습니다
+  en: null
+aliases:
+- 김케장 파도파도 진주만
+- 있었는데요 없어졌습니다
+- 군대 갔다왔더니 학교가 사라졌습니다
+- 410 Gone
+kind: line
+origin:
+  region: kr
+  source: 김케장 웹툰 「파도파도 진주만」(2016-08-15)
+  year: 2016
+  who: 김케장
+  line: 있었는데요 없었습니다
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EC%9E%88%EC%97%88%EB%8A%94%EB%8D%B0%EC%9A%94%20%EC%97%86%EC%97%88%EC%8A%B5%EB%8B%88%EB%8B%A4
+fetch:
+  query:
+  - 있었는데요 없었습니다 김케장
+  urls: []
+  local: null
+meaning: 있던 게 갑자기 사라졌을 때의 말
+explain: 김케장 웹툰 〈파도파도 진주만〉(2016)의 대사 '있었는데요 없었습니다'. 있던 돈이나 물건, 파일이 갑자기 사라졌을 때 쓰는 말.
+meaning_en: '''It was there… and then it wasn''t'' — said when something suddenly disappears.'
+emotion:
+- 허무
+- 웃김
+use_when:
+- 사라진 물건·돈·결과 표시
+- 월급이 카드값으로 하루 만에 사라졌을 때
+- 냉장고에 넣어 둔 내 간식이 감쪽같이 없어졌을 때
+- 밤새 쓴 보고서 파일이 저장 안 돼 날아갔을 때
+use_when_en:
+- Showing a vanished item, money or result
+- When your paycheck vanishes into card bills in one day
+- When the snack you stored in the fridge has disappeared
+- When the report you wrote all night was never saved
+avoid:
+- 진짜 도난·분실 사건에 쓰기
+- 웹툰 컷을 공모전·광고 영상에 그대로 쓰기(저작권)
+- 문장을 바꿔 '있었다가 없어졌다'로 풀기
+avoid_en:
+- Using it for real theft or loss cases
+- Using the webtoon panel in contest entries or ads
+- Rewording the line into a plain sentence
+swap:
+  keep:
+  - '"있었는데요 없었습니다" 문장'
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 물건이 사라지는 컷 직후에 한 박 쉬고 한 줄로 올린다.
+  example:
+    situation: 월급날 다음 날 통장
+    text: 있었는데요 없었습니다
+    situation_en: My bank account the day after payday
+    text_en: It was there… and then it wasn't
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 웹툰 컷에는 저작권이 있어요. 문구는 괜찮아요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 김케장
+  works:
+  - 김케장 파도파도 진주만(2016-08-15)
+  - 케장콘
+  - 소리바다 파도 플레이어
+  - 캐리와 슈퍼콜라
+  - 트릭컬 리바이브
+  situations:
+  - 사라짐
+  - 갑자기 없어짐
+  - 폭망
+  - 폐지
+  - 서비스 종료
+  - 군대 갔다오니
+  - 사라진 물건
+  topic:
+  - 코미디
+  - 군대
+  - 인터넷 문화
+  from:
+  - 파도파도 진주만
+  - 케장콘
+  find:
+  - 있었는데 없어졌다
+  - 갑자기 사라짐
+  - 분명 있던 게 없음
+  - 사라진 물건
+  - 군대 갔다오니 사라짐
+  - 웹툰 대사
+  - 없어진 걸 알았을 때
+variants:
+- text: 군대 갔다왔더니 학교가 사라졌습니다
+  note: 파생 표현. 군대 가기 전 있던 학교·소속이 제대하니 사라진 상황
+  src: https://namu.wiki/w/%EC%9E%88%EC%97%88%EB%8A%94%EB%8D%B0%EC%9A%94%20%EC%97%86%EC%97%88%EC%8A%B5%EB%8B%88%EB%8B%A4
+  use: false
+- text: 있었는데요 없습니다 / 있었는데요 없어졌습니다
+  note: 문법적으로 맞는 표현(원본은 '없었습니다'→'있었는데요'→'없었다구요' 순)
+  src: https://namu.wiki/w/%EC%9E%88%EC%97%88%EB%8A%94%EB%8D%B0%EC%9A%94%20%EC%97%86%EC%97%88%EC%8A%B5%EB%8B%88%EB%8B%A4
+  use: false
+- text: 전공이 있었는데요 없었습니다
+  note: 학과 개편으로 전공이 사라진 경우
+  src: https://namu.wiki/w/%EC%9E%88%EC%97%88%EB%8A%94%EB%8D%B0%EC%9A%94%20%EC%97%86%EC%97%88%EC%8A%B5%EB%8B%88%EB%8B%A4
+  best: true
+  text_en: I had a major… 있었는데요 없었습니다 (and then I didn't)
+  note_en: 'Section 3.1: when a major vanishes in a department shake-up'

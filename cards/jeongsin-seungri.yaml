@@ -1,0 +1,136 @@
+id: jeongsin-seungri
+name:
+  ko: 정신승리
+  en: Mental victory (copium)
+aliases:
+- 정신 승리
+- 정신승리법
+- mental gymnastics
+- copium
+kind: line
+origin:
+  region: kr
+  source: 루쉰 소설 『아Q정전』의 "정신승리법"
+  year: 1921
+  who: 아Q (소설 주인공)
+  line: 정신승리 ㄴㄴ.
+  look: 글자 한 줄 반응. 점수판·결과 화면(0:5 같은 패배 장면) 위에 "정신승리" 자막.
+  verified: checked
+  src: https://namu.wiki/w/%EC%A0%95%EC%8B%A0%EC%8A%B9%EB%A6%AC
+  src2: https://slangdunk.com/ko/blog/%EC%A0%95%EC%8B%A0%EC%8A%B9%EB%A6%AC-%EB%9C%BB-%EC%9C%A0%EB%9E%98
+fetch:
+  query:
+  - 정신승리 뜻
+  - 정신승리 유래 아Q정전
+  urls:
+  - url: https://www.youtube.com/watch?v=gnXzFpuEP3Y
+    start: '0:39.0'
+    end: '0:43.5'
+    note: JTBC News(공식) — 소설 『아Q정전』 유래를 해설한 클립(손석희의 앵커브리핑). 0:39~0:43에 루쉰 <아Q정전> 원문 인용이 화면에 나옴.
+  local: null
+meaning: 지고도 이겼다고 마음을 돌려 위안하는 일
+explain: 루쉰의 소설 『아Q정전』(1921)에서 주인공이 얻어맞고도 자식에게 맞은 셈 치던 '정신승리법'에서 나왔다. 불리한 현실을 생각만 바꿔 덮는 태도를 말한다. 남의 억지 위안을 받아치거나
+  내 처지를 자조할 때 쓴다.
+meaning_en: '''Mental victory'' (copium) — convincing yourself you won when you actually lost; usually sarcastic
+  or self-mocking.'
+emotion:
+- 자조
+- 비꼼
+- 합리화
+use_when:
+- 시험·경기·취업에서 진 뒤 "그래도 ~는 내가 더 낫다"고 우길 때
+- 남의 억지 위안을 한 줄로 받아칠 때
+- 내가 나에게 쓰는 자조 자막
+use_when_en:
+- 'After losing: ''but I''m still better at ~'''
+- Clapping back at someone's forced consolation
+- Self-mocking caption to myself
+avoid:
+- 상대가 진짜 아픈 일을 겪은 상황에 쓰기
+- 긍정 마인드를 비꼬는 용도로 오해될 때(럭키비키와 결이 다름)
+avoid_en:
+- Using it when the other person went through something truly painful
+- When it may read as mocking a positive mindset (differs from 'Lucky Vicky')
+swap:
+  keep:
+  - 지거나 불리한 현실은 그대로라는 점
+  - 짧은 한 줄 말투
+  change:
+  - 어떤 일에서 졌는지(경기·시험·면접)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 참패한 점수판을 보여 준 뒤, 뿌듯한 얼굴 컷에 '그래도 슈팅은 우리가 많았다' 같은 자랑을 띄운다.
+  example:
+    situation: 중간고사 망쳐 놓고 "그래도 과제는 만점이잖아"
+    text: 정신승리
+    situation_en: 'Bombed the midterm: ''still, full marks on homework'''
+    text_en: 정신승리 (mental victory, copium)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 아Q
+  works:
+  - 아Q정전
+  situations:
+  - 패배
+  - 자기합리화
+  - 자조
+  - 댓글 싸움
+  - 경기 결과
+  - 시험 결과
+  see:
+  - 점수판
+  - 패배
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 아Q정전
+  find:
+  - 졌는데 이겼다고 우김
+  - 스스로 위안
+  - 자기합리화
+  - 패배했는데 승리라고
+  - 정신 승리법
+  - 자조하는 말
+  - 불리한데 괜찮은 척
+variants:
+- text: 은근 효과 좋다는 직장인 정신승리 방법ㅋㅋ
+  note: 직장인 자조 쇼츠 제목
+  src: https://www.youtube.com/shorts/cgjDXM-XuvA
+  best: true
+  text_en: An office worker's 정신승리 (copium) method that works surprisingly well lol
+  note_en: Self-mocking office-worker Shorts title
+- text: 정신승리 ㄴㄴ.
+  note: '슬랭덩크 요즘말 리포트: 단톡방에서 "그래도 슈팅 수는 우리가 더 많았음"에 달린 답장 예시'
+  src: https://slangdunk.com/ko/blog/%EC%A0%95%EC%8B%A0%EC%8A%B9%EB%A6%AC-%EB%9C%BB-%EC%9C%A0%EB%9E%98
+  text_en: No 정신승리 (coping, 'mental victory').
+  note_en: 'Slang Dunk report: reply to ''but we had more shots'''
+- text: 유부남과 정신승리
+  note: 유부남의 자기 합리화를 다룬 쇼츠 제목
+  src: https://www.youtube.com/shorts/yYxu-qq5FzA
+  text_en: A married man and 정신승리 (mental victory)
+  note_en: Shorts title about a married man's self-justification
+- text: (Sub)크리스마스 솔로의 정신승리 몰카!
+  note: 크리스마스 솔로 자기 합리화 몰카 영상 제목
+  src: https://www.youtube.com/watch?v=OEK_piTuGQY
+  text_en: '(Sub) Hidden camera: a Christmas single''s 정신승리 (coping)!'
+  note_en: 'Video title: prank on a Christmas single''s self-justification'

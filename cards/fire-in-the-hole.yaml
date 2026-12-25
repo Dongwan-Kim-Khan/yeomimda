@@ -1,0 +1,117 @@
+id: fire-in-the-hole
+name:
+  ko: Fire in the hole!
+  en: Fire in the Hole! (Geometry Dash)
+aliases:
+- Lobotomy Dash
+- 파이어 인 더 홀
+kind: sound
+origin:
+  region: global
+  source: 지오메트리 대시 2.2 (Geometry Dash)
+  year: 2023
+  who: Normal 난이도 얼굴
+  line: Fire in the hole!
+  look: 초록색 웃는 Normal 난이도 얼굴 아이콘이 과한 효과와 함께 튀어나오는 화면
+  verified: checked
+  src: https://namu.wiki/w/Fire%20in%20the%20hole
+  src2: https://namu.wiki/w/Lobotomy%20Dash
+fetch:
+  query:
+  - Geometry Dash Fire in the hole SFX
+  - Lobotomy Dash
+  urls:
+  - url: https://www.youtube.com/watch?v=_tZzhR9P58A
+    start: '0:00.0'
+    end: '0:01.6'
+    note: '''Fire in the hole!'' 원본 효과음'
+  local: null
+meaning: 초록 난이도 얼굴과 어지러운 효과를 몰아치는 뇌절 효과음
+explain: 2023년 하반기 게임 〈지오메트리 대시〉에서 뜬 효과음 밈이다. 초록색 Normal 난이도 얼굴이 'Fire in the hole!'을 외치며 온갖 효과로 뒤범벅되는 'Lobotomy'
+  레벨이 유행했고 2025년 중반부터 시들해졌다. 맥락 없이 정신없는 장면을 터뜨릴 때 쓴다.
+meaning_en: A Geometry Dash 2.2 voice clip paired with the green Normal difficulty face in chaotic 'Lobotomy Dash'
+  shitpost levels.
+emotion:
+- 혼란
+- 뇌절
+- 헛웃음
+- 폭발
+use_when:
+- 영상에 맥락 없는 어지러운 효과음을 터뜨릴 때
+- 게임에서 예상 못 한 함정이나 폭탄이 연속으로 나올 때
+- 친구 단톡방에 엉뚱한 짤을 이유 없이 던질 때
+- 과한 편집을 일부러 패러디해 보여 줄 때
+use_when_en:
+- When dropping a deliberately chaotic sound effect with zero context
+- When traps or explosions keep chaining in a game
+- When tossing a random shitpost meme into a friends' group chat
+- When parodying over-edited internet videos
+avoid:
+- 실제 폭발·화재·총격 관련 뉴스 영상
+- 빛 깜빡임에 민감한 시청자를 고려하지 않은 연속 점멸 편집
+avoid_en:
+- Real news footage about explosions, fires, or gunfire
+- Rapid flashing edits without warning for photosensitive viewers
+swap:
+  keep:
+  - 외치는 효과음
+  - 초록색 웃는 Normal 얼굴 아이콘
+  change:
+  - 효과음이 터지는 순간의 화면
+edit:
+  layout: audio_only
+  sec: 1.5
+  audio: original
+  note: 2초 안팎으로 짧게 자르고, 과한 줌이나 흔들림 효과를 한 박자만 준다.
+  example:
+    situation: 레포트 파일 날리고 멘붕 온 장면에 효과음 한 방 넣을 때
+    text: Fire in the hole!
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 게임 효과음과 아이콘 리소스는 제작사에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 지오메트리 대시
+  situations:
+  - 뇌절
+  - 혼란
+  - 효과음 개그
+  - 폭발
+  see:
+  - 초록색 웃는 얼굴
+  - 불꽃 이펙트
+  - 어지러운 화면
+  topic:
+  - 게임
+  - 영어권 밈
+  - 효과음
+  from:
+  - 지오메트리 대시
+  find:
+  - 초록색 얼굴 불이야 소리
+  - 지메 2.2 웃긴 효과음
+  - 로보토미 대시
+  - Normal 얼굴 밈
+variants:
+- text: Water on the hill
+  note: Easy 난이도 얼굴과 함께 쓰인 파생형
+  src: https://namu.wiki/w/Lobotomy%20Dash
+  text_en: Water on the hill
+  note_en: Spin-off phrase paired with the Easy difficulty face
+- text: Rock on the ground
+  note: Harder 난이도 얼굴과 함께 쓰인 파생형
+  src: https://namu.wiki/w/Lobotomy%20Dash
+  text_en: Rock on the ground
+  note_en: Spin-off phrase paired with the Harder difficulty face

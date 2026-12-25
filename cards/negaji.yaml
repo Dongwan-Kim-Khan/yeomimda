@@ -1,0 +1,109 @@
+id: negaji
+name:
+  ko: 네가지
+  en: Four Things (Gag Concert)
+aliases:
+- 네가지 없는 네가지
+- 개콘 네가지
+kind: scene
+origin:
+  region: kr
+  source: KBS 개그콘서트 〈네가지〉
+  year: 2012
+  who: 김준현·허경환·양상국·김기열
+  line: 우리는 세상 여자들이 싫어하는 조건을 한 가지씩 도합 네 가지를 가진 남자들이다
+  look: 검은 정장에 빨간 넥타이를 맨 네 남자가 무대에 나란히 서서 결점을 당당히 소개하는 오프닝
+  verified: checked
+  src: https://namu.wiki/w/%EB%84%A4%EA%B0%80%EC%A7%80
+  src2: https://www.youtube.com/watch?v=Nj8-6r05Plw
+fetch:
+  query:
+  - 개그콘서트 네가지 오프닝
+  - 네가지 김준현 허경환 김기열 양상국
+  urls:
+  - url: https://www.youtube.com/watch?v=Nj8-6r05Plw
+    start: '0:12.7'
+    end: '0:19.0'
+    note: 'KBS COMEDY: 크큭티비 — 네가지 667회 오프닝 선언 장면'
+  local: null
+meaning: 각자 가진 단점이나 편견을 대놓고 털어놓는 스탠드업 개그 코너
+explain: 2012년 1월부터 2013년 6월까지 방영한 KBS 〈개그콘서트〉의 스탠드업 코미디 코너다. 정장 차림의 개그맨 네 명이 인기 없음·촌티·작은 키·뚱뚱함 같은 약점을 먼저 인정하고 억울한
+  사연을 풀어냈다. 내 단점을 당당하게 털어놓으며 셀프 디스할 때 쓴다.
+meaning_en: A Gag Concert stand-up corner (2012–2013) where four comedians in suits proudly own up to their perceived
+  flaws and turn stereotypes into self-deprecating comedy.
+emotion:
+- 억울함
+- 당당함
+- 공감
+use_when:
+- 친구 네 명이 모여 각자 연애·취업·알바에서 억울한 단점을 하나씩 밝힐 때
+- 팀 프로젝트나 동아리 소개 영상에서 솔직한 약점을 유쾌하게 까고 시작할 때
+- 남들의 오해나 선입견에 먼저 자학하며 분위기를 풀고 싶을 때
+- 정장 입고 진지한 톤으로 사소한 허술함을 발표하는 패러디 컷
+use_when_en:
+- Four friends each confessing a relatable flaw in dating, jobs, or part-time work
+- Opening a team project or club intro with playful self-roasting
+- Defusing stereotypes or misunderstandings by joking about yourself first
+- Parodying serious suited speeches to confess minor quirks
+avoid:
+- 타인의 외모나 출신을 동의 없이 깎아내리는 조롱
+- 본인이 아닌 남의 약점을 집어 나열하는 맥락
+avoid_en:
+- Mocking someone else's appearance or hometown without consent
+- Listing flaws aimed at another person rather than yourself
+swap:
+  keep:
+  - 비장한 정장 오프닝
+  - 약점을 먼저 인정하는 선언
+  change:
+  - 각자 가진 단점 네 가지
+edit:
+  layout: hero
+  sec: 6.5
+  audio: original
+  note: 오프닝 6초로 판을 깔고 바로 한 명씩 클로즈업하며 자기소개 자막을 붙인다.
+  example:
+    situation: 공모전 팀원 넷이 자기 약점을 하나씩 밝히며 시작할 때
+    text: 우리는 팀플에서 꼭 한 가지씩 부족한 도합 네 가지 팀원들이다
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 지상파 방송 장면이라 저작권은 KBS에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김준현
+  - 허경환
+  - 양상국
+  - 김기열
+  works:
+  - 개그콘서트
+  situations:
+  - 자기소개
+  - 셀프디스
+  - 억울함
+  - 공감
+  see:
+  - 검은 정장
+  - 빨간 넥타이
+  - 남자 넷
+  topic:
+  - 코미디
+  - 말투·대사
+  from:
+  - 개그콘서트
+  - 네가지
+  find:
+  - 정장 남자 넷 스탠드업 개콘
+  - 그래 나 인기 없는 남자야
+  - 마음만은 홀쭉하다
+  - 네가지 오프닝 멘트

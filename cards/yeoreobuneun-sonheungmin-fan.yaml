@@ -1,0 +1,132 @@
+id: yeoreobuneun-sonheungmin-fan
+name:
+  ko: 여러분은 손흥민 팬이에요. 토트넘 팬 아니에요
+  en: You're Son Heung-min fans, not Tottenham fans
+aliases:
+- 손흥민 팬이지 토트넘 팬이 아니다
+- 피터 빈트 발언
+- 별다리 유니버스 피터
+kind: line
+origin:
+  region: kr
+  source: 유튜브 '별다리 유니버스' 방송 중 피터 빈트 발언 (이후 컬투쇼에서도 언급)
+  year: null
+  who: 피터 빈트 (영국 출신 방송인, 아스널 팬)
+  line: 착각하지 말아요, 여러분~ 여러분은 손흥민 팬이에요. 토트넘 팬 아니에요.
+  look: '방송 자막: 대화 끝에 ''※ 한 아스널 팬의 개인적인 의견입니다'' 같은 면책 자막이 붙는 구도.'
+  verified: web
+  src: https://namu.wiki/w/%EC%97%AC%EB%9F%AC%EB%B6%84%EC%9D%80%20%EC%86%90%ED%9D%A5%EB%AF%BC%20%ED%8C%AC%EC%9D%B4%EC%97%90%EC%9A%94.%20%ED%86%A0%ED%8A%B8%EB%84%98%20%ED%8C%AC%20%EC%95%84%EB%8B%88%EC%97%90%EC%9A%94
+  src2: https://news.nate.com/view/20230203n18709
+fetch:
+  query:
+  - 여러분은 손흥민 팬이에요 토트넘 팬 아니에요
+  - 피터 빈트 손흥민 팬 토트넘 팬
+  urls:
+  - url: https://www.youtube.com/watch?v=GLqlgwt9Mno
+    start: null
+    end: null
+    note: 달수네라이브 GLqlgwt9Mno 1119초 'Eze going wild — You guys are Son Heung-min fans, not Tottenham fans lol [BloodyPL]'.
+  local: null
+meaning: 팀이 아니라 사람의 팬이라고 짚는 말
+explain: 아스날 팬인 방송인 피터 빈트가 유튜브 '별다리 유니버스'에서 한국의 토트넘 팬에게 한 말이다. 그 선수가 옮기면 따라갈 거라는 농담이다. 관심이 단체보다 한 사람에게 쏠렸을 때 쓴다.
+meaning_en: You're a fan of the person, not the team
+emotion:
+- 정곡
+- 비꼼
+- 웃김
+use_when:
+- 좋아하는 알바생이 그만두자 단골 카페를 끊는 친구를 놀릴 때
+- 최애 멤버 직캠만 보면서 그룹 팬이라고 할 때
+- 담당 트레이너가 옮기니 헬스장도 옮기겠다고 할 때
+- 친한 선배가 나가자 동아리에 발길을 끊을 때
+use_when_en:
+- When a friend quits a café because the cute barista left
+- When you only watch your bias yet claim the group
+- When you follow your trainer to another gym
+- When you vanish from the club after your senior leaves
+avoid:
+- 특정 팬들을 겨냥한 조롱
+- 실제 선수 이적·부상 소식에 붙이기
+avoid_en:
+- Mockery aimed at a specific fan group
+- Attaching it to real news of a player's transfer or injury
+swap:
+  keep:
+  - '''○○ 팬이에요. ○○ 팬 아니에요'' 문형'
+  change:
+  - 앞뒤 ○○(스타와 팀/브랜드)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: null
+  example:
+    situation: 아이폰 유행
+    text: 여러분은 ○○ 팬이에요, 애플 팬 아니에요
+    situation_en: iPhone craze
+    text_en: you're ○○ fans, not Apple fans
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 방송 영상은 제작사에 권리가 있어요. 축구 팬덤 갈등을 부를 수 있으니 가볍게 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 피터 빈트
+  - 손흥민
+  works:
+  - 별다리 유니버스
+  - 두시탈출 컬투쇼
+  situations:
+  - 팬덤
+  - 유행
+  - 정곡
+  - 스타 의존
+  see:
+  - 자막
+  topic:
+  - 축구
+  - 말투·대사
+  - 예능
+  from:
+  - 컬투쇼
+  - 토트넘
+  find:
+  - 스타 따라온 팬
+  - 스타 떠나면 떠남
+  - 면책 자막
+  - 입문한 팬
+  - 팀 팬 아님
+  - 유행 팬 농담
+  - 개인 의견 자막
+  - 팬 아니에요
+variants:
+- text: 손흥민 팬이지 토트넘 팬 아니야 그런 거냐
+  note: 디시 스트리머 갤러리 글 '리센느 저거는 그거냐' 본문, 같은 상황을 원래 말로 빗댐
+  src: https://gall.dcinside.com/mini/board/view/?id=soopstreamer&no=146952
+  best: true
+  text_en: So it's 'Son Heung-min fans, not Tottenham fans', is that it?
+  note_en: DC streamer gallery post comparing a similar situation
+- text: 여러분은 박지성 팬인데 지금은 토트넘 팬이라고
+  note: 뉴스엔 기사가 소개한 컬투쇼 속 피터의 말
+  src: https://news.nate.com/view/20230203n18709
+  use: false
+- text: 안원잘팬이지 아이돌리센느 팬 아니다 선언폭주중 ㄷㄷ
+  note: 디시 걸그룹 갤러리 글 제목, 예능 덕에 입덕한 사람들이 그룹 팬은 아니라고 선을 긋는 상황에 틀을 바꿔 씀
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kpopgirlgroup&no=2421001
+  text_en: 'A flood of declarations: ''I''m an 안원잘 fan, not a fan of the idol group RESCENE'''
+  note_en: DC girl-group gallery; show-made fans say they're not group fans
+- text: 안원잘부팬이지 리센느팬은 아닙니다가 손흥민팬이지 토트넘팬 아닙니다보다 더 강력한듯
+  note: 디시 걸그룹 갤러리, 원래 말과 바꾼 말을 나란히 비교
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kpopgirlgroup&no=2417582
+  text_en: '''안원잘부 fan, not a RESCENE fan'' feels even stronger than ''Son Heung-min fan, not a Tottenham fan'''
+  note_en: 'DC girl-group gallery: original and altered lines compared'

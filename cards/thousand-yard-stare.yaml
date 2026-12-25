@@ -1,0 +1,143 @@
+id: thousand-yard-stare
+name:
+  ko: 1000야드의 시선 (천 야드 응시)
+  en: Thousand-Yard Stare
+aliases:
+- 천야드 응시
+- 2000야드의 시선
+- Two-Thousand Yard Stare
+- 영혼 나간 군인 짤
+kind: image
+origin:
+  region: global
+  source: 토마스 C. 리아 3세 그림 "That Two-Thousand Yard Stare" (1944, 펠렐리우 전투)
+  year: 1944
+  who: 미 해병대원 (모델)
+  line: null
+  look: 진흙과 연기가 자욱한 전장 앞에서 철모를 쓴 병사가 멍하게 초점 없는 두 눈으로 정면을 응시하는 유화 초상. 각종 캐릭터·사진으로 리드로우 패러디됨.
+  verified: web
+  src: https://knowyourmeme.com/memes/thousand-yard-stare
+  src2: https://namu.wiki/w/1000%EC%95%BC%EB%93%9C%EC%9D%98%20%EC%8B%9C%EC%84%A0
+fetch:
+  query:
+  - Thousand-Yard Stare meme
+  - 1000야드의 시선 짤
+  urls: []
+  local: null
+template:
+  url: https://upload.wikimedia.org/wikipedia/commons/6/62/Thomas_C._Lea_III_-_That_Two-Thousand_Yard_Stare_-_Original.jpg
+  page: https://commons.wikimedia.org/wiki/File:Thomas_C._Lea_III_-_That_Two-Thousand_Yard_Stare_-_Original.jpg
+  file: cache/_templates/thousand-yard-stare.jpg
+  size:
+  - 3008
+  - 3861
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 토마스 C. 리아 3세 원화 'That Two-Thousand Yard Stare' 고해상도 원본(위키미디어 커먼스).
+meaning: 큰 충격에 넋이 나가 초점 잃은 눈빛
+explain: 종군 화가 토마스 C. 리아 3세가 1944년 펠렐리우 전투에서 넋 나간 병사를 그린 '2000야드의 시선'에서 왔다. 인터넷에서는 어쩐지 1000야드로 불린다. 충격이나 피로로 멍해진
+  얼굴을 보여 줄 때 쓴다.
+meaning_en: A blank stare from shock or exhaustion
+emotion:
+- 멘붕
+- 해탈
+- 충격
+- 공허
+use_when:
+- 릴스 하나 눌렀는데 정신 차려 보니 한 시간이 지났을 때
+- 연말 정산하다가 내가 쓴 배달비 합계를 봤을 때
+- 크리스마스 알바에서 케이크 예약 손님 백 명을 받고 났을 때
+- 세 시간 쓴 보고서가 저장 안 된 채 창이 닫혔을 때
+use_when_en:
+- When one reel turns into a lost hour
+- When you see your yearly delivery app total
+- After serving a hundred cake pickups on a Christmas shift
+- When three hours of unsaved work closes
+avoid:
+- 실제 전쟁 피해자·PTSD 환자 조롱
+avoid_en:
+- Mocking real war victims or people with PTSD
+swap:
+  keep:
+  - 초점 없는 정면 눈빛
+  - 어두운 배경 대비
+  change:
+  - 얼굴(캐릭터·본인 사진 합성)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 소란스러운 컷에서 소리를 뚝 끊고 정면을 멍하게 보는 얼굴을 천천히 키운다.
+  example:
+    situation: 시험 문제 1번부터 전혀 모르겠을 때
+    text: (1000야드의 시선 짤 삽입)
+    situation_en: Clueless from question 1 of the exam
+    text_en: (insert thousand-yard stare image)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 패러디 그림은 자유롭게 그려도 되지만 실제 PTSD 피해자를 조롱하면 안 돼요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Tom Lea
+  works:
+  - Life Magazine (1945)
+  situations:
+  - 멘붕
+  - 충격
+  - 피로
+  - 현타
+  - 시험
+  see:
+  - 군인
+  - 철모
+  - 전쟁터
+  topic:
+  - 역사
+  - 표정 짤
+  find:
+  - 멍한 눈빛
+  - 영혼 나간 눈
+  - 전쟁 그림 병사
+  - 초점 없는 눈
+  - 멘붕한 눈
+  - 지친 병사
+  - 멍하니 정면
+  - 충격받은 표정
+variants:
+- text: 현재 본인 표정이 1000야드의 시선이면 개추 ㅋㅋ
+  note: 디시 주식 갤러리 글 제목. 주가가 떨어져 넋 나간 표정을 빗대어
+  src: https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=2510617
+  best: true
+  text_en: Upvote if your face right now is the 1000-yard stare lol
+  note_en: 'DC stock gallery title: dazed face after a price drop'
+- text: Ye fans seeing every tweet they have to defend tonight
+  note: 트위터 글에 천 야드 시선 그림을 붙임
+  src: https://knowyourmeme.com/memes/thousand-yard-stare
+  note_en: 'Know Your Meme example: tweet with the thousand-yard stare image'
+- text: 2000야드의 시선 (원제)
+  note: 원작 그림 제목에서 대중적으로 1000야드로 변형됨
+  src: https://namu.wiki/w/1000%EC%95%BC%EB%93%9C%EC%9D%98%20%EC%8B%9C%EC%84%A0
+  use: false
+- text: Me regaining consciousness after an hour because I accidentally clicked on an Instagram reel
+  note: 'Know Your Meme 예시 갤러리: 릴스 한 시간 보고 넋 나간 얼굴'
+  src: https://knowyourmeme.com/memes/thousand-yard-stare
+  note_en: 'Know Your Meme gallery: dazed face after an hour of Reels'
+- text: 거울보면 Thousand Yard Stare 마냥 동공풀려있음
+  note: 디시 스타크래프트 갤러리 글 본문. 게임 한 판 끝내고 지쳐 멍해진 자기 얼굴을 두고
+  src: https://gall.dcinside.com/board/view/?id=starcraft_new&no=5270129
+  text_en: When I look in the mirror my pupils are blown like a Thousand Yard Stare
+  note_en: DC Inside StarCraft board post; drained after a match

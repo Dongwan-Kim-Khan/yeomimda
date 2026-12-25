@@ -1,0 +1,124 @@
+id: hanguk-in-joahaneun-sokdo
+name:
+  ko: 한국인이 좋아하는 속도
+  en: null
+aliases: []
+kind: line
+origin:
+  region: kr
+  source: 유튜브 '스토리(YTORY)' 영상 댓글에서 시작해 2021년에 유행
+  year: 2021
+  who: 스토리 등 빠른 전달 유튜버
+  line: 한국인이 좋아하는 속도
+  look: 자막·댓글 형식. 랩하듯 빠르게 말하는 영상에 붙임
+  verified: web
+  src: https://namu.wiki/w/%ED%95%9C%EA%B5%AD%EC%9D%B8%EC%9D%B4%20%EC%A2%8B%EC%95%84%ED%95%98%EB%8A%94%20%EC%86%8D%EB%8F%84
+fetch:
+  query:
+  - 한국인이 좋아하는 속도 스토리 유튜브
+  urls: []
+  local: null
+meaning: 필요한 것만 짧고 빠르게 알려 주는 영상을 칭찬하는 말
+explain: 빨리빨리 문화에서 나온 유행어로, 유튜브 댓글에서 시작해 2021년부터 퍼졌다. 랩하듯 빠른 말로 필요한 것만 담은 영상에 주로 달린다. 설명이 군더더기 없이 시원할 때 쓴다.
+meaning_en: '''The speed Koreans like'': praise for videos that deliver only what you need, fast.'
+emotion:
+- 속도감
+- 공감
+use_when:
+- 선배가 수강신청 요령을 세 문장으로 끝내 줄 때
+- 게임 공략 영상이 인사도 없이 바로 보스 패턴부터 보여 줄 때
+- 음식을 주문하자마자 자리에 앉기도 전에 나왔을 때
+- 팀 회의가 안건만 확인하고 5분 만에 끝났을 때
+use_when_en:
+- When a senior explains course registration in three sentences
+- When a game guide skips the intro and shows the boss pattern
+- When your food arrives before you even sit down
+- When a team meeting wraps up in five minutes
+avoid:
+- 느리고 긴 영상에 얹기(빠르게 정리해 주는 영상에만 어울림)
+- 진짜 사실·통계 자막처럼 쓰기
+- 원 문구를 바꿔 길게 쓰기
+avoid_en:
+- Slow, long videos (it only fits fast, to-the-point videos)
+- Using it like a caption of real facts or statistics
+- Rewording the phrase and making it long
+swap:
+  keep:
+  - '''한국인이 좋아하는 속도'' 문구'
+  change:
+  - '''한국인이 싫어하는 결말'' 등 변형'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 컷이 빠른 구간 시작에 한 줄로 올린다.
+  example:
+    situation: 1분 만에 끝내는 과제 요약
+    text: 한국인이 좋아하는 속도
+    situation_en: An assignment summary done in 1 minute
+    text_en: The speed Koreans like
+tts:
+  ok: true
+  read: 한국인이 / **좋아하는** / 속도~
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: ''
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 스토리(YTORY)
+  - 칩chip
+  - 1분만
+  - 다나트
+  - 입시덕후
+  - 과나
+  - 요리독학
+  - 1분미만
+  - 주말이
+  - 건빵튜브
+  - 흑백리뷰
+  works:
+  - 99%가 모르는 카카오톡의 숨겨진 기능 17가지(스토리, 2020-11 말 댓글이 시초로 추정)
+  - YouTube Shorts
+  situations:
+  - 빠른 전개
+  - 빨리빨리
+  - 쇼츠
+  - 서론 없음
+  - 요점만
+  - 편집
+  see:
+  - 자막
+  - 랩하는 사람
+  topic:
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 카카오톡
+  find:
+  - 빠르게 말하는 영상 댓글
+  - 랩처럼 빠른 설명
+  - 빨리빨리 영상
+  - 핵심만 빠르게
+  - 속도 빠른 영상 칭찬
+  - 간결한 영상
+  - 속사포 설명
+  - 빠른 영상 반응
+variants:
+- text: 한국인이 싫어하는 속도
+  note: 부정적 용도의 반대 변형
+  src: https://namu.wiki/w/%ED%95%9C%EA%B5%AD%EC%9D%B8%EC%9D%B4%20%EC%A2%8B%EC%95%84%ED%95%98%EB%8A%94%20%EC%86%8D%EB%8F%84
+  use: false
+- text: 한국인이 싫어하는 결말
+  note: 전개는 괜찮다가 결말이 시원찮을 때
+  src: https://namu.wiki/w/%ED%95%9C%EA%B5%AD%EC%9D%B8%EC%9D%B4%20%EC%A2%8B%EC%95%84%ED%95%98%EB%8A%94%20%EC%86%8D%EB%8F%84
+  best: true
+  text_en: The ending Koreans hate
+  note_en: When the plot is fine but the ending is weak

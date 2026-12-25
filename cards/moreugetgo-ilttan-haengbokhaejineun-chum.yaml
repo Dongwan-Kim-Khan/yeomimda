@@ -1,0 +1,120 @@
+id: moreugetgo-ilttan-haengbokhaejineun-chum
+name:
+  ko: 모르겠고 일단 행복해지는 춤
+  en: Don't know, just dance to happy
+aliases:
+- 일단 행복해지는 춤
+- 모르겠고일단행복해지는춤
+- I'm Yours 춤
+kind: format
+origin:
+  region: global
+  source: 제이슨 므라즈 'I'm Yours'에 맞춘 숏폼 춤 챌린지 (2026-05 확산)
+  year: 2026
+  who: 숏폼 창작자들 / 윤형빈 등 근황 영상
+  line: 모르겠고 일단 행복해지는 춤
+  look: 몸을 느슨하게 좌우로 흔드는 가벼운 춤. 화면에 이 문구를 붙이거나 각자의 걱정·상황을 텍스트로 덧붙인다.
+  verified: web
+  src: https://onmeme.com/moreugetgo-ilttan-haengbokhaejineun-chum
+  src2: https://www.bntnews.co.kr/article/view/bnt202606290222
+fetch:
+  query:
+  - 모르겠고 일단 행복해지는 춤
+  - 일단 행복해지는 춤 I'm Yours
+  urls: []
+  local: null
+meaning: 걱정은 미뤄 두고 몸을 흔들어 기분 내는 춤
+explain: 2026년 5월쯤 퍼진 챌린지다. 'I'm Yours'(제이슨 므라즈)를 틀고 힘을 뺀 채 좌우로 흐느적거린다. 화면에 이 문구나 각자의 걱정을 적는다. 답 없는 고민은 잠깐 접고 기분부터
+  풀 때 쓴다.
+meaning_en: A loose side-to-side dance for shaking off worries and feeling good first.
+emotion:
+- 가벼움
+- 행복
+- 현실 도피
+use_when:
+- 기말 성적이 걱정되지만 일단 시험이 끝났을 때
+- 월급은 스쳐 갔는데 날씨가 너무 좋을 때
+- 취업 서류를 내고 결과를 기다리며 초조할 때
+- 설거지가 산더미인데 좋아하는 노래가 나올 때
+use_when_en:
+- When grades are scary but exams are finally over
+- When the paycheck is gone but the weather is lovely
+- When you're jittery waiting on a job application
+- When dishes pile up and your song comes on
+avoid:
+- 음원 그대로 쓰기
+avoid_en:
+- Using the track as is
+swap:
+  keep:
+  - 느슨한 좌우 흔들기
+  - '''모르겠고 일단'' 문구'
+  change:
+  - 걱정되는 상황 자막
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 심각한 걱정 자막이 뜬 컷에서 바로 흔드는 컷으로 넘기고, 음악은 직접 만든 것을 깐다.
+  example:
+    situation: 성적 발표 전날
+    text: 모르겠고 일단 행복해지는 춤
+    situation_en: Night before grades
+    text_en: whatever, a dance to get happy
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-05
+risk:
+  level: high
+  note: 곡에 저작권이 있어요. 소리 없이 문구와 동작만 쓰거나 직접 만든 음악을 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 제이슨 므라즈
+  - 윤형빈
+  works:
+  - I'm Yours
+  situations:
+  - 해방
+  - 걱정
+  - 행복
+  - 춤
+  - 엔딩
+  see:
+  - 춤
+  - 흔드는 사람
+  topic:
+  - 춤
+  - 틱톡 챌린지
+  - 노래
+  from:
+  - I'm Yours
+  find:
+  - 걱정 접고 춤추기
+  - 몸 흔드는 춤
+  - 기분 올리는 춤
+  - 좌우로 흔들기
+  - 가벼운 챌린지
+  - 행복해지는 춤
+  - 제이슨 므라즈
+  - 느슨한 율동
+variants:
+- text: 일단 행복해지는 춤 추자 ~
+  note: 뉴스레터 트렌드어워드 561호(2026-06-12)에 독자가 보낸 문장
+  src: https://onmeme.com/moreugetgo-ilttan-haengbokhaejineun-chum
+  best: true
+  text_en: Let's just do the dance that makes us happy ~
+  note_en: 'Onmeme: reader usage, Trend A Word #561 (2026-06-12)'
+- text: '일단 모르겠고, 행복해지는 춤 🧚🏻‍♂️ #shorts'
+  note: 브브걸 공식 YouTube 채널 쇼츠 제목(2026-07-20)
+  src: https://onmeme.com/moreugetgo-ilttan-haengbokhaejineun-chum
+  text_en: 'Whatever for now, a dance to get happy 🧚🏻‍♂️ #shorts'
+  note_en: BBGIRLS official YouTube Shorts title (2026-07-20)

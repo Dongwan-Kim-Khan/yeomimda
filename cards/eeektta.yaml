@@ -1,0 +1,108 @@
+id: eeektta
+name:
+  ko: 에엑따
+  en: Eektta (reverse scream SFX)
+aliases:
+- 심영 에엑따
+- 안돼 역재생
+- 야인시대 에엑따
+kind: sound
+origin:
+  region: kr
+  source: 야인시대 (SBS 드라마) 역재생 합성물
+  year: 2003
+  who: 심영(김영인 분)
+  line: 에엑따!
+  look: 병원 침대에 앉아 절규하는 심영 장면을 거꾸로 재생한 음성
+  verified: checked
+  src: https://namu.wiki/w/%EC%97%90%EC%97%91%EB%94%B0
+  src2: https://garrysmodkorea.fandom.com/ko/wiki/%EC%97%90%EC%97%91%EB%94%B0
+fetch:
+  query:
+  - 야인시대 에엑따
+  - 내가 고자라니 거꾸로
+  urls:
+  - url: https://www.youtube.com/watch?v=IqegSK9nIi8
+    start: '0:21.7'
+    end: '0:25.7'
+    note: HYUNDAI STVF — 야인시대 심영의 '안 돼'를 역재생해 '에엑따'로 들리는 구간
+  local: null
+meaning: 황당하거나 놀랄 때 넣는 역재생 비명 효과음
+explain: SBS 드라마 〈야인시대〉에서 심영(김영인)이 절규하며 외친 '안 돼' 소리를 거꾸로 재생했을 때 '에엑따'처럼 들려 유명해진 합성 효과음이다. 원본 드라마에 실제로 없는 소리지만 놀라거나
+  어이없는 순간, 당황스러운 장면을 웃기게 강조할 때 쓴다.
+meaning_en: A reversed audio clip of Sim Young shouting 'No!' in Rustic Period, sounding like 'eektta.' Used as
+  a silly shock sound effect.
+emotion:
+- 당황
+- 황당
+- 웃김
+use_when:
+- 게임에서 예상 못 한 함정을 밟았을 때
+- 컵을 들다가 바닥에 통째로 쏟았을 때
+- 단톡방에 보낼 짤을 교수님께 잘못 보냈을 때
+- 알람을 끄고 5분만 자려다 점심에 깼을 때
+use_when_en:
+- When stepping straight into an unexpected trap in a game
+- When dropping a full drink onto the floor
+- When sending a meme to your professor instead of the group chat
+- When hitting snooze for five minutes and waking up at noon
+avoid:
+- 진지한 사고·뉴스 영상
+- 수익화 콘텐츠에 드라마 원음 그대로 쓰기
+avoid_en:
+- Serious accident or news videos
+- Using the raw drama audio in monetized ads
+swap:
+  keep:
+  - 짧게 끊기는 역재생 소리
+  - 당황한 직후 타이밍
+  change:
+  - 앞에 붙는 사고 장면
+edit:
+  layout: audio_only
+  sec: 4.0
+  audio: original
+  note: 0.5~1초짜리 짧은 효과음으로 사고 순간에 바로 맞춘다.
+  example:
+    situation: 지각해서 뛰어왔는데 문을 열자마자 교수님과 눈이 마주쳤을 때
+    text: 에엑따!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2012
+risk:
+  level: high
+  note: 드라마 음성을 가공한 소리라 원저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 김영인
+  works:
+  - 야인시대
+  situations:
+  - 당황
+  - 깜짝
+  - 실수
+  - 사고
+  see:
+  - 병실
+  - 절규
+  - 역재생
+  - 효과음
+  topic:
+  - 드라마
+  - 효과음
+  from:
+  - 야인시대
+  find:
+  - 심영 역재생 소리
+  - 고자라니 거꾸로 효과음
+  - 당황 비명 밈 소리
+  - 에엑따 원본

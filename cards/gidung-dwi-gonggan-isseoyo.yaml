@@ -1,0 +1,140 @@
+id: gidung-dwi-gonggan-isseoyo
+name:
+  ko: 기둥뒤에 공간 있어요
+  en: null
+aliases:
+- 기둥 뒤 공간 있어요
+- 기둥뒤에 공간있어요
+kind: line
+origin:
+  region: kr
+  source: 오늘의유머 주차 사진 댓글(2009-02-20 작성 글)
+  year: 2009
+  who: null
+  line: 기둥뒤에 공간 있어요
+  look: 주차 짤방 + 댓글 개그. 못 알아듣는 척하는 질문 → 정답 형태
+  verified: web
+  src: https://namu.wiki/w/%EA%B8%B0%EB%91%A5%EB%92%A4%EC%97%90%20%EA%B3%B5%EA%B0%84%20%EC%9E%88%EC%96%B4%EC%9A%94
+fetch:
+  query:
+  - 기둥뒤에 공간 있어요 오늘의유머
+  - 기둥 뒤에 공간 있어요 무한도전 자막
+  urls: []
+  local: null
+meaning: 뻔한 답을 못 알아듣는 척하는 댓글 개그
+explain: 2009년 오늘의유머에서 기둥 옆에 주차한 사진을 두고 시작된 개그다. 문 열 공간이 있다고 설명해도 계속 못 알아들은 척 같은 질문을 한다. 답이 눈앞에 있는데 헤매는 상황을 놀릴 때
+  쓴다.
+meaning_en: '''There''s room behind the pillar'' — for when the answer is obvious but someone keeps not getting
+  it.'
+emotion:
+- 답답함
+- 웃김
+use_when:
+- '''점심 어디서 먹냐''고 묻는 친구 앞이 바로 식당일 때'
+- 안경을 머리에 올려 두고 온 방을 뒤지는 걸 볼 때
+- 공지 첫 줄에 적힌 시간을 다섯 번째 물어볼 때
+- '''당기시오'' 문을 계속 밀며 잠겼다고 할 때'
+use_when_en:
+- When a friend asks where to eat while standing at a restaurant
+- When someone hunts for glasses that sit on their head
+- When the time in line one of the notice is asked for the fifth time
+- When someone keeps pushing a 'pull' door and says it's locked
+avoid:
+- 정답을 설명으로 길게 풀기(툭 던지는 한 줄이 웃음)
+- 진짜 길 잃은 사람·위급 상황에 쓰기
+- 2009년 댓글 밈인데 새 밈처럼 소개하기
+avoid_en:
+- Explaining the answer at length (a tossed-off one-liner is the joke)
+- People who are really lost, or emergencies
+- Introducing this 2009 comment meme as if it were new
+swap:
+  keep:
+  - '''기둥뒤에 공간 있어요'''
+  change:
+  - 기둥/공간 낱말
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 답이 뻔한 컷 바로 뒤에 한 줄로 올린다.
+  example:
+    situation: 단톡방 '자리 어디야?'
+    text: 기둥뒤에 공간 있어요
+    situation_en: 'Group chat: ''where are the seats?'''
+    text_en: There's space behind the pillar
+tts:
+  ok: true
+  read: 기둥 뒤에 / **공간** / 있어요~
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: ''
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 조세호
+  works:
+  - 오늘의유머
+  - 마음의소리
+  - 검은방 4
+  - 회색도시
+  - 가우스전자
+  - 우리 결혼했어요 시즌4
+  - 무한도전
+  - 신서유기3
+  situations:
+  - 못 알아듣는 척
+  - 엉뚱한 질문
+  - 같은 질문 반복
+  - 주차
+  - 댓글 개그
+  - 답이 이미 있음
+  - 콜로세움
+  see:
+  - 기둥
+  - 주차장
+  - 자동차
+  - 댓글
+  topic:
+  - 코미디
+  - 인터넷 문화
+  - 교통
+  from:
+  - 무한도전
+  - 마음의소리
+  find:
+  - 주차 못 하는 사진
+  - 기둥 뒤 주차 자리
+  - 못 알아듣는 척 질문
+  - 답이 눈앞에 있는데
+  - 주차 짤방 댓글
+  - 정답은 기둥 뒤
+  - 주차 공간 찾기
+  - 댓글 개그
+variants:
+- text: 역장뒤에 공간 있어요
+  note: 2012 GSL 시즌5 코드S 중계진이 오지마 역장 장면에서 한 말
+  src: https://namu.wiki/w/%EA%B8%B0%EB%91%A5%EB%92%A4%EC%97%90%20%EA%B3%B5%EA%B0%84%20%EC%9E%88%EC%96%B4%EC%9A%94
+  text_en: There's space behind the force field
+  note_en: Said by casters at 2012 GSL Season 5 Code S
+- text: 벽 뒤에 승연 있어요
+  note: 우리 결혼했어요 시즌4 268회 귀신의 집 자막
+  src: https://namu.wiki/w/%EA%B8%B0%EB%91%A5%EB%92%A4%EC%97%90%20%EA%B3%B5%EA%B0%84%20%EC%9E%88%EC%96%B4%EC%9A%94
+  best: true
+  text_en: Seungyeon is behind the wall
+  note_en: Haunted-house caption, We Got Married S4 ep. 268
+- text: 코트 안에 홍시있어요 / 기둥 뒤에 고기 있다 / 상자 안에 상자있어요
+  note: 신서유기3·번드007 누구임·클리앙 댓글에서 같은 틀로 쓰인 예
+  src: https://namu.wiki/w/%EA%B8%B0%EB%91%A5%EB%92%A4%EC%97%90%20%EA%B3%B5%EA%B0%84%20%EC%9E%88%EC%96%B4%EC%9A%94
+  text_en: There's a persimmon in the coat / meat behind the pillar / a box in the box
+  note_en: Same template on a TV show and in forum comments
+- text: 융화소(어시밀레이터) 뒤에 공간 있어요
+  note: 비슷한 틀의 스타크래프트 고스트 대사
+  src: https://namu.wiki/w/%EA%B8%B0%EB%91%A5%EB%92%A4%EC%97%90%20%EA%B3%B5%EA%B0%84%20%EC%9E%88%EC%96%B4%EC%9A%94
+  use: false

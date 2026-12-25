@@ -1,0 +1,146 @@
+id: fur-elise
+name:
+  ko: 엘리제를 위하여
+  en: Fur Elise
+aliases:
+- 바가텔 25번 가단조
+- 바가텔 WoO 59
+- 학교 종소리
+- 후진 경보음
+kind: sound
+origin:
+  region: global
+  source: Beethoven
+  year: null
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EC%97%98%EB%A6%AC%EC%A0%9C%EB%A5%BC%20%EC%9C%84%ED%95%98%EC%97%AC
+  src2: null
+fetch:
+  query:
+  - Fur Elise public domain
+  urls:
+  - url: https://www.youtube.com/watch?v=s71I_EWJk7I
+    start: '0:03.0'
+    end: '0:20.0'
+    note: Steinway & Sons(공식) — 랑랑이 연주한 '엘리제를 위하여'(3:50). 피아노는 0:03.4에 시작. 곡은 퍼블릭 도메인이고 연주는 별도 저작권.
+  local: null
+meaning: 오르골·피아노 - 잔잔, 아기자기 일상
+explain: 베토벤의 피아노곡 〈엘리제를 위하여〉. 오르골이나 피아노로 연주해 잔잔하고 아기자기한 일상 분위기를 낼 때 BGM으로 쓴다.
+meaning_en: Für Elise on music box or piano — calm, cute everyday mood.
+emotion:
+- 잔잔
+- 귀여움
+use_when:
+- 아기자기 컷 BGM
+- 편지/일기 컷
+- 서랍을 열었다가 옛 일기장을 발견했을 때
+- 잠들기 전 오르골 소리를 들으며 하루를 마무리할 때
+- 작은 인형들을 정리하는 아기자기한 방 청소 장면
+use_when_en:
+- BGM for cute shots
+- Letter or diary shots
+- When you open a drawer and find your old diary
+- Ending the day to the sound of a music box before bed
+- A cozy room-tidying scene arranging tiny dolls
+avoid:
+- 진지한 클래식 감상 외 용도로 길게 쓰기
+- 오르골 느낌이 아닌 무거운 분위기 컷
+- 첫 소절 없이 중간부터 쓰기
+avoid_en:
+- Playing it for long, other than for serious classical listening
+- Heavy-mood shots that lack the music-box feel
+- Starting from the middle without the opening phrase
+swap:
+  keep:
+  - 첫 소절
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 소리만(audio_only) 첫 소절 3~5초. 아기자기한 컷에 낮게 깐다(-20~-12dB). 일기·편지 컷에 박과 맞춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 곡 자체는 저작권이 끝났어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 베토벤
+  - 테레제 말파티
+  works:
+  - 아이비 '유혹의 소나타'
+  - Nas 'I Can'
+  - 체리블렛 '무릎을 탁치고'
+  - 영탁 '찐이야'
+  - ITZY 'Snowy'
+  - 학교괴담
+  - 현대 포터 후진음
+  situations:
+  - 피아노 학원
+  - 학교 종
+  - 트럭 후진
+  - 잔잔한 일상
+  - 추억
+  - 오르골
+  - 괴담
+  see:
+  - 피아노
+  - 오르골
+  topic:
+  - 악기·연주
+  - 노래
+  - 효과음
+  from:
+  - 베토벤
+  find:
+  - 잔잔한 피아노곡
+  - 오르골 소리
+  - 학교 종소리
+  - 후진 경보음
+  - 옛날 클래식
+  - 아기자기한 일상 음악
+  - 누구나 아는 피아노
+  - 귀여운 멜로디
+variants:
+- text: 엘모호도 후진 할 때 엘리제를 위하여 나오려나
+  note: 디시 소녀전선2 갤 글 제목, 게임 속 큰 차량에 '후진 경보음' 농담
+  src: https://gall.dcinside.com/mgallery/board/view/?id=gfl2&no=7500407
+  best: true
+  text_en: I wonder if the Elmo also plays Für Elise when it reverses
+  note_en: DC Girls' Frontline 2 gallery title; reverse-beep joke on a big vehicle
+- text: Fur Elise but if Elise said yes
+  note: 피아노 코미디 쇼츠 제목 — 'Elise said no'를 뒤집은 버전
+  src: https://www.youtube.com/watch?v=gjMuV8NovNk
+  note_en: Piano comedy Shorts title — a flip of 'Elise said no'
+- text: 엘리제를 위하여인데 엘리제가 거절함 (Für Elise but Elise said no)
+  note: 커버곡(허무송 버전)
+  src: https://namu.wiki/w/%EC%97%98%EB%A6%AC%EC%A0%9C%EB%A5%BC%20%EC%9C%84%ED%95%98%EC%97%AC
+  use: false
+- text: 힙리제를 위하여
+  note: 브금대통령이 힙합 리듬을 덧붙인 곡
+  src: https://namu.wiki/w/%EC%97%98%EB%A6%AC%EC%A0%9C%EB%A5%BC%20%EC%9C%84%ED%95%98%EC%97%AC
+  use: false
+- text: 테리제를 위하여
+  note: 전주에 이 곡을 샘플링한 노래
+  src: https://namu.wiki/w/%EC%97%98%EB%A6%AC%EC%A0%9C%EB%A5%BC%20%EC%9C%84%ED%95%98%EC%97%AC
+  use: false
+- text: 공항에서엘리제를위하여가들리길래비행기후진할때이노래나오나싶었는데
+  note: 디시 글 제목, 이 곡이 들리면 후진부터 떠올리는 한국식 반응
+  src: https://gall.dcinside.com/mgallery/board/view/?id=ansrhkaks&no=2672764
+  text_en: Heard Für Elise at the airport and wondered if planes play it when reversing
+  note_en: DC Inside title; Koreans link the tune to reversing trucks

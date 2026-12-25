@@ -1,0 +1,115 @@
+id: moreugetgo-noraehalge
+name:
+  ko: 샤콘 공연 시작할게
+  en: Ciaccona's Show Starts Now
+aliases:
+- 모르겠고 샤콘 공연 시작할게
+- 모르겠고 공연 시작할게
+- 모르겠고 노래할게
+kind: scene
+origin:
+  region: kr
+  source: '명조: 워더링 웨이브 (쿠로게임즈) — 샤콘'
+  year: 2025
+  who: 샤콘
+  line: 샤콘 공연 시작할게~
+  look: 푸른 초원 전투 한복판에서 샤콘이 연주와 노래를 시작하고 주위에 반투명한 환영들이 함께 노래하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%83%A4%EC%BD%98(%EB%AA%85%EC%A1%B0:%20%EC%9B%8C%EB%8D%94%EB%A7%81%20%EC%9B%A8%EC%9D%B4%EB%B8%8C)
+  src2: https://www.youtube.com/watch?v=8vjYNA1RBhY
+fetch:
+  query:
+  - 명조 샤콘 공명자 전투 모션
+  - 모르겠고 샤콘 공연 시작할게
+  urls:
+  - url: https://www.youtube.com/watch?v=8vjYNA1RBhY
+    start: '0:48.0'
+    end: '0:52.5'
+    note: 명조:워더링 웨이브 — 샤콘이 전투 중 환영들과 노래·연주를 펼치는 장면
+  local: null
+meaning: 복잡한 상황을 무시하고 일단 내 노래나 밀고 나가는 태도
+explain: '게임 〈명조: 워더링 웨이브〉의 샤콘이 전투 중 대뜸 노래하며 공연을 여는 모습에서 나왔다. 〈소녀전선2〉 베프리의 ''모르겠고 베프리 공연 시작할게~'' 콘을 패러디해 퍼졌고 1주년
+  행사에도 쓰였다. 상황과 상관없이 내 할 일부터 벌일 때 쓴다.'
+meaning_en: From Wuthering Waves character Ciaccona, who casually bursts into a cheerful musical performance mid-battle—used
+  when ignoring chaos to do your own thing.
+emotion:
+- 뻔뻔함
+- 유쾌함
+- 괴리감
+use_when:
+- 조별과제 단톡방이 의견 충돌로 터질 때 분위기 바꾼다며 이모티콘을 던질 때
+- 시험 공부 계획이 다 무너졌는데 일단 코인노래방부터 갈 때
+- 게임 팀원이 서로 탓하며 싸우는데 나만 묵묵히 할 일 할 때
+- 회의가 결론 없이 길어질 때 엉뚱한 제안으로 화제를 돌릴 때
+use_when_en:
+- When a group project chat erupts and you drop a meme to change the subject
+- When your study plan collapses so you head to karaoke instead
+- When teammates argue in voice chat while you calmly keep playing
+- When a meeting drags on nowhere and you pitch something totally random
+avoid:
+- 상대가 진지하게 고민·피해를 호소하는 대화
+- 사과문이나 공지글에 농담처럼 끼워 넣기
+avoid_en:
+- When someone is seriously sharing a problem or grievance
+- Dropping it into apologies or official notices as a joke
+swap:
+  keep:
+  - '''모르겠고 ○○ 시작할게'' 문장 틀'
+  - 진지한 상황과 동떨어진 해맑은 태도
+  change:
+  - 캐릭터나 본인 이름
+  - 하던 일·노래
+edit:
+  layout: hero
+  sec: 4.5
+  audio: original
+  note: 심각한 장면 직후에 3~4초 잘라 붙이면 온도 차가 크게 산다.
+  example:
+    situation: 기말고사 D-1인데 도서관 대신 노래방 갈 때
+    text: 모르겠고 일단 노래할게~
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 게임 영상과 음원이라 저작권은 쿠로게임즈에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 샤콘
+  - 김예림
+  works:
+  - '명조: 워더링 웨이브'
+  situations:
+  - 회피
+  - 마이웨이
+  - 분위기 반전
+  - 논쟁 회피
+  see:
+  - 초록 초원
+  - 게임 캐릭터
+  - 붉은 머리
+  - 노래하는 장면
+  topic:
+  - 게임
+  - 말투·대사
+  from:
+  - '명조: 워더링 웨이브'
+  find:
+  - 전투 중 노래하는 게임 캐릭터
+  - 모르겠고 공연 시작할게
+  - 명조 붉은 머리 음유시인
+  - 상황 무시하고 노래 부르는 밈
+variants:
+- text: 모르겠고 샤콘 공연 시작할게~
+  note: 베프리의 '모르겠고 베프리 공연 시작할게~' 콘을 패러디한 꼴
+  src: https://namu.wiki/w/%EC%83%A4%EC%BD%98(%EB%AA%85%EC%A1%B0:%20%EC%9B%8C%EB%8D%94%EB%A7%81%20%EC%9B%A8%EC%9D%B4%EB%B8%8C)
+  text_en: Never mind that, Ciaccona's show starts now~
+  note_en: Parody of the 'never mind, Vepley's show starts now' sticker

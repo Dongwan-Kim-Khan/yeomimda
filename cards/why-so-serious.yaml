@@ -1,0 +1,143 @@
+id: why-so-serious
+name:
+  ko: 왜 그렇게 심각해? (Why so serious?)
+  en: Why so serious?
+aliases:
+- Why So Serious
+- 조커 대사
+- 다크 나이트 조커
+kind: line
+origin:
+  region: global
+  source: 영화 다크 나이트 (2008)
+  year: 2008
+  who: 조커 (히스 레저 분)
+  line: 'Why so serious? (자막: 왜 그렇게 심각해?)'
+  look: 조커 얼굴을 자기 얼굴 위에 그려 넣고 'Why so serious?'를 올리는 이미지 밈 형태가 흔하다.
+  verified: checked
+  src: https://namu.wiki/w/%EC%A1%B0%EC%BB%A4(%EB%8B%A4%ED%81%AC%20%EB%82%98%EC%9D%B4%ED%8A%B8%20%ED%8A%B8%EB%A6%B4%EB%A1%9C%EC%A7%80)
+  src2: https://knowyourmeme.com/memes/why-so-serious
+fetch:
+  query:
+  - 왜 그렇게 심각해 조커
+  - Why so serious meme
+  urls:
+  - url: https://www.youtube.com/watch?v=zeUsI-duhgc
+    start: '1:30.5'
+    end: '1:34.0'
+    note: Movieclips(공식) — Movieclips 공식 '다크 나이트' 4K 클립. 조커가 겜볼에게 칼을 겨누고 'Why so serious?'를 외치는 하이라이트.
+  local: null
+meaning: 너무 심각한 상대에게 비꼬듯 던지는 말
+explain: 2008년 영화 《다크 나이트》에서 히스 레저가 연기한 조커의 대사다. 영화가 흥행하며 여러 얼굴에 조커 분장을 덧그리고 이 문구를 얹은 짤이 퍼졌다. 별일 아닌데 혼자 굳어 있는 상대를
+  놀릴 때 쓴다.
+meaning_en: The Joker's line for teasing someone who takes things too seriously.
+emotion:
+- 조롱
+- 여유
+- 비꼼
+use_when:
+- 보드게임 한 판 졌다고 친구가 말이 없어졌을 때
+- 점심 메뉴를 고르는데 회의처럼 진지해질 때
+- 장난 문자에 상대가 장문의 해명을 보냈을 때
+- 과 체육대회 피구에 작전판까지 꺼내는 선배를 볼 때
+use_when_en:
+- When a friend goes silent after losing a board game
+- When picking lunch turns into a board meeting
+- When your joke text gets a long serious explanation
+- When a senior brings a tactics board to casual dodgeball
+avoid:
+- 실제 폭력·정신질환 조롱 맥락
+- 칼부림 장면 사용
+avoid_en:
+- Contexts that mock real violence or mental illness
+- Using the knife scene
+swap:
+  keep:
+  - '''Why so serious?'' 짧은 한 줄'
+  change:
+  - 대상 장면
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 심각한 표정을 클로즈업한 뒤 소리를 뚝 끊고, 대사 자막을 삐뚤한 글씨로 얹는다. 원작 장면은 쓰지 않는다.
+  example:
+    situation: 기말 D-1 다들 얼굴 굳은 도서관
+    text: Why so serious?
+    situation_en: Finals D-1, a library of stiff faces
+    text_en: Why so serious?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 원본 장면은 칼로 입을 찢는 장면이라 대사 자막만 쓰고 장면은 쓰지 마세요. 영화 음성에는 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 히스 레저
+  - 조커
+  works:
+  - 다크 나이트
+  situations:
+  - 여유
+  - 조롱
+  - 긴장 풀기
+  - 반어
+  see:
+  - 조커
+  - 얼굴 분장
+  - 미소
+  topic:
+  - 영화
+  - 말투·대사
+  - 캐릭터
+  from:
+  - 다크 나이트
+  find:
+  - 조커 대사
+  - 왜 그렇게 심각해
+  - 분위기 가볍게
+  - 조커 얼굴 그리기
+  - 흉터 미소
+  - 진지한 사람 놀림
+  - 조커 웃음
+  - 가볍게 살아
+variants:
+- text: '고양이: 집사 왜이렇게 울상이야 Why so serious?'
+  note: 루리웹 유머 게시판 댓글, 고양이 글에 조커 대사를 붙여 씀
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/75993671
+  best: true
+  text_en: 'Cat: Human, why the long face? Why so serious?'
+  note_en: Ruliweb comment on a cat post
+- text: 'Why so serious😈🤡 #roblox #memes #joker'
+  note: 유튜브 쇼츠 제목, 로블록스 영상에 조커 대사를 붙임
+  src: https://www.youtube.com/shorts/8u1rW-Yd218
+  note_en: 'YouTube Shorts title: Joker line on a Roblox video'
+- text: 조커 얼굴 합성 + Why So Serious? 이미지 매크로
+  note: 개봉 직후 팬아트·합성으로 번진 형태
+  src: https://knowyourmeme.com/memes/why-so-serious
+  use: false
+- text: 'why so… serious??? #jonkler #caldruki'
+  note: 유튜브 쇼츠 제목, '조클러(Jonkler)' 비트박스 밈 버전
+  src: https://www.youtube.com/shorts/t3ASGfb_pYQ
+  note_en: 'YouTube Shorts title: ''Jonkler'' beatbox meme version'
+- text: 광대라니...ㅠㅠㅠㅠㅠㅠ why so serious?
+  note: 루리웹 유머 게시판 댓글
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/76275980
+  text_en: A clown, they say... (sob) why so serious?
+  note_en: Ruliweb humor board comment
+- text: 와이쏘 시리어스? ㅋㅋㅋ
+  note: 디시 메이플스토리 갤 '개춰 크레용 ㅋㅋㅋ' 글 본문, 한글로 소리 나는 대로 적어 놀림
+  src: https://gall.dcinside.com/board/view/?id=maplestory_new&no=14181951
+  text_en: 와이쏘 시리어스 (Why so serious)? lol
+  note_en: DC MapleStory gallery post body, teasing

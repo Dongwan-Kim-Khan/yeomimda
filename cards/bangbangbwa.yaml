@@ -1,0 +1,110 @@
+id: bangbangbwa
+name:
+  ko: 방방봐 (방송은 방송으로 봐라)
+  en: '"Watch the broadcast as just a broadcast"'
+aliases:
+- 방방봐
+- 게임은 게임으로 봐라
+- 콩트는 콩트일 뿐
+kind: line
+origin:
+  region: kr
+  source: 방송 시청자 채팅에서 과몰입·지적 도배를 말릴 때 쓰던 말(블로그 설명)
+  year: null
+  who: null
+  line: 방송은 방송으로 봐라
+  look: 글자 한 줄. 예능·방송 장면에서 따지는 댓글을 말릴 때 "방방봐".
+  verified: web
+  src: https://namu.wiki/w/OO%EC%9D%80%20OO%EC%9C%BC%EB%A1%9C%20%EB%B4%90%EB%9D%BC
+  src2: https://whitefaceone.tistory.com/2324
+fetch:
+  query:
+  - 방방봐 뜻
+  - 방송은 방송으로 봐라
+  urls: []
+  local: null
+meaning: '''방송은 방송으로 봐라''를 줄인 말'
+explain: 인터넷 방송 채팅에서 쓰던 '방송은 방송으로 봐라'의 준말로, 재미로 하는 것이니 너무 진지하게 따지지 말라는 뜻이다. 책임을 피하는 핑계로 잘못 쓰이기도 한다. 과몰입한 댓글이나 말다툼으로
+  분위기가 달아올랐을 때 말리며 쓴다.
+meaning_en: '''Watch the stream as a stream'' - it''s for fun, so don''t take it so seriously.'
+emotion:
+- 달래기
+- 핀잔
+- 가벼움
+use_when:
+- 예능 속 벌칙을 두고 댓글창에서 싸움이 났을 때
+- 드라마 악역 배우를 진짜 나쁜 사람처럼 욕하는 친구를 말릴 때
+- 보드게임에서 배신당한 친구가 진짜로 삐졌을 때
+- 콩트로 한 말에 누군가 조목조목 반박하기 시작할 때
+use_when_en:
+- When the comments fight over a penalty on a variety show
+- When a friend rants at a drama villain's actor as if it were real
+- When a friend really sulks over a board game betrayal
+- When someone starts rebutting a skit line point by point
+avoid:
+- '실제 문제가 있는 발언·행동의 책임을 피하는 변명으로 쓰기(나무위키: 오남용 사례)'
+avoid_en:
+- As an excuse to dodge blame for truly problematic words or acts
+swap:
+  keep:
+  - '"~은 ~으로 봐라" 문형'
+  - 과몰입을 말리는 쓰임
+  change:
+  - 앞뒤 낱말(방송/게임/드라마)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 따지는 댓글을 화면에 띄운 뒤 그 위에 '방방봐' 세 글자를 도장 찍듯 크게 올린다.
+  example:
+    situation: 팀플 콩트 영상에 달린 진지한 댓글에
+    text: 방송은 방송으로 봐라
+    situation_en: To a serious comment on our team skit video
+    text_en: Watch the show as just a show
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 과몰입
+  - 예능
+  - 댓글 싸움
+  - 진지충
+  - 콩트
+  see:
+  - 자막
+  topic:
+  - 예능
+  - 인터넷 문화
+  - 줄임말·신조어
+  find:
+  - 방송은 방송일 뿐
+  - 따지는 댓글 말리기
+  - 예능을 진지하게 보지 마
+  - 콩트는 콩트로
+  - 재미로 보라는 말
+  - 과몰입 말릴 때
+variants:
+- text: 게임은 게임으로 봐
+  note: 에너지경제신문 칼럼(2023-12-13)이 같은 형태를 쓴 예
+  src: https://m.ekn.kr/view.php?key=20231213010003585
+  best: true
+  text_en: Take a game as just a game
+  note_en: same pattern in an Energy Economy column (2023-12-13)
+- text: 콩트는 콩트일 뿐 오해하지 말자
+  note: '블로그: 비슷한 말로 소개'
+  src: https://whitefaceone.tistory.com/2324
+  use: false

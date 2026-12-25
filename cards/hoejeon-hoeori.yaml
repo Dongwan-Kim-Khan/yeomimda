@@ -1,0 +1,105 @@
+id: hoejeon-hoeori
+name:
+  ko: 회전 회오리 슛
+  en: Spinning tornado shot
+aliases:
+- 민대풍 슛
+- 회오리 슛
+kind: scene
+origin:
+  region: kr
+  source: 피구왕 통키 (애니, 한국어 더빙)
+  year: null
+  who: 민대풍
+  line: 회전 회오리 슛
+  look: 민대풍이 몸을 돌려 던진 공이 회오리를 일으키며 날아가는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%AF%BC%EB%8C%80%ED%92%8D
+  src2: https://m.blog.naver.com/snsdkvkzz/224383281414
+fetch:
+  query:
+  - 피구왕 통키 민대풍 회전 회오리 슛
+  urls:
+  - url: https://www.youtube.com/watch?v=AqkZTkWnYeg
+    start: '0:11.8'
+    end: '0:17.8'
+    note: 민대풍이 몸을 돌려 회전 회오리 슛을 던지는 장면(뒤는 기타 연주)
+  local: null
+meaning: 온몸을 돌려 던지는 과장된 필살기
+explain: 애니 〈피구왕 통키〉에서 민대풍이 몸을 회전시켜 던지는 필살슛. 한국어 더빙 장면이 밈이 되어 번안 이름이 더 알려졌다. 뭔가를 던지거나 돌릴 때 필살기처럼 외치며 쓴다.
+meaning_en: Min Daepung's spinning special throw from the anime Dodge Danpei, shouted like a finishing move in the
+  Korean dub.
+emotion:
+- 비장
+- 과장
+- 추억
+use_when:
+- 쓰레기를 멀리 있는 통에 돌면서 던져 넣을 때
+- 체육 시간 피구에서 괜히 한 바퀴 돌고 던질 때
+- 수건을 빙빙 돌려 빨래통에 날릴 때
+- 농구하다 이상하게 몸을 비틀어 던진 슛이 들어갔을 때
+use_when_en:
+- When you spin and toss trash into a far-off bin
+- When you do a needless spin before throwing in gym dodgeball
+- When you whirl a towel into the laundry basket
+- When a weird twisting basketball shot actually goes in
+avoid:
+- 사람 얼굴을 향해 물건을 던지는 영상
+- 원작 장면을 광고에 그대로 넣기
+avoid_en:
+- Videos throwing objects at someone's face
+- Putting the original scene into an ad
+swap:
+  keep:
+  - '''회전 회오리 슛'' 외침'
+  - 한 바퀴 도는 동작
+  change:
+  - 던지는 물건
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 던지기 직전에 자막, 공이 손을 떠날 때 회오리 효과와 바람 소리.
+  example:
+    situation: 휴지 뭉치를 돌면서 휴지통에 던질 때
+    text: 회전 회오리 슛
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션 장면이라 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 민대풍
+  works:
+  - 피구왕 통키
+  situations:
+  - 던지기
+  - 필살기
+  - 승부
+  - 장난
+  see:
+  - 공
+  - 회오리
+  - 피구
+  - 회전
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 스포츠
+  from:
+  - 피구왕 통키
+  find:
+  - 통키 라이벌 도는 슛
+  - 몸 돌려서 던지는 만화 필살기
+  - 피구 회오리슛
+  - 민대풍 필살슛

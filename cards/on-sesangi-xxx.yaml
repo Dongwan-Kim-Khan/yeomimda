@@ -1,0 +1,107 @@
+id: on-sesangi-xxx
+name:
+  ko: 온 세상이 XXX다
+  en: The whole world is XXX
+aliases:
+- 온세구
+- 온 세상이 무도다
+- 온 세상이 NewJeans이다
+- 온 세상이 봇치다
+- 온 세상이 슼까다
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 해외축구 갤러리 (2022, 호날두·메시 팬덤 조롱)
+  year: 2022
+  who: 디시인사이드 해축갤
+  line: 온 세상이 XXX다
+  look: 텍스트 댓글 틀. 어떤 현상이나 팬덤이 사방에 보일 때 과장해 감탄 또는 조롱한다.
+  verified: web
+  src: https://namu.wiki/w/%EC%98%A8%20%EC%84%B8%EC%83%81%EC%9D%B4%20XXX%EB%8B%A4
+  src2: https://gall.dcinside.com/board/view/?id=leagueoflegends4&no=14579082
+fetch:
+  query:
+  - 온 세상이 XXX다 밈
+  - 온 세상이 무도다
+  urls: []
+  local: null
+meaning: 어디를 봐도 그것뿐이라는 과장
+explain: 축구 팬덤이 뭐든 상대 탓을 하는 걸 비꼬던 말에서 시작해 여러 커뮤니티로 퍼졌다. 지금은 좋아하는 것이 곳곳에 보인다는 주접으로도 쓴다. 어떤 대상이 눈에 자꾸 띌 때 쓴다.
+meaning_en: '''The whole world is XXX'': something seems to be everywhere'
+emotion:
+- 과장
+- 주접
+- 조롱
+- 놀람
+use_when:
+- 연말에 거리며 가게며 캐럴만 들릴 때
+- 시험 기간 도서관에 전부 같은 전공책이 펼쳐져 있을 때
+- 덕질을 시작한 뒤 간판 글자까지 최애 이름으로 읽힐 때
+- 다이어트 첫날 눈 닿는 곳마다 빵집일 때
+use_when_en:
+- When every street and shop plays carols in December
+- When everyone in the exam-week library has the same textbook open
+- When even shop signs read like your bias's name
+- When there's a bakery everywhere on day one of your diet
+avoid: []
+swap:
+  keep:
+  - '''온 세상이 ___다'' 문장 틀'
+  change:
+  - XXX 자리(대상 이름, 유행어, 브랜드, AI 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: null
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 특정 팬덤이나 게임 이용자를 깎아내리는 말 대신 보통 낱말을 넣어 쓰세요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 골키퍼도 구토야? 온 세상이 구토다 / 골대도 구토야? / 잔디도 구토야?
+  note: '해축갤 원조 활용 패턴: 모든 환경을 라이벌 팬으로 모는 과장 댓글.'
+  src: https://namu.wiki/w/%EC%98%A8%20%EC%84%B8%EC%83%81%EC%9D%B4%20XXX%EB%8B%A4
+  use: false
+- text: 온 세상이 무도다
+  note: 무한도전 팬덤 주접·유니버스 드립으로 확장된 대표 긍정형.
+  src: https://namu.wiki/w/%EC%98%A8%20%EC%84%B8%EC%83%81%EC%9D%B4%20XXX%EB%8B%A4
+  best: true
+  text_en: 온 세상이 무도다 (The whole world is Infinite Challenge)
+  note_en: 'Main positive form: Infinite Challenge fan gushing'
+- text: 온 세상이 NewJeans이다
+  note: 아이돌 팬덤 주접 드립(어디를 가도 뉴진스가 보인다는 의미).
+  src: https://namu.wiki/w/%EC%98%A8%20%EC%84%B8%EC%83%81%EC%9D%B4%20XXX%EB%8B%A4
+  text_en: The whole world is NewJeans
+  note_en: 'Idol-fan gushing: you see NewJeans wherever you go'
+- text: 온 세상이 봇치다 / 온 세상이 QWER이다
+  note: 애니·밴드 팬덤 주접 드립 확장 사례.
+  src: https://namu.wiki/w/%EC%98%A8%20%EC%84%B8%EC%83%81%EC%9D%B4%20XXX%EB%8B%A4
+  text_en: The whole world is Bocchi / The whole world is QWER
+  note_en: extended to anime and band fandom gushing
+labels:
+  topic:
+  - 줄임말·신조어
+  - 축구
+  from:
+  - 디시인사이드
+  find:
+  - 어디서나 보인다
+  - 팬덤 조롱
+  - 어딜 가나 이것뿐
+  - 사방이 다 그거
+  - 억까 비꼬기
+  - 도배된 것
+  - 과장 감탄
+  - 온세구

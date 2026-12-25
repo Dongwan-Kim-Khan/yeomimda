@@ -1,0 +1,105 @@
+id: byeoldajul
+name:
+  ko: 별다줄
+  en: Byeoldajul (You abbreviate everything)
+aliases:
+- 별걸 다 줄인다
+- 별걸 다 줄이네
+kind: line
+origin:
+  region: kr
+  source: 온라인 신조어 풍자 표현
+  year: null
+  who: 불특정
+  line: 별다줄
+  look: 텍스트 줄임말 표현
+  verified: web
+  src: https://namu.wiki/w/%EB%B3%84%EB%8B%A4%EC%A4%84
+  src2: http://press.cnumedia.jnu.ac.kr/news/articleView.html?idxno=15278
+fetch:
+  query:
+  - 별다줄
+  - 별걸 다 줄인다
+  urls: []
+  local: null
+meaning: '''별걸 다 줄인다''를 스스로도 줄여 비꼬는 말'
+explain: '''별걸 다 줄인다'' 또는 ''별걸 다 줄이네''를 세 글자로 압축한 말이다. 줄임말을 꼬집으려 만든 표현인데 정작 자기 자신도 줄임말이라는 점이 웃음 포인트다. 친구나 온라인 글에서
+  처음 듣는 억지 줄임말을 만났을 때 혀를 내두르며 쓴다.'
+meaning_en: Short for 'you abbreviate everything,' ironically abbreviated itself to tease excessive slang.
+emotion:
+- 어이없음
+- 풍자
+- 웃김
+use_when:
+- 친구가 메뉴나 문장을 두 글자로 멋대로 줄여 무슨 말인지 모를 때
+- 단톡방에 처음 보는 줄임말이 연달아 올라와 뜻을 되물을 때
+- 카페 메뉴나 모임 이름을 너무 줄여 놔 뜻을 알 수 없을 때
+- 후배와 대화하다 요즘 신조어를 못 따라가겠다고 웃으며 인정할 때
+use_when_en:
+- When a friend chops a normal sentence down into two confusing syllables
+- When a string of unfamiliar abbreviations floods the group chat
+- When spotting a cafe or event name shortened way too aggressively
+- When laughing off not keeping up with younger friends' slang
+avoid:
+- 상대 세대 말투를 진지하게 무시하거나 꾸짖는 상황
+- 전문 분야의 공식 약어 설명
+avoid_en:
+- Genuinely shaming or dismissing how younger people talk
+- Explaining standard technical acronyms
+swap:
+  keep:
+  - 스스로도 줄임말인 아이러니
+  change:
+  - 앞에 방금 들은 낯선 줄임말 붙이기
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 뜻 모를 줄임말 자막을 먼저 띄우고 0.5초 정적 뒤 '별다줄'을 찍으면 웃음이 산다.
+  example:
+    situation: 친구가 메뉴 이름을 두 글자로 줄여 말해서 멍해졌을 때
+    text: 진짜 별다줄이다…
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 일상에서 가볍게 쓰는 말이라 저작권 제약이 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 신조어 당황
+  - 세대 차이
+  - 말장난
+  - 태클
+  see:
+  - 당황한 표정
+  - 물음표 자막
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 인터넷 신조어
+  find:
+  - 별걸 다 줄인다 줄임말
+  - 줄임말 놀리는 말
+  - 신조어 이해 안 될 때 쓰는 말
+  - 오저치고 저메추 반응
+variants:
+- text: ‘별다줄’이 나쁘다고만 생각했다면, 경기도 오산!
+  note: 전대신문 칼럼 제목
+  src: http://press.cnumedia.jnu.ac.kr/news/articleView.html?idxno=15278
+  text_en: If you thought 'byeoldajul' was only bad, think again!
+  note_en: Column headline from Chonnam National University's student newspaper

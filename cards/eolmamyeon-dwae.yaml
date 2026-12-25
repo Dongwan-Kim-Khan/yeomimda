@@ -1,0 +1,118 @@
+id: eolmamyeon-dwae
+name:
+  ko: 얼마면 돼
+  en: How much will it take? (Autumn in My Heart)
+aliases:
+- 얼마면 될까
+- 얼마면 되겠냐
+- 원빈 얼마면 돼
+- 가을동화 얼마면 돼
+kind: scene
+origin:
+  region: kr
+  source: 가을동화 (KBS2 드라마)
+  year: 2000
+  who: 한태석(원빈 분)
+  line: 얼마면 될까? 얼마면 되겠냐?
+  look: 은서(송혜교)를 벽 쪽으로 몰아세우며 진지하게 노려보는 한태석(원빈)의 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%EA%B0%80%EC%9D%84%EB%8F%99%ED%99%94
+  src2: https://digitalchosun.dizzo.com/site/data/html_dir/2015/11/03/2015110311566.html
+fetch:
+  query:
+  - 가을동화 얼마면 될까
+  - 원빈 얼마면 돼
+  urls:
+  - url: https://www.youtube.com/watch?v=lJA7d3Fw77k
+    start: '1:25.3'
+    end: '1:31.0'
+    note: KBS Entertain — 〈연중 라이브〉에 나온 〈가을동화〉 한태석(원빈)의 '얼마면 될까? 얼마면 되겠냐?' 장면
+  local: null
+meaning: 돈으로 해결하려는 과장된 호기나 협상 대사
+explain: KBS2 드라마 〈가을동화〉에서 한태석(원빈)이 은서(송혜교)에게 "돈으로 사겠어. 얼마면 될까? 얼마면 되겠냐?"라고 몰아붙인 대사다. 흔히 "얼마면 돼"로 줄여 부른다. 무언가를 돈이나
+  보상으로 어떻게든 얻어내려 할 때 쓴다.
+meaning_en: A dramatic K-drama line originally meaning 'I'll buy your love,' now quoted whenever someone tries to
+  solve something with cash.
+emotion:
+- 과장
+- 절박함
+- 느끼함
+- 허세
+use_when:
+- 친구가 안 파는 한정판 굿즈를 꼭 사고 싶을 때
+- 회사에서 아무도 안 맡으려는 업무를 부탁하며 보상 걸 때
+- 중고거래에서 판매자가 가격을 안 적어 놓았을 때
+- 집안일 당번을 동생에게 넘기려고 용돈을 꺼낼 때
+- 게임에서 팀원이 양보 안 하는 포지션을 달라고 조를 때
+use_when_en:
+- When you desperately want a friend's limited-edition item that isn't for sale
+- When offering perks to get a coworker to take an unpopular task
+- When a secondhand seller posts an item without a price
+- When bribing a sibling to take over your chores
+- When begging a teammate to trade you their role in a game
+avoid:
+- 진짜 뇌물·금품 요구나 불법 거래를 다루는 맥락
+- 돈 문제를 희화화하기 어려운 실제 채무·소송 이야기
+- 상업 광고나 공모전에 방송 원본 그대로 쓰기
+avoid_en:
+- Contexts involving real bribery or illegal transactions
+- Serious debt or legal disputes where joking about money feels wrong
+- Using the raw broadcast clip in commercial ads or contests
+swap:
+  keep:
+  - 비장하게 가격을 묻는 말투
+  - 얼마면 될까? / 얼마면 되겠냐? 리듬
+  change:
+  - 돈으로 사고 싶은 대상(자리, 시간, 점수 등)
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 5.7초쯤. '얼마면 될까? 얼마면 되겠냐?' 두 마디를 이어서 쓴다.
+  example:
+    situation: 선착순 마감된 콘서트 취소표를 못 구했을 때
+    text: 얼마면 돼? 얼마면 되겠냐?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 원빈
+  - 송혜교
+  works:
+  - 가을동화
+  situations:
+  - 협상
+  - 허세
+  - 구매
+  - 장난
+  see:
+  - 남자 클로즈업
+  - 진지한 표정
+  - 벽
+  - 회색 니트
+  topic:
+  - 드라마
+  - 말투·대사
+  - 연애
+  - 돈
+  from:
+  - 가을동화
+  find:
+  - 원빈 드라마 명대사
+  - 사랑 웃기지 마 돈으로 사겠어
+  - 송혜교 원빈 얼마면 될까
+  - 돈으로 해결하려는 짤
+  - 얼마면 되겠냐

@@ -1,0 +1,105 @@
+id: gamja-mani-meogeora
+name:
+  ko: 감자 많이 먹어라
+  en: Eat lots of potatoes
+aliases:
+- 감자 많이 먹어
+- 감자 많이 먹어요
+kind: line
+origin:
+  region: kr
+  source: 온라인 커뮤니티 카카오톡 캡처·X 게시물
+  year: null
+  who: 익명 작성자
+  line: 감자 많이 먹어라
+  look: 이른 아침에 뜬금없이 감자를 많이 먹으라고 보낸 메시지 캡처
+  verified: web
+  src: https://blog.naver.com/PostView.naver?blogId=dsd04064&logNo=224362144487
+  src2: https://blog.naver.com/PostView.naver?blogId=downeey&logNo=224362418505
+fetch:
+  query:
+  - 감자 많이 먹어라 밈 뜻
+  urls: []
+  local: null
+meaning: 좋아하는 사람에게 괜히 아무 말이나 건네고 싶은 마음
+explain: 술에 취해 보낸 '미안 이른 아침에. 감자 많이 먹어라.' 카카오톡 캡처와, 좋아하면 원래 '야·메롱·하이·감자 많이 먹어라' 같은 아무 말이나 건넨다는 X 글이 퍼지며 밈이 됐다. 2026년
+  여름 릴스·스레드에서 다시 유행했다. 썸이나 친구, 최애에게 쑥스러워 뜬금없는 안부를 남길 때 쓴다.
+meaning_en: A random affectionate text meme meaning 'I like you so much I'll say anything just to start a chat.'
+emotion:
+- 귀여움
+- 장난
+- 설렘
+use_when:
+- 썸 타는 상대에게 연락할 핑계가 없을 때 뜬금없는 인사로 보낼 때
+- 좋아하는 아이돌 버블이나 팬 댓글에 귀엽게 응원을 남길 때
+- 시험 끝난 친구에게 맥락 없이 따뜻한 안부를 던지고 싶을 때
+- 연인이 부끄러워서 진지한 고백 대신 농담으로 얼버무릴 때
+use_when_en:
+- When texting a crush with no real excuse just to talk
+- When leaving a cute, goofy encouraging comment for an idol
+- When sending a random friendly check-in after exams
+- When playfully dodging a serious confession out of shyness
+avoid:
+- 밈을 모르는 상사나 교수님께 보낼 공식 연락
+- 상대가 불편해할 만큼 일방적인 새벽 연락
+avoid_en:
+- Formal messages to professors or bosses who won't get the joke
+- Unwanted late-night texts to someone uncomfortable with it
+swap:
+  keep:
+  - 맥락 없는 '감자 많이 먹어라' 문장 그대로
+  change:
+  - 앞뒤 상황
+  - 어투(먹어/먹어요/드세요)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 모르는 사람이 욕으로 오해하지 않게 감자 이모지나 웃는 표정을 같이 둔다.
+  example:
+    situation: 오랜만에 마음에 드는 동기에게 먼저 말 걸 때
+    text: 갑자기 생각나서… 감자 많이 먹어라
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-07
+risk:
+  level: low
+  note: 일상 말투 밈이라 글자로만 쓰면 저작권 걱정은 거의 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 온라인 커뮤니티 캡처
+  situations:
+  - 호감
+  - 연락
+  - 고백
+  - 응원
+  see:
+  - 카톡 캡처
+  - 감자 이모지
+  - 말풍선
+  topic:
+  - 말투·대사
+  - 표정 짤
+  - 연애
+  from:
+  - X(트위터)
+  find:
+  - 좋아하면 아무 말이나 감자
+  - 미안 이른 아침에 감자
+  - 욕 같은데 좋아한다는 뜻 밈
+  - 고백 대신 하는 말 밈
+variants:
+- text: 감자 많이 먹어요🥔
+  note: 블로그 정리에 실린 아이돌·SNS 응원용 존댓말 변형
+  src: https://blog.naver.com/PostView.naver?blogId=downeey&logNo=224362418505
+  text_en: Eat lots of potatoes
+  note_en: Polite fan-comment variant cited in trend blogs

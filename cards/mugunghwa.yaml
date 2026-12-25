@@ -1,0 +1,140 @@
+id: mugunghwa
+name:
+  ko: 무궁화 꽃이 피었습니다
+  en: Red light, green light (Mugunghwa)
+aliases:
+- Red Light, Green Light
+- RLGL
+- 영희
+- 영희 인형
+- 무궁화 게임
+kind: scene
+origin:
+  region: kr
+  source: 오징어 게임 시즌 1 (넷플릭스)
+  year: 2021
+  who: 안내 음성·술래
+  line: 이번 게임은 '무궁화 꽃이 피었습니다'입니다. 술래가 '무궁화 꽃이 피었습니다'를 외치는 동안 전진할 수 있으며 이후에 움직임이 감지되면 탈락입니다.
+  look: 거대한 술래 인형, 5분 제한
+  verified: checked
+  src: https://namu.wiki/w/%EB%AC%B4%EA%B6%81%ED%99%94%20%EA%BD%83%EC%9D%B4%20%ED%94%BC%EC%97%88%EC%8A%B5%EB%8B%88%EB%8B%A4(%EC%98%A4%EC%A7%95%EC%96%B4%20%EA%B2%8C%EC%9E%84)
+fetch:
+  query:
+  - 오징어 게임 무궁화 꽃이 피었습니다 1라운드 OST
+  urls:
+  - url: https://www.youtube.com/watch?v=XsZteF4pgCg
+    start: '0:27.6'
+    end: '0:43.5'
+    note: '''[오징어게임] 무궁화 꽃이 피었습니다 첫장면''(2분 13초, 2021-10-01, 비공식 재업로드). 거대 술래 인형과 참가자 250·324번, 결승선 장면이 나옴. 안내 방송은
+      27.6~43.5초.'
+  - url: https://www.youtube.com/watch?v=RtByp7o0zbo
+    start: null
+    end: null
+    note: 공식 아님. 오징어게임 OST 업로드뿐, 넷플릭스 공식 1라운드 장면 못 찾음
+  local: null
+meaning: 술래가 외치는 동안만 움직일 수 있는 게임
+explain: 〈오징어 게임〉 시즌 1의 게임으로, 술래가 '무궁화 꽃이 피었습니다'를 외치는 동안만 움직일 수 있고 그 뒤 움직임이 감지되면 탈락한다. 들키면 안 될 때 쓴다.
+meaning_en: 'Korea''s ''red light, green light'': you may only move while ''it'' is chanting.'
+emotion:
+- 긴장
+- 스릴
+use_when:
+- 움직이면 안 되는 상황
+- 몰래 접근하는 컷
+- 몰래 야식을 먹다가 부모님이 나오시자 얼어붙을 때
+- 교수님이 칠판을 보는 사이에만 몰래 움직일 때
+- 룸메이트가 자는 사이 살금살금 걸어 나갈 때
+use_when_en:
+- When you must not move
+- Sneaking up on someone
+- When you freeze as your parents appear during a secret snack
+- When you only move while the professor faces the board
+- When you tiptoe out while your roommate sleeps
+avoid:
+- 실제 사고·위험 놀이에 쓰기
+- 넷플릭스 장면·OST를 길게 쓰기(저작권)
+- 술래 말투 없이 쓰기
+avoid_en:
+- Real accidents or dangerous games
+- Using the Netflix scene or soundtrack at length (copyright)
+- Using it without the tagger's chanting tone
+swap:
+  keep:
+  - 술래 말투
+  change:
+  - 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 몰래 접근하는 컷에 술래 말투를 원음으로 짧게 깔고, 움직이면 멈추는 동작을 박에 맞춘다. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 넷플릭스 드라마의 장면과 OST에 저작권이 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 영희(소녀 로봇 술래)
+  - 안내 음성
+  works:
+  - 오징어 게임 시즌 1
+  - 오징어 게임 시즌 2
+  situations:
+  - 멈춤
+  - 움직이면 탈락
+  - 눈치 게임
+  - 긴장
+  - 서바이벌
+  - 술래
+  - 몰래 이동
+  see:
+  - 거대 인형
+  - 술래
+  - 게임 참가자
+  topic:
+  - 드라마
+  - 게임
+  - 공포
+  from:
+  - 오징어 게임
+  find:
+  - 움직이면 탈락
+  - 술래 인형
+  - 멈춰야 하는 게임
+  - 거대한 소녀 인형
+  - 어린이 놀이 데스게임
+  - 5분 제한 게임
+  - 멈춤 놀이
+  - 술래잡기 장면
+variants:
+- text: 구글 보면 무궁화꽃이 피었습니다 생각남
+  note: 디시 미국 주식 갤러리 글 제목. 저항선에 닿을 때마다 주가가 도망가는 모습을 술래 피해 튀는 것에 빗댐
+  src: https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=18817682
+  best: true
+  text_en: Google reminds me of 무궁화꽃이 피었습니다 (red light, green light)
+  note_en: DC US stocks gallery title; price runs at resistance
+- text: 초록불, 빨간불
+  note: 다른 언어판 자막 표기
+  src: https://namu.wiki/w/%EB%AC%B4%EA%B6%81%ED%99%94%20%EA%BD%83%EC%9D%B4%20%ED%94%BC%EC%97%88%EC%8A%B5%EB%8B%88%EB%8B%A4(%EC%98%A4%EC%A7%95%EC%96%B4%20%EA%B2%8C%EC%9E%84)
+  use: false
+- text: 다시 한 번 말씀드립니다
+  note: 안내 음성 반복 대사
+  src: https://namu.wiki/w/%EB%AC%B4%EA%B6%81%ED%99%94%20%EA%BD%83%EC%9D%B4%20%ED%94%BC%EC%97%88%EC%8A%B5%EB%8B%88%EB%8B%A4(%EC%98%A4%EC%A7%95%EC%96%B4%20%EA%B2%8C%EC%9E%84)
+  use: false
+- text: 무궁화꽃이피었습니다같네
+  note: 디시 숲 스트리밍 갤러리 글 제목. 방송 장면이 그 게임 같다고 한 말
+  src: https://gall.dcinside.com/mini/board/view/?id=soopstreaming&no=5316113
+  text_en: It's like 무궁화꽃이 피었습니다 (red light, green light)
+  note_en: DC SOOP streaming gallery post title

@@ -1,0 +1,168 @@
+id: muyaho
+name:
+  ko: 무야호
+  en: Muyaho
+aliases:
+- 그만큼 신나시는 거지
+- 무야호~
+- 무야~ 호~
+- 주제 무리뉴 무야호
+- 유야호
+- 무야홍
+- 허정무야호
+- 앵귀리지 한인회관
+- 무야호빵
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC) 오마이텐트·알래스카 편 (2010-03-06)
+  year: 2010
+  who: 알래스카 교민 할아버지
+  line: '무야호~ (자막: 그만큼 신나시는 거지)'
+  look: 알래스카 한인회관 실내, 두 팔 들고 외치는 할아버지 + 무도 자막
+  verified: checked
+  src: https://namu.wiki/w/%EB%AC%B4%EC%95%BC%ED%98%B8
+fetch:
+  query:
+  - 무한도전 무야호 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=pTux20Yl3yE
+    start: '4:30.5'
+    end: '4:38.0'
+    note: 올끌 (All of MBClassic)(공식) — 무한도전 오마이텐트 알래스카 편(2010-03-06) 한인회관 실내 장면(카드의 '눈밭'은 오기). 교민 할아버지가 두 팔을 들고 외치는
+      '무야~ 호~' 자막이 뜸.
+  local: null
+meaning: 너무 신나서 외치는 소리(뜻은 없음)
+explain: 〈무한도전〉 알래스카 편(2010)에서 알래스카 교민 할아버지가 두 팔을 들고 외친 소리로 뜻은 없다. 자막은 '그만큼 신나시는 거지'였다. 너무 신나서 소리칠 때 쓴다.
+meaning_en: A meaningless shout of pure excitement.
+emotion:
+- 신남
+- 환호
+use_when:
+- 좋은 소식·합격·성공 직후
+- 금요일 수업이 휴강이라는 공지를 봤을 때
+- 치킨 쿠폰이 도착해 신나서 소리 지를 때
+- 첫눈이 오는 걸 보고 방방 뛸 때
+use_when_en:
+- Right after good news, an acceptance or a success
+- When you see the notice that Friday class is cancelled
+- When a chicken coupon arrives and you scream with joy
+- When you jump around at the first snowfall
+avoid:
+- 진지한 사과·추모 장면
+- 원래 뜻(신나서 외침)과 반대로 슬픈 장면에
+- 자막으로 '무야호'만 쓰기(소리 없이는 안 웃김)
+avoid_en:
+- Serious apology or memorial scenes
+- Sad scenes, the opposite of its meaning (a shout of excitement)
+- Only the caption '무야호' (it isn't funny without the sound)
+swap:
+  keep:
+  - 외침 원음
+  change: []
+edit:
+  layout: full
+  sec: 2.0
+  audio: original
+  note: full 2초. 좋은 소식이 터진 직후 컷에 원음 그대로 박 첫머리에 넣고, 자막 '그만큼 신나시는 거지'를 같이 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+risk:
+  level: high
+  note: 실존 일반인이 나온 방송 장면이라 얼굴은 쓰지 않는 쪽이 안전해요. 방송 장면의 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 정형돈
+  - 노홍철
+  - 유재석
+  - 주제 무리뉴(합성 영상)
+  - 랄로
+  - 소련여자
+  works:
+  - 무한도전 195회 외박 특집 오마이텐트(2010-03-06)
+  - 이토뭐(무한도전 인스타 팬페이지, 2018)
+  - 오분순삭(MBC 유튜브, 2019-09-23)
+  - 근황올림픽(2021-01-28)
+  - 놀면 뭐하니(유재석 부캐 유야호)
+  - MSG 워너비
+  situations:
+  - 신남
+  - 기쁨
+  - 환호
+  - 뜬금없는 구호
+  - 좋은 일
+  - 합성 영상
+  - 수습 멘트
+  see:
+  - 할아버지
+  - 두 팔 든 사람
+  - 알래스카
+  - 실내
+  topic:
+  - 예능
+  - 표정 짤
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 신난 할아버지
+  - 알래스카 할아버지
+  - 두 팔 들고 외침
+  - 환호하는 노인
+  - 뜻 없는 환호
+  - 너무 신나서 소리
+  - 한인회관
+  - 신나는 외침
+variants:
+- text: 탈락할까봐 긴장하다가 합격하니까 냅다 무야호 외치는 참가자
+  note: 쇼츠 제목 — 오디션 합격 순간의 환호를 '무야호'로
+  src: https://www.youtube.com/watch?v=Yp2_9bJme_A
+  text_en: A contestant nervous about being cut who shouts 무야호 (woohoo) the moment they pass
+  note_en: Shorts title; the cheer at an audition pass
+- text: 유야호
+  note: 놀면 뭐하니에서 유재석의 부캐(지미 유의 쌍둥이 동생 설정)
+  src: https://namu.wiki/w/%EB%AC%B4%EC%95%BC%ED%98%B8
+  use: false
+- text: 무야홍
+  note: 20대 대선 앞 홍준표 지지자들 사이에서 '무조건 야권 후보는 홍준표' 뜻으로 퍼진 신조어(정치 소재)
+  src: https://namu.wiki/w/%EB%AC%B4%EC%95%BC%ED%98%B8
+  use: false
+- text: 허정무야호
+  note: 허정무를 합성한 이모티콘 스티커
+  src: https://namu.wiki/w/%EB%AC%B4%EC%95%BC%ED%98%B8
+  use: false
+- text: 앵귀리지 한인회관
+  note: 정형돈이 앵커리지를 이렇게 읽은 짤, 무야호 유행 전 'TV에 나온 야민정음'으로 먼저 돎
+  src: https://namu.wiki/w/%EB%AC%B4%EC%95%BC%ED%98%B8
+  use: false
+- text: 노래하는 사람이 등산가서 "무야호" 외치는 방법
+  note: 쇼츠 제목 — 등산 정상에서 '야호' 대신
+  src: https://www.youtube.com/watch?v=mDNwDJSp2S4
+  text_en: How a singer shouts "무야호" when they go hiking
+  note_en: 'Shorts title: instead of ''yaho'' at the summit'
+- text: 합격이다 ㅠ 무야호!
+  note: 시험 합격하고 신나서 쓴 글 제목(디시 CBT 갤)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=cbt&no=82315
+  best: true
+  text_en: I passed (sob) 무야호 (woohoo)!
+  note_en: DC Inside exam board title, thrilled after passing a test
+- text: 캬 종강이다 무야호!!!
+  note: 종강한 날 신나서 쓴 글 제목(디시)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=rollthechess&no=2897204
+  text_en: Ahh, the semester's over, 무야호 (woo-hoo)!!!
+  note_en: DC post title, excited on the last day of classes
+- text: 금요일 무야호~~!
+  note: 금요일이라 신난다는 쇼츠 제목
+  src: https://www.youtube.com/shorts/wEJPeVK6r5I
+  text_en: Friday 무야호 (woohoo)~~!
+  note_en: 'Shorts title: excited that it''s Friday'

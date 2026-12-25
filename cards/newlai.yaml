@@ -1,0 +1,116 @@
+id: newlai
+name:
+  ko: 뉴라이
+  en: Newlai
+aliases:
+- 뉴라이 밈
+- 표범 바오라
+- 겁 많은 송아지 뉴라이
+- 暴拉
+- 뉴라이 코스프레
+kind: scene
+origin:
+  region: global
+  source: 신위멍과 어머니 쑨리팡 2인이 제작한 중국 3D 애니메이션 영화. 극히 조악한 퀄리티로 화제
+  year: 2026
+  who: 신위멍(제작)
+  line: null
+  look: 황소 뉴라이와 표범 바오라가 나오는 조악한 3D 애니메이션, 극장 직원 수제 포스터
+  verified: checked
+  src: https://namu.wiki/w/%EB%89%B4%EB%9D%BC%EC%9D%B4
+fetch:
+  query:
+  - 뉴라이 영화 밈 바오라
+  urls:
+  - url: https://www.youtube.com/watch?v=lTKvUEFnJp0
+    start: '0:00.0'
+    end: '0:13.0'
+    note: 극장 화면을 찍은 13초 쇼츠(2026-08-15). 분홍 뱀 형상 뒤에 주황색 소 얼굴의 황소 캐릭터 '뉴라이'가 클로즈업되는 조악한 3D 장면이 이어짐.
+  local: null
+meaning: 조악한 영화를 반어로 극찬하는 중국발 밈
+explain: 2026년 8월 개봉한 중국의 2인 제작 3D 애니메이션이다. 매우 어설픈 화질로 화제가 됐고 '역대 최고의 영화다'라는 평에 낚인 관객이 몰려 흥행했다. 허술한 결과물을 일부러 치켜세울
+  때 쓴다.
+meaning_en: A crude film ironically praised as 'the best ever' and turned into a Chinese meme
+emotion:
+- 황당
+- 애정
+use_when:
+- 친구가 그림판으로 만든 포스터를 걸작이라고 추켜세울 때
+- 조별과제 영상이 뚝뚝 끊기는데 명작이라며 박수 칠 때
+- 동생이 처음 구운 찌그러진 쿠키를 최고라고 할 때
+- 버그투성이 팀 게임을 인생작이라고 소문낼 때
+use_when_en:
+- When you hail a friend's MS Paint poster as a masterpiece
+- When you applaud a choppy group-project video as a classic
+- When you call your sibling's lopsided first cookie the best ever
+- When you praise your team's buggy game as the game of a lifetime
+avoid:
+- 한국 인지도가 낮아 설명 없이 쓰기
+- 영화 원본을 길게 쓰기(저작권)
+- 반어 없이 진짜 극찬처럼 쓰기
+avoid_en:
+- Using it unexplained (little known in Korea)
+- Using long pieces of the original film (copyright)
+- Using it as sincere high praise, with no irony
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 조악한 결과물을 반어로 극찬하는 컷에 원본 장면을 짧게 인용한다. 원음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  popular_since: 2026-08
+risk:
+  level: mid
+  note: 영화 원본 장면에 저작권이 있어요. 한국에서는 중화권 밈 팬들이 주로 알아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 신위멍(信雨萌)
+  - 쑨리팡(孙丽芳)
+  - 뉴라이(송아지 주인공)
+  - 바오라(표범)
+  works:
+  - 뉴라이(중국 3D 애니메이션 영화, 2026)
+  - 팬시 프론티어(대만, 2026-08-22~23 뉴라이 코스프레)
+  - 현대자동차 글로벌 계정(뉴라이 밈 사용)
+  situations:
+  - 조악한 퀄리티
+  - 반전 흥행
+  - 인디
+  - 극장 직캠
+  - 수제 포스터
+  - 주식 상승장
+  - 황소
+  see:
+  - 황소
+  - 표범
+  - 애니메이션
+  topic:
+  - 영화
+  - 애니·만화
+  find:
+  - 조잡한 3D 애니
+  - 못 만든 영화
+  - 중국 3D 영화
+  - 소와 표범
+  - 수제 포스터
+  - 낚여서 본 영화
+  - 화질 구린 애니
+  - 중국 극장 애니
+variants:
+- text: 이 영화는 역대 최고의 영화다
+  note: 관객들이 남긴 반어적 호평. 이 평가에 낚여서 온 관객이 흥행에 보탬이 됨
+  src: https://namu.wiki/w/%EB%89%B4%EB%9D%BC%EC%9D%B4
+  best: true
+  text_en: This movie is the greatest movie of all time
+  note_en: Ironic rave reviews that lured in more viewers

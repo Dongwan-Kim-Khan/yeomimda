@@ -1,0 +1,111 @@
+id: gireul-ireotda
+name:
+  ko: 길을 잃었다
+  en: I lost my way (IU - The Red Shoes)
+aliases:
+- 길을 잃었을때
+- 길을 잃었을땐
+- 아이유 분홍신 길을 잃었다
+- 분홍신 도입부
+kind: sound
+origin:
+  region: kr
+  source: 아이유 〈분홍신〉 (정규 3집 Modern Times)
+  year: 2013
+  who: 아이유
+  line: 길을 잃었다
+  look: (대사·곡 도입부 중심)
+  verified: checked
+  src: https://namu.wiki/w/%EB%B6%84%ED%99%8D%EC%8B%A0%28%EC%95%84%EC%9D%B4%EC%9C%A0%29
+  src2: https://theqoo.net/square/1774087557
+fetch:
+  query:
+  - 아이유 분홍신 길을 잃었다
+  - 길을 잃었다 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=Q0xvVgKJxfs
+    start: '1:20.4'
+    end: '1:24.4'
+    note: 1theK (원더케이) — 〈분홍신〉 뮤직비디오의 '길을 잃었다' 구절
+  local: null
+meaning: 길을 잃고 헤맬 때 아이유 〈분홍신〉 첫 소절로 하는 농담
+explain: 2013년 10월 나온 아이유 정규 3집 타이틀곡 〈분홍신〉의 첫 가사 '길을 잃었다'에서 나온 밈이다. 한국인은 길을 잃으면 이 노래를 부른다는 농담이 생겼고, 스트리머가 게임 속에서
+  길을 헤매면 채팅창에 이 말이 올라온다. 지도 앱을 보고도 길을 못 찾고 헤맬 때 쓴다.
+meaning_en: The opening line of IU's 2013 song The Red Shoes. Koreans joke that you sing it when you're lost, and
+  streamers' chats spam it when they wander around a game map.
+emotion:
+- 당황
+- 막막함
+- 허탈
+- 웃김
+use_when:
+- 강남역이나 고속터미널 지하상가에서 출구를 못 찾아 10분째 돌 때
+- 오픈월드 게임 던전에서 똑같은 복도만 세 번째 지나갈 때
+- 스트리머가 게임 속 길을 못 찾고 헤맬 때 채팅창에 달 때
+- 개강 첫 주에 처음 가 본 건물에서 강의실을 못 찾을 때
+use_when_en:
+- When you've walked in circles for ten minutes trying to find an exit in a huge subway mall
+- When you pass the exact same hallway a third time inside a video game dungeon
+- When a streamer can't find the way in a game and you spam the chat with it
+- When you can't find your classroom in an unfamiliar building in the first week of the semester
+avoid:
+- 노래 가사를 첫 소절 이상 길게 받아 적거나 자막으로 깔기
+- 실제 실종 사건이나 긴급 구조 요청 관련 영상
+avoid_en:
+- Transcribing or subtitling lyrics beyond the opening phrase
+- Videos about real missing-person cases or emergency rescues
+swap:
+  keep:
+  - 도입부 첫 한마디 '길을 잃었다'의 극적인 느낌
+  change:
+  - 헤매고 있는 지도·게임·진로 화면
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 음원 저작권을 확인해 짧은 도입부 또는 텍스트 자막으로만 처리한다. 가사 추가 인용은 피한다.
+  example:
+    situation: 처음 가 본 대형 마트에서 주차한 구역을 못 찾을 때
+    text: 길을 잃었다
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 상업 음원이라 원곡 사용 시 저작권과 가사 제한에 주의해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 아이유
+  works:
+  - 분홍신
+  situations:
+  - 길 잃음
+  - 길치
+  - 미로
+  - 진로 고민
+  - 게임 길헤맴
+  see:
+  - 지도 앱
+  - 지하철 출구
+  - 게임 맵
+  topic:
+  - 노래
+  - 게임
+  - 말투·대사
+  from:
+  - 아이유 분홍신
+  find:
+  - 길 잃었을 때 부르는 노래
+  - 스트리머 길 헤맬 때 채팅
+  - 아이유 분홍신 첫 소절
+  - 지하상가 길 잃었을 때 밈
+  - 인생 길 잃었을 때 짤

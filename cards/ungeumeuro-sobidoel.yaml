@@ -1,0 +1,132 @@
+id: ungeumeuro-sobidoel
+name:
+  ko: 웃음으로 소비될 장면이 아닙니다
+  en: This is not a scene to be consumed as laughter
+aliases:
+- 이건 유머로 소비될 장면이 아닙니다
+- 유머로 소비될 장면이 아님
+- 유머로 소비될 장면 아니에요
+- 절대 유머로 소비될 장면이 아닙니다
+kind: line
+origin:
+  region: kr
+  source: X(구 트위터) 사용자 답글 (나루토 사스케 목 졸리는 장면 합성 패러디에 대한 답)
+  year: null
+  who: null
+  line: 웃음으로 소비될 장면이 아닙니다
+  look: 웃긴 상황에 정색하고 붙이는 반어법 문장
+  verified: web
+  src: https://namu.wiki/w/%EC%9B%83%EC%9D%8C%EC%9C%BC%EB%A1%9C%20%EC%86%8C%EB%B9%84%EB%90%A0%20%EC%9E%A5%EB%A9%B4%EC%9D%B4%20%EC%95%84%EB%8B%99%EB%8B%88%EB%8B%A4
+  src2: https://www.memenews.kr/memes/31
+fetch:
+  query:
+  - 웃음으로 소비될 장면이 아닙니다
+  - 유머로 소비될 장면이 아닙니다
+  urls: []
+  local: null
+meaning: 웃기는 장면에 일부러 진지하게 쓴소리를 하는 척하는 말
+explain: 웃긴 장면에 정색하고 '웃음으로 소비될 장면이 아닙니다'라고 달아 일부러 진지한 척하는 말. X 사용자 답글에서 나왔고, 우스운 실수 영상에 엄숙한 해설을 붙일 때 쓴다.
+meaning_en: '''This is not a scene to be consumed as laughter'' — pretending to seriously scold something funny.'
+emotion:
+- 정색
+- 반어
+- 웃김
+use_when:
+- 우스운 실수 장면에 정색 자막
+- 심각한 척하는 코멘트
+- 친구가 문에 머리 박고 넘어진 장면을 정색하며 평할 때
+- 고양이가 선반에서 굴러떨어진 영상에 진지한 해설을 붙일 때
+- 민망한 말실수 순간에 엄숙한 자막을 달 때
+use_when_en:
+- Straight-faced caption over a funny mistake
+- Mock-serious commentary
+- When you solemnly comment on a friend walking into a door
+- When you add serious narration to a cat falling off a shelf
+- When you add grave subtitles to an embarrassing slip
+avoid:
+- 진짜 폭력·고통 장면에 쓰기(반어가 아니라 무시처럼 읽힘)
+- 정색 톤 없이 장난스럽게 읽기
+- '''웃음'' 자리 낱말을 바꿔 틀을 깨기'
+avoid_en:
+- Real violence or suffering (it reads as dismissal, not irony)
+- Reading it playfully, without the dead-serious tone
+- Changing the word in the 'laughter' slot and breaking the pattern
+swap:
+  keep:
+  - 진지한 어조
+  - 문장
+  change:
+  - '''웃음'' 자리 낱말(유머·밈)'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 우스운 실수 컷 직후에 정색 한 줄로 올린다.
+  example:
+    situation: 친구가 넘어진 영상 앞에서 진지한 척
+    text: 웃음으로 소비될 장면이 아닙니다
+    situation_en: Acting serious at a video of a friend falling
+    text_en: This is not a scene to be consumed as laughter
+tts:
+  ok: true
+  read: '**웃음으로** / 소비될 / 장면이 아닙니다~'
+era:
+  status: classic
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 우치하 사스케(나루토 속 장면 대상)
+  works:
+  - 나루토
+  situations:
+  - 엄숙한 척
+  - 웃긴 장면
+  - 너스레
+  - 사소한 일
+  - 경고문
+  - 반어법
+  - 웃긴 장면에 진지한 척
+  - 패러디
+  - 합성
+  - 점잖은 척
+  - 쓴소리 흉내
+  see:
+  - 진지한 얼굴
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 나루토
+  find:
+  - 웃기는 장면 진지하게
+  - 정색하고 쓴소리
+  - 반어법 자막
+  - 웃으면 안 되는 장면
+  - 웃을 일 아님
+  - 정색 문장
+  - 진지충 척
+  - 진지하게 훈계
+variants:
+- text: 유머로 소비될 장면 아니에요
+  note: '밈뉴스: 말끝을 바꾼 변형'
+  src: https://www.memenews.kr/memes/31
+  text_en: This isn't a scene to be consumed as humor
+  note_en: 'Meme News: variant with the ending changed'
+- text: 유머로 소비될 장면이 아닙니다
+  note: YTN 2026-10-30 영상 기사 제목으로 쓰임(곰 영상 소개)
+  src: https://www.ytn.co.kr/_ln/0519_202610300845550003
+  best: true
+  text_en: This is not a scene to be consumed as humor
+  note_en: YTN video headline, 2026-10-30 (a bear video)
+- text: 밈으로 소비될 장면이 아닙니다
+  note: 변형 목록
+  src: https://namu.wiki/w/%EC%9B%83%EC%9D%8C%EC%9C%BC%EB%A1%9C%20%EC%86%8C%EB%B9%84%EB%90%A0%20%EC%9E%A5%EB%A9%B4%EC%9D%B4%20%EC%95%84%EB%8B%99%EB%8B%88%EB%8B%A4
+  use: false

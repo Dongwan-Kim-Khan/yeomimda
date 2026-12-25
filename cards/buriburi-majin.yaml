@@ -1,0 +1,116 @@
+id: buriburi-majin
+name:
+  ko: 부리부리 마신 소환 춤
+  en: Buriburi Majin Summoning Dance
+aliases:
+- 부리부리 마인 소환 춤
+kind: scene
+origin:
+  region: kr
+  source: '극장판 짱구는 못말려: 부리부리 왕국의 보물 (1994)'
+  year: 1994
+  who: 미스터 허브
+  line: null
+  look: 흰 정장을 입은 남자가 작은 항아리 앞에서 팔다리를 꺾으며 괴상한 춤을 추는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EA%B7%B9%EC%9E%A5%ED%8C%90%20%EC%A7%B1%EA%B5%AC%EB%8A%94%20%EB%AA%BB%EB%A7%90%EB%A0%A4:%20%EB%B6%80%EB%A6%AC%EB%B6%80%EB%A6%AC%20%EC%99%95%EA%B5%AD%EC%9D%98%20%EB%B3%B4%EB%AC%BC
+  src2: https://namu.wiki/w/%EB%B6%80%EB%A6%AC%EB%B6%80%EB%A6%AC%20%EB%A7%88%EC%9D%B8
+fetch:
+  query:
+  - 부리부리 마신 소환 춤
+  - 부리부리 왕국의 보물 춤
+  urls:
+  - url: https://www.youtube.com/watch?v=pc35ohhKITs
+    start: '0:08.5'
+    end: '0:16.5'
+    note: 미스터 허브가 항아리 앞에서 부리부리 마신 소환 춤을 추는 장면
+  local: null
+meaning: 항아리 마신을 부르기 위해 진지하게 추는 괴상한 춤
+explain: '〈극장판 짱구는 못말려: 부리부리 왕국의 보물〉에서 항아리에 봉인된 마신을 불러내려고 추는 괴상한 춤이다. 2020년 코로나19 시기에 극장판이 다시 주목받으면서 따라 추는 영상이 틱톡·유튜브·인스타그램에
+  퍼졌다. 뭔가를 간절히 바라며 소환하듯 춤출 때 쓴다.'
+meaning_en: An absurd, overly serious summoning dance performed in front of a jar in the 1994 Crayon Shin-chan movie.
+emotion:
+- 황당
+- 웃김
+- 과장
+use_when:
+- 가챠 뽑기 직전에 대박이 뜨길 간절히 빌 때
+- 공강이나 휴강 공지가 올라오길 기원할 때
+- 친구 모임 장기자랑에서 망가지는 춤이 필요할 때
+- 배달 음식이 빨리 오길 기다리며 뻘짓할 때
+use_when_en:
+- When praying for a lucky pull before opening a gacha box
+- When hoping a class gets canceled
+- When you need a goofy dance for a talent show
+- When killing time impatiently waiting for food delivery
+avoid:
+- 진지한 종교·의식 관련 영상
+- 저작권 허가 없는 공식 광고에 극장판 화면 넣기
+avoid_en:
+- Serious religious or ceremonial videos
+- Using movie footage in official ads without permission
+swap:
+  keep:
+  - 진지한 표정
+  - 작은 대상을 앞에 두고 꺾는 동작
+  change:
+  - 소환하려는 대상
+  - 배경 음악
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 8초 정도 동작 전체를 그대로 쓰되, 뽑기 화면이나 대상 사진을 앞에 겹치면 잘 살아난다.
+  example:
+    situation: 전설 등급 아이템 뽑기 버튼 누르기 직전
+    text: 제발 떠라... (부리부리 마신 소환 춤)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 극장판 애니메이션 장면이라 저작권은 제작사와 배급사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 미스터 허브
+  works:
+  - '극장판 짱구는 못말려: 부리부리 왕국의 보물'
+  situations:
+  - 기원
+  - 장기자랑
+  - 뻘짓
+  - 뽑기
+  see:
+  - 흰 정장
+  - 항아리
+  - 괴상한 춤
+  - 애니메이션
+  topic:
+  - 애니·만화
+  - 춤
+  - 영화
+  - 일본 밈
+  - 틱톡 챌린지
+  from:
+  - 짱구는 못말려
+  - '극장판 짱구는 못말려: 부리부리 왕국의 보물'
+  find:
+  - 짱구 항아리 앞에서 추는 춤
+  - 흰 양복 아저씨 소환춤
+  - 돼지 항아리 춤
+  - 부리부리 마인 춤
+variants:
+- text: 메이플 김창섭 원기 소환 춤
+  note: 게임 이용자들이 운영진을 부르는 패러디 영상 제목
+  src: https://www.youtube.com/watch?v=fSC_GmWYigo
+  text_en: MapleStory summoning dance parody
+  note_en: Title of a fan parody video invoking game directors

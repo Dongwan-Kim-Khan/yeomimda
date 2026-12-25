@@ -1,0 +1,113 @@
+id: jeeohago-sipje
+name:
+  ko: 호로화 제어하고 싶제?
+  en: Wanna control your Hollowfication?
+aliases:
+- 제어하고 싶제
+- 오니화 제어하고 싶제?
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 만화 갤러리 게시글 (〈블리치〉·〈귀멸의 칼날〉 합성)
+  year: 2020
+  who: 히라코 신지 (합성 밈)
+  line: 호로화 제어하고 싶제?
+  look: 쓰러진 이치고를 내려다보는 히라코 신지 만화 컷에 사투리 대사를 입힌 짤
+  verified: web
+  src: https://namu.wiki/w/%ED%98%B8%EB%A1%9C%ED%99%94%20%EC%A0%9C%EC%96%B4%ED%95%98%EA%B3%A0%20%EC%8B%B6%EC%A0%9C
+  src2: https://m.ruliweb.com/community/board/300143/read/69175909
+fetch:
+  query:
+  - 호로화 제어하고 싶제
+  - 오니화 제어하고 싶제
+  urls: []
+  local: null
+meaning: 폭주를 다스리고 싶냐고 놀리는 가짜 명대사
+explain: 만화 〈블리치〉의 히라코 신지 대사처럼 퍼진 밈이다. 사실 원작에는 없는 말이고, 2020년 〈귀멸의 칼날〉 완결 무렵 주인공이 오니가 된 전개를 두고 커뮤니티에서 '오니화 제어하고 싶제?'라고
+  합성해 놀린 글이 시초다. 무언가가 폭주하거나 본능을 억누르기 힘든 상황에 '○○화 제어하고 싶제?'로 바꿔 쓸 때 쓴다.
+meaning_en: A fake manga quote from Bleach, actually coined in a 2020 Demon Slayer joke post, used to tease someone
+  struggling to control an urge or berserk mode.
+emotion:
+- 조롱
+- 놀림
+- 웃김
+- 덕질
+use_when:
+- 시험 전날인데 밤새 게임이 하고 싶어 못 참을 때
+- 다이어트 중에 야식 생각이 계속 올라올 때
+- 월급날 다음 날 지갑을 열고 싶어 손이 떨릴 때
+- 친구 캐릭터가 게임에서 폭주 상태로 변신했을 때
+- 팀 프로젝트에서 참다가 한마디 터지기 직전일 때
+use_when_en:
+- When you can't resist gaming the night before an exam
+- When late-night cravings hit hard during a diet
+- When your hand twitches to spend right after payday
+- When a friend's game character goes into berserk mode
+- When you're about to snap during a group project
+avoid:
+- 실제 원작 대사 인용으로 쓰기
+- 정신 질환이나 실제 폭주 사건을 놀리는 영상
+avoid_en:
+- Quoting it as an actual line from the original manga
+- Mocking real mental health crises or violent outbursts
+swap:
+  keep:
+  - '''○○화 제어하고 싶제?'' 어투'
+  - 능청스럽게 내려다보는 구도
+  change:
+  - '''호로'' 자리에 들어가는 폭주 대상'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 폭주하는 대상이나 참는 장면에 자막으로 2초쯤 띄운다. 사투리 억양으로 읽으면 맛이 산다.
+  example:
+    situation: 알바 마감 직전 배고픔을 참는 나에게 친구가 보낼 때
+    text: 야식화 제어하고 싶제?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 만화 원작 컷을 합성한 밈이라 원본 그림은 저작권이 출판사와 작가에게 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 블리치
+  - 귀멸의 칼날
+  situations:
+  - 유혹
+  - 폭주
+  - 각성
+  - 참기
+  see:
+  - 만화 컷
+  - 남자
+  - 사투리 자막
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 블리치
+  - 귀멸의 칼날
+  find:
+  - 블리치 원작에 없는 대사
+  - 사투리로 제어하고 싶냐고 묻는 짤
+  - 히라코 신지 가짜 대사
+  - 오니화 제어하고 싶제
+  - 만델라 효과 만화 대사
+variants:
+- text: 니는 이쪽이여 탄지로. 오니화 제어하고 싶제?
+  note: 밈의 시초가 된 디시인사이드 만화 갤러리 게시글 문구
+  src: https://gall.dcinside.com/board/view/?id=comic_new2&no=3307828
+  text_en: You're one of us now, Tanjiro. Wanna control your demonization?
+  note_en: Original DC Inside comics gallery post that started the meme

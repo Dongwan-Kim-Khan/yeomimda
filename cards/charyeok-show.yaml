@@ -1,0 +1,108 @@
+id: charyeok-show
+name:
+  ko: 차력쇼
+  en: Carrying it all like a strongman act
+aliases:
+- 연기 차력쇼
+- 혼자 차력쇼
+- 성대 차력쇼
+kind: line
+origin:
+  region: kr
+  source: 게임·스포츠·드라마 감상에서 쓰는 은어
+  year: null
+  who: ''
+  line: 차력쇼
+  look: (말 밈) 나쁜 조건에서 한 명이 힘으로 결과를 만들어 낼 때 붙이는 말
+  verified: web
+  src: https://namu.wiki/w/%EC%B0%A8%EB%A0%A5%EC%87%BC
+  src2: https://biz.chosun.com/entertainment/enter_general/2024/07/03/6OVDGXCZOMN2AOV6KDHHV66VKM/
+fetch:
+  query:
+  - 연기 차력쇼
+  - 차력쇼 뜻
+  urls: []
+  local: null
+meaning: 나쁜 조건에서 혼자 힘으로 결과를 끌어내는 것
+explain: 원래 힘을 뽐내는 공연을 뜻하는 말. 게임이나 경기에서 약한 조합·불리한 조건으로 애써 이길 때, 작품은 별로인데 배우 연기로 버틸 때 쓴다. 남이 혼자 다 해내는 걸 감탄하거나 안쓰러워할
+  때 쓴다.
+meaning_en: Slang for squeezing out a result by sheer individual effort despite bad conditions.
+emotion:
+- 감탄
+- 안쓰러움
+use_when:
+- 팀플에서 한 명이 자료 조사부터 발표까지 다 했을 때
+- 약한 캐릭터만 골라 놓고도 한 판을 겨우 이겼을 때
+- 알바생 혼자 점심 피크를 버텨 냈을 때
+- 대본은 뻔한데 배우 연기 때문에 끝까지 봤을 때
+- 친구가 노래방에서 초고음 곡을 혼자 완창했을 때
+use_when_en:
+- When one person does the whole group project
+- When you barely win with the weakest characters
+- When one part-timer survives the lunch rush alone
+- When great acting keeps you watching a dull script
+- When a friend nails a very high song at karaoke alone
+avoid:
+- 다 같이 한 일을 한 사람 공으로만 돌릴 때
+- 무리하게 혼자 일하다 다치거나 쓰러진 상황
+avoid_en:
+- Crediting one person for team work
+- When someone got hurt from overworking alone
+swap:
+  keep:
+  - '''차력쇼'' 낱말'
+  change:
+  - 앞에 붙는 말(연기, 성대, 혼자)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 혼자 다 해내는 장면을 빨리 감기로 보여 주고 '차력쇼' 자막을 크게 얹는다.
+  example:
+    situation: 팀플 발표 전날 혼자 PPT 50장을 만든 조원을 볼 때
+    text: 오늘도 조장의 차력쇼
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 말만 쓰는 밈이에요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 혼자 캐리
+  - 불리한 조건
+  - 팀플
+  - 연기 감상
+  see:
+  - 힘쓰기
+  - 게임
+  - 무대
+  topic:
+  - 게임
+  - 스포츠
+  - 줄임말·신조어
+  - 인터넷 문화
+  from:
+  - 게임 커뮤니티
+  find:
+  - 혼자 다 하는 것
+  - 혼자 캐리하는 거 부르는 말
+  - 배우가 멱살 잡고 끌고 가는
+  - 딸깍의 반대말
+variants:
+- text: 연기 차력쇼
+  note: 드라마 제작발표회 기사 제목
+  src: https://biz.chosun.com/entertainment/enter_general/2024/07/03/6OVDGXCZOMN2AOV6KDHHV66VKM/
+  text_en: An acting strongman show
+  note_en: Headline about a drama press event

@@ -1,0 +1,125 @@
+id: polaretti
+name:
+  ko: 폴라레티
+  en: null
+aliases:
+- 폴라레티송
+- 폴라레티 CM송
+- 포포포포폴라레티
+- 귀벌레
+kind: sound
+origin:
+  region: kr
+  source: 이탈리아산 펜슬형 빙과 폴라레티의 CM송 '포~포 포포폴라레티!', 2024-06 중순부터 숏폼에서 역주행
+  note: 유행한 것은 빙과 자체보다 광고 노래였다.
+  year: 2024
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/111
+fetch:
+  query:
+  - 폴라레티
+  urls:
+  - url: https://www.youtube.com/watch?v=gs_mvclnnSQ
+    start: '0:00.0'
+    end: '0:02.5'
+    note: 'dolfin_ap(공식) — 돌핀(dolfin) 쪽 채널 ''Polaretti TV spot (폴라레티)''. instablank(2026-07-10): 이탈리아산 펜슬형 빙과, 광고
+      CM송이 2024-06 중순부터 숏폼에서 역주행, 의미 없는 ''귀벌레'' 밈.'
+  - url: https://www.youtube.com/watch?v=Uj7NUY_HIZ8
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=m_SYYj2LSVU
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 이탈리아 빙과 광고 노래로 노는 밈
+explain: 폴라레티는 이탈리아산 짜 먹는 빙과인데, 제품 이름을 되풀이하는 광고 노래가 2024년 6월 숏폼에서 뒤늦게 떴다. 별 뜻 없이 자꾸 귀에 맴도는 것이 재미다. 노래가 머릿속에서 안 떠날
+  때나 신나는 여름 장면에 깔 때 쓴다.
+meaning_en: Italian ice-pop ad whose catchy jingle went viral again on short-form.
+emotion:
+- 중독
+- 코믹
+use_when:
+- 편의점 냉동고를 열자 신나는 노래가 떠오를 때
+- 더운 날 아이스크림 한 입에 기분이 좋아질 때
+- 한 번 들은 광고 노래가 하루 종일 맴돌 때
+- 친구 앞에서 괜히 '포포포'를 반복해 옮겨 붙일 때
+use_when_en:
+- When a bouncy jingle pops into your head at the freezer
+- When one bite of ice cream on a hot day lifts your mood
+- When an ad song loops in your head all day
+- When you keep singing it just to infect a friend
+avoid:
+- 곡 원본을 길게 깔기(광고 음원 저작권)
+- 광고처럼 보이게 특정 브랜드를 홍보하기
+- 학교·공모전 제출 영상
+avoid_en:
+- Playing the original song for long (ad music copyright)
+- Promoting a specific brand so that it looks like an ad
+- School or contest submission videos
+swap:
+  keep: []
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 아이스크림을 꺼내는 순간부터 CM송을 깔고, 이름이 반복되는 박자에 맞춰 '포포포' 글자를 하나씩 늘려 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2024-6
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 폴라레티 TV 광고(CM송)
+  situations:
+  - 광고 노래
+  - 귀벌레
+  - 중독
+  - 역주행
+  - 아이스크림
+  - 숏폼 BGM
+  - 여름
+  see:
+  - 아이스크림
+  - 빙과
+  topic:
+  - 광고
+  - 노래
+  - 음식
+  find:
+  - 이탈리아 아이스크림
+  - CM송
+  - 귀에 맴도는 노래
+  - 광고 노래 역주행
+  - 펜슬 아이스바
+  - 중독성 광고음
+  - 빙과 광고
+  - 포포포
+variants:
+- text: '[병맛더빙] 포포포 폴라레티 그시절 탕후루'
+  note: 폴라레티를 옛날 탕후루로 비유한 병맛 더빙 쇼츠 제목
+  src: https://www.youtube.com/shorts/y5fJshAwIbs
+  best: true
+  text_en: '[Silly dub] Po-po-po Polaretti, the tanghulu of back then'
+  note_en: 'Shorts title: silly dub likening Polaretti to old-time tanghulu'
+- text: '[85만뷰] 폴라레티 거꾸로 하면 생기는일 #폴라레티  #거꾸로 #웃긴영상'
+  note: CM송을 거꾸로 튼 쇼츠 제목
+  src: https://www.youtube.com/shorts/Oob1fkrQdwo
+  text_en: '[850K views] What happens when you play 폴라레티 (Polaretti) backwards #funny'
+  note_en: Shorts title playing the ad jingle in reverse

@@ -1,0 +1,109 @@
+id: skill-issue
+name:
+  ko: 스킬 이슈
+  en: Skill Issue
+aliases:
+- Skill issue
+- 실력 문제
+- 스킬이슈
+kind: line
+origin:
+  region: global
+  source: 로블록스·트위터·레딧 게이머 커뮤니티
+  year: 2020
+  who: null
+  line: Skill issue
+  look: 실패·억울한 사연 밑에 시크하게 한 단어로 박히는 댓글·도장 자막.
+  verified: web
+  src: https://arca.live/b/gaijin/61431704
+  src2: https://www.reddit.com/r/geometrydash/comments/r4lmx0/what_does_skill_issue_mean/?tl=ko
+fetch:
+  query:
+  - skill issue meme
+  - 스킬 이슈 뜻
+  urls: []
+  local: null
+meaning: 그건 네 실력 문제라고 놀리는 말
+explain: 게이머들이 쓰던 영어 표현으로, 버그나 운을 탓하는 사람에게 '그냥 네가 못한 것'이라고 한 단어로 받아치는 말이다. 친구끼리 장난으로도, 자신을 놀릴 때도 쓴다. 다만 모르는 사람에게는
+  싸움이 날 수 있다. 실패 핑계를 끊을 때 쓴다.
+meaning_en: Teasing that the problem is just your lack of skill
+emotion:
+- 조롱
+- 능청
+- 자조
+use_when:
+- 게임에서 지고 마우스 탓을 하는 친구에게 한마디 할 때
+- 계란프라이를 또 태우고 프라이팬을 탓할 때
+- 후진 주차를 다섯 번 만에 실패하고 주차장이 좁다고 할 때
+- 세미콜론 하나를 못 찾아 새벽까지 헤맨 나를 자책할 때
+use_when_en:
+- When a friend blames the mouse after losing
+- When you burn another egg and blame the pan
+- When your fifth parking attempt fails and you blame the lot
+- When you lose a night to one missing semicolon
+avoid:
+- 타인의 심각한 불운·질병·실직에 냉소적으로 붙이기
+avoid_en:
+- Coldly attaching it to someone's serious bad luck, illness or job loss
+swap:
+  keep:
+  - 진지한 위로 대신 툭 던지는 건조한 톤
+  change:
+  - 실수 자조로 본인에게 쓰면 유쾌하게 순화됨
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 긴 변명 자막이 다 나온 뒤 그 아래에 작은 흰 글씨 'skill issue' 한 줄을 툭 단다.
+  example:
+    situation: 3시간 동안 찾아 헤맨 버그 원인이 오타 한 글자
+    text: 이건 진짜 내 스킬 이슈임
+    situation_en: A 3-hour bug hunt; the cause was a one-letter typo
+    text_en: This really is my skill issue
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2020-09
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 실수
+  - 자조
+  - 오타
+  - 손해
+  - 비교
+  topic:
+  - 게임
+  - 인터넷 문화
+  - 말투·대사
+  find:
+  - 네 실력 탓
+  - 약 올리는 댓글
+  - 실력이 문제
+  - 한 단어 댓글
+  - 운 탓 아님
+  - 게이머 말투
+  - 자조하는 말
+variants:
+- text: 내 1800엔 돌려줘(스킬이슈)
+  note: 루리웹 유머 게시판 글 본문. 공 던지기 뽑기에 돈만 쓰고 실패한 뒤 자기 실력 탓이라고 자조
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/77554809
+  best: true
+  text_en: Give me back my 1,800 yen (skill issue)
+  note_en: Ruliweb post; failed a ball-toss prize game, blames own skill
+- text: 이거는 스킬 이슈 같은디 살앗을수도 있었갯는데?
+  note: 루리웹 롤(LoL) 글 댓글. 죽은 장면을 보고 실력 문제라고 놀림
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/77692600
+  text_en: This looks like a 스킬 이슈 (skill issue) — you could've survived?
+  note_en: 'Ruliweb LoL comment: teasing a death as lack of skill'

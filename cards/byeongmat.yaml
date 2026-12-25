@@ -1,0 +1,107 @@
+id: byeongmat
+name:
+  ko: 병맛
+  en: Byeong-mat (Absurd, so-bad-it's-funny humor)
+aliases:
+- 병맛 코드
+- 병맛 감성
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 카툰연재 갤러리
+  year: null
+  who: null
+  line: 병맛
+  look: 조잡한 그림체나 뜬금없는 전개에서 묘하게 터지는 웃음
+  verified: web
+  src: https://namu.wiki/w/%EB%B3%91%EB%A7%9B
+  src2: https://librewiki.net/wiki/%EB%B3%91%EB%A7%9B
+fetch:
+  query:
+  - 병맛 뜻
+  - 병맛 유래
+  urls: []
+  local: null
+meaning: 어이없고 맥락 없지만 묘하게 웃긴 느낌이나 개그 코드
+explain: 디시인사이드의 카툰연재 게시판 쪽에서 엉성하고 황당한 아마추어 만화를 가리키던 비속어 준말에서 출발했다. 개연성이 무너지고 뜬금없는 전개가 웃음을 주는 만화·영상·밈의 성격으로 자리 잡았다.
+  황당하지만 계속 보게 되는 어설픈 콘텐츠를 표현할 때 쓴다.
+meaning_en: Internet slang describing absurd, incoherent, or crudely made humor that loops back around to being
+  hilarious. It grew out of DC Inside webcomics.
+emotion:
+- 황당
+- 웃김
+- 어이없음
+use_when:
+- 설명 없는 저화질 합성 영상이 어이없이 웃겨서 자꾸 돌려 볼 때
+- 멀쩡하게 시작하다가 결말이 갑자기 산으로 가는 웹툰을 볼 때
+- 친구끼리 대충 만든 발표 표지가 오히려 큰 웃음을 줬을 때
+- 진지한 광고인 줄 알았는데 끝 문장이 황당한 말장난일 때
+use_when_en:
+- When a clunky, context-free edit makes you laugh so hard you replay it
+- When a webtoon starts normal and suddenly swerves into nonsense
+- When a sloppily thrown-together slide cover gets the biggest laugh
+- When a serious-looking ad ends with a totally absurd pun
+avoid:
+- 어린이 대상 콘텐츠나 공공 기관 공식 안내 문구
+- 누군가의 서툰 결과물을 모욕하거나 깎아내리는 말투
+avoid_en:
+- Kids' content or official public-institution announcements
+- Insulting someone's honest effort or clumsy work as a put-down
+swap:
+  keep:
+  - 상식 비틀기와 뜬금없는 전개
+  change:
+  - 적용 대상(만화, 영상, 광고, 표지 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 욕에서 온 말이라 공식 자막에는 '황당 개그'나 'B급 감성'으로 바꿔 써도 뜻이 통한다.
+  example:
+    situation: 조별 과제 참고용으로 찾은 홍보 영상이 너무 황당해서 다 같이 웃었을 때
+    text: 이거 왜 이렇게 병맛인데 끝까지 보게 되냐
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 장애 비하 욕설로 들리는 ‘병신’에서 온 말이라 공적인 자리나 어린 시청자 대상 영상에서는 쓰지 않는 편이 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 개그
+  - 영상 감상
+  - 황당한 결말
+  - 만화
+  see:
+  - 엉성한 그림
+  - 갑작스러운 전개
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 애니·만화
+  - 코미디
+  from:
+  - 디시인사이드 카툰연재 갤러리
+  find:
+  - 어이없는데 웃긴 감성 부르는 말
+  - 맥락 없는 개그 만화 장르 이름
+  - 기승전병에서 병이 뜻하는 말
+  - 엉성한데 중독성 있는 밈 표현
+  - 황당하게 끝나는 코미디 코드
+variants:
+- text: 기승전병
+  note: 기승전결의 마지막 '결' 대신 엉뚱한 결말이 나오는 전개를 비꼰 말
+  src: https://namu.wiki/w/%EB%B3%91%EB%A7%9B
+  text_en: Gi-seung-jeon-byeong (absurd plot twist ending)
+  note_en: Wordplay on the four-act structure swapping the ending for nonsense

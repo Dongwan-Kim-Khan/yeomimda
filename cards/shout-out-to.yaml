@@ -1,0 +1,103 @@
+id: shout-out-to
+name:
+  ko: 샤라웃 투
+  en: Shout-out to
+aliases:
+- 샤라웃
+- shout out to
+- shout-out
+- 샤라웃하다
+kind: line
+origin:
+  region: global
+  source: 영어권 힙합 문화 표현 'shout out to'
+  year: null
+  who: 힙합 아티스트·대중 일반
+  line: 샤라웃 투 ○○
+  look: (말·자막으로 쓰는 유행 표현)
+  verified: web
+  src: https://namu.wiki/w/%EC%83%A4%EB%9D%BC%EC%9B%83
+  src2: https://www.sedaily.com/article/13826468
+fetch:
+  query:
+  - 샤라웃 뜻
+  - 샤라웃 투
+  urls: []
+  local: null
+meaning: 특정 사람·브랜드·물건에 공개적으로 고마움이나 존경을 전하는 말
+explain: 영어 'shout out to ~'를 소리 나는 대로 옮긴 말이다. 래퍼들이 가사에서 존경하거나 기억하는 사람의 이름을 부르던 표현이 국내에도 퍼졌다. 고마운 일이 있거나 존경하는 사람을
+  공개적으로 언급하고 소개할 때 쓴다.
+meaning_en: Korean phonetic borrowing of English 'shout out to,' originating in hip-hop and award speeches, now
+  used casually to thank or hype up friends, brands, coffee, or yourself.
+emotion:
+- 감사
+- 응원
+- 유쾌함
+use_when:
+- 밤샘 과제 중 버티게 해 준 편의점 아메리카노에 고마움을 올릴 때
+- 여행 브이로그 끝 자막에 사진 잘 찍어 준 친구 이름을 크게 박을 때
+- 생일·합격 후기 글에서 도와준 가족과 동기들을 한 줄씩 언급할 때
+- 결국 모든 일을 해낸 나 자신에게 셀프 칭찬 캡션을 달 때
+use_when_en:
+- When thanking convenience-store iced coffee for keeping you alive during an all-nighter
+- When crediting the friend who took all your travel photos at the end of a vlog
+- When giving a quick thanks to family and classmates in a milestone post
+- When jokingly giving yourself a shout-out for surviving a brutal week
+avoid:
+- 격식을 갖춰야 하는 공식 감사장·비즈니스 이메일
+- 비꼬려는 의도로 원치 않는 사람을 공개 언급하는 상황
+avoid_en:
+- Formal business emails or official thank-you letters
+- Publicly tagging someone sarcastically against their wishes
+swap:
+  keep:
+  - '''샤라웃 투 + 대상'' 어순'
+  change:
+  - 고맙거나 언급하고 싶은 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 영상 끝 엔딩 크레딧이나 자막 한 줄에 가볍게 넣으면 깔끔하다.
+  example:
+    situation: 마감 10분 전 오류를 고쳐 준 친구에게 인스타 스토리를 올릴 때
+    text: 샤라웃 투 내 구세주 친구
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 일상에서 널리 쓰는 영어식 표현이라 따로 저작권 문제가 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 감사 인사
+  - 칭찬
+  - 언급
+  - 셀프 응원
+  see:
+  - 자막
+  - 엔딩 크레딧
+  - 감사 멘트
+  topic:
+  - 영어권 밈
+  - 노래
+  - 말투·대사
+  - 줄임말·신조어
+  from:
+  - 힙합
+  find:
+  - 힙합 감사 표현
+  - 리스펙 비슷한 말
+  - 유명인이 언급해 준 것
+  - 고맙다고 크게 외치는 영어

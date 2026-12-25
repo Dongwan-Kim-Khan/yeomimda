@@ -1,0 +1,108 @@
+id: naljo-seondong
+name:
+  ko: 선동과 날조로 승부하자
+  en: Let's fight fairly with agitation and fabrication
+aliases:
+- 선동과 날조로 승부한다
+- 선날승
+- 비겁하게 팩트 가져오지 말고
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 등 국내 커뮤니티 반어법 유행어
+  year: null
+  who: null
+  line: 비겁하게 팩트 가져오지 말고, 정정당당하게 선동과 날조로 승부하자!
+  look: 논쟁 중 사실 근거가 나왔을 때 붙이는 반어법 대사·자막
+  verified: web
+  src: https://namu.wiki/w/%ED%8C%A9%ED%8A%B8%ED%8F%AD%EB%A0%A5
+  src2: https://www.mediaus.co.kr/news/curationView.html?idxno=308247
+fetch:
+  query:
+  - 선동과 날조로 승부하자
+  - 선날승 뜻
+  urls: []
+  local: null
+meaning: 팩트에 밀린 쪽이 억지 부리는 모습을 비꼬는 반어 농담
+explain: '''비겁하게 팩트 가져오지 말고 정정당당하게 선동과 날조로 승부하자''는 반어법 유행어로 ''선날승''이라고도 한다. 진짜로 거짓말하자는 뜻이 아니다. 사실 앞에서 꼼짝 못 하게 된
+  상황이나 그런 사람을 놀릴 때 쓴다.'
+meaning_en: An ironic joke mocking the side that keeps insisting after being beaten by facts.
+emotion:
+- 비꼼
+- 웃김
+- 당황
+use_when:
+- 내기나 게임 논쟁에서 친구가 기록 캡처를 꺼내 반박할 수 없을 때
+- 내가 근거 없이 우기다가 통계 자료를 보고 장난스럽게 항복할 때
+- 스포츠 팬들이 팀 성적표를 보고 현실을 부정하며 농담할 때
+- SNS에서 과장된 소문이 사실 확인으로 바로 깨졌을 때
+use_when_en:
+- When a friend whips out receipts and wins an argument outright
+- Playfully surrendering after getting disproven by real stats
+- Sports fans joking in denial when looking at dismal standings
+- When an exaggerated rumor gets debunked immediately online
+avoid:
+- 실제 허위사실 유포·가짜뉴스 논란이 걸린 진지한 보도
+- 선거·정당 비방 등 갈등이 큰 정치 게시물
+avoid_en:
+- Serious news coverage of real disinformation or defamation cases
+- Polarizing election or partisan attack posts
+swap:
+  keep:
+  - 비겁한 팩트 대 정정당당한 선동·날조라는 거꾸로 비유
+  change:
+  - 팩트 자리에 들어갈 증거·기록·통계
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 증거 캡처를 띄운 뒤 0.5초 정적을 두고 자막으로 넣으면 반어법이 잘 읽힌다.
+  example:
+    situation: 친구가 지난주 카톡 캡처를 들고 와 내 말을 뒤집었을 때
+    text: 비겁하게 팩트 가져오지 말고 선동과 날조로 승부하자
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 말뿐인 인터넷 유행어라 괜찮지만 정치 갈등이나 실제 허위사실 다툼에는 쓰지 않는 게 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 논쟁
+  - 팩트폭력
+  - 말싸움
+  - 반박 불가
+  see:
+  - 자막
+  - 대화 캡처
+  - 글자
+  topic:
+  - 말투·대사
+  - 인터넷 문화
+  - 줄임말·신조어
+  - 비교·대결
+  from:
+  - 디시인사이드
+  - 한국 인터넷 커뮤니티
+  find:
+  - 선날승
+  - 비겁하게 팩트 들고 오다니
+  - SNS 선동과 날조
+  - 팩트에 밀렸을 때 쓰는 드립
+variants:
+- text: SNS(선동과 날조로 승부하자)
+  note: SNS의 앞글자에 맞춘 말장난
+  src: https://namu.wiki/w/%ED%8C%A9%ED%8A%B8%ED%8F%AD%EB%A0%A5
+  text_en: SNS (Fight with agitation and fabrication)
+  note_en: A Korean backronym matching the letters S, N, S.

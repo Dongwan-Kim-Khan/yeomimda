@@ -1,0 +1,99 @@
+id: nal-mullo-boji
+name:
+  ko: 날 물로 보지 마
+  en: Don't take me for plain water
+aliases:
+- 2% 부족할 때 날 물로 보지 마
+kind: line
+origin:
+  region: kr
+  source: 롯데칠성음료 2% 부족할 때 광고
+  year: 1999
+  who: 광고 출연자
+  line: 날 물로 보지 마
+  look: '''날 물로 보지 마''라는 문구를 내건 〈2% 부족할 때〉 음료 광고'
+  verified: web
+  src: https://www.mk.co.kr/news/all/3422270
+  src2: https://namu.wiki/w/2%25%20%EB%B6%80%EC%A1%B1%ED%95%A0%20%EB%95%8C
+fetch:
+  query:
+  - 2% 부족할 때 날 물로 보지 마 광고
+  urls: []
+  local: null
+meaning: 나를 만만하게 보지 말라는 말장난
+explain: 1999년에 나온 롯데칠성 음료 〈2% 부족할 때〉 광고 시리즈의 유행어다. 물처럼 맑은 음료에 '물로 보다(만만하게 보다)'라는 말을 겹친 말장난이다. 겉모습만 보고 얕보는 사람에게
+  능청스럽게 받아칠 때 쓴다.
+meaning_en: A punny warning not to take me for a pushover.
+emotion:
+- 당당함
+- 경고
+- 말장난
+use_when:
+- 만만하게 보던 막내 알바생이 피크 타임 주문을 혼자 완벽히 쳐 낼 때
+- 조용한 신입이나 후배가 게임·노래방에서 반전 실력을 꺼낼 때
+- 순해 보이는 음식이나 술이 생각보다 훨씬 맵거나 독할 때
+- 체구가 작다고 얕보는 친구에게 승부를 걸기 직전
+use_when_en:
+- When the quiet rookie part-timer handles a dinner rush solo like a pro
+- When a shy friend pulls off a surprise win at karaoke or gaming
+- When a clear broth or drink turns out way spicier or stronger than it looks
+- Right before challenging a friend who underestimated your skill
+avoid:
+- 진지한 위협이나 직장 내 갈등을 부추기는 발언
+- 옛 광고 영상을 허가 없이 브랜드 콘텐츠에 삽입하기
+avoid_en:
+- Real threats or escalating workplace conflict
+- Dropping vintage commercial footage into branded content without permission
+swap:
+  keep:
+  - 물이라는 말의 이중 뜻
+  - 당당한 반말 경고 투
+  change:
+  - 말하는 사람의 정체
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 얌전한 첫인상에서 매운맛·반전 실력으로 넘어가는 컷 직전에 자막을 꽂아 준다.
+  example:
+    situation: 투명해서 순할 줄 알았던 국물이 청양고추 폭탄일 때
+    text: 날 물로 보지 마
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 문구만 농담으로 쓰기는 편하지만, 원본 광고 영상은 롯데칠성음료에 권리가 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 2% 부족할 때
+  situations:
+  - 반전
+  - 자존심
+  - 실력
+  - 말장난
+  see:
+  - 투명한 음료수 병
+  - 음료 광고
+  topic:
+  - 광고
+  - 음식
+  - 말투·대사
+  from:
+  - 2% 부족할 때
+  find:
+  - 이프로 광고 대사
+  - 만만하게 보지 마 말장난
+  - 투명한 음료 광고
+  - 넌 이게 물로 보이니
+  - 난 노는 물이 달라

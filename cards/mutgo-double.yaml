@@ -1,0 +1,131 @@
+id: mutgo-double
+name:
+  ko: 묻고 더블로 가
+  en: Bet it all, double
+aliases:
+- 묻고 더블로 가!
+- 곽철용 더블
+- 더블로 가
+- 묻고 더블로 더블로 더블로 가
+kind: line
+origin:
+  region: kr
+  source: 타짜 (영화)
+  year: 2006
+  who: 곽철용(김응수)
+  line: 묻고 더블로 가.
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EA%B3%BD%EC%B2%A0%EC%9A%A9
+  src2: https://www.segye.com/newsView/20260709510190
+fetch:
+  query:
+  - 타짜 묻고 더블로 가 곽철용
+  urls:
+  - url: https://www.youtube.com/watch?v=XsM-QWpDgBg
+    start: '0:18.0'
+    end: '0:22.0'
+    note: 영화 타짜(2006)에서 곽철용이 '묻고 더블로 가!'라고 외치는 장면.
+  local: null
+meaning: 판돈을 걸 듯 판을 키워 밀어붙이자는 말
+explain: 영화 〈타짜〉(2006)에서 곽철용이 한 대사 '묻고 더블로 가'. 판돈을 걸듯 판을 키워 밀어붙이자는 뜻으로, 고민하다 더 크게 지를 때 쓴다.
+meaning_en: '''Let it ride — double it'' — raising the stakes and pushing on like a gambler.'
+emotion:
+- 도박
+- 호기
+- 결단
+use_when:
+- 고민 끝에 더 크게 지르는 장면
+- 업그레이드·추가 결제 개그
+- 치킨을 고민하다 세트를 업그레이드해 버릴 때
+- 쿠폰이 있으니 사이즈업까지 질러 버릴 때
+- 여행 계획에 하루를 더 늘려 질러 버릴 때
+use_when_en:
+- Going even bigger after thinking it over
+- Jokes about upgrades or extra payments
+- When you hesitate on chicken then upgrade to the big set
+- When you have a coupon and go all in on a size-up
+- When you add one more day to your trip plan on impulse
+avoid:
+- 실제 도박·투자를 부추기는 장면에 쓰기
+- 영화 장면을 길게 쓰기(저작권)
+- 대사를 바꿔 쓰기
+avoid_en:
+- Using it on scenes that encourage real gambling or investing
+- Using the movie scene for long (copyright)
+- Rewording the line
+swap:
+  keep:
+  - 대사 그대로
+  change:
+  - 무엇을 더블로 가는지
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 고민하던 끝에 더 크게 지르는 컷 첫 박에 얹는다. 무음.
+  example:
+    situation: 시험 망한 김에 야식
+    text: 묻고 더블로 가.
+    situation_en: Late-night snack since the exam's ruined anyway
+    text_en: Let it ride, double it.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 곽철용
+  - 김응수
+  - 박무석
+  - 고니
+  works:
+  - 타짜
+  situations:
+  - 판돈 올리기
+  - 도박
+  - 올인
+  - 승부수
+  - 배팅
+  - 자신만만
+  - 가즈아
+  see:
+  - 카드
+  - 도박
+  topic:
+  - 영화
+  - 말투·대사
+  - 돈
+  from:
+  - 타짜
+  find:
+  - 판돈 키우기
+  - 도박 대사
+  - 판 크게 가자
+  - 곽철용 대사
+  - 밀어붙이자는 말
+  - 한 번 더 걸기
+  - 승부수
+  - 배팅 올리는 말
+variants:
+- text: 묻고 더블로 더블로 더블로 더블로 더블로 더블로 더블로 더블로 가
+  note: '''더블''을 늘려 쓰는 변형'
+  src: https://namu.wiki/w/%EA%B3%BD%EC%B2%A0%EC%9A%A9
+  best: true
+  text_en: Let it ride and double double double double double double double double it
+  note_en: variant stretching 'double' (image roundup title)
+- text: 곽철용과 더블의 저주
+  note: 짤·영상 모음 제목
+  src: https://namu.wiki/w/%EA%B3%BD%EC%B2%A0%EC%9A%A9
+  use: false

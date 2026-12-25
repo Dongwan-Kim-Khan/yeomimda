@@ -1,0 +1,116 @@
+id: remember-who-you-are
+name:
+  ko: Remember who you are
+  en: Remember Who You Are (Mufasa)
+aliases:
+- 무파사 구름
+- 네 자신이 누구인가를 기억하거라
+- Mufasa in the clouds
+- Mufasa advice
+kind: scene
+origin:
+  region: global
+  source: 라이온 킹 (디즈니 애니메이션, 1994)
+  year: 1994
+  who: 무파사(제임스 얼 존스 목소리)
+  line: Remember who you are.
+  look: 밤하늘 구름 속에서 거대한 무파사 얼굴이 나타나 아래에 선 심바를 내려다보는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%AC%B4%ED%8C%8C%EC%82%AC
+  src2: https://imgflip.com/memetemplate/261284987/Remember-who-you-are
+fetch:
+  query:
+  - Remember who you are Mufasa
+  - Lion King Mufasa clouds
+  - 무파사 기억하거라
+  urls:
+  - url: https://www.youtube.com/watch?v=o6lP7AKRG74
+    start: '2:27.7'
+    end: '2:35.5'
+    note: 구름 속에 나타난 무파사가 심바에게 'Remember who you are'라고 말하는 장면
+  local: null
+meaning: 초심이나 본분을 잊었을 때 하늘에서 꾸짖듯 일깨워 주는 짤
+explain: 1994년 디즈니 애니메이션 〈라이온 킹〉에서 죽은 무파사가 구름 속에 나타나 방황하던 심바에게 '네 자신이 누구인가를 기억하거라'라고 말하는 장면이다. 해외 밈 템플릿에서는 구름 속
+  얼굴이나 상대 자리에 엉뚱한 인물·대상을 합성해, 딴길로 샌 사람에게 정신 차리라고 놀릴 때 쓴다.
+meaning_en: The 1994 Lion King scene where Mufasa's face appears in the clouds to remind Simba who he is, reused
+  as a meme when someone forgets their roots or needs humbling.
+emotion:
+- 비장
+- 엄숙
+- 허탈
+- 웃김
+use_when:
+- 다이어트를 선언한 친구가 야식 치킨을 시키려 할 때
+- 공대생이나 문과생이 전공과 정반대 짓을 하며 해맬 때
+- 게임에서 부계정인 척하다가 본래 티어 버릇이 튀어나왔을 때
+- 옛날 사진이나 일기장을 보며 지금의 나를 반성할 때
+use_when_en:
+- When a friend on a diet is about to order late-night chicken
+- When someone forgets their major or usual role and flails around
+- When your old habits leak out while pretending to be a beginner in a game
+- When looking at old photos or journals and reminding yourself of your roots
+avoid:
+- 실제로 가족을 잃어 슬퍼하는 상황
+- 디즈니 애니메이션 장면을 상업 광고나 공모전에 무단 삽입하기
+avoid_en:
+- Situations involving real grief or losing a parent
+- Inserting the Disney clip directly into commercial ads or contests
+swap:
+  keep:
+  - 밤하늘 구름에서 거대하게 내려다보는 구도
+  - 엄숙한 '기억하라'는 말투
+  change:
+  - 구름 속 얼굴
+  - 잊어버린 정체성·목표
+edit:
+  layout: hero
+  sec: 8.0
+  audio: original
+  note: 2:27.7~2:35.5(7.8초쯤). 첫 문장 'Remember who you are'만 짧게 쓰려면 2:27.7~2:30.9(3.2초)로 자르면 된다.
+  example:
+    situation: 야식 앱을 켠 순간 지난주 헬스장 결제 영수증이 떠올랐을 때
+    text: Remember who you are…
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 디즈니 〈라이온 킹〉 장면이라 영상과 소리 저작권은 디즈니에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 무파사
+  - 심바
+  - 제임스 얼 존스
+  works:
+  - 라이온 킹
+  situations:
+  - 초심
+  - 각성
+  - 일침
+  - 반성
+  see:
+  - 밤하늘
+  - 구름 속 사자
+  - 올려다보는 사자
+  topic:
+  - 영화
+  - 애니·만화
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 라이온 킹
+  find:
+  - 구름 속 사자 아빠
+  - 라이온 킹 밤하늘 장면
+  - 초심 찾으라는 짤
+  - 네가 누군지 기억해

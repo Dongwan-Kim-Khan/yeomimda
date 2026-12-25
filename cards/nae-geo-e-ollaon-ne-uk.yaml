@@ -1,0 +1,125 @@
+id: nae-geo-e-ollaon-ne-uk
+name:
+  ko: 내 거에 올라온 네 욕 볼래?
+  en: Wanna See the Hate on My Post?
+aliases:
+- 내 인스타 올라온 네 욕
+- 박명수 악플 드립
+- 인생라면 박명수 정준하
+- 유산슬 라면
+kind: line
+origin:
+  region: kr
+  source: 놀면 뭐하니? (MBC) 인생라면
+  year: null
+  who: 박명수 (정준하에게)
+  line: 너 댓글 안 보냐? 내 거에 올라온 네 욕 볼래?
+  look: 정준하가 라면 하나 먹고 가냐고 하자 박명수가 응수
+  verified: checked
+  src: https://namu.wiki/w/%EB%82%B4%20%EA%B1%B0%EC%97%90%20%EC%98%AC%EB%9D%BC%EC%98%A8%20%EB%84%A4%20%EC%9A%95%20%EB%B3%BC%EB%9E%98%3F
+fetch:
+  query:
+  - 내 거에 올라온 네 욕 볼래
+  urls:
+  - url: https://www.youtube.com/watch?v=3Z4bYNVBbkE
+    start: '9:11.4'
+    end: '9:18.5'
+    note: '엠뚜루마뚜루 : MBC 공식 종합 채널(공식) — 놀면 뭐하니? 인생라면(2020-02-01) 박명수·정준하 티키타카. ''너 댓글 안 보냐?''로 시작해 ''내 거에 올라온 네 욕
+      볼래?''로 이어짐.'
+  local: null
+meaning: 친한 사이의 독한 농담
+explain: 〈놀면 뭐하니?〉 인생라면 편에서 정준하가 라면 하나 먹고 가냐고 하자 박명수가 받아친 대사. 친한 사이에서 독한 농담으로 맞받을 때 쓴다.
+meaning_en: '"Wanna see the hate about you posted on mine?" — a harsh joke between close friends.'
+emotion:
+- 장난
+- 디스
+use_when:
+- 친한 친구에게 농담으로 디스할 때
+- 친구의 옛 프사를 단톡방에 올리며 반격할 때
+- 농담으로 놀리던 친구에게 증거 사진을 내밀 때
+- 서로 장난으로 디스하다 흑역사를 꺼낼 때
+use_when_en:
+- Jokingly roasting a close friend
+- When you counterattack by posting a friend's old profile pic
+- When you hand over a photo proof to a teasing friend
+- When playful roasting ends with pulling out an embarrassing past
+avoid:
+- 실제 친구 사이를 상하게 하는 진짜 디스
+- MBC 원본을 그대로 쓰기(저작권)
+- 친한 사이가 아닌 사람에게 쓰기
+avoid_en:
+- Real insults that would damage an actual friendship
+- Using the original MBC footage as is (copyright)
+- Saying it to people you aren't close with
+swap:
+  keep:
+  - 티키타카
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 친한 친구 둘이 티키타카하는 컷 위에 대사 그대로, 무음.
+  example:
+    situation: 단짝 친구한테
+    text: 내 거에 올라온 네 욕 볼래?
+    situation_en: To my best friend
+    text_en: Wanna see the trash talk about you posted on mine?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 장면이라 저작권은 방송사와 제작사에 있어요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 박명수
+  - 정준하
+  - 유재석
+  works:
+  - 놀면 뭐하니? 인생라면
+  - 무한도전
+  - 하와 수
+  situations:
+  - 악플
+  - 분량
+  - 티키타카
+  - 핀잔
+  - 친한 사이 독설
+  - 먹방
+  - 예능 애드립
+  see:
+  - 라면
+  - 아저씨
+  topic:
+  - 예능
+  - 친구
+  - 말투·대사
+  from:
+  - 놀면 뭐하니
+  - 무한도전
+  - 놀뭐
+  find:
+  - 악플 보여줄까
+  - 댓글 욕 드립
+  - 독한 농담
+  - 친한 친구끼리 디스
+  - 라면 먹다 싸움
+  - 박명수 드립
+  - 네 욕 올라왔어
+  - 악플 읽기
+variants:
+- text: 라면 또 끓여서 억지로 분량 뽑아야겠냐
+  note: 같은 방송에서 라면을 또 먹으려는 정준하에게 한 박명수 애드립
+  src: https://namu.wiki/w/%EB%82%B4%20%EA%B1%B0%EC%97%90%20%EC%98%AC%EB%9D%BC%EC%98%A8%20%EB%84%A4%20%EC%9A%95%20%EB%B3%BC%EB%9E%98%3F
+  use: false

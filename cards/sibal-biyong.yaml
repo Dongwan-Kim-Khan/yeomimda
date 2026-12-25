@@ -1,0 +1,111 @@
+id: sibal-biyong
+name:
+  ko: 시발비용 (홧김비용)
+  en: Rage-Spending Cost (Sibal Biyong)
+aliases:
+- 홧김비용
+- 스트레스 비용
+kind: line
+origin:
+  source: 트위터 등 SNS 유행어 확산
+  year: 2016
+  who: null
+  line: '시발비용(순화: 홧김비용)'
+  look: 야근·스트레스 직후 치킨·배달·택시를 결제하는 영수증 화면 위에 얹는 자막.
+  verified: web
+  src: https://www.imaeil.com/page/view/2017040309102087043
+  src2: https://www.yeongnam.com/web/view.php?key=20191015.010310811510001
+fetch:
+  query:
+  - 홧김비용 뜻
+  - 시발비용 유래
+  urls: []
+  local: null
+meaning: 스트레스 때문에 홧김에 쓴 돈
+explain: 비속어에 '비용'을 붙인 말로 2016년 가을 무렵 트위터에서 퍼졌다. 스트레스가 없었다면 안 썼을 돈을 뜻한다. 평소 버스를 타다가 택시를 잡거나 비싼 디저트를 사 먹는 식이다. 홧김에
+  지갑을 연 걸 자조할 때 쓴다.
+meaning_en: Money spent out of pure stress
+emotion:
+- 분노
+- 후회
+- 공감
+use_when:
+- 팀플에서 혼자 밤새운 뒤 마라탕에 토핑을 있는 대로 담을 때
+- 진상 손님을 받은 날 알바비보다 비싼 택시를 탔을 때
+- 상사에게 깨지고 점심시간에 안 살 신발을 결제했을 때
+- 연인과 다투고 새벽에 게임 뽑기를 계속 돌렸을 때
+use_when_en:
+- When you pile toppings on your meal after carrying a team project
+- When a rude customer sends you home in a pricey taxi
+- When you buy shoes at lunch after being scolded
+- When a fight with your partner ends in late-night gacha pulls
+avoid:
+- 제목이나 첫 줄에 욕설을 그대로 쓰기
+avoid_en:
+- Putting the raw swear word in a public thumbnail or first line (soften it)
+swap:
+  keep:
+  - 스트레스 때문에 생긴 불필요한 지출이라는 구조
+  change:
+  - 릴스·공개 게시물에서는 '홧김비용' 순화 표기 권장
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 짜증 나는 컷 바로 뒤에 결제 알림을 띄우고 금액 옆에 '홧김비용'이라고 적는다.
+  example:
+    situation: 아껴 쓰겠다고 다짐하고 1시간 만에 배달 시킴
+    text: 아 이건 오늘의 홧김비용임
+    situation_en: Vowed to save, ordered delivery an hour later
+    text_en: Ah, this is today's 홧김비용 (rage spending)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 비속어가 들어 있어서 릴스나 자막에는 '홧김비용'으로 순화해 쓰는 걸 권해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 충동구매
+  - 배달
+  - 택시비
+  - 스트레스
+  - 소비
+  see:
+  - 영수증
+  - 치킨
+  - 택시
+  topic:
+  - 돈
+  - 줄임말·신조어
+  - 쇼핑
+  find:
+  - 화나서 쓴 돈
+  - 스트레스 쇼핑
+  - 야근 후 배달
+  - 홧김에 결제
+  - 결제 내역
+  - 열받아서 산 것
+  - 스트레스 소비
+variants:
+- text: '시발비용 영수증 : 체중'
+  note: 베스트 댓글, 홧김에 먹은 걸 몸무게로 받는 농담
+  src: https://bbs.ruliweb.com/community/board/300143/read/73092383
+  best: true
+  text_en: 'Receipt for my 시발비용 (rage-spending): body weight'
+  note_en: 'Top comment: stress-eating paid back in weight'
+- text: 급성 스트레스로 힐링 여행 떠나느라 100 가까이 날렸는데 이게 딱 시발비용이네요.
+  note: 클리앙 모두의공원 '시발비용' 글 댓글, 홧김 여행비를 자조
+  src: https://www.clien.net/service/board/park/10274538
+  text_en: 'Acute stress sent me on a healing trip and I blew close to a million won: exactly 시발비용 (rage-spending).'
+  note_en: Clien comment; self-mocking about an impulse trip's cost

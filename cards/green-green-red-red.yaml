@@ -1,0 +1,125 @@
+id: green-green-red-red
+name:
+  ko: 그린그린 레드레드
+  en: null
+aliases:
+- GREEN GREEN RED RED
+- RED RED 밈
+- 레드레드
+- 그린그린
+kind: format
+origin:
+  region: kr
+  source: 그룹 코르티스(CORTIS)의 곡 'RED RED'
+  year: 2026
+  who: 코르티스
+  line: 놓친 지원금 레드레드 / 신청하고 지원금 받기 그린그린(기사 예시)
+  look: null
+  verified: checked
+  src: https://letter.wepick.kr/post/25159
+fetch:
+  query:
+  - 그린그린 레드레드 밈
+  - 코르티스 RED RED
+  urls:
+  - url: https://www.youtube.com/watch?v=a1vHjBy85TU
+    start: '0:37.0'
+    end: '0:43.6'
+    note: HYBE LABELS(공식) — 공식 자막상 'green green'에서 'red-red'로 넘어가는 교대 구간(0:37.9~0:41.9)이 밈의 문법.
+  - url: https://youtu.be/qSYNCpb0Bzw
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 좋은 건 그린그린, 싫은 건 레드레드를 붙이는 말투
+explain: 그룹 코르티스의 곡 'RED RED'에서 2026년 5월 무렵 나온 말투다. 별로인 것 뒤에는 '레드레드', 원하는 것 뒤에는 '그린그린'을 붙인다. 긴 설명 없이 호불호를 색으로 가를
+  때 쓴다.
+meaning_en: Tagging what you like with 'green green' and what you dislike with 'red red'
+emotion:
+- 호불호
+- 장난
+use_when:
+- 1교시 수업은 빼고 오후 수업만 골라 담았을 때
+- 월요일 출근과 금요일 퇴근을 나란히 놓고 볼 때
+- 민트초코 케이크와 치즈케이크 중 하나를 고를 때
+- 렉 걸리던 컴퓨터를 새 걸로 바꾸고 감탄할 때
+use_when_en:
+- When you dodge 9 a.m. classes and grab only afternoon ones
+- When you line up Monday mornings against Friday evenings
+- When you pick between mint chocolate and cheesecake
+- When you swap a laggy computer for a new one
+avoid:
+- 가사를 자막으로 옮기기
+- 곡 소리를 음원 저작권 확인 없이 쓰기
+- 싫은 것·좋은 것 대비 구조 없이 색깔만 반복
+avoid_en:
+- Copying the lyrics into captions
+- Using the song audio without checking music copyright
+- Just repeating the colors without the hate vs like contrast
+swap:
+  keep:
+  - 색깔 + 반복
+  change:
+  - 대상(핑크핑크 등)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 불편한 장면엔 빨간 글씨 '레드레드', 해결 장면엔 초록 글씨 '그린그린'을 한 박씩 번갈아 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-05
+risk:
+  level: mid
+  note: 말 틀은 괜찮지만 곡 소리에는 저작권이 있어요. 가사를 길게 옮겨 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 코르티스(CORTIS)
+  works:
+  - 코르티스 'RED RED'(곡)
+  situations:
+  - 좋다 싫다 판정
+  - 신호등
+  - 호불호
+  - 브랜드 카피
+  - 취준
+  - 프로모션
+  - 빠른 판단
+  see:
+  - 초록
+  - 빨강
+  - 글자
+  topic:
+  - 노래
+  - 인터넷 문화
+  - 아이돌
+  from:
+  - 코르티스
+  find:
+  - 싫은 건 레드 좋은 건 그린
+  - 감정 색깔 표현
+  - 불편한 상황 레드레드
+  - 좋은 상황 그린그린
+  - 지원금 놓침 레드
+  - 색으로 호불호 표현
+  - 코르티스 노래 밈
+  - 호불호 자막 문법
+variants:
+- text: 돈 받으면서 취준하기 GREEN GREEN
+  note: 취업 지원 정보 계정이 활용한 예
+  src: https://letter.wepick.kr/post/25159
+  best: true
+  text_en: 'Job hunting while getting paid: GREEN GREEN'
+  note_en: Used by a job-info account
+- text: '#좋은건_그린그린 #별로면_레드레드 #그냥_갖다붙이면_완성'
+  note: '기사가 소개한 해시태그 용법: 좋으면 GREEN GREEN, 별로면 RED RED를 붙임'
+  src: https://letter.wepick.kr/post/25159
+  use: false

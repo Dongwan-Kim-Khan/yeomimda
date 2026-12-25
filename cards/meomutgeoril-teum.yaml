@@ -1,0 +1,112 @@
+id: meomutgeoril-teum
+name:
+  ko: 머뭇거릴 틈이 없다
+  en: No Time to Hesitate (Baki)
+aliases:
+- 서둘러야 해 머뭇거릴 틈이 없다
+- 토쿠가와 머뭇거릴 틈이 없다
+kind: line
+origin:
+  region: kr
+  source: 만화 〈바키〉 시리즈 (토쿠가와 미츠나리 대사)
+  year: null
+  who: 토쿠가와 미츠나리
+  line: 서둘러야 해…. 머뭇거릴 틈이 없다!!
+  look: 고령의 토쿠가와 미츠나리가 진찰 중 다급하게 외치는 만화 컷
+  verified: web
+  src: https://namu.wiki/w/%ED%86%A0%EC%BF%A0%EA%B0%80%EC%99%80%20%EB%AF%B8%EC%B8%A0%EB%82%98%EB%A6%AC
+  src2: https://arca.live/b/grappler/82497216
+fetch:
+  query:
+  - 머뭇거릴 틈이 없다 바키
+  - 토쿠가와 미츠나리 머뭇거릴 틈이 없다
+  urls: []
+  local: null
+meaning: 더 기다릴 여유 없이 바로 움직여야 한다는 다급한 외침
+explain: 이타가키 케이스케의 만화 〈바키〉 시리즈에서 지하투기장을 만든 노인 토쿠가와 미츠나리가 말기 암 진찰 중에도 부자 대결을 죽기 전에 봐야 한다며 외친 대사다. 2019년쯤 트위치 등 인터넷
+  방송에서 퍼졌다. 지체 없이 당장 움직여야 할 때 쓴다.
+meaning_en: An urgent shout from the manga Baki meaning 'there is no time to hesitate,' popularized in Korean streaming
+  communities around 2019 for rushing into anything immediately.
+emotion:
+- 다급함
+- 광기
+- 웃김
+use_when:
+- 한정판 굿즈나 수강신청 마감이 1분 남았을 때
+- 친구가 맛집 웨이팅이 지금 없다고 연락했을 때
+- 과제 마감 3시간 전에 빈 문서를 막 열었을 때
+- 게임 이벤트 보상이 곧 끝나는 걸 뒤늦게 알았을 때
+use_when_en:
+- When limited-edition merch or course registration closes in a minute
+- When a friend texts that the restaurant suddenly has no line
+- When you open a blank doc three hours before the deadline
+- When you notice a game event reward is about to expire
+avoid:
+- 실제 암 환자나 중병 사연을 다루는 진지한 영상
+- 광고·상업 영상에 원작 만화 컷을 그대로 복붙하는 일
+avoid_en:
+- Serious videos about real cancer patients or illnesses
+- Copying the original manga panel straight into commercial ads
+swap:
+  keep:
+  - 머뭇거릴 틈이 없다!! 문장
+  - 비장하고 급발진하는 말투
+  change:
+  - 서둘러야 하는 이유
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 결제 버튼이나 마감 시계 컷에 느낌표를 붙인 큰 자막으로 1.5초 띄운다.
+  example:
+    situation: 장바구니 담아 둔 옷이 마지막 1장 남았을 때
+    text: 머뭇거릴 틈이 없다!!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 만화 원작 컷과 대사는 저작권이 출판사와 작가에게 있으니 글로만 빌려 쓰는 편이 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 토쿠가와 미츠나리
+  - 이타가키 케이스케
+  works:
+  - 바키 시리즈
+  - 한마 바키
+  situations:
+  - 마감
+  - 서두름
+  - 광클
+  - 급발진
+  - 게임
+  see:
+  - 만화 컷
+  - 대머리 노인
+  - 외치는 얼굴
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 바키 시리즈
+  - 한마 바키
+  find:
+  - 바키 노인 서둘러야 해
+  - 지하투기장 회장 짤
+  - 급하게 달려가는 만화 밈
+  - 바키 대사 밈
+variants:
+- text: 머뭇거릴 틈이 없다아아아!!!
+  note: 아카라이브 한마 바키 채널 공지 제목 변형
+  src: https://arca.live/b/grappler/82497216
+  text_en: There's no time to hesitate!!!
+  note_en: Stretched shout used as a notice title on the Arca.live Baki board

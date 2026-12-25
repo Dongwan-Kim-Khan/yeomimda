@@ -1,0 +1,113 @@
+id: ga-garan-mariya
+name:
+  ko: 가! 가란 말이야
+  en: Go! Just go already! (2% ad)
+aliases:
+- 가 가란 말이야
+- 2% 부족할 때 정우성
+- 너 만나고부터 제대로 되는 일이 하나도 없어
+kind: scene
+origin:
+  region: kr
+  source: 롯데칠성음료 〈2% 부족할 때〉 TV 광고 1편
+  year: 2000
+  who: 배우 정우성·장쯔이
+  line: 가! 가란 말이야!
+  look: 가을 숲길에서 정우성이 얼굴을 크게 클로즈업한 채 입을 크게 벌리고 울부짖듯 외치는 장면
+  verified: checked
+  src: https://namu.wiki/w/2%25%20%EB%B6%80%EC%A1%B1%ED%95%A0%20%EB%95%8C
+  src2: https://view.asiae.co.kr/article/2011061722472298827
+fetch:
+  query:
+  - 2% 부족할 때 정우성 가란 말이야
+  - 너 만나고부터 제대로 되는 일이 하나도 없어
+  urls:
+  - url: https://www.youtube.com/watch?v=7hgJz4_SWbc
+    start: '0:09.9'
+    end: '0:13.2'
+    note: 숲속에서 정우성이 클로즈업으로 '가! 가! 가란 말이야!'라고 외치는 2% 부족할 때 광고
+  local: null
+meaning: 감정이 폭발해 상대를 내쫓듯 외치는 과장된 절규
+explain: 2000년 음료 〈2% 부족할 때〉 광고에서 정우성이 장쯔이에게 '너 만나고부터 제대로 되는 일이 하나도 없어. 가! 가란 말이야!'라고 외친 장면이다. 앞 대사 '제대로 되는 일이 하나도
+  없어'는 영화 〈태양은 없다〉에도 먼저 나왔다. 사소한 방해나 미련을 과장되게 쫓아낼 때 쓴다.
+meaning_en: Jung Woo-sung's dramatic scream from a 2000 beverage commercial, used to melodramatically shoo away
+  annoyances.
+emotion:
+- 분노
+- 절규
+- 과장
+- 웃김
+use_when:
+- 마감 직전 옆에서 계속 말 거는 친구를 장난스럽게 내쫓을 때
+- 다이어트 중 눈앞에 자꾸 뜨는 야식 광고를 넘길 때
+- 게임에서 자꾸 방해하는 팀원이나 NPC를 밀어낼 때
+- 월요일이나 시험 기간이 다가오는 걸 막고 싶을 때
+use_when_en:
+- Dramatically shooing away a friend who keeps talking right before a deadline
+- Scrolling past late-night snack ads while trying to diet
+- Pushing away an annoying NPC or teammate getting in the way in a game
+- Pretending to yell at Monday or finals week for approaching too fast
+avoid:
+- 실제 연인 폭력·이별 협박·심각한 다툼을 희화화하는 영상
+- 타사 음료나 일반 제품 광고에 원본 그대로 쓰기
+avoid_en:
+- Videos trivializing real domestic conflict, threats, or harassment
+- Reusing the clip directly in competing beverage or commercial ads
+swap:
+  keep:
+  - 목소리가 찢어질 듯한 절규 연기
+  - 가! 가란 말이야! 리듬
+  change:
+  - 쫓아내는 대상
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 0:09.9~0:13.2(3.3초)만 잘라 소리 그대로 넣는다. 앞에 '너 만나고부터~'까지 쓰려면 0:00.5~0:03.2를 붙여도 된다.
+  example:
+    situation: 야식 참는데 배달 앱 알림이 또 울렸을 때
+    text: 가! 가란 말이야!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2000
+risk:
+  level: high
+  note: 음료 광고 영상과 배우 초상권이 있어 상업 용도나 긴 재배포는 피해야 해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 정우성
+  - 장쯔이
+  works:
+  - 2% 부족할 때 광고
+  - 태양은 없다
+  situations:
+  - 절규
+  - 거절
+  - 쫓아내기
+  - 과장
+  - 유혹 물리치기
+  see:
+  - 숲속
+  - 울부짖는 남자 클로즈업
+  - 겨울 코트
+  - 여자 옆모습
+  topic:
+  - 광고
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 2% 부족할 때 광고
+  find:
+  - 이프로 정우성 소리지르는 광고
+  - 장쯔이 숲길 CF
+  - 과장된 이별 절규 짤
+  - 가! 가란 말야 원본

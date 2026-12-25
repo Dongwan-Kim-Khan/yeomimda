@@ -1,0 +1,133 @@
+id: nega-gara-hawaii
+name:
+  ko: 니가 가라 하와이
+  en: You go to Hawaii
+aliases:
+- 친구 영화
+- 니가 가라 포스트시즌(스포츠 변형)
+- 친구 하와이
+- 블루베리 스무디 억양
+kind: line
+origin:
+  region: kr
+  source: 영화 친구 (2001)
+  year: 2001
+  who: 동수(장동건)
+  line: 니가 가라 하와이
+  look: 담담하게 말하는 장동건
+  verified: checked
+  src: https://namu.wiki/w/%EB%8B%88%EA%B0%80%20%EA%B0%80%EB%9D%BC%20%ED%95%98%EC%99%80%EC%9D%B4
+fetch:
+  query:
+  - 친구 니가 가라 하와이
+  urls:
+  - url: https://www.youtube.com/watch?v=WVMILGfcM8E
+    start: '2:45.0'
+    end: '2:49.0'
+    note: '영화 친구(2001) 동수(장동건)가 준석(유오성)에게 담담하게 말하는 명장면. 자막 대사: "네가 가라 하와이"'
+  local: null
+meaning: 귀찮거나 싫은 일을 남에게 떠넘김
+explain: 영화 〈친구〉(2001)에서 동수(장동건)가 담담하게 한 대사 '니가 가라 하와이'. 귀찮거나 싫은 일을 남에게 떠넘길 때 쓴다.
+meaning_en: '''You go to Hawaii'' — pushing an annoying or unwanted job onto someone else.'
+emotion:
+- 떠넘기기
+- 거절
+use_when:
+- 싫은 일 미루기(과제·발표)
+- 조별 발표 자리를 서로 미루다 한 명을 찍어 넘길 때
+- 분리수거 당번을 룸메에게 떠넘길 때
+- 모임 총무 자리를 안 맡으려고 남에게 넘길 때
+use_when_en:
+- Passing off unwanted tasks (assignments, presentations)
+- When everyone dodges the group presentation and you pass it to one person
+- When you pass the trash duty to your roommate
+- When you dump the group treasurer job on someone else
+avoid:
+- 실제 책임 떠넘기기로 상대를 곤란하게 하기
+- 10대에게 설명 없이 쓰기
+- 영화 장면을 길게 쓰기(저작권)
+avoid_en:
+- Really dumping responsibility on someone and putting them on the spot
+- Using it with teens without explanation
+- Using the movie scene for long (copyright)
+swap:
+  keep:
+  - 원문
+  change:
+  - '''하와이'' 자리 거의 안 바꿈'
+edit:
+  layout: hero
+  sec: 1.5
+  audio: original
+  note: hero 1.5초. 싫은 일을 미루는 컷에 대사 첫머리를 원음 또는 자막으로 넣는다. 박 첫머리에.
+  example:
+    situation: 발표 누가 할래?
+    text: 니가 가라 하와이
+    situation_en: Who's going to present?
+    text_en: You go to Hawaii (= you do it)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+risk:
+  level: high
+  note: 영화 장면이라 저작권이 있어요. 10대는 모를 수 있어요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 한동수(장동건)
+  - 이준석(유오성)
+  - 유재석
+  - 박명수
+  - 이승만(세로드립 풍자 사건)
+  works:
+  - 영화 친구(2001)
+  - 무한도전 로망스 드라마 특집(2007)
+  - 이승만 시 공모전 세로드립 사건
+  situations:
+  - 떠넘기기
+  - 귀찮은 일
+  - 양보 거부
+  - 서로 미룸
+  - 스포츠 진출권
+  - 경상도 억양
+  see:
+  - 남자
+  - 양복
+  topic:
+  - 영화
+  - 말투·대사
+  - 친구
+  from:
+  - 친구
+  - 무한도전
+  find:
+  - 싫은 일 떠넘기기
+  - 귀찮은 일 남한테
+  - 담담한 협박
+  - 조폭 영화 대사
+  - 부산 사투리
+  - 니가 해
+  - 하와이 가라
+  - 갱 영화 명대사
+variants:
+- text: 형이 가라 스펀지 / 너나 가라 바이킹
+  note: 무한도전 로망스(2007) 패러디, 동시간대 경쟁 예능을 언급
+  src: https://namu.wiki/w/%EB%8B%88%EA%B0%80%20%EA%B0%80%EB%9D%BC%20%ED%95%98%EC%99%80%EC%9D%B4
+  best: true
+  text_en: You go, bro, to Sponge / You go to Viking yourself
+  note_en: Infinite Challenge (2007) parody naming rival TV shows
+- text: 독재 고마해라. 마이 해무따 아이가. 니가 가라 하와이
+  note: 이승만 하와이 망명을 풍자한 문장(정치 소재), 같은 영화의 '고마해라, 마이 무따 아이가'와 합침
+  src: https://namu.wiki/w/%EB%8B%88%EA%B0%80%20%EA%B0%80%EB%9D%BC%20%ED%95%98%EC%99%80%EC%9D%B4
+  text_en: Enough with the dictatorship. You've had plenty. 니가 가라 하와이 (You go to Hawaii)
+  note_en: Satire of Syngman Rhee's exile, merged with another line
+- text: 니가 가라 [포스트시즌/대륙별 대항전]
+  note: 스포츠에서 하와이 자리에 대회·포스트시즌 이름을 넣어 쓰는 변형
+  src: https://namu.wiki/w/%EB%8B%88%EA%B0%80%20%EA%B0%80%EB%9D%BC%20%ED%95%98%EC%99%80%EC%9D%B4
+  use: false

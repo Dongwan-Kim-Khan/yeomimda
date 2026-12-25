@@ -1,0 +1,105 @@
+id: i-gigwaehan-mwonganeun
+name:
+  ko: 이 기괴한 무언가는 아무래도
+  en: This bizarre something seems to...
+aliases:
+- 이 기괴한 무언가는 아무래도
+- 여초딩.jpg
+- 속아주는 척 대해주고 있음
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 중세게임 마이너 갤러리 (파이널 판타지 VII 리메이크 티파 유년기 모델링)
+  year: 2024
+  who: 중갤 유저
+  line: 이 기괴한 무언가는 아무래도 ○○로서 대우 받고 싶은 모양새라 마을 사람들도 속아주는 척 ○○으로 대해주고 있음
+  look: 제목 '<이 기괴한 무언가는 아무래도>' + 나폴리탄 괴담·포크 호러풍 음슴체 장문 템플릿.
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%B4%20%EA%B8%B0%EA%B4%B4%ED%95%9C%20%EB%AC%B4%EC%96%B8%EA%B0%80%EB%8A%94%20%EC%95%84%EB%AC%B4%EB%9E%98%EB%8F%84
+  src2: https://arca.live/b/iloveanimal/153439524
+fetch:
+  query:
+  - 이 기괴한 무언가는 아무래도 원본
+  - 이 기괴한 무언가는 아무래도 패러디
+  urls: []
+  local: null
+meaning: 가짜가 진짜인 척하면 속아 준다는 괴담 말투
+explain: 디시인사이드 중세게임 갤러리에서 어색한 게임 캐릭터 모델을 두고 쓴 괴담풍 글이 틀이 됐다. 정체불명의 존재가 진짜 대접을 바라니 마을 사람들이 모른 척 맞춰 준다는 식이다. 어설픈 가짜를
+  다들 못 본 척 넘어갈 때 쓴다.
+meaning_en: 'A creepy-tale template: the town plays along with an obvious fake'
+emotion:
+- 기묘함
+- 웃김
+- 불쾌한 골짜기
+- 풍자
+use_when:
+- 직접 자른 친구의 앞머리를 다들 예쁘다고 해 줄 때
+- 아빠가 만든 정체불명의 파스타를 온 가족이 파스타로 대접할 때
+- 삐뚤게 조립한 책장을 책장인 척 계속 쓸 때
+- 찌그러진 수제 눈사람에게 모두가 인사해 줄 때
+use_when_en:
+- When everyone praises a friend's self-cut bangs
+- When the family treats dad's mystery dish as real pasta
+- When you keep using a crooked bookshelf as if it were fine
+- When everyone greets a lumpy homemade snowman
+avoid: []
+swap:
+  keep:
+  - '''이 기괴한 무언가는 아무래도'''
+  - '''속아주는 척 ~로 대해주고 있음'''
+  - 괴담풍 음슴체
+  change:
+  - 대상 역할(서기장, 캐릭터, 학생 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 어설픈 물건을 어두운 색감으로 천천히 확대하며 '이 기괴한 무언가는 아무래도' 문장을 괴담 읽듯 한 줄씩 띄운다.
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: '2025'
+risk:
+  level: low
+  note: 원문의 '불어터진 시체·수장' 같은 잔혹한 구절은 순하게 바꾸고, 실제 일반인의 외모를 비하하는 데는 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 이 기괴한 무언가는 아무래도 여초딩으로서 대우 받고 싶은 모양새라 마을 사람들도 속아주는 척 여초딩으로 대해주고 있음
+  note: 중갤 원본(티파 록하트 유년기 모델링). 불쾌한 골짜기를 괴담으로 풀어냄.
+  src: https://namu.wiki/w/%EC%9D%B4%20%EA%B8%B0%EA%B4%B4%ED%95%9C%20%EB%AC%B4%EC%96%B8%EA%B0%80%EB%8A%94%20%EC%95%84%EB%AC%B4%EB%9E%98%EB%8F%84
+  use: false
+- text: 이 기괴한 무언가는 아무래도 서기장으로서 대우 받고 싶은 모양새라 러시아 인민들도 속아주는 척 서기장으로 대해주고 있음
+  note: 아카라이브 유렉카 채널 패러디 사례(실존/역사 인물 변형).
+  src: https://arca.live/b/iloveanimal/153439524
+  text_en: This bizarre something seems to want to be treated as General Secretary, so the Russian people play along
+  note_en: Arca Live parody example (real/historical figure variant)
+- text: 이 기괴한 무언가는 아무래도 ○○로서 대우 받고 싶은 모양새라
+  note: 명조 치사·신형만·블루아카 코코나·포코피아 메타몽 등 다수 패러디로 쓰이는 공통 문장 틀.
+  src: https://namu.wiki/w/%EC%9D%B4%20%EA%B8%B0%EA%B4%B4%ED%95%9C%20%EB%AC%B4%EC%96%B8%EA%B0%80%EB%8A%94%20%EC%95%84%EB%AC%B4%EB%9E%98%EB%8F%84
+  use: false
+labels:
+  see:
+  - 마을 사람
+  - 괴담
+  topic:
+  - 인터넷 문화
+  - 공포
+  - AI·기술
+  from:
+  - 파이널 판타지
+  - 나폴리탄 괴담
+  find:
+  - 속아주는 척 대해주는 마을
+  - 나폴리탄 괴담 패러디
+  - 짝퉁이 진짜인 척
+  - 어설픈 가짜 대접
+  - 괴담 형식 글
+  - AI 이상한 그림 놀리기
+  - 마을 사람들이 모른 척

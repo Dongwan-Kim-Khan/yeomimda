@@ -1,0 +1,141 @@
+id: dam-dam-didi-didi
+name:
+  ko: 담 담 디디 디디
+  en: null
+aliases:
+- 담담디디디
+- Dam Dam Didi Didi Cat
+- 담담디디
+- 고양이 까딱 밈
+kind: sound
+origin:
+  region: global
+  source: 해외 틱톡의 'Dam Dam Didi Didi Cat' 음원, 2026년 7월 한국 숏폼으로 유입
+  note: 고양이 캐릭터가 춤추는 사운드로 시작해 수백만 게시물로 퍼짐. 한국에선 릴스·틱톡 댓글에서 '담담디디디' 드립이 확산.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/156
+fetch:
+  query:
+  - 담 담 디디 디디
+  urls:
+  - url: https://www.youtube.com/watch?v=UzYVlBc75W8
+    start: '0:00.0'
+    end: '0:12.0'
+    note: '''Dam Dam Didi Didi Cat Meme Full Version Lyrics''(35초, 2026-07-12, 비공식). 흰 배경 고양이와 박자마다 번갈아 뜨는 음식·학교·침대·게임기
+      그림이 나옴.'
+  - url: https://www.youtube.com/watch?v=yuEl2HykT0Q
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=r3I6N8velr0
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=au2BMwKcJTw
+    start: null
+    end: null
+    note: Janina - Topic(공식) — 원곡 Janina 'Terranova (Pandera Airplay edit)'(231초).
+  local: null
+meaning: 고양이가 머리를 까딱이며 춤추는 흥얼거림 음원
+explain: 해외 틱톡의 'Dam Dam Didi Didi Cat' 영상에서 나온 소리다. 뜻 없는 흥얼거림과 춤추는 고양이 그림이 붙어 2026년 7월 한국에도 들어왔다. 까닭 없이 흥이 날 때
+  배경음으로 깔거나 댓글에 글자로 쓴다.
+meaning_en: A global sound meme pairing a cat's bobbing dance with the 'dam dam didi didi' chorus.
+emotion:
+- 중독
+- 귀여움
+use_when:
+- 고양이가 장난감 앞에서 몸을 흔들 때
+- 조용하던 고양이가 갑자기 우다다 뛰어다닐 때
+- 과제를 하다 말고 혼자 어깨춤이 나올 때
+- 라면 물이 끓기를 기다리며 까닭 없이 들썩일 때
+use_when_en:
+- When your cat wiggles in front of a toy
+- When a calm cat suddenly gets the zoomies
+- When your shoulders start dancing mid-assignment
+- When you bop for no reason waiting for ramen water
+avoid:
+- 진지한 공부 설명 영상에 크게 깔기
+- 원 고양이 캐릭터·곡 저작권을 확인하지 않고 공모전·광고에 쓰기
+- 볼륨이 커서 말소리를 덮기
+avoid_en:
+- Playing it loudly under a serious study explainer
+- Contest entries or ads without checking cat character and song copyright
+- Volume so loud it covers the speech
+swap:
+  keep: []
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 몸을 까딱이는 컷에 맞춰 음원을 깔고 구석에 춤추는 고양이를 크로마키로 얹는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-7
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - Dam Dam Didi Didi Cat(틱톡 사운드)
+  situations:
+  - 흥이 날 때
+  - BGM
+  - 브이로그
+  - 공부 영상
+  - 귀여움
+  - 리듬
+  - 고양이
+  see:
+  - 고양이
+  - 동물
+  - 춤
+  topic:
+  - 동물
+  - 노래
+  - 인터넷 문화
+  - 틱톡 챌린지
+  find:
+  - 까딱이는 고양이
+  - 춤추는 고양이
+  - 중독성 노래 고양이
+  - 귀여운 고양이 영상
+  - 담담디디 노래
+  - 틱톡 고양이 사운드
+  - 고개 까딱 고양이
+  - 박자 맞추는 고양이
+variants:
+- text: 최고의 게임은 무엇일까? (담담 디디디디)
+  note: 유튜브 영상 제목, 음원 깔고 게임 고르기
+  text_en: What is the best game? (dam dam didi didi)
+  note_en: 'YouTube title: ranking games over the sound'
+  src: https://www.youtube.com/watch?v=nJzz3FHm89k
+  best: true
+- text: '담담 디디디디 스쿠나 #주술회전 #스쿠나'
+  note: 유튜브 영상 제목, 만화 캐릭터 버전
+  text_en: 'Dam dam didi didi Sukuna #JujutsuKaisen #Sukuna'
+  note_en: 'YouTube title: an anime character version'
+  src: https://www.youtube.com/watch?v=oqSHx0lsQXI
+- text: 고양이가 먹어도 될까? 다 맞히기 힘들껄? (담담디디디디 버전)
+  note: 유튜브 퀴즈 영상 제목
+  text_en: Can a cat eat this? Bet you can't get them all (dam dam didi didi ver.)
+  note_en: YouTube quiz video title
+  src: https://www.youtube.com/watch?v=_k86sj7STfI
+- text: 담담 디디~디디
+  note: '디시 로보토미갤 글 제목: 소리를 글자로 적어 올림'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=lobotomycorporation&no=5902749
+  text_en: Dam dam didi~didi
+  note_en: 'DC Inside board title: the sound written out in text'

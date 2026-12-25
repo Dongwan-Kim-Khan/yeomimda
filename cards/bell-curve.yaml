@@ -1,0 +1,135 @@
+id: bell-curve
+name:
+  ko: 정규분포 짤 (초보·중수·고수)
+  en: IQ Bell Curve / Midwit
+aliases:
+- Bell Curve Meme
+- Midwit
+- 정규분포 밈
+- 종 모양 그래프 짤
+kind: image
+origin:
+  region: global
+  source: 4chan 등 온라인 커뮤니티 (Midwit 개념)
+  year: 2018
+  who: 하위·중간(울먹이는 워작)·상위(수도승/달관자) 3캐릭터
+  line: null
+  look: 가운데가 볼록한 종 모양 정규분포 곡선 아래에 왼쪽(단순·초보), 가운데(열변·중수), 오른쪽(달관·고수) 캐릭터와 3개 텍스트 칸.
+  verified: web
+  src: https://knowyourmeme.com/memes/iq-bell-curve-midwit
+  src2: https://imgflip.com/meme/533936279/Bell-Curve
+fetch:
+  query:
+  - Bell Curve Midwit meme template
+  - 정규분포 밈 짤
+  urls:
+  - url: https://imgflip.com/meme/533936279/Bell-Curve
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/8tw3vb.png
+  page: https://imgflip.com/meme/533936279/Bell-Curve
+  file: cache/_templates/bell-curve.png
+  size:
+  - 675
+  - 499
+  blank: true
+  animated: false
+  boxes:
+  - name: 초보 (단순 결론)
+    x: 0.01
+    y: 0.24
+    w: 0.33
+    h: 0.34
+    style: dark
+    align: center
+    valign: bottom
+  - name: 중수 (복잡한 열변)
+    x: 0.16
+    y: 0.01
+    w: 0.68
+    h: 0.12
+    style: dark
+    align: center
+    valign: middle
+  - name: 고수 (같은 결론)
+    x: 0.64
+    y: 0.18
+    w: 0.35
+    h: 0.31
+    style: dark
+    align: center
+    valign: bottom
+  caption: null
+  note: 흰 바탕 정규분포 빈 틀.
+meaning: 초보와 고수는 같은 말을 하고 중수만 복잡하게 떠드는 짤
+explain: 4chan 같은 해외 커뮤니티에서 나온 종 모양 그래프 짤이다. 양 끝의 초보와 고수는 똑같이 단순한 답을 하고, 가운데 사람만 열을 올려 복잡하게 설명한다. 결국 단순한 게 답이라고
+  비꼴 때 쓴다.
+meaning_en: 'Bell curve joke: novices and experts agree on the simple answer, the middle overthinks'
+emotion:
+- 통찰
+- 풍자
+- 웃김
+- 공감
+use_when:
+- 공부법을 따지다 결국 그냥 외우는 게 답일 때
+- 라면 비법을 늘어놓는 친구 앞에서 봉지 뒤 설명대로 끓일 때
+- 운동 루틴을 분석하던 친구에게 그냥 가라고 말할 때
+- 코드 오류를 한참 고민하다 껐다 켜서 해결했을 때
+use_when_en:
+- When all your study theory ends in 'just memorise it'
+- When a friend lists ramen tricks and you just follow the packet
+- When you tell the friend analysing gym routines to simply go
+- When hours of debugging end with turning it off and on
+avoid: []
+swap:
+  keep:
+  - 왼쪽·오른쪽 같은 말, 가운데만 복잡한 말 구조
+  change:
+  - 왼쪽 칸(초보 대사)
+  - 가운데 칸(어중간한 장문)
+  - 오른쪽 칸(고수 대사 — 보통 왼쪽과 동일)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 왼쪽, 가운데, 오른쪽 말을 차례로 띄우되 가운데만 작은 글자를 빽빽이 채운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+variants:
+- text: Video game music isn't real music! Video game music is…
+  note: 'imgflip 정규분포 짤: 양 끝과 가운데 칸에 적힌 글자'
+  src: https://imgflip.com/i/9lx8fd
+  note_en: 'imgflip bell curve: end and middle text'
+  cut: true
+labels:
+  see:
+  - 그래프
+  - 곡선
+  - 캐릭터
+  topic:
+  - 인터넷 문화
+  - 표정 짤
+  - 영어권 밈
+  find:
+  - 종 모양 그래프
+  - 초보 중수 고수
+  - 어중간하게 아는 사람
+  - 고수는 단순하게
+  - 가운데 사람만 복잡
+  - 정규분포 그림

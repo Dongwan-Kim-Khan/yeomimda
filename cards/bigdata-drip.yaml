@@ -1,0 +1,163 @@
+id: bigdata-drip
+name:
+  ko: 빅데이터 드립
+  en: Big data drip
+aliases:
+- 미쳤습니까 휴먼
+- 미쳤습니까, 휴먼?
+- 빅데이터 로봇 낚시
+- 이렇게 적으십시오 Human
+- 로봇 낚시글
+- 이제 만족하십니까
+kind: image
+origin:
+  region: kr
+  source: 디시 낚시글(2017 겨울), 로봇 이미지
+  year: 2017
+  who: 커뮤니티
+  line: 여러분의 관심사와 흥미를 빅데이터로 분석하여 가장 높은 조회수를 이끌어낼 만한 제목을 도출했습니다.
+  look: AI 휴머노이드 로봇 이미지
+  verified: web
+  src: https://namu.wiki/w/%EB%B9%85%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EB%93%9C%EB%A6%BD
+  src2: null
+fetch:
+  query:
+  - 빅데이터 드립 짤
+  urls: []
+  local: null
+template:
+  url: https://janzz.technology/wp-content/uploads/2015/08/150825_cognitive_computing_pic.jpg
+  page: https://namu.wiki/w/%EB%B9%85%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EB%93%9C%EB%A6%BD
+  file: cache/_templates/bigdata-drip.jpg
+  size:
+  - 850
+  - 564
+  blank: true
+  animated: false
+  boxes:
+  - name: 아래 빅데이터 낚시 멘트
+    x: 0.04
+    y: 0.76
+    w: 0.92
+    h: 0.21
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: 생각하는 흰색 휴머노이드 로봇 원본 이미지(글자 없음). 확인 완료.
+meaning: AI가 제목을 뽑았다며 낚는 형식
+explain: AI 로봇 이미지와 함께 '빅데이터로 분석해 가장 높은 조회수를 낼 제목을 도출했습니다'라고 쓰는 디시 낚시글 형식. 거창하게 분석했다더니 결과가 평범하거나 뻔할 때 쓴다.
+meaning_en: A bait joke format claiming 'AI/big data picked this title'.
+emotion:
+- 낚시
+- 능청
+use_when:
+- 제목 낚시 반전
+- 점심 메뉴를 빅데이터로 분석했다더니 결국 김치찌개일 때
+- 영상 제목을 거창하게 분석해 뽑았다더니 평범한 제목일 때
+- AI가 골라 준 오늘 옷이 어제와 똑같을 때
+use_when_en:
+- A clickbait-title twist
+- When lunch picked by data analysis turns out to be kimchi stew again
+- When a grand analysis of the best title produces a plain one
+- When AI's pick for today's outfit is the same as yesterday's
+avoid:
+- 제목 낚시 반전 없이 로봇 이미지만 쓰기
+- 진짜 AI 분석 결과처럼 보이게 속이기
+- 옛날 밈인데 요즘 유행처럼 쓰기
+avoid_en:
+- Using only a robot image with no clickbait-title twist
+- Tricking people into thinking it's a real AI analysis
+- Using it as if it were a current trend
+swap:
+  keep:
+  - 문구
+  change:
+  - 제목
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 주인공 칸에 2초. 휴머노이드 로봇 이미지를 크게 두고 문구를 박에 맞춰 올린 뒤 낚시 제목을 공개한다. 소리 없음.
+  example:
+    situation: 릴스 제목 낚시
+    text: 빅데이터로 분석해 도출한 제목입니다
+    situation_en: Clickbait reel title
+    text_en: This title was derived from big-data analysis
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - Blutgruppe(원본 이미지 작가)
+  - 윌 스미스(아이, 로봇 델 스푸너)
+  works:
+  - 디시인사이드
+  - 아이, 로봇
+  - 취사병 전설이 되다
+  - 카운터사이드 호라이즌
+  - 던전앤파이터 키메라
+  - 마비노기 패러디
+  situations:
+  - 낚시
+  - 제목 낚시
+  - AI
+  - 로봇
+  - 어그로
+  - 한심함
+  - 조회수
+  - 생성형 AI
+  see:
+  - 로봇
+  - 휴머노이드
+  topic:
+  - AI·기술
+  - 인터넷 문화
+  - 컴퓨터·개발
+  from:
+  - 디시인사이드
+  find:
+  - AI가 뽑은 제목
+  - 로봇이 낚시
+  - 조회수 노린 제목
+  - 인간 맞냐 로봇
+  - 빅데이터 분석했다고 낚기
+  - 제목 낚시 로봇
+variants:
+- text: 미쳤습니까, 휴먼?
+  note: 경찰복 입은 로봇/흑화 로봇 베리에이션. 상대를 욕할 때도 쓰여 지금은 이쪽이 더 많이 쓰임
+  src: https://namu.wiki/w/%EB%B9%85%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EB%93%9C%EB%A6%BD
+  use: false
+- text: 인간은 이해할 수가 없어
+  note: 로봇이 한심하게 바라보는 베리에이션
+  src: https://namu.wiki/w/%EB%B9%85%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EB%93%9C%EB%A6%BD
+  use: false
+- text: 이제 만족하십니까? / 아주 잘했습니다 휴먼
+  note: 욕하고 나서 짤을 보여주고 붙이는 말
+  src: https://namu.wiki/w/%EB%B9%85%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EB%93%9C%EB%A6%BD
+  use: false
+- text: 이렇게 적으십시오 Human
+  note: 제목낚시글 본문에 쓰는 강압형 문구
+  src: https://namu.wiki/w/%EB%B9%85%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EB%93%9C%EB%A6%BD
+  use: false
+- text: Human, 불만 있어요? 당신의 XX, oo로 교체되었다
+  note: 앨런 다비리 번역기 드립과 함께 쓰이는 어투 예시
+  src: https://namu.wiki/w/%EB%B9%85%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EB%93%9C%EB%A6%BD
+  use: false
+- text: 미쳤습니까, 마비노기?
+  note: 마비노기 공식 패러디
+  src: https://namu.wiki/w/%EB%B9%85%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EB%93%9C%EB%A6%BD
+  best: true
+  text_en: Are you crazy, Mabinogi?
+  note_en: Official Mabinogi parody

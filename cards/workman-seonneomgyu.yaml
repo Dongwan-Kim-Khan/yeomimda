@@ -1,0 +1,113 @@
+id: workman-seonneomgyu
+name:
+  ko: 선넘규
+  en: Seonneomgyu (Line-crossing Jang Sung-kyu)
+aliases:
+- 선 넘는 장성규
+- 워크맨 장성규
+- 장성규 선넘규
+kind: format
+origin:
+  region: kr
+  source: 유튜브 〈워크맨〉 (스튜디오 룰루랄라 웹 예능)
+  year: 2019
+  who: 장성규
+  line: null
+  look: 아르바이트 복장을 입고 진지한 아나운서 표정으로 아슬아슬한 질문이나 농담을 툭 던지는 장면
+  verified: web
+  src: https://namu.wiki/w/%EC%9B%8C%ED%81%AC%EB%A7%A8(%EC%9B%B9%EC%98%88%EB%8A%A5)
+  src2: https://www.joongang.co.kr/article/23567168
+fetch:
+  query:
+  - 선넘규 장성규
+  - 워크맨 장성규
+  urls: []
+  local: null
+meaning: 선을 아슬아슬하게 넘나드는 장성규의 거침없는 입담 별명
+explain: ‘선을 넘는 장성규’를 줄인, JTBC 아나운서 출신 방송인 장성규의 별명이다. 2019년 유튜브 웹 예능 〈워크맨〉에서 직업 체험을 하며 거침없는 농담을 던지는 모습으로 널리 알려졌다.
+  누가 눈치 보지 않고 아슬아슬한 드립을 칠 때 쓴다.
+meaning_en: Nickname ('line-crossing Sung-kyu') for former announcer Jang Sung-kyu's bold, cheeky ad-libs on the
+  part-time job web show Workman.
+emotion:
+- 당돌
+- 아슬아슬
+- 웃김
+- 사이다
+use_when:
+- 평소 조용하던 친구가 회식 자리에서 돌직구 농담을 던졌을 때
+- 아르바이트나 회사에서 남들이 속으로만 하던 말을 꺼냈을 때
+- 장난이 점점 아슬아슬해져 옆사람이 말려야 할 순간
+- 반듯한 이미지의 사람이 의외의 거침없는 입담을 보여 줄 때
+use_when_en:
+- When a usually polite friend drops a surprisingly blunt joke at dinner
+- When someone voices out loud what every part-timer was secretly thinking
+- When a joke edges close to the line and friends nervously laugh it off
+- When someone with a clean-cut image surprises everyone with cheeky humor
+avoid:
+- 상대방이 불쾌해할 인신공격이나 무례한 발언을 감싸는 용도
+- 〈워크맨〉 방송 영상이나 로고를 허락 없이 상업 콘텐츠에 넣는 것
+avoid_en:
+- Excusing genuinely rude remarks or personal attacks
+- Using Workman clips or branding in commercial projects without permission
+swap:
+  keep:
+  - 반듯한 말투 뒤에 툭 던지는 아슬아슬한 농담
+  change:
+  - 선을 살짝 넘고 싶은 질문이나 상황
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 아슬아슬한 한마디 직후 0.5초 정적을 두고 자막으로 ‘선 넘음’ 느낌을 짚으면 잘 살아난다.
+  example:
+    situation: 친구가 선배에게 던진 농담이 점점 아슬아슬해질 때
+    text: 너 지금 완전 선넘규야
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 웹 예능 제작사가 있는 프로그램 캐릭터라 원본 영상이나 편집 화면을 그대로 쓰면 저작권에 걸려요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 장성규
+  works:
+  - 워크맨
+  situations:
+  - 돌직구
+  - 농담
+  - 알바
+  - 아슬아슬함
+  see:
+  - 아르바이트 복장
+  - 마이크
+  - 능청스러운 표정
+  topic:
+  - 유튜버·스트리머
+  - 예능
+  - 회사
+  - 줄임말·신조어
+  - 말투·대사
+  from:
+  - 워크맨
+  find:
+  - 선 넘는 아나운서
+  - 알바 체험 유튜버 드립
+  - 장성규 별명 뜻
+  - 워크맨 매운맛 입담
+variants:
+- text: 선을 넘는 매력남 장성규
+  note: 장성규의 캐릭터를 소개한 엘르 2020년 기사 제목
+  src: https://www.elle.co.kr/article/44781
+  text_en: Jang Sung-kyu, the charming line-crosser
+  note_en: Title of Elle Korea's 2020 feature article highlighting his 'Seonneomgyu' persona

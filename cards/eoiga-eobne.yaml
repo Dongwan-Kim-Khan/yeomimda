@@ -1,0 +1,137 @@
+id: eoiga-eobne
+name:
+  ko: 어이가 없네
+  en: 'Veteran: speechless'
+aliases:
+- 어이없네
+- 베테랑
+kind: sound
+origin:
+  region: kr
+  source: 영화 베테랑 (2015)
+  year: 2015
+  who: 조태오(유아인)
+  line: 어이가 없네
+  look: 소리 밈
+  verified: local
+  src2: null
+  src: https://namu.wiki/w/%EC%A1%B0%ED%83%9C%EC%98%A4
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=zASuuYQFht4
+    start: 97.9
+    end: 99.8
+    note: 자막상 '어이가 없네'가 98.16초에 시작(앞의 '지금 내 기분이 그래'는 93~95초). 영화사 공식 채널은 아님.
+meaning: 황당해서 말이 안 나옴
+explain: 영화 〈베테랑〉에서 조태오가 한 대사 '어이가 없네'. 황당해서 말이 안 나올 때, 터무니없는 결과를 본 직후에 쓴다.
+meaning_en: '''Unbelievable'' — so absurd you''re speechless (a famous movie line from Veteran).'
+emotion:
+- 황당
+- 어이없음
+use_when:
+- 말도 안 되는 결과·숫자가 뜬 직후
+- 배달비가 음식값보다 더 많이 나왔을 때
+- 장바구니 합계가 예상보다 훨씬 비싸게 나왔을 때
+- 내가 안 한 일로 내 이름이 불려 나올 때
+use_when_en:
+- Right after a ridiculous result or number appears
+- When the delivery fee is more than the food
+- When the cart total comes out far higher than expected
+- When your name comes up for something you didn't do
+avoid:
+- 배우 얼굴이 나오는 영화 장면을 같이 쓰기(소리만)
+- 원본 뒤 욕설이 붙은 파일 쓰기
+- 진지한 분노·피해 상황에 가볍게 얹기
+avoid_en:
+- Using the film scene with the actor's face (sound only)
+- Using a file where swearing follows the original line
+- Putting it lightly on serious anger or harm
+swap:
+  keep:
+  - 원음
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 원본 뒤 욕설은 잘라 낸 파일. 효과음 크기는 폰 대역(300Hz 위)으로 음악보다 5~6dB 크게.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+risk:
+  level: mid
+  note: 영화 대사이고 배우의 마약 사건 논란이 있어서, 인물 얼굴 장면은 피하고 소리만 쓰세요.
+  person_issue: true
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 조태오(유아인)
+  - 서도철(황정민)
+  - 류승완(감독)
+  works:
+  - 베테랑(2015)
+  - 베테랑2(2024)
+  situations:
+  - 황당함
+  - 어이없음
+  - 갑질
+  - 재벌
+  - 분노
+  - 한심함
+  - 기가 막힘
+  see:
+  - 남자
+  - 얼굴
+  topic:
+  - 영화
+  - 말투·대사
+  - 효과음
+  from:
+  - 베테랑
+  find:
+  - 황당할 때 소리
+  - 말이 안 나옴
+  - 어이없다는 대사
+  - 재벌 3세 웃음
+  - 영화 명대사
+  - 기막힌 상황
+  - 어처구니없음
+  - 베테랑 장면
+variants:
+- text: 동물판 '베테랑', 어이가 없네
+  note: 유튜브 영상 제목, 동물 영상에 베테랑 대사를 붙임
+  src: https://www.youtube.com/watch?v=tO-8uaybbro
+  text_en: 'Animal version of ''Veteran'': 어이가 없네 (unbelievable)'
+  note_en: YouTube title; the Veteran line on an animal video
+- text: 기사님, 맷돌 손잡이 알아요? 맷돌 손잡이를 어이라 그래요… 이런 상황을 어이가 없다 그래요. 지금 내 기분이 그래… 어이가 없네?
+  note: 원 장면의 풀 대사(어록). 어이=맷돌 손잡이로 푸는 장면(어이는 사실 어처구니에 해당)
+  src: https://namu.wiki/w/%EC%A1%B0%ED%83%9C%EC%98%A4
+  use: false
+- text: 하… 어이가 없네… (서도철과 싸우기 직전·소화전에 찧은 서도철을 보며)
+  note: 같은 인물이 다른 장면에서 한 말
+  src: https://namu.wiki/w/%EC%A1%B0%ED%83%9C%EC%98%A4
+  use: false
+- text: 몸무게 어이가 없네
+  note: '다이어트 브이로그 쇼츠 제목(뒤에 #다이어트브이로그)'
+  src: https://www.youtube.com/shorts/1YRmRnPnaAs
+  best: true
+  text_en: My weight — 어이가 없네 (unbelievable)
+  note_en: Diet vlog Shorts title
+- text: 맛있어서 어이가 없네
+  note: 일본 여행 브이로그 쇼츠 제목 앞부분. 좋은 쪽으로 황당할 때도 씀
+  src: https://www.youtube.com/shorts/Bg0w6KEC73g
+  text_en: It's so tasty it's 어이가 없네 (unbelievable)
+  note_en: Start of a Japan travel vlog Shorts title; used positively
+- text: 진짜 어이가 없네… 하루 종일 꼬인 브이로그
+  note: 일이 계속 꼬인 날 브이로그 쇼츠 제목 앞부분
+  src: https://www.youtube.com/shorts/kgEgBlfeh9Y
+  text_en: Seriously 어이가 없네 (unbelievable)… a vlog of a day gone wrong
+  note_en: start of a Shorts vlog title on a day gone wrong

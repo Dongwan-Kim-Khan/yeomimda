@@ -1,0 +1,110 @@
+id: why-always-me
+name:
+  ko: Why always me?
+  en: Why Always Me? (Balotelli)
+aliases:
+- 발로텔리 세리머니
+- 왜 나만 갖고 그래
+kind: scene
+origin:
+  region: global
+  source: 잉글랜드 프리미어리그 맨체스터 더비 (2011)
+  year: 2011
+  who: 마리오 발로텔리
+  line: Why always me?
+  look: 골을 넣은 축구 선수가 무표정으로 유니폼을 걷어 올려 하늘색 속옷의 Why always me? 문구를 보여 주는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%A7%88%EB%A6%AC%EC%98%A4%20%EB%B0%9C%EB%A1%9C%ED%85%94%EB%A6%AC
+  src2: https://en.wikipedia.org/wiki/Mario_Balotelli
+fetch:
+  query:
+  - Why always me 발로텔리
+  - Balotelli Why always me
+  urls:
+  - url: https://www.youtube.com/watch?v=mmDcZt_39KU
+    start: '0:54.3'
+    end: '0:56.4'
+    note: 골을 넣은 발로텔리가 유니폼을 걷어 올려 Why always me? 문구가 적힌 속옷을 무표정으로 보여 주는 장면
+  local: null
+meaning: 유독 나한테만 억울하거나 황당한 일이 몰릴 때 던지는 한탄
+explain: 2011년 10월 맨체스터 더비에서 마리오 발로텔리가 골을 넣은 뒤 유니폼을 걷어 올려 속옷에 적힌 'Why always me?(왜 맨날 나야?)'를 보여 준 세리머니다. 유독 나에게만
+  이상한 일이나 불운이 겹칠 때 쓴다.
+meaning_en: Mario Balotelli lifting his jersey in October 2011 to reveal 'Why always me?', used when bad luck or
+  blame keeps unfairly landing on you.
+emotion:
+- 억울함
+- 황당함
+- 체념
+- 당당함
+use_when:
+- 지각 안 하던 날에만 하필 지하철이 고장 나 지연될 때
+- 팀원 넷 중 아무도 실수 안 했는데 내 파트 파일만 깨졌을 때
+- 비가 안 온다길래 우산을 안 챙긴 날에만 소나기가 쏟아질 때
+- 알바할 때 진상 손님이 꼭 내가 카운터에 서 있을 때만 올 때
+- 게임에서 팀원 중 나만 이상한 버그에 걸려 죽었을 때
+use_when_en:
+- When the subway breaks down only on the morning you actually left on time
+- When only your section of the group file gets corrupted
+- When it pours only on the one day you skipped bringing an umbrella
+- When difficult customers only show up right as you take over the counter
+- When you are the only one in the match hit by a weird glitch
+avoid:
+- 본인 잘못이 분명한 사고에 책임을 피하는 말로 쓰기
+- 경기 중계 화면 원본을 상업 광고에 무단 삽입
+avoid_en:
+- Dodging responsibility when an incident is clearly your fault
+- Using copyrighted broadcast match footage in commercial ads
+swap:
+  keep:
+  - 유니폼을 들어 문구를 보여 주는 담담한 표정
+  - '''왜 나한테만''이라는 억울한 뉘앙스'
+  change:
+  - 불운이나 구설이 닥친 일상 상황
+edit:
+  layout: hero
+  sec: 2.0
+  audio: original
+  note: 억울한 상황을 짧게 보여 준 뒤 셔츠를 걷어 올리는 정지 짤이나 짧은 클립을 붙이면 웃음이 살아난다.
+  example:
+    situation: 우산 안 가져온 날에만 소나기가 쏟아질 때
+    text: Why always me?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2011-10
+risk:
+  level: high
+  note: 실제 축구 중계 화면이라 방송사와 리그 측 저작권이 있어 상업적 사용은 조심해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 마리오 발로텔리
+  works: []
+  situations:
+  - 억울함
+  - 불운
+  - 구설
+  - 세리머니
+  see:
+  - 축구 유니폼
+  - 문구 적힌 속옷
+  - 무표정
+  - 축구장
+  topic:
+  - 스포츠
+  - 축구
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - 프리미어리그
+  find:
+  - 유니폼 들어 올린 축구 선수
+  - 왜 나만 갖고 그래 짤
+  - 발로텔리 티셔츠 문구
+  - 억울한 불운 짤

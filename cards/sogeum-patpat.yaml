@@ -1,0 +1,124 @@
+id: sogeum-patpat
+name:
+  ko: 소금소금소금팥팥팥
+  en: Salt salt salt red-bean
+aliases:
+- 소금팥
+- 소금소금팥팥
+- 소금소금
+- 소금 팥 댓글
+kind: line
+origin:
+  region: kr
+  source: 커뮤니티 공포글 댓글(2014~15 유래, 2021 하반기 잠시 유행)
+  year: 2021
+  who: 여성시대 등
+  line: 소금소금소금팥팥팥
+  look: ''
+  verified: web
+  src: https://namu.wiki/w/%EC%86%8C%EA%B8%88%EC%86%8C%EA%B8%88%EC%86%8C%EA%B8%88%ED%8C%A5%ED%8C%A5%ED%8C%A5
+fetch:
+  query:
+  - 소금소금팥팥 유래
+  urls: []
+  local: null
+meaning: 액운이 자신에게 닿지 않기를 비는 댓글
+explain: 커뮤니티 공포글 댓글에서 쓰던 '소금소금소금팥팥팥'으로, 액운이 자신에게 닿지 않기를 비는 말. 귀신이나 괴담 이야기 뒤에 액막이로 붙인다.
+meaning_en: '''Salt salt salt, red bean red bean'' — comment warding off bad luck so it doesn''t reach you.'
+emotion:
+- 무서움
+- 주문
+use_when:
+- 귀신·공포 이야기 뒤 액막이 자막
+- 혼자 사는 집에서 괴담을 읽고 나서 불을 끄기 무서울 때
+- 한밤중 친구가 귀신 본 이야기를 들려준 직후
+- 공포 영화 보고 난 뒤 이상한 소리가 들릴 때
+use_when_en:
+- Warding-off caption after ghost or horror stories
+- When you read a ghost story and fear turning off the light in your solo flat
+- When a friend tells you a ghost story late at night
+- When you hear odd noises after a horror movie
+avoid:
+- 실제 공포·재난을 가볍게 다루기
+- 옛날 말인데 새 유행처럼 소개하기
+- 귀신·공포 이야기 뒤가 아닌 곳에 쓰기
+avoid_en:
+- Making light of real horror or disasters
+- Introducing this old phrase as a new trend
+- Using it anywhere other than after a ghost or horror story
+swap:
+  keep:
+  - 문구
+  change:
+  - 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 공포 이야기 직후 컷에 액막이로 얹는다. 무음.
+  example:
+    situation: 시험 망한 친구 얘기 들은 뒤
+    text: 소금소금소금팥팥팥
+    situation_en: After hearing about a friend who bombed the exam
+    text_en: Salt salt salt, red bean red bean red bean (warding off bad luck)
+tts:
+  ok: true
+  read: 소금 소금 소금 / **팥** 팥 팥~
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-20'
+labels:
+  people: []
+  works:
+  - 여성시대 '홍콩할매의 속삭임' 게시판
+  - 엠넷 갤러리
+  - 에펨코리아
+  - 역전 야매요리
+  situations:
+  - 괴담 댓글
+  - 미스터리
+  - 악운 방지
+  - 퇴마
+  - 귀신 이야기
+  - 액땜
+  - 도배
+  see:
+  - 소금
+  - 팥
+  topic:
+  - 공포
+  - 인터넷 문화
+  - 줄임말·신조어
+  find:
+  - 액운 막는 댓글
+  - 귀신 글 댓글
+  - 무서운 글 보고
+  - 나쁜 기운 막기
+  - 소금 팥 뿌리기
+  - 괴담 댓글
+  - 재수 없는 일 막기
+variants:
+- text: 소금소금
+  note: 2014년 초반에 보이는 초기 형태
+  src: https://namu.wiki/w/%EC%86%8C%EA%B8%88%EC%86%8C%EA%B8%88%EC%86%8C%EA%B8%88%ED%8C%A5%ED%8C%A5%ED%8C%A5
+  use: false
+- text: 소금소금팥팥
+  note: 2015년 초부터 정립된 형태
+  src: https://namu.wiki/w/%EC%86%8C%EA%B8%88%EC%86%8C%EA%B8%88%EC%86%8C%EA%B8%88%ED%8C%A5%ED%8C%A5%ED%8C%A5
+  use: false
+- text: 마늘 / 십자가를 덧붙인 형태
+  note: 2014년 하반기 정형화 전의 확장
+  src: https://namu.wiki/w/%EC%86%8C%EA%B8%88%EC%86%8C%EA%B8%88%EC%86%8C%EA%B8%88%ED%8C%A5%ED%8C%A5%ED%8C%A5
+  use: false
+- text: 짜질게. 소금소금 / 소금을 소금소금, 후추를 후추후추
+  note: 이전부터 있던 비슷한 조어법(여초 커뮤 내수 밈, 역전 야매요리)
+  src: https://namu.wiki/w/%EC%86%8C%EA%B8%88%EC%86%8C%EA%B8%88%EC%86%8C%EA%B8%88%ED%8C%A5%ED%8C%A5%ED%8C%A5
+  use: false

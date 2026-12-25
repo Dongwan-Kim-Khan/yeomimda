@@ -1,0 +1,131 @@
+id: ben-affleck-smoking
+name:
+  ko: 담배 피우는 벤 애플렉
+  en: Ben Affleck Smoking
+aliases:
+- 벤 애플렉 담배
+- 지친 벤 애플렉
+kind: image
+origin:
+  region: global
+  source: 파파라치 사진 (The Cut 공개)
+  year: 2016
+  who: 벤 애플렉 (Ben Affleck)
+  line: null
+  look: 파란 스웨터를 입고 야외에 서서 눈을 질끈 감고 고개를 젖힌 채 깊게 한숨 쉬며 담배를 든 사진.
+  verified: web
+  src: https://knowyourmeme.com/memes/ben-affleck-smoking
+  src2: https://www.kakameme.com/meme-library/ben-affleck-smoking-c7682c
+fetch:
+  query:
+  - ben affleck smoking meme
+  - 벤 애플렉 담배 짤
+  urls:
+  - url: https://knowyourmeme.com/memes/ben-affleck-smoking
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/1cwl5k.jpg
+  page: https://imgflip.com/memesearch?q=Ben%20Affleck%20Smoking
+  file: cache/_templates/ben-affleck-smoking.jpg
+  size:
+  - 537
+  - 800
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 파란 스웨터·눈 질끈 감고 담배 든 원본 파파라치 짤(워터마크 없음). imgflip 확인 완료.
+meaning: 지칠 대로 지쳐 현타가 왔을 때 쓰는 담배 짤
+explain: 벤 애플렉이 눈을 질끈 감고 담배를 든 채 깊게 한숨 쉬는 파파라치 사진이다. 말이 없어도 다 내려놓은 피로가 읽혀 반응 짤로 퍼졌다. 버틸 힘이 바닥나 '내가 이걸 왜 하고 있지' 싶을
+  때 쓴다.
+meaning_en: A weary Ben Affleck with a cigarette and closed eyes, the go-to image for total burnout.
+emotion:
+- 탈진
+- 지침
+- 현타
+use_when:
+- 다섯 시간 잡은 오류의 원인이 오타 한 글자였을 때
+- 명절에 친척들 질문 공세를 이틀째 받고 베란다에 나왔을 때
+- 퇴근 5분 전에 내일 오전까지 해 달라는 말을 들었을 때
+- 진상 손님을 보낸 뒤 창고에 잠깐 숨었을 때
+use_when_en:
+- When five hours of debugging ends at a one-letter typo
+- When you step outside on day two of relatives' questions
+- When five minutes before leaving you get a task due tomorrow morning
+- When you hide in the storeroom after a nightmare customer
+avoid:
+- 10대 대상 유해 노출이 걱정될 경우 다른 탈진 짤로 대체
+avoid_en:
+- If smoking shown to teens is a worry, use another burnout image
+swap:
+  keep:
+  - 눈을 감고 버티는 깊은 체념 표정
+  change:
+  - 위에 지친 원인 한 줄만 얹기
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 고생한 일을 나열한 컷 뒤에 사진을 2초 그대로 두고 소리를 모두 끊는다.
+  example:
+    situation: 밤새 코딩했는데 저장 안 하고 컴퓨터 꺼짐
+    text: 잠깐 바람 좀 쐬고 와야겠음
+    situation_en: Coded all night; PC shut off before I saved
+    text_en: Need to step out for some air
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 파파라치 사진이라 초상권과 저작권이 걸리고, 플랫폼의 흡연 노출 가이드라인도 살펴야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Ben Affleck
+  works: []
+  situations:
+  - 번아웃
+  - 야근
+  - 디버깅
+  - 탈진
+  - 현타
+  see:
+  - 담배
+  - 파란 스웨터
+  - 한숨
+  - 남자
+  topic:
+  - 회사
+  - 표정 짤
+  - 영화
+  find:
+  - 지친 남자 한숨
+  - 번아웃 짤
+  - 눈 감고 한숨 쉬는
+  - 현타 올 때
+  - 피곤한 아저씨
+  - 탈진한 사람
+variants:
+- text: How everyone feels after spending 48 hours with family.
+  note: UNILAD 트위터가 공유한 벤 애플렉 흡연 짤 캡션(가족과 48시간 보낸 뒤 기분)
+  src: https://knowyourmeme.com/sensitive/memes/ben-affleck-smoking
+  best: true
+  note_en: Caption on a smoking photo UNILAD tweeted (after 48h with family)
+- text: 'Ben Affleck smoking sadly is my new aesthetic as it''s literally #me'
+  note: 2016-08-25 트위터에 흡연 사진 묶음과 함께 올라온 캡션
+  src: https://knowyourmeme.com/sensitive/memes/ben-affleck-smoking
+  note_en: 2016-08-25 tweet with a set of smoking photos
+- text: finally another photo to add to the ben affleck smoking through the pain of existence canon
+  note: 2020-04-24 마스크 쓴 흡연 사진이 공개되자 트위터에 달린 반응(2,900+ RT)
+  src: https://knowyourmeme.com/sensitive/memes/ben-affleck-smoking
+  note_en: 2020-04-24 tweet reacting to the smoking-with-a-mask photo (2,900+ RTs)

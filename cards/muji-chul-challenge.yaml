@@ -1,0 +1,107 @@
+id: muji-chul-challenge
+name:
+  ko: 무지출 챌린지
+  en: No-Spend Challenge
+aliases:
+- 무지출
+- 무지출 챌린지 실패
+kind: format
+origin:
+  source: 고물가 시기 MZ세대 SNS 절약 트렌드
+  year: 2022
+  who: null
+  line: 무지출 챌린지
+  look: 가계부 '0원' 인증샷 ↔ 바로 다음 컷에 배달 결제 알림이 뜨는 반전 구성.
+  verified: web
+  src: https://namu.wiki/w/%EB%AC%B4%EC%A7%80%EC%B6%9C%20%EC%B1%8C%EB%A6%B0%EC%A7%80
+  src2: https://www.thescoop.co.kr/news/articleView.html?idxno=305833
+fetch:
+  query:
+  - 무지출 챌린지 밈
+  - 무지출 실패 짤
+  urls: []
+  local: null
+meaning: 한 푼도 안 쓰고 버티겠다는 절약 도전
+explain: 2022년 물가가 뛰던 때 SNS에 퍼졌다. 하루나 며칠 동안 지출 0원을 지키고 가계부 화면으로 인증한다. 진지한 절약 다짐에도 쓰지만, 선언하자마자 결제하고 마는 반전 개그로 많이
+  쓴다.
+meaning_en: Trying to spend nothing at all — often told with the failure as the punchline.
+emotion:
+- 결의
+- 웃픔
+- 후회
+use_when:
+- 월말 잔고를 보고 이번 주는 도시락만 먹겠다고 할 때
+- 무지출 첫날 비가 와서 편의점 우산을 살 때
+- 친구 생일 알림이 떠서 선물하기를 누를 때
+- 냉장고를 털어 정체 모를 볶음밥을 만들 때
+use_when_en:
+- When your balance makes you swear off eating out for a week
+- When it rains on day one and you buy an umbrella
+- When a birthday alert makes you send a gift
+- When you clear out the fridge into mystery fried rice
+avoid:
+- 남의 소비 습관을 지나치게 훈계·비난할 때
+avoid_en:
+- Lecturing or blaming others too much for their spending habits
+swap:
+  keep:
+  - 0원 목표 선언과 빠른 실패 반전
+  change:
+  - 챌린지 기간(오늘, 이번 주 등)과 실패 원인(커피·배달·구독) 교체
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: '''지출 0원'' 화면을 뿌듯하게 보여 준 직후, 결제 알림음과 함께 배달 영수증을 띄운다.'
+  example:
+    situation: 아껴 쓰겠다고 다짐하고 1시간 만에 배달 시킴
+    text: 무지출 챌린지 1시간 만에 실패
+    situation_en: Vowed to save, ordered delivery an hour later
+    text_en: No-spend challenge failed in one hour
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2022-06
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 절약
+  - 잔고
+  - 배달
+  - 실패 반전
+  - 대학생
+  see:
+  - 가계부
+  - 지갑
+  - 배달 음식
+  - 스마트폰 알림
+  topic:
+  - 돈
+  - 쇼핑
+  - 인터넷 문화
+  find:
+  - 돈 안 쓰기 도전
+  - 절약 챌린지
+  - 0원 인증
+  - 배달 결제 알림
+  - 짠테크
+  - 지출 없는 하루
+  - 고물가 절약
+  - 지출 기록 반전
+variants:
+- text: 4월 한 달간 무지출 챌린지를 하면서 생활비를 70만원가량 줄이는 데 성공했어요. 4월 가계부 앱을 보면 6일 연속 지출이 0원이었던 때도 있어서 쾌감을 느끼기도 합니다.
+  note: '더스쿠프 기사(2025-05-15): 20대 직장인 무지출 챌린지 참여 후기'
+  src: https://www.thescoop.co.kr/news/articleView.html?idxno=305833
+  text_en: A month of 무지출 (no-spend) challenge cut my costs by about 700,000 won; six straight 0-won days!
+  note_en: 'The Scoop article (2025-05-15): a 20-something''s review'

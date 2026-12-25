@@ -1,0 +1,116 @@
+id: joker-stairs
+name:
+  ko: 조커 계단 춤
+  en: Joker Stairs Dance
+aliases:
+- 조커 계단
+- 조커 춤
+- Joker Stairs
+kind: scene
+origin:
+  region: global
+  source: 영화 〈조커〉 (2019)
+  year: 2019
+  who: 아서 플렉(호아킨 피닉스 분)
+  line: null
+  look: 붉은 정장과 광대 분장 차림으로 야외 계단 정면을 바라보며 팔을 벌리고 춤추는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%A1%B0%EC%BB%A4(2019)
+  src2: https://knowyourmeme.com/memes/joker-stairs
+fetch:
+  query:
+  - 조커 계단 춤
+  - Joker stairs dancing scene
+  urls:
+  - url: https://www.youtube.com/watch?v=Tl5zk46i0Bs
+    start: '0:35.5'
+    end: '0:40.5'
+    note: Warner Bros. Entertainment — 붉은 정장을 입은 조커가 계단 정면을 보며 팔을 벌려 춤추며 내려오는 장면
+  local: null
+meaning: 암울한 상황 끝에 터지는 기묘한 해방감의 춤
+explain: 2019년 영화 〈조커〉에서 아서 플렉이 광대 분장을 하고 뉴욕 브롱스 167번가 계단을 내려오며 춤추는 장면이다. 예고편과 포스터로 먼저 화제가 됐고, 〈스파이더맨 3〉의 피터 파커와
+  합성되거나 실제 계단을 찾아 인증하는 유행이 생겼다. 막막하거나 지친 일을 겪은 뒤 기묘하게 들뜨거나 해방감을 느끼는 순간을 비틀어 표현할 때 쓴다.
+meaning_en: Arthur Fleck dancing joyfully down concrete stairs in Joker (2019), used to show twisted relief or oddly
+  upbeat energy after a rough moment.
+emotion:
+- 해방감
+- 광기
+- 기묘함
+- 웃김
+use_when:
+- 밤샘 과제와 발표를 다 망치고 그냥 퇴근하듯 학교를 나설 때
+- 카드값 명세서를 보고 오히려 마음이 편해졌을 때
+- 알바 마지막 날 유니폼 반납하고 지하철 계단을 내려갈 때
+- 연애와 인간관계를 다 내려놓고 혼밥하러 가는 길
+- 월요일부터 야근을 연속으로 마치고 금요일 밤에 집으로 갈 때
+use_when_en:
+- Walking out of school feeling weirdly free after bombing a group presentation
+- Feeling strangely calm right after checking a terrifying credit card bill
+- Heading down the subway stairs on your very last day of a part-time job
+- Going out for a solo meal after giving up on dating drama
+- Leaving the office on Friday night after a week of nonstop overtime
+avoid:
+- 실제 범죄·폭력 사건을 희화화하는 영상
+- 실제 주민이 사는 계단 골목에서 통행을 막으며 찍는 패러디
+avoid_en:
+- Videos making light of real crimes or violence
+- Blocking residential stairs in real life to recreate the dance
+swap:
+  keep:
+  - 팔을 넓게 벌리고 내려오는 춤 동작
+  - 붉은 정장과 길게 뻗은 계단 구도
+  change:
+  - 춤추게 된 이유와 자막 문구
+  - 배경 음악과 합성 장소
+edit:
+  layout: hero
+  sec: 5.0
+  audio: original
+  note: 5초 안팎으로 잘라 힘 빠지는 상황 직후에 붙인다. 배경 음악을 밝은 곡으로 바꿔도 대비가 잘 산다.
+  example:
+    situation: 기말고사 다 망쳤는데 어쨌든 종강이라 신나는 나
+    text: (계단 내려오며 팔 벌려 춤추는 조커)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2019-10
+risk:
+  level: high
+  note: 영화 장면과 배경 음악 저작권이 각 권리사에 있어 상업적 사용은 조심해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 호아킨 피닉스
+  - 조커
+  - 아서 플렉
+  works:
+  - 조커
+  situations:
+  - 해방감
+  - 멘탈 붕괴
+  - 자포자기
+  - 퇴근
+  see:
+  - 계단
+  - 빨간 정장
+  - 광대 분장
+  - 춤추는 남자
+  topic:
+  - 영화
+  - 영어권 밈
+  - 춤
+  from:
+  - 조커
+  find:
+  - 계단에서 춤추는 광대
+  - 빨간 정장 계단 춤
+  - 호아킨 피닉스 춤 짤
+  - 브롱스 계단 춤
+  - 어둡고 기묘한 신남

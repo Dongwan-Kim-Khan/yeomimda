@@ -1,0 +1,108 @@
+id: kulhaji-mothae
+name:
+  ko: 쿨하지 못해 미안해
+  en: No Cool, I'm Sorry
+aliases:
+- No Cool I'm Sorry
+- UV 쿨하지 못해 미안해
+- 유세윤 쿨하지 못해 미안해
+kind: sound
+origin:
+  region: kr
+  source: UV 데뷔 싱글 〈Do You Wanna Be Cool?〉 타이틀곡 〈쿨하지 못해 미안해〉
+  year: 2010
+  who: UV (유세윤, 뮤지)
+  line: 쿨하지 못해 미안해
+  look: 두 사람은 진지한데 보는 사람은 웃긴 뮤직비디오에서 헤어진 연인에게 미련을 늘어놓는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EC%BF%A8%ED%95%98%EC%A7%80%20%EB%AA%BB%ED%95%B4%20%EB%AF%B8%EC%95%88%ED%95%B4
+  src2: https://www.donga.com/news/Entertainment/article/all/20100416/27615361/1
+fetch:
+  query:
+  - UV 쿨하지 못해 미안해
+  - 유세윤 뮤지 쿨하지 못해 미안해
+  urls:
+  - url: https://www.youtube.com/watch?v=cQhSBy690aY
+    start: '1:36.9'
+    end: '1:40.5'
+    note: UV '쿨하지 못해 미안해' 뮤직비디오에서 제목 구절을 부르는 곳
+  local: null
+meaning: 헤어진 뒤나 서운한 상황에서 쿨한 척하지 못하고 미련을 드러내는 말
+explain: 코미디언 유세윤과 뮤지가 결성한 듀오 UV가 2010년 4월 16일 낸 데뷔 싱글 〈Do You Wanna Be Cool?〉의 타이틀곡이다. 이별 뒤 쿨한 척 넘기지 못하는 구질구질한
+  속마음을 유머러스하게 담아 싸이월드 미니홈피 등에서 화제가 됐다. 삐치거나 뒤끝이 남아 장난스럽게 사과할 때 쓴다.
+meaning_en: UV's 2010 debut single title meaning 'Sorry I'm not cool,' playfully used when admitting you are being
+  petty or still hung up on something.
+emotion:
+- 미련
+- 뒤끝
+- 웃김
+- 자조
+use_when:
+- 괜찮다고 말해 놓고 하루 종일 서운했던 친구에게 솔직히 털어놓을 때
+- 헤어진 뒤에도 SNS를 몰래 확인하다 들킨 장난스러운 상황극을 할 때
+- 이미 끝난 게임 패배나 실수를 계속 곱씹으며 머쓱해할 때
+- 먼저 사과하면서도 끝내 한마디 덧붙이고 싶을 때
+use_when_en:
+- When finally admitting to a friend you were still sulking after saying it was fine
+- When joking about still checking an ex's profile after a breakup
+- When you cannot let go of a silly loss in a game
+- When apologizing while still sneaking in one tiny petty remark
+avoid:
+- 상대에게 실제 집착이나 스토킹을 합리화하는 표현
+- 진지하게 사과해야 하는 갈등 상황
+avoid_en:
+- Justifying real obsession, stalking, or refusing boundaries
+- Serious conflicts that call for a sincere apology
+swap:
+  keep:
+  - '''쿨하지 못해 미안해''라는 솔직한 체념 말투'
+  change:
+  - 뒤에 붙이는 미련이나 뒤끝 이유
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 노래 제목 자막을 얹거나 뒤끝을 고백하는 장면에 짧게 써먹는다.
+  example:
+    situation: 내 몫의 치킨을 안 남긴 친구를 다음 날에도 놀렸을 때
+    text: 알아, 근데 쿨하지 못해 미안해
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2010-04
+risk:
+  level: high
+  note: 상업 음원이라 노래나 뮤직비디오 클립을 영상에 그대로 넣으면 저작권 문제가 생겨요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 유세윤
+  - 뮤지
+  works:
+  - Do You Wanna Be Cool?
+  situations:
+  - 이별
+  - 뒤끝
+  - 사과
+  - 미련
+  see:
+  - 복고풍 듀오
+  - 유세윤 뮤직비디오
+  topic:
+  - 노래
+  - 코미디
+  - 말투·대사
+  - 연애
+  from:
+  - UV
+  find:
+  - 유세윤 뮤지 데뷔곡
+  - 이별 뒤끝 웃긴 노래
+  - No Cool I'm sorry

@@ -1,0 +1,109 @@
+id: eoljuka
+name:
+  ko: 얼죽아
+  en: Eoljuka (Iced Americano even if I freeze)
+aliases:
+- 얼어 죽어도 아이스 아메리카노
+- 얼어 죽어도 아이스
+kind: line
+origin:
+  region: kr
+  source: 온라인 커피 취향 신조어
+  year: null
+  who: 불특정
+  line: 얼죽아
+  look: 텍스트 줄임말 표현
+  verified: web
+  src: https://namu.wiki/w/%EC%96%BC%EC%A3%BD%EC%95%84
+  src2: https://www.sisaweek.com/news/articleView.html?idxno=141137
+fetch:
+  query:
+  - 얼죽아
+  - 얼어 죽어도 아이스 아메리카노
+  urls: []
+  local: null
+meaning: 추워도 차가운 아이스 아메리카노만 찾는 성향
+explain: '''얼어 죽어도 아이스 아메리카노''를 줄인 말이다. 한겨울에도 카페에서 얼음 든 커피를 고집하는 취향을 뜻하며, 반대쪽 표현으로 ''쪄죽따'', ''뜨죽따''가 쓰인다. 영하의 날씨에도
+  손에 아이스 커피를 들고 나가는 자기 취향을 밝힐 때 쓴다.'
+meaning_en: Short for 'iced Americano even if I freeze to death,' naming die-hard cold-coffee drinkers in winter.
+emotion:
+- 고집
+- 유쾌
+- 취향
+use_when:
+- 눈 오는 날 패딩을 입고도 아이스 아메리카노를 주문할 때
+- 동료들과 커피 취향을 나누다 따뜻한 커피를 단호히 거절할 때
+- 아침 시험 기간에 잠을 깨려고 겨울에도 차가운 커피를 찾을 때
+- 겨울에 다들 따뜻한 걸 시키는데 혼자 아이스를 고를 때
+use_when_en:
+- When ordering an iced Americano in a puffer jacket while it snows
+- When turning down hot coffee during a group café run
+- When grabbing cold coffee to stay awake for winter exams
+- When everyone orders hot drinks in winter and you alone pick iced
+avoid:
+- 건강 문제로 찬 음료를 피해야 하는 사람에게 권하기
+- 음료 온도 취향과 상관없는 일반 추위 상황
+avoid_en:
+- Pushing cold drinks on someone advised to avoid them for health reasons
+- General cold-weather situations unrelated to drinks
+swap:
+  keep:
+  - '''얼죽'' 구조와 단호한 취향 뉘앙스'
+  change:
+  - 코트('얼죽코')처럼 다른 계절 역주행 대상으로 확장
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 날씨 앱의 영하 기온 화면에서 얼음이 부딪히는 컵 소리로 넘기면 대비가 선명하다.
+  example:
+    situation: 영하 날씨에 패딩 주머니에 손을 넣고 다른 손으로 아아를 들었을 때
+    text: 오늘 영하 10도지만 역시 얼죽아
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 커피 취향을 말하는 일상어라 저작권 부담이 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 카페 주문
+  - 겨울 한파
+  - 취향 차이
+  - 출근길 커피
+  see:
+  - 얼음 든 커피컵
+  - 겨울 패딩
+  topic:
+  - 줄임말·신조어
+  - 음식
+  from:
+  - 인터넷 신조어
+  find:
+  - 겨울 아이스 아메리카노 줄임말
+  - 쪄죽따 뜨죽따 반대말
+  - 얼죽코 비슷한 말
+  - 추워도 아아 먹는 사람
+variants:
+- text: ‘얼죽아’ ‘얼죽코’… MZ세대 사전에 ‘계절’은 없다
+  note: 시사위크 기사 제목
+  src: https://www.sisaweek.com/news/articleView.html?idxno=141137
+  text_en: '''Eoljuka,'' ''Eoljukko''… There is no ''season'' in MZ''s dictionary'
+  note_en: Article headline from Sisaweek
+- text: '"''쪄죽따''도 얼음 든다" 너무 더운 올해 여름'
+  note: 무등일보 칼럼 제목(반대 표현 '쪄죽따' 변주)
+  src: https://www.mdilbo.com/detail/wyxz2h/744888
+  text_en: Even hot-drink die-hards hold ice this scorching summer
+  note_en: Column headline from Mudeung Ilbo using the opposite term jjeojuktta

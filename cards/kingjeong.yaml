@@ -1,0 +1,98 @@
+id: kingjeong
+name:
+  ko: 킹정
+  en: Kingjeong (Totally agreed)
+aliases:
+- 킹 인정
+- 갓정
+kind: line
+origin:
+  region: kr
+  source: 온라인 '킹(King)' 접두사 유행어
+  year: null
+  who: 불특정
+  line: 킹정
+  look: 텍스트 합성어 표현
+  verified: web
+  src: https://www.hsnews.co.kr/news/65f5830c-ac15-4ec9-a659-cff1b706e1c1
+  src2: https://neokja.com/%EB%A7%90/%ED%82%B9%EC%A0%95/
+fetch:
+  query:
+  - 킹정
+  - 킹정 뜻
+  urls: []
+  local: null
+meaning: '''King''과 ''인정''을 합쳐 아주 강하게 동의하는 말'
+explain: 최고를 뜻하는 영어 ‘king’을 ‘인정’ 앞에 붙여 강조한 말이다. ‘킹받네’처럼 단어 앞에 ‘킹’을 붙여 세게 말하는 인터넷 말투에서 나왔다. 상대의 평가나 의견에 완전히 동의할 때
+  쓴다.
+meaning_en: A blend of 'king' and 'injeong' (agreed) used to strongly validate someone's point.
+emotion:
+- 공감
+- 동의
+- 과장
+use_when:
+- 친구가 꺼낸 맛집 한줄평에 고개를 끄덕이며 맞장구칠 때
+- 게임 끝난 뒤 상대 팀원의 플레이 실력을 인정해야 할 때
+- 단체 회의에서 동료가 낸 아이디어가 깔끔하게 핵심을 찔렀을 때
+- 연인이나 친구가 내 단점을 정확히 짚어 반박할 수 없을 때
+use_when_en:
+- When strongly agreeing with a friend's restaurant verdict
+- When conceding that an opponent played well after a match
+- When a teammate nails the exact problem in a meeting
+- When a friend calls out your habit so accurately you cannot deny it
+avoid:
+- 사과문이나 진지한 의견서를 쓰는 자리
+- 상대 주장을 비꼬는 분위기에서 헷갈리게 쓰기
+avoid_en:
+- Formal apologies or serious position papers
+- Ambiguous contexts where it might sound sarcastic
+swap:
+  keep:
+  - '''킹''을 붙여 강조하는 어감'
+  change:
+  - 앞에 동의할 대상이나 문장 붙이기
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 고개를 끄덕이는 반응 컷 위에 '킹정' 두 글자만 크게 띄우면 깔끔하다.
+  example:
+    situation: 친구가 이 집 볶음밥이 제일 맛있다고 단언할 때
+    text: 이건 진짜 킹정이지
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 커뮤니티에서 쓰이는 짧은 말이라 저작권 제약이 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 동의
+  - 공감
+  - 인정
+  - 맞장구
+  see:
+  - 댓글 자막
+  - 리액션 말풍선
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 인터넷 유행어
+  find:
+  - 완전 인정 신조어
+  - 킹받네 비슷한 말
+  - 킹 붙인 유행어
+  - 격하게 공감할 때 쓰는 말

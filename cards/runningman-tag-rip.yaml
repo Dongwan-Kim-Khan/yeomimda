@@ -1,0 +1,120 @@
+id: runningman-tag-rip
+name:
+  ko: 런닝맨 이름표 뜯기 소리
+  en: Running Man name tag
+aliases:
+- 이름표 뜯기
+- 런닝맨 이름표
+- 이름표 아웃
+- 런닝맨 추격전
+kind: sound
+origin:
+  region: kr
+  source: 런닝맨 (SBS)
+  year: null
+  who: null
+  line: null
+  look: null
+  verified: memory
+  src: https://namu.wiki/w/%EC%9D%B4%EB%A6%84%ED%91%9C
+fetch:
+  query:
+  - 런닝맨 이름표 뜯기 효과음
+  urls:
+  - url: https://www.youtube.com/watch?v=dcyGM6VWIc8
+    start: '0:48.0'
+    end: '0:57.0'
+    note: 런닝맨 - 스브스 공식 채널(공식) — SBS 공식 클립(이광수 이름표 뜯기). 0:48 자막 '광수한테 뜯기면 안돼!', 0:52 이름표 뜯기는 컷. '찌익' 소리를 직접 들어 확인하진
+      않음. 문서 없음.
+  local: null
+meaning: 이름표를 뜯을 때 '찌익'과 함께 나오는 탈락 효과음
+explain: 〈런닝맨〉(SBS)에서 이름표를 뜯을 때 '찌익' 하고 나오는 탈락 효과음. 술래잡기나 게임에서 아웃되거나 믿었던 사람에게 배신당할 때 쓴다.
+meaning_en: The elimination sound effect with a 'riiip' as a name tag is torn off (Running Man).
+emotion:
+- 탈락
+- 배신
+use_when:
+- 친구에게 배신당한 컷
+- '''아웃'' 판정 컷'
+- 술래잡기에서 친구에게 먼저 걸려 탈락했을 때
+- 보드게임 막판에 믿었던 동맹에게 뒤통수를 맞았을 때
+- 조별 발표 순서에서 내가 빠지게 됐다는 걸 알았을 때
+use_when_en:
+- Getting betrayed by a friend
+- '''You''re out'' moments'
+- When a friend tags you out first in a game of tag
+- When an ally you trusted betrays you at the end of a board game
+- When you learn you were dropped from the group presentation lineup
+avoid:
+- 방송 원본 소리를 그대로 쓰기(저작권)
+- 진짜 배신·갈등을 연출하는 맥락에 쓰기
+- 소리를 길게 틀기
+avoid_en:
+- Using the broadcast's original sound as is (copyright)
+- Contexts that stage a real betrayal or conflict
+- Playing it long
+swap:
+  keep:
+  - 이름표 뜯는 소리 + 짧은 효과음
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 배신·탈락 컷에 '찌익' 소리를 컷 박에 맞춰 짧게 얹는다. 원음 -12~-6dB. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 방송에 나온 소리라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 김종국
+  - 유재석
+  - 지석진
+  - 하하
+  - 송지효
+  - 양세찬
+  works:
+  - 런닝맨
+  - 런닝맨 최강자전
+  situations:
+  - 추격전
+  - 아웃
+  - 탈락
+  - 배신
+  - 게임 끝
+  - 레이스
+  - 뒤통수
+  see:
+  - 이름표
+  topic:
+  - 효과음
+  - 예능
+  from:
+  - 런닝맨
+  find:
+  - 이름표 떼는 소리
+  - 찌익 소리
+  - 탈락 효과음
+  - 등에 붙은 이름표
+  - 아웃 소리
+  - 게임 탈락
+  - 이름표 뜯기
+variants:
+- text: 유재석 아웃 유재석 아웃(이름표 찌익)
+  note: 디시 퓨처스리그 마이너 갤러리 글 제목(2020-10-26). 야구 갤에서 탈락 안내 방송과 이름표 뜯는 소리를 글자로 흉내 냄
+  src: https://gall.dcinside.com/mgallery/board/view/?id=prospect&no=5707056
+  best: true
+  text_en: Yoo Jae-suk out, Yoo Jae-suk out (*name tag rip*)
+  note_en: DC futures-league baseball board post title (2020-10)

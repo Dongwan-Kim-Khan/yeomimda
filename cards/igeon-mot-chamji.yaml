@@ -1,0 +1,137 @@
+id: igeon-mot-chamji
+name:
+  ko: 이건 못 참지
+  en: null
+aliases:
+- 아 ㅋㅋ 이건 못 참지
+- XX는 못 참지
+- 못 참지
+kind: line
+origin:
+  region: kr
+  source: 2019년 무렵 인터넷 방송 채팅 유행어, 유튜버 말왕이 자주 씀
+  year: 2019
+  who: 말왕
+  line: 아 ㅋㅋ 이건 못 참지
+  look: 채팅·자막 형식 '아 ㅋㅋ ○○는 못 참지'
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B1%B4%20%EB%AA%BB%20%EC%B0%B8%EC%A7%80
+fetch:
+  query:
+  - 아 ㅋㅋ 이건 못 참지 말왕
+  urls:
+  - url: https://www.youtube.com/watch?v=mDkfUYgrxGo
+    start: null
+    end: null
+    note: '''말왕 이건못참지 모음''(42초). 말왕TV 원본 에피소드에서 따온 모음이며 대사 시각은 자막이 없어 못 잡음.'
+  local: null
+meaning: 좋은 걸 보고 도저히 못 참겠다며 하는 말
+explain: 2019년 무렵 인터넷 방송 채팅에서 유행했고 유튜버 말왕이 자주 썼다. '아 ㅋㅋ ○○는 못 참지'처럼 빈칸을 바꿔 쓴다. 눈앞의 유혹에 기꺼이 넘어갈 때 쓴다.
+meaning_en: '''Can''t resist this'' — when something is too good to hold back; also spread in YouTube comments as
+  ''can''t resist ○○ seconds ago''.'
+emotion:
+- 신남
+- 참을 수 없음
+use_when:
+- 다이어트 첫날 밤에 옆집에서 치킨 냄새가 넘어올 때
+- 누우면 안 되는 시간에 갓 빤 이불이 깔려 있을 때
+- 지갑을 닫기로 한 날 좋아하는 캐릭터 협업 컵이 나왔을 때
+- 퇴근길에 친구가 곱창에 한잔하자고 연락했을 때
+use_when_en:
+- When chicken smell drifts in on diet night one
+- When fresh bedding is laid out at the worst time
+- When a favorite character cup drops on your no-spend day
+- When a friend texts 'grilled tripe and a drink?' after work
+avoid:
+- 진지하게 참아야 하는 상황에 쓰기
+- 틀(아 ㅋㅋ ○○는 못 참지)을 안 따르고 문장으로 풀기
+- 한 영상에서 반복해 지치게 하기
+avoid_en:
+- Situations where you seriously have to hold back
+- Spelling it out as a sentence instead of the set frame
+- Repeating it in one video until it gets tiring
+swap:
+  keep:
+  - '''아 ㅋㅋ ○○는 못 참지'' 틀'
+  change:
+  - ○○ 자리
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 참겠다고 다짐하는 컷 바로 뒤에 이미 먹거나 사는 컷을 붙이고 '아 ㅋㅋ 이건 못 참지'를 아래에 올린다.
+  example:
+    situation: 학교 앞 붕어빵 트럭
+    text: 아 ㅋㅋ 이건 못 참지
+    situation_en: The fish-bread truck by campus
+    text_en: Ah lol, can't resist this
+tts:
+  ok: true
+  read: 아 ㅋㅋ / ○○는 / **못 참지**~
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: ''
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 말왕
+  works:
+  - 퍼플키스 웹예능('아ㅋㅋ 퍼플키스는 못 참지')
+  - '로스트 저지먼트: 심판받지 않은 기억'
+  - 리그 오브 레전드 2022 설맞이 이벤트
+  - 마플샵 광고
+  situations:
+  - 유혹
+  - 못 참음
+  - 인터넷 방송 채팅
+  - 댓글
+  - 좋은 것
+  - 음식
+  - 범용 드립
+  - 귀여운 것
+  see:
+  - 채팅
+  - 자막
+  topic:
+  - 유튜버·스트리머
+  - 줄임말·신조어
+  - 말투·대사
+  find:
+  - 이건 못 참지
+  - 좋은 걸 보고 못 참음
+  - 충동구매 자막
+  - 귀여운 걸 보면
+  - 방송 채팅 유행어
+  - 댓글 유행어
+  - 참을 수 없는 것
+variants:
+- text: XX초 전은 못 참지
+  note: 유튜브 댓글창에서 막 올라온 영상에 쓰는 형식
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B1%B4%20%EB%AA%BB%20%EC%B0%B8%EC%A7%80
+  use: false
+- text: 여러분들은 참을 수 있습니다
+  note: 못 참지 도배를 비꼰 기출변형
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B1%B4%20%EB%AA%BB%20%EC%B0%B8%EC%A7%80
+  use: false
+- text: 이걸 참네
+  note: 참은 경우의 변형
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B1%B4%20%EB%AA%BB%20%EC%B0%B8%EC%A7%80
+  use: false
+- text: 고양이는 못참지
+  note: 마플샵 광고 문구
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B1%B4%20%EB%AA%BB%20%EC%B0%B8%EC%A7%80
+  best: true
+  text_en: Cats, 못참지 (can't resist)
+  note_en: Marpple Shop ad copy
+- text: 참아서 마시멜로 2개 먹어라
+  note: 스탠퍼드 마시멜로 실험과 엮은 드립
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B1%B4%20%EB%AA%BB%20%EC%B0%B8%EC%A7%80
+  text_en: Hold back and you get 2 marshmallows
+  note_en: Joke tied to the Stanford marshmallow experiment

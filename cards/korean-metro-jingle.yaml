@@ -1,0 +1,132 @@
+id: korean-metro-jingle
+name:
+  ko: 지하철 안내 차임
+  en: Korean Metro jingle
+aliases:
+- Korean Metro Jingle
+- So Hoppy! Eyecatch Sound
+- 'Korean Metro Jingle/So Hoppy! Eyecatch Sound #1'
+kind: sound
+origin:
+  region: kr
+  source: 서울 지하철 안내방송 차임
+  year: null
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.myinstants.com/en/search/?name=korean
+  doubt: 서울 지하철 안내방송 소리인지, 열차가 들어올 때 나는 소리인지 확인하지 못함
+fetch:
+  query:
+  - 지하철 안내 차임
+  - Korean metro jingle
+  urls:
+  - url: https://www.youtube.com/watch?v=tQjH0Z0NgP0
+    start: '0:08.4'
+    end: '0:15.2'
+    note: '''Eyecatch Sound #1''(6.55초). 설명에 ''코리안 메트로'' 태그만 있고 출처 설명은 없음.'
+  - url: https://www.myinstants.com/en/instant/korean-metro-jingle-so-hoppy-eyecatch-sound-1-41095/
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 열차 도착·안내 방송 전 차임
+explain: 서울 지하철 안내방송 앞에 나오는 차임으로, 열차 도착 전 안내가 시작될 때 울린다. 이동·출퇴근 장면이나 '이번 역은' 장면 전환에 효과음으로 쓴다.
+meaning_en: Chime played before Korean subway arrival announcements.
+emotion:
+- 일상
+- 통근
+use_when:
+- 출퇴근·이동 장면 도입 1초
+- '''이번 역은'' 자막 장면 전환'
+- 아침 지하철을 타고 학교 가는 하루를 시작할 때
+- 환승을 놓치고 다음 열차를 멍하니 기다릴 때
+- 만원 열차에 몸을 구겨 넣고 퇴근하는 장면
+use_when_en:
+- 1-second intro for commuting or travel scenes
+- Transition with 'This stop is…' captions
+- When you start the day riding the morning subway to school
+- When you miss a transfer and wait blankly for the next train
+- A scene of squeezing onto a packed train after work
+avoid:
+- 실제 지하철 안내(안전·운행)로 오해되게 쓰기
+- 차임 전체를 길게 반복하기
+- 비슷한 다른 역 안내음과 헷갈려서 쓰기
+avoid_en:
+- Using it so it's mistaken for a real subway notice (safety, service)
+- Repeating the whole chime for long
+- Mixing it up with a different station jingle
+swap:
+  keep:
+  - 차임 전체
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 소리만(audio_only) 1초 도입. 출퇴근·이동 컷 시작 박에 맞춰 한 번만, -12~-6dB. myinstants 후보 4개를 들어 보고 고른다.
+  example:
+    situation: 장면 넘어갈 때 안내 소리
+    text: (지하철 차임)
+    situation_en: Announcement sound for a scene change
+    text_en: (subway chime)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people: []
+  works:
+  - So Hoppy!(아이캐치 사운드 제목에 병기)
+  situations:
+  - 지하철
+  - 안내방송
+  - 열차 도착
+  - 전환
+  - 환승
+  - 알림
+  - 효과음
+  see:
+  - 지하철
+  topic:
+  - 효과음
+  - 교통
+  - 노래
+  find:
+  - 지하철 안내방송
+  - 지하철 도착 소리
+  - 땡동 소리
+  - 열차 안내 차임
+  - 서울 지하철 소리
+  - 역 안내음
+  - 전철 도착 알림
+  - 지하철 효과음
+variants:
+- text: 지하철 환승 음악에 비트박스를 얹어보았다 🚈
+  note: 유튜브 쇼츠 제목, 환승음악 위에 비트박스
+  src: https://www.youtube.com/shorts/Vs8T9lVTdmc
+  best: true
+  text_en: I put beatboxing over the subway transfer music 🚈
+  note_en: YouTube Shorts title; beatbox over the transfer tune
+- text: 아무 노래나 어울리는 춤에 지하철 환승음악을 넣어보았다
+  note: 유튜브 쇼츠 제목, 춤 영상 배경음을 지하철 환승음악으로 바꿔 넣음
+  src: https://www.youtube.com/shorts/ykZtgW-CjR4
+  text_en: I put subway transfer music on a dance that fits any song
+  note_en: 'YouTube Shorts title: dance video BGM swapped for transfer music'
+- text: 지하철 환승음악 얼씨구야 강아지 리믹스
+  note: 유튜브 영상 제목, 환승음악 '얼씨구야'를 강아지 소리로 리믹스
+  src: https://www.youtube.com/watch?v=7o19af0ivzw
+  text_en: Subway transfer music "Eolssiguya" — puppy remix
+  note_en: YouTube title; transfer jingle remixed with dog sounds

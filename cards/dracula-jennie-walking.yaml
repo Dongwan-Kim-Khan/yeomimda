@@ -1,0 +1,129 @@
+id: dracula-jennie-walking
+name:
+  ko: Dracula 제니 리믹스 워킹
+  en: null
+aliases:
+- Dracula 워킹 챌린지
+- 제니 드라큘라 워킹
+- 드라큘라 제니 리믹스
+- 드라큘라 리믹스 워킹
+kind: format
+origin:
+  region: kr
+  source: 테임 임팔라 'Dracula'의 제니 참여 리믹스(2026-02-06 공개)
+  note: 유명인들의 참여가 이어지며 곡이 뒤늦게 순위를 거슬러 올랐다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/125
+fetch:
+  query:
+  - Dracula 제니 리믹스 워킹
+  urls:
+  - url: https://www.youtube.com/watch?v=0UPDBODtxzw
+    start: '1:53.5'
+    end: '2:03.0'
+    note: Tame Impala and JENNIE(공식) — 'Dracula (JENNIE Remix)' 공식 Lyric Video(3:30, 2026-02-06). 워킹 챌린지가 어느 구절에서
+      걸어 나오는지 문서에 없어 구간은 추정이고, 귀로 확인이 필요함.
+  local: null
+meaning: 제니 파트를 립싱크하며 카메라로 걸어오는 챌린지
+explain: 2026년 2월 테임 임팔라의 'Dracula'를 제니와 함께 다시 만든 판이 나오자 틱톡에서 시작됐다. 제니가 부른 대목에 맞춰 천천히 다가오다 분위기를 확 바꾼다. 달라진 옷이나 화장,
+  자신감을 보여 주고 싶을 때 쓴다.
+meaning_en: 'A global TikTok walking challenge: walk toward the camera lip-syncing to Jennie''s part of the ''Dracula''
+  remix and switch the mood.'
+emotion:
+- 도도
+- 전환
+use_when:
+- 동아리 소개에서 멤버가 한 명씩 걸어 나올 때
+- 말끔히 치운 방에 뿌듯하게 걸어 들어올 때
+- 새 옷을 입고 거울 앞으로 당당히 다가올 때
+- 화장을 마친 뒤 달라진 얼굴을 공개할 때
+use_when_en:
+- When club members strut out one by one in an intro
+- When you stride proudly into your freshly cleaned room
+- When you walk up to the mirror in a new outfit
+- When you reveal your face after doing your makeup
+avoid:
+- 음악 저작권을 확인하지 않고 공모전·광고에 쓰기
+- 립싱크가 어긋난 채 걸어오기
+- 가수를 조롱하는 연출
+avoid_en:
+- Contest entries or ads (music copyright)
+- Walking forward with the lip-sync out of time
+- Staging that mocks the singer
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 카메라를 낮게 두고 평범한 차림으로 걸어오다 박자에 맞춰 꾸민 모습 컷으로 바꾼다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-2
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 제니
+  - Tame Impala
+  works:
+  - Dracula(Tame Impala, JENNIE 리믹스)
+  situations:
+  - 워킹
+  - 립싱크
+  - 분위기 전환
+  - 패션
+  - 메이크업
+  - 자신감
+  - 변신
+  see:
+  - 걷기
+  - 카메라
+  - 립싱크
+  - 여자
+  topic:
+  - 춤
+  - 아이돌
+  - 틱톡 챌린지
+  - 노래
+  from:
+  - 제니
+  - Tame Impala
+  find:
+  - 카메라 향해 걸어오기
+  - 워킹 챌린지
+  - 립싱크하며 걷기
+  - 분위기 전환 영상
+  - 런웨이 걷기
+  - 변신 영상 음악
+  - 멋있게 걸어오는 영상
+  - 모델 걸음
+variants:
+- text: 제니 Dracula 챌린지… 한 분이 장르를 바꿔버림ㅋㅋ
+  note: 분위기를 엉뚱하게 바꾼 참여 영상을 모은 쇼츠 제목
+  src: https://www.youtube.com/shorts/SzSrK8I7Kbs
+  best: true
+  text_en: Jennie Dracula challenge… one person changed the whole genre lol
+  note_en: Shorts title compiling off-the-wall entries
+- text: 'When ur name is Jennie and live in Seoul #dracula #jenniekim #trend'
+  note: 이름이 제니인 일반인이 드라큘라 워킹 트렌드를 따라 한 쇼츠 제목
+  src: https://www.youtube.com/shorts/cGr6SzZOv7A
+  note_en: 'Shorts title: a non-celebrity named Jennie''s Dracula walk'
+- text: 'Now I''m Mr. Charisma... #trio #dracula #jennie #challenge'
+  note: 세 명이 함께 한 Dracula 챌린지 쇼츠 제목
+  src: https://www.youtube.com/shorts/3CV2tQo5FCs
+  note_en: 'Shorts title: three people doing the Dracula challenge'

@@ -1,0 +1,150 @@
+id: gwangjanghae-eomcheongna
+name:
+  ko: 굉장해 엄청나
+  en: Amazing, Incredible (Scanner Scan)
+aliases:
+- 스캐너 스캔
+- スゲーナスゴイデス
+- 굉장해 엄청나 카드
+- 스캐너 스케이트
+kind: image
+origin:
+  region: kr
+  source: 짱구는 못말려 극장판 '핸더랜드의 대모험'(대원방송 한국어판)
+  year: null
+  who: 짱구
+  line: 굉장해 엄청나!
+  look: 짱구가 '굉장해 엄청나' 트럼프 카드를 꺼내 외치는 장면 캡처
+  verified: checked
+  src: https://namu.wiki/w/%EA%B5%89%EC%9E%A5%ED%95%B4%20%EC%97%84%EC%B2%AD%EB%82%98
+fetch:
+  query:
+  - 굉장해 엄청나 짱구 핸더랜드
+  - 굉장해 엄청나 짤
+  urls:
+  - url: https://www.youtube.com/watch?v=6KucRvpBNdc
+    start: '0:24.5'
+    end: '0:27.5'
+    note: 극장판 짱구는 못말려 핸더랜드의 대모험 한국어 더빙(대원) 장면. 0:25~0:26.5에 짱구가 하트 트럼프 카드를 얼굴 앞에 든 고글 쓴 클로즈업.
+  local: null
+template:
+  url: https://i2.ruliweb.com/cmt/25/09/03/1990e8985fb33e68f.jpg
+  page: https://www.youtube.com/watch?v=6KucRvpBNdc
+  file: cache/_templates/gwangjanghae-eomcheongna.jpg
+  size:
+  - 1280
+  - 720
+  blank: false
+  animated: false
+  boxes: []
+  caption: top
+  note: 짱구 극장판 핸더랜드 트럼프 카드 "굉장해 엄청나" 고해상도 짤(글자 박힘).
+meaning: 대단하거나 쓸데없는 일에 외치는 감탄
+explain: 짱구 극장판 〈핸더랜드의 대모험〉에서 짱구가 트럼프 카드로 영웅들을 불러낼 때 외치던 주문이다. 추억의 장면이 짤로 돌았다. 믿기 힘든 걸 해낸 사람을 띄우거나 쓸데없는 재주를 비꼴 때
+  쓴다.
+meaning_en: Shin-chan's magic phrase 'Amazing, incredible!' for real feats or gloriously useless ones.
+emotion:
+- 놀람
+- 비꼼
+- 웃김
+use_when:
+- 친구가 귤껍질을 안 끊고 통째로 벗겨 냈을 때
+- 동기가 하루 만에 자격증 책 한 권을 끝냈다고 할 때
+- 아빠가 고장 난 리모컨을 두드려 살려 냈을 때
+- 후배가 볼펜 돌리기 기술을 삼십 분째 보여 줄 때
+use_when_en:
+- When a friend peels a tangerine in one unbroken piece
+- When a classmate finishes a certification book in a day
+- When dad whacks the dead remote back to life
+- When a junior shows pen-spinning tricks for thirty minutes
+avoid:
+- 애니 원본 캡처를 공모전·광고 영상에 그대로 쓰기(저작권)
+- 진짜 큰 성과를 칭찬하는 데 쓰면 비꼼이 안 읽힘
+- 카드 장면 구도를 바꿔 쓰기
+avoid_en:
+- Using original anime screenshots in contest entries or ads
+- 'Praising truly big results: the sarcasm won''t come through'
+- Changing the layout of the card scene
+swap:
+  keep:
+  - 짱구 카드 장면
+  change:
+  - 자막 상황
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2.0초, 무음. 쓸데없이 대단한 결과가 나온 컷에 짤을 올리고 자막 한 줄만 바꾼다.
+  example:
+    situation: 과제를 마감 3분 전에 냄
+    text: 굉장해 엄청나!
+    situation_en: Submitted the assignment 3 minutes before deadline
+    text_en: Amazing, incredible!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 짱구는 못말려 애니메이션이라 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 노하라 신노스케(짱구)
+  - 칸탐로보
+  - 액션가면
+  - 부리부리자에몽
+  - 스노우맨
+  works:
+  - '극장판 짱구는 못말려: 핸더랜드의 대모험(대원방송판·비디오판·일본어판)'
+  - 크레용 신짱 공식 스토어(실제 판매)
+  situations:
+  - 대단함
+  - 비꼼
+  - 쓸데없는 것
+  - 주문
+  - 소환
+  - 트럼프 카드
+  - 감탄
+  see:
+  - 어린이
+  - 카드
+  - 트럼프 카드
+  - 애니 캐릭터
+  topic:
+  - 애니·만화
+  - 일본 밈
+  - 말투·대사
+  from:
+  - 짱구는 못말려
+  - 크레용 신짱
+  find:
+  - 카드 꺼내며 외치는 아이
+  - 굉장해 엄청나
+  - 쓸데없는 걸 칭찬할 때
+  - 짱구 카드 대사
+  - 엄청난 일 했을 때 칭찬
+  - 스캐너 카드
+  - 비꼬는 감탄
+  - 핸더랜드 장면
+variants:
+- text: 🃏굉장해엄청나 트럼프를 노리는 스노우맨
+  note: 다른 장면 쇼츠 제목 앞에 붙여 감탄
+  src: https://www.youtube.com/shorts/cA-W_12O1bY
+  best: true
+  text_en: '🃏굉장해엄청나 (amazing, incredible): a snowman going after the trump card'
+  note_en: added in front of another scene's Shorts title
+- text: 굉장나 엄청해!
+  note: 스노우맨에게 쓰려다 주문을 틀리게 말해 마법이 발동 안 된 장면
+  src: https://namu.wiki/w/%EA%B5%89%EC%9E%A5%ED%95%B4%20%EC%97%84%EC%B2%AD%EB%82%98
+  use: false
+- text: 스캐너 스캔! / 스캐너 스케이트
+  note: 비디오판 번역 표기(비디오판에서는 '스캐너 스케이트'로도 나옴)
+  src: https://namu.wiki/w/%EA%B5%89%EC%9E%A5%ED%95%B4%20%EC%97%84%EC%B2%AD%EB%82%98
+  use: false

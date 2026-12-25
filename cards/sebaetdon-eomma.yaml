@@ -1,0 +1,100 @@
+id: sebaetdon-eomma
+name:
+  ko: 세뱃돈은 엄마가 맡아 줄게
+  en: Mom will keep your New Year money
+aliases:
+- 엄마가 맡아줄게
+- 세뱃돈 엄마가 맡아줄게
+kind: line
+origin:
+  region: kr
+  source: 설날마다 부모가 아이에게 하는 말
+  year: null
+  who: ''
+  line: 엄마가 맡아 줄게
+  look: 세뱃돈 봉투를 받자마자 손을 내미는 부모
+  verified: web
+  src: https://www.econovill.com/news/articleView.html?idxno=730059
+  src2: https://www.mt.co.kr/future/2023/01/22/2023012016381248480
+fetch:
+  query:
+  - 세뱃돈 엄마가 맡아줄게
+  - 엄마 은행 밈
+  urls: []
+  local: null
+meaning: 받자마자 사라지는 세뱃돈
+explain: 설날에 아이가 받은 세뱃돈을 부모가 맡겠다며 가져가던 데서 나온 농담. 맡긴 돈은 돌려받기 어렵다는 뜻으로 통한다. 내 몫이 들어오자마자 누가 대신 챙겨 갈 때 쓴다.
+meaning_en: 'A Korean New Year joke: parents ''keep'' the children''s holiday money, and it never comes back.'
+emotion:
+- 허탈
+- 억울
+- 웃김
+use_when:
+- 설날에 받은 봉투가 5분 만에 손에서 사라질 때
+- 친구가 내 감자튀김을 지켜 주겠다며 가져갈 때
+- 알바비가 들어오자마자 카드값으로 빠져나갈 때
+- 팀 상금을 선배가 일단 보관하겠다고 할 때
+- 어른이 되어 그때 그 통장의 행방을 물어볼 때
+use_when_en:
+- When the New Year envelope leaves your hands within five minutes
+- When a friend offers to 'guard' your fries
+- When your paycheck goes straight to the card bill
+- When a senior says they'll hold the team prize for now
+- When you're grown and ask where that account went
+avoid:
+- 실제 가족 돈 다툼 사연에 조롱으로 붙이기
+- 사기·횡령 피해 소식
+avoid_en:
+- Mocking a real family money dispute
+- News about real fraud or embezzlement
+swap:
+  keep:
+  - '''맡아 줄게'' 말투'
+  change:
+  - 맡는 사람과 맡기는 물건
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 봉투를 쥔 손과 내미는 손을 번갈아 1초씩, 말은 다정한 목소리로.
+  example:
+    situation: 팀플 상금을 조장이 챙길 때
+    text: 그 돈은 조장이 맡아 줄게
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 가족 농담이라 가볍게 쓰면 돼요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 설날
+  - 새해
+  - 용돈
+  see:
+  - 봉투
+  - 한복
+  - 엄마
+  topic:
+  - 가족
+  - 돈
+  - 말투·대사
+  from:
+  - 설날 가족 대화
+  find:
+  - 설날 돈 뺏어가는 엄마
+  - 세뱃돈 돌려줘
+  - 맡긴 세뱃돈 어디 갔어
+  - 엄마 통장 농담

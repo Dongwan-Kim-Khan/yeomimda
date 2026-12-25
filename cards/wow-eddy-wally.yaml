@@ -1,0 +1,121 @@
+id: wow-eddy-wally
+name:
+  ko: 와우 아저씨 (에디 월리)
+  en: Eddy Wally's "Wow"
+aliases:
+- 와우 할아버지
+- WoW 할아버지
+- 에디 월리 와우
+- Eddy Wally Wow
+kind: scene
+origin:
+  region: global
+  source: 에디 월리의 'Wally' 영상 (2007년 유튜브 업로드)
+  year: 2007
+  who: 에디 월리(벨기에 가수)
+  line: Wow!
+  look: 파란 화면 앞에서 얼굴이 아래에서 올라와 눈을 크게 뜨고 'Wow' 하고 윙크한 뒤 사라지는 장면
+  verified: checked
+  src: https://knowyourmeme.com/memes/eddy-wallys-wow
+  src2: https://namu.wiki/w/%EC%97%90%EB%94%94%20%EC%9B%94%EB%A6%AC
+fetch:
+  query:
+  - 와우 아저씨
+  - 에디 월리 와우
+  urls:
+  - url: https://www.youtube.com/watch?v=YdGi-L_yXlE
+    start: '0:01.7'
+    end: '0:05.0'
+    note: 파란 배경 앞에서 'Wow' 하고 윙크하는 에디 월리
+  local: null
+meaning: 놀라운 걸 보여 줄 때 끼우는 짧은 '와우!'
+explain: 벨기에 가수 에디 월리가 파란 배경 앞에서 'Wow!' 하고 윙크한 뒤 사라지는 짧은 영상이다. 2007년 유튜브에 올라온 뒤 몽타주 패러디 영상에 자주 끼워 넣는다. 뭔가 놀라운 걸
+  보여 줄 때 쓴다.
+meaning_en: A short clip of a man popping up, saying "Wow!" and winking, dropped in right after something impressive.
+emotion:
+- 감탄
+- 놀람
+- 능청
+- 웃김
+use_when:
+- 친구가 싱크대 막힌 걸 한 번에 뚫었을 때
+- 한 달 용돈이 사흘 만에 사라진 걸 확인했을 때
+- 교수님이 '이번엔 쉽게 냈다'는데 문제가 전부 서술형일 때
+- 룸메이트가 새벽 세 시에 청소를 시작했을 때
+- 첫 월급 명세서의 공제 금액을 봤을 때
+use_when_en:
+- When a friend unclogs the sink in one go
+- When you see your monthly allowance gone in three days
+- When the professor says 'I made it easy' but every question is an essay
+- When your roommate starts cleaning at 3 a.m.
+- When you see the deductions on your first paycheck
+avoid:
+- 고인이 된 사람을 놀리는 내용의 영상
+- 진짜 사고·재난 소식 영상
+- 광고·공모전에 영상 그대로 쓰기
+avoid_en:
+- Videos that mock the deceased
+- Footage of real accidents or disasters
+- Using the clip as-is in ads or contests
+swap:
+  keep:
+  - '''와우'' 소리와 윙크'
+  change:
+  - 놀라워하는 대상
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 3초쯤, 원래 소리 그대로. 놀라운 장면이 나온 바로 다음에 끼운다.
+  example:
+    situation: 룸메이트가 새벽 세 시에 청소를 시작했을 때
+    text: Wow!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 가수가 직접 나온 영상이라 광고나 공모전에는 그대로 쓰지 않는 게 좋아요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 에디 월리
+  works:
+  - Wally
+  situations:
+  - 감탄
+  - 놀라운 사실
+  - 몽타주
+  - 반응
+  see:
+  - 파란 배경
+  - 남자 얼굴
+  - 윙크
+  topic:
+  - 유튜버·스트리머
+  - 영어권 밈
+  - 표정 짤
+  - 말투·대사
+  from:
+  - 에디 월리
+  find:
+  - 와우 하고 윙크하는 아저씨
+  - 파란 배경 남자 와우
+  - 와우 할아버지 짤
+  - 벨기에 가수 와우
+  - 놀랄 때 끼우는 짧은 영상
+variants:
+- text: 발표하는 여성의 영상 위에 와우 얼굴을 얹은 편집
+  note: 2014년 1월 유튜버 h3h3Productions가 올림
+  src: https://knowyourmeme.com/memes/eddy-wallys-wow
+  text_en: An edit placing the Wow face over footage of a woman giving a presentation
+  note_en: Posted by YouTuber h3h3Productions in January 2014
+  use: false

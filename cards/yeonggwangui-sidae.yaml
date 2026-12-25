@@ -1,0 +1,111 @@
+id: yeonggwangui-sidae
+name:
+  ko: 영감님의 영광의 시대는 언제였죠?
+  en: When Were Your Glory Days, Old Man?
+aliases:
+- 난 지금입니다
+- 영광의 시대는 언제였죠
+- 강백호 영광의 시대
+kind: line
+origin:
+  region: global
+  source: 만화 〈슬램덩크〉
+  year: null
+  who: 강백호
+  line: 영감님의 영광의 시대는 언제였죠? 국가대표였을 때였나요? 난 지금입니다!
+  look: 부상을 입은 강백호가 안한수 감독을 바라보며 지금이 자신의 전성기라고 외치는 명장면
+  verified: web
+  src: https://namu.wiki/w/%EA%B0%95%EB%B0%B1%ED%98%B8(%EC%8A%AC%EB%9E%A8%EB%8D%A9%ED%81%AC)
+  src2: https://www.mk.co.kr/news/society/10655524
+fetch:
+  query:
+  - 강백호 영광의 시대
+  - 슬램덩크 난 지금입니다
+  urls: []
+  local: null
+meaning: 과거가 아니라 바로 지금이 내 인생의 전성기라는 비장한 다짐
+explain: 만화 〈슬램덩크〉에서 주인공 강백호가 안한수 감독에게 던진 대사다. 더빙판에서 강수진 성우의 목소리로도 유명하며, 영화 〈더 퍼스트 슬램덩크〉 개봉 뒤 다시 주목받았다. 힘든 순간이나
+  새로운 도전을 앞두고 지금이 가장 빛나는 때라고 외칠 때 쓴다.
+meaning_en: Sakuragi Hanamichi's iconic line from Slam Dunk declaring that his glory days are right now, used to
+  hype up a present peak or new challenge.
+emotion:
+- 비장함
+- 열정
+- 감동
+- 웃김
+use_when:
+- 야근이나 시험 준비를 앞두고 스스로 기합을 넣을 때
+- 인생 최고 점수나 성과를 찍어 친구에게 자랑할 때
+- 복귀전이나 새 도전을 시작하며 전성기라고 외칠 때
+- 별일 아닌 게임 연승을 거창하게 기념할 때
+use_when_en:
+- When hyping yourself up before a tough exam or late-night deadline
+- When celebrating a personal best with friends
+- When declaring a comeback or fresh start as your prime era
+- When dramatically celebrating a winning streak in a casual game
+avoid:
+- 타인의 전성기가 끝났다고 조롱하는 분위기
+avoid_en:
+- Mocking someone by implying they are past their prime
+swap:
+  keep:
+  - '''영광의 시대는 언제였죠?'' 질문 구조'
+  - '''난 지금입니다!'' 맺음'
+  change:
+  - 부를 호칭과 과거 전성기 예시
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 질문은 차분하게 깔고 '난 지금입니다!'에서 화면을 확 당기며 강조한다.
+  example:
+    situation: 방학에 드디어 자격증 필기 합격 화면을 띄웠을 때
+    text: 다들 언제냐고 묻지만... 난 지금입니다!
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 문장만 패러디하는 건 무난하지만 만화·영화 장면이나 더빙 음성을 그대로 넣으면 저작권에 걸려요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 강백호
+  - 강수진
+  works:
+  - 슬램덩크
+  - 더 퍼스트 슬램덩크
+  situations:
+  - 열정
+  - 도전
+  - 전성기
+  - 각오
+  see:
+  - 빨간 머리 농구 선수
+  - 비장한 옆모습
+  topic:
+  - 애니·만화
+  - 영화
+  - 말투·대사
+  - 스포츠
+  - 일본 밈
+  from:
+  - 슬램덩크
+  find:
+  - 슬램덩크 지금이 전성기 대사
+  - 강백호 국가대표 명대사
+  - 더 퍼스트 슬램덩크 강백호
+variants:
+- text: 제 영광의 시대는 강백호 다시 맡은 지금
+  note: 성우 강수진 인터뷰 기사 제목 (매일경제)
+  src: https://www.mk.co.kr/news/society/10655524
+  text_en: My glory days are right now, playing Kang Baek-ho again
+  note_en: Headline of an interview with voice actor Kang Soo-jin (Maeil Business Newspaper)

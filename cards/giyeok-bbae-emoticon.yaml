@@ -1,0 +1,127 @@
+id: giyeok-bbae-emoticon
+name:
+  ko: ㄱ- (기역빼기)
+  en: ㄱ- emoticon
+aliases:
+- 기역빼기
+- ㄱㅡ
+- ㄱ—
+- ㄱ–
+kind: line
+origin:
+  region: kr
+  source: 2000년대 초중반 포털·플래시 시대 이모티콘
+  year: null
+  who: null
+  line: ㄱ-
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%E3%84%B1-
+fetch:
+  query:
+  - ㄱ- 이모티콘 유래
+  - 기역빼기 치지직
+  urls: []
+  local: null
+meaning: 허무하거나 정색할 때 쓰는 'ㄱ-' 이모티콘
+explain: 2000년대 초중반 플래시 영상과 게시글에서 쓰던 썩소 이모티콘이다. 입 표현이 없어 점점 허무함·난감함을 뜻하게 됐고, 2024년쯤 다시 쓰였다. 어이없는 말을 듣고 말없이 정색할 때
+  쓴다.
+meaning_en: '''ㄱ-'', a flat deadpan emoticon for being unimpressed, revived around 2024.'
+emotion:
+- 허무
+- 난감
+- 정색
+use_when:
+- 밤새 만든 자료를 보고 교수님이 '처음부터 다시'라고 할 때
+- 친구가 약속 시간에 이제 일어났다고 톡을 보낼 때
+- 치킨을 시켰는데 치킨무만 도착했을 때
+- 퇴근 직전에 '간단한 거 하나만'이라며 일이 넘어올 때
+use_when_en:
+- When the professor says redo it all after your all-nighter
+- When a friend texts 'just woke up' at meeting time
+- When only the pickled radish arrives with no chicken
+- When 'just one quick thing' lands right before you leave
+avoid:
+- 진짜 화난 감정 표현에 쓰기(허무·난감 뉘앙스가 깨짐)
+- 이모티콘 'ㄱ-'를 문장 속에 섞어 읽기 어렵게 쓰기
+- 큰 글자로 오래 띄워 설명하기(보자마자 읽히는 짧은 자막이 좋음)
+avoid_en:
+- Real anger (it breaks the blank, awkward nuance)
+- Mixing 'ㄱ-' into a sentence so it is hard to read
+- Showing it big and long (it should be a caption you read at a glance)
+swap:
+  keep:
+  - '''ㄱ-'' 표기'
+  change:
+  - 대상 장면
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2초. 어이없는 컷 직후 'ㄱ-' 한 글자 자막만 작게 띄우고 소리는 없다. TTS로 읽을 때도 짧게 한 번.
+  example:
+    situation: 팀플 분량 나 혼자 다 함
+    text: ㄱ-
+    situation_en: Did the whole team project alone
+    text_en: ㄱ- (deadpan face)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: '2024'
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - xQc
+  - 만년삼(입시명문 사립 정글고등학교)
+  works:
+  - 입시명문 사립 정글고등학교
+  - 질주쾌감 스케쳐 시리즈
+  - 더블 드래곤 시리즈
+  - 치지직
+  situations:
+  - 허무
+  - 난감함
+  - 정색
+  - 썩소
+  - 표정
+  - 무표정
+  - 인터넷 초창기
+  see:
+  - 이모티콘
+  - 썩은 미소
+  topic:
+  - 인터넷 문화
+  - 표정 짤
+  - 줄임말·신조어
+  from:
+  - 치지직
+  find:
+  - 썩소 이모티콘
+  - 허무한 표정 문자
+  - 정색 이모지
+  - 난감할 때 쓰는 기호
+  - ㄱ 하나 쓰는 반응
+  - 어이없는 표정 기호
+  - 한글 자음 이모티콘
+  - 실소 표현
+variants:
+- text: '천문학자: ㄱ- / 진실을 알고 있는 사람: ㄱ-'
+  note: '2024년 재유행 때의 쓰임 예: ''~한 사람의 표정'' 형식'
+  src: https://namu.wiki/w/%E3%84%B1-
+  best: true
+  text_en: 'Astronomer: ㄱ- / Person who knows the truth: ㄱ-'
+  note_en: 'Example from the 2024 revival: ''face of someone who ~'''
+- text: ㄱㅡ, ㄱ–, ㄱ—
+  note: 표기 변형(붙임표·줄표·하이픈 차이)
+  src: https://namu.wiki/w/%E3%84%B1-
+  use: false

@@ -1,0 +1,109 @@
+id: aegiya-gaja
+name:
+  ko: 애기야 가자
+  en: Come on, baby (Lovers in Paris)
+aliases:
+- 파리의 연인 박신양 애기야 가자
+- 한기주 애기야 가자
+- 아기야 가자
+- 박신양 명대사
+kind: scene
+origin:
+  region: kr
+  source: 파리의 연인 (SBS 드라마) 4화
+  year: 2004
+  who: 한기주(박신양 분)
+  line: 애기야 가자
+  look: 야외에서 안경 쓴 남자가 한 여자를 '애기'라 부르고, 여자가 놀라 자기 가슴을 가리키는 장면
+  verified: checked
+  src: https://namu.wiki/w/%ED%8C%8C%EB%A6%AC%EC%9D%98%20%EC%97%B0%EC%9D%B8
+  src2: https://www.youtube.com/watch?v=UJZqS8dyUA8
+fetch:
+  query:
+  - 파리의 연인 애기야 가자
+  urls:
+  - url: https://www.youtube.com/watch?v=UJZqS8dyUA8
+    start: '4:43.8'
+    end: '4:50.4'
+    note: BBACKDRA - SBS OLD DRAMA — 한기주가 '애기야 가자'를 두 번 말하고 태영이 '저요?'라고 되묻는 장면
+  local: null
+meaning: 상대를 '애기'라 부르며 같이 가자는 말
+explain: SBS 드라마 〈파리의 연인〉에서 한기주(박신양)가 강태영(김정은)을 '애기'라 부르며 같이 가자고 한 말. 당시 연인 사이 애칭이 '애기'로 바뀔 만큼 크게 유행했다. 친구나 연인을
+  장난스럽게 데리고 갈 때 쓴다.
+meaning_en: A line calling someone 'baby' and telling them to come along, which turned 'aegi' into a couples' pet
+  name.
+emotion:
+- 설렘
+- 당당함
+- 장난
+use_when:
+- 수업이 끝나고 같이 학식 먹으러 가자며 친구를 끌고 갈 때
+- 밤새 과제한 친구를 데리고 야식 먹으러 갈 때
+- 룸메이트에게 편의점 가자고 장난칠 때
+- 약속 시간 다 됐는데 꾸물대는 친구를 데리러 갔을 때
+use_when_en:
+- When you drag a friend to the cafeteria after class
+- When you take a friend out for a snack after an all-night assignment
+- When you jokingly ask your roommate to come to the convenience store
+- When you go fetch a friend who is dawdling past meeting time
+avoid:
+- 실제로 상대가 불편해하는 호칭이 될 수 있는 직장·교수 앞
+- 광고·공모전에 드라마 장면 그대로 쓰기
+avoid_en:
+- Workplaces or professors, where the nickname may feel inappropriate
+- Using the drama clip as-is in ads or contests
+swap:
+  keep:
+  - '''애기야''라고 부르는 첫 말'
+  - 당당한 표정
+  change:
+  - 같이 가는 곳
+edit:
+  layout: hero
+  sec: 6.5
+  audio: original
+  note: 3~5초, 원래 소리 그대로. 한 번만 쓰면 짧고 두 번 쓰면 '저요?'까지 살린다.
+  example:
+    situation: 약속 시간이 다 됐는데 꾸물대는 친구를 데리러 갔을 때
+    text: 애기야 가자
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 박신양
+  - 김정은
+  works:
+  - 파리의 연인
+  situations:
+  - 같이 가자
+  - 호칭
+  - 장난
+  - 설렘
+  see:
+  - 안경 쓴 남자
+  - 야외
+  - 놀란 여자
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 파리의 연인
+  find:
+  - 안경 쓴 남자가 애기야 가자 하는 장면
+  - 박신양 명대사
+  - 파리의 연인 애기야
+  - 옛날 드라마 로맨스 대사
+  - 저요 하고 놀라는 여자 짤

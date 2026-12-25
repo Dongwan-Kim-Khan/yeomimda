@@ -1,0 +1,122 @@
+id: dramatic-chipmunk
+name:
+  ko: 극적으로 돌아보는 다람쥐 (Dramatic Look)
+  en: Dramatic Chipmunk (Dramatic Prairie Dog)
+aliases:
+- 드라마틱 프레리도그
+- 프레리독 돌아보는 짤
+- Dramatic Look
+- 돌아보는 다람쥐
+- 쳐다보는 프레리도그
+kind: scene
+origin:
+  region: global
+  source: 일본 TV 〈Hello! Morning〉 'Mini Moni Chicca' 코너 영상을 2007년 유튜브 사용자가 편집
+  year: 2007
+  who: 프레리도그(동물)
+  line: null
+  look: 작은 동물이 고개를 휙 돌려 카메라 쪽으로 눈을 크게 뜨고 굳은 채 화면이 확 다가가는 장면
+  verified: checked
+  src: https://knowyourmeme.com/memes/dramatic-chipmunk
+  src2: https://laughingsquid.com/dramatic-prairie-dog-aka-dramatic-chipmunk/
+fetch:
+  query:
+  - 프레리도그 돌아보는 밈
+  - dramatic look prairie dog
+  urls:
+  - url: https://www.youtube.com/watch?v=y8Kyi0WNg40
+    start: '0:00.7'
+    end: '0:05.4'
+    note: 프레리도그가 고개를 돌려 굳는 'Dramatic Look' 원본 영상
+  local: null
+meaning: 별일 아닌 일에 극적으로 놀라 얼어붙는 순간
+explain: 일본 TV 프로그램 〈Hello! Morning〉에 나온 프레리도그가 고개를 돌리는 장면에 극적인 음악을 붙여 2007년 유튜브에 올라온 영상이다. 심각한 표정과 갑작스러운 줌 때문에
+  밈이 됐다. 뜻밖의 말이나 사실을 듣고 얼어붙을 때 쓴다.
+meaning_en: A prairie dog whips its head around and freezes with dramatic music, used for a shocked, frozen reaction
+  to a trivial surprise.
+emotion:
+- 놀람
+- 당황
+- 긴장
+- 웃김
+use_when:
+- 조별 과제 단톡방에 '발표가 내일이었다'는 말이 올라왔을 때
+- 조용한 도서관에서 내 폰 알람이 크게 울렸을 때
+- 교수님이 '지금 이름 부르는 사람 앞으로 나오세요'라고 할 때
+- 친구가 '너 그거 들었어?' 하고 소곤거릴 때
+use_when_en:
+- When someone in the group chat says the presentation is tomorrow
+- When your phone alarm rings loudly in a quiet library
+- When the professor says everyone I name should come up front
+- When a friend whispers, 'Did you hear about that?'
+avoid:
+- 실제 사고·재난 소식에 웃기게 붙이기
+- 원본 영상을 광고·공모전에 그대로 쓰기
+- 진지한 사과·위로 장면
+avoid_en:
+- Attaching it jokingly to real accidents or disasters
+- Using the original footage as is in ads or contests
+- Serious apologies or comfort scenes
+swap:
+  keep:
+  - 고개를 돌려 굳는 타이밍
+  - 갑작스러운 줌인
+  change:
+  - 놀라게 한 일
+edit:
+  layout: hero
+  sec: 4.5
+  audio: original
+  note: 4~5초, 원래 소리 그대로. 놀라게 하는 말이나 장면을 1초 먼저 보여 준다.
+  example:
+    situation: 단톡방에 '내일 조별 발표인 거 알지?'라는 말이 올라왔을 때
+    text: 헉
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 일본 방송 영상과 영화 음악이 섞여 있어서 광고에 쓰면 저작권 문제가 생길 수 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people: []
+  works:
+  - Hello! Morning
+  - Dramatic Look
+  situations:
+  - 깜짝 놀람
+  - 얼어붙음
+  - 당황
+  - 긴장
+  see:
+  - 프레리도그
+  - 다람쥐
+  - 클로즈업
+  - 줌인
+  - 동물
+  topic:
+  - 동물
+  - 영어권 밈
+  - 유튜버·스트리머
+  from:
+  - Hello! Morning
+  find:
+  - 돌아보는 다람쥐 짤
+  - 눈 크게 뜬 햄스터 밈
+  - 갑자기 줌인되는 동물
+  - 놀라서 얼어붙은 다람쥐
+  - 프레리도그 밈
+variants:
+- text: Dramatic Cat / Dramatic Chihuahua 등
+  note: 다른 동물로 같은 연출을 한 영상들
+  src: https://knowyourmeme.com/memes/dramatic-chipmunk
+  text_en: Dramatic Cat / Dramatic Chihuahua
+  note_en: Spin-off videos using other animals in the same style
+  use: false

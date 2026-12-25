@@ -1,0 +1,98 @@
+id: kkuankku
+name:
+  ko: 꾸안꾸
+  en: Kkuankku (Effortlessly put-together look)
+aliases:
+- 꾸민 듯 안 꾸민 듯
+kind: line
+origin:
+  region: kr
+  source: 패션·뷰티 온라인 유행어 (2019)
+  year: 2019
+  who: 불특정
+  line: 꾸안꾸
+  look: 텍스트 줄임말 표현
+  verified: web
+  src: https://namu.wiki/w/%EA%BE%B8%EC%95%88%EA%BE%B8
+  src2: https://www.joongang.co.kr/article/23900610
+fetch:
+  query:
+  - 꾸안꾸
+  - 꾸민 듯 안 꾸민 듯
+  urls: []
+  local: null
+meaning: '''꾸민 듯 안 꾸민 듯'' 자연스러운 멋을 이르는 말'
+explain: '''꾸민 듯 안 꾸민 듯''의 줄임말로, 2019년 후반부터 패션·뷰티 영역에서 쓰였다. 반대말 ''꾸꾸꾸''는 ''꾸미고 꾸미고 또 꾸민'' 풀세팅 또는 ''꾸며도 꾸질꾸질''이라는
+  뜻으로 함께 언급된다. 과하지 않으면서도 신경 쓴 티가 은은히 나는 옷차림이나 화장을 말할 때 쓴다.'
+meaning_en: Short for 'styled yet seemingly unstyled,' describing an effortlessly neat fashion or makeup look.
+emotion:
+- 자연스러움
+- 세련
+- 편안
+use_when:
+- 오랜만에 만나는 동창 모임에 무엇을 입고 갈지 고민할 때
+- 등교룩이나 출근룩 숏폼에서 과하지 않은 코디를 소개할 때
+- 소개팅 전에 너무 힘준 느낌은 피하고 싶어 옷을 고를 때
+- 친구가 후드티 하나 걸쳤는데도 이상하게 태가 날 때
+use_when_en:
+- When choosing an outfit for a casual reunion without looking overdressed
+- When filming a low-key campus or office lookbook
+- When dressing for a first date without appearing to try too hard
+- When a friend throws on a hoodie and still looks surprisingly sharp
+avoid:
+- 예식장·장례식처럼 격식 기준이 뚜렷한 복장 안내
+- 정답 없는 스타일 차이를 비꼬아 평가하기
+avoid_en:
+- Dress codes for weddings or funerals with strict formality rules
+- Mocking someone's outfit under the guise of style labels
+swap:
+  keep:
+  - 세 글자 리듬
+  - 힘 뺀 듯한 세련미 뜻
+  change:
+  - 옷차림 외에 메이크업·인테리어에도 적용
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 화려한 착장과 대비해 보여 주면 의미가 설명 없이 바로 읽힌다.
+  example:
+    situation: 소개팅 앞두고 거울 앞에서 옷을 갈아입으며 룩북을 찍을 때
+    text: 오늘은 과하지 않게 꾸안꾸로 가자
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 패션 일상어로 쓰이는 말이라 저작권 제약이 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 코디
+  - 등교룩
+  - 소개팅 복장
+  - 메이크업
+  see:
+  - 착장 컷
+  - 패션 자막
+  topic:
+  - 줄임말·신조어
+  - 패션·외모
+  from:
+  - 패션·뷰티 유행어
+  find:
+  - 자연스럽게 꾸민 패션 말
+  - 꾸꾸꾸 반대말
+  - 안 꾸민 것 같은 코디
+  - 내추럴룩 줄임말

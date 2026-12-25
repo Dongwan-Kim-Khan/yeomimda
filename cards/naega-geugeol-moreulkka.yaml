@@ -1,0 +1,126 @@
+id: naega-geugeol-moreulkka
+name:
+  ko: 내가 그걸 모를까
+  en: Don't you think I know that?
+aliases:
+- 내가 그걸 모를까 고양이
+- 내가 그걸 알까
+kind: line
+origin:
+  region: kr
+  source: 래퍼 버벌진트 정규 7집(2021) 수록곡 '내가 그걸 모를까'의 반복 구간이 X에서 밈으로 퍼짐
+  year: 2025
+  who: 버벌진트(원곡)
+  line: 내가 그걸 모를까 (반복)
+  look: 고양이·캐릭터·최애 사진 위에 인스타 스토리 음악 자막처럼 글자 크기가 제각각인 '내가 그걸 모를까'를 얹는다.
+  verified: web
+  src: https://maily.so/trendaword/posts/knrj2n4wzld
+  src2: https://gogumafarm.kr/%ea%b7%80%ed%95%98%ea%b2%8c-%ec%9e%90%eb%9e%80-%eb%82%b4%ea%b0%80-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88%ec%9d%80-%ec%95%8c%ec%95%84%ec%95%bc-%ed%95%98%ec%a7%80-%ec%95%8a%ec%9d%84%ea%b9%8c-202/
+fetch:
+  query:
+  - 내가 그걸 모를까 밈
+  - 버벌진트 내가 그걸 모를까
+  urls: []
+  local: null
+meaning: 이미 아는데도 못 고친다고 받아치는 말
+explain: 버벌진트가 2021년에 낸 정규 7집의 '내가 그걸 모를까'에서 반복되는 구절이 X에서 밈이 됐다. 고양이나 최애 사진에 크기가 제각각인 글자로 얹는다. 뻔한 충고를 듣고 억울하거나 합리화할
+  때 쓴다.
+meaning_en: '''You think I don''t know that?'' — pushing back on advice you already know but can''t follow.'
+emotion:
+- 억울
+- 합리화
+- 체념
+use_when:
+- 일찍 자면 안 피곤하다는 말을 새벽 세 시에 들을 때
+- 통장 보고 배달 좀 줄이라는 잔소리를 들을 때
+- 과제는 미리 하면 편하다는 조언을 마감날 들을 때
+- 거북목 자세를 고치라는 말을 누운 채 들을 때
+use_when_en:
+- When someone says sleep earlier at 3 a.m.
+- When you're told to order less delivery
+- When 'start early' arrives on deadline day
+- When you hear 'fix your posture' while lying down
+avoid:
+- 원곡 가사 이어 쓰기
+avoid_en:
+- Continuing with the original song's lyrics
+swap:
+  keep:
+  - '''내가 그걸 모를까'' 반복'
+  - 크기 제각각 자막
+  change:
+  - 앞에 붙는 충고(집밥이 건강에 좋다고?)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 충고를 화면 위에 작게 적고, 눈을 치켜뜬 사진에 크기가 다른 글자를 하나씩 띄운다.
+  example:
+    situation: 일찍 자라는 말을 들었을 때
+    text: 일찍 자야 한다고? 내가 그걸 모를까
+    situation_en: Told to go to bed early
+    text_en: Sleep early? You think I don't know that?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-08
+risk:
+  level: mid
+  note: 원곡 음원은 쓰지 말고 문구만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 버벌진트
+  works:
+  - 버벌진트 7집(2021)
+  situations:
+  - 억울
+  - 충고
+  - 합리화
+  - 알면서도
+  - 자조
+  see:
+  - 고양이
+  topic:
+  - 노래
+  - 동물
+  - 말투·대사
+  from:
+  - 버벌진트
+  find:
+  - 알고 있다고
+  - 이미 아는 충고
+  - 잔소리 듣기 싫을 때
+  - 고양이 노래 자막
+  - 알면서 못 고침
+  - 억울한 합리화
+  - 스토리 가사 자막
+  - 랩 반복 구간
+variants:
+- text: 내가 변명인걸 모를까?
+  note: '듀오링고 코리아 숏폼: 영어 공부 미루는 댓글을 위에 띄우고 이 노래와 함께 답함(고구마팜 소개)'
+  src: https://gogumafarm.kr/%ea%b7%80%ed%95%98%ea%b2%8c-%ec%9e%90%eb%9e%80-%eb%82%b4%ea%b0%80-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88%ec%9d%80-%ec%95%8c%ec%95%84%ec%95%bc-%ed%95%98%ec%a7%80-%ec%95%8a%ec%9d%84%ea%b9%8c-202/
+  best: true
+  text_en: You think I don't know it's an excuse?
+  note_en: 'Duolingo Korea short: reply to a procrastination comment'
+- text: 마라탕이 아니라 집밥이 건강에 좋다고? 내가 그걸 모를까?
+  note: 뉴스레터 트렌드어워드 429호에 실린 예
+  src: https://maily.so/trendaword/posts/knrj2n4wzld
+  text_en: Home cooking is healthier than malatang? You think I don't know that?
+  note_en: Example from the Trend A Word newsletter, no. 429
+- text: 이 여행 뭔가 이상하다고? 내가 그걸 모를까?
+  note: tvN 예능 <콩콩팥팥> 공식 계정이 팩 한 채 배 타는 장면 짤에 붙인 글(고구마팜 소개)
+  src: https://gogumafarm.kr/%ea%b7%80%ed%95%98%ea%b2%8c-%ec%9e%90%eb%9e%80-%eb%82%b4%ea%b0%80-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88%ec%9d%80-%ec%95%8c%ec%95%84%ec%95%bc-%ed%95%98%ec%a7%80-%ec%95%8a%ec%9d%84%ea%b9%8c-202/
+  text_en: This trip seems kind of off, you say? You think I don't know that?
+  note_en: A tvN show's official account caption (via Gogumafarm)
+- text: 내가 그걸 모를까? 내가 그걸 모를까? 흠..
+  note: 뉴스레터 트렌드어워드 비하인드에서 에디터가 스스로에게 붙여 쓴 문장
+  src: https://maily.so/trendaword/posts/knrj2n4wzld
+  text_en: You think I don't know that? You think I don't know that? Hmm..
+  note_en: 'Trend A Word newsletter: the editor saying it to themself'

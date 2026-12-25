@@ -1,0 +1,135 @@
+id: arthurs-fist
+name:
+  ko: 아서 주먹 짤
+  en: Arthur's Fist
+aliases:
+- 아더 주먹 짤
+- 내 친구 아서 주먹
+- Clenched Fist
+- 주먹 꽉 쥔 짤
+kind: image
+origin:
+  region: global
+  source: 내 친구 아서 (Arthur, PBS) 시즌4 'Arthur's Big Hit'
+  year: 1999
+  who: 아서 리드 (Arthur Read)
+  line: null
+  look: 노란 스웨터를 입은 아서의 오른손 주먹이 화면 중앙에 클로즈업되어 꽉 쥐어져 있는 정사각형/가로 짤.
+  verified: web
+  src: https://knowyourmeme.com/memes/arthurs-fist
+  src2: https://namu.wiki/w/%EB%82%B4%20%EC%B9%9C%EA%B5%AC%20%EC%95%84%EC%84%9C
+fetch:
+  query:
+  - Arthur fist meme
+  - 아서 주먹 짤
+  urls:
+  - url: https://knowyourmeme.com/memes/arthurs-fist
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/1866qe.jpg
+  page: https://imgflip.com/memesearch?q=Arthur%27s%20Fist
+  file: cache/_templates/arthurs-fist.jpg
+  size:
+  - 583
+  - 328
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 노란 스웨터 아서의 쥔 주먹 원본 클로즈업(빈 틀). imgflip 확인 완료.
+meaning: 화를 꾹 누르며 주먹만 꽉 쥐는 짤
+explain: 미국 애니메이션 '내 친구 아서'의 한 에피소드에 나온, 노란 스웨터를 입은 아서의 주먹을 가까이서 잡은 장면이다. 말은 없어도 주먹이 속마음을 다 보여 준다. 한 대 치고 싶을 만큼
+  짜증 나지만 참아야 할 때 쓴다.
+meaning_en: 'A clenched fist: holding back the urge to punch something'
+emotion:
+- 분노
+- 참는중
+- 짜증
+- 억울
+use_when:
+- 조별과제에서 한 것 없는 조원이 고생했다고 말할 때
+- 손님이 반말로 주문하는데 웃으며 받아야 할 때
+- 동생이 내 옷을 말없이 입고 나가서 뭘 묻혀 왔을 때
+- 게임에서 팀원이 자기 실수를 내 탓으로 돌릴 때
+use_when_en:
+- When the teammate who did nothing says 'good work, everyone'
+- When a rude customer orders and you still have to smile
+- When your sibling borrows your clothes and returns them stained
+- When a teammate blames you for their own mistake in a game
+avoid:
+- 실제 폭력을 예고·협박하는 맥락
+- 아무 맥락 없이 남용
+avoid_en:
+- Contexts that announce or threaten real violence
+- Overusing it with no context
+swap:
+  keep:
+  - 주먹 쥔 손 클로즈업 구도 자체
+  - 과한 설명 없이 캡션 한 줄과 매치
+  change:
+  - 상단/하단 상황 문구
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 얄미운 말이 끝나는 순간 주먹 컷으로 바로 넘기고 천천히 확대하며 1초 둔다.
+  example:
+    situation: 조원이 발표 하루 전에 '저 내일 못 가요' 보냈을 때
+    text: 오늘도 참을 인 세 개... (아서 주먹)
+    situation_en: Teammate texts 'can't come' the day before the talk
+    text_en: Holding it in again today... (Arthur's fist)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: PBS 애니메이션 캡처 이미지라 그대로 쓰는 건 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Arthur Read
+  - 아서 리드
+  works:
+  - 내 친구 아서
+  - Arthur
+  situations:
+  - 참는중
+  - 주먹쥠
+  - 한대치고싶음
+  - 일상짜증
+  - 속부글부글
+  - 인내심
+  see:
+  - 주먹
+  - 노란 스웨터
+  - 동물
+  topic:
+  - 애니·만화
+  - 표정 짤
+  - 캐릭터
+  from:
+  - 내 친구 아서
+  find:
+  - 꽉 쥔 주먹
+  - 화 참는 중
+  - 분노 꾹 참기
+  - 주먹 클로즈업
+  - 한 대 치고 싶을 때
+  - 짜증나는데 참는다
+variants:
+- text: when people say 'Harambe was just a gorilla'
+  note: 2016-07-28 레딧 r/blackpeopletwitter에 아서 주먹 짤과 함께 올라온 캡션
+  src: https://knowyourmeme.com/memes/arthurs-fist
+  best: true
+  note_en: 2016-07-28 r/blackpeopletwitter (4,800+ upvotes)

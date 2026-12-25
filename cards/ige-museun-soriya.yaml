@@ -1,0 +1,104 @@
+id: ige-museun-soriya
+name:
+  ko: 이게 무슨 소리야
+  en: What is this?! We lost again?! (Taejo Wang Geon)
+aliases:
+- 견훤 이게 무슨 소리야
+- 이게 무슨 소리야 또 졌어
+- 태조 왕건 견훤 두루마리
+kind: scene
+origin:
+  region: kr
+  source: 태조 왕건 (KBS 대하드라마) 134회
+  year: 2000
+  who: 견훤(서인석 분)
+  line: 이게 무슨 소리야! (두루마리를 흔들며) 또 졌어!!!
+  look: 금관을 쓴 왕이 병풍 앞에서 두루마리를 읽다가 화를 내며 일어서는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EA%B2%AC%ED%9B%A4(%ED%83%9C%EC%A1%B0%20%EC%99%95%EA%B1%B4)
+  src2: https://namu.wiki/w/%EB%88%84%EA%B0%80%20%EA%B8%B0%EC%B9%A8%20%EC%86%8C%EB%A6%AC%EB%A5%BC%20%EB%82%B4%EC%97%88%EB%8A%94%EA%B0%80
+fetch:
+  query:
+  - 태조 왕건 견훤 이게 무슨 소리야 또 졌어
+  urls:
+  - url: https://www.youtube.com/watch?v=ASYrqaLobVQ
+    start: '0:00.0'
+    end: '0:05.0'
+    note: 견훤이 두루마리를 보다가 '이게 무슨 소리야, 또 졌어'를 외치는 장면
+  local: null
+meaning: 나쁜 소식을 듣고 터지는 격한 분노
+explain: KBS 대하드라마 〈태조 왕건〉에서 견훤이 전쟁에 졌다는 보고를 읽고 한 말. 뒤에 '또 졌어!'가 이어진다. 연이은 나쁜 소식에 화가 날 때나 친구의 실패를 놀릴 때 쓴다.
+meaning_en: A king's furious reaction after reading news of yet another lost battle; used for repeated bad news.
+emotion:
+- 분노
+- 좌절
+- 과장
+use_when:
+- 같이 하는 게임에서 팀이 또 졌다는 걸 알았을 때
+- 응원하는 팀이 3연패했다는 기사를 봤을 때
+- 친구가 시험에서 또 떨어졌다고 말했을 때
+- 조별과제 점수가 지난번보다 더 낮게 나왔을 때
+use_when_en:
+- When your team loses another round in an online game
+- When you read that your favorite team lost a third straight game
+- When a friend says they failed the exam again
+- When the group project score comes back lower than last time
+avoid:
+- 실제 시험·대회에 떨어진 사람을 직접 조롱하는 글
+- 광고·공모전에 드라마 장면 그대로 쓰기
+avoid_en:
+- Posts that directly mock someone who actually failed
+- Using the drama clip as-is in ads or contests
+swap:
+  keep:
+  - 두루마리를 쥔 격한 말투
+  change:
+  - 나쁜 소식의 내용
+edit:
+  layout: hero
+  sec: 5.0
+  audio: original
+  note: 4~5초, 원래 소리 그대로. '또 졌어'까지 이어서 쓴다. 같은 드라마의 '늙었어', '수달이가 죽었어'와 함께 쓰는 편집도 많다.
+  example:
+    situation: 우리 팀이 랭크 게임에서 또 졌을 때
+    text: 이게 무슨 소리야! 또 졌어!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 서인석
+  works:
+  - 태조 왕건
+  situations:
+  - 패배
+  - 나쁜 소식
+  - 분노
+  - 좌절
+  see:
+  - 금관
+  - 두루마리
+  - 병풍
+  - 남자
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 태조 왕건
+  find:
+  - 금관 쓴 왕이 두루마리 보고 화냄
+  - 또 졌어 짤
+  - 견훤 이게 무슨 소리야
+  - 사극 왕 분노
+  - 서인석 짤

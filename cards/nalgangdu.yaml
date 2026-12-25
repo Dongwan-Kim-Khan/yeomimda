@@ -1,0 +1,130 @@
+id: nalgangdu
+name:
+  ko: 날강두
+  en: Nalgangdu
+aliases:
+- 한반두
+kind: line
+origin:
+  region: kr
+  source: 2019-07-26 팀 K리그 vs 유벤투스 호날두 결장·노쇼 논란
+  year: 2019
+  who: 한국 팬
+  line: 날강두
+  look: 호날두 + 날강도
+  verified: web
+  src: https://namu.wiki/w/%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8B%B0%EC%95%84%EB%88%84%20%ED%98%B8%EB%82%A0%EB%91%90/%EB%85%BC%EB%9E%80%20%EB%B0%8F%20%EC%82%AC%EA%B1%B4%20%EC%82%AC%EA%B3%A0/2019%EB%85%84%20%EB%B0%A9%ED%95%9C%20%EA%B4%80%EB%A0%A8%20%EB%85%BC%EB%9E%80
+fetch:
+  query:
+  - 날강두 유래
+  - 호날두 노쇼
+  urls: []
+  local: null
+meaning: 호날두가 출전 약속을 어긴 뒤 붙은 비난 별명
+explain: '''날강도''와 ''호날두''를 합친 말. 2019년 7월 팀 K리그 대 유벤투스 경기에서 호날두가 뛰지 않자 한국 팬들이 붙인 별명이다. 약속하고 나타나지 않는 사람에게 쓴다.'
+meaning_en: A critical nickname (≈ 'Ronaldo the thief') given after Ronaldo broke his promise to play.
+emotion:
+- 배신감
+- 조롱
+use_when:
+- 약속 어기고 빠지는 장면
+- 결장 선수 비유
+- 오기로 약속해 놓고 당일에 잠수 타는 조원을 볼 때
+- 회식에 온다더니 사진만 보내고 사라질 때
+- 꼭 간다던 친구가 약속 시간에 연락이 끊길 때
+use_when_en:
+- Breaking a promise and bailing
+- Comparisons to a player who didn't show
+- When a teammate promises to come then goes silent that day
+- When someone says they're coming then only sends a photo
+- When the friend who swore to come goes unreachable at the time
+avoid:
+- 실존 선수를 조롱하는 쪽으로 쓰기
+- 선수 사진을 크게 쓰기
+- 실제 약속·사건 맥락 없이 별명만 쓰기
+avoid_en:
+- Mocking the real player
+- Showing the player's photo large
+- Using just the nickname without the broken-promise context
+swap:
+  keep:
+  - 별명
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 약속 어기고 빠지는 컷에 별명만 얹는다. 선수 사진은 쓰지 않는다. 무음.
+  example:
+    situation: 약속 매번 펑크 내는 친구 별명
+    text: 날강두
+    situation_en: Nickname for a friend who always flakes
+    text_en: 날강두 (Ronaldo the thief)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 실제 선수의 사진을 쓸 때 주의하세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 크리스티아누 호날두
+  - 마테이스 더리흐트
+  - 잔루이지 부폰
+  - 파벨 네드베드
+  - 곤살로 이과인
+  - 이동국
+  works:
+  - 팀 K리그 vs 유벤투스 FC(2019-07-26)
+  - 더 페스타(주최사)
+  situations:
+  - 약속 안 지킴
+  - 노쇼
+  - 배신감
+  - 팬 기만
+  - 거짓 핑계
+  - 결장
+  see:
+  - 축구 선수
+  topic:
+  - 축구
+  - 스포츠
+  - 줄임말·신조어
+  from:
+  - 유벤투스
+  - 팀 K리그
+  find:
+  - 축구 노쇼
+  - 경기 안 뛴 선수
+  - 날강도 합성
+  - 결장 논란
+  - 호날두 별명
+  - 약속 어긴 스타
+  - 관중 분노
+  - 친선경기 논란
+variants:
+- text: 순 날강두 아니우?
+  note: 디시 중세게임 갤 글 제목, 실망스러운 상대를 날강두라 부름
+  src: https://gall.dcinside.com/mgallery/board/view/?id=aoegame&no=32151431
+  best: true
+  text_en: Isn't he a total 날강두 (rip-off, like no-show Ronaldo)?
+  note_en: DC Inside medieval-game board title; a letdown opponent
+- text: 한반두
+  note: 2022 카타르 월드컵 한국전 대활약 뒤 농담 삼아 붙은 별명(입지 회복 농담)
+  src: https://namu.wiki/w/%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8B%B0%EC%95%84%EB%88%84%20%ED%98%B8%EB%82%A0%EB%91%90/%EB%85%BC%EB%9E%80%20%EB%B0%8F%20%EC%82%AC%EA%B1%B4%20%EC%82%AC%EA%B3%A0/2019%EB%85%84%20%EB%B0%A9%ED%95%9C%20%EA%B4%80%EB%A0%A8%20%EB%85%BC%EB%9E%80
+  use: false
+- text: 엔비 하닉 마크롱.. 전부 날강두 ㅋㅋㅋㅋ
+  note: 디시 미국주식 갤 글('진짜 반도체 회사들은 날강도 같아'), 날강도 대신 날강두. '마크롱'은 반도체 회사 마이크론을 가리키는 말
+  src: https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=18865965
+  text_en: Nvidia, Hynix, Micron.. all 날강두 (daylight robbers) lololol
+  note_en: DC US stocks post; 'nalgangdu' instead of 'robber'

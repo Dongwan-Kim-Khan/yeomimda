@@ -1,0 +1,115 @@
+id: dragoon-chuldong
+name:
+  ko: 하지만 드라군이 출동하면 어떨까?
+  en: But what if the Dragoons deploy?
+aliases:
+- 드라군 놀이
+- 드! 라! 군!
+kind: line
+origin:
+  region: kr
+  source: 김성모 만화 〈스타크래프트〉
+  year: 2000
+  who: 제라툴 · 피닉스 · 태사다르 · 사르가스
+  line: 하지만 드라군이 출동하면 어떨까? / 드! / 라! / 군!
+  look: 비장한 제라툴의 질문 뒤 세 인물이 '드!' '라!' '군!'을 한 글자씩 나눠 외치는 만화 장면.
+  verified: web
+  src: https://namu.wiki/w/%ED%95%98%EC%A7%80%EB%A7%8C%20%EB%93%9C%EB%9D%BC%EA%B5%B0%EC%9D%B4%20%EC%B6%9C%EB%8F%99%ED%95%98%EB%A9%B4%20%EC%96%B4%EB%96%A8%EA%B9%8C?
+  src2: https://www.imaeil.com/page/view/2005080509415927555
+fetch:
+  query:
+  - 하지만 드라군이 출동하면 어떨까
+  - 드라군 놀이
+  urls: []
+  local: null
+meaning: 엄숙한 분위기로 별것 아닌 카드를 꺼내 한 글자씩 외치는 놀이
+explain: 김성모의 만화 〈스타크래프트〉에서 제라툴이 "하지만 드라군이 출동하면 어떨까?"라고 묻자 셋이 '드! 라! 군!'을 한 글자씩 나눠 외친 장면에서 나왔다. 2005년 무렵 심각한 기사
+  댓글에 뜬금없이 이어 다는 놀이로 크게 유행했다. 막다른 상황에서 엉뚱한 해결책을 비장하게 던질 때 쓴다.
+meaning_en: 'From Kim Sung-mo''s StarCraft comic: Zeratul gravely asks what if the Dragoons deploy, and three allies
+  each yell one syllable (''Deu! Ra! Goon!''). Popularized in 2005 as a comment-chain meme.'
+emotion:
+- 비장
+- 엉뚱
+- 웃김
+- 추억
+use_when:
+- 팀 과제 아이디어 회의가 막혔을 때 대충 웃긴 해결책을 던질 때
+- 게임에서 이미 진 판인데 초반 유닛으로 뒤집자고 장난칠 때
+- 단톡방 분위기가 무거워졌을 때 뜬금없이 세 글자 릴레이를 열고 싶을 때
+- 친구가 다이어트 실패로 절망할 때 야식을 엉뚱한 대안으로 부를 때
+use_when_en:
+- When tossing out an absurdly dramatic fix during a stalled group-project brainstorm
+- When joking about turning a lost game around with a basic early-game unit
+- When breaking tension in a group chat with a random three-syllable reply chain
+- When offering a ridiculous late-night snack as the 'ultimate solution' to a friend
+avoid:
+- 실제 재난·사건·심각한 상담 게시물의 댓글
+- 만화 원본 컷을 허락 없이 상업 광고에 그대로 삽입하기
+avoid_en:
+- Commenting under real disasters, tragedies, or serious advice posts
+- Dropping the original comic panel straight into commercial ads without permission
+swap:
+  keep:
+  - '''하지만 ○○이(가) 출동하면 어떨까?'' 틀과 세 글자 끊어 외치기'
+  change:
+  - 출동하는 대상(거북선·떡볶이·소방차 같은 세 글자 낱말)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 질문 뒤 '드! / 라! / 군!'을 0.4초 간격으로 화면 세 곳에서 차례로 팡팡 띄우면 리듬이 산다.
+  example:
+    situation: 야근이 확정돼 팀이 조용해졌을 때
+    text: 하지만 떡볶이가 출동하면 어떨까? / 떡! / 볶! / 이!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2005-07
+risk:
+  level: mid
+  note: 말이나 댓글 놀이로 쓰는 건 괜찮지만, 만화 원본 컷 이미지를 그대로 쓰면 저작권에 주의해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김성모
+  - 제라툴
+  - 피닉스
+  - 태사다르
+  works:
+  - 스타크래프트 (김성모 만화)
+  - 히어로즈 오브 더 스톰
+  situations:
+  - 릴레이 댓글
+  - 비장한 개그
+  - 황당한 대안
+  - 분위기 전환
+  see:
+  - 만화 컷
+  - 말풍선
+  - 셋이 한 글자씩
+  topic:
+  - 애니·만화
+  - 게임
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 스타크래프트
+  - 김성모
+  find:
+  - 드 라 군 한 글자씩
+  - 김성모 스타크래프트 만화
+  - 2005년 댓글 놀이
+  - 하지만 거북선이 출동하면
+variants:
+- text: 하지만 거북선이 출동하면 어떨까?
+  note: 매일신문(2005-08-05)이 소개한 변종 '이순신 놀이'
+  src: https://www.imaeil.com/page/view/2005080509415927555
+  text_en: But what if the turtle ship deploys?
+  note_en: Variant 'Yi Sun-sin game' reported by Maeil Shinmun (2005-08-05)

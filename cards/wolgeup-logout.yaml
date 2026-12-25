@@ -1,0 +1,116 @@
+id: wolgeup-logout
+name:
+  ko: 월급 로그아웃
+  en: Paycheck Logged Out
+aliases:
+- 월급님이 로그아웃하셨습니다
+- 월급 스쳐감
+kind: line
+origin:
+  source: 잡코리아 2016 직장생활 신조어 설문 1위 선정 보도
+  year: 2016
+  who: null
+  line: 월급님이 로그아웃하셨습니다
+  look: 입금 알림 바로 아래 카드값·월세·구독료 출금 알림이 연속으로 찍힌 화면 위에 얹는 문구.
+  verified: web
+  src: https://www.ytn.co.kr/_ln/0102_201612211751127601
+  src2: https://www.busan.com/view/busan/view.php?code=20161221000321
+fetch:
+  query:
+  - 월급 로그아웃 뜻
+  - 월급님이 로그아웃하셨습니다
+  urls: []
+  local: null
+meaning: 월급이 들어오자마자 빠져나가는 현상
+explain: 통장에 들어온 월급이 카드값과 세금으로 곧바로 사라지는 것을 접속 종료에 빗댄 말이다. 2016년 잡코리아 설문에서 직장생활 신조어 1위로 뽑혔다. 입금의 기쁨이 금방 끝났을 때 쓴다.
+meaning_en: A paycheck vanishing as soon as it arrives
+emotion:
+- 허탈
+- 현타
+- 웃픔
+use_when:
+- 알바비가 들어온 날 밀린 휴대폰 요금이 바로 빠질 때
+- 첫 월급을 자랑하기도 전에 학자금이 나갈 때
+- 잔액 알림에 웃다가 월세 이체 문자를 받았을 때
+- 장학금이 들어오자마자 노트북 할부로 사라질 때
+use_when_en:
+- When your phone bill hits on payday
+- When the student loan takes your first paycheck
+- When a rent transfer text kills your smile
+- When your scholarship goes straight to laptop payments
+avoid:
+- 실제 계좌번호·개인 금융정보가 캡처에 남게 올리기
+avoid_en:
+- Posting screenshots that show real account numbers or financial info
+swap:
+  keep:
+  - 입금과 동시에 사라지는 빠른 전환
+  change:
+  - '''월급'' 자리에 알바비·장학금·용돈 등을 넣어 사용'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 입금 알림 하나 뒤에 출금 알림을 빠르게 쌓고 마지막에 로그아웃 문구를 띄운다.
+  example:
+    situation: 월급 들어온 지 3시간 만에 카드값으로 다 빠져나감
+    text: 방금 월급님이 로그아웃하셨습니다
+    situation_en: Paycheck gone to the card bill within 3 hours
+    text_en: Your paycheck has just logged out
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 실제 계좌 정보가 드러나지 않게 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 월급날
+  - 카드값
+  - 통장 잔고
+  - 고정지출
+  - 구독료
+  see:
+  - 입금 알림
+  - 결제 화면
+  topic:
+  - 돈
+  - 회사
+  - 스마트폰·메신저
+  find:
+  - 월급 순삭
+  - 카드값 빠져나감
+  - 월급날 통장
+  - 월세 출금
+  - 월급 스쳐감
+  - 통장 잔고 0
+  - 입금 알림 출금
+  - 월급 사라짐
+variants:
+- text: 월급님 벌써 모두 로그아웃되셨네요
+  note: 네이트판 회사생활 글 제목(2017년)
+  src: https://pann.nate.com/talk/339282673
+  best: true
+  text_en: Mr. Paycheck, you've all logged out already
+  note_en: Nate Pann office-life post title (2017)
+- text: 월급이 말 그대로 LTE의 속도로 통장에 로그인 했다가 로그아웃 합니다.
+  note: 네이트판 회사생활 글(2014년). 카드값으로 월급이 바로 빠져나간다는 하소연
+  src: https://pann.nate.com/talk/321244248
+  text_en: My salary literally logs in to my bank account and logs out at LTE speed.
+  note_en: Nate Pann work-life post (2014) about card bills
+- text: 로그아웃되는 월급 ㅠ.ㅠ 자꾸 퍼가냐 내 월급 왜!
+  note: 네이트판 글 제목(2014년)
+  src: https://pann.nate.com/talk/324292220
+  text_en: My paycheck logging out ㅠ.ㅠ Why do they keep taking my pay!
+  note_en: Nate Pann post title (2014)

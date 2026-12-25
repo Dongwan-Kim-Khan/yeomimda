@@ -1,0 +1,109 @@
+id: rko-outta-nowhere
+name:
+  ko: RKO
+  en: RKO outta nowhere
+aliases:
+- RKO outta nowhere
+- 아르케이오
+- 랜디 오턴 RKO
+kind: format
+origin:
+  region: global
+  source: WWE 랜디 오턴의 기술 RKO를 합성한 바인 영상
+  year: 2014
+  who: 랜디 오턴
+  line: RKO outta nowhere!
+  look: 넘어지는 사람 위로 레슬러가 튀어나와 목을 잡고 매트에 내리꽂는 합성
+  verified: checked
+  src: https://knowyourmeme.com/memes/rko-vine-remixes
+  src2: https://www.thesportster.com/wwe/rko-outta-nowhere-randy-orton-meme/
+fetch:
+  query:
+  - RKO outta nowhere meme
+  - RKO vine
+  urls:
+  - url: https://www.youtube.com/watch?v=kINLR7a9sZU
+    start: '0:26.5'
+    end: '0:30.3'
+    note: 랜디 오턴이 뛰어내리는 상대를 공중에서 RKO로 받는 장면
+  local: null
+meaning: 갑자기 튀어나와 덮치는 한 방
+explain: WWE 선수 랜디 오턴의 기술 RKO를 넘어지거나 고꾸라지는 영상에 합성한 편집이다. 2014년 10월 바인에서 퍼졌고 오턴도 이 밈을 언급했다. 방심한 순간 어디선가 날아온 것처럼 당했을
+  때 쓴다.
+meaning_en: An edit where wrestler Randy Orton's RKO finisher is dropped onto someone who is falling or caught off
+  guard.
+emotion:
+- 충격
+- 웃김
+- 기습
+use_when:
+- 가만히 있는데 친구가 뒤에서 갑자기 덮칠 때
+- 평화롭던 하루에 팀장님 호출 메시지가 뜰 때
+- 빙판길에서 순식간에 자빠지는 영상에
+- 여유롭게 시험 공부하다 시험이 내일인 걸 알았을 때
+- 고양이가 식탁 위에서 덮쳐 올 때
+use_when_en:
+- When a friend pounces on you out of nowhere
+- When the boss's message lands on a peaceful day
+- On a clip of someone wiping out on ice
+- When you learn the exam is tomorrow
+- When the cat leaps at you from the table
+avoid:
+- 사람이 크게 다친 실제 사고 영상
+- 친구에게 기술을 직접 따라 하는 장면
+avoid_en:
+- Real accidents with serious injuries
+- Actually performing the move on a friend
+swap:
+  keep:
+  - 예고 없이 튀어나오는 타이밍
+  change:
+  - 당하는 쪽
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 2초. 넘어지는 순간에 맞춰 기술 장면을 얹는다.
+  example:
+    situation: 조용한 금요일 오후 5시 59분에 업무가 떨어졌을 때
+    text: RKO outta nowhere!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: WWE 경기 영상이라 저작권은 WWE에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 랜디 오턴
+  works:
+  - WWE
+  situations:
+  - 기습
+  - 넘어짐
+  - 갑작스러운 일
+  see:
+  - 레슬러
+  - 넘어지는 사람
+  - 합성
+  topic:
+  - 영어권 밈
+  - 스포츠
+  - 유튜버·스트리머
+  - 인터넷 문화
+  from:
+  - WWE
+  find:
+  - 갑자기 레슬링 기술 거는 합성
+  - 넘어질 때 레슬러 나오는 밈
+  - 어디선가 RKO
+  - 랜디 오턴 합성
+  - rko 뜻

@@ -1,0 +1,113 @@
+id: ojigo-jirigo
+name:
+  ko: 오지고 지리고 렛잇고
+  en: Awesome, wild, let it go (2017 slang)
+aliases:
+- 오지고 지리고
+- 오지고 지리고 레릿고
+kind: line
+origin:
+  region: kr
+  source: 2010년대 후반 급식체·SNS
+  year: 2017
+  who: null
+  line: 오지고 지리고 렛잇고
+  look: '''-고''로 끝나는 말을 연달아 붙이며 감탄하는 리듬감 있는 자막'
+  verified: web
+  src: https://www.donga.com/news/Opinion/article/all/20171208/87637145/1
+  src2: https://www.hani.co.kr/arti/specialsection/esc_section/964161.html
+fetch:
+  query:
+  - 오지고 지리고 렛잇고
+  urls: []
+  local: null
+meaning: 말끝 운율로 감탄을 부풀리던 2010년대 급식체
+explain: 2017년 무렵 10대 사이에서 유행한 '급식체' 말놀이다. '대단하다'는 뜻의 '오지다', '지리다' 뒤에 〈겨울왕국〉 노래 제목인 '렛잇고'나 '알파고'처럼 '-고'로 끝나는 말을
+  운율만 맞춰 붙인다. 2017년 동아일보 기사에도 소개됐다. 요즘은 그 시절 말투를 과장해 흉내 낼 때 쓴다.
+meaning_en: A late-2010s Korean teen slang chant stringing together words ending in '-go' to hype something up with
+  rhyme.
+emotion:
+- 과장
+- 유쾌함
+- 복고
+use_when:
+- 친구와 2017년 시절 추억 이야기를 하며 그때 말투를 흉내 낼 때
+- 별것 아닌 간식이 의외로 맛있을 때 일부러 옛날 감탄을 붙일 때
+- 동생에게 일부러 한물간 유행어를 써서 놀릴 때
+- 학교 축제 콘셉트가 2010년대 레트로일 때
+use_when_en:
+- When mimicking 2017-era speech while reminiscing with friends
+- When giving an ordinary snack an exaggerated throwback compliment
+- When teasing a younger sibling with deliberately outdated slang
+- When hosting a school festival with a 2010s retro theme
+avoid:
+- 요즘 유행어처럼 진지하게 쓰는 광고 카피
+- 비속어 뉘앙스를 꺼리는 공식 행사 문구
+avoid_en:
+- Ad copy presenting it as current slang
+- Formal event scripts avoiding coarse slang origins
+swap:
+  keep:
+  - '''-고'' 끝음 반복 리듬'
+  change:
+  - 뒤에 이어 붙이는 '-고' 단어
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 말마디마다 자막을 한 덩어리씩 톡톡 띄우면 옛 예능 리듬이 산다.
+  example:
+    situation: 2017년 사진첩을 친구와 같이 보다가
+    text: 오지고 지리고 렛잇고
+tts:
+  ok: true
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 말 자체는 자유롭게 쓸 수 있지만 '지리다' 어원이 다소 거칠고 유행이 많이 지나 어색해 보일 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 겨울왕국
+  situations:
+  - 옛 유행어
+  - 과장된 칭찬
+  - 말놀이
+  - 레트로
+  see:
+  - 자막
+  - 말놀이
+  - 급식체
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  - 학교
+  - 친구
+  from:
+  - 급식체
+  - 겨울왕국
+  find:
+  - 2017 급식체 말놀이
+  - 오지고 지리고 뒤에 붙는 말
+  - 렛잇고 알파고 라임 유행어
+  - 옛날 학생들 감탄사
+variants:
+- text: 지리고요 오지고요 고요고요 고요한 밤이고요
+  note: 동아일보 기사에 인용된 10대 인터뷰 변형 문구
+  src: https://www.donga.com/news/Opinion/article/all/20171208/87637145/1
+  text_en: Wild, awesome, silent, silent night
+  note_en: Rhyme extension quoted from a teen interviewee in Dong-A Ilbo
+- text: 알파고
+  note: 한겨레 기사가 소개한 '-고' 응용 예시
+  src: https://www.hani.co.kr/arti/specialsection/esc_section/964161.html
+  text_en: AlphaGo
+  note_en: Example '-go' rhyme word listed by Hankyoreh

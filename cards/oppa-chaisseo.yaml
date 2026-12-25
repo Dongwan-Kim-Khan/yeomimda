@@ -1,0 +1,129 @@
+id: oppa-chaisseo
+name:
+  ko: 오빠 오빠 차 있어?
+  en: Oppa, do you have a car
+aliases:
+- 왕간다
+- 오빠녀
+- 오빠 돈 많아
+- 오빠 나 비싸
+- 오빠 차 있어
+- 핸들 돌리기 춤
+- 라면 먹고 갈래(원곡)
+kind: sound
+origin:
+  region: kr
+  source: 유튜브·틱톡 영상(업로드 채널 '왕간다'), 목소리는 개그우먼 안소미(피처링)
+  note: '''왕간다''는 불펌 사칭 채널이었고 2023-02 당사자 채널로 이관.'
+  year: 2022
+  who: 영상 속 틱톡커
+  line: 오빠, 오빠, 오빠 돈 많아? / 오빠, 오빠, 오빠 차 있어? / 오빠, 오빠, 오빠 집 어디야? / 오빠, 오빠, 오빠 나 비싸~
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EC%98%A4%EB%B9%A0%20%EC%98%A4%EB%B9%A0%20%EC%B0%A8%20%EC%9E%88%EC%96%B4%3F
+fetch:
+  query:
+  - 오빠 오빠 차 있어 틱톡
+  urls:
+  - url: https://www.youtube.com/watch?v=quCEaolrxjY
+    start: '0:17.0'
+    end: '0:34.0'
+    note: DanalEntertainment(공식) — 존니(Zohnny) '라면먹고갈래? (Feat. 단디, 안소미)' 공식 음원(186초, 2013-06-21). 밈의 원본 영상은 일부공개로
+      바뀌어 검색되지 않고, 17~29초에 '오빠 오빠 오빠' 뒤로 '돈 많아?', '차 있어?', '집 어디야?'가 이어짐.
+  local: null
+meaning: '''오빠''를 거듭 부르며 조건을 묻는 노래 밈'
+explain: '''왕간다''라는 채널에 올라온 춤 영상이 유튜브 알고리즘을 타며 퍼졌다. BGM은 존니의 ''라면 먹고 갈래?''이고 여자 목소리는 개그우먼 안소미다. 돈·차·집을 캐묻는 흐름을 따라
+  하며 속 보이는 질문을 놀릴 때 쓴다.'
+meaning_en: A song meme of calling 'oppa' and asking about money, car and house
+emotion:
+- 장난
+- 도발
+use_when:
+- 소개팅 상대가 첫 질문부터 연봉을 물어볼 때
+- 친구가 내가 차를 뽑았다는 말에 갑자기 살갑게 굴 때
+- 자취방을 구했다니까 과 사람들이 위치부터 캐물을 때
+- 월급날 동생이 평소와 달리 애교를 부리며 다가올 때
+use_when_en:
+- When your blind date opens by asking your salary
+- When a friend turns sweet after hearing you got a car
+- When classmates ask where your new place is right away
+- When your sibling gets cute on your payday
+avoid:
+- 원 업로더·음원 문제를 확인하지 않고 쓰기
+- 가사를 자막에 옮겨 적기
+- 학교·공모전 제출 영상
+avoid_en:
+- Using it without checking the original uploader and music rights
+- Copying the lyrics into captions
+- School or contest videos
+swap:
+  keep:
+  - 리듬감 있는 '오빠 오빠' 반복
+  change:
+  - 질문 낱말
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 꼬이는 장면 컷에 '오빠 오빠' 반복 리듬을 박에 맞춰 깐다. 쓰기 전 음원 출처를 확인하고 원음 -12~-6dB.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 음원과 원본을 올린 곳이 분명하지 않고 공식 채널도 아니라서 쓰기 전에 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 안소미(BGM 여자 목소리)
+  - 이수지
+  - 풍자
+  - 존니(Zohnny)
+  works:
+  - 유튜브 '왕간다' 채널 영상 2개(오빠오빠 차있어? / 눈호강하고 가세요)
+  - 존니 '라면 먹고 갈래?'(BGM)
+  - 코미디 빅리그
+  - SNL 코리아
+  - 무엇이든 물어보살(2023-01-09)
+  - 근황올림픽
+  - MBN 불타는 장미단(2023-08)
+  - 뻥쿠르트(이수지)
+  situations:
+  - 돈 많냐
+  - 차 있냐
+  - 집 어디냐
+  - 비싼 척
+  - 춤
+  - 틱톡
+  - 오빠
+  see:
+  - 여자
+  - 자동차
+  topic:
+  - 유튜버·스트리머
+  - 코미디
+  - 노래
+  from:
+  - 코미디빅리그
+  - SNL코리아
+  find:
+  - 돈 많은 오빠 찾기
+  - 차 있냐고 묻는 여자
+  - 애교 섞인 질문
+  - 차 있어
+  - 오빠 부르는 노래
+  - 비싼 여자 컨셉
+  - 틱톡 인기 영상
+  - 귀여운 목소리
+variants:
+- text: 오빠, 오빠, 오빠 돈 많아? (맨 처음 오빠는 잘려서 나옴)
+  note: 영상 속 문답 첫 줄 형식
+  src: https://namu.wiki/w/%EC%98%A4%EB%B9%A0%20%EC%98%A4%EB%B9%A0%20%EC%B0%A8%20%EC%9E%88%EC%96%B4%3F
+  use: false

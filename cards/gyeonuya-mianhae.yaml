@@ -1,0 +1,113 @@
+id: gyeonuya-mianhae
+name:
+  ko: 견우야 미안해
+  en: I'm sorry, Gyeon-woo
+aliases:
+- 견우야 미안해 나도 어쩔 수 없는 여자인가 봐
+- 나도 어쩔 수 없는 여자인가 봐
+kind: scene
+origin:
+  region: kr
+  source: 엽기적인 그녀 (영화)
+  year: 2001
+  who: 그녀(전지현 분)
+  line: 견우야 미안해! 나도 어쩔 수 없는 여자인가 봐!
+  look: 산 정상에서 먼 봉우리 쪽을 향해 울며 두 손을 모으고 소리치는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EC%97%BD%EA%B8%B0%EC%A0%81%EC%9D%B8%20%EA%B7%B8%EB%85%80
+  src2: https://ticket.yes24.com/New/Magazine/Magazine/MagazineMain.aspx?mId=17095
+fetch:
+  query:
+  - 엽기적인 그녀 견우야 미안해
+  urls:
+  - url: https://www.youtube.com/watch?v=JqvEHv_pmpw
+    start: '0:08.2'
+    end: '0:13.0'
+    note: 영화 엽기적인 그녀에서 그녀(전지현)가 산 위에서 두 손을 모으고 '견우야, 미안해'라고 외치는 장면
+  local: null
+meaning: 어쩔 수 없다는 핑계로 건네는 과장된 사과
+explain: 2001년 영화 〈엽기적인 그녀〉에서 그녀(전지현)가 산 위에 올라 건너편 봉우리의 견우에게 울며 소리친 장면이다. 실제 대사는 '나도 어쩔 수 없나 봐… 나도 어쩔 수 없는 여잔가 봐'로
+  이어진다. 뻔뻔하거나 장난스럽게 자기 합리화를 섞어 사과할 때 쓴다.
+meaning_en: A tearful rooftop-style mountain shout from My Sassy Girl, now parodied for dramatic, tongue-in-cheek
+  apologies and excuses.
+emotion:
+- 사과
+- 애틋함
+- 과장
+use_when:
+- 다이어트 중 야식 치킨을 시키고 거울을 볼 때
+- 월급날 다음 날 바로 옷을 질러 버렸을 때
+- 약속에 늦어 놓고 친구 이름을 부르며 달릴 때
+- 게임 아이템을 먼저 먹고 파티원에게 사과할 때
+use_when_en:
+- When ordering late-night chicken while on a diet
+- When splurging on clothes the day after payday
+- When running late and dramatically calling your friend's name
+- When snagging the best loot first and apologizing to your party
+avoid:
+- 진짜 큰 잘못에 대한 진지한 사과문
+- 특정 성별을 비하하는 맥락
+avoid_en:
+- Serious apologies for major harm
+- Contexts stereotyping or demeaning a gender
+swap:
+  keep:
+  - OO야 미안해 외침
+  - 나도 어쩔 수 없는 OO인가 봐 틀
+  change:
+  - 부르는 이름
+  - 어쩔 수 없는 이유
+edit:
+  layout: hero
+  sec: 5.0
+  audio: original
+  note: 3~4초쯤 산에서 외치는 장면을 쓰고, 화면 자막으로 사과 대상을 바꿔 준다.
+  example:
+    situation: 점심만 샐러드 먹고 저녁에 떡볶이 시켰을 때
+    text: 통장아 미안해 나도 어쩔 수 없는 인간인가 봐
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2001
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 제작사와 배급사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 전지현
+  - 차태현
+  works:
+  - 엽기적인 그녀
+  situations:
+  - 사과
+  - 변명
+  - 유혹
+  - 장난
+  see:
+  - 산 정상
+  - 우는 여자
+  - 긴 생머리
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 엽기적인 그녀
+  find:
+  - 전지현 산에서 소리치는 장면
+  - 어쩔 수 없는 여자인가 봐
+  - 장난 사과 영화 명대사
+  - 오봉산 외침
+variants:
+- text: 견우야 미안해~이번엔 변산이야
+  note: 맥스무비 차태현·곽재용 감독 관련 기사 제목
+  src: https://www.maxmovie.com/news/articleView.html?idxno=434476
+  text_en: Sorry Gyeon-woo~ this time it's Byeonsan
+  note_en: MaxMovie article headline

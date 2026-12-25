@@ -1,0 +1,116 @@
+id: sagwahaeyo-nahante
+name:
+  ko: 사과해요, 나한테
+  en: Apologize to Me! (Padam Padam)
+aliases:
+- 곽우성 사과해요 나한테
+- 빠담빠담 사과해요 나한테
+- 난 그딴 거 모르겠고 사과해요 나한테
+kind: scene
+origin:
+  region: kr
+  source: 빠담빠담… 그와 그녀의 심장박동소리 (JTBC 드라마) 6회
+  year: 2011
+  who: 양강칠(정우성 분)
+  line: 사과해요, 나한테!
+  look: 야외에서 정우성이 눈을 부릅뜨고 입을 크게 벌려 외치는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%EA%B3%BD%EB%B2%94
+  src2: https://www.youtube.com/watch?v=1Jk0uWnTNqI
+fetch:
+  query:
+  - 빠담빠담 사과해요 나한테
+  - 곽범 사과해요 나한테
+  urls:
+  - url: https://www.youtube.com/watch?v=1Jk0uWnTNqI
+    start: '1:53.6'
+    end: '1:55.5'
+    note: JTBC Drama — 정우성이 한지민을 향해 '사과해요 나한테'를 외치는 장면
+  local: null
+meaning: 억울함을 과장되게 터뜨리며 사과를 요구하는 절규
+explain: 2011년 JTBC 드라마 〈빠담빠담… 그와 그녀의 심장박동소리〉 6회에서 정우성이 한지민에게 외친 대사다. 개그맨 곽범이 '곽우성'이라는 이름으로 과장되게 따라 하면서 다시 유행했다.
+  사소한 서운함이나 억울함을 비장한 멜로처럼 부풀려 따질 때 쓴다.
+meaning_en: Jung Woo-sung's intense outcry from the 2011 drama Padam Padam, revived by comedian Kwak Beom's impression
+  and used to dramatically demand an apology over tiny grievances.
+emotion:
+- 억울함
+- 과장
+- 절규
+use_when:
+- 친구가 내 최애 메뉴를 빼고 자기 것만 시켜 먹었을 때
+- 연인이 떡볶이를 나보다 한 입 먼저 크게 베어 물었을 때
+- 알바 교대자가 정각보다 10분 늦어 놓고 해맑게 인사할 때
+- 팀 게임에서 내가 열심히 벌어 둔 점수를 동료 실수로 날렸을 때
+use_when_en:
+- When a friend orders their own meal and forgets your favorite side
+- When your partner takes the biggest first bite of your tteokbokki
+- When your shift replacement shows up 10 minutes late with a big smile
+- When a teammate throws away the lead you worked all match to build
+avoid:
+- 실제 다툼이나 피해 보상을 요구하는 진지한 상황
+- 공식 사과문이나 해명 영상의 인트로
+avoid_en:
+- Real conflicts or serious demands for an apology
+- Opening clips for official apologies or statements
+swap:
+  keep:
+  - 눈을 크게 뜨고 내지르는 비장한 톤
+  - '''사과해요, 나한테!'' 어순과 끊어 읽기'
+  change:
+  - 사과받아야 하는 사소한 이유
+edit:
+  layout: hero
+  sec: 2.0
+  audio: original
+  note: 2초 안팎으로 짧게 잘라 원래 소리 그대로 쓰면 타격감이 좋다.
+  example:
+    situation: 친구가 내가 아껴 둔 마지막 붕어빵을 먼저 먹었을 때
+    text: 사과해요, 나한테!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 방송 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 정우성
+  - 한지민
+  - 곽범
+  works:
+  - 빠담빠담… 그와 그녀의 심장박동소리
+  situations:
+  - 억울함
+  - 장난스런 항의
+  - 과장 연기
+  - 서운함
+  see:
+  - 남자 클로즈업
+  - 소리 지르는 얼굴
+  - 바닷가
+  - 정우성
+  topic:
+  - 드라마
+  - 코미디
+  - 말투·대사
+  from:
+  - 빠담빠담… 그와 그녀의 심장박동소리
+  find:
+  - 정우성 소리 지르는 짤
+  - 곽범 정우성 성대모사
+  - 사과하라고 외치는 남자 드라마
+  - 곽우성 유행어
+variants:
+- text: 난 그딴 거 모르겠고, 사과해요 나한테!
+  note: 개그맨 곽범의 '곽우성' 성대모사로 퍼진 버전
+  src: https://namu.wiki/w/%EA%B3%BD%EB%B2%94
+  text_en: I don't care about any of that, apologize to me!
+  note_en: Popularized by comedian Kwak Beom's exaggerated impression

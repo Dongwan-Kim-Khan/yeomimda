@@ -1,0 +1,129 @@
+id: gen-z-stare
+name:
+  ko: 젠지 스테어
+  en: Gen Z Stare
+aliases:
+- Gen Z Stare
+- Zoomer Stare
+- Gen Z Gaze
+- Z세대 응시
+kind: format
+origin:
+  region: global
+  source: 2025년 미국 TikTok에서 퍼진 말. Z세대 직원이 인사·질문에 대답 없이 무표정하게 쳐다본다는 이야기에서
+  year: 2025
+  who: (Z세대 직원 묘사)
+  line: null
+  look: 무표정한 정면 응시 컷. 말을 걸어도 눈만 조금 굴리거나 가만히 바라보는 반응을 흉내 내는 영상이 유튜브·틱톡에 많다.
+  verified: web
+  src: https://knowyourmeme.com/memes/gen-z-stare
+  src2: https://www.ytn.co.kr/_ln/0134_202509081001545451
+fetch:
+  query:
+  - 젠지 스테어
+  - Gen Z stare
+  - Z세대 응시
+  urls: []
+  local: null
+meaning: 말을 걸어도 대답 없이 멍하니 쳐다보는 반응
+explain: 2025년 미국에서 Z세대 직원이 인사나 질문에 답하지 않고 빤히 본다는 이야기가 퍼지며 생긴 말이다. 세대 간 소통 논란을 타고 흉내 영상이 늘었고, 대꾸 없이 멈춰 버린 순간을 놀릴
+  때 쓴다.
+meaning_en: A blank, silent stare in response to a greeting or question, a label born from Gen Z workplace debates
+emotion:
+- 당황
+- 어이없음
+- 공감
+use_when:
+- 교수님이 눈을 마주치며 방금 뭐라 했냐고 물을 때
+- 알바 첫날 손님이 메뉴에 없는 걸 달라고 할 때
+- 친척이 졸업하면 뭐 할 거냐고 물어볼 때
+- 팀장이 좋은 아이디어 없냐며 내 쪽을 볼 때
+use_when_en:
+- When the professor looks you in the eye and asks what was just said
+- When a customer orders something not on the menu on your first day
+- When a relative asks what you'll do after graduation
+- When your boss looks your way asking for ideas
+avoid:
+- 특정 세대·직원을 비하하는 근거처럼 쓰기
+- 진짜 소통이 어려운 사람(청각·불안 등)에게 쓰기
+avoid_en:
+- Using it as proof to put down a generation or staff
+- Using it on people who truly struggle to communicate (hearing, anxiety, etc.)
+swap:
+  keep:
+  - 대답 없이 바라보는 무표정 연출
+  - 2~3초 정적
+  change:
+  - 질문 내용(자막)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 질문 자막이 뜬 뒤 소리를 완전히 끄고 무표정 정면 얼굴을 2초 그대로 둔다.
+  example:
+    situation: 교수님이 "질문 있나요?" 했을 때 나 (젠지 스테어)
+    text: 젠지 스테어
+    situation_en: Me when the professor asks 'any questions?'
+    text_en: Gen Z stare
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2025-07
+risk:
+  level: low
+  note: 본인이나 지인이 직접 연기하면 괜찮아요. 남의 얼굴을 놀림감으로 쓰면 초상권 문제가 생겨요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 멍때림
+  - 질문
+  - 알바
+  - 발표
+  - 눈치
+  - 소통 거부
+  see:
+  - 얼굴
+  - 무표정
+  - 눈
+  topic:
+  - 표정 짤
+  - 영어권 밈
+  - 인터넷 문화
+  find:
+  - 멍하니 쳐다보는 표정
+  - 무표정 응시
+  - 반응 없이 바라보기
+  - Z세대 눈빛
+  - 인사에 대꾸 없음
+  - 눈만 굴리는 사람
+  - 정색하는 얼굴
+  - 당황스러운 침묵
+variants:
+- text: 정말로 물어봐도 쳐다보기만 하더라
+  note: 'YTN 기사(2025-09-08): 국내 X 이용자의 젠지 스테어 경험담 인용'
+  src: https://www.ytn.co.kr/_ln/0134_202509081001545451
+  best: true
+  text_en: Even when I really asked, they just stared at me
+  note_en: YTN article (2025-09-08) quoting a Korean X user
+- text: 'Gen Z and their silent stare is confusing my Millennial brain #genz #millennial'
+  note: 2024-07-29 틱톡, 처음 언급된 영상 캡션
+  src: https://knowyourmeme.com/memes/gen-z-stare
+  note_en: 2024-07-29 TikTok, first mention
+- text: I’m so sick of the new style of customer service where people just stare at you when you walk up to the
+    counter/service desk
+  note: 2025-06-03 X 게시물(좋아요 2.8만+)
+  src: https://knowyourmeme.com/memes/gen-z-stare
+  note_en: 2025-06-03 X post (28K+ likes)
+- text: 'i promise i don’t actually react like this but i will gen z stare occasionally. #fyp #relatable #genzstare'
+  note: 2025-07-10 틱톡 패러디 촌극 영상 캡션(좋아요 140만+)
+  src: https://knowyourmeme.com/memes/gen-z-stare
+  note_en: 2025-07-10 TikTok skit (1.4M+ likes)

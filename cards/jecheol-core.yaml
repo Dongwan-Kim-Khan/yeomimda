@@ -1,0 +1,116 @@
+id: jecheol-core
+name:
+  ko: 제철코어
+  en: Seasonal Core (Jecheol-core)
+aliases:
+- Seasonal core
+kind: format
+origin:
+  region: kr
+  source: 계절 한정 먹거리·놀이 인증 유행 (봄동비빔밥·토마토코어 등)
+  year: 2025
+  who: null
+  line: null
+  look: 봄동비빔밥·토마토·방어회 등 그 철 음식이나 소품 인증 사진·영상
+  verified: web
+  src: https://www.joongang.co.kr/article/25410178
+  src2: https://www.nongmin.com/article/20250703500372
+fetch:
+  query:
+  - 제철코어
+  - 제철코어 봄동비빔밥
+  - 토마토코어
+  urls: []
+  local: null
+meaning: 지금 아니면 못 누리는 계절 음식과 감성을 챙겨 즐기는 유행
+explain: '''제철''과 핵심을 뜻하는 ''코어(core)''를 합친 말로, 딱 그 계절에만 나오는 먹거리·품종·축제·패션을 찾아 인증하는 문화다. 2025년 여름 토마토코어·신비복숭아에 이어
+  2026년 봄엔 〈1박 2일〉 강호동 봄동비빔밥 밈이 다시 퍼지며 주목받았다. 계절이 지나기 전에 서둘러 맛보거나 인증샷을 남길 때 쓴다.'
+meaning_en: A lifestyle trend and meme culture centered on actively hunting down and posting seasonal foods, varieties,
+  and experiences before the window closes.
+emotion:
+- 일상
+- 기대
+- 소확행
+use_when:
+- 짧은 기간만 나오는 복숭아 품종을 예약해 뜯어 먹을 때
+- 봄에 봄동 겉절이를 밥에 크게 비벼 인증샷을 찍을 때
+- 겨울 오자마자 대방어나 귤을 쌓아 두고 챙겨 먹을 때
+- 여름이라고 토마토 키링이나 토마토 무늬 소품을 살 때
+use_when_en:
+- When you pre-order a peach variety harvested for just a few weeks
+- When you toss spring bomdong greens over rice and post the bowl
+- When winter hits and you immediately stock up on yellowtail or tangerines
+- When summer rolls around and you buy tomato keychains or prints
+avoid:
+- 유행 먹거리 사재기를 부추기거나 가격을 과장하는 글
+- 특정 지역·농가 물건을 이유 없이 깎아내리는 비교
+avoid_en:
+- Posts pushing panic-buying or exaggerating shortages
+- Unfairly putting down specific farms or regional produce
+swap:
+  keep:
+  - 지금 이 시기 한정 경험 인증
+  change:
+  - 계절별 음식·품종·소품
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 재료 손질부터 완성 그릇까지 빠른 컷으로 이어 붙이고 계절·품종 이름을 작게 적는다.
+  example:
+    situation: 지금 아니면 못 먹는다는 봄동으로 비빔밥을 비비며
+    text: 오늘의 제철코어 완료
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 일상 표현이라 자유롭게 쓰되 방송 장면(강호동 봄동 등)을 그대로 잘라 쓸 땐 저작권을 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 강호동
+  works:
+  - 1박 2일
+  situations:
+  - 계절 음식
+  - 한정판 소비
+  - 인증샷
+  - 식단
+  see:
+  - 봄동비빔밥
+  - 토마토 소품
+  - 제철 과일
+  topic:
+  - 음식
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 쇼핑
+  from:
+  - SNS
+  - 1박 2일
+  find:
+  - 지금 안 먹으면 1년 기다리는 음식 유행
+  - 봄동비빔밥 밈 유행어
+  - 계절 한정 먹거리 챙기기
+  - 토마토코어
+variants:
+- text: 사과가 되지 말고 도마도(토마토)가 돼라
+  note: 농민신문이 토마토 인기를 키운 밈으로 소개한 북한 속담. 겉과 속이 같은 사람이 되라는 뜻
+  src: https://www.nongmin.com/article/20250703500372
+  text_en: Don't be an apple; be a tomato
+  note_en: A North Korean proverb (be the same inside and out) that Nongmin Shinmun cites as a meme behind the tomato
+    craze
+- text: 어른들의 쭈쫀쿠
+  note: 위키트리 기사에서 소개된, 알주꾸미를 두쫀쿠에 빗댄 인스타그램 표현
+  src: https://www.wikitree.co.kr/articles/1129650
+  text_en: The grown-up jju-jjon-ku (roe-filled webfoot octopus)
+  note_en: Instagram nickname comparing spring webfoot octopus to Dubai chewy cookies

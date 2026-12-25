@@ -1,0 +1,149 @@
+id: son-meme
+name:
+  ko: son 😭 (아들아 밈)
+  en: son...
+aliases:
+- sonion
+- sonbrella
+- 아들아...
+- son crying
+- sonion ring
+- sonflower
+- sonbrero
+- sonset
+- son 😭
+- Anthony Mackie's Smirk
+kind: image
+origin:
+  region: global
+  source: 영미권 인터넷 밈 (마블 팔콘 배우 앤서니 매키 사진을 뚱뚱하게 합성한 템플릿)
+  year: 2025
+  who: null
+  line: null
+  look: '앤서니 매키의 한 사진을 뚱뚱하게 합성한 템플릿 위에 단어 뒤에 son(또는 son 발음 글자)을 붙이고 끝에 우는 이모지(😭)를 붙임. 파생: sonion, sonbrella, michael
+    jackSON, Sonbrero 등'
+  verified: web
+  src: https://namu.wiki/w/son%28%EC%9D%B8%ED%84%B0%EB%84%B7%20%EB%B0%88%29
+fetch:
+  query:
+  - son meme Anthony Mackie
+  - son 밈 앤서니 매키
+  urls:
+  - url: https://www.youtube.com/watch?v=u0fTWBaw7B4
+    start: null
+    end: null
+    note: 이미지 템플릿 밈이라 원본 장면 없음(시각 안 잡음).
+  local: null
+template:
+  url: https://i.imgflip.com/asubim.png
+  page: https://imgflip.com/memetemplate/653105614/Son
+  file: cache/_templates/son-meme.png
+  size:
+  - 1080
+  - 729
+  blank: false
+  animated: false
+  boxes: []
+  caption: top
+  note: imgflip 뚱뚱 합성 앤서니 매키 이미지('son 😭😭😭😭😭' 글자가 박혀 있음, 빈 합성본 못 찾음)
+meaning: 한심한 행동에 'son 😭'을 달아 놀리는 밈
+explain: 배우 앤서니 매키의 사진을 뚱뚱하게 합성하고 'son'을 붙인 것으로, 2025년 9월 레딧에서 시작해 틱톡에서 퍼졌다. '아들아...' 하듯 혀를 차는 말이며 sonion처럼 낱말에
+  끼워 변형한다. 선 넘거나 어이없는 짓을 볼 때 쓴다.
+meaning_en: A pitying 'son…' at something ridiculous
+emotion:
+- 한심
+- 체념
+- 놀림
+use_when:
+- 친구가 시험 범위를 통째로 잘못 외워 온 걸 알았을 때
+- 동생이 컵라면에 찬물을 붓고 기다리는 걸 봤을 때
+- 헤어진 사람에게 새벽에 또 연락했다는 고백을 들을 때
+- 게임에서 팀원이 혼자 적진에 뛰어들어 바로 쓰러질 때
+use_when_en:
+- When a friend studied the entirely wrong chapters
+- When your sibling waits on noodles made with cold water
+- When a friend admits texting their ex at dawn again
+- When a teammate charges in alone and drops instantly
+avoid:
+- 합성된 실존 배우 사진을 크게 쓰기
+- 끝에 😭를 빼고 쓰기(불문율)
+- 한국 시청자가 모르는 영미권 밈을 설명 없이 쓰기
+avoid_en:
+- Showing the edited photo of a real actor big
+- Leaving off the 😭 at the end (an unwritten rule)
+- Using this Western meme unexplained when Korean viewers don't know it
+swap:
+  keep:
+  - 뒤에 우는 이모지 😭 (불문율)
+  - 원 템플릿 합성 사진
+  change:
+  - son 앞 단어(lemon→lemson 식 변형)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2초. 어이없는 행동 컷 직후 낱말 뒤에 son을 붙인 자막과 😭를 박에 맞춰 올린다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-09
+risk:
+  level: mid
+  note: 합성된 실존 배우 사진 밈이에요. 영미권 밈이라 한국에서는 인스타와 X 위주로 알려져 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 앤서니 매키
+  - 손흥민
+  works:
+  - 마블 시네마틱 유니버스(팔콘)
+  situations:
+  - 놀림
+  - 분탕
+  - 한심함
+  - 릴스 선 넘음
+  - 어이없음
+  - 훈계
+  - 웃음 터짐
+  - 합성 짤
+  see:
+  - 남자
+  - 우는 이모지
+  topic:
+  - 인터넷 문화
+  - 영어권 밈
+  - 축구
+  from:
+  - 마블
+  find:
+  - 아들 부르는 말
+  - 한심하게 보는 눈
+  - 뚱뚱하게 합성한 사진
+  - 우는 이모지 댓글
+  - son 붙이기
+  - 놀리는 댓글
+  - 선 넘는 릴스 비웃기
+variants:
+- text: do re mi fa son la ti
+  note: son 파생 말장난
+  src: https://namu.wiki/w/son%28%EC%9D%B8%ED%84%B0%EB%84%B7%20%EB%B0%88%29
+  best: true
+  note_en: '''son'' spin-off pun'
+- text: michael jackSON / sam wilSON
+  note: 이름 끝 son에 맞춘 파생
+  src: https://namu.wiki/w/son%28%EC%9D%B8%ED%84%B0%EB%84%B7%20%EB%B0%88%29
+  note_en: Spin-off matching a name ending in 'son'
+- text: domain expanson
+  note: 단어 일부를 son으로 바꾼 파생
+  src: https://namu.wiki/w/son%28%EC%9D%B8%ED%84%B0%EB%84%B7%20%EB%B0%88%29
+  note_en: Spin-off replacing part of a word with 'son'
+- text: Daughter / Father / Mother / companion / individual / acquaintance
+  note: 다른 인칭 명사로 바꾼 파생
+  src: https://namu.wiki/w/son%28%EC%9D%B8%ED%84%B0%EB%84%B7%20%EB%B0%88%29
+  use: false

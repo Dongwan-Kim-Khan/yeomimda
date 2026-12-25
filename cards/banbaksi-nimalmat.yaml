@@ -1,0 +1,112 @@
+id: banbaksi-nimalmat
+name:
+  ko: 반박 시 니 말이 맞음 (니말맞)
+  en: If you disagree, you're right
+aliases:
+- 니말맞
+- 반박시 님말맞
+- 반박시 니 말이 맞음
+- 반박시 내 말이 맞음
+- 반박시 니 말이 틀림
+- 당신 말이 옳습니다
+kind: line
+origin:
+  region: kr
+  source: '''당신 말이 옳습니다'' 짤에서 이어져 2020년 무렵 퍼진 커뮤니티 말'
+  year: 2020
+  who: 커뮤니티 댓글 말투
+  line: 반박 시 니 말이 맞음
+  look: 의견 주장 맨 끝에 붙이는 방어막 댓글 문구. 원본 짤은 '네. 당신 말이 옳습니다.'
+  verified: web
+  src: https://namu.wiki/w/%EB%B0%98%EB%B0%95%EC%8B%9C%20%EB%8B%88%20%EB%A7%90%EC%9D%B4%20%EB%A7%9E%EC%9D%8C
+  src2: https://sinjoeo.kr/dict/%EB%B0%98%EB%B0%95%EC%8B%9C%EB%8B%88%EB%A7%90%EC%9D%B4%EB%A7%9E%EC%9D%8C
+fetch:
+  query:
+  - 반박시 니 말이 맞음
+  - 당신 말이 옳습니다 사드구루 짤
+  urls: []
+  local: null
+meaning: 의견을 말하고 반박은 다투지 않고 다 인정하겠다는 말
+explain: 요가 스승의 사진에 '당신 말이 옳습니다'라고 답하는 글을 붙인 짤에서 이어져 2020년 무렵 커뮤니티에 퍼졌다. 반박해 와도 네 말이 맞다며 논쟁을 피하는 말이다. 취향 얘기를 던지고
+  싸움은 막고 싶을 때 쓴다.
+meaning_en: 'State an opinion and concede in advance: ''if you disagree, you''re right'''
+emotion:
+- 체념
+- 쿨함
+- 장난
+- 비꼼
+use_when:
+- 탕수육은 부먹이 정답이라고 단톡방에 선언할 때
+- 올해 본 영화 순위를 SNS에 올릴 때
+- 게임에서 가장 센 캐릭터를 내 마음대로 꼽을 때
+- 회사 점심 메뉴로 국밥이 최고라고 밀어붙일 때
+use_when_en:
+- When you declare in the group chat that sauce goes on top
+- When you post your ranking of this year's films
+- When you name the strongest character in a game your way
+- When you insist rice soup is the best office lunch
+avoid: []
+swap:
+  keep:
+  - '''반박 시 ~'' 조건절 구조'
+  change:
+  - 결론('니 말이 맞음', '내 말이 맞음', '니 말이 틀림')
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 강한 주장 자막 뒤에 한 박 쉬고 '반박 시 니 말이 맞음'을 작은 글자로 아래에 덧붙인다.
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: '''반박시 매국노''처럼 반박을 막는 변형은 혐오와 비난이 되니 피하세요.'
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 네. 당신 말이 옳습니다.
+  note: 원본 짤방(자기 바수데브)의 존댓말 문구.
+  src: https://namu.wiki/w/%EB%B0%98%EB%B0%95%EC%8B%9C%20%EB%8B%88%20%EB%A7%90%EC%9D%B4%20%EB%A7%9E%EC%9D%8C
+  use: false
+- text: 니말맞
+  note: '''니 말이 맞음''의 줄임 댓글.'
+  src: https://namu.wiki/w/%EB%B0%98%EB%B0%95%EC%8B%9C%20%EB%8B%88%20%EB%A7%90%EC%9D%B4%20%EB%A7%9E%EC%9D%8C
+  use: false
+- text: 반박시 내 말이 맞음.
+  note: '나무위키 여담: 싸움을 피하지 않는 정면승부 변형.'
+  src: https://namu.wiki/w/%EB%B0%98%EB%B0%95%EC%8B%9C%20%EB%8B%88%20%EB%A7%90%EC%9D%B4%20%EB%A7%9E%EC%9D%8C
+  best: true
+  text_en: If you disagree, I'm right.
+  note_en: 'Namuwiki: a head-on variant that doesn''t avoid the fight'
+- text: 반박시 니 말이 틀림.
+  note: '나무위키 개요·여담: 단순 부정형 기출변형.'
+  src: https://namu.wiki/w/%EB%B0%98%EB%B0%95%EC%8B%9C%20%EB%8B%88%20%EB%A7%90%EC%9D%B4%20%EB%A7%9E%EC%9D%8C
+  text_en: If you disagree, you're wrong.
+  note_en: 'Namuwiki: a simple negated variant'
+- text: 반박시니말이맞음
+  note: '신조어사전: 붙여 쓴 대표 표기.'
+  src: https://sinjoeo.kr/dict/%EB%B0%98%EB%B0%95%EC%8B%9C%EB%8B%88%EB%A7%90%EC%9D%B4%EB%A7%9E%EC%9D%8C
+  use: false
+labels:
+  see:
+  - 댓글
+  - 글자
+  topic:
+  - 인터넷 문화
+  - 줄임말·신조어
+  - 말투·대사
+  find:
+  - 반박하면 당신이 맞음
+  - 논쟁 피하는 말
+  - 댓글 방어막
+  - 내 의견 던지고 도망
+  - 싸우기 귀찮을 때
+  - 선제 인정 댓글

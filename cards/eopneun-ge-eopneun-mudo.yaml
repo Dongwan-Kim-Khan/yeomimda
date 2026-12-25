@@ -1,0 +1,141 @@
+id: eopneun-ge-eopneun-mudo
+name:
+  ko: 없는 게 없는 무한도전
+  en: Mudo Has Everything
+aliases:
+- 없없무
+- 무도 유니버스
+- 무도계시록
+- 코리안 무도식 레코드
+kind: format
+origin:
+  region: kr
+  source: 무한도전 (MBC) 짤방 밈
+  year: null
+  who: null
+  line: null
+  look: 무한도전 장면+자막 캡처를 현재 사건(게임·정치·스포츠·음악 등)에 끼워 맞춰 '무도가 예언했다'고 올리는 형식
+  verified: checked
+  src: https://namu.wiki/w/%EC%97%86%EB%8A%94%20%EA%B2%8C%20%EC%97%86%EB%8A%94%20%EB%AC%B4%ED%95%9C%EB%8F%84%EC%A0%84
+fetch:
+  query:
+  - 없는 게 없는 무한도전
+  - 무한도전 짤 예언
+  urls:
+  - url: https://www.youtube.com/watch?v=WZbs1CUOLZ0
+    start: '0:50.8'
+    end: '0:57.0'
+    note: 오분순삭(공식) — 무한도전 알래스카 '김상덕씨 찾기 부탁' 장면 (오분순삭 '없는 게 없는 무도 유니버스 모음.zip' 공식 클립)
+  local: null
+meaning: 무도에는 이미 다 있었다
+explain: '''없는 게 없는 무한도전''의 줄임말. 무한도전 장면 캡처를 요즘 사건에 끼워 맞춰 ''무도에 이미 있었다''고 올리는 형식이다.'
+meaning_en: '''Infinite Challenge (Muhan Dogeon) already did it'' — the show has a clip for everything.'
+emotion:
+- 감탄
+- 웃음
+use_when:
+- 이슈를 무도 짤로 받아칠 때
+- '''이게 이미 있었네'' 형식'
+- 신제품 발표를 보고 옛 예능에서 이미 했던 거라고 짚을 때
+- 요즘 유행 챌린지가 옛 예능 코너와 똑같을 때
+- 새 게임 규칙이 예전 오락 프로그램의 게임과 판박이일 때
+use_when_en:
+- Answering a news item with a Mudo clip
+- '''This already existed'' format'
+- Pointing out that a new product launch was already done on an old variety show
+- When a trending challenge is identical to an old TV segment
+- When a new game's rules match an old variety show game
+avoid:
+- 사회적 사건을 무도 짤로 억지로 연결해 사실처럼 말하기
+- MBC 원본 캡처를 길게 쓰기(저작권)
+- 정치·재난 사건에 '무도 예언' 프레임 쓰기
+avoid_en:
+- Forcing a link from a social event to a show clip and stating it as fact
+- Using long original MBC captures (copyright)
+- Using the 'the show predicted it' frame on politics or disasters
+swap:
+  keep:
+  - 장면+자막 캡처 형식
+  change:
+  - 끼워 맞출 현재 이슈
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 전체 화면 4초. 현재 이슈 컷 뒤에 '이게 이미 있었네' 느낌으로 무도 장면+자막 캡처를 박에 맞춰 붙인다. 소리 없음. 짧게 인용.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 장면이라 저작권은 방송사와 제작사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 김태호
+  - 박명수
+  - 정형돈
+  works:
+  - 무한도전
+  - 없는 게 없는 냉장고를 부탁해(유사 밈)
+  situations:
+  - 무한도전
+  - 예언
+  - 짤
+  - 다시 보기
+  - 레전드 회차
+  - 현실 예견
+  - 예능 짤
+  see:
+  - 자막
+  - TV 화면
+  topic:
+  - 예능
+  - 게임
+  - 정치
+  - 스포츠
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 무도가 예언했다
+  - 옛날 예능 캡처
+  - 현재 사건과 겹치는 장면
+  - 무도에 다 있음
+  - 미래를 맞춘 예능
+  - 예능 장면 끼워 맞추기
+  - 무도 짤 자막
+  - 옛날 방송 소환
+variants:
+- text: 진짜 없는게 없는 무한도전;; (더글로리)
+  note: 드라마 더글로리와 겹치는 무도 장면을 모은 영상 제목
+  src: https://www.youtube.com/watch?v=OH1thgMCcjY
+  best: true
+  text_en: 무한도전 (Infinite Challenge) really has everything;; (The Glory)
+  note_en: Video of Infinite Challenge scenes matching The Glory
+- text: 그냥 우는 게 아니라 맛있게 우네, 맛있게 울어
+  note: 2012-10-20 무한도전 300회 특집에서 박명수가 한 말, 비유적 '맛있다' 표현(2022년 유행)을 10년 먼저 쓴 사례로 소개
+  src: https://namu.wiki/w/%EC%97%86%EB%8A%94%20%EA%B2%8C%20%EC%97%86%EB%8A%94%20%EB%AC%B4%ED%95%9C%EB%8F%84%EC%A0%84
+  use: false
+- text: 무도 이미 예언했었다(무도계시록)
+  note: 성경 요한계시록에 빗대 '무도계시록'이라 부르는 별칭 서술
+  src: https://namu.wiki/w/%EC%97%86%EB%8A%94%20%EA%B2%8C%20%EC%97%86%EB%8A%94%20%EB%AC%B4%ED%95%9C%EB%8F%84%EC%A0%84
+  use: false
+- text: 무도버스 속 뉴진스 신곡 ㄷㄷ
+  note: 아이돌 신곡과 닮은 무도 장면을 찾은 영상 제목
+  src: https://www.youtube.com/watch?v=z3oD5W6l8Kk
+  text_en: A new NewJeans song inside the 무도 (Infinite Challenge) universe, wow
+  note_en: 'Video title: a Mudo scene resembling an idol''s new song'
+- text: '[하와수]없는게 없는 무한도전: 스파이더맨 VS 샌드맨 정준하&박명수'
+  note: 영화 장면과 겹치는 무도 장면 영상 제목
+  src: https://www.youtube.com/watch?v=ON9Dc7vc23U
+  text_en: '[HaWaSu] 없는 게 없는 무한도전 (Infinite Challenge has it all): Spider-Man vs Sandman'
+  note_en: Title of a clip matching a movie scene

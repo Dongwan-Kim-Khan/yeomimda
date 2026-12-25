@@ -1,0 +1,107 @@
+id: a-jinjjayo
+name:
+  ko: 아 진짜요?
+  en: Oh, Really? (A-Jinjjayo)
+aliases:
+- 아진짜요병
+kind: line
+origin:
+  region: kr
+  source: 더쿠 팬사인회 후기 글
+  year: 2018
+  who: 커뮤니티 글 속 아이돌
+  line: 아 진짜요?
+  look: 상대의 이야기를 들으며 영혼 없이 되묻는 텍스트 대화
+  verified: web
+  src: https://namu.wiki/w/%EC%95%84%20%EC%A7%84%EC%A7%9C%EC%9A%94
+  src2: https://zzalog.com/z/8CGuGOD17J
+fetch:
+  query:
+  - 아 진짜요
+  - 아 진짜요 팬싸
+  - 아진짜요병
+  urls: []
+  local: null
+meaning: 성의 없이 대화 흐름을 끊는 영혼 없는 맞장구
+explain: 2018년 커뮤니티 더쿠에 올라온 팬사인회 후기 글에서 나왔다. 큰 비용을 들여 준비해 간 팬의 말 세 가지에 아이돌이 "아 진짜요?"만 반복했다는 사연이 퍼지며 유행어가 됐다. 예의
+  바른 척하면서 대화를 이어갈 의지가 없는 태도를 비꼴 때 쓴다.
+meaning_en: A mockingly polite, soulless 'oh, really?' response that kills a conversation, popularized by a 2018
+  Korean fan-signing review.
+emotion:
+- 무성의
+- 허탈
+- 비꼼
+use_when:
+- 열심히 준비한 근황을 말했는데 상대가 짧게 되묻고 끝낼 때
+- 알바 면접이나 소개팅에서 상대가 내 이야기에 관심이 없어 보일 때
+- 친구의 긴 하소연을 듣다가 영혼 없이 대꾸하는 장난을 칠 때
+- 단톡방에서 대화 주제를 대충 넘기고 싶을 때
+use_when_en:
+- When someone replies with a flat question to news you worked hard to share
+- When a date or interviewer clearly shows no interest in your story
+- When playfully giving a friend's long rant a deadpan reply
+- When half-heartedly acknowledging a message in a group chat
+avoid:
+- 특정 연예인을 확인되지 않은 루머로 지목하는 콘텐츠
+- 실제로 상처를 줄 수 있는 진지한 고민 상담
+avoid_en:
+- Naming specific celebrities based on unverified rumors
+- Serious personal conversations where someone seeks empathy
+swap:
+  keep:
+  - 같은 되물음을 세 번 반복하는 기계적 리듬
+  - 겉으로는 예의 있어 보이는 존댓말 톤
+  change:
+  - 상대가 열심히 꺼낸 화제
+  - 들인 시간과 노력의 액수·크기
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 상대 말이 끝날 때마다 건조한 톤의 '아 진짜요?' 자막을 세 번 연달아 찍어 강조한다.
+  example:
+    situation: 며칠 걸려 만든 발표 자료를 자랑했는데 조원이 폰만 보며 대꾸할 때
+    text: 아 진짜요? (×3)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 흔히 쓰는 말투라 자체 위험은 낮지만, 확인되지 않은 인물을 원본 당사자로 지목하면 명예훼손 문제가 생길 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 소개팅
+  - 팬사인회
+  - 대화 단절
+  - 리액션
+  see:
+  - 말풍선
+  - 후기 글
+  - 무표정
+  topic:
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 더쿠
+  find:
+  - 팬싸 세 번 되물음
+  - 아이돌 무성의 리액션
+  - 대화 끊는 영혼 없는 대답
+  - 아 그래요 비슷한 밈
+variants:
+- text: 아진짜요병
+  note: 성의 없는 대답을 자주 하는 아이돌을 가리키는 말
+  src: https://namu.wiki/w/%EC%95%84%20%EC%A7%84%EC%A7%9C%EC%9A%94
+  text_en: A-jinjjayo disease
+  note_en: Term

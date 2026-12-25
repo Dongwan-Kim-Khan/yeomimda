@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 카드 직접 쓰기 (기여 안내)
+    url: https://github.com/Dongwan-Kim-Khan/yeomimda/blob/main/CONTRIBUTING.md
+    about: 카드 형식, 출처 2곳 규칙, 넣지 않는 것. 카드를 직접 써서 PR로 올리려면 여기부터.
+  - name: 라이선스·저작권 안내
+    url: https://github.com/Dongwan-Kim-Khan/yeomimda/blob/main/CARDS_LICENSE.md
+    about: 코드 MIT, 카드 글 CC BY-NC-SA 4.0. 원본 영상·짤·음원은 레포에 없고 링크만 있습니다.

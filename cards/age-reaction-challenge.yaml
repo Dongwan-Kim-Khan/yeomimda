@@ -1,0 +1,129 @@
+id: age-reaction-challenge
+name:
+  ko: 나이별 반응 챌린지
+  en: null
+aliases:
+- 나이별 반응
+- 나이대별 반응
+- 나이별 반응 챌린지
+- 연령별 반응
+kind: format
+origin:
+  region: kr
+  source: 2026-09부터 릴스·쇼츠, 상황별 연령대 반응 편집 영상
+  note: 10월부터는 병원, 중고차 단지, 가구 브랜드의 공식 계정도 홍보에 가져다 썼다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/291
+fetch:
+  query:
+  - 나이별 반응 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=nSbNe5KNDlw
+    start: '0:04.0'
+    end: '0:09.0'
+    note: '상단 ''"나, 음악 전공할거야." <나이별 반응> Age: 15살'' 자막과 빨간 선글라스·엄지척 포즈로 나이별 반응을 연기하는 장면(대표 예시)'
+  - url: https://www.youtube.com/watch?v=238x1nKDE48
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=zaPB3Pj80qU
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 같은 말에 나이마다 다른 반응을 연기하는 영상
+explain: 2026년 9월부터 릴스와 쇼츠에 늘어난 형식이다. 음악을 전공하겠다거나 사업을 하겠다는 말에 20대, 30대, 40대가 어떻게 다르게 받는지 혼자 연기해 보인다. 나이 대신 학년이나
+  연차를 넣어 반응 차이를 웃길 때 쓴다.
+meaning_en: Short-form format acting out how people of different ages react to the same situation; widely used,
+  even by brands.
+emotion:
+- 공감
+- 비교
+use_when:
+- 휴학하겠다는 말에 주변 반응이 나이마다 갈릴 때
+- 치킨 시켜 먹자는 말을 세대별로 다르게 받을 때
+- 새 휴대폰을 샀다고 했을 때 돌아오는 말이 제각각일 때
+- 동아리에서 학번별 반응을 비교해 보여 줄 때
+use_when_en:
+- When people of different ages react differently to your gap year
+- When each generation answers 'let's order chicken' differently
+- When you get wildly different replies to buying a new phone
+- When you compare reactions by class year in your club
+avoid:
+- 특정 연령대를 깎아내리는 말투
+- 연령대 반응이 아닌 한 사람 연기로만 끝내기
+- 기업 홍보로 쓰면서 민감한 직군·세대를 놀리기
+avoid_en:
+- A tone that puts down a certain age group
+- Ending with one person's acting instead of reactions by age group
+- Teasing sensitive jobs or generations in a company promo
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 위에 상황 한 줄을 고정하고, 컷마다 나이 자막만 바꾸며 반응을 점점 세게 연기한다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-9
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 퇴사
+  - 진로
+  - 잔소리
+  - 세대차이
+  - 나이
+  - 반응
+  - 기업 홍보
+  - 공감
+  see:
+  - 어린이
+  - 어른
+  - 할아버지
+  topic:
+  - 인터넷 문화
+  - 코미디
+  - 틱톡 챌린지
+  find:
+  - 나이별 다른 반응
+  - 연령대 반응 연기
+  - 세대별 반응
+  - 10대 30대 60대 반응
+  - 나이 먹으면 달라지는 반응
+  - 숏폼 연기 챌린지
+variants:
+- text: 나이별 고백 했을 때 내 반응
+  note: 유튜브 영상 제목, 고백받은 반응을 나이별로 연기
+  text_en: My reaction to a love confession, by age
+  note_en: YouTube title; acts out reactions to a confession at each age
+  src: https://www.youtube.com/watch?v=3OmQaMrmzS8
+  best: true
+- text: 연애한다고 할때 나이별 부모님 반응
+  note: 유튜브 영상 제목, 나이마다 다른 부모님 흉내
+  text_en: Parents' reaction to hearing you're dating, by your age
+  note_en: YouTube title; imitates how parents react at each age
+  src: https://www.youtube.com/watch?v=1dmzGOs9gSA
+- text: 나이대 별 민증 검사 반응
+  note: 유튜브 영상 제목, 신분증 검사받는 연기
+  text_en: Reactions to an ID check, by age group
+  note_en: YouTube title; acting out being asked for ID
+  src: https://www.youtube.com/watch?v=jsz-T7tl_5c

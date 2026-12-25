@@ -1,0 +1,115 @@
+id: ttokttokttok-hwajiji
+name:
+  ko: 똑똑똑 화장지 좀 주세요
+  en: Knock Knock, Toilet Paper Please
+aliases:
+- 똑똑똑 화장지
+- 화장지 좀 주세요 암호
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC) 도둑들 (392~393회)
+  year: 2014
+  who: 정형돈
+  line: 똑똑똑 화장지 좀 주세요
+  look: 페이크 미션 접선 암호. 옆 칸에서 볼일 보던 사람이 진짜로 화장지를 건넴
+  verified: checked
+  src: https://namu.wiki/w/%EB%AC%B4%ED%95%9C%EB%8F%84%EC%A0%84%20%EB%8F%84%EB%91%91%EB%93%A4
+fetch:
+  query:
+  - 무한도전 도둑들 똑똑똑 화장지
+  urls:
+  - url: https://www.youtube.com/watch?v=79b76SuW5Ik
+    start: '3:33.0'
+    end: '3:42.5'
+    note: 'MBCentertainment(공식) — 무한도전 도둑들 특집(1) #02(2014-08-16) 화장실 접선 암호 장면. 자막 대사: "똑똑똑 화장지 좀 주세요" (바로 뒤 3:43.0~3:48.5에
+      옆 칸 시민이 진짜 화장지를 건네주는 장면 이어짐)'
+  local: null
+meaning: 암호가 현실에 걸려드는 상황
+explain: 〈무한도전〉 도둑들 편에서 정형돈이 가짜 미션의 접선 암호로 '똑똑똑 화장지 좀 주세요'라고 하자 옆 칸 사람이 진짜 화장지를 건넨 장면. 암호나 상황극이 현실에 걸려들 때 쓴다.
+meaning_en: '"Knock knock, toilet paper please" — a secret password that accidentally matches a real situation.'
+emotion:
+- 어이없음
+- 웃음
+use_when:
+- 암호·접선 콩트
+- 상황극이 현실에 간섭할 때
+- 스파이 흉내를 내는데 상대가 진짜로 응해 버릴 때
+- 장난으로 던진 암호에 가족이 진지하게 답했을 때
+- 친구와 미션 놀이를 하다 현실 사람이 끼어들었을 때
+use_when_en:
+- Code-word or secret-meeting skits
+- When a skit collides with reality
+- When you play spy and a stranger actually responds
+- When your family answers your joke code word seriously
+- When a real passerby breaks into your pretend mission
+avoid:
+- MBC 방송 원본을 그대로 쓰기(저작권)
+- 실제 공중화장실 몰카를 연상시키게 찍기
+- 진지한 접선→현실 반응 낙차 없이 쓰기
+avoid_en:
+- Using the original MBC footage as is (copyright)
+- Filming it so it recalls real hidden cameras in public restrooms
+- Without the contrast of serious secret meeting → real-life reaction
+swap:
+  keep:
+  - 진지한 접선 + 현실 반응
+  change:
+  - 암호 문구
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 암호를 진지하게 외치는 컷 직후 현실이 반응하는 컷으로 박에 맞춰 전환한다. 직접 재연하고 방송 원본은 쓰지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 장면이라 저작권은 방송사와 제작사에 있어요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 정형돈
+  - 유재석
+  - 박명수
+  works:
+  - 무한도전 도둑들(392~393회, 2014-08-16~23 방영)
+  - '무한도전 도둑들 페이크 미션: 기밀문서를 빼와라'
+  situations:
+  - 암호
+  - 접선
+  - 현실과 겹침
+  - 화장실
+  - 첩보
+  - 작전
+  - 웃긴 암호
+  - 진짜로 줌
+  see:
+  - 화장실
+  - 휴지
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 화장실 암호
+  - 옆 칸에서 휴지
+  - 접선 암호 실패
+  - 진짜로 휴지 줌
+  - 화장실 옆칸
+  - 암호가 현실에 걸림
+  - 휴지 달라는 말
+  - 화장지 줘요
+variants: []

@@ -1,0 +1,125 @@
+id: juirolla
+name:
+  ko: 쥐롤라
+  en: Jwi-Lola (Lee Ho-kwang 'Land of Lola' parody)
+aliases:
+- 태권롤라
+- 이호광 랜드 오브 롤라
+- 이창호 쥐롤라
+- 뮤지컬스타 쥐롤라
+kind: scene
+origin:
+  region: kr
+  source: 빵송국 〈뮤지컬스타〉 시즌4 (뮤지컬 〈킹키부츠〉 패러디)
+  year: 2024
+  who: 이호광(이창호 분)
+  line: null
+  look: 뮤지컬 〈킹키부츠〉 롤라 분장을 한 채 붉은 조명 아래에서 정권찌르기 같은 절도 있는 동작으로 열창하는 무대
+  verified: checked
+  src: https://namu.wiki/w/%EB%AE%A4%EC%A7%80%EC%BB%AC%EC%8A%A4%ED%83%80
+  src2: https://www.xportsnews.com/article/1893546
+fetch:
+  query:
+  - 쥐롤라 빵송국
+  - 이호광 Land of Lola
+  urls:
+  - url: https://www.youtube.com/watch?v=q5ZQSQZTbqk
+    start: '4:00.7'
+    end: '4:04.0'
+    note: 붉은 조명 아래 롤라 분장으로 주먹을 들고 클로즈업으로 노래하는 장면
+  local: null
+meaning: 강렬한 분장과 태권도 같은 몸짓으로 시선을 빼앗는 무대
+explain: 2024년 7월 유튜브 채널 빵송국의 〈뮤지컬스타〉 시즌4에서 개그맨 이창호가 가상 배우 이호광으로 뮤지컬 〈킹키부츠〉의 〈Land of Lola〉를 부르며 얻은 별명이다. 롤라 분장이
+  쥐를 닮았다고 붙었고, 힘찬 동작 덕분에 태권롤라라고도 불렸다. 예상 밖의 분장이나 중독성 강한 과몰입 무대를 말할 때 쓴다.
+meaning_en: Nickname for comedian Lee Chang-ho's viral 'Land of Lola' parody performance, loved for its striking
+  makeup and martial-arts-like choreography.
+emotion:
+- 충격
+- 중독
+- 웃김
+- 과몰입
+use_when:
+- 장기자랑에서 조용하던 친구가 파격 분장으로 무대를 휩쓸 때
+- 처음엔 웃기려고 틀었다가 계속 돌려 보게 된 영상이 있을 때
+- 과제 발표에서 유독 한 명이 뮤지컬처럼 손동작을 크게 쓸 때
+- 본업보다 부캐나 패러디 무대가 더 기억에 남는 상황
+use_when_en:
+- When a quiet friend steals the talent show in outrageous stage makeup
+- When you put on a funny clip once and end up replaying it all day
+- When one group member gestures like a musical actor during a presentation
+- When a parody act overshadows the original in your memory
+avoid:
+- 드랙 아티스트나 성소수자 문화를 조롱·비하하는 맥락
+- 뮤지컬 원곡 음원과 패러디 무대를 무단으로 광고에 쓰는 것
+avoid_en:
+- Mocking drag artists or LGBTQ+ performers
+- Using the musical track or parody footage in commercial ads without permission
+swap:
+  keep:
+  - 파격적인 분장과 각 잡힌 열창 동작
+  change:
+  - 예상 밖의 몰입을 보여 주는 무대나 발표 상황
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 중독성 있게 반복 재생되는 하이라이트의 짧은 몸짓을 짚어 주면 웃음 포인트가 바로 전달된다.
+  example:
+    situation: 축제 장기자랑 영상을 하루에 열 번씩 돌려 볼 때
+    text: 또 쥐롤라 알고리즘에 잡혀 버렸다
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2024-08
+risk:
+  level: high
+  note: 유튜브 원본 영상과 원작 뮤지컬 넘버 음원 모두 저작권이 걸려 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이창호
+  - 이호광
+  works:
+  - 빵송국
+  - 뮤지컬스타
+  - 킹키부츠
+  situations:
+  - 장기자랑
+  - 중독
+  - 과몰입
+  - 패러디
+  see:
+  - 화려한 드랙 분장
+  - 정권찌르기 동작
+  - 뮤지컬 무대
+  topic:
+  - 유튜버·스트리머
+  - 코미디
+  - 노래
+  - 춤
+  - 패션·외모
+  from:
+  - 빵송국
+  find:
+  - 쥐 닮은 뮤지컬 패러디
+  - 태권롤라 개그맨
+  - 이창호 킹키부츠
+  - 정권찌르기 노래 영상
+variants:
+- text: 태권롤라
+  note: 하이라이트의 정권찌르기 같은 동작을 본 시청자들과 기사가 붙인 별명
+  src: https://www.xportsnews.com/article/1893546
+  text_en: Taekwon-Lola
+  note_en: Nickname given by viewers and press for his punch-like highlight move
+- text: 쥐롤라에 빠져버려
+  note: 중독성을 다룬 엑스포츠뉴스 기사 제목 표현
+  src: https://www.xportsnews.com/article/1893546
+  text_en: Falling into Jwi-Lola
+  note_en: Headline phrase from Xportsnews describing the clip's addictive appeal

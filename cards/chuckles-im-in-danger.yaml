@@ -1,0 +1,132 @@
+id: chuckles-im-in-danger
+name:
+  ko: 나 위험한 것 같아 (I'm in Danger)
+  en: (Chuckles) I'm in Danger
+aliases:
+- I'm in danger
+- 랄프 위검
+- 큰일 났다 짤
+kind: scene
+origin:
+  region: global
+  source: 애니메이션 《패밀리 가이 × 심슨 가족》 크로스오버 'The Simpsons Guy' (시즌 13 1화)
+  year: 2014
+  who: 랄프 위검 (Ralph Wiggum)
+  line: (chuckles) I'm in danger.
+  look: 스쿨버스 뒷자리에 혼자 앉아 멍하고 순진한 미소를 지으며 정면을 보는 노란 아이 캐릭터 짤.
+  verified: checked
+  src: https://knowyourmeme.com/memes/ralph-in-danger-im-in-danger
+  src2: https://www.memish.app/dictionary/chuckles-im-in-danger
+fetch:
+  query:
+  - chuckles im in danger ralph wiggum meme
+  - 랄프 위검 큰일났다 짤
+  urls:
+  - url: https://www.youtube.com/watch?v=HdKqAVpUOwI
+    start: '0:04.8'
+    end: '0:07.4'
+    note: 버스 뒷자리의 랄프가 위험하다고 말하는 장면
+  - url: https://knowyourmeme.com/memes/ralph-in-danger-im-in-danger
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 큰일 났다는 걸 뒤늦게 알고 해맑게 웃는 짤
+explain: 애니메이션 〈패밀리 가이〉와 〈심슨 가족〉의 합작 편 'The Simpsons Guy'에 나온 장면이다. 랄프가 혼자 앉아 킥킥 웃으며 "I'm in danger"라고 말한다. 뒷감당이
+  곧 닥칠 걸 깨달았지만 손쓸 수 없어 웃음만 나올 때 쓴다.
+meaning_en: Ralph's cheerful 'I'm in danger' when disaster is clearly on the way.
+emotion:
+- 불안
+- 체념
+- 해맑음
+use_when:
+- 엄마가 내 이름을 성까지 붙여 부를 때
+- 단톡방인 줄 모르고 보낸 험담에 읽음 숫자가 줄어들 때
+- 시험 전날 범위가 300쪽이라는 걸 처음 알았을 때
+- 전 재산 걸고 산 코인이 점검 공지를 띄웠을 때
+use_when_en:
+- When mom calls you by your full name
+- When the gossip you sent to the group chat starts getting read
+- When you learn the night before that the exam covers 300 pages
+- When the coin you bet everything on posts a maintenance notice
+avoid:
+- 이미 다 수습된 해피엔딩 바로 뒤에 붙이기
+avoid_en:
+- Adding it right after a happy ending where everything is already fixed
+swap:
+  keep:
+  - 상황은 심각한데 표정은 멍하고 해맑은 대비
+  change:
+  - 위에 벌어진 사고 자막만 바꿔 사용
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 사고를 알아차리는 컷 뒤에 붙이고 웃음소리부터 대사까지 원음으로 튼다.
+  example:
+    situation: 보고서 표 숫자 하나 틀린 채로 임원한테 감
+    text: (피식) 나 큰일 났다
+    situation_en: Report went to an exec with one wrong number
+    text_en: (chuckles) I'm in big trouble
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 심슨과 패밀리 가이 원본 캡처에 저작권이 있으니 주의하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 랄프 위검
+  works:
+  - Family Guy
+  - The Simpsons
+  situations:
+  - 위기
+  - 후폭풍
+  - 마감
+  - 푸시 사고
+  - 실수
+  see:
+  - 어린이
+  - 스쿨버스
+  - 미소
+  topic:
+  - 애니·만화
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 심슨
+  - 패밀리 가이
+  find:
+  - 멍하게 웃는 아이
+  - 스쿨버스 앉은 노란 애
+  - 큰일 났는데 웃는 얼굴
+  - 위기 모르는 표정
+  - 해맑은 공포
+  - 순진하게 웃는 만화 캐릭터
+  - 나 위험한 것 같아
+  - 늦게 깨달은 위험
+variants:
+- text: 대충 아임 인 데인저 짤
+  note: 디시 버튜버 갤러리 글 본문(제목 '무메이 도망가는 거 봐 ㅋㅋㅋ'). 도망가는 클립에 짤 대신 글로 붙임
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kizunaai&no=2868019
+  best: true
+  text_en: (Imagine the 'I'm in danger' image here)
+  note_en: DC VTuber gallery post body, on a running-away clip
+- text: WHEN YOUR MOM CALLS YOU BY YOUR FULL NAME
+  note: imgflip 사용자 짤, 랄프 짤 위에 얹은 글자
+  src: https://imgflip.com/i/46md87
+  note_en: imgflip user meme, text on the Ralph image
+- text: WHEN YOU TYPE A RISKY COMMENT AND SEE YOU HAVE 6 NEW REPLIES
+  note: imgflip 사용자 짤, 위험한 댓글 달고 답글 6개 알림 본 상황
+  src: https://imgflip.com/i/3eddr1
+  note_en: 'imgflip user meme: 6 reply alerts after a risky comment'

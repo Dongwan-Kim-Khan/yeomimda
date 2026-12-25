@@ -1,0 +1,124 @@
+id: look-at-this-graph
+name:
+  ko: 룩 앳 디스 그래프
+  en: Look at this graph
+aliases:
+- Look at this photograph 패러디
+- Nickelstats
+- Nickelback Photograph 밈
+- 그래프 보세요
+kind: sound
+origin:
+  region: global
+  source: 니켈백 'Photograph' 뮤직비디오(2005)를 유튜버 Euphemism for Magic이 'Nickelstats'로 편집(2015-04-27)
+  note: 사진 액자를 막대그래프로 바꾼 편집.
+  year: 2015
+  who: 니켈백(채드 크로거)
+  line: null
+  look: null
+  verified: checked
+  src2: null
+  src: https://knowyourmeme.com/memes/look-at-this-photograph
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=oMRgdpXLElE
+    start: '0:01.8'
+    end: '0:13.0'
+    note: 액자 속 그래프를 들이미는 뮤직비디오 합성 장면
+meaning: 그래프를 보여 주며 '이거 봐'
+explain: 니켈백의 'Photograph' 뮤직비디오(2005)를 유튜버가 'Nickelstats'로 편집(2015)한 밈. 그래프를 보여 주며 '이거 봐' 하고 근거를 들이밀 때 쓴다.
+meaning_en: Showing a graph and saying 'look at this'.
+emotion:
+- 과장
+- 자료 등장
+use_when:
+- 경제 편에서 그래프가 뜨는 순간
+- 가계부 그래프를 열어 이번 달 지출이 치솟은 걸 보여 줄 때
+- 발표에서 우상향하는 그래프를 자랑스럽게 띄울 때
+- 체중 변화 그래프를 증거로 친구에게 들이밀 때
+use_when_en:
+- The moment a graph appears in an economy video
+- When you show the budget graph where spending shot up
+- When you proudly pull up an upward-trending graph in a presentation
+- When you shove your weight graph at a friend as evidence
+avoid:
+- 그래프가 아닌 장면에 쓰기(그래프가 뜨는 순간이어야 맞음)
+- 학교·공모전 제출 영상(노래 구간 저작권)
+- 소리를 길게 틀기
+avoid_en:
+- Scenes with no graph (it fits the moment a graph appears)
+- School or contest videos (song clip copyright)
+- Playing the sound long
+swap:
+  keep:
+  - 원음
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 릴스 전용(공모전·학교 제출 영상 금지). 효과음 크기 -12~-6dB, 폰 대역에서 들리는지 확인.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+risk:
+  level: mid
+  note: 니켈백 'Photograph' 노래 구간이라 노래에 저작권이 있어요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - Chad Kroeger
+  - Euphemism for Magic(유튜버)
+  - Joey Moi
+  works:
+  - Photograph(Nickelback, 2005)
+  - Nickelstats(2015-04-27)
+  - Look at This Instagram(CollegeHumor)
+  situations:
+  - 그래프 발표
+  - 데이터 자랑
+  - 니켈백 놀림
+  - 액자 편집
+  - 통계
+  - 차트
+  - 프레젠테이션
+  see:
+  - 그래프
+  topic:
+  - 영어권 밈
+  - 노래
+  - 경제·주식
+  from:
+  - 니켈백
+  - Photograph
+  find:
+  - 이 그래프 봐
+  - 그래프 보여주는 노래
+  - 통계 패러디
+  - 니켈백 사진 노래
+  - 데이터 설명 밈
+  - 숫자 자랑
+  - 차트 보여주기
+  - 수치 놀이
+variants:
+- text: Look at this graph
+  note: 2015-04-27 유튜버 Euphemism for Magic 'Nickelstats'에서 사진 액자를 막대그래프로 바꾼 편집
+  src: https://knowyourmeme.com/memes/look-at-this-photograph
+  use: false
+- text: Look at This Instagram
+  note: 2012-12-10 CollegeHumor 패러디
+  src: https://knowyourmeme.com/memes/look-at-this-photograph
+  best: true
+  note_en: 2012-12-10 CollegeHumor parody
+- text: Nicklolback
+  note: 2014 SoundCloud fishstik 패러디 곡
+  src: https://knowyourmeme.com/memes/look-at-this-photograph
+  use: false

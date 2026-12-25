@@ -1,0 +1,123 @@
+id: unaware-vs-filming-me
+name:
+  ko: 아무것도 모르는 OO vs 모든 걸 찍어 올리는 나
+  en: null
+aliases:
+- 모든 걸 찍어 올리는 나
+- 모든 것을 찍고 있는 나
+- 아무것도 모르는 ○○
+- 남편 vs 나
+- 짝꿍 vs 나
+kind: format
+origin:
+  region: kr
+  source: 2026년 9월 30일 인스타그램에 올라온 부부 일상 비교 영상(조회 300만 회 이상). 이후 미국 드라마 '모던 패밀리' 장면을 틀로 쓴 릴스가 늘어남
+  note: 같은 음원을 쓴 릴스가 5만 개 이상.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/286
+fetch:
+  query:
+  - 아무것도 모르는 OO vs 모든 걸 찍어 올리는 나
+  urls:
+  - url: https://www.youtube.com/watch?v=zvntpt1e_m8
+    start: '0:00.0'
+    end: '0:13.0'
+    note: 파생 쇼츠(13초, 2026-10-10)의 대표 사용례. 앞 0~4초는 놀이공원 영상에 'My husband just living his life, posting nothing, keeping
+      it all private' 자막이 붙고, 4초쯤 모던 패밀리 장면이 이어짐.
+  local: null
+meaning: 태평한 상대와 열심히 찍는 나를 대조하는 영상
+explain: 2026년 9월 말 남편과 자신의 일상을 견준 한 인스타 영상이 크게 퍼지며 생긴 형식이다. 아무것도 모르고 제 할 일만 하는 대상 뒤에, 그 모습을 찍어 올리느라 바쁜 내가 나온다.
+  반려동물이나 가족을 유난스럽게 기록하는 자신을 놀릴 때 쓴다.
+meaning_en: Contrasting someone blissfully unaware with me filming everything
+emotion:
+- 민망
+- 웃김
+use_when:
+- 낮잠 자는 고양이를 온갖 각도로 찍을 때
+- 노을 보는 친구 옆에서 사진을 스무 장 찍을 때
+- 가족은 밥 먹는데 나만 음식 사진을 찍을 때
+- 일에 집중한 연인을 몰래 영상에 담을 때
+use_when_en:
+- Filming your napping cat from every angle
+- Taking twenty shots while your friend watches the sunset
+- Photographing the food while your family just eats
+- Secretly recording your partner deep in work
+avoid:
+- 대상(아기·반려동물)의 사생활을 허락 없이 공개하기
+- 두 컷의 대조 없이 쓰기
+- 실제 위험한 상황을 촬영하며 방치하기
+avoid_en:
+- Exposing the private life of the subject (baby, pet) without permission
+- Using it without the contrast between the two shots
+- Filming a truly dangerous situation and leaving it be
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 앞 컷은 대상이 멍하니 있는 모습을 조용히 두고, 음원이 바뀌는 순간 휴대폰을 들고 분주한 내 모습으로 끊어 넘긴다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-10
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 모던 패밀리(미드, 템플릿 장면)
+  - 인스타그램 릴스
+  situations:
+  - 기록 강박
+  - 추억
+  - 몰래 촬영
+  - 일상 공감
+  - 남편
+  - 반려동물
+  - 아기
+  - 직장 상사
+  see:
+  - 촬영
+  - 휴대폰
+  topic:
+  - 인터넷 문화
+  - 가족
+  - 드라마
+  from:
+  - 모던 패밀리
+  - 릴스
+  find:
+  - 모르는 사람 몰래 촬영
+  - 일상 찍는 나
+  - 평온한 사람 vs 찍는 나
+  - 모든 걸 찍는 사람
+  - 릴스 대조 영상
+  - SNS 올리려고 촬영
+  - 아무것도 모르는
+  - 촬영하는 나
+variants:
+- text: 모든 걸 찍는 나. 하나도 놓칠 수 없다. 핸드폰 용량 터져 나가는 중.
+  note: 뉴스레터 트렌드어워드에 독자가 보낸 문장
+  src: https://maily.so/trendaword/posts/l1zq1vnnr5x
+  best: true
+  text_en: Me, filming everything. Can't miss a thing. Phone storage is bursting.
+  note_en: Reader's sentence in the Trend A Word newsletter's usage section
+- text: 짝꿍은 아무것도 모르고 조용히 본인 인생 사는 중, 반면 모든 걸 찍어서 올리는 나.
+  note: 뉴스레터 트렌드어워드에 독자가 보낸 문장
+  src: https://maily.so/trendaword/posts/l1zq1vnnr5x
+  text_en: My seatmate knows nothing and quietly lives their life, while I film and post everything.
+  note_en: Reader sentence in a Trend A Word newsletter usage box

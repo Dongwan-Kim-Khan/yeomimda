@@ -1,0 +1,112 @@
+id: nun-laser
+name:
+  ko: 신기생뎐 눈 레이저
+  en: Eye Laser Scene (New Tales of Gisaeng)
+aliases:
+- 신기생뎐 레이저
+- 아수라 눈 레이저
+- 아수라 레이저
+- 임혁 눈 레이저
+kind: scene
+origin:
+  region: kr
+  source: 신기생뎐 (SBS 드라마) 50화
+  year: 2011
+  who: 아수라(임혁 분)
+  line: null
+  look: 중년 남성(아수라)이 눈을 부릅뜨자 눈에서 초록색 레이저 광선이 뿜어져 나오는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%8B%A0%EA%B8%B0%EC%83%9D%EB%8E%90(%EB%93%9C%EB%9D%BC%EB%A7%88)
+  src2: https://www.mydaily.co.kr/page/view/2011071109254101110
+fetch:
+  query:
+  - 신기생뎐 눈 레이저
+  - 아수라 레이저 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=4yndi_s9P2w
+    start: '7:07.6'
+    end: '7:13.6'
+    note: BBACKDRA - SBS OLD DRAMA — 〈신기생뎐〉 50화, 아수라 눈에서 초록 레이저
+  local: null
+meaning: 황당한 전개나 무리한 연출, 매서운 눈빛을 빗대는 장면
+explain: SBS 드라마 〈신기생뎐〉 50화에서 장군 귀신이 들린 아수라(임혁)가 무당들 앞에서 눈으로 초록빛 레이저를 쏜 장면이다. 드라마에 갑자기 SF 같은 효과가 나와 화제가 됐다. 어이없는
+  전개나 꽂히는 눈빛을 과장할 때 쓴다.
+meaning_en: A scene used to mock absurd plot turns or to exaggerate a piercing glare.
+emotion:
+- 황당함
+- 충격
+- 웃김
+- 과장
+use_when:
+- 드라마나 웹툰 전개가 갑자기 산으로 갔을 때
+- 상대방이 너무 뻔한 거짓말을 해서 뚫어지게 쳐다볼 때
+- 집안일 안 하고 누워 있는 나를 부모님이 매섭게 노려볼 때
+- 카페 마감 시간 직전에 들어가 직원의 강렬한 시선을 받을 때
+- 시험 감독관이 내 자리만 유독 오래 훑어볼 때
+use_when_en:
+- When a drama or webtoon plot suddenly goes completely off the rails
+- When glaring through someone's painfully obvious lie
+- When your parents stare holes through you for lounging while chores pile up
+- When you walk into a cafe minutes before closing and feel the staff's glare
+- When an exam proctor stares at your desk for way too long
+avoid:
+- 실제 종교·무속인을 비하하거나 조롱하는 맥락
+- 상업 광고나 공모전에 방송 캡처·영상 그대로 쓰기
+avoid_en:
+- Mocking real religions or shamans
+- Using the raw broadcast clip in commercial ads or contests
+swap:
+  keep:
+  - 눈에서 초록색 빛이 뿜어지는 합성 느낌
+  change:
+  - 눈빛으로 쏘아보는 대상(과제, 거짓말, 막장 전개 등)
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 짧은 유튜브 클립이 없다. 눈빛이 매서운 장면 위에 초록 광선 효과를 얹어 패러디하는 방식도 잘 먹힌다.
+  example:
+    situation: 지각해 놓고 차가 막혔다고 말하는 친구를 쳐다볼 때
+    text: (눈에서 초록 레이저 발사)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2011-07
+risk:
+  level: high
+  note: 드라마 장면이라 캡처·영상 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 임혁
+  - 임성한
+  works:
+  - 신기생뎐
+  situations:
+  - 막장
+  - 황당함
+  - 눈빛
+  - 무리수
+  see:
+  - 중년 남자
+  - 초록 레이저
+  - 눈빛
+  - 무서운 표정
+  topic:
+  - 드라마
+  - 표정 짤
+  from:
+  - 신기생뎐
+  find:
+  - 눈에서 초록 빛 쏘는 드라마
+  - 임성한 막장 명장면
+  - 아저씨 눈에서 레이저
+  - 안광 레이저 짤
+  - 한국 드라마 황당 연출

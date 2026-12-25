@@ -1,0 +1,132 @@
+id: xxx-samnida-an-bon-nun
+name:
+  ko: XXX 삽니다
+  en: Buying unseen eyes
+aliases:
+- 안 본 눈 삽니다
+- 안 본 뇌 삽니다
+- 안구 삽니다
+- XXX 삽니다
+- 시신경 삽니다
+- 안구삽니다
+kind: line
+origin:
+  region: kr
+  source: 'SLR클럽 등 커뮤니티 댓글 유행어, 토르: 라그나로크 더빙으로도 알려짐'
+  year: null
+  who: 토르(한국어 더빙판, 원 대사는 "That's in my brain now.")
+  line: 안 본 눈 삽니다
+  look: null
+  verified: web
+  src: https://namu.wiki/w/XXX%20%EC%82%BD%EB%8B%88%EB%8B%A4
+fetch:
+  query:
+  - 안 본 눈 삽니다 밈
+  urls: []
+  local: null
+meaning: 못 볼 걸 봐서 안 본 눈을 사고 싶다는 말
+explain: 'SLR클럽 등 커뮤니티에서 ''XXX 삽니다''라고 댓글을 다는 유행어 가운데 하나다. 본 것을 없던 일로 만들고 싶다는 뜻으로, 《토르: 라그나로크》 더빙에도 쓰였다. 민망하거나 보기
+  싫은 것을 봐 버렸을 때 쓴다.'
+meaning_en: '''Buying unseen eyes'': wishing you had never seen that.'
+emotion:
+- 경악
+- 민망
+- 혐오
+use_when:
+- 부모님이 거실에서 커플 댄스를 연습하는 걸 봤을 때
+- 예전에 쓴 새벽 감성 글이 알림으로 다시 떴을 때
+- 기대하던 영화의 결말 장면을 미리 봐 버렸을 때
+- 룸메이트가 양말 신은 발로 반죽을 밟는 걸 봤을 때
+use_when_en:
+- When you catch your parents practicing a couple dance
+- When your old late-night post resurfaces
+- When you accidentally see the ending of a film you waited for
+- When you see your roommate kneading dough with socked feet
+avoid:
+- 성적 뉘앙스 글에 다는 용도로 쓰기(원래 쓰임)
+- 실제 고통·사고 영상에 비꼬듯 쓰기
+- '''안 본 ○ 삽니다'' 틀을 풀어 쓰기'
+avoid_en:
+- Using it as a comment on sexually suggestive posts (its original use)
+- Using it sarcastically on videos of real pain or accidents
+- Spelling out the frame '안 본 ○ 삽니다' in plain words
+swap:
+  keep:
+  - '''안 본 ○ 삽니다'' 문형'
+  change:
+  - 눈/뇌/귀로 교체
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 보기 괴로운 컷 직후에 한 줄로 올린다.
+  example:
+    situation: 1학년 때 내 사진 발견
+    text: 안 본 눈 삽니다
+    situation_en: Found a photo of me from freshman year
+    text_en: Buying eyes that haven't seen this
+tts:
+  ok: true
+  read: 안 본 / **눈** / 삽니다~
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 원래 성적 뉘앙스가 있는 글의 댓글로 쓰였지만, 지금은 일반적인 부정 반응으로 쓰여요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 토르(한국어 더빙판)
+  - 루크 홉스(홉스 & 쇼 한국어판)
+  works:
+  - '토르: 라그나로크(한국어 더빙)'
+  - '어벤져스: 인피니티 워'
+  - '분노의 질주: 홉스 & 쇼'
+  - '이모티: 더 무비 리뷰'
+  - SLR클럽 자유게시판
+  situations:
+  - 보기 싫은 것을 봄
+  - 민망한 장면
+  - 므흣한 이야기에 호응
+  - 충격적인 장면
+  - 눈 씻고 싶음
+  - 댓글 반응
+  see:
+  - 눈
+  topic:
+  - 영화
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 토르 라그나로크
+  - 어벤져스
+  find:
+  - 안 본 눈 삽니다
+  - 보기 싫은 걸 봄
+  - 민망한 장면 반응
+  - 눈 사겠다
+  - 댓글 반응
+  - 차라리 못 본 걸로
+  - 눈을 사고 싶다
+  - 못 볼 걸 봤을 때
+variants:
+- text: 안 본 뇌 삽니다
+  note: 뜻이 거의 같은 변형
+  src: https://namu.wiki/w/XXX%20%EC%82%BD%EB%8B%88%EB%8B%A4
+  use: false
+- text: 제 눈에 공장 초기화 해 주실 분?
+  note: '이모티: 더 무비 한 리뷰에 나온 변종'
+  src: https://namu.wiki/w/XXX%20%EC%82%BD%EB%8B%88%EB%8B%A4
+  best: true
+  text_en: Anyone willing to factory-reset my eyes?
+  note_en: Variant from a review of The Emoji Movie
+- text: 안구삽니다 / 시신경 삽니다
+  note: 비슷한 변형 표현
+  src: https://namu.wiki/w/XXX%20%EC%82%BD%EB%8B%88%EB%8B%A4
+  use: false

@@ -1,0 +1,159 @@
+id: ganadi
+name:
+  ko: 가나디
+  en: null
+aliases:
+- 듀 가나디
+- 나 안아
+- 듀...
+kind: image
+origin:
+  region: kr
+  source: X 이모티콘 작가 짤쓸사람이 그린 강아지 캐릭터(2023년부터)
+  note: '''가나디''는 강아지를 귀엽게 부르는 말이고, 고양이 ''고냐니''와 ''공룡이''가 친구로 나온다.'
+  year: 2025
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/79
+  src2: https://namu.wiki/w/%EC%A7%A4%EC%93%B8%EC%82%AC%EB%9E%8C
+fetch:
+  query:
+  - 가나디
+  urls:
+  - url: https://www.youtube.com/watch?v=lOuw-y2-2yc
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://x.com/bdemgmr
+    start: null
+    end: null
+    note: 캐릭터 이미지 밈이라 영상 시각 없음. 원작자 X 계정 x.com/bdemgmr(링크는 나무위키 '짤쓸사람' 항목 표기로 확인, 페이지는 안 열어 봄).
+  local: null
+template:
+  url: https://mblogthumb-phinf.pstatic.net/MjAyNDEwMDRfMTgg/MDAxNzI4MDMxMzI5MjY0.ThiGrTlP-dAwoLdPBp2AuJUSENm3oQoSQtcVmzt_SXUg.juAJNHYgETw9WaHMW-ymyvPgjx95KGCblK00m2W7j9Ig.JPEG/IMG_3460.JPG?type=w400
+  page: https://x.com/bdemgmr
+  file: cache/_templates/ganadi.jpg
+  size:
+  - 356
+  - 356
+  blank: false
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 가나디 대표작 "듀아아아아" 우는 강아지 원본 짤(글자 포함, 356x356).
+meaning: '''듀아아아'' 하고 우는 귀여운 강아지 캐릭터'
+explain: 짤쓸사람이라는 이모티콘 작가가 X에서 선보인 캐릭터다. 동글동글한 강아지가 눈물을 글썽이며 '듀.. 듀아아아' 하고 우는 모습이 짠한데 웃겨서 카카오 이모티콘으로도 나왔다. 서러운 일을
+  귀엽게 하소연하거나 안아 달라고 조를 때 쓴다.
+meaning_en: Cute puppy character 'Ganadi', famous for crying 'duaaa'; also a KakaoTalk emoticon.
+emotion:
+- 귀여움
+- 슬픔
+use_when:
+- 숙제를 산더미로 받아 울상이 될 때
+- 월요일 아침 알람에 억울해서 눈물이 날 때
+- 월급이 통장을 스쳐 지나가 서러울 때
+- 친구에게 위로해 달라고 애교를 부릴 때
+use_when_en:
+- When you get buried in homework and want to cry
+- When the Monday alarm feels deeply unfair
+- When your paycheck vanishes from your account
+- When you act cute to get a friend to comfort you
+avoid:
+- 작가(짤쓸사람) 캐릭터를 상업 영상에 쓰기
+- 슬프지 않은 상황에 억지로 우는 모습 쓰기
+avoid_en:
+- Using the artist's (Jjalsseulsaram) character in commercial videos
+- Forcing the crying image onto situations that aren't sad
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 억울한 일이 터진 컷 바로 뒤에 우는 가나디를 크게 띄우고 '듀아아아'를 글자가 늘어나듯 적는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-1
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 짤쓸사람
+  - 고냐니
+  - 공룡이
+  - 두도지
+  - 와와
+  works:
+  - 듀... 가나디(카카오톡 이모티콘)
+  - 성냥팔이 가나디의 메리 크리스마스(팝업스토어)
+  - 가나디의 쿠킹클래스(팝업스토어)
+  situations:
+  - 슬픔
+  - 서러움
+  - 애교
+  - 안아줘
+  - 위로
+  - 귀여움
+  - 울먹임
+  see:
+  - 강아지
+  - 동물
+  - 우는 얼굴
+  - 캐릭터
+  topic:
+  - 캐릭터
+  - 동물
+  - 인터넷 문화
+  from:
+  - 가나디
+  - 카카오톡 이모티콘
+  find:
+  - 듀아아 우는 강아지
+  - 안아달라는 강아지
+  - 귀여운 강아지 캐릭터
+  - 카톡 강아지 이모티콘
+  - 울먹이는 강아지
+  - 트위터 강아지 그림
+  - 안아줘 이모티콘
+  - 징징대는 강아지
+variants:
+- text: AI 한테 가나디 그려보라고 했듀...
+  note: '''듀'' 말투로 쓴 쇼츠 제목'
+  src: https://www.youtube.com/watch?v=CDJRFmCFJks
+  best: true
+  text_en: I asked AI to draw 가나디... (written in the cute '듀' style)
+  note_en: Shorts title written in the '듀' speech style
+- text: 나 안아
+  note: 가장 대표적인 가나디 짤
+  src: https://namu.wiki/w/%EC%A7%A4%EC%93%B8%EC%82%AC%EB%9E%8C
+  use: false
+- text: 듀...
+  note: 울먹이는 표정으로 '듀...'라고 하는 짤, 가나디의 상징처럼 쓰이며 바리에이션이 많음
+  src: https://namu.wiki/w/%EC%A7%A4%EC%93%B8%EC%82%AC%EB%9E%8C
+  use: false
+- text: 가나디 = 강아지 (은어)
+  note: 이름 '가나디'가 강아지 자체를 뜻하는 인터넷 은어로도 쓰임, 특히 하얗고 귀 처진 믹스견
+  src: https://namu.wiki/w/%EC%A7%A4%EC%93%B8%EC%82%AC%EB%9E%8C
+  use: false
+- text: SBS도 인정한 가나디 닮은 손현..듀...
+  note: 가나디 닮은 사람을 '듀...'로 끝내 소개한 쇼츠 제목
+  src: https://www.youtube.com/watch?v=u5oV7pslxrk
+  text_en: Son Hyeon, who even SBS admits looks like 가나디..du...
+  note_en: Shorts title on a Ganadi lookalike, ending with "du..."
+- text: 듀...가나디가 사람이라면?
+  note: 가나디 의인화 그림 쇼츠 제목
+  src: https://www.youtube.com/watch?v=pQcXfAFzbSI
+  text_en: Dyu... what if 가나디 (Ganadi the puppy) were a person?
+  note_en: Shorts title for a humanized Ganadi drawing

@@ -1,0 +1,109 @@
+id: jumeok-ureum
+name:
+  ko: 주먹 울음
+  en: Silent fist sobbing (Something Happened in Bali)
+aliases:
+- 조인성 주먹 울음
+- 조인성 오열
+- 발리에서 생긴 일 오열
+kind: scene
+origin:
+  region: kr
+  source: 발리에서 생긴 일 (SBS 드라마) 19회
+  year: 2004
+  who: 정재민(조인성 분)
+  line: null
+  look: 전화를 받으며 얼굴을 잔뜩 찡그린 남자가 소리를 참듯 손으로 입가를 막고 눈물을 삼키는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%EB%B0%9C%EB%A6%AC%EC%97%90%EC%84%9C%20%EC%83%9D%EA%B8%B4%20%EC%9D%BC
+  src2: https://news.sbs.co.kr/news/endPage.do?news_id=N1004943472
+fetch:
+  query:
+  - 발리에서 생긴 일 19회 조인성 전화 오열
+  urls:
+  - url: https://www.youtube.com/watch?v=d95HmJXF4CE
+    start: '15:12.0'
+    end: '15:19.5'
+    note: SBS 옛날 드라마 - 빽드 — 정재민이 통화하며 소리를 참듯 입을 막고 오열하는 장면
+  local: null
+meaning: 소리도 못 내고 억울함과 슬픔을 꾹 삼키는 과장된 울음
+explain: SBS 드라마 〈발리에서 생긴 일〉 19회에서 정재민(조인성)이 이수정(하지원)과 통화하며 오열하는 장면이다. 예능 패러디를 거치며 '주먹을 입에 넣고 운다'고 퍼졌으나, 실제로는 조인성이
+  손으로 입가를 막고 우는 연기다. 말도 못 하고 속으로 삭이는 억울한 슬픔을 표현할 때 쓴다.
+meaning_en: An iconic silent-crying scene from Something Happened in Bali widely misremembered as Jo In-sung biting
+  his fist, used for exaggerated, choked-back grief or regret.
+emotion:
+- 오열
+- 억울함
+- 비통
+- 웃김
+use_when:
+- 시험 끝나고 채점하다가 아슬아슬하게 등급이 떨어졌을 때
+- 아껴 둔 간식을 가족이 먼저 먹어 버렸는데 화도 못 낼 때
+- 게임에서 다 이긴 판을 마지막 실수로 역전당했을 때
+- 주식이나 코인이 팔자마자 급등하는 걸 보고 속으로 울 때
+use_when_en:
+- When grading your exam reveals you missed the next grade by one point
+- When family eats the snack you saved and you can't even yell
+- When you throw an almost-won match with one last blunder
+- When a stock shoots up the second you sell it
+avoid:
+- 실제 사별·재난 등 진짜 슬픔을 다루는 추모 영상
+- 출연 배우를 비하하려는 의도의 조롱글
+avoid_en:
+- Real bereavement, disasters, or genuine memorial videos
+- Posts meant to ridicule the actor personally
+swap:
+  keep:
+  - 소리를 죽이고 얼굴을 잔뜩 찡그린 오열 표정
+  change:
+  - 소리 없이 우는 이유
+edit:
+  layout: hero
+  sec: 7.5
+  audio: original
+  note: 5~7초, 원음 그대로 또는 무음으로 두고 슬픈 BGM을 살짝 깔면 좋다.
+  example:
+    situation: 점심 먹으러 갔더니 한정 메뉴가 바로 내 앞에서 품절됐을 때
+    text: (조인성 주먹 울음)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2004
+risk:
+  level: high
+  note: SBS 드라마 장면이라 저작권은 방송사에 있고 배우 초상권도 주의해야 해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 조인성
+  - 하지원
+  works:
+  - 발리에서 생긴 일
+  situations:
+  - 오열
+  - 억울함
+  - 실망
+  - 속앓이
+  see:
+  - 우는 얼굴
+  - 통화 중
+  - 손으로 입 막음
+  - 남자
+  topic:
+  - 드라마
+  - 표정 짤
+  from:
+  - 발리에서 생긴 일
+  find:
+  - 조인성 통화하며 우는 장면
+  - 입에 주먹 넣고 우는 짤
+  - 발리에서 생긴 일 오열
+  - 음소거 오열 남자
+  - 억울해서 속으로 우는 짤

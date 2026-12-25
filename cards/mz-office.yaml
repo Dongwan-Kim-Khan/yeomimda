@@ -1,0 +1,118 @@
+id: mz-office
+name:
+  ko: MZ오피스
+  en: MZ Office (SNL Korea sketch)
+aliases:
+- SNL MZ오피스
+- MZ 오피스 in 대기업
+kind: format
+origin:
+  region: kr
+  source: 쿠팡플레이 〈SNL 코리아〉 리부트 시즌3~6
+  year: 2022
+  who: 주현영·김아영·김원훈·이수지·지예은·김민교·윤가이
+  line: null
+  look: 광고 회사 사무실에서 상사, 젊은 꼰대 선배, 이어폰 낀 신입이 회의와 회식마다 어긋나는 콩트 구도
+  verified: web
+  src: https://namu.wiki/w/MZ%20%EC%98%A4%ED%94%BC%EC%8A%A4
+  src2: https://www.edaily.co.kr/News/Read?newsId=01092246635480344&mediaCodeNo=258
+fetch:
+  query:
+  - MZ오피스 SNL 코리아
+  - SNL 오늘내일기획
+  urls: []
+  local: null
+meaning: 회사 안 기성세대와 젊은 직장인의 충돌을 그린 콩트
+explain: 2022년 11월 쿠팡플레이 〈SNL 코리아〉 리부트 시즌3 2화에서 시작한 오피스 코너다. 광고 회사 ‘오늘내일기획’ 등을 배경으로 젊은 꼰대 선배, 당돌한 신입, 난감한 중간 연차
+  직원이 부딪히는 장면을 그려 인기를 끌었고 ‘맑은 눈의 광인’ 캐릭터도 여기서 나왔다. 직장·조별과제에서 세대 차이나 소통 어긋남을 빗댈 때 쓴다.
+meaning_en: A popular SNL Korea workplace comedy sketch satirizing generational friction between older bosses, 'young
+  boomers,' and new hires.
+emotion:
+- 공감
+- 답답
+- 웃김
+- 어색
+use_when:
+- 회의 중 말투나 메신저 온도 차이로 분위기가 묘해졌을 때
+- 아르바이트나 회사에서 신입과 선배의 방식이 정면으로 부딪힐 때
+- 어느새 후배에게 잔소리하는 나를 발견하고 당황할 때
+- 동아리·조별과제에서 이어폰이나 연락 방식으로 눈치 볼 때
+use_when_en:
+- When a meeting gets awkward over differing communication styles
+- When a new hire's habits clash with a senior's expectations
+- When you realize you've become the lecturing senior yourself
+- When a team project stalls over headphones or texting etiquette
+avoid:
+- 특정 나이대나 사회초년생을 개념 없는 집단으로 몰아가는 글
+- 쿠팡플레이 방송 클립을 허락 없이 재업로드·광고 활용하는 것
+avoid_en:
+- Painting an entire age group or new hires as clueless
+- Re-uploading or using Coupang Play broadcast clips in ads without permission
+swap:
+  keep:
+  - 사무실 배경과 세대별 캐릭터의 대비
+  change:
+  - 부딪히는 직장·동아리 규칙이나 상황
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: ‘맑은 눈의 광인’ 개인 짤과 달리 상사·중간·신입 세 사람의 엇갈리는 반응 컷을 번갈아 붙여야 코너 맛이 산다.
+  example:
+    situation: 신입이 회의 시간에 무선 이어폰을 낀 채 고개를 끄덕였을 때
+    text: 방금 우리 팀 분위기 완전 MZ오피스였다
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: OTT 오리지널 방송 코너라 원본 영상 장면이나 음성은 저작권 침해 위험이 커요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 주현영
+  - 김아영
+  - 김원훈
+  - 이수지
+  - 지예은
+  - 김민교
+  - 윤가이
+  works:
+  - SNL 코리아
+  - MZ 오피스
+  situations:
+  - 직장
+  - 세대차이
+  - 회의
+  - 회식
+  see:
+  - 사무실
+  - 무선 이어폰
+  - 정장 차림 직장인
+  topic:
+  - 예능
+  - 코미디
+  - 회사
+  - 비교·대결
+  from:
+  - SNL 코리아
+  find:
+  - SNL 회사 세대갈등 코너
+  - 오늘내일기획 콩트
+  - 에어팟 신입 회사
+  - 젊은 꼰대 주현영 김아영
+  - 직장인 공감 오피스 밈
+variants:
+- text: MZ 오피스 in 대기업
+  note: 리부트 시즌5에서 외국계 대기업 인수 설정으로 바뀌며 쓴 코너명
+  src: https://namu.wiki/w/MZ%20%EC%98%A4%ED%94%BC%EC%8A%A4
+  text_en: MZ Office in a Big Corp
+  note_en: Reboot Season 5 corner title when the office switched to a foreign conglomerate setting

@@ -1,0 +1,123 @@
+id: mwosi-jungheonde
+name:
+  ko: 뭣이 중헌디
+  en: What matters?
+aliases:
+- 곡성
+- 뭣이 중헌지두 모르면서
+- 뭣이 중요한디
+- 곡성 효진
+- 공부말고 뭣이 중헌디
+kind: line
+origin:
+  region: kr
+  source: 영화 곡성 (2016)
+  year: 2016
+  who: 효진(김환희)
+  line: 뭣이 중헌디
+  look: 딸이 아빠에게 소리치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%AD%A3%EC%9D%B4%20%EC%A4%91%ED%97%8C%EB%94%94
+fetch:
+  query:
+  - 곡성 뭣이 중헌디
+  urls:
+  - url: https://www.youtube.com/watch?v=AyHrh7PrE0Y
+    start: '0:43.0'
+    end: '0:48.5'
+    note: 영화 곡성(2016) 효진(김환희)이 아빠 종구(곽도원)에게 돌아보며 "뭣이 중헌디!"라고 소리치는 원본 장면
+  local: null
+meaning: 본질은 따로 있는데 엉뚱한 걸 신경 씀
+explain: 영화 〈곡성〉(2016)에서 효진(김환희)이 아빠에게 소리친 대사 '뭣이 중헌디'. 중요한 건 따로 있는데 엉뚱한 곳에 신경 쓰는 사람에게 쓴다.
+meaning_en: '''What''s important here?'' (dialect) — worrying about the wrong thing while the real point is elsewhere.'
+emotion:
+- 답답
+- 핀잔
+use_when:
+- 엉뚱한 데 신경 쓰는 사람에게
+- 시험 직전에 필기 색깔을 고르고 있을 때
+- 발표 내용은 대충이고 슬라이드 폰트에만 매달릴 때
+- 여행지에서 사진 찍느라 정작 풍경은 못 볼 때
+use_when_en:
+- To someone fussing over the wrong thing
+- When you're picking pen colors right before the exam
+- When you obsess over slide fonts and neglect the content
+- When you're so busy photographing a view you never see it
+avoid:
+- 진짜 가족 갈등·사고 장면에 쓰기
+- 영화 원음을 길게 쓰기(저작권)
+- 말투를 표준어로 고쳐 쓰기
+avoid_en:
+- Using it on real family conflict or accident scenes
+- Using the original film audio for long (copyright)
+- Changing the dialect into standard Korean
+swap:
+  keep:
+  - 전라도 말투
+  change: []
+edit:
+  layout: hero
+  sec: 1.5
+  audio: original
+  note: hero 1.5초. 엉뚱한 데 신경 쓰는 컷에서 대사 첫머리를 박에 맞춰 원음으로 짧게 쓴다.
+  example:
+    situation: 학점보다 학식 메뉴 걱정
+    text: 뭣이 중헌디
+    situation_en: Worrying about the cafeteria menu, not grades
+    text_en: 뭣이 중헌디 (what really matters here?)
+tts:
+  ok: true
+  read: 뭣이! 중헌디 — 앞을 세게
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+risk:
+  level: high
+  note: 영화 곡성 장면이에요. 극중 효진은 초등학생 아역이고 공포와 폭력 수위가 높으며 앞뒤에 욕설이 있어서 대사 앞부분만 쓰세요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 전효진(배우 김환희)
+  works:
+  - 곡성(2016, 나홍진 감독)
+  situations:
+  - 본질
+  - 우선순위
+  - 엉뚱한 걸 신경 씀
+  - 캐묻는 사람에게 짜증
+  - 핵심
+  - 한 방 반박
+  see:
+  - 딸
+  - 아이
+  - 소리치는 사람
+  topic:
+  - 영화
+  - 공포
+  - 말투·대사
+  from:
+  - 곡성
+  find:
+  - 뭣이 중요한디
+  - 본질은 따로
+  - 엉뚱한 걸 신경 씀
+  - 딸이 아빠에게 소리침
+  - 중요한 건 따로 있다
+  - 공부 말고 뭣이
+  - 영화 곡성 장면
+  - 핵심 찌르는 대사
+variants:
+- text: 뭣이, 중헌디? / 뭣이... 뭣이!! 그렇게 중요하냐고!!
+  note: 효진이 아버지에게 소리치는 대사
+  src: https://namu.wiki/w/%EB%AD%A3%EC%9D%B4%20%EC%A4%91%ED%97%8C%EB%94%94
+  use: false
+- text: 공부말고 뭣이 중헌디!
+  note: 김환희가 학교에서 친구·선생님들에게 들었다는 패러디 말
+  src: https://namu.wiki/w/%EB%AD%A3%EC%9D%B4%20%EC%A4%91%ED%97%8C%EB%94%94
+  best: true
+  text_en: 뭣이 중헌디 (What matters) besides studying!
+  note_en: Parody line Kim Hwan-hee heard from friends and teachers

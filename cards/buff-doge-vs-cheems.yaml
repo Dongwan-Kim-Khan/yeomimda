@@ -1,0 +1,148 @@
+id: buff-doge-vs-cheems
+name:
+  ko: 근육 도지 vs 치임스
+  en: Swole Doge vs. Cheems
+aliases:
+- Buff Doge vs. Cheems
+- 근육시바견
+- 근육 도지
+- 치임스 비교
+- 옛날 vs 요즘
+kind: image
+origin:
+  region: global
+  source: Facebook 페이지 Doges artesanales
+  year: 2020
+  who: 근육질 시바견(Swole Doge)과 쪼그라든 시바견(Cheems)
+  line: null
+  look: 왼쪽엔 거대한 근육질 시바견(도지), 오른쪽엔 작고 쭈그러진 시바견(치임스)이 마주 보는 흰 바탕 비교 이미지.
+  verified: web
+  src: https://knowyourmeme.com/memes/swole-doge-vs-cheems
+  src2: https://imgflip.com/meme/Buff-Doge-vs-Cheems
+fetch:
+  query:
+  - Buff Doge vs Cheems template
+  - 근육 도지 치임스 짤
+  urls:
+  - url: https://imgflip.com/meme/Buff-Doge-vs-Cheems
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/43a45p.png
+  page: https://imgflip.com/meme/Buff-Doge-vs-Cheems
+  file: cache/_templates/buff-doge-vs-cheems.png
+  size:
+  - 937
+  - 720
+  blank: true
+  animated: false
+  boxes:
+  - name: 강한 쪽 제목
+    x: 0.02
+    y: 0.01
+    w: 0.45
+    h: 0.11
+    style: dark
+    align: center
+    valign: middle
+  - name: 강한 쪽 대사
+    x: 0.02
+    y: 0.75
+    w: 0.45
+    h: 0.23
+    style: dark
+    align: center
+    valign: middle
+  - name: 약한 쪽 제목
+    x: 0.62
+    y: 0.1
+    w: 0.36
+    h: 0.12
+    style: dark
+    align: center
+    valign: middle
+  - name: 약한 쪽 대사
+    x: 0.53
+    y: 0.75
+    w: 0.45
+    h: 0.23
+    style: dark
+    align: center
+    valign: middle
+  caption: null
+  note: 흰 바탕 빈 틀.
+meaning: 강한 쪽과 초라한 쪽을 근육 개와 작은 개로 견주는 짤
+explain: 근육질 시바견 도지와 작고 움츠린 치임스를 나란히 놓은 비교 짤이다. 왼쪽에는 대단했던 옛날이나 센 쪽을, 오른쪽에는 약해진 지금이나 못난 쪽을 적는다. 실력이나 시절의 차이를 크게 부풀려
+  보일 때 쓴다.
+meaning_en: Buff Doge next to tiny Cheems to exaggerate a then-vs-now or skill gap
+emotion:
+- 비교
+- 자조
+- 황당
+- 웃김
+use_when:
+- 새벽까지 놀던 신입생 때와 열 시에 조는 지금을 비교할 때
+- 방학 첫날의 계획표와 마지막 날 모습을 비교할 때
+- 헬스 등록 첫날 의지와 사흘 뒤를 비교할 때
+- 암산하던 어린 시절과 계산기를 켜는 요즘을 비교할 때
+use_when_en:
+- When comparing freshman all-nighters with dozing off at ten now
+- When comparing the holiday plan with the last day of holiday
+- When comparing gym day one with day three
+- When comparing childhood mental maths with reaching for a calculator
+avoid: []
+swap:
+  keep:
+  - 왼쪽 근육 도지 / 오른쪽 쭈그러진 치임스 구도
+  change:
+  - 양쪽 머리 위 제목(과거/현재 등)
+  - 양쪽 말풍선·대사 문구
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 왼쪽 글자를 먼저 띄우고 한 박 뒤에 오른쪽을 띄워 초라함이 늦게 드러나게 한다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 대충 왼쪽의 근육 시바도지 짤
+  note: 디시 소녀전선2 갤러리 글 제목. 본문은 '그리고 오른쪽의 시무룩한 쭈구리시바 짤'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=gfl2&no=4229593
+  best: true
+  text_en: Roughly, the buff Shiba Doge image on the left
+  note_en: 'DC Girls'' Frontline 2 title; body: ''and sad Shiba on the right'''
+labels:
+  see:
+  - 강아지
+  - 시바견
+  - 근육
+  - 동물
+  topic:
+  - 동물
+  - 비교·대결
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 도지
+  find:
+  - 근육질 강아지 대 약한 강아지
+  - 전성기와 지금 비교
+  - 마주 보는 두 마리 개
+  - 강한 개 약한 개
+  - 예전과 지금 차이
+  - 실력 차이 극명

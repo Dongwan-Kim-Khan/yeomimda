@@ -1,0 +1,107 @@
+id: trap-card
+name:
+  ko: 함정 카드 발동!
+  en: You Just Activated My Trap Card!
+aliases:
+- You Just Activated My Trap Card
+- 함정 카드
+- 넌 방금 내 함정 카드를 발동시켰다
+kind: image
+origin:
+  region: global
+  source: 유희왕 트레이딩 카드 게임 및 해외 짤방
+  year: 2008
+  who: 신원 미상 남성(해외 짤방)
+  line: YOU JUST ACTIVATED MY TRAP CARD.
+  look: 실내에서 카드를 손에 들고 능글맞게 웃는 남자의 사진과 영문 자막
+  verified: web
+  src: https://namu.wiki/w/YOU%20JUST%20ACTIVATED%20MY%20TRAP%20CARD
+  src2: https://knowyourmeme.com/memes/you-just-activated-my-trap-card
+fetch:
+  query:
+  - 함정 카드 발동
+  - You Just Activated My Trap Card
+  urls: []
+  local: null
+meaning: 방심한 상대를 숨겨 둔 한 수나 낚시로 역전시킬 때 쓰는 짤
+explain: 카드 게임 〈유희왕〉의 규칙에서 나온 영문 대사 'You just activated my trap card!'를 실내에서 카드 게임을 하는 남자의 사진에 얹은 짤이다. 2008년 해외
+  포럼에서 퍼졌고 국내 디시인사이드에서는 애니메이션 OST 〈열정적인 듀얼리스트들〉을 배경음으로 깔아 낚시 글에 썼다. 반전 카드를 꺼내 상대를 당황시킬 때 쓴다.
+meaning_en: A Yu-Gi-Oh!-derived meme pairing a grinning card player photo with the line to reveal a trap, bait,
+  or unexpected counter-move.
+emotion:
+- 반전
+- 능글
+- 장난
+- 통쾌
+use_when:
+- 친구가 빈틈을 보이자 미리 준비한 증거 캡처를 꺼낼 때
+- 궁금한 제목으로 눌러 보니 전혀 다른 낚시 내용이 나올 때
+- 회의에서 지적을 받자 미리 만들어 둔 백업 자료를 바로 띄울 때
+- 보드게임에서 아껴 둔 역전 규칙을 딱 한 번 써먹을 때
+use_when_en:
+- Pulling out a saved screenshot the moment a friend slips up
+- Opening a tempting link only to get hit with a bait-and-switch joke
+- Revealing a backup slide right after someone calls you out in a meeting
+- Playing the secret counter card you held onto all game
+avoid:
+- 실제 사기나 피싱 범죄 링크 장난
+- 사람의 얼굴을 조롱 목적으로 무단 합성하는 콘텐츠
+avoid_en:
+- Actual scam or phishing link pranks
+- Unconsented mock edits of real people's faces
+swap:
+  keep:
+  - 상대 턴을 끊고 역전하는 기세
+  - 능글맞은 반전 타이밍
+  change:
+  - 숨겨 둔 반전 재료나 증거
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 영상에서 쓸 때는 배경음악을 빼고 카드가 화면 아래에서 솟는 짧은 효과만 넣어도 분위기 난다.
+  example:
+    situation: 친구가 '그땐 안 그랬잖아'라고 하자 예전 카톡 캡처를 보낼 때
+    text: 함정 카드 발동!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 실존 일반인의 사진으로 만든 짤이라 사진은 빼고 대사만 쓰는 편이 좋아요. 유희왕 카드 그림과 배경음악에도 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 유희왕
+  situations:
+  - 역전
+  - 반전
+  - 낚시
+  - 증거 제시
+  see:
+  - 카드 든 남자
+  - 능글맞은 미소
+  - 영문 짤방
+  - 실내 도서관
+  topic:
+  - 게임
+  - 애니·만화
+  - 영어권 밈
+  - 표정 짤
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 유희왕
+  find:
+  - 카드 들고 썩소 짓는 남자
+  - 넌 방금 내 함정 카드를 발동시켰다
+  - 유희왕 낚시 브금 짤
+  - 열정적인 듀얼리스트들 짤

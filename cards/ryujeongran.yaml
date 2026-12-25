@@ -1,0 +1,131 @@
+id: ryujeongran
+name:
+  ko: 류정란 (스껄하네·누울래?)
+  en: null
+aliases:
+- 스껄하네
+- 누울래
+- 스껄할래
+- 래퍼 남친
+kind: line
+origin:
+  region: kr
+  source: 유튜버 류정란의 '래퍼 남친' 캐릭터 밈
+  note: 비싼 걸 사 줄 것처럼 굴지만 실속은 없는 것이 이 캐릭터의 핵심이며, 여러 아이돌도 따라 했다.
+  year: 2024
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/110
+fetch:
+  query:
+  - 류정란 (스껄하네·누울래?)
+  urls:
+  - url: https://www.youtube.com/watch?v=IcKkbBKsM90
+    start: '4:54.0'
+    end: '4:58.5'
+    note: 류정란 출연 '래퍼 남친' 콘셉트 영상. 4:54 자막 '누울래가 있자나여?' → 4:56 '누워서 마라 먹기 ㄱㄴ?' 뒤 4:58에 테이블에 실제로 눕는 장면.
+  - url: https://www.youtube.com/watch?v=BybLXk1U8OY
+    start: null
+    end: null
+    note: '''천원짜리 백만원 하루만에 스껄하기''(196초, 2024-08-24). 제목으로 ''스껄하네'' 소재와 일치함을 확인했고, 자막이 없어 ''스껄하네·누울래?'' 대사 시각은 못
+      잡음.'
+  local: null
+meaning: 허세 부리는 '래퍼 남친' 캐릭터와 그 말투
+explain: 유튜버 류정란이 연기한 캐릭터로, 2024년 상반기에 '스껄하네?', '누울래?' 같은 말이 유행했다. 잔뜩 센 척하지만 주머니 사정은 초라한 모습이 웃음거리다. 누군가 어설프게 수작을
+  걸거나 허세를 부릴 때 놀리며 쓴다.
+meaning_en: Ryu Jeong-ran, a 'rapper boyfriend' character swinging between bragging and being broke; source of catchphrases
+  like 'wanna lie down?'.
+emotion:
+- 허세
+- 궁상
+use_when:
+- 허세 부리다 정작 돈이 없어 계산을 미룰 때
+- 멋진 척 말해 놓고 저녁은 편의점 라면일 때
+- 친구가 어색하게 수작 거는 걸 놀릴 때
+- 명품 얘기를 하다가 통장 잔고가 생각났을 때
+use_when_en:
+- Acting rich and then dodging the bill
+- Talking big and then eating convenience store ramen
+- Teasing a friend's clumsy flirting
+- Remembering your bank balance mid brand talk
+avoid:
+- 실존 인물·캐릭터 말투를 조롱하는 쪽으로 쓰기
+- 성적 암시로 읽히는 '누울래?'를 문맥 없이 쓰기
+- 허세·궁상 대비 없이 쓰기
+avoid_en:
+- Using it to mock the real person's or character's way of talking
+- Using 'wanna lie down?' without context (it can read as sexual)
+- Using it without the bragging vs. broke contrast
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 턱을 치켜들고 느릿하게 '스껄하네?'를 던지게 한 뒤, 바로 텅 빈 지갑이나 편의점 영수증을 확대해 붙인다.
+  example:
+    situation: 과잠 입고 허세
+    text: 스껄하네?
+    situation_en: Swaggering in a varsity jacket
+    text_en: 스껄하네? (≈ 'pretty swag, huh?')
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2024-5
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 류정란
+  works: []
+  situations:
+  - 허세
+  - 작업 멘트
+  - 궁상
+  - 느끼한 말투
+  - 틱톡 챌린지
+  - 연애
+  - 플러팅
+  - 능글맞음
+  see:
+  - 래퍼
+  - 남자친구
+  topic:
+  - 유튜버·스트리머
+  - 말투·대사
+  find:
+  - 허세 래퍼 남친
+  - 누울래
+  - 스껄하네
+  - 허세와 궁상
+  - 랩 하는 남자
+  - 남친 캐릭터
+  - 유튜버 캐릭터 말투
+variants:
+- text: 토아 스껄하네?
+  note: 디시 글 제목, 버튜버가 힙하게 굴 때
+  text_en: Toa, lookin' all skrr, huh?
+  note_en: DC Inside title when a virtual streamer acts all hip
+  src: https://gall.dcinside.com/mgallery/board/view/?id=stellive&no=8283479
+  best: true
+- text: 이카루가상 대본 좀 스껄하네
+  note: 디시 글, 캐릭터 대본 표지를 보고
+  text_en: Ikaruga-san's script is kinda skrr
+  note_en: DC Inside post on a character's script cover (seen in search results)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=shinycolors&no=1839748
+- text: 르르야. 나도 스껄할래.
+  note: 디시 글 제목, 나도 끼워 달라는 말
+  text_en: Rururu, I wanna skrr too.
+  note_en: DC Inside title asking to be included (seen in search results)
+  src: https://gall.dcinside.com/mini/board/view/?id=isekaidol&no=4986348

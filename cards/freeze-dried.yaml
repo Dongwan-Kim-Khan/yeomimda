@@ -1,0 +1,112 @@
+id: freeze-dried
+name:
+  ko: 동결건조
+  en: null
+aliases:
+- 동결건조 밈
+- 엄마 동결건조
+kind: line
+origin:
+  region: kr
+  source: X 2025 게시물, 2026-03 스레드 글로 재확산
+  year: 2025
+  who: null
+  line: 동결건조
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%ec%95%8c-%ec%88%98-%ec%9e%88%eb%8f%84%eb%a1%9d-%ea%b8%b0%eb%8f%84%ed%95%b4-%eb%93%9c%eb%a6%b4%ea%b2%8c%ec%9a%94-2026%eb%85%84-3/
+fetch:
+  query:
+  - 동결건조 밈 엄마
+  urls: []
+  local: null
+meaning: 소중한 모습이 변치 않게 붙잡고 싶은 마음
+explain: 식품을 얼려 말려 오래 보관하는 방식에 빗댄 말이다. 2025년 X에서 엄마가 늙지 않았으면 하는 마음을 이렇게 표현했고 2026년 3월에 다시 퍼졌다. 사랑하는 사람이나 순간을 지금
+  그대로 간직하고 싶을 때 쓴다.
+meaning_en: '''Freeze-dry it'': wanting something precious to never change.'
+emotion:
+- 애틋함
+- 아련함
+use_when:
+- 엄마가 소파에서 깔깔 웃는 얼굴을 볼 때
+- 강아지가 배를 드러내고 코를 골며 잘 때
+- 졸업 전 마지막으로 다 같이 학식을 먹을 때
+- 조카가 혀 짧은 소리로 내 이름을 부를 때
+use_when_en:
+- When mom is cracking up on the sofa
+- When the puppy snores belly-up
+- When everyone eats at the cafeteria one last time before graduating
+- When your toddler niece lisps your name
+avoid:
+- 진짜 가족의 병·상실을 가볍게 다루기
+- 자막만 쓰고 사진·영상 없이 쓰기
+- '''동결건조''를 풀어서 설명하기'
+avoid_en:
+- Making light of a real family illness or loss
+- Caption only, with no photo or video
+- Spelling out what 'freeze-dried' means
+swap:
+  keep:
+  - 한 단어로 보존 소망 표현
+  change:
+  - 보존하고 싶은 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 소중한 장면에서 영상을 멈추고 하얗게 서리 끼듯 바꾼 뒤 '동결건조' 한 단어만 띄운다.
+  example:
+    situation: 부모님 사진 보다가
+    text: 엄마 아빠 동결건조
+    situation_en: Looking at photos of my parents
+    text_en: Freeze-dry Mom and Dad
+tts:
+  ok: true
+  read: '**동결건조**~'
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-03
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 엄마
+  - 늙지 않았으면
+  - 소중한 것 보존
+  - 애정
+  - 팬심
+  - 시간이 멈췄으면
+  topic:
+  - 가족
+  - 말투·대사
+  - 인터넷 문화
+  find:
+  - 소중한 사람 그대로
+  - 엄마가 늙지 않기를
+  - 영원히 보존
+  - 변하지 않았으면
+  - 소중한 걸 보관
+  - 엄마가 늙는 게 싫음
+  - 시간이 멈췄으면
+  - 마음을 담은 한마디
+variants:
+- text: 엄마 동결건조
+  note: 딸이 엄마가 늙지 않았으면 해서 보낸 이미지 문구. 스레드에서 뜻을 묻는 글이 X에 1.1만 회 공유
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%ec%95%8c-%ec%88%98-%ec%9e%88%eb%8f%84%eb%a1%9d-%ea%b8%b0%eb%8f%84%ed%95%b4-%eb%93%9c%eb%a6%b4%ea%b2%8c%ec%9a%94-2026%eb%85%84-3/
+  best: true
+  text_en: 엄마 동결건조 (freeze-dry Mom, so she never ages)
+  note_en: Text a daughter sent her mom; 11K shares on X
+- text: 그대로 동결건조하고 싶다
+  note: 사진 부스 포토이즘·음악방송 쇼 챔피언 계정이 모델에 대한 애정 표현으로 쓴 방식
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%ec%95%8c-%ec%88%98-%ec%9e%88%eb%8f%84%eb%a1%9d-%ea%b8%b0%eb%8f%84%ed%95%b4-%eb%93%9c%eb%a6%b4%ea%b2%8c%ec%9a%94-2026%eb%85%84-3/
+  text_en: I want to 동결건조 (freeze-dry) them just as they are
+  note_en: Brand accounts showing love for a model

@@ -1,0 +1,144 @@
+id: dagguri
+name:
+  ko: 다구리 밈 (액션 빔·칸탐 펀치)
+  en: Dagguri
+aliases:
+- 다굴
+kind: scene
+origin:
+  region: kr
+  source: '극장판 짱구는 못말려: 핸더랜드의 대모험 (챔프TV 방영 더빙)'
+  year: null
+  who: 때리는 쪽 신노스케·액션가면·칸탐로보 / 맞는 쪽 부리부리 대왕
+  line: '액션가면: 나도, 불이 날지도 모르지만 액션 빔을 사용해도 되겠지? / 칸탐로보: 짱구야, 집이 부서질지도 모르지만 칸탐 펀치를 사용해도 괜찮겠니?'
+  look: 부리부리자에몽이 반송당해 엎어지자마자 셋이 집단 구타. 챔프TV 워터마크가 붙은 방영판을 주로 씀
+  verified: checked
+  src: https://namu.wiki/w/%EB%8B%A4%EA%B5%AC%EB%A6%AC%20%EB%B0%88
+fetch:
+  query:
+  - 짱구 다구리 챔프TV
+  - 핸더랜드의 대모험 다구리
+  urls:
+  - url: https://www.youtube.com/watch?v=beeV1zIBKhg
+    start: '0:20.0'
+    end: '0:35.0'
+    note: 개인 채널 '[부리부리 다굴이]'(40초, 2022-02-16), 챔프TV(CHAMP) 워터마크가 우상단에 찍힌 방영 더빙판 핸더랜드 장면.
+  local: null
+meaning: 배신자를 여럿이 한꺼번에 응징하는 장면의 짤
+explain: 짱구 극장판 4기 〈핸더랜드의 대모험〉에서 편을 배신했던 부리부리자에몽이 도로 쫓겨 오자 셋이 달려들어 때리는 장면이다. 맞을 만해 보여서 더 웃기다. 얄미운 사람 하나가 여럿에게 한꺼번에
+  혼날 때 쓴다.
+meaning_en: Three characters ganging up on a turncoat in a Crayon Shin-chan movie; used when one annoying person
+  gets it from everyone.
+emotion:
+- 통쾌
+- 웃김
+use_when:
+- 회식비를 먹튀한 동아리원이 다음 모임에 뻔뻔하게 나타났을 때
+- 혼자 다른 메뉴를 시키자던 친구가 결국 남의 것을 뺏어 먹을 때
+- 게임에서 적에게 붙었던 팀원이 도로 쫓겨 왔을 때
+- 스포일러를 뿌린 친구에게 단톡방 전원이 달려들 때
+use_when_en:
+- When a club member who dodged the bill shows up again
+- When the friend who ordered differently starts stealing your food
+- When a teammate who switched sides gets sent right back
+- When the whole group chat jumps on the friend who spoiled the show
+avoid:
+- 애니 원본 장면을 길게 쓰기(저작권)
+- 실제 사람을 집단으로 때리는 폭력 연출
+- 피해자가 가여워 보이는 상황에 쓰기(맞을 만한 상대여야 웃음)
+avoid_en:
+- Using a long original anime scene (copyright)
+- Staging real people beating someone up as a group
+- Using it when the victim looks pitiful (they must 'deserve it' to be funny)
+swap:
+  keep:
+  - 셋이 한 명을 때리는 구도
+  change:
+  - 때리는·맞는 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 밉상이 응징당하는 컷에서 셋이 한 명을 때리는 구도를 박에 맞춰 붙인다. 원음 효과음만 낮게.
+  example:
+    situation: 무임승차 조원 앞에 선 조원 셋
+    text: 액션 빔을 사용해도 되겠지?
+    situation_en: Three teammates facing the free rider
+    text_en: I may use the Action Beam, right?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 애니메이션 장면이라 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 노하라 신노스케(짱구)
+  - 액션가면
+  - 칸탐로보
+  - 부리부리 대왕(원작 부리부리자에몽)
+  works:
+  - '극장판 짱구는 못말려: 핸더랜드의 대모험'
+  - '극장판 짱구는 못말려: 암흑 마왕 대추적'
+  - 챔프TV
+  situations:
+  - 다구리
+  - 왕따
+  - 배신
+  - 집단 구타
+  - 응징
+  - 단체 공격
+  - 괴롭힘
+  see:
+  - 집단 폭행
+  - 주먹
+  - 로봇
+  topic:
+  - 애니·만화
+  - 영화
+  - 표정 짤
+  from:
+  - 짱구는 못말려
+  - 짱구
+  find:
+  - 여럿이 때리는 장면
+  - 배신자 응징
+  - 짱구 극장판
+  - 한 명을 셋이 때림
+  - 맞을 만한 놈
+  - 로봇이 때리는 장면
+  - 엎어진 악당
+  - 액션가면 짤
+variants:
+- text: 짱구 다구리 짤 아니냐ㅋㅋㅋㅋ
+  note: 디시 프로레슬링 갤러리 글 제목, 여럿이 한 명을 밟는 경기 장면을 이 짤에 빗댐
+  src: https://gall.dcinside.com/board/view/?id=wwe&no=3884749
+  best: true
+  text_en: Isn't this the Shin-chan 다구리 (gang-up beating) image? lol
+  note_en: DC pro wrestling gallery post title
+- text: 이 녀석, 치사하게 배신을 때리다니!!! (액션가면)
+  note: 배신한 부리부리 대왕이 반송돼 오자 집단 구타 직전 대사(더빙판)
+  src: https://namu.wiki/w/%EB%8B%A4%EA%B5%AC%EB%A6%AC%20%EB%B0%88
+  use: false
+- text: '부리부리 대왕: 우리 셋이 짱구를 배신하고 저쪽에 붙는 거야 → 액션가면·칸탐로보가 바로 밟음'
+  note: 같은 극장판 후반 추격전에서 한 번 더 나온 구타 장면(농담이야 농담!)
+  src: https://namu.wiki/w/%EB%8B%A4%EA%B5%AC%EB%A6%AC%20%EB%B0%88
+  use: false
+- text: 짱구 다구리 움짤 생각남
+  note: 디시 휴먼버그대학교 미니 갤러리 '이거 뻘하게 웃기노' 글 본문, 집단으로 때리는 장면을 보고
+  src: https://gall.dcinside.com/mini/board/view/?id=humanbug&no=201735
+  text_en: Reminds me of the Shin-chan 다구리 (gang-up) GIF
+  note_en: DC Human Bug Univ. mini gallery post body
+- text: 액션킥 칸탐펀치 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ
+  note: 디시 국내야구 갤러리 글 제목, 경기 중계를 보며 실시간으로 단 한 줄
+  src: https://gall.dcinside.com/board/view/?id=baseball_new13&no=2584449
+  text_en: Action Kick, Kantam Punch lololol
+  note_en: DC Korean baseball gallery post title, live reaction

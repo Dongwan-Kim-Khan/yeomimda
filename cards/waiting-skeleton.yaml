@@ -1,0 +1,146 @@
+id: waiting-skeleton
+name:
+  ko: 기다리다 해골 됨
+  en: Waiting Skeleton
+aliases:
+- 아직도 기다리는 중
+- Still waiting, OP
+- Still waiting OP
+- Waiting Skeleton
+- 벤치에 앉은 해골
+- 해골 기다림
+kind: image
+origin:
+  region: global
+  source: '''Waiting for OP''(2009, 4chan, Know Your Meme) 계열 해골 기다림 짤'
+  note: 카드의 파란 3D 해골 짤 자체의 최초 출처는 확인 안 됨.
+  year: 2009
+  who: null
+  line: null
+  look: 의자나 책상 앞에 앉은 해골
+  verified: web
+  src: https://www.vice.com/en/article/a-brief-history-of-skeleton-memes/
+  doubt: 파란 3D 해골 짤을 누가 처음 만들었는지는 확인하지 못함
+  src2: null
+fetch:
+  query: []
+  urls:
+  - url: https://media.giphy.com/media/QZyBvNVaMbIZ9yadec/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Polish Waiting GIF by Loud Lacquer'
+  local: null
+template:
+  url: https://i.imgflip.com/2fm6x.jpg
+  page: https://imgflip.com/memetemplate/4087833/Waiting-Skeleton
+  file: cache/_templates/waiting-skeleton.jpg
+  size:
+  - 298
+  - 403
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: imgflip 인기 100 공식 빈 틀(벤치 해골, 298x403). 위 띠 글자로 기다리는 대상 표시
+meaning: 너무 오래 기다려 해골이 됨
+explain: 의자나 책상 앞에 앉은 해골 짤로, 너무 오래 기다려 해골이 됐다는 뜻. 2009년 4chan 'Waiting for OP' 계열이며, 답장이나 배송, 로딩을 한참 기다릴 때 쓴다.
+meaning_en: Waited so long you turned into a skeleton.
+emotion:
+- 지루함
+- 체념
+use_when:
+- 답장·배송·로딩 기다릴 때
+- AI 대답 기다릴 때
+- 친구 답장을 기다리다 하루가 지났을 때
+- 은행 번호표를 뽑고 해가 질 때까지 기다릴 때
+- 택배가 일주일째 안 와서 문 앞만 바라볼 때
+use_when_en:
+- Waiting for a reply, delivery or loading
+- Waiting for an AI's answer
+- When a day passes waiting for a friend's reply
+- When you take a bank ticket and wait until the sun goes down
+- When you stare at the door for a package that is a week late
+avoid:
+- 진짜 환자·사망을 연상시키게 쓰기
+- 기다리는 대상(답장·배송) 없이 쓰기
+- 해골을 너무 길게 쓰기(2초)
+avoid_en:
+- Using it so it recalls real patients or deaths
+- Using it with nothing being waited for (a reply, a delivery)
+- Keeping the skeleton on screen too long (2 seconds)
+swap:
+  keep:
+  - 앉아 있는 해골
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2초. 답장·배송·AI 응답을 기다리는 컷 마지막에 앉은 해골 이미지를 박 첫머리에 올린다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-22'
+labels:
+  people: []
+  works: []
+  situations:
+  - 기다림
+  - 약속 안 지킴
+  - 답장 없음
+  - 승인 대기
+  - 배송
+  - 리뷰 대기
+  - 야근
+  - 감감무소식
+  see:
+  - 해골
+  - 의자
+  - 책상
+  topic:
+  - 표정 짤
+  - 공포
+  find:
+  - 해골 앉아있음
+  - 너무 오래 기다림
+  - 기다리다 지쳐
+  - 뼈만 남은 사람
+  - 기다리는 해골
+  - 답장 기다림
+  - 오래된 기다림
+  - 의자 해골
+variants:
+- text: 기다리다가 해골될 것 같음...
+  note: 루리웹 유머 게시판 댓글. 출시를 기다리며
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/63491372
+  best: true
+  text_en: I think I'll turn into a skeleton waiting...
+  note_en: Ruliweb comment, waiting for a release
+- text: Still waiting, OP
+  note: 약속한 증거·결과물을 안 주는 사람에게 쓰는 해골 밈
+  src: https://www.vice.com/en/article/a-brief-history-of-skeleton-memes/
+  note_en: 'Vice: skeleton meme for never-delivered proof (c. 2006)'
+- text: 'thing promised: … / still waiting: day 37 …'
+  note: '''약속한 것 / 아직 기다리는 중: 37일째'' 식으로 쓰는 문형 예시'
+  src: https://memethesituation-agent.onrender.com/memes/waiting-skeleton
+  use: false
+- text: (대충 토끼팀 기다리다가 해골된 짤).jpeg
+  note: 루리웹 유머 게시판 댓글. 소식이 안 나와 기다리는 팬 심정
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/58263013
+  text_en: (Imagine a skeleton that died waiting for Team Rabbit).jpeg
+  note_en: Ruliweb comment, a fan waiting for news
+- text: 어이 애송이 줄을 서라 여긴 진여신5부터 기다리다 해골이 되버린 팬들의 줄이라구
+  note: 루리웹 유머 게시판 댓글. 후속작 기다리는 팬 줄
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/47518698
+  text_en: Hey rookie, get in line. This is the line of fans who became skeletons waiting since SMT V
+  note_en: Ruliweb comment, fans waiting for a sequel

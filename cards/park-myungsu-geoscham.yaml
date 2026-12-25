@@ -1,0 +1,105 @@
+id: park-myungsu-geoscham
+name:
+  ko: 거 참 말 많네
+  en: Geo cham mal manne
+aliases: []
+kind: line
+origin:
+  region: kr
+  source: 세바퀴 (이휘재, MBC) — 지적받으면 우겨대는 말버릇
+  year: null
+  who: 이휘재
+  line: 거 참 말 많네!
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%B4%ED%9C%98%EC%9E%AC
+  doubt: 이휘재가 '세바퀴' 시절 자주 한 말로 알려졌지만, 방송에서 말하는 원본 영상은 찾지 못함
+fetch:
+  query:
+  - 이휘재 거 참 말 많네
+  - 세바퀴 이휘재 말 많네
+  urls: []
+  local: null
+meaning: 지적·잔소리를 듣다가 되레 우기며 받아치는 말
+explain: 〈세바퀴〉에서 이휘재가 지적받으면 우겨대던 말버릇 '거 참 말 많네!'. 잔소리나 긴 이야기가 지겨워서 되받아칠 때 쓴다.
+meaning_en: '''Geez, you talk a lot'' — snapping back stubbornly while being nagged or criticized.'
+emotion:
+- 귀찮음
+- 적반하장
+use_when:
+- 잔소리 듣다 지겨운 컷
+- 친구 말이 길어질 때
+- 엄마의 긴 잔소리가 이어져 슬슬 지겨워질 때
+- 선배가 같은 훈계를 세 번째 되풀이할 때
+- 친구가 연애 상담을 한 시간째 이어 가며 말이 길어질 때
+use_when_en:
+- Tired of being nagged
+- When a friend's talk drags on
+- When mom's long nagging gets tiresome
+- When a senior repeats the same lecture a third time
+- When a friend's dating advice session hits the one-hour mark
+avoid:
+- 이휘재 얼굴·이름을 같이 쓰기
+- 박명수 대사라고 소개하기(근거 없음)
+- 잔소리가 나오지 않는 컷에 쓰기
+avoid_en:
+- Showing Lee Hwi-jae's face or name with it
+- Introducing it as Park Myung-soo's line (no evidence)
+- Shots with no nagging in them
+swap:
+  keep:
+  - 귀찮은 말투
+  change: []
+edit:
+  layout: band
+  sec: 1.0
+  audio: none
+  note: 소리 원본이 없어 글자로만. 잔소리가 길어지는 컷 끝에 자막 한 줄로 받아친다.
+  example:
+    situation: 조원 회의 1시간째
+    text: 거 참 말 많네
+    situation_en: An hour into the team meeting
+    text_en: Geez, you talk a lot
+tts:
+  ok: true
+  read: 거 참 말 많네
+era:
+  status: stale
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 실제 방송인의 말버릇이라 이름과 얼굴 없이 문장만 쓰는 쪽이 안전해요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 이휘재
+  works:
+  - 세바퀴
+  situations:
+  - 핀잔
+  - 잔소리 받음
+  - 적반하장
+  - 말 끊기
+  - 억지
+  see:
+  - 아저씨
+  topic:
+  - 예능
+  - 말투·대사
+  - 코미디
+  from:
+  - 세바퀴
+  find:
+  - 잔소리에 우기기
+  - 말 많다고 투덜
+  - 지적받고 발끈
+  - 억지로 우김
+  - 귀찮다는 말투
+  - 지적 받아치기
+  - 버럭 반응
+  - 아저씨 말버릇
+variants: []

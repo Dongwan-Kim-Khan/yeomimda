@@ -1,0 +1,121 @@
+id: eokrap-ui-mat
+name:
+  ko: 억랩의 맛
+  en: The taste of 'forced raps' (K-pop out-of-nowhere rap parts, positive)
+aliases:
+- 억랩
+- 억랩의 맛
+- 억랩의 맛 positive
+- 억지 랩
+- 억랩 플레이리스트
+kind: format
+origin:
+  region: kr
+  source: 유튜브 채널 '미'의 영상 '억랩의 맛 (Positive)' (2026-11 초 게시)
+  year: 2026
+  who: 유튜브 채널 '미' / K팝 팬들
+  line: 억랩이 없으면 오히려 심심해
+  look: K팝 곡 중간의 뜬금없는 랩 파트만 이어 붙인 모음 영상과, 댓글에 '조미료 같은 존재'식으로 칭찬하는 반응.
+  verified: web
+  src: https://news.tf.co.kr/read/entertain/2388776.htm
+  src2: https://maily.so/trendaword/posts/l1zq19yer5x
+fetch:
+  query:
+  - 억랩의 맛
+  - 억랩 뜻
+  urls: []
+  local: null
+meaning: 억지스러운 랩이 오히려 노래 맛을 살린다는 말
+explain: '''억랩''은 곡 분위기와 안 맞게 억지로 넣은 랩을 비판하던 말이다. 2026년 11월 유튜브에 억랩을 모은 영상이 올라온 뒤, 없으면 심심하다는 칭찬으로 뒤집혔다. 어색한데 자꾸
+  끌리는 것을 감쌀 때 쓴다.'
+meaning_en: Praising forced rap parts as the very flavor of K-pop
+emotion:
+- 웃김
+- 중독
+- 애정
+use_when:
+- 노래방에서 랩 못하는 친구가 굳이 랩 파트를 맡을 때
+- 조용한 발라드 플레이리스트에 뜬금없는 랩이 터져 반가울 때
+- 팀장님이 건배사에 억지 라임을 넣었는데 묘하게 좋을 때
+- 집밥에 안 어울리는 소스를 뿌렸더니 은근히 괜찮을 때
+use_when_en:
+- When the friend who can't rap insists on the rap part
+- When a sudden rap pops up in a calm ballad playlist and you love it
+- When the boss's forced rhyme in a toast is weirdly good
+- When a mismatched sauce turns out fine on home cooking
+avoid:
+- 특정 멤버·그룹 실력을 깎아내리는 용도
+- 원본 모음 영상 무단 사용
+avoid_en:
+- Putting down a specific member's or group's skills
+- Using the original compilation video without permission
+swap:
+  keep:
+  - '''억랩''=억지 랩, ''맛''으로 긍정하는 뒤집힘'
+  change:
+  - 억지로 끼워 넣은 대상(발표 중 갑자기 한 마디 등)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 잔잔한 장면 흐름 한가운데에 내가 갑자기 랩하듯 떠드는 컷을 튀게 끼우고 '이게 억랩의 맛' 자막을 붙인다.
+  example:
+    situation: 발표 중간에 뜬금없이 한 줄
+    text: 이건 억랩의 맛
+    situation_en: A random line mid-presentation
+    text_en: This is the taste of 억랩 (forced rap)
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: mid
+  note: K팝 곡과 무대 영상은 저작권이 있고, 특정 멤버를 놀리면 비하가 돼요. 영상 모음은 그대로 쓰지 말고 말 틀만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 억랩의 맛 (Positive)(유튜브 '미')
+  situations:
+  - K팝
+  - 랩 파트
+  - 노래방
+  - 뜬금없음
+  - 반전 칭찬
+  see:
+  - 랩
+  - 아이돌
+  topic:
+  - 노래
+  - 아이돌
+  - 덕질
+  - 인터넷 문화
+  from:
+  - 유튜브 미
+  find:
+  - 끼워 넣은 랩
+  - 케이팝 중간 랩
+  - 뜬금없는 랩 파트
+  - 랩만 모은 영상
+  - 억지 랩
+  - 랩이 없으면 심심
+  - 조미료 같은 랩
+  - 아이돌 노래 랩
+variants:
+- text: 억랩의 근본은 트와이스지..
+  note: 뉴스레터 트렌드어워드에 독자가 보낸 문장
+  src: https://maily.so/trendaword/posts/l1zq19yer5x
+  best: true
+  text_en: The root of 억랩 (forced rap) is TWICE..
+  note_en: Reader-sent example in a Trend A Word newsletter
+- text: 억랩의 맛 플레이리스트
+  note: 뉴스레터 트렌드어워드에 실린 예
+  src: https://maily.so/trendaword/posts/l1zq19yer5x
+  text_en: 억랩의 맛 (the charm of forced raps) playlist
+  note_en: usage from Trend Award

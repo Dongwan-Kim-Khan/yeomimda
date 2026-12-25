@@ -1,0 +1,117 @@
+id: sejong-macbook-throw
+name:
+  ko: 세종대왕 맥북 던짐 사건
+  en: King Sejong Throwing a MacBook Pro
+aliases:
+- 맥북프로 던짐 사건
+- 세종대왕 맥북
+- 세종대왕 맥북프로
+kind: line
+origin:
+  source: 초기 ChatGPT (GPT-3.5) 할루시네이션 캡처 확산
+  year: 2023
+  who: ChatGPT (질문자 캡처)
+  line: 15세기 조선 시대 세종대왕이 새로 개발한 훈민정음의 초고를 작성하던 중 문서 작성 중단에 대하여 담당자에게 분노하여 맥북프로와 함께 그를 방으로 던진 사건입니다.
+  look: ChatGPT 대화창 캡처 화면. 조선왕조실록을 묻는 질문에 진지하고 정중한 말투로 가짜 역사를 설명함.
+  verified: web
+  src: https://www.hani.co.kr/arti/science/future/1082261.html
+  src2: https://www.chosun.com/national/weekend/2023/03/04/HR457QM36JFTXDUVAMMNG23MHQ/
+fetch:
+  query:
+  - 세종대왕 맥북프로 던짐 사건
+  - 챗GPT 할루시네이션 세종대왕
+  urls: []
+  local: null
+meaning: AI가 없는 역사를 진짜처럼 지어낸 답변 밈
+explain: 2023년에 누군가 세종대왕이 맥북을 던진 일을 알려 달라고 지어낸 질문을 하자, ChatGPT가 훈민정음을 쓰다 화가 나 던졌다고 태연히 답했다. AI 환각의 대표 사례가 됐고, AI가
+  헛소리를 자신 있게 할 때 쓴다.
+meaning_en: AI confidently inventing a history that never happened
+emotion:
+- 황당
+- 어이없음
+- 웃픔
+use_when:
+- 과제 참고문헌을 AI에게 물었더니 없는 논문을 알려 줄 때
+- 회사에서 AI가 요약한 회의록에 안 한 말이 적혀 있을 때
+- 친구가 모르는 걸 아는 척하며 역사 얘기를 지어낼 때
+- 여행 일정을 AI에게 맡겼는데 없는 맛집을 추천할 때
+use_when_en:
+- When AI cites a paper that does not exist for your assignment
+- When the AI meeting summary includes things nobody said
+- When a friend makes up history to sound smart
+- When AI plans a trip around a restaurant that is not there
+avoid:
+- 진짜 역사 사건처럼 단정 짓기
+- 최신 모델도 무조건 똑같이 답한다고 오해하게 쓰기
+avoid_en:
+- Stating it as if it were a real historical event
+- Implying the latest AI models always give the same wrong answer
+swap:
+  keep:
+  - 세종대왕+맥북프로라는 시대착오 조합
+  - AI가 진지한 문체로 팩트인 척 서술하는 대비
+  change:
+  - 주인공이나 허구 사건만 바꿔 AI 환각 예시로 변형
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 질문과 답변 화면을 차례로 보여 주고 '맥북' 글자에 빨간 동그라미를 친다.
+  example:
+    situation: 챗GPT가 그럴듯하게 틀린 답 줌
+    text: AI한테 물어봤더니 또 세종대왕 맥북프로 던졌대요
+    situation_en: ChatGPT gives a convincing wrong answer
+    text_en: Asked AI, and it says King Sejong threw a MacBook Pro again
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2023-02
+risk:
+  level: low
+  note: 다른 사람의 캡처를 다시 쓸 때는 출처를 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 세종대왕
+  - ChatGPT
+  works:
+  - ChatGPT
+  situations:
+  - AI 환각
+  - 거짓 답변
+  - 아는 척
+  - 팩트체크
+  - 신뢰 하락
+  see:
+  - 왕
+  - 노트북
+  - 대화 캡처
+  topic:
+  - AI·기술
+  - 역사
+  - 인터넷 문화
+  from:
+  - ChatGPT
+  - 챗GPT
+  find:
+  - AI 거짓말
+  - 없는 역사 지어냄
+  - 챗봇 헛소리
+  - AI가 지어낸 말
+  - 환각 증상
+  - 세종대왕 노트북
+  - 역사 질문 엉뚱한 답
+variants:
+- text: 세종대왕 맥북 던질땐 초등수학 추론도 근들갑이랬음
+  note: 디시 미니갤 글 제목, 3년 만에 AI 성능이 확 오른 걸 두고 옛 환각 시절을 기준점으로
+  src: https://gall.dcinside.com/mini/board/view/?id=virtual123&no=2278019
+  best: true
+  text_en: Back in the King Sejong MacBook-throwing days, even grade-school math reasoning was called overhype
+  note_en: DC mini gallery title; AI's leap in 3 years vs. old errors

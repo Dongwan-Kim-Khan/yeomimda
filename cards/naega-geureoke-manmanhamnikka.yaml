@@ -1,0 +1,148 @@
+id: naega-geureoke-manmanhamnikka
+name:
+  ko: 내가 그렇게 만만합니까
+  en: Do you think I'm that easy?
+aliases:
+- 나는요 완전히 붕괴됐어요
+- 헤결 밈
+- 헤어질 결심 밈
+- 내가 그렇게 만만합니까 헤결
+- 조선이 그렇게 만만합니까
+kind: line
+origin:
+  region: kr
+  source: 헤어질 결심 (영화)
+  year: 2022
+  who: 해준(박해일). '내가 그렇게 나쁩니까'는 서래(탕웨이)의 다른 대사
+  line: 내가 그렇게 만만합니까
+  look: null
+  verified: checked
+  src: https://www.fnnews.com/news/202207220546283407
+  src2: https://namu.wiki/w/%ED%97%A4%EC%96%B4%EC%A7%88%20%EA%B2%B0%EC%8B%AC/%EB%AA%85%EB%8C%80%EC%82%AC
+fetch:
+  query:
+  - 헤어질 결심 내가 그렇게 만만합니까 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=s2qP3XEsS_4
+    start: '0:03.4'
+    end: '0:08.2'
+    note: '영화 헤어질 결심(2022) 서래(탕웨이) 대사 장면. 자막 대사: "이러려고 이포에 왔어요? 내가 그렇게 만만합니까?"'
+  local: null
+meaning: 나를 우습게 보느냐고 따지는 영화 대사
+explain: 영화 '헤어질 결심'에서 형사 해준이 하는 대사다. 문어체 같은 말투가 재미있어 2022년에 '조선이 그렇게 만만합니까'처럼 바꿔 쓰는 놀이가 됐다. 만만하게 구는 상대에게 정색하고 따질
+  때 쓴다.
+meaning_en: '''Do I look that easy to you?'' — a formal-sounding protest at being taken lightly.'
+emotion:
+- 서운
+- 분노
+use_when:
+- 대타 부탁이 이번 주만 세 번째 나에게 올 때
+- 친구가 밥값 낼 때마다 지갑을 두고 왔다고 할 때
+- 고양이가 내 손만 골라 물 때
+- 동생이 게임 이지 모드로 덤비라고 할 때
+use_when_en:
+- When the third shift-cover request this week lands on you
+- When a friend always forgets their wallet at the bill
+- When the cat bites only your hand
+- When your little sibling offers you easy mode
+avoid:
+- 진짜 항의·갑질 상황에 쓰기
+- 영화 장면을 길게 쓰기(저작권)
+- 문장 틀을 바꿔 쓰기
+avoid_en:
+- Using it in real complaint or power-abuse situations
+- Using a long film scene (copyright)
+- Changing the sentence frame
+swap:
+  keep:
+  - 문장 틀
+  change:
+  - 만만한 대상→변형
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 또 떠넘겨 받는 컷 직후 음악을 끊고, 정색한 얼굴 아래에 대사를 한 줄로 띄운다.
+  example:
+    situation: 또 나만 PPT 담당
+    text: 내가 그렇게 만만합니까
+    situation_en: Stuck with the slides again, only me
+    text_en: Do I look that easy to you?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2022-07
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 해준(박해일)
+  - 서래(탕웨이)
+  - 박찬욱(감독)
+  - 정서경(작가)
+  works:
+  - 헤어질 결심
+  - '한산: 용의 출현'
+  situations:
+  - 억울함
+  - 얕보임
+  - 기분 나쁨
+  - 원망
+  - 연애
+  - 만만하게 봄
+  - 관계 감정 호소
+  see:
+  - 남자
+  - 여자
+  topic:
+  - 영화
+  - 말투·대사
+  - 연애
+  from:
+  - 헤어질 결심
+  - 헤결
+  - 한산
+  find:
+  - 만만하게 보지 마
+  - 항의하는 대사
+  - 나는요 붕괴됐어요
+  - 형사 영화 대사
+  - 이순신 대사 변형
+  - 무시당했을 때
+  - 화난 여자 대사
+  - 억울하다고 따질 때
+variants:
+- text: 조선이 그렇게 만만합니까
+  note: 박해일 주연 한산과 엮은 헤결 밈 변형(뉴시스·파이낸셜뉴스 2022-07-22)
+  src: https://www.fnnews.com/news/202207220546283407
+  best: true
+  text_en: Do you think Joseon is that easy to push around?
+  note_en: Decision to Leave meme mixed with the film Hansan (2022 news)
+- text: 왜가 그렇게 나쁩니까
+  note: 영화 〈한산〉 버전 변형
+  src: https://www.fnnews.com/news/202207220546283407
+  text_en: Are the Japanese (wae) really that bad?
+  note_en: The Hansan-film variant of the line
+- text: 저 왜군의 심장을 내게 가져다줘요
+  note: '''저 형사의 심장을 내게 가져다줘요'' 변형'
+  src: https://www.fnnews.com/news/202207220546283407
+  text_en: Bring me the heart of that Japanese soldier
+  note_en: Variant of 'bring me that detective's heart'
+- text: 그 각본집은 제 책장에 버려요, 깊은 데 빠트려서 아무도 못 찾게 해요
+  note: 각본집 예약판매 페이지 댓글에 쓴 변형
+  src: https://www.fnnews.com/news/202207220546283407
+  text_en: Throw that screenplay book into my bookshelf; drop it somewhere deep so no one can find it
+  note_en: Comment variant on the screenplay preorder page
+- text: 한국에서는 영화를 봤다는 이유로 각본 보기를 중단합니까
+  note: 각본집 댓글에 쓴 변형
+  src: https://www.fnnews.com/news/202207220546283407
+  text_en: In Korea, do you stop reading the screenplay just because you've seen the film?
+  note_en: A comment variant about the screenplay book

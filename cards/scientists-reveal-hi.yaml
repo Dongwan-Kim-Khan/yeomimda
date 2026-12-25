@@ -1,0 +1,140 @@
+id: scientists-reveal-hi
+name:
+  ko: 과학자들이 Hi를 밝히다
+  en: null
+aliases:
+- Scientists Reveal the Hi
+- 과학자들이 안녕을 공개하다
+- 과학자들이 Hi를 밝히다 밈
+- Scientists reveal the ○○
+kind: image
+origin:
+  region: global
+  source: '레딧 짤: BBC 기사(2025-05-16 ''주황색 고양이는 왜 주황색일까'')의 주황 고양이 사진에 ''Scientists reveal the secret'' 캡션'
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/294
+  src2: https://namu.wiki/w/Scientists%20Reveal%20the%20Hi
+fetch:
+  query:
+  - 과학자들이 Hi를 밝히다
+  urls:
+  - url: https://www.bbc.com/news/articles/cwywdjjgvqqo
+    start: null
+    end: null
+    note: BBC News 기사 'Decades-long mystery of ginger cats revealed' (원 기사, 영상 아님)(공식) — 이미지 밈이라 영상 시각 없음.
+  local: null
+template:
+  url: https://i.imgflip.com/b3v5fk.jpg
+  page: https://imgflip.com/memetemplate/671620160/scientists-reveal-the-hi
+  file: cache/_templates/scientists-reveal-hi.jpg
+  size:
+  - 1206
+  - 786
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: imgflip 고화질 빈 틀(BBC 기사 원본 주황색 고양이 사진). 아래에 '과학자들이 OO를 밝히다' 자막용
+meaning: 과학 뉴스 제목 속 단어를 'Hi'로 바꾼 고양이 짤
+explain: 주황 고양이 기사 사진에 과학자들이 비밀을 밝혔다는 문구를 붙인 레딧 짤에서 '비밀'을 'Hi'로 바꾼 것이다. 2026년 10월 중순부터 퍼졌다. 끝 단어만 갈아 끼워 하찮은 사실을
+  대단한 연구 결과처럼 내밀 때 쓴다.
+meaning_en: A cat image macro that swaps 'secret' for 'Hi' in a science headline
+emotion:
+- 능청
+- 어이없음
+use_when:
+- 월요일 피로의 정체를 밝혀냈다고 우길 때
+- 고양이가 아침마다 깨우는 이유를 알아냈다고 선언할 때
+- 친구에게 거창하게 인사를 건넬 때
+- 과제는 마감 직전에만 된다는 걸 발표할 때
+use_when_en:
+- Claiming you've uncovered the source of Monday fatigue
+- Announcing why your cat wakes you every morning
+- Greeting a friend in the most dramatic way
+- Declaring that homework only works right before the deadline
+avoid:
+- 실제 과학 연구인 것처럼 속이기
+- 낱말 자리에 비하·정치 문구 넣기
+- 주황색 고양이 사진 출처 없이 크게 쓰기
+avoid_en:
+- Passing it off as real scientific research
+- Putting insults or political slogans in the word slot
+- Using the orange cat photo big with no source
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 멍한 동물이나 친구 사진 아래에 뉴스 속보처럼 'Scientists reveal the ○○'를 적고 ○○만 다른 색으로 둔다.
+  example:
+    situation: 뻔한 결론 낚시
+    text: 과학자들이 Hi를 밝히다
+    situation_en: Clickbait with an obvious conclusion
+    text_en: Scientists reveal Hi
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-10
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - BBC 기사 '주황색 고양이는 왜 주황색일까요?'(2025-05-16)
+  - 레딧
+  situations:
+  - 가짜 과학 뉴스
+  - 별것 아닌 사실
+  - 고양이
+  - 인사
+  - 일상 공감
+  - 허무한 반전
+  - 캡션 바꾸기
+  see:
+  - 고양이
+  - 주황색 고양이
+  - 동물
+  topic:
+  - 동물
+  - 인터넷 문화
+  - 영어권 밈
+  from:
+  - 레딧
+  find:
+  - 주황 고양이 사진
+  - 비밀 밝히는 자막
+  - 과학자들 공개
+  - 안녕이라고 말하는 고양이
+  - 고양이 인사
+  - 별것 아닌 발표
+  - 치즈 고양이
+variants:
+- text: Scientists have finally choose to reveal the BYE
+  note: 유튜브 영상 제목, Hi를 Bye로 바꾼 변형
+  text_en: Scientists have finally chosen to reveal the BYE
+  note_en: 'YouTube title: the Hi swapped for Bye'
+  src: https://www.youtube.com/watch?v=qU8snxqtBL8
+  best: true
+- text: Scientists reveal the Hi Complication
+  note: 유튜브 영상 제목, 한술 더 뜬 변형
+  text_en: Scientists reveal the Hi Complication
+  note_en: 'YouTube title: an escalated variant'
+  src: https://www.youtube.com/watch?v=l8YIf93uwZE
+- text: Scientists reveal the secret
+  note: 원본 캡션(주황색 고양이 사진). 이후 secret→Hi로 바뀜
+  src: https://namu.wiki/w/Scientists%20Reveal%20the%20Hi
+  use: false

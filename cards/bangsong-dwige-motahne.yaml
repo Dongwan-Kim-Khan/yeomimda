@@ -1,0 +1,128 @@
+id: bangsong-dwige-motahne
+name:
+  ko: 아 방송 되게 못하네 진짜
+  en: What Poor Broadcasting
+aliases:
+- 방송 되게 못하네
+- 박명수 방송 못하네
+- 닭터유 박명수
+- 치킨의 명수
+kind: line
+origin:
+  region: kr
+  source: 놀면 뭐하니? (MBC) 닭터유
+  year: null
+  who: 박명수 (정준하에게)
+  line: 아 방송 되게 못하네 진짜!!! 안된다고 몇 번을 얘기해 지금!
+  look: 유재석이 치킨을 튀기는데 정준하가 양파를 먹으려 하자 박명수가 직격
+  verified: checked
+  src: https://namu.wiki/w/%EB%B0%A9%EC%86%A1%20%EB%90%98%EA%B2%8C%20%EB%AA%BB%ED%95%98%EB%84%A4
+  src2: https://namu.wiki/w/%EC%95%84%20%EB%B0%A9%EC%86%A1%20%EB%90%98%EA%B2%8C%20%EB%AA%BB%ED%95%98%EB%84%A4%20%EC%A7%84%EC%A7%9C
+fetch:
+  query:
+  - 박명수 방송 되게 못하네 놀면 뭐하니
+  urls:
+  - url: https://www.youtube.com/watch?v=Fi8sijr6kyo
+    start: '18:47.5'
+    end: '18:56.5'
+    note: 픽잇 :Pick it(공식) — 놀면 뭐하니? 닭터유(2020-04-25) 중 정준하가 양파를 먹으려 하자 박명수가 '방송 되게 못 하네'라며 직격하는 장면.
+  local: null
+meaning: 동료가 방송 흐름을 못 읽을 때의 타박
+explain: 〈놀면 뭐하니?〉 닭터유 편에서 유재석이 치킨을 튀기는데 정준하가 양파를 먹으려 하자 박명수가 한 말. 눈치 없이 흐름을 망치는 사람을 타박할 때 쓴다.
+meaning_en: '''Wow, you''re really bad at this show'' — scolding a co-host who can''t read the flow of the broadcast.'
+emotion:
+- 짜증
+- 타박
+- 웃음
+use_when:
+- 누군가 상황을 망쳐 놓았을 때
+- 팀원이 허술할 때
+- 조별 발표에서 친구가 순서를 틀려 흐름을 망쳤을 때
+- 요리 중에 친구가 간을 엉뚱하게 해서 망칠 때
+- 게임에서 팀원이 신호를 놓쳐 판을 날렸을 때
+use_when_en:
+- When someone has ruined the situation
+- When a teammate is sloppy
+- When a teammate messes up the order and ruins the group presentation
+- When a friend seasons the dish all wrong while cooking
+- When a teammate misses the cue and blows the whole round
+avoid:
+- 동료 개인을 실제로 깎아내리는 용도
+- MBC 원본 영상을 길게 쓰기(저작권)
+- 박명수 짜증 톤 없이 평범하게 읽기
+avoid_en:
+- Actually putting down a coworker
+- Using the original MBC footage at length (copyright)
+- Reading it flatly without Park Myung-soo's annoyed tone
+swap:
+  keep:
+  - 박명수 특유의 짜증 톤
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 누군가 상황을 망친 컷 아래에 문구만. 원음을 쓰면 짜증 톤 구간만 1초 안쪽. 소리 없음이 기본.
+  example:
+    situation: 조원이 발표 순서 또 까먹음
+    text: 아 발표 되게 못하네 진짜!!!
+    situation_en: Teammate forgot the presentation order again
+    text_en: Wow, you're really bad at presenting, seriously!!!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 장면이라 저작권은 방송사와 제작사에 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 박명수
+  - 정준하
+  - 유재석
+  - 김연경
+  works:
+  - 놀면 뭐하니? 닭터유(토토닭)
+  situations:
+  - 방송 못함
+  - 눈치 없음
+  - 타박
+  - 콤비
+  - 벙쪄 있음
+  - 직설
+  - 치킨 튀기기
+  see:
+  - 치킨
+  - 양파
+  - 남자
+  topic:
+  - 예능
+  - 음식
+  - 말투·대사
+  from:
+  - 놀면 뭐하니
+  - 무한도전
+  - 무도
+  find:
+  - 방송 못한다고 타박
+  - 분위기 못 읽는 사람
+  - 치킨 튀기는 예능
+  - 눈치 없는 동료 지적
+  - 안 된다고 말했잖아
+  - 잔소리하는 예능
+variants:
+- text: '???: 아 방송 되게 못하네! 정말...'
+  note: 루리웹 유머 게시판 '놀면뭐하니 이게 벌써 5년째야?' 글 댓글, 요즘 프로그램을 두고 박명수 말투로 타박
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/72634387
+  best: true
+  text_en: '???: Ugh, you''re so bad at doing a show! Really...'
+  note_en: Ruliweb comment in Park Myung-soo's scolding tone

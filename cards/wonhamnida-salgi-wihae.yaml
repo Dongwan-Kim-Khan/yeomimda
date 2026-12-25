@@ -1,0 +1,110 @@
+id: wonhamnida-salgi-wihae
+name:
+  ko: 원합니다, 내가 살기 위해서
+  en: I want you, so I can live
+aliases:
+- 원합니다 내가 살기
+- 살기 위해서
+kind: sound
+origin:
+  region: kr
+  source: 순순희 〈살기 위해서〉 (2022, 원곡은 노을 2011)
+  year: 2022
+  who: 노을, 순순희
+  line: 원합니다, 내가 살기 위해서
+  look: 신파·슬픈 장면 쇼츠마다 어김없이 터져 나오는 발라드 후렴 BGM
+  verified: checked
+  src: https://namu.wiki/w/%EC%82%B4%EA%B8%B0%20%EC%9C%84%ED%95%B4%EC%84%9C
+  src2: https://namu.wiki/w/%EC%88%9C%EC%88%9C%ED%9D%AC
+fetch:
+  query:
+  - 노을 살기 위해서
+  - 순순희 살기 위해서 쇼츠
+  urls:
+  - url: https://www.youtube.com/watch?v=WyuB8U8sMV0
+    start: '0:50.6'
+    end: '0:56.4'
+    note: 1theK (원더케이) — 노을 〈살기 위해서〉 뮤직비디오의 해당 구절
+  local: null
+meaning: 쇼츠의 슬픈 영상마다 깔려 밈이 된 발라드 후렴
+explain: 드라마 〈빠담빠담〉 OST인 노을의 〈살기 위해서〉를 2022년 순순희가 리메이크했다. 2024년 말부터 이 버전이 쇼츠의 슬픈 영상마다 깔려 과한 홍보라는 비판을 받으며 밈이 됐고 〈개그콘서트〉도
+  패러디했다. 일부러 신파 분위기를 내 웃길 때 쓴다.
+meaning_en: A dramatic ballad chorus that became a Shorts meme from constant exposure in tearjerker clips; originally
+  by Noel and remade by Soonsoonhee.
+emotion:
+- 과장
+- 애절
+- 웃김
+use_when:
+- 알고리즘에 똑같은 노래가 자꾸 떠서 지친 마음을 개그로 풀 때
+- 시험 기간에 커피를 들이켜며 밤샘을 버티는 과장된 장면에
+- 월급날까지 며칠 남았을 때 통장 잔고를 바라보며 절규할 때
+- 마감 직전 노트북이 버티기를 간절히 바라는 짧은 영상에
+use_when_en:
+- When joking about hearing the exact same song over and over on Shorts
+- When dramatizing pulling an all-nighter powered by iced coffee
+- When staring at an empty bank balance days before payday
+- When begging your freezing laptop to survive until you save your file
+avoid:
+- 실제 사고·장례·피해자 사연 영상에 웃음 BGM으로 삽입
+- 원곡 가수와 리메이크 가수를 헷갈리게 올리는 표기
+avoid_en:
+- Playing it as a joke over real tragedy, funeral, or victim clips
+- Misattributing the song without naming the original artist Noel
+swap:
+  keep:
+  - 갑자기 크게 터지는 발라드 후렴 도입
+  - 원합니다, 내가 살기 위해서 제목·후렴 한 줄
+  change:
+  - 앞에 붙이는 사소한 고생 장면
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 앞의 소소한 위기 장면에서 바로 후렴 첫 마디가 터지게 끊는다.
+  example:
+    situation: 점심시간 직전 공복으로 버티는 직장인 컷
+    text: 원합니다, 내가 살기 위해서
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2024-12
+risk:
+  level: high
+  note: 음원이라 저작권이 권리사에 있어요. 상업 영상이나 유튜브 수익 영상에는 주의하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 노을
+  - 순순희
+  works:
+  - 살기 위해서
+  - 빠담빠담
+  situations:
+  - 절박함
+  - 반복 노출
+  - 과장된 슬픔
+  - 버티기
+  see:
+  - 슬픈 표정
+  - 흑백 필터
+  - 쇼츠 화면
+  topic:
+  - 노래
+  - 유튜버·스트리머
+  - 효과음
+  from:
+  - 빠담빠담
+  - 유튜브 쇼츠
+  find:
+  - 쇼츠에 맨날 나오는 발라드
+  - 개콘 쇼츠 메이커 노래
+  - 슬픈 영상 BGM 발라드
+  - 빠담빠담 OST 밈

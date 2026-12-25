@@ -1,0 +1,113 @@
+id: sarangeun-doraoneun-geoya
+name:
+  ko: 사랑은 돌아오는 거야
+  en: Love always comes back
+aliases:
+- 사랑은 돌아오는거야
+- 권상우 부메랑
+- 사랑은 도다오는 거야
+kind: scene
+origin:
+  region: kr
+  source: 천국의 계단 (SBS 드라마) 4회
+  year: 2003
+  who: 차송주(권상우 분)
+  line: 사랑은 돌아오는 거야!
+  look: 아이스링크장에서 부메랑을 힘껏 던지며 간절하게 외치는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EC%B2%9C%EA%B5%AD%EC%9D%98%20%EA%B3%84%EB%8B%A8(%EB%93%9C%EB%9D%BC%EB%A7%88)
+  src2: https://www.medicalreport.kr/news/articleView.html?idxno=149374
+fetch:
+  query:
+  - 천국의 계단 사랑은 돌아오는 거야
+  urls:
+  - url: https://www.youtube.com/watch?v=B62LFoggDV0
+    start: '1:14.4'
+    end: '1:18.3'
+    note: SBS — 천국의 계단 4회에서 차송주(권상우)가 아이스링크장에서 부메랑을 던지며 '사랑은 돌아오는 거야'를 외치는 장면
+  local: null
+meaning: 떠난 것이 다시 돌아온다는 과장된 옛날 감성 대사
+explain: 2003~2004년 SBS 드라마 〈천국의 계단〉 4회에서 차송주(권상우)가 아이스링크에서 부메랑을 던지며 외친 대사다. 오글거리는 옛 멜로 감성과 특유의 발음 덕분에 예능에서 오래 패러디됐다.
+  잃었던 물건이나 유행, 인연이 되돌아올 때 장난스럽게 외친다.
+meaning_en: An iconic melodramatic line shouted while throwing a boomerang in Stairway to Heaven. Used playfully
+  when lost things or trends return.
+emotion:
+- 감성
+- 과장
+- 웃김
+use_when:
+- 단종됐던 과자나 음료가 다시 출시됐을 때
+- 예전에 잃어버린 이어폰이나 우산이 돌아왔을 때
+- 유행 지난 패션이 다시 길거리에 보일 때
+- 헤어졌다 다시 만나는 친구 커플을 놀릴 때
+use_when_en:
+- When a discontinued snack makes a comeback
+- When a lost umbrella or earbud turns up again
+- When an old fashion trend comes back into style
+- When teasing friends who broke up and got back together
+avoid:
+- 상대방의 거절을 무시하는 스토킹성 농담
+- 진지한 추모·이별 글
+avoid_en:
+- Jokes dismissing someone's clear rejection
+- Serious farewell or memorial posts
+swap:
+  keep:
+  - 부메랑 던지는 동작
+  - 사랑은 돌아오는 거야 외침
+  change:
+  - 사랑 자리에 넣을 대상
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 2~3초쯤 부메랑 던지는 장면과 외침을 함께 쓰고, '사랑' 자리에 대상을 바꾼 자막을 올린다.
+  example:
+    situation: 몇 달 전에 빌려준 보조배터리를 친구가 돌려줄 때
+    text: 배터리는 돌아오는 거야!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2004
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 권상우
+  - 최지우
+  works:
+  - 천국의 계단
+  situations:
+  - 재회
+  - 복귀
+  - 유행
+  - 감성
+  see:
+  - 부메랑
+  - 아이스링크
+  - 코트 입은 남자
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 천국의 계단
+  find:
+  - 권상우 부메랑 장면
+  - 천국의 계단 명대사
+  - 돌아오는 거야 짤
+  - 사랑은 도다오는 거야
+variants:
+- text: 사랑은 도다오는 거야
+  note: KBS2 〈해피투게더3〉 박은영 발음 패러디 (동아일보 기사)
+  src: http://news.donga.com/3/all/20150925/73861682/2
+  text_en: Wove always comes back
+  note_en: Pronunciation parody on KBS2 Happy Together 3

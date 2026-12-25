@@ -1,0 +1,138 @@
+id: ijangttal
+name:
+  ko: 니 내한테 반했나! 넘볼 걸 넘봐라!
+  en: Did you fall for me? Know your place!
+aliases:
+- 이장딸
+- 따귀소녀
+- 니 내한테 반했나
+kind: line
+origin:
+  region: kr
+  source: 개그콘서트 봉숭아 학당 (KBS)
+  year: 2002
+  who: 김숙(이장딸)
+  line: 야! 니 내한테 반했나!? 넘볼 걸 넘봐라!
+  look: 따귀머리 등 이상한 머리 스타일의 이장님 딸
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%B4%EC%9E%A5%EB%94%B8
+fetch:
+  query:
+  - 이장딸 김숙 니 내한테 반했나
+  urls:
+  - url: https://www.youtube.com/watch?v=fRW-Jsdo8LY
+    start: '1:45.5'
+    end: '1:52.0'
+    note: 'KBS COMEDY: 크큭티비(공식) — ''봉숭아학당 따귀소녀 김숙 모음(2)''(1137초). 이장딸 대사가 여러 번 나오는 모음이며 자막이 부정확해 정확한 대사 시각은 못 잡음.'
+  local: null
+meaning: 지나친 자신감으로 상대를 거절하는 말
+explain: 〈개그콘서트〉 '봉숭아 학당'에서 김숙이 이장님 딸로 나와 한 대사 '니 내한테 반했나! 넘볼 걸 넘봐라!'. 지나친 자신감으로 상대의 고백이나 제안을 거절할 때 쓴다.
+meaning_en: '''Did you fall for me? Know your place!'' — rejecting someone with way too much confidence.'
+emotion:
+- 도도함
+- 익살
+use_when:
+- 자기 확신 과잉 장면
+- 고백을 받자 내가 너한테 아깝다며 단칼에 거절할 때
+- 자기 외모에 자신만만한 친구가 소개팅을 거절할 때
+- 별 볼 일 없는 제안을 단호히 쳐낼 때
+use_when_en:
+- Over-confident moments
+- When you shoot down a confession by saying they're out of your league
+- When an overconfident friend turns down a blind date
+- When you firmly brush off a pointless offer
+avoid:
+- 방송 원본 장면을 길게 쓰기(저작권)
+- 실제 거절받은 사람을 놀리는 용도
+- 사투리 말투 없이 표준어로 읽기
+avoid_en:
+- Using the original broadcast scene at length (copyright)
+- Teasing someone who was really rejected
+- Reading it in standard Korean without the dialect tone
+swap:
+  keep:
+  - 사투리 말투
+  change:
+  - 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 자기 확신 과잉 컷에 사투리 문구를 박에 맞춰. 소리 없음. 낡은 개그라 사용 전 알린다.
+  example:
+    situation: 동기가 노트 빌려 달라고 함
+    text: 야! 니 내한테 반했나!? 넘볼 걸 넘봐라!
+    situation_en: A classmate asks to borrow my notes
+    text_en: Hey! Did you fall for me!? Know your place!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 방송 영상과 자막의 저작권은 방송사에 있어요. 쓰더라도 짧게만 인용하세요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 김숙
+  - 김대희
+  - 이태식
+  - 옥동자
+  - 이장님(김준호)
+  works:
+  - 개그콘서트 봉숭아 학당(KBS, 2002)
+  situations:
+  - 거절
+  - 자신감
+  - 착각 깨기
+  - 따귀
+  - 경상도 사투리
+  - 짝사랑 차단
+  - 고백 거절
+  see:
+  - 이장 딸
+  - 따귀 머리
+  - 여자
+  topic:
+  - 코미디
+  - 예능
+  - 말투·대사
+  from:
+  - 개그콘서트
+  - 봉숭아 학당
+  find:
+  - 넘볼 걸 넘봐라
+  - 나한테 반했냐
+  - 거절하는 개그
+  - 자신감 넘치는 여자
+  - 이상한 머리 스타일
+  - 옛날 개그 유행어
+  - 따귀소녀
+variants:
+- text: ○○이 니 내한테 반했나
+  note: 디시 갤러리 글 제목, 출연자가 자기를 쳐다보는 장면에 붙인 말
+  src: https://gall.dcinside.com/board/view/?id=yjrs&no=2822708
+  best: true
+  text_en: Donghwan, 니 내한테 반했나 (did you fall for me)?
+  note_en: 'DC gallery title: on a scene where a cast member stares'
+- text: 7) 양심없는 놈들아 넘볼 걸 넘봐라
+  note: 디시 롯데 자이언츠 갤러리 글 제목, 순위를 넘보는 상대 팀 팬에게
+  src: https://gall.dcinside.com/board/view/?id=giants_new2&no=14381471
+  text_en: 7) You shameless guys, 넘볼 걸 넘봐라 (know your place)
+  note_en: DC Inside Lotte Giants board title; aimed at rival fans
+- text: 겆) 꼴지가 쉽냐? 넘볼 걸 넘봐라
+  note: 디시 삼성 라이온즈 갤러리 글 제목, 꼴찌 자리를 두고 하는 자조 농담
+  src: https://gall.dcinside.com/board/view/?id=samsunglions_new&no=9868473
+  text_en: Think last place is easy? 넘볼 걸 넘봐라 (know your place)
+  note_en: DC Samsung Lions gallery title; self-mocking last-place joke
+- text: 앙리...넘볼걸 넘봐라!! 상대는 꽃미남 아이마르다!!
+  note: 루리웹 축구 게시판 댓글, 선수 외모 비교 글에 이장 딸 대사로 단 말
+  src: https://bbs.ruliweb.com/etcs/board/104453/read/434626
+  text_en: Henry... know your place!! Your rival is pretty-boy Aimar!!
+  note_en: Ruliweb soccer board comment comparing players' looks

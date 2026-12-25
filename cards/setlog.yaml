@@ -1,0 +1,118 @@
+id: setlog
+name:
+  ko: 셋로그(setlog)
+  en: null
+aliases:
+- 셋로그 챌린지
+- setlog 챌린지
+- 우정 브이로그
+kind: format
+origin:
+  region: kr
+  source: 인스타 릴스 유행
+  year: 2026
+  who: null
+  line: null
+  look: 시간 표기 + 사람마다 컷, 편집 거의 없는 날것 톤
+  verified: web
+  src: https://letter.wepick.kr/post/24866
+fetch:
+  query:
+  - 셋로그 챌린지
+  urls:
+  - url: https://www.instagram.com/reel/DUnqmtMldGO/
+    start: null
+    end: null
+    note: 인스타 포맷 밈이라 YouTube 원본·시각 없음(YouTube 검색 '셋로그 setlog 릴스 시간 표기 컷' 결과 0건).
+  local: null
+meaning: 친구들이 같은 시간대 일상을 찍어 묶는 브이로그
+explain: 2026년 4월 무렵 인스타그램 릴스에서 유행했다. 여럿이 한 시간 단위로 각자 하는 일을 짧게 찍어 화면을 나눠 한 영상에 담는다. 꾸미지 않은 하루를 함께 보여 주며, 떨어져 있는
+  친구끼리 일상을 나눌 때 쓴다.
+meaning_en: Friends filming the same hour and combining the clips
+emotion:
+- 친근함
+- 공감
+use_when:
+- 교환학생 간 친구와 시차가 있는 같은 순간을 나란히 보여 줄 때
+- 시험 기간에 넷이 각자 도서관과 침대에서 버티는 걸 모을 때
+- 취업한 친구와 휴학한 친구의 평일 오후를 비교할 때
+- 동아리 사람들이 점심에 뭘 먹는지 한 화면에 모을 때
+use_when_en:
+- When you show the same moment as a friend abroad
+- When four friends log exam week from library and bed
+- When you compare a weekday afternoon of a worker and a student on leave
+- When club members put their lunches on one screen
+avoid:
+- 친구들 얼굴을 허락 없이 쓰기
+- 시간대 표기 없이 쓰기
+- 과하게 꾸민 편집으로 날것 톤을 깨기
+avoid_en:
+- Using your friends' faces without permission
+- Leaving out the time-slot labels
+- Over-polished editing that breaks the raw tone
+swap:
+  keep:
+  - 같은 시간대 컷 모음
+  change:
+  - 참여자·시간대
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초. 같은 시간대(1시간 단위) 컷을 친구별로 모아 시간 표기와 함께 박에 맞춰 넘긴다. 날것 톤 그대로, 무음.
+  example:
+    situation: 친구 넷이 같은 오후 3시를 각자 찍기
+    text: 셋로그 오후 3시
+    situation_en: Four friends each filming the same 3 p.m.
+    text_en: 셋로그 (setlog), 3 p.m.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-04
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 호기심까까
+  works:
+  - 인스타그램 릴스
+  situations:
+  - 친구
+  - 일상
+  - 브이로그
+  - 분할 화면
+  - 시간대별 기록
+  - 우정
+  - 먹방
+  - 직업 일상
+  see:
+  - 친구들
+  topic:
+  - 인터넷 문화
+  - 친구
+  - 틱톡 챌린지
+  from:
+  - 인스타그램 릴스
+  find:
+  - 친구들 같은 시간 일상
+  - 시간대별 브이로그
+  - 우정 영상
+  - 컷 이어 붙이기
+  - 한 시간씩 찍기
+  - 날것 브이로그
+  - 시간 표기 영상
+variants:
+- text: 3일차 새내기와 퇴사 1달 전 고인물의 셋로그!
+  note: '위픽레터(2026-04-15): 카카오페이 공식 계정이 마케팅에 활용한 예'
+  src: https://letter.wepick.kr/post/24866
+  best: true
+  text_en: A 셋로그 (setlog) of a day-3 newbie and a veteran one month from quitting!
+  note_en: 'Wepick Letter (2026-04-15): KakaoPay marketing example'

@@ -1,0 +1,127 @@
+id: sigma-sigma-boy
+name:
+  ko: 시그마 보이 (Sigma Boy)
+  en: Sigma Sigma Boy
+aliases:
+- Sigma Boy
+- Сигма Бой
+- 시그마 시그마 보이
+kind: sound
+origin:
+  region: global
+  source: 러시아 가수 베시(Betsy)·마샤 얀코프스카야의 곡 "Сигма Бой"(2024-10). 2024-11 말 틱톡에서 밈 사운드로 폭발
+  year: 2024
+  who: Betsy, Masha Yankovskaya
+  line: null
+  look: 러시아어 EDM 후렴의 "시그마, 시그마 보이" 반복구가 핵심. 쇼츠·릴스에서 인물 하이라이트·팬 편집·게임 편집·브레인롯 영상 배경으로 깔림.
+  verified: checked
+  src: https://knowyourmeme.com/memes/sigma-sigma-boy
+  src2: https://namu.wiki/w/Sigma%20Boy
+fetch:
+  query:
+  - 시그마 보이 노래
+  - Sigma Boy Betsy
+  - Сигма Бой
+  urls:
+  - url: https://www.youtube.com/watch?v=ueNY30Cs8Lk
+    start: '0:31.0'
+    end: '0:38.5'
+    note: Бэтси Girl(공식) — Betsy 공식 MV. 0:15.5 도입 반복구에 이어 0:31.0 비트 드롭과 함께 후렴의 핵심 구간이 시작됨.
+  local: null
+meaning: '''시그마 보이''를 반복하는 러시아 노래 밈 사운드'
+explain: 러시아의 베시와 마샤 얀코프스카야가 2024년 10월에 낸 노래다. 남자다움을 뜻하는 인터넷 말 '시그마'를 반복해 11월 말 틱톡에서 퍼졌다. 선수 하이라이트에 깔거나, 멋있는 척하는
+  모습을 비꼴 때 쓴다.
+meaning_en: A Russian 'sigma boy' chorus used in hype or ironic edits
+emotion:
+- 쿨함
+- 과장
+- 반어
+use_when:
+- 체육대회에서 평소 조용한 친구가 결승골을 넣었을 때
+- 발표를 마친 조원이 선글라스를 끼며 혼자 뿌듯해할 때
+- 혼밥을 고독한 선택인 것처럼 멋있게 찍었을 때
+- 강아지가 산책 중 다른 개를 본 척도 않고 지나갈 때
+use_when_en:
+- When your quiet friend scores the winning goal
+- When a teammate puts on shades after a presentation
+- When you film eating alone as if it were a bold choice
+- When your dog walks past other dogs without a glance
+avoid:
+- 실제 정치·전쟁 맥락 영상에 쓰기
+- 사람을 비하하는 "시그마/베타" 구분 놀림
+avoid_en:
+- Using it on videos with real political or war context
+- Teasing that ranks people as "sigma/beta" to put them down
+swap:
+  keep:
+  - 후렴 "시그마 보이" 구간 사용
+  - 편집 템포 빠르게
+  change:
+  - 자막·영상 소재
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 어설프게 폼 잡는 컷이 시작될 때 후렴을 켜고 넘어지는 순간 소리를 끊는다.
+  example:
+    situation: 시험 기간에 혼자 도서관 가는 나 (시그마 보이 BGM)
+    text: 시그마 보이
+    situation_en: Me, alone at the library in exam season (Sigma Boy BGM)
+    text_en: Sigma Boy
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2024-11
+risk:
+  level: high
+  note: 음원은 레이블에 권리가 있어요. 쇼츠·릴스 사운드 라이브러리에 있는 것만 쓰고 파일을 직접 넣지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - Sigma Boy (Betsy & Masha Yankovskaya)
+  situations:
+  - 시그마
+  - 쿨한 척
+  - 하이라이트
+  - 브레인롯
+  - 편집 BGM
+  see:
+  - 남자
+  topic:
+  - 노래
+  - 인터넷 문화
+  - 영어권 밈
+  find:
+  - 러시아 노래
+  - 멋있는 남자 편집
+  - 쿨한 남자 BGM
+  - 반복 후렴
+  - 하이라이트 영상
+  - 팬 편집 노래
+  - 브레인롯
+variants:
+- text: 서울 지하철 테러중인 시그마보이
+  note: 유튜브 쇼츠 제목, 지하철에서 이 노래를 틀고 춤추는 영상
+  src: https://www.youtube.com/watch?v=Ttv_Pxj3QqM
+  best: true
+  text_en: Sigma Boy terrorizing the Seoul subway
+  note_en: Shorts title; dancing to this song on the subway
+- text: 기차 안에서 스피커로 틀어 백플립하는 영상(2024-11 틱톡, 재생 3,100만 이상)
+  note: 해외 틱톡에서 퍼진 영상의 설명 글
+  src: https://knowyourmeme.com/memes/sigma-sigma-boy
+  use: false
+- text: Sigma Boy Got CAUGHT In Japan😲
+  note: 유튜브 쇼츠 제목, 일본 길거리에서 노래 틀고 춤추는 영상
+  src: https://www.youtube.com/watch?v=VtRYzYbbGAs
+  note_en: 'YouTube Shorts: dancing to the song on a Japanese street'
+- text: Can You Beat This? 🗿🔥 | Sigma Sigma Boy x Geometry Dash
+  note: 유튜브 쇼츠 제목, 게임 플레이 영상에 이 노래를 깔아 편집
+  src: https://www.youtube.com/watch?v=qKnoeRToRtw
+  note_en: 'YouTube Shorts title: gameplay edit set to this song'

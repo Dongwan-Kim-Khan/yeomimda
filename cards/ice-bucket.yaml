@@ -1,0 +1,150 @@
+id: ice-bucket
+name:
+  ko: 아이스 버킷 챌린지
+  en: Ice bucket challenge
+aliases:
+- ALS 아이스 버킷 챌린지
+- Ice Bucket Challenge
+- 루게릭병 기부 챌린지
+kind: format
+origin:
+  region: global
+  source: 루게릭병(ALS) 기부 캠페인(2014 여름, 한국도 대유행)
+  year: 2014
+  who: 유명인·일반인
+  line: null
+  look: 얼음물 뒤집어쓰기 + 3명 지목
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%84%EC%9D%B4%EC%8A%A4%20%EB%B2%84%ED%82%B7%20%EC%B1%8C%EB%A6%B0%EC%A7%80
+fetch:
+  query:
+  - 아이스버킷 챌린지 2014
+  urls:
+  - url: https://www.youtube.com/watch?v=zSPeKaslJE8
+    start: '0:00.0'
+    end: '0:37.0'
+    note: 2014 마크 저커버그의 아이스 버킷 챌린지(40초). 크리스 크리스티의 지목을 수락하고 3명을 지목한 뒤 0:29쯤 얼음물을 붓는 영상.
+  local: null
+meaning: 얼음물 인증 영상 올리고 3명 지목하거나 100달러 기부
+explain: 2014년 여름 루게릭병(ALS) 기부 캠페인으로, 얼음물을 뒤집어쓰는 영상을 올리고 3명을 지목하거나 100달러를 기부하는 챌린지. 한국에서도 크게 유행했다.
+meaning_en: Post a video dumping ice water on yourself and nominate three people, or donate $100.
+emotion:
+- 도전
+- 시원
+use_when:
+- 물 맞는 장면
+- 지목 릴레이
+- 친구에게 얼음물을 맞았다고 다음 사람을 지목하는 장면
+- 동아리에서 인증하고 다음 주자에게 바통을 넘길 때
+- 찬물 샤워 도전을 하며 비명을 지르는 장면
+use_when_en:
+- Getting splashed with water
+- Nomination relays
+- When you get doused and nominate the next person
+- When a club member posts proof and passes it to the next
+- When you scream through a cold shower challenge
+avoid:
+- ALS 기부 캠페인 취지를 조롱하는 용도
+- 지난 챌린지인데 새것처럼 쓰기
+- 지목 릴레이를 강요하는 연출
+avoid_en:
+- Using it to mock the purpose of the ALS donation campaign
+- Using this old challenge as if it were new
+- Pressuring people to keep the nomination chain going
+swap:
+  keep:
+  - 지목 형식
+  change:
+  - 지목 대상
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 전체 화면 4초. 얼음물 맞는 순간을 박에 맞춰 터뜨리고 마지막에 지목 형식 자막. 소리는 원음. ALS 기부 취지를 존중한다.
+  example:
+    situation: 시험 끝난 기념 지목
+    text: 다음 타자 지목합니다
+    situation_en: Nominating someone to mark the end of exams
+    text_en: I nominate the next person
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: ALS 기부 캠페인이니 그 취지를 존중해서 쓰세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - Pete Frates(챌린지를 널리 알린 사람)
+  - 코리 그리핀(캠페인 제안)
+  works:
+  - ALS(루게릭병) 기부 캠페인
+  - 마다가스카의 펭귄
+  - 미니언
+  - 호머 심슨
+  - 뽀로로(지목)
+  situations:
+  - 기부
+  - 지목
+  - 인증 영상
+  - 더위
+  - 챌린지
+  - 릴레이
+  - 유명인 참여
+  - 찬물
+  see:
+  - 얼음물
+  - 양동이
+  - 물
+  topic:
+  - 유튜버·스트리머
+  - 건강·운동
+  - 틱톡 챌린지
+  from:
+  - 루게릭병 기부
+  - ALS
+  find:
+  - 얼음물 뒤집어쓰기
+  - 물 맞는 챌린지
+  - 지목 릴레이
+  - 기부 챌린지
+  - 찬물 샤워 챌린지
+  - 다음 사람 지목
+  - 여름 챌린지
+variants:
+- text: 누가 지목..? 그딴거 없는 아이스 버킷 챌린지🧊
+  note: 지목 없이 혼자 하는 아이스 버킷 쇼츠 제목
+  src: https://www.youtube.com/shorts/Vhm7wuKnDa0
+  best: true
+  text_en: Who nominated me..? None of that — an Ice Bucket Challenge 🧊
+  note_en: 'Shorts title: doing it solo with no nominations'
+- text: 액체질소 버킷 챌린지
+  note: 유튜브 화학 실험 채널 Nurdrage
+  src: https://namu.wiki/w/%EC%95%84%EC%9D%B4%EC%8A%A4%20%EB%B2%84%ED%82%B7%20%EC%B1%8C%EB%A6%B0%EC%A7%80
+  use: false
+- text: 얼음맥주 아이스 버킷 챌린지
+  note: 이정일(맥스 리)의 맥주 버전
+  src: https://namu.wiki/w/%EC%95%84%EC%9D%B4%EC%8A%A4%20%EB%B2%84%ED%82%B7%20%EC%B1%8C%EB%A6%B0%EC%A7%80
+  use: false
+- text: 다웃파이어 페이스(Doubtfire Face)
+  note: 미국 자살방지협회가 진행한 비슷한 인증 캠페인
+  src: https://namu.wiki/w/%EC%95%84%EC%9D%B4%EC%8A%A4%20%EB%B2%84%ED%82%B7%20%EC%B1%8C%EB%A6%B0%EC%A7%80
+  use: false
+- text: 기존 유저들한테 아이스 버킷 챌린지를 시키면서 왜 광고랑 신규 유저한테만 따뜻한 물 부어주는 건데
+  note: 디시 AI 서비스 갤러리 '날씨보다도 크랙이 더 추워' 글 본문 — 기존 이용자 홀대를 비유
+  src: https://gall.dcinside.com/mgallery/board/view/?id=wrtnai&no=1159108
+  text_en: Why make existing users do the Ice Bucket Challenge while pouring warm water only on ads and new users?
+  note_en: DC AI service gallery post; neglect of existing users
+- text: 구이분들 여기서 이러지말고 아이스버킷이라도 해야죠
+  note: 디시 야구 갤러리 글 제목 — 지역 경제를 살리자며 캠페인처럼 하자고 농담
+  src: https://gall.dcinside.com/board/view/?id=baseball_ab2&no=13451491
+  text_en: Folks, instead of doing this here, at least do the Ice Bucket Challenge
+  note_en: DC baseball gallery title; jokes about a local-economy campaign

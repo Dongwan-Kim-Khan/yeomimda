@@ -1,0 +1,137 @@
+id: jichyeonna
+name:
+  ko: 지금 지쳤나요? 아니요
+  en: Are you tired now? No
+aliases:
+- 지쳤나요
+- 아니요 무도
+- 지금 지쳤나요
+- 홍진경 지쳤나요
+- 홍진경 아니요
+- 무도 지쳤나요 짤
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC)
+  year: 2015
+  who: 질문 유재석, 대답 홍진경 (무한도전 422회 식스맨 특집, 2015-04-04)
+  line: 지금 지쳤나요? / 아니요
+  look: 무도 장면 + 무도 자막
+  verified: local
+  src2: https://www.elle.co.kr/article/1878049
+  src: https://sports.khan.co.kr/article/202505270800003
+fetch:
+  query:
+  - 무한도전 지금 지쳤나요 아니요
+  urls:
+  - url: https://www.youtube.com/watch?v=jkiwDxAKpBI
+    start: '4:46.4'
+    end: '4:51.5'
+    note: '오분순삭 / 공식 / subs / high / 무한도전 식스맨 홍진경 진실성 검증 장면 (자막: 지금 지쳤나요 아니요)'
+  local: null
+meaning: 누가 봐도 지쳤는데 아니라고 버팀
+explain: 〈무한도전〉 식스맨 특집(2015)에서 유재석이 '지금 지쳤나요?' 하고 묻자 홍진경이 '아니요'라고 답한 장면. 누가 봐도 지쳤는데 괜찮다고 버틸 때 쓴다.
+meaning_en: '"Are you tired? No." — clearly exhausted but insisting you''re not.'
+emotion:
+- 버티기
+- 현실부정
+- 허세
+use_when:
+- 망했는데 괜찮은 척
+- 밤샘·시험기간
+- 밤새 과제하고도 괜찮다며 아침에 웃어 보일 때
+- 축제 준비로 녹초가 됐는데 아직 할 만하다고 버틸 때
+- 야근 4일 차에도 힘들지 않다고 우길 때
+use_when_en:
+- Pretending it's fine when it's not
+- All-nighters and exam season
+- When you smile in the morning claiming you're fine after an all-nighter
+- When you hold out saying you're okay while exhausted from festival prep
+- When you insist you're not tired on day four of overtime
+avoid:
+- MBC 원본 짤을 새로 지어서 바꾸기(원본 이미지를 찾아 넣는 것이 원칙)
+- 진짜 지친 사람에게 장난으로 쓰기
+- 질문-대답 순서를 뒤집어 쓰기
+avoid_en:
+- Making up a new version of the MBC image (find and use the original)
+- Using it as a joke on someone who is truly worn out
+- Flipping the question and answer order
+swap:
+  keep:
+  - 질문-대답 순서와 원문 그대로
+  change:
+  - 보통 안 바꿈. 상황 쪽을 맞춘다
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 원본 짤 그대로. 회차는 아직 확인 안 함.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+risk:
+  level: high
+  note: 방송 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 홍진경
+  - 유재석
+  - 지드래곤
+  works:
+  - 무한도전 422회 식스맨 특집(2015-04-04)
+  - 무한도전 RUN with 쿠팡플레이(2025-05-25)
+  situations:
+  - 지침
+  - 야근
+  - 시험기간
+  - 번아웃
+  - 괜찮은 척
+  - 직장인
+  - 퀭한 눈
+  see:
+  - 지드래곤
+  - 홍진경
+  - 자막
+  topic:
+  - 예능
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 지쳤는데 아니라고
+  - 버티는 사람
+  - 누가 봐도 지침
+  - 괜찮다고 우김
+  - 지쳤나요 아니요
+  - 힘든데 아닌 척
+  - 무도 장면
+variants:
+- text: 앳하트 Q.지금 지쳤나요? A.아니요😇,,
+  note: 디시 걸그룹 갤 글 제목, 지친 멤버 모습에 붙임
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kpopgirlgroup&no=458763
+  best: true
+  text_en: AtHeart Q. Are you tired right now? A. No 😇,,
+  note_en: DC Inside girl-group board title on a worn-out member
+- text: 무도런 참가 후기 제목 "지쳤나요? 아니요"
+  note: '스포츠경향 2025-05-27 기사: 무한도전 RUN 행사에서 이 밈이 소통 수단으로 쓰임'
+  src: https://sports.khan.co.kr/article/202505270800003
+  use: false
+- text: 지드래곤이 꼽은 최애 짤 '지쳤나요'(퀭한 눈·수염 분장)
+  note: '엘르코리아 기사: 홍진경 팬심 방송에서 파리지앵 춤 짤과 함께 언급'
+  src: https://www.elle.co.kr/article/1878049
+  use: false
+- text: '세마넴 Q. 지금 지쳤나요? A. 아니요 | #네임기획 TEASER'
+  note: 아이돌 예능 티저 제목을 디시에 옮긴 글, 무도 문답을 콘텐츠 제목으로
+  src: https://gall.dcinside.com/mgallery/board/view/?id=girlsong&no=853059
+  text_en: 'Semanem Q. Are you tired now? A. No | #NamePlanning TEASER'
+  note_en: idol variety teaser title reposted on DC

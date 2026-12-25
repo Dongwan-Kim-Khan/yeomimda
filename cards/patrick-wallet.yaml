@@ -1,0 +1,205 @@
+id: patrick-wallet
+name:
+  ko: 패트릭 지갑
+  en: Patrick Star's Wallet
+aliases:
+- Patrick Star's Wallet
+- Patrick Wallet
+- It's not my wallet
+kind: image
+origin:
+  region: global
+  source: 네모바지 스폰지밥 'Mermaid Man and Barnacle Boy III'(2001) 장면, 밈 2017
+  year: 2017
+  who: 설득하는 맨 레이 / 끝까지 부인하는 뚱이(패트릭)
+  line: null
+  look: 뚱이와 맨 레이(Man Ray)가 지갑(신분증)을 두고 대화하는 여러 칸 만화
+  verified: checked
+  src: https://knowyourmeme.com/memes/patrick-stars-wallet
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=F6DTAH2CG7c
+    start: '0:50.0'
+    end: '0:55.0'
+    note: '스폰지밥 ''Mermaid Man and Barnacle Boy III''(2001-09-14) 맨 레이 ''지갑'' 장면. 자막: 0:50.7 ''then take it, it''s
+      not my wallet''.'
+  local: null
+template:
+  url: https://i.imgflip.com/1tffbz.jpg
+  page: https://imgflip.com/memetemplate/109894751/patrick-not-my-wallet
+  file: cache/_templates/patrick-wallet.jpg
+  size:
+  - 1732
+  - 2068
+  blank: true
+  animated: false
+  boxes:
+  - name: 1컷 맨 레이 질문
+    x: 0.02
+    y: 0.17
+    w: 0.46
+    h: 0.075
+    style: outline
+    align: center
+    valign: bottom
+  - name: 2컷 뚱이 대답
+    x: 0.52
+    y: 0.17
+    w: 0.46
+    h: 0.075
+    style: outline
+    align: center
+    valign: bottom
+  - name: 3컷 맨 레이 확인
+    x: 0.02
+    y: 0.42
+    w: 0.46
+    h: 0.075
+    style: outline
+    align: center
+    valign: bottom
+  - name: 4컷 뚱이 수긍
+    x: 0.52
+    y: 0.42
+    w: 0.46
+    h: 0.075
+    style: outline
+    align: center
+    valign: bottom
+  - name: 5컷 맨 레이 추론
+    x: 0.02
+    y: 0.67
+    w: 0.46
+    h: 0.075
+    style: outline
+    align: center
+    valign: bottom
+  - name: 6컷 뚱이 납득
+    x: 0.52
+    y: 0.67
+    w: 0.46
+    h: 0.075
+    style: outline
+    align: center
+    valign: bottom
+  - name: 7컷 맨 레이 결론
+    x: 0.02
+    y: 0.915
+    w: 0.46
+    h: 0.075
+    style: outline
+    align: center
+    valign: bottom
+  - name: 8컷 뚱이 부정
+    x: 0.52
+    y: 0.915
+    w: 0.46
+    h: 0.075
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: imgflip 고화질 8컷 빈 틀(신분증 PATRICK STAR 원본). 지갑을 보여 주는 인물은 원작에서 맨 레이(Man Ray)임.
+meaning: 앞뒤가 안 맞는 논리
+explain: 〈네모바지 스폰지밥〉에서 뚱이가 자기 지갑을 두고 끝까지 자기 것이 아니라고 부인하는 장면을 여러 칸 만화로 만든 밈. 말과 행동이 모순될 때 쓴다.
+meaning_en: Patrick Star's wallet scene — logic that contradicts itself.
+emotion:
+- 모순
+- 어이없음
+use_when:
+- 말과 행동이 모순일 때
+- 돈이 없다면서 방금 배달음식을 시켰을 때
+- 공부 안 했다 해놓고 만점을 받은 친구를 볼 때
+- 다이어트 중이라면서 야식을 먹는 자신과 말이 안 맞을 때
+use_when_en:
+- When words and actions contradict
+- When you say you're broke right after ordering delivery
+- When a friend says they didn't study and then gets a perfect score
+- When you say you're on a diet while eating a midnight snack
+avoid:
+- 옛날 밈인데 새 밈처럼 쓰기
+- 캐릭터 이미지를 크게 오래 쓰기(저작권)
+- 모순이 없는 평범한 대화에 쓰기
+avoid_en:
+- Using this old meme as if it were new
+- Showing the character image big and long (copyright)
+- An ordinary conversation with no contradiction
+swap:
+  keep:
+  - 대화 칸 구성
+  change:
+  - 대사
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2초. 말과 행동이 모순되는 컷에 여러 칸 만화를 통째로 보여 준다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 캐릭터에 저작권이 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 패트릭 스타(뚱이)
+  - 맨 레이(Man Ray, 악당)
+  works:
+  - 스폰지밥(SpongeBob SquarePants) 'Mermaid Man and Barnacle Boy III'(2001-09-14 미국 방영)
+  situations:
+  - 억지 부인
+  - 논리적으로 설득해도 안 통함
+  - 자기 거 아니라고 우김
+  - 상대 입장 풍자
+  - 정치 풍자(문서 주류)
+  - 게임·콘솔 논쟁
+  see:
+  - 불가사리
+  - 지갑
+  - 만화
+  topic:
+  - 애니·만화
+  from:
+  - 스폰지밥
+  - 네모바지 스폰지밥
+  find:
+  - 뚱이 지갑
+  - 앞뒤 안 맞는 논리
+  - 헛소리 하는 캐릭터
+  - 신분증 보여줌
+  - 나는 뚱이야
+  - 횡설수설
+  - 만화 컷 짤
+  - 이상한 대화
+variants:
+- text: 마나둠 보면 뚱이 지갑 짤 생각남
+  note: 디시 마스터 듀얼 갤러리 글 제목. 카드 효과의 앞뒤 안 맞는 논리를 이 짤로 패러디
+  src: https://gall.dcinside.com/mgallery/board/view/?id=masterduel&no=3858730
+  best: true
+  text_en: Seeing 마나둠 reminds me of the Patrick wallet meme
+  note_en: DC Master Duel gallery title; a card effect's odd logic
+- text: 패트릭=Xbox, 맨 레이=게이머
+  note: 2016-08-01 Imgur 초기 사례(4만 조회). 패트릭·맨 레이의 역할을 바꿔 끼우는 exploitable
+  src: https://knowyourmeme.com/memes/patrick-stars-wallet
+  use: false
+- text: No, This Is Patrick
+  note: 같은 캐릭터의 다른 밈
+  src: https://knowyourmeme.com/memes/patrick-stars-wallet
+  use: false
+- text: yup; this is the response you gave me; 1+1=11; this is incorrect
+  note: imgflip 'AI be like' 짤 글자 — AI가 틀린 답을 고집하는 문답
+  src: https://imgflip.com/i/ar0vre
+  note_en: imgflip 'AI be like' text — AI insisting on a wrong answer
+- text: THIS IS A GANONCIDE, RIGHT? YUP; YUP; THEY NERFED IT FROM SMASH 4
+  note: imgflip 짤 글자 — 스매시브라더스 기술 문답
+  src: https://imgflip.com/i/471bp0
+  note_en: imgflip text — Smash Bros. move Q&A

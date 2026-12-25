@@ -1,0 +1,155 @@
+id: tung-tung-sahur
+name:
+  ko: 퉁퉁퉁 사후르
+  en: null
+aliases:
+- 트랄랄레로 트랄랄라
+- 트랄라레로 트랄라라
+- 이탈리안 브레인롯
+- 나이키 신은 상어
+- Italian Brainrot
+- 브레인롯
+- 퉁퉁퉁퉁 사후르
+kind: sound
+origin:
+  region: global
+  source: 인도네시아 캐릭터를 만든 한 틱톡 이용자의 2025년 2월 영상, 이탈리안 브레인롯 유행과 함께 확산
+  note: 순찰 초소에서 따온 방망이 든 통나무 모습이며, 라이즈 성찬이 이 캐릭터 티셔츠를 입어 국내에서도 화제가 됐다.
+  year: 2025
+  who: '@noxaasht (틱톡 원작자)'
+  line: null
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/Italian%20Brainrot/%EB%93%B1%EC%9E%A5%20%EC%BA%90%EB%A6%AD%ED%84%B0
+  src2: https://www.instablank.com/meme/77
+fetch:
+  query:
+  - 퉁퉁퉁 사후르
+  urls:
+  - url: https://www.youtube.com/watch?v=uqX4U3DKknM
+    start: '0:00.0'
+    end: '0:04.5'
+    note: 방망이를 든 통나무 캐릭터 원본 틱톡(@noxaasht) 화면과 함께 '퉁퉁퉁퉁퉁퉁퉁퉁 사후르는 친구입니다' 자막이 바로 표시됨(2차 해설 영상, 원본 틱톡은 열지 않음).
+  - url: https://www.youtube.com/watch?v=SI6m7lA3gF0
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=uTC1d8H1OmY
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.tiktok.com/@noxaasht/video/7476497064961051909
+    start: null
+    end: null
+    note: 나무위키 'Italian Brainrot/등장 캐릭터' 문서의 퉁퉁퉁 사후르 정보 상자에 원본 영상으로 걸린 틱톡 영상(영상 번호로 계산한 게시일 2025-02-28 UTC). 틱톡이라
+      직접 열어 보지는 못함.
+  local: null
+meaning: 방망이 든 통나무 AI 캐릭터로 노는 밈
+explain: AI로 만든 괴상한 생물에 말맛만 맞춘 이름을 붙이는 '이탈리안 브레인롯'과 함께 2025년에 퍼진 캐릭터다. '퉁퉁퉁' 하고 되풀이되는 이름이 재미다. 뜻 없는 소리를 따라 하거나 괴상한
+  캐릭터끼리 서열을 매기며 놀 때 쓴다.
+meaning_en: An AI-made wooden log creature with a bat from the brainrot craze
+emotion:
+- 기괴
+- 브레인롯
+use_when:
+- 어린 사촌이 캐릭터 이름을 끝없이 외칠 때
+- AI로 만든 이상한 캐릭터가 피드에 쏟아질 때
+- 친구끼리 괴생명체 이상형 월드컵을 할 때
+- 새벽에 방문을 '퉁퉁퉁' 두드리며 깨울 때
+use_when_en:
+- When your little cousin chants the name nonstop
+- When bizarre AI characters flood your feed
+- Running a favorite-creature bracket with friends
+- Banging 'tung tung tung' on a door to wake someone
+avoid:
+- AI 괴생명체 소재를 설명 없이 쓰기
+- 후렴 원본을 길게 깔기
+- '''뇌절'' 밈이라 남발하기'
+avoid_en:
+- Using the AI creature material with no explanation
+- Playing the original chorus for long
+- Overusing it (it's an 'overdone on purpose' meme)
+swap:
+  keep: []
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 북소리 같은 '퉁' 한 번마다 화면을 한 단계씩 캐릭터 쪽으로 키우고, '사후르'에서 얼굴을 가득 채운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-3
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 성찬(라이즈)
+  works:
+  - Italian Brainrot
+  - 트랄랄레로 트랄랄라
+  - 봄바르딜로 크로코딜로
+  - 틱톡
+  situations:
+  - 뇌절
+  - 중독
+  - 알고리즘
+  - 황당
+  - 캐릭터
+  - AI 생성
+  - 기괴함
+  - 이해 불가
+  - 어린이 유행
+  - 서열 정리
+  - 이상형 월드컵
+  see:
+  - 방망이
+  - 나무 인형
+  - 괴물
+  topic:
+  - 인터넷 문화
+  - 캐릭터
+  - 틱톡 챌린지
+  from:
+  - 브레인롯
+  - 틱톡
+  find:
+  - 방망이 든 나무
+  - 이상한 AI 캐릭터
+  - 이탈리아 이름 괴물
+  - 뇌절 캐릭터
+  - 나무 인형 괴물
+  - 새벽 소리
+  - 기괴한 생명체
+  - 이탈리안 브레인롯
+variants:
+- text: 애들은 다 외움ㅋㅋㅋ 어제 놀러갔다가 초딩 둘이 퉁퉁퉁사후르 외치는거 직관하고 왔음
+  note: 인스티즈 댓글, 아이들 사이 유행 목격담
+  text_en: Kids all know it lol, saw two grade-schoolers yelling Tung Tung Tung Sahur yesterday
+  note_en: Instiz comment about kids shouting it
+  src: https://www.instiz.net/pt/7729310
+  best: true
+- text: 퉁퉁 형 저 사후룬데요?
+  note: 인스티즈 댓글, 이름으로 말장난
+  text_en: Tung Tung bro, but I'm Sahur?
+  note_en: Instiz comment playing with the name
+  src: https://www.instiz.net/pt/7729310
+- text: 퉁퉁퉁 사후르, 광고에 출연하다!
+  note: 루리웹 글 제목, 광고에 나온 걸 알리며
+  text_en: Tung Tung Tung Sahur stars in an ad!
+  note_en: Ruliweb post title about an ad appearance
+  src: https://bbs.ruliweb.com/community/board/300143/read/70558259
+- text: 뇌 최애캐는 트랄랄레로 트랄랄라임
+  note: 뉴스레터 트렌드어워드 395호에 실린 예
+  src: https://maily.so/trendaword/posts/5xrx66lqr2v
+  text_en: My brain's favorite character is Tralalero Tralala
+  note_en: Usage example from newsletter Trend A Word no. 395

@@ -1,0 +1,112 @@
+id: narak-quiz
+name:
+  ko: 나락퀴즈쇼
+  en: Narak Quiz Show (Cancel-Culture Dilemma Quiz)
+aliases:
+- 피식대학 나락퀴즈쇼
+- 나락 퀴즈
+kind: format
+origin:
+  region: kr
+  source: 피식대학 〈나락퀴즈쇼〉 (유튜브 웹 예능)
+  year: 2023
+  who: 이용주·정재형·김민수
+  line: 나락퀴즈쇼, 시작합니다!
+  look: 스튜디오에 앉은 게스트에게 무엇을 골라도 곤란한 질문을 던지고, 함께 나온 매니저 등 주변인의 반응까지 잡는 구도
+  verified: web
+  src: https://namu.wiki/w/%ED%94%BC%EC%8B%9D%EB%8C%80%ED%95%99
+  src2: https://biz.heraldcorp.com/article/10388200
+fetch:
+  query:
+  - 나락퀴즈쇼 피식대학
+  - 나락 감지 센서
+  urls: []
+  local: null
+meaning: 어느 쪽을 골라도 욕먹을 난처한 질문 놀이
+explain: 2023년 유튜브 채널 피식대학이 시작한 웹 예능 코너다. 게스트에게 정치처럼 민감해서 어느 쪽을 골라도 욕먹기 쉬운 질문을 던지고, 진땀 빼는 반응을 담는다. 친구끼리 대답하기 난처한
+  양자택일 질문을 던질 때 쓴다.
+meaning_en: A quiz format from Psick Univ that forces guests to choose between answers that are risky either way.
+emotion:
+- 당황
+- 긴장
+- 난처
+- 웃김
+use_when:
+- 친구 모임에서 둘 중 하나를 고르면 꼭 삐지는 질문을 던질 때
+- 단톡방에 대답하기 난처한 양자택일이 올라왔을 때
+- 선배가 '나랑 걔 중에 누가 더 좋아?' 하고 몰아붙일 때
+- 누가 일부러 함정 같은 질문을 던지고 대답을 재촉할 때
+use_when_en:
+- When a friend throws out a no-win 'would you rather' question
+- When an awkward either-or question pops up in the group chat
+- When a senior asks you to pick between them and someone else
+- When someone sets a trap question and rushes your answer
+avoid:
+- 학교 축제나 행사에서 사회적 약자·역사 사건·시위를 조롱하는 문항
+- 실제 인물이나 집단을 낙인찍기 위해 답을 강요하는 자리
+avoid_en:
+- School or event quizzes mocking historical movements, protests, or minorities
+- Forcing someone to choose an answer meant to smear a real person or group
+swap:
+  keep:
+  - 어느 쪽을 골라도 난처한 양자택일 구조
+  change:
+  - 상대가 당황할 가벼운 일상 주제와 보기
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 가벼운 음식·연애·게임 같은 무해한 질문으로 패러디하고, 보기 화면이 뜰 때 짧은 경보음을 얹으면 좋다.
+  example:
+    situation: 친구가 '나랑 네 애인 중에 누가 먼저야?' 하고 물었을 때
+    text: 나락퀴즈쇼, 시작합니다!
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 코너를 따라 하다 혐오·조롱 논란이 난 사례가 있어 질문 수위를 가볍게 잡는 편이 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이용주
+  - 정재형
+  - 김민수
+  works:
+  - 피식대학
+  - 나락퀴즈쇼
+  situations:
+  - 난처함
+  - 선택
+  - 말실수
+  - 모임
+  see:
+  - 붉은 스튜디오 배경
+  - 진땀 빼는 게스트
+  - 질문지
+  topic:
+  - 유튜버·스트리머
+  - 코미디
+  - 인터넷 문화
+  - 비교·대결
+  - 말투·대사
+  from:
+  - 피식대학
+  find:
+  - 둘 중 하나 골라도 망하는 질문
+  - 캔슬 컬처 풍자 예능
+  - 밸런스 게임 매운맛
+variants:
+- text: 극락퀴즈쇼
+  note: 나락퀴즈쇼를 정반대로 뒤집은 파생 코너
+  src: https://namu.wiki/w/%ED%94%BC%EC%8B%9D%EB%8C%80%ED%95%99
+  text_en: Paradise Quiz Show
+  note_en: A spin-off that flips the Narak Quiz Show on its head.

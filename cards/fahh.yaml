@@ -1,0 +1,120 @@
+id: fahh
+name:
+  ko: 파아
+  en: Fahhh
+aliases:
+- Fahh
+- Fahhh Meme
+- Faaahhh
+- fah
+kind: sound
+origin:
+  region: global
+  source: 스트리머 Taileons가 2024년에 녹음한 소리가 2025년 8~9월 틱톡에서 퍼짐
+  note: myinstants에도 올라 있음(라이선스 미확인).
+  year: 2024
+  who: null
+  line: null
+  look: null
+  verified: local
+  src2: null
+  src: https://knowyourmeme.com/memes/fahh
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=VP6eZu3SAak
+    start: '0:00.8'
+    end: '0:03.3'
+    note: 흰 배경 스피커 아이콘 정지화면, 오디오 RMS 측정 결과 0:00.8 시작·0:01.0 피크(-16.9dB)·0:03.2 무음 종료 확인
+meaning: 실수·망함에 터지는 탄식
+explain: 스트리머 Taileons가 2024년에 녹음한 소리가 2025년 틱톡에서 퍼진 탄식 효과음. 실수하거나 망한 직후에 얹는다.
+meaning_en: A burst-out groan at a mistake or fail.
+emotion:
+- 망함
+- 실수
+use_when:
+- 실수한 장면 직후
+- 컵을 쏟아 노트북을 적실 뻔했을 때
+- 발표 중 말을 헛나가 실수했을 때
+- 문자를 엉뚱한 사람에게 잘못 보냈을 때
+use_when_en:
+- Right after a mistake
+- When you nearly drench your laptop with a spilled cup
+- When you slip up mid-presentation
+- When you text the wrong person
+avoid:
+- 진짜 심각한 사고·실수에 얹기
+- 학교·공모전 제출 영상(출처를 모르는 효과음)
+- 볼륨을 크게 틀어 음악을 덮기
+avoid_en:
+- Putting it over truly serious accidents or mistakes
+- School or contest submissions (sound effect of unverified source)
+- Playing it so loud it covers the music
+swap:
+  keep:
+  - 원음
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 릴스 전용(공모전·학교 제출 영상 금지). 효과음 크기 -12~-6dB, 폰 대역에서 들리는지 확인.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - Taileons
+  works:
+  - Juicy J 'Riley' 리믹스
+  situations:
+  - 실수
+  - 망함
+  - 죽음
+  - 탄식
+  - 실패
+  - 빗나감
+  - TikTok 편집
+  topic:
+  - 효과음
+  - 인터넷 문화
+  - 영어권 밈
+  find:
+  - 실수했을 때 소리
+  - 망했다는 탄식
+  - 한숨 효과음
+  - 허무한 소리
+  - 실패 효과음
+  - 아쉬운 탄식
+  - 망한 순간
+  - 뒷목 잡는 소리
+variants:
+- text: FAHH 효과음 재생됨;
+  note: 글 본문. 문제를 틀릴 때마다 머릿속에서 난다는 말
+  src: https://gall.dcinside.com/mgallery/board/view/?id=dshw&no=309105
+  best: true
+  text_en: The FAHH sound effect just played;
+  note_en: 'Post body: it plays in my head on every wrong answer'
+- text: 1 hour of silence occasionally broken by fahh
+  note: 유튜브 영상 제목, 1시간 무음 사이사이에 Fahh 소리를 넣은 장난 영상
+  src: https://www.youtube.com/watch?v=NqVD1dLieH4
+  note_en: 'YouTube title: 1-hour silence prank with Fahh sounds'
+- text: accuracy reenactment(정확도 재현) 영상에 fahh 효과음을 붙이는 편집
+  note: 2025-08~09 TikTok에서 축구·철권 영상에 효과음으로 반복 사용
+  src: https://knowyourmeme.com/memes/fahh
+  use: false
+- text: 캐릭터가 죽으면서 'Fahh' 하는 리액션 이미지
+  note: 이미지 매크로·리액션 이미지로도 퍼짐
+  src: https://knowyourmeme.com/memes/fahh
+  use: false

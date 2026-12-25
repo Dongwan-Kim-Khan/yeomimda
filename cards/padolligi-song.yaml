@@ -1,0 +1,117 @@
+id: padolligi-song
+name:
+  ko: 파돌리기송
+  en: Leekspin / Loituma Girl (Ievan Polkka)
+aliases:
+- Ievan Polkka
+- Leekspin
+- Loituma Girl
+- 레반 폴카
+kind: sound
+origin:
+  region: global
+  source: 핀란드 민요 〈Ievan Polkka〉 (로이투마 아카펠라) + 애니 〈블리치〉 2화
+  year: 2006
+  who: 이노우에 오리히메(캐릭터)·로이투마
+  line: null
+  look: 애니 캐릭터가 대파를 빙글빙글 돌리며 빠른 폴카 리듬에 맞춰 반복되는 장면
+  verified: checked
+  src: https://namu.wiki/w/Ievan%20Polkka
+  src2: https://knowyourmeme.com/memes/leekspin-loituma-girl
+fetch:
+  query:
+  - 파돌리기송 원본
+  - Ievan Polkka Loituma
+  - Leekspin
+  urls:
+  - url: https://www.youtube.com/watch?v=GCO62VNm67k
+    start: '0:00.0'
+    end: '0:07.0'
+    note: 애니 캐릭터가 대파를 돌리는 리크스핀 플래시와 'Ievan Polkka' 반복
+  local: null
+meaning: 대파 돌리는 장면에 붙은 경쾌한 핀란드 폴카 음악 밈
+explain: 핀란드 그룹 로이투마가 부른 〈Ievan Polkka〉에 애니 〈블리치〉 2화에서 이노우에 오리히메가 파를 돌리는 장면을 붙인 2006년 플래시 밈이다. 2007년 9월 Otomania가
+  올린 하츠네 미쿠 버전으로 파가 미쿠의 상징이 됐다. 단순한 동작을 무한 반복하며 멍하니 신나게 보여 줄 때 쓴다.
+meaning_en: A looping 2006 meme pairing Orihime from Bleach spinning a scallion with the Finnish quartet Loituma's
+  polka song, later popularized further by Hatsune Miku.
+emotion:
+- 신남
+- 중독
+- 엉뚱함
+use_when:
+- 같은 단순 작업을 몇 시간째 반복하는 브이로그를 빨리 감을 때
+- 주방에서 대파나 긴 채소를 들고 장난치는 짧은 영상을 찍을 때
+- 아무 생각 없이 기다리는 로딩 화면을 채울 때
+- 머릿속에 같은 리듬이 계속 맴도는 상황을 표현할 때
+use_when_en:
+- Speeding up a vlog clip of doing the same repetitive chore for hours
+- Filming a silly short clip waving a scallion in the kitchen
+- Filling an empty loading or waiting screen with mindless energy
+- Showing a catchy rhythm stuck on repeat in your head
+avoid:
+- 음원 저작권이 걸린 수익화·광고 영상
+- 진지한 뉴스·추모·사과 영상의 배경음
+avoid_en:
+- Monetized or commercial ad videos without music clearance
+- Background music for serious news, memorials, or apology videos
+swap:
+  keep:
+  - 빠른 폴카 리듬과 반복되는 회전 동작
+  change:
+  - 손에 들고 돌리는 물건이나 반복 작업
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 반복 컷을 리듬에 맞춰 0.5초 안팎으로 잘라 붙이면 잘 맞는다.
+  example:
+    situation: 마늘 까기와 파 썰기를 30분째 반복하는 타임랩스
+    text: 파돌리기송 리듬에 맞춰 4배속
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2006-05
+risk:
+  level: high
+  note: 노래와 애니메이션 둘 다 저작권이 있어 상업 영상이나 재업로드에 주의해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 로이투마
+  - 이노우에 오리히메
+  - 하츠네 미쿠
+  - Otomania
+  works:
+  - 블리치
+  - Ievan Polkka
+  situations:
+  - 반복 작업
+  - 대기
+  - 중독성
+  - 신남
+  see:
+  - 대파
+  - 회전
+  - 애니메이션 캐릭터
+  topic:
+  - 노래
+  - 애니·만화
+  - 영어권 밈
+  - 일본 밈
+  - 효과음
+  from:
+  - 블리치
+  - 핀란드 민요
+  - 니코니코 동화
+  find:
+  - 대파 돌리는 노래
+  - 핀란드 아카펠라 밈
+  - 하츠네 미쿠 파 노래
+  - 리크스핀

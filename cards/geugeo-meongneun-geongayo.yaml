@@ -1,0 +1,107 @@
+id: geugeo-meongneun-geongayo
+name:
+  ko: 그거 먹는 건가요?
+  en: Is That Something You Eat?
+aliases:
+- 그게 뭐죠 먹는 건가요
+- 그게 뭐예요 먹는 건가요
+kind: line
+origin:
+  region: kr
+  source: 한국 인터넷 관용어구
+  year: null
+  who: null
+  line: 그게 뭔가요? 먹는 건가요?
+  look: 모르는 개념이나 나에게 없는 것을 음식에 빗대어 되묻는 짧은 자막 문구
+  verified: web
+  src: https://namu.wiki/w/%EA%B7%B8%EA%B1%B0%20%EB%A8%B9%EB%8A%94%20%EA%B1%B4%EA%B0%80%EC%9A%94
+  src2: https://steemit.com/tasteem/@ejznsl/tasteem-3ceb06
+fetch:
+  query:
+  - 그거 먹는 건가요
+  - 그게 뭐죠 먹는 건가요
+  urls: []
+  local: null
+meaning: 관심 없거나 모르는 대상을 음식처럼 취급해 넘기는 표현
+explain: 모르거나 관심 없는 대상을 두고 '그게 뭔가요? 먹는 건가요?' 하고 되묻는 관용구다. 처음 보는 것을 먹을 것으로 아는 아이 같은 말투로, 남을 깎아내리거나 '연애? 먹는 건가요?'처럼
+  자학할 때도 쓴다. 나와 먼 이야기가 나왔을 때 시치미 떼며 쓴다.
+meaning_en: A playful Korean catchphrase pretending an unfamiliar or unattainable thing might be food, used for
+  sarcasm or self-deprecation.
+emotion:
+- 시치미
+- 자조
+- 무관심
+- 웃김
+use_when:
+- 친구들이 커플 기념일 이야기를 길게 할 때 솔로가 끼어들며 말할 때
+- 알바 시급 받고 저축·재테크 조언을 들었는데 남 일 같을 때
+- 개강 후 주말·여유 시간이 사라져 존재 자체를 잊었을 때
+- 헬스·식단 이야기를 듣고 모르는 척 딴청 피울 때
+use_when_en:
+- When single friends interrupt couples talking about anniversaries
+- When hearing investment advice while broke on a part-time wage
+- When free time vanishes during midterms like it never existed
+- When pretending not to know what dieting or cardio means
+avoid:
+- 진짜 정보가 필요한 질문에 성의 없는 답변으로 쓰기
+- 진지한 고민 상담 중인 상대의 이야기를 비꼬는 용도
+avoid_en:
+- Brushing off someone asking for genuine help or facts
+- Mocking a friend sharing a serious personal worry
+swap:
+  keep:
+  - '''○○? 그게 뭐죠?'' 질문'
+  - '''먹는 건가요?'' 반문'
+  change:
+  - 대상(연애·주말·다이어트·저축 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 상대의 말이 끝난 직후 0.3초 정적 뒤 멍한 표정 컷과 함께 흰 자막으로 띄운다.
+  example:
+    situation: 친구들이 다들 연애 상담을 시작했을 때
+    text: 연애? 그게 뭐죠? 먹는 건가요?
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 흔한 관용구라 자유롭게 써도 되고 저작권 걱정은 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 자학 개그
+  - 시치미
+  - 무관심
+  - 솔로 개그
+  see:
+  - 멍한 표정
+  - 물음표 자막
+  - 반문 말풍선
+  topic:
+  - 말투·대사
+  - 코미디
+  from:
+  - 인터넷 커뮤니티
+  find:
+  - 모르는 척 먹는 거냐고 묻기
+  - 여자친구 그게 뭐죠 밈
+  - 자학 개그 관용구
+  - 무관심 반어 질문
+variants:
+- text: 맛집? 그게 뭐에요? 먹는건가요..?
+  note: 스팀잇 맛집 리뷰 글 제목에 실제로 쓰인 변형
+  src: https://steemit.com/tasteem/@ejznsl/tasteem-3ceb06
+  text_en: A hot restaurant? What's that? Is it something you eat..?
+  note_en: Real usage in a Korean Steemit food review title.

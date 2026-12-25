@@ -1,0 +1,133 @@
+id: dicaprio-cheers
+name:
+  ko: 건배하는 디카프리오
+  en: Leonardo DiCaprio Cheers
+aliases:
+- 개츠비 건배
+- Great Gatsby Reaction
+- Leonardo DiCaprio Toast
+- 디카프리오 토스트
+kind: scene
+origin:
+  region: global
+  source: 영화 위대한 개츠비
+  year: 2013
+  who: 레오나르도 디카프리오
+  line: null
+  look: 턱시도 디카프리오가 불꽃놀이 앞에서 잔을 들어 건배
+  verified: checked
+  src: https://knowyourmeme.com/memes/leonardo-dicaprio-raising-a-glass
+  src2: https://knowyourmeme.com/memes/great-gatsby-reaction
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=2zHHkSu1br4
+    start: '1:05.0'
+    end: '1:14.5'
+    note: 'Movieclips(공식) — 위대한 개츠비(2013) 개츠비 첫 등장 클립 2:38: 불꽃 속 샴페인 잔 든 건배 샷 1:05~1:14(자막 ''그 미소는 드문 미소'' 1:07).'
+  - url: https://media.giphy.com/media/DfLwM9kttDFEQ/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Leonardo Dicaprio Cheers GIF'
+  local: null
+meaning: 축하·인정한다는 건배
+explain: 영화 〈위대한 개츠비〉에서 턱시도 차림의 디카프리오가 불꽃놀이 앞에서 잔을 드는 장면. 잘했다고 인정하거나 축하할 때 건배 짤로 쓴다.
+meaning_en: A toast to say 'well done' or 'congrats'.
+emotion:
+- 축하
+- 인정
+use_when:
+- 잘했다고 인정할 때
+- 축하 장면
+- 친구가 취업 최종 합격 소식을 알렸을 때
+- 동기가 장학금을 받았다고 자랑할 때
+- 룸메이트가 힘들게 만든 요리가 생각보다 훌륭할 때
+use_when_en:
+- Acknowledging someone did well
+- Celebration scenes
+- When a friend announces they got the job
+- When a classmate brags about winning a scholarship
+- When your roommate's hard-won dish turns out surprisingly great
+avoid:
+- 영화 원본 장면을 길게 쓰기(저작권)
+- 진짜 위로·애도가 필요한 상황에 건배로 얹기
+- 학교·공모전 제출용
+avoid_en:
+- Using a long original film scene (copyright)
+- Adding a toast where real comfort or mourning is needed
+- School or contest submissions
+swap:
+  keep:
+  - 잔 드는 동작
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 잘했다고 인정하는 컷 직후 잔 드는 동작을 박에 맞춘다. 소리 없음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권이 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 레오나르도 디카프리오
+  - 제이 개츠비
+  works:
+  - 위대한 개츠비(2013)
+  - Fergie 'A Little Party Never Killed Nobody (All We Got)'
+  situations:
+  - 축하
+  - 건배
+  - 인정
+  - 동의
+  - 파티
+  - 자축
+  - 빈정거림
+  see:
+  - 남자
+  - 턱시도
+  - 잔
+  - 불꽃놀이
+  - 건배
+  topic:
+  - 영화
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 위대한 개츠비
+  - 개츠비
+  find:
+  - 잔 들어 올리는 남자
+  - 불꽃놀이 앞 건배
+  - 축하할 때 짤
+  - 턱시도 입고 웃는 남자
+  - 건배하는 아저씨
+  - 인정한다는 건배
+  - 파티 장면
+  - 샴페인 든 남자
+variants:
+- text: 고양이 개츠비 🐱 사장냥이의 우아한 건배
+  note: 유튜브 쇼츠 제목 앞부분. 건배 장면을 고양이로 바꾼 패러디
+  src: https://www.youtube.com/shorts/tYmd0P9RZVc
+  best: true
+  text_en: Cat Gatsby 🐱 Boss cat's elegant toast
+  note_en: Start of a YouTube Shorts title; toast scene parodied with a cat
+- text: A little party never killed nobody.
+  note: 2013-05-24 건배 이미지에 붙은 문구(영화 OST 곡 제목)
+  src: https://knowyourmeme.com/memes/great-gatsby-reaction
+  note_en: 2013-05-24 caption on the toast image (a song from the film's soundtrack)
+- text: of course you can. / whispers old sport
+  note: 2013-05 Tumblr에서 'you can't repeat the past'에 건배 이미지로 답한 글, 100만 노트 이상
+  src: https://knowyourmeme.com/memes/great-gatsby-reaction
+  note_en: 'Know Your Meme: 2013-05 Tumblr toast-image reply post, 1M+ notes'

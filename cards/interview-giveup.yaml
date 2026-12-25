@@ -1,0 +1,131 @@
+id: interview-giveup
+name:
+  ko: 면접 포기하겠습니다 / 진행하겠습니다
+  en: null
+aliases:
+- 하겠습니다 안 하겠습니다
+- 하겠습니다 안 하겠습니다 밈
+- 면접 포기하겠습니다
+- 면접 진행하겠습니다
+- 포기하겠습니다 진행하겠습니다
+- 죄송합니다, 안 하겠습니다
+- 출근 안 하겠습니다
+kind: line
+origin:
+  region: kr
+  source: 면접 앞둔 지원자의 문자 캡처(X)
+  year: 2026
+  who: null
+  line: 죄송합니다 [면접] 포기하겠습니다.. / [면접]을 진행하겠습니다..
+  look: null
+  verified: web
+  src: https://letter.wepick.kr/post/26039
+fetch:
+  query:
+  - 면접 포기하겠습니다 밈
+  urls:
+  - url: https://www.instagram.com/reel/DcI_MMvTZye/
+    start: null
+    end: null
+    note: 인스타그램 — 면접을 앞둔 지원자가 회사에 보낸 '포기'와 '진행' 번복 문자 캡처(X)가 시초인 문구 밈(위픽 밈키피디아 2026-08-30). 영상 시각은 없음.
+  local: null
+meaning: 포기하겠다와 하겠다를 번갈아 보내는 갈팡질팡
+explain: 2026년 8월 무렵 X에 올라온, 면접을 앞둔 지원자가 1분 간격으로 포기와 진행을 번복한 문자 캡처에서 나왔다. '면접' 자리를 바꿔 쓰며, 결정을 못 내리고 마음이 오락가락할 때
+  쓴다.
+meaning_en: Text meme flip-flopping every minute between 'I'll drop the interview' and 'I'll go ahead'.
+emotion:
+- 갈등
+- 초조
+- 웃음
+use_when:
+- 헬스장 앞에서 들어갈까 집에 갈까를 세 번 바꿀 때
+- 장바구니에 담은 옷을 결제 직전에 뺐다 넣었다 할 때
+- 수강 포기 버튼 위에서 손가락이 왔다 갔다 할 때
+- 머리를 짧게 자르겠다고 예약해 놓고 취소와 재예약을 반복할 때
+use_when_en:
+- When you flip three times between the gym and home
+- When you keep removing and re-adding clothes at checkout
+- When your finger hovers over the drop-course button
+- When you book, cancel and rebook a short haircut
+avoid:
+- 진짜 면접 포기·취소를 가볍게 놀리는 용도
+- 두 문장 번갈기(1분 간격) 없이 한 줄만 쓰기
+- 실제 면접 일정을 문자 캡처처럼 지어내기
+avoid_en:
+- Using it to lightly tease a real dropped or canceled interview
+- Using just one line without the two sentences flip-flopping each minute
+- Faking a real interview schedule as a text-message screenshot
+swap:
+  keep:
+  - 두 문장 번갈기(1분 간격)
+  change:
+  - '[면접] 자리'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 두 줄. 두 문장을 한 박 간격으로 번갈아 띄워 갈팡질팡을 만든다. 소리 없음.
+  example:
+    situation: 새벽 2시 휴학 고민
+    text: 죄송합니다 휴학 포기하겠습니다.. / 휴학을 진행하겠습니다..
+    situation_en: 2 a.m., agonizing over taking a leave
+    text_en: Sorry, I'll give up the leave.. / I'll proceed with the leave..
+tts:
+  ok: true
+  read: 죄송합니다 / [면접] **포기하겠습니다**.. / (잠시 뒤) / [면접]을 / **진행하겠습니다**..
+era:
+  status: steady
+  ages:
+  - 20s
+  popular_since: 2026-08
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 위픽레터 밈키피디아(유경민, 2026-08-30)
+  - 듀오링고 코리아 계정
+  - 해커스 토익캠프
+  situations:
+  - 결정장애
+  - 번복
+  - 갈팡질팡
+  - 면접
+  - 시험
+  - 출근
+  - 휴가
+  - 번아웃
+  see:
+  - 문자
+  - 휴대폰
+  topic:
+  - 회사
+  - 스마트폰·메신저
+  - 말투·대사
+  from:
+  - 듀오링고
+  find:
+  - 면접 포기와 진행 반복
+  - 갈팡질팡 문자
+  - 1분마다 말 바꿈
+  - 면접 포기 문자
+  - 마음 바꾼 지원자
+  - 오락가락하는 사람
+  - 포기했다가 다시
+variants:
+- text: 8/30 토익 포기하겠습니다 → 토익 공부하겠습니다 → 토익 모의고사 pdf 풀겠습니다
+  note: 해커스 토익캠프 인스타 활용(댓글 남기면 PDF 링크 DM)
+  src: https://letter.wepick.kr/post/26039
+  text_en: 8/30 I'll give up TOEIC → I'll study TOEIC → I'll do the TOEIC mock test PDF
+  note_en: Hackers TOEIC Camp Instagram usage
+- text: 죄송합니다 [면접] 포기하겠습니다.. / 생각해보니 [면접]을 하겠습니다 진행하겠습니다..
+  note: '[ ]에 단어만 갈아 끼움. 이후 ''고민중입니다'' 등 핑퐁 반복'
+  src: https://letter.wepick.kr/post/26039
+  use: false
+- text: 운동 갈까 쉴까 / 배달 시킬까 참을까
+  note: 이 핑퐁 구조가 확장된 일상 고민 예
+  src: https://letter.wepick.kr/post/26039
+  use: false

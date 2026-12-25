@@ -1,0 +1,120 @@
+id: mitgo-sseuneun-san
+name:
+  ko: 믿고 쓰는 ○○산
+  en: '"Trusted ○○-made" (e.g. Real Madrid-made)'
+aliases:
+- 믿고 쓰는 레알산
+- 믿고 거르는 ○○산
+- 속고 쓰는 ○○산
+kind: format
+origin:
+  region: kr
+  source: 2004년 네이버 스포츠 MLB 카툰 "믿고 쓰는 도끼표" → 스포츠에서 확산
+  year: 2004
+  who: null
+  line: 믿고 쓰는 레알산
+  look: '"믿고 쓰는 + 출신지/출신 구단 + 산" 형태의 자막. 한 곳에서 나온 사람·물건이 늘 믿을 만하다는 칭찬.'
+  verified: web
+  src: https://namu.wiki/w/%EB%AF%BF%EA%B3%A0%20%EC%93%B0%EB%8A%94%20%E2%97%8B%E2%97%8B%EC%82%B0
+  src2: https://www.instiz.net/pt/3799594
+fetch:
+  query:
+  - 믿고 쓰는 레알산
+  - 믿고 쓰는 ○○산 유래
+  urls: []
+  local: null
+meaning: 어느 출신이면 믿을 만하다고 치켜세우는 말
+explain: 2004년 네이버 스포츠 MLB 카툰의 '믿고 쓰는 도끼표'에서 비롯해 스포츠로 퍼졌다. 레알 마드리드 출신 선수가 잘하면 '레알산'이라 부르는 식이다. 출신만 봐도 믿음이 가는 사람이나
+  물건을 칭찬할 때 쓴다.
+meaning_en: '''Trusted ___-made'' — praising anyone or anything from a reliable background.'
+emotion:
+- 신뢰
+- 칭찬
+- 웃김
+use_when:
+- 같은 고깃집 알바 출신이 새 가게에서 척척 일할 때
+- 방송부 출신 친구가 발표를 매끄럽게 해낼 때
+- 할머니 밭에서 온 고구마가 또 달 때
+- 취사병 출신 선배가 엠티에서 찌개를 끓일 때
+use_when_en:
+- When someone from your old restaurant job nails it at a new one
+- When the ex-broadcasting-club friend breezes through a talk
+- When sweet potatoes from Grandma's field are great again
+- When a former army cook makes stew on the club trip
+avoid:
+- 특정 지역·성별·출신을 비하하는 "믿고 거르는"
+avoid_en:
+- The 'skip anything ___-made' form that insults a region, gender or origin
+swap:
+  keep:
+  - '"믿고 쓰는 ○○산" 문형'
+  - 출신지를 뜻하는 "산"
+  change:
+  - ○○ 자리(학교·학과·지역)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 잘하는 장면을 먼저 보여 준 뒤 '믿고 쓰는 OO산' 도장을 화면 구석에 찍는다.
+  example:
+    situation: null
+    text: 믿고 쓰는 공대산 계산기
+    situation_en: null
+    text_en: A trusted engineering-school-made calculator
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 칭찬
+  - 출신
+  - 스포츠
+  - 브랜드
+  - 학교
+  topic:
+  - 줄임말·신조어
+  - 스포츠
+  - 쇼핑
+  find:
+  - 믿을 만한 출신
+  - 믿고 쓰는 출신지
+  - 특정 구단 출신 칭찬
+  - 출신지 자막
+  - 믿고 거르는 반대말
+  - 브랜드 칭찬 문구
+  - 스포츠 선수 칭찬
+  - 출신에 따른 신뢰
+variants:
+- text: 레알산은 확실히 좋네
+  note: 디시 브라이튼 갤러리 글 제목 — 레알 출신 영입 선수가 잘하자
+  src: https://gall.dcinside.com/mgallery/board/view/?id=brightonandhovefc&no=88058
+  best: true
+  text_en: 레알산 (Real Madrid-made) really is good
+  note_en: 'DC Brighton gallery title: an ex-Real signing playing well'
+- text: 믿고 거르는 XX산
+  note: 반대 표현
+  src: https://namu.wiki/w/%EB%AF%BF%EA%B3%A0%20%EC%93%B0%EB%8A%94%20%E2%97%8B%E2%97%8B%EC%82%B0
+  use: false
+- text: 믿고 쓰는 레알산
+  note: 인스티즈 게시글(2016-05-18) 제목
+  src: https://www.instiz.net/pt/3799594
+  use: false
+- text: 예로부터 믿쓰레라는말이있음 믿고쓰는레알산
+  note: 디시 첼시 갤러리 '레알은 첼시안만나면 고마운 존재들임' 글 본문 — '믿쓰레'로 줄여 부름
+  src: https://gall.dcinside.com/mgallery/board/view/?id=chel&no=4360784
+  text_en: 'There''s an old saying, 믿쓰레: trusted Real Madrid-made'
+  note_en: DC Inside Chelsea board post body; shortened to "믿쓰레"

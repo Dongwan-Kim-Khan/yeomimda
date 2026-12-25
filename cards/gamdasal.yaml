@@ -1,0 +1,116 @@
+id: gamdasal
+name:
+  ko: 감다살 (감다뒤 / 감다죽)
+  en: Gamdasal (Sense is alive / dead)
+aliases:
+- 감다살
+- 감다뒤
+- 감다죽
+- 감이 다 살았네
+- 감이 다 뒤졌네
+- 감이 다 죽었네
+kind: line
+origin:
+  region: kr
+  source: 트위치·인터넷 방송 채팅 / 커뮤니티
+  year: 2024
+  who: 인터넷 방송 시청자
+  line: 감다살
+  look: 3글자 단답 댓글/자막. 칭찬이면 '감다살', 순한 혹평이면 '감다죽', 거친 혹평이면 '감다뒤'.
+  verified: web
+  src: https://namu.wiki/w/%EA%B0%90%EB%8B%A4%EC%82%B4
+  src2: https://sinjoeo.kr/dict/%EA%B0%90%EB%8B%A4%EC%82%B4
+fetch:
+  query:
+  - 감다살 뜻
+  - 감다뒤 감다죽 뜻
+  urls: []
+  local: null
+meaning: 감이 다 살았다며 센스를 칭찬하는 말
+explain: '''감 다 살았네''의 줄임말로, 인터넷 방송 채팅에서 스트리머의 활약에 도배하던 말이 널리 퍼졌다. 반대는 ''감다죽''이나 더 거친 ''감다뒤''다. 누군가의 선택이나 결과물이 기막히게
+  맞아떨어졌을 때 쓴다.'
+meaning_en: '''Your sense is fully alive'': high praise for great taste'
+emotion:
+- 감탄
+- 칭찬
+- 실망
+- 유머
+use_when:
+- 친구가 고른 숨은 맛집이 첫입부터 성공했을 때
+- 알바 사장님이 가게 음악을 내 취향 저격으로 틀었을 때
+- 생일 선물로 딱 갖고 싶던 키보드를 받았을 때
+- 동아리 총무가 행사 포스터를 기막히게 뽑아 왔을 때
+use_when_en:
+- When a friend's hidden restaurant pick wins from the first bite
+- When your boss plays exactly your kind of music in the shop
+- When you get the very keyboard you wanted for your birthday
+- When the club treasurer turns in a killer event poster
+avoid: []
+swap:
+  keep:
+  - 3글자 리듬(감다살/감다죽/감다뒤)
+  change:
+  - 대상(연출, 기획, 코디 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 친구의 선택 결과가 드러나는 순간 화면을 멈추고 '감다살' 세 글자를 쾅 찍는다. 실패하는 컷은 '감다죽'으로 맞받는다.
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: '2024'
+risk:
+  level: low
+  note: '''감다뒤''에는 ''뒤졌네''라는 거친 말이 들어 있어서, 격식 있는 자막에는 ''감다죽''이 나아요.'
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 붕어빵 사장님 빅뱅노래 감다살
+  note: 디시 숲 주민 갤 글 제목, 붕어빵 가게가 튼 노래 센스 칭찬
+  src: https://gall.dcinside.com/mini/board/view/?id=soopjumin&no=224687
+  best: true
+  text_en: 'The fish-bread stall owner playing BIGBANG songs: 감다살 (great taste)'
+  note_en: DC gallery title praising a stall's song choice
+- text: 감다살
+  note: '신조어사전·나무위키: ''감 다 살았네''의 줄임. 기대 이상으로 센스 있을 때 채팅·댓글 도배.'
+  src: https://sinjoeo.kr/dict/%EA%B0%90%EB%8B%A4%EC%82%B4
+  use: false
+- text: 감다죽
+  note: '신조어사전·나무위키: ''감 다 죽었네''의 줄임. 감다뒤보다 수위를 낮춘 부정 반응.'
+  src: https://sinjoeo.kr/dict/%EA%B0%90%EB%8B%A4%EC%A3%BD
+  use: false
+- text: 감다뒤
+  note: '''감 다 뒤졌네''를 줄인 말. 거친 표현이라 ''감다죽'' 쪽이 순함'
+  src: https://sinjoeo.kr/dict/%EA%B0%90%EB%8B%A4%EB%92%A4
+  use: false
+- text: 20분만에 중대장 찍은건 ㄹㅇ 감다살 아니냐
+  note: 디시 케이팝 콘텐츠 갤 글 제목, 빠른 기획 칭찬
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kpopcontent&no=311413
+  text_en: Reaching company commander in 20 minutes is really 감다살 (great instincts), right?
+  note_en: DC K-pop content gallery title; praising fast planning
+- text: 감다살 호짱스킨 ㅋㅋ
+  note: 디시 게임 갤 글 제목, 새 캐릭터 스킨 디자인 칭찬
+  src: https://gall.dcinside.com/mgallery/board/view/?id=manariafriends&no=1004535
+  text_en: 감다살 (great taste) Ho-chan skin lol
+  note_en: DC Inside game board title praising a new character skin
+labels:
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 말투·대사
+  find:
+  - 센스 좋다 칭찬
+  - 감각 뛰어난 기획
+  - 댓글 칭찬 말
+  - 감이 살아있다
+  - 세 글자 칭찬 댓글
+  - 기획 잘했다
+  - 감 떨어졌다는 댓글
+  - 혹평 줄임말

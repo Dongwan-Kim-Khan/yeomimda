@@ -1,0 +1,127 @@
+id: to-be-continued-roundabout
+name:
+  ko: To Be Continued (죠죠 화살표)
+  en: To Be Continued (JoJo arrow)
+aliases:
+- 투 비 컨티뉴드
+- 죠죠 화살표
+- To Be Continued 밈
+- 죠죠 로운드어바웃 엔딩
+kind: scene
+origin:
+  region: global
+  source: 죠죠의 기묘한 모험 (TV 애니메이션) 에피소드 엔딩과 Yes의 〈Roundabout〉
+  year: 2012
+  who: 예스(Yes) — 노래 〈Roundabout〉
+  line: To Be Continued
+  look: 장면이 멈추고 흑백이 되며 화면 아래쪽에 'To Be Continued' 글자가 든 화살표가 나타난다
+  verified: checked
+  src: https://knowyourmeme.com/memes/to-be-continued
+  src2: https://namu.wiki/w/To%20Be%20Continued
+fetch:
+  query:
+  - 투 비 컨티뉴드 죠죠
+  - To Be Continued Roundabout
+  urls:
+  - url: https://www.youtube.com/watch?v=l3kdyR2deJM
+    start: '0:57.2'
+    end: '1:02.0'
+    note: 에피소드 마지막 장면이 멈추고 'To Be Continued' 화살표가 뜬 뒤 엔딩 노래가 시작되는 장면
+  local: null
+meaning: 절묘한 순간에 멈추고 '다음 편에 계속'
+explain: 애니메이션 〈죠죠의 기묘한 모험〉(2012)은 한 편이 끝나는 절묘한 순간에 화면을 멈추고 'To Be Continued' 화살표를 박은 뒤 예스의 〈Roundabout〉을 튼다. 뒤에
+  벌어질 일을 짐작하게 끊고 싶을 때 쓴다.
+meaning_en: Freeze the frame at the perfect moment and stamp "To Be Continued", leaving the aftermath to imagination.
+emotion:
+- 예고
+- 체념
+- 능청
+- 웃김
+use_when:
+- 친구가 마지막 남은 치킨 조각에 손을 뻗는 순간
+- 발표 중 노트북이 갑자기 꺼지려는 순간
+- 시험 종료 1분 전에 답안지 한 줄이 비어 있는 걸 알았을 때
+- 달리는 버스를 잡으려다 넘어지기 직전
+- 뜨거운 라면 국물을 한 번에 마시려는 순간
+use_when_en:
+- The moment a friend reaches for the last piece of chicken
+- The moment your laptop starts shutting down mid-presentation
+- When you notice one blank line on the answer sheet a minute before time is up
+- Right before you trip while chasing a bus
+- The moment you try to gulp down hot ramen broth
+avoid:
+- 다친 사람이 나오는 실제 사고 영상
+- 고인이 된 사람의 영상
+- 광고·공모전에 애니메이션 화면 그대로 쓰기
+avoid_en:
+- Real accident videos with injured people
+- Videos of someone who has died
+- Using the anime's footage as-is in ads or contests
+swap:
+  keep:
+  - 흑백으로 멈추는 화면
+  - 화살표와 노래 도입부
+  change:
+  - 멈추는 장면
+edit:
+  layout: hero
+  sec: 5.0
+  audio: original
+  note: 5초쯤, 원래 소리 그대로. 사고 직전 장면에서 흑백으로 멈추고 화살표를 박는다.
+  example:
+    situation: 친구가 마지막 남은 치킨 조각에 손을 뻗는 순간
+    text: To Be Continued
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2016
+risk:
+  level: high
+  note: 애니메이션과 노래라 저작권은 제작사와 음악 쪽에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 예스
+  works:
+  - 죠죠의 기묘한 모험
+  situations:
+  - 다음 편에 계속
+  - 망하기 직전
+  - 정지 화면
+  - 예고
+  see:
+  - 화살표
+  - 흑백 정지 화면
+  - 아래쪽 자막
+  topic:
+  - 애니·만화
+  - 효과음
+  - 영어권 밈
+  from:
+  - 죠죠의 기묘한 모험
+  find:
+  - 화면 멈추고 화살표 나오는 밈
+  - 흑백 정지 화면 다음 편에 계속
+  - 죠죠 엔딩 짤
+  - 투비컨티뉴드 화살표
+  - 곧 사고 나는 장면에 붙이는 문구
+variants:
+- text: 스펀지밥의 징징이 댑 춤 영상에 붙인 편집
+  note: 2016년 1월에 올라온, 처음 알려진 편집
+  src: https://knowyourmeme.com/memes/to-be-continued
+  text_en: An edit attaching the arrow to a Squidward dab video
+  note_en: The earliest known edit, from January 2016.
+  use: false
+- text: 모바일 게임 벽람항로의 자동 전투 경고 화면
+  note: 어뢰에 다가가는 장면에 화살표가 붙는 게임 속 패러디
+  src: https://namu.wiki/w/To%20Be%20Continued
+  text_en: The auto-battle warning screen of the mobile game Azur Lane
+  note_en: An in-game parody that adds the arrow right before a torpedo hits.
+  use: false

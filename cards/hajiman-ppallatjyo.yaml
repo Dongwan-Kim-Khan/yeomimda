@@ -1,0 +1,114 @@
+id: hajiman-ppallatjyo
+name:
+  ko: 하지만 빨랐죠
+  en: But I was fast, right?
+aliases:
+- 하지만 XX죠
+- 전 수학에 빠릅니다
+- 수학에 빠른 캡틴 아메리카
+kind: image
+origin:
+  region: kr
+  source: '〈어벤져스: 엔드게임〉·〈캡틴 아메리카: 윈터 솔져〉 장면 합성 짤'
+  year: 2019
+  who: 캡틴 아메리카 (캐릭터)
+  line: 하지만 빨랐죠
+  look: 엘리베이터 안의 캡틴 아메리카가 엉터리 곱셈 답을 낸 뒤 뻔뻔하게 웃고, 다음 컷에서 요원들에게 제압당하는 합성 만화
+  verified: web
+  src: https://namu.wiki/w/%ED%95%98%EC%A7%80%EB%A7%8C%20%EB%B9%A8%EB%9E%90%EC%A3%A0
+  src2: https://tali.kr/2493
+fetch:
+  query:
+  - 하지만 빨랐죠 캡틴 아메리카
+  - 전 수학에 빠릅니다 짤
+  urls: []
+  local: null
+meaning: 결과는 틀렸지만 속도 같은 한 가지만 내세워 합리화함
+explain: '영화 〈어벤져스: 엔드게임〉과 〈캡틴 아메리카: 윈터 솔져〉의 엘리베이터 장면을 이어 붙여 자막을 왜곡한 짤이다. ''전 수학에 빠릅니다''라며 750×1920에 터무니없는 답을 말하고는
+  ''하지만 빨랐죠''라고 우긴다. 결과는 엉망인데 속도나 시도만 강조하며 능청 떨 때 쓴다.'
+meaning_en: 'A mashup meme from Avengers: Endgame and Winter Soldier where Captain America defends a wildly wrong
+  answer by bragging about speed.'
+emotion:
+- 뻔뻔함
+- 황당함
+- 병맛
+- 웃김
+use_when:
+- 오탈자 투성이 보고서를 마감 하루 전에 미리 제출했을 때
+- 게임에서 목표는 못 깼지만 팀원 중 가장 먼저 달려가 죽었을 때
+- 암산 퀴즈에서 보기에 없는 숫자를 제일 먼저 외쳤을 때
+- 주문한 물건이 엉뚱한 색으로 왔는데 배송만 하루 만에 끝났을 때
+- AI가 틀린 답을 1초 만에 그럴듯하게 내놓았을 때
+use_when_en:
+- Submitting a typo-ridden report a full day before the deadline
+- Rushing in first during a game match and getting knocked out immediately
+- Shouting out a completely wrong answer first in a trivia round
+- Receiving the wrong color package—but with next-day delivery
+- When an AI confidently spits out a wrong answer in under a second
+avoid:
+- 실제 의료·안전 사고나 금전 피해가 발생한 심각한 실수
+- 진지한 공식 사과문이나 업무 평가 자리
+avoid_en:
+- Serious mistakes causing real safety hazards or financial loss
+- Formal apologies or performance reviews
+swap:
+  keep:
+  - 실패를 인정하면서도 부수 조건 하나를 콕 집는 반전
+  - '''하지만 ○○죠'' 말투'
+  change:
+  - 앞의 실패 내용과 뒤의 '빨랐죠' 자리 낱말
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 실패 장면을 먼저 보여 준 뒤 짧은 정적 후 '하지만 빨랐죠' 자막을 딱 띄우면 타격감이 좋다.
+  example:
+    situation: 요약본 5줄을 틀리게 적고 1분 만에 단톡방에 올렸을 때
+    text: 하지만 빨랐죠
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2019
+risk:
+  level: mid
+  note: 해외 영화 스틸을 합성한 짤이라 상업 영상에서는 원본 그림 대신 문구만 쓰는 편이 안전해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 캡틴 아메리카
+  works:
+  - '어벤져스: 엔드게임'
+  - '캡틴 아메리카: 윈터 솔져'
+  situations:
+  - 뻔뻔한 변명
+  - 실수
+  - 속도 강조
+  - 오답
+  - AI 환각
+  see:
+  - 엘리베이터 안 히어로
+  - 여러 컷 캡처
+  - 자막 합성
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 마블 영화 장면 합성
+  find:
+  - 캡틴 아메리카 암산 짤
+  - 750 곱하기 1920 밈
+  - 틀렸는데 빠르다는 짤
+  - 엘리베이터 자막 왜곡 밈
+variants:
+- text: 하지만 재미있었죠?
+  note: 게임 〈트릭컬 리바이브〉에서 패러디한 대사
+  src: https://namu.wiki/w/%ED%95%98%EC%A7%80%EB%A7%8C%20%EB%B9%A8%EB%9E%90%EC%A3%A0
+  text_en: But it was fun, right?
+  note_en: 'Parody line in the game Trickcal: Revive'

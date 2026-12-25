@@ -1,0 +1,132 @@
+id: adrian-explain-friend-group
+name:
+  ko: 에이드리언 (Adrian, Explain Our Friend Group)
+  en: Adrian, Explain Our Friend Group
+aliases:
+- Adrian 밈
+- Adrian, explain our friend group
+- We are Ohio
+- Only in Ohio
+- Fucking chaotic as shit
+- 에이드리언 효과음
+- Adrian 효과음
+kind: sound
+origin:
+  region: global
+  source: 2023-02-08 틱톡 원본(비공개 뒤 재업로드로 확산), 2025-08~09 영미권 유행
+  year: 2023
+  who: 틱톡 영상 속 두 친구
+  line: Adrian, explain our Friend group. (잠시 침묵) We are, Ohio. Made in Ohio. Only in Ohio, with a pinch of Florida
+    and Arkansas.
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/Adrian%2C%20Explain%20Our%20Friend%20Group
+  src2: null
+fetch:
+  query:
+  - Adrian explain our friend group
+  - 에이드리언 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=AhhIVtLXV64
+    start: '0:00.0'
+    end: '0:11.5'
+    note: '''Adrian explain our friend group (original video)'' 17초. 업로더가 원작자인지는 확인하지 못함.'
+  local: null
+meaning: 친구 무리를 설명하라는데 '오하이오'라고 답하는 영상
+explain: 2023년 틱톡에 올라온 영상에서 "Adrian, explain our friend group"이라고 묻자 잠깐 뜸을 들이고 오하이오라고 답한다. 2025년 8~9월 영미권에서 유행했고,
+  한국에서는 'Adrian' 부르는 소리가 주로 효과음이 됐다. 누가 바보 같은 말이나 행동을 했을 때 쓴다.
+meaning_en: A video where 'explain our friend group' gets the answer 'Ohio'; in Korea the 'Adrian' call is mostly
+  used as a sound effect for silly moments.
+emotion:
+- 웃음
+- 어이없음
+use_when:
+- 동아리가 뭐 하는 모임이냐는 질문에 아무도 제대로 대답 못 할 때
+- 팀플 조원이 발표 주제를 완전히 잘못 알고 있었을 때
+- 친구가 라면 물 대신 우유를 끓이고 있는 걸 봤을 때
+- 가족 단톡방 분위기를 한마디로 설명해 보라고 할 때
+use_when_en:
+- When nobody can properly explain what your club actually does
+- When a teammate turns out to have had the topic completely wrong
+- When you catch a friend boiling milk instead of water for ramen
+- When someone asks you to sum up your family group chat
+avoid:
+- '''Adrian'' 호출 타이밍이 어긋난 채로 쓰기(부르는 순간이 웃음 포인트)'
+- 영어 대사에 한국어 번역 자막 달기(원음 맛이 죽음)
+- 실제 친구 무리를 놀리거나 깎아내리는 답으로 쓰기
+avoid_en:
+- Mistiming the 'Adrian' call (the moment of calling is the joke)
+- Adding Korean subtitles to the English line (kills the original feel)
+- Using the answer to mock or put down a real friend group
+swap:
+  keep:
+  - '''Adrian'' 호출 타이밍'
+  change:
+  - 지역·소재 낱말
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎. 'Adrian' 부르는 소리를 질문 컷 첫 박에 맞추고 뒤 대사는 원음 그대로 짧게. 번역 자막 없이 내 장면 한 줄(친구 무리 소개)만 얹는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-08
+risk:
+  level: mid
+  note: 원본 영상과 소리를 그대로 쓰는 건 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 틱톡
+  - Only in Ohio 밈
+  - TheBoboPodcast(인터뷰)
+  situations:
+  - 친구 무리
+  - 어색함
+  - 바보 같은 말
+  - 브레인롯
+  - 오하이오
+  - 효과음
+  - 민망함
+  - 자기소개
+  see:
+  - 친구들
+  topic:
+  - 친구
+  - 효과음
+  - 영어권 밈
+  from:
+  - 틱톡
+  find:
+  - 친구 무리 설명
+  - 친구들 소개하는 질문
+  - 오하이오 밈
+  - 우리 친구들 이상함
+  - 친구 모임 설명
+  - 침묵 뒤 한마디
+variants:
+- text: Bro edited Adrians friend group 💀
+  note: 원본을 편집해 올린 틱톡 영상 캡션
+  src: https://knowyourmeme.com/memes/adrian-explain-our-friend-group-ohio-friend-group
+  best: true
+  note_en: TikTok caption on an edit of the original
+- text: Adrian (효과음만 따서 영상 끊는 용도)
+  note: 한국에서는 해외 밈 쇼츠에서 Adrian 부분이 효과음으로 쓰이고, 바보 같은 말·행동 뒤에 붙음
+  src: https://namu.wiki/w/Adrian,%20Explain%20Our%20Friend%20Group
+  use: false
+- text: We are, Ohio.
+  note: 본문 대사 첫 줄
+  src: https://namu.wiki/w/Adrian,%20Explain%20Our%20Friend%20Group
+  use: false
+- text: the world should've ended in 2012
+  note: 원본을 듀엣한 틱톡 영상 캡션
+  src: https://knowyourmeme.com/memes/adrian-explain-our-friend-group-ohio-friend-group
+  note_en: TikTok duet caption

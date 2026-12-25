@@ -1,0 +1,104 @@
+id: jiral-jappajyeotne
+name:
+  ko: 지랄하고 자빠졌네
+  en: Go to hell! (Tree with Deep Roots)
+aliases:
+- 세종 지랄하고 자빠졌네
+- 한석규 지랄하고 자빠졌네
+- 뿌리깊은 나무 욕
+kind: scene
+origin:
+  region: kr
+  source: 뿌리깊은 나무 (SBS 드라마) 15회
+  year: 2011
+  who: 이도(세종)(한석규 분)
+  line: 그것에 대한 과인의 답은... 지랄하고 자빠졌네! 이것이오.
+  look: 왕이 웃는 얼굴로 입을 크게 클로즈업하며 욕을 내뱉는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%A7%80%EB%9E%84%ED%95%98%EA%B3%A0%20%EC%9E%90%EB%B9%A0%EC%A1%8C%EB%84%A4
+  src2: https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0001660729
+fetch:
+  query:
+  - 뿌리깊은 나무 지랄하고 자빠졌네
+  urls:
+  - url: https://www.youtube.com/watch?v=QUSiq3NBrx0
+    start: '1:19.4'
+    end: '1:22.9'
+    note: SBS 스브스 Drama — 세종이 입 클로즈업으로 '지랄하고 자빠졌네'를 말하는 장면
+  local: null
+meaning: 점잖은 임금이 해맑게 내뱉는 욕설
+explain: SBS 드라마 〈뿌리깊은 나무〉 15회에서 세종이 협박에 답하며 한 말. 근엄한 임금이 웃으며 욕을 해서 화제가 됐다. 말도 안 되는 요구나 협박을 시원하게 거절할 때 쓴다.
+meaning_en: A refined king cheerfully cursing out a threat; used for flatly rejecting an unreasonable demand.
+emotion:
+- 거절
+- 비웃음
+- 사이다
+use_when:
+- 팀원이 '이번만 네가 다 해 줘'라고 부탁했을 때
+- 친구가 '이번에 수업 대신 출석 좀 해 줘'라며 졸랐을 때
+- 광고 전화가 '고객님께만 드리는 혜택'을 말했을 때
+- 전 애인이 '밥이나 먹자'고 연락했을 때
+use_when_en:
+- When a teammate asks you to do everything just this once
+- When a friend begs you to answer attendance for them
+- When a telemarketer offers a benefit 'just for you'
+- When an ex texts 'let's grab a meal'
+avoid:
+- 진지한 사과나 항의가 필요한 자리
+- 어른께 하는 말에 그대로 붙이기
+avoid_en:
+- Moments that call for a serious apology or complaint
+- Using it as a reply to an elder
+swap:
+  keep:
+  - 웃으며 내뱉는 말투
+  change:
+  - 거절하는 대상
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 3초 안팎, 원래 소리 그대로. 입 클로즈업부터 웃는 얼굴까지 끊지 않고 쓴다.
+  example:
+    situation: 팀원이 '이번만 네가 다 해 줘'라고 했을 때
+    text: 지랄하고 자빠졌네
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요. 욕설이 핵심인 대사예요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 한석규
+  works:
+  - 뿌리깊은 나무
+  situations:
+  - 거절
+  - 비웃음
+  - 협박
+  - 사이다
+  see:
+  - 입 클로즈업
+  - 수염
+  - 웃는 얼굴
+  - 임금
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 뿌리깊은 나무
+  find:
+  - 한석규 욕하는 장면
+  - 세종이 웃으며 욕함
+  - 입 클로즈업 수염 남자
+  - 뿌리깊은 나무 명대사
+  - 사극 욕 짤

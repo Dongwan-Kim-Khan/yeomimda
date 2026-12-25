@@ -1,0 +1,108 @@
+id: tell-me-dance
+name:
+  ko: 텔미 춤
+  en: Tell Me Dance (Wonder Girls)
+aliases:
+- 텔미댄스
+- 원더걸스 텔미
+kind: scene
+origin:
+  region: kr
+  source: 원더걸스 정규 1집 〈The Wonder Years〉 타이틀곡 〈Tell Me〉
+  year: 2007
+  who: 원더걸스
+  line: null
+  look: 복고풍 옷을 입은 원더걸스가 팔을 돌려 가슴 쪽으로 모으는 동작을 섞어 추는 디스코풍 안무
+  verified: checked
+  src: https://namu.wiki/w/Tell%20Me
+  src2: https://www.kakaocorp.com/page/detail/6119
+fetch:
+  query:
+  - Wonder Girls Tell Me JYP
+  - 원더걸스 텔미 춤
+  urls:
+  - url: https://www.youtube.com/watch?v=BlHv3BbBv6A
+    start: '1:23.2'
+    end: '1:28.5'
+    note: 흰 스튜디오에서 멤버들이 후렴에 맞춰 텔미 춤을 추는 장면
+  local: null
+meaning: 복고 디스코 리듬에 맞춘 2007년 대표 따라 하기 안무
+explain: 2007년 9월 발표된 원더걸스 〈Tell Me〉의 포인트 안무다. 박진영이 원더우먼의 팔찌 동작에서 실마리를 얻었고, 안무 지도 영상까지 인기를 끌며 다음 tv팟에만 2,500개가량의
+  관련 UCC가 올라왔다. 옛날 감성의 흥이나 단체 장기자랑 분위기를 띄울 때 쓴다.
+meaning_en: Wonder Girls' 2007 retro disco dance that sparked Korea's early viral UCC parody wave.
+emotion:
+- 추억
+- 흥
+- 신남
+use_when:
+- 2000년대 추억 이야기가 나온 모임에서 분위기를 띄울 때
+- 학창 시절 장기자랑이나 회식 댄스 에피소드를 꺼낼 때
+- 오랜만에 만난 친구들과 옛날 노래로 텐션을 올릴 때
+- 복고풍 콘셉트 사진이나 브이로그 배경을 꾸밀 때
+use_when_en:
+- When hyping up a hangout filled with 2000s nostalgia talk
+- When bringing up school talent-show or office-party dance stories
+- When boosting the mood with old-school hits alongside longtime friends
+- When framing a retro-themed vlog or throwback photo
+avoid:
+- 광고나 수익 영상에 원곡 음원·뮤비 무단 사용
+- 분위기가 무거운 시사·사건 영상
+avoid_en:
+- Using the original audio or MV in ads or monetized content without a license
+- Heavy news or serious incident videos
+swap:
+  keep:
+  - 복고풍 손목·어깨 동작
+  - 2000년대 UCC 감성
+  change:
+  - 추억 소환 대상이나 따라 추는 사람
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 후렴 팔찌 동작 2~3초에 자막으로 연도를 작게 넣으면 추억 느낌이 난다.
+  example:
+    situation: 회식 노래방에서 차장님이 2007년 18번을 고르며 일어났을 때
+    text: 그 시절 텔미 소환
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 음원과 뮤직비디오 저작권이 기획사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 원더걸스
+  - 박진영
+  - 소희
+  works:
+  - Tell Me
+  situations:
+  - 추억
+  - 레트로
+  - 장기자랑
+  - 단체 패러디
+  see:
+  - 복고 의상
+  - 팔찌 동작
+  - 디스코 안무
+  topic:
+  - 노래
+  - 아이돌
+  - 춤
+  from:
+  - Tell Me
+  find:
+  - 2007년 원더걸스 대표 춤
+  - 박진영 안무 지도 UCC
+  - 원더우먼 팔찌 동작 춤
+  - 전 국민 따라 추던 2007년 걸그룹 안무

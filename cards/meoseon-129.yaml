@@ -1,0 +1,124 @@
+id: meoseon-129
+name:
+  ko: 머선129
+  en: Meoseon 129 (What is going on?)
+aliases:
+- 머선 일이고
+- 머선일이고
+- 이게 머선129
+- 무슨 일이고
+kind: scene
+origin:
+  region: kr
+  source: tvN 〈신서유기 8〉·JTBC 〈아는 형님〉 244회
+  year: 2020
+  who: 강호동
+  line: 머선129
+  look: 강호동이 황당하고 어리둥절한 표정으로 카메라를 보며 '도대체 그게 머선 일이고'라고 말하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%8B%A0%EC%84%9C%EC%9C%A0%EA%B8%B0%208
+  src2: https://www.hsnews.co.kr/news/60109802-2b5f-4d21-ac33-74aac43130a8
+fetch:
+  query:
+  - 강호동 머선일이고
+  - 머선129 신서유기
+  urls:
+  - url: https://www.youtube.com/watch?v=Vk6a-1C5-rA
+    start: '2:11.2'
+    end: '2:13.7'
+    note: JTBC Entertainment — 〈아는 형님〉에서 강호동이 '도대체 그게 머선 일이고'라고 말하는 장면
+  local: null
+meaning: 뜻밖이거나 황당한 상황에서 쓰는 '이게 무슨 일이야?'
+explain: 경상도 사투리 '무슨 일이고'의 '일이고'를 숫자 129로 바꾼 말장난 표현이다. 2020년 예능에서 강호동이 자주 쓰고 〈신서유기 8〉 자막이 이를 짚어내며 크게 유행했고, 2021년
+  카카오TV 웹예능 제목으로도 쓰였다. 어이없거나 깜짝 놀란 일을 마주했을 때 쓴다.
+meaning_en: A playful pun turning the Gyeongsang dialect phrase 'what's going on?' ('meoseon il-igo') into numbers
+  '129,' popularized by Kang Ho-dong on TV variety shows.
+emotion:
+- 황당
+- 놀람
+- 당황
+- 궁금
+use_when:
+- 시험 전날 밤에 강의계획서 범위가 바뀐 공지를 봤을 때
+- 친구가 갑자기 상상도 못 한 엉뚱한 고백을 했을 때
+- 주식·코인 앱을 열었다가 예상 밖의 숫자를 봤을 때
+- 알바 출근했는데 예약이 평소의 세 배가 몰려 있을 때
+- 잘 되던 컴퓨터나 와이파이가 발표 직전에 멈췄을 때
+use_when_en:
+- Seeing a syllabus scope change posted the night before an exam
+- When a friend suddenly drops a bizarre, unexpected confession
+- Opening a stock app and seeing a shocking number
+- Arriving at a part-time shift to triple the usual reservations
+- When your laptop or Wi-Fi freezes right before a presentation
+avoid:
+- 인명 피해가 난 실제 사고·범죄 뉴스
+- 상업 광고나 공모전에 방송 장면 그대로 쓰기
+avoid_en:
+- News about real accidents or crimes involving casualties
+- Using the broadcast clip directly in commercial ads or contests
+swap:
+  keep:
+  - 무슨 일이고의 사투리 억양과 숫자 표기 129
+  change:
+  - 앞에 붙는 말(이게·음색·오늘·내 점수)
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 2.5초쯤, 원래 소리 그대로. 황당한 알림·화면 직후에 붙이거나 자막 '머선129'만 띄워도 된다.
+  example:
+    situation: 장바구니에 담아 둔 물건이 하루 만에 품절된 걸 봤을 때
+    text: 아니 이게 머선129
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2020
+risk:
+  level: high
+  note: 예능 방송 장면이라 저작권은 방송사에, 초상권은 출연자에게 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 강호동
+  works:
+  - 신서유기 8
+  - 아는 형님
+  - 머선129
+  situations:
+  - 황당
+  - 놀람
+  - 예상 밖
+  - 당황
+  - 사투리
+  see:
+  - 남자
+  - 모자
+  - 교실
+  - 자막
+  - 놀란 표정
+  topic:
+  - 예능
+  - 말투·대사
+  from:
+  - 신서유기 8
+  - 아는 형님
+  find:
+  - 이게 무슨 일이고 숫자
+  - 강호동 사투리 유행어
+  - 신서유기 자막 밈
+  - 황당할 때 쓰는 짤
+  - 머선일이고 클립
+variants:
+- text: 음색 머선129
+  note: 홍성신문 신조어 소개 기사에서 가수 노래를 칭찬할 때 쓴 예문
+  src: https://www.hsnews.co.kr/news/60109802-2b5f-4d21-ac33-74aac43130a8
+  text_en: That vocal tone, meoseon 129!
+  note_en: Example used in a Hongseong Shinmun slang article praising a singer's voice

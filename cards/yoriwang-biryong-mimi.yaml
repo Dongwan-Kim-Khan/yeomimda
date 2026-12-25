@@ -1,0 +1,120 @@
+id: yoriwang-biryong-mimi
+name:
+  ko: 요리왕 비룡 맛 연출 (미미, 빛 번쩍)
+  en: Cooking Master Boy's over-the-top taste reaction
+aliases:
+- 요리왕 비룡 누룽지탕 리액션
+- 요리왕 비룡 맛 리액션
+- 미미 지복 연출
+- 먹으면 우주로 날아가는 짤
+kind: scene
+origin:
+  region: kr
+  source: 요리왕 비룡 (애니메이션) 17화 '전설의 누룽지탕'
+  year: 1997
+  who: 심사하는 요리사
+  line: null
+  look: 음식을 맛본 요리사의 몸에 번개가 치고 은하수 위를 날다가 분홍빛으로 터지는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%9A%94%EB%A6%AC%EC%99%95%20%EB%B9%84%EB%A3%A1
+  src2: https://blog.naver.com/global-ai-world/224227312832
+fetch:
+  query:
+  - 요리왕 비룡 누룽지탕 리액션
+  urls:
+  - url: https://www.youtube.com/watch?v=cUQ7qplkxKU
+    start: '0:33.3'
+    end: '0:41.0'
+    note: 요리사가 누룽지탕을 먹고 번개와 은하수를 지나 분홍빛으로 터지는 장면
+  local: null
+meaning: 맛있다는 걸 우주 규모로 부풀린 리액션
+explain: 애니메이션 〈요리왕 비룡〉 17화에서 요리사가 전설의 누룽지탕을 먹고 은하수 너머로 날아가 분홍빛 빛으로 터지는 장면이다. 음식을 먹고 '美味'나 '至福' 같은 한자가 뜨며 크게 기뻐하는
+  연출의 원조로 불린다. 별것 아닌 음식이 엄청나게 맛있을 때 쓴다.
+meaning_en: A cook tastes a legendary dish and is blasted through space in a burst of light, used to blow up how
+  good something tastes.
+emotion:
+- 감탄
+- 과장
+- 행복
+use_when:
+- 학식에서 오랜만에 맛있는 돈까스가 나왔을 때
+- 시험 끝나고 먹는 첫 치킨 한 입
+- 편의점 신상 과자가 생각보다 맛있을 때
+- 자취방에서 끓인 라면이 유난히 잘 됐을 때
+- 엄마가 보내 준 반찬을 열었을 때
+use_when_en:
+- When the cafeteria finally serves a really good pork cutlet
+- The first bite of chicken after exams
+- When a new convenience-store snack is better than expected
+- When your instant noodles turn out unusually well
+- Opening the side dishes your mom sent
+avoid:
+- 진짜 맛없는 음식에 반어로 쓸 때 설명 없이 올리기
+- 광고·공모전에 애니메이션 원본 장면 쓰기
+- 실제 식품 안전 문제를 다루는 영상
+avoid_en:
+- Posting it ironically over bad food with no hint of the joke
+- Using the original anime clip in ads or contests
+- Videos about real food-safety problems
+swap:
+  keep:
+  - 먹는 순간에서 우주로 이어지는 흐름
+  - 번쩍하는 마무리
+  change:
+  - 먹는 음식과 먹는 사람
+edit:
+  layout: hero
+  sec: 7.5
+  audio: original
+  note: 7초쯤, 원래 소리 그대로. 앞에 음식을 한 입 먹는 장면을 붙이고 번개가 치는 순간 자른다.
+  example:
+    situation: 학식 돈까스가 예상보다 맛있을 때
+    text: (먹고 나서 번쩍) 美味
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션 원본이라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 비룡
+  works:
+  - 요리왕 비룡
+  situations:
+  - 맛있음
+  - 감탄
+  - 과장
+  - 먹방
+  see:
+  - 우주
+  - 은하수
+  - 번개
+  - 분홍 빛
+  - 요리사
+  topic:
+  - 애니·만화
+  - 표정 짤
+  from:
+  - 요리왕 비룡
+  find:
+  - 먹고 우주로 날아가는 애니
+  - 맛있어서 빛 터지는 짤
+  - 누룽지탕 리액션
+  - 미미 지복 한자 연출
+  - 음식 먹고 과장된 리액션 애니
+variants:
+- text: 至福 (지복)
+  note: 먹고 '美味'나 '至福' 같은 한자가 뜨며 기뻐하는 장면은 이 연출을 흉내 낸 것
+  src: https://namu.wiki/w/%EC%9A%94%EB%A6%AC%EC%99%95%20%EB%B9%84%EB%A3%A1
+  text_en: 至福 (supreme bliss)
+  note_en: Scenes where characters like 美味 or 至福 flash after eating are parodies of this reaction.

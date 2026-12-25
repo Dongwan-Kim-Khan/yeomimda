@@ -1,0 +1,119 @@
+id: chagall-meme
+name:
+  ko: 샤갈
+  en: null
+aliases:
+- 쌰갈
+- 샤갈이네
+- 여루어
+- 여단오 샤갈
+- TTS 샤갈
+kind: line
+origin:
+  region: kr
+  source: 한중 커플 유튜버 '여단오'의 여루 말투 '여루어'에서 유래(화가 샤갈과 무관)
+  note: 여루가 불쾌할 때 비속어를 순화해 '쌰갈'이라고 한 것이 유행어가 되고 다른 콘텐츠로 퍼짐.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/18
+fetch:
+  query:
+  - 샤갈
+  urls: []
+  local: null
+meaning: 거친 욕 대신 내뱉는 감탄사
+explain: 화가 샤갈과는 상관없다. 한중 커플 유튜브 '여단오'의 중국인 남자친구 여루가 욕을 순하게 돌려 '쌰갈'이라 한 말투가 2026년 초 퍼진 것이다. 화나고 어이없을 때도 쓰고, 멋진 장면에
+  놀랄 때도 쓴다.
+meaning_en: '''Shagal'' — a softened stand-in for a common Korean swear word, from a Korean–international couple
+  YouTuber''s content.'
+emotion:
+- 순한 욕
+- 감탄
+use_when:
+- 손이 미끄러져 휴대폰이 바닥에 떨어질 때
+- 버스가 눈앞에서 떠나 버릴 때
+- 게임 마지막 순간에 역전당했을 때
+- 꿈같은 노을을 보고 감탄이 터질 때
+use_when_en:
+- When your phone slips and hits the floor
+- When the bus pulls away right in front of you
+- When you get overturned at the last moment of a game
+- When a dreamy sunset makes you gasp
+avoid:
+- 욕설 순화 표현이라 공식·어린이·학교 자리에 쓰기
+- 원작 국제커플 유튜버를 놀리는 연출
+- 화가 샤갈 이야기와 혼동되게 쓰기
+avoid_en:
+- Formal, kids' or school settings (it's a softened swear word)
+- Staging it to make fun of the original couple YouTubers
+- Using it so it gets confused with the painter Chagall
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 일이 터지는 순간 화면을 멈추고 높은 AI 목소리의 '샤갈!'과 큰 글자를 동시에 넣는다.
+  example:
+    situation: 시험지 받자마자
+    text: 샤갈
+    situation_en: The moment I get the exam paper
+    text_en: 샤갈 (softened swear)
+tts:
+  ok: true
+  read: '**샤갈**~!'
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-1
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 여루
+  - 여단오
+  works:
+  - 여단오(한중 국제커플 유튜브 채널)
+  - 마르크 샤갈 나무위키 문서(감탄사 유행 언급)
+  situations:
+  - 감탄
+  - 당황
+  - 화남
+  - 몽환적인 사진
+  - 순화어
+  - 유튜브 쇼츠
+  - 어이없음
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 여단오
+  find:
+  - 욕을 순화한 감탄사
+  - 화가 이름 감탄사
+  - 놀랐을 때 외치는 말
+  - 국제커플 유튜버
+  - 순화된 욕
+  - 샤갈 하고 소리침
+variants:
+- text: 난 있었는데 없어졌다 샤갈
+  note: 인스티즈 글, 생일 같이 보낼 친구 얘기
+  text_en: I had one, but not anymore, chagal
+  note_en: Instiz post about having a friend to spend birthdays with
+  src: https://www.instiz.net/name/65586545
+  best: true
+- text: 밤샘동안 넷플릭스 보려했는데 비번 까먹었어요! 샤갈!!
+  note: 로스트아크 인벤 글, 비밀번호를 잊은 밤
+  text_en: I was going to binge Netflix all night but I forgot the password! Chagal!!
+  note_en: Lost Ark Inven post on a night of a forgotten password
+  src: https://www.inven.co.kr/board/lostark/6271/3202273

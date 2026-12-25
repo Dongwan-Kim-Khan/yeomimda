@@ -1,0 +1,108 @@
+id: gungmin-chejo
+name:
+  ko: 국민체조
+  en: National Calisthenics (Gungmin Chejo)
+aliases:
+- 국민체조 시작
+- 국민체조 구령
+kind: sound
+origin:
+  region: kr
+  source: 대한민국 정부 보급 국민체조 (1977)
+  year: 1977
+  who: 유근림(고안·구령), 김희조(작곡)
+  line: 구욱민체조오, 시이~작!
+  look: 실내 체육관 태극기 앞에서 흰 티셔츠를 입은 국가대표 선수들이 구령에 맞춰 맨손체조를 하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EA%B5%AD%EB%AF%BC%EC%B2%B4%EC%A1%B0
+  src2: https://www.joongang.co.kr/article/25320755
+fetch:
+  query:
+  - 국민체조 시작 구령
+  - 국민체조 음악
+  urls:
+  - url: https://www.youtube.com/watch?v=h66Ua2mYbRk
+    start: '0:23.4'
+    end: '0:31.0'
+    note: 시작 구령과 함께 첫 번째 숨쉬기 동작을 시연하는 장면
+  local: null
+meaning: 듣기만 해도 몸이 먼저 반응하는 국민 체조 구령과 행진곡
+explain: 1977년 3월 보급된 대한민국 맨손체조다. 유근림 교수가 12개 동작과 특유의 구령을 맡았고 김희조가 행진곡풍 음악을 만들었다. 오랜 세월 학교 운동회와 체육 시간에 쓰여 구령만 들어도
+  팔이 올라가는 추억의 소리라, 뻣뻣한 몸을 풀거나 딱딱한 단체 행동을 놀릴 때 쓴다.
+meaning_en: Korea's 1977 national calisthenics soundtrack and stern voice commands that trigger instant muscle memory
+  for generations.
+emotion:
+- 추억
+- 익숙함
+- 웃김
+use_when:
+- 밤새 과제하다 뻐근한 어깨를 돌리며 자리에서 일어날 때
+- 직장 점심시간 뒤 의자에 앉아 뻣뻣하게 스트레칭할 때
+- 운동 전 준비운동만 지나치게 진지하게 할 때
+- 친구들과 오래된 초등학교 운동회 추억을 꺼낼 때
+use_when_en:
+- When rolling your stiff shoulders after pulling an all-nighter on homework
+- When doing awkward desk stretches right after an office lunch
+- When taking pre-workout warmups way too seriously
+- When reminiscing about elementary-school field days with friends
+avoid:
+- 원본 음원이나 교육 영상을 상업 광고에 무단 삽입
+- 실제 부상이나 재활 치료가 필요한 상황
+avoid_en:
+- Using the original audio or instructional video in ads without permission
+- Actual injury recovery or medical rehab situations
+swap:
+  keep:
+  - 늘어지는 시작 구령 톤
+  - 행진곡풍 리듬
+  change:
+  - 체조로 푸는 피곤한 상황
+edit:
+  layout: audio_only
+  sec: 7.5
+  audio: original
+  note: 도입 구령 2~3초만 기지개·스트레칭 장면에 얹으면 설명 없이도 웃기다.
+  example:
+    situation: 시험기간 책상에 5시간 앉아 있다 일어나 기지개를 켤 때
+    text: 국민체조 시~작!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 음악과 구령 녹음물·교육 영상의 이용 허락 여부를 먼저 확인해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 유근림
+  - 김희조
+  works:
+  - 국민체조
+  situations:
+  - 스트레칭
+  - 아침 기상
+  - 단체 행동
+  - 추억
+  see:
+  - 운동장
+  - 단체 체조
+  - 준비운동
+  topic:
+  - 건강·운동
+  - 학교
+  - 효과음
+  from:
+  - 국민체조
+  find:
+  - 운동회 준비운동 구령
+  - 1977년 한국 체조 음악
+  - 듣기만 해도 팔 올라가는 구령
+  - 초등학교 아침 체조 노래

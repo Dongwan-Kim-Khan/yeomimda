@@ -1,0 +1,109 @@
+id: donghak-gaemi
+name:
+  ko: 동학개미
+  en: Donghak Ants (Retail stock investors)
+aliases:
+- 동학개미운동
+kind: line
+origin:
+  region: kr
+  source: 2020년 국내 주식시장 신조어·언론 보도
+  year: 2020
+  who: null
+  line: 동학개미
+  look: 폭락한 한국 주식을 개인 투자자들이 대거 사들여 떠받치는 모습을 빗댄 말
+  verified: web
+  src: https://www.hani.co.kr/arti/economy/finance/976027.html
+  src2: https://www.joongang.co.kr/article/23844321
+fetch:
+  query:
+  - 동학개미운동 2020 코스피
+  urls: []
+  local: null
+meaning: 외국인 매도에 맞서 국내 주식을 사들인 개인 투자자
+explain: 2020년 코로나19 여파로 3월 코스피가 1450선까지 급락했을 때, 외국인이 쏟아 낸 매도 물량을 개인 투자자들이 받아 내며 지수 반등을 이끈 현상을 동학농민운동에 빗댄 말이다. 한국거래소
+  2020년 증시 10대 뉴스에도 올랐고, 개인의 국내 주식 투자를 가리킬 때 쓴다.
+meaning_en: A 2020 Korean stock market coinage comparing retail investors buying up foreign sell-offs during the
+  COVID crash to the 19th-century Donghak movement.
+emotion:
+- 자부심
+- 투지
+- 웃픔
+use_when:
+- 하락장 날 친구들과 단톡방에서 각자 산 종목 수익률을 나눌 때
+- 아르바이트비나 첫 월급으로 국내 대형주 한 주를 처음 샀을 때
+- 경제 뉴스 요약 영상에서 2020년 증시 열풍을 되짚어 줄 때
+- 주식 계좌가 파란불인데도 버티며 서로 응원할 때
+use_when_en:
+- Comparing portfolios with friends in a chat on a red market day
+- Buying your very first share of a Korean blue-chip stock with part-time pay
+- Recapping the 2020 retail investing boom in a finance video
+- Cheering each other on while holding through a market dip
+avoid:
+- 특정 종목 매수를 권유하거나 수익을 보장하는 듯한 투자 리딩
+- 실제 역사 사건인 동학농민운동을 가볍게 깎아내리는 표현
+avoid_en:
+- Touting specific stock picks or implying guaranteed returns
+- Trivializing the actual historical Donghak Peasant Revolution
+swap:
+  keep:
+  - 개인 투자자 '개미'와 '동학'의 조합
+  change:
+  - 투자하는 시장이나 성향(스마트·빚 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 주식 차트 그래픽 위에 가볍게 얹고, 실제 투자 조언이 아니라는 점을 분명히 한다.
+  example:
+    situation: 외국인이 파는 날 첫 월급으로 국내 주식을 매수했을 때
+    text: 오늘부터 나도 동학개미다
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2020-03
+risk:
+  level: low
+  note: 시사·경제 신조어라 저작권 부담 없이 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 주식 투자
+  - 하락장 매수
+  - 개인 투자자
+  - 2020년 증시
+  see:
+  - 주식 차트
+  - 글자
+  topic:
+  - 경제·주식
+  - 돈
+  - 뉴스
+  - 줄임말·신조어
+  from:
+  - 국내 주식시장
+  find:
+  - 코로나 폭락장 개인 투자자
+  - 국장 개미 별명
+  - 동학농민운동 빗댄 주식 말
+  - 2020년 증시 열풍
+variants:
+- text: 스마트 개미
+  note: 중앙일보 칼럼에서 학습·정보 공유로 성장한 개인 투자자를 긍정적으로 부른 표현
+  src: https://www.joongang.co.kr/article/23844321
+  text_en: Smart ants
+  note_en: A positive label used in JoongAng Ilbo for retail investors who study and share market info.
+- text: 빚 개미
+  note: 중앙일보 칼럼에서 신용융자로 무리하게 투자하는 위험을 짚은 표현
+  src: https://www.joongang.co.kr/article/23844321
+  text_en: Debt ants
+  note_en: A cautionary term from the same column for investors over-leveraging with borrowed money.

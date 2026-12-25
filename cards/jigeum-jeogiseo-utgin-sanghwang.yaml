@@ -1,0 +1,114 @@
+id: jigeum-jeogiseo-utgin-sanghwang
+name:
+  ko: 지금 저기서 웃긴 상황이 뭐가 있어? 한 개도 없어
+  en: What's funny over there? Not a single thing (Hong Jin-kyung)
+aliases:
+- 저기서 웃긴 상황
+- 홍진경 웃긴 상황
+kind: scene
+origin:
+  region: kr
+  source: 넷플릭스 '솔로지옥4' 패널 홍진경이 출연자 행동을 보고 진지한 얼굴로 한 말. 환한 모스키노 스마일 니트와 극강의 표정 대비
+  year: 2025
+  who: 홍진경
+  line: 지금 저기서 웃긴 상황이 뭐가 있어? 한 개도 없어.
+  look: 스마일리 니트를 입고 있는데 표정은 정색한 홍진경. 진지할 때 쓰는 짤.
+  verified: web
+  src: https://maily.so/trendaword/posts/e9o02veqz8w
+  src2: https://gogumafarm.kr/x%ed%8a%b8%ec%9c%84%ed%84%b0%ec%97%90%ec%84%9c-%eb%82%9c%eb%a6%ac-%eb%82%9c-%eb%b0%88-%eb%82%89%ec%97%ac%ec%98%a4%ea%b1%b0%eb%9d%bc-%ec%b5%9c%ec%8b%a0-%eb%b0%88%eb%b6%80%ed%84%b0-%ed%8a%b8%eb%a0%8c/
+fetch:
+  query:
+  - 지금 저기서 웃긴 상황이 뭐가 있어 홍진경
+  - 솔로지옥4 홍진경 웃긴 상황
+  urls: []
+  local: null
+meaning: 남들은 웃어도 하나도 안 웃기다는 정색
+explain: 2025년 2월 무렵 넷플릭스 '솔로지옥4'에서 패널 홍진경이 진지한 얼굴로 한 말이다. 웃는 얼굴이 그려진 니트와 정색한 표정의 대비가 웃음을 샀다. 도무지 웃음이 안 나는 상황에서
+  쓴다.
+meaning_en: Hong Jin-kyung's straight-faced 'What's funny over there? Not a single thing' — when everyone laughs
+  but you don't.
+emotion:
+- 정색
+- 냉소
+- 웃김
+use_when:
+- 연휴 마지막 밤에 동생 혼자 깔깔거리고 있을 때
+- 내 흑역사 영상을 틀어 놓고 친구들이 뒤집어질 때
+- 월급날 통장이 스치듯 비었는데 동료가 농담할 때
+- 조장이 연락 두절인데 조원이 웃긴 짤을 올릴 때
+use_when_en:
+- When your sibling cackles on the last night of the holiday
+- When friends howl at your most embarrassing video
+- When payday money vanishes and a coworker cracks a joke
+- When the leader vanishes and a teammate posts a funny meme
+avoid:
+- 출연자 얼굴 캡처
+avoid_en:
+- Screenshots of the cast's faces
+swap:
+  keep:
+  - '''웃긴 상황이 뭐가 있어? 한 개도 없어'' 문장'
+  - 정색한 표정 대비
+  change:
+  - 앞 맥락(출근해서, 휴일 끝나고)
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 다들 웃는 컷에서 소리를 뚝 끊고 무표정한 얼굴을 당겨 잡은 뒤 대사를 두 줄로 올린다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-02
+risk:
+  level: high
+  note: 넷플릭스 예능 화면이고 실제 출연자 얼굴이 나와요. 말투만 쓰거나 직접 연기하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 홍진경
+  works:
+  - 솔로지옥4(Netflix)
+  situations:
+  - 정색
+  - 썰렁
+  - 냉소
+  - 예능
+  - 웃기지 않다
+  see:
+  - 스마일 니트
+  - 홍진경
+  - 정색
+  topic:
+  - 예능
+  - 표정 짤
+  - 말투·대사
+  from:
+  - 솔로지옥
+  - 넷플릭스
+  find:
+  - 안 웃긴데 웃는 사람들
+  - 정색한 얼굴
+  - 스마일 옷 입고 진지
+  - 웃기지 않을 때
+  - 반응이 다를 때
+  - 연애 예능 패널
+  - 한 개도 없어
+variants:
+- text: 휴일 끝나고 웃긴 상황이 뭐가 있어
+  note: 뉴스레터 트렌드어워드에 독자가 보낸 문장
+  src: https://maily.so/trendaword/posts/e9o02veqz8w
+  best: true
+  text_en: The holiday's over, what's funny about that?
+  note_en: Reader's sentence in Trend A Word's usage section
+- text: 출근해서 웃긴 상황이 뭐가 있어
+  note: 뉴스레터 트렌드어워드 375호에 실린 예
+  src: https://maily.so/trendaword/posts/e9o02veqz8w
+  text_en: What's funny about coming to work
+  note_en: Usage example from Trend A Word no. 375

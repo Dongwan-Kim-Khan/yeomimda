@@ -1,0 +1,152 @@
+id: take-the-l
+name:
+  ko: L을 가져가
+  en: null
+aliases:
+- Take The L
+- 권루트 챌린지
+- L을 가져가 챌린지
+- L을 가져가세요
+- 애를 가져가
+- 뇌를 가져가
+- 측면 대 측면
+- 크림치즈 허니
+kind: scene
+origin:
+  region: global
+  source: 포트나이트 이모트, 그리에즈만 골 세리머니(2018), 권루트 챌린지
+  year: 2018
+  who: 권루트(챌린지)
+  line: L을 가져가(애를 가져가로 들리기도)
+  look: 엄지·검지 L자를 이마에 대고 좌우로 점프
+  verified: checked
+  src: https://www.careet.net/2008
+  src2: https://namu.wiki/w/L%EC%9D%84%20%EA%B0%80%EC%A0%B8%EA%B0%80
+fetch:
+  query:
+  - L을 가져가 권루트
+  - Take the L Fortnite emote
+  urls:
+  - url: https://www.youtube.com/watch?v=2AJ3feqTn1w
+    start: '0:00.0'
+    end: '0:07.5'
+    note: 포트나이트 'Take The L' 원본 이모트(이마에 L자 손동작을 대고 좌우로 점프하는 춤, 166만 회). 권루트 'L을 가져가' 한국 챌린지 애니메이션 버전은 TQcccG4z5Yw(0:00.0~0:08.5)에서도
+      확인
+  local: null
+meaning: 졌음을 인정하라며 약 올리는 춤과 말
+explain: '''패배를 받아들여라''라는 Take the L을 포트나이트가 춤 동작으로 만든 것이다. 손으로 L자를 만들어 머리에 대고 뛴다. 2026년 권루트가 외친 영상이 챌린지로 번졌고, 이긴
+  쪽이 진 사람을 놀릴 때 쓴다.'
+meaning_en: '''Take the L'': the Fortnite emote and chant for telling someone to accept their loss.'
+emotion:
+- 도발
+- 놀림
+- 중독
+use_when:
+- 축구 게임에서 역전골을 넣고 친구 앞에서 뛰어다닐 때
+- 사다리 타기에 걸려 커피를 사게 된 선배를 놀릴 때
+- 보드게임에서 동생을 파산시키고 신나게 춤출 때
+- 수강 신청 내기에서 나만 성공하고 친구가 실패했을 때
+use_when_en:
+- When you score a comeback goal and hop around your friend
+- When a senior loses the draw and must buy coffee
+- When you bankrupt your sibling in a board game
+- When only you win the course registration race
+avoid:
+- 실제 패배·불행을 조롱하는 쪽으로 쓰기
+- 게임 클립 원본을 크게 쓰기(저작권)
+- 이모트 동작 없이 글자만 쓰기
+avoid_en:
+- Using it to mock real defeat or misfortune
+- Using the original game clip large (copyright)
+- Using only text without the emote move
+swap:
+  keep:
+  - L 손동작
+  - 좌우 호핑
+  change:
+  - 패배 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 졌다·실패한 컷에 L자 손동작과 좌우 점프를 박에 맞춘다. 직접 재현하고 게임 클립은 쓰지 않는다. 원음 또는 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-10
+risk:
+  level: mid
+  note: 이모트 동작은 안전하지만 게임 클립에는 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 권루트
+  - 행복한피자빵
+  - 앙투안 그리즈만
+  - 몬더그린
+  works:
+  - 포트나이트(Take The L 이모트, 2018)
+  - 로블록스 RIVALS
+  - Criss Cross 이모트(포트나이트)
+  - Peanut Butter Jelly Time
+  - 하츠네 미쿠 폿핏포 뮤비
+  - Rat Dance
+  - 데스노트
+  situations:
+  - 패배
+  - 놀리기
+  - 인성질
+  - 챌린지
+  - 축구 세리머니
+  - 로블록스
+  - 중독성
+  - 발번역
+  see:
+  - 이마
+  - 손가락
+  - 점프
+  - 춤
+  topic:
+  - 틱톡 챌린지
+  - 게임
+  - 춤
+  from:
+  - 포트나이트
+  find:
+  - 이마에 엘 손모양
+  - 진 사람 손동작
+  - 패배 인정 춤
+  - 엘 손 이마
+  - 패배자 춤
+  - 좌우로 뛰는 춤
+  - 졌다 세리머니
+  - 루저 손모양
+variants:
+- text: 애를 가져가
+  note: '''L을''이 ''애를''로 들린 데서 나온 표기. KBS 보도에서도 이렇게 적힌 적이 있다고 함'
+  src: https://namu.wiki/w/L%EC%9D%84%20%EA%B0%80%EC%A0%B8%EA%B0%80
+  use: false
+- text: 뇌를 가져가
+  note: 역시 오청취/몬더그린 영향. '유괴' 드립까지 곁들여짐
+  src: https://namu.wiki/w/L%EC%9D%84%20%EA%B0%80%EC%A0%B8%EA%B0%80
+  use: false
+- text: L(의 목숨)을 가져가
+  note: 데스노트의 L과 엮은 패러디
+  src: https://namu.wiki/w/L%EC%9D%84%20%EA%B0%80%EC%A0%B8%EA%B0%80
+  best: true
+  text_en: Take L('s life)
+  note_en: Parody tied to L from Death Note
+- text: L을 가져가세요
+  note: 로블록스 RIVALS 이모트 이름의 번역 표기(업데이트로 바뀌었다 되돌아옴)
+  src: https://namu.wiki/w/L%EC%9D%84%20%EA%B0%80%EC%A0%B8%EA%B0%80
+  use: false
+- text: 그리즈만 골 세리머니 따라하기
+  note: 아틀레티코 마드리드·SPOTV 공식 SNS도 챌린지에 편승
+  src: https://namu.wiki/w/L%EC%9D%84%20%EA%B0%80%EC%A0%B8%EA%B0%80
+  use: false

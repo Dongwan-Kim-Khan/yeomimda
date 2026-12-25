@@ -1,0 +1,152 @@
+id: geoje-yaho
+name:
+  ko: 거제 야호
+  en: null
+aliases:
+- 거제야호
+- 리센느 야호
+- OO 야호
+- やっほー
+kind: line
+origin:
+  region: kr
+  source: 리센느(RESCENE) 미나미·원이 유튜브 @helloiamwoninicetomeetyou 거제 편
+  year: 2026
+  who: 미나미(리센느)
+  line: OO 야~호~ (やっほー)
+  look: null
+  verified: web
+  src: https://letter.wepick.kr/post/25258
+  src2: https://namu.wiki/w/%EA%B1%B0%EC%A0%9C%20%EC%95%BC%ED%98%B8
+fetch:
+  query:
+  - 거제 야호 리센느 미나미
+  urls: []
+  local: null
+meaning: 지역 이름 뒤에 발랄하게 '야호'를 붙이는 인사
+explain: 2026년 5월 리센느 미나미가 멤버 원이의 유튜브에 갸루 차림으로 나와 원이의 고향을 넣어 '거제 야호'를 외친 데서 시작했다. 거제 자리에 다른 지역이나 이름을 넣는다. 맥락 없이
+  해맑게 인사할 때 쓴다.
+meaning_en: A bubbly gyaru-style 'yahoo' greeting tacked onto a place name, started by RESCENE's Minami.
+emotion:
+- 발랄
+- 장난
+use_when:
+- 기차에서 내려 낯선 역 간판 앞에 섰을 때
+- 새로 옮긴 부서에 첫인사를 해야 할 때
+- 오랜만에 본가 현관문을 열며 들어갈 때
+- 단톡방에 새로 초대돼 첫 메시지를 보낼 때
+use_when_en:
+- When you step off the train in front of an unfamiliar station sign
+- When you greet your new team for the first time
+- When you walk back into your parents' house
+- When you send your first message in a new group chat
+avoid:
+- 유행이 지났는데 요즘 밈처럼 쓰기
+- 원본 영상 사용 시 소속사·채널 저작권 확인 없이 쓰기
+- 실제 지역을 비하하는 연출
+avoid_en:
+- Using it as if it were a current trend
+- Using the original video without checking agency or channel copyright
+- Putting down a real region
+swap:
+  keep:
+  - 지역명 + 야~호~
+  change:
+  - 지역·대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 장소 소개 컷에 '지역명 야~호~' 문구만 박에 맞춰. 소리 없음. 낡은 밈이라 사용 전 알린다.
+  example:
+    situation: MT 도착
+    text: 가평 야~호~
+    situation_en: Arriving at the class retreat
+    text_en: Gapyeong, yaa~ho~
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-05
+risk:
+  level: mid
+  note: 원본 영상의 저작권은 소속사와 채널에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 미나미(RESCENE)
+  - 원이(RESCENE)
+  - 제나(RESCENE)
+  - 김선태(충주시 홍보맨, 챌린지 참여)
+  - 태양(빅뱅, 챌린지 참여)
+  works:
+  - 안녕하세요원이입니다잘부탁드립니다(원이 개인 유튜브, 갸루 콘셉트 편, 영상 10분 44초~)
+  - 거제시 공식 홍보대사 위촉(2026-05-22)
+  situations:
+  - 지역 홍보
+  - 인사
+  - 갸루
+  - 발랄한 외침
+  - 맥락 없는 응원
+  - 행사·축제
+  - 팬미팅
+  see:
+  - 여자
+  - 손인사
+  topic:
+  - 말투·대사
+  - 일본 밈
+  - 인터넷 문화
+  from:
+  - 거제시
+  find:
+  - 지역 이름 뒤에 야호
+  - 발랄한 인사
+  - 일본어 야호
+  - 갸루 콘셉트 인사
+  - 맥락 없는 외침
+  - 야~호~ 따라하기
+  - 아이돌 인사
+  - 지역 홍보 인사
+variants:
+- text: 부산 야호
+  note: 2026-06-12~13 방탄소년단 부산 콘서트에서 뷔·정국·진이 외침
+  src: https://namu.wiki/w/%EA%B1%B0%EC%A0%9C%20%EC%95%BC%ED%98%B8
+  best: true
+  text_en: Busan 야호 (yaa-ho)
+  note_en: Shouted by BTS at their Busan concert, June 2026
+- text: 군체 야호
+  note: 2026-06-14 영화 '군체' 무대인사에서 배우들과 감독이 외침
+  src: https://namu.wiki/w/%EA%B1%B0%EC%A0%9C%20%EC%95%BC%ED%98%B8
+  text_en: 군체 야호 (Gunche, yaa-ho)
+  note_en: Shouted by cast and director at a June 2026 film stage greeting
+- text: 캐럿랜드 야호
+  note: 2026-06-21 세븐틴 팬미팅에서 버논·도겸이 외침
+  src: https://namu.wiki/w/%EA%B1%B0%EC%A0%9C%20%EC%95%BC%ED%98%B8
+  text_en: 캐럿랜드 야호 (Caratland, yaho~)
+  note_en: Shouted by Vernon and DK at Seventeen's 2026-06-21 fan meeting
+- text: 민간인 야호
+  note: 2026-06-25 정한(세븐틴) 전역 기념 위버스 라이브 발언, X 실시간 트렌드에도 오름
+  src: https://namu.wiki/w/%EA%B1%B0%EC%A0%9C%20%EC%95%BC%ED%98%B8
+  text_en: Civilian 야호 (yahoo)
+  note_en: Seventeen's Jeonghan on a discharge livestream (2026-06-25)
+- text: 김부장 야호
+  note: 2026-06-25 드라마 '김부장' 제작발표회 포토월에서 출연진이 갸루피스 포즈
+  src: https://namu.wiki/w/%EA%B1%B0%EC%A0%9C%20%EC%95%BC%ED%98%B8
+  text_en: Manager Kim 야호 (yaa-ho)
+  note_en: Cast at a drama press event, 2026-06-25
+- text: 거세 야호
+  note: 치지직 스트리머 감규리가 따라 한 말장난
+  src: https://namu.wiki/w/%EA%B1%B0%EC%A0%9C%20%EC%95%BC%ED%98%B8
+  text_en: '거세 야호 (a pun: ''castration, yaa-ho'')'
+  note_en: A pun copied by Chzzk streamer Gam Gyuri
+- text: 창원 야호~
+  note: T1 도란이 밈을 잘 모르면서 반응한 말
+  src: https://namu.wiki/w/%EA%B1%B0%EC%A0%9C%20%EC%95%BC%ED%98%B8
+  text_en: 창원 야호~ (Changwon, yaho~)
+  note_en: T1 Doran's reaction, not really knowing the meme

@@ -1,0 +1,139 @@
+id: janmal-malgo-powernaengbang
+name:
+  ko: 잔말 말고 에어컨 파워냉방으로 틀어
+  en: Don't talk, just set the AC to power cooling
+aliases:
+- 잔말 말고 파워냉방
+- 파워냉방
+- 강경 파워냉방파
+kind: scene
+origin:
+  region: kr
+  source: 코미디빅리그 '나의 장사일지' 코너, 개그맨 김용명의 대사(엘사 옷 입고). 약 3년 전 영상이 2025-07 폭염에 붐업
+  year: 2022
+  who: 김용명
+  line: 잔말 말고 에어컨 파워냉방으로 틀어
+  look: 엘사 복장을 한 강경 파워냉방파 김용명이 기세 좋게 외치는 코미디 클립. 최애 짤·애니 위에 이 문구를 얹는 변형이 소소하게 유행.
+  verified: checked
+  src: https://maily.so/trendaword/posts/32z8wl71zn4
+  src2: https://gogumafarm.kr/%ec%9d%b4%ea%b1%b4-%ec%b2%ab-%eb%b2%88%ec%a7%b8-%eb%a0%88%ec%8a%a8-%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88%ec%9d%80-%ec%95%8c%ea%b3%a0-%ea%b0%80%ea%b8%b0-2025%eb%85%84-7/
+fetch:
+  query:
+  - 잔말 말고 에어컨 파워냉방으로 틀어
+  - 김용명 나의 장사일지 파워냉방
+  - 코빅 파워냉방
+  urls:
+  - url: https://www.youtube.com/watch?v=yhC5WGL0G1Y
+    start: '4:49.5'
+    end: '4:54.0'
+    note: 코미디빅리그(공식) — 공식 코빅 EP.465(2022-08-14). 엘사 드레스 차림의 김용명이 이진호에게 '잔말 말고 에어컨 파워 냉방으로 틀어'라고 외치는 장면(완료)
+  - url: https://www.youtube.com/watch?v=OwroBmJWMck
+    start: null
+    end: null
+    note: '''김용명 파워냉방''(55초, 코미디 클립). 제목으로만 확인했고 방송사 원본은 못 찾음.'
+  local: null
+meaning: 군말 말고 바로 해 달라고 센 척 요구하는 말
+explain: '''코미디빅리그''의 ''나의 장사일지'' 코너에서 개그맨 김용명이 엘사 옷을 입고 외친 대사로, 2025년 7월 폭염에 다시 떴다. ''나 지금 ○○하니까 잔말 말고 ○○ 틀어''처럼
+  바꿔, 급한 요구를 밀어붙일 때 쓴다.'
+meaning_en: '''No more talk, put the AC on power cooling'': a bossy demand to do it right now.'
+emotion:
+- 단호
+- 더위
+- 요구
+use_when:
+- 한여름에 전기세 걱정하는 룸메이트 앞에서 리모컨을 잡았을 때
+- 시험 망친 날 친구에게 당장 매운 떡볶이를 시키라고 할 때
+- 장거리 운전 중 졸려서 신나는 노래를 틀라고 할 때
+- 퇴근한 언니가 아무 말 없이 최애 영상부터 켜라고 할 때
+use_when_en:
+- When you grab the remote from a bill-worrying roommate
+- When you demand spicy tteokbokki after a ruined exam
+- When you're sleepy on a long drive and demand hype songs
+- When your sister gets home and orders her favorite video on
+avoid:
+- 원본 코너 영상을 길게 사용
+avoid_en:
+- Using a long piece of the original sketch video
+swap:
+  keep:
+  - '''잔말 말고 ○○ 틀어'' 구조'
+  change:
+  - 앞 상황(습하니까/예민하니까)
+  - 틀 대상(에어컨→최애 앨범)
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: null
+  example:
+    situation: 시험 기간 카페에서
+    text: 잔말 말고 카페 자리 내놔
+    situation_en: At a café during exams
+    text_en: No more talk, hand over the seat
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-07
+risk:
+  level: high
+  note: tvN 코미디빅리그 원본 영상에 저작권이 있어요. 문구와 말투만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김용명
+  - 변우석(밈 샤라웃)
+  works:
+  - 코미디빅리그 '나의 장사일지'
+  situations:
+  - 더위
+  - 에어컨
+  - 여름
+  - 요구
+  - 단호
+  - 예민
+  see:
+  - 에어컨
+  - 엘사 옷
+  - 여름
+  topic:
+  - 코미디
+  - 날씨·계절
+  - 집·이사
+  from:
+  - 코미디빅리그
+  find:
+  - 에어컨 세게 틀어
+  - 파워냉방
+  - 더위 못 참는 사람
+  - 엘사 옷 입은 개그맨
+  - 폭염에 외치는 말
+  - 냉방 강하게
+  - 에어컨 틀어줘
+variants:
+- text: 나 지금 굉장히 습하니까 잔말 말고 파워냉방으로 틀어.
+  note: 뉴스레터 트렌드어워드에 독자가 보낸 문장
+  src: https://maily.so/trendaword/posts/32z8wl71zn4
+  best: true
+  text_en: I'm very humid right now, so no more talk, put it on power cooling.
+  note_en: Trend A Word newsletter reader entry
+- text: 나 지금 굉장히 예민하니까 잔말 말고 최애 앨범 틀어
+  note: 뉴스레터 트렌드어워드 418호에 실린 예
+  src: https://maily.so/trendaword/posts/32z8wl71zn4
+  text_en: I'm very touchy right now, so no more talk, just play my favorite album
+  note_en: Usage example from Trend A Word no. 418
+- text: 김남길이랑 김영광 나오는 살롱드립 핫하니까 에어컨도 파워냉방으로 틀어
+  note: 웹예능 살롱드립에서 핫한 출연자 주접 멘트로 씀
+  src: https://gogumafarm.kr/%ec%9d%b4%ea%b1%b4-%ec%b2%ab-%eb%b2%88%ec%a7%b8-%eb%a0%88%ec%8a%a8-%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88%ec%9d%80-%ec%95%8c%ea%b3%a0-%ea%b0%80%ea%b8%b0-2025%eb%85%84-7/
+  text_en: The Salon Drip episode with Kim Nam-gil and Kim Young-kwang is hot, so put the AC on power cooling
+  note_en: Fan-gushing line on web show Salon Drip (via Gogumafarm)
+- text: 트워드가 굉장히 핫하니까 잔말 말고 에어컨 파워냉방으로 틀어
+  note: 뉴스레터 트렌드어워드 418호 제목
+  src: https://maily.so/trendaword/posts/32z8wl71zn4
+  text_en: T-word is super hot, so 잔말 말고 (no more talk) put the AC on power cooling
+  note_en: 'Title of the Trend A Word newsletter, issue #418'

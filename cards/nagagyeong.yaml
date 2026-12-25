@@ -1,0 +1,109 @@
+id: nagagyeong
+name:
+  ko: 나같경
+  en: Nagagyeong ('in my case' abbreviation)
+aliases:
+- 나 같은 경우에는
+- 나같경 ○○
+- 휙같경(응용)
+kind: line
+origin:
+  region: kr
+  source: X(트위터) 팬 계정에서 퍼진 줄임말 (2025-04 무렵 신조어 정리 글에 등장)
+  year: 2025
+  who: X·SNS 이용자
+  line: 나같경 점심 먹으면 낮잠 자러 가야 해
+  look: 문구. 영상에서는 문장 맨 앞에 붙는 자막.
+  verified: web
+  src: https://www.memenews.kr/memes/21
+  src2: https://sinjo.genericit.co.kr/w/5cc6c97a/
+fetch:
+  query:
+  - 나같경 뜻
+  urls: []
+  local: null
+meaning: '''나 같은 경우에는''을 줄인 말'
+explain: 원래 X의 덕질 글에서 자주 보이던 줄임말인데, 2025년 봄부터 일상 이야기까지 번졌다. 문장 앞에 붙여 '나는 이렇더라' 하고 가볍게 자기 경우를 던진다. 거창하지 않게 내 취향이나
+  습관을 말할 때 쓴다.
+meaning_en: Short for 'in my case' — tossed in front of your own take.
+emotion:
+- 공감
+- 가벼움
+- 덕질
+use_when:
+- 다들 아침 먹는다는데 혼자 5분 더 잔다고 할 때
+- 시험 공부법 얘기에 내 벼락치기 순서를 말할 때
+- 맛집 대기 두 시간이면 그냥 간다고 할 때
+- 좋아하는 배우가 웃는 컷에서 내 반응을 적을 때
+use_when_en:
+- When others eat breakfast and you say you sleep five more minutes
+- When study tips come up and you share your cramming order
+- When a two-hour queue means you just leave
+- When your favorite actor smiles and you report your reaction
+avoid:
+- 공식 보고서·윗사람 앞 말투
+avoid_en:
+- Formal reports or speaking to superiors
+swap:
+  keep:
+  - '''나같경''으로 시작하는 문장'
+  change:
+  - 이어지는 내 경우 문장
+  - '''나'' 자리(예: 우리 팀)'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 남들 반응을 먼저 보여 주고 내 컷으로 바꾸며 '나같경'을 문장 맨 앞에 작게 붙인다.
+  example:
+    situation: null
+    text: 나같경 시험 전날 책상 정리부터 시작함
+    situation_en: null
+    text_en: 나같경 (in my case), I tidy my desk first the night before an exam
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-04
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 공감
+  - 내 경우
+  - 덕질
+  - 일상
+  - 줄임말
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  find:
+  - 나 같은 경우에는
+  - 내 경우는
+  - 자막 앞에 붙이는 말
+  - 내 얘기 할 때
+  - 신조어 줄임말
+  - 내 상황 말할 때
+  - 경험담 시작
+  - 나는 이렇다고
+variants:
+- text: 나같경 저 줄은 절대 못 기다림
+  note: 신조어 사이트 '오늘의 신조어' 예문
+  src: https://sinjo.genericit.co.kr/w/5cc6c97a/
+  best: true
+  text_en: 나같경 (in my case), I could never wait in that line
+  note_en: Example sentence from a "word of the day" slang site
+- text: 나같경 저렇게 웃어주면 바로 눈물남
+  note: 신조어 사이트 '오늘의 신조어' 예문. 덕질을 막 시작했을 때 쓰는 말
+  src: https://sinjo.genericit.co.kr/w/5cc6c97a/
+  text_en: 나같경 (in my case), if they smiled at me like that I'd cry right away
+  note_en: 'Today''s Neologism: usage from early fandom days'

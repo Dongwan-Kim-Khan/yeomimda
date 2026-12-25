@@ -1,0 +1,132 @@
+id: na-kkumkkwosseo-gwisin-kkumkkwosseo
+name:
+  ko: 나 꿈꿨어 귀신 꿈꿨어
+  en: null
+aliases:
+- 나 꿍꼬또 기싱 꿍꼬또
+- 나 꿍꼬또 기싱 꿍꼬또 무또오또
+- 나꿍꼬또쩌그꿍꼬또
+- 기싱꿍꼬또
+- 나 꿍꼬또 둘째 꿍꼬또
+kind: scene
+origin:
+  region: kr
+  source: 아기 애교 영상(2015년 인기), 배스킨라빈스 2015 크리스마스 광고
+  year: 2015
+  who: 영상 속 아기
+  line: 나 꿈꿨어 귀신 꿈꿨어 무서웠어(나 꿍꼬또 기싱 꿍꼬또 무또오또)
+  look: 아기가 혀 짧은 소리로 말하는 애교 영상
+  verified: web
+  src: https://namu.wiki/w/%EB%82%98%20%EA%BF%88%EA%BF%A8%EC%96%B4%20%EA%B7%80%EC%8B%A0%20%EA%BF%88%EA%BF%A8%EC%96%B4
+fetch:
+  query:
+  - 나 꿍꼬또 기싱 꿍꼬또 애교
+  - 나 꿈꿨어 귀신 꿈꿨어 무서웠어
+  urls: []
+  local: null
+  queries: []
+meaning: 혀 짧은 소리로 귀신 꿈을 말하는 과한 애교
+explain: 아기가 혀 짧은 말투로 귀신 꿈을 꿨다고 하는 영상이 2015년 인기를 끌며 퍼졌다. 광고와 연예인 패러디가 이어졌고, 일부러 손발이 오그라드는 애교를 부리거나 무섭다며 칭얼댈 때 쓴다.
+meaning_en: '''I had a dream, a ghost dream'' said in exaggerated baby talk'
+emotion:
+- 귀여움
+- 애교
+use_when:
+- 공포 영화를 보고 연인에게 전화를 걸 때
+- 새벽에 깬 김에 친구에게 혀 짧은 톡을 보낼 때
+- 벌칙으로 팀원들 앞에서 애교를 해야 할 때
+- 혼자 자기 무섭다며 룸메이트를 깨울 때
+use_when_en:
+- When you call your partner after a horror movie
+- When you wake at dawn and send a baby-talk text
+- When the penalty game demands cute acting
+- When you wake your roommate because you're scared
+avoid:
+- 어린이 원본 영상을 직접 쓰기
+- 실제 무서운 꿈을 꾼 사람에게 놀리듯 쓰기
+- 혀 짧은 철자 표기를 정상 철자로 고치기
+avoid_en:
+- Using the original video of the child directly
+- Teasing someone who really had a scary dream
+- Fixing the baby-talk spelling to normal spelling
+swap:
+  keep:
+  - 혀 짧은 발음 표기 '꿍꼬또'
+  change:
+  - 대사 뒷부분 상황
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초, 원음. 쓴다면 문구·말투만 자막으로 올리고 원본 영상은 쓰지 않는다.
+  example:
+    situation: 시험 꿈 꾼 아침
+    text: 나 꿍꼬또 시험 꿍꼬또
+    situation_en: The morning after an exam dream
+    text_en: I had a dweam, an exam dweam (꿍꼬또, baby talk)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 실존 일반인(어린이)이 나온 영상이라 영상은 쓰지 말고 문구와 말투만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 혼마 마이(AKB48)
+  - 라미란
+  - 김성균
+  - 하니
+  - 남우현
+  - 허영생
+  - 윤하
+  - 윤아
+  - 유리
+  - 이민정
+  - 김준
+  works:
+  - 배스킨라빈스 2015 크리스마스 광고
+  - 영화 스위치(박로하 대사)
+  - 스타크래프트 2 공허의 유산 업적 '나꿍꼬또쩌그꿍꼬또'
+  situations:
+  - 애교
+  - 귀여운 말투
+  - 무서운 꿈
+  - 아기 말투
+  - 패러디 챌린지
+  - 과한 애교
+  see:
+  - 아기
+  topic:
+  - 육아
+  - 말투·대사
+  from:
+  - 배스킨라빈스
+  find:
+  - 혀 짧은 아기
+  - 아기 애교
+  - 혀 짧은 소리
+  - 귀신 꿈 꿨어
+  - 애교 말투
+  - 아기 말투 따라하기
+  - 꿍꼬또
+  - 아기 영상 유행
+variants:
+- text: 나 꿍꼬또 둘째 꿍꼬또
+  note: 배스킨라빈스 2015 크리스마스 광고에서 라미란이 김성균에게 한 말
+  src: https://namu.wiki/w/%EB%82%98%20%EA%BF%88%EA%BF%A8%EC%96%B4%20%EA%B7%80%EC%8B%A0%20%EA%BF%88%EA%BF%A8%EC%96%B4
+  best: true
+  text_en: I had a dweam, a second-baby dweam (꿍꼬또)
+  note_en: Ra Mi-ran in a 2015 Baskin-Robbins ad
+- text: 나꿍꼬또쩌그꿍꼬또
+  note: 스타크래프트 2 공허의 유산 '최후의 항전' 업적(Anvil of Will) 한국어 이름
+  src: https://namu.wiki/w/%EB%82%98%20%EA%BF%88%EA%BF%A8%EC%96%B4%20%EA%B7%80%EC%8B%A0%20%EA%BF%88%EA%BF%A8%EC%96%B4
+  text_en: '나꿍꼬또쩌그꿍꼬또 (baby talk: ''I had a dream, a Zerg dream'')'
+  note_en: Korean name of a StarCraft II achievement (Anvil of Will)

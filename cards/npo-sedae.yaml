@@ -1,0 +1,111 @@
+id: npo-sedae
+name:
+  ko: N포세대
+  en: N-po Generation (Giving Up N Things)
+aliases:
+- 삼포세대
+- 오포세대
+- 칠포세대
+kind: line
+origin:
+  region: kr
+  source: 2011년 〈경향신문〉 기획시리즈(삼포세대) → 2015년 정착
+  year: 2015
+  who: null
+  line: N포세대
+  look: 기사·자막에서 청년층의 포기를 요약해 부르는 말
+  verified: web
+  src: https://namu.wiki/w/N%ED%8F%AC%EC%84%B8%EB%8C%80
+  src2: https://www.donga.com/news/Economy/article/all/20211130/110518427/1
+fetch:
+  query:
+  - N포세대 뜻
+  - 삼포세대 유래
+  urls: []
+  local: null
+meaning: 경제적 부담으로 연애·결혼 등 여러 가지를 포기한 청년 세대
+explain: 2011년 〈경향신문〉 기획시리즈가 연애·결혼·출산을 포기한 세대를 삼포세대라 부른 데서 출발해, 집·인간관계·희망까지 포기 항목이 늘며 2015년부터 N포세대로 자리 잡았다. 팍팍한
+  현실 속에서 포기하는 것이 자꾸 늘어나는 세태를 가리킬 때 쓴다.
+meaning_en: A Korean term describing young people forced by economic pressure to give up 'N' milestones such as
+  dating, marriage, children, housing, and hope.
+emotion:
+- 자조
+- 허탈
+- 공감
+use_when:
+- 취업과 집값 이야기를 하다가 연애까지 미루는 친구와 한숨 쉴 때
+- 청년 주거·물가 통계를 다루는 설명 영상에 배경 키워드로 넣을 때
+- 일상에 치여 취미와 인간관계까지 줄어든 근황을 자조할 때
+- 해외의 탕핑족·사토리 세대와 한국 청년 현실을 비교할 때
+use_when_en:
+- Sighing with friends about putting off dating due to jobs and rent
+- Using it as a keyword in explainers on housing costs and youth finances
+- Self-deprecatingly talking about dropping hobbies and social plans to stay afloat
+- Comparing Korean youth trends with China's tangping or Japan's satori generation
+avoid:
+- 특정 세대 전체를 게으르거나 나약하다고 단정하는 맥락
+- 가벼운 소비 홍보 문구에 억지로 끼워 넣기
+avoid_en:
+- Framing an entire generation as lazy or hopeless
+- Forcing the term into lighthearted product ads
+swap:
+  keep:
+  - 포기할 것이 숫자로 셀 수 없이 늘어난다는 N의 비유
+  change:
+  - 포기한 항목 수나 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 연애·결혼·출산에서 집·희망까지 항목이 하나씩 지워지는 체크리스트 그래픽이 잘 어울린다.
+  example:
+    situation: 야근 때문에 취미도 모임도 다 접었다고 말할 때
+    text: N포세대에 취미 포기 하나 더 추가합니다
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 사회 비평·뉴스에서 널리 쓰이는 말이지만 세대 혐오로 흐르지 않게 맥락을 잘 잡아야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 경향신문
+  situations:
+  - 취업
+  - 물가
+  - 주거
+  - 세대
+  see:
+  - 기사 제목
+  - 체크리스트
+  - 글자
+  topic:
+  - 줄임말·신조어
+  - 경제·주식
+  - 돈
+  - 연애
+  - 뉴스
+  from:
+  - 경향신문
+  - 한국 언론
+  find:
+  - 삼포 오포 칠포 세대
+  - 연애 결혼 출산 포기 세대
+  - 청년 포기 신조어
+  - 탕핑족 한국판
+variants:
+- text: 中 ‘탕핑족’ 佛 ‘희생당한 세대’… 세계 각국 확산되는 ‘N포세대’
+  note: 동아일보 2021년 기사 제목에서 해외 청년 세대와 묶어 쓴 예
+  src: https://www.donga.com/news/Economy/article/all/20211130/110518427/1
+  text_en: China's tangping, France's sacrificed generation... 'N-po generation' spreading globally
+  note_en: Used in a 2021 Dong-A Ilbo headline comparing youth pressures across countries.

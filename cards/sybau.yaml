@@ -1,0 +1,103 @@
+id: sybau
+name:
+  ko: SYBAU
+  en: SYBAU (Shut Your Bitch Ass Up)
+aliases:
+- Shut your bitch ass up
+- 시바우
+kind: line
+origin:
+  region: global
+  source: 영어 인터넷 속어 (어반 딕셔너리 2003년 첫 등재)
+  year: 2003
+  who: (익명 인터넷 속어)
+  line: SYBAU
+  look: (글자·줄임말)
+  verified: web
+  src: https://knowyourmeme.com/memes/sybau
+  src2: https://www.urbandictionary.com/define.php?term=sybau
+fetch:
+  query:
+  - SYBAU
+  urls: []
+  local: null
+meaning: 영어 욕설 '입 닥쳐'를 줄여 쓴 틱톡·채팅 유행어
+explain: '''Shut your bitch ass up''의 앞 글자를 딴 영어 약자다. 2003년 어반 딕셔너리에 등재됐고, 2024년 말~2025년 초 틱톡에서 다른 약자들과 함께 빠르게 퍼졌다.
+  2025년 중반에는 무표정 사진과 묶는 댓글 놀이로도 번졌다. 황당한 말이나 귀찮은 참견을 거칠게 끊어 낼 때 쓴다.'
+meaning_en: An acronym for 'shut your bitch ass up,' revived on TikTok as a blunt, dismissive reply.
+emotion:
+- 짜증
+- 무시
+- 거침
+use_when:
+- 단체 채팅방에서 친구가 새벽 3시에 엉뚱한 소리를 길게 보낼 때
+- 게임 팀원이 훈수만 두며 정작 본인은 아무것도 못 할 때
+- 댓글창에서 말도 안 되는 억지 주장이 길게 달릴 때
+- 친한 친구가 자꾸 얄미운 농담으로 약을 올릴 때
+use_when_en:
+- When a friend sends a bizarre rant in the group chat at 3 a.m.
+- When a gaming teammate backseats while doing nothing themselves
+- When someone drops a ridiculous hot take in the comments
+- When a close friend keeps teasing you with annoying jokes
+avoid:
+- 직장 상사·교수·모르는 사람에게 보내는 대화
+- 욕설이 들어가면 안 되는 공개 계정·브랜드 콘텐츠
+avoid_en:
+- Messages to bosses, professors, or strangers
+- Public or brand content where profanity is inappropriate
+swap:
+  keep:
+  - 다섯 글자 줄임말의 짧은 끊어 말하기
+  change:
+  - 반응하는 앞선 발언
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 글자만으로 치고 빠지는 짧은 리액션으로 쓰고, 순화가 필요하면 뜻을 풀어 설명한다.
+  example:
+    situation: 친구가 내 앞머리를 두고 끝없이 놀려 댈 때
+    text: SYBAU 💔
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 심한 욕설(bitch, ass)을 줄인 말이라 모르는 사람에게 쓰면 모욕으로 받아들여질 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 무시
+  - 입 닥쳐
+  - 댓글
+  - 장난
+  see:
+  - 알파벳 약자
+  topic:
+  - 영어권 밈
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 스마트폰·메신저
+  from:
+  - 영어 속어
+  find:
+  - 영어 욕 줄임말
+  - 틱톡 다섯 글자 욕
+  - 입 닥쳐 영어 약자
+  - 시바우 뜻
+  - 해외 댓글 sybau
+variants:
+- text: So you're beautiful and unique
+  note: 틱톡에서 일부러 훈훈한 뜻인 것처럼 바꿔 부른 장난
+  src: https://www.meme.com/memes/sybau
+  text_en: So you're beautiful and unique
+  note_en: A wholesome mock-redefinition joked about on TikTok

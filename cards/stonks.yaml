@@ -1,0 +1,159 @@
+id: stonks
+name:
+  ko: 스톤크스
+  en: Stonks
+aliases:
+- Stonks
+- 밈맨 주식
+- Meme Man Stonks
+- I'll Take Your Entire Stock
+kind: image
+origin:
+  region: global
+  source: 밈맨(Meme Man) 3D 얼굴 + 주식 화면
+  year: 2017
+  who: Meme Man
+  line: STONKS
+  look: 정장 입은 3D 대머리 얼굴이 팔짱, 뒤에 주식 시세판과 빨간 상승 화살표, 'STONKS' 글자
+  verified: web
+  src: https://knowyourmeme.com/memes/stonks
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=IeD7ojWq7HI
+    start: '0:00.0'
+    end: null
+    note: 이미지 밈이라 장면은 없음. 'Stonks Meme Original' 11초 영상(미확인).
+  - url: https://media.giphy.com/media/YnkMcHgNIMW4Yfmjxr/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Game Stop GIF'
+  local: null
+template:
+  url: https://i.imgflip.com/3388rw.png
+  page: https://imgflip.com/memetemplate/186821996/stonks
+  file: cache/_templates/stonks.png
+  size:
+  - 825
+  - 619
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: imgflip 고화질 공식 틀(고유 문구 stonks 포함). 위에 상황 띠 글자
+meaning: 엉터리 경제·투자 판단을 자랑스럽게
+explain: 정장을 입은 3D 대머리 얼굴 '밈맨'이 주식 시세판과 빨간 상승 화살표 앞에서 팔짱 낀 이미지에 'STONKS'를 적은 밈. 엉터리 투자 논리를 자랑스럽게 말할 때 쓴다.
+meaning_en: '''Stonks'' — proudly showing off a nonsense money or investing decision.'
+emotion:
+- 허세
+- 자조
+- 웃김
+use_when:
+- 말도 안 되는 돈 계산·투자 논리
+- 경제 영상에서 '이게 이득' 반어
+- 편의점 알바비로 비싼 명품을 사면 이득이라고 우길 때
+- 월급 받자마자 다 써 놓고 경제를 돌린 거라고 말할 때
+- 1+1 할인에 홀려 필요 없는 물건을 잔뜩 사고 자랑할 때
+use_when_en:
+- Absurd money math or investing logic
+- Ironic 'this is a win' in economy videos
+- When you claim buying a luxury item with part-time wages is a smart gain
+- When you spend all your pay and say you boosted the economy
+- When you hoard unneeded goods with a 1+1 deal and brag about it
+avoid:
+- 투자·주식 추천으로 읽히게 쓰기
+- STONKS 철자를 바꿔 쓰기
+- 반어가 아닌 진짜 투자 조언처럼 쓰기
+avoid_en:
+- Using it so it reads as investment or stock tips
+- Changing the STONKS spelling
+- Using it like real investing advice instead of irony
+swap:
+  keep:
+  - STONKS 철자
+  - 상승 화살표
+  change:
+  - 위쪽 상황 자막
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2초. 말도 안 되는 돈 계산 컷에 상승 화살표 이미지를 박 첫머리에 올린다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - Meme Man
+  works:
+  - Meme Man(Special Meme Fresh 페이스북 게시물)
+  situations:
+  - 주식
+  - 투자
+  - 잘못된 재정 판단
+  - 자신감
+  - 개미
+  - 밈주식
+  - 돈 날림
+  - 경제 상식 없음
+  see:
+  - 대머리
+  - 주식
+  - 화살표
+  - 얼굴
+  topic:
+  - 경제·주식
+  - 인터넷 문화
+  - 영어권 밈
+  find:
+  - 엉터리 투자
+  - 빨간 상승 화살표
+  - 정장 입은 대머리
+  - 주식 판단 자랑
+  - 3D 얼굴
+  - 팔짱 낀 남자
+  - 자신만만 투자
+variants:
+- text: Watches Wolf of Wall Street once
+  note: 'Know Your Meme 예시 갤러리: 트위터 글에 Stonks 짤을 붙임(영화 한 번 보고 투자 전문가 된 척)'
+  src: https://knowyourmeme.com/memes/stonks
+  best: true
+  note_en: 'Example on Know Your Meme: a one-film investment expert'
+- text: I'll Take Your Entire Stock
+  note: 2018-12-05 Reddit에 올라온 같은 캐릭터 파생
+  src: https://knowyourmeme.com/memes/stonks
+  use: false
+- text: How I see someone when they tell me they take Econ HL AND Business HL
+  note: 'Know Your Meme 예시 갤러리: Stonks 짤 위에 얹은 글(경영·경제 과목 둘 다 듣는 친구를 볼 때)'
+  src: https://knowyourmeme.com/memes/stonks
+  note_en: 'Know Your Meme gallery: Stonks text (friend taking business and econ)'
+- text: Me useing cash app to invest instead of robinhood
+  note: 'Know Your Meme 예시 갤러리: 투자 앱 고른 자신을 Stonks로 자랑하는 짤'
+  src: https://knowyourmeme.com/memes/stonks
+  note_en: 'Know Your Meme gallery: bragging about an investing app pick, Stonks'
+- text: 뭔 딸깍한번에 1000골이 들어오냐 ㅋㅋ
+  note: 제목을 'StoNks'로 단 글 본문. 게임에서 돈이 쉽게 벌려 신났을 때(디시 도타 갤)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=dota&no=62216
+  text_en: How do 1,000 gold come in with one click lol
+  note_en: 'Body of a post titled ''StoNks'': easy money in a game (DC Dota)'
+- text: 내돈어디갓어
+  note: 제목을 'stonks'로 단 글 본문. 돈을 잃고 자조(디시)
+  src: https://gall.dcinside.com/board/view/?id=idolmaster_new1&no=10021488
+  text_en: Where did my money go
+  note_en: Body of a post titled "stonks"; lost money (DC Inside)
+- text: frc 스톤크!!!!!
+  note: 디시 주식 갤러리 글 제목, 종목이 오르자 외침
+  src: https://gall.dcinside.com/mgallery/board/view/?id=tenbagger&no=4969166
+  text_en: frc 스톤크 (stonks)!!!!!
+  note_en: DC stock gallery title, shouted when the stock rose

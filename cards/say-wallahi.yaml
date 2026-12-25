@@ -1,0 +1,117 @@
+id: say-wallahi
+name:
+  ko: Say wallahi bro
+  en: Say Wallahi Bro
+aliases:
+- Say wallahi
+- 세이 왈라히
+kind: sound
+origin:
+  region: global
+  source: IShowSpeed 로블록스 생방송 (2023년 5월 클립)
+  year: 2023
+  who: IShowSpeed
+  line: Say wallahi bro
+  look: 로블록스 아바타 셔츠를 거액에 결제한 직후 IShowSpeed가 눈물 글썽이며 절규하는 장면
+  verified: checked
+  src: https://knowyourmeme.com/memes/say-wallahi-bro
+  src2: https://www.urbandictionary.com/define.php?term=say%20wallahi
+fetch:
+  query:
+  - IShowSpeed say wallahi bro
+  - say wallahi bro shrek shirt
+  urls:
+  - url: https://www.youtube.com/watch?v=UrivyNObFyE
+    start: '7:22.6'
+    end: '7:25.3'
+    note: 로블록스 슈렉 티셔츠 구매 직후 IShowSpeed가 'Say Wallahi, bro'라고 외치는 장면
+  local: null
+meaning: 말도 안 되는 일이나 큰 실수 앞에 '진짜냐'고 외치는 절규
+explain: 2023년 5월 IShowSpeed가 로블록스에서 1,800만 로벅스(약 22만 5천 달러어치로 알려짐)짜리 슈렉 티셔츠를 사고는 후회하며 'Say wallahi bro(진짜라고 맹세해)'라고
+  외친 클립이다. 2026년 3월 그 음성이 캐나다 'No Name' 브랜드 짤과 엮여 유행했다. 큰 실수나 믿기 힘든 일 앞에서 쓴다.
+meaning_en: A panicked audio clip of IShowSpeed crying 'Say wallahi bro' after spending 18 million Robux on a Shrek
+  Roblox shirt, revived on TikTok in March 2026.
+emotion:
+- 패닉
+- 후회
+- 불신
+- 웃김
+use_when:
+- 온라인 쇼핑에서 0을 하나 더 눌러 결제해 버렸을 때
+- 친구가 믿기지 않는 황당한 썰을 풀며 진심이라고 우길 때
+- 가챠 게임에서 모은 재화를 실수로 엉뚱한 배너에 다 쏟았을 때
+- 알바 시재 점검 중 거스름돈이 크게 비어 있는 걸 발견했을 때
+use_when_en:
+- When you accidentally add an extra zero while checking out online
+- When a friend tells an unbelievable story and insists it actually happened
+- When you accidentally blow all your saved gacha currency on the wrong banner
+- When the register comes up noticeably short during a part-time shift count
+avoid:
+- 이슬람 신앙이나 종교적 맹세 표현 자체를 비하하는 영상
+- 실제 금전 피해나 사기를 겪은 당사자를 조롱하는 편집
+avoid_en:
+- Content mocking Islam or religious oaths themselves
+- Edits ridiculing real victims of financial loss or scams
+swap:
+  keep:
+  - 다급하게 되묻는 절규 음성
+  - 거대한 실수 직후의 멘붕 표정
+  change:
+  - 믿기 어렵거나 어이없는 물건·실수 사진
+edit:
+  layout: audio_only
+  sec: 2.5
+  audio: original
+  note: 어이없는 가격표나 결제 내역을 0.5초 보여 준 뒤 외침 음성을 터뜨린다.
+  example:
+    situation: 배달앱 최소 주문 금액 맞추다 4만 원 결제된 걸 알았을 때
+    text: Say wallahi bro
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-03
+risk:
+  level: high
+  note: 유튜버 생방송 음성이 원본이라 저작권이 있고, 'wallahi'는 원래 이슬람권 종교적 맹세 표현이라 조롱으로 쓰이지 않게 조심해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - IShowSpeed
+  works:
+  - Roblox
+  situations:
+  - 대참사
+  - 후회
+  - 결제 실수
+  - 불신
+  see:
+  - 절규
+  - 게임 화면
+  - 가격표
+  topic:
+  - 영어권 밈
+  - 유튜버·스트리머
+  - 게임
+  - 효과음
+  - 돈
+  - 말투·대사
+  from:
+  - IShowSpeed
+  - 로블록스
+  find:
+  - 스피드 로블록스 결제 실수
+  - 왈라히 뜻 밈
+  - IShowSpeed 슈렉 티셔츠
+  - No Name 짤 틱톡 음성
+variants:
+- text: say wallahi
+  note: No Name 브랜드 티셔츠 사진 위에 얹힌 틱톡 게시물 문구
+  src: https://knowyourmeme.com/memes/say-wallahi-bro
+  text_en: say wallahi
+  note_en: Caption used on viral TikTok 'No Name' brand image edits

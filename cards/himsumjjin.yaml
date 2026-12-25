@@ -1,0 +1,100 @@
+id: himsumjjin
+name:
+  ko: 힘숨찐
+  en: Hidden-power loser (himsumjjin)
+aliases:
+- 힘을 숨긴 찐따
+- 힘을 숨긴 진짜 주인공
+kind: line
+origin:
+  region: kr
+  source: 웹소설 제목 '주인공이 힘을 숨김'에서 번진 줄임말
+  year: null
+  who: ''
+  line: 힘숨찐
+  look: (정해진 장면 없음)
+  verified: web
+  src: https://www.sedaily.com/article/12772741
+  src2: https://namu.wiki/w/%ED%9E%98%EC%88%A8%EC%B0%90
+fetch:
+  query:
+  - 힘숨찐 뜻
+  - 힘을 숨김 밈
+  urls: []
+  local: null
+meaning: 평범한 척하지만 실력을 숨긴 사람
+explain: '''힘을 숨긴 찐따''(또는 진짜 주인공)를 줄인 말. 2016년 웹소설 제목에서 퍼진 ''○○이 힘을 숨김'' 밈에서 나왔다. 조용하던 사람이 갑자기 실력을 드러낼 때 쓴다.'
+meaning_en: Someone who seems ordinary but is secretly very strong or skilled.
+emotion:
+- 감탄
+- 놀람
+- 반전
+use_when:
+- 조용하던 팀원이 발표를 혼자 완벽하게 해냈을 때
+- 게임 초보라던 친구가 캐리했을 때
+- 말없던 알바 동료가 외국인 손님을 유창하게 응대할 때
+- 동아리 신입이 노래방에서 고음을 터뜨릴 때
+use_when_en:
+- When the quiet teammate nails the whole presentation
+- When the self-declared newbie friend carries the game
+- When your silent coworker handles a foreign customer fluently
+- When the new club member hits a huge high note at karaoke
+avoid:
+- 처음 보는 사람을 '찐따 같았는데'라며 평가하기
+- 윗사람 앞에서 칭찬이라며 그대로 말하기
+avoid_en:
+- Telling a stranger they looked like a loser
+- Saying it as praise to a superior
+swap:
+  keep:
+  - '''힘숨'' 뒤에 반전'
+  change:
+  - 숨기고 있던 실력
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 반전 장면 직후에 글자를 크게. 앞의 평범한 모습을 1~2초 먼저 보여 준다.
+  example:
+    situation: 과묵하던 조원이 엑셀을 30초 만에 끝냈을 때
+    text: 힘숨찐이었네
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: '''찐따''라는 비하어가 들어 있어 당사자에게는 조심해서 써요.'
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 반전 실력
+  - 조용한 고수
+  - 게임
+  - 발표
+  see:
+  - 주인공
+  - 각성
+  - 안경
+  - 반전
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 애니·만화
+  - 게임
+  from:
+  - 웹소설
+  find:
+  - 힘을 숨김 뜻
+  - 조용한데 알고 보니 고수
+  - 평범한 척하는 실력자
+  - 주인공이 힘 숨기는 말

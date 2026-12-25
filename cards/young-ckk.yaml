@@ -1,0 +1,165 @@
+id: young-ckk
+name:
+  ko: 영크크 vs 늙크크(올크크)
+  en: null
+aliases:
+- 영크크
+- 영ㅋㅋ
+- 늙크크
+- 올크크
+- Old Creator Crew
+- 크크테스트
+- 관크크
+- 꼰크크
+- 틀크크
+kind: line
+origin:
+  region: kr
+  source: 코르티스(CORTIS) 'YOUNGCREATORCREW' 제목 줄임, 2월 선공개
+  year: 2026
+  who: 코르티스
+  line: 너보단 내가 영크크다 / 늙크크를 회사에서 석방하라
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EC%98%81%ED%81%AC%ED%81%AC
+  src2: https://letter.wepick.kr/post/25159
+fetch:
+  query:
+  - 영크크 늙크크
+  - 코르티스 YOUNGCREATORCREW
+  urls:
+  - url: https://www.youtube.com/watch?v=tCSBgOIA63M
+    start: '0:14.5'
+    end: '0:26.0'
+    note: CORTIS(공식) — CORTIS 공식 음원 영상(정지 커버). 0:14.5부터 후렴 '영크크' 반복구가 시작됨(정지화면이라 대표 이미지·음원 구간 확인).
+  local: null
+meaning: 젊고 트렌디하면 영크크, 반대는 늙크크
+explain: 그룹 코르티스의 노래 'YOUNGCREATORCREW' 제목을 줄인 말로, 2026년 2월 챌린지부터 퍼졌다. 지금은 젊고 유행에 밝은 것을 뜻하고 촌스러우면 늙크크라 한다. 누가 더
+  요즘 사람인지 따질 때 쓴다.
+meaning_en: Young and trendy versus old-fashioned
+emotion:
+- 자랑
+- 자조
+- 장난
+use_when:
+- 동생이 쓰는 말을 못 알아듣고 혼자 뜻을 검색할 때
+- 회식에서 부장님이 요즘 춤을 췄는데 작년 것일 때
+- 친구가 아직도 컬러링 설정하는 걸 발견했을 때
+- 처음 보는 포즈로 사진 찍는 후배를 따라 할 때
+use_when_en:
+- When you secretly google your sibling's slang
+- When the boss dances a trend from last year
+- When a friend still sets a ringback tone
+- When you copy a junior's brand-new photo pose
+avoid:
+- 특정 세대를 비하하는 쪽으로 쓰기
+- 곡 소리를 길게 쓰기(음원 저작권)
+- 영크크/늙크크 대비 없이 쓰기
+avoid_en:
+- Using it to put down a specific generation
+- Playing the song audio at length (song copyright)
+- Using it without the young-kk / old-kk contrast
+swap:
+  keep:
+  - 영크크/늙크크 대비
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 젊은/늙은 두 컷을 박에 맞춰 대비시키며 한 줄만 얹는다. 무음.
+  example:
+    situation: 신입생 앞 3학년
+    text: 너보단 내가 영크크다
+    situation_en: A third-year in front of freshmen
+    text_en: I'm more 영크크 (young and trendy) than you
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-02
+risk:
+  level: mid
+  note: 문구는 안전하지만 곡 소리에는 음원 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - CORTIS(코르티스)
+  - 류승룡(늙크크를 늘 크크로 들음)
+  - 류승룡
+  works:
+  - YOUNGCREATORCREW
+  - GREENGREEN(CORTIS 2집)
+  - CORTIS YOUNGCREATORCREW
+  - CORTIS EP 2집 GREENGREEN
+  situations:
+  - 세대 구분
+  - 트렌디
+  - MZ
+  - 나이
+  - 유행
+  - 늙음
+  - 젊음
+  - 취향 테스트
+  - 유행 감각
+  - 세대 차이
+  - 아재 개그
+  - 트렌드 테스트
+  - 댓글 놀이
+  topic:
+  - 줄임말·신조어
+  - 아이돌
+  - 인터넷 문화
+  from:
+  - 코르티스
+  find:
+  - 젊고 트렌디
+  - 늙은 사람 반대말
+  - 2030 자기 칭하기
+  - 영크크
+  - 트렌디한 사람
+  - 늙크크
+  - 젊은 느낌 신조어
+variants:
+- text: 늙크크
+  note: 영크크의 반대말, Young을 늙으로 바꿈. 비하 뉘앙스가 덜해 예능에서도 인용
+  src: https://namu.wiki/w/영크크
+  use: false
+- text: 크크테스트
+  note: 자기 취향이 유행에 얼마나 맞는지 알아보는 놀이
+  src: https://namu.wiki/w/영크크
+  use: false
+- text: 영크크 / 영ㅋㅋ
+  note: 코르티스 노래 YOUNGCREATORCREW 줄임말에서 나온 2026년 유행어. 트렌디함·젊은 감각을 뜻함.
+  src: https://namu.wiki/w/%EC%98%81%ED%81%AC%ED%81%AC
+  use: false
+- text: 올크크 (Old Creator Crew)
+  note: 원곡 가사에서 언급된 영크크의 초기 반대말.
+  src: https://namu.wiki/w/%EC%98%81%ED%81%AC%ED%81%AC
+  use: false
+- text: 관크크 / 꼰크크 / 틀크크
+  note: 늙크크에서 한 단계 더 매운맛으로 변형된 세대·아재 놀림 접두 조합.
+  src: https://namu.wiki/w/%EC%98%81%ED%81%AC%ED%81%AC
+  use: false
+- text: 발음 논쟁 자체가 영크크하지 않다
+  note: 늙크크 발음([늘크크] vs [늑크크]) 따지는 것 자체를 놀리는 메타 댓글.
+  src: https://namu.wiki/w/%EC%98%81%ED%81%AC%ED%81%AC
+  best: true
+  text_en: The pronunciation debate itself isn't 영크크 (young and trendy)
+  note_en: Meta comment teasing the fuss over how to pronounce '늙크크'
+- text: 영크크는 나이가 아닌 정신이다
+  note: 코르티스 인터뷰 발언. 댓글에서 나이와 무관한 감각 판정용으로 인용.
+  src: https://namu.wiki/w/%EC%98%81%ED%81%AC%ED%81%AC
+  text_en: 영크크 (being "young-kk") is a mindset, not an age
+  note_en: CORTIS interview remark; quoted in comments
+- text: 늘 크크 거린다
+  note: 배우 류승룡이 늙크크의 뜻을 오해해 한 발언이 밈으로 언급됨.
+  src: https://namu.wiki/w/%EC%98%81%ED%81%AC%ED%81%AC
+  text_en: They're always going 'keuk-keuk' (chuckling)
+  note_en: actor Ryu Seung-ryong's misreading of 'old-kk', now a meme

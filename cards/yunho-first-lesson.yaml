@@ -1,0 +1,141 @@
+id: yunho-first-lesson
+name:
+  ko: 이건 첫 번째 레슨 (유노윤호 'Thank U' 레슨 밈)
+  en: Yunho 'Thank U' lesson meme
+aliases:
+- 레슨 밈
+- 유노윤호 레슨
+- 유노윤호 Thank U
+kind: format
+origin:
+  region: kr
+  source: 유노윤호 솔로곡 'Thank U'(2021) 뮤직비디오·무대. 유튜버 룩삼 리액션 영상으로 2025-06 말 재발견
+  year: 2021
+  who: '유노윤호 / 리액션: 유튜버 룩삼'
+  line: 이건 첫 번째 레슨 (번호를 바꿔 '두 번째 레슨', '세 번째 레슨'으로 이어 붙임)
+  look: 007급으로 진지한 뮤비·극장식 연출 + 번호를 붙여 조언을 나열하는 '레슨 N' 구조. 숫자 이모지·손동작을 곁들인 자막으로 많이 만든다.
+  verified: checked
+  src: https://gogumafarm.kr/%ec%9d%b4%ea%b1%b4-%ec%b2%ab-%eb%b2%88%ec%a7%b8-%eb%a0%88%ec%8a%a8-%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88%ec%9d%80-%ec%95%8c%ea%b3%a0-%ea%b0%80%ea%b8%b0-2025%eb%85%84-7/
+  src2: https://letter.wepick.kr/post/1478
+fetch:
+  query:
+  - 유노윤호 레슨 밈
+  - Thank U 유노윤호 룩삼
+  - 이건 첫번째 레슨
+  urls:
+  - url: https://www.youtube.com/watch?v=AMUJqXbC2D0
+    start: '0:44.5'
+    end: '0:51.0'
+    note: KBS 한국방송(공식) — KBS 뮤직뱅크 공식 무대. 0:44.3에 '이건 첫 번째 레슨'으로 시작해 0:47~0:50.9에 두 번째 레슨으로 이어짐.
+  - url: https://www.youtube.com/watch?v=ylUX9pfdBbs
+    start: null
+    end: null
+    note: SMTOWN(공식) — 'U-KNOW 유노윤호 "Thank U" MV'(459초). 같은 곡 KBS 뮤직뱅크 무대 영상도 있음. '첫 번째 레슨' 구간 시각은 못 잡음.
+  local: null
+meaning: 번호를 붙여 진지하게 가르치는 말 형식
+explain: 유노윤호의 2021년 곡 'Thank U'에 나오는 레슨 구절이 2025년 유튜버 룩삼의 반응 영상으로 다시 떴다. 지나치게 진지해서 웃기다. 첫째, 둘째 번호를 매겨 조언이나 요령을
+  늘어놓을 때 쓴다.
+meaning_en: Listing advice as deadly serious numbered lessons
+emotion:
+- 진지한 웃음
+- 허세
+- B급
+use_when:
+- 신입 알바에게 진상 손님 대처법을 엄숙하게 전수할 때
+- 자취를 시작한 동생에게 곰팡이 막는 법을 알려 줄 때
+- 소개팅 나가는 친구에게 하지 말 것을 세 가지 일러 줄 때
+- 게임 초보에게 죽지 않는 요령을 비장하게 설명할 때
+use_when_en:
+- When you solemnly teach a rookie to handle rude customers
+- When you tell a sibling living alone how to stop mold
+- When you give a friend three blind date don'ts
+- When you gravely teach a newbie how not to die
+avoid:
+- 가사를 자막으로 그대로 옮겨 쓰기
+- 원곡 소리 사용
+avoid_en:
+- Copying the lyrics straight into captions
+- Using the original song's audio
+swap:
+  keep:
+  - '''N번째 레슨'' 순서 구조'
+  - 진지한 톤
+  change:
+  - 레슨 내용(시험·돈·AI 팁)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 비장한 표정 컷마다 '첫 번째 레슨'처럼 번호를 크게 달고 조언은 짧게 한 줄씩 붙인다.
+  example:
+    situation: 손가락 하나를 펴며
+    text: 첫 번째 레슨, 시험 전날은 자자
+    situation_en: Holding up one finger
+    text_en: 'Lesson one: sleep the night before the exam'
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2025-07
+risk:
+  level: high
+  note: 원곡·뮤직비디오·무대는 SM과 KBS 저작물이에요. '레슨 N' 글자 구조만 쓰고, 원곡 소리는 짧게도 쓰지 않는 게 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 유노윤호
+  - 룩삼(유튜버)
+  works:
+  - 유노윤호 'Thank U'(2021)
+  - KBS 뮤직뱅크 무대 영상
+  situations:
+  - 조언
+  - 팁
+  - 레슨
+  - 순서
+  - 진지
+  - 허세
+  - 과외
+  - 루틴
+  see:
+  - 춤
+  - 뮤직비디오
+  - 숫자
+  topic:
+  - 노래
+  - 아이돌
+  - 춤
+  from:
+  - 뮤직뱅크
+  find:
+  - 레슨 하나 둘 셋
+  - 진지한 가수
+  - 번호 붙여 조언
+  - B급 뮤비
+  - 진지해서 웃김
+  - 손동작 레슨
+  - 조언 나열
+  - 첫 번째 레슨
+variants:
+- text: '이건 첫번째 레슨 🎶 현타참기💦 #유노윤호 #땡큐'
+  note: 레슨 번호에 자기 다짐을 붙인 쇼츠 제목
+  src: https://www.youtube.com/shorts/lmu9DdLDkSU
+  best: true
+  text_en: '이건 첫번째 레슨 (This is the first lesson) 🎶 holding back the reality check 💦 #UKnowYunho #ThankU'
+  note_en: 'Shorts title: own resolution attached to a lesson number'
+- text: 아들들아 지금부터 레슨을 시작한다.
+  note: 아빠가 아들들에게 '레슨'을 하는 형식으로 바꾼 쇼츠 제목
+  src: https://www.youtube.com/shorts/CHvybYXQfEo
+  text_en: Sons, the lesson starts now.
+  note_en: 'Shorts title: a dad giving ''lessons'' to his sons'
+- text: 이건 첫 번째 레슨 엄마한테 XX하기?! | 개그콘서트
+  note: 개그콘서트 코너에서 레슨 형식을 패러디한 클립 제목
+  src: https://www.youtube.com/shorts/wxPUAOb3zRA
+  text_en: 'This is the first lesson: doing XX to Mom?! | Gag Concert'
+  note_en: Clip title; a Gag Concert sketch parodying the lesson format

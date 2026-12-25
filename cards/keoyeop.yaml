@@ -1,0 +1,105 @@
+id: keoyeop
+name:
+  ko: 커엽다
+  en: Keoyeopda (Cute, Yaminjeongeum)
+aliases:
+- 커엽
+- 커여워
+- 커엽네
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 국내야구 갤러리 (야민정음)
+  year: 2014
+  who: null
+  line: 커엽다
+  look: '''귀엽다''의 ''귀''를 닮은 글자 ''커''로 바꿔 적는 인터넷 표기'
+  verified: web
+  src: https://namu.wiki/w/%EC%95%BC%EB%AF%BC%EC%A0%95%EC%9D%8C
+  src2: http://press.uos.ac.kr/news/articleView.html?idxno=9849
+fetch:
+  query:
+  - 커엽다 뜻
+  - 야민정음 커엽다
+  urls: []
+  local: null
+meaning: '''귀엽다''를 모양 비슷한 글자로 바꿔 쓴 야민정음 표현'
+explain: '''야민정음''은 모양이 닮은 글자로 바꿔 적는 말놀이로, 2014년 초 디시인사이드 국내야구 갤러리에서 크게 유행했다. ''커엽다''는 ''귀''를 닮은 ''커''로 바꿔 적은 ''귀엽다''다.
+  동물·아이돌·캐릭터가 귀여울 때 댓글이나 자막에 쓴다.'
+meaning_en: A playful misspelling of 'gwiyeopda' (cute) from Yaminjeongeum, swapping the visually similar Hangul
+  syllables '귀' and '커'.
+emotion:
+- 귀여움
+- 애정
+- 장난
+use_when:
+- 강아지나 고양이가 어설프게 졸고 있는 사진을 볼 때
+- 좋아하는 아이돌이나 캐릭터가 엉뚱한 실수를 했을 때
+- 친구가 잔뜩 긴장한 표정으로 셀카를 보냈을 때
+- 후배나 동생이 서툴게 뭔가를 열심히 할 때
+use_when_en:
+- When seeing a photo of a dog or cat awkwardly nodding off
+- When a favorite idol or character makes a goofy little mistake
+- When a friend sends a stiff, nervous-looking selfie
+- When a younger friend tries earnestly at something clumsy
+avoid:
+- 맞춤법이 중요한 공문서나 과제·이력서
+- 특정 커뮤니티 출처의 말투가 거슬리는 공식 브랜드 채널
+avoid_en:
+- Official documents, homework, or resumes requiring standard spelling
+- Formal brand accounts where community-origin slang feels out of place
+swap:
+  keep:
+  - '''귀''를 ''커''로 바꾼 모양 장난'
+  - 친근한 감탄 어투
+  change:
+  - 귀여운 대상이나 어미(커여워, 커엽네)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 자막으로 적을 때 폰트가 커야 '귀'처럼 헷갈리는 맛이 잘 안 죽는다. 소리 내어 읽을 때도 '커엽다' 그대로 읽는다.
+  example:
+    situation: 친구가 보내준 아기 고양이 짤에 답장할 때
+    text: 아 진짜 너무 커여워
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 말놀이 표기라 저작권은 없지만, 유래 커뮤니티를 꺼리는 곳에서는 조심해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 귀여움
+  - 댓글
+  - 칭찬
+  - 동물
+  see:
+  - 텍스트
+  - 댓글
+  - 자막
+  - 동물 사진
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  - 인터넷 문화
+  - 동물
+  from:
+  - 야민정음
+  - 국내야구 갤러리
+  find:
+  - 귀엽다를 커엽다로 쓰는 이유
+  - 댕댕이 띵작 같은 말
+  - 비슷한 한글 바꿔 쓰기
+  - 야갤 문자 유희

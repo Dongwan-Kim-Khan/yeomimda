@@ -1,0 +1,123 @@
+id: cheks-pamat
+name:
+  ko: 첵스 파맛
+  en: Green Onion Chex (Chex Pamat)
+aliases:
+- 파맛 첵스
+- 첵스초코나라 부정선거
+- 차카
+- GG 소비자의 의견에 따르겠습니다
+kind: scene
+origin:
+  region: kr
+  source: 농심켈로그 '첵스초코나라 대통령 선거' 이벤트(2004)·첵스 파맛 광고(2020)
+  year: 2004
+  who: 차카·체키 (캐릭터), 가수 태진아 (2020 광고)
+  line: GG, 소비자의 의견에 따르겠습니다
+  look: 초록 양복과 모자를 쓴 태진아가 사과 노래를 부른 뒤 켈로그 로고가 GG로 바뀌며 파맛 시리얼 상자가 등장하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%B2%B5%EC%8A%A4%20%ED%8C%8C%EB%A7%9B
+  src2: https://www.huffingtonpost.kr/article/98421
+fetch:
+  query:
+  - 첵스 파맛 광고
+  - 파맛 첵스 차카 체키
+  urls:
+  - url: https://www.youtube.com/watch?v=3IM_yd8eLPs
+    start: '0:58.0'
+    end: '1:04.8'
+    note: Kellogg korea — 로고가 GG로 바뀌며 소비자 의견에 따르겠다고 사과하고 첵스 파맛을 공개하는 공식 광고
+  local: null
+meaning: 오래 끈 장난 민원이 결국 현실이 된 기업 백기 선언
+explain: 2004년 농심켈로그의 시리얼 캐릭터 투표에서 네티즌이 '파맛' 공약을 내건 차카에 몰표를 던졌다가 체키가 당선돼 '부정선거' 밈이 생겼다. 2020년 7월 실제 한정판 출시와 함께 낸
+  〈첵스파맛〉 사과 광고에서 'GG'를 선언했다. 끈질긴 요청이 결국 받아들여졌을 때 쓴다.
+meaning_en: An online prank vote for green-onion cereal that became a 16-year meme until Kellogg's actually released
+  it in 2020.
+emotion:
+- 황당함
+- 유쾌함
+- 통쾌함
+use_when:
+- 친구들과 장난삼아 올린 요청을 가게나 회사가 진짜 반영해 줄 때
+- 게임 유저들이 몇 년째 외친 패치가 결국 공식 업데이트로 떴을 때
+- 학과 단톡방에서 농담처럼 말한 행사 메뉴가 실제로 채택됐을 때
+- 장난 투표가 예상 밖의 결과로 흘러 담당자가 당황하는 상황
+use_when_en:
+- When a joke suggestion you sent actually gets adopted by a brand or shop
+- When a game patch players begged for over years finally drops
+- When a silly menu idea from a class group chat gets picked for real
+- When a lighthearted poll goes sideways and catches the organizer off guard
+avoid:
+- 실제 선거 개표 조작 의혹이나 정치 공방 영상에 농담처럼 끼워 넣기
+- 심각한 고객 피해 사과 영상
+avoid_en:
+- Clips discussing real-world election fraud claims or partisan disputes
+- Serious corporate apologies involving real customer harm
+swap:
+  keep:
+  - 장난 투표가 실제 출시로 이어졌다는 반전
+  - GG를 치며 받아들이는 유머
+  change:
+  - 오래 기다린 제품·공약·업데이트 이름
+edit:
+  layout: hero
+  sec: 7.0
+  audio: original
+  note: 로고가 GG로 바뀌는 0:58~1:04 구간만 짧게 쓰거나, 앞쪽 태진아 등장(0:09.5~0:17.0)·관짝춤(0:46.5~0:50.5) 컷을 골라 쓴다.
+  example:
+    situation: 몇 년째 건의하던 학식 메뉴가 드디어 오늘 나왔을 때
+    text: GG, 소비자의 의견에 따르겠습니다
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2004
+risk:
+  level: high
+  note: 기업 공식 광고 영상과 가수 초상이 포함돼 있어 상업적 재가공은 주의해야 해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 태진아
+  - 차카
+  - 체키
+  works:
+  - 첵스 파맛 광고
+  situations:
+  - 역전
+  - 장난 투표
+  - 민원 실현
+  - 유쾌한 사과
+  - 밈 현실화
+  see:
+  - 초록 정장
+  - 켈로그 로고
+  - GG 자막
+  - 시리얼 상자
+  topic:
+  - 광고
+  from:
+  - 농심켈로그 첵스 초코 이벤트
+  find:
+  - 파맛 시리얼 투표 사건
+  - 16년 만에 출시된 시리얼
+  - 태진아 미안 미안해 파맛 광고
+  - 차카 복권 밈
+variants:
+- text: '#PrayForChex'
+  note: 2019년 이벤트 15주기 당시 트위터에 퍼진 해시태그
+  src: https://www.huffingtonpost.kr/article/98421
+  text_en: '#PrayForChex'
+  note_en: Twitter hashtag circulated on the 15th anniversary in 2019
+- text: 단짠단짠 첵스파맛
+  note: 2020년 공식 광고 엔딩 문구
+  src: https://www.youtube.com/watch?v=3IM_yd8eLPs
+  text_en: Sweet-and-salty Chex Pamat
+  note_en: Ending tagline of the official 2020 launch commercial

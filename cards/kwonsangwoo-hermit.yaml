@@ -1,0 +1,135 @@
+id: kwonsangwoo-hermit
+name:
+  ko: 권상우 소라게
+  en: Kwon Sang-woo hermit crab
+aliases:
+- 소라게 모자
+- 등껍질 속으로 들어가는 소라게
+- 권상우 비니모자
+- 권상우 소라게 패러디
+kind: scene
+origin:
+  region: kr
+  source: MBC 드라마 슬픈연가 (2005)
+  year: 2005
+  who: 권상우
+  line: null
+  look: 눈물 참으며 천천히 모자로 얼굴을 가림
+  verified: checked
+  src: https://namu.wiki/w/%EC%8A%AC%ED%94%88%20%EC%97%B0%EA%B0%80
+  src2: null
+fetch:
+  query:
+  - 권상우 소라게
+  urls:
+  - url: https://www.youtube.com/watch?v=xPdtXJvsnnU
+    start: '0:22.5'
+    end: '0:31.5'
+    note: MBCdrama(공식) — MBC 드라마 '슬픈연가'(2005)에서 권상우가 눈물을 참으며 니트 모자를 천천히 눌러 얼굴을 가리는 소라게 원본 장면.
+  local: null
+meaning: 슬프거나 민망해 모자를 내려 얼굴을 숨기는 짤
+explain: 2005년 MBC 드라마 「슬픈연가」에서 권상우가 비니를 끌어내려 우는 얼굴을 가린 장면이다. 소라게가 껍데기로 들어가는 것 같다고 해서 붙은 이름으로, 눈물이나 창피함을 감추고 숨어
+  버리고 싶을 때 쓴다.
+meaning_en: Pulling a beanie over your face to hide tears or embarrassment
+emotion:
+- 슬픔
+- 민망
+use_when:
+- 발표 중 말이 꼬여 얼굴이 새빨개졌을 때
+- 단톡방에 잘못 보낸 메시지를 뒤늦게 발견했을 때
+- 친구 결혼식 축사를 듣다 혼자 울컥했을 때
+- 좋아하는 사람 앞에서 음 이탈을 냈을 때
+use_when_en:
+- When you tangle your words mid-presentation and turn red
+- When you spot the message you sent to the wrong chat
+- When you tear up alone during a wedding toast
+- When your voice cracks in front of your crush
+avoid:
+- 진짜 슬픈 일·추모 장면에 장난으로 쓰기
+- 원본 드라마 장면을 길게 잘라 쓰기(저작권)
+- 학교·공모전 제출 영상(드라마 원본 저작권)
+avoid_en:
+- Joking with it on truly sad events or memorial scenes
+- Cutting the original drama scene long
+- School or contest videos (drama copyright)
+swap:
+  keep:
+  - 모자로 가리는 동작
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 눈물 참으며 모자로 얼굴을 가리는 동작 전체를 잘라 쓰고, 슬픈데 감추는 컷 직후에 얹는다. 원음.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면이라 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 권상우(서준영 역)
+  - 연정훈(이건우 역)
+  - 김희선(박혜인 역)
+  works:
+  - 슬픈 연가(MBC 수목 미니시리즈, 2005-01-05~03-17, 20부작)
+  - 유 퀴즈 온 더 블럭 326회(2026-01-07, 소라게 재연)
+  - 꽃만 키우는데 너무 강함(웹툰 패러디)
+  - 내연동물 조연(권상우 소라게 인간 패러디 캐릭터)
+  situations:
+  - 숨고 싶음
+  - 민망함
+  - 슬픔을 감춤
+  - 모자로 얼굴 가림
+  - 우는 척
+  - 소라게
+  see:
+  - 모자
+  - 소라게
+  - 우는 얼굴
+  - 비니
+  topic:
+  - 드라마
+  - 표정 짤
+  - 동물
+  from:
+  - 슬픈 연가
+  find:
+  - 모자로 얼굴 가리기
+  - 숨고 싶을 때
+  - 소라게처럼 숨기
+  - 눈물 참는 남자
+  - 슬픔 감추는 장면
+  - 민망해서 숨기
+  - 비니 푹 눌러쓰기
+  - 드라마 슬픈 장면
+variants:
+- text: 메리 권상우 소라게on
+  note: '디시 스텔라이브 갤 글 제목: 방송인이 모자로 얼굴 가린 장면을 소라게라 부름'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=stellive&no=8132007
+  best: true
+  text_en: Mary, 권상우 소라게 (Kwon Sang-woo hermit crab) mode on
+  note_en: DC StelLive title; a streamer hiding her face in a hat
+- text: 권상우 소라게 패러디(모자를 내려 얼굴을 가리는 동작)
+  note: 김희선 곁의 연정훈을 본 권상우가 비니를 끌어 내려 우는 얼굴을 숨기는 장면. 한동안 그 모자는 '소라게 모자'로 불림
+  src: https://namu.wiki/w/%EC%8A%AC%ED%94%88%20%EC%97%B0%EA%B0%80
+  use: false
+- text: 권상우 소라게 따라햌ㅅ으면 바로 생존
+  note: '디시 SOOP 갤 글 제목: 소라게 동작을 따라 했으면 살았다는 농담'
+  src: https://gall.dcinside.com/mini/board/view/?id=soopsosopbj&no=6644455
+  text_en: If you'd copied Kwon Sang-woo's 소라게 (hermit crab) move, you'd have survived right away
+  note_en: DC SOOP gallery title; a joke about copying the move
+- text: 이거 권상우 소라게 그거 아니긔?
+  note: '디시 여자연예인 갤 글 제목: 비슷한 포즈를 보고 소라게라 알아봄'
+  src: https://gall.dcinside.com/board/view/?id=w_entertainer&no=26334880
+  text_en: Isn't this that Kwon Sang-woo hermit crab thing?
+  note_en: 'DC actress gallery title: recognizing a similar pose'

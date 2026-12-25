@@ -1,0 +1,111 @@
+id: munjeajiman-choegang
+name:
+  ko: 두 사람은 문제아지만 최강
+  en: Two Problem Children, Yet the Strongest
+aliases:
+- 두 사람은 최강이지만 문제아
+- 둘은 문제아지만 최강
+kind: image
+origin:
+  region: kr
+  source: 만화 〈주술회전〉 회옥·옥절 편 3화 표지 문구
+  year: 2019
+  who: 고죠 사토루, 게토 스구루
+  line: 두 사람은 문제아지만 최강
+  look: 고등학생 시절 고죠와 게토가 나란히 서 있는 흑백 표지 컷 위에 큰 글씨로 문구가 얹힌 모습
+  verified: web
+  src: https://namu.wiki/w/%EA%B3%A0%EC%A3%A0%20%EC%82%AC%ED%86%A0%EB%A3%A8/%EB%B0%88
+  src2: https://m.blog.naver.com/ink2777/224264864852
+fetch:
+  query:
+  - 두 사람은 문제아지만 최강
+  - 주술회전 고죠 게토 문제아 최강 짤
+  urls: []
+  local: null
+meaning: 사고는 쳐도 실력은 압도적인 두 사람 콤비
+explain: 만화 〈주술회전〉 회옥·옥절 편 3화 첫머리 표지에 적힌 문구에서 온 짤이다. 고등학생 시절의 고죠 사토루와 게토 스구루를 가리킨 말인데, 오글거리면서도 어디에나 잘 맞아 패러디가 많다.
+  골칫덩이지만 실력은 최고인 두 사람을 소개할 때 쓴다.
+meaning_en: A line from a Jujutsu Kaisen chapter cover about two troublemakers who are still the strongest, reused
+  for chaotic powerhouse duos in games, anime, and sports.
+emotion:
+- 유쾌
+- 패러디
+- 자신감
+- 과장
+use_when:
+- 팀플에서 둘 다 지각은 하는데 발표는 만점 받아 올 때
+- 게임에서 채팅으로 싸우면서도 2인 캐리로 판을 쓸어 버릴 때
+- 알바 동기 둘이 실수는 잦은데 피크타임 주문은 제일 빨리 쳐낼 때
+- 친구 둘이 맨날 투닥거리다가 내기 게임에선 최강 팀으로 묶일 때
+use_when_en:
+- When two teammates are always late yet still ace the group presentation
+- When a gaming duo argues in chat while effortlessly carrying the match
+- When two part-time coworkers goof around yet handle rush hour fastest
+- When two bickering friends become an unbeatable team in a friendly match
+avoid:
+- 진짜 사고나 범죄를 저지른 사람 두 명을 묶는 게시물
+- 광고·공모전에 만화 원작 표지 컷 그대로 쓰기
+avoid_en:
+- Posts pairing people involved in real crimes or serious incidents
+- Using the original manga cover panel directly in ads or contests
+swap:
+  keep:
+  - '''두 사람은 ~지만 ~'' 두 구절 대비'
+  - 나란히 선 2인 컷 구도
+  change:
+  - 두 인물
+  - 앞의 결점이나 뒤의 강점 단어
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 두 사람이 나란히 선 정지 사진 위에 굵은 흰 글씨로 2초 띄운다. 뒤에 결점을 하나 보여 준 뒤 반전으로 붙이면 맛있다.
+  example:
+    situation: 매번 지각하는데 매출 1·2위 찍는 알바 동기 둘
+    text: 두 사람은 문제아지만 최강
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 만화·애니메이션 공식 이미지와 캐릭터라 저작권은 원작사와 제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 고죠 사토루
+  - 게토 스구루
+  works:
+  - 주술회전
+  situations:
+  - 듀오
+  - 반전
+  - 실력자
+  - 패러디
+  see:
+  - 두 사람
+  - 표지 컷
+  - 글씨 합성
+  topic:
+  - 애니·만화
+  - 표정 짤
+  from:
+  - 주술회전
+  find:
+  - 문제아지만 최강 짤
+  - 고죠 게토 둘이 서 있는 표지
+  - 골 때리는 최강 듀오 밈
+  - 두 사람은 그냥 문제아
+variants:
+- text: 두 사람은 그냥 문제아
+  note: 파생 표현('최강'을 뺀 버전)
+  src: https://namu.wiki/w/%EA%B3%A0%EC%A3%A0%20%EC%82%AC%ED%86%A0%EB%A3%A8/%EB%B0%88
+  text_en: The two are just problem children
+  note_en: Variant removing 'the strongest'

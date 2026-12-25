@@ -1,0 +1,132 @@
+id: dokchim-sugeo
+name:
+  ko: 독침수거
+  en: Poison pen retrieval
+aliases:
+- 무한도전 3대 미스터리
+- 정실장 독침수거
+kind: scene
+origin:
+  region: kr
+  source: 무한도전 (MBC) 네 꿈을 펼쳐라 특집 (2008-04-05)
+  year: 2008
+  who: 정실장(정석권)
+  line: (독침 볼펜을 손으로 잡아 올림)
+  look: 박명수가 던진 독침 볼펜을 정실장이 태연하게 잡음
+  verified: checked
+  src: https://namu.wiki/w/%EB%AC%B4%ED%95%9C%EB%8F%84%EC%A0%84%203%EB%8C%80%20%EB%AF%B8%EC%8A%A4%ED%84%B0%EB%A6%AC
+fetch:
+  query:
+  - 무한도전 독침수거 정실장 네 꿈을 펼쳐라
+  urls:
+  - url: https://www.youtube.com/watch?v=0b9gC3ohoqs
+    start: '4:23.5'
+    end: '4:31.5'
+    note: 'MBCentertainment(공식) — 무한도전 네 꿈을 펼쳐라(2008-04-05) 박명수가 던진 볼펜(독침발사)을 정실장이 태연하게 잡아 올리는 장면 (화면 자막: 독침발사 /
+      독침수거)'
+  local: null
+meaning: 3대 미스터리 중 하나. 신기한 반사신경
+explain: 〈무한도전〉 3대 미스터리 중 하나로, 박명수가 던진 독침 볼펜을 한 출연자가 태연하게 손으로 잡아낸 장면. 신기한 반사신경을 보여 줄 때 쓴다.
+meaning_en: '''Poison dart retrieval'' — called one of ''three great mysteries''; an unbelievable reflex move.'
+emotion:
+- 황당
+- 웃김
+use_when:
+- 신기한 장면
+- 친구가 던진 물건을 뒤도 안 보고 한 손으로 받을 때
+- 떨어지는 컵을 반사신경으로 태연하게 낚아챌 때
+- 누가 장난으로 던진 볼펜을 아무렇지 않게 잡아낼 때
+use_when_en:
+- Mind-blowing moments
+- Catching a thrown object one-handed without even looking
+- Calmly snatching a falling cup with pure reflex
+- Casually catching a pen someone tossed at you as a prank
+avoid:
+- MBC 원본 영상을 길게 쓰기(저작권)
+- 박명수·정실장 본인을 조롱하는 연출
+- 독침 상황이 아닌 평범한 신기함에만 쓰기
+avoid_en:
+- Using a long original MBC clip (copyright)
+- Staging that mocks Park Myung-soo or Manager Jeong themselves
+- Using it for plain 'that's neat' moments, not a poison-dart situation
+swap:
+  keep:
+  - 태연한 표정
+  change:
+  - 없음
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 신기한 반사신경 컷에 태연한 표정을 박에 맞춘다. 원음 낮게 또는 문구만.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 영상과 자막에는 저작권이 있어요. 문구만 쓰면 괜찮아요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 정실장(정석권)
+  - 박명수
+  - 최코디(최종훈)
+  works:
+  - 무한도전
+  situations:
+  - 황당한 반응
+  - 태연함
+  - 던진 물건 받기
+  - 개그 오디션
+  - 의도치 않은 신기
+  - 빵 터짐
+  see:
+  - 볼펜
+  - 남자
+  topic:
+  - 예능
+  - 코미디
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 볼펜 던지고 잡는 장면
+  - 독침 날아오는 순간
+  - 반사신경 좋은 사람
+  - 태연하게 잡음
+  - 무도 미스터리
+  - 날아온 볼펜 캐치
+  - 정장 입은 비서
+  - 신기한 반사신경
+variants:
+- text: 독침 수거하는 류현진
+  note: 야구 투수가 강습 타구를 잡아낸 장면 쇼츠 제목
+  src: https://www.youtube.com/watch?v=FcLvapnWVgU
+  best: true
+  text_en: Ryu Hyun-jin doing 독침수거 (an unbelievable reflex catch)
+  note_en: 'Shorts title: a pitcher snags a hard-hit comebacker'
+- text: '진기명기(박명수 → 전진): 던진 셔틀콕을 손으로 얼굴 닦다 왼손으로 잡음'
+  note: 3대 미스터리의 두 번째, 2008-09-06 베이징 올림픽 특집 '다찌지리와 리남매 편'
+  src: https://namu.wiki/w/%EB%AC%B4%ED%95%9C%EB%8F%84%EC%A0%84%203%EB%8C%80%20%EB%AF%B8%EC%8A%A4%ED%84%B0%EB%A6%AC
+  use: false
+- text: '삼각패스(유재석 → 정준하 → 길): 물병이 길 머리에 떨어짐'
+  note: 3대 미스터리 세 번째, 2014-03-01 '형! 어디가?'
+  src: https://namu.wiki/w/%EB%AC%B4%ED%95%9C%EB%8F%84%EC%A0%84%203%EB%8C%80%20%EB%AF%B8%EC%8A%A4%ED%84%B0%EB%A6%AC
+  use: false
+- text: '"끝내기를 막아내는 독침 수거 ㄷㄷ"  feat. 최준용'
+  note: 야구 수비 장면에 '독침 수거'를 붙인 쇼츠 제목
+  src: https://www.youtube.com/watch?v=Ou4mqjw_OJc
+  text_en: '"독침 수거 (unreal reflex grab) that stops a walk-off, wow" feat. Choi Jun-yong'
+  note_en: 'Shorts title: ''독침 수거'' on a baseball fielding play'
+- text: 셔틀콕 독침수거
+  note: 배드민턴 셔틀콕을 잡아낸 장면 제목
+  src: https://www.youtube.com/watch?v=m9nyXavQ1qI
+  text_en: Shuttlecock 독침수거 (poison-dart-style catch)
+  note_en: Title of a clip catching a badminton shuttlecock

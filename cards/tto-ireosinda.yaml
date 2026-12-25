@@ -1,0 +1,104 @@
+id: tto-ireosinda
+name:
+  ko: 또 이러신다
+  en: There You Go Again (Eat Your Meal)
+aliases:
+- 또 이러신다 밥이나 드세요
+- 어르신 또 이러신다
+- 밥이나 드세요
+kind: image
+origin:
+  region: kr
+  source: 디시인사이드 등 커뮤니티 (스톡 사진 짤방)
+  year: 2021
+  who: null
+  line: 또 이러신다.. 밥이나 드세요
+  look: 노인에게 밥을 떠먹여 주는 스톡 사진 아래에 '또 이러신다.. 밥이나 드세요'를 적은 짤
+  verified: web
+  src: https://namu.wiki/w/%EB%98%90%20%EC%9D%B4%EB%9F%AC%EC%8B%A0%EB%8B%A4%20%EB%B0%A5%EC%9D%B4%EB%82%98%20%EB%93%9C%EC%84%B8%EC%9A%94
+  src2: https://www.jjalbot.com/jjals/ZQXNDB_eB
+fetch:
+  query:
+  - 또 이러신다 밥이나 드세요
+  - 또 이러신다 짤
+  urls: []
+  local: null
+meaning: 근거 없는 기대나 허무맹랑한 소리를 장난스럽게 달래며 끊는 리액션
+explain: 2021년 무렵 주식·코인 게시판에서 특정 종목이 크게 오른다는 글에, 노인에게 밥을 먹이는 스톡 사진과 '또 이러신다.. 밥이나 드세요'를 붙이며 알려졌다. 게임이나 일상에서도 헛된
+  기대를 늘어놓는 사람을 장난스럽게 말릴 때 쓴다.
+meaning_en: A reaction meme pairing a stock photo of spoon-feeding an elderly man with 'There you go again.. just
+  eat your meal', shutting down wild wishful thinking.
+emotion:
+- 체념
+- 장난
+- 팩폭
+use_when:
+- 벼락치기 3시간 만에 학점 A+ 받을 거라고 우기는 친구를 볼 때
+- 이미 떨어질 대로 떨어진 코인이 내일 두 배 간다는 톡이 올 때
+- 비주류 게임 캐릭터로 곧 최강 티어 된다며 열변을 토할 때
+- 다이어트하면서 '내일 먹을 건 0칼로리'라고 선언하는 동기를 말릴 때
+use_when_en:
+- When a friend swears 3 hours of cramming will get them an A+
+- When someone texts that a crashed coin will double tomorrow
+- When a gamer insists their bottom-tier main is secretly overpowered
+- When someone on a diet declares tomorrow's meal has zero calories
+avoid:
+- 치매 등 실제 질환을 겪는 가족이나 환자를 비웃는 맥락
+- 상업 광고에 스톡 사진 원본을 라이선스 없이 넣기
+avoid_en:
+- Mocking real dementia patients or elderly family members
+- Using the stock photo in commercial ads without a license
+swap:
+  keep:
+  - '"또 이러신다.. 밥이나 드세요"의 달래는 어투'
+  change:
+  - 앞에 지적하는 허세·행복회로 대상
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 상대의 허무맹랑한 발언 직후 정지 자막이나 리액션 글로 1.5~2초 넣는다.
+  example:
+    situation: 로또 1등 되면 퇴사할 거라고 아침마다 말하는 친구에게
+    text: 또 이러신다.. 밥이나 드세요
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: '2021'
+risk:
+  level: mid
+  note: 스톡 사진에 자막을 얹은 짤이라 원본 사진 저작권은 사진작가와 스톡 사이트에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 행복회로
+  - 망상
+  - 팩폭
+  - 주식
+  - 친구 놀리기
+  see:
+  - 할아버지
+  - 밥 떠먹이기
+  - 스톡 사진
+  topic:
+  - 표정 짤
+  - 말투·대사
+  - 돈
+  - 경제·주식
+  from:
+  - 주식·코인 갤러리
+  - 디시인사이드
+  find:
+  - 노인에게 밥 떠먹여 주는 짤
+  - 어르신 또 이러신다
+  - 헛소리 말고 밥이나 드세요
+  - 행복회로 식히는 리액션 짤

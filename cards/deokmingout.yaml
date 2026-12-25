@@ -1,0 +1,101 @@
+id: deokmingout
+name:
+  ko: 덕밍아웃
+  en: Coming out as a fan/nerd (Deokmingout)
+aliases:
+- 덕밍
+- 일코 해제
+kind: line
+origin:
+  region: kr
+  source: 팬덤·서브컬처 커뮤니티
+  year: null
+  who: null
+  line: 덕밍아웃
+  look: 숨기던 취향이나 덕질을 공개할 때 쓰는 네 글자
+  verified: web
+  src: https://www.joongang.co.kr/article/20036276
+  src2: https://namu.wiki/w/%EB%8D%95%EB%B0%8D%EC%95%84%EC%9B%83
+fetch:
+  query:
+  - 덕밍아웃
+  urls: []
+  local: null
+meaning: 특정 분야의 팬임을 주변에 드러내는 일
+explain: '''덕후''와 ''커밍아웃''을 합친 말로, 숨기던 애니메이션·아이돌·게임 취향을 주변에 밝히는 것이다. 팬이 아닌 척 숨기는 것은 ''일코(일반인 코스프레)''라고 한다. 중앙일보는
+  데프콘이 여러 방송에서 애니 캐릭터를 좋아한다고 밝힌 것을 예로 들었다. 몰래 즐기던 취미를 드러낼 때 쓴다.'
+meaning_en: A blend of 'deokhu' (fan/nerd) and 'coming out,' meaning revealing a hidden fandom or hobby to friends
+  or coworkers.
+emotion:
+- 해방감
+- 당당함
+- 쑥스러움
+use_when:
+- 회사 책상에 조심스레 최애 아이돌 포토카드를 세워 둘 때
+- 새 학기 자기소개에서 좋아하는 애니메이션 이름을 꺼낼 때
+- 친구 앞에서 휴대폰 배경화면이 들켜 어쩔 수 없이 팬임을 인정할 때
+- 연인에게 집에 숨겨 둔 피규어 장식장을 처음 보여 줄 때
+use_when_en:
+- When finally placing a bias photocard on your office desk
+- When mentioning your favorite anime during a new-semester introduction
+- When a friend catches your phone wallpaper and you admit you're a fan
+- When showing your hidden figure shelf to your partner for the first time
+avoid:
+- 성소수자 당사자의 실제 커밍아웃을 가볍게 비교하거나 놀리는 상황
+- 남의 숨기고 싶은 취향을 동의 없이 폭로하는 장면
+avoid_en:
+- Comparing or joking lightly about an LGBTQ+ person's actual coming out
+- Outing someone's private hobby without their consent
+swap:
+  keep:
+  - 숨기던 팬심을 공개하는 순간
+  change:
+  - 좋아하는 장르나 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 숨기던 굿즈나 화면이 드러나는 순간 확대 효과와 함께 띄운다.
+  example:
+    situation: 발표 화면 공유하다가 브라우저 북마크 팬카페가 그대로 떴을 때
+    text: 강제 덕밍아웃…
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 팬덤 용어로 흔히 쓰이지만 성소수자 맥락과 섞어 가볍게 쓰면 불쾌할 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 데프콘
+  works: []
+  situations:
+  - 덕질
+  - 취향 공개
+  - 팬덤
+  - 자기소개
+  see:
+  - 자막
+  - 네 글자
+  - 굿즈
+  topic:
+  - 줄임말·신조어
+  - 덕질
+  - 아이돌
+  - 애니·만화
+  from:
+  - 팬덤 커뮤니티
+  find:
+  - 덕후 커밍아웃 줄임말
+  - 일코 해제 뜻
+  - 숨덕 끝내고 밝히는 말
+  - 좋아하는 거 고백하는 팬덤 용어

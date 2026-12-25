@@ -1,0 +1,114 @@
+id: jeoreul-beoryeotseumnida
+name:
+  ko: 저는 저를 버렸습니다
+  en: I have abandoned myself
+aliases:
+- 이제 저는 없습니다
+- 대한민국 축구밖에 없습니다
+- 홍명보 저는 저를 버렸습니다
+kind: scene
+origin:
+  region: kr
+  source: 홍명보 전 축구 국가대표팀 감독 기자회견 (2024년 7월 10일)
+  year: 2024
+  who: 홍명보
+  line: 저는 저를 버렸습니다. 이제 저는 없습니다. 대한민국 축구밖에 없습니다.
+  look: 후원사 로고 배경 앞 기자회견장에서 홍명보가 진지한 표정으로 마이크에 대고 말하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%ED%99%8D%EB%AA%85%EB%B3%B4%ED%98%B8(%EC%84%B1%EC%9D%B8%202%EA%B8%B0)
+  src2: https://www.mk.co.kr/article/11069287
+fetch:
+  query:
+  - 홍명보 저는 저를 버렸습니다
+  - 저는 저를 버렸습니다 기자회견
+  urls:
+  - url: https://www.youtube.com/watch?v=qsDBwJ-7ICg
+    start: '0:01.4'
+    end: '0:07.6'
+    note: JTBC News — 2024년 7월 10일 광주FC전 뒤 기자회견에서 '저는 저를 버렸습니다'라고 말하는 장면
+  local: null
+meaning: 기존 입장을 바꾼 일을 비장한 자기희생처럼 말해 패러디된 문장
+explain: 2024년 7월 10일 홍명보 감독이 광주FC전 뒤 기자회견에서 대표팀 감독직을 맡은 이유를 설명하며 남긴 말이다. 충주맨 패러디까지 퍼졌고, 별것 아닌 선택에 과장된 비장함을 얹을 때
+  쓴다.
+meaning_en: A dramatic line from Hong Myung-bo's July 2024 press conference explaining his reversal to take the
+  national team job, widely parodied for mock-tragic dedication.
+emotion:
+- 비장
+- 풍자
+- 과장
+use_when:
+- 다이어트 선언했다가 밤 11시에 야식 주문을 누르기 직전
+- 방학에 쉰다고 해 놓고 계절학기 신청을 마쳤을 때
+- 친구 약속 안 간다 해 놓고 단톡방에 '지금 나갈게'라고 보낼 때
+- 회사 점심 메뉴 고민하다 혼자 마라탕을 고르며 큰 결심한 척할 때
+use_when_en:
+- Right before tapping order on late-night takeout after swearing to diet
+- After signing up for summer school despite promising to rest
+- When texting 'heading out now' after claiming you were staying home
+- When dramatically choosing spicy food at lunch as if sacrificing yourself
+avoid:
+- 실제 심리적 위기나 자해를 암시하는 문구
+- 축구 팬 갈등이나 인신공격을 부추기는 게시물
+avoid_en:
+- Posts suggesting genuine emotional crisis or self-harm
+- Posts fueling personal attacks or toxic fan fights
+swap:
+  keep:
+  - '''저는 저를 버렸습니다 / 이제 저는 없습니다 / ○○밖에 없습니다'' 3단 구조'
+  change:
+  - '''대한민국 축구'' 자리에 넣는 대상'
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 6초쯤 원본 음성 그대로 쓰되, 마지막 '대한민국 ○○밖에 없습니다' 부분에 내 상황을 덮어 자막으로 바꿔 준다.
+  example:
+    situation: 술 끊겠다던 친구가 금요일 저녁 치맥 번개를 열 때
+    text: 저는 저를 버렸습니다. 이제 저는 없습니다. 치맥밖에 없습니다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2024-07
+risk:
+  level: high
+  note: 뉴스·기자회견 영상이라 방송사 저작권을 주의하고 상업 영상엔 그대로 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 홍명보
+  works: []
+  situations:
+  - 말 바꿈
+  - 비장한 척
+  - 패러디
+  - 스포츠
+  see:
+  - 기자회견장
+  - 마이크
+  - 남자
+  topic:
+  - 스포츠
+  - 뉴스
+  - 말투·대사
+  - 축구
+  from:
+  - 대한민국 축구 국가대표팀
+  find:
+  - 홍명보 기자회견 밈
+  - 충주맨 패러디 원본
+  - 이제 저는 없습니다
+  - 대한민국 축구밖에 없습니다
+variants:
+- text: 저는 저를 버렸습니다. 이제 저는 없고, 대한민국 충주밖에 없습니다
+  note: 유튜브 채널 충주시(충주맨) 패러디 영상
+  src: https://www.mk.co.kr/article/11069287
+  text_en: I have abandoned myself. I am gone; only Chungju exists now.
+  note_en: Parody video on the Chungju City YouTube channel

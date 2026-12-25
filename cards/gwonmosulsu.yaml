@@ -1,0 +1,115 @@
+id: gwonmosulsu
+name:
+  ko: 권모술수 권민우
+  en: Tactician Kwon Min-woo (Extraordinary Attorney Woo)
+aliases:
+- 권모술수
+- 이 권모술수 권민우가
+kind: scene
+origin:
+  region: kr
+  source: 이상한 변호사 우영우 (ENA 드라마) 5화
+  year: 2022
+  who: 우영우(박은빈 분)
+  line: 이 권모술수 권민우가!
+  look: 권민우(주종혁)가 비꼬자 우영우(박은빈)가 몸을 내밀며 받아치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%9D%B4%EC%83%81%ED%95%9C%20%EB%B3%80%ED%98%B8%EC%82%AC%20%EC%9A%B0%EC%98%81%EC%9A%B0
+  src2: https://namu.wiki/w/%EC%9D%B4%EC%83%81%ED%95%9C%20%EB%B3%80%ED%98%B8%EC%82%AC%20%EC%9A%B0%EC%98%81%EC%9A%B0/%EB%AA%85%EB%8C%80%EC%82%AC
+fetch:
+  query:
+  - 권모술수 권민우 원본
+  - 우영우 권모술수 권민우
+  urls:
+  - url: https://www.youtube.com/watch?v=JU8BeG6AQYo
+    start: '0:18.2'
+    end: '0:22.8'
+    note: ENA 이엔에이 — 5화 예고편에서 우영우(박은빈)가 권민우(주종혁)에게 '이 권모술수 권민우가!'라고 받아치는 장면
+  local: null
+meaning: 약삭빠르게 잔머리를 굴리는 상대를 부르는 별명
+explain: ENA 드라마 〈이상한 변호사 우영우〉 5화에서 권민우(주종혁)가 "무슨 우당탕탕 우영우도 아니고"라며 비꼬자, 우영우(박은빈)가 "이 권모술수 권민우가!"라고 받아쳤다. 잔머리를 굴리는
+  친구나 동료를 장난스럽게 놀릴 때 쓴다.
+meaning_en: A nickname ('Scheming Kwon Min-woo') from episode 5 of Extraordinary Attorney Woo, used to tease someone
+  who plays sly, calculating tricks.
+emotion:
+- 얄미움
+- 억울함
+- 장난
+- 웃김
+use_when:
+- 친구가 보드게임 규칙의 허점을 찾아 혼자 이기려 할 때
+- 동기나 동료가 쉬운 일만 쏙 골라 맡고 힘든 일은 슬쩍 넘길 때
+- 형제·자매가 부모님 앞에서만 착한 척해 용돈을 타냈을 때
+- 조별과제에서 말은 안 하고 발표 점수만 챙기려는 팀원을 봤을 때
+- 할인 쿠폰과 포인트를 조합해 밥값을 나보다 훨씬 적게 낸 친구에게
+use_when_en:
+- When a friend exploits a board game loophole to win
+- When a coworker grabs all the easy tasks and quietly passes off the hard ones
+- When a sibling acts extra sweet around your parents to score extra allowance
+- When a group member stays quiet all project but tries to grab presentation credit
+- When a friend stacks coupons to pay way less for the same meal
+avoid:
+- 실제 사기나 불법 행위를 저지른 심각한 사건
+- 동료나 지인을 공개적으로 깎아내리는 저격 글
+- 상업 광고나 공모전에 방송 원본 영상 그대로 쓰기
+avoid_en:
+- Serious real-world fraud or illegal schemes
+- Public callout posts attacking a real colleague or friend
+- Using the raw broadcast clip in commercial ads or contests
+swap:
+  keep:
+  - 사자성어 + 이름 라임 구조(○○○○ ○○○)
+  - 딱 끊어 쏘아붙이는 말투
+  change:
+  - 이름과 수식어를 상황에 맞는 친구·캐릭터 이름으로
+edit:
+  layout: hero
+  sec: 4.5
+  audio: original
+  note: 4.6초쯤. 0:20.0~0:21.6(우영우 대사만)으로 줄여 1.6초짜리 리액션 컷으로 써도 깔끔하다.
+  example:
+    situation: 가위바위보에서 계속 늦게 내다 딱 걸린 친구에게
+    text: 이 권모술수 김○○가!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2022-07
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 주종혁
+  - 박은빈
+  works:
+  - 이상한 변호사 우영우
+  situations:
+  - 잔머리
+  - 장난
+  - 티격태격
+  - 별명
+  see:
+  - 정장
+  - 사무실
+  - 단발머리 여자
+  - 남자 클로즈업
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 이상한 변호사 우영우
+  find:
+  - 우당탕탕 우영우 권민우
+  - 잔머리 굴리는 사람 별명
+  - 주종혁 우영우 5화
+  - 권모술수 뜻 밈
+  - 얄미운 동기 별명

@@ -1,0 +1,119 @@
+id: pyohyeon-ui-jayu
+name:
+  ko: 대한민국은 표현의 자유가 있는 나라입니다
+  en: Korea Has Freedom of Speech
+aliases:
+- 표현의 자유가 있는 나라
+- 대한민국은 ○○의 자유가 있는 나라입니다
+- 박명수 표현의 자유
+kind: line
+origin:
+  region: kr
+  source: 무한도전 (MBC)
+  year: null
+  who: 박명수
+  line: 대한민국은 표현의 자유가 있는 나라입니다
+  look: 뻘소리 후 제지당할 때의 대응
+  verified: web
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%20%EC%96%B4%EB%A1%9D
+fetch:
+  query:
+  - 박명수 표현의 자유
+  urls: []
+  local: null
+meaning: 뻘소리 방어용 대사
+explain: 〈무한도전〉에서 박명수가 한 말로, 엉뚱한 소리를 하다 제지당한 뒤 표현의 자유가 있는 나라라며 뻔뻔하게 우길 때 쓰는 대사.
+meaning_en: '''Korea is a country with freedom of speech'' — a line used to defend saying nonsense.'
+emotion:
+- 뻔뻔
+- 웃음
+use_when:
+- 제지당한 뒤 우기는 장면
+- 엉뚱한 소리를 하다 제지당하고도 뻔뻔하게 우길 때
+- 회의 중 말도 안 되는 아이디어를 내고도 당당할 때
+- 단톡방에서 이상한 짤을 올리고 따지는 사람에게 우길 때
+use_when_en:
+- Insisting after being shut down
+- When you say something absurd, get stopped, and shamelessly insist
+- When you pitch an absurd idea in a meeting without shame
+- When you defend a weird meme posted in the group chat
+avoid:
+- 진짜 혐오 발언을 정당화하는 용도
+- 뻔뻔한 어투 없이 쓰기
+- 정치 표현의 자유 논쟁에 끌어다 쓰기
+avoid_en:
+- Justifying real hate speech
+- Using it without the shameless tone
+- Dragging it into real debates on political free speech
+swap:
+  keep:
+  - 뻔뻔한 어투
+  change:
+  - 없음
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 제지당한 직후 컷에 뻔뻔한 어투로 얹는다. 무음.
+  example:
+    situation: 민트초코 좋다고 했다가 욕먹음
+    text: 대한민국은 표현의 자유가 있는 나라입니다
+    situation_en: Got flamed for saying I like mint chocolate
+    text_en: Korea is a country with freedom of speech
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 짧은 대사라 문구만 쓰면 부담이 적어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 박명수
+  - 유재석
+  works:
+  - 무한도전
+  - 박명수 어록
+  situations:
+  - 엉뚱한 말
+  - 뻘소리
+  - 제지당함
+  - 변명
+  - 막말
+  - 막무가내
+  - 예능 수습
+  see:
+  - 아저씨
+  topic:
+  - 예능
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 헛소리 하고 나서
+  - 말 막힐 때 하는 말
+  - 변명 멘트
+  - 박명수 어록
+  - 제지당할 때
+  - 뻘소리 방어
+  - 자유라고 우기기
+variants:
+- text: 표현의 자유가 있는 나라임
+  note: 루리웹 유머 게시판 글 제목, 내 취향에 반박하는 쪽 취향이야말로 구리다고 우기며 내세운 말
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/75198318
+  best: true
+  text_en: This is a country with freedom of expression
+  note_en: Ruliweb post title, defending their own taste
+- text: 대한민국은 ○○의 자유가 있는 나라입니다 (종교의 자유·토크의 자유·개그의 자유·울음의 자유·고통의 자유·욕의 자유 등)
+  note: '''표현의 자유'' 자리에 여러 낱말이 들어감'
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%20%EC%96%B4%EB%A1%9D
+  use: false

@@ -1,0 +1,166 @@
+id: kukuru-ppingppong
+name:
+  ko: ㅋㅋ루삥뽕 (찬구 목소리)
+  en: Kukuru ppingppong (Chan-gu voice)
+aliases:
+- 찬구
+- 삐뚤어진 찬구
+- 크크루크크
+- ㅋㅋㄹㅋㅋ
+- ㅋㅋ루ㅋㅋ
+- 크크루삥뽕
+- 쿠쿠루삥뽕
+- 타입캐스트 찬구
+- 투네이션 찬구
+kind: sound
+origin:
+  region: kr
+  source: 타입캐스트 AI 성우 '찬구'(투네이션 도네이션 TTS)
+  year: null
+  who: AI 성우 찬구
+  line: ㅋㅋ루삥뽕
+  look: 코맹맹이 남자아이 목소리, 놀리는 억양, 버그가 잦음
+  verified: checked
+  src: https://namu.wiki/w/%EC%B0%AC%EA%B5%AC
+fetch:
+  query:
+  - 찬구 TTS 쿠쿠루삥뽕
+  - 투네이션 찬구
+  urls:
+  - url: https://www.youtube.com/watch?v=GTinAdzLdHQ
+    start: '0:11.0'
+    end: '0:13.3'
+    note: '나무위키 ''찬구'' 문서: 네오사피엔스 타입캐스트 AI 성우 ''찬구''(투네이션 도네이션 TTS), 유행 대사 ''실화냐?'',''와'',''ㅋㅋ루ㅋㅋ'',''ㅋㅋ루삥뽕'', 코맹맹이
+      남자아이 목소리·놀리는 억양·잦은 버그.'
+  - url: https://www.youtube.com/watch?v=tmljtAL1qfA
+    start: null
+    end: null
+    note: 트위치 후원 음성 14s. 설명 영상 GTinAdzLdHQ, 합성 ZlIK-p7EEyk
+  local: null
+meaning: 도네이션 TTS로 스트리머를 놀리는 대사
+explain: 타입캐스트 AI 성우 '찬구'가 투네이션 도네이션 TTS로 읽는 대사. 코맹맹이 남자아이 목소리에 놀리는 억양이라, 스트리머나 실패한 친구를 놀릴 때 쓴다.
+meaning_en: A donation-TTS line ('kukuru ppingppong') used to tease streamers.
+emotion:
+- 놀림
+- 장난
+use_when:
+- 스트리머 놀리는 TTS 효과음
+- 실패 장면 조롱 자막 낭독
+- 게임에서 허무하게 진 친구를 장난으로 놀릴 때
+- 알람을 끄고 다시 자 지각한 친구를 놀리는 장면
+- 야심 차게 시작한 요리가 망한 친구를 놀릴 때
+use_when_en:
+- TTS sound effect teasing a streamer
+- Reading a mocking caption over a fail
+- When you tease a friend who lost a game in a silly way
+- A scene of teasing a friend who slept through the alarm
+- When you tease a friend whose ambitious cooking flopped
+avoid:
+- AI 성우(타입캐스트) 이용 약관 확인 없이 상업 영상에 쓰기
+- 실제 스트리머를 놀리는 용도
+- 진짜 실패한 사람을 조롱하는 낭독
+avoid_en:
+- Commercial videos without checking the AI voice's (Typecast) terms of use
+- Using it to tease a real streamer
+- Reading it out to mock someone who really failed
+swap:
+  keep:
+  - 목소리 톤
+  change:
+  - 읽는 문장
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 소리만(audio_only) 1~2초. 실패 장면에 놀리는 억양을 박에 맞춰 얹는다. 약관 확인 후 사용.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: AI 성우 음원이라 이용 약관을 확인하고 쓰세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 찬구(타입캐스트 AI 성우 캐릭터)
+  - 쿠크세이튼(로스트아크 보스)
+  works:
+  - 타입캐스트(네오사피엔스)
+  - 투네이션
+  - 치지직
+  - 로스트아크
+  - 생존스쿨 촉망고
+  - 꿀팁한입
+  situations:
+  - 도네이션
+  - 스트리머 놀리기
+  - TTS
+  - 비웃음
+  - 약 올리기
+  - 잼민이
+  - 버그
+  see:
+  - 아이
+  - 목소리
+  topic:
+  - 유튜버·스트리머
+  - AI·기술
+  - 효과음
+  from:
+  - 타입캐스트
+  - 투네이션
+  - 로스트아크
+  find:
+  - 코맹맹이 목소리
+  - 도네이션 TTS
+  - AI 성우 목소리
+  - 놀리는 말투
+  - 스트리머 놀리기
+  - 방송 후원 읽어주는 소리
+  - 아이 목소리 기계음
+  - 실화냐 목소리
+variants:
+- text: 어? 올라가지 마시오? 응 올라갈거야 ㅋㅋ루삥뽕
+  note: 금지 표지판을 무시하는 장난 쇼츠 제목
+  src: https://www.youtube.com/shorts/TJ8EQ3WYSZk
+  best: true
+  text_en: Huh? 'Do not climb'? Yeah, I'm climbing, ㅋㅋ루삥뽕 (lol, teasing)
+  note_en: 'Shorts title: a prank ignoring a ''do not'' sign'
+- text: ㅋㅋㄹㅋㅋ → 크크루크크
+  note: 찬구 목소리가 그렇게 읽어주는 유명 변형
+  src: https://namu.wiki/w/%EC%B0%AC%EA%B5%AC
+  use: false
+- text: ㅋㅋ루삥뽕
+  note: 위 둘을 섞은 형태. 현재는 크크루삥뽕이 더 잘 쓰임
+  src: https://namu.wiki/w/%EC%B0%AC%EA%B5%AC
+  use: false
+- text: 실화냐?
+  note: 찬구의 대표 유행 대사
+  src: https://namu.wiki/w/%EC%B0%AC%EA%B5%AC
+  use: false
+- text: 와
+  note: 찬구의 대표 유행 대사
+  src: https://namu.wiki/w/%EC%B0%AC%EA%B5%AC
+  use: false
+- text: OO와쩌염(마지막 낱말을 억양 바꿔 수십 번 반복하는 버그)
+  note: 가장 자주 터지던 TTS 버그(현재는 수정)
+  src: https://namu.wiki/w/%EC%B0%AC%EA%B5%AC
+  use: false
+- text: 연말이 풍족하겠노 ㅋㅋ루삥뽕~
+  note: 디시 미국주식 갤러리 '찐반이다ㅋㅋㅋㅋ' 글 본문 — 남의 손실·이득을 놀리며 끝에 붙임
+  src: https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=18851673
+  text_en: Your year-end's gonna be rich, ㅋㅋ루삥뽕 (teasing laugh)~
+  note_en: 'DC US stocks gallery post: tacked on to tease others'' gains/losses'
+- text: 유과상한테 아이스크림 삥뜯음ㅋㅋ루삥뽕
+  note: 디시 갤러리 '우히히' 글 본문 — 얄밉게 자랑하며 끝에 붙임
+  src: https://gall.dcinside.com/mgallery/board/view/?id=isleofjura&no=31867
+  text_en: Squeezed an ice cream out of Yugwa-sang ㅋㅋ루삥뽕 (teasing "lol")
+  note_en: DC Inside post body; added at the end of a smug brag

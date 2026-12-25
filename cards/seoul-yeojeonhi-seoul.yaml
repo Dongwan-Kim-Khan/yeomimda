@@ -1,0 +1,127 @@
+id: seoul-yeojeonhi-seoul
+name:
+  ko: 서울은 여전히 서울이고 나는 여전히 나야 너는 여전히 너야?
+  en: null
+aliases:
+- 너 (SYSTEM SEOUL) 감성 밈
+- 서울은 여전히 서울이고
+kind: line
+origin:
+  region: kr
+  source: 로맨스 스캠 메시지(2025-03-06 원본)가 감성 문구로 유행. 배경음악은 SYSTEM SEOUL 〈너〉
+  year: 2025
+  who: null
+  line: 서울은 여전히 서울이고 나는 여전히 나야 너는 여전히 너야?
+  look: 감성 인스타·틱톡 사진 위에 이 문장을 쓰고 SYSTEM SEOUL의 〈너〉를 깔거나 성우 지망생이 읽은 소리를 입힘
+  verified: web
+  src: https://namu.wiki/w/%EC%84%9C%EC%9A%B8%EC%9D%80%20%EC%97%AC%EC%A0%84%ED%9E%88%20%EC%84%9C%EC%9A%B8%EC%9D%B4%EA%B3%A0%20%EB%82%98%EB%8A%94%20%EC%97%AC%EC%A0%84%ED%9E%88%20%EB%82%98%EC%95%BC%20%EB%84%88%EB%8A%94%20%EC%97%AC%EC%A0%84%ED%9E%88%20%EB%84%88%EC%95%BC%3F
+fetch:
+  query:
+  - 서울은 여전히 서울이고 나는 여전히 나야
+  - SYSTEM SEOUL 너 ycs
+  urls:
+  - url: https://www.youtube.com/watch?v=TiOpGgCXeT0
+    start: '0:00.0'
+    end: null
+    note: SYSTEM SEOUL(공식) — url은 BGM 공식 뮤비(ycs - 너 Official Video, 2025-09-03). 이 글귀가 나온 '장면'은 없음(텍스트 밈).
+  - url: https://www.youtube.com/watch?v=taAmXbJPOhw
+    start: null
+    end: null
+    note: 나무위키 문서에 박힌 영상, 원본인지 미확인
+  local: null
+meaning: 그리움을 담은 도시 감성 문구와 그 패러디
+explain: 2025년 3월의 로맨스 스캠 메시지가 원본인데, 묘하게 감성적이라 유행했다. 야경 사진에 노래 '너'와 함께 올리곤 한다. 서울과 너를 다른 말로 바꿔 패러디하며, 멀어진 사람을 떠올리거나
+  변함없는 것을 비꼴 때 쓴다.
+meaning_en: A wistful city line about missing someone, often parodied
+emotion:
+- 그리움
+- 감성
+- 쓸쓸함
+use_when:
+- 퇴근 버스에서 한강 야경을 보다 옛 친구가 떠오를 때
+- 졸업하고 학교 앞에 갔는데 가게는 그대로고 아는 얼굴이 없을 때
+- 방학이 끝나도 과방 냄새와 소파가 그대로일 때
+- 몇 년째 같은 사람이 같은 자리에 있는 걸 놀릴 때
+use_when_en:
+- When the river lights on the bus home remind you of an old friend
+- When the shops by your old campus remain but no one you know does
+- When the club room sofa smells the same after the break
+- When you tease that the same person still holds the same seat
+avoid:
+- 로맨스 스캠 메시지로 읽히게 쓰기(원문이 스캠 메시지)
+- 실제 이별한 상대에게 보내는 용도
+- 배경곡을 길게 깔기(음원 저작권)
+avoid_en:
+- Using it so it reads as a romance scam (the original text is a scam message)
+- Sending it to a real ex
+- Playing the background song at length (song copyright)
+swap:
+  keep:
+  - '''~는 여전히 ~이고 나는 여전히 나야 너는 여전히 너야?'' 문형'
+  change:
+  - 서울 → 다른 장소
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 도시 야경·감성 컷에 '○○은 여전히 ○○이고' 문형으로 얹는다. 음악은 쓰지 않고 무음.
+  example:
+    situation: 종강 후 학교 앞
+    text: 학교는 여전히 학교이고 나는 여전히 나야 너는 여전히 너야?
+    situation_en: Near school after the term ends
+    text_en: School is still school, I'm still me, are you still you?
+tts:
+  ok: true
+  read: '**서울**은 여전히 서울이고 / 나는 여전히 **나야** / 너는 여전히 너야?~'
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: 배경음악 〈너〉(SYSTEM SEOUL)는 음원 저작권이 있어요. 원문이 로맨스 스캠 메시지였다는 점도 알아 두세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 오세훈
+  - 리춘히
+  works:
+  - 너 (SYSTEM SEOUL)
+  - 잇츠쿨띵
+  situations:
+  - 감성
+  - 그리움
+  - 도시
+  - 새벽 감성
+  - 플레이리스트
+  - 로맨스 스캠
+  - 정치 패러디
+  see:
+  - 도시
+  - 밤
+  topic:
+  - 인터넷 문화
+  - 노래
+  - 말투·대사
+  find:
+  - 감성 문구
+  - 그리워하는 말
+  - 차가운 도시 감성
+  - 패러디 문장
+  - 서울 감성
+  - 감성 사진 글귀
+  - 외로운 도시
+variants:
+- text: 서울은 여전히 서울이고, 시장은 여전히 오세훈이야.
+  note: 오세훈이 최초의 5선 서울시장이라는 점에서 나온 버전
+  src: https://namu.wiki/w/%EC%84%9C%EC%9A%B8%EC%9D%80%20%EC%97%AC%EC%A0%84%ED%9E%88%20%EC%84%9C%EC%9A%B8%EC%9D%B4%EA%B3%A0%20%EB%82%98%EB%8A%94%20%EC%97%AC%EC%A0%84%ED%9E%88%20%EB%82%98%EC%95%BC%20%EB%84%88%EB%8A%94%20%EC%97%AC%EC%A0%84%ED%9E%88%20%EB%84%88%EC%95%BC%3F
+  best: true
+  text_en: Seoul is still Seoul, and the mayor is still Oh Se-hoon.
+  note_en: Version from Oh Se-hoon being the first five-term Seoul mayor
+- text: 서울을 평양으로 바꾸고 리춘히 목소리로 읽는 개그 버전
+  note: 서울을 평양으로 바꾼 변형
+  src: https://namu.wiki/w/%EC%84%9C%EC%9A%B8%EC%9D%80%20%EC%97%AC%EC%A0%84%ED%9E%88%20%EC%84%9C%EC%9A%B8%EC%9D%B4%EA%B3%A0%20%EB%82%98%EB%8A%94%20%EC%97%AC%EC%A0%84%ED%9E%88%20%EB%82%98%EC%95%BC%20%EB%84%88%EB%8A%94%20%EC%97%AC%EC%A0%84%ED%9E%88%20%EB%84%88%EC%95%BC%3F
+  use: false

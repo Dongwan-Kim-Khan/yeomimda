@@ -1,0 +1,117 @@
+id: igeo-real
+name:
+  ko: 이거레알 반박불가
+  en: For real, undeniable (ㅇㄱㄹㅇ ㅂㅂㅂㄱ)
+aliases:
+- ㅇㄱㄹㅇ
+- ㅂㅂㅂㄱ
+- ㅇㄱㄹㅇ ㅂㅂㅂㄱ
+- '0720'
+kind: line
+origin:
+  region: kr
+  source: 온라인 커뮤니티 초성체·급식체 유행어 (2017년 CU 케이크 출시)
+  year: null
+  who: null
+  line: ㅇㄱㄹㅇ ㅂㅂㅂㄱ
+  look: (초성체 댓글·자막 중심 표현)
+  verified: web
+  src: https://namu.wiki/w/%E3%85%87%E3%84%B1%E3%84%B9%E3%85%87
+  src2: https://www.ntoday.co.kr/news/articleView.html?idxno=56328
+fetch:
+  query:
+  - ㅇㄱㄹㅇ ㅂㅂㅂㄱ 뜻
+  - 이거레알 반박불가 케이크
+  urls: []
+  local: null
+meaning: 말이 너무 맞아 반박할 여지가 없다는 강한 동의
+explain: '''이거 레알 반박불가''의 초성만 딴 표현으로, 커뮤니티와 SNS에서 ''급식체''로 유행했다. 2017년 CU가 이 초성을 이름에 붙인 케이크를 내놓아 화제가 됐고, ''ㅇㄱㄹㅇ''을
+  ''0720''으로 잘못 읽은 데서 나온 표기도 있다. 남의 말에 적극 공감할 때 쓴다.'
+meaning_en: Korean initial-consonant slang for 'this is for real, impossible to refute'—used for emphatic agreement.
+emotion:
+- 동의
+- 확신
+- 유쾌함
+use_when:
+- 친구가 '겨울엔 역시 붕어빵보다 호떡'이라며 진지하게 주장할 때
+- 단톡방에 공감 가는 대학생 밈이 올라와 맞장구칠 때
+- 카페 신메뉴가 기대 이상이라 무조건 먹어야 한다고 강조할 때
+- 2017~2018년 급식체·편의점 디저트 유행을 추억하는 영상을 만들 때
+- 내 추천 맛집에 반론은 없다는 식으로 장난스럽게 못 박을 때
+use_when_en:
+- When a friend passionately argues hotteok beats bungeoppang in winter
+- When chiming in with strong agreement on a relatable meme in the group chat
+- When insisting a new cafe drink is an undeniable must-try
+- When making nostalgic content about 2017-2018 slang and convenience store desserts
+- When playfully shutting down debate over your restaurant recommendation
+avoid:
+- 입사지원서·과제·공식 안내문 등 격식이 필요한 글
+- 초성체가 익숙하지 않은 세대와 소통해야 하는 정보 전달 영상
+avoid_en:
+- Resumes, academic assignments, or formal notices
+- Informational videos targeting audiences unfamiliar with Korean consonant slang
+swap:
+  keep:
+  - 초성 'ㅇㄱㄹㅇ ㅂㅂㅂㄱ' 표기
+  change:
+  - 앞에 놓는 주장·공감 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 요즘 쓰면 2010년대 후반 감성으로 읽힌다. 레트로 컨셉이 아니면 가볍게만 얹는다.
+  example:
+    situation: 점심 메뉴는 역시 김치찌개가 진리라는 단톡방 글에
+    text: ㅇㄱㄹㅇ ㅂㅂㅂㄱ
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2017-12
+risk:
+  level: low
+  note: 유행어·초성체 자체는 저작권 부담 없이 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 1박 2일
+  situations:
+  - 공감
+  - 동의
+  - 확신
+  - 초성체
+  - 추억
+  see:
+  - 초성
+  - 댓글
+  - 케이크
+  topic:
+  - 말투·대사
+  - 표정 짤
+  - 줄임말·신조어
+  - 인터넷 문화
+  from:
+  - 온라인 커뮤니티
+  find:
+  - 이응기역리을이응
+  - 반박불가 초성
+  - CU 초코케이크 이름
+  - 0720 뜻
+  - 급식체 초성 모음
+variants:
+- text: '0720'
+  note: 예능 〈1박 2일〉에서 'ㅇㄱㄹㅇ'을 숫자로 잘못 읽은 데서 퍼진 표기
+  src: https://namu.wiki/w/%E3%85%87%E3%84%B1%E3%84%B9%E3%85%87
+  text_en: '0720'
+  note_en: Playful numeric spelling after a variety-show guest misread ㅇㄱㄹㅇ
+- text: ㅇㄱㄹㅇ ㅇㄷㄱㅎ
+  note: 유튜브 채널 안될과학이 패러디해 쓰는 문구
+  src: https://namu.wiki/w/%E3%85%87%E3%84%B1%E3%84%B9%E3%85%87
+  text_en: For real, Unreal Science (ㅇㄱㄹㅇ ㅇㄷㄱㅎ)
+  note_en: Parody catchphrase used by science YouTube channel Andoel Gwahak

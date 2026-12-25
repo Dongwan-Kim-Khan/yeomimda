@@ -1,0 +1,133 @@
+id: neon-is-mwondeul
+name:
+  ko: 넌 is 뭔들
+  en: You is whatever
+aliases:
+- is 뭔들
+- 뭔들
+kind: line
+origin:
+  region: kr
+  source: 인피니트 팬들 사이에서 먼저 쓰이던 유행어 → 마마무 정규 1집 타이틀곡(2016)으로 널리 퍼짐 (나무위키)
+  year: 2016
+  who: null
+  line: 네가 뭘 한들 안 좋겠냐. '치킨 is 뭔들'처럼 앞을 바꿔 사용
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EB%84%8C%20is%20%EB%AD%94%EB%93%A4(%EC%9C%A0%ED%96%89%EC%96%B4)
+fetch:
+  query:
+  - 넌 is 뭔들 뜻
+  urls: []
+  local: null
+meaning: 무엇을 해도 좋다는 칭찬
+explain: 인피니트 팬들 사이에서 먼저 쓰이다 마마무 정규 1집 타이틀곡(2016)으로 널리 퍼진 말로, 네가 뭘 한들 안 좋겠냐는 칭찬. '치킨 is 뭔들'처럼 앞말을 바꿔 쓴다.
+meaning_en: '''You is whatever'' — praise meaning anything you do is great.'
+emotion:
+- 칭찬
+- 애정
+use_when:
+- 좋아하는 것 칭찬 자막
+- 치킨은 어떻게 먹어도 맛있다고 칭찬할 때
+- 좋아하는 가수가 뭘 입어도 잘 어울릴 때
+- 강아지가 뭘 해도 귀여울 때
+use_when_en:
+- Captions praising something you love
+- When you praise chicken as delicious no matter how it's cooked
+- When your favorite singer looks good in anything
+- When your puppy is cute no matter what it does
+avoid:
+- 곡을 쓸 때 음원 저작권 무시하기
+- '''OO is 뭔들'' 틀을 깨고 쓰기'
+- 칭찬이 아닌 비꼼으로 쓰기
+avoid_en:
+- Ignoring music copyright when you use the song
+- Breaking the 'OO is 뭔들' frame
+- Using it as sarcasm rather than praise
+swap:
+  keep:
+  - '''OO is 뭔들'' 틀'
+  change:
+  - 앞 낱말
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 좋아하는 것이 나오는 컷에 'OO is 뭔들' 틀로 얹는다. 무음.
+  example:
+    situation: 학교 앞 떡볶이
+    text: 떡볶이 is 뭔들
+    situation_en: Tteokbokki near school
+    text_en: 떡볶이 is 뭔들 (tteokbokki is great no matter what)
+tts:
+  ok: true
+  read: '**치킨** is / 뭔들~'
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 곡을 쓰면 음원 저작권이 걸려요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 마마무
+  - 인피니트 팬
+  - 장도연
+  - 양세찬
+  - NEXZ 유우
+  works:
+  - 마마무 정규 1집 Melting 타이틀곡 '넌 is 뭔들'(2016)
+  - 코미디빅리그
+  - 엘르 화보(샤넬 is 뭔들)
+  situations:
+  - 칭찬
+  - 덕질
+  - 최애
+  - 뭐든 좋음
+  - 애정
+  - 찬양
+  see:
+  - 여자 가수
+  topic:
+  - 노래
+  - 아이돌
+  - 줄임말·신조어
+  from:
+  - 마마무
+  find:
+  - 뭘 해도 좋다
+  - 뭐든 좋아
+  - 칭찬 말투
+  - 치킨 is 뭔들
+  - 걸그룹 노래
+  - 좋아하는 거 칭찬
+  - 뭘 한들
+  - 네가 하면 다 좋아
+variants:
+- text: 치킨 is 뭔들
+  note: 앞의 '넌'을 바꿔 쓰는 대표 변형. 치킨이면 뭐든 좋다는 뜻
+  src: https://namu.wiki/w/%EB%84%8C%20is%20%EB%AD%94%EB%93%A4(%EC%9C%A0%ED%96%89%EC%96%B4)
+  text_en: 치킨 is 뭔들 (chicken is great no matter what)
+  note_en: 'Typical variant: anything is good if it''s chicken'
+- text: Love is 뭔들 / 부부 is 뭔들 / 육아 is 뭔들
+  note: 코미디빅리그에서 장도연·양세찬이 쓴 시리즈
+  src: https://namu.wiki/w/%EB%84%8C%20is%20%EB%AD%94%EB%93%A4(%EC%9C%A0%ED%96%89%EC%96%B4)
+  text_en: Love is 뭔들 / Married life is 뭔들 / Parenting is 뭔들 (whatever it is, it's great)
+  note_en: Series used by Jang Do-yeon and Yang Se-chan on Comedy Big League
+- text: 샤넬 is 뭔들
+  note: 2021년 6월 엘르 화보 제목
+  src: https://namu.wiki/w/%EB%84%8C%20is%20%EB%AD%94%EB%93%A4(%EC%9C%A0%ED%96%89%EC%96%B4)
+  best: true
+  text_en: Chanel is 뭔들 (great whatever it does)
+  note_en: Title of a June 2021 Elle photo shoot
+- text: 유우 is 뭔들
+  note: 2026년 기사 — NEXZ 유우가 듣고 싶은 수식어
+  src: https://namu.wiki/w/%EB%84%8C%20is%20%EB%AD%94%EB%93%A4(%EC%9C%A0%ED%96%89%EC%96%B4)
+  text_en: Yuu is 뭔들 (great at whatever)
+  note_en: '2026 article: the label NEXZ''s Yuu wants to hear'

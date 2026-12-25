@@ -1,0 +1,126 @@
+id: choding-jumeok
+name:
+  ko: 초딩주먹 (잼민펀치)
+  en: Elementary Kid Fist Punch
+aliases:
+- 잼민펀치
+- 초딩 원펀맨
+- 초딩 펀치 짤
+kind: image
+origin:
+  source: 국내 인터넷 커뮤니티 유행 사진
+  year: null
+  who: 사진 속 학생(신원 비공개 일반인)
+  line: null
+  look: 뿔테안경 쓴 남자아이가 아파트 앞에서 입을 앙다물고 렌즈 쪽으로 주먹을 쭉 뻗은 사진.
+  verified: web
+  src: https://namu.wiki/w/%EC%B4%88%EB%94%A9%EC%A3%BC%EB%A8%B9
+  src2: https://www.inven.co.kr/board/webzine/2097/1506353
+fetch:
+  query:
+  - 초딩주먹 짤
+  - 잼민펀치
+  urls:
+  - url: https://namu.wiki/w/%EC%B4%88%EB%94%A9%EC%A3%BC%EB%A8%B9
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 하찮지만 패기 넘치게 주먹을 내미는 아이 짤
+explain: 뿔테안경 쓴 남자아이가 아파트 앞에서 입을 앙다문 채 렌즈 쪽으로 주먹을 뻗은 사진이다. '잼민펀치'라고도 부르며 '👊🤓' 이모지로도 쓴다. 하나도 안 무서운 위협이나 장난스러운 도발을
+  할 때 쓴다.
+meaning_en: A tiny, cocky kid punch for a harmless threat or playful taunt
+emotion:
+- 분노
+- 도발
+- 웃김
+- 코믹
+use_when:
+- 친구가 내 감자튀김을 하나 더 집어 갈 때
+- 게임에서 진 동생이 한 판 더 하자고 으름장을 놓을 때
+- 단톡방에서 내 키를 놀린 친구에게 답할 때
+- 룸메이트가 에어컨을 몰래 끈 걸 알았을 때
+use_when_en:
+- When a friend takes one fry too many
+- When your little sibling demands a rematch with a threat
+- When you reply to the friend mocking your height
+- When you catch your roommate secretly turning off the AC
+avoid:
+- 사진 속 인물의 외모·신상을 비하하거나 놀림
+- 실제 학교폭력 관련 맥락
+avoid_en:
+- Mocking the looks or identity of the person in the photo
+- Contexts tied to real school bullying
+swap:
+  keep:
+  - 입술 깨물고 주먹 들이미는 구도
+  change:
+  - '위에 얹는 짧은 대사(예: ''딱 한 대만'', ''이리와 봐'')'
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 사진 원본 대신 👊🤓 이모지를 화면 가까이 빠르게 키우고 '퍽' 효과음을 붙인다.
+  example:
+    situation: 친구가 '너 AI 없으면 아무것도 못 하잖아' 놀릴 때
+    text: 딱 한 대만 맞자...
+    situation_en: Friend teases 'you can't do anything without AI'
+    text_en: Let me hit you just once...
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 실존 일반인이 어릴 때 찍힌 사진이라 얼굴을 바꾸거나 쓰지 않는 쪽이 안전해요. 놀림감으로 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 국내 인터넷 커뮤니티
+  situations:
+  - 한대치고싶음
+  - 주먹짤
+  - 코믹도발
+  - 킹받음
+  - 귀여운분노
+  see:
+  - 어린이
+  - 안경
+  - 주먹
+  - 아파트
+  topic:
+  - 표정 짤
+  - 인터넷 문화
+  - 친구
+  find:
+  - 주먹 내미는 아이
+  - 안경 쓴 초등학생
+  - 한 대 때릴 거다 짤
+  - 하찮은 협박
+  - 애들 싸움 짤
+  - 아이가 주먹 보여줌
+  - 도발하는 어린이
+  - 주먹 쥔 꼬마
+variants:
+- text: 👊🤓
+  note: 디스코드 등에서 이 짤 대신 이모지 두 개로 씀
+  src: https://namu.wiki/w/%EC%B4%88%EB%94%A9%EC%A3%BC%EB%A8%B9
+  best: true
+  note_en: 'Namuwiki: on Discord etc., two emoji replace the image'
+- text: 잼민펀치
+  note: 커뮤니티 대표 별칭
+  src: https://namu.wiki/w/%EC%B4%88%EB%94%A9%EC%A3%BC%EB%A8%B9
+  use: false
+- text: 삿치 잼민펀치
+  note: '디시 큐티스트리트갤 글 제목: 멤버 사진·그림에 잼민펀치 포즈'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=cutiestreet&no=257035
+  text_en: Sacchi's 잼민펀치 (little-kid punch)
+  note_en: 'DC Inside idol board title: member photo in the punch pose'

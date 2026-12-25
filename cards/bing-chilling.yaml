@@ -1,0 +1,147 @@
+id: bing-chilling
+name:
+  ko: 빙칠링
+  en: Bing Chilling
+aliases:
+- 빙 칠링
+- 冰淇淋
+- 존 시나 아이스크림
+- 빙칠링
+- 빙치린
+- 존 차이나
+- John Xina
+- Zhong Xina
+- 따거 노믹스
+- Bing Chilling 챌린지
+- 早上好中国
+kind: line
+origin:
+  region: global
+  source: 존 시나 분노의 질주9 중국 홍보 영상
+  year: 2021
+  who: 존 시나
+  line: Bing Chilling (冰淇淋)
+  look: 존 시나가 아이스크림을 들고 중국어로 말하는 영상
+  verified: checked
+  src: https://namu.moe/w/Bing%20Chilling
+  korea_note: '나무위키: 한국에선 원래 중국어 발음보다 ''빙칠링''으로 읽어 부름'
+  src2: https://namu.wiki/w/Bing%20Chilling
+fetch:
+  query:
+  - bing chilling john cena
+  urls:
+  - url: https://www.youtube.com/watch?v=tEAntK9rc9U
+    start: '0:00.0'
+    end: '0:05.5'
+    note: Ultimus Entertainment — 존 시나가 차 안에서 아이스크림 콘을 들고 중국 팬에게 인사하는 분노의 질주9 홍보 영상(2021-05 웨이보 계정) 원본 전체(48초, 세로
+      영상에 검은 여백, 영어 자막 입힘).
+  - url: https://media.giphy.com/media/j8ncaTFu80xaXydgJF/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Man With Ice Cream GIF'
+  local: null
+meaning: 冰淇淋(아이스크림)의 영어식 발음. 아이스크림 먹이기 챌린지
+explain: 존 시나가 〈분노의 질주9〉 중국 홍보 영상에서 아이스크림(冰淇淋)을 중국어로 말한 소리를 영어식으로 읽은 말. 아이스크림을 먹는 장면에 붙인다.
+meaning_en: English-style pronunciation of the Chinese for ice cream (冰淇淋); tied to an ice-cream challenge.
+emotion:
+- 장난
+- 웃김
+use_when:
+- 아이스크림 장면
+- 더운 여름날 편의점 아이스크림을 베어 물 때
+- 시험이 끝나고 보상으로 아이스크림을 먹을 때
+- 해변에서 아이스크림 한입을 크게 베어 물 때
+use_when_en:
+- Ice cream scenes
+- When you bite into a convenience store ice cream on a hot day
+- When you reward yourself with ice cream after exams
+- When you take a big bite of ice cream at the beach
+avoid:
+- 중국어 억양 흉내로 아시아인을 놀리는 연출
+- 존 시나 얼굴을 조롱 용도로 쓰기
+- 아이스크림과 무관한 장면에 문구만 쓰기
+avoid_en:
+- Imitating a Chinese accent to make fun of Asians
+- Using John Cena's face to mock him
+- Using just the phrase on scenes unrelated to ice cream
+swap:
+  keep:
+  - Bing Chilling 문구
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 아이스크림 컷에 'Bing Chilling' 문구만 박에 맞춰 띄운다. 소리 없음. 영어식 발음 흉내는 하지 않는다.
+  example:
+    situation: 편의점 아이스크림 신상
+    text: Bing Chilling
+    situation_en: New ice cream at the convenience store
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 10s
+  popular_since: null
+risk:
+  level: mid
+  note: 중국어 억양을 흉내 내는 게 아시아인 비하로 쓰일 때가 있어요.
+examples: []
+updated: '2026-12-15'
+labels:
+  people:
+  - 존 시나
+  - 시진핑
+  - CM 펑크
+  - 영환이의 중국 이야기(분석 유튜버)
+  works:
+  - 분노의 질주 9
+  - WWE
+  - 소셜 크레딧 밈
+  - 웨이보
+  situations:
+  - 아이스크림
+  - 챌린지
+  - 중국
+  - 어색한 억양
+  - 소셜 크레딧
+  - 디저트
+  - 시원함
+  - 사과
+  see:
+  - 아이스크림
+  - 남자
+  - 근육질 남자
+  topic:
+  - 음식
+  - 영어권 밈
+  - 중국 밈
+  - 효과음
+  from:
+  - 분노의 질주
+  - WWE
+  find:
+  - 아이스크림 중국어 영상
+  - 중국어로 말하는 남자
+  - 아이스크림 먹으라고 권함
+  - 빙 칠링 발음
+  - 냉동 아이스크림
+  - 소셜 크레딧
+variants:
+- text: 早上好中国，现在我有冰淇淋
+  note: 영상 첫 인사("좋은 아침입니다, 중국. 지금 아이스크림이 있어요")로 밈에서 자주 인용
+  src: https://namu.wiki/w/Bing%20Chilling
+  use: false
+- text: 분노의 질주 9 보다 아이스크림이 더 좋은 존 시나
+  note: 영상 속 질문 장면을 비튼 그림·짤
+  src: https://namu.wiki/w/Bing%20Chilling
+  best: true
+  text_en: John Cena, who likes ice cream more than Fast & Furious 9
+  note_en: 'Source 4: art and memes twisting the video''s question scene'
+- text: John Xina / 따거(大哥) 노믹스
+  note: 논란 이후 존 시나에게 붙은 별명. 마오쩌둥 합성 사진과 함께 쓰임
+  src: https://namu.wiki/w/Bing%20Chilling
+  use: false

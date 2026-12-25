@@ -1,0 +1,135 @@
+id: anya-gongbubeop
+name:
+  ko: 아냐 공부법
+  en: Anya's study method
+aliases:
+- 아냐 공부 안 해도 시험 볼 수 있는걸
+- 서울대생이 추천하는 아냐 공부법
+- 공부 안 하고 시험보기
+kind: image
+origin:
+  region: kr
+  source: 만화·애니 스파이 패밀리 (아냐 포저)
+  year: null
+  who: 아냐 포저
+  line: 아냐, 공부 안 해도 시험 볼 수 있는걸!
+  look: 아냐가 자신만만하게 말하는 장면 캡처에 대학 상황 글자('A+', '재수강' 등)를 덧입힌 이미지.
+  verified: web
+  src: https://namu.wiki/w/%EC%95%84%EB%83%90%20%ED%8F%AC%EC%A0%80
+  src2: https://bbs.ruliweb.com/community/board/300143/read/56909510
+fetch:
+  query:
+  - 아냐 공부법
+  - 아냐 공부 안 해도 시험 볼 수 있는걸
+  - 서울대생이 추천하는 아냐 공부법
+  urls: []
+  local: null
+template:
+  url: https://i2.ruliweb.com/img/22/04/27/18068dfb0294fb8cc.jpg
+  page: https://bbs.ruliweb.com/community/board/300143/read/56909510
+  file: cache/_templates/anya-gongbubeop.jpg
+  size:
+  - 900
+  - 1614
+  blank: false
+  animated: false
+  boxes: []
+  caption: top
+  note: 원본 에브리타임 캡처(900x1614, Referer 지정 받아 직접 확인). 단 ruliweb이 외부 Referer에 403 차단하므로 hotlink_ok=false.
+  hotlink: false
+meaning: 공부 안 하고 시험 보겠다는 근거 없는 자신감 짤
+explain: 만화 '스파이 패밀리'의 아냐가 '공부 안 해도 시험 볼 수 있는걸!'이라고 말하는 장면이다. 시험 기간에 공부하기 싫다고 하거나 이미 망한 성적을 스스로 놀릴 때 올린다. 'A+'나
+  '재수강' 글자를 덧붙여 쓴다.
+meaning_en: Anya's baseless confidence that you can sit a test without studying
+emotion:
+- 자조
+- 현실 도피
+- 웃김
+use_when:
+- 시험 전날 밤에 교재 대신 게임을 켤 때
+- 범위를 한 번도 안 보고 커피만 들고 시험장에 들어갈 때
+- 자격증 시험을 접수만 해 놓고 책을 안 샀을 때
+- 운전면허 필기를 감으로 보러 가는 친구를 배웅할 때
+use_when_en:
+- When you boot up a game instead of the textbook the night before
+- When you walk into the exam with only coffee and zero revision
+- When you signed up for a certificate test but never bought the book
+- When you see off a friend taking the driving theory test on vibes
+avoid:
+- 애니 캡처를 그대로 광고에 사용
+avoid_en:
+- Using anime screenshots as is in ads
+swap:
+  keep:
+  - 아냐의 자신만만한 표정 + '공부 안 해도 시험 볼 수 있는걸'
+  change:
+  - 이미지 속 학점 글자(A+→재수강)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 당당한 대사 컷을 먼저 보여 주고 바로 다음 컷에 '재수강' 글자를 크게 박아 반전을 준다.
+  example:
+    situation: 기말 D-1 새벽
+    text: 아냐, 공부 안 해도 시험 볼 수 있는걸!
+    situation_en: Night before finals
+    text_en: I can take it without studying!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 캐릭터 이미지 저작권은 원작자와 제작사에 있어요. 직접 그린 아냐풍 그림이나 글만 써도 뜻이 통해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 아냐 포저
+  - 로이드 포저
+  works:
+  - 스파이 패밀리
+  situations:
+  - 시험기간
+  - 자조
+  - 재수강
+  - 공부 안 함
+  - 성적
+  see:
+  - 소녀
+  - 분홍 머리
+  - 성적표
+  topic:
+  - 시험
+  - 학교
+  - 애니·만화
+  from:
+  - 스파이 패밀리
+  find:
+  - 공부 안 하고 시험 보기
+  - 시험 망한 대학생
+  - 자신만만한 아이
+  - 재수강 자조
+  - 시험기간 공감
+  - 근거 없는 자신감
+variants:
+- text: 명문대 에브리타임 캡처 + 아냐 공부법
+  note: 공부를 안 하고 시험 보는 것을 명문대생 비법이라며 권하는 농담
+  src: https://namu.wiki/w/%EC%95%84%EB%83%90%20%ED%8F%AC%EC%A0%80
+  use: false
+- text: 서울대생이 추천하는 아냐 공부법.jpg
+  note: 루리웹 유머 게시판 글(2022-04-27)
+  src: https://bbs.ruliweb.com/community/board/300143/read/56909510
+  best: true
+  text_en: 아냐 공부법 (the Anya study method), recommended by a Seoul Nat'l Univ. student.jpg
+  note_en: Ruliweb humor board post (2022-04-27)
+- text: 아냐포저공부법으로전공학점A+쟁취하자 / 아냐, 공부 안 해도 시험 볼 수 있는걸!
+  note: 서울대 에브리타임 캡처
+  src: https://bbs.ruliweb.com/community/board/300143/read/56909510
+  text_en: Let's win an A+ in our major with the Anya Forger study method / No, you can take the exam without studying!
+  note_en: SNU Everytime screenshot (posted on Ruliweb)

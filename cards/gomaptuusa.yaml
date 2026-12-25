@@ -1,0 +1,131 @@
+id: gomaptuusa
+name:
+  ko: 고맙투우사
+  en: null
+aliases:
+- 고맙투우사 챌린지
+- ありが闘牛士
+kind: format
+origin:
+  region: global
+  source: 일본 개그 듀오 COWCOW 영상 역주행
+  year: 2020
+  who: COWCOW
+  line: さむい 추워~ / これ きろよ 이거 입어 / ありがとうぎゅうし 고맙투우사 / ちょっと やめろよ 좀 그만해 / もうー 모~
+  look: 빨간 천(투우사)과 달려드는 소 연기
+  verified: checked
+  src: https://letter.wepick.kr/post/25829
+fetch:
+  query:
+  - 고맙투우사 챌린지 COWCOW
+  urls:
+  - url: https://www.youtube.com/watch?v=8G5EqsvezPU
+    start: '0:00.0'
+    end: '0:15.0'
+    note: 파생 챌린지 쇼츠(15초, 2026-07-19). 한 명이 '추워' 하면 다른 한 명이 빨간 옷을 던져 주고, 받은 사람이 '고맙투우사' 자막과 함께 옷을 투우사 천처럼 흔들면 상대가
+      소처럼 돌진하는 구성. 원본(COWCOW 영상, 인스타 @cowcow44)은 유튜브에서 못 찾음.
+  local: null
+meaning: '''고맙투우사''를 외치며 투우를 벌이는 상황극'
+explain: 일본 개그 듀오 COWCOW의 영상이 2026년 8월 무렵 다시 뜨며 퍼졌다. 일본어 '아리가토'에 '투우사'를 이은 말장난으로, 빨간 천이나 옷을 흔들면 상대가 소처럼 달려든다. 고마움을
+  웃기게 전할 때 쓴다.
+meaning_en: A skit shouting a pun on 'thank you' and 'matador', with a red cloth and a bull-like charge
+emotion:
+- 고마움
+- 장난
+use_when:
+- 친구가 내 몫까지 수업 필기를 정리해 보내 줬을 때
+- 자취방에 놀러 온 언니가 설거지를 다 해 줬을 때
+- 동료가 내 마감 시간 청소를 대신 맡아 줬을 때
+- 게임 친구가 귀한 아이템을 그냥 건네줬을 때
+use_when_en:
+- When a friend sends you their tidied-up class notes
+- When a visiting sister does all your dishes
+- When a coworker takes over your closing cleanup
+- When a gaming buddy hands you a rare item for free
+avoid:
+- 일본 개그 영상을 그대로 쓰기(저작권)
+- 상대를 진짜 소처럼 놀리는 연출
+- 빨간 천 없이 말장난만 쓰기
+avoid_en:
+- Using the Japanese comedy video as is (copyright)
+- Staging that truly teases the other person as a bull
+- Using only the pun without the red cloth
+swap:
+  keep:
+  - 고맙투우사 말장난
+  - 빨간 천
+  change:
+  - 고마운 상황
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: '''고맙투우사'' 외침에 맞춰 빨간 천을 화면 앞으로 펼치고, 다음 박에 상대가 돌진해 천을 뚫는다.'
+  example:
+    situation: 친구가 패딩 빌려줌
+    text: 고맙투우사!
+    situation_en: A friend lends me a padded jacket
+    text_en: 고맙투우사 (thanks-matador)!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-08
+risk:
+  level: mid
+  note: 원래 개그 영상에 저작권이 있어요. 따라 하는 건 괜찮아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - COWCOW
+  works:
+  - COWCOW 개그 영상(6년 전 영상 역주행)
+  situations:
+  - 고마움
+  - 감사 인사
+  - 말장난
+  - 아재개그
+  - 친구·커플 챌린지
+  - 빨간 옷
+  - 몸개그
+  - 브랜드 감사 이벤트
+  see:
+  - 빨간 천
+  - 소
+  - 투우사
+  - 개그맨
+  topic:
+  - 코미디
+  - 일본 밈
+  - 틱톡 챌린지
+  from:
+  - COWCOW
+  find:
+  - 빨간 천 흔드는 개그
+  - 소처럼 달려드는 상황극
+  - 고마울 때 외치기
+  - 일본 개그 역주행
+  - 투우사 코스프레
+  - 빨간 망토 소 돌진
+  - 감사 인사 개그
+  - 추워 이거 입어 개그
+variants:
+- text: 난 그냥 소다 이제 고맙투우사~ 춋토 아메로요 모~
+  note: 디시 큐티 스트릿 갤러리 '이제 뭐함?' 글 본문, 공연 여운을 되새김질한다며 소 흉내로 이어 받음
+  src: https://gall.dcinside.com/mgallery/board/view/?id=cutiestreet&no=82205
+  best: true
+  text_en: I'm just a cow now. 고맙투우사 (thanks, matador)~ [Japanese-style babble] moo~
+  note_en: DC Cutie Street gallery post body, playing the cow
+- text: 고객 감사 프로모션에 '고맙투우사'를 넣는 마케팅 활용
+  note: 고객 진성 후기가 바이럴 탈 때 공식 계정 큐레이션용으로 제안됨
+  src: https://letter.wepick.kr/post/25829
+  use: false
+- text: さむい(추워~) → これ きろよ(이거 입어) → ありがとうぎゅうし(고맙투우사) → ちょっと やめろよ(좀 그만해) → もうー(모~)
+  note: 챌린지 대본 순서(위픽레터가 제시한 스크립트)
+  src: https://letter.wepick.kr/post/25829
+  use: false

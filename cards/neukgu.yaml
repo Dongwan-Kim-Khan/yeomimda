@@ -1,0 +1,112 @@
+id: neukgu
+name:
+  ko: 늑구
+  en: Neukgu (Daejeon O-World escaped wolf)
+aliases:
+- 늑구맵
+- 어디가니 늑구맵
+- 늑구 탈출
+- 늑구 모드
+kind: format
+origin:
+  region: kr
+  source: 대전 오월드 늑대 탈출 사건 (2026년 4월)
+  year: 2026
+  who: 늑구(대전 오월드 늑대)
+  line: null
+  look: 늑구의 탈출 경위와 수색 반경을 정리한 '어디 가니 늑구맵' 사이트와 늑구를 소재로 한 패러디 이미지
+  verified: web
+  src: https://weekly.chosun.com/news/articleView.html?idxno=50806
+  src2: https://www.the-pr.co.kr/news/articleView.html?idxno=61155
+fetch:
+  query:
+  - 대전 오월드 늑구 늑구맵
+  urls: []
+  local: null
+meaning: 동물원을 탈출했다 돌아온 늑대에서 나온 탈출·자유 밈
+explain: 2026년 4월 8일 대전 오월드 사파리의 늑대 '늑구'가 철조망 아래를 파고 나갔다가 17일 새벽 생포되며 온라인 놀이가 됐다. 수색 상황을 정리한 '어디 가니 늑구맵'이 화제였고 이름을
+  딴 밈코인까지 생겼다. 탈출이나 자유를 빗댄 농담에 '늑구 모드'처럼 쓴다.
+meaning_en: An escape-and-freedom meme sparked by Neukgu, a wolf that slipped out of Daejeon O-World in April 2026
+  and was captured alive nine days later.
+emotion:
+- 황당함
+- 유쾌함
+- 응원
+- 해방감
+use_when:
+- 야근하다 몰래 먼저 퇴근하거나 자리를 비우는 친구를 놀릴 때
+- 게임에서 늑대나 개 모양의 몬스터·캐릭터가 나타나 별명을 붙일 때
+- 시험이 끝나고 독서실이나 학교 밖으로 뛰쳐나가는 기분을 적을 때
+- 자취방이나 기숙사 규칙을 피해 잠깐 자유를 누리는 장면에 붙일 때
+use_when_en:
+- When teasing a friend who slips out of the office early during overtime
+- When nicknaming a wolf-like monster or character in a game
+- When describing the urge to bolt out of the library right after exams
+- When captioning a brief taste of freedom away from dorm rules
+avoid:
+- 늑구 몸속에서 낚싯바늘이 나온 일처럼 동물이 다친 내용을 웃음거리로 삼는 글
+- 비공식 늑구 밈코인 매수를 권하거나 홍보하는 게시물
+- 사살된 다른 동물원 탈출 사건을 엮어 가볍게 소비하는 영상
+avoid_en:
+- Making jokes about the fishhook found inside Neukgu's stomach or animal distress
+- Promoting or encouraging purchases of the unofficial Neukgu meme coin
+- Treating past zoo escapes that ended with animals being killed lightly
+swap:
+  keep:
+  - 탈출·자유·귀환이라는 서사와 '늑구' 이름
+  change:
+  - 탈출하는 대상(직장인, 학생, 게임 캐릭터 등)과 장소
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 클립 하나가 아니라 지도·AI 합성 짤·자막으로 쓰는 소재다. 실제 탈출·구조 뉴스 사진은 언론사 저작권을 확인한다.
+  example:
+    situation: 금요일 6시 정각에 짐을 챙겨 나오는 직장인 브이로그 자막
+    text: 6시 정각 늑구 모드 발동
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2026-04
+risk:
+  level: low
+  note: 실제 동물 탈출 사건이니 동물이 다친 이야기나 위험한 허위 제보를 놀리는 쓰임은 피해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 탈출
+  - 퇴근
+  - 자유
+  - 실시간 추적
+  see:
+  - 늑대
+  - 지도
+  - 사파리
+  topic:
+  - 뉴스
+  - 동물
+  - 인터넷 문화
+  - 경제·주식
+  from:
+  - 대전 오월드 늑구 탈출 사건
+  find:
+  - 대전 동물원 탈출 늑대 이름
+  - 어디가니 늑구맵
+  - 늑구 밈코인
+  - 탈출하고 싶을 때 늑구 모드
+variants:
+- text: 쇼생크 탈출 늑대 버전
+  note: 한국경제 기사에 실린 온라인 반응
+  src: https://www.hankyung.com/article/2026041020227
+  text_en: Wolf version of The Shawshank Redemption
+  note_en: Online comment quoted in a Hankyung article

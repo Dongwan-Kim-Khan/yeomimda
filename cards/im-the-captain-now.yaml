@@ -1,0 +1,146 @@
+id: im-the-captain-now
+name:
+  ko: 이제 내가 선장이야
+  en: Look at Me, I'm the Captain Now
+aliases:
+- I'm The Captain Now
+- 이제 내가 대장이야
+- 주도권 강탈
+kind: image
+origin:
+  region: global
+  source: 영화 캡틴 필립스 (Captain Phillips, 2013)
+  year: 2013
+  who: Abduwali Muse (바크하드 압디 분)
+  line: Look at me. I'm the captain now.
+  look: 손가락으로 자기 눈을 가리키며 진지하고 냉정하게 응시하는 클로즈업, 위·아래 자막 자리.
+  verified: web
+  src: https://knowyourmeme.com/memes/look-at-me-im-the-captain-now
+  src2: https://imgflip.com/meme/Im-The-Captain-Now
+fetch:
+  query:
+  - I'm the captain now meme template
+  - 이제 내가 선장이야 짤
+  urls:
+  - url: https://imgflip.com/meme/Im-The-Captain-Now
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/hlmst.jpg
+  page: https://imgflip.com/meme/Im-The-Captain-Now
+  file: cache/_templates/im-the-captain-now.jpg
+  size:
+  - 478
+  - 350
+  blank: true
+  animated: false
+  boxes:
+  - name: 나를 봐
+    x: 0.04
+    y: 0.02
+    w: 0.92
+    h: 0.23
+    style: outline
+    align: center
+    valign: top
+  - name: 이제 내가 ~이야
+    x: 0.04
+    y: 0.73
+    w: 0.92
+    h: 0.25
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: imgflip 표준 빈 틀.
+meaning: 주도권이 이제 나에게 넘어왔다고 선언하는 짤
+explain: 2013년 영화 '캡틴 필립스'에서 화물선을 장악한 해적이 선장에게 자기를 보라며 이제 내가 선장이라고 말한다. 갑자기 상황을 쥔 사람이 바뀌었을 때 쓴다.
+meaning_en: '''I''m the captain now'' from ''Captain Phillips'' (2013): announcing a sudden takeover.'
+emotion:
+- 패기
+- 반전
+- 주도권
+- 웃김
+use_when:
+- 부모님이 여행 가시고 동생과 둘만 남아 리모컨을 쥐었을 때
+- 조장이 잠수를 타서 얼떨결에 내가 발표까지 맡았을 때
+- 고양이가 내 의자를 차지하고 키보드 위에 앉았을 때
+- 길 모른다던 친구가 지도 앱을 켜더니 일행을 끌고 다닐 때
+use_when_en:
+- When your parents leave and you seize the remote
+- When the leader vanishes and you end up presenting
+- When the cat claims your chair and keyboard
+- When the lost friend opens a map and starts leading everyone
+avoid: []
+swap:
+  keep:
+  - 눈을 가리키며 응시하는 포즈와 '이제 내가 ~야' 대사
+  change:
+  - 아래 '선장' 자리에 새로 장악한 역할명
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 원래 주인이 당황한 컷 뒤에 눈을 가리키는 클로즈업을 붙이고 '이제 내가 ○○야'만 바꿔 넣는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 캡틴 필립스 캡처에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 내 채팅으로 저챗의 키가 잡히면 재밌음 / 이젠 내가 선장이야
+  note: 디시 버츄얼 하꼬 갤러리 글 제목과 본문(2026). 내 채팅이 방송 흐름을 쥐었을 때
+  src: https://gall.dcinside.com/mini/board/view/?id=haccovirtual&no=1189100
+  best: true
+  text_en: When my chat steers the stream it's fun / I'm the captain now
+  note_en: DC VTuber board post title + body (2026)
+- text: LOOK AT ME, LOOK AT ME; I AM SANTA NOW.
+  note: imgflip 사용자 짤. 'captain' 자리만 바꾼 크리스마스판
+  src: https://imgflip.com/i/3j6d4d
+  note_en: 'imgflip user meme: Christmas version, ''captain'' swapped'
+- text: WHEN YOUR PARENTS ARE GONE AND YOU STAY HOME ALONE WITH YOUR BROTHER OR SISTER; LOOK AT ME I AM THE CAPTAIN
+    NOW
+  note: imgflip 사용자 짤. 부모님 외출 뒤 형제끼리 남았을 때
+  src: https://imgflip.com/i/6dc8v2
+  note_en: 'imgflip user: siblings left alone when parents go out'
+- text: LOOK AT ME, I SPEAK FRENCH; JE SUIS LE CAPITAINE MAINTENANT
+  note: imgflip 사용자 짤. 프랑스어로 바꾼 판
+  src: https://imgflip.com/i/1eol8i
+  note_en: 'imgflip user meme: French version'
+- text: ??:얏호 이제내가 선장이다~~!!!!
+  note: 루리웹 유머 게시판 '바다에서 괴물을 만난 선장님의 결말' 글의 베스트 댓글(2023-10-26). 선장이 사라지자 선원이 할 말로 씀
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/63516381
+  text_en: '??: Yahoo, I''m the captain now~!!!!'
+  note_en: Ruliweb best comment (2023-10) on a sea-monster comic
+labels:
+  see:
+  - 선장
+  - 손가락
+  - 눈빛
+  - 배
+  topic:
+  - 영화
+  - 영어권 밈
+  - 표정 짤
+  from:
+  - 캡틴 필립스
+  find:
+  - 내가 선장이다
+  - 주도권 뺏기
+  - 눈 가리키며 말하는 남자
+  - 새 리더 선언
+  - 대장 자리 뺏음
+  - 섬뜩한 눈빛 클로즈업
+  - 자리 차지한 사람

@@ -1,0 +1,157 @@
+id: naoya-hair-flip
+name:
+  ko: 나오야 헤어 플립
+  en: Naoya Hair Flip
+aliases:
+- 젠인 나오야 머리 넘기기
+- 나오야 그 짤
+- 나오야라라라
+- ドブカスラッシュ
+- 도부카스 러시
+- Naoya Hair Flip
+kind: scene
+origin:
+  region: global
+  source: 주술회전 TV 애니 3기(사멸회유 전편) 1화, 젠인 나오야의 장면
+  note: 왼손으로 머리를 넘기며 뒤도 안 돌아보고 오른손으로 쵸소우를 초고속으로 패는 장면. 원작에 없는 애니 제작진 추가 장면.
+  year: 2026
+  who: 젠인 나오야 (주술회전)
+  line: null
+  look: 한 손으로 머리를 쓸어 넘기며 다른 손으로 상대를 연타하는 짧은 컷
+  verified: checked
+  src: https://namu.wiki/w/Naoya%20Hair%20Flip
+fetch:
+  query:
+  - Naoya Hair Flip
+  - 나오야 헤어 플립 트렌드
+  - 젠인 나오야 머리 넘기기
+  urls:
+  - url: https://www.youtube.com/watch?v=hw8IHAB4XNg
+    start: '0:27.8'
+    end: '0:30.8'
+    note: Netflix Anime(공식) — Netflix Anime 공식 'Naoya's No-Look Punch | JUJUTSU KAISEN The Culling Game Part 1 |
+      Clip'(65초, 2026-02-23, 영어 자막 구워짐).
+  local: null
+meaning: 바쁜 와중에도 머리를 넘기는 허세 장면
+explain: '''주술회전'' TV 애니 3기 1화에서 젠인 나오야가 동작을 미리 정해야 하는 술식 중에 머리 넘기기까지 넣고 상대를 연타한 장면이다. 서양권에서 먼저 유행했다. 바쁘고 급한 와중에
+  굳이 멋을 부릴 때 쓴다.'
+meaning_en: Naoya showing off by adding a hair flip to his pre-planned combo in Jujutsu Kaisen.
+emotion:
+- 허세
+- 여유
+- 멋
+use_when:
+- 지각 직전 뛰면서도 가게 유리에 비친 앞머리를 넘길 때
+- 주문이 밀린 알바 중 컵을 채우며 여유롭게 머리를 넘길 때
+- 게임 보스전 한복판에 한 손으로 머리를 쓸어 올릴 때
+- 발표 중 질문 폭탄을 받고 머리를 넘긴 뒤 답할 때
+use_when_en:
+- When you fix your bangs in a window while running late
+- When you flip your hair while filling cups in a rush
+- When you sweep your hair back mid boss fight
+- When you flip your hair before answering a flood of questions
+avoid:
+- 애니 원본을 길게 쓰기(저작권)
+- 타격 타이밍 없이 머리 넘기기만 쓰기
+- 허세 없는 평범한 일 처리에 쓰기
+avoid_en:
+- Using the original anime at length (copyright)
+- Only the hair flip, without the hit timing
+- Ordinary task handling with no showing off
+swap:
+  keep:
+  - 머리를 넘기는 동작과 타격 타이밍
+  change:
+  - 비교 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 여유롭게 일 처리하는 컷에서 머리 넘기는 동작과 타격 타이밍을 박에 맞춘다. 원음, 애니 원본은 짧게만.
+  example:
+    situation: 지각하면서 머리는 넘기는 나
+    text: (굳이 머리 넘기기)
+    situation_en: Me, running late but still flipping my hair
+    text_en: (a needless hair flip)
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션 원본에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 젠인 나오야
+  - 쵸소우
+  - 오쿠다 텟페이(원화 애니메이터)
+  - 젠인 나오비토
+  - 고죠 사토루
+  works:
+  - 주술회전 3기 사멸회유 전편 1화
+  - '스트리트 파이터(EVO Moment #37 패러디)'
+  - 블리치
+  - 데스노트
+  - 젠레스 존 제로
+  - 홀로라이브(공식 밈)
+  situations:
+  - 허세
+  - 머리 넘기기
+  - 겉멋
+  - 여유
+  - 자뻑
+  - 애니 장면
+  - 패러디 합성
+  - 전투
+  see:
+  - 머리카락
+  - 주먹
+  - 남자
+  topic:
+  - 애니·만화
+  from:
+  - 주술회전
+  find:
+  - 머리 쓸어 넘기기
+  - 허세 부리는 캐릭터
+  - 연타하며 머리 넘김
+  - 애니 허세 장면
+  - 한 손으로 머리
+  - 빠른 연타
+  - 멋 부리는 싸움
+  - 애니 싸움 짤
+variants:
+- text: 나오야 머리넘기기 근데 빡빡 스타일은 어케함....
+  note: 디시 만화 갤러리 글 제목, 따라 하고 싶은데 머리가 짧다는 농담
+  src: https://gall.dcinside.com/board/view/?id=comic_new6&no=2555947
+  best: true
+  text_en: Naoya's hair flip, but how do you do it with a buzz cut....
+  note_en: DC comics gallery title; wants to copy it but hair's short
+- text: Bro Started Aura Farming Mid Fight
+  note: 쇼츠 제목 — 싸우다 말고 머리 넘기는 허세를 '오라 파밍'으로
+  src: https://www.youtube.com/watch?v=99mdMOdxn7o
+  note_en: Shorts title — mid-fight hair flip as 'aura farming'
+- text: 人の心とかないんか？
+  note: 나오야의 대사. 젠레스 존 제로의 수나가 이를 패러디했다고 함
+  src: https://namu.wiki/w/Naoya%20Hair%20Flip
+  use: false
+- text: 顔がアカンわ
+  note: 나오야의 대사
+  src: https://namu.wiki/w/Naoya%20Hair%20Flip
+  use: false
+- text: 젠인 나오비토 → 젠인 나오야
+  note: 다른 작품·캐릭터가 머리 넘기는 패러디 목록의 한 예
+  src: https://namu.wiki/w/Naoya%20Hair%20Flip
+  use: false
+- text: 나오야 줘패면서 머리넘기기.gif
+  note: 디시 만화 갤러리 글 제목, 싸우는 중에 머리 넘기는 움짤을 올림
+  src: https://gall.dcinside.com/board/view/?id=comic_new6&no=4964320
+  text_en: Naoya flipping his hair while beating someone up.gif
+  note_en: 'DC manga gallery title: posted with the hair-flip gif'

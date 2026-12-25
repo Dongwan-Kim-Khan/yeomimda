@@ -1,0 +1,123 @@
+id: ha3-che
+name:
+  ko: 안녕하3 반갑3 (하3체)
+  en: Sam-che (~3 / ~sam speech style)
+aliases:
+- 삼체
+- 하삼체
+- 안녕하삼
+- 반갑삼
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 스타크래프트 갤러리
+  year: 2004
+  who: 최수범(현 최우범)
+  line: 안녕하3 반갑3
+  look: 문장 끝 어미를 '~삼'이나 숫자 '3'으로 끝맺는 2000년대 인터넷 말투
+  verified: web
+  src: https://namu.wiki/w/%EC%82%BC%EC%B2%B4(%EB%AC%B8%EC%B2%B4)
+  src2: https://www.joongang.co.kr/article/1639378
+fetch:
+  query:
+  - 하3체
+  - 삼체 문체
+  - 안녕하3 반갑3
+  urls: []
+  local: null
+meaning: 말끝마다 '삼'이나 숫자 '3'을 붙이는 2000년대 통신체
+explain: 스타크래프트 프로게이머 최수범(현 최우범)에게 숫자 3과 얽힌 일이 이어지자, 2004년 디시인사이드 스타크래프트 갤러리에서 말끝에 '삼'이나 '3'을 붙인 말투다. 천명훈이 방송에서
+  쓰며 더 퍼졌다. 2000년대 인터넷 감성을 일부러 흉내 낼 때 쓴다.
+meaning_en: A 2000s Korean internet speech style that ends sentences with 'sam' or the number '3', originating from
+  StarCraft fans joking about pro gamer Choi Soo-beom's repeated ties to the number 3.
+emotion:
+- 레트로
+- 장난
+- 추억
+use_when:
+- 오랜만에 단톡방에 들어가 2000년대 싸이월드 말투로 인사할 때
+- 동창이나 30대 친구에게 일부러 촌스러운 옛날 인사말을 보낼 때
+- 레트로·세기말 콘셉트 영상이나 카드뉴스 첫인사를 꾸밀 때
+- 온라인 게임 길드 채팅에서 반말도 존댓말도 아닌 가벼운 말투를 쓸 때
+use_when_en:
+- Dropping into a group chat with retro 2000s Cyworld vibes
+- Sending a deliberately dated greeting to old schoolmates or friends in their 30s
+- Opening a nostalgic or Y2K-themed video or carousel post
+- Using a casual tone that sits between formal and informal in game guild chat
+avoid:
+- 회사 이메일이나 교수님께 보내는 공식 연락
+- 2000년대 문화를 모르는 10대 대상 안내 문구
+avoid_en:
+- Work emails or formal messages to professors
+- Instructions aimed at teens unfamiliar with 2000s Korean web culture
+swap:
+  keep:
+  - 어미 끝 '~삼' 또는 '3'
+  change:
+  - 앞부분 인사·질문 문장
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 영상 클립 없이 자막 끝에만 '~삼'이나 '3'을 붙여 2000년대 통신체 느낌을 낸다.
+  example:
+    situation: 오랜만에 단톡방에 레트로 감성으로 들어갈 때
+    text: 안녕하3 오랜만에 인사하3
+tts:
+  ok: true
+  read: null
+era:
+  status: stale
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 말투만 빌려 쓰는 표현이라 저작권 걱정은 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 최우범
+  - 천명훈
+  works: []
+  situations:
+  - 인사
+  - 추억
+  - 장난
+  - 단톡방
+  see:
+  - 숫자 3
+  - 통신체
+  - 댓글
+  topic:
+  - 말투·대사
+  - 게임
+  - 줄임말·신조어
+  - 인터넷 문화
+  from:
+  - 디시인사이드
+  - 스타크래프트 갤러리
+  find:
+  - 말끝마다 3 붙이는 말투
+  - 옛날 인터넷 말투 삼체
+  - 안녕하삼 반갑삼
+  - 최수범 3 유래
+  - 싸이월드 감성 말투
+variants:
+- text: 밥 먹었삼?
+  note: 중앙일보 기사에서 소개한 대표 쓰임새
+  src: https://www.joongang.co.kr/article/1639378
+  text_en: Did you eat-3?
+  note_en: Common example cited in the JoongAng Ilbo article
+- text: 삼체가 대세3
+  note: 중앙일보 기사에서 소개한 숫자 3 표기 예
+  src: https://www.joongang.co.kr/article/1639378
+  text_en: Sam-che is the trend-3
+  note_en: Example showing the numeral '3' ending in JoongAng Ilbo
+- text: 그걸 모르겠삼?
+  note: 중앙일보 기사 제목
+  src: https://www.joongang.co.kr/article/1639378
+  text_en: You don't know that-3?
+  note_en: From the JoongAng Ilbo headline

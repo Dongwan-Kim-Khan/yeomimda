@@ -1,0 +1,117 @@
+id: uisimui-eolluk
+name:
+  ko: 의심의 얼룩
+  en: The stain of suspicion never completely fades
+aliases:
+- 의심의 얼룩은 쉽게 사라지지 않는다
+- 잊지 마라 타이투스
+- The stain of suspicion
+kind: scene
+origin:
+  region: kr
+  source: '워해머 40,000: 스페이스 마린 2 (게임)'
+  year: 2024
+  who: 레안드로스(채플린)
+  line: 하지만 잊지 마라, 타이투스. 의심의 얼룩은 쉽게 사라지지 않는다. 앞으로도 널 지켜보겠다.
+  look: 해골 모양 투구를 쓴 채플린이 타이투스를 마주 보며 경고하는 컷신
+  verified: checked
+  src: https://namu.wiki/w/%EB%A0%88%EC%95%88%EB%93%9C%EB%A1%9C%EC%8A%A4(%EC%9B%8C%ED%95%B4%EB%A8%B8%2040,000)
+  src2: https://www.youtube.com/watch?v=Kz7m5GnXn2o
+fetch:
+  query:
+  - Space Marine 2 stain of suspicion never completely fades
+  - 워해머 스페이스 마린 2 의심의 얼룩
+  urls:
+  - url: https://www.youtube.com/watch?v=Kz7m5GnXn2o
+    start: '0:29.7'
+    end: '0:36.3'
+    note: 채플린 레안드로스가 'The stain of suspicion never completely fades'를 말하는 장면
+  local: null
+meaning: 공로를 세워도 한 번 찍힌 의심을 끝까지 거두지 않는 말
+explain: 워해머 40,000 게임 〈스페이스 마린 2〉(2024년 9월 출시)에서 채플린 레안드로스가 주인공 타이투스에게 하는 대사다. 100년 전 타이투스를 이단심문소에 고발했던 그는 신뢰를
+  얻은 뒤에도 '의심의 얼룩은 쉽게 사라지지 않는다'며 계속 지켜보겠다고 한다. 잘해도 아직 못 믿겠다며 장난칠 때 쓴다.
+meaning_en: Chaplain Leandros's stubborn warning to Titus in Space Marine 2, memed to jokingly stay suspicious of
+  someone even after they prove themselves.
+emotion:
+- 의심
+- 집요함
+- 진지함
+- 웃김
+use_when:
+- 전작을 망쳤던 게임사나 시리즈가 신작 예고편만 좋게 뽑았을 때
+- 매번 지각하던 친구가 딱 한 번 10분 일찍 나왔을 때
+- 자주 사고 치던 팀원이 발표 대본을 완벽하게 써 왔을 때
+- 연인이 '이제 진짜 게임 줄일게'라고 다짐할 때
+use_when_en:
+- When a game studio known for flops drops one surprisingly good trailer
+- When a chronically late friend shows up ten minutes early just once
+- When a chaotic teammate suddenly writes a spotless presentation script
+- When your partner promises to finally cut back on late-night gaming
+avoid:
+- 실제 범죄 혐의가 없는데 개인을 진짜 범인처럼 몰아가는 글
+- 전혀 장난이 통하지 않는 공식 징계·감사 자리
+avoid_en:
+- Seriously accusing a real person of wrongdoing without evidence
+- Official HR, audit, or disciplinary situations
+swap:
+  keep:
+  - 비장하고 묵직한 경고 톤
+  - '''의심의 얼룩은 쉽게 사라지지 않는다'' 구절'
+  change:
+  - 호칭('타이투스'를 친구·게임사·작품 이름으로)
+  - 세정제('옥시싹싹' 등) 비유 추가
+edit:
+  layout: hero
+  sec: 6.5
+  audio: original
+  note: 상대의 평범한 칭찬·성공 장면 직후에 낮은 효과음과 함께 묵직한 명조체 자막으로 끊어 넣는다.
+  example:
+    situation: 매번 약속 시간에 늦던 친구가 오늘 딱 한 번 먼저 도착했을 때
+    text: 잊지 마라. 의심의 얼룩은 쉽게 사라지지 않는다. 앞으로도 널 지켜보겠다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 게임 컷신 장면과 음성은 제작사·권리사에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - '워해머 40,000: 스페이스 마린 2'
+  situations:
+  - 의심
+  - 불신
+  - 신작 예고
+  - 지각
+  - 놀림
+  see:
+  - 갑옷
+  - 해골 투구
+  - 대머리 군인
+  - SF 게임
+  topic:
+  - 게임
+  - 말투·대사
+  from:
+  - 워해머 40,000
+  - 스페이스 마린 2
+  find:
+  - 워해머 끝까지 의심하는 대사
+  - 옥시싹싹으로도 안 지워지는 의심
+  - 레안드로스 타이투스 컷신
+  - 잘해도 못 믿겠다 밈
+  - stain of suspicion meme
+variants:
+- text: 의심의 얼룩은 옥시싹싹을 한 트럭을 들이부어도 지워지지 않는다
+  note: 국내 워해머 팬 커뮤니티 변형
+  src: https://namu.wiki/w/%EB%A0%88%EC%95%88%EB%93%9C%EB%A1%9C%EC%8A%A4(%EC%9B%8C%ED%95%B4%EB%A8%B8%2040,000)
+  text_en: Not even a whole truckload of stain remover can wash away the stain of suspicion
+  note_en: Domestic Warhammer fan community joke

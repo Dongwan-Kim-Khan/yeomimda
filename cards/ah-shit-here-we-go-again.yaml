@@ -1,0 +1,123 @@
+id: ah-shit-here-we-go-again
+name:
+  ko: Ah shit, here we go again (CJ)
+  en: Ah Shit, Here We Go Again (CJ)
+aliases:
+- 아 젠장 또 시작이네
+- CJ 어 쉿 히어 위 고 어게인
+- GTA 산 안드레아스 CJ
+- 칼 존슨 밈
+- Worst place in the world
+kind: scene
+origin:
+  region: global
+  source: 'GTA: 산 안드레아스 (게임) 시작 장면'
+  year: 2004
+  who: 칼 존슨(CJ)
+  line: Ah shit, here we go again.
+  look: 흰 민소매 차림의 남자가 뒷모습으로 서서 골목을 바라보며 혼잣말하는 게임 화면
+  verified: checked
+  src: https://knowyourmeme.com/memes/ah-shit-here-we-go-again
+  src2: https://namu.wiki/w/Ah%20shit,%20here%20we%20go%20again
+fetch:
+  query:
+  - 아 젠장 또 시작이네 CJ
+  - Ah shit here we go again
+  urls:
+  - url: https://www.youtube.com/watch?v=QK_Ro6fHNwI
+    start: '0:00.0'
+    end: '0:04.2'
+    note: 게임 시작 직후 CJ가 'Ah shit, here we go again' 하고 말하는 장면
+  local: null
+meaning: 같은 안 좋은 일이 또 시작될 때의 한숨
+explain: 게임 〈GTA 산 안드레아스〉(2004)에서 시작하자마자 적대 갱 동네에 선 CJ가 내뱉는 'Ah shit, here we go again.'이다. 2015년 이후 같은 일이 되풀이될
+  때 쓰는 밈으로 퍼졌다. 안 좋은 일이 또 시작될 때 쓴다.
+meaning_en: A weary sigh as the same bad situation starts up all over again.
+emotion:
+- 한숨
+- 체념
+- 짜증
+- 웃김
+use_when:
+- 교수님이 '다음 주에 또 팀플 합니다'라고 말했을 때
+- 월요일 아침에 지하철 문이 열리고 사람들이 꽉 차 있을 때
+- 룸메이트가 또 새벽에 라면 끓이는 냄새가 날 때
+- 마감 직전에 와이파이가 또 끊겼을 때
+- 방학이 끝나고 개강 첫날 강의실 문을 열 때
+use_when_en:
+- When the professor says 'we'll do group projects again next week'
+- When the subway doors open on Monday morning and the car is packed
+- When you smell your roommate cooking ramen at dawn again
+- When the Wi-Fi drops again right before a deadline
+- When you open the lecture hall door on the first day of the new semester
+avoid:
+- 실제 총격·폭력 사건 소식 영상
+- 실제 피해자가 있는 사건 영상
+- 광고·공모전에 게임 화면 그대로 쓰기
+avoid_en:
+- Footage of real shooting or violent incidents
+- Footage of incidents with real victims
+- Using the game footage as-is in ads or contests
+swap:
+  keep:
+  - 혼잣말 같은 한숨 톤
+  - 게임 화면
+  change:
+  - 또 시작되는 일
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 4초쯤, 원래 소리 그대로. 앞에 같은 일이 되풀이되는 장면을 1초 보여 준다.
+  example:
+    situation: 교수님이 '다음 주에 또 팀플 합니다'라고 말했을 때
+    text: Ah shit, here we go again.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2015
+risk:
+  level: high
+  note: 게임 화면과 목소리라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 칼 존슨
+  works:
+  - GTA 산 안드레아스
+  situations:
+  - 또 시작
+  - 체념
+  - 반복
+  - 한숨
+  see:
+  - 게임 화면
+  - 민소매 남자
+  - 뒷모습
+  - 골목
+  topic:
+  - 게임
+  - 말투·대사
+  - 영어권 밈
+  from:
+  - GTA 산 안드레아스
+  find:
+  - 또 시작이네 하는 게임 캐릭터
+  - GTA CJ 한숨 짤
+  - 흰 민소매 남자 뒷모습 대사
+  - 같은 일 반복될 때 쓰는 밈
+  - 산 안드레아스 오프닝 대사
+variants:
+- text: 죠죠의 'JoJo Approach' 밈에 이 장면을 붙인 편집
+  note: 마주 걸어가는 죠죠 장면에 CJ를 넣은 편집
+  src: https://knowyourmeme.com/memes/ah-shit-here-we-go-again
+  text_en: An edit combining the scene with the "JoJo Approach" meme
+  note_en: An edit that puts CJ into the JoJo walk-up scene.
+  use: false

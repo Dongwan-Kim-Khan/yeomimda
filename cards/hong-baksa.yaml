@@ -1,0 +1,127 @@
+id: hong-baksa
+name:
+  ko: 홍박사님을 아세요?
+  en: null
+aliases:
+- 홍박사 챌린지
+- 홍박사님을 아세요? (Prod.과나)
+kind: sound
+origin:
+  region: kr
+  source: 조주봉 첫 디지털 싱글 「홍박사님을 아세요?」(2023-07-05, 프로듀서 과나)
+  year: 2023
+  who: 조주봉
+  line: 홍박사님을 아세요?
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%ED%99%8D%EB%B0%95%EC%82%AC%EB%8B%98%EC%9D%84%20%EC%95%84%EC%84%B8%EC%9A%94%3F
+fetch:
+  query:
+  - 홍박사님을 아세요 조주봉
+  urls:
+  - url: https://www.youtube.com/watch?v=kWUsI7LCSmY
+    start: '0:32.8'
+    end: '0:43.0'
+    note: 더면상(공식) — 조훈의 서브채널 더면상의 공식 M/V(114초, 2023-07-05). 나무위키 문서에 임베드된 영상이며 0:30쯤 '뭐라는 줄 알아요?' 뒤에 '그쪽도 홍박사님을
+      아세요?' 질문이 나옴.
+  local: null
+meaning: 중독성 노래로 챌린지가 돌았던 곡
+explain: 조주봉이 2023년 7월에 낸 디지털 싱글 〈홍박사님을 아세요?〉. 중독성 있는 노래로 챌린지가 돌았고, 엉뚱한 질문을 계속 던지는 장난에 붙여 쓴다.
+meaning_en: '''Do you know Dr. Hong?'' — a catchy song that spread as a dance challenge.'
+emotion:
+- 웃김
+- 어이없음
+use_when:
+- 홍박사 챌린지 형식
+- 질문 던지는 코믹 컷
+- 친구가 모르는 사람 이름을 계속 물어보며 장난칠 때
+- 엉뚱한 질문을 중독성 있게 반복하는 장면
+- 동기들끼리 유행하는 말장난 노래를 따라 부를 때
+use_when_en:
+- Dr. Hong challenge format
+- Comic question shots
+- When a friend keeps jokingly asking if you know someone
+- When a silly question gets repeated catchily
+- When classmates sing along to a viral silly song
+avoid:
+- 노래 가사를 자막으로 옮겨 적기(가사 저작권)
+- 음악 저작권을 확인하지 않고 공모전·광고에 쓰기
+- 챌린지 동작 없이 소리만 길게 틀기
+avoid_en:
+- Copying the song lyrics into captions (lyrics copyright)
+- Using it in contest entries or paid ads (it's a released song)
+- Playing the sound long without the challenge moves
+swap:
+  keep:
+  - 곡 제목 문구
+  change:
+  - 자막
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 질문 던지는 컷의 첫 박에 곡 시작점을 맞춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 노래에 저작권이 있어요. 어린이 사이에서 유행했는데 가사에 성적인 농담이 있어 선정성 논란이 있었어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 조주봉(조훈의 부캐)
+  - 조훈
+  - 과나(프로듀서)
+  - 예린(챌린지 참여, 논란)
+  works:
+  - The면상
+  - 메타코미디클럽
+  - 조훈날
+  - 홍박사 챌린지(YouTube Shorts·TikTok)
+  situations:
+  - 챌린지
+  - 숏폼
+  - 중독성 노래
+  - 질문 드립
+  - 춤
+  - 억지 밈 논란
+  - 바이럴 마케팅
+  see:
+  - 춤
+  topic:
+  - 노래
+  - 틱톡 챌린지
+  - 코미디
+  - 효과음
+  from:
+  - 홍박사님을 아세요
+  find:
+  - 홍박사 노래
+  - 질문 챌린지
+  - 숏폼 중독성 노래
+  - 홍박사님 아세요
+  - 쇼츠 챌린지 노래
+  - 춤추는 챌린지
+  - 홍박사 챌린지
+variants:
+- text: 홍홍 홍홍홍 홍창기! 출루머신을 아세요?
+  note: 디시 기아 마이너갤 글 본문(제목 홍박사님을 아세요?), 야구 선수 홍창기 응원가로 개사
+  src: https://gall.dcinside.com/mgallery/board/view/?id=legendtigers&no=2753770
+  best: true
+  text_en: Hong-Hong Hong-Hong-Hong Hong Chang-ki! Do you know the on-base machine?
+  note_en: DC Kia gallery post; rewritten as a chant for Hong Chang-ki
+- text: 수요 없는 공급
+  note: 챌린지 유행 때 나온 반응 표현(억지 밈 비판)
+  src: https://namu.wiki/w/%ED%99%8D%EB%B0%95%EC%82%AC%EB%8B%98%EC%9D%84%20%EC%95%84%EC%84%B8%EC%9A%94%3F
+  use: false
+- text: 물도 안 들어왔는데 노를 젓는다
+  note: 같은 비판 표현
+  src: https://namu.wiki/w/%ED%99%8D%EB%B0%95%EC%82%AC%EB%8B%98%EC%9D%84%20%EC%95%84%EC%84%B8%EC%9A%94%3F
+  use: false

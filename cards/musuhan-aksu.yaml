@@ -1,0 +1,112 @@
+id: musuhan-aksu
+name:
+  ko: 무수한 악수의 요청이
+  en: Countless requests for handshakes
+aliases:
+- 무수히 많은 악수의 요청이
+- 악수 요청 짤
+- 무악요
+kind: line
+origin:
+  region: kr
+  source: 만화 사이트 자유게시판 글 캡처
+  year: 2017
+  who: 커뮤니티 이용자
+  line: 무수히 많은 악수의 요청이
+  look: 새 학기 자기소개 후 반 친구들의 호응과 악수가 쏟아졌다는 게시판 글을 캡처한 텍스트 짤
+  verified: web
+  src: https://namu.wiki/w/%EB%AC%B4%EC%88%98%ED%9E%88%20%EB%A7%8E%EC%9D%80%20%EC%95%85%EC%88%98%EC%9D%98%20%EC%9A%94%EC%B2%AD%EC%9D%B4
+  src2: https://www.fmkorea.com/967717497
+fetch:
+  query:
+  - 무수히 많은 악수의 요청이 유래
+  - 무수한 악수의 요청 밈
+  urls: []
+  local: null
+meaning: 과장된 인기 자랑이나 오글거리는 상상 후기를 놀릴 때
+explain: 2017년 만화 공유 사이트 자유게시판에 올라온 고등학교 반 배정 후기 캡처에서 퍼졌다. 애니메이션을 좋아한다고 외치자 반 친구들이 환호하고 점심시간 뒤 '무수히 많은 악수의 요청이...!!'
+  쏟아졌다는 글로, 과한 허세·망상처럼 읽혀 밈이 됐다. 현실과 동떨어진 무용담을 비꼴 때 쓴다.
+meaning_en: A 2017 forum post brag about getting 'countless handshake requests' after proclaiming love for anime,
+  mocked as cringe daydreaming.
+emotion:
+- 민망함
+- 조롱
+- 웃김
+- 과장
+use_when:
+- 친구가 자기 덕분에 모임 분위기가 터졌다고 잔뜩 부풀릴 때
+- 취향을 당당히 밝혔는데 예상외로 동호인이 몇 명 몰려들었을 때
+- 게임에서 운 좋게 한 번 이기고 영웅담처럼 떠들 때
+- 인터넷에서 믿기 힘든 무용담 썰을 읽고 놀릴 때
+use_when_en:
+- Teasing a friend who exaggerates how much they carried a hangout
+- When admitting a niche hobby actually draws a few surprise fans
+- Bragging like a hero after winning one lucky round in a game
+- Poking fun at a hard-to-believe brag story online
+avoid:
+- 원글 작성자를 특정해 신상을 캐거나 악의적으로 괴롭히는 영상
+- 실제 커뮤니티·사이트의 불법 복제 이용을 권하는 맥락
+avoid_en:
+- Trying to dox or harass the original poster
+- Promoting illegal piracy sites connected to the post's origin
+swap:
+  keep:
+  - '''무수히 많은 ~의 요청이...!!''의 과장된 말투'
+  change:
+  - 악수 자리에 쏟아지는 요청 종류
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 타자기 효과나 진지한 내레이션과 함께 자막으로 천천히 띄우면 오글거리는 맛이 살아난다.
+  example:
+    situation: 조별 과제 발표 대본을 내가 살짝 고쳐 놓고 영웅담처럼 말할 때
+    text: 발표 끝나고 돌아온 저에게는 무수히 많은 악수의 요청이...!!
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2017
+risk:
+  level: low
+  note: 게시글 문구를 패러디하는 수준이라 저작권 부담은 작지만 원 작성자를 향한 비난은 삼가요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people: []
+  works:
+  - 고등학교 반 배정 후기 게시글
+  situations:
+  - 허세
+  - 오글거림
+  - 과장 자랑
+  - 망상 썰
+  - 커뮤니티
+  see:
+  - 게시글 캡처 텍스트
+  - 말줄임표
+  topic:
+  - 말투·대사
+  from:
+  - 마루마루 자유게시판
+  find:
+  - 점심시간 끝나고 악수 요청 짤
+  - 애니메이션 좋아합니다 자기소개
+  - 오타쿠 반배정 후기 밈
+  - 무악요 뜻
+variants:
+- text: 무수히 많은 조편성의 요청이
+  note: 2018 러시아 월드컵 조편성 패러디
+  src: https://namu.wiki/w/%EB%AC%B4%EC%88%98%ED%9E%88%20%EB%A7%8E%EC%9D%80%20%EC%95%85%EC%88%98%EC%9D%98%20%EC%9A%94%EC%B2%AD%EC%9D%B4
+  text_en: Countless requests for group draws
+  note_en: 2018 World Cup parody noted on Namuwiki
+- text: 무악요
+  note: 커뮤니티 댓글에서 쓰인 줄임말 (에펨코리아)
+  src: https://www.fmkorea.com/967717497
+  text_en: Mu-ak-yo
+  note_en: Abbreviation used in forum comments

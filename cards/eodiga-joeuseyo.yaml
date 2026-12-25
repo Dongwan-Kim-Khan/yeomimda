@@ -1,0 +1,113 @@
+id: eodiga-joeuseyo
+name:
+  ko: 어디가 그렇게 좋으세요? 전부 다요
+  en: What do you like? Everything
+aliases: []
+kind: line
+origin:
+  region: kr
+  source: 기쁜 우리 젊은 날 (영화)
+  year: 1987
+  who: null
+  line: 어디가 그렇게 좋으세요? / 전부 다요.
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EA%B8%B0%EC%81%9C%20%EC%9A%B0%EB%A6%AC%20%EC%A0%8A%EC%9D%80%20%EB%82%A0
+  src2: https://www.wikitree.co.kr/articles/1003501
+fetch:
+  query:
+  - 기쁜 우리 젊은 날 전부 다요
+  urls:
+  - url: https://www.youtube.com/watch?v=mzmSe5s93IY
+    start: '87:25.9'
+    end: '87:35.7'
+    note: Korean Classic Film(공식) — 한국영상자료원 공식 '기쁜 우리 젊은 날'(1987) 풀영상. 황신혜가 '어디가 그렇게 좋으세요?' 묻고 안성기가 '전부 다요'라고 답하는
+      장면.
+  local: null
+meaning: 좋아하는 이유를 '전부'로 답함
+explain: 영화 〈기쁜 우리 젊은 날〉의 대사 '어디가 그렇게 좋으세요? / 전부 다요.' 좋아하는 이유를 '전부'로 답할 때, 덕질이나 애정을 표현할 때 쓴다.
+meaning_en: '''What do you like about them?'' ''Everything.'' Answering why you love something with ''all of it''.'
+emotion:
+- 애정
+- 설렘
+use_when:
+- 덕질·애정 표현
+- 애인에게 좋아하는 이유를 물었더니 전부라고 답할 때
+- 최애 노래의 어디가 좋냐는 물음에 다 좋다고 답할 때
+- 반려묘의 어디가 제일 예쁜지 묻자 전부라고 답할 때
+use_when_en:
+- Fandom or showing affection
+- When your partner answers "everything" to why they like you
+- Answering "all of it" to what you like about your favorite song
+- When asked which part of your cat is cutest, you say all of it
+avoid:
+- 영화 원본 장면을 길게 쓰기
+- 문답 구조를 한 줄 평서문으로 합치기
+- 실제 연인·가족을 놀리는 용도
+avoid_en:
+- Using a long piece of the original movie scene
+- Merging the question and answer into one plain sentence
+- Teasing a real partner or family member
+swap:
+  keep:
+  - 문답 구조
+  change:
+  - 좋아하는 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초씩 두 줄. 질문 줄 뒤 한 박 쉬고 '전부 다요'. 소리 없음.
+  example:
+    situation: 종강이 왜 좋냐면
+    text: 어디가 그렇게 좋으세요? / 전부 다요.
+    situation_en: Why I love the end of term
+    text_en: What do you like so much about it? / Everything.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 안성기(영민)
+  - 황신혜(혜린)
+  - 배창호(감독)
+  works:
+  - 기쁜 우리 젊은 날(1987)
+  - 한국영상자료원 한국 영화 명대사 100선(29번)
+  situations:
+  - 연애
+  - 짝사랑
+  - 고백
+  - 좋아하는 이유
+  - 콩깍지
+  - 전부 다
+  see:
+  - 남자
+  - 여자
+  topic:
+  - 영화
+  - 연애
+  - 말투·대사
+  from:
+  - 기쁜 우리 젊은 날
+  find:
+  - 전부 다요
+  - 좋아하는 이유
+  - 사랑 고백 대사
+  - 한국 옛날 영화
+  - 좋은 이유 묻는 말
+  - 낭만적인 대답
+  - 명대사 연애
+  - 어디가 좋냐고 물음
+variants: []

@@ -1,0 +1,135 @@
+id: montagem-miau
+name:
+  ko: MONTAGEM MIAU (할미가 됐다 미야옹)
+  en: Montagem Miau
+aliases:
+- 몬타젬 미아우
+- 고양이 펑크
+- 할미가 됐다 미야옹
+- 할미가 디토 미야옹 미야옹
+- 할미가 짖죠 미야옹
+- 할미가 됐어 미야옹
+- Mi gatito miau miau
+- Steal a Brainrot 고양이 곡
+kind: sound
+origin:
+  region: global
+  source: Lenar의 브라질리언 펑크 곡, 2025-10 말부터 릴스·틱톡 유행
+  note: 2010 Princesita Kelly 'Mi gatito Miau Miau' 보컬 샘플링 → 원곡은 1989 Amanda Portales 'Gatito Miau Miau'(페루). Roblox
+    Steal a Brainrot에서도 쓰임.
+  year: 2025
+  who: Lenar
+  line: null
+  look: 곡 표지의 고양이
+  verified: web
+  src: https://namu.wiki/w/Montagem%20Miau
+fetch:
+  query:
+  - Montagem Miau Lenar
+  - 몬타젬 미아우 고양이 펑크
+  - 할미가 됐다 미야옹
+  urls:
+  - url: https://www.youtube.com/watch?v=DoM3DiFnXxM
+    start: '0:07.8'
+    end: '0:15.0'
+    note: Lenar(공식) — 'Montagem Miau'(73초, 2025-09-18). 나무위키 '영상' 항목 첫 줄이 임베드한 영상이며 시각은 오디오 분석만으로 추정함.
+  local: null
+meaning: '''할미가 됐다 미야옹''으로 들리는 고양이 노래'
+explain: Lenar의 브라질리언 펑크 곡으로 2025년 10월 말부터 릴스와 틱톡에서 유행했다. 'mi gatito, miau' 하는 부분이 한국어로 '할미가 됐다'처럼 들린다. 고양이 영상이나
+  잘못 들리는 가사로 장난칠 때 쓴다.
+meaning_en: A cat-themed funk track whose 'miau' line sounds in Korean like 'I became a grandma'.
+emotion:
+- 귀여움
+- 웃김
+- 중독성
+use_when:
+- 고양이가 새벽에 배 위에서 울며 깨울 때
+- 친구 조카 사진을 보고 벌써 늙었다고 느낄 때
+- 길고양이가 내 인사에 꼬박꼬박 대답할 때
+- 가사를 엉뚱하게 들은 친구가 자신 있게 따라 부를 때
+use_when_en:
+- When the cat wakes you at dawn by crying on your stomach
+- When a friend's baby niece makes you feel ancient
+- When a stray cat answers every hello
+- When a friend belts out the wrong lyrics with confidence
+avoid:
+- 진짜 고양이 학대·실종 영상에 쓰기
+- 홍명보 편집을 사람 조롱으로 쓰기
+- '''미야옹'' 구간 타이밍 없이 곡만 깔기'
+avoid_en:
+- Using it on videos of real cat abuse or missing cats
+- Using the Hong Myung-bo edit to mock the person
+- Just playing the track without timing the 'meow' part
+swap:
+  keep:
+  - '''미야옹'' 구간 타이밍'
+  change:
+  - 몬더그린 자막 내용
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 고양이가 화면을 보는 순간 '미야옹' 구간을 깔고, 들리는 대로 적은 자막 한 줄만 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-10
+risk:
+  level: high
+  note: 노래에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Lenar
+  - Princesita Kelly
+  - Amanda Portales
+  works:
+  - Montagem Miau
+  - Mi gatito Miau Miau(Princesita Kelly, 2010)
+  - Gatito Miau Miau(Amanda Portales, 1989)
+  - Steal a Brainrot(로블록스)
+  situations:
+  - 고양이
+  - 브라질리언 펑크
+  - 브레인롯
+  - 릴스 배경음
+  - 귀여움
+  - 몬더그린
+  - 2025 밈
+  see:
+  - 고양이
+  - 동물
+  topic:
+  - 노래
+  - 동물
+  - 영어권 밈
+  from:
+  - Montagem Miau
+  find:
+  - 고양이 소재 펑크
+  - 미야옹 노래
+  - 할미가 됐다
+  - 몬더그린 가사
+  - 브라질 펑크
+  - 냥 소리 노래
+  - 고양이 곡
+  - 중독성 야옹
+variants:
+- text: 할미가 됐다 미야옹 미야옹, 할미가 됐어 미야옹 미야옹
+  note: 스페인어 후렴이 이렇게 들려 국내에서 붙은 몬더그린
+  src: https://namu.wiki/w/Montagem%20Miau
+  use: false
+- text: 할미가 디토 미야옹 미야옹
+  note: 다른 몬더그린
+  src: https://namu.wiki/w/Montagem%20Miau
+  use: false
+- text: 할미가 짖죠 미야옹 미야옹
+  note: 다른 몬더그린
+  src: https://namu.wiki/w/Montagem%20Miau
+  use: false

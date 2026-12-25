@@ -1,0 +1,103 @@
+id: boja-bojahanikka
+name:
+  ko: 보자 보자 하니까
+  en: Do I Look Like a Wrapping Cloth?
+aliases:
+- 보자 보자 하니까 보자기로 보이나
+- 보자기로 보이냐
+- 가만 있으니까 가마니로 보이나
+kind: line
+origin:
+  region: kr
+  source: 세 친구 (MBC 시트콤)
+  year: 2000
+  who: 정웅인
+  line: 내가 가만가만 있으니까 가마니로 보이고 보자보자 하니까 보자기로 보이나?
+  look: (말장난·대사 위주 밈)
+  verified: web
+  src: https://namu.wiki/w/%EB%B3%B4%EC%9E%90%EA%B8%B0
+  src2: https://namu.wiki/w/%EC%84%B8%20%EC%B9%9C%EA%B5%AC
+fetch:
+  query:
+  - 보자 보자 하니까 보자기로 보이나
+  - 세 친구 정웅인 보자기
+  urls: []
+  local: null
+meaning: 참아 줬더니 만만하게 보냐는 말장난식 경고
+explain: '''보자 보자 하니까(참아 줬더니)''의 ''보자''와 물건을 싸는 천 ''보자기''를 엮은 말장난이다. MBC 시트콤 〈세 친구〉에서 정웅인이 ''가만히 있으니까 가마니로 보이냐''는
+  말장난과 함께 써서 인기를 끌었다. 선을 넘는 친구에게 웃기게 받아칠 때 쓴다.'
+meaning_en: A Korean pun pairing 'wait and see' (boja) with 'wrapping cloth' (bojagi), used to playfully call someone
+  out for pushing their luck.
+emotion:
+- 황당
+- 장난스러운 분노
+- 아재개그
+use_when:
+- 친구가 밥값을 세 번 연속 내게 미루며 또 웃을 때
+- 방 치우라고 한 지 일주일째인데 동생이 계속 누워만 있을 때
+- 조별과제에서 말만 보태는 조원이 마감 전날 회의를 잡자고 할 때
+- 룸메이트가 허락 없이 내 과자를 또 뜯어 놓았을 때
+use_when_en:
+- When a friend laughs off making you pay for lunch three times in a row
+- When your sibling is still lounging a week after you asked them to clean up
+- When a teammate who did nothing suddenly calls a meeting the night before the deadline
+- When your roommate opens your snacks again without asking
+avoid:
+- 진짜 직장 괴롭힘이나 폭언을 다루는 심각한 영상
+- 어른·거래처에 대한 공식 항의 문구
+avoid_en:
+- Serious videos about workplace harassment or verbal abuse
+- Formal complaints to elders or business clients
+swap:
+  keep:
+  - '''보자 보자 하니까''와 ''보자기''의 발음 연결'
+  - 앞에 '가만히 있으니까 가마니'를 붙이는 리듬
+  change:
+  - 화를 낸 사소한 이유
+  - 상대방 호칭
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 말로만 자막에 얹어도 통한다. 예능에서 화를 참다 터지는 타이밍에 넣기 좋다.
+  example:
+    situation: 친구가 세 번째로 PPT 폰트를 깨뜨려 보내왔을 때
+    text: 보자 보자 하니까 내가 보자기로 보이냐
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 일상 언어유희라 말로 쓰기엔 무리가 없고, 시트콤 원본 클립만 저작권을 조심하면 돼요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 정웅인
+  works:
+  - 세 친구
+  situations:
+  - 장난스런 경고
+  - 억울함
+  - 선 넘음
+  - 말싸움
+  see:
+  - 화난 표정
+  - 자막
+  topic:
+  - 말투·대사
+  - 드라마
+  from:
+  - 세 친구
+  find:
+  - 보자기로 보이냐
+  - 가마니로 보이냐
+  - 참다 폭발 아재개그
+  - 세 친구 정웅인 유행어

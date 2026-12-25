@@ -1,0 +1,100 @@
+id: banggabangga
+name:
+  ko: 방가방가
+  en: Bangga Bangga (Nice to Meet You)
+aliases:
+- 방가방가방가
+- 방가
+- ㅂㄱ
+kind: line
+origin:
+  region: kr
+  source: PC통신·초기 인터넷 채팅 (1990년대 후반)
+  year: null
+  who: PC통신 이용자
+  line: 방가방가
+  look: (장면 없음)
+  verified: web
+  src: https://namu.wiki/w/%EB%B0%A9%EA%B0%80%EB%B0%A9%EA%B0%80
+  src2: https://www.donga.com/news/article/all/19980429/7341207/1
+fetch:
+  query:
+  - 방가방가 뜻
+  - 방가방가 유래
+  urls: []
+  local: null
+meaning: '''반갑다''를 귀엽게 바꿔 부르던 옛날 인터넷 인사말'
+explain: 1990년대 후반부터 2000년 전후 PC통신과 인터넷 채팅방에서 유행한 인사말이다. '반갑다'는 뜻으로, 상대가 '하이루'라고 인사하면 '방가방가'로 받곤 했다. 〈방가방가 햄토리〉라는
+  애니메이션으로도 익숙하다. 옛날 인터넷 감성으로 인사할 때 쓴다.
+meaning_en: A cute late-1990s Korean PC-communication greeting slang derived from 'bangapda' (nice to meet you).
+emotion:
+- 반가움
+- 복고
+- 장난
+use_when:
+- 오랜만에 만난 친구에게 옛날 감성으로 인사할 때
+- 90년대·2000년대 추억 콘셉트 영상을 시작할 때
+- 단톡방에 들어오며 일부러 올드한 분위기를 낼 때
+- 회사 동기 사이에서 농담 삼아 가볍게 인사할 때
+use_when_en:
+- When greeting an old friend with playful retro flair
+- When opening a 90s/2000s nostalgia video
+- When entering a group chat with purposely old-school slang
+- When jokingly greeting a coworker you know well
+avoid:
+- 처음 보는 직장 상사나 거래처에 보내는 첫 인사
+- 격식을 갖춰야 하는 공식 안내 문구
+avoid_en:
+- First messages to a new boss or business client
+- Formal public announcements
+swap:
+  keep:
+  - 가볍게 반복하는 리듬
+  change:
+  - 뒤에 붙이는 호칭
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 옛날 채팅창이나 굴림체 자막이랑 같이 띄우면 추억 분위기가 살아난다.
+  example:
+    situation: Y2K 콘셉트 브이로그 오프닝 자막
+    text: 방가방가~ 하이루~
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 옛날 인터넷 인사말이라 저작권 부담 없이 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 인사
+  - 복고
+  - 추억
+  - 장난
+  see:
+  - 채팅 창
+  - 자막
+  topic:
+  - 말투·대사
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 스마트폰·메신저
+  from:
+  - PC통신
+  find:
+  - 하이루 대답 인사
+  - 90년대 채팅 인사말
+  - 반갑다 옛날 유행어
+  - 방가방가 햄토리 인사

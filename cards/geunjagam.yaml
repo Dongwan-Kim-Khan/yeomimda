@@ -1,0 +1,104 @@
+id: geunjagam
+name:
+  ko: 근자감
+  en: Baseless confidence
+aliases:
+- 근거 없는 자신감
+- 謎の自信
+- baseless confidence
+kind: line
+origin:
+  region: kr
+  source: 2000년대 중반 등장한 신조어(아이돌 데뷔 무대 일화에서 나왔다는 설)
+  year: null
+  who: null
+  line: 근거 없는 자신감
+  look: 자막 한 줄. 준비 안 된 상태로 자신만만한 장면 위 "근자감".
+  verified: web
+  src: https://namu.wiki/w/%EA%B7%BC%EC%9E%90%EA%B0%90
+  src2: https://slangdunk.com/ko/w/ko/%EA%B7%BC%EC%9E%90%EA%B0%90
+fetch:
+  query:
+  - 근자감 뜻
+  - 근거 없는 자신감
+  urls: []
+  local: null
+meaning: 근거 없는 자신감의 줄임말
+explain: '''근거 없는 자신감''을 줄인 말로 2000년대 중반부터 쓰였고, 아이돌 데뷔 무대 일화에서 나왔다는 설이 있다. 남에게 하면 핀잔이고 스스로에게 붙이면 농담이 되며, 대책 없이 자신만만할
+  때 쓴다.'
+meaning_en: Short for 'groundless confidence' in Korean
+emotion:
+- 웃김
+- 자조
+- 핀잔
+use_when:
+- 교재를 한 번도 안 펴고 벼락치기면 충분하다고 할 때
+- 처음 가는 길인데 지도는 필요 없다며 앞장설 때
+- 요리를 해 본 적 없는 친구가 집들이를 맡겠다고 할 때
+- 보드게임 규칙도 다 안 듣고 일등을 예고할 때
+use_when_en:
+- When you claim one night of cramming is enough, book unopened
+- When you lead the way somewhere new and refuse the map
+- When a friend who never cooks offers to host dinner
+- When someone predicts winning before hearing the rules
+avoid:
+- 남에게 직접 쓰면 핀잔(슬랭덩크)
+avoid_en:
+- Said directly to someone else, it's a put-down (per Slang Dunk)
+swap:
+  keep:
+  - '"근거 없는 자신감"의 줄임말 형태'
+  change:
+  - 자신만만한 대상(시험·면접·발표)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 당당하게 큰소리치는 컷에 '근자감' 세 글자를 붙이고, 바로 뒤에 결과 컷을 짧게 잇는다.
+  example:
+    situation: 공부 하나도 안 했는데 이상하게 붙을 것 같은 나
+    text: 근자감
+    situation_en: Didn't study at all yet somehow feel I'll pass
+    text_en: 근자감 (baseless confidence)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 시험
+  - 면접
+  - 자신감
+  - 자기객관화
+  - 발표
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  find:
+  - 이유 없는 자신감
+  - 준비 안 했는데 자신만만
+  - 근거 없이 당당함
+  - 자신감 넘치는 자막
+  - 시험 전에 자신감
+  - 허세 부리는 사람
+  - 자신만만한 장면
+variants:
+- text: '''당나귀 귀'' 전현무, 이연복 셰프 근자감에 "셀럽병이에요" 일침'
+  note: '텐아시아 기사 제목(2019-04-28): 예능에서 과한 자신감을 농담으로 짚을 때 사용'
+  src: https://www.tenasia.co.kr/article/2019042814974
+  best: true
+  text_en: 'Jun Hyun-moo jabs at chef Lee Yeon-bok''s 근자감 (baseless confidence): "That''s celebrity disease"'
+  note_en: TenAsia headline (2019-04-28); joking about overconfidence

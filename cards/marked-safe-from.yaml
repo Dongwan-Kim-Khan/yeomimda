@@ -1,0 +1,123 @@
+id: marked-safe-from
+name:
+  ko: ~에서 안전함 (페이스북 안전확인 패러디)
+  en: Marked Safe From X
+aliases:
+- Marked Safe From
+- 안전함 표시 밈
+- 페이스북 안전 체크
+kind: image
+origin:
+  region: kr
+  source: Instagram 등 (페이스북 Safety Check 기능 패러디, 2014 기능 도입·2017 밈화)
+  year: 2017
+  who: 페이스북 안전 확인 배너
+  line: Marked Safe From...
+  look: 파란 깃발 모양 안전 확인 아이콘과 'Marked Safe' 흰 배너에 빈칸이 들어간 알림 UI 패러디 이미지.
+  verified: web
+  src: https://knowyourmeme.com/memes/marked-safe-from-x
+  src2: https://imgflip.com/meme/Marked-Safe-From
+fetch:
+  query:
+  - Marked Safe From meme template
+  - Marked Safe From 짤
+  urls:
+  - url: https://imgflip.com/meme/Marked-Safe-From
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/2odckz.jpg
+  page: https://imgflip.com/meme/Marked-Safe-From
+  file: cache/_templates/marked-safe-from.jpg
+  size:
+  - 618
+  - 499
+  blank: true
+  animated: false
+  boxes:
+  - name: 무사히 피한 위기·유혹
+    x: 0.05
+    y: 0.51
+    w: 0.9
+    h: 0.19
+    style: dark
+    align: center
+    valign: middle
+  caption: null
+  note: '''Marked Safe From ... Today'' 가운데 칸이 비어 있는 표준 빈 틀. 아이콘은 파란 깃발.'
+meaning: 사소한 일을 재난에서 살아남은 것처럼 알리는 짤
+explain: 페이스북이 재난 때 무사하다고 알리는 '안전 확인' 기능을 흉내 낸 짤이다. 'Marked Safe From' 뒤에 시시한 일을 적는다. 오늘 귀찮은 일이나 유행을 용케 피했다고 너스레를
+  떨 때 쓴다.
+meaning_en: A parody of Facebook's Safety Check — 'surviving' something trivial.
+emotion:
+- 안도
+- 과장
+- 유머
+- 공감
+use_when:
+- 교수님이 내 앞번호까지만 질문하고 수업을 끝냈을 때
+- 회식이 갑자기 취소돼 바로 퇴근할 때
+- 단체 채팅의 총무 뽑기에서 나만 빠졌을 때
+- 세일 문자를 받고도 하루 동안 안 샀을 때
+use_when_en:
+- When the professor stops cold-calling right before your number
+- When the work dinner is cancelled and you go home
+- When the group picks a treasurer and it isn't you
+- When you survive a whole sale day without buying
+avoid: []
+swap:
+  keep:
+  - 파란 체크 배너 UI 느낌과 'Marked Safe From' 톤
+  change:
+  - 상단/중간 재난 자리(사소한 유혹·사건 문구)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 알림 창 모양을 만들어 '오늘 OO에서 안전함'을 적고, 알림음과 함께 아래에서 올린다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 단순한 아이콘으로 화면 형식만 따라 하는 밈이에요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: you are marked safe from me.
+  note: imgflip 게시물 제목
+  src: https://imgflip.com/meme/Marked-Safe-From
+  best: true
+  note_en: imgflip post title
+- text: Marked safe from the nonexistent southern border crisis today
+  note: 2019년 페이스북 페이지가 올려 퍼진 초기 바이럴 버전
+  src: https://knowyourmeme.com/memes/marked-safe-from-x
+  note_en: 'Know Your Meme: early viral version posted by a Facebook page, 2019'
+labels:
+  see:
+  - 파란 깃발
+  - 알림 화면
+  - 배너
+  topic:
+  - 스마트폰·메신저
+  - 인터넷 문화
+  - 영어권 밈
+  from:
+  - 페이스북
+  find:
+  - 안전 확인 알림
+  - 재난에서 살아남음
+  - 사소한 일 과장
+  - 안전하다고 표시
+  - 빈칸 채우기 알림
+  - 생존 인증
+  - 페이스북 알림 패러디
+  - 무사 확인

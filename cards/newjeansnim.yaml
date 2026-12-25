@@ -1,0 +1,116 @@
+id: newjeansnim
+name:
+  ko: 뉴진스님
+  en: NewJeansNim (Comedian Yoon Sung-ho DJ monk persona)
+aliases:
+- 윤성호 뉴진스님
+- 일진스님
+- 부처핸섬
+- 디제이 스님
+kind: format
+origin:
+  region: kr
+  source: 윤성호 부캐 〈뉴진스님〉 (서울국제불교박람회·연등회 공연)
+  year: 2023
+  who: 뉴진스님(윤성호 분)
+  line: null
+  look: 승복 위에 헤드폰을 쓰고 디제잉을 하며 관객들과 EDM 공연을 이끄는 모습
+  verified: web
+  src: https://namu.wiki/w/%EC%9C%A4%EC%84%B1%ED%98%B8(%EC%BD%94%EB%AF%B8%EB%94%94%EC%96%B8)
+  src2: https://www.ize.co.kr/news/articleView.html?idxno=61227
+fetch:
+  query:
+  - 뉴진스님 윤성호
+  - 뉴진스님 서울국제불교박람회
+  urls: []
+  local: null
+meaning: 불교 법명과 EDM 디제잉을 합친 유쾌한 스님 캐릭터
+explain: 개그맨 윤성호가 조계종에서 받은 법명 ‘일진(日進)’에 이어, ‘새롭게(New) 나아간다(進)’는 뜻의 ‘뉴진’으로 활동하는 DJ 스님 캐릭터다. 2023년 연등회에 ‘일진스님’으로 올랐고,
+  2024년 4월 서울국제불교박람회 EDM 공연이 큰 화제가 됐다. 엄숙할 줄 알았던 자리가 신나게 뒤집힐 때 쓴다.
+meaning_en: A DJ monk persona by comedian Yoon Sung-ho, whose name plays on 'newly advancing,' mixing Buddhist messages
+  with EDM.
+emotion:
+- 흥
+- 반전
+- 유쾌
+use_when:
+- 조용할 줄 알았던 동아리나 행사 분위기가 갑자기 축제처럼 뜨거워질 때
+- 힘든 일 뒤에 마음을 비우고 신나게 춤추며 털어 버리고 싶을 때
+- 전통적인 모임이나 엄숙한 주제를 젊은 감각으로 재미있게 풀 때
+- 시험이나 마감이 끝난 밤 마음을 내려놓고 노래를 틀었을 때
+use_when_en:
+- When a quiet event suddenly turns into a full-blown dance party
+- When you let go of stress and dance off a rough week
+- When a traditional setting gets a playful modern remix
+- When you put on upbeat music right after finishing exams or deadlines
+avoid:
+- 불교나 특정 종교·승려를 조롱하거나 모욕하는 맥락
+- 해외·종교 행사에서 문화적 반발 가능성을 살피지 않고 쓰는 것
+avoid_en:
+- Mocking Buddhism, monks, or any religion
+- Using the persona at overseas or religious venues without checking sensitivity
+swap:
+  keep:
+  - 합장 포즈와 반전 EDM 분위기
+  change:
+  - 마음을 비우거나 흥을 돋우고 싶은 일상 상황
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 종교를 놀리는 톤으로 흐르지 않게 시험·마감 해방감 같은 유쾌한 전환 장면에 붙이는 편이 좋다.
+  example:
+    situation: 기말고사 마지막 답안을 내고 번뇌를 내려놨을 때
+    text: 이 또한 지나갔다, 극락왕생
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2024-04
+risk:
+  level: high
+  note: 음원과 공연 영상에 저작권이 있고 종교를 희화화한다는 해외 반발 사례도 있었으니 표현 수위를 살펴요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 윤성호
+  - 뉴진스님
+  works:
+  - 부처핸섬
+  - 극락왕생
+  situations:
+  - 축제
+  - 반전
+  - 스트레스 해소
+  - 흥
+  see:
+  - 승복
+  - 헤드폰
+  - 목탁
+  - 합장한 관중
+  topic:
+  - 코미디
+  - 노래
+  - 춤
+  - 패션·외모
+  from:
+  - 서울국제불교박람회
+  find:
+  - 디제잉하는 스님 개그맨
+  - 빡구 윤성호 스님
+  - 불교 EDM 공연
+  - 합장하고 뛰는 불교박람회
+  - 부처핸섬 DJ
+variants:
+- text: 부처핸섬
+  note: 윤성호가 2023년 7월 발매한 디지털 싱글 제목이자 대표 공연 구호
+  src: https://namu.wiki/w/%EC%9C%A4%EC%84%B1%ED%98%B8(%EC%BD%94%EB%AF%B8%EB%94%94%EC%96%B8)
+  text_en: Buddha Handsome (Put your hands up)
+  note_en: Title of Yoon Sung-ho's July 2023 single and signature stage shout

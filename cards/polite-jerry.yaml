@@ -1,0 +1,113 @@
+id: polite-jerry
+name:
+  ko: 인사하는 제리
+  en: Bowing Jerry
+aliases:
+- 제리 인사짤
+- 정중히 인사하는 제리
+- Jerry Bowing
+- Bowing Jerry
+kind: scene
+origin:
+  region: global
+  source: 톰과 제리 〈The Cat Concerto〉 (1947)
+  year: 1947
+  who: 제리
+  line: null
+  look: 연미복을 차려입은 제리가 피아노 위 스포트라이트 속에서 정중하게 허리를 숙여 인사하는 장면
+  verified: checked
+  src: https://tomandjerry.fandom.com/wiki/The_Cat_Concerto
+  src2: https://itssa.co.kr/funandpum/13190532
+fetch:
+  query:
+  - 인사하는 제리
+  - The Cat Concerto Jerry bow
+  urls:
+  - url: https://www.youtube.com/watch?v=CtLpv6huG3A
+    start: '1:42.0'
+    end: '1:46.8'
+    note: 〈The Cat Concerto〉 끝 장면, 제리가 연미복을 입고 피아노 위에서 인사하는 부분
+  local: null
+meaning: 공손하게, 또는 능청스럽게 감사를 전하는 짤
+explain: 1947년 4월 26일 개봉한 〈톰과 제리〉 단편 〈The Cat Concerto(고양이 협주곡)〉의 마지막 장면이다. 톰이 피아노 연주를 마치고 지쳐 쓰러지자 연미복을 입은 제리가 무대
+  위에서 관중의 박수에 맞춰 인사한다. 감사·존중을 표하거나 장난스레 능청을 떨 때 쓴다.
+meaning_en: A GIF for saying thanks politely or with a cheeky bow.
+emotion:
+- 정중
+- 감사
+- 능청
+- 유머
+use_when:
+- 단톡방에서 친구가 기가 막힌 드립을 쳐서 박수 치며 인정해 줄 때
+- 과제 자료를 빌려준 동기에게 과하게 예의를 차려 고마워할 때
+- 조별과제에서 본인은 별로 안 했는데 발표가 칭찬받고 능청스레 받을 때
+- 누가 칭찬해 줘서 정중하게 화답하고 싶을 때
+- 게임에서 팀원 캐리로 이기고 조용히 인사하며 공을 챙기는 척할 때
+use_when_en:
+- When a friend drops a killer joke in the group chat and you bow in respect
+- When thanking a classmate with exaggerated politeness for sharing notes
+- When your group project gets praised and you cheekily soak in the applause
+- When replying with exaggerated courtesy to someone's kind message
+- When your teammates carry the game and you politely take a bow anyway
+avoid:
+- 진지한 공식 사과나 무거운 애도 글
+- 상업 광고나 굿즈에 애니메이션 장면을 무단으로 넣기
+avoid_en:
+- Serious formal apologies or solemn condolences
+- Unauthorized use of animation frames in commercial ads or merchandise
+swap:
+  keep:
+  - 연미복을 입고 허리 숙여 인사하는 동작
+  change:
+  - 인사하는 상황·감사 문구
+edit:
+  layout: hero
+  sec: 5.0
+  audio: original
+  note: 2~3초짜리 짧은 인사 구간만 반복 재생해 감사합니다 자막과 붙인다.
+  example:
+    situation: 친구가 시험 족보를 공유해 줬을 때
+    text: 감사합니다 (허리 숙이는 제리 짤)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션 장면이라 저작권은 제작사·배급사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 제리
+  - 톰
+  works:
+  - 톰과 제리
+  - The Cat Concerto
+  situations:
+  - 감사
+  - 인정
+  - 능청
+  - 리액션
+  see:
+  - 생쥐
+  - 턱시도
+  - 연미복
+  - 무대 인사
+  topic:
+  - 애니·만화
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 톰과 제리
+  find:
+  - 톰과 제리 인사 짤
+  - 정장 입고 인사하는 쥐
+  - 고양이 협주곡 제리
+  - 감사합니다 제리 GIF

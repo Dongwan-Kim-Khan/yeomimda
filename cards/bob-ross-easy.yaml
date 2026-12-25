@@ -1,0 +1,118 @@
+id: bob-ross-easy
+name:
+  ko: 어때요, 참 쉽죠? (기안84 밥 로스 광고)
+  en: '"How''s that? Easy, right?" (Bob Ross parody ad)'
+aliases:
+- 참 쉽죠
+- 어때요 참 쉽죠
+- 밥 로스 참 쉽죠
+- 기안84 밥 아저씨 광고
+- KCC 기안84 광고
+kind: scene
+origin:
+  region: kr
+  source: KCC 숲으로 올인원 페인트 광고 '기안84의 페인팅 클래스 (밥 로스 에디션)'
+  year: 2020
+  who: 기안84(밥 로스 분장)
+  line: 어때요? 쉽죠? 좋아요~
+  look: 곱슬 가발과 수염을 한 남자가 페인트 통이 가득한 가게에서 카메라를 보며 부드럽게 말하는 장면
+  verified: checked
+  src: https://www.segye.com/newsView/20200724514653
+  src2: https://namu.wiki/w/%EB%B0%A5%20%EB%A1%9C%EC%8A%A4
+fetch:
+  query:
+  - 어때요 참 쉽죠 기안84
+  - KCC 밥 로스 광고
+  urls:
+  - url: https://www.youtube.com/watch?v=6WN8jAJ7NTQ
+    start: '0:34.9'
+    end: '0:38.9'
+    note: KCC TV — 밥 로스 분장을 한 기안84가 '어때요? 쉽죠? 좋아요~' 하는 장면
+  local: null
+meaning: 어려운 일을 쉽다는 듯 능청스레 말하는 한마디
+explain: KCC 페인트 광고에서 기안84가 밥 로스로 분장하고 '어때요? 쉽죠? 좋아요~' 하고 말하는 장면이다. 밥 로스의 한국어 더빙 유행어 '참 쉽죠?'를 가져왔다. 어려운 걸 쉽다고 능청스럽게
+  말할 때 쓴다.
+meaning_en: A calm, soothing "See? Easy, right?" said about something that is actually not easy at all.
+emotion:
+- 능청
+- 여유
+- 뻔뻔
+- 웃김
+use_when:
+- 엉망으로 붙인 포스터를 보고 뿌듯해할 때
+- 과제 파일을 날려 놓고 다시 하면 된다고 말할 때
+- 라면 물을 대충 맞췄는데 맛있게 됐을 때
+- 코딩 오류를 한 줄 고쳐 해결했을 때
+- 이사를 돕겠다고 해 놓고 말로만 거들 때
+use_when_en:
+- When you proudly look at a crooked poster you put up
+- When you lost your assignment file and say 'I'll just redo it'
+- When the ramen water was a rough guess but it turned out tasty
+- When you fix a coding error with one line
+- When you promised to help someone move and only talk
+avoid:
+- 밥 로스 본인이나 그림 그리는 사람을 조롱하는 영상
+- KCC 광고와 상관없는 상품 광고에 장면 그대로 쓰기
+- 진짜 어려움을 겪는 사람에게 '쉽죠?'라고 말하는 상황
+avoid_en:
+- Videos mocking Bob Ross or people who paint
+- Using the ad footage as-is to sell an unrelated product
+- Saying 'Easy, right?' to someone who is genuinely struggling
+swap:
+  keep:
+  - 나긋한 말투
+  - '''쉽죠?'' 뒤에 이어지는 ''좋아요~'''
+  change:
+  - 쉽다고 말하는 일
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 4초쯤, 원래 소리 그대로. 뭔가 쉽게 해낸 장면 바로 뒤에 붙인다.
+  example:
+    situation: 자취방 전등을 5분 만에 갈아 끼웠을 때
+    text: 어때요? 쉽죠? 좋아요~
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 광고 영상이라 저작권은 KCC에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 기안84
+  - 밥 로스
+  works:
+  - 밥 로스의 그림을 그립시다
+  - KCC 숲으로 올인원
+  situations:
+  - 능청
+  - 쉽다고 말함
+  - 자신감
+  - 광고
+  see:
+  - 곱슬 가발
+  - 수염
+  - 페인트 통
+  - 셔츠 입은 남자
+  topic:
+  - 광고
+  - 말투·대사
+  - 표정 짤
+  from:
+  - KCC
+  - 밥 로스의 그림을 그립시다
+  find:
+  - 밥 아저씨 분장한 기안84
+  - 곱슬머리 가발 쓴 남자
+  - 참 쉽죠 짤
+  - 페인트 광고 밥 로스
+  - 쉽다고 말하는 아저씨

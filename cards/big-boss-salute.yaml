@@ -1,0 +1,118 @@
+id: big-boss-salute
+name:
+  ko: 빅 보스 경례 (눈물의 거수경례)
+  en: Big Boss Salute (Metal Gear Solid 3)
+aliases:
+- 빅 보스 경례
+- 스네이크 경례
+- Big Boss Salute
+kind: scene
+origin:
+  region: global
+  source: '게임 메탈 기어 솔리드 3: 스네이크 이터 (2004)'
+  year: 2004
+  who: 빅 보스 (네이키드 스네이크)
+  line: null
+  look: 꽃밭의 묘비 앞에서 정복 차림의 빅 보스가 눈물을 글썽이며 비장하고 엄숙하게 거수경례를 올리는 장면.
+  verified: checked
+  src: https://knowyourmeme.com/memes/big-boss-salute
+  src2: https://namu.wiki/w/%EB%B9%85%20%EB%B3%B4%EC%8A%A4
+fetch:
+  query:
+  - Big Boss salute meme
+  - 빅 보스 경례
+  urls:
+  - url: https://www.youtube.com/watch?v=aqGDD0ctKhU
+    start: '0:08.5'
+    end: '0:15.5'
+    note: MGS3 리메이크 컷신 클립(60초). 0:09~0:15에 묘비 앞에서 거수경례하는 클로즈업과 풀샷이 나옴.
+  local: null
+meaning: 누군가의 희생이나 수고를 비장하게 기리는 경례 짤
+explain: 게임 '메탈 기어 솔리드 3' 결말에서 주인공 빅 보스가 옛 스승의 무덤에 눈물을 머금고 경례하는 장면이다. 진심 반 과장 반으로 누군가를 기린다. 큰 수고에 감사하거나 떠나보내는 것을
+  슬퍼할 때 쓴다.
+meaning_en: A tearful, solemn salute for someone's sacrifice or effort
+emotion:
+- 경의
+- 비장
+- 감동
+- 웃김
+use_when:
+- 족보와 요약본을 남기고 졸업하는 선배를 배웅할 때
+- 팀원 대신 밤새 발표 자료를 만든 친구를 볼 때
+- 칠 년 쓴 노트북의 전원이 끝내 안 켜질 때
+- 회식에서 부장님 옆자리를 자청한 동기를 볼 때
+use_when_en:
+- When you see off a senior who left their exam notes behind
+- When a friend stays up all night doing the slides for everyone
+- When your seven-year-old laptop refuses to turn on
+- When a coworker volunteers to sit next to the boss
+avoid:
+- 실제 참사·희생자 조롱
+avoid_en:
+- Mocking real disasters or victims
+swap:
+  keep:
+  - 엄숙한 거수경례
+  - 글썽이는 눈
+  change:
+  - 경례를 바치는 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 떠나보내는 대상을 한 컷 보여 준 뒤 경례 장면으로 넘기고 소리를 낮추며 2초 멈춘다.
+  example:
+    situation: 강의실 전체 살리고 사라진 족보 작성자님께
+    text: (빅 보스 눈물의 경례)
+    situation_en: To the past-exam author who saved the whole class
+    text_en: (Big Boss's tearful salute)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 코나미 게임 컷신을 바탕으로 한 장면이에요. 한국 커뮤니티에서도 경의나 인정을 표하는 짤로 널리 쓰여요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Big Boss
+  works:
+  - 'Metal Gear Solid 3: Snake Eater'
+  situations:
+  - 경의
+  - 감사
+  - 졸업
+  - 인정
+  - 군인
+  see:
+  - 거수경례
+  - 군인
+  - 묘비
+  - 꽃밭
+  - 눈물
+  topic:
+  - 게임
+  - 군대
+  - 표정 짤
+  from:
+  - 메탈기어 솔리드
+  find:
+  - 눈물 흘리며 경례
+  - 군인 경례 짤
+  - 묘비 앞 경례
+  - 엄숙하게 기리기
+  - 희생에 경의
+  - 비장한 경례
+variants:
+- text: R.I.P SKYPE
+  note: 'imgflip 빅 보스 경례 짤: 서비스 종료 추모'
+  src: https://imgflip.com/i/9szjzf
+  best: true
+  note_en: 'imgflip Big Boss salute: mourning a shut-down service'

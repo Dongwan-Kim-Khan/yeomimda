@@ -1,0 +1,149 @@
+id: noejeol
+name:
+  ko: 뇌절
+  en: Noejeol
+aliases:
+- 뇌절드립
+- 뇌절성 편집
+- 1절 2절 뇌절
+- 절 드립
+- 적당히를 모른다
+kind: line
+origin:
+  region: kr
+  source: 만화 갤러리 나루토 카카시 기술 '뇌절' → 2018 롤 방송으로 확산
+  year: 2017
+  who: 만화 갤러리
+  line: 1절, 2절도 모자라서 카카시 뇌절까지 하네.
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EB%87%8C%EC%A0%88
+fetch:
+  query:
+  - 뇌절 뜻 유래
+  urls:
+  - url: https://www.youtube.com/watch?v=KvZsn-T-iPY
+    start: '0:20.0'
+    end: '0:27.0'
+    note: 미래뉴스 by MBC(공식) — MBC 미래뉴스 공식 해설 영상. 0:18에 '뇌절이라고...?' 자막이 뜨고 0:34에 나루토 유래가 설명되며, 화면 자막으로 뇌절의 뜻풀이가 나옴.
+  local: null
+meaning: 같은 드립을 질릴 때까지 반복해 망치는 것
+explain: 만화 갤러리에서 나루토 카카시의 기술 '뇌절'에서 나와 2018년 롤 방송으로 퍼진 말로, 같은 드립을 질릴 때까지 반복해 망치는 것. 같은 개그를 계속 반복하는 사람에게 쓴다.
+meaning_en: Ruining a joke by repeating it until everyone's sick of it.
+emotion:
+- 지침
+- 민망
+use_when:
+- 같은 개그를 계속 반복하는 장면
+- '''그만해'' 컷'
+- 친구가 같은 개그를 세 번째 반복하며 혼자 웃을 때
+- 단톡방에서 한 사람이 같은 짤을 계속 올릴 때
+- 재밌던 드립을 모두가 질릴 때까지 우려먹을 때
+use_when_en:
+- Repeating the same gag over and over
+- '''Stop it'' moments'
+- When a friend repeats the same joke a third time and laughs alone
+- When someone keeps posting the same meme in the group chat
+- When a good bit gets milked until everyone is sick of it
+avoid:
+- 실제 반복 괴롭힘을 가볍게 넘기기
+- 같은 개그 반복 맥락 없이 낱말만 쓰기
+- 정작 본인이 같은 농담을 여러 번 쓰기
+avoid_en:
+- Brushing off real repeated harassment
+- The word alone, with no context of a joke being repeated
+- Repeating the same joke many times yourself
+swap:
+  keep:
+  - 단어
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 같은 개그가 반복되는 컷 중 마지막 반복에서 얹는다. 무음.
+  example:
+    situation: 같은 드립 다섯 번째
+    text: 뇌절
+    situation_en: Same joke for the fifth time
+    text_en: 뇌절 (joke run into the ground)
+tts:
+  ok: true
+  read: '**뇌절**~ / 이다 진짜'
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 하타케 카카시
+  - 도파(리그 오브 레전드 스트리머)
+  - 괴물쥐
+  works:
+  - 나루토
+  - 리그 오브 레전드
+  - 다음 팟
+  - 만화 갤러리 개념글(2017 추정)
+  - 네이버 지식백과 신조어 등재
+  situations:
+  - 질릴 때까지 반복
+  - 과함
+  - 드립 반복
+  - 적당히 해라
+  - 본헤드 플레이
+  - 억지 개그
+  - 오버
+  topic:
+  - 줄임말·신조어
+  - 애니·만화
+  from:
+  - 나루토
+  - 리그오브레전드
+  - 롤
+  find:
+  - 드립 반복
+  - 질릴 때까지 반복
+  - 1절 2절
+  - 적당히를 모름
+  - 같은 개그 계속
+  - 재탕
+  - 지겨운 드립
+  - 선 넘은 반복
+variants:
+- text: 뽀로로 네비 뇌절 어디까지 가려나....
+  note: 뽀로로 내비 음성 패러디가 계속 이어지는 쇼츠 제목
+  src: https://www.youtube.com/shorts/hhfvh9PZ9Yk
+  best: true
+  text_en: How far will this Pororo navigation 뇌절 (overdone joke) go....
+  note_en: Shorts title; endless Pororo GPS-voice parodies
+- text: 1절, 2절도 모자라서 카카시 뇌절까지 하네.
+  note: 초창기 만갤 '절 드립'의 마지막 대사
+  src: https://namu.wiki/w/%EB%87%8C%EC%A0%88
+  use: false
+- text: 뇌절성 편집
+  note: 나무위키에서 과도하거나 관련 없는 내용을 추가하는 편집을 가리키는 말
+  src: https://namu.wiki/w/%EB%87%8C%EC%A0%88
+  use: false
+- text: Brainrot
+  note: 해외에서 뇌절 의미로 쓰이는 신조어로 소개
+  src: https://namu.wiki/w/%EB%87%8C%EC%A0%88
+  use: false
+- text: 뇌절을 거듭하는 나루토 눈깔대전 근황
+  note: 설정을 계속 덧붙이는 만화 전개를 뇌절이라 부른 쇼츠 제목
+  src: https://www.youtube.com/shorts/JLopl5J1Iuk
+  text_en: Naruto's eye-power wars keep piling on 뇌절 (overdoing the bit)
+  note_en: Shorts title calling the ever-added lore '뇌절'
+- text: 피자헛의 전설적인 뇌절 광고 ㅋㅋㅋ
+  note: 선 넘게 반복하는 광고를 소개한 쇼츠 제목
+  src: https://www.youtube.com/shorts/0xlXEKyzJeQ
+  text_en: Pizza Hut's legendary 뇌절 (joke-run-into-the-ground) ad lol
+  note_en: Shorts title introducing an ad that overdoes its gag

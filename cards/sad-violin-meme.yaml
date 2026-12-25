@@ -1,0 +1,121 @@
+id: sad-violin-meme
+name:
+  ko: 슬픈 바이올린(Sad Violin 밈)
+  en: Sad Violin meme
+aliases:
+- Sad Violin
+- Sad Romance
+- 슬픈 바이올린 밈
+kind: sound
+origin:
+  region: kr
+  source: 한국 드라마 '저 푸른 초원 위에'(2003) OST 'Sad Romance'(작곡 Ji Pyeongkeyon, Know Your Meme 표기)
+  year: 2003
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://knowyourmeme.com/memes/sad-violin
+  src2: null
+fetch:
+  query:
+  - sad violin meme sound
+  - 슬픈 바이올린 밈 효과음
+  urls:
+  - url: https://www.youtube.com/watch?v=7ODcC5z6Ca0
+    start: '0:00.8'
+    end: '0:05.4'
+    note: '''Sad Violin - Sound Effect (HD)''.'
+  - url: https://www.myinstants.com/en/instant/sad-violin-original-90601/
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 바이올린 한 줄로 '슬프다' 과장 - 실패·좌절
+explain: 한국 드라마 〈저 푸른 초원 위에〉 OST 〈Sad Romance〉로 알려진 바이올린 소리. 슬픔을 과장해서 보여 주려고 실패나 좌절의 순간에 깐다.
+meaning_en: A single violin line exaggerating 'so sad' — for failure and frustration.
+emotion:
+- 슬픔
+- 좌절
+- 비웃음
+use_when:
+- 시험 망했다는 컷 직후
+- 실패하는 순간 낯익은 한 줄 깔기
+- 애써 만든 요리가 탄 걸 발견했을 때
+- 로또 번호가 하나만 빗나갔다는 걸 확인했을 때
+- 버스를 눈앞에서 놓치고 다음 차가 30분 뒤일 때
+use_when_en:
+- Right after an 'I bombed the exam' shot
+- A familiar sad line under the moment of failure
+- When you find the dish you worked on is burnt
+- When you check the lottery and miss by a single number
+- When you miss the bus by a second and the next is 30 minutes away
+avoid:
+- 진짜 슬픈 일에 쓰기
+- 음원을 길게 깔기
+avoid_en:
+- Using it for truly sad events
+- Playing the music for long
+swap:
+  keep:
+  - 짧게
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안쪽. 실패하는 순간 컷에 바이올린 한 줄을 첫 박에 맞춰 깐다. 후보를 들어 보고 고른다. 원음 -12~-6dB.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-15'
+labels:
+  people:
+  - Ji Pyeongkeyon(KYM 표기, 작곡가)
+  works:
+  - 저 푸른 초원 위에(2003 드라마, 한국) OST 'Sad Romance'
+  - Final Fantasy X 팬 뮤직비디오(2007)
+  situations:
+  - 실패
+  - 좌절
+  - 슬픈 척
+  - 과장된 슬픔
+  - 아쉬움
+  - 몽타주 패러디
+  - 웃긴 슬픔
+  - 망함
+  see:
+  - 바이올린
+  topic:
+  - 효과음
+  - 영어권 밈
+  find:
+  - 슬플 때 나오는 음악
+  - 실패했을 때 배경음
+  - 좌절 BGM
+  - 과장된 슬픔
+  - 구슬픈 연주
+  - 바이올린 소리
+  - 불쌍한 상황 음악
+variants:
+- text: I crei everytime
+  note: 2014-03-14 Dankster Prankster가 올린 심하게 왜곡한 버전 제목
+  src: https://knowyourmeme.com/memes/sad-violin
+  best: true
+  note_en: Heavily distorted version title, Dankster Prankster 2014-03-14
+- text: Sad Violin + Airhorn 매시업
+  note: 2014-04-22 Baba Yetu가 올린 21초짜리 합성(몽타주 패러디에 쓰임)
+  src: https://knowyourmeme.com/memes/sad-violin
+  use: false

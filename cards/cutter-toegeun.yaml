@@ -1,0 +1,114 @@
+id: cutter-toegeun
+name:
+  ko: 커터칼퇴근
+  en: null
+aliases:
+- 커터칼 퇴근
+- 눈치 퇴근
+- 어정쩡한 퇴근
+- 칼퇴근 파생
+kind: line
+origin:
+  region: kr
+  source: '''칼퇴근''에서 변형된 직장인 신조어'
+  note: 잡플래닛 같은 직장인 커뮤니티와 뉴스레터에서 소개되며 알려졌다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/19
+fetch:
+  query:
+  - 커터칼퇴근
+  urls: []
+  local: null
+meaning: 눈치를 보며 슬쩍 빨리 빠져나가는 어중간한 칼퇴
+explain: '''칼퇴근''의 칼을 작은 커터칼로 바꾼 말이다. 2026년 초 직장인 커뮤니티와 SNS에서 퍼졌다. 시원하게 제시간에 일어나지는 못하고 분위기를 살피다 얼른 나왔을 때, 그런 퇴근을
+  스스로 낮춰 말하며 쓴다.'
+meaning_en: Slang for leaving work a bit early while reading the room, when leaving exactly on time is hard.
+emotion:
+- 직장인
+- 눈치
+use_when:
+- 퇴근 직전부터 조용히 가방을 싸 둘 때
+- 팀장이 전화받는 틈에 슬그머니 사무실을 나설 때
+- 시간이 되자 눈치를 보며 컴퓨터부터 끌 때
+- 알바 교대 시간에 인사를 작게 하고 얼른 빠질 때
+use_when_en:
+- When you quietly pack your bag before quitting time
+- When you slip out while the boss is on the phone
+- When you glance around and shut the computer down
+- When you mumble goodbye and dash at shift change
+avoid:
+- 진짜 정시 퇴근 못 하는 직장인을 놀리는 용도
+- 상사 앞에서 쓰기(눈치 퇴근 자체가 눈치 보기)
+avoid_en:
+- Teasing workers who really can't leave on time
+- Using it in front of your boss (the whole point is reading the room)
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 몸을 낮추고 살금살금 나가는 컷에 커터칼 '드르륵' 소리와 '커터칼퇴근' 자막을 넣는다.
+  example:
+    situation: 알바 6시 땡 하자마자
+    text: 커터칼퇴근 성공
+    situation_en: The moment my shift hits 6 o'clock
+    text_en: 커터칼퇴근 (slipping out right on time) achieved
+tts:
+  ok: true
+  read: '**커터**칼퇴근~'
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-1
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 잡플래닛 등 직장인 커뮤니티 소개(2026초)
+  situations:
+  - 퇴근
+  - 직장인
+  - 눈치
+  - 워라밸
+  - 칼퇴근
+  - 정시 퇴근 어려움
+  - 회사 분위기
+  - 언어유희
+  topic:
+  - 회사
+  - 줄임말·신조어
+  from:
+  - 잡플래닛
+  find:
+  - 눈치 보며 퇴근
+  - 정시 퇴근 못 함
+  - 직장인 퇴근 신조어
+  - 살짝 일찍 가기
+  - 퇴근 눈치
+  - 몰래 퇴근
+  - 칼퇴 못하는 사람
+  - 어정쩡한 퇴근
+variants:
+- text: 커터칼퇴근 할렐야루 ㅋㅋ
+  note: '디시 야구갤 글 제목: 칼같이 퇴근하며'
+  src: https://gall.dcinside.com/board/view/?id=baseball_new13&no=706259
+  best: true
+  text_en: 커터칼퇴근 (leaving work right on the dot), hallelujah lol
+  note_en: DC baseball gallery title, on leaving work sharp
+- text: 단분자 커터와도 같은 날카로운 칼퇴근 ㅋㅋㅋㅋ
+  note: '디시 아이마스갤 글 제목: ''커터''를 더 센 말로 바꾼 변형'
+  src: https://gall.dcinside.com/board/view/?id=idolmaster_new1&no=1389085
+  text_en: A sharp 칼퇴근 (leaving on the dot), like a monomolecular cutter lol
+  note_en: 'DC Idolmaster gallery title: ''cutter'' swapped for a stronger word'

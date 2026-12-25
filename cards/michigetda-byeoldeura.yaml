@@ -1,0 +1,113 @@
+id: michigetda-byeoldeura
+name:
+  ko: 미치겠다 별들아
+  en: Driving me crazy, stars
+aliases:
+- 별별별 미치겠다 별들아
+- 윤아 미치겠다 별들아
+kind: sound
+origin:
+  region: kr
+  source: 소녀시대 〈별별별 (☆★☆)〉 (정규 2집 《Oh!》)
+  year: 2010
+  who: 윤아(소녀시대)
+  line: 미치겠다 별들아
+  look: 《Oh!》 앨범 재킷이 떠 있는 공식 음원 영상에서 윤아의 내레이션으로 나오는 대사
+  verified: checked
+  src: https://www.xportsnews.com/article/1540692
+  src2: https://www.newsen.com/news_view.php?uid=202609231858112510
+fetch:
+  query:
+  - 소녀시대 별별별 미치겠다 별들아
+  urls:
+  - url: https://www.youtube.com/watch?v=S4S4ol-fkvI
+    start: '0:27.5'
+    end: '0:31.5'
+    note: GIRLS' GENERATION — 〈별별별 (☆★☆)〉 공식 음원에서 윤아의 '미치겠다 별들아' 내레이션 구간
+  local: null
+meaning: 너무 답답하고 어이없어 한숨이 나올 때 쓰는 말
+explain: 2010년 소녀시대 노래 〈별별별 (☆★☆)〉에서 윤아가 내레이션으로 읊은 말이다. 윤아가 라디오에서 눈을 감고 부르는 짤이 화제가 됐고, 〈무한도전〉에서 유재석이 따라 하기도 했다.
+  답답하고 어이없어 한숨이 나올 때 쓴다.
+meaning_en: A dramatic line narrated by Yoona in Girls' Generation's 2010 song 'Star Star Star', used when sighing
+  over something absurd or frustrating.
+emotion:
+- 답답함
+- 어이없음
+- 한탄
+- 오글거림
+- 웃김
+use_when:
+- 과제 파일을 저장 안 하고 노트북을 닫았을 때
+- 친구와 약속한 카페가 하필 정기 휴무일일 때
+- 팀원이 마감 직전에 처음부터 다시 하자고 할 때
+- 연인이나 친구가 엉뚱한 고집을 피워 말이 안 통할 때
+- 게임에서 다 잡은 승리를 어이없는 실수로 날렸을 때
+use_when_en:
+- When you close your laptop without saving your assignment
+- When the cafe you picked with friends happens to be closed today
+- When a teammate asks to restart from scratch right before the deadline
+- When someone stubbornly refuses to listen to reason
+- When you throw an easy game win with a silly mistake
+avoid:
+- 실제 피해가 큰 사고나 비극적인 뉴스 영상
+- 상업 영상에 원곡 음원을 허락 없이 그대로 넣기
+avoid_en:
+- Videos about serious accidents or tragic news
+- Using the original audio track in commercial videos without permission
+swap:
+  keep:
+  - 한숨 섞인 비장한 말투
+  - 짧고 느리게 끊어 말하는 호흡
+  change:
+  - 앞에 놓는 어이없는 상황
+edit:
+  layout: audio_only
+  sec: 4.0
+  audio: original
+  note: 4초쯤, 황당한 순간 직후 정적이나 검은 화면에 짧게 얹으면 한숨 느낌이 산다.
+  example:
+    situation: 배달 앱 주소가 옛날 집으로 되어 있는 걸 알았을 때
+    text: 미치겠다 별들아
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 가요 음원이라 저작권은 소속사와 음원 권리자에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 윤아
+  - 소녀시대
+  works:
+  - 별별별
+  situations:
+  - 답답함
+  - 어이없음
+  - 한숨
+  - 황당함
+  - 멘붕
+  see:
+  - 앨범 재킷
+  - 분홍색 표지
+  topic:
+  - 노래
+  - 말투·대사
+  - 아이돌
+  from:
+  - 소녀시대
+  - 별별별
+  find:
+  - 윤아 라디오 한숨 짤
+  - 소녀시대 오글거리는 내레이션
+  - 환장하겠네 감성 버전
+  - 유재석 무한도전 별별별
+  - 답답할 때 쓰는 노래 대사

@@ -1,0 +1,120 @@
+id: well-be-right-back
+name:
+  ko: We'll Be Right Back (에릭 안드레 쇼)
+  en: '"We''ll Be Right Back" (The Eric Andre Show)'
+aliases:
+- 웰 비 라이트 백
+- 에릭 안드레 쇼 아이캐치
+- We'll Be Right Back 밈
+- 잠시 후에 돌아오겠습니다 밈
+kind: scene
+origin:
+  region: global
+  source: 디 에릭 안드레 쇼 (어덜트 스윔 토크쇼) 중간광고 아이캐치
+  year: 2012
+  who: 에릭 안드레(진행자)
+  line: We'll Be Right Back
+  look: 화면이 멈추고 왼쪽 위에 흰색 'We'll Be Right Back' 글자가 뜬다
+  verified: checked
+  src: https://knowyourmeme.com/memes/well-be-right-back
+  src2: https://namu.wiki/w/%EC%97%90%EB%A6%AD%20%EC%95%88%EB%93%9C%EB%A0%88
+fetch:
+  query:
+  - 웰 비 라이트 백 밈
+  - We'll Be Right Back 에릭 안드레
+  urls:
+  - url: https://www.youtube.com/watch?v=QR0KNjx7p-o
+    start: '0:00.0'
+    end: '0:03.0'
+    note: 화면이 멈추고 'We'll Be Right Back' 글자가 뜬 아이캐치 장면
+  local: null
+meaning: 절묘한 순간에 멈추고 '잠시 후 돌아옵니다'
+explain: 미국 토크쇼 〈디 에릭 안드레 쇼〉가 중간광고 전에 화면을 멈추고 'We'll Be Right Back' 글자와 80년대풍 음악을 띄우던 아이캐치다. 타이밍이 절묘해 영상 끝에 붙이는
+  밈이 됐다. 다음 일이 궁금하게 끊을 때 쓴다.
+meaning_en: A show's ad-break freeze frame with "We'll Be Right Back", used to cut a video at the crucial moment.
+emotion:
+- 예고
+- 능청
+- 긴장
+- 웃김
+use_when:
+- 친구가 '야 이거 진짜 비밀인데'라고 말문을 연 순간
+- 발표 중 교수님이 '질문 있는 사람'이라고 물은 순간
+- 룸메이트가 냉장고에서 내 음식을 꺼내는 순간
+- 문자로 '할 말 있어. 전화 가능해?'가 온 순간
+- 시험지를 뒤집으라는 소리가 나오는 순간
+use_when_en:
+- The moment a friend says 'Okay, this is a real secret'
+- When the professor asks 'Any questions?' mid-presentation
+- The moment your roommate pulls your food out of the fridge
+- When a text says 'I have something to say. Can you call?'
+- The moment you hear 'turn your exam paper over'
+avoid:
+- 실제 사고·재난 소식 영상
+- 고인이 된 사람의 영상
+- 광고·공모전에 쇼 화면 그대로 쓰기
+avoid_en:
+- Footage of real accidents or disasters
+- Videos of someone who has died
+- Using the show's screen as-is in ads or contests
+swap:
+  keep:
+  - 정지 화면과 글자
+  - 80년대풍 음악
+  change:
+  - 끊는 장면
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: 3초쯤, 원래 소리 그대로. 말이나 행동이 터지기 직전에 멈추고 이 화면을 붙인다.
+  example:
+    situation: 문자로 '할 말 있어. 전화 가능해?'가 온 순간
+    text: We'll Be Right Back
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2015
+risk:
+  level: high
+  note: 방송 화면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 에릭 안드레
+  works:
+  - 디 에릭 안드레 쇼
+  situations:
+  - 다음 편에 계속
+  - 긴장
+  - 끊기
+  - 예고
+  see:
+  - 정지 화면
+  - 흰 글씨 자막
+  - 세피아 톤 화면
+  topic:
+  - 예능
+  - 효과음
+  - 영어권 밈
+  from:
+  - 디 에릭 안드레 쇼
+  find:
+  - 화면 멈추고 We'll Be Right Back 글자
+  - 세피아 정지 화면 자막
+  - 에릭 안드레 밈
+  - 잠시 후 돌아옵니다 영상 끝에 붙이는 밈
+  - 80년대풍 음악 정지 화면
+variants:
+- text: 고양이 영상에 이 아이캐치를 붙인 편집
+  note: 2015년 4월에 올라온 초기 편집
+  src: https://knowyourmeme.com/memes/well-be-right-back
+  text_en: A cat video with this bumper attached at the end
+  note_en: An early edit from April 2015.
+  use: false

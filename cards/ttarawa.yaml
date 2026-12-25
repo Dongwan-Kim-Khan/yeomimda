@@ -1,0 +1,109 @@
+id: ttarawa
+name:
+  ko: 따라와~ 빨리 와~ 왜 안와~~
+  en: Follow me, come quickly, why don't you come
+aliases:
+- 따라와 빨리 와 왜 안 와
+- 정주리 따라와
+kind: line
+origin:
+  region: kr
+  source: 웃음을 찾는 사람들 '따라와' 코너 (SBS)
+  year: 2006
+  who: 정주리
+  line: 따라와~ 빨리 와~ 왜 안와~~
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EB%94%B0%EB%9D%BC%EC%99%80
+fetch:
+  query:
+  - 따라와 정주리 웃찾사
+  urls:
+  - url: https://www.youtube.com/watch?v=QhqiwNVx8f0
+    start: null
+    end: null
+    note: 웃찾사 정주리 개그. QhqiwNVx8f0(6초 '정주리 _ 어우 따라 와~! 어우 빨리 와~!')는 제목으로만 확인한 짧은 클립(방송 원본 아님).
+  local: null
+meaning: 따라오라고 재촉하는 유행어
+explain: 〈웃음을 찾는 사람들〉(SBS) '따라와' 코너에서 정주리가 하던 유행어. 앞서가며 빨리 따라오라고 재촉할 때 쓴다.
+meaning_en: '''Follow me~ hurry up~ why aren''t you coming~'' — a catchphrase for rushing someone to follow.'
+emotion:
+- 재촉
+- 익살
+use_when:
+- 길 안내·재촉 장면
+- 길을 아는 친구가 저만치 앞서가며 계속 손짓으로 부를 때
+- 가이드가 앞서가며 일행에게 빨리 오라고 재촉할 때
+- 지각할 판에 걸음 느린 친구를 재촉할 때
+use_when_en:
+- Leading the way or hurrying someone
+- When a friend who knows the way walks far ahead and keeps waving you over
+- When a guide walks ahead urging the group to hurry
+- When you hurry along a slow friend while running late
+avoid:
+- 방송 원본을 길게 쓰기(저작권)
+- 길게 늘이는 말투 없이 쓰기
+- 진짜 위험한 곳으로 유인하는 맥락
+avoid_en:
+- Using a long original broadcast clip (copyright)
+- Saying it without the long, drawn-out tone
+- Contexts of luring someone to a truly dangerous place
+swap:
+  keep:
+  - 길게 늘이는 말투
+  change:
+  - 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 길 안내·재촉 컷에 '따라와~ 빨리 와~ 왜 안와~~'를 길게 늘이며 박에 맞춰 얹는다. 무음.
+  example:
+    situation: 친구 끌고 도서관 가기
+    text: 따라와~ 빨리 와~ 왜 안와~~
+    situation_en: Dragging a friend to the library
+    text_en: Follow me~ hurry up~ why aren't you coming~~
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 방송 영상과 자막의 저작권은 방송사에 있어요. 쓰더라도 짧게만 인용하세요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 정주리
+  - 강성범
+  - 김용현
+  - 현병수
+  works:
+  - 웃음을 찾는 사람들(웃찾사, SBS) '따라와' 코너
+  situations:
+  - 재촉
+  - 빨리 와
+  - 호출
+  - 오지랖 친절
+  - 약속 늦음
+  - 출근
+  topic:
+  - 코미디
+  - 예능
+  - 말투·대사
+  from:
+  - 웃찾사
+  find:
+  - 따라오라고 재촉
+  - 빨리 오라는 말
+  - 왜 안 와 코너
+  - 웃찾사 유행어
+  - 따라와 개그
+  - 오라고 부르는 말
+  - 재촉하는 유행어
+variants: []

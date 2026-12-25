@@ -1,0 +1,108 @@
+id: jeonjipjung-hoheup
+name:
+  ko: 전집중 호흡
+  en: Total Concentration Breathing (Demon Slayer)
+aliases:
+- 전집중의 호흡
+- 젠슈추노 코큐
+kind: line
+origin:
+  region: global
+  source: 귀멸의 칼날 (만화 5화 / 애니 1기 3화)
+  year: 2019
+  who: 카마도 탄지로 등 귀살대
+  line: 전집중 호흡
+  look: 전투 직전 숨을 깊게 들이쉬며 자세를 다잡는 연출
+  verified: web
+  src: https://namu.wiki/w/%EC%A0%84%EC%A7%91%EC%A4%91%20%ED%98%B8%ED%9D%A1
+  src2: https://h21.hani.co.kr/arti/culture/culture_general/58125.html
+fetch:
+  query:
+  - 전집중 호흡 뜻
+  - 귀멸의 칼날 전집중 호흡
+  urls: []
+  local: null
+meaning: 아주 사소한 일에 엄청난 집중력을 끌어올리는 척 외치는 말
+explain: 〈귀멸의 칼날〉에서 귀살대가 혈액 순환과 심박을 높여 힘을 끌어올리는 호흡법이다(全集中の呼吸). 2020년 당시 일본 총리가 국회 답변에서 인용해 한국 언론에도 보도됐다. 일상에서 별것
+  아닌 일을 앞두고 온 정신을 모으는 척 비장하게 말할 때 쓴다.
+meaning_en: A Demon Slayer breathing technique, quoted humorously when gearing up for ordinary, tiny tasks.
+emotion:
+- 비장함
+- 과몰입
+- 웃김
+use_when:
+- 라면 물 끓는 타이밍에 맞춰 계란을 깨뜨리기 직전
+- 수강신청 정각 1초 전에 마우스 클릭을 준비할 때
+- 꽉 닫힌 반찬통 뚜껑을 두 손으로 비틀어 열 때
+- 상사에게 보낼 정중한 메일 문장을 마지막으로 검수할 때
+use_when_en:
+- Right before cracking an egg into boiling instant noodles
+- One second before clicking to register for college classes
+- Struggling to twist open a stubborn jar lid with both hands
+- Proofreading a careful email to your boss before hitting send
+avoid:
+- 숨을 과하게 참는 위험한 행동을 따라 하도록 부추기는 영상
+- 애니메이션 장면을 허가 없이 상업 영상에 넣을 때
+avoid_en:
+- Encouraging risky breath-holding stunts
+- Using anime footage commercially without permission
+swap:
+  keep:
+  - 짧고 진지하게 외치는 '전집중 호흡'
+  - 사소한 동작 직전에 넣는 호흡 연출
+  change:
+  - 집중하는 일상 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 숨 들이쉬는 소리 뒤에 자막을 크게 띄워 반전 웃음을 만든다.
+  example:
+    situation: 아이스크림 뚜껑이 안 찢어지게 조심조심 떼기 전
+    text: 전집중 호흡...
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 작품 설정에서 나온 말이라 글로 쓰는 건 괜찮지만, 애니 화면이나 음원은 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 카마도 탄지로
+  works:
+  - 귀멸의 칼날
+  situations:
+  - 집중
+  - 각오
+  - 과몰입
+  - 도전
+  see:
+  - 숨 들이쉬는 자세
+  - 진지한 표정
+  - 검술 호흡
+  topic:
+  - 애니·만화
+  - 일본 밈
+  - 말투·대사
+  from:
+  - 귀멸의 칼날
+  find:
+  - 귀멸의 칼날 숨쉬기
+  - 물의 호흡 전집중
+  - 집중할 때 쓰는 애니 대사
+  - 상시 전집중
+variants:
+- text: 전집중의 호흡으로 답변드리겠습니다
+  note: 2020년 일본 국회 예산위원회에서 당시 총리가 인용 (한겨레 보도)
+  src: https://www.hani.co.kr/arti/society/society_general/995326.html
+  text_en: I will answer with Total Concentration Breathing
+  note_en: Quoted by Japan's prime minister during a 2020 Diet session (reported by Hankyoreh)

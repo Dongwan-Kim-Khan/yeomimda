@@ -1,0 +1,112 @@
+id: mojito-maldives
+name:
+  ko: 모히또 가서 몰디브나 한잔
+  en: I'll go to Mojito and have a Maldives (Inside Men)
+aliases:
+- 모히또 가서 몰디브 한잔
+- 내부자들 이병헌 모히또
+- 몰디브 가서 모히또
+- 안상구 모히또
+kind: scene
+origin:
+  region: kr
+  source: 내부자들 (영화)
+  year: 2015
+  who: 안상구(이병헌 분)
+  line: 모히또 가서 몰디브나 한잔할 테니께.
+  look: 노을 진 호숫가에서 긴 머리 남자가 담배를 물고 옆에 선 남자에게 여유롭게 말하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%82%B4%EB%B6%80%EC%9E%90%EB%93%A4(%EC%98%81%ED%99%94)
+  src2: http://www.jejunews.com/news/articleView.html?idxno=2226164
+fetch:
+  query:
+  - 내부자들 모히또 가서 몰디브나 한잔
+  urls:
+  - url: https://www.youtube.com/watch?v=OKr3Ay1tPHo
+    start: '0:15.3'
+    end: '0:22.4'
+    note: 노을 진 호숫가에서 안상구가 조승우와 나란히 서서 '모히또 가서 몰디브나 한잔'이라고 말하는 장면
+  local: null
+meaning: 말을 뒤바꿔 던지는 허세 섞인 여유
+explain: 영화 〈내부자들〉에서 안상구(이병헌)가 복수를 마치고 던진 말. 원래 대사는 '몰디브 가서 모히또나 한잔하자'였는데 이병헌의 애드리브로 뒤바뀌었다고 한다. 일을 끝내고 가볍게 허세를 부리며
+  쉬러 가겠다고 할 때 쓴다.
+meaning_en: A swaggering, mixed-up line about going off to relax after finishing a job.
+emotion:
+- 여유
+- 허세
+- 웃김
+use_when:
+- 기말 과제를 제출하고 친구들에게 여유를 부릴 때
+- 장학금 확정 문자를 받고 괜히 허세를 부리고 싶을 때
+- 맡은 조별과제 분량을 다 끝내고 나머지를 팀원에게 넘길 때
+- 시험이 끝난 날 '나는 이제 쉬러 간다'고 선언할 때
+use_when_en:
+- When you submit the final paper and strut a little in front of your friends
+- When you get the scholarship text and feel like showing off
+- When you finish your part of the group project and hand off the rest
+- When you announce 'I'm off to relax' on the day exams end
+avoid:
+- 실제 선거·정치 비리 기사 영상
+- 복수나 폭력 장면을 미화하는 글
+- 광고·공모전에 영화 장면 그대로 쓰기
+avoid_en:
+- Footage about real elections or political scandals
+- Posts that glorify revenge or violence
+- Using the movie clip as-is in ads or contests
+swap:
+  keep:
+  - 단어를 뒤바꾼 말투
+  - 느긋한 억양
+  change:
+  - 쉬러 가는 곳과 이유
+edit:
+  layout: hero
+  sec: 7.0
+  audio: original
+  note: 5~7초, 원래 소리 그대로. 앞에 일을 끝내는 컷을 1초 먼저 보여 준다.
+  example:
+    situation: 기말 과제를 제출하고 여유가 생긴 날
+    text: 난 저기 모히또 가서 몰디브나 한잔할 테니께
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 배급사에 있어요. 원래 대사 뒤에는 욕이 이어져요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 이병헌
+  - 조승우
+  works:
+  - 내부자들
+  situations:
+  - 허세
+  - 여유
+  - 휴식
+  - 끝낸 뒤
+  see:
+  - 노을
+  - 호숫가
+  - 긴 머리
+  - 담배
+  - 남자 둘
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 내부자들
+  find:
+  - 이병헌 노을 호숫가 대사
+  - 이병헌 애드리브 짤
+  - 몰디브 모히또 뒤바꾼 말
+  - 긴 머리 남자 담배 피우며 말하는 장면
+  - 내부자들 명대사

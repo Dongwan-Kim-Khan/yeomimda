@@ -1,0 +1,151 @@
+id: siuuuu
+name:
+  ko: 호날두 시우
+  en: Siuuuu
+aliases:
+- 호우
+- SIUUU
+- Siiii
+- 씨우
+- 수우
+- Sui
+- 호우 세리머니
+- 토네이도 호우
+- 쌍 호우
+- 호렌지캬라멜
+kind: line
+origin:
+  region: global
+  source: 크리스티아누 호날두 골 세리머니
+  year: null
+  who: 크리스티아누 호날두
+  line: Siuuu (한국에선 '호우!'로 알려짐)
+  look: 달리다 점프, 공중에서 반 바퀴 돌고 착지하며 양팔을 아래로 쭉 뻗는 세리머니
+  verified: web
+  src: https://namu.wiki/w/Siuuuu
+fetch:
+  query:
+  - 호날두 시우 세리머니
+  - Siuuu
+  urls:
+  - url: https://media.giphy.com/media/hryis7A55UXZNCUTNA/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Champions League Win GIF by Manchester United'
+  - url: https://www.youtube.com/watch?v=zWij-IEe0KE
+    start: null
+    end: null
+    note: 25초 'Cristiano Ronaldo First Siuuu Celebration' — 제목으로만 확인.
+  local: null
+meaning: 호날두 골 세리머니. 스페인어 Sí(영어 Yes)
+explain: 축구 선수 크리스티아누 호날두의 골 세리머니로, 달리다 점프해 공중에서 반 바퀴 돌고 착지하며 'Siuuu'를 외친다. 스페인어 Sí(Yes)에서 왔고, 성공의 순간에 환호할 때 쓴다.
+meaning_en: Ronaldo's goal celebration — 'Sí' (Spanish for yes).
+emotion:
+- 환호
+- 통쾌
+- 자신감
+use_when:
+- 성공 순간 환호
+- 골/합격 같은 승리 컷
+- 조별 발표를 무사히 끝내고 박수 받을 때
+- 최종 합격 문자를 받고 소리를 지를 때
+- 농구 슛이 골대에 쏙 들어가 친구들에게 자랑할 때
+use_when_en:
+- Cheering a success
+- Victory shots like goals or acceptances
+- When you finish a group presentation and get applause
+- When you get the final acceptance text and cheer
+- When your basketball shot swishes in and you show off
+avoid:
+- 실존 선수를 조롱하는 쪽으로 쓰기
+- 동작 없이 글자만 쓰기
+- 성공이 아닌 곳에 낙차 없이 쓰기
+avoid_en:
+- Using it to mock the real player
+- Text only, without the move
+- Using it with no contrast where nothing succeeded
+swap:
+  keep:
+  - 점프+팔 내리는 동작·외침
+  change:
+  - 성공한 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 합격·골 같은 성공 컷에서 점프와 팔 내리는 동작과 외침 글자를 같은 박에 얹는다. 무음.
+  example:
+    situation: 과제 제출 1초 전 성공
+    text: Siuuu
+    situation_en: Assignment submitted with 1 second to spare
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 실제 선수가 나오는 영상이라 쓸 때 조심하세요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 크리스티아누 호날두
+  - 마르셀루
+  - 가레스 베일
+  - 손흥민
+  - 카를로 안첼로티
+  - 킬리안 음바페
+  - IShowSpeed
+  works:
+  - 2016 UEFA 챔피언스리그 결승
+  - FIFA 시리즈
+  - PES
+  situations:
+  - 골 세리머니
+  - 축구
+  - 승리
+  - 기쁨
+  - 환호
+  - 좋았어
+  - 점프 후 착지
+  - 호날두 팬
+  see:
+  - 축구선수
+  - 운동선수
+  - 점프
+  topic:
+  - 축구
+  - 스포츠
+  from:
+  - 축구
+  find:
+  - 골 넣고 점프
+  - 세리머니
+  - 양팔 벌리고 착지
+  - 공중에서 돌기
+  - 축구 골 후 소리
+  - 호우 세리머니
+  - 호우 소리
+variants:
+- text: 호우 주의보
+  note: 호날두가 각성해 골폭풍을 몰아칠 때 나오는 말
+  src: https://namu.wiki/w/Siuuuu
+  best: true
+  text_en: Heavy rain (ho-u) advisory
+  note_en: said when Ronaldo wakes up and scores a storm of goals
+- text: 호우 시절
+  note: 호날두·가레스 베일 기사에서 쓰인 영화 제목 말장난
+  src: https://namu.wiki/w/Siuuuu
+  text_en: 호우 시절 (the 'Siu' days, a pun on a film title)
+  note_en: Film-title pun in a Ronaldo and Gareth Bale article
+- text: muchas gracias afición esto es para vosotros. Siiiiiiii!!!
+  note: 2016 챔스 결승 승리 뒤 인터뷰 멘트(대표 쇼츠 영상)
+  src: https://namu.wiki/w/Siuuuu
+  use: false

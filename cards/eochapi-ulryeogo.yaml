@@ -1,0 +1,128 @@
+id: eochapi-ulryeogo
+name:
+  ko: 어차피 오늘 울려고 했음
+  en: null
+aliases:
+- 오늘 울려고 했음
+- 울려고 했음
+- 마침 울려고 했음
+kind: line
+origin:
+  region: kr
+  source: 인스타 릴스 댓글 반응
+  year: 2026
+  who: null
+  line: '어차피 오늘 울려고 했음(변형: 마침 울려고 했음 / 오늘 자기 전에 울려고 했음)'
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c-%e2%86%90-%ec%9d%b4-%eb%b6%80%eb%b6%84-%ec%a7%84%ec%a7%9c-%ea%b0%90%eb%8f%99-2026%eb%85%84-11%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+fetch:
+  query:
+  - 어차피 오늘 울려고 했음
+  urls:
+  - url: https://www.instagram.com/reels/DfyW8uay5wN/
+    start: null
+    end: null
+    note: 인스타그램 — 릴스 댓글에서 시작된 것으로 알려진 문구 밈. 릴스 주소는 문서에 없어 이 링크가 그 원본인지는 확인하지 못함.
+  local: null
+meaning: 감동해 놓고 원래 울 예정이었다고 우기는 말
+explain: 릴스를 보다가 울컥한 사람들이 댓글에 남기던 말이다. 영상 때문이 아니라 원래 오늘 울 계획이었다며 센 척하는 게 웃음거리다. '마침', '자기 전에'처럼 바꿔 쓰기도 하며, 뭉클한 걸
+  보고 눈물을 둘러댈 때 쓴다.
+meaning_en: '''I was going to cry today anyway'' instead of admitting you''re moved'
+emotion:
+- 감동
+- 센 척
+use_when:
+- 군대 간 친구의 손편지를 읽다가 코를 훌쩍일 때
+- 종강 날 교수님의 마지막 인사에 괜히 목이 멜 때
+- 퇴사하는 선배가 책상에 쪽지를 두고 간 걸 봤을 때
+- 게임 엔딩에서 동료 캐릭터와 헤어지며 눈앞이 흐려질 때
+use_when_en:
+- When you sniffle over a letter from a friend in the army
+- When the professor's last goodbye gets you choked up
+- When a departing coworker leaves a note on your desk
+- When your vision blurs as your game companion says farewell
+avoid:
+- 진짜 슬픈 사건(사망·피해) 영상에 장난으로 얹기
+- 감동 영상이 아닌 장면에 쓰기
+- '''울려고 했음'' 구조를 풀어서 설명하기'
+avoid_en:
+- Joking with it over truly sad events (death, harm)
+- Using it on a scene that isn't a touching video
+- Spelling out the 'was going to cry' structure in a long explanation
+swap:
+  keep:
+  - 울려고 했음 구조
+  change:
+  - 없음
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 감동 영상 리액션 컷에 문구만 박에 맞춰 띄운다. 소리 없음. 변형(마침·자기 전)은 원문 구조만 유지.
+  example:
+    situation: 친구가 생일 편지 줌
+    text: 어차피 오늘 울려고 했음
+    situation_en: A friend gives me a birthday letter
+    text_en: I was going to cry today anyway
+tts:
+  ok: true
+  read: 어차피 / **오늘** / 울려고 했음~
+era:
+  status: now
+  ages:
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 울컥
+  - 감동
+  - 센 척
+  - 릴스 댓글
+  - 뭉클
+  - 야근 자조
+  - 브랜드 감사 인사
+  topic:
+  - 말투·대사
+  - 인터넷 문화
+  - 덕질
+  find:
+  - 센 척하는 감동
+  - 감동 받았다는 말
+  - 울고 싶었는데 마침
+  - 눈물 나는 이야기
+  - 츤데레식 감동
+  - 자기 전에 울려고 했음
+  - 감동 표현
+  - 센 척하며 우는 사람
+variants:
+- text: 어차피 오늘 울려고햇엇어 잘됫어그냥
+  note: 디시 이터널리턴갤 글 본문, 게임하다 욕먹고 슬픈데 괜찮은 척
+  src: https://gall.dcinside.com/mgallery/board/view/?id=bser&no=12131963
+  best: true
+  text_en: I was gonna cry today anyway, so fine, whatever
+  note_en: DC Eternal Return gallery; flamed in-game, acting okay
+- text: 어 나 오늘 어차피 울려고 했어
+  note: 정해진 문구보다 맥락이 중요해 변주됨
+  src: https://gogumafarm.kr/%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c-%e2%86%90-%ec%9d%b4-%eb%b6%80%eb%b6%84-%ec%a7%84%ec%a7%9c-%ea%b0%90%eb%8f%99-2026%eb%85%84-11%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+  use: false
+- text: 오늘 자기 전에 울려고 했음
+  note: 고구마팜이 든 변주
+  src: https://gogumafarm.kr/%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c-%e2%86%90-%ec%9d%b4-%eb%b6%80%eb%b6%84-%ec%a7%84%ec%a7%9c-%ea%b0%90%eb%8f%99-2026%eb%85%84-11%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+  use: false
+- text: 마침 울려고 했음
+  note: 고구마팜이 든 변주
+  src: https://gogumafarm.kr/%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c-%e2%86%90-%ec%9d%b4-%eb%b6%80%eb%b6%84-%ec%a7%84%ec%a7%9c-%ea%b0%90%eb%8f%99-2026%eb%85%84-11%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8%ec%9d%8c/
+  use: false
+- text: 흥 어차피오늘 울려고햇엇음 잘됫다
+  note: 디시 장르소설갤 글 본문, 슬픈 웹소설 읽고
+  src: https://gall.dcinside.com/mgallery/board/view/?id=genrenovel&no=13375416
+  text_en: Hmph, I was going to cry today anyway, so good
+  note_en: DC genre-fiction gallery post, after a sad web novel

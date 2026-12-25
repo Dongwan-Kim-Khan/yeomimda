@@ -1,0 +1,112 @@
+id: hangukmal-alayo
+name:
+  ko: 한국말 알아요?
+  en: Do you know Korean? (cat)
+aliases: []
+kind: sound
+origin:
+  region: kr
+  source: 유튜브 고양이 영상 (2012년 4월 업로드)
+  year: 2012
+  who: 고양이
+  line: null
+  look: 고양이가 카메라로 걸어오며 우는 소리가 '한국말 알아요?'처럼 들리는 영상
+  verified: checked
+  src: https://namu.wiki/w/%ED%95%9C%EA%B5%AD%EB%A7%90%20%EC%95%8C%EC%95%84%EC%9A%94%3F
+fetch:
+  query:
+  - 한국말 알아요 고양이
+  - 고양이 한국말 알아요
+  urls:
+  - url: https://www.youtube.com/watch?v=AMW9Ye97YXU
+    start: '0:10.5'
+    end: '0:12.7'
+    note: '나무위키 문서가 이 영상(AMW9Ye97YXU)을 그대로 임베드, 2012-04-05 업로드, 제목 ''한국말 알아요?'', 21.6초. 문서: ''11초 쯤 한국말을 알아요?가 가장
+      발음이 정확''.'
+  local: null
+meaning: 고양이 울음이 '한국말 알아요?'로 들리는 영상
+explain: 2012년 4월 유튜브에 올라온 고양이 영상으로, 카메라 쪽으로 걸어오며 우는 소리가 한국말처럼 들린다. 2024년쯤 갑자기 다시 떴다. 동물이 사람처럼 말을 거는 듯한 장면에 자막과
+  함께 쓴다. 뜬금없이 말이 통하는지 물을 때 쓴다.
+meaning_en: A cat video whose meows sound like 'Do you know Korean?' in Korean.
+emotion:
+- 귀여움
+- 웃김
+use_when:
+- 자취방 앞에서 길고양이가 따라오며 계속 울어 댈 때
+- 친구가 같은 설명을 세 번 듣고도 딴소리를 할 때
+- 외국인 교환학생인 줄 알고 영어로 말을 걸었는데 한국어가 돌아올 때
+- 퇴근하고 문을 열자 고양이가 따지듯이 말을 걸 때
+use_when_en:
+- When a stray follows you home meowing nonstop
+- When a friend still misses the point after three explanations
+- When you speak English to someone and they answer in Korean
+- When your cat scolds you the moment you get home
+avoid:
+- 동물을 놀리는 자막(순수 귀여움 톤이어야 함)
+- 울음 타이밍 없이 자막만 쓰기
+- 원 유튜브 영상 화면을 그대로 쓰기
+avoid_en:
+- Captions that make fun of the animal (the tone must be pure cuteness)
+- Captions only, without matching the timing of the meow
+- Using the original YouTube footage as is
+swap:
+  keep:
+  - 울음 소리 타이밍
+  change:
+  - 자막
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 동물 컷에서 울음 소리 타이밍에 자막을 한 줄로 맞춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  popular_since: '2024'
+risk:
+  level: mid
+  note: 원래 유튜브 영상에 권리가 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 유튜브 고양이 영상(2012-04-05 업로드)
+  situations:
+  - 몬더그린
+  - 동물 대화
+  - 고양이
+  - 자막 드립
+  - 알고리즘 역주행
+  see:
+  - 고양이
+  - 동물
+  - 카메라
+  topic:
+  - 동물
+  - 인터넷 문화
+  - 코미디
+  find:
+  - 한국말 하는 고양이
+  - 고양이 울음이 말처럼
+  - 말 걸 듯 우는 고양이
+  - 다가오며 우는 고양이
+  - 고양이와 대화
+  - 몬더그린
+  - 고양이가 말하는 영상
+  - 냐옹이 한국어
+variants:
+- text: '[트릭컬]한국말 하는 코미'
+  note: 유튜브 쇼츠 제목(설명 '한국말을 알아요?'), 게임 트릭컬 캐릭터 영상에 고양이 소리 자막을 붙인 편집
+  src: https://www.youtube.com/watch?v=Kesc_jZWyZI
+  best: true
+  text_en: '[Trickcal] Komi speaking Korean'
+  note_en: Shorts title; cat-sound captions on a game character clip
+- text: 응가요~ / 응아요? / 한국말 할 줄 혹시 알아요? / 사우디아라비아어요~
+  note: 고양이 울음이 이렇게 들린다고 적은 청취 표기
+  src: https://namu.wiki/w/%ED%95%9C%EA%B5%AD%EB%A7%90%20%EC%95%8C%EC%95%84%EC%9A%94%3F
+  use: false

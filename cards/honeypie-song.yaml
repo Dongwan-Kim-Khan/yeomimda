@@ -1,0 +1,106 @@
+id: honeypie-song
+name:
+  ko: 허니파이 밈
+  en: Honeypie animation meme
+aliases:
+- HONEYPIE meme
+kind: format
+origin:
+  region: global
+  source: Jawny 'Honeypie' (애니메이션 밈)
+  year: 2020
+  who: Jawny (노래)
+  line: null
+  look: 자기 캐릭터가 'Honeypie' 노래에 맞춰 움직이는 애니메이션
+  verified: checked
+  src: https://knowyourmeme.com/memes/honey-pie-animation-meme
+  src2: https://namu.wiki/w/Honeypie(Jawny)
+fetch:
+  query:
+  - HONEYPIE animation meme
+  - 허니파이 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=4O6UxocqRcg
+    start: '0:01.7'
+    end: '0:10.4'
+    note: '''Honeypie''에 맞춘 처음 애니메이션 밈의 앞부분'
+  local: null
+meaning: '''Honeypie''에 맞춰 캐릭터를 움직이는 영상 틀'
+explain: Jawny의 노래 'Honeypie'에 캐릭터 움직임을 맞춘 애니메이션 밈. 2020년 Typh의 영상이 처음이고, 2024년 SeanWay의 영상 뒤 국내에도 패러디가 많이 올라왔다.
+  내 캐릭터로 따라 만들 때 쓴다.
+meaning_en: 'An animation meme format set to Jawny''s ''Honeypie'': creators redo the moves with their own characters.'
+emotion:
+- 귀여움
+- 신남
+- 발랄
+use_when:
+- 새로 그린 자캐를 처음 움직여 보여 줄 때
+- 게임 캐릭터 커스터마이징을 자랑하는 영상을 만들 때
+- 동아리 마스코트를 귀엽게 소개할 때
+- 반려동물 그림에 짧은 움직임을 붙일 때
+use_when_en:
+- When you animate a new original character for the first time
+- When you make a video showing off your game avatar
+- When you introduce your club mascot in a cute way
+- When you add a short motion to a drawing of your pet
+avoid:
+- 남의 애니메이션을 그대로 베껴 내 것처럼 올리기
+- 광고에 노래를 허락 없이 깔기
+avoid_en:
+- Tracing someone's animation and posting it as yours
+- Using the song in an ad without permission
+swap:
+  keep:
+  - '''Honeypie'' 노래'
+  - 박자에 맞춘 동작
+  change:
+  - 캐릭터
+edit:
+  layout: full
+  sec: 8.0
+  audio: none
+  note: 노래 후렴 한 소절 길이로 짧게. 캐릭터는 화면 가운데 크게.
+  example:
+    situation: 새로 만든 동아리 마스코트를 공개할 때
+    text: 우리 마스코트 첫 등장
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2024-08
+risk:
+  level: high
+  note: 음원과 원작 애니메이션에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Jawny
+  works:
+  - Honeypie
+  situations:
+  - 캐릭터 자랑
+  - 팬 영상
+  - 패러디
+  see:
+  - 애니메이션
+  - 자캐
+  - 퍼리
+  - 춤
+  topic:
+  - 노래
+  - 애니·만화
+  - 유튜버·스트리머
+  - 영어권 밈
+  - 캐릭터
+  from:
+  - Honeypie
+  find:
+  - 허니파이 노래 캐릭터 춤
+  - 자캐 애니메이션 밈 honey
+  - honeypie jawny 밈
+  - 캐릭터 흔드는 애니 밈

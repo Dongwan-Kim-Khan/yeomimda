@@ -1,0 +1,149 @@
+id: legend-sanghwang-balsaeng
+name:
+  ko: 레전드 상황 발생
+  en: Legend situation occurred
+aliases:
+- 랄로 레전드 상황
+- 레전드 사건 발생
+- 레전드 ( ) 발생
+- 라이즈 상황 발생
+kind: line
+origin:
+  region: kr
+  source: 치지직 랄로 배틀그라운드 핫드랍 방송(2024 초)
+  year: 2024
+  who: 랄로
+  line: 레전드 상황 발생
+  look: 방송 하이라이트 캡처나 사건 장면에 자막/음성으로 붙임
+  verified: checked
+  src: https://namu.wiki/w/%EB%A0%88%EC%A0%84%EB%93%9C%20%EC%83%81%ED%99%A9%20%EB%B0%9C%EC%83%9D
+fetch:
+  query:
+  - 랄로 레전드 상황 발생
+  - 레전드 상황 발생 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=rO5HYXFbYJo
+    start: '0:14.0'
+    end: '0:17.5'
+    note: '배틀그라운드 – PUBG: BATTLEGROUNDS Korea(공식) — 랄로 출연 배그 공식 콜라보 영상. 0:14.0 대형 텍스트 ''레전드'', 0:16.0 낙하산 장면 위 ''상황발생'''
+  - url: https://www.youtube.com/watch?v=4IUhLvgWGK8
+    start: null
+    end: null
+    note: 랄로 채널 4IUhLvgWGK8(1572초 '진짜 레전드 상황 발생')과 배틀그라운드 공식 rO5HYXFbYJo(34초 '뛰어드는 순간, 레전드 상황 발생 (with 랄로)')가 검색에
+      나옴.
+  local: null
+meaning: 웃기거나 어이없는 사건이 터졌을 때 외치는 범용 유행어
+explain: 2024년 초 치지직 랄로의 배틀그라운드 방송에서 나온 말. 웃기거나 어이없는 사건이 터졌을 때 하이라이트 자막이나 음성으로 붙이는 범용 유행어.
+meaning_en: '''A legendary situation has occurred'' — an all-purpose phrase when something hilarious or ridiculous
+  happens.'
+emotion:
+- 놀람
+- 웃김
+use_when:
+- 예상 못한 사건이 터진 컷
+- 결과가 어이없게 나온 장면
+- 시험장에서 옆자리 휴대폰이 크게 울려 퍼질 때
+- 발표 중 노트북에서 갑자기 엉뚱한 소리가 터져 나올 때
+- 모임 장소를 잘못 알려 준 사람이 정작 제일 먼저 도착할 때
+use_when_en:
+- An unexpected incident
+- A ridiculous result
+- When a phone blares loudly next to you in the exam hall
+- When your laptop suddenly blasts a weird sound mid-presentation
+- When the person who gave the wrong venue arrives first
+avoid:
+- 진짜 사고·피해 상황에 외치기
+- 스트리머 원본 음성을 공모전·광고 영상에 그대로 쓰기(저작권)
+- 톤 없이 평평하게 읽기
+avoid_en:
+- Shouting it at a real accident or harm
+- The streamer's original voice in contest or ad videos
+- Reading it flat, with no tone
+swap:
+  keep:
+  - 외치는 톤
+  change:
+  - 대상 장면
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 어이없는 일이 터지는 컷 직후 큰 글씨 한 줄로 올린다.
+  example:
+    situation: 조원 셋이 같은 파일 다르게 고침
+    text: 레전드 상황 발생
+    situation_en: Three teammates edit the same file differently
+    text_en: A legendary situation has occurred
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 스트리머 방송의 원본 음성을 쓰면 방송 저작권 문제가 생길 수 있어요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 랄로
+  works:
+  - 치지직
+  - 배틀그라운드 핫드랍 랜덤 스쿼드
+  - LCK(라이즈 상황 발생 변형)
+  situations:
+  - 사건 발생
+  - 게임 방송
+  - 제목
+  - 속보
+  - 어이없는 상황
+  - 주식
+  - 일상 해프닝
+  topic:
+  - 유튜버·스트리머
+  - 게임
+  - 줄임말·신조어
+  from:
+  - 배틀그라운드
+  - 치지직
+  - 배그
+  find:
+  - 레전드 사건
+  - 어이없는 사건 터졌을 때
+  - 방송 하이라이트 자막
+  - 웃긴 상황 발생
+  - 방송 유행어
+  - 사건 터졌다
+  - 대형 사고 발생
+  - 랄로 방송
+variants:
+- text: 우리동네 레전드 상황 발생
+  note: 예시
+  src: https://namu.wiki/w/%EB%A0%88%EC%A0%84%EB%93%9C%20%EC%83%81%ED%99%A9%20%EB%B0%9C%EC%83%9D
+  best: true
+  text_en: 레전드 상황 발생 (a legendary situation) in my neighborhood
+  note_en: Example sentence
+- text: 속보 레전드 티모 발생
+  note: 예시
+  src: https://namu.wiki/w/%EB%A0%88%EC%A0%84%EB%93%9C%20%EC%83%81%ED%99%A9%20%EB%B0%9C%EC%83%9D
+  text_en: 'Breaking: 레전드 (legendary) Teemo has occurred'
+  note_en: Example sentence
+- text: 레전드 주식 상승장 발생
+  note: 예시
+  src: https://namu.wiki/w/%EB%A0%88%EC%A0%84%EB%93%9C%20%EC%83%81%ED%99%A9%20%EB%B0%9C%EC%83%9D
+  text_en: Legendary stock rally has occurred
+  note_en: Example sentence
+- text: 비상 레전드 사건 발생
+  note: 예시
+  src: https://namu.wiki/w/%EB%A0%88%EC%A0%84%EB%93%9C%20%EC%83%81%ED%99%A9%20%EB%B0%9C%EC%83%9D
+  text_en: 'Emergency: a legendary incident has occurred'
+  note_en: Example sentence
+- text: 라이즈 상황 발생
+  note: '''레전드'' 자리에 다른 말을 넣어 쓰는 변형'
+  src: https://namu.wiki/w/%EB%A0%88%EC%A0%84%EB%93%9C%20%EC%83%81%ED%99%A9%20%EB%B0%9C%EC%83%9D
+  text_en: 라이즈 상황 발생 (a 'Rise' situation has occurred)
+  note_en: Variant with another word in place of 'legend'

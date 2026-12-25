@@ -1,0 +1,104 @@
+id: wonderkidy-2020
+name:
+  ko: 2020 우주의 원더키디
+  en: 2020 Space Wonder Kiddy
+aliases:
+- 원더키디
+- 2020년 원더키디
+- 우주의 원더키디
+kind: scene
+origin:
+  region: kr
+  source: KBS 만화 〈2020년 우주의 원더키디〉
+  year: 1989
+  who: ''
+  line: null
+  look: 우주선과 로봇이 나오는 옛 SF 만화 화면
+  verified: checked
+  src: https://namu.wiki/w/2020%20%EC%9A%B0%EC%A3%BC%EC%9D%98%20%EC%9B%90%EB%8D%94%ED%82%A4%EB%94%94
+  src2: https://www.nocutnews.co.kr/news/5267372
+fetch:
+  query:
+  - 2020 우주의 원더키디
+  - 원더키디의 해
+  urls:
+  - url: https://www.youtube.com/watch?v=hLIrQIO9LXQ
+    start: '0:00.0'
+    end: '0:08.0'
+    note: '옛날티비 : KBS Archive — 〈2020년 우주의 원더키디〉 오프닝'
+  local: null
+meaning: 옛날에 상상한 미래가 왔다
+explain: 1989년에 방영한 국산 SF 만화로 배경이 2020년이었다. 2020년 새해가 되자 다시 화제가 됐다. 옛날에 상상한 미래와 지금 현실이 너무 다를 때 쓴다.
+meaning_en: A 1989 Korean cartoon set in 2020, recalled when that year arrived to compare the imagined future with
+  reality.
+emotion:
+- 허탈
+- 추억
+- 놀람
+use_when:
+- 새해가 됐는데 하늘을 나는 차는커녕 버스를 놓쳤을 때
+- 우주여행 시대라더니 학교 와이파이가 끊길 때
+- 회사에서 최첨단 시대에 팩스를 보내라고 할 때
+- 어릴 때 그린 미래 상상화와 지금 내 방을 비교할 때
+- 만화 속 연도가 현실 연도를 지나갔다는 걸 알았을 때
+use_when_en:
+- When the new year arrives and you still miss the bus, never mind flying cars
+- When it's the space age but the campus Wi-Fi drops
+- When the office asks you to send a fax in the future
+- When you compare your childhood drawing of the future with your room
+- When you realize the cartoon's year is already behind you
+avoid:
+- 방송 화면을 광고·공모전에 그대로 쓰기
+- 만화를 모르는 사람들만 있는 자리의 긴 설명
+avoid_en:
+- Using the broadcast footage in ads or contests
+- Explaining it at length to people who never saw it
+swap:
+  keep:
+  - '''2020년''이 먼 미래였다는 대비'
+  change:
+  - 현실에서 초라한 장면
+edit:
+  layout: hero
+  sec: 8
+  audio: original
+  note: 만화풍 미래 그림 1초 뒤에 초라한 현실 컷을 붙인다.
+  example:
+    situation: 2020년대인데 아직도 종이 출석부에 서명할 때
+    text: 원더키디가 본 미래가 이거였어?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: 2020-01
+risk:
+  level: high
+  note: 방송 만화라 저작권은 제작사와 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 2020년 우주의 원더키디
+  situations:
+  - 새해
+  - 연말
+  - 미래
+  see:
+  - 우주선
+  - 로봇
+  - 옛날 만화
+  topic:
+  - 애니·만화
+  - 역사
+  from:
+  - 2020년 우주의 원더키디
+  find:
+  - 2020년 배경 옛날 만화
+  - 옛날에 상상한 미래
+  - 원더키디의 해
+  - 국산 우주 만화

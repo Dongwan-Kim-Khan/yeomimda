@@ -1,0 +1,112 @@
+id: micheun-dwaeji-aniya
+name:
+  ko: 미친 돼지 아니야
+  en: Aren't You a Crazy Pig
+aliases: []
+kind: line
+origin:
+  region: kr
+  source: 무한도전 (MBC) 에어로빅 특집 2부(130회)
+  year: 2008
+  who: 박명수
+  line: 미친 돼지 아니야
+  look: 에어로빅 특집 대화 파트가 짤방으로 퍼짐
+  verified: checked
+  src: https://namu.wiki/w/%EB%AC%B4%ED%95%9C%EB%8F%84%EC%A0%84%20%EC%97%90%EC%96%B4%EB%A1%9C%EB%B9%85
+fetch:
+  query:
+  - 에어로빅 특집 미친 돼지 아니야
+  urls:
+  - url: https://www.youtube.com/watch?v=l_tRqZmNVvk
+    start: '5:09.5'
+    end: '5:14.5'
+    note: 오분순삭(공식) — 무한도전 에어로빅 특집 2부(130회), 정형돈이 생일빵에 "그럼 아기빵(?)"이라 받아치자 박명수가 반응하며 화면 자막 "미친 돼지 아냐"가 뜨는 장면
+  local: null
+meaning: 박명수 레전드 드립
+explain: 〈무한도전〉 에어로빅 특집 2부(2008)에서 박명수가 한 대사 '미친 돼지 아니야'. 엉뚱한 말에 말도 안 되는 논리로 받아치거나 얄밉게 놀릴 때 쓴다.
+meaning_en: '"Aren''t you a crazy pig" — a legendary Park Myung-soo quip.'
+emotion:
+- 웃음
+- 어이없음
+use_when:
+- 상대를 얄밉게 놀릴 때
+- 친구의 뜬금없는 한마디를 말도 안 되는 논리로 받아칠 때
+- 엉뚱한 변명에 더 엉뚱한 논리로 대꾸할 때
+use_when_en:
+- Teasing someone annoyingly
+- When you counter a friend's random remark with absurd logic
+- When you answer a silly excuse with an even sillier argument
+avoid:
+- 실제 비하·욕으로 읽히게 쓰기
+- 방송 영상 원본을 길게 쓰기(MBC 저작권)
+- 학교·공모전 제출 영상
+avoid_en:
+- Using it so it reads as a real insult or swear
+- Using the original TV footage for long (MBC copyright)
+- Videos submitted to schools or contests
+swap:
+  keep:
+  - 대사 어투
+  change:
+  - 없음
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 상대를 얄밉게 놀리는 컷에 대사 어투 그대로 얹고 무음.
+  example:
+    situation: 치킨 두 마리째
+    text: 미친 돼지 아니야
+    situation_en: On the second whole chicken
+    text_en: Aren't you a crazy pig (미친 돼지 아니야)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 장면이라 저작권은 방송사와 제작사에 있어요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 박명수
+  - 유재석
+  - 정준하
+  - 정형돈
+  - 노홍철
+  - 전진
+  works:
+  - 무한도전 에어로빅 특집(2008-11, 129~132회, 2부=130회)
+  situations:
+  - 어이없는 말
+  - 드립
+  - 즉흥 막말
+  - 에어로빅
+  - 연습 중 대화
+  see:
+  - 돼지
+  - 에어로빅
+  topic:
+  - 예능
+  - 말투·대사
+  - 코미디
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 박명수 드립
+  - 에어로빅 특집
+  - 돼지 아니라는 말
+  - 황당한 대화
+  - 웃긴 대사 짤
+  - 미친 돼지
+  - 억울한 말투
+  - 옛 예능 짤방
+variants: []

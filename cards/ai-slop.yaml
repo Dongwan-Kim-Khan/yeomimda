@@ -1,0 +1,114 @@
+id: ai-slop
+name:
+  ko: AI 슬롭
+  en: AI Slop
+aliases:
+- 슬롭
+- Slop
+- AI 찌꺼기
+kind: line
+origin:
+  region: global
+  source: 인터넷 커뮤니티(4chan·HN 등) → 사이먼 윌리슨 블로그 대중화 → 메리엄-웹스터 2025 올해의 단어
+  year: 2024
+  who: Simon Willison (대중화)
+  line: AI slop
+  look: 기괴하게 일그러지거나 영혼 없이 복붙된 저품질 AI 이미지·영상·텍스트 화면에 붙여 쓰는 꼬리표.
+  verified: web
+  src: https://namu.wiki/w/AI%20%EC%8A%AC%EB%A1%AD
+  src2: https://ko.wikipedia.org/wiki/AI_%EC%8A%AC%EB%A1%AD
+fetch:
+  query:
+  - AI 슬롭 뜻
+  - AI slop meme
+  urls: []
+  local: null
+meaning: AI로 대충 찍어 낸 저품질 콘텐츠를 낮춰 부르는 말
+explain: slop은 음식물 찌꺼기를 뜻하는 영어 낱말이다. 2023년 무렵부터 AI가 만든 기괴한 그림을 가리키다가, 지금은 생성형 AI로 마구 찍어 낸 글·그림·영상 전반을 부른다. 성의 없는
+  AI 결과물을 꼬집을 때 쓴다.
+meaning_en: A put-down for low-effort content churned out with AI
+emotion:
+- 피로
+- 냉소
+- 혐오
+use_when:
+- 조별 과제 팀원이 AI 답을 읽지도 않고 붙여 왔을 때
+- 검색 결과에 똑같은 AI 블로그 글만 줄줄이 나올 때
+- 피드에 손가락이 여섯 개인 사람 영상이 계속 뜰 때
+- 회사에서 받은 보고서가 그럴듯한 말뿐이고 알맹이가 없을 때
+use_when_en:
+- When a teammate pastes an AI answer without reading it
+- When search results are full of identical AI blog posts
+- When your feed keeps showing videos of people with six fingers
+- When a work report is all fancy words and no substance
+avoid:
+- 잘 만든 AI 활용작까지 무조건 폄하할 때
+- 사람이 직접 쓴 글에 근거 없이 붙일 때
+avoid_en:
+- Putting down even well-made AI work for no reason
+- Sticking it on human-written text with no evidence
+swap:
+  keep:
+  - 무분별한 대량생산·저품질이라는 비판적 뉘앙스
+  change:
+  - 대상 콘텐츠(자소서 슬롭, 코드 슬롭 등)만 바꿔 사용
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 어색한 AI 그림이나 글을 화면에 크게 보여 주고, 손가락처럼 이상한 곳에 동그라미를 친 뒤 'AI 슬롭' 딱지를 붙인다.
+  example:
+    situation: AI한테 자소서 시켰더니 복붙 티가 확 남
+    text: 다 AI 슬롭 냄새나서 바로 걸러짐
+    situation_en: Had AI write my cover letter; the copy-paste shows
+    text_en: All smells like AI 슬롭 (slop) — screened out at once
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2024-05
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Simon Willison
+  works: []
+  situations:
+  - AI 양산
+  - 저품질
+  - 피로감
+  - 복붙
+  - 도배
+  see:
+  - 일그러진 그림
+  topic:
+  - AI·기술
+  - 인터넷 문화
+  - 줄임말·신조어
+  find:
+  - 저품질 AI 콘텐츠
+  - 기괴한 AI 영상
+  - AI로 대량 생산
+  - 영혼 없는 AI 글
+  - AI 쓰레기
+  - 이상한 AI 이미지
+variants:
+- text: 마이크로슬롭(Microslop)
+  note: 2025년 말 마이크로소프트 CEO의 '슬롭이라 부르지 말자' 취지 발언 뒤 기업명에 슬롭을 붙여 비하하는 파생 멸칭(크롬 확장까지 등장)
+  src: https://namu.wiki/w/AI%20%EC%8A%AC%EB%A1%AD
+  best: true
+  text_en: 마이크로슬롭 (Microslop = Microsoft + slop)
+  note_en: 'Namuwiki: insult coined after Microsoft CEO''s ''don''t call it slop'' remark'
+- text: AI 슬롭이 인터넷을 파괴하고 있다
+  note: 나무위키 개요에 인용된 유튜브 채널 쿠르츠게작트의 영상 제목
+  src: https://namu.wiki/w/AI%20%EC%8A%AC%EB%A1%AD
+  text_en: AI 슬롭 (AI slop) is destroying the internet
+  note_en: Kurzgesagt video title quoted in the Namuwiki overview

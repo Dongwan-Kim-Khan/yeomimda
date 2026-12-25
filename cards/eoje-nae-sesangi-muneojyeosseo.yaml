@@ -1,0 +1,128 @@
+id: eoje-nae-sesangi-muneojyeosseo
+name:
+  ko: 어제 내 세상이 무너졌어
+  en: null
+aliases:
+- 오늘 내 세상이 무너졌어
+kind: format
+origin:
+  region: kr
+  source: 쭉빵카페 게시글(2018-04 이전 작성) → 2024년 초 유행
+  year: 2018
+  who: null
+  line: 어제 내 세상이 무너졌어 … 내 목숨을 가져가도 좋아 … 제발 …
+  look: 복붙 글(카피파스타) 형식. 사랑 고백을 찬 걸 후회하는 글을 운율 있게 패러디
+  verified: web
+  src: https://namu.wiki/w/%EC%96%B4%EC%A0%9C%20%EB%82%B4%20%EC%84%B8%EC%83%81%EC%9D%B4%20%EB%AC%B4%EB%84%88%EC%A1%8C%EC%96%B4
+fetch:
+  query:
+  - 어제 내 세상이 무너졌어 쭉빵 패러디
+  - 어제 내 학점이 무너졌어
+  urls: []
+  local: null
+meaning: 후회하는 옛 글의 틀에 내 사연을 넣는 패러디
+explain: 고백을 거절하고 새벽에 후회하던 카페 글이 2024년 초에 다시 유행했다. '어제 내 ○○이 무너졌어'로 열고 목숨까지 걸며 매달리며 끝나는, 노랫말 같은 말투가 핵심이다. 작은 불행을
+  비극처럼 하소연할 때 쓴다.
+meaning_en: 'A parody of a melodramatic regret post: ''Yesterday my ○○ collapsed... you can take my life, just please...'''
+emotion:
+- 과장
+- 후회
+- 웃김
+use_when:
+- 새벽까지 쓴 과제가 저장 안 된 채 노트북이 꺼졌을 때
+- 아껴 둔 냉동 만두를 동생이 다 구워 먹었을 때
+- 예매 창에서 결제하다 튕겨 콘서트 자리를 놓쳤을 때
+- 미용실에서 앞머리가 눈썹 위로 확 잘려 나갔을 때
+use_when_en:
+- When your laptop dies with the all-night assignment unsaved
+- When your sibling fries all the dumplings you were saving
+- When the ticket site crashes mid-payment
+- When the salon cuts your bangs way above your eyebrows
+avoid:
+- 진짜 이별·상실을 겪은 사람의 글에 쓰기(과장 패러디라 상처가 될 수 있음)
+- 시작 틀과 끝 틀 중 하나만 쓰기(둘 다 있어야 형식이 읽힘)
+- ○○ 자리에 긴 문장 넣기(낱말 하나가 웃음)
+avoid_en:
+- Using it on posts by people with a real breakup or loss (it can hurt)
+- Using only the opening or only the ending frame (it needs both)
+- Putting a long sentence in the blank (one word is the joke)
+swap:
+  keep:
+  - '''어제 내 ○○이 무너졌어'' 시작 틀'
+  - '''내 목숨을 가져가도 좋아 제발 ○○'' 끝 틀'
+  change:
+  - ○○ 자리 낱말
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초, 무음. 시작 틀과 끝 틀을 두 줄로 나눠 한 박씩 차례로 띄운다. ○○에는 낱말 하나(학점·지갑 등)만.
+  example:
+    situation: 시험 범위를 잘못 공부함
+    text: 어제 내 학점이 무너졌어 … 제발 …
+    situation_en: Studied the wrong exam range
+    text_en: Yesterday my GPA collapsed … please …
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  popular_since: 2024-01
+risk:
+  level: low
+  note: ''
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 쭉빵카페
+  situations:
+  - 후회
+  - 문화충격
+  - 세대 차이
+  - 사소한 불행
+  - 새벽 감성
+  - 과몰입
+  - 조별과제
+  - 학점
+  topic:
+  - 인터넷 문화
+  - 말투·대사
+  - 학교
+  - 연애
+  from:
+  - 쭉빵카페
+  find:
+  - 과장된 후회
+  - 복붙 글
+  - 세상이 무너졌다
+  - 목숨을 가져가도 좋아
+  - 후회하는 고백
+  - 운율 있는 글
+  - 학점 후회
+  - 과한 슬픔 패러디
+variants:
+- text: 어제 내 행거가 무너졌어 … 제발 누가 행거 고쳐줘
+  note: '패러디 예시 모음: 같은 틀로 사소한 일을 비극처럼 씀'
+  src: https://namu.wiki/w/%EC%96%B4%EC%A0%9C%20%EB%82%B4%20%EC%84%B8%EC%83%81%EC%9D%B4%20%EB%AC%B4%EB%84%88%EC%A1%8C%EC%96%B4
+  best: true
+  text_en: Yesterday my clothes rack collapsed … please, someone fix my rack
+  note_en: 'Parody examples: a trivial thing told like a tragedy'
+- text: 어제 내 학점이 무너졌어 … 내 목숨을 가져가도 좋아 제발 추가제출 받아줘
+  note: 패러디 예시(레포트 미제출)
+  src: https://namu.wiki/w/%EC%96%B4%EC%A0%9C%20%EB%82%B4%20%EC%84%B8%EC%83%81%EC%9D%B4%20%EB%AC%B4%EB%84%88%EC%A1%8C%EC%96%B4
+  text_en: Yesterday my GPA collapsed … take my life, just please accept my late submission
+  note_en: Parody example (unsubmitted report)
+- text: 오늘 내 세상이 무너졌어 조별과제중인데 애들이 카톡씹었어
+  note: 패러디 예시(조별과제 읽씹)
+  src: https://namu.wiki/w/%EC%96%B4%EC%A0%9C%20%EB%82%B4%20%EC%84%B8%EC%83%81%EC%9D%B4%20%EB%AC%B4%EB%84%88%EC%A1%8C%EC%96%B4
+  text_en: 'Today my world collapsed: we''re doing a group project and they ignored my KakaoTalk'
+  note_en: Parody example (ignored in a group project)
+- text: 어제 내 외양간이 무너졌어 … 제발 돌아와줘
+  note: 패러디 예시(소 잃고 외양간)
+  src: https://namu.wiki/w/%EC%96%B4%EC%A0%9C%20%EB%82%B4%20%EC%84%B8%EC%83%81%EC%9D%B4%20%EB%AC%B4%EB%84%88%EC%A1%8C%EC%96%B4
+  text_en: Yesterday my barn collapsed … please come back
+  note_en: parody example (the 'lost cow, fix the barn' proverb)

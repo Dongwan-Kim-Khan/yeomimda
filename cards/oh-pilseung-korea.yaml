@@ -1,0 +1,110 @@
+id: oh-pilseung-korea
+name:
+  ko: 오 필승 코리아
+  en: Oh Pilseung Korea (2002 World Cup chant)
+aliases:
+- 오 필승 코리아 응원가
+- 붉은악마 오 필승 코리아
+- 2002 월드컵 응원가
+kind: sound
+origin:
+  region: kr
+  source: YB(윤도현 밴드) 〈오 필승 코리아〉 (2002 월드컵 응원 앨범)
+  year: 2002
+  who: YB(윤도현 밴드)
+  line: 오 필승 코리아
+  look: 붉은 옷을 입은 응원단이 축구장과 거리에서 함께 외치는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EC%98%A4%20%ED%95%84%EC%8A%B9%20%EC%BD%94%EB%A6%AC%EC%95%84
+  src2: https://www.melon.com/song/detail.htm?songId=1264300
+fetch:
+  query:
+  - YB 오 필승 코리아
+  - 붉은악마 오 필승 코리아
+  urls:
+  - url: https://www.youtube.com/watch?v=16_wkfUdiwU
+    start: '0:03.3'
+    end: '0:06.5'
+    note: MBCkpop — 2014 월드컵 응원쇼 무대에서 윤도현이 '오 필승 코리아'를 외치는 장면
+  local: null
+meaning: 경기나 큰 도전을 앞두고 승리를 비는 응원 구호
+explain: 1990년대 후반 K리그 응원 구호에서 비롯돼 2002년 월드컵 공식 응원 앨범 《꿈★은 이루어진다》에 YB(윤도현 밴드)와 크라잉넛 버전이 실리며 전국으로 퍼졌다. 스포츠 경기뿐 아니라
+  큰 도전을 앞두고 분위기를 한껏 띄울 때 쓴다.
+meaning_en: A cheering chant for victory before a match or big challenge
+emotion:
+- 응원
+- 열정
+- 추억
+use_when:
+- 국가대표 축구 경기를 보기 전 친구들과 응원 영상을 만들 때
+- 학교 체육대회나 e스포츠 대회 결승전을 앞두고 기합을 넣을 때
+- 국가 대항전이나 국제 경기에서 뜻밖의 선전을 축하할 때
+- 2000년대 초반 여름 추억을 회상하는 편집 장면을 꾸밀 때
+use_when_en:
+- When hyping up friends before watching a national football match
+- When rallying before a school sports day or esports final
+- When celebrating an unexpected win in an international tournament
+- When adding early-2000s nostalgia to a summer throwback edit
+avoid:
+- 허락 없이 음원이나 방송 중계 영상을 광고·수익형 영상에 길게 쓰기
+- 특정 국가나 상대 팀을 비하하는 응원 맥락
+avoid_en:
+- Using the recorded track or broadcast footage in ads or monetized clips without clearance
+- Chanting in ways that demean opposing teams or countries
+swap:
+  keep:
+  - 박자감 있는 짧은 응원 구호
+  - 여럿이 함께 외치는 뜨거운 분위기
+  change:
+  - 응원하는 팀이나 대회 이름
+edit:
+  layout: audio_only
+  sec: 3.0
+  audio: original
+  note: 짧게 응원 구호 분위기만 살리고, 원곡 음원을 쓸 때는 저작권 정책을 먼저 확인한다.
+  example:
+    situation: 동아리 대항 축구 결승전 직전 단체 사진에 자막을 얹을 때
+    text: 오 필승 코리아!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 상업 음원이라 배경음악으로 쓸 때는 음원 권리자에게 이용 허락이 필요해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 윤도현
+  - YB
+  works:
+  - 꿈★은 이루어진다
+  situations:
+  - 응원
+  - 월드컵
+  - 경기
+  - 열정
+  see:
+  - 축구장
+  - 붉은 응원단
+  - 태극기
+  - 무대
+  topic:
+  - 노래
+  - 스포츠
+  - 축구
+  from:
+  - 붉은악마
+  find:
+  - 2002 월드컵 대표 응원가
+  - 윤도현 밴드 붉은악마 노래
+  - 축구 볼 때 부르는 구호
+  - 붉은 티셔츠 응원 대표곡

@@ -1,0 +1,124 @@
+id: an-seonsaengnim-nonggu-hago-sipeoyo
+name:
+  ko: 안선생님... 농구가 하고 싶어요
+  en: Coach Anzai... I want to play basketball
+aliases:
+- 농구가 하고 싶어요
+- 정대만 눈물
+- 안선생님 농구가
+kind: line
+origin:
+  region: kr
+  source: 만화 슬램덩크 (이노우에 타케히코)
+  year: null
+  who: 정대만
+  line: 안선생님...!! 농구가 하고 싶어요...
+  look: 불량배가 된 정대만이 안 선생님을 보자마자 무릎 꿇고 우는 장면. 만화 컷 자막 밈.
+  verified: web
+  src: https://namu.wiki/w/%EC%A0%95%EB%8C%80%EB%A7%8C
+  src2: https://www.fmkorea.com/92197209
+fetch:
+  query:
+  - 안선생님 농구가 하고 싶어요
+  - 정대만 농구가 하고 싶어요 짤
+  urls: []
+  local: null
+meaning: 참아 온 진짜 바람을 뒤늦게 울먹이며 털어놓는 말
+explain: 만화 '슬램덩크'에서 방황하던 정대만이 안 선생님을 보자 무릎을 꿇고 울며 하는 대사다. 인터넷에서는 '농구' 자리에 다른 말을 넣어 바꿔 쓴다. 숨겨 온 속마음이나 간절한 바람을 고백할
+  때 쓴다.
+meaning_en: A tearful late confession of what you really want, with 'basketball' often swapped out
+emotion:
+- 울컥
+- 후회
+- 간절함
+use_when:
+- 휴학하고 놀던 친구가 갑자기 학교에 다시 다니고 싶다고 할 때
+- 야근 중인 신입이 눈물을 글썽이며 집에 가고 싶다고 할 때
+- 다이어트 사흘째 밤에 라면 냄새를 맡고 무너질 때
+- 게임을 지웠던 친구가 일주일 만에 한 판만 하자고 빌 때
+use_when_en:
+- When a friend on leave suddenly says they want to go back to school
+- When a new hire working late tearfully says they want to go home
+- When you crack at the smell of ramen on diet day three
+- When a friend who deleted the game begs for just one match
+avoid:
+- 만화 컷 그대로 업로드
+avoid_en:
+- Uploading the comic panel as is
+swap:
+  keep:
+  - '''안선생님...'' 호칭과 말줄임'
+  - '''~가 하고 싶어요'''
+  change:
+  - '''농구'' 자리(원하는 것)'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 무릎 꿇는 컷에서 음악을 끊고, '농구' 자리만 내 소원으로 바꾼 자막을 천천히 띄운다.
+  example:
+    situation: 기말 끝난 새벽
+    text: 안선생님... 잠이 자고 싶어요
+    situation_en: Dawn after finals
+    text_en: Coach... I want to sleep
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 문구는 자유롭게 써도 돼요. 만화 컷과 애니메이션, 극장판 장면의 저작권은 슈에이샤와 토에이에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 정대만
+  - 안 선생님(안한수)
+  works:
+  - 슬램덩크
+  situations:
+  - 후회
+  - 복귀
+  - 간절함
+  - 고백
+  see:
+  - 농구
+  - 우는 얼굴
+  - 무릎 꿇은 남자
+  - 선생님
+  topic:
+  - 애니·만화
+  - 스포츠
+  - 말투·대사
+  from:
+  - 슬램덩크
+  find:
+  - 무릎 꿇고 우는 불량배
+  - 하고 싶었던 걸 고백
+  - 선생님 앞에서 눈물
+  - 농구 하고 싶다
+  - 진심 고백 장면
+  - 뒤늦게 후회하는 장면
+variants:
+- text: 안선생님... 연애가 하고 싶어요...
+  note: 클리앙 '연애가 너무 하고 싶어요' 글 댓글
+  src: https://www.clien.net/service/board/park/12673605
+  best: true
+  text_en: Coach Anzai... I want to date someone...
+  note_en: Comment on a Clien post 'I really want to date'
+- text: 안선생님...전 울버린 하고 싶어요
+  note: 루리웹 플스 게시판 글 제목, 울버린 게임 출시를 기다리며 '농구' 자리에 게임 이름
+  src: https://bbs.ruliweb.com/ps/board/300421/read/31075083
+  text_en: 안선생님 (Coach Anzai)... I want to play Wolverine
+  note_en: Ruliweb PlayStation board title; game swapped in for basketball
+- text: 안선생님 농구가 하고 싶어요... 잘하고 싶어요
+  note: 가족 농구 연습 쇼츠 제목, 원문 뒤에 한 줄 덧붙임
+  src: https://www.youtube.com/shorts/Nlr-21RSYEw
+  text_en: Coach Anzai, I want to play basketball... I want to be good at it
+  note_en: family basketball practice Shorts title, one line added

@@ -1,0 +1,101 @@
+id: yeongyeok-jeongae
+name:
+  ko: 영역전개
+  en: Domain Expansion (Jujutsu Kaisen)
+aliases:
+- 료이키 텐카이
+- Domain Expansion
+kind: line
+origin:
+  region: global
+  source: 주술회전 (만화 / TV 애니)
+  year: 2020
+  who: 주술사들
+  line: 영역전개!
+  look: 고유 손 모양(수인)을 맺으며 주변 공간을 자기 구역으로 바꾸는 연출
+  verified: web
+  src: https://namu.wiki/w/%EC%98%81%EC%97%AD%20%EC%A0%84%EA%B0%9C
+  src2: https://knowyourmeme.com/memes/domain-expansion
+fetch:
+  query:
+  - 주술회전 영역전개
+  - 3인 영역전개 밈
+  urls: []
+  local: null
+meaning: 자기 구역을 펼치는 척 비장하게 외치는 말
+explain: 〈주술회전〉에서 주술사가 자기만의 공간을 펼쳐 기술을 반드시 맞히는 최상위 기술(領域展開)이다. 2023년에는 해외 X에서 유명 만화 장면의 대사를 이 말로 바꾸는 밈이 퍼졌다. 자기만의
+  구역을 선언하거나 필살기를 꺼내는 척할 때 쓴다.
+meaning_en: Jujutsu Kaisen's ultimate technique, quoted to dramatically claim your own little domain.
+emotion:
+- 과몰입
+- 장난
+- 패기
+use_when:
+- 카페 콘센트 자리를 선점하고 노트북을 펼칠 때
+- 시험 기간에 책상을 간식과 문제집으로 빈틈없이 채울 때
+- 방문을 닫고 선풍기와 이불로 혼자만의 아지트를 만들 때
+- 회식 자리에서 고기 집게를 잡고 주도권을 쥘 때
+use_when_en:
+- Claiming the last café seat with an outlet and opening your laptop
+- Covering your whole desk with snacks and workbooks during exam week
+- Shutting your bedroom door to turn on your fan and blanket fort
+- Grabbing the tongs at a Korean BBQ table to take full command
+avoid:
+- 공공장소에서 통행을 막으며 포즈 놀이를 찍는 것
+- 상대가 불편해하는데 내 구역이라며 자리를 독차지하는 것
+avoid_en:
+- Blocking walkways in public while filming the pose
+- Hogging a shared space as 'your domain' when others are uncomfortable
+swap:
+  keep:
+  - 손 모양(수인)을 맺고 외치는 동작
+  - 외침과 동시에 바뀌는 배경·분위기
+  change:
+  - 펼치는 사람과 공간의 주제
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 손 모양을 잡는 순간 잠깐 멈췄다가, 외침과 함께 배경색을 확 바꾼다.
+  example:
+    situation: 독서실 칸막이에 이어폰 꽂고 스터디 모드를 켤 때
+    text: 영역전개!
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 애니메이션 장면·효과음을 그대로 쓰면 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 주술회전
+  situations:
+  - 단체놀이
+  - 자리선점
+  - 포즈
+  - 과몰입
+  see:
+  - 손 모양
+  - 세 사람 동시 포즈
+  - 공간 전환
+  topic:
+  - 애니·만화
+  - 일본 밈
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 주술회전
+  find:
+  - 주술회전 손동작
+  - 수인 맺고 외치기
+  - Domain Expansion 밈
+  - 자기 구역 펼치는 밈

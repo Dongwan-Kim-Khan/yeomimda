@@ -1,0 +1,117 @@
+id: meorie-maguni
+name:
+  ko: 머리에 마구니가 가득하구나
+  en: Your head is full of demons (Taejo Wang Geon)
+aliases:
+- 마구니가 가득하구나
+- 마구니가 가득 찼구나
+- 궁예 마구니
+kind: scene
+origin:
+  region: kr
+  source: 태조 왕건 (KBS1 드라마) 80회
+  year: 2000
+  who: 궁예(김영철 분)
+  line: 머리에 마구니가 가득하구나
+  look: 황금 안대와 금빛 가사를 입은 궁예가 감겼던 눈빛을 번뜩이며 정면을 노려보는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%EA%B6%81%EC%98%88(%ED%83%9C%EC%A1%B0%20%EC%99%95%EA%B1%B4)/%EC%96%B4%EB%A1%9D
+  src2: https://www.edaily.co.kr/News/Read?newsId=01797446638791832
+fetch:
+  query:
+  - 태조 왕건 궁예 마구니가 가득 찼구나 KBS Drama Classic
+  urls:
+  - url: https://www.youtube.com/watch?v=2sI8pgddOM8
+    start: '1:55.8'
+    end: '2:00.6'
+    note: KBS Drama Classic — 궁예가 신하를 노려보며 '머릿속에는 마구니가 가득 찼구나'라고 말하는 장면
+  local: null
+meaning: 상대의 머릿속에 엉뚱하거나 불순한 생각이 가득하다는 몰아붙임
+explain: KBS1 대하드라마 〈태조 왕건〉 80회에서 궁예(김영철)가 관심법으로 신하를 추궁하며 '내가 가만히 보니 네놈 머릿속에는 마구니가 가득 찼구나'라고 내뱉은 장면이다. '누가 기침 소리를
+  내었어?' 바로 뒤에 이어져 널리 퍼졌다. 장난스레 누군가에게 엉뚱한 속마음을 뒤집어씌울 때 쓴다.
+meaning_en: An iconic accusation by King Gung-ye in Taejo Wang Geon claiming someone's mind is full of 'maguni'
+  (demons), used jokingly to call out silly, stubborn, or naughty thoughts.
+emotion:
+- 위압
+- 분노
+- 추궁
+- 웃김
+use_when:
+- 친구가 엉뚱한 상상을 하며 혼자 웃고 있을 때
+- 게임에서 팀원이 무리한 판단을 계속 밀어붙일 때
+- 다이어트 중인 동기가 밤늦게 배달 앱만 들여다볼 때
+- 회의 중에 동기가 뜬금없는 딴소리를 꺼냈을 때
+use_when_en:
+- When a friend laughs to themselves clearly picturing something ridiculous
+- When a game teammate keeps making baffling, reckless plays
+- When a dieting coworker stares at food-delivery apps late at night
+- When someone blurts out a totally off-topic idea in a meeting
+avoid:
+- 실제 종교를 비하하거나 조롱하는 글
+- 상대를 악마화해 공격하는 실제 싸움·비방글
+avoid_en:
+- Content mocking or disparaging real religions
+- Actual harassment or attacks demonizing real people
+swap:
+  keep:
+  - 황금 안대 궁예의 근엄한 클로즈업
+  - '''○○가 가득 찼구나'' 사극 말투'
+  change:
+  - 마구니 자리를 엉뚱한 생각이나 욕심으로 교체
+edit:
+  layout: hero
+  sec: 5.0
+  audio: original
+  note: 4.8초, 원음 그대로. 앞에 엉뚱한 행동이나 속마음 자막을 1초 먼저 보여 주면 잘 맞는다.
+  example:
+    situation: 친구가 공부한다면서 계속 웹툰만 볼 때
+    text: 네놈 머릿속에는 마구니가 가득 찼구나
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2018
+risk:
+  level: high
+  note: KBS 방송 장면이라 저작권은 방송사에 있고 배우 초상권도 주의해야 해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 김영철
+  works:
+  - 태조 왕건
+  situations:
+  - 추궁
+  - 딴생각
+  - 엉뚱함
+  - 호통
+  see:
+  - 황금 안대
+  - 승려복
+  - 왕
+  - 노려보는 남자
+  topic:
+  - 드라마
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 태조 왕건
+  find:
+  - 황금안대 스님 왕 마구니
+  - 궁예 머릿속에 마구니
+  - 관심법 마구니 짤
+  - 네놈 머릿속에는 마구니
+  - 태조왕건 마구니가 가득
+variants:
+- text: 이 자의 머릿속에는 붉은 부패가 가득하다.
+  note: 게임 엘든 링과 궁예를 섞은 루리웹 커뮤니티 게시글
+  src: https://bbs.ruliweb.com/community/board/300143/read/57055106
+  text_en: This person's head is full of Scarlet Rot.
+  note_en: Elden Ring parody post on Ruliweb community

@@ -1,0 +1,136 @@
+id: two-guys-on-a-bus
+name:
+  ko: 버스 좌우 창밖 표정
+  en: Two Guys On A Bus
+aliases:
+- 버스 밈
+- 같은 버스 다른 풍경
+- 창밖 바라보는 두 남자
+kind: image
+origin:
+  region: global
+  source: 브라질 일러스트레이터 Genildo Ronchi 만화
+  year: 2013
+  who: 버스 좌우 창가에 앉은 두 승객
+  line: null
+  look: 버스 안에서 왼쪽 남자는 바위벽을 보며 우울, 오른쪽 남자는 탁 트인 풍경을 보며 활짝 웃는 가로형 일러스트.
+  verified: web
+  src: https://knowyourmeme.com/memes/two-guys-on-a-bus
+  src2: https://imgflip.com/meme/354700819/Two-guys-on-a-bus
+fetch:
+  query:
+  - Two Guys on a Bus meme template
+  - 버스 좌우 표정 짤
+  urls:
+  - url: https://imgflip.com/meme/354700819/Two-guys-on-a-bus
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/5v6gwj.jpg
+  page: https://imgflip.com/meme/354700819/Two-guys-on-a-bus
+  file: cache/_templates/two-guys-on-a-bus.jpg
+  size:
+  - 762
+  - 675
+  blank: true
+  animated: false
+  boxes:
+  - name: 우울한 쪽
+    x: 0.02
+    y: 0.16
+    w: 0.3
+    h: 0.34
+    style: outline
+    align: center
+    valign: middle
+  - name: 행복한 쪽
+    x: 0.68
+    y: 0.16
+    w: 0.3
+    h: 0.3
+    style: outline
+    align: center
+    valign: middle
+  caption: null
+  note: 글자 없는 원본 빈 틀. 좌/우 창밖 풍경 위에 라벨 배치.
+meaning: 같은 상황을 두고 표정이 갈리는 그림
+explain: 브라질 만화가 제닐도 론치의 그림이다. 같은 버스에서 한 사람은 바위벽을 보며 시무룩하고 반대쪽 사람은 탁 트인 풍경에 웃는다. 처지나 보는 쪽에 따라 같은 일이 전혀 다를 때 쓴다.
+meaning_en: Same bus, opposite moods depending on your side
+emotion:
+- 대조
+- 비관
+- 낙관
+- 공감
+use_when:
+- 휴강 소식에 통학생은 울고 자취생은 웃을 때
+- 눈 오는 날 아이는 신났는데 출근하는 사람은 한숨 쉴 때
+- 금요일 밤 근무를 두고 사장과 알바생 표정이 다를 때
+- 비 때문에 소풍이 취소돼서 친구는 속상하고 나는 좋을 때
+use_when_en:
+- 'When class is canceled: commuters cry, dorm kids cheer'
+- When snow thrills a kid and dreads a commuter
+- When owner and part-timer see a packed Friday differently
+- When rain cancels the picnic and only you are glad
+avoid: []
+swap:
+  keep:
+  - 왼쪽 우울·오른쪽 행복 2인 대조 구도
+  change:
+  - 왼쪽 승객 위 문구(비관/불리)
+  - 오른쪽 승객 위 문구(낙관/유리)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 왼쪽 얼굴에 먼저 글자를 달고 한 박 뒤에 오른쪽 글자를 달아 대비를 만든다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 브라질 만화가 Genildo Ronchi의 저작물이에요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: Going to work on Monday / Going to work on Friday
+  note: 'Know Your Meme 예시 갤러리: 벽 보는 쪽=월요일, 풍경 보는 쪽=금요일'
+  src: https://knowyourmeme.com/memes/two-guys-on-a-bus
+  best: true
+  note_en: 'Know Your Meme gallery: facing wall=Monday, facing view=Friday'
+- text: Waking up at 8:00 on school days / Waking up at 8:00 during holidays
+  note: Know Your Meme 예시 갤러리
+  src: https://knowyourmeme.com/memes/two-guys-on-a-bus
+  note_en: Know Your Meme example gallery
+- text: Living in japan / Going to japan as a foreigner
+  note: Know Your Meme 예시 갤러리(imgflip 제작)
+  src: https://knowyourmeme.com/memes/two-guys-on-a-bus
+  note_en: Know Your Meme example gallery (made on imgflip)
+labels:
+  see:
+  - 버스
+  - 창문
+  - 남자
+  - 바위
+  - 풍경
+  topic:
+  - 비교·대결
+  - 표정 짤
+  find:
+  - 버스 창밖 비교
+  - 한쪽은 우울 한쪽은 웃음
+  - 같은 상황 다른 반응
+  - 보는 쪽에 따라
+  - 암울한 창밖
+  - 좌우 비교
+  - 긍정과 부정
+  - 바위벽 풍경

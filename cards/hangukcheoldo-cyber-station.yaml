@@ -1,0 +1,132 @@
+id: hangukcheoldo-cyber-station
+name:
+  ko: 한국철도사이버대학서울제일중앙디지털테크노캠퍼스입구역
+  en: Korea Railway Cyber University ... Entrance Station
+aliases:
+- 118개 출구 역
+- 안내방송 10분
+kind: sound
+origin:
+  region: kr
+  source: 유튜버 '1 1'이 만든 가상의 역 안내방송(2023)
+  year: 2023
+  who: 유튜버 '1 1'
+  line: 이번 역은 한국철도사이버대학서울제일중앙디지털테크노캠퍼스입구, 한국철도사이버대학서울제일중앙디지털테크노캠퍼스입구역입니다.
+  look: 지하철 노선도·승강장 합성 영상과 길고 느린 안내방송(약 10분)
+  verified: checked
+  src: https://namu.wiki/w/%ED%95%9C%EA%B5%AD%EC%B2%A0%EB%8F%84%EC%82%AC%EC%9D%B4%EB%B2%84%EB%8C%80%ED%95%99%EC%84%9C%EC%9A%B8%EC%A0%9C%EC%9D%BC%EC%A4%91%EC%95%99%EB%94%94%EC%A7%80%ED%84%B8%ED%85%8C%ED%81%AC%EB%85%B8%EC%BA%A0%ED%8D%BC%EC%8A%A4%EC%9E%85%EA%B5%AC%EC%97%AD
+fetch:
+  query:
+  - 한국철도사이버대학서울제일중앙디지털테크노캠퍼스입구역 안내방송
+  urls:
+  - url: https://www.youtube.com/watch?v=O3m2RDRtYyM
+    start: '0:00.0'
+    end: '0:20.8'
+    note: 1 1(공식) — 나무위키 문서에 임베드된 원작자 '1 1' 채널의 본 영상(603초). 0:00.4부터 역 이름 안내가 나오고 약 0:21에 '내리실 문은 왼쪽입니다'가 이어짐.
+  - url: https://www.youtube.com/watch?v=uIBkBS1m6Bc
+    start: null
+    end: null
+    note: title / low / 팬 제작 안내방송 영상(9:50), 4호선 판. 시각 확인 못 함
+  local: null
+meaning: 모든 노선이 정차하고 출구가 118개인 가상의 초대형 역
+explain: 유튜버가 2023년에 만든 가상의 역 안내방송으로, 이름이 끝없이 긴 역에 모든 노선이 서고 출구가 118개다. 이름이나 환승이 터무니없이 길고 복잡할 때 쓴다.
+meaning_en: A made-up giant station with an absurdly long name, where every line stops and there are 118 exits.
+emotion:
+- 웃김
+- 과장
+use_when:
+- 지하철·환승이 복잡하다는 장면
+- 끝없이 긴 이름을 부를 때
+- 서울 지하철 환승 통로가 끝없이 길 때
+- 이름이 너무 길어서 한 번에 못 외우는 학교 학과를 소개할 때
+- 긴 서류 제목 때문에 칸이 모자랄 때
+use_when_en:
+- Showing how confusing subways and transfers are
+- Saying an endlessly long name
+- When a Seoul subway transfer corridor seems endless
+- When a department's name is too long to remember
+- When a document title is so long the box overflows
+avoid:
+- 10분짜리 원본을 길게 틀기(1~3초면 충분)
+- 실제 지하철·재난 방송처럼 오해되게 쓰기
+- 유튜버 원본 영상·소리를 공모전·광고 영상에 그대로 쓰기(저작권)
+avoid_en:
+- Playing the 10-minute original for long (1 to 3 seconds is enough)
+- Using it so it could be mistaken for a real subway or emergency notice
+- Using the YouTuber's original video or sound in contest entries or ads
+swap:
+  keep:
+  - 안내방송 톤의 긴 이름
+  change:
+  - 상황 자막
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 환승이 복잡하다는 컷에 안내방송 톤으로 긴 이름 앞부분만 얹는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 유튜버의 원본 영상에 저작권이 있으니 짧은 문구만 쓰세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 유튜버 1 1(나무위키 표기)
+  works: []
+  situations:
+  - 환승
+  - 길 찾기
+  - 복잡함
+  - 긴 안내방송
+  - 지하철
+  - 출구 많음
+  - 과장
+  see:
+  - 지하철역
+  - 노선도
+  - 승강장
+  - 열차
+  - 안내방송
+  topic:
+  - 교통
+  - 인터넷 문화
+  - 코미디
+  find:
+  - 이름 엄청 긴 역
+  - 10분짜리 안내방송
+  - 출구 118개
+  - 지하철 안내방송 길다
+  - 모든 노선이 정차
+  - 거대한 가상 역
+  - 역 이름 안 끝남
+  - 지하철 긴 방송
+variants:
+- text: 한국철도사이버대학서울제일중앙디지털테크노캠퍼스입구역 (舊 낙성대입구역) 안내방송
+  note: 실제 역 이름이 바뀐 것처럼 꾸민 가상 안내방송 영상 제목
+  src: https://www.youtube.com/watch?v=O3m2RDRtYyM
+  best: true
+  text_en: Announcement for the absurdly long-named station (formerly Nakseongdae Entrance)
+  note_en: Fake announcement video pretending a station was renamed
+- text: 2호선 버전 / 3호선 버전 / 4호선 버전 / 종착역 버전
+  note: 안내방송 영상 변형
+  src: https://namu.wiki/w/%ED%95%9C%EA%B5%AD%EC%B2%A0%EB%8F%84%EC%82%AC%EC%9D%B4%EB%B2%84%EB%8C%80%ED%95%99%EC%84%9C%EC%9A%B8%EC%A0%9C%EC%9D%BC%EC%A4%91%EC%95%99%EB%94%94%EC%A7%80%ED%84%B8%ED%85%8C%ED%81%AC%EB%85%B8%EC%BA%A0%ED%8D%BC%EC%8A%A4%EC%9E%85%EA%B5%AC%EC%97%AD
+  use: false
+- text: TTS 버전
+  note: 비공식 영상. 노선만 말하고 경강선 환승 안내는 없음
+  src: https://namu.wiki/w/%ED%95%9C%EA%B5%AD%EC%B2%A0%EB%8F%84%EC%82%AC%EC%9D%B4%EB%B2%84%EB%8C%80%ED%95%99%EC%84%9C%EC%9A%B8%EC%A0%9C%EC%9D%BC%EC%A4%91%EC%95%99%EB%94%94%EC%A7%80%ED%84%B8%ED%85%8C%ED%81%AC%EB%85%B8%EC%BA%A0%ED%8D%BC%EC%8A%A4%EC%9E%85%EA%B5%AC%EC%97%AD
+  use: false
+- text: 남천시티행 한국철도사이버대학서울제일중 앙디지털테크노캠퍼스입구역 구간 주행영상
+  note: 가상 노선 열차 주행 영상 제목에 이 역을 넣음
+  src: https://www.youtube.com/watch?v=qUeazDMHkHs
+  text_en: Driving video of the section at Korea Railroad Cyber Univ. Seoul Jeil Jungang Digital Techno Campus station,
+    bound for Namcheon City
+  note_en: fictional train line video title featuring the station

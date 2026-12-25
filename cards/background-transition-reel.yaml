@@ -1,0 +1,104 @@
+id: background-transition-reel
+name:
+  ko: 배경 트랜지션 릴스
+  en: null
+aliases:
+- 배경 트랜지션
+- 배경 전환
+- 제품 배경 전환
+- 배경 스왑
+- 제품 스왑 트랜지션
+- 컷아웃 전환
+kind: format
+origin:
+  region: kr
+  source: 2026-07 릴스, 제품·인물은 가운데 두고 배경만 연속 교체하는 전환 영상
+  note: 미국 화장품 브랜드 글로시에의 영상이 퍼지면서 제품 소개용으로 눈길을 끌었다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/126
+fetch:
+  query:
+  - 배경 트랜지션 릴스
+  urls: []
+  local: null
+meaning: 주인공은 그대로 두고 배경만 휙휙 바꾸는 전환 편집
+explain: 2026년 7월 릴스에서 늘어난 편집 방식이다. 제품이나 사람을 화면 한가운데 같은 크기로 고정하고 뒤 장소만 연달아 갈아 끼운다. 신발, 화장품, 옷차림, 여행지처럼 한 대상을 여러
+  곳에서 보여 주고 싶을 때 쓴다.
+meaning_en: 'A transition edit format, mostly for products or fashion: the object stays fixed in the center while
+  only the background changes quickly.'
+emotion:
+- 깔끔
+- 전환
+use_when:
+- 같은 자세의 나는 그대로인데 여행지만 계속 바뀔 때
+- 신발 한 켤레를 여러 장소에 놓고 코디를 보여 줄 때
+- 같은 자리에서 아침부터 밤까지 뒤 풍경이 바뀔 때
+- 새로 산 음료를 카페, 공원, 책상 위에서 차례로 보여 줄 때
+use_when_en:
+- When you hold one pose while the travel spots keep changing
+- When you show one pair of shoes in many places
+- When the scenery behind you shifts from morning to night
+- When you show a new drink at a cafe, a park and your desk
+avoid:
+- 오브제가 매 컷 위치·크기가 달라지는 촬영
+- 배경 전환 간격이 불규칙해 박에서 밀리기
+avoid_en:
+- Filming so the object changes position or size in each shot
+- Uneven background changes that drift off the beat
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 대상의 위치와 크기를 맞춰 찍고, 배경 제거 뒤 0.3~0.6초마다 박자에 맞춰 배경을 바꾼다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-7
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 글로시에 배경 트랜지션 릴스
+  - 캡컷 튜토리얼
+  situations:
+  - 제품 소개
+  - OOTD
+  - 여행지
+  - 화장품
+  - 음료
+  - 신발
+  - 컷아웃 편집
+  - 박자 컷
+  see:
+  - 제품
+  - 배경
+  topic:
+  - 패션·외모
+  - 광고
+  - 인터넷 문화
+  from:
+  - 캡컷
+  find:
+  - 배경만 바뀌는 영상
+  - 제품 배경 전환
+  - 뒷배경 빠르게 변경
+  - 패션 릴스 편집
+  - 전환 효과 따라하기
+  - 물건은 그대로 배경만
+variants: []

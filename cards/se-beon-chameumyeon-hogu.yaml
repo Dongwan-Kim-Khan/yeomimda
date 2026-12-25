@@ -1,0 +1,130 @@
+id: se-beon-chameumyeon-hogu
+name:
+  ko: 세 번 참으면 호구 된다
+  en: Tolerate Three Times and You're a Pushover
+aliases:
+- 참을 인이 세 번이면 호구다
+- 참을 인 세 번이면 호구
+kind: line
+origin:
+  region: kr
+  source: 박명수 어록
+  year: null
+  who: 박명수
+  line: 세 번 참으면 호구 된다.
+  look: (문구, 썰전에서 유시민이 언급)
+  verified: checked
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%20%EC%96%B4%EB%A1%9D
+fetch:
+  query:
+  - 박명수 세 번 참으면 호구
+  urls:
+  - url: https://www.youtube.com/watch?v=6ecVdppkUEY
+    start: '2:56.3'
+    end: '3:00.0'
+    note: JTBC Voyage(공식) — 냉장고를 부탁해(2025-04-20)에서 박명수가 본인 어록을 직접 언급하는 장면. 자막으로 '세 번 참으면 호구된다'가 나옴.
+  local: null
+meaning: 참을 인 세 번 속담을 비튼 말
+explain: '''참을 인 세 번이면 살인도 면한다''는 속담을 비튼 박명수 어록으로, 세 번 참으면 호구가 된다는 말. 계속 참다가 더는 안 참기로 할 때 쓴다.'
+meaning_en: '''Hold back three times and you''re a pushover'' — a twist on the proverb that patience three times
+  prevents murder.'
+emotion:
+- 단호
+- 현실
+use_when:
+- 참다가 터지는 장면
+- 룸메가 몇 달째 쓰레기를 안 버려서 폭발할 때
+- 동아리에서 매번 뒷정리만 하다가 참을 만큼 참았을 때
+- 계속 약속을 취소하는 친구에게 더는 안 참기로 할 때
+use_when_en:
+- Holding back until you finally snap
+- When you finally snap after months of your roommate skipping the trash
+- When you've cleaned up after the club one too many times
+- When you decide to stop putting up with a friend who always cancels
+avoid:
+- 진짜 피해자에게 참지 말라고 몰아가기
+- 진지한 상담에 쓰기
+- 속담 비틂 구조를 깨고 쓰기
+avoid_en:
+- Pushing real victims not to hold back
+- Using it in serious counseling
+- Breaking the twisted-proverb structure
+swap:
+  keep:
+  - 속담 비틂
+  change:
+  - 없음
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 참다가 터지는 컷 직전에 속담 앞부분, 다음 박에 뒷부분을 띄운다. 무음.
+  example:
+    situation: 노트 빌려 가는 친구 세 번째
+    text: 세 번 참으면 호구 된다.
+    situation_en: The third time a friend borrows my notes
+    text_en: Hold back three times and you're a pushover.
+tts:
+  ok: true
+  read: 세 번 참으면 / **호구** / 된다~
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  - 10s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 박명수
+  - 유시민
+  works:
+  - 무한도전
+  - 썰전
+  situations:
+  - 참기
+  - 호구
+  - 직장
+  - 인간관계
+  - 화남
+  - 속담 비틀기
+  see:
+  - 아저씨
+  topic:
+  - 예능
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  - 썰전
+  find:
+  - 참으면 손해
+  - 참을 인 세 번
+  - 호구 되지 마
+  - 속담 비틀기
+  - 그만 참아
+  - 어록
+  - 참다 보면 호구
+variants:
+- text: 세 번 참으면 호구라는데 몇달째냐? 11월부터?
+  note: 디시 역학 갤 글 제목(2026-03)
+  src: https://gall.dcinside.com/board/view/?id=divination_new1&no=10625942
+  best: true
+  text_en: They say hold back three times and you're a pushover — how many months now? Since November?
+  note_en: DC fortune-telling gallery title (2026-03)
+- text: 참을 인이 세 번이면 호구다
+  note: 유시민이 박명수를 만난 뒤 썰전에서 언급했다고 나무위키 어록
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%20%EC%96%B4%EB%A1%9D
+  text_en: Bear it three times and you're a pushover
+  note_en: 'Namuwiki: Rhyu Si-min mentioned it on a talk show'
+- text: 요즘시대는 세번참으면 성인이아니라 호구에요
+  note: '디시 글 제목(2025-03): ''참을 인 세 번이면 살인도 면한다''를 비틀어 씀'
+  src: https://gall.dcinside.com/mini/board/view/?id=isekaidol&no=4074677
+  text_en: These days, hold back three times and you're not a saint, you're a pushover
+  note_en: DC post title (2025-03) twisting the patience proverb

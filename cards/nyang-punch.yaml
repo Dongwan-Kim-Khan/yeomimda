@@ -1,0 +1,125 @@
+id: nyang-punch
+name:
+  ko: 냥냥펀치 (냥펀치)
+  en: Cat Slap (Nyang Punch)
+aliases:
+- 냥펀치
+- 솜방망이 펀치
+- 고양이 펀치
+kind: image
+origin:
+  source: 트위터·유튜브 고양이 짤 및 커뮤니티 유행
+  year: 2016
+  who: 고양이
+  line: null
+  look: 고양이가 앞발(솜방망이)을 빠르게 휘둘러 상대나 카메라·사물을 연속으로 톡톡/팡팡 때리는 GIF·사진.
+  verified: web
+  src: https://namu.wiki/w/%EB%83%A5%EB%83%A5%ED%8E%80%EC%B9%98
+  src2: https://www.fitpetmall.com/blog/cat-punching
+fetch:
+  query:
+  - 고양이 냥냥펀치 gif
+  - cat slap meme gif
+  urls:
+  - url: https://namu.wiki/w/%EB%83%A5%EB%83%A5%ED%8E%80%EC%B9%98
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/25uh8r.jpg
+  page: https://imgflip.com/memesearch?q=cat%20punch
+  file: cache/_templates/nyang-punch.jpg
+  size:
+  - 445
+  - 415
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 고양이가 다른 고양이를 앞발로 쳐서 공중에 띄우는 냥펀치 짤(글자 없음). imgflip 확인 완료.
+meaning: 고양이가 앞발로 톡톡 때리는 귀여운 응징
+explain: 고양이가 앞발을 휘두르는 모습을 부르는 말로, 그 사진과 움짤이 리액션으로 쓰인다. 발톱을 숨긴 솜방망이라 아프지 않은 장난이라는 느낌이다. 살짝 얄미운 상대를 가볍게 혼낼 때 쓴다.
+meaning_en: '''Cat punch'': a light, cute swat as playful payback'
+emotion:
+- 짜증
+- 귀여움
+- 코믹
+- 응징
+use_when:
+- 친구가 내 감자튀김을 슬쩍 집어 갈 때
+- 동생이 리모컨을 들고 도망칠 때
+- 애인이 약속 시간에 5분 늦고 히죽 웃을 때
+- 팀원이 회의 중에 썰렁한 농담을 또 할 때
+use_when_en:
+- When a friend sneaks your fries
+- When your sibling runs off with the remote
+- When your partner shows up five minutes late grinning
+- When a teammate drops another lame joke in a meeting
+avoid:
+- 동물 학대·부상 위험 장면
+- 실제 분쟁을 가볍게 넘기는 맥락
+avoid_en:
+- Scenes of animal abuse or risk of injury
+- Contexts that brush off a real dispute
+swap:
+  keep:
+  - 고양이 앞발의 빠른 타격 리듬
+  change:
+  - 맞는 대상 자막
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: null
+  example:
+    situation: 오류 메시지 하나에 마음속으로 연타할 때
+    text: 냥냥펀치 100연타
+    situation_en: Mentally pummeling one error message
+    text_en: 100 냥냥펀치 (cat punches) in a row
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 고양이 영상이나 GIF마다 이용 조건이 달라서 출처별로 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - SNS 고양이 짤
+  situations:
+  - 귀여운짜증
+  - 코믹타격
+  - 장난응징
+  - 연속펀치
+  see:
+  - 고양이
+  - 발
+  - 동물
+  topic:
+  - 동물
+  find:
+  - 고양이 때리기
+  - 솜방망이
+  - 고양이가 때림
+  - 짜증 낸 고양이
+  - 톡톡 치는 고양이
+  - 앞발 휘두르기
+  - 귀여운 응징
+  - 한 대 맞음
+variants:
+- text: 유독 화내는 연기가 어색하다는 이동욱 (ft.냥냥펀치)
+  note: 드라마 라이프 속 배우의 분노 연기를 빗댄 기사 제목
+  src: https://namu.wiki/w/%EB%83%A5%EB%83%A5%ED%8E%80%EC%B9%98
+  best: true
+  text_en: Lee Dong-wook, whose angry acting is said to look oddly awkward (ft. 냥냥펀치, cat punch)
+  note_en: News headline on an actor's anger scene

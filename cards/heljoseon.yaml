@@ -1,0 +1,102 @@
+id: heljoseon
+name:
+  ko: 헬조선
+  en: Hell Joseon
+aliases:
+- 지옥불반도
+- 헬반도
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 역사 갤러리·2015년 사회 유행어
+  year: 2010
+  who: 인터넷 이용자
+  line: 헬조선
+  look: (말뿐인 신조어)
+  verified: web
+  src: https://namu.wiki/w/%ED%97%AC%EC%A1%B0%EC%84%A0
+  src2: https://ko.wikipedia.org/wiki/%ED%97%AC%EC%A1%B0%EC%84%A0
+fetch:
+  query:
+  - 헬조선 뜻
+  - 헬조선 유래 2015
+  urls: []
+  local: null
+meaning: 지옥과 조선을 합쳐 한국 사회의 팍팍함을 자조하는 말
+explain: '''Hell(지옥)''과 ''조선''을 합쳐 한국 사회가 지옥 같다고 자조하는 신조어다. 2010년 디시인사이드 역사 갤러리에서 처음 나왔고, 2014~2015년 청년 취업난·수저 계급론과
+  함께 퍼져 언론과 국정감사에서도 언급됐다. 주거·취업·노동 현실이 버겁다고 한탄할 때 쓴다.'
+meaning_en: A portmanteau of 'Hell' and Korea's Joseon dynasty, used satirically for harsh competition and inequality.
+emotion:
+- 자조
+- 분노
+- 체념
+- 비판
+use_when:
+- 월세·관리비를 내고 나니 최저시급 알바비가 거의 남지 않을 때
+- 신입 공고인데 경력 2년에 영어·자격증을 줄줄이 요구할 때
+- 야근을 마치고 나오니 이미 막차가 끊겨 택시비 걱정부터 될 때
+- 출퇴근 지옥철에서 숨도 못 쉬며 두 정거장을 더 서 있을 때
+use_when_en:
+- When rent and utilities eat nearly all of your part-time paycheck
+- When an 'entry-level' job posting demands two years of experience and certificates
+- When overtime ends after the last train leaves you facing a steep cab fare
+- When you are squeezed motionless inside a rush-hour subway car
+avoid:
+- 특정 나라·국적 사람 전체를 싸잡아 비하하는 영상
+- 외국인 대상 홍보물이나 브랜드 공식 광고 카피
+- 진지한 재난·사고 피해 소식을 가볍게 조롱하는 자막
+avoid_en:
+- Content broadly insulting Koreans or nationalities as a whole
+- Tourism promotions or official brand advertising copy
+- Flippant captions over real disasters or casualty news
+swap:
+  keep:
+  - '''헬'' + ''조선'' 합성어'
+  change:
+  - 자조하는 현실 문제(주거·취업·야근)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 무거운 현실 컷 위에 작고 건조하게 얹어야 자조 뉘앙스가 과장되지 않는다.
+  example:
+    situation: 신입 채용 공고의 우대 조건이 세 페이지에 달할 때
+    text: 또 시작된 헬조선 난이도
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2015'
+risk:
+  level: low
+  note: 말 자체는 저작권 제한이 없지만 정치·사회 논쟁이나 자국 비하로 비칠 수 있어 맥락을 조심해 주세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 취업난
+  - 불평등
+  - 자조
+  - 야근
+  see:
+  - 자막
+  - 텍스트
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 회사
+  from:
+  - 인터넷 커뮤니티
+  - 뉴스
+  find:
+  - 지옥 같은 한국 사회 신조어
+  - 금수저 흙수저와 같이 유행한 말
+  - 탈조선 원형
+  - 2015년 국정감사 유행어

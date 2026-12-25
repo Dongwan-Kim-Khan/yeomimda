@@ -1,0 +1,128 @@
+id: eochapi-useung-songminho
+name:
+  ko: 어차피 우승은 송민호
+  en: Anyway, Song Mino wins it all
+aliases:
+- 어우송
+- 어차피 우승은 ○○○
+- 어우비
+- 어우넉
+- 어우나
+- 어우양
+kind: line
+origin:
+  region: kr
+  source: Mnet 쇼미더머니4 (2015) 2차 예선
+  year: 2015
+  who: 블랙넛 (송민호를 향해)
+  line: 어차피 우승은 송민호
+  look: 래퍼가 60초 랩 마지막에 외치는 한마디. 방송 자막 + 심사위원 반응 컷 형식.
+  verified: web
+  src: https://namu.wiki/w/%EC%96%B4%EC%B0%A8%ED%94%BC%20%EC%9A%B0%EC%8A%B9%EC%9D%80%20%EC%86%A1%EB%AF%BC%ED%98%B8
+  src2: https://www.osen.co.kr/article/G1110227592
+fetch:
+  query:
+  - 어차피 우승은 송민호 쇼미더머니4
+  - 어우송 블랙넛
+  urls: []
+  local: null
+meaning: 결과가 뻔해 보이는 우승 후보를 비꼬는 말
+explain: 2015년 〈쇼미더머니4〉 2차 예선에서 블랙넛이 강력한 우승 후보 송민호를 견제하며 랩 끝에 외친 말이다. 이후 '어차피 ○○은 ○○' 꼴로 바꿔 쓰게 됐다. 해 보기도 전에 승자가
+  정해진 것 같을 때 쓴다.
+meaning_en: '''Song Mino wins anyway'' — a half-sarcastic line for a contest whose winner seems decided already.'
+emotion:
+- 견제
+- 체념
+- 비꼼
+use_when:
+- 과에서 늘 1등 하는 동기가 이번 공모전에도 나간다고 할 때
+- 회사 노래자랑에 성악 전공 신입이 신청서를 냈을 때
+- 가족 윷놀이에서 할머니가 말을 잡자마자 승부가 기울 때
+- 반장 선거에 인기 많은 친구가 마지막으로 손을 들 때
+use_when_en:
+- When the classmate who always ranks first enters the contest too
+- When a new hire who majored in vocals signs up for the company singing contest
+- When grandma starts dominating the family board game
+- When the most popular kid raises a hand last for class president
+avoid:
+- 원 발언자 블랙넛을 띄우는 구성
+- 실제 인물을 깎아내리는 용도
+avoid_en:
+- A setup that promotes the original speaker, Blacknut
+- Using it to put down a real person
+swap:
+  keep:
+  - '''어차피 우승은 ○○○'' 문형'
+  change:
+  - ○○○ 자리(사람·팀 이름)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 후보들을 차례로 보여 준 뒤 제일 센 사람 컷에서 멈추고 '어차피 우승은 ○○'을 큰 자막으로 박는다.
+  example:
+    situation: 조별 과제 발표 전
+    text: 어차피 A+는 우리 조
+    situation_en: Before group presentations
+    text_en: the A+ is ours anyway
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 방송 장면과 음성은 Mnet 저작권이에요. 문구만 쓰면 안전하고, 원 발언자 블랙넛의 영상이나 사진은 쓰지 않는 게 안전해요.
+  person_issue: true
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 송민호
+  - 블랙넛
+  - 베이식
+  works:
+  - 쇼미더머니4
+  situations:
+  - 경쟁
+  - 견제
+  - 결과 뻔함
+  - 1등
+  - 팬덤
+  see:
+  - 래퍼
+  - 마이크
+  topic:
+  - 노래
+  - 예능
+  - 말투·대사
+  - 줄임말·신조어
+  from:
+  - 쇼미더머니
+  - 쇼미더머니4
+  - 쇼미
+  find:
+  - 뻔한 우승자
+  - 정해진 결과 비꼼
+  - 랩 끝에 외치는 말
+  - 견제하는 말투
+  - 우승 후보
+  - 어차피 이길 사람
+  - 오디션 우승
+  - 이름 바꿔 쓰는 문장
+variants:
+- text: 어차피 우승은 비와이 (어우비)
+  note: 나무위키 파생어 서술(쇼미더머니5)
+  src: https://namu.wiki/w/%EC%96%B4%EC%B0%A8%ED%94%BC%20%EC%9A%B0%EC%8A%B9%EC%9D%80%20%EC%86%A1%EB%AF%BC%ED%98%B8
+  best: true
+  text_en: 'BewhY wins anyway (short form: 어우비)'
+  note_en: Namuwiki derived term (Show Me the Money 5)
+- text: 어차피 남편은 류준열 (어남류)
+  note: 응답하라 1988에서 나온 같은 문형 파생어
+  src: https://namu.wiki/w/%EC%96%B4%EC%B0%A8%ED%94%BC%20%EC%9A%B0%EC%8A%B9%EC%9D%80%20%EC%86%A1%EB%AF%BC%ED%98%B8
+  text_en: The husband is Ryu Jun-yeol anyway (어남류)
+  note_en: same pattern from Reply 1988

@@ -1,0 +1,115 @@
+id: titanic-flute-fail
+name:
+  ko: 삑사리 타이타닉 리코더 (My Heart Will Go On)
+  en: Titanic Recorder Fail ("My Heart Will Go On")
+aliases:
+- 타이타닉 리코더
+- 레전드 리코더
+- My Heart Will Go On 리코더
+- Recorder By Candlelight
+- 타이타닉 플루트 페일
+kind: sound
+origin:
+  region: global
+  source: 맷 멀홀랜드 〈My Heart Will Go On – Recorder By Candlelight〉 (유튜브 영상)
+  year: 2009
+  who: 맷 멀홀랜드(코미디언)
+  line: null
+  look: 촛불 켜진 어두운 방에서 한 사람이 리코더를 부는 모습
+  verified: checked
+  src: https://namu.wiki/w/My%20Heart%20Will%20Go%20On
+  src2: https://www.youtube.com/watch?v=X2WH8mHJnhM
+fetch:
+  query:
+  - 타이타닉 리코더 삑사리
+  - Matt Mulholland recorder
+  urls:
+  - url: https://www.youtube.com/watch?v=X2WH8mHJnhM
+    start: '0:01.0'
+    end: '0:09.0'
+    note: 촛불 앞에서 리코더를 부는 영상의 첫 장면
+  local: null
+meaning: 허무하고 웃긴 장면에 까는 삑사리 리코더 연주
+explain: 뉴질랜드 코미디언 맷 멀홀랜드가 촛불 앞에서 리코더로 〈My Heart Will Go On〉을 코믹하게 불어 2009년 유튜브에 올린 영상이다. 허무하거나 웃긴 영상의 배경음으로 자주
+  쓰인다. 기대가 와르르 무너지는 장면에 쓴다.
+meaning_en: A comically off-key recorder rendition of "My Heart Will Go On", laid under deflating or silly moments.
+emotion:
+- 허무
+- 민망
+- 체념
+- 웃김
+use_when:
+- 야심 차게 시작한 다이어트 첫날 치킨을 시켰을 때
+- 고백하려고 꽃을 들고 갔는데 상대가 이미 약속이 있을 때
+- 발표 첫 장에서 슬라이드가 안 넘어갈 때
+- 첫 월급이 카드값으로 사라진 걸 확인했을 때
+- 새해 목표를 1월 2일에 포기했을 때
+use_when_en:
+- When you order fried chicken on day one of your ambitious diet
+- When you arrive with flowers to confess and they already have plans
+- When the slide won't advance on the very first page of your presentation
+- When your first paycheck vanishes into card bills
+- When you give up your New Year's resolution on January 2nd
+avoid:
+- 실제 죽음·사고를 다룬 추모 영상
+- 타이타닉 침몰 같은 실제 참사를 놀리는 영상
+- 광고·공모전에 영상 그대로 쓰기
+avoid_en:
+- Memorial videos about real deaths or accidents
+- Videos mocking real disasters such as the Titanic sinking
+- Using the video as-is in ads or contests
+swap:
+  keep:
+  - 삑사리 나는 리코더 소리
+  change:
+  - 깔리는 장면
+edit:
+  layout: audio_only
+  sec: 8.0
+  audio: original
+  note: 5~8초, 원래 소리 그대로. 기대했던 일이 무너지는 장면 뒤에 깔고 소리를 낮춰 겹친다.
+  example:
+    situation: 첫 월급이 카드값으로 사라진 걸 확인했을 때
+    text: (리코더 삑사리)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 노래 저작권이 따로 있어서 올리면 저작권 신고가 올 수 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 맷 멀홀랜드
+  works:
+  - My Heart Will Go On
+  situations:
+  - 허무
+  - 기대 무너짐
+  - 실패
+  - 배경음
+  see:
+  - 촛불
+  - 어두운 방
+  - 리코더
+  topic:
+  - 유튜버·스트리머
+  - 노래
+  - 효과음
+  - 영어권 밈
+  from:
+  - My Heart Will Go On
+  find:
+  - 삑사리 나는 리코더
+  - 타이타닉 노래 리코더 연주
+  - 허무할 때 깔리는 음악
+  - 촛불 앞 리코더
+  - 웃긴 리코더 연주 영상

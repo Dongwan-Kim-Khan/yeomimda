@@ -1,0 +1,139 @@
+id: ssaengeol
+name:
+  ko: 쌩얼
+  en: Ssaengeol
+aliases:
+- 쌩얼굴
+- 생얼
+- 민낯
+- 쌩얼 보여주세요
+kind: line
+origin:
+  region: kr
+  source: 무리한 도전 (MBC)
+  year: null
+  who: 박명수 (유재석에게)
+  line: 유재석 씨 쌩얼굴, 쌩얼 한번 보여주세요. 자, 쌩얼~
+  look: 유재석이 안경을 벗는 장면에서 시작
+  verified: checked
+  src: https://namu.wiki/w/%EC%8C%A9%EC%96%BC
+fetch:
+  query:
+  - 유재석 쌩얼 무리한 도전
+  urls:
+  - url: https://www.youtube.com/watch?v=Y19Ia3owK4o
+    start: '0:24.0'
+    end: '0:29.0'
+    note: TV-People(공식) — MBC 공식 클립(무한도전 오디션). 0:15 '안경 잠시 벗어주실 수 있어요?' 뒤 0:24~0:29 안경 벗은 유재석 민낯 클로즈업('어우'·'신은 공평해').
+  - url: https://www.youtube.com/watch?v=DRMUfvYbvEY
+    start: null
+    end: null
+    note: '오분순삭(공식) — 나무위키(직접 읽음): 무리한 도전에서 박명수가 ''유재석 씨 쌩얼굴, 쌩얼 한번 보여주세요. 자, 쌩얼~'' 하며 유재석이 안경을 벗은 것이 시초. 정확한 무리한
+      도전 해당 회 클립은 검색에서 못 찾음(최근 검색 결과에 없음).'
+  local: null
+meaning: 화장하지 않은 얼굴 = 쌩얼의 시초 장면
+explain: 화장하지 않은 얼굴을 뜻하며, 〈무리한 도전〉에서 박명수가 유재석에게 '쌩얼 한번 보여주세요' 하던 장면이 시초. 안경을 벗거나 맨얼굴을 공개하는 장면에 쓴다.
+meaning_en: A makeup-free face — from the original 'bare face' scene.
+emotion:
+- 장난
+- 폭로
+use_when:
+- 안경 벗기 / 맨얼굴 공개 장면
+- 여행지 호텔에서 처음으로 화장 안 한 얼굴을 보여 줄 때
+- 친구가 안경 벗은 모습을 처음 공개할 때
+- 아침에 막 일어난 얼굴로 화상 통화를 받았을 때
+use_when_en:
+- Taking off glasses or revealing your bare face
+- When you show your bare face for the first time at a hotel on a trip
+- When a friend takes off their glasses for the first time in front of you
+- When you pick up a video call with a just-woke-up face
+avoid:
+- 방송 원본을 길게 쓰기(MBC 저작권)
+- 실제 사람의 민낯을 강제로 공개하게 하는 쪽으로 쓰기
+- 안경 벗는 동작 없이 문구만 쓰기
+avoid_en:
+- Using the original TV footage for long (MBC copyright)
+- Using it to force a real person to show their bare face
+- Text only, without the glasses-off motion
+swap:
+  keep:
+  - 안경 벗는 동작
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 안경 벗기·맨얼굴 공개 컷에 문구를 박에 맞춰 얹는다. 본인이 직접 찍은 컷만 쓴다. 무음.
+  example:
+    situation: 9시 수업 등교
+    text: 쌩얼 등교
+    situation_en: Heading to a 9 a.m. class
+    text_en: Going to school 쌩얼 (bare-faced)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 장면이라 저작권은 방송사와 제작사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 박명수
+  - 유재석
+  - 김제동
+  works:
+  - 무리한 도전(MBC)
+  - 무한도전 미남이시네요
+  situations:
+  - 화장 안 한 얼굴
+  - 안경 벗음
+  - 자다 깬 얼굴
+  - 민낯 공개
+  - 남친에게 보여주기 싫음
+  - 방송 순화
+  see:
+  - 안경
+  - 남자
+  topic:
+  - 예능
+  - 패션·외모
+  from:
+  - 무리한 도전
+  - 무한도전
+  find:
+  - 화장 안 한 얼굴
+  - 안경 벗은 얼굴
+  - 민낯 공개
+  - 쌩얼 보여 줘
+  - 맨얼굴
+  - 안경 벗는 장면
+  - 본모습
+variants:
+- text: 남친한테 쌩얼 공개하는 단계
+  note: 쇼츠 제목 — 연애 콩트
+  src: https://www.youtube.com/watch?v=avEWRxk1_80
+  best: true
+  text_en: Stages of showing your 쌩얼 (bare face) to your boyfriend
+  note_en: Shorts title, a dating skit
+- text: 유재석 씨 쌩얼굴, 쌩얼 한번 보여주세요. 자, 쌩얼~
+  note: 무리한 도전에서 박명수가 유재석이 안경을 벗자 한 말, 생얼굴→쌩얼굴→쌩얼이 시초
+  src: https://namu.wiki/w/%EC%8C%A9%EC%96%BC
+  use: false
+- text: 민낯 / 민얼굴
+  note: 방송에서 비표준어 '쌩얼'을 순화한 표현
+  src: https://namu.wiki/w/%EC%8C%A9%EC%96%BC
+  use: false
+- text: 쌩얼 절대 못 보여준다던 리브의 3달 후
+  note: 쇼츠 제목
+  src: https://www.youtube.com/watch?v=OK8lbLEV-YQ
+  text_en: Liv, who said she'd never show her 쌩얼 (bare face), 3 months later
+  note_en: Shorts title

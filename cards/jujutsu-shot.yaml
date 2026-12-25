@@ -1,0 +1,136 @@
+id: jujutsu-shot
+name:
+  ko: 주술회전샷 / Food Jutsu
+  en: null
+aliases:
+- 오타쿠샷
+- 주술회전샷
+- Food Jutsu
+- 소환샷
+- 코리안 영역전개
+kind: format
+origin:
+  region: kr
+  source: 인스타그램 릴스 영상 편집 트렌드(크리에이터 콩지 등 주도), 2026 상반기 유행
+  note: '''료이키 텐카이(영역 전개)''를 외치며 화면을 바꾸거나, 식구나 반려동물을 소환하는 버전도 있다.'
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/93
+fetch:
+  query:
+  - 주술회전샷 / Food Jutsu
+  urls:
+  - url: https://www.youtube.com/watch?v=VCPENoQOiLA
+    start: '0:00.0'
+    end: '0:06.0'
+    note: RESCENE(공식) — 공식 쇼츠 '료이키텐카이'(6초, 2026-06-02). 두 멤버가 영역전개 손 모양을 취한 뒤 손바닥을 펴면 음료 캔·얼음통·그릇·고기 접시가 차례로 '소환'되는
+      6초 전체가 한 판.
+  - url: https://www.youtube.com/watch?v=8Qkr2lVEwds
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=T2CqcS0V0wk
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=m_FPyWJR4RA
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=Yc7ZjC0n7oY
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 손동작 한 번에 물건이 짠 나타나게 만드는 편집 영상
+explain: 애니메이션 '주술회전'의 손 모양을 따라 한 뒤 컷을 바꾸면 음식이나 물건이 손에 생긴다. 크리에이터 콩지 등이 2026년에 퍼뜨렸고 다른 작품까지 넓어져 '오타쿠샷'으로도 불린다. 새로
+  산 것이나 먹을 것을 소환하듯 자랑할 때 쓴다.
+meaning_en: Reels edit using Jujutsu Kaisen hand signs to make objects appear like magic (aka 'otaku shot').
+emotion:
+- 마법
+- 소환
+use_when:
+- 주문한 음식을 손짓 한 번으로 등장시킬 때
+- 새로 산 가방을 마법처럼 자랑할 때
+- 불러도 안 오던 강아지를 소환하듯 편집할 때
+- 선물을 건네기 전에 깜짝 연출을 만들 때
+use_when_en:
+- When you summon your food order with one gesture
+- When you show off a new bag like magic
+- When you edit your dog into appearing on command
+- When you stage a surprise before handing over a gift
+avoid:
+- 원작 애니 장면을 그대로 쓰기
+- 손동작 후 등장하는 컷 편집 없이 이름만 쓰기
+- 음악 저작권을 확인하지 않고 공모전·광고에 쓰기
+avoid_en:
+- Using the original anime scene as is
+- Using just the name, without the cut where things appear after the hand sign
+- Contest entries or ads without checking the music
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 카메라를 고정하고 손 모양을 만든 채 멈춘다. 물건을 쥐여 준 뒤 다시 찍어 같은 자세의 두 컷을 잇는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-6
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 콩지(크리에이터)
+  - 리센느(RESCENE)
+  - 고사톨
+  - 오드베리
+  - 김노브
+  works:
+  - 주술회전
+  - 다이닛(브랜드 핸드백 소환 광고)
+  situations:
+  - 소환
+  - 트랜지션
+  - 음식
+  - 손동작
+  - 컷 전환
+  - 광고
+  - 오타쿠
+  see:
+  - 손동작
+  - 핸드백
+  topic:
+  - 애니·만화
+  - 일본 밈
+  - 틱톡 챌린지
+  from:
+  - 주술회전
+  find:
+  - 손동작으로 물건 나타남
+  - 애니 손동작 따라하기
+  - 마법처럼 소환
+  - 릴스 편집 트렌드
+  - 물건 소환 영상
+  - 오타쿠 손동작
+  - 음식 소환
+variants:
+- text: 이프로 소환술 챌린지 ✨
+  note: 음료 회사 챌린지 문구, 손동작으로 음료 소환
+  text_en: 2% summoning jutsu challenge ✨
+  note_en: 'Drink brand challenge line: summon the drink with hand signs (seen in search results)'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=hanroro&no=51010
+  best: true

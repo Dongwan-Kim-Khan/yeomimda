@@ -1,0 +1,129 @@
+id: waejyo-keyboard
+name:
+  ko: 왜죠? (키보드 팔렸나요)
+  en: '"Why?" — the keyboard-sold text screenshot'
+aliases:
+- 키보드 팔렸나요
+- 왜죠
+kind: image
+origin:
+  region: kr
+  source: 2012년 4월쯤 퍼진 중고 거래 문자 캡처
+  year: 2012
+  who: null
+  line: 키보드 팔렸나요? / 네 / 왜죠
+  look: '문자 앱 캡처: 구매 문의 "키보드 팔렸나요?", 판매자 "네", 구매자 "왜죠" 세 줄.'
+  verified: web
+  src: https://namu.wiki/w/%EC%99%9C%EC%A3%A0
+  src2: https://ent.sbs.co.kr/news/article.do?article_id=E10002036864
+fetch:
+  query:
+  - 키보드 팔렸나요 왜죠
+  - 왜죠 짤
+  urls: []
+  local: null
+template:
+  url: https://img.sbs.co.kr/sbscnbc/upload/2013/01/11/10000331600_1280.jpg
+  page: https://ent.sbs.co.kr/news/article.do?article_id=E10002036864
+  file: cache/_templates/waejyo-keyboard.jpg
+  size:
+  - 450
+  - 718
+  blank: false
+  animated: false
+  boxes: []
+  caption: top
+  note: SBS 기사 수록본 문자 캡처(기존 hg-times HEAD 404 대신 SBS 사용, hotlink_ok=true).
+meaning: 이유 물을 일이 아닌데 '왜죠'라고 되묻는 허무 개그
+explain: 2012년 4월쯤 퍼진 중고 거래 문자 캡처가 원본이다. 키보드가 팔렸냐고 묻고 그렇다는 답을 듣자 '왜죠'라고 되물어 웃음을 줬다. 따질 수 없는 일에 뜬금없이 이유를 물을 때 쓴다.
+meaning_en: 'Anti-humor: asking ''why?'' about something that needs no reason.'
+emotion:
+- 황당
+- 웃김
+- 허무
+use_when:
+- 학식 인기 메뉴가 품절이라는 말을 들었을 때
+- 친구가 주말에 선약이 있다고 거절했을 때
+- 가게 문 닫았다는 안내문 앞에서 억지를 부릴 때
+- 동생이 마지막 아이스크림을 이미 먹었다고 할 때
+use_when_en:
+- When told the popular cafeteria dish is sold out
+- When a friend says they already have weekend plans
+- When you stand before a 'closed' sign and protest
+- When your sibling says the last ice cream is gone
+avoid:
+- 실제 문자 캡처 원본(이름·번호 노출)
+- 특정 연예인이 주인공이라는 소문을 사실처럼 말하기
+avoid_en:
+- The original text screenshot (it exposes a name and number)
+- Stating the rumor that a certain celebrity is behind it as fact
+swap:
+  keep:
+  - '"왜죠"라는 짧은 되물음'
+  - 문자 말풍선 형식
+  change:
+  - 앞의 질문 내용(키보드 자리)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 문자 말풍선을 한 줄씩 띄우고, '네' 다음에 반 박 쉬었다가 '왜죠'를 크게 보여 준다.
+  example:
+    situation: 시험 범위 줄었다는 공지에 "왜죠?"
+    text: 왜죠?
+    situation_en: '''Why?'' at a notice that the exam scope shrank'
+    text_en: Why?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 캡처 속 이름과 번호는 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 중고거래
+  - 문자
+  - 뜬금없는 질문
+  - 허무개그
+  see:
+  - 키보드
+  - 문자 화면
+  topic:
+  - 쇼핑
+  - 스마트폰·메신저
+  - 코미디
+  find:
+  - 키보드 팔렸나요
+  - 중고 거래 문자
+  - 왜냐고 묻는 구매자
+  - 팔렸는데 왜죠
+  - 허무 개그
+  - 문자 대화 웃김
+  - 뜬금없는 질문
+  - 중고 키보드
+variants:
+- text: 당근마켓에서 엄마가 올린 물품 보이길래 팔렸나요 하고 아니요 하길래 왜죠 보냈다가
+  note: 루리웹 유머 게시판 글. 엄마가 올린 중고 물건에 이 문자 흐름을 그대로 따라 장난친 이야기
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/54002898
+  best: true
+  text_en: Saw an item my mom listed on Karrot, asked 'Is it sold?', she said 'No', so I sent 'Why?' and…
+  note_en: Ruliweb humor post; pranking mom's secondhand listing
+- text: 안알랴줌
+  note: '"왜죠?"라고 물으면 이렇게 대답하자고 소개'
+  src: https://namu.wiki/w/%EC%99%9C%EC%A3%A0
+  use: false
+- text: 키보드 팔렸나요? / 네 / 왜죠
+  note: 원본 문자 캡처 내용
+  src: https://ent.sbs.co.kr/news/article.do?article_id=E10002036864
+  use: false

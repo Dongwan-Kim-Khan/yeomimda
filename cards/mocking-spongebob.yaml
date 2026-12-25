@@ -1,0 +1,139 @@
+id: mocking-spongebob
+name:
+  ko: 조롱하는 스폰지밥
+  en: Mocking SpongeBob
+aliases:
+- 닭 흉내 스폰지밥
+- Spongemock
+- SpongeBob Mocking Meme
+- Human Mocking SpongeBob
+- 대소문자 번갈아 쓰기 밈
+kind: image
+origin:
+  region: global
+  source: 네모바지 스폰지밥 장면
+  year: 2017
+  who: 스폰지밥
+  line: null
+  look: 스폰지밥이 허리 굽혀 닭처럼 고개를 젖힘. 대소문자 섞은 글(eNgLiSh)로 따라 함
+  verified: checked
+  src: https://knowyourmeme.com/memes/mocking-spongebob
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=lJR38GTW3R4
+    start: '0:27.5'
+    end: '0:33.5'
+    note: '비공식 편집 37초: 0:28~0:33 크러스티 크랩 안에서 닭 자세로 ''We''re not chicken!'' 반복.'
+  - url: https://media.giphy.com/media/QUXYcgCwvCm4cKcrI3/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Mocking Spongebob Squarepants GIF'
+  local: null
+template:
+  url: https://i.imgflip.com/1otk96.jpg
+  page: https://imgflip.com/memetemplate/102156234/Mocking-Spongebob
+  file: cache/_templates/mocking-spongebob.jpg
+  size:
+  - 502
+  - 353
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: imgflip 인기 100 공식 빈 틀. 반응 짤이라 아래 띠 글자(또는 위/아래)로 사용
+meaning: 상대 말을 비꼬아 따라 하기
+explain: 〈네모바지 스폰지밥〉에서 스폰지밥이 허리를 굽히고 닭처럼 고개를 젖히며 따라 하는 장면. 대소문자를 섞은 글(eNgLiSh)로 상대 말을 비꼬아 따라 할 때 쓴다.
+meaning_en: Mimicking what someone said in a mocking way.
+emotion:
+- 조롱
+- 비꼼
+use_when:
+- 누가 한 말을 비꼬아 되풀이할 때
+- 친구가 일찍 잔다는 말을 비꼬아 따라 할 때
+- 재촉하는 말을 그대로 따라 하며 놀릴 때
+- 교수님이 말한 '이 정도는 쉬워요'를 몰래 흉내 낼 때
+use_when_en:
+- Sarcastically repeating someone's words
+- When you mockingly repeat a friend's "I'll sleep early"
+- When you repeat a nagging line back in a mocking voice
+- When you secretly mimic a professor saying "this is easy"
+avoid:
+- 상대가 한 말이 없는데 혼자 비꼬기
+- 캐릭터 이미지를 크게 오래 쓰기(저작권)
+- 대소문자 섞은 글 없이 쓰기(형식이 핵심)
+avoid_en:
+- Mocking on your own when the other person said nothing
+- Using the character image large and long (copyright)
+- Without the mIxEd-cAsE text (the format is the point)
+swap:
+  keep:
+  - 포즈
+  - 말 따라 하기
+  change:
+  - 따라 하는 문장
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2초. 상대 말을 자막으로 먼저 띄우고, 다음 박에 짤+대소문자 섞은 글(eNgLiSh식)로 따라 한다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 캐릭터에 저작권이 있어요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 스폰지밥
+  - 징징이(Squidward)
+  works:
+  - 네모바지 스폰지밥 'Little Yellow Book'(2012-11-25 방영)
+  - Nickelodeon All-Star Brawl
+  situations:
+  - 상대 말 따라하며 조롱
+  - 비꼼
+  - 반박
+  - 말투 놀리기
+  - 깐족
+  - 남의 의견 비웃기
+  - 반응 짤
+  see:
+  - 스폰지밥
+  - 닭
+  - 캐릭터
+  topic:
+  - 애니·만화
+  - 영어권 밈
+  - 표정 짤
+  from:
+  - 스폰지밥
+  - 네모바지 스폰지밥
+  find:
+  - 남의 말 따라하기
+  - 비꼬는 말투
+  - 닭 흉내
+  - 대소문자 섞은 글
+  - 조롱하는 표정
+  - 허리 굽혀 놀리기
+  - 말 되받아치기
+  - 놀리듯 따라함
+variants:
+- text: I NeEd hEaLtHcArE bEcAuSe I hAvE caNcEr aNd iM dYinG
+  note: 2017-05-06 트윗. 상대 의견을 대소문자를 번갈아 써서 조롱
+  src: https://knowyourmeme.com/memes/mocking-spongebob
+  best: true
+  note_en: 2017-05-06 tweet mocking someone in alternating caps
+- text: How I stare back at little kids when they stare for too long
+  note: 2017-05-04 이 장면을 처음 밈으로 쓴 트윗
+  src: https://knowyourmeme.com/memes/mocking-spongebob
+  note_en: 2017-05-04 tweet, first use of the scene as a meme

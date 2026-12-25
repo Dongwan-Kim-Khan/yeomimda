@@ -1,0 +1,135 @@
+id: naya-faker-yo
+name:
+  ko: 나야 페이커야?
+  en: Am I Faker?
+aliases:
+- 딱 말해 나야 페이커야
+- 카리나 페이커
+- 카리나야 페이커야
+- 나야 페이커야
+kind: scene
+origin:
+  region: kr
+  source: 구글플레이 'PLAY ON PLAY' 캠페인 광고(구글플레이 코리아, 2026-05-15 공개) — 에스파 카리나 × 프로게이머 페이커 이상혁
+  year: 2026
+  who: 카리나(에스파)
+  line: 야, 딱 말해. 나야 페이커야?
+  look: 로맨틱 코미디 톤 광고. 카페에서 고백할 듯한 상대역(노재원) 앞에서 주변 사람들이 페이커를 알아보고 시선이 카리나가 아닌 페이커에게 쏠리자 카리나가 묻는 장면
+  verified: web
+  src: https://www.issueon.co.kr/news/articleView.html?idxno=13314
+  src2: https://www.youtube.com/watch?v=P_-w9ijEkBg
+fetch:
+  query:
+  - 나야 페이커야 카리나
+  - 구글플레이 카리나 페이커 광고
+  - 딱 말해 나야 페이커야
+  urls:
+  - url: https://www.youtube.com/watch?v=P_-w9ijEkBg
+    start: 171.5
+    end: 177.0
+    note: 자막으로 시각 확인
+  local: null
+meaning: 더 대단한 사람에게 관심을 빼앗겨 따져 묻는 말
+explain: 2026년 5월 구글플레이 광고에서 에스파 카리나가 한 대사다. 고백받을 듯한 순간에 사람들 시선이 프로게이머 페이커에게 쏠리자 '나야 페이커야'라고 따진다. 상대가 나보다 다른 대상에
+  정신이 팔렸을 때 쓴다.
+meaning_en: '''Me or Faker?'': demanding to know who matters when someone else steals the attention'
+emotion:
+- 민망
+- 어이없음
+- 웃김
+use_when:
+- 애인이 데이트 중에 게임 중계만 쳐다볼 때
+- 내 생일 파티인데 친구들이 놀러 온 강아지만 안고 있을 때
+- 룸메가 내 얘기는 흘려듣고 아이돌 새 영상에 빠져 있을 때
+- 발표는 내가 했는데 교수님이 옆 팀원만 칭찬할 때
+use_when_en:
+- When your date can't stop watching a game stream
+- When it's your birthday but everyone is cuddling the visiting puppy
+- When your roommate ignores you for an idol's new video
+- When you gave the presentation but the professor praises your teammate
+avoid:
+- 실존 인물(카리나·페이커) 초상을 길게 쓰기
+- 광고처럼 보이게 편집에 그대로 넣기
+- 주목받는 대상이 아닌 곳에 문형만 쓰기
+avoid_en:
+- Long use of the real people's likeness (Karina, Faker)
+- Dropping it into an edit as is so that it looks like an ad
+- Using just the pattern where no one is getting the attention
+swap:
+  keep:
+  - '''딱 말해'' 다그치는 말투'
+  - '''나야 ○○야?'' 구조'
+  change:
+  - 페이커 자리의 대상 낱말(사람·물건·AI 등)
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 주변 시선이 다른 대상으로 쏠리는 컷 직후 '나야 ○○야?' 문형을 자막으로 쓰고, 원음은 짧게만 인용한다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-05
+risk:
+  level: high
+  note: 구글플레이 광고 원본이고 실제 인물이 나와요. 그대로 쓰면 광고처럼 보일 수 있으니 짧게 인용하거나 따라 만드세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 카리나(에스파)
+  - 페이커(이상혁)
+  - 노재원
+  - 돌고래유괴단(연출)
+  works:
+  - 구글플레이 PLAY ON PLAY 캠페인(2026-05-15 공개)
+  situations:
+  - 삼각관계
+  - 시선 뺏김
+  - 고백 직전
+  - 선택 강요
+  - 질투
+  - 유명인 옆
+  - 로맨틱코미디 패러디
+  see:
+  - 여자
+  - 남자
+  - 카페
+  topic:
+  - 광고
+  - e스포츠
+  - 연애
+  from:
+  - 리그오브레전드
+  - 롤
+  - 구글플레이
+  find:
+  - 고백하다 주목 뺏김
+  - 카페 고백
+  - 민망한 상황
+  - 주인공인 줄 알았는데
+  - 프로게이머 광고
+  - 다들 옆 사람만 봄
+  - 내가 아니구나
+  - 게임 광고
+variants:
+- text: 다시 골라봐 나야 페이커야?
+  note: 디시 T1 갤러리 글 제목 — 선택을 다시 하라고 따지며 광고 대사를 씀
+  src: https://gall.dcinside.com/mgallery/board/view/?id=skesports&no=483942
+  best: true
+  text_en: 'Choose again: me or Faker?'
+  note_en: DC T1 gallery title; demanding a re-pick with the ad line
+- text: 카리나야 페이커야?
+  note: 기사 제목 표기(이슈온 2026-05-19)
+  src: https://www.issueon.co.kr/news/articleView.html?idxno=13314
+  use: false
+- text: 딱 말해, 나야 페이커야
+  note: '기사 본문 표기: 카페 장면에서 카리나가 고백을 앞둔 상대역 노재원 쪽이 아니라 주변 시선이 페이커에게 쏠리자 한 말'
+  src: https://www.issueon.co.kr/news/articleView.html?idxno=13314
+  use: false

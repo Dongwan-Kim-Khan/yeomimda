@@ -1,0 +1,131 @@
+id: bro-failed-one-test
+name:
+  ko: 시험 한 번 망친 친구가 보내는 것 (Bro Failed One Test)
+  en: Bro Failed One Test
+aliases:
+- What Bro Sends Me After Failing One Test
+- The typa shi bro sends me after failing a test
+kind: format
+origin:
+  region: global
+  source: 2025년 3월 틱톡 영상 → 2026년 초 인스타그램 릴스·틱톡에서 유행
+  year: 2026
+  who: null
+  line: bro failed one test
+  look: 시험을 망친 사람이 올린 스토리를 하나씩 넘겨 보는 화면. 학교를 억압하는 시스템으로 그린 반(反)학교 영상·그림이 가득 차 있다.
+  verified: checked
+  src: https://namu.wiki/w/Bro%20Failed%20One%20Test
+  src2: https://knowyourmeme.com/memes/bro-failed-one-test
+fetch:
+  query:
+  - bro failed one test
+  - 시험 망친 친구 인스타 스토리
+  urls:
+  - url: https://www.youtube.com/watch?v=x7wOKrMmeu0
+    start: '0:06.8'
+    end: '0:12.8'
+    note: '''Bro Failed One Test'' 캡션과 ''THE SYSTEM WAS NEVER DESIGNED FOR YOU TO WIN'' 반학교 인스타 스토리 화면(0:27.8부터
+      원곡 비교)'
+  - url: https://www.youtube.com/watch?v=EML-ZwPMtHA
+    start: null
+    end: null
+    note: 이 밈을 해설한 영상 'Bro Failed One Test And Sent Me This...'(152초). 장면 시각은 못 잡음.
+  local: null
+meaning: 시험 한 번 망치고 학교 탓 영상을 올리는 친구를 놀리는 밈
+explain: 시험을 망친 친구의 스토리가 학교는 창의성을 죽이는 곳이라는 영상으로 도배된 모습을 보여 준다. 2025년 3월 틱톡에 초기 영상이 올라왔고 2026년 초에 크게 퍼졌다. 작은 실패를
+  거창한 사회 탓으로 돌릴 때 쓴다.
+meaning_en: Mocks someone who fails one test and suddenly posts anti-school content
+emotion:
+- 자조
+- 웃김
+- 공감
+use_when:
+- 쪽지시험에서 빵점 맞은 친구가 교육 제도를 논할 때
+- 면접에 한 번 떨어진 선배가 자본주의를 비판할 때
+- 게임에서 연달아 지고 밸런스 패치 탓 글을 올릴 때
+- 운전면허 시험에서 떨어지고 채점 방식을 따질 때
+use_when_en:
+- When a friend who flunked a quiz lectures on the school system
+- When one rejected interview turns a senior against capitalism
+- When a losing streak leads to a post blaming the balance patch
+- When you fail the driving test and question the scoring
+avoid:
+- 실제로 학교를 그만두라는 식의 메시지로 쓰기
+- 특정 학교·사람 저격
+avoid_en:
+- Using it as a real message telling people to quit school
+- Targeting a specific school or person
+swap:
+  keep:
+  - 스토리 스크롤 화면 구성
+  - '"bro failed one test" 문구'
+  change:
+  - 망친 시험 이름·과목
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 0점 가까운 점수를 한 컷 보여 주고, 반학교 스토리를 빠르게 넘기는 화면을 잇는다.
+  example:
+    situation: 중간고사 한 과목 망친 친구가 올린 스토리 모음
+    text: bro failed one test
+    situation_en: Stories posted by a friend who bombed one midterm
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-02
+risk:
+  level: low
+  note: 배경음악 원곡은 영화 OST라 따로 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 시험 망침
+  - 자기합리화
+  - 반학교
+  - 인스타 스토리
+  - 시험 기간
+  see:
+  - 스크롤 화면
+  - 인스타그램 스토리
+  topic:
+  - 시험
+  - 학교
+  - 인터넷 문화
+  - 영어권 밈
+  from:
+  - 인스타그램
+  find:
+  - 시험 망친 친구 스토리
+  - 시험 망하고 철학자 됨
+  - 학교 시스템 비판 글
+  - 시험 못 본 뒤 달라진 행동
+  - 갑자기 깨달은 척
+  - 시험 망친 사람 놀리기
+variants:
+- text: Bro Failed Every Girlfriend Test😭🥀
+  note: '유튜브 쇼츠 제목: 시험 대신 연애로 바꿈'
+  src: https://www.youtube.com/shorts/lItivteNiIQ
+  best: true
+  note_en: 'YouTube Shorts title: dating instead of a test'
+- text: 시스템은 애초에 너가 이기도록 설계된 것이 아니다
+  note: 반학교 영상 문구의 대표 예
+  src: https://namu.wiki/w/Bro%20Failed%20One%20Test
+  text_en: The system was never designed for you to win
+  note_en: 'Namuwiki: typical line from anti-school videos'
+- text: What Bro Sends Me After Failing One Test😭🥀✌️
+  note: 유튜브 쇼츠 제목 (형식 그대로)
+  src: https://www.youtube.com/shorts/UDWZhgiIIRo
+  note_en: YouTube Shorts title (format as is)
+- text: Bro Failed One Test VS Bro Passed One Test Meme
+  note: '유튜브 영상 제목: 붙은 버전과 비교'
+  src: https://www.youtube.com/watch?v=fHRmXoLiKhk
+  note_en: 'YouTube video title: compared with a ''passed'' version'

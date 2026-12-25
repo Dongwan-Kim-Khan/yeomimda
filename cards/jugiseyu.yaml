@@ -1,0 +1,125 @@
+id: jugiseyu
+name:
+  ko: 죽이세유 (호프 양배 대사)
+  en: null
+aliases:
+- 화아아악 죽이세유
+- 양배
+- 저희 집에 있대니께유
+- 있대니께유
+- 마음이 이상해서 그래
+- 호프 양배
+kind: line
+origin:
+  region: kr
+  source: 나홍진 감독 영화 '호프'(2026-07-15 개봉) 속 음문석이 연기한 목수 '양배'의 대사
+  note: 순해 보이는 얼굴과 말의 내용이 어긋나는 데서 웃음이 나온다.
+  year: 2026
+  who: 양배(음문석)
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/163
+fetch:
+  query:
+  - 죽이세유 (호프 양배 대사)
+  urls: []
+  local: null
+meaning: 끔찍한 말을 태평하게 하는 영화 '호프' 속 사투리
+explain: 2026년 7월 개봉작 '호프'의 목수 양배(음문석)가 쓰는 충청도 말에서 나왔다. '화아아악 죽이세유', '있대니께유'처럼 순박한 얼굴로 무서운 말을 늘어놓는다. 황당한 요구를 느긋하게
+  받아치거나 사실이라고 우길 때 쓴다.
+meaning_en: Lines in Chungcheong dialect by the carpenter Yangbae (played by Eum Mun-seok) in Na Hong-jin's film
+  'Hope' that all became catchphrases.
+emotion:
+- 사투리
+- 능청
+use_when:
+- 룸메이트가 벌레를 어떻게 하냐고 물을 때
+- 아무도 안 믿는 목격담을 진짜라고 우길 때
+- 어이없는 부탁을 느긋한 말투로 받아칠 때
+- 친구들과 충청도 사투리 흉내를 낼 때
+use_when_en:
+- When your roommate asks what to do about a bug
+- When you insist on a sighting nobody believes
+- When you answer a silly request in a lazy drawl
+- When you imitate the Chungcheong dialect with friends
+avoid:
+- 영화 장면·대사를 그대로 길게 쓰기(저작권)
+- 충청도 사투리를 조롱하는 연출
+- 대사 중 폭력 표현을 실제 협박으로 쓰기
+avoid_en:
+- Using the film's scenes or lines as is at length (copyright)
+- Staging that mocks the Chungcheong dialect
+- Using the violent words in the lines as a real threat
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 멀뚱한 표정을 정면에서 2초 잡고 느린 목소리로 한마디를 넣은 뒤, 상대가 굳는 컷을 붙인다.
+  example:
+    situation: 시험 3개 몰린 날
+    text: 죽이세유
+    situation_en: A day with 3 exams piled up
+    text_en: 죽이세유 (just kill me, in Chungcheong dialect)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-7
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 양배(음문석 분)
+  - 나홍진 감독
+  - 음문석
+  works:
+  - 호프(2026, 나홍진)
+  situations:
+  - 사투리
+  - 충청도
+  - 황당한 요구
+  - 태연함
+  - 영화
+  - 의도 없는 악
+  - 우길 때
+  see:
+  - 목수
+  - 남자
+  topic:
+  - 영화
+  - 말투·대사
+  - 코미디
+  from:
+  - 호프
+  - 나홍진
+  find:
+  - 충청도 사투리 대사
+  - 죽이세유
+  - 사투리 유행어
+  - 목수 대사
+  - 저희 집에 있대니께유
+  - 느릿한 말투
+  - 영화 사투리 대사
+variants:
+- text: 우리집에 스엑 포스터 진째루 있대니깨유~
+  note: 영화 커뮤니티 글, 받은 포스터 자랑
+  text_en: There really is a ScreenX poster at my house, I'm telling ya~
+  note_en: Movie community post showing off a poster
+  src: https://muko.kr/goods/20546559
+  best: true
+- text: 아니 로키가 우리집에 진짜 있대니께유 ㅋㅋ 왜 안믿냐고요 토르씨
+  note: 디시 상업영화 갤러리 글. 다른 영화(토르·로키) 상황에 양배 말투 '있대니께유'를 입혀 우기는 패러디
+  src: https://gall.dcinside.com/mgallery/board/view/?id=commercial_movie&no=1799234
+  text_en: No really, Loki's actually at my house, I'm tellin' ya lol — why won't you believe me, Mr. Thor
+  note_en: 'DC film gallery post: Yangbae''s dialect on a Thor/Loki scene'

@@ -1,0 +1,124 @@
+id: naya-deulgireum
+name:
+  ko: 나야, 들기름
+  en: '''It''s me, perilla oil'''
+aliases:
+- 나야 들기름
+- 들기름 최강록
+kind: line
+origin:
+  region: kr
+  source: '흑백요리사: 요리 계급 전쟁 시즌1 (넷플릭스)'
+  year: 2024
+  who: 최강록 (셰프)
+  line: 나야, 들기름.
+  look: 최강록이 자기 요리를 소개하며 하는 한 줄(방송 원본). 화면은 요리 장면.
+  verified: web
+  src: https://www.womansense.co.kr/news/articleView.html?idxno=61717
+  src2: https://v.daum.net/v/20251202153050785
+fetch:
+  query:
+  - 나야 들기름 최강록
+  - 최강록 들기름 밈
+  urls: []
+  local: null
+meaning: '''나야'' 한마디로 자기 등장을 알리는 말'
+explain: 넷플릭스 '흑백요리사' 시즌1에서 최강록 셰프의 '나야, 들기름'이 유행했다. 긴 설명 없이 '나야' 뒤에 낱말 하나만 붙여 정체를 담담하게 밝히는 말투다. 자신 있게 내 등장을 알릴
+  때 쓴다.
+meaning_en: '''It''s me, perilla oil'': a short line announcing yourself with just ''It''s me'''
+emotion:
+- 담백
+- 자기소개
+- 웃김
+use_when:
+- 알바 첫날 사장님 앞에서 담담하게 이름만 말할 때
+- 조별과제에 연락 없던 내가 발표 자료를 들고 나타날 때
+- 친구 생일상에 직접 만든 반찬을 내려놓으며 생색낼 때
+- 게임에서 지던 팀에 내가 뒤늦게 접속할 때
+use_when_en:
+- When you calmly give just your name on the first day of a part-time job
+- When you finally show up to the group project with the slides
+- When you proudly set your homemade dish on a friend's birthday table
+- When you log in late to a game your team is losing
+avoid:
+- 출연자 외모·사생활 조롱
+- 방송 원본 영상 통째 사용
+avoid_en:
+- Mocking the cast member's looks or private life
+- Using the original TV footage whole
+swap:
+  keep:
+  - '''나야, ○○'' 문형'
+  change:
+  - 뒤 낱말(들기름 자리)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: '''나야''가 나오기 전에 음악을 끊고 한 박 쉰 뒤, 인물 얼굴 컷에 ''나야, ○○'' 글자를 크게 띄운다.'
+  example:
+    situation: 시험 2주 전 나
+    text: 나야, 벼락치기
+    situation_en: Me 2 weeks before the exam
+    text_en: It's me, cramming
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 방송 영상에는 저작권이 있어요. 대사를 자막으로 쓰거나 직접 따라 하는 건 괜찮아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 최강록
+  works:
+  - 흑백요리사
+  - 마스터셰프 코리아
+  situations:
+  - 자기소개
+  - 등장
+  - 선언
+  - 재도전
+  see:
+  - 요리사
+  - 들기름
+  topic:
+  - 음식
+  - 예능
+  - 말투·대사
+  from:
+  - 흑백요리사
+  - 넷플릭스
+  find:
+  - 요리사 자기소개
+  - 들기름 국수
+  - 요리 서바이벌
+  - 한 줄 선언
+  - 셰프 출사표
+  - 요리 경연 대사
+  - 자기 요리 소개
+  - 담담한 셰프
+variants:
+- text: 나야 들기름. 이 우승함
+  note: '디시 명조 갤러리 글 제목: 대사를 그대로 우승 선언에 씀'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=wutheringwaves&no=2182184
+  best: true
+  text_en: 나야 들기름 (It's me, perilla oil). This one wins
+  note_en: 'DC Wuthering Waves gallery title: the line as a victory call'
+- text: 나야, 재도전
+  note: 시즌2 예고·출사표로 변주(이투데이 서술)
+  src: https://www.etoday.co.kr/news/view/2545591
+  text_en: It's me, a second try
+  note_en: Reworked as a season 2 teaser/declaration (per Etoday)
+- text: 지가 최강록이누? 나야 들기름ㅋㅋㅋㅋㅋㅋㅋㅋ
+  note: '디시 첼시 갤러리 글 제목: 누군가 ''나야''식으로 나서는 걸 놀림'
+  src: https://gall.dcinside.com/mini/board/view/?id=chelseafc&no=35799
+  text_en: Does he think he's Choi Kang-rok? 나야 들기름 (it's me, perilla oil) lololol
+  note_en: DC Chelsea gallery title teasing an 'It's me' entrance

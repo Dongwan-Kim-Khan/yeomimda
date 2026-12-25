@@ -1,0 +1,149 @@
+id: maltese-never-holds-back
+name:
+  ko: 말티즈는 참지 않긔
+  en: Maltese Never Holds Back
+aliases:
+- 몰티즈는 참지 않긔
+- 참지 않긔
+- OO는 참지 않긔
+kind: image
+origin:
+  source: 국내 SNS 반려견 밈 · 카카오 이모티콘
+  year: 2018
+  who: 하얀 말티즈 강아지
+  line: 말티즈는 참지 않긔
+  look: 작고 하얀 솜뭉치처럼 순해 보이는 말티즈가 이빨을 드러내거나 눈을 부릅뜨고 화를 내는 반전 표정.
+  verified: web
+  src: https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003001839
+  src2: https://e.kakao.com/t/maltese-doesnt-hold-back
+fetch:
+  query:
+  - 말티즈는 참지 않긔 짤
+  - 몰티즈는 참지 않긔
+  urls:
+  - url: https://e.kakao.com/t/maltese-doesnt-hold-back
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://item.kakaocdn.net/do/26b3c409518d813c8d94fe3254c89d2ca3c2591849da60632bc0c8b101a6c139-g
+  page: https://e.kakao.com/t/maltese-doesnt-hold-back
+  file: cache/_templates/maltese-never-holds-back.webp
+  size:
+  - 360
+  - 360
+  blank: true
+  animated: true
+  boxes: []
+  caption: bottom
+  note: 카카오 이모티콘 공식 '말티즈는 참지 않긔' 중 이빨 드러내고 바들바들 화내는 움직이는 WebP(360x360, hotlink_ok=true). 확인 완료.
+meaning: 순해 보여도 화나면 바로 들이받는다는 말
+explain: 작고 하얀 말티즈가 겉보기와 달리 성깔 있게 화내는 모습에서 나온 말로, 2018년쯤부터 퍼졌고 카카오 이모티콘도 있다. '말티즈' 자리에 내 이름이나 직업을 넣는다. 더는 안 참겠다고
+  귀엽게 알릴 때 쓴다.
+meaning_en: Looks sweet but snaps back the moment it's angry — a cute way to say you won't take it.
+emotion:
+- 분노
+- 당돌
+- 귀여움
+- 코믹
+use_when:
+- 룸메이트가 내 푸딩을 세 번째 먹었을 때
+- 손님 앞에서는 웃던 알바생이 반말을 듣고 정색할 때
+- 늘 양보하던 조원이 발표까지 떠넘기자 거절할 때
+- 동생이 내 옷을 말없이 입고 나간 걸 봤을 때
+use_when_en:
+- When your roommate eats your pudding for the third time
+- When a smiling part-timer turns serious at a rude customer
+- When the agreeable teammate refuses to present too
+- When your sibling walks out in your clothes without asking
+avoid:
+- 이모티콘 원작 파일 그대로 상업 영상 삽입
+- 실제 동물 학대·위협 장면
+avoid_en:
+- Putting the original emoticon file as is into a commercial video
+- Scenes of real animal abuse or threats
+swap:
+  keep:
+  - 순한 외모 + 불같은 성격 대비
+  - '''~않긔'' 특유의 말투'
+  change:
+  - '''말티즈'' 자리를 ''대학생/인턴/막내/개발자'' 등으로 교체'
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 웃던 얼굴 컷에서 정색한 컷으로 바로 바꾸고 'OO는 참지 않긔'를 한 줄로 띄운다.
+  example:
+    situation: 조용히 살던 대학생이 무례한 팀장 말에 터졌을 때
+    text: 대학생은 참지 않긔
+    situation_en: A quiet student snaps at a rude team leader
+    text_en: College students never hold back (참지 않긔)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 카카오 이모티콘 원화를 그대로 복제하면 안 돼요. 문구나 일반 말티즈 사진, 직접 만든 그림을 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 말티즈
+  works:
+  - 카카오 이모티콘
+  - 국내 SNS
+  situations:
+  - 참지않음
+  - 반전분노
+  - 귀여운빡침
+  - 할말다함
+  - 인내심바닥
+  see:
+  - 강아지
+  - 말티즈
+  - 동물
+  - 이빨
+  topic:
+  - 동물
+  - 표정 짤
+  - 캐릭터
+  from:
+  - 카카오 이모티콘
+  find:
+  - 하얀 강아지 화냄
+  - 순해 보이는 강아지 분노
+  - 이빨 드러낸 강아지
+  - 열받으면 안 참음
+  - 반전 표정 강아지
+  - 솜뭉치 같은 강아지
+  - 순둥이의 변신
+  - 눈 부릅뜬 강아지
+variants:
+- text: 원영이는 참지 않긔
+  note: '디시 드라마 갤 글 제목: 연예인 이름을 넣은 변형'
+  src: https://gall.dcinside.com/board/view/?id=drama_new3&no=24993630
+  best: true
+  text_en: Wonyoung never holds back
+  note_en: 'DC drama gallery title: variant with a celebrity''s name'
+- text: '[OO]는 참지 않긔'
+  note: 일상·커뮤니티 응용 문형
+  src: https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003001839
+  use: false
+- text: 동크 마우스는 참지않긔
+  note: '디시 갤 글 제목: 물건(마우스)에 붙인 변형'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=source2&no=334615
+  text_en: The 동크 mouse never holds back
+  note_en: 'DC gallery title: variant applied to an object (a mouse)'
+- text: 따거는 참지않긔
+  note: 디시 갤 글 제목
+  src: https://gall.dcinside.com/mgallery/board/view/?id=singlebungle1472&no=2740764
+  text_en: 따거는 참지않긔 (Big bro never holds back)
+  note_en: DC gallery post title

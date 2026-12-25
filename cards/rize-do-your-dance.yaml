@@ -1,0 +1,121 @@
+id: rize-do-your-dance
+name:
+  ko: 라이즈 Do your dance 챌린지
+  en: null
+aliases:
+- Do your dance
+- 두 유어 댄스
+- Do your dance 챌린지
+- Like a pro
+- 라이즈 두 유어 댄스
+kind: format
+origin:
+  region: kr
+  source: 라이즈(RIIZE) 'Do your dance'(2026-06-15) 포인트 안무 챌린지
+  note: 2026년 7월 초에 틱톡 관련 영상 조회수가 합쳐서 1억 회를 넘었다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/120
+fetch:
+  query:
+  - 라이즈 Do your dance 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=HDGCTtuW-Yo
+    start: '1:13.0'
+    end: '1:24.0'
+    note: SMTOWN / RIIZE(공식) — RIIZE 'Do your dance' 공식 MV(190초, 2026-06-15). 머리·엉덩이·어깨·발끝을 차례로 짚는 후렴이 1:13~1:24쯤에
+      나오고 1:26.7부터 한 번 더 반복됨(소리로만 확인).
+  local: null
+meaning: 라이즈 'Do your dance' 안무를 바꿔 노는 챌린지
+explain: 라이즈가 2026년 6월 발표한 'Do your dance'의 머리부터 발끝까지 차례로 짚는 안무에서 나왔다. 그대로 추기도 하고 옷차림 소개나 축구공 다루기, 상황극으로 바꾸기도 한다.
+  박자에 맞춰 무언가를 순서대로 보여 주고 싶을 때 쓴다.
+meaning_en: 'RIIZE''s ''Do your dance'' challenge: remixing the ''head, hips, shoulders, toes'' move with outfits,
+  soccer or skits; 100M+ TikTok views.'
+emotion:
+- 경쾌
+- 포인트 안무
+use_when:
+- OOTD 영상에서 동작에 맞춰 옷이 하나씩 바뀔 때
+- 축구 트래핑 장면을 춤 박자에 얹을 때
+- 서툰 일을 능숙한 척 해 보이는 상황극을 찍을 때
+- 가게 메뉴를 안무 동작마다 하나씩 소개할 때
+use_when_en:
+- Switching outfit pieces with each move in an OOTD video
+- Laying football touches over the dance beat
+- Acting like a pro at something you're bad at
+- Introducing a shop's menu one move at a time
+avoid:
+- 곡 원본을 길게 깔기(음원 저작권)
+- 원안무를 허락 없이 상업 영상에 쓰기
+- 학교·공모전 제출 영상
+avoid_en:
+- Playing the original song for long (music copyright)
+- Using the original choreography in commercial videos without permission
+- School or contest submission videos
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 카메라를 고정하고 머리·어깨·허리·발끝을 짚는 박자마다 컷을 바꿔 모자, 상의, 바지, 신발을 차례로 보여 준다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-6
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 라이즈(RIIZE)
+  works:
+  - Do your dance(2026-06-15)
+  situations:
+  - 댄스 챌린지
+  - 착장 소개
+  - 패션
+  - 스포츠
+  - 브랜드 계정
+  - 업무 비하인드
+  - 능숙한 척
+  see:
+  - 춤
+  topic:
+  - 아이돌
+  - 춤
+  - 틱톡 챌린지
+  from:
+  - 라이즈
+  - RIIZE
+  find:
+  - 머리 엉덩이 어깨 발끝
+  - 안무 챌린지
+  - 포인트 안무
+  - 상황극 춤
+  - OOTD 춤
+  - 축구 안무 패러디
+  - 따라 하는 춤
+variants:
+- text: do your dance like a 모지리
+  note: 유튜브 쇼츠 제목(#RIIZE_dyd), 'like a ○○' 틀로 바보처럼 추는 상황극
+  src: https://www.youtube.com/shorts/XsOdc45xrv0
+  best: true
+  text_en: do your dance like a 모지리 (dummy)
+  note_en: 'YouTube Shorts title (#RIIZE_dyd): skit of dancing like a fool'
+- text: do your dance in 다리
+  note: 유튜브 쇼츠 제목(#RIIZE), 다리 위에서 춘 챌린지
+  src: https://www.youtube.com/shorts/ItUm8XgQiXA
+  text_en: do your dance on a bridge (다리 = both "legs" and "bridge")
+  note_en: YouTube Shorts title (#RIIZE); danced on a bridge

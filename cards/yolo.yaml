@@ -1,0 +1,135 @@
+id: yolo
+name:
+  ko: 욜로 (YOLO)
+  en: YOLO
+aliases:
+- YOLO
+- 욜로
+- 오늘살이
+- YOLO SWAG
+- YOLO jump
+- 까짓거 한 번 죽지 두 번 죽나
+- 한 번 사는 인생
+kind: line
+origin:
+  region: kr
+  source: Drake 'The Motto'(2011)로 퍼진 약어. 한국은 2014 tvN 꽃보다 청춘 이후 '욜로'로 확산
+  year: 2011
+  who: Drake
+  line: You Only Live Once
+  look: null
+  verified: web
+  src: https://namu.wiki/w/YOLO
+fetch:
+  query:
+  - 욜로 뜻 유행
+  - YOLO 유행어 한국
+  urls: []
+  local: null
+meaning: 인생은 한 번뿐이니 지금 즐기자는 말
+explain: 영어 'You Only Live Once'의 줄임말로 래퍼 드레이크의 2011년 곡 'The Motto'가 나오며 널리 퍼졌다. 국내에서는 마케팅 말로 번졌다가 지금은 한물갔다. 뒷일을
+  미뤄 두고 지르는 순간을 꾸밀 때 쓴다.
+meaning_en: '''You only live once'' — enjoy now; a now-dated buzzword.'
+emotion:
+- 흥
+- 허세
+- 후회 없음
+use_when:
+- 시험 전날인데 친구 전화에 바다 가는 버스를 탈 때
+- 통장에 삼만 원 남았는데 뷔페를 예약할 때
+- 한 번도 안 해 본 탈색을 면접 끝나자마자 지를 때
+- 퇴사 날 저녁에 바로 오토바이 면허를 접수할 때
+use_when_en:
+- When you hop on a bus to the sea the night before an exam
+- When you book a buffet with your last thirty thousand won
+- When you bleach your hair right after the interview
+- When you sign up for a motorcycle license the day you quit
+avoid:
+- 옛날 말인데 요즘 유행처럼 쓰기
+- 진지한 소비·여행 조언처럼 쓰기
+- '''욜로 하다 망했다''는 식의 일반 조언 장면'
+avoid_en:
+- Using it as a current trend without noting it's dated
+- Using it like serious spending or travel advice
+- Generic advice scenes like 'I went YOLO and went broke'
+swap:
+  keep:
+  - '''욜로'' 표기'
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2초. 지르는 순간 컷에 'YOLO' 자막만 띠로 띄운다. 일부러 옛 감성으로 쓰는 장면에만, 쓰기 전에 사용자에게 낡은 밈이라고 말한다.
+  example:
+    situation: 시험 전날 콘서트
+    text: YOLO
+    situation_en: A concert the night before an exam
+tts:
+  ok: true
+  read: '**욜로**~'
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Drake(드레이크)
+  works:
+  - The Motto(Drake, 2011)
+  - 꽃보다 청춘(tvN, 2014)
+  - 마리오 메이커(YOLO jump)
+  - 리로이 젠킨스
+  - 잭애스
+  situations:
+  - 지르기
+  - 허세
+  - 돈 쓰기
+  - 인생 즐기기
+  - 무모한 도전
+  - 여행
+  - 소비
+  - 객기
+  topic:
+  - 줄임말·신조어
+  - 돈
+  - 여행
+  from:
+  - 꽃보다 청춘
+  find:
+  - 인생은 한 번
+  - 즐기며 살자
+  - 옛날 유행어
+  - 한 번뿐인 인생
+  - 오늘을 즐겨
+  - 지른다는 말
+  - 마케팅 용어
+  - 영어 유행어
+variants:
+- text: 욜로 하다가 골로 간다
+  note: 대책 없이 욜로를 하면 위험하다는 말장난
+  src: https://namu.wiki/w/YOLO
+  best: true
+  text_en: 욜로 하다가 골로 간다 (Go YOLO and you'll go under)
+  note_en: Pun that reckless YOLO is dangerous
+- text: 'YOLO SWAG / #YOLOSWAG'
+  note: 외국에선 조롱·반어법으로 쓰는 파생어
+  src: https://namu.wiki/w/YOLO
+  use: false
+- text: YOLO jump
+  note: 마리오 메이커에서 보이지 않는 곳으로 몸을 던지는 '신뢰의 도약'
+  src: https://namu.wiki/w/YOLO
+  use: false
+- text: 까짓거 한 번 죽지 두 번 죽나? / 죽기밖에 더 하겠어?
+  note: 본래 영미권 뜻에 맞는 우리말 표현으로 제시
+  src: https://namu.wiki/w/YOLO
+  use: false

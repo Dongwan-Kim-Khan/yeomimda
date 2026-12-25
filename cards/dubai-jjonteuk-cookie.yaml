@@ -1,0 +1,187 @@
+id: dubai-jjonteuk-cookie
+name:
+  ko: 두바이 쫀득쿠키(두쫀쿠)
+  en: Dubai Chewy Cookie (Dujjonku)
+aliases:
+- 두쫀쿠
+- Dujjonku
+- 두바이 쫀득쿠키
+- 두바이 쫀득 쿠키
+- Dubai Mochi Cookie
+- DMC
+- 2세대 쫀득쿠키
+- 🧆(팔라펠 이모지로 쓰임)
+kind: line
+origin:
+  region: kr
+  source: 2025~2026년 한국 디저트 유행(카다이프와 피스타치오 스프레드를 마시멜로로 감쌈)
+  note: 2025-12 본격 유행, 2026-02 중순부터 식음.
+  year: 2025
+  who: null
+  line: 두쫀쿠
+  look: 초콜릿 외피를 자르면 초록 피스타치오 필링이 보이는 단면 영상·사진
+  verified: web
+  src: https://namu.wiki/w/%EB%91%90%EB%B0%94%EC%9D%B4%20%EC%AB%80%EB%93%9D%EC%BF%A0%ED%82%A4
+fetch:
+  query:
+  - 두바이 쫀득쿠키
+  - 두쫀쿠 밈
+  urls: []
+  local: null
+meaning: 구하기 힘들어 난리였던 두바이식 쫀득 디저트
+explain: 카다이프와 피스타치오 스프레드 속을 초콜릿 마시멜로로 감싼 한국 디저트다. 2025년 말부터 2026년 초까지 줄 서고 품절되는 열풍이 불었다가 식었다. 유행하는 것을 구하느라 애쓰거나
+  지나간 유행을 놀릴 때 쓴다.
+meaning_en: The chewy Dubai-style cookie that was once maddeningly hard to get.
+emotion:
+- 유행
+- 집착
+- 웃김
+use_when:
+- 편의점 네 곳을 돌고도 빈 진열대만 봤을 때
+- 친구가 하나를 구해 와서 반으로 자르며 생색낼 때
+- 알바하는 카페에 개점 전부터 줄이 섰을 때
+- 뒤늦게 유행을 따라가다 혼자만 아직 얘기 중일 때
+use_when_en:
+- When four stores all have empty shelves
+- When a friend scores one and makes a show of splitting it
+- When there's a line at your cafe before opening
+- When you're the only one still talking about a past craze
+avoid:
+- 유행 지난 뒤에도 '요즘 대세'처럼 소개하기
+- 남의 디저트 사진을 허락 없이 가져와 쓰기
+- '''두쫀쿠'' 약칭 없이 길게 설명하기'
+avoid_en:
+- Presenting it as 'the hot thing now' after the craze has passed
+- Using someone else's dessert photo without permission
+- Explaining it at length instead of using the short name 'dujjonku'
+swap:
+  keep:
+  - 약칭 '두쫀쿠'
+  change:
+  - 자막 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 품절 안내 컷에 2초쯤 무음으로 '두쫀쿠'를 띄우고 직접 찍은 단면 사진을 붙인다.
+  example:
+    situation: 오픈런 또 실패
+    text: 오늘도 두쫀쿠 못 삼
+    situation_en: Failed the open run again
+    text_en: Couldn't buy 두쫀쿠 (Dubai chewy cookie) again today
+tts:
+  ok: true
+  read: '**두쫀쿠**~ / 품절'
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-12
+risk:
+  level: low
+  note: 상품 사진은 직접 찍은 걸 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 장원영
+  - 김세정
+  - 안성재(두바이 딱딱 강정 에피소드)
+  - 전현무
+  - 에즈라 케이닉
+  works:
+  - 나 혼자 산다
+  - 메이플스토리
+  - 쿠키런
+  - '쿠키런: 오븐브레이크'
+  - 꼰&잼
+  - 이터널 리턴
+  - 안아줘요 동물맨션
+  - 짐승친구들
+  - 우주경찰들
+  - 빨간내복야코
+  - Time Crisis with Ezra Koenig
+  situations:
+  - 오픈런
+  - 품절
+  - 디저트
+  - 유행
+  - 비싼 가격
+  - 품귀
+  - 원조 논란
+  - DIY
+  - 배달앱
+  see:
+  - 쿠키
+  - 피스타치오
+  - 초콜릿
+  - 디저트
+  topic:
+  - 음식
+  - 쇼핑
+  - 인터넷 문화
+  from:
+  - 몬트쿠키
+  find:
+  - 초록 속 쿠키
+  - 피스타치오 디저트
+  - 구하기 어려운 쿠키
+  - 쫀득한 과자
+  - 품절 디저트
+  - 디저트 열풍
+  - 단면 자르는 영상
+  - 오픈런 쿠키
+variants:
+- text: 두쫀쿠<<MZ벽곡단 아님?
+  note: 디시 장르소설 갤러리 글 제목 — 작고 칼로리 높은 두쫀쿠를 무협 비상식량(벽곡단)에 빗댐
+  src: https://gall.dcinside.com/mgallery/board/view/?id=genrenovel&no=13411030
+  best: true
+  text_en: Isn't 두쫀쿠 (Dubai chewy cookie) just Gen MZ's 벽곡단 (martial-arts ration pill)?
+  note_en: DC genre-fiction gallery; likens it to wuxia emergency food
+- text: 두쫀쿠 김밥
+  note: 롤케이크처럼 긴 버전
+  src: https://namu.wiki/w/%EB%91%90%EB%B0%94%EC%9D%B4%20%EC%AB%80%EB%93%9D%EC%BF%A0%ED%82%A4
+  use: false
+- text: 두쫀쿠 통 대창
+  note: 크고 뚱뚱한 버전의 별명
+  src: https://namu.wiki/w/%EB%91%90%EB%B0%94%EC%9D%B4%20%EC%AB%80%EB%93%9D%EC%BF%A0%ED%82%A4
+  use: false
+- text: 대왕 두쫀쿠
+  note: 매우 크게 만든 버전
+  src: https://namu.wiki/w/%EB%91%90%EB%B0%94%EC%9D%B4%20%EC%AB%80%EB%93%9D%EC%BF%A0%ED%82%A4
+  use: false
+- text: 아쫀쿠(아몬드 쫀득쿠키)
+  note: 피스타치오 대신 아몬드 스프레드를 쓴 변형
+  src: https://namu.wiki/w/%EB%91%90%EB%B0%94%EC%9D%B4%20%EC%AB%80%EB%93%9D%EC%BF%A0%ED%82%A4
+  use: false
+- text: 두쫀모찌 / 두바이 쫀득모찌
+  note: 찹쌀떡 + 두쫀쿠 결합 상품
+  src: https://namu.wiki/w/%EB%91%90%EB%B0%94%EC%9D%B4%20%EC%AB%80%EB%93%9D%EC%BF%A0%ED%82%A4
+  use: false
+- text: 말차 두쫀쿠
+  note: 카다이프에 말차 스프레드를 섞은 변형
+  src: https://namu.wiki/w/%EB%91%90%EB%B0%94%EC%9D%B4%20%EC%AB%80%EB%93%9D%EC%BF%A0%ED%82%A4
+  use: false
+- text: 두쫀쿠 김장
+  note: 집에서 직접 두쫀쿠를 만드는 행위를 가리킴
+  src: https://namu.wiki/w/%EB%91%90%EB%B0%94%EC%9D%B4%20%EC%AB%80%EB%93%9D%EC%BF%A0%ED%82%A4
+  use: false
+- text: 유쫀쿠
+  note: 메이플스토리 기어드락 스토리 속 유피테르 모습에서 생긴 별명
+  src: https://namu.wiki/w/%EB%91%90%EB%B0%94%EC%9D%B4%20%EC%AB%80%EB%93%9D%EC%BF%A0%ED%82%A4
+  use: false
+- text: 두바이 딱딱 강정
+  note: '안성재의 두쫀쿠 관련 에피소드 패러디(동물맨션·쿠키런: 오븐브레이크 등에서 활용)'
+  src: https://namu.wiki/w/%EB%91%90%EB%B0%94%EC%9D%B4%20%EC%AB%80%EB%93%9D%EC%BF%A0%ED%82%A4
+  use: false
+- text: 아직도쫀쿠타령하는거너네밖에없어!!!!!!!!!!!!
+  note: 디시 AI 활용 갤러리 글 제목 — 유행 끝난 두쫀쿠를 아직 말하는 사람들을 놀림
+  src: https://gall.dcinside.com/mgallery/board/view/?id=ai_utilize&no=264381
+  text_en: You guys are the only ones still going on about 쫀쿠 (the chewy cookie)!!!!
+  note_en: 'DC AI gallery title: teasing people still on the dead trend'
+- text: 마라탕 두쫀쿠만 매일 먹어야 하면
+  note: 디시 갤러리 글 제목 — 유행 음식 둘을 묶어 밸런스 질문
+  src: https://gall.dcinside.com/mgallery/board/view/?id=billboard&no=4974314
+  text_en: If you had to eat only malatang and 두쫀쿠 (Dubai chewy cookies) every day
+  note_en: DC Inside board title — a "would you rather" with two fads

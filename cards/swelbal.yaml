@@ -1,0 +1,112 @@
+id: swelbal
+name:
+  ko: 스라밸
+  en: Swelbal (study and life balance)
+aliases:
+- 스터디 앤 라이프 밸런스
+- Study and Life Balance
+kind: line
+origin:
+  region: kr
+  source: ‘워라밸’에서 파생된 언론·교육 신조어
+  year: null
+  who: 학생·교육계
+  line: 스라밸
+  look: (말뿐인 신조어)
+  verified: web
+  src: https://namu.wiki/w/%EC%9B%8C%EB%9D%BC%EB%B0%B8
+  src2: https://www.joongang.co.kr/article/23325462
+fetch:
+  query:
+  - 스라밸 뜻
+  - 스터디 앤 라이프 밸런스
+  urls: []
+  local: null
+meaning: 공부와 휴식·여가의 균형을 뜻하는 '워라밸' 파생어
+explain: 직장인의 '워라밸(일과 삶의 균형)'을 본뜬 '스터디 앤 라이프 밸런스'의 줄임말이다. 2018년 무렵 신문 칼럼에 등장했고, 드라마 〈SKY 캐슬〉 때는 학생의 공부와 쉼의 균형을 말하며
+  언급됐다. 공부만 하지 않고 쉼과 취미도 챙기겠다고 할 때 쓴다.
+meaning_en: Derived from 'work-life balance,' referring to keeping study and personal rest in healthy balance.
+emotion:
+- 균형
+- 휴식
+- 희망
+- 공감
+use_when:
+- 기말고사 기간에도 밤 10시 이후에는 무조건 책상을 접을 때
+- 도서관에서 3시간 집중한 뒤 1시간은 좋아하는 러닝을 뛰러 나갈 때
+- 방학 때 학원 숙제만 하지 않고 친구들과 여행 하루를 꼭 끼워 넣을 때
+- 공시 준비 중에 일주일에 반나절은 죄책감 없이 게임을 켤 때
+use_when_en:
+- Closing the desk firmly at 10 p.m. even during finals week
+- Going for a one-hour run after three focused hours at the library
+- Scheduling one day trip with friends amidst holiday cram-school work
+- Allowing half a guilt-free day for gaming while prepping for civil service exams
+avoid:
+- 과도한 밤샘 공부를 미화하는 수험 브이로그 제목
+- 쉬는 학생을 게으르다고 꾸짖는 설교형 자막
+avoid_en:
+- Titles glorifying unhealthy all-night cramming
+- Preachy captions scolding students for taking a break
+swap:
+  keep:
+  - '''스라밸'' 줄임말'
+  change:
+  - 공부 뒤 챙기는 휴식·취미
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 공부 타임랩스와 휴식 장면을 반반으로 이어 붙이며 전환 지점에 띄운다.
+  example:
+    situation: 도서관에서 과제 끝내자마자 헬스장으로 향할 때
+    text: 오늘도 스라밸 달성
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2018'
+risk:
+  level: low
+  note: 일상에서 쓰는 파생 신조어라 저작권 문제 없이 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - SKY 캐슬
+  situations:
+  - 시험
+  - 공부
+  - 휴식
+  - 균형
+  see:
+  - 자막
+  - 텍스트
+  topic:
+  - 줄임말·신조어
+  - 학교
+  - 시험
+  from:
+  - 뉴스
+  find:
+  - 학생판 워라밸
+  - 공부와 삶의 균형 줄임말
+  - 스터디 라이프 밸런스
+  - SKY 캐슬 때 자주 나온 말
+variants:
+- text: '"우리도 ''스라밸'' 지키고 싶어요"…중학생들이 본 SKY캐슬'
+  note: 2019년 중앙일보 기사 제목
+  src: https://www.joongang.co.kr/article/23325462
+  text_en: '"We want ''study-life balance'' too"… Middle schoolers on SKY Castle'
+  note_en: 2019 JoongAng Ilbo article headline
+- text: '[횡설수설/고미석]‘스라밸’을 찾아서'
+  note: 2018년 동아일보 칼럼 제목
+  src: https://www.donga.com/news/Opinion/article/all/20180517/90116458/1
+  text_en: In search of 'study-life balance'
+  note_en: 2018 Dong-A Ilbo column headline

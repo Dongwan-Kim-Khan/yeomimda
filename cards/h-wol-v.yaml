@@ -1,0 +1,99 @@
+id: h-wol-v
+name:
+  ko: H워얼V
+  en: H-wol-V (Upside-down 'Saranghae')
+aliases:
+- 에이치워얼브이
+kind: line
+origin:
+  region: kr
+  source: 온라인 커뮤니티·SNS (뒤집어 읽는 신조어)
+  year: null
+  who: null
+  line: H워얼V
+  look: 영문자 H와 V 사이에 한글 '워얼'을 끼워 넣어 180도 거꾸로 돌려 보게 만든 표기
+  verified: web
+  src: https://namu.wiki/w/H%EC%9B%8C%EC%96%BCV
+  src2: https://www.segye.com/newsView/20180906003976
+fetch:
+  query:
+  - H워얼V 사랑해
+  urls: []
+  local: null
+meaning: 180도 뒤집어 보면 '사랑해'가 되는 글자 장난
+explain: 영문자 H와 V, 한글 '워얼'을 나란히 적은 뒤 화면이나 종이를 거꾸로 돌려 자모를 다시 엮으면 '사랑해'가 되는 말장난이다. 2018년 무렵 SNS와 커뮤니티에서 화제가 됐고, '폭풍눈물'을
+  뒤집은 '롬곡옾눞'과 같은 방식이다. 고백이나 애정 표현을 쑥스럽지 않게 장난으로 건넬 때 쓴다.
+meaning_en: A playful text puzzle using Latin letters and Hangul that spells 'saranghae' (I love you) when flipped
+  180 degrees.
+emotion:
+- 수줍음
+- 장난
+- 애정
+use_when:
+- 친구 단톡방이나 생일 축하 카드에 쑥스럽지 않게 마음을 적을 때
+- 연인에게 갑자기 퀴즈처럼 짧은 애정 문자를 보낼 때
+- 알바 동료가 간식을 챙겨 줘서 가볍게 고마움을 전할 때
+- 가족 메신저에 장난스럽게 사랑한다는 말을 숨겨 보낼 때
+use_when_en:
+- Writing a shy, playful thank-you inside a group chat or birthday card
+- Sending a mini puzzle message of affection to a partner
+- Jokingly thanking a coworker who brought snacks during a shift
+- Slipping a hidden 'I love you' into a family chat
+avoid:
+- 진심을 차분하게 전해야 하는 공식 편지나 사과문
+- 나이가 많거나 맥락을 모르는 상사에게 보내는 업무 연락
+avoid_en:
+- Formal letters or apologies needing sincere plain wording
+- Work messages to managers unfamiliar with internet slang
+swap:
+  keep:
+  - H워얼V 철자 그대로
+  change:
+  - 앞뒤에 붙는 상황이나 꾸밈말
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 화면에서 글자를 180도 회전시키는 짧은 효과를 붙이면 모르는 사람도 바로 이해한다.
+  example:
+    situation: 야근 중인 친구에게 커피 기프티콘을 보낼 때
+    text: 오늘도 고생 많았다 H워얼V
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2018-09
+risk:
+  level: low
+  note: 문자 배열을 이용한 말장난이라 별다른 권리 문제가 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 고백
+  - 장난
+  - 문자 놀이
+  - 애정 표현
+  see:
+  - 영문 혼합 글자
+  - 거꾸로 읽기
+  - 채팅 화면
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 연애
+  - 스마트폰·메신저
+  from:
+  - 온라인 커뮤니티·SNS
+  find:
+  - 뒤집으면 사랑해
+  - 거꾸로 읽는 사랑해
+  - 에이치 워얼 브이
+  - 롬곡옾눞 비슷한 말

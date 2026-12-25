@@ -1,0 +1,154 @@
+id: boiler-abeonim
+name:
+  ko: 여보 아버님 댁에 보일러 놔드려야겠어요
+  en: null
+aliases:
+- 경동보일러 광고
+- 아버님 댁에 ~ 놔 드려야겠어요
+- 아버님 댁에 놔 드려야겠어요
+- 아버님 댁에 보일러
+kind: line
+origin:
+  region: kr
+  source: 경동보일러(現 경동나비엔) CF(1991~)
+  year: 1991
+  who: 며느리 나레이터
+  line: 여보, 아버님 댁에 보일러 놔드려야겠어요.
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EC%97%AC%EB%B3%B4%21%20%EC%95%84%EB%B2%84%EB%8B%98%20%EB%8C%81%EC%97%90%20%EB%B3%B4%EC%9D%BC%EB%9F%AC%20%EB%86%93%EC%95%84%20%EB%93%9C%EB%A0%A4%EC%95%BC%EA%B2%A0%EC%96%B4%EC%9A%94.
+  src2: null
+fetch:
+  query:
+  - 경동보일러 광고 아버님 댁에 보일러
+  urls:
+  - url: https://www.youtube.com/watch?v=A4Wqo-jy9HQ
+    start: '0:25.2'
+    end: '0:28.5'
+    note: 검은 배경 위 흰 자막 '여보, 아버님댁에 보일러 놔드려야겠어요'가 뜨는 엔딩 카피 장면(0:23~0:29).
+  local: null
+meaning: 걱정스러운 톤으로 마무리하는 광고 문구
+explain: 경동보일러 광고에서 며느리 나레이터가 한 말 '여보, 아버님 댁에 보일러 놔드려야겠어요.' 걱정스러운 말투를 따라 해 추운 장면이나 부모님 걱정 개그에 쓴다.
+meaning_en: '"Honey, we should install a boiler at your father''s house" — an ad line ending on a worried tone.'
+emotion:
+- 걱정
+- 익살
+use_when:
+- 추운 장면에서 패러디
+- 부모님 걱정 개그
+- 겨울에 난방이 약한 기숙사 방을 보고 걱정할 때
+- 에어컨 없는 친구 집을 보고 한 대 놔 줘야겠다고 농담할 때
+- 할머니 댁 보일러가 낡았다는 걸 알고 걱정할 때
+use_when_en:
+- Parody in cold scenes
+- Jokes about worrying for your parents
+- When you worry about a dorm room with weak heating in winter
+- When you joke that a friend's place without AC needs one installed
+- When you notice grandma's boiler is old and worry
+avoid:
+- 진짜 부모님 걱정·어려운 형편을 놀리는 데 쓰기
+- 문장 틀('~댁에 ○○ 놔드려야겠어요')을 깨고 길게 늘이기
+- 광고 원본 영상을 그대로 쓰기(문구만 쓴다)
+avoid_en:
+- Using it to mock real worry about parents or money trouble
+- Breaking the sentence frame and stretching it out
+- Using the original ad footage as is (use the line only)
+swap:
+  keep:
+  - 문장 형식
+  change:
+  - '"~댁에 ○○ 놔드려야겠어요" 대상'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 추운 장면이나 고장 난 물건 컷 위에 걱정스러운 톤의 한 줄 자막으로 올린다.
+  example:
+    situation: 부모님 폰에 AI 깔아 드리기
+    text: 여보, 아버님 댁에 AI 놔드려야겠어요.
+    situation_en: Installing AI on my parents' phones
+    text_en: Honey, we should set up AI at your father's house.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 광고 원본 영상에는 저작권이 있고, 문구만 쓰면 괜찮아요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 윤석태(감독)
+  - 이경규(일밤 시네마 천국 패러디)
+  - 김준현(네가지 패러디)
+  works:
+  - 경동보일러 CF(1991)
+  - 경동나비엔
+  - 개그콘서트 네가지
+  - 오뚜기 진짬뽕 광고
+  situations:
+  - 걱정
+  - 효도
+  - 필요한 물건
+  - 발열
+  - 부모님
+  - 겨울
+  - 광고 패러디
+  - 추천
+  see:
+  - 보일러
+  - 아버님
+  - 부부
+  topic:
+  - 광고
+  - 가족
+  - 말투·대사
+  from:
+  - 경동보일러
+  - 개그콘서트
+  find:
+  - 아버님 댁에 놔드리자
+  - 옛날 광고 대사
+  - 보일러 광고
+  - 효도 광고
+  - 걱정스러운 말투 광고
+  - 여보 하는 광고
+variants:
+- text: 보일러 댁에 아버님 놔 드려야겠어요
+  note: 가장 흔한 말장난 형태
+  src: https://namu.wiki/w/%EC%97%AC%EB%B3%B4!%20%EC%95%84%EB%B2%84%EB%8B%98%20%EB%8C%81%EC%97%90%20%EB%B3%B4%EC%9D%BC%EB%9F%AC%20%EB%86%93%EC%95%84%20%EB%93%9C%EB%A0%A4%EC%95%BC%EA%B2%A0%EC%96%B4%EC%9A%94.
+  text_en: We should install your father at the boiler's house (words swapped)
+  note_en: Most common wordplay form (source 2)
+- text: 아버님 댁에 프레스캇 놔 드려야겠어요
+  note: 2000년대 중반 PC 커뮤니티에서 발열 심한 CPU를 비꼬는 패러디
+  src: https://namu.wiki/w/%EC%97%AC%EB%B3%B4!%20%EC%95%84%EB%B2%84%EB%8B%98%20%EB%8C%81%EC%97%90%20%EB%B3%B4%EC%9D%BC%EB%9F%AC%20%EB%86%93%EC%95%84%20%EB%93%9C%EB%A0%A4%EC%95%BC%EA%B2%A0%EC%96%B4%EC%9A%94.
+  best: true
+  text_en: We should install a Prescott at Father's house
+  note_en: mid-2000s PC forum parody mocking a hot-running CPU
+- text: 아버님 댁에 진짬뽕 놔 드려야겠어요
+  note: 오뚜기 진짬뽕 광고에서 그대로 패러디
+  src: https://namu.wiki/w/%EC%97%AC%EB%B3%B4!%20%EC%95%84%EB%B2%84%EB%8B%98%20%EB%8C%81%EC%97%90%20%EB%B3%B4%EC%9D%BC%EB%9F%AC%20%EB%86%93%EC%95%84%20%EB%93%9C%EB%A0%A4%EC%95%BC%EA%B2%A0%EC%96%B4%EC%9A%94.
+  text_en: We should get Father's house some Jin Jjamppong (instant noodles)
+  note_en: Parodied as-is in an Ottogi Jin Jjamppong ad
+- text: 아버님 댁에 김준현 하나 놔드려야겠어요
+  note: 개콘 네가지 김준현 패러디
+  src: https://namu.wiki/w/%EC%97%AC%EB%B3%B4!%20%EC%95%84%EB%B2%84%EB%8B%98%20%EB%8C%81%EC%97%90%20%EB%B3%B4%EC%9D%BC%EB%9F%AC%20%EB%86%93%EC%95%84%20%EB%93%9C%EB%A0%A4%EC%95%BC%EA%B2%A0%EC%96%B4%EC%9A%94.
+  text_en: I should install a Kim Jun-hyun at Father's house
+  note_en: Gag Concert 'Four Things' Kim Jun-hyun parody
+- text: 부모님 폰에 앱 좀 놔 드려야겠어요
+  note: 구글 플레이스토어 어버이날 배너
+  src: https://namu.wiki/w/%EC%97%AC%EB%B3%B4!%20%EC%95%84%EB%B2%84%EB%8B%98%20%EB%8C%81%EC%97%90%20%EB%B3%B4%EC%9D%BC%EB%9F%AC%20%EB%86%93%EC%95%84%20%EB%93%9C%EB%A0%A4%EC%95%BC%EA%B2%A0%EC%96%B4%EC%9A%94.
+  text_en: We should install some apps on our parents' phones
+  note_en: Google Play Store Parents' Day banner (source 2)
+- text: 아버님 방에 포톤 캐논 좀 깔아드려야겠어요
+  note: 스타크래프트 배틀넷 방제로 쓰인 예
+  src: https://namu.wiki/w/%EC%97%AC%EB%B3%B4!%20%EC%95%84%EB%B2%84%EB%8B%98%20%EB%8C%81%EC%97%90%20%EB%B3%B4%EC%9D%BC%EB%9F%AC%20%EB%86%93%EC%95%84%20%EB%93%9C%EB%A0%A4%EC%95%BC%EA%B2%A0%EC%96%B4%EC%9A%94.
+  text_en: We should lay some Photon Cannons in Father's room
+  note_en: used as a StarCraft Battle.net room title

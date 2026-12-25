@@ -1,0 +1,163 @@
+id: yeonjina
+name:
+  ko: 연진아
+  en: Yeonjin-a
+aliases:
+- 멋지다 연진아
+- 연진아 밈
+- 동은 밈
+- 힘내는 거 너무 지겹다 연진아
+- 그리운 연진에게
+- 연진아?
+- 더 글로리 연진아
+kind: line
+origin:
+  region: kr
+  source: 더 글로리 (넷플릭스)
+  year: 2022
+  who: 문동은 (송혜교)
+  line: OO했어, 연진아.
+  look: null
+  verified: checked
+  src: https://maily.so/trendaword/posts/400adff6
+fetch:
+  query:
+  - 더 글로리 연진아 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=1z8DF2V5dQc
+    start: '1:07.5'
+    end: '1:12.0'
+    note: 'Netflix Korea 넷플릭스 코리아(공식) — ''더 글로리 스페셜 영상: 그리운 연진에게''. 문동은(송혜교)의 나레이션이 공식 한글 자막과 함께 나오고, 0:59.5~1:03.5에도
+      연진을 부르는 대사가 수록됨.'
+  local: null
+meaning: 문장 끝에 '연진아'를 붙이는 동은 말투
+explain: 〈더 글로리〉에서 문동은이 하던 'OO했어, 연진아.' 말투로, 문장 끝에 '연진아'를 붙인다. 일상 보고를 장난스럽게 이 말투로 할 때 쓴다.
+meaning_en: Ending sentences with 'Yeonjin-ah', copying Dong-eun's revenge speech in The Glory.
+emotion:
+- 비꼼
+- 집요
+use_when:
+- 일상 보고 패러디
+- 브랜드 멘트
+- 룸메에게 설거지 했다고 일부러 집요하게 보고할 때
+- 과제 제출했다고 하나하나 알려 주는 장난을 칠 때
+- 친구에게 오늘 밥 먹었다고 말끝마다 이름을 붙일 때
+use_when_en:
+- Parody of everyday updates
+- Brand copy lines
+- When you pointedly report to a roommate that you did the dishes
+- When you jokingly report each little thing you finished
+- When you tack a name at the end of every daily update to a friend
+avoid:
+- 실제 인물에게 쓰기(드라마 대사 연상)
+- 학교폭력 장면과 엮어 쓰기
+- 말끝에 '연진아'를 빼고 쓰기
+avoid_en:
+- Saying it to real people (it recalls the drama line)
+- Tying it to school violence scenes
+- Leaving off the 'Yeonjin-ah' at the end of the sentence
+swap:
+  keep:
+  - 말끝 연진아
+  change:
+  - 내용
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 일상 보고 컷 끝에 'OO했어, 연진아.'를 박에 맞춰 얹는다. 무음.
+  example:
+    situation: 시험 끝나고 친구에게
+    text: 나 다 찍었어, 연진아.
+    situation_en: To a friend after the exam
+    text_en: I guessed on all of it, Yeonjin-ah.
+tts:
+  ok: true
+  read: OO했어, / **연진아**~
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2023-01
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 문동은(송혜교)
+  - 박연진(임지연)
+  works:
+  - 더 글로리
+  situations:
+  - 말끝 붙이기
+  - 출근
+  - 복수
+  - 일상 문장
+  - 반전
+  - 제목 낚시
+  - 연휴
+  - 넷플릭스
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 더 글로리
+  find:
+  - 연진아 말투
+  - 문장 끝에 이름
+  - 드라마 대사
+  - 복수 드라마
+  - 박연진
+  - 여정 말투
+  - 대사 따라하기
+  - 악역 이름 부르기
+variants:
+- text: 오늘 목요일이야. 난 벌써 출근을 했어, 연진아.
+  note: 뉴스레터 트렌드어워드에 실린 예(평서문 끝에 '연진아')
+  src: https://maily.so/trendaword/posts/400adff6
+  best: true
+  text_en: It's Thursday today. I've already come to work, Yeonjin-ah.
+  note_en: Trend A Word usage ('Yeonjin-ah' after a plain sentence)
+- text: 힘내는 거 너무 지겹다, 연진아.
+  note: 뉴스레터 트렌드어워드에 실린 예
+  src: https://maily.so/trendaword/posts/400adff6
+  text_en: I'm so tired of staying strong, Yeonjin.
+  note_en: Usage example from Trend A Word
+- text: 넷플릭스 1등 했어, 연진아
+  note: 머니투데이 기사 제목 사례(레터 인용)
+  src: https://maily.so/trendaword/posts/400adff6
+  text_en: 'I hit #1 on Netflix, 연진아 (Yeonjin-ah)'
+  note_en: Money Today headline example (quoted in a newsletter)
+- text: 오랜만에 편지를 썼어, 연진아
+  note: madtimes 애플 캠페인 글 제목 사례(레터 인용)
+  src: https://maily.so/trendaword/posts/400adff6
+  text_en: I wrote you a letter after a long time, 연진아 (Yeonjin)
+  note_en: Madtimes article title on an Apple campaign (via newsletter)
+- text: 사이다 마라 맛 기대한다 연진아.
+  note: 파트2 공개 앞두고 쓰인 문장(레터)
+  src: https://maily.so/trendaword/posts/400adff6
+  text_en: Looking forward to a satisfying, spicy-mala taste, Yeonjin-ah.
+  note_en: sentence used ahead of Part 2's release (newsletter)
+- text: 내일 다들 연차 쓴데 연진아. 나는 출근인데...
+  note: 레터 예시
+  src: https://maily.so/trendaword/posts/400adff6
+  text_en: Everyone's taking leave tomorrow, Yeonjin. But I'm going to work...
+  note_en: Example from the newsletter
+- text: DAY 13. 나 폭식했어 연진아
+  note: 다이어트 기록 쇼츠 제목
+  src: https://www.youtube.com/shorts/XXldSk9lKpk
+  text_en: DAY 13. I binge-ate, 연진아 (Yeonjin-ah)
+  note_en: Diet log Shorts title
+- text: 연진아 난 고데기 대신 구르프를 말았어
+  note: 머리 손질 쇼츠 제목 앞부분
+  src: https://www.youtube.com/shorts/tJqJeUWQeig
+  text_en: 연진아 (Yeonjin), I put in hair rollers instead of a curling iron
+  note_en: Start of a hairstyling Shorts title
+- text: 냉장고 파먹기 브이로그에 온 걸 환영해 연진아
+  note: 브이로그 제목
+  src: https://www.youtube.com/watch?v=aUXP5QFT3r0
+  text_en: Welcome to my clear-out-the-fridge vlog, Yeonjin-ah
+  note_en: vlog title

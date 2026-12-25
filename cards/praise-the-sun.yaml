@@ -1,0 +1,114 @@
+id: praise-the-sun
+name:
+  ko: 태양 만세!
+  en: Praise the Sun!
+aliases:
+- Praise the Sun
+- 태양을 찬미하다
+- 아스토라의 솔라
+kind: format
+origin:
+  region: global
+  source: 다크 소울 (Dark Souls)
+  year: 2011
+  who: 아스토라의 솔라
+  line: 태양 만세! (Praise the sun!)
+  look: 두 발을 모으고 양팔을 하늘 쪽으로 Y자 모양으로 쭉 뻗어 올리는 자세
+  verified: checked
+  src: https://namu.wiki/w/%ED%83%9C%EC%96%91%20%EB%A7%8C%EC%84%B8
+  src2: https://knowyourmeme.com/memes/solaire-of-astora
+fetch:
+  query:
+  - 다크 소울 솔라 태양 만세
+  - Dark Souls Praise the Sun gesture
+  urls:
+  - url: https://www.youtube.com/watch?v=v7pAcB-MX_c
+    start: '0:00.7'
+    end: '0:04.2'
+    note: 햇살 아래 아스토라의 솔라가 양팔을 Y자로 들어 태양 만세 자세를 취하는 장면
+  local: null
+meaning: 어려운 순간에 낙천적으로 외치는 태양 찬미 포즈
+explain: 게임 〈다크 소울〉의 NPC 아스토라의 솔라가 소환될 때 취하는 제스처에서 온 밈이다. 정식 이름은 '태양을 찬미하다'이며, 게임 속에서 이 자세를 취하며 대사를 외치지는 않지만 유저들이
+  Y자 포즈와 이모티콘 \[T]/로 굳혔다. 고난을 넘기거나 기쁜 순간, 날씨가 좋을 때 유쾌하게 외칠 때 쓴다.
+meaning_en: An iconic Y-shaped victory gesture from Dark Souls popularized by Solaire of Astora, used to celebrate
+  small wins or greet good sunlight.
+emotion:
+- 기쁨
+- 낙천
+- 경외
+- 웃김
+use_when:
+- 밤새 막히던 버그나 과제를 겨우 해결했을 때
+- 장마가 끝나고 며칠 만에 쨍한 햇빛이 비칠 때
+- 협동 게임에서 팀원이 결정적인 타이밍에 구해 줬을 때
+- 시험 끝나고 학교 정문 밖으로 처음 걸어 나올 때
+- 팀플 발표가 큰 실수 없이 끝났을 때
+use_when_en:
+- When you finally fix a bug or assignment that stalled you all night
+- When bright sunlight breaks through after days of heavy rain
+- When a teammate saves you at the clutch moment in a co-op game
+- When you step outside the campus gate right after your last exam
+- When a group presentation wraps up without any hiccups
+avoid:
+- 화재·폭염 피해 같은 심각한 재난 소식
+- 게임 화면을 허락 없이 상업 광고에 쓰기
+avoid_en:
+- Serious disaster news such as heatwave casualties or fires
+- Using game footage in commercial ads without permission
+swap:
+  keep:
+  - 양팔을 Y자로 올린 자세
+  - 태양 만세! / Praise the Sun! 문구
+  change:
+  - 외치는 상황
+  - 합성하는 캐릭터나 사진
+edit:
+  layout: full
+  sec: 3.5
+  audio: none
+  note: Y자 만세 동작을 2~3초쯤 보여 주고, 자막에 \[T]/ 이모티콘을 같이 띄워 주면 잘 읽힌다.
+  example:
+    situation: 전공 시험 마지막 과목까지 끝내고 정문을 나올 때
+    text: 태양 만세! \[T]/
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 게임 화면과 캐릭터는 제작사와 배급사에 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 아스토라의 솔라
+  works:
+  - 다크 소울
+  situations:
+  - 성공
+  - 해방감
+  - 협동
+  - 맑은 날
+  see:
+  - 갑옷 기사
+  - 두 팔 만세
+  - 금빛 빛남
+  - Y자 포즈
+  topic:
+  - 게임
+  - 영어권 밈
+  - 말투·대사
+  - 표정 짤
+  from:
+  - 다크 소울
+  find:
+  - 두 팔 Y자로 든 기사
+  - 태양 포즈 게임 짤
+  - \[T]/ 뜻
+  - 금색 기사 만세 자세
+  - 소울 시리즈 인사 포즈

@@ -1,0 +1,134 @@
+id: hard-to-swallow-pills
+name:
+  ko: 삼키기 힘든 알약
+  en: Hard to Swallow Pills
+aliases:
+- 뼈 때리는 알약
+- 불편한 진실 알약
+- Hard Pills to Swallow
+kind: image
+origin:
+  region: global
+  source: WikiHow 문서 삽화 (2017) → 2018 Reddit 밈화
+  year: 2018
+  who: 알약통을 읽는 손과 알약
+  line: Hard to swallow pills
+  look: 위 칸엔 'Hard to Swallow Pills' 약병을 보는 손, 아래 칸엔 손바닥 위 알약들(진실 문구 자리)이 있는 2단 WikiHow 일러스트.
+  verified: web
+  src: https://knowyourmeme.com/memes/hard-to-swallow-pills
+  src2: https://imgflip.com/meme/Hard-To-Swallow-Pills
+fetch:
+  query:
+  - Hard to Swallow Pills template
+  - 삼키기 힘든 알약 짤
+  urls:
+  - url: https://imgflip.com/meme/Hard-To-Swallow-Pills
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/271ps6.jpg
+  page: https://imgflip.com/meme/Hard-To-Swallow-Pills
+  file: cache/_templates/hard-to-swallow-pills.jpg
+  size:
+  - 680
+  - 979
+  blank: true
+  animated: false
+  boxes:
+  - name: 듣기 싫은 팩트
+    x: 0.06
+    y: 0.515
+    w: 0.88
+    h: 0.165
+    style: dark
+    align: center
+    valign: middle
+  caption: null
+  note: 위 약병에 'Hard to swallow pills'가 적혀 있고 아래 손바닥 위 여백이 비어 있는 표준 빈 틀.
+meaning: 맞는 말이라 더 쓰라린 현실을 콕 집어 주는 짤
+explain: 2017년 WikiHow 문서 삽화가 2018년 레딧에서 밈이 된 두 칸짜리 그림이다. 약병을 든 손 아래, 손바닥의 알약 자리에 인정하기 싫은 사실을 적는다. 부정하고 싶지만 틀린 데가
+  없는 말을 던질 때 쓴다.
+meaning_en: An uncomfortable truth you don't want to admit but can't deny
+emotion:
+- 현실직시
+- 팩폭
+- 씁쓸함
+- 공감
+use_when:
+- 벼락치기한다던 친구에게 작년에도 그 말을 했다고 알려 줄 때
+- 알바비가 모이지 않는 이유가 배달 앱이라는 걸 깨달았을 때
+- 게임에서 지는 게 팀 탓이 아니라 내 실력 탓임을 인정해야 할 때
+- 방이 안 치워지는 건 수납장이 아니라 내 손 때문일 때
+use_when_en:
+- When you remind a friend they promised to cram last year too
+- When you realize delivery apps are why your pay never adds up
+- When you have to admit the losses are your skill, not your team
+- When the messy room is your fault, not the lack of shelves
+avoid: []
+swap:
+  keep:
+  - 약병 라벨과 손바닥 위 알약 구도
+  change:
+  - 아래 칸 손바닥/알약 위 불편한 진실 텍스트
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 변명하는 컷 뒤에 두 칸 짤을 띄우고, 약병 칸을 먼저 보여 준 다음 알약 칸에 팩트 한 줄을 크게 올린다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: WikiHow 일러스트라 출처를 적어 주세요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 진실은 삼키기 힘든 알약이니라
+  note: 디시 군사 애니 갤 글 제목, 인정하기 싫은 사실을 말하며 밈 문구를 한국어로 옮겨 씀
+  src: https://gall.dcinside.com/mgallery/board/view/?id=military_anime&no=437600
+  best: true
+  text_en: Truth is a hard-to-swallow pill
+  note_en: DC military anime gallery title; meme phrase put in Korean
+- text: Incognito does not save you from the FBI.
+  note: r/meirl 알약 라벨 예(4,400점)
+  src: https://knowyourmeme.com/memes/hard-to-swallow-pills
+  note_en: r/meirl pill-label example (4,400 points)
+- text: Most people you met in elementary school won't remember you 20 years from now
+  note: imgflip 대표 짤의 알약 글자
+  src: https://imgflip.com/i/7g12a6
+  note_en: imgflip top meme pill text
+- text: 오싹오싹 삼키기 힘든 알약..jpg
+  note: 디시 싱글벙글 갤 글 제목, 밈 이름을 글자 그대로(진짜 큰 알약) 받아친 말장난
+  src: https://gall.dcinside.com/mgallery/board/view/?id=singlebungle1472&no=781195
+  text_en: Spooky hard-to-swallow pills..jpg
+  note_en: DC title; pun taking the meme name literally (a huge pill)
+labels:
+  see:
+  - 약
+  - 알약
+  - 약병
+  - 손
+  topic:
+  - 영어권 밈
+  - 인터넷 문화
+  from:
+  - 위키하우
+  find:
+  - 삼키기 힘든 알약
+  - 불편한 진실 약
+  - 팩트 폭력
+  - 뼈 때리는 말
+  - 알약 손바닥 짤
+  - 듣기 싫은 현실
+  - 인정할 수밖에 없는 말
+  - 약병 든 손

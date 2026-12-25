@@ -1,0 +1,117 @@
+id: tto-dangsinimnikka
+name:
+  ko: 또 당신입니까
+  en: You Again, GOAT
+aliases:
+- 또 당신입니까, GOAT
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 해외축구 갤러리·커뮤니티 GOAT 드립
+  year: 2022
+  who: null
+  line: 또 당신입니까, GOAT
+  look: 압도적인 인물이나 사건이 또 등장했을 때 과장되게 경배하며 붙이는 댓글·자막
+  verified: web
+  src: https://namu.wiki/w/%EA%B3%A0%ED%8A%B8%20%EB%93%9C%EB%A6%BD
+  src2: https://gogumafarm.kr/%ED%8A%B8%EB%A0%8C%EB%93%9C%EA%B0%80-%EB%B0%94%EB%80%8C%EC%96%B4%EB%8F%84-%EC%82%B4%EC%95%84%EB%82%A8%EC%9D%80-%EA%B3%A0%EC%A0%84-%EC%9D%B8%EA%B8%B0-%EB%B0%88-%EC%B4%9D%EC%A0%95%EB%A6%AC-%EC%9D%B4/
+fetch:
+  query:
+  - 또 당신입니까 GOAT
+  - 또 당신입니까 대상혁
+  urls: []
+  local: null
+meaning: 또다시 등장해 판을 흔든 대상에게 보내는 과장된 감탄·반어적 찬사
+explain: 영어권의 GOAT(역대 최고) 칭송이 2022년 해외축구 갤러리로 들어오며 생긴 드립이다. 호날두를 두고 '또 당신입니까, GOAT'라고 하던 말이 그해 월드컵 한국전 때 자주 쓰였고
+  다른 선수에게도 번졌다. 대단한 사람이 또 해냈을 때 쓴다.
+meaning_en: An exaggerated shout of awe (or playful sarcasm) when the same dominant figure shows up and steals the
+  spotlight again.
+emotion:
+- 감탄
+- 과장 찬양
+- 유쾌한 반어
+use_when:
+- 시험 때마다 전과목 만점을 받아 오는 동기 이름을 성적표에서 또 봤을 때
+- 게임만 하면 이기는 선배가 이번 판도 1등을 했을 때
+- 팀 프로젝트 마감 직전에 늘 막힌 코드를 해결해 주는 팀원이 또 등판했을 때
+- 같은 친구가 단톡방에 또 기발한 짤이나 정보 링크를 풀어 놓았을 때
+use_when_en:
+- When the same classmate tops every exam ranking again
+- When the senior who always wins takes this round too
+- When the teammate who always fixes broken code rescues the deadline again
+- When the same friend drops another clutch link or meme in the group chat
+avoid:
+- 정치인이나 고인에게 붙여 비꼬기
+- 반어적인 칭찬으로 특정 일반인을 괴롭히기
+avoid_en:
+- Sarcastically aiming it at politicians or deceased people
+- Using sarcastic praise to harass a private individual
+swap:
+  keep:
+  - '"또 당신입니까" 도입 + 대상 칭호(GOAT 등)'
+  change:
+  - 호칭·이름·찬양 이유
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 주인공이 다시 등장하는 컷 위에 진지한 굵은 자막으로 1.5~2초 띄운다.
+  example:
+    situation: 강의실 프린터 고장 날 때마다 고쳐 주는 동기가 또 왔을 때
+    text: 또 당신입니까, GOAT…
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2022-12
+risk:
+  level: low
+  note: 말뿐인 유행어라 저작권 부담은 낮지만, 선수 얼굴이나 경기 영상을 붙이면 초상권·중계권에 걸려요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 크리스티아누 호날두
+  - 페이커
+  works:
+  - 리그 오브 레전드
+  - 해외축구
+  situations:
+  - 찬양
+  - 재등장
+  - 압도
+  - 캐리
+  - 반어
+  see:
+  - 자막
+  - 댓글
+  - 감탄
+  topic:
+  - 스포츠
+  - 게임
+  - 말투·대사
+  - 축구
+  from:
+  - 해외축구 갤러리
+  - 디시인사이드
+  find:
+  - 또 해낸 레전드 감탄
+  - GOAT 또 당신입니까
+  - 호날두 월드컵 한국전 드립
+  - 억지로 찬양하는 반어 멘트
+variants:
+- text: 숭배할 시간입니다... 또 당신입니까 GOAT 우승을 밥 먹듯이 하는 대상혁
+  note: MBC 공식 유튜브 〈라디오스타〉 페이커 클립 제목
+  src: https://www.youtube.com/watch?v=adh7SeezLMI
+  text_en: Time to worship... You again, GOAT, Faker winning titles for breakfast
+  note_en: MBC official Radio Star clip title
+- text: 또 당신입니까 | BLG vs T1 게임 2 하이라이트
+  note: LCK 공식 채널 2026 월드 챔피언십 4강 하이라이트 제목
+  src: https://www.youtube.com/watch?v=-ci-Ursh0XQ
+  text_en: You again | BLG vs T1 Game 2 Highlights
+  note_en: LCK official 2026 Worlds Semifinals highlight title

@@ -1,0 +1,154 @@
+id: mother-ignoring-kid-drowning
+name:
+  ko: 수영장 엄마·아이·해골
+  en: Mother Ignoring Kid Drowning In A Pool
+aliases:
+- 수영장 방치 밈
+- 물속 해골
+- 편애 수영장
+kind: image
+origin:
+  region: global
+  source: Reddit r/pics 게시물(1980년대 가족사진) + 아래 칸 해골 합성
+  year: 2018
+  who: 엄마와 두 아이, 바닥에 가라앉은 해골
+  line: null
+  look: 위 칸엔 엄마가 웃으며 한 아이를 들어 올리고 뒤쪽 다른 아이는 허우적댐, 아래 칸엔 물속 의자에 앉은 해골이 붙은 2단 합성 이미지.
+  verified: web
+  src: https://knowyourmeme.com/memes/mother-ignoring-kid-drowning-in-a-pool
+  src2: https://imgflip.com/meme/252758727/Mother-Ignoring-Kid-Drowning-In-A-Pool
+fetch:
+  query:
+  - Mother Ignoring Kid Drowning In A Pool template
+  - 수영장 해골 밈
+  urls:
+  - url: https://imgflip.com/meme/252758727/Mother-Ignoring-Kid-Drowning-In-A-Pool
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/46hhvr.jpg
+  page: https://imgflip.com/meme/252758727/Mother-Ignoring-Kid-Drowning-In-A-Pool
+  file: cache/_templates/mother-ignoring-kid-drowning.jpg
+  size:
+  - 782
+  - 1032
+  blank: true
+  animated: false
+  boxes:
+  - name: 주체(엄마)
+    x: 0.66
+    y: 0.36
+    w: 0.32
+    h: 0.13
+    style: outline
+    align: center
+    valign: middle
+  - name: 최우선 편애
+    x: 0.36
+    y: 0.07
+    w: 0.3
+    h: 0.11
+    style: outline
+    align: center
+    valign: middle
+  - name: 방치된 대상
+    x: 0.03
+    y: 0.25
+    w: 0.34
+    h: 0.11
+    style: outline
+    align: center
+    valign: middle
+  - name: 완전 망각(해골)
+    x: 0.24
+    y: 0.8
+    w: 0.54
+    h: 0.16
+    style: outline
+    align: center
+    valign: middle
+  caption: null
+  note: 2단 합성 빈 틀. 각 인물·해골 주변에 얼굴을 가리지 않게 라벨 배치.
+meaning: 하나만 챙기고 나머지는 방치·망각한다는 짤
+explain: 엄마가 한 아이만 안아 올리고 뒤의 아이는 허우적대는 1980년대 가족사진에, 물속 해골 칸을 붙인 합성이다. 셋에 각각 이름표를 달아 아끼는 것, 방치한 것, 까맣게 잊은 것을 나타낼
+  때 쓴다.
+meaning_en: Pampering one thing, leaving another struggling and forgetting a third entirely.
+emotion:
+- 소외
+- 허무
+- 비교
+- 자조
+use_when:
+- 새 게임만 하느라 하던 게임과 헬스장 회원권을 잊을 때
+- 전공 과제만 붙잡고 교양은 미루다 봉사 시간은 까먹을 때
+- 새 화분만 돌보고 옛 화분은 말라 갈 때
+- 신메뉴 연습에 빠져 기본 메뉴와 재고 주문을 놓칠 때
+use_when_en:
+- When a new game makes you neglect the old one and forget the gym
+- When major homework pushes back electives and volunteer hours vanish from memory
+- When the new plant gets all the water
+- When practicing the new menu makes you miss the basics and the stock order
+avoid: []
+swap:
+  keep:
+  - 들려 올라가는 아이 / 허우적대는 아이 / 바닥 해골 3단계 우선순위
+  change:
+  - 엄마·들린 아이·허우적대는 아이·해골 위 라벨 4개
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 이름표를 아이 둘에 차례로 붙인 뒤, 화면을 아래로 내려 해골의 이름표를 마지막에 보여 준다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 실존 일반인의 가족사진에서 나온 합성 이미지라 얼굴을 바꾸거나 쓰지 않는 쪽이 안전해요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: WHEN ME AND THE BOYS GAME:; THE FRIEND THAT HAS 99/100 HP
+  note: imgflip 사용자 짤, 게임할 때 피 꽉 찬 친구만 챙기고 진짜 위험한 친구는 방치(이미지 alt)
+  src: https://imgflip.com/i/a5ej1l
+  best: true
+  note_en: 'imgflip user meme: helps the full-HP friend, ignores the dying one'
+- text: YOU WHEN YOUR 10 YEARS OLD; MOM; YOU WHEN YOUR 13 YEARS OLD
+  note: imgflip 사용자 짤, 나이 들수록 엄마 관심이 줄어드는 걸 세 칸에 배치(이미지 alt)
+  src: https://imgflip.com/i/9imjkj
+  note_en: 'imgflip user meme: a mom''s attention fading with age, 3 panels'
+- text: 위에 애기는 반룡이고 밑에 해골은 윾돌인거지
+  note: 디시 판타지 갤러리 글 본문(2022), 제목 '수영장짤 이런거 잇잖음'. 짤의 세 자리에 게임 캐릭터를 대입
+  src: https://gall.dcinside.com/mgallery/board/view/?id=fantasy_new2&no=874721
+  text_en: The baby on top is 반룡 and the skeleton below is 윾돌 (game characters)
+  note_en: DC fantasy board post (2022) filling in the pool meme
+labels:
+  see:
+  - 엄마
+  - 아이
+  - 수영장
+  - 해골
+  topic:
+  - 가족
+  - 인터넷 문화
+  - 비교·대결
+  from:
+  - Reddit
+  find:
+  - 수영장 방치
+  - 한 아이만 챙기는 엄마
+  - 허우적대는 아이
+  - 해골 합성
+  - 우선순위 엉망
+  - 옛날 가족 사진
+  - 2단 합성 이미지
+  - 물속 해골

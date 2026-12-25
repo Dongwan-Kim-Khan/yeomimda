@@ -1,0 +1,102 @@
+id: heugu
+name:
+  ko: 흑우
+  en: Heugu (Sucker / Easy Mark)
+aliases:
+- 흑우 없제
+kind: line
+origin:
+  region: kr
+  source: 온라인 커뮤니티 은어
+  year: null
+  who: 인터넷 커뮤니티
+  line: 흑우
+  look: 검은 소라는 뜻으로 호구를 돌려 부르는 말
+  verified: web
+  src: https://namu.wiki/w/%ED%9D%91%EC%9A%B0
+  src2: https://librewiki.net/wiki/%ED%9D%91%EC%9A%B0
+fetch:
+  query:
+  - 흑우
+  - 흑우 없제
+  urls: []
+  local: null
+meaning: 비싸게 사거나 손해를 보고도 몰라주는 호구
+explain: 원래 검은 소를 뜻하는 한자어다. 스포츠토토 커뮤니티에서 '호구'가 걸러지자 비슷한 소리의 '흑우'를 썼고, 2017년 암호화폐 투자 열풍 때 널리 퍼졌다. 비싸게 사거나 손해 본 자신이나
+  남을 놀릴 때 쓴다.
+meaning_en: Literally 'black cow,' Korean slang used as a stand-in for 'sucker'—often aimed at people overpaying
+  in gacha games or crypto.
+emotion:
+- 놀림
+- 자학
+- 후회
+use_when:
+- 정가 주고 샀는데 다음 날 반값 세일을 시작했을 때
+- 게임 뽑기에 크게 돈을 쓰고도 원하는 캐릭터를 못 얻었을 때
+- 고점에 코인이나 주식을 사고 바로 하락장을 맞았을 때
+- 혜택 챙겨 먹은 뒤 친구에게 장난으로 약 올릴 때
+use_when_en:
+- Buying something at full price right before a 50% sale starts
+- Spending big on a gacha banner and missing the target character
+- Buying a stock or coin at the peak right before it dips
+- Teasing friends after snagging a deal they missed
+avoid:
+- 사기 피해자에게 책임을 돌리며 조롱하는 상황
+- 특정 피부색이나 집단을 가리키는 오해 소지 표현
+avoid_en:
+- Blaming or mocking victims of real financial scams
+- Contexts where 'black cow' could be misread as a remark about people
+swap:
+  keep:
+  - 손해를 본 호구라는 뜻
+  - 없제?로 끝나는 놀림 어조
+  change:
+  - 손해 본 대상(과금·쇼핑·투자)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 결제 영수증이나 하락 그래프 옆에 짧게 붙이면 뜻이 바로 전해진다.
+  example:
+    situation: 할인 쿠폰을 안 쓰고 결제한 걸 뒤늦게 알았을 때
+    text: 나 같은 흑우 또 없제?
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 어감이 비교적 가볍지만 상대를 직접 찍어 놀리면 기분 나쁠 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 과소비
+  - 투자 손실
+  - 가챠
+  - 놀림
+  see:
+  - 검은 소 사진
+  - 하락 그래프
+  - 결제 화면
+  topic:
+  - 줄임말·신조어
+  - 인터넷 문화
+  - 경제·주식
+  - 게임
+  from:
+  - 온라인 커뮤니티
+  find:
+  - 호구 대체어
+  - 검은 소 밈
+  - 없제 꺼억
+  - 가챠 과금 자학
+  - 코인 고점 물림

@@ -1,0 +1,123 @@
+id: pureungeotap-naemuban
+name:
+  ko: 내무반짤
+  en: null
+aliases:
+- 픔크갤 내무반짤
+- 푸른거탑 내무반짤
+- 내무반 짤
+- 짬 서열 짤
+- 계급 작대기 짤
+kind: image
+origin:
+  source: tvN 롤러코스터2 '푸른거탑' EP.45 '군대와 우정사이'
+  year: 2013
+  who: 푸른거탑 내무반 병사들
+  line: null
+  look: '내무반 침상 장면: 앞에 쉬는 고참 둘, 걸레질하는 후임 둘, 장갑 낀 고참, 오른쪽에 더플백 든 신병. 병사마다 계급 작대기(이병1~병장4)와 이름·로고 라벨을 붙여 서열을 보여 준다'
+  verified: checked
+  src: https://www.fmkorea.com/63242994
+fetch:
+  query:
+  - 푸른거탑 군대와 우정사이
+  - 푸른거탑 내무반
+  urls:
+  - url: https://www.youtube.com/watch?v=yJgJ4ljkMAk
+    start: '2:19.5'
+    end: '2:23.5'
+    note: 디글 클래식(공식) — 내무반 침상 장면. 쉬는 고참 둘, 걸레질하는 후임 둘, 장갑 낀 고참, 오른쪽에 더플백을 든 신병이 나오고 2:23.5 프레임이 짤과 같은 구도. 오른쪽 위
+      '티비냥' 워터마크가 신병 머리에 걸림.
+  local: null
+meaning: 내무반 병사에 빗대 서열을 보여 주는 짤
+explain: tvN '롤러코스터2'의 '푸른거탑' 내무반 장면에 병사마다 계급과 이름을 붙인 짤이다. 누가 고참이고 누가 막내인지가 한눈에 보인다. 어떤 무리 안의 짬 순서를 매길 때 쓴다.
+meaning_en: A barracks scene from 'Blue Tower' labeled with ranks to show a group's pecking order
+emotion:
+- 서열
+- 짬
+- 웃김
+use_when:
+- 동아리에서 학번순으로 일이 내려오는 걸 보여 줄 때
+- 알바생 다섯 명의 근속 기간을 견줄 때
+- 집에서 누가 리모컨 최고참인지 정리할 때
+- 오래 쓴 앱과 어제 깐 앱의 위아래를 나눌 때
+use_when_en:
+- When chores trickle down by class year in your club
+- When you compare how long five part-timers have worked
+- When you settle who is senior at holding the remote
+- When you rank your old apps above yesterday's install
+avoid:
+- 실제 군 가혹행위 사건과 엮기
+- 특정인을 막내로 놓고 조롱하기
+avoid_en:
+- Linking it to real military abuse cases
+- Placing a specific person as the lowest rank to mock them
+swap:
+  keep:
+  - 푸른거탑 내무반 구도
+  - 계급 작대기 표시
+  change:
+  - 병사마다 붙이는 이름·로고
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: null
+  example:
+    situation: AI 서비스들을 짬 순서로 줄 세우기
+    text: 각 병사 위에 AI 로고 + 계급 작대기
+    situation_en: Lining up AI services by seniority
+    text_en: AI logo + rank bars above each soldier
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: tvN 방송 화면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 서열
+  - 짬
+  - 고참
+  - 막내
+  - 신입
+  - 떠넘기기
+  see:
+  - 군인
+  - 병사
+  - 침대
+  topic:
+  - 군대
+  - 드라마
+  - 코미디
+  from:
+  - 푸른거탑
+  find:
+  - 내무반 사진
+  - 군대 계급 짤
+  - 고참 후임 서열
+  - 병장 이병 계급
+  - 신병 들어옴
+  - 걸레질하는 후임
+  - 짬 서열 표
+variants:
+- text: 동물의숲 내무반짤
+  note: 루리웹 유머 게시판 댓글. 동물의 숲 캐릭터들로 만든 내무반짤을 가리킴
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/68206158
+  best: true
+  text_en: Animal Crossing 내무반짤 (barracks rank image)
+  note_en: Ruliweb humor board comment
+- text: 세돌 내무반짤 있지않나
+  note: 디시 이세계아이돌 갤러리 글 제목. 멤버들 서열을 내무반짤로 만든 것을 찾는 글(본문 "이네 하사고")
+  src: https://gall.dcinside.com/mgallery/board/view/?id=leesedol&no=4602816
+  text_en: Isn't there an Isegye Idol 내무반짤 (barracks rank image)?
+  note_en: DC Isegye Idol gallery post title

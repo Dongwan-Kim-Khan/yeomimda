@@ -1,0 +1,146 @@
+id: left-exit-12-off-ramp
+name:
+  ko: 급커브 출구 이탈
+  en: Left Exit 12 Off Ramp
+aliases:
+- Highway Exit Drift
+- 급드리프트 짤
+- 출구로 꺾는 차
+- Left Exit 12
+kind: image
+origin:
+  region: global
+  source: YouTube 영상 'How to exit freeway like a boss' (Fredrik Sørlie, 2013) 기반 합성
+  year: 2017
+  who: 고속도로 출구로 급드리프트하는 파란 차
+  line: null
+  look: 위엔 직진/우측 출구 초록 도로 표지판 두 칸, 아래엔 파란 승용차가 격하게 우측 출구로 꺾는 사진.
+  verified: web
+  src: https://knowyourmeme.com/memes/left-exit-12-off-ramp
+  src2: https://imgflip.com/meme/Left-Exit-12-Off-Ramp
+fetch:
+  query:
+  - Left Exit 12 Off Ramp template
+  - 급커브 출구 이탈 짤
+  urls:
+  - url: https://imgflip.com/meme/Left-Exit-12-Off-Ramp
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/22bdq6.jpg
+  page: https://imgflip.com/meme/Left-Exit-12-Off-Ramp
+  file: cache/_templates/left-exit-12-off-ramp.jpg
+  size:
+  - 804
+  - 767
+  blank: true
+  animated: false
+  boxes:
+  - name: 원래 해야 할 일
+    x: 0.235
+    y: 0.125
+    w: 0.155
+    h: 0.21
+    style: light
+    align: center
+    valign: middle
+  - name: 갑자기 꽂힌 선택
+    x: 0.51
+    y: 0.125
+    w: 0.22
+    h: 0.21
+    style: light
+    align: center
+    valign: middle
+  - name: 나
+    x: 0.35
+    y: 0.7
+    w: 0.3
+    h: 0.12
+    style: outline
+    align: center
+    valign: middle
+  caption: null
+  note: 초록 표지판 좌/우 빈 칸 + 아래 차 라벨.
+meaning: 가던 길을 버리고 딴 길로 급히 꺾는 모습의 짤
+explain: 자동차가 직진하지 않고 고속도로 출구로 급하게 꺾는 영상을 바탕으로 만든 합성 짤이다. 위 표지판 두 칸에 정석과 유혹을 적는다. 해야 할 일을 두고 더 끌리는 쪽을 고를 때 쓴다.
+meaning_en: A car swerving to the exit — dropping the proper path for the tempting one.
+emotion:
+- 충동
+- 유머
+- 공감
+- 배신
+use_when:
+- 과제 하려고 노트북을 켰다가 옷 쇼핑부터 할 때
+- 일찍 자기로 해 놓고 새벽에 라면 물을 올릴 때
+- 헬스장 가는 길에 친구 연락 받고 술집으로 갈 때
+- 방 청소를 시작했다가 옛날 사진첩만 넘길 때
+use_when_en:
+- When you open your laptop for homework and go clothes shopping
+- When you vowed to sleep early and boil ramen at 2 a.m.
+- When the gym trip turns into drinks after one text
+- When cleaning your room turns into flipping old photos
+avoid: []
+swap:
+  keep:
+  - 도로 표지판 직진·출구 2갈래와 급커브 차 구도
+  change:
+  - 표지판 왼쪽(정석)
+  - 표지판 오른쪽(실제 선택한 유혹)
+  - 차량 위 대상(나)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 표지판 두 칸에 글자를 하나씩 순서대로 띄운 뒤, 마지막에 차가 꺾이는 모습을 보여 준다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 유튜브 영상을 바탕으로 만든 합성 이미지예요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: POV every horror movie path
+  note: 'imgflip 게시물 제목: 공포영화 주인공의 선택'
+  src: https://imgflip.com/meme/Left-Exit-12-Off-Ramp
+  best: true
+  note_en: 'imgflip post title: a horror movie lead''s choice'
+- text: New year new me / same shit different year
+  note: 새해 버전, Imgur(2018) — 표지판 두 개에 각각 적음
+  src: https://knowyourmeme.com/memes/left-exit-12-off-ramp
+  note_en: 'Know Your Meme: New Year version, Imgur (2018) — text on two signs'
+- text: Choosing between scholl and GTA 6
+  note: imgflip 게시물 제목(철자 그대로)
+  src: https://imgflip.com/meme/Left-Exit-12-Off-Ramp
+  note_en: imgflip post title (spelling as is)
+labels:
+  see:
+  - 자동차
+  - 파란 차
+  - 도로 표지판
+  - 고속도로
+  topic:
+  - 교통
+  - 영어권 밈
+  - 비교·대결
+  find:
+  - 출구로 급커브
+  - 직진 대신 출구
+  - 고속도로 급핸들
+  - 유혹에 넘어가기
+  - 갑자기 꺾는 차
+  - 정석 대신 딴 길
+  - 파란 차 드리프트
+  - 두 갈래 길 선택

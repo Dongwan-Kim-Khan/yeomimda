@@ -1,0 +1,108 @@
+id: chongari-yeoseotgae
+name:
+  ko: 몸속에 총알이 여섯 개나 박혀 있습니다
+  en: There are six bullets lodged in my body (Assassination)
+aliases:
+- 내 몸 속에 일본 놈들의 총알이 여섯 개나 박혀 있습니다
+- 구멍이 두 개지요
+- 암살 염석진 법정
+- 염석진 총알
+kind: scene
+origin:
+  region: kr
+  source: 암살 (영화)
+  year: 2015
+  who: 염석진(이정재 분)
+  line: 내 몸 속에 일본 놈들의 총알이 여섯 개나 박혀 있습니다!
+  look: 반민특위 법정에서 웃통을 벗은 염석진이 몸의 총상 자국을 가리키며 울분을 토하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%97%BC%EC%84%9D%EC%A7%84
+  src2: https://www.nahf.or.kr/web/portal/webzine/774/70570
+fetch:
+  query:
+  - 암살 염석진 총알이 여섯 개
+  urls:
+  - url: https://www.youtube.com/watch?v=E_dAAyuquDE
+    start: '1:55.4'
+    end: '2:01.5'
+    note: 쇼박스 SHOWBOX — 반민특위 법정에서 웃통을 벗은 염석진이 총상을 가리키며 '내 몸 속에 일본 놈들의 총알이 여섯 개나 박혀 있습니다'라고 외치는 장면
+  local: null
+meaning: 잘못을 추궁당하자 과거 공로를 들먹이는 뻔뻔한 억울 호소
+explain: 영화 〈암살〉(2015)에서 밀정 혐의를 받은 염석진(이정재)이 반민특위 법정에서 상의를 벗고 총상 자국을 보이며 외친 대사다. 바로 뒤 '구멍이 두 개지요?'와 함께 성대모사 소재로
+  자주 쓰였다. 잘못해 놓고 과거 고생을 앞세워 뻔뻔하게 변명할 때 쓴다.
+meaning_en: A shameless courtroom defense from Assassination (2015), where a traitor strips off his shirt to cite
+  old war wounds—used for brazen self-justification.
+emotion:
+- 억울
+- 뻔뻔함
+- 과장
+use_when:
+- 지각해 놓고 예전에 야근했던 걸 길게 어필할 때
+- 조별 과제 기여도가 낮은 친구가 자료 하나 찾은 걸 자랑할 때
+- 엄마에게 혼나면서 지난번 집안일 도와준 걸 들먹일 때
+- 게임에서 실수해 놓고 방금 전 킬 하나 올린 걸 강조할 때
+use_when_en:
+- Showing up late and immediately citing the overtime you worked last week
+- A group-project slacker bragging about the one link they dropped in chat
+- Getting scolded by parents and bringing up the dishes you did once
+- Blundering in a game and loudly reminding teammates of one earlier kill
+avoid:
+- 실제 독립운동 피해자나 역사적 재판 장면을 가볍게 조롱하는 상황
+- 상의 탈의 장면이 부적절한 공식 발표나 교육 자료
+avoid_en:
+- Mocking real independence-movement history or victims
+- Formal or educational settings where a shirtless clip is inappropriate
+swap:
+  keep:
+  - 억울하게 따지는 말투
+  - '''내 몸속에 OO가 여섯 개나'' 틀'
+  change:
+  - '''총알'' 자리에 들어갈 수고·증거·상처'
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 약 6초. 이정재의 첫 외침만 쓰고 뒤에 '구멍이 두 개지요?'를 붙이고 싶으면 2:07.8까지 늘린다.
+  example:
+    situation: 지각해 놓고 지난주 야근 얘기를 꺼낼 때
+    text: 내 몸 속에 야근의 흔적이 여섯 개나 박혀 있습니다!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 배급사·제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이정재
+  - 염석진
+  works:
+  - 암살
+  situations:
+  - 변명
+  - 뻔뻔함
+  - 성대모사
+  - 억울함
+  see:
+  - 법정
+  - 웃통 벗은 남자
+  - 콧수염
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 암살
+  find:
+  - 이정재 웃통 벗고 억울해하는 장면
+  - 암살 구멍이 두 개지요
+  - 반민특위 재판 이정재
+  - 총알이 여섯 개나

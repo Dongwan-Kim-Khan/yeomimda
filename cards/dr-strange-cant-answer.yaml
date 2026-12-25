@@ -1,0 +1,121 @@
+id: dr-strange-cant-answer
+name:
+  ko: 제가 닥터 스트레인지가 아니라서 대답을 못 드리겠어요
+  en: I'm not Doctor Strange so I can't answer that
+aliases:
+- 닥터스트레인지가 아니라서
+- 런던런 사건
+- 카이 닥스 멘트
+kind: line
+origin:
+  region: kr
+  source: SM타운 콘서트 때문에 런던에 간 샤이니 민호의 '강제 러닝' 제안에 엑소 카이가 거절하며 한 말(런던런 사건)
+  year: 2025
+  who: 카이(엑소) → 민호(샤이니)
+  line: 제가 닥터스트레인지가 아니라서 (내일 일은) 대답을 못 드리겠어요
+  look: null
+  verified: web
+  src: https://maily.so/trendaword/posts/l1zqpjqyr5x
+  src2: https://gogumafarm.kr/%ec%9d%b4%ea%b1%b4-%ec%b2%ab-%eb%b2%88%ec%a7%b8-%eb%a0%88%ec%8a%a8-%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88%ec%9d%80-%ec%95%8c%ea%b3%a0-%ea%b0%80%ea%b8%b0-2025%eb%85%84-7/
+fetch:
+  query:
+  - 닥터스트레인지가 아니라서 대답을 못 드리겠어요
+  - 카이 민호 런던런
+  urls: []
+  local: null
+meaning: 앞일은 모른다며 확답을 공손히 피하는 말
+explain: 2025년 런던에서 샤이니 민호가 다음 날 아침 달리기를 권하자 엑소 카이가 거절하며 한 말이다. 앞날을 아는 닥터 스트레인지가 아니니 대답을 못 하겠다는 핑계다. 바로 거절하긴 미안하고
+  약속하기는 싫을 때 쓴다.
+meaning_en: '''I''m not Doctor Strange'': politely dodging a promise about the future.'
+emotion:
+- 회피
+- 능청
+- 거절
+use_when:
+- 친구가 내일 새벽 등산 가자고 조를 때
+- 사장님이 다음 주말에도 나올 수 있냐고 물을 때
+- 조장이 오늘 밤까지 자료 끝낼 수 있냐고 물을 때
+- 동생이 다음 시험은 몇 점 맞을 거냐고 캐물을 때
+use_when_en:
+- When a friend begs you to hike at dawn
+- When your boss asks about next weekend too
+- When the team lead asks if it'll be done tonight
+- When your sibling asks what you'll score next time
+avoid:
+- 실제 사람 개인 정보·사진 캡처
+avoid_en:
+- Screenshots of a real person's private info or photos
+swap:
+  keep:
+  - '''닥터스트레인지가 아니라서'' 문구'
+  change:
+  - 뒤에 오는 질문 내용(운동, 시험)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 제안받는 컷 뒤에 두 손을 모으고 정중한 얼굴로 말하게 하며 자막은 존댓말 그대로 쓴다.
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-07
+risk:
+  level: low
+  note: 멘트 문구만 쓰고 아이돌 사진이나 스토리 캡처는 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 카이(엑소)
+  - 민호(샤이니)
+  works:
+  - SM타운 런던 콘서트
+  situations:
+  - 회피
+  - 거절
+  - 미래
+  - 시험
+  - 약속
+  - 능청
+  see:
+  - 아이돌
+  - 마이크
+  topic:
+  - 아이돌
+  - 말투·대사
+  - 덕질
+  from:
+  - 닥터 스트레인지
+  - SM타운
+  - 마블
+  find:
+  - 미래는 몰라서 대답 못 함
+  - 정중하게 회피
+  - 내일 일은 몰라요
+  - 재치 있는 거절
+  - 콘서트 멘트
+  - 앞날을 모를 때
+  - 마블 비유 답변
+  - 아이돌 재치 답변
+variants:
+- text: 그때 되어봐야 확답할 수 있어요. 제가 닥터스트레인지가 아니라서요
+  note: 음악방송 쇼챔피언 공식 X 계정이 출연진 안내 글에 쓴 멘트(뒤에 '크래비티 나오는데.'를 붙여 꼬심)
+  src: https://gogumafarm.kr/%ec%9d%b4%ea%b1%b4-%ec%b2%ab-%eb%b2%88%ec%a7%b8-%eb%a0%88%ec%8a%a8-%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88%ec%9d%80-%ec%95%8c%ea%b3%a0-%ea%b0%80%ea%b8%b0-2025%eb%85%84-7/
+  best: true
+  text_en: I can only say for sure when the time comes. I'm not Doctor Strange, you see
+  note_en: Show Champion's official X post announcing its lineup
+- text: 제가 닥터스트레인지가 아니라서 시험에 대해서 대답을 못드리겠어요
+  note: 뉴스레터 트렌드어워드 415호에 실린 예
+  src: https://maily.so/trendaword/posts/l1zqpjqyr5x
+  text_en: I'm not Doctor Strange, so I can't answer about the exam
+  note_en: Usage example from Trend A Word no. 415
+- text: 제가 닥터스트레인지가 아니라서 운동을 할지 대답을 못드리겠어요
+  note: 뉴스레터 트렌드어워드에 독자가 보낸 문장(운동 약속 회피)
+  src: https://maily.so/trendaword/posts/l1zqpjqyr5x
+  text_en: I'm not Doctor Strange, so I can't tell you whether I'll work out
+  note_en: Reader-sent example in a Trend A Word newsletter

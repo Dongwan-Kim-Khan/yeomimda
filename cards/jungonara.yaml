@@ -1,0 +1,123 @@
+id: jungonara
+name:
+  ko: 오늘도 평화로운 중고나라
+  en: null
+aliases:
+- 오늘도 중고로운 평화나라
+- 오평중
+- 오평당(오늘도 평화로운 당근)
+- 오늘도 평화로운 당근
+- 오늘도 평화로운 파키스탄
+- 오늘도 평화로운 GTA
+kind: line
+origin:
+  region: kr
+  source: 중고나라 카페 사기·황당 거래를 반어법으로 부르는 유행어
+  year: null
+  who: null
+  line: 오늘도 평화로운 중고나라
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EC%98%A4%EB%8A%98%EB%8F%84%20%ED%8F%89%ED%99%94%EB%A1%9C%EC%9A%B4%20%EC%A4%91%EA%B3%A0%EB%82%98%EB%9D%BC
+fetch:
+  query:
+  - 오늘도 평화로운 중고나라
+  urls: []
+  local: null
+meaning: 어이없는 일이 벌어지는 장면을 반어법으로 소개
+explain: 중고나라 카페의 사기·황당 거래를 반어법으로 부르던 유행어. 어이없는 일이 벌어지는 장면을 소개할 때 쓰고, '중고나라' 자리에 '당근' 등을 바꿔 넣기도 한다.
+meaning_en: '''Another peaceful day at Joonggonara (secondhand market)'' — ironic intro for something ridiculous
+  happening.'
+emotion:
+- 황당
+- 웃김
+use_when:
+- 중고거래 황당 사례 자막
+- 공동구매 단톡방에서 황당한 변명이 오갈 때
+- 에브리타임 중고 책 거래에서 흥정이 이상하게 흘러갈 때
+- 당근에서 이상한 요구를 하는 거래 상대를 만날 때
+use_when_en:
+- Captions for absurd resale stories
+- When absurd excuses fly in a group-buy chat room
+- When a secondhand textbook haggle goes bizarrely sideways
+- When a marketplace buyer makes weird demands
+avoid:
+- 진짜 사기 피해를 겪은 사람을 놀리는 데 쓰기
+- '''오늘도 평화로운 ~'' 틀을 안 따르기'
+- 중고나라가 아닌 곳엔 장소 낱말을 맞춰 바꾸지 않고 쓰기
+avoid_en:
+- Using it to tease someone who was really scammed
+- Not following the 'Another peaceful day at ~' pattern
+- Using it for another place without swapping in that place's name
+swap:
+  keep:
+  - '"오늘도 평화로운 ~" 틀'
+  change:
+  - 중고나라→다른 장소
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 황당한 거래 컷에 한 줄로 올린다.
+  example:
+    situation: 중고거래 벽돌 택배
+    text: 오늘도 평화로운 중고나라
+    situation_en: A brick arrives in a secondhand-deal parcel
+    text_en: Another peaceful day at 중고나라 (secondhand market)
+tts:
+  ok: true
+  read: 오늘도 / **평화로운** / 중고나라~
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 한요한(곡 '오평중')
+  works:
+  - 중고나라 카페
+  - 중고로운 평화나라(모바일 게임)
+  - 당근
+  - Grand Theft Auto Online('오늘도 평화로운 GTA' 작업명)
+  situations:
+  - 황당한 거래
+  - 사기
+  - 중고 거래
+  - 반어법
+  - 카톡 캡처
+  - 어이없는 일
+  - 흥정
+  see:
+  - 중고거래
+  topic:
+  - 쇼핑
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 중고나라
+  find:
+  - 중고 거래 사기
+  - 황당 거래
+  - 어이없는 일 반어
+  - 평화로운 척
+  - 중고나라 사건
+  - 오늘도 평화로운
+  - 중고나라 카페
+variants:
+- text: 오늘도 중고로운 평화나라
+  note: 바리에이션
+  src: https://namu.wiki/w/%EC%98%A4%EB%8A%98%EB%8F%84%20%ED%8F%89%ED%99%94%EB%A1%9C%EC%9A%B4%20%EC%A4%91%EA%B3%A0%EB%82%98%EB%9D%BC
+  use: false
+- text: 오늘도 평화로운 당근 (오평당)
+  note: 자매품
+  src: https://namu.wiki/w/%EC%98%A4%EB%8A%98%EB%8F%84%20%ED%8F%89%ED%99%94%EB%A1%9C%EC%9A%B4%20%EC%A4%91%EA%B3%A0%EB%82%98%EB%9D%BC
+  best: true
+  text_en: Another peaceful day on 당근 (Karrot, the secondhand app)
+  note_en: Sister version for another secondhand app

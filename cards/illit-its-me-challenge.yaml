@@ -1,0 +1,134 @@
+id: illit-its-me-challenge
+name:
+  ko: 아일릿 It's Me 챌린지
+  en: null
+aliases:
+- 아일릿 잇츠미 챌린지
+- It's Me 챌린지
+- 잇츠미 챌린지
+kind: format
+origin:
+  region: kr
+  source: 아일릿 미니 4집 'MAMIHLAPINATAPAI' 타이틀 'It's Me'(2026-04-30) 챌린지
+  note: 리틀 케이타이거즈는 태권도 동작으로, '놀라운 토요일'의 붐은 구호를 섞어 따라 했다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/122
+fetch:
+  query:
+  - 아일릿 It's Me 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=lOpdrEgmYzY
+    start: '0:48.5'
+    end: '0:56.5'
+    note: HYBE LABELS(공식) — 'It's Me' Official MV (Performance ver.) 기준.
+  - url: https://www.youtube.com/watch?v=bMhDJ0S0OBA
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=brhY9wfPahQ
+    start: null
+    end: null
+    note: ILLIT 채널 '펌프 챌린지 비하인드 하드털이.zip'(24분, 2026-07-02) — 뮤직비디오 아님. 챌린지 비하인드라 참고용
+  local: null
+meaning: 아일릿 'It's Me' 후렴의 빠른 발동작을 따라 추는 챌린지
+explain: 2026년 4월 30일에 나온 아일릿 'It's Me'의 발을 번갈아 구르는 펌프 게임 같은 안무에서 시작됐다. 태권도 버전, 예능 구호 섞기, BTS의 커버까지 변주가 이어졌다. 친구들과
+  내 식대로 바꿔 추며 놀 때 쓴다.
+meaning_en: 'ILLIT''s short-form challenge: started from a pumping dance move and spread through variations (taekwondo,
+  TV-show chants, BTS covers).'
+emotion:
+- 경쾌
+- 변주
+use_when:
+- 유행하는 안무를 친구들과 따라 찍을 때
+- 태권도 시범에 노래를 얹을 때
+- 동아리 사람들이 같은 춤을 제각각 출 때
+- 펌프 기계 앞에서 실력을 뽐낼 때
+use_when_en:
+- When you film a trending dance with friends
+- When you set a taekwondo demo to the song
+- When club members each dance it their own way
+- When you show off on a Pump It Up machine
+avoid:
+- 음원 저작권을 확인하지 않고 쓰기
+- 전신이 안 나오는 구도로 찍기
+- 안무 없이 곡만 쓰기
+avoid_en:
+- Contest entries or ads (music copyright)
+- Filming in a layout that doesn't show the whole body
+- Using just the song, without the dance
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 전신이 보이게 세로로 고정해 찍고, 후렴 첫 박부터 발동작을 보여 준 뒤 엉뚱한 버전 컷을 이어 붙인다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-5
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 아일릿(ILLIT)
+  - BTS
+  - 리틀 케이타이거즈
+  - 붐
+  works:
+  - It's Me (미니 4집 MAMIHLAPINATAPAI 타이틀곡)
+  - 놀라운 토요일
+  situations:
+  - 댄스 챌린지
+  - 발동작
+  - K팝
+  - 리액션
+  - 커버
+  - 예능 구호
+  see:
+  - 춤
+  - 아이돌
+  topic:
+  - 아이돌
+  - 틱톡 챌린지
+  - 춤
+  from:
+  - 아일릿
+  - ILLIT
+  find:
+  - 아일릿 춤 챌린지
+  - 잇츠미 안무
+  - 숏폼 안무 챌린지
+  - 펌프 안무
+  - BTS 커버 챌린지
+  - 태권도 안무
+  - K팝 챌린지
+variants:
+- text: 'It''s @aespa  #WINTER 🩵❄️☃️#aespa #Its_Me #ILLIT #아일릿'
+  note: 아일릿 공식 채널 챌린지 쇼츠 제목, 'It's @(함께한 사람)' 꼴
+  src: https://www.youtube.com/watch?v=qkDVKA-mAoo
+  text_en: 'It''s @aespa #WINTER 🩵❄️☃️ #aespa #Its_Me #ILLIT'
+  note_en: official ILLIT challenge Shorts title, 'It's @(partner)' form
+- text: 'It''s @youngji_2002  🧏‍♀️ #이영지#Its_Me #ILLIT #아일릿'
+  note: 이영지와 함께한 챌린지 쇼츠 제목
+  src: https://www.youtube.com/watch?v=7kCDw62rLWA
+  text_en: 'It''s @youngji_2002 🧏‍♀️ #LeeYoungji #Its_Me #ILLIT'
+  note_en: Title of a challenge Shorts with Lee Young-ji
+- text: '설마했던 It''s Me WA!!!!!! 🪭❤️‍🔥 (original techno queen) #이정현'
+  note: 이정현 '와'와 섞은 챌린지 쇼츠 제목
+  src: https://www.youtube.com/watch?v=4aElxzpoDig
+  text_en: 'The It''s Me + ''Wa'' we didn''t see coming!!!!!! 🪭❤️‍🔥 (original techno queen) #LeeJungHyun'
+  note_en: 'Shorts title: challenge mixed with Lee Jung-hyun''s ''Wa'''

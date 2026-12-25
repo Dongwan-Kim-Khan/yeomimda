@@ -1,0 +1,111 @@
+id: jjapagetti-yorisa
+name:
+  ko: 오늘은 내가 짜파게티 요리사
+  en: Today, I'm the Chapagetti chef
+aliases:
+- 일요일은 내가 짜파게티 요리사
+- 짜파게티 요리사
+- 내가 짜파게티 요리사
+kind: line
+origin:
+  region: kr
+  source: 농심 짜파게티 광고
+  year: 1988
+  who: 광고 출연자
+  line: 오늘은 내가 짜파게티 요리사
+  look: '''일요일은 내가 짜파게티 요리사''라는 노래와 문구가 나오는 짜파게티 광고'
+  verified: web
+  src: https://biz.heraldcorp.com/article/10394461
+  src2: https://namu.wiki/w/%EC%A7%9C%ED%8C%8C%EA%B2%8C%ED%8B%B0
+fetch:
+  query:
+  - 짜파게티 일요일은 내가 짜파게티 요리사
+  urls: []
+  local: null
+meaning: 간단한 인스턴트 요리를 하면서도 거창하게 요리사인 척 자랑할 때 쓰는 말
+explain: 1988년 농심 〈짜파게티〉 광고 문구 '일요일은 내가 짜파게티 요리사'에서 온 말로, '오늘은 내가~'로 바꿔서도 쓴다. 봉지라면 하나도 근사한 요리처럼 내세우는 표현이라, 간단한 음식을
+  해 놓고 뿌듯해할 때 쓴다.
+meaning_en: Popularized from Nongshim's 1988 Chapagetti ad line ('Sundays, I'm the Chapagetti chef'), commonly tweaked
+  to 'Today, I'm…' when proudly acting like a master chef for boiling instant noodles.
+emotion:
+- 뿌듯
+- 장난
+- 소박
+use_when:
+- 평소 요리를 안 하다가 주말에 짜장라면에 계란 프라이를 올렸을 때
+- 자취방에 놀러 온 친구에게 밀키트 파스타를 그럴듯하게 내놓을 때
+- 아르바이트 쉬는 날 집에서 혼자 저녁을 차려 먹을 때
+- 가족들 앞에서 간단한 레시피 하나로 생색을 내고 싶을 때
+use_when_en:
+- When you rarely cook but top weekend black-bean noodles with a fried egg
+- When serving a meal-kit pasta to friends like you crafted it from scratch
+- When cooking a cozy solo dinner on your day off from a part-time job
+- When fishing for compliments after making one simple dish for the family
+avoid:
+- 전문 셰프의 정식 레시피를 진지하게 소개하는 홍보 문구
+- 원본 광고 영상이나 CM송을 허가 없이 상업 영상에 쓰기
+avoid_en:
+- Serious promotional copy for fine-dining chefs
+- Inserting the original commercial footage or jingle into commercial videos without permission
+swap:
+  keep:
+  - 오늘은 내가 OO 요리사 틀
+  - 자랑스러운 선언 말투
+  change:
+  - 오늘·일요일 등 시간
+  - 짜파게티 자리의 음식 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 앞치마를 두르거나 그릇에 비비는 컷에 큰 글자로 띄우면 생활 브이로그 톤에 잘 맞는다.
+  example:
+    situation: 라면에 파와 반숙란을 얹고 사진을 찍을 때
+    text: 오늘은 내가 짜파게티 요리사
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 광고 영상이나 CM송을 그대로 가져다 쓰면 저작권에 걸릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 짜파게티
+  situations:
+  - 요리
+  - 자취
+  - 주말
+  - 장난
+  see:
+  - 주방
+  - 짜장라면
+  - 가족
+  topic:
+  - 광고
+  - 음식
+  - 가족
+  - 말투·대사
+  from:
+  - 짜파게티
+  find:
+  - 일요일 짜장라면 광고
+  - 짜라짜짜짜 광고
+  - 요리사인 척하는 밈
+  - 농심 짜장라면 카피
+variants:
+- text: 오늘은 내가 짜파게티 오리사
+  note: 오버워치 캐릭터 오리사 2차 창작 밈
+  src: https://namu.wiki/w/%EC%A7%9C%ED%8C%8C%EA%B2%8C%ED%8B%B0
+  text_en: Today, I'm the Chapagetti Orisa
+  note_en: Overwatch Orisa fan-meme pun

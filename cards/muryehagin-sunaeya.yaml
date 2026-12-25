@@ -1,0 +1,117 @@
+id: muryehagin-sunaeya
+name:
+  ko: 무례하긴, 순애야
+  en: How Rude, It's Pure Love
+aliases:
+- 옷코츠 유타 순애야
+- 失礼だな、純愛だよ
+- 시츠레이다나 쥰아이다요
+kind: scene
+origin:
+  region: kr
+  source: 영화 〈극장판 주술회전 0〉
+  year: 2021
+  who: 옷코츠 유타
+  line: 무례하긴, 순애야
+  look: 전투 중 게토 스구루를 노려보며 옷코츠 유타가 고개를 살짝 숙인 채 진지하게 대사를 뱉는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%EC%98%B7%EC%BD%94%EC%B8%A0%20%EC%9C%A0%ED%83%80
+  src2: https://k-meme.wiki/wiki/%EC%88%9C%EC%95%A0
+fetch:
+  query:
+  - 극장판 주술회전 0 무례하긴 순애야
+  - 옷코츠 유타 무례하긴 순애야
+  urls:
+  - url: https://www.youtube.com/watch?v=zMhlqbGqeP4
+    start: '0:00.3'
+    end: '0:04.3'
+    note: 리카의 주력 구체를 배경으로 옷코츠 유타가 '무례하긴, 순애야'라고 말하는 장면
+  local: null
+meaning: 과한 집착이나 엉뚱한 애정을 순수한 사랑이라 우기기
+explain: 영화 〈극장판 주술회전 0〉에서 옷코츠 유타가 게토 스구루에게 맞서며 한 말이다. 국내 자막 '무례하긴, 순애야'가 '순애'라는 사람에게 핀잔하는 것처럼도 들려 널리 패러디됐다. 남이
+  보기엔 과한 집착이나 취향을 뻔뻔하게 순애라고 우길 때 쓴다.
+meaning_en: Yuta Okkotsu's dead-serious line from Jujutsu Kaisen 0, used to jokingly defend intense obsession or
+  weird devotion as 'pure love'.
+emotion:
+- 당당함
+- 웃김
+- 과장
+- 집착
+use_when:
+- 좋아하는 게임에 100만 원 지른 걸 친구가 말릴 때
+- 새벽 3시까지 최애 직캠 돌려 보다가 들켰을 때
+- 연인이 3년 전 첫 카톡까지 다 외우고 있을 때
+- 단종된 과자를 박스째 구하러 지방까지 다녀왔을 때
+use_when_en:
+- When friends tease you for spending a fortune on your favorite game
+- When you get caught rewatching idol fancams at 3 a.m.
+- When a partner still remembers your very first text from three years ago
+- When you travel to another city just to buy a discontinued snack by the box
+avoid:
+- 실제 스토킹이나 범죄 수준의 집착을 가볍게 감싸는 영상
+- 광고·공모전에 극장판 원본 클립 그대로 쓰기
+avoid_en:
+- Videos trivializing real stalking or harassment
+- Using the theatrical movie clip directly in ads or contests
+swap:
+  keep:
+  - 진지하고 정중한 반박 톤
+  - '''무례하긴, 순애야'' 짧은 호흡'
+  change:
+  - 앞에서 지적받는 과한 애정이나 덕질 행동
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 친구나 댓글의 핀잔을 1~2초 먼저 띄우고, 곧바로 '무례하긴, 순애야' 컷을 2초 붙여 박자를 살린다.
+  example:
+    situation: '친구: 같은 티셔츠를 다섯 장이나 샀다고? 집착 아니야?'
+    text: 무례하긴, 순애야
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 극장판 애니메이션 장면이라 저작권은 제작사와 배급사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 옷코츠 유타
+  works:
+  - 극장판 주술회전 0
+  - 주술회전
+  situations:
+  - 덕질
+  - 집착
+  - 연애
+  - 반박
+  - 웃긴 변명
+  see:
+  - 흰 교복 남자
+  - 진지한 표정
+  - 클로즈업
+  topic:
+  - 애니·만화
+  - 영화
+  - 말투·대사
+  from:
+  - 극장판 주술회전 0
+  find:
+  - 그건 집착이잖아 반박 대사
+  - 순애야 짤
+  - 흰 교복 애니 남주 명대사
+  - 유타 순애
+variants:
+- text: 무례하긴. 재혼이야.
+  note: 커뮤니티 패러디 표현
+  src: https://namu.wiki/w/%EC%98%B7%EC%BD%94%EC%B8%A0%20%EC%9C%A0%ED%83%80
+  text_en: How rude. It's remarriage.
+  note_en: Community parody variant

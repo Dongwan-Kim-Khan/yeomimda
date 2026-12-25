@@ -1,0 +1,138 @@
+id: heung-challenge
+name:
+  ko: 흥 챌린지 (흥칫뿡 챌린지)
+  en: Huh! pout-then-dance challenge
+aliases:
+- 흥칫뿡 챌린지
+- 흥칫뿡
+- 흥! 삐짐
+- 인형 키우기 챌린지 (흥칫뿡 챌린지)
+- 인형 확대 릴스
+- 점점 커지는 인형
+- 치이 커져랏
+- 흥 챌린지
+kind: format
+origin:
+  region: kr
+  source: 인스타그램 릴스 2026-11 중순부터 (인형 키우기 챌린지와 같은 음원)
+  year: 2026
+  who: 아이돌·팬·가게 계정
+  line: 흥! 오늘은 흥칫뿡이야
+  look: 새침하게 고개를 홱 돌리며 토라진 척하다가, 박자가 시작되면 언제 그랬냐는 듯 춤춘다.
+  verified: web
+  src: https://www.memenews.kr/memes/32
+  src2: https://creatrend.tistory.com/99
+  note: 배경 음악은 2026년 11월에 나온 sixbefore의 'cundere'다.
+fetch:
+  query:
+  - 흥 챌린지
+  - 흥칫뿡 챌린지
+  urls: []
+  local: null
+meaning: 토라진 척하다가 음악이 터지면 춤으로 풀리는 챌린지
+explain: 2026년 11월 중순 인스타그램 릴스에서 퍼졌고, 인형을 크기순으로 꺼내는 챌린지와 같은 음악을 쓴다. '흥!' 하고 새침하게 토라진 척하다 바로 귀여운 춤으로 풀린다. 팬들은 좋아하는
+  사람의 삐진 장면을 모으기도 하며, 장난으로 투정 부릴 때 쓴다.
+meaning_en: 'A cute challenge that starts with a sulky ''hmph!'' face and melts into a dance; fans collect clips
+  of their favorite person sulking under ''Heung challenge 💢 #name''.'
+emotion:
+- 귀여움
+- 삐짐
+- 장난
+use_when:
+- 친구가 간식을 먼저 먹었을 때 장난 반응
+- 삐진 척 하다 풀어지는 커플·친구 영상
+- 가게·브랜드 귀여운 홍보
+use_when_en:
+- A playful reaction when a friend ate the snack first
+- Couple or friend videos pretending to sulk then making up
+- Cute shop or brand promos
+avoid:
+- 원곡 음원 그대로 사용
+- 특정인을 놀리는 삐짐 연출
+avoid_en:
+- Using the original song audio as is
+- A sulky act that makes fun of a specific person
+swap:
+  keep:
+  - '''흥!'' 한마디 + 삐진 표정'
+  - 음악이 나오면 바로 춤으로 전환
+  change:
+  - 삐진 이유(자막)
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 팔짱 끼고 고개를 돌린 얼굴을 1초 멈춰 '흥!' 자막을 띄운 뒤, 박자가 터지는 순간 춤 컷으로 바꾼다.
+  example:
+    situation: 학식 줄에서 새치기 당했을 때
+    text: 흥!
+    situation_en: When someone cuts the cafeteria line
+    text_en: 흥! (hmph!)
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: high
+  note: 쓰이는 음원 Six Before의 'Cundere'에 저작권이 있어요. 음원 없이 표정과 포즈 형식만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - Cundere(Six Before)
+  - 치이카와
+  situations:
+  - 삐짐
+  - 귀여움
+  - 춤
+  - 챌린지
+  - 장난
+  - 굿즈
+  - 수집
+  - 자랑
+  - 박자 컷
+  - 사이즈 비교
+  see:
+  - 삐진 표정
+  - 춤
+  - 얼굴
+  topic:
+  - 틱톡 챌린지
+  - 춤
+  - 캐릭터
+  from:
+  - 치이카와
+  find:
+  - 삐진 척하다 춤추기
+  - 뾰로통한 표정 영상
+  - 흥 하고 돌아서기
+  - 새침한 포즈
+  - 귀여운 삐짐 영상
+  - 좋아하는 사람 삐지게 하기
+  - 효과음에 맞춰 포즈
+  - 인형 키우기 챌린지
+variants:
+- text: 토마토 안 머거? 흥 삐짐!
+  note: '밈뉴스: 가게·브랜드가 자기 이야기를 붙인 예'
+  src: https://www.memenews.kr/memes/32
+  best: true
+  text_en: Not eating your tomatoes? 흥 (hmph), I'm sulking!
+  note_en: 'Meme News: a shop/brand adding its own story'
+- text: 친구가 장난으로 간식을 먼저 먹었을 때 노래에 맞춰 흥! 오늘은 흥칫뿡이야
+  note: 크리에이트렌드 예시
+  src: https://creatrend.tistory.com/99
+  use: false
+- text: 오늘은 인형 키우기 챌린지 찍는 날
+  note: '크리에이트렌드: 예시 문구'
+  src: https://creatrend.tistory.com/99
+  use: false
+- text: 흥! 오늘은 흥칫뿡이야
+  note: '크리에이트렌드: 사람이 나오는 흥칫뿡 버전 예시'
+  src: https://creatrend.tistory.com/99
+  use: false

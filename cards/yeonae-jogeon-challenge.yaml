@@ -1,0 +1,137 @@
+id: yeonae-jogeon-challenge
+name:
+  ko: 연애의 조건 챌린지
+  en: null
+aliases:
+- 연애의 조건 손 안무
+- '#연애의조건챌린지'
+- 베스티 연애의 조건 역주행
+- 쥐징이 손 안무
+kind: format
+origin:
+  region: kr
+  source: 베스티 '연애의 조건'(2013) — 2026 여름 더우인 쥐징이 손 안무 영상이 시초, 8월 말~9월 숏폼 유행·차트 역주행
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/228
+  note: 흩어졌던 베스티 멤버들이 다시 모여 함께 춘 영상도 공개됐다.
+fetch:
+  query:
+  - 연애의 조건 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=NPqtL1dtrlA
+    start: '1:17.0'
+    end: '1:31.0'
+    note: 1theK (원더케이)(공식) — BESTie '연애의 조건' 공식 MV(196초). 챌린지 구간 시각은 확인하지 못함.
+  - url: https://www.youtube.com/watch?v=Gnov7Vh5x6Y
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=s4ZVFoQjWn8
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 베스티 '연애의 조건'에 맞춰 추는 손 안무
+explain: 걸그룹 베스티의 2013년 곡을 중국 가수 겸 배우 쥐징이가 2026년 여름 더우인에 손동작과 함께 올린 것이 시작이다. 국내 숏폼으로 번지며 13년 만에 차트를 거슬러 올랐다. 후렴에
+  맞춰 손 춤을 추거나 꾸미기 전후를 보여 줄 때 쓴다.
+meaning_en: Girl group BESTie's 2013 song 'Love Options' climbed back up the charts 13 years later through a short-form
+  challenge.
+emotion:
+- 경쾌
+- 레트로
+use_when:
+- 메이크업 전후를 노래 한 소절로 보여 줄 때
+- 친구들과 공주 옷을 입고 손 춤을 맞출 때
+- 학창 시절 듣던 노래가 다시 떠서 반가울 때
+- 반려견이나 최애를 주인공으로 바꿔 패러디할 때
+use_when_en:
+- Showing a makeup before-and-after in one verse
+- Doing the hand dance with friends in princess outfits
+- When a song from your school days comes back
+- Parodying it with your dog or fave as the star
+avoid:
+- 곡 원본을 길게 깔기(음원 저작권)
+- 학교·공모전 제출 영상
+- 후렴 손 안무 없이 쓰기
+avoid_en:
+- Playing the original song long (music copyright)
+- Videos submitted to schools or contests
+- Using it without the chorus hand choreography
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 후렴 직전까지 맨얼굴이나 평상복을 보여 주다가 첫 박에 꾸민 모습으로 바꾸고, 손동작이 잘리지 않게 가슴 위로 잡는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-8
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 쥐징이(배우 겸 가수)
+  - BESTie(베스티)
+  works:
+  - 연애의 조건(BESTie, 2013)
+  - 더우인
+  - 유튜브 쇼츠
+  situations:
+  - 역주행
+  - 손 안무
+  - 변신 영상
+  - 숏폼 챌린지
+  - 걸그룹
+  - 귀여움
+  - 조건 나열
+  - 쇼츠
+  see:
+  - 춤
+  topic:
+  - 노래
+  - 틱톡 챌린지
+  - 아이돌
+  from:
+  - 베스티
+  - 더우인
+  find:
+  - 연애 노래 역주행
+  - 13년 만에 차트
+  - 숏폼 춤
+  - 걸그룹 옛날 노래
+  - 챌린지 역주행
+  - 연애조건 춤
+  - 따라 추는 챌린지
+  - 차트 재진입
+variants:
+- text: 쇼츠로 연애의조건 챌린지 찍어올려볼까?
+  note: 네이트판 글 제목
+  src: https://pann.nate.com/talk/375760994
+  best: true
+  text_en: Should I film the 연애의 조건 (Love Options) challenge as a Short and post it?
+  note_en: Nate Pann post title
+- text: 방탄 정국 뷔도 베스티 연애의 조건 챌린지 ㅋㅋㅋㅋ
+  note: 디시 기타 국내 드라마 갤 글 제목
+  src: https://gall.dcinside.com/board/view/?id=drama_new3&no=25155437
+  text_en: Even BTS's Jung Kook and V do BESTie's 연애의 조건 challenge lol
+  note_en: DC Korean drama gallery post title
+- text: 은지 유나 공주옷 입고 연애의조건 챌린지
+  note: 디시 브브걸 갤 글 제목
+  src: https://gall.dcinside.com/mgallery/board/view/?id=bravegirls0409&no=1365433
+  text_en: Eunji and Yuna do the 연애의조건 (Love Options) challenge in princess dresses
+  note_en: DC Inside Brave Girls board post title

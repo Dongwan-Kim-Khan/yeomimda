@@ -1,0 +1,101 @@
+id: im-so-unique
+name:
+  ko: 아임 쏘 유니크
+  en: null
+aliases:
+- 아임..쏘 유니크
+- I'm so unique
+- Im So Unique
+kind: line
+origin:
+  region: kr
+  source: 뉴욕 크리에이터 파샤 그로즈도프의 릴스
+  note: '''아임 쏘 임폴턴트'', ''아임 쏘 배드 보이''처럼 상황에 맞춰 끝 낱말을 바꾼다.'
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/198
+fetch:
+  query:
+  - 아임 쏘 유니크
+  urls: []
+  local: null
+meaning: 흔한 행동을 하며 특별한 척 영어로 읊는 자기 풍자
+explain: 뉴욕 크리에이터 파샤 그로즈도프의 릴스에서 시작해 2026년 7월 말 한국에도 퍼졌다. 오트라떼를 시키는 정도의 일에 무표정으로 '아임 쏘 유니크'라고 말한다. 별것 아닌 취향이나 행동을
+  대단한 듯 굴며 스스로 놀릴 때 쓴다.
+meaning_en: 'Self-mocking meme: doing something totally normal while seriously saying ''I''m so unique…''.'
+emotion:
+- 자기풍자
+- 진지
+use_when:
+- 남들 다 듣는 노래를 내 취향이라고 소개할 때
+- 새벽에 한 번 일찍 일어나고 뿌듯해할 때
+- 빨간불에 길 건넌 정도로 반항아인 척할 때
+- 카페에서 우유만 바꿔 놓고 우쭐할 때
+use_when_en:
+- When you present a hit song as your own niche taste
+- When you wake up early once and feel important
+- When a tiny rule break makes you feel like a rebel
+- When swapping your milk at a cafe makes you smug
+avoid:
+- 진짜 자기 홍보처럼 쓰기
+- 크리에이터(파샤 그로즈도프) 영상을 그대로 쓰기
+- 평범한 행동이 아닌 진짜 특이한 행동에 쓰기
+avoid_en:
+- Using it as genuine self-promotion
+- Using the creator's (Pasha Grozdov) video as is
+- Truly unusual actions rather than ordinary ones
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 평범한 행동을 천천히 보여 준 뒤 카메라를 빤히 보는 무표정 컷에 서툰 발음으로 한마디만 넣는다.
+  example:
+    situation: 남들 다 먹는 마라탕 시킴
+    text: 아임 쏘 유니크…
+    situation_en: Ordered the malatang everyone else eats
+    text_en: I'm so unique…
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-7
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 파샤 그로즈도프(@pashagrozdov)
+  works: []
+  situations:
+  - 자기 풍자
+  - 셀프디스
+  - 일상
+  - 진지한 표정
+  - 오트라떼
+  - 영어 발음
+  - 자기 자랑
+  topic:
+  - 틱톡 챌린지
+  - 영어권 밈
+  - 코미디
+  find:
+  - 나는 특별해
+  - 평범한 행동 진지하게
+  - 자기 풍자 영상
+  - 유니크한 척
+  - 평범한 걸 특별한 척
+  - 뉴욕 크리에이터 릴스
+  - 진지한 표정 연기
+variants: []

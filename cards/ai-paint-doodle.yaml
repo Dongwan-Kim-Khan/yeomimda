@@ -1,0 +1,146 @@
+id: ai-paint-doodle
+name:
+  ko: AI 그림판 낙서
+  en: null
+aliases:
+- 그림판 낙서 프롬프트
+- ChatGPT 낙서풍
+- 낙서풍 템플릿
+- Scribble Style
+- 하찮은 그림 프롬프트
+- 하찮은 프롬프트
+- 세상에서 가장 하찮은 프롬프트
+- 하찮게 그려줘
+kind: image
+origin:
+  region: kr
+  source: 2026년 4월 30일 한 스레드 이용자가 올린 ChatGPT 그림 명령문
+  note: 샘 올트먼이 다시 올려 해외로 번졌고, 5월 5일 ChatGPT에 '낙서풍' 공식 템플릿이 생겼다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/25
+  src2: https://biz.heraldcorp.com/article/10731605
+fetch:
+  query:
+  - AI 그림판 낙서
+  urls:
+  - url: https://www.youtube.com/watch?v=uyLt7FSrO48
+    start: '0:20.5'
+    end: '1:36.5'
+    note: '''세상에서 제일 하찮은 AI 프롬프트 | GPT 이미지 2.0''(2026-05-01). 사진을 그림판으로 그린 것처럼 바꾸는 프롬프트의 유래와 소개가 0:20~1:36. 원본 Threads
+      게시물은 못 찾음.'
+  local: null
+template:
+  url: https://aimatters.co.kr/wp-content/uploads/2026/05/ChatGPT-Image.jpg
+  page: https://aimatters.co.kr/
+  file: cache/_templates/ai-paint-doodle.jpg
+  size:
+  - 2503
+  - 1254
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: 원본 사진 vs AI 그림판 낙서 대비 대표 이미지(2503x1254, 글자 없음). 특정 고정 틀이 아닌 프롬프트 유행 밈.
+meaning: 사진을 그림판 낙서처럼 하찮게 바꾸는 AI 그림
+explain: 2026년 4월 30일 한 스레드 이용자가 올린 ChatGPT 명령문에서 시작됐다. 사진을 마우스로 대충 그린 듯 삐뚤빼뚤하게 다시 그려 달라는 내용이다. 닮은 듯 안 닮은 결과가 웃겨서
+  친구나 반려동물 사진을 바꿔 놀 때 쓴다.
+meaning_en: A ChatGPT image prompt shared on Threads by a Korean user (April 2026) that went viral worldwide — images
+  in a crude MS Paint mouse-doodle style.
+emotion:
+- 엉성
+- 유머
+use_when:
+- 친구의 증명사진을 일부러 엉망인 그림으로 바꿔 보낼 때
+- 오늘 하루를 끄적인 낙서 한 장으로 보여 줄 때
+- 음식 사진을 하찮은 그림체로 다시 그리게 할 때
+- 강아지 사진을 낙서로 바꿔 프로필에 걸 때
+use_when_en:
+- When you send a friend a deliberately awful drawing of their ID photo
+- When you sum up your day as one scribble
+- When you turn a food photo into a pitiful doodle
+- When you set a scribbled version of your dog as your profile picture
+avoid:
+- 실존 인물·타인 얼굴 사진을 낙서풍으로 바꿔 조롱하기
+- 원래 프롬프트·출처 없이 쓰기
+avoid_en:
+- Turning photos of real people's faces into doodles to mock them
+- Using it without the original prompt or source
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 원본 사진을 1초 보여 준 뒤 낙서판으로 툭 바꾸고, 설명 없이 효과음 하나만 넣는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-4
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 샘 올트먼
+  works:
+  - ChatGPT
+  - GPT Image 2.0
+  - Threads
+  situations:
+  - 하찮음
+  - 못 그린 그림
+  - 프로필 사진
+  - AI 이미지
+  - 반려동물
+  - 친구 사진 변형
+  - AI
+  - 낙서
+  - 리터치
+  - 트렌드
+  see:
+  - 낙서
+  - 그림
+  topic:
+  - AI·기술
+  - 인터넷 문화
+  from:
+  - 챗지피티
+  find:
+  - 그림판 낙서 스타일
+  - AI 낙서 그림
+  - 손그림 느낌 AI
+  - 프롬프트 유행
+  - 낙서풍 이미지
+  - AI 그림 변환
+variants:
+- text: 점점 진화하는 하찮은 그림체 프롬프트
+  note: 디시 UFC 갤러리 글 제목, 낙서풍 프롬프트로 만든 그림들을 모아 올림
+  src: https://gall.dcinside.com/mgallery/board/view/?id=ufcmma&no=1317433
+  best: true
+  text_en: The prompt for that crude, silly drawing style keeps evolving
+  note_en: DC Inside UFC board title; collected doodle-prompt images
+- text: OpenAI 공식 이미지 템플릿 '낙서풍(scribble)'
+  note: '헤럴드경제: 오픈AI가 챗GPT 이미지 템플릿에 추가'
+  src: https://biz.heraldcorp.com/article/10731605
+  use: false
+- text: xAI 그록도 별도 템플릿 출시
+  note: 헤럴드경제 서술
+  src: https://biz.heraldcorp.com/article/10731605
+  use: false
+- text: 하찮은 프롬프트 응용
+  note: 디시 갤러리 글 제목, 낙서풍 프롬프트를 바꿔 만든 그림을 올림
+  src: https://gall.dcinside.com/mgallery/board/view/?id=zetam&no=1505601
+  text_en: A spin on the crude little prompt
+  note_en: DC gallery post title; art from a tweaked doodle prompt

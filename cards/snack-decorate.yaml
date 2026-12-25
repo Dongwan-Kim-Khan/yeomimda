@@ -1,0 +1,132 @@
+id: snack-decorate
+name:
+  ko: 과자 사진 꾸미기(과자 사꾸)
+  en: null
+aliases:
+- 과자 사꾸
+- 과자 사진 꾸미기
+- 과자 포장지 사진
+- 맥도날드 감자튀김 샷(miss you)
+kind: format
+origin:
+  region: kr
+  source: 맥도날드 감자튀김 'M' 샷 → 오리온 '나!' 과자 → 최애 과자
+  year: 2026
+  who: null
+  line: 나! 지금 퇴근해 / 나! 책 읽어(기사 예시)
+  look: 과자 봉지 글자로 문장을 만든 사진
+  verified: web
+  src: https://letter.wepick.kr/post/24986
+fetch:
+  query:
+  - 과자 사진 꾸미기 나 과자
+  urls: []
+  local: null
+meaning: 과자 포장 글자로 하고 싶은 말을 만드는 사진
+explain: 과자 봉지의 글자를 골라 배열해 한 문장을 만드는 놀이로, 2026년에 유행했다. 감자튀김 'M' 사진에서 오리온 '나!' 과자를 거쳐 여러 과자로 번졌고, 근황이나 마음을 귀엽게 전할
+  때 쓴다.
+meaning_en: Spelling out messages with lettering from snack packets
+emotion:
+- 귀여움
+- 일상
+use_when:
+- 싸운 친구에게 미안하다는 말을 돌려서 전할 때
+- 시험 앞둔 후배 책상에 응원을 올려놓을 때
+- 점심 뭐 먹을지 단톡방에 색다르게 물을 때
+- 편의점에서 야간 근무하다 심심해 내 처지를 적을 때
+use_when_en:
+- When you say sorry to a friend the roundabout way
+- When you leave a cheer on a junior's desk before exams
+- When you ask the group about lunch with flair
+- When you spell out your mood on a slow night shift
+avoid:
+- 유행이 지났는데 새 밈처럼 소개하기
+- 과자 브랜드 광고처럼 보이게 쓰기
+- 문장을 포장 글자로 못 만든 채 쓰기
+avoid_en:
+- Presenting this dated format as a new meme
+- Using it so it looks like an ad for a snack brand
+- Posting when the package letters don't actually form the sentence
+swap:
+  keep:
+  - 포장 글자로 만든 문장
+  change:
+  - 문장
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초. 과자 포장 글자로 만든 문장 사진을 일상 컷 사이에 박에 맞춰 보여 준다. 무음.
+  example:
+    situation: 종강한 날 친구에게 알릴 때
+    text: 나! 종강해
+    situation_en: With letters from snack packaging
+    text_en: 나! (Me!) Term's over
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-05
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 오리온 '나!' 샌드위치 과자
+  - 맥도날드 감자튀김 'M' 샷(Miss you)
+  - 민음사
+  - 미래의창
+  - 세븐일레븐 코리아(인스타그램)
+  situations:
+  - 일상 기록
+  - 감정 표현
+  - 퇴근
+  - 최애 과자
+  - 편의점
+  - 마케팅 놀이
+  - 한 글자만 맞아도 됨
+  see:
+  - 과자
+  - 포장지
+  topic:
+  - 음식
+  - 인터넷 문화
+  - 쇼핑
+  from:
+  - 오리온
+  find:
+  - 과자 봉지로 문장
+  - 과자 글자 배열
+  - 나 과자
+  - 과자 사진 찍기
+  - 과자 꾸미기
+  - 퇴근 인증
+  - 봉지 글씨
+variants:
+- text: 나! 지금 퇴근해 / 나! 책 읽어
+  note: 위픽레터(2026-05-03)가 소개한 오리온 '나!' 과자 봉지로 일상·감정을 표현하는 예
+  src: https://letter.wepick.kr/post/24986
+  best: true
+  text_en: 나! (Me!) I'm leaving work now / 나! I'm reading a book
+  note_en: 'Wepick Letter 2026-05-03: Orion ''나!'' snack bags as captions'
+- text: 오늘 [예감] 좋음! / [아이비] 켜 봐 좀 / 나랑 뽀[뽀또] 하자 / 내가 [통크] 게 다 쏜다!!
+  note: 좋아하는 과자 이름 글자를 문장에 끼워 넣는 확장형
+  src: https://letter.wepick.kr/post/24986
+  text_en: I have a good [Yegam] feeling today! / Turn on the [Ivy] / Kiss me [Ppotto] / I'll treat big [Tonk]!!
+    (snack-name puns)
+  note_en: 'Next step: snack names slotted into sentences'
+- text: M으로 Miss you / 가로로 눕혀 'ㅌ'
+  note: 맥도날드 감자튀김 로고 'M' 글자 놀이가 국내에서 변주된 예(민음사 활용)
+  src: https://letter.wepick.kr/post/24986
+  use: false
+- text: 출판사 막내 마케터의 하루
+  note: 미래의창이 '나!' 과자로 쓴 콘텐츠 사례
+  src: https://letter.wepick.kr/post/24986
+  use: false

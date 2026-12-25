@@ -1,0 +1,163 @@
+id: neogulman
+name:
+  ko: 너굴맨이 처리했으니 안심하라구
+  en: Neogulman has handled it
+aliases:
+- 너굴맨
+- 라쿤 낚시
+- 힘내라 너구리
+- 침팬빌런
+- 빠굴맨
+- 토끼맨
+- 너굴맨 블라인드
+kind: image
+origin:
+  region: kr
+  source: 디시 고전게임 갤러리 낚시글(2016 후반)
+  year: 2016
+  who: 커뮤니티
+  line: ~는 너굴맨이 처리했으니 안심하라구
+  look: 라쿤 사진 + 대사(검열 짤)
+  verified: web
+  src: https://namu.wiki/w/%EB%84%88%EA%B5%B4%EB%A7%A8
+fetch:
+  query:
+  - 너굴맨 짤
+  urls:
+  - url: https://www.youtube.com/watch?v=Rs7u2TTPXFE
+    start: null
+    end: null
+    note: '''chimps vs. raccoon''(90초, 2012-10-15). 나무위키가 ''침팬빌런''의 원본 동영상이라 한 영상이며 너굴맨 사진 자체의 원본은 아님. 너굴맨은 2016년
+      후반 디시인사이드 고전게임 갤러리에서 시작된 스톡 사진 낚시 밈이라 영상 시각은 없음.'
+  local: null
+template:
+  url: http://i1.ruliweb.com/cmt/17/07/07/15d199f7dc9346e89.jpeg
+  page: https://www.namu.moe/w/%EB%84%88%EA%B5%B4%EB%A7%A8
+  file: cache/_templates/neogulman.jpg
+  size:
+  - 337
+  - 309
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 너굴맨 짤방 원형 라쿤 스튜디오 사진(글자 없는 빈 틀, 337x309)
+meaning: 자극적인 제목 뒤에 라쿤 사진으로 검열하는 낚시
+explain: 2016년 후반 디시 고전게임 갤러리 낚시글에서 나온 형식으로, 자극적인 제목 뒤에 라쿤 사진과 '너굴맨이 처리했으니 안심하라구'가 나온다. 결말이 시시한 낚시에 쓴다.
+meaning_en: '''Neogulman (the raccoon) handled it, rest easy'' — clickbait that censors a shocking title with a
+  raccoon photo.'
+emotion:
+- 능청
+- 안심
+use_when:
+- 민감한 것을 가릴 때 라쿤 얹기
+- 충격적인 제목을 달고 열어 봤더니 별일 아닐 때
+- 유출 사진이라더니 알고 보니 내 점심 사진일 때
+- 속보 같은 낚시 제목 뒤에 시시한 결말이 나올 때
+use_when_en:
+- Covering something sensitive with a raccoon
+- When a shocking headline turns out to be nothing
+- When the 'leaked photo' is actually just a photo of your lunch
+- When a breaking-news style clickbait ends in a boring reveal
+avoid:
+- 실제로 가려야 하는 민감 정보를 라쿤으로만 가리고 끝내기
+- 라쿤 사진을 크게 오래 쓰기(저작권)
+- 제목 낚시 없이 사진만 쓰기
+avoid_en:
+- Hiding truly sensitive info with only a raccoon and leaving it at that
+- Showing the raccoon photo big and long (copyright)
+- The photo alone, with no clickbait title
+swap:
+  keep:
+  - 라쿤 사진·대사
+  change:
+  - 가리는 대상
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2초. 민감한 제목 아래 라쿤 사진과 대사를 박에 맞춰 올린다. 무음.
+  example:
+    situation: 시험 점수 공개 대신
+    text: 점수는 너굴맨이 처리했으니 안심하라구
+    situation_en: Instead of revealing the exam score
+    text_en: Neogulman (the raccoon) handled the score, so rest easy
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 라쿤 사진 원본에 저작권이 있어요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 코지마 마코(프로듀스 48 자기소개)
+  - 시저(혹성탈출 시리즈, 침팬빌런 상징 사진)
+  - 앤디 서키스
+  - 타노스
+  - 마동석
+  works:
+  - 디시인사이드 고전게임 갤러리
+  - 마비노기 광고
+  - 메이플스토리 2017 만우절 이벤트(라쿤맨)
+  - 프로듀스 48
+  - 리그 오브 레전드 DWG 케넨 스킨
+  - '어벤져스: 인피니티 워(토끼맨 변형)'
+  situations:
+  - 낚시글
+  - 검열
+  - 가림막
+  - 19금 낚시
+  - 안심
+  - 야한 짤 가리기
+  - 귀여운 동물
+  see:
+  - 너구리
+  - 동물
+  topic:
+  - 동물
+  - 게임
+  from:
+  - 디시인사이드
+  - 메이플스토리
+  find:
+  - 라쿤 사진
+  - 낚시글
+  - 검열 가림
+  - 안심하라구
+  - 너구리가 처리
+  - 제목 낚시
+  - 자극적인 제목
+  - 만우절 이벤트
+variants:
+- text: ~는 너굴맨이 구했으니 안심하라구!
+  note: 낚시글 제목 뒤에 붙이는 대사
+  src: https://namu.wiki/w/%EB%84%88%EA%B5%B4%EB%A7%A8
+  use: false
+- text: 거기까지다 너굴맨!
+  note: 침팬빌런(침팬지) 파생 베리에이션 대사
+  src: https://namu.wiki/w/%EB%84%88%EA%B5%B4%EB%A7%A8
+  text_en: That's far enough, 너굴맨 (Raccoon Man)!
+  note_en: Line from a spin-off with a chimpanzee villain
+- text: 몇 초 동안 가리고 있을게! 그 사이에 도망쳐!
+  note: 호감 아닌 인물 사진 앞에서 너굴맨이 희생하는 변형
+  src: https://namu.wiki/w/%EB%84%88%EA%B5%B4%EB%A7%A8
+  text_en: I'll cover it for a few seconds! Run away in the meantime!
+  note_en: Variant where Neogulman sacrifices himself
+- text: 너구리 마코가 있으니까 안심하라구!
+  note: 프로듀스 48 코지마 마코 1분 자기소개 영상
+  src: https://namu.wiki/w/%EB%84%88%EA%B5%B4%EB%A7%A8
+  best: true
+  text_en: Raccoon Mako is here, so rest easy!
+  note_en: 'Parody 2.3: Produce 48''s Kojima Mako self-intro video'
+- text: 힘내라 너구리
+  note: 너굴맨 이전에 혐짤·공포짤 제목 뒤 안도용으로 쓰던 라쿤 사진 낚시
+  src: https://namu.wiki/w/%EB%84%88%EA%B5%B4%EB%A7%A8
+  use: false

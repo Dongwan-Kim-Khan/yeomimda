@@ -1,0 +1,138 @@
+id: sohye-singer
+name:
+  ko: 소혜야, 가수가 하고 싶어?
+  en: Sohye, do you want to be a singer?
+aliases:
+- 가수가 하고 싶어?
+- 배윤정 가수가 하고 싶어
+- 소혜야 가수가 하고 싶어
+kind: scene
+origin:
+  region: kr
+  source: 프로듀스 101 4회 (Mnet)
+  year: 2016
+  who: 배윤정(트레이너) / 김소혜
+  line: 소혜야, 가수가 하고 싶어?  / 네.
+  look: 실수를 반복해 얼어붙은 분위기 속 다그치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%86%8C%ED%98%9C%EC%95%BC%20%EA%B0%80%EC%88%98%EA%B0%80%20%ED%95%98%EA%B3%A0%20%EC%8B%B6%EC%96%B4%3F
+fetch:
+  query:
+  - 소혜야 가수가 하고 싶어
+  - 배윤정 소혜
+  urls:
+  - url: https://www.youtube.com/watch?v=nCOj947SFCM
+    start: 65.5
+    end: 72.0
+    note: 'Mnet TV(공식) — 프로듀스101 EP.04 공식 티저 284초. 자막: 66.4s "소혜야. 네." 68.4~70.6s "가수가 하고 싶어?"'
+  local: null
+meaning: 압박감이 큰 다그침. 되묻는 말로 분위기를 얼어붙게 함
+explain: 〈프로듀스 101〉 4회에서 트레이너 배윤정이 실수를 반복하는 김소혜에게 '소혜야, 가수가 하고 싶어?' 하고 다그친 장면. 같은 실수를 반복하는 사람을 정색하고 다그칠 때 쓴다.
+meaning_en: '"Sohye, do you want to be a singer?" — a high-pressure rebuke whose question freezes the room.'
+emotion:
+- 긴장
+- 싸늘함
+use_when:
+- 실수한 사람에게 쏘아붙이는 장면 패러디
+- 분위기 급변 컷
+- 같은 실수를 세 번째 반복해서 팀장이 정색할 때
+- 과제 오류를 계속 못 고치는 후배를 선배가 다그칠 때
+- 연습을 안 해 온 친구에게 선생님이 조용히 물을 때
+use_when_en:
+- Parody of snapping at someone who messed up
+- Sudden mood-shift shots
+- When your boss goes cold after your third identical mistake
+- When a senior presses a junior who keeps failing to fix the same error
+- When a teacher quietly asks a student who didn't practice
+avoid:
+- 실존 참가자를 조롱하는 쪽으로 쓰기
+- 방송 원본을 길게 쓰기(저작권)
+- 진짜 압박 면담·갑질에 쓰기
+avoid_en:
+- Using it to mock the real contestant
+- Using the original TV footage for long (copyright)
+- Using it for real high-pressure meetings or abuse of power
+swap:
+  keep:
+  - 싸늘하게 묻는 말투
+  change:
+  - '''OO하고 싶어?'' 대상'
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 실수한 사람에게 쏘아붙이는 컷에 싸늘하게 묻는 말투를 원음으로 짧게 인용한다. 방송 원본은 2.5초를 넘기지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 방송 영상과 자막의 저작권은 방송사에 있어요. 쓰더라도 짧게만 인용하세요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 배윤정(댄스 트레이너)
+  - 김소혜
+  - 김세정
+  - 권혁수(SNL 패러디)
+  works:
+  - 프로듀스 101 4회
+  - 라디오스타(2018-08-15, 발언 의도 해명)
+  - SNL IOI편
+  - 꽃길만 걷자
+  - 음악의 신 2
+  situations:
+  - 다그침
+  - 실력 부족
+  - 진심 확인
+  - 압박 면접
+  - 오디션
+  - 혼남
+  - 의욕 질문
+  see:
+  - 연습생
+  - 여자
+  topic:
+  - 아이돌
+  - 예능
+  - 말투·대사
+  from:
+  - 프로듀스101
+  - 프로듀스 101
+  find:
+  - 가수 하고 싶냐고 다그침
+  - 연습생 혼나는 장면
+  - 얼어붙은 분위기
+  - 춤 선생님 호통
+  - 실수 반복할 때
+  - 살벌한 연습실
+  - 되묻는 말투
+variants:
+- text: 소혜야. 효도가 하고 싶어?
+  note: SNL IOI편 권혁수의 최초 패러디
+  src: https://namu.wiki/w/%EC%86%8C%ED%98%9C%EC%95%BC%20%EA%B0%80%EC%88%98%EA%B0%80%20%ED%95%98%EA%B3%A0%20%EC%8B%B6%EC%96%B4%3F
+  best: true
+  text_en: Sohye. Do you want to be a good daughter?
+  note_en: First parody, by Kwon Hyuk-soo on SNL Korea
+- text: 소혜야 소년들이 보고 싶어?
+  note: 프로듀스 101 시즌2 카운트다운 101에서 배 트레이너가 한 패러디
+  src: https://namu.wiki/w/%EC%86%8C%ED%98%9C%EC%95%BC%20%EA%B0%80%EC%88%98%EA%B0%80%20%ED%95%98%EA%B3%A0%20%EC%8B%B6%EC%96%B4%3F
+  text_en: Sohye, do you want to see the boys?
+  note_en: A trainer's parody on Produce 101 season 2
+- text: 수민씨 가수가 하고 싶어? / 소희야 가수가 하고 싶어?
+  note: 음악의 신 2 9화 / 꽃길만 걷자 3화 배 트레이너 특별출연
+  src: https://namu.wiki/w/%EC%86%8C%ED%98%9C%EC%95%BC%20%EA%B0%80%EC%88%98%EA%B0%80%20%ED%95%98%EA%B3%A0%20%EC%8B%B6%EC%96%B4%3F
+  text_en: Su-min, do you want to be a singer? / So-hee, do you want to be a singer?
+  note_en: Parodies in two TV shows with the trainer's cameo
+- text: 문복아 가수가 하고싶어?
+  note: 헤럴드POP
+  src: https://namu.wiki/w/%EC%86%8C%ED%98%9C%EC%95%BC%20%EA%B0%80%EC%88%98%EA%B0%80%20%ED%95%98%EA%B3%A0%20%EC%8B%B6%EC%96%B4%3F
+  text_en: Moonbok, do you want to be a singer?
+  note_en: Herald POP

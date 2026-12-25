@@ -1,0 +1,118 @@
+id: ilgi-anha-nan-moreuneun-il
+name:
+  ko: 읽지않음 난 모르는 일
+  en: null
+aliases:
+- 읽씹 난 모르는 일
+- 읽지않음 난 모르는 일
+- 읽지 않음
+kind: line
+origin:
+  region: kr
+  source: '''읽지않음 난 모르는 일'', 한 X 사용자가 공유한 카카오톡 대화에서 시작'
+  note: 읽고 답하지 않는 '읽씹'에 시치미 떼기를 합친 말이다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/20
+fetch:
+  query:
+  - 읽씹 난 모르는 일
+  urls: []
+  local: null
+meaning: 싫은 소식을 안 읽은 셈 치겠다고 시치미 떼는 말
+explain: 한 X 이용자가 올린 카카오톡 대화에서, 메시지를 뻔히 보고도 '읽지않음 난 모르는 일'이라고 답한 데서 퍼졌다. 2026년 초에 유행했다. '○○라고? 읽지않음'처럼 마감이나 통장 잔고
+  같은 믿기 싫은 현실을 모른 척할 때 쓴다.
+meaning_en: '''Unread — not my problem'' — reading a message but pretending you didn''t to dodge the situation.'
+emotion:
+- 회피
+- 뻔뻔
+use_when:
+- 새해가 벌써 한 달이나 지났다는 걸 알았을 때
+- 돈 보내라는 친구 톡을 보고 답을 미룰 때
+- 팀플 마감 알림이 떴을 때
+- 카드 명세서 금액을 보고 화면을 덮을 때
+use_when_en:
+- When you realize a month of the new year is already gone
+- When you stall on a friend's text asking for money
+- When the group project deadline alert pops up
+- When you flip your phone over after seeing the card bill
+avoid:
+- 진짜 중요한 연락(응급·가족)을 읽고 모른 척하는 연출
+- 상대를 실제로 무시하는 용도
+- 읽씹 상황이 아닌 장면에 쓰기
+avoid_en:
+- Showing someone ignoring truly important messages (emergency, family)
+- Using it to actually ignore someone
+- Scenes that aren't about leaving a message on read
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 알림창을 누르려던 손을 멈추는 컷 뒤에 '읽지않음'을 도장처럼 쾅 찍고 고개를 돌린다.
+  example:
+    situation: 조별과제 단톡 '누가 PPT 해?'
+    text: 읽씹 난 모르는 일
+    situation_en: 'Group chat: ''who''s doing the PPT?'''
+    text_en: Left on read — not my problem
+tts:
+  ok: true
+  read: 읽씹 / **난 모르는 일**~
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-1
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 카카오톡
+  - X(트위터)
+  situations:
+  - 읽씹
+  - 현실 도피
+  - 마감
+  - 시치미
+  - 회피
+  - 메시지
+  - 부담스러운 사실
+  see:
+  - 카카오톡
+  - 채팅
+  topic:
+  - 스마트폰·메신저
+  - 친구
+  - 말투·대사
+  from:
+  - 카카오톡
+  find:
+  - 읽고 모른 척
+  - 메시지 읽씹
+  - 답장 안 하고 회피
+  - 카톡 안 읽은 척
+  - 읽었는데 모르는 척
+  - 답장 피하기
+  - 읽음 표시 무시
+variants:
+- text: 벌써 3개월? 읽지 않음 난 모르는 일
+  note: 시간이 훌쩍 지난 걸 외면하는 유튜브 영상 제목
+  src: https://www.youtube.com/watch?v=AkurHzqblKM
+  best: true
+  text_en: Three months already? 읽지 않음 난 모르는 일 (unread, not my problem)
+  note_en: YouTube title ignoring how much time has passed
+- text: 돈이 없다고? 읽지않음. 난 모르는 일.
+  note: 스타듀밸리 플레이 영상 제목, 게임 속 돈이 바닥난 상황
+  src: https://www.youtube.com/watch?v=YgaeECbyN60
+  text_en: No money? 읽지않음. 난 모르는 일. (Unread. Not my problem.)
+  note_en: Stardew Valley gameplay video title; out of in-game money

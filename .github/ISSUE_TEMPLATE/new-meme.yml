@@ -1,0 +1,77 @@
+name: 새 밈 제보
+description: 카드에 없는 밈을 알려 주세요 (Suggest a meme that has no card yet)
+title: "[새 밈] "
+labels: ["new-meme"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        카드에 없는 밈을 알려 주시면 확인해서 카드로 만듭니다. 직접 카드를 쓰고 싶다면 [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md)를 보고 PR을 올려 주세요.
+        먼저 같은 밈이 이미 있는지 사이트나 `python scripts/meme.py search <이름>`으로 찾아봐 주세요.
+        영상·짤 파일은 올리지 말고 **주소만** 적어 주세요.
+  - type: input
+    id: name
+    attributes:
+      label: 밈 이름
+      description: 사람들이 부르는 이름. 별명이 있으면 같이 적어 주세요.
+      placeholder: "예: 무야호 (그만큼 신나시는 거지)"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 종류
+      options:
+        - 장면 (영상 한 컷)
+        - 짤 (그림 한 장)
+        - 소리 (효과음·음악·목소리)
+        - 문구 (말투·유행어)
+        - 형식 (편집 틀·챌린지)
+        - 모르겠음
+    validations:
+      required: true
+  - type: textarea
+    id: original
+    attributes:
+      label: 원문 대사 / 생김새
+      description: 원문 그대로의 대사(자막), 그리고 화면이 어떻게 생겼는지. 기억으로 쓴 것이면 그렇게 적어 주세요.
+      placeholder: |
+        대사: "무야호~" (자막: 그만큼 신나시는 거지)
+        생김새: 실내, 두 팔을 들고 외치는 할아버지, 예능 자막
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: 출처 2곳 (URL)
+      description: 서로 다른 곳 2개. 나무위키, 뉴스 기사, 밈 해설 글·영상, 커뮤니티 글 등. 한 곳밖에 없으면 한 곳만 적고 그렇다고 알려 주세요.
+      placeholder: |
+        1. https://
+        2. https://
+    validations:
+      required: true
+  - type: input
+    id: original-link
+    attributes:
+      label: 원본 링크와 시각
+      description: 원본 영상 주소와 그 밈이 나오는 구간(시작~끝). 공식 채널이 있으면 그쪽으로. 짤이면 처음 올라온 곳.
+      placeholder: "https://www.youtube.com/watch?v=…  4:30 ~ 4:38"
+    validations:
+      required: false
+  - type: textarea
+    id: why
+    attributes:
+      label: 왜 넣으면 좋은가
+      description: 어떤 장면에 쓰는지, 요즘 얼마나 쓰이는지. 쓰면 안 되는 상황이 있으면 같이.
+      placeholder: "예: 좋은 소식이 터진 직후 컷에 원음으로. 추모·사과 장면에는 안 씀."
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: 확인
+      options:
+        - label: 같은 밈 카드가 아직 없는 것을 확인했습니다.
+          required: true
+        - label: 혐오·비하, 성적 소재, 피해자 조롱, 일반인·미성년자의 사진·영상이 원본인 밈이 아닙니다.
+          required: true

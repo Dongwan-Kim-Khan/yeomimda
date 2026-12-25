@@ -1,0 +1,111 @@
+id: jeoreul-jeonjeogeuro
+name:
+  ko: 저를 전적으로 믿으셔야 합니다
+  en: You must trust me completely (SKY Castle)
+aliases:
+- 전적으로 믿으셔야 합니다
+- 김주영 쓰앵님
+- 쓰앵님
+kind: scene
+origin:
+  region: kr
+  source: SKY 캐슬 (JTBC 드라마) 2회
+  year: 2018
+  who: 김주영(김서형 분)
+  line: 저를 전적으로 믿으셔야 합니다
+  look: 검은 목폴라를 입고 머리를 꽉 올려 묶은 여자가 차가운 얼굴로 정면을 노려보는 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%EA%B9%80%EC%A3%BC%EC%98%81(SKY%20%EC%BA%90%EC%8A%AC)
+  src2: https://www.segye.com/newsView/20260513508520
+fetch:
+  query:
+  - SKY 캐슬 김주영 저를 믿으셔야 합니다 JTBC
+  urls:
+  - url: https://www.youtube.com/watch?v=GIeTWr2hUSM
+    start: '0:46.6'
+    end: '0:50.0'
+    note: JTBC Drama — 김주영이 한서진에게 '어머니, 저를 믿으셔야 합니다'라고 말하는 장면
+  local: null
+meaning: 확신에 찬 무거운 말투로 믿고 맡기라 요구함
+explain: JTBC 드라마 〈SKY 캐슬〉 2회에서 입시 코디네이터 김주영(김서형)이 한서진에게 건넨 장면에서 퍼진 말이다. 실제 대사는 '어머니, 저를 믿으셔야 합니다'와 '예서의 성적은 전적으로
+  저한테 맡기시고'가 따로 나온다. 극 중 호칭 '쓰앵님'과 함께 장난스레 믿고 맡기라 밀어붙일 때 쓴다.
+meaning_en: A chillingly confident line from SKY Castle demanding total trust, used jokingly whenever you insist
+  someone follow your plan.
+emotion:
+- 위압
+- 확신
+- 진지함
+- 웃김
+use_when:
+- 친구 여행 일정표를 내가 다 짤 테니 따라오라고 할 때
+- 게임에서 팀원에게 내 작전대로 가 보자고 우길 때
+- 조별과제 발표 직전 조원들에게 맡겨 두라고 큰소리칠 때
+- 처음 만들어 보는 요리를 가족에게 먹어 보라고 권할 때
+use_when_en:
+- When you insist on planning the whole group trip for friends
+- When you urge teammates to follow your risky game strategy
+- When you tell group-project members to leave the presentation to you
+- When you persuade family to try a dish you are cooking for the first time
+avoid:
+- 실제 투자·사기·불법 권유 홍보물
+- 입시 스트레스나 실제 학교 폭력 사건을 가볍게 다루는 글
+avoid_en:
+- Real investment, scam, or shady sales promotions
+- Content making light of severe exam stress or school violence
+swap:
+  keep:
+  - 차분하고 무거운 존댓말 톤
+  - '''전적으로''의 단호함'
+  change:
+  - 믿으라고 하는 대상
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 3초 안팎, 원음 그대로. 직전에 허술한 자신감이나 실패 예감을 깔아 주면 대비가 산다.
+  example:
+    situation: 친구가 길치인데도 지도 앱을 안 켜고 앞장설 때
+    text: 저를 전적으로 믿으셔야 합니다
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2019
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 방송사에 있고 배우 초상권도 조심해야 해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 김서형
+  works:
+  - SKY 캐슬
+  situations:
+  - 설득
+  - 장담
+  - 허세
+  - 카리스마
+  see:
+  - 올백 머리
+  - 검은 옷
+  - 무표정
+  - 여자
+  topic:
+  - 드라마
+  - 말투·대사
+  - 표정 짤
+  from:
+  - SKY 캐슬
+  find:
+  - 올백머리 여자 무섭게 믿으라고
+  - 쓰앵님 짤
+  - 김서형 스카이캐슬
+  - 전적으로 맡기라는 장면
+  - 진지한 표정으로 믿으셔야

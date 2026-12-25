@@ -1,0 +1,115 @@
+id: jjanggu-justice
+name:
+  ko: 정의의 반대는 또 다른 정의
+  en: The opposite of justice is another justice
+aliases:
+- 정의의 반대말은 악이 아니고
+- 정의의 반대는 또 다른 정의
+- 또 다른 정의
+kind: line
+origin:
+  region: kr
+  source: 짱구 아빠 대사로 알려졌지만 원작과 방송에는 없는 말. 극장판 〈암흑 마왕 대추적〉(1997)의 대사라는 설명도 있음
+  year: 1997
+  who: 신형만
+  line: 정의의 반대말은 ‘악’이 아니고 또 다른 정의다
+  look: null
+  verified: web
+  src: https://www.wikitree.co.kr/articles/247129
+fetch:
+  query:
+  - 짱구 정의의 반대는 또 다른 정의
+  urls: []
+  local: null
+meaning: 관점 차이 명언
+explain: '''정의의 반대말은 악이 아니고 또 다른 정의다''라는 말로, 짱구 아빠 대사로 알려졌지만 원작과 방송에는 없다. 극장판(1997) 대사라는 설명도 있다. 입장이 달라 둘 다 이해될
+  때 쓴다.'
+meaning_en: '"The opposite of justice is another justice" — a quote about differing viewpoints.'
+emotion:
+- 철학
+- 진지
+use_when:
+- 갈등 정리 장면
+- 서로 다른 입장 때문에 둘 다 맞다고 느껴질 때
+- 팀플 갈등에서 누구도 나쁘지 않았다고 정리할 때
+- 부모와 자식 의견이 달라 둘 다 이해될 때
+use_when_en:
+- Wrapping up a conflict
+- When both sides seem right because of their positions
+- When you wrap up a group project quarrel saying nobody was wrong
+- When parents and kids disagree and you understand both
+avoid:
+- 원작·방송 대사로 소개하기(인터넷 창작 문구)
+- 실제 전쟁·범죄에서 가해자를 두둔하는 용도
+- 애니 캐릭터 이미지를 길게 쓰기(저작권)
+avoid_en:
+- Presenting it as a line from the original work or show (it's fan-made)
+- Using it to defend the wrongdoer in real wars or crimes
+- Using anime character images for long (copyright)
+swap:
+  keep:
+  - 대사
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 갈등 정리 컷에 문구만 박에 맞춰. 소리 없음. 짱구 아빠 대사라고 소개하지 않는다.
+  example:
+    situation: 부먹 vs 찍먹 싸움 정리
+    text: 정의의 반대말은 '악'이 아니고 또 다른 정의다
+    situation_en: Settling the pour-vs-dip fight
+    text_en: The opposite of justice isn't 'evil' but another justice
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 애니메이션 원본에 저작권이 있어요. 실제 짱구 아빠(신형만)의 대사가 아니니 원작에서 나왔다고 쓰지 마세요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 신형만(짱구 아빠)
+  works:
+  - '짱구는 못말려 극장판: 암흑 마왕 대추적(위키트리 기사 기준 1997)'
+  situations:
+  - 관점 차이
+  - 정의
+  - 명언
+  - 논쟁
+  - 선악
+  - 입장 차이
+  see:
+  - 짱구 아빠
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 짱구는 못말려
+  find:
+  - 정의의 반대는 또 다른 정의
+  - 관점 차이
+  - 입장 차이 명언
+  - 정의 vs 정의
+  - 악이 아니라 정의
+  - 싸움의 이유
+  - 철학적 대사
+variants:
+- text: 가면라이더에서 정의의 반대는 또다른 정의라고 하잖아
+  note: 루리웹 글. 이 말을 꺼내 놓고 반박하는 글
+  src: https://bbs.ruliweb.com/etcs/board/300780/read/49168436
+  best: true
+  text_en: In Kamen Rider they say the opposite of justice is another justice, right?
+  note_en: Ruliweb post that brings up the quote, then rebuts it
+- text: 정의의 반대는 악이 아니라 또 다른 정의라는 말이 진짜인것 같더라
+  note: 루리웹 유머 게시판 글. 서로 옳다고 싸우는 걸 보고
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/69183129
+  text_en: It seems true that the opposite of justice isn't evil but another justice
+  note_en: Ruliweb humor post, watching both sides claim to be right

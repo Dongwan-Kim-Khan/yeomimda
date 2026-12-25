@@ -1,0 +1,138 @@
+id: hobak-gogu
+name:
+  ko: 호박고구마 호구마
+  en: Pumpkin sweet potato
+aliases:
+- 호구마
+- 호박고구마 씬
+- 밤구마(밤고구마의 줄임)
+kind: scene
+origin:
+  region: kr
+  source: 거침없이 하이킥 (MBC)
+  year: 2006
+  who: 문희(나문희)
+  line: 호구ㅁ…! 아니… / 호구마요? / 호! 박! 고! 구! 마!!!!! 이제 됐냐?! 이씨!
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%ED%98%B8%EB%B0%95%EA%B3%A0%EA%B5%AC%EB%A7%88
+  src2: null
+fetch:
+  query:
+  - 거침없이 하이킥 호박고구마
+  urls:
+  - url: https://www.youtube.com/watch?v=vgyvy-Jhxjw
+    start: '0:58.0'
+    end: '1:05.3'
+    note: MBCdrama(공식) — MBC 거침없이 하이킥 나문희가 '호박고구마! 호구마!' 폭발하는 명장면 (앞 맥락 '아니 호구마요?' 포함 시 0:55.0-1:05.3)
+  local: null
+meaning: 나문희가 '호박고구마'를 잘못 말하다 폭발하는 장면
+explain: 〈거침없이 하이킥〉에서 나문희가 '호박고구마'를 제대로 말하지 못해 더듬다가 결국 '호! 박! 고! 구! 마!' 하고 화내며 외치는 장면. 이름을 헷갈려 더듬다 맞힐 때 쓴다.
+meaning_en: Legendary sitcom scene of actress Na Moon-hee saying 'pumpkin sweet potato' in her own funny way.
+emotion:
+- 웃음
+use_when:
+- 코믹 장면
+- 이름을 헷갈려서 말을 더듬다가 결국 맞힐 때
+- 할머니가 외래어를 틀리게 말하다 화내실 때
+- 마트에서 이상한 이름의 채소를 발음하려 애쓸 때
+use_when_en:
+- Comic scenes
+- When you stumble on a name then finally get it right
+- When grandma mispronounces a foreign word and gets annoyed
+- When you struggle to pronounce a vegetable name at the market
+avoid:
+- 방송 원본 장면을 길게 쓰기(저작권)
+- 배우를 조롱하는 연출
+- 대사를 틀리게 적기
+avoid_en:
+- Using the original TV scene for long (copyright)
+- Staging it to mock the actress
+- Using it without confirming the exact line
+swap:
+  keep:
+  - 대사
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 코믹 컷에 박에 맞춰 짧게. 쓰기 전에 원본 장면에서 정확한 대사를 확인한다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: MBC 방송 원본이라 저작권은 MBC에 있어요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 나문희(극중 문희)
+  - 박해미(극중 해미)
+  - 이순재(극중 순재)
+  - 정준하(극중 준하)
+  works:
+  - 거침없이 하이킥 7화(MBC, 2006-11-14)
+  - 지붕뚫고 하이킥
+  - 다큐플렉스 청춘다큐 거침없이 하이킥 편(2021-12)
+  - 김치싸대기
+  situations:
+  - 폭발
+  - 참다 참다 분노
+  - 말실수
+  - 며느리 시어머니
+  - 밥상
+  - 갑자기 울다 그침
+  - 정정당함
+  - 깐죽
+  see:
+  - 할머니
+  - 고구마
+  - 화난 얼굴
+  topic:
+  - 드라마
+  - 코미디
+  - 음식
+  from:
+  - 하이킥
+  - 거침없이 하이킥
+  find:
+  - 호박고구마 외치는 할머니
+  - 호구마요
+  - 화나서 또박또박 말하는
+  - 한 글자씩 외치기
+  - 이제 됐냐고 소리지름
+  - 시트콤 할머니 명장면
+  - 고구마 장면
+  - 할머니 열 받음
+variants:
+- text: 호구마 먹다가 진짜 호구 되버림
+  note: 디시 마운자로 갤러리 글 제목(2026). 호박고구마를 '호구마'로 줄여 부르며 비싸게 산 자기를 호구에 빗댐
+  src: https://gall.dcinside.com/mgallery/board/view/?id=mounjaro&no=292696
+  best: true
+  text_en: Ate 호구마 (sweet pumpkin-potato) and became a real 호구 (sucker)
+  note_en: DC board post title (2026), pun on 호구
+- text: 고구마 호박
+  note: 극중 문희가 처음 한 말실수(해미가 '호박고구마'라고 정정)
+  src: https://namu.wiki/w/%ED%98%B8%EB%B0%95%EA%B3%A0%EA%B5%AC%EB%A7%88
+  use: false
+- text: 호구마요?
+  note: 문희가 '호구ㅁ…!' 하자 해미가 웃으며 되묻는 대사
+  src: https://namu.wiki/w/%ED%98%B8%EB%B0%95%EA%B3%A0%EA%B5%AC%EB%A7%88
+  use: false
+- text: 음~ 맛있다!(박해미) 합성
+  note: 한 뚝배기 하실래예 면치기 소리와 합성해 소스로 활용
+  src: https://namu.wiki/w/%ED%98%B8%EB%B0%95%EA%B3%A0%EA%B5%AC%EB%A7%88
+  use: false
+- text: 호구마냐 밤고구마냐
+  note: 디시 마운자로 갤러리 글 제목(2026), 어느 고구마가 더 맛있는지 묻는 투표 글
+  src: https://gall.dcinside.com/mgallery/board/view/?id=mounjaro&no=266061
+  text_en: 호구마 (pumpkin sweet potato) or chestnut sweet potato?
+  note_en: DC board poll title (2026)

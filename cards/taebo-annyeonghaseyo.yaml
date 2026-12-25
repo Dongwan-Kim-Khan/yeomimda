@@ -1,0 +1,116 @@
+id: taebo-annyeonghaseyo
+name:
+  ko: 안녕하세욧! (태보)
+  en: '"Annyeonghaseyo!" (Tae Bo diet video)'
+aliases:
+- 조혜련 태보 안녕하세요
+- 태보 인사
+- 조혜련과 태보의 저주
+- 절대태보해
+kind: scene
+origin:
+  region: kr
+  source: 조혜련의 태보 다이어트 비디오
+  year: null
+  who: 조혜련
+  line: 안녕하세요~! 조혜련입니다.
+  look: 머리띠를 한 여자가 무대에서 팔을 모아 힘차게 인사하며 카메라를 보는 운동 영상 첫머리
+  verified: checked
+  src: https://namu.wiki/w/%EC%A1%B0%ED%98%9C%EB%A0%A8%EA%B3%BC%20%ED%83%9C%EB%B3%B4%EC%9D%98%20%EC%A0%80%EC%A3%BC
+  src2: https://www.youtube.com/watch?v=r0G-5u8uZxA
+fetch:
+  query:
+  - 조혜련 태보 안녕하세요
+  urls:
+  - url: https://www.youtube.com/watch?v=CvfbnhITEf8
+    start: '0:50.2'
+    end: '0:52.5'
+    note: 조혜련이 태보 다이어트 비디오에서 '안녕하세요, 조혜련입니다' 하는 첫인사
+  local: null
+meaning: 기운 넘치게 터뜨리는 첫인사
+explain: 조혜련이 태보 다이어트 비디오를 열며 건네는 인사다. 2018년 이 영상을 음악에 맞춰 이어 붙인 합성물이 돌면서 '태보의 저주'라는 밈이 됐고, 나중에는 조혜련 본인도 예능에서 따라
+  했다. 시작부터 에너지를 한껏 끌어올려 등장할 때 쓴다.
+meaning_en: The high-energy greeting that opens a Korean Tae Bo workout video, popular after a 2018 remix made it
+  a meme.
+emotion:
+- 활기
+- 과장
+- 웃김
+use_when:
+- 동아리 첫 모임에서 크게 자기소개를 시작할 때
+- 팀플 발표를 맡아 첫 마디를 열 때
+- 1시간 지각하고도 회의에 당당히 들어설 때
+- 오랜만에 단톡방에 나타나 인사할 때
+use_when_en:
+- When you start your self-introduction loudly at the first club meeting
+- When you open a group presentation with your first line
+- When you walk into a meeting an hour late with full confidence
+- When you reappear in the group chat after a long silence
+avoid:
+- 진지한 사과나 조문 같은 자리에 인사로 쓰기
+- 조혜련 본인의 외모·체형을 놀리는 글
+- 광고·공모전에 영상 그대로 쓰기
+avoid_en:
+- As a greeting at a serious apology or condolence
+- Posts mocking the performer's looks or body
+- Using the original video as is in ads or contests
+swap:
+  keep:
+  - '''안녕하세요''를 길고 크게 끄는 말투'
+  change:
+  - 인사를 건네는 자리
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 2초쯤, 원래 소리 그대로. 인사하는 사람이 등장하는 순간에 맞춘다.
+  example:
+    situation: 동아리 첫 모임에서 자기소개를 시작할 때
+    text: 안녕하세욧!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: '2018'
+risk:
+  level: high
+  note: 운동 영상이라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 조혜련
+  works:
+  - 태보 다이어트
+  situations:
+  - 첫인사
+  - 등장
+  - 활기
+  - 과장
+  see:
+  - 머리띠
+  - 운동 무대
+  - 주먹 쥔 여자
+  - 정면 클로즈업
+  topic:
+  - 유튜버·스트리머
+  - 말투·대사
+  - 효과음
+  from:
+  - 태보 다이어트
+  find:
+  - 조혜련 태보 인사
+  - 운동 영상 안녕하세요 크게 외치는 여자
+  - 태보 밈
+  - 머리띠 하고 인사하는 여자 운동 영상
+  - 절대 태보해
+variants:
+- text: 절대 태보해
+  note: 2021년 예능 〈아는 형님〉 영상 제목
+  src: https://www.youtube.com/watch?v=r0G-5u8uZxA
+  text_en: Absolutely do Tae Bo
+  note_en: A title phrase from a 2021 variety-show clip about the meme.

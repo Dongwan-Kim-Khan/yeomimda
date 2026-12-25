@@ -1,0 +1,123 @@
+id: malnyeone-hani
+name:
+  ko: 말년에 ○○이라니! (이런 젠장)
+  en: This in my final days?! (Blue Tower)
+aliases:
+- 말년에 유격이라니
+- 이런 젠장 말년에
+- 최말년 절규
+kind: scene
+origin:
+  source: tvN 푸른거탑
+  year: 2012
+  who: 최종훈 (말년병장)
+  line: 이런 젠장! 말년에 ○○이라니!
+  look: 전역만 기다리던 말년병장 최종훈이 유격·정화조·페인트 작업·야간 근무 등 억까를 당할 때마다 눈을 부릅뜨고 하늘을 향해 절규하는 장면.
+  verified: checked
+  src: https://namu.wiki/w/%EC%B5%9C%EC%A2%85%ED%9B%88%28%ED%91%B8%EB%A5%B8%EA%B1%B0%ED%83%91%29
+  src2: https://ko.wikipedia.org/wiki/%ED%91%B8%EB%A5%B8%EA%B1%B0%ED%83%91
+fetch:
+  query:
+  - 푸른거탑 말년에 이런 젠장
+  - 말년에 유격이라니
+  urls:
+  - url: https://www.youtube.com/watch?v=jy094SPUIto
+    start: '0:01.9'
+    end: '0:11.3'
+    note: subs / mid
+  local: null
+meaning: 다 끝나갈 때 일이 터져 지르는 탄식
+explain: tvN 「푸른거탑」에서 전역만 기다리던 말년병장 최종훈이 험한 일이 떨어질 때마다 외친 대사다. ○○ 자리에 닥친 일을 넣어, 이제 쉬나 싶은 순간에 귀찮은 일이나 사고가 생겼을 때 쓴다.
+meaning_en: '''This, in my final days?!'' — a groan when trouble hits just as you''re almost done'
+emotion:
+- 억울함
+- 절규
+- 분노
+- 웃김
+use_when:
+- 종강 하루 전에 추가 과제가 올라왔을 때
+- 퇴근 오 분 전에 급한 수정 요청이 들어올 때
+- 알바 마지막 날 단체 손님이 몰려올 때
+- 여행 마지막 날 돌아가는 비행기가 취소됐을 때
+use_when_en:
+- When an extra assignment drops the day before break
+- When an urgent revision lands five minutes before quitting time
+- When a huge group arrives on your last shift
+- When your flight home gets cancelled on the last day
+avoid:
+- 특정 세대 조롱용 남용
+avoid_en:
+- Overusing it to mock a specific generation
+swap:
+  keep:
+  - '"이런 젠장"'
+  - '"말년에 ~이라니!" 리듬'
+  change:
+  - '"유격/작업/근무" 자리(막판에 터진 일)'
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 느긋하게 쉬는 컷 뒤에 새 일이 떨어지는 순간 얼굴을 확 당겨 잡고 '말년에 ○○이라니'를 크게 띄운다.
+  example:
+    situation: 4학년 2학기 마지막 날 조별과제 발표 당첨
+    text: 이런 젠장! 말년에 팀플이라니!
+    situation_en: Picked to present on the last day of senior year
+    text_en: Dang it! A group project, in my final days?!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: tvN(CJ ENM) 방송 원본이라 저작권이 있어요. 짧은 인용이나 글자 패러디는 부담이 적은 편이에요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 최종훈
+  works:
+  - 푸른거탑
+  situations:
+  - 억까
+  - 종강
+  - 퇴근
+  - 졸업
+  - 절규
+  see:
+  - 군인
+  - 병장
+  - 하늘
+  - 절규
+  topic:
+  - 군대
+  - 드라마
+  - 코미디
+  from:
+  - 푸른거탑
+  find:
+  - 전역 앞두고 사고
+  - 말년 병장 절규
+  - 하늘 보고 소리치기
+  - 마지막에 터진 일
+  - 유격 훈련
+  - 억울한 군인
+  - 군대 고생 탄식
+  - 끝날 줄 알았는데
+variants:
+- text: '편살) 구선복 : 말년에 XX 라니!!!'
+  note: '디시 대체역사 갤 글 제목: 역사 인물에게 대사를 씌움'
+  src: https://gall.dcinside.com/mgallery/board/view/?id=alternative_history&no=1117872
+  best: true
+  text_en: '편살) Gu Seon-bok: XX, this late in my career?!!!'
+  note_en: 'DC alt-history gallery title: line put on a historical figure'
+- text: 말년에 대민지원이라니 말년에 정화조 청소라니 말년에 페인트 작업이라니
+  note: 푸른거탑 S1 말년에 시리즈 모음 클립 자막
+  src: https://www.youtube.com/watch?v=jy094SPUIto
+  use: false

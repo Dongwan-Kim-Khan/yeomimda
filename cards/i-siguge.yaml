@@ -1,0 +1,118 @@
+id: i-siguge
+name:
+  ko: 이 시국에?
+  en: At a time like this?
+aliases:
+- 이 시국에
+- 이시국
+- ㅇㅅㄱㅇ?
+- 코시국
+kind: line
+origin:
+  region: kr
+  source: 한국 온라인 커뮤니티
+  year: 2019
+  who: 온라인 커뮤니티 이용자
+  line: 이 시국에?
+  look: 시국과 안 맞는 소비·여행·발언 게시물 아래에 짧게 달리는 댓글 문구
+  verified: web
+  src: https://namu.wiki/w/%EC%9D%B4%20%EC%8B%9C%EA%B5%AD%EC%97%90
+  src2: https://www.etoday.co.kr/news/view/1941610
+fetch:
+  query:
+  - 이 시국에 밈
+  - 이시국 유래
+  urls: []
+  local: null
+meaning: 지금 같은 때에 그걸 하느냐고 꼬집는 말
+explain: 2016년 정국 혼란 때 쓰이던 말이 2019년 일본 불매운동과 2020년 코로나19 시기를 거치며 유행어로 굳었다. '코시국' 같은 말도 함께 퍼졌고 기사 제목에도 자주 실렸다. 분위기와
+  안 맞는 행동이나 지출을 비꼴 때 쓴다.
+meaning_en: A sarcastic remark calling out someone for doing something tone-deaf given the current crisis or social
+  mood.
+emotion:
+- 비꼼
+- 황당
+- 눈치
+use_when:
+- 지갑이 텅 빈 월말에 친구가 비싼 한정판을 샀다고 자랑할 때
+- 팀플 마감이 코앞인데 조원이 여행 사진을 올렸을 때
+- 다이어트 선언한 지 하루 만에 야식 배달을 시켰을 때
+- 회사 비상 근무 기간에 분위기를 모르고 농담을 던졌을 때
+use_when_en:
+- When a broke friend brags about buying an expensive limited item
+- When a teammate posts vacation photos right before a group deadline
+- When you order late-night food a day after starting a diet
+- When someone cracks a careless joke during crunch time at work
+avoid:
+- 특정 국적·개인에게 과도한 마녀사냥을 거는 댓글
+- 실제 방역·재난 피해자를 비꼬는 농담
+avoid_en:
+- Dogpiling or harassing people over nationality
+- Sarcastic jokes aimed at real disaster or illness victims
+swap:
+  keep:
+  - 이 시국에?로 되묻는 짧은 추궁 톤
+  change:
+  - 시국 뒤에 붙는 행동
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 상대의 엉뚱한 행동을 보여 준 뒤 정적과 함께 '이 시국에?' 자막을 크게 띄운다.
+  example:
+    situation: 시험 D-2에 밤새 게임 신작 방송을 켰을 때
+    text: 이 시국에?
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2019
+risk:
+  level: low
+  note: 말 자체는 자유롭게 쓰지만 민감한 사회 이슈와 엮여 과한 비난으로 번지지 않게 조심해야 해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people: []
+  works:
+  - 한국 온라인 커뮤니티
+  situations:
+  - 눈치
+  - 비꼼
+  - 과소비
+  - 마감
+  see:
+  - 댓글
+  - 물음표
+  - 자막
+  topic:
+  - 말투·대사
+  - 뉴스
+  from:
+  - 한국 온라인 커뮤니티
+  find:
+  - ㅇㅅㄱㅇ 뜻
+  - 코시국 유래
+  - 이 시국에 여행 드립
+  - 분위기 파악 못 할 때 댓글
+variants:
+- text: 코시국
+  note: 코로나19와 시국을 합쳐 기사·공공 홍보물까지 퍼진 말
+  src: https://namu.wiki/w/%EC%9D%B4%20%EC%8B%9C%EA%B5%AD%EC%97%90
+  text_en: Co-siguk (COVID era)
+  note_en: Blend of COVID and siguk used widely in news and notices
+- text: 이시국 여행
+  note: 이투데이 칼럼에서 시사 상식으로 다룬 표현(2020)
+  src: https://www.etoday.co.kr/news/view/1941610
+  text_en: Isiguk travel
+  note_en: Term explained in an EToday column (2020)
+- text: 이 시국에 공급가 인상
+  note: 코로나19 시기 가격 인상을 꼬집은 기사 제목(한국면세뉴스)
+  src: http://www.kdfnews.com/news/articleView.html?idxno=73378
+  text_en: Raising prices at a time like this?
+  note_en: News headline criticizing a price hike during COVID-19

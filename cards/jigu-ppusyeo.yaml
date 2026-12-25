@@ -1,0 +1,114 @@
+id: jigu-ppusyeo
+name:
+  ko: 지구 뿌셔
+  en: '"Smash the Earth" (cute aggression reaction)'
+aliases:
+- 지구 뿌셔!
+- 아파트 뽑아
+- 우주 뿌셔
+kind: line
+origin:
+  region: kr
+  source: 2016년쯤 페이스북·인스타그램. 과자 뿌셔뿌셔 광고가 뿌리라는 설이 있음
+  year: 2016
+  who: null
+  line: 지구 뿌셔! 아파트 다 뽑아! 우주 뿌셔!
+  look: 귀엽거나 좋아하는 대상(동물·아이돌 사진) 위에 흥분한 자막.
+  verified: web
+  src: https://namu.wiki/w/%EC%A7%80%EA%B5%AC%20%EB%BF%8C%EC%85%94
+  src2: https://www.hankookilbo.com/news/article/201711031155714159
+fetch:
+  query:
+  - 지구 뿌셔 뜻
+  - 귀여운 공격성 지구 뿌셔
+  urls: []
+  local: null
+meaning: 너무 좋고 귀여워서 과격하게 외치는 주접
+explain: 2016년 무렵 SNS에서 퍼진 말로, 과자 '뿌셔뿌셔' 광고에서 온 것으로 보인다. 귀여운 것이나 반가운 소식에 흥분을 주체 못 해 '지구 뿌셔, 우주 뿌셔' 하고 외칠 때 쓴다.
+meaning_en: '''I''ll smash the Earth!'' — ''cute aggression'': overwhelming excitement over something cute or beloved,
+  expressed in violent words.'
+emotion:
+- 설렘
+- 흥분
+- 귀여움
+use_when:
+- 새끼 고양이가 하품하다 혀를 살짝 내민 채 멈췄을 때
+- 좋아하는 두 가수의 합작 음원 소식이 떴을 때
+- 조카가 처음으로 내 이름을 비슷하게 불렀을 때
+- 응원하는 게임 캐릭터의 한정 인형이 도착했을 때
+use_when_en:
+- When a kitten yawns and forgets its tongue out
+- When two favorite singers announce a collab
+- When a toddler says something close to your name for the first time
+- When the limited plush of your favorite character arrives
+avoid:
+- 실제 폭력이나 사고 상황에 붙이기
+avoid_en:
+- Attaching it to real violence or an accident
+swap:
+  keep:
+  - 과격한 단어를 귀여움 앞에서 외치는 느낌
+  change:
+  - '"지구" 자리의 단어(아파트·우주)'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 귀여운 컷을 세 번 점점 당기며 '지구 뿌셔', '아파트 다 뽑아', '우주 뿌셔'를 차례로 키워 띄운다.
+  example:
+    situation: 컴백 티저 떴다 얘들아
+    text: 지구 뿌셔!
+    situation_en: Guys, the comeback teaser dropped
+    text_en: 지구 뿌셔! (I could smash the Earth!)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 귀여운 동물
+  - 좋아하는 가수
+  - 컴백
+  - 협업 소식
+  - 설렘
+  see:
+  - 강아지
+  - 고양이
+  - 귀여운 사진
+  topic:
+  - 줄임말·신조어
+  - 동물
+  - 덕질
+  find:
+  - 귀여워서 흥분
+  - 지구 부숴
+  - 아파트 뽑아
+  - 주체 못 하는 흥분
+  - 과격한 칭찬
+  - 귀여워서 난리
+  - 최애 보고 외침
+variants:
+- text: 저스틴 비버랑 에드 시런이 뭉쳤다 얘들아 지구 뿌셔!!!
+  note: 유튜브 댓글 예시(콜라보 소식)
+  src: https://namu.wiki/w/%EC%A7%80%EA%B5%AC%20%EB%BF%8C%EC%85%94
+  best: true
+  text_en: Justin Bieber and Ed Sheeran teamed up, guys, 지구 뿌셔 (smash the Earth)!!!
+  note_en: 'Namuwiki: YouTube comment example (collab news)'
+- text: 지구 뿌셔! 아파트 다 뽑아! 우주 뿌셔!
+  note: 한국일보 2017-11-03 기사에 인용
+  src: https://www.hankookilbo.com/news/article/201711031155714159
+  text_en: 지구 뿌셔! (Smash the Earth!) Pull up all the apartments! Smash the universe!
+  note_en: Quoted in a Hankook Ilbo article, 2017-11-03

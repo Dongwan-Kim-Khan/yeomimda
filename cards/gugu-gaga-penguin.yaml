@@ -1,0 +1,150 @@
+id: gugu-gaga-penguin
+name:
+  ko: 구구가가 펭귄 (꾸꾸까까)
+  en: Gu Gu Ga Ga penguin
+aliases:
+- 꾸꾸까까
+- 구구까까
+- 咕咕嘎嘎
+- 펭구민
+- 아기 펭귄 여관리자
+- 펭귄
+- 뗑컨
+- pengumin
+- 복귀한 당신을 기쁘게 반겨주는 아기 관리자
+kind: sound
+origin:
+  region: kr
+  source: '명일방주: 엔드필드 (주인공 여성 관리자를 펭귄 옷 입은 2~3살 아기로 만든 3D 창작 → AI 팬 패러디 영상)'
+  year: 2026
+  who: 아기 펭귄 여관리자
+  line: 咕咕嘎嘎 (꾸꾸까까/구구까까/구구가가)
+  look: 펭귄 바디슈트를 입은 아기 모습의 치비 3D. 어기적거리며 뛰어다니고 먹방·장사 상황의 AI 쇼츠가 많다
+  verified: web
+  src: https://namu.wiki/w/%EA%B5%AC%EA%B5%AC%EA%B0%80%EA%B0%80%20%ED%8E%AD%EA%B7%84
+fetch:
+  query:
+  - 꾸꾸까까 펭귄 엔드필드
+  - 구구가가 관리자 아기 펭귄
+  urls:
+  - url: https://www.youtube.com/watch?v=VVqqp0Klp8w
+    start: '0:00.0'
+    end: '0:15.0'
+    note: 펭귄 옷을 입은 아기 관리자 팬 3D 영상(15초, 2026-02-25). 소리 위치는 확인하지 못함.
+  - url: https://www.youtube.com/watch?v=ENtdgpEBnv0
+    start: null
+    end: null
+    note: 나무위키 문서에 박힌 영상, 원본인지 미확인
+  local: null
+meaning: 옹알이만 하는 펭귄 옷 아기 캐릭터
+explain: '게임 ''명일방주: 엔드필드''의 여성 주인공을 펭귄 옷 입은 아기로 만든 팬 창작에서 나왔다. 대사가 거의 ''꾸꾸까까''뿐인 AI 영상이 중국에서 시작해 퍼졌고 먹방이 많다. 귀엽게
+  뒤뚱대거나 말이 옹알이처럼 나올 때 쓴다.'
+meaning_en: A baby in a penguin suit whose main line is 'gu gu ga ga'
+emotion:
+- 귀여움
+- 웅얼
+- 순수
+use_when:
+- 롱패딩에 파묻힌 친구가 뒤뚱뒤뚱 걸어올 때
+- 아침 1교시에 말이 안 나와 웅얼거릴 때
+- 동생이 입에 만두를 가득 물고 뭐라고 항의할 때
+- 발표 질문을 받고 머리가 하얘져 아무 소리나 낼 때
+use_when_en:
+- When a friend swallowed by a long padded coat waddles over
+- When you can only mumble at your first-period class
+- When your sibling protests with a mouth full of dumplings
+- When your mind blanks at a question and noises come out
+avoid:
+- 게임 IP·AI 생성 원본 영상을 출처 없이 쓰기
+- 실제 아기를 놀리는 용도
+- 효과음을 너무 길게 반복하기
+avoid_en:
+- Using game IP or the original AI-made video without credit
+- Making fun of real babies
+- Repeating the sound effect for too long
+swap:
+  keep:
+  - 옹알이 대사 구구가가 (대사가 거의 없음)
+  change:
+  - 먹는 음식·장소 상황
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 아기나 반려동물이 오물오물 먹는 컷에 '꾸꾸까까' 옹알이 소리를 1초 맞추고, 뒤뚱 걸음에 한 번 더 넣는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: '게임 명일방주: 엔드필드의 팬 창작물이고 AI 생성 영상이 대부분이라, 원본 영상이 하나로 정해지지 않아요.'
+examples:
+- where: 나무위키 예시
+  url: https://namu.wiki/w/%EA%B5%AC%EA%B5%AC%EA%B0%80%EA%B0%80%20%ED%8E%AD%EA%B7%84
+  note: 램 가격이 오르는 가장 합리적인 이유라는 개드립(댓글)
+updated: '2026-12-25'
+labels:
+  people:
+  - '관리자(명일방주: 엔드필드 여성 주인공)'
+  - 프리스티스
+  works:
+  - '명일방주: 엔드필드'
+  situations:
+  - 아기
+  - 귀여움
+  - 먹방
+  - 옹알이
+  - 펭귄
+  - AI 팬 패러디
+  - 게임 캐릭터
+  - 중국
+  see:
+  - 아기
+  - 펭귄
+  - 펭귄 옷
+  - 동물
+  - 3D 캐릭터
+  topic:
+  - 캐릭터
+  - 게임
+  - 동물
+  - 인터넷 문화
+  from:
+  - 명일방주
+  find:
+  - 펭귄 옷 입은 아기
+  - 옹알이 하는 캐릭터
+  - 어기적거리며 뛰는 아기
+  - 귀여운 펭귄 아기
+  - 중국어 옹알이
+  - 아기 펭귄 쇼츠
+  - 먹방하는 아기 펭귄
+  - 구구가가 소리
+variants:
+- text: 꾸꾸까까에게 밀크티를 줘봤다
+  note: 나무위키 예시 영상 제목
+  src: https://namu.wiki/w/%EA%B5%AC%EA%B5%AC%EA%B0%80%EA%B0%80%20%ED%8E%AD%EA%B7%84
+  best: true
+  text_en: I tried giving milk tea to 꾸꾸까까 (the gu-gu-ga-ga penguin)
+  note_en: Example video title on Namuwiki
+- text: 해물라면 끓여먹는 꾸꾸까까
+  note: 나무위키 예시 영상 제목(먹방 시리즈)
+  src: https://namu.wiki/w/%EA%B5%AC%EA%B5%AC%EA%B0%80%EA%B0%80%20%ED%8E%AD%EA%B7%84
+  text_en: 꾸꾸까까 (Gugu Gaga) cooking and eating seafood ramyeon
+  note_en: Namuwiki example video title (mukbang series)
+- text: 케이크 먹으면서 귀여움받는 꾸꾸까까
+  note: 나무위키 예시 영상 제목
+  src: https://namu.wiki/w/%EA%B5%AC%EA%B5%AC%EA%B0%80%EA%B0%80%20%ED%8E%AD%EA%B7%84
+  text_en: 꾸꾸까까 (googoo gaga penguin) being adored while eating cake
+  note_en: Namuwiki example video title
+- text: 램 가격이 오르는 가장 합리적인 이유
+  note: 영상 댓글에 나온 개드립(구구가가에 대한 반응)
+  src: https://namu.wiki/w/%EA%B5%AC%EA%B5%AC%EA%B0%80%EA%B0%80%20%ED%8E%AD%EA%B7%84
+  text_en: The most reasonable explanation for rising RAM prices
+  note_en: joke in the video's comments (reaction to gu gu ga ga)

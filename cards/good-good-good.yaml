@@ -1,0 +1,136 @@
+id: good-good-good
+name:
+  ko: 아주 굿이에요, 굿굿굿
+  en: Very good, good good good
+aliases:
+- 아주 굿이에요
+- 굿굿굿
+- 반어법 교감
+- 홍순창 굿굿굿
+kind: line
+origin:
+  region: kr
+  source: 거침없이 하이킥 (MBC 시트콤)
+  year: null
+  who: 반어법 교감(홍순창) — 주로 이민용(최민용)에게
+  line: 아주 굿이에요, 굿굿굿~
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EA%B5%BF%EC%9D%B4%EC%97%90%EC%9A%94%20%EA%B5%BF%EA%B5%BF%EA%B5%BF
+fetch:
+  query:
+  - 아주 굿이에요 굿굿굿 거침없이 하이킥
+  - 홍순창 굿이에요
+  urls:
+  - url: https://www.youtube.com/watch?v=aLL5O5e5oDA
+    start: '27:19.0'
+    end: '27:28.0'
+    note: TV-People — '아주 굿이에요 굿굿굿! 어머 감사합니당~ 교감 화법 무력화' 하이킥 교감(홍순창) 모음. 자막이 부정확해 정확한 대사 시각은 못 잡음.
+  local: null
+meaning: 엉망인 상황을 '아주 굿'이라 비꼬는 반어법
+explain: 시트콤 〈거침없이 하이킥〉에서 배우 홍순창이 주로 이민용에게 하던 말이다. 조금도 좋지 않은데 좋다고 되풀이해 오히려 못마땅함이 드러난다. 망친 결과를 웃는 얼굴로 돌려 깔 때 쓴다.
+meaning_en: 'A sitcom line: ''Very good, good good good~'' said sarcastically when things are anything but.'
+emotion:
+- 비꼼
+- 체념
+use_when:
+- 팀원이 발표 당일에 자료를 집에 두고 왔다고 할 때
+- 룸메이트가 흰 빨래를 분홍색으로 만들어 놨을 때
+- 알바생이 주문 열 잔을 전부 뜨거운 걸로 만들었을 때
+- 요리하겠다던 친구가 냄비를 새까맣게 태웠을 때
+use_when_en:
+- When a teammate left the slides at home on presentation day
+- When your roommate turns the white laundry pink
+- When all ten drinks were made hot by mistake
+- When the friend who offered to cook chars the pot
+avoid:
+- 방송 원본 장면을 길게 쓰기(저작권)
+- 진짜 칭찬처럼 읽히게 반어 없이 쓰기
+- 특정인(이민용)을 직접 겨냥한 모욕
+avoid_en:
+- Using the original TV scene for long (copyright)
+- Using it without irony so it reads as real praise
+- Insults aimed directly at a specific person (Lee Min-yong)
+swap:
+  keep:
+  - 반어적인 말투
+  change:
+  - 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 엉망인 결과 컷에 반어 문구를 박에 맞춰. 소리 없음.
+  example:
+    situation: 시험 범위 2배로 늘어남
+    text: 아주 굿이에요, 굿굿굿~
+    situation_en: Exam range doubled
+    text_en: Very good, good good good~
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 방송 영상과 자막의 저작권은 방송사에 있어요. 쓰더라도 짧게만 인용하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 반어법 교감(홍순창 연기)
+  - 이민용(최민용 연기)
+  - 서민정
+  works:
+  - 거침없이 하이킥(2006)
+  - 지붕 뚫고 하이킥(2009, 교장 역)
+  - 하이킥! 짧은 다리의 역습(2011, 교감 역)
+  situations:
+  - 반어법
+  - 빈정거림
+  - 칭찬인 척 비꼼
+  - 상사
+  - 직장
+  - 교감 선생님
+  - 굿
+  see:
+  - 아저씨
+  - 교장 선생님
+  - 양복
+  topic:
+  - 드라마
+  - 코미디
+  - 말투·대사
+  from:
+  - 하이킥
+  - 거침없이 하이킥
+  - 지붕 뚫고 하이킥
+  find:
+  - 좋지 않은데 좋다고 비꼼
+  - 아주 좋다고 반어법
+  - 교장 선생님 대사
+  - 굿굿굿 비꼬기
+  - 상황 안 좋은데 굿
+  - 시트콤 말투
+  - 반어법 칭찬
+  - 나쁜 상황 칭찬
+variants:
+- text: '아주 굿이에요 굿굿 #shortsvideo #여행 #여자친구 #travel'
+  note: 여행 쇼츠 제목에 붙인 예
+  src: https://www.youtube.com/shorts/qypJDkgR-Jg
+  best: true
+  text_en: '아주 굿이에요 굿굿 (Very good, good good) #shortsvideo #travel #girlfriend'
+  note_en: Example on a travel Shorts title
+- text: 아주 굿이에요~~ 굿굿굿
+  note: 말끝까지 다 적은 표기
+  src: https://namu.wiki/w/%ED%99%8D%EC%88%9C%EC%B0%BD
+  use: false
+- text: 거침없이 하이킥 교장선생님의 AI 적응기 "아주 굿이에요 굿굿굿"
+  note: AI로 만든 교감 패러디 쇼츠 제목
+  src: https://www.youtube.com/shorts/cPbqQOgnlUM
+  text_en: 'The High Kick principal adapts to AI: "아주 굿이에요 굿굿굿 (very good, good good good)"'
+  note_en: 'Shorts title: AI-made vice principal parody'

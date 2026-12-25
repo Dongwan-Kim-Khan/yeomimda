@@ -1,0 +1,101 @@
+id: ahaethaet
+name:
+  ko: 아햏햏
+  en: Ahaethaet (2002 Korean web slang)
+aliases:
+- 아행행
+- 아햇햇
+- 햏자
+- 대략 아햏햏하오
+kind: line
+origin:
+  region: kr
+  source: 디시인사이드 초창기 엽기 갤러리
+  year: 2002
+  who: 디시인사이드 이용자들
+  line: 대략 아햏햏하오
+  look: 2000년대 초반 커뮤니티 게시판의 하오체 댓글 문구
+  verified: web
+  src: https://namu.wiki/w/%EC%95%84%ED%96%8F%ED%96%8F
+  src2: https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0000099697
+fetch:
+  query:
+  - 아햏햏 디시인사이드
+  - 2002 아햏햏 문화
+  urls: []
+  local: null
+meaning: 기쁨·당혹·모호함 등 말로 표현하기 힘든 감정을 뭉뚱그린 옛 감탄사
+explain: 2002년 디시인사이드 엽기 갤러리에서 코스프레 합성 사진에 달린 웃음소리 댓글이 줄어들며 퍼진 신조어다. 같은 해 영화 〈취화선〉의 자유분방한 말투인 하오체와 결합해 '햏자'라는 말까지
+  낳았다. 2000년대 초 인터넷 감성을 흉내 내거나 설명하기 힘든 기분을 장난스럽게 말할 때 쓴다.
+meaning_en: An iconic 2002 DCInside catchphrase meaning almost any indescribable feeling (like 'meh' or 'whoa'),
+  paired with mock-archaic Korean speech.
+emotion:
+- 모호
+- 웃김
+- 추억
+use_when:
+- 2000년대 초반 인터넷 감성·복고 콘셉트 콘텐츠를 만들 때
+- 기분이 좋지도 나쁘지도 않고 애매하게 얼떨떨할 때
+- 설명하기 힘든 이상한 꿈이나 황당한 하루를 한마디로 줄일 때
+- 오래된 친구들과 옛날 유행어를 꺼내며 추억을 나눌 때
+use_when_en:
+- When making early-2000s retro Korean internet parody content
+- When feeling a weird mix of emotions that's hard to name
+- When summing up a bizarre dream or baffling day in one word
+- When reminiscing with longtime friends about classic internet slang
+avoid:
+- 10대 위주 최신 트렌드 영상에서 맥락 없이 억지로 쓰기
+- 당시 유래가 된 코스프레 사진 속 인물의 외모를 비하하는 콘텐츠
+avoid_en:
+- Forcing it without context in modern Gen-Z trend videos
+- Mocking the appearance of the cosplayer from the original 2002 photo
+swap:
+  keep:
+  - 아햏햏
+  - ~하오체 어미
+  change:
+  - 앞의 상황 묘사
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 굴림체 자막과 옛날 윈도우 창 프레임을 얹으면 2002년 레트로 감성이 바로 살아난다.
+  example:
+    situation: 2002년 월드컵 시절 PC방 감성 브이로그를 편집할 때
+    text: 오늘 하루는 대략 아햏햏하오.
+tts:
+  ok: true
+  read: null
+era:
+  status: stale
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 단어 자체는 자유롭게 써도 되지만, 요즘 세대 시청자에겐 설명 자막을 덧붙여야 통할 거예요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people: []
+  works:
+  - 디시인사이드
+  situations:
+  - 복고 감성
+  - 애매한 기분
+  - 추억 소환
+  - 말로 표현 불가
+  see:
+  - 옛날 게시판 화면
+  - 하오체 자막
+  topic:
+  - 말투·대사
+  from:
+  - 디시인사이드
+  find:
+  - 디시 초창기 유행어
+  - 하오체 폐인 문화
+  - 햏자 유행어
+  - 2002년 인터넷 신조어
+  - 대략 아햏햏하오

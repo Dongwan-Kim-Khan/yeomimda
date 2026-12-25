@@ -1,0 +1,119 @@
+id: gajja-meori-balkkeut
+name:
+  ko: 머리부터 발끝까지! (가짜사나이)
+  en: From head to toe! (Fake Men)
+aliases:
+- 머리부터 발끝까지
+- 이근 머리부터 발끝까지
+kind: scene
+origin:
+  source: 피지컬갤러리 유튜브 가짜사나이 1기 1화 (2020)
+  year: 2020
+  who: 이근 (교육대장)
+  line: 야, 너! 머리부터 발끝까지!
+  look: 입수 훈련에서 물에 대충 젖은 교육생을 향해 이근 교관이 손가락으로 가리키며 온몸 다 적시라고 호통치는 장면.
+  verified: checked
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B7%BC%2F%EC%96%B4%EB%A1%9D
+  src2: https://www.ytn.co.kr/_ln/0117_202010131404031878
+fetch:
+  query:
+  - 가짜사나이 머리부터 발끝까지
+  - 이근 머리부터 발끝까지
+  urls:
+  - url: https://www.youtube.com/watch?v=O2kTpexiTE4
+    start: '0:03.0'
+    end: '0:08.5'
+    note: 클립(17초). 0:03~0:08에 자막 '머리부터 발끝까지'와 입수 장면이 나옴.
+  local: null
+meaning: 대충 말고 빠짐없이 제대로 하라는 호통
+explain: 피지컬갤러리의 '가짜사나이' 1기 1화에서 물에 덜 젖은 교육생에게 이근 교관이 외친 말이다. 몸을 요령 없이 흠뻑 담그라는 뜻이었고 패러디가 많이 나왔다. 누가 시늉만 하고 구석을 빼먹었을
+  때 다그치며 쓴다.
+meaning_en: '''Head to toe!'': demanding it be done thoroughly, no half effort.'
+emotion:
+- 호통
+- 압박
+- 웃김
+- 단호
+use_when:
+- 선크림을 얼굴에만 바르고 해변에 나온 친구를 볼 때
+- 알바생이 테이블 가운데만 훔치고 끝낼 때
+- 강아지 목욕을 시키다 발만 쏙 빼놓았을 때
+- 비 맞은 친구가 우산을 머리에만 씌우고 있을 때
+use_when_en:
+- When a friend hits the beach with sunscreen only on their face
+- When a part-timer wipes only the middle of the table
+- When the dog's paws escaped bath time
+- When your soaked friend only shields their head
+avoid:
+- 인물 관련 법적·정치적 논란 언급 과몰입
+avoid_en:
+- Dwelling on the legal or political controversies around the people involved
+swap:
+  keep:
+  - 특유의 짧은 호통 리듬
+  - '"머리부터 발끝까지!"'
+  change:
+  - 지적받는 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 빠뜨린 부분을 확대한 다음 손가락질하는 컷을 붙이고 말마디에 맞춰 화면을 위에서 아래로 훑는다.
+  example:
+    situation: 대충 복붙한 과제 보고서 뜯어고칠 때
+    text: 머리부터 발끝까지 다시!
+    situation_en: Overhauling a lazily copy-pasted report
+    text_en: From head to toe — again!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 유튜브(피지컬갤러리) 콘텐츠라 짧게 인용하는 정도로만 쓰세요.
+  person_issue: true
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이근
+  works:
+  - 가짜사나이
+  situations:
+  - 훈계
+  - 완벽주의
+  - 지적
+  - 변신
+  - 훈련
+  see:
+  - 교관
+  - 군인
+  - 물
+  - 훈련생
+  topic:
+  - 군대
+  - 유튜버·스트리머
+  - 말투·대사
+  from:
+  - 가짜사나이
+  find:
+  - 온몸 다 적시라는 호통
+  - 대충 하지 마라
+  - 입수 훈련
+  - 대충 젖은 훈련생
+  - 제대로 하라는 말
+  - 손가락으로 가리키는 교관
+  - 완벽하게 하라고 다그침
+  - 물에 들어가라는 소리
+variants:
+- text: 모래는 머리부터 발끝까지. 알겠어?
+  note: 이근이 '헬위크'에서 젖은 몸에 모래 묻히는 훈련을 시키며 같은 대사를 다시 씀
+  src: https://namu.wiki/w/%EC%9D%B4%EA%B7%BC%2F%EC%96%B4%EB%A1%9D
+  text_en: Sand goes from head to toe. Got it?
+  note_en: Lee Geun reuses the line in 'Hell Week' sand training

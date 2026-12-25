@@ -1,0 +1,124 @@
+id: bulmiseureoun-il
+name:
+  ko: 너무 불미스러운 일이 일어났어요
+  en: Something Very Unfortunate Happened
+aliases:
+- 불미스러운 일이 일어났어요
+- 너무 불미스러운 일이 생겼어요
+- 춤추는 강아지 대추
+kind: scene
+origin:
+  region: kr
+  source: X(트위터)에 올라온 반려견 대추 물 쏟음 영상
+  year: 2025
+  who: 대추(강아지)
+  line: 너무 불미스러운 일이 일어났어요
+  look: 신나게 춤추며 따라오던 강아지가 보호자가 잘못 집은 물그릇의 물을 뒤집어쓰고 당황하는 장면
+  verified: checked
+  src: https://citylog.spacecloud.kr/content/78
+  src2: https://maily.so/trendaword/posts/w6ov6dkpzk5
+fetch:
+  query:
+  - 너무 불미스러운 일이 일어났어요 강아지 대추
+  - 불미스러운 일이 일어났어요 밈 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=Sl2kg-Ag1fo
+    start: '0:08.0'
+    end: '0:15.5'
+    note: 춤추며 따라오던 강아지가 물을 맞는 장면 (보호자가 올린 영상, 화면 아래에 다른 설명 자막이 있음)
+  local: null
+meaning: 작은 사고든 너무 좋은 일이든 심각한 말투로 과장하는 말
+explain: 2025년 SNS에 올라온 영상에서 시작했다. 반려견 대추가 신나게 춤추는데 보호자가 밥그릇 대신 물그릇을 잘못 집어 물을 끼얹었고, 당황한 모습에 이 말이 붙었다. 처음엔 작은 사고에
+  썼지만 맛집이나 귀여운 고양이를 이제야 알았다는 좋은 일에도 쓴다. 작은 사고나 뜻밖의 좋은 일을 진지하게 과장해 말할 때 쓴다.
+meaning_en: A deadpan 'something very unfortunate happened' used for small mishaps and, ironically, for things so
+  good or cute you regret missing them.
+emotion:
+- 당황
+- 웃김
+- 반전
+use_when:
+- 카페에서 음료를 엎지르거나 집에서 사소한 사고를 쳤을 때
+- 너무 맛있는 맛집이나 디저트를 이제야 처음 먹어 봤을 때
+- 귀여운 고양이나 최애 영상에 반해 주접을 떨고 싶을 때
+- 시험을 예상보다 잘 보거나 뜻밖의 행운이 터졌을 때
+- 게임에서 엉뚱한 실수로 팀을 당황시켰을 때
+use_when_en:
+- When you spill your drink at a cafe or cause a minor mess at home
+- When you discover an amazing restaurant or dessert way too late
+- When gushing over an impossibly cute cat or favorite idol clip
+- When you unexpectedly ace a test or run into good luck
+- When a goofy mistake in a game catches your squad off guard
+avoid:
+- 실제 범죄·사고·재난 같은 심각한 피해 소식
+- 누군가의 진짜 실수나 상처를 조롱하는 글
+- 맥락 없이 제목만 자극적으로 써서 독자를 놀라게 하기
+avoid_en:
+- Real crimes, accidents, or disasters involving actual harm
+- Mocking someone's serious mistake or misfortune
+- Clickbaiting titles with no clear playful payoff
+swap:
+  keep:
+  - 거창한 '불미스러운 일' 어투
+  - 뜻밖의 사건·반전 결말
+  change:
+  - 실수 내용 또는 극찬할 대상
+edit:
+  layout: hero
+  sec: 7.5
+  audio: original
+  note: 심각한 뉴스 톤으로 문장을 먼저 띄우고 1초 뒤 엉뚱한 실수나 너무 귀여운 장면을 공개해 반전을 만든다.
+  example:
+    situation: 야식으로 시킨 떡볶이가 인생 맛집이었을 때
+    text: 너무 불미스러운 일이 일어났어요
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2025-05
+risk:
+  level: mid
+  note: 개인 SNS에 올라온 반려견 영상이 원본이라, 영상 자체를 상업적으로 쓰려면 게시자 허락이 필요해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 실수
+  - 당황
+  - 반전
+  - 주접
+  - 맛집
+  see:
+  - 강아지
+  - 물벼락
+  - 당황한 얼굴
+  topic:
+  - 동물
+  - 말투·대사
+  - 표정 짤
+  from:
+  - X
+  - 인스타그램
+  find:
+  - 춤추다 물 맞은 강아지
+  - 거창하게 실수 말하는 밈
+  - 좋은 일에도 쓰는 반전 밈
+  - 밥그릇 대신 물 쏟은 영상
+  - 강아지 대추 밈
+variants:
+- text: 팥빙수가 너무 맛있는 불미스러운 일이 일어났어요
+  note: '트렌드어워드 #408(2025-06-10)에서 소개한 긍정 반전 용례'
+  src: https://maily.so/trendaword/posts/w6ov6dkpzk5
+  text_en: 'Something very unfortunate happened: this shaved ice is way too good'
+  note_en: 'Positive twist example featured in Trend A Word #408'
+- text: 고양이가 귀여운 불미스러운 일이 일어났어요
+  note: '트렌드어워드 #408(2025-06-10)에서 소개한 긍정 반전 용례'
+  src: https://maily.so/trendaword/posts/w6ov6dkpzk5
+  text_en: 'Something very unfortunate happened: this cat is too cute'
+  note_en: 'Positive twist example featured in Trend A Word #408'

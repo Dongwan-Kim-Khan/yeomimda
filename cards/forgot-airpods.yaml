@@ -1,0 +1,125 @@
+id: forgot-airpods
+name:
+  ko: 에어팟을 깜빡했을 때
+  en: null
+aliases:
+- 에어팟 깜빡
+- 에어팟을 깜빡한 친구
+- POV 에어팟 깜빡
+- 노래 불러주는 친구들
+kind: format
+origin:
+  region: global
+  source: 해외 틱톡 POV 형식에서 유래
+  note: 아이돌 그룹 에이티즈 공식 채널처럼 유명인이 따라 한 영상도 있다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/106
+fetch:
+  query:
+  - 에어팟을 깜빡했을 때
+  urls:
+  - url: https://www.youtube.com/watch?v=o9WGjm-RcR4
+    start: '0:00.0'
+    end: '0:07.0'
+    note: 'ATEEZ(공식) — 공식 쇼츠(7초, 2026-06-29). ''POV : 에어팟 안 가져왔을 때'' 자막과 함께 한 멤버가 에어팟을 안 가져왔다고 하자 다른 멤버가 귀에 대고 노래를
+      불러 주는 영상 전체가 밈.'
+  - url: https://www.youtube.com/watch?v=16OBjP7l1XM
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=cb-jS_0Pl-k
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+meaning: 에어팟을 두고 온 친구에게 노래를 직접 불러 주는 상황극
+explain: 해외 틱톡의 POV 영상에서 온 형식이다. 비행기나 차 안에서 들을 게 없어진 친구를 위해 옆 사람들이 화음까지 넣어 진지하게 노래를 불러 준다. 2026년 여름 휴가철에 다시 돌았고,
+  여행길에 친구를 챙기는 척 장난칠 때 쓴다.
+meaning_en: A foreign short-form meme of singing to a friend who forgot their AirPods; came back in reels and shorts
+  during summer 2026 vacation season.
+emotion:
+- 웃김
+- 의리
+use_when:
+- 여행 버스에서 친구만 이어폰이 없을 때
+- 비행기에 타고서야 에어팟을 두고 온 걸 알았을 때
+- 헬스장에 이어폰 없이 온 친구 옆을 지킬 때
+- 이어폰 한쪽을 잃어버려 우울해하는 친구를 달랠 때
+use_when_en:
+- When only one friend on the trip bus has no earphones
+- When you realize on the plane you left your AirPods behind
+- When your friend shows up at the gym without earphones
+- When you cheer up a friend who lost one earbud
+avoid:
+- 실제 친구를 곤란하게 하는 연출
+- 노래를 부르지 않고 자막만 쓰기
+avoid_en:
+- Staging that puts a real friend in an awkward spot
+- Captions only, without actually singing
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 귀를 만지며 허전해하는 얼굴을 먼저 찍고, 옆에서 첫 소절이 들어오는 순간 카메라를 돌려 친구들을 잡는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-6
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 에이티즈
+  works:
+  - 'ATEEZ POV: When you forgot your AirPods'
+  situations:
+  - 여행
+  - 비행기
+  - 차 안
+  - 친구들
+  - 노래
+  - 휴가철
+  - POV
+  see:
+  - 친구들
+  - 노래
+  - 에어팟
+  topic:
+  - 친구
+  - 아이돌
+  - 스마트폰·메신저
+  - 여행
+  from:
+  - 에이티즈
+  - ATEEZ
+  find:
+  - 이어폰 놓고 옴
+  - 노래 불러주는 친구
+  - 이어폰 없을 때
+  - 휴가철 영상
+  - 친구들이 대신 불러줌
+  - 에어팟 두고 온 친구
+  - 친구 노래 서비스
+  - 이어폰 깜빡
+variants:
+- text: 🎧 이런 게 진짜 친구
+  note: 쇼츠 제목, 에어팟 두고 온 친구 귀에 직접 노래
+  text_en: 🎧 Now this is a real friend
+  note_en: 'Shorts title: singing into the ear of a friend who forgot AirPods'
+  src: https://www.youtube.com/shorts/myLSjDCLHAE
+  best: true

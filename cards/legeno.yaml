@@ -1,0 +1,152 @@
+id: legeno
+name:
+  ko: 레게노
+  en: LEGENO
+aliases:
+- ㄹㄱㄴ
+- 레제노
+- 레게련
+- 리아노
+kind: line
+origin:
+  region: kr
+  source: 우왁굳 마인크래프트 '왁트모르즈비' 방송에서 아내 엔젤이 건축물의 'LEGEND'를 'LEGENO(레제노)'로 잘못 읽은 것 (나무위키)
+  year: null
+  who: 엔젤님(우왁굳 아내)
+  line: null
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/LEGENO
+fetch:
+  query:
+  - 레게노 우왁굳 유래
+  - ㄹㄱㄴ 레전드
+  urls:
+  - url: https://www.youtube.com/watch?v=dburbb8WpaY
+    start: '1:01.0'
+    end: '1:06.0'
+    note: 미래뉴스 by MBC(공식) — MBC 밈 해설 공식 클립. 1:01.0~1:05.0 실제 우왁굳 마인크래프트 'LEGEND' 표지판 원본 화면 + 자막 "건축물에 쓰여진 '레전드(LEGEND)'를
+      레제노(LEGENO)'로 잘못 읽었는데" 확인
+  local: null
+meaning: '''레전드''를 일부러 틀리게 쓴 감탄사'
+explain: 스트리머 우왁굳의 마인크래프트 방송에서 아내가 LEGEND를 '레제노'로 잘못 읽은 데서 시작해 '레게노'로 굳었다. 뜻은 레전드와 같아서, 놀랍게 대단하거나 어이없을 만큼 굉장한 일을
+  보고 감탄할 때 쓴다.
+meaning_en: A deliberately misspelled 'legend', used to cheer something amazing
+emotion:
+- 감탄
+- 칭찬
+use_when:
+- 친구가 게임에서 마지막 한 명으로 판을 뒤집었을 때
+- 학식에 고기반찬이 산처럼 쌓여 나왔을 때
+- 조용하던 후배가 노래방에서 고음을 뽑아낼 때
+- 지각 일 분 전에 정확히 교실에 도착했을 때
+use_when_en:
+- When your friend clutches the game as the last one alive
+- When the cafeteria piles your tray with meat
+- When a quiet junior nails a high note at karaoke
+- When you make it to class with one minute to spare
+avoid:
+- 진짜 칭찬을 해야 하는 진지한 장면에 장난 표기로 쓰기
+- '''레전드''로 풀어 쓰기(표기가 레게노여야 함)'
+- 우왁굳·스트리머 본인을 놀리는 용도로 쓰기
+avoid_en:
+- Using the joke spelling in a serious scene that needs real praise
+- Spelling it out as 'legend' (it has to be written 'legeno')
+- Using it to tease Woowakgood or the streamers themselves
+swap:
+  keep:
+  - '''레게노'' 표기'
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2초. 대단한 장면 직후 '레게노' 자막을 띠로 띄운다. 소리 없이 자막만, 컷 박에 맞춰 등장.
+  example:
+    situation: 교수님 휴강 문자
+    text: 레게노
+    situation_en: 'Text: the professor canceled class'
+    text_en: 레게노 (legend)
+tts:
+  ok: true
+  read: '**레게노**~'
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 우왁굳
+  - 엔젤님(우왁굳 아내)
+  - 철구
+  - 진자림
+  - 김흥국
+  works:
+  - 마인크래프트 왁트모르즈비
+  - 카구야 님은 고백받고 싶어(14권 번역)
+  - 치킨매니아 레게노 치킨
+  - 우왁굳TV
+  situations:
+  - 레전드
+  - 대단함
+  - 칭찬
+  - 댓글 드립
+  - 언어유희
+  - 스트리머
+  topic:
+  - 줄임말·신조어
+  - 게임
+  - 유튜버·스트리머
+  from:
+  - 마인크래프트
+  - 왁트모르즈비
+  find:
+  - 레전드 오타
+  - 잘못 읽은 말
+  - 말장난 표기
+  - 초성 ㄹㄱㄴ
+  - 마인크래프트 방송
+  - 스트리머 실수
+  - 레전드 변형
+  - 엔젤 실수
+variants:
+- text: 12판중 11판 후공 레게노 ㅋㅋ
+  note: 디시 마스터듀얼 갤 글 제목, 운이 전설적으로 나쁠 때
+  src: https://gall.dcinside.com/mgallery/board/view/?id=masterduel&no=5941898
+  text_en: Went second in 11 of 12 games, 레게노 (legendary) lol
+  note_en: 'DC Master Duel gallery title: legendarily bad luck'
+- text: 레게년 / 레게련
+  note: 철구가 쓴 레게노의 변형, 아프리카TV에 퍼짐. 뜻은 같고 추임새로 '레게년!'
+  src: https://namu.wiki/w/LEGENO
+  use: false
+- text: 리아노
+  note: 진자림 방에서 'ON AIR'를 좌우반전해 읽은 변종
+  src: https://namu.wiki/w/LEGENO
+  use: false
+- text: '"LEGENO" (비슷한 철자 단어를 쌍따옴표+대문자로 쓰는 댓글 드립)'
+  note: 철자가 비슷한 단어로 바꿔 올리는 유튜브 댓글 유행
+  src: https://namu.wiki/w/LEGENO
+  use: false
+- text: REGENO 티셔츠
+  note: 2020-11 김흥국이 출시
+  src: https://namu.wiki/w/LEGENO
+  use: false
+- text: 님들 롯데리아 스노우 치즈 양념감자 레게노로 맛있음
+  note: 디시 메이플 갤 글 제목, '엄청'·'전설급' 뜻 부사처럼
+  src: https://gall.dcinside.com/board/view/?id=maplestory_new&no=14342641
+  best: true
+  text_en: Guys, Lotteria's snow-cheese seasoned fries are 레게노 (legendarily) tasty
+  note_en: DC Inside MapleStory board title; used like "extremely"
+- text: 실축하면 레게노
+  note: 디시 맨시티 갤 글 제목, 페널티킥 실축을 두고
+  src: https://gall.dcinside.com/mgallery/board/view/?id=manchestercity&no=1979084
+  text_en: Miss the penalty and it's 레게노 (legend)
+  note_en: DC Man City gallery title, about a missed penalty

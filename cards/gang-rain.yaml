@@ -1,0 +1,143 @@
+id: gang-rain
+name:
+  ko: 깡 (비)
+  en: Gang (Rain)
+aliases:
+- 1일1깡
+- 비 깡
+- 깡 챌린지
+- 깡 신드롬
+- 깡팸
+- 라 깡(LA GANG)
+- 깡 시즌 2
+kind: sound
+origin:
+  region: kr
+  source: 가수 비 미니앨범 MY LIFE愛 타이틀곡 「깡」(2017-12-01), 1일1깡은 2019~2020 초(나무위키)
+  note: 뮤비 댓글은 2019년 상반기부터 몰림.
+  year: 2017
+  who: 비(Rain)
+  line: 다시 돌아왔지 내 이름 레인(RAIN)
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EA%B9%A1%28%EB%85%B8%EB%9E%98%29
+fetch:
+  query:
+  - 비 깡 뮤직비디오
+  - 깡 1일1깡 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=xqFvYsy4wE4
+    start: '0:49.3'
+    end: '0:52.5'
+    note: GENIE MUSIC(공식) — 비 RAIN - 깡 GANG Official M/V(201초, 2017-12-01). 카드 대사에 해당하는 구간은 0:49.7~0:51.9.
+  local: null
+meaning: 혹평받던 노래가 2020년 밈으로 재평가됨
+explain: 가수 비의 노래 〈깡〉(2017)으로, 혹평받다가 2020년 '1일1깡' 밈으로 재평가됐다. '다시 돌아왔지 내 이름 레인' 대사로 자신만만하게 등장할 때 쓴다.
+meaning_en: Rain's song 'Gang', once panned, re-embraced as a meme in 2020.
+emotion:
+- 허세
+- 웃김
+- 반복 중독
+use_when:
+- 자신감 과한 등장 장면
+- 허세 컷
+- 면접장에 자신만만하게 입장할 때
+- 새 헤어스타일로 허세 부리며 교실에 들어설 때
+- 졸업 작품 발표에서 자신감 넘치게 등장할 때
+use_when_en:
+- Overconfident entrances
+- Showing off
+- Strutting into an interview room full of confidence
+- Swaggering into class with a new hairstyle
+- Making a confident entrance at the graduation showcase
+avoid:
+- 가수를 진짜로 조롱하는 용도로 쓰기
+- 곡 가사를 자막으로 옮겨 적기(가사 저작권)
+- 음악·뮤직비디오 저작권을 확인하지 않고 공모전·광고에 쓰기
+avoid_en:
+- Using it to truly mock the singer
+- Copying the lyrics into captions (lyrics copyright)
+- Contest entries or paid ads (music and music-video copyright)
+swap:
+  keep:
+  - 곡 인트로/춤
+  change:
+  - 자막
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초 안팎, 원음. 과한 자신감 등장 컷의 첫 박에 곡 시작을 맞춘다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 노래와 뮤직비디오 모두 저작권이 있어요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 비(Rain)
+  - 길(프로듀서 매직 맨션)
+  - 김장훈
+  - 강진성(별명 1일 1깡)
+  works:
+  - MY LIFE愛
+  - 새우깡 CF
+  - 옥수수깡
+  - 자전차왕 엄복동(UBD 댓글 드립)
+  - 하이어뮤직 깡 오피셜 리믹스
+  - 차에 타봐
+  - 어디 가요 오빠 (Feat. 현아)
+  situations:
+  - 흑역사 재평가
+  - 중독
+  - 병맛 노래
+  - 댓글 놀이
+  - 반복 시청
+  - 허세
+  - 컴백
+  - 밈 수용
+  see:
+  - 가수
+  - 춤
+  - 새우깡
+  topic:
+  - 노래
+  - 춤
+  - 광고
+  - 덕질
+  from:
+  - 깡
+  - 새우깡
+  find:
+  - 비 노래 다시 돌아왔지
+  - 1일 1깡
+  - 재평가된 노래
+  - 새우깡 광고 춤
+  - 혹평받던 노래
+  - 내 이름 레인
+  - 가수 비 춤
+  - 깡 챌린지
+variants:
+- text: 1일1깡 (매일 깡 뮤비를 본다는 댓글 놀이)
+  note: 유튜브 댓글 문화로 퍼짐
+  src: https://namu.wiki/w/%EA%B9%A1%28%EB%85%B8%EB%9E%98%29
+  use: false
+- text: LA GANG (feat. Rain & The Prodigy) — 깡 + La Song + Omen 리믹스
+  note: J.E.B(요한 일렉트릭 바흐)의 패러디 곡 제목
+  src: https://namu.wiki/w/%EA%B9%A1%28%EB%85%B8%EB%9E%98%29
+  use: false
+- text: 깡 시즌 2를 내놓으라
+  note: 웃기려고 달린 댓글 요구
+  src: https://namu.wiki/w/%EA%B9%A1%28%EB%85%B8%EB%9E%98%29
+  best: true
+  text_en: Give us 깡 (Gang) season 2
+  note_en: A joke demand in the comments

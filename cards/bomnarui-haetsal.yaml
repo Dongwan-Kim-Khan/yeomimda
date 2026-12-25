@@ -1,0 +1,115 @@
+id: bomnarui-haetsal
+name:
+  ko: 봄날의 햇살
+  en: Spring Sunshine (Extraordinary Attorney Woo)
+aliases:
+- 봄날의 햇살 최수연
+- 봄날의 햇살 같은
+- 봄날의 햇살같아
+kind: scene
+origin:
+  region: kr
+  source: 이상한 변호사 우영우 (ENA 드라마) 5화
+  year: 2022
+  who: 우영우(박은빈 분)
+  line: 너는 봄날의 햇살 같아.
+  look: 식당 테이블에서 우영우(박은빈)가 최수연(하윤경)에게 진심 어린 눈빛으로 별명을 지어 주는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%9D%B4%EC%83%81%ED%95%9C%20%EB%B3%80%ED%98%B8%EC%82%AC%20%EC%9A%B0%EC%98%81%EC%9A%B0/%EB%AA%85%EB%8C%80%EC%82%AC
+  src2: https://www.wikitree.co.kr/articles/771856
+fetch:
+  query:
+  - 봄날의 햇살 최수연
+  - 우영우 봄날의 햇살 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=et5AbuHFnn0
+    start: '0:40.0'
+    end: '0:46.0'
+    note: 에이스토리 ASTORY — 5화 하이라이트에서 우영우(박은빈)가 최수연(하윤경)에게 '너는 봄날의 햇살 같아.'라고 말하는 장면
+  local: null
+meaning: 늘 먼저 챙겨 주는 따뜻하고 다정한 사람을 부르는 말
+explain: ENA 드라마 〈이상한 변호사 우영우〉 5화에서 우영우(박은빈)가 동기 최수연(하윤경)에게 붙여 준 별명이다. 휴강 정보와 시험 범위를 알려 주고 곁에서 챙겨 준 다정함을 빗댄 말이다.
+  묵묵히 챙겨 준 사람에게 고마움을 전할 때 쓴다.
+meaning_en: A warm nickname ('Spring Sunshine') given by Woo Young-woo to her loyal classmate Choi Su-yeon in Extraordinary
+  Attorney Woo, used to praise genuinely kind, thoughtful people.
+emotion:
+- 따뜻함
+- 고마움
+- 감동
+- 다정함
+use_when:
+- 결석한 날 필기와 바뀐 시험 범위를 알아서 보내 준 동기에게
+- 바쁜 알바 시간에 먼저 음료와 간식을 챙겨 준 선배에게
+- 처음 출근해 헤맬 때 하나하나 친절히 알려 준 사수에게
+- 힘든 날 말없이 좋아하는 음식을 사 들고 찾아온 친구에게
+- 가족 모두가 잊은 작은 일을 조용히 기억하고 챙겨 준 사람에게
+use_when_en:
+- When a classmate automatically sends you notes and updated exam scope after you miss class
+- When a senior brings snacks and drinks during a hectic shift
+- When a mentor patiently walks you through everything on your first day
+- When a friend quietly shows up with your favorite food on a rough day
+- When someone remembers a small thing everyone else forgot
+avoid:
+- 겉과 속이 다른 사람을 비꼬는 맥락에만 과하게 쓰기
+- 상업 광고나 공모전에 방송 원본 영상 그대로 쓰기
+avoid_en:
+- Overusing it purely to mock someone who is two-faced
+- Using the raw broadcast clip in commercial ads or contests
+swap:
+  keep:
+  - 담담하지만 진심이 느껴지는 어조
+  - 봄날의 햇살 ○○○ 별명 구조
+  change:
+  - 이름과 챙겨 준 구체적 행동(필기 공유, 커피 등)
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 6초쯤. 마무리 대사 '봄날의 햇살 최수연이야.'는 같은 영상 뒷부분에 있다.
+  example:
+    situation: 수업 놓쳤는데 깔끔하게 정리한 요약본을 바로 보내 준 동기에게
+    text: 너는 봄날의 햇살이야.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2022-07
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 제작사·방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 하윤경
+  - 박은빈
+  works:
+  - 이상한 변호사 우영우
+  situations:
+  - 칭찬
+  - 고마움
+  - 감동
+  - 배려
+  see:
+  - 식당
+  - 정장
+  - 단발머리 여자
+  - 대화
+  topic:
+  - 드라마
+  - 말투·대사
+  - 친구
+  from:
+  - 이상한 변호사 우영우
+  find:
+  - 우영우 최수연 별명
+  - 다정한 친구 칭찬 밈
+  - 하윤경 봄날의 햇살
+  - 밝고 따뜻하고 착하고 다정한 사람
+  - 챙겨 주는 동기 별명

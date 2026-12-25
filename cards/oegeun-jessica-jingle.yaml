@@ -1,0 +1,118 @@
+id: oegeun-jessica-jingle
+name:
+  ko: 제시카 징글
+  en: Jessica Jingle
+aliases:
+- 제시카송
+- Jessica Jingle
+- 제시카는 외동딸
+- 기생충 제시카
+kind: sound
+origin:
+  region: kr
+  source: 영화 기생충 (봉준호, 2019)
+  year: 2019
+  who: 기정(박소담 분)·기우(최우식 분)
+  line: null
+  look: 기정이 박 사장네 미술 선생으로 위장 취업하려고 가짜 프로필을 외우려 부르는 짧은 노래 장면. 멜로디는 '독도는 우리땅'에서 땄다.
+  verified: web
+  src: https://www.khan.co.kr/article/201911111510001
+  src2: https://news.sbs.co.kr/news/endPage.do?news_id=N1005519663
+fetch:
+  query:
+  - 제시카 징글 기생충
+  - Jessica Jingle Parasite
+  urls: []
+  local: null
+meaning: 외울 내용을 짧은 가락에 붙여 부르는 노래
+explain: 영화 '기생충'에서 기정이 박 사장네 초인종을 누르기 전, 꾸며 낸 신분을 '독도는 우리 땅' 가락에 맞춰 외우는 장면이다. 북미에서 '제시카 징글'로 인기를 끌었고, 뭔가를 노래로 급히
+  외울 때 쓴다.
+meaning_en: A short tune used to memorize facts, from the movie Parasite
+emotion:
+- 유쾌
+- 엉뚱
+- 외우기
+use_when:
+- 발표 순서를 잊을까 봐 복도에서 흥얼거리며 외울 때
+- 알바 첫날 메뉴 가격을 노래로 만들어 외울 때
+- 친구랑 둘러댈 말을 문 앞에서 급히 맞춰 볼 때
+- 새로 바꾼 현관 비밀번호를 가락에 붙여 기억할 때
+use_when_en:
+- When you hum your presentation order in the hallway
+- When you turn menu prices into a song on your first shift
+- When you and a friend rehearse your story right outside the door
+- When you set your new door code to a tune to remember it
+avoid:
+- 가사 전체를 자막으로 옮기기
+- 영화 원음 그대로 업로드(Content ID)
+avoid_en:
+- Copying the whole lyrics into captions
+- Uploading the movie's original audio as is (Content ID)
+swap:
+  keep:
+  - 짧은 멜로디 반복 구조(원음은 영화 소리)
+  change:
+  - 외우는 내용(시험 범위·단어)
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 문 앞이나 시험 직전 컷에 손가락으로 박자를 세는 모습을 넣고, 외울 낱말을 한 덩이씩 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 소리와 가사에 저작권이 있고, 멜로디는 정광태의 '독도는 우리 땅'에서 땄어요. 가사를 자막으로 길게 옮겨 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박소담
+  - 최우식
+  - 봉준호
+  works:
+  - 기생충
+  situations:
+  - 암기
+  - 벼락치기
+  - 가짜 프로필
+  - 노래로 외우기
+  see:
+  - 여자
+  - 청년
+  - 노래
+  topic:
+  - 영화
+  - 노래
+  - 가족
+  from:
+  - 기생충
+  find:
+  - 가짜 프로필 외우기
+  - 외우는 노래
+  - 위장 취업
+  - 미술 선생님 노래
+  - 멜로디로 외우기
+  - 독도는 우리 땅 멜로디
+  - 제시카 노래
+  - 암기용 노래
+variants:
+- text: 제시카 외동딸 일리노이 시카고..영화에서 들어본 동네네
+  note: 루리웹 유머 게시판 글 제목. 시카고 얘기에 징글을 꺼냄
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/70591042
+  best: true
+  text_en: Jessica, only child, Illinois, Chicago.. a place I've heard of in movies
+  note_en: Ruliweb humor title (seen in search results only)
+- text: EDM·리믹스·안무 버전
+  note: 트위터 등에서 패러디 안무·리믹스·악보 공유(경향신문·SBS 서술)
+  src: https://news.sbs.co.kr/news/endPage.do?news_id=N1005519663
+  use: false

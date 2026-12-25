@@ -1,0 +1,116 @@
+id: silmido-bigeop
+name:
+  ko: 비겁한 변명입니다! (실미도)
+  en: That is a cowardly excuse! (Silmido)
+aliases:
+- 비겁한 변명입니다
+- 비겁한 변명
+kind: scene
+origin:
+  source: 영화 실미도 (2003, 강우석 감독)
+  year: 2003
+  who: 강인찬 (배우 설경구)
+  line: 비겁한 변명입니다!
+  look: 어두운 막사 안에서 군복을 입은 설경구가 상급자(안성기)에게 총구를 겨누며 눈을 부릅뜨고 소리치는 장면.
+  verified: checked
+  src: https://namu.wiki/w/%EC%8B%A4%EB%AF%B8%EB%8F%84%28%EC%98%81%ED%99%94%29
+  src2: https://ko.wikipedia.org/wiki/%EC%8B%A4%EB%AF%B8%EB%8F%84_%28%EC%98%81%ED%99%94%29
+fetch:
+  query:
+  - 실미도 비겁한 변명입니다
+  - 비겁한 변명
+  urls:
+  - url: https://www.youtube.com/watch?v=mOSdqDAmny8
+    start: '0:01.5'
+    end: '0:06.5'
+    note: 영화 실미도에서 안성기와 설경구가 대치하는 장면(7초)
+  local: null
+meaning: 뻔한 핑계를 단칼에 받아치는 말
+explain: 2003년 영화 '실미도'에서 나온 명대사다. 시간이 지난 뒤에도 쇼츠로 많이 돌았다. 누가 그럴듯한 이유를 대며 책임을 피하려 하거나 스스로에게 핑계를 댈 때, 단호하게 끊으며 쓴다.
+meaning_en: '''That''s a cowardly excuse!'' to shoot down a lame excuse'
+emotion:
+- 단호
+- 일침
+- 웃김
+- 분노
+use_when:
+- 알람을 못 들은 게 꿈이 너무 생생해서였다고 할 때
+- 운동화가 없어 러닝을 못 나간다고 내가 중얼거릴 때
+- 답장 안 한 친구가 방금까지 게임해 놓고 자고 있었다고 할 때
+- 회비를 안 낸 부원이 계좌번호를 몰랐다고 버틸 때
+use_when_en:
+- When someone blames oversleeping on a vivid dream
+- When you mutter you can't run without proper shoes
+- When a friend seen gaming says they were asleep
+- When a member says they never knew the account number
+avoid:
+- 정중한 사과 상황
+avoid_en:
+- Situations of a sincere, polite apology
+swap:
+  keep:
+  - 단호하고 쩌렁쩌렁한 톤
+  - '"비겁한 변명입니다!"'
+  change:
+  - 받아치는 핑계 내용
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 핑계를 끝까지 말하게 둔 뒤 바로 잘라 외치는 컷을 붙이고, 첫 음절에 화면을 확 당긴다.
+  example:
+    situation: '"알람이 안 울렸어"라고 말할 때'
+    text: 비겁한 변명입니다!
+    situation_en: When someone says 'My alarm didn't go off'
+    text_en: That is a cowardly excuse!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 원본 영상에는 저작권이 있어요. 짧은 문구만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 설경구
+  - 안성기
+  works:
+  - 실미도
+  situations:
+  - 핑계
+  - 반박
+  - 일침
+  - 단호
+  - 영화
+  see:
+  - 군인
+  - 총
+  topic:
+  - 영화
+  - 군대
+  - 말투·대사
+  from:
+  - 실미도
+  find:
+  - 총 겨누고 소리치는 군인
+  - 핑계 받아치기
+  - 변명하지 마
+  - 막사 장면
+  - 국민 유행어
+  - 영화 명장면
+  - 핑계 대는 사람에게
+variants:
+- text: 당시 청년들 겉늙었다는것도 비겁한 변명이지
+  note: '디시 드라마 갤 글(2026-12): 캐스팅 해명을 받아침'
+  src: https://gall.dcinside.com/board/view/?id=drama_new3&no=25160784
+  best: true
+  text_en: Saying young people back then looked older is a cowardly excuse too
+  note_en: DC drama gallery post (2026-12) rebutting a casting excuse

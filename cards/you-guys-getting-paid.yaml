@@ -1,0 +1,138 @@
+id: you-guys-getting-paid
+name:
+  ko: 너희 돈 받고 해?
+  en: Wait, You Guys Are Getting Paid?
+aliases:
+- 열정페이 짤
+- Wait, you guys are getting paid?
+- You Guys Are Getting Paid?
+- Kenny Rossmore
+- 위 아 더 밀러스 케니
+kind: scene
+origin:
+  region: global
+  source: 영화 위 아 더 밀러스
+  year: 2013
+  who: 윌 폴터
+  line: Wait, you guys are getting paid?
+  look: 곱슬머리 청년이 놀라서 '너희 돈 받고 해?'라고 묻는 장면
+  verified: checked
+  src: https://knowyourmeme.com/memes/you-guys-are-getting-paid
+  src2: null
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=684NkDeSJis
+    start: '1:02.5'
+    end: '1:06.0'
+    note: We're the Millers(2013). 자막 1:01.7 'you're getting 30 grand, I'm getting a thousand', 1:03.1 'you guys
+      are getting paid'
+  - url: https://media.giphy.com/media/DOPKHQg6oFWUg/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Will Poulter 100K GIF'
+  local: null
+meaning: 나만 공짜로 일한 걸 깨달음
+explain: 영화 〈위 아 더 밀러스〉에서 'Wait, you guys are getting paid?' 하고 놀라 묻는 장면. 나만 무급으로 일했다는 걸 깨달을 때, 열정페이를 비꼴 때 쓴다.
+meaning_en: Realizing you're the only one working for free.
+emotion:
+- 허탈
+- 열정페이
+use_when:
+- 무급 인턴·봉사·열정페이 비꼬기
+- 남들은 돈 받는 걸 알았을 때
+- 무급 인턴을 하다 동기들은 월급 받는다는 걸 알게 됐을 때
+- 봉사활동인 줄 알았는데 다른 사람은 수당을 받을 때
+- 동아리 행사 일을 공짜로 했는데 다른 팀은 지원금을 받았을 때
+use_when_en:
+- Mocking unpaid internships, volunteering or 'passion pay'
+- Finding out everyone else gets paid
+- When you find out the other interns were getting paid
+- When you learn others got paid for the same volunteer work
+- When you work free while another team got funding
+avoid:
+- 실제 열정페이·무급 노동을 가볍게 다루기
+- 영화 원본을 길게 쓰기(저작권)
+- 내가 낚이는 낙차 없이 쓰기
+avoid_en:
+- Making light of real unpaid or 'passion pay' work
+- Using the original movie for long (copyright)
+- Without the twist that I'm the one who got fooled
+swap:
+  keep:
+  - 대사
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 무급인 걸 깨닫는 컷에 대사를 원음으로 짧게 인용하고 놀라는 순간을 박에 맞춘다. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 윌 폴터(Kenny Rossmore)
+  - 제이슨 서데이키스(David Clark)
+  works:
+  - We're the Millers(위 아 더 밀러스, 2013)
+  situations:
+  - 열정페이
+  - 나만 무급
+  - 뒤늦게 알게 됨
+  - 알바
+  - 돈 못 받음
+  - 봉사
+  - 회사
+  - 상황 반전
+  see:
+  - 청년
+  - 곱슬머리
+  topic:
+  - 영화
+  - 코미디
+  - 말투·대사
+  from:
+  - 위 아 더 밀러스
+  find:
+  - 돈 받고 하는 거야
+  - 나만 공짜로 일함
+  - 놀라서 물어봄
+  - 무급으로 일한 걸 깨달음
+  - 곱슬머리 청년
+  - 영화 대사
+  - 자원봉사 깨달음
+  - 나만 몰랐네
+variants:
+- text: You guys get views?
+  note: imgflip 짤, 조회수 안 나오는 사람 입장
+  src: https://imgflip.com/i/ay8n7i
+  best: true
+  note_en: 'imgflip: from someone who gets no views'
+- text: You guys are getting paid?
+  note: 영화 속 대사, 2019년 초부터 다른 사람의 소득을 뒤늦게 알고 놀라는 이미지/라벨링 밈
+  src: https://knowyourmeme.com/memes/you-guys-are-getting-paid
+  use: false
+- text: Reddit 등에서 '우린 돈 안 받는데?' 상황 라벨링
+  note: 2019-01 r/dankmemes에서 시작
+  src: https://knowyourmeme.com/memes/you-guys-are-getting-paid
+  use: false
+- text: Wait... You guys have girlfriend?
+  note: imgflip 짤, '돈' 자리에 여자친구를 넣음
+  src: https://imgflip.com/i/b1dow3
+  note_en: 'imgflip: girlfriend in place of ''money'''
+- text: I MISSED THE BUS BY ONE MINUTE; YOU GUYS GET THERE BEFORE IT LEAVES?
+  note: imgflip 짤, 버스를 늘 놓치는 사람 입장
+  src: https://imgflip.com/i/b2frvk
+  note_en: 'imgflip: from someone who always misses the bus'

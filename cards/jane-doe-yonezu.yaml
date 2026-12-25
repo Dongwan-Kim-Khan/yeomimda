@@ -1,0 +1,135 @@
+id: jane-doe-yonezu
+name:
+  ko: JANE DOE (요네즈 켄시 × 우타다 히카루)
+  en: JANE DOE
+aliases:
+- 제인 도
+- 체인소맨 레제편 엔딩곡
+- 안구 기증 밈
+- 안구 기증 노래
+- IRIS OUT / JANE DOE
+- 레제편 엔딩곡 JANE DOE
+- 눈알 기증
+- 안구 이식 밈
+kind: sound
+origin:
+  region: global
+  source: '요네즈 켄시 작사·작곡, 우타다 히카루 가창 듀엣. 극장판 체인소 맨: 레제편 엔딩곡(싱글 《IRIS OUT / JANE DOE》)'
+  year: 2025
+  who: 요네즈 켄시, 우타다 히카루
+  line: null
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/JANE%20DOE
+fetch:
+  query:
+  - JANE DOE 요네즈 켄시 우타다 히카루
+  - JANE DOE 안구 기증 밈
+  - 제인 도 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=sPLqsLsooJY
+    start: '0:59.7'
+    end: '1:08.8'
+    note: 첫 후렴의 첫 구절
+  local: null
+meaning: 인기 듀엣곡을 깐 '안구 기증' 반전 밈
+explain: '요네즈 켄시와 우타다 히카루가 부른 극장판 ''체인소 맨: 레제편'' 엔딩곡이다. 2026년에는 눈을 기증받게 돼 기뻐했는데 기증자가 곁의 지인이었다는 밈에 깔렸다. 뭉클한 척 웃긴
+  반전을 만들 때 쓴다.'
+meaning_en: A hit duet used under a bittersweet 'eye donor' twist meme
+emotion:
+- 애절
+- 감성
+- 허무
+use_when:
+- 내 충전을 시켜 준 친구의 폰이 꺼져 있는 걸 알았을 때
+- 맛있다며 얻어먹은 간식이 알고 보니 친구의 마지막 끼니일 때
+- 빌려 입은 패딩의 주인이 반팔로 떨고 있는 걸 봤을 때
+- 팀원이 내 몫까지 밤샘하고 자기 시험을 망쳤을 때
+use_when_en:
+- When the friend who charged your phone has a dead one
+- When the snack you were given was your friend's last meal
+- When the friend who lent you a coat is shivering in short sleeves
+- When a teammate pulls your all-nighter and fails their own exam
+avoid:
+- 가사를 자막으로 옮기기
+- 안구 기증 같은 민감한 소재를 가볍게 놀리기
+- 곡 전체를 길게 틀기
+avoid_en:
+- Putting the lyrics into captions
+- Making light of sensitive topics like eye donation
+- Playing the whole song at length
+swap:
+  keep:
+  - 곡 분위기
+  change:
+  - 밈 소재
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 고마워하는 컷에 곡을 낮게 깔다가 도와준 사람의 희생이 드러나는 순간 소리를 키우고 화면을 천천히 당긴다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 노래와 애니 영화(엔딩곡)에 저작권이 있어요. 가사를 길게 옮겨 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 요네즈 켄시
+  - 우타다 히카루
+  - 레제(체인소 맨 캐릭터)
+  - 덴지
+  works:
+  - '체인소 맨: 레제편(극장판)'
+  - IRIS OUT / JANE DOE(16번째 싱글)
+  - 세븐(제목 모티프, 데이비드 핀처)
+  situations:
+  - 안구 기증
+  - 오열
+  - 반전
+  - 애니
+  - 엔딩곡
+  - 듀엣
+  - 체인소 맨
+  see:
+  - 눈
+  - 체인소맨
+  topic:
+  - 노래
+  - 애니·만화
+  - 일본 밈
+  from:
+  - 체인소맨
+  - 레제편
+  find:
+  - 체인소맨 엔딩곡
+  - 안구 기증 밈
+  - 일본 가수 듀엣
+  - 레제편 노래
+  - 애니 극장판 노래
+  - 요네즈 켄시 노래
+  - 눈 기증 드립
+variants:
+- text: 안구 기증받은 사람이 알고 보니 기증자가 지인이라 오열하는 영상에 JANE DOE를 깐 밈
+  note: 2026년부터 생긴 안구 기증 관련 밈의 기본형
+  src: https://namu.wiki/w/JANE%20DOE
+  use: false
+- text: 기증자가 외눈박이·애꾸눈이 되거나 기증이 실패하는 등 기출 변형
+  note: 골 때리는 변형들(기증자가 눈이 많아서 불편 없음, 세눈박이, 다안 등)
+  src: https://namu.wiki/w/JANE%20DOE
+  use: false
+- text: 눈알 3개인데 왜 자기꺼 안쓰냐는거 웃겼는데
+  note: 디시 국내 하꼬 버츄얼 미니 갤러리 '안구기증밈 독케익꺼 어디갔냐' 글 본문, 버튜버가 만든 안구 기증 밈 변형을 떠올리며
+  src: https://gall.dcinside.com/mini/board/view/?id=virtual123&no=1783787
+  text_en: It was funny when they asked why he doesn't use his own, since he has 3 eyeballs
+  note_en: DC indie VTuber mini gallery, on an eye-donation meme

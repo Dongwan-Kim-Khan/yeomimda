@@ -1,0 +1,110 @@
+id: wednesday-frog
+name:
+  ko: 수요일의 개구리
+  en: It Is Wednesday, My Dudes
+aliases:
+- It is Wednesday, my dudes
+- 버젯개구리
+- Wednesday Frog
+kind: scene
+origin:
+  region: global
+  source: 2014년 텀블러 버젯개구리 사진·2016년 JimmyHere 바인 영상
+  year: 2014
+  who: 버젯개구리·JimmyHere
+  line: It is Wednesday, my dudes.
+  look: 통통한 버젯개구리 사진이나 물안경·스파이더맨 옷을 입은 남자가 수요일이라고 외친 뒤 비명을 지르는 모습
+  verified: checked
+  src: https://knowyourmeme.com/memes/it-is-wednesday-my-dudes
+  src2: https://namu.wiki/w/%EB%B0%88(%EC%9D%B8%ED%84%B0%EB%84%B7%20%EC%9A%A9%EC%96%B4)/%ED%95%B4%EC%99%B8
+fetch:
+  query:
+  - It is Wednesday my dudes
+  - JimmyHere Wednesday
+  urls:
+  - url: https://www.youtube.com/watch?v=du-TY1GUFGk
+    start: '0:00.0'
+    end: '0:05.9'
+    note: 물안경과 스파이더맨 옷 차림으로 'It is Wednesday, my dudes.'라고 외친 뒤 비명을 지르는 원본 바인 영상
+  local: null
+meaning: 수요일이 왔음을 엉뚱한 개구리 사진과 외침으로 알리는 해외 밈
+explain: 2014년 12월 텀블러에 올라온 버젯개구리 사진에 붙은 문구로 시작됐고, 2016년 1월 JimmyHere가 바인에서 이 대사를 외치며 개구리 울음을 흉내 내 화제가 됐다. 레딧 등지에서
+  매주 수요일마다 올린다. 한 주의 가운데를 넘겼다는 소소한 기쁨이나 허탈감을 알릴 때 쓴다.
+meaning_en: A weekly meme pairing a plump Budgett's frog with 'It is Wednesday, my dudes,' starting as a 2014 Tumblr
+  post and blown up by JimmyHere's 2016 Vine scream.
+emotion:
+- 엉뚱함
+- 반가움
+- 과장
+use_when:
+- 한 주의 절반인 수요일 아침에 단톡방 분위기를 띄우고 싶을 때
+- 시험 기간 가운데 날을 버티고 중간 점검 브이로그를 올릴 때
+- 금요일까지 아직 이틀 남았다는 걸 엉뚱하게 알릴 때
+- 매주 수요일마다 올리는 정기 콘텐츠의 오프닝으로 쓸 때
+use_when_en:
+- Livening up a group chat on a midweek Wednesday morning
+- Opening a vlog midway through an exhausting exam week
+- Goofily announcing that Friday is still two days away
+- As a recurring intro for a weekly Wednesday upload
+avoid:
+- 수요일이 아닌 다른 요일(말장난 변형 제외)에 그냥 쓰기
+- 큰 소리에 민감한 시청자 대상 잔잔한 영상에 비명 구간 그대로 넣기
+avoid_en:
+- Posting it randomly on other days without a deliberate joke
+- Leaving the loud scream unedited inside calm or quiet videos
+swap:
+  keep:
+  - 수요일이라는 알림과 엉뚱한 에너지
+  change:
+  - 개구리 대신 넣을 캐릭터·반려동물·얼굴
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 6초짜리 원본 그대로 써도 좋다. 비명 소리가 크니 음량을 조금 낮추면 듣기 편하다.
+  example:
+    situation: 수요일 오전 회의 들어가기 직전 팀 채팅방
+    text: 여러분, 수요일입니다 (비명)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2016-01
+risk:
+  level: mid
+  note: 해외 짤과 개인 크리에이터 영상이라 수익화·재편집 시 출처와 저작권을 확인해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - JimmyHere
+  works: []
+  situations:
+  - 수요일
+  - 주중
+  - 인사
+  - 비명
+  see:
+  - 개구리
+  - 물안경
+  - 스파이더맨 옷
+  topic:
+  - 영어권 밈
+  - 유튜버·스트리머
+  - 동물
+  - 표정 짤
+  - 말투·대사
+  from:
+  - 텀블러
+  - 바인
+  - 레딧
+  find:
+  - 수요일마다 올리는 개구리
+  - It's Wednesday my dudes
+  - 개구리 수요일 짤
+  - 수요일 비명 지르는 남자

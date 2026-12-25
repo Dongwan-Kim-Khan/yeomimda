@@ -1,0 +1,137 @@
+id: yee
+name:
+  ko: Yee (이이)
+  en: Yee
+aliases:
+- 공룡 Yee
+- Yee체
+- Yee 공룡
+- ㅍyee크
+kind: sound
+origin:
+  region: global
+  source: 리버고 2012-02-29 업로드 영상(이탈리아 더빙 공룡 애니 좌우반전 + 엔딩곡)
+  year: 2012
+  who: 공룡 Peek/Oro
+  line: Yee
+  look: 좌우반전된 어색한 그림체 공룡이 노래 부르다 'Yee' 소리 뒤 시무룩
+  verified: checked
+  src: https://namu.wiki/w/Yee
+  korea_note: 2014-11 한국 인터넷 유입, 2017 SNL 코리아 인싸 급식체 콩트 계기(문서 확인)
+  src2: null
+fetch:
+  query:
+  - Yee dinosaur
+  - yee meme
+  - Yee 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=q6EoRBvdVPQ
+    start: '0:05.0'
+    end: '0:09.0'
+    note: revergo(공식) — 원작자 리버고(revergo) 채널 'Yee'(9초, 2012-02-29). 좌우반전 공룡 Peek가 입을 벌리고 노래하다(0~5.5초) 6초대에 다른 공룡
+      Oro가 나와 말하고 Peek가 정색하는 영상.
+  - url: https://www.youtube.com/watch?v=pHndEbVQsNg
+    start: null
+    end: null
+    note: title / mid / "Yee 원본" 14초. 대안 pLtscOCyfPU(Yee Full Song)
+  local: null
+meaning: 뜻 없음. 중독성 있는 의성어
+explain: 좌우 반전된 이탈리아 더빙 공룡 애니에서 공룡이 노래하다 'Yee' 소리를 내고 시무룩해지는 2012년 영상. 뜻 없이 중독적인 소리로, 어이없는 상황 끝에 붙인다.
+meaning_en: A meaningless, addictive sound ('Yee').
+emotion:
+- 엉뚱함
+- 웃김
+use_when:
+- 어이없는 상황 끝에 'Yee'
+- 분명히 맞게 했는데 결과가 엉망으로 나왔을 때
+- 자신만만하게 도전했다가 허무하게 끝났을 때
+- 친구의 어이없는 실수에 할 말이 없을 때
+use_when_en:
+- '''Yee'' at the end of an absurd situation'
+- When you did everything right and the result is a mess
+- When a confident attempt ends in nothing
+- When a friend's silly mistake leaves you speechless
+avoid:
+- 원본 애니·곡 소리를 길게 쓰기
+- 어이없는 상황 없이 소리만 쓰기
+- 학교·공모전 제출 영상
+avoid_en:
+- Using the original anime or song sound for long
+- Sound only, with no absurd situation
+- Videos submitted to schools or contests
+swap:
+  keep:
+  - Yee 소리
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only 1초. 어이없는 상황 끝에 'Yee' 소리를 컷 마지막에 맞춰 짧게. 원음 -12~-6dB.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 원본 애니와 곡에 저작권이 있으니 소리만 짧게 쓰세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 리버고(revergo, 제작 유튜버)
+  - 피크(Peek, 공룡)
+  - 오로(Oro, 공룡)
+  - 마틴 레니케(원본 음악 작곡)
+  works:
+  - 다이노소어 어드벤처(Dinosaur Adventure, 이탈리아어 더빙판)
+  - 필수요소 100가지
+  situations:
+  - 뜻 없는 의성어
+  - 중독성
+  - 갑자기 끼어듦
+  - 정색
+  - 귀 능욕
+  - 음MAD
+  see:
+  - 공룡
+  - 동물
+  topic:
+  - 효과음
+  - 애니·만화
+  - 동물
+  from:
+  - 다이노소어 어드벤처
+  find:
+  - 이이 소리
+  - 노래하는 공룡
+  - 의성어
+  - 시무룩한 공룡
+  - 중독성 있는 소리
+  - 뜻 없는 소리
+  - 좌우반전 공룡
+  - 이탈리아어 더빙
+variants:
+- text: Yee 원본 vs 잼민
+  note: 아이가 Yee를 따라 한 것과 원본을 비교한 쇼츠 제목
+  src: https://www.youtube.com/shorts/OIpBKniGAmA
+  best: true
+  text_en: Yee original vs little kid
+  note_en: Shorts title comparing a kid's Yee with the original
+- text: 음계 MAD(Yee를 음정으로 곡에 합성)
+  note: Yee 소리를 음정 삼아 곡으로 만든 음계 MAD
+  src: https://namu.wiki/w/Yee
+  use: false
+- text: Enhypen recreating "yee meme"😂🤣
+  note: 아이돌이 Yee 장면을 따라 한 쇼츠 제목
+  src: https://www.youtube.com/shorts/25zXW4iv454
+  note_en: 'Shorts title: an idol copying the Yee scene'
+- text: 36YEE° ( YEE But it's 360° )
+  note: Yee를 360도 영상으로 다시 만든 패러디 제목
+  src: https://www.youtube.com/watch?v=biz9q2L-OvE
+  note_en: 'Parody title: Yee remade as a 360° video'

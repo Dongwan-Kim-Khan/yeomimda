@@ -1,0 +1,130 @@
+id: dalddong-sujegalbi
+name:
+  ko: 달동수제갈비 (딥웹갈비)
+  en: Daldong Handmade Galbi reel
+aliases:
+- 딥웹갈비
+- 딥웹이모
+- 냅다 갈비를 들어
+- 갈비 소스를 14바퀴 섞는다
+kind: scene
+origin:
+  region: kr
+  source: 울산 달동 갈비집 인스타 홍보 릴스, 2026-11 말 '딥웹' 영상으로 대유행
+  note: 지금은 신정동으로 확장 이전. 해외 릴스에 달동수제갈비를 '냅다' 붙이는 편집 → 밝기·노이즈를 올린 '딥웹' 영상.
+  year: 2026
+  who: 달동수제갈비 사장님
+  line: 난 바로 이런 선택을 해버려. 냅다 갈비를 들어. / 문을 닫았으면 문을 활짝 열어야겠죠
+  look: 오래된 비디오테이프 같은 화질, 영상 밝기를 밑도 끝도 없이 올리거나 노이즈 사운드를 깐 18초 안팎 릴스. 양념갈비를 카메라 앞에 들어 보임.
+  verified: web
+  src: https://maily.so/trendaword/posts/x1zg6qk5rqg
+  src2: https://www.wikitree.co.kr/articles/1181849
+fetch:
+  query:
+  - 달동수제갈비
+  - 딥웹갈비
+  - 달동수제갈비 릴스
+  urls: []
+  local: null
+meaning: 갈빗집 홍보 영상이 공포물처럼 퍼진 밈
+explain: 울산 달동의 갈빗집 사장이 직접 찍은 홍보 릴스가 2026년 11월 말 투박한 편집과 번진 화면으로 화제가 돼 '딥웹 갈비'라 불렸다. 다른 영상에 갈비 드는 장면을 끼워 넣기도 한다.
+  맥락 없이 냅다 튀어나와 어리둥절하게 만들 때 쓴다.
+meaning_en: A galbi shop's rough promo that went viral as 'deep web' horror
+emotion:
+- 병맛
+- 섬뜩한 웃음
+- 신선함
+use_when:
+- 진지하게 공부하던 친구 눈앞에 냅다 간식을 들이밀 때
+- 새벽에 부엌에서 혼자 고기를 재우다 가족과 눈이 마주쳤을 때
+- 낡은 캠코더로 찍은 회식 영상이 괴담처럼 나왔을 때
+- 발표 자료 중간에 뜬금없는 점심 사진이 끼어 있을 때
+use_when_en:
+- When you shove a snack in a studying friend's face
+- When family catches you marinating meat at 3 a.m.
+- When the office dinner footage on an old camcorder looks like a creepypasta
+- When a random lunch photo sits in the middle of your slides
+avoid:
+- 사장님 외모·나이 조롱
+- 원본 영상 무단 사용
+avoid_en:
+- Mocking the owner's looks or age
+- Using the original video without permission
+swap:
+  keep:
+  - 갑작스럽게 끼워 넣는 구조
+  - 노이즈·밝기 과다 질감
+  change:
+  - 끼워 넣는 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 평범한 컷 중간에 화면을 확 밝게 날리고 노이즈 소리를 깐 뒤, 내가 든 반찬을 렌즈 앞에 들이민다.
+  example:
+    situation: 기말 D-1
+    text: 난 바로 이런 선택을 해버려. 냅다 커피를 들어.
+    situation_en: Finals D-1
+    text_en: I go straight for this choice. I just grab a coffee.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-11
+risk:
+  level: high
+  note: 실제 개인 사업자(사장님)의 영상과 얼굴이라 원본은 쓰지 말고 '냅다 ○○' 편집 형식만 따라 하세요. 조롱은 안 돼요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 인스타그램 릴스
+  situations:
+  - 병맛
+  - 공포
+  - 냅다
+  - 끼워 넣기
+  - 노이즈
+  - 홍보
+  see:
+  - 갈비
+  - 사장님
+  - 노이즈
+  topic:
+  - 음식
+  - 인터넷 문화
+  - 공포
+  - 유튜버·스트리머
+  from:
+  - 인스타그램 릴스
+  find:
+  - 갈비 들고 말하는 아저씨
+  - 밝기 올린 영상
+  - 옛날 비디오 화질
+  - 섬뜩한 B급 영상
+  - 양념갈비 릴스
+  - 노이즈 낀 영상
+  - 냅다 갈비
+  - 이상한 갈비집 영상
+variants:
+- text: 백룸에서 유일하게 영업하는 갈비집
+  note: 영상 분위기를 인터넷 괴담에 빗댄 댓글(기사 인용)
+  src: https://www.wikitree.co.kr/articles/1181849
+  best: true
+  text_en: The only galbi restaurant open in the Backrooms
+  note_en: Comment likening the video's mood to creepypasta (quoted in news)
+- text: 갈비 소스를 14바퀴 섞는다는 말인가요?
+  note: 뉴스레터 트렌드어워드 677호에 실린 예
+  src: https://maily.so/trendaword/posts/x1zg6qk5rqg
+  text_en: You mean you stir the galbi sauce 14 times around?
+  note_en: Usage example from newsletter Trend A Word no. 677
+- text: 국정원에서 달동OO갈비 소재 파악이 안 된다며 제 DM으로 연락이 왔습니다
+  note: 갈비집 인스타 영상에 달린 딥웹 농담 댓글(기사 인용)
+  src: https://www.wikitree.co.kr/articles/1181849
+  text_en: The intelligence service DM'd me saying they can't locate Daldong OO Galbi
+  note_en: deep-web joke comment on the galbi shop's reel

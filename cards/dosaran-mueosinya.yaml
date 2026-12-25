@@ -1,0 +1,106 @@
+id: dosaran-mueosinya
+name:
+  ko: 도사란 무엇이냐
+  en: What is a Taoist mage?
+aliases:
+- 도사는 무엇이냐
+- 전우치 도사란 무엇이냐
+- 바람을 다스리고
+kind: scene
+origin:
+  region: kr
+  source: 전우치 (영화)
+  year: 2009
+  who: 전우치(강동원 분)
+  line: 도사란 무엇이냐?
+  look: 갓을 쓰고 도포를 입은 채 궁궐 마당에서 폼나게 손을 휘저으며 외치는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EC%A0%84%EC%9A%B0%EC%B9%98(%EC%98%81%ED%99%94)
+  src2: https://www.sportsseoul.com/news/read/1543093?ref=naver
+fetch:
+  query:
+  - 전우치 강동원 도사는 무엇이냐
+  urls:
+  - url: https://www.youtube.com/watch?v=hrmcEheulZA
+    start: '0:37.2'
+    end: '0:40.4'
+    note: 영화 전우치 궁궐 장면에서 전우치(강동원)가 '도사는 무엇이냐? 바람을 다스리고'라고 외치는 구간
+  local: null
+meaning: 멋을 한껏 부려 자기 일의 거창한 정의를 읊을 때
+explain: 2009년 영화 〈전우치〉에서 전우치(강동원)가 도술을 설명하며 읊은 대사다. 실제 원문은 '도사는 무엇이냐? 도사는 바람을 다스리고… 가련한 사람을 돕는 게 바로 도사의 일이다!'다.
+  직업이나 취미를 과장되고 멋있게 포장해 소개할 때 쓴다.
+meaning_en: A flamboyant monologue from Jeon Woo-chi. Parodied to give an overly grand definition of any job, hobby,
+  or everyday role.
+emotion:
+- 허세
+- 여유
+- 웃김
+use_when:
+- 전공이 무엇인지 묻는 친척에게 거창하게 설명할 때
+- 자취 3년 차가 라면 끓이는 법을 진지하게 가르칠 때
+- 게임 고인물이 뉴비에게 자기 역할을 진지하게 읊을 때
+- 알바 신입에게 커피 내리는 마음을 거창하게 말할 때
+use_when_en:
+- When grandly explaining your college major to relatives
+- When seriously lecturing friends on how to cook instant ramen
+- When a veteran gamer solemnly explains their main role to a newbie
+- When giving a dramatic speech to a new cafe part-timer
+avoid:
+- 남의 직업을 낮추는 조롱 글
+- 공식 채용·홍보 안내문
+avoid_en:
+- Belittling someone's actual profession
+- Formal recruiting or official announcements
+swap:
+  keep:
+  - OO란 무엇이냐 시작
+  - 거창하고 운율 있는 나열
+  change:
+  - 도사 자리에 넣을 역할
+edit:
+  layout: hero
+  sec: 3.0
+  audio: original
+  note: 3~4초쯤 첫 문장을 끊어 넣고, 뒤 설명은 영상 자막으로 길게 패러디한다.
+  example:
+    situation: 후배가 대학생의 삶이 뭐냐고 진지하게 물을 때
+    text: 대학생이란 무엇이냐? 바람을 다스리고 마감 전에 비를 맞으며...
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2009
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 제작사와 배급사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 강동원
+  - 최동훈
+  works:
+  - 전우치
+  situations:
+  - 소개
+  - 허세
+  - 설명
+  - 자부심
+  see:
+  - 한복 도포
+  - 부적
+  - 미소 짓는 남자
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 전우치
+  find:
+  - 강동원 도사 대사
+  - 마른 하늘에 비를 내리고
+  - 전우치 명대사
+  - OO란 무엇이냐 패러디

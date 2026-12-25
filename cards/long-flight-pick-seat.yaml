@@ -1,0 +1,117 @@
+id: long-flight-pick-seat
+name:
+  ko: 장시간 비행 옆자리 고르기
+  en: null
+aliases:
+- 장거리 비행 옆자리 고르기
+- 이상형 옆자리 고르기
+- 배우들과 비행기 좌석 고르기
+- 비행기 옆자리 밸런스게임
+kind: format
+origin:
+  region: kr
+  source: X에서 시작한 좌석 고르기 게시물(2026년 1월)
+  note: 남의 사진이나 캐릭터를 쓸 때는 초상권과 저작권을 살펴야 한다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/40
+fetch:
+  query:
+  - 장시간 비행 옆자리 고르기
+  urls: []
+  local: null
+meaning: 긴 비행에서 옆에 앉을 사람을 고르는 놀이
+explain: 비행기 좌석마다 캐릭터나 연예인, 밈 사진을 앉혀 놓고 누구 옆에 앉겠냐고 묻는 게시물이다. X에서 시작해 2026년 1월 말 인스타그램으로 번졌다. 댓글로 취향을 고르게 하며 놀 때
+  쓴다.
+meaning_en: 'Balance game placing characters in airplane seats: ''Long flight — pick who sits next to you ✈️'' in
+  the comments.'
+emotion:
+- 투표
+- 과몰입
+use_when:
+- 좋아하는 캐릭터들을 좌석에 앉혀 댓글 투표를 받을 때
+- 열세 시간 비행에서 최악의 옆자리를 정해 볼 때
+- 과 친구들 별명을 좌석에 적어 놓고 고를 때
+- 팬들끼리 어느 멤버 옆인지 다툴 때
+use_when_en:
+- When you seat favorite characters and take votes in comments
+- When you decide the worst seatmate for a 13-hour flight
+- When you fill the seats with classmates' nicknames
+- When fans argue over which member to sit beside
+avoid:
+- 실존 인물을 비하하는 조합의 좌석 배치
+- 좌석 이미지의 글자가 작아서 안 읽히기
+- 캐릭터·인물 저작권 이미지를 그대로 긁어 쓰기
+avoid_en:
+- Seat combinations that put down real people
+- Text on the seat image too small to read
+- Grabbing copyrighted character or celebrity images as is
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 좌석 그림에 번호를 크게 달고 후보를 하나씩 앉힌 뒤 마지막에 질문을 띄운다.
+  example:
+    situation: 시험 기간 옆자리 고르기
+    text: 장시간 공부니 옆자리를 고르세요 ✈️
+    situation_en: Picking a seatmate for exam season
+    text_en: It's a long study session, so pick your seatmate ✈️
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-1
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 밸런스게임
+  - 이상형
+  - 자기소개 놀이
+  - 댓글 참여
+  - 과몰입
+  - 팬덤
+  - 취향 고르기
+  see:
+  - 비행기
+  - 좌석
+  topic:
+  - 여행
+  - 인터넷 문화
+  - 비교·대결
+  find:
+  - 비행기 옆자리 고르기
+  - 좌석 배치 놀이
+  - 누구 옆에 앉을래
+  - 과몰입 밸런스 게임
+  - 장거리 비행 선택
+  - 댓글로 고르기
+  - 캐릭터 옆자리
+  - 좌석 선택 놀이
+variants:
+- text: 장거리 여행 비행기 옆자리 고른다면?
+  note: '유튜브 쇼츠 제목: 좌석마다 인물을 넣고 옆자리를 고르게 함'
+  src: https://www.youtube.com/watch?v=fXbcNLnrIhI
+  best: true
+  text_en: On a long-haul flight, who would you pick to sit next to?
+  note_en: 'Shorts title: characters in seats, pick your neighbor'
+- text: 한국 배우들 '비행기 좌석 고르기' ✈️
+  note: '영화 채널 쇼츠 제목: 배우들을 좌석에 배치한 버전'
+  src: https://www.youtube.com/watch?v=8kAC7HYLGOE
+  text_en: Korean actors 'pick your airplane seat' ✈️
+  note_en: 'Movie channel Shorts title: actors placed in the seats'

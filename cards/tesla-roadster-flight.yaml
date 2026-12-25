@@ -1,0 +1,139 @@
+id: tesla-roadster-flight
+name:
+  ko: 테슬라 로드스터 비행 시연 밈
+  en: null
+aliases:
+- 키트 터보 부스트
+- 디럭소 현실화
+- 로드스터 로켓 모델
+- 비행 로드스터
+kind: scene
+origin:
+  region: kr
+  source: 테슬라 로드스터 2세대가 공중을 비행하는 실증 시연 영상(스페이스X 기술 접목)
+  year: 2026
+  who: 테슬라
+  line: null
+  look: 로드스터가 압축 질소 등으로 공중을 나는 시연 영상
+  verified: checked
+  src: https://namu.wiki/w/%ED%85%8C%EC%8A%AC%EB%9D%BC%20%EB%A1%9C%EB%93%9C%EC%8A%A4%ED%84%B0/2%EC%84%B8%EB%8C%80
+fetch:
+  query:
+  - 테슬라 로드스터 비행 시연 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=r5vsHHPVhJg
+    start: '0:12.5'
+    end: '0:16.5'
+    note: 'Tesla(공식) — Tesla 공식 ''The Kickflip | Roadster''(44초, 2026-10-16, 2번째 라이브 시연: 콜드가스 추력기로 비행).'
+  local: null
+meaning: 하늘을 나는 테슬라 차 영상에 다는 농담
+explain: 전기 스포츠카 로드스터 2세대가 스페이스X 기술로 공중에 뜨는 시연 영상에서 나왔다. 게임 속 나는 차가 현실이 됐다거나 교통사고 전문 변호사가 바빠지겠다는 농담, 광고 패러디가 이어졌다.
+  무언가 붕 뜰 때 쓴다.
+meaning_en: Jokes around a flying Tesla Roadster demo
+emotion:
+- 황당
+- 놀람
+use_when:
+- 만원 버스가 과속방지턱을 넘어 몸이 붕 뜰 때
+- 자전거를 타다 돌부리에 걸려 잠깐 날아올랐을 때
+- 친구가 면허를 딴 지 하루 만에 차 자랑을 할 때
+- 지각할 것 같아 하늘길이 있었으면 싶을 때
+use_when_en:
+- When the packed bus hits a bump and you float
+- When your bike catches a rock and you briefly fly
+- When a friend shows off a car one day after getting a license
+- When you are late and wish for a road in the sky
+avoid:
+- 실존 인물(한문철) 드립을 조롱으로 쓰기
+- 기업 시연 영상을 길게 쓰기(저작권)
+- 차가 날아가지 않는 컷에 쓰기
+avoid_en:
+- Using the joke about a real person (Han Moon-chul) as mockery
+- Using the company's demo video for long (copyright)
+- Using it on a shot where no car flies
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 차가 날아가는 컷에 '신종 교통사고' 자막을 박에 맞춘다. 원음 또는 무음, 시연 영상은 짧게 인용.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 기업 시연 영상이 원본이에요. 한문철 변호사를 넣은 드립은 실존 인물 얘기라 조심하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 일론 머스크
+  - 한문철
+  works:
+  - 테슬라 로드스터 2세대
+  - 전격 Z 작전(K.I.T.T.)
+  - Grand Theft Auto 5 디럭소
+  - 스페이스X
+  - WLDO 광고
+  situations:
+  - 자동차
+  - 비행
+  - 전기차
+  - 과장 스펙
+  - 교통사고
+  - 테슬라
+  - 미래 기술
+  - 광고 패러디
+  see:
+  - 자동차
+  - 로드스터
+  topic:
+  - 과학
+  - 광고
+  - AI·기술
+  from:
+  - 테슬라
+  - 스페이스X
+  - GTA
+  find:
+  - 날아다니는 자동차
+  - 하늘 나는 차
+  - 테슬라 비행
+  - 차가 공중에
+  - 미래 자동차
+  - 로켓 자동차
+  - 디럭소 현실화
+  - 비행 자동차 영상
+variants:
+- text: 경찰이 테슬라 로드스터 비행 기능을 모를 때
+  note: 유튜브 쇼츠 제목, 비행 시연 영상에 단속 상황극을 붙인 패러디
+  src: https://www.youtube.com/shorts/3DVOq6tbFrw
+  best: true
+  text_en: When the police don't know about the Tesla Roadster's flight feature
+  note_en: 'YouTube Shorts parody: a traffic stop on the flight demo'
+- text: GTA5 디럭소가 현실화되었다
+  note: 시연 영상이 공개된 뒤 나온 드립
+  src: https://namu.wiki/w/%ED%85%8C%EC%8A%AC%EB%9D%BC%20%EB%A1%9C%EB%93%9C%EC%8A%A4%ED%84%B0/2%EC%84%B8%EB%8C%80
+  use: false
+- text: 로드스터로 인한 신종 교통사고로 한문철 씨의 일이 곱절로 늘겠다
+  note: 시연 영상이 공개된 뒤 나온 드립
+  src: https://namu.wiki/w/%ED%85%8C%EC%8A%AC%EB%9D%BC%20%EB%A1%9C%EB%93%9C%EC%8A%A4%ED%84%B0/2%EC%84%B8%EB%8C%80
+  use: false
+- text: (1탄) 테슬라 로드스터 따라하는 현대 포터 ㄷㄷ
+  note: 유튜브 쇼츠 제목, 트럭이 나는 합성 패러디
+  src: https://www.youtube.com/shorts/SLM691_RiB4
+  text_en: (Part 1) A Hyundai Porter copying the Tesla Roadster, whoa
+  note_en: Shorts title; an edited parody of a flying truck
+- text: 테슬라 로드스터 "이러다 사람도 날겠네"
+  note: 유튜브 쇼츠 제목, 반응 드립
+  src: https://www.youtube.com/shorts/OIv0oeNs_sA
+  text_en: 'Tesla Roadster: "At this rate people will fly too"'
+  note_en: YouTube Shorts title; a reaction joke

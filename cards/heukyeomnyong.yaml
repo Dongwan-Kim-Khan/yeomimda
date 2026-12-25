@@ -1,0 +1,137 @@
+id: heukyeomnyong
+name:
+  ko: 흑염룡
+  en: null
+aliases:
+- 왼팔의 흑염룡
+- 중2병
+- 사왕염살 흑룡파
+kind: line
+origin:
+  region: kr
+  source: 유유백서 히에이 → 한국에서는 라이트노벨 '중2병이라도 사랑이 하고 싶어!' 토가시 유타의 흑역사 발언으로 재유명
+  year: null
+  who: 히에이(유유백서), 토가시 유타
+  line: null
+  look: 붕대 감은 팔, 중2병 포즈 이미지
+  verified: web
+  src: https://namu.wiki/w/%ED%9D%91%EC%97%BC%EB%A3%A1
+fetch:
+  query:
+  - 흑염룡 밈
+  - 내 안의 흑염룡 중2병
+  urls: []
+  local: null
+meaning: 중2병 허세와 그 시절 흑역사를 가리키는 말
+explain: '''검은 불꽃의 용''이라는 뜻이다. 만화 ''유유백서'' 히에이의 붕대 감은 팔에서 비롯됐고, ''중2병이라도 사랑이 하고 싶어'' 주인공의 흑역사 대사로 다시 유명해졌다. 혼자 폼
+  잡는 허세를 놀릴 때 쓴다.'
+meaning_en: '''Black flame dragon'' — edgy teenage fantasies and the cringe past that goes with them'
+emotion:
+- 중2병
+- 민망함
+use_when:
+- 손목 보호대를 차고 온 친구가 힘을 봉인 중이라며 폼을 잡을 때
+- 중학생 때 만든 게임 닉네임을 친구들 앞에서 들켰을 때
+- 검은 롱코트를 새로 사 입고 거울 앞에서 혼자 대사를 칠 때
+- 이사하다가 직접 쓴 마법 설정 노트가 상자에서 나올 때
+use_when_en:
+- When a friend in a wrist brace says they're sealing their power
+- When friends discover your middle-school gamer tag
+- When you try on a long black coat and deliver lines to the mirror
+- When your homemade magic-lore notebook turns up while moving
+avoid:
+- 진짜 중2병·정신건강 문제를 놀리는 데 쓰기
+- 낱말만 쓰고 포즈·맥락 없이 올리기
+- 라이트노벨 이미지를 직접 가져오기
+avoid_en:
+- Mocking real teen edginess or mental health problems
+- Posting just the word with no pose or context
+- Taking light-novel images directly
+swap:
+  keep:
+  - '''흑염룡'' 낱말'
+  change:
+  - '''내 안의 흑염룡'' 등 문장'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 오글거리는 과거 컷에 '내 안의 흑염룡' 한 줄로 올린다.
+  example:
+    situation: 중학생 때 쓴 일기 발견
+    text: 내 안의 흑염룡
+    situation_en: Found my middle-school diary
+    text_en: The 흑염룡 (black flame dragon) within me
+tts:
+  ok: true
+  read: 내 안의 / **흑염룡**~
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: ''
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 히에이
+  - 토가시 유타
+  - 타카나시 릿카
+  - 토가시 요시히로
+  - 배성웅
+  works:
+  - 유유백서
+  - 중2병이라도 사랑이 하고 싶어!
+  - 유희왕 GX(호루스의 흑염룡)
+  - 그놈은 흑염룡
+  - 마법여우 주비 이보사 마법학교
+  - '승리의 여신: 니케'
+  situations:
+  - 중2병
+  - 허세
+  - 붕대
+  - 흑역사
+  - 오글거림
+  - 잠재력
+  - 자기과시
+  - 평범한 일상
+  see:
+  - 용
+  - 붕대
+  - 팔
+  - 검은 불꽃
+  topic:
+  - 줄임말·신조어
+  - 애니·만화
+  - 인터넷 문화
+  from:
+  - 유유백서
+  find:
+  - 중2병 포즈
+  - 붕대 감은 팔
+  - 왼팔의 용
+  - 내 안의 뭔가 깨어남
+  - 오글거리는 설정
+  - 중2병 시절
+  - 검은 용
+  - 팔에 용 있는 척
+variants:
+- text: 크윽.. 내 왼팔의 흑염룡이 날뛰고 있어...
+  note: 자기 팔을 붙잡으며 허세 부리는 대표 대사
+  src: https://namu.wiki/w/%ED%9D%91%EC%97%BC%EB%A3%A1
+  best: true
+  text_en: Kugh.. the 흑염룡 (black flame dragon) in my left arm is raging...
+  note_en: 'Classic usage: clutching your own arm and showing off'
+- text: 흑염소
+  note: 자동 완성 오타로 흑염룡이 흑염소가 되는 경우
+  src: https://namu.wiki/w/%ED%9D%91%EC%97%BC%EB%A3%A1
+  use: false
+- text: 암염룡 / 백빙룡
+  note: 흑염룡이 암염룡으로 변질된 설정(중2병이라도…) / 니케 겨울 이벤트에서 비튼 백빙룡
+  src: https://namu.wiki/w/%ED%9D%91%EC%97%BC%EB%A3%A1
+  use: false

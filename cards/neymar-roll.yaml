@@ -1,0 +1,109 @@
+id: neymar-roll
+name:
+  ko: 네이마르 구르기
+  en: Neymar Rolling (Neymar Challenge)
+aliases:
+- 네이마르 챌린지
+- Neymar Challenge
+- 네이마르 엄살
+kind: scene
+origin:
+  region: global
+  source: 2018 FIFA 러시아 월드컵 브라질 경기
+  year: 2018
+  who: 네이마르
+  line: null
+  look: 축구 선수가 반칙을 당한 뒤 잔디 위를 여러 바퀴 과장되게 데굴데굴 구르는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EB%84%A4%EC%9D%B4%EB%A7%88%EB%A5%B4%20%EC%A3%BC%EB%8B%88%EC%98%A4%EB%A5%B4/%EB%85%BC%EB%9E%80%20%EB%B0%8F%20%EC%82%AC%EA%B1%B4%20%EC%82%AC%EA%B3%A0
+  src2: https://knowyourmeme.com/memes/neymar-challenge
+fetch:
+  query:
+  - 네이마르 구르기
+  - Neymar rolling 2018 World Cup
+  urls:
+  - url: https://www.youtube.com/watch?v=O4Qb_xwE8hE
+    start: '0:08.0'
+    end: '0:12.8'
+    note: 2018 월드컵 브라질·멕시코전 사이드라인에서 네이마르가 쓰러져 구르는 장면
+  local: null
+meaning: 조금만 스쳐도 세상을 다 잃은 듯 과장되게 아파하는 엄살
+explain: 2018 러시아 월드컵에서 브라질 대표 네이마르가 멕시코전 등 여러 경기에서 반칙 뒤 그라운드를 지나치게 구르며 시간을 끈 장면에서 비롯됐다. 합성 영상과 함께 누가 '네이마르!'라고
+  외치면 바닥에 쓰러져 구르는 '네이마르 챌린지'까지 퍼졌다. 작은 충격이나 사소한 일에도 요란하게 아픈 척할 때 쓴다.
+meaning_en: Neymar's exaggerated pitch rolls during the 2018 World Cup, parodied worldwide whenever someone overreacts
+  dramatically to a tiny bump.
+emotion:
+- 엄살
+- 과장
+- 조롱
+- 웃김
+use_when:
+- 책상 모서리에 새끼발가락을 살짝 찧고 방바닥을 구를 때
+- 친구가 어깨를 톡 건드렸을 뿐인데 과장되게 쓰러지는 장난
+- 운동하다 가벼운 근육통이 왔다고 하루 종일 누워 있을 때
+- 감기 초기 기운만으로 유언장 쓸 것처럼 엄살 부릴 때
+use_when_en:
+- Rolling across the floor after lightly stubbing your pinky toe
+- Dramatically collapsing when a friend barely taps your shoulder
+- Staying in bed all day over mild soreness after one light workout
+- Acting completely done for because of a tiny hint of a cold
+avoid:
+- 실제로 크게 다친 사람이나 부상 뉴스 영상
+- 월드컵 중계 원본 화면을 상업 광고에 무단 삽입
+avoid_en:
+- Real injuries or serious accident footage
+- Using copyrighted World Cup broadcast clips in commercial ads
+swap:
+  keep:
+  - 가벼운 접촉 뒤 끝없이 구르는 과장된 동작
+  - 아픈 척하는 극적인 리액션
+  change:
+  - 구르게 된 사소한 계기와 합성 배경
+edit:
+  layout: hero
+  sec: 5.0
+  audio: original
+  note: 가벼운 접촉 장면을 0.5초 먼저 보여 준 뒤 구르는 컷을 반복하거나 배속으로 돌리면 엄살 개그가 산다.
+  example:
+    situation: 모서리에 새끼발가락 살짝 스쳤을 때
+    text: (잔디밭에서 끝없이 구르는 네이마르)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2018-06
+risk:
+  level: high
+  note: 월드컵 중계 장면은 FIFA와 방송사 저작권이 있어 영상 그대로 쓰면 제한될 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 네이마르
+  works: []
+  situations:
+  - 엄살
+  - 과장된 고통
+  - 할리우드 액션
+  - 장난
+  see:
+  - 축구 선수
+  - 잔디밭
+  - 데굴데굴 구르기
+  topic:
+  - 스포츠
+  - 축구
+  - 영어권 밈
+  - 틱톡 챌린지
+  from:
+  - 2018 FIFA 월드컵
+  find:
+  - 축구장에서 계속 구르는 선수
+  - 할리우드 액션 구르기 짤
+  - 살짝 스쳤는데 구르는 밈
+  - 네이마르 다이빙

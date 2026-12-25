@@ -1,0 +1,117 @@
+id: sorry-for-lying-confession
+name:
+  ko: 지금까지 속여서 죄송했습니다 (가짜 고백문)
+  en: Sorry for lying to you all (fake confession)
+aliases:
+- 속여서 죄송했습니다
+- 사실 저는 ○○도 아니고 ○○도 아닌 ○○입니다
+kind: format
+origin:
+  region: kr
+  source: 2026-12-01 X에 올라온 사과문 형식 글에서 퍼짐
+  year: 2026
+  who: X(트위터) 이용자들
+  line: 안녕하세요 여러분 지금까지 속여서 죄송했습니다. 사실 저는 ○○도 아니고 ○○도 아닌 ○○입니다
+  look: 사과문처럼 길게 적은 글 한 덩어리. 뼈대를 두고 ○○ 자리에 엉뚱한 정체를 넣는다. 영상에서는 문장 자막 한 장으로 쓰기 좋음.
+  verified: web
+  src: https://www.memenews.kr/memes/28
+  src2: null
+fetch:
+  query:
+  - 지금까지 속여서 죄송했습니다 밈
+  - 사실 저는 중학생도 아니고 밈
+  urls: []
+  local: null
+meaning: '''속여서 죄송하다''며 엉뚱한 정체를 밝히는 가짜 사과문'
+explain: 2026년 12월 X에 올라온 사과문 말투의 글에서 퍼졌다. '사실 저는 ○○도 아니고 ○○도 아닌 ○○입니다'의 빈자리에 엉뚱한 답을 넣는다. 자기소개를 반전으로 웃기거나 숨겨 온 내
+  모습을 털어놓는 척할 때 쓴다.
+meaning_en: 'A mock confession template: drop in a made-up age or identity to introduce or tease yourself.'
+emotion:
+- 능청
+- 엉뚱함
+- 웃김
+use_when:
+- 내 정체(실제로는 ○○)를 반전으로 밝히는 장면
+- 팀플·동아리 소개에서 엉뚱한 고백 반전
+- 시험 기간 폐인 모드 폭로
+use_when_en:
+- Revealing my 'true identity' as a twist
+- Odd confession twist in team or club intros
+- Exposing my exam-season zombie mode
+avoid:
+- 원문의 성별 사칭 내용 그대로 쓰기
+- 특정인을 저격하는 정체 폭로
+avoid_en:
+- Using the original's gender-impersonation content as is
+- Identity reveals that target a specific person
+swap:
+  keep:
+  - '''지금까지 속여서 죄송했습니다''로 시작'
+  - '''~도 아니고 ~도 아닌''의 대비 문형'
+  change:
+  - ○○ 자리(정체·나이)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: null
+  example:
+    situation: null
+    text: 안녕하세요 여러분 지금까지 속여서 죄송했습니다. 사실 저는 공부하는 학생이 아니고 침대 위 사람입니다
+    situation_en: null
+    text_en: 'Sorry for deceiving you: I don''t study, I live in bed'
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-12
+risk:
+  level: low
+  note: 원문은 다른 성별이 되고 싶어 속였다는 내용이라 그대로 쓰면 불편할 수 있어요. 뼈대만 빌리고 ○○는 공룡이나 사과처럼 엉뚱한 걸로 바꾸세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 고백
+  - 정체 폭로
+  - 자기소개
+  - 반전
+  - 사과문
+  see:
+  - 글
+  topic:
+  - 인터넷 문화
+  - 말투·대사
+  find:
+  - 속여서 죄송합니다
+  - 정체 밝히는 글
+  - 사과문 형식
+  - 가짜 고백
+  - 빈칸 채우기 사과문
+  - 사실 저는
+  - 정체를 숨겼던 사람
+variants:
+- text: 사실 저는 대학생도 아니고 여자도 아닌 43세 남성입니다.
+  note: 디시 만화 갤 '안녕하세요 여러분 지금까지 속여서 죄송했습니다.' 글 본문. 틀에 자기 정체를 넣음
+  src: https://gall.dcinside.com/board/view/?id=comic_new6&no=7341223
+  best: true
+  text_en: Actually, I'm neither a college student nor a woman but a 43-year-old man.
+  note_en: DC Inside comics board post body using the confession template
+- text: 8세 공룡
+  note: '밈뉴스: 정체 자리에 넣은 엉뚱한 예'
+  src: https://www.memenews.kr/memes/28
+  use: false
+- text: 초록색 사과
+  note: '밈뉴스: 정체 자리에 넣은 엉뚱한 예'
+  src: https://www.memenews.kr/memes/28
+  use: false
+- text: 코스프레 세계 / 그림쟁이 세계
+  note: '밈뉴스: ''여자들의 세계'' 자리에 자기 판 이름을 넣은 예'
+  src: https://www.memenews.kr/memes/28
+  use: false

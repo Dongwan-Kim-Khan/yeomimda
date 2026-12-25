@@ -1,0 +1,110 @@
+id: buja-doeseyo
+name:
+  ko: 여러분, 모두 부자 되세요
+  en: Everyone, please get rich!
+aliases:
+- 부자되세요
+- 김정은 부자되세요
+- 부자 되세요 꼭이요
+kind: scene
+origin:
+  region: kr
+  source: BC카드 TV 광고
+  year: 2001
+  who: 배우 김정은
+  line: 여러분, 모두 부자 되세요. 꼭이요.
+  look: 하얀 눈밭에서 빨간 스웨터와 털모자를 쓴 김정은이 양팔을 활짝 벌렸다가 손짓하며 외치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EA%B9%80%EC%A0%95%EC%9D%80(%EB%B0%B0%EC%9A%B0)
+  src2: https://www.etoday.co.kr/news/view/863795
+fetch:
+  query:
+  - BC카드 김정은 부자되세요
+  - 여러분 모두 부자 되세요 꼭이요
+  urls:
+  - url: https://www.youtube.com/watch?v=lrsecl_qJmE
+    start: '0:05.7'
+    end: '0:10.7'
+    note: 눈밭에서 빨간 스웨터를 입은 김정은이 양팔을 벌려 '모두 부자 되세요, 꼭이요'를 외치는 BC카드 광고
+  local: null
+meaning: 새해나 명절에 건네는 밝고 과장된 응원 덕담
+explain: 2001년 말 BC카드 광고에서 배우 김정은이 눈밭에 서서 '여러분, 모두 부자 되세요. 꼭이요.'라고 외쳐 전국적 유행어가 됐다. IMF 이후 불황기에 위로와 희망을 담아 큰 사랑을
+  받았고 이후 앙코르 방송까지 했다. 새해 인사나 돈 벌기를 비는 장난스러운 덕담을 붙일 때 쓴다.
+meaning_en: An iconic, cheerful wish from a 2001 BC Card commercial starring Kim Jung-eun, still quoted around New
+  Year's or money jokes.
+emotion:
+- 희망
+- 응원
+- 밝음
+- 추억
+use_when:
+- 새해 첫날 친구 단체 채팅방에 인사를 남길 때
+- 적금 만기나 첫 월급 소식을 올린 지인을 축하할 때
+- 주식·코인이나 로또 이야기가 나와 다 같이 웃으며 덕담할 때
+- 명절 영상이나 연말 결산 콘텐츠의 마지막 인사 컷으로 쓸 때
+use_when_en:
+- Sending a cheerful New Year's greeting to a friends' group chat
+- Congratulating someone who just got their first paycheck or savings payout
+- Joking around when stocks, crypto, or lottery tickets come up
+- Closing out a holiday greeting or year-end recap video
+avoid:
+- 투자 사기·리딩방·고수익 보장 홍보 영상에 원본 쓰기
+- 실제로 큰 금전 손실을 겪은 사람에게 농담으로 쓰기
+avoid_en:
+- Promos for shady investment schemes or guaranteed-return pitches
+- Joking around with someone who just suffered a real financial loss
+swap:
+  keep:
+  - 활기찬 덕담 톤
+  - 끝에 붙이는 '꼭이요'
+  change:
+  - 부자 되세요 앞의 대상이나 기원 내용
+edit:
+  layout: hero
+  sec: 5.0
+  audio: original
+  note: 5초쯤 원본 음성 그대로 쓴다. 맨 앞 '여러분' 호칭까지 넣고 싶으면 0:01.0부터 잘라 이어 붙여도 좋다.
+  example:
+    situation: 연말에 친구들이랑 모여서 내년 목표 이야기할 때
+    text: 여러분, 모두 부자 되세요. 꼭이요.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2001
+risk:
+  level: high
+  note: 카드사 광고 영상과 배우 초상이 들어가 있어 영리·홍보 영상에는 그대로 쓰기 어려워요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 김정은
+  works:
+  - BC카드 광고
+  situations:
+  - 새해 인사
+  - 덕담
+  - 축하
+  - 월급
+  - 엔딩 인사
+  see:
+  - 눈밭
+  - 빨간 스웨터
+  - 흰 털모자
+  - 양팔 벌린 여자
+  topic:
+  - 광고
+  - 말투·대사
+  from:
+  - BC카드 광고
+  find:
+  - 눈밭에서 부자 되세요 광고
+  - 빨간 니트 꼭이요 광고
+  - 김정은 옛날 카드 CF
+  - 설날 덕담 짤

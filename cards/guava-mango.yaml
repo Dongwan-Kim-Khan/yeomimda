@@ -1,0 +1,110 @@
+id: guava-mango
+name:
+  ko: 구아바 망고를 유혹하네
+  en: Guava Is Tempting Mango (Del Monte Ad Song)
+aliases:
+- 망고송
+- 구아바 구아바 망고를 유혹하네
+- 델몬트 구아바 광고
+kind: sound
+origin:
+  region: kr
+  source: 롯데칠성음료 델몬트 광고 — 김C 〈망고송〉
+  year: 2004
+  who: 김C
+  line: 구아바 구아바 망고를 유혹하네
+  look: 해변에서 알록달록한 옷을 입은 김C가 무덤덤한 표정으로 노래하며 망고를 들어 보이는 광고 장면
+  verified: checked
+  src: https://www.ad.co.kr/journal/column/show.do?ukey=10902
+  src2: https://www.youtube.com/watch?v=n6inJAVe_L4
+fetch:
+  query:
+  - 델몬트 구아바 광고 김C
+  - 구아바 망고를 유혹하네 원본
+  urls:
+  - url: https://www.youtube.com/watch?v=n6inJAVe_L4
+    start: '0:02.7'
+    end: '0:07.3'
+    note: 2004년 델몬트 광고에서 김C가 해변에 앉아 북채를 흔들며 부르는 장면
+  local: null
+meaning: 무덤덤한 얼굴로 부르는 중독성 강한 옛날 음료 광고 CM송
+explain: 2004년 롯데칠성음료 델몬트 과일음료 광고에서 가수 김C가 부른 CM송이다. 이효리가 나온 전편에 이어 일부러 낯선 모델로 김C를 골랐고, 엉뚱한 가사와 중독성 있는 가락이 오래 남았다.
+  옛날 광고 감성이나 뿌리치기 힘든 유혹을 웃기게 표현할 때 쓴다.
+meaning_en: An absurdly catchy 2004 Korean juice commercial jingle sung deadpan by musician Kim C on a beach.
+emotion:
+- 중독성
+- 엉뚱
+- 추억
+- 웃김
+use_when:
+- 다이어트 중인데 배달 앱 할인이 나를 부를 때
+- 공부해야 하는데 게임·유튜브가 자꾸 시선을 끌 때
+- 과일·음료 신메뉴를 맛보다가 2000년대 감성으로 소개할 때
+- 무표정으로 엉뚱한 춤이나 립싱크를 찍을 때
+use_when_en:
+- When a late-night food delivery promo keeps tempting you on a diet
+- When games or YouTube distract you during exam prep
+- When introducing fruity drinks with a 2000s retro vibe
+- When filming a deadpan lip-sync or goofy dance clip
+avoid:
+- 광고 배경음악을 허락 없이 상업 콘텐츠에 통째로 쓰기
+- 진지한 브랜드 홍보나 격식 있는 발표 영상에 쓰기
+avoid_en:
+- Using the full commercial song without permission in paid ads
+- Dropping it into formal presentations or serious brand promos
+swap:
+  keep:
+  - 무심한 표정과 리듬감
+  - 유혹하는 대상을 빗대는 분위기
+  change:
+  - 유혹하는 것과 유혹당하는 것
+edit:
+  layout: audio_only
+  sec: 4.5
+  audio: original
+  note: 앞 소절 4~5초만 짧게 깔아 중독성을 살리고, 화면에는 유혹하는 물건(야식·할인 쿠폰 등)을 크게 띄운다.
+  example:
+    situation: 야식 할인 쿠폰과 치킨이 자꾸 눈앞에 아른거릴 때
+    text: 야식이 밤마다 나를 유혹하네
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: '2004'
+risk:
+  level: high
+  note: TV 광고 영상과 음원이라 저작권은 광고주와 제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 김C
+  works:
+  - 델몬트 광고
+  situations:
+  - 유혹
+  - 중독성 노래
+  - 레트로 광고
+  - 무표정 개그
+  see:
+  - 해변
+  - 음료 캔
+  - 북채 든 남자
+  - 과일 든 두 사람
+  topic:
+  - 광고
+  - 노래
+  - 효과음
+  from:
+  - 델몬트
+  - 롯데칠성음료
+  find:
+  - 김C 주스 광고
+  - 구아바 노래 2004
+  - 해변에서 망고 들고 노래하는 광고
+  - 과일 음료 중독성 CM송

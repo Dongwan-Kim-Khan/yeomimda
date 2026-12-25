@@ -1,0 +1,111 @@
+id: ssapganeung
+name:
+  ko: 쌉가능
+  en: Ssap-ganeung (Totally possible)
+aliases: []
+kind: line
+origin:
+  region: kr
+  source: 온라인 커뮤니티·인터넷 방송 신조어 (기업 채용 연락에 쓰여 논란)
+  year: null
+  who: null
+  line: 쌉가능
+  look: (대사·자막 중심 표현)
+  verified: web
+  src: https://namu.wiki/w/%EC%8C%89
+  src2: https://www.etoday.co.kr/news/view/1928809
+fetch:
+  query:
+  - 쌉가능 뜻 유래
+  - 쌉가능 논란
+  urls: []
+  local: null
+meaning: 어떤 일을 완전히, 충분히 할 수 있다는 강한 긍정 표현
+explain: '''완전·매우''를 강조하는 접두어 ''쌉''에 ''가능''을 붙인 신조어다. ''삽질''에서 왔다는 말도 있지만 비속어 ''씹''을 순화한 파생어로 보는 시각이 많아 공적인 자리에서는
+  논란이 된 적도 있다. 친한 친구 사이에 자신 있게 ''당연히 가능''이라고 답할 때 쓴다.'
+meaning_en: Slang meaning 'totally possible' or '100% doable', using the emphatic prefix ssap- (widely linked to
+  softened profanity).
+emotion:
+- 자신감
+- 강조
+- 쾌활
+use_when:
+- 친구가 '오늘 저녁 번개 되냐'고 물을 때 자신 있게 답할 때
+- 마감 하루 전 남은 과제를 밤새면 끝낼 수 있는지 물을 때
+- 게임에서 어려운 보스를 둘이 깰 수 있냐고 물어볼 때
+- 주말 당일치기 여행 일정이 무리냐고 묻는 친구에게 답할 때
+- 혼자서 매운 음식 3단계를 다 먹을 수 있냐고 도발받을 때
+use_when_en:
+- When a friend asks if you're free for a spontaneous dinner tonight
+- When someone asks if you can finish tomorrow's assignment in one all-nighter
+- When a gaming buddy asks if two of you can clear a tough boss
+- When answering whether a packed weekend day trip is doable
+- When challenged to finish level-3 spicy food solo
+avoid:
+- 채용 안내·기업 광고·공공기관 문서 같은 공식 자리
+- 어른이나 직장 상사에게 보내는 업무 메시지
+avoid_en:
+- Job-application notices, corporate ads, or public-agency communications
+- Work messages to elders or superiors
+swap:
+  keep:
+  - '''쌉-'' 강조 접두어 + 긍정어'
+  change:
+  - 뒤에 붙는 말(가능·인정·고수 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 캐주얼한 브이로그나 친구 대화 자막에 짧게 쓰되, 브랜드·공공 영상에는 '완전 가능'으로 순화한다.
+  example:
+    situation: 시험 12시간 전 '밤새면 범위 다 보냐?'는 질문에
+    text: 쌉가능
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 비속어에서 갈라졌다고 보는 시각이 많아 공식 글이나 광고에서는 쓰지 않는 편이 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 자신감
+  - 승낙
+  - 가능
+  - 장담
+  see:
+  - 자막
+  - 메신저
+  topic:
+  - 말투·대사
+  - 줄임말·신조어
+  from:
+  - 온라인 커뮤니티
+  - 인터넷 방송
+  find:
+  - 완전 가능 신조어
+  - 쌉 뜻
+  - 채용 문자 논란 신조어
+  - 샵가능 싹가능 원조
+  - SSAP 뜻
+variants:
+- text: 샵가능!
+  note: LG유플러스 2020년 배너 광고에서 변형해 쓴 문구
+  src: https://www.etoday.co.kr/news/view/1928809
+  text_en: Shop-ganeung!
+  note_en: Ad-copy pun used in a 2020 LG U+ banner ad
+- text: 싹가능
+  note: 우르오스 광고 등에서 순화해 바꿔 쓴 표현
+  src: https://namu.wiki/w/%EC%8C%89
+  text_en: Ssak-ganeung
+  note_en: Softened ad variation

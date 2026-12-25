@@ -1,0 +1,107 @@
+id: yeongkkeul
+name:
+  ko: 영끌
+  en: Scraping together everything (Yeongkkeul)
+aliases:
+- 영혼까지 끌어모으다
+- 영끌족
+- 영끌 대출
+kind: line
+origin:
+  region: kr
+  source: 온라인 신조어·경제 언론
+  year: null
+  who: null
+  line: 영혼까지 끌어모으다
+  look: 가진 돈이나 자원을 전부 모아 올인하는 상황을 압축하는 두 글자
+  verified: web
+  src: https://namu.wiki/w/%EC%98%81%EB%81%8C
+  src2: https://kbthink.com/dictionary/view.html?dictId=KED-00014782
+fetch:
+  query:
+  - 영끌
+  urls: []
+  local: null
+meaning: 대출·자산을 끝까지 모아 투자하거나 올인함
+explain: '''영혼까지 끌어모으다''의 줄임말이다. 원래는 가진 것을 최대한 짜내거나 부풀린다는 뜻이었는데, 2017년 8·2 부동산 대책으로 대출이 어려워진 뒤 대출까지 다 끌어모아 집을 산다는
+  뜻으로 넓어졌다. 돈이나 힘을 한계까지 모아 밀어붙일 때 쓴다.'
+meaning_en: Short for 'scraping together even your soul,' widely used in Korea for maxing out loans and savings
+  to buy real estate or stocks.
+emotion:
+- 절박함
+- 과감함
+- 자조
+use_when:
+- 청약에 당첨돼 적금·퇴직금·대출 한도를 전부 맞춰 볼 때
+- 월급날 직전에 통장 잔고와 포인트를 긁어모아 밥값을 낼 때
+- 마감 직전 남은 체력을 전부 짜내 과제를 끝낼 때
+- 이자가 올라 대출 상환표를 보며 한숨 쉴 때
+use_when_en:
+- When combining savings, deposits, and every loan option after winning a housing lottery
+- When pooling tiny balances and reward points to buy lunch right before payday
+- When squeezing out the last bit of energy to finish a deadline task
+- When sighing over a rising loan repayment schedule
+avoid:
+- 무리한 대출 투자를 부추기는 광고 문구
+- 투자 손실 피해자를 비꼬는 콘텐츠
+avoid_en:
+- Ads encouraging reckless leveraged borrowing
+- Content mocking people who suffered investment losses
+swap:
+  keep:
+  - 모든 수단을 끝까지 긁어모은 느낌
+  change:
+  - 끌어모은 대상(대출·포인트·체력 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 통장·대출 항목을 하나씩 쌓아 보여 준 뒤 합계 자막 옆에 붙인다.
+  example:
+    situation: 쿠폰·포인트·적립금까지 다 털어서 겨우 치킨 한 마리 시켰을 때
+    text: 포인트 영끌 완료
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 일상 용어처럼 쓰이지만 금융·투자 조언처럼 들리지 않게 주의해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 대출
+  - 부동산
+  - 주식
+  - 올인
+  see:
+  - 자막
+  - 두 글자
+  - 부동산
+  topic:
+  - 줄임말·신조어
+  - 경제·주식
+  - 돈
+  from:
+  - 온라인 신조어
+  - 부동산 커뮤니티
+  find:
+  - 영혼까지 끌어모으다 줄임말
+  - 빚내서 집 사는 신조어
+  - 영끌족 뜻
+  - 대출 다 끌어다 투자
+variants:
+- text: 영끌족
+  note: 대출을 모아 투자하는 사람들을 가리키는 파생어 (KB Think)
+  src: https://kbthink.com/dictionary/view.html?dictId=KED-00014782
+  text_en: Yeongkkeul tribe (maxed-out buyers)
+  note_en: Derived noun for people buying assets with maxed-out loans, cited on KB Think

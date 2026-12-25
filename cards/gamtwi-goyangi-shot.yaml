@@ -1,0 +1,111 @@
+id: gamtwi-goyangi-shot
+name:
+  ko: 감튀 고양이 샷 (감튀고양이)
+  en: Fries-whiskers cat shot (AI photo trend)
+aliases:
+- 감튀고양이
+- 감자튀김 고양이
+- 감튀 고양이
+kind: format
+origin:
+  region: kr
+  source: AI 이미지 변환 유행 (AI매터스 보도 2026-09-08, 마이데일리 2026-09-20)
+  year: 2026
+  who: AI 이미지 도구 이용자들(연예인 SNS 참여 사례 포함)
+  line: 감튀 고양이 샷
+  look: AI가 바꿔 준 인물 사진. 양 볼 옆에 든 감자튀김이 수염, 머리에 쓴 종이봉투가 귀가 된다.
+  verified: web
+  src: https://onmeme.com/gamtwi-goyangi-shot
+  src2: https://v.daum.net/v/20260920185650729
+fetch:
+  query:
+  - 감튀 고양이 샷
+  - 감튀고양이 AI 프롬프트
+  urls: []
+  local: null
+meaning: 감자튀김을 수염처럼 든 고양이로 내 사진을 바꾸는 AI 놀이
+explain: 2026년 9월에 퍼진 AI 사진 놀이다. 내 사진을 넣으면 감자튀김을 볼 옆에 들어 수염을 만들고, 접은 종이봉투를 귀처럼 쓴 고양이 차림으로 바꿔 준다. 귀여운 프로필 사진을 만들거나
+  친구 사진으로 장난칠 때 쓴다.
+meaning_en: A cute AI photo trend that combines food props (French fries as whiskers) with a cat disguise.
+emotion:
+- 귀여움
+- 웃김
+- 유행
+use_when:
+- AI 이미지 트렌드 소개 장면
+- 친구 사진 변환 챌린지
+- AI 도구 데모
+use_when_en:
+- Introducing an AI image trend
+- A challenge transforming friends' photos
+- AI tool demos
+avoid:
+- 동의 없는 타인 사진 변환
+avoid_en:
+- Converting other people's photos without consent
+swap:
+  keep:
+  - 감자튀김 수염 + 종이봉투 귀 모자
+  change:
+  - 변환할 인물 사진
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: null
+  example:
+    situation: AI 도구 소개
+    text: 내 사진을 감튀 고양이로
+    situation_en: AI tool intro
+    text_en: my photo as a fries-whisker cat
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-09
+risk:
+  level: low
+  note: 남의 얼굴 사진은 동의를 받고 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 장윤정
+  works:
+  - AI 이미지 생성
+  situations:
+  - AI
+  - 귀여움
+  - 사진 변환
+  - 챌린지
+  see:
+  - 고양이
+  - 감자튀김
+  - 종이봉투
+  - 모자
+  - 동물
+  topic:
+  - AI·기술
+  - 음식
+  - 동물
+  - 인터넷 문화
+  find:
+  - 감자튀김 수염 고양이
+  - 종이봉투 고양이 귀
+  - AI 변장 사진
+  - 감튀 들고 찍는 사진
+  - 귀여운 고양이 변신
+  - AI 이미지 놀이
+  - 감자튀김 수염
+  - 프라이 수염 사진
+variants:
+- text: 이걸 해야된다더라구... 친히 맹글어 주시니 올리겠소
+  note: '마이데일리(다음뉴스 2026-09-20): 가수 장윤정이 SNS에 ''감튀고양이'' 사진을 올리며 단 문구'
+  src: https://v.daum.net/v/20260920185650729
+  text_en: They say I have to do this... since you kindly made it for me, I'll post it
+  note_en: 'MyDaily (2026-09-20): singer Jang Yoon-jeong''s photo caption'

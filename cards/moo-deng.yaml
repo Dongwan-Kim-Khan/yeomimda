@@ -1,0 +1,126 @@
+id: moo-deng
+name:
+  ko: 무뎅 (아기 하마)
+  en: Moo Deng the baby hippo
+aliases:
+- 무덩
+- Moo-Deng
+- 아기 피그미하마
+- 무뎅 밈
+kind: image
+origin:
+  region: global
+  source: 태국 카오키여우 개방 동물원에서 2024-07-10 태어난 암컷 피그미하마. 2024-09 SNS에서 밈 폭발
+  year: 2024
+  who: 피그미하마 무뎅(동물)
+  line: null
+  look: 작은 하마가 호스 물을 맞고 어이없는 표정을 짓거나, 사육사에게 들려 비명 지르는 듯한 얼굴. 팬아트와 반응 짤로 퍼졌다. 이름은 태국어로 "통통 튀는 돼지"(돼지고기 국 요리 이름)라는
+    뜻.
+  verified: web
+  src: https://knowyourmeme.com/memes/moo-deng-the-baby-hippo
+  src2: https://www.newsis.com/view/NISX20240920_0002892767
+fetch:
+  query:
+  - moo deng
+  - 무뎅
+  - 아기 하마 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=YCM7utGdoxo
+    start: null
+    end: null
+    note: Guardian Australia(공식) — 동물 영상·사진 밈.
+  local: null
+template:
+  url: https://i.imgflip.com/93qc5f.png
+  page: https://imgflip.com/memetemplate/550463235/Moo-Deng
+  file: cache/_templates/moo-deng.png
+  size:
+  - 918
+  - 612
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: imgflip 고화질 빈 틀(입 벌리고 비명 지르는 아기 하마 무뎅). 반응 짤
+meaning: 귀엽고 억울해 보이는 아기 하마 표정을 반응 짤로 쓰는 밈
+explain: 2024년 7월 태국 카오키여우 개방 동물원에서 태어난 암컷 아기 피그미하마. 2024년 9월 SNS에서 억울하고 어이없어 보이는 표정이 반응 짤로 퍼졌다.
+meaning_en: Moo Deng, the baby hippo whose cute, grumpy face is used as a reaction image.
+emotion:
+- 귀여움
+- 억울함
+- 당황
+use_when:
+- 억울하거나 어이없는 순간 반응 컷
+- 월요일·시험 끝난 내 표정에 하마 짤
+- 귀여운 동물 BGM 컷
+use_when_en:
+- Reacting to unfair or absurd moments
+- Hippo as my face on Monday or after exams
+- Cute animal BGM shots
+avoid:
+- 동물 학대·과도한 물세례를 연상시키는 연출
+- 푸바오 등 다른 동물과 비교해 깎아내리기
+avoid_en:
+- Staging that recalls animal abuse or excessive water spraying
+- Putting her down by comparing with other animals like Fubao
+swap:
+  keep:
+  - 물 맞고 놀란 표정 컷
+  change:
+  - 자막 문구
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: null
+  example:
+    situation: 기말 끝난 직후 내 얼굴 (물 맞은 무뎅)
+    text: 무뎅
+    situation_en: My face right after finals (Moo Deng splashed with water)
+    text_en: Moo Deng
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2024-09
+risk:
+  level: mid
+  note: 동물원과 통신사가 찍은 사진과 영상에 권리가 있어요. 직접 클립보다 짤을 인용하는 정도로 쓰고, 상업 영상은 조심하세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people: []
+  works:
+  - 카오키여우 개방 동물원
+  situations:
+  - 동물
+  - 귀여움
+  - 억울함
+  - 반응 짤
+  - 굿즈
+  see:
+  - 하마
+  - 아기 하마
+  - 동물
+  - 호스
+  topic:
+  - 동물
+  - 표정 짤
+  - 캐릭터
+  from:
+  - 카오키여우 동물원
+  find:
+  - 아기 하마
+  - 물 맞는 하마
+  - 억울한 표정 동물
+  - 태국 동물원
+  - 호스 물 맞는 장면
+  - 비명 지르는 듯한 얼굴
+  - 귀여운 아기 동물
+  - 통통한 하마
+variants: []

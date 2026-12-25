@@ -1,0 +1,116 @@
+id: yadong-sunjae
+name:
+  ko: 야동 순재
+  en: Sneaky-browser Soon-jae (High Kick!)
+aliases:
+- 야동순재
+- 우량주 폴더
+- 이순재 몰래 보다 들킴
+kind: scene
+origin:
+  region: kr
+  source: 거침없이 하이킥 (MBC 시트콤) 20회
+  year: 2006
+  who: 이순재(이순재 분)
+  line: 어 아니야 아니야
+  look: 가족에게 들키지 않으려 컴퓨터 책상 밑에 쭈그려 숨어 있다가 며느리와 눈이 마주친 노년의 할아버지
+  verified: checked
+  src: https://namu.wiki/w/%EC%9D%B4%EC%88%9C%EC%9E%AC(%EA%B1%B0%EC%B9%A8%EC%97%86%EC%9D%B4%20%ED%95%98%EC%9D%B4%ED%82%A5)
+  src2: https://www.newsen.com/news_view.php?uid=202110292249120010
+fetch:
+  query:
+  - 거침없이 하이킥 야동순재 우량주 오분순삭 MBC
+  urls:
+  - url: https://www.youtube.com/watch?v=11wtJScegUg
+    start: '1:03.5'
+    end: '1:08.5'
+    note: 오분순삭(MBC) — 컴퓨터 책상 밑에 숨은 이순재가 며느리 박해미에게 들켜 '어 아니야 아니야' 하는 장면
+  local: null
+meaning: 점잖은 사람이 몰래 보던 걸 들켜 당황하는 모습
+explain: MBC 시트콤 〈거침없이 하이킥〉 20회에서 권위적인 가장 이순재가 아들 컴퓨터의 '우량주' 폴더를 주식 자료인 줄 알고 열었다가 야한 영상을 몰래 보고, 결국 며느리에게 들키는 장면이다.
+  엄숙한 이미지와 정반대인 모습으로 큰 인기를 끌었다. 딴짓하다 갑자기 들켜 어색하게 얼버무릴 때 쓴다.
+meaning_en: A famous sitcom moment where a stern patriarch hides under the desk after getting caught sneaking a
+  peek on the family PC, used for any awkward caught-red-handed moment.
+emotion:
+- 당황
+- 민망
+- 웃김
+use_when:
+- 회사나 도서관에서 몰래 딴짓하다가 뒤에서 누가 부를 때
+- 다이어트 중이라면서 밤에 야식 봉지 뜯다 가족에게 들켰을 때
+- 부모님이 안 보신다고 장담한 몰래 간식을 찾아냈을 때
+- 수업 중 몰래 폰 게임을 하다가 교수님과 눈이 마주쳤을 때
+use_when_en:
+- When someone walks up behind you while slacking off at work or the library
+- When family catches you opening a late-night snack during your diet
+- When someone finds the secret stash of treats you swore you didn't have
+- When the professor catches your eye while you game under the desk
+avoid:
+- 실제 불법 촬영물이나 성인물 유포·홍보 맥락
+- 세상을 떠난 배우나 노인을 성적으로 조롱하는 표현
+avoid_en:
+- Promoting illegal or adult footage
+- Sexual jokes aimed at the late actor or at elderly people
+swap:
+  keep:
+  - 책상 밑으로 급히 숨는 허둥댐
+  - '''아니야 아니야'' 얼버무림'
+  change:
+  - 몰래 하다가 들킨 일
+edit:
+  layout: hero
+  sec: 5.0
+  audio: original
+  note: 5초, 원음 그대로. 직전에 '딴짓' 화면을 1초 보여 준 뒤 이어 붙이면 리듬이 잘 산다.
+  example:
+    situation: 재택근무 중 게임하다 팀장님에게 전화가 왔을 때
+    text: 어 아니야 아니야
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2006
+risk:
+  level: high
+  note: MBC 방송 장면이라 저작권은 방송사에 있고, 야한 소재로 흐르지 않게 들킨 상황에만 써야 해요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 이순재
+  - 박해미
+  works:
+  - 거침없이 하이킥
+  situations:
+  - 들킴
+  - 당황
+  - 비밀
+  - 딴짓
+  see:
+  - 컴퓨터 책상
+  - 숨는 남자
+  - 할아버지
+  - 문 사이
+  topic:
+  - 드라마
+  - 예능
+  - 표정 짤
+  from:
+  - 거침없이 하이킥
+  find:
+  - 책상 밑에 숨는 할아버지
+  - 우량주 폴더 할아버지
+  - 컴퓨터하다 들킨 할아버지
+  - 하이킥 이순재 들킴
+  - 몰래 보다 들키는 짤
+variants:
+- text: 얏↗옹↘나와라~
+  note: 후속 에피소드 MBC 공식 오분순삭 클립 제목에 쓰인 변주
+  src: https://www.youtube.com/watch?v=SwlnDXytBSE
+  text_en: Come out, [secret video]!
+  note_en: Later High Kick episode clip title on MBC's official channel

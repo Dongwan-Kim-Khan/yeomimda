@@ -1,0 +1,97 @@
+id: solkeu
+name:
+  ko: 솔크
+  en: Solo Christmas (solkeu)
+aliases:
+- 솔로 크리스마스
+kind: line
+origin:
+  region: kr
+  source: 솔로 크리스마스를 줄인 인터넷 말
+  year: null
+  who: ''
+  line: 솔크
+  look: (정해진 장면 없음)
+  verified: web
+  src: https://namu.wiki/w/%EC%86%94%ED%81%AC
+  src2: https://m.blog.naver.com/memeworld_d/224524372940
+fetch:
+  query:
+  - 솔크 뜻
+  - 솔로 크리스마스 밈
+  urls: []
+  local: null
+meaning: 연인 없이 혼자 보내는 크리스마스
+explain: '''솔로 크리스마스''를 줄인 말. 연인 없이 크리스마스를 맞는 것, 또는 그렇게 보내는 사람의 성탄절을 가리킨다. 올해 약속 상대가 없다고 스스로 놀리며 알릴 때 쓴다.'
+meaning_en: 'Short for ''solo Christmas'': spending Christmas without a partner, usually said as self-mockery.'
+emotion:
+- 외로움
+- 자조
+- 웃김
+use_when:
+- 크리스마스이브에 잡힌 일정이 알바 마감뿐일 때
+- 친구들이 하나둘 데이트 간다며 단톡방에서 빠질 때
+- 25일에 배달 앱으로 1인분 치킨을 고를 때
+- 성탄절 당일 게임에 접속했는데 늘 보던 사람이 다 있을 때
+- 올해 크리스마스 계획을 묻는 질문을 받았을 때
+use_when_en:
+- When your only Christmas Eve plan is closing the shift at your part-time job
+- When your friends drop out of the group chat one by one for dates
+- When you order chicken for one on the 25th
+- When you log into your game on Christmas and all the regulars are there
+- When someone asks what you're doing for Christmas this year
+avoid:
+- 상대가 혼자인 걸 콕 집어 놀리는 말
+- 막 헤어진 친구에게 던지는 말
+avoid_en:
+- Mocking someone else for being alone
+- Saying it to a friend who just broke up
+swap:
+  keep:
+  - '''솔크'' 두 글자'
+  change:
+  - 앞에 붙이는 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 글자만 크게 띄우고 캐럴 분위기의 효과음을 깐다.
+  example:
+    situation: 12월 25일 일정표가 텅 비어 있는 화면
+    text: 올해도 솔크
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: 말 자체는 가볍지만 남에게 쓰면 놀림으로 들릴 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 크리스마스
+  - 연말
+  - 솔로
+  see:
+  - 크리스마스
+  - 혼자
+  - 트리
+  topic:
+  - 줄임말·신조어
+  - 연애
+  - 인터넷 문화
+  from:
+  - 인터넷 줄임말
+  find:
+  - 크리스마스에 애인 없음
+  - 혼자 보내는 성탄절
+  - 솔로 크리스마스 줄임말
+  - 크리스마스 혼자 짤

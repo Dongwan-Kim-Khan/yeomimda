@@ -1,0 +1,137 @@
+id: bap-meogo
+name:
+  ko: 밥은 먹고 다니냐?
+  en: Are you eating well?
+aliases:
+- 밥은 먹고 다니냐
+- 살인의 추억 명대사
+- 박두만 밥은 먹고 다니냐
+kind: line
+origin:
+  region: kr
+  source: 살인의 추억 (영화)
+  year: 2003
+  who: 박두만 (송강호)
+  line: 밥은 먹고 다니냐?
+  look: null
+  verified: checked
+  src: https://www.wikitree.co.kr/articles/1003501
+  src2: https://namu.wiki/w/%EC%82%B4%EC%9D%B8%EC%9D%98%20%EC%B6%94%EC%96%B5
+fetch:
+  query:
+  - 살인의 추억 밥은 먹고 다니냐
+  urls:
+  - url: https://www.youtube.com/watch?v=lYEodbr4BUg
+    start: '0:01.5'
+    end: '0:04.3'
+    note: 'JTBC Entertainment(공식) — JTBC 방구석1열 7회 도입부 영화 살인의 추억 원본 장면 (화면 자막: 박두만 "밥은 먹고 다니냐?", 0:05부터 스튜디오 PIP
+      등장)'
+  local: null
+meaning: 감정 담은 안부 한마디
+explain: 영화 〈살인의 추억〉에서 박두만이 한 대사 '밥은 먹고 다니냐?'. 감정을 담은 안부 한마디로, 오랜만에 연락한 사람이나 야위어 보이는 사람을 걱정할 때 쓴다.
+meaning_en: '"Are you eating well?" — a heartfelt way of asking how someone is doing.'
+emotion:
+- 안쓰러움
+- 먹먹
+use_when:
+- 엔딩·진지한 안부 장면
+- 웃음 반전 안부
+- 오랜만에 연락 온 친구에게 안부를 물을 때
+- 자취하는 자녀에게 부모님이 전화로 한마디 물으실 때
+- 시험 기간에 야위어 보이는 친구를 걱정할 때
+use_when_en:
+- Endings or sincere check-in scenes
+- A check-in used as a funny twist
+- When you check in on a friend who suddenly reached out
+- When parents call their child living alone and ask this one question
+- When you worry about a friend who looks worn out during exams
+avoid:
+- 영화 엔딩 맥락을 모르는 사람이 보는 가벼운 컷에 설명 없이 쓰기
+- 영화 장면을 길게 쓰기(저작권)
+- 진짜 위로가 필요한 사람에게 장난으로 쓰기
+avoid_en:
+- Using it unexplained in a light clip for people who don't know the film ending
+- Using a long film scene (copyright)
+- Using it as a joke on someone who needs real comfort
+swap:
+  keep:
+  - 대사
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 진지한 안부 컷이나 웃음 반전 컷에 문구만 박에 맞춰 띄운다. 소리 없음.
+  example:
+    situation: 시험 기간 친구 생존 확인
+    text: 밥은 먹고 다니냐?
+    situation_en: Checking a friend is alive during exams
+    text_en: 밥은 먹고 다니냐? (Are you eating okay?)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 송강호(박두만)
+  - 박해일(박현규 역)
+  - 봉준호
+  - 달시 파켓
+  works:
+  - 살인의 추억
+  situations:
+  - 안부
+  - 걱정
+  - 연민
+  - 허탈
+  - 범인 면전
+  - 애드리브
+  see:
+  - 밥
+  - 형사
+  - 남자
+  topic:
+  - 영화
+  - 가족
+  - 말투·대사
+  from:
+  - 살인의 추억
+  find:
+  - 밥은 먹고 다니냐
+  - 걱정하는 안부
+  - 형사가 건네는 말
+  - 잘 지내냐는 말
+  - 따뜻한 한마디
+  - 짠한 안부 인사
+variants:
+- text: 밥은 먹고 다니냐 | 살인의 추억 고양이판
+  note: 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/bmTJQel3EFg
+  best: true
+  text_en: 밥은 먹고 다니냐 (Are you eating well?) | Memories of Murder, cat version
+  note_en: YouTube Shorts title
+- text: Do you get up early in the morning too?
+  note: '나무위키 살인의 추억: DVD 영어 자막(달시 파켓 번역)이 이렇게 나와 화제'
+  src: https://namu.wiki/w/%EC%82%B4%EC%9D%B8%EC%9D%98%20%EC%B6%94%EC%96%B5
+  use: false
+- text: 살인의 추억 동물 패러디 | 밥은 먹고 다니냐?
+  note: '유튜브 쇼츠 제목: 동물로 장면 패러디'
+  src: https://www.youtube.com/shorts/seMtuwpuF4Y
+  text_en: Memories of Murder animal parody | 밥은 먹고 다니냐? (Are you eating well?)
+  note_en: 'YouTube Shorts title: scene parodied with animals'
+- text: '[쉿] 밥은 먹고 다니냐? 살인의 추억편 [복날특선 영화 패러디]'
+  note: 유튜브 영상 제목
+  src: https://www.youtube.com/watch?v=XsYvawUJkeg
+  text_en: '[Shh] 밥은 먹고 다니냐? (Are you eating okay?) Memories of Murder ed. [dog-days film parody]'
+  note_en: YouTube video title

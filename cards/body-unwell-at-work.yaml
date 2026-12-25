@@ -1,0 +1,139 @@
+id: body-unwell-at-work
+name:
+  ko: 일하는 중에 갑자기 몸이 안 좋아졌어요
+  en: null
+aliases:
+- 일하는 중 갑자기 몸이 안 좋아졌어요
+- 병원 치료 릴스
+- 공연이 병원 포맷
+- 이 의사들은 팀워크가 상당해요
+- 병원에 가 보기로 했어요
+kind: format
+origin:
+  region: kr
+  source: 이영지 해외 팬이 올린 인스타그램 릴스
+  year: 2026
+  who: 이영지 팬 릴스
+  line: 일하는 중 갑자기 몸이 안 좋아졌어요(영상 자막)
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%ec%95%8c-%ec%88%98-%ec%9e%88%eb%8f%84%eb%a1%9d-%ea%b8%b0%eb%8f%84%ed%95%b4-%eb%93%9c%eb%a6%b4%ea%b2%8c%ec%9a%94-2026%eb%85%84-3/
+fetch:
+  query:
+  - 일하는 중 갑자기 몸이 안 좋아졌어요 릴스
+  urls:
+  - url: https://www.instagram.com/reels/DVqjyR2CYVC/
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 좋아하는 가수의 무대를 병원 치료처럼 보여 주는 릴스 형식
+explain: 래퍼 이영지의 해외 팬이 올린 릴스에서 시작했다. '일하는 중 갑자기 몸이 안 좋아졌어요'라는 자막 뒤에 병원 대신 공연장으로 가는 영상이 이어진다. 좋아하는 대상이 나를 살린다고 말할
+  때 쓴다.
+meaning_en: A reel that treats your favourite performer's clip like medical treatment
+emotion:
+- 위로
+- 애정
+- 장난
+use_when:
+- 야근하다 지쳐 퇴근 후 콘서트장으로 달려갈 때
+- 시험 공부 중 머리가 아파 최애 직캠을 틀 때
+- 알바에서 혼난 날 집에 가 강아지를 끌어안을 때
+- 월요일에 기운이 없다가 야구장 예매에 성공했을 때
+use_when_en:
+- When you're worn out from overtime and rush to a concert
+- When studying gives you a headache and you play your idol's clip
+- When you get scolded at work and go home to hug your dog
+- When a dull Monday is cured by scoring baseball tickets
+avoid:
+- 진짜 아픈 사람을 놀리는 연출
+- 공연 영상 저작권(소스) 확인 없이 길게 쓰기
+- '''처방'' 구조(아픈 자막 → 최애 영상) 없이 쓰기'
+avoid_en:
+- Making fun of people who are really sick
+- Long concert footage without checking the source's copyright
+- Dropping the 'prescription' structure (sick caption → fave's clip)
+swap:
+  keep:
+  - 아픈 상황 자막 → 최애 영상 처방
+  change:
+  - 처방 영상
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 아프다는 자막을 잔잔한 음악과 먼저 한 박 보여 주고, 다음 박에 최애 영상으로 넘긴다.
+  example:
+    situation: 알바 중 지칠 때 보는 영상
+    text: 일하는 중에 갑자기 몸이 안 좋아졌어요
+    situation_en: The clip I watch when worn out at my part-time job
+    text_en: I suddenly felt unwell in the middle of work
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-03
+risk:
+  level: mid
+  note: 공연 영상이 원본이라 영상 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이영지
+  - 아이브
+  works:
+  - 이영지 해외 팬 릴스
+  - 아이브 공식 계정 패러디
+  situations:
+  - 덕질
+  - 공연
+  - 병원
+  - 치료
+  - 콘서트
+  - 여행
+  - 야구
+  - 힘이 되는 존재
+  - 팬심
+  see:
+  - 병원
+  - 공연
+  - 환자
+  topic:
+  - 병원
+  - 아이돌
+  - 인터넷 문화
+  - 덕질
+  find:
+  - 병원 치료처럼 보이는 영상
+  - 공연 영상 치료
+  - 좋아하는 가수 보면 낫는다
+  - 몸 안 좋을 때 보는 영상
+  - 덕질 릴스
+  - 갑자기 아픈 직장인
+variants:
+- text: '[엔하이픈] 일하는 중에 갑자기 몸이 안 좋아졌어요'
+  note: '유튜브 쇼츠 제목: 팬이 아이돌 무대 영상으로 만든 버전'
+  src: https://www.youtube.com/shorts/QFFguQGXsjc
+  best: true
+  text_en: '[ENHYPEN] I suddenly felt unwell at work'
+  note_en: 'YouTube Shorts title: fan version with idol stage clips'
+- text: 이 의사들은 팀워크가 상당해요
+  note: '고구마팜 글: 아이브 공식 계정이 같은 음악·자막 흐름에서 이영지 설명 자막을 바꿔 쓴 패러디'
+  src: https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ec%9c%a0%ed%96%89%ed%95%98%eb%8a%94-%eb%b0%88-%ec%95%8c-%ec%88%98-%ec%9e%88%eb%8f%84%eb%a1%9d-%ea%b8%b0%eb%8f%84%ed%95%b4-%eb%93%9c%eb%a6%b4%ea%b2%8c%ec%9a%94-2026%eb%85%84-3/
+  text_en: These doctors have great teamwork
+  note_en: IVE's official parody with changed captions
+- text: SMG PLAY │일하는 중에 갑자기 몸이 안 좋아졌어요 🚑 (feat. 새만금 명의)
+  note: '유튜브 쇼츠 제목: 기관 홍보 계정이 형식을 따라 함'
+  src: https://www.youtube.com/shorts/LMhtxJkeRLQ
+  text_en: SMG PLAY | I suddenly felt unwell at work 🚑 (feat. Saemangeum's top doctor)
+  note_en: 'YouTube Shorts title: a public agency copies the format'
+- text: 일하는 중에 갑자기 몸이 안 좋아졌어요｜산부인과 원장
+  note: '유튜브 쇼츠 제목: 실제 병원 계정이 형식을 씀'
+  src: https://www.youtube.com/shorts/Qco8B2dv5F8
+  text_en: I suddenly felt unwell at work | Dr. Baek Hye-won, Yonsei Hyewon OB-GYN
+  note_en: 'YouTube Shorts title: a real clinic used the format'

@@ -1,0 +1,111 @@
+id: nuga-joeininga
+name:
+  ko: 누가 죄인인가
+  en: Who is the guilty one?
+aliases:
+- 누가 죄인인가 영웅
+kind: sound
+origin:
+  region: kr
+  source: 뮤지컬 〈영웅〉 넘버 '누가 죄인인가'
+  year: 2009
+  who: 안중근 역(정성화·양준모 등)
+  line: 누가 죄인인가
+  look: 법정에 선 인물이 앞을 보고 되묻는 장엄한 합창 장면
+  verified: checked
+  src: https://namu.wiki/w/%EB%88%84%EA%B0%80%20%EC%A3%84%EC%9D%B8%EC%9D%B8%EA%B0%80
+  src2: https://www.insight.co.kr/news/91052
+fetch:
+  query:
+  - 뮤지컬 영웅 누가 죄인인가 공식
+  urls:
+  - url: https://www.youtube.com/watch?v=y-3ifSLRpdU
+    start: '3:58.3'
+    end: '4:01.4'
+    note: KBS Kpop — 열린음악회 '누가 죄인인가' 합창 후렴
+  local: null
+meaning: 잘못한 쪽이 누구냐고 장엄하게 되묻는 노래
+explain: 뮤지컬 〈영웅〉에서 안중근이 재판을 받으며 일본의 죄를 따지는 넘버다. 개그 프로그램에서 자주 패러디됐고 고등학생들의 개사 영상도 나왔다. 억울하게 몰렸을 때 도리어 상대의 잘못을 조목조목
+  따질 때 쓴다.
+meaning_en: A courtroom number from the Korean musical Hero, parodied when turning an accusation back on the accuser.
+emotion:
+- 당당
+- 억울
+- 비장
+use_when:
+- 냉장고 푸딩을 먹었다고 혼나는데 내 치킨을 먹은 쪽은 상대일 때
+- 지각했다고 뭐라던 팀원이 자료를 안 만들어 왔을 때
+- 설거지 안 했다는 잔소리에 지난주 당번표를 꺼낼 때
+- 게임에서 내 탓을 하는 친구의 전적을 열어 볼 때
+use_when_en:
+- When you're scolded for the pudding but they ate your chicken
+- When the teammate who complained about lateness brings no slides
+- When you pull out last week's chore chart
+- When you open the stats of the friend blaming you
+avoid:
+- 실존 역사 인물을 가볍게 조롱하는 편집
+- 공연 영상·음원을 광고에 그대로 쓰기
+avoid_en:
+- Edits that mock the real historical figure
+- Using the performance footage or audio in ads
+swap:
+  keep:
+  - '''누가 ○○인가'' 하고 되묻는 틀'
+  change:
+  - 죄인 자리에 넣는 말
+  - 따지는 죄목
+edit:
+  layout: audio_only
+  sec: 3.0
+  audio: original
+  note: 상대의 비난이 끝나는 순간 끊고 들어간다. 3~5초.
+  example:
+    situation: 치킨 마지막 조각을 두고 재판이 열렸을 때
+    text: 누가 죄인인가
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 공연과 음원에 저작권이 있고, 독립운동가를 다룬 곡이라 가볍게 비틀면 반발을 살 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 정성화
+  - 양준모
+  works:
+  - 영웅
+  situations:
+  - 따지기
+  - 억울함
+  - 재판
+  - 적반하장
+  see:
+  - 법정
+  - 합창
+  - 뮤지컬
+  topic:
+  - 노래
+  - 역사
+  - 말투·대사
+  from:
+  - 영웅
+  find:
+  - 뮤지컬 재판 노래
+  - 안중근 뮤지컬 노래
+  - 죄목 따지는 노래
+  - 영웅 누가 죄인
+variants:
+- text: 누가 진상인가
+  note: 웃찾사의 패러디 코너 이름
+  src: https://namu.wiki/w/%EB%88%84%EA%B0%80%20%EC%A3%84%EC%9D%B8%EC%9D%B8%EA%B0%80
+  text_en: Who is the nuisance?
+  note_en: A sketch-comedy parody title

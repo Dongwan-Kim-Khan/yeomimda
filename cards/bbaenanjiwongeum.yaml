@@ -1,0 +1,128 @@
+id: bbaenanjiwongeum
+name:
+  ko: 빼난지원금
+  en: Ppaenan relief fund (Pepero for those who got none)
+aliases:
+- 빼난 지원금
+- 빼빼로 재난지원금
+- 빼난지원금 신청
+kind: line
+origin:
+  region: kr
+  source: 유병재 유튜브 '웃으면 안되는 아일릿 팬미팅' (2026-11-06) 속 초등학생 발언 → 빼빼로데이(11-11) 확산
+  year: 2026
+  who: 영상에 나온 초등학생, 유병재(진행)
+  line: 빼난지원금 (빼빼로데이 때 빼빼로 못 받은 사람한테 주는 빼빼로)
+  look: 편의점 빼빼로 선물 컷에 '빼난지원금 지급' 자막. 받지 못한 친구에게 나눠 주는 장면.
+  verified: checked
+  src: https://www.newsis.com/view/NISX20261111_0003864469
+  src2: https://www.wikitree.co.kr/articles/1173571
+fetch:
+  query:
+  - 빼난지원금
+  - 빼난지원금 신청
+  urls:
+  - url: https://www.youtube.com/watch?v=5bm_3pnRacQ
+    start: '0:16.0'
+    end: '0:19.0'
+    note: JTBC News(공식) — 빼빼로 상자 컷 + '빼빼로 없는 당신에게 빼난지원금' 자막 (미성년자 얼굴·이름 노출 없는 구간; 0:00~0:06은 초등학생 얼굴이라 제외)
+  local: null
+meaning: 빼빼로를 못 받은 사람에게 주는 빼빼로
+explain: '''빼빼로''와 ''재난지원금''을 합친 말이다. 2026년 11월 유병재 유튜브에서 한 초등학생이 요즘 말이라며 알려 줘 빼빼로데이를 앞두고 퍼졌다. 하나도 못 받은 친구를 챙기거나
+  못 받은 내 처지를 하소연할 때 쓴다.'
+meaning_en: Relief Pepero for people who got none on Pepero Day
+emotion:
+- 귀여움
+- 위로
+- 웃김
+use_when:
+- 11월 11일에 혼자 빈손인 친구 책상에 과자를 올려 줄 때
+- 팀원 중 한 명만 빼빼로를 못 받은 걸 알았을 때
+- 연인 없는 룸메이트가 편의점 진열대를 한참 바라볼 때
+- 하루 종일 하나도 못 받고 퇴근해서 지원을 호소할 때
+use_when_en:
+- When you drop a snack on the one empty-handed friend's desk on November 11
+- When you find out only one teammate got no Pepero
+- When your single roommate stares at the store display
+- When you got none all day and plead for support
+avoid:
+- 영상 속 어린이를 특정하거나 놀리기
+avoid_en:
+- Identifying or teasing the child in the video
+swap:
+  keep:
+  - '''지원금'' 형식의 신청·지급 말투'
+  change:
+  - 빼빼로 자리(받지 못한 것)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 빈손인 친구 얼굴을 잠깐 비춘 뒤 빼빼로를 건네는 손을 크게 잡고 '빼난지원금 지급 완료' 글자를 도장처럼 찍는다.
+  example:
+    situation: 수요일 편의점
+    text: 빼난지원금 지급
+    situation_en: Wednesday at the convenience store
+    text_en: 빼난지원금 (Pepero relief fund) paid
+tts:
+  ok: true
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2026-11
+risk:
+  level: low
+  note: 원 영상 속 미성년자의 얼굴과 이름은 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 유병재
+  - 아일릿
+  works:
+  - 유병재 유튜브 채널
+  situations:
+  - 빼빼로데이
+  - 위로
+  - 지원금
+  - 나눔
+  - 말장난
+  see:
+  - 빼빼로
+  - 편의점
+  topic:
+  - 음식
+  - 명절·기념일
+  - 인터넷 문화
+  find:
+  - 빼빼로 못 받은 사람
+  - 빼빼로데이 나눠주기
+  - 재난지원금 말장난
+  - 빼빼로 선물
+  - 못 받은 친구 챙기기
+  - 편의점 과자 선물
+variants:
+- text: 놀린 사람 = 빼난지원금 대상 아님
+  note: 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/7mZGn1G7tuU
+  best: true
+  text_en: Anyone who teased others = not eligible for 빼난지원금 (Pepero relief fund)
+  note_en: YouTube Shorts title
+- text: 오디세이 = 오늘 디저트 세 개 이상 먹음
+  note: 같은 영상에서 초등학생이 소개한 신조어(뉴시스·위키트리)
+  src: https://www.wikitree.co.kr/articles/1173571
+  use: false
+- text: 초딩에게 배운 충격적인 유행어😂 나는 오늘도 오디세이.... 빼난지원금 시급해
+  note: 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/Pm6IpwrXhjg
+  text_en: Shocking slang I learned from a grade-schooler😂 ... I urgently need 빼난지원금 (Pepero relief fund)
+  note_en: YouTube Shorts title
+- text: 다지 유튜브 빼난지원금 이벤트!!
+  note: '유튜브 쇼츠 제목: 구독자에게 빼빼로 나눠 주는 이벤트'
+  src: https://www.youtube.com/shorts/KIxD4ui9Tv0
+  text_en: Daji's YouTube 빼난지원금 (Pepero relief fund) event!!
+  note_en: 'YouTube Shorts title: giving Pepero to subscribers'

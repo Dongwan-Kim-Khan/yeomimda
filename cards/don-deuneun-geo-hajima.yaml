@@ -1,0 +1,118 @@
+id: don-deuneun-geo-hajima
+name:
+  ko: 돈 드는 거 하지 마라
+  en: Don't Do Things That Cost Money
+aliases:
+- 돈 드는 거 아니야
+kind: line
+origin:
+  region: kr
+  source: 박명수 어록. 무한도전 2014 한글날 특집에서 이모티콘을 돈 드는 줄 안 장면으로 알려짐
+  note: 실제 발언인지 자막인지는 문서상 불명확. 방송분에선 확인되지 않음.
+  year: null
+  who: 박명수
+  line: 돈 드는 거 하지 마라.
+  look: ''
+  verified: web
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98%20%EC%96%B4%EB%A1%9D
+  src2: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98/%ED%8A%B9%EC%A7%95
+fetch:
+  query:
+  - 박명수 돈 드는 거 하지 마라
+  urls: []
+  local: null
+meaning: 속물적이고 현실적인 어록
+explain: 박명수 어록 '돈 드는 거 하지 마라'. 속물적이고 현실적인 말로, 충동구매나 비싼 계획 앞에서 소비를 말릴 때 쓴다.
+meaning_en: '''Don''t do things that cost money'' — a blunt, practical, money-minded quote.'
+emotion:
+- 냉소
+- 현실
+use_when:
+- 지름신·소비 유혹 장면
+- 친구가 새 장비를 사야 한다며 장바구니를 보여 줄 때
+- 월말 카드값 앞에서 충동구매를 말릴 때
+- 여행 계획에 비싼 옵션을 끼워 넣으려는 친구를 말릴 때
+use_when_en:
+- Shopping temptation or impulse-buy moments
+- When a friend shows you a cart of gear they supposedly "need"
+- Talking yourself out of an impulse buy before the card bill
+- Stopping a friend from adding pricey extras to the trip plan
+avoid:
+- 실제 박명수 대사로 소개하기(원작에 없는 문구)
+- 진짜 필요한 소비를 말리는 용도
+- 단호한 어투 없이 부드럽게 쓰기
+avoid_en:
+- Presenting it as a real Park Myung-soo line (it isn't in the original)
+- Using it to stop spending that is truly needed
+- Saying it softly, without the firm tone
+swap:
+  keep:
+  - 단호한 어투
+  change:
+  - 없음
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 지름신 컷에 문구를 단호하게 박에 맞춰 띄운다. 소리 없음. 박명수 어록이라고 소개하지 않는다.
+  example:
+    situation: 친구가 해외여행 가자고 할 때
+    text: 돈 드는 거 하지 마라.
+    situation_en: When a friend suggests a trip abroad
+    text_en: Don't do things that cost money.
+tts:
+  ok: true
+  read: 돈 드는 거 / **하지** / 마라~
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  - 10s
+  popular_since: null
+risk:
+  level: low
+  note: 박명수가 실제로 한 말은 아니에요. 방송에 나온 말이라고 쓰지 마세요.
+examples: []
+updated: '2026-12-20'
+labels:
+  people:
+  - 박명수
+  - 유재석
+  works:
+  - 무한도전 한글날 특집(2014)
+  - 무한도전 끝까지 간다
+  situations:
+  - 돈
+  - 절약
+  - 이모티콘
+  - 직장인 공감
+  - 현실적 조언
+  - 아빠 같음
+  - 지출
+  topic:
+  - 돈
+  - 예능
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 돈 안 드는 걸로 해
+  - 현실적인 어록
+  - 속물 대사
+  - 돈 쓰지 말라는 말
+  - 돈 아끼라는 말
+  - 박명수 어록
+  - 공짜로 하자는 말
+  - 돈 드는 건 싫어
+variants:
+- text: (이모티콘) 보내는 데 돈 드는 거 아니야
+  note: 2014 한글날 특집에서 중학생들과 메신저 중 이모티콘을 돈 드는 줄 알고 한 말, 박명수가 실제로 한 말은 이쪽이고 어록 문구는 그다음 자막이라고 함
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98/%ED%8A%B9%EC%A7%95
+  use: false
+- text: 돈 벌려고 일하는 데 돈을 거꾸로 가져가...
+  note: '나무위키 어록 목록에서 바로 뒤에 붙은 줄: 무한도전 끝까지 간다에서 상자를 열 때마다 돈이 청구돼서 나온 말'
+  src: https://namu.wiki/w/%EB%B0%95%EB%AA%85%EC%88%98/%ED%8A%B9%EC%A7%95
+  use: false

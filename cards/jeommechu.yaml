@@ -1,0 +1,118 @@
+id: jeommechu
+name:
+  ko: 점메추·저메추
+  en: Jeommechu / Jeomechu (Meal recommendation)
+aliases:
+- 점메추
+- 저메추
+- 점심 메뉴 추천
+- 저녁 메뉴 추천
+- 야메추
+kind: line
+origin:
+  region: kr
+  source: 온라인 메신저·SNS 줄임말
+  year: null
+  who: 불특정
+  line: 점메추 / 저메추
+  look: 텍스트 줄임말 표현
+  verified: web
+  src: https://www.newsian.co.kr/news/articleView.html?idxno=55354
+  src2: https://maily.so/trendaword/posts/72qzp0yxr4x
+fetch:
+  query:
+  - 점메추
+  - 저메추
+  - 점심 메뉴 추천 줄임말
+  urls: []
+  local: null
+meaning: '''점심·저녁 메뉴 추천''을 줄여 묻는 말'
+explain: '''점심 메뉴 추천''을 줄인 ''점메추''와 ''저녁 메뉴 추천''을 줄인 ''저메추''다. 메뉴를 정하지 못할 때 SNS나 대화방에서 가볍게 의견을 구하는 표현으로, 야식 메뉴를
+  묻는 ''야메추''처럼 응용되기도 한다. 끼니마다 무엇을 먹을지 고민돼 남의 선택을 빌릴 때 쓴다.'
+meaning_en: Abbreviations for 'lunch menu recommendation' and 'dinner menu recommendation' when you cannot decide
+  what to eat.
+emotion:
+- 고민
+- 가벼움
+- 일상
+use_when:
+- 점심시간 30분 전 회사 동료 단톡방에 메뉴를 물을 때
+- 낯선 동네에 놀러 가서 혼밥할 가게를 SNS에 물어볼 때
+- 퇴근길에 집에 들르기 전 가족에게 저녁을 상의할 때
+- 공강 시간 학생식당 메뉴가 안 당겨 친구에게 추천을 부탁할 때
+use_when_en:
+- When polling coworkers 30 minutes before lunch break
+- When asking followers for solo-dining spots in a new neighborhood
+- When checking dinner options with family on the commute home
+- When skipping the cafeteria between classes and asking a friend for ideas
+avoid:
+- 알레르기나 식이 제한이 중요한 행사 식단 공지
+- 공식 설문·문서 제목에 설명 없이 줄여 쓰기
+avoid_en:
+- Event catering notices where allergy information matters
+- Formal surveys or documents without spelling it out
+swap:
+  keep:
+  - 시간대 글자 + '메추' 구조
+  change:
+  - 점심·저녁·야식 등 끼니 바꾸기
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 질문 자막 뒤에 룰렛이나 음식 사진 컷을 빠르게 넘기며 붙이면 잘 어울린다.
+  example:
+    situation: 11시 반이 넘었는데 아무도 메뉴 말을 안 꺼낼 때
+    text: 다들 오늘 점메추 좀, 매운 거 당긴다
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 누구나 쓰는 일상 줄임말이라 저작권 걱정은 없어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 메뉴 고민
+  - 점심시간
+  - 저녁 식사
+  - 혼밥
+  see:
+  - 카톡 대화
+  - 음식 질문
+  topic:
+  - 줄임말·신조어
+  - 음식
+  - 회사
+  - 학교
+  - 친구
+  - 스마트폰·메신저
+  from:
+  - 인터넷 신조어
+  find:
+  - 점심 뭐 먹지 줄임말
+  - 저녁 메뉴 추천 줄임말
+  - 야메추 뜻
+  - 메뉴 추천해 줘 신조어
+variants:
+- text: 저메추해주세요
+  note: 러블리즈 출신 미주가 SNS에 올린 글이 기사화됨
+  src: https://www.newsian.co.kr/news/articleView.html?idxno=55354
+  text_en: Please jeomechu me
+  note_en: Posted on social media by singer Mijoo and covered in news
+- text: 혼밥 점메추 가능?
+  note: 트렌드어워드 22호에 실린 용례
+  src: https://maily.so/trendaword/posts/72qzp0yxr4x
+  text_en: Any solo lunch jeommechu?
+  note_en: Usage example cited in Trend A Word issue 22

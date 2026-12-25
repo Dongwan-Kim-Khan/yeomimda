@@ -1,0 +1,138 @@
+id: bongo-cat
+name:
+  ko: 봉고캣
+  en: Bongo Cat
+aliases:
+- 봉고 캣
+- Bongo Cat
+- Bongo Cat 키 뷰어
+- 봉고캣 방치형 게임
+- 고양이 책상 두드리기
+kind: scene
+origin:
+  region: kr
+  source: StrayRogue 고양이 GIF + DitzyFlama 봉고 편집
+  year: 2018
+  who: Bongo Cat
+  line: null
+  look: 고양이 앞발 두 개가 책상(봉고)을 번갈아 때리는 반복 영상, 마리오 BGM
+  verified: checked
+  src: https://namu.moe/w/Bongo%20Cat
+  korea_note: osu!·FPS 방송 키 뷰어로 쓰임, 2025 스팀 방치형 게임(문서 확인)
+fetch:
+  query:
+  - bongo cat
+  - 봉고캣
+  urls:
+  - url: https://media.giphy.com/media/sthmCnCpfr8M8jtTQy/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Cat Waiting GIF'
+  - url: https://www.youtube.com/watch?v=mhYNaYPzM4Y
+    start: '0:00.5'
+    end: '0:07.0'
+    note: 원조 봉고캣(DitzyFlama, 슈퍼마리오 월드 Athletic Theme) 고양이가 양 앞발로 봉고를 치는 반복 장면
+  local: null
+meaning: 특별한 뜻 없음. 박자에 맞춰 두드리는 귀여운 효과
+explain: 고양이 앞발 두 개가 책상을 봉고처럼 번갈아 두드리는 반복 영상. 특별한 뜻은 없고, 박자에 맞춰 타이핑하거나 두드리는 장면에 귀여운 효과로 얹는다.
+meaning_en: Cute cat tapping along to a beat; no deeper meaning, just a fun rhythm effect.
+emotion:
+- 귀여움
+- 리듬
+use_when:
+- 박자 맞춰 타이핑·두드리는 장면
+- 게임 BGM에 맞춰 키보드를 박자감 있게 두드릴 때
+- 빗소리에 맞춰 책상을 톡톡 두드릴 때
+- 마감 직전에 키보드를 정신없이 빠르게 칠 때
+use_when_en:
+- Typing or tapping along to the beat
+- When you tap the keyboard in rhythm to game music
+- When you drum the desk to the sound of rain
+- When you hammer the keyboard frantically before a deadline
+avoid:
+- 진지한 정보 영상에 쓰기
+- 캐릭터 저작권 확인 없이 상업적으로 쓰기
+- 박자 없이 아무 때나 넣기(BGM 박이 핵심)
+avoid_en:
+- Using it in serious informational videos
+- Commercial use without checking the character's copyright
+- Dropping it in anywhere, off the beat (the BGM beat is the point)
+swap:
+  keep:
+  - 앞발로 번갈아 치기
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 앞발이 번갈아 두드리는 순간이 컷 박과 맞게 위치를 잡고 소리는 원음(마리오 BGM)이나 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 캐릭터에 저작권이 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - StrayRogue
+  - DitzyFlama
+  works:
+  - Super Mario World Athletic BGM
+  - 2018 YouTube Rewind
+  - Bongo Cat(Steam 2025 방치형 게임)
+  - osu!
+  situations:
+  - 박자
+  - 두드리기
+  - 키 뷰어
+  - 스트리밍
+  - 귀여움
+  - 리듬
+  - 효과음 대신
+  - 건반 누르기
+  see:
+  - 고양이
+  - 앞발
+  - 두드리기
+  - 책상
+  topic:
+  - 동물
+  - 게임
+  - 효과음
+  from:
+  - 슈퍼 마리오
+  find:
+  - 북 치는 고양이
+  - 박자에 맞춰 두드림
+  - 앞발로 두드리는 고양이
+  - 귀여운 두드리기
+  - 고양이 드럼
+  - 반복 두드리는 영상
+variants:
+- text: 마크 팬이라면 그냥 못 지나칠 마크판 봉고캣
+  note: '유튜브 쇼츠 제목: 마인크래프트판'
+  src: https://www.youtube.com/shorts/kWtdTfKHDEo
+  best: true
+  text_en: A Minecraft 봉고캣 (Bongo Cat) no Minecraft fan can scroll past
+  note_en: 'YouTube Shorts title: Minecraft version'
+- text: 러브리트
+  note: '나무위키(namu.moe): 일본 변종. 봉고캣 손을 트위터 좋아요+리트윗 버튼을 동시에 누르는 모양으로 합성하고 캐릭터를 바꿔 퍼짐'
+  src: https://namu.moe/w/Bongo%20Cat
+  use: false
+- text: 'Geometry Dash: Bongo Cat Meme 😂'
+  note: '유튜브 쇼츠 제목: 게임 플레이에 봉고캣을 얹음'
+  src: https://www.youtube.com/shorts/rrxNyUrxML4
+  note_en: 'YouTube Shorts title: Bongo Cat over gameplay'
+- text: 드럼치는 헤롱이(cat drum x bongo cat meme)
+  note: '유튜브 쇼츠 제목: 키우는 고양이 영상에 붙임'
+  src: https://www.youtube.com/shorts/OHrg-wKfttU
+  text_en: Herongi playing drums (cat drum x bongo cat meme)
+  note_en: 'YouTube Shorts title: added to a pet cat video'

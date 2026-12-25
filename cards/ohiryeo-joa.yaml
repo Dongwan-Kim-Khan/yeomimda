@@ -1,0 +1,153 @@
+id: ohiryeo-joa
+name:
+  ko: 오히려 좋아
+  en: Ohiryeo joa
+aliases:
+- 무히려좋아
+- 무히려 좋아
+- 무쁘지 않아
+- 오리혀 좋아
+- 오히려 좋았다
+- 달콤한 레몬형
+kind: line
+origin:
+  region: kr
+  source: '기원 세 설(나무위키): 스타판(2016 이전)·BJ 만만 리니지 러쉬·카카오TV ''무히려 좋아''(2018 초)'
+  note: 트위치에서 대중화. 침착맨이 만든 밈은 아님(본인도 부인).
+  year: null
+  who: 인터넷 방송인
+  line: 오히려 좋아
+  look: ''
+  verified: web
+  src: https://namu.wiki/w/%EC%98%A4%ED%9E%88%EB%A0%A4%20%EC%A2%8B%EC%95%84
+fetch:
+  query:
+  - 오히려 좋아 유래
+  urls: []
+  local: null
+meaning: 나쁜 상황을 오히려 좋다고 받아들이는 말
+explain: 나쁜 상황을 두고 '오히려 좋아'라며 좋게 받아들이는 말로, 인터넷 방송인들 사이에서 퍼졌다. 휴강이나 약속 취소 같은 일을 능청스럽게 반길 때 쓴다.
+meaning_en: '"Even better, actually" — taking a bad situation as a good thing.'
+emotion:
+- 긍정
+- 능청
+use_when:
+- 실패 직후 능청스러운 반전
+- 불길한 상황 뒤 오히려 잘 풀리는 컷
+- 휴강 안내를 보고 오히려 좋다고 여유를 부릴 때
+- 비 때문에 약속이 취소되자 집에서 쉬게 돼 오히려 좋을 때
+- 지갑을 잃어버려 카드값 걱정이 사라졌다고 능청떨 때
+use_when_en:
+- A cheeky twist right after failing
+- Things going better after an ominous moment
+- When you see a class cancellation and say 'actually great'
+- When rain cancels plans and staying home is actually nicer
+- When you joke that losing your wallet at least ends the card worries
+avoid:
+- 진짜 큰 불행을 정신 승리로 포장하기
+- 실패 직후 낙차 없이 쓰기
+- 문구를 바꿔 쓰기
+avoid_en:
+- Dressing up a truly big misfortune as a 'mental victory'
+- Using it right after a failure but without the contrast
+- Rewording the phrase
+swap:
+  keep:
+  - 문구
+  change:
+  - 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 실패 직후 컷 첫 박에 얹는다. 무음.
+  example:
+    situation: 수업 휴강돼서 공강 4시간
+    text: 오히려 좋아
+    situation_en: Class canceled, a 4-hour gap
+    text_en: Even better, actually (오히려 좋아)
+tts:
+  ok: true
+  read: '**오히려** / 좋아~'
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 침착맨
+  - 클템
+  - 엄준식
+  - BJ 만만
+  - 도파
+  - 괴물쥐
+  works:
+  - 아프리카TV 스타판
+  - 리니지 러쉬
+  - 카카오TV 롤 방송
+  - 2019 롤드컵 중계
+  situations:
+  - 전화위복
+  - 새옹지마
+  - 정신승리
+  - 긍정 회로
+  - 나쁜 상황
+  - 방송 중 사고
+  - 합리화
+  topic:
+  - 줄임말·신조어
+  - 말투·대사
+  - 유튜버·스트리머
+  from:
+  - 침착맨
+  find:
+  - 나쁜 상황 긍정
+  - 오히려 잘됐다
+  - 좋게 받아들이기
+  - 위기를 기회로
+  - 긍정 말투
+  - 역경 반전
+  - 스트리머 유행어
+  - 무히려 좋아
+variants:
+- text: 무히려 좋아 / 무쁘지 않아
+  note: 카카오TV 방송인 엄준식(아이디 아무무)에서 '무'를 따 변형해 쓰던 원형 — 트위치로 넘어오며 '오히려 좋아'로 순화됨
+  src: https://namu.wiki/w/%EC%98%A4%ED%9E%88%EB%A0%A4%20%EC%A2%8B%EC%95%84
+  use: false
+- text: 오리혀 좋아
+  note: 바리에이션
+  src: https://namu.wiki/w/%EC%98%A4%ED%9E%88%EB%A0%A4%20%EC%A2%8B%EC%95%84
+  use: false
+- text: 오히려 좋았다
+  note: 클템이 2019 롤드컵 공식 해설 중 한 말로 알려져 더 퍼짐
+  src: https://namu.wiki/w/%EC%98%A4%ED%9E%88%EB%A0%A4%20%EC%A2%8B%EC%95%84
+  text_en: 오히려 좋았다 (It was even better, actually)
+  note_en: Spread further via CloudTemplar's 2019 Worlds commentary
+- text: 차라리 잘됐어
+  note: 밈이 되기 전부터 있던 유사 표현
+  src: https://namu.wiki/w/%EC%98%A4%ED%9E%88%EB%A0%A4%20%EC%A2%8B%EC%95%84
+  use: false
+- text: 잘못 탄 버스지만 오히려 좋아! 🚌
+  note: 쇼츠 제목
+  src: https://www.youtube.com/shorts/rd00YiMKHpg
+  best: true
+  text_en: Got on the wrong bus, but 오히려 좋아 (even better)! 🚌
+  note_en: Shorts title
+- text: 주말 영하 10도? 오히려 좋아
+  note: 배달 일 하는 사람이 쓴 글 제목(디시 쿠팡이츠 갤)
+  src: https://gall.dcinside.com/mini/board/view/?id=coupangeats&no=1126214
+  text_en: Minus 10°C this weekend? 오히려 좋아 (even better)
+  note_en: post title by a delivery worker (DC Coupang Eats gallery)
+- text: 벌칙? 오히려 좋아
+  note: 쇼츠 제목
+  src: https://www.youtube.com/shorts/c8kJCN4HEUw
+  text_en: A penalty? 오히려 좋아 (even better)
+  note_en: Shorts title

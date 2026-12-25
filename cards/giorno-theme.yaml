@@ -1,0 +1,121 @@
+id: giorno-theme
+name:
+  ko: 죠르노 테마 (처형 브금)
+  en: Giorno's Theme (il vento d'oro)
+aliases:
+- il vento d'oro 밈
+- 죠죠 5부 처형 브금
+- 왜 보스전 음악이 들리지
+- Why do I hear the Boss Music
+- 황금의 바람 브금
+kind: sound
+origin:
+  region: global
+  source: 죠죠의 기묘한 모험 황금의 바람 (애니메이션) 죠르노 테마곡 〈il vento d'oro〉
+  year: 2018
+  who: 칸노 유고(작곡)
+  line: null
+  look: 긴장하던 장면에서 웅장한 오케스트라와 전자 기타가 터지며 상대를 압도하는 순간
+  verified: checked
+  src: https://namu.wiki/w/il%20vento%20d'oro
+  src2: https://www.youtube.com/watch?v=mBQLgLBppoU
+fetch:
+  query:
+  - il vento d'oro 밈
+  - 죠르노 테마 처형 브금
+  urls:
+  - url: https://www.youtube.com/watch?v=U0TXIXTzJEY
+    start: '3:45.6'
+    end: '3:57.0'
+    note: 〈il vento d'oro〉 음원, 피아노가 시작되고 3분 53초에 터지는 구간
+  local: null
+meaning: 한 방에 상대를 처리하는 장면에 깔리는 최종 보스 브금
+explain: '애니메이션 〈죠죠의 기묘한 모험: 황금의 바람〉에서 주인공 죠르노의 테마곡 〈il vento d''oro〉다. 곡의 3분 45초 부근을 처형용 BGM처럼 쓰는 방식이 영미권 레딧에서
+  밈이 됐다. 누군가를 크게 이기거나 정리하는 장면을 거창하게 보여 줄 때 쓴다.'
+meaning_en: The theme from a JoJo anime, whose climax is dropped in as the final-boss music when someone gets thoroughly
+  beaten.
+emotion:
+- 압도
+- 승리
+- 비장함
+- 웃김
+use_when:
+- 무임승차하던 조원 이름을 발표 자료에서 지울 때
+- 마감 하루 전에 밀린 과제를 한 번에 끝냈을 때
+- 오래 미룬 방 청소를 한 시간 만에 해치웠을 때
+- 교수님이 낸 어려운 문제를 내가 먼저 풀었을 때
+use_when_en:
+- When you delete a freeloading teammate's name from the slides
+- When you finish all your backed-up assignments in one night before the deadline
+- When you clean the room you've avoided for ages in an hour
+- When you solve the professor's hard problem first
+avoid:
+- 실제 폭력·사건 영상에 얹기
+- 특정 개인을 겨냥한 조롱 글
+- 광고·공모전에 원곡을 그대로 쓰기
+avoid_en:
+- Laying it over real violence or incident footage
+- Posts aimed at mocking a specific person
+- Using the original song as is in ads or contests
+swap:
+  keep:
+  - 피아노 뒤에 웅장하게 터지는 흐름
+  - 상황을 과장되게 거창하게 만드는 연출
+  change:
+  - 처리하는 대상
+edit:
+  layout: audio_only
+  sec: 8.0
+  audio: original
+  note: 8~11초, 원래 소리 그대로. 피아노가 시작될 때 밀린 일이나 상대를 보여 주고, 터지는 순간 한 번에 정리하는 장면으로 바꾼다.
+  example:
+    situation: 미뤄 둔 과제 세 개를 하룻밤에 끝냈을 때
+    text: 끝.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 음악 원곡과 애니메이션이라 저작권이 걸려 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 칸노 유고
+  works:
+  - 죠죠의 기묘한 모험
+  - 죠죠의 기묘한 모험 황금의 바람
+  situations:
+  - 압도
+  - 한 방 정리
+  - 승리
+  - 보스전
+  see:
+  - 오케스트라
+  - 전투 장면
+  - 웅장한 연출
+  topic:
+  - 애니·만화
+  - 노래
+  - 효과음
+  - 영어권 밈
+  from:
+  - 죠죠의 기묘한 모험
+  find:
+  - 처형 브금
+  - 보스전 음악 밈
+  - 죠죠 5부 노래
+  - 웅장한 브금 밈
+  - 끝장내는 장면 음악
+variants:
+- text: 죠죠5부 처형 bgm - il vento d'oro
+  note: 한국 밴드가 이 곡을 처형 BGM이라는 이름으로 커버
+  src: https://www.youtube.com/watch?v=mBQLgLBppoU
+  text_en: JoJo Part 5 execution BGM – il vento d'oro
+  note_en: A Korean band covered the song under the 'execution BGM' name
+  use: false

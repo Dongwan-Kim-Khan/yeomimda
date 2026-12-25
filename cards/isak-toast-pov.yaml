@@ -1,0 +1,157 @@
+id: isak-toast-pov
+name:
+  ko: 이삭토스트 1인칭 알바생
+  en: Isaac Toast POV part-timer
+aliases:
+- 이삭 알바생
+- 이삭 알바
+- 이삭토스트 알바생 시점
+- 이순채 이삭
+- 이삭 열풍
+- 이삭토스트 4년차 알바생
+- 이삭토스트 알바생
+kind: scene
+origin:
+  region: kr
+  source: 유튜브 채널 '이순채' <이삭토스트 1인칭 알바생 시점>(2026-11-25, 14분54초)
+  year: 2026
+  who: 이순채(이삭토스트 4년차 아르바이트생, 채널 운영자)
+  line: 이삭토스트 1인칭 알바생 시점
+  look: 머리에 단 카메라로 본 1인칭 시점. 쉴 새 없이 밀려드는 주문 속에서 비닐장갑 낀 손과 안 낀 손을 나눠 쓰며 빵·달걀·햄·소스·포장을 막힘없이 처리. 자막·편집 거의 없음
+  verified: checked
+  src: https://www.mt.co.kr/society/2026/12/01/2026120114102311246
+  src2: https://www.fnnews.com/news/202612100933026247
+  note: 첫 영상 조회 501만(머니투데이 12/1) → 1,943만(파이낸셜뉴스 12/10), 두 영상 합계 약 2,700만.
+fetch:
+  query:
+  - 이삭토스트 1인칭 알바생 시점
+  - 이순채 이삭토스트
+  - 이삭 알바 열풍
+  urls:
+  - url: https://www.youtube.com/watch?v=usDNtljdgMI
+    start: '3:20.0'
+    end: '3:30.0'
+    note: 이순채(공식) — 원본 채널 이순채 '이삭토스트 1인칭 알바생 시점'.
+  local: null
+meaning: 숙련 알바생의 1인칭 조리 영상과 그 패러디
+explain: 2026년 11월 유튜브 채널 '이순채'에 올라온 4년 차 알바생의 조리 영상이다. 머리에 단 카메라로 밀려드는 주문을 막힘없이 처리하는 모습에 조회수가 크게 올랐고 패러디가 이어졌다.
+  내 일 솜씨를 1인칭으로 보여 줄 때 쓴다.
+meaning_en: A first-person video of a veteran part-timer making Isaac Toast, and the parodies that filmed other
+  jobs the same way.
+emotion:
+- 감탄
+- 리스펙트
+- 웃김
+- 현타
+use_when:
+- 카페 점심 러시에 음료 다섯 잔을 한 번에 뽑아낼 때
+- 시험 기간 복사 가게 사장님 손이 안 보일 만큼 바쁠 때
+- 자취방에 온 친구들에게 볶음밥을 연달아 만들어 줄 때
+- 마감 직전 혼자 발표 자료와 보고서를 동시에 쳐낼 때
+use_when_en:
+- When you make five drinks at once during the lunch rush
+- When the print shop owner's hands blur during exam week
+- When you keep cooking fried rice for friends at your place
+- When you juggle slides and a report alone right before the deadline
+avoid:
+- 실제 알바생·프랜차이즈 상호를 조롱하거나 광고처럼 쓰기
+- 개인 유튜버 영상을 길게 그대로 쓰기(짧게 인용)
+- 화려한 연출을 얹어 담백한 톤을 깨기
+avoid_en:
+- Mocking the real worker or brand, or using it like an ad
+- Using the YouTuber's video as is at length (quote briefly)
+- Adding flashy effects that break the plain, simple tone
+swap:
+  keep:
+  - 1인칭 시점·빠른 손놀림
+  - 설명 없는 담백한 톤
+  change:
+  - 그 위 자막·비교 대상
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 주인공 칸에 2.5초. 빠른 손놀림 컷을 1인칭 시점 그대로, 박에 맞춰 짧게. 소리는 원음 낮게. 영상은 짧게 인용하고 출처를 단다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2026-12
+risk:
+  level: mid
+  note: 유튜버가 직접 알바하며 찍은 영상이고 실제 프랜차이즈 상호가 나와요. 짧게만 인용하고 광고처럼 보이지 않게 주의하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이순채(유튜브 채널)
+  works:
+  - 이삭토스트
+  - 이순채(유튜브 채널)
+  situations:
+  - 숙련
+  - 알바
+  - 손놀림
+  - 1인칭 시점
+  - 광고 효과
+  - 정직·성실
+  - 바쁨
+  - 재료 소진
+  see:
+  - 토스트
+  - 알바생
+  - 햄
+  - 달걀
+  topic:
+  - 음식
+  - 유튜버·스트리머
+  - 회사
+  from:
+  - 이삭토스트
+  - 이순채
+  find:
+  - 토스트 만드는 1인칭
+  - 알바생 시점 영상
+  - 빠른 손놀림
+  - 주문 폭주
+  - 일 잘하는 사람
+  - 토스트 가게 알바
+  - 숙련자 영상
+variants:
+- text: '이삭토스트 1인칭 닥터 둠 시점 🥪 | 어벤져스: 둠스데이'
+  note: 유튜브 쇼츠 제목, 같은 1인칭 구도를 영화 캐릭터로 바꾼 패러디
+  src: https://www.youtube.com/shorts/l-S1jg_DHL0
+  best: true
+  text_en: '이삭토스트 1인칭 (Isaac Toast POV) from Doctor Doom''s view 🥪 | Avengers: Doomsday'
+  note_en: YouTube Shorts title; same POV with a movie character
+- text: 4년이면 오래했다. 이 정도면 알바 아니고 직원이다
+  note: 댓글 반응(머니투데이 인용)
+  src: https://www.mt.co.kr/society/2026/12/01/2026120114102311246
+  use: false
+- text: 토스트 가게 VR 게임을 하는 것 같다
+  note: 댓글 반응(머니투데이 인용)
+  src: https://www.mt.co.kr/society/2026/12/01/2026120114102311246
+  use: false
+- text: 이삭은 이 사람한테 가게 하나 줘라
+  note: 댓글 반응(머니투데이 인용)
+  src: https://www.mt.co.kr/society/2026/12/01/2026120114102311246
+  use: false
+- text: 웬만한 아이돌, 배우 광고보다 이 영상 보고 이삭토스트 바로 시켰다
+  note: 구매로 이어졌다는 댓글(머니투데이 인용)
+  src: https://www.mt.co.kr/society/2026/12/01/2026120114102311246
+  use: false
+- text: 시골 이삭토스트도 웨이팅
+  note: 파이낸셜뉴스 기사 제목(영상 이후 매장 상황)
+  src: https://www.fnnews.com/news/202612100933026247
+  use: false
+- text: 이삭토스트 이순채님 1인칭 알바 영상 패러디｜스터디카페 사장의 1인칭 시점
+  note: 유튜브 영상 제목, 자기 가게 일을 같은 1인칭 형식으로 찍음
+  src: https://www.youtube.com/watch?v=6xYMFWzrAcs
+  text_en: Parody of Isaac Toast's Lee Sun-chae POV work video | a study cafe owner's first-person view
+  note_en: YouTube title; own shop work filmed in the same POV format

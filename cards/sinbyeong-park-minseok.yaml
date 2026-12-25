@@ -1,0 +1,122 @@
+id: sinbyeong-park-minseok
+name:
+  ko: 17번 훈련병 박민석입니다! (신병 관등성명)
+  en: Trainee No.17 Park Min-seok! (New Recruit)
+aliases:
+- 이병 박민석
+- 박민석 관등성명
+- 신병 관등성명
+- 장삐쭈 신병
+kind: scene
+origin:
+  source: 장삐쭈 유튜브 애니메이션 신병 - 자기소개 편
+  year: 2018
+  who: 박민석 (신병)
+  line: 17번 훈련병 박민석입니다!
+  look: 어수룩하고 바짝 긴장한 신병 박민석이 특유의 어눌하고 늘어진 발음으로 관등성명을 외쳐 선임과 조교를 답답하게 만드는 애니메이션 장면.
+  verified: checked
+  src: https://namu.wiki/w/%EB%B0%95%EB%AF%BC%EC%84%9D%28%EC%8B%A0%EB%B3%91%29
+  src2: https://www.wikitree.co.kr/articles/1156276
+fetch:
+  query:
+  - 신병 장삐쭈 관등성명
+  - 17번 훈련병 박민석
+  urls:
+  - url: https://www.youtube.com/watch?v=EtLrz8FMfzE
+    start: '0:38.7'
+    end: '0:42.5'
+    note: subs / mid
+  local: null
+meaning: 바짝 긴장해 어눌하게 외치는 신병의 관등성명
+explain: 장삐쭈의 유튜브 애니메이션 '신병' 자기소개 편에서 나왔다. 훈련병 박민석이 잔뜩 얼어 늘어지는 발음으로 이름을 외쳐 선임을 답답하게 한다. 처음 간 자리에서 긴장해 말이 꼬이거나 눈치
+  없이 버벅일 때 쓴다.
+meaning_en: A nervous new recruit shouting his name awkwardly
+emotion:
+- 긴장
+- 어리버리
+- 답답
+- 웃김
+use_when:
+- 전공 첫 수업에서 돌아가며 자기소개할 차례가 왔을 때
+- 알바 첫날 주문을 받다가 메뉴 이름이 뒤섞여 나올 때
+- 면접장에서 수험 번호를 말하려다 전화번호를 말했을 때
+- 연인 부모님께 인사하다 '충성'처럼 큰 소리가 나갔을 때
+use_when_en:
+- When it is your turn to introduce yourself in the first class
+- When menu names get scrambled on your first shift
+- When you say your phone number instead of your applicant number
+- When you greet your partner's parents far too loudly
+avoid:
+- 특정인의 말더듬이나 장애를 놀리는 쪽으로 쓰기
+avoid_en:
+- Never link it to mocking someone's stutter or disability
+swap:
+  keep:
+  - 특유의 긴장한 박민석 톤
+  - 관등성명 형식
+  change:
+  - 번호·이름·직함
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 이름을 부르는 소리 뒤 한 박 멈췄다가 대사를 늘어지는 자막으로 띄운다.
+  example:
+    situation: 새내기 OT에서 자기소개 마이크 받았을 때
+    text: 26학번 신입생 ○○○입니다!
+    situation_en: Handed the mic for a self-intro at freshman orientation
+    text_en: Class of '26 freshman ○○○, reporting!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 장삐쭈 공식 유튜브 애니메이션이라 짧게 인용하는 정도로만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 박민석
+  - 장삐쭈
+  works:
+  - 신병(장삐쭈)
+  - 신병(드라마)
+  situations:
+  - 자기소개
+  - 긴장
+  - 신입
+  - 관등성명
+  - 버벅임
+  see:
+  - 군인
+  - 신병
+  - 훈련병
+  topic:
+  - 군대
+  - 애니·만화
+  - 유튜버·스트리머
+  from:
+  - 신병
+  - 장삐쭈
+  find:
+  - 긴장한 신병
+  - 어눌한 자기소개
+  - 관등성명
+  - 발음 꼬임
+  - 답답한 후임
+  - 군대 신입
+  - 버벅대는 신입
+variants:
+- text: 리코 박민석 모먼트 ㅋㅋㅋ
+  note: 디시 스텔라이브 갤러리 글 제목, 버튜버가 어리바리하게 군 장면을 박민석에 빗댐
+  src: https://gall.dcinside.com/mgallery/board/view/?id=stellive&no=8086016
+  best: true
+  text_en: Riko's 박민석 (nervous rookie) moment lol
+  note_en: DC StelLive gallery title; a VTuber acting clueless

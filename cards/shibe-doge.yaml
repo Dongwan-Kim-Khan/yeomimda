@@ -1,0 +1,166 @@
+id: shibe-doge
+name:
+  ko: 시베 도지
+  en: Shibe doge
+aliases:
+- Doge
+- 도지
+- 멍뭉이
+- 댕댕콘
+- 도지코인 밈
+- such wow much
+- Dogelore
+- 카보스 밈
+kind: image
+origin:
+  region: global
+  source: 일본의 한 견주가 블로그에 올린 시바견 카보스(2006~2024) 사진(2010-02)
+  year: 2010
+  who: 카보스(시바견)
+  line: null
+  look: 노란 털 시바견이 두 발을 가지런히 하고 곁눈질하는 사진 위에 'such wow' 같은 영어 문구가 색색으로 흩어져 있음
+  verified: web
+  src: https://namu.wiki/w/Shibe%20doge
+fetch:
+  query:
+  - doge meme
+  - shibe doge
+  - 시바견 도지
+  urls:
+  - url: https://media.giphy.com/media/54Vj1kxvgyF4k/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Doge Gif GIF'
+  - url: https://kabosu112.exblog.jp/9944144/
+    start: null
+    end: null
+    note: 이미지 밈이라 영상 시각 없음.
+  local: null
+template:
+  url: https://i.imgflip.com/4t0m5.jpg
+  page: https://imgflip.com/memetemplate/Doge
+  file: cache/_templates/shibe-doge.jpg
+  size:
+  - 620
+  - 620
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: imgflip 공식 도지(카보스) 빈 틀. 글자 흩뿌리거나 아래 띠 글자용
+meaning: 시바견 사진을 소재로 한 영미권 밈. 2013년 하반기 유행
+explain: 일본 시바견 카보스의 사진 위에 'such wow' 같은 영어 문구를 색색으로 흩어 놓은 영미권 밈. 2013년 하반기에 유행했고, 귀여운 것에 감탄할 때 쓴다.
+meaning_en: An English-speaking meme using Shiba Inu photos, popular in late 2013.
+emotion:
+- 귀여움
+- 엉뚱
+use_when:
+- 귀여운 반응·감탄 자막
+- 강아지 사진을 보고 소리 없이 감탄만 나올 때
+- 새로 산 간식이 생각보다 훨씬 맛있어서 놀랄 때
+- 친구 반려견이 이상한 포즈로 나를 쳐다볼 때
+use_when_en:
+- Captions for cute reactions or awe
+- When a puppy photo leaves you speechless with delight
+- When a new snack is far tastier than expected
+- When a friend's dog stares at you in a bizarre pose
+avoid:
+- 옛날 밈인데 새 밈처럼 소개하기
+- 글씨 예시를 지어내 원문처럼 쓰기
+- 사진 저작권을 무시하고 크게 쓰기
+avoid_en:
+- Introducing this old meme as a new one
+- Making up example text and presenting it as the original
+- Using the photo big, ignoring its copyright
+swap:
+  keep:
+  - 시바견 사진+산재된 글씨
+  change:
+  - 문구
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2초. 귀여운 반응 컷에 시바견 사진과 흩어진 영어 글씨를 박에 맞춰 올린다. 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 사진 저작권은 카보스의 견주에게 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 카보스(시바견, 2006–2024)
+  works:
+  - 도지코인
+  - Dogelore
+  - Swole Doge vs. Cheems
+  - 댕댕콘(디시콘)
+  - Copenhagen Doges(만우절 팀명)
+  situations:
+  - 귀여움
+  - 멍청한 영어
+  - 도지코인
+  - 돈 얘기
+  - 당황
+  - 웃기는 표정
+  - 새침한 개
+  see:
+  - 강아지
+  - 시바견
+  - 동물
+  topic:
+  - 동물
+  - 영어권 밈
+  - 인터넷 문화
+  from:
+  - 도지코인
+  find:
+  - 웃긴 개
+  - 시바견 영어 글씨
+  - 곁눈질하는 강아지
+  - 색색 글씨 개
+  - 노란 강아지
+  - such wow
+  - 컴퓨터 글씨 강아지
+variants:
+- text: 진돗개인데 도지 얼굴이 보이네 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ / such wow ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ
+  note: 디시 만화 갤러리 글 제목과 본문(2021). 진돗개 사진에 도지 말투(such wow)를 붙임
+  src: https://gall.dcinside.com/board/view/?id=comic_new2&no=12099698
+  best: true
+  text_en: It's a Jindo dog but I see Doge's face lololol / such wow lololol
+  note_en: DC comics board post (2021) on a Jindo dog photo
+- text: wow; such meme; very doge; bring back; old memes
+  note: imgflip 도지 짤에 얹힌 글자(옛 밈을 그리워함)
+  src: https://imgflip.com/i/ax7cho
+  note_en: imgflip Doge meme text (missing old memes)
+- text: such ○○, much ○○, wow (Comic Sans 자막)
+  note: such/much/many/so/very를 어울리지 않게 붙이고 추임새로 wow를 넣는 문법 뒤틀린 소문자 Comic Sans 자막 기믹
+  src: https://namu.wiki/w/Shibe%20doge
+  use: false
+- text: 댕댕콘(시바견 움짤 생성기)
+  note: 2015년 중후반 디시콘으로 만들어져 한국에서 유명해짐
+  src: https://namu.wiki/w/Shibe%20doge
+  use: false
+- text: Swole Doge vs. Cheems
+  note: Dogelore 파생, 2020년 중반 큰 주목
+  src: https://namu.wiki/w/Shibe%20doge
+  use: false
+- text: Copenhagen Doges
+  note: 덴마크 프로게임단 Copenhagen Wolves의 만우절 팀명 변경 장난
+  src: https://namu.wiki/w/Shibe%20doge
+  use: false
+- text: Just doge; No ai slop; Good dog; Good meme; Happy
+  note: imgflip 도지 짤 글자(AI 짤과 대비)
+  src: https://imgflip.com/i/ahai0q
+  note_en: imgflip Doge meme text (vs AI memes)

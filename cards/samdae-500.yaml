@@ -1,0 +1,101 @@
+id: samdae-500
+name:
+  ko: 3대 500
+  en: Big Three 500kg (Under Armour Patrol)
+aliases:
+- 언더아머 단속반
+- 삼대 500
+- 3대 500 이하 언더아머 금지
+kind: line
+origin:
+  region: kr
+  source: 헬스 커뮤니티·페이스북 페이지
+  year: 2018
+  who: 인터넷 커뮤니티
+  line: 3대 500
+  look: 3대 운동 무게 합산 500kg을 자격 기준으로 삼는 농담
+  verified: web
+  src: https://namu.wiki/w/3%EB%8C%80%20500
+  src2: https://www.segye.com/newsView/20181005001582
+fetch:
+  query:
+  - 3대 500
+  - 언더아머 단속반
+  urls: []
+  local: null
+meaning: 실력보다 장비가 앞선 사람을 놀리는 헬스 밈
+explain: 스쿼트·벤치프레스·데드리프트의 1회 최대 중량 합이 500kg이라는 뜻이다. 2018년쯤 이 기준을 못 넘으면 언더아머를 입을 수 없다는 단속반 패러디 페이지로 화제가 됐다. 실력보다
+  장비부터 챙긴 상황을 장난스럽게 짚을 때 쓴다.
+meaning_en: A gym meme teasing people whose gear is far ahead of their actual strength.
+emotion:
+- 허세
+- 놀림
+- 과장
+use_when:
+- 헬스장 등록 첫날 비싼 보호대와 기능성 티부터 샀을 때
+- 실력은 초보인데 풀세팅 장비로 겉멋만 부리는 친구를 놀릴 때
+- 자산이나 스펙 합계를 운동 무게처럼 빗대어 농담할 때
+- 무게 욕심내다 자세가 무너진 헬스 에피소드를 말할 때
+use_when_en:
+- Buying pricey gym gear and lifting belts on your very first day
+- Teasing a beginner who shows up decked out like a seasoned pro
+- Joking about combined life stats or assets the way lifters brag about totals
+- Laughing about chasing heavy weights with terrible form
+avoid:
+- 헬스 초보의 체형이나 운동복을 진짜로 지적하고 비웃는 일
+- 정부 기관이나 실제 브랜드 로고를 패러디 공문에 무단 도용하는 일
+avoid_en:
+- Actually shaming gym beginners for what they wear or lift
+- Copying official government or brand logos onto fake notices
+swap:
+  keep:
+  - 3대 운동 중량 합산이라는 기준
+  change:
+  - 단속 대상 브랜드나 합산하는 항목
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 진지한 훈수로 들리지 않게 웃음 표시나 과장된 자막과 같이 쓴다.
+  example:
+    situation: 달리기 1km도 힘들면서 최상급 러닝복 풀세트 결제한 친구를 볼 때
+    text: 3대 500은 치고 입은 거냐
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2018-10
+risk:
+  level: low
+  note: 상표 이름만 가볍게 쓰는 건 괜찮지만 특정 브랜드 로고나 정부 상징은 쓰지 않는 게 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 헬스
+  - 장비병
+  - 허세
+  - 놀림
+  see:
+  - 헬스장
+  - 운동복
+  - 3대 중량 숫자
+  topic:
+  - 건강·운동
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 헬스 커뮤니티
+  - 페이스북
+  find:
+  - 헬스장 단속반
+  - 스쿼트 벤치 데드 합계
+  - 언더아머 금지
+  - 초보 장비병 드립
+  - 근력 중량 밈

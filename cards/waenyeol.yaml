@@ -1,0 +1,121 @@
+id: waenyeol
+name:
+  ko: 웬열
+  en: '"Wow, what is this?!" (Reply 1988 catchphrase)'
+aliases:
+- 왠열
+- 웬일이래니
+kind: line
+origin:
+  region: kr
+  source: 1980년대 말~90년대 초 유행어 → 드라마 『응답하라 1988』(2015-16 방영)로 재유행
+  year: 2015
+  who: 응답하라 1988 출연진(드라마)
+  line: 웬열
+  look: 한마디 감탄사 자막. 놀랍거나 어이없는 순간에 "웬열~".
+  verified: checked
+  src: https://namu.wiki/w/%EC%9B%AC%EC%97%B4
+  src2: https://www.bntnews.co.kr/article/view/bnt201601280155
+fetch:
+  query:
+  - 웬열 뜻
+  - 응답하라 1988 웬열
+  urls:
+  - url: https://www.youtube.com/watch?v=Ah_uyJFDhvY
+    start: '0:29.5'
+    end: '0:32.0'
+    note: tvN DRAMA(공식) — tvN 공식 '응답하라 1988' 6회 클립. 0:29.5~0:30.5 정환(류준열)이 '웬열~'을 외친 뒤 '야, 코크다스!'로 이어짐.
+  local: null
+meaning: '''이게 웬일이야''라는 뜻의 놀람 감탄사'
+explain: '''웬 일이래니''라는 뜻으로 1980년대 말에서 1990년대 초에 쓰이던 유행어다. 2015년 드라마 《응답하라 1988》에서 인물들이 자주 내뱉으며 다시 유행했다. 뜻밖의 일에 놀라거나
+  어이없을 때 쓴다.'
+meaning_en: A retro Korean exclamation like 'What on earth?!'
+emotion:
+- 놀람
+- 감탄
+- 어이없음
+use_when:
+- 맨날 지각하던 친구가 제일 먼저 와 있을 때
+- 짠돌이 선배가 밥값을 다 내겠다고 할 때
+- 아빠가 갑자기 설거지를 하고 있을 때
+- 까다롭던 팀장님이 기획안을 한 번에 통과시켰을 때
+use_when_en:
+- When the always-late friend arrives first
+- When a stingy senior offers to pay for everyone
+- When dad is suddenly doing the dishes
+- When a picky boss approves your plan on the first try
+avoid:
+- '"왠열"로 잘못 쓰기(나무위키: 본말이 웬일이라 웬열이 맞음)'
+avoid_en:
+- Misspelling it '왠열' ('웬열' is right, since it comes from '웬일')
+swap:
+  keep:
+  - '"웬열"이라는 감탄사 말투'
+  change:
+  - 놀라는 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 놀랄 일이 터진 컷에서 화면을 잠깐 멈추고, 옛날 자막체로 '웬열'을 띄운다.
+  example:
+    situation: 학점 장학금 문자 도착
+    text: 웬열~
+    situation_en: A merit scholarship text arrives
+    text_en: 웬열~ (what's going on?!)
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 드라마 장면은 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 응답하라 1988
+  situations:
+  - 놀람
+  - 복고
+  - 감탄
+  - 뜻밖의 일
+  topic:
+  - 드라마
+  - 말투·대사
+  - 줄임말·신조어
+  from:
+  - 응답하라 1988
+  find:
+  - 웬일이래 줄임
+  - 놀랍다는 감탄
+  - 뜻밖일 때
+  - 어이없는 감탄
+  - 웬열 자막
+  - 드라마 유행어
+  - 놀란 감탄사
+  - 옛날 유행어
+variants:
+- text: '"이게 웬열? 다음이 중국 포털?"'
+  note: '이코노빌 기사: 누리꾼 반응을 제목으로'
+  src: https://www.econovill.com/news/articleView.html?idxno=628171
+  best: true
+  text_en: '"이게 웬열 (What''s this)? Daum is a Chinese portal?"'
+  note_en: 'Econovill article: netizen reaction as headline'
+- text: 17% 고배당 준다는 현대엘리베이터…“이게 웬열” 이유 살펴보니
+  note: 매일경제 주식 기사 제목
+  src: https://www.mk.co.kr/article/11484590
+  text_en: Hyundai Elevator to pay a 17% dividend… "이게 웬열 (what on earth)" — a look at why
+  note_en: Maeil Business stock article headline
+- text: ‘짠돌이’ 애슬레틱스가 웬열?
+  note: 2025-12 세계일보 야구 기사 제목
+  src: https://www.segye.com/newsView/20251226504383?OutUrl=naver
+  text_en: '''Penny-pinching'' Athletics, 웬열 (what''s going on)? To Soderstrom, with just one full season, 7...'
+  note_en: Segye Ilbo baseball headline (2025-12)

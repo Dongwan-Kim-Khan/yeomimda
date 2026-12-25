@@ -1,0 +1,132 @@
+id: harulala
+name:
+  ko: 하룰라라
+  en: Harulala (= 하늘나라 'heaven')
+aliases:
+- 하룰랄라
+- 하룰라라 가는 맛
+- 저숭라라
+- 억울라라(00라라 변형)
+kind: line
+origin:
+  region: kr
+  source: X(트위터)에서 한 유저가 공연장 사진과 함께 올린 '하룰라라'
+  year: 2025
+  who: X 이용자들(최애 주접 멘트로 확산)
+  line: 최애 얼굴 보고 하룰라라 감 / 진짜 너무 좋아서 하룰라라 갈 거 같아
+  look: null
+  verified: web
+  src: https://maily.so/trendaword/posts/d5rylg54o1w
+  src2: https://gogumafarm.kr/%ec%9d%b8%ea%b8%b0-%eb%b0%88-%ec%95%8c%eb%a9%b4-%ed%95%98%eb%a3%b0%eb%9d%bc%eb%9d%bc-%eb%82%a0%ec%95%84%ec%84%9c-%ea%b6%81%ec%a0%84%ec%9c%bc%eb%a1%9c-%ea%b0%88-%ec%88%98%eb%8f%84-%ec%9e%88%ec%96%b4/
+fetch:
+  query:
+  - 하룰라라 뜻
+  - 하룰라라 밈
+  - 하룰라라 궁전
+  urls: []
+  local: null
+meaning: 너무 좋아서 하늘나라에 갈 것 같다는 귀여운 과장
+explain: 2025년 6월, X의 한 이용자가 공연장 사진과 함께 '하룰라라'라고 적은 데서 퍼졌다. 처음엔 아찔해서 '하늘나라' 갈 것 같다는 뜻이었고, 지금은 주로 최애나 맛있는 것이 너무 좋을
+  때 쓴다.
+meaning_en: 'A cute exaggeration: so good you might go to heaven'
+emotion:
+- 황홀
+- 설렘
+- 주접
+use_when:
+- 최애가 새로 올린 셀카를 확대해서 보다가 정신이 아득해질 때
+- 땡볕에 알바를 마치고 얼음 수박주스를 한 모금 넘길 때
+- 마감을 끝내고 에어컨 튼 방의 이불 속으로 쏙 들어갈 때
+- 콘서트 티켓팅에 성공했는데 자리가 맨 앞줄일 때
+use_when_en:
+- When you zoom in on your fave's new selfie and get dizzy
+- When you sip iced watermelon juice after a shift in the heat
+- When you slide under the covers in a cool room after a deadline
+- When you win the ticketing and it's a front-row seat
+avoid:
+- 사고·사망 소식에 가볍게 붙이기
+avoid_en:
+- Adding it lightly to news of accidents or deaths
+swap:
+  keep:
+  - 하룰라라 철자와 귀여운 어감
+  change:
+  - 앞말(최애 얼굴, 에어컨, 월급날)
+  - '''00라라'' 변형'
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 최애나 음식이 클로즈업되는 순간에 '하룰라라' 네 글자를 둥근 글씨로 띄우고 반짝임을 잠깐 얹는다.
+  example:
+    situation: 시험 끝난 날 침대
+    text: 하룰라라 감
+    situation_en: Bed after the last exam
+    text_en: 하룰라라 (heaven) vibes
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-06
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 황홀
+  - 좋아서
+  - 주접
+  - 최애
+  - 콘서트
+  - 행복
+  - 극락
+  - 기분좋음
+  see:
+  - 하늘
+  - 구름
+  topic:
+  - 덕질
+  - 줄임말·신조어
+  - 말투·대사
+  find:
+  - 너무 좋아서 하늘나라 간다
+  - 최애 보고 하늘로
+  - 귀여운 과장 표현
+  - 천국 갈 것 같다
+  - 좋아서 죽을 듯
+  - 하늘나라 귀여운 말
+  - 설렘 폭발
+  - 주접 표현
+variants:
+- text: 트워드 보면 기분 하룰라라 감
+  note: 뉴스레터 트렌드어워드 411호 제목
+  src: https://maily.so/trendaword/posts/d5rylg54o1w
+  best: true
+  text_en: Reading 트워드 (Trend A Word) puts me in a 하룰라라 (heavenly) mood
+  note_en: 'Title of Trend A Word newsletter #411'
+- text: '하룰라라 + 궁전: 너무 좋아서 하룰라라 궁전으로 갈 수도 있어'
+  note: 위픽레터 2025-12 정리
+  src: https://letter.wepick.kr/post/1478
+  use: false
+- text: 저숭라라(저승나라) = 부정 쪽 변형
+  note: '위픽레터 2025-12: 하룰라라는 긍정, 저숭라라는 부정'
+  src: https://letter.wepick.kr/post/1478
+  use: false
+- text: 이지즈 시구 이렇게 하면 너무 좋아서 하룰라라 가죠
+  note: X(트위터) 글 문구
+  src: https://gogumafarm.kr/%ec%9d%b8%ea%b8%b0-%eb%b0%88-%ec%95%8c%eb%a9%b4-%ed%95%98%eb%a3%b0%eb%9d%bc%eb%9d%bc-%eb%82%a0%ec%95%84%ec%84%9c-%ea%b6%81%ec%a0%84%ec%9c%bc%eb%a1%9c-%ea%b0%88-%ec%88%98%eb%8f%84-%ec%9e%88%ec%96%b4/
+  text_en: If 이지즈 throws the first pitch like this, I'd be so happy I'd go to 하룰라라 (heaven)
+  note_en: X post
+- text: 며칠전엔 선풍기만 틀어도 하룰라라 갈 것 같았는데
+  note: 더위 이야기로 쓴 에디터 첫 문장
+  src: https://maily.so/trendaword/posts/d5rylg54o1w
+  text_en: A few days ago just turning on the fan felt like I'd go to 하룰라라 (heaven)
+  note_en: Editor's opening line, about the heat

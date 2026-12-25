@@ -1,0 +1,181 @@
+id: o-again
+name:
+  ko: ○ 어게인
+  en: null
+aliases:
+- X어게인
+- X스테이
+- X비기닝
+- 퉁어게인
+- 어게인 밈
+kind: format
+origin:
+  region: kr
+  source: 야구 커뮤니티(해외야구·퓨처스리그 마이너 갤러리) → 2025 말 유행
+  year: 2025
+  who: null
+  line: ○ 어게인
+  look: 글자 형식. 예) '퉁어게인'(최형우), '엽어게인'(이승엽 합성짤)
+  verified: web
+  src: https://namu.wiki/w/%E2%97%8B%20%EC%96%B4%EA%B2%8C%EC%9D%B8
+fetch:
+  query:
+  - 퉁어게인 밈
+  - 어게인 유행어 야구
+  urls:
+  - url: https://www.youtube.com/watch?v=5bMt4EXh26E
+    start: null
+    end: null
+    note: title / low / 최형우 복귀 퉁어게인 73초, 유행어 원본 아님 참고용
+  - url: https://www.youtube.com/watch?v=N1sRyKWLRHQ
+    start: null
+    end: null
+    note: LionsTV(삼성 라이온즈 공식) — 글자(문구) 밈이라 시각은 없음. 나무위키(2026-12-14 수정본)에 따르면 2025년 말 야구계 유행어로, 정치 표어 '윤 어게인' 패러디에서
+      시작해 최형우의 삼성 복귀로 '퉁어게인'이 퍼지며 보편화됨.
+  local: null
+meaning: 떠난 것이 돌아오길 떼쓰듯 바라는 말투
+explain: 2025년 말 야구 커뮤니티에서 정치 구호 '윤 어게인'을 비튼 말로, 최형우 선수를 부른 '퉁어게인'을 계기로 널리 퍼졌다. 빈칸에 별명이나 이름 한 글자를 넣는다. 돌아오라고 억지를
+  부리고 싶을 때 쓴다.
+meaning_en: '''○ again'': stubbornly asking for someone or something to come back, born in Korean baseball forums.'
+emotion:
+- 간절함
+- 억지
+use_when:
+- 학식에서 사라진 치즈돈가스를 애타게 다시 부를 때
+- 졸업한 선배가 동아리에 돌아와 총무를 맡아 주길 바랄 때
+- 서비스가 끝난 추억의 게임이 부활하길 빌 때
+- 단축 영업하던 단골 카페가 예전 시간으로 돌아오길 바랄 때
+use_when_en:
+- When you beg for the vanished cheese cutlet at the cafeteria
+- When you want a graduated senior back as club treasurer
+- When you pray for a shut-down game to return
+- When you want your cafe to bring back its old hours
+avoid:
+- 정치 구호로 읽히게 쓰기(영상 맥락을 분명히)
+- 실존 인물 이름을 붙여 조롱하기
+- '''(대상) 어게인'' 형식을 깨기'
+avoid_en:
+- Use that reads as a political slogan (make the video's context clear)
+- Attaching a real person's name to mock them
+- Breaking the '(target) again' format
+swap:
+  keep:
+  - '''(대상) 어게인'' 형식'
+  change:
+  - 대상 이름
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초, 무음. 사라진 것이 돌아오길 바라는 컷에 글자를 크게 띄운다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 20s
+  - 30s
+  popular_since: 2025-12
+risk:
+  level: low
+  note: 정치 구호 '윤 어게인'을 패러디한 말이라 스포츠 밖에서는 정치 용어로 오해받을 수 있어요. 영상 맥락을 분명히 하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 최형우
+  - 양현종
+  - 김현수
+  - 서건창
+  - 홍건희
+  - 박병호
+  - 플렉센
+  works:
+  - KBO 리그
+  - e스포츠(LoL)
+  - 해외야구 갤러리
+  - 퓨처스리그 마이너 갤러리
+  situations:
+  - 복귀
+  - FA
+  - 이적
+  - 컴백
+  - 스토브리그
+  - 야구
+  - e스포츠
+  - 메타 복귀
+  - 캐릭터 상향
+  - 부활
+  see:
+  - 야구 선수
+  topic:
+  - 야구
+  - 줄임말·신조어
+  from:
+  - KBO
+  find:
+  - 다시 돌아와라
+  - 복귀 바라는 말
+  - 선수 복귀 드립
+  - 퉁어게인
+  - 억지 복귀 요구
+  - 야구 커뮤니티 말투
+  - 은퇴 선수 소환
+  - 이름 어게인
+variants:
+- text: 퉁어게인 / 퉁스테이
+  note: 최형우의 삼성 복귀를 바란 삼성 팬과 잔류를 바란 KIA 팬이 쓴 말. 이때 널리 퍼졌다고 함
+  src: https://namu.wiki/w/%E2%97%8B%20%EC%96%B4%EA%B2%8C%EC%9D%B8
+  text_en: 퉁어게인 (Tung again) / 퉁스테이 (Tung stay)
+  note_en: Samsung fans wanting Choi Hyoung-woo back vs KIA fans
+- text: 쇼어게인
+  note: 최형우의 삼성 2기 응원가를 부활시키자는 데서 나온 말
+  src: https://namu.wiki/w/%E2%97%8B%20%EC%96%B4%EA%B2%8C%EC%9D%B8
+  text_en: 쇼어게인 (Show again)
+  note_en: From calls to bring back Choi Hyoung-woo's Samsung cheer song
+- text: 양비기닝
+  note: 양현종의 삼성 영입을 가정한 농담성 신조어
+  src: https://namu.wiki/w/%E2%97%8B%20%EC%96%B4%EA%B2%8C%EC%9D%B8
+  text_en: 양비기닝 (Yang-beginning)
+  note_en: Joke coinage imagining Yang Hyeon-jong joining Samsung
+- text: 맹어게인 / 맹비기닝
+  note: 김현수 두산 리턴 찌라시 때 사용. 퉁어게인보다 앞선 원조라고 함
+  src: https://namu.wiki/w/%E2%97%8B%20%EC%96%B4%EA%B2%8C%EC%9D%B8
+  use: false
+- text: 서어게인 / 건어게인
+  note: 서건창의 키움 복귀
+  src: https://namu.wiki/w/%E2%97%8B%20%EC%96%B4%EA%B2%8C%EC%9D%B8
+  text_en: Seo-again / Geon-again
+  note_en: Seo Geon-chang's return to Kiwoom
+- text: 홍어게인
+  note: 홍건희의 KIA 복귀
+  src: https://namu.wiki/w/%E2%97%8B%20%EC%96%B4%EA%B2%8C%EC%9D%B8
+  text_en: 홍어게인 (Hong again)
+  note_en: Hong Geon-hui's return to KIA
+- text: 플어게인
+  note: 플렉센의 두산 복귀를 바란 말. 실제 복귀로 이루어졌다고 함
+  src: https://namu.wiki/w/%E2%97%8B%20%EC%96%B4%EA%B2%8C%EC%9D%B8
+  text_en: 플어게인 (Flexen again)
+  note_en: Wish for Flexen's return to Doosan; the doc says it came true
+- text: 페어게인
+  note: 페라자·페디 등 외국인 선수 복귀를 바란 말
+  src: https://namu.wiki/w/%E2%97%8B%20%EC%96%B4%EA%B2%8C%EC%9D%B8
+  text_en: 페어게인 (Pe-again)
+  note_en: Wish for foreign players like Peraza or Fedde to return
+- text: 밍어게인
+  note: e스포츠에서 쓴 예. 에이밍의 kt 롤스터 복귀
+  src: https://namu.wiki/w/%E2%97%8B%20%EC%96%B4%EA%B2%8C%EC%9D%B8
+  text_en: Ming-again
+  note_en: 'Esports use: Aiming''s return to kt Rolster'
+- text: 제어게인
+  note: 제우스의 T1 복귀를 반기며 쓴 예
+  src: https://namu.wiki/w/%E2%97%8B%20%EC%96%B4%EA%B2%8C%EC%9D%B8
+  best: true
+  text_en: 제어게인 (Ze again)
+  note_en: Esports use welcoming Zeus back to T1
+- text: 벤어게인 / 무어게인
+  note: 축구 감독 파울루 벤투·주제 무리뉴 복귀를 바라며 쓴 예
+  src: https://namu.wiki/w/%E2%97%8B%20%EC%96%B4%EA%B2%8C%EC%9D%B8
+  text_en: 벤어게인 / 무어게인 (Bento again / Mourinho again)
+  note_en: Wishing coaches Paulo Bento and José Mourinho back

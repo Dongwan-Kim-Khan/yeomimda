@@ -1,0 +1,155 @@
+id: dangjang-haja
+name:
+  ko: 당장 하자 (What a dumb idea → Do it)
+  en: What a dumb idea. ...Do it.
+aliases:
+- 당장 하자
+- What a dumb idea
+- Do it
+- 당장 하자 짤
+kind: image
+origin:
+  region: global
+  source: 틴 울프 장면(스타일스, 딜런 오브라이언)에 자막만 바꾼 합성
+  note: 대사 자체는 뉴 걸 시즌2 18화(2013, 조이 데이셔넬)에도 있다는 설 — 최초인지는 문서도 '확인 필요'.
+  year: null
+  who: 스타일스 스틸린스키(딜런 오브라이언 연기)
+  line: What a dumb idea / 당장 하자 (Do it)
+  look: '2컷: 처음엔 비웃는 표정, 다음 컷에서 비장한 표정으로 돌변. 자막만 합성'
+  verified: web
+  src: https://namu.wiki/w/%EB%8B%B9%EC%9E%A5%20%ED%95%98%EC%9E%90
+  doubt: 미국 드라마 '틴 울프' 장면에 '당장 하자(Do it)' 자막을 합성한 짤로 알려졌지만 몇 화인지는 확인하지 못함
+fetch:
+  query:
+  - 당장 하자 짤 틴 울프
+  - What a dumb idea do it meme
+  urls: []
+  local: null
+template:
+  url: https://i.namu.wiki/i/LGA1NU-UpD55fggHeSaWEV1GdNZEvONxFJeWdyN1j-nDw6CtHXoEEDpC3rryHdm1KrqBlLlvomFXzIaPsOg__kL_ZUpfrR9i89_Dtp8nNqPA-kjsu6Ng1xOnaMWfP0MRH5u12NohHilX03z7Vd318A.webp
+  page: https://namu.wiki/w/%EB%8B%B9%EC%9E%A5%20%ED%95%98%EC%9E%90
+  file: cache/_templates/dangjang-haja.webp
+  size:
+  - 403
+  - 403
+  blank: false
+  animated: false
+  boxes: []
+  caption: top
+  note: 틴 울프 2컷 'What a dumb idea / Do it' 짤(기존 ruliweb 403 대신 i.namu.wiki 사용, hotlink_ok=true).
+meaning: 바보 같다고 비웃다가 바로 하자고 돌변하는 짤
+explain: 미국 드라마 〈틴 울프〉 장면의 자막을 바꾸고 순서를 뒤집은 합성 짤이다. 쓸데없지만 낭만 있는 제안을 듣고 처음엔 비웃다가, 다음 컷에서 비장하게 하자고 나선다. 말도 안 되는 계획에
+  마음이 끌릴 때 쓴다.
+meaning_en: Scoffing at a dumb idea, then instantly and solemnly agreeing to do it.
+emotion:
+- 똘끼
+- 낭만
+- 결의
+use_when:
+- 눈 오는 밤에 친구가 운동장에 눈사람 백 개를 만들자고 할 때
+- 시험이 코앞인데 누가 방 구조를 싹 바꾸자고 할 때
+- 퇴근길에 동료가 끝 역까지 가서 라면만 먹고 오자고 할 때
+- 동아리에서 축제 때 다 같이 공룡 옷을 입자는 말이 나왔을 때
+use_when_en:
+- When a friend suggests building a hundred snowmen at night
+- When someone wants to rearrange the whole room right before an exam
+- When a coworker says let's ride to the last stop just for ramen
+- When your club proposes everyone wear dinosaur suits at the festival
+avoid:
+- 드라마 원문 욕설 자막을 그대로 쓰기(순화 필요)
+- 나쁜 제안을 부추기는 장면에 쓰기(뻘짓·낭만 제안일 때만)
+- 2컷 순서 바꾸기(비웃음 → 비장함이어야 함)
+avoid_en:
+- Using the drama's original swear-word subtitle as is (soften it)
+- Using it to push a bad idea (only for silly or romantic suggestions)
+- Swapping the two shots (must go sneer → solemn resolve)
+swap:
+  keep:
+  - 비웃음 → 비장함 2컷 구성
+  change:
+  - 제안 내용 자막
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2.0초, 무음. 두 컷을 한 박씩 보여 주고 제안 자막만 바꾼다. 원문의 욕설은 빼고 순화한 자막만 쓴다.
+  example:
+    situation: 새벽 2시 '한강 갈래?'
+    text: What a dumb idea → 당장 하자
+    situation_en: '2 a.m.: ''wanna go to the Han River?'''
+    text_en: What a dumb idea → do it right now
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 드라마 장면 캡처예요. 원문 자막에 욕설이 있어서 순화해서 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 스타일스 스틸린스키
+  - 딜런 오브라이언
+  - 조이 데이셔넬
+  works:
+  - 틴 울프
+  - 뉴 걸
+  - 블루 아카이브
+  - '승리의 여신: 니케'
+  - '미션 임파서블: 파이널 레코닝'
+  - '반지의 제왕: 왕의 귀환'
+  situations:
+  - 무모한 도전
+  - 똘끼
+  - 낭만
+  - 뻘짓
+  - 창업
+  - 실험
+  - 충동 결정
+  - 판 깔기
+  see:
+  - 남자
+  - 표정
+  topic:
+  - 표정 짤
+  - 영어권 밈
+  - 말투·대사
+  - 영화
+  from:
+  - 틴 울프
+  - 뉴 걸
+  - 미션 임파서블
+  find:
+  - 비웃다가 돌변
+  - 바보 같은 생각인데 해보자
+  - 낭만 있는 뻘짓
+  - 두 컷 짤
+  - 순식간에 표정 바뀜
+  - 그거 해 하는 얼굴
+  - 웃다가 진지해짐
+  - 일단 저지르자
+variants:
+- text: '에이브: 진짜 바보 같은 생각이네. 당장 하자.'
+  note: 니케 2주년 이벤트 스토리 OLD TALES에서의 패러디(신데렐라가 퀸을 치겠다고 하자)
+  src: https://namu.wiki/w/%EB%8B%B9%EC%9E%A5%20%ED%95%98%EC%9E%90
+  best: true
+  text_en: 'Abe: What a truly dumb idea. 당장 하자 (let''s do it right now).'
+  note_en: parody in NIKKE 2nd-anniversary story OLD TALES
+- text: '우타하: 그것 참 쓸모없고 한심하기 짝이 없는 아이디어네… 당장 만들자.'
+  note: 블루 아카이브 엔지니어부 서브 스토리 패러디(피자에 타바스코 소스 총)
+  src: https://namu.wiki/w/%EB%8B%B9%EC%9E%A5%20%ED%95%98%EC%9E%90
+  text_en: 'Utaha: What a useless, utterly pathetic idea… let''s build it right now.'
+  note_en: Blue Archive Engineering Club side-story parody
+- text: '김리: 죽는 건 확실하고, 성공할 확률도 희박하군. 뭘 꾸물대고 있는 거야?'
+  note: '반지의 제왕: 왕의 귀환의 비슷한 구도'
+  src: https://namu.wiki/w/%EB%8B%B9%EC%9E%A5%20%ED%95%98%EC%9E%90
+  use: false
+- text: What a dumb idea / Do it
+  note: 틴 울프 스타일스 2컷 합성 원본 문구
+  src: https://namu.wiki/w/%EB%8B%B9%EC%9E%A5%20%ED%95%98%EC%9E%90
+  use: false

@@ -1,0 +1,129 @@
+id: change-your-mindset
+name:
+  ko: 사고방식을 바꾸세요
+  en: Change your mindset (crying baby vs cat)
+aliases:
+- 사고방식을 바꾸세요 밈
+- 먀옹 사고방식
+- 므야아옹
+kind: image
+origin:
+  region: kr
+  source: 'X(트위터)에서 퍼진 2분할 짤: 왼쪽 우는 아기+부정 멘트 / 오른쪽 공허한 눈빛 고양이+''뭐 어쩌라고'''
+  year: 2025
+  who: X 이용자들
+  line: 나는 못해 → 먀옹. / 너무 어려워 → 아 예?
+  look: '좌우 2분할. 왼쪽: 우는 아기 사진과 ''나는 못해 ㅠㅠ'' 같은 부정 멘트. 오른쪽: 고양이(또는 최애·캐릭터) 사진과 이겨내는 한마디(''므야아옹'').'
+  verified: web
+  src: https://maily.so/trendaword/posts/wdr97w90zlx
+  src2: https://gogumafarm.kr/%ea%b0%88%ed%85%8c%ec%95%bc-%ea%b0%88%ed%85%8c%ec%95%bc-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%eb%b3%b4%eb%9f%ac-%ea%b0%88%ed%85%8c%ec%95%bc-2025%eb%85%84-8%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+fetch:
+  query:
+  - 사고방식을 바꾸세요 밈
+  - 사고방식을 바꾸세요 고양이 아기
+  urls: []
+  local: null
+template:
+  url: https://cdn.maily.so/id9r0topvso8arm9c2ypix13kirb
+  page: https://maily.so/trendaword/posts/wdr97w90zlx
+  file: cache/_templates/change-your-mindset.png
+  size:
+  - 960
+  - 1200
+  blank: false
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 원본 우는 아기 vs 고양이("나는 못해ㅠㅠ → 먀옹" 등 4줄 문구 포함, 960x1200). 빈 틀 미발견.
+meaning: 우는 아기 옆에 태연한 고양이를 붙여 마음을 고쳐먹는 짤
+explain: 왼쪽 칸에는 우는 아기와 '나는 못해' 같은 말이, 오른쪽 칸에는 눈빛이 텅 빈 고양이와 '먀옹' 같은 대답이 들어간다. 2025년 여름 X에서 퍼졌다. 힘든 일을 붙들고 울기보다 대수롭지
+  않게 넘기고 싶을 때 쓴다.
+meaning_en: 'Crying baby vs. cat: struggling only hurts you, so change your mindset — laughing off negative thoughts
+  by contrast.'
+emotion:
+- 자조
+- 긍정
+- 체념 개그
+use_when:
+- 힘든 상황을 한 칸 뒤집어 보여줄 때(시험·과제·마감)
+- 유리멘탈 vs 강철멘탈 대비
+- 내 상황 → 이겨내는 최애 캐릭터 대사로 바꾸기
+use_when_en:
+- Flipping a hard situation in one panel (exams, assignments, deadlines)
+- Fragile mind vs. steel mind contrast
+- My situation → a line from my favorite character who powers through
+avoid:
+- 실제 우울·위기 상황에 가볍게 쓰기
+avoid_en:
+- Using it lightly for real depression or a crisis
+swap:
+  keep:
+  - 좌(부정)/우(이겨냄) 2분할 구조
+  change:
+  - 왼쪽 멘트
+  - 오른쪽 사진·대사(터무니없는 말일수록 웃김)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: null
+  example:
+    situation: 기말 4개 겹침
+    text: 아 예?
+    situation_en: Four finals overlap
+    text_en: uh, pardon?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-07
+risk:
+  level: mid
+  note: 원본은 아이와 고양이 사진이에요. 직접 찍은 사진이나 내 캐릭터로 바꿔 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 힘듦
+  - 멘탈
+  - 마감
+  - 시험
+  - 긍정
+  - 체념
+  - 대비
+  see:
+  - 아기
+  - 우는 얼굴
+  - 고양이
+  topic:
+  - 동물
+  - 표정 짤
+  - 인터넷 문화
+  find:
+  - 우는 아기와 고양이
+  - 부정적인 말 반대로
+  - 마음가짐 바꾸기
+  - 힘들 때 웃어넘기기
+  - 좌우 비교 사진
+  - 나는 못해 하다가 냥
+variants:
+- text: 인간 실격 → 짐승 합격
+  note: '뉴스레터 트렌드어워드 421호: 비슷한 기분의 짤(문호 스트레이독스 팬아트)'
+  src: https://maily.so/trendaword/posts/wdr97w90zlx
+  best: true
+  text_en: Failed as a human → passed as a beast
+  note_en: 'Trend A Word no. 421: similar-mood image (Bungo Stray Dogs fan art)'
+- text: 쥬니햄 vs 숭이 '우끼끼'
+  note: 캐릭터 브랜드 계정 활용 사례
+  src: https://gogumafarm.kr/%ea%b0%88%ed%85%8c%ec%95%bc-%ea%b0%88%ed%85%8c%ec%95%bc-%ec%9a%94%ec%a6%98-%eb%9c%a8%eb%8a%94-%eb%b0%88-%eb%b3%b4%eb%9f%ac-%ea%b0%88%ed%85%8c%ec%95%bc-2025%eb%85%84-8%ec%9b%94-%ec%b5%9c%ec%8b%a0/
+  use: false
+- text: 나는 못해ㅠㅠ → 먀옹 / 너무 어려워ㅠㅠ → 미양오옹 / 다 내 탓이야ㅠㅠ → 뭐 어쩌라고 / 난 왜 이럴까ㅠㅠ? → 므야아아오옹
+  note: 예시 짤 문구
+  src: https://maily.so/trendaword/posts/wdr97w90zlx
+  use: false

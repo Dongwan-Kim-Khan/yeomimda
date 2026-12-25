@@ -1,0 +1,118 @@
+id: yoksimjaengi-uhuhut
+name:
+  ko: 욕심쟁이, 우후훗!
+  en: Greedy One, Ooh-Hoo-Hoo!
+aliases:
+- 당신은 욕심쟁이 우후훗
+- 유세윤 욕심쟁이 우후훗
+- 건방진 도사 욕심쟁이 우후훗
+kind: scene
+origin:
+  region: kr
+  source: 황금어장 - 무릎팍도사 (MBC)
+  year: 2007
+  who: 건방진 도사(유세윤 분)
+  line: 당신은 욕심쟁이, 우후훗!
+  look: 도사 복장을 한 유세윤이 능청스럽고 건방진 미소로 게스트를 짚으며 '우후훗!' 하고 마무리하는 모습
+  verified: checked
+  src: https://www.xportsnews.com/article/204915
+  src2: https://www.newsen.com/news_view.php?uid=201112080027351001
+fetch:
+  query:
+  - 무릎팍도사 유세윤 건방진 도사 욕심쟁이 우후훗
+  - 유세윤 건방진 프로필 욕심쟁이 우후훗
+  urls:
+  - url: https://www.youtube.com/watch?v=vU0jsqwLSes
+    start: '7:10.8'
+    end: '7:15.2'
+    note: 올끌 (All of MBClassic) — 무릎팍도사에서 건방진 도사가 '욕심쟁이 우후훗'으로 프로필을 마무리하는 장면
+  local: null
+meaning: 다 가진 사람을 얄밉게 치켜세우며 놀리는 말
+explain: MBC 〈황금어장 - 무릎팍도사〉에서 '건방진 도사' 유세윤이 게스트를 소개하는 '건방진 프로필' 끝에 붙이던 유행어다. 이력을 치켜세우다가 얄미운 말투로 끝을 꺾는다. 이것저것 다 챙기거나
+  욕심을 부리는 친구를 놀릴 때 쓴다.
+meaning_en: A cheeky line for teasing someone who seems to have it all.
+emotion:
+- 능청
+- 장난
+- 얄미움
+- 웃김
+use_when:
+- 친구가 전액 장학금에 연애·해외여행까지 다 챙겼을 때
+- 뷔페에서 디저트 세 접시를 혼자 담아 온 동기를 볼 때
+- 반차까지 써 놓고 맛집 두 군데를 연속으로 찍는 주말 계획을 들을 때
+- 고양이가 내 침대 절반과 베개까지 다 차지하고 누웠을 때
+use_when_en:
+- When a friend juggles a full scholarship, a relationship, and overseas trips
+- When someone returns from the buffet with three plates of dessert
+- When planning a day off that hits two hyped restaurants back to back
+- When a cat claims both your pillow and half the bed
+avoid:
+- 타인의 노력이나 성과를 진지하게 깎아내리고 시기하는 맥락
+- 정치적 비난이나 악의적 공격성 편집 영상
+avoid_en:
+- Seriously belittling someone's hard work out of jealousy
+- Hostile attack edits or mean-spirited political smears
+swap:
+  keep:
+  - 칭찬 끝에 '욕심쟁이, 우후훗!' 반전
+  - 능글맞은 웃음소리 포인트
+  change:
+  - '''당신은'' 자리의 상대 이름'
+  - 앞에 늘어놓는 칭찬·욕심 항목
+edit:
+  layout: hero
+  sec: 4.5
+  audio: original
+  note: 2~3초쯤, 칭찬이나 과한 욕심 목록을 나열한 뒤 엔딩 멘트로 붙인다.
+  example:
+    situation: 친구가 치즈볼까지 추가한 치킨을 혼자 뜯고 있을 때
+    text: 당신은 욕심쟁이, 우후훗!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 방송 예능 프로그램 장면이라 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 유세윤
+  works:
+  - 황금어장 - 무릎팍도사
+  situations:
+  - 부러움
+  - 장난
+  - 칭찬
+  - 다재다능
+  - 욕심
+  see:
+  - 도사 복장
+  - 얄미운 미소
+  - 토크쇼 세트
+  - 남자
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - 황금어장 - 무릎팍도사
+  find:
+  - 건방진 도사 유행어
+  - 무릎팍도사 유세윤 프로필
+  - 욕심쟁이 우후훗 원본
+  - 다 가진 친구 놀리는 짤
+  - 능청스럽게 칭찬하는 대사
+variants:
+- text: 연기만큼 노래도 명품인 정호근은 욕심쟁이 우후훗
+  note: 뉴스엔 — MBC 〈라디오스타〉에서 유세윤이 정호근을 소개하며 쓴 문장
+  src: https://www.newsen.com/news_view.php?uid=201112080027351001
+  text_en: Jung Ho-geun, whose singing rivals his acting, is quite the greedy one, ooh-hoo-hoo!
+  note_en: Newsen — Yoo Se-yoon adapting the line on Radio Star

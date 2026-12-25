@@ -1,0 +1,117 @@
+id: janice-stfu-singalong
+name:
+  ko: Janice STFU 차 안 떼창
+  en: null
+aliases:
+- Janice STFU 떼창
+- Janice STFU
+- 차 안 떼창
+- 카 싱얼롱
+- car singalong
+kind: format
+origin:
+  region: global
+  source: NYFlavaaa 가족이 차에서 Drake 노래를 부른 영상(2026년)
+  note: Drake가 이 가족의 차에 타 함께 부르고 차까지 선물하면서 따라 하는 영상이 늘었다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/134
+fetch:
+  query:
+  - Janice STFU 차 안 떼창
+  urls:
+  - url: https://www.youtube.com/watch?v=UEmxs11Lpgc
+    start: '0:02.0'
+    end: '0:20.0'
+    note: '''Drake sings his heart out to Janice STFU in the car with NYFlavaaa and his kids''(1:19, 2026-05-21).
+      화면에 ''Courtesy: nyflavaaa/instagram''이 표기돼 원본은 NYFlavaaa의 인스타 릴스이고 이 영상은 방송사 재편집본.'
+  local: null
+meaning: 차 안에서 다 같이 'Janice STFU'를 떼창하는 영상 놀이
+explain: NYFlavaaa라는 크리에이터네 식구들이 차 안에 나란히 앉아 Drake의 곡을 합창한 영상이 불씨였다. 입 모양이 틀려도 마주 보고 목청껏 지르는 흥이 볼거리다. 가족이나 친구와 나란히
+  앉아 한껏 신났을 때 쓴다.
+meaning_en: Trend of loudly singing Drake's 'Janice STFU' chorus with family or friends in the car.
+emotion:
+- 떼창
+- 신남
+use_when:
+- 가족 여행길에 다 같이 목청껏 부를 때
+- 친구들과 드라이브하다 후렴에서 폭발할 때
+- MT 가는 버스에서 떼창이 붙을 때
+- 조용하던 거실 소파가 갑자기 공연장이 될 때
+use_when_en:
+- When the whole family belts it out on a road trip
+- When friends explode on the hook while cruising
+- When a singalong breaks out on the retreat bus
+- When a quiet living room couch turns into a concert
+avoid:
+- 안전하지 않은 주행 중 촬영
+- 음악 저작권을 확인하지 않고 공모전·광고에 쓰기
+- 차 안 구도 없이 일반 실내에서 쓰기
+avoid_en:
+- Filming while driving unsafely
+- Contest entries or ads (music copyright)
+- Filming in an ordinary room instead of inside a car
+swap:
+  keep: []
+  change: []
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 차를 세우고 앞에 카메라를 고정한 뒤, 조용히 앉은 컷에서 후렴이 터지는 순간 모두가 동시에 부른다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-5
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Drake
+  - NYFlavaaa(크리에이터) 가족
+  works:
+  - Janice STFU (Drake)
+  situations:
+  - 떼창
+  - 가족
+  - 친구
+  - 차 안
+  - 노래 따라 부르기
+  - 드라이브
+  - 카 싱얼롱
+  see:
+  - 자동차
+  - 가족
+  - 마이크
+  topic:
+  - 노래
+  - 틱톡 챌린지
+  - 영어권 밈
+  from:
+  - Drake
+  find:
+  - 차 안 떼창
+  - 가족이 노래 따라 부름
+  - 카 싱얼롱
+  - 후렴 크게 부르기
+  - 차에서 노래 부르는 영상
+  - 드레이크 노래
+  - 온 가족 떼창
+variants:
+- text: '홍명보: Janice STFU'
+  note: 디시 해외축구 갤러리 글 제목. 감독이 언론에 "좀 닥쳐"라고 하는 것처럼 노래 제목을 대사로 씀
+  src: https://gall.dcinside.com/board/view/?id=football_new9&no=5781135
+  text_en: 'Hong Myung-bo: Janice STFU'
+  note_en: DC overseas football gallery title; coach to the press
+  best: true

@@ -1,0 +1,127 @@
+id: maebogi-hanneukkim
+name:
+  ko: 맛보기 한 느낌
+  en: A taste-test feeling
+aliases:
+- 맛자욱
+- 구자욱 맛보기
+- 채수빈 맛보기
+- 맛 드립
+- 맛국노
+- 자욱누나
+kind: line
+origin:
+  region: kr
+  source: 배우 채수빈 열애설 해프닝 후 인터뷰에서 나온 말
+  year: 2015
+  who: '채수빈 (상대: 야구선수 구자욱)'
+  line: 맛보기 한 느낌
+  look: ''
+  verified: web
+  src: https://sports.khan.co.kr/article/202605150000026
+  src2: https://namu.wiki/w/%EB%A7%9B%EC%9E%90%EC%9A%B1
+fetch:
+  query:
+  - 채수빈 맛보기 한 느낌
+  urls: []
+  local: null
+meaning: 살짝 겪어만 본 기분이라는 말
+explain: 2015년 배우 채수빈이 야구선수 구자욱과의 열애설 뒤 인터뷰에서 연예계를 맛본 느낌이라는 취지로 한 말이다. 누리꾼은 구자욱에게 '맛자욱'이라는 별명을 붙였다. 잠깐 경험해 본 것을
+  말할 때 쓴다.
+meaning_en: An actress's 'it felt like a little taste' remark after a dating rumor, used for brief experiences
+emotion:
+- 어이없음
+- 엉뚱
+use_when:
+- 한 달 다닌 동아리가 어땠냐는 질문에 대답할 때
+- 하루 해 본 카페 알바를 떠올리며 말할 때
+- 체험 수업 한 번 듣고 필라테스를 논할 때
+- 인턴 첫 주를 마치고 직장 생활을 평할 때
+use_when_en:
+- When asked about the club you attended for a month
+- When you recall your one-day café job
+- When you discuss pilates after one trial class
+- When you review office life after one week as an intern
+avoid:
+- 실존 인물·열애설을 놀리려고 쓰기
+- 문장을 바꿔 쓰기(원문 그대로여야 알아봄)
+- 옛날 밈인데 새 밈처럼 소개하기
+avoid_en:
+- Using it to tease the real people or the dating rumor
+- Rewording it (people only recognize the exact line)
+- Presenting this dated meme as if it were new
+swap:
+  keep:
+  - 문장
+  change:
+  - 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 위 띠 글자 2초. 짧게 경험한 걸 얼버무리는 컷 위에 그대로 얹는다. 소리 없이.
+  example:
+    situation: 알바 첫날 3시간
+    text: 맛보기 한 느낌
+    situation_en: Three hours on day one of a part-time job
+    text_en: Felt like just a taste (맛보기 한 느낌)
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 실제 인물의 열애설과 얽힌 말이에요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 채수빈
+  - 구자욱
+  - 채원빈
+  works:
+  - 파랑새의 집
+  - 삼성 라이온즈
+  - SSG 랜더스
+  situations:
+  - 열애설
+  - 짧은 경험
+  - 체험판
+  - 고백했다 차임
+  - 분위기 갑자기 꺼짐
+  - 야구 댓글
+  - 인스타 댓글 복붙
+  see:
+  - 야구선수
+  - 배우
+  - 야구
+  topic:
+  - 야구
+  - 연애
+  - 줄임말·신조어
+  from:
+  - 파랑새의 집
+  - 삼성 라이온즈
+  find:
+  - 열애설 인터뷰
+  - 맛보기 한 느낌
+  - 야구선수 별명
+  - 열애설 해프닝
+  - 맛 드립
+  - 연예계 맛보기
+  - 삼성 야구 선수 놀림
+  - 인터뷰 한마디
+variants:
+- text: 맛 있는 OO → 자욱있는 OO이 무슨 뜻인가요?
+  note: '''맛-'' 표현이 나오면 달리는 댓글 템플릿'
+  src: https://namu.wiki/w/%EB%A7%9B%EC%9E%90%EC%9A%B1
+  use: false
+- text: 맛XX / -맛-
+  note: 2020년대 들어 훈훈하다 갑자기 꺼진 상황·고백했다 차인 상황에서 '맛-'으로 언급
+  src: https://namu.wiki/w/%EB%A7%9B%EC%9E%90%EC%9A%B1
+  use: false

@@ -1,0 +1,111 @@
+id: will-smith-slap
+name:
+  ko: 윌 스미스 뺨 때리기
+  en: Will Smith Slapping Chris Rock
+aliases:
+- 윌 스미스 싸대기
+- 오스카 싸대기
+- 오스카 따귀
+kind: scene
+origin:
+  region: global
+  source: 제94회 아카데미 시상식 (생중계)
+  year: 2022
+  who: 윌 스미스, 크리스 록
+  line: null
+  look: 시상식 무대에 걸어 올라온 윌 스미스가 크리스 록의 뺨을 때리고 돌아서는 장면
+  verified: checked
+  src: https://knowyourmeme.com/memes/will-smith-slapping-chris-rock
+  src2: https://namu.wiki/w/%EC%9C%8C%20%EC%8A%A4%EB%AF%B8%EC%8A%A4%EC%9D%98%20%ED%81%AC%EB%A6%AC%EC%8A%A4%20%EB%9D%BD%20%ED%8F%AD%ED%96%89%20%EC%82%AC%EA%B1%B4
+fetch:
+  query:
+  - Will Smith Chris Rock slap
+  - 윌 스미스 뺨
+  - 윌 스미스 오스카
+  urls:
+  - url: https://www.youtube.com/watch?v=myjEoDypUD8
+    start: '0:37.5'
+    end: '0:43.0'
+    note: Guardian News — 2022 아카데미 시상식 무대에서 윌 스미스가 크리스 록의 뺨을 때리고 돌아서는 장면
+  local: null
+meaning: 예상 못 한 선 넘기나 갑작스러운 일격을 뜻하는 짤
+explain: 2022년 3월 27일 제94회 아카데미 시상식에서 코미디언 크리스 록의 농담에 배우 윌 스미스가 무대로 올라가 뺨을 때린 생중계 장면이다. 곧바로 SNS에서 두 사람 자리에 서로 다른
+  대상을 써 넣는 템플릿으로 퍼졌다. 갑작스러운 현실 타격이나 예상 밖의 반격을 비유할 때 쓴다.
+meaning_en: The live 2022 Oscars moment when Will Smith slapped Chris Rock, widely used as an object-labeling meme
+  for sudden, unexpected hits.
+emotion:
+- 충격
+- 반격
+- 당황
+use_when:
+- 주말을 즐기려던 순간 월요일 업무가 들이닥쳤을 때
+- 가벼운 농담이 선을 넘어 분위기가 싸해졌을 때
+- 기대하던 계획이 예상 밖의 변수로 한 방에 깨졌을 때
+- 카드값 명세서나 성적표를 열자마자 현실 자각이 올 때
+use_when_en:
+- When Monday responsibilities suddenly hit a relaxing weekend
+- When a lighthearted joke crosses the line and kills the mood
+- When an unexpected twist ruins a careful plan in one shot
+- When opening your credit card bill or grade report hits hard
+avoid:
+- 실제 폭행 피해 상황을 웃음거리로 소비하는 콘텐츠
+- 상업 광고나 공모전에 방송 중계 화면을 무단 사용하는 경우
+avoid_en:
+- Making light of real-world assault victims
+- Using the broadcast clip in commercial ads or contests without license
+swap:
+  keep:
+  - 무대 위에서 갑작스럽게 날아드는 뺨 동작
+  - 두 사람 자리에 대상을 대비시키는 구도
+  change:
+  - 때리는 쪽과 맞는 쪽의 이름표
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 타격 순간(0:39.5)에 0.2초 정지하거나 텍스트를 붙여 넣으면 대비가 또렷해진다.
+  example:
+    situation: 행복하게 종강을 만끽하던 중 계절학기 개강 알림이 울렸을 때
+    text: 내 종강 / 계절학기
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2022-03
+risk:
+  level: high
+  note: 아카데미 시상식 생중계 영상이라 저작권은 방송사와 아카데미 측에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 윌 스미스
+  - 크리스 록
+  works:
+  - 제94회 아카데미 시상식
+  situations:
+  - 현실 타격
+  - 당황
+  - 선 넘음
+  - 갑자기
+  see:
+  - 시상식 무대
+  - 턱시도
+  - 뺨 때리기
+  topic:
+  - 영어권 밈
+  - 뉴스
+  - 표정 짤
+  from:
+  - 아카데미 시상식
+  find:
+  - 시상식 무대 싸대기
+  - 갑자기 뺨 맞는 짤
+  - 배트맨 싸대기 현실판
+  - Will Smith slap

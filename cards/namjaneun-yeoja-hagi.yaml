@@ -1,0 +1,103 @@
+id: namjaneun-yeoja-hagi
+name:
+  ko: 남자는 여자 하기 나름이에요
+  en: Men depend on how women treat them
+aliases:
+- 남자는 여자 하기 나름
+- 남자는요 여자 하기 나름이에요
+- 남편 퇴근 시간은요 여자 하기 나름이에요
+kind: line
+origin:
+  region: kr
+  source: 삼성전자 VTR 〈톱스타〉 TV 광고
+  year: 1989
+  who: 최진실(더빙 성우 권희덕)
+  line: 남자는 여자 하기 나름이에요
+  look: 남편이 좋아하는 축구 경기를 녹화해 둔 아내가 흐뭇하게 말하는 옛 광고
+  verified: web
+  src: http://weekly.cnbnews.com/news/articleView.html?idxno=130539
+  src2: https://namu.wiki/w/%EA%B6%8C%ED%9D%AC%EB%8D%95
+fetch:
+  query:
+  - 삼성 VTR 톱스타 남자는 여자 하기 나름이에요
+  urls: []
+  local: null
+meaning: 상대의 행동은 내 대처에 달렸다고 능청스럽게 말하는 옛 유행어
+explain: 1989년 삼성전자 VTR 〈톱스타〉 광고에서 나온 말이다. 배우 최진실이 나오고 성우 권희덕이 목소리를 맡았으며, '남자는 여자 하기 나름'으로 널리 알려졌다. 상대가 내가 하기에 따라
+  달라졌다고 능청스럽게 뽐낼 때 쓴다.
+meaning_en: A late-1980s Samsung VCR commercial catchphrase dubbed by voice actor Kwon Hee-deok for Choi Jin-sil,
+  quoted playfully about steering a partner's behavior.
+emotion:
+- 능청
+- 자신감
+- 추억
+- 장난
+use_when:
+- 늘 늦던 친구를 밥 약속에 딱 맞춰 나오게 했을 때
+- 삐친 연인의 기분을 간식 하나로 단번에 풀어 줬을 때
+- 무뚝뚝한 후배가 칭찬 한마디에 열심히 움직일 때
+- 귀찮아하던 가족을 주말 대청소에 끌어들였을 때
+use_when_en:
+- When you get a habitually late friend to show up on time with the right bait
+- When a single snack immediately cheers up your sulking partner
+- When one compliment gets a quiet junior working eagerly
+- When you finally persuade reluctant family members to join weekend cleaning
+avoid:
+- 성역할 고정관념을 진지하게 강요하는 맥락
+- 관계 갈등의 책임을 한쪽에만 돌리는 심각한 상담 상황
+avoid_en:
+- Seriously enforcing rigid gender roles
+- Blaming one partner alone in a genuine relationship conflict
+swap:
+  keep:
+  - '''○○은 △△ 하기 나름이에요'' 문장 틀'
+  change:
+  - 앞뒤의 두 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 옛날 감성을 살릴 때 짧은 자막으로 얹거나 앞뒤 단어만 바꿔 쓴다.
+  example:
+    situation: 좋아하는 간식을 꺼내자 삐져 있던 룸메가 바로 웃는 상황
+    text: 룸메는 내가 하기 나름이에요
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 옛 가전제품 TV 광고 영상과 음성이라 원본을 그대로 쓰면 저작권 문제가 생길 수 있고, 옛 성역할 인식이 담긴 문구라 말투에 주의해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 최진실
+  - 권희덕
+  works:
+  - 삼성 VTR 톱스타
+  situations:
+  - 설득
+  - 연애
+  - 능청
+  - 추억
+  see:
+  - 옛 TV 광고
+  - VTR
+  - 신혼집
+  topic:
+  - 광고
+  - 말투·대사
+  - 연애
+  from:
+  - 삼성전자 VTR
+  find:
+  - 최진실 VTR 광고
+  - 남편 퇴근 시간 광고
+  - 권희덕 광고 대사
+  - 1989 삼성전자 광고

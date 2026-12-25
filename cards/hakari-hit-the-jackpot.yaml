@@ -1,0 +1,150 @@
+id: hakari-hit-the-jackpot
+name:
+  ko: I Just Hit The Jackpot (하카리 댄스)
+  en: I Just Hit The Jackpot
+aliases:
+- 하카리 댄스
+- HIT THE JACKPOT
+- Hakari Dance
+- 나는 방금 잭팟을 터트렸어
+- HIT THE JACKPOT! (Hakari Dance)
+kind: sound
+origin:
+  region: global
+  source: 래퍼·유튜버 GameboyJones의 주술회전 팬곡 〈HIT THE JACKPOT! (Hakari Dance)〉
+  note: 하카리 킨지에서 영감을 받은 힙합 곡.
+  year: 2026
+  who: GameboyJones
+  line: I Just Hit The Jackpot
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/I%20Just%20Hit%20The%20Jackpot
+fetch:
+  query:
+  - GameboyJones HIT THE JACKPOT Hakari Dance
+  - 하카리 댄스 밈
+  - I Just Hit The Jackpot 밈
+  urls:
+  - url: https://www.youtube.com/watch?v=_rQiTC7woSg
+    start: '0:24.0'
+    end: '0:27.6'
+    note: GameboyJones(공식) — GameboyJones 본인 채널 'GameboyJones - HIT THE JACKPOT! [Official Music Video]'.
+  local: null
+meaning: 방금 대박 났다고 외치는 노래 구절
+explain: 래퍼 GameboyJones가 '주술회전'의 하카리를 소재로 만든 팬곡의 하이라이트로, 2026년 3월부터 퍼졌다. 상황을 적은 글과 함께 비꼬듯 쓰는 일이 많다. 뜻밖의 행운이 터졌거나
+  하찮은 이득에 들뜬 모습을 과장할 때 쓴다.
+meaning_en: The 'I just hit the jackpot' song clip for lucky (or petty) wins
+emotion:
+- 대박
+- 신남
+- 능청
+use_when:
+- 휴강 문자를 지하철 타기 직전에 받았을 때
+- 자판기에서 음료가 두 개 나왔을 때
+- 새 서버에 들어갔더니 나만 빼고 전부 초보일 때
+- 작년 패딩 주머니에서 오만 원이 나왔을 때
+use_when_en:
+- When the class-cancelled text arrives just before you board
+- When the vending machine drops two drinks
+- When you join a server where everyone else is a newbie
+- When you find 50,000 won in last year's coat
+avoid:
+- 음원·주술회전 저작권 위험이 커서 원본을 그대로 쓰기
+- 진짜 도박·복권 성공을 부추기는 용도
+- 가사 구절 외 노래 전체를 길게 틀기
+avoid_en:
+- Contest entries or ads (copyright)
+- Encouraging real gambling or lottery wins
+- Playing the whole song for long, beyond the one lyric line
+swap:
+  keep:
+  - I Just Hit The Jackpot 구절 타이밍
+  change:
+  - 상황 캡션
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: 결과가 확인되는 프레임에 맞춰 'I Just Hit The Jackpot' 구절 1~2초를 터뜨리고 몸을 흔든다. 음원은 인스타 앱 안의 것을 쓴다.
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-03
+risk:
+  level: high
+  note: 노래와 주술회전 원작 모두 저작권이 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - GameboyJones
+  - 하카리 킨지(주술회전 캐릭터)
+  - 아이언마우스(버튜버)
+  works:
+  - 주술회전
+  - Cry For Me(아이언마우스, 콜라보)
+  situations:
+  - 잭팟
+  - 대박
+  - 조롱
+  - 캡션
+  - 행운
+  - 도박
+  see:
+  - 애니 캐릭터
+  - 춤
+  - 클럽
+  topic:
+  - 애니·만화
+  - 노래
+  - 일본 밈
+  - 춤
+  from:
+  - 주술회전
+  find:
+  - 방금 대박 터졌다
+  - 잭팟 터진 노래
+  - 하카리 춤
+  - 주술회전 춤
+  - 대박 났을 때 노래
+  - 캡션 달아 조롱
+  - 잭팟 BGM
+  - 횡재한 순간
+variants:
+- text: 대상혁 하카리댄스 ㅋㅋㅋㅋㅋㅋㅋ
+  note: 디시 갤러리 글 제목, 이긴 선수에게 하카리 댄스를 붙인 영상 반응
+  src: https://gall.dcinside.com/mini/board/view/?id=supbangsong&no=5238823
+  best: true
+  text_en: The great Sang-hyeok doing the 하카리댄스 (Hakari dance) lololol
+  note_en: DC gallery title; reaction to a winner's Hakari edit
+- text: Mfs who genuinely don't even go to class when the teacher is absent
+  note: 하카리 춤 영상에 얹은 캡션
+  src: https://knowyourmeme.com/memes/i-just-hit-the-jackpot
+  note_en: Caption over a Hakari dance video
+- text: I Just Hit The Jackpot
+  note: 노래 절정 부분. 비꼬는 상황을 캡션으로 붙이는 경우가 많음
+  src: https://namu.wiki/w/I%20Just%20Hit%20The%20Jackpot
+  use: false
+- text: When I think I'm bad at the game but I join a server full of new players
+  note: 게임 상황 캡션 + 하카리 춤
+  src: https://knowyourmeme.com/memes/i-just-hit-the-jackpot
+  note_en: Game-situation caption + Hakari dance
+- text: POV Hakari hit the jackpot.
+  note: POV 형식 캡션
+  src: https://knowyourmeme.com/memes/i-just-hit-the-jackpot
+  note_en: POV-style caption
+- text: 히카리가 하카리 댄스 추는 짤 가져와
+  note: 디시 갤러리 글 제목, 이름이 비슷한 캐릭터에 춤을 입힌 짤을 찾음
+  src: https://gall.dcinside.com/board/view/?id=fantasy_new2&no=10241264
+  text_en: Bring me the image of Hikari doing the Hakari dance
+  note_en: DC gallery title; the dance on a similarly named character
+- text: 하카리 댄스 하나 넣어줬으면 감다살인데
+  note: 디시 갤러리 글 제목, 대박 터진 장면에 이 춤이 들어갔어야 한다는 말
+  src: https://gall.dcinside.com/mgallery/board/view/?id=enban&no=1485560
+  text_en: If they'd put in a Hakari dance, it would've been 감다살 (great instincts)
+  note_en: 'DC gallery title: the jackpot scene should''ve had this dance'

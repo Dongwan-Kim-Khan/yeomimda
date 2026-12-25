@@ -1,0 +1,138 @@
+id: igeo-je-emoji
+name:
+  ko: 이거 제 이모지야~
+  en: null
+aliases:
+- 이거 제 이모지야
+- 아이찡 자기소개
+- 아이찡 이모지
+- 미혼앤비혼 아이찡
+kind: format
+origin:
+  region: kr
+  source: 아이찡 자기소개 영상(인스타), A2O LITE 'NEON' AI 패러디
+  year: 2026
+  who: 아이찡
+  line: 안녕하세요, 아이찡입니다. 이거 제 이모지야~
+  look: null
+  verified: web
+  src: https://gogumafarm.kr/%eb%82%98-%ec%99%9c-%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c%ea%b0%80-%ec%98%81%ec%9b%90%ed%95%a0-%ea%b1%b0-%ea%b0%99%ec%a7%80-2026%eb%85%84-10%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8/
+fetch:
+  query:
+  - 이거 제 이모지야 아이찡
+  urls:
+  - url: https://www.instagram.com/reel/Degyrp0PL1Q/
+    start: null
+    end: null
+    note: Instagram(아이찡 자기소개 릴스) — 원본은 인스타 릴스라 유튜브에서 못 찾았고 로그인이 필요해 열어 보지 못함. A2O LITE 'NEON' 패러디 유행 뒤 멤버 아이찡의 자기소개가
+      밈이 됨(고구마팜 2026-10).
+  local: null
+meaning: 이모지 표정을 따라 하며 자기를 소개하는 말
+explain: 걸그룹 A2O LITE의 멤버 아이찡이 머리를 쓸어 넘기며 인사한 뒤 이모지 표정을 따라 한 자기소개에서 나왔다. 반말과 존댓말이 섞인 말투가 특징이다. 지금 내 상태나 매력을 이모지
+  하나로 보여 줄 때 쓴다.
+meaning_en: '''This is my emoji~'': introducing yourself by copying an emoji''s face, mixing casual and polite speech.'
+emotion:
+- 귀여움
+- 능청
+use_when:
+- 팀플 첫 모임에서 자기소개 대신 내 표정을 이모지로 보여 줄 때
+- 시험 전날 밤 퀭해진 얼굴이 해골 이모지와 똑같을 때
+- 알바 마감 직전에 녹아내린 표정을 친구에게 셀카로 보낼 때
+- 새로 가입한 동아리에서 첫인상을 귀엽게 남기고 싶을 때
+use_when_en:
+- When you introduce yourself at a first team meeting with an emoji face
+- When your face the night before an exam matches the skull emoji
+- When you send a friend your melted look just before closing shift
+- When you want a cute first impression at a new club
+avoid:
+- 원본 영상(아이찡)을 그대로 쓰기
+- 실존 크리에이터를 조롱하는 연출
+- 표정 없이 글자만 쓰기
+avoid_en:
+- Using the original video (by Aijjing) as is
+- Mocking the real creator
+- Text only, without the facial expression
+swap:
+  keep:
+  - 이모지 표정 따라 하기
+  change:
+  - 이모지
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 전체 화면 4초. 이모지 표정을 박에 맞춰 바꿔 가며 상태를 표현한다. 소리는 내 목소리. 원본 영상은 쓰지 않는다.
+  example:
+    situation: 새 학기 자기소개 릴스
+    text: 이거 제 이모지야~ 😵
+    situation_en: New-semester self-intro reel
+    text_en: This is my emoji~ 😵
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-10
+risk:
+  level: mid
+  note: 원본 영상은 그대로 쓰지 않도록 주의하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 아이찡(A2O LITE)
+  works:
+  - NEON(A2O LITE)
+  situations:
+  - 자기소개
+  - 이모지
+  - 표정 따라하기
+  - 애매한 말투
+  - 뱃살
+  - 브랜드 패러디
+  - 기분 표현
+  see:
+  - 이모지
+  - 표정
+  topic:
+  - 유튜버·스트리머
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 아이찡
+  find:
+  - 표정으로 소개
+  - 이모지 표정 따라하기
+  - 이거 제 이모지야
+  - 자기소개 밈
+  - 능청스러운 말투
+  - 귀여운 자기소개
+  - 기분을 표정으로
+variants:
+- text: '[수능 D-17] 이거 제 이모지야(정시파이터)'
+  note: 유튜브 영상 제목, 수능 앞둔 정시파이터 상황에 붙임
+  src: https://www.youtube.com/watch?v=k-D0K18ewVA
+  best: true
+  text_en: '[CSAT D-17] 이거 제 이모지야 (This is my emoji) (betting it all on the exam)'
+  note_en: YouTube title; a student relying on the CSAT score
+- text: 안녕하세요, 야쿠찡입니다
+  note: 야쿠르트 판매원이 원본을 패러디(입덕 포인트 '미소'를 제품명 '엑쏘'로 바꿈)
+  src: https://gogumafarm.kr/%eb%82%98-%ec%99%9c-%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c%ea%b0%80-%ec%98%81%ec%9b%90%ed%95%a0-%ea%b1%b0-%ea%b0%99%ec%a7%80-2026%eb%85%84-10%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8/
+  use: false
+- text: 이거 제 이모지야~
+  note: 자신의 뱃살과 닮은 이모지를 만들어 보여 준 크리에이터 사례
+  src: https://gogumafarm.kr/%eb%82%98-%ec%99%9c-%ec%9c%a0%ed%96%89-%eb%b0%88-%ec%86%8c%ea%b0%9c%ea%b0%80-%ec%98%81%ec%9b%90%ed%95%a0-%ea%b1%b0-%ea%b0%99%ec%a7%80-2026%eb%85%84-10%ec%9b%94-%ec%b5%9c%ec%8b%a0-%eb%b0%88-%eb%aa%a8/
+  use: false
+- text: 안녕~ 팀 코리아입니다! 이거 우리 팀 이모지야
+  note: 유튜브 영상 제목, 야구 국가대표팀 훈련 영상에 붙임
+  src: https://www.youtube.com/watch?v=lm5Lh-o-txY
+  text_en: Hi~ We're Team Korea! This is our team's emoji
+  note_en: YouTube title on a national baseball team training video
+- text: 이거 제 삼촌지야 ㅋㅋ
+  note: 디시 야구갤 글 본문(제목 이거 제 이모지야 ㅋㅋㅋ), 말장난으로 비틀기
+  src: https://gall.dcinside.com/board/view/?id=baseball_ab2&no=13225621
+  text_en: This is my 삼촌지 (uncle-ji) lol — pun on 이모지 (emoji / "auntie-ji")
+  note_en: DC Inside baseball board post body; a pun twist

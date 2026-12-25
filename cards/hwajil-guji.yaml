@@ -1,0 +1,113 @@
+id: hwajil-guji
+name:
+  ko: 화질구지
+  en: Potato quality (Hwajil-guji)
+aliases:
+- 화질구지네요
+- 화질구지 새
+- 음질구지
+kind: line
+origin:
+  region: kr
+  source: 네이버 지식iN 질문글
+  year: 2007
+  who: 답변자(지식iN 이용자)
+  line: 화질구지네요.
+  look: 형체를 알아보기 힘들 만큼 흐릿하고 깨진 새끼 새 사진 캡처
+  verified: web
+  src: https://namu.wiki/w/%ED%99%94%EC%A7%88%EA%B5%AC%EC%A7%80
+  src2: https://news.sbs.co.kr/news/endPage.do?news_id=N1003957750
+fetch:
+  query:
+  - 화질구지 지식인 원본
+  - 화질구지 딱새
+  urls: []
+  local: null
+meaning: 너무 흐리거나 깨져서 안 보이는 저화질 사진·영상
+explain: 2007년 네이버 지식iN에 흐린 새끼 딱새 사진과 함께 무슨 새냐는 질문이 올라오자 한 답변자가 띄어쓰기 없이 '화질구지네요.'(화질이 구리다)라고 달았다. 다른 이용자들이 이걸 새
+  이름으로 착각해 거짓 설명을 덧붙이면서 퍼졌다. 심하게 깨진 사진이나 흐릿한 캡처를 놀릴 때 쓴다.
+meaning_en: A Korean slang term for terribly blurry photo quality, born when a 2007 Naver Knowledge iN typo ('bad
+  quality') was mistaken for a rare bird's name.
+emotion:
+- 황당
+- 장난
+- 웃김
+use_when:
+- 단톡방에 친구가 몇 번씩 캡처해 깨진 짤을 올렸을 때
+- 어두운 공연장에서 줌을 끝까지 당겨 흔들린 직캠을 볼 때
+- 온라인 강의 화면 공유가 끊기며 글씨가 뭉개졌을 때
+- 옛날 폴더폰으로 찍은 흐릿한 졸업 사진을 꺼내 볼 때
+use_when_en:
+- When a friend drops a heavily re-compressed, blurry meme in the group chat
+- When watching a shaky, fully zoomed-in concert fancam
+- When an online lecture screen share drops to unreadable pixels
+- When looking back at blurry photos taken on an old flip phone
+avoid:
+- CCTV·사고 제보·실종자 찾기처럼 화질이 낮아도 중요한 정보 영상
+- 일반 질문자나 답변자의 아이디·신상을 노출하는 콘텐츠
+avoid_en:
+- Important low-res footage like CCTV, accident reports, or missing-person posts
+- Exposing the original Knowledge iN user's ID or personal details
+swap:
+  keep:
+  - 화질구지
+  - ~구지 변형
+  change:
+  - 화질을 음질·색감 등 다른 요소로 바꿈
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 저화질 사진 위에 굵은 자막으로 짧게 띄우고, 필요하면 살짝 줌인해 픽셀 깨짐을 강조한다.
+  example:
+    situation: 친구가 멀리서 찍은 고양이 사진이 온통 픽셀로 깨졌을 때
+    text: 무슨 품종인가요? 화질구지네요.
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 말 자체는 부담 없이 써도 되지만, 실제 지식iN 글 캡처 속 일반인 아이디는 가리는 게 좋아요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people: []
+  works:
+  - 네이버 지식iN
+  situations:
+  - 저화질
+  - 깨진 사진
+  - 흔들린 영상
+  - 오해
+  see:
+  - 흐릿한 사진
+  - 새 사진
+  - 지식iN 캡처
+  topic:
+  - 말투·대사
+  - 동물
+  from:
+  - 네이버 지식iN
+  find:
+  - 지식인 새 이름 오해
+  - 화질 나쁜 사진 밈
+  - 멸종위기 새 화질구지
+  - 깨진 캡처 놀릴 때
+variants:
+- text: 음질구지
+  note: 동영상·음원 음질이 나쁠 때 바꿔 쓰는 말
+  src: https://namu.wiki/w/%ED%99%94%EC%A7%88%EA%B5%AC%EC%A7%80
+  text_en: Eumjil-guji (bad audio quality)
+  note_en: Variant used for muffled or low-bitrate audio
+- text: 화질안구지
+  note: 반대로 화질이 좋을 때 쓰는 표현
+  src: https://namu.wiki/w/%ED%99%94%EC%A7%88%EA%B5%AC%EC%A7%80
+  text_en: Hwajil-anguji (not bad quality)
+  note_en: Opposite variant joking that image quality is actually sharp

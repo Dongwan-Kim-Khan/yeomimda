@@ -1,0 +1,103 @@
+id: ajura
+name:
+  ko: 아주라
+  en: Ajura (Give It to the Kid)
+aliases:
+- 사직 아주라
+- 아주라 문화
+kind: line
+origin:
+  region: kr
+  source: 롯데 자이언츠 사직 야구장 응원 문화
+  year: null
+  who: 야구장 관중
+  line: 아주라
+  look: 파울볼을 잡은 어른 주변으로 공을 달라고 외치는 관중석 풍경
+  verified: web
+  src: https://namu.wiki/w/%EC%95%84%EC%A3%BC%EB%9D%BC
+  src2: https://www.insight.co.kr/news/245990
+fetch:
+  query:
+  - 아주라
+  - 사직야구장 아주라
+  - 아주라 뜻
+  urls: []
+  local: null
+meaning: '''아이에게 줘라''를 뜻하는 사직 야구장 관중석 구호'
+explain: '''아이에게 줘라''라는 경상도 사투리로, 롯데 자이언츠 홈인 사직 야구장에서 어른이 파울볼이나 홈런볼을 잡으면 어린이에게 양보하라고 외치던 문화다. 본래 배려로 시작됐으나 강요 논란이
+  커졌고, 호의를 당연하게 요구하는 상황을 꼬집을 때 쓴다.'
+meaning_en: A Gyeongsang dialect chant meaning 'give it to the kid,' famously heard at Busan's Sajik Baseball Stadium
+  when adults catch foul or home run balls.
+emotion:
+- 풍자
+- 당황
+- 억지
+use_when:
+- 선의로 해 주려던 일을 상대가 당연하다는 듯 요구할 때
+- 어렵게 뽑은 한정판 굿즈를 주변에서 쉽게 내놓으라고 할 때
+- 내가 쟁취한 간식이나 경품을 나보다 어린 사람이 넘볼 때
+- 양보를 강요받는 눈치 싸움 상황을 농담으로 넘길 때
+use_when_en:
+- When someone demands a favor you were going to offer voluntarily
+- When people casually ask you to hand over a rare item you won
+- When someone younger eyes the snack or prize you earned
+- When joking about being pressured into giving something up
+avoid:
+- 실제 야구장 관중이나 어린이의 얼굴이 노출된 영상 조롱
+- 특정 지역 사람 전체를 싸잡아 비하하는 맥락
+avoid_en:
+- Mocking clips that expose real stadium spectators or children
+- Generalizing or insulting people from a specific region
+swap:
+  keep:
+  - 양보를 압박하는 짧은 구호 리듬
+  - 호의와 강요 사이의 아이러니
+  change:
+  - 뺏길 뻔한 물건이나 성과
+  - 주변에서 외치는 대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 공이나 물건을 손에 쥔 순간 주변에 글자를 반복해 띄우며 긴장감을 키운다.
+  example:
+    situation: 인형뽑기 열 번 만에 뽑은 인형을 동생이 쳐다볼 때
+    text: 아주라! 아주라!
+tts:
+  ok: true
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: 말 자체는 사투리 구호라 낮지만, 실제 관중이 찍힌 중계·직캠 영상을 쓸 때는 초상권과 방송사 저작권에 유의해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 양보 강요
+  - 야구장
+  - 호의
+  - 눈치
+  see:
+  - 야구장
+  - 파울볼
+  - 관중석
+  topic:
+  - 스포츠
+  - 말투·대사
+  from:
+  - 롯데 자이언츠
+  - 사직 야구장
+  find:
+  - 파울볼 애한테 주라
+  - 부산 야구장 공 양보
+  - 호의 강요 야구 용어
+  - 사직구장 구호

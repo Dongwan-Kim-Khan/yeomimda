@@ -1,0 +1,112 @@
+id: maeumi-eomneun-giga
+name:
+  ko: 사람의 마음이 없는 기가
+  en: Don't You Have a Human Heart? (Naoya)
+aliases:
+- 사람의 마음이라는게 없는 기가
+- 사람의 마음도 없는 기가
+- 사람의 마음이라던가 없는 기가
+- 사람의 마음 같은 것도 없는 기가
+- 사람의 마음 같은 것두 없는 기가
+- 人の心とかないんか
+kind: scene
+origin:
+  region: kr
+  source: 만화 〈주술회전〉(애니 사멸회유 편)
+  year: 2021
+  who: 젠인 나오야
+  line: 사람의 마음 같은 것두 없는 기가?
+  look: 젠인 나오야가 비꼬는 표정과 사투리 말투로 상대를 쏘아보며 따지는 얼굴 클로즈업
+  verified: checked
+  src: https://namu.wiki/w/%EC%A0%A0%EC%9D%B8%20%EB%82%98%EC%98%A4%EC%95%BC
+  src2: https://bbs.ruliweb.com/community/board/300143/read/77101537
+fetch:
+  query:
+  - 젠인 나오야 사람의 마음
+  - 人の心とかないんか
+  urls:
+  - url: https://www.youtube.com/watch?v=stqNqTlzpYs
+    start: '0:00.0'
+    end: '0:06.2'
+    note: 젠인 나오야 '人の心とかないんか？' 음성과 블루스크린 표정 편집 소스(0~2초는 제목 카드)
+  local: null
+meaning: 정작 본인도 매정하면서 남의 냉정함에 황당해하는 말
+explain: 만화 〈주술회전〉에서 젠인 나오야가 마키에게 던진 '人の心とかないんか？'에서 왔다. 정발본은 '인간다운 마음 같은 건 없는 거냐?', 넷플릭스 사투리 자막은 '사람의 마음 같은 것두 없는
+  기가?'로 옮겼다. 너무 매정하거나 가혹한 장면이나 장난을 봤을 때 쓴다.
+meaning_en: Naoya Zen'in's ironic Kyoto-dialect line from Jujutsu Kaisen, used to react with mock outrage whenever
+  someone does something cold-blooded or harsh.
+emotion:
+- 황당
+- 어이없음
+- 비꼼
+- 웃김
+use_when:
+- 팀플에서 발표 전날 밤 11시에 갑자기 자기 파트를 통째로 갈아엎자고 할 때
+- 배달비 아끼려다 친구 치킨 마지막 한 조각을 먼저 먹어 치웠을 때
+- 시험 끝나고 나서 교수가 '사실 범위 하나 더 있었다'고 공지할 때
+- 연인이 생일 선물을 기프티콘 하나로 끝내려고 할 때
+use_when_en:
+- When a teammate suggests redoing the whole deck at 11 p.m. the night before a presentation
+- When a friend eats the very last piece of chicken without asking
+- When a professor reveals an extra exam chapter right after you finish studying
+- When your partner hands you a single coffee coupon as a birthday gift
+avoid:
+- 실제 범죄 피해나 폭력 뉴스에 장난 짤로 붙이는 경우
+- 특정 지역 사투리를 조롱하는 맥락
+avoid_en:
+- Attaching it as a joke reaction to real crime or violent news
+- Using it to mock real-life regional dialects
+swap:
+  keep:
+  - 사투리 억양('~없는 기가?')
+  - 황당하다는 듯 빈정대는 표정
+  change:
+  - 매정하게 굴었던 대상이나 사건
+edit:
+  layout: hero
+  sec: 6.0
+  audio: original
+  note: 매정한 행동 직후 정적 0.3초를 주고 나오야 컷과 사투리 자막을 2초 띄운다.
+  example:
+    situation: 금요일 오후 5시 55분에 월요일 아침 보고서 시킨 팀장님
+    text: 사람의 마음 같은 것두 없는 기가?
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 만화·애니메이션 대사와 장면이라 저작권은 원작사와 제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 젠인 나오야
+  works:
+  - 주술회전
+  situations:
+  - 매정함
+  - 배신
+  - 황당
+  - 억울함
+  - 사투리
+  see:
+  - 투톤 머리 남자
+  - 빈정대는 얼굴
+  - 사투리 자막
+  topic:
+  - 애니·만화
+  - 말투·대사
+  from:
+  - 주술회전
+  find:
+  - 사투리로 사람의 마음 없냐고 묻는 애니 짤
+  - 젠인 나오야 대사 밈
+  - 나오야로이드 원본
+  - 인간다운 마음 같은 건

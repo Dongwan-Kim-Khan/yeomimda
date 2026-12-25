@@ -1,0 +1,140 @@
+id: rock-eyebrow
+name:
+  ko: 눈썹 올리는 드웨인 존슨
+  en: The Rock Eyebrow Raise
+aliases:
+- The Rock sus
+- The Rock's Eyebrow Raise
+- Sus Rock
+- The People's Eyebrow
+- The Rock Eyebrow
+- 락 눈썹 올리기
+kind: scene
+origin:
+  region: global
+  source: 드웨인 존슨 영상
+  year: 2021
+  who: 드웨인 존슨
+  line: null
+  look: 대머리 남자가 천천히 고개 돌리며 한쪽 눈썹을 올림, 붉은 톤
+  verified: checked
+  src: https://knowyourmeme.com/memes/the-rock-eyebrow-raise
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=EltoaN4U4Oc
+    start: '0:00.0'
+    end: '0:05.0'
+    note: 'Ultimus Entertainment — 14~16초는 2000년대 초 WWF 시절 눈썹. KYM: 제스처 자체는 WWE 시절부터, 밈 유행은 2021년 3월~(TikTok). 원본
+      인스타·TikTok은 못 찾아 3rd party 모음 사용.'
+  - url: https://media.giphy.com/media/ACZqfCpSGhG8h6HRV6/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: The Rock GIF'
+  local: null
+meaning: 수상해서 의심
+explain: 배우 드웨인 존슨이 천천히 고개를 돌리며 한쪽 눈썹을 올리는 영상 짤. 말이 수상해서 의심스러울 때 반응으로 쓴다.
+meaning_en: The Rock raising one eyebrow — suspicious doubt.
+emotion:
+- 의심
+- 수상
+use_when:
+- 말이 수상할 때 리액션
+- 친구가 시험 하나도 안 했는데 만점이라고 말할 때
+- 배달 앱 예상 시간이 도착 직전에 갑자기 30분 늘었을 때
+- 동생이 방에서 조용히 뭔가 숨기는 것 같을 때
+use_when_en:
+- Reacting when something sounds fishy
+- When a friend claims a perfect score without studying
+- When your delivery ETA suddenly jumps 30 minutes right before arrival
+- When your sibling is suspiciously quiet and hiding something
+avoid:
+- 실존 배우를 조롱하는 쪽으로 쓰기
+- 옛날 밈인데 새 밈처럼 소개하기
+- 천천히 돌아보는 동작을 잘라 쓰기
+avoid_en:
+- Mocking the real actor
+- Introducing this dated meme as a new one
+- Cutting off the slow head turn
+swap:
+  keep:
+  - 천천히 돌아보는 동작
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 수상한 말이 나온 직후 컷에 천천히 돌아보며 눈썹을 올리는 동작을 통째로. 원음 또는 무음, 박 첫머리에 시작.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 실제 사람이 나온 영상이에요. 놀림감으로 쓰지 않게 조심하세요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 드웨인 존슨(The Rock)
+  - DaBaby(2019 인스타 영상 상대)
+  - Jerma(Sus Jerma 필터 사례)
+  works:
+  - Vine Thud(효과음)
+  - Ice Ice Baby(바닐라 아이스, 2021-02-19 틱톡 영상 배경음)
+  - Among Us(sus 유행 맥락)
+  - 21st Century Humor
+  situations:
+  - 의심
+  - 수상함
+  - 추궁
+  - sus
+  - 반응 영상
+  - 불신
+  - 말이 안 맞음
+  see:
+  - 눈썹
+  - 대머리
+  - 남자
+  - 정색
+  topic:
+  - 표정 짤
+  - 영화
+  - 영어권 밈
+  find:
+  - 의심하는 표정
+  - 한쪽 눈썹 올리기
+  - 수상한데 하는 눈
+  - 대머리 아저씨
+  - 고개 돌려 쳐다봄
+  - 미심쩍은 눈빛
+  - 수상하다 짤
+variants:
+- text: 드웨인존슨 하면 눈썹 올리는거밖에 생각안남
+  note: 루리웹 유머 게시판 댓글, 드웨인 존슨 얘기에 눈썹 올리기부터 떠올림
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/59496406
+  best: true
+  text_en: When I think of Dwayne Johnson, all I recall is the eyebrow raise
+  note_en: Ruliweb humor board comment
+- text: Vine Thud 효과음을 붙인 눈썹 리액션
+  note: 'Know Your Meme About: 2021-03부터 인기, 2021-09 급증. ''suspect'' 영상에 반응으로 붙임'
+  src: https://knowyourmeme.com/memes/the-rock-eyebrow-raise
+  use: false
+- text: Sus Rock
+  note: 2021-03-25경 재업로드 때의 별칭(Among Us 'sus' 유행과 연결)
+  src: https://knowyourmeme.com/memes/the-rock-eyebrow-raise
+  use: false
+- text: The People's Eyebrow
+  note: 드웨인 존슨이 1998년 이후 자기 표정을 부르던 말
+  src: https://knowyourmeme.com/memes/the-rock-eyebrow-raise
+  use: false
+- text: 저렇게 눈썹 움직이는거 보니 프로레슬링 드웨인 존슨 같네!
+  note: 루리웹 유머 게시판 댓글, 한쪽 눈썹을 올리는 모습을 보고 더 락 눈썹에 빗댐
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/67063017
+  text_en: Moving the eyebrow like that, he looks like pro wrestler Dwayne Johnson!
+  note_en: Ruliweb humor board comment

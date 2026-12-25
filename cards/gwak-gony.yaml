@@ -1,0 +1,132 @@
+id: gwak-gony
+name:
+  ko: 고니를 아냐구요? 내가 본 타짜 중에 최고였어요
+  en: Gony was the best gambler I've seen
+aliases:
+- 고니를 아냐구요
+- 정마담 나레이션
+kind: line
+origin:
+  region: kr
+  source: 타짜 (영화)
+  year: 2006
+  who: 정 마담(김혜수) 나레이션 — 프롤로그와 엔딩에 두 번
+  line: 고니를 아냐구요? 내가 본 타짜 중에 최고였어요.
+  look: null
+  verified: checked
+  src: https://www.segye.com/newsView/20260709510190
+  src2: https://namu.wiki/w/%ED%83%80%EC%A7%9C%28%EC%98%81%ED%99%94%29/%EB%AA%85%EB%8C%80%EC%82%AC
+fetch:
+  query:
+  - 타짜 고니를 아냐구요
+  urls:
+  - url: https://www.youtube.com/watch?v=IdAhGb-ng0U
+    start: '0:21.3'
+    end: '0:30.3'
+    note: subs / high / 영화 타짜 '고니를 아냐구요? 내가 본 타짜 중에 최고였어요.' 장면 (음성 인식 확인)
+  local: null
+meaning: 누군가를 최고라고 치켜세움
+explain: 영화 〈타짜〉에서 정 마담이 프롤로그와 엔딩에 읊는 나레이션 '고니를 아냐구요? 내가 본 타짜 중에 최고였어요'. 누군가를 최고라고 치켜세워 소개할 때 쓴다.
+meaning_en: '''Do I know Gony? He was the best gambler I''ve ever seen'' — hyping someone up as the best.'
+emotion:
+- 찬사
+- 존경
+use_when:
+- 칭찬 소개 장면
+- 과 선배가 코딩 실력이 학교에서 제일이라고 소개될 때
+- 친구가 가장 요리 잘하는 사람을 극찬하며 소개할 때
+- 면접에서 지원자를 이번 기수 최고였다고 추천할 때
+use_when_en:
+- Scenes introducing someone with praise
+- When a senior is introduced as the best coder on campus
+- When a friend raves about the best cook they know
+- When you recommend a candidate as the best you've seen
+avoid:
+- 영화 원본 장면을 길게 쓰기
+- 상대를 비꼬는 어조로 쓰기(원래는 치켜세움)
+- 대사 순서를 바꾸기
+avoid_en:
+- Using the original movie scene for long
+- Using it in a sarcastic tone (it's originally praise)
+- Changing the order of the line
+swap:
+  keep:
+  - 대사
+  change:
+  - 고니→대상
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 누군가를 최고라고 소개하는 컷에 대사만 박에 맞춰. 소리 없음.
+  example:
+    situation: 족보 준 선배 소개
+    text: 선배를 아냐구요? 내가 본 선배 중에 최고였어요.
+    situation_en: Introducing the senior who gave me past exams
+    text_en: Do I know that senior? The best senior I've ever seen.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 영화 장면이라 저작권은 배급사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 정 마담(정예림)
+  - 김혜수
+  - 고니(조승우)
+  works:
+  - 타짜(2006)
+  situations:
+  - 극찬
+  - 최고
+  - 레전드 소개
+  - 프롤로그
+  - 나레이션
+  - 인물 소개
+  - 추천
+  see:
+  - 여자
+  - 도박장
+  - 카드
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 타짜
+  find:
+  - 최고였다고 치켜세움
+  - 고니 칭찬 나레이션
+  - 정마담 대사
+  - 내가 본 중 최고
+  - 영화 타짜 명대사
+  - 누구를 최고라고 할 때
+  - 극찬하는 말투
+variants:
+- text: 고니요? 제가 아는 새 중에 최고였어요
+  note: 새 '고니'가 나오는 쇼츠 제목에 정마담 대사를 비틀어 붙임
+  src: https://www.youtube.com/shorts/2sWoa0BfnZc
+  best: true
+  text_en: Goni (the swan)? It was the best bird I know
+  note_en: Shorts with a swan ('goni'), twisting Madam Jeong's line
+- text: 고니를 아냐구요? 내가 본 타짜 중에 최고예요.
+  note: 영화 프롤로그 나레이션 표기(현재형)
+  src: https://namu.wiki/w/%ED%83%80%EC%A7%9C%28%EC%98%81%ED%99%94%29/%EB%AA%85%EB%8C%80%EC%82%AC
+  use: false
+- text: 고니를 아냐구요? 내가 본 타짜 중에 최고였어요.
+  note: 영화 마지막 정 마담 대사(과거형)
+  src: https://namu.wiki/w/%ED%83%80%EC%A7%9C%28%EC%98%81%ED%99%94%29/%EB%AA%85%EB%8C%80%EC%82%AC
+  use: false
+- text: 고니를 아냐구요? 제가 아는 찜중 최고였어요.
+  note: 대전 맛집 소개 쇼츠 제목 — 음식 칭찬에 대사 틀을 씀
+  src: https://www.youtube.com/shorts/6FFbwupTqLU
+  text_en: Do I know Gony? It was the best braised dish I've ever had.
+  note_en: Daejeon restaurant Shorts title; the line used as food praise

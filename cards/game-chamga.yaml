@@ -1,0 +1,111 @@
+id: game-chamga
+name:
+  ko: 게임에 참가를 원하십니까?
+  en: '"Do you wish to take part in the game?" (Squid Game)'
+aliases:
+- 오징어 게임 참가를 원하십니까
+- 오징어 게임 전화 안내 음성
+- 기훈 명함 전화
+- 오징어 게임 공항 전화
+kind: scene
+origin:
+  region: kr
+  source: 오징어 게임 (넷플릭스) 시즌 1 9화
+  year: 2021
+  who: 성기훈(이정재 분)과 안내 음성
+  line: 게임에 참가를 원하십니까?
+  look: 빨간 머리에 정장 차림의 남자가 공항 탑승 통로에 서서 전화기로 안내 음성을 듣는 뒷모습
+  verified: checked
+  src: https://www.mt.co.kr/opinion/2021/10/26/2021102413171954519
+  src2: http://www.kihoilbo.co.kr/news/articleView.html?idxno=952143
+fetch:
+  query:
+  - 게임에 참가를 원하십니까
+  urls:
+  - url: https://www.youtube.com/watch?v=qaj7m1EBFYQ
+    start: '1:03.0'
+    end: '1:04.9'
+    note: 9화 공항 탑승 통로에서 빨간 머리 성기훈이 전화로 안내 음성을 듣는 장면
+  local: null
+meaning: 위험하지만 솔깃한 제안 앞의 마지막 확인
+explain: 넷플릭스 〈오징어 게임〉에서 명함에 적힌 번호로 전화하면 나오는 안내 음성의 첫 마디. 1화 어두운 방에서도, 9화 공항에서도 성기훈이 이 말을 듣는다. 위험하지만 솔깃한 제안 앞에서
+  마지막으로 의사를 물을 때 쓴다.
+meaning_en: The automated voice that answers the number on the card in Squid Game, used for a tempting but risky
+  offer you are about to accept.
+emotion:
+- 긴장
+- 유혹
+- 웃김
+use_when:
+- 새벽 2시에 치킨 배달 앱을 열었을 때
+- 결제 직전 장바구니에 마음에 드는 옷이 가득할 때
+- 조별 과제에서 조장을 맡을지 마지막으로 물어볼 때
+- 마감 하루 전 밤샘 코딩 스터디 모집 글을 봤을 때
+use_when_en:
+- When you open a delivery app at 2 a.m.
+- When your cart is full of clothes you love right before checkout
+- When someone asks one last time if you'll be the group leader
+- When you see a recruiting post for an all-nighter study session the day before the deadline
+avoid:
+- 실제로 도박·사채·불법 대출을 권하는 광고
+- 빚 때문에 힘든 사람을 놀리는 글
+- 광고·공모전에 드라마 장면 그대로 쓰기
+avoid_en:
+- Ads that actually promote gambling or illegal loans
+- Posts mocking someone struggling with debt
+- Using the drama clip as is in ads or contests
+swap:
+  keep:
+  - 차분한 안내 음성 톤
+  - 전화기를 든 뒷모습
+  change:
+  - 제안하는 일
+edit:
+  layout: hero
+  sec: 2.0
+  audio: original
+  note: 2초쯤, 원래 소리 그대로. 앞에 솔깃한 화면을 먼저 보여 준다.
+  example:
+    situation: 새벽 2시에 배달 앱을 켠 순간
+    text: 게임에 참가를 원하십니까?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: '2021'
+risk:
+  level: high
+  note: 드라마 장면이라 저작권은 넷플릭스와 제작사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 이정재
+  works:
+  - 오징어 게임
+  situations:
+  - 위험한 제안
+  - 유혹
+  - 마지막 확인
+  - 결제 직전
+  see:
+  - 빨간 머리
+  - 정장 뒷모습
+  - 공항 통로
+  - 전화기
+  topic:
+  - 드라마
+  - 말투·대사
+  from:
+  - 오징어 게임
+  find:
+  - 빨간 머리 남자 공항에서 전화하는 장면
+  - 참가하시겠습니까 안내 음성
+  - 오징어 게임 전화 목소리
+  - 오징어 게임 마지막 화 공항
+  - 명함 번호로 전화하는 오징어 게임

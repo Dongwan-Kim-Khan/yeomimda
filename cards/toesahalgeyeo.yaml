@@ -1,0 +1,134 @@
+id: toesahalgeyeo
+name:
+  ko: 퇴사할게여
+  en: null
+aliases:
+- 퇴사할게여 (Narr. 기안84)
+- 사직서 공유의 건
+- 퇴사할게여 챌린지
+- I'm gonna TOESA
+kind: sound
+origin:
+  region: kr
+  source: (여자)아이들 소연 첫 솔로 정규 '끝내주는 인생' 타이틀곡 '퇴사할게여'(2026-09-07)
+  note: 뮤직비디오에는 사무실에서 그만둔다고 알린 뒤 소금을 뿌리고 스쿠터로 떠나는 장면이 나오며, 내레이션은 기안84가 맡았다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/265
+  src2: https://namu.wiki/w/%ED%87%B4%EC%82%AC%ED%95%A0%EA%B2%8C%EC%97%AC
+fetch:
+  query:
+  - 퇴사할게여
+  urls:
+  - url: https://www.youtube.com/watch?v=7mDDM0eBWR0
+    start: '0:07.0'
+    end: '0:23.5'
+    note: i-dle (아이들)(공식) — i-dle 공식 채널 '소연 (SOYEON) 퇴사할게여 (Narr. 기안84) Official Music Video'.
+  local: null
+meaning: 장난스럽게 그만두겠다고 선언하는 노래 밈
+explain: 아이들 소연이 2026년 9월 낸 솔로곡 '퇴사할게여'가 직장인의 호응을 얻으며 퍼졌다. 사직서를 사내 공지처럼 꾸며 공유하는 챌린지도 나왔다. 비장한 결심 없이 회사나 귀찮은 일에서
+  벗어나고 싶은 마음을 툭 던질 때 쓴다.
+meaning_en: '''I''m quitting~'', (G)I-DLE Soyeon''s solo song, hit #1 on office workers'' relatability and spread
+  as a resignation challenge and quitting meme.'
+emotion:
+- 해방
+- 직장인 공감
+use_when:
+- 월요일 아침 출근길에 그만두는 상상을 할 때
+- 큰 프로젝트가 끝나자 사직서를 던지고 싶을 때
+- 팀플에서 손 떼고 싶다고 농담할 때
+- 알바 마지막 날 해방감이 터질 때
+use_when_en:
+- Daydreaming about quitting on the Monday commute
+- Wanting to resign the moment a big project ends
+- Joking that you're quitting the team assignment
+- Feeling free on the last day of a part-time job
+avoid:
+- 곡 원본을 길게 깔기(음원 저작권)
+- 가사를 자막에 옮겨 적기
+- 실제 퇴사·해고 당사자를 놀리는 쪽으로 쓰기
+avoid_en:
+- Playing the original song for long (music copyright)
+- Copying the lyrics into captions
+- Using it to tease people who really quit or got fired
+swap:
+  keep: []
+  change: []
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: '''○○ 사직서 공유의 건''이라는 공문 화면을 먼저 띄우고, 노래가 터지는 순간 가방 메고 나가는 컷으로 바꾼다.'
+tts:
+  ok: false
+  read: null
+era:
+  status: now
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-9
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 전소연
+  - 기안84
+  - 이영지
+  - 최예나
+  - 스윙스
+  - 이상미(익스)
+  works:
+  - 끝내주는 인생(정규 1집)
+  - (여자)아이들
+  - 잘 부탁드립니다(익스, 도입부 오마주 원곡)
+  - 라디오 스타
+  situations:
+  - 퇴사
+  - 출근
+  - 월요일
+  - 팀플
+  - 직장인
+  - 귀찮은 일 탈출
+  - 사직서
+  - 추석 이직
+  see:
+  - 가수
+  topic:
+  - 노래
+  - 회사
+  - 아이돌
+  from:
+  - 여자아이들
+  - 라디오스타
+  find:
+  - 퇴사 노래
+  - 사직서 쓰는 노래
+  - 직장인 공감 노래
+  - 회사 그만두는 노래
+  - 퇴사 챌린지
+  - 사직서 공유
+  - 직장인 노래
+  - 퇴사 선언
+variants:
+- text: 다음주 월요일에 입사하는데 퇴사할게여 노래가 참 좋네 아 안돼!
+  note: 디시 자취 갤러리, 입사 앞두고
+  text_en: I start a new job next Monday and the 'I quit' song is so good, oh no!
+  note_en: DC solo-living gallery, right before starting a job
+  src: https://gall.dcinside.com/board/view/?id=slife&no=805811
+  best: true
+- text: 헐 실시간 이화여대 퇴사할게여 떼창 중
+  note: 디시 글 제목, 대학 공연 떼창
+  text_en: OMG, Ewha is singing 'I quit' all together right now
+  note_en: DC post title, a campus concert singalong
+  src: https://gall.dcinside.com/mgallery/board/view/?id=gaon&no=10444391
+- text: '[SY컴퍼니] ○○○ 사직서 공유의 건'
+  note: 챌린지 영상 제목 형식. 이영지·소희·스윙스 등이 이 틀로 참여
+  src: https://namu.wiki/w/%ED%87%B4%EC%82%AC%ED%95%A0%EA%B2%8C%EC%97%AC
+  use: false

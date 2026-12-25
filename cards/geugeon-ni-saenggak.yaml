@@ -1,0 +1,150 @@
+id: geugeon-ni-saenggak
+name:
+  ko: 그건~ 니 생각이고~
+  en: That's just what you think
+aliases:
+- 디스박
+- 정말 미스테리합니다
+kind: line
+origin:
+  region: kr
+  source: 개그콘서트 봉숭아 학당 (KBS)
+  year: 2008
+  who: 박영진
+  line: 그건~ 니 생각이고~ / 정말~ 미스테리합니다~
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EB%B0%95%EC%98%81%EC%A7%84
+  src2: null
+fetch:
+  query:
+  - 그건 니 생각이고 박영진 개콘
+  urls:
+  - url: https://www.youtube.com/watch?v=Re7pm7prVmI
+    start: null
+    end: null
+    note: 'KBS COMEDY: 크큭티비(공식) — ''080601 447회 개그콘서트 박대박 박성광, 박영진''(381초). 박영진 코너 클립이며 해당 대사 시각은 못 잡음.'
+  local: null
+meaning: 상대 말을 무시하고 자기 생각대로 하는 말
+explain: 개그콘서트 봉숭아 학당에서 박영진이 한 말 '그건~ 니 생각이고~'. 상대 의견을 무시하고 내 마음대로 할 때 쓴다.
+meaning_en: '''That''s just what you think~'' — brushing off what someone says and doing it your way.'
+emotion:
+- 무시
+- 익살
+use_when:
+- 남의 의견 무시 자막
+- 팀플에서 내 의견을 다들 대놓고 무시할 때
+- 동생이 잔소리하는데 흘려듣고 내 맘대로 할 때
+- 누가 틀렸다고 해도 끝까지 내 방식을 고집할 때
+use_when_en:
+- Captions for ignoring others' opinions
+- When everyone openly ignores your idea in a group project
+- When your sibling nags and you do whatever you want anyway
+- When you stick to your way even after being told it's wrong
+avoid:
+- 방송 원본 장면을 길게 쓰기(저작권)
+- 진짜 의견을 무시하는 갑질로 읽히게 쓰기
+- 옛날 개그인데 요즘 유행처럼 쓰기
+avoid_en:
+- Using a long original broadcast scene (copyright)
+- Using it so it reads as bullying that ignores a real opinion
+- Using it as if it were a current trend
+swap:
+  keep:
+  - 늘어지는 말투
+  change:
+  - 상황
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 남의 의견을 무시하는 컷에 늘어지는 말투 문구를 박에 맞춰. 소리 없음.
+  example:
+    situation: '교수님: 시험 쉬울 거예요'
+    text: 그건~ 니 생각이고~
+    situation_en: 'Professor: the exam will be easy'
+    text_en: That's~ just what you think~
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 방송 영상과 자막의 저작권은 방송사에 있어요. 쓰더라도 짧게만 인용하세요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - 박영진
+  - 허경환
+  - 이수근
+  works:
+  - 개그콘서트 봉숭아 학당(엑스파일 요원)
+  - 개그콘서트 집중토론/두분토론(남하당)
+  - 민상토론
+  situations:
+  - 꼰대
+  - 독설
+  - 트집
+  - 딴지
+  - 반박
+  - 내 생각 아님
+  - 의견 차이
+  see:
+  - 남자
+  - 정장
+  - 개그맨
+  topic:
+  - 코미디
+  - 예능
+  - 말투·대사
+  from:
+  - 개그콘서트
+  - 봉숭아학당
+  find:
+  - 그건 네 생각이고
+  - 상대 말 무시하기
+  - 내 마음대로 하겠다
+  - 미스테리 말투
+  - 개콘 대사
+  - 남의 말 안 듣는 사람
+  - 정말 미스테리합니다
+  - 디스하는 말
+variants:
+- text: 봉숭아학당 입학성공?? 그건 니 생각이고 ㅋ
+  note: 네이트판 글 제목(2008년, 유행 당시)
+  src: https://pann.nate.com/talk/119976471
+  best: true
+  text_en: Got into 봉숭아학당 (a comedy sketch)?? 그건 니 생각이고 (that's just what you think) lol
+  note_en: Nate Pann post title (2008, when it was trending)
+- text: 그걸~ 아는 사람이 그래?
+  note: 박영진의 대표 대사 중 하나
+  src: https://namu.wiki/w/%EB%B0%95%EC%98%81%EC%A7%84
+  use: false
+- text: 소~는 누가 키울 거야, 소~는~?
+  note: 두분토론 남하당 대표 시절 유행어
+  src: https://namu.wiki/w/%EB%B0%95%EC%98%81%EC%A7%84
+  use: false
+- text: 남자의 XX을(를) 매도하지 마!
+  note: 두분토론에서 히트한 대사
+  src: https://namu.wiki/w/%EB%B0%95%EC%98%81%EC%A7%84
+  use: false
+- text: 정말(정마알) 미스테리합니다
+  note: '봉숭아 학당 엑스파일 요원 캐릭터(2010~) 마무리 대사: 엉뚱한 트집을 잡고 말함'
+  src: https://namu.wiki/w/%EB%B0%95%EC%98%81%EC%A7%84
+  use: false
+- text: 그건 니 생각이고 라고 답변들을 듯
+  note: 루리웹 유머 게시판 댓글. 상대가 말을 안 들을 거라는 뜻으로
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/77694504
+  text_en: They'll probably answer '그건 니 생각이고 (that's just what you think)'
+  note_en: 'Ruliweb humor board comment: the other side won''t listen'
+- text: '???: 그건 니 생각이고'
+  note: 루리웹 유머 게시판 글 제목. 남의 지적을 무시하는 쪽의 대사로 붙임
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/77694416
+  text_en: '???: 그건 니 생각이고 (that''s just what you think)'
+  note_en: Ruliweb humor board title; said by one ignoring criticism

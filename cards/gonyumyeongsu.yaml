@@ -1,0 +1,150 @@
+id: gonyumyeongsu
+name:
+  ko: 고유명수 (맨 먼저 박명수)
+  en: Go-yu-myeong-su
+aliases:
+- 맨 먼저 박명수
+- 제일 먼저 박명수
+- 고유명사 맨 먼저 박명수
+kind: line
+origin:
+  region: kr
+  source: 무한도전 (MBC) 김연아 특집(2007-09-22) 자막, 이후 여러 편
+  year: 2007
+  who: 유재석
+  line: 자 그럼 맨 먼저! 우리 (고유명수) 박명수씨!
+  look: '''무한도전 고유명사: 맨 먼저 박명수'' 자막'
+  verified: checked
+  src: https://namu.wiki/w/%EA%B3%A0%EC%9C%A0%EB%AA%85%EC%88%98
+fetch:
+  query:
+  - 무한도전 고유명수 맨 먼저 박명수
+  - 하나의 고유명사잖아요 무한도전
+  urls:
+  - url: https://www.youtube.com/watch?v=lKKYGcTWlK4
+    start: '3:50.3'
+    end: '3:54.6'
+    note: 올끌 (All of MBClassic)(공식) — 무한도전 국민 여동생 김연아 특집(2007-09-22) 유재석 '자 우리 무한도전에 고유명수 박명수씨' 장면 (2:25.1-2:30.8에는
+      '맨 처음 그건 고유명사 아닙니까' 언급)
+  local: null
+meaning: 제일 먼저 시키는 사람 = 박명수. 하나의 고유명사잖아요
+explain: 〈무한도전〉 김연아 특집 자막에서 나온 말로, '맨 먼저' 나서는 사람은 박명수라는 뜻의 말장난. 가장 먼저 지목당하는 사람을 말할 때 쓴다.
+meaning_en: 'A pun: the person told to go first is always Park Myung-soo, so his name is a ''proper noun'' (goyu-myeongsa)
+  for it.'
+emotion:
+- 억울
+- 체념
+- 웃김
+use_when:
+- 첫 번째로 시키거나 당하는 사람
+- 실험 대상 먼저 보내기
+- 조별발표에서 항상 첫 번째로 지목받는 사람이 나일 때
+- 회식 때 맨 먼저 건배사를 해야 할 때
+- 가위바위보도 안 했는데 내가 심부름 가는 게 정해졌을 때
+use_when_en:
+- The first one to be picked or to suffer
+- Sending the test subject in first
+- When you're always picked first for the group presentation
+- When you must give the first toast at the company dinner
+- When it's decided you'll run the errand without even a coin toss
+avoid:
+- MBC 영상을 길게 쓰기(저작권)
+- 박명수를 조롱하는 연출
+- 맨 먼저 + 이름 패턴이 아닌 일반 자막으로 쓰기
+avoid_en:
+- Using long MBC footage (copyright)
+- Staging that mocks Park Myung-soo
+- Using it as a normal caption without the 'go first + name' pattern
+swap:
+  keep:
+  - 맨 먼저 + 이름 패턴
+  change:
+  - 이름
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 제일 먼저 시키거나 당하는 컷에 '맨 먼저 + 이름' 문구를 박에 맞춰. 소리 없음.
+  example:
+    situation: 조별 발표 순서 정할 때
+    text: 자 그럼 맨 먼저! 우리 조장님!
+    situation_en: Deciding the group presentation order
+    text_en: Okay then, first up! Our team leader!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 자막과 대사 문구는 괜찮지만, 영상 원본의 저작권은 방송사에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 유재석
+  - 박명수
+  works:
+  - 무한도전
+  - 무한도전 국민 여동생 김연아 특집(2007.9.22 자막)
+  situations:
+  - 첫 순서
+  - 시범
+  - 떠넘기기
+  - 시키기
+  - 행동대장
+  - 억울함
+  - 회사 회의
+  - 조별과제
+  see:
+  - 남자
+  - 자막
+  topic:
+  - 예능
+  - 코미디
+  - 말투·대사
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 제일 먼저 시키는 사람
+  - 맨 먼저 박명수
+  - 무도 자막
+  - 박명수 이름 자막
+  - 첫 번째로 지목
+  - 제일 먼저 나서는 사람
+  - 박명수 소개
+  - 예능 고유명사 드립
+variants:
+- text: 항상 건강하세요 고유명수 선생님
+  note: 디시 보드게임 갤 연말 어워드 글, 박명수 사진 캡션
+  src: https://gall.dcinside.com/mgallery/board/view/?id=bulemarble&no=626475
+  best: true
+  text_en: Always stay healthy, Mr. 고유명수 (always-first Park Myung-soo)
+  note_en: DC Inside board-game year-end awards post, photo caption
+- text: 자 그럼 맨 먼저! 우리 (고유명수) 박명수씨!
+  note: 유재석이 박명수를 첫 순서로 부르는 멘트
+  src: https://namu.wiki/w/%EA%B3%A0%EC%9C%A0%EB%AA%85%EC%88%98
+  use: false
+- text: 제일 먼저 박명수 씨
+  note: 억지 밈 개그로 반복된 호명
+  src: https://namu.wiki/w/%EA%B3%A0%EC%9C%A0%EB%AA%85%EC%88%98
+  use: false
+- text: 하나의 고유명사잖아요. 고유명수 박명수 씨
+  note: 박명수가 왜 자기만 시키냐고 할 때 유재석의 답
+  src: https://namu.wiki/w/%EA%B3%A0%EC%9C%A0%EB%AA%85%EC%88%98
+  use: false
+- text: 다음은 유재석 씨
+  note: '베리에이션: 박명수가 가끔 하는 반대 대사'
+  src: https://namu.wiki/w/%EA%B3%A0%EC%9C%A0%EB%AA%85%EC%88%98
+  use: false
+- text: 미나미가 뭐든 리부쨩의 고유명수 고유미나미가 된 것처럼 먼저 해보고 알려주면서
+  note: 디시 케이팝 갤 글, 늘 먼저 해 보는 멤버를 '고유명수'에 빗댐
+  src: https://gall.dcinside.com/mgallery/board/view/?id=kpopcontent&no=254873
+  text_en: Like Minami became Ribu-chan's 고유명수 (the one who goes first), trying things first and telling her
+  note_en: DC K-pop gallery post on a member who always goes first

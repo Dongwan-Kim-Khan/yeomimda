@@ -1,0 +1,142 @@
+id: why-are-you-running
+name:
+  ko: 왜 도망가
+  en: Why Are You Running?
+aliases:
+- Why Are You Running?
+- Don't Run Challenge
+- Why Are You Running (Remix)
+kind: scene
+origin:
+  region: global
+  source: 나이지리아 영화 〈Pretty Liars 1〉 장면
+  year: 2016
+  who: null
+  line: Why are you running? WHY ARE YOU RUNNING?
+  look: 정장 남자가 도망가는 사람에게 연달아 외침
+  verified: checked
+  src: https://knowyourmeme.com/memes/why-are-you-running
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=7xIgMczQUOw
+    start: '0:54.8'
+    end: '1:01.5'
+    note: 자막에서 0:55와 0:58에 'why are you running'이 반복됨. 나이지리아 영화(Nollywood) 〈Pretty Liars 1〉의 장면이며 화면에 'REAL ROLEY'
+      로고가 보임(Know Your Meme).
+  - url: https://media.giphy.com/media/600M0ra9vX95ZvjaKI/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Angry Man Yelling GIF'
+  local: null
+meaning: 찔려서 도망가는 사람을 몰아세움
+explain: 나이지리아 영화 〈Pretty Liars 1〉에서 정장 남자가 도망가는 사람에게 'Why are you running?' 하고 연달아 외치는 장면. 찔려서 도망가는 사람을 몰아세울 때
+  쓴다.
+meaning_en: Cornering someone who runs because they feel guilty.
+emotion:
+- 추궁
+- 웃김
+use_when:
+- 질문만 했는데 피하는 사람
+- 질문만 했는데 갑자기 자리를 뜨는 친구를 볼 때
+- 출석 확인하려 하자 슬금슬금 나가는 사람을 볼 때
+- 누가 먹었냐고 묻자 도망가는 동생에게 소리칠 때
+use_when_en:
+- Someone dodging when you only asked a question
+- When you ask a simple question and a friend suddenly bolts
+- When someone slips out as you start checking attendance
+- When you shout at a sibling who flees after you ask who ate it
+avoid:
+- 실존 인물 영상을 길게 쓰기
+- 실제 도망자·피해자를 몰아세우는 쪽으로 쓰기
+- 옛날 밈인데 새 밈처럼 소개하기
+avoid_en:
+- Long use of the real person's video
+- Cornering real runaways or victims
+- Introducing this dated meme as a new one
+swap:
+  keep:
+  - 반복 외침
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 질문만 했는데 피하는 컷에 반복 외침을 원음으로 짧게 인용하고 컷 박에 맞춘다. 릴스 전용.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 실제 사람이 나온 영상이에요. 놀림감으로 쓰지 않게 조심하세요.
+examples: []
+updated: '2026-12-22'
+labels:
+  people:
+  - DJ Eddy Beatz(리믹스 곡)
+  - Syrmor(Ugandan Knuckles 영상)
+  works:
+  - Pretty Liars 1(나이지리아 영화, 2010)
+  - Ugandan Knuckles
+  - Vine
+  - VR Chat
+  situations:
+  - 도망
+  - 추궁
+  - 돈 빌려놓고 도망
+  - 따라가며 외침
+  - 과장된 연기
+  - 코미디 상황
+  see:
+  - 정장
+  - 남자
+  - 달리기
+  topic:
+  - 영화
+  - 효과음
+  - 영어권 밈
+  find:
+  - 왜 도망가
+  - 찔려서 도망
+  - 도망가는 사람 외침
+  - 몰아세우는 소리
+  - 나이지리아 영화
+  - 소리 지르는 정장
+  - 도망가면 안 돼
+  - 뒤쫓는 소리
+variants:
+- text: Stray Cat; Me wanting to pet it; Why are you running?
+  note: imgflip 짤 글자, 도망가는 길고양이와 쓰다듬고 싶은 나
+  src: https://imgflip.com/i/44k7iz
+  best: true
+  note_en: 'imgflip text: fleeing stray cat vs me wanting to pet it'
+- text: Why are you running? WHY ARE YOU RUNNING?
+  note: 'Know Your Meme About: 영화 속 남자가 차에서 내려 외치는 대사, 여러 Vine 리믹스'
+  src: https://knowyourmeme.com/memes/why-are-you-running
+  use: false
+- text: Ugandan Knuckles 무리가 도망치는 플레이어를 쫓으며 반복하는 구호
+  note: 2018-01-01 YouTuber Syrmor 영상 등
+  src: https://knowyourmeme.com/memes/why-are-you-running
+  use: false
+- text: Don't Run Challenge(아프리카 댄스 풍 틱톡 챌린지)
+  note: 'Know Your Meme Dance Challenge: 2020-04-22 TikToker ineskaney가 DJ Eddy Beatz 리믹스 곡으로 시작'
+  src: https://knowyourmeme.com/memes/why-are-you-running
+  use: false
+- text: 나루토와 합성
+  note: 2018-02 YouTuber Dyllon Freeman 영상
+  src: https://knowyourmeme.com/memes/why-are-you-running
+  use: false
+- text: me on my first night in minecraft; zombies and creepers; “Why are you running?!”
+  note: imgflip 짤 글자, 마인크래프트 첫날 밤 몬스터에게 쫓기는 상황
+  src: https://imgflip.com/i/9xgc2o
+  note_en: 'imgflip text: chased by mobs on Minecraft''s first night'
+- text: 'ME:(GETS SPOTTED HIDING BEHIND A TREE IN A CEMETERY); PEOPLE WHO SAW ME:'
+  note: imgflip 짤 글자, 들켜서 도망치는 나를 본 사람들이 대사를 외침
+  src: https://imgflip.com/i/5i76hs
+  note_en: 'imgflip text: onlookers shout the line as I flee, caught'

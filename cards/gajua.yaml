@@ -1,0 +1,154 @@
+id: gajua
+name:
+  ko: 가즈아
+  en: Gajua
+aliases:
+- GAZUA
+- 가즈아~
+kind: line
+origin:
+  region: kr
+  source: 비트코인 갤러리·암호화폐 열풍(원래 스포츠 도박·주식방 응원)
+  year: 2017
+  who: 커뮤니티
+  line: 가즈아
+  look: '''가자''를 길게 늘인 발음, 주로 ''OO 가즈아~~'''
+  verified: web
+  src: https://namu.wiki/w/%EA%B0%80%EC%A6%88%EC%95%84
+fetch:
+  query:
+  - 가즈아 유행어 2017
+  urls: []
+  local: null
+meaning: 바라는 결과를 비는 '가자'의 늘임말
+explain: '''가자''를 길게 늘인 말이다. 스포츠 도박이나 주식방에서 쓰던 응원이 2017년 하반기 암호화폐 열풍을 타고 널리 퍼졌다. 내 팀이나 내 종목처럼 잘되길 비는 일 뒤에 붙여 기세를
+  올릴 때 쓴다.'
+meaning_en: '''Let''s gooo!'' — a stretched ''gaja'' cheered to will a good outcome, popularized by the 2017 crypto
+  boom.'
+emotion:
+- 기대
+- 응원
+use_when:
+- 수강 신청 버튼을 누르기 1초 전에 손가락을 풀 때
+- 발표 순서 사다리에서 내 줄이 맨 뒤로 가길 빌 때
+- 퇴근 5분 전 마지막 메일을 보내며 외칠 때
+- 인형 뽑기 집게가 인형을 물고 올라올 때
+use_when_en:
+- When you flex your finger one second before course registration
+- When you pray the draw puts you last to present
+- When you send the last email five minutes before clocking out
+- When the claw machine actually lifts the plush
+avoid:
+- 투자 권유로 읽히게 쓰기(오르길 바라는 그래프·코인·주식)
+- 진짜 손실을 본 사람을 놀리기
+- 늘임 발음 없이 평범하게 읽기
+avoid_en:
+- Wording that reads as investment advice (rising charts, coins, stocks)
+- Teasing people who really lost money
+- Reading it plainly without the drawn-out sound
+swap:
+  keep:
+  - '''~가즈아'' 늘임 발음'
+  change:
+  - OO 자리
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 오르길 바라는 결과 직전 컷에 '~가즈아' 문구를 박에 맞춰. 소리 없음. 투자 조언처럼 보이지 않게 대상을 바꿔 쓴다.
+  example:
+    situation: 성적 공개 5분 전
+    text: A+ 가즈아
+    situation_en: 5 minutes before grades come out
+    text_en: A+ 가즈아 (let's gooo)
+tts:
+  ok: true
+  read: '**가즈아**~~!'
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 보겸(오해된 유래설)
+  works:
+  - 비트코인 갤러리
+  - 토토 갤러리
+  - 영화 바람(경상도 억양 유래 언급)
+  - 영화 루시 왜곡짤
+  - 어반 딕셔너리
+  - '''가즈아'' 앱(Team BambooSpear)'
+  situations:
+  - 코인
+  - 주식
+  - 도박
+  - 떡상 기원
+  - 응원
+  - 주문
+  - 파이팅
+  topic:
+  - 경제·주식
+  - 줄임말·신조어
+  - 인터넷 문화
+  from:
+  - 비트코인 갤러리
+  find:
+  - 오르길 바랄 때
+  - 코인 오르라고 외칠 때
+  - 가자 길게 늘인 말
+  - 응원하는 말
+  - 가즈아 뒤에 붙이는 말
+  - 대박 기원
+  - 간절히 바랄 때
+  - 도박 응원 외침
+variants:
+- text: 헬스장 가즈아~~
+  note: 운동하러 가는 영상 제목
+  src: https://www.youtube.com/watch?v=RR7qW4wMFJ0
+  best: true
+  text_en: To the gym, 가즈아 (let's gooo)~~
+  note_en: title of a going-to-work-out video
+- text: OO 가즈아~~ (내가 건 팀/산 주식이 오르길 비는 응원)
+  note: 스포츠 도박·주식 토론방에서 쓰이던 원형
+  src: https://namu.wiki/w/%EA%B0%80%EC%A6%88%EC%95%84
+  use: false
+- text: 만원 가보즈아~
+  note: 2016년 코인원 채팅방 트레이더 닉네임 '가즈아'의 말투
+  src: https://namu.wiki/w/%EA%B0%80%EC%A6%88%EC%95%84
+  use: false
+- text: To the moon (투더문)
+  note: 해외 암호화폐 커뮤니티의 비슷한 표현
+  src: https://namu.wiki/w/%EA%B0%80%EC%A6%88%EC%95%84
+  use: false
+- text: 경의중앙선 가좌역
+  note: 발음이 비슷해 나온 패러디
+  src: https://namu.wiki/w/%EA%B0%80%EC%A6%88%EC%95%84
+  use: false
+- text: 2026 월드컵 대한민국 우승 가즈아🇰🇷
+  note: 월드컵 응원 쇼츠 제목
+  src: https://www.youtube.com/watch?v=jcRevdYcaE0
+  text_en: Korea to win the 2026 World Cup, 가즈아 (let's gooo)🇰🇷
+  note_en: World Cup cheering Shorts title
+- text: 우동투어 가즈아
+  note: 맛집 투어 영상 제목
+  src: https://www.youtube.com/watch?v=w_E2sSJ-9U8
+  text_en: Udon tour, 가즈아 (let's gooo)
+  note_en: Food tour video title
+- text: 2027 김영웅 3할 30홈런 치고 골글 가즈아
+  note: 야구 선수 응원 글 제목(디시 삼성 갤)
+  src: https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19603510
+  text_en: '2027: Kim Young-woong hits .300 with 30 homers, Golden Glove 가즈아 (let''s go)'
+  note_en: Baseball cheer post title (DC Inside Samsung board)
+- text: 40달러가즈아
+  note: 주가가 오르길 비는 글 제목(디시 주식 갤)
+  src: https://gall.dcinside.com/mgallery/board/view/?id=asts&no=3358
+  text_en: To 40 dollars, 가즈아 (let's gooo)
+  note_en: DC stock gallery title hoping the price rises

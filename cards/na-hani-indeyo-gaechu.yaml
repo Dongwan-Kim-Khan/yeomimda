@@ -1,0 +1,149 @@
+id: na-hani-indeyo-gaechu
+name:
+  ko: 나 하니인데 개추 눌렀다 / 하니는 그런 말투 안 써요
+  en: I'm Hanni and I upvoted — Hanni doesn't talk like that
+aliases:
+- 나 XX인데 개추 눌렀다
+- XX는 그런 말투 안 써요
+- 나 @@인데 얘 XX 맞음
+- 개추 눌렀다 밈
+- 나 @@인데 얘 XX 맞음 ㅇㅇ
+- 본인이 XX면 개추
+kind: format
+origin:
+  region: kr
+  source: 디시인사이드 꾸준글 → 유튜브 하니 영상 댓글(뉴진스 하니 팬 댓글)
+  year: null
+  who: 댓글 이용자들 (하니 팬 댓글에서 시작)
+  line: 나 하니인데 개추 눌렀다 → 하니는 그런 말투 안 써요
+  look: '유튜브 댓글 캡처 형식: ''본인이 ○○면 개추'' 류 댓글 아래에 ''나 ○○인데 개추 눌렀다''가 달리고, 그 아래 ''○○는 그런 말투 안 써요''가 달리는 3단 구조.'
+  verified: web
+  src: https://namu.wiki/w/%EB%82%98%20XX%EC%9D%B8%EB%8D%B0%20%EA%B0%9C%EC%B6%94%20%EB%88%8C%EB%A0%80%EB%8B%A4
+  src2: https://m.blog.naver.com/ccocco1120/223371637924
+fetch:
+  query:
+  - 나 하니인데 개추 눌렀다
+  - 하니는 그런 말투 안 써요
+  urls: []
+  local: null
+meaning: 본인인 척한 댓글을 말투로 잡아내는 주고받기
+explain: 뉴진스 하니 팬 영상에 '나 하니인데 개추 눌렀다'는 댓글이 달리자, '하니는 그런 말투 안 써요'라는 답이 붙어 퍼졌다. 디시의 추천 말투가 들통난 셈이다. 누가 다른 사람인 척할 때
+  쓴다.
+meaning_en: '"I''m Hanni and I upvoted" / "Hanni doesn''t talk like that" — catching an impersonator by their tone.'
+emotion:
+- 웃김
+- 간파
+- 능청
+use_when:
+- 동생이 엄마 휴대폰으로 '용돈 올려 줄게'라고 보낼 때
+- 친구 계정으로 온 메시지가 갑자기 존댓말일 때
+- 강아지 계정 글에 사람 말투가 너무 진하게 묻어날 때
+- AI가 쓴 사과문을 친구가 자기가 쓴 척할 때
+use_when_en:
+- When your sibling texts from Mom's phone promising more allowance
+- When a friend's account suddenly turns formal
+- When the dog's account sounds far too human
+- When a friend passes off an AI apology as their own
+avoid:
+- 실제 인물을 사칭해 오해를 부르는 용도
+avoid_en:
+- Impersonating a real person in a way that misleads people
+swap:
+  keep:
+  - 3단 구조(사칭 → 말투 지적)
+  change:
+  - XX 자리(사람·캐릭터)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 댓글 모양 칸 두 개를 차례로 띄운다. 이름은 내 친구나 만든 캐릭터로 바꾼다.
+  example:
+    situation: AI 답변 캡처
+    text: 나 교수님인데 A+ 줬다 / 교수님은 그런 말투 안 써요
+    situation_en: Screenshot of an AI reply
+    text_en: '''Prof here, gave you an A+'' / ''That''s not how profs talk'''
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: mid
+  note: 실제 연예인 이름과 사진을 쓰면 초상과 상표 문제가 생길 수 있어요. 가상 인물이나 내 캐릭터로 바꿔 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 하니
+  - 뉴진스
+  - 하니(NewJeans)
+  - 민지(NewJeans)
+  - 다니엘(NewJeans)
+  - 신우석(감독)
+  works:
+  - 디시인사이드
+  - 유튜브 댓글
+  - NewJeans
+  situations:
+  - 사칭
+  - 댓글
+  - 말투
+  - 티키타카
+  - 간파
+  - 사칭 드립
+  - 유튜브 대댓글
+  - 덕질
+  - 스포츠 드립
+  - 무맥락 개그
+  see:
+  - 댓글
+  topic:
+  - 아이돌
+  - 덕질
+  from:
+  - 뉴진스
+  - 디시인사이드
+  find:
+  - 사칭 댓글
+  - 댓글 캡처
+  - 말투 지적
+  - 그런 말투 안 써요
+  - 팬인 척 댓글
+  - 유튜브 댓글 놀림
+  - 본인 인증 댓글
+  - 개추 댓글
+variants:
+- text: 나 @@인데 얘 XX 맞음 ㅇㅇ
+  note: 나무위키가 소개한 세 번째 형태
+  src: https://namu.wiki/w/%EB%82%98%20XX%EC%9D%B8%EB%8D%B0%20%EA%B0%9C%EC%B6%94%20%EB%88%8C%EB%A0%80%EB%8B%A4
+  use: false
+- text: 나 하니인데 개추 눌렀다 / 하니는 그런 말투 안 써요
+  note: 유튜브 댓글에서 일반인까지 퍼진 대표 원본 티키타카.
+  src: https://namu.wiki/w/%EB%82%98%20XX%EC%9D%B8%EB%8D%B0%20%EA%B0%9C%EC%B6%94%20%EB%88%8C%EB%A0%80%EB%8B%A4
+  use: false
+- text: 본인이 티라노사우루스면 개추 / 본인 트리케라톱스라서 비추 누름
+  note: 디시인사이드 꾸준글 유형의 무맥락 만담 티키타카 예시.
+  src: https://namu.wiki/w/%EB%82%98%20XX%EC%9D%B8%EB%8D%B0%20%EA%B0%9C%EC%B6%94%20%EB%88%8C%EB%A0%80%EB%8B%A4
+  text_en: Upvote if you're a T. rex / I'm a Triceratops so I downvoted
+  note_en: Example of DC Inside's no-context back-and-forth posts
+- text: 나 수원 사는 박병호인데 선상수비 잘 한다.
+  note: 야구 팬덤에서 선수 사칭으로 쓰이는 변형.
+  src: https://namu.wiki/w/%EB%82%98%20XX%EC%9D%B8%EB%8D%B0%20%EA%B0%9C%EC%B6%94%20%EB%88%8C%EB%A0%80%EB%8B%A4
+  text_en: I'm Park Byung-ho, living in Suwon, and I'm good at defending the line.
+  note_en: baseball fandom variant impersonating a player
+- text: 나 마산 사는 손아섭인데 병살 안 친다.
+  note: 야구 팬덤에서 선수 사칭으로 쓰이는 변형.
+  src: https://namu.wiki/w/%EB%82%98%20XX%EC%9D%B8%EB%8D%B0%20%EA%B0%9C%EC%B6%94%20%EB%88%8C%EB%A0%80%EB%8B%A4
+  text_en: I'm Son Ah-seop who lives in Masan, and I don't hit into double plays.
+  note_en: Variant in baseball fandom, impersonating a player
+- text: 나 다니엘인데 좋아요 눌렀다
+  note: 뉴진스 민지가 라이브에서 개추를 좋아요로 순화해 언급한 변형.
+  src: https://namu.wiki/w/%EB%82%98%20XX%EC%9D%B8%EB%8D%B0%20%EA%B0%9C%EC%B6%94%20%EB%88%8C%EB%A0%80%EB%8B%A4
+  best: true
+  text_en: I'm Danielle and I hit like
+  note_en: 'Variant: NewJeans'' Minji softened ''개추'' to ''like'' on a live'

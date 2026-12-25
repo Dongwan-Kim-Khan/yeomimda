@@ -1,0 +1,112 @@
+id: did-you-say-potential
+name:
+  ko: 포텐셜 맨
+  en: Potential Man (Did you say potential?)
+aliases:
+- Potential Man
+- Meet Potential Man
+- Did you say potential?
+kind: image
+origin:
+  region: global
+  source: X(트위터) 〈주술회전〉 후시구로 메구미 풍자 짤('Meet Potential Man')
+  year: 2023
+  who: 후시구로 메구미
+  line: Did you say POTENTIAL?
+  look: 후시구로 메구미를 슈퍼맨 몸에 합성하고 '잠재력' 근거를 줄줄이 적어 놓은 짤
+  verified: web
+  src: https://knowyourmeme.com/memes/meet-potential-man
+  src2: https://sportskeeda.com/anime/megumi-s-potential-man-allegations-return-viral-jujutsu-kaisen-x-invincible-war-fanart
+fetch:
+  query:
+  - Did you say potential meme
+  - Meet Potential Man Megumi
+  urls: []
+  local: null
+meaning: 실적은 없는데 잠재력만 띄우는 대상을 비꼬는 짤
+explain: 2023년 11월 X에서 〈주술회전〉의 후시구로 메구미를 'Meet Potential Man!'이라 부르며, 실적 없이 '잠재력'만 치켜세워진다고 놀린 합성 짤에서 퍼진 해외 밈이다.
+  'Did you say POTENTIAL?'이라는 반응 짤도 있다. 기대치만 큰 캐릭터나 선수를 놀릴 때 쓴다.
+meaning_en: A Jujutsu Kaisen slander reaction meme mocking characters, players, or projects hyped purely on 'potential'
+  instead of actual results.
+emotion:
+- 조롱
+- 비꼼
+- 웃김
+- 허탈
+use_when:
+- 매 시즌 '내년엔 터진다'고만 말하는 축구·야구 유망주 이야기가 나올 때
+- 출시 전부터 '역대급 갓겜 잠재력'이라더니 또 연기된 게임을 볼 때
+- 회의 때마다 '큰 그림이 있다'고만 하고 결과물은 없는 조원을 볼 때
+- 애니 팬덤에서 활약은 적은데 설정만 거창한 캐릭터를 쉴드칠 때
+use_when_en:
+- When sports fans keep calling the same struggling prospect 'ready to break out next year'
+- When an overhyped game gets delayed again despite promises of 'massive potential'
+- When a group member keeps pitching big ideas with zero finished slides
+- When anime fans defend an underperforming character purely on lore hype
+avoid:
+- 진지하게 성장 중인 학생이나 신입을 공개적으로 깎아내리는 자리
+- 광고·공모전에 애니메이션 캐릭터 이미지 그대로 쓰기
+avoid_en:
+- Publicly belittling real students or newcomers who are genuinely learning
+- Using the copyrighted anime character image directly in ads or contests
+swap:
+  keep:
+  - '''POTENTIAL''을 대문자로 강조한 질문 말투'
+  - 기대치와 실제 성과 사이의 간극
+  change:
+  - 대상 캐릭터·인물 얼굴
+  - '''potential'' 자리의 유행 단어'
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 상대가 '잠재력'·'가능성'을 꺼낸 직후 정지 짤로 1.5초 컷 삽입한다. 저음 붐 효과음과 어울린다.
+  example:
+    situation: '친구: 다음 학기엔 진짜 4.5 받을 포텐셜 있어'
+    text: Did you say POTENTIAL?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2023-11
+risk:
+  level: mid
+  note: 해외 커뮤니티 2차 합성 짤이지만 원본 캐릭터 저작권은 〈주술회전〉 제작사에 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 후시구로 메구미
+  works:
+  - 주술회전
+  situations:
+  - 비꼼
+  - 거품
+  - 과대평가
+  - 게임
+  - 스포츠
+  see:
+  - 캐릭터 얼굴 클로즈업
+  - 빛나는 파란 글씨
+  - 반응 짤
+  topic:
+  - 영어권 밈
+  - 애니·만화
+  - 표정 짤
+  from:
+  - 주술회전
+  find:
+  - 잠재력이라고 했어 짤
+  - 포텐셜 맨 밈
+  - 거품 캐릭터 놀리는 해외 짤
+  - 메구미 슈퍼맨 합성 짤
+variants:
+- text: Meet Potential Man!
+  note: 2023년 11월 X 원본 합성 짤 문구
+  src: https://knowyourmeme.com/memes/meet-potential-man
+  text_en: Meet Potential Man!
+  note_en: Original November 2023 X macro caption

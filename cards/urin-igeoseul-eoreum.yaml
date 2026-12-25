@@ -1,0 +1,135 @@
+id: urin-igeoseul-eoreum
+name:
+  ko: 우린 이것을 얼음이라 부르기로 약속했어요
+  en: We agreed to call this 'ice'
+aliases:
+- 우리는 이걸 ○○라 부르기로 약속했어요
+- 삼다수바
+- 사회적 약속 드립
+- 사회적 합의 드립
+- 사회적 약속
+- ~라고 하기로 했어요
+kind: line
+origin:
+  region: kr
+  source: 트위치 스트리머 선바 발언(2020)
+  year: 2020
+  who: 선바
+  line: 우린 이것을 얼음이라 부르기로 약속했어요
+  look: 캡처·자막, 'XX를 ○○라 부르기로 약속했어요' 문형 합성
+  verified: checked
+  src: https://namu.wiki/w/%EC%9A%B0%EB%A6%B0%20%EC%9D%B4%EA%B2%83%EC%9D%84%20%EC%96%BC%EC%9D%8C%EC%9D%B4%EB%9D%BC%20%EB%B6%80%EB%A5%B4%EA%B8%B0%EB%A1%9C%20%EC%95%BD%EC%86%8D%ED%96%88%EC%96%B4%EC%9A%94
+  src2: null
+fetch:
+  query:
+  - 우린 이것을 얼음이라 부르기로 약속했어요
+  - 선바 삼다수바
+  urls:
+  - url: https://www.youtube.com/watch?v=jqg9TNH9bO8
+    start: '0:08.0'
+    end: '0:30.0'
+    note: SUNBA선바(공식) — SUNBA선바 채널 601초(2020-07-17) '우린 이것을 얼음이라 부르기로 약속했어요' — 제목이 문구와 같은 선바 본인 영상(삼다수 얼음 이야기).
+  local: null
+meaning: 멋대로 이름 붙인 사람에게 선 긋는 말
+explain: 2020년 스트리머 선바가 삼다수를 얼린 막대를 '삼다수바'라 부른다는 말에 그건 얼음이라고 하기로 했다고 받아친 데서 왔다. 뻔한 걸 엉뚱한 이름으로 부르는 사람에게 상식을 짚어 줄
+  때 쓴다.
+meaning_en: Telling someone we already have a proper word for that
+emotion:
+- 정리
+- 어이없음
+use_when:
+- 친구가 디카페인 얼음물 같은 커피를 커피라고 우길 때
+- 동생이 라면에 물 많이 넣고 수프라고 부를 때
+- 룸메이트가 의자에 쌓은 옷더미를 옷장이라고 할 때
+- 팀원이 낮잠 두 시간을 재충전 회의라고 부를 때
+use_when_en:
+- When a friend calls decaf ice water coffee
+- When your sibling calls watery ramen soup
+- When your roommate calls a chair of clothes a closet
+- When a teammate calls a two-hour nap a recharge meeting
+avoid:
+- 선바 방송 원본을 공모전·광고 영상에 그대로 쓰기(저작권)
+- 진짜 잘못된 용어를 정당화하는 데 쓰기
+- 문형('우린 ○○를 ○○라 부르기로 약속했어요')을 깨기
+avoid_en:
+- Using Sunba's original stream in contest entries or ads
+- Justifying terms that are actually wrong
+- Breaking the pattern ('We agreed to call ○○ ○○')
+swap:
+  keep:
+  - '''우린 ○○를 ○○라 부르기로 약속했어요'' 문형'
+  change:
+  - 대상 낱말
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 엉뚱한 낱말 고집 컷에 한 줄로 올린다.
+  example:
+    situation: 친구가 떡볶이를 '빨간 파스타'라 부름
+    text: 우린 이것을 떡볶이라 부르기로 약속했어요
+    situation_en: A friend calls tteokbokki 'red pasta'
+    text_en: We agreed to call this tteokbokki
+tts:
+  ok: true
+  read: 우린 / ○○를 / **○○라** / 부르기로 / 약속했어요~
+era:
+  status: steady
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: 선바 방송 원본을 쓰면 방송 저작권 문제가 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 선바
+  works:
+  - 트위치
+  situations:
+  - 말장난
+  - 이름 붙이기
+  - 상식 밖
+  - 자기 기준
+  - 우기기
+  - 사회적 약속
+  - 언어
+  - 강조
+  see:
+  - 얼음
+  topic:
+  - 유튜버·스트리머
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - 트위치
+  find:
+  - 이걸 얼음이라 부름
+  - 혼자 정한 기준
+  - 상식 밖 단어
+  - 약속했어요 문장
+  - 이상한 정의
+  - 이름 붙이는 말
+  - 기준 맘대로
+  - 자막 합성 문장
+variants:
+- text: 우린 이것을 XX이라 부르기로 약속했어요. 그것이 사회적 약속이에요(이니까요).
+  note: 기본형 문장으로 정립됨
+  src: https://namu.wiki/w/%EC%9A%B0%EB%A6%B0%20%EC%9D%B4%EA%B2%83%EC%9D%84%20%EC%96%BC%EC%9D%8C%EC%9D%B4%EB%9D%BC%20%EB%B6%80%EB%A5%B4%EA%B8%B0%EB%A1%9C%20%EC%95%BD%EC%86%8D%ED%96%88%EC%96%B4%EC%9A%94
+  use: false
+- text: 자꾸 룰을 무시하지 마세요! 이 세상에 살면서 지구의 룰을 무시하지 마세요! 이건 파야!
+  note: 같은 시청자의 파·우유 아이스바 글을 보고 선바가 한 반응
+  src: https://namu.wiki/w/%EC%9A%B0%EB%A6%B0%20%EC%9D%B4%EA%B2%83%EC%9D%84%20%EC%96%BC%EC%9D%8C%EC%9D%B4%EB%9D%BC%20%EB%B6%80%EB%A5%B4%EA%B8%B0%EB%A1%9C%20%EC%95%BD%EC%86%8D%ED%96%88%EC%96%B4%EC%9A%94
+  use: false
+- text: 이걸 디카페인 커피라고 부르면 곤란해요. 우리는 이걸 얼음물이라고 하기로 했어요. 그게 사회적 약속이라가지고.
+  note: 2022-01-15 방송에서 선바 본인이 카페인 없는 디카페인 커피를 보고 한 말
+  src: https://namu.wiki/w/%EC%9A%B0%EB%A6%B0%20%EC%9D%B4%EA%B2%83%EC%9D%84%20%EC%96%BC%EC%9D%8C%EC%9D%B4%EB%9D%BC%20%EB%B6%80%EB%A5%B4%EA%B8%B0%EB%A1%9C%20%EC%95%BD%EC%86%8D%ED%96%88%EC%96%B4%EC%9A%94
+  best: true
+  text_en: You can't call this decaf coffee. We agreed to call it ice water — it's a social contract.
+  note_en: Streamer Sunba on seeing decaf coffee (2022-01-15 stream)
+- text: ~라고 하기로 했어요
+  note: 2023년경부터 의미가 희석되어 그냥 하고 싶은 말을 강조할 때 쓰는 줄임 형태
+  src: https://namu.wiki/w/%EC%9A%B0%EB%A6%B0%20%EC%9D%B4%EA%B2%83%EC%9D%84%20%EC%96%BC%EC%9D%8C%EC%9D%B4%EB%9D%BC%20%EB%B6%80%EB%A5%B4%EA%B8%B0%EB%A1%9C%20%EC%95%BD%EC%86%8D%ED%96%88%EC%96%B4%EC%9A%94
+  use: false

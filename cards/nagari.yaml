@@ -1,0 +1,108 @@
+id: nagari
+name:
+  ko: 이러면 완전히 나가린데
+  en: Well, this is totally a bust... (New World)
+aliases:
+- 하아 이러면 완전히 나가린데
+- 신세계 최민식 나가리
+- 나가리 최민식
+- 신세계 낚시터 마지막 대사
+kind: scene
+origin:
+  region: kr
+  source: 신세계 (영화) 강 과장 마지막 장면
+  year: 2013
+  who: 강 과장(최민식 분)
+  line: 하아... 이러면 완전히 나가린데...
+  look: 어두운 창고 의자에 앉은 중년 남자가 천장 쪽을 올려다보며 한숨 쉬듯 말하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EA%B0%95%ED%98%95%EC%B2%A0(%EC%8B%A0%EC%84%B8%EA%B3%84)
+  src2: https://www.youtube.com/watch?v=TYfh2Z3Hf5A
+fetch:
+  query:
+  - 신세계 이러면 완전히 나가린데
+  urls:
+  - url: https://www.youtube.com/watch?v=TYfh2Z3Hf5A
+    start: '0:35.4'
+    end: '0:38.1'
+    note: 의자에 앉은 강 과장이 '이러면 완전히 나가린데' 하고 중얼거리는 장면
+  local: null
+meaning: 모든 계획이 틀어졌다고 체념하며 내뱉는 한숨
+explain: 영화 〈신세계〉(2013)에서 경찰 강 과장(최민식)이 한숨을 쉬며 남긴 마지막 말이다. '나가리'는 일이 틀어져 없던 일이 됐다는 뜻으로 쓰는 말로, 계획이 통째로 어그러진 것을 알아차린
+  순간의 체념이 담겼다. 일이 완전히 꼬였을 때 쓴다.
+meaning_en: A resigned sigh when you realize a plan has fallen apart completely.
+emotion:
+- 체념
+- 허탈
+- 웃김
+use_when:
+- 팀플 발표 10분 전에 발표 자료 파일이 날아갔을 때
+- 수강신청 시간에 서버가 터지고 원하던 과목이 다 마감됐을 때
+- 여행 당일 아침에 비행기가 결항됐다는 문자를 받았을 때
+- 모임 장소를 예약했는데 날짜를 잘못 잡은 걸 알았을 때
+use_when_en:
+- When your presentation file vanishes ten minutes before the talk
+- When course registration crashes and every class you wanted is full
+- When you get a text that your flight is cancelled on the morning of the trip
+- When you realize you booked the wrong date for the group dinner
+avoid:
+- 실제 사고나 죽음을 다루는 영상
+- 광고·공모전에 원본 장면 그대로 쓰기
+avoid_en:
+- Videos about real accidents or deaths
+- Using the original movie scene as-is in ads or contests
+swap:
+  keep:
+  - 힘 빠진 한숨 섞인 말투
+  - '''완전히''를 강조하는 억양'
+  change:
+  - 망한 이유
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 3초쯤, 원래 소리 그대로. 망하는 순간을 1초 먼저 보여 주고 한숨이 나오게 한다.
+  example:
+    situation: 발표 10분 전에 자료 파일이 날아갔을 때
+    text: 이러면 완전히 나가린데
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 제작사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 최민식
+  works:
+  - 신세계
+  situations:
+  - 체념
+  - 망함
+  - 계획 실패
+  - 허탈
+  see:
+  - 어두운 창고
+  - 의자
+  - 중년 남자
+  - 한숨
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 신세계
+  find:
+  - 최민식 의자에 앉아 한숨
+  - 나가리 짤
+  - 완전히 나가린데
+  - 신세계 최민식 마지막 대사
+  - 망했다 영화 대사

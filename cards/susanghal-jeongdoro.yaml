@@ -1,0 +1,119 @@
+id: susanghal-jeongdoro
+name:
+  ko: 수상할 정도로 돈이 많은 퍼리
+  en: Suspiciously Wealthy Furry
+aliases:
+- 수상할 정도로 돈이 많은
+- 수돈많퍼
+- 수상할 정도로 ○○한 ○○
+kind: image
+origin:
+  region: global
+  source: 트위터 작가 Kastry(@Kastry_)의 만화 (2020-03-06)
+  year: 2020
+  who: Kastry 원작 캐릭터
+  line: 수상할 정도로 돈이 많은 퍼리
+  look: 돈다발을 든 수인(퍼리) 캐릭터 그림
+  verified: web
+  src: https://namu.wiki/w/%EC%88%98%EC%83%81%ED%95%A0%20%EC%A0%95%EB%8F%84%EB%A1%9C%20%EB%8F%88%EC%9D%B4%20%EB%A7%8E%EC%9D%80%20%ED%8D%BC%EB%A6%AC
+  src2: https://knowyourmeme.com/memes/suspiciously-wealthy-furry-%EC%88%98%EC%83%81%ED%95%A0-%EC%A0%95%EB%8F%84%EB%A1%9C-%EB%8F%88%EC%9D%B4-%EB%A7%8E%EC%9D%80-%ED%8D%BC%EB%A6%AC
+fetch:
+  query:
+  - 수상할 정도로 돈이 많은 퍼리
+  - Suspiciously Wealthy Furry
+  urls: []
+  local: null
+meaning: 왜인지 모르게 취미에 엄청난 돈·시간을 붓는 사람을 가리키는 밈
+explain: 2020년 3월 스페인어권 트위터 작가 Kastry가 '예술은 부유한 사람들이 지배한다'는 농담으로 그린 만화에서 나왔다. 2021년 1월 한국 트위터에 팬아트가 퍼지며 유행했고, '수상할
+  정도로 돈이 많은(또는 ○○한) ○○' 틀로 굳어졌다. 취미나 엉뚱한 분야에 과할 만큼 진심인 사람을 가리킬 때 쓴다.
+meaning_en: Originating from a 2020 Kastry comic about rich art patrons, used as a template for anyone mysteriously
+  pouring huge money or time into a niche hobby.
+emotion:
+- 황당
+- 감탄
+- 유머
+use_when:
+- 학생인데 한정판 키보드·장비를 줄줄이 사 모으는 친구를 볼 때
+- 별 쓸모 없어 보이는 게임 모드를 고퀄리티로 만든 제작자를 볼 때
+- 취미로 찍은 동네 고양이 사진집이 인쇄소 최고급 사양일 때
+- 회사 동기가 점심값은 아끼면서 콘서트 해외 원정은 매달 갈 때
+- 단순한 조별과제 자료인데 디자인이 대기업 제안서급일 때
+use_when_en:
+- When a broke student somehow owns a whole collection of custom keyboards
+- When someone builds a hyper-polished mod for a bizarre niche game
+- When a friend prints a hobby cat photobook in luxury hardcover quality
+- When a coworker pinches pennies on lunch but flies abroad for concerts every month
+- When a casual class slide deck looks like a Fortune 500 pitch
+avoid:
+- 실제 타인의 재산·수입 출처를 추측해 비꼬거나 의심하는 글
+- 특정 취미 팬덤을 성적인 편견으로 몰아 조롱하는 영상
+avoid_en:
+- Speculating maliciously about a real person's income or finances
+- Mocking hobby fandoms with sexualized stereotypes
+swap:
+  keep:
+  - '''수상할 정도로 ○○한 ○○'' 문구 틀'
+  change:
+  - 돈이 많은/시간이 많은/진심인 등 수식어와 대상
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 원본 짤 없이도 자막만으로 잘 통한다. 과한 고퀄리티 결과물 옆에 문구를 얹는다.
+  example:
+    situation: 동아리 홍보 영상을 영화 예고편 수준으로 만들어 온 후배를 보며
+    text: 수상할 정도로 편집에 진심인 신입생
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2021-01
+risk:
+  level: mid
+  note: 원작 일러스트와 2차 창작 그림은 작가에게 저작권이 있으니 문구만 패러디하는 게 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Kastry
+  works: []
+  situations:
+  - 과투자
+  - 재능 낭비
+  - 취미
+  - 팬덤
+  - 진심
+  see:
+  - 돈다발
+  - 수인
+  - 만화 컷
+  topic:
+  - 영어권 밈
+  - 애니·만화
+  - 표정 짤
+  - 말투·대사
+  - 인터넷 문화
+  from:
+  - X(트위터)
+  find:
+  - 수돈많퍼
+  - 돈다발 든 퍼리
+  - 취미에 돈 쏟아붓는 사람
+  - 수상할 정도로 진심인 편
+  - 재능 낭비 밈
+variants:
+- text: 수상할 정도로 OO한 OO
+  note: 취미·재능·시간을 비정상적으로 쏟아붓는 사람에게 널리 쓰이는 틀
+  src: https://namu.wiki/w/%EC%88%98%EC%83%81%ED%95%A0%20%EC%A0%95%EB%8F%84%EB%A1%9C%20%EB%8F%88%EC%9D%B4%20%EB%A7%8E%EC%9D%80%20%ED%8D%BC%EB%A6%AC
+  text_en: Suspiciously [adj] [person]
+  note_en: Widely adapted Korean template for hyper-dedicated hobbyists
+- text: 수돈많퍼
+  note: 원본 문구를 줄여 부르는 약칭
+  src: https://namu.wiki/w/%EC%88%98%EC%83%81%ED%95%A0%20%EC%A0%95%EB%8F%84%EB%A1%9C%20%EB%8F%88%EC%9D%B4%20%EB%A7%8E%EC%9D%80%20%ED%8D%BC%EB%A6%AC
+  text_en: Sudonmanpeo (short form)
+  note_en: Syllable abbreviation of the full Korean phrase

@@ -1,0 +1,121 @@
+id: no-idea-what-im-doing
+name:
+  ko: 내가 무슨 짓을 하는지 모르겠어
+  en: I Have No Idea What I'm Doing
+aliases:
+- Chemistry Dog
+- 화학 개 짤
+- 무슨 짓인지 모르겠는 개
+kind: image
+origin:
+  region: global
+  source: 텀블러(The Frogman) 골든 리트리버 사진 → 화학 고글 낀 개 패러디
+  year: 2011
+  who: null
+  line: I have no idea what I'm doing
+  look: 카메라·실험 도구나 노트북 앞에서 진지한 척 앉아 있는 강아지 사진 + 상·하단 굵은 흰 글씨.
+  verified: web
+  src: https://knowyourmeme.com/memes/i-have-no-idea-what-im-doing
+  src2: https://www.memish.app/dictionary/i-have-no-idea-what-im-doing
+fetch:
+  query:
+  - i have no idea what im doing dog meme
+  - 화학 개 짤
+  urls:
+  - url: https://knowyourmeme.com/memes/i-have-no-idea-what-im-doing
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/1spq5t.jpg
+  page: https://imgflip.com/memesearch?q=I%20Have%20No%20Idea%20What%20Im%20Doing
+  file: cache/_templates/no-idea-what-im-doing.jpg
+  size:
+  - 620
+  - 400
+  blank: true
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 빨간 넥타이 맨 골든 리트리버가 노트북 앞에 앉은 원본 빈 틀. imgflip 확인 완료.
+meaning: 아는 척 일하지만 속은 전혀 모른다는 자조 짤
+explain: 고글을 쓰고 실험 기구 앞에 앉은 골든 리트리버 사진에 무슨 짓을 하는지 모르겠다는 영어 글자를 얹은 2011년 짤이다. 그럴듯한 자세로 앉아 있지만 원리는 하나도 모를 때 쓴다.
+meaning_en: A lab-goggled dog image for bluffing through something you don't understand
+emotion:
+- 혼란
+- 자조
+- 어이없음
+use_when:
+- 처음 맡은 알바에서 커피 머신 앞에 태연히 서 있을 때
+- 조별 과제에서 통계 프로그램을 맡아 아무 버튼이나 누를 때
+- 자취방 보일러를 고친다며 밸브를 이리저리 돌릴 때
+- 신입 첫날 회의에서 고개만 열심히 끄덕일 때
+use_when_en:
+- When you stand calmly at the coffee machine on your first shift
+- When you run the stats software by clicking random buttons
+- When you 'fix' the boiler by twisting valves
+- When you nod along in your first meeting
+avoid:
+- 실제로 능숙하게 해내는 장면에 붙이기
+avoid_en:
+- Don't mix it into key tutorial shots where you actually succeed skillfully
+swap:
+  keep:
+  - 겉모습은 진지한데 내용은 완전 백지인 대비
+  change:
+  - 도구·상황 자막만 교체
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 전문가처럼 진지하게 일하는 컷에 굵은 흰 글씨를 위아래로 얹고, 모니터의 에러 창을 이어 붙인다.
+  example:
+    situation: 깃 충돌 났는데 뭐가 진짜인지 모르겠음
+    text: 사실 나도 내가 지금 뭘 누르는지 모름
+    situation_en: A git conflict and I can't tell which is the real one
+    text_en: Honestly, I don't even know what I'm clicking right now
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 스톡 사진과 텀블러 원본 사진의 출처를 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 혼란
+  - 깃 충돌
+  - 초보
+  - 설정 삽질
+  - 모르겠음
+  see:
+  - 강아지
+  - 고글
+  - 동물
+  topic:
+  - 동물
+  find:
+  - 진지한 척 개
+  - 고글 낀 개
+  - 실험하는 강아지
+  - 모르면서 하는 척
+  - 전문가인 척
+  - 화학 실험 개
+  - 골든 리트리버
+  - 아무것도 모르겠다
+variants:
+- text: How I feel being told I'm an approved submitter
+  note: 2011-12-02 Reddit r/funny에 노트북 앞 강아지 짤과 함께 올라온 게시물 제목(4,500+ 업보트)
+  src: https://knowyourmeme.com/memes/i-have-no-idea-what-im-doing
+  best: true
+  note_en: 2011-12-02 r/funny title, dog at laptop (4,500+)

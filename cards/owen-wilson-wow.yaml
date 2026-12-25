@@ -1,0 +1,120 @@
+id: owen-wilson-wow
+name:
+  ko: 오웬 윌슨 와우 (오언 윌슨 "Wow")
+  en: Owen Wilson's "Wow"
+aliases:
+- 오언 윌슨 와우
+- 오웬 윌슨 wow
+- 와우 모음
+- Every Owen Wilson Wow
+- 오웬 윌슨 감탄사
+kind: sound
+origin:
+  region: global
+  source: 오언 윌슨이 여러 영화에서 한 "Wow" 모음 영상
+  year: 2015
+  who: 오언 윌슨
+  line: Wow.
+  look: 여러 영화 속 오언 윌슨이 놀라거나 감탄하며 낮고 길게 'Wow'를 말하는 장면들
+  verified: checked
+  src: https://knowyourmeme.com/memes/owen-wilsons-wow
+  src2: https://namu.wiki/w/%EC%98%A4%EC%96%B8%20%EC%9C%8C%EC%8A%A8
+fetch:
+  query:
+  - 오언 윌슨 와우
+  - owen wilson wow
+  urls:
+  - url: https://www.youtube.com/watch?v=KlLMlJ2tDkg
+    start: '0:07.2'
+    end: '0:12.8'
+    note: 여러 영화에서 오언 윌슨이 'Wow'를 말하는 장면을 모은 영상
+  local: null
+meaning: 묘한 억양으로 길게 늘어지는 감탄사
+explain: 배우 오언 윌슨이 여러 영화에서 되풀이한 'Wow'의 독특한 억양을 모은 밈이다. 2015년 유튜브에 올라온 모음 영상이 퍼지면서 패러디와 리믹스가 이어졌다. 놀라운 걸 보고 기분 좋게
+  감탄하거나, 일부러 능청스럽게 반응할 때 쓴다.
+meaning_en: Owen Wilson's drawn-out, oddly toned "Wow" collected from many films, used for a laid-back, amused reaction.
+emotion:
+- 감탄
+- 놀람
+- 능청
+- 웃김
+use_when:
+- 친구가 말도 안 되는 점수로 게임을 이겼을 때
+- 길을 가다 엄청 큰 개를 만났을 때
+- 학식에 먹고 싶던 메뉴가 3,000원에 나왔을 때
+- 룸메이트의 정리된 책상이 갑자기 호텔 방처럼 변했을 때
+use_when_en:
+- When a friend wins a game with an absurd score
+- When you run into a really big dog on the street
+- When your favorite dish shows up in the cafeteria for under three dollars
+- When your roommate's desk suddenly looks like a hotel room
+avoid:
+- 진짜 비극이나 사고에 감탄하듯 붙이기
+- 특정 인물의 외모를 놀리는 글
+- 광고·공모전에 영화 장면 그대로 쓰기
+avoid_en:
+- Using it as admiration over real tragedies or accidents
+- Posts mocking a person's looks
+- Using film clips as is in ads or contests
+swap:
+  keep:
+  - 낮게 시작해 길게 끄는 억양
+  change:
+  - 감탄하게 한 대상
+edit:
+  layout: audio_only
+  sec: 5.5
+  audio: original
+  note: 2~4초, 원래 소리 그대로. 놀라운 장면을 먼저 보여 주고 'Wow'를 한두 번만 깐다.
+  example:
+    situation: 친구가 방탈출을 10분 만에 깼다고 했을 때
+    text: Wow.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 각 영화사에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 오언 윌슨
+  works:
+  - 오언 윌슨 Wow 모음
+  situations:
+  - 감탄
+  - 놀람
+  - 능청
+  - 반응
+  see:
+  - 영화 속 남자
+  - 금발
+  - 놀란 얼굴
+  - 여러 영화 장면
+  topic:
+  - 영화
+  - 영어권 밈
+  - 효과음
+  - 말투·대사
+  from:
+  - 오언 윌슨
+  find:
+  - 와우 하는 외국 배우
+  - 오언 윌슨 감탄사
+  - 금발 배우 와우 영상
+  - 와우 소리 모음
+  - wow 효과음 밈
+variants:
+- text: Star Wars But Every Lightsaber Sound Replaced With Owen Wilson Saying Wow
+  note: 스타워즈의 광선검 소리를 오언 윌슨의 'Wow'로 바꾼 영상
+  src: https://www.youtube.com/watch?v=ZADIyAmQTWg
+  text_en: Star Wars But Every Lightsaber Sound Replaced With Owen Wilson Saying Wow
+  note_en: A video swapping every lightsaber sound for his 'Wow'
+  use: false

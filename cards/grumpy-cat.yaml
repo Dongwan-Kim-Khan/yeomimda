@@ -1,0 +1,168 @@
+id: grumpy-cat
+name:
+  ko: 그럼피 캣
+  en: Grumpy Cat
+aliases:
+- Grumpy Cat
+- 뚱한 고양이
+- 타르타르 소스
+kind: image
+origin:
+  region: global
+  source: Tardar Sauce (Grumpy Cat, 2019-05-14 사망)
+  year: 2012
+  who: Tardar Sauce
+  line: null
+  look: 특유의 불만스럽고 뾰로통한 표정의 고양이 사진에 비꼬는 문구를 합성
+  verified: web
+  src: https://namu.wiki/w/%EA%B7%B8%EB%9F%BC%ED%94%BC%20%EC%BA%A3
+fetch:
+  query:
+  - Grumpy Cat meme
+  - 그럼피 캣 짤
+  urls:
+  - url: https://www.youtube.com/watch?v=INscMGmhmX4
+    start: null
+    end: null
+    note: '''The Original Grumpy Cat!''(55초). 이미지 밈이라 영상 시각은 없고, 2012-09-23 레딧 r/pics에 사진이 올라온 같은 날 주인이 고양이 영상을
+      유튜브에 올림.'
+  local: null
+template:
+  url: https://i.imgflip.com/8p0a.jpg
+  page: https://imgflip.com/meme/Grumpy-Cat
+  file: cache/_templates/grumpy-cat.jpg
+  size:
+  - 500
+  - 616
+  blank: true
+  animated: false
+  boxes:
+  - name: 위 상황
+    x: 0.04
+    y: 0.02
+    w: 0.92
+    h: 0.18
+    style: outline
+    align: center
+    valign: top
+  - name: 아래 비꼬는 한마디
+    x: 0.04
+    y: 0.78
+    w: 0.92
+    h: 0.2
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: imgflip 그럼피 캣 원본 빈 틀. 위·아래 2줄 캡션형.
+meaning: 모든 게 못마땅해 보이는 뚱한 고양이 짤
+explain: 미국 고양이 타르다 소스의 사진이 2012년 레딧에 올라오며 유명해졌다. 화난 듯한 얼굴은 왜소증과 부정교합 때문이며 성격은 순했고, 2019년에 세상을 떠났다. 다 싫은 기분을 한 장으로
+  보여 줄 때 쓴다.
+meaning_en: Grumpy Cat's permanently unimpressed face, for disliking absolutely everything.
+emotion:
+- 짜증
+- 불만
+- 무기력
+use_when:
+- 주말 아침에 등산 가자는 가족 목소리가 들릴 때
+- 회식 2차로 노래방에 가자는 말이 나올 때
+- 읽씹하던 조원이 발표 전날 다 바꾸자고 할 때
+- 아껴 둔 케이크를 열었는데 옆이 뭉개져 있을 때
+use_when_en:
+- When family calls you to hike on a weekend morning
+- When someone suggests karaoke for round two
+- When the silent teammate wants everything changed the night before
+- When the cake you saved is squashed on one side
+avoid:
+- 고양이를 학대하거나 놀리는 느낌으로 쓰기
+- 큰 글씨 비꼼 없이 사진만 올리기
+- 권리자 사진을 광고·유료 영상에 쓰기
+avoid_en:
+- Use that feels like abusing or making fun of the cat
+- Posting the photo alone, without the big sarcastic text
+- Using the rights holder's photo in ads or paid videos
+swap:
+  keep:
+  - 찌푸린 얼굴 사진
+  - 큰 글씨 한 줄 비꼼
+  change:
+  - 자막 문구
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: hero 2.0초, 무음. 싫은 상황 컷 바로 뒤에 짜증 얼굴 사진을 붙이고 큰 글씨 한 줄을 얹는다.
+  example:
+    situation: 월요일 9시 수업
+    text: 싫어
+    situation_en: Monday 9 a.m. class
+    text_en: 'No'
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 사진과 상품의 권리는 주인에게 있어요. 짧게 넣는 건 무난해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - Tardar Sauce(타르타르 소스, 2012-04-04~2019-05-14)
+  works:
+  - 그럼피 캣의 최악의 크리스마스(Grumpy Cat's Worst Christmas Ever, 2014)
+  - 그럼피치노(Grumpuccino)
+  - 숏티 어워드 2013 올해의 밈
+  situations:
+  - 불만
+  - 싫음
+  - 월요일
+  - 귀찮음
+  - 시큰둥
+  - 비꼼
+  - 뚱한 표정
+  see:
+  - 고양이
+  - 뚱한 표정
+  - 동물
+  - 찌푸린 얼굴
+  topic:
+  - 동물
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 그럼피 캣
+  find:
+  - 뚱한 고양이
+  - 짜증난 표정 고양이
+  - 불만스러운 고양이
+  - 세상 다 싫은 표정
+  - 찡그린 고양이
+  - 못마땅한 얼굴
+  - 화난 듯한 고양이
+  - 비꼬는 고양이 사진
+variants:
+- text: 독특한 페이스네요. 그럼피캣 비슷ㅋㅋ
+  note: 루리웹 댓글, 뚱한 얼굴 고양이 사진에
+  src: https://bbs.ruliweb.com/etcs/board/300104/read/30572057
+  best: true
+  text_en: What a unique face. Kind of like Grumpy Cat lol
+  note_en: Ruliweb comment on a sullen-faced cat photo
+- text: EVERY TIME THIS MEME IS UPVOTED A TWLIGHT BOOK IS BURNT
+  note: imgflip 대표 짤(맞춤법 원문 그대로)
+  src: https://imgflip.com/i/1xbqwn
+  note_en: imgflip top meme (spelling as in original)
+- text: 세상만사를 비꼬는 문구를 합성한 이미지 매크로
+  note: 불만 가득한 표정에 위트 있는 문구를 합성한 밈이 쏟아짐
+  src: https://namu.wiki/w/%EA%B7%B8%EB%9F%BC%ED%94%BC%20%EC%BA%A3
+  use: false
+- text: 그럼피캣 나올 줄 알았네
+  note: 루리웹 댓글
+  src: https://bbs.ruliweb.com/etcs/board/300713/read/26860986
+  text_en: Knew Grumpy Cat would show up
+  note_en: Ruliweb comment

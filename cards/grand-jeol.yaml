@@ -1,0 +1,124 @@
+id: grand-jeol
+name:
+  ko: 그랜절
+  en: Grand bow (handstand bow)
+aliases:
+- Grand+절
+- 물구나무 절
+kind: scene
+origin:
+  region: kr
+  source: 쌉니다 천리마마트 (문석구 점장의 필살기)
+  year: null
+  who: 문석구(작중 인물)
+  line: null
+  look: 엎드리다 못해 물구나무를 서서 하는 절. 포즈와 '그랜절'이라는 말만으로 뜻이 통함
+  verified: checked
+  src: https://namu.wiki/w/%EA%B7%B8%EB%9E%9C%EC%A0%88
+fetch:
+  query:
+  - 그랜절 천리마마트
+  - 그랜절 물구나무 절
+  urls:
+  - url: https://www.youtube.com/watch?v=o0q4yIScr90
+    start: '0:39.5'
+    end: '0:47.0'
+    note: tvN DRAMA(공식) — tvN 공식 '나왔다!!! 절 중의 절, 예 중의 예 ★그.랜.절★ 쌉니다 천리마마트'(1:28, 2019-10).
+  local: null
+meaning: 물구나무까지 서서 올리는 가장 큰 절
+explain: 웹툰 〈쌉니다 천리마마트〉에서 문석구 점장이 쓰는 필살기로, 드라마에도 나왔다. 엎드리는 것을 넘어 거꾸로 서서 하는 절이라 극진함을 뜻한다. 사과나 감사, 아부를 한껏 부풀려 할 때
+  쓴다.
+meaning_en: The 'grand bow', done as a headstand, for over-the-top apology, gratitude or flattery.
+emotion:
+- 굴욕
+- 과장된 사과
+- 감사
+use_when:
+- 시험 범위 필기를 통째로 넘겨준 동기를 만났을 때
+- 약속에 두 시간 늦고 친구 얼굴을 봐야 할 때
+- 선배가 말도 없이 밥값을 다 내 버렸을 때
+- 동생이 실수로 지운 사진을 누가 살려 줬을 때
+use_when_en:
+- When a classmate hands you all their exam notes
+- When you face a friend after being two hours late
+- When a senior quietly pays for the whole meal
+- When someone recovers the photos you wiped
+avoid:
+- 진짜 사과·감사 장면을 놀리는 느낌으로 쓰기
+- 물구나무 포즈 없이 낱말만 쓰기(포즈가 웃음)
+- 드라마·웹툰 원본 컷을 공모전·광고 영상에 그대로 쓰기(저작권)
+avoid_en:
+- Using it so it seems to mock a sincere apology or thanks
+- The word alone without the handstand pose (the pose is the joke)
+- Original drama or webtoon shots in contest or ad videos
+swap:
+  keep:
+  - 물구나무 포즈
+  - '''그랜절'' 낱말'
+  change:
+  - 절하는 대상(교수님·상사·구독자)
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 부탁이 이뤄진 컷 뒤에 매트 위에서 물구나무를 시도하다 버티는 모습을 붙이고 '그랜절 올립니다' 자막을 단다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 드라마·웹툰 장면의 저작권은 방송사와 작가에게 있어요. 낱말이나 직접 찍은 흉내는 괜찮아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 문석구(이동휘 연기)
+  - 김치아 국회의원
+  - 김대마 회장
+  - 김갑(대마유통 부사장)
+  works:
+  - 쌉니다 천리마마트(웹툰·실사 드라마 4·5·11화)
+  situations:
+  - 사과
+  - 해명
+  - 극존대
+  - 굴욕
+  - 자존심 버리기
+  - 아부
+  - 방송 사과
+  see:
+  - 절
+  - 물구나무
+  - 엎드린 사람
+  topic:
+  - 코미디
+  - 드라마
+  - 말투·대사
+  from:
+  - 천리마마트
+  find:
+  - 물구나무 서서 하는 절
+  - 엄청 큰 절
+  - 극존중 절
+  - 과장된 사과 절
+  - 감사 절하기
+  - 아부 절
+  - 엎드려 절하기
+  - 사과할 때 큰 절
+variants:
+- text: 그랜절이라면 어쩔 수 없지
+  note: 인터넷 방송 해명 방송에서 그랜절을 하면 시청자들이 웃어넘기며 하는 반응
+  src: https://namu.wiki/w/%EA%B7%B8%EB%9E%9C%EC%A0%88
+  best: true
+  text_en: If it's a 그랜절 (grand bow), I guess we have to let it go
+  note_en: Viewers' reaction when a streamer does it in an apology stream
+- text: 물구나무를 서며 하는 절 = 극존대의 절
+  note: 그랜절의 정의(천리마마트 5화)
+  src: https://namu.wiki/w/%EA%B7%B8%EB%9E%9C%EC%A0%88
+  use: false

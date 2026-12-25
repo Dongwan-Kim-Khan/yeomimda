@@ -1,0 +1,151 @@
+id: ggan-bu
+name:
+  ko: 우리는 깐부잖아
+  en: We're ggan-bu
+aliases:
+- 깐부
+- 깜보
+- 깐보
+- 깜부
+- Gganbu
+kind: line
+origin:
+  region: kr
+  source: 오징어 게임 시즌 1 (넷플릭스)
+  year: 2021
+  who: 오일남
+  line: 우리는 깐부잖아. 기억 안 나? 우리 손가락 걸고 깐부 맺은 거. 깐부끼리는 니 꺼 내 꺼가 없는 거야.
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EC%9A%B0%EB%A6%AC%EB%8A%94%20%EA%B9%90%EB%B6%80%EC%9E%96%EC%95%84
+fetch:
+  query:
+  - 우리는 깐부잖아 오일남
+  - 오징어게임 깐부 구슬
+  urls:
+  - url: https://www.youtube.com/watch?v=q6lvllUaa2c
+    start: '1:12.5'
+    end: '1:20.0'
+    note: 오징어 게임 시즌1 6화 한국어판. 오일남이 웃으며 마지막 구슬을 건네기 직전 장면(1:22.5에 구슬 전달). 넷플릭스 공식 클립은 확인하지 못함.
+  - url: https://www.youtube.com/watch?v=jHha_xYnh6Q
+    start: null
+    end: null
+    note: '''Squid Game 1x6 - "We are gganbu, aren''t we?" by Player 001 (Yeong-su Oh)''(161초). 오징어게임 시즌1 6화 오일남
+      대사 장면. 넷플릭스 공식 클립은 못 찾음.'
+  local: null
+meaning: 깐부는 친한 친구·짝꿍. 깐부끼리는 니 꺼 내 꺼가 없다
+explain: 넷플릭스 〈오징어 게임〉 시즌 1에서 오일남이 한 말. 깐부는 친한 친구·짝꿍이라 '니 꺼 내 꺼가 없다'며, 친구와 아낌없이 나눌 때 쓴다.
+meaning_en: '''We''re ggan-bu'' — ggan-bu means best buddies; between them there''s no yours or mine.'
+emotion:
+- 우정
+- 따뜻함
+use_when:
+- 친구와 나누는 장면
+- '''깐부'' 호칭 자막'
+- 친구에게 필기 노트를 아낌없이 빌려줄 때
+- 남은 치킨을 친구와 반반 나눠 먹는 장면
+- 어릴 적 단짝에게 오랜만에 우정을 확인할 때
+use_when_en:
+- Sharing with a friend
+- '''Ggan-bu'' nickname caption'
+- When you freely lend a friend your class notes
+- When you split the last chicken pieces evenly with a friend
+- When you reconfirm friendship with a childhood best friend
+avoid:
+- 넷플릭스 드라마 원본을 길게 쓰기(저작권)
+- 드라마 속 배신 맥락을 모르고 우정만 강조해 쓰기
+- 학교·공모전 제출용
+avoid_en:
+- Using the original Netflix drama at length (copyright)
+- Stressing only friendship, unaware of the betrayal in the drama
+- Videos for school or contest submission
+swap:
+  keep:
+  - 손가락 건 깐부
+  change:
+  - 상대
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 친구와 나누는 컷에 '깐부' 호칭 문구만 박에 맞춰. 소리 없음.
+  example:
+    situation: 친구 과자 뺏어 먹으며
+    text: 우리는 깐부잖아. 깐부끼리는 니 꺼 내 꺼가 없는 거야.
+    situation_en: Snatching a friend's snacks
+    text_en: We're 깐부 (best buddies). No yours or mine between us.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 넷플릭스 드라마 장면이라 저작권은 넷플릭스에 있어요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 오일남
+  - 성기훈
+  works:
+  - 오징어 게임
+  - 깜보(1986 영화)
+  - 타짜
+  - 상상플러스
+  situations:
+  - 친구
+  - 절친
+  - 동맹
+  - 약속
+  - 손가락 걸기
+  - 나눔
+  - 어린 시절
+  - 구슬치기
+  see:
+  - 구슬
+  - 손가락
+  - 남자
+  - 어린이
+  topic:
+  - 드라마
+  - 친구
+  - 말투·대사
+  from:
+  - 오징어게임
+  - 타짜
+  find:
+  - 손가락 걸고 맺은 친구
+  - 니 꺼 내 꺼 없다
+  - 구슬 놀이 장면
+  - 절친 의미
+  - 한 편이 된 사이
+  - 구슬치기 대사
+  - 오징어게임 명대사
+  - 짝꿍 말
+variants:
+- text: 작년엔 치맥 깐부였는데 1년 만에 이렇게 됨 (패러디)
+  note: 깐부를 치맥 친구로 바꾼 패러디 쇼츠 제목
+  src: https://www.youtube.com/watch?v=ius7FYyUGUg
+  best: true
+  text_en: Last year we were chicken-and-beer 깐부 (best buddies); a year later, this (parody)
+  note_en: parody Shorts title; ggan-bu as chicken-and-beer pals
+- text: 깐부하자
+  note: 어린이들이 구슬치기·딱지치기하며 동맹 맺을 때 쓰던 말(깜보하자)
+  src: https://namu.wiki/w/%EA%B9%90%EB%B6%80
+  use: false
+- text: 깐부끼리는 니 꺼 내 꺼가 없는 거야
+  note: 오징어 게임 오일남 대사 뒷부분
+  src: https://namu.wiki/w/%EA%B9%90%EB%B6%80
+  use: false
+- text: 우Yee는 깐부잖아
+  note: Yee 밈과 합친 영상 제목
+  src: https://www.youtube.com/watch?v=IwFV8vRebFs
+  text_en: 우Yee는 깐부잖아 (We're 깐부, best buddies, with 'Yee' mixed in)
+  note_en: Video title combined with the Yee meme

@@ -1,0 +1,142 @@
+id: odysseus-screaming
+name:
+  ko: 오디세우스 스크리밍 (맷 데이먼 절규)
+  en: null
+aliases:
+- 내가 신청한 것들
+- 내가 신청한 스터디
+- 맷 데이먼 절규
+- 맷 데이먼 절규 짤
+- 자업자득 짤
+- 오디세이 돛대 짤
+kind: image
+origin:
+  region: global
+  source: 영화 '오디세이'(크리스토퍼 놀란, 2026년 7월 개봉)
+  note: 남이 시킨 일이 아니라 스스로 고른 고생일 때 맛이 산다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: checked
+  src: https://www.instablank.com/meme/207
+fetch:
+  query:
+  - 오디세우스 스크리밍 (맷 데이먼 절규)
+  urls:
+  - url: https://www.youtube.com/watch?v=AzuU8PRSXqk
+    start: '0:00.0'
+    end: '0:11.0'
+    note: '영화 ''오디세이''(놀란, 2026-07-17 개봉) 세이렌 장면: 돛대에 묶인 오디세우스(맷 데이먼)가 입을 벌리고 소리 지르는 컷.'
+  - url: https://www.youtube.com/watch?v=zz2ZH13NOi8
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  - url: https://www.youtube.com/watch?v=Y73I6A9WRVE
+    start: null
+    end: null
+    note: 관련 영상 (원본인지는 확인하지 못함)
+  local: null
+template:
+  url: https://i.imgflip.com/ax4jhr.jpg
+  page: https://imgflip.com/memetemplate/660300975/Distraught-Odysseus
+  file: cache/_templates/odysseus-screaming.jpg
+  size:
+  - 2048
+  - 1580
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: imgflip 고화질 빈 틀(영화 오디세이 맷 데이먼 절규 장면). 반응 짤
+meaning: 자기가 부른 고생에 절규하는 반응 짤
+explain: 2026년 7월 개봉한 놀란 감독의 '오디세이'에서 오디세우스(맷 데이먼)가 세이렌의 노래를 들으려 스스로 돛대에 묶인 채 괴로워하는 장면이다. 내가 벌인 일을 내가 감당하느라 죽겠을
+  때 쓴다.
+meaning_en: A reaction image of Odysseus (Matt Damon) screaming in pain he chose himself — for 'you brought this
+  on yourself' moments.
+emotion:
+- 절규
+- 자업자득
+use_when:
+- 새벽 6시 운동을 등록해 놓고 알람이 울릴 때
+- 내가 정한 마감일이 코앞에 왔을 때
+- 자격증 시험 접수를 해 놓고 책을 펼쳤을 때
+- 조별 발표를 하겠다고 손들고 후회할 때
+use_when_en:
+- When the alarm rings for the 6am class you signed up for
+- When your self-imposed deadline arrives
+- When you open the book for the exam you registered for
+- When you regret volunteering to present
+avoid:
+- 진짜 괴로운 사람(건강·사고)에게 쓰기
+- 영화 이미지를 크게 오래 쓰기(저작권)
+- 자초하지 않은 고통에 쓰기
+avoid_en:
+- Using it on someone truly suffering (health, accidents)
+- Using the film image large and for long (copyright)
+- Using it for pain the person didn't bring on themselves
+swap:
+  keep: []
+  change: []
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 신나게 신청하는 컷을 먼저 보여 주고 '며칠 뒤' 자막과 함께 절규 컷으로 잇는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-7
+risk:
+  level: high
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 오디세우스
+  - 맷 데이먼
+  - 크리스토퍼 놀란
+  works:
+  - 오디세이(2026-07-17 개봉, 크리스토퍼 놀란)
+  situations:
+  - 자업자득
+  - 야근
+  - 마감
+  - 다이어트
+  - 자기계발
+  - 스터디
+  - 시험 접수
+  see:
+  - 남자
+  - 절규
+  - 바다
+  topic:
+  - 영화
+  from:
+  - 오디세이
+  find:
+  - 절규하는 남자
+  - 자업자득
+  - 스스로 선택한 고통
+  - 괴로워하는 얼굴
+  - 소리치는 장면
+  - 내가 신청한 건데
+  - 후회하며 비명
+  - 영화 반응 짤
+variants:
+- text: when you upload your resume and still have to retype your entire work history
+  note: X 게시물(노우유어밈 인용), 이력서를 또 칠 때
+  text_en: when you upload your resume and still have to retype your entire work history
+  note_en: 'An X post quoted on Know Your Meme: retyping your resume'
+  src: https://knowyourmeme.com/memes/matt-damon-yelling-odysseus-screaming
+  best: true
+- text: My Brain Watching Me Open Chess.com at 3am
+  note: 새벽에 스스로 체스를 켜는 자신을 묶인 채 절규하는 오디세우스 장면에 빗댄 쇼츠 제목(해외)
+  src: https://www.youtube.com/shorts/TOLJRXmxUPM
+  note_en: 'Shorts: me opening chess at dawn as bound, wailing Odysseus'

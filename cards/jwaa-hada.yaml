@@ -1,0 +1,124 @@
+id: jwaa-hada
+name:
+  ko: 좌아하다 (좌아)
+  en: null
+aliases:
+- 左雅하다
+- 좌아
+- 좌아하게
+- 좌아한
+- 左雅
+- 좌아하게 말입니다
+kind: line
+origin:
+  region: kr
+  source: 친명 커뮤니티 말, 2026년 10월 대통령 X 글로 알려짐
+  year: 2026
+  who: 이재명
+  line: null
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EC%A2%8C%EC%95%84
+fetch:
+  query:
+  - 좌아하다 이재명 신조어
+  urls:
+  - url: https://www.youtube.com/watch?v=EI7EW50YuB0
+    start: '0:14.0'
+    end: '0:18.0'
+    note: JTBC News(공식) — JTBC 뉴스 화면에 이재명 대통령 X(@Jaemyung_Lee) 게시물 캡처 '많이들 함께 해주세요 좌아하게 말입니다.' 직접 노출(0:20~0:26 확대
+      화면)
+  local: null
+meaning: '''우아하다''의 ''우''를 ''좌''로 바꾼 정치권 말장난'
+explain: 친명 커뮤니티에서 점잖게 말하고 행동하자는 뜻으로 쓰던 말이 2026년 10월 이재명 대통령의 X 글로 널리 알려졌고 적절성 논란도 일었다. 진보 지지층의 품위를 말하거나 이를 꼬집을
+  때 쓴다.
+meaning_en: Political wordplay swapping the 'right' sound in 'elegant' for 'left'
+emotion:
+- 정치풍자
+use_when:
+- 뉴스에서 '좌아하게'를 본 가족이 오타냐고 물어볼 때
+- 말장난 신조어를 주제로 토론 수업 발표를 준비할 때
+- 정치 커뮤니티의 '좌아한' 댓글을 보고 뜻을 찾아볼 때
+- 시사 영상에서 대통령의 신조어 논란을 설명할 때
+use_when_en:
+- When a family member asks if 'jwaa' in the news is a typo
+- When you prepare a class talk on political wordplay
+- When you look up a 'jwaa' comment from a political forum
+- When a current-affairs video explains the controversy
+avoid:
+- 현직 정치인 관련 풍자로 쓰기(정치 중립이 필요한 채널)
+- 뜻이 확인되지 않은 채 단정해서 설명하기
+- politics 태그라 쓰지 않기
+avoid_en:
+- Using it as satire about a sitting politician (channels that stay neutral)
+- Explaining it as certain when the meaning isn't verified
+- 'Do not use: tagged politics'
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 정치 이야기를 다루는 영상에서만 '좌아=우아의 말장난' 뜻 자막을 먼저 띄우고 낱말은 2초만 올린다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 현직 정치인과 지지층의 밈이고 야권과 친문 쪽에서도 비판이 있어요. 정치 중립이 필요한 채널에서는 쓰지 마세요.
+  tags:
+  - politics
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이재명
+  - 정청래
+  - 김민석
+  - 장동혁
+  works:
+  - 이재명 대통령 X 게시물(2026-10-01)
+  - 더쿠
+  situations:
+  - 정치
+  - 지지층
+  - 말장난
+  - 품격
+  - 우아하게
+  - 커뮤니티 은어
+  - 논란
+  topic:
+  - 정치
+  - 줄임말·신조어
+  - 인터넷 문화
+  find:
+  - 품격 있게 말하자
+  - 우아하다 비튼 말
+  - 지지층 신조어
+  - 좌우 말장난
+  - 대통령 신조어
+  - 점잖게 행동하자
+  - 한자 말장난
+variants:
+- text: 많이들 함께 해주세요. 좌아하게 말입니다
+  note: 2026-10-01 이재명 대통령이 X에서 지지층에게 쓴 표현(출발점)
+  src: https://namu.wiki/w/%EC%A2%8C%EC%95%84
+  use: false
+- text: 정청래를 좌아하게 때리고 있다
+  note: 커뮤니티 이용자들이 쓴 말
+  src: https://namu.wiki/w/%EC%A2%8C%EC%95%84
+  text_en: They're going after Jung Chung-rae 좌아하게 (in 'left-elegant' style)
+  note_en: Usage by community users
+- text: 좌아한 김민석 아저씨
+  note: 커뮤니티 이용자들이 쓴 말
+  src: https://namu.wiki/w/%EC%A2%8C%EC%95%84
+  text_en: 좌아한 (a pun on 'elegant' with 'left') Mr. Kim Min-seok
+  note_en: Usage by community users

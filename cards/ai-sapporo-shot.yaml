@@ -1,0 +1,121 @@
+id: ai-sapporo-shot
+name:
+  ko: AI 삿포로샷 / AI 첫눈샷 (AI 겨울 3컷)
+  en: AI Sapporo shot (Meitu 'snowy night' filter)
+aliases:
+- AI 삿포로샷
+- AI 첫눈샷
+- 눈 내리는 밤 필터
+- AI 겨울 3컷
+- 메이투 AI 설경
+kind: format
+origin:
+  region: kr
+  source: 사진 앱 메이투(Meitu)의 AI 필터 '눈 내리는 밤'으로 사진을 눈 내리는 삿포로 분위기의 분할 컷으로 바꾸는 유행(2025-10~11)
+  year: 2025
+  who: 메이투 앱 이용자들(연예인·충주맨 포함)
+  line: (문구 없음 — 필터 결과물 3컷 분할)
+  look: 사진 한 장을 넣으면 눈 오는 삿포로 밤거리에서 찍은 것 같은 세 칸짜리 사진이 나온다. 사람뿐 아니라 사물·2D 캐릭터·반려동물에도 적용.
+  verified: web
+  src: https://gogumafarm.kr/ai-%ec%82%bf%ed%8f%ac%eb%a1%9c%ec%83%b7%eb%b6%80%ed%84%b0-%ea%b3%a0%eb%ac%b4%ec%a7%9c%ea%b8%b0%ea%b9%8c%ec%a7%80-%ec%a7%80%ea%b8%88-%ec%95%88-%eb%b3%b4%eb%a9%b4-%eb%8a%a6%eb%8a%94-2025%eb%85%84-10/
+  src2: https://www.hankyung.com/article/202511079846g
+fetch:
+  query:
+  - AI 삿포로샷
+  - 메이투 눈 내리는 밤 필터
+  - AI 겨울 3컷 메이투
+  urls: []
+  local: null
+meaning: 사진을 눈 내리는 밤 감성 3컷으로 바꾸는 AI 필터 유행
+explain: 2025년 10~11월 사진 앱 메이투의 '눈 내리는 밤' 필터 등으로 삿포로에서 찍은 듯한 분할 사진을 만든 유행이다. 누가 실수로 넣은 메론 소다가 사연 있는 음료처럼 나오면서 사물·캐릭터로
+  번졌다. 평범한 대상을 겨울 영화 주인공처럼 꾸밀 때 쓴다.
+meaning_en: An AI filter trend that turns a photo into a snowy-night three-cut; it spread to objects after a melon
+  soda came out looking like it had a backstory.
+emotion:
+- 감성
+- 겨울
+- 웃김
+use_when:
+- 눈 한 번 안 온 겨울에 프로필만은 설원 감성으로 바꾸고 싶을 때
+- 자취방 가습기에 사연 있어 보이는 얼굴을 만들어 주고 싶을 때
+- 우리 집 고양이를 일본 영화 주인공처럼 올리고 싶을 때
+- 학과 마스코트로 겨울 행사 홍보 게시물을 만들 때
+use_when_en:
+- When it hasn't snowed once but you want a snowy profile picture
+- When you want to give your dorm humidifier a tragic backstory
+- When you want your cat to look like a Japanese movie lead
+- When you make a winter event post starring your department mascot
+avoid:
+- 타인 얼굴 사진을 허락 없이 필터에 넣기
+avoid_en:
+- Putting someone else's face photo into the filter without permission
+swap:
+  keep:
+  - 눈 내리는 밤 분할 컷 형식
+  change:
+  - 넣는 사진(사물, 캐릭터, 음료)
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 원본 사진을 1초 먼저 보여 주고 눈 내리는 3컷을 위에서부터 한 칸씩 띄운다. 사물을 넣으면 반전이 산다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-11
+risk:
+  level: mid
+  note: 메이투라는 AI 앱으로 만든 결과물이라 앱 약관과 초상권을 확인하고, 내 사진이나 직접 만든 사물로만 쓰세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 메이투(Meitu)
+  - 스노우
+  situations:
+  - 겨울
+  - 감성
+  - AI 필터
+  - 사진
+  - 눈
+  - 삿포로
+  see:
+  - 눈
+  - 밤
+  - 사진 세 장
+  topic:
+  - AI·기술
+  - 여행
+  - 패션·외모
+  - 인터넷 문화
+  from:
+  - 스노우
+  find:
+  - 눈 내리는 밤 사진
+  - 겨울 감성 필터
+  - 사진 세 컷 변환
+  - 일본 겨울 사진
+  - 눈 오는 필터
+  - 첫눈 사진 AI
+variants:
+- text: '삿포로 감성 못잃어 .. ❄️☃️🤍 #shorts #meitu'
+  note: '유튜브 쇼츠 제목: 필터 결과물 올림'
+  src: https://www.youtube.com/shorts/ih_RnKl_6pc
+  best: true
+  text_en: 'Can''t let go of that Sapporo mood .. ❄️☃️🤍 #shorts #meitu'
+  note_en: 'YouTube Shorts title: posting the filter result'
+- text: 메론 소다 사진에 적용한 '혼자 사연 있어 보이는 음료'
+  note: '고구마팜 2025-10: 사물에도 되네 반응의 시작'
+  src: https://gogumafarm.kr/ai-%ec%82%bf%ed%8f%ac%eb%a1%9c%ec%83%b7%eb%b6%80%ed%84%b0-%ea%b3%a0%eb%ac%b4%ec%a7%9c%ea%b8%b0%ea%b9%8c%ec%a7%80-%ec%a7%80%ea%b8%88-%ec%95%88-%eb%b3%b4%eb%a9%b4-%eb%8a%a6%eb%8a%94-2025%eb%85%84-10/
+  use: false
+- text: 요즘 유행하는 삿포로 감성사진이 움직인다고?
+  note: 유튜브 쇼츠 제목
+  src: https://www.youtube.com/shorts/ogVJ7Qli858
+  text_en: The trendy Sapporo aesthetic photo can move now?
+  note_en: YouTube Shorts title

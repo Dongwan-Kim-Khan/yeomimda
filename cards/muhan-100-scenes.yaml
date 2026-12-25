@@ -1,0 +1,117 @@
+id: muhan-100-scenes
+name:
+  ko: 무한도전을 빛낸 100개의 장면들
+  en: 100 Scenes That Lit Up Mudo
+aliases:
+- 무도 100회 송
+- 한국을 빛낸 100명의 위인들 패러디
+- 무한도전 100회 특집 노래
+kind: sound
+origin:
+  region: kr
+  source: 무한도전 (MBC) 100회 특집 (2008-04-12)
+  year: 2008
+  who: 무한도전 멤버들
+  line: null
+  look: 원곡 '한국을 빛낸 100명의 위인들' 개사 패러디. 박명수 저질 바이브레이션 추임새
+  verified: checked
+  src: https://namu.wiki/w/%EB%AC%B4%ED%95%9C%EB%8F%84%EC%A0%84%EC%9D%84%20%EB%B9%9B%EB%82%B8%20100%EA%B0%9C%EC%9D%98%20%EC%9E%A5%EB%A9%B4%EB%93%A4
+fetch:
+  query:
+  - 무한도전을 빛낸 100개의 장면들
+  urls:
+  - url: https://www.youtube.com/watch?v=7LYVyRaYhzE
+    start: '0:07.0'
+    end: '0:15.0'
+    note: 'MBCentertainment(공식) — ''무한도전 100회 특집(1) #01''(278초, 2012-03-26). 나무위키 문서가 이 영상 하나만 임베드했고, 영상 시작(무음 끝
+      7.2초)부터 약 272초까지 노래가 거의 통째로 이어짐.'
+  local: null
+meaning: 역사 나열 송
+explain: 〈무한도전〉 100회 특집(2008)에서 '한국을 빛낸 100명의 위인들'을 개사해 만든 노래로, 프로그램의 장면을 쭉 나열한다. 한 학기나 한 해를 빠르게 훑어 회고할 때 쓴다.
+meaning_en: '''100 Scenes That Lit Up Infinite Challenge'' — a song listing the show''s history.'
+emotion:
+- 신남
+- 추억
+use_when:
+- 여러 순간을 빠르게 나열·회고하는 컷
+- 한 학기를 사진 한 장씩 빠르게 훑으며 회고할 때
+- 연말 결산으로 올해 사건들을 쭉 나열할 때
+- 졸업 영상에서 추억을 빠르게 스쳐 보낼 때
+use_when_en:
+- Quickly listing or looking back on many moments
+- When you review a semester at speed, one photo per moment
+- When you list this year's events in a quick year-end recap
+- When a graduation video flashes through memories
+avoid:
+- 음원 사용(원곡 작곡가 고소 이력)
+- 가사를 자막에 옮겨 적기
+- 학교·공모전 제출 영상
+avoid_en:
+- Using the track (the original composer has sued before)
+- Copying the lyrics into captions
+- School or contest videos
+swap:
+  keep:
+  - 빠른 나열 리듬
+  change:
+  - 나열 내용
+edit:
+  layout: audio_only
+  sec: 1.0
+  audio: original
+  note: audio_only를 쓰지 않는 걸 권장. 쓴다면 1초 안쪽으로 빠르게 나열하는 컷에만 짧게, 곡 대신 나열 리듬만 컷으로 흉내 낸다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 원곡 작곡가가 고소한 적이 있어서 음원은 쓰지 않는 쪽이 안전해요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 박명수
+  - 노홍철
+  - 정준하
+  - 유재석
+  - 정형돈
+  - 하하
+  - 박문영(원곡 작곡가)
+  - 김태호 PD
+  - 여운혁 CP
+  works:
+  - 무한도전 100회 특집(2008-04-12)
+  - 한국을 빛낸 100명의 위인들(원곡, 1991 박문영 작사·작곡)
+  situations:
+  - 역사 총정리
+  - 기념 특집
+  - 나열 송
+  - 추억
+  - 무한도전 요약
+  see:
+  - 무대
+  - 가수
+  topic:
+  - 예능
+  - 노래
+  - 역사
+  from:
+  - 무한도전
+  - 무도
+  find:
+  - 100회 특집 노래
+  - 위인 노래 패러디
+  - 개사한 노래
+  - 역사 나열 송
+  - 박명수 추임새
+  - 명장면 모음 송
+  - 옛 예능 노래
+  - 무도 명장면
+variants: []

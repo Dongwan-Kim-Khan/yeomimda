@@ -1,0 +1,144 @@
+id: hiphop-bodan-sarang
+name:
+  ko: 힙합보단 사랑 사랑보단 돈
+  en: null
+aliases:
+- 힙사사돈
+- 힙합보단 사랑
+- 힙합보단 사랑 사랑보단 돈 챌린지
+kind: format
+origin:
+  region: kr
+  source: 노아주다 곡(2022), 인스타 안무 영상으로 역주행(엔시티 위시 사쿠야 등 아이돌 참여)
+  year: 2022
+  who: null
+  line: null
+  look: 손 세는 동작, 뺨 맞는 동작 등 가사를 그대로 표현하는 안무
+  verified: web
+  src: https://letter.wepick.kr/post/23706
+  src2: https://namu.wiki/w/%ED%9E%99%ED%95%A9%EB%B3%B4%EB%8B%A8%20%EC%82%AC%EB%9E%91%2C%20%EC%82%AC%EB%9E%91%EB%B3%B4%EB%8B%A8%20%EB%8F%88
+fetch:
+  query:
+  - 힙합보단 사랑 사랑보단 돈 챌린지
+  urls:
+  - url: https://www.youtube.com/watch?v=cth2jj6W-Tg
+    start: '0:29.5'
+    end: '0:41.5'
+    note: OUTLIVE official(공식) — 노아주다 '힙합보단 사랑, 사랑보단 돈(Feat. 베이식)' 공식 MV(4:17, 2022-03-13). 안무 챌린지가 후렴의 어느 줄에 붙는지는
+      확인하지 못해 귀로 확인이 필요함.
+  - url: https://www.instagram.com/reel/DROV72nkryf/
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+meaning: 노아주다 노래의 쉬운 안무로 돈타령을 하는 챌린지
+explain: 노아주다가 2022년에 낸 곡이 2025년 말 인스타그램에서 안무 영상으로 역주행했다. 손으로 세고 뺨 맞는 시늉을 하는 춤이 쉽고 웃기다. 끝 낱말을 최애 같은 것으로 바꿔 무엇이 더
+  소중한지 밝힐 때 쓴다.
+meaning_en: A 2022 song revived as an easy, funny dance challenge; people swap the last word to say what they value
+  most.
+emotion:
+- 솔직함
+- 장난
+- 허세
+use_when:
+- 알바비가 들어온 날 친구들과 돈 세는 춤을 출 때
+- 소개팅 대신 주말 특근을 골랐을 때
+- 치킨이 애인보다 낫다고 선언할 때
+- 동아리 홍보 영상에 우리 동아리 이름을 넣어 챌린지를 찍을 때
+use_when_en:
+- When your part-time pay lands and you dance counting money
+- When you pick a weekend shift over a blind date
+- When you declare chicken better than dating
+- When your club films the challenge with its own name in it
+avoid:
+- 옛날 밈인데 요즘 유행처럼 쓰기
+- 가사를 자막으로 옮기기
+- 안무 없이 곡만 쓰기
+avoid_en:
+- Using it as if it were a current trend
+- Putting the lyrics in captions
+- Using only the song without the dance
+swap:
+  keep:
+  - 제목 문구 구조
+  change:
+  - 사랑/돈 자리 낱말
+edit:
+  layout: full
+  sec: 4.0
+  audio: original
+  note: 손 세기와 뺨 맞기 동작을 박자에 맞춰 4초 보여 주고, 마지막 낱말만 큰 자막으로 바꿔 끼운다. 음원은 앱에서 넣는다.
+  example:
+    situation: 취준생 버전 챌린지
+    text: 사랑보단 돈 돈보단 취업
+    situation_en: Job-seeker version of the challenge
+    text_en: Money over love, a job over money
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2025-12
+risk:
+  level: high
+  note: 노래에 저작권이 있으니 가사를 길게 옮겨 쓰지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 노아주다
+  - 베이식(피처링)
+  - 사쿠야(NCT WISH)
+  - 제이(ENHYPEN)
+  - 세은·재이(STAYC)
+  works:
+  - 힙합보단 사랑, 사랑보단 돈 (Feat. 베이식) — EP M O T N O A H 타이틀곡(2022-03-13)
+  situations:
+  - 돈이 최고
+  - 사랑보다 돈
+  - 쉬운 안무 챌린지
+  - 솔직한 가사
+  - 이별
+  - 인스타 릴스 챌린지
+  - 마케팅 드립
+  see:
+  - 춤
+  - 손동작
+  - 돈
+  - 뺨 때리는 동작
+  topic:
+  - 노래
+  - 춤
+  - 틱톡 챌린지
+  - 돈
+  from:
+  - 노아주다
+  find:
+  - 사랑보다 돈이라는 노래
+  - 손 세는 안무
+  - 뺨 맞는 동작 춤
+  - 힙합보다 사랑 챌린지
+  - 가사 그대로 동작
+  - 쉬운 안무 챌린지
+  - 솔직한 태도 노래
+  - 문구 바꿔 드립
+variants:
+- text: 힙합보단 사랑, 사랑보단 최애
+  note: 뉴스레터 트렌드어워드에 독자가 보낸 문장. '사랑보단' 뒤만 바꿔 덕질 드립
+  src: https://maily.so/trendaword/posts/2nzn7n8krp5
+  best: true
+  text_en: Love over hip-hop, my fave over love
+  note_en: Trend Award reader entry; fandom joke swapping the end
+- text: 힙합보단 사랑, 사랑보단 위픽레터
+  note: '위픽레터 2025-12-18 기사: 문구의 대상을 바꿔 드립으로 쓰는 예'
+  src: https://letter.wepick.kr/post/23706
+  text_en: Love over hip-hop, Wepick Letter over love
+  note_en: 'Wepick Letter article, 2025-12-18: swapping the target'
+- text: 힙합보단 사랑, 사랑보단 트룹이
+  note: 뉴스레터에 실린 응모작. 뉴스레터 마스코트 이름을 넣음
+  src: https://maily.so/trendaword/posts/2nzn7n8krp5
+  text_en: Love over hip-hop, 트룹이 over love
+  note_en: Newsletter title/entry using its mascot's name

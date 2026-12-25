@@ -1,0 +1,110 @@
+id: naruto-run
+name:
+  ko: 나루토 달리기
+  en: Naruto Run
+aliases:
+- Naruto Run
+- 나루토 러닝
+- 나루토 바시리
+kind: scene
+origin:
+  region: global
+  source: 애니메이션 〈나루토〉 (2002) · 51구역 습격 이벤트 (2019)
+  year: 2002
+  who: 우즈마키 나루토
+  line: null
+  look: 상체를 앞으로 깊게 숙이고 양팔을 등 뒤로 쭉 뻗은 채 전력 질주하는 모습
+  verified: checked
+  src: https://namu.wiki/w/%EB%82%98%EB%A3%A8%ED%86%A0%20%EB%8B%AC%EB%A6%AC%EA%B8%B0
+  src2: https://knowyourmeme.com/memes/storm-area-51
+fetch:
+  query:
+  - 나루토 달리기
+  - Area 51 Naruto runner
+  urls:
+  - url: https://www.youtube.com/watch?v=Dhfx0bR7Zx4
+    start: '0:02.5'
+    end: '0:04.8'
+    note: 51구역 현장 생중계 기자 뒤로 한 참가자가 양팔을 뒤로 뻗고 전력 질주해 지나가는 장면
+  local: null
+meaning: 만화 닌자처럼 팔을 뒤로 뻗고 뛰는 과장되고 엉뚱한 달리기 자세
+explain: 일본 애니메이션 〈나루토〉의 주인공들이 상체를 숙이고 양팔을 뒤로 젖힌 채 뛰는 특유의 연출에서 온 말이다. 2019년 페이스북의 풍자 이벤트 '51구역 습격' 안내문에 '나루토 달리기를
+  하면 총알보다 빠르다'는 농담이 적혀 세계적으로 번졌고, 현장 생방송 뒤로 실제로 그 자세로 달린 사람이 찍혀 화제가 됐다. 급하게 달려가거나 엉뚱한 의욕을 뽐낼 때 쓴다.
+meaning_en: The anime-inspired sprint with torso leaned forward and arms stretched straight behind, made globally
+  iconic again by the 2019 Storm Area 51 meme.
+emotion:
+- 엉뚱함
+- 과장
+- 신남
+- 허세
+use_when:
+- 지각 직전 교문이나 지하철 개찰구로 필사적으로 전력 질주할 때
+- 기숙사 치킨 배달 왔다는 알림을 듣고 복도를 뛰어나갈 때
+- 퇴근 종이 울리자마자 짐 챙겨 회사 문을 박차고 나갈 때
+- 선착순 이벤트나 오픈런 줄에 가장 먼저 달려가는 상상
+use_when_en:
+- Sprinting desperately toward the subway gate before you're late
+- Bolting down the dorm hallway as soon as the chicken delivery arrives
+- Dashing out the office door the exact second your shift ends
+- Imagining yourself flying to the front of a limited-drop line
+avoid:
+- 군사 기지 등 출입 통제 구역 침입을 부추기는 연출
+- 실제 달리기 도중 넘어져 다칠 위험이 있는 무리한 따라 하기
+avoid_en:
+- Encouraging trespassing into restricted military or private areas
+- Dangerous stunts where people could trip and hurt themselves while running
+swap:
+  keep:
+  - 상체는 앞으로 숙이고 양팔을 뒤로 뻗은 실루엣
+  - 쓸데없이 비장한 질주 느낌
+  change:
+  - 달려가는 목적지와 속도 자막
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: 달리는 구간에 1.5~2배속과 바람 효과음을 얹으면 애니메이션 특유의 과장된 속도감이 잘 살아난다.
+  example:
+    situation: 점심시간 땡 치자마자 학식당으로 뛰어가는 나
+    text: (팔을 뒤로 뻗고 달려가는 나루토 달리기)
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2019-07
+risk:
+  level: high
+  note: 애니메이션과 뉴스 방송 화면에는 각각 제작사와 방송사 저작권이 있어 원본 그대로 쓰기 전에 주의해야 해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 우즈마키 나루토
+  works:
+  - 나루토
+  situations:
+  - 질주
+  - 지각
+  - 오픈런
+  - 엉뚱함
+  see:
+  - 앞으로 숙인 상체
+  - 뒤로 뻗은 양팔
+  - 전력 질주
+  topic:
+  - 애니·만화
+  - 일본 밈
+  - 영어권 밈
+  - 틱톡 챌린지
+  from:
+  - 나루토
+  find:
+  - 팔 뒤로 뻗고 뛰는 자세
+  - 닌자 달리기 짤
+  - 51구역 뉴스 뒤 뛰어간 남자
+  - 총알보다 빠른 달리기

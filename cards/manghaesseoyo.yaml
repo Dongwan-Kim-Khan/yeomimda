@@ -1,0 +1,145 @@
+id: manghaesseoyo
+name:
+  ko: 망했어요
+  en: null
+aliases:
+- 우승기 망했어요
+- 망한 테란
+- 명했어요
+- 안망했어요
+- 망했죠
+kind: scene
+origin:
+  region: kr
+  source: 스타크래프트 중계 장면, 우승기·김양중 해설, 정일훈 캐스터
+  year: null
+  who: 우승기
+  line: 아, 망했어요~
+  look: null
+  verified: checked
+  src: https://namu.wiki/w/%EB%A7%9D%ED%96%88%EC%96%B4%EC%9A%94
+fetch:
+  query:
+  - 스타크래프트 망했어요 우승기
+  urls:
+  - url: https://www.youtube.com/watch?v=frEm8dftIoI
+    start: '0:15.0'
+    end: '0:20.5'
+    note: '''망했어요 원본 (음성부문)''(1분 41초, 2011-06, 개인 업로드). ''슈퍼파이트 LIVE 임요환 vs 박정욱'' 스타크래프트 중계 화면이며 16~20초에 ''망했어요''가
+      나옴.'
+  local: null
+meaning: 결정적 실수로 망한 순간의 탄식
+explain: 스타크래프트 중계에서 우승기 해설이 결정적 실수가 나온 순간 한 탄식 '아, 망했어요~'. 큰 실수로 일을 그르친 순간에 쓴다.
+meaning_en: '''It''s ruined'' — a sigh at the moment a crucial mistake wrecks everything.'
+emotion:
+- 절망
+- 웃김
+use_when:
+- 실패한 순간 컷
+- 답안지 한 칸씩 밀려 쓴 걸 마지막에 알았을 때
+- 요리 마지막에 소금을 한 숟갈 들이부었을 때
+- 발표 직전에 USB를 집에 두고 온 걸 알았을 때
+use_when_en:
+- The moment of failure
+- When you notice at the end that your answers shifted a row
+- When you dump a spoonful of salt into the dish at the end
+- When you realize you left the USB drive home right before presenting
+avoid:
+- 진짜 중계 방송 원본을 공모전·광고 영상에 그대로 쓰기(저작권)
+- 경기 결과가 아닌 사고·재난 장면에 쓰기
+- 탄식 톤을 바꾸기
+avoid_en:
+- Using real broadcast commentary footage in contest entries or ads
+- Accident or disaster scenes rather than game results
+- Changing the sighing tone
+swap:
+  keep:
+  - 탄식 소리
+  change:
+  - 자막
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초, 원음. 실수하는 컷 직후 탄식이 닿게 시작점을 맞추고 자막은 쓰지 않는다.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  popular_since: null
+risk:
+  level: high
+  note: 방송 중계 클립에는 저작권이 있어요. 박정욱 선수는 '망한 테란' 별명을 매우 싫어하니 특정 선수를 조롱하듯 쓰지 마세요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 우승기(해설)
+  - 정일훈(캐스터)
+  - 김양중(해설)
+  - 임요환
+  - 박정욱
+  - 엄재경
+  - 클템
+  - 프린스
+  - 꼬꼬갓
+  works:
+  - 스타크래프트 제4회 슈퍼파이트 에이스 결정전(2007-01-27, XTM)
+  - 1박 2일 2기
+  - 무한도전 오마이텐트
+  - LoL 챔피언스 코리아·롤챔스
+  - 오버워치 월드컵 2017
+  situations:
+  - 망함
+  - 실패
+  - 역전당함
+  - 시험 망침
+  - 경기 패배
+  - 허무
+  - 탄식
+  see:
+  - 게임 화면
+  - 해설자
+  topic:
+  - e스포츠
+  - 게임
+  - 예능
+  from:
+  - 스타크래프트
+  find:
+  - 결정적 실수
+  - 망한 순간 탄식
+  - 게임 중계 해설
+  - 테란 망함
+  - 아 망했다
+  - 역전 허용
+  - 해설자 외침
+  - 망한 장면
+variants:
+- text: 나노용검, 망했어요!
+  note: 2017 오버워치 월드컵 한국 vs 러시아 중계진
+  src: https://namu.wiki/w/%EB%A7%9D%ED%96%88%EC%96%B4%EC%9A%94
+  text_en: Nano Dragonblade, 망했어요 (it's ruined)!
+  note_en: Casters at the 2017 Overwatch World Cup, Korea vs Russia
+- text: 삼대가 망했어요!
+  note: 롤챔스 윈터 2013-14 내셔 남작 사건에서 클템
+  src: https://namu.wiki/w/%EB%A7%9D%ED%96%88%EC%96%B4%EC%9A%94
+  best: true
+  text_en: 삼대가 망했어요! (Three generations are ruined!)
+  note_en: CloudTemplar at the Baron incident, LoL Champions Winter 2013-14
+- text: 아 슈파 망했어요
+  note: 슈퍼파이트 게시판에 도배된 문구
+  src: https://namu.wiki/w/%EB%A7%9D%ED%96%88%EC%96%B4%EC%9A%94
+  text_en: Ah, Super Fight is ruined
+  note_en: Phrase that flooded the Super Fight board
+- text: 망했죠 / 끝났죠
+  note: 엄재경 해설이 쓰던 말, '망했어요'가 나온 뒤 묻힘
+  src: https://namu.wiki/w/%EB%A7%9D%ED%96%88%EC%96%B4%EC%9A%94
+  use: false
+- text: 명했어요
+  note: 코미디 프로그램 갤러리에서 이명한 PD 이름을 따서 부름
+  src: https://namu.wiki/w/%EB%A7%9D%ED%96%88%EC%96%B4%EC%9A%94
+  use: false

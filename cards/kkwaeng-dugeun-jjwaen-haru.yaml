@@ -1,0 +1,118 @@
+id: kkwaeng-dugeun-jjwaen-haru
+name:
+  ko: 뀱두근쬰하루
+  en: null
+aliases: []
+kind: line
+origin:
+  region: kr
+  source: iOS 18 이후 키보드 자동완성에 뜨는 문구
+  year: null
+  who: null
+  line: 뀱두근쬰하루 보내세요
+  look: 아이폰 키보드 자동완성 캡처
+  verified: web
+  src: https://namu.wiki/w/%EB%80%B1%EB%91%90%EA%B7%BC%EC%AC%B0%ED%95%98%EB%A3%A8
+fetch:
+  query:
+  - 뀱두근쬰하루 아이폰 자동완성
+  urls: []
+  local: null
+meaning: 자동완성 오류로 생긴 괴상하게 귀여운 인사말
+explain: iOS 18 이후 아이폰 키보드 자동완성에 뜨기 시작한 이상한 문구다. 학습 오류로 보이며 '두근두근 좋은 하루'라는 뜻으로 읽힌다. '보내세요'나 '밤 되세요'를 붙여 장난스러운 인사를
+  건넬 때 쓴다.
+meaning_en: A cute garbled greeting born from an iPhone autocomplete glitch, read as 'have a heart-fluttering day'
+emotion:
+- 귀여움
+- 어리둥절
+use_when:
+- 월요일 아침 팀 단톡방의 무거운 분위기를 풀고 싶을 때
+- 답장하기 어색한 썸 상대에게 가볍게 인사를 건넬 때
+- 밤샘 과제를 끝낸 동기에게 잘 자라고 말할 때
+- 알바 교대하며 다음 근무자에게 장난 인사를 남길 때
+use_when_en:
+- When you lighten a Monday-morning group chat
+- When you greet your crush without sounding serious
+- When you say goodnight to a classmate after an all-nighter
+- When you leave a silly note for the next shift
+avoid:
+- 진짜 안부 인사를 어색하게 보내기
+- 원 철자를 정상 철자로 고치기
+- iOS 키보드 캡처 없이 문구만 쓰기(자동완성 맥락이 있어야 웃김)
+avoid_en:
+- Sending it as a real greeting, which comes across as awkward
+- Correcting the original typo to normal spelling
+- Text without the iOS keyboard screenshot (it needs the autocorrect context)
+swap:
+  keep:
+  - '''뀱두근쬰하루'' 철자'
+  change:
+  - 하루→밤 등 변형
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 인사 자막 자리에 철자 그대로 올리고 가능하면 키보드 캡처 컷을 곁들인다.
+  example:
+    situation: 단톡방 아침 인사
+    text: 뀱두근쬰하루 보내세요
+    situation_en: Morning greeting in a group chat
+    text_en: Have a 뀱두근쬰하루 (heart-fluttering good day, typo)
+tts:
+  ok: true
+  read: '**뀱두근쬰**하루 / 보내세요~'
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  popular_since: null
+risk:
+  level: low
+  note: ''
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - iOS 18 키보드 자동완성
+  situations:
+  - 인사
+  - 안부
+  - 굿모닝
+  - 굿나잇
+  - 자동완성 오류
+  - 아이폰
+  see:
+  - 휴대폰
+  - 키보드
+  topic:
+  - 스마트폰·메신저
+  - 인터넷 문화
+  - 말투·대사
+  from:
+  - 아이폰
+  find:
+  - 아이폰 자동완성 오류
+  - 키보드 오타
+  - 두근두근 좋은 하루
+  - 자동완성 이상한 말
+  - 좋은 하루 인사
+  - 오타 유행어
+  - 폰이 바꿔 쓴 말
+  - 이상한 밤 인사
+variants:
+- text: 뀱두근쬰밤 되세요
+  note: SNS에서 '뀱두근쬰하루 보내세요'와 함께 쓰이기 시작
+  src: https://namu.wiki/w/%EB%80%B1%EB%91%90%EA%B7%BC%EC%AC%B0%ED%95%98%EB%A3%A8
+  best: true
+  text_en: Have a 뀱두근쬰 (garbled "heart-fluttering") night
+  note_en: Began on SNS alongside "have a 뀱두근쬰 day"
+- text: 뀱두근쬰하루 되세요
+  note: 자동완성에서 뀱두근쬰하루 선택 후 '되세요, 보내세요'가 추천됨
+  src: https://namu.wiki/w/%EB%80%B1%EB%91%90%EA%B7%BC%EC%AC%B0%ED%95%98%EB%A3%A8
+  use: false
+- text: 뀱
+  note: 같이 표시되는 자동완성 문구(뀱, 뀱두근쬰밤, 쁅)
+  src: https://namu.wiki/w/%EB%80%B1%EB%91%90%EA%B7%BC%EC%AC%B0%ED%95%98%EB%A3%A8
+  use: false

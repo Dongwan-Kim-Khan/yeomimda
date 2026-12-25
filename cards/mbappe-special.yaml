@@ -1,0 +1,119 @@
+id: mbappe-special
+name:
+  ko: 음바페 스페셜
+  en: null
+aliases:
+- 음바페 스페셜 = 없음
+- Mbappe Special
+- 음바페스페셜
+kind: line
+origin:
+  region: kr
+  source: Vanity Fair의 킬리안 음바페 인터뷰(2026년 7월 2일 공개)
+  note: 음바페는 '예를 들면, 없어요'라는 식으로 답했다.
+  year: 2026
+  who: null
+  line: null
+  look: null
+  verified: web
+  src: https://www.instablank.com/meme/180
+fetch:
+  query:
+  - 음바페 스페셜
+  urls:
+  - url: https://www.youtube.com/watch?v=iApx5HpjjLk
+    start: null
+    end: null
+    note: Vanity Fair(공식) — 2026-07-02 공개된 인터뷰 클립. 요리를 배우는 킬리안 음바페에게 시그니처 요리가 뭐냐고 묻자 잠시 고민하다 'for example, nothing'이라
+      답한 장면(instablank 기준).
+  local: null
+meaning: '''아무것도 없음''을 돌려 말하는 표현'
+explain: 2026년 7월 잡지 Vanity Fair의 영상에서 요리를 배운다던 음바페가 대표 요리가 뭐냐는 말에 한참 고민하다 '없다'는 식으로 답했다. 이 장면에서 나온 말로, 냉장고나 통장이
+  텅 비었을 때 쓴다.
+meaning_en: 'Slang from an Mbappé interview answer: ''Mbappé special'' means ''nothing at all''.'
+emotion:
+- 허탈
+- 아무것도 없음
+use_when:
+- 냉장고를 열었더니 불빛만 나를 반길 때
+- 월급 전날 지갑을 털어 봤을 때
+- 주말에 뭐 하냐는 질문을 받았는데 약속이 없을 때
+- 밤새웠는데 머리에 남은 게 없을 때
+use_when_en:
+- When you open the fridge and only the light greets you
+- When you shake out your wallet the day before payday
+- When asked about weekend plans and you have none
+- When you pulled an all-nighter and retained nothing
+avoid:
+- 진짜 슬픈 결핍(돈·가족 문제)을 조롱하듯 쓰기
+- 뜻 설명 없이 낱말만 쓰기(모르면 안 읽힘)
+- 실존 선수를 놀리는 용도
+avoid_en:
+- Using it as if mocking truly sad lack (money or family problems)
+- Using only the word with no explanation (people won't get it)
+- Using it to tease the real player
+swap:
+  keep: []
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 거창한 요리 이름처럼 자막을 띄운 다음 컷에서 빈 접시를 정면으로 보여 준다.
+  example:
+    situation: 이번 달 남은 용돈
+    text: 음바페 스페셜
+    situation_en: This month's remaining allowance
+    text_en: 음바페 스페셜 (Mbappé special = nothing)
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2026-7
+risk:
+  level: mid
+  note: null
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 킬리안 음바페
+  works:
+  - Vanity Fair 인터뷰
+  situations:
+  - 없음
+  - 빈 냉장고
+  - 월급날 전
+  - 빈 지갑
+  - 허세 반전
+  - 주말 약속 없음
+  - 축구
+  see:
+  - 축구선수
+  - 인터뷰
+  topic:
+  - 축구
+  - 영어권 밈
+  - 말투·대사
+  from:
+  - Vanity Fair
+  find:
+  - 아무것도 없음
+  - 없다는 뜻의 슬랭
+  - 축구선수 인터뷰
+  - 스페셜은 없음
+  - 인터뷰 한마디
+  - 음바페 말
+  - 아무것도 아님
+  - 없다고 답하기
+variants:
+- text: i’ll get 2 orders of the mbappe special with extra nothing please!
+  note: 틱톡 캡션, '아무것도 없음'을 주문하는 농담
+  text_en: i’ll get 2 orders of the mbappe special with extra nothing please!
+  note_en: TikTok caption jokingly ordering a serving of nothing
+  src: https://knowyourmeme.com/memes/mbappe-special
+  best: true

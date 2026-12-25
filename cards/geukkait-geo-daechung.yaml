@@ -1,0 +1,113 @@
+id: geukkait-geo-daechung
+name:
+  ko: 그까이꺼 대충
+  en: '"Who cares, just wing it!" (Gag Concert''s Security Guard)'
+aliases:
+- 장동민 그까이꺼
+- 봉숭아학당 경비아저씨
+- 그까이꺼 그냥 뭐 대충
+- 경비 아저씨 그까이꺼
+kind: scene
+origin:
+  region: kr
+  source: 개그콘서트 '봉숭아 학당' 경비 캐릭터 (KBS)
+  year: 2004
+  who: 장동민
+  line: 그까이꺼 그냥 뭐 대~충!
+  look: 초록 모자와 점퍼 차림의 경비 아저씨가 무대 교실에서 시큰둥하게 말하는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EA%B2%BD%EB%B9%84(%EB%B4%89%EC%88%AD%EC%95%84%20%ED%95%99%EB%8B%B9)
+  src2: https://lady.khan.co.kr/entertainment/article/6137
+fetch:
+  query:
+  - 장동민 그까이꺼 대충
+  urls:
+  - url: https://www.youtube.com/watch?v=7txgIJ1phRU
+    start: '0:24.0'
+    end: '0:29.3'
+    note: 'KBS COMEDY: 크큭티비 — 봉숭아 학당 경비 아저씨가 ''그까이꺼 대충'' 하며 수업을 넘기는 장면'
+  local: null
+meaning: 어려운 일도 별것 아니라는 듯 대충 넘기는 말
+explain: KBS 〈개그콘서트〉 '봉숭아 학당'에서 장동민이 연기한 경비 아저씨의 유행어. 충청도 사투리로 뭘 하겠다고 나서다가 딴죽을 걸면 '그까이꺼 그냥 뭐 대충' 하며 겉만 그럴듯하게 넘긴다.
+  힘든 일을 별것 아닌 듯 얼렁뚱땅 넘길 때 쓴다.
+meaning_en: A catchphrase of a lazy security-guard character in a Korean sketch show, used to wave off a hard task
+  as nothing.
+emotion:
+- 능청
+- 대충
+- 웃김
+use_when:
+- 과제 마감이 내일인데 아직 한 글자도 못 썼을 때
+- 발표 순서가 갑자기 앞당겨졌는데 준비를 못 했을 때
+- 룸메이트가 설거지를 언제 할 거냐고 물을 때
+- 토익 점수를 올리겠다는 계획을 세우면서 공부 계획은 안 세웠을 때
+use_when_en:
+- When the assignment is due tomorrow and you haven't written a word
+- When your presentation slot is suddenly moved up and you're unprepared
+- When your roommate asks when you'll do the dishes
+- When you plan to raise your test score but have no study plan
+avoid:
+- 실제로 안전이 걸린 일을 대충 하겠다는 글
+- 특정인의 일하는 태도를 비꼬는 글
+- 광고·공모전에 방송 장면 그대로 쓰기
+avoid_en:
+- Posts about doing safety-critical work carelessly
+- Posts that jab at a specific person's work attitude
+- Using the broadcast clip as is in ads or contests
+swap:
+  keep:
+  - 충청도 사투리 말투
+  - '''대''를 길게 늘이는 억양'
+  change:
+  - 대충 넘기려는 일
+edit:
+  layout: hero
+  sec: 5.5
+  audio: original
+  note: 3~5초, 원래 소리 그대로. 앞에 부담스러운 일을 먼저 보여 준다.
+  example:
+    situation: 마감 하루 전인데 아직 과제를 시작도 안 했을 때
+    text: 그까이꺼 그냥 뭐 대~충!
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: high
+  note: 방송 장면이라 저작권은 KBS에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 장동민
+  works:
+  - 개그콘서트
+  - 봉숭아 학당
+  situations:
+  - 대충
+  - 능청
+  - 얼렁뚱땅
+  - 마감 직전
+  see:
+  - 초록 모자
+  - 점퍼 입은 경비
+  - 무대 교실
+  - 시큰둥한 표정
+  topic:
+  - 코미디
+  - 말투·대사
+  from:
+  - 개그콘서트
+  - 봉숭아 학당
+  find:
+  - 초록 모자 경비 아저씨 개그맨
+  - 대충 하자는 유행어
+  - 충청도 사투리 개그
+  - 개콘 경비 아저씨 짤
+  - 그까이꺼 짤

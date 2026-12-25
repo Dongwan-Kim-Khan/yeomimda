@@ -1,0 +1,141 @@
+id: anime-girl-hiding-from-terminator
+name:
+  ko: 터미네이터 피해 숨는 애니 소녀
+  en: Anime Girl Hiding From a Terminator
+aliases:
+- Nono Morikubo Terminator
+- 책상 밑에 숨는 소녀
+- 터미네이터 숨기 짤
+kind: image
+origin:
+  region: global
+  source: Twitter @tonmoh 팬아트 (아이돌마스터 모리쿠보 노노 × T-800)
+  year: 2019
+  who: 모리쿠보 노노(애니 소녀)와 T-800 터미네이터
+  line: null
+  look: 왼쪽엔 붉은 눈으로 수색하는 터미네이터, 오른쪽엔 책상 밑에 떨며 숨은 애니 소녀가 놓인 그림.
+  verified: web
+  src: https://knowyourmeme.com/memes/anime-girl-hiding-from-a-terminator
+  src2: https://imgflip.com/meme/224514655/Anime-Girl-Hiding-from-Terminator
+fetch:
+  query:
+  - Anime Girl Hiding From Terminator template
+  - 터미네이터 책상 밑 짤
+  urls:
+  - url: https://imgflip.com/meme/224514655/Anime-Girl-Hiding-from-Terminator
+    start: null
+    end: null
+    note: 시각 미확인
+  local: null
+template:
+  url: https://i.imgflip.com/3po4m7.jpg
+  page: https://imgflip.com/meme/224514655/Anime-Girl-Hiding-from-Terminator
+  file: cache/_templates/anime-girl-hiding-from-terminator.jpg
+  size:
+  - 581
+  - 633
+  blank: true
+  animated: false
+  boxes:
+  - name: 피하고 싶은 나 (소녀)
+    x: 0.44
+    y: 0.54
+    w: 0.45
+    h: 0.24
+    style: outline
+    align: center
+    valign: middle
+  - name: 쫓아오는 현실 (터미네이터)
+    x: 0.02
+    y: 0.28
+    w: 0.32
+    h: 0.22
+    style: outline
+    align: center
+    valign: middle
+  caption: null
+  note: 글자 없는 원본 빈 틀. 실제로는 왼쪽이 터미네이터, 오른쪽이 소녀.
+meaning: 피하고 싶은 것을 피해 책상 밑에서 떨며 숨는 짤
+explain: 게임 '아이돌마스터'의 모리쿠보 노노가 터미네이터를 피해 책상 밑에 숨은 모습을 그린 팬아트다. 터미네이터와 소녀 자리에 글자를 붙여 쓴다. 마감이나 연락처럼 마주치기 싫은 것에서 도망치고
+  싶을 때 쓴다.
+meaning_en: Cowering under a desk from the thing you desperately want to avoid
+emotion:
+- 공포
+- 도피
+- 긴장
+- 웃김
+use_when:
+- 교수님이 발표자를 뽑으려고 강의실을 둘러볼 때
+- 쉬는 날 사장님 전화가 계속 울릴 때
+- 헬스장 트레이너가 재등록 얘기를 꺼내려고 다가올 때
+- 술자리에서 노래 시킬 사람을 찾는 눈과 마주치기 싫을 때
+use_when_en:
+- When the professor scans the room for a presenter
+- When your boss keeps calling on your day off
+- When the gym trainer approaches to talk about renewing
+- When someone at the party is hunting for the next singer
+avoid: []
+swap:
+  keep:
+  - 책상 아래 숨은 소녀와 수색하는 로봇 구도
+  change:
+  - 소녀 라벨(도망치는 대상)
+  - 터미네이터 라벨(쫓아오는 공포)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 터미네이터에는 '마감', 소녀에는 '나'를 붙이고 소녀 쪽으로 천천히 확대해 떨림을 살린다.
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 팬아트라서 아이돌마스터와 터미네이터 캐릭터 저작권이 함께 걸려요.
+examples: []
+updated: '2026-12-25'
+variants:
+- text: 사무소에 터미네이터가 찾아온 모리쿠보
+  note: 루리웹 유머 게시판 댓글. 짤 상황을 한 줄로 받아 적은 댓글
+  src: https://bbs.ruliweb.com/etcs/board/300143/read/61318807
+  best: true
+  text_en: Morikubo, when a Terminator shows up at the office
+  note_en: Ruliweb humor board comment describing the image
+- text: wasps now that it's summer; me
+  note: imgflip 짤
+  src: https://imgflip.com/i/avo3wm
+  note_en: imgflip meme
+- text: ME; THE KID WHO REMINDED THE TEACHER THAT WE HAVE HOMEWORK
+  note: 'imgflip 짤: 숨은 소녀=나, 터미네이터=숙제 알려 준 애'
+  src: https://imgflip.com/i/6vqh7b
+  note_en: 'imgflip (290K views): girl=me, Terminator=homework kid'
+- text: AUTOCORRECT; ME JUST TRYING TO TYPE 'DUCK'
+  note: 'imgflip 짤: 자동 고침을 피해 숨는 나'
+  src: https://imgflip.com/i/ah371a
+  note_en: 'imgflip meme: me hiding from autocorrect'
+labels:
+  see:
+  - 로봇
+  - 소녀
+  - 책상
+  - 숨은 모습
+  topic:
+  - 애니·만화
+  - 영화
+  - 표정 짤
+  from:
+  - 터미네이터
+  find:
+  - 책상 밑에 숨은 소녀
+  - 붉은 눈 로봇
+  - 마감 피해 숨기
+  - 도망치는 상황
+  - 무서워서 떠는 그림
+  - 알림 피하고 싶을 때

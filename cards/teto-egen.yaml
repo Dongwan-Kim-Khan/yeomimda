@@ -1,0 +1,142 @@
+id: teto-egen
+name:
+  ko: 테토-에겐 성격 유형
+  en: Teto-Egen personality type
+aliases:
+- 테토남
+- 테토녀
+- 에겐남
+- 에겐녀
+- 테토-에겐
+- 연애 먹이사슬
+- 테겐
+- 에토
+- 테토에겐 테스트
+kind: format
+origin:
+  region: kr
+  source: 인터넷 연애·성격 분류 밈 (테스토스테론/에스트로겐)
+  year: 2025
+  who: null
+  line: null
+  look: 테토남·에겐녀 등 호르몬에서 따온 성격 분류. 학술 근거 없는 MBTI류 밈
+  verified: web
+  src: https://namu.wiki/w/%ED%85%8C%ED%86%A0-%EC%97%90%EA%B2%90%20%EC%84%B1%EA%B2%A9%20%EC%9C%A0%ED%98%95
+fetch:
+  query:
+  - 테토 에겐 성격 유형
+  - 테토남 에겐녀
+  urls:
+  - url: https://blog.naver.com/azalea1_1/222381720041
+    start: null
+    end: null
+    note: 유튜브 영상이 아니라 글이 원본.
+  local: null
+meaning: 사람을 테토형과 에겐형으로 나누는 분류 놀이
+explain: 남성 호르몬 테스토스테론과 여성 호르몬 에스트로겐의 이름을 줄인 말이다. 2024년 인스타툰을 거쳐 2025년 중반에 크게 퍼졌고 과학적 근거는 없다. 직진하는 성향이면 테토, 섬세한
+  성향이면 에겐이라 부르며 놀 때 쓴다.
+meaning_en: A just-for-fun sorting of people into 'teto' and 'egen' types.
+emotion:
+- 호기심
+- 웃김
+use_when:
+- 좋아한다는 말을 돌려서 못 하는 친구를 놀릴 때
+- MT에서 장보기를 누가 밀어붙이는지 보고 유형을 정할 때
+- 카톡 말투만 보고 새로 온 알바생의 유형을 점쳐 볼 때
+- 벌레가 나오자 연인 중 누가 나서는지 따져 볼 때
+use_when_en:
+- When teasing a friend who says 'I like you' without hesitation or can't at all
+- When you type people by who takes charge of trip shopping
+- When guessing a new coworker's type from their texting style
+- When checking which partner steps up to a bug
+avoid:
+- 성별 고정관념을 단정적으로 말하기
+- 학술적 근거가 있는 것처럼 설명하기
+- 특정인을 유형으로 규정해 조롱하기
+avoid_en:
+- Stating gender stereotypes as fact
+- Explaining it as if it had a scientific basis
+- Mocking a specific person by labelling them a type
+swap:
+  keep:
+  - 두 유형 대비 구도
+  change:
+  - 분류 대상
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: full 4초, 무음. 두 유형을 좌우 대비 화면으로 한 번에 보여 준다.
+  example:
+    situation: 동기들 성격 분류
+    text: 테토형 vs 에겐형
+    situation_en: Sorting classmates by personality
+    text_en: Teto type vs Egen type
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  popular_since: 2025-06
+risk:
+  level: low
+  note: 성별 고정관념이 들어간 소재라 단정하는 표현은 피하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 이상수(다이어트 콘텐츠 크리에이터, 연애 먹이사슬 글)
+  - 내쪼(인스타툰 작가)
+  works:
+  - 수성일기(네이버 블로그, 2021-06-02)
+  - 내쪼 인스타툰(2024-03-21)
+  - 16 Personalities(비교 대상)
+  situations:
+  - 연애 유형
+  - 성격 테스트
+  - 남자다움·여자다움
+  - 이상형
+  - MBTI 대체
+  - 궁합
+  - 연애 스타일 분류
+  see:
+  - 호르몬
+  topic:
+  - 연애
+  - 인터넷 문화
+  - 줄임말·신조어
+  find:
+  - 성격 유형 놀이
+  - 연애 성향 분류
+  - 남자 여자 유형
+  - 호르몬 성격
+  - MBTI 비슷한 것
+  - 테토남 에겐녀
+  - 연애 유형
+  - 인스타툰 성격
+variants:
+- text: 최강록 셰프가 에겐이라뇨?
+  note: 영상 제목 — 셰프를 테토·에겐으로 분류
+  src: https://www.youtube.com/watch?v=ZEREferIY8g
+  best: true
+  text_en: Chef Choi Kang-rok is an 에겐 (egen type)?
+  note_en: 'Video title: sorting a chef into teto/egen'
+- text: 테겐 / 에토
+  note: 둘을 섞은 파생 말
+  src: https://namu.wiki/w/%ED%85%8C%ED%86%A0-%EC%97%90%EA%B2%90%20%EC%84%B1%EA%B2%A9%20%EC%9C%A0%ED%98%95
+  use: false
+- text: 연애 먹이사슬
+  note: 2021-06-02 블로그 글에 나온 분석이 처음으로 꼽힘
+  src: https://namu.wiki/w/%ED%85%8C%ED%86%A0-%EC%97%90%EA%B2%90%20%EC%84%B1%EA%B2%A9%20%EC%9C%A0%ED%98%95
+  use: false
+- text: 테토남 / 에겐남 / 테토녀 / 에겐녀
+  note: 2025년 중반 크게 유행한 네 가지 유형 이름
+  src: https://namu.wiki/w/%ED%85%8C%ED%86%A0-%EC%97%90%EA%B2%90%20%EC%84%B1%EA%B2%A9%20%EC%9C%A0%ED%98%95
+  use: false
+- text: 침착맨은 테토남일까 에겐남일까?
+  note: 영상 제목 — 방송인을 분류 놀이에 넣음
+  src: https://www.youtube.com/watch?v=VwnjGdt18yU
+  text_en: Is Chimchakman a 테토남 (teto man) or an 에겐남 (egen man)?
+  note_en: Video title sorting a streamer into the types

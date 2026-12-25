@@ -1,0 +1,142 @@
+id: nan-nuguna-yeogin-eodinga
+name:
+  ko: 난 누군가 또 여긴 어딘가
+  en: Who am I, where is this
+aliases:
+- 난 누구 여긴 어디
+- 난 누구? 여긴 어디?
+- 난 어딘가 또 여긴 누군가
+- 난 어디? 여긴 누구?
+- Fblthp
+kind: line
+origin:
+  region: kr
+  source: 듀스 2집 타이틀곡 '우리는' 후렴 첫 소절
+  year: null
+  who: 듀스
+  line: 난 누군가? 또 여긴 어딘가?
+  look: null
+  verified: web
+  src: https://namu.wiki/w/%EB%82%9C%20%EB%88%84%EA%B5%B0%EA%B0%80%20%EB%98%90%20%EC%97%AC%EA%B8%B4%20%EC%96%B4%EB%94%98%EA%B0%80
+fetch:
+  query:
+  - 난 누구 여긴 어디
+  urls: []
+  local: null
+meaning: 주변 상황을 모르고 휘말려 넋이 나간 상태를 나타내는 유행어
+explain: 듀스 2집 타이틀곡 〈우리는〉 후렴의 첫 소절 '난 누군가? 또 여긴 어딘가?'. 낯선 상황에 휘말려 넋이 나갔을 때 쓴다.
+meaning_en: '''Who am I, and where am I?'' — dazed after getting swept into something you don''t understand.'
+emotion:
+- 당황
+- 멘붕
+- 어리둥절
+use_when:
+- 갑자기 낯선 장소·상황에 떨어진 장면 자막
+- 이제야 위화감을 알아차리고 당황하는 장면
+- 낮잠 자고 일어나 아침인지 저녁인지 모를 때
+- 모르는 단톡방에 초대돼 무슨 방인지 모를 때
+- 지하철 환승 중 출구를 잘못 나와 길을 잃었을 때
+use_when_en:
+- Captions for suddenly landing somewhere unfamiliar
+- Finally noticing something's off and panicking
+- When you wake from a nap with no idea if it's morning or evening
+- When you're added to a group chat and have no clue what it is
+- When you take the wrong exit while transferring and get lost
+avoid:
+- 노래 가사를 더 길게 옮겨 적기(한 소절만)
+- 진짜 기억 상실·치매를 놀리는 데 쓰기
+- 틀을 풀어 길게 쓰기
+avoid_en:
+- Copying more of the song lyrics (one phrase only)
+- Using it to tease real memory loss or dementia
+- Loosening the frame into a long sentence
+swap:
+  keep:
+  - '''난 누구? 여긴 어디?'' 틀'
+  change:
+  - 발전형 '난 어딘가 또 여긴 누군가'로 뒤집기
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: band 2.0초, 무음. 낯선 곳에 떨어진 컷에 한 줄로 올린다.
+  example:
+    situation: 졸다 깼는데 수업 끝남
+    text: 난 누군가? 또 여긴 어딘가?
+    situation_en: Dozed off, woke up, class is over
+    text_en: Who am I? And where am I?
+tts:
+  ok: true
+  read: 난 / **누군가**? / 또 여긴 / **어딘가**?
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 가사를 길게 옮겨 쓰지 마세요.
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 듀스
+  - 정몽준
+  - 폴 고갱
+  - 이수근
+  - 김시덕
+  - 변기수
+  works:
+  - 우리는(듀스 2집)
+  - 개그콘서트 '누구?' 코너(2006년경)
+  - 매직 더 개더링 Fblthp 카드
+  - 싸이 '나의 월요일'
+  situations:
+  - 멘붕
+  - 정줄놓
+  - 상황 파악 못 함
+  - 당황
+  - 낯선 곳
+  - 혼란
+  - 들켰다
+  topic:
+  - 노래
+  - 말투·대사
+  - 코미디
+  from:
+  - 듀스
+  - 개그콘서트
+  find:
+  - 넋 나간 상태
+  - 나는 누구 여긴 어디
+  - 정신 못 차림
+  - 상황 파악 못함
+  - 당황한 순간
+  - 멍한 표정
+  - 가요 후렴
+  - 어리둥절
+variants:
+- text: 난 누군가 또 여긴 어딘닭
+  note: 유튜브 쇼츠 제목, 닭 영상에 말장난으로 붙임
+  src: https://www.youtube.com/shorts/vo_o3c5JM_U
+  best: true
+  text_en: 난 누군가 또 여긴 어딘닭 (Who am I, where am I — with a chicken pun)
+  note_en: 'YouTube Shorts title: pun on a chicken video'
+- text: 난 어딘가 또 여긴 누군가
+  note: 나무위키가 적은 발전형
+  src: https://namu.wiki/w/%EB%82%9C%20%EB%88%84%EA%B5%B0%EA%B0%80%20%EB%98%90%20%EC%97%AC%EA%B8%B4%20%EC%96%B4%EB%94%98%EA%B0%80
+  use: false
+- text: 난 어디? 여긴 누구?
+  note: 발전형
+  src: https://namu.wiki/w/%EB%82%9C%20%EB%88%84%EA%B5%B0%EA%B0%80%20%EB%98%90%20%EC%97%AC%EA%B8%B4%20%EC%96%B4%EB%94%98%EA%B0%80
+  use: false
+- text: ここはどこ? 俺は誰?
+  note: 2000년 이전 일본 영상물의 비슷한 표현(여긴 어디? 난 누구?)
+  src: https://namu.wiki/w/%EB%82%9C%20%EB%88%84%EA%B5%B0%EA%B0%80%20%EB%98%90%20%EC%97%AC%EA%B8%B4%20%EC%96%B4%EB%94%98%EA%B0%80
+  use: false
+- text: 명상의 시간~ 나는 누군가..또 여긴 어딘가..
+  note: 유튜브 쇼츠 제목, 멍하니 있는 모습에 붙임
+  src: https://www.youtube.com/shorts/-67bTDDFzfc
+  text_en: Meditation time~ Who am I.. and where is this..
+  note_en: YouTube Shorts title on someone spacing out

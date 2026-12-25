@@ -1,0 +1,113 @@
+id: jontron-wtf
+name:
+  ko: 존트론 WHAT. WHAT THE F—?
+  en: 'JonTron: "What. What the f—?"'
+aliases:
+- 존트론 와트 더 퍽
+- JonTron WHAT
+- 존트론 비명
+- 존트론 WTF
+kind: scene
+origin:
+  region: global
+  source: JonTron 〈Anti Drug Games〉 (유튜브 영상)
+  year: 2014
+  who: 존트론(Jon Jafari)
+  line: What? What the fuck?
+  look: 수염 난 곱슬머리 남자가 소파에 앉아 얼굴을 찡그리며 눈을 크게 뜨고 소리치는 클로즈업
+  verified: checked
+  src: https://knowyourmeme.com/videos/98374-jontron--2
+  src2: https://namu.wiki/w/JonTron
+fetch:
+  query:
+  - 존트론 what the fuck
+  - JonTron WHAT WHAT THE F
+  urls:
+  - url: https://www.youtube.com/watch?v=iYk1Obt9UGQ
+    start: '4:19.4'
+    end: '4:23.0'
+    note: '''What?'' 하고 이어서 ''What the f—?'' 하고 외치는 장면 (〈Anti Drug Games〉 4분 19초쯤)'
+  local: null
+meaning: 믿기지 않는 걸 본 순간의 '뭐라고?!' 절규
+explain: 미국 유튜버 존트론이 마약 반대 게임을 소개하는 영상 〈Anti Drug Games〉에서 터뜨린 'What. What the f—?'. 어이없는 걸 봤을 때의 반응 영상으로 퍼졌다. 이해가
+  안 되는 상황을 마주했을 때 쓴다.
+meaning_en: A shocked, disbelieving "What?! What the f—?" shout at something that makes no sense.
+emotion:
+- 경악
+- 어이없음
+- 절규
+- 웃김
+use_when:
+- 카드 명세서의 합계 금액을 열어 봤을 때
+- 교수님이 기말고사를 한 주 앞당긴다고 말했을 때
+- 친구가 3시간 늦고 '5분 늦음'이라고 문자했을 때
+- 게임 서버 점검이 또 연장된다는 공지를 봤을 때
+- 치킨 가격이 또 올랐다는 걸 알았을 때
+use_when_en:
+- When you open the total on your credit card statement
+- When the professor moves the final exam up by a week
+- When a friend arrives three hours late and texts '5 minutes late'
+- When you see the game server maintenance got extended again
+- When you learn chicken prices went up again
+avoid:
+- 진짜 사고·재난 소식 영상
+- 민감한 정치 이야기를 다루는 영상
+- 유튜버 영상을 광고에 그대로 쓰기
+avoid_en:
+- Footage of real accidents or disasters
+- Videos about sensitive political topics
+- Using the YouTuber's footage as-is in ads
+swap:
+  keep:
+  - '''What?'' 다음에 이어지는 터지는 외침'
+  change:
+  - 어이없는 대상
+edit:
+  layout: hero
+  sec: 3.5
+  audio: original
+  note: 4초쯤, 원래 소리 그대로. 앞에 어이없는 화면을 1초 보여 주고 'What?'에서 들어간다. 욕은 필요하면 소리만 가린다.
+  example:
+    situation: 카드 명세서의 합계 금액을 열어 봤을 때
+    text: WHAT. WHAT THE F—?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 유튜버 영상이라 저작권은 만든 사람에게 있어요. 욕이 들어 있는 장면이에요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 존트론
+  works:
+  - Anti Drug Games
+  situations:
+  - 어이없음
+  - 경악
+  - 황당한 소식
+  - 반응
+  see:
+  - 수염 남자
+  - 소파
+  - 찡그린 얼굴
+  topic:
+  - 유튜버·스트리머
+  - 영어권 밈
+  - 표정 짤
+  - 말투·대사
+  from:
+  - JonTron
+  find:
+  - 수염 난 남자가 소리 지르는 짤
+  - 존트론 비명
+  - what the fuck 외치는 유튜버
+  - 어이없을 때 반응 영상
+  - 곱슬머리 남자 경악

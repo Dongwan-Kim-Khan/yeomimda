@@ -1,0 +1,114 @@
+id: gyeou-11-12bae
+name:
+  ko: 맛있다고 해봐야 겨우 11~12배
+  en: Even at best, only 11-12 times better
+aliases:
+- 11배에서 12배
+- 맛있다고 해봐야 겨우
+- 비스켓 올리버 와인 대사
+kind: line
+origin:
+  region: kr
+  source: 만화 〈한마 바키〉 초절!! 감옥 배틀 편
+  year: null
+  who: 비스켓 올리버
+  line: 맛있다고 해봐야 겨우 11배~12배! 기쁨도 겨우 14배~15배!
+  look: 초고가 와인 85년산 로마네 꽁띠를 마시고 극찬한 뒤 갑자기 병을 깨며 내뱉는 만화 장면
+  verified: web
+  src: https://namu.wiki/w/%EB%A7%9B%EC%9E%88%EB%8B%A4%EA%B3%A0%20%ED%95%B4%EB%B4%90%EC%95%BC%20%EA%B2%A8%EC%9A%B0%2011~12%EB%B0%B0
+  src2: https://www.dogdrip.net/728451023
+fetch:
+  query:
+  - 한마 바키 11~12배
+  - 비스켓 올리버 로마네 꽁띠
+  urls: []
+  local: null
+meaning: 값은 훨씬 비싼데 만족은 겨우 열몇 배뿐이라는 트집
+explain: 만화 〈한마 바키〉에서 비스켓 올리버가 바키의 도발에 약이 올라, 비싼 와인을 칭찬하다 말고 병을 깨며 '맛있다고 해봐야 겨우 11배~12배!'라고 한 대사다. 2019년 디시 주류 갤러리의
+  댓글에서 밈이 됐다. 비싼 물건의 가성비를 웃기게 꼬집을 때 쓴다.
+meaning_en: A Baki manga line dismissing an absurdly expensive wine as 'only 11-12x tastier,' used to tease diminishing
+  returns on luxury goods.
+emotion:
+- 황당
+- 웃김
+- 비꼼
+use_when:
+- 백만 원 넘는 키보드나 헤드폰 리뷰를 보며 가성비를 따질 때
+- 친구가 비싼 오마카세를 먹고 와서 괜히 심술 섞인 농담을 던질 때
+- 게임 현질 장비와 기본 장비 차이가 생각보다 적다고 투덜거릴 때
+- 비싼 카페 메뉴를 마셔 보고 솔직한 맛 평가를 과장해서 말할 때
+use_when_en:
+- When joking about the price-to-value ratio of pricey keyboards or headphones
+- When playfully teasing a friend bragging about an expensive omakase meal
+- When complaining that pricey in-game gear feels barely stronger than free gear
+- When exaggerating a lukewarm review of an overpriced cafe drink
+avoid:
+- 타인의 취미나 소비를 진지하게 모욕하는 댓글
+- 만화 원본 컷을 상업 홍보물에 그대로 삽입
+avoid_en:
+- Actually insulting someone's hobbies or spending habits
+- Putting the copyrighted manga panel directly in commercial ads
+swap:
+  keep:
+  - 겨우 11~12배, 기쁨도 14~15배라는 구체적 배수
+  - 좋은 걸 인정하면서 화내는 모순
+  change:
+  - 비교하는 물건
+  - 평가 항목(맛/재미/성능)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 가격표가 크게 뜬 직후 반전으로 배수 자막을 얹으면 템포가 산다.
+  example:
+    situation: 친구가 40만 원짜리 마우스를 샀다고 자랑할 때
+    text: 클릭감이 좋아봐야 겨우 11~12배…
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 만화·애니 원본 컷은 저작권이 출판사에 있어서 말투만 쓰는 게 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 비스켓 올리버
+  - 이타가키 케이스케
+  works:
+  - 한마 바키
+  - 바키 시리즈
+  situations:
+  - 가성비
+  - 사치
+  - 허세
+  - 비교
+  see:
+  - 만화 컷
+  - 와인병
+  - 근육질 남자
+  topic:
+  - 애니·만화
+  - 말투·대사
+  - 돈
+  - 쇼핑
+  from:
+  - 한마 바키
+  - 주류 갤러리
+  find:
+  - 비싼 와인 11배 12배
+  - 기쁨도 겨우 14배 15배
+  - 주류갤 와인 만화 대사
+  - 가성비 따지는 만화 짤
+variants:
+- text: XX가 맛있다고 해봐야 겨우 11배~12배... 아앗 존나 맛있다아앗
+  note: 역으로 극찬할 때 쓰는 바리에이션
+  src: https://namu.wiki/w/%EB%A7%9B%EC%9E%88%EB%8B%A4%EA%B3%A0%20%ED%95%B4%EB%B4%90%EC%95%BC%20%EA%B2%A8%EC%9A%B0%2011~12%EB%B0%B0
+  text_en: Even at best it's only 11-12x better... oh man, it's insanely good!
+  note_en: Inverted praise variant

@@ -1,0 +1,129 @@
+id: salt-bae
+name:
+  ko: 솔트배
+  en: Salt Bae
+aliases:
+- 소금 뿌리는 셰프
+- '#saltbae'
+- Nusr-Et
+- Salt Bae
+kind: scene
+origin:
+  region: global
+  source: 누스렛 레스토랑 영상
+  year: 2017
+  who: 누스렛 괵체
+  line: null
+  look: 선글라스 셰프가 팔을 꺾어 팔꿈치로 소금을 흩뿌림
+  verified: checked
+  src: https://knowyourmeme.com/memes/21971
+fetch:
+  query: []
+  urls:
+  - url: https://www.youtube.com/watch?v=9rXb8z5VYI4
+    start: '0:31.5'
+    end: '0:36.0'
+    note: 36초 'Ottoman Steak'(2017-01-07 누스렛 인스타)과 길이·내용이 일치하는 제3자 업로드. 32~35초에 선글라스·흰 티 차림 남자가 소금을 뿌리는 동작이 나옴.
+  - url: https://media.giphy.com/media/3o7P4F86TAI9Kz7XYk/giphy.mp4
+    start: null
+    end: null
+    note: 'GIPHY 원형 짤: Salt Bae GIF'
+  local: null
+meaning: 멋 부리며 마무리 한 스푼
+explain: 선글라스를 쓴 셰프 누스렛 괵체가 팔을 꺾어 팔꿈치로 소금을 흩뿌리는 레스토랑 영상 짤. 멋을 부리며 마무리로 한 가지를 더할 때 쓴다.
+meaning_en: A stylish final sprinkle to finish things off.
+emotion:
+- 허세
+- 마무리
+use_when:
+- 마지막 한 방 추가(양념, 한 줄 더)
+- 라면 마지막에 치즈 한 장을 폼 나게 얹을 때
+- 발표 마지막 장에 반전 멘트를 멋있게 넣을 때
+- 케이크 위에 딸기를 마지막으로 올려 완성할 때
+use_when_en:
+- Adding a final touch (seasoning, one more line)
+- When you top the ramen with a slice of cheese in style
+- When you drop a slick twist on the final slide
+- When you finish a cake with a final strawberry on top
+avoid:
+- 실존 셰프를 조롱하는 쪽으로 쓰기
+- 옛날 밈인데 새 밈처럼 소개하기
+- 마지막 한 방이 아닌 평범한 컷에 쓰기
+avoid_en:
+- Mocking the real chef
+- Introducing this dated meme as a new one
+- Ordinary shots that aren't the finishing touch
+swap:
+  keep:
+  - 팔꿈치 소금
+  change: []
+edit:
+  layout: hero
+  sec: 2.5
+  audio: original
+  note: hero 2.5초. 마지막 한 방(양념·한 줄 더) 컷에 팔꿈치 소금 동작을 박에 맞춰 올린다. 원음 또는 무음.
+tts:
+  ok: false
+  read: null
+era:
+  status: stale
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 실제 사람이 나온 영상이에요. 놀림감으로 쓰지 않게 조심하세요.
+examples: []
+updated: '2026-12-14'
+labels:
+  people:
+  - 누스렛 괵체(Nusret Gökçe, 문서 표기 Nusret Gökçe)
+  - 마르코 루비오(2018 논쟁)
+  - 니콜라스 마두로(2018 방문 영상)
+  - 리오넬 메시(2022 월드컵 영상)
+  works:
+  - Nusr-Et(레스토랑)
+  - Ottoman steak(2017-01-07 영상 제목)
+  situations:
+  - 허세
+  - 과시
+  - 멋부리기
+  - 양념 뿌리기
+  - 고급 요리
+  - 비싼 식당
+  - 팔뚝으로 소금
+  see:
+  - 요리사
+  - 소금
+  - 고기
+  - 선글라스
+  topic:
+  - 음식
+  - 인터넷 문화
+  from:
+  - 누스렛
+  - Nusr-Et
+  find:
+  - 소금 뿌리는 요리사
+  - 팔꿈치로 소금
+  - 선글라스 쓴 셰프
+  - 스테이크 굽는 사람
+  - 멋 부리는 요리사
+  - 마무리 소금
+  - 고기 위에 소금
+variants:
+- text: '#GritsBae'
+  note: 2017-01-08 그리츠(옥수수죽) 패러디 영상
+  src: https://knowyourmeme.com/memes/21971
+  best: true
+  note_en: 2017-01-08 grits parody video
+- text: '#fairybae(페어리 브레드에 무지개 스프링클)'
+  note: 2017-01-09 패러디 영상
+  src: https://knowyourmeme.com/memes/21971
+  text_en: '#fairybae (rainbow sprinkles on fairy bread)'
+  note_en: A 2017-01-09 parody video
+- text: You vs. The Guy She Tells You Not to Worry About 형식
+  note: 2017-01-07 소금 뿌리는 사진으로 만든 이미지(48시간 안에 좋아요 4.8만)
+  src: https://knowyourmeme.com/memes/21971
+  use: false

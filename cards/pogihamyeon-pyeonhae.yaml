@@ -1,0 +1,107 @@
+id: pogihamyeon-pyeonhae
+name:
+  ko: 포기하면 편해
+  en: Giving Up Is Easy
+aliases:
+- 안 감독 포기하면 편해
+- 안선생님 포기하면 편해
+kind: image
+origin:
+  region: global
+  source: 만화 〈슬램덩크〉 패러디 짤방
+  year: null
+  who: 안한수(안 감독)
+  line: 포기하면 편해
+  look: 〈슬램덩크〉 안한수 감독이 해탈한 듯 담담한 표정으로 말풍선을 띄우는 패러디 만화 컷
+  verified: web
+  src: https://namu.wiki/w/%ED%8F%AC%EA%B8%B0%ED%95%98%EB%A9%B4%20%ED%8E%B8%ED%95%B4
+  src2: https://www.todayhumor.co.kr/board/view.php?table=humordata&no=1396923
+fetch:
+  query:
+  - 슬램덩크 포기하면 편해
+  - 안선생님 포기하면 편해
+  urls: []
+  local: null
+meaning: 원작 명대사를 반대로 비틀어 체념이나 반어적 자극을 주는 말
+explain: 만화 〈슬램덩크〉에서 안한수 감독의 원래 대사는 '단념하면 바로 그때 시합은 끝나는 거야'로, 포기하지 말라는 뜻이다. 인터넷에서는 이 장면에 정반대 문구인 '포기하면 편해'를 붙였다.
+  체념을 농담하거나 반어적으로 마음을 다잡을 때 쓴다.
+meaning_en: An inverted meme edit of Coach Anzai's famous Slam Dunk quote ('If you give up, the game is over'),
+  used for mock defeatism or reverse-psychology motivation.
+emotion:
+- 체념
+- 웃김
+- 자조
+- 해탈
+use_when:
+- 밤샘 시험공부 도중 진도가 도저히 안 나갈 때
+- 다이어트 중 야식 유혹 앞에서 속마음이 흔들릴 때
+- 게임 랭크가 계속 떨어져 마음을 비우고 싶을 때
+- 수험생이 책상 앞에 반어법처럼 붙여 마음을 다잡을 때
+use_when_en:
+- When late-night exam cramming feels completely hopeless
+- When tempted by late-night snacks during a diet
+- When your ranked-game losing streak makes you detach emotionally
+- When a student pins it on a desk as reverse-psychology motivation
+avoid:
+- 진짜 우울하거나 극단적인 선택을 떠올릴 수 있는 힘든 상황
+- 실제 상담·치료나 진지한 응원 메시지
+avoid_en:
+- Moments of real despair or mental health crisis
+- Serious counseling or genuine encouragement messages
+swap:
+  keep:
+  - 안 감독의 담담한 표정
+  - 원작을 반대로 뒤집은 짧은 문장
+  change:
+  - 포기하고 싶은 대상
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 지친 표정의 정지 화면에 잔잔한 말풍선 자막을 얹으면 원작 패러디 느낌이 산다.
+  example:
+    situation: 헬스장 가기 귀찮아 침대에 누웠을 때
+    text: 오늘 운동... 포기하면 편해...
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  - 40s
+  popular_since: null
+risk:
+  level: mid
+  note: 만화 원작 그림을 패러디한 짤이라 이미지를 그대로 영상이나 상업물에 쓰면 저작권 문제가 생길 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 안한수
+  works:
+  - 슬램덩크
+  situations:
+  - 체념
+  - 시험
+  - 유혹
+  - 다이어트
+  see:
+  - 안경 쓴 감독
+  - 담담한 표정
+  - 만화 컷
+  topic:
+  - 애니·만화
+  - 표정 짤
+  - 말투·대사
+  - 일본 밈
+  - 시험
+  - 회사
+  from:
+  - 슬램덩크
+  find:
+  - 안경 쓴 농구 감독 포기 짤
+  - 슬램덩크 정반대 패러디
+  - 포기하면 시합 종료 패러디

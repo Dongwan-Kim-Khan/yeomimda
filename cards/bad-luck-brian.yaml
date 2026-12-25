@@ -1,0 +1,156 @@
+id: bad-luck-brian
+name:
+  ko: 배드 럭 브라이언
+  en: Bad Luck Brian
+aliases:
+- Bad luck Brian
+- 운 없는 브라이언
+- 불운 브라이언
+kind: image
+origin:
+  region: global
+  source: 한 미국 학생의 7학년 학교 사진(교장이 다시 찍으라고 해 일부러 이 모습)
+  year: 2012
+  who: 사진 속 학생
+  line: null
+  look: 교복 조끼에 체크 셔츠, 교정기가 보이는 어색한 미소의 인물 사진 위아래에 흰 글씨 캡션
+  verified: web
+  src: https://namu.wiki/w/Bad%20luck%20Brian
+  src2: null
+fetch:
+  query:
+  - Bad Luck Brian meme
+  urls:
+  - url: https://www.youtube.com/watch?v=G48Y-qS68Fs
+    start: null
+    end: null
+    note: BuzzFeedVideo — 이미지 밈이라 영상 시각은 없음. 2012-01-23 사진 속 학생의 친구가 레딧에 학교 앨범 사진을 올린 것이 시작(KYM).
+  local: null
+template:
+  url: https://i.imgflip.com/1bip.jpg
+  page: https://imgflip.com/memetemplate/61585/Bad-Luck-Brian
+  file: cache/_templates/bad-luck-brian.jpg
+  size:
+  - 475
+  - 562
+  blank: true
+  animated: false
+  boxes:
+  - name: 위 상황
+    x: 0.04
+    y: 0.02
+    w: 0.92
+    h: 0.2
+    style: outline
+    align: center
+    valign: top
+  - name: 아래 불운한 결과
+    x: 0.04
+    y: 0.78
+    w: 0.92
+    h: 0.2
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: imgflip 인기 틀. 고전 위·아래 2줄 캡션형.
+meaning: 지지리도 운 없는 상황을 적는 사진 캡션 밈
+explain: 조끼에 체크 셔츠를 입고 교정기를 드러낸 채 어색하게 웃는 7학년 학교 사진이 원본이다. 2012년에 퍼졌고, 사진 위아래에 흰 글씨로 일과 그 불운한 결말을 적는다. 잘될 뻔한 일이
+  하필 나에게만 꼬였을 때 쓴다.
+meaning_en: A classic school-photo caption meme about hopelessly bad luck.
+emotion:
+- 불운
+- 체념
+use_when:
+- 벼락치기에서 빼먹은 딱 한 단원에서 문제가 몰려 나왔을 때
+- 우산을 사서 나오자마자 비가 뚝 그쳤을 때
+- 한 시간 줄 선 맛집이 내 앞에서 재료 소진일 때
+- 지각 안 한 유일한 날에 교수님이 휴강하셨을 때
+use_when_en:
+- When the one chapter you skipped is most of the exam
+- When the rain stops the moment you buy an umbrella
+- When the restaurant sells out right in front of you after an hour
+- When class is cancelled on the one day you weren't late
+avoid:
+- 사진 속 실존 인물을 조롱하는 용도
+- 위아래 캡션 형식을 깨고 한 줄만 쓰기
+- 진짜 불행한 일에 얹기
+avoid_en:
+- Using it to mock the real person in the photo
+- Breaking the top-and-bottom caption format with just one line
+- Putting it on something truly tragic
+swap:
+  keep:
+  - 사진+위아래 캡션 형식
+  change:
+  - 캡션 문장
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 주인공 칸에 2초. 일이 꼬이는 장면 뒤에 사진 위아래 흰 캡션 형식으로. 소리 없음.
+  example:
+    situation: 운 없는 일이 겹친 날 (위·아래 글자)
+    text: 첫 월급 받음 / 그날 폰 액정 깨짐
+    situation_en: A day of piled-up bad luck (top/bottom text)
+    text_en: Got my first paycheck / phone screen cracked that day
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 실존 일반인이 어릴 때 찍힌 사진이라 얼굴을 바꾸거나 쓰지 않는 쪽이 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works:
+  - 레딧
+  situations:
+  - 불운
+  - 재수 없음
+  - 반전
+  - 실패
+  - 캡션 밈
+  - 학창시절
+  - 운 나쁨
+  - 웃픈 상황
+  see:
+  - 교복
+  - 체크 셔츠
+  - 교정기
+  - 어색한 미소
+  - 남학생
+  topic:
+  - 학교
+  - 표정 짤
+  - 영어권 밈
+  from:
+  - 레딧
+  find:
+  - 운 없는 남학생
+  - 불운 캡션
+  - 교정기 낀 학생
+  - 어색하게 웃는 사진
+  - 재수 없는 상황
+  - 하는 일마다 꼬임
+variants:
+- text: Parks legally and safely; Gets towed
+  note: imgflip 배드 럭 브라이언 짤 (위·아래 글자)
+  src: https://imgflip.com/i/b60vn0
+  best: true
+  note_en: imgflip Bad Luck Brian meme (top/bottom text)
+- text: TESLA'S SUMMON FEATURE FINALLY WORKS; IT SUMMONS A TOW TRUCK
+  note: imgflip 배드 럭 브라이언 짤
+  src: https://imgflip.com/i/b40e4w
+  note_en: imgflip Bad Luck Brian meme
+- text: they said jazz trombone would make me popular with the girls
+  note: imgflip 배드 럭 브라이언 짤
+  src: https://imgflip.com/i/b86yf0
+  note_en: imgflip Bad Luck Brian meme

@@ -1,0 +1,114 @@
+id: cafebene-ending
+name:
+  ko: 카페베네 엔딩
+  en: The Caffé Bene ending (High Kick Through the Roof)
+aliases:
+- 꾸쥬워마이걸
+- 카페베네 로고 You Are My Girl
+- 지붕킥 엔딩
+- 시간이 멈췄으면 좋겠어요 엔딩
+kind: scene
+origin:
+  region: kr
+  source: 지붕뚫고 하이킥 (MBC 시트콤) 최종회 엔딩
+  year: 2010
+  who: 세경(신세경 분), 지훈(최다니엘 분)
+  line: 잠시 시간이 멈췄으면 좋겠어요.
+  look: 비 오는 차 안의 두 사람 화면이 흑백으로 굳고, 아래에 협찬 로고가 뜨는 마지막 장면
+  verified: checked
+  src: https://namu.wiki/w/You%20Are%20My%20Girl
+  src2: https://www.elle.co.kr/article/1881517
+fetch:
+  query:
+  - 카페베네 엔딩 지붕뚫고 하이킥
+  urls:
+  - url: https://www.youtube.com/watch?v=HiSZdnQumCI
+    start: '10:12.0'
+    end: '10:15.9'
+    note: 지붕뚫고 하이킥 마지막회에서 화면이 흑백으로 멈추고 10분 15초에 카페베네 로고가 뜨는 장면
+  local: null
+meaning: 갑작스럽고 허무하게 끝나는 결말
+explain: MBC 〈지붕뚫고 하이킥〉은 회마다 화면을 멈추고 협찬사 카페베네 로고와 노래 〈You Are My Girl〉(김조한)로 끝냈다. 최종회에서 화면이 흑백으로 멈추며 사고를 암시한 장면이
+  겹쳐져 지금의 밈이 됐다. 기대하던 일이 어이없게 끝났을 때 쓴다.
+meaning_en: A sitcom's finale that froze into black-and-white under a sponsor logo, used when something hopeful
+  ends abruptly.
+emotion:
+- 허무
+- 충격
+- 웃김
+use_when:
+- 합격 확인 직전에 서버가 다운되고 접속이 끊겼을 때
+- 팀플 발표 직전에 노트북이 완전히 꺼졌을 때
+- 오랜 짝사랑 고백을 하기 직전에 상대에게 연인이 있다는 걸 들었을 때
+- 마지막 한 판만 하려던 게임에서 서버 점검이 시작됐을 때
+use_when_en:
+- When the server crashes right before you see your admission result
+- When your laptop dies right before a group presentation
+- When you learn your longtime crush has a partner just before confessing
+- When server maintenance starts during your 'one last match'
+avoid:
+- 실제 사고·사망 소식 영상에 얹기
+- 드라마 속 두 사람의 장면을 놀림거리로 올리는 글
+- 광고·공모전에 드라마 장면 그대로 쓰기
+avoid_en:
+- Laying it over footage of real accidents or deaths
+- Posts that mock the two characters' fate
+- Using the drama clip as is in ads or contests
+swap:
+  keep:
+  - 흑백으로 굳는 화면
+  - 하단 로고
+  change:
+  - 끝나는 장면
+edit:
+  layout: hero
+  sec: 4.0
+  audio: original
+  note: 4초쯤. 끝나는 장면을 정지시켜 흑백으로 바꾸고 아래에 로고를 띄운다.
+  example:
+    situation: 합격자 발표 조회 버튼을 누르자마자 서버가 터졌을 때
+    text: (흑백 정지) 카페베네
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 드라마 장면과 노래라서 저작권은 방송사와 음원 쪽에 있어요.
+examples: []
+updated: '2026-12-23'
+labels:
+  people:
+  - 신세경
+  - 최다니엘
+  - 김조한
+  works:
+  - 지붕뚫고 하이킥
+  - You Are My Girl
+  situations:
+  - 갑작스러운 끝
+  - 허무
+  - 망한 결말
+  - 충격
+  see:
+  - 차 안
+  - 흑백 화면
+  - 하단 협찬 로고
+  - 비 오는 창문
+  topic:
+  - 드라마
+  - 노래
+  - 광고
+  from:
+  - 지붕뚫고 하이킥
+  find:
+  - 화면 멈추고 흑백 되는 드라마 엔딩
+  - 카페베네 로고 뜨는 밈
+  - 갑자기 끝나는 결말 짤
+  - 꾸쥬워마이걸
+  - 지붕킥 마지막회

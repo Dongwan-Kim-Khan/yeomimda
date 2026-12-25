@@ -1,0 +1,132 @@
+id: ajik-moreunda
+name:
+  ko: 아직 모른다 (아모른직다)
+  en: It's not over yet / "We don't know yet"
+aliases:
+- 아모른직다
+- 아다모른직
+- 아 알겠다
+kind: line
+origin:
+  region: kr
+  source: 스타크래프트 이윤열 아프리카TV 개인방송 첫날 시청자 채팅에서 퍼졌다는 설(나무위키·블로그)
+  year: null
+  who: null
+  line: 아직 모른다
+  look: 자막 한 줄. 점수차가 크게 벌어진 경기·게임 화면 위에 "아직 모른다".
+  verified: checked
+  src: https://namu.wiki/w/%EC%95%84%EC%A7%81%20%EB%AA%A8%EB%A5%B8%EB%8B%A4
+  src2: https://a2.bbalri.com/entry/%EC%95%84%EB%AA%A8%EB%A5%B8%EC%A7%81%EB%8B%A4-%EB%9C%BB-%EC%9C%A0%EB%9E%98-%EC%A7%A4-%EC%96%B4%EC%9B%90
+fetch:
+  query:
+  - 아직 모른다 유행어
+  - 아모른직다 뜻
+  urls:
+  - url: https://www.youtube.com/watch?v=dbOqN5b5Rb0
+    start: '1:36.5'
+    end: '1:40.5'
+    note: 해설 영상 자막 '아모른직다와 같이 드립에 가미하여 감칠맛을 살리기도 합니다.'가 뜨는 장면 (이윤열 아프리카TV 원 방송 클립은 유튜브에 없음)
+  local: null
+meaning: 거의 진 상황에서도 끝나지 않았다고 우기거나 놀리는 말
+explain: 큰 점수차로 져서 승부가 사실상 정해진 경기에 다는 말이다. 스타크래프트 선수 이윤열의 개인방송 채팅에서 놀리는 뜻으로 도배되며 퍼졌다고 한다. '아모른직다'로도 적으며, 역전을 바라거나
+  지는 쪽을 약올릴 때 쓴다.
+meaning_en: '''It''s not over yet'' when you''re clearly losing, or to tease the losing side'
+emotion:
+- 오기
+- 조롱
+- 희망
+use_when:
+- 축구가 3대0인데 후반 40분에 치킨을 시키며 버틸 때
+- 시험 10분 전에 범위의 반이 남았는데 책을 펼 때
+- 게임 본진이 깨지기 직전인데 팀원이 항복을 거부할 때
+- 보드게임에서 꼴찌인데 마지막 주사위를 던질 때
+use_when_en:
+- When your team is 3-0 down at minute 85 and you still order chicken
+- When half the syllabus is left ten minutes before the exam and you open the book
+- When your base is about to fall and a teammate refuses to surrender
+- When you're last in a board game with one dice roll left
+avoid:
+- 실제 사고·재난 상황에 쓰기
+- 지고 있는 쪽을 진짜로 조롱하는 말투
+avoid_en:
+- Using it for real accidents or disasters
+- A tone that truly mocks the losing side
+swap:
+  keep:
+  - '"아직 모른다"는 문장 그대로(또는 글자 순서를 바꾼 아모른직다)'
+  change:
+  - 종목·상황(야구·축구·게임·시험)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 점수차가 벌어진 화면 위에 '아직 모른다'를 크게 띄우고, 다음 컷에서 결과를 바로 보여 준다.
+  example:
+    situation: 기말 D-1 진도 30% 남았는데
+    text: 아직 모른다
+    situation_en: Finals D-1, 30% of the material still left
+    text_en: 아직 모른다 (it's not over yet)
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 문구만 쓰고, 특정 선수나 방송 화면은 넣지 마세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 역전
+  - 점수차
+  - 스포츠 응원
+  - 게임
+  - 시험 막판
+  - 희망고문
+  see:
+  - 점수판
+  - 경기 화면
+  topic:
+  - 스포츠
+  - 게임
+  - 말투·대사
+  find:
+  - 점수 크게 지고 있을 때
+  - 역전 우기기
+  - 아직 안 끝났다
+  - 끝난 경기 놀리기
+  - 점수차 많이 벌어진
+  - 역전 가능하다고 우김
+variants:
+- text: '''당구는 끝까지 아모른직다!!'' 박인수의 대역전극'
+  note: PBA 팀리그 역전 장면 유튜브 영상 제목
+  src: https://www.youtube.com/watch?v=synKmAiQxvs
+  best: true
+  text_en: '''In billiards it''s 아모른직다 (not over yet) to the end!!'' Park In-su''s big comeback'
+  note_en: YouTube title of a PBA Team League comeback
+- text: 아모른직다
+  note: 음절을 바꿔 쓰는 변형
+  src: https://namu.wiki/w/%EC%95%84%EC%A7%81%20%EB%AA%A8%EB%A5%B8%EB%8B%A4
+  use: false
+- text: 아 알겠다 / 이젠 안다
+  note: 상황이 더 심해질 때 나오는 표현
+  src: https://namu.wiki/w/%EC%95%84%EC%A7%81%20%EB%AA%A8%EB%A5%B8%EB%8B%A4
+  use: false
+- text: '[감스트의 K리그 설명서] 우승, 아모른직다! 불꽃튀는 현대가 더비의 우승 경쟁!'
+  note: K리그 우승 경쟁 해설 영상 제목
+  src: https://www.youtube.com/watch?v=gaATG1MDtR4
+  text_en: '[Gamst''s K League Guide] The title? 아모른직다 (not over yet)! A fiery Hyundai derby title race!'
+  note_en: Title of a K League title-race commentary video
+- text: 스타 역전 명경기-아모른직다 (Firebathero vs RORO)
+  note: 스타크래프트 역전 경기 영상 제목
+  src: https://www.youtube.com/watch?v=f9mOlAN3Zqs
+  text_en: StarCraft comeback classic - 아모른직다 (it's not over yet) (Firebathero vs RORO)
+  note_en: StarCraft comeback match video title

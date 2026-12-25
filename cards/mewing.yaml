@@ -1,0 +1,109 @@
+id: mewing
+name:
+  ko: 뮤잉
+  en: Mewing (Bye Bye Mewing Shh)
+aliases:
+- Mewing
+- Bye Bye Mewing
+kind: format
+origin:
+  region: global
+  source: 틱톡 · 영국 치과교정의의 혀 위치 이론에서 파생 (2023)
+  year: 2023
+  who: (특정 인물 없음)
+  line: null
+  look: 입술에 검지를 대고 '쉿' 한 뒤 턱선을 손가락으로 훑어 내리며 말할 수 없다는 표시를 하는 손동작
+  verified: web
+  src: https://namu.wiki/w/mewing
+  src2: https://www.dictionary.com/e/slang/mewing/
+fetch:
+  query:
+  - 뮤잉 밈
+  - Bye Bye Mewing Shh
+  urls: []
+  local: null
+meaning: 말 거는 상대에게 '턱선 관리 중이라 조용히 하라'는 장난 제스처
+explain: 영국의 존 뮤가 만든 혀 위치 이론이 아들 마이크 뮤의 유튜브 영상으로 알려지면서 '뮤잉'이라 불렸다. 2023년 말부터 틱톡에서 〈ICEWHORE!〉 음악에 맞춘 '쉿 → 턱선' 손동작이
+  장난 밈이 됐다. 턱선이 바뀐다는 의학적 근거는 없다. 대답하기 싫거나 턱선을 과시하는 척할 때 쓴다.
+meaning_en: A tongue-posture trend turned into a late-2023/2024 TikTok meme where someone puts a finger to their
+  lips ('shh') and traces their jawline to pretend they cannot speak because they are mewing.
+emotion:
+- 능글맞음
+- 허세
+- 장난
+- 무시
+use_when:
+- 친구가 대답하기 곤란한 질문을 던져서 말없이 입만 다물 때
+- 헬스장 거울 앞에서 괜히 턱에 힘주고 진지한 표정을 지을 때
+- 수업 중 멍때리다 친구랑 눈 마주쳤을 때 장난칠 때
+- 사진 찍을 때 과하게 각진 턱선 각도를 잡으며 허세 부릴 때
+use_when_en:
+- When silently refusing to answer a friend's awkward question
+- When jokingly flexing a serious jawline in front of a gym mirror
+- When playfully messing with a friend who catches you zoning out in class
+- When posing overly dramatically for a sharp jawline angle in photos
+avoid:
+- 성인 턱뼈가 확실히 바뀐다는 식으로 건강 정보처럼 단정하기
+- 치아·턱관절 통증을 참으며 강하게 혀로 미는 하드 뮤잉 권장
+- 다른 사람의 턱선이나 외모를 깎아내리는 조롱
+avoid_en:
+- Presenting mewing as proven medical fact that reshapes adult jawbones
+- Encouraging painful or forceful 'hard mewing' that strains the jaw
+- Mocking someone else's jawline or facial appearance
+swap:
+  keep:
+  - 입술에 검지 '쉿' 동작 → 턱선 따라 그리기
+  - 말없이 진지한 무표정
+  change:
+  - 질문을 던지는 상황
+  - 변신 전후로 과장하는 대상
+edit:
+  layout: full
+  sec: 4.0
+  audio: none
+  note: 질문 직후 1~2초간 말없이 '쉿→턱선' 손동작을 클로즈업으로 끊어 주면 장난스러운 단절감이 산다.
+  example:
+    situation: 점심 뭐 먹을지 물어봤는데 친구가 고민하느라 말 안 할 때
+    text: 대답 못 함, 뮤잉 중 🤫
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  popular_since: 2024-01
+risk:
+  level: mid
+  note: 성인 골격 교정 효과는 의학적으로 확인된 바 없고 무리하면 턱관절에 부담을 줄 수 있어요. 유행하는 배경음악을 함께 쓰면 음원 저작권도 확인하세요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people: []
+  works: []
+  situations:
+  - 묵묵부답
+  - 외모 허세
+  - 장난스러운 회피
+  - 전후 비교
+  see:
+  - 입술에 검지
+  - 쉿 동작
+  - 턱선 가리키기
+  - 진지한 표정
+  topic:
+  - 영어권 밈
+  - 틱톡 챌린지
+  - 줄임말·신조어
+  - 건강·운동
+  - 패션·외모
+  - 표정 짤
+  from:
+  - 틱톡
+  find:
+  - 쉿 하고 턱선 가리키는 밈
+  - 혀 입천장 턱선 운동
+  - 바이바이 뮤잉 손동작
+  - 외모 업그레이드 턱선 밈
+  - 알파세대 쉿 턱선 제스처

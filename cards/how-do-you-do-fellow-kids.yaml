@@ -1,0 +1,149 @@
+id: how-do-you-do-fellow-kids
+name:
+  ko: How do you do, fellow kids? (스티브 부세미 스케이트보드 짤)
+  en: How Do You Do, Fellow Kids?
+aliases:
+- Fellow kids
+- 스티브 부세미 짤
+- 젊은 척하는 어른 짤
+- 30 Rock 스케이트보드
+kind: image
+origin:
+  region: global
+  source: NBC 시트콤 30 Rock 시즌6 8화 'The Tuxedo Begins'(2012-02-16 방영) 스티브 부세미 장면
+  year: 2012
+  who: 스티브 부세미(탐정 레니 워니악 역)
+  line: How do you do, fellow kids?
+  look: 청소년처럼 변장한 중년 남성이 거꾸로 쓴 빨간 모자를 쓰고 스케이트보드를 든 채 고등학교 복도에 서 있는 장면 캡처. 큰 자막 한 줄.
+  verified: web
+  src: https://knowyourmeme.com/memes/how-do-you-do-fellow-kids
+  src2: https://www.dailydot.com/memes/how-do-you-do-fellow-kids-meme
+fetch:
+  query:
+  - How do you do fellow kids meme
+  - Steve Buscemi skateboard meme
+  urls:
+  - url: https://www.youtube.com/watch?v=fiOMbqPHFwo
+    start: null
+    end: null
+    note: 30 Rock Official(공식) — 'How Do You Do Fellow Kids? | 30 Rock'(100초). 제목으로만 확인했고 대사 시각은 못 잡음.
+  local: null
+template:
+  url: https://i.imgflip.com/z2nqj.jpg
+  page: https://imgflip.com/meme/58910635/Steve-Buscemi-Fellow-Kids
+  file: cache/_templates/how-do-you-do-fellow-kids.jpg
+  size:
+  - 900
+  - 720
+  blank: true
+  animated: false
+  boxes:
+  - name: 아래 자막 (어색한 유행어)
+    x: 0.05
+    y: 0.78
+    w: 0.9
+    h: 0.19
+    style: outline
+    align: center
+    valign: bottom
+  caption: null
+  note: 30 Rock 스티브 부세미 고해상도 빈 틀(자막 없음). 아래 한 줄 자막.
+meaning: 어색하게 젊은 척하는 어른이나 계정을 놀리는 짤
+explain: 미국 시트콤 '30 Rock' 2012년 방영분에서 스티브 부세미가 연기한 중년 남성이 고등학생처럼 차려입고 인사하는 장면이다. 그 무리가 아닌데 말투를 억지로 흉내 내는 사람이나 회사를
+  놀릴 때 쓴다.
+meaning_en: 'Steve Buscemi posing as a teen in ''30 Rock'': mocking outsiders who awkwardly act like they belong.'
+emotion:
+- 어색함
+- 민망함
+- 비꼼
+use_when:
+- 학과장님이 공지 메일에 신조어를 세 개나 넣었을 때
+- 은행 공식 계정이 최신 춤 챌린지를 뻣뻣하게 따라 할 때
+- 졸업한 선배가 새내기 술자리에 과잠을 입고 나타났을 때
+- 게임을 한 번도 안 해 본 삼촌이 게임 용어로 말을 걸 때
+use_when_en:
+- When the department head packs three slang words into a notice
+- When a bank's account stiffly does the latest dance challenge
+- When an alum shows up at the freshman party in a varsity jacket
+- When your non-gamer uncle greets you in gaming slang
+avoid:
+- 특정 실존 인물을 조롱하는 맥락
+- 배우 얼굴 이미지를 그대로 쓰기
+avoid_en:
+- Contexts that mock a specific real person
+- Using the actor's face image as is
+swap:
+  keep:
+  - 스케이트보드 든 어색한 변장 이미지
+  - '''fellow kids'' 영어 문장'
+  change:
+  - 이미지 위 상황 자막(원 문장 유지)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 어색한 유행어가 나온 직후 짤을 띄우고, 모자를 거꾸로 쓴 모습에 그 회사나 인물 이름표만 붙인다.
+  example:
+    situation: 학교 공식 인스타가 유행어를 억지로 쓴 순간
+    text: How do you do, fellow kids?
+    situation_en: When the school's official Instagram forces a buzzword
+    text_en: How do you do, fellow kids?
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 원본은 NBC 방송 장면 캡처이고 실제 배우 얼굴이 핵심이에요. 직접 만든 비슷한 상황으로 바꿔 쓰는 편이 안전해요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 스티브 부세미
+  works:
+  - 30 Rock
+  situations:
+  - 젊은 척
+  - 브랜드 계정
+  - 어색함
+  - 세대 차이
+  - 유행어 억지
+  see:
+  - 스케이트보드
+  - 빨간 모자
+  - 학생
+  - 아저씨
+  topic:
+  - 영어권 밈
+  - 드라마
+  - 표정 짤
+  from:
+  - 30 Rock
+  - 30락
+  find:
+  - 젊은 척하는 아저씨
+  - 어른이 청소년 흉내
+  - 기업 계정 유행어
+  - 스케이트보드 든 중년
+  - 어색한 젊은 말투
+  - 학교 복도 어른
+  - 세대 차이 짤
+variants:
+- text: 'The guy who runs the SunnyD twitter:'
+  note: imgflip 사용자 짤. 기업 트위터 담당자가 젊은 척할 때
+  src: https://imgflip.com/i/4lx4vd
+  best: true
+  note_en: 'imgflip user: corporate Twitter admin acting young'
+- text: How Do You Do, Fellow Kids
+  note: 밈 이름을 그대로 쓴 표기
+  src: https://www.dailydot.com/memes/how-do-you-do-fellow-kids-meme
+  use: false
+- text: MY DAD USING ''LOL'' ''LMAO'' AND OTHER MILLENNIAL/GEN Z SLANGS; HOW DO YOU DO FELLOW KIDS?
+  note: imgflip 사용자 짤. 젊은 말투 쓰는 아빠
+  src: https://imgflip.com/i/5hlc8j
+  note_en: 'imgflip user meme: dad using youth slang'

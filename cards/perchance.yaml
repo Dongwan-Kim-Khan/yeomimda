@@ -1,0 +1,111 @@
+id: perchance
+name:
+  ko: perchance 에세이
+  en: You Can't Just Say 'Perchance'
+aliases:
+- You can't just say 'perchance'
+- Mario the Idea vs Mario the Man
+- 퍼챈스
+kind: image
+origin:
+  region: global
+  source: 코미디언 필 제임슨의 트위터 가짜 에세이 사진
+  year: 2022
+  who: 필 제임슨
+  line: You can't just say 'perchance'.
+  look: 마리오 철학 에세이 위에 빨간 펜으로 'You can't just say perchance'와 큰 F 학점이 적힌 시험지 사진
+  verified: web
+  src: https://knowyourmeme.com/memes/mario-the-idea-vs-mario-the-man
+  src2: https://www.meme.com/memes/mario-the-idea-vs-mario-the-man
+fetch:
+  query:
+  - You can't just say perchance
+  - Mario the Idea vs Mario the Man
+  urls: []
+  local: null
+meaning: 있어 보이려다 빨간 펜에 걸린 허세 글을 놀리는 말
+explain: 2022년 2월 코미디언 필 제임슨이 트위터에 올린 가짜 에세이 〈Mario, the Idea vs. Mario, the Man〉에서 나왔다. 'perchance(어쩌면)' 같은 옛말로
+  마리오를 철학하듯 쓴 글에 빨간 펜으로 'You can't just say perchance'와 F가 적혀 있다. 아는 척하는 글을 놀릴 때 쓴다.
+meaning_en: A fake F-graded philosophy paper about Super Mario, quoted to mock clunky pseudo-intellectual writing.
+emotion:
+- 허세
+- 어이없음
+- 웃김
+use_when:
+- 레포트 분량을 채우려고 어려운 한자어를 억지로 끼워 넣었을 때
+- 별것 아닌 게임 이야기에 거창한 철학 이론을 들먹일 때
+- 친구가 괜히 있어 보이는 영어 단어를 문맥에 안 맞게 쓸 때
+- 과제 첨삭에서 빨간 펜 코멘트가 빼곡히 달려 돌아왔을 때
+use_when_en:
+- When you cram fancy vocabulary into a paper just to hit the word count
+- When someone applies grand philosophy to a trivial video game moment
+- When a friend forces a sophisticated word into the wrong sentence
+- When an assignment comes back covered in frustrated red-pen notes
+avoid:
+- 실제 학생의 과제물·시험지를 허락 없이 조롱하는 게시물
+avoid_en:
+- Mocking a real student's actual paper or grades without consent
+swap:
+  keep:
+  - 거창한 문장 끝에 뜬금없이 붙인 고어와 단호한 빨간 펜
+  change:
+  - 그럴듯하게 포장한 하찮은 주제
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 거창한 문장 옆에 빨간 글씨로 짧게 반박 한 줄을 띄우면 분위기가 바로 산다.
+  example:
+    situation: 친구가 '치킨은 인간 실존의 거울이다. 어쩌면.'이라고 쓸 때
+    text: You can't just say 'perchance'.
+tts:
+  ok: false
+  read: null
+era:
+  status: classic
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2022-02
+risk:
+  level: mid
+  note: 코미디언이 직접 만든 트위터 창작 이미지라 원본 사진 재사용 전에는 출처를 챙기는 편이 좋아요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 필 제임슨
+  - 마리오
+  works:
+  - 슈퍼 마리오
+  situations:
+  - 레포트
+  - 현학적
+  - 말실수
+  - 과제
+  see:
+  - 시험지
+  - 빨간 펜
+  - F 학점
+  topic:
+  - 영어권 밈
+  - 게임
+  - 학교
+  - 시험
+  - 표정 짤
+  - 말투·대사
+  from:
+  - Twitter
+  find:
+  - 마리오 철학 에세이 F
+  - perchance 뜻 밈
+  - 빨간 펜 첨삭 밈
+  - 거북이 밟는 마리오 논문
+  - 있어 보이는 단어 남용
+variants:
+- text: crushing turts
+  note: 거북이를 밟는다는 말을 어색하게 줄여 쓴 에세이 속 표현
+  src: https://knowyourmeme.com/memes/mario-the-idea-vs-mario-the-man
+  text_en: crushing turts
+  note_en: The awkward slang shorthand for stomping turtles in the fake paper

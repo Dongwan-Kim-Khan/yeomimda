@@ -1,0 +1,115 @@
+id: jjanggu-curry
+name:
+  ko: 똥 먹는데 카레 얘기하지 마라
+  en: Don't mention curry while eating poop
+aliases:
+- 똥 먹는데 카레 얘기
+- 카레 먹는데 똥 얘기
+- 짱구 아빠 카레
+kind: line
+origin:
+  region: kr
+  source: 짱구는 못말려 원작 만화 34권 (TV 더빙판은 '카레 먹는데 그런 얘기 하는 거 아냐!'로 순화)
+  year: null
+  who: 신형만
+  line: 똥 먹는데 카레 얘기하지 마라.
+  look: null
+  verified: web
+  src: https://www.wikitree.co.kr/articles/247129
+fetch:
+  query:
+  - 짱구 똥 먹는데 카레 얘기
+  urls: []
+  local: null
+meaning: 웃긴 비유 (만화 원작 대사)
+explain: 만화 〈짱구는 못말려〉 원작 34권에서 신형만이 한 대사. TV 더빙판은 '카레 먹는데 그런 얘기 하는 거 아냐!'로 순화했다. 엉뚱한 타이밍에 말을 꺼낸 사람을 나무랄 때 쓴다.
+meaning_en: '''Don''t talk about curry while I''m eating poop'' — a funny comparison line from a comic.'
+emotion:
+- 웃음
+use_when:
+- 잘못된 타이밍 지적
+- 시험 망친 사람에게 점수 얘기를 꺼낸 친구를 나무랄 때
+- 다이어트 중인데 치킨 이야기를 하는 친구가 얄미울 때
+- 숙제 하는 중에 놀러 가자고 꾀는 친구 때문에 약 오를 때
+use_when_en:
+- Calling out bad timing
+- When you scold a friend who brings up scores to someone who bombed the test
+- When a friend talks about chicken while you're on a diet
+- When a friend invites you out while you're stuck doing homework
+avoid:
+- 식사 중인 사람에게 실제로 불쾌하게 말하기
+- 원작 만화 대사와 TV 더빙 순화판을 섞어 쓰기
+- 어린이 대상 자리에서 쓰기
+avoid_en:
+- Actually saying it to someone who is eating and upsetting them
+- Mixing the original comic line with the softened TV dub version
+- Using it in settings for children
+swap:
+  keep:
+  - 대사
+  change: []
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 띠 글자 2초. 잘못된 타이밍에 지적하는 컷에 문구만 박에 맞춰. 소리 없음.
+  example:
+    situation: 밥 먹는데 시험 얘기하는 친구
+    text: 똥 먹는데 카레 얘기하지 마라.
+    situation_en: A friend talking exams while we eat
+    text_en: Don't talk about curry while I'm eating poop.
+tts:
+  ok: true
+  read: '**똥** 먹는데 / 카레 얘기하지 마라~'
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: null
+examples: []
+updated: '2026-12-21'
+labels:
+  people:
+  - 신형만(짱구 아빠)
+  works:
+  - 짱구는 못말려 만화 34권
+  situations:
+  - 식사 중
+  - 비위
+  - 웃긴 비유
+  - 똥
+  - 카레
+  - 핀잔
+  see:
+  - 카레
+  - 똥
+  - 짱구 아빠
+  topic:
+  - 애니·만화
+  - 음식
+  - 말투·대사
+  from:
+  - 짱구는 못말려
+  find:
+  - 밥 먹는데 똥 얘기
+  - 카레 먹는데 그런 얘기
+  - 식사 중 더러운 얘기
+  - 더러운 비유
+  - 신형만 대사
+  - 밥 먹을 때 하지 마
+  - 원작 만화 대사
+variants:
+- text: 똥 먹는데 밥 이야기 하지 마라. 똥맛 떨어진다.
+  note: 먹는 친구 입맛 떨어뜨리려고 똥 얘기하는 꼼수에 되받아치는 우스갯소리
+  src: https://namu.wiki/w/%EB%98%A5%20%EB%A8%B9%EB%8A%94%EB%8D%B0%20%EC%B9%B4%EB%A0%88%20%EC%96%98%EA%B8%B0%ED%95%98%EC%A7%80%20%EB%A7%88%EB%9D%BC
+  best: true
+  text_en: Don't talk about rice while I'm eating poop. It ruins the taste.
+  note_en: 'Namuwiki: comeback to a friend''s gross talk during a meal'
+- text: 카레 먹는데 그런 얘기 하는 거 아냐!
+  note: TV 더빙판 순화 표현
+  src: https://www.wikitree.co.kr/articles/247129
+  use: false

@@ -1,0 +1,114 @@
+id: haebang-doel-jul-mollatseunikka
+name:
+  ko: 해방될지 몰랐으니까
+  en: I didn't know we'd be liberated
+aliases:
+- 해방될 줄 몰랐으니까
+- 몰랐으니까 해방될지 몰랐으니까
+- 알면 그랬겠나
+kind: scene
+origin:
+  region: kr
+  source: 암살 (영화)
+  year: 2015
+  who: 염석진(이정재 분)
+  line: 해방될지 몰랐으니까
+  look: 총구를 겨눈 옛 동지 앞에서 일그러진 얼굴로 변명하듯 외치는 장면
+  verified: checked
+  src: https://namu.wiki/w/%EC%97%BC%EC%84%9D%EC%A7%84
+  src2: https://www.nahf.or.kr/web/portal/webzine/774/70570
+fetch:
+  query:
+  - 암살 염석진 해방될지 몰랐으니까
+  urls:
+  - url: https://www.youtube.com/watch?v=hGj9ReULDLo
+    start: '1:10.6'
+    end: '1:17.3'
+    note: Samsung Cinema삼성시네마 — 암살 엔딩 골목에서 염석진이 '몰랐으니까, 해방될지 몰랐으니까'라고 변명하는 장면
+  local: null
+meaning: 판이 뒤집힐 줄 모르고 한 짓을 뻔뻔하게 변명할 때
+explain: 2015년 영화 〈암살〉에서 밀정 염석진(이정재)이 왜 동지를 팔았냐는 물음에 '몰랐으니까… 해방될지 몰랐으니까… 알면 그랬겠나?'라고 답한 대사다. 상황이 바뀔 줄 모르고 저지른 선택이
+  들통났을 때 뻔뻔한 변명을 비꼬는 말로 쓴다.
+meaning_en: A collaborator's shameless excuse from Assassination. Used sarcastically when someone blames hindsight
+  after a reversal.
+emotion:
+- 뻔뻔함
+- 비꼼
+- 당황
+use_when:
+- 주식을 팔자마자 다음 날 폭등해 버렸을 때
+- 휴강인 줄 알고 잤는데 보강 공지가 떴을 때
+- 아무도 안 볼 줄 알고 쓴 일기가 들켰을 때
+- 교수님이 시험에 안 낸다던 범위가 실제 문제로 나왔을 때
+use_when_en:
+- When a stock skyrockets the day after you sell
+- When you sleep in thinking class is canceled, then see a makeup notice
+- When someone reads a diary you assumed no one would see
+- When material skipped in review shows up on the exam
+avoid:
+- 독립운동·일제강점기 피해자를 가볍게 다루는 글
+- 실제 범죄자의 책임을 두둔하는 내용
+avoid_en:
+- Trivializing colonial-era victims or independence fighters
+- Excusing real-life offenders
+swap:
+  keep:
+  - 몰랐으니까 해방될지 구조
+  - 뻔뻔하게 되묻는 톤
+  change:
+  - 예상 못 한 반전
+edit:
+  layout: hero
+  sec: 6.5
+  audio: original
+  note: 2~3초쯤 변명하는 클로즈업만 넣고, 앞에 예상 빗나간 상황을 먼저 보여 준다.
+  example:
+    situation: 마감이 안 바뀔 줄 알고 미뤘다가 앞당겨졌을 때
+    text: 몰랐으니까! 앞당겨질지 몰랐으니까!
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 20s
+  - 30s
+  - 40s
+  popular_since: 2015
+risk:
+  level: high
+  note: 영화 장면이라 저작권은 제작사와 배급사에 있어요.
+examples: []
+updated: '2026-12-24'
+labels:
+  people:
+  - 이정재
+  - 최동훈
+  works:
+  - 암살
+  situations:
+  - 변명
+  - 배신
+  - 반전
+  - 후회
+  see:
+  - 골목
+  - 총
+  - 정장
+  - 일그러진 얼굴
+  topic:
+  - 영화
+  - 말투·대사
+  from:
+  - 암살
+  find:
+  - 이정재 몰랐으니까
+  - 알면 그랬겠나 짤
+  - 염석진 변명 장면
+  - 해방될 줄 몰랐다
+variants:
+- text: “해방될 줄 몰랐다”던 ‘염석진’의 실체
+  note: 아시아경제 기사 제목
+  src: https://view.asiae.co.kr/article/2021060718035737125
+  text_en: The real story of Yeom Seok-jin who said 'I didn't know liberation would come'
+  note_en: Asia Economy article headline

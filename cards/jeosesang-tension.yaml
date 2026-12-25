@@ -1,0 +1,108 @@
+id: jeosesang-tension
+name:
+  ko: 저세상 텐션
+  en: Out-of-this-world energy
+aliases:
+- 저세상
+- 저세상 XX
+- 이 세상 OO가 아니다
+kind: line
+origin:
+  region: kr
+  source: 롯데칠성음료 레쓰비 광고 (1999년)
+  year: 1999
+  who: 한혜진, 제롬
+  line: 저세상 텐션
+  look: 별도 고정 장면 없이 하이텐션 인물이나 기묘한 분위기에 붙이는 자막·말투
+  verified: web
+  src: https://namu.wiki/w/%EC%A0%80%EC%84%B8%EC%83%81
+  src2: https://www.jejusori.net/news/articleView.html?idxno=418583
+fetch:
+  query:
+  - 저세상 텐션
+  - 레쓰비 이 세상 커피가 아니다
+  urls: []
+  local: null
+meaning: 남들이 따라가기 힘들 만큼 지나치게 흥이 넘치거나 기묘한 상태
+explain: 1999년 레쓰비 광고 문구 '이 세상 커피가 아니다'가 2016년 MBC 〈라디오스타〉와 이후 〈나 혼자 산다〉에서 재조명된 뒤 2017년부터 '저세상 XX'로 변형돼 쓰이기 시작했다.
+  '저세상 텐션'은 남들이 따라가기 어려울 만큼 흥이 넘치거나 유쾌한 기운을 가리킬 때 쓴다.
+meaning_en: Energy or excitement so excessive and bizarre that others can barely keep up, evolved from a retro 1999
+  coffee ad slogan.
+emotion:
+- 흥분
+- 유쾌
+- 황당
+- 과장
+use_when:
+- 새벽 3시까지 밤샌 친구가 갑자기 노래방을 가자고 외칠 때
+- 회식 2차에서 신입사원이 혼자 춤추며 분위기를 끌어올릴 때
+- 시험 끝난 직후 단톡방에 의미 없는 감탄사만 수십 개 올라올 때
+- 반려동물이 밤마다 집 안을 미친 듯이 뛰어다닐 때
+- 알바 마감 청소를 하며 쩌렁쩌렁 노래를 틀어 놓고 일할 때
+use_when_en:
+- When a friend pulling an all-nighter at 3 a.m. suddenly shouts to go to karaoke
+- When a new hire starts dancing alone and hypes up the last round of a team dinner
+- When dozens of random hyped messages flood the group chat right after finals
+- When a pet sprints wildly around the house late at night
+- When someone blasts music and sings loudly while mopping up at closing time
+avoid:
+- 실제 사망이나 사고 소식을 다루는 글
+- 공식적인 자리나 진지한 사과문
+avoid_en:
+- Posts about real deaths or accidents
+- Formal statements or serious apologies
+swap:
+  keep:
+  - '''저세상''이라는 과장 수식어'
+  change:
+  - 뒤에 붙이는 대상(텐션·패션·드립 등)
+edit:
+  layout: band
+  sec: 2.0
+  audio: none
+  note: 흥 넘치는 행동이 나오는 순간에 큰 자막으로 짧게 띄운다.
+  example:
+    situation: 조별과제 발표가 대박 나고 뒷풀이에서 아무 말이나 하며 웃을 때
+    text: 오늘 텐션 저세상 텐션이네
+tts:
+  ok: true
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: low
+  note: 말로만 쓰는 표현이라 저작권 걱정 없이 편하게 쓸 수 있어요.
+examples: []
+updated: '2026-12-25'
+labels:
+  people:
+  - 한혜진
+  - 제롬
+  works:
+  - 레쓰비
+  situations:
+  - 과한 흥
+  - 분위기 폭발
+  - 웃긴 상황
+  - 예능 자막
+  see:
+  - 자막
+  - 유행어
+  - 하이텐션
+  topic:
+  - 광고
+  - 예능
+  - 말투·대사
+  - 줄임말·신조어
+  from:
+  - 레쓰비
+  - 라디오스타
+  find:
+  - 엄청 흥 넘치는 상태
+  - 감당 안 되는 하이텐션
+  - 이 세상 텐션이 아니다
