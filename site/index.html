@@ -1408,6 +1408,9 @@ details.fold[open] > summary::after { content: "▴"; }
 .fold-body { padding: 0 14px 14px; }
 .fold-body > section.f:first-child { margin-top: 2px; }
 .fold-body .actions { margin-top: 2px; }
+.m-wait { padding-top: 14px; padding-bottom: 28px; font-size: 13px; color: var(--sub); }
+#modal:has(.m-wait) { height: 100%; }      /* 나머지 글이 오면 창이 커지면서 튀지 않게, 처음부터 다 찬 크기로 둔다 */
+.m-wait .btn { margin-left: 6px; }
 .m-note {
   margin: 18px 0 0;
   font-size: 12px;
@@ -1670,14 +1673,25 @@ a.mitem:hover { text-decoration: none; }
 </div>
 <div id="toast"></div>
 
+<script>
+/** find.js 가 없거나(내 컴퓨터에서 띄운 사이트) 못 받았을 때: 카드 글이 다 든 cards.js 를 통째로 받는다 */
+function allCards() {
+  const s = document.createElement("script");
+  s.src = "cards.js";
+  s.onload = () => window.cardsHere && cardsHere();
+  s.onerror = () => { window.MEME_BROKEN = 1; if (window.cardsHere) cardsHere(); };
+  document.head.append(s);
+}
+</script>
 <script src="search.js"></script>
 <script src="first.js"></script>
-<script src="cards.js" async onload="window.cardsHere && cardsHere()" onerror="window.MEME_BROKEN = 1; window.cardsHere && cardsHere()"></script>
+<script src="find.js" async onload="window.MEME_FIND ? window.cardsHere && cardsHere() : allCards()" onerror="allCards()"></script>
 <script>
-// 카드는 두 번에 나눠 온다: first.js(첫 화면에 보이는 몇십 장, 작다) → cards.js(전부, 크다). 다 오기 전에도 둘러볼 수 있고, 찾기는 다 온 뒤에 이어서 한다 (12/25)
+// 카드는 나눠 온다 (12/25): first.js(첫 화면에 보이는 몇십 장의 모든 글) → find.js(모든 카드의 목록 칸과 검색이 읽는 글) → card/<id>.json(연 카드 한 장의 모든 글).
+// find.js 가 오기 전에도 둘러볼 수 있고, 그사이 친 말은 오는 대로 찾는다. 만드는 쪽은 scripts/find_pack.py
 const FIRST = window.MEME_FIRST || {};
-let ready = !!window.MEME_CARDS, broken = !!window.MEME_BROKEN;      // 다 왔나 · 못 받았나
-let CARDS = window.MEME_CARDS || FIRST.cards || [];
+let ready = false, broken = !!window.MEME_BROKEN;      // 다 왔나 · 못 받았나
+let CARDS = FIRST.cards || [];
 const KIND = { scene: "장면", image: "짤", sound: "소리", line: "문구", format: "형식·챌린지" };
 const REGION = { "": "전체", kr: "한국", global: "해외" };
 const STATUS = { now: "요즘", steady: "스테디", classic: "클래식", stale: "낡음" };
@@ -1807,6 +1821,7 @@ const EN = {
   "유명한 밈": "Well-known memes", "모음": "Collections (in Korean)", "전체 밈 목록 보기": "See every meme in one list",
   "밈 카드를 불러오지 못했어요. 새로고침해 보세요.": "Couldn't load the meme cards. Try refreshing the page.",
   "밈 카드를 불러오고 있어요…": "Loading the meme cards…",
+  "글을 불러오는 중…": "Loading the details…", "글을 불러오지 못했어요.": "Couldn't load the details.", "다시 해 보기": "Try again",
   "틀 그림을 못 불러왔어요 — 원본 보기로 받아 쓰세요": "Couldn't load the template — open the original instead",
   "이 틀은 원본 사이트가 막아서 저장이 안 돼요": "The source site blocks saving this template",
   "이 브라우저는 이미지 복사가 안 돼요 — PNG 받기를 쓰세요": "This browser can't copy images — use Download PNG",
@@ -1868,6 +1883,13 @@ const fmt = t => {
 };
 const tagsOf = c => (c.risk && c.risk.tags) || [];
 const regionOf = c => c.region || "kr";
+/** 받은 것 → 카드 목록. find.js 의 카드는 목록 칸만 있다(lite). 첫 화면용으로 글까지 다 받은 카드는 그대로 쓴다 */
+function takeCards() {
+  if (window.MEME_CARDS) return window.MEME_CARDS;
+  const have = new Map((FIRST.cards || []).map(c => [c.id, c]));
+  return MemeSearch.unpack(window.MEME_FIND).map(c => have.get(c.id) || c);
+}
+const lite = () => !window.MEME_CARDS && window.MEME_FIND;      // 나눠 받은 때
 const usedTags = () => new Set(CARDS.flatMap(tagsOf));      // 이 묶음에 실제로 있는 태그만 필터에 보인다 (공개판엔 혐오 카드가 없다)
 const kgroupOf = c => GROUPS.findIndex(g => g.includes(c.kind));
 
@@ -1901,22 +1923,56 @@ function usePenalty(c) {
 }
 
 // ─── 낱말 검색 (site/search.js): 이름 → 꼬리표 → 말 사전 → 뜻. '똥개'로 강아지 밈, '무야오'로 무야호를 찾는다 (12/22) ───
-const makeFind = () => { const w = window.MEME_WORDS || {}; return MemeSearch.create(CARDS, w.dict || [], { stop: w.stop || [] }); };
-let FIND = makeFind(), hurry = false;
+const makeFind = () => { const w = window.MEME_WORDS || {}; return MemeSearch.create(CARDS, w.dict || [], { stop: w.stop || [], text: ready && lite() && lite().text, english: () => enHere }); };
+let FIND = makeFind(), indexed = false;       // indexed: 찾을 준비(색인)가 끝났나
 const FOUND = new Map();                      // 검색어 → 결과 (필터만 바꿀 때 다시 찾지 않게)
 function lexFind(q) {
   if (!FOUND.has(q)) {
     if (FOUND.size > 80) FOUND.clear();
     const r = FIND.search(q);
+    if (r.enLate) enSoon ??= loadEnglish().then(refind);      // 영어로 친 말: 영어 뜻이 오면 다시 찾는다
     r.by = new Map(r.rows.map(x => [x.i, x]));
     FOUND.set(q, r);
   }
   return FOUND.get(q);
 }
-// 색인은 화면을 먼저 보여 준 뒤 틈날 때 조금씩 만든다. 검색창을 누르면 서두르고, 다 되기 전에 찾으면 그 자리에서 마저 만든다
+// 색인은 화면을 먼저 보여 준 뒤 틈날 때 조금씩 만든다. 검색창을 누르거나 말을 치면 서두르되, 치는 글자가 밀리지 않게 짧게 끊어서 한다
 const idle = window.requestIdleCallback ? f => requestIdleCallback(d => f(Math.max(5, Math.min(12, d.timeRemaining()))), { timeout: 300 }) : f => setTimeout(() => f(8), 20);
-const warmFind = () => idle(ms => { if (!FIND.step(ms)) warmFind(); else tellArrived(); });
-const hurryFind = () => { hurry = true; if (ready && !FIND.step(24)) setTimeout(hurryFind, 0); };      // 카드가 덜 왔으면 오는 대로 서두른다
+const warmFind = () => idle(ms => { if (!indexed) FIND.step(ms) ? built() : warmFind(); });
+const restFind = () => idle(ms => { if (!FIND.rest(ms)) restFind(); });      // 찾을 준비는 됐고, 첫 검색이 할 일을 미리 해 둔다
+let hurry = false, going = false;
+const turn = new MessageChannel();             // 다음 차례에 바로 잇기. setTimeout 은 이어 부르면 매번 5~10ms씩 쉰다
+turn.port1.onmessage = () => { if (FIND.step(24)) built(); else turn.port2.postMessage(0); };
+function hurryFind() {
+  hurry = true;                                // 카드가 덜 왔으면 오는 대로 서두른다
+  if (ready && !indexed && !going) { going = true; turn.port2.postMessage(0); }
+}
+function built() {
+  if (indexed) return;
+  indexed = true;
+  if (seeking()) render();
+  tellArrived();
+  restFind();
+}
+const seeking = () => (st.mode === "script" ? st.script : st.q).trim();      // 지금 화면이 찾은 결과인가
+
+// 영어 뜻·쓸 때(find_en.js)는 영어 화면이거나 영어로 찾을 때만 받는다. cards.js 를 통째로 받았으면 이미 들어 있다
+let enHere = true, enLost = false, enAsk = null, enSoon = null;      // 카드에 넣었나 · 못 받았나(한국어 뜻으로 보여 준다) · 받는 중 · 오면 다시 찾기로 했나
+function loadEnglish() {
+  return enAsk ??= new Promise(done => {
+    const s = document.createElement("script");
+    s.src = "find_en.js";
+    s.onload = s.onerror = done;
+    document.head.append(s);
+  }).then(() => { enLost = !window.MEME_FIND_EN; if (ready) takeEnglish(); });
+}
+function takeEnglish() {
+  const E = window.MEME_FIND_EN, same = E && lite() && E.v === lite().v, use = same ? E.use.split("|") : [];      // 열어 둔 사이에 사이트가 바뀌어 카드 차례가 달라졌으면 쓰지 않는다
+  if (same) CARDS.forEach((c, i) => { if (c.lite) { c.meaning_en = E.mean[i]; c.use_when_en = use[i] ? use[i].split(",") : []; } });
+  enHere = true;
+}
+const refind = () => { FOUND.clear(); if (ready) render(); if (indexed) tellArrived(); };
+const waitEnglish = q => { const r = lexFind(q); return r.enLate && (!r.pinned || r.notes.length > 0); };      // 영어 뜻이 오기 전 결과는 엉뚱할 수 있다. 친 그대로 이름이 맞은 때만 먼저 보여 준다
 
 // 뜻 검색 (/api/sem) — 직전 요청이 도는 중에 새 검색어가 들어와도 놓치지 않고 이어서 요청
 const SEM = new Map();
@@ -2638,7 +2694,7 @@ document.addEventListener("submit", e => {
 });
 /** 전에 부탁한 밈이 그사이 들어왔으면 한 번 알려 준다 */
 function tellArrived() {
-  const q = Object.keys(asked).find(k => !asked[k].seen && foundLevel(k) === 3);
+  const q = Object.keys(asked).find(k => !asked[k].seen && !lexFind(k).enLate && foundLevel(k) === 3);
   if (!q) return;
   const el = $("#news");
   el.innerHTML = `<span>${esc(tf("전에 넣어 달라고 한 ‘{q}’ 밈이 들어왔어요", { q }))}</span><button class="btn" type="button" data-search="${esc(q)}">${esc(t("보기"))}</button><button type="button" id="newsClose" aria-label="${esc(t("닫기 (Esc)"))}">×</button>`;
@@ -2647,16 +2703,51 @@ function tellArrived() {
   save("asked", asked);
 }
 
-// 주소를 검색어에 맞춘다: 그 주소를 보내면 같은 검색 결과가 열린다 (/?q=킹받네)
+// ─── 주소와 뒤로 가기 (12/25) ───
+// 주소가 지금 화면을 말해 준다: ?q= 찾은 말, # 연 밈. 그 주소를 보내면 같은 화면이 열린다 (/?q=킹받네)
+// 첫 화면을 떠나거나(찾기 시작·대본 탭) 카드를 열 때 방문 기록을 한 칸 쌓는다. 그래서 뒤로 가면 사이트를 나가지 않고 앞 화면으로 돌아간다.
+// 칸마다 적어 두는 것: on = 무엇 위에 쌓은 칸인가(home 첫 화면 · list 목록 · card 연 카드), m = 그 칸을 떠날 때 보던 탭
+const here = () => {
+  let id = location.hash.slice(1);
+  try { id = decodeURIComponent(id); } catch { /* 잘린 주소 */ }
+  return { q: (new URLSearchParams(location.search).get("q") || "").trim(), id };
+};
+const layer = () => (history.state || {}).on || "";
+const urlOf = q => location.pathname + (q ? "?q=" + encodeURIComponent(q) : "");
+/** 지금 칸의 주소를 바꾼다. on 을 주면 새 칸을 쌓는다 */
+function goTo(url, on) {
+  try {
+    if (!on) return history.replaceState(history.state, "", url);
+    history.replaceState({ ...history.state, m: on === "home" ? "find" : st.mode }, "");
+    history.pushState({ on }, "", url);
+  } catch { /* 파일로 열었거나 너무 자주 바꾼 때 */ }
+}
+// 되돌아가기는 브라우저가 조금 뒤에 한다. 그사이 카드를 누르면 돌아간 다음에 연다
+let turning = 0, then = null;
+function goBack() {
+  clearTimeout(turning);
+  turning = setTimeout(turned, 700);             // 되돌아가지 못하는 브라우저에서도 멈추지 않게
+  history.back();
+}
+function turned() {
+  clearTimeout(turning);
+  const f = then;
+  turning = 0;
+  then = null;
+  if (f) f();
+}
 let urlTimer;
 function syncUrl() {
   clearTimeout(urlTimer);
-  urlTimer = setTimeout(() => {
-    const q = st.mode === "find" ? st.q.trim() : "";
-    const want = q ? "?q=" + encodeURIComponent(q) : "";
-    if (want === location.search) return;
-    try { history.replaceState(null, "", location.pathname + want + location.hash); } catch { /* 파일로 열었거나 너무 자주 바꾼 때 */ }
-  }, 400);
+  urlTimer = setTimeout(putUrl, 400);
+}
+function putUrl() {
+  clearTimeout(urlTimer);
+  if (turning) return syncUrl();
+  const q = st.mode === "find" ? st.q.trim() : "", cur = here(), on = layer(), home = !q && st.mode === "find";
+  if (home && on === "home") goBack();            // 검색어를 지워 첫 화면으로 돌아왔으면 쌓았던 칸도 없앤다
+  else if (!home && !on && !cur.q && !cur.id) goTo(urlOf(q), "home");
+  else if (q !== cur.q) goTo(urlOf(q) + location.hash);
 }
 
 // ─── 카드가 다 오기 전 ───
@@ -2674,13 +2765,17 @@ function renderWait() {
   document.querySelectorAll("#quick .qchip").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.q === st.q.trim())));
   renderTray();
 }
-/** cards.js 를 다 받았거나(ready) 못 받았을 때(broken) 한 번 */
+/** 카드가 왔거나(ready) 못 받았을 때(broken) 한 번 */
 function cardsHere() {
   if (ready) return;
-  if (!window.MEME_CARDS) { broken = true; render(); return; }
+  if (!window.MEME_CARDS && !window.MEME_FIND) { broken = true; render(); return; }
+  const en = window.MEME_FIND_EN || enLost;
+  if (lite() && LANG === "en" && !en) { loadEnglish().then(cardsHere); return; }      // 영어 화면은 영어 뜻까지 온 뒤에 그린다
   const shown = !$("#grid").hidden && streams.length === 1 ? streams[0] : null;
   ready = true;
-  CARDS = window.MEME_CARDS;
+  CARDS = takeCards();
+  enHere = !lite();
+  if (en) takeEnglish();
   fillRecent();
   FOUND.clear();
   FIND = makeFind();
@@ -2704,6 +2799,7 @@ function render() {
   syncUrl();
   $("#qClear").hidden = !st.q;
   if (!ready && (st.mode === "script" || st.q.trim() || activeFilterCount() || !CARDS.length)) return renderWait();
+  if (ready && !indexed && seeking()) { renderWait(); return hurryFind(); }
   if (st.mode === "script") return renderScript();
   $("#grid").hidden = false;
   $("#lines").hidden = true;
@@ -2711,6 +2807,7 @@ function render() {
   if (q && !SEM.has(q) && semState !== "off") {
     semFor([q]).then(ch => { if (ch && st.mode === "find") render(); });
   }
+  if (q && waitEnglish(q)) return renderWait();
   const rows = visible();
   [rowsGood, rowsLess] = splitRows(rows, q);
   // 검색어·필터가 바뀌면 '관련 낮은 결과'는 다시 접는다
@@ -2737,6 +2834,22 @@ function render() {
 
 // ─── 가운데 모달 ───
 let activeModalId = null;
+
+/** 목록 칸만 있는 카드(lite)의 나머지 글을 받아 채운다. 카드를 누르기 시작할 때와, 연 카드의 앞뒤 카드도 미리 받아 둔다 */
+function fullCard(c) {
+  if (!c || !c.lite) return Promise.resolve();
+  if (!c.asking) {
+    c.lost = false;
+    c.asking = fetch(`card/${c.id}.json`).then(r => r.ok ? r.json() : Promise.reject(new Error(r.status)))
+      .then(x => { Object.assign(c, x); delete c.lite; }, () => { c.lost = true; })
+      .then(() => { c.asking = null; });
+  }
+  return c.asking;
+}
+document.addEventListener("pointerdown", e => {
+  const el = e.target.closest(".card");
+  if (el) fullCard(CARDS.find(c => c.id === el.dataset.id));
+}, { passive: true });
 
 function embedPlayerHTML(m) {
   if (m.yt) {
@@ -2981,17 +3094,29 @@ function labelsSectionHTML(c) {
   ).join("")}</dl></section>`;
 }
 
-function openModal(id, autoPlay = false) {
+async function openModal(id, autoPlay = false) {
   const c = CARDS.find(x => x.id === id);
   if (!c) return;
-  if (!activeModalId) noteOpen(id);
+  const step = !!activeModalId, tapped = here().id !== id;      // 이전·다음으로 넘긴 것인가 · 주소로 열린 게 아니라 눌러서 연 것인가
+  if (!step) putUrl();                           // 찾던 말을 주소에 먼저 적어 둬야 뒤로 왔을 때 그 결과가 그대로 있다
+  if (turning) { then = () => openModal(id, autoPlay); return; }
+  if (!step && tapped) noteOpen(id);
   activeModalId = id;
-  if (!load("tip_seen", false)) {          // 한 번 열어 봤으면 '카드를 누르면…' 안내는 그만
-    save("tip_seen", true);
-    $("#tip").hidden = true;
-  }
+  save("tip_seen", true);                        // 한 번 열어 봤으면 '카드를 누르면…' 안내는 그만. 지금 치우면 뒤로 왔을 때 보던 자리가 밀려서 다음에 그릴 때 없앤다
+  if (tapped) goTo("#" + encodeURIComponent(id), step ? "" : "list");
+  const draw = () => { if (activeModalId === id) drawModal(c, autoPlay); };
+  if (!c.lite) return draw();
+  const late = setTimeout(draw, 120);            // 글이 금방 오면 한 번에 그리고, 늦으면 그림·이름·짧은 뜻부터 보여 준다
+  await fullCard(c);
+  clearTimeout(late);
+  draw();
+}
+
+let drawn = "";                                  // 지금 그려져 있는 카드
+function drawModal(c, autoPlay) {
+  const id = c.id, lite = !!c.lite;              // lite: 나머지 글이 아직 안 왔다
   const idx = currentIds.indexOf(id);
-  const med = c.media || [];
+  const med = lite ? [] : c.media || [];
   // 사이트 안에서 틀 수 있는 원본(유튜브·GIPHY). 없으면 새 탭 링크(ext)로 바로 보낸다.
   const first = med.find(m => m.start != null && playable(m)) || med.find(m => playable(m) && !m.example) || med.find(playable);
   const ext = first ? null : extLink(c);
@@ -3006,6 +3131,8 @@ function openModal(id, autoPlay = false) {
   const lv = c.risk && c.risk.level;
   // 출처 글에 다른 해가 이미 적혀 있으면 뒤에 (2026)을 붙이지 않고 "지역·유행" 줄에 적는다 (pages.py origin_html 과 같은 규칙)
   const src0 = String(c.source || ""), yr = c.year && !src0.includes(String(c.year)) ? c.year : null, dated = /(?:^|[^0-9])(?:19|20)[0-9]{2}(?![0-9])/.test(src0);
+  // 별명 칸에는 찾기 좋으라고 띄어쓰기·대소문자만 다른 이름도 들어 있다 → 화면에는 하나만
+  const aka = [dispName(c) === c.ko ? c.en : c.ko, ...(c.aliases || [])].filter((x, i, all) => x && norm(x) !== norm(dispName(c)) && all.findIndex(y => norm(y) === norm(x)) === i);
   const range = m => m.start != null ? ` (${fmt(m.start)}–${fmt(m.end)})` : "";
   const playLabel = () => `▶ ${t("원본 재생")}${range(first)}`;
 
@@ -3032,9 +3159,9 @@ function openModal(id, autoPlay = false) {
         ${IS_LOCAL ? "" : `<button class="btn" type="button" data-share="${esc(c.id)}">${t("링크 보내기")}</button>`}
         ${hasImg && c.thumb_kind === "cover" ? `<span class="en">${t("유튜브 영상 표지 (실제 장면 아님)")}</span>` : ""}
         ${c.no_photo ? `<span class="en">${t(NO_PHOTO)}</span>` : ""}
-        ${c.template ? `<span class="en">${t(c.template.blank ? "빈 틀 있음" : "글자 박힌 원본 틀")}${c.template.animated ? t(" · 움직이는 짤") : ""}${hasImg && c.thumb_kind === "template" && c.template.host ? ` · ${c.template.page ? `<a href="${esc(c.template.page)}" target="_blank" rel="noopener">${esc(tf("그림 {h}", { h: c.template.host }))} ↗</a>` : esc(tf("그림 {h}", { h: c.template.host }))}` : ""}</span>` : ""}
+        ${c.template && !lite ? `<span class="en">${t(c.template.blank ? "빈 틀 있음" : "글자 박힌 원본 틀")}${c.template.animated ? t(" · 움직이는 짤") : ""}${hasImg && c.thumb_kind === "template" && c.template.host ? ` · ${c.template.page ? `<a href="${esc(c.template.page)}" target="_blank" rel="noopener">${esc(tf("그림 {h}", { h: c.template.host }))} ↗</a>` : esc(tf("그림 {h}", { h: c.template.host }))}` : ""}</span>` : ""}
       </div>
-      ${makerHTML(c)}
+      ${lite ? "" : makerHTML(c)}
       ${med.length ? `<div class="mlist">${med.map((m, k) => playable(m) ? `
         <button class="mitem ${startPlayer && m === first ? "on" : ""}" type="button" data-mk="${k}" title="${esc(m.note || m.url)}">
           <span class="tt">${m.start != null ? `${fmt(m.start)}–${fmt(m.end)}` : m.yt ? t("영상") : "GIF"}</span>
@@ -3044,7 +3171,7 @@ function openModal(id, autoPlay = false) {
           <span class="tt">${m.start != null ? `${fmt(m.start)}–${fmt(m.end)}` : t("링크")} ↗</span>
           <span class="nt">${m.example ? t("남이 쓴 예 · ") : ""}${esc(IS_LOCAL ? (m.note || m.url) : (m.example ? hostOf(m.url) : tf("원본 · {h}", { h: hostOf(m.url) })))}</span>
         </a>`).join("")}</div>`
-        : (!c.template ? noSourceHTML : "")}
+        : (!c.template && !lite ? noSourceHTML : "")}
     </div>
 
     <div class="m-right">
@@ -3063,12 +3190,12 @@ function openModal(id, autoPlay = false) {
       <div class="m-top">
         <div class="badges">${detailBadgesHTML(c)}</div>
         <h2>${esc(dispName(c))}</h2>
-        <div class="en">${esc([dispName(c) === c.ko ? c.en : c.ko, ...(c.aliases || []).slice(0, 3)].filter(Boolean).join(" · "))}${(c.aliases || []).length > 3 ? " …" : ""}</div>
+        <div class="en">${esc(aka.slice(0, 4).join(" · "))}${aka.length > 4 ? " …" : ""}</div>
         ${c.meaning ? `<p class="m-mean">${esc(LANG === "en" && c.meaning_en ? c.meaning_en : c.explain || c.meaning)}</p>` : ""}
         ${LANG === "en" && c.meaning_en ? `<p class="m-mean-ko">${esc(c.meaning)}</p>` : ""}
       </div>
 
-      <div class="m-body">
+      ${lite ? `<div class="m-body m-wait">${c.lost ? `${t("글을 불러오지 못했어요.")} <button class="btn sm" type="button" data-again>${t("다시 해 보기")}</button>` : t("글을 불러오는 중…")}</div>` : `<div class="m-body">
         ${usesHTML(c)}
         ${c.line ? `<section class="f"><h3>${t("원문")}</h3><div class="line">${esc(c.line)}</div></section>` : ""}
         <section class="f"><h3>${t("이럴 때 쓴다")}</h3>${list(LANG === "en" && (c.use_when_en || []).length ? c.use_when_en : c.use_when)}</section>
@@ -3121,7 +3248,7 @@ function openModal(id, autoPlay = false) {
         </details>
 
         <p class="m-note">${t(COPY_NOTE)}</p>
-      </div>
+      </div>`}
     </div>`;
 
   let playing = startPlayer;
@@ -3172,20 +3299,25 @@ function openModal(id, autoPlay = false) {
   if (bar > 0 && !document.body.classList.contains("modal-open")) document.body.style.paddingRight = bar + "px";
   $("#modalBackdrop").hidden = false;
   document.body.classList.add("modal-open");
-  $("#modal .m-right").scrollTop = 0;
-  $("#modal .m-left").scrollTop = 0;
-  $("#modal").scrollTop = 0;
-  if (location.hash.slice(1) !== id) history.replaceState(null, "", "#" + encodeURIComponent(id));
+  if (drawn !== id) $("#modal").scrollTop = 0;   // 같은 카드에 나머지 글을 채울 때는 보던 자리 그대로
+  drawn = id;
+  if (!lite) for (const k of [idx + 1, idx - 1]) fullCard(CARDS.find(x => x.id === currentIds[k]));      // 앞뒤 카드는 미리
 }
 
-function closeModal() {
+function hideModal() {
   if (!activeModalId) return;
   activeModalId = null;
+  drawn = "";
   $("#modalBackdrop").hidden = true;
   $("#modal").innerHTML = "";
   document.body.classList.remove("modal-open");
   document.body.style.paddingRight = "";
-  if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+}
+function closeModal() {
+  if (!activeModalId) return;
+  hideModal();
+  if (layer() === "list") goBack();
+  else if (location.hash) goTo(location.pathname + location.search);
 }
 
 function stepModal(delta) {
@@ -3449,6 +3581,7 @@ document.addEventListener("click", e => {
     save("lang", LANG);
     applyLang();
     render();
+    if (LANG === "en" && !enHere) loadEnglish().then(refind);
     if (activeModalId) openModal(activeModalId, false);
     return;
   }
@@ -3467,10 +3600,11 @@ document.addEventListener("click", e => {
   if (playEl) { e.stopPropagation(); openModal(playEl.dataset.play, true); return; }
   const cardEl = tg.closest(".card");
   if (cardEl) {
-    openModal(cardEl.dataset.id, false);
-    if (tg.closest(".mc.mk")) setTimeout(() => { const mk = document.querySelector("#modal .maker"); if (mk) { mk.scrollIntoView({ block: "center", behavior: "smooth" }); const f = mk.querySelector("textarea"); if (f) f.focus({ preventScroll: true }); } }, 60);
+    const opened = openModal(cardEl.dataset.id, false);
+    if (tg.closest(".mc.mk")) opened.then(() => setTimeout(() => { const mk = document.querySelector("#modal .maker"); if (mk) { mk.scrollIntoView({ block: "center", behavior: "smooth" }); const f = mk.querySelector("textarea"); if (f) f.focus({ preventScroll: true }); } }, 60));
     return;
   }
+  if (tg.closest("[data-again]")) { openModal(activeModalId); return; }
 
   const shareEl = tg.closest("[data-share]");
   if (shareEl) { shareLink(shareEl.dataset.share); return; }
@@ -3485,7 +3619,10 @@ document.addEventListener("click", e => {
   const searchTag = tg.closest("[data-search]");
   if (searchTag) {
     $("#news").hidden = true;
-    closeModal();
+    if (activeModalId) {                         // 카드의 꼬리표로 찾으면, 뒤로 갔을 때 보던 카드로 돌아온다
+      hideModal();
+      goTo(urlOf(searchTag.dataset.search), "card");
+    }
     setMode("find");
     st.q = searchTag.dataset.search;
     $("#q").value = st.q;
@@ -3497,6 +3634,7 @@ document.addEventListener("click", e => {
   const modeEl = tg.closest("[data-mode]");
   if (modeEl) {
     setMode(modeEl.dataset.mode);
+    putUrl();
     if (modeEl.dataset.mode === "script") $("#script").focus();
     return;
   }
@@ -3601,23 +3739,33 @@ $("#clearTray").onclick = () => { st.picks = []; save("picks", []); render(); };
 
 $("#devBtn").hidden = !HAS_OWNER;
 applyLang();
-const q0 = (new URLSearchParams(location.search).get("q") || "").trim();   // 밈 페이지의 검색창이나 받은 검색 링크에서 온 때
+const q0 = here().q;                             // 밈 페이지의 검색창이나 받은 검색 링크에서 온 때
 if (q0) {
   st.q = q0;
   $("#q").value = q0;
   st.mode = "find";
 }
 setMode(st.mode);
-if (ready) warmFind();
+if (LANG === "en" && !IS_LOCAL) loadEnglish();
+if (window.MEME_CARDS || window.MEME_FIND || broken) cardsHere();      // 이 글보다 먼저 와 있던 때
 function syncHash() {
-  if (location.hash.length > 1) {
-    const id = decodeURIComponent(location.hash.slice(1));
-    if (id !== activeModalId) openModal(id, false);
-  } else if (activeModalId) {
-    closeModal();
-  }
+  const { id } = here();
+  if (!id) hideModal();
+  else if (id !== activeModalId) openModal(id, false);
 }
 window.addEventListener("hashchange", syncHash);
+// 뒤로·앞으로: 주소에 적힌 화면으로 맞춘다
+window.addEventListener("popstate", () => {
+  const { q } = here(), { m } = history.state || {};
+  if (m && m !== st.mode) setMode(m);
+  if (st.mode === "find" && q !== st.q.trim()) {
+    clearTimeout(qTimer);
+    st.q = noted = $("#q").value = q;            // 전에 찾은 말이라 '사람들이 찾은 말'로 또 세지 않는다
+    render();
+  }
+  syncHash();
+  turned();
+});
 syncHash();
 document.documentElement.classList.remove("loading");
 </script>

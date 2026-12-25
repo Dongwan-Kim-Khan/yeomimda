@@ -1,6 +1,7 @@
 """밈 카드 고르기 사이트 (내 컴퓨터에서만 띄우는 로컬 서버).
 
-  site.py build [--public]   카드 → site/cards.js  (--public: 공개 사이트(Cloudflare Pages)용 — 우리 장면 그림·로컬 경로·쓴 기록 없이, 레포의 site/cards.js 로)
+  site.py build [--public]   카드 → site/cards.js  (--public: 공개 사이트(Cloudflare Pages)용 — 우리 장면 그림·로컬 경로·쓴 기록 없이, 레포의 site/ 로.
+                             먼저 받는 작은 묶음 find.js·find_en.js·card/<id>.json(find_pack.py)과 밈마다의 페이지(pages.py)도 같이)
   site.py serve [--port 8792]   만들고 http://127.0.0.1:8792/site/ 로 띄움 (유튜브 미리보기는 http에서만 재생됨)
   POST /api/sem {"lines": [...]}  줄마다 뜻이 가까운 카드 80장 {id: z} (embed.py 모델이 있을 때만, '대본 줄마다' 탭이 씀)
 
@@ -10,6 +11,7 @@
 import argparse, datetime, functools, http.server, json, pathlib, posixpath, re, sys, threading, urllib.parse, webbrowser
 import yaml
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import find_pack
 import pages
 import prefs
 import uses
@@ -245,7 +247,7 @@ def rows(public=False):
 
 
 def first_js(out, public):
-    """첫 화면에 먼저 보일 카드(site/index.html 의 STARTER) → first.js. 전부 든 cards.js(2MB 남짓)는 뒤에서 받는다.
+    """첫 화면에 먼저 보일 카드(site/index.html 의 STARTER) → first.js. 나머지는 뒤에서 받는다(공개 사이트는 find.js, 내 컴퓨터에서는 전부 든 cards.js).
     n = 필터 없이 보이는 장수, all = 전체 장수 — 다 받기 전에도 화면에 같은 숫자를 적으려고."""
     html = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
     ids = set(re.findall(r'"([\w-]+)"', re.search(r"const STARTER = \{(.*?)\n\};", html, re.S)[1]))
@@ -256,7 +258,7 @@ def first_js(out, public):
 
 def build(public=False):
     """public=True: 공개 사이트용 — cache/_thumbs·template.file(우리 컴퓨터 파일)·쓴 기록(our_uses)을 안 넣고, 레포의 site/ 에 쓴다.
-    밈마다 페이지·모음·사이트맵(pages.py)도 이때 같이 만든다."""
+    밈마다 페이지·모음·사이트맵(pages.py)과 먼저 받는 작은 묶음(find_pack.py)도 이때 같이 만든다."""
     if public and paths.PROJECT is not None and SITE == ROOT / "site":
         # 원작자 프로젝트 안에선 ROOT/site/cards.js 가 로컬 사이트 파일이라 덮어쓰면 우리 장면 그림이 사라진다(12/20 한 번 겪음)
         sys.exit("공개 빌드(--public)는 export_public.py로 만든 공개 폴더에서 돌린다 (여기서 돌리면 로컬 cards.js를 덮어씀)")
@@ -279,6 +281,7 @@ def build(public=False):
         print(f"{'(공개) ' if public else ''}site/cards.js — 카드 {len(out)}장, 시각 있음 {sum(c['timed'] for c in out)} · 그림 {kinds}")
         if public:
             pages.build(out, updated, site_out)
+            find_pack.build(out, words, site_out)
 
 
 _lock = threading.Lock()
@@ -328,6 +331,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         return super().translate_path(path)
 
     def do_GET(self):
+        if self.path.split("?")[0].endswith("/site/find.js"):          # 공개판 묶음이 폴더에 남아 있어도 여기서는 늘 지금 카드(cards.js)로 띄운다
+            return self.send_error(404)
         if self.path.split("?")[0].endswith(("/site/cards.js", "/site/first.js")):
             js = SITE / "cards.js"
             times = [p.stat().st_mtime for p in CARDS.glob("*.yaml")] + [uses.mtime(), prefs.mtime()]

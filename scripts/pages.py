@@ -513,7 +513,11 @@ def care_html(c, text_only):
 def meme_page(c, near, mine, git):
     text_only = private_person(c)
     name = short(c["ko"])
-    aka = [x for x in dict.fromkeys([c.get("en") or "", *(c.get("aliases") or [])]) if x and norm(x) != norm(c["ko"]) and not ROUGH.search(x)]
+    aka, seen = [], {"", norm(c["ko"])}
+    for x in [c.get("en"), *(c.get("aliases") or [])]:                  # 띄어쓰기·대소문자만 다른 이름은 앞엣것 하나만
+        if norm(x) not in seen and not ROUGH.search(x):
+            seen.add(norm(x))
+            aka.append(x)
     body = [f'<nav class="crumb"><a href="../">여밈다</a><a href="../meme/">전체 밈</a></nav>',
             f'<h1>{E(c["ko"])}</h1>']
     if aka:

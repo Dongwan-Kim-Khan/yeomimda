@@ -11,6 +11,9 @@ out/
 # 사이트 카드 데이터와 밈마다의 페이지는 Cloudflare Pages 빌드(site.py build --public)가 만든다
 site/cards.js
 site/first.js
+site/find.js
+site/find_en.js
+site/card/
 site/*.js.tmp
 site/meme/
 site/topic/

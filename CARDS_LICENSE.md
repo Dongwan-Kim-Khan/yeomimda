@@ -5,7 +5,7 @@
 | 무엇 | 라이선스 |
 |---|---|
 | 코드 — `scripts/`, `site/`, 플러그인 설정(`.claude-plugin/`, `.mcp.json`), `skills/` | MIT ([LICENSE](LICENSE)) |
-| 카드 데이터 — `cards/*.yaml`, `synonyms.json`, `search_words.json`, `site_topics.json`, 카드에서 만들어지는 사이트용 `site/cards.js`와 밈 페이지 | **CC BY-NC-SA 4.0** (이 문서) |
+| 카드 데이터 — `cards/*.yaml`, `synonyms.json`, `search_words.json`, `site_topics.json`, 카드에서 만들어지는 사이트용 자료(`site/cards.js`·`site/find.js`·`site/card/` 등)와 밈 페이지 | **CC BY-NC-SA 4.0** (이 문서) |
 | 글꼴 `fonts/Pretendard-Black.otf` | SIL OFL 1.1 ([NOTICE.md](NOTICE.md)) |
 | 원본 영상·짤·음원 | **레포에 없습니다.** 각 저작권자의 것이고, 카드에는 링크와 시각만 있습니다 |
 

@@ -21,3 +21,5 @@ jobs:
       - run: python scripts/meme.py check
       - name: Site builds (public mode)
         run: python scripts/site.py build --public
+      - name: Site search bundle matches the cards
+        run: node scripts/check_find.cjs

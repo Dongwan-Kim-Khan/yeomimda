@@ -181,6 +181,46 @@
   // 밈 사이트에선 다 웃기다: 다른 말이 같이 있으면 '웃긴'은 거의 안 본다
   const FUN = new Set("웃긴 웃기는 웃긴거 개웃긴 재밌는 재미있는 재밋는 재미난 존잼 funny ㅋㅋ ㅎㅎ ㅠㅠ".split(" "));
 
+  // ─── 카드 글을 검색이 읽는 모양으로 ───
+  // 글은 소문자 낱말을 빈칸 하나로 이은 것. 꼬리표·별명은 원래 띄어 쓴 말이었는지도 남긴다: 안 띄어 썼으면 '-'로 잇고(ok-boomer), 띄어 썼는데 낱말이 하나뿐이면 뒤에 빈칸을 둔다. 낱말이 없으면(그림 글자) '-'.
+  // 공개 사이트에는 scripts/find_pack.py 가 같은 규칙으로 미리 만들어 보낸다(브라우저가 다듬으면 준비 시간의 1/4이 여기서 든다) → 규칙을 바꾸면 둘 다 바꾼다
+  const plainText = s => words(s).join(" ");
+  function tagText(s) {
+    const ws = words(s);
+    return /\s/.test(String(s ?? "")) ? (ws.length > 1 ? ws.join(" ") : (ws[0] || "") + " ") : ws.join("-") || "-";
+  }
+  function textsOf(c) {
+    const L = c.labels || {}, tags = x => (x || []).map(tagText), lines = x => x.map(plainText).filter(Boolean);
+    return {
+      al: (c.aliases || []).filter(Boolean).map(tagText), see: tags(L.see), from: tags(L.from), topic: (L.topic || []).flatMap(x => String(x).split("·").map(tagText)),
+      emo: tags(c.emotion), sit: tags(L.situations), find: tags(L.find), who: lines([...(L.people || []), ...(L.works || []), c.who]),
+      use: lines(c.use_when || []), vari: lines((c.variants || []).filter(v => v && v.use !== false).map(v => v.text)), look: plainText(c.look), etc: [plainText(c.line), plainText(c.source)].filter(Boolean).join(" "),
+    };
+  }
+  /** 여러 장의 글을 칸마다 긴 글 하나로: 카드는 '|', 한 카드의 낱개들은 ','로 잇는다 (find.js 의 text 와 같은 모양) */
+  const columns = ts => Object.fromEntries(Object.keys(ts[0] || {}).map(k => [k, ts.map(t => String(t[k])).join("|")]));
+  /** 공개 사이트가 먼저 받는 묶음(find.js) → 목록에 보이는 칸만 있는 카드들(lite). 나머지 글은 카드를 열 때 card/<id>.json 으로 채운다 */
+  function unpack(F) {
+    const KIND = { s: "scene", i: "image", o: "sound", l: "line", f: "format" }, STATUS = { n: "now", s: "steady", c: "classic", x: "stale" }, REGION = { k: "kr", g: "global" }, LEVEL = { l: "low", m: "mid", h: "high" };
+    const B64 = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz-_", thumbs = F.thumb.split(" ");
+    return F.id.split(",").map((id, i) => {
+      const f = B64.indexOf(F.flag[i]), t = thumbs[i], thumb_kind = !t ? null : !t.includes("/") ? "cover" : t.startsWith("https://media.giphy.com/") ? "giphy" : "template", wide = thumb_kind === "cover" || thumb_kind === "giphy";
+      const c = {
+        id, lite: 1, ko: F.ko[i], en: F.en[i] || null, meaning: F.mean[i], kind: KIND[F.kind[i]], status: STATUS[F.status[i]], region: REGION[F.region[i]],
+        risk: { level: LEVEL[F.level[i]], tags: F.tags[i] || [], person_issue: !!(f & 8) }, timed: !!(f & 1), no_photo: !!(f & 4),
+        thumb: thumb_kind === "cover" ? `https://i.ytimg.com/vi/${t}/hqdefault.jpg` : t || null, thumb_kind, tw: wide ? 16 : null, th: wide ? 9 : null,
+        template: f & 16 ? { maker: 1 } : null, media: f & 32 ? [{ yt: 1 }] : F.ext[i] ? [{ url: F.ext[i] }] : [],
+      };
+      if (f & 2) c.page = 1;
+      const [k, text, more] = F.cap[i] || [];                    // 글자 카드 겉면에 적을 말
+      if (k === 0) c.variants = [{ text, src: "https://" + more }];
+      else if (k === 1) c.edit = { example: { text, situation: more } };
+      else if (k === 2) c.line = text;
+      return c;
+    });
+  }
+  const JOINT = /[ -]/, cutUp = z => (z.includes(" ") || z.includes("-") ? z.split(JOINT).filter(Boolean) : z ? [z] : []), solid = z => lax(z.replace(/[ -]/g, ""));
+
   // 카드 칸마다 [그 말이 그대로 있을 때, 말 사전으로 이어질 때] 무게
   const W = { name: [5, 3.4], alias: [4.6, 3.2], see: [5, 5], see2: [4.5, 4.4], from: [5, 4.6], part: [4, 1], who: [4.4, 1.8], topic: [4.2, 4.2], emo: [4.4, 4.4], sit: [3.5, 3.2], find: [3.3, 3], mean: [2.6, 2.2], use: [2.2, 2], vari: [1.5, 1.1], look: [1.6, 1.2] };
   // 제목의 한 토막(part)은 그대로 쳤을 때만: '놀라운 토요일'은 '놀람' 밈이 아니다. 이 말들은 제목이 아니라 갈래라 괜찮다
@@ -206,103 +246,210 @@
         const stem = w.endsWith("~"), b = norm(w);
         if (!b) return;
         const j = stem ? jamo(b) : "";
-        list.push({ b, j, stem, tier, en, phrase: /\s/.test(w.trim()) });
-        const m = stem ? pre : exact, k = stem ? j : b;
+        const phrase = /\s/.test(w), m = stem ? pre : exact, k = stem ? j : b;
+        list.push({ b, j, stem, tier, en, phrase });
         if (stem && k.length > maxPre) maxPre = k.length;
-        let at = m.get(k);
-        if (!at) m.set(k, (at = { len: b.length, b, phrase: /\s/.test(w.trim()), to: new Map() }));
-        at.to.set(gid, Math.max(at.to.get(gid) || 0, tier));
+        const at = m.get(k);                                     // to: [묶음, 가까운 정도]들
+        if (!at) m.set(k, { len: b.length, b, phrase, to: [[gid, tier]] });
+        else { const x = at.to[at.to.length - 1]; if (x[0] !== gid) at.to.push([gid, tier]); else if (x[1] < tier) x[1] = tier; }
       };
-      put(g[0], 1);
+      put(g[0].trim(), 1);
       [[1, SAME], [2, KIND], [3, CLOSE], [4, SAME]].forEach(([k, tier]) => String(g[k] || "").split(",").forEach(w => w.trim() && put(w.trim(), tier, k === 4)));
       groups.push({ head: g[0], hb: norm(g[0]), work: !!g[5], list });
     }
     /** 말 → 묶음들 Map(번호 → 가까운 정도). rest: 활용형 앞부분 뒤에 남아도 되는 글자 수 */
     function groupsOf(w, out = new Map(), mul = 1, rest = 9) {
-      const add = m => { if (m) m.to.forEach((t, g) => { if ((out.get(g) || 0) < t * mul) out.set(g, t * mul); }); };
+      const add = m => { if (m) m.to.forEach(([g, t]) => { if ((out.get(g) || 0) < t * mul) out.set(g, t * mul); }); };
       add(exact.get(w));
       const j = jamo(w);
       for (let k = Math.min(maxPre, j.length); k >= 4; k--) { const p = pre.get(j.slice(0, k)); if (p && w.length - p.len <= rest && (p.phrase || inflects(p.b, j.slice(0, k), w, j))) add(p); }
       return out;
     }
 
-    // ─── 카드 색인: 말 → 카드들 {i, d(그대로), c(사전으로)} ───
-    const post = new Map(), pails = new Map(), names = [], nameSet = new Map(), nameTok = new Map(), titleTok = new Map(), flat = [], sents = new Array(N);
-    let cur;                                                     // 지금 카드의 말 → [d, c, 칸 비트]
-    const hit = (f, w, bit, mul = 1) => {
-      const x = cur.get(f), d = w[0] * mul, c = w[1] * mul;
-      if (!x) cur.set(f, [d, c, bit]); else { if (x[0] < d) x[0] = d; if (x[1] < c) x[1] = c; x[2] |= bit; }
-    };
-    function text(s, key, mul = 1, tag = false) {
-      const ws = words(s);
-      ws.forEach((w, q) => forms(w).forEach((f, k) => {
-        if (f.length === 1 && !(tag ? q === ws.length - 1 && (ws.length === 1 || (!k && f !== "봄")) : !k && ONE_TEXT.has(f))) return;
-        hit(f, W[key], FIELD[key], k ? mul * 0.97 : mul);
-      }));
-      return ws.join("");
+    // ─── 카드 색인: 말 → 카드들 {i, d(그대로), c(사전으로), b(칸 비트)} ───
+    // 카드 글을 한 번 훑어 낱말의 '자리'만 첫 글자별 통에 담아 둔다. 낱말을 잘라 내고, 꼬리를 떼고(forms), 카드마다 무게를 모으는 일은 그 글자로 시작하는 말을 처음 찾을 때 통 하나씩 한다.
+    // 다 미리 하면 느린 폰에서 6초가 걸리는데, 한 번 찾는 데 쓰는 건 1,500통 가운데 수십 통이다 (12/25)
+    let text = opt && opt.text, names = [], flat = new Array(N);  // text: 칸 → 긴 글 (columns). 안 받았으면 카드에서 만든다
+    const post = new Map(), nameSet = new Map(), nameTok = new Map(), titleTok = new Map(), sents = new Array(N), rowsOf = {};
+    /** 카드 한 장의 칸 하나를 낱개들로 */
+    const items = (k, i) => { const x = (rowsOf[k] || (rowsOf[k] = text[k].split("|")))[i]; return x ? x.split(",") : []; };
+    // 한 글자 말을 받는 규칙. TEXT 글(ONE_TEXT만) · LAST 꼬리표의 끝 낱말 · ONLY 꼬리표가 그 낱말뿐 · NEVER 꼬리표의 앞 낱말 · WHOLE 꼬리표 통째(꼬리도 안 뗀다) · NAME 이름
+    const TEXT = 0, LAST = 1, ONLY = 2, NEVER = 3, WHOLE = 4, NAME = 5;
+    const kinds = [], kind = (src, key, mul, rule) => kinds.push([text[src], W[key], FIELD[key], mul, rule]) - 1;      // 어느 글의 어떤 칸인가·곱·규칙 → 번호
+    const bins = [], kin1 = new Map();                            // 글자 번호 → 통 · 초성+중성 → 그렇게 시작하는 글자들 ('ㄱㅏ' → 가·강·각…)
+    function binOf(ch) {
+      const f = String.fromCharCode(ch), k = firstOf(f);
+      if (!kin1.has(k)) kin1.set(k, []);
+      kin1.get(k).push(f);
+      return (bins[ch] = { p: [], i: [], n: [], forms: null });
     }
-    const tagOne = (x, key, mul = 1) => { const b = norm(x); hit(b, W[key], FIELD[key], mul); if (/\s/.test(x)) { if (key === "from") words(x).forEach(w => text(w, SRC.has(w) ? key : "part", mul * 0.9)); else text(x, key, mul * 0.9, true); } return b; };
-    const order = k => k === 0 ? 1 : k === 1 ? 0.96 : 0.9;        // 앞에 적힌 말일수록 그 카드의 중심
-    function addCard(i) {
-      const c = CARDS[i];
-      cur = new Map();
-      const L = c.labels || {}, nm = [[c.ko, true], [c.en, true], ...(c.aliases || []).map(x => [x, false])].filter(x => x[0]);
-      names.push([...new Set(nm.map(x => norm(x[0])).filter(Boolean))]);
-      names[i].forEach(n => { if (!nameSet.has(n)) nameSet.set(n, []); nameSet.get(n).push(i); });
-      nm.forEach(([n, main]) => {
-        const ws = words(n), key = main ? "name" : "alias", mul = ws.length === 1 ? 1 : ws.length === 2 ? (main ? 0.94 : 0.85) : (main ? 0.88 : 0.75);
-        for (const w of ws) {
-          forms(w).forEach((f, q) => { if (f.length > 1) hit(f, W[key], FIELD[key], q ? mul * 0.97 : mul); else if (!q) hit(f, [2, 1], FIELD[key]); });
-          if (w.length > 2) { let m = nameTok.get(w); if (!m) nameTok.set(w, (m = new Set())); m.add(i); }
-          if (main) forms(w).forEach(f => { let m = titleTok.get(f); if (!m) titleTok.set(f, (m = new Set())); m.add(i); });
+    /** s 의 p 자리에서 시작하는 낱말을 통에 (ch: 통이 될 첫 글자) */
+    function drop(s, p, i, n, ch = s.charCodeAt(p)) {
+      const b = bins[ch] || binOf(ch);
+      b.p.push(p); b.i.push(i); b.n.push(n);
+    }
+    const BAR = 124, COMMA = 44, SPACE = 32, DASH = 45;           // '|' ',' ' ' '-'
+    const endAt = (s, p, whole) => { for (; p < s.length; p++) { const ch = s.charCodeAt(p); if (ch === BAR || ch === COMMA || (!whole && (ch === SPACE || ch === DASH))) break; } return p; };
+    function open(f) {
+      const b = bins[f.charCodeAt(0)];
+      if (!b || b.forms) return b;
+      b.forms = [];
+      const cur = new Map();                                     // 지금 카드의 말 → [d, c, 칸 비트]
+      const hit = (f, w, bit, mul) => {
+        const x = cur.get(f), d = w[0] * mul, c = w[1] * mul;
+        if (!x) cur.set(f, [d, c, bit]); else { if (x[0] < d) x[0] = d; if (x[1] < c) x[1] = c; x[2] |= bit; }
+      };
+      for (let q = 0; q < b.p.length;) {
+        const i = b.i[q];
+        for (; q < b.p.length && b.i[q] === i; q++) {
+          const [s, w, bit, mul, rule] = kinds[b.n[q]], one = s.slice(b.p[q], endAt(s, b.p[q], rule === WHOLE));
+          if (rule === WHOLE) { hit(solid(one), w, bit, mul); continue; }
+          const fs = forms(one);
+          for (let k = 0; k < fs.length; k++) {
+            const f = fs[k];
+            if (f.length === 1) {
+              if (rule === NAME) { if (!k) hit(f, [2, 1], bit, 1); continue; }
+              if (!(rule === TEXT ? !k && ONE_TEXT.has(f) : rule === ONLY || (rule === LAST && !k && f !== "봄"))) continue;
+            }
+            hit(f, w, bit, k ? mul * 0.97 : mul);
+          }
         }
-        if (ws.length > 1) { const w = norm(n); let m = nameTok.get(w); if (!m) nameTok.set(w, (m = new Set())); m.add(i); }
-      });
-      // '보이는 것'을 쳤으면 그게 정말 보이는 카드부터: 글자 카드·소리 카드(앨범 표지)는 조금 뒤로
-      const shown = c.kind === "sound" ? 0.84 : !c.thumb || (c.kind === "line" && c.thumb_kind !== "scene" && c.thumb_kind !== "template") ? 0.92 : 1;
-      (L.see || []).forEach((x, k) => tagOne(x, k < 2 ? "see" : "see2", (k === 1 ? 0.97 : 1) * shown));
-      (L.from || []).forEach(x => tagOne(x, "from"));
-      (L.topic || []).forEach(x => String(x).split("·").forEach(y => tagOne(y, "topic")));
-      [...(L.people || []), ...(L.works || []), c.who].filter(Boolean).forEach(x => text(x, "who", 1, true));
-      (c.emotion || []).forEach((x, k) => tagOne(x, "emo", order(k)));
-      const sit = (L.situations || []).map((x, k) => tagOne(x, "sit", order(k))), find = (L.find || []).map(x => tagOne(x, "find"));
-      text(c.meaning, "mean");
-      const use = (c.use_when || []).map(x => text(x, "use"));
-      (c.variants || []).forEach(v => { if (v && v.use !== false) text(v.text, "vari"); });
-      [c.look, c.line, c.source].forEach(x => text(x, "look"));
-      cur.forEach((x, f) => {
-        const more = 0.1 * Math.min(3, bits(x[2]) - 1);          // 여러 칸에 같이 나오면 조금 더
-        let p = post.get(f);
-        if (!p) { post.set(f, (p = { i: [], d: [], c: [], b: [] })); const k = firstOf(f); let q = pails.get(k); if (!q) pails.set(k, (q = [])); q.push(f); }
-        p.i.push(i); p.b.push(x[2]); p.d.push(x[0] + more); p.c.push(x[1] + more);
-      });
-      flat.push({ tag: "|" + find.concat(sit).join("|"), use: "|" + use.join("|"), name: "|" + names[i].join("|") });
+        cur.forEach((x, f) => {
+          const more = 0.1 * Math.min(3, bits(x[2]) - 1);          // 여러 칸에 같이 나오면 조금 더
+          let p = post.get(f);
+          if (!p) { post.set(f, (p = { i: [], d: [], c: [], b: [] })); b.forms.push(f); }
+          p.i.push(i); p.b.push(x[2]); p.d.push(x[0] + more); p.c.push(x[1] + more);
+        });
+        cur.clear();
+      }
+      b.p = b.i = b.n = null;
+      return b;
     }
-    let gAt = 0, cAt = 0, ready = false;
-    /** ms 동안만 만든다(안 주면 끝까지). 다 됐으면 true */
-    function step(ms) {
-      if (ready) return true;
-      const t0 = now(), over = () => ms !== undefined && now() - t0 >= ms;
-      while (gAt < D.length) { addGroup(gAt++); if (!(gAt & 7) && over()) return false; }
-      while (cAt < N) { addCard(cAt++); if (!(cAt & 3) && over()) return false; }
-      cur = null; ready = true;
-      return true;
+    const get = f => { if (f) open(f); return post.get(f); };
+
+    /** 칸 하나를 읽는 차례. each(s, 낱개 시작, 끝, 카드, 몇째 낱개): 카드 한 장 몫만 읽고 다음 자리를 적어 둔다 */
+    function reader(src, each) {
+      const s = text[src];
+      let p = 0;
+      return i => {
+        for (let a = p, k = 0; ; p++) {
+          const ch = p < s.length ? s.charCodeAt(p) : BAR;
+          if (ch !== BAR && ch !== COMMA) continue;
+          if (p > a) each(s, a, p, i, k);
+          a = p + 1; k++;
+          if (ch === BAR) { p++; return; }
+        }
+      };
     }
+    /** 낱말마다 f(시작 자리, 몇째). 낱말 수를 돌려준다 */
+    function eachWord(s, a, z, f) {
+      let n = 0;
+      for (let p = a, inside = false; p < z; p++) {
+        const ch = s.charCodeAt(p), gap = ch === SPACE || ch === DASH;
+        if (!gap && !inside) f(p, n++);
+        inside = !gap;
+      }
+      return n;
+    }
+    const none = () => {}, count = (s, a, z) => eachWord(s, a, z, none);
+    const prose = (src, key) => { const n = kind(src, key, 1, TEXT); return reader(src, (s, a, z, i) => eachWord(s, a, z, p => drop(s, p, i, n))); };
+    /** 꼬리표에 든 낱말들 */
+    const wordKinds = (src, key, mul) => ({ never: kind(src, key, mul, NEVER), last: kind(src, key, mul, LAST), only: kind(src, key, mul, ONLY) });
+    function tagWords(K, s, a, z, i) {
+      const last = count(s, a, z) - 1;
+      eachWord(s, a, z, (p, q) => drop(s, p, i, q < last ? K.never : last ? K.last : K.only));
+    }
+    /** 꼬리표: 통째로 한 번, 띄어 쓴 말이면 낱말마다 또 한 번 */
+    const tagKinds = (src, key, mul) => ({ whole: kind(src, key, mul, WHOLE), ...wordKinds(src, key, mul * 0.9), src: kind(src, key, mul * 0.9, TEXT), part: kind(src, "part", mul * 0.9, TEXT) });
+    const hasSpace = (s, a, z) => { for (let p = a; p < z; p++) if (s.charCodeAt(p) === SPACE) return true; return false; };
+    const tagged = (src, pick) => reader(src, (s, a, z, i, k) => {
+      const K = pick(k, i), ch = s.charCodeAt(a);
+      if ((s[a] === "예" || s[a] === "되") && count(s, a, z) > 1) drop(s, a, i, K.whole, solid(s.slice(a, z)).charCodeAt(0));      // '예 요리'는 이어 쓰면 '에요리'(맞춤법 맞추기)라 첫 글자가 바뀐다
+      else if (ch !== DASH && ch !== SPACE) drop(s, a, i, K.whole);
+      if (!hasSpace(s, a, z)) return;
+      if (src === "from") eachWord(s, a, z, p => drop(s, p, i, SRC.has(s.slice(p, endAt(s, p))) ? K.src : K.part));
+      else tagWords(K, s, a, z, i);
+    });
+    const oneKind = (src, key) => { const K = tagKinds(src, key, 1); return tagged(src, () => K); };
+    // 앞에 적힌 말일수록 그 카드의 중심
+    const inOrder = src => { const K = [1, 0.96, 0.9].map(m => tagKinds(src, src, m)); return tagged(src, k => K[k < 2 ? k : 2]); };
+    // '보이는 것'을 쳤으면 그게 정말 보이는 카드부터: 글자 카드·소리 카드(앨범 표지)는 조금 뒤로
+    const shown = c => c.kind === "sound" ? 0 : !c.thumb || (c.kind === "line" && c.thumb_kind !== "scene" && c.thumb_kind !== "template") ? 1 : 2;
+    const seen = () => { const K = [0.84, 0.92, 1].map(m => [tagKinds("see", "see", 1 * m), tagKinds("see", "see", 0.97 * m), tagKinds("see", "see2", 1 * m)]); return tagged("see", (k, i) => K[shown(CARDS[i])][k < 2 ? k : 2]); };
+    const nameWords = (src, key, rates) => { const K = rates.map(m => kind(src, key, m, NAME)); return reader(src, (s, a, z, i) => { const n = K[Math.min(3, count(s, a, z)) - 1]; eachWord(s, a, z, p => drop(s, p, i, n)); }); };
+    const people = () => { const K = wordKinds("who", "who", 1); return reader("who", (s, a, z, i) => tagWords(K, s, a, z, i)); };
+    const readers = () => [
+      nameWords("name", "name", [1, 0.94, 0.88]), nameWords("al", "alias", [1, 0.85, 0.75]), seen(), oneKind("from", "from"), oneKind("topic", "topic"), people(), inOrder("emo"), inOrder("sit"), oneKind("find", "find"),
+      prose("mean", "mean"), prose("use", "use"), prose("vari", "vari"), prose("look", "look"), prose("etc", "look"),
+    ];
+    const mark = (m, k, i) => { const x = m.get(k); if (!x) m.set(k, [i]); else if (x[x.length - 1] !== i) x.push(i); };
+    function addName(i) {
+      const all = [];
+      [["name", true], ["al", false]].forEach(([k, main]) => items(k, i).forEach(z => {
+        const ws = cutUp(z), b = solid(z);
+        if (b && !all.includes(b)) all.push(b);
+        for (const w of ws) {
+          if (w.length > 2) mark(nameTok, w, i);
+          if (main) forms(w).forEach(f => mark(titleTok, f, i));
+        }
+        if (ws.length > 1) mark(nameTok, b, i);
+      }));
+      names.push(all);
+      all.forEach(n => mark(nameSet, n, i));
+    }
+    /** 두 낱말짜리 사전 말('돈 없~')은 글에서 통째로 찾는다 */
+    const flatOf = i => flat[i] || (flat[i] = { tag: "|" + [...items("find", i), ...items("sit", i)].map(solid).join("|"), use: "|" + items("use", i).map(x => x.replace(/ /g, "")).join("|"), name: "|" + names[i].join("|") });
+    function* prepare() {
+      for (let g = 0; g < D.length; g++) { addGroup(g); if (!(g & 7)) yield; }
+      const own = [], given = text;
+      for (let i = 0; i < N; i++) {
+        const c = CARDS[i];
+        own.push({ name: [c.ko, c.en].filter(Boolean).map(plainText), mean: plainText(c.meaning), ...(given ? {} : textsOf(c)) });
+        if (!(i & 7)) yield;
+      }
+      text = { ...columns(own), ...given };
+      for (let i = 0; i < N; i++) { addName(i); if (!(i & 7)) yield; }
+      const rs = readers();
+      for (let i = 0; i < N; i++) { for (const r of rs) r(i); if (!(i & 7)) yield; }
+    }
+    /** 찾을 준비는 끝났고, 첫 검색이 할 일(통 열기 등)을 틈날 때 미리 해 둔다 */
+    function* ahead() {
+      for (let i = 0; i < N; i++) { flatOf(i); if (!(i & 15)) yield; }
+      yield* learn();
+      for (const fs of [...kin1.values()]) for (const f of fs) { open(f); yield; }
+    }
+    /** 일감을 ms 동안만 한다(안 주면 끝까지). 다 됐으면 true */
+    const worker = job => {
+      let done = false;
+      return ms => {
+        const t0 = now();
+        while (!done) {
+          done = !!job.next().done;
+          if (ms !== undefined && now() - t0 >= ms) break;
+        }
+        return done;
+      };
+    };
+    const step = worker(prepare()), rest = worker(ahead());      // step: 다 되면 찾을 수 있다 · rest: 그다음 일. 안 해도 되지만 해 두면 첫 검색이 빠르다
     // 영어 글(영어 뜻·쓸 때)은 영어로 찾을 때만 색인한다
-    let enPost = null;
+    let enPost = null, enLate = false;                             // enLate: 영어 글이 아직 안 와서 못 봤다
     function english() {
       if (enPost) return enPost;
+      if (opt && opt.english && !opt.english()) { enLate = true; return new Map(); }
       enPost = new Map();
       CARDS.forEach((c, i) => [[c.meaning_en, 2.4], ...(c.use_when_en || []).map(x => [x, 1.8])].forEach(([s, v]) => words(s).forEach(w => { if (w.length < 3) return; let m = enPost.get(w); if (!m) enPost.set(w, (m = new Map())); if ((m.get(i) || 0) < v) m.set(i, v); })));
       return enPost;
     }
     /** 낱자가 j로 시작하는 색인 말들 ('졸리' → 졸린·졸릴·졸림). b(사전의 '~' 말)를 주면 그 활용형만 */
     function starting(j, b) {
-      const p = pails.get(CHO.includes(j[0]) && j[1] && isV(j[1]) ? j.slice(0, 2) : j[0]);
-      if (!p) return [];
-      if (typeof p[0] === "string") p.forEach((f, k) => { p[k] = [jamo(f), f]; });     // 통마다 처음 쓸 때 한 번만 푼다
       const out = [];
-      for (const x of p) if (x[0].startsWith(j) && (!b || inflects(b, j, x[1], x[0]))) out.push(x[1]);
+      for (const ch of kin1.get(CHO.includes(j[0]) && j[1] && isV(j[1]) ? j.slice(0, 2) : j[0]) || []) {
+        const c = jamo(ch);
+        if (!j.startsWith(c) && !c.startsWith(j)) continue;
+        const p = open(ch).forms;
+        if (typeof p[0] === "string") p.forEach((f, k) => { p[k] = [jamo(f), f]; });     // 통마다 처음 쓸 때 한 번만 푼다
+        for (const x of p) if (x[0].startsWith(j) && (!b || inflects(b, j, x[1], x[0]))) out.push(x[1]);
+      }
       return out;
     }
     /** 같은 줄기의 다른 활용형들 ('젖음' → 젖었는데·젖은) → Map(말 → 줄기 길이). 줄기가 길수록(지치-) 틀림없이 같은 말이다 */
@@ -320,9 +467,8 @@
     }
     function sentsOf(i) {
       if (!sents[i]) {
-        const c = CARDS[i], L = c.labels || {};
-        sents[i] = [c.ko, ...(c.aliases || []).filter(x => /\s/.test(x)), c.meaning, ...(c.use_when || []), ...(L.find || []), ...(L.situations || []), c.look, ...(c.variants || []).filter(v => v && v.use !== false).map(v => v.text)]
-          .filter(Boolean).map(s => ({ set: new Set(words(s).flatMap(forms)), flat: norm(s) }));
+        sents[i] = [plainText(CARDS[i].ko), ...items("al", i).filter(z => z.includes(" ")), ...["mean", "use", "find", "sit", "look", "vari"].flatMap(k => items(k, i))]
+          .filter(Boolean).map(z => ({ set: new Set(cutUp(z).flatMap(forms)), flat: solid(z) }));
       }
       return sents[i];
     }
@@ -331,24 +477,24 @@
     function cardsOf(gid) {
       const G = groups[gid];
       if (G.got) return G.got;
-      const m = new Map(), n = new Map(), used = new Set(), flats = [], seen = new Set(), titles = new Set();
+      const m = new Map(), n = new Map(), used = new Set(), long = [], seen = new Set(), titles = new Set();
       const up = (i, v) => { const o = m.get(i); if (o === undefined || o < v) m.set(i, v); n.set(i, (n.get(i) || 0) + 1); };
-      const merge = (f, tier) => { const p = post.get(f); if (!p || used.has(f)) return; used.add(f); for (let k = 0; k < p.i.length; k++) { up(p.i[k], (G.work && p.b[k] & FIELD.part ? Math.max(p.c[k], 4.1) : p.c[k]) * tier); if (p.b[k] & SEE) seen.add(p.i[k]); } };
+      const merge = (f, tier) => { const p = get(f); if (!p || used.has(f)) return; used.add(f); for (let k = 0; k < p.i.length; k++) { up(p.i[k], (G.work && p.b[k] & FIELD.part ? Math.max(p.c[k], 4.1) : p.c[k]) * tier); if (p.b[k] & SEE) seen.add(p.i[k]); } };
       for (const e of G.list) {
         // 가까운 말과 영어('what')는 카드 쪽에선 안 친다. 작품 묶음은 등장인물도 빼고
         if (e.tier < (G.work ? SAME : KIND) || (e.en && !G.work)) continue;
-        if (e.phrase) flats.push(e);
+        if (e.phrase) long.push(e);
         else if (e.stem) starting(e.j, e.b).forEach(f => merge(f, e.tier));
         else merge(e.b, e.tier);
       }
-      for (const e of flats) for (let i = 0; i < N; i++) {
-        const v = flat[i].name.includes(e.b) ? W.alias[1] : flat[i].tag.includes(e.b) ? W.find[1] : flat[i].use.includes(e.b) ? W.use[1] : 0;
+      for (const e of long) for (let i = 0; i < N; i++) {
+        const x = flatOf(i), v = x.name.includes(e.b) ? W.alias[1] : x.tag.includes(e.b) ? W.find[1] : x.use.includes(e.b) ? W.use[1] : 0;
         if (v) up(i, v * e.tier);
         if (v && e.tier >= SAME && names[i][0].includes(e.b)) titles.add(i);
       }
       for (const e of G.list) if (e.tier >= SAME && !e.phrase && !e.en) { if (e.stem) starting(e.j, e.b).forEach(f => (titleTok.get(f) || []).forEach(i => titles.add(i))); else (titleTok.get(e.b) || []).forEach(i => titles.add(i)); }
       m.forEach((v, i) => m.set(i, v + 0.06 * Math.min(4, n.get(i) - 1)));
-      return (G.got = { cards: m, used, flats: flats.map(e => e.b), seen: seen.size, titles });
+      return (G.got = { cards: m, used, flats: long.map(e => e.b), seen: seen.size, titles });
     }
 
     // ─── 검색어 낱말 하나 ───
@@ -359,7 +505,7 @@
       const up = (i, v) => { const o = m.get(i); if (o === undefined || o < v) m.set(i, v); };
       let gs = new Map(), tagged = 0, sure = false;
       fs.forEach((f, k) => {
-        const p = post.get(f);
+        const p = get(f);
         if (p) { used.add(f); for (let q = 0; q < p.i.length; q++) { up(p.i[q], p.d[q] * (k ? 0.97 : 1)); if (p.c[q] >= 4) tagged++; } }
         groupsOf(f, gs, k ? 0.97 : 1);
       });
@@ -402,15 +548,17 @@
 
     // ─── 모르는 낱말 풀기: 한/영 전환 → 초성 → 붙여 쓴 말 → 오타 ───
     let vocab = null;
-    function vocabulary() {
-      if (vocab) return vocab;
+    function* learn() {
+      if (vocab) return;
       const m = new Map();
       const add = (w, rank) => { const b = norm(w); if (b.length >= 2 && b.length <= 14 && !/^[ㄱ-ㅎ]+$/.test(b) && !(m.has(b) && m.get(b).rank >= rank)) m.set(b, { b, rank, j: jamo(b) }); };
-      groups.forEach(g => { add(g.hb, 2); g.list.forEach(e => { if (!e.stem && !e.phrase && e.tier >= KIND) add(e.b, 1); }); });
-      CARDS.forEach(c => { const L = c.labels || {}; [...(L.see || []), ...(L.from || [])].forEach(x => add(x, 2)); });
-      nameSet.forEach((_, n) => add(n, 3));
-      return (vocab = [...m.values()]);
+      for (const g of groups) { add(g.hb, 2); g.list.forEach(e => { if (!e.stem && !e.phrase && e.tier >= KIND) add(e.b, 1); }); yield; }
+      for (let i = 0; i < N; i++) { [...items("see", i), ...items("from", i)].forEach(z => add(solid(z), 2)); if (!(i & 15)) yield; }
+      let k = 0;
+      for (const n of nameSet.keys()) { add(n, 3); if (!(++k & 63)) yield; }
+      if (!vocab) vocab = [...m.values()];                       // 틈틈이 만드는 사이에 찾기가 먼저 다 만들었을 수 있다
     }
+    const vocabulary = () => { if (!vocab) for (const _ of learn()); return vocab; };
     function nearest(w, limit, minRank = 1) {
       if (w.length < 2) return "";
       const j = jamo(w), max = Math.min(limit ?? 9, w.length <= 3 ? 1 : w.length === 4 ? 1.5 : 2);
@@ -424,9 +572,9 @@
       }
       return best ? best.b : "";
     }
-    const known = w => post.has(w) || exact.has(w) || nameSet.has(w);
+    const known = w => exact.has(w) || nameSet.has(w) || !!get(w);
     const familiar = w => forms(w).some(f => (f.length > 1 || ONE.has(f)) && (known(f) || groupsOf(f, new Map(), 1, 2).size)) || conj(w).size > 0;
-    const plain = x => MEDIA.has(x) || (x.length >= 2 && (exact.has(x) || nameSet.has(x) || (post.has(x) && post.get(x).c.some(v => v >= 4)) || groupsOf(x, new Map(), 1, 1).size > 0));
+    const plain = x => MEDIA.has(x) || (x.length >= 2 && (exact.has(x) || nameSet.has(x) || ((get(x) || { c: [] }).c.some(v => v >= 4)) || groupsOf(x, new Map(), 1, 1).size > 0));
     /** '웃긴강아지짤' → ['웃긴', '강아지']. 아는 말로 거의 다 덮일 때만 */
     function split(w) {
       if (w.length < 4 || !/^[가-힣a-z0-9]+$/.test(w)) return null;
@@ -492,6 +640,7 @@
     /** 검색어 → {rows: [{i, s, pin, nb}] 점수순, notes: [{from, to, how}] 고쳐 읽은 말, via: 사전으로 이어진 대표말, loose: 딱 맞는 카드가 없어 비슷한 것만 있나} */
     function search(q) {
       step();
+      enLate = false;
       const raw = String(q || "").normalize("NFC").trim(), nq = norm(raw), notes = [];
       if (!nq) return { rows: [], notes, terms: [], via: [], loose: false, unknown: [] };
       let rawT = raw.split(/[^\p{L}\p{N}]+/u).filter(Boolean).flatMap(pieces);
@@ -517,7 +666,7 @@
         if (!t) continue;
         // 낱말 하나가 이미 더 좁은 묶음의 대표말이면 붙은 말로 보지 않는다('읽씹 당~'은 '무시'이기 전에 '읽씹')
         const least = Math.min(...[...t.groups.keys()].map(g => cardsOf(g).cards.size));
-        if (!nameSet.has(j) && part.some(p => p.length > 1 && forms(p).some(f => { const e = exact.get(f); return e && [...e.to].some(([g, v]) => v === 1 && !groups[g].work && cardsOf(g).cards.size <= least); }))) continue;
+        if (!nameSet.has(j) && part.some(p => p.length > 1 && forms(p).some(f => { const e = exact.get(f); return e && e.to.some(([g, v]) => v === 1 && !groups[g].work && cardsOf(g).cards.size <= least); }))) continue;
         t.phrase = true; terms.push(t);
         for (let k = a; k < a + n; k++) covered[k] = true;
       }
@@ -577,7 +726,7 @@
       // 여러 낱말이 한 문장에서 같이 맞으면 가산 ('비 오는 날 신발 다 젖음' ↔ '비 오는 날 우산이 없어 젖었는데')
       const rows = [...S.values()];
       if (main.length >= 2) {
-        rows.sort((a, b) => b.s - a.s);
+        rows.sort((a, b) => b.s - a.s || a.i - b.i);
         for (const r of rows.slice(0, 200)) {
           let best = 0;
           for (const st of sentsOf(r.i)) {
@@ -593,11 +742,11 @@
         }
       }
       for (const r of rows) { r.base = r.s; r.s += r.nb + (ERA[CARDS[r.i].status] || 0) + (CARDS[r.i].thumb ? 0.08 : 0); }
-      rows.sort((a, b) => (b.pin ? 1 : 0) - (a.pin ? 1 : 0) || b.s - a.s);
+      rows.sort((a, b) => (b.pin ? 1 : 0) - (a.pin ? 1 : 0) || b.s - a.s || a.i - b.i);
       const via = [...new Set(main.flatMap(t => [...t.groups].filter(([g, v]) => (v >= SAME * 0.96 || (v >= KIND * 0.96 && !t.direct && !groups[g].work)) && groups[g].hb !== t.raw && cardsOf(g).cards.size).sort((a, b) => b[1] - a[1]).map(([g]) => groups[g].head)))].slice(0, 3);
       // 앞 세 장이 다 어중간하면(채점에서 이런 때 첫 장은 거의 빗나갔다) 화면에서 '비슷한 것'이라고 알린다
       const loose = main.length <= 2 && rows.length > 0 && rows.slice(0, 3).every(r => r.base + r.nb < 4 && !r.title);
-      return { rows, notes, terms, via, pinned, general, loose, unknown };
+      return { rows, notes, terms, via, pinned, general, loose, unknown, enLate };
     }
     /** 붙인 낱말들이 사전의 두 낱말짜리 말인가. 대표말이 그 안에 이미 든 넓은 묶음은 뺀다('돈 없~'은 '돈'이 아니라 '가난') */
     function phrase(j, part, min) {
@@ -609,13 +758,13 @@
     }
     /** min: 마지막 낱말 앞까지의 글자 수. 사전 말이 마지막 낱말까지 닿아야 한다('밥 먹~'으로 '밥 먹고 졸릴때'를 덮지 않게) */
     function groupsOfPhrase(j, min) {
-      const out = new Map(), add = p => { if (p && p.len > min) p.to.forEach((t, g) => { if ((out.get(g) || 0) < t) out.set(g, t); }); };
+      const out = new Map(), add = p => { if (p && p.len > min) p.to.forEach(([g, t]) => { if ((out.get(g) || 0) < t) out.set(g, t); }); };
       add(exact.get(j));
       const x = jamo(j);
       for (let k = Math.min(maxPre, x.length); k >= 4; k--) add(pre.get(x.slice(0, k)));
       return out;
     }
-    return { search, step, groups, groupsOf, term, cardsOf, vocabulary, split, nearest, conj };
+    return { search, step, rest, groups, groupsOf, term, cardsOf, vocabulary, split, nearest, conj };
   }
-  return { create, norm, words, jamo, chosung, fromKeys, typoDist, stems };
+  return { create, textsOf, columns, unpack, norm, words, jamo, chosung, fromKeys, typoDist, stems };
 });
