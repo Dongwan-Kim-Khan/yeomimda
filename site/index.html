@@ -2393,6 +2393,7 @@ function fillStream(s, count) {
     wrap.innerHTML = cardHTML(c);
     const node = wrap.firstElementChild;
     attachImgHandlers(node);
+    eye.observe(node);
     const hPx = Math.round(colWidth * cardRatio(c) + 92);
     node.style.containIntrinsicSize = `auto ${hPx - 16}px`;
     frags[minIdx].appendChild(node);
@@ -2588,7 +2589,7 @@ function renderScript() {
         </div>
       </section>`;
     }).join("");
-    $("#lines").querySelectorAll(".card").forEach(attachImgHandlers);
+    $("#lines").querySelectorAll(".card").forEach(el => { attachImgHandlers(el); eye.observe(el); });
   }
   currentIds = shownIds;
   renderTray();
@@ -2706,7 +2707,7 @@ function tellArrived() {
 // ─── 주소와 뒤로 가기 (12/25) ───
 // 주소가 지금 화면을 말해 준다: ?q= 찾은 말, # 연 밈. 그 주소를 보내면 같은 화면이 열린다 (/?q=킹받네)
 // 첫 화면을 떠나거나(찾기 시작·대본 탭) 카드를 열 때 방문 기록을 한 칸 쌓는다. 그래서 뒤로 가면 사이트를 나가지 않고 앞 화면으로 돌아간다.
-// 칸마다 적어 두는 것: on = 무엇 위에 쌓은 칸인가(home 첫 화면 · list 목록 · card 연 카드), m = 그 칸을 떠날 때 보던 탭
+// 칸마다 적어 두는 것: on = 무엇 위에 쌓은 칸인가(home 첫 화면 · list 목록 · card 연 카드), m = 그 칸을 떠날 때 보던 탭, at = 그때 보던 카드와 자리
 const here = () => {
   let id = location.hash.slice(1);
   try { id = decodeURIComponent(id); } catch { /* 잘린 주소 */ }
@@ -2718,7 +2719,7 @@ const urlOf = q => location.pathname + (q ? "?q=" + encodeURIComponent(q) : "");
 function goTo(url, on) {
   try {
     if (!on) return history.replaceState(history.state, "", url);
-    history.replaceState({ ...history.state, m: on === "home" ? "find" : st.mode }, "");
+    history.replaceState({ ...history.state, ...(on === "home" ? { m: "find", at: homeSpot } : { m: st.mode, at: spot() }) }, "");
     history.pushState({ on }, "", url);
   } catch { /* 파일로 열었거나 너무 자주 바꾼 때 */ }
 }
@@ -2750,6 +2751,64 @@ function putUrl() {
   else if (q !== cur.q) goTo(urlOf(q) + location.hash);
 }
 
+// 목록을 새로 그리면 브라우저가 기억한 높이로는 보던 자리를 못 찾는다. 그때 보던 카드가 화면 어디에 있었는지 적어 두고 그 카드를 찾아간다 (12/26)
+let listNo = 0, spotNo = 0;                      // 지금 목록의 번호(그린 때) · 자리 찾기 번호(나중 것이 앞의 것을 멈춘다)
+function spot() {
+  let best = null;
+  for (const el of inView) {
+    if (!el.isConnected) continue;
+    const y = Math.round(el.getBoundingClientRect().top);
+    if (!best || Math.abs(y - 160) < Math.abs(best[1] - 160)) best = [el.dataset.id, y, listNo];      // 160: 위에 붙은 검색창 바로 아래쯤
+  }
+  return best;
+}
+function toSpot([id, y, no]) {
+  if (no === listNo) return;                     // 목록이 그대로면 브라우저가 돌려놓는다
+  const s = streams[0], k = s ? s.rows.findIndex(r => r.c.id === id) : 0;
+  if (k < 0) return;
+  if (s && k >= s.done) { fillStream(s, k + 20 - s.done); updateSentinel(); }
+  const mine = ++spotNo;
+  let left = 5;                                  // 브라우저가 기억한 높이로 한 번 옮기고, 화면에 들어온 카드의 키도 그제야 정해져서 몇 번 맞춘다
+  (function fix() {
+    const el = [...document.querySelectorAll(`main .card[data-id="${CSS.escape(id)}"]`)].find(e => e.offsetParent);
+    if (!el || mine !== spotNo) return;
+    scrollBy(0, el.getBoundingClientRect().top - y);
+    if (--left) requestAnimationFrame(fix);
+  })();
+}
+// 첫 화면 목록은 지우지 않고 숨겨 둔다. 찾고 돌아오면 그림까지 그대로 바로 나온다
+let homeUp = false, homeSpot = null, kept = null, homeAgain = false;      // 첫 화면 목록이 보이나 · 떠날 때 보던 자리 · 숨겨 둔 목록 · 방금 다시 꺼냈나
+function leaveHome() {
+  homeUp = false;
+  homeSpot = spot();
+  if (st.mode === "find" && !st.q.trim()) return;      // 필터만 바꾼 때는 새로 그린다
+  const el = $("#grid"), next = document.createElement("div");
+  kept = { el, s: streams[0], key: lessKey };
+  el.hidden = true;
+  el.id = "";
+  next.className = "grid";
+  next.id = "grid";
+  el.after(next);
+}
+const sameStart = (s, rows) => s.done && s.rows.slice(0, s.done).every((r, k) => rows[k] && rows[k].c.id === r.c.id);      // 그려진 카드의 차례가 그대로인가
+function backHome(key, rows) {
+  const k = kept, ok = k && k.key === key && k.s.colEls.length === calcCols().cols && sameStart(k.s, rows);
+  kept = null;
+  if (k) (ok ? $("#grid") : k.el).remove();
+  if (!ok) return null;
+  k.el.id = "grid";
+  k.el.hidden = false;
+  k.s.rows = rows;
+  return k.s;
+}
+/** 찾는 말이나 필터를 바꾸면 결과의 맨 위로. 목록을 내려 보다가 위에 붙은 검색창에 쳐도 첫 결과가 보이게 (12/26) */
+function toTop() {
+  const y = scrollY + stickMark.getBoundingClientRect().top, low = scrollY > y + 1;
+  if (low || !st.q.trim()) putUrl();             // 보던 자리가 앞 칸에 적힌 다음에 옮긴다. 검색어를 지우면 그 칸으로 바로 돌아가서 보던 자리가 나온다
+  if (low && !turning) scrollTo(0, y);
+}
+const refilter = () => { renderDrawer(); render(); toTop(); };
+
 // ─── 카드가 다 오기 전 ───
 const BROKEN = "밈 카드를 불러오지 못했어요. 새로고침해 보세요.";
 /** 찾기·필터·대본은 카드가 다 있어야 한다. 오는 대로 cardsHere 가 이어서 그린다 */
@@ -2780,7 +2839,7 @@ function cardsHere() {
   FOUND.clear();
   FIND = makeFind();
   const rows = shown ? visible() : [];
-  if (shown && shown.done && shown.rows.slice(0, shown.done).every((r, k) => rows[k] && rows[k].c.id === r.c.id)) {
+  if (shown && sameStart(shown, rows)) {
     [rowsGood, rowsLess] = splitRows(rows, "");        // 보고 있던 카드는 그대로 두고 뒤만 잇는다
     shown.rows = rowsGood;
     syncLess();
@@ -2795,6 +2854,8 @@ function cardsHere() {
 }
 
 function render() {
+  if (homeUp) leaveHome();
+  listNo = Date.now() + Math.random();
   updateFilterBadge();
   syncUrl();
   $("#qClear").hidden = !st.q;
@@ -2811,7 +2872,7 @@ function render() {
   const rows = visible();
   [rowsGood, rowsLess] = splitRows(rows, q);
   // 검색어·필터가 바뀌면 '관련 낮은 결과'는 다시 접는다
-  const key = JSON.stringify([q, st.kind, st.region, st.stale, st.issue, st.recent, st.timed, st.free, st.maker, [...st.tags], st.sort]);
+  const key = JSON.stringify([LANG, q, st.kind, st.region, st.stale, st.issue, st.recent, st.timed, st.free, st.maker, [...st.tags], st.sort]);
   if (key !== lessKey) {
     lessKey = key;
     showLess = false;
@@ -2821,21 +2882,25 @@ function render() {
   $("#empty").innerHTML = emptyHTML(q);
   renderAsk(q);
   noteLater(q);
-  streams = [setupStream($("#grid"), rowsGood)];
+  const wall = q ? null : backHome(key, rowsGood);
+  streams = [wall || setupStream($("#grid"), rowsGood)];
   $("#grid2").innerHTML = "";
   if (rowsLess.length && showLess) streams.push(setupStream($("#grid2"), rowsLess));
   syncLess();
   renderLine(q);
   $("#tip").hidden = !rows.length || load("tip_seen", false) || (q && !$("#ask").hidden && !$("#ask").classList.contains("low"));      // 안내 상자를 두 개 겹쳐 두지 않는다
-  if (rows.length > 0) appendBatch(PAGE_SIZE);
+  if (rows.length > 0 && !wall) appendBatch(PAGE_SIZE);
   else updateSentinel();
   renderTray();
+  homeUp = !q;
+  homeAgain = !!wall;
+  if (wall && homeSpot) toSpot(homeSpot);
 }
 
 // ─── 가운데 모달 ───
 let activeModalId = null;
 
-/** 목록 칸만 있는 카드(lite)의 나머지 글을 받아 채운다. 카드를 누르기 시작할 때와, 연 카드의 앞뒤 카드도 미리 받아 둔다 */
+/** 목록 칸만 있는 카드(lite)의 나머지 글을 받아 채운다. 보고 있는 카드, 누르기 시작한 카드, 연 카드의 앞뒤 카드는 미리 받아 둔다 */
 function fullCard(c) {
   if (!c || !c.lite) return Promise.resolve();
   if (!c.asking) {
@@ -2850,6 +2915,17 @@ document.addEventListener("pointerdown", e => {
   const el = e.target.closest(".card");
   if (el) fullCard(CARDS.find(c => c.id === el.dataset.id));
 }, { passive: true });
+// 멈춰서 보고 있는 카드의 글은 미리 받아 둔다(한 장 3KB쯤). 누른 뒤에 받으면, 한동안 아무도 열지 않은 카드는 0.4초쯤 걸린다 (12/26 실제 사이트에서 잼)
+const inView = new Set();
+let viewTimer = 0;
+const eye = new IntersectionObserver(es => {
+  for (const e of es) e.isIntersecting ? inView.add(e.target) : inView.delete(e.target);
+  clearTimeout(viewTimer);
+  if (lite() && !(navigator.connection || {}).saveData) viewTimer = setTimeout(warmCards, 350);      // 데이터 절약을 켠 폰에서는 하지 않는다
+});
+function warmCards() {
+  for (const el of inView) el.isConnected ? fullCard(CARDS.find(c => c.id === el.dataset.id)) : inView.delete(el);
+}
 
 function embedPlayerHTML(m) {
   if (m.yt) {
@@ -3623,10 +3699,8 @@ document.addEventListener("click", e => {
       hideModal();
       goTo(urlOf(searchTag.dataset.search), "card");
     }
+    $("#q").value = st.q = searchTag.dataset.search;
     setMode("find");
-    st.q = searchTag.dataset.search;
-    $("#q").value = st.q;
-    render();
     scrollTo(0, 0);
     return;
   }
@@ -3648,6 +3722,7 @@ document.addEventListener("click", e => {
     $("#q").value = "";
     $("#q").focus();
     render();
+    toTop();
     return;
   }
   const qchip = tg.closest("#quick .qchip");
@@ -3661,39 +3736,35 @@ document.addEventListener("click", e => {
   }
   const moreEl = tg.closest("[data-more]");
   if (moreEl) {
-    const q = moreEl.dataset.more;
+    $("#q").value = st.q = moreEl.dataset.more;
     setMode("find");
-    st.q = q;
-    $("#q").value = q;
-    render();
     scrollTo(0, 0);
     return;
   }
   const kindEl = tg.closest("[data-kind]");
-  if (kindEl) { st.kind = kindEl.dataset.kind; renderDrawer(); render(); return; }
+  if (kindEl) { st.kind = kindEl.dataset.kind; refilter(); return; }
   const sortEl = tg.closest("[data-sort]");
-  if (sortEl) { st.sort = sortEl.dataset.sort; renderDrawer(); render(); return; }
+  if (sortEl) { st.sort = sortEl.dataset.sort; refilter(); return; }
   const regEl = tg.closest("[data-region]");
-  if (regEl) { st.region = regEl.dataset.region; renderDrawer(); render(); return; }
-  if (tg.id === "fMaker") { st.maker = !st.maker; renderDrawer(); render(); return; }
-  if (tg.id === "fTimed") { st.timed = !st.timed; renderDrawer(); render(); return; }
-  if (tg.id === "fFree") { st.free = !st.free; renderDrawer(); render(); return; }
-  if (tg.id === "fStale") { st.stale = !st.stale; renderDrawer(); render(); return; }
-  if (tg.dataset.recent) { st.recent = tg.dataset.recent; save("recent", st.recent); renderDrawer(); render(); return; }
-  if (tg.dataset.issue) { st.issue = tg.dataset.issue; save("issue", st.issue); renderDrawer(); render(); return; }
+  if (regEl) { st.region = regEl.dataset.region; refilter(); return; }
+  if (tg.id === "fMaker") { st.maker = !st.maker; refilter(); return; }
+  if (tg.id === "fTimed") { st.timed = !st.timed; refilter(); return; }
+  if (tg.id === "fFree") { st.free = !st.free; refilter(); return; }
+  if (tg.id === "fStale") { st.stale = !st.stale; refilter(); return; }
+  if (tg.dataset.recent) { st.recent = tg.dataset.recent; save("recent", st.recent); refilter(); return; }
+  if (tg.dataset.issue) { st.issue = tg.dataset.issue; save("issue", st.issue); refilter(); return; }
   if (tg.id === "fReset") {
     st.issue = "back"; save("issue", st.issue);
     st.recent = "back"; save("recent", st.recent);
     st.kind = ""; st.region = ""; st.timed = false; st.free = false; st.maker = false; st.stale = false; st.sort = "auto"; st.tags.clear();
-    renderDrawer(); render(); return;
+    refilter(); return;
   }
   const tagEl = tg.closest("[data-tag]");
   if (tagEl) {
     const tag = tagEl.dataset.tag;
     if (tag === "hate" && !st.tags.has(tag)) toast("혐오 태그 밈은 쓰지 않는 게 좋아요. 확인용으로만 보세요", 3000);
     st.tags.has(tag) ? st.tags.delete(tag) : st.tags.add(tag);
-    renderDrawer();
-    render();
+    refilter();
   }
 });
 
@@ -3720,7 +3791,7 @@ $("#q").addEventListener("focus", hurryFind, { once: true });
 $("#q").addEventListener("input", e => {
   $("#qClear").hidden = !e.target.value;
   clearTimeout(qTimer);
-  qTimer = setTimeout(() => { st.q = e.target.value; render(); }, 120);
+  qTimer = setTimeout(() => { st.q = e.target.value; render(); toTop(); }, 120);
 });
 let sTimer;
 $("#script").value = st.script;
@@ -3756,7 +3827,7 @@ function syncHash() {
 window.addEventListener("hashchange", syncHash);
 // 뒤로·앞으로: 주소에 적힌 화면으로 맞춘다
 window.addEventListener("popstate", () => {
-  const { q } = here(), { m } = history.state || {};
+  const { q } = here(), { m, at } = history.state || {};
   if (m && m !== st.mode) setMode(m);
   if (st.mode === "find" && q !== st.q.trim()) {
     clearTimeout(qTimer);
@@ -3764,6 +3835,8 @@ window.addEventListener("popstate", () => {
     render();
   }
   syncHash();
+  if (at && !homeAgain) toSpot(at);              // 숨겨 둔 첫 화면을 꺼낸 때는 떠난 자리(homeSpot)가 더 새것이다
+  homeAgain = false;
   turned();
 });
 syncHash();
