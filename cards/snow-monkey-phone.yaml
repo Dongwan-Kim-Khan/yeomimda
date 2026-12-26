@@ -1,0 +1,124 @@
+id: snow-monkey-phone
+name:
+  ko: 온천에서 폰 보는 원숭이
+  en: Snow Monkey with iPhone
+aliases:
+- 폰 보는 원숭이
+- 휴대폰 보는 원숭이
+- 온천 원숭이 핸드폰
+- Monkey phone facepalm
+- Facebook update
+- snow monkey phone
+kind: image
+origin:
+  region: global
+  source: 일본 지고쿠다니 원숭이 공원의 일본원숭이 사진 (2014년 런던 자연사박물관 야생동물 사진전 'Facebook update', 관람객 투표상)
+  year: 2014
+  who: 관광객의 휴대폰을 낚아챈 일본원숭이
+  line: null
+  look: 온천 물에 몸을 담근 원숭이가 빨간 케이스 휴대폰을 사람처럼 들여다보는 컷. 눈을 비비듯 손으로 얼굴을 짚는 컷과 두 칸으로 붙여 쓰기도 함.
+  verified: checked
+  src: https://www.nhm.ac.uk/wpy/gallery/2014-facebook-update
+  src2: https://iso.500px.com/snow-monkey-iphone-photo/
+fetch:
+  query:
+  - snow monkey iphone meme
+  - 온천 원숭이 핸드폰 짤
+  urls:
+  - url: https://imgflip.com/meme/387858524/Monkey-phone-facepalm
+    start: null
+    end: null
+    note: imgflip 두 칸 틀 (정지 그림). 아래 눈 비비는 컷은 촬영자를 확인 못 함
+  local: null
+template:
+  url: https://i.imgflip.com/6ex5jw.png
+  page: https://imgflip.com/meme/387858524/Monkey-phone-facepalm
+  file: cache/_templates/snow-monkey-phone.png
+  size:
+  - 667
+  - 936
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: 위 = 폰 들여다보기, 아래 = 얼굴 짚기. 두 칸 세로 틀.
+meaning: 화면을 들여다보다가 못 볼 걸 본 듯 현타가 올 때
+explain: 일본 온천의 원숭이가 관광객 휴대폰을 채 가 사람처럼 들여다보는 사진이다. 폰에 빠진 모습이나, 화면을 보고 눈을 비비며 현타 오는 순간에 쓴다.
+meaning_en: Staring at your phone, then facepalming at what you saw
+emotion:
+- 현타
+- 집중
+- 황당
+- 피곤
+use_when:
+- 온천이나 욕조에서까지 폰을 못 놓을 때
+- 자기 전에 잠깐만 보려다 새벽이 됐을 때
+- 어젯밤 내가 보낸 메시지를 아침에 다시 읽을 때
+- 통장 잔액을 확인하고 눈을 의심할 때
+- 단톡방에 안 읽은 글이 쌓인 걸 열어 봤을 때
+use_when_en:
+- When you can't put your phone down even in the bath
+- When one quick look turns into 4 a.m.
+- When you reread last night's messages in the morning
+- When you check your bank balance and can't believe it
+- When you open a group chat with a pile of unread messages
+avoid:
+- 남의 폰을 몰래 보거나 뺏는 걸 부추기는 연출
+- 사진작가 워터마크를 지워 내 사진처럼 올리기
+avoid_en:
+- Encouraging peeking at or grabbing someone's phone
+- Removing the photographer's watermark and posting it as your own
+swap:
+  keep:
+  - 폰 보는 컷 → 얼굴 짚는 컷 순서
+  change:
+  - 위·아래 말풍선이나 상황 글
+edit:
+  layout: hero
+  sec: 2.5
+  audio: none
+  note: 화면 속 내용을 먼저 보여 주고 원숭이 컷. 두 칸은 위아래를 1초 남짓씩 차례로.
+  example:
+    situation: 시험 성적 조회 창을 새로 고침함
+    text: 하... 안 본 눈 삽니다
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: high
+  note: 야생동물 사진작가의 작품이라 저작권이 있어요.
+  tags: []
+labels:
+  see:
+  - 원숭이
+  - 동물
+  - 휴대폰
+  - 온천
+  - 물
+  topic:
+  - 동물
+  - 표정 짤
+  - 스마트폰·메신저
+  find:
+  - 폰 보는 원숭이
+  - 핸드폰 하는 원숭이
+  - 온천 원숭이
+  - 목욕하는 원숭이 폰
+  - 눈 비비는 원숭이
+  - 현타 온 원숭이
+  - 아이폰 원숭이
+variants:
+- text: monkey in water looking at phone ashamed
+  note: 두 칸(폰 보기·얼굴 짚기) 짤을 올리며 붙인 X 글
+  src: https://x.com/i/status/1244135776444653569
+  note_en: 'Caption on an X post of the two-panel image (2020)'
+  best: true
+examples: []
+updated: '2026-12-26'

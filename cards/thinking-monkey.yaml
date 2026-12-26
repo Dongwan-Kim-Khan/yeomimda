@@ -1,0 +1,127 @@
+id: thinking-monkey
+name:
+  ko: 생각하는 원숭이
+  en: Thinking Monkey
+aliases:
+- Monkey Thinking
+- Thinking Monkey
+- 고민하는 원숭이
+- 손가락 입에 댄 원숭이
+- 원숭이 고민 짤
+kind: image
+origin:
+  region: global
+  source: 지브롤터에서 찍힌 바버리마카크 사진 (2011년 DeviantArt에 'gibraltar monkeys'라는 제목으로 올라옴)
+  year: 2011
+  who: 지브롤터의 바버리마카크 원숭이
+  line: null
+  look: 바다와 항구를 배경으로 원숭이가 눈을 위로 굴리며 손가락 하나를 입가에 댄 사진. 원숭이만 오려 수학 공식 배경에 붙여 쓰기도 함.
+  verified: checked
+  src: https://knowyourmeme.com/memes/thinking-monkey
+  src2: https://imgflip.com/meme/583377194/monkey-thinking
+fetch:
+  query:
+  - Thinking Monkey meme template
+  - 생각하는 원숭이 짤
+  urls:
+  - url: https://imgflip.com/meme/583377194/monkey-thinking
+    start: null
+    end: null
+    note: imgflip 빈 틀 (정지 그림)
+  local: null
+template:
+  url: https://i.imgflip.com/9nbsq2.jpg
+  page: https://imgflip.com/meme/583377194/monkey-thinking
+  file: cache/_templates/thinking-monkey.jpg
+  size:
+  - 507
+  - 503
+  blank: true
+  animated: false
+  boxes: []
+  caption: top
+  note: 원숭이를 가운데 크게 자른 빈 틀. 넓은 원본은 KYM에 있음.
+meaning: 뭔가 골똘히 따져 보거나 둘러댈 말을 고를 때
+explain: 지브롤터의 원숭이가 손가락을 입가에 대고 위를 올려다보는 사진이다. 2024년 초부터 밈으로 퍼졌고, 골똘히 따져 보거나 둘러댈 말을 급히 고를 때 쓴다.
+meaning_en: Pondering hard, or scrambling for an excuse
+emotion:
+- 고민
+- 생각
+- 의심
+- 눈치
+use_when:
+- 들은 말이 진짜인지 잠깐 헷갈릴 때
+- 왜 늦었냐는 말에 핑계를 고를 때
+- 점심 메뉴 하나 두고 한참 따질 때
+- 시험 문제 답이 3번 같기도 4번 같기도 할 때
+- 말도 안 되는 설득인데 듣다 보니 그럴듯할 때
+use_when_en:
+- When you briefly wonder if what you heard is actually true
+- When someone asks why you're late and you pick an excuse
+- When you overthink what to have for lunch
+- When the answer could be 3 or 4
+- When a ridiculous argument starts to sound reasonable
+avoid:
+- 사람 외모를 원숭이에 빗대는 용도
+- 진지한 고민 상담에 답으로 던지기
+avoid_en:
+- Comparing someone's looks to a monkey
+- Replying with it to someone asking for serious advice
+swap:
+  keep:
+  - 손가락을 입가에 대고 위를 보는 자세
+  change:
+  - 위 글자(상황)
+  - 배경(수학 공식 등)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 질문이나 황당한 말 바로 다음 컷에 2초. 위에 상황 한 줄, 또는 원숭이 옆 말풍선.
+  example:
+    situation: 친구가 시험 범위 줄었다고 함
+    text: 잠만... 진짠가...?
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: 2024-02
+risk:
+  level: mid
+  note: 누군가 직접 찍어 올린 사진이라 저작권이 있어요.
+  tags: []
+labels:
+  see:
+  - 원숭이
+  - 동물
+  - 손가락
+  - 바다
+  topic:
+  - 동물
+  - 표정 짤
+  - 영어권 밈
+  find:
+  - 생각하는 원숭이
+  - 손가락 문 원숭이
+  - 고민하는 원숭이 짤
+  - 입에 손 댄 원숭이
+  - 위를 보는 원숭이
+  - 곰곰이 생각하는 짤
+  - 잠만 진짠가
+variants:
+- text: when youre cheating on the test but you make eye contact with the teacher so you gotta ponder
+  note: 'Know Your Meme에 실린 레딧 글: 커닝하다 선생님과 눈이 마주쳐 생각하는 척'
+  src: https://knowyourmeme.com/memes/thinking-monkey
+  note_en: 'Reddit post cited by Know Your Meme: caught cheating, so you act like you are pondering'
+  best: true
+- text: When they ask how my day was but I lowkey forgot
+  note: Know Your Meme에 실린 인스타그램 글
+  src: https://knowyourmeme.com/memes/thinking-monkey
+  note_en: Instagram post cited by Know Your Meme
+examples: []
+updated: '2026-12-26'

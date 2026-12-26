@@ -1,0 +1,122 @@
+id: i-dont-know-chimp
+name:
+  ko: 모르겠어 침팬지
+  en: I Don't Know Chimp
+aliases:
+- i dont knowwwww 원숭이
+- 머리 긁는 침팬지
+- 노트북 보는 침팬지
+- 노트북 원숭이 짤
+- Laptop Chimp
+kind: image
+origin:
+  region: global
+  source: 흰 노트북 앞의 침팬지를 흰 배경에서 찍은 스톡 사진 (iStock에 2009년 올라옴)
+  year: 2009
+  who: 스톡 사진 속 침팬지
+  line: i dont knowwwwwww
+  look: 흰 배경에서 침팬지가 흰 노트북을 내려다보며 한 손으로 머리를 긁는 사진. 위 검은 띠에 'i dont knowwwwwww'를 얹은 꼴이 돈다.
+  verified: checked
+  src: https://www.istockphoto.com/photo/chimpanzee-playing-with-a-laptop-gm92236499-9905028
+  src2: https://x.com/i/status/1873997411359875124
+fetch:
+  query:
+  - i dont know monkey laptop meme
+  - 노트북 머리 긁는 침팬지 짤
+  urls:
+  - url: https://x.com/i/status/1873997411359875124
+    start: null
+    end: null
+    note: 글자가 얹힌 짤 (정지 그림)
+  local: null
+template:
+  url: https://pbs.twimg.com/media/GgHGtn2bYAQ2On8?format=jpg&name=medium
+  page: https://x.com/i/status/1873997411359875124
+  file: cache/_templates/i-dont-know-chimp.jpg
+  size:
+  - 1170
+  - 1142
+  blank: false
+  animated: false
+  boxes: []
+  caption: bottom
+  note: 글자(i dont knowwwwwww)가 박힌 짤. 우리말은 아래 띠로 덧붙임.
+meaning: 화면을 붙들고 봐도 도무지 모르겠을 때
+explain: 침팬지가 노트북을 내려다보며 머리를 긁는 스톡 사진에 'i dont knowwwwwww'를 얹은 짤이다. 아무리 화면을 봐도 답을 모르겠어서 막막할 때 쓴다.
+meaning_en: Scratching your head at the screen with no idea
+emotion:
+- 막막
+- 혼란
+- 답답
+- 포기
+use_when:
+- 코드에 빨간 줄이 떴는데 이유를 모를 때
+- 과제 창을 켜 놓고 한 줄도 못 썼을 때
+- 연말정산 화면에서 뭘 눌러야 할지 모를 때
+- 컴퓨터 고쳐 달라는 부탁에 검색만 하고 있을 때
+- 온라인 시험에서 처음 보는 문제가 나왔을 때
+use_when_en:
+- When your code is full of red and you don't know why
+- When the assignment is open and you haven't written a line
+- When the tax form leaves you clueless
+- When asked to fix a computer and all you can do is search
+- When an online exam shows something you have never seen
+avoid:
+- 모른다고 솔직히 말한 사람을 비웃는 용도
+- 장애나 지능을 놀리는 자막
+avoid_en:
+- Mocking someone who honestly admits not knowing
+- Captions that mock disability or intelligence
+swap:
+  keep:
+  - 노트북 + 머리 긁는 손
+  change:
+  - 위 글자(상황)
+edit:
+  layout: hero
+  sec: 2.0
+  audio: none
+  note: 문제 화면 바로 다음 컷에 2초.
+  example:
+    situation: 설치 안내를 세 번 읽어도 오류
+    text: 아 이거 어뜨케 하드라
+tts:
+  ok: false
+  read: null
+era:
+  status: steady
+  ages:
+  - 10s
+  - 20s
+  - 30s
+  popular_since: null
+risk:
+  level: mid
+  note: 돈 주고 사는 스톡 사진이라 저작권이 있어요.
+  tags: []
+labels:
+  see:
+  - 원숭이
+  - 침팬지
+  - 동물
+  - 노트북
+  topic:
+  - 동물
+  - 표정 짤
+  - 영어권 밈
+  find:
+  - 노트북 하는 원숭이
+  - 컴퓨터 하는 침팬지
+  - 머리 긁는 원숭이
+  - 모르겠는 원숭이
+  - 코딩하는 원숭이 짤
+  - 어떻게 하더라
+  - 노트북 앞 침팬지
+variants:
+- text: i dont knowwwwwww
+  note: 짤 위 띠에 박힌 글자
+  src: https://x.com/i/status/1873997411359875124
+  note_en: Text on the image
+  best: true
+examples: []
+updated: '2026-12-26'

@@ -1,6 +1,6 @@
 # 여밈다 · yeomimda
 
-<sub>Korean meme lookup for AI agents: 2,032 hand-structured meme cards (original line, source link + timestamps, when to use or avoid) with a Claude Code skill and a stdio MCP server. Tested on Claude Code and Antigravity (MCP); setup notes for Codex CLI, Gemini CLI, Antigravity, Cursor and Claude Desktop. <a href="#english">English ↓</a></sub>
+<sub>Korean meme lookup for AI agents: 2,035 hand-structured meme cards (original line, source link + timestamps, when to use or avoid) with a Claude Code skill and a stdio MCP server. Tested on Claude Code and Antigravity (MCP); setup notes for Codex CLI, Gemini CLI, Antigravity, Cursor and Claude Desktop. <a href="#english">English ↓</a></sub>
 
 <p align="center">
   <img src="./assets/readme/hero.svg" width="100%" alt="여밈다, 여기 밈 다 있어요. Korean Meme Cards. Claude Code 스킬과 MCP 서버. 대본 한 줄을 넣으면 선택지 A·B·C, 원본 구간, 넣는 법 순서로 알려 줘요. 오른쪽은 밈 이름과 뜻만 적힌 글자 카드 벽이에요: this is fine 개, 지금 지쳤나요? 아니요, 슬픈 바이올린, 나락도 락이다.">
@@ -8,7 +8,7 @@
 
 <p align="center">
   편집하다 밈이 필요할 때 <b>장면 한 줄만 말하면</b> 어울리는 한국 밈을 A·B·C로 골라 줘요.<br>
-  밈 카드 <b>2,032장</b>에 원문 대사, 원본 링크와 시각, 피할 상황이 적혀 있어서 AI가 <b>밈을 지어내지 않고 원형대로</b> 넣어요.
+  밈 카드 <b>2,035장</b>에 원문 대사, 원본 링크와 시각, 피할 상황이 적혀 있어서 AI가 <b>밈을 지어내지 않고 원형대로</b> 넣어요.
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 <p align="center">
   <a href="https://yeomimda.pages.dev"><img src="https://img.shields.io/badge/%EC%82%AC%EC%9D%B4%ED%8A%B8-%EB%91%98%EB%9F%AC%EB%B3%B4%EA%B8%B0-FF5A36" alt="사이트 둘러보기"></a>
-  <a href="cards/"><img src="https://img.shields.io/badge/%EB%B0%88%20%EC%B9%B4%EB%93%9C-2,032%EC%9E%A5-FF5A36" alt="밈 카드 2,032장"></a>
+  <a href="cards/"><img src="https://img.shields.io/badge/%EB%B0%88%20%EC%B9%B4%EB%93%9C-2,035%EC%9E%A5-FF5A36" alt="밈 카드 2,035장"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/%EC%BD%94%EB%93%9C-MIT-blue" alt="코드 MIT"></a>
   <a href="CARDS_LICENSE.md"><img src="https://img.shields.io/badge/%EC%B9%B4%EB%93%9C-CC%20BY--NC--SA%204.0-lightgrey" alt="카드 CC BY-NC-SA 4.0"></a>
 </p>
@@ -85,7 +85,7 @@ Claude Code에서 두 줄로 설치해요.
 
 | 무엇 | 하는 일 |
 |---|---|
-| **밈 카드 2,032장** (`cards/*.yaml`) | 장면·짤·소리·문구·형식. 카드마다 위 항목이 적혀 있어요. |
+| **밈 카드 2,035장** (`cards/*.yaml`) | 장면·짤·소리·문구·형식. 카드마다 위 항목이 적혀 있어요. |
 | **고르기** | 장면 한 줄 → 선택지 A·B·C(한국/해외, 장면/소리/문구가 섞이게). 여러 줄을 주면 줄마다 하나씩 골라요(오토 모드, 같은 밈 중복·최근 쓴 밈 감점). |
 | **뜻 검색** | 이름이 아니라 "시험 망했는데 괜찮은 척" 같은 상황으로 찾아요(bge-m3 임베딩 + 재순위, 모델은 선택 설치). 은어 사전도 들어 있어요. |
 | **틀 재현** | 빈 틀이 있는 짤은 글자만 얹어 바로 만들어요(`make`). |
@@ -270,7 +270,7 @@ python scripts/embed.py get
 
 ## English
 
-**Yeomimda** (여밈다, "all the memes are here") is **Korean Meme Cards**: a Korean meme lookup for AI agents. It ships 2,032 hand-structured meme cards, a Claude Code plugin (skill + stdio MCP server), a CLI, and a search site.
+**Yeomimda** (여밈다, "all the memes are here") is **Korean Meme Cards**: a Korean meme lookup for AI agents. It ships 2,035 hand-structured meme cards, a Claude Code plugin (skill + stdio MCP server), a CLI, and a search site.
 
 Give it a scene or a script line ("pretending I'm fine after bombing the exam") and it proposes three candidates, A/B/C, mixed on purpose: Korean vs. global, scene vs. sound vs. caption. Pass several lines and it picks one meme per line without repeating itself.
 
